@@ -23,7 +23,7 @@ jobs:
     # the official Emscripten image: its version decides the bytes of the build
     container: emscripten/emsdk:3.1.74
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - run: bash engines/fairy-stockfish/build.sh "$RUNNER_TEMP/fairy"
       - run: node engines/fairy-stockfish/test.cjs "$RUNNER_TEMP/fairy"
       - run: node engines/fairy-stockfish/test-rules.mjs "$RUNNER_TEMP/fairy"
@@ -40,7 +40,7 @@ jobs:
           done
           (cd "$committed" && sha256sum -c "$RUNNER_TEMP/built.sha256")
       - if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: fairy-stockfish
           path: ${{ runner.temp }}/fairy
