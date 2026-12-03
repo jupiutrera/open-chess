@@ -1,10 +1,11 @@
-import { db, type GameRow } from '../../db/db'
+import { db, type GameRow, type PuzzleAttemptRow } from '../../db/db'
 import type { Quality } from '../review/classify'
 import { parseGame } from '../review/analyze'
 import type { Puzzle } from './puzzlesData'
 import { Chess } from 'chess.js'
 import { sharedEngine, type Score } from '../../engine/engine'
 import { playUci } from '../../chess/util'
+import { mistakeSchedule, type MemorySchedule } from './mistakeSchedule'
 
 export interface MistakePuzzle extends Puzzle {
   gameId: string
@@ -12,6 +13,11 @@ export interface MistakePuzzle extends Puzzle {
   san: string
   quality: Quality
   opponent: string
+}
+
+/** A mistake puzzle with the day it comes back for review. */
+export interface ScheduledMistake extends MistakePuzzle {
+  schedule: MemorySchedule
 }
 
 const BAD: Quality[] = ['blunder', 'miss', 'mistake']
@@ -48,18 +54,26 @@ export function mistakesFromGame(game: GameRow): MistakePuzzle[] {
   return out
 }
 
-/** All of them, worst first, the ones not solved yet before the rest. */
-export async function mistakePuzzles(): Promise<MistakePuzzle[]> {
+/** Whether a puzzle is on today's list: due for review, or never tried. */
+export const forToday = (p: ScheduledMistake) => p.schedule.status === 'due' || p.schedule.status === 'new'
+
+const TURN: Record<MemorySchedule['status'], number> = { due: 0, new: 1, upcoming: 2, mastered: 2 }
+
+/** All of them: the ones due for review first, then the new ones; within each, worst first. */
+export async function mistakePuzzles(now = Date.now()): Promise<ScheduledMistake[]> {
   const [games, attempts] = await Promise.all([
     db.games.filter((g) => !g.deleted && !!g.review && !!g.userColor).toArray(),
     db.puzzleAttempts.where('mode').equals('mistakes').toArray(),
   ])
+  const byPuzzle = new Map<string, PuzzleAttemptRow[]>()
+  for (const a of attempts) byPuzzle.set(a.puzzleId, [...(byPuzzle.get(a.puzzleId) ?? []), a])
   const solved = new Set(attempts.filter((a) => a.solved && !a.deleted).map((a) => a.puzzleId))
   const rank = (q: Quality) => BAD.indexOf(q)
   return games
     .sort((a, b) => b.date - a.date)
     .flatMap(mistakesFromGame)
-    .sort((a, b) => Number(solved.has(a.id)) - Number(solved.has(b.id)) || rank(a.quality) - rank(b.quality))
+    .map((p) => ({ ...p, schedule: mistakeSchedule(byPuzzle.get(p.id) ?? [], now) }))
+    .sort((a, b) => TURN[a.schedule.status] - TURN[b.schedule.status] || Number(solved.has(a.id)) - Number(solved.has(b.id)) || rank(a.quality) - rank(b.quality))
 }
 
 /** How much worse than the engine's move another answer may be and still count. */
