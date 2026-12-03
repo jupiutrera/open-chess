@@ -12,6 +12,7 @@ const lazyLangs: Partial<Record<Lang, () => Promise<{ default: object }>>> = {
   zh: () => import('./zh.json'),
   ja: () => import('./ja.json'),
   pl: () => import('./pl.json'),
+  tr: () => import('./tr.json'),
 }
 
 async function ensureLang(lang: Lang) {

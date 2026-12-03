@@ -74,8 +74,13 @@ export function cpFor(score: Score, color: 'w' | 'b'): number {
   return sign * (score.cp ?? 0)
 }
 
+/** From here up a score is a forced mate (see cpFor). */
+const MATE = 90_000
+
 /** Whether an answer scored `alt` is as good as the best one scored `best` (both for the solver). */
 export function goodEnough(best: number, alt: number): boolean {
+  // the exercise was a mate: winning material instead is the mistake being practised
+  if (best >= MATE && alt < MATE) return false
   return alt >= best - ALT_MARGIN || alt >= ALT_WINNING
 }
 
@@ -96,13 +101,13 @@ async function scoreAfter(fen: string, uci: string, color: 'w' | 'b'): Promise<n
 
 /**
  * Engine check for a mistake puzzle answer that isn't the stored best move: accepted when it is
- * within ALT_MARGIN of the best move at a quick depth, or still clearly winning.
+ * within ALT_MARGIN of the best move at a quick depth, or still clearly winning and no mate was missed.
  */
 export async function isGoodAlternative(fen: string, uci: string, bestUci: string): Promise<boolean> {
   const color = new Chess(fen).turn()
   const alt = await scoreAfter(fen, uci, color)
   if (alt === null) return false
-  if (alt >= ALT_WINNING) return true
+  // the best move is scored even for a winning answer: it may be a forced mate
   const best = await scoreAfter(fen, bestUci, color)
   return best !== null && goodEnough(best, alt)
 }

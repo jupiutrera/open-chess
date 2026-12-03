@@ -38,7 +38,11 @@ describe('alternative answers', () => {
   it('accepts moves close to the best or still clearly winning', () => {
     expect(goodEnough(80, 40)).toBe(true)
     expect(goodEnough(80, 20)).toBe(false)
-    expect(goodEnough(99_997, 450)).toBe(true)
+    expect(goodEnough(900, 450)).toBe(true)
     expect(goodEnough(600, 150)).toBe(false)
+  })
+  it('does not take a winning move for a forced mate', () => {
+    expect(goodEnough(99_997, 450)).toBe(false)
+    expect(goodEnough(99_997, 99_995)).toBe(true)
   })
 })

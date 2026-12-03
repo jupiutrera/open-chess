@@ -30,6 +30,10 @@ grep -q "Version = \"${FSF_COMMIT:0:8}\"" "$work/fsf/src/misc.cpp"
 
 cd "$work/fsf/src"
 
+# misc.cpp still reads __DATE__ even with a version set, so the day of the build ended up in the
+# .wasm files. The compiler takes the date from here instead: the day the committed files were built.
+export SOURCE_DATE_EPOCH=1794830400 # 2026-11-16 12:00 UTC
+
 # the sources of upstream's own WebAssembly library (Makefile_js) with main.cpp in place of its bindings
 SRCS="main.cpp benchmark.cpp bitbase.cpp bitboard.cpp endgame.cpp evaluate.cpp
   material.cpp misc.cpp movegen.cpp movepick.cpp pawns.cpp position.cpp psqt.cpp
