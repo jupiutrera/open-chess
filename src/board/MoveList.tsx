@@ -37,7 +37,7 @@ function sameProps(a: MoveListProps, b: MoveListProps) {
   return true
 }
 
-/** Two-column numbered move list. */
+/** Two-column numbered move list; rows are at least 32px high. */
 export const MoveList = memo(MoveListView, sameProps)
 export const MoveStrip = memo(MoveStripView, sameProps)
 
@@ -76,7 +76,7 @@ function MoveListView({ sans, ply, onSelect, qualities, startNumber = 1, blackFi
         onClick={() => onSelect?.(idx + 1)}
         aria-current={current ? 'step' : undefined}
         aria-label={moveLabel(t, idx, sans[idx], q, startNumber, blackFirst)}
-        className={`flex min-h-7 items-center gap-1.5 rounded px-1.5 text-left font-semibold transition-colors duration-100 ${
+        className={`flex min-h-8 items-center gap-1.5 rounded px-1.5 text-left font-semibold ${
           current ? 'bg-raise-2 text-fg' : 'text-fg-2 hover:bg-raise'
         }`}
       >
@@ -101,7 +101,7 @@ function MoveListView({ sans, ply, onSelect, qualities, startNumber = 1, blackFi
   )
 }
 
-/** One-line, horizontally scrolling move list for phones. */
+/** One-line, horizontally scrolling move list for phones; each move is a 44px touch target. */
 function MoveStripView({ sans, ply, onSelect, qualities, startNumber = 1, blackFirst = false, className = '' }: MoveListProps) {
   const { t } = useTranslation()
   const box = useRef<HTMLDivElement>(null)
@@ -114,7 +114,7 @@ function MoveStripView({ sans, ply, onSelect, qualities, startNumber = 1, blackF
   }, [ply, sans.length])
   if (!sans.length) return null
   return (
-    <div ref={box} className={`tabular flex items-center gap-0.5 overflow-x-auto whitespace-nowrap px-2 py-1.5 text-ui [scrollbar-width:none] ${className}`}>
+    <div ref={box} className={`tabular flex items-center gap-0.5 overflow-x-auto whitespace-nowrap px-2 py-0.5 text-ui [scrollbar-width:none] ${className}`}>
       {sans.map((san, i) => {
         const q = qualities?.[i]
         const current = ply === i + 1
@@ -129,7 +129,7 @@ function MoveStripView({ sans, ply, onSelect, qualities, startNumber = 1, blackF
               onClick={() => onSelect?.(i + 1)}
               aria-current={current ? 'step' : undefined}
               aria-label={moveLabel(t, i, san, q, startNumber, blackFirst)}
-              className={`flex items-center gap-1 rounded px-1.5 py-0.5 font-semibold ${current ? 'bg-raise-2 text-fg' : 'text-fg-2'}`}
+              className={`flex min-h-11 items-center gap-1 rounded px-1.5 font-semibold ${current ? 'bg-raise-2 text-fg' : 'text-fg-2'}`}
             >
               {q && q !== 'best' && q !== 'excellent' && q !== 'good' && q !== 'forced' && <QualityIcon quality={q} size={14} />}
               {san}

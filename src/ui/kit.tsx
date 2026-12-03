@@ -1,9 +1,22 @@
-import { useEffect, useId, useRef, useState, type CSSProperties, type KeyboardEvent as ReactKeyboardEvent, type ReactNode } from 'react'
+import {
+  useCallback,
+  useEffect,
+  useId,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type CSSProperties,
+  type KeyboardEvent as ReactKeyboardEvent,
+  type MouseEvent as ReactMouseEvent,
+  type PointerEvent as ReactPointerEvent,
+  type ReactNode,
+} from 'react'
 import { create } from 'zustand'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { ArrowLeft, CaretRight, X } from '@phosphor-icons/react'
 import { BoardLayout } from '../board/BoardLayout'
+import { usePageVisible } from './usePageVisible'
 
 /* Overlays (sheets, menus) stack so Escape and the Android back button close the top one first. */
 const overlays: { current: () => void }[] = []
@@ -33,10 +46,25 @@ export function useDismiss(open: boolean, onClose: () => void) {
   }, [open])
 }
 
+/* Whether the last input was a key: sheets opened from the keyboard appear without motion. */
+let keyboardInput = false
+
 if (typeof window !== 'undefined') {
+  // preventing the keydown also stops a native dialog's own cancel, so one Escape closes one overlay
   window.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && closeTopOverlay()) e.preventDefault()
   })
+  window.addEventListener('keydown', () => (keyboardInput = true), true)
+  window.addEventListener('pointerdown', () => (keyboardInput = false), true)
+}
+
+/** Focuses the page's h1 (or <main>): where focus goes when the control that had it is gone. */
+export function focusPageHeading() {
+  const main = document.getElementById('main')
+  const target = main?.querySelector<HTMLElement>('h1') ?? main
+  if (!target) return
+  if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1')
+  target.focus({ preventScroll: true })
 }
 
 /** The parent route, for a back button opened from a deep link with no history. */
@@ -180,13 +208,14 @@ export function Segmented<T extends string | number>({
   return (
     <div className={`flex gap-1 rounded-lg bg-panel-2 p-1 ${className}`} role="radiogroup" aria-label={label} onKeyDown={onKeyDown}>
       {options.map((o) => (
+        // 36px buttons in a 4px well; the ::before reaches the well's edges so the hit area is 44px
         <button
           key={String(o.value)}
           role="radio"
           aria-checked={o.value === value}
           tabIndex={o.value === value ? 0 : -1}
           onClick={() => onChange(o.value)}
-          className={`flex min-h-10 flex-1 items-center justify-center gap-1.5 rounded-md px-3 text-ui font-bold transition-colors duration-150 ${
+          className={`relative flex min-h-9 flex-1 items-center justify-center gap-1.5 rounded-md px-3 text-ui font-bold before:absolute before:inset-x-0 before:-inset-y-1 before:content-[''] ${
             o.value === value ? 'bg-raise-2 text-fg' : 'text-fg-3 hover:text-fg'
           }`}
         >
@@ -204,58 +233,53 @@ export function Toggle({ checked, onChange, label, hint }: { checked: boolean; o
         <span className="block font-semibold">{label}</span>
         {hint && <span className="block text-sm text-fg-3">{hint}</span>}
       </span>
+      {/* 44×26 track; the border keeps the track's edge at 3:1 in both states (the light accent alone is 2.4:1) */}
       <button
         role="switch"
         aria-checked={checked}
         onClick={() => onChange(!checked)}
-        className={`relative h-7 w-12 shrink-0 rounded-full transition-colors duration-200 ${checked ? 'bg-accent' : 'bg-raise-2'}`}
+        className={`relative h-[26px] w-11 shrink-0 rounded-full border ${checked ? 'border-accent-lo bg-accent' : 'border-line-strong bg-raise-2'}`}
       >
         <span
-          className="absolute left-1 top-1 h-5 w-5 rounded-full bg-white shadow"
-          style={{ transform: `translateX(${checked ? 20 : 0}px)`, transition: 'transform 200ms var(--ease-out)' }}
+          className="absolute left-0.5 top-0.5 h-5 w-5 rounded-full bg-white shadow transition-transform duration-200 ease-(--ease-out) motion-reduce:transition-none"
+          style={{ transform: `translateX(${checked ? 18 : 0}px)` }}
         />
       </button>
     </label>
   )
 }
 
-const FOCUSABLE = 'button:not([disabled]), [href], input:not([disabled]), select, textarea, [tabindex]:not([tabindex="-1"])'
+/*
+ * How a sheet moves, chosen when it opens: slides up from the bottom edge on phones, fades and scales on wider
+ * screens, only fades with reduced motion, and appears at once when opened from the keyboard.
+ */
+const SHEET_MOTION =
+  'transition-[opacity,translate,scale] duration-150 ease-(--ease-drawer) [&[open]:not([data-closing])]:duration-220 ' +
+  'data-[motion=slide]:starting:[translate:0_100%] data-[motion=slide]:data-closing:[translate:0_100%] ' +
+  'data-[motion=pop]:starting:opacity-0 data-[motion=pop]:starting:[scale:0.96] data-[motion=pop]:data-closing:opacity-0 data-[motion=pop]:data-closing:[scale:0.96] ' +
+  'data-[motion=fade]:starting:opacity-0 data-[motion=fade]:data-closing:opacity-0 ' +
+  'data-[motion=none]:transition-none ' +
+  'backdrop:bg-black/50 backdrop:transition-opacity backdrop:duration-150 backdrop:ease-(--ease-out) starting:backdrop:opacity-0 data-closing:backdrop:opacity-0 ' +
+  'data-[motion=none]:backdrop:transition-none backdrop:overflow-hidden backdrop:overscroll-contain'
 
-/** Keeps Tab inside `box` while mounted, focuses it, and gives focus back on unmount. */
-export function useFocusTrap(box: React.RefObject<HTMLElement | null>, active: boolean) {
-  useEffect(() => {
-    if (!active || !box.current) return
-    const el = box.current
-    const previous = document.activeElement as HTMLElement | null
-    ;(el.querySelector<HTMLElement>('[data-autofocus]') ?? el).focus({ preventScroll: true })
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key !== 'Tab') return
-      const items = [...el.querySelectorAll<HTMLElement>(FOCUSABLE)]
-      if (!items.length) return
-      const first = items[0]
-      const last = items[items.length - 1]
-      if (e.shiftKey && (document.activeElement === first || document.activeElement === el)) {
-        e.preventDefault()
-        last.focus()
-      } else if (!e.shiftKey && document.activeElement === last) {
-        e.preventDefault()
-        first.focus()
-      }
-    }
-    el.addEventListener('keydown', onKey)
-    return () => {
-      el.removeEventListener('keydown', onKey)
-      previous?.focus?.({ preventScroll: true })
-    }
-  }, [active, box])
+function sheetMotion(): 'none' | 'fade' | 'slide' | 'pop' {
+  if (keyboardInput) return 'none'
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return 'fade'
+  return matchMedia('(min-width: 40rem)').matches ? 'pop' : 'slide'
 }
 
+/**
+ * A modal sheet on the native <dialog> (showModal gives the focus trap, the inert page and the backdrop).
+ * Escape and the Android back button go through the overlay stack; focus returns to the control that opened it,
+ * or to `returnFocus` / the page h1 when that control is gone.
+ */
 export function Sheet({
   open,
   onClose,
   title,
   label,
   children,
+  returnFocus,
 }: {
   open: boolean
   onClose: () => void
@@ -263,57 +287,112 @@ export function Sheet({
   /** accessible name when there is no visible title */
   label?: string
   children: ReactNode
+  /** where focus goes on close when the control that opened the sheet no longer exists */
+  returnFocus?: () => HTMLElement | null | undefined
 }) {
   const { t } = useTranslation()
   const titleId = useId()
-  const box = useRef<HTMLDivElement>(null)
-  useDismiss(open, onClose)
-  useFocusTrap(box, open)
-  // closing needs the press to start on the backdrop too: selecting text in an input and releasing outside must not dismiss
-  const pressedBackdrop = useRef(false)
-  if (!open) return null
+  const ref = useRef<HTMLDialogElement>(null)
+  // the content stays mounted while the exit transition runs
+  const [mounted, setMounted] = useState(open)
+  if (open && !mounted) setMounted(true)
+  const latest = useRef({ open, onClose, returnFocus })
+  latest.current = { open, onClose, returnFocus }
+
+  // the overlay stack, the dialog's cancel event and its close event can all report one Escape: close once
+  const asked = useRef(false)
+  const requestClose = useCallback(() => {
+    if (asked.current) return
+    asked.current = true
+    setTimeout(() => (asked.current = false), 0)
+    latest.current.onClose()
+  }, [])
+  useDismiss(open, requestClose)
+
+  useLayoutEffect(() => {
+    const el = ref.current
+    if (!el) return
+    if (open) {
+      if (el.open && !el.hasAttribute('data-closing')) return
+      el.removeAttribute('data-closing')
+      el.dataset.motion = sheetMotion()
+      if (!el.open) el.showModal()
+      ;(el.querySelector<HTMLElement>('[data-autofocus]') ?? el).focus({ preventScroll: true })
+      return
+    }
+    if (!el.open) return void setMounted(false)
+    const finish = () => {
+      el.removeAttribute('data-closing')
+      el.close()
+      setMounted(false)
+      const active = document.activeElement
+      if (active && active !== document.body) return
+      const target = latest.current.returnFocus?.()
+      if (target) target.focus({ preventScroll: true })
+      else focusPageHeading()
+    }
+    if (el.dataset.motion === 'none') return void finish()
+    // the attribute starts the exit transition (shorter than the entry); the dialog leaves the top layer after it
+    el.setAttribute('data-closing', '')
+    const timer = setTimeout(finish, 150)
+    return () => clearTimeout(timer)
+  }, [open])
+
+  // a close needs the press and the release outside the box: a text selection that ends on the backdrop does not dismiss
+  const pressedOutside = useRef(false)
+  const outside = (e: ReactPointerEvent | ReactMouseEvent) => {
+    if (e.target !== e.currentTarget) return false
+    const r = e.currentTarget.getBoundingClientRect()
+    return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom
+  }
+
   return (
-    <div
-      className="fixed inset-0 z-(--z-overlay) flex items-end justify-center bg-black/55 sm:items-center"
-      onPointerDown={(e) => {
-        pressedBackdrop.current = e.target === e.currentTarget
+    <dialog
+      ref={ref}
+      aria-labelledby={title ? titleId : undefined}
+      aria-label={title ? undefined : label}
+      tabIndex={-1}
+      // the dialog takes focus programmatically; it is not a control, so no ring
+      style={{ outline: 'none' }}
+      onCancel={(e) => {
+        e.preventDefault()
+        requestClose()
       }}
-      onClick={(e) => {
-        if (pressedBackdrop.current && e.target === e.currentTarget) onClose()
-      }}
+      onClose={() => latest.current.open && requestClose()}
+      onPointerDown={(e) => (pressedOutside.current = outside(e))}
+      onClick={(e) => pressedOutside.current && outside(e) && requestClose()}
+      className={`mx-0 mt-auto mb-0 max-h-[85dvh] w-full max-w-full overflow-y-auto overscroll-contain rounded-t-xl border-0 bg-panel p-5 pb-[calc(1.25rem+var(--inset-bottom))] text-fg shadow-[0_12px_32px_rgb(0_0_0/0.35)] sm:m-auto sm:max-w-[420px] sm:rounded-xl sm:pb-5 ${SHEET_MOTION}`}
     >
-      <div
-        ref={box}
-        role="dialog"
-        aria-modal
-        aria-labelledby={title ? titleId : undefined}
-        aria-label={title ? undefined : label}
-        tabIndex={-1}
-        className="pop max-h-[85dvh] w-full overflow-y-auto rounded-t-2xl bg-panel p-5 pb-[calc(1.25rem+var(--inset-bottom))] outline-none sm:max-w-md sm:rounded-2xl sm:pb-5"
-        onClick={(e) => e.stopPropagation()}
-      >
-        {title && (
-          <div className="mb-3 flex items-center">
-            <h2 id={titleId} className="text-lg font-extrabold">
-              {title}
-            </h2>
-            <button className="btn btn-ghost btn-icon ml-auto -mr-2" onClick={onClose} aria-label={t('common.close')}>
-              <X size={20} weight="bold" />
-            </button>
-          </div>
-        )}
-        {children}
-      </div>
-    </div>
+      {mounted && (
+        <>
+          {title && (
+            <div className="mb-3 flex items-center">
+              <h2 id={titleId} className="text-lg font-extrabold">
+                {title}
+              </h2>
+              <button className="btn btn-ghost btn-icon ml-auto -mr-2" onClick={requestClose} aria-label={t('common.close')} title={t('common.close')}>
+                <X size={20} weight="bold" />
+              </button>
+            </div>
+          )}
+          {children}
+        </>
+      )}
+    </dialog>
   )
 }
 
-/** A yes-or-cancel question about an action, such as resigning or discarding a saved game. */
+/**
+ * A yes-or-cancel question about an action that cannot be undone, such as resigning or discarding a saved game.
+ * Focus starts on Cancel; the action is red when it destroys something.
+ */
 export function ConfirmSheet({
   open,
   title,
   body,
   confirmLabel,
+  cancelLabel,
+  danger = true,
   onConfirm,
   onCancel,
 }: {
@@ -321,18 +400,23 @@ export function ConfirmSheet({
   title: string
   body: ReactNode
   confirmLabel: string
+  /** defaults to "Cancel" */
+  cancelLabel?: string
+  /** false for an action that destroys nothing: it then takes the primary colour */
+  danger?: boolean
   onConfirm: () => void
   onCancel: () => void
 }) {
   const { t } = useTranslation()
   return (
     <Sheet open={open} onClose={onCancel} title={title}>
-      <p className="mb-4 text-fg-2">{body}</p>
-      <div className="grid grid-cols-2 gap-2">
-        <button className="btn" onClick={onCancel}>
-          {t('common.cancel')}
+      <p className="mb-4 text-fg-2 text-pretty">{body}</p>
+      {/* side by side while both labels fit, stacked when a translation is long */}
+      <div className="flex flex-wrap gap-2">
+        <button className="btn flex-1" onClick={onCancel} data-autofocus>
+          {cancelLabel ?? t('common.cancel')}
         </button>
-        <button className="btn btn-primary" onClick={onConfirm}>
+        <button className={`btn flex-1 ${danger ? 'btn-danger' : 'btn-primary'}`} onClick={onConfirm}>
           {confirmLabel}
         </button>
       </div>
@@ -340,42 +424,176 @@ export function ConfirmSheet({
   )
 }
 
+/* A confirmation asked from code outside React (sync): one at a time, answered through a promise. */
+interface ConfirmRequest {
+  title: string
+  body: string
+  confirmLabel: string
+  cancelLabel?: string
+  danger?: boolean
+}
+const useConfirm = create<{ request: (ConfirmRequest & { resolve: (ok: boolean) => void }) | null; open: boolean }>(() => ({
+  request: null,
+  open: false,
+}))
+
+/** Asks with a ConfirmSheet; true when confirmed, false when cancelled or dismissed. */
+export function confirmSheet(request: ConfirmRequest): Promise<boolean> {
+  return new Promise((resolve) => {
+    useConfirm.getState().request?.resolve(false)
+    useConfirm.setState({ request: { ...request, resolve }, open: true })
+  })
+}
+
+function ConfirmHost() {
+  const { request, open } = useConfirm()
+  if (!request) return null
+  // the request stays set after the answer so the sheet keeps its text while it closes
+  const answer = (ok: boolean) => {
+    if (!useConfirm.getState().open) return
+    useConfirm.setState({ open: false })
+    request.resolve(ok)
+  }
+  return (
+    <ConfirmSheet
+      open={open}
+      title={request.title}
+      body={request.body}
+      confirmLabel={request.confirmLabel}
+      cancelLabel={request.cancelLabel}
+      danger={request.danger}
+      onConfirm={() => answer(true)}
+      onCancel={() => answer(false)}
+    />
+  )
+}
+
 /* Toasts */
+type ToastTone = 'info' | 'error' | 'success'
+interface ToastItem {
+  id: number
+  text: string
+  tone: ToastTone
+  /** shows an Undo button; the action it reverses has already happened */
+  undo?: () => void
+  leaving: boolean
+}
 interface ToastState {
-  items: { id: number; text: string; tone: 'info' | 'error' | 'success' }[]
-  push: (text: string, tone?: 'info' | 'error' | 'success') => void
+  items: ToastItem[]
+  push: (text: string, tone?: ToastTone, options?: { undo?: () => void }) => number
+  dismiss: (id: number) => void
 }
 let tid = 0
-export const useToasts = create<ToastState>((set) => ({
+export const useToasts = create<ToastState>((set, get) => ({
   items: [],
-  push: (text, tone = 'info') => {
+  push: (text, tone = 'info', options = {}) => {
     const id = ++tid
-    set((s) => ({ items: [...s.items, { id, text, tone }] }))
-    setTimeout(() => set((s) => ({ items: s.items.filter((i) => i.id !== id) })), 3200)
+    set((s) => ({ items: [...s.items, { id, text, tone, undo: options.undo, leaving: false }] }))
+    return id
+  },
+  dismiss: (id) => {
+    if (!get().items.some((i) => i.id === id && !i.leaving)) return
+    set((s) => ({ items: s.items.map((i) => (i.id === id ? { ...i, leaving: true } : i)) }))
+    // the exit fade runs before the toast leaves the page
+    setTimeout(() => set((s) => ({ items: s.items.filter((i) => i.id !== id) })), 150)
   },
 }))
-export const toast = (text: string, tone?: 'info' | 'error' | 'success') => useToasts.getState().push(text, tone)
+
+/**
+ * Information goes away after 4s. Errors and toasts with Undo stay 8s, are announced as alerts and can be closed.
+ * Pass `undo` for an action that already happened and can be reversed (deleting a game).
+ */
+export const toast = (text: string, tone?: ToastTone, options?: { undo?: () => void }) => useToasts.getState().push(text, tone, options)
+
+const urgentToast = (i: ToastItem) => i.tone === 'error' || !!i.undo
+
+function ToastView({ item }: { item: ToastItem }) {
+  const { t } = useTranslation()
+  const dismiss = useToasts((s) => s.dismiss)
+  const visible = usePageVisible()
+  const [hovered, setHovered] = useState(false)
+  const [focused, setFocused] = useState(false)
+  const urgent = urgentToast(item)
+  const left = useRef(urgent ? 8000 : 4000)
+  const box = useRef<HTMLDivElement>(null)
+
+  // the timer stops while the toast is pointed at, focused or the tab is hidden, and resumes with the time left
+  const running = visible && !hovered && !focused && !item.leaving
+  useEffect(() => {
+    if (!running) return
+    const start = Date.now()
+    const timer = setTimeout(() => dismiss(item.id), left.current)
+    return () => {
+      clearTimeout(timer)
+      left.current -= Date.now() - start
+    }
+  }, [running, dismiss, item.id])
+
+  // focus on Undo or Close would drop to <body> when the toast goes
+  useEffect(() => {
+    if (item.leaving && box.current?.contains(document.activeElement)) focusPageHeading()
+  }, [item.leaving])
+
+  const tone = item.tone === 'error' ? 'bg-[var(--danger-strong)] text-white' : item.tone === 'success' ? 'bg-[var(--success-strong)] text-white' : 'bg-raise-2 text-fg'
+  return (
+    <div
+      ref={box}
+      onPointerEnter={() => setHovered(true)}
+      onPointerLeave={() => setHovered(false)}
+      onFocus={() => setFocused(true)}
+      onBlur={(e) => !e.currentTarget.contains(e.relatedTarget as Node | null) && setFocused(false)}
+      // on touch screens a plain notice lets taps through to the button under it; with a mouse it takes the pointer so hovering pauses it
+      className={`enter flex max-w-md items-center gap-1 rounded-ui-lg pl-4 text-ui font-semibold shadow-lg ${urgent ? 'pointer-events-auto py-1 pr-1' : 'pointer-events-none py-2.5 pr-4 [@media(hover:hover)_and_(pointer:fine)]:pointer-events-auto'} ${tone}`}
+      // exit: a 150ms fade, shorter than the entry
+      style={item.leaving ? { opacity: 0, transition: 'opacity 150ms var(--ease-out)' } : undefined}
+    >
+      <span className="min-w-0 flex-1 py-1.5 text-pretty">{item.text}</span>
+      {item.undo && (
+        <button
+          className="btn btn-ghost px-3 text-inherit hover:bg-black/15"
+          onClick={() => {
+            item.undo?.()
+            dismiss(item.id)
+          }}
+        >
+          {t('common.undo')}
+        </button>
+      )}
+      {urgent && (
+        <button
+          className="btn btn-ghost btn-icon text-inherit hover:bg-black/15"
+          onClick={() => dismiss(item.id)}
+          aria-label={t('common.close')}
+          title={t('common.close')}
+        >
+          <X size={18} weight="bold" />
+        </button>
+      )}
+    </div>
+  )
+}
 
 export function Toaster() {
   const items = useToasts((s) => s.items)
   return (
-    // one live region that stays mounted: screen readers miss regions inserted together with their text
-    <div
-      role="status"
-      aria-live="polite"
-      className="pointer-events-none fixed inset-x-0 bottom-[calc(76px+var(--inset-bottom))] z-(--z-toast) flex flex-col items-center gap-2 px-4 lg:bottom-6"
-    >
-      {items.map((i) => (
-        <div
-          key={i.id}
-          className={`enter rounded-lg px-4 py-2.5 text-ui font-semibold shadow-lg ${
-            i.tone === 'error' ? 'bg-[var(--danger-strong)] text-white' : i.tone === 'success' ? 'bg-[var(--success-strong)] text-white' : 'bg-raise-2 text-fg'
-          }`}
-        >
-          {i.text}
+    <>
+      <div className="pointer-events-none fixed inset-x-0 bottom-[calc(76px+var(--inset-bottom))] z-(--z-toast) flex flex-col items-center gap-2 px-4 lg:bottom-6">
+        {/* two live regions that stay mounted (screen readers miss regions inserted with their text): errors and Undo interrupt, the rest waits */}
+        <div role="status" aria-live="polite" className="flex flex-col items-center gap-2">
+          {items
+            .filter((i) => !urgentToast(i))
+            .map((i) => (
+              <ToastView key={i.id} item={i} />
+            ))}
         </div>
-      ))}
-    </div>
+        <div role="alert" className="flex flex-col items-center gap-2">
+          {items.filter(urgentToast).map((i) => (
+            <ToastView key={i.id} item={i} />
+          ))}
+        </div>
+      </div>
+      <ConfirmHost />
+    </>
   )
 }
 
@@ -492,6 +710,33 @@ export function timeAgo(ts: number, lang: string): string {
   if (abs < 86400) return rtf.format(Math.round(diff / 3600), 'hour')
   if (abs < 86400 * 30) return rtf.format(Math.round(diff / 86400), 'day')
   return new Date(ts).toLocaleDateString(lang)
+}
+
+/** The full date and time, e.g. "3 December 2026, 18:40". */
+export const absoluteDate = (ts: number, lang: string) => new Date(ts).toLocaleString(lang, { dateStyle: 'long', timeStyle: 'short' })
+
+/** A relative date ("12 days ago") that gives the exact date in its tooltip and to machines. */
+export function TimeAgo({ ts, lang, className }: { ts: number; lang: string; className?: string }) {
+  return (
+    <time dateTime={new Date(ts).toISOString()} title={absoluteDate(ts, lang)} className={className}>
+      {timeAgo(ts, lang)}
+    </time>
+  )
+}
+
+/** What is missing in one line, and the action that fills it. */
+export function EmptyState({ icon, text, children, className = '' }: { icon?: ReactNode; text: ReactNode; children?: ReactNode; className?: string }) {
+  return (
+    <div className={`flex flex-col items-start gap-3 p-5 ${className}`}>
+      {icon && (
+        <span className="text-fg-3" aria-hidden>
+          {icon}
+        </span>
+      )}
+      <p className="text-fg-2 text-pretty">{text}</p>
+      {children && <div className="flex flex-wrap gap-2">{children}</div>}
+    </div>
+  )
 }
 
 /** The current time, refreshed every minute and when the tab comes back: for what falls due as time passes. */

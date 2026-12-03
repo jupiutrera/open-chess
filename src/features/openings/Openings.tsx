@@ -9,11 +9,11 @@ import { MoveList } from '../../board/MoveList'
 import { PieceIcon } from '../../board/PieceIcon'
 import { useGame } from '../../chess/useGame'
 import { parseUci } from '../../chess/util'
-import { Panel, Segmented, Sheet, Skeleton, toast, useOnline } from '../../ui/kit'
+import { Panel, Segmented, Sheet, Skeleton, focusPageHeading, toast, useOnline } from '../../ui/kit'
 import { latestOpening, namedContinuations, searchOpenings, type Opening } from './openingsData'
 import { ExplorerError, cachedExplorer, fetchExplorer, type ExplorerDb, type ExplorerErrorKind, type ExplorerResult } from './explorerApi'
 import { addLine, removeLine } from './repertoire'
-import { db } from '../../db/db'
+import { db, type RepertoireRow } from '../../db/db'
 import { fmtCompact } from '../../i18n/format'
 
 type Tab = 'explorer' | 'repertoire'
@@ -321,7 +321,7 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
               <button
                 className="btn btn-ghost btn-icon"
                 aria-label={t('openings.remove')}
-                onClick={() => window.confirm(t('openings.removeConfirm', { line: l.line })) && void removeLine(l.line, l.color)}
+                onClick={() => void removeWithUndo(l.line, l.color, t('openings.removed'))}
               >
                 <Trash size={16} />
               </button>
@@ -333,6 +333,25 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
   )
 }
 
+/** Removes a line at once and offers Undo, which puts back every card the removal deleted or changed. */
+async function removeWithUndo(line: string, color: 'w' | 'b', message: string) {
+  const before = await db.repertoire.where('color').equals(color).filter((r) => !r.deleted).toArray()
+  // the row and its button are about to go
+  focusPageHeading()
+  await removeLine(line, color)
+  toast(message, 'info', { undo: () => void restoreCards(before) })
+}
+
+async function restoreCards(before: RepertoireRow[]) {
+  await db.transaction('rw', db.repertoire, async () => {
+    const now = await db.repertoire.bulkGet(before.map((r) => r.id))
+    const changed = before.filter((r, i) => !now[i] || now[i]!.deleted || now[i]!.updatedAt !== r.updatedAt)
+    // a newer stamp so the restored cards also win over the tombstones already synced
+    const stamp = Date.now()
+    await db.repertoire.bulkPut(changed.map((r) => ({ ...r, updatedAt: stamp })))
+  })
+}
+
 function SearchSheet({ open, onClose, onPick }: { open: boolean; onClose: () => void; onPick: (o: Opening) => void }) {
   const { t } = useTranslation()
   const [q, setQ] = useState('')
@@ -342,7 +361,7 @@ function SearchSheet({ open, onClose, onPick }: { open: boolean; onClose: () => 
   }, [q])
   return (
     <Sheet open={open} onClose={onClose} title={t('openings.search')}>
-      <input autoFocus className="field mb-3" placeholder="Sicilian, Italian, B20…" value={q} onChange={(e) => setQ(e.target.value)} aria-label={t('openings.search')} />
+      <input data-autofocus className="field mb-3" placeholder="Sicilian, Italian, B20…" value={q} onChange={(e) => setQ(e.target.value)} aria-label={t('openings.search')} />
       <ul className="max-h-[50dvh] overflow-y-auto">
         {results.map((o) => (
           <li key={o.epd}>

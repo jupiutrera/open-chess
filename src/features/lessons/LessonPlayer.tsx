@@ -1,11 +1,12 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { useNavigate, useParams } from 'react-router-dom'
+import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Chess } from 'chess.js'
 import { ArrowRight, CheckCircle, GraduationCap } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel, toast } from '../../ui/kit'
+import { NotFound } from '../../ui/NotFound'
 import { LESSONS, type LessonStep } from './lessonData'
 import { useSettings } from '../../settings'
 import { fenTurn, parseUci, playUci } from '../../chess/util'
@@ -185,7 +186,16 @@ export default function LessonPlayer() {
   }
 
   if (!lesson || !step) {
-    return <div className="p-6 text-fg-2">{t('lessons.notFound')}</div>
+    return (
+      <NotFound
+        title={t('lessons.notFound')}
+        action={
+          <Link to="/lessons" className="btn btn-primary">
+            {t('nav.learn')}
+          </Link>
+        }
+      />
+    )
   }
 
   const next = () => {

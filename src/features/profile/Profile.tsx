@@ -1,8 +1,8 @@
 import { useState } from 'react'
-import { useTranslation } from 'react-i18next'
+import { Trans, useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { CloudArrowUp, SignOut, GoogleLogo, EnvelopeSimple, DownloadSimple, UploadSimple, ArrowsClockwise } from '@phosphor-icons/react'
-import { PageHeader, Panel, Skeleton, SkeletonText, toast, timeAgo } from '../../ui/kit'
+import { PageHeader, Panel, Skeleton, SkeletonText, TimeAgo, toast, timeAgo } from '../../ui/kit'
 import { db, kvGet } from '../../db/db'
 import { getPuzzleRating } from '../puzzles/puzzlesData'
 import { BOTS, botName } from '../play/bots'
@@ -222,7 +222,9 @@ function SyncPanel({ lang }: { lang: string }) {
       ) : user ? (
         <div className="grid gap-3">
           <p className="text-ui text-fg-2">{t('profile.signedAs', { email: user.email })}</p>
-          <p className="text-sm text-fg-3">{t('profile.lastSync', { when: lastSync ? timeAgo(lastSync, lang) : t('profile.never') })}</p>
+          <p className="text-sm text-fg-3">
+            <Trans i18nKey="profile.lastSync" values={{ when: lastSync ? timeAgo(lastSync, lang) : t('profile.never') }} components={{ time: lastSync ? <TimeAgo ts={lastSync} lang={lang} /> : <span /> }} />
+          </p>
           {error && <p className="text-sm font-semibold text-danger">{error}</p>}
           <div className="flex flex-wrap gap-2">
             <button className="btn btn-primary" onClick={() => void syncNow()} disabled={syncing}>

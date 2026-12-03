@@ -23,10 +23,11 @@ export function sideBar(
   }
 }
 
-export function Avatar({ label, hue, size = 40, children }: { label: string; hue?: number; size?: number; children?: ReactNode }) {
+/** A player's initial on a gradient of their hue; the base every avatar without a portrait uses (bots' clones too). */
+export function Avatar({ label, hue, size = 40, className = '', children }: { label: string; hue?: number; size?: number; className?: string; children?: ReactNode }) {
   return (
     <span
-      className="inline-grid shrink-0 place-items-center rounded-md font-extrabold text-white/95"
+      className={`inline-grid shrink-0 place-items-center rounded-md font-extrabold text-white/95 ${className}`}
       style={{
         width: size,
         height: size,
@@ -86,14 +87,13 @@ export function PlayerBar({
       <span role="status" aria-live="polite" className="sr-only">
         {bubble ? `${name}: ${bubble.text}` : ''}
       </span>
-      <div className="relative min-w-0 flex-1">
-        {bubble && <SpeechBubble key={bubble.key} text={bubble.text} />}
-        <div className="flex items-baseline gap-1.5 truncate text-base font-bold">
-          <span className="truncate">{name}</span>
-          {rating !== undefined && <span className="tabular font-normal text-fg-3">({rating})</span>}
-          {thinking && <span className="ml-1 animate-pulse text-xs font-semibold text-fg-3">{thinking}</span>}
+      <div className="min-w-0">
+        <div className="flex items-baseline gap-1.5 text-base font-bold">
+          <span className="min-w-0 truncate">{name}</span>
+          {rating !== undefined && <span className="tabular shrink-0 whitespace-nowrap font-normal text-fg-3">({rating})</span>}
+          {thinking && <span className="ml-1 shrink-0 animate-pulse whitespace-nowrap text-xs font-semibold text-fg-3">{thinking}</span>}
         </div>
-        <div className="flex h-4 items-center">
+        <div className="flex h-4 items-center overflow-hidden">
           {captured.map((p, i) => (
             <span key={i} className={i > 0 && captured[i - 1] === p ? '-ml-2.5' : ''}>
               <PieceIcon piece={p} color={oppColor} size={16} />
@@ -102,12 +102,17 @@ export function PlayerBar({
           {advantage !== undefined && advantage > 0 && <span className="tabular ml-1 text-xs font-semibold text-fg-3">+{advantage}</span>}
         </div>
       </div>
+      {/* the bubble takes the free space beside the name, so the name, rating and "Thinking…" stay in sight;
+          while it shows it claims a readable width and a long name gives way with an ellipsis */}
+      <div className={`relative min-w-0 self-stretch ${bubble ? 'flex-[1_1_7rem]' : 'flex-1'}`}>
+        {bubble && <SpeechBubble key={bubble.key} text={bubble.text} />}
+      </div>
       {clock !== undefined && (
         <div
           data-clock={color}
           data-running={clockActive ? '' : undefined}
-          className={`tabular min-w-[96px] rounded-md px-3 py-1.5 text-right font-mono text-xl font-bold transition-colors duration-150 ${
-            clockActive ? (low ? 'bg-danger text-white' : 'bg-side-white text-side-white-fg') : 'bg-panel-2 text-fg-3'
+          className={`tabular min-w-[96px] shrink-0 rounded-md px-3 py-1.5 text-right font-mono text-xl font-bold ${
+            clockActive ? (low ? 'bg-danger text-white' : 'bg-raise-2 text-fg outline-2 outline-accent') : 'bg-panel-2 text-fg-3'
           }`}
         >
           {formatClock(clock)}

@@ -25,7 +25,6 @@ import { CHALLENGES, challengeClock, challengeMove, useChallenge, validPlies, ty
 import { timeControl } from './timeControl'
 import { GameOverDialog, endAnnouncement, type GameEnd } from './GameOver'
 import { GameAnnouncer } from '../../board/GameAnnouncer'
-import { MoveInput } from '../../board/MoveInput'
 import { saveGame } from '../../db/games'
 import { clearLiveGame, loadLiveGame } from './liveGame'
 import { winPercent } from '../review/classify'
@@ -496,8 +495,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
               </div>
             )}
             <GameMoves sans={game.sans} ply={game.ply} onSelect={game.goto} qualities={assist.feedback ? qualities : undefined} {...numbering} ordered />
-            {!end && <MoveInput fen={liveFen} disabled={!userTurn} onMove={onUserMove} className="border-t border-line p-3" />}
-            <GameNav ply={game.ply} goto={game.goto} flip={flip} ordered />
+            <GameNav ply={game.ply} goto={game.goto} flip={flip} ordered typing={!end ? { fen: liveFen, disabled: !userTurn, onMove: onUserMove } : undefined} />
             {botTurn.failed && !end && <BotFailedAlert onRetry={botTurn.retry} />}
             <ActionRow cols={4} ordered>
               {end ? (

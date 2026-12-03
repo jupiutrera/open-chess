@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Trash, CaretRight, Robot, Users, Globe, FileText } from '@phosphor-icons/react'
 import type { GameRow } from '../../db/db'
-import { timeAgo } from '../../ui/kit'
+import { TimeAgo } from '../../ui/kit'
 import { useSettings } from '../../settings'
 import { fmtDecimal } from '../../i18n/format'
 import { gameOutcome, userAccuracy } from './gameFilter'
@@ -28,7 +28,7 @@ export function GameRowItem({ game, onDelete }: { game: GameRow; onDelete?: () =
           {game.blackElo ? <span className="tabular font-normal text-fg-3"> ({game.blackElo})</span> : null}
         </div>
         <div className="truncate text-sm text-fg-3">
-          {timeAgo(game.date, lang)}
+          <TimeAgo ts={game.date} lang={lang} />
           {game.opening ? ` · ${game.opening}` : ''}
         </div>
       </Link>

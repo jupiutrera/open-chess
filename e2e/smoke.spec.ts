@@ -459,7 +459,7 @@ test('a variant is played on its own board against its own engine', { tag: '@mob
     await page.locator(`[data-sq="${from}"]`).click()
     await page.locator(`[data-sq="${to}"]`).click()
   }
-  const picker = page.getByRole('dialog', { name: 'Promotion' })
+  const picker = page.getByRole('dialog', { name: /promotion/i })
   await expect(picker.getByRole('button')).toHaveCount(4)
   await expect(picker.getByRole('button').first()).toBeFocused()
   await picker.getByRole('button', { name: 'Knight' }).click()

@@ -14,7 +14,6 @@ import type { Side } from '../../chess/types'
 import { saveGame } from '../../db/games'
 import { GameOverDialog, endAnnouncement, type GameEnd } from './GameOver'
 import { GameAnnouncer } from '../../board/GameAnnouncer'
-import { MoveInput } from '../../board/MoveInput'
 import { timeControl } from './timeControl'
 import { TimeControlPicker } from './TimeControlPicker'
 import { ConfirmSheet, Panel, Toggle, toast } from '../../ui/kit'
@@ -203,8 +202,7 @@ export default function PlayLocal() {
         side={
           <Panel className="flex flex-col lg:h-full">
             <GameMoves sans={game.sans} ply={game.ply} onSelect={game.goto} {...numbering} />
-            {!end && <MoveInput fen={liveFen} disabled={!game.atLive} onMove={onMove} className="border-t border-line p-3" />}
-            <GameNav ply={game.ply} goto={game.goto} flip={() => setFlip((f) => !f)} />
+            <GameNav ply={game.ply} goto={game.goto} flip={() => setFlip((f) => !f)} typing={!end ? { fen: liveFen, disabled: !game.atLive, onMove } : undefined} />
             <ActionRow cols={3}>
               {end ? (
                 <EndActions savedId={savedId} onReview={(id) => nav(`/review/${id}`)} onRematch={newGame} onNew={toSetup} />

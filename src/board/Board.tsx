@@ -186,12 +186,13 @@ function BoardView({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [fen, myTurn, queueOn, queue.length])
 
-  // tapping an empty or enemy square with nothing selected, or Escape, cancels the queue
+  // a right-click, tapping an empty or enemy square with nothing selected, or Escape cancels the queue
   useEffect(() => {
     const root = el.current
     if (!root || !queue.length) return
     const down = (e: PointerEvent) => {
       const cg = api.current
+      if (e.button === 2) return setQueue([])
       if (!cg || e.button !== 0 || cg.state.selected) return
       const key = cg.getKeyAtDomPos([e.clientX, e.clientY])
       const piece = key && cg.state.pieces.get(key)

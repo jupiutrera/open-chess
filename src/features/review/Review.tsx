@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useReducer, useRef, useState } from 'react'
-import { useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Chess } from 'chess.js'
 import { CaretLeft, CaretRight, ArrowsDownUp, ChartLineUp, MagnifyingGlass } from '@phosphor-icons/react'
@@ -21,6 +21,7 @@ import { sharedEngine, type PvLine, type Score } from '../../engine/engine'
 import type { GameRow } from '../../db/db'
 import { useSettings } from '../../settings'
 import { BoardScreenSkeleton, Panel, toast } from '../../ui/kit'
+import { NotFound } from '../../ui/NotFound'
 import { botById } from '../play/bots'
 import { BotAvatar } from '../play/BotAvatar'
 import { playerName } from '../play/playerName'
@@ -173,12 +174,14 @@ export default function Review() {
   if (parsed && ply > parsed.moves.length) return <BoardScreenSkeleton />
   if (game === null || !parsed)
     return (
-      <div className="p-6 text-fg-2">
-        {t('review.notFound')}
-        <button className="btn ml-3" onClick={() => nav('/games')}>
-          {t('nav.games')}
-        </button>
-      </div>
+      <NotFound
+        title={t('review.notFound')}
+        action={
+          <Link to="/games" className="btn btn-primary">
+            {t('nav.games')}
+          </Link>
+        }
+      />
     )
 
   const current: MoveReview | undefined = review && ply > 0 ? review.moves[ply - 1] : undefined

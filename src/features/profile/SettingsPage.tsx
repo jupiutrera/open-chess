@@ -25,7 +25,7 @@ export default function SettingsPage() {
                   lang={l}
                   onClick={() => s.set({ lang: l })}
                   aria-pressed={s.lang === l}
-                  className={`min-h-10 rounded-md text-ui font-bold transition-colors duration-150 ${
+                  className={`min-h-11 rounded-md text-ui font-bold ${
                     s.lang === l ? 'bg-raise-2 text-fg ring-2 ring-accent' : 'bg-panel-2 text-fg-2 hover:bg-raise'
                   }`}
                 >
@@ -109,7 +109,7 @@ export default function SettingsPage() {
                       setTimeout(() => play('capture'), 380)
                     }}
                     aria-pressed={s.soundSet === set}
-                    className={`min-h-10 rounded-md text-ui font-bold transition-colors duration-150 ${
+                    className={`min-h-11 rounded-md text-ui font-bold ${
                       s.soundSet === set ? 'bg-raise-2 text-fg ring-2 ring-accent' : 'bg-panel-2 text-fg-2 hover:bg-raise'
                     }`}
                   >

@@ -1,7 +1,8 @@
-import type { ReactNode } from 'react'
+import { useId, useState, type ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
-import { ArrowsDownUp, CaretLeft, CaretRight } from '@phosphor-icons/react'
+import { ArrowsDownUp, CaretLeft, CaretRight, Keyboard } from '@phosphor-icons/react'
 import { MoveList, MoveStrip } from '../../../board/MoveList'
+import { MoveInput, type TypedMove } from '../../../board/MoveInput'
 import type { Quality } from '../../review/classify'
 import { BotAvatar, type Mood } from '../BotAvatar'
 import type { Bot } from '../bots'
@@ -92,20 +93,50 @@ export function GameMoves({
   )
 }
 
-/** Previous, next and flip. */
-export function GameNav({ ply, goto, flip, ordered = false }: { ply: number; goto: (ply: number) => void; flip: () => void; ordered?: boolean }) {
+/** What GameNav needs to take typed moves: the live position (or a parser for variants) and the move handler. */
+export interface Typing {
+  fen?: string
+  parse?: (text: string) => TypedMove | null
+  /** not the user's move: a typed move waits */
+  disabled?: boolean
+  onMove: (from: string, to: string, promotion?: string) => void
+}
+
+/**
+ * Previous, next and flip; with `typing`, the field for typed moves too. From desktop up the field
+ * sits above the row; on phones a "Type a move" button in the row opens it under the row, so the
+ * button stays where it was pressed.
+ */
+export function GameNav({ ply, goto, flip, ordered = false, typing }: { ply: number; goto: (ply: number) => void; flip: () => void; ordered?: boolean; typing?: Typing }) {
   const { t } = useTranslation()
+  const fieldId = useId()
+  const [typingOpen, setTypingOpen] = useState(false)
   return (
-    <div className={cx('flex items-center justify-center gap-1 border-t border-line p-2', ordered && 'max-lg:order-3')}>
-      <button className="btn btn-ghost btn-icon" onClick={() => goto(ply - 1)} aria-label={t('review.prev')}>
-        <CaretLeft size={22} weight="bold" />
-      </button>
-      <button className="btn btn-ghost btn-icon" onClick={() => goto(ply + 1)} aria-label={t('review.next')}>
-        <CaretRight size={22} weight="bold" />
-      </button>
-      <button className="btn btn-ghost btn-icon" onClick={flip} aria-label={t('common.flip')}>
-        <ArrowsDownUp size={22} weight="bold" />
-      </button>
+    <div className={cx('flex flex-col max-lg:flex-col-reverse', ordered && 'max-lg:order-3')}>
+      {typing && <MoveInput {...typing} id={fieldId} open={typingOpen} className="border-t border-line p-3" />}
+      <div className="flex items-center justify-center gap-1 border-t border-line p-2">
+        <button className="btn btn-ghost btn-icon" onClick={() => goto(ply - 1)} aria-label={t('review.prev')}>
+          <CaretLeft size={22} weight="bold" />
+        </button>
+        <button className="btn btn-ghost btn-icon" onClick={() => goto(ply + 1)} aria-label={t('review.next')}>
+          <CaretRight size={22} weight="bold" />
+        </button>
+        <button className="btn btn-ghost btn-icon" onClick={flip} aria-label={t('common.flip')}>
+          <ArrowsDownUp size={22} weight="bold" />
+        </button>
+        {typing && (
+          <button
+            className="btn btn-ghost btn-icon lg:hidden"
+            onClick={() => setTypingOpen((o) => !o)}
+            aria-expanded={typingOpen}
+            aria-controls={fieldId}
+            aria-label={t('play.typeMoveButton')}
+            title={t('play.typeMoveButton')}
+          >
+            <Keyboard size={22} weight="bold" />
+          </button>
+        )}
+      </div>
     </div>
   )
 }

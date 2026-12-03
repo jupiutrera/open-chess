@@ -967,6 +967,19 @@ cg-board square.right {
   border-radius: 0;
   background: radial-gradient(transparent 0%, transparent 78%, rgba(20, 85, 0, 0.35) 80%);
 }
+/* variant boards: queued premoves and their destinations, in the standard board's premove blue */
+.vsq.premove::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(20, 30, 85, 0.35);
+}
+.vdest.premove {
+  background: rgba(20, 30, 85, 0.25);
+}
+.vdest.capture.premove {
+  background: radial-gradient(transparent 0%, transparent 78%, rgba(20, 30, 85, 0.25) 80%);
+}
 .vcoord {
   position: absolute;
   z-index: 1;

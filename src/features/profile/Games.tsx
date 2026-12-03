@@ -2,8 +2,9 @@ import { useDeferredValue, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { db, softDelete } from '../../db/db'
-import { PageHeader, Panel, Segmented, SkeletonRows, toast } from '../../ui/kit'
+import { db, put, softDelete, type GameRow } from '../../db/db'
+import { EmptyState, PageHeader, Panel, Segmented, SkeletonRows, focusPageHeading, toast } from '../../ui/kit'
+import { useUrlRecord } from '../../ui/useUrlState'
 import { DownloadSimple, MagnifyingGlass } from '@phosphor-icons/react'
 import { GameRowItem } from './GameRowItem'
 import { gameMatcher, NO_FILTER, SPEEDS, type GameFilter } from './gameFilter'
@@ -14,9 +15,27 @@ import { saveTextFile } from '../../ui/files'
 
 const PAGE = 50
 
+const URL_DEFAULTS = { source: 'all', result: 'all', color: 'all', speed: 'all', q: '' }
+const URL_ALLOWED = {
+  source: ['all', 'bot', 'imported'],
+  result: ['all', 'win', 'draw', 'loss'],
+  color: ['all', 'w', 'b'],
+  speed: ['all', ...SPEEDS],
+}
+
 export default function Games() {
   const { t } = useTranslation()
-  const [filter, setFilter] = useState<GameFilter>(NO_FILTER)
+  // the filters live in the URL, so Back from a review returns to the same list
+  const [params, setParams] = useUrlRecord(URL_DEFAULTS, URL_ALLOWED)
+  // the search box keeps its own state: URL updates run in a transition and would lag behind typing
+  const [typed, setTyped] = useState(params.q)
+  const filter: GameFilter = {
+    source: params.source as GameFilter['source'],
+    result: params.result as GameFilter['result'],
+    color: params.color as GameFilter['color'],
+    speed: params.speed as GameFilter['speed'],
+    query: typed,
+  }
   const [limit, setLimit] = useState(PAGE)
   // typing shouldn't re-scan the table on every keystroke before React catches up
   const query = useDeferredValue(filter.query)
@@ -27,8 +46,13 @@ export default function Games() {
   )
   const filtered = filter.source !== 'all' || filter.result !== 'all' || filter.color !== 'all' || filter.speed !== 'all' || !!filter.query.trim()
 
-  // the row (PGN, review) is gone for good once deleted, so ask first
-  const remove = (id: string) => window.confirm(t('games.deleteConfirm')) && void softDelete('games', id)
+  // deleted at once; Undo writes the row back with a newer stamp, which also wins over the synced tombstone
+  const remove = async (game: GameRow) => {
+    // the row and its delete button are about to go
+    focusPageHeading()
+    await softDelete('games', game.id)
+    toast(t('games.deleted'), 'info', { undo: () => void put<GameRow>('games', game) })
+  }
 
   // one extra row tells whether there is another page
   const page = useLiveQuery(() => db.games.orderBy('date').reverse().filter(match).limit(limit + 1).toArray(), [match, limit])
@@ -36,7 +60,9 @@ export default function Games() {
   const more = !!page && page.length > limit
 
   const change = (patch: Partial<GameFilter>) => {
-    setFilter((f) => ({ ...f, ...patch }))
+    const { query, ...rest } = patch
+    if (query !== undefined) setTyped(query)
+    setParams(query === undefined ? rest : { ...rest, q: query })
     setLimit(PAGE)
   }
 
@@ -126,27 +152,23 @@ export default function Games() {
         <Panel className="overflow-hidden">
           {games?.length === 0 &&
             (filtered ? (
-              <div className="flex flex-col items-start gap-3 p-5">
-                <p className="text-fg-2">{t('games.noMatch')}</p>
+              <EmptyState text={t('games.noMatch')}>
                 <button className="btn" onClick={() => change(NO_FILTER)}>
                   {t('games.clearFilters')}
                 </button>
-              </div>
+              </EmptyState>
             ) : (
-              <div className="flex flex-col items-start gap-3 p-5">
-                <p className="text-fg-2">{t('games.empty')}</p>
-                <div className="flex gap-2">
-                  <Link to="/play" className="btn btn-primary">
-                    {t('nav.play')}
-                  </Link>
-                  <Link to="/import" className="btn">
-                    {t('nav.import')}
-                  </Link>
-                </div>
-              </div>
+              <EmptyState text={t('games.empty')}>
+                <Link to="/play" className="btn btn-primary">
+                  {t('nav.play')}
+                </Link>
+                <Link to="/import" className="btn">
+                  {t('nav.import')}
+                </Link>
+              </EmptyState>
             ))}
           <div className="divide-y divide-line">
-            {games ? games.map((g) => <GameRowItem key={g.id} game={g} onDelete={() => remove(g.id)} />) : <SkeletonRows count={6} />}
+            {games ? games.map((g) => <GameRowItem key={g.id} game={g} onDelete={() => void remove(g)} />) : <SkeletonRows count={6} />}
           </div>
           {more && (
             <div className="border-t border-line p-3 text-center">
