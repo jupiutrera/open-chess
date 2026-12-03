@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.11.0](https://github.com/jupiutrera/open-chess/compare/v0.10.0...v0.11.0) (2026-12-03)
+
+
+### Features
+
+* Daily goals with a streak and badges, and your last 30 days on the weak spots page ([#70](https://github.com/jupiutrera/open-chess/issues/70)) ([be9b95f](https://github.com/jupiutrera/open-chess/commit/be9b95f92ba7beb0605061caf22cac1f8e5e067e))
+* On Android, a game shared from another app opens in the import screen ([#71](https://github.com/jupiutrera/open-chess/issues/71)) ([7b35920](https://github.com/jupiutrera/open-chess/commit/7b35920a6a68cb31905cff017974c4940596744b))
+* Your own mistakes come back for review after 1, 3, 7, 14 and 30 days ([#69](https://github.com/jupiutrera/open-chess/issues/69)) ([d4ef829](https://github.com/jupiutrera/open-chess/commit/d4ef829ce40e7c2bdf0fbde904ea91b0dd45ee1d))
+
+
+### Bug fixes
+
+* A winning move no longer counts in a mistake puzzle when there was a forced mate ([#68](https://github.com/jupiutrera/open-chess/issues/68)) ([a2ddc4f](https://github.com/jupiutrera/open-chess/commit/a2ddc4fe95ec35eca5708deb9c1d7b6fa6524cc5))
+
+
+### Performance
+
+* The app is ready to work offline a few seconds after the first visit, not a minute ([#64](https://github.com/jupiutrera/open-chess/issues/64)) ([aac2362](https://github.com/jupiutrera/open-chess/commit/aac2362b3a8a008a64462109f15fb017c9393bd2))
+
 ## [0.10.0](https://github.com/jupiutrera/open-chess/compare/v0.9.1...v0.10.0) (2026-12-03)
 
 
