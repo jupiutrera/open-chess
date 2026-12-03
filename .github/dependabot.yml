@@ -11,6 +11,10 @@ updates:
     commit-message:
       prefix: chore(deps)
     open-pull-requests-limit: 5
+    ignore:
+      # the avatar style it draws with (@dicebear/open-peeps) stops at 9 and only accepts core 9
+      - dependency-name: '@dicebear/core'
+        update-types: ['version-update:semver-major']
 
   - package-ecosystem: github-actions
     directory: /
