@@ -16,7 +16,7 @@ The rules library has a package too (`ffish-es6` on npm), but its bindings creat
 - `test.cjs`: plays the engine through UCI in Node.
 - `test-rules.mjs`: asks the rules library for moves and results in Node.
 
-The built files live in `public/fairy/`. The `Fairy engine` workflow rebuilds them on every pull request that touches this folder and fails if the committed files are not byte for byte that build, so what ships is always what this source produces.
+The built files live in `public/fairy/`. The `Fairy engine` workflow rebuilds them on every pull request that touches this folder and fails if the committed files are not byte for byte that build, so what ships is always what this source produces. The build date the compiler writes into the files is fixed in `build.sh` (`SOURCE_DATE_EPOCH`), so the result is the same on any day.
 
 ## Limits of a single thread
 
