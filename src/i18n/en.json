@@ -653,7 +653,16 @@
     "openingTitle": "By opening",
     "noOpenings": "No opening with at least two games yet.",
     "games_one": "{{count}} game",
-    "games_other": "{{count}} games"
+    "games_other": "{{count}} games",
+    "formTitle": "Last 30 days",
+    "formFew": "Not enough games yet",
+    "formBetter": "{{diff}} fewer mistakes per 100 moves than in the 30 days before.",
+    "formWorse": "{{diff}} more mistakes per 100 moves than in the 30 days before.",
+    "formSame": "The same mistake rate as in the 30 days before.",
+    "formNoCompare": "The comparison appears once both periods have at least {{games}} reviewed games.",
+    "formWhite": "With White",
+    "formBlack": "With Black",
+    "formRecord": "{{wins}} won · {{draws}} drawn · {{losses}} lost"
   },
   "clone": {
     "title": "Clones",
@@ -860,5 +869,33 @@
     "ratingNote": "In a variant the rating is approximate: the bots keep their strength, not their openings or their style.",
     "checksGiven": "Checks: {{n}}/3",
     "loadFailed": "The variants' rules could not be loaded."
+  },
+  "goals": {
+    "title": "Daily goals",
+    "intro": "Three small goals a day, counted from the puzzles you solve and the games you play.",
+    "today": "Today",
+    "todayDone": "{{done}} of {{total}} done today",
+    "streak_one": "{{count}} day in a row",
+    "streak_other": "{{count}} days in a row",
+    "streakHelp": "A day counts when you solve a puzzle or finish a game against a bot. Yesterday’s run lasts until the end of today.",
+    "week": "Last 7 days",
+    "dayLabel": "{{date}}: {{done}} of {{total}} goals",
+    "badges": "Badges",
+    "earned": "Earned",
+    "note": "The same puzzle counts once a day. Everything here is worked out from your own history, so it works offline.",
+    "goal": {
+      "puzzles": "Solve {{n}} different puzzles",
+      "mistakes": "Solve {{n}} puzzles from your own mistakes",
+      "games": "Finish a game against a bot"
+    },
+    "badge": {
+      "firstPuzzle": "First puzzle solved",
+      "puzzles25": "25 different puzzles solved",
+      "mistakes2": "2 puzzles from your own mistakes solved",
+      "firstGame": "First game against a bot finished",
+      "games10": "10 games against bots finished",
+      "streak3": "3 days in a row",
+      "streak7": "7 days in a row"
+    }
   }
 }

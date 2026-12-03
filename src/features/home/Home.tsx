@@ -2,12 +2,12 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { DownloadSimple, CaretRight, Target, GithubLogo, SquaresFour } from '@phosphor-icons/react'
+import { DownloadSimple, CaretRight, Target, GithubLogo, SquaresFour, Medal } from '@phosphor-icons/react'
 import { AppIcon, type AppIconName } from '../../ui/AppIcon'
 import { PieceIcon } from '../../board/QualityIcon'
 import { Chess } from 'chess.js'
 import { Board } from '../../board/Board'
-import { Panel, Skeleton, SkeletonRows } from '../../ui/kit'
+import { Panel, Skeleton, SkeletonRows, useNow } from '../../ui/kit'
 import { Logo } from '../../ui/Logo'
 import { db } from '../../db/db'
 import { recentGames } from '../../db/games'
@@ -16,23 +16,21 @@ import { playUci } from '../../chess/util'
 import { GameRowItem } from '../profile/GameRowItem'
 import { playerName } from '../play/playerName'
 import { REPO_URL } from '../../ui/links'
+import { GOAL_IDS, goalProgress } from '../goals/progress'
 
 export function Home() {
   const { t } = useTranslation()
   const games = useLiveQuery(() => recentGames(5), [])
   const rating = useLiveQuery(() => getPuzzleRating(), [])
-  // cards fall due as time passes, not only when the table changes
-  const [now, setNow] = useState(Date.now)
-  useEffect(() => {
-    const tick = () => document.visibilityState === 'visible' && setNow(Date.now())
-    const timer = setInterval(tick, 60_000)
-    document.addEventListener('visibilitychange', tick)
-    return () => {
-      clearInterval(timer)
-      document.removeEventListener('visibilitychange', tick)
-    }
-  }, [])
+  // cards fall due and the day changes as time passes, not only when a table changes
+  const now = useNow()
   const due = useLiveQuery(() => db.repertoire.where('due').below(now).filter((r) => !r.deleted).count(), [now])
+  // only today's rows: the home screen needs the count, not the streak or the badges
+  const goalsMet = useLiveQuery(async () => {
+    const midnight = new Date().setHours(0, 0, 0, 0)
+    const [attempts, played] = await Promise.all([db.puzzleAttempts.where('date').aboveOrEqual(midnight).toArray(), db.games.where('date').aboveOrEqual(midnight).toArray()])
+    return goalProgress(attempts, played).today.met
+  }, [now])
   const [daily, setDaily] = useState<{ p: Puzzle; fen: string; color: 'white' | 'black' } | null>(null)
   const [dailyFailed, setDailyFailed] = useState(false)
 
@@ -110,6 +108,19 @@ export function Home() {
               <div className="min-w-0 flex-1">
                 <div className="text-[17px] font-extrabold">{t('home.training')}</div>
                 <div className="text-[14px] text-fg-2">{t('home.trainingSub')}</div>
+              </div>
+              <CaretRight size={22} className="text-fg-3" />
+            </Panel>
+          </Link>
+
+          <Link to="/goals" className="group">
+            <Panel className="flex items-center gap-4 p-4 transition-colors duration-150 group-hover:bg-raise">
+              <span className="grid h-12 w-12 shrink-0 place-items-center rounded-lg bg-raise text-accent">
+                <Medal size={30} weight="duotone" />
+              </span>
+              <div className="min-w-0 flex-1">
+                <div className="text-[17px] font-extrabold">{t('goals.title')}</div>
+                <div className="tabular text-[14px] text-fg-2">{t('goals.todayDone', { done: goalsMet ?? 0, total: GOAL_IDS.length })}</div>
               </div>
               <CaretRight size={22} className="text-fg-3" />
             </Panel>

@@ -23,6 +23,7 @@ const VariantPlay = lazy(() => import('./features/variants/VariantPlay'))
 const Review = lazy(() => import('./features/review/Review'))
 const PuzzlesHub = lazy(() => import('./features/puzzles/PuzzlesHub'))
 const Training = lazy(() => import('./features/weaknesses/Training'))
+const Goals = lazy(() => import('./features/goals/Goals'))
 const CloneManager = lazy(() => import('./features/clone/CloneManager'))
 const PuzzleRated = lazy(() => import('./features/puzzles/PuzzleRated'))
 const PuzzleRush = lazy(() => import('./features/puzzles/PuzzleRush'))
@@ -101,6 +102,7 @@ export function App() {
             <Route path="review/:id" element={<Review />} />
             <Route path="puzzles" element={<PuzzlesHub />} />
             <Route path="training" element={<Training />} />
+            <Route path="goals" element={<Goals />} />
             <Route path="clones" element={<CloneManager />} />
             <Route path="puzzles/rated" element={<PuzzleRated />} />
             <Route path="puzzles/daily" element={<PuzzleRated daily />} />

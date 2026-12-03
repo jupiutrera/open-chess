@@ -79,9 +79,11 @@ Open Chess junta esas piezas en una sola app, con una interfaz limpia y familiar
 
 **🎯 Cinco ayudas opcionales.** Barra de evaluación, flechas de amenaza, flechas de sugerencia, valoración de cada jugada en directo y líneas del motor. Actívalas antes o durante la partida.
 
-**🧩 Puzzles.** 104.000 puzzles de Lichess con puntuación Glicko-2, 47 temas, puzzle del día, **Sprint de puzzles** (3 min, 5 min y supervivencia), **Racha de problemas** (sin reloj, cada vez más difíciles, un fallo y se acaba) y **puzzles de tus errores**, sacados de tus propias partidas revisadas.
+**🧩 Puzzles.** 104.000 puzzles de Lichess con puntuación Glicko-2, 47 temas, puzzle del día, **Sprint de puzzles** (3 min, 5 min y supervivencia), **Racha de problemas** (sin reloj, cada vez más difíciles, un fallo y se acaba) y **puzzles de tus errores**, sacados de tus propias partidas revisadas, que vuelven para repasarlos a los 1, 3, 7, 14 y 30 días.
 
-**🩺 Tu talón de Aquiles.** Un perfil de los errores de tus partidas revisadas, por fase, tema táctico y apertura, con su tendencia y **una semana de puzzles** dirigida a lo que más fallas.
+**🩺 Tu talón de Aquiles.** Un perfil de los errores de tus partidas revisadas, por fase, tema táctico y apertura, con su tendencia, los últimos 30 días frente a los 30 anteriores, y **una semana de puzzles** dirigida a lo que más fallas.
+
+**🎯 Metas diarias.** Tres metas pequeñas al día (puzzles, puzzles de tus propios errores y una partida contra un bot), una racha de días e **insignias**, todo calculado a partir de tu propio historial, sin conexión.
 
 **📖 Aperturas.** Explorador con 3.865 aperturas con nombre, estadísticas de maestros y Lichess, y un **entrenador de repertorio** con repetición espaciada (SM-2).
 

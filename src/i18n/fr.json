@@ -319,11 +319,11 @@
     "mistakesEmpty": "Pas encore d'erreurs à travailler. Jouez ou importez des parties, analysez-les et les positions ratées apparaîtront ici.",
     "mistakeContext": "Contre {{opponent}} vous avez joué {{san}} ({{quality}}). Trouvez le meilleur coup.",
     "memoryCounts": "{{due}} à revoir · {{fresh}} nouveaux · {{learned}} appris",
-    "memoryHow": "Une position résolue revient après 1, 3, 7, 14 et 30 jours. Une position manquée reste pour aujourd'hui.",
-    "memoryAhead": "Rien à revoir aujourd'hui. Vous pouvez vous entraîner en avance.",
-    "memoryDone": "C'est tout pour aujourd'hui.",
+    "memoryHow": "Une position résolue revient après 1, 3, 7, 14 et 30 jours. Une position manquée reste pour aujourd’hui.",
+    "memoryAhead": "Rien à revoir aujourd’hui. Vous pouvez vous entraîner en avance.",
+    "memoryDone": "C’est tout pour aujourd’hui.",
     "memoryAll": "Tout pratiquer",
-    "memoryAllOn": "Vous pratiquez tout, y compris ce qui n'est pas encore à revoir.",
+    "memoryAllOn": "Vous pratiquez tout, y compris ce qui n’est pas encore à revoir.",
     "memoryToday": "Seulement ceux du jour",
     "seeGame": "Voir la partie",
     "missed": "Problèmes ratés",
@@ -653,7 +653,16 @@
     "openingTitle": "Par ouverture",
     "noOpenings": "Pas encore d’ouverture jouée dans au moins deux parties.",
     "games_one": "{{count}} partie",
-    "games_other": "{{count}} parties"
+    "games_other": "{{count}} parties",
+    "formTitle": "30 derniers jours",
+    "formFew": "Pas encore assez de parties",
+    "formBetter": "{{diff}} erreurs de moins pour 100 coups que les 30 jours précédents.",
+    "formWorse": "{{diff}} erreurs de plus pour 100 coups que les 30 jours précédents.",
+    "formSame": "Le même taux d’erreurs que les 30 jours précédents.",
+    "formNoCompare": "La comparaison apparaît quand les deux périodes comptent au moins {{games}} parties analysées.",
+    "formWhite": "Avec les Blancs",
+    "formBlack": "Avec les Noirs",
+    "formRecord": "{{wins}} gagnées · {{draws}} nulles · {{losses}} perdues"
   },
   "clone": {
     "title": "Clones",
@@ -860,5 +869,33 @@
     "ratingNote": "Dans les variantes, le classement est approximatif : les bots gardent leur force, pas leurs ouvertures ni leur style.",
     "checksGiven": "Échecs : {{n}}/3",
     "loadFailed": "Les règles des variantes n'ont pas pu être chargées."
+  },
+  "goals": {
+    "title": "Objectifs du jour",
+    "intro": "Trois petits objectifs par jour, comptés à partir des problèmes que vous résolvez et des parties que vous jouez.",
+    "today": "Aujourd’hui",
+    "todayDone": "{{done}} sur {{total}} atteints aujourd’hui",
+    "streak_one": "{{count}} jour d’affilée",
+    "streak_other": "{{count}} jours d’affilée",
+    "streakHelp": "Un jour compte quand vous résolvez un problème ou terminez une partie contre un bot. La série d’hier tient jusqu’à la fin de la journée.",
+    "week": "7 derniers jours",
+    "dayLabel": "{{date}} : {{done}} objectifs sur {{total}}",
+    "badges": "Badges",
+    "earned": "Obtenu",
+    "note": "Le même problème compte une fois par jour. Tout est calculé à partir de votre historique, donc cela fonctionne hors ligne.",
+    "goal": {
+      "puzzles": "Résolvez {{n}} problèmes différents",
+      "mistakes": "Résolvez {{n}} problèmes tirés de vos erreurs",
+      "games": "Terminez une partie contre un bot"
+    },
+    "badge": {
+      "firstPuzzle": "Premier problème résolu",
+      "puzzles25": "25 problèmes différents résolus",
+      "mistakes2": "2 problèmes tirés de vos erreurs résolus",
+      "firstGame": "Première partie contre un bot terminée",
+      "games10": "10 parties contre des bots terminées",
+      "streak3": "3 jours d’affilée",
+      "streak7": "7 jours d’affilée"
+    }
   }
 }

@@ -653,7 +653,16 @@
     "openingTitle": "オープニング別",
     "noOpenings": "2局以上指したオープニングはまだありません。",
     "games_one": "{{count}} 局",
-    "games_other": "{{count}} 局"
+    "games_other": "{{count}} 局",
+    "formTitle": "直近 30 日間",
+    "formFew": "まだ対局が足りません",
+    "formBetter": "100手あたりのミスが、その前の 30 日間より {{diff}} 回減りました。",
+    "formWorse": "100手あたりのミスが、その前の 30 日間より {{diff}} 回増えました。",
+    "formSame": "ミスの割合は、その前の 30 日間と同じです。",
+    "formNoCompare": "両方の期間に検討済みの対局が {{games}} 局以上あると、比較が表示されます。",
+    "formWhite": "白番",
+    "formBlack": "黒番",
+    "formRecord": "{{wins}} 勝 · {{draws}} 分 · {{losses}} 敗"
   },
   "clone": {
     "title": "クローン",
@@ -860,5 +869,33 @@
     "ratingNote": "バリアントではレーティングは目安です。ボットの強さはそのままですが、定跡や棋風は引き継ぎません。",
     "checksGiven": "チェック：{{n}}/3",
     "loadFailed": "バリアントのルールを読み込めませんでした。"
+  },
+  "goals": {
+    "title": "今日の目標",
+    "intro": "1日3つの小さな目標。解いたパズルと指した対局から自動で数えます。",
+    "today": "今日",
+    "todayDone": "今日は {{total}} つのうち {{done}} つ達成",
+    "streak_one": "{{count}} 日連続",
+    "streak_other": "{{count}} 日連続",
+    "streakHelp": "パズルを1問解くか、ボットとの対局を1局終えると、その日がカウントされます。昨日までの連続記録は今日の終わりまで有効です。",
+    "week": "直近 7 日間",
+    "dayLabel": "{{date}}：目標 {{total}} つのうち {{done}} つ達成",
+    "badges": "バッジ",
+    "earned": "獲得済み",
+    "note": "同じパズルは1日1回だけ数えます。すべてあなたの履歴から計算するので、オフラインでも使えます。",
+    "goal": {
+      "puzzles": "異なるパズルを {{n}} 問解く",
+      "mistakes": "自分のミスから作られたパズルを {{n}} 問解く",
+      "games": "ボットとの対局を1局終える"
+    },
+    "badge": {
+      "firstPuzzle": "初めてのパズル正解",
+      "puzzles25": "異なるパズルを 25 問正解",
+      "mistakes2": "自分のミスのパズルを 2 問正解",
+      "firstGame": "ボットとの初対局を完了",
+      "games10": "ボットとの対局を 10 局完了",
+      "streak3": "3 日連続",
+      "streak7": "7 日連続"
+    }
   }
 }
