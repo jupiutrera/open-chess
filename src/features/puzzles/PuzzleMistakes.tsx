@@ -8,19 +8,31 @@ import { Panel, Skeleton } from '../../ui/kit'
 import { recordAttempt } from './puzzlesData'
 import { usePuzzle } from './usePuzzle'
 import { StatusBlock } from './PuzzleRated'
-import { isGoodAlternative, mistakePuzzles, type MistakePuzzle } from './mistakes'
+import { forToday, isGoodAlternative, mistakePuzzles, type ScheduledMistake } from './mistakes'
 
-/** Replays the positions where the user went wrong in their reviewed games. */
+/**
+ * Replays the positions where the user went wrong in their reviewed games: the ones due for
+ * review and the new ones by default, all of them on request.
+ */
 export default function PuzzleMistakes() {
   const { t, i18n } = useTranslation()
   const nav = useNavigate()
-  const [list, setList] = useState<MistakePuzzle[] | null>(null)
+  // every puzzle with its schedule, for the counts; `list` is the run being practised
+  const [all, setAll] = useState<ScheduledMistake[] | null>(null)
+  const [list, setList] = useState<ScheduledMistake[] | null>(null)
+  const [everything, setEverything] = useState(false)
   const [i, setI] = useState(0)
   const [key, setKey] = useState(0)
   const recorded = useRef<string | null>(null)
 
   useEffect(() => {
-    void mistakePuzzles().then(setList)
+    void mistakePuzzles().then((items) => {
+      const today = items.filter(forToday)
+      setAll(items)
+      // nothing due: practising ahead beats an empty screen
+      setList(today.length ? today : items)
+      setEverything(!today.length)
+    })
   }, [])
 
   // a fresh object per attempt: usePuzzle restarts when the puzzle changes
@@ -32,11 +44,27 @@ export default function PuzzleMistakes() {
     onDone: (solved) => {
       if (!puzzle || recorded.current === puzzle.id + key) return
       recorded.current = puzzle.id + key
+      // the run in progress keeps its order; only the counts follow the new attempt
       void recordAttempt(puzzle, solved, 'mistakes', false)
+        .then(() => mistakePuzzles())
+        .then(setAll)
     },
   })
   const orientation = pz.solverColor === 'w' ? 'white' : 'black'
   const done = pz.status === 'solved' || pz.status === 'failed'
+  const counts = useMemo(() => {
+    const c = { due: 0, new: 0, upcoming: 0, mastered: 0 }
+    for (const p of all ?? []) c[p.schedule.status]++
+    return c
+  }, [all])
+  const pending = counts.due + counts.new
+  const last = !!list && i + 1 >= list.length
+  const start = (items: ScheduledMistake[], withEverything: boolean) => {
+    setList(items)
+    setEverything(withEverything)
+    setI(0)
+    setKey((k) => k + 1)
+  }
 
   if (list && !list.length)
     return (
@@ -78,7 +106,29 @@ export default function PuzzleMistakes() {
               </span>
             )}
           </div>
-          <div className="flex min-h-[132px] items-center gap-3 p-4">
+          {all && (
+            <div className="border-b border-line px-4 py-1.5 text-[13px]" aria-live="polite">
+              <div className="flex items-center gap-2">
+                <p className="tabular min-w-0 flex-1 font-semibold text-fg-2">{t('puzzles.memoryCounts', { due: counts.due, fresh: counts.new, learned: counts.mastered })}</p>
+                {everything
+                  ? pending > 0 && (
+                      <button className="btn btn-ghost -mr-3 shrink-0 text-[13px] text-accent" onClick={() => start(all.filter(forToday), false)}>
+                        {t('puzzles.memoryToday')}
+                      </button>
+                    )
+                  : (
+                      <button className="btn btn-ghost -mr-3 shrink-0 text-[13px] text-accent" onClick={() => start(all, true)}>
+                        {t('puzzles.memoryAll')}
+                      </button>
+                    )}
+              </div>
+              <p className="pb-1.5 text-fg-3">
+                {everything ? t(pending ? 'puzzles.memoryAllOn' : 'puzzles.memoryAhead') : t(done && last ? 'puzzles.memoryDone' : 'puzzles.memoryHow')}
+              </p>
+            </div>
+          )}
+          {/* shorter on a phone: the review row above must not push the buttons under the tab bar */}
+          <div className="flex min-h-[80px] items-center gap-3 p-4 lg:min-h-[132px]">
             <StatusBlock status={pz.status} color={pz.solverColor} />
           </div>
           {puzzle && (
@@ -89,7 +139,7 @@ export default function PuzzleMistakes() {
           <div className="grid grid-cols-2 gap-2 border-t border-line p-3">
             {done ? (
               <>
-                {list && i + 1 < list.length && (
+                {!last && (
                   <button
                     className="btn btn-primary btn-lg col-span-2"
                     onClick={() => {

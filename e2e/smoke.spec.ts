@@ -135,6 +135,7 @@ const PAGES: [string, RegExp | null][] = [
   ['/league', /^League$/],
   ['/variants', /^Variants$/],
   ['/puzzles/rated', /Rated puzzles/],
+  ['/puzzles/mistakes', /^Your mistakes$/],
   ['/openings', /Openings/],
   ['/lessons', /^Lessons$/],
   ['/lessons/forks', /./],
