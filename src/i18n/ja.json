@@ -547,7 +547,10 @@
     "rateLimited": "リクエストが多すぎます。1分待ってから再試行してください。",
     "alreadyHad_one": "{{count}} 局はインポート済みです",
     "alreadyHad_other": "{{count}} 局はインポート済みです",
-    "importing": "{{total}} 局中 {{done}} 局をインポート中…"
+    "importing": "{{total}} 局中 {{done}} 局をインポート中…",
+    "sharedNote": "他のアプリから共有されました。内容を確認して「PGN をインポート」をタップしてください。",
+    "sharedTooLarge": "共有された内容が大きすぎます。上限は 2 MB です。",
+    "sharedUnreadable": "共有された内容を読み込めませんでした。"
   },
   "profile": {
     "title": "プロフィール",

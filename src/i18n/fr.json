@@ -547,7 +547,10 @@
     "rateLimited": "Trop de requêtes d'affilée. Attendez une minute et réessayez.",
     "alreadyHad_one": "{{count}} partie était déjà importée",
     "alreadyHad_other": "{{count}} parties étaient déjà importées",
-    "importing": "Importation {{done}} sur {{total}}…"
+    "importing": "Importation {{done}} sur {{total}}…",
+    "sharedNote": "Partagé depuis une autre application. Vérifiez-le et touchez « Importer le PGN ».",
+    "sharedTooLarge": "Le contenu partagé est trop volumineux. La limite est de 2 Mo.",
+    "sharedUnreadable": "Impossible de lire le contenu partagé."
   },
   "profile": {
     "title": "Profil",

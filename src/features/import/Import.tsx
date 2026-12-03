@@ -5,6 +5,7 @@ import { MagnifyingGlass, DownloadSimple, CheckCircle, FileArrowUp } from '@phos
 import { PageHeader, Panel, Segmented, Skeleton, toast, useOnline } from '../../ui/kit'
 import { chesscomArchives, chesscomMonth, importPgnText, importRemote, importedIds, lichessGames, NotFoundError, RateLimitError, type RemoteGame } from './sources'
 import { useSettings } from '../../settings'
+import { useSharedPgn } from './shared'
 
 type Source = 'chesscom' | 'lichess' | 'pgn'
 
@@ -34,6 +35,16 @@ export default function Import() {
   const [error, setError] = useState<string | null>(null)
   const [have, setHave] = useState<Set<string>>(new Set())
   const [pgn, setPgn] = useState('')
+  // a game shared from another Android app lands in the PGN box, for the user to check and import
+  const shared = useSharedPgn((s) => s.text)
+  const [fromShare, setFromShare] = useState(false)
+  useEffect(() => {
+    if (shared === null) return
+    setSource('pgn')
+    setPgn(shared)
+    setFromShare(true)
+    useSharedPgn.setState({ text: null })
+  }, [shared])
   /** `until` cursor for the next page of Lichess games */
   const [lichessNext, setLichessNext] = useState<number | undefined>(undefined)
   const [loadingMore, setLoadingMore] = useState(false)
@@ -213,6 +224,7 @@ export default function Import() {
       if (rows.length > existing) toast(t('import.imported', { count: rows.length - existing }), 'success')
       if (existing) toast(t('import.alreadyHad', { count: existing }))
       setPgn('')
+      setFromShare(false)
       if (rows.length === 1) nav(`/review/${rows[0].id}`)
       else nav('/games')
     })
@@ -354,6 +366,11 @@ export default function Import() {
           </>
         ) : (
           <Panel className="p-4">
+            {fromShare && pgn && (
+              <p className="mb-3 text-[14px] text-fg-2" role="status">
+                {t('import.sharedNote')}
+              </p>
+            )}
             <label htmlFor="imp-pgn" className="mb-1.5 block text-[13px] font-bold text-fg-3">
               {t('import.pastePgn')}
             </label>

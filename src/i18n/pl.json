@@ -547,7 +547,10 @@
     "rateLimited": "Zbyt wiele kolejnych żądań. Odczekaj minutę i spróbuj ponownie.",
     "alreadyHad_one": "{{count}} partia była już zaimportowana",
     "alreadyHad_other": "Wcześniej zaimportowanych partii: {{count}}",
-    "importing": "Importowanie {{done}} z {{total}}…"
+    "importing": "Importowanie {{done}} z {{total}}…",
+    "sharedNote": "Udostępnione z innej aplikacji. Sprawdź i dotknij „Importuj PGN”.",
+    "sharedTooLarge": "Udostępniona treść jest za duża. Limit to 2 MB.",
+    "sharedUnreadable": "Nie udało się odczytać udostępnionej treści."
   },
   "profile": {
     "title": "Profil",

@@ -547,7 +547,10 @@
     "rateLimited": "Arka arkaya çok fazla istek. Bir dakika bekleyip tekrar deneyin.",
     "alreadyHad_one": "{{count}} oyun zaten içe aktarılmıştı",
     "alreadyHad_other": "{{count}} oyun zaten içe aktarılmıştı",
-    "importing": "{{total}} oyundan {{done}} tanesi içe aktarılıyor…"
+    "importing": "{{total}} oyundan {{done}} tanesi içe aktarılıyor…",
+    "sharedNote": "Başka bir uygulamadan paylaşıldı. Kontrol edin ve “PGN'i içe aktar”a dokunun.",
+    "sharedTooLarge": "Paylaşılan içerik çok büyük. Sınır 2 MB.",
+    "sharedUnreadable": "Paylaşılan içerik okunamadı."
   },
   "profile": {
     "title": "Profil",

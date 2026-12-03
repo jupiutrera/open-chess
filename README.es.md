@@ -91,7 +91,7 @@ Open Chess junta esas piezas en una sola app, con una interfaz limpia y familiar
 
 **🎓 16 lecciones.** Táctica, mates básicos y finales (la oposición, la regla del cuadrado, Lucena y Philidor), que practicas contra el motor hasta que te salen.
 
-**📥 Importa tus partidas** de chess.com o Lichess con tu nombre de usuario, o pegando un PGN.
+**📥 Importa tus partidas** de chess.com o Lichess con tu nombre de usuario, o pegando un PGN. En Android, el botón **Compartir** de otra aplicación puede enviar una partida o un archivo `.pgn` directamente a la pantalla de importar.
 
 **🎨 A tu gusto.** 9 juegos de piezas, 5 tableros, tema claro, oscuro o el del sistema, 5 juegos de sonidos grabados, flechas de caballo en L y vibración en Android.
 

@@ -547,7 +547,10 @@
     "rateLimited": "Troppe richieste di seguito. Attendi un minuto e riprova.",
     "alreadyHad_one": "{{count}} partita era già importata",
     "alreadyHad_other": "{{count}} partite erano già importate",
-    "importing": "Importazione {{done}} di {{total}}…"
+    "importing": "Importazione {{done}} di {{total}}…",
+    "sharedNote": "Condiviso da un’altra app. Controllalo e tocca «Importa PGN».",
+    "sharedTooLarge": "Il contenuto condiviso è troppo grande. Il limite è 2 MB.",
+    "sharedUnreadable": "Impossibile leggere il contenuto condiviso."
   },
   "profile": {
     "title": "Profilo",

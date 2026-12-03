@@ -91,7 +91,7 @@ Open Chess puts those pieces together in one app with a clean, familiar interfac
 
 **🎓 16 lessons.** Tactics, basic mates and endgames (the opposition, the rule of the square, Lucena and Philidor) that you practise against the engine until they stick.
 
-**📥 Import your games** from chess.com or Lichess by username, or by pasting a PGN.
+**📥 Import your games** from chess.com or Lichess by username, or by pasting a PGN. On Android, another app's **Share** button can send a game or a `.pgn` file straight to the import screen.
 
 **🎨 Your way.** 9 piece sets, 5 boards, light, dark or system theme, 5 recorded sound sets, L-shaped knight arrows and haptics on Android.
 
