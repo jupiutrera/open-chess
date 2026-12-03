@@ -151,7 +151,8 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     // the per-move drift shows on the rating alone
     if (c.reason === 'move') return
     const delta = `${c.to > c.from ? '+' : '−'}${Math.abs(c.to - c.from)}`
-    const piece = c.piece && t(`common.piece.${PIECE_NAMES[c.piece]}`).toLocaleLowerCase()
+    // the app's language, not the device's: Turkish lowercases İ and I its own way
+    const piece = c.piece && t(`common.piece.${PIECE_NAMES[c.piece]}`).toLocaleLowerCase(lang)
     toast(c.reason === 'capture' ? t('play.challengeCapture', { elo: c.to }) : t(`play.challenge_${c.reason}`, { delta, piece }))
   }
 

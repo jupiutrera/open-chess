@@ -93,7 +93,7 @@ Open Chess junta esas piezas en una sola app, con una interfaz limpia y familiar
 
 **🎨 A tu gusto.** 9 juegos de piezas, 5 tableros, tema claro, oscuro o el del sistema, 5 juegos de sonidos grabados, flechas de caballo en L y vibración en Android.
 
-**🌍 En tu idioma.** Español, English, Français, Italiano, 中文 y 日本語, incluidos las lecciones y lo que dicen los bots.
+**🌍 En tu idioma.** Español, English, Français, Italiano, 中文, 日本語 y Polski, incluidos las lecciones y lo que dicen los bots. La interfaz está también en Türkçe.
 
 ## 📸 Capturas
 

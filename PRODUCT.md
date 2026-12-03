@@ -32,7 +32,7 @@ Long, focused sessions; frequent context switches between playing a bot and imme
 
 - No online play between people (explicitly out of scope).
 - Local-first data; optional account to sync between web and phone.
-- Interface in six languages: Spanish (default), English, French, Italian, Chinese and Japanese, lessons and bot lines included.
+- Interface in eight languages: Spanish (default), English, French, Italian, Chinese, Japanese, Polish and Turkish. Lessons and bot lines are translated too, except in Turkish, where they show in English for now.
 - Open data only: Lichess puzzle DB (CC0), lichess chess-openings (CC0), public Lichess explorer/tablebase APIs, public chess.com/Lichess game APIs.
 - chessground is GPL-3.0, so the project is GPL-3.0.
 
