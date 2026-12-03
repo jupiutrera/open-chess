@@ -70,7 +70,8 @@ export async function fetchGames(
   const report = () => progress({ step: 'download', done: out.length, total: MAX_GAMES })
 
   if (opts.source === 'local') {
-    const rows = await db.games.filter((g) => !g.deleted && !!g.userColor && inRange(g.date)).toArray()
+    // variant games are another game: neither their openings nor their PGN (chess.js can't read it) belong in a clone
+    const rows = await db.games.filter((g) => !g.deleted && !g.variant && !!g.userColor && inRange(g.date)).toArray()
     return rows
       .sort((a, b) => b.date - a.date)
       .slice(0, MAX_GAMES)

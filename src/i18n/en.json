@@ -877,6 +877,10 @@
       "royalKnight": "Royal knight"
     },
     "ratingNote": "In a variant the rating is approximate: the bots keep their strength, not their openings or their style.",
+    "inProgress": "{{variant}} in progress against {{name}}",
+    "inProgressLocal": "{{variant}} in progress, two players",
+    "replaceSaved": "You have an unfinished game of {{variant}}. Starting a new one will discard it.",
+    "saved": "Game saved. You can continue it from Variants.",
     "checksGiven": "Checks: {{n}}/3",
     "loadFailed": "The variants' rules could not be loaded."
   },

@@ -877,6 +877,10 @@
       "royalKnight": "Cavalier royal"
     },
     "ratingNote": "Dans les variantes, le classement est approximatif : les bots gardent leur force, pas leurs ouvertures ni leur style.",
+    "inProgress": "Partie de {{variant}} en cours contre {{name}}",
+    "inProgressLocal": "Partie de {{variant}} en cours, à deux joueurs",
+    "replaceSaved": "Vous avez une partie de {{variant}} non terminée. En commencer une autre l'abandonnera.",
+    "saved": "Partie enregistrée. Reprenez-la depuis Variantes.",
     "checksGiven": "Échecs : {{n}}/3",
     "loadFailed": "Les règles des variantes n'ont pas pu être chargées."
   },

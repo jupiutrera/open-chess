@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useReducer, useRef, useState } from 'react'
-import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import { Link, Navigate, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Chess } from 'chess.js'
 import { CaretLeft, CaretRight, ArrowsDownUp, ChartLineUp, MagnifyingGlass } from '@phosphor-icons/react'
@@ -36,6 +36,7 @@ import { Summary } from './Summary'
 import { Coach } from './Coach'
 import { EngineLines } from './EngineLines'
 import { MoveNav, NavButton } from '../analysis/MoveNav'
+import { variantReplayUrl } from '../variants/links'
 
 type Mode = 'summary' | 'moves'
 
@@ -90,9 +91,9 @@ export default function Review() {
   )
   const flip = useCallback(() => setOrientation((o) => (o === 'white' ? 'black' : 'white')), [])
 
-  // analyze when missing
+  // analyze when missing; Stockfish can't review a variant game (it opens in its own replay instead)
   useEffect(() => {
-    if (!game || game.review) return
+    if (!game || game.review || game.variant) return
     const signal = { cancelled: false }
     setProgress({ done: 0, total: 1 })
     setEngineFailed(false)
@@ -111,7 +112,7 @@ export default function Review() {
     }
   }, [game, depth])
 
-  const parsed = useMemo(() => (game ? parseGame(game.pgn) : null), [game])
+  const parsed = useMemo(() => (game && !game.variant ? parseGame(game.pgn) : null), [game])
   const sans = useMemo(() => parsed?.moves.map((m) => m.san) ?? [], [parsed])
   const qualities = useMemo(() => game?.review?.moves.map((m) => m.quality), [game?.review])
   const review = game?.review
@@ -171,6 +172,8 @@ export default function Review() {
   }, [parsed, ply])
 
   if (game === undefined) return <BoardScreenSkeleton />
+  // a variant game's PGN isn't standard chess: its moves are shown on the variant's own board
+  if (game?.variant) return <Navigate to={variantReplayUrl({ id: game.id, variant: game.variant })} replace />
   if (parsed && ply > parsed.moves.length) return <BoardScreenSkeleton />
   if (game === null || !parsed)
     return (

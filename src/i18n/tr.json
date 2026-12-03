@@ -877,6 +877,10 @@
       "royalKnight": "Şah at"
     },
     "ratingNote": "Varyantlarda puan yaklaşıktır: botlar güçlerini korur, açılışlarını ve stillerini değil.",
+    "inProgress": "{{name}} ile devam eden {{variant}} oyunu",
+    "inProgressLocal": "Devam eden iki oyunculu {{variant}} oyunu",
+    "replaceSaved": "Bitmemiş bir {{variant}} oyununuz var. Yeni bir oyuna başlamak bunu iptal eder.",
+    "saved": "Oyun kaydedildi. Varyantlar sekmesinden devam edebilirsiniz.",
     "checksGiven": "Şah: {{n}}/3",
     "loadFailed": "Varyantların kuralları yüklenemedi."
   },

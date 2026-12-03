@@ -3,10 +3,10 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { db, put, type GameRow, type GameSource } from './db'
 import { uid } from '../chess/util'
 import { latestOpening } from '../features/openings/openingsData'
+import { variantPgn } from '../features/variants/pgn'
 
-export interface SaveGameInput {
+interface SaveGameBase {
   source: GameSource
-  chess: Chess
   white: string
   black: string
   whiteElo?: number
@@ -18,24 +18,54 @@ export interface SaveGameInput {
   termination?: string
 }
 
+/** A variant game: chess.js can't hold it, so its moves come as the rules library gave them. */
+export interface VariantRecord {
+  /** catalog id */
+  id: string
+  /** the name Fairy-Stockfish knows it by, for the PGN's Variant header */
+  name: string
+  startFen: string
+  /** UCI */
+  moves: string[]
+  /** Fairy-Stockfish's SAN, for the PGN */
+  sans: string[]
+}
+
+export type SaveGameInput = SaveGameBase & ({ chess: Chess; variant?: undefined } | { variant: VariantRecord; chess?: undefined })
+
+const pgnDate = (date: Date) => `${date.getFullYear()}.${String(date.getMonth() + 1).padStart(2, '0')}.${String(date.getDate()).padStart(2, '0')}`
+
 export async function saveGame(input: SaveGameInput): Promise<GameRow> {
-  const c = input.chess
   const date = new Date()
-  c.setHeader('Event', input.source === 'bot' ? 'Open Chess vs bot' : 'Open Chess')
-  c.setHeader('Site', 'Open Chess')
-  c.setHeader('Date', `${date.getFullYear()}.${String(date.getMonth() + 1).padStart(2, '0')}.${String(date.getDate()).padStart(2, '0')}`)
-  c.setHeader('White', input.white)
-  c.setHeader('Black', input.black)
-  c.setHeader('Result', input.result)
-  if (input.whiteElo) c.setHeader('WhiteElo', String(input.whiteElo))
-  if (input.blackElo) c.setHeader('BlackElo', String(input.blackElo))
-  if (input.timeControl) c.setHeader('TimeControl', input.timeControl)
-  if (input.termination) c.setHeader('Termination', input.termination)
-  const opening = await openingName(c)
+  const headers: [string, string][] = [
+    ['Event', input.source === 'bot' ? 'Open Chess vs bot' : 'Open Chess'],
+    ['Site', 'Open Chess'],
+    ['Date', pgnDate(date)],
+    ['White', input.white],
+    ['Black', input.black],
+    ['Result', input.result],
+  ]
+  if (input.whiteElo) headers.push(['WhiteElo', String(input.whiteElo)])
+  if (input.blackElo) headers.push(['BlackElo', String(input.blackElo)])
+  if (input.timeControl) headers.push(['TimeControl', input.timeControl])
+  if (input.termination) headers.push(['Termination', input.termination])
+  let pgn: string
+  let opening: string | undefined
+  if (input.variant) {
+    const v = input.variant
+    headers.push(['Variant', v.name], ['SetUp', '1'], ['FEN', v.startFen])
+    pgn = variantPgn(headers, v.sans, v.startFen, input.result)
+  } else {
+    const c = input.chess
+    for (const [k, value] of headers) c.setHeader(k, value)
+    // the openings book is standard chess: variant games have none
+    opening = await openingName(c)
+    pgn = c.pgn()
+  }
   const row: Omit<GameRow, 'updatedAt'> = {
     id: uid(),
     source: input.source,
-    pgn: c.pgn(),
+    pgn,
     white: input.white,
     black: input.black,
     whiteElo: input.whiteElo,
@@ -46,6 +76,7 @@ export async function saveGame(input: SaveGameInput): Promise<GameRow> {
     timeControl: input.timeControl,
     date: Date.now(),
     opening,
+    ...(input.variant ? { variant: input.variant.id, moves: input.variant.moves, startFen: input.variant.startFen } : {}),
   }
   return put<GameRow>('games', row)
 }

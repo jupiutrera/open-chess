@@ -877,6 +877,10 @@
       "royalKnight": "Caballo real"
     },
     "ratingNote": "En las variantes la puntuación es aproximada: los bots conservan su fuerza, no sus aperturas ni su estilo.",
+    "inProgress": "Partida de {{variant}} en curso contra {{name}}",
+    "inProgressLocal": "Partida de {{variant}} en curso, dos jugadores",
+    "replaceSaved": "Tienes una partida de {{variant}} sin terminar. Si empiezas otra, se descartará.",
+    "saved": "Partida guardada. Puedes continuarla desde Variantes.",
     "checksGiven": "Jaques: {{n}}/3",
     "loadFailed": "No se han podido cargar las reglas de las variantes."
   },

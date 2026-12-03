@@ -44,6 +44,8 @@ export async function analyzeGame(
   onProgress: (done: number, total: number) => void,
   signal?: { cancelled: boolean },
 ): Promise<GameRow['review'] | null> {
+  // variant games are written in Fairy-Stockfish notation that chess.js can't read
+  if (game.variant) return null
   const parsed = parseGame(game.pgn)
   const engine = sharedEngine()
   await engine.newGame()

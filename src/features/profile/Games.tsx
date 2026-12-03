@@ -41,7 +41,7 @@ export default function Games() {
   const query = useDeferredValue(filter.query)
   const { source, result, color, speed } = filter
   const match = useMemo(
-    () => gameMatcher({ source, result, color, speed, query }, (name, g) => playerName(name, g.source, t)),
+    () => gameMatcher({ source, result, color, speed, query }, (name, g) => playerName(name, g.source, t), (id) => t(`variants.v.${id}.name`)),
     [source, result, color, speed, query, t],
   )
   const filtered = filter.source !== 'all' || filter.result !== 'all' || filter.color !== 'all' || filter.speed !== 'all' || !!filter.query.trim()

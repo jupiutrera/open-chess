@@ -90,6 +90,8 @@ export interface VariantBoardProps {
    * cancels them. Pass it only while the game is live and shown at its last move.
    */
   premoves?: Side
+  /** the engine's suggestion, drawn as an arrow over the user's own drawings */
+  hint?: { from: string; to: string } | null
   /** a small picture of a position: no coordinates */
   preview?: boolean
   className?: string
@@ -145,6 +147,7 @@ export const VariantBoard = memo(function VariantBoard({
   onMove,
   outcome,
   premoves,
+  hint,
   preview = false,
   className = '',
 }: VariantBoardProps) {
@@ -443,7 +446,7 @@ export const VariantBoard = memo(function VariantBoard({
         >
           {squares}
         </div>
-        <Drawings shapes={shapes} drawing={drawing} orientation={orientation} width={width} height={height} />
+        <Drawings shapes={hint ? [{ orig: hint.from, dest: hint.to, brush: 'green' }, ...shapes] : shapes} drawing={drawing} orientation={orientation} width={width} height={height} />
         {outcome && kings && <OutcomeMarks kings={kings} outcome={outcome} orientation={orientation} width={width} height={height} />}
         {asking && promoTo && (
           <PromotionPicker

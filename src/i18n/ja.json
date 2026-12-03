@@ -877,6 +877,10 @@
       "royalKnight": "ロイヤルナイト"
     },
     "ratingNote": "バリアントではレーティングは目安です。ボットの強さはそのままですが、定跡や棋風は引き継ぎません。",
+    "inProgress": "{{name}}との{{variant}}が進行中",
+    "inProgressLocal": "{{variant}}の2人対局が進行中",
+    "replaceSaved": "{{variant}}の対局が途中です。新しく始めると破棄されます。",
+    "saved": "対局を保存しました。「バリアント」から再開できます。",
     "checksGiven": "チェック：{{n}}/3",
     "loadFailed": "バリアントのルールを読み込めませんでした。"
   },

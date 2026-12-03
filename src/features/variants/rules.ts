@@ -102,6 +102,11 @@ export class VariantGame {
     return text ? text.split(' ').flatMap((u) => toVariantMove(u) ?? []) : []
   }
 
+  /** The SAN of a legal move in the live position, as the game would record it. */
+  san(uci: string): string {
+    return this.b.sanMove(uci)
+  }
+
   /** Squares of the royal pieces in check right now. */
   checked(): string[] {
     const text = this.b.checkedPieces()

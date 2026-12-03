@@ -5,14 +5,17 @@ import { PageHeader, Panel } from '../../ui/kit'
 import { FAMILIES, VARIANTS, type Variant } from './catalog'
 import { parsePosition } from './fen'
 import { VariantBoard } from './VariantBoard'
+import { VariantResumeCard, useVariantLive } from './ResumeCard'
 
 export default function VariantsHub() {
   const { t } = useTranslation()
+  const { live, discard } = useVariantLive()
   return (
     <div className="mx-auto max-w-5xl pb-8">
       <PageHeader title={t('variants.title')} back="/play" />
       <div className="grid gap-6 px-4 lg:px-6">
         <p className="-mt-1 max-w-2xl text-fg-2">{t('variants.intro')}</p>
+        {live && <VariantResumeCard live={live} onDiscard={discard} />}
         {FAMILIES.map((family) => (
           <section key={family} aria-labelledby={`family-${family}`}>
             <h2 id={`family-${family}`} className="text-lg font-extrabold">

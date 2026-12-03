@@ -26,7 +26,7 @@ export interface GameFilter {
   result: 'all' | Outcome
   color: 'all' | 'w' | 'b'
   speed: 'all' | Speed
-  /** matched against both players' names and the opening */
+  /** matched against both players' names and the opening (a variant game's variant) */
   query: string
 }
 
@@ -68,7 +68,11 @@ const fold = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCas
  * A predicate for Dexie's `filter`, deleted rows excluded. `shownName` gives a player's name
  * as the list displays it ("Tú" for a stored "You"), so the search finds what is on screen.
  */
-export function gameMatcher(f: GameFilter, shownName: (name: string, g: GameRow) => string = (n) => n): (g: GameRow) => boolean {
+export function gameMatcher(
+  f: GameFilter,
+  shownName: (name: string, g: GameRow) => string = (n) => n,
+  variantName: (id: string) => string = (id) => id,
+): (g: GameRow) => boolean {
   const q = fold(f.query.trim())
   return (g) => {
     if (g.deleted) return false
@@ -78,7 +82,9 @@ export function gameMatcher(f: GameFilter, shownName: (name: string, g: GameRow)
     if (f.color !== 'all' && g.userColor !== f.color) return false
     if (f.result !== 'all' && gameOutcome(g) !== f.result) return false
     if (f.speed !== 'all' && gameSpeed(g.timeControl) !== f.speed) return false
-    if (q && !fold(`${shownName(g.white, g)}\n${shownName(g.black, g)}\n${g.opening ?? ''}`).includes(q)) return false
+    // a variant game is found by its variant, as the list shows it in place of the opening
+    const about = g.variant ? `${g.variant}\n${variantName(g.variant)}` : (g.opening ?? '')
+    if (q && !fold(`${shownName(g.white, g)}\n${shownName(g.black, g)}\n${about}`).includes(q)) return false
     return true
   }
 }

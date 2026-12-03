@@ -1,25 +1,29 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { Trash, CaretRight, Robot, Users, Globe, FileText } from '@phosphor-icons/react'
+import { Trash, CaretRight, Robot, Users, Globe, FileText, SquaresFour } from '@phosphor-icons/react'
 import type { GameRow } from '../../db/db'
 import { TimeAgo } from '../../ui/kit'
 import { useSettings } from '../../settings'
 import { fmtDecimal } from '../../i18n/format'
 import { gameOutcome, userAccuracy } from './gameFilter'
 import { playerName } from '../play/playerName'
+import { variantReplayUrl } from '../variants/links'
 
 const SOURCE_ICON = { bot: Robot, local: Users, chesscom: Globe, lichess: Globe, pgn: FileText }
 
 export function GameRowItem({ game, onDelete }: { game: GameRow; onDelete?: () => void }) {
   const { t } = useTranslation()
   const lang = useSettings((s) => s.lang)
-  const Icon = SOURCE_ICON[game.source]
+  // a variant game opens on its own board; Stockfish's review is for standard chess
+  const Icon = game.variant ? SquaresFour : SOURCE_ICON[game.source]
+  const to = game.variant ? variantReplayUrl({ id: game.id, variant: game.variant }) : `/review/${game.id}`
+  const detail = game.variant ? t(`variants.v.${game.variant}.name`) : game.opening
   const outcome = gameOutcome(game)
   const acc = userAccuracy(game)
   return (
     <div className="flex items-center gap-3 px-4 py-3 transition-colors duration-150 hover:bg-raise/50">
       <Icon size={20} className="shrink-0 text-fg-3" />
-      <Link to={`/review/${game.id}`} className="min-w-0 flex-1">
+      <Link to={to} className="min-w-0 flex-1">
         <div className="truncate font-semibold">
           {playerName(game.white, game.source, t)}
           {game.whiteElo ? <span className="tabular font-normal text-fg-3"> ({game.whiteElo})</span> : null}
@@ -29,7 +33,7 @@ export function GameRowItem({ game, onDelete }: { game: GameRow; onDelete?: () =
         </div>
         <div className="truncate text-sm text-fg-3">
           <TimeAgo ts={game.date} lang={lang} />
-          {game.opening ? ` · ${game.opening}` : ''}
+          {detail ? ` · ${detail}` : ''}
         </div>
       </Link>
       {acc !== null && <span className="tabular hidden text-sm font-semibold text-fg-2 sm:block">{fmtDecimal(acc)}%</span>}

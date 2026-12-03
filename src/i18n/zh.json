@@ -877,6 +877,10 @@
       "royalKnight": "马王"
     },
     "ratingNote": "在变体中等级分只是近似值：机器人保留棋力，但不保留开局和风格。",
+    "inProgress": "与 {{name}} 的{{variant}}对局进行中",
+    "inProgressLocal": "{{variant}}双人对局进行中",
+    "replaceSaved": "你有一局{{variant}}尚未结束。开始新对局将放弃它。",
+    "saved": "对局已保存，可在“变体”中继续。",
     "checksGiven": "将军：{{n}}/3",
     "loadFailed": "无法加载变体规则。"
   },
