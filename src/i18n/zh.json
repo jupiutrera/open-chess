@@ -547,7 +547,10 @@
     "rateLimited": "请求过于频繁，请等待一分钟后重试。",
     "alreadyHad_one": "{{count}} 局此前已导入",
     "alreadyHad_other": "{{count}} 局此前已导入",
-    "importing": "正在导入 {{done}} / {{total}}…"
+    "importing": "正在导入 {{done}} / {{total}}…",
+    "sharedNote": "来自其他应用的分享。确认后点按“导入 PGN”。",
+    "sharedTooLarge": "分享的内容太大，上限为 2 MB。",
+    "sharedUnreadable": "无法读取分享的内容。"
   },
   "profile": {
     "title": "个人资料",

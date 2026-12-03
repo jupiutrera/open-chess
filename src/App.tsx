@@ -2,16 +2,18 @@ import { lazy, useEffect } from 'react'
 import { HashRouter, Route, Routes, useNavigate, useParams } from 'react-router-dom'
 import { App as CapApp } from '@capacitor/app'
 import { Capacitor } from '@capacitor/core'
+import { useTranslation } from 'react-i18next'
 import { StatusBar, Style } from '@capacitor/status-bar'
 import { Layout } from './ui/Layout'
 import { UpdateBanner } from './ui/UpdateBanner'
 import { NotFound } from './ui/NotFound'
 import { requestPersistentStorage } from './ui/files'
-import { Toaster, closeTopOverlay } from './ui/kit'
+import { Toaster, closeTopOverlay, toast } from './ui/kit'
 import { applyDocumentSettings, useResolvedTheme, useSettings } from './settings'
 import { startSync } from './sync/sync'
 import { preloadSounds } from './chess/sounds'
 import { Home } from './features/home/Home'
+import { onShare, useSharedPgn } from './features/import/shared'
 
 const PlayHub = lazy(() => import('./features/play/PlayHub'))
 const PlayBot = lazy(() => import('./features/play/PlayBot'))
@@ -59,6 +61,22 @@ function BackButton() {
   return null
 }
 
+/** A game shared from another Android app opens the import screen with it. */
+function SharedGame() {
+  const nav = useNavigate()
+  const { t } = useTranslation()
+  useEffect(
+    () =>
+      onShare((share) => {
+        if ('error' in share) return void toast(t(share.error === 'tooLarge' ? 'import.sharedTooLarge' : 'import.sharedUnreadable'), 'error')
+        useSharedPgn.setState({ text: share.text })
+        nav('/import')
+      }),
+    [nav, t],
+  )
+  return null
+}
+
 export function App() {
   const theme = useResolvedTheme()
   const board = useSettings((s) => s.board)
@@ -89,6 +107,7 @@ export function App() {
   return (
     <HashRouter>
       <BackButton />
+      <SharedGame />
         <Routes>
           <Route element={<Layout />}>
             <Route index element={<Home />} />

@@ -547,7 +547,10 @@
     "rateLimited": "Too many requests in a row. Wait a minute and try again.",
     "alreadyHad_one": "{{count}} game was already imported",
     "alreadyHad_other": "{{count}} games were already imported",
-    "importing": "Importing {{done}} of {{total}}…"
+    "importing": "Importing {{done}} of {{total}}…",
+    "sharedNote": "Shared from another app. Check it and tap “Import PGN”.",
+    "sharedTooLarge": "What was shared is too large. The limit is 2 MB.",
+    "sharedUnreadable": "What was shared could not be read."
   },
   "profile": {
     "title": "Profile",

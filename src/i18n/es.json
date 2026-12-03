@@ -547,7 +547,10 @@
     "rateLimited": "Demasiadas peticiones seguidas. Espera un minuto y vuelve a intentarlo.",
     "alreadyHad_one": "{{count}} partida ya estaba importada",
     "alreadyHad_other": "{{count}} partidas ya estaban importadas",
-    "importing": "Importando {{done}} de {{total}}…"
+    "importing": "Importando {{done}} de {{total}}…",
+    "sharedNote": "Compartido desde otra aplicación. Revísalo y pulsa «Importar PGN».",
+    "sharedTooLarge": "Lo que se ha compartido es demasiado grande. El límite son 2 MB.",
+    "sharedUnreadable": "No se ha podido leer lo que se ha compartido."
   },
   "profile": {
     "title": "Perfil",
