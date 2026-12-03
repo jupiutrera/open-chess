@@ -125,7 +125,7 @@ export default function Openings() {
                     <button
                       key={s}
                       onClick={() => setSource(s)}
-                      className={`rounded-md px-2.5 py-1 text-[13px] font-bold ${source === s ? 'bg-raise-2 text-fg' : 'text-fg-3 hover:text-fg'}`}
+                      className={`rounded-md px-2.5 py-1 text-sm font-bold ${source === s ? 'bg-raise-2 text-fg' : 'text-fg-3 hover:text-fg'}`}
                     >
                       {s === 'local' ? t('openings.known') : s === 'masters' ? t('openings.masters') : t('openings.lichess')}
                     </button>
@@ -143,7 +143,7 @@ export default function Openings() {
                   ) : (
                     <>
                       {source !== 'local' && (statsError || !online) && (
-                        <p className="px-4 pt-3 text-[13px] text-fg-3">
+                        <p className="px-4 pt-3 text-sm text-fg-3">
                           {!online
                             ? t('openings.offlineStats')
                             : statsError === 'no-token'
@@ -161,7 +161,7 @@ export default function Openings() {
                         </p>
                       )}
                       {named.length === 0 ? (
-                        <p className="px-4 py-3 text-[14px] text-fg-3">{t('openings.noStats')}</p>
+                        <p className="px-4 py-3 text-ui text-fg-3">{t('openings.noStats')}</p>
                       ) : (
                         <ul className="py-1">
                           {named.map((n) => (
@@ -171,7 +171,7 @@ export default function Openings() {
                                 className="flex w-full items-baseline gap-3 px-4 py-2 text-left transition-colors duration-100 hover:bg-raise"
                               >
                                 <span className="w-14 shrink-0 font-bold">{n.san}</span>
-                                <span className="truncate text-[13px] text-fg-2">
+                                <span className="truncate text-sm text-fg-2">
                                   <span className="tabular text-fg-3">{n.opening.eco}</span> {n.opening.name}
                                 </span>
                               </button>
@@ -196,7 +196,7 @@ export default function Openings() {
                   <button className="btn btn-icon" onClick={() => setOrientation((o) => (o === 'w' ? 'b' : 'w'))} aria-label={t('common.flip')}>
                     <ArrowsDownUp size={20} weight="bold" />
                   </button>
-                  <button className="btn btn-primary px-3 text-[14px]" onClick={addToRepertoire} disabled={game.ply === 0}>
+                  <button className="btn btn-primary px-3 text-ui" onClick={addToRepertoire} disabled={game.ply === 0}>
                     <Plus size={18} weight="bold" /> {t('openings.addToRepertoire')}
                   </button>
                 </div>
@@ -228,11 +228,11 @@ function StatsTable({ stats, onPlay }: { stats: ExplorerResult; onPlay: (uci: st
   const { t } = useTranslation()
   const total = (m: { white: number; draws: number; black: number }) => m.white + m.draws + m.black
   const fmt = (n: number) => fmtCompact(n)
-  if (!stats.moves.length) return <p className="px-4 py-3 text-[14px] text-fg-3">{t('openings.noStats')}</p>
+  if (!stats.moves.length) return <p className="px-4 py-3 text-ui text-fg-3">{t('openings.noStats')}</p>
   return (
-    <table className="w-full text-[13px]">
+    <table className="w-full text-sm">
       <thead>
-        <tr className="text-left text-[12px] text-fg-3">
+        <tr className="text-left text-xs text-fg-3">
           <th className="px-3 py-1.5 font-semibold">{t('openings.moves')}</th>
           <th className="px-2 py-1.5 text-right font-semibold">{t('openings.games')}</th>
           <th className="px-3 py-1.5 font-semibold" />
@@ -249,11 +249,11 @@ function StatsTable({ stats, onPlay }: { stats: ExplorerResult; onPlay: (uci: st
               <td className="px-3 py-1.5 font-bold">{m.san}</td>
               <td className="tabular px-2 py-1.5 text-right text-fg-2">{fmt(n)}</td>
               <td className="w-[55%] px-3 py-1.5">
-                <div className="tabular flex h-5 overflow-hidden rounded-sm text-[11px] font-bold leading-5" title={`${w.toFixed(0)}% / ${d.toFixed(0)}% / ${b.toFixed(0)}%`}>
+                <div className="tabular flex h-5 overflow-hidden rounded-sm text-xs font-bold leading-5" title={`${w.toFixed(0)}% / ${d.toFixed(0)}% / ${b.toFixed(0)}%`}>
                   <span className="bg-side-white text-center text-side-white-fg" style={{ width: `${w}%` }}>
                     {w >= 14 ? `${w.toFixed(0)}%` : ''}
                   </span>
-                  <span className="bg-draw text-center text-white" style={{ width: `${d}%` }}>
+                  <span className="bg-side-draw text-center text-white" style={{ width: `${d}%` }}>
                     {d >= 14 ? `${d.toFixed(0)}%` : ''}
                   </span>
                   <span className="bg-side-black text-center text-side-black-fg" style={{ width: `${b}%` }}>
@@ -297,7 +297,7 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
               <PieceIcon piece="k" color={c} size={34} />
               <div className="min-w-0 flex-1">
                 <div className="font-bold">{c === 'w' ? t('openings.repertoireWhite') : t('openings.repertoireBlack')}</div>
-                <div className="tabular text-[13px] text-fg-3">
+                <div className="tabular text-sm text-fg-3">
                   {t('openings.positions', { count: all.length })} · {t('openings.dueCount', { count: due })}
                 </div>
               </div>
@@ -309,13 +309,13 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
         })}
       </div>
       {lines.length === 0 ? (
-        <p className="mt-4 text-[14px] text-fg-2">{t('openings.emptyRepertoire')}</p>
+        <p className="mt-4 text-ui text-fg-2">{t('openings.emptyRepertoire')}</p>
       ) : (
         <ul className="mt-3 divide-y divide-line">
           {lines.map((l) => (
             <li key={`${l.color}${l.line}`} className="flex items-center gap-2 py-2">
               <PieceIcon piece="k" color={l.color} size={18} />
-              <button className="min-w-0 flex-1 truncate text-left text-[13px] text-fg-2 hover:text-fg" onClick={() => onShow(l.line, l.color)}>
+              <button className="min-w-0 flex-1 truncate text-left text-sm text-fg-2 hover:text-fg" onClick={() => onShow(l.line, l.color)}>
                 {l.line}
               </button>
               <button
@@ -347,10 +347,10 @@ function SearchSheet({ open, onClose, onPick }: { open: boolean; onClose: () => 
         {results.map((o) => (
           <li key={o.epd}>
             <button className="w-full rounded-md px-2 py-2 text-left hover:bg-raise" onClick={() => onPick(o)}>
-              <div className="text-[14px] font-semibold">
+              <div className="text-ui font-semibold">
                 <span className="tabular text-fg-3">{o.eco}</span> {o.name}
               </div>
-              <div className="truncate text-[12px] text-fg-3">{o.line}</div>
+              <div className="truncate text-xs text-fg-3">{o.line}</div>
             </button>
           </li>
         ))}

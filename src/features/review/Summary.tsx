@@ -54,14 +54,14 @@ export function Summary({
       <EvalGraph curve={curve} moves={moves} ply={ply} onSelect={onSelect} startFen={startFen} height={72} />
       <div className="mt-4 grid grid-cols-[1fr_auto_auto] items-center gap-x-3 gap-y-2">
         <span />
-        <span className="w-[76px] truncate text-center text-[13px] font-bold">{whiteName}</span>
-        <span className="w-[76px] truncate text-center text-[13px] font-bold">{blackName}</span>
+        <span className="w-[76px] truncate text-center text-sm font-bold">{whiteName}</span>
+        <span className="w-[76px] truncate text-center text-sm font-bold">{blackName}</span>
 
         <span className="font-semibold text-fg-2">{t('review.accuracy')}</span>
-        <span className={`tabular rounded-md bg-side-white py-1.5 text-center text-[20px] font-extrabold text-side-white-fg ${userColor === 'w' ? 'ring-2 ring-accent' : ''}`}>
+        <span className={`tabular rounded-md bg-side-white py-1.5 text-center text-xl font-extrabold text-side-white-fg ${userColor === 'w' ? 'ring-2 ring-accent' : ''}`}>
           {fmtDecimal(accuracy.white)}
         </span>
-        <span className={`tabular rounded-md bg-side-black py-1.5 text-center text-[20px] font-extrabold text-side-black-fg ${userColor === 'b' ? 'ring-2 ring-accent' : ''}`}>
+        <span className={`tabular rounded-md bg-side-black py-1.5 text-center text-xl font-extrabold text-side-black-fg ${userColor === 'b' ? 'ring-2 ring-accent' : ''}`}>
           {fmtDecimal(accuracy.black)}
         </span>
       </div>
@@ -75,28 +75,28 @@ export function Summary({
       {(ratedW || ratedB) && (
         <div className="mt-3 grid grid-cols-[1fr_auto_auto] items-center gap-x-3 border-t border-line pt-3">
           <span className="font-semibold text-fg-2">{t('review.gameRating')}</span>
-          <span className="tabular w-[76px] rounded-md border border-line py-1 text-center text-[17px] font-extrabold">{ratedW ? estimateRating(accuracy.white) : '–'}</span>
-          <span className="tabular w-[76px] rounded-md border border-line py-1 text-center text-[17px] font-extrabold">{ratedB ? estimateRating(accuracy.black) : '–'}</span>
+          <span className="tabular w-[76px] rounded-md border border-line py-1 text-center text-lg font-extrabold">{ratedW ? estimateRating(accuracy.white) : '–'}</span>
+          <span className="tabular w-[76px] rounded-md border border-line py-1 text-center text-lg font-extrabold">{ratedB ? estimateRating(accuracy.black) : '–'}</span>
         </div>
       )}
       {game.opening && (
-        <p className="mt-3 text-[13px] text-fg-3">
+        <p className="mt-3 text-sm text-fg-3">
           {t('review.opening')}: <span className="text-fg-2">{game.opening}</span>
         </p>
       )}
       {keyMoments.length > 0 && (
         <div className="mt-4 border-t border-line pt-3">
-          <h2 className="mb-1.5 text-[13px] font-bold text-fg-3">{t('review.keyMoments')}</h2>
+          <h2 className="mb-1.5 text-sm font-bold text-fg-3">{t('review.keyMoments')}</h2>
           <ul className="grid gap-1">
             {keyMoments.slice(0, 8).map((m) => (
               <li key={m.ply}>
                 <button className="flex w-full items-center gap-2 rounded-md px-2 py-1.5 text-left hover:bg-raise" onClick={() => onSelect(m.ply)}>
                   <QualityIcon quality={m.quality} size={20} />
-                  <span className="tabular w-10 text-[13px] text-fg-3">
+                  <span className="tabular w-10 text-sm text-fg-3">
                     {moveNumberLabel(m.ply, startFen, '...')}
                   </span>
                   <span className="font-bold">{m.san}</span>
-                  <span className="ml-auto truncate text-[13px]" style={{ color: qualityColor(m.quality) }}>
+                  <span className="ml-auto truncate text-sm" style={{ color: qualityColor(m.quality) }}>
                     {t(`review.q.${m.quality}`)}
                   </span>
                 </button>
@@ -129,7 +129,7 @@ function QualityRow({ q, w, b }: { q: Quality; w: number; b: number }) {
   const { t } = useTranslation()
   return (
     <>
-      <span className="text-[14px] font-semibold" style={{ color: qualityColor(q) }}>
+      <span className="text-ui font-semibold" style={{ color: qualityColor(q) }}>
         {t(`review.q.${q}`)}
       </span>
       <span className={`tabular w-[60px] text-center font-bold ${w ? '' : 'text-fg-3'}`}>{w}</span>

@@ -30,7 +30,7 @@ export function TablebasePanel({ fen, onPlay }: { fen: string; onPlay: (uci: str
           ? t('analysis.tb.dtz', { count: Math.abs(d.dtz) })
           : ''
   return (
-    <div className="border-b border-line px-3 py-2 text-[13px]">
+    <div className="border-b border-line px-3 py-2 text-sm">
       <div className="flex items-baseline gap-2">
         <span className="font-bold text-fg-3">{t('analysis.tb.title')}</span>
         {tb === undefined ? (

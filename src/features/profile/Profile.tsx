@@ -109,7 +109,7 @@ export default function Profile() {
           ) : data.history.length > 1 ? (
             <RatingChart points={data.history} lang={lang} />
           ) : (
-            <p className="text-[14px] text-fg-3">{t('profile.noData')}</p>
+            <p className="text-ui text-fg-3">{t('profile.noData')}</p>
           )}
         </Panel>
 
@@ -138,7 +138,7 @@ export default function Profile() {
                   <span className="flex-1 font-semibold">
                     {botName(r.bot, lang)} <span className="tabular font-normal text-fg-3">{r.bot.elo}</span>
                   </span>
-                  <span className="tabular text-[14px]">
+                  <span className="tabular text-ui">
                     <b className="text-accent">{r.w}</b> / <span className="text-fg-2">{r.d}</span> / <b className="text-danger">{r.l}</b>
                   </span>
                 </li>
@@ -155,9 +155,9 @@ export default function Profile() {
                 <li key={o.color + o.name} className="flex items-center gap-3 px-4 py-2.5">
                   <PieceIcon piece="k" color={o.color} size={22} />
                   <span className="min-w-0 flex-1 truncate font-semibold">{o.name}</span>
-                  <span className="tabular w-12 text-right text-[13px] text-fg-3">{t('profile.gamesShort', { count: o.n })}</span>
+                  <span className="tabular w-12 text-right text-sm text-fg-3">{t('profile.gamesShort', { count: o.n })}</span>
                   <span className={`tabular w-14 text-right font-bold ${o.score >= 50 ? 'text-accent' : 'text-danger'}`}>{Math.round(o.score)}%</span>
-                  <span className="tabular hidden w-16 text-right text-[13px] text-fg-2 sm:block">{o.avgAcc !== null ? fmtDecimal(o.avgAcc) : '–'}</span>
+                  <span className="tabular hidden w-16 text-right text-sm text-fg-2 sm:block">{o.avgAcc !== null ? fmtDecimal(o.avgAcc) : '–'}</span>
                 </li>
               ))}
             </ul>
@@ -180,7 +180,7 @@ function ResultRow({ label, r }: { label: string; r: Wdl }) {
   return (
     <li className="flex items-center gap-3 px-4 py-2.5">
       <span className="w-28 shrink-0 truncate font-semibold sm:w-32">{label}</span>
-      <span className="tabular w-12 shrink-0 text-right text-[13px] text-fg-3">{t('profile.gamesShort', { count: n })}</span>
+      <span className="tabular w-12 shrink-0 text-right text-sm text-fg-3">{t('profile.gamesShort', { count: n })}</span>
       <span
         className="flex h-2 min-w-0 flex-1 overflow-hidden rounded-full bg-raise"
         role="img"
@@ -190,7 +190,7 @@ function ResultRow({ label, r }: { label: string; r: Wdl }) {
         <span className="bg-fg-3" style={{ width: pct(r.d) }} />
         <span className="bg-danger" style={{ width: pct(r.l) }} />
       </span>
-      <span className="tabular w-24 shrink-0 text-right text-[14px]" aria-hidden>
+      <span className="tabular w-24 shrink-0 text-right text-ui" aria-hidden>
         <b className="text-accent">{r.w}</b> / <span className="text-fg-2">{r.d}</span> / <b className="text-danger">{r.l}</b>
       </span>
     </li>
@@ -200,8 +200,8 @@ function ResultRow({ label, r }: { label: string; r: Wdl }) {
 function Stat({ label, value }: { label: string; value: number | string | undefined }) {
   return (
     <Panel className="p-4">
-      <div className="text-[12px] font-bold text-fg-3">{label}</div>
-      <div className="tabular mt-1 text-[26px] font-extrabold leading-none">{value ?? <SkeletonText width="2.5ch" />}</div>
+      <div className="text-xs font-bold text-fg-3">{label}</div>
+      <div className="tabular mt-1 text-2xl font-extrabold leading-none">{value ?? <SkeletonText width="2.5ch" />}</div>
     </Panel>
   )
 }
@@ -218,12 +218,12 @@ function SyncPanel({ lang }: { lang: string }) {
         <CloudArrowUp size={22} weight="bold" /> {t('profile.sync')}
       </h2>
       {!syncConfigured ? (
-        <p className="text-[14px] text-fg-3">{t('profile.syncOff')}</p>
+        <p className="text-ui text-fg-3">{t('profile.syncOff')}</p>
       ) : user ? (
         <div className="grid gap-3">
-          <p className="text-[14px] text-fg-2">{t('profile.signedAs', { email: user.email })}</p>
-          <p className="text-[13px] text-fg-3">{t('profile.lastSync', { when: lastSync ? timeAgo(lastSync, lang) : t('profile.never') })}</p>
-          {error && <p className="text-[13px] font-semibold text-danger">{error}</p>}
+          <p className="text-ui text-fg-2">{t('profile.signedAs', { email: user.email })}</p>
+          <p className="text-sm text-fg-3">{t('profile.lastSync', { when: lastSync ? timeAgo(lastSync, lang) : t('profile.never') })}</p>
+          {error && <p className="text-sm font-semibold text-danger">{error}</p>}
           <div className="flex flex-wrap gap-2">
             <button className="btn btn-primary" onClick={() => void syncNow()} disabled={syncing}>
               <ArrowsClockwise size={18} weight="bold" className={syncing ? 'animate-spin' : ''} /> {t('profile.syncNow')}
@@ -247,7 +247,7 @@ function SyncPanel({ lang }: { lang: string }) {
               }
             }}
           >
-            <label htmlFor="sync-email" className="text-[13px] font-bold text-fg-3">
+            <label htmlFor="sync-email" className="text-sm font-bold text-fg-3">
               {t('profile.email')}
             </label>
             <div className="flex gap-2">
@@ -256,7 +256,7 @@ function SyncPanel({ lang }: { lang: string }) {
                 <EnvelopeSimple size={18} weight="bold" /> <span className="hidden sm:inline">{t('profile.sendLink')}</span>
               </button>
             </div>
-            {sent && <p className="text-[13px] text-accent">{t('profile.linkSent')}</p>}
+            {sent && <p className="text-sm text-accent">{t('profile.linkSent')}</p>}
           </form>
           <button className="btn" onClick={() => void signInWithGoogle().catch((e) => toast(String(e.message ?? e), 'error'))}>
             <GoogleLogo size={18} weight="bold" /> {t('profile.google')}

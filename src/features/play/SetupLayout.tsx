@@ -70,11 +70,11 @@ export function SetupLayout({
           <div className="flex shrink-0 items-center gap-3 border-b border-line p-3 lg:gap-4 lg:p-4">
             <BotAvatar bot={bot} size={56} />
             <div className="min-w-0">
-              <div className="text-[18px] font-extrabold lg:text-[20px]">
+              <div className="text-lg font-extrabold lg:text-xl">
                 {botName(bot, lang)} <span className="tabular font-semibold text-fg-3">{bot.elo}</span>
               </div>
-              {tagline && <div className="text-[12px] font-bold uppercase tracking-wide text-accent">{tagline}</div>}
-              <p className="line-clamp-3 text-[14px] leading-snug text-fg-2">{about}</p>
+              {tagline && <div className="text-xs font-bold uppercase tracking-wide text-accent">{tagline}</div>}
+              <p className="line-clamp-3 text-ui leading-snug text-fg-2">{about}</p>
               {extra}
             </div>
           </div>

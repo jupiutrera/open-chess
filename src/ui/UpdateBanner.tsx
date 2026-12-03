@@ -23,7 +23,7 @@ function Banner({ apply }: { apply: () => void }) {
   const { t } = useTranslation()
   return (
     <div
-      className="fixed inset-x-0 top-[calc(8px+var(--inset-top))] z-50 mx-auto flex w-[min(100%-32px,420px)] items-center gap-3 rounded-lg bg-raise-2 px-4 py-2.5 text-[14px] font-semibold shadow-lg"
+      className="fixed inset-x-0 top-[calc(8px+var(--inset-top))] z-(--z-toast) mx-auto flex w-[min(100%-32px,420px)] items-center gap-3 rounded-lg bg-raise-2 px-4 py-2.5 text-ui font-semibold shadow-lg"
     >
       <span className="flex-1">{t('common.updateReady')}</span>
       <button className="btn btn-ghost" onClick={() => useUpdate.setState({ apply: null })}>

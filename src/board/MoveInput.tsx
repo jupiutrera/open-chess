@@ -44,7 +44,7 @@ export function MoveInput({
       </label>
       <input
         id={id}
-        className="field font-mono text-[14px]"
+        className="field font-mono text-ui"
         value={text}
         onChange={(e) => {
           setText(e.target.value)
@@ -61,7 +61,7 @@ export function MoveInput({
         aria-describedby={error ? `${id}-error` : undefined}
       />
       {error && (
-        <p id={`${id}-error`} role="alert" className="mt-1 text-[12px] font-semibold text-danger">
+        <p id={`${id}-error`} role="alert" className="mt-1 text-xs font-semibold text-danger">
           {error}
         </p>
       )}

@@ -292,7 +292,6 @@ Open Chess is **GPL-3.0-or-later** and builds on:
 | Stockfish portrait, [photo of an Atlantic cod](https://commons.wikimedia.org/wiki/File:Gadus_morhua_2.jpg) | NOAA FishWatch | Public domain |
 | "Wood" sounds | [pychess](https://github.com/pychess/pychess) | GPL-3.0 |
 | SFX, Piano, NES and Futuristic sounds | Enigmahack, via [Lichess](https://github.com/lichess-org/lila) | AGPL-3.0+ |
-| [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) icons | Microsoft | MIT |
 | [Phosphor](https://phosphoricons.com) icons | Phosphor | MIT |
 | [Geist](https://vercel.com/font) font | Vercel | OFL-1.1 |
 

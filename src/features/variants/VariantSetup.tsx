@@ -41,7 +41,7 @@ function Setup({ variant }: { variant: Variant }) {
           title={name}
           back="/variants"
           right={
-            <Link to={`/variants/${variant.id}/play?vs=human`} className="btn min-h-9 px-3 text-[14px]" aria-label={t('play.local')} title={t('play.local')}>
+            <Link to={`/variants/${variant.id}/play?vs=human`} className="btn min-h-9 px-3 text-ui" aria-label={t('play.local')} title={t('play.local')}>
               <Users size={18} weight="bold" /> <span className="max-sm:hidden">{t('play.local')}</span>
             </Link>
           }
@@ -64,7 +64,7 @@ function Setup({ variant }: { variant: Variant }) {
       list={
         <>
           <BotGrid selected={selected} onSelect={setSelected} />
-          <p className="px-1 text-[12px] leading-snug text-fg-3">{t('variants.ratingNote')}</p>
+          <p className="px-1 text-xs leading-snug text-fg-3">{t('variants.ratingNote')}</p>
         </>
       }
       footer={

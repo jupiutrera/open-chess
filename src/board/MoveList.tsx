@@ -89,7 +89,7 @@ function MoveListView({ sans, ply, onSelect, qualities, startNumber = 1, blackFi
   }
 
   return (
-    <div ref={box} className={`tabular overflow-y-auto text-[14px] ${className}`}>
+    <div ref={box} className={`tabular overflow-y-auto text-ui ${className}`}>
       {rows.map((r, k) => (
         <div key={r.n} className={`grid grid-cols-[2.6rem_1fr_1fr] items-center gap-1 px-2 py-0.5 ${k % 2 ? 'bg-panel-2/40' : ''}`}>
           <span className="pl-1 text-fg-3">{r.n}.</span>
@@ -114,7 +114,7 @@ function MoveStripView({ sans, ply, onSelect, qualities, startNumber = 1, blackF
   }, [ply, sans.length])
   if (!sans.length) return null
   return (
-    <div ref={box} className={`tabular flex items-center gap-0.5 overflow-x-auto whitespace-nowrap px-2 py-1.5 text-[14px] [scrollbar-width:none] ${className}`}>
+    <div ref={box} className={`tabular flex items-center gap-0.5 overflow-x-auto whitespace-nowrap px-2 py-1.5 text-ui [scrollbar-width:none] ${className}`}>
       {sans.map((san, i) => {
         const q = qualities?.[i]
         const current = ply === i + 1

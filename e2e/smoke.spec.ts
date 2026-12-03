@@ -418,7 +418,7 @@ test('a reviewed game exports as a vertical video', async ({ page }) => {
 
 test('a variant is played on its own board against its own engine', { tag: '@mobile' }, async ({ page }) => {
   await page.goto('/#/play')
-  await page.getByRole('link', { name: 'Variants' }).click()
+  await page.getByRole('link', { name: 'Variants' }).first().click()
   await expect(page.getByRole('heading', { name: 'Variants', level: 1 })).toBeVisible()
   await page.getByTestId('variant-gardner').click()
   // the rival is one of the usual bots, picked by its rating as in standard chess

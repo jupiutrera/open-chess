@@ -305,11 +305,11 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
             {/* on phones the game actions come first, right under the board; the rival's card goes last */}
             <BotCard bot={twoPlayers ? undefined : bot} mood={mood}>
               {!twoPlayers && <BotTitle name={rivalName} elo={bot.elo} />}
-              <h1 tabIndex={-1} className={twoPlayers ? 'font-bold' : 'text-[12px] font-bold uppercase tracking-wide text-accent'}>
+              <h1 tabIndex={-1} className={twoPlayers ? 'font-bold' : 'text-xs font-bold uppercase tracking-wide text-accent'}>
                 {name}
               </h1>
               {/* the rule is what the game is about: let it wrap instead of cutting it off */}
-              <p className="line-clamp-3 text-[13px] text-fg-2">{t(`variants.v.${variant.id}.rule`)}</p>
+              <p className="line-clamp-3 text-sm text-fg-2">{t(`variants.v.${variant.id}.rule`)}</p>
             </BotCard>
             <GameMoves sans={sans} ply={ply} onSelect={goto} startNumber={1} blackFirst={false} ordered />
             <GameNav ply={ply} goto={goto} flip={flip} ordered />
@@ -317,7 +317,7 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
             <ActionRow cols={2} ordered>
               {end ? (
                 <>
-                  <p className="col-span-2 text-center text-[15px] font-bold" role="status">
+                  <p className="col-span-2 text-center text-base font-bold" role="status">
                     {endTitle(end, twoPlayers ? undefined : userColor, t)} <span className="font-normal text-fg-2">{t(`play.by.${end.reason}`)}</span>
                   </p>
                   <button className="btn btn-primary" onClick={rematch}>

@@ -27,14 +27,14 @@ export function GameRowItem({ game, onDelete }: { game: GameRow; onDelete?: () =
           {playerName(game.black, game.source, t)}
           {game.blackElo ? <span className="tabular font-normal text-fg-3"> ({game.blackElo})</span> : null}
         </div>
-        <div className="truncate text-[13px] text-fg-3">
+        <div className="truncate text-sm text-fg-3">
           {timeAgo(game.date, lang)}
           {game.opening ? ` · ${game.opening}` : ''}
         </div>
       </Link>
-      {acc !== null && <span className="tabular hidden text-[13px] font-semibold text-fg-2 sm:block">{fmtDecimal(acc)}%</span>}
+      {acc !== null && <span className="tabular hidden text-sm font-semibold text-fg-2 sm:block">{fmtDecimal(acc)}%</span>}
       <span
-        className={`tabular w-14 rounded px-1.5 py-0.5 text-center text-[13px] font-bold ${
+        className={`tabular w-14 rounded px-1.5 py-0.5 text-center text-sm font-bold ${
           outcome === 'win' ? 'bg-accent/20 text-accent' : outcome === 'loss' ? 'bg-danger/20 text-danger' : 'bg-raise text-fg-2'
         }`}
       >

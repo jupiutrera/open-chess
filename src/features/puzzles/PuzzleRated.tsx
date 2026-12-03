@@ -105,7 +105,7 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
         <Panel className="flex flex-col overflow-hidden">
           <div className="border-b border-line p-4">
             <div className="flex items-center gap-2">
-              <h1 className="text-[17px] font-extrabold">
+              <h1 className="text-lg font-extrabold">
                 {daily ? t('puzzles.daily') : theme ? t(`themes.${theme}`, theme) : t('puzzles.rated')}
               </h1>
               {rating !== null && !daily && (
@@ -127,7 +127,7 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
           </div>
 
           {puzzle && done && (
-            <p className="tabular px-4 pb-3 text-[13px] text-fg-3">
+            <p className="tabular px-4 pb-3 text-sm text-fg-3">
               {t('puzzles.puzzleRating', { rating: puzzle.rating })}
               {' · '}
               {themeList(puzzle.themes, t, 4)}

@@ -14,7 +14,7 @@ export function EvalBar({ score, orientation = 'w', className = '' }: { score?: 
   const shift = flipped ? -(100 - white) : 100 - white
   return (
     <div
-      className={`relative w-6 shrink-0 overflow-hidden rounded-[3px] bg-eval-track ${className}`}
+      className={`relative w-6 shrink-0 overflow-hidden rounded-ui bg-eval-track ${className}`}
       role="meter"
       aria-valuemin={0}
       aria-valuemax={100}
@@ -25,11 +25,11 @@ export function EvalBar({ score, orientation = 'w', className = '' }: { score?: 
         className="absolute inset-0 bg-side-white"
         style={{
           transform: `translateY(${shift}%)`,
-          transition: 'transform 420ms var(--ease-out)',
+          transition: 'transform 250ms var(--ease-out)',
         }}
       />
       <span
-        className={`tabular absolute left-0 right-0 text-center text-[10px] font-bold ${whiteAhead ? 'text-eval-track' : 'text-side-white'}`}
+        className={`tabular absolute left-0 right-0 text-center text-xs font-bold ${whiteAhead ? 'text-eval-track' : 'text-side-white'}`}
         style={whiteAhead !== flipped ? { bottom: 4 } : { top: 4 }}
       >
         {label}
@@ -48,7 +48,7 @@ export function EvalStrip({ score, orientation = 'w' }: { score?: Score; orienta
         className="absolute inset-0 bg-side-white"
         style={{
           transform: `translateX(${flipped ? 100 - white : -(100 - white)}%)`,
-          transition: 'transform 420ms var(--ease-out)',
+          transition: 'transform 250ms var(--ease-out)',
         }}
       />
     </div>

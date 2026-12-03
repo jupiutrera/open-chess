@@ -107,12 +107,12 @@ export default function PlayLocal() {
   if (!started) {
     return (
       <div className="mx-auto max-w-md p-4 lg:p-6">
-        <h1 className="mb-4 text-[24px] font-extrabold">{t('play.local')}</h1>
+        <h1 className="mb-4 text-xl font-extrabold">{t('play.local')}</h1>
         {saved && (
           <Panel className="mb-4 flex items-center gap-3 p-3">
             <div className="min-w-0 flex-1">
               <div className="font-bold">{t('play.localInProgress')}</div>
-              <div className="tabular text-[13px] text-fg-3">{t('play.movesPlayed', { count: Math.ceil(saved.sans.length / 2) })}</div>
+              <div className="tabular text-sm text-fg-3">{t('play.movesPlayed', { count: Math.ceil(saved.sans.length / 2) })}</div>
             </div>
             <button
               className="btn"
@@ -130,7 +130,7 @@ export default function PlayLocal() {
         )}
         <Panel className="space-y-4 p-4">
           <div>
-            <div className="mb-1.5 text-[13px] font-bold text-fg-3">{t('play.time')}</div>
+            <div className="mb-1.5 text-sm font-bold text-fg-3">{t('play.time')}</div>
             <TimeControlPicker value={tcId} onChange={setTcId} />
           </div>
           <Toggle checked={autoFlip} onChange={setAutoFlip} label={t('play.autoFlip')} />

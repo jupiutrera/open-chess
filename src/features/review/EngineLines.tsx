@@ -25,7 +25,7 @@ export function EngineLines({
   onStep: (d: number) => void
 }) {
   const { t } = useTranslation()
-  if (missing) return <p className="border-b border-line px-4 py-2 text-[12px] text-fg-3">{t('review.engineLinesHint')}</p>
+  if (missing) return <p className="border-b border-line px-4 py-2 text-xs text-fg-3">{t('review.engineLinesHint')}</p>
   // game-over positions have nothing to show
   if (!lines?.length) return null
   return (
@@ -38,7 +38,7 @@ export function EngineLines({
           <div key={i} className={open ? 'bg-raise' : ''}>
             <EngineLine score={l.score} sans={sans} open={open} step={step} pressed={open} onClick={() => onPick(i)} />
             {open && sans.length > 0 && (
-              <div className="flex items-center gap-1 pb-1 pl-[76px] pr-2 text-[12px] text-fg-3">
+              <div className="flex items-center gap-1 pb-1 pl-[76px] pr-2 text-xs text-fg-3">
                 <span className="tabular" aria-live="polite">
                   {t('review.lineStep', { n: step, total: sans.length })}
                 </span>

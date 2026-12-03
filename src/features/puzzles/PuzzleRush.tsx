@@ -176,7 +176,7 @@ function RushRun({ mode }: { mode: string }) {
         <Panel className="overflow-hidden">
           <div className="flex items-center gap-2 border-b border-line p-4">
             {streak ? <Fire size={22} weight="fill" className="text-warn" /> : <Lightning size={22} weight="fill" className="text-[#e3742f]" />}
-            <h1 className="text-[17px] font-extrabold">
+            <h1 className="text-lg font-extrabold">
               {streak
                 ? t('puzzles.streakMode')
                 : `${t('puzzles.rush')} · ${mode === 'survival' ? t('puzzles.survival') : mode === '5' ? t('puzzles.rush5') : t('puzzles.rush3')}`}
@@ -199,13 +199,13 @@ function RushRun({ mode }: { mode: string }) {
             <div className="p-4">
               <div className="flex items-center justify-between">
                 <div>
-                  <div className="text-[12px] font-bold text-fg-3">{t('puzzles.score')}</div>
-                  <div key={score} className="pop tabular text-[44px] font-extrabold leading-none">
+                  <div className="text-xs font-bold text-fg-3">{t('puzzles.score')}</div>
+                  <div key={score} className="pop tabular text-display font-extrabold leading-none">
                     {score}
                   </div>
                 </div>
                 {seconds > 0 && (
-                  <div className={`tabular rounded-md px-3 py-1.5 font-mono text-[26px] font-bold ${left < 15000 ? 'bg-danger text-white' : 'bg-panel-2'}`}>
+                  <div className={`tabular rounded-md px-3 py-1.5 font-mono text-2xl font-bold ${left < 15000 ? 'bg-danger text-white' : 'bg-panel-2'}`}>
                     {formatClock(left)}
                   </div>
                 )}
@@ -243,7 +243,7 @@ function RushRun({ mode }: { mode: string }) {
               <div className="flex min-h-[100px] items-center gap-3 p-4">
                 <PuzzleStatus status={rv.status} color={rv.solverColor} />
               </div>
-              <p className="tabular px-4 pb-3 text-[13px] text-fg-3">
+              <p className="tabular px-4 pb-3 text-sm text-fg-3">
                 {t('puzzles.puzzleRating', { rating: reviewing.rating })}
                 {' · '}
                 {themeList(reviewing.themes, t)}
@@ -263,8 +263,8 @@ function RushRun({ mode }: { mode: string }) {
             <>
               <div className="pop p-5 text-center">
                 <Trophy size={40} weight="fill" className="mx-auto text-[#e3742f]" />
-                <div className="mt-2 text-[15px] font-bold text-fg-2">{streak ? t('puzzles.streakOver') : t('puzzles.rushOver')}</div>
-                <div className="tabular text-[56px] font-extrabold leading-tight">{score}</div>
+                <div className="mt-2 text-base font-bold text-fg-2">{streak ? t('puzzles.streakOver') : t('puzzles.rushOver')}</div>
+                <div className="tabular text-display font-extrabold leading-tight">{score}</div>
                 {record ? (
                   <div className="font-bold text-accent">{t('puzzles.newRecord')}</div>
                 ) : (
@@ -283,7 +283,7 @@ function RushRun({ mode }: { mode: string }) {
               </div>
               {missed.length > 0 && (
                 <div className="border-t border-line">
-                  <h2 className="px-4 pt-3 pb-1 text-[13px] font-bold text-fg-3">{t('puzzles.missed')}</h2>
+                  <h2 className="px-4 pt-3 pb-1 text-sm font-bold text-fg-3">{t('puzzles.missed')}</h2>
                   <ul className="divide-y divide-line">
                     {missed.map((p) => (
                       <li key={p.id}>
@@ -292,7 +292,7 @@ function RushRun({ mode }: { mode: string }) {
                           onClick={() => openReview(p)}
                         >
                           <span className="tabular w-12 shrink-0 font-bold">{p.rating}</span>
-                          <span className="min-w-0 flex-1 truncate text-[14px] text-fg-2">
+                          <span className="min-w-0 flex-1 truncate text-ui text-fg-2">
                             {themeList(p.themes, t)}
                           </span>
                           <CaretRight size={18} className="shrink-0 text-fg-3" aria-hidden />

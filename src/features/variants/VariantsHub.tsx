@@ -15,10 +15,10 @@ export default function VariantsHub() {
         <p className="-mt-1 max-w-2xl text-fg-2">{t('variants.intro')}</p>
         {FAMILIES.map((family) => (
           <section key={family} aria-labelledby={`family-${family}`}>
-            <h2 id={`family-${family}`} className="text-[18px] font-extrabold">
+            <h2 id={`family-${family}`} className="text-lg font-extrabold">
               {t(`variants.family.${family}.name`)}
             </h2>
-            <p className="mb-3 text-[14px] text-fg-3">{t(`variants.family.${family}.hint`)}</p>
+            <p className="mb-3 text-ui text-fg-3">{t(`variants.family.${family}.hint`)}</p>
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {VARIANTS.filter((v) => v.family === family).map((v) => (
                 <VariantCard key={v.id} variant={v} />
@@ -46,10 +46,10 @@ function VariantCard({ variant }: { variant: Variant }) {
             {t(`variants.v.${variant.id}.name`)}
           </Link>
         </h3>
-        <div className="tabular text-[12px] text-fg-3">
+        <div className="tabular text-xs text-fg-3">
           {position.width}×{position.height}
         </div>
-        <p className="mt-1 text-[13px] leading-snug text-fg-2">{t(`variants.v.${variant.id}.rule`)}</p>
+        <p className="mt-1 text-sm leading-snug text-fg-2">{t(`variants.v.${variant.id}.rule`)}</p>
       </div>
     </Panel>
   )

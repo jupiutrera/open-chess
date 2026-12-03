@@ -28,7 +28,7 @@ export function ActionButton({
   className?: string
 }) {
   return (
-    <button className={cx('btn min-h-14 flex-col gap-0.5 px-1 py-1.5 text-[11px] font-semibold', className)} onClick={onClick} disabled={disabled} title={label}>
+    <button className={cx('btn min-h-14 flex-col gap-0.5 px-1 py-1.5 text-xs font-semibold', className)} onClick={onClick} disabled={disabled} title={label}>
       {icon}
       <span className="truncate">{label}</span>
     </button>
@@ -115,7 +115,7 @@ export function BotFailedAlert({ onRetry }: { onRetry: () => void }) {
   const { t } = useTranslation()
   return (
     <div className="flex items-center gap-3 border-t border-line p-3 max-lg:order-2" role="alert">
-      <p className="min-w-0 flex-1 text-[13px] text-fg-2">{t('play.botFailed')}</p>
+      <p className="min-w-0 flex-1 text-sm text-fg-2">{t('play.botFailed')}</p>
       <button className="btn shrink-0" onClick={onRetry}>
         {t('common.retry')}
       </button>

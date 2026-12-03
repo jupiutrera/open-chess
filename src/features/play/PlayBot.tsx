@@ -462,7 +462,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
               mood={mood}
               aside={
                 <>
-                  {tc.base > 0 && <span className="tabular shrink-0 text-[13px] text-fg-3">{tc.label}</span>}
+                  {tc.base > 0 && <span className="tabular shrink-0 text-sm text-fg-3">{tc.label}</span>}
                   {!rated && (
                     <button
                       className="btn btn-ghost btn-icon -mr-1 shrink-0"
@@ -478,7 +478,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
             >
               <BotTitle name={name} elo={challenge.elo} dynamic={!!rules?.dynamic} />
               {/* a challenge's rule is what the game is about: let it wrap instead of cutting it off */}
-              <p key={chat?.key} className={`enter text-[13px] text-fg-2 ${bot.challenge ? 'line-clamp-3' : 'truncate'}`} title={chat?.text}>
+              <p key={chat?.key} className={`enter text-sm text-fg-2 ${bot.challenge ? 'line-clamp-3' : 'truncate'}`} title={chat?.text}>
                 {chat?.text ?? localize(bot.bio, lang, `bots.${bot.id}.bio`)}
               </p>
             </BotCard>
@@ -487,7 +487,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
                 {[0, 1, 2].map((i) => {
                   const l = help.lines[i]
                   return (
-                    <div key={i} className="flex items-baseline gap-2 px-3 py-1 text-[13px]">
+                    <div key={i} className="flex items-baseline gap-2 px-3 py-1 text-sm">
                       <ScoreChip score={l?.score} />
                       <span className="truncate text-fg-2">{l ? lineSans[i] : ''}</span>
                     </div>

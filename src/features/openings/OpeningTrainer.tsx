@@ -108,19 +108,19 @@ export default function OpeningTrainer() {
         <Panel className="overflow-hidden">
           <div className="flex items-center gap-2 border-b border-line p-4">
             <Brain size={22} weight="fill" className="text-[var(--q-book)]" />
-            <h1 className="text-[17px] font-extrabold">{side === 'w' ? t('openings.repertoireWhite') : t('openings.repertoireBlack')}</h1>
-            {queue && <span className="tabular ml-auto text-[13px] text-fg-3">{t('openings.dueCount', { count: queue.length })}</span>}
+            <h1 className="text-lg font-extrabold">{side === 'w' ? t('openings.repertoireWhite') : t('openings.repertoireBlack')}</h1>
+            {queue && <span className="tabular ml-auto text-sm text-fg-3">{t('openings.dueCount', { count: queue.length })}</span>}
           </div>
           <div className="min-h-[140px] p-4">
             {queue && !card && (
               <div className="pop">
-                <p className="mb-4 text-[17px] font-bold">{t('openings.allDone')}</p>
+                <p className="mb-4 text-lg font-bold">{t('openings.allDone')}</p>
                 <button className="btn w-full" onClick={() => nav('/openings')}>
                   {t('common.back')}
                 </button>
               </div>
             )}
-            {card && !result && <p className="text-[18px] font-bold">{t('openings.yourMove')}</p>}
+            {card && !result && <p className="text-lg font-bold">{t('openings.yourMove')}</p>}
             {card && result === 'right' && <TrainerStatus size="md" tone="right" title={t('openings.rightRep')} />}
             {card && (result === 'wrong' || result === 'fixed') && (
               <TrainerStatus
@@ -131,7 +131,7 @@ export default function OpeningTrainer() {
                 sub={result === 'wrong' && t('openings.playShown')}
               />
             )}
-            {card && <p className="mt-3 truncate text-[13px] text-fg-3">{card.line}</p>}
+            {card && <p className="mt-3 truncate text-sm text-fg-3">{card.line}</p>}
           </div>
           {(result === 'right' || result === 'fixed') && (
             <div className="border-t border-line p-3">

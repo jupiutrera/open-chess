@@ -57,7 +57,7 @@ export default function League() {
         ) : (
           <LeagueHome league={league} />
         )}
-        <p className="flex gap-2 text-[13px] text-fg-3">
+        <p className="flex gap-2 text-sm text-fg-3">
           <Info size={18} weight="bold" className="shrink-0" />
           {t('league.note')}
         </p>
@@ -70,7 +70,7 @@ function StartPicker() {
   const { t } = useTranslation()
   return (
     <Panel className="flex flex-col gap-3 p-5">
-      <h2 className="text-[20px] font-extrabold">{t('league.startTitle')}</h2>
+      <h2 className="text-xl font-extrabold">{t('league.startTitle')}</h2>
       <p className="text-fg-2">{t('league.startHint')}</p>
       <div className="grid gap-2 sm:grid-cols-2">
         {START_LEVELS.map((l) => (
@@ -113,12 +113,12 @@ function LeagueHome({ league }: { league: LeagueState }) {
     <>
       <Panel className="flex flex-col gap-3 p-4 sm:flex-row sm:items-center">
         <div className="shrink-0">
-          <div className="text-[13px] font-semibold text-fg-3">{t('league.rating')}</div>
-          <div className="tabular text-[40px] font-extrabold leading-none" data-testid="league-rating">
+          <div className="text-sm font-semibold text-fg-3">{t('league.rating')}</div>
+          <div className="tabular text-display font-extrabold leading-none" data-testid="league-rating">
             {rating}
             {isProvisional(league.rating) && <span className="text-fg-3">?</span>}
           </div>
-          <div className="tabular mt-1 text-[13px] text-fg-3">
+          <div className="tabular mt-1 text-sm text-fg-3">
             {isProvisional(league.rating) ? t('league.provisional') : t('league.record', overall)}
           </div>
         </div>
@@ -147,7 +147,7 @@ function RatingLine({ games, rating }: { games: LeagueGame[]; rating: number }) 
     const shown = games.slice(-50)
     return [shown[0]?.before ?? rating, ...shown.map((g) => g.after)]
   }, [games, rating])
-  if (points.length < 3) return <p className="flex-1 text-[14px] text-fg-3 sm:text-right">{t('league.lineEmpty')}</p>
+  if (points.length < 3) return <p className="flex-1 text-ui text-fg-3 sm:text-right">{t('league.lineEmpty')}</p>
   const W = 320
   const H = 72
   const pad = 6
@@ -177,7 +177,7 @@ function RatingLine({ games, rating }: { games: LeagueGame[]; rating: number }) 
         <path d={d} fill="none" stroke="var(--accent)" strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
         <circle cx={x(at)} cy={y(points[at])} r={4.5} fill="var(--accent)" stroke="var(--panel)" strokeWidth={2} />
       </svg>
-      <span className="tabular pointer-events-none absolute right-0 top-0 rounded bg-raise-2 px-1.5 py-0.5 text-[12px] font-semibold">{points[at]}</span>
+      <span className="tabular pointer-events-none absolute right-0 top-0 rounded bg-raise-2 px-1.5 py-0.5 text-xs font-semibold">{points[at]}</span>
     </div>
   )
 }
@@ -204,16 +204,16 @@ function RivalCard({
   const met = vs.w + vs.d + vs.l > 0
   return (
     <Panel className="flex flex-col gap-4 p-4">
-      <h2 className="text-[18px] font-extrabold">{t('league.findTitle')}</h2>
+      <h2 className="text-lg font-extrabold">{t('league.findTitle')}</h2>
       <div key={rival.seed} className="enter flex items-center gap-3">
         <BotAvatar bot={bot} size={64} />
         <div className="min-w-0 flex-1">
-          <div className="text-[18px] font-bold" data-testid="rival-name">
+          <div className="text-lg font-bold" data-testid="rival-name">
             {p.handle} <span className="tabular font-normal text-fg-3">{rival.elo}</span>
           </div>
-          <div className="text-[13px] font-semibold text-accent">{t(`league.style.${p.style}`)}</div>
-          <p className="text-[14px] text-fg-2">{t(`league.bio.${p.style}`)}</p>
-          <p className="tabular text-[13px] text-fg-3">{met ? t('league.vsYou', vs) : t('league.firstMeet')}</p>
+          <div className="text-sm font-semibold text-accent">{t(`league.style.${p.style}`)}</div>
+          <p className="text-ui text-fg-2">{t(`league.bio.${p.style}`)}</p>
+          <p className="tabular text-sm text-fg-3">{met ? t('league.vsYou', vs) : t('league.firstMeet')}</p>
         </div>
       </div>
       <Segmented
@@ -254,7 +254,7 @@ function RecentRivals({ games, rating, onRematch }: { games: LeagueGame[]; ratin
   if (!rivals.length) return null
   return (
     <section>
-      <h2 className="mb-2 text-[18px] font-extrabold">{t('league.recent')}</h2>
+      <h2 className="mb-2 text-lg font-extrabold">{t('league.recent')}</h2>
       <Panel className="divide-y divide-line overflow-hidden">
         {rivals.map((r) => {
           const again = meetAgain(r, rating)
@@ -266,7 +266,7 @@ function RecentRivals({ games, rating, onRematch }: { games: LeagueGame[]; ratin
                 <div className="truncate font-bold">
                   {rivalProfile(r.seed).handle} <span className="tabular font-normal text-fg-3">{again.elo}</span>
                 </div>
-                <div className="tabular text-[13px] text-fg-3">{t('league.vsYou', vs)}</div>
+                <div className="tabular text-sm text-fg-3">{t('league.vsYou', vs)}</div>
               </div>
               {onRematch && (
                 <button className="btn shrink-0" onClick={() => onRematch(r)}>
@@ -286,7 +286,7 @@ function History({ games }: { games: LeagueGame[] }) {
   const last = games.slice(-15).reverse()
   return (
     <section>
-      <h2 className="mb-2 text-[18px] font-extrabold">{t('league.history')}</h2>
+      <h2 className="mb-2 text-lg font-extrabold">{t('league.history')}</h2>
       {!last.length ? (
         <Panel className="p-4 text-fg-2">{t('league.empty')}</Panel>
       ) : (
@@ -296,11 +296,11 @@ function History({ games }: { games: LeagueGame[] }) {
             const label = g.abandoned ? t('league.abandonedTag') : t(g.score === 1 ? 'league.won' : g.score === 0.5 ? 'league.drew' : 'league.lost')
             const row = (
               <>
-                <span className={`w-20 shrink-0 text-[13px] font-semibold ${g.score === 1 ? 'text-accent' : 'text-fg-3'}`}>{label}</span>
+                <span className={`w-20 shrink-0 text-sm font-semibold ${g.score === 1 ? 'text-accent' : 'text-fg-3'}`}>{label}</span>
                 <span className="min-w-0 flex-1 truncate">
                   {g.handle} <span className="tabular text-fg-3">{g.elo}</span>
                 </span>
-                <span className="tabular shrink-0 text-[14px] font-semibold">
+                <span className="tabular shrink-0 text-ui font-semibold">
                   {delta >= 0 ? '+' : '−'}
                   {Math.abs(delta)}
                 </span>

@@ -233,7 +233,7 @@ export default function Import() {
     })
 
   const progress = busy && busy.total > 1 && (
-    <span className="tabular text-[13px] font-semibold text-fg-3" role="status">
+    <span className="tabular text-sm font-semibold text-fg-3" role="status">
       {t('import.importing', { done: busy.done, total: busy.total })}
     </span>
   )
@@ -261,7 +261,7 @@ export default function Import() {
         {source !== 'pgn' ? (
           <>
             <Panel className="p-4">
-              <label htmlFor="imp-user" className="mb-1.5 block text-[13px] font-bold text-fg-3">
+              <label htmlFor="imp-user" className="mb-1.5 block text-sm font-bold text-fg-3">
                 {t('import.username')}
               </label>
               <form
@@ -285,10 +285,10 @@ export default function Import() {
                   <MagnifyingGlass size={20} weight="bold" /> <span className="hidden sm:inline">{t('import.fetch')}</span>
                 </button>
               </form>
-              {error && <p className="mt-2 text-[14px] font-semibold text-danger">{error}</p>}
+              {error && <p className="mt-2 text-ui font-semibold text-danger">{error}</p>}
               {archives.length > 0 && (
                 <div className="mt-3 flex items-center gap-2">
-                  <label htmlFor="imp-month" className="text-[13px] font-bold text-fg-3">
+                  <label htmlFor="imp-month" className="text-sm font-bold text-fg-3">
                     {t('import.month')}
                   </label>
                   <select id="imp-month" className="field max-w-[240px] capitalize" value={month} onChange={(e) => void changeMonth(e.target.value)}>
@@ -313,11 +313,11 @@ export default function Import() {
             {games && !loading && (
               <Panel className="mt-3 overflow-hidden">
                 <div className="flex items-center justify-between border-b border-line px-4 py-2.5">
-                  <span className="tabular text-[14px] font-semibold text-fg-2">{games.length}</span>
+                  <span className="tabular text-ui font-semibold text-fg-2">{games.length}</span>
                   {games.length > 0 && (
                     <div className="flex items-center gap-3">
                       {progress}
-                      <button className="btn btn-ghost -mr-2 min-h-9 text-[14px]" disabled={!!busy} onClick={() => void importAll()}>
+                      <button className="btn btn-ghost -mr-2 min-h-9 text-ui" disabled={!!busy} onClick={() => void importAll()}>
                         <DownloadSimple size={18} weight="bold" /> {t('import.importAll')}
                       </button>
                     </div>
@@ -333,23 +333,23 @@ export default function Import() {
                     return (
                       <li key={g.externalId} className="flex items-center gap-3 px-4 py-3">
                         <div className="min-w-0 flex-1">
-                          <div className="truncate text-[15px] font-semibold">
+                          <div className="truncate text-base font-semibold">
                             {g.white} <span className="tabular font-normal text-fg-3">({g.whiteElo ?? '?'})</span>
                             <span className="font-normal text-fg-3"> {t('games.vs')} </span>
                             {g.black} <span className="tabular font-normal text-fg-3">({g.blackElo ?? '?'})</span>
                           </div>
-                          <div className="tabular text-[13px] text-fg-3">
+                          <div className="tabular text-sm text-fg-3">
                             {new Date(g.date).toLocaleDateString(lang)} {g.timeControl ? `· ${g.timeControl}` : ''}
                           </div>
                         </div>
                         <span
-                          className={`tabular w-12 rounded px-1 py-0.5 text-center text-[13px] font-bold ${
+                          className={`tabular w-12 rounded px-1 py-0.5 text-center text-sm font-bold ${
                             won ? 'bg-accent/20 text-accent' : lost ? 'bg-danger/20 text-danger' : 'bg-raise text-fg-2'
                           }`}
                         >
                           {g.result.replace('1/2-1/2', '½-½')}
                         </span>
-                        <button className="btn min-h-10 px-3 text-[14px]" disabled={!!busy} onClick={() => void review(g)}>
+                        <button className="btn min-h-10 px-3 text-ui" disabled={!!busy} onClick={() => void review(g)}>
                           {have.has(g.externalId) && <CheckCircle size={18} weight="fill" className="text-accent" />}
                           {t('games.review')}
                         </button>
@@ -370,16 +370,16 @@ export default function Import() {
         ) : (
           <Panel className="p-4">
             {fromShare && pgn && (
-              <p className="mb-3 text-[14px] text-fg-2" role="status">
+              <p className="mb-3 text-ui text-fg-2" role="status">
                 {t('import.sharedNote')}
               </p>
             )}
-            <label htmlFor="imp-pgn" className="mb-1.5 block text-[13px] font-bold text-fg-3">
+            <label htmlFor="imp-pgn" className="mb-1.5 block text-sm font-bold text-fg-3">
               {t('import.pastePgn')}
             </label>
             <textarea
               id="imp-pgn"
-              className="field min-h-48 py-2 font-mono text-[13px]"
+              className="field min-h-48 py-2 font-mono text-sm"
               value={pgn}
               onChange={(e) => setPgn(e.target.value)}
               placeholder={'[Event "?"]\n\n1. e4 e5 2. Nf3 Nc6 3. Bb5 a6'}

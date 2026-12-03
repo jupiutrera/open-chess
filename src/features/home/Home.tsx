@@ -49,9 +49,9 @@ export function Home() {
     <div className="mx-auto max-w-6xl px-4 pb-8 pt-4 lg:px-6 lg:pt-6">
       <div className="mb-5 flex items-center gap-3 lg:hidden">
         <Logo size={34} />
-        <span className="text-[21px] font-extrabold tracking-tight">Open Chess</span>
+        <span className="text-xl font-extrabold tracking-tight">Open Chess</span>
       </div>
-      <h1 className="mb-4 text-[24px] font-extrabold tracking-tight lg:text-[28px]">{t('home.greeting')}</h1>
+      <h1 className="mb-4 text-xl font-extrabold tracking-tight lg:text-2xl">{t('home.greeting')}</h1>
 
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_340px]">
         <div className="grid content-start gap-3">
@@ -92,7 +92,7 @@ export function Home() {
           <Panel className="overflow-hidden">
             <div className="flex items-center justify-between border-b border-line px-4 py-3">
               <h2 className="font-extrabold">{t('home.recent')}</h2>
-              <Link to="/games" className="text-[14px] font-semibold text-fg-3 hover:text-fg">
+              <Link to="/games" className="text-ui font-semibold text-fg-3 hover:text-fg">
                 {t('nav.games')}
               </Link>
             </div>
@@ -115,13 +115,13 @@ export function Home() {
               <h2 className="flex items-center gap-2 font-extrabold">
                 <AppIcon name="daily" size={22} /> {t('home.dailyPuzzle')}
               </h2>
-              {daily && <span className="tabular text-[13px] text-fg-3">{daily.p.rating}</span>}
+              {daily && <span className="tabular text-sm text-fg-3">{daily.p.rating}</span>}
             </div>
             <div className="px-3 pb-3">
               {daily ? (
                 <Board fen={daily.fen} orientation={daily.color} />
               ) : dailyFailed ? (
-                <div className="grid aspect-square w-full place-items-center rounded bg-panel-2 p-4 text-center text-[14px] text-fg-3">{t('common.offline')}</div>
+                <div className="grid aspect-square w-full place-items-center rounded bg-panel-2 p-4 text-center text-ui text-fg-3">{t('common.offline')}</div>
               ) : (
                 <Skeleton className="aspect-square w-full rounded" />
               )}
@@ -135,7 +135,7 @@ export function Home() {
             sub={t('variants.short')}
           />
           <LinkRow to="/import" size="compact" icon={<AppIcon name="import" size={28} />} title={t('home.import')} />
-          <p className="px-1 text-[13px] text-fg-3">
+          <p className="px-1 text-sm text-fg-3">
             {t('home.openSource')}{' '}
             <a href={REPO_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 font-semibold text-fg-2 underline underline-offset-2 hover:text-fg">
               <GithubLogo size={15} weight="fill" /> {t('home.star')}
@@ -150,11 +150,11 @@ export function Home() {
 function Tile({ to, icon, title, sub }: { to: string; icon: AppIconName; title: string; sub?: string }) {
   return (
     <LinkCard to={to} className="flex h-full flex-col gap-2 p-4">
-      <span className="grid h-11 w-11 place-items-center transition-transform duration-200 ease-[var(--ease-out)] group-hover:scale-[1.06]">
+      <span className="grid h-11 w-11 place-items-center">
         <AppIcon name={icon} size={40} />
       </span>
-      <div className="text-[16px] font-extrabold leading-tight">{title}</div>
-      {sub && <div className="tabular -mt-1 text-[13px] text-fg-3">{sub}</div>}
+      <div className="text-base font-extrabold leading-tight">{title}</div>
+      {sub && <div className="tabular -mt-1 text-sm text-fg-3">{sub}</div>}
     </LinkCard>
   )
 }

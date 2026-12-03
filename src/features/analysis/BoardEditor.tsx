@@ -89,7 +89,7 @@ export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone
 
   return (
     <div>
-      <p className="mb-3 text-[13px] text-fg-3">{t('analysis.editHelp')}</p>
+      <p className="mb-3 text-sm text-fg-3">{t('analysis.editHelp')}</p>
       <div className="grid aspect-square w-full grid-cols-8 grid-rows-8 overflow-hidden rounded">
         {grid.map((row, r) =>
           row.map((p, f) => (
@@ -135,7 +135,7 @@ export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone
         </button>
       </div>
       <div className="mt-3">
-        <div className="mb-1.5 text-[13px] font-bold text-fg-3">{t('analysis.toMove')}</div>
+        <div className="mb-1.5 text-sm font-bold text-fg-3">{t('analysis.toMove')}</div>
         <Segmented
           value={turn}
           onChange={setTurn}
@@ -146,7 +146,7 @@ export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone
         />
       </div>
       <div className="mt-3">
-        <div className="mb-1.5 text-[13px] font-bold text-fg-3">{t('analysis.castling')}</div>
+        <div className="mb-1.5 text-sm font-bold text-fg-3">{t('analysis.castling')}</div>
         <div className="grid grid-cols-4 gap-1">
           {[
             ['K', 'O-O'],
@@ -157,7 +157,7 @@ export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone
             <button
               key={flag}
               onClick={() => toggleCastle(flag)}
-              className={`flex min-h-9 items-center justify-center gap-1 rounded-md text-[12px] font-bold ${castling.includes(flag) ? 'bg-raise-2 ring-2 ring-accent' : 'bg-panel-2 text-fg-3'}`}
+              className={`flex min-h-9 items-center justify-center gap-1 rounded-md text-xs font-bold ${castling.includes(flag) ? 'bg-raise-2 ring-2 ring-accent' : 'bg-panel-2 text-fg-3'}`}
             >
               <PieceIcon piece="k" color={flag === flag.toUpperCase() ? 'w' : 'b'} size={16} />
               {label}

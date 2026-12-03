@@ -38,7 +38,7 @@ export function TrainerStatus({
         <span>{title}</span>
       </div>
     )
-  const titleClass = strong ? 'text-[20px] font-extrabold' : sub !== undefined ? 'text-[17px] font-bold' : 'text-[18px] font-bold'
+  const titleClass = strong ? 'text-xl font-extrabold' : sub !== undefined ? 'text-lg font-bold' : 'text-lg font-bold'
   return (
     <div className={`${anim}flex items-center gap-3`}>
       <Icon size={ICON[size]} weight="fill" className={color} />
@@ -47,7 +47,7 @@ export function TrainerStatus({
       ) : (
         <div>
           <div className={titleClass}>{title}</div>
-          {sub && <div className="text-[14px] text-fg-3">{sub}</div>}
+          {sub && <div className="text-ui text-fg-3">{sub}</div>}
         </div>
       )}
     </div>
@@ -65,7 +65,7 @@ export function PuzzleStatus({ status, color }: { status: Status; color: 'w' | '
     return (
       <div className="flex items-center gap-3" aria-live="polite">
         <span className="h-10 w-10 animate-spin rounded-full border-4 border-raise border-t-accent motion-reduce:animate-none" aria-hidden />
-        <span className="text-[18px] font-bold">{t('puzzles.checking')}</span>
+        <span className="text-lg font-bold">{t('puzzles.checking')}</span>
       </div>
     )
   if (status === 'correct') return <TrainerStatus key="c" tone="right" title={t('puzzles.keepGoing')} />
@@ -75,8 +75,8 @@ export function PuzzleStatus({ status, color }: { status: Status; color: 'w' | '
         <PieceIcon piece="k" color={color} size={34} />
       </span>
       <div>
-        <div className="text-[18px] font-extrabold">{color === 'w' ? t('puzzles.yourTurn') : t('puzzles.yourTurnBlack')}</div>
-        <div className="text-[14px] text-fg-3">{t('puzzles.findBest')}</div>
+        <div className="text-lg font-extrabold">{color === 'w' ? t('puzzles.yourTurn') : t('puzzles.yourTurnBlack')}</div>
+        <div className="text-ui text-fg-3">{t('puzzles.findBest')}</div>
       </div>
     </div>
   )

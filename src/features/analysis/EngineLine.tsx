@@ -24,7 +24,7 @@ export function EngineLine({
 }) {
   return (
     <button
-      className="flex w-full items-baseline gap-2 px-3 py-1.5 text-left text-[13px] transition-colors duration-100 hover:bg-raise disabled:hover:bg-transparent"
+      className="flex w-full items-baseline gap-2 px-3 py-1.5 text-left text-sm transition-colors duration-100 hover:bg-raise disabled:hover:bg-transparent"
       aria-pressed={pressed}
       disabled={disabled}
       onClick={onClick}

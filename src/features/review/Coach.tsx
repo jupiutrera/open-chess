@@ -45,13 +45,13 @@ export function Coach({
       <div className="flex items-start gap-3">
         <QualityIcon quality={retry === 'right' ? 'best' : retry === 'wrong' ? 'mistake' : move.quality} size={30} />
         <div className="min-w-0 flex-1">
-          <p className="text-[16px] font-bold leading-snug" style={{ color: retry ? undefined : qualityColor(move.quality) }}>
+          <p className="text-base font-bold leading-snug" style={{ color: retry ? undefined : qualityColor(move.quality) }}>
             {text}
           </p>
-          {whyText && <p className="mt-0.5 text-[14px] text-fg">{whyText}</p>}
-          {showBestLine && <p className="mt-0.5 text-[14px] text-fg-2">{t('review.bestWas', { san: move.bestSan })}</p>}
+          {whyText && <p className="mt-0.5 text-ui text-fg">{whyText}</p>}
+          {showBestLine && <p className="mt-0.5 text-ui text-fg-2">{t('review.bestWas', { san: move.bestSan })}</p>}
         </div>
-        <span className="tabular rounded bg-panel-2 px-2 py-1 font-mono text-[13px] font-bold">{formatScore(move.scoreAfter)}</span>
+        <span className="tabular rounded bg-panel-2 px-2 py-1 font-mono text-sm font-bold">{formatScore(move.scoreAfter)}</span>
       </div>
       {showBestLine && (
         <div className="mt-3 grid grid-cols-2 gap-2">

@@ -16,7 +16,7 @@ export function NotFound() {
       <PageHeader title={t('common.notFoundTitle')} />
       <div className="px-4 lg:px-6">
         <Panel className="grid justify-items-start gap-4 p-5">
-          <p className="text-[15px] text-fg-2">{t('common.notFoundBody')}</p>
+          <p className="text-base text-fg-2">{t('common.notFoundBody')}</p>
           <Link to="/" className="btn btn-primary">
             {t('common.goHome')}
           </Link>

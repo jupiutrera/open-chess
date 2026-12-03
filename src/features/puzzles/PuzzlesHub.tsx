@@ -41,7 +41,7 @@ export default function PuzzlesHub() {
           <Panel className="flex items-center gap-4 p-5 transition-colors duration-150 group-hover:bg-raise">
             <AppIcon name="puzzles" size={52} />
             <div className="flex-1">
-              <div className="text-[20px] font-extrabold">{t('puzzles.rated')}</div>
+              <div className="text-xl font-extrabold">{t('puzzles.rated')}</div>
               <div className="tabular text-fg-2">
                 {t('common.rating')}: <b className="text-fg">{rating?.rating ?? <SkeletonText width="4ch" />}</b>
                 {solved !== undefined && (
@@ -65,8 +65,8 @@ export default function PuzzlesHub() {
           <div className="mb-1 flex items-center gap-3">
             <AppIcon name="rush" size={40} />
             <div>
-              <div className="text-[18px] font-extrabold">{t('puzzles.rush')}</div>
-              <div className="text-[13px] text-fg-3">{t('puzzles.rushSub')}</div>
+              <div className="text-lg font-extrabold">{t('puzzles.rush')}</div>
+              <div className="text-sm text-fg-3">{t('puzzles.rushSub')}</div>
             </div>
           </div>
           <div className="mt-3 grid grid-cols-3 gap-2">
@@ -77,8 +77,8 @@ export default function PuzzlesHub() {
             ].map((m) => (
               <Link key={m.mode} to={`/puzzles/rush/${m.mode}`} className="btn h-auto flex-col gap-0.5 py-3">
                 <m.icon size={22} weight="bold" />
-                <span className="text-[14px]">{m.label}</span>
-                <span className="tabular text-[12px] font-semibold text-fg-3">
+                <span className="text-ui">{m.label}</span>
+                <span className="tabular text-xs font-semibold text-fg-3">
                   {t('puzzles.best')}: {rush?.[m.mode] ?? 0}
                 </span>
               </Link>
@@ -92,10 +92,10 @@ export default function PuzzlesHub() {
               <Fire size={36} weight="fill" className="text-warn" />
             </span>
             <div className="flex-1">
-              <div className="text-[18px] font-extrabold">{t('puzzles.streakMode')}</div>
-              <div className="text-[13px] text-fg-3">{t('puzzles.streakSub')}</div>
+              <div className="text-lg font-extrabold">{t('puzzles.streakMode')}</div>
+              <div className="text-sm text-fg-3">{t('puzzles.streakSub')}</div>
             </div>
-            <span className="tabular text-[13px] font-semibold text-fg-3">
+            <span className="tabular text-sm font-semibold text-fg-3">
               {t('puzzles.best')}: {rush?.streak ?? 0}
             </span>
             <CaretRight size={22} className="text-fg-3" />
@@ -106,8 +106,8 @@ export default function PuzzlesHub() {
           <Panel className="flex items-center gap-4 p-5 transition-colors duration-150 group-hover:bg-raise">
             <AppIcon name="analysis" size={40} />
             <div className="flex-1">
-              <div className="text-[18px] font-extrabold">{t('puzzles.mistakes')}</div>
-              <div className="text-[13px] text-fg-3">{t('puzzles.mistakesSub')}</div>
+              <div className="text-lg font-extrabold">{t('puzzles.mistakes')}</div>
+              <div className="text-sm text-fg-3">{t('puzzles.mistakesSub')}</div>
             </div>
             <CaretRight size={22} className="text-fg-3" />
           </Panel>
@@ -116,19 +116,19 @@ export default function PuzzlesHub() {
         <Link to="/puzzles/daily" className="group">
           <Panel className="flex items-center gap-4 p-5 transition-colors duration-150 group-hover:bg-raise">
             <AppIcon name="daily" size={40} />
-            <div className="flex-1 text-[18px] font-extrabold">{t('puzzles.daily')}</div>
+            <div className="flex-1 text-lg font-extrabold">{t('puzzles.daily')}</div>
             <CaretRight size={22} className="text-fg-3" />
           </Panel>
         </Link>
 
         <Panel className="p-5">
-          <h2 className="mb-3 text-[18px] font-extrabold">{t('puzzles.themes')}</h2>
+          <h2 className="mb-3 text-lg font-extrabold">{t('puzzles.themes')}</h2>
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
             {THEMES.map((th) => (
               <Link
                 key={th}
                 to={`/puzzles/rated?theme=${th}`}
-                className="rounded-lg bg-panel-2 px-3 py-3 text-[14px] font-semibold text-fg-2 transition-colors duration-150 hover:bg-raise hover:text-fg"
+                className="rounded-lg bg-panel-2 px-3 py-3 text-ui font-semibold text-fg-2 transition-colors duration-150 hover:bg-raise hover:text-fg"
               >
                 {t(`themes.${th}`, th)}
               </Link>
@@ -138,10 +138,10 @@ export default function PuzzlesHub() {
 
         {recent && recent.length > 0 && (
           <Panel className="p-5">
-            <h2 className="mb-2 text-[18px] font-extrabold">{t('puzzles.history')}</h2>
+            <h2 className="mb-2 text-lg font-extrabold">{t('puzzles.history')}</h2>
             <ul className="divide-y divide-line">
               {recent.slice(0, 12).map((a) => (
-                <li key={a.id} className="tabular flex items-center gap-3 py-2 text-[14px]">
+                <li key={a.id} className="tabular flex items-center gap-3 py-2 text-ui">
                   {a.solved ? (
                     <CheckCircle size={20} weight="fill" className="text-accent" aria-label={t('puzzles.solved')} />
                   ) : (

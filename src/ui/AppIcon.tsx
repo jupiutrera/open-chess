@@ -1,36 +1,46 @@
-import house from '../assets/icons/house.svg'
-import puzzle from '../assets/icons/puzzle_piece.svg'
-import books from '../assets/icons/books.svg'
-import openBook from '../assets/icons/open_book.svg'
-import search from '../assets/icons/magnifying_glass_tilted_left.svg'
-import games from '../assets/icons/card_file_box.svg'
-import inbox from '../assets/icons/inbox_tray.svg'
-import stats from '../assets/icons/bar_chart.svg'
-import gear from '../assets/icons/gear.svg'
-import bolt from '../assets/icons/high_voltage.svg'
-import calendar from '../assets/icons/spiral_calendar.svg'
-import trophy from '../assets/icons/trophy.svg'
-import { PieceIcon } from '../board/PieceIcon'
+import {
+  Archive,
+  CalendarDots,
+  GearSix,
+  GraduationCap,
+  Horse,
+  House,
+  Lightning,
+  MagnifyingGlass,
+  BookOpen,
+  PuzzlePiece,
+  Ranking,
+  SquaresFour,
+  TrayArrowDown,
+  Trophy,
+  UserCircle,
+  type Icon,
+  type IconWeight,
+} from '@phosphor-icons/react'
 
-/** Colour icons: Microsoft Fluent Emoji (Flat, MIT). "play" uses the current piece set's knight. */
+/** Section icons: one Phosphor glyph per section, shared by the navigation and the cards that lead to it. */
 const ICONS = {
-  home: house,
-  puzzles: puzzle,
-  learn: books,
-  openings: openBook,
-  analysis: search,
-  games,
-  import: inbox,
-  profile: stats,
-  settings: gear,
-  rush: bolt,
-  daily: calendar,
-  trophy,
-} as const
+  home: House,
+  play: Horse,
+  league: Ranking,
+  variants: SquaresFour,
+  puzzles: PuzzlePiece,
+  learn: GraduationCap,
+  openings: BookOpen,
+  analysis: MagnifyingGlass,
+  games: Archive,
+  import: TrayArrowDown,
+  profile: UserCircle,
+  settings: GearSix,
+  rush: Lightning,
+  daily: CalendarDots,
+  trophy: Trophy,
+} satisfies Record<string, Icon>
 
-export type AppIconName = keyof typeof ICONS | 'play'
+export type AppIconName = keyof typeof ICONS
 
-export function AppIcon({ name, size = 24, className = '' }: { name: AppIconName; size?: number; className?: string }) {
-  if (name === 'play') return <PieceIcon piece="n" color="w" size={size * 1.12} />
-  return <img src={ICONS[name]} width={size} height={size} alt="" aria-hidden draggable={false} className={`shrink-0 select-none ${className}`} />
+/** `bold` in controls and lists, `fill` for the current navigation item. */
+export function AppIcon({ name, size = 24, weight = 'bold', className = '' }: { name: AppIconName; size?: number; weight?: IconWeight; className?: string }) {
+  const Glyph = ICONS[name]
+  return <Glyph size={size} weight={weight} aria-hidden className={`shrink-0 ${className}`} />
 }

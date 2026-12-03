@@ -21,7 +21,7 @@ export default function Lessons() {
 
   return (
     <div className="mx-auto max-w-5xl pb-8">
-      <PageHeader title={t('lessons.title')} right={<span className="tabular text-[14px] font-semibold text-fg-3">{completed}/{total}</span>} />
+      <PageHeader title={t('lessons.title')} right={<span className="tabular text-ui font-semibold text-fg-3">{completed}/{total}</span>} />
       <div className="px-4 lg:px-6">
         {next && (
           <Link to={`/lessons/${next.id}`} className="group mb-5 block">
@@ -30,8 +30,8 @@ export default function Lessons() {
                 <Board fen={next.steps[0].fen} orientation={fenTurn(next.steps[0].fen)} />
               </div>
               <div>
-                <div className="text-[13px] font-bold text-fg-3">{t(`lessons.category.${next.category}`)}</div>
-                <div className="text-[22px] font-extrabold">{localize(next.title, lang, `lessons.${next.id}.title`)}</div>
+                <div className="text-sm font-bold text-fg-3">{t(`lessons.category.${next.category}`)}</div>
+                <div className="text-xl font-extrabold">{localize(next.title, lang, `lessons.${next.id}.title`)}</div>
                 <p className="mt-1 max-w-[60ch] text-fg-2">{localize(next.intro, lang, `lessons.${next.id}.intro`)}</p>
                 <span className="btn btn-primary mt-3">{completed ? t('lessons.continue') : t('lessons.start')}</span>
               </div>
@@ -40,7 +40,7 @@ export default function Lessons() {
         )}
         {CATEGORIES.map((cat) => (
           <section key={cat} className="mb-5">
-            <h2 className="mb-2 text-[16px] font-extrabold">{t(`lessons.category.${cat}`)}</h2>
+            <h2 className="mb-2 text-base font-extrabold">{t(`lessons.category.${cat}`)}</h2>
             <Panel className="divide-y divide-line overflow-hidden">
               {LESSONS.filter((l) => l.category === cat).map((l) => (
                 <Link key={l.id} to={`/lessons/${l.id}`} className="flex items-center gap-3 px-4 py-3.5 transition-colors duration-150 hover:bg-raise">
@@ -51,9 +51,9 @@ export default function Lessons() {
                   )}
                   <div className="min-w-0 flex-1">
                     <div className="font-bold">{localize(l.title, lang, `lessons.${l.id}.title`)}</div>
-                    <div className="truncate text-[13px] text-fg-3">{localize(l.intro, lang, `lessons.${l.id}.intro`)}</div>
+                    <div className="truncate text-sm text-fg-3">{localize(l.intro, lang, `lessons.${l.id}.intro`)}</div>
                   </div>
-                  <span className="tabular text-[12px] text-fg-3">{l.steps.length}</span>
+                  <span className="tabular text-xs text-fg-3">{l.steps.length}</span>
                   <CaretRight size={18} className="text-fg-3" />
                 </Link>
               ))}

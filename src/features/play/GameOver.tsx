@@ -54,11 +54,11 @@ export function GameOverDialog({
         <span className={`mb-1 grid h-14 w-14 place-items-center rounded-full ${userWon || (!userColor && !draw) ? 'bg-accent text-white' : 'bg-raise-2 text-fg'}`}>
           <Icon size={30} weight="fill" />
         </span>
-        <h2 className="text-[26px] font-extrabold">{title}</h2>
+        <h2 className="text-2xl font-extrabold">{title}</h2>
         <p className="text-fg-2">{t(`play.by.${end.reason}`)}</p>
-        <p className="tabular mt-1 font-mono text-[18px] font-bold text-fg-3">{end.result.replace('1/2', '½')}</p>
+        <p className="tabular mt-1 font-mono text-lg font-bold text-fg-3">{end.result.replace('1/2', '½')}</p>
         {ratingChange && (
-          <p className="tabular mt-1 text-[15px] font-semibold" data-testid="rating-change">
+          <p className="tabular mt-1 text-base font-semibold" data-testid="rating-change">
             {t('league.ratingChange', { before: ratingChange.before, after: ratingChange.after })}{' '}
             <span className={ratingChange.after >= ratingChange.before ? 'text-accent' : 'text-fg-3'}>
               ({ratingChange.after >= ratingChange.before ? '+' : '−'}

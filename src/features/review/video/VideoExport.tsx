@@ -111,7 +111,7 @@ export function VideoExport({
   return (
     <Sheet open={open} onClose={close} title={t('review.video.title')}>
       <div className="space-y-4">
-        <p className="text-[14px] text-fg-2">{t('review.video.intro')}</p>
+        <p className="text-ui text-fg-2">{t('review.video.intro')}</p>
         <Segmented
           label={t('review.video.what')}
           value={mode}
@@ -147,7 +147,7 @@ export function VideoExport({
             >
               <div className="h-full origin-left rounded-full bg-accent" style={{ transform: `scaleX(${progress})` }} />
             </div>
-            <p className="text-[13px] text-fg-3">
+            <p className="text-sm text-fg-3">
               {t('review.video.recording', {
                 percent: Math.round(progress * 100),
               })}

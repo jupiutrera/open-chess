@@ -96,7 +96,7 @@ export default function CloneManager() {
           />
           <div className="grid gap-3 sm:grid-cols-2">
             {source !== 'local' && (
-              <label className="text-[13px] font-semibold text-fg-3">
+              <label className="text-sm font-semibold text-fg-3">
                 {t('import.username')}
                 <input
                   className="field mt-1"
@@ -109,7 +109,7 @@ export default function CloneManager() {
                 />
               </label>
             )}
-            <label className="text-[13px] font-semibold text-fg-3">
+            <label className="text-sm font-semibold text-fg-3">
               {t('clone.period')}
               <select className="field mt-1" value={period} onChange={(e) => setPeriod(e.target.value as ClonePeriod)} disabled={busy}>
                 {PERIODS.map((p) => (
@@ -122,7 +122,7 @@ export default function CloneManager() {
           </div>
           {progress ? (
             <div className="flex flex-wrap items-center gap-3" role="status">
-              <span className="min-w-0 flex-1 text-[14px] text-fg-2">
+              <span className="min-w-0 flex-1 text-ui text-fg-2">
                 {progress.step === 'download' ? t('clone.downloading', { count: progress.done }) : t('clone.analysing', { done: progress.done + 1, total: progress.total })}
               </span>
               <button className="btn" onClick={() => abort.current?.abort()}>
@@ -135,15 +135,15 @@ export default function CloneManager() {
             </button>
           )}
           {error && (
-            <p className="text-[14px] text-danger" role="alert">
+            <p className="text-ui text-danger" role="alert">
               {error}
             </p>
           )}
-          <p className="text-[12px] text-fg-3">{t('clone.note')}</p>
+          <p className="text-xs text-fg-3">{t('clone.note')}</p>
         </Panel>
 
         <section>
-          <h2 className="mb-2 text-[18px] font-extrabold">{t('clone.yours')}</h2>
+          <h2 className="mb-2 text-lg font-extrabold">{t('clone.yours')}</h2>
           {clones && clones.length === 0 ? (
             <Panel className="p-4 text-fg-2">{t('clone.empty')}</Panel>
           ) : (
@@ -207,15 +207,15 @@ function CloneCard({
       <div className="flex items-center gap-3">
         <BotAvatar bot={bot} size={48} />
         <div className="min-w-0 flex-1">
-          <div className="truncate text-[17px] font-extrabold">
+          <div className="truncate text-lg font-extrabold">
             {clone.name} <span className="tabular font-semibold text-fg-3">{clone.elo}</span>
           </div>
-          <div className="text-[13px] text-fg-3">
+          <div className="text-sm text-fg-3">
             {t(`clone.sources.${clone.source}`)} · {t(`clone.periods.${clone.period}`)} · {t('clone.games', { count: clone.games })}
           </div>
         </div>
       </div>
-      <dl className="mt-3 grid gap-1 text-[14px]">
+      <dl className="mt-3 grid gap-1 text-ui">
         {fav.white.length > 0 && <Fact label={t('clone.asWhite')} value={fav.white.join(', ')} />}
         {fav.vsE4.length > 0 && <Fact label={t('clone.vsE4')} value={fav.vsE4.join(', ')} />}
         {fav.vsD4.length > 0 && <Fact label={t('clone.vsD4')} value={fav.vsD4.join(', ')} />}

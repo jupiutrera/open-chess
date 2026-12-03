@@ -27,7 +27,7 @@ export default function Goals() {
 
   return (
     <div className="mx-auto max-w-4xl pb-8">
-      <PageHeader title={t('goals.title')} />
+      <PageHeader title={t('goals.title')} back="/" />
       <div className="grid gap-5 px-4 lg:px-6">
         <p className="text-fg-2">{t('goals.intro')}</p>
         {!progress ? (
@@ -39,8 +39,8 @@ export default function Goals() {
           <>
             <section>
               <div className="mb-2 flex items-center justify-between gap-2">
-                <h2 className="text-[18px] font-extrabold">{t('goals.today')}</h2>
-                <span className={`flex items-center gap-1.5 text-[14px] font-bold ${progress.streak ? 'text-accent' : 'text-fg-3'}`}>
+                <h2 className="text-lg font-extrabold">{t('goals.today')}</h2>
+                <span className={`flex items-center gap-1.5 text-ui font-bold ${progress.streak ? 'text-accent' : 'text-fg-3'}`}>
                   <Fire size={20} weight="fill" aria-hidden="true" />
                   {t('goals.streak', { count: progress.streak })}
                 </span>
@@ -55,7 +55,7 @@ export default function Goals() {
                         {have >= GOALS[id] ? (
                           <CheckCircle size={22} weight="fill" className="shrink-0 text-accent" aria-label={t('training.dayDone')} />
                         ) : (
-                          <span className="tabular shrink-0 text-[13px] text-fg-3">
+                          <span className="tabular shrink-0 text-sm text-fg-3">
                             {have} / {GOALS[id]}
                           </span>
                         )}
@@ -66,17 +66,17 @@ export default function Goals() {
                   )
                 })}
               </Panel>
-              <p className="mt-2 text-[13px] text-fg-3">{t('goals.streakHelp')}</p>
+              <p className="mt-2 text-sm text-fg-3">{t('goals.streakHelp')}</p>
             </section>
 
             <section>
-              <h2 className="mb-2 text-[18px] font-extrabold">{t('goals.week')}</h2>
+              <h2 className="mb-2 text-lg font-extrabold">{t('goals.week')}</h2>
               <Panel className="p-3">
                 <ol className="grid grid-cols-7 gap-1.5">
                   {progress.week.map((d) => (
                     <li key={d.day} className={`flex flex-col items-center gap-2 rounded-lg px-1 py-2.5 ${d.day === progress.today.day ? 'bg-raise' : ''}`}>
                       <span className="sr-only">{t('goals.dayLabel', { date: fullDay.format(d.date), done: d.met, total })}</span>
-                      <span aria-hidden="true" className="text-[12px] font-semibold capitalize text-fg-3">
+                      <span aria-hidden="true" className="text-xs font-semibold capitalize text-fg-3">
                         {weekday.format(d.date)}
                       </span>
                       <span aria-hidden="true" className="flex gap-1">
@@ -91,7 +91,7 @@ export default function Goals() {
             </section>
 
             <section>
-              <h2 className="mb-2 text-[18px] font-extrabold">{t('goals.badges')}</h2>
+              <h2 className="mb-2 text-lg font-extrabold">{t('goals.badges')}</h2>
               <ul className="grid gap-3 sm:grid-cols-2">
                 {progress.badges.map((b) => (
                   <li key={b.id}>
@@ -99,7 +99,7 @@ export default function Goals() {
                       <Medal size={32} weight={b.earned ? 'fill' : 'regular'} className={`shrink-0 ${b.earned ? 'text-accent' : 'text-fg-3'}`} aria-hidden="true" />
                       <span className="min-w-0 flex-1">
                         <span className={`block font-bold ${b.earned ? '' : 'text-fg-2'}`}>{t(`goals.badge.${b.id}`)}</span>
-                        <span className="tabular block text-[13px] text-fg-3">{b.earned ? t('goals.earned') : `${b.have} / ${b.need}`}</span>
+                        <span className="tabular block text-sm text-fg-3">{b.earned ? t('goals.earned') : `${b.have} / ${b.need}`}</span>
                       </span>
                     </Panel>
                   </li>
@@ -107,7 +107,7 @@ export default function Goals() {
               </ul>
             </section>
 
-            <p className="text-[13px] text-fg-3">{t('goals.note')}</p>
+            <p className="text-sm text-fg-3">{t('goals.note')}</p>
           </>
         )}
       </div>

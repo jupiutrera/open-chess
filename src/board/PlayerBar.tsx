@@ -88,10 +88,10 @@ export function PlayerBar({
       </span>
       <div className="relative min-w-0 flex-1">
         {bubble && <SpeechBubble key={bubble.key} text={bubble.text} />}
-        <div className="flex items-baseline gap-1.5 truncate text-[15px] font-bold">
+        <div className="flex items-baseline gap-1.5 truncate text-base font-bold">
           <span className="truncate">{name}</span>
           {rating !== undefined && <span className="tabular font-normal text-fg-3">({rating})</span>}
-          {thinking && <span className="ml-1 animate-pulse text-[12px] font-semibold text-fg-3">{thinking}</span>}
+          {thinking && <span className="ml-1 animate-pulse text-xs font-semibold text-fg-3">{thinking}</span>}
         </div>
         <div className="flex h-4 items-center">
           {captured.map((p, i) => (
@@ -99,14 +99,14 @@ export function PlayerBar({
               <PieceIcon piece={p} color={oppColor} size={16} />
             </span>
           ))}
-          {advantage !== undefined && advantage > 0 && <span className="tabular ml-1 text-[12px] font-semibold text-fg-3">+{advantage}</span>}
+          {advantage !== undefined && advantage > 0 && <span className="tabular ml-1 text-xs font-semibold text-fg-3">+{advantage}</span>}
         </div>
       </div>
       {clock !== undefined && (
         <div
           data-clock={color}
           data-running={clockActive ? '' : undefined}
-          className={`tabular min-w-[96px] rounded-md px-3 py-1.5 text-right font-mono text-[22px] font-bold transition-colors duration-150 ${
+          className={`tabular min-w-[96px] rounded-md px-3 py-1.5 text-right font-mono text-xl font-bold transition-colors duration-150 ${
             clockActive ? (low ? 'bg-danger text-white' : 'bg-side-white text-side-white-fg') : 'bg-panel-2 text-fg-3'
           }`}
         >

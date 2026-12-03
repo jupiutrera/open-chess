@@ -338,7 +338,7 @@ export default function Review() {
         <Panel className="flex flex-col overflow-hidden lg:h-full">
           <div className="flex items-center gap-2 border-b border-line px-4 py-3">
             <ChartLineUp size={20} weight="bold" className="text-accent" />
-            <h1 className="text-[17px] font-extrabold">{t('review.title')}</h1>
+            <h1 className="text-lg font-extrabold">{t('review.title')}</h1>
             <button className="btn btn-ghost btn-icon ml-auto -mr-2" onClick={flip} aria-label={t('common.flip')}>
               <ArrowsDownUp size={20} weight="bold" />
             </button>
@@ -395,7 +395,7 @@ export default function Review() {
                 <EvalGraph curve={review.curve} moves={review.moves} ply={ply} onSelect={goto} startFen={parsed.startFen} height={64} />
               </div>
               {keyMoments.length > 0 && (
-                <div className="flex items-center gap-2 px-3 pt-2 text-[13px]">
+                <div className="flex items-center gap-2 px-3 pt-2 text-sm">
                   <span className="font-semibold text-fg-3">{t('review.keyMoments')}</span>
                   <button
                     className="btn btn-ghost btn-icon ml-auto"
@@ -504,15 +504,15 @@ function Analyzing({ progress, failed }: { progress: { done: number; total: numb
   const pct = progress ? (progress.done / Math.max(1, progress.total)) * 100 : 0
   return (
     <div className="flex flex-1 flex-col items-center justify-center gap-4 p-8 text-center">
-      <div className="text-[17px] font-bold">{t('review.analyzing')}</div>
+      <div className="text-lg font-bold">{t('review.analyzing')}</div>
       <div className="h-2 w-full max-w-[260px] overflow-hidden rounded-full bg-panel-2">
         <div
           className="h-full rounded-full bg-accent"
-          style={{ transform: `translateX(${pct - 100}%)`, transition: 'transform 300ms var(--ease-out)' }}
+          style={{ transform: `translateX(${pct - 100}%)`, transition: 'transform 250ms var(--ease-out)' }}
         />
       </div>
       {progress && (
-        <div className="tabular text-[13px] text-fg-3">{t('review.progress', { n: progress.done, total: progress.total })}</div>
+        <div className="tabular text-sm text-fg-3">{t('review.progress', { n: progress.done, total: progress.total })}</div>
       )}
     </div>
   )

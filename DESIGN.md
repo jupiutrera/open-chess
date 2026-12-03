@@ -23,7 +23,7 @@ Tokens live in `src/styles.css` (`:root`) and are exposed to Tailwind through `@
 | Panel | `--panel` / `--panel-2` | `#262522` / `#21201d` | `#ffffff` / `#f7f6f4` | side panels, wells and inputs |
 | Raise | `--raise` / `--raise-2` | `#3c3a37` / `#4b4847` | `#e8e6e3` / `#dcdad6` | buttons, hover, selection |
 | Line | `--line` | `#3f3d3a` | `#e0ddd9` | 1px dividers inside panels |
-| Field border | `--line-strong` | `#6b6863` | `#8f8b85` | borders of inputs, selects and the off switch track: at least 3:1 against `--panel-2` |
+| Field border | `--line-strong` | `#7d7973` | `#858179` | borders of inputs, selects and the off switch track: at least 3:1 against `--panel-2`, `--panel` and `--bg` |
 | Text | `--text` / `--text-2` / `--text-3` | `#f1f0ef` / `#c3c2c1` / `#989795` | `#22201d` / `#4c4a47` / `#6f6c68` | primary, secondary, muted |
 | Accent | `--accent` (`-hi`, `-lo`) | `#81b64c` | same | the one action colour |
 | Danger | `--danger` | `#e35d4b` | same | low clock, wrong move, losses |

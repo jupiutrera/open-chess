@@ -17,7 +17,7 @@ export function BotGrid({ selected, onSelect }: { selected: Bot; onSelect: (bot:
   const lang = useSettings((s) => s.lang)
   return STANDARD_GROUPS.map((g) => (
     <div key={g} className="mb-3">
-      <h2 className="mb-1.5 px-1 text-[13px] font-bold text-fg-3">{t(`bots.group.${g}`)}</h2>
+      <h2 className="mb-1.5 px-1 text-sm font-bold text-fg-3">{t(`bots.group.${g}`)}</h2>
       <div className="grid grid-cols-5 gap-2 sm:grid-cols-6 lg:grid-cols-5">
         {STANDARD_BOTS.filter((b) => b.group === g).map((b) => (
           <button
@@ -29,8 +29,8 @@ export function BotGrid({ selected, onSelect }: { selected: Bot; onSelect: (bot:
             aria-pressed={b.id === selected.id}
           >
             <BotAvatar bot={b} size={48} />
-            <span className="w-full truncate text-center text-[12px] font-semibold">{botName(b, lang)}</span>
-            <span className="tabular -mt-1 text-[11px] text-fg-3">{b.elo}</span>
+            <span className="w-full truncate text-center text-xs font-semibold">{botName(b, lang)}</span>
+            <span className="tabular -mt-1 text-xs text-fg-3">{b.elo}</span>
           </button>
         ))}
       </div>
@@ -66,8 +66,8 @@ export function BotRow({
     >
       <BotAvatar bot={bot} size={40} />
       <span className="min-w-0 flex-1">
-        <span className={`block ${wrapName ? '' : 'truncate '}text-[14px] font-bold leading-tight`}>{name}</span>
-        <span className={`${tabularDetail ? 'tabular ' : ''}block text-[12px] leading-snug text-fg-2`}>{detail}</span>
+        <span className={`block ${wrapName ? '' : 'truncate '}text-ui font-bold leading-tight`}>{name}</span>
+        <span className={`${tabularDetail ? 'tabular ' : ''}block text-xs leading-snug text-fg-2`}>{detail}</span>
       </span>
     </button>
   )

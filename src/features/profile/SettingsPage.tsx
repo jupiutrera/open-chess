@@ -17,7 +17,7 @@ export default function SettingsPage() {
       <div className="grid gap-4 px-4 lg:px-6">
         <Panel className="grid gap-4 p-4">
           <div>
-            <div className="mb-1.5 text-[13px] font-bold text-fg-3">{t('settings.language')}</div>
+            <div className="mb-1.5 text-sm font-bold text-fg-3">{t('settings.language')}</div>
             <div className="grid grid-cols-3 gap-1.5">
               {LANGS.map((l) => (
                 <button
@@ -25,7 +25,7 @@ export default function SettingsPage() {
                   lang={l}
                   onClick={() => s.set({ lang: l })}
                   aria-pressed={s.lang === l}
-                  className={`min-h-10 rounded-md text-[14px] font-bold transition-colors duration-150 ${
+                  className={`min-h-10 rounded-md text-ui font-bold transition-colors duration-150 ${
                     s.lang === l ? 'bg-raise-2 text-fg ring-2 ring-accent' : 'bg-panel-2 text-fg-2 hover:bg-raise'
                   }`}
                 >
@@ -35,7 +35,7 @@ export default function SettingsPage() {
             </div>
           </div>
           <div>
-            <div className="mb-1.5 text-[13px] font-bold text-fg-3">{t('settings.theme')}</div>
+            <div className="mb-1.5 text-sm font-bold text-fg-3">{t('settings.theme')}</div>
             <Segmented
               value={s.theme}
               onChange={(theme) => s.set({ theme })}
@@ -47,7 +47,7 @@ export default function SettingsPage() {
             />
           </div>
           <div>
-            <div className="mb-1.5 text-[13px] font-bold text-fg-3">{t('settings.board')}</div>
+            <div className="mb-1.5 text-sm font-bold text-fg-3">{t('settings.board')}</div>
             <div className="grid grid-cols-5 gap-2">
               {BOARD_THEMES.map((b) => (
                 // data-board gives the swatch that theme's square colours, the same ones the board uses
@@ -70,7 +70,7 @@ export default function SettingsPage() {
             </div>
           </div>
           <div>
-            <div className="mb-1.5 text-[13px] font-bold text-fg-3">{t('settings.pieces')}</div>
+            <div className="mb-1.5 text-sm font-bold text-fg-3">{t('settings.pieces')}</div>
             <div className="grid grid-cols-3 gap-2 sm:grid-cols-5">
               {PIECE_SETS.map((p) => (
                 <button
@@ -85,7 +85,7 @@ export default function SettingsPage() {
                     <img src={pieceUrl(KNIGHTS, p)} width={38} height={38} alt="" />
                     <img src={pieceUrl(KINGS, p)} width={38} height={38} alt="" />
                   </span>
-                  <span className="text-[12px] font-semibold capitalize text-fg-2">{p}</span>
+                  <span className="text-xs font-semibold capitalize text-fg-2">{p}</span>
                 </button>
               ))}
             </div>
@@ -96,7 +96,7 @@ export default function SettingsPage() {
           <Toggle checked={s.sound} onChange={(v) => s.set({ sound: v })} label={t('settings.sound')} />
           {s.sound && (
             <div className="py-3">
-              <div className="mb-1.5 text-[13px] font-bold text-fg-3">{t('settings.soundSet')}</div>
+              <div className="mb-1.5 text-sm font-bold text-fg-3">{t('settings.soundSet')}</div>
               <div className="grid grid-cols-3 gap-1.5 sm:grid-cols-5">
                 {SOUND_SETS.map((set) => (
                   <button
@@ -109,7 +109,7 @@ export default function SettingsPage() {
                       setTimeout(() => play('capture'), 380)
                     }}
                     aria-pressed={s.soundSet === set}
-                    className={`min-h-10 rounded-md text-[14px] font-bold transition-colors duration-150 ${
+                    className={`min-h-10 rounded-md text-ui font-bold transition-colors duration-150 ${
                       s.soundSet === set ? 'bg-raise-2 text-fg ring-2 ring-accent' : 'bg-panel-2 text-fg-2 hover:bg-raise'
                     }`}
                   >
@@ -141,7 +141,7 @@ export default function SettingsPage() {
               onChange={(e) => s.set({ reviewDepth: Number(e.target.value) })}
               className="mt-2 w-full accent-[var(--accent)]"
             />
-            <p className="text-[13px] text-fg-3">{t('settings.reviewDepthHelp')}</p>
+            <p className="text-sm text-fg-3">{t('settings.reviewDepthHelp')}</p>
           </div>
           <div>
             <label htmlFor="lichess-token" className="font-semibold">
@@ -151,12 +151,12 @@ export default function SettingsPage() {
               id="lichess-token"
               type="password"
               autoComplete="off"
-              className="field mt-2 font-mono text-[13px]"
+              className="field mt-2 font-mono text-sm"
               value={s.lichessToken}
               onChange={(e) => s.set({ lichessToken: e.target.value })}
               placeholder="lip_…"
             />
-            <p className="mt-1 text-[13px] text-fg-3">
+            <p className="mt-1 text-sm text-fg-3">
               {t('settings.lichessTokenHelp')}{' '}
               <a href="https://lichess.org/account/oauth/token" target="_blank" rel="noreferrer" className="font-semibold text-accent underline underline-offset-2">
                 lichess.org/account/oauth/token
@@ -165,7 +165,7 @@ export default function SettingsPage() {
           </div>
         </Panel>
 
-        <p className="px-1 text-[13px] text-fg-3">
+        <p className="px-1 text-sm text-fg-3">
           {t('settings.about')}{' '}
           <a href={REPO_URL} target="_blank" rel="noreferrer" className="font-semibold text-accent underline underline-offset-2">
             {t('settings.source')}

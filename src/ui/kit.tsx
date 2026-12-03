@@ -45,20 +45,27 @@ function parentPath(path: string): string {
   return '/' + parts.slice(0, -1).join('/')
 }
 
+/** True when the previous history entry is a screen of the app: React Router numbers its entries from 0. */
+const previousIsInApp = () => ((window.history.state as { idx?: number } | null)?.idx ?? 0) > 0
+
+/**
+ * `back`: true for the parent route, or the path of the parent section. The arrow goes back in history when the
+ * previous entry is inside the app, so the browser's back button and the arrow agree; from a deep link it opens
+ * the parent in place of the current entry, which leaves no loop behind.
+ */
 export function PageHeader({ title, back, right }: { title: string; back?: boolean | string; right?: ReactNode }) {
   const nav = useNavigate()
   const { t } = useTranslation()
-  const { pathname, key } = useLocation()
-  // the first entry of the session has key "default": there is nothing to go back to
-  const goBack = () => (typeof back === 'string' ? nav(back) : key === 'default' ? nav(parentPath(pathname)) : nav(-1))
+  const { pathname } = useLocation()
+  const goBack = () => (previousIsInApp() ? nav(-1) : nav(typeof back === 'string' ? back : parentPath(pathname), { replace: true }))
   return (
     <header className="flex items-center gap-2 px-4 pb-3 pt-4 lg:px-6 lg:pt-6">
       {back && (
-        <button className="btn btn-ghost btn-icon -ml-2" onClick={goBack} aria-label={t('common.back')}>
+        <button className="btn btn-ghost btn-icon -ml-2" onClick={goBack} aria-label={t('common.back')} title={t('common.back')}>
           <ArrowLeft size={22} weight="bold" />
         </button>
       )}
-      <h1 tabIndex={-1} className="text-[22px] font-extrabold tracking-tight lg:text-[26px]">
+      <h1 tabIndex={-1} className="min-w-0 text-xl font-extrabold lg:text-2xl">
         {title}
       </h1>
       <div className="ml-auto flex items-center gap-2">{right}</div>
@@ -84,18 +91,18 @@ const LINK_ROW = {
   hero: {
     card: 'gap-4 p-5',
     box: 'grid h-16 w-16 shrink-0 place-items-center rounded-xl bg-accent shadow-[0_3px_0_0_var(--accent-lo)]',
-    title: 'text-[22px] font-extrabold',
+    title: 'text-xl font-extrabold',
     sub: 'text-fg-2',
     caret: 24,
   },
   row: {
     card: 'gap-4 p-4',
     box: 'grid h-12 w-12 shrink-0 place-items-center rounded-lg bg-raise text-accent',
-    title: 'text-[17px] font-extrabold',
-    sub: 'text-[14px] text-fg-2',
+    title: 'text-lg font-extrabold',
+    sub: 'text-ui text-fg-2',
     caret: 22,
   },
-  compact: { card: 'gap-3 p-4', box: '', title: 'font-semibold', sub: 'text-[13px] text-fg-3', caret: 20 },
+  compact: { card: 'gap-3 p-4', box: '', title: 'font-semibold', sub: 'text-sm text-fg-3', caret: 20 },
 } as const
 
 /** A link card laid out as a row: icon, title, optional subtitle and a chevron. */
@@ -179,7 +186,7 @@ export function Segmented<T extends string | number>({
           aria-checked={o.value === value}
           tabIndex={o.value === value ? 0 : -1}
           onClick={() => onChange(o.value)}
-          className={`flex min-h-10 flex-1 items-center justify-center gap-1.5 rounded-md px-3 text-[14px] font-bold transition-colors duration-150 ${
+          className={`flex min-h-10 flex-1 items-center justify-center gap-1.5 rounded-md px-3 text-ui font-bold transition-colors duration-150 ${
             o.value === value ? 'bg-raise-2 text-fg' : 'text-fg-3 hover:text-fg'
           }`}
         >
@@ -195,7 +202,7 @@ export function Toggle({ checked, onChange, label, hint }: { checked: boolean; o
     <label className="flex cursor-pointer items-center justify-between gap-4 py-3">
       <span>
         <span className="block font-semibold">{label}</span>
-        {hint && <span className="block text-[13px] text-fg-3">{hint}</span>}
+        {hint && <span className="block text-sm text-fg-3">{hint}</span>}
       </span>
       <button
         role="switch"
@@ -267,7 +274,7 @@ export function Sheet({
   if (!open) return null
   return (
     <div
-      className="fixed inset-0 z-40 flex items-end justify-center bg-black/55 sm:items-center"
+      className="fixed inset-0 z-(--z-overlay) flex items-end justify-center bg-black/55 sm:items-center"
       onPointerDown={(e) => {
         pressedBackdrop.current = e.target === e.currentTarget
       }}
@@ -287,7 +294,7 @@ export function Sheet({
       >
         {title && (
           <div className="mb-3 flex items-center">
-            <h2 id={titleId} className="text-[19px] font-extrabold">
+            <h2 id={titleId} className="text-lg font-extrabold">
               {title}
             </h2>
             <button className="btn btn-ghost btn-icon ml-auto -mr-2" onClick={onClose} aria-label={t('common.close')}>
@@ -356,12 +363,12 @@ export function Toaster() {
     <div
       role="status"
       aria-live="polite"
-      className="pointer-events-none fixed inset-x-0 bottom-[calc(76px+var(--inset-bottom))] z-50 flex flex-col items-center gap-2 px-4 lg:bottom-6"
+      className="pointer-events-none fixed inset-x-0 bottom-[calc(76px+var(--inset-bottom))] z-(--z-toast) flex flex-col items-center gap-2 px-4 lg:bottom-6"
     >
       {items.map((i) => (
         <div
           key={i.id}
-          className={`enter rounded-lg px-4 py-2.5 text-[14px] font-semibold shadow-lg ${
+          className={`enter rounded-lg px-4 py-2.5 text-ui font-semibold shadow-lg ${
             i.tone === 'error' ? 'bg-[var(--danger-strong)] text-white' : i.tone === 'success' ? 'bg-[var(--success-strong)] text-white' : 'bg-raise-2 text-fg'
           }`}
         >

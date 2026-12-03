@@ -28,7 +28,7 @@ export function TimeControlPicker({ value, onChange, onPreset }: { value: string
     },
   })
   const chip = (active: boolean) =>
-    `tabular min-h-10 rounded-md text-[14px] font-bold transition-colors duration-150 ${
+    `tabular min-h-10 rounded-md text-ui font-bold transition-colors duration-150 ${
       active ? 'bg-raise-2 text-fg ring-2 ring-accent' : 'bg-panel-2 text-fg-2 hover:bg-raise'
     }`
   return (
@@ -62,7 +62,7 @@ export function TimeControlPicker({ value, onChange, onPreset }: { value: string
       </div>
       {custom && (
         <div className="mt-2 grid grid-cols-2 gap-2">
-          <label className="text-[13px] font-semibold text-fg-3">
+          <label className="text-sm font-semibold text-fg-3">
             {t('play.minutes')}
             <input
               type="number"
@@ -76,7 +76,7 @@ export function TimeControlPicker({ value, onChange, onPreset }: { value: string
               })}
             />
           </label>
-          <label className="text-[13px] font-semibold text-fg-3">
+          <label className="text-sm font-semibold text-fg-3">
             {t('play.increment')}
             <input
               type="number"

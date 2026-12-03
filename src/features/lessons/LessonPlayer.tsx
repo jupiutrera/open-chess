@@ -211,8 +211,8 @@ export default function LessonPlayer() {
         <Panel className="overflow-hidden">
           <div className="flex items-center gap-2 border-b border-line p-4">
             <GraduationCap size={22} weight="fill" className="text-[#3d8fd1]" />
-            <h1 className="min-w-0 flex-1 truncate text-[17px] font-extrabold">{localize(lesson.title, lang, `lessons.${lesson.id}.title`)}</h1>
-            <span className="tabular text-[13px] text-fg-3">{t('lessons.step', { n: stepIdx + 1, total: lesson.steps.length })}</span>
+            <h1 className="min-w-0 flex-1 truncate text-lg font-extrabold">{localize(lesson.title, lang, `lessons.${lesson.id}.title`)}</h1>
+            <span className="tabular text-sm text-fg-3">{t('lessons.step', { n: stepIdx + 1, total: lesson.steps.length })}</span>
           </div>
           <div className="flex gap-1 px-4 pt-3" aria-hidden>
             {lesson.steps.map((_, i) => (
@@ -223,7 +223,7 @@ export default function LessonPlayer() {
             {finished ? (
               <div className="pop text-center">
                 <CheckCircle size={44} weight="fill" className="mx-auto text-accent" />
-                <p className="mt-2 text-[20px] font-extrabold">{t('lessons.finished')}</p>
+                <p className="mt-2 text-xl font-extrabold">{t('lessons.finished')}</p>
                 <div className="mt-4 grid gap-2">
                   {nextLesson && (
                     <button
@@ -244,10 +244,10 @@ export default function LessonPlayer() {
               </div>
             ) : (
               <>
-                {stepIdx === 0 && <p className="mb-3 max-w-[60ch] text-[14px] text-fg-2">{localize(lesson.intro, lang, `lessons.${lesson.id}.intro`)}</p>}
-                <p className="text-[17px] font-bold">{localize(step.text, lang, `lessons.${lesson.id}.steps.${stepIdx}`)}</p>
+                {stepIdx === 0 && <p className="mb-3 max-w-[60ch] text-ui text-fg-2">{localize(lesson.intro, lang, `lessons.${lesson.id}.intro`)}</p>}
+                <p className="text-lg font-bold">{localize(step.text, lang, `lessons.${lesson.id}.steps.${stepIdx}`)}</p>
                 {step.kind === 'practice' && (
-                  <p className="mt-1 text-[13px] text-fg-3">
+                  <p className="mt-1 text-sm text-fg-3">
                     {t('lessons.practice')} · {t('lessons.practiceGoal', { goal: t(`lessons.goal.${step.goal}`) })}
                   </p>
                 )}

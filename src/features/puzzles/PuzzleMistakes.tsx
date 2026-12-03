@@ -69,7 +69,7 @@ export default function PuzzleMistakes() {
     return (
       <div className="mx-auto max-w-md p-6">
         <Panel className="space-y-3 p-5">
-          <h1 className="text-[19px] font-extrabold">{t('puzzles.mistakes')}</h1>
+          <h1 className="text-lg font-extrabold">{t('puzzles.mistakes')}</h1>
           <p className="text-fg-2">{t('puzzles.mistakesEmpty')}</p>
           <Link to="/games" className="btn btn-primary">
             {t('nav.games')}
@@ -84,25 +84,25 @@ export default function PuzzleMistakes() {
       side={
         <Panel className="flex flex-col overflow-hidden">
           <div className="flex items-center gap-2 border-b border-line p-4">
-            <h1 className="text-[17px] font-extrabold">{t('puzzles.mistakes')}</h1>
+            <h1 className="text-lg font-extrabold">{t('puzzles.mistakes')}</h1>
             {list && (
-              <span className="tabular ml-auto text-[13px] font-semibold text-fg-3">
+              <span className="tabular ml-auto text-sm font-semibold text-fg-3">
                 {i + 1} / {list.length}
               </span>
             )}
           </div>
           {all && (
-            <div className="border-b border-line px-4 py-1.5 text-[13px]" aria-live="polite">
+            <div className="border-b border-line px-4 py-1.5 text-sm" aria-live="polite">
               <div className="flex items-center gap-2">
                 <p className="tabular min-w-0 flex-1 font-semibold text-fg-2">{t('puzzles.memoryCounts', { due: counts.due, fresh: counts.new, learned: counts.mastered })}</p>
                 {everything
                   ? pending > 0 && (
-                      <button className="btn btn-ghost -mr-3 shrink-0 text-[13px] text-accent" onClick={() => start(all.filter(forToday), false)}>
+                      <button className="btn btn-ghost -mr-3 shrink-0 text-sm text-accent" onClick={() => start(all.filter(forToday), false)}>
                         {t('puzzles.memoryToday')}
                       </button>
                     )
                   : (
-                      <button className="btn btn-ghost -mr-3 shrink-0 text-[13px] text-accent" onClick={() => start(all, true)}>
+                      <button className="btn btn-ghost -mr-3 shrink-0 text-sm text-accent" onClick={() => start(all, true)}>
                         {t('puzzles.memoryAll')}
                       </button>
                     )}
@@ -117,7 +117,7 @@ export default function PuzzleMistakes() {
             <PuzzleStatus status={pz.status} color={pz.solverColor} />
           </div>
           {puzzle && (
-            <p className="px-4 pb-3 text-[14px] text-fg-2">
+            <p className="px-4 pb-3 text-ui text-fg-2">
               {t('puzzles.mistakeContext', { opponent: puzzle.opponent, san: puzzle.san, quality: t(`review.q.${puzzle.quality}`).toLocaleLowerCase(i18n.language) })}
             </p>
           )}

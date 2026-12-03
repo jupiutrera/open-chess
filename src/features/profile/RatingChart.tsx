@@ -46,7 +46,7 @@ export function RatingChart({ points, lang }: { points: { date: number; rating: 
         )}
       </svg>
       {ticks.map((v) => (
-        <span key={v} className="tabular pointer-events-none absolute left-0 -translate-y-1/2 text-[11px] text-fg-3" style={{ top: (y(v) / H) * 180 }}>
+        <span key={v} className="tabular pointer-events-none absolute left-0 -translate-y-1/2 text-xs text-fg-3" style={{ top: (y(v) / H) * 180 }}>
           {v}
         </span>
       ))}
@@ -57,7 +57,7 @@ export function RatingChart({ points, lang }: { points: { date: number; rating: 
             style={{ left: `${(xs[hover] / W) * 100}%`, top: (ys[hover] / H) * 180 }}
           />
           <div
-            className="pointer-events-none absolute -top-2 z-10 -translate-x-1/2 -translate-y-full whitespace-nowrap rounded-md bg-raise-2 px-2 py-1 text-[12px] font-semibold shadow-lg"
+            className="pointer-events-none absolute -top-2 z-(--z-sticky) -translate-x-1/2 -translate-y-full whitespace-nowrap rounded-md bg-raise-2 px-2 py-1 text-xs font-semibold shadow-lg"
             style={{ left: `${Math.min(90, Math.max(10, (xs[hover] / W) * 100))}%` }}
           >
             <span className="tabular">{points[hover].rating}</span>

@@ -105,10 +105,10 @@ export function EvalGraph({
         onPointerDown={(e) => onSelect(pick(e.clientX))}
       >
         <path d={area} fill="var(--side-white)" />
-        <line x1={0} x2={W} y1={H / 2} y2={H / 2} stroke="var(--draw)" strokeWidth={1} vectorEffect="non-scaling-stroke" opacity={0.6} />
+        <line x1={0} x2={W} y1={H / 2} y2={H / 2} stroke="var(--side-draw)" strokeWidth={1} vectorEffect="non-scaling-stroke" opacity={0.6} />
         <line x1={x(ply)} x2={x(ply)} y1={0} y2={H} stroke="var(--accent)" strokeWidth={2} vectorEffect="non-scaling-stroke" />
         {hv !== null && hv !== ply && (
-          <line x1={x(hv)} x2={x(hv)} y1={0} y2={H} stroke="var(--draw)" strokeWidth={1} vectorEffect="non-scaling-stroke" />
+          <line x1={x(hv)} x2={x(hv)} y1={0} y2={H} stroke="var(--side-draw)" strokeWidth={1} vectorEffect="non-scaling-stroke" />
         )}
       </svg>
       {/* dots drawn in HTML so they stay round under the stretched viewBox */}
@@ -123,7 +123,7 @@ export function EvalGraph({
       )}
       {hoverMove && hv !== null && (
         <div
-          className="pointer-events-none absolute -top-9 z-10 -translate-x-1/2 whitespace-nowrap rounded-md bg-raise-2 px-2 py-1 text-[12px] font-semibold shadow-lg"
+          className="pointer-events-none absolute -top-9 z-(--z-sticky) -translate-x-1/2 whitespace-nowrap rounded-md bg-raise-2 px-2 py-1 text-xs font-semibold shadow-lg"
           style={{ left: `${Math.min(92, Math.max(8, (x(hv) / W) * 100))}%` }}
         >
           <span className="tabular text-fg-3">{moveNumberLabel(hv, startFen)}</span>{' '}

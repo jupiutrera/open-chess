@@ -109,13 +109,13 @@ export default function PlayHub() {
           right={
             // three entries don't fit a phone next to the title: there they are icons with their name as the label
             <div className="flex gap-2">
-              <Link to="/league" className="btn min-h-9 px-3 text-[14px]" aria-label={t('league.title')} title={t('league.title')}>
+              <Link to="/league" className="btn min-h-9 px-3 text-ui" aria-label={t('league.title')} title={t('league.title')}>
                 <Ranking size={18} weight="bold" /> <span className="max-sm:hidden">{t('league.title')}</span>
               </Link>
-              <Link to="/variants" className="btn min-h-9 px-3 text-[14px]" aria-label={t('variants.title')} title={t('variants.title')}>
+              <Link to="/variants" className="btn min-h-9 px-3 text-ui" aria-label={t('variants.title')} title={t('variants.title')}>
                 <SquaresFour size={18} weight="bold" /> <span className="max-sm:hidden">{t('variants.title')}</span>
               </Link>
-              <Link to="/play/local" className="btn min-h-9 px-3 text-[14px]" aria-label={t('play.local')} title={t('play.local')}>
+              <Link to="/play/local" className="btn min-h-9 px-3 text-ui" aria-label={t('play.local')} title={t('play.local')}>
                 <Users size={18} weight="bold" /> <span className="max-sm:hidden">{t('play.local')}</span>
               </Link>
             </div>
@@ -128,7 +128,7 @@ export default function PlayHub() {
             <div className="shrink-0 px-4 pb-3 lg:px-6">
               <Panel className="flex flex-wrap items-center gap-3 p-3">
                 <PuzzlePiece size={22} weight="bold" className="shrink-0 text-fg-3" />
-                <div className="min-w-0 flex-1 text-[14px] font-semibold">{startFen ? t('play.customStart') : t('play.invalidStart')}</div>
+                <div className="min-w-0 flex-1 text-ui font-semibold">{startFen ? t('play.customStart') : t('play.invalidStart')}</div>
                 {startFen && (
                   <button
                     className="btn"
@@ -154,7 +154,7 @@ export default function PlayHub() {
                 <BotAvatar bot={liveBot} size={40} />
                 <div className="min-w-0 flex-1">
                   <div className="font-bold">{t('play.inProgress', { name: botName(liveBot, lang) })}</div>
-                  <div className="tabular text-[13px] text-fg-3">{t('play.movesPlayed', { count: Math.ceil(live.sans.length / 2) })}</div>
+                  <div className="tabular text-sm text-fg-3">{t('play.movesPlayed', { count: Math.ceil(live.sans.length / 2) })}</div>
                 </div>
                 <button
                   className="btn"
@@ -177,7 +177,7 @@ export default function PlayHub() {
       preview={<Board fen={rules?.startFen ?? startFen ?? START_FEN} orientation={side === 'b' ? 'b' : 'w'} />}
       tagline={selected.challenge && t('bots.group.challenge')}
       about={localize(selected.bio, lang, `bots.${selected.id}.bio`)}
-      extra={record && wdlGames(record) > 0 && <p className="tabular mt-1 text-[13px] text-fg-3">{t('play.record', record)}</p>}
+      extra={record && wdlGames(record) > 0 && <p className="tabular mt-1 text-sm text-fg-3">{t('play.record', record)}</p>}
       tabs={
         <Segmented
           value={tab}
@@ -194,7 +194,7 @@ export default function PlayHub() {
           <BotGrid selected={selected} onSelect={setSelected} />
         ) : tab === 'clones' ? (
           <div className="space-y-1">
-            {cloneBots.length === 0 && cloneRows && <p className="p-1 text-[14px] text-fg-2">{t('clone.emptyHub')}</p>}
+            {cloneBots.length === 0 && cloneRows && <p className="p-1 text-ui text-fg-2">{t('clone.emptyHub')}</p>}
             {cloneBots.map((b) => (
               <BotRow
                 key={b.id}
@@ -254,7 +254,7 @@ export default function PlayHub() {
               <SlidersHorizontal size={24} weight="bold" />
               {/* the helps hide in a sheet now: show at a glance how many are on */}
               {helps > 0 && (
-                <span className="tabular absolute -right-1 -top-1 grid h-5 min-w-5 place-items-center rounded-full bg-accent px-1 text-[11px] font-bold text-white">
+                <span className="tabular absolute -right-1 -top-1 grid h-5 min-w-5 place-items-center rounded-full bg-accent px-1 text-xs font-bold text-white">
                   {helps}
                 </span>
               )}

@@ -40,7 +40,7 @@ export function PromotionPicker({
   const pressed = useRef(false)
   const own = (e: ReactMouseEvent) => e.detail === 0 || pressed.current
   return (
-    <div className="absolute inset-0 z-20 bg-black/45" onPointerDown={() => (pressed.current = true)} onClick={(e) => own(e) && onPick(null)}>
+    <div className="absolute inset-0 z-(--z-nav) bg-black/45" onPointerDown={() => (pressed.current = true)} onClick={(e) => own(e) && onPick(null)}>
       <div
         ref={box}
         role="dialog"

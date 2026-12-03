@@ -38,7 +38,7 @@ export function OutcomeMarks({
 }
 
 function Mark({ kind, delay, at }: { kind: Kind; delay: number; at: { left: string; top: string } }) {
-  const bg = kind === 'win' ? 'var(--accent)' : kind === 'draw' ? 'var(--draw)' : 'var(--danger)'
+  const bg = kind === 'win' ? 'var(--accent)' : kind === 'draw' ? 'var(--side-draw)' : 'var(--danger)'
   const glyph =
     kind === 'win' ? (
       <Crown weight="fill" />

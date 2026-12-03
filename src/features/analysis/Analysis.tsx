@@ -201,7 +201,7 @@ export default function Analysis() {
           <Panel className="flex flex-col overflow-hidden lg:h-full">
             <div className="flex items-center gap-2 border-b border-line px-4 py-3">
               <Cpu size={20} weight="bold" className="text-fg-2" />
-              <h1 className="text-[17px] font-extrabold">{t('analysis.title')}</h1>
+              <h1 className="text-lg font-extrabold">{t('analysis.title')}</h1>
             </div>
             <div className="border-b border-line px-4">
               <Toggle checked={engineOn} onChange={setEngineOn} label={`Stockfish${engineOn && depth ? ` · ${t('review.depth', { d: depth })}` : ''}`} />
@@ -230,7 +230,7 @@ export default function Analysis() {
                     />
                   )
                 })}
-                <div className="flex items-center gap-1 px-3 py-1 text-[12px] text-fg-3" role="group" aria-label={t('analysis.lines')}>
+                <div className="flex items-center gap-1 px-3 py-1 text-xs text-fg-3" role="group" aria-label={t('analysis.lines')}>
                   <span className="mr-1">{t('analysis.lines')}</span>
                   {[1, 2, 3].map((n) => (
                     <button
@@ -253,7 +253,7 @@ export default function Analysis() {
               }}
             />
             {opening && (
-              <div className="truncate border-b border-line px-4 py-2 text-[13px] text-fg-2">
+              <div className="truncate border-b border-line px-4 py-2 text-sm text-fg-2">
                 <span className="tabular font-bold text-fg-3">{opening.eco}</span> {opening.name}
               </div>
             )}
@@ -323,7 +323,7 @@ export default function Analysis() {
 
 function IconAction({ children, label, onClick }: { children: React.ReactNode; label: string; onClick: () => void }) {
   return (
-    <button className="btn h-auto flex-col gap-0.5 px-0 py-1.5 text-[11px] font-semibold" onClick={onClick} title={label}>
+    <button className="btn h-auto flex-col gap-0.5 px-0 py-1.5 text-xs font-semibold" onClick={onClick} title={label}>
       {children}
       <span className="max-w-full truncate px-1">{label}</span>
     </button>
@@ -350,11 +350,11 @@ function Loader({
   const [pgnText, setPgnText] = useState('')
   return (
     <Sheet open={open} onClose={onClose} title={t('analysis.loadPgn')}>
-      <label className="mb-1.5 block text-[13px] font-bold text-fg-3" htmlFor="fen-in">
+      <label className="mb-1.5 block text-sm font-bold text-fg-3" htmlFor="fen-in">
         FEN
       </label>
       <div className="mb-4 flex gap-2">
-        <input id="fen-in" className="field font-mono text-[13px]" placeholder={fen} value={fenText} onChange={(e) => setFenText(e.target.value)} />
+        <input id="fen-in" className="field font-mono text-sm" placeholder={fen} value={fenText} onChange={(e) => setFenText(e.target.value)} />
         <button
           className="btn"
           onClick={() => {
@@ -370,12 +370,12 @@ function Loader({
       <button className="btn btn-ghost mb-4 -ml-2" onClick={onCopyFen}>
         <Copy size={18} /> {t('analysis.copyFen')}
       </button>
-      <label className="mb-1.5 block text-[13px] font-bold text-fg-3" htmlFor="pgn-in">
+      <label className="mb-1.5 block text-sm font-bold text-fg-3" htmlFor="pgn-in">
         PGN
       </label>
       <textarea
         id="pgn-in"
-        className="field min-h-32 py-2 font-mono text-[13px]"
+        className="field min-h-32 py-2 font-mono text-sm"
         value={pgnText}
         onChange={(e) => setPgnText(e.target.value)}
         placeholder="1. e4 e5 2. Nf3 Nc6"
