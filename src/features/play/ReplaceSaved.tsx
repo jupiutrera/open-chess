@@ -1,12 +1,12 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { Sheet } from '../../ui/kit'
+import { ConfirmSheet } from '../../ui/kit'
 import { db } from '../../db/db'
 import { useSettings } from '../../settings'
-import { botById, botName } from './bots'
+import { botName, resolveBot } from './bots'
 import { loadLiveGame, type LiveGame } from './liveGame'
-import { parseRivalId, rivalBot } from '../league/league'
+import { rivalBot } from '../league/league'
 
 /** The "you have an unfinished game" question, shared by every way of starting a bot game. */
 export function ReplaceSavedSheet({
@@ -25,17 +25,14 @@ export function ReplaceSavedSheet({
 }) {
   const { t } = useTranslation()
   return (
-    <Sheet open={open} onClose={onCancel} title={t('play.newGame')}>
-      <p className="mb-4 text-fg-2">{t(league ? 'league.replaceSaved' : 'play.replaceSaved', { name })}</p>
-      <div className="grid grid-cols-2 gap-2">
-        <button className="btn" onClick={onCancel}>
-          {t('common.cancel')}
-        </button>
-        <button className="btn btn-primary" onClick={onConfirm}>
-          {t('play.discard')}
-        </button>
-      </div>
-    </Sheet>
+    <ConfirmSheet
+      open={open}
+      title={t('play.newGame')}
+      body={t(league ? 'league.replaceSaved' : 'play.replaceSaved', { name })}
+      confirmLabel={t('play.discard')}
+      onConfirm={onConfirm}
+      onCancel={onCancel}
+    />
   )
 }
 
@@ -48,11 +45,10 @@ export function useReplaceSaved() {
   const lang = useSettings((s) => s.lang)
   const [pending, setPending] = useState<{ live: LiveGame; go: () => void } | null>(null)
   const live = pending?.live
-  const cloneId = live?.botId?.startsWith('clone-') ? live.botId.slice('clone-'.length) : null
+  const ref = live?.botId ? resolveBot(live.botId) : null
+  const cloneId = ref?.kind === 'clone' ? ref.cloneId : null
   const clone = useLiveQuery(async () => (cloneId ? await db.clones.get(cloneId) : undefined), [cloneId])
-  const rival = live?.botId ? parseRivalId(live.botId) : null
-  const builtin = live?.botId ? botById(live.botId) : undefined
-  const name = clone?.name ?? (rival ? rivalBot(rival).name : builtin ? botName(builtin, lang) : '')
+  const name = clone?.name ?? (ref?.kind === 'rival' ? rivalBot(ref.rival).name : ref?.kind === 'builtin' ? botName(ref.bot, lang) : '')
 
   /** Runs `go` at once when nothing would be lost; otherwise asks and runs it on confirm. */
   const guard = (botId: string, go: () => void) => {
@@ -64,7 +60,7 @@ export function useReplaceSaved() {
     <ReplaceSavedSheet
       open={!!pending}
       name={name}
-      league={!!rival}
+      league={ref?.kind === 'rival'}
       onCancel={() => setPending(null)}
       onConfirm={() => {
         const go = pending?.go

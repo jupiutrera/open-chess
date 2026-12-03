@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { Chess, type Move } from 'chess.js'
-import { Engine, legalMoveCount, type PvLine, type Score } from '../../engine/engine'
+import { legalMoveCount, type Engine, type PvLine, type Score } from '../../engine/engine'
+import { useOwnEngine } from '../../engine/useOwnEngine'
+import { uciOf } from '../../chess/util'
 import { classifyMoves, terminalScore, type PositionEval, type Quality } from '../review/classify'
 import { bookChecker } from '../openings/openingsData'
 import type { AssistSettings } from '../../settings'
@@ -84,7 +86,7 @@ export function useAssist({
   paused?: boolean
 }) {
   const enabled = assist.eval || assist.engine || assist.suggest || assist.threats || assist.feedback
-  const engine = useRef<Engine | null>(null)
+  const getEngine = useOwnEngine(enabled)
   const queue = useRef<Promise<unknown>>(Promise.resolve())
   const evals = useRef(new Map<string, Promise<PositionEval>>())
   const threatCache = useRef(new Map<string, Promise<string | null>>())
@@ -99,19 +101,6 @@ export function useAssist({
   externalRef.current = external
   // closed while paused: jobs wait on it before starting
   const gate = useRef<Promise<void> | null>(null)
-
-  useEffect(() => {
-    if (!enabled) return
-    engine.current ??= new Engine()
-  }, [enabled])
-
-  useEffect(
-    () => () => {
-      engine.current?.destroy()
-      engine.current = null
-    },
-    [],
-  )
 
   // a different line count needs fresh results
   useEffect(() => {
@@ -131,13 +120,10 @@ export function useAssist({
   const run = <T,>(job: (e: Engine) => Promise<T>): Promise<T> => {
     const p = queue.current.then(async () => {
       while (gate.current) await gate.current
-      if (!engine.current) throw new Error('engine gone')
       // a crashed worker is replaced instead of failing every later job
-      if (engine.current.failed) {
-        engine.current.destroy()
-        engine.current = new Engine()
-      }
-      return job(engine.current)
+      const engine = getEngine()
+      if (!engine) throw new Error('engine gone')
+      return job(engine)
     })
     queue.current = p.catch(() => undefined)
     return p
@@ -233,7 +219,7 @@ export function useAssist({
       rating.current.add(key)
       void (async () => {
         const [before, after, isBook] = await Promise.all([evaluate(m.before), evaluate(m.after), bookChecker()])
-        const [r] = classifyMoves([before, after], [{ san: m.san, uci: m.from + m.to + (m.promotion ?? '') }], (f) => p <= 30 && isBook(f))
+        const [r] = classifyMoves([before, after], [{ san: m.san, uci: uciOf(m) }], (f) => p <= 30 && isBook(f))
         setFeedback((fb) => ({ ...fb, [key]: r.quality }))
       })()
         .catch(() => {})

@@ -41,6 +41,7 @@ export interface SearchOptions {
 
 import { Chess } from 'chess.js'
 import { UciWorker } from './uci'
+import { fenTurn } from '../chess/util'
 
 const ENGINE_URL = `${import.meta.env.BASE_URL}stockfish/stockfish-19-lite-single.js`
 
@@ -132,7 +133,7 @@ export class Engine {
     // a newer search may have arrived while waiting for readyok
     if (gen !== this.gen) return { bestmove: null, lines: [], depth: 0 }
 
-    const whiteToMove = fen.split(' ')[1] !== 'b'
+    const whiteToMove = fenTurn(fen) === 'w'
     const lines = new Map<number, PvLine>()
     let lastDepth = 0
 

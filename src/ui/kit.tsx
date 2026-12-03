@@ -3,6 +3,7 @@ import { create } from 'zustand'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { ArrowLeft, X } from '@phosphor-icons/react'
+import { BoardLayout } from '../board/BoardLayout'
 
 /* Overlays (sheets, menus) stack so Escape and the Android back button close the top one first. */
 const overlays: { current: () => void }[] = []
@@ -225,6 +226,38 @@ export function Sheet({
   )
 }
 
+/** A yes-or-cancel question about an action, such as resigning or discarding a saved game. */
+export function ConfirmSheet({
+  open,
+  title,
+  body,
+  confirmLabel,
+  onConfirm,
+  onCancel,
+}: {
+  open: boolean
+  title: string
+  body: ReactNode
+  confirmLabel: string
+  onConfirm: () => void
+  onCancel: () => void
+}) {
+  const { t } = useTranslation()
+  return (
+    <Sheet open={open} onClose={onCancel} title={title}>
+      <p className="mb-4 text-fg-2">{body}</p>
+      <div className="grid grid-cols-2 gap-2">
+        <button className="btn" onClick={onCancel}>
+          {t('common.cancel')}
+        </button>
+        <button className="btn btn-primary" onClick={onConfirm}>
+          {confirmLabel}
+        </button>
+      </div>
+    </Sheet>
+  )
+}
+
 /* Toasts */
 interface ToastState {
   items: { id: number; text: string; tone: 'info' | 'error' | 'success' }[]
@@ -294,41 +327,43 @@ export function SkeletonRows({ count = 4 }: { count?: number }) {
 
 /** Board screen placeholder: player bars, board and side panel in the real layout. */
 export function BoardScreenSkeleton({ side = true }: { side?: boolean }) {
+  // BoardLayout pads the bars on phones; the bar's own padding only adds the desktop inset
   const bar = (
-    <div className="flex h-12 items-center gap-2.5 px-2 lg:px-0.5">
+    <div className="flex h-12 items-center gap-2.5 lg:px-0.5">
       <Skeleton className="h-10 w-10" />
       <Skeleton className="h-4 w-28" />
       <Skeleton className="ml-auto h-9 w-24" />
     </div>
   )
   return (
-    <div className="board-layout" style={{ '--bars': 2, '--evalw': '0px' } as CSSProperties} aria-busy>
-      <div className="bl-board">
-        {bar}
-        <Skeleton className="aspect-square w-full rounded" />
-        {bar}
-      </div>
-      {side && (
-        <aside className="bl-side">
-          <div className="flex flex-col gap-3 rounded-ui-lg bg-panel p-4 lg:h-full">
-            <div className="flex items-center gap-3">
-              <Skeleton className="h-11 w-11" />
-              <div className="flex-1 space-y-1.5">
-                <Skeleton className="h-4 w-32" />
-                <Skeleton className="h-3 w-48" />
+    // display: contents keeps the layout as BoardLayout builds it
+    <div className="contents" aria-busy>
+      <BoardLayout
+        top={bar}
+        bottom={bar}
+        board={<Skeleton className="aspect-square w-full rounded" />}
+        side={
+          side && (
+            <div className="flex flex-col gap-3 rounded-ui-lg bg-panel p-4 lg:h-full">
+              <div className="flex items-center gap-3">
+                <Skeleton className="h-11 w-11" />
+                <div className="flex-1 space-y-1.5">
+                  <Skeleton className="h-4 w-32" />
+                  <Skeleton className="h-3 w-48" />
+                </div>
+              </div>
+              {Array.from({ length: 6 }, (_, i) => (
+                <Skeleton key={i} className="h-5" style={{ width: `${88 - ((i * 13) % 30)}%` }} />
+              ))}
+              <div className="mt-auto grid grid-cols-4 gap-2">
+                {Array.from({ length: 4 }, (_, i) => (
+                  <Skeleton key={i} className="h-14 rounded-ui-lg" />
+                ))}
               </div>
             </div>
-            {Array.from({ length: 6 }, (_, i) => (
-              <Skeleton key={i} className="h-5" style={{ width: `${88 - ((i * 13) % 30)}%` }} />
-            ))}
-            <div className="mt-auto grid grid-cols-4 gap-2">
-              {Array.from({ length: 4 }, (_, i) => (
-                <Skeleton key={i} className="h-14 rounded-ui-lg" />
-              ))}
-            </div>
-          </div>
-        </aside>
-      )}
+          )
+        }
+      />
     </div>
   )
 }

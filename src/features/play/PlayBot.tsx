@@ -3,14 +3,12 @@ import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Chess } from 'chess.js'
-import { Lightbulb, ArrowCounterClockwise, Flag, Handshake, ArrowsDownUp, CaretLeft, CaretRight, SlidersHorizontal, X } from '@phosphor-icons/react'
+import { Lightbulb, ArrowCounterClockwise, Flag, Handshake, SlidersHorizontal, X } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { useBoardKeys } from '../../board/useBoardKeys'
 import { BoardLayout } from '../../board/BoardLayout'
-import { PlayerBar } from '../../board/PlayerBar'
-import { BotAvatar, type Mood } from './BotAvatar'
-import { botLine, type ChatEvent } from './botChat'
-import { MoveList, MoveStrip } from '../../board/MoveList'
+import { PlayerBar, sideBar } from '../../board/PlayerBar'
+import { BotAvatar } from './BotAvatar'
 import { EvalBar, EvalStrip, ScoreChip } from '../../board/EvalBar'
 import { uciArrow } from '../../board/shapes'
 import { roleOf } from '../../chess/pieces'
@@ -20,7 +18,7 @@ import { useClock } from '../../chess/useClock'
 import { START_FEN, capturedPieces, gameResultText, moveNumbering, parseUci, timeoutResult, uciLineToSan } from '../../chess/util'
 import { play } from '../../chess/sounds'
 import { sharedEngine, type SearchResult } from '../../engine/engine'
-import { botAcceptsDraw, botById, botMove, botName, type Bot } from './bots'
+import { botAcceptsDraw, botById, botMove, botName, resolveBot, type Bot } from './bots'
 import { cloneBot, cloneMove } from '../clone/clone'
 import { db, type CloneRow } from '../../db/db'
 import { CHALLENGES, challengeClock, challengeMove, useChallenge, validPlies, type EloChange } from './challenges'
@@ -29,9 +27,9 @@ import { GameOverDialog, endAnnouncement, type GameEnd } from './GameOver'
 import { GameAnnouncer } from '../../board/GameAnnouncer'
 import { MoveInput } from '../../board/MoveInput'
 import { saveGame } from '../../db/games'
-import { clearLiveGame, loadLiveGame, saveLiveGame } from './liveGame'
+import { clearLiveGame, loadLiveGame } from './liveGame'
 import { winPercent } from '../review/classify'
-import { BoardScreenSkeleton, Panel, Sheet, toast } from '../../ui/kit'
+import { BoardScreenSkeleton, ConfirmSheet, Panel, Sheet, toast } from '../../ui/kit'
 import { useSettings } from '../../settings'
 import { useAssist } from './useAssist'
 import { AssistToggles } from './AssistToggles'
@@ -39,29 +37,33 @@ import type { DrawShape } from '@lichess-org/chessground/draw'
 import { localize } from '../../i18n/content'
 import { PLAYER } from './playerName'
 import { customStartFen } from './startPosition'
-import { LEAGUE_CLOCKS, parseRivalId, recordResult, rivalBot, rivalProfile, isProvisional, settlePending } from '../league/league'
-import { updateLeague, useLeague } from '../league/store'
-import type { AssistSettings } from '../../settings'
-
-/** league games are rated: no help of any kind */
-const NO_ASSIST: AssistSettings = { eval: false, threats: false, suggest: false, feedback: false, engine: false }
+import { rivalBot, rivalProfile } from '../league/league'
+import { useLeagueGame, useRatedGameInPlay } from '../league/useLeagueGame'
+import { ActionButton, ActionRow, BotCard, BotFailedAlert, BotTitle, EndActions, GameMoves, GameNav } from './game/GamePanel'
+import { cloneWithHistory } from './game/cloneWithHistory'
+import { botMood, userOutcome } from './game/result'
+import { useBotChat } from './game/useBotChat'
+import { useBotTurn } from './game/useBotTurn'
+import { useGameEnd } from './game/useGameEnd'
+import { useLiveGameAutosave } from './game/useLiveGameAutosave'
 
 /** The bot from the URL: a built-in one, or a clone read from the database. */
 export default function PlayBot() {
   const { t } = useTranslation()
   const { botId = 'ivan' } = useParams()
-  const cloneId = botId.startsWith('clone-') ? botId.slice('clone-'.length) : null
+  const ref = useMemo(() => resolveBot(botId), [botId])
+  const cloneId = ref?.kind === 'clone' ? ref.cloneId : null
   const live = useLiveQuery(async () => (cloneId ? ((await db.clones.get(cloneId)) ?? null) : null), [cloneId])
   // a clone deleted (or rebuilt) mid-game keeps playing as it was loaded
   const kept = useRef<CloneRow | null>(null)
   if (live) kept.current = live
   const clone = live ?? (live === null ? kept.current : undefined)
-  const rival = useMemo(() => parseRivalId(botId), [botId])
+  const rival = ref?.kind === 'rival' ? ref.rival : null
   const bio = clone ? t('clone.bio', { name: clone.name, count: clone.games }) : rival ? t(`league.bio.${rivalProfile(rival.seed).style}`) : ''
   // one Bot per clone row, so the game's effects do not restart on every render
   const bot = useMemo(
-    () => (clone ? cloneBot(clone, bio) : rival ? rivalBot(rival, bio) : (botById(botId) ?? botById('ivan')!)),
-    [clone, rival, bio, botId],
+    () => (clone ? cloneBot(clone, bio) : rival ? rivalBot(rival, bio) : ref?.kind === 'builtin' ? ref.bot : botById('ivan')!),
+    [clone, rival, bio, ref],
   )
   if (cloneId && clone === undefined) return <BoardScreenSkeleton />
   if (cloneId && !clone)
@@ -81,18 +83,15 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   const { t } = useTranslation()
   const nav = useNavigate()
   const [params, setParams] = useSearchParams()
-  // league rivals play rated games
-  const rated = !!bot.league
-  const league = useLeague()
-  const assistSetting = useSettings((s) => s.assist)
-  const assist = rated ? NO_ASSIST : assistSetting
+  const tcParam = params.get('tc')
+  // league rivals play rated games: no help, on a league clock
+  const league = useLeagueGame(bot, tcParam)
+  const { rated, assist } = league
   const lang = useSettings((s) => s.lang)
   const name = botName(bot, lang)
   // a challenge may fix the start position and the user's side
   const rules = bot.challenge ? CHALLENGES[bot.challenge] : undefined
-  // rated games are always played on one of the league's clocks
-  const tcParam = params.get('tc')
-  const tc = timeControl(rated ? ((LEAGUE_CLOCKS as readonly string[]).includes(tcParam ?? '') ? tcParam : '10+0') : challengeClock(bot.challenge, tcParam))
+  const tc = timeControl(league.clock ?? challengeClock(bot.challenge, tcParam))
 
   // a saved game in progress against this bot, when coming from "Continue" or reloading
   const [resumed] = useState(() => {
@@ -114,34 +113,12 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   const [userColor, setUserColor] = useState<'w' | 'b'>(() => resumed?.userColor ?? pickColor())
   const [orientation, setOrientation] = useState<Side>(userColor)
   const game = useGame(startFen)
-  const [end, setEnd] = useState<GameEnd | null>(null)
-  const [dialog, setDialog] = useState(false)
-  const [savedId, setSavedId] = useState<string | null>(null)
-  const [thinking, setThinking] = useState(false)
   const [offering, setOffering] = useState(false)
-  // bumped to retry the bot's move when its search was cut short
-  const [botRetry, setBotRetry] = useState(0)
-  // the engine crashed twice on this move: the user retries by hand
-  const [botFailed, setBotFailed] = useState(false)
-  const retriedAt = useRef<string | null>(null)
   const [hint, setHint] = useState<DrawShape[]>([])
   const [confirmResign, setConfirmResign] = useState(false)
   const [assistOpen, setAssistOpen] = useState(false)
-  const [chat, setChat] = useState<{ text: string; key: number } | null>(null)
-  // a rated game's effect on the user's league rating, once recorded
-  const [ratingChange, setRatingChange] = useState<{ before: number; after: number } | null>(null)
-  const lastChatPly = useRef(-10)
-  const say = useCallback(
-    (event: ChatEvent, chance = 1) => {
-      if (Math.random() > chance) return
-      setChat({ text: botLine(bot, event, lang), key: Date.now() })
-    },
-    [bot, lang],
-  )
-  const endRef = useRef<GameEnd | null>(null)
-  // bumped on rematch, so a save still running for the previous game can't attach its id to this one
-  const gameToken = useRef(0)
-  const dialogTimer = useRef<ReturnType<typeof setTimeout>>(undefined)
+  const botChat = useBotChat(bot, lang)
+  const { chat, say } = botChat
   // aborted games aren't saved, not even as a game in progress
   const aborted = useRef(false)
 
@@ -156,26 +133,22 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     toast(c.reason === 'capture' ? t('play.challengeCapture', { elo: c.to }) : t(`play.challenge_${c.reason}`, { delta, piece }))
   }
 
-  const finish = useCallback(
-    async (e: GameEnd) => {
-      if (endRef.current) return
-      endRef.current = e
-      say(e.result === '1/2-1/2' ? 'draw' : (e.result === '1-0') === (userColor === 'w') ? 'lose' : 'win')
-      setEnd(e)
+  const { end, endRef, finish, savedId, dialog, setDialog, reset: resetEnd } = useGameEnd<GameEnd>({
+    sound: (e) => {
+      const outcome = userOutcome(e.result, userColor)
+      return outcome === 'loss' ? 'lose' : outcome
+    },
+    onEnd: (e) => {
+      const outcome = userOutcome(e.result, userColor)
+      say(outcome === 'draw' ? 'draw' : outcome === 'win' ? 'lose' : 'win')
       clock.stop()
-      play(e.result === '1/2-1/2' ? 'draw' : (e.result === '1-0') === (userColor === 'w') ? 'win' : 'lose')
-      const token = gameToken.current
       // a rated result goes in first, before anything can interrupt it; the saved game's id follows
-      const rival = bot.league
-      const ratedAt = Date.now()
-      const ratedResult = rival
-        ? updateLeague((s) =>
-            recordResult(s, rival, e.result === '1/2-1/2' ? 0.5 : (e.result === '1-0') === (userColor === 'w') ? 1 : 0, { now: ratedAt }),
-          ).catch(() => null)
-        : null
+      league.onFinished(e.result, userColor)
+    },
+    save: (e) => {
       // a challenge bot is saved at the Elo it ended on
       const botElo = challenge.plies.current.at(-1)?.elo ?? bot.elo
-      const pending = saveGame({
+      return saveGame({
         source: 'bot',
         chess: cloneWithHistory(game.chess),
         white: userColor === 'w' ? PLAYER.you : name,
@@ -188,24 +161,12 @@ function PlayBotGame({ bot }: { bot: Bot }) {
         timeControl: tc.base ? `${tc.base}+${tc.inc}` : '-',
         termination: e.reason,
       })
-      // until it's in the DB the game stays resumable
-      const row = await pending.catch(() => null)
-      if (token !== gameToken.current) return
-      if (row) {
-        clearLiveGame('bot')
-        setSavedId(row.id)
-      } else toast(t('play.saveFailed'), 'error')
-      if (ratedResult) {
-        const g = (await ratedResult)?.games.findLast((x) => x.at === ratedAt)
-        if (g) setRatingChange({ before: g.before, after: g.after })
-        const id = row?.id
-        if (id) void updateLeague((s) => ({ ...s, games: s.games.map((x) => (x.at === ratedAt && x.rival === bot.id ? { ...x, gameId: id } : x)) }))
-      }
-      dialogTimer.current = setTimeout(() => setDialog(true), 450)
     },
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-    [bot, name, userColor, tc, game.chess, say, t],
-  )
+    // until it's in the DB the game stays resumable
+    liveKind: 'bot',
+    onSaved: league.onSaved,
+    dialogDelay: 450,
+  })
 
   const clock = useClock(tc.base, tc.inc, (side) => void finish(timeoutResult(game.chess, side)))
 
@@ -233,18 +194,8 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   const moveCount = game.moves.length
   useEffect(() => {
     const m = game.moves[moveCount - 1]
-    if (!m || endRef.current || moveCount - lastChatPly.current < 3) return
-    const byBot = m.color !== userColor
-    let spoke = false
-    const react = (e: ChatEvent, chance: number) => {
-      if (spoke || Math.random() > chance) return
-      say(e)
-      spoke = true
-    }
-    if (byBot && m.san.includes('+')) react('check', 0.35)
-    if (byBot && m.captured) react('capture', m.captured === 'p' ? 0.15 : 0.5)
-    if (!byBot && m.captured && m.captured !== 'p') react('lostPiece', 0.55)
-    if (spoke) lastChatPly.current = moveCount
+    if (!m || endRef.current) return
+    botChat.react({ san: m.san, byBot: m.color !== userColor, captured: m.captured }, moveCount)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [moveCount])
 
@@ -254,33 +205,28 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   const canAbort = game.moves.length < 2
 
   // autosave after every move, and when the page is hidden or left (clock times)
-  const persist = useRef(() => {})
-  const hadMoves = useRef(false)
-  persist.current = () => {
-    if (endRef.current || aborted.current) return
-    // taken back to the start: the old saved position mustn't stay resumable
-    if (!game.chess.history().length) {
-      if (hadMoves.current) clearLiveGame('bot')
-      return
-    }
-    hadMoves.current = true
-    saveLiveGame({
-      kind: 'bot',
-      botId: bot.id,
-      userColor,
-      tc: tc.id,
-      fen: startFen !== START_FEN ? startFen : undefined,
-      sans: game.chess.history(),
-      clock: clock.enabled ? { w: clock.left('w'), b: clock.left('b') } : undefined,
-      challenge: challenge.kind ? challenge.plies.current : undefined,
-    })
-  }
-  // read at unmount: the live game object is replaced on resume and rematch
-  const leaveNote = useRef(() => {})
-  leaveNote.current = () => {
-    if (!endRef.current && !aborted.current && game.chess.history().length) toast(t('play.saved'))
-  }
-  useEffect(() => persist.current(), [liveFen])
+  const autosave = useLiveGameAutosave('bot', {
+    position: liveFen,
+    skip: () => !!endRef.current || aborted.current,
+    snapshot: () => {
+      const sans = game.chess.history()
+      if (!sans.length) return null
+      return {
+        kind: 'bot',
+        botId: bot.id,
+        userColor,
+        tc: tc.id,
+        fen: startFen !== START_FEN ? startFen : undefined,
+        sans,
+        clock: clock.enabled ? { w: clock.left('w'), b: clock.left('b') } : undefined,
+        challenge: challenge.kind ? challenge.plies.current : undefined,
+      }
+    },
+    // read at unmount: the live game object is replaced on resume and rematch
+    onLeave: () => {
+      if (!endRef.current && !aborted.current && game.chess.history().length) toast(t('play.saved'))
+    },
+  })
   // once there is a saved game, mark the URL so a reload picks it up instead of starting over it
   const hasMoves = game.moves.length > 0
   useEffect(() => {
@@ -293,19 +239,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
       },
       { replace: true },
     )
-  }, [hasMoves, userColor, params, setParams])
-  useEffect(() => {
-    const save = () => persist.current()
-    window.addEventListener('pagehide', save)
-    document.addEventListener('visibilitychange', save)
-    return () => {
-      window.removeEventListener('pagehide', save)
-      document.removeEventListener('visibilitychange', save)
-      save()
-      leaveNote.current()
-      clearTimeout(dialogTimer.current)
-    }
-  }, [])
+  }, [hasMoves, userColor, params, setParams, endRef])
 
   // check end of game after every move
   useEffect(() => {
@@ -314,60 +248,32 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   }, [liveFen, finish, game.chess])
 
   // bot to move
-  useEffect(() => {
-    if (endRef.current || turn === userColor || game.chess.isGameOver()) return
-    let cancelled = false
-    setBotFailed(false)
-    setThinking(true)
-    const started = performance.now()
-    const botClock = clock.enabled ? { left: clock.left(turn), inc: tc.inc * 1000, base: tc.base * 1000 } : undefined
-    const history = { startFen: game.startFen, moves: game.moves }
-    const think = async () => {
+  const botTurn = useBotTurn({
+    position: liveFen,
+    side: userColor === 'w' ? 'b' : 'w',
+    toMove: () => !endRef.current && turn !== userColor && !game.chess.isGameOver(),
+    isOver: () => !!endRef.current,
+    tempo: bot.tempo,
+    clockLeft: () => (clock.enabled ? clock.left(turn) : undefined),
+    think: async (alive) => {
+      const botClock = clock.enabled ? { left: clock.left(turn), inc: tc.inc * 1000, base: tc.base * 1000 } : undefined
+      const history = { startFen: game.startFen, moves: game.moves }
       if (bot.clone) return cloneMove(bot.clone, sharedEngine(), liveFen, history, botClock)
       if (!challenge.kind) return botMove(bot, sharedEngine(), liveFen, history, botClock)
       // count the user's move first (rating it when the rules need it), then play by the new state
-      const state = await challenge.catchUp(sharedEngine(), history, userColor, announce, () => !cancelled, botClock)
+      const state = await challenge.catchUp(sharedEngine(), history, userColor, announce, alive, botClock)
       return state && challengeMove(challenge.kind, sharedEngine(), liveFen, state, history, botClock)
-    }
-    think()
-      .then(async (uci) => {
-        const minThink = Math.min((350 + Math.random() * 500) * (bot.tempo ?? 1), botClock ? botClock.left / 60 : Infinity)
-        const wait = Math.max(0, minThink - (performance.now() - started))
-        await new Promise((r) => setTimeout(r, wait))
-        if (cancelled) return
-        // also when the game ended meanwhile: thinking pauses the assist engine
-        setThinking(false)
-        if (endRef.current) return
-        if (!uci) {
-          // the search was superseded (e.g. by a hint or a draw offer): think again
-          setBotRetry((n) => n + 1)
-          return
-        }
-        const { from, to, promotion } = parseUci(uci)
-        const m = game.move(from, to, promotion)
-        if (!m) return
-        clock.press(turn)
-        // the bot's own move never needs the engine: this counts it at once
-        void challenge.catchUp(sharedEngine(), { startFen: game.startFen, moves: [...game.moves, m] }, userColor, announce)
-      })
-      .catch(() => {
-        if (cancelled) return
-        setThinking(false)
-        // sharedEngine() replaces a crashed worker: try once more on our own, then let the user retry
-        if (retriedAt.current !== liveFen) {
-          retriedAt.current = liveFen
-          setBotRetry((n) => n + 1)
-          return
-        }
-        toast(t('play.botFailed'), 'error')
-        setBotFailed(true)
-      })
-    return () => {
-      cancelled = true
-      setThinking(false)
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [liveFen, turn, userColor, botRetry])
+    },
+    onMove: (uci) => {
+      const { from, to, promotion } = parseUci(uci)
+      const m = game.move(from, to, promotion)
+      if (!m) return
+      clock.press(turn)
+      // the bot's own move never needs the engine: this counts it at once
+      void challenge.catchUp(sharedEngine(), { startFen: game.startFen, moves: [...game.moves, m] }, userColor, announce)
+    },
+  })
+  const { thinking } = botTurn
 
   const flip = () => setOrientation((o) => (o === 'w' ? 'b' : 'w'))
   useBoardKeys({ ply: game.ply, total: game.moves.length, goto: game.goto, flip })
@@ -399,10 +305,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
 
   const lastFeedback = help.quality(game.moves[moveCount - 1])
   useEffect(() => {
-    if (lastFeedback === 'blunder' && !endRef.current) {
-      say('blunder', 0.7)
-      lastChatPly.current = moveCount
-    }
+    if (lastFeedback === 'blunder' && !endRef.current) botChat.remark('blunder', 0.7, moveCount)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [lastFeedback])
 
@@ -438,7 +341,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     challenge.truncate(game.moves.length - n)
     clock.setTurn(game.chess.turn())
     setHint([])
-    setBotFailed(false)
+    botTurn.dismiss()
   }
 
   const offerDraw = async () => {
@@ -474,40 +377,24 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     void finish({ result: userColor === 'w' ? '0-1' : '1-0', reason: 'resign' })
   }
 
-  // from then on a rated game counts: left unfinished, it is lost (see settlePending)
-  useEffect(() => {
-    const rival = bot.league
-    if (!rival || canAbort || end) return
-    const id = bot.id
-    // another rated game still pending was left for this one: it is lost first
-    void updateLeague((s) => {
-      const settled = settlePending(s, id)
-      return settled.pending?.rival === id ? settled : { ...settled, pending: { rival: id, handle: bot.name, elo: rival.elo, at: Date.now() } }
-    })
-  }, [bot, canAbort, end])
+  useRatedGameInPlay(bot, !canAbort && !end)
   const abort = () => {
     aborted.current = true
     clock.stop()
     sharedEngine().stop()
     clearLiveGame('bot')
     toast(t('play.aborted'))
-    nav(rated ? '/league' : '/play')
+    nav(league.exitTo)
   }
 
   const restart = (sameColor: boolean) => {
     const c = rules?.userColor ?? (sameColor ? (userColor === 'w' ? 'b' : 'w') : pickColor())
-    gameToken.current++
-    clearTimeout(dialogTimer.current)
-    hadMoves.current = false
-    retriedAt.current = null
-    setBotFailed(false)
-    endRef.current = null
-    setEnd(null)
-    setDialog(false)
-    setSavedId(null)
-    setRatingChange(null)
+    resetEnd()
+    autosave.forget()
+    botTurn.reset()
+    league.reset()
     setHint([])
-    lastChatPly.current = -10
+    botChat.reset()
     clearLiveGame('bot')
     setTimeout(() => say('greet'), 500)
     game.reset(startFen)
@@ -532,42 +419,18 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   const numbering = useMemo(() => moveNumbering(game.startFen), [game.startFen])
   const lineSans = useMemo(() => (assist.engine ? help.lines.slice(0, 3).map((l) => uciLineToSan(game.fen, l.pv, 8).join(' ')) : []), [assist.engine, help.lines, game.fen])
   const botEdge = userColor === 'w' ? -cap.diff : cap.diff
-  const mood: Mood = end
-    ? end.result === '1/2-1/2'
-      ? 'neutral'
-      : (end.result === '1-0') === (userColor === 'w')
-        ? 'sad'
-        : 'happy'
-    : botEdge >= 3
-      ? 'happy'
-      : botEdge <= -3
-        ? 'sad'
-        : 'neutral'
+  const mood = botMood(end, userColor, botEdge)
   const botBar = (
     <PlayerBar
       name={name}
       rating={challenge.elo}
-      color={userColor === 'w' ? 'b' : 'w'}
-      captured={userColor === 'w' ? cap.byBlack : cap.byWhite}
-      advantage={userColor === 'w' ? -cap.diff : cap.diff}
-      clock={clock.enabled ? clock.time[userColor === 'w' ? 'b' : 'w'] : undefined}
-      clockActive={clock.active === (userColor === 'w' ? 'b' : 'w')}
+      {...sideBar(userColor === 'w' ? 'b' : 'w', cap, clock)}
       thinking={thinking ? t('play.thinking') : undefined}
       avatar={<BotAvatar bot={bot} mood={mood} size={40} />}
       bubble={chat ?? undefined}
     />
   )
-  const userBar = (
-    <PlayerBar
-      name={t('common.you')}
-      rating={rated && league ? `${league.rating.rating}${isProvisional(league.rating) ? '?' : ''}` : undefined}
-      color={userColor}
-      captured={userColor === 'w' ? cap.byWhite : cap.byBlack}
-      advantage={userColor === 'w' ? cap.diff : -cap.diff}
-      clock={clock.enabled ? clock.time[userColor] : undefined}
-      clockActive={clock.active === userColor}
-    />
-  )
+  const userBar = <PlayerBar name={t('common.you')} rating={league.userRating} {...sideBar(userColor, cap, clock)} />
   const flipped = orientation !== userColor
 
   return (
@@ -594,32 +457,31 @@ function PlayBotGame({ bot }: { bot: Bot }) {
         side={
           <Panel className="flex flex-col lg:h-full">
             {/* on phones the game actions come first, right under the board; the bot card goes last */}
-            <div className="flex items-center gap-3 border-b border-line p-3 max-lg:order-4 max-lg:border-b-0 max-lg:border-t">
-              <BotAvatar bot={bot} mood={mood} size={44} />
-              <div className="min-w-0 flex-1">
-                <div className="font-bold">
-                  {name}{' '}
-                  <span key={challenge.elo} className={`tabular font-normal text-fg-3 ${rules?.dynamic ? 'enter inline-block' : ''}`}>
-                    {challenge.elo}
-                  </span>
-                </div>
-                {/* a challenge's rule is what the game is about: let it wrap instead of cutting it off */}
-                <p key={chat?.key} className={`enter text-[13px] text-fg-2 ${bot.challenge ? 'line-clamp-3' : 'truncate'}`} title={chat?.text}>
-                  {chat?.text ?? localize(bot.bio, lang, `bots.${bot.id}.bio`)}
-                </p>
-              </div>
-              {tc.base > 0 && <span className="tabular shrink-0 text-[13px] text-fg-3">{tc.label}</span>}
-              {!rated && (
-                <button
-                  className="btn btn-ghost btn-icon -mr-1 shrink-0"
-                  onClick={() => setAssistOpen(true)}
-                  aria-label={t('play.assist')}
-                  title={t('play.assist')}
-                >
-                  <SlidersHorizontal size={20} weight="bold" />
-                </button>
-              )}
-            </div>
+            <BotCard
+              bot={bot}
+              mood={mood}
+              aside={
+                <>
+                  {tc.base > 0 && <span className="tabular shrink-0 text-[13px] text-fg-3">{tc.label}</span>}
+                  {!rated && (
+                    <button
+                      className="btn btn-ghost btn-icon -mr-1 shrink-0"
+                      onClick={() => setAssistOpen(true)}
+                      aria-label={t('play.assist')}
+                      title={t('play.assist')}
+                    >
+                      <SlidersHorizontal size={20} weight="bold" />
+                    </button>
+                  )}
+                </>
+              }
+            >
+              <BotTitle name={name} elo={challenge.elo} dynamic={!!rules?.dynamic} />
+              {/* a challenge's rule is what the game is about: let it wrap instead of cutting it off */}
+              <p key={chat?.key} className={`enter text-[13px] text-fg-2 ${bot.challenge ? 'line-clamp-3' : 'truncate'}`} title={chat?.text}>
+                {chat?.text ?? localize(bot.bio, lang, `bots.${bot.id}.bio`)}
+              </p>
+            </BotCard>
             {assist.engine && (
               <div className="border-b border-line py-1 max-lg:order-5">
                 {[0, 1, 2].map((i) => {
@@ -633,48 +495,13 @@ function PlayBotGame({ bot }: { bot: Bot }) {
                 })}
               </div>
             )}
-            <MoveStrip sans={game.sans} ply={game.ply} onSelect={game.goto} qualities={assist.feedback ? qualities : undefined} {...numbering} className="border-b border-line max-lg:order-1 lg:hidden" />
-            <MoveList
-              sans={game.sans}
-              ply={game.ply}
-              onSelect={game.goto}
-              qualities={assist.feedback ? qualities : undefined}
-              {...numbering}
-              className="hidden min-h-[120px] flex-1 py-1 lg:block"
-            />
+            <GameMoves sans={game.sans} ply={game.ply} onSelect={game.goto} qualities={assist.feedback ? qualities : undefined} {...numbering} ordered />
             {!end && <MoveInput fen={liveFen} disabled={!userTurn} onMove={onUserMove} className="border-t border-line p-3" />}
-            <div className="flex items-center justify-center gap-1 border-t border-line p-2 max-lg:order-3">
-              <button className="btn btn-ghost btn-icon" onClick={() => game.goto(game.ply - 1)} aria-label={t('review.prev')}>
-                <CaretLeft size={22} weight="bold" />
-              </button>
-              <button className="btn btn-ghost btn-icon" onClick={() => game.goto(game.ply + 1)} aria-label={t('review.next')}>
-                <CaretRight size={22} weight="bold" />
-              </button>
-              <button className="btn btn-ghost btn-icon" onClick={flip} aria-label={t('common.flip')}>
-                <ArrowsDownUp size={22} weight="bold" />
-              </button>
-            </div>
-            {botFailed && !end && (
-              <div className="flex items-center gap-3 border-t border-line p-3 max-lg:order-2" role="alert">
-                <p className="min-w-0 flex-1 text-[13px] text-fg-2">{t('play.botFailed')}</p>
-                <button className="btn shrink-0" onClick={() => setBotRetry((n) => n + 1)}>
-                  {t('common.retry')}
-                </button>
-              </div>
-            )}
-            <div className="grid grid-cols-4 gap-2 border-t border-line p-3 max-lg:order-2 max-lg:border-t-0">
+            <GameNav ply={game.ply} goto={game.goto} flip={flip} ordered />
+            {botTurn.failed && !end && <BotFailedAlert onRetry={botTurn.retry} />}
+            <ActionRow cols={4} ordered>
               {end ? (
-                <>
-                  <button className="btn btn-primary col-span-4" disabled={!savedId} onClick={() => savedId && nav(`/review/${savedId}`)}>
-                    {t('play.gameReview')}
-                  </button>
-                  <button className="btn col-span-2" onClick={() => restart(true)}>
-                    {t('play.rematch')}
-                  </button>
-                  <button className="btn col-span-2" onClick={() => nav(rated ? '/league' : '/play')}>
-                    {t('play.newGame')}
-                  </button>
-                </>
+                <EndActions savedId={savedId} onReview={(id) => nav(`/review/${id}`)} onRematch={() => restart(true)} onNew={() => nav(league.exitTo)} />
               ) : (
                 <>
                   {/* rated games: no hints or takebacks, so the two that remain take the row */}
@@ -696,7 +523,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
                   )}
                 </>
               )}
-            </div>
+            </ActionRow>
           </Panel>
         }
       />
@@ -709,52 +536,21 @@ function PlayBotGame({ bot }: { bot: Bot }) {
           onReview={() => savedId && nav(`/review/${savedId}`)}
           reviewReady={!!savedId}
           onRematch={() => restart(true)}
-          onNew={() => nav(rated ? '/league' : '/play')}
-          ratingChange={ratingChange}
+          onNew={() => nav(league.exitTo)}
+          ratingChange={league.ratingChange}
         />
       )}
       <Sheet open={assistOpen} onClose={() => setAssistOpen(false)} title={t('play.assist')}>
         <AssistToggles />
       </Sheet>
-      <Sheet open={confirmResign} onClose={() => setConfirmResign(false)} title={t('play.resign')}>
-        <p className="mb-4 text-fg-2">{t('play.confirmResign')}</p>
-        <div className="grid grid-cols-2 gap-2">
-          <button className="btn" onClick={() => setConfirmResign(false)}>
-            {t('common.cancel')}
-          </button>
-          <button className="btn btn-primary" onClick={resign}>
-            {t('play.resign')}
-          </button>
-        </div>
-      </Sheet>
+      <ConfirmSheet
+        open={confirmResign}
+        title={t('play.resign')}
+        body={t('play.confirmResign')}
+        confirmLabel={t('play.resign')}
+        onConfirm={resign}
+        onCancel={() => setConfirmResign(false)}
+      />
     </>
   )
-}
-
-export function ActionButton({
-  icon,
-  label,
-  onClick,
-  disabled,
-  className = '',
-}: {
-  icon: React.ReactNode
-  label: string
-  onClick: () => void
-  disabled?: boolean
-  className?: string
-}) {
-  return (
-    <button className={`btn flex-col gap-0.5 px-1 py-1.5 text-[11px] font-semibold ${className}`} style={{ minHeight: 56 }} onClick={onClick} disabled={disabled} title={label}>
-      {icon}
-      <span className="truncate">{label}</span>
-    </button>
-  )
-}
-
-/** chess.js has no clone; replaying the history keeps the PGN intact. */
-export function cloneWithHistory(c: Chess): Chess {
-  const copy = new Chess()
-  copy.loadPgn(c.pgn())
-  return copy
 }

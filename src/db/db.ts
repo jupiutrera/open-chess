@@ -1,6 +1,7 @@
 import Dexie, { type EntityTable } from 'dexie'
 import type { MoveReview } from '../features/review/classify'
 import type { PvLine } from '../engine/engine'
+import type { GameResult } from '../chess/types'
 
 /** Every synced row carries these. */
 export interface SyncRow {
@@ -18,7 +19,7 @@ export interface GameRow extends SyncRow {
   black: string
   whiteElo?: number
   blackElo?: number
-  result: '1-0' | '0-1' | '1/2-1/2' | '*'
+  result: GameResult | '*'
   /** which side the user played, when known */
   userColor?: 'w' | 'b'
   botId?: string

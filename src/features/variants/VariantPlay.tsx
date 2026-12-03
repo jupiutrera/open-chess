@@ -1,21 +1,21 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { ArrowCounterClockwise, ArrowsDownUp, CaretLeft, CaretRight, Flag } from '@phosphor-icons/react'
+import { ArrowCounterClockwise, Flag } from '@phosphor-icons/react'
 import { BoardLayout } from '../../board/BoardLayout'
-import { PlayerBar } from '../../board/PlayerBar'
-import { MoveList, MoveStrip } from '../../board/MoveList'
+import { PlayerBar, SIDE_HUE, sideBar } from '../../board/PlayerBar'
 import { useBoardKeys } from '../../board/useBoardKeys'
 import { GameAnnouncer } from '../../board/GameAnnouncer'
 import { play, sanSound } from '../../chess/sounds'
 import { isUciMove, parseUci } from '../../chess/util'
-import { BoardScreenSkeleton, Panel, Sheet, toast } from '../../ui/kit'
+import { BoardScreenSkeleton, ConfirmSheet, Panel, toast } from '../../ui/kit'
 import { NotFound } from '../../ui/NotFound'
 import { useSettings } from '../../settings'
-import { ActionButton } from '../play/PlayBot'
 import { botName } from '../play/bots'
 import { BotAvatar, type Mood } from '../play/BotAvatar'
-import { botLine, type ChatEvent } from '../play/botChat'
+import { ActionButton, ActionRow, BotCard, BotFailedAlert, BotTitle, GameMoves, GameNav } from '../play/game/GamePanel'
+import { botMood, userOutcome } from '../play/game/result'
+import { useBotChat } from '../play/game/useBotChat'
 import { GameOverDialog, endAnnouncement, endTitle } from '../play/GameOver'
 import { strengthFor, variantById, type Variant } from './catalog'
 import { FairyEngine } from './fairyEngine'
@@ -88,8 +88,7 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
   const [botFailed, setBotFailed] = useState(false)
   const [retry, setRetry] = useState(0)
   const [confirmResign, setConfirmResign] = useState(false)
-  const [chat, setChat] = useState<{ text: string; key: number } | null>(null)
-  const say = useCallback((event: ChatEvent) => setChat({ text: botLine(bot, event, lang), key: Date.now() }), [bot, lang])
+  const { chat, speak: say } = useBotChat(bot, lang)
   const engine = useRef<FairyEngine | null>(null)
   const dialogTimer = useRef<ReturnType<typeof setTimeout>>(undefined)
 
@@ -117,10 +116,9 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
       setEnd(e)
       // a question left open (resign?) is about a game that no longer goes on
       setConfirmResign(false)
-      const draw = e.result === '1/2-1/2'
-      const userWon = (e.result === '1-0') === (userColor === 'w')
-      play(draw ? 'draw' : twoPlayers || userWon ? 'win' : 'lose')
-      if (!twoPlayers) say(draw ? 'draw' : userWon ? 'lose' : 'win')
+      const outcome = userOutcome(e.result, userColor)
+      play(outcome === 'draw' ? 'draw' : twoPlayers || outcome === 'win' ? 'win' : 'lose')
+      if (!twoPlayers) say(outcome === 'draw' ? 'draw' : outcome === 'win' ? 'lose' : 'win')
       dialogTimer.current = setTimeout(() => setDialog(true), 450)
     },
     [userColor, twoPlayers, say],
@@ -260,19 +258,7 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
   const diff = variant.noMaterial ? 0 : materialDiff(position, variant.fairy) - materialDiff(startPosition, variant.fairy)
   const botEdge = userColor === 'w' ? -diff : diff
   // the bot's face follows the game, as in standard chess
-  const mood: Mood = twoPlayers
-    ? 'neutral'
-    : end
-      ? end.result === '1/2-1/2'
-        ? 'neutral'
-        : (end.result === '1-0') === (userColor === 'w')
-          ? 'sad'
-          : 'happy'
-      : botEdge >= 3
-        ? 'happy'
-        : botEdge <= -3
-          ? 'sad'
-          : 'neutral'
+  const mood: Mood = twoPlayers ? 'neutral' : botMood(end, userColor, botEdge)
   const rivalName = botName(bot, lang)
   const sideName = (c: 'w' | 'b') => t(c === 'w' ? 'common.white' : 'common.black')
   const bar = (c: 'w' | 'b') => {
@@ -285,13 +271,11 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
       <PlayerBar
         name={twoPlayers ? sideName(c) : isBot ? rivalName : t('common.you')}
         rating={tags.length ? tags.join(' · ') : undefined}
-        color={c}
-        captured={c === 'w' ? captured.byWhite : captured.byBlack}
-        advantage={c === 'w' ? diff : -diff}
+        {...sideBar(c, { ...captured, diff })}
         thinking={isBot && thinking ? t('play.thinking') : undefined}
         avatar={isBot ? <BotAvatar bot={bot} mood={mood} size={40} /> : undefined}
         bubble={isBot ? (chat ?? undefined) : undefined}
-        hue={twoPlayers ? (c === 'w' ? 40 : 230) : undefined}
+        hue={twoPlayers ? SIDE_HUE[c] : undefined}
       />
     )
   }
@@ -319,43 +303,18 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
         side={
           <Panel className="flex flex-col lg:h-full">
             {/* on phones the game actions come first, right under the board; the rival's card goes last */}
-            <div className="flex items-center gap-3 border-b border-line p-3 max-lg:order-4 max-lg:border-b-0 max-lg:border-t">
-              {!twoPlayers && <BotAvatar bot={bot} mood={mood} size={44} />}
-              <div className="min-w-0 flex-1">
-                {!twoPlayers && (
-                  <div className="font-bold">
-                    {rivalName} <span className="tabular font-normal text-fg-3">{bot.elo}</span>
-                  </div>
-                )}
-                <h1 tabIndex={-1} className={twoPlayers ? 'font-bold' : 'text-[12px] font-bold uppercase tracking-wide text-accent'}>
-                  {name}
-                </h1>
-                {/* the rule is what the game is about: let it wrap instead of cutting it off */}
-                <p className="line-clamp-3 text-[13px] text-fg-2">{t(`variants.v.${variant.id}.rule`)}</p>
-              </div>
-            </div>
-            <MoveStrip sans={sans} ply={ply} onSelect={goto} startNumber={1} blackFirst={false} className="border-b border-line max-lg:order-1 lg:hidden" />
-            <MoveList sans={sans} ply={ply} onSelect={goto} startNumber={1} blackFirst={false} className="hidden min-h-[120px] flex-1 py-1 lg:block" />
-            <div className="flex items-center justify-center gap-1 border-t border-line p-2 max-lg:order-3">
-              <button className="btn btn-ghost btn-icon" onClick={() => goto(ply - 1)} aria-label={t('review.prev')}>
-                <CaretLeft size={22} weight="bold" />
-              </button>
-              <button className="btn btn-ghost btn-icon" onClick={() => goto(ply + 1)} aria-label={t('review.next')}>
-                <CaretRight size={22} weight="bold" />
-              </button>
-              <button className="btn btn-ghost btn-icon" onClick={flip} aria-label={t('common.flip')}>
-                <ArrowsDownUp size={22} weight="bold" />
-              </button>
-            </div>
-            {botFailed && !end && (
-              <div className="flex items-center gap-3 border-t border-line p-3 max-lg:order-2" role="alert">
-                <p className="min-w-0 flex-1 text-[13px] text-fg-2">{t('play.botFailed')}</p>
-                <button className="btn shrink-0" onClick={() => setRetry((n) => n + 1)}>
-                  {t('common.retry')}
-                </button>
-              </div>
-            )}
-            <div className="grid grid-cols-2 gap-2 border-t border-line p-3 max-lg:order-2 max-lg:border-t-0">
+            <BotCard bot={twoPlayers ? undefined : bot} mood={mood}>
+              {!twoPlayers && <BotTitle name={rivalName} elo={bot.elo} />}
+              <h1 tabIndex={-1} className={twoPlayers ? 'font-bold' : 'text-[12px] font-bold uppercase tracking-wide text-accent'}>
+                {name}
+              </h1>
+              {/* the rule is what the game is about: let it wrap instead of cutting it off */}
+              <p className="line-clamp-3 text-[13px] text-fg-2">{t(`variants.v.${variant.id}.rule`)}</p>
+            </BotCard>
+            <GameMoves sans={sans} ply={ply} onSelect={goto} startNumber={1} blackFirst={false} ordered />
+            <GameNav ply={ply} goto={goto} flip={flip} ordered />
+            {botFailed && !end && <BotFailedAlert onRetry={() => setRetry((n) => n + 1)} />}
+            <ActionRow cols={2} ordered>
               {end ? (
                 <>
                   <p className="col-span-2 text-center text-[15px] font-bold" role="status">
@@ -374,7 +333,7 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
                   <ActionButton icon={<Flag size={22} weight="bold" />} label={t('play.resign')} onClick={() => setConfirmResign(true)} disabled={!count} />
                 </>
               )}
-            </div>
+            </ActionRow>
           </Panel>
         }
       />
@@ -388,17 +347,14 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
           onNew={() => nav(`/variants/${variant.id}`)}
         />
       )}
-      <Sheet open={confirmResign} onClose={() => setConfirmResign(false)} title={t('play.resign')}>
-        <p className="mb-4 text-fg-2">{t('play.confirmResign')}</p>
-        <div className="grid grid-cols-2 gap-2">
-          <button className="btn" onClick={() => setConfirmResign(false)}>
-            {t('common.cancel')}
-          </button>
-          <button className="btn btn-primary" onClick={resign}>
-            {t('play.resign')}
-          </button>
-        </div>
-      </Sheet>
+      <ConfirmSheet
+        open={confirmResign}
+        title={t('play.resign')}
+        body={t('play.confirmResign')}
+        confirmLabel={t('play.resign')}
+        onConfirm={resign}
+        onCancel={() => setConfirmResign(false)}
+      />
     </>
   )
 }

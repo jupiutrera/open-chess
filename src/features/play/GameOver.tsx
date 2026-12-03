@@ -3,13 +3,14 @@ import type { TFunction } from 'i18next'
 import { Trophy, Handshake, SmileySad, MagnifyingGlass } from '@phosphor-icons/react'
 import { Sheet } from '../../ui/kit'
 import type { GameEnd } from '../../chess/types'
+import { userOutcome } from './game/result'
 
 export type { GameEnd }
 
 /** "You won!", "Draw", "White wins"… for the finished game; userColor is undefined for two-player games. */
 export function endTitle(end: GameEnd, userColor: 'w' | 'b' | undefined, t: TFunction): string {
   if (end.result === '1/2-1/2') return t('play.draw_')
-  if (userColor) return (end.result === '1-0') === (userColor === 'w') ? t('play.youWin') : t('play.youLose')
+  if (userColor) return userOutcome(end.result, userColor) === 'win' ? t('play.youWin') : t('play.youLose')
   return end.result === '1-0' ? t('play.whiteWins') : t('play.blackWins')
 }
 
@@ -44,7 +45,7 @@ export function GameOverDialog({
 }) {
   const { t } = useTranslation()
   const draw = end.result === '1/2-1/2'
-  const userWon = userColor && !draw && (end.result === '1-0') === (userColor === 'w')
+  const userWon = !!userColor && userOutcome(end.result, userColor) === 'win'
   const title = endTitle(end, userColor, t)
   const Icon = draw ? Handshake : userColor && !userWon ? SmileySad : Trophy
   return (

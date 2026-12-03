@@ -1,25 +1,28 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { ArrowsDownUp, ArrowCounterClockwise, Flag, CaretLeft, CaretRight, Handshake, X } from '@phosphor-icons/react'
+import { ArrowCounterClockwise, Flag, Handshake, X } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { useBoardKeys } from '../../board/useBoardKeys'
 import { BoardLayout } from '../../board/BoardLayout'
-import { PlayerBar } from '../../board/PlayerBar'
-import { MoveList, MoveStrip } from '../../board/MoveList'
+import { PlayerBar, SIDE_HUE, sideBar } from '../../board/PlayerBar'
 import { useGame } from '../../chess/useGame'
 import { useClock } from '../../chess/useClock'
 import { capturedPieces, gameResultText, moveNumbering, timeoutResult } from '../../chess/util'
 import { play } from '../../chess/sounds'
+import type { Side } from '../../chess/types'
 import { saveGame } from '../../db/games'
 import { GameOverDialog, endAnnouncement, type GameEnd } from './GameOver'
 import { GameAnnouncer } from '../../board/GameAnnouncer'
 import { MoveInput } from '../../board/MoveInput'
 import { timeControl } from './timeControl'
 import { TimeControlPicker } from './TimeControlPicker'
-import { Panel, Sheet, Toggle, toast } from '../../ui/kit'
-import { ActionButton, cloneWithHistory } from './PlayBot'
-import { clearLiveGame, loadLiveGame, saveLiveGame, type LiveGame } from './liveGame'
+import { ConfirmSheet, Panel, Toggle, toast } from '../../ui/kit'
+import { ActionButton, ActionRow, EndActions, GameMoves, GameNav } from './game/GamePanel'
+import { cloneWithHistory } from './game/cloneWithHistory'
+import { useGameEnd } from './game/useGameEnd'
+import { useLiveGameAutosave } from './game/useLiveGameAutosave'
+import { clearLiveGame, loadLiveGame, type LiveGame } from './liveGame'
 import { PLAYER } from './playerName'
 
 export default function PlayLocal() {
@@ -31,44 +34,28 @@ export default function PlayLocal() {
   const tc = timeControl(tcId)
   const game = useGame()
   const [flip, setFlip] = useState(false)
-  const [end, setEnd] = useState<GameEnd | null>(null)
-  const [dialog, setDialog] = useState(false)
-  const [savedId, setSavedId] = useState<string | null>(null)
-  const ended = useRef(false)
   const [saved, setSaved] = useState(() => loadLiveGame('local'))
   // applied once the chosen time control has reset the clock
   const pendingResume = useRef<LiveGame | null>(null)
   const [confirm, setConfirm] = useState<'resign' | 'draw' | null>(null)
-  // bumped on a new game, so a save still running for the previous one can't attach its id to it
-  const gameToken = useRef(0)
-  const dialogTimer = useRef<ReturnType<typeof setTimeout>>(undefined)
-  const hadMoves = useRef(false)
 
-  const finish = async (e: GameEnd) => {
-    if (ended.current) return
-    ended.current = true
-    setEnd(e)
-    clock.stop()
-    play('end')
-    const token = gameToken.current
-    const pending = saveGame({
-      source: 'local',
-      chess: cloneWithHistory(game.chess),
-      white: PLAYER.white,
-      black: PLAYER.black,
-      result: e.result,
-      timeControl: tc.base ? `${tc.base}+${tc.inc}` : '-',
-      termination: e.reason,
-    })
-    // until it's in the DB the game stays resumable
-    const row = await pending.catch(() => null)
-    if (token !== gameToken.current) return
-    if (row) {
-      clearLiveGame('local')
-      setSavedId(row.id)
-    } else toast(t('play.saveFailed'), 'error')
-    dialogTimer.current = setTimeout(() => setDialog(true), 400)
-  }
+  const { end, endRef, finish, savedId, dialog, setDialog, reset: resetEnd } = useGameEnd<GameEnd>({
+    // two players at one screen: nobody to cheer for
+    sound: () => 'end',
+    onEnd: () => clock.stop(),
+    save: (e) =>
+      saveGame({
+        source: 'local',
+        chess: cloneWithHistory(game.chess),
+        white: PLAYER.white,
+        black: PLAYER.black,
+        result: e.result,
+        timeControl: tc.base ? `${tc.base}+${tc.inc}` : '-',
+        termination: e.reason,
+      }),
+    liveKind: 'local',
+    dialogDelay: 400,
+  })
 
   const clock = useClock(tc.base, tc.inc, (side) => void finish(timeoutResult(game.chess, side)))
   const liveFen = game.fens[game.fens.length - 1]
@@ -91,35 +78,16 @@ export default function PlayLocal() {
   }
 
   // autosave after every move and when the page is hidden or left
-  const persist = useRef(() => {})
-  persist.current = () => {
-    if (ended.current || !started) return
-    // taken back to the start: the old saved position mustn't stay resumable
-    if (!game.chess.history().length) {
-      if (hadMoves.current) clearLiveGame('local')
-      return
-    }
-    hadMoves.current = true
-    saveLiveGame({
-      kind: 'local',
-      tc: tcId,
-      autoFlip,
-      sans: game.chess.history(),
-      clock: clock.enabled ? { w: clock.left('w'), b: clock.left('b') } : undefined,
-    })
-  }
-  useEffect(() => persist.current(), [liveFen])
-  useEffect(() => {
-    const save = () => persist.current()
-    window.addEventListener('pagehide', save)
-    document.addEventListener('visibilitychange', save)
-    return () => {
-      window.removeEventListener('pagehide', save)
-      document.removeEventListener('visibilitychange', save)
-      save()
-      clearTimeout(dialogTimer.current)
-    }
-  }, [])
+  const autosave = useLiveGameAutosave('local', {
+    position: liveFen,
+    skip: () => !!endRef.current || !started,
+    snapshot: () => {
+      const sans = game.chess.history()
+      return sans.length
+        ? { kind: 'local', tc: tcId, autoFlip, sans, clock: clock.enabled ? { w: clock.left('w'), b: clock.left('b') } : undefined }
+        : null
+    },
+  })
 
   useEffect(() => {
     const r = gameResultText(game.chess)
@@ -134,17 +102,7 @@ export default function PlayLocal() {
   const cap = useMemo(() => capturedPieces(game.fen, game.startFen), [game.fen, game.startFen])
   const numbering = useMemo(() => moveNumbering(game.startFen), [game.startFen])
 
-  const bar = (c: 'w' | 'b') => (
-    <PlayerBar
-      name={c === 'w' ? t('common.white') : t('common.black')}
-      color={c}
-      captured={c === 'w' ? cap.byWhite : cap.byBlack}
-      advantage={c === 'w' ? cap.diff : -cap.diff}
-      clock={clock.enabled ? clock.time[c] : undefined}
-      clockActive={clock.active === c}
-      hue={c === 'w' ? 40 : 230}
-    />
-  )
+  const bar = (c: Side) => <PlayerBar name={c === 'w' ? t('common.white') : t('common.black')} {...sideBar(c, cap, clock)} hue={SIDE_HUE[c]} />
 
   if (!started) {
     return (
@@ -193,19 +151,14 @@ export default function PlayLocal() {
 
   // from the board or typed in
   const onMove = (from: string, to: string, promotion?: string) => {
-    if (ended.current || !game.atLive) return
+    if (endRef.current || !game.atLive) return
     const before = game.chess.turn()
     if (game.move(from, to, promotion)) clock.press(before)
   }
 
   const newGame = () => {
-    gameToken.current++
-    clearTimeout(dialogTimer.current)
-    hadMoves.current = false
-    ended.current = false
-    setEnd(null)
-    setDialog(false)
-    setSavedId(null)
+    resetEnd()
+    autosave.forget()
     clearLiveGame('local')
     game.reset()
     clock.reset()
@@ -249,35 +202,12 @@ export default function PlayLocal() {
         }
         side={
           <Panel className="flex flex-col lg:h-full">
-            <MoveStrip sans={game.sans} ply={game.ply} onSelect={game.goto} {...numbering} className="border-b border-line lg:hidden" />
-            <MoveList sans={game.sans} ply={game.ply} onSelect={game.goto} {...numbering} className="hidden min-h-[120px] flex-1 py-1 lg:block" />
+            <GameMoves sans={game.sans} ply={game.ply} onSelect={game.goto} {...numbering} />
             {!end && <MoveInput fen={liveFen} disabled={!game.atLive} onMove={onMove} className="border-t border-line p-3" />}
-            <div className="flex items-center justify-center gap-1 border-t border-line p-2">
-              <button className="btn btn-ghost btn-icon" onClick={() => game.goto(game.ply - 1)} aria-label={t('review.prev')}>
-                <CaretLeft size={22} weight="bold" />
-              </button>
-              <button className="btn btn-ghost btn-icon" onClick={() => game.goto(game.ply + 1)} aria-label={t('review.next')}>
-                <CaretRight size={22} weight="bold" />
-              </button>
-              <button className="btn btn-ghost btn-icon" onClick={() => setFlip((f) => !f)} aria-label={t('common.flip')}>
-                <ArrowsDownUp size={22} weight="bold" />
-              </button>
-            </div>
-            <div className="grid grid-cols-3 gap-2 border-t border-line p-3">
+            <GameNav ply={game.ply} goto={game.goto} flip={() => setFlip((f) => !f)} />
+            <ActionRow cols={3}>
               {end ? (
-                <>
-                  <button className="btn btn-primary col-span-3" disabled={!savedId} onClick={() => savedId && nav(`/review/${savedId}`)}>
-                    {t('play.gameReview')}
-                  </button>
-                  <div className="col-span-3 grid grid-cols-2 gap-2">
-                    <button className="btn" onClick={newGame}>
-                      {t('play.rematch')}
-                    </button>
-                    <button className="btn" onClick={toSetup}>
-                      {t('play.newGame')}
-                    </button>
-                  </div>
-                </>
+                <EndActions savedId={savedId} onReview={(id) => nav(`/review/${id}`)} onRematch={newGame} onNew={toSetup} />
               ) : (
                 <>
                   <ActionButton
@@ -299,7 +229,7 @@ export default function PlayLocal() {
                   )}
                 </>
               )}
-            </div>
+            </ActionRow>
           </Panel>
         }
       />
@@ -314,19 +244,14 @@ export default function PlayLocal() {
           onNew={toSetup}
         />
       )}
-      <Sheet open={!!confirm} onClose={() => setConfirm(null)} title={confirm === 'draw' ? t('play.draw') : t('play.resign')}>
-        <p className="mb-4 text-fg-2">
-          {confirm === 'draw' ? t('play.confirmDraw') : t('play.confirmResignSide', { side: turn === 'w' ? t('common.white') : t('common.black') })}
-        </p>
-        <div className="grid grid-cols-2 gap-2">
-          <button className="btn" onClick={() => setConfirm(null)}>
-            {t('common.cancel')}
-          </button>
-          <button className="btn btn-primary" onClick={decide}>
-            {confirm === 'draw' ? t('play.acceptDraw') : t('play.resign')}
-          </button>
-        </div>
-      </Sheet>
+      <ConfirmSheet
+        open={!!confirm}
+        title={confirm === 'draw' ? t('play.draw') : t('play.resign')}
+        body={confirm === 'draw' ? t('play.confirmDraw') : t('play.confirmResignSide', { side: turn === 'w' ? t('common.white') : t('common.black') })}
+        confirmLabel={confirm === 'draw' ? t('play.acceptDraw') : t('play.resign')}
+        onConfirm={decide}
+        onCancel={() => setConfirm(null)}
+      />
     </>
   )
 }

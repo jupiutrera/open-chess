@@ -22,8 +22,6 @@ export function reloadOnce(): boolean {
   return true
 }
 
-/** Called once the app has run fine for a while: a later deploy in the same session may reload again. */
-
 const isChunkError = (e: unknown) =>
   e instanceof Error && /dynamically imported module|Importing a module script failed|Unable to preload|Loading chunk/i.test(e.message)
 

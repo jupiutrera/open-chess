@@ -1,5 +1,27 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { PieceIcon } from './PieceIcon'
+import type { Side } from '../chess/types'
+
+/** The avatar hue of each side when both players sit at this screen. */
+export const SIDE_HUE: Record<Side, number> = { w: 40, b: 230 }
+
+/**
+ * The props of one side's bar that follow from the game: the pieces it has taken, its material
+ * edge (`diff` is White's) and its clock, when the game has one.
+ */
+export function sideBar(
+  side: Side,
+  material: { byWhite: string[]; byBlack: string[]; diff: number },
+  clock?: { enabled: boolean; time: Record<Side, number>; active: Side | null },
+) {
+  return {
+    color: side,
+    captured: side === 'w' ? material.byWhite : material.byBlack,
+    advantage: side === 'w' ? material.diff : -material.diff,
+    clock: clock?.enabled ? clock.time[side] : undefined,
+    clockActive: clock ? clock.active === side : undefined,
+  }
+}
 
 export function Avatar({ label, hue, size = 40, children }: { label: string; hue?: number; size?: number; children?: ReactNode }) {
   return (

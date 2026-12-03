@@ -1,6 +1,6 @@
 import { Chess, type Move } from 'chess.js'
 import type { Engine, PvLine, Score } from '../../engine/engine'
-import { epd, uciOf } from '../../chess/util'
+import { epd, fenTurn, uciOf } from '../../chess/util'
 import { winPercent } from '../review/classify'
 import type { ChatEvent, ChatStyle } from './botChat'
 import type { ChallengeKind } from './challenges'
@@ -8,6 +8,7 @@ import type { Lang } from '../../settings'
 import type { CloneRow } from '../../db/db'
 import { localize } from '../../i18n/content'
 import { pickStyled, styleBonus, styleMargin, type PlayStyle } from './styles'
+import { parseRivalId, type Rival } from '../league/league'
 
 export type BotGroup = 'beginner' | 'intermediate' | 'advanced' | 'master' | 'engine' | 'challenge' | 'clone' | 'league'
 
@@ -284,6 +285,20 @@ export function botById(id: string): Bot | undefined {
   return BOTS.find((b) => b.id === id)
 }
 
+/** What a bot id names: a built-in bot, a clone (its row is in the database) or a league rival. */
+export type BotRef = { kind: 'builtin'; bot: Bot } | { kind: 'clone'; cloneId: string } | { kind: 'rival'; rival: Rival }
+
+const CLONE_PREFIX = 'clone-'
+
+/** Reads a bot id; null when it names no bot. */
+export function resolveBot(id: string): BotRef | null {
+  if (id.startsWith(CLONE_PREFIX)) return { kind: 'clone', cloneId: id.slice(CLONE_PREFIX.length) }
+  const rival = parseRivalId(id)
+  if (rival) return { kind: 'rival', rival }
+  const bot = botById(id)
+  return bot ? { kind: 'builtin', bot } : null
+}
+
 /** From this rating up the bots play at full strength, thinking this long (ms). */
 export const FULL_STRENGTH = { elo: 3200, movetime: 1200 }
 /** From this rating up Stockfish's own UCI_Elo limiter sets the strength; below it, weakParams. */
@@ -439,7 +454,7 @@ export async function rankMoves(
 ): Promise<{ moves: RankedMove[]; complete: boolean }> {
   const legal = new Chess(fen).moves().length
   const r = await engine.search(fen, { depth: opts.depth ?? 8, movetime: opts.movetime, multipv: legal, history: engineHistory(opts.history) })
-  const whiteToMove = fen.split(' ')[1] !== 'b'
+  const whiteToMove = fenTurn(fen) === 'w'
   const seen = new Set<string>()
   const moves: RankedMove[] = []
   for (const l of r.lines) {
