@@ -177,6 +177,25 @@ test('navigating names the tab and focuses the new heading', { tag: '@mobile' },
   await expect(page).toHaveTitle('Puzzles · Open Chess')
 })
 
+test('the league, the challenges and the variants are reached from the navigation', { tag: '@mobile' }, async ({ page }) => {
+  const toPlay = async () => {
+    await page.goto('/#/')
+    await page.locator('nav a:visible', { hasText: /^Play$/ }).click()
+    await expect(page.locator('main h1')).toHaveText('Play')
+  }
+  await toPlay()
+  await page.getByRole('link', { name: 'League' }).first().click()
+  await expect(page.locator('main h1')).toHaveText('League')
+
+  await toPlay()
+  await page.getByRole('radio', { name: 'Challenges' }).click()
+  await expect(page.getByRole('button', { name: /^Meltfish/ })).toBeVisible()
+
+  await toPlay()
+  await page.getByRole('link', { name: 'Variants' }).first().click()
+  await expect(page.locator('main h1')).toHaveText('Variants')
+})
+
 /** A bot game left in the middle, as the app saves it. */
 const savedPipGame = JSON.stringify({ kind: 'bot', botId: 'pip', userColor: 'w', tc: 'none', sans: ['e4', 'e5'], savedAt: Date.now() })
 
