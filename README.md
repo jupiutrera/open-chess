@@ -79,9 +79,11 @@ Open Chess puts those pieces together in one app with a clean, familiar interfac
 
 **🎯 Five optional helps.** Evaluation bar, threat arrows, suggestion arrows, live move feedback and engine lines. Turn them on before or during a game.
 
-**🧩 Puzzles.** 104,000 Lichess puzzles with Glicko-2 rating, 47 themes, a daily puzzle, **Puzzle Sprint** (3 min, 5 min and survival), **Puzzle Streak** (no clock, each one harder, one miss ends it) and **mistake puzzles** taken from your own reviewed games.
+**🧩 Puzzles.** 104,000 Lichess puzzles with Glicko-2 rating, 47 themes, a daily puzzle, **Puzzle Sprint** (3 min, 5 min and survival), **Puzzle Streak** (no clock, each one harder, one miss ends it) and **mistake puzzles** taken from your own reviewed games, which come back for review after 1, 3, 7, 14 and 30 days.
 
-**🩺 Your weak spots.** A profile of the mistakes in your reviewed games, by phase, tactical theme and opening, with a trend over time and **a week of puzzles** aimed at what you get wrong most.
+**🩺 Your weak spots.** A profile of the mistakes in your reviewed games, by phase, tactical theme and opening, with a trend over time, the last 30 days against the 30 before, and **a week of puzzles** aimed at what you get wrong most.
+
+**🎯 Daily goals.** Three small goals a day (puzzles, puzzles from your own mistakes and a game against a bot), a streak of days and **badges**, all worked out from your own history, offline.
 
 **📖 Openings.** An explorer with 3,865 named openings, masters and Lichess stats, and a **repertoire trainer** with spaced repetition (SM-2).
 

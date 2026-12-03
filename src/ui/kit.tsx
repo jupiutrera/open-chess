@@ -376,3 +376,18 @@ export function timeAgo(ts: number, lang: string): string {
   if (abs < 86400 * 30) return rtf.format(Math.round(diff / 86400), 'day')
   return new Date(ts).toLocaleDateString(lang)
 }
+
+/** The current time, refreshed every minute and when the tab comes back: for what falls due as time passes. */
+export function useNow(): number {
+  const [now, setNow] = useState(Date.now)
+  useEffect(() => {
+    const tick = () => document.visibilityState === 'visible' && setNow(Date.now())
+    const timer = setInterval(tick, 60_000)
+    document.addEventListener('visibilitychange', tick)
+    return () => {
+      clearInterval(timer)
+      document.removeEventListener('visibilitychange', tick)
+    }
+  }, [])
+  return now
+}

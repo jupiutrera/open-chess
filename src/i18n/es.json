@@ -653,7 +653,16 @@
     "openingTitle": "Por apertura",
     "noOpenings": "Aún no hay al menos dos partidas de una misma apertura.",
     "games_one": "{{count}} partida",
-    "games_other": "{{count}} partidas"
+    "games_other": "{{count}} partidas",
+    "formTitle": "Últimos 30 días",
+    "formFew": "Aún faltan partidas",
+    "formBetter": "{{diff}} errores menos cada 100 jugadas que en los 30 días anteriores.",
+    "formWorse": "{{diff}} errores más cada 100 jugadas que en los 30 días anteriores.",
+    "formSame": "El mismo ritmo de errores que en los 30 días anteriores.",
+    "formNoCompare": "La comparación aparece cuando los dos periodos tienen al menos {{games}} partidas revisadas.",
+    "formWhite": "Con blancas",
+    "formBlack": "Con negras",
+    "formRecord": "{{wins}} ganadas · {{draws}} tablas · {{losses}} perdidas"
   },
   "clone": {
     "title": "Clones",
@@ -860,5 +869,33 @@
     "ratingNote": "En las variantes la puntuación es aproximada: los bots conservan su fuerza, no sus aperturas ni su estilo.",
     "checksGiven": "Jaques: {{n}}/3",
     "loadFailed": "No se han podido cargar las reglas de las variantes."
+  },
+  "goals": {
+    "title": "Metas diarias",
+    "intro": "Tres metas pequeñas al día, contadas a partir de los puzzles que resuelves y las partidas que juegas.",
+    "today": "Hoy",
+    "todayDone": "{{done}} de {{total}} cumplidas hoy",
+    "streak_one": "{{count}} día seguido",
+    "streak_other": "{{count}} días seguidos",
+    "streakHelp": "Un día cuenta cuando resuelves un puzzle o terminas una partida contra un bot. La racha de ayer aguanta hasta que acabe hoy.",
+    "week": "Últimos 7 días",
+    "dayLabel": "{{date}}: {{done}} de {{total}} metas",
+    "badges": "Insignias",
+    "earned": "Conseguida",
+    "note": "El mismo puzzle cuenta una vez al día. Todo esto se calcula a partir de tu propio historial, así que funciona sin conexión.",
+    "goal": {
+      "puzzles": "Resuelve {{n}} puzzles distintos",
+      "mistakes": "Resuelve {{n}} puzzles de tus propios errores",
+      "games": "Termina una partida contra un bot"
+    },
+    "badge": {
+      "firstPuzzle": "Primer puzzle resuelto",
+      "puzzles25": "25 puzzles distintos resueltos",
+      "mistakes2": "2 puzzles de tus errores resueltos",
+      "firstGame": "Primera partida contra un bot terminada",
+      "games10": "10 partidas contra bots terminadas",
+      "streak3": "3 días seguidos",
+      "streak7": "7 días seguidos"
+    }
   }
 }

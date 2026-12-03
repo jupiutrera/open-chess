@@ -319,11 +319,11 @@
     "mistakesEmpty": "Henüz pratik yapılacak hata yok. Oyun oynayın veya içe aktarın, inceleyin; yanlış yaptığınız konumlar burada görünecektir.",
     "mistakeContext": "{{opponent}} karşısında {{san}} ({{quality}}) oynadınız. En iyi hamleyi bulun.",
     "memoryCounts": "Tekrar: {{due}} · yeni: {{fresh}} · öğrenildi: {{learned}}",
-    "memoryHow": "Çözdüğün konum 1, 3, 7, 14 ve 30 gün sonra geri gelir. Kaçırdığın konum bugün için kalır.",
-    "memoryAhead": "Bugün tekrar edilecek bir şey yok. Önceden çalışabilirsin.",
+    "memoryHow": "Çözdüğünüz konum 1, 3, 7, 14 ve 30 gün sonra geri gelir. Kaçırdığınız konum bugün için kalır.",
+    "memoryAhead": "Bugün tekrar edilecek bir şey yok. Önceden çalışabilirsiniz.",
     "memoryDone": "Bugünlük bu kadar.",
     "memoryAll": "Hepsini çalış",
-    "memoryAllOn": "Henüz zamanı gelmeyenler dahil hepsini çalışıyorsun.",
+    "memoryAllOn": "Henüz zamanı gelmeyenler dahil hepsini çalışıyorsunuz.",
     "memoryToday": "Yalnızca bugünküler",
     "seeGame": "Oyunu gör",
     "missed": "Kaçırılan bulmacalar",
@@ -653,7 +653,16 @@
     "openingTitle": "Açılışa göre",
     "noOpenings": "Henüz en az iki oyunu olan bir açılış yok.",
     "games_one": "{{count}} oyun",
-    "games_other": "{{count}} oyun"
+    "games_other": "{{count}} oyun",
+    "formTitle": "Son 30 gün",
+    "formFew": "Henüz yeterli oyun yok",
+    "formBetter": "Önceki 30 güne göre her 100 hamlede {{diff}} daha az hata.",
+    "formWorse": "Önceki 30 güne göre her 100 hamlede {{diff}} daha fazla hata.",
+    "formSame": "Hata oranı önceki 30 günle aynı.",
+    "formNoCompare": "Karşılaştırma, her iki dönemde de en az {{games}} incelenmiş oyun olduğunda görünür.",
+    "formWhite": "Beyazla",
+    "formBlack": "Siyahla",
+    "formRecord": "{{wins}} galibiyet · {{draws}} beraberlik · {{losses}} mağlubiyet"
   },
   "clone": {
     "title": "Klonlar",
@@ -860,5 +869,33 @@
     "ratingNote": "Varyantlarda puan yaklaşıktır: botlar güçlerini korur, açılışlarını ve stillerini değil.",
     "checksGiven": "Şah: {{n}}/3",
     "loadFailed": "Varyantların kuralları yüklenemedi."
+  },
+  "goals": {
+    "title": "Günlük hedefler",
+    "intro": "Günde üç küçük hedef; çözdüğünüz bulmacalardan ve oynadığınız oyunlardan sayılır.",
+    "today": "Bugün",
+    "todayDone": "Bugün {{total}} hedeften {{done}} tamamlandı",
+    "streak_one": "Art arda {{count}} gün",
+    "streak_other": "Art arda {{count}} gün",
+    "streakHelp": "Bir bulmaca çözdüğünüzde veya bota karşı bir oyunu bitirdiğinizde o gün sayılır. Dünkü seri bugünün sonuna kadar geçerlidir.",
+    "week": "Son 7 gün",
+    "dayLabel": "{{date}}: {{total}} hedeften {{done}}",
+    "badges": "Rozetler",
+    "earned": "Kazanıldı",
+    "note": "Aynı bulmaca günde bir kez sayılır. Buradaki her şey kendi geçmişinizden hesaplanır; bu yüzden çevrimdışı çalışır.",
+    "goal": {
+      "puzzles": "{{n}} farklı bulmaca çözün",
+      "mistakes": "Kendi hatalarınızdan {{n}} bulmaca çözün",
+      "games": "Bota karşı bir oyunu bitirin"
+    },
+    "badge": {
+      "firstPuzzle": "İlk bulmaca çözüldü",
+      "puzzles25": "25 farklı bulmaca çözüldü",
+      "mistakes2": "Kendi hatalarınızdan 2 bulmaca çözüldü",
+      "firstGame": "Bota karşı ilk oyun bitirildi",
+      "games10": "Botlara karşı 10 oyun bitirildi",
+      "streak3": "Art arda 3 gün",
+      "streak7": "Art arda 7 gün"
+    }
   }
 }

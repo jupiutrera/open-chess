@@ -653,7 +653,16 @@
     "openingTitle": "按开局",
     "noOpenings": "还没有至少下过两盘的开局。",
     "games_one": "{{count}} 盘",
-    "games_other": "{{count}} 盘"
+    "games_other": "{{count}} 盘",
+    "formTitle": "最近 30 天",
+    "formFew": "对局还不够",
+    "formBetter": "每 100 步比再往前 30 天少出错 {{diff}} 次。",
+    "formWorse": "每 100 步比再往前 30 天多出错 {{diff}} 次。",
+    "formSame": "出错率与再往前 30 天相同。",
+    "formNoCompare": "两个时间段都至少有 {{games}} 盘已复盘的对局后，才会显示对比。",
+    "formWhite": "执白",
+    "formBlack": "执黑",
+    "formRecord": "胜 {{wins}} · 和 {{draws}} · 负 {{losses}}"
   },
   "clone": {
     "title": "克隆",
@@ -860,5 +869,33 @@
     "ratingNote": "在变体中等级分只是近似值：机器人保留棋力，但不保留开局和风格。",
     "checksGiven": "将军：{{n}}/3",
     "loadFailed": "无法加载变体规则。"
+  },
+  "goals": {
+    "title": "每日目标",
+    "intro": "每天三个小目标，根据你解的谜题和下的棋局自动统计。",
+    "today": "今天",
+    "todayDone": "今天已完成 {{done}}/{{total}}",
+    "streak_one": "连续 {{count}} 天",
+    "streak_other": "连续 {{count}} 天",
+    "streakHelp": "解出一道谜题或下完一盘对机器人的棋，这一天就算数。昨天的连续记录可以保留到今天结束。",
+    "week": "最近 7 天",
+    "dayLabel": "{{date}}：完成 {{done}}/{{total}} 个目标",
+    "badges": "徽章",
+    "earned": "已获得",
+    "note": "同一道谜题每天只算一次。这里的一切都根据你自己的记录计算，离线也能用。",
+    "goal": {
+      "puzzles": "解出 {{n}} 道不同的谜题",
+      "mistakes": "解出 {{n}} 道来自你自己失误的谜题",
+      "games": "下完一盘对机器人的棋"
+    },
+    "badge": {
+      "firstPuzzle": "解出第一道谜题",
+      "puzzles25": "解出 25 道不同的谜题",
+      "mistakes2": "解出 2 道来自自己失误的谜题",
+      "firstGame": "下完第一盘对机器人的棋",
+      "games10": "下完 10 盘对机器人的棋",
+      "streak3": "连续 3 天",
+      "streak7": "连续 7 天"
+    }
   }
 }

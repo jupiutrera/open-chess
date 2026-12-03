@@ -7,6 +7,7 @@ import { PageHeader, Panel, SkeletonText } from '../../ui/kit'
 import { db, kvGet, kvSet } from '../../db/db'
 import { fmtDecimal } from '../../i18n/format'
 import { useSettings } from '../../settings'
+import { FORM_MIN_GAMES, recentForm, type Form, type FormSample } from './form'
 import { PHASES, TREND_GAMES, buildPlan, buildProfile, dayKey, dayProgress, planIsCurrent, weekStart, type PlanDay, type Profile, type WeeklyPlan } from './profile'
 
 /** Below this many reviewed games the profile is mostly noise. */
@@ -18,6 +19,7 @@ export default function Training() {
   const games = useLiveQuery(() => db.games.filter((g) => !g.deleted && !!g.review && !!g.userColor).toArray(), [])
   const profile = useMemo(() => (games ? buildProfile(games) : undefined), [games])
   const ready = !!profile && profile.games >= MIN_GAMES
+  const form = useMemo(() => (games ? recentForm(games) : undefined), [games])
 
   // the stored plan, live (a sync pull or another tab may write it) and only while it is this week's;
   // a new one is made once the profile can back it
@@ -55,6 +57,7 @@ export default function Training() {
             <p className="text-fg-2">{t('training.basedOn', { count: profile.games, moves: profile.moves })}</p>
             <Weaknesses profile={profile} />
             {plan && <Plan plan={plan} onRedo={() => makePlan(profile)} />}
+            {form && form.recent.games > 0 && <RecentForm form={form} />}
             <div className="grid gap-4 lg:grid-cols-2">
               <Phases profile={profile} />
               <Openings profile={profile} />
@@ -115,6 +118,49 @@ function Trend({ recent, before }: NonNullable<Profile['trend']>) {
       <Icon size={20} weight="bold" className="shrink-0" />
       {t(better ? 'training.trendBetter' : 'training.trendWorse', { games: TREND_GAMES, recent: fmtDecimal(recent.per100), before: fmtDecimal(before.per100) })}
     </p>
+  )
+}
+
+/** The last 30 days against the 30 before, and how each colour went. */
+function RecentForm({ form }: { form: Form }) {
+  const { t } = useTranslation()
+  const figure = (s: FormSample) => (s.per100 === null ? '–' : fmtDecimal(s.per100))
+  const { change } = form
+  const Icon = change !== null && change > 0 ? TrendUp : TrendDown
+  return (
+    <section>
+      <h2 className="mb-2 text-[18px] font-extrabold">{t('training.formTitle')}</h2>
+      <Panel className="p-4">
+        <div className="flex items-baseline gap-3">
+          <span className="tabular text-[28px] font-extrabold leading-none">{figure(form.recent)}</span>
+          <span className="min-w-0 text-[13px] text-fg-3">
+            {t('training.per100')} · {form.recent.per100 === null ? t('training.formFew') : t('training.games', { count: form.recent.games })}
+          </span>
+        </div>
+        {change === null ? (
+          <p className="mt-3 text-[14px] text-fg-3">{t('training.formNoCompare', { games: FORM_MIN_GAMES })}</p>
+        ) : change === 0 ? (
+          <p className="mt-3 text-[14px] text-fg-2">{t('training.formSame')}</p>
+        ) : (
+          <p className={`mt-3 flex items-center gap-2 text-[14px] ${change < 0 ? 'text-accent' : 'text-danger'}`}>
+            <Icon size={20} weight="bold" className="shrink-0" />
+            {t(change < 0 ? 'training.formBetter' : 'training.formWorse', { diff: fmtDecimal(Math.abs(change)) })}
+          </p>
+        )}
+        <ul className="mt-3 divide-y divide-line border-t border-line text-[14px]">
+          {(['white', 'black'] as const).map((side) => {
+            const s = form[side]
+            return (
+              <li key={side} className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 py-2 last:pb-0">
+                <span className="font-semibold">{t(side === 'white' ? 'training.formWhite' : 'training.formBlack')}</span>
+                <span className="tabular min-w-0 flex-1 text-[13px] text-fg-3">{t('training.formRecord', { wins: s.wins, draws: s.draws, losses: s.losses })}</span>
+                <span className="tabular shrink-0 text-fg-2">{figure(s)}</span>
+              </li>
+            )
+          })}
+        </ul>
+      </Panel>
+    </section>
   )
 }
 

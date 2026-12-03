@@ -653,7 +653,16 @@
     "openingTitle": "Per apertura",
     "noOpenings": "Non c’è ancora un’apertura giocata in almeno due partite.",
     "games_one": "{{count}} partita",
-    "games_other": "{{count}} partite"
+    "games_other": "{{count}} partite",
+    "formTitle": "Ultimi 30 giorni",
+    "formFew": "Ancora poche partite",
+    "formBetter": "{{diff}} errori in meno ogni 100 mosse rispetto ai 30 giorni precedenti.",
+    "formWorse": "{{diff}} errori in più ogni 100 mosse rispetto ai 30 giorni precedenti.",
+    "formSame": "Lo stesso ritmo di errori dei 30 giorni precedenti.",
+    "formNoCompare": "Il confronto compare quando entrambi i periodi hanno almeno {{games}} partite analizzate.",
+    "formWhite": "Con il Bianco",
+    "formBlack": "Con il Nero",
+    "formRecord": "{{wins}} vinte · {{draws}} patte · {{losses}} perse"
   },
   "clone": {
     "title": "Cloni",
@@ -860,5 +869,33 @@
     "ratingNote": "Nelle varianti il punteggio è approssimativo: i bot mantengono la loro forza, non le loro aperture né il loro stile.",
     "checksGiven": "Scacchi: {{n}}/3",
     "loadFailed": "Non è stato possibile caricare le regole delle varianti."
+  },
+  "goals": {
+    "title": "Obiettivi del giorno",
+    "intro": "Tre piccoli obiettivi al giorno, contati dai problemi che risolvi e dalle partite che giochi.",
+    "today": "Oggi",
+    "todayDone": "{{done}} su {{total}} raggiunti oggi",
+    "streak_one": "{{count}} giorno di fila",
+    "streak_other": "{{count}} giorni di fila",
+    "streakHelp": "Un giorno conta quando risolvi un problema o finisci una partita contro un bot. La serie di ieri resta valida fino a fine giornata.",
+    "week": "Ultimi 7 giorni",
+    "dayLabel": "{{date}}: {{done}} obiettivi su {{total}}",
+    "badges": "Distintivi",
+    "earned": "Ottenuto",
+    "note": "Lo stesso problema conta una volta al giorno. Tutto è calcolato dalla tua cronologia, quindi funziona offline.",
+    "goal": {
+      "puzzles": "Risolvi {{n}} problemi diversi",
+      "mistakes": "Risolvi {{n}} problemi tratti dai tuoi errori",
+      "games": "Finisci una partita contro un bot"
+    },
+    "badge": {
+      "firstPuzzle": "Primo problema risolto",
+      "puzzles25": "25 problemi diversi risolti",
+      "mistakes2": "2 problemi dai tuoi errori risolti",
+      "firstGame": "Prima partita contro un bot finita",
+      "games10": "10 partite contro i bot finite",
+      "streak3": "3 giorni di fila",
+      "streak7": "7 giorni di fila"
+    }
   }
 }
