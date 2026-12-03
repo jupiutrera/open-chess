@@ -93,7 +93,7 @@ Open Chess puts those pieces together in one app with a clean, familiar interfac
 
 **🎨 Your way.** 9 piece sets, 5 boards, light, dark or system theme, 5 recorded sound sets, L-shaped knight arrows and haptics on Android.
 
-**🌍 In your language.** Español, English, Français, Italiano, 中文 and 日本語, including the lessons and everything the bots say.
+**🌍 In your language.** Español, English, Français, Italiano, 中文, 日本語 and Polski, including the lessons and everything the bots say. The interface is also in Türkçe.
 
 ## 📸 Screenshots
 

@@ -12,7 +12,7 @@ import { isGoodAlternative, mistakePuzzles, type MistakePuzzle } from './mistake
 
 /** Replays the positions where the user went wrong in their reviewed games. */
 export default function PuzzleMistakes() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const nav = useNavigate()
   const [list, setList] = useState<MistakePuzzle[] | null>(null)
   const [i, setI] = useState(0)
@@ -83,7 +83,7 @@ export default function PuzzleMistakes() {
           </div>
           {puzzle && (
             <p className="px-4 pb-3 text-[14px] text-fg-2">
-              {t('puzzles.mistakeContext', { opponent: puzzle.opponent, san: puzzle.san, quality: t(`review.q.${puzzle.quality}`).toLocaleLowerCase() })}
+              {t('puzzles.mistakeContext', { opponent: puzzle.opponent, san: puzzle.san, quality: t(`review.q.${puzzle.quality}`).toLocaleLowerCase(i18n.language) })}
             </p>
           )}
           <div className="grid grid-cols-2 gap-2 border-t border-line p-3">

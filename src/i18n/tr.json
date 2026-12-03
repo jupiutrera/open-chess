@@ -114,7 +114,8 @@
       "resign": "terk ile",
       "timeout": "süre bitimi ile",
       "agreement": "anlaşma ile",
-      "timeoutVsInsufficient": "süre bitimi ve yetersiz materyal ile"
+      "timeoutVsInsufficient": "süre bitimi ve yetersiz materyal ile",
+      "goal": "varyant kuralı ile"
     },
     "confirmResign": "Terk etmek istediğinizden emin misiniz?",
     "record": "Dereceniz: {{w}} G · {{d}} B · {{l}} M",
@@ -745,5 +746,112 @@
     "abandonedTag": "Terk edildi",
     "ratingChange": "Puan {{before}} → {{after}}",
     "replaceSaved": "{{name}} ile bitmemiş bir lig oyununuz var. Başka bir oyuna başlamak bunu kayıp sayar."
+  },
+  "variants": {
+    "title": "Varyantlar",
+    "intro": "Başka tahtalar, başka taşlar ve başka kurallar. Her zamanki botlara karşı ya da aynı ekranda biriyle oyna.",
+    "short": "Mini tahtalar, özel taşlar ve başka kurallar",
+    "family": {
+      "mini": {
+        "name": "Mini satranç",
+        "hint": "Küçük tahtalar ve birkaç dakikalık oyunlar."
+      },
+      "pieces": {
+        "name": "Özel taşlar",
+        "hint": "İki taşın hamlelerini birleştiren taşlar."
+      },
+      "armies": {
+        "name": "Eşit olmayan ordular",
+        "hint": "Her tarafın gücü farklı."
+      },
+      "rules": {
+        "name": "Başka kurallar",
+        "hint": "Her zamanki taşlar, başka bir kazanma yolu."
+      }
+    },
+    "v": {
+      "gardner": {
+        "name": "Gardner",
+        "rule": "Satrancın tamamı 5×5 tahtada. Rok ve piyonun çift adımı yok."
+      },
+      "losalamos": {
+        "name": "Los Alamos",
+        "rule": "Filsiz, roksuz ve çift adımsız 6×6: bir insanı yenen ilk programın satrancı."
+      },
+      "microchess": {
+        "name": "Mikro satranç",
+        "rule": "Her tarafta tek piyonla 4×5. Her hamle önemli."
+      },
+      "petty": {
+        "name": "Petty satrancı",
+        "rule": "Vezirin köşede durduğu 5×6. Rok ve çift adım yok."
+      },
+      "capablanca": {
+        "name": "Capablanca",
+        "rule": "İki yeni taşlı 10×8 tahta: şansölye (kale + at) ve başpiskopos (fil + at)."
+      },
+      "amazon": {
+        "name": "Amazon",
+        "rule": "Vezir, hem vezir hem at gibi hareket eden bir amazona dönüşür."
+      },
+      "almost": {
+        "name": "Neredeyse satranç",
+        "rule": "Vezirlerin yerini, hem kale hem at gibi hareket eden şansölyeler alır."
+      },
+      "knightmate": {
+        "name": "Knightmate",
+        "rule": "Şah at gibi hareket eder ve mat edilmesi gerekir. Atların yerini, şah gibi hareket eden adamlar alır."
+      },
+      "horde": {
+        "name": "Sürü",
+        "rule": "Normal bir orduya karşı 36 beyaz piyon. Siyah hepsini alarak, Beyaz ise şah mat ile kazanır."
+      },
+      "maharajah": {
+        "name": "Mihrace",
+        "rule": "Bütün bir orduya karşı tek bir amazon (vezir + at). Mat eden kazanır: Siyah amazonu, amazon ise şahı mat eder."
+      },
+      "peasant": {
+        "name": "Köylü isyanı",
+        "rule": "Şah ve sekiz piyon; karşısında şah, üç at ve bir piyon."
+      },
+      "weak": {
+        "name": "Weak!",
+        "rule": "Normal bir orduya karşı yedi at ve on altı piyon."
+      },
+      "brigade": {
+        "name": "Hafif Süvari Hücumu",
+        "rule": "Yedi ata karşı üç vezir. Rok yok."
+      },
+      "kingofthehill": {
+        "name": "Tepenin şahı",
+        "rule": "Şahını dört merkez kareden birine getiren kazanır. Şah mat da geçerlidir."
+      },
+      "threecheck": {
+        "name": "Üç şah",
+        "rule": "Üç kez şah çeken kazanır. Şah mat da geçerlidir."
+      },
+      "atomic": {
+        "name": "Atomik",
+        "rule": "Her alış patlar: alan taş, alınan taş ve piyon olmayan komşuları yok olur. Kazanmak için rakip şahı havaya uçur."
+      },
+      "antichess": {
+        "name": "Antisatranç",
+        "rule": "Taş almak zorunludur; taşı ya da hamlesi kalmayan kazanır. Şah sıradan bir taştır."
+      },
+      "racingkings": {
+        "name": "Şah yarışı",
+        "rule": "Sekizinci yataya ilk ulaşan şah kazanır. Şah çekmek yasaktır."
+      }
+    },
+    "piece": {
+      "amazon": "Amazon",
+      "chancellor": "Şansölye",
+      "archbishop": "Başpiskopos",
+      "commoner": "Adam",
+      "royalKnight": "Şah at"
+    },
+    "ratingNote": "Varyantlarda puan yaklaşıktır: botlar güçlerini korur, açılışlarını ve stillerini değil.",
+    "checksGiven": "Şah: {{n}}/3",
+    "loadFailed": "Varyantların kuralları yüklenemedi."
   }
 }
