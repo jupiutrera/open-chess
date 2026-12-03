@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.0](https://github.com/jupiutrera/open-chess/compare/v0.9.1...v0.10.0) (2026-12-03)
+
+
+### Features
+
+* The interface is available in Turkish ([#62](https://github.com/jupiutrera/open-chess/issues/62)) ([598bead](https://github.com/jupiutrera/open-chess/commit/598bead9bc52c81a4ab2a28b27251674080db704))
+
 ## [0.9.1](https://github.com/jupiutrera/open-chess/compare/v0.9.0...v0.9.1) (2026-11-16)
 
 
