@@ -47,7 +47,7 @@ export function PromotionPicker({
         aria-modal
         aria-label={t('common.promotion')}
         tabIndex={-1}
-        className="pop absolute flex flex-col overflow-hidden rounded-md bg-[#f2f1ee] shadow-xl outline-none"
+        className="pop absolute flex flex-col overflow-hidden rounded-md bg-promo shadow-xl outline-none"
         style={{
           width: `${100 / columns}%`,
           left: `${(col * 100) / columns}%`,
@@ -61,7 +61,7 @@ export function PromotionPicker({
           <button
             key={o.id}
             data-autofocus={i === 0 ? '' : undefined}
-            className="cg-wrap aspect-square w-full transition-colors duration-100 hover:bg-[#ddd]"
+            className="cg-wrap aspect-square w-full transition-colors duration-100 hover:bg-promo-hover"
             style={{ position: 'relative' }}
             onClick={(e) => own(e) && onPick(o.id)}
             aria-label={o.label}

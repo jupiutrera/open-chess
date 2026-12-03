@@ -8,6 +8,7 @@ import { MoveList, MoveStrip } from '../../board/MoveList'
 import { useBoardKeys } from '../../board/useBoardKeys'
 import { GameAnnouncer } from '../../board/GameAnnouncer'
 import { play, sanSound } from '../../chess/sounds'
+import { isUciMove, parseUci } from '../../chess/util'
 import { BoardScreenSkeleton, Panel, Sheet, toast } from '../../ui/kit'
 import { NotFound } from '../../ui/NotFound'
 import { useSettings } from '../../settings'
@@ -186,8 +187,9 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
   )
   const lastMove = useMemo<[string, string] | null>(() => {
     const uci = game && ply > 0 ? game.moves[ply - 1] : null
-    const m = uci ? /^([a-l]\d+)([a-l]\d+)/.exec(uci) : null
-    return m ? [m[1], m[2]] : null
+    if (!uci || !isUciMove(uci)) return null
+    const { from, to } = parseUci(uci)
+    return [from, to]
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [game, ply, count])
   // eslint-disable-next-line react-hooks/exhaustive-deps

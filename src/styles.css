@@ -40,11 +40,20 @@
   --q-blunder: #c4231e;
   --q-forced: #8a96a8;
 
-  /* Board (overridden per theme via data-board) */
-  --sq-light: #ebecd0;
-  --sq-dark: #739552;
+  /* Board: the square colours are set per theme via data-board, below */
   --sq-last: rgba(255, 255, 51, 0.42);
   --sq-check: rgba(235, 60, 50, 0.85);
+
+  /* The two sides, as chess shows them whatever the theme: clocks, eval bars and chips, accuracy */
+  --side-white: #f1f1f1;
+  --side-white-fg: #262421;
+  --side-black: #1b1a18;
+  --eval-track: #403d39;
+  /* a drawn result */
+  --draw: #8b8987;
+  /* the promotion picker sits on the board, so it keeps a light ground in both themes */
+  --promo-bg: #f2f1ee;
+  --promo-hover: #dddddd;
 
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
@@ -84,10 +93,13 @@
   --text-3: #55524e;
 }
 
-:root[data-board='brown'] { --sq-light: #f0d9b5; --sq-dark: #b58863; }
-:root[data-board='blue'] { --sq-light: #dee3e6; --sq-dark: #8ca2ad; }
-:root[data-board='gray'] { --sq-light: #d9d9d9; --sq-dark: #a1a1a1; }
-:root[data-board='purple'] { --sq-light: #e8e1ef; --sq-dark: #9a7fb3; }
+/* Board themes (BOARD_THEMES in settings.ts). Any element may carry data-board, e.g. a swatch in Settings;
+   green is also the default. */
+:root, [data-board='green'] { --sq-light: #ebecd0; --sq-dark: #739552; }
+[data-board='brown'] { --sq-light: #f0d9b5; --sq-dark: #b58863; }
+[data-board='blue'] { --sq-light: #dee3e6; --sq-dark: #8ca2ad; }
+[data-board='gray'] { --sq-light: #d9d9d9; --sq-dark: #a1a1a1; }
+[data-board='purple'] { --sq-light: #e8e1ef; --sq-dark: #9a7fb3; }
 
 @theme inline {
   --color-bg: var(--bg);
@@ -105,6 +117,14 @@
   --color-accent-lo: var(--accent-lo);
   --color-danger: var(--danger);
   --color-warn: var(--warn);
+  --color-side-white: var(--side-white);
+  --color-side-white-fg: var(--side-white-fg);
+  --color-side-black: var(--side-black);
+  --color-side-black-fg: var(--side-white);
+  --color-eval-track: var(--eval-track);
+  --color-draw: var(--draw);
+  --color-promo: var(--promo-bg);
+  --color-promo-hover: var(--promo-hover);
   --font-sans: 'Geist Variable', ui-sans-serif, system-ui, 'PingFang SC', 'Hiragino Sans', 'Noto Sans CJK SC', 'Noto Sans JP', 'Microsoft YaHei', 'Yu Gothic UI', sans-serif;
   --font-mono: 'Geist Mono Variable', ui-monospace, monospace;
   --radius-ui: var(--radius);

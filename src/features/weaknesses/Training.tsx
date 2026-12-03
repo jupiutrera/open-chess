@@ -5,10 +5,10 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { ArrowsClockwise, CaretRight, CheckCircle, Target, TrendDown, TrendUp } from '@phosphor-icons/react'
 import { PageHeader, Panel, SkeletonText } from '../../ui/kit'
 import { db, kvGet, kvSet } from '../../db/db'
-import { fmtDecimal } from '../../i18n/format'
+import { dayFromKey, fmtDecimal, localDay } from '../../i18n/format'
 import { useSettings } from '../../settings'
 import { FORM_MIN_GAMES, recentForm, type Form, type FormSample } from './form'
-import { PHASES, TREND_GAMES, buildPlan, buildProfile, dayKey, dayProgress, planIsCurrent, weekStart, type PlanDay, type Profile, type WeeklyPlan } from './profile'
+import { PHASES, TREND_GAMES, buildPlan, buildProfile, dayProgress, planIsCurrent, weekStart, type PlanDay, type Profile, type WeeklyPlan } from './profile'
 
 /** Below this many reviewed games the profile is mostly noise. */
 const MIN_GAMES = 3
@@ -169,7 +169,7 @@ function Plan({ plan, onRedo }: { plan: WeeklyPlan; onRedo: () => void }) {
   const lang = useSettings((s) => s.lang)
   const start = weekStart(new Date()).getTime()
   const attempts = useLiveQuery(() => db.puzzleAttempts.where('date').aboveOrEqual(start).toArray(), [start])
-  const today = dayKey(new Date())
+  const today = localDay()
   const weekday = new Intl.DateTimeFormat(lang, { weekday: 'long' })
   const label = (d: PlanDay) => (d.theme === 'mistakes' ? t('training.mistakesDay') : t(`themes.${d.theme}`, d.theme))
   return (
@@ -184,7 +184,6 @@ function Plan({ plan, onRedo }: { plan: WeeklyPlan; onRedo: () => void }) {
         {plan.days.map((d) => {
           const done = Math.min(d.count, dayProgress(d, (attempts ?? []).filter((a) => !a.deleted)))
           const isToday = d.day === today
-          const [y, m, day] = d.day.split('-').map(Number)
           return (
             <Link
               key={d.day}
@@ -193,7 +192,7 @@ function Plan({ plan, onRedo }: { plan: WeeklyPlan; onRedo: () => void }) {
               aria-current={isToday ? 'date' : undefined}
             >
               <span className="w-24 shrink-0 text-[13px] font-semibold capitalize text-fg-3">
-                {isToday ? t('training.today') : weekday.format(new Date(y, m - 1, day))}
+                {isToday ? t('training.today') : weekday.format(dayFromKey(d.day))}
               </span>
               <span className="min-w-0 flex-1 truncate font-bold">{label(d)}</span>
               {done >= d.count ? (

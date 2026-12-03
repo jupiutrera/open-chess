@@ -12,6 +12,12 @@ export function localDay(ms: number = Date.now()): string {
   return `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}`
 }
 
+/** The local calendar day of a localDay key, at local midnight. */
+export function dayFromKey(key: string): Date {
+  const [y, m, d] = key.split('-').map(Number)
+  return new Date(y, m - 1, d)
+}
+
 /** Short counts for tables: 1,2 mil / 3.4M / 12万. */
 export function fmtCompact(n: number, lang = i18next.language): string {
   return new Intl.NumberFormat(lang, { notation: 'compact', maximumFractionDigits: 1 }).format(n)

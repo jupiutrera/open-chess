@@ -1,8 +1,10 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Eraser } from '@phosphor-icons/react'
-import { PieceIcon, PieceSprite } from '../../board/QualityIcon'
-import { START_FEN, positionProblem } from '../../chess/util'
+import { PieceIcon, PieceSprite } from '../../board/PieceIcon'
+import { squareName } from '../../board/geometry'
+import { roleOf } from '../../chess/pieces'
+import { START_FEN, fenTurn, positionProblem } from '../../chess/util'
 import { Segmented, toast } from '../../ui/kit'
 
 type Grid = (string | null)[][] // [rank 8..1][file a..h], FEN letters
@@ -39,14 +41,12 @@ function boardToFen(g: Grid): string {
     .join('/')
 }
 
-const ROLE: Record<string, string> = { p: 'pawn', n: 'knight', b: 'bishop', r: 'rook', q: 'queen', k: 'king' }
-
 const PALETTE = ['K', 'Q', 'R', 'B', 'N', 'P', 'k', 'q', 'r', 'b', 'n', 'p']
 
 export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone: (fen: string) => void }) {
   const { t } = useTranslation()
   const [grid, setGrid] = useState<Grid>(() => parseBoard(initialFen))
-  const [turn, setTurn] = useState<'w' | 'b'>(initialFen.split(' ')[1] === 'b' ? 'b' : 'w')
+  const [turn, setTurn] = useState<'w' | 'b'>(() => fenTurn(initialFen))
   const [tool, setTool] = useState<string>('P')
   const [castling, setCastling] = useState(initialFen.split(' ')[2] ?? '-')
 
@@ -98,12 +98,12 @@ export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone
               onClick={() => place(r, f)}
               className="relative aspect-square min-h-0 min-w-0"
               style={{ background: (r + f) % 2 ? 'var(--sq-dark)' : 'var(--sq-light)' }}
-              aria-label={`${'abcdefgh'[f]}${8 - r}`}
+              aria-label={squareName(f, 7 - r)}
             >
               {p && (
                 <span className="absolute inset-[4%]">
                   <span className="cg-wrap block h-full w-full">
-                    <PieceSprite role={ROLE[p.toLowerCase()]} color={p === p.toUpperCase() ? 'w' : 'b'} />
+                    <PieceSprite role={roleOf(p.toLowerCase()) ?? ''} color={p === p.toUpperCase() ? 'w' : 'b'} />
                   </span>
                 </span>
               )}
@@ -121,7 +121,7 @@ export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone
           >
             <span className="absolute inset-[10%]">
               <span className="cg-wrap block h-full w-full">
-                <PieceSprite role={ROLE[p.toLowerCase()]} color={p === p.toUpperCase() ? 'w' : 'b'} />
+                <PieceSprite role={roleOf(p.toLowerCase()) ?? ''} color={p === p.toUpperCase() ? 'w' : 'b'} />
               </span>
             </span>
           </button>

@@ -2,6 +2,7 @@ import { memo, useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import type { Quality } from '../features/review/classify'
 import { QualityIcon, qualityColor } from './QualityIcon'
+import { prefersReducedMotion } from '../settings'
 
 export interface MoveListProps {
   sans: string[]
@@ -109,7 +110,7 @@ function MoveStripView({ sans, ply, onSelect, qualities, startNumber = 1, blackF
     const el = active.current
     const c = box.current
     if (!el || !c) return
-    c.scrollTo({ left: el.offsetLeft - c.clientWidth / 2 + el.clientWidth / 2, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
+    c.scrollTo({ left: el.offsetLeft - c.clientWidth / 2 + el.clientWidth / 2, behavior: prefersReducedMotion() ? 'auto' : 'smooth' })
   }, [ply, sans.length])
   if (!sans.length) return null
   return (

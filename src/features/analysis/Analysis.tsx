@@ -19,11 +19,11 @@ import { Board } from '../../board/Board'
 import { useBoardKeys } from '../../board/useBoardKeys'
 import { BoardLayout } from '../../board/BoardLayout'
 import { MoveList } from '../../board/MoveList'
-import { EvalBar, EvalStrip } from '../../board/EvalBar'
+import { EvalBar, EvalStrip, ScoreChip } from '../../board/EvalBar'
+import { uciArrow } from '../../board/shapes'
 import { useGame } from '../../chess/useGame'
-import { gameResultText, normalizeFen, parseUci, positionProblem, uciLineToSan } from '../../chess/util'
-import { winPercent } from '../review/classify'
-import { formatScore, type Score } from '../../engine/engine'
+import { fenTurn, gameResultText, moveNumbering, normalizeFen, parseUci, positionProblem, uciLineToSan } from '../../chess/util'
+import type { Score } from '../../engine/engine'
 import { useAnalysis } from './useAnalysis'
 import { latestOpening, type Opening } from '../openings/openingsData'
 import { Panel, Sheet, Toggle, toast } from '../../ui/kit'
@@ -91,7 +91,7 @@ export default function Analysis() {
           return
         }
         game.reset(fen)
-        if (fen.split(' ')[1] === 'b') setOrientation('black')
+        if (fenTurn(fen) === 'b') setOrientation('black')
       } else if (saved && params === mountParams.current) {
         // only on arrival: a later bare /analysis link keeps the line on screen
         game.replay(saved.moves, saved.startFen)
@@ -163,8 +163,8 @@ export default function Analysis() {
   const threat = showThreat && !outcome ? rating.threat : null
   const shapes: DrawShape[] = useMemo(() => {
     const out: DrawShape[] = []
-    if (engineOn && best?.pv[0]) out.push({ orig: best.pv[0].slice(0, 2) as never, dest: best.pv[0].slice(2, 4) as never, brush: 'paleBlue' })
-    if (threat) out.push({ orig: threat.slice(0, 2) as never, dest: threat.slice(2, 4) as never, brush: 'red' })
+    if (engineOn && best?.pv[0]) out.push(uciArrow(best.pv[0], 'paleBlue'))
+    if (threat) out.push(uciArrow(threat, 'red'))
     return out
   }, [engineOn, best, threat])
 
@@ -179,8 +179,7 @@ export default function Analysis() {
     }
   }
 
-  const blackFirst = game.startFen.split(' ')[1] === 'b'
-  const startNumber = Number(game.startFen.split(' ')[5] ?? 1)
+  const { blackFirst, startNumber } = moveNumbering(game.startFen)
 
   return (
     <>
@@ -229,15 +228,7 @@ export default function Analysis() {
                         game.move(from, to, promotion, true, true)
                       }}
                     >
-                      <span
-                        className={`tabular w-14 shrink-0 rounded px-1 py-0.5 text-center font-mono font-bold ${
-                          l && winPercent(l.score) >= 50
-                            ? 'bg-[#f1f1f1] text-[#262421]'
-                            : 'bg-[#1b1a18] text-[#f1f1f1]'
-                        }`}
-                      >
-                        {l ? formatScore(l.score) : '…'}
-                      </span>
+                      <ScoreChip score={l?.score} />
                       <span className="truncate text-fg-2">{l ? uciLineToSan(game.fen, l.pv, 10).join(' ') : ''}</span>
                     </button>
                   )

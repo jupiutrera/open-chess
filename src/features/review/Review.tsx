@@ -11,13 +11,14 @@ import { useBoardKeys } from '../../board/useBoardKeys'
 import { BoardLayout } from '../../board/BoardLayout'
 import { PlayerBar } from '../../board/PlayerBar'
 import { MoveList } from '../../board/MoveList'
-import { EvalBar, EvalStrip } from '../../board/EvalBar'
+import { EvalBar, EvalStrip, ScoreChip } from '../../board/EvalBar'
+import { uciArrow } from '../../board/shapes'
 import { QualityIcon, qualityColor } from '../../board/QualityIcon'
 import { EvalGraph } from './EvalGraph'
 import { analyzeGame, getGame, parseGame } from './analyze'
-import { MIN_RATED_MOVES, QUALITY_ORDER, countQualities, estimateRating, repetitionDraws, retryAccepted, terminalScore, winPercent, type MoveReview, type Quality } from './classify'
+import { MIN_RATED_MOVES, QUALITY_ORDER, countQualities, estimateRating, repetitionDraws, retryAccepted, terminalScore, type MoveReview, type Quality } from './classify'
 import { moveNumberLabel } from './moveNumber'
-import { capturedPieces, playUci, uciLineToSan } from '../../chess/util'
+import { capturedPieces, moveNumbering, playUci, uciLineToSan, uciOf } from '../../chess/util'
 import { playMoveSound, play } from '../../chess/sounds'
 import { formatScore, sharedEngine, type PvLine, type Score } from '../../engine/engine'
 import type { GameRow } from '../../db/db'
@@ -222,12 +223,9 @@ export default function Review() {
   // the line's next move
   const pickedUci = pickedLine?.pv[lineStep]
   const shapes: DrawShape[] = pickedUci
-    ? [{ orig: pickedUci.slice(0, 2) as never, dest: pickedUci.slice(2, 4) as never, brush: 'paleBlue' }]
+    ? [uciArrow(pickedUci, 'paleBlue')]
     : showArrow
-      ? [
-          { orig: current!.bestUci!.slice(0, 2) as never, dest: current!.bestUci!.slice(2, 4) as never, brush: 'green' },
-          ...(threat ? [{ orig: threat.slice(0, 2) as never, dest: threat.slice(2, 4) as never, brush: 'red' }] : []),
-        ]
+      ? [uciArrow(current!.bestUci!, 'green'), ...(threat ? [uciArrow(threat, 'red')] : [])]
       : []
   const badge =
     mode === 'moves' && !retry
@@ -288,7 +286,7 @@ export default function Review() {
     playMoveSound(m)
     cancelRetry()
     const gen = retryGen.current
-    const uci = m.from + m.to + (m.promotion ?? '')
+    const uci = uciOf(m)
     let good = uci === current.bestUci && uci !== current.uci
     if (!good && uci !== current.uci) {
       const moves = [...parsed.moves.slice(0, ply - 1).map((x) => x.uci), uci]
@@ -443,8 +441,7 @@ export default function Review() {
                 ply={ply}
                 onSelect={goto}
                 qualities={qualities}
-                blackFirst={parsed.startFen.split(' ')[1] === 'b'}
-                startNumber={Number(parsed.startFen.split(' ')[5] ?? 1)}
+                {...moveNumbering(parsed.startFen)}
                 className="min-h-[140px] flex-1 py-2"
               />
             </>
@@ -599,10 +596,10 @@ function Summary({
         <span className="w-[76px] truncate text-center text-[13px] font-bold">{blackName}</span>
 
         <span className="font-semibold text-fg-2">{t('review.accuracy')}</span>
-        <span className={`tabular rounded-md bg-[#f1f1f1] py-1.5 text-center text-[20px] font-extrabold text-[#262421] ${userColor === 'w' ? 'ring-2 ring-accent' : ''}`}>
+        <span className={`tabular rounded-md bg-side-white py-1.5 text-center text-[20px] font-extrabold text-side-white-fg ${userColor === 'w' ? 'ring-2 ring-accent' : ''}`}>
           {fmtDecimal(accuracy.white)}
         </span>
-        <span className={`tabular rounded-md bg-[#1b1a18] py-1.5 text-center text-[20px] font-extrabold text-[#f1f1f1] ${userColor === 'b' ? 'ring-2 ring-accent' : ''}`}>
+        <span className={`tabular rounded-md bg-side-black py-1.5 text-center text-[20px] font-extrabold text-side-black-fg ${userColor === 'b' ? 'ring-2 ring-accent' : ''}`}>
           {fmtDecimal(accuracy.black)}
         </span>
       </div>
@@ -780,13 +777,7 @@ function EngineLines({
               aria-pressed={open}
               onClick={() => onPick(i)}
             >
-              <span
-                className={`tabular w-14 shrink-0 rounded px-1 py-0.5 text-center font-mono font-bold ${
-                  winPercent(l.score) >= 50 ? 'bg-[#f1f1f1] text-[#262421]' : 'bg-[#1b1a18] text-[#f1f1f1]'
-                }`}
-              >
-                {formatScore(l.score)}
-              </span>
+              <ScoreChip score={l.score} />
               <span className={open ? 'min-w-0 text-fg-2' : 'truncate text-fg-2'}>
                 {open
                   ? sans.map((san, j) => (

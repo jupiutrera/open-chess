@@ -8,7 +8,7 @@ import { BoardLayout } from '../../board/BoardLayout'
 import { Panel, toast } from '../../ui/kit'
 import { LESSONS, type LessonStep } from './lessonData'
 import { useSettings } from '../../settings'
-import { parseUci, playUci } from '../../chess/util'
+import { parseUci, playUci, uciOf } from '../../chess/util'
 import { play, playMoveSound } from '../../chess/sounds'
 import { sharedEngine } from '../../engine/engine'
 import { db, put, type LessonProgressRow } from '../../db/db'
@@ -136,7 +136,7 @@ export default function LessonPlayer() {
       const trial = new Chess(chess.current.fen())
       const m = playUci(trial, from + to + pickPromotion(from, to, promotion, expected, useSettings.getState().autoQueen))
       if (!m) return
-      const uci = m.from + m.to + (m.promotion ?? '')
+      const uci = uciOf(m)
       const last = ply.current === step.moves.length - 1
       if (uci === expected || (last && (trial.isCheckmate() || !!step.also?.includes(uci)))) {
         chess.current = trial
@@ -213,7 +213,6 @@ export default function LessonPlayer() {
     else setFinished(true)
   }
   const nextLesson = LESSONS[idx + 1]
-  const orientation = solver === 'w' ? 'white' : 'black'
 
   return (
     <BoardLayout
@@ -221,10 +220,10 @@ export default function LessonPlayer() {
         <Board
           key={`${stepIdx}-${attempt}`}
           fen={fen}
-          orientation={orientation}
+          orientation={solver}
           lastMove={lastMove}
           highlights={highlights}
-          movable={state === 'playing' && !finished ? orientation : 'none'}
+          movable={state === 'playing' && !finished ? solver : 'none'}
           onMove={onMove}
         />
       }

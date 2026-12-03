@@ -4,13 +4,12 @@
  * variant's start position.
  */
 import { VARIANTS_INI, type Variant } from './catalog'
-import { parseMove, parsePosition, squareCoords, type VariantMove } from './fen'
+import { parsePosition, toVariantMove, type VariantMove } from './fen'
+import { squareCoords } from '../../board/geometry'
+import { epd } from '../../chess/util'
+import type { GameEnd } from '../../chess/types'
 
-export interface VariantEnd {
-  result: '1-0' | '0-1' | '1/2-1/2'
-  /** a `play.by.*` key */
-  reason: string
-}
+export type VariantEnd = GameEnd
 
 /** The parts of ffish.js used here. */
 interface Board {
@@ -100,7 +99,7 @@ export class VariantGame {
 
   legalMoves(): VariantMove[] {
     const text = this.b.legalMoves()
-    return text ? text.split(' ').flatMap((u) => parseMove(u) ?? []) : []
+    return text ? text.split(' ').flatMap((u) => toVariantMove(u) ?? []) : []
   }
 
   /** Squares of the royal pieces in check right now. */
@@ -151,8 +150,8 @@ export class VariantGame {
     const result = text === '1-0' || text === '0-1' ? text : '1/2-1/2'
     // only over because a draw was claimed
     if (!b.isGameOver(false)) {
-      // the position without its counters, as repetition compares it
-      const key = (fen: string) => fen.split(' ').slice(0, -2).join(' ')
+      // the position without its counters, as repetition compares it; three-check keeps its check count
+      const key = (fen: string) => [epd(fen), ...fen.split(' ').slice(4, -2)].join(' ')
       const repeated = this.fens.filter((f) => key(f) === key(this.fen)).length >= 3
       return { result: '1/2-1/2', reason: repeated ? 'repetition' : 'fifty' }
     }

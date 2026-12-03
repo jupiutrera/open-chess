@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { CaretLeft, CaretRight, ArrowsDownUp, Plus, MagnifyingGlass, ArrowCounterClockwise, Trash, Brain } from '@phosphor-icons/react'
-import { Chess } from 'chess.js'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { MoveList } from '../../board/MoveList'
@@ -206,16 +205,7 @@ export default function Openings() {
             ) : (
               <RepertoirePanel
                 onShow={(line, color) => {
-                  game.reset()
-                  const c = new Chess()
-                  for (const san of line.split(' ')) {
-                    try {
-                      const m = c.move(san)
-                      game.move(m.from, m.to, m.promotion, false)
-                    } catch {
-                      break
-                    }
-                  }
+                  game.replay(line.split(' '))
                   setOrientation(color === 'w' ? 'white' : 'black')
                 }}
               />
@@ -228,16 +218,7 @@ export default function Openings() {
         onClose={() => setSearch(false)}
         onPick={(o) => {
           setSearch(false)
-          game.reset()
-          const c = new Chess()
-          for (const san of o.line.split(' ')) {
-            try {
-              const m = c.move(san)
-              game.move(m.from, m.to, m.promotion, false)
-            } catch {
-              break
-            }
-          }
+          game.replay(o.line.split(' '))
         }}
       />
     </>

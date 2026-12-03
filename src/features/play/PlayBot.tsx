@@ -11,12 +11,15 @@ import { PlayerBar } from '../../board/PlayerBar'
 import { BotAvatar, type Mood } from './BotAvatar'
 import { botLine, type ChatEvent } from './botChat'
 import { MoveList, MoveStrip } from '../../board/MoveList'
-import { EvalBar, EvalStrip } from '../../board/EvalBar'
+import { EvalBar, EvalStrip, ScoreChip } from '../../board/EvalBar'
+import { uciArrow } from '../../board/shapes'
+import { roleOf } from '../../chess/pieces'
+import type { Side } from '../../chess/types'
 import { useGame } from '../../chess/useGame'
 import { useClock } from '../../chess/useClock'
 import { START_FEN, capturedPieces, gameResultText, moveNumbering, parseUci, timeoutResult, uciLineToSan } from '../../chess/util'
 import { play } from '../../chess/sounds'
-import { formatScore, sharedEngine, type SearchResult } from '../../engine/engine'
+import { sharedEngine, type SearchResult } from '../../engine/engine'
 import { botAcceptsDraw, botById, botMove, botName, type Bot } from './bots'
 import { cloneBot, cloneMove } from '../clone/clone'
 import { db, type CloneRow } from '../../db/db'
@@ -42,9 +45,6 @@ import type { AssistSettings } from '../../settings'
 
 /** league games are rated: no help of any kind */
 const NO_ASSIST: AssistSettings = { eval: false, threats: false, suggest: false, feedback: false, engine: false }
-
-/** chess.js piece letters to their `common.piece.*` names */
-const PIECE_NAMES: Record<string, string> = { p: 'pawn', n: 'knight', b: 'bishop', r: 'rook', q: 'queen', k: 'king' }
 
 /** The bot from the URL: a built-in one, or a clone read from the database. */
 export default function PlayBot() {
@@ -112,7 +112,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     return Math.random() < 0.5 ? 'w' : 'b'
   }, [params, startFen, rules])
   const [userColor, setUserColor] = useState<'w' | 'b'>(() => resumed?.userColor ?? pickColor())
-  const [orientation, setOrientation] = useState<'white' | 'black'>(userColor === 'w' ? 'white' : 'black')
+  const [orientation, setOrientation] = useState<Side>(userColor)
   const game = useGame(startFen)
   const [end, setEnd] = useState<GameEnd | null>(null)
   const [dialog, setDialog] = useState(false)
@@ -152,7 +152,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     if (c.reason === 'move') return
     const delta = `${c.to > c.from ? '+' : '−'}${Math.abs(c.to - c.from)}`
     // the app's language, not the device's: Turkish lowercases İ and I its own way
-    const piece = c.piece && t(`common.piece.${PIECE_NAMES[c.piece]}`).toLocaleLowerCase(lang)
+    const piece = c.piece && t(`common.piece.${roleOf(c.piece)}`).toLocaleLowerCase(lang)
     toast(c.reason === 'capture' ? t('play.challengeCapture', { elo: c.to }) : t(`play.challenge_${c.reason}`, { delta, piece }))
   }
 
@@ -369,7 +369,8 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [liveFen, turn, userColor, botRetry])
 
-  useBoardKeys({ ply: game.ply, total: game.moves.length, goto: game.goto, flip: () => setOrientation((o) => (o === 'white' ? 'black' : 'white')) })
+  const flip = () => setOrientation((o) => (o === 'w' ? 'b' : 'w'))
+  useBoardKeys({ ply: game.ply, total: game.moves.length, goto: game.goto, flip })
 
   const userTurn = turn === userColor && game.atLive && !end
   const help = useAssist({ assist, fen: game.fen, moves: game.moves, ply: game.ply, rate: userColor, userTurn, paused: thinking })
@@ -382,9 +383,8 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   const shapes = useMemo(() => {
     // the hint is for the live position, not one browsed back to
     const out: DrawShape[] = game.atLive ? [...hint] : []
-    const arrow = (uci: string, brush: string): DrawShape => ({ orig: uci.slice(0, 2) as never, dest: uci.slice(2, 4) as never, brush })
-    if (assist.suggest && suggestion && !hint.length) out.push(arrow(suggestion, 'green'))
-    if (assist.threats && threat) out.push(arrow(threat, 'red'))
+    if (assist.suggest && suggestion && !hint.length) out.push(uciArrow(suggestion, 'green'))
+    if (assist.threats && threat) out.push(uciArrow(threat, 'red'))
     return out
   }, [hint, game.atLive, assist.suggest, assist.threats, suggestion, threat])
 
@@ -423,8 +423,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     const fen = game.chess.fen()
     const r = await sharedEngine().search(fen, { depth: 12 })
     if (!r.bestmove || endRef.current || game.chess.fen() !== fen) return
-    const { from, to } = parseUci(r.bestmove)
-    setHint([{ orig: from as never, dest: to as never, brush: 'paleGreen' }])
+    setHint([uciArrow(r.bestmove, 'paleGreen')])
   }
 
   const takeback = () => {
@@ -515,7 +514,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     challenge.reset()
     clock.reset()
     setUserColor(c)
-    setOrientation(c === 'w' ? 'white' : 'black')
+    setOrientation(c)
     // the URL must name the new colour, or a reload before the first move would restart with the old one
     setParams(
       (p) => {
@@ -569,7 +568,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
       clockActive={clock.active === userColor}
     />
   )
-  const flipped = orientation !== (userColor === 'w' ? 'white' : 'black')
+  const flipped = orientation !== userColor
 
   return (
     <>
@@ -583,7 +582,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
           <Board
             fen={game.fen}
             orientation={orientation}
-            movable={end || !game.atLive ? 'none' : userColor === 'w' ? 'white' : 'black'}
+            movable={end || !game.atLive ? 'none' : userColor}
             lastMove={game.lastMove}
             onMove={onUserMove}
             shapes={shapes}
@@ -627,13 +626,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
                   const l = help.lines[i]
                   return (
                     <div key={i} className="flex items-baseline gap-2 px-3 py-1 text-[13px]">
-                      <span
-                        className={`tabular w-14 shrink-0 rounded px-1 py-0.5 text-center font-mono font-bold ${
-                          l && (l.score.mate !== undefined ? l.score.mate > 0 : (l.score.cp ?? 0) >= 0) ? 'bg-[#f1f1f1] text-[#262421]' : 'bg-[#1b1a18] text-[#f1f1f1]'
-                        }`}
-                      >
-                        {l ? formatScore(l.score) : '…'}
-                      </span>
+                      <ScoreChip score={l?.score} />
                       <span className="truncate text-fg-2">{l ? lineSans[i] : ''}</span>
                     </div>
                   )
@@ -657,7 +650,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
               <button className="btn btn-ghost btn-icon" onClick={() => game.goto(game.ply + 1)} aria-label={t('review.next')}>
                 <CaretRight size={22} weight="bold" />
               </button>
-              <button className="btn btn-ghost btn-icon" onClick={() => setOrientation((o) => (o === 'white' ? 'black' : 'white'))} aria-label={t('common.flip')}>
+              <button className="btn btn-ghost btn-icon" onClick={flip} aria-label={t('common.flip')}>
                 <ArrowsDownUp size={22} weight="bold" />
               </button>
             </div>

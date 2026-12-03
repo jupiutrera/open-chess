@@ -1,35 +1,52 @@
-import { Chess, type Move, type Square, type PieceSymbol, type Color } from 'chess.js'
+import { Chess, type Move, type Square, type Color } from 'chess.js'
 import type { Key } from '@lichess-org/chessground/types'
+import { PIECE_VALUE } from './pieces'
+import { materialOf, missingPieces } from './material'
+import type { GameEnd, Side } from './types'
+
+export { PIECE_VALUE } from './pieces'
 
 export const START_FEN = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1'
 
-export const PIECE_VALUE: Record<PieceSymbol, number> = { p: 1, n: 3, b: 3, r: 5, q: 9, k: 0 }
+/** Moves grouped by their origin square. */
+export function movesByOrigin<M extends { from: string }>(moves: M[]): Map<string, M[]> {
+  const out = new Map<string, M[]>()
+  for (const m of moves) {
+    const list = out.get(m.from)
+    if (list) list.push(m)
+    else out.set(m.from, [m])
+  }
+  return out
+}
 
 /** Legal destinations in the shape chessground expects. */
 export function toDests(chess: Chess): Map<Key, Key[]> {
   const dests = new Map<Key, Key[]>()
-  for (const m of chess.moves({ verbose: true })) {
-    const list = dests.get(m.from as Key) ?? []
-    list.push(m.to as Key)
-    dests.set(m.from as Key, list)
-  }
+  for (const [from, moves] of movesByOrigin(chess.moves({ verbose: true }))) dests.set(from as Key, moves.map((m) => m.to as Key))
   return dests
-}
-
-export function turnColor(chess: Chess): 'white' | 'black' {
-  return chess.turn() === 'w' ? 'white' : 'black'
 }
 
 export function uciOf(m: Pick<Move, 'from' | 'to' | 'promotion'>): string {
   return m.from + m.to + (m.promotion ?? '')
 }
 
+/** A move in UCI on any board up to 12 files and ranks: "e2e4", "a7a8q", "a9a10". */
+const UCI_MOVE = /^([a-l]\d{1,2})([a-l]\d{1,2})([a-z])?$/
+
+/**
+ * The squares of a UCI move. Anything else (a drop, "(none)") has empty squares, which chess.js
+ * rejects and `isUciMove` tells apart.
+ */
 export function parseUci(uci: string): { from: Square; to: Square; promotion?: string } {
-  return {
-    from: uci.slice(0, 2) as Square,
-    to: uci.slice(2, 4) as Square,
-    promotion: uci.length > 4 ? uci[4] : undefined,
-  }
+  const m = UCI_MOVE.exec(uci)
+  return { from: (m?.[1] ?? '') as Square, to: (m?.[2] ?? '') as Square, promotion: m?.[3] }
+}
+
+export const isUciMove = (uci: string) => UCI_MOVE.test(uci)
+
+/** The side to move in a FEN. */
+export function fenTurn(fen: string): Side {
+  return fen.split(' ')[1] === 'b' ? 'b' : 'w'
 }
 
 /** Plays a UCI move, returns the move or null when illegal. */
@@ -76,6 +93,7 @@ export function materialCount(chess: Chess, color: Color): number {
   return total
 }
 
+/** The order the player bars list captured pieces in. */
 const CAPTURABLE = ['q', 'r', 'b', 'n', 'p'] as const
 
 /** Non-king pieces of each colour on the board part of a FEN. */
@@ -97,18 +115,8 @@ function pieceCounts(fen: string): Record<Color, Record<string, number>> {
 export function capturedPieces(fen: string, startFen: string = START_FEN) {
   const start = pieceCounts(startFen)
   const now = pieceCounts(fen)
-  const missing = (c: Color) => {
-    let promoted = 0
-    for (const p of CAPTURABLE) if (p !== 'p') promoted += Math.max(0, now[c][p] - start[c][p])
-    const out: string[] = []
-    for (const p of CAPTURABLE) {
-      const lost = start[c][p] - now[c][p]
-      const count = p === 'p' ? lost - promoted : lost
-      for (let i = 0; i < count; i++) out.push(p)
-    }
-    return out
-  }
-  const mat = (c: Color) => CAPTURABLE.reduce((sum, p) => sum + now[c][p] * PIECE_VALUE[p], 0)
+  const missing = (c: Color) => missingPieces(start[c], now[c], CAPTURABLE)
+  const mat = (c: Color) => materialOf(now[c], (p) => PIECE_VALUE[p as keyof typeof PIECE_VALUE])
   return {
     // pieces white has captured = black pieces missing
     byWhite: missing('b'),
@@ -124,7 +132,7 @@ export function capturedPieces(fen: string, startFen: string = START_FEN) {
 export function gameResultText(
   chess: Chess,
   { fiftyMoves = true }: { fiftyMoves?: boolean } = {},
-): { result: '1-0' | '0-1' | '1/2-1/2'; reason: string } | null {
+): GameEnd | null {
   if (chess.isCheckmate()) return { result: chess.turn() === 'w' ? '0-1' : '1-0', reason: 'checkmate' }
   if (chess.isStalemate()) return { result: '1/2-1/2', reason: 'stalemate' }
   if (chess.isInsufficientMaterial()) return { result: '1/2-1/2', reason: 'insufficient' }
@@ -152,7 +160,7 @@ export function canMate(chess: Chess, color: Color): boolean {
 }
 
 /** Result when `flagged` runs out of time. */
-export function timeoutResult(chess: Chess, flagged: Color): { result: '1-0' | '0-1' | '1/2-1/2'; reason: string } {
+export function timeoutResult(chess: Chess, flagged: Color): GameEnd {
   const opp: Color = flagged === 'w' ? 'b' : 'w'
   if (!canMate(chess, opp)) return { result: '1/2-1/2', reason: 'timeoutVsInsufficient' }
   return { result: opp === 'w' ? '1-0' : '0-1', reason: 'timeout' }

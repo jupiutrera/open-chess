@@ -9,7 +9,8 @@ import { BoardLayout } from '../../board/BoardLayout'
 import { Panel } from '../../ui/kit'
 import { answerQuality, dueCards, grade, nextInSession } from './repertoire'
 import type { RepertoireRow } from '../../db/db'
-import { parseUci, playUci } from '../../chess/util'
+import { epd, playUci, uciOf } from '../../chess/util'
+import { uciArrow } from '../../board/shapes'
 import { play, playMoveSound } from '../../chess/sounds'
 
 /** 'wrong': the right move is shown and has to be played; 'fixed': it was, Next is open. */
@@ -61,7 +62,7 @@ export default function OpeningTrainer() {
     const ch = new Chess()
     let prev: [string, string] | null = null
     for (const s of sans) {
-      if (ch.fen().split(' ').slice(0, 4).join(' ') === c.epd) break
+      if (epd(ch.fen()) === c.epd) break
       try {
         const m = ch.move(s)
         prev = [m.from, m.to]
@@ -99,7 +100,7 @@ export default function OpeningTrainer() {
     const c = new Chess(card.fen)
     const m = playUci(c, from + to + (promotion ?? ''))
     if (!m) return
-    const ok = m.from + m.to + (m.promotion ?? '') === card.uci
+    const ok = uciOf(m) === card.uci
     if (result === 'wrong') {
       // after a miss the shown move has to be played before moving on; nothing is graded here
       if (!ok) return rejectMove(c.fen(), m.from, m.to)
@@ -141,12 +142,10 @@ export default function OpeningTrainer() {
     show(step.queue[0])
   }
 
-  const orientation = side === 'w' ? 'white' : 'black'
   // the move to play after a miss, as an arrow
   const shapes: DrawShape[] | undefined = useMemo(() => {
     if (!card || result !== 'wrong' || flashing) return undefined
-    const { from, to } = parseUci(card.uci)
-    return [{ orig: from as never, dest: to as never, brush: 'green' }]
+    return [uciArrow(card.uci, 'green')]
   }, [card, result, flashing])
   const canMove = card && !flashing && (result === null || result === 'wrong')
 
@@ -155,11 +154,11 @@ export default function OpeningTrainer() {
       board={
         <Board
           fen={fen || new Chess().fen()}
-          orientation={orientation}
+          orientation={side}
           lastMove={lastMove}
           highlights={highlights}
           shapes={shapes}
-          movable={canMove ? orientation : 'none'}
+          movable={canMove ? side : 'none'}
           onMove={onMove}
         />
       }

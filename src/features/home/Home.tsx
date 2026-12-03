@@ -5,14 +5,12 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { DownloadSimple, CaretRight, Target, GithubLogo, SquaresFour, Medal } from '@phosphor-icons/react'
 import { AppIcon, type AppIconName } from '../../ui/AppIcon'
 import { PieceIcon } from '../../board/QualityIcon'
-import { Chess } from 'chess.js'
 import { Board } from '../../board/Board'
 import { Panel, Skeleton, SkeletonRows, useNow } from '../../ui/kit'
 import { Logo } from '../../ui/Logo'
 import { db } from '../../db/db'
 import { recentGames } from '../../db/games'
-import { dailyPuzzle, getPuzzleRating, type Puzzle } from '../puzzles/puzzlesData'
-import { playUci } from '../../chess/util'
+import { dailyPuzzle, getPuzzleRating, puzzleStartFen, solverColor, type Puzzle } from '../puzzles/puzzlesData'
 import { GameRowItem } from '../profile/GameRowItem'
 import { playerName } from '../play/playerName'
 import { REPO_URL } from '../../ui/links'
@@ -38,9 +36,7 @@ export function Home() {
     void dailyPuzzle()
       .then((p) => {
         if (!p) return setDailyFailed(true)
-        const c = new Chess(p.fen)
-        playUci(c, p.moves[0])
-        setDaily({ p, fen: c.fen(), color: c.turn() === 'w' ? 'white' : 'black' })
+        setDaily({ p, fen: puzzleStartFen(p), color: solverColor(p) === 'w' ? 'white' : 'black' })
       })
       // offline before the puzzles were ever cached
       .catch(() => setDailyFailed(true))

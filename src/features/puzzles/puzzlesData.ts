@@ -1,5 +1,7 @@
+import { Chess } from 'chess.js'
+import type { TFunction } from 'i18next'
 import { db, kvGet, kvSet, put, type PuzzleAttemptRow } from '../../db/db'
-import { uid } from '../../chess/util'
+import { playUci, uid } from '../../chess/util'
 import { DEFAULT_GLICKO, updateGlicko, type Glicko } from './glicko'
 
 export interface Puzzle {
@@ -10,6 +12,26 @@ export interface Puzzle {
   moves: string[]
   rating: number
   themes: string[]
+}
+
+/** The position the solver sees: after the opponent's setup move. */
+export function puzzleStartFen(p: Puzzle): string {
+  const c = new Chess(p.fen)
+  playUci(c, p.moves[0])
+  return c.fen()
+}
+
+/** The side the solver plays: the one that answers the setup move. */
+export function solverColor(p: Puzzle): 'w' | 'b' {
+  return new Chess(p.fen).turn() === 'w' ? 'b' : 'w'
+}
+
+/** The first `max` themes of a puzzle, translated, for a one-line caption. */
+export function themeList(themes: string[], t: TFunction, max = 3): string {
+  return themes
+    .slice(0, max)
+    .map((th) => t(`themes.${th}`, th))
+    .join(', ')
 }
 
 interface Index {

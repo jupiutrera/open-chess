@@ -2,18 +2,16 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { Navigate, useNavigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { X, Lightning, Fire, Trophy, Eye, ArrowCounterClockwise, MagnifyingGlass, CaretLeft, CaretRight, SkipForward } from '@phosphor-icons/react'
-import { Chess } from 'chess.js'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel, Skeleton } from '../../ui/kit'
-import { getPuzzleRating, runPuzzle, rushPuzzle, recordAttempt, type Puzzle } from './puzzlesData'
+import { getPuzzleRating, puzzleStartFen, runPuzzle, rushPuzzle, recordAttempt, themeList, type Puzzle } from './puzzlesData'
 import { streakTarget } from './streak'
 import { usePuzzle } from './usePuzzle'
 import { StatusBlock } from './PuzzleRated'
 import { formatClock } from '../../board/PlayerBar'
 import { kvGet, kvSet } from '../../db/db'
 import { play } from '../../chess/sounds'
-import { playUci } from '../../chess/util'
 
 /** One puzzle of the run, kept for the review on the end screen. */
 interface Played {
@@ -160,12 +158,6 @@ function RushRun({ mode }: { mode: string }) {
     setReviewKey((k) => k + 1)
   }
 
-  const analysisFen = (p: Puzzle) => {
-    const c = new Chess(p.fen)
-    playUci(c, p.moves[0])
-    return c.fen()
-  }
-
   const orientation = pz.solverColor === 'w' ? 'white' : 'black'
   const rvOrientation = rv.solverColor === 'w' ? 'white' : 'black'
 
@@ -272,10 +264,7 @@ function RushRun({ mode }: { mode: string }) {
               <p className="tabular px-4 pb-3 text-[13px] text-fg-3">
                 {t('puzzles.puzzleRating', { rating: reviewing.rating })}
                 {' · '}
-                {reviewing.themes
-                  .slice(0, 3)
-                  .map((th) => t(`themes.${th}`, th))
-                  .join(', ')}
+                {themeList(reviewing.themes, t)}
               </p>
               <div className="grid grid-cols-2 gap-2 border-t border-line p-3">
                 <button className="btn" onClick={rv.showSolution} disabled={rv.status === 'loading'}>
@@ -284,7 +273,7 @@ function RushRun({ mode }: { mode: string }) {
                 <button className="btn" onClick={() => openReview(reviewing)}>
                   <ArrowCounterClockwise size={20} weight="bold" /> {t('puzzles.retry')}
                 </button>
-                <button className="btn" onClick={() => nav(`/analysis?fen=${encodeURIComponent(analysisFen(reviewing))}`)}>
+                <button className="btn" onClick={() => nav(`/analysis?fen=${encodeURIComponent(puzzleStartFen(reviewing))}`)}>
                   <MagnifyingGlass size={20} weight="bold" /> {t('puzzles.analyze')}
                 </button>
                 <button className="btn" onClick={() => setReviewing(null)}>
@@ -328,10 +317,7 @@ function RushRun({ mode }: { mode: string }) {
                         >
                           <span className="tabular w-12 shrink-0 font-bold">{p.rating}</span>
                           <span className="min-w-0 flex-1 truncate text-[14px] text-fg-2">
-                            {p.themes
-                              .slice(0, 3)
-                              .map((th) => t(`themes.${th}`, th))
-                              .join(', ')}
+                            {themeList(p.themes, t)}
                           </span>
                           <CaretRight size={18} className="shrink-0 text-fg-3" aria-hidden />
                           <span className="sr-only">{t('puzzles.view')}</span>

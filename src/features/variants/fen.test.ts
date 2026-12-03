@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest'
-import { capturedPieces, materialDiff, movesByOrigin, parseMove, parsePosition, pieceKind, squareCoords, squareName } from './fen'
+import { capturedPieces, materialDiff, parsePosition, pieceKind, toVariantMove } from './fen'
+import { squareCoords, squareName } from '../../board/geometry'
+import { movesByOrigin } from '../../chess/util'
 import { strengthFor } from './catalog'
 
 describe('parsePosition', () => {
@@ -37,14 +39,14 @@ describe('squares and moves', () => {
   })
 
   it('parses UCI moves with two-digit ranks and promotions', () => {
-    expect(parseMove('e2e4')).toEqual({ uci: 'e2e4', from: 'e2', to: 'e4', promotion: undefined })
-    expect(parseMove('a9a10')).toMatchObject({ from: 'a9', to: 'a10' })
-    expect(parseMove('e7e8c')).toMatchObject({ from: 'e7', to: 'e8', promotion: 'c' })
-    expect(parseMove('P@e4')).toBeNull()
+    expect(toVariantMove('e2e4')).toEqual({ uci: 'e2e4', from: 'e2', to: 'e4', promotion: undefined })
+    expect(toVariantMove('a9a10')).toMatchObject({ from: 'a9', to: 'a10' })
+    expect(toVariantMove('e7e8c')).toMatchObject({ from: 'e7', to: 'e8', promotion: 'c' })
+    expect(toVariantMove('P@e4')).toBeNull()
   })
 
   it('groups moves by the square they start from', () => {
-    const by = movesByOrigin(['e2e3', 'e2e4', 'g1f3'].map((u) => parseMove(u)!))
+    const by = movesByOrigin(['e2e3', 'e2e4', 'g1f3'].map((u) => toVariantMove(u)!))
     expect(by.get('e2')!.map((m) => m.to)).toEqual(['e3', 'e4'])
     expect(by.get('g1')).toHaveLength(1)
   })

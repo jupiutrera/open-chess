@@ -66,7 +66,7 @@ export function PageHeader({ title, back, right }: { title: string; back?: boole
 }
 
 export function Panel({ children, className = '' }: { children: ReactNode; className?: string }) {
-  return <section className={`rounded-[10px] bg-panel ${className}`}>{children}</section>
+  return <section className={`rounded-ui-lg bg-panel ${className}`}>{children}</section>
 }
 
 export function Segmented<T extends string | number>({
@@ -310,7 +310,7 @@ export function BoardScreenSkeleton({ side = true }: { side?: boolean }) {
       </div>
       {side && (
         <aside className="bl-side">
-          <div className="flex flex-col gap-3 rounded-[10px] bg-panel p-4 lg:h-full">
+          <div className="flex flex-col gap-3 rounded-ui-lg bg-panel p-4 lg:h-full">
             <div className="flex items-center gap-3">
               <Skeleton className="h-11 w-11" />
               <div className="flex-1 space-y-1.5">
@@ -323,7 +323,7 @@ export function BoardScreenSkeleton({ side = true }: { side?: boolean }) {
             ))}
             <div className="mt-auto grid grid-cols-4 gap-2">
               {Array.from({ length: 4 }, (_, i) => (
-                <Skeleton key={i} className="h-14 rounded-[10px]" />
+                <Skeleton key={i} className="h-14 rounded-ui-lg" />
               ))}
             </div>
           </div>
@@ -338,13 +338,13 @@ export function HubSkeleton() {
   return (
     <div className="mx-auto max-w-5xl px-4 pb-8 pt-4 lg:px-6 lg:pt-6" aria-busy>
       <Skeleton className="mb-5 h-8 w-48" />
-      <Skeleton className="mb-3 h-24 rounded-[10px]" />
+      <Skeleton className="mb-3 h-24 rounded-ui-lg" />
       <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         {Array.from({ length: 4 }, (_, i) => (
-          <Skeleton key={i} className="h-32 rounded-[10px]" />
+          <Skeleton key={i} className="h-32 rounded-ui-lg" />
         ))}
       </div>
-      <div className="mt-4 overflow-hidden rounded-[10px] bg-panel">
+      <div className="mt-4 overflow-hidden rounded-ui-lg bg-panel">
         <SkeletonRows count={4} />
       </div>
     </div>

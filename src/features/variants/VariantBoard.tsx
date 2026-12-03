@@ -1,11 +1,14 @@
 import { memo, useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent as ReactKeyboardEvent, type PointerEvent as ReactPointerEvent } from 'react'
 import { useTranslation } from 'react-i18next'
-import { useShallow } from 'zustand/react/shallow'
-import { PieceSprite } from '../../board/QualityIcon'
+import { PieceSprite } from '../../board/PieceIcon'
 import { PromotionPicker } from '../../board/PromotionPicker'
-import { useSettings } from '../../settings'
+import { FILES, squareCoords, squareName } from '../../board/geometry'
+import { useBoardPrefs } from '../../board/useBoardPrefs'
+import { LETTER_BY_ROLE, type Role } from '../../chess/pieces'
+import type { Side } from '../../chess/types'
+import { movesByOrigin } from '../../chess/util'
 import type { FairyKind } from './catalog'
-import { FILES, movesByOrigin, pieceKind, squareCoords, squareName, type Position, type VariantMove } from './fen'
+import { pieceKind, type Position, type VariantMove } from './fen'
 
 /**
  * Fairy pieces are drawn with the piece set the user already has: the piece they move
@@ -18,7 +21,7 @@ const COMPOSITE: Record<FairyKind, [base: string, badge: string]> = {
   commoner: ['king', 'pawn'],
   royalKnight: ['knight', 'king'],
 }
-const STANDARD = new Set(['pawn', 'knight', 'bishop', 'rook', 'queen', 'king'])
+const STANDARD = new Set<string>(Object.keys(LETTER_BY_ROLE))
 /** Promotion choices in the order of the standard board, with the variant's own pieces right after the queen. */
 const PROMOTION_ORDER = ['queen', '', 'knight', 'rook', 'bishop']
 const promotionRank = (kind: string) => {
@@ -32,14 +35,13 @@ export function pieceNameKey(letter: string, fairy?: Record<string, FairyKind>):
   return STANDARD.has(kind) ? `common.piece.${kind}` : `variants.piece.${kind}`
 }
 
-const ICON_LETTER: Record<string, string> = { pawn: 'p', knight: 'n', bishop: 'b', rook: 'r', queen: 'q', king: 'k' }
 /** The standard piece that stands for a letter where there is only room for a small icon: a fairy piece shows as its base. */
 export function iconLetter(letter: string, fairy?: Record<string, FairyKind>): string {
   const kind = pieceKind(letter, fairy)
-  return ICON_LETTER[STANDARD.has(kind) ? kind : COMPOSITE[kind as FairyKind][0]]
+  return LETTER_BY_ROLE[(STANDARD.has(kind) ? kind : COMPOSITE[kind as FairyKind][0]) as Role]
 }
 
-export function VariantPiece({ letter, color, fairy }: { letter: string; color: 'w' | 'b'; fairy?: Record<string, FairyKind> }) {
+export function VariantPiece({ letter, color, fairy }: { letter: string; color: Side; fairy?: Record<string, FairyKind> }) {
   const kind = pieceKind(letter, fairy)
   const [base, badge] = STANDARD.has(kind) ? [kind, null] : COMPOSITE[kind as FairyKind]
   return (
@@ -59,7 +61,7 @@ export function VariantPiece({ letter, color, fairy }: { letter: string; color: 
 export interface VariantBoardProps {
   position: Position
   fairy?: Record<string, FairyKind>
-  orientation?: 'w' | 'b'
+  orientation?: Side
   /** the moves the user may play now; none locks the board */
   moves?: VariantMove[]
   lastMove?: [string, string] | null
@@ -95,8 +97,7 @@ export const VariantBoard = memo(function VariantBoard({
   className = '',
 }: VariantBoardProps) {
   const { t } = useTranslation()
-  const settings = useSettings(useShallow((s) => ({ coords: s.coords, animation: s.animation, showDests: s.showDests })))
-  const reducedMotion = useMemo(() => typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches, [])
+  const settings = useBoardPrefs()
   const { width, height, pieces } = position
   const byOrigin = useMemo(() => movesByOrigin(moves), [moves])
   const [picked, setPicked] = useState<string | null>(null)
@@ -190,7 +191,7 @@ export const VariantBoard = memo(function VariantBoard({
   }
 
   const lastKey = lastMove ? lastMove.join('') : ''
-  const slide = slideIn && settings.animation && !reducedMotion && lastMove && dropped.current !== lastKey ? lastMove : null
+  const slide = slideIn && settings.animation && lastMove && dropped.current !== lastKey ? lastMove : null
   const slideFrom = slide ? squareCoords(slide[0]) : null
   const pieceName = (letter: string) => t(pieceNameKey(letter, fairy))
 

@@ -3,34 +3,30 @@
  * The build is single-threaded, so a search cannot be interrupted: cancelling terminates
  * the worker, and the next search starts a fresh one.
  */
+import { UciWorker } from '../../engine/uci'
 import { VARIANTS_INI, type Strength, type Variant } from './catalog'
 
 const ENGINE_URL = `${import.meta.env.BASE_URL}fairy/fairy-stockfish.js`
 /** On top of the thinking time: a first search also downloads and compiles the engine. */
 const ANSWER_MARGIN_MS = 20_000
 
-export class FairyEngine {
-  private worker: Worker | null = null
-  private waiting: { resolve: (move: string | null) => void; reject: (e: Error) => void } | null = null
-  private variant: string | null = null
-  private timer: ReturnType<typeof setTimeout> | undefined
+interface Waiting {
+  resolve: (move: string | null) => void
+  reject: (e: Error) => void
+}
 
-  private start(): Worker {
-    const w = new Worker(ENGINE_URL)
-    w.onmessage = (e: MessageEvent) => {
-      const line = String(e.data)
+export class FairyEngine {
+  private worker: UciWorker | null = null
+  private waiting: Waiting | null = null
+  private variant: string | null = null
+
+  private start(): UciWorker {
+    const w: UciWorker = new UciWorker(ENGINE_URL, 'Fairy-Stockfish', (err) => {
       // a worker that was replaced has nothing to say to the search of the new one
-      if (this.worker !== w || !line.startsWith('bestmove')) return
-      const move = line.split(' ')[1]
-      this.settle((waiting) => waiting.resolve(move && move !== '(none)' ? move : null))
-    }
-    w.onerror = (e: ErrorEvent) => {
-      e.preventDefault()
-      if (this.worker !== w) return
-      this.fail(e.message || 'Fairy-Stockfish failed to load')
-    }
-    w.postMessage({ variants: VARIANTS_INI })
-    w.postMessage('uci')
+      if (this.worker === w) this.fail(err.message)
+    })
+    w.post({ variants: VARIANTS_INI })
+    w.post('uci')
     this.variant = null
     return w
   }
@@ -40,8 +36,7 @@ export class FairyEngine {
     this.worker = null
   }
 
-  private settle(how: (waiting: NonNullable<FairyEngine['waiting']>) => void) {
-    clearTimeout(this.timer)
+  private settle(how: (waiting: Waiting) => void) {
     const waiting = this.waiting
     this.waiting = null
     if (waiting) how(waiting)
@@ -57,18 +52,27 @@ export class FairyEngine {
     this.cancel()
     const w = (this.worker ??= this.start())
     if (this.variant !== v.engine) {
-      w.postMessage(`setoption name UCI_Variant value ${v.engine}`)
-      w.postMessage('ucinewgame')
+      w.post(`setoption name UCI_Variant value ${v.engine}`)
+      w.post('ucinewgame')
       this.variant = v.engine
     }
-    w.postMessage(`setoption name UCI_LimitStrength value ${strength.elo !== undefined}`)
-    if (strength.elo !== undefined) w.postMessage(`setoption name UCI_Elo value ${strength.elo}`)
-    w.postMessage(`position fen ${startFen}${moves.length ? ` moves ${moves.join(' ')}` : ''}`)
-    w.postMessage(`go movetime ${strength.movetime}`)
-    // a worker that dies while loading (out of memory, a failed download) may never say so
-    this.timer = setTimeout(() => this.fail('Fairy-Stockfish did not answer'), strength.movetime + ANSWER_MARGIN_MS)
+    w.post(`setoption name UCI_LimitStrength value ${strength.elo !== undefined}`)
+    if (strength.elo !== undefined) w.post(`setoption name UCI_Elo value ${strength.elo}`)
+    w.post(`position fen ${startFen}${moves.length ? ` moves ${moves.join(' ')}` : ''}`)
+    w.post(`go movetime ${strength.movetime}`)
     return new Promise((resolve, reject) => {
-      this.waiting = { resolve, reject }
+      const waiting: Waiting = { resolve, reject }
+      this.waiting = waiting
+      // a worker that dies while loading (out of memory, a failed download) may never say so
+      w.waitFor((l) => l.startsWith('bestmove'), strength.movetime + ANSWER_MARGIN_MS, 'Fairy-Stockfish did not answer').then(
+        (line) => {
+          if (this.waiting !== waiting) return
+          const move = line.split(' ')[1]
+          this.settle((x) => x.resolve(move && move !== '(none)' ? move : null))
+        },
+        // a cancelled search has already been answered; anything else ends this worker
+        (err: Error) => this.waiting === waiting && this.fail(err.message),
+      )
     })
   }
 

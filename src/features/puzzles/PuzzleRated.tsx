@@ -8,7 +8,7 @@ import { BoardLayout } from '../../board/BoardLayout'
 import { Panel, Skeleton } from '../../ui/kit'
 import { dailyPuzzle, getPuzzleRating, nextPuzzle, noPuzzleReason, recordAttempt, triedIn, type NoPuzzleReason, type Puzzle } from './puzzlesData'
 import { usePuzzle } from './usePuzzle'
-import { PieceIcon } from '../../board/QualityIcon'
+import { PieceIcon } from '../../board/PieceIcon'
 import { playUci } from '../../chess/util'
 
 export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
@@ -72,7 +72,7 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
     },
   })
 
-  const orientation = pz.solverColor === 'w' ? 'white' : 'black'
+  const orientation = pz.solverColor
   const done = pz.status === 'solved' || pz.status === 'failed'
 
   if (empty)
@@ -232,7 +232,7 @@ export function StatusBlock({ status, color }: { status: string; color: 'w' | 'b
     )
   return (
     <div className="flex items-center gap-3">
-      <span className={`grid h-11 w-11 place-items-center rounded-lg ${color === 'w' ? 'bg-[#f1f1f1]' : 'bg-[#1b1a18]'}`}>
+      <span className={`grid h-11 w-11 place-items-center rounded-lg ${color === 'w' ? 'bg-side-white' : 'bg-side-black'}`}>
         <PieceIcon piece="k" color={color} size={34} />
       </span>
       <div>

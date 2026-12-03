@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from 'react'
-import { PieceIcon } from './QualityIcon'
+import { PieceIcon } from './PieceIcon'
 
 export function Avatar({ label, hue, size = 40, children }: { label: string; hue?: number; size?: number; children?: ReactNode }) {
   return (
@@ -85,7 +85,7 @@ export function PlayerBar({
           data-clock={color}
           data-running={clockActive ? '' : undefined}
           className={`tabular min-w-[96px] rounded-md px-3 py-1.5 text-right font-mono text-[22px] font-bold transition-colors duration-150 ${
-            clockActive ? (low ? 'bg-danger text-white' : 'bg-[#f1f1f1] text-[#262421]') : 'bg-panel-2 text-fg-3'
+            clockActive ? (low ? 'bg-danger text-white' : 'bg-side-white text-side-white-fg') : 'bg-panel-2 text-fg-3'
           }`}
         >
           {formatClock(clock)}

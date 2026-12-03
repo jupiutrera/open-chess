@@ -130,7 +130,7 @@ export default function PlayLocal() {
   useBoardKeys({ ply: game.ply, total: game.moves.length, goto: game.goto, flip: () => setFlip((f) => !f) })
 
   const turn = game.chess.turn()
-  const orientation = (autoFlip ? turn === 'b' : false) !== flip ? 'black' : 'white'
+  const orientation = (autoFlip ? turn === 'b' : false) !== flip ? 'b' : 'w'
   const cap = useMemo(() => capturedPieces(game.fen, game.startFen), [game.fen, game.startFen])
   const numbering = useMemo(() => moveNumbering(game.startFen), [game.startFen])
 
@@ -235,8 +235,8 @@ export default function PlayLocal() {
     <>
       <GameAnnouncer moves={game.moves} result={end ? endAnnouncement(end, undefined, t) : null} />
       <BoardLayout
-        top={orientation === 'white' ? bar('b') : bar('w')}
-        bottom={orientation === 'white' ? bar('w') : bar('b')}
+        top={bar(orientation === 'w' ? 'b' : 'w')}
+        bottom={bar(orientation)}
         board={
           <Board
             fen={game.fen}

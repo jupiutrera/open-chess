@@ -21,14 +21,7 @@ export async function saveTextFile(name: string, text: string, mime: string) {
     await shareUri(name, uri)
     return
   }
-  const a = document.createElement('a')
-  a.href = URL.createObjectURL(new Blob([text], { type: mime }))
-  a.download = name
-  document.body.append(a)
-  a.click()
-  a.remove()
-  // revoking right away can cancel the download in some browsers
-  setTimeout(() => URL.revokeObjectURL(a.href), 30_000)
+  await saveBlobFile(name, new Blob([text], { type: mime }))
 }
 
 /** Same as saveTextFile for binary files (videos): a download on the web, the share sheet on Android. */
@@ -52,6 +45,7 @@ export async function saveBlobFile(name: string, blob: Blob) {
   document.body.append(a)
   a.click()
   a.remove()
+  // revoking right away can cancel the download in some browsers
   setTimeout(() => URL.revokeObjectURL(a.href), 30_000)
 }
 

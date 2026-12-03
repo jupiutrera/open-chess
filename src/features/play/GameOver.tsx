@@ -2,11 +2,9 @@ import { useTranslation } from 'react-i18next'
 import type { TFunction } from 'i18next'
 import { Trophy, Handshake, SmileySad, MagnifyingGlass } from '@phosphor-icons/react'
 import { Sheet } from '../../ui/kit'
+import type { GameEnd } from '../../chess/types'
 
-export interface GameEnd {
-  result: '1-0' | '0-1' | '1/2-1/2'
-  reason: string
-}
+export type { GameEnd }
 
 /** "You won!", "Draw", "White wins"… for the finished game; userColor is undefined for two-player games. */
 export function endTitle(end: GameEnd, userColor: 'w' | 'b' | undefined, t: TFunction): string {

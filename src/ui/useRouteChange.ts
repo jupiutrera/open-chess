@@ -1,24 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, type RefObject } from 'react'
 import { useLocation, useNavigationType } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-
-/** Tab title per section, from the first path segment; sub-screens share their section's name. */
-const SECTION_TITLE: Record<string, string> = {
-  play: 'nav.play',
-  review: 'review.title',
-  puzzles: 'nav.puzzles',
-  openings: 'nav.openings',
-  lessons: 'nav.learn',
-  analysis: 'nav.analysis',
-  games: 'nav.games',
-  import: 'nav.import',
-  profile: 'nav.profile',
-  settings: 'nav.settings',
-  league: 'league.title',
-  training: 'training.title',
-  clones: 'clone.title',
-  variants: 'variants.title',
-}
+import { sectionTitle } from './routes'
 
 /**
  * <main> is the one scroll container of every route, so it keeps its scroll position across pages:
@@ -89,7 +72,7 @@ export function useRouteChange(main: RefObject<HTMLElement | null>) {
 
   // a layout effect, so a page's own passive effect (NotFound) can still override it
   useLayoutEffect(() => {
-    const key = SECTION_TITLE[section]
+    const key = sectionTitle(section)
     document.title = key ? `${t(key)} · Open Chess` : 'Open Chess'
   }, [section, t])
 

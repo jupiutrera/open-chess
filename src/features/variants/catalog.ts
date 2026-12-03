@@ -1,3 +1,5 @@
+import { FULL_STRENGTH, LIMITER_FROM, limiterMovetime, randomMoveChance } from '../play/bots'
+
 /**
  * The chess variants on offer. The rules themselves live in Fairy-Stockfish (the rules library
  * and the engine read the same definitions); this file only says which ones we show and how.
@@ -122,9 +124,15 @@ export interface Strength {
 const LIMITER_MIN = 500
 const LIMITER_MAX = 2850
 
-/** The engine's settings for a bot of the given rating, on the same scale the bots of standard chess use. */
+/**
+ * The engine's settings for a bot of the given rating, on the same scale and with the same
+ * thinking times and random-move rates as the bots of standard chess (bots.ts), fitted to
+ * Fairy-Stockfish's narrower limiter.
+ */
 export function strengthFor(elo: number): Strength {
-  if (elo > LIMITER_MAX) return { movetime: 1200, random: 0 }
-  if (elo >= LIMITER_MIN) return { elo, movetime: elo >= 2000 ? 900 : elo >= 1350 ? 500 : 300, random: 0 }
-  return { elo: LIMITER_MIN, movetime: 200, random: elo <= 300 ? 0.35 : 0.22 }
+  if (elo > LIMITER_MAX) return { movetime: FULL_STRENGTH.movetime, random: 0 }
+  // between the two limiters' floors Fairy-Stockfish's still applies, with a short look
+  if (elo >= LIMITER_MIN) return { elo, movetime: elo >= LIMITER_FROM ? limiterMovetime(elo) : 300, random: 0 }
+  // below its floor the random moves make up the rest, from the standard bots' bands between 150 and 450
+  return { elo: LIMITER_MIN, movetime: 200, random: randomMoveChance(Math.min(450, Math.max(150, elo))) }
 }

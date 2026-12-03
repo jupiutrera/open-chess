@@ -1,6 +1,7 @@
 import { Chess } from 'chess.js'
 import { QUALITIES, QUALITY_SYMBOL, type Quality } from '../classify'
 import type { PieceSet } from '../../../settings'
+import { squareCell, toSide } from '../../../board/geometry'
 import type { Moment } from './timeline'
 
 /**
@@ -57,6 +58,9 @@ export interface VideoTheme {
   text2: string
   text3: string
   accent: string
+  sideWhite: string
+  sideBlack: string
+  evalTrack: string
   quality: Record<Quality, string>
   font: string
   pieces: Map<string, HTMLImageElement>
@@ -72,10 +76,10 @@ async function image(url: string): Promise<HTMLImageElement> {
   return img
 }
 
-/** Reads the current theme's colours and font, and loads the chosen piece set. */
+/** Reads the current theme's colours (the tokens of styles.css) and font, and loads the chosen piece set. */
 export async function loadTheme(set: PieceSet): Promise<VideoTheme> {
   const css = getComputedStyle(document.documentElement)
-  const v = (name: string, fallback: string) => css.getPropertyValue(name).trim() || fallback
+  const v = (name: string) => css.getPropertyValue(name).trim()
   const pieces = new Map<string, HTMLImageElement>()
   await Promise.all(
     ['w', 'b'].flatMap((c) =>
@@ -86,16 +90,19 @@ export async function loadTheme(set: PieceSet): Promise<VideoTheme> {
     ),
   )
   return {
-    light: v('--sq-light', '#ebecd0'),
-    dark: v('--sq-dark', '#739552'),
-    last: v('--sq-last', 'rgba(255, 255, 51, 0.42)'),
-    bg: v('--bg-rail', '#262421'),
-    panel: v('--panel', '#262522'),
-    text: v('--text', '#f1f0ef'),
-    text2: v('--text-2', '#c3c2c1'),
-    text3: v('--text-3', '#989795'),
-    accent: v('--accent', '#81b64c'),
-    quality: Object.fromEntries(QUALITIES.map((q) => [q, v(`--q-${q}`, '#888')])) as Record<Quality, string>,
+    light: v('--sq-light'),
+    dark: v('--sq-dark'),
+    last: v('--sq-last'),
+    bg: v('--bg-rail'),
+    panel: v('--panel'),
+    text: v('--text'),
+    text2: v('--text-2'),
+    text3: v('--text-3'),
+    accent: v('--accent'),
+    sideWhite: v('--side-white'),
+    sideBlack: v('--side-black'),
+    evalTrack: v('--eval-track'),
+    quality: Object.fromEntries(QUALITIES.map((q) => [q, v(`--q-${q}`)])) as Record<Quality, string>,
     font: getComputedStyle(document.body).fontFamily || 'sans-serif',
     pieces,
   }
@@ -105,10 +112,7 @@ const easeOut = (x: number) => 1 - (1 - Math.min(1, Math.max(0, x))) ** 3
 
 /** Top-left corner of a square on the canvas. */
 function squareXY(sq: string, orientation: 'white' | 'black'): [number, number] {
-  const f = sq.charCodeAt(0) - 97
-  const r = Number(sq[1]) - 1
-  const col = orientation === 'white' ? f : 7 - f
-  const row = orientation === 'white' ? 7 - r : r
+  const { col, row } = squareCell(sq, toSide(orientation))
   return [BOARD_X + col * SQ, BOARD_Y + row * SQ]
 }
 
@@ -255,15 +259,15 @@ function drawBadge(ctx: CanvasRenderingContext2D, theme: VideoTheme, quality: Qu
   ctx.restore()
 }
 
-function drawEvalBar(ctx: CanvasRenderingContext2D, whiteWin: number, orientation: 'white' | 'black') {
+function drawEvalBar(ctx: CanvasRenderingContext2D, theme: VideoTheme, whiteWin: number, orientation: 'white' | 'black') {
   const x = MARGIN
   ctx.save()
   roundRect(ctx, x, BOARD_Y, BAR, BOARD, 8)
   ctx.clip()
-  ctx.fillStyle = '#403d39'
+  ctx.fillStyle = theme.evalTrack
   ctx.fillRect(x, BOARD_Y, BAR, BOARD)
   const h = (BOARD * whiteWin) / 100
-  ctx.fillStyle = '#f1f1f1'
+  ctx.fillStyle = theme.sideWhite
   // White's share grows from White's side of the board
   if (orientation === 'white') ctx.fillRect(x, BOARD_Y + BOARD - h, BAR, h)
   else ctx.fillRect(x, BOARD_Y, BAR, h)
@@ -276,7 +280,7 @@ function drawEvalBar(ctx: CanvasRenderingContext2D, whiteWin: number, orientatio
 }
 
 function playerBar(ctx: CanvasRenderingContext2D, theme: VideoTheme, name: string, accuracy: string | null, y: number, color: 'w' | 'b') {
-  ctx.fillStyle = color === 'w' ? '#f1f1f1' : '#1b1a18'
+  ctx.fillStyle = color === 'w' ? theme.sideWhite : theme.sideBlack
   roundRect(ctx, MARGIN, y, 56, 56, 12)
   ctx.fill()
   ctx.fillStyle = theme.text
@@ -339,14 +343,14 @@ export function drawMoment(ctx: CanvasRenderingContext2D, game: VideoGame, text:
       const [x1, y1] = squareXY(p.to, o)
       drawPiece(ctx, theme, p.key, x0 + (x1 - x0) * e, y0 + (y1 - y0) * e)
     }
-    if (game.curve.length) drawEvalBar(ctx, win(ply - 1) + (win(ply) - win(ply - 1)) * e, o)
+    if (game.curve.length) drawEvalBar(ctx, theme, win(ply - 1) + (win(ply) - win(ply - 1)) * e, o)
   } else if (phase === 'lead') {
     drawBoard(ctx, theme, game.fens[ply - 1], o)
-    if (game.curve.length) drawEvalBar(ctx, win(ply - 1), o)
+    if (game.curve.length) drawEvalBar(ctx, theme, win(ply - 1), o)
   } else {
     const fen = game.fens[phase === 'intro' ? 0 : ply]
     drawBoard(ctx, theme, fen, o, move && phase !== 'intro' ? { last: [move.from, move.to] } : {})
-    if (game.curve.length) drawEvalBar(ctx, win(phase === 'intro' ? 0 : ply), o)
+    if (game.curve.length) drawEvalBar(ctx, theme, win(phase === 'intro' ? 0 : ply), o)
   }
 
   // the move and its quality under the board

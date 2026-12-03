@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Chess, type Move } from 'chess.js'
-import { parseUci, playUci } from '../../chess/util'
+import { parseUci, playUci, uciOf } from '../../chess/util'
 import { play, playMoveSound } from '../../chess/sounds'
 import { useSettings } from '../../settings'
 import { pickPromotion } from './promotion'
@@ -85,7 +85,7 @@ export function usePuzzle(puzzle: Puzzle | null, opts: PuzzleOptions = {}) {
       const trial = new Chess(chess.current.fen())
       const m = playUci(trial, from + to + pickPromotion(from, to, promotion, expected, useSettings.getState().autoQueen))
       if (!m) return
-      const uci = m.from + m.to + (m.promotion ?? '')
+      const uci = uciOf(m)
       const isLast = step.current === puzzle.moves.length - 1
 
       const accept = (m: Move) => {

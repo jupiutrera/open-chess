@@ -3,19 +3,16 @@ import { useTranslation } from 'react-i18next'
 import { DotsThreeOutline } from '@phosphor-icons/react'
 import { Suspense, useEffect, useRef, useState } from 'react'
 import { Logo } from './Logo'
-import { AppIcon, type AppIconName } from './AppIcon'
+import { AppIcon } from './AppIcon'
 import { BoardScreenSkeleton, HubSkeleton, useDismiss } from './kit'
 import { ErrorBoundary } from './ErrorBoundary'
 import { useRouteChange } from './useRouteChange'
+import { NAV_ROUTES, skeletonFor, type NavItem } from './routes'
 
-/** Board screens get a board-shaped placeholder while their code loads; hubs and lists get cards. */
-const BOARD_ROUTES = /^\/(play\/(bot|local)|variants\/[^/]+\/play|review\/|puzzles\/(rated|daily|rush|mistakes)|openings|lessons\/|analysis)/
-
-interface Item {
-  to: string
-  label: string
-  icon: AppIconName
-}
+const railTop = NAV_ROUTES.filter((i) => i.rail === 'top')
+const railBottom = NAV_ROUTES.filter((i) => i.rail === 'bottom')
+const mobileMain = NAV_ROUTES.filter((i) => i.mobile === 'bar')
+const mobileMore = NAV_ROUTES.filter((i) => i.mobile === 'more')
 
 export function Layout() {
   const { t } = useTranslation()
@@ -39,22 +36,6 @@ export function Layout() {
     }
   }, [moreOpen])
 
-  const primary: Item[] = [
-    { to: '/', label: t('nav.home'), icon: 'home' },
-    { to: '/play', label: t('nav.play'), icon: 'play' },
-    { to: '/puzzles', label: t('nav.puzzles'), icon: 'puzzles' },
-    { to: '/lessons', label: t('nav.learn'), icon: 'learn' },
-    { to: '/openings', label: t('nav.openings'), icon: 'openings' },
-    { to: '/analysis', label: t('nav.analysis'), icon: 'analysis' },
-    { to: '/games', label: t('nav.games'), icon: 'games' },
-    { to: '/import', label: t('nav.import'), icon: 'import' },
-  ]
-  const secondary: Item[] = [
-    { to: '/profile', label: t('nav.profile'), icon: 'profile' },
-    { to: '/settings', label: t('nav.settings'), icon: 'settings' },
-  ]
-  const mobileMain = primary.slice(0, 4)
-  const mobileMore = [...primary.slice(4), ...secondary]
   const inMore = mobileMore.some((i) => location.pathname.startsWith(i.to))
 
   return (
@@ -65,11 +46,11 @@ export function Layout() {
           <Logo size={30} />
           <span className="whitespace-nowrap text-[17px] font-extrabold tracking-tight">Open Chess</span>
         </NavLink>
-        {primary.map((i) => (
+        {railTop.map((i) => (
           <RailLink key={i.to} item={i} />
         ))}
         <div className="mt-auto">
-          {secondary.map((i) => (
+          {railBottom.map((i) => (
             <RailLink key={i.to} item={i} />
           ))}
         </div>
@@ -77,7 +58,7 @@ export function Layout() {
 
       <main ref={main} className="min-w-0 flex-1 overflow-y-auto pb-[calc(64px+var(--inset-bottom))] lg:pb-0">
         <ErrorBoundary resetKey={location.pathname}>
-          <Suspense fallback={BOARD_ROUTES.test(location.pathname) ? <BoardScreenSkeleton /> : <HubSkeleton />}>
+          <Suspense fallback={skeletonFor(location.pathname) === 'board' ? <BoardScreenSkeleton /> : <HubSkeleton />}>
             <Outlet />
           </Suspense>
         </ErrorBoundary>
@@ -103,7 +84,7 @@ export function Layout() {
                 <span className={`grid h-7 place-items-center transition-[opacity,transform] duration-150 ${isActive ? '' : 'opacity-75 grayscale-[35%]'}`}>
                   <AppIcon name={i.icon} size={26} />
                 </span>
-                {i.label}
+                {t(i.label)}
               </>
             )}
           </NavLink>
@@ -138,7 +119,7 @@ export function Layout() {
                 }
               >
                 <AppIcon name={i.icon} size={26} />
-                {i.label}
+                {t(i.label)}
               </NavLink>
             ))}
           </div>
@@ -148,7 +129,8 @@ export function Layout() {
   )
 }
 
-function RailLink({ item }: { item: Item }) {
+function RailLink({ item }: { item: NavItem }) {
+  const { t } = useTranslation()
   return (
     <NavLink
       to={item.to}
@@ -160,7 +142,7 @@ function RailLink({ item }: { item: Item }) {
       }
     >
       <AppIcon name={item.icon} size={26} />
-      {item.label}
+      {t(item.label)}
     </NavLink>
   )
 }
