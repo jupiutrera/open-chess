@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { GameRow } from '../../db/db'
-import { gameMatcher, gameOutcome, gameSpeed, NO_FILTER } from './gameFilter'
+import { addOutcome, emptyWdl, gameMatcher, gameOutcome, gameSpeed, NO_FILTER, outcomeScore, userAccuracy, wdlGames } from './gameFilter'
 
 const g = (over: Partial<GameRow>): GameRow => ({
   id: 'x',
@@ -24,6 +24,26 @@ describe('gameOutcome', () => {
     expect(gameOutcome(g({ result: '1/2-1/2', userColor: undefined }))).toBeNull()
     expect(gameOutcome(g({ userColor: undefined }))).toBeNull()
     expect(gameOutcome(g({ result: '*' }))).toBeNull()
+  })
+})
+
+describe('records', () => {
+  it('counts outcomes as won, drawn and lost', () => {
+    const r = emptyWdl()
+    addOutcome(addOutcome(addOutcome(r, 'win'), 'win'), 'loss')
+    expect(r).toEqual({ w: 2, d: 0, l: 1 })
+    expect(wdlGames(addOutcome(r, 'draw'))).toBe(4)
+    expect([outcomeScore('win'), outcomeScore('draw'), outcomeScore('loss')]).toEqual([1, 0.5, 0])
+  })
+})
+
+describe('userAccuracy', () => {
+  const review = { depth: 12, accuracy: { white: 81, black: 64 }, moves: [], curve: [] }
+  it("reads the user's side of the review", () => {
+    expect(userAccuracy({ review, userColor: 'w' })).toBe(81)
+    expect(userAccuracy({ review, userColor: 'b' })).toBe(64)
+    expect(userAccuracy({ review })).toBeNull()
+    expect(userAccuracy({ userColor: 'w' })).toBeNull()
   })
 })
 

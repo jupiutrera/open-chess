@@ -6,7 +6,7 @@ import { CaretLeft, CaretRight, ArrowsDownUp, Plus, MagnifyingGlass, ArrowCounte
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { MoveList } from '../../board/MoveList'
-import { PieceIcon } from '../../board/QualityIcon'
+import { PieceIcon } from '../../board/PieceIcon'
 import { useGame } from '../../chess/useGame'
 import { parseUci } from '../../chess/util'
 import { Panel, Segmented, Sheet, Skeleton, toast, useOnline } from '../../ui/kit'
@@ -22,7 +22,7 @@ export default function Openings() {
   const { t } = useTranslation()
   const [tab, setTab] = useState<Tab>('explorer')
   const game = useGame()
-  const [orientation, setOrientation] = useState<'white' | 'black'>('white')
+  const [orientation, setOrientation] = useState<'w' | 'b'>('w')
   const [source, setSource] = useState<ExplorerDb | 'local'>('local')
   // results and errors carry the position they belong to, so a new one never shows the last one's
   const [statsFor, setStatsFor] = useState<{ key: string; data: ExplorerResult } | null>(null)
@@ -73,8 +73,7 @@ export default function Openings() {
   }
 
   const addToRepertoire = async () => {
-    const color = orientation === 'white' ? 'w' : 'b'
-    const n = await addLine(game.sans.slice(0, game.ply), color)
+    const n = await addLine(game.sans.slice(0, game.ply), orientation)
     toast(`${t('openings.added')} (+${n})`, 'success')
   }
 
@@ -194,7 +193,7 @@ export default function Openings() {
                   <button className="btn btn-icon" onClick={() => game.reset()} aria-label={t('analysis.reset')}>
                     <ArrowCounterClockwise size={20} weight="bold" />
                   </button>
-                  <button className="btn btn-icon" onClick={() => setOrientation((o) => (o === 'white' ? 'black' : 'white'))} aria-label={t('common.flip')}>
+                  <button className="btn btn-icon" onClick={() => setOrientation((o) => (o === 'w' ? 'b' : 'w'))} aria-label={t('common.flip')}>
                     <ArrowsDownUp size={20} weight="bold" />
                   </button>
                   <button className="btn btn-primary px-3 text-[14px]" onClick={addToRepertoire} disabled={game.ply === 0}>
@@ -206,7 +205,7 @@ export default function Openings() {
               <RepertoirePanel
                 onShow={(line, color) => {
                   game.replay(line.split(' '))
-                  setOrientation(color === 'w' ? 'white' : 'black')
+                  setOrientation(color)
                 }}
               />
             )}
@@ -251,13 +250,13 @@ function StatsTable({ stats, onPlay }: { stats: ExplorerResult; onPlay: (uci: st
               <td className="tabular px-2 py-1.5 text-right text-fg-2">{fmt(n)}</td>
               <td className="w-[55%] px-3 py-1.5">
                 <div className="tabular flex h-5 overflow-hidden rounded-sm text-[11px] font-bold leading-5" title={`${w.toFixed(0)}% / ${d.toFixed(0)}% / ${b.toFixed(0)}%`}>
-                  <span className="bg-[#f1f1f1] text-center text-[#262421]" style={{ width: `${w}%` }}>
+                  <span className="bg-side-white text-center text-side-white-fg" style={{ width: `${w}%` }}>
                     {w >= 14 ? `${w.toFixed(0)}%` : ''}
                   </span>
-                  <span className="bg-[#8b8987] text-center text-white" style={{ width: `${d}%` }}>
+                  <span className="bg-draw text-center text-white" style={{ width: `${d}%` }}>
                     {d >= 14 ? `${d.toFixed(0)}%` : ''}
                   </span>
-                  <span className="bg-[#1b1a18] text-center text-[#f1f1f1]" style={{ width: `${b}%` }}>
+                  <span className="bg-side-black text-center text-side-black-fg" style={{ width: `${b}%` }}>
                     {b >= 14 ? `${b.toFixed(0)}%` : ''}
                   </span>
                 </div>

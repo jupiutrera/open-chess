@@ -1,6 +1,8 @@
 import type { GameRow } from '../../db/db'
+import type { Side } from '../../chess/types'
+import { userOutcome, type Outcome } from '../play/game/result'
 
-export type Outcome = 'win' | 'draw' | 'loss'
+export type { Outcome }
 
 export type Speed = 'bullet' | 'blitz' | 'rapid' | 'classical' | 'daily'
 export const SPEEDS: Speed[] = ['bullet', 'blitz', 'rapid', 'classical', 'daily']
@@ -33,8 +35,31 @@ export const NO_FILTER: GameFilter = { source: 'all', result: 'all', color: 'all
 /** The game's result for the user; a game without the user's side (someone else's, imported) has none, draws included. */
 export function gameOutcome(g: Pick<GameRow, 'result' | 'userColor'>): Outcome | null {
   if (!g.userColor || g.result === '*') return null
-  if (g.result === '1/2-1/2') return 'draw'
-  return (g.result === '1-0') === (g.userColor === 'w') ? 'win' : 'loss'
+  return userOutcome(g.result, g.userColor)
+}
+
+/** The points an outcome is worth: 1, ½ or 0. */
+export const outcomeScore = (o: Outcome): number => (o === 'win' ? 1 : o === 'draw' ? 0.5 : 0)
+
+/** Games won, drawn and lost, under the names the record strings interpolate. */
+// a type, not an interface: it is passed straight to t() as interpolation values
+export type Wdl = { w: number; d: number; l: number }
+
+export const emptyWdl = (): Wdl => ({ w: 0, d: 0, l: 0 })
+export const wdlGames = (r: Wdl): number => r.w + r.d + r.l
+
+const WDL_KEY: Record<Outcome, keyof Wdl> = { win: 'w', draw: 'd', loss: 'l' }
+
+/** Counts one more game with this outcome in `r`, which it returns. */
+export function addOutcome(r: Wdl, o: Outcome): Wdl {
+  r[WDL_KEY[o]]++
+  return r
+}
+
+/** The user's accuracy in a reviewed game; null without a review or without the user's side. */
+export function userAccuracy(g: { review?: GameRow['review']; userColor?: Side }): number | null {
+  if (!g.review || !g.userColor) return null
+  return g.userColor === 'w' ? g.review.accuracy.white : g.review.accuracy.black
 }
 
 const fold = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()

@@ -4,6 +4,7 @@ import { classifyMoves, gameAccuracy, repetitionDraws, terminalScore, winPercent
 import { bookChecker } from '../openings/openingsData'
 import { db, put, type GameRow } from '../../db/db'
 import { clearPartial, loadPartial, savePartial } from './partial'
+import { fenTurn, uciOf } from '../../chess/util'
 
 export interface ParsedGame {
   startFen: string
@@ -20,7 +21,7 @@ export function parseGame(pgn: string): ParsedGame {
   return {
     startFen,
     fens: [startFen, ...hist.map((m) => m.after)],
-    moves: hist.map((m) => ({ san: m.san, uci: m.from + m.to + (m.promotion ?? ''), from: m.from, to: m.to })),
+    moves: hist.map((m) => ({ san: m.san, uci: uciOf(m), from: m.from, to: m.to })),
     headers: c.getHeaders() as Record<string, string>,
   }
 }
@@ -95,7 +96,7 @@ export async function analyzeGame(
   const curve = positions.map((p) => winPercent(p.score))
   // short PVs are all the lines panel shows, and keep the synced row small
   const lines = positions.map((p) => p.lines)
-  const review = { depth, accuracy: gameAccuracy(curve, parsed.startFen.split(' ')[1] === 'b' ? 'b' : 'w'), moves, curve, lines }
+  const review = { depth, accuracy: gameAccuracy(curve, fenTurn(parsed.startFen)), moves, curve, lines }
   await put<GameRow>('games', { ...game, review })
   clearPartial(game.id)
   return review

@@ -1,20 +1,17 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { Chess } from 'chess.js'
 import type { DrawShape } from '@lichess-org/chessground/draw'
-import { CheckCircle, XCircle, ArrowRight, Brain } from '@phosphor-icons/react'
+import { ArrowRight, Brain } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel } from '../../ui/kit'
-import { answerQuality, dueCards, grade, nextInSession } from './repertoire'
+import { answerQuality, dueCards, grade, nextInSession, previousMove } from './repertoire'
 import type { RepertoireRow } from '../../db/db'
-import { epd, playUci, uciOf } from '../../chess/util'
+import { START_FEN } from '../../chess/util'
 import { uciArrow } from '../../board/shapes'
-import { play, playMoveSound } from '../../chess/sounds'
-
-/** 'wrong': the right move is shown and has to be played; 'fixed': it was, Next is open. */
-type Result = null | 'right' | 'wrong' | 'fixed'
+import { usePuzzle, type PuzzleLine } from '../puzzles/usePuzzle'
+import { TrainerStatus } from '../puzzles/TrainerStatus'
 
 export default function OpeningTrainer() {
   const { color = 'w' } = useParams()
@@ -23,19 +20,20 @@ export default function OpeningTrainer() {
   const nav = useNavigate()
   const [queue, setQueue] = useState<RepertoireRow[] | null>(null)
   const [card, setCard] = useState<RepertoireRow | null>(null)
-  const [fen, setFen] = useState<string>('')
-  const [lastMove, setLastMove] = useState<[string, string] | null>(null)
-  const [result, setResult] = useState<Result>(null)
-  const [highlights, setHighlights] = useState<Map<string, string> | undefined>()
+  /** bumped per card shown, so a card asked again starts afresh */
+  const [shown, setShown] = useState(0)
   /** cards missed this session, asked again once before "all done" */
   const missed = useRef<RepertoireRow[]>([])
   const grading = useRef<Promise<void>>(Promise.resolve())
   const reasking = useRef(false)
-  /** a wrong move on show, before the position snaps back */
-  const [flashing, setFlashing] = useState(false)
-  const flash = useRef<ReturnType<typeof setTimeout>>(undefined)
-  const cardLastMove = useRef<[string, string] | null>(null)
-  useEffect(() => () => clearTimeout(flash.current), [])
+  // when the current card appeared, to grade by answer time
+  const shownAt = useRef(0)
+
+  const show = (c: RepertoireRow | null) => {
+    shownAt.current = performance.now()
+    setCard(c)
+    if (c) setShown((n) => n + 1)
+  }
 
   const load = useCallback(async () => {
     const q = await dueCards(side)
@@ -45,90 +43,33 @@ export default function OpeningTrainer() {
     show(q[0] ?? null)
   }, [side])
 
-  // when the current card appeared, to grade by answer time
-  const shownAt = useRef(0)
-
-  const show = (c: RepertoireRow | null) => {
-    shownAt.current = performance.now()
-    clearTimeout(flash.current)
-    setFlashing(false)
-    setCard(c)
-    setResult(null)
-    setHighlights(undefined)
-    if (!c) return
-    setFen(c.fen)
-    // last move: the move before this position in the line
-    const sans = c.line.split(' ')
-    const ch = new Chess()
-    let prev: [string, string] | null = null
-    for (const s of sans) {
-      if (epd(ch.fen()) === c.epd) break
-      try {
-        const m = ch.move(s)
-        prev = [m.from, m.to]
-      } catch {
-        break
-      }
-    }
-    cardLastMove.current = prev
-    setLastMove(prev)
-  }
-
   useEffect(() => {
     void load()
   }, [load])
 
-  /** Shows a wrong move for a moment, then puts the card's position back. */
-  const rejectMove = (after: string, from: string, to: string) => {
-    if (!card) return
-    play('wrong')
-    clearTimeout(flash.current)
-    setFlashing(true)
-    setFen(after)
-    setLastMove([from, to])
-    setHighlights(new Map([[to, 'wrong']]))
-    flash.current = setTimeout(() => {
-      setFen(card.fen)
-      setLastMove(cardLastMove.current)
-      setHighlights(undefined)
-      setFlashing(false)
-    }, 650)
-  }
-
-  const onMove = async (from: string, to: string, promotion?: string) => {
-    if (!card || (result !== null && result !== 'wrong')) return
-    const c = new Chess(card.fen)
-    const m = playUci(c, from + to + (promotion ?? ''))
-    if (!m) return
-    const ok = uciOf(m) === card.uci
-    if (result === 'wrong') {
-      // after a miss the shown move has to be played before moving on; nothing is graded here
-      if (!ok) return rejectMove(c.fen(), m.from, m.to)
-      playMoveSound(m)
-      setFen(c.fen())
-      setLastMove([m.from, m.to])
-      setHighlights(new Map([[m.to, 'right']]))
-      setResult('fixed')
-      return
-    }
-    if (ok) {
-      playMoveSound(m)
-      play('correct')
-      setFen(c.fen())
-      setLastMove([m.from, m.to])
-      setHighlights(new Map([[m.to, 'right']]))
-      setResult('right')
-      await grade(card, answerQuality(true, performance.now() - shownAt.current))
-    } else {
-      setResult('wrong')
-      rejectMove(c.fen(), m.from, m.to)
-      const job = grade(card, answerQuality(false, 0)).then((graded) => {
+  // a card is a one-move line; a miss leaves it open until the shown move is played
+  // eslint-disable-next-line react-hooks/exhaustive-deps -- `shown` restarts a card asked again
+  const line: PuzzleLine | null = useMemo(() => (card ? { fen: card.fen, moves: [card.uci], before: previousMove(card) } : null), [card, shown])
+  const pz = usePuzzle(line, {
+    setupMove: false,
+    // only the repertoire move is right, even when another one mates
+    mateCounts: false,
+    chimeAfterMiss: false,
+    onDone: (solved) => {
+      // a miss was graded when it happened; playing the shown move afterwards only opens Next
+      if (solved && card) void grade(card, answerQuality(true, performance.now() - shownAt.current))
+    },
+    onMiss: () => {
+      if (!card) return
+      grading.current = grade(card, answerQuality(false, 0)).then((graded) => {
         if (!reasking.current) missed.current.push(graded)
       })
-      grading.current = job
-      await job
-    }
-  }
+    },
+  })
+  /** 'wrong': the right move is shown and has to be played; 'fixed': it was, Next is open. */
+  const result = !card ? null : pz.status === 'solved' ? 'right' : pz.status === 'failed' ? 'fixed' : pz.failed ? 'wrong' : null
+  /** a wrong move on show, before the position snaps back */
+  const flashing = pz.status === 'wrong'
 
   const next = async () => {
     if (!queue) return
@@ -147,19 +88,20 @@ export default function OpeningTrainer() {
     if (!card || result !== 'wrong' || flashing) return undefined
     return [uciArrow(card.uci, 'green')]
   }, [card, result, flashing])
-  const canMove = card && !flashing && (result === null || result === 'wrong')
+  const canMove = card && pz.status === 'playing'
+  // before the first card the board waits on the starting position
 
   return (
     <BoardLayout
       board={
         <Board
-          fen={fen || new Chess().fen()}
+          fen={shown ? pz.fen : START_FEN}
           orientation={side}
-          lastMove={lastMove}
-          highlights={highlights}
+          lastMove={shown ? pz.lastMove : null}
+          highlights={pz.highlights}
           shapes={shapes}
           movable={canMove ? side : 'none'}
-          onMove={onMove}
+          onMove={pz.onMove}
         />
       }
       side={
@@ -179,20 +121,15 @@ export default function OpeningTrainer() {
               </div>
             )}
             {card && !result && <p className="text-[18px] font-bold">{t('openings.yourMove')}</p>}
-            {card && result === 'right' && (
-              <div className="pop flex items-center gap-3">
-                <CheckCircle size={36} weight="fill" className="text-accent" />
-                <span className="text-[18px] font-bold">{t('openings.rightRep')}</span>
-              </div>
-            )}
+            {card && result === 'right' && <TrainerStatus size="md" tone="right" title={t('openings.rightRep')} />}
             {card && (result === 'wrong' || result === 'fixed') && (
-              <div className={`${result === 'wrong' ? 'shake' : ''} flex items-center gap-3`}>
-                <XCircle size={36} weight="fill" className="text-danger" />
-                <div>
-                  <div className="text-[17px] font-bold">{t('openings.wrongRep', { san: card.san })}</div>
-                  {result === 'wrong' && <div className="text-[14px] text-fg-3">{t('openings.playShown')}</div>}
-                </div>
-              </div>
+              <TrainerStatus
+                size="md"
+                tone="wrong"
+                motion={result === 'wrong' ? 'shake' : null}
+                title={t('openings.wrongRep', { san: card.san })}
+                sub={result === 'wrong' && t('openings.playShown')}
+              />
             )}
             {card && <p className="mt-3 truncate text-[13px] text-fg-3">{card.line}</p>}
           </div>

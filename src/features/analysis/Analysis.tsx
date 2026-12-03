@@ -3,10 +3,6 @@ import { useNavigate, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Chess } from 'chess.js'
 import {
-  CaretLeft,
-  CaretRight,
-  CaretDoubleLeft,
-  CaretDoubleRight,
   ArrowsDownUp,
   PencilSimple,
   Copy,
@@ -19,7 +15,7 @@ import { Board } from '../../board/Board'
 import { useBoardKeys } from '../../board/useBoardKeys'
 import { BoardLayout } from '../../board/BoardLayout'
 import { MoveList } from '../../board/MoveList'
-import { EvalBar, EvalStrip, ScoreChip } from '../../board/EvalBar'
+import { EvalBar, EvalStrip } from '../../board/EvalBar'
 import { uciArrow } from '../../board/shapes'
 import { useGame } from '../../chess/useGame'
 import { fenTurn, gameResultText, moveNumbering, normalizeFen, parseUci, positionProblem, uciLineToSan } from '../../chess/util'
@@ -29,6 +25,8 @@ import { latestOpening, type Opening } from '../openings/openingsData'
 import { Panel, Sheet, Toggle, toast } from '../../ui/kit'
 import { BoardEditor } from './BoardEditor'
 import { TablebasePanel } from './TablebasePanel'
+import { EngineLine } from './EngineLine'
+import { MoveNav } from './MoveNav'
 import { useAssist } from '../play/useAssist'
 import { customStartFen } from '../play/startPosition'
 
@@ -168,7 +166,8 @@ export default function Analysis() {
     return out
   }, [engineOn, best, threat])
 
-  useBoardKeys({ ply: game.ply, total: game.moves.length, goto: game.goto, flip: () => setOrientation((o) => (o === 'white' ? 'black' : 'white')) })
+  const flip = () => setOrientation((o) => (o === 'white' ? 'black' : 'white'))
+  useBoardKeys({ ply: game.ply, total: game.moves.length, goto: game.goto, flip })
 
   const copy = async (text: string) => {
     try {
@@ -218,19 +217,17 @@ export default function Analysis() {
                 {[0, 1, 2].slice(0, multipv).map((i) => {
                   const l = lines[i]
                   return (
-                    <button
+                    <EngineLine
                       key={i}
-                      className="flex w-full items-baseline gap-2 px-3 py-1.5 text-left text-[13px] transition-colors duration-100 hover:bg-raise disabled:hover:bg-transparent"
+                      score={l?.score}
+                      sans={l ? uciLineToSan(game.fen, l.pv, 10) : []}
                       disabled={!l}
                       onClick={() => {
                         if (!l?.pv[0]) return
                         const { from, to, promotion } = parseUci(l.pv[0])
                         game.move(from, to, promotion, true, true)
                       }}
-                    >
-                      <ScoreChip score={l?.score} />
-                      <span className="truncate text-fg-2">{l ? uciLineToSan(game.fen, l.pv, 10).join(' ') : ''}</span>
-                    </button>
+                    />
                   )
                 })}
                 <div className="flex items-center gap-1 px-3 py-1 text-[12px] text-fg-3" role="group" aria-label={t('analysis.lines')}>
@@ -269,23 +266,9 @@ export default function Analysis() {
               startNumber={startNumber}
               className="min-h-[120px] flex-1 py-1"
             />
-            {/* on phones the move buttons sit right under the board, not after the whole panel */}
-            <div className="grid grid-cols-4 gap-1.5 border-t border-line p-2.5 max-lg:order-first max-lg:border-b max-lg:border-t-0">
-              <button className="btn px-0" onClick={() => game.goto(0)} aria-label={t('review.first')}>
-                <CaretDoubleLeft size={20} weight="bold" />
-              </button>
-              <button className="btn px-0" onClick={() => game.goto(game.ply - 1)} aria-label={t('review.prev')}>
-                <CaretLeft size={20} weight="bold" />
-              </button>
-              <button className="btn px-0" onClick={() => game.goto(game.ply + 1)} aria-label={t('review.next')}>
-                <CaretRight size={20} weight="bold" />
-              </button>
-              <button className="btn px-0" onClick={() => game.goto(game.moves.length)} aria-label={t('review.last')}>
-                <CaretDoubleRight size={20} weight="bold" />
-              </button>
-            </div>
+            <MoveNav ply={game.ply} total={game.moves.length} goto={game.goto} iconSize={20} />
             <div className="grid grid-cols-4 gap-1.5 border-t border-line p-2.5">
-              <IconAction label={t('common.flip')} onClick={() => setOrientation((o) => (o === 'white' ? 'black' : 'white'))}>
+              <IconAction label={t('common.flip')} onClick={flip}>
                 <ArrowsDownUp size={20} weight="bold" />
               </IconAction>
               <IconAction label={t('analysis.editorShort')} onClick={() => setEditing(true)}>

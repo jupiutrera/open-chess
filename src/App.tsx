@@ -69,7 +69,9 @@ export function App() {
   useEffect(() => {
     if (!Capacitor.isNativePlatform()) return
     void StatusBar.setStyle({ style: theme === 'dark' ? Style.Dark : Style.Light })
-    void StatusBar.setBackgroundColor({ color: theme === 'dark' ? '#262421' : '#ffffff' }).catch(() => {})
+    // the rail colour of the theme from styles.css; applyDocumentSettings above has already set data-theme
+    const rail = getComputedStyle(document.documentElement).getPropertyValue('--bg-rail').trim()
+    if (rail) void StatusBar.setBackgroundColor({ color: rail }).catch(() => {})
   }, [theme])
 
   return (

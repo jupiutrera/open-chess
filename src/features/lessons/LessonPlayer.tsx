@@ -1,23 +1,32 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Chess } from 'chess.js'
-import { CheckCircle, XCircle, ArrowRight, ArrowCounterClockwise, GraduationCap, Lightbulb } from '@phosphor-icons/react'
+import { ArrowRight, CheckCircle, GraduationCap } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel, toast } from '../../ui/kit'
 import { LESSONS, type LessonStep } from './lessonData'
 import { useSettings } from '../../settings'
-import { parseUci, playUci, uciOf } from '../../chess/util'
+import { fenTurn, parseUci, playUci } from '../../chess/util'
 import { play, playMoveSound } from '../../chess/sounds'
 import { sharedEngine } from '../../engine/engine'
 import { db, put, type LessonProgressRow } from '../../db/db'
 import { localize } from '../../i18n/content'
-import { pickPromotion } from '../puzzles/promotion'
+import { usePuzzle, type PuzzleStatus } from '../puzzles/usePuzzle'
+import { TrainerStatus } from '../puzzles/TrainerStatus'
+import { ActionGrid, HintButton, NextButton, RetryButton } from '../puzzles/PuzzleBoard'
 
 type State = 'playing' | 'wrong' | 'stepDone' | 'failed' | 'thinking'
 /** An engine score below this (centipawns, for the attacker) means a held draw is really held. */
 const HOLD_MARGIN = 150
+
+/** A puzzle step's progress in the lesson's terms: the reply on its way still counts as playing. */
+function puzzleState(status: PuzzleStatus): State {
+  if (status === 'wrong') return 'wrong'
+  if (status === 'solved' || status === 'failed') return 'stepDone'
+  return 'playing'
+}
 
 export default function LessonPlayer() {
   const { id } = useParams()
@@ -30,29 +39,23 @@ export default function LessonPlayer() {
   const [finished, setFinished] = useState(false)
   const step: LessonStep | undefined = lesson?.steps[stepIdx]
   const [attempt, setAttempt] = useState(0)
-  // delayed replies belong to one try of a step: moving on, retrying (or leaving) cancels them
-  const pending = useRef<ReturnType<typeof setTimeout>[]>([])
-  const later = (fn: () => void, ms: number) => pending.current.push(setTimeout(fn, ms))
   /** bumped with each try, so an engine reply still on its way is dropped */
   const round = useRef(0)
   useEffect(() => () => {
-    pending.current.forEach(clearTimeout)
-    pending.current = []
     round.current++
   }, [stepIdx, attempt])
+  // practice steps play against the engine here; puzzle steps run through usePuzzle below
   const chess = useRef(new Chess())
   const [fen, setFen] = useState(step?.fen ?? '')
   const [lastMove, setLastMove] = useState<[string, string] | null>(null)
-  const [state, setState] = useState<State>('playing')
+  const [practiceState, setState] = useState<State>('playing')
   const [highlights, setHighlights] = useState<Map<string, string> | undefined>()
-  const ply = useRef(0)
 
-  const solver: 'w' | 'b' = step ? (new Chess(step.fen).turn() as 'w' | 'b') : 'w'
+  const solver = step ? fenTurn(step.fen) : 'w'
 
   useEffect(() => {
     if (!step) return
     chess.current = new Chess(step.fen)
-    ply.current = 0
     setFen(step.fen)
     setLastMove(null)
     setHighlights(undefined)
@@ -74,12 +77,21 @@ export default function LessonPlayer() {
     [lesson],
   )
 
+  const saveStep = () => void saveProgress(stepIdx + 1, stepIdx === lesson!.steps.length - 1)
+
   const stepComplete = () => {
     play('correct')
     setState('stepDone')
-    const isLast = stepIdx === lesson!.steps.length - 1
-    void saveProgress(stepIdx + 1, isLast)
+    saveStep()
   }
+
+  // a fresh line per try: Retry restarts it
+  // eslint-disable-next-line react-hooks/exhaustive-deps -- `attempt` is the retry counter
+  const line = useMemo(() => (step?.kind === 'puzzle' ? { ...step } : null), [step, attempt])
+  // usePuzzle plays the success sound itself
+  const pz = usePuzzle(line, { setupMove: false, onDone: saveStep })
+  const state: State = line ? puzzleState(pz.status) : practiceState
+  const board = line ? pz : { fen, lastMove, highlights }
 
   const engineReply = async () => {
     if (!step || step.kind !== 'practice') return
@@ -131,44 +143,7 @@ export default function LessonPlayer() {
 
   const onMove = (from: string, to: string, promotion?: string) => {
     if (!step || state !== 'playing') return
-    if (step.kind === 'puzzle') {
-      const expected = step.moves[ply.current]
-      const trial = new Chess(chess.current.fen())
-      const m = playUci(trial, from + to + pickPromotion(from, to, promotion, expected, useSettings.getState().autoQueen))
-      if (!m) return
-      const uci = uciOf(m)
-      const last = ply.current === step.moves.length - 1
-      if (uci === expected || (last && (trial.isCheckmate() || !!step.also?.includes(uci)))) {
-        chess.current = trial
-        playMoveSound(m)
-        setFen(trial.fen())
-        setLastMove([m.from, m.to])
-        setHighlights(new Map([[m.to, 'right']]))
-        ply.current++
-        if (ply.current >= step.moves.length) return stepComplete()
-        later(() => {
-          const reply = playUci(chess.current, step.moves[ply.current])
-          if (reply) {
-            playMoveSound(reply)
-            setLastMove([reply.from, reply.to])
-          }
-          ply.current++
-          setFen(chess.current.fen())
-          setHighlights(undefined)
-        }, 450)
-      } else {
-        play('wrong')
-        setState('wrong')
-        setFen(trial.fen())
-        setHighlights(new Map([[m.to, 'wrong']]))
-        later(() => {
-          setFen(chess.current.fen())
-          setHighlights(undefined)
-          setState('playing')
-        }, 700)
-      }
-      return
-    }
+    if (step.kind === 'puzzle') return pz.onMove(from, to, promotion)
     // practice against the engine
     const m = playUci(chess.current, from + to + (promotion ?? ''))
     if (!m) return
@@ -186,11 +161,16 @@ export default function LessonPlayer() {
     if (step.goal === 'promote' && m.promotion === 'q' && !chess.current.moves({ verbose: true }).some((x) => x.to === m.to)) return stepComplete()
     void engineReply()
   }
+  // Board keeps the handler from its last render; a puzzle step starts with identical board props
+  // before and after usePuzzle's reset, so the call goes through a ref to reach the current one
+  const onMoveRef = useRef(onMove)
+  onMoveRef.current = onMove
+  const boardMove = useCallback((from: string, to: string, promotion?: string) => onMoveRef.current(from, to, promotion), [])
 
   const hint = () => {
     if (!step || state !== 'playing') return
     if (step.kind === 'puzzle') {
-      setHighlights(new Map([[parseUci(step.moves[ply.current]).from, 'hint-from']]))
+      pz.hint()
     } else {
       // a hint that arrives after the position moved on (the user played, the engine replied) is stale
       const asked = chess.current.fen()
@@ -219,12 +199,12 @@ export default function LessonPlayer() {
       board={
         <Board
           key={`${stepIdx}-${attempt}`}
-          fen={fen}
+          fen={board.fen}
           orientation={solver}
-          lastMove={lastMove}
-          highlights={highlights}
+          lastMove={board.lastMove}
+          highlights={board.highlights}
           movable={state === 'playing' && !finished ? solver : 'none'}
-          onMove={onMove}
+          onMove={boardMove}
         />
       }
       side={
@@ -272,42 +252,24 @@ export default function LessonPlayer() {
                   </p>
                 )}
                 <div className="mt-4 min-h-10">
-                  {state === 'wrong' && (
-                    <div className="shake flex items-center gap-2 font-bold text-danger">
-                      <XCircle size={26} weight="fill" /> {t('lessons.tryAgain')}
-                    </div>
-                  )}
-                  {state === 'stepDone' && (
-                    <div className="pop flex items-center gap-2 font-bold text-accent">
-                      <CheckCircle size={26} weight="fill" /> {step.kind === 'practice' ? t('lessons.success') : t('lessons.wellDone')}
-                    </div>
-                  )}
-                  {state === 'failed' && (
-                    <div className="shake flex items-center gap-2 font-bold text-danger">
-                      <XCircle size={26} weight="fill" /> {t('lessons.failure')}
-                    </div>
-                  )}
+                  {state === 'wrong' && <TrainerStatus size="sm" tone="wrong" title={t('lessons.tryAgain')} />}
+                  {state === 'stepDone' && <TrainerStatus size="sm" tone="right" title={step.kind === 'practice' ? t('lessons.success') : t('lessons.wellDone')} />}
+                  {state === 'failed' && <TrainerStatus size="sm" tone="wrong" title={t('lessons.failure')} />}
                 </div>
               </>
             )}
           </div>
           {!finished && (
-            <div className="grid grid-cols-2 gap-2 border-t border-line p-3">
+            <ActionGrid>
               {state === 'stepDone' ? (
-                <button className="btn btn-primary col-span-2 btn-lg" onClick={next}>
-                  {t('common.next')} <ArrowRight size={20} weight="bold" />
-                </button>
+                <NextButton onClick={next}>{t('common.next')}</NextButton>
               ) : (
                 <>
-                  <button className="btn" onClick={hint} disabled={state !== 'playing'}>
-                    <Lightbulb size={20} weight="bold" /> {t('puzzles.hint')}
-                  </button>
-                  <button className="btn" onClick={() => setAttempt((a) => a + 1)}>
-                    <ArrowCounterClockwise size={20} weight="bold" /> {t('common.retry')}
-                  </button>
+                  <HintButton onClick={hint} disabled={state !== 'playing'} />
+                  <RetryButton onClick={() => setAttempt((a) => a + 1)}>{t('common.retry')}</RetryButton>
                 </>
               )}
-            </div>
+            </ActionGrid>
           )}
         </Panel>
       }

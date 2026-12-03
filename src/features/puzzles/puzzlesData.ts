@@ -22,7 +22,7 @@ export function puzzleStartFen(p: Puzzle): string {
 }
 
 /** The side the solver plays: the one that answers the setup move. */
-export function solverColor(p: Puzzle): 'w' | 'b' {
+export function solverColor(p: Pick<Puzzle, 'fen'>): 'w' | 'b' {
   return new Chess(p.fen).turn() === 'w' ? 'b' : 'w'
 }
 

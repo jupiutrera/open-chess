@@ -44,5 +44,3 @@ export function QualityBadge({ quality, style }: { quality: Quality; style: CSSP
   )
 }
 
-// moved to PieceIcon.tsx; re-exported until every screen imports it from there
-export { PieceIcon, PieceSprite } from './PieceIcon'

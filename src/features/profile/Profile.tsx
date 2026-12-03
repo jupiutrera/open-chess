@@ -12,11 +12,8 @@ import { useSettings } from '../../settings'
 import { exportBackup, importBackup, signInWithEmail, signInWithGoogle, signOut, syncConfigured, syncNow, useSync } from '../../sync/sync'
 import { saveTextFile } from '../../ui/files'
 import { fmtDecimal, localDay } from '../../i18n/format'
-import { PieceIcon } from '../../board/QualityIcon'
-import { gameOutcome, gameSpeed, SPEEDS, type Outcome } from './gameFilter'
-
-type Wdl = Record<Outcome, number>
-const wdl = (): Wdl => ({ win: 0, draw: 0, loss: 0 })
+import { PieceIcon } from '../../board/PieceIcon'
+import { addOutcome, emptyWdl, gameOutcome, gameSpeed, outcomeScore, SPEEDS, userAccuracy, wdlGames, type Wdl } from './gameFilter'
 
 export default function Profile() {
   const { t } = useTranslation()
@@ -35,9 +32,9 @@ export default function Profile() {
     let gamesPlayed = 0
     let accSum = 0
     let accN = 0
-    const botResults = new Map<string, { w: number; d: number; l: number }>()
+    const botResults = new Map<string, Wdl>()
     // the user's results overall, by colour and by speed
-    const results = { all: wdl(), w: wdl(), b: wdl(), ...Object.fromEntries(SPEEDS.map((sp) => [sp, wdl()])) } as Record<string, Wdl>
+    const results = { all: emptyWdl(), w: emptyWdl(), b: emptyWdl(), ...Object.fromEntries(SPEEDS.map((sp) => [sp, emptyWdl()])) } as Record<string, Wdl>
     // results by opening (family name before the colon), for games where we know the user's side
     const byOpening = new Map<string, { n: number; points: number; accSum: number; accN: number; color: 'w' | 'b' }>()
     const gamesDone = db.games.each((g) => {
@@ -46,28 +43,24 @@ export default function Profile() {
       // imported games of other players have no side and are not the user's; two-player games on this device are
       if (uc || g.source === 'local') gamesPlayed++
       if (!uc) return
-      const acc = g.review ? (uc === 'w' ? g.review.accuracy.white : g.review.accuracy.black) : null
+      const acc = userAccuracy(g)
       if (acc !== null) {
         accSum += acc
         accN++
       }
       const outcome = gameOutcome(g)
       if (!outcome) return
-      results.all[outcome]++
-      results[uc][outcome]++
+      addOutcome(results.all, outcome)
+      addOutcome(results[uc], outcome)
       const speed = gameSpeed(g.timeControl)
-      if (speed) results[speed][outcome]++
-      if (g.botId) {
-        const r = botResults.get(g.botId) ?? { w: 0, d: 0, l: 0 }
-        r[outcome === 'win' ? 'w' : outcome === 'draw' ? 'd' : 'l']++
-        botResults.set(g.botId, r)
-      }
+      if (speed) addOutcome(results[speed], outcome)
+      if (g.botId) botResults.set(g.botId, addOutcome(botResults.get(g.botId) ?? emptyWdl(), outcome))
       if (!g.opening) return
       // "B20 Sicilian Defense: …" and "B27 Sicilian Defense" are one family: the ECO code goes too
       const key = `${uc}|${g.opening.split(':')[0].replace(/^[A-E]\d\d\s+/, '').trim()}`
       const row = byOpening.get(key) ?? { n: 0, points: 0, accSum: 0, accN: 0, color: uc }
       row.n++
-      row.points += outcome === 'win' ? 1 : outcome === 'draw' ? 0.5 : 0
+      row.points += outcomeScore(outcome)
       if (acc !== null) {
         row.accSum += acc
         row.accN++
@@ -120,7 +113,7 @@ export default function Profile() {
           )}
         </Panel>
 
-        {data && data.results.all.win + data.results.all.draw + data.results.all.loss > 0 && (
+        {data && wdlGames(data.results.all) > 0 && (
           <Panel className="overflow-hidden">
             <h2 className="border-b border-line px-4 py-3 font-extrabold">{t('profile.results')}</h2>
             <ul className="divide-y divide-line">
@@ -181,7 +174,7 @@ export default function Profile() {
 /** One line of the results table: games, a won/drawn/lost bar and the three counts. Empty speeds are skipped. */
 function ResultRow({ label, r }: { label: string; r: Wdl }) {
   const { t } = useTranslation()
-  const n = r.win + r.draw + r.loss
+  const n = wdlGames(r)
   if (!n) return null
   const pct = (x: number) => `${(x / n) * 100}%`
   return (
@@ -191,14 +184,14 @@ function ResultRow({ label, r }: { label: string; r: Wdl }) {
       <span
         className="flex h-2 min-w-0 flex-1 overflow-hidden rounded-full bg-raise"
         role="img"
-        aria-label={`${t('profile.won')} ${r.win}, ${t('profile.drawn')} ${r.draw}, ${t('profile.lost')} ${r.loss}`}
+        aria-label={`${t('profile.won')} ${r.w}, ${t('profile.drawn')} ${r.d}, ${t('profile.lost')} ${r.l}`}
       >
-        <span className="bg-accent" style={{ width: pct(r.win) }} />
-        <span className="bg-fg-3" style={{ width: pct(r.draw) }} />
-        <span className="bg-danger" style={{ width: pct(r.loss) }} />
+        <span className="bg-accent" style={{ width: pct(r.w) }} />
+        <span className="bg-fg-3" style={{ width: pct(r.d) }} />
+        <span className="bg-danger" style={{ width: pct(r.l) }} />
       </span>
       <span className="tabular w-24 shrink-0 text-right text-[14px]" aria-hidden>
-        <b className="text-accent">{r.win}</b> / <span className="text-fg-2">{r.draw}</span> / <b className="text-danger">{r.loss}</b>
+        <b className="text-accent">{r.w}</b> / <span className="text-fg-2">{r.d}</span> / <b className="text-danger">{r.l}</b>
       </span>
     </li>
   )

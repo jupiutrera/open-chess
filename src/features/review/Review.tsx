@@ -1,38 +1,40 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useReducer, useRef, useState } from 'react'
 import { useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import type { TFunction } from 'i18next'
 import { Chess } from 'chess.js'
-import { CaretDoubleLeft, CaretLeft, CaretRight, CaretDoubleRight, ArrowsDownUp, ChartLineUp, Crown, ArrowCounterClockwise, MagnifyingGlass, DownloadSimple, ArrowsClockwise, FilmStrip } from '@phosphor-icons/react'
+import { CaretLeft, CaretRight, ArrowsDownUp, ChartLineUp, MagnifyingGlass } from '@phosphor-icons/react'
 import { VideoExport, canExportVideo } from './video/VideoExport'
 import type { DrawShape } from '@lichess-org/chessground/draw'
 import { Board } from '../../board/Board'
 import { useBoardKeys } from '../../board/useBoardKeys'
 import { BoardLayout } from '../../board/BoardLayout'
-import { PlayerBar } from '../../board/PlayerBar'
+import { PlayerBar, SIDE_HUE } from '../../board/PlayerBar'
 import { MoveList } from '../../board/MoveList'
-import { EvalBar, EvalStrip, ScoreChip } from '../../board/EvalBar'
+import { EvalBar, EvalStrip } from '../../board/EvalBar'
 import { uciArrow } from '../../board/shapes'
-import { QualityIcon, qualityColor } from '../../board/QualityIcon'
 import { EvalGraph } from './EvalGraph'
 import { analyzeGame, getGame, parseGame } from './analyze'
-import { MIN_RATED_MOVES, QUALITY_ORDER, countQualities, estimateRating, repetitionDraws, retryAccepted, terminalScore, type MoveReview, type Quality } from './classify'
-import { moveNumberLabel } from './moveNumber'
-import { capturedPieces, moveNumbering, playUci, uciLineToSan, uciOf } from '../../chess/util'
+import { BAD_QUALITIES, KEY_QUALITIES, isBestLike, repetitionDraws, retryAccepted, terminalScore, type MoveReview } from './classify'
+import { capturedPieces, moveNumbering, playUci, uciOf } from '../../chess/util'
 import { playMoveSound, play } from '../../chess/sounds'
-import { formatScore, sharedEngine, type PvLine, type Score } from '../../engine/engine'
+import { sharedEngine, type PvLine, type Score } from '../../engine/engine'
 import type { GameRow } from '../../db/db'
 import { useSettings } from '../../settings'
 import { BoardScreenSkeleton, Panel, toast } from '../../ui/kit'
 import { botById } from '../play/bots'
 import { BotAvatar } from '../play/BotAvatar'
 import { playerName } from '../play/playerName'
-import { fmtDecimal, localDay } from '../../i18n/format'
+import { localDay } from '../../i18n/format'
 import { put } from '../../db/db'
 import { saveTextFile } from '../../ui/files'
 import { annotatedPgn } from './pgnExport'
-import { aboutReply, bestLineAt, explainPly, positionScore, type Explanation, type StoredReview } from './explain'
+import { aboutReply, bestLineAt, explainPly, positionScore, type StoredReview } from './explain'
 import { playLine } from './line'
+import { NO_OVERLAY, overlayReducer, overlayView, type OverlayAction } from './overlay'
+import { Summary } from './Summary'
+import { Coach } from './Coach'
+import { EngineLines } from './EngineLines'
+import { MoveNav, NavButton } from '../analysis/MoveNav'
 
 type Mode = 'summary' | 'moves'
 
@@ -50,12 +52,9 @@ export default function Review() {
   const [mode, setMode] = useState<Mode>(startPly ? 'moves' : 'summary')
   const [ply, setPly] = useState(startPly)
   const [orientation, setOrientation] = useState<'white' | 'black'>('white')
-  const [variation, setVariation] = useState<{ fen: string; lastMove: [string, string]; quality?: Quality } | null>(null)
-  const [retry, setRetry] = useState<null | 'waiting' | 'wrong' | 'right'>(null)
-  // engine line whose first move is drawn on the board
-  const [lineArrow, setLineArrow] = useState<number | null>(null)
-  // moves of that line played out on the board ("show follow-up")
-  const [lineStep, setLineStep] = useState(0)
+  // the best move, a retry or a picked engine line, shown over the viewed move
+  const [overlay, dispatch] = useReducer(overlayReducer, NO_OVERLAY)
+  const { variation, retry, lineArrow, lineStep } = overlayView(overlay)
   const [videoOpen, setVideoOpen] = useState(false)
   // set each render while a line is picked: the board keys step through it instead of the game
   const lineKeys = useRef<((p: number) => boolean) | null>(null)
@@ -80,6 +79,15 @@ export default function Review() {
     clearTimeout(retryTimer.current)
   }, [])
   useEffect(() => cancelRetry, [cancelRetry])
+  // leaving a mode drops whatever the retry still had pending
+  const switchOverlay = useCallback(
+    (action: OverlayAction) => {
+      cancelRetry()
+      dispatch(action)
+    },
+    [cancelRetry],
+  )
+  const flip = useCallback(() => setOrientation((o) => (o === 'white' ? 'black' : 'white')), [])
 
   // analyze when missing
   useEffect(() => {
@@ -134,11 +142,7 @@ export default function Review() {
     (p: number) => {
       if (!parsed) return
       const next = Math.max(0, Math.min(total, p))
-      cancelRetry()
-      setVariation(null)
-      setRetry(null)
-      setLineArrow(null)
-      setLineStep(0)
+      switchOverlay({ type: 'clear' })
       setPly((cur) => {
         if (next === cur + 1) {
           const c = new Chess(parsed.fens[cur])
@@ -148,7 +152,7 @@ export default function Review() {
         return next
       })
     },
-    [parsed, total, cancelRetry],
+    [parsed, total, switchOverlay],
   )
 
   // why the viewed move was bad; the line after it starts with the opponent's reply
@@ -158,7 +162,7 @@ export default function Review() {
   }, [review, parsed, ply])
 
   const keyGoto = useCallback((p: number) => lineKeys.current?.(p) || goto(p), [goto])
-  useBoardKeys({ ply, total, goto: keyGoto, flip: () => setOrientation((o) => (o === 'white' ? 'black' : 'white')) })
+  useBoardKeys({ ply, total, goto: keyGoto, flip })
 
   // a ?ply past the end of the game lands on its last move
   useEffect(() => {
@@ -189,7 +193,7 @@ export default function Review() {
       const m = playLine(parsed.fens[ply], pickedLine.pv, next).last
       if (m) playMoveSound(m)
     }
-    setLineStep(next)
+    dispatch({ type: 'step', step: next })
   }
   lineKeys.current = pickedLine
     ? (p) => {
@@ -197,7 +201,7 @@ export default function Review() {
         if (p === ply + 1 || (p === ply && ply === total)) stepLine(1)
         else if (p === ply - 1 || (p === ply && ply === 0)) {
           if (lineStep > 0) stepLine(-1)
-          else setLineArrow(null)
+          else dispatch({ type: 'clear' })
         } else return false
         return true
       }
@@ -219,7 +223,7 @@ export default function Review() {
   // the reply the explanation is about, drawn in red next to the green best move
   const threat = why && aboutReply(why) ? replyLine?.[0] : undefined
   const showArrow =
-    mode === 'moves' && !variation && !retry && current?.bestUci && !['best', 'book', 'forced', 'brilliant', 'great'].includes(current.quality)
+    mode === 'moves' && !variation && !retry && current?.bestUci && !isBestLike(current.quality)
   // the line's next move
   const pickedUci = pickedLine?.pv[lineStep]
   const shapes: DrawShape[] = pickedUci
@@ -251,7 +255,7 @@ export default function Review() {
       color={c}
       captured={c === 'w' ? cap.byWhite : cap.byBlack}
       advantage={c === 'w' ? cap.diff : -cap.diff}
-      hue={bot && game.userColor && c !== game.userColor ? bot.hue : c === 'w' ? 40 : 230}
+      hue={bot && game.userColor && c !== game.userColor ? bot.hue : SIDE_HUE[c]}
       avatar={bot && game.userColor && c !== game.userColor ? <BotAvatar bot={bot} size={40} /> : undefined}
     />
   )
@@ -262,20 +266,10 @@ export default function Review() {
     const m = playUci(c, current.bestUci)
     if (!m) return
     playMoveSound(m)
-    cancelRetry()
-    setRetry(null)
-    setLineArrow(null)
-    setLineStep(0)
-    setVariation({ fen: c.fen(), lastMove: [m.from, m.to], quality: 'best' })
+    switchOverlay({ type: 'best', variation: { fen: c.fen(), lastMove: [m.from, m.to], quality: 'best' } })
   }
 
-  const startRetry = () => {
-    cancelRetry()
-    setLineArrow(null)
-    setLineStep(0)
-    setVariation(null)
-    setRetry('waiting')
-  }
+  const startRetry = () => switchOverlay({ type: 'retry', phase: 'waiting' })
 
   const onRetryMove = async (from: string, to: string, promotion?: string) => {
     if (!current) return
@@ -301,8 +295,7 @@ export default function Review() {
       } catch {
         if (gen !== retryGen.current) return
         toast(t('review.retryFailed'), 'error')
-        setVariation(null)
-        setRetry(null)
+        dispatch({ type: 'clear' })
         return
       }
       // the user moved on (or moved again) while the engine was thinking
@@ -312,21 +305,16 @@ export default function Review() {
     }
     if (good) {
       play('correct')
-      setRetry('right')
-      setVariation({ fen: c.fen(), lastMove: [m.from, m.to], quality: 'best' })
+      dispatch({ type: 'retry', phase: 'right', variation: { fen: c.fen(), lastMove: [m.from, m.to], quality: 'best' } })
     } else {
       play('wrong')
-      setRetry('wrong')
-      setVariation({ fen: c.fen(), lastMove: [m.from, m.to], quality: 'mistake' })
-      retryTimer.current = setTimeout(() => {
-        setVariation(null)
-        setRetry('waiting')
-      }, 900)
+      dispatch({ type: 'retry', phase: 'wrong', variation: { fen: c.fen(), lastMove: [m.from, m.to], quality: 'mistake' } })
+      retryTimer.current = setTimeout(() => dispatch({ type: 'retry', phase: 'waiting' }), 900)
     }
   }
 
   const userColor = game.userColor
-  const retryable = current && ['inaccuracy', 'mistake', 'miss', 'blunder'].includes(current.quality)
+  const retryable = current && BAD_QUALITIES.includes(current.quality)
 
   return (
     <BoardLayout
@@ -351,11 +339,7 @@ export default function Review() {
           <div className="flex items-center gap-2 border-b border-line px-4 py-3">
             <ChartLineUp size={20} weight="bold" className="text-accent" />
             <h1 className="text-[17px] font-extrabold">{t('review.title')}</h1>
-            <button
-              className="btn btn-ghost btn-icon ml-auto -mr-2"
-              onClick={() => setOrientation((o) => (o === 'white' ? 'black' : 'white'))}
-              aria-label={t('common.flip')}
-            >
+            <button className="btn btn-ghost btn-icon ml-auto -mr-2" onClick={flip} aria-label={t('common.flip')}>
               <ArrowsDownUp size={20} weight="bold" />
             </button>
           </div>
@@ -403,10 +387,7 @@ export default function Review() {
                   missing={!review.lines}
                   picked={lineArrow}
                   step={lineStep}
-                  onPick={(i) => {
-                    setLineArrow((cur) => (cur === i ? null : i))
-                    setLineStep(0)
-                  }}
+                  onPick={(i) => switchOverlay({ type: 'pick', index: i })}
                   onStep={stepLine}
                 />
               )}
@@ -447,34 +428,33 @@ export default function Review() {
             </>
           )}
 
-          {/* on phones the move buttons sit right under the board, not after the whole panel */}
-          <div className="grid grid-cols-5 gap-1.5 border-t border-line p-2.5 max-lg:order-first max-lg:border-b max-lg:border-t-0">
-            <NavBtn onClick={() => goto(0)} label={t('review.first')}>
-              <CaretDoubleLeft size={22} weight="bold" />
-            </NavBtn>
-            <NavBtn onClick={() => goto(ply - 1)} label={t('review.prev')}>
-              <CaretLeft size={22} weight="bold" />
-            </NavBtn>
-            <button
-              className="btn btn-primary"
-              onClick={() => {
-                if (mode === 'summary' && review) {
-                  setMode('moves')
-                  goto(Math.max(ply, 1))
-                } else goto(ply + 1)
-              }}
-              aria-label={t('review.next')}
-              disabled={!review}
-            >
-              <CaretRight size={24} weight="bold" />
-            </button>
-            <NavBtn onClick={() => goto(total)} label={t('review.last')}>
-              <CaretDoubleRight size={22} weight="bold" />
-            </NavBtn>
-            <NavBtn onClick={() => nav(`/analysis?fen=${encodeURIComponent(fen)}`)} label={t('nav.analysis')}>
-              <MagnifyingGlass size={22} weight="bold" />
-            </NavBtn>
-          </div>
+          <MoveNav
+            ply={ply}
+            total={total}
+            goto={goto}
+            iconSize={22}
+            titled
+            next={
+              <button
+                className="btn btn-primary"
+                onClick={() => {
+                  if (mode === 'summary' && review) {
+                    setMode('moves')
+                    goto(Math.max(ply, 1))
+                  } else goto(ply + 1)
+                }}
+                aria-label={t('review.next')}
+                disabled={!review}
+              >
+                <CaretRight size={24} weight="bold" />
+              </button>
+            }
+            extra={
+              <NavButton titled label={t('nav.analysis')} onClick={() => nav(`/analysis?fen=${encodeURIComponent(fen)}`)}>
+                <MagnifyingGlass size={22} weight="bold" />
+              </NavButton>
+            }
+          />
           {/* a sheet: fixed on screen, so it can live in the panel */}
           {review && (
             <VideoExport
@@ -509,14 +489,6 @@ function endReason(termination: string | undefined, fen: string): string {
   return t || 'other'
 }
 
-function NavBtn({ children, onClick, label }: { children: React.ReactNode; onClick: () => void; label: string }) {
-  return (
-    <button className="btn px-0" onClick={onClick} aria-label={label} title={label}>
-      {children}
-    </button>
-  )
-}
-
 function Analyzing({ progress, failed }: { progress: { done: number; total: number } | null; failed: boolean }) {
   const { t } = useTranslation()
   if (failed) {
@@ -544,303 +516,4 @@ function Analyzing({ progress, failed }: { progress: { done: number; total: numb
       )}
     </div>
   )
-}
-
-function Summary({
-  game,
-  whiteName,
-  blackName,
-  moves,
-  accuracy,
-  userColor,
-  onStart,
-  curve,
-  ply,
-  onSelect,
-  keyMoments,
-  startFen,
-  onExport,
-  onReanalyze,
-  onVideo,
-}: {
-  keyMoments: MoveReview[]
-  startFen: string
-  onExport: () => void
-  onReanalyze: () => void
-  /** absent where the browser cannot record video */
-  onVideo?: () => void
-  game: GameRow
-  whiteName: string
-  blackName: string
-  moves: MoveReview[]
-  accuracy: { white: number; black: number }
-  userColor?: 'w' | 'b'
-  onStart: () => void
-  curve: number[]
-  ply: number
-  onSelect: (p: number) => void
-}) {
-  const { t } = useTranslation()
-  const w = countQualities(moves, 'w')
-  const b = countQualities(moves, 'b')
-  // a side with only a few moves gets no rating (see MIN_RATED_MOVES)
-  const rated = (c: 'w' | 'b') => moves.filter((m) => m.color === c).length >= MIN_RATED_MOVES
-  const ratedW = rated('w')
-  const ratedB = rated('b')
-  return (
-    <div className="enter flex-1 overflow-y-auto p-4">
-      <EvalGraph curve={curve} moves={moves} ply={ply} onSelect={onSelect} startFen={startFen} height={72} />
-      <div className="mt-4 grid grid-cols-[1fr_auto_auto] items-center gap-x-3 gap-y-2">
-        <span />
-        <span className="w-[76px] truncate text-center text-[13px] font-bold">{whiteName}</span>
-        <span className="w-[76px] truncate text-center text-[13px] font-bold">{blackName}</span>
-
-        <span className="font-semibold text-fg-2">{t('review.accuracy')}</span>
-        <span className={`tabular rounded-md bg-side-white py-1.5 text-center text-[20px] font-extrabold text-side-white-fg ${userColor === 'w' ? 'ring-2 ring-accent' : ''}`}>
-          {fmtDecimal(accuracy.white)}
-        </span>
-        <span className={`tabular rounded-md bg-side-black py-1.5 text-center text-[20px] font-extrabold text-side-black-fg ${userColor === 'b' ? 'ring-2 ring-accent' : ''}`}>
-          {fmtDecimal(accuracy.black)}
-        </span>
-      </div>
-
-      <div className="mt-3 grid grid-cols-[1fr_auto_auto_auto] items-center gap-x-3 gap-y-1">
-        {QUALITY_ORDER.map((q) => (
-          <QualityRow key={q} q={q} w={w[q]} b={b[q]} />
-        ))}
-      </div>
-
-      {(ratedW || ratedB) && (
-        <div className="mt-3 grid grid-cols-[1fr_auto_auto] items-center gap-x-3 border-t border-line pt-3">
-          <span className="font-semibold text-fg-2">{t('review.gameRating')}</span>
-          <span className="tabular w-[76px] rounded-md border border-line py-1 text-center text-[17px] font-extrabold">{ratedW ? estimateRating(accuracy.white) : '–'}</span>
-          <span className="tabular w-[76px] rounded-md border border-line py-1 text-center text-[17px] font-extrabold">{ratedB ? estimateRating(accuracy.black) : '–'}</span>
-        </div>
-      )}
-      {game.opening && (
-        <p className="mt-3 text-[13px] text-fg-3">
-          {t('review.opening')}: <span className="text-fg-2">{game.opening}</span>
-        </p>
-      )}
-      {keyMoments.length > 0 && (
-        <div className="mt-4 border-t border-line pt-3">
-          <h2 className="mb-1.5 text-[13px] font-bold text-fg-3">{t('review.keyMoments')}</h2>
-          <ul className="grid gap-1">
-            {keyMoments.slice(0, 8).map((m) => (
-              <li key={m.ply}>
-                <button className="flex w-full items-center gap-2 rounded-md px-2 py-1.5 text-left hover:bg-raise" onClick={() => onSelect(m.ply)}>
-                  <QualityIcon quality={m.quality} size={20} />
-                  <span className="tabular w-10 text-[13px] text-fg-3">
-                    {moveNumberLabel(m.ply, startFen, '...')}
-                  </span>
-                  <span className="font-bold">{m.san}</span>
-                  <span className="ml-auto truncate text-[13px]" style={{ color: qualityColor(m.quality) }}>
-                    {t(`review.q.${m.quality}`)}
-                  </span>
-                </button>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
-      <button className="btn btn-primary btn-lg mt-4 w-full" onClick={onStart}>
-        {t('review.start')}
-      </button>
-      <div className="mt-2 grid grid-cols-2 gap-2">
-        <button className="btn" onClick={onExport}>
-          <DownloadSimple size={18} weight="bold" /> {t('review.exportPgn')}
-        </button>
-        <button className="btn" onClick={onReanalyze}>
-          <ArrowsClockwise size={18} weight="bold" /> {t('review.reanalyze')}
-        </button>
-        {onVideo && (
-          <button className="btn col-span-2" onClick={onVideo}>
-            <FilmStrip size={18} weight="bold" /> {t('review.video.button')}
-          </button>
-        )}
-      </div>
-    </div>
-  )
-}
-
-const KEY_QUALITIES: Quality[] = ['brilliant', 'great', 'miss', 'mistake', 'blunder']
-
-function QualityRow({ q, w, b }: { q: Quality; w: number; b: number }) {
-  const { t } = useTranslation()
-  return (
-    <>
-      <span className="text-[14px] font-semibold" style={{ color: qualityColor(q) }}>
-        {t(`review.q.${q}`)}
-      </span>
-      <span className={`tabular w-[60px] text-center font-bold ${w ? '' : 'text-fg-3'}`}>{w}</span>
-      <QualityIcon quality={q} size={22} />
-      <span className={`tabular w-[60px] text-center font-bold ${b ? '' : 'text-fg-3'}`}>{b}</span>
-    </>
-  )
-}
-
-function Coach({
-  move,
-  why,
-  retry,
-  variation,
-  onBest,
-  onRetry,
-}: {
-  move?: MoveReview
-  why: Explanation | null
-  retry: null | 'waiting' | 'wrong' | 'right'
-  variation: boolean
-  onBest: () => void
-  onRetry?: () => void
-}) {
-  const { t, i18n } = useTranslation()
-  if (!move)
-    return (
-      <div className="border-b border-line p-4 text-fg-2">
-        <p>{t('review.start')}</p>
-      </div>
-    )
-  const text =
-    retry === 'waiting'
-      ? t('review.retryPrompt')
-      : retry === 'wrong'
-        ? t('review.retryWrong')
-        : retry === 'right'
-          ? t('review.retryRight')
-          : t(`review.explain.${move.quality}`, { san: move.san })
-  const whyText = why && !retry ? describeWhy(why, t, i18n.language) : null
-  const showBestLine = !retry && move.bestSan && !['best', 'book', 'forced', 'brilliant', 'great'].includes(move.quality)
-  return (
-    <div key={move.ply + (retry ?? '')} className="enter border-b border-line p-4">
-      <div className="flex items-start gap-3">
-        <QualityIcon quality={retry === 'right' ? 'best' : retry === 'wrong' ? 'mistake' : move.quality} size={30} />
-        <div className="min-w-0 flex-1">
-          <p className="text-[16px] font-bold leading-snug" style={{ color: retry ? undefined : qualityColor(move.quality) }}>
-            {text}
-          </p>
-          {whyText && <p className="mt-0.5 text-[14px] text-fg">{whyText}</p>}
-          {showBestLine && <p className="mt-0.5 text-[14px] text-fg-2">{t('review.bestWas', { san: move.bestSan })}</p>}
-        </div>
-        <span className="tabular rounded bg-panel-2 px-2 py-1 font-mono text-[13px] font-bold">{formatScore(move.scoreAfter)}</span>
-      </div>
-      {showBestLine && (
-        <div className="mt-3 grid grid-cols-2 gap-2">
-          <button className={`btn ${variation ? 'ring-2 ring-accent' : ''}`} onClick={onBest}>
-            <Crown size={18} weight="fill" style={{ color: 'var(--q-best)' }} /> {t('review.showBest')}
-          </button>
-          {onRetry && (
-            <button className="btn" onClick={onRetry}>
-              <ArrowCounterClockwise size={18} weight="bold" /> {t('review.retry')}
-            </button>
-          )}
-        </div>
-      )}
-    </div>
-  )
-}
-
-/** The stored engine lines for the viewed position; picking one draws its first move. */
-function EngineLines({
-  fen,
-  lines,
-  missing,
-  picked,
-  step,
-  onPick,
-  onStep,
-}: {
-  fen: string
-  lines?: PvLine[]
-  /** review made before lines were stored */
-  missing: boolean
-  picked: number | null
-  /** moves of the picked line shown on the board */
-  step: number
-  onPick: (i: number) => void
-  onStep: (d: number) => void
-}) {
-  const { t } = useTranslation()
-  if (missing) return <p className="border-b border-line px-4 py-2 text-[12px] text-fg-3">{t('review.engineLinesHint')}</p>
-  // game-over positions have nothing to show
-  if (!lines?.length) return null
-  return (
-    <div className="border-b border-line py-1" role="group" aria-label={t('review.engineLines')}>
-      {lines.slice(0, 2).map((l, i) => {
-        const open = picked === i
-        // the picked line shows all its moves, the one on the board in bold
-        const sans = uciLineToSan(fen, l.pv, open ? undefined : 6)
-        return (
-          <div key={i} className={open ? 'bg-raise' : ''}>
-            <button
-              className="flex w-full items-baseline gap-2 px-3 py-1.5 text-left text-[13px] transition-colors duration-100 hover:bg-raise"
-              aria-pressed={open}
-              onClick={() => onPick(i)}
-            >
-              <ScoreChip score={l.score} />
-              <span className={open ? 'min-w-0 text-fg-2' : 'truncate text-fg-2'}>
-                {open
-                  ? sans.map((san, j) => (
-                      <span key={j} className={j === step - 1 ? 'font-bold text-fg' : ''}>
-                        {j ? ' ' : ''}
-                        {san}
-                      </span>
-                    ))
-                  : sans.join(' ')}
-              </span>
-            </button>
-            {open && sans.length > 0 && (
-              <div className="flex items-center gap-1 pb-1 pl-[76px] pr-2 text-[12px] text-fg-3">
-                <span className="tabular" aria-live="polite">
-                  {t('review.lineStep', { n: step, total: sans.length })}
-                </span>
-                <button
-                  className="btn btn-ghost btn-icon ml-auto"
-                  aria-label={t('review.linePrev')}
-                  title={t('review.linePrev')}
-                  disabled={step === 0}
-                  onClick={() => onStep(-1)}
-                >
-                  <CaretLeft size={18} weight="bold" />
-                </button>
-                <button
-                  className="btn btn-ghost btn-icon"
-                  aria-label={t('review.lineNext')}
-                  title={t('review.lineNext')}
-                  disabled={step >= sans.length}
-                  onClick={() => onStep(1)}
-                >
-                  <CaretRight size={18} weight="bold" />
-                </button>
-              </div>
-            )}
-          </div>
-        )
-      })}
-    </div>
-  )
-}
-
-/** The coach's sentence for an explanation, with pieces named as "the knight on c6" in each language. */
-function describeWhy(why: Explanation, t: TFunction, lang: string): string {
-  const on = (x: { piece: string; square: string }) => t(`review.pieceOn.${x.piece}`, { square: x.square })
-  switch (why.key) {
-    case 'hangs':
-      return t('review.why.hangs', { piece: on(why) })
-    case 'allowsMate':
-    case 'backRank':
-      return t(`review.why.${why.key}`, { count: why.n })
-    case 'missedMate':
-      return t('review.why.missedMate', { count: why.n, san: why.best })
-    case 'allowsFork':
-    case 'missedFork':
-      return t(`review.why.${why.key}`, { san: why.san, targets: new Intl.ListFormat(lang, { type: 'conjunction' }).format(why.targets.map(on)) })
-    case 'allowsPin':
-    case 'missedPin':
-      return t(`review.why.${why.key}`, { san: why.san, pinned: on(why.pinned), behind: on(why.behind) })
-    case 'trapped':
-      return t('review.why.trapped', { san: why.san, piece: on(why.piece) })
-    case 'losingTrade':
-      return t('review.why.losingTrade')
-  }
 }

@@ -4,8 +4,9 @@ import { useTranslation } from 'react-i18next'
 import { ArrowsClockwise, Info, Play } from '@phosphor-icons/react'
 import { PageHeader, Panel, Segmented, SkeletonText, toast } from '../../ui/kit'
 import { BotAvatar } from '../play/BotAvatar'
-import { clearLiveGame, loadLiveGame } from '../play/liveGame'
+import { clearLiveGame, loadLiveGame, type LiveGame } from '../play/liveGame'
 import { useReplaceSaved } from '../play/ReplaceSaved'
+import { botGameUrl, resumeUrl } from '../play/resume'
 import { timeControl } from '../play/timeControl'
 import {
   LEAGUE_CLOCKS,
@@ -104,7 +105,7 @@ function LeagueHome({ league }: { league: LeagueState }) {
   const play = (r: Rival) =>
     guard(rivalId(r), () => {
       clearLiveGame('bot')
-      nav(`/play/bot/${rivalId(r)}?${new URLSearchParams({ color: 'r', tc })}`)
+      nav(botGameUrl(rivalId(r), { color: 'r', tc }))
     })
   const overall = record(league.games)
 
@@ -125,7 +126,7 @@ function LeagueHome({ league }: { league: LeagueState }) {
       </Panel>
 
       {liveRival && live ? (
-        <ContinueCard rival={liveRival} tc={live.tc} color={live.userColor ?? 'w'} />
+        <ContinueCard rival={liveRival} live={live} />
       ) : (
         <RivalCard rival={rival} games={league.games} tc={tc} setTc={setTc} onPlay={() => play(rival)} onAnother={() => setRival(findRival(rating))} />
       )}
@@ -233,14 +234,14 @@ function RivalCard({
   )
 }
 
-function ContinueCard({ rival, tc, color }: { rival: Rival; tc: string; color: string }) {
+function ContinueCard({ rival, live }: { rival: Rival; live: LiveGame }) {
   const { t } = useTranslation()
   const bot = rivalBot(rival)
   return (
     <Panel className="flex flex-wrap items-center gap-3 p-4">
       <BotAvatar bot={bot} size={48} />
       <div className="min-w-0 flex-1 font-bold">{t('league.continue', { name: bot.name })}</div>
-      <Link to={`/play/bot/${rivalId(rival)}?${new URLSearchParams({ tc, color, resume: '1' })}`} className="btn btn-primary">
+      <Link to={resumeUrl(rivalId(rival), live)} className="btn btn-primary">
         {t('play.continue')}
       </Link>
     </Panel>

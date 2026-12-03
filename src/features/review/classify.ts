@@ -1,6 +1,6 @@
 import { Chess, type Square } from 'chess.js'
 import type { Score, PvLine } from '../../engine/engine'
-import { PIECE_VALUE, playUci } from '../../chess/util'
+import { PIECE_VALUE, epd, fenTurn, playUci } from '../../chess/util'
 
 export type Quality =
   | 'brilliant'
@@ -28,6 +28,15 @@ export const QUALITY_ORDER: Quality[] = [
   'blunder',
 ]
 
+/** The turning points of a game: great finds and errors. The graph, the summary and the video mark these. */
+export const KEY_QUALITIES: Quality[] = ['brilliant', 'great', 'miss', 'mistake', 'blunder']
+
+/** Errors: the coach explains them and the move can be retried. */
+export const BAD_QUALITIES: Quality[] = ['inaccuracy', 'mistake', 'miss', 'blunder']
+
+/** Moves as good as the engine's (or with nothing better to show), so no better move is offered. */
+export const isBestLike = (q: Quality) => q === 'best' || q === 'book' || q === 'forced' || q === 'brilliant' || q === 'great'
+
 /** Every quality, forced moves included (they are not listed in the summary). */
 export const QUALITIES: Quality[] = [...QUALITY_ORDER, 'forced']
 
@@ -50,14 +59,12 @@ export function terminalScore(fen: string): Score | null {
   return null
 }
 
-/** Position identity for repetition: placement, side to move, castling and en passant. */
-const positionKey = (fen: string) => fen.split(' ').slice(0, 4).join(' ')
-
 /** For each position of a game, whether it is the third (or later) occurrence: a draw by repetition. */
 export function repetitionDraws(fens: string[]): boolean[] {
   const seen = new Map<string, number>()
   return fens.map((f) => {
-    const k = positionKey(f)
+    // position identity for repetition: placement, side to move, castling and en passant
+    const k = epd(f)
     const n = (seen.get(k) ?? 0) + 1
     seen.set(k, n)
     return n >= 3
@@ -247,7 +254,7 @@ export function classifyMoves(
   for (let i = 0; i < moves.length; i++) {
     const before = positions[i]
     const after = positions[i + 1]
-    const color: 'w' | 'b' = before.fen.split(' ')[1] === 'b' ? 'b' : 'w'
+    const color = fenTurn(before.fen)
     const pov = (w: number) => (color === 'w' ? w : 100 - w)
     const winBefore = pov(winPercent(before.score))
     const winAfter = pov(winPercent(after.score))

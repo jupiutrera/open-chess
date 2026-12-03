@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Segmented, Sheet, Toggle, toast } from '../../../ui/kit'
-import { useSettings } from '../../../settings'
+import { usePrefersReducedMotion, useSettings } from '../../../settings'
 import { fmtDecimal, localDay } from '../../../i18n/format'
 import { saveBlobFile } from '../../../ui/files'
 import type { GameRow } from '../../../db/db'
@@ -44,7 +44,7 @@ export function VideoExport({
   const preview = useRef<HTMLDivElement>(null)
   const abort = useRef<AbortController | null>(null)
   // the live preview is the video playing: left out when motion is reduced
-  const reduced = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches
+  const reduced = usePrefersReducedMotion()
 
   useEffect(() => () => abort.current?.abort(), [])
   // each opening starts from the app's sound setting as it is now

@@ -1,8 +1,8 @@
 import { useEffect, useId, useRef, useState, type CSSProperties, type KeyboardEvent as ReactKeyboardEvent, type ReactNode } from 'react'
 import { create } from 'zustand'
-import { useLocation, useNavigate } from 'react-router-dom'
+import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { ArrowLeft, X } from '@phosphor-icons/react'
+import { ArrowLeft, CaretRight, X } from '@phosphor-icons/react'
 import { BoardLayout } from '../board/BoardLayout'
 
 /* Overlays (sheets, menus) stack so Escape and the Android back button close the top one first. */
@@ -68,6 +68,81 @@ export function PageHeader({ title, back, right }: { title: string; back?: boole
 
 export function Panel({ children, className = '' }: { children: ReactNode; className?: string }) {
   return <section className={`rounded-ui-lg bg-panel ${className}`}>{children}</section>
+}
+
+/** A whole card that is a link: the panel lightens on hover. */
+export function LinkCard({ to, className = '', children }: { to: string; className?: string; children: ReactNode }) {
+  return (
+    <Link to={to} className="group">
+      <Panel className={`transition-colors duration-150 group-hover:bg-raise ${className}`}>{children}</Panel>
+    </Link>
+  )
+}
+
+/* Sizes of LinkRow: `box` wraps the icon (none for compact rows, whose icon stands alone). */
+const LINK_ROW = {
+  hero: {
+    card: 'gap-4 p-5',
+    box: 'grid h-16 w-16 shrink-0 place-items-center rounded-xl bg-accent shadow-[0_3px_0_0_var(--accent-lo)]',
+    title: 'text-[22px] font-extrabold',
+    sub: 'text-fg-2',
+    caret: 24,
+  },
+  row: {
+    card: 'gap-4 p-4',
+    box: 'grid h-12 w-12 shrink-0 place-items-center rounded-lg bg-raise text-accent',
+    title: 'text-[17px] font-extrabold',
+    sub: 'text-[14px] text-fg-2',
+    caret: 22,
+  },
+  compact: { card: 'gap-3 p-4', box: '', title: 'font-semibold', sub: 'text-[13px] text-fg-3', caret: 20 },
+} as const
+
+/** A link card laid out as a row: icon, title, optional subtitle and a chevron. */
+export function LinkRow({
+  to,
+  icon,
+  title,
+  sub,
+  size = 'row',
+  subClassName = '',
+}: {
+  to: string
+  icon: ReactNode
+  title: ReactNode
+  sub?: ReactNode
+  size?: keyof typeof LINK_ROW
+  /** extra classes for the subtitle, e.g. truncate or tabular */
+  subClassName?: string
+}) {
+  const s = LINK_ROW[size]
+  return (
+    <LinkCard to={to} className={`flex items-center ${s.card}`}>
+      {s.box ? <span className={s.box}>{icon}</span> : icon}
+      <span className="min-w-0 flex-1">
+        <span className={`block ${s.title}`}>{title}</span>
+        {sub != null && <span className={`block ${s.sub} ${subClassName}`}>{sub}</span>}
+      </span>
+      <CaretRight size={s.caret} className="text-fg-3" />
+    </LinkCard>
+  )
+}
+
+/**
+ * A thin bar filled to `value / max`. With a `label` it is announced as a progressbar;
+ * without one it is decorative, for rows that already show the figure as text.
+ */
+export function ProgressBar({ value, max = 1, label, className = '' }: { value: number; max?: number; label?: string; className?: string }) {
+  const ratio = max > 0 ? Math.min(1, Math.max(0, value / max)) : 0
+  const a11y = label ? { role: 'progressbar', 'aria-label': label, 'aria-valuenow': value, 'aria-valuemin': 0, 'aria-valuemax': max } : { 'aria-hidden': true }
+  return (
+    <div className={`h-2 overflow-hidden rounded-full bg-panel-2 ${className}`} {...a11y}>
+      <div
+        className="h-full origin-left rounded-full bg-accent transition-transform duration-200 motion-reduce:transition-none"
+        style={{ transform: `scaleX(${ratio})` }}
+      />
+    </div>
+  )
 }
 
 export function Segmented<T extends string | number>({

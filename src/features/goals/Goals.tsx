@@ -2,8 +2,9 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { CaretRight, CheckCircle, Fire, Medal } from '@phosphor-icons/react'
-import { PageHeader, Panel, SkeletonText, useNow } from '../../ui/kit'
+import { PageHeader, Panel, ProgressBar, SkeletonText, useNow } from '../../ui/kit'
 import { db } from '../../db/db'
+import { botGames } from '../../db/games'
 import { useSettings } from '../../settings'
 import { GOALS, GOAL_IDS, goalProgress, type GoalId } from './progress'
 
@@ -17,7 +18,7 @@ export default function Goals() {
   // `now` only re-runs the query: the day changes at midnight with the screen open
   const now = useNow()
   const progress = useLiveQuery(
-    async () => goalProgress(await db.puzzleAttempts.toArray(), await db.games.where('source').equals('bot').toArray()),
+    async () => goalProgress(await db.puzzleAttempts.toArray(), await botGames()),
     [now],
   )
   const weekday = new Intl.DateTimeFormat(lang, { weekday: 'short' })
@@ -60,12 +61,7 @@ export default function Goals() {
                         )}
                         <CaretRight size={18} className="shrink-0 text-fg-3" />
                       </div>
-                      <div className="mt-2 h-2 overflow-hidden rounded-full bg-panel-2">
-                        <div
-                          className="h-full origin-left rounded-full bg-accent transition-transform duration-200 motion-reduce:transition-none"
-                          style={{ transform: `scaleX(${have / GOALS[id]})` }}
-                        />
-                      </div>
+                      <ProgressBar value={have} max={GOALS[id]} className="mt-2" />
                     </Link>
                   )
                 })}

@@ -4,7 +4,7 @@ import type { GameRow } from '../../db/db'
 import type { THEMES } from '../puzzles/puzzlesData'
 import { playUci } from '../../chess/util'
 import { backRankMate, forkAfter, pinAfter, trappedAfter, tradeIntoEndgame, type Target } from '../../chess/tactics'
-import { isSacrifice, scoreFromWin, winPercent, type MoveReview } from './classify'
+import { BAD_QUALITIES, isSacrifice, scoreFromWin, winPercent, type MoveReview } from './classify'
 
 export type Explanation =
   | { key: 'allowsMate'; n: number }
@@ -40,8 +40,6 @@ export function explainPly(review: StoredReview, fens: string[], ply: number): E
   return move ? explainMove(move, fens[ply - 1], positionScore(review, ply - 1), bestLineAt(review, ply)) : null
 }
 
-const BAD = ['inaccuracy', 'mistake', 'miss', 'blunder']
-
 function sanOf(fen: string, uci: string): string | null {
   return playUci(new Chess(fen), uci)?.san ?? null
 }
@@ -54,7 +52,7 @@ function sanOf(fen: string, uci: string): string | null {
  * `line` is the engine's best line after the move, starting with the opponent's reply.
  */
 export function explainMove(move: MoveReview, fenBefore: string, before?: Score, line?: string[]): Explanation | null {
-  if (!BAD.includes(move.quality)) return null
+  if (!BAD_QUALITIES.includes(move.quality)) return null
   const sign = move.color === 'w' ? 1 : -1
   const after = move.scoreAfter
   const fenAfter = (() => {

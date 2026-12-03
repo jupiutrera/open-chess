@@ -1,7 +1,7 @@
 import { Chess } from 'chess.js'
 import type { CloneRow, ErrorCounts, GameRow } from '../../db/db'
 import type { Engine } from '../../engine/engine'
-import { START_FEN, epd, playUci } from '../../chess/util'
+import { START_FEN, epd, playUci, uciOf } from '../../chess/util'
 import { terminalScore, winPercent } from '../review/classify'
 import { phaseOf, PHASES, type Phase } from '../weaknesses/profile'
 import { budgetMs, playAtElo, rankMoves, type Bot, type BotClock, type GameHistory, type RankedMove } from '../play/bots'
@@ -78,7 +78,7 @@ export function buildBook(games: CloneGame[]): CloneRow['book'] {
     for (const m of r.chess.history({ verbose: true }).slice(0, BOOK_PLIES)) {
       if (m.color !== g.color) continue
       const key = epd(m.before)
-      const uci = m.from + m.to + (m.promotion ?? '')
+      const uci = uciOf(m)
       const moves = (book[key] ??= {})
       moves[uci] = (moves[uci] ?? 0) + 1
     }
@@ -95,7 +95,7 @@ export function buildBook(games: CloneGame[]): CloneRow['book'] {
 export function bookPick(book: CloneRow['book'], fen: string, rnd = Math.random): string | null {
   const entry = book[epd(fen)]
   if (!entry) return null
-  const legal = new Set(new Chess(fen).moves({ verbose: true }).map((m) => m.from + m.to + (m.promotion ?? '')))
+  const legal = new Set(new Chess(fen).moves({ verbose: true }).map((m) => uciOf(m)))
   const options = Object.entries(entry).filter(([uci]) => legal.has(uci))
   const total = options.reduce((s, [, n]) => s + n, 0)
   if (total < BOOK_MIN) return null

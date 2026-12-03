@@ -1,20 +1,12 @@
 import { useTranslation } from 'react-i18next'
 import { PageHeader, Panel, Segmented, Toggle } from '../../ui/kit'
-import { useSettings, PIECE_SETS, SOUND_SETS, LANGS, LANG_NAMES, type BoardTheme } from '../../settings'
+import { useSettings, BOARD_THEMES, PIECE_SETS, SOUND_SETS, LANGS, LANG_NAMES } from '../../settings'
 import { play, preloadSounds } from '../../chess/sounds'
 import { REPO_URL } from '../../ui/links'
 
 const KNIGHTS = import.meta.glob('../../assets/pieces/*/wN.svg', { eager: true, query: '?url', import: 'default' }) as Record<string, string>
 const KINGS = import.meta.glob('../../assets/pieces/*/bK.svg', { eager: true, query: '?url', import: 'default' }) as Record<string, string>
 const pieceUrl = (all: Record<string, string>, set: string) => Object.entries(all).find(([k]) => k.includes(`/${set}/`))?.[1]
-
-const BOARDS: { id: BoardTheme; light: string; dark: string }[] = [
-  { id: 'green', light: '#ebecd0', dark: '#739552' },
-  { id: 'brown', light: '#f0d9b5', dark: '#b58863' },
-  { id: 'blue', light: '#dee3e6', dark: '#8ca2ad' },
-  { id: 'gray', light: '#d9d9d9', dark: '#a1a1a1' },
-  { id: 'purple', light: '#e8e1ef', dark: '#9a7fb3' },
-]
 
 export default function SettingsPage() {
   const { t } = useTranslation()
@@ -57,20 +49,22 @@ export default function SettingsPage() {
           <div>
             <div className="mb-1.5 text-[13px] font-bold text-fg-3">{t('settings.board')}</div>
             <div className="grid grid-cols-5 gap-2">
-              {BOARDS.map((b) => (
+              {BOARD_THEMES.map((b) => (
+                // data-board gives the swatch that theme's square colours, the same ones the board uses
                 <button
-                  key={b.id}
-                  onClick={() => s.set({ board: b.id })}
+                  key={b}
+                  data-board={b}
+                  onClick={() => s.set({ board: b })}
                   className={`grid aspect-square grid-cols-2 overflow-hidden rounded-md transition-transform duration-150 active:scale-[0.97] ${
-                    s.board === b.id ? 'ring-3 ring-accent ring-offset-2 ring-offset-panel' : ''
+                    s.board === b ? 'ring-3 ring-accent ring-offset-2 ring-offset-panel' : ''
                   }`}
-                  aria-label={t(`settings.boardColors.${b.id}`)}
-                  aria-pressed={s.board === b.id}
+                  aria-label={t(`settings.boardColors.${b}`)}
+                  aria-pressed={s.board === b}
                 >
-                  <span style={{ background: b.light }} />
-                  <span style={{ background: b.dark }} />
-                  <span style={{ background: b.dark }} />
-                  <span style={{ background: b.light }} />
+                  <span style={{ background: 'var(--sq-light)' }} />
+                  <span style={{ background: 'var(--sq-dark)' }} />
+                  <span style={{ background: 'var(--sq-dark)' }} />
+                  <span style={{ background: 'var(--sq-light)' }} />
                 </button>
               ))}
             </div>

@@ -3,28 +3,20 @@ import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { ArrowsClockwise, Trash, UsersThree } from '@phosphor-icons/react'
-import { PageHeader, Panel, Segmented, Sheet, toast, useOnline } from '../../ui/kit'
+import { ConfirmSheet, PageHeader, Panel, Segmented, toast, useOnline } from '../../ui/kit'
 import { db, type CloneRow } from '../../db/db'
 import { sharedEngine } from '../../engine/engine'
 import { fmtDecimal } from '../../i18n/format'
 import { BotAvatar } from '../play/BotAvatar'
 import { loadLiveGame, type LiveGame } from '../play/liveGame'
 import { useReplaceSaved } from '../play/ReplaceSaved'
-import { NotFoundError, RateLimitError } from '../import/sources'
+import { botGameUrl, resumeUrl } from '../play/resume'
+import { NotFoundError, RateLimitError, rememberedUser } from '../import/sources'
 import { NoGamesError, buildClone, type BuildOptions, type BuildProgress } from './build'
 import { PERIODS, cloneBot, errorRates, favourites, type ClonePeriod, type CloneSource } from './clone'
 
 /** The usernames the import screen remembers, as a starting point. */
-const USER_KEYS: Record<Exclude<CloneSource, 'local'>, string> = { chesscom: 'oc-user-chesscom', lichess: 'oc-user-lichess' }
-
-function remembered(source: CloneSource): string {
-  if (source === 'local') return ''
-  try {
-    return localStorage.getItem(USER_KEYS[source]) ?? ''
-  } catch {
-    return ''
-  }
-}
+const remembered = (source: CloneSource) => (source === 'local' ? '' : rememberedUser(source))
 
 export default function CloneManager() {
   const { t } = useTranslation()
@@ -172,23 +164,17 @@ export default function CloneManager() {
         </section>
       </div>
       {replaceSheet}
-      <Sheet open={!!removing} onClose={() => setRemoving(null)} title={t('clone.deleteTitle')}>
-        <p className="mb-4 text-fg-2">{t('clone.deleteConfirm', { name: removing?.name ?? '' })}</p>
-        <div className="grid grid-cols-2 gap-2">
-          <button className="btn" onClick={() => setRemoving(null)}>
-            {t('common.cancel')}
-          </button>
-          <button
-            className="btn btn-primary"
-            onClick={() => {
-              if (removing) void db.clones.delete(removing.id)
-              setRemoving(null)
-            }}
-          >
-            {t('common.delete')}
-          </button>
-        </div>
-      </Sheet>
+      <ConfirmSheet
+        open={!!removing}
+        title={t('clone.deleteTitle')}
+        body={t('clone.deleteConfirm', { name: removing?.name ?? '' })}
+        confirmLabel={t('common.delete')}
+        onCancel={() => setRemoving(null)}
+        onConfirm={() => {
+          if (removing) void db.clones.delete(removing.id)
+          setRemoving(null)
+        }}
+      />
     </div>
   )
 }
@@ -213,9 +199,7 @@ function CloneCard({
   const bot = cloneBot(clone, '')
   // the game saved against this very clone is continued, not replaced
   const resuming = saved?.botId === bot.id
-  const playUrl = resuming
-    ? `/play/bot/${bot.id}?${new URLSearchParams({ tc: saved.tc, color: saved.userColor ?? 'w', resume: '1' })}`
-    : `/play/bot/${bot.id}`
+  const playUrl = resuming ? resumeUrl(bot.id, saved) : botGameUrl(bot.id)
   const fav = favourites(clone.book)
   const rates = errorRates(clone.errors)
   return (

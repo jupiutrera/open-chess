@@ -1,5 +1,6 @@
-import { useEffect, useRef, useState } from 'react'
-import { Engine, type PvLine } from '../../engine/engine'
+import { useEffect, useState } from 'react'
+import type { PvLine } from '../../engine/engine'
+import { useOwnEngine } from '../../engine/useOwnEngine'
 import { usePageVisible } from '../../ui/usePageVisible'
 
 /** Engine info lines arrive dozens of times a second; the UI takes at most one update per frame budget. */
@@ -17,29 +18,15 @@ interface AnalysisState {
 
 /** Continuous multi-PV analysis of a position with its own engine instance. */
 export function useAnalysis(fen: string, enabled: boolean, multipv = 3, maxDepth = 22) {
-  const engine = useRef<Engine | null>(null)
+  const engine = useOwnEngine(enabled)
   const [state, setState] = useState<AnalysisState | null>(null)
   // a hidden tab stops searching (battery) and starts again when shown
   const visible = usePageVisible()
   const running = enabled && visible
 
   useEffect(() => {
-    if (!enabled) return
-    engine.current ??= new Engine()
-    return () => engine.current?.stop()
-  }, [enabled])
-
-  useEffect(
-    () => () => {
-      engine.current?.destroy()
-      engine.current = null
-    },
-    [],
-  )
-
-  useEffect(() => {
     setState(null)
-    if (!running || !engine.current) return
+    if (!running || !engine()) return
     let alive = true
     let latest: { l: PvLine[]; d: number } | null = null
     let flush: ReturnType<typeof setTimeout> | undefined
@@ -49,12 +36,8 @@ export function useAnalysis(fen: string, enabled: boolean, multipv = 3, maxDepth
       setState({ fen, lines: latest.l, depth: latest.d, done })
     }
     const timer = setTimeout(() => {
-      // a crashed worker is replaced instead of failing every later search
-      if (engine.current?.failed) {
-        engine.current.destroy()
-        engine.current = new Engine()
-      }
-      void engine.current
+      // the getter replaces a crashed worker instead of failing every later search
+      void engine()
         ?.search(fen, {
           depth: maxDepth,
           multipv,
@@ -76,9 +59,9 @@ export function useAnalysis(fen: string, enabled: boolean, multipv = 3, maxDepth
       alive = false
       clearTimeout(timer)
       clearTimeout(flush)
-      engine.current?.stop()
+      engine()?.stop()
     }
-  }, [fen, running, multipv, maxDepth])
+  }, [fen, running, multipv, maxDepth, engine])
 
   // results only ever describe the position they were searched for (never the previous one for a render)
   const fresh = state?.fen === fen ? state : null

@@ -1,14 +1,15 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Navigate, useNavigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { X, Lightning, Fire, Trophy, Eye, ArrowCounterClockwise, MagnifyingGlass, CaretLeft, CaretRight, SkipForward } from '@phosphor-icons/react'
+import { X, Lightning, Fire, Trophy, CaretLeft, CaretRight, SkipForward } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel, Skeleton } from '../../ui/kit'
-import { getPuzzleRating, puzzleStartFen, runPuzzle, rushPuzzle, recordAttempt, themeList, type Puzzle } from './puzzlesData'
+import { getPuzzleRating, runPuzzle, rushPuzzle, recordAttempt, themeList, type Puzzle } from './puzzlesData'
 import { streakTarget } from './streak'
 import { usePuzzle } from './usePuzzle'
-import { StatusBlock } from './PuzzleRated'
+import { PuzzleStatus } from './TrainerStatus'
+import { ActionGrid, AnalyzeButton, PuzzleBoard, RetryButton, SolutionButton } from './PuzzleBoard'
 import { formatClock } from '../../board/PlayerBar'
 import { kvGet, kvSet } from '../../db/db'
 import { play } from '../../chess/sounds'
@@ -158,34 +159,15 @@ function RushRun({ mode }: { mode: string }) {
     setReviewKey((k) => k + 1)
   }
 
-  const orientation = pz.solverColor === 'w' ? 'white' : 'black'
-  const rvOrientation = rv.solverColor === 'w' ? 'white' : 'black'
-
   return (
     <BoardLayout
       board={
         phase === 'running' && puzzle ? (
-          <Board
-            key={puzzle.id}
-            fen={pz.fen}
-            orientation={orientation}
-            lastMove={pz.lastMove}
-            highlights={pz.highlights}
-            movable={pz.status === 'playing' || pz.status === 'correct' ? orientation : 'none'}
-            onMove={pz.onMove}
-          />
+          <PuzzleBoard key={puzzle.id} pz={pz} />
         ) : phase === 'running' ? (
           <Skeleton className="aspect-square w-full" />
         ) : phase === 'over' && reviewing ? (
-          <Board
-            key={`review-${reviewKey}`}
-            fen={rv.fen}
-            orientation={rvOrientation}
-            lastMove={rv.lastMove}
-            highlights={rv.highlights}
-            movable={rv.status === 'playing' || rv.status === 'correct' ? rvOrientation : 'none'}
-            onMove={rv.onMove}
-          />
+          <PuzzleBoard key={`review-${reviewKey}`} pz={rv} />
         ) : (
           <Board fen="r1bqkbnr/pppp1ppp/2n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 2 3" />
         )
@@ -241,7 +223,7 @@ function RushRun({ mode }: { mode: string }) {
                 </div>
               )}
               <div className="mt-4 min-h-[60px]">
-                <StatusBlock status={pz.status === 'solved' ? 'correct' : pz.status} color={pz.solverColor} />
+                <PuzzleStatus status={pz.status === 'solved' ? 'correct' : pz.status} color={pz.solverColor} />
               </div>
               <div className="mt-3 flex flex-wrap gap-1">
                 {played.map((r, i) => (
@@ -259,27 +241,21 @@ function RushRun({ mode }: { mode: string }) {
           {phase === 'over' && reviewing && (
             <div>
               <div className="flex min-h-[100px] items-center gap-3 p-4">
-                <StatusBlock status={rv.status} color={rv.solverColor} />
+                <PuzzleStatus status={rv.status} color={rv.solverColor} />
               </div>
               <p className="tabular px-4 pb-3 text-[13px] text-fg-3">
                 {t('puzzles.puzzleRating', { rating: reviewing.rating })}
                 {' · '}
                 {themeList(reviewing.themes, t)}
               </p>
-              <div className="grid grid-cols-2 gap-2 border-t border-line p-3">
-                <button className="btn" onClick={rv.showSolution} disabled={rv.status === 'loading'}>
-                  <Eye size={20} weight="bold" /> {t('puzzles.solution')}
-                </button>
-                <button className="btn" onClick={() => openReview(reviewing)}>
-                  <ArrowCounterClockwise size={20} weight="bold" /> {t('puzzles.retry')}
-                </button>
-                <button className="btn" onClick={() => nav(`/analysis?fen=${encodeURIComponent(puzzleStartFen(reviewing))}`)}>
-                  <MagnifyingGlass size={20} weight="bold" /> {t('puzzles.analyze')}
-                </button>
+              <ActionGrid>
+                <SolutionButton pz={rv} />
+                <RetryButton onClick={() => openReview(reviewing)} />
+                <AnalyzeButton puzzle={reviewing} />
                 <button className="btn" onClick={() => setReviewing(null)}>
                   <CaretLeft size={20} weight="bold" /> {t('puzzles.results')}
                 </button>
-              </div>
+              </ActionGrid>
             </div>
           )}
 

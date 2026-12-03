@@ -10,7 +10,7 @@ import gear from '../assets/icons/gear.svg'
 import bolt from '../assets/icons/high_voltage.svg'
 import calendar from '../assets/icons/spiral_calendar.svg'
 import trophy from '../assets/icons/trophy.svg'
-import { PieceIcon } from '../board/QualityIcon'
+import { PieceIcon } from '../board/PieceIcon'
 
 /** Colour icons: Microsoft Fluent Emoji (Flat, MIT). "play" uses the current piece set's knight. */
 const ICONS = {

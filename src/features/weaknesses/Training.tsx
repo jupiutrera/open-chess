@@ -3,8 +3,9 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { ArrowsClockwise, CaretRight, CheckCircle, Target, TrendDown, TrendUp } from '@phosphor-icons/react'
-import { PageHeader, Panel, SkeletonText } from '../../ui/kit'
+import { PageHeader, Panel, ProgressBar, SkeletonText } from '../../ui/kit'
 import { db, kvGet, kvSet } from '../../db/db'
+import { reviewedUserGames } from '../../db/games'
 import { dayFromKey, fmtDecimal, localDay } from '../../i18n/format'
 import { useSettings } from '../../settings'
 import { FORM_MIN_GAMES, recentForm, type Form, type FormSample } from './form'
@@ -16,7 +17,7 @@ const PLAN_KEY = 'weeklyPlan'
 
 export default function Training() {
   const { t } = useTranslation()
-  const games = useLiveQuery(() => db.games.filter((g) => !g.deleted && !!g.review && !!g.userColor).toArray(), [])
+  const games = useLiveQuery(reviewedUserGames, [])
   const profile = useMemo(() => (games ? buildProfile(games) : undefined), [games])
   const ready = !!profile && profile.games >= MIN_GAMES
   const form = useMemo(() => (games ? recentForm(games) : undefined), [games])
@@ -225,9 +226,7 @@ function Phases({ profile }: { profile: Profile }) {
                 <span className="font-semibold">{t(`themes.${p}`)}</span>
                 <span className="tabular text-fg-2">{r.moves ? fmtDecimal(r.per100) : '–'}</span>
               </div>
-              <div className="mt-1 h-2 overflow-hidden rounded-full bg-panel-2">
-                <div className="h-full origin-left rounded-full bg-accent" style={{ transform: `scaleX(${r.per100 / max})` }} />
-              </div>
+              <ProgressBar value={r.per100} max={max} className="mt-1" />
             </div>
           )
         })}

@@ -1,6 +1,6 @@
 import { Chess } from 'chess.js'
 import { db, put, softDelete, type RepertoireRow } from '../../db/db'
-import { epd } from '../../chess/util'
+import { epd, uciOf } from '../../chess/util'
 
 const DAY = 86_400_000
 
@@ -50,9 +50,25 @@ export function lineMoves(line: string, color: 'w' | 'b'): Map<string, { san: st
     } catch {
       break
     }
-    if (toMove === color && !out.has(key)) out.set(key, { san: m.san, uci: m.from + m.to + (m.promotion ?? '') })
+    if (toMove === color && !out.has(key)) out.set(key, { san: m.san, uci: uciOf(m) })
   }
   return out
+}
+
+/** The move before a card's position in its line, marked while the card waits for an answer. */
+export function previousMove(card: Pick<RepertoireRow, 'line' | 'epd'>): [string, string] | null {
+  const c = new Chess()
+  let prev: [string, string] | null = null
+  for (const san of card.line.split(' ')) {
+    if (epd(c.fen()) === card.epd) break
+    try {
+      const m = c.move(san)
+      prev = [m.from, m.to]
+    } catch {
+      break
+    }
+  }
+  return prev
 }
 
 /**
@@ -105,7 +121,7 @@ export async function addLine(sans: string[], color: 'w' | 'b'): Promise<number>
       if (toMove !== color) continue
       const key = epd(fen)
       const id = cardId(color, key)
-      const uci = m.from + m.to + (m.promotion ?? '')
+      const uci = uciOf(m)
       const live = await db.repertoire.where('epd').equals(key).filter((r) => r.color === color && !r.deleted).toArray()
       // every copy of this position (old random ids too) folds into the canonical card
       for (const r of live) if (r.id !== id) await softDelete('repertoire', r.id)

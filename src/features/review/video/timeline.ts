@@ -1,4 +1,4 @@
-import type { Quality } from '../classify'
+import { KEY_QUALITIES, type Quality } from '../classify'
 
 /**
  * The video's script: a title card, then each shown move (slid in, then held on screen) and a
@@ -38,8 +38,6 @@ const KEY_HOLD = 1700
 const SPEED: Record<VideoSpeed, number> = { slow: 1.5, normal: 1, fast: 0.6 }
 /** a clip of key moments stays short enough to share */
 const MAX_KEY = 12
-
-export const KEY_QUALITIES: Quality[] = ['brilliant', 'great', 'miss', 'mistake', 'blunder']
 
 /** Stand-in win% losses when a review has none, and what a brilliant or great move weighs against a mistake. */
 const WEIGHT: Partial<Record<Quality, number>> = { brilliant: 30, great: 20, blunder: 30, miss: 20, mistake: 15 }

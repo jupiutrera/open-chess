@@ -3,19 +3,26 @@ import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { MagnifyingGlass, DownloadSimple, CheckCircle, FileArrowUp } from '@phosphor-icons/react'
 import { PageHeader, Panel, Segmented, Skeleton, toast, useOnline } from '../../ui/kit'
-import { chesscomArchives, chesscomMonth, importPgnText, importRemote, importedIds, lichessGames, NotFoundError, RateLimitError, type RemoteGame } from './sources'
+import {
+  chesscomArchives,
+  chesscomMonth,
+  importPgnText,
+  importRemote,
+  importedIds,
+  lichessGames,
+  NotFoundError,
+  RateLimitError,
+  rememberedUser,
+  rememberUser,
+  type RemoteGame,
+} from './sources'
 import { useSettings } from '../../settings'
 import { useSharedPgn } from './shared'
 
 type Source = 'chesscom' | 'lichess' | 'pgn'
 
-function remembered(source: string) {
-  try {
-    return localStorage.getItem(`oc-user-${source}`) ?? ''
-  } catch {
-    return ''
-  }
-}
+// a pasted PGN has no account behind it
+const remembered = (source: Source) => (source === 'pgn' ? '' : rememberedUser(source))
 
 const isAbort = (e: unknown) => e instanceof DOMException && e.name === 'AbortError'
 
@@ -102,11 +109,7 @@ export default function Import() {
   const fetchGames = async () => {
     const u = user.trim()
     if (!u) return
-    try {
-      localStorage.setItem(`oc-user-${source}`, u)
-    } catch {
-      /* private mode */
-    }
+    if (source !== 'pgn') rememberUser(source, u)
     const ctrl = begin()
     setFetchedUser(u)
     setLoading(true)

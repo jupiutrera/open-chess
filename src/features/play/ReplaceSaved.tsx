@@ -51,9 +51,10 @@ export function useReplaceSaved() {
   const name = clone?.name ?? (ref?.kind === 'rival' ? rivalBot(ref.rival).name : ref?.kind === 'builtin' ? botName(ref.bot, lang) : '')
 
   /** Runs `go` at once when nothing would be lost; otherwise asks and runs it on confirm. */
-  const guard = (botId: string, go: () => void) => {
+  const guard = (botId: string, go: () => void, { sameBot = false }: { sameBot?: boolean } = {}) => {
     const saved = loadLiveGame('bot')
-    if (saved?.botId && saved.botId !== botId) setPending({ live: saved, go })
+    // sameBot: starting over also discards a saved game against this same bot
+    if (saved?.botId && (sameBot || saved.botId !== botId)) setPending({ live: saved, go })
     else go()
   }
   const sheet = (

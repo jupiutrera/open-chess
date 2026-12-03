@@ -1,4 +1,5 @@
 import { Chess } from 'chess.js'
+import { useLiveQuery } from 'dexie-react-hooks'
 import { db, put, type GameRow, type GameSource } from './db'
 import { uid } from '../chess/util'
 import { latestOpening } from '../features/openings/openingsData'
@@ -58,4 +59,24 @@ export async function openingName(c: Chess): Promise<string | undefined> {
 export async function recentGames(limit = 20): Promise<GameRow[]> {
   // filter before limit so tombstones don't eat into the page
   return db.games.orderBy('date').reverse().filter((r) => !r.deleted).limit(limit).toArray()
+}
+
+/** The newest games, live; undefined while loading. */
+export function useRecentGames(limit = 20): GameRow[] | undefined {
+  return useLiveQuery(() => recentGames(limit), [limit])
+}
+
+/** Games the user played and reviewed: what the training profile and the mistake puzzles read. */
+export function reviewedUserGames(): Promise<GameRow[]> {
+  return db.games.filter((g) => !g.deleted && !!g.review && !!g.userColor).toArray()
+}
+
+/** Every game against a bot, deleted ones included: callers skip tombstones themselves. */
+export function botGames(): Promise<GameRow[]> {
+  return db.games.where('source').equals('bot').toArray()
+}
+
+/** Games saved since `date` (ms), deleted ones included. */
+export function gamesSince(date: number): Promise<GameRow[]> {
+  return db.games.where('date').aboveOrEqual(date).toArray()
 }

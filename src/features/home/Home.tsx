@@ -2,15 +2,16 @@ import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { DownloadSimple, CaretRight, Target, GithubLogo, SquaresFour, Medal } from '@phosphor-icons/react'
+import { DownloadSimple, Target, GithubLogo, SquaresFour, Medal } from '@phosphor-icons/react'
 import { AppIcon, type AppIconName } from '../../ui/AppIcon'
-import { PieceIcon } from '../../board/QualityIcon'
+import { PieceIcon } from '../../board/PieceIcon'
 import { Board } from '../../board/Board'
-import { Panel, Skeleton, SkeletonRows, useNow } from '../../ui/kit'
+import { LinkCard, LinkRow, Panel, Skeleton, SkeletonRows, useNow } from '../../ui/kit'
 import { Logo } from '../../ui/Logo'
 import { db } from '../../db/db'
-import { recentGames } from '../../db/games'
+import { gamesSince, useRecentGames } from '../../db/games'
 import { dailyPuzzle, getPuzzleRating, puzzleStartFen, solverColor, type Puzzle } from '../puzzles/puzzlesData'
+import type { Side } from '../../chess/types'
 import { GameRowItem } from '../profile/GameRowItem'
 import { playerName } from '../play/playerName'
 import { REPO_URL } from '../../ui/links'
@@ -18,7 +19,7 @@ import { GOAL_IDS, goalProgress } from '../goals/progress'
 
 export function Home() {
   const { t } = useTranslation()
-  const games = useLiveQuery(() => recentGames(5), [])
+  const games = useRecentGames(5)
   const rating = useLiveQuery(() => getPuzzleRating(), [])
   // cards fall due and the day changes as time passes, not only when a table changes
   const now = useNow()
@@ -26,17 +27,17 @@ export function Home() {
   // only today's rows: the home screen needs the count, not the streak or the badges
   const goalsMet = useLiveQuery(async () => {
     const midnight = new Date().setHours(0, 0, 0, 0)
-    const [attempts, played] = await Promise.all([db.puzzleAttempts.where('date').aboveOrEqual(midnight).toArray(), db.games.where('date').aboveOrEqual(midnight).toArray()])
+    const [attempts, played] = await Promise.all([db.puzzleAttempts.where('date').aboveOrEqual(midnight).toArray(), gamesSince(midnight)])
     return goalProgress(attempts, played).today.met
   }, [now])
-  const [daily, setDaily] = useState<{ p: Puzzle; fen: string; color: 'white' | 'black' } | null>(null)
+  const [daily, setDaily] = useState<{ p: Puzzle; fen: string; color: Side } | null>(null)
   const [dailyFailed, setDailyFailed] = useState(false)
 
   useEffect(() => {
     void dailyPuzzle()
       .then((p) => {
         if (!p) return setDailyFailed(true)
-        setDaily({ p, fen: puzzleStartFen(p), color: solverColor(p) === 'w' ? 'white' : 'black' })
+        setDaily({ p, fen: puzzleStartFen(p), color: solverColor(p) })
       })
       // offline before the puzzles were ever cached
       .catch(() => setDailyFailed(true))
@@ -54,18 +55,7 @@ export function Home() {
 
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_340px]">
         <div className="grid content-start gap-3">
-          <Link to="/play" className="group">
-            <Panel className="flex items-center gap-4 p-5 transition-colors duration-150 group-hover:bg-raise">
-              <span className="grid h-16 w-16 shrink-0 place-items-center rounded-xl bg-accent shadow-[0_3px_0_0_var(--accent-lo)]">
-                <PieceIcon piece="n" color="w" size={50} />
-              </span>
-              <div className="min-w-0 flex-1">
-                <div className="text-[22px] font-extrabold">{t('home.playBot')}</div>
-                <div className="text-fg-2">{t('home.playBotSub')}</div>
-              </div>
-              <CaretRight size={24} className="text-fg-3" />
-            </Panel>
-          </Link>
+          <LinkRow to="/play" size="hero" icon={<PieceIcon piece="n" color="w" size={50} />} title={t('home.playBot')} sub={t('home.playBotSub')} />
 
           <div className="grid grid-cols-2 gap-3">
             <Tile to="/puzzles/rated" icon="puzzles" title={t('home.puzzles')} sub={rating ? `${t('home.puzzleRating')}: ${rating.rating}` : undefined} />
@@ -80,47 +70,24 @@ export function Home() {
           </div>
 
           {last && (
-            <Link to={`/review/${last.id}`} className="group">
-              <Panel className="flex items-center gap-4 p-4 transition-colors duration-150 group-hover:bg-raise">
-                <span className="grid h-12 w-12 shrink-0 place-items-center rounded-lg bg-raise">
-                  <AppIcon name="analysis" size={30} />
-                </span>
-                <div className="min-w-0 flex-1">
-                  <div className="text-[17px] font-extrabold">{t('home.review')}</div>
-                  <div className="truncate text-[14px] text-fg-2">
-                    {playerName(last.white, last.source, t)} {t('games.vs')} {playerName(last.black, last.source, t)} · {last.result.replace('1/2-1/2', '½-½')}
-                  </div>
-                </div>
-                <CaretRight size={22} className="text-fg-3" />
-              </Panel>
-            </Link>
+            <LinkRow
+              to={`/review/${last.id}`}
+              icon={<AppIcon name="analysis" size={30} />}
+              title={t('home.review')}
+              sub={`${playerName(last.white, last.source, t)} ${t('games.vs')} ${playerName(last.black, last.source, t)} · ${last.result.replace('1/2-1/2', '½-½')}`}
+              subClassName="truncate"
+            />
           )}
 
-          <Link to="/training" className="group">
-            <Panel className="flex items-center gap-4 p-4 transition-colors duration-150 group-hover:bg-raise">
-              <span className="grid h-12 w-12 shrink-0 place-items-center rounded-lg bg-raise text-accent">
-                <Target size={30} weight="duotone" />
-              </span>
-              <div className="min-w-0 flex-1">
-                <div className="text-[17px] font-extrabold">{t('home.training')}</div>
-                <div className="text-[14px] text-fg-2">{t('home.trainingSub')}</div>
-              </div>
-              <CaretRight size={22} className="text-fg-3" />
-            </Panel>
-          </Link>
+          <LinkRow to="/training" icon={<Target size={30} weight="duotone" />} title={t('home.training')} sub={t('home.trainingSub')} />
 
-          <Link to="/goals" className="group">
-            <Panel className="flex items-center gap-4 p-4 transition-colors duration-150 group-hover:bg-raise">
-              <span className="grid h-12 w-12 shrink-0 place-items-center rounded-lg bg-raise text-accent">
-                <Medal size={30} weight="duotone" />
-              </span>
-              <div className="min-w-0 flex-1">
-                <div className="text-[17px] font-extrabold">{t('goals.title')}</div>
-                <div className="tabular text-[14px] text-fg-2">{t('goals.todayDone', { done: goalsMet ?? 0, total: GOAL_IDS.length })}</div>
-              </div>
-              <CaretRight size={22} className="text-fg-3" />
-            </Panel>
-          </Link>
+          <LinkRow
+            to="/goals"
+            icon={<Medal size={30} weight="duotone" />}
+            title={t('goals.title')}
+            sub={t('goals.todayDone', { done: goalsMet ?? 0, total: GOAL_IDS.length })}
+            subClassName="tabular"
+          />
 
           <Panel className="overflow-hidden">
             <div className="flex items-center justify-between border-b border-line px-4 py-3">
@@ -143,42 +110,31 @@ export function Home() {
         </div>
 
         <div className="grid content-start gap-3">
-          <Link to="/puzzles/daily" className="group">
-            <Panel className="overflow-hidden transition-colors duration-150 group-hover:bg-raise">
-              <div className="flex items-center justify-between px-4 py-3">
-                <h2 className="flex items-center gap-2 font-extrabold">
-                  <AppIcon name="daily" size={22} /> {t('home.dailyPuzzle')}
-                </h2>
-                {daily && <span className="tabular text-[13px] text-fg-3">{daily.p.rating}</span>}
-              </div>
-              <div className="px-3 pb-3">
-                {daily ? (
-                  <Board fen={daily.fen} orientation={daily.color} />
-                ) : dailyFailed ? (
-                  <div className="grid aspect-square w-full place-items-center rounded bg-panel-2 p-4 text-center text-[14px] text-fg-3">{t('common.offline')}</div>
-                ) : (
-                  <Skeleton className="aspect-square w-full rounded" />
-                )}
-              </div>
-            </Panel>
-          </Link>
-          <Link to="/variants" className="group">
-            <Panel className="flex items-center gap-3 p-4 transition-colors duration-150 group-hover:bg-raise">
-              <SquaresFour size={28} weight="fill" className="shrink-0 text-accent" />
-              <span className="min-w-0 flex-1">
-                <span className="block font-semibold">{t('variants.title')}</span>
-                <span className="block text-[13px] text-fg-3">{t('variants.short')}</span>
-              </span>
-              <CaretRight size={20} className="text-fg-3" />
-            </Panel>
-          </Link>
-          <Link to="/import" className="group">
-            <Panel className="flex items-center gap-3 p-4 transition-colors duration-150 group-hover:bg-raise">
-              <AppIcon name="import" size={28} />
-              <span className="flex-1 font-semibold">{t('home.import')}</span>
-              <CaretRight size={20} className="text-fg-3" />
-            </Panel>
-          </Link>
+          <LinkCard to="/puzzles/daily" className="overflow-hidden">
+            <div className="flex items-center justify-between px-4 py-3">
+              <h2 className="flex items-center gap-2 font-extrabold">
+                <AppIcon name="daily" size={22} /> {t('home.dailyPuzzle')}
+              </h2>
+              {daily && <span className="tabular text-[13px] text-fg-3">{daily.p.rating}</span>}
+            </div>
+            <div className="px-3 pb-3">
+              {daily ? (
+                <Board fen={daily.fen} orientation={daily.color} />
+              ) : dailyFailed ? (
+                <div className="grid aspect-square w-full place-items-center rounded bg-panel-2 p-4 text-center text-[14px] text-fg-3">{t('common.offline')}</div>
+              ) : (
+                <Skeleton className="aspect-square w-full rounded" />
+              )}
+            </div>
+          </LinkCard>
+          <LinkRow
+            to="/variants"
+            size="compact"
+            icon={<SquaresFour size={28} weight="fill" className="shrink-0 text-accent" />}
+            title={t('variants.title')}
+            sub={t('variants.short')}
+          />
+          <LinkRow to="/import" size="compact" icon={<AppIcon name="import" size={28} />} title={t('home.import')} />
           <p className="px-1 text-[13px] text-fg-3">
             {t('home.openSource')}{' '}
             <a href={REPO_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 font-semibold text-fg-2 underline underline-offset-2 hover:text-fg">
@@ -193,14 +149,12 @@ export function Home() {
 
 function Tile({ to, icon, title, sub }: { to: string; icon: AppIconName; title: string; sub?: string }) {
   return (
-    <Link to={to} className="group">
-      <Panel className="flex h-full flex-col gap-2 p-4 transition-colors duration-150 group-hover:bg-raise">
-        <span className="grid h-11 w-11 place-items-center transition-transform duration-200 ease-[var(--ease-out)] group-hover:scale-[1.06]">
-          <AppIcon name={icon} size={40} />
-        </span>
-        <div className="text-[16px] font-extrabold leading-tight">{title}</div>
-        {sub && <div className="tabular -mt-1 text-[13px] text-fg-3">{sub}</div>}
-      </Panel>
-    </Link>
+    <LinkCard to={to} className="flex h-full flex-col gap-2 p-4">
+      <span className="grid h-11 w-11 place-items-center transition-transform duration-200 ease-[var(--ease-out)] group-hover:scale-[1.06]">
+        <AppIcon name={icon} size={40} />
+      </span>
+      <div className="text-[16px] font-extrabold leading-tight">{title}</div>
+      {sub && <div className="tabular -mt-1 text-[13px] text-fg-3">{sub}</div>}
+    </LinkCard>
   )
 }

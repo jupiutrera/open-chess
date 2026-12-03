@@ -1,15 +1,13 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { Lightbulb, Eye, ArrowRight, MagnifyingGlass, CheckCircle, XCircle, ArrowCounterClockwise } from '@phosphor-icons/react'
-import { Chess } from 'chess.js'
-import { Board } from '../../board/Board'
+import { ArrowCounterClockwise } from '@phosphor-icons/react'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel, Skeleton } from '../../ui/kit'
-import { dailyPuzzle, getPuzzleRating, nextPuzzle, noPuzzleReason, recordAttempt, triedIn, type NoPuzzleReason, type Puzzle } from './puzzlesData'
+import { dailyPuzzle, getPuzzleRating, nextPuzzle, noPuzzleReason, recordAttempt, themeList, triedIn, type NoPuzzleReason, type Puzzle } from './puzzlesData'
 import { usePuzzle } from './usePuzzle'
-import { PieceIcon } from '../../board/PieceIcon'
-import { playUci } from '../../chess/util'
+import { PuzzleStatus } from './TrainerStatus'
+import { AnalyzeButton, PuzzleActions, PuzzleBoard } from './PuzzleBoard'
 
 export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
   const { t } = useTranslation()
@@ -72,7 +70,6 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
     },
   })
 
-  const orientation = pz.solverColor
   const done = pz.status === 'solved' || pz.status === 'failed'
 
   if (empty)
@@ -101,30 +98,9 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
       </div>
     )
 
-  const analysisFen = () => {
-    if (!puzzle) return ''
-    const c = new Chess(puzzle.fen)
-    playUci(c, puzzle.moves[0])
-    return c.fen()
-  }
-
   return (
     <BoardLayout
-      board={
-        puzzle ? (
-          <Board
-            key={key}
-            fen={pz.fen}
-            orientation={orientation}
-            lastMove={pz.lastMove}
-            highlights={pz.highlights}
-            movable={pz.status === 'playing' || pz.status === 'correct' ? orientation : 'none'}
-            onMove={pz.onMove}
-          />
-        ) : (
-          <Skeleton className="aspect-square w-full" />
-        )
-      }
+      board={puzzle ? <PuzzleBoard key={key} pz={pz} /> : <Skeleton className="aspect-square w-full" />}
       side={
         <Panel className="flex flex-col overflow-hidden">
           <div className="border-b border-line p-4">
@@ -147,98 +123,22 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
           </div>
 
           <div className="flex min-h-[132px] items-center gap-3 p-4">
-            <StatusBlock status={pz.status} color={pz.solverColor} />
+            <PuzzleStatus status={pz.status} color={pz.solverColor} />
           </div>
 
           {puzzle && done && (
             <p className="tabular px-4 pb-3 text-[13px] text-fg-3">
               {t('puzzles.puzzleRating', { rating: puzzle.rating })}
               {' · '}
-              {puzzle.themes
-                .slice(0, 4)
-                .map((th) => t(`themes.${th}`, th))
-                .join(', ')}
+              {themeList(puzzle.themes, t, 4)}
             </p>
           )}
 
-          <div className="grid grid-cols-2 gap-2 border-t border-line p-3">
-            {done ? (
-              <>
-                {!daily && (
-                  <button className="btn btn-primary col-span-2 btn-lg" onClick={() => void load()}>
-                    {t('puzzles.next')} <ArrowRight size={20} weight="bold" />
-                  </button>
-                )}
-                <button className="btn" onClick={retry}>
-                  <ArrowCounterClockwise size={20} weight="bold" /> {t('puzzles.retry')}
-                </button>
-                <button className="btn" onClick={() => nav(`/analysis?fen=${encodeURIComponent(analysisFen())}`)}>
-                  <MagnifyingGlass size={20} weight="bold" /> {t('puzzles.analyze')}
-                </button>
-              </>
-            ) : (
-              <>
-                <button className="btn" onClick={pz.hint} disabled={pz.status !== 'playing'}>
-                  <Lightbulb size={20} weight="bold" /> {t('puzzles.hint')}
-                </button>
-                <button className="btn" onClick={pz.showSolution} disabled={pz.status === 'loading'}>
-                  <Eye size={20} weight="bold" /> {t('puzzles.solution')}
-                </button>
-              </>
-            )}
-          </div>
+          <PuzzleActions pz={pz} onNext={daily ? undefined : () => void load()} onRetry={retry}>
+            <AnalyzeButton puzzle={puzzle} />
+          </PuzzleActions>
         </Panel>
       }
     />
-  )
-}
-
-export function StatusBlock({ status, color }: { status: string; color: 'w' | 'b' }) {
-  const { t } = useTranslation()
-  if (status === 'solved')
-    return (
-      <div key="s" className="pop flex items-center gap-3">
-        <CheckCircle size={40} weight="fill" className="text-accent" />
-        <span className="text-[20px] font-extrabold">{t('puzzles.solved')}</span>
-      </div>
-    )
-  if (status === 'failed')
-    return (
-      <div key="f" className="pop flex items-center gap-3">
-        <XCircle size={40} weight="fill" className="text-danger" />
-        <span className="text-[20px] font-extrabold">{t('puzzles.failed')}</span>
-      </div>
-    )
-  if (status === 'wrong')
-    return (
-      <div key="w" className="shake flex items-center gap-3">
-        <XCircle size={40} weight="fill" className="text-danger" />
-        <span className="text-[18px] font-bold">{t('puzzles.incorrect')}</span>
-      </div>
-    )
-  if (status === 'checking')
-    return (
-      <div className="flex items-center gap-3" aria-live="polite">
-        <span className="h-10 w-10 animate-spin rounded-full border-4 border-raise border-t-accent motion-reduce:animate-none" aria-hidden />
-        <span className="text-[18px] font-bold">{t('puzzles.checking')}</span>
-      </div>
-    )
-  if (status === 'correct')
-    return (
-      <div key="c" className="pop flex items-center gap-3">
-        <CheckCircle size={40} weight="fill" className="text-accent" />
-        <span className="text-[18px] font-bold">{t('puzzles.keepGoing')}</span>
-      </div>
-    )
-  return (
-    <div className="flex items-center gap-3">
-      <span className={`grid h-11 w-11 place-items-center rounded-lg ${color === 'w' ? 'bg-side-white' : 'bg-side-black'}`}>
-        <PieceIcon piece="k" color={color} size={34} />
-      </span>
-      <div>
-        <div className="text-[18px] font-extrabold">{color === 'w' ? t('puzzles.yourTurn') : t('puzzles.yourTurnBlack')}</div>
-        <div className="text-[14px] text-fg-3">{t('puzzles.findBest')}</div>
-      </div>
-    </div>
   )
 }

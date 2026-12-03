@@ -1,5 +1,5 @@
 import { Chess } from 'chess.js'
-import { epd } from '../../chess/util'
+import { epd, uciOf } from '../../chess/util'
 
 export interface Opening {
   eco: string
@@ -43,7 +43,7 @@ export async function namedContinuations(fen: string): Promise<{ san: string; uc
   const out: { san: string; uci: string; opening: Opening }[] = []
   for (const m of c.moves({ verbose: true })) {
     const o = book.get(epd(m.after))
-    if (o) out.push({ san: m.san, uci: m.from + m.to + (m.promotion ?? ''), opening: o })
+    if (o) out.push({ san: m.san, uci: uciOf(m), opening: o })
   }
   return out.sort((a, b) => a.opening.line.length - b.opening.line.length)
 }

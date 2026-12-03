@@ -8,6 +8,7 @@ import { db } from '../../db/db'
 import { useSettings } from '../../settings'
 import { Board } from '../../board/Board'
 import { localize } from '../../i18n/content'
+import { fenTurn } from '../../chess/util'
 
 export default function Lessons() {
   const { t } = useTranslation()
@@ -26,7 +27,7 @@ export default function Lessons() {
           <Link to={`/lessons/${next.id}`} className="group mb-5 block">
             <Panel className="grid items-center gap-4 overflow-hidden p-4 transition-colors duration-150 group-hover:bg-raise sm:grid-cols-[180px_1fr]">
               <div className="pointer-events-none hidden sm:block">
-                <Board fen={next.steps[0].fen} orientation={next.steps[0].fen.split(' ')[1] === 'b' ? 'black' : 'white'} />
+                <Board fen={next.steps[0].fen} orientation={fenTurn(next.steps[0].fen)} />
               </div>
               <div>
                 <div className="text-[13px] font-bold text-fg-3">{t(`lessons.category.${next.category}`)}</div>

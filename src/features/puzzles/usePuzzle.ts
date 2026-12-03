@@ -1,16 +1,42 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Chess, type Move } from 'chess.js'
-import { parseUci, playUci, uciOf } from '../../chess/util'
+import { fenTurn, parseUci, playUci, uciOf } from '../../chess/util'
 import { play, playMoveSound } from '../../chess/sounds'
 import { useSettings } from '../../settings'
 import { pickPromotion } from './promotion'
-import type { Puzzle } from './puzzlesData'
+import { solverColor as setupSolver } from './puzzlesData'
 
 export type PuzzleStatus = 'loading' | 'playing' | 'correct' | 'wrong' | 'checking' | 'solved' | 'failed'
 
+/** One line to find: a puzzle, a lesson exercise or a repertoire card. */
+export interface PuzzleLine {
+  fen: string
+  /** UCI moves, alternating solver and opponent (with a setup move, the opponent's comes first) */
+  moves: string[]
+  /** other final moves that count as right */
+  also?: string[]
+  /** the move that led to `fen`, marked until the solver plays */
+  before?: [string, string] | null
+}
+
+/** Shared pace, so puzzles, lessons and the opening trainer feel the same. */
+export const SETUP_DELAY = 550
+export const REPLY_DELAY = 380
+export const SNAP_BACK_DELAY = 650
+const STOP_DELAY = 450
+const SOLUTION_STEP = 500
+
 export interface PuzzleOptions {
+  /** false when the solver moves first (lessons, opening cards); the default plays `moves[0]` for the opponent */
+  setupMove?: boolean
   stopOnWrong?: boolean
+  /** false: a mate on the final move counts only if it is the expected move (opening cards) */
+  mateCounts?: boolean
+  /** false: a line finished after a miss ends without the success chime (opening cards) */
+  chimeAfterMiss?: boolean
   onDone?: (solved: boolean) => void
+  /** the first wrong move (or hint) of the line */
+  onMiss?: () => void
   /**
    * Asked when the final move isn't the expected one: resolves true to accept it anyway
    * (an engine finds it as good). `fen` is the position before the move.
@@ -19,15 +45,18 @@ export interface PuzzleOptions {
 }
 
 /**
- * Drives one puzzle: plays the opponent's setup move, validates the solver's
- * moves (any mate on the final move counts), replies automatically.
+ * Drives one line: plays the opponent's setup move, validates the solver's
+ * moves (any mate on the final move counts, unless `mateCounts` is false), replies automatically and
+ * snaps a wrong move back.
  */
-export function usePuzzle(puzzle: Puzzle | null, opts: PuzzleOptions = {}) {
+export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
   const [fen, setFen] = useState(puzzle?.fen ?? '8/8/8/8/8/8/8/8 w - - 0 1')
   const [lastMove, setLastMove] = useState<[string, string] | null>(null)
   const [status, setStatus] = useState<PuzzleStatus>('loading')
   const [highlights, setHighlights] = useState<Map<string, string> | undefined>()
   const [failed, setFailed] = useState(false)
+  /** the line the state above belongs to; until the reset effect runs, a new line shows its start */
+  const [owner, setOwner] = useState<PuzzleLine | null>(null)
   const chess = useRef(new Chess())
   const step = useRef(0)
   const optsRef = useRef(opts)
@@ -35,6 +64,7 @@ export function usePuzzle(puzzle: Puzzle | null, opts: PuzzleOptions = {}) {
   const timers = useRef<number[]>([])
   /** bumped to drop an alternative-move check still running */
   const checkId = useRef(0)
+  const setup = opts.setupMove !== false
 
   const later = (fn: () => void, ms: number) => {
     timers.current.push(window.setTimeout(fn, ms))
@@ -45,18 +75,32 @@ export function usePuzzle(puzzle: Puzzle | null, opts: PuzzleOptions = {}) {
   }
 
   const sync = () => setFen(chess.current.fen())
+  /** the last move really on the board, or the one that led to the start */
+  const lastPlayed = useCallback((): [string, string] | null => {
+    const prev = chess.current.history({ verbose: true }).at(-1)
+    return prev ? [prev.from, prev.to] : (puzzle?.before ?? null)
+  }, [puzzle])
 
   useEffect(() => {
     clearTimers()
     checkId.current++
-    if (!puzzle) return
+    // nothing to solve: no marks left over from the last line
+    if (!puzzle) {
+      setHighlights(undefined)
+      return
+    }
     chess.current = new Chess(puzzle.fen)
     step.current = 0
+    setOwner(puzzle)
     setFailed(false)
     setHighlights(undefined)
-    setLastMove(null)
-    setStatus('loading')
+    setLastMove(puzzle.before ?? null)
     sync()
+    if (optsRef.current.setupMove === false) {
+      setStatus('playing')
+      return clearTimers
+    }
+    setStatus('loading')
     later(() => {
       const m = playUci(chess.current, puzzle.moves[0])
       if (m) {
@@ -66,16 +110,21 @@ export function usePuzzle(puzzle: Puzzle | null, opts: PuzzleOptions = {}) {
       step.current = 1
       sync()
       setStatus('playing')
-    }, 550)
+    }, SETUP_DELAY)
     return clearTimers
   }, [puzzle])
 
-  /** The solver's colour (the side to move after the setup move). */
-  const solverColor: 'w' | 'b' = puzzle ? (new Chess(puzzle.fen).turn() === 'w' ? 'b' : 'w') : 'w'
+  /** The solver's colour: the side to move once the setup move (if any) is played. */
+  const solverColor: 'w' | 'b' = puzzle ? (setup ? setupSolver(puzzle) : fenTurn(puzzle.fen)) : 'w'
 
   const finish = useCallback((solved: boolean) => {
     setStatus(solved ? 'solved' : 'failed')
     optsRef.current.onDone?.(solved)
+  }, [])
+
+  const miss = useCallback(() => {
+    setFailed(true)
+    optsRef.current.onMiss?.()
   }, [])
 
   const onMove = useCallback(
@@ -96,7 +145,7 @@ export function usePuzzle(puzzle: Puzzle | null, opts: PuzzleOptions = {}) {
         sync()
         step.current++
         if (step.current >= puzzle.moves.length) {
-          play('correct')
+          if (!failed || optsRef.current.chimeAfterMiss !== false) play('correct')
           finish(!failed)
           return
         }
@@ -111,7 +160,7 @@ export function usePuzzle(puzzle: Puzzle | null, opts: PuzzleOptions = {}) {
           setHighlights(undefined)
           sync()
           setStatus('playing')
-        }, 380)
+        }, REPLY_DELAY)
       }
 
       const reject = (m: Move) => {
@@ -121,9 +170,9 @@ export function usePuzzle(puzzle: Puzzle | null, opts: PuzzleOptions = {}) {
         setLastMove([m.from, m.to])
         setStatus('wrong')
         if (!failed) {
-          setFailed(true)
+          miss()
           if (optsRef.current.stopOnWrong) {
-            later(() => finish(false), 450)
+            later(() => finish(false), STOP_DELAY)
             return
           }
         }
@@ -131,13 +180,13 @@ export function usePuzzle(puzzle: Puzzle | null, opts: PuzzleOptions = {}) {
         later(() => {
           setHighlights(undefined)
           sync()
-          const prev = chess.current.history({ verbose: true }).at(-1)
-          setLastMove(prev ? [prev.from, prev.to] : null)
+          setLastMove(lastPlayed())
           setStatus('playing')
-        }, 650)
+        }, SNAP_BACK_DELAY)
       }
 
-      if (uci === expected || (isLast && trial.isCheckmate())) return accept(m)
+      const mates = optsRef.current.mateCounts !== false && trial.isCheckmate()
+      if (uci === expected || (isLast && (mates || !!puzzle.also?.includes(uci)))) return accept(m)
       const alt = optsRef.current.acceptAlternative
       if (!isLast || !alt) return reject(m)
       // show the move while it is checked; the board stays locked until the answer
@@ -153,15 +202,15 @@ export function usePuzzle(puzzle: Puzzle | null, opts: PuzzleOptions = {}) {
           else reject(m)
         })
     },
-    [puzzle, status, failed, finish],
+    [puzzle, status, failed, finish, miss, lastPlayed],
   )
 
   const hint = useCallback(() => {
     if (!puzzle || status !== 'playing') return
     const { from } = parseUci(puzzle.moves[step.current])
     setHighlights(new Map([[from, 'hint-from']]))
-    if (!failed) setFailed(true)
-  }, [puzzle, status, failed])
+    if (!failed) miss()
+  }, [puzzle, status, failed, miss])
 
   /** Plays out the rest of the solution move by move. */
   const showSolution = useCallback(() => {
@@ -174,8 +223,7 @@ export function usePuzzle(puzzle: Puzzle | null, opts: PuzzleOptions = {}) {
     if (status !== 'solved' && status !== 'failed') finish(false)
     setHighlights(undefined)
     sync()
-    const prev = chess.current.history({ verbose: true }).at(-1)
-    setLastMove(prev ? [prev.from, prev.to] : null)
+    setLastMove(lastPlayed())
     const rest = puzzle.moves.slice(step.current)
     rest.forEach((u, i) =>
       later(() => {
@@ -186,9 +234,13 @@ export function usePuzzle(puzzle: Puzzle | null, opts: PuzzleOptions = {}) {
         }
         step.current++
         sync()
-      }, 500 * (i + 1)),
+      }, SOLUTION_STEP * (i + 1)),
     )
-  }, [puzzle, status, finish])
+  }, [puzzle, status, finish, lastPlayed])
 
-  return { fen, lastMove, status, highlights, solverColor, failed, onMove, hint, showSolution }
+  const actions = { solverColor, onMove, hint, showSolution }
+  if (puzzle && owner !== puzzle) return { fen: puzzle.fen, lastMove: puzzle.before ?? null, status: 'loading' as PuzzleStatus, highlights: undefined, failed: false, ...actions }
+  return { fen, lastMove, status, highlights, failed, ...actions }
 }
+
+export type PuzzleState = ReturnType<typeof usePuzzle>
