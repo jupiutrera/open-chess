@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.13.1](https://github.com/jupiutrera/open-chess/compare/v0.13.0...v0.13.1) (2026-12-04)
+
+
+### Bug fixes
+
+* The move grade shows on the board while playing ([#82](https://github.com/jupiutrera/open-chess/issues/82)) ([1f55c79](https://github.com/jupiutrera/open-chess/commit/1f55c79fe99547e95c1f26004ea482fc1e789440))
+
 ## [0.13.0](https://github.com/jupiutrera/open-chess/compare/v0.12.0...v0.13.0) (2026-12-04)
 
 
