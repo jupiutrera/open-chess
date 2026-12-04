@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.12.0](https://github.com/jupiutrera/open-chess/compare/v0.11.0...v0.12.0) (2026-12-04)
+
+
+### Features
+
+* League and variants are easy to reach, and variant games play like normal games ([#77](https://github.com/jupiutrera/open-chess/issues/77)) ([d04a0b3](https://github.com/jupiutrera/open-chess/commit/d04a0b385a4736b9854c73ef7ed485412b2341df))
+
 ## [0.11.0](https://github.com/jupiutrera/open-chess/compare/v0.10.0...v0.11.0) (2026-12-03)
 
 
