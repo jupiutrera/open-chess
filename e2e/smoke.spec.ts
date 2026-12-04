@@ -141,7 +141,7 @@ const PAGES: [string, RegExp | null][] = [
   ['/lessons', /^Lessons$/],
   ['/lessons/forks', /./],
   ['/analysis', /Analysis board/],
-  ['/games', /My games/],
+  ['/games', /Your games/],
   ['/import', /Import games/],
   ['/profile', /^Profile$/],
   ['/settings', /^Settings$/],
@@ -163,7 +163,7 @@ test('an unknown link shows a way home', { tag: '@mobile' }, async ({ page }) =>
   await page.goto('/#/no/such/page')
   await expect(page.locator('main h1')).toHaveText('Page not found')
   await expect(page).toHaveTitle(/Page not found/)
-  await page.getByRole('link', { name: 'Go to home' }).click()
+  await page.getByRole('link', { name: 'Go home' }).click()
   await expect(page.locator('main h1')).toHaveText(/What are we training today/)
 })
 
@@ -175,6 +175,33 @@ test('navigating names the tab and focuses the new heading', { tag: '@mobile' },
   await expect(page.locator('main h1')).toHaveText('Puzzles')
   await expect(page.locator('main h1')).toBeFocused()
   await expect(page).toHaveTitle('Puzzles · Open Chess')
+})
+
+test('the league, the challenges and the variants are reached from the navigation', { tag: '@mobile' }, async ({ page }) => {
+  const toPlay = async () => {
+    await page.goto('/#/')
+    await page.locator('nav a:visible', { hasText: /^Play$/ }).click()
+    await expect(page.locator('main h1')).toHaveText('Play')
+  }
+  await toPlay()
+  await page.getByRole('link', { name: 'League' }).first().click()
+  await expect(page.locator('main h1')).toHaveText('League')
+
+  await toPlay()
+  await page.getByRole('radio', { name: 'Challenges' }).click()
+  await expect(page.getByRole('button', { name: /^Meltfish/ })).toBeVisible()
+
+  await toPlay()
+  await page.getByRole('link', { name: 'Variants' }).first().click()
+  await expect(page.locator('main h1')).toHaveText('Variants')
+
+  // Home leads to the same three modes from its own row
+  for (const [id, heading] of [['home-league', 'League'], ['home-challenges', 'Play'], ['home-variants', 'Variants']]) {
+    await page.goto('/#/')
+    await page.getByTestId(id).getByRole('link').click()
+    await expect(page.locator('main h1')).toHaveText(heading)
+    if (id === 'home-challenges') await expect(page.getByRole('radio', { name: 'Challenges' })).toBeChecked()
+  }
 })
 
 /** A bot game left in the middle, as the app saves it. */
@@ -256,14 +283,14 @@ test('after a finished game the panel offers a rematch, against a bot and betwee
   await expect(moves).toHaveCount(1, { timeout: 20_000 })
 
   await page.goto('/#/play/local')
-  await page.getByRole('button', { name: 'Start' }).click()
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
   await move(page, 'e2', 'e4')
   // the board only takes Black's move once it has White's
   await expect(moves).toHaveCount(1)
   await move(page, 'e7', 'e5')
   await expect(moves).toHaveCount(2)
   await page.getByRole('button', { name: /Resign/ }).first().click()
-  await page.getByRole('dialog').getByRole('button', { name: /Resign/ }).click()
+  await page.getByRole('dialog').getByRole('button', { name: 'White resigns' }).click()
   await page.keyboard.press('Escape')
   await expect(page.getByRole('dialog')).toHaveCount(0)
   await page.getByRole('button', { name: 'Rematch' }).click()
@@ -294,7 +321,7 @@ test('a bot game starts without scrolling and the bot never talks over the board
   const play = page.getByRole('button', { name: /^Play$/ })
   await expect(play).toBeInViewport({ ratio: 1 })
   await page.getByRole('button', { name: /^Time:/ }).click()
-  await page.getByRole('dialog').getByRole('button', { name: '5 min' }).click()
+  await page.getByRole('dialog').getByRole('button', { name: '5 + 0' }).click()
   await expect(page.getByRole('dialog')).toHaveCount(0)
   await play.click()
   await expect(page).toHaveURL(/tc=5%2B0/)
@@ -399,7 +426,7 @@ test('a reviewed game exports as a vertical video', async ({ page }) => {
 
 test('a variant is played on its own board against its own engine', { tag: '@mobile' }, async ({ page }) => {
   await page.goto('/#/play')
-  await page.getByRole('link', { name: 'Variants' }).click()
+  await page.getByRole('link', { name: 'Variants' }).first().click()
   await expect(page.getByRole('heading', { name: 'Variants', level: 1 })).toBeVisible()
   await page.getByTestId('variant-gardner').click()
   // the rival is one of the usual bots, picked by its rating as in standard chess
@@ -407,7 +434,7 @@ test('a variant is played on its own board against its own engine', { tag: '@mob
   await page.getByRole('button', { name: /Lola\s*400/ }).click()
   await page.getByRole('button', { name: 'Play', exact: true }).click()
   await expect(page).toHaveURL(/#\/variants\/gardner\/play\?bot=lola&color=w/)
-  await expect(page.getByText('(400)')).toBeVisible()
+  await expect(page.locator('main').getByText('400', { exact: true }).first()).toBeVisible()
 
   // a 5x5 board, drawn by the app itself
   const squares = page.locator('.vboard .vsq')
@@ -440,7 +467,7 @@ test('a variant is played on its own board against its own engine', { tag: '@mob
     await page.locator(`[data-sq="${from}"]`).click()
     await page.locator(`[data-sq="${to}"]`).click()
   }
-  const picker = page.getByRole('dialog', { name: 'Promotion' })
+  const picker = page.getByRole('dialog', { name: /promotion/i })
   await expect(picker.getByRole('button')).toHaveCount(4)
   await expect(picker.getByRole('button').first()).toBeFocused()
   await picker.getByRole('button', { name: 'Knight' }).click()

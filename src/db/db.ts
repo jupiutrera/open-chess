@@ -1,6 +1,7 @@
 import Dexie, { type EntityTable } from 'dexie'
 import type { MoveReview } from '../features/review/classify'
 import type { PvLine } from '../engine/engine'
+import type { GameResult } from '../chess/types'
 
 /** Every synced row carries these. */
 export interface SyncRow {
@@ -18,7 +19,7 @@ export interface GameRow extends SyncRow {
   black: string
   whiteElo?: number
   blackElo?: number
-  result: '1-0' | '0-1' | '1/2-1/2' | '*'
+  result: GameResult | '*'
   /** which side the user played, when known */
   userColor?: 'w' | 'b'
   botId?: string
@@ -26,6 +27,15 @@ export interface GameRow extends SyncRow {
   date: number
   externalId?: string
   opening?: string
+  /**
+   * A variant game: the catalog id (src/features/variants/catalog.ts). Its PGN carries Fairy-Stockfish's
+   * notation, which chess.js can't read: readers of `pgn` skip these rows and replay `moves` instead.
+   */
+  variant?: string
+  /** variant games: the moves in UCI from `startFen` */
+  moves?: string[]
+  /** variant games: the start position */
+  startFen?: string
   review?: {
     depth: number
     accuracy: { white: number; black: number }

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { Chess } from 'chess.js'
-import { START_FEN, canMate, capturedPieces, gameResultText, moveNumbering, normalizeFen, positionProblem, timeoutResult } from './util'
+import { START_FEN, canMate, capturedPieces, fenTurn, gameResultText, isUciMove, moveNumbering, movesByOrigin, normalizeFen, parseUci, positionProblem, timeoutResult } from './util'
 
 describe('timeoutResult', () => {
   it('is a loss when the opponent has mating material', () => {
@@ -119,5 +119,33 @@ describe('capturedPieces', () => {
   })
   it('keeps diff as the on-board material difference', () => {
     expect(capturedPieces('4k3/8/8/8/8/8/8/4K2R w - - 0 1').diff).toBe(5)
+  })
+})
+
+describe('parseUci', () => {
+  it('reads standard and large-board moves', () => {
+    expect(parseUci('e7e8q')).toEqual({ from: 'e7', to: 'e8', promotion: 'q' })
+    expect(parseUci('a9a10')).toMatchObject({ from: 'a9', to: 'a10', promotion: undefined })
+  })
+
+  it('gives empty squares for anything that is not a move', () => {
+    expect(parseUci('P@e4')).toMatchObject({ from: '', to: '' })
+    expect(isUciMove('P@e4')).toBe(false)
+    expect(isUciMove('e2e4')).toBe(true)
+  })
+})
+
+describe('movesByOrigin', () => {
+  it('groups moves by their origin in order', () => {
+    const by = movesByOrigin([{ from: 'e2', to: 'e3' }, { from: 'g1', to: 'f3' }, { from: 'e2', to: 'e4' }])
+    expect([...by.keys()]).toEqual(['e2', 'g1'])
+    expect(by.get('e2')!.map((m) => m.to)).toEqual(['e3', 'e4'])
+  })
+})
+
+describe('fenTurn', () => {
+  it('reads the side to move', () => {
+    expect(fenTurn(START_FEN)).toBe('w')
+    expect(fenTurn('4k3/8/8/8/8/8/8/4K3 b - - 0 1')).toBe('b')
   })
 })

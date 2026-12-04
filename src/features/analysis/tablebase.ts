@@ -1,5 +1,7 @@
 /** Lichess endgame tablebase (Syzygy, up to 7 pieces): exact results for small endings. */
 
+import { epd } from '../../chess/util'
+
 export type TbCategory = 'win' | 'loss' | 'draw' | 'cursed-win' | 'blessed-loss' | 'maybe-win' | 'maybe-loss' | 'unknown'
 
 export interface TbMove {
@@ -55,7 +57,7 @@ const cache = new Map<string, Promise<TbResult | null>>()
 /** Null when the position has too many pieces or the service can't be reached. */
 export function tablebase(fen: string): Promise<TbResult | null> {
   if (pieceCount(fen) > TB_MAX_PIECES) return Promise.resolve(null)
-  const key = fen.split(' ').slice(0, 4).join(' ')
+  const key = epd(fen)
   let p = cache.get(key)
   if (!p) {
     // a stalled request would leave the panel on "…" forever

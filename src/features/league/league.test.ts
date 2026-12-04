@@ -1,8 +1,10 @@
 import { describe, expect, it } from 'vitest'
 import {
+  gamesUntilSettled,
   RIVAL_PORTRAITS,
   findRival,
   isProvisional,
+  leagueClock,
   meetAgain,
   newLeague,
   parseRivalId,
@@ -13,6 +15,7 @@ import {
   rivalId,
   rivalProfile,
   settlePending,
+  withRival,
 } from './league'
 
 const seq = (...xs: number[]) => {
@@ -108,5 +111,26 @@ describe('rating and record', () => {
     expect(record(s.games)).toEqual({ w: 1, d: 1, l: 1 })
     expect(record(s.games, 1)).toEqual({ w: 1, d: 0, l: 1 })
     expect(recentRivals(s.games).map((x) => x.seed)).toEqual([1, 2])
+  })
+
+  it('keeps the proposed rival and the clock until a result moves the rating', () => {
+    const s = withRival({ ...newLeague(1200), clock: '3+2' }, seq(0.5, 0.5))
+    expect(s.next).toEqual({ seed: 2 ** 30, elo: 1200 })
+    // a second visit finds the same rival
+    expect(withRival(s)).toBe(s)
+    const after = recordResult(s, s.next!, 1, { now: 1 })
+    expect(after.next).toBeUndefined()
+    expect(leagueClock(after)).toBe('3+2')
+    expect(leagueClock({ ...after, clock: '1+0' })).toBe('10+0')
+  })
+})
+
+describe('gamesUntilSettled', () => {
+  it('counts down to a settled rating and is zero once settled', () => {
+    const fresh = { rating: 1200, rd: 350, vol: 0.06 }
+    const left = gamesUntilSettled(fresh, 0)
+    expect(left).toBeGreaterThan(1)
+    expect(left).toBeLessThan(50)
+    expect(gamesUntilSettled({ ...fresh, rd: 60 }, 0)).toBe(0)
   })
 })

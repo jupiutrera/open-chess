@@ -1,21 +1,27 @@
 import { Crown, Flag, Timer, Hash } from '@phosphor-icons/react'
-import type { Chess } from 'chess.js'
+import type { GameEnd, Side } from '../chess/types'
+import { cornerPercent } from './geometry'
 
 type Kind = 'win' | 'mate' | 'resign' | 'timeout' | 'loss' | 'draw'
 
-/** Outcome badges on the corner of each king's square once a game is over. */
+/**
+ * Outcome badges on the corner of each king's square once a game is over. Works on a board of
+ * any size: `kings` says where each king stands.
+ */
 export function OutcomeMarks({
-  chess,
+  kings,
   outcome,
   orientation,
+  width = 8,
+  height = 8,
 }: {
-  chess: Chess
-  outcome: { result: '1-0' | '0-1' | '1/2-1/2'; reason: string }
-  orientation: 'white' | 'black'
+  kings: Partial<Record<Side, string>>
+  outcome: GameEnd<string>
+  orientation: Side
+  width?: number
+  height?: number
 }) {
-  const kings = { w: '', b: '' }
-  for (const row of chess.board()) for (const p of row) if (p?.type === 'k') kings[p.color] = p.square
-  const kind = (c: 'w' | 'b'): Kind => {
+  const kind = (c: Side): Kind => {
     if (outcome.result === '1/2-1/2') return 'draw'
     const won = (outcome.result === '1-0') === (c === 'w')
     if (won) return 'win'
@@ -23,19 +29,16 @@ export function OutcomeMarks({
   }
   return (
     <>
-      {(['w', 'b'] as const).map((c, i) =>
-        kings[c] ? <Mark key={c} square={kings[c]} kind={kind(c)} orientation={orientation} delay={i * 70} /> : null,
-      )}
+      {(['w', 'b'] as const).map((c, i) => {
+        const square = kings[c]
+        return square ? <Mark key={c} kind={kind(c)} delay={i * 70} at={cornerPercent(square, orientation, 2, width, height)} /> : null
+      })}
     </>
   )
 }
 
-function Mark({ square, kind, orientation, delay }: { square: string; kind: Kind; orientation: 'white' | 'black'; delay: number }) {
-  const f = 'abcdefgh'.indexOf(square[0])
-  const r = Number(square[1]) - 1
-  const col = orientation === 'white' ? f : 7 - f
-  const row = orientation === 'white' ? 7 - r : r
-  const bg = kind === 'win' ? 'var(--accent)' : kind === 'draw' ? '#8b8987' : 'var(--danger)'
+function Mark({ kind, delay, at }: { kind: Kind; delay: number; at: { left: string; top: string } }) {
+  const bg = kind === 'win' ? 'var(--accent)' : kind === 'draw' ? 'var(--side-draw)' : 'var(--danger)'
   const glyph =
     kind === 'win' ? (
       <Crown weight="fill" />
@@ -54,8 +57,7 @@ function Mark({ square, kind, orientation, delay }: { square: string; kind: Kind
     <span
       className="outcome-mark"
       style={{
-        left: `${((col + 1) / 8) * 100 - 2}%`,
-        top: `${(row / 8) * 100 + 2}%`,
+        ...at,
         background: bg,
         animationDelay: `${delay}ms`,
       }}

@@ -3,6 +3,7 @@ import type { GameRow } from '../../db/db'
 import { isEndgame } from '../../chess/tactics'
 import { parseGame } from '../review/analyze'
 import { explainPly, explanationTheme, type Theme } from '../review/explain'
+import { localDay } from '../../i18n/format'
 
 /**
  * The weakness profile: where the user's own reviewed games go wrong, by phase, tactical theme
@@ -175,10 +176,6 @@ const PUZZLES_PER_DAY = 10
 /** a phase's own puzzle theme, for profiles without enough tactical themes */
 const PHASE_THEME: Record<Phase, Theme> = { opening: 'opening', middlegame: 'middlegame', endgame: 'endgame' }
 
-export function dayKey(d: Date): string {
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
-}
-
 /** The Monday of the week `d` falls in, at local midnight. */
 export function weekStart(d: Date): Date {
   const monday = new Date(d.getFullYear(), d.getMonth(), d.getDate())
@@ -200,19 +197,19 @@ export function buildPlan(profile: Profile, now: Date, hasMistakePuzzles: boolea
   const days = order.map((theme, i) => {
     const d = new Date(start)
     d.setDate(start.getDate() + i)
-    return { day: dayKey(d), theme, count: PUZZLES_PER_DAY }
+    return { day: localDay(d.getTime()), theme, count: PUZZLES_PER_DAY }
   })
-  return { start: dayKey(start), days }
+  return { start: localDay(start.getTime()), days }
 }
 
 /** A stored plan is for the current week. */
 export function planIsCurrent(plan: WeeklyPlan | null, now: Date): plan is WeeklyPlan {
-  return !!plan && plan.start === dayKey(weekStart(now))
+  return !!plan && plan.start === localDay(weekStart(now).getTime())
 }
 
 /** Puzzles done for a plan day, from the attempts of that day. */
 export function dayProgress(day: PlanDay, attempts: { date: number; mode: string; theme?: string }[]): number {
   return attempts.filter(
-    (a) => dayKey(new Date(a.date)) === day.day && (day.theme === 'mistakes' ? a.mode === 'mistakes' : a.mode === 'theme' && a.theme === day.theme),
+    (a) => localDay(a.date) === day.day && (day.theme === 'mistakes' ? a.mode === 'mistakes' : a.mode === 'theme' && a.theme === day.theme),
   ).length
 }

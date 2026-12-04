@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { Chess } from 'chess.js'
-import { cardId, dedupeCards, lineMoves, nextInSession, planLineRemoval, sm2 } from './repertoire'
+import { cardId, dedupeCards, lineMoves, nextInSession, planLineRemoval, previousMove, sm2 } from './repertoire'
 import { epd } from '../../chess/util'
 import type { RepertoireRow } from '../../db/db'
 
@@ -94,5 +94,18 @@ describe('nextInSession', () => {
     expect(nextInSession([], ['a'], false)).toEqual({ queue: ['a'], reasking: true })
     expect(nextInSession([], ['a'], true)).toBeNull()
     expect(nextInSession([], [], false)).toBeNull()
+  })
+})
+
+describe('previousMove', () => {
+  const at = (sans: string[]) => {
+    const c = new Chess()
+    for (const s of sans) c.move(s)
+    return epd(c.fen())
+  }
+
+  it('is the move that reached the card, or none at the start', () => {
+    expect(previousMove({ line: 'e4 e5 Nf3', epd: at(['e4', 'e5']) })).toEqual(['e7', 'e5'])
+    expect(previousMove({ line: 'e4 e5 Nf3', epd: at([]) })).toBeNull()
   })
 })

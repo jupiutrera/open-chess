@@ -3,18 +3,17 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { CaretLeft, CaretRight, ArrowsDownUp, Plus, MagnifyingGlass, ArrowCounterClockwise, Trash, Brain } from '@phosphor-icons/react'
-import { Chess } from 'chess.js'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { MoveList } from '../../board/MoveList'
-import { PieceIcon } from '../../board/QualityIcon'
+import { PieceIcon } from '../../board/PieceIcon'
 import { useGame } from '../../chess/useGame'
 import { parseUci } from '../../chess/util'
-import { Panel, Segmented, Sheet, Skeleton, toast, useOnline } from '../../ui/kit'
+import { Panel, Segmented, Sheet, Skeleton, focusPageHeading, toast, useOnline } from '../../ui/kit'
 import { latestOpening, namedContinuations, searchOpenings, type Opening } from './openingsData'
 import { ExplorerError, cachedExplorer, fetchExplorer, type ExplorerDb, type ExplorerErrorKind, type ExplorerResult } from './explorerApi'
 import { addLine, removeLine } from './repertoire'
-import { db } from '../../db/db'
+import { db, type RepertoireRow } from '../../db/db'
 import { fmtCompact } from '../../i18n/format'
 
 type Tab = 'explorer' | 'repertoire'
@@ -23,7 +22,7 @@ export default function Openings() {
   const { t } = useTranslation()
   const [tab, setTab] = useState<Tab>('explorer')
   const game = useGame()
-  const [orientation, setOrientation] = useState<'white' | 'black'>('white')
+  const [orientation, setOrientation] = useState<'w' | 'b'>('w')
   const [source, setSource] = useState<ExplorerDb | 'local'>('local')
   // results and errors carry the position they belong to, so a new one never shows the last one's
   const [statsFor, setStatsFor] = useState<{ key: string; data: ExplorerResult } | null>(null)
@@ -31,6 +30,7 @@ export default function Openings() {
   const [named, setNamed] = useState<{ san: string; uci: string; opening: Opening }[]>([])
   const [opening, setOpening] = useState<Opening | undefined>()
   const [search, setSearch] = useState(false)
+  const [saving, setSaving] = useState(false)
   const online = useOnline()
 
   useEffect(() => {
@@ -74,9 +74,16 @@ export default function Openings() {
   }
 
   const addToRepertoire = async () => {
-    const color = orientation === 'white' ? 'w' : 'b'
-    const n = await addLine(game.sans.slice(0, game.ply), color)
-    toast(`${t('openings.added')} (+${n})`, 'success')
+    if (saving) return
+    setSaving(true)
+    try {
+      const n = await addLine(game.sans.slice(0, game.ply), orientation)
+      toast(`${t('openings.added')} (+${n})`, 'success')
+    } catch {
+      toast(t('common.error'), 'error')
+    } finally {
+      setSaving(false)
+    }
   }
 
   return (
@@ -100,6 +107,7 @@ export default function Openings() {
               <Segmented
                 value={tab}
                 onChange={setTab}
+                label={t('openings.title')}
                 options={[
                   { value: 'explorer', label: t('openings.explorer') },
                   { value: 'repertoire', label: t('openings.trainer') },
@@ -122,16 +130,17 @@ export default function Openings() {
                     <MagnifyingGlass size={20} weight="bold" />
                   </button>
                 </div>
-                <div className="flex gap-1 border-b border-line px-3 py-2">
-                  {(['local', 'masters', 'lichess'] as const).map((s) => (
-                    <button
-                      key={s}
-                      onClick={() => setSource(s)}
-                      className={`rounded-md px-2.5 py-1 text-[13px] font-bold ${source === s ? 'bg-raise-2 text-fg' : 'text-fg-3 hover:text-fg'}`}
-                    >
-                      {s === 'local' ? t('openings.known') : s === 'masters' ? t('openings.masters') : t('openings.lichess')}
-                    </button>
-                  ))}
+                <div className="border-b border-line px-3 py-2">
+                  <Segmented
+                    value={source}
+                    onChange={setSource}
+                    label={t('openings.source')}
+                    options={[
+                      { value: 'local', label: <span className="text-center leading-tight">{t('openings.known')}</span> },
+                      { value: 'masters', label: t('openings.masters') },
+                      { value: 'lichess', label: t('openings.lichess') },
+                    ]}
+                  />
                 </div>
                 <div className="min-h-[160px] flex-1 overflow-y-auto">
                   {remote && stats ? (
@@ -145,7 +154,7 @@ export default function Openings() {
                   ) : (
                     <>
                       {source !== 'local' && (statsError || !online) && (
-                        <p className="px-4 pt-3 text-[13px] text-fg-3">
+                        <p className="px-4 pt-3 text-sm text-fg-3">
                           {!online
                             ? t('openings.offlineStats')
                             : statsError === 'no-token'
@@ -163,17 +172,17 @@ export default function Openings() {
                         </p>
                       )}
                       {named.length === 0 ? (
-                        <p className="px-4 py-3 text-[14px] text-fg-3">{t('openings.noStats')}</p>
+                        <p className="px-4 py-3 text-ui text-fg-3">{t('openings.noStats')}</p>
                       ) : (
                         <ul className="py-1">
                           {named.map((n) => (
                             <li key={n.uci}>
                               <button
                                 onClick={() => play(n.uci)}
-                                className="flex w-full items-baseline gap-3 px-4 py-2 text-left transition-colors duration-100 hover:bg-raise"
+                                className="flex w-full items-baseline gap-3 px-4 py-2 text-left hover:bg-raise"
                               >
                                 <span className="w-14 shrink-0 font-bold">{n.san}</span>
-                                <span className="truncate text-[13px] text-fg-2">
+                                <span className="truncate text-sm text-fg-2">
                                   <span className="tabular text-fg-3">{n.opening.eco}</span> {n.opening.name}
                                 </span>
                               </button>
@@ -195,10 +204,10 @@ export default function Openings() {
                   <button className="btn btn-icon" onClick={() => game.reset()} aria-label={t('analysis.reset')}>
                     <ArrowCounterClockwise size={20} weight="bold" />
                   </button>
-                  <button className="btn btn-icon" onClick={() => setOrientation((o) => (o === 'white' ? 'black' : 'white'))} aria-label={t('common.flip')}>
+                  <button className="btn btn-icon" onClick={() => setOrientation((o) => (o === 'w' ? 'b' : 'w'))} aria-label={t('common.flip')}>
                     <ArrowsDownUp size={20} weight="bold" />
                   </button>
-                  <button className="btn btn-primary px-3 text-[14px]" onClick={addToRepertoire} disabled={game.ply === 0}>
+                  <button className="btn btn-primary px-3 text-ui" onClick={addToRepertoire} disabled={game.ply === 0 || saving}>
                     <Plus size={18} weight="bold" /> {t('openings.addToRepertoire')}
                   </button>
                 </div>
@@ -206,17 +215,8 @@ export default function Openings() {
             ) : (
               <RepertoirePanel
                 onShow={(line, color) => {
-                  game.reset()
-                  const c = new Chess()
-                  for (const san of line.split(' ')) {
-                    try {
-                      const m = c.move(san)
-                      game.move(m.from, m.to, m.promotion, false)
-                    } catch {
-                      break
-                    }
-                  }
-                  setOrientation(color === 'w' ? 'white' : 'black')
+                  game.replay(line.split(' '))
+                  setOrientation(color)
                 }}
               />
             )}
@@ -228,16 +228,7 @@ export default function Openings() {
         onClose={() => setSearch(false)}
         onPick={(o) => {
           setSearch(false)
-          game.reset()
-          const c = new Chess()
-          for (const san of o.line.split(' ')) {
-            try {
-              const m = c.move(san)
-              game.move(m.from, m.to, m.promotion, false)
-            } catch {
-              break
-            }
-          }
+          game.replay(o.line.split(' '))
         }}
       />
     </>
@@ -248,11 +239,11 @@ function StatsTable({ stats, onPlay }: { stats: ExplorerResult; onPlay: (uci: st
   const { t } = useTranslation()
   const total = (m: { white: number; draws: number; black: number }) => m.white + m.draws + m.black
   const fmt = (n: number) => fmtCompact(n)
-  if (!stats.moves.length) return <p className="px-4 py-3 text-[14px] text-fg-3">{t('openings.noStats')}</p>
+  if (!stats.moves.length) return <p className="px-4 py-3 text-ui text-fg-3">{t('openings.noStats')}</p>
   return (
-    <table className="w-full text-[13px]">
-      <thead>
-        <tr className="text-left text-[12px] text-fg-3">
+    <table className="w-full text-sm">
+      <thead className="sticky top-0 z-(--z-sticky) bg-panel">
+        <tr className="text-left text-xs text-fg-3">
           <th className="px-3 py-1.5 font-semibold">{t('openings.moves')}</th>
           <th className="px-2 py-1.5 text-right font-semibold">{t('openings.games')}</th>
           <th className="px-3 py-1.5 font-semibold" />
@@ -265,18 +256,29 @@ function StatsTable({ stats, onPlay }: { stats: ExplorerResult; onPlay: (uci: st
           const d = (m.draws / n) * 100
           const b = 100 - w - d
           return (
-            <tr key={m.uci} onClick={() => onPlay(m.uci)} className="cursor-pointer transition-colors duration-100 hover:bg-raise">
-              <td className="px-3 py-1.5 font-bold">{m.san}</td>
+            // the row is a pointer shortcut; the SAN button is what keyboards and screen readers use
+            <tr key={m.uci} onClick={() => onPlay(m.uci)} className="cursor-pointer hover:bg-raise">
+              <td className="px-1 py-0.5 font-bold">
+                <button
+                  className="min-h-9 min-w-14 rounded-ui px-2 text-left font-bold"
+                  onClick={(e) => {
+                    e.stopPropagation()
+                    onPlay(m.uci)
+                  }}
+                >
+                  {m.san}
+                </button>
+              </td>
               <td className="tabular px-2 py-1.5 text-right text-fg-2">{fmt(n)}</td>
               <td className="w-[55%] px-3 py-1.5">
-                <div className="tabular flex h-5 overflow-hidden rounded-sm text-[11px] font-bold leading-5" title={`${w.toFixed(0)}% / ${d.toFixed(0)}% / ${b.toFixed(0)}%`}>
-                  <span className="bg-[#f1f1f1] text-center text-[#262421]" style={{ width: `${w}%` }}>
+                <div className="tabular flex h-5 overflow-hidden rounded-sm text-xs font-bold leading-5" title={`${w.toFixed(0)}% / ${d.toFixed(0)}% / ${b.toFixed(0)}%`}>
+                  <span className="bg-side-white text-center text-side-white-fg" style={{ width: `${w}%` }}>
                     {w >= 14 ? `${w.toFixed(0)}%` : ''}
                   </span>
-                  <span className="bg-[#8b8987] text-center text-white" style={{ width: `${d}%` }}>
+                  <span className="bg-side-draw text-center text-white" style={{ width: `${d}%` }}>
                     {d >= 14 ? `${d.toFixed(0)}%` : ''}
                   </span>
-                  <span className="bg-[#1b1a18] text-center text-[#f1f1f1]" style={{ width: `${b}%` }}>
+                  <span className="bg-side-black text-center text-side-black-fg" style={{ width: `${b}%` }}>
                     {b >= 14 ? `${b.toFixed(0)}%` : ''}
                   </span>
                 </div>
@@ -317,7 +319,7 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
               <PieceIcon piece="k" color={c} size={34} />
               <div className="min-w-0 flex-1">
                 <div className="font-bold">{c === 'w' ? t('openings.repertoireWhite') : t('openings.repertoireBlack')}</div>
-                <div className="tabular text-[13px] text-fg-3">
+                <div className="tabular text-sm text-fg-3">
                   {t('openings.positions', { count: all.length })} · {t('openings.dueCount', { count: due })}
                 </div>
               </div>
@@ -329,19 +331,19 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
         })}
       </div>
       {lines.length === 0 ? (
-        <p className="mt-4 text-[14px] text-fg-2">{t('openings.emptyRepertoire')}</p>
+        <p className="mt-4 text-ui text-fg-2">{t('openings.emptyRepertoire')}</p>
       ) : (
         <ul className="mt-3 divide-y divide-line">
           {lines.map((l) => (
             <li key={`${l.color}${l.line}`} className="flex items-center gap-2 py-2">
               <PieceIcon piece="k" color={l.color} size={18} />
-              <button className="min-w-0 flex-1 truncate text-left text-[13px] text-fg-2 hover:text-fg" onClick={() => onShow(l.line, l.color)}>
+              <button className="min-w-0 flex-1 truncate text-left text-sm text-fg-2 hover:text-fg" onClick={() => onShow(l.line, l.color)}>
                 {l.line}
               </button>
               <button
                 className="btn btn-ghost btn-icon"
                 aria-label={t('openings.remove')}
-                onClick={() => window.confirm(t('openings.removeConfirm', { line: l.line })) && void removeLine(l.line, l.color)}
+                onClick={() => void removeWithUndo(l.line, l.color, t('openings.removed'))}
               >
                 <Trash size={16} />
               </button>
@@ -353,24 +355,52 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
   )
 }
 
+/** Removes a line at once and offers Undo, which puts back every card the removal deleted or changed. */
+async function removeWithUndo(line: string, color: 'w' | 'b', message: string) {
+  const before = await db.repertoire.where('color').equals(color).filter((r) => !r.deleted).toArray()
+  // the row and its button are about to go
+  focusPageHeading()
+  await removeLine(line, color)
+  toast(message, 'info', { undo: () => void restoreCards(before) })
+}
+
+async function restoreCards(before: RepertoireRow[]) {
+  await db.transaction('rw', db.repertoire, async () => {
+    const now = await db.repertoire.bulkGet(before.map((r) => r.id))
+    const changed = before.filter((r, i) => !now[i] || now[i]!.deleted || now[i]!.updatedAt !== r.updatedAt)
+    // a newer stamp so the restored cards also win over the tombstones already synced
+    const stamp = Date.now()
+    await db.repertoire.bulkPut(changed.map((r) => ({ ...r, updatedAt: stamp })))
+  })
+}
+
 function SearchSheet({ open, onClose, onPick }: { open: boolean; onClose: () => void; onPick: (o: Opening) => void }) {
   const { t } = useTranslation()
   const [q, setQ] = useState('')
   const [results, setResults] = useState<Opening[]>([])
   useEffect(() => {
-    void searchOpenings(q).then(setResults)
+    // wait for a pause in typing, and drop an answer that arrives after a newer question
+    let alive = true
+    const timer = setTimeout(() => void searchOpenings(q).then((r) => alive && setResults(r)), 200)
+    return () => {
+      alive = false
+      clearTimeout(timer)
+    }
   }, [q])
   return (
     <Sheet open={open} onClose={onClose} title={t('openings.search')}>
-      <input autoFocus className="field mb-3" placeholder="Sicilian, Italian, B20…" value={q} onChange={(e) => setQ(e.target.value)} aria-label={t('openings.search')} />
+      <label className="mb-1.5 block text-sm font-bold text-fg-2" htmlFor="opening-q">
+        {t('openings.searchLabel')}
+      </label>
+      <input id="opening-q" data-autofocus className="field mb-3" placeholder={t('openings.searchExample')} value={q} onChange={(e) => setQ(e.target.value)} />
       <ul className="max-h-[50dvh] overflow-y-auto">
         {results.map((o) => (
           <li key={o.epd}>
-            <button className="w-full rounded-md px-2 py-2 text-left hover:bg-raise" onClick={() => onPick(o)}>
-              <div className="text-[14px] font-semibold">
+            <button className="w-full rounded-ui px-2 py-2 text-left hover:bg-raise" onClick={() => onPick(o)}>
+              <div className="text-ui font-semibold">
                 <span className="tabular text-fg-3">{o.eco}</span> {o.name}
               </div>
-              <div className="truncate text-[12px] text-fg-3">{o.line}</div>
+              <div className="truncate text-xs text-fg-3">{o.line}</div>
             </button>
           </li>
         ))}

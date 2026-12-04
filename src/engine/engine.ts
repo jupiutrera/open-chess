@@ -40,33 +40,22 @@ export interface SearchOptions {
 }
 
 import { Chess } from 'chess.js'
+import { UciWorker } from './uci'
+import { fenTurn } from '../chess/util'
 
 const ENGINE_URL = `${import.meta.env.BASE_URL}stockfish/stockfish-19-lite-single.js`
 
 export class Engine {
-  private worker: Worker
+  private uci = new UciWorker(ENGINE_URL, 'Stockfish')
   private ready: Promise<void>
-  private listeners = new Set<(line: string) => void>()
-  /** rejecters of every promise waiting on the worker, failed together if it dies */
-  private pending = new Set<(err: Error) => void>()
-  private error: Error | null = null
   private queue: Promise<unknown> = Promise.resolve()
   private gen = 0
   private current: { multipv: number; elo?: number; skill?: number } = { multipv: 1 }
 
   constructor() {
-    this.worker = new Worker(ENGINE_URL)
-    this.worker.onmessage = (e: MessageEvent) => {
-      const line = typeof e.data === 'string' ? e.data : String(e.data)
-      for (const l of this.listeners) l(line)
-    }
-    this.worker.onerror = (e: ErrorEvent) => {
-      e.preventDefault()
-      this.fail(new Error(e.message || 'Stockfish failed to load'))
-    }
     this.ready = (async () => {
       this.send('uci')
-      await this.waitFor((l) => l === 'uciok')
+      await this.uci.waitFor((l) => l === 'uciok')
       // phones with little memory get a smaller hash (several engines can be alive at once)
       const lowMemory = ((navigator as { deviceMemory?: number }).deviceMemory ?? 8) <= 4
       this.send(`setoption name Hash value ${lowMemory ? 16 : 32}`)
@@ -78,40 +67,16 @@ export class Engine {
 
   /** Set once the worker has crashed or failed to load; every search rejects from then on. */
   get failed(): Error | null {
-    return this.error
-  }
-
-  private fail(err: Error) {
-    if (this.error) return
-    this.error = err
-    this.listeners.clear()
-    for (const reject of this.pending) reject(err)
-    this.pending.clear()
+    return this.uci.failed
   }
 
   private send(cmd: string) {
-    this.worker.postMessage(cmd)
-  }
-
-  /** Resolves on the first line matching `pred`; rejects if the worker dies first. */
-  private waitFor(pred: (line: string) => boolean): Promise<string> {
-    return new Promise((resolve, reject) => {
-      if (this.error) return reject(this.error)
-      const fn = (l: string) => {
-        if (pred(l)) {
-          this.listeners.delete(fn)
-          this.pending.delete(reject)
-          resolve(l)
-        }
-      }
-      this.listeners.add(fn)
-      this.pending.add(reject)
-    })
+    this.uci.post(cmd)
   }
 
   private async isReady() {
     this.send('isready')
-    await this.waitFor((l) => l === 'readyok')
+    await this.uci.waitFor((l) => l === 'readyok')
   }
 
   /** Clears the hash for a new game; queued so it never lands in the middle of a search. */
@@ -168,16 +133,15 @@ export class Engine {
     // a newer search may have arrived while waiting for readyok
     if (gen !== this.gen) return { bestmove: null, lines: [], depth: 0 }
 
-    const whiteToMove = fen.split(' ')[1] !== 'b'
+    const whiteToMove = fenTurn(fen) === 'w'
     const lines = new Map<number, PvLine>()
     let lastDepth = 0
 
-    const done = new Promise<SearchResult>((resolve, reject) => {
-      if (this.error) return reject(this.error)
-      const fn = (l: string) => {
+    const done = this.uci
+      .waitFor((l) => {
         if (l.startsWith('info') && l.includes(' pv ')) {
           const parsed = parseInfo(l, whiteToMove)
-          if (!parsed) return
+          if (!parsed) return false
           if (parsed.depth > lastDepth && parsed.multipv === 1) {
             lastDepth = parsed.depth
           }
@@ -185,20 +149,14 @@ export class Engine {
           if (parsed.multipv === multipv || multipv === 1) {
             opts.onInfo?.(sortedLines(lines), lastDepth)
           }
-        } else if (l.startsWith('bestmove')) {
-          this.listeners.delete(fn)
-          this.pending.delete(reject)
-          const bm = l.split(' ')[1]
-          resolve({
-            bestmove: bm && bm !== '(none)' ? bm : null,
-            lines: sortedLines(lines),
-            depth: lastDepth,
-          })
+          return false
         }
-      }
-      this.listeners.add(fn)
-      this.pending.add(reject)
-    })
+        return l.startsWith('bestmove')
+      })
+      .then((l): SearchResult => {
+        const bm = l.split(' ')[1]
+        return { bestmove: bm && bm !== '(none)' ? bm : null, lines: sortedLines(lines), depth: lastDepth }
+      })
 
     const h = opts.history
     this.send(h?.moves.length ? `position fen ${h.startFen} moves ${h.moves.join(' ')}` : `position fen ${fen}`)
@@ -210,8 +168,7 @@ export class Engine {
 
   /** Terminates the worker; anything still waiting on it rejects instead of hanging. */
   destroy() {
-    this.fail(new Error('Engine destroyed'))
-    this.worker.terminate()
+    this.uci.terminate(new Error('Engine destroyed'))
   }
 }
 
@@ -249,14 +206,18 @@ export function parseInfo(line: string, whiteToMove: boolean): PvLine | null {
   return { multipv, depth, score, pv }
 }
 
+/** `engine`, or a new one in its place when its worker has crashed. */
+export function healthyEngine(engine: Engine | null): Engine {
+  if (engine && !engine.failed) return engine
+  // a crashed worker may still be alive (e.g. a load error): don't leave it running
+  engine?.destroy()
+  return new Engine()
+}
+
 let shared: Engine | null = null
 /** One engine instance for background work (bots, review). A crashed worker is replaced. */
 export function sharedEngine(): Engine {
-  if (!shared || shared.failed) {
-    // a crashed worker may still be alive (e.g. a load error): don't leave it running
-    shared?.destroy()
-    shared = new Engine()
-  }
+  shared = healthyEngine(shared)
   return shared
 }
 

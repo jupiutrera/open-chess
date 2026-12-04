@@ -1,4 +1,4 @@
-import { PieceIcon } from '../board/QualityIcon'
+import { PieceIcon } from '../board/PieceIcon'
 
 export function Logo({ size = 32 }: { size?: number }) {
   return (

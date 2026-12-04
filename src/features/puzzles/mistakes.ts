@@ -6,6 +6,7 @@ import { Chess } from 'chess.js'
 import { sharedEngine, type Score } from '../../engine/engine'
 import { playUci } from '../../chess/util'
 import { mistakeSchedule, type MemorySchedule } from './mistakeSchedule'
+import { reviewedUserGames } from '../../db/games'
 
 export interface MistakePuzzle extends Puzzle {
   gameId: string
@@ -62,7 +63,7 @@ const TURN: Record<MemorySchedule['status'], number> = { due: 0, new: 1, upcomin
 /** All of them: the ones due for review first, then the new ones; within each, worst first. */
 export async function mistakePuzzles(now = Date.now()): Promise<ScheduledMistake[]> {
   const [games, attempts] = await Promise.all([
-    db.games.filter((g) => !g.deleted && !!g.review && !!g.userColor).toArray(),
+    reviewedUserGames(),
     db.puzzleAttempts.where('mode').equals('mistakes').toArray(),
   ])
   const byPuzzle = new Map<string, PuzzleAttemptRow[]>()

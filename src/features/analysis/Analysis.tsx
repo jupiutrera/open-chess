@@ -1,18 +1,16 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
+import { ActionButton } from '../play/game/GamePanel'
 import { useTranslation } from 'react-i18next'
 import { Chess } from 'chess.js'
 import {
-  CaretLeft,
-  CaretRight,
-  CaretDoubleLeft,
-  CaretDoubleRight,
   ArrowsDownUp,
   PencilSimple,
   Copy,
   UploadSimple,
   Cpu,
   Robot,
+  WarningCircle,
 } from '@phosphor-icons/react'
 import type { DrawShape } from '@lichess-org/chessground/draw'
 import { Board } from '../../board/Board'
@@ -20,15 +18,17 @@ import { useBoardKeys } from '../../board/useBoardKeys'
 import { BoardLayout } from '../../board/BoardLayout'
 import { MoveList } from '../../board/MoveList'
 import { EvalBar, EvalStrip } from '../../board/EvalBar'
+import { uciArrow } from '../../board/shapes'
 import { useGame } from '../../chess/useGame'
-import { gameResultText, normalizeFen, parseUci, positionProblem, uciLineToSan } from '../../chess/util'
-import { winPercent } from '../review/classify'
-import { formatScore, type Score } from '../../engine/engine'
+import { fenTurn, gameResultText, moveNumbering, normalizeFen, parseUci, positionProblem, uciLineToSan } from '../../chess/util'
+import type { Score } from '../../engine/engine'
 import { useAnalysis } from './useAnalysis'
 import { latestOpening, type Opening } from '../openings/openingsData'
-import { Panel, Sheet, Toggle, toast } from '../../ui/kit'
+import { Panel, Segmented, Sheet, Toggle, toast } from '../../ui/kit'
 import { BoardEditor } from './BoardEditor'
 import { TablebasePanel } from './TablebasePanel'
+import { EngineLine } from './EngineLine'
+import { MoveNav } from './MoveNav'
 import { useAssist } from '../play/useAssist'
 import { customStartFen } from '../play/startPosition'
 
@@ -91,7 +91,7 @@ export default function Analysis() {
           return
         }
         game.reset(fen)
-        if (fen.split(' ')[1] === 'b') setOrientation('black')
+        if (fenTurn(fen) === 'b') setOrientation('black')
       } else if (saved && params === mountParams.current) {
         // only on arrival: a later bare /analysis link keeps the line on screen
         game.replay(saved.moves, saved.startFen)
@@ -163,12 +163,13 @@ export default function Analysis() {
   const threat = showThreat && !outcome ? rating.threat : null
   const shapes: DrawShape[] = useMemo(() => {
     const out: DrawShape[] = []
-    if (engineOn && best?.pv[0]) out.push({ orig: best.pv[0].slice(0, 2) as never, dest: best.pv[0].slice(2, 4) as never, brush: 'paleBlue' })
-    if (threat) out.push({ orig: threat.slice(0, 2) as never, dest: threat.slice(2, 4) as never, brush: 'red' })
+    if (engineOn && best?.pv[0]) out.push(uciArrow(best.pv[0], 'paleBlue'))
+    if (threat) out.push(uciArrow(threat, 'red'))
     return out
   }, [engineOn, best, threat])
 
-  useBoardKeys({ ply: game.ply, total: game.moves.length, goto: game.goto, flip: () => setOrientation((o) => (o === 'white' ? 'black' : 'white')) })
+  const flip = () => setOrientation((o) => (o === 'white' ? 'black' : 'white'))
+  useBoardKeys({ ply: game.ply, total: game.moves.length, goto: game.goto, flip })
 
   const copy = async (text: string) => {
     try {
@@ -179,8 +180,7 @@ export default function Analysis() {
     }
   }
 
-  const blackFirst = game.startFen.split(' ')[1] === 'b'
-  const startNumber = Number(game.startFen.split(' ')[5] ?? 1)
+  const { blackFirst, startNumber } = moveNumbering(game.startFen)
 
   return (
     <>
@@ -203,7 +203,7 @@ export default function Analysis() {
           <Panel className="flex flex-col overflow-hidden lg:h-full">
             <div className="flex items-center gap-2 border-b border-line px-4 py-3">
               <Cpu size={20} weight="bold" className="text-fg-2" />
-              <h1 className="text-[17px] font-extrabold">{t('analysis.title')}</h1>
+              <h1 className="text-lg font-extrabold">{t('analysis.title')}</h1>
             </div>
             <div className="border-b border-line px-4">
               <Toggle checked={engineOn} onChange={setEngineOn} label={`Stockfish${engineOn && depth ? ` · ${t('review.depth', { d: depth })}` : ''}`} />
@@ -219,41 +219,28 @@ export default function Analysis() {
                 {[0, 1, 2].slice(0, multipv).map((i) => {
                   const l = lines[i]
                   return (
-                    <button
+                    <EngineLine
                       key={i}
-                      className="flex w-full items-baseline gap-2 px-3 py-1.5 text-left text-[13px] transition-colors duration-100 hover:bg-raise disabled:hover:bg-transparent"
+                      score={l?.score}
+                      sans={l ? uciLineToSan(game.fen, l.pv, 10) : []}
                       disabled={!l}
                       onClick={() => {
                         if (!l?.pv[0]) return
                         const { from, to, promotion } = parseUci(l.pv[0])
                         game.move(from, to, promotion, true, true)
                       }}
-                    >
-                      <span
-                        className={`tabular w-14 shrink-0 rounded px-1 py-0.5 text-center font-mono font-bold ${
-                          l && winPercent(l.score) >= 50
-                            ? 'bg-[#f1f1f1] text-[#262421]'
-                            : 'bg-[#1b1a18] text-[#f1f1f1]'
-                        }`}
-                      >
-                        {l ? formatScore(l.score) : '…'}
-                      </span>
-                      <span className="truncate text-fg-2">{l ? uciLineToSan(game.fen, l.pv, 10).join(' ') : ''}</span>
-                    </button>
+                    />
                   )
                 })}
-                <div className="flex items-center gap-1 px-3 py-1 text-[12px] text-fg-3" role="group" aria-label={t('analysis.lines')}>
-                  <span className="mr-1">{t('analysis.lines')}</span>
-                  {[1, 2, 3].map((n) => (
-                    <button
-                      key={n}
-                      onClick={() => setMultipv(n)}
-                      aria-pressed={multipv === n}
-                      className={`tabular h-10 w-10 rounded font-bold ${multipv === n ? 'bg-raise-2 text-fg' : 'hover:bg-raise'}`}
-                    >
-                      {n}
-                    </button>
-                  ))}
+                <div className="flex items-center justify-between gap-3 px-3 py-1.5 text-sm text-fg-2">
+                  <span>{t('analysis.lines')}</span>
+                  <Segmented
+                    className="w-36"
+                    value={multipv}
+                    onChange={setMultipv}
+                    label={t('analysis.lines')}
+                    options={[1, 2, 3].map((n) => ({ value: n, label: <span className="tabular">{n}</span> }))}
+                  />
                 </div>
               </div>
             )}
@@ -265,7 +252,7 @@ export default function Analysis() {
               }}
             />
             {opening && (
-              <div className="truncate border-b border-line px-4 py-2 text-[13px] text-fg-2">
+              <div className="truncate border-b border-line px-4 py-2 text-sm text-fg-2">
                 <span className="tabular font-bold text-fg-3">{opening.eco}</span> {opening.name}
               </div>
             )}
@@ -278,34 +265,12 @@ export default function Analysis() {
               startNumber={startNumber}
               className="min-h-[120px] flex-1 py-1"
             />
-            {/* on phones the move buttons sit right under the board, not after the whole panel */}
-            <div className="grid grid-cols-4 gap-1.5 border-t border-line p-2.5 max-lg:order-first max-lg:border-b max-lg:border-t-0">
-              <button className="btn px-0" onClick={() => game.goto(0)} aria-label={t('review.first')}>
-                <CaretDoubleLeft size={20} weight="bold" />
-              </button>
-              <button className="btn px-0" onClick={() => game.goto(game.ply - 1)} aria-label={t('review.prev')}>
-                <CaretLeft size={20} weight="bold" />
-              </button>
-              <button className="btn px-0" onClick={() => game.goto(game.ply + 1)} aria-label={t('review.next')}>
-                <CaretRight size={20} weight="bold" />
-              </button>
-              <button className="btn px-0" onClick={() => game.goto(game.moves.length)} aria-label={t('review.last')}>
-                <CaretDoubleRight size={20} weight="bold" />
-              </button>
-            </div>
-            <div className="grid grid-cols-4 gap-1.5 border-t border-line p-2.5">
-              <IconAction label={t('common.flip')} onClick={() => setOrientation((o) => (o === 'white' ? 'black' : 'white'))}>
-                <ArrowsDownUp size={20} weight="bold" />
-              </IconAction>
-              <IconAction label={t('analysis.editorShort')} onClick={() => setEditing(true)}>
-                <PencilSimple size={20} weight="bold" />
-              </IconAction>
-              <IconAction label={t('analysis.loadPgn')} onClick={() => setLoader(true)}>
-                <UploadSimple size={20} weight="bold" />
-              </IconAction>
-              <IconAction label={t('analysis.copyPgn')} onClick={() => void copy(game.moves.length ? game.chess.pgn() : game.fen)}>
-                <Copy size={20} weight="bold" />
-              </IconAction>
+            <MoveNav ply={game.ply} total={game.moves.length} goto={game.goto} iconSize={20} />
+            <div className="grid grid-cols-4 gap-2 border-t border-line p-2.5">
+              <ActionButton icon={<ArrowsDownUp size={20} weight="bold" />} label={t('common.flip')} onClick={flip} />
+              <ActionButton icon={<PencilSimple size={20} weight="bold" />} label={t('analysis.editorShort')} onClick={() => setEditing(true)} />
+              <ActionButton icon={<UploadSimple size={20} weight="bold" />} label={t('analysis.loadPgn')} onClick={() => setLoader(true)} />
+              <ActionButton icon={<Copy size={20} weight="bold" />} label={t('analysis.copyPgn')} onClick={() => void copy(game.moves.length ? game.chess.pgn() : game.fen)} />
             </div>
             <div className="border-t border-line p-2.5 pt-0 lg:pt-2.5">
               <button
@@ -347,12 +312,13 @@ export default function Analysis() {
   )
 }
 
-function IconAction({ children, label, onClick }: { children: React.ReactNode; label: string; onClick: () => void }) {
+/** An error under its field, linked through aria-describedby. */
+function FieldError({ id, children }: { id: string; children: React.ReactNode }) {
   return (
-    <button className="btn h-auto flex-col gap-0.5 px-0 py-1.5 text-[11px] font-semibold" onClick={onClick} title={label}>
-      {children}
-      <span className="max-w-full truncate px-1">{label}</span>
-    </button>
+    <p id={id} className="mb-4 flex items-start gap-1.5 text-ui text-danger">
+      <WarningCircle size={18} weight="fill" className="mt-0.5 shrink-0" aria-hidden />
+      <span>{children}</span>
+    </p>
   )
 }
 
@@ -374,38 +340,61 @@ function Loader({
   const { t } = useTranslation()
   const [fenText, setFenText] = useState('')
   const [pgnText, setPgnText] = useState('')
+  // the error stays next to its field until the text changes
+  const [fenError, setFenError] = useState<string | null>(null)
+  const [pgnError, setPgnError] = useState<string | null>(null)
   return (
     <Sheet open={open} onClose={onClose} title={t('analysis.loadPgn')}>
-      <label className="mb-1.5 block text-[13px] font-bold text-fg-3" htmlFor="fen-in">
+      <label className="mb-1.5 block text-sm font-bold text-fg-3" htmlFor="fen-in">
         FEN
       </label>
-      <div className="mb-4 flex gap-2">
-        <input id="fen-in" className="field font-mono text-[13px]" placeholder={fen} value={fenText} onChange={(e) => setFenText(e.target.value)} />
+      <div className={`flex gap-2 ${fenError ? 'mb-2' : 'mb-4'}`}>
+        <input
+          id="fen-in"
+          className="field font-mono text-sm"
+          placeholder={fen}
+          value={fenText}
+          aria-invalid={fenError ? true : undefined}
+          aria-describedby={fenError ? 'fen-err' : undefined}
+          onChange={(e) => {
+            setFenText(e.target.value)
+            setFenError(null)
+          }}
+        />
         <button
           className="btn"
           onClick={() => {
             const f = normalizeFen(fenText)
             const problem = positionProblem(f)
-            if (problem) toast(t(`analysis.illegal.${problem}`), 'error')
-            else onFen(f)
+            if (problem) {
+              setFenError(t(`analysis.illegal.${problem}`))
+              document.getElementById('fen-in')?.focus()
+            } else onFen(f)
           }}
         >
           {t('analysis.loadFen')}
         </button>
       </div>
+      {fenError && <FieldError id="fen-err">{fenError}</FieldError>}
       <button className="btn btn-ghost mb-4 -ml-2" onClick={onCopyFen}>
         <Copy size={18} /> {t('analysis.copyFen')}
       </button>
-      <label className="mb-1.5 block text-[13px] font-bold text-fg-3" htmlFor="pgn-in">
+      <label className="mb-1.5 block text-sm font-bold text-fg-3" htmlFor="pgn-in">
         PGN
       </label>
       <textarea
         id="pgn-in"
-        className="field min-h-32 py-2 font-mono text-[13px]"
+        className="field min-h-32 py-2 font-mono text-sm"
         value={pgnText}
-        onChange={(e) => setPgnText(e.target.value)}
+        aria-invalid={pgnError ? true : undefined}
+        aria-describedby={pgnError ? 'pgn-err' : undefined}
+        onChange={(e) => {
+          setPgnText(e.target.value)
+          setPgnError(null)
+        }}
         placeholder="1. e4 e5 2. Nf3 Nc6"
       />
+      {pgnError && <FieldError id="pgn-err">{pgnError}</FieldError>}
       <button
         className="btn btn-primary mt-3 w-full"
         onClick={() => {
@@ -413,7 +402,8 @@ function Loader({
             new Chess().loadPgn(pgnText)
             onPgn(pgnText)
           } catch {
-            toast(t('analysis.invalidPgn'), 'error')
+            setPgnError(t('analysis.invalidPgn'))
+            document.getElementById('pgn-in')?.focus()
           }
         }}
       >

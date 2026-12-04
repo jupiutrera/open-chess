@@ -1,5 +1,5 @@
 import type { GameRow, PuzzleAttemptRow } from '../../db/db'
-import { localDay } from '../../i18n/format'
+import { dayFromKey, localDay } from '../../i18n/format'
 
 /**
  * Daily goals, streak and badges, worked out from the puzzle attempts and the games alone:
@@ -99,8 +99,7 @@ export function goalProgress(attempts: readonly PuzzleAttemptRow[], games: reado
   let run = 0
   let previous = ''
   for (const key of [...days.keys()].sort()) {
-    const [y, m, d] = key.split('-').map(Number)
-    run = previous === localDay(new Date(y, m - 1, d - 1, 12).getTime()) ? run + 1 : 1
+    run = previous === localDay(noon(dayFromKey(key).getTime(), -1)) ? run + 1 : 1
     longestStreak = Math.max(longestStreak, run)
     previous = key
   }

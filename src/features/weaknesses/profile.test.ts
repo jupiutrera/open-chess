@@ -3,7 +3,8 @@ import { Chess } from 'chess.js'
 import type { GameRow } from '../../db/db'
 import type { MoveReview, Quality } from '../review/classify'
 import { THEMES } from '../puzzles/puzzlesData'
-import { buildPlan, buildProfile, dayKey, dayProgress, gameMistakes, openingFamily, phaseOf, planIsCurrent, weekStart } from './profile'
+import { localDay } from '../../i18n/format'
+import { buildPlan, buildProfile, dayProgress, gameMistakes, openingFamily, phaseOf, planIsCurrent, weekStart } from './profile'
 
 // every game built gets a new version, as every write does in the app (profile.ts caches by it)
 let version = 0
@@ -117,7 +118,7 @@ describe('weekly plan', () => {
     expect(planIsCurrent(plan, new Date(2026, 10, 1, 23))).toBe(true)
     expect(planIsCurrent(plan, new Date(2026, 10, 2, 1))).toBe(false)
     expect(planIsCurrent(null, now)).toBe(false)
-    expect(dayKey(weekStart(new Date(2026, 10, 1)))).toBe('2026-10-26')
+    expect(localDay(weekStart(new Date(2026, 10, 1)).getTime())).toBe('2026-10-26')
   })
   it('counts the day’s attempts of its theme', () => {
     const day = { day: '2026-10-28', theme: 'fork' as const, count: 10 }

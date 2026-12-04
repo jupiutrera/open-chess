@@ -26,7 +26,9 @@ export function detectLang(prefs: readonly string[] = typeof navigator === 'unde
 /** 'system' follows the device's light/dark preference. */
 export type ThemeChoice = 'system' | 'dark' | 'light'
 
-export type BoardTheme = 'green' | 'brown' | 'blue' | 'gray' | 'purple'
+/** The board colours; each one's squares are set in styles.css under [data-board]. */
+export const BOARD_THEMES = ['green', 'brown', 'blue', 'gray', 'purple'] as const
+export type BoardTheme = (typeof BOARD_THEMES)[number]
 
 /** In-game help against bots */
 export interface AssistSettings {
@@ -101,7 +103,7 @@ export function backupSettings(s: Settings = useSettings.getState()): BackupSett
 const CHOICES: Partial<Record<keyof Settings, readonly string[]>> = {
   lang: LANGS,
   theme: ['system', 'dark', 'light'] satisfies ThemeChoice[],
-  board: ['green', 'brown', 'blue', 'gray', 'purple'] satisfies BoardTheme[],
+  board: BOARD_THEMES,
   pieces: PIECE_SETS,
   soundSet: SOUND_SETS,
 }
@@ -148,6 +150,22 @@ export function useResolvedTheme(): 'dark' | 'light' {
   return choice === 'system' ? (systemLight ? 'light' : 'dark') : choice
 }
 
+const reducedMotionQuery = () => (typeof matchMedia === 'undefined' ? null : matchMedia('(prefers-reduced-motion: reduce)'))
+
+/** The device asks for less motion right now. */
+export const prefersReducedMotion = () => !!reducedMotionQuery()?.matches
+
+function subscribeMotion(cb: () => void) {
+  const q = reducedMotionQuery()
+  q?.addEventListener('change', cb)
+  return () => q?.removeEventListener('change', cb)
+}
+
+/** The device's reduced-motion preference, followed live (it can change with a game open). */
+export function usePrefersReducedMotion(): boolean {
+  return useSyncExternalStore(subscribeMotion, prefersReducedMotion, () => false)
+}
+
 /** Puts the stored settings on <html> before the first render, so a light theme never flashes dark. */
 export function applyInitialDocumentSettings() {
   const s = useSettings.getState()
@@ -161,6 +179,8 @@ export function applyDocumentSettings(s: Pick<Settings, 'board' | 'lang' | 'piec
   root.dataset.board = s.board
   root.dataset.pieces = s.pieces
   root.lang = s.lang
-  // browser chrome (address bar, PWA title bar) follows the rail colour of the theme
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', s.theme === 'light' ? '#ffffff' : '#262421')
+  // browser chrome (address bar, PWA title bar) follows the rail colour of the theme, read from styles.css
+  const meta = document.querySelector('meta[name="theme-color"]')
+  const rail = meta && getComputedStyle(root).getPropertyValue('--bg-rail').trim()
+  if (rail) meta.setAttribute('content', rail)
 }

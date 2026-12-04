@@ -1,6 +1,6 @@
-import { useRef, type MouseEvent as ReactMouseEvent, type ReactNode } from 'react'
+import { useLayoutEffect, useRef, useState, type CSSProperties, type MouseEvent as ReactMouseEvent, type ReactNode } from 'react'
 import { useTranslation } from 'react-i18next'
-import { useDismiss, useFocusTrap } from '../ui/kit'
+import { useDismiss } from '../ui/kit'
 
 export interface PromotionOption {
   id: string
@@ -12,7 +12,9 @@ export interface PromotionOption {
 
 /**
  * The pieces a pawn may become, stacked on its file from the promotion square inwards.
- * Lives inside a board's own box (which must be positioned) and covers it.
+ * A native modal dialog: the page goes inert, focus stays inside and returns on close, and Escape
+ * or the back gesture cancels. It renders inside the board's box (which must be positioned) and is
+ * laid over that box's file from the top layer.
  */
 export function PromotionPicker({
   columns = 8,
@@ -31,45 +33,87 @@ export function PromotionPicker({
   onPick: (id: string | null) => void
 }) {
   const { t } = useTranslation()
-  const box = useRef<HTMLDivElement>(null)
-  // a modal like any sheet: focus moves in, Escape and the Android back button cancel
-  useDismiss(true, () => onPick(null))
-  useFocusTrap(box, true)
+  const dialog = useRef<HTMLDialogElement>(null)
+  const [place, setPlace] = useState<CSSProperties | null>(null)
+  // one answer per picker, however it closes (a piece, Escape, the back button, a press outside)
+  const answered = useRef(false)
+  const answer = (id: string | null) => {
+    if (answered.current) return
+    answered.current = true
+    onPick(id)
+  }
+  // registered like any sheet: the back button closes it and board keys stay quiet meanwhile
+  useDismiss(true, () => answer(null))
+
+  useLayoutEffect(() => {
+    const d = dialog.current
+    const board = d?.parentElement
+    if (!d || !board) return
+    // the top layer is laid out against the viewport: follow the board's file there
+    const measure = () => {
+      const box = board.getBoundingClientRect()
+      const w = box.width / columns
+      setPlace({
+        left: box.left + col * w,
+        width: w,
+        top: fromTop ? box.top : 'auto',
+        bottom: fromTop ? 'auto' : document.documentElement.clientHeight - box.bottom,
+      })
+    }
+    measure()
+    d.showModal()
+    d.querySelector<HTMLButtonElement>('button')?.focus({ preventScroll: true })
+    window.addEventListener('resize', measure)
+    window.addEventListener('scroll', measure, true)
+    return () => {
+      window.removeEventListener('resize', measure)
+      window.removeEventListener('scroll', measure, true)
+      // closing (not just removing) gives the focus back to where it was
+      if (d.open) d.close()
+    }
+  }, [columns, col, fromTop])
+
   // the tap that played the pawn may end on top of the picker it opened: only a press that began
   // here (or the keyboard, which has no press) chooses or cancels
   const pressed = useRef(false)
+  const pressedOutside = useRef(false)
+  const outside = (e: { clientX: number; clientY: number }) => {
+    const r = dialog.current!.getBoundingClientRect()
+    return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom
+  }
   const own = (e: ReactMouseEvent) => e.detail === 0 || pressed.current
   return (
-    <div className="absolute inset-0 z-20 bg-black/45" onPointerDown={() => (pressed.current = true)} onClick={(e) => own(e) && onPick(null)}>
-      <div
-        ref={box}
-        role="dialog"
-        aria-modal
-        aria-label={t('common.promotion')}
-        tabIndex={-1}
-        className="pop absolute flex flex-col overflow-hidden rounded-md bg-[#f2f1ee] shadow-xl outline-none"
-        style={{
-          width: `${100 / columns}%`,
-          left: `${(col * 100) / columns}%`,
-          top: fromTop ? 0 : 'auto',
-          bottom: fromTop ? 'auto' : 0,
-          flexDirection: fromTop ? 'column' : 'column-reverse',
-        }}
-        onClick={(e) => e.stopPropagation()}
-      >
-        {options.map((o, i) => (
-          <button
-            key={o.id}
-            data-autofocus={i === 0 ? '' : undefined}
-            className="cg-wrap aspect-square w-full transition-colors duration-100 hover:bg-[#ddd]"
-            style={{ position: 'relative' }}
-            onClick={(e) => own(e) && onPick(o.id)}
-            aria-label={o.label}
-          >
-            {o.piece}
-          </button>
-        ))}
-      </div>
-    </div>
+    <dialog
+      ref={dialog}
+      aria-label={t('common.promotion')}
+      // Escape and the back gesture: the answer is "no piece"; the picker closes when the board drops it
+      onCancel={(e) => {
+        e.preventDefault()
+        answer(null)
+      }}
+      // a press and release on the backdrop cancels, as tapping beside the column always did
+      onPointerDown={(e) => {
+        pressed.current = true
+        pressedOutside.current = outside(e)
+      }}
+      onPointerUp={(e) => {
+        if (pressedOutside.current && outside(e)) answer(null)
+      }}
+      className="pop fixed m-0 hidden max-h-none max-w-none flex-col overflow-hidden open:flex rounded-ui border-0 bg-promo p-0 shadow-xl outline-none backdrop:bg-black/50"
+      style={{ ...place, right: 'auto', flexDirection: fromTop ? 'column' : 'column-reverse' }}
+    >
+      {options.map((o) => (
+        <button
+          key={o.id}
+          type="button"
+          className="cg-wrap aspect-square w-full hover:bg-promo-hover"
+          style={{ position: 'relative' }}
+          onClick={(e) => own(e) && answer(o.id)}
+          aria-label={o.label}
+        >
+          {o.piece}
+        </button>
+      ))}
+    </dialog>
   )
 }

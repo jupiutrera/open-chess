@@ -1,8 +1,10 @@
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Eraser } from '@phosphor-icons/react'
-import { PieceIcon, PieceSprite } from '../../board/QualityIcon'
-import { START_FEN, positionProblem } from '../../chess/util'
+import { PieceIcon, PieceSprite } from '../../board/PieceIcon'
+import { squareName } from '../../board/geometry'
+import { roleOf } from '../../chess/pieces'
+import { START_FEN, fenTurn, positionProblem } from '../../chess/util'
 import { Segmented, toast } from '../../ui/kit'
 
 type Grid = (string | null)[][] // [rank 8..1][file a..h], FEN letters
@@ -39,14 +41,12 @@ function boardToFen(g: Grid): string {
     .join('/')
 }
 
-const ROLE: Record<string, string> = { p: 'pawn', n: 'knight', b: 'bishop', r: 'rook', q: 'queen', k: 'king' }
-
 const PALETTE = ['K', 'Q', 'R', 'B', 'N', 'P', 'k', 'q', 'r', 'b', 'n', 'p']
 
 export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone: (fen: string) => void }) {
   const { t } = useTranslation()
   const [grid, setGrid] = useState<Grid>(() => parseBoard(initialFen))
-  const [turn, setTurn] = useState<'w' | 'b'>(initialFen.split(' ')[1] === 'b' ? 'b' : 'w')
+  const [turn, setTurn] = useState<'w' | 'b'>(() => fenTurn(initialFen))
   const [tool, setTool] = useState<string>('P')
   const [castling, setCastling] = useState(initialFen.split(' ')[2] ?? '-')
 
@@ -89,7 +89,7 @@ export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone
 
   return (
     <div>
-      <p className="mb-3 text-[13px] text-fg-3">{t('analysis.editHelp')}</p>
+      <p className="mb-3 text-sm text-fg-3">{t('analysis.editHelp')}</p>
       <div className="grid aspect-square w-full grid-cols-8 grid-rows-8 overflow-hidden rounded">
         {grid.map((row, r) =>
           row.map((p, f) => (
@@ -98,12 +98,12 @@ export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone
               onClick={() => place(r, f)}
               className="relative aspect-square min-h-0 min-w-0"
               style={{ background: (r + f) % 2 ? 'var(--sq-dark)' : 'var(--sq-light)' }}
-              aria-label={`${'abcdefgh'[f]}${8 - r}`}
+              aria-label={squareName(f, 7 - r)}
             >
               {p && (
                 <span className="absolute inset-[4%]">
                   <span className="cg-wrap block h-full w-full">
-                    <PieceSprite role={ROLE[p.toLowerCase()]} color={p === p.toUpperCase() ? 'w' : 'b'} />
+                    <PieceSprite role={roleOf(p.toLowerCase()) ?? ''} color={p === p.toUpperCase() ? 'w' : 'b'} />
                   </span>
                 </span>
               )}
@@ -121,7 +121,7 @@ export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone
           >
             <span className="absolute inset-[10%]">
               <span className="cg-wrap block h-full w-full">
-                <PieceSprite role={ROLE[p.toLowerCase()]} color={p === p.toUpperCase() ? 'w' : 'b'} />
+                <PieceSprite role={roleOf(p.toLowerCase()) ?? ''} color={p === p.toUpperCase() ? 'w' : 'b'} />
               </span>
             </span>
           </button>
@@ -135,7 +135,7 @@ export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone
         </button>
       </div>
       <div className="mt-3">
-        <div className="mb-1.5 text-[13px] font-bold text-fg-3">{t('analysis.toMove')}</div>
+        <div className="mb-1.5 text-sm font-bold text-fg-3">{t('analysis.toMove')}</div>
         <Segmented
           value={turn}
           onChange={setTurn}
@@ -146,7 +146,7 @@ export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone
         />
       </div>
       <div className="mt-3">
-        <div className="mb-1.5 text-[13px] font-bold text-fg-3">{t('analysis.castling')}</div>
+        <div className="mb-1.5 text-sm font-bold text-fg-3">{t('analysis.castling')}</div>
         <div className="grid grid-cols-4 gap-1">
           {[
             ['K', 'O-O'],
@@ -157,7 +157,7 @@ export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone
             <button
               key={flag}
               onClick={() => toggleCastle(flag)}
-              className={`flex min-h-9 items-center justify-center gap-1 rounded-md text-[12px] font-bold ${castling.includes(flag) ? 'bg-raise-2 ring-2 ring-accent' : 'bg-panel-2 text-fg-3'}`}
+              className={`flex min-h-9 items-center justify-center gap-1 rounded-md text-xs font-bold ${castling.includes(flag) ? 'bg-raise-2 ring-2 ring-accent' : 'bg-panel-2 text-fg-3'}`}
             >
               <PieceIcon piece="k" color={flag === flag.toUpperCase() ? 'w' : 'b'} size={16} />
               {label}

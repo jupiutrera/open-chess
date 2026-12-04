@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { Chess } from 'chess.js'
 import type { Engine, PvLine, SearchOptions, SearchResult } from '../../engine/engine'
 import { START_FEN } from '../../chess/util'
-import { BOTS, botById, botMove, budgetMs, engineHistory, mateInOne, moverValue, playAtElo, rankMoves, softPick, type GameHistory } from './bots'
+import { BOTS, botById, botMove, resolveBot, budgetMs, engineHistory, mateInOne, moverValue, playAtElo, rankMoves, softPick, type GameHistory } from './bots'
 
 /** Engine stub that always answers with the same move. */
 function fakeEngine(bestmove: string) {
@@ -153,5 +153,14 @@ describe('budgetMs', () => {
   it('never spends more than a slice of the clock', () => {
     expect(budgetMs(1200, { left: 6000, inc: 0 })).toBe(200)
     expect(budgetMs(1200, { left: 60_000, inc: 0 })).toBe(1200)
+  })
+})
+
+describe('resolveBot', () => {
+  it('tells built-in bots, clones and league rivals apart', () => {
+    expect(resolveBot('ivan')).toEqual({ kind: 'builtin', bot: botById('ivan') })
+    expect(resolveBot('clone-abc')).toEqual({ kind: 'clone', cloneId: 'abc' })
+    expect(resolveBot('league-42-1200')).toEqual({ kind: 'rival', rival: { seed: 42, elo: 1200 } })
+    expect(resolveBot('nobody')).toBeNull()
   })
 })

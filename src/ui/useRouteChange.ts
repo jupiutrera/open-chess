@@ -1,24 +1,7 @@
 import { useEffect, useLayoutEffect, useRef, type RefObject } from 'react'
 import { useLocation, useNavigationType } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-
-/** Tab title per section, from the first path segment; sub-screens share their section's name. */
-const SECTION_TITLE: Record<string, string> = {
-  play: 'nav.play',
-  review: 'review.title',
-  puzzles: 'nav.puzzles',
-  openings: 'nav.openings',
-  lessons: 'nav.learn',
-  analysis: 'nav.analysis',
-  games: 'nav.games',
-  import: 'nav.import',
-  profile: 'nav.profile',
-  settings: 'nav.settings',
-  league: 'league.title',
-  training: 'training.title',
-  clones: 'clone.title',
-  variants: 'variants.title',
-}
+import { routeTitle, titleFromHeading } from './routes'
 
 /**
  * <main> is the one scroll container of every route, so it keeps its scroll position across pages:
@@ -77,21 +60,48 @@ function useScrollRestoration(main: RefObject<HTMLElement | null>) {
   }, [key, pathname, navType, main])
 }
 
+const titled = (name: string) => `${name} · Open Chess`
+
 /**
- * Shell work on every navigation: the tab title names the section, and focus moves to the new page's h1
- * so screen readers announce it and Tab starts from the page instead of the link that was clicked.
+ * A screen whose name is only known once it has loaded (a lesson) sets the tab title itself.
+ * A passive effect, so it runs after the shell's layout effect below and wins over it.
+ */
+export function useDocumentTitle(name: string | undefined) {
+  useEffect(() => {
+    if (name) document.title = titled(name)
+  }, [name])
+}
+
+/**
+ * Shell work on every navigation: the tab title names the screen (or its section), and focus moves to the
+ * new page's h1 so screen readers announce it and Tab starts from the page instead of the link that was clicked.
  */
 export function useRouteChange(main: RefObject<HTMLElement | null>) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const { pathname } = useLocation()
-  const section = pathname.split('/')[1] ?? ''
   useScrollRestoration(main)
 
-  // a layout effect, so a page's own passive effect (NotFound) can still override it
+  // a layout effect, so a page's own passive effect (NotFound, useDocumentTitle) can still override it
   useLayoutEffect(() => {
-    const key = SECTION_TITLE[section]
-    document.title = key ? `${t(key)} · Open Chess` : 'Open Chess'
-  }, [section, t])
+    // a key built from the URL (a variant's name) may not exist: fall back to the section's
+    const key = routeTitle(pathname).find((k) => i18n.exists(k))
+    document.title = key ? titled(t(key)) : 'Open Chess'
+  }, [pathname, t, i18n])
+
+  // screens named by their own data (a lesson) give the tab their h1, which may render after the code loads
+  useEffect(() => {
+    const box = main.current
+    if (!box || !titleFromHeading(pathname)) return
+    const apply = () => {
+      const name = box.querySelector('h1')?.textContent?.trim()
+      if (name) document.title = titled(name)
+      return !!name
+    }
+    if (apply()) return
+    const obs = new MutationObserver(() => apply() && obs.disconnect())
+    obs.observe(box, { childList: true, subtree: true })
+    return () => obs.disconnect()
+  }, [pathname, main, t])
 
   // compared by path rather than a first-run flag, which StrictMode's double effect run would clear
   const shown = useRef(pathname)

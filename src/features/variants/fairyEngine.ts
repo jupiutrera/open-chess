@@ -3,34 +3,50 @@
  * The build is single-threaded, so a search cannot be interrupted: cancelling terminates
  * the worker, and the next search starts a fresh one.
  */
+import { UciWorker } from '../../engine/uci'
+import type { Score } from '../../engine/engine'
 import { VARIANTS_INI, type Strength, type Variant } from './catalog'
 
 const ENGINE_URL = `${import.meta.env.BASE_URL}fairy/fairy-stockfish.js`
 /** On top of the thinking time: a first search also downloads and compiles the engine. */
 const ANSWER_MARGIN_MS = 20_000
 
-export class FairyEngine {
-  private worker: Worker | null = null
-  private waiting: { resolve: (move: string | null) => void; reject: (e: Error) => void } | null = null
-  private variant: string | null = null
-  private timer: ReturnType<typeof setTimeout> | undefined
+/** The engine's answer: its move and how it sees the position, from White's point of view. */
+export interface FairyResult {
+  move: string | null
+  score?: Score
+}
 
-  private start(): Worker {
-    const w = new Worker(ENGINE_URL)
-    w.onmessage = (e: MessageEvent) => {
-      const line = String(e.data)
+interface Waiting {
+  resolve: (r: FairyResult | null) => void
+  reject: (e: Error) => void
+}
+
+/** The score of an `info` line, from the side to move's point of view as UCI gives it. */
+export function infoScore(line: string): Score | undefined {
+  const m = / score (cp|mate) (-?\d+)/.exec(line)
+  if (!m) return undefined
+  return m[1] === 'cp' ? { cp: Number(m[2]) } : { mate: Number(m[2]) }
+}
+
+/** A score from the side to move's point of view, turned to White's. */
+export function whiteScore(s: Score, turn: 'w' | 'b'): Score {
+  if (turn === 'w') return s
+  return s.mate !== undefined ? { mate: -s.mate } : { cp: -(s.cp ?? 0) }
+}
+
+export class FairyEngine {
+  private worker: UciWorker | null = null
+  private waiting: Waiting | null = null
+  private variant: string | null = null
+
+  private start(): UciWorker {
+    const w: UciWorker = new UciWorker(ENGINE_URL, 'Fairy-Stockfish', (err) => {
       // a worker that was replaced has nothing to say to the search of the new one
-      if (this.worker !== w || !line.startsWith('bestmove')) return
-      const move = line.split(' ')[1]
-      this.settle((waiting) => waiting.resolve(move && move !== '(none)' ? move : null))
-    }
-    w.onerror = (e: ErrorEvent) => {
-      e.preventDefault()
-      if (this.worker !== w) return
-      this.fail(e.message || 'Fairy-Stockfish failed to load')
-    }
-    w.postMessage({ variants: VARIANTS_INI })
-    w.postMessage('uci')
+      if (this.worker === w) this.fail(err.message)
+    })
+    w.post({ variants: VARIANTS_INI })
+    w.post('uci')
     this.variant = null
     return w
   }
@@ -40,8 +56,7 @@ export class FairyEngine {
     this.worker = null
   }
 
-  private settle(how: (waiting: NonNullable<FairyEngine['waiting']>) => void) {
-    clearTimeout(this.timer)
+  private settle(how: (waiting: Waiting) => void) {
     const waiting = this.waiting
     this.waiting = null
     if (waiting) how(waiting)
@@ -53,22 +68,47 @@ export class FairyEngine {
   }
 
   /** The engine's move in the position after `moves`, or null when there is none. A newer call cancels this one. */
-  bestMove(v: Variant, startFen: string, moves: string[], strength: Strength): Promise<string | null> {
+  async bestMove(v: Variant, startFen: string, moves: string[], strength: Strength): Promise<string | null> {
+    return (await this.search(v, startFen, moves, strength))?.move ?? null
+  }
+
+  /**
+   * The engine's move and its score in the position after `moves`; null when cancelled. `turn` is the
+   * side to move there, to read the score from White's side. A newer call cancels this one.
+   */
+  search(v: Variant, startFen: string, moves: string[], strength: Strength, turn: 'w' | 'b' = 'w'): Promise<FairyResult | null> {
     this.cancel()
     const w = (this.worker ??= this.start())
     if (this.variant !== v.engine) {
-      w.postMessage(`setoption name UCI_Variant value ${v.engine}`)
-      w.postMessage('ucinewgame')
+      w.post(`setoption name UCI_Variant value ${v.engine}`)
+      w.post('ucinewgame')
       this.variant = v.engine
     }
-    w.postMessage(`setoption name UCI_LimitStrength value ${strength.elo !== undefined}`)
-    if (strength.elo !== undefined) w.postMessage(`setoption name UCI_Elo value ${strength.elo}`)
-    w.postMessage(`position fen ${startFen}${moves.length ? ` moves ${moves.join(' ')}` : ''}`)
-    w.postMessage(`go movetime ${strength.movetime}`)
-    // a worker that dies while loading (out of memory, a failed download) may never say so
-    this.timer = setTimeout(() => this.fail('Fairy-Stockfish did not answer'), strength.movetime + ANSWER_MARGIN_MS)
+    w.post(`setoption name UCI_LimitStrength value ${strength.elo !== undefined}`)
+    if (strength.elo !== undefined) w.post(`setoption name UCI_Elo value ${strength.elo}`)
+    w.post(`position fen ${startFen}${moves.length ? ` moves ${moves.join(' ')}` : ''}`)
+    w.post(`go movetime ${strength.movetime}`)
     return new Promise((resolve, reject) => {
-      this.waiting = { resolve, reject }
+      const waiting: Waiting = { resolve, reject }
+      this.waiting = waiting
+      let score: Score | undefined
+      // a worker that dies while loading (out of memory, a failed download) may never say so
+      w.waitFor(
+        (l) => {
+          if (l.startsWith('info')) score = infoScore(l) ?? score
+          return l.startsWith('bestmove')
+        },
+        strength.movetime + ANSWER_MARGIN_MS,
+        'Fairy-Stockfish did not answer',
+      ).then(
+        (line) => {
+          if (this.waiting !== waiting) return
+          const move = line.split(' ')[1]
+          this.settle((x) => x.resolve({ move: move && move !== '(none)' ? move : null, score: score && whiteScore(score, turn) }))
+        },
+        // a cancelled search has already been answered; anything else ends this worker
+        (err: Error) => this.waiting === waiting && this.fail(err.message),
+      )
     })
   }
 

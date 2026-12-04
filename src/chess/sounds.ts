@@ -112,11 +112,7 @@ export function play(kind: SoundKind) {
   })
 }
 
-/** Picks the right sound for a chess.js move. */
-export function playMoveSound(m: { san: string; flags: string }) {
-  if (m.san.includes('#') || m.san.includes('+')) return play('check')
-  if (m.flags.includes('p')) return play('promote')
-  if (m.flags.includes('k') || m.flags.includes('q')) return play('castle')
-  if (m.flags.includes('c') || m.flags.includes('e')) return play('capture')
-  play('move')
+/** Picks the right sound for a chess.js move: its SAN marks checks, promotions, castling and captures. */
+export function playMoveSound(m: { san: string }) {
+  play(sanSound(m.san))
 }

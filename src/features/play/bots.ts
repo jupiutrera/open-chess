@@ -1,6 +1,6 @@
 import { Chess, type Move } from 'chess.js'
 import type { Engine, PvLine, Score } from '../../engine/engine'
-import { epd, uciOf } from '../../chess/util'
+import { epd, fenTurn, uciOf } from '../../chess/util'
 import { winPercent } from '../review/classify'
 import type { ChatEvent, ChatStyle } from './botChat'
 import type { ChallengeKind } from './challenges'
@@ -8,6 +8,7 @@ import type { Lang } from '../../settings'
 import type { CloneRow } from '../../db/db'
 import { localize } from '../../i18n/content'
 import { pickStyled, styleBonus, styleMargin, type PlayStyle } from './styles'
+import { parseRivalId, type Rival } from '../league/league'
 
 export type BotGroup = 'beginner' | 'intermediate' | 'advanced' | 'master' | 'engine' | 'challenge' | 'clone' | 'league'
 
@@ -284,6 +285,35 @@ export function botById(id: string): Bot | undefined {
   return BOTS.find((b) => b.id === id)
 }
 
+/** What a bot id names: a built-in bot, a clone (its row is in the database) or a league rival. */
+export type BotRef = { kind: 'builtin'; bot: Bot } | { kind: 'clone'; cloneId: string } | { kind: 'rival'; rival: Rival }
+
+const CLONE_PREFIX = 'clone-'
+
+/** Reads a bot id; null when it names no bot. */
+export function resolveBot(id: string): BotRef | null {
+  if (id.startsWith(CLONE_PREFIX)) return { kind: 'clone', cloneId: id.slice(CLONE_PREFIX.length) }
+  const rival = parseRivalId(id)
+  if (rival) return { kind: 'rival', rival }
+  const bot = botById(id)
+  return bot ? { kind: 'builtin', bot } : null
+}
+
+/** From this rating up the bots play at full strength, thinking this long (ms). */
+export const FULL_STRENGTH = { elo: 3200, movetime: 1200 }
+/** From this rating up Stockfish's own UCI_Elo limiter sets the strength; below it, weakParams. */
+export const LIMITER_FROM = 1350
+
+/** Thinking time (ms) under the UCI_Elo limiter: the strongest bots get longer. */
+export function limiterMovetime(elo: number): number {
+  return elo >= 2000 ? 900 : 500
+}
+
+/** How often a bot below the limiter plays any legal move instead of a searched one. */
+export function randomMoveChance(elo: number): number {
+  return weakParams(elo).randomP
+}
+
 /** Weakness model for ratings below Stockfish's UCI_Elo floor. */
 function weakParams(elo: number) {
   if (elo < 150) return { depth: 1, randomP: 0.5, temp: 400, topN: 10 }
@@ -318,7 +348,7 @@ export function moverWin(score: Score, whiteToMove: boolean): number {
 /** A legal move that mates on the spot, if there is one. */
 export function mateInOne(fen: string): string | null {
   for (const m of new Chess(fen).moves({ verbose: true })) {
-    if (m.san.endsWith('#')) return m.from + m.to + (m.promotion ?? '')
+    if (m.san.endsWith('#')) return uciOf(m)
   }
   return null
 }
@@ -358,8 +388,7 @@ function bookMove(bot: Bot, chess: Chess, hist: string[]): string | null {
     if (!list?.length) return null
     const san = list[Math.floor(Math.random() * list.length)]
     try {
-      const m = new Chess(chess.fen()).move(san)
-      return m.from + m.to + (m.promotion ?? '')
+      return uciOf(new Chess(chess.fen()).move(san))
     } catch {
       return null
     }
@@ -425,7 +454,7 @@ export async function rankMoves(
 ): Promise<{ moves: RankedMove[]; complete: boolean }> {
   const legal = new Chess(fen).moves().length
   const r = await engine.search(fen, { depth: opts.depth ?? 8, movetime: opts.movetime, multipv: legal, history: engineHistory(opts.history) })
-  const whiteToMove = fen.split(' ')[1] !== 'b'
+  const whiteToMove = fenTurn(fen) === 'w'
   const seen = new Set<string>()
   const moves: RankedMove[] = []
   for (const l of r.lines) {
@@ -456,13 +485,13 @@ export async function playAtElo(
   const legal = chess.moves({ verbose: true })
   if (!legal.length) return null
   const hist = engineHistory(history)
-  if (elo >= 3200) {
-    const r = await engine.search(fen, { movetime: budgetMs(1200, clock), history: hist })
+  if (elo >= FULL_STRENGTH.elo) {
+    const r = await engine.search(fen, { movetime: budgetMs(FULL_STRENGTH.movetime, clock), history: hist })
     return r.bestmove
   }
-  if (elo >= 1350) {
+  if (elo >= LIMITER_FROM) {
     const styled = style !== 'balanced'
-    const budget = budgetMs(elo >= 2000 ? 900 : 500, clock)
+    const budget = budgetMs(limiterMovetime(elo), clock)
     // on the clock a style splits the same time between its pick and the look at every move
     const movetime = styled && clock ? budget * 0.6 : budget
     const r = await engine.search(fen, { movetime, elo, history: hist })
@@ -477,8 +506,7 @@ export async function playAtElo(
   if (mate) return mate
   const p = weakParams(elo)
   if (Math.random() < p.randomP) {
-    const m = legal[Math.floor(Math.random() * legal.length)]
-    return m.from + m.to + (m.promotion ?? '')
+    return uciOf(legal[Math.floor(Math.random() * legal.length)])
   }
   const r = await engine.search(fen, { depth: p.depth, multipv: p.topN, history: hist })
   if (!r.lines.length) return r.bestmove
@@ -503,7 +531,7 @@ export async function botMove(
   if (!chess.moves().length) return null
   const book = bookMove(bot, chess, history?.moves.map((m) => m.san) ?? [])
   if (book) return book
-  return playAtElo(engine, fen, bot.group === 'engine' ? 3200 : bot.elo, history, clock, bot.playStyle)
+  return playAtElo(engine, fen, bot.group === 'engine' ? FULL_STRENGTH.elo : bot.elo, history, clock, bot.playStyle)
 }
 
 /** Bots occasionally accept a draw when the position is level or worse for them. */

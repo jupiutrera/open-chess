@@ -7,6 +7,7 @@ import { mergeRow } from './merge'
 import { readBackupClones } from './backup'
 import { serialRunner } from './runner'
 import { backupSettings, settingsPatch, useSettings } from '../settings'
+import { confirmSheet, toast } from '../ui/kit'
 
 const url = import.meta.env.VITE_SUPABASE_URL as string | undefined
 const key = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined
@@ -155,7 +156,7 @@ export function startSync(): () => void {
       const prev = useSync.getState().user
       if (stopped || (user && user.id === declined)) return
       const owner = localStorage.getItem(CURSOR_USER_KEY)
-      if (user && user.id !== prev?.id && owner && owner !== user.id && (await hasLocalData()) && !window.confirm(i18n.t('profile.foreignData'))) {
+      if (user && user.id !== prev?.id && owner && owner !== user.id && (await hasLocalData()) && !(await askForeignData())) {
         // the data here belongs to another account: don't upload it into this one
         declined = user.id
         await sb.auth.signOut()
@@ -202,6 +203,17 @@ export async function signInWithGoogle() {
   if (error) throw error
 }
 
+/** Dismissing the question counts as no: the data is not uploaded. */
+function askForeignData() {
+  return confirmSheet({
+    title: i18n.t('profile.foreignDataTitle'),
+    body: i18n.t('profile.foreignData'),
+    confirmLabel: i18n.t('profile.foreignDataAdd'),
+    cancelLabel: i18n.t('profile.signOut'),
+    danger: false,
+  })
+}
+
 async function hasLocalData() {
   for (const name of SYNC_TABLES) if (await table(name).filter((r) => !r.deleted).first()) return true
   return false
@@ -212,13 +224,21 @@ async function hasLocalData() {
  * is lost); data that stays is remembered as this account's, and another account asks before taking it.
  */
 export async function signOut() {
-  let clear = !!useSync.getState().user && window.confirm(i18n.t('profile.signOutClear'))
+  // dismissing the sheet keeps the data, as the cancel button does; the sign-out goes ahead either way
+  let clear =
+    !!useSync.getState().user &&
+    (await confirmSheet({
+      title: i18n.t('profile.signOut'),
+      body: i18n.t('profile.signOutClear'),
+      confirmLabel: i18n.t('profile.signOutRemove'),
+      cancelLabel: i18n.t('profile.signOutKeep'),
+    }))
   if (clear) {
     // a sync already running may be past its push: make it rerun so the last push covers everything
     runner.invalidate()
     await syncNow()
     if (useSync.getState().error) {
-      window.alert(i18n.t('profile.signOutKept'))
+      toast(i18n.t('profile.signOutKept'), 'error')
       clear = false
     }
   }

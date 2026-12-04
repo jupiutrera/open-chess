@@ -1,5 +1,6 @@
 import { Chess, type Color, type PieceSymbol, type Square } from 'chess.js'
 import { PIECE_VALUE, playUci } from './util'
+import { FILES } from '../board/geometry'
 
 /**
  * Deterministic tactical patterns read off a position, for explaining review mistakes.
@@ -12,7 +13,6 @@ export interface Target {
   square: Square
 }
 
-const FILES = 'abcdefgh'
 const ROOK_DIRS = [
   [1, 0],
   [-1, 0],

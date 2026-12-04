@@ -14,6 +14,8 @@
   --raise: #3c3a37;
   --raise-2: #4b4847;
   --line: #3f3d3a;
+  /* borders of fields and the off switch track: at least 3:1 against --panel-2, --panel and --bg */
+  --line-strong: #7d7973;
   --text: #f1f0ef;
   --text-2: #c3c2c1;
   --text-3: #989795;
@@ -26,6 +28,25 @@
   --success-strong: #4e8228;
   --danger-strong: #c8432f;
   --warn: #f2b43c;
+  /* result labels on a tinted background: >= 4.5:1 */
+  --win-text: #9fd46a;
+  --loss-text: #f08a7c;
+  /* marks that carry meaning (chart lines, progress fills): >= 3:1 on the panels */
+  --accent-mark: var(--accent);
+  /* text that names a move quality: >= 4.5:1 on the panels */
+  --q-brilliant-text: #caa9fa;
+  --q-great-text: #8fbaf5;
+  --q-best-text: #77c89f;
+  --q-excellent-text: #81c975;
+  --q-good-text: #a9bcad;
+  --q-book-text: #cbb39c;
+  --q-inaccuracy-text: #e8ae23;
+  --q-mistake-text: #f2a773;
+  --q-miss-text: #efa1ba;
+  --q-blunder-text: #e7a7a5;
+  --q-forced-text: #afb8c4;
+  /* light text on dark reads heavier: the heaviest weight drops a little in the dark theme */
+  --w-heavy: 760;
 
   /* Move-quality vocabulary */
   --q-brilliant: #9b5cf6;
@@ -40,11 +61,21 @@
   --q-blunder: #c4231e;
   --q-forced: #8a96a8;
 
-  /* Board (overridden per theme via data-board) */
-  --sq-light: #ebecd0;
-  --sq-dark: #739552;
+  /* Board: the square colours are set per theme via data-board, below */
   --sq-last: rgba(255, 255, 51, 0.42);
   --sq-check: rgba(235, 60, 50, 0.85);
+
+  /* The two sides, as chess shows them whatever the theme: clocks, eval bars and chips, accuracy */
+  --side-white: #f1f1f1;
+  --side-white-fg: #262421;
+  --side-black: #1b1a18;
+  --eval-track: #403d39;
+  /* a drawn result: the draw segment of result bars */
+  --side-draw: #8b8987;
+  /* old name, still read by a few components */
+  /* the promotion picker sits on the board, so it keeps a light ground in both themes */
+  --promo-bg: #f2f1ee;
+  --promo-hover: #dddddd;
 
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
@@ -56,6 +87,15 @@
 
   --radius: 6px;
   --radius-lg: 10px;
+
+  /* Layers */
+  --z-sticky: 10;
+  --z-nav: 20;
+  --z-overlay: 40;
+  --z-toast: 50;
+
+  /* height of the mobile bottom bar (hidden from lg up) */
+  --bottom-nav: 56px;
 }
 
 :root[data-theme='light'] {
@@ -67,6 +107,22 @@
   --raise: #e8e6e3;
   --raise-2: #dcdad6;
   --line: #e0ddd9;
+  --line-strong: #858179;
+  --win-text: #3d6b1f;
+  --loss-text: #a8321f;
+  --accent-mark: #4e8228;
+  --q-brilliant-text: #7e4bc7;
+  --q-great-text: #2666be;
+  --q-best-text: #0f7643;
+  --q-excellent-text: #327428;
+  --q-good-text: #576c5b;
+  --q-book-text: #7f6245;
+  --q-inaccuracy-text: #876106;
+  --q-mistake-text: #a64d0f;
+  --q-miss-text: #c32557;
+  --q-blunder-text: #c4231e;
+  --q-forced-text: #5f6874;
+  --w-heavy: 800;
   --text: #22201d;
   --text-2: #4c4a47;
   --text-3: #6f6c68;
@@ -84,10 +140,13 @@
   --text-3: #55524e;
 }
 
-:root[data-board='brown'] { --sq-light: #f0d9b5; --sq-dark: #b58863; }
-:root[data-board='blue'] { --sq-light: #dee3e6; --sq-dark: #8ca2ad; }
-:root[data-board='gray'] { --sq-light: #d9d9d9; --sq-dark: #a1a1a1; }
-:root[data-board='purple'] { --sq-light: #e8e1ef; --sq-dark: #9a7fb3; }
+/* Board themes (BOARD_THEMES in settings.ts). Any element may carry data-board, e.g. a swatch in Settings;
+   green is also the default. */
+:root, [data-board='green'] { --sq-light: #ebecd0; --sq-dark: #739552; }
+[data-board='brown'] { --sq-light: #f0d9b5; --sq-dark: #b58863; }
+[data-board='blue'] { --sq-light: #dee3e6; --sq-dark: #8ca2ad; }
+[data-board='gray'] { --sq-light: #d9d9d9; --sq-dark: #a1a1a1; }
+[data-board='purple'] { --sq-light: #e8e1ef; --sq-dark: #9a7fb3; }
 
 @theme inline {
   --color-bg: var(--bg);
@@ -105,10 +164,51 @@
   --color-accent-lo: var(--accent-lo);
   --color-danger: var(--danger);
   --color-warn: var(--warn);
+  --color-side-white: var(--side-white);
+  --color-side-white-fg: var(--side-white-fg);
+  --color-side-black: var(--side-black);
+  --color-side-black-fg: var(--side-white);
+  --color-eval-track: var(--eval-track);
+  --color-side-draw: var(--side-draw);
+  --color-line-strong: var(--line-strong);
+  --color-win-text: var(--win-text);
+  --color-accent-mark: var(--accent-mark);
+  --color-loss-text: var(--loss-text);
+  --color-danger-strong: var(--danger-strong);
+  --color-success-strong: var(--success-strong);
+  --color-promo: var(--promo-bg);
+  --color-promo-hover: var(--promo-hover);
   --font-sans: 'Geist Variable', ui-sans-serif, system-ui, 'PingFang SC', 'Hiragino Sans', 'Noto Sans CJK SC', 'Noto Sans JP', 'Microsoft YaHei', 'Yu Gothic UI', sans-serif;
   --font-mono: 'Geist Mono Variable', ui-monospace, monospace;
   --radius-ui: var(--radius);
   --radius-ui-lg: var(--radius-lg);
+  --font-weight-extrabold: var(--w-heavy);
+}
+
+/* Type scale (DESIGN.md > Typography): eight steps in rem, each with its line height.
+   It replaces Tailwind's default steps of the same names. */
+@theme {
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1.35;
+  --text-xs--letter-spacing: 0.01em;
+  --text-sm: 0.8125rem;
+  --text-sm--line-height: 1.4;
+  --text-sm--letter-spacing: 0.005em;
+  --text-ui: 0.875rem;
+  --text-ui--line-height: 1.4;
+  --text-base: 0.9375rem;
+  --text-base--line-height: 1.45;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.3;
+  --text-xl: 1.375rem;
+  --text-xl--line-height: 1.25;
+  --text-xl--letter-spacing: -0.01em;
+  --text-2xl: 1.75rem;
+  --text-2xl--line-height: 1.15;
+  --text-2xl--letter-spacing: -0.02em;
+  --text-display: 2.75rem;
+  --text-display--line-height: 1.05;
+  --text-display--letter-spacing: -0.025em;
 }
 
 html,
@@ -122,8 +222,9 @@ body {
   background: var(--bg);
   color: var(--text);
   font-family: var(--font-sans);
-  font-size: 15px;
+  font-size: var(--text-base);
   line-height: 1.45;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
   -webkit-tap-highlight-color: transparent;
   overscroll-behavior: none;
@@ -150,6 +251,157 @@ h1[tabindex='-1']:focus,
   scrollbar-color: var(--raise-2) transparent;
 }
 
+@layer base {
+  /* size classes set their own line height; a heading without one still gets a tight one */
+  h1,
+  h2,
+  h3 {
+    line-height: 1.2;
+    text-wrap: balance;
+    /* a long player or lesson name breaks instead of pushing the header wider */
+    overflow-wrap: anywhere;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  /* Tailwind resets buttons to the arrow cursor */
+  button:not(:disabled),
+  [role='button']:not([aria-disabled='true']),
+  summary {
+    cursor: pointer;
+    user-select: none;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+/* While the theme switches, every colour changes at once instead of fading one component at a time */
+:root.theme-switching *,
+:root.theme-switching *::before,
+:root.theme-switching *::after {
+  transition: none !important;
+}
+
+/* The one scroll container of every route. The bottom bar covers its last 56px on phones:
+   the padding keeps content above it and scroll-padding keeps focused controls out from under it. */
+.app-main {
+  scrollbar-gutter: stable;
+  padding-bottom: calc(var(--bottom-nav) + var(--inset-bottom));
+  scroll-padding-bottom: calc(var(--bottom-nav) + var(--inset-bottom) + 8px);
+}
+.app-main:focus {
+  outline: none;
+}
+@media (min-width: 1024px) {
+  .app-main {
+    padding-bottom: 0;
+    scroll-padding-bottom: 0;
+  }
+}
+
+/* Skip link: the first stop of Tab, shown only while it has focus */
+.skip-link {
+  position: fixed;
+  left: 12px;
+  top: calc(var(--inset-top) + 12px);
+  z-index: var(--z-toast);
+}
+.skip-link:not(:focus) {
+  width: 1px;
+  height: 1px;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+/* Navigation: the active item carries a 3px accent bar besides its weight and background */
+.nav-bar-mark {
+  position: relative;
+}
+.nav-bar-mark:is([aria-current='page'], [data-current])::before {
+  content: '';
+  position: absolute;
+  background: var(--accent);
+  border-radius: 999px;
+}
+.rail-item:is([aria-current='page'], [data-current])::before {
+  inset-block: 8px;
+  inset-inline-start: 0;
+  width: 3px;
+}
+.bar-item:is([aria-current='page'], [data-current])::before {
+  top: 0;
+  left: 50%;
+  width: 32px;
+  height: 3px;
+  margin-left: -16px;
+  border-radius: 0 0 999px 999px;
+}
+
+/* More sheet (mobile): a native modal dialog that slides up from the bottom edge */
+.nav-sheet {
+  margin: auto 0 0;
+  width: 100%;
+  max-width: 100%;
+  max-height: 85dvh;
+  padding: 0;
+  border: 0;
+  border-radius: 12px 12px 0 0;
+  background: var(--panel);
+  color: var(--text);
+  box-shadow: 0 12px 32px rgb(0 0 0 / 0.35);
+  overscroll-behavior: contain;
+  transition:
+    transform 150ms var(--ease-drawer),
+    opacity 150ms var(--ease-drawer);
+}
+.nav-sheet[open]:not([data-closing]) {
+  transition-duration: 220ms;
+  @starting-style {
+    transform: translateY(100%);
+  }
+}
+.nav-sheet[data-closing] {
+  transform: translateY(100%);
+}
+.nav-sheet::backdrop {
+  background: rgb(0 0 0 / 0.5);
+  transition: opacity 150ms var(--ease-out);
+}
+.nav-sheet[open]:not([data-closing])::backdrop {
+  transition-duration: 220ms;
+  @starting-style {
+    opacity: 0;
+  }
+}
+.nav-sheet[data-closing]::backdrop {
+  opacity: 0;
+}
+/* opened from the keyboard: no motion */
+.nav-sheet[data-instant],
+.nav-sheet[data-instant]::backdrop {
+  transition: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .nav-sheet {
+    transition-property: opacity;
+  }
+  .nav-sheet[open]:not([data-closing]) {
+    transition-duration: 150ms;
+    @starting-style {
+      transform: none;
+      opacity: 0;
+    }
+  }
+  .nav-sheet[data-closing] {
+    transform: none;
+    opacity: 0;
+  }
+}
+
 .tabular {
   font-variant-numeric: tabular-nums;
 }
@@ -170,10 +422,10 @@ h1[tabindex='-1']:focus,
   background: var(--raise);
   color: var(--text);
   box-shadow: 0 3px 0 0 var(--panel-2);
+  /* hover colours change at once; only the press moves */
   transition:
     transform 140ms var(--ease-out),
-    box-shadow 140ms var(--ease-out),
-    background-color 150ms ease;
+    box-shadow 140ms var(--ease-out);
   cursor: pointer;
   user-select: none;
 }
@@ -194,6 +446,14 @@ h1[tabindex='-1']:focus,
 .btn-primary:active:not(:disabled) {
   box-shadow: 0 2px 0 0 var(--accent-lo);
 }
+.btn-danger {
+  background: var(--danger-strong);
+  color: var(--on-accent);
+  box-shadow: 0 4px 0 0 color-mix(in oklch, var(--danger-strong) 62%, black);
+}
+.btn-danger:active:not(:disabled) {
+  box-shadow: 0 2px 0 0 color-mix(in oklch, var(--danger-strong) 62%, black);
+}
 .btn-lg {
   min-height: 3.5rem;
   font-size: 1.25rem;
@@ -205,8 +465,8 @@ h1[tabindex='-1']:focus,
   color: var(--text-2);
 }
 .btn-icon {
-  min-height: 2.5rem;
-  width: 2.5rem;
+  min-height: 2.75rem;
+  width: 2.75rem;
   padding: 0;
 }
 @media (hover: hover) and (pointer: fine) {
@@ -215,6 +475,9 @@ h1[tabindex='-1']:focus,
   }
   .btn-primary:hover:not(:disabled) {
     background: var(--accent-hi);
+  }
+  .btn-danger:hover:not(:disabled) {
+    background: color-mix(in oklch, var(--danger-strong) 90%, white);
   }
   .btn-ghost:hover:not(:disabled) {
     background: var(--raise);
@@ -228,17 +491,29 @@ h1[tabindex='-1']:focus,
   padding: 0 0.85rem;
   border-radius: var(--radius);
   background: var(--panel-2);
-  border: 1px solid var(--line);
+  border: 1px solid var(--line-strong);
   color: var(--text);
+  font-size: var(--text-base);
 }
 .field::placeholder {
   color: var(--text-3);
 }
 .field:focus {
-  outline: none;
   border-color: var(--accent);
 }
+.field:disabled {
+  opacity: 0.45;
+  background: var(--panel);
+  cursor: not-allowed;
+}
 
+}
+
+/* Phones: iOS zooms into any field under 16px. Unlayered, so it wins over size utilities on a field. */
+@media (max-width: 1023.98px) {
+  .field {
+    font-size: 1rem;
+  }
 }
 
 /* Board */
@@ -301,7 +576,8 @@ cg-board square.right {
 .cg-wrap coords {
   font-family: var(--font-sans);
   font-weight: 700;
-  font-size: clamp(8px, 1.6vmin, 12px);
+  /* one size on every board; never under 12px */
+  font-size: var(--text-xs);
 }
 .cg-wrap coords.ranks {
   left: 2px;
@@ -362,8 +638,8 @@ cg-board square.right {
   width: 100%;
   margin-inline: auto;
   /* keeps the bars and board on screen on short landscape tablets */
-  /* 72px of chrome plus the 64px bottom navigation shown below lg */
-  max-width: max(300px, calc(100dvh - 72px - 64px - var(--inset-top) - var(--inset-bottom) - var(--bars) * var(--bar)));
+  /* 72px of chrome plus the bottom navigation shown below lg */
+  max-width: max(300px, calc(100dvh - 72px - var(--bottom-nav) - var(--inset-top) - var(--inset-bottom) - var(--bars) * var(--bar)));
 }
 .bl-side {
   width: 100%;
@@ -376,7 +652,8 @@ cg-board square.right {
       360px,
       min(
         calc(100dvh - var(--inset-top) - 2 * var(--pad) - var(--bars) * var(--bar)),
-        calc(100vw - 168px - var(--side) - var(--gap) - 2 * var(--pad) - var(--evalw))
+        /* 12px: the scrollbar gutter <main> keeps */
+        calc(100vw - 168px - 12px - var(--side) - var(--gap) - 2 * var(--pad) - var(--evalw))
       )
     );
     display: grid;
@@ -417,10 +694,14 @@ cg-board square.right {
   place-items: center;
   color: #fff;
   font-weight: 800;
-  font-size: clamp(9px, 1.5vmin, 13px);
   box-shadow: 0 1px 3px rgb(0 0 0 / 0.45);
   pointer-events: none;
   z-index: 3;
+  /* the glyph follows the badge, and the badge follows the square */
+  container-type: inline-size;
+}
+.q-badge > * {
+  font-size: 45cqi;
 }
 
 /* Enter animation used for panels and dialogs */
@@ -455,6 +736,7 @@ cg-board square.right {
 @media (prefers-reduced-motion: reduce) {
   .enter,
   .pop {
+    transition-duration: 150ms;
     @starting-style {
       transform: none;
     }
@@ -463,7 +745,7 @@ cg-board square.right {
     animation: none;
   }
   .btn {
-    transition: background-color 150ms ease;
+    transition: none;
   }
 }
 
@@ -479,12 +761,16 @@ cg-board square.right {
   place-items: center;
   border-radius: 999px;
   color: #fff;
-  font-size: clamp(11px, 2.1vmin, 20px);
+  /* the glyph follows the badge, which is a share of the board */
+  container-type: inline-size;
   box-shadow:
     0 0 0 2px rgb(255 255 255 / 0.9),
     0 2px 5px rgb(0 0 0 / 0.4);
   pointer-events: none;
-  animation: outcome-in 380ms var(--ease-out) both;
+  animation: outcome-in 250ms var(--ease-out) both;
+}
+.outcome-mark > * {
+  font-size: 50cqi;
 }
 @keyframes outcome-in {
   from {
@@ -499,9 +785,14 @@ cg-board square.right {
     transform: translate(-50%, -50%) scale(1);
   }
 }
+@keyframes outcome-fade {
+  from {
+    opacity: 0;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   .outcome-mark {
-    animation: none;
+    animation: outcome-fade 150ms var(--ease-out) both;
   }
 }
 
@@ -514,13 +805,13 @@ cg-board square.right {
   bottom: 0;
   height: fit-content;
   margin-block: auto;
-  z-index: 30;
+  z-index: var(--z-sticky);
   max-width: calc(100% - 2px);
   padding: 5px 10px;
-  border-radius: 10px;
+  border-radius: var(--radius-lg);
   background: #fff;
   color: #22201d;
-  font-size: 13px;
+  font-size: var(--text-sm);
   font-weight: 600;
   line-height: 1.25;
   box-shadow: 0 3px 10px rgb(0 0 0 / 0.28);
@@ -584,16 +875,19 @@ cg-board square.right {
   }
 }
 
-/* Everything else that moves: inline transitions (eval bar, toggles), the speech bubble, pulses.
-   Colour fades stay short; movement is dropped. */
+/* Everything else that moves: inline transitions (eval bar, toggles), the speech bubble.
+   Transitions keep their colour and opacity fades and drop movement; each animation that moves
+   says above what it does instead (shake, vslide, outcome-mark, skeleton, nav-sheet). */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
     transition-property: color, background-color, border-color, opacity !important;
     scroll-behavior: auto !important;
+  }
+  .animate-bounce,
+  .animate-ping {
+    animation: none;
   }
 }
 
@@ -700,10 +994,23 @@ cg-board square.right {
   border-radius: 0;
   background: radial-gradient(transparent 0%, transparent 78%, rgba(20, 85, 0, 0.35) 80%);
 }
+/* variant boards: queued premoves and their destinations, in the standard board's premove blue */
+.vsq.premove::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(20, 30, 85, 0.35);
+}
+.vdest.premove {
+  background: rgba(20, 30, 85, 0.25);
+}
+.vdest.capture.premove {
+  background: radial-gradient(transparent 0%, transparent 78%, rgba(20, 30, 85, 0.25) 80%);
+}
 .vcoord {
   position: absolute;
   z-index: 1;
-  font-size: 10px;
+  font-size: var(--text-xs);
   font-weight: 700;
   line-height: 1;
   pointer-events: none;

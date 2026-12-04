@@ -1,26 +1,60 @@
-import { useState } from 'react'
-import { useTranslation } from 'react-i18next'
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { Link, useLocation } from 'react-router-dom'
+import { Trans, useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { CloudArrowUp, SignOut, GoogleLogo, EnvelopeSimple, DownloadSimple, UploadSimple, ArrowsClockwise } from '@phosphor-icons/react'
-import { PageHeader, Panel, Skeleton, SkeletonText, toast, timeAgo } from '../../ui/kit'
+import {
+  ArrowsClockwise,
+  CaretRight,
+  CircleNotch,
+  DownloadSimple,
+  EnvelopeSimple,
+  Fire,
+  GoogleLogo,
+  SignOut,
+  Trophy,
+  UploadSimple,
+  WarningCircle,
+} from '@phosphor-icons/react'
+import { EmptyState, LinkRow, PageHeader, Panel, Skeleton, SkeletonText, TimeAgo, toast, timeAgo } from '../../ui/kit'
 import { db, kvGet } from '../../db/db'
+import { botGames } from '../../db/games'
 import { getPuzzleRating } from '../puzzles/puzzlesData'
-import { BOTS, botName } from '../play/bots'
+import { BOTS, botName, resolveBot, type Bot } from '../play/bots'
 import { BotAvatar } from '../play/BotAvatar'
+import { Avatar } from '../../board/PlayerBar'
+import { cloneBot } from '../clone/clone'
+import { useLeague } from '../league/store'
+import { isProvisional } from '../league/league'
+import { goalProgress } from '../goals/progress'
 import { RatingChart } from './RatingChart'
 import { useSettings } from '../../settings'
 import { exportBackup, importBackup, signInWithEmail, signInWithGoogle, signOut, syncConfigured, syncNow, useSync } from '../../sync/sync'
 import { saveTextFile } from '../../ui/files'
 import { fmtDecimal, localDay } from '../../i18n/format'
-import { PieceIcon } from '../../board/QualityIcon'
-import { gameOutcome, gameSpeed, SPEEDS, type Outcome } from './gameFilter'
+import { PieceIcon } from '../../board/PieceIcon'
+import { addOutcome, emptyWdl, gameOutcome, gameSpeed, outcomeScore, SPEEDS, userAccuracy, wdlGames, type Wdl } from './gameFilter'
 
-type Wdl = Record<Outcome, number>
-const wdl = (): Wdl => ({ win: 0, draw: 0, loss: 0 })
+/** The one sign for "no figure yet", everywhere on the page. */
+const NONE = '–'
+
+/** A row of "Against bots": a built-in bot, a clone, or every league rival together. */
+type VsRow = Wdl & { key: string; kind: 'bot' | 'clone' | 'league'; bot?: Bot; name: string; rank: number }
+
+/** Locale-aware integers and percentages (ratings are written without a thousands separator). */
+function useNumbers(lang: string) {
+  return useMemo(() => {
+    const int = new Intl.NumberFormat(lang, { maximumFractionDigits: 0, useGrouping: false })
+    const pct = new Intl.NumberFormat(lang, { style: 'percent', minimumFractionDigits: 1, maximumFractionDigits: 1 })
+    return { int: (n: number) => int.format(n), pct: (n: number) => pct.format(n / 100) }
+  }, [lang])
+}
 
 export default function Profile() {
   const { t } = useTranslation()
   const lang = useSettings((s) => s.lang)
+  const fmt = useNumbers(lang)
+  const league = useLeague()
+  const streak = useLiveQuery(async () => goalProgress(await db.puzzleAttempts.toArray(), await botGames()).streak, [])
   const data = useLiveQuery(async () => {
     // rows are streamed with each() and reduced to a few numbers, so the PGNs and
     // reviews of every game are never held in memory at once
@@ -35,9 +69,11 @@ export default function Profile() {
     let gamesPlayed = 0
     let accSum = 0
     let accN = 0
-    const botResults = new Map<string, { w: number; d: number; l: number }>()
+    const botResults = new Map<string, Wdl>()
+    // the opponent's name as the game recorded it, for clones deleted since
+    const botNames = new Map<string, string>()
     // the user's results overall, by colour and by speed
-    const results = { all: wdl(), w: wdl(), b: wdl(), ...Object.fromEntries(SPEEDS.map((sp) => [sp, wdl()])) } as Record<string, Wdl>
+    const results = { all: emptyWdl(), w: emptyWdl(), b: emptyWdl(), ...Object.fromEntries(SPEEDS.map((sp) => [sp, emptyWdl()])) } as Record<string, Wdl>
     // results by opening (family name before the colon), for games where we know the user's side
     const byOpening = new Map<string, { n: number; points: number; accSum: number; accN: number; color: 'w' | 'b' }>()
     const gamesDone = db.games.each((g) => {
@@ -46,39 +82,63 @@ export default function Profile() {
       // imported games of other players have no side and are not the user's; two-player games on this device are
       if (uc || g.source === 'local') gamesPlayed++
       if (!uc) return
-      const acc = g.review ? (uc === 'w' ? g.review.accuracy.white : g.review.accuracy.black) : null
+      const acc = userAccuracy(g)
       if (acc !== null) {
         accSum += acc
         accN++
       }
       const outcome = gameOutcome(g)
       if (!outcome) return
-      results.all[outcome]++
-      results[uc][outcome]++
+      addOutcome(results.all, outcome)
+      addOutcome(results[uc], outcome)
+      // the per-speed and per-bot tables are about standard chess; variant games count only in the totals
+      if (g.variant) return
       const speed = gameSpeed(g.timeControl)
-      if (speed) results[speed][outcome]++
+      if (speed) addOutcome(results[speed], outcome)
       if (g.botId) {
-        const r = botResults.get(g.botId) ?? { w: 0, d: 0, l: 0 }
-        r[outcome === 'win' ? 'w' : outcome === 'draw' ? 'd' : 'l']++
-        botResults.set(g.botId, r)
+        botResults.set(g.botId, addOutcome(botResults.get(g.botId) ?? emptyWdl(), outcome))
+        botNames.set(g.botId, uc === 'w' ? g.black : g.white)
       }
       if (!g.opening) return
       // "B20 Sicilian Defense: …" and "B27 Sicilian Defense" are one family: the ECO code goes too
       const key = `${uc}|${g.opening.split(':')[0].replace(/^[A-E]\d\d\s+/, '').trim()}`
       const row = byOpening.get(key) ?? { n: 0, points: 0, accSum: 0, accN: 0, color: uc }
       row.n++
-      row.points += outcome === 'win' ? 1 : outcome === 'draw' ? 0.5 : 0
+      row.points += outcomeScore(outcome)
       if (acc !== null) {
         row.accSum += acc
         row.accN++
       }
       byOpening.set(key, row)
     })
-    const [rating, rush] = await Promise.all([getPuzzleRating(), kvGet<Record<string, number>>('rushBest', {}), attemptsDone, gamesDone])
-    const vsBots = BOTS.flatMap((b) => {
-      const r = botResults.get(b.id)
-      return r ? [{ bot: b, ...r }] : []
-    })
+    const [rating, rush, , , cloneRows] = await Promise.all([
+      getPuzzleRating(),
+      kvGet<Record<string, number>>('rushBest', {}),
+      attemptsDone,
+      gamesDone,
+      db.clones.toArray(),
+    ])
+    // every opponent with a botId, resolved as the game screen does: built-in bots in their usual order,
+    // then clones, then the league's rivals in one row (each rival is met a few times at most)
+    const clones = new Map(cloneRows.map((c) => [c.id, c]))
+    const order = new Map(BOTS.map((b, i) => [b.id, i]))
+    const rivals = emptyWdl()
+    const vsBots: VsRow[] = []
+    for (const [id, r] of botResults) {
+      const ref = resolveBot(id)
+      if (ref?.kind === 'rival') {
+        rivals.w += r.w
+        rivals.d += r.d
+        rivals.l += r.l
+      } else if (ref?.kind === 'builtin') {
+        vsBots.push({ ...r, key: id, kind: 'bot', bot: ref.bot, name: ref.bot.name, rank: order.get(id) ?? BOTS.length })
+      } else {
+        const c = ref?.kind === 'clone' ? clones.get(ref.cloneId) : undefined
+        vsBots.push({ ...r, key: id, kind: 'clone', bot: c ? cloneBot(c, '') : undefined, name: c?.name ?? botNames.get(id) ?? id, rank: BOTS.length })
+      }
+    }
+    vsBots.sort((a, b) => a.rank - b.rank || a.name.localeCompare(b.name))
+    if (wdlGames(rivals)) vsBots.push({ ...rivals, key: 'league', kind: 'league', name: '', rank: BOTS.length + 1 })
     const openings = [...byOpening.entries()]
       .map(([key, r]) => ({ name: key.slice(2), n: r.n, color: r.color, score: (r.points / r.n) * 100, avgAcc: r.accN ? r.accSum / r.accN : null }))
       .sort((a, b) => b.n - a.n)
@@ -88,6 +148,7 @@ export default function Profile() {
       solved: solvedIds.size,
       gamesPlayed,
       avgAcc: accN ? accSum / accN : null,
+      reviewed: accN,
       // the Puzzle Streak record shares the rushBest row but isn't a Rush score
       rushBest: Math.max(0, ...Object.entries(rush).flatMap(([k, v]) => (k === 'streak' ? [] : [v]))),
       history,
@@ -97,120 +158,278 @@ export default function Profile() {
     }
   }, [])
 
+  // Settings links here to the backup panel: bring it into view once the stats above it are laid out
+  const { hash } = useLocation()
+  const loaded = data !== undefined
+  useEffect(() => {
+    if (hash !== '#backup' || !loaded) return
+    const el = document.getElementById('backup')
+    el?.scrollIntoView({ block: 'start' })
+    el?.querySelector<HTMLElement>('h2')?.focus({ preventScroll: true })
+  }, [hash, loaded])
+
+  const leagueValue =
+    league === undefined ? undefined : league ? `${fmt.int(league.rating.rating)}${isProvisional(league.rating) ? '?' : ''}` : NONE
+  const leagueSub = league === null ? t('profile.leagueNone') : league && isProvisional(league.rating) ? t('league.provisional') : undefined
+  const hasResults = !!data && wdlGames(data.results.all) > 0
+
   return (
     <div className="mx-auto max-w-4xl pb-8">
       <PageHeader title={t('profile.title')} />
       <div className="grid gap-4 px-4 lg:px-6">
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-5">
-          <Stat label={t('profile.puzzleRating')} value={data?.rating} />
-          <Stat label={t('profile.puzzlesSolved')} value={data?.solved} />
-          <Stat label={t('profile.gamesPlayed')} value={data?.gamesPlayed} />
-          <Stat label={t('profile.avgAccuracy')} value={data?.avgAcc != null ? `${fmtDecimal(data.avgAcc)}%` : '-'} />
-          <Stat label={t('profile.rushBest')} value={data?.rushBest} />
-        </div>
+        <Panel className="grid grid-cols-2 divide-x divide-line overflow-hidden">
+          <RatingBlock to="/puzzles" label={t('profile.puzzleRating')} value={data ? fmt.int(data.rating) : undefined} />
+          <RatingBlock to="/league" label={t('profile.leagueRating')} value={leagueValue} sub={leagueSub} />
+        </Panel>
 
         <Panel className="p-4">
-          <h2 className="mb-3 font-extrabold">{t('profile.ratingHistory')}</h2>
+          <dl className="grid grid-cols-2 gap-x-4 gap-y-4 sm:grid-cols-4">
+            <Stat label={t('profile.puzzlesSolved')} value={data && fmt.int(data.solved)} />
+            <Stat label={t('profile.gamesPlayed')} value={data && fmt.int(data.gamesPlayed)} />
+            <Stat
+              label={t('profile.avgAccuracy')}
+              value={data && (data.avgAcc != null ? fmt.pct(data.avgAcc) : NONE)}
+              sub={data && data.reviewed > 0 ? t('profile.accuracyBasis', { count: data.reviewed }) : undefined}
+            />
+            <Stat label={t('profile.rushBest')} value={data && fmt.int(data.rushBest)} />
+          </dl>
+        </Panel>
+
+        <LinkRow
+          to="/goals"
+          size="compact"
+          icon={<Fire size={20} weight="fill" className="shrink-0 text-fg-3" aria-hidden />}
+          title={t('goals.title')}
+          sub={streak === undefined ? undefined : t('goals.streak', { count: streak })}
+        />
+
+        <Panel className="p-4">
+          <h2 className="mb-3 font-extrabold">{t('profile.puzzleRatingHistory')}</h2>
           {!data ? (
-            <Skeleton className="h-40 rounded" />
+            <Skeleton className="h-40 rounded-ui" />
           ) : data.history.length > 1 ? (
-            <RatingChart points={data.history} lang={lang} />
+            <RatingChart points={data.history} lang={lang} label={t('profile.puzzleRating')} />
           ) : (
-            <p className="text-[14px] text-fg-3">{t('profile.noData')}</p>
+            <EmptyState className="p-0" text={t('profile.chartEmpty')}>
+              <Link to="/puzzles/rated" className="btn">
+                {t('profile.chartEmptyAction')}
+              </Link>
+            </EmptyState>
           )}
         </Panel>
 
-        {data && data.results.all.win + data.results.all.draw + data.results.all.loss > 0 && (
+        {data && !hasResults && (
+          <Panel>
+            <EmptyState text={t('profile.noGames')}>
+              <Link to="/play" className="btn btn-primary">
+                {t('home.playBot')}
+              </Link>
+            </EmptyState>
+          </Panel>
+        )}
+
+        {data && hasResults && (
           <Panel className="overflow-hidden">
             <h2 className="border-b border-line px-4 py-3 font-extrabold">{t('profile.results')}</h2>
-            <ul className="divide-y divide-line">
-              {(['all', 'w', 'b', ...SPEEDS] as const).map((k) => (
-                <ResultRow
-                  key={k}
-                  label={k === 'all' ? t('profile.overall') : k === 'w' ? t('profile.withWhite') : k === 'b' ? t('profile.withBlack') : t(`games.${k}`)}
-                  r={data.results[k]}
-                />
-              ))}
-            </ul>
+            <table className="w-full text-ui">
+              <thead>
+                <tr className="text-left text-xs font-bold text-fg-3">
+                  <td className="w-full py-2 pl-4 sm:w-auto" />
+                  <ColHead>{t('profile.colGames')}</ColHead>
+                  <td className="hidden w-full sm:table-cell" aria-hidden />
+                  <WdlHeads />
+                </tr>
+              </thead>
+              <tbody>
+                {(['all', 'w', 'b', ...SPEEDS] as const).map((k) => (
+                  <ResultRow
+                    key={k}
+                    label={k === 'all' ? t('profile.overall') : k === 'w' ? t('profile.withWhite') : k === 'b' ? t('profile.withBlack') : t(`games.${k}`)}
+                    r={data.results[k]}
+                    int={fmt.int}
+                  />
+                ))}
+              </tbody>
+            </table>
           </Panel>
         )}
 
         {data && data.vsBots.length > 0 && (
           <Panel className="overflow-hidden">
             <h2 className="border-b border-line px-4 py-3 font-extrabold">{t('profile.vsBots')}</h2>
-            <ul className="divide-y divide-line">
-              {data.vsBots.map((r) => (
-                <li key={r.bot.id} className="flex items-center gap-3 px-4 py-2.5">
-                  <BotAvatar bot={r.bot} size={32} />
-                  <span className="flex-1 font-semibold">
-                    {botName(r.bot, lang)} <span className="tabular font-normal text-fg-3">{r.bot.elo}</span>
-                  </span>
-                  <span className="tabular text-[14px]">
-                    <b className="text-accent">{r.w}</b> / <span className="text-fg-2">{r.d}</span> / <b className="text-danger">{r.l}</b>
-                  </span>
-                </li>
-              ))}
-            </ul>
+            <table className="w-full text-ui">
+              <thead>
+                <tr className="text-left text-xs font-bold text-fg-3">
+                  <td className="w-full py-2 pl-4" />
+                  <WdlHeads />
+                </tr>
+              </thead>
+              <tbody>
+                {data.vsBots.map((r) => (
+                  <tr key={r.key} className="border-t border-line">
+                    <th scope="row" className="py-2 pl-4 text-left font-semibold">
+                      <span className="flex items-center gap-3">
+                        <VsAvatar row={r} />
+                        <span className="min-w-0 [overflow-wrap:anywhere]">
+                          {r.kind === 'league' ? t('profile.leagueRivals') : r.bot && r.kind === 'bot' ? botName(r.bot, lang) : r.name}
+                          {r.bot && <span className="tabular ml-1.5 font-normal text-fg-3">{fmt.int(r.bot.elo)}</span>}
+                        </span>
+                      </span>
+                    </th>
+                    <WdlCells r={r} int={fmt.int} />
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </Panel>
         )}
 
         {data && data.openings.length > 0 && (
           <Panel className="overflow-hidden">
             <h2 className="border-b border-line px-4 py-3 font-extrabold">{t('profile.byOpening')}</h2>
-            <ul className="divide-y divide-line">
-              {data.openings.map((o) => (
-                <li key={o.color + o.name} className="flex items-center gap-3 px-4 py-2.5">
-                  <PieceIcon piece="k" color={o.color} size={22} />
-                  <span className="min-w-0 flex-1 truncate font-semibold">{o.name}</span>
-                  <span className="tabular w-12 text-right text-[13px] text-fg-3">{t('profile.gamesShort', { count: o.n })}</span>
-                  <span className={`tabular w-14 text-right font-bold ${o.score >= 50 ? 'text-accent' : 'text-danger'}`}>{Math.round(o.score)}%</span>
-                  <span className="tabular hidden w-16 text-right text-[13px] text-fg-2 sm:block">{o.avgAcc !== null ? fmtDecimal(o.avgAcc) : '–'}</span>
-                </li>
-              ))}
-            </ul>
+            <table className="w-full text-ui">
+              <thead>
+                <tr className="text-left text-xs font-bold text-fg-3">
+                  <td className="w-full py-2 pl-4" />
+                  <ColHead>{t('profile.colGames')}</ColHead>
+                  <ColHead>{t('profile.colScore')}</ColHead>
+                  <ColHead last>{t('profile.colAccuracy')}</ColHead>
+                </tr>
+              </thead>
+              <tbody>
+                {data.openings.map((o) => (
+                  <tr key={o.color + o.name} className="border-t border-line">
+                    <th scope="row" className="py-2.5 pl-4 text-left font-semibold">
+                      <span className="flex items-center gap-3">
+                        <PieceIcon piece="k" color={o.color} size={22} />
+                        <span className="min-w-0 [overflow-wrap:anywhere]">{o.name}</span>
+                      </span>
+                    </th>
+                    <td className="tabular px-2 text-right text-fg-2">{fmt.int(o.n)}</td>
+                    <td className="tabular px-2 text-right font-bold">{fmt.int(o.score)}</td>
+                    <td className="tabular pr-4 pl-2 text-right text-fg-2">{o.avgAcc !== null ? fmtDecimal(o.avgAcc) : NONE}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </Panel>
         )}
 
-        <SyncPanel lang={lang} />
+        {/* without a Supabase project there is nothing the player can set up here, so the panel is left out */}
+        {syncConfigured && <SyncPanel lang={lang} />}
         <BackupPanel />
       </div>
     </div>
   )
 }
 
-/** One line of the results table: games, a won/drawn/lost bar and the three counts. Empty speeds are skipped. */
-function ResultRow({ label, r }: { label: string; r: Wdl }) {
-  const { t } = useTranslation()
-  const n = r.win + r.draw + r.loss
-  if (!n) return null
-  const pct = (x: number) => `${(x / n) * 100}%`
+/** One of the two ratings: the big number, its name, and the screen where it moves. */
+function RatingBlock({ to, label, value, sub }: { to: string; label: string; value: string | undefined; sub?: string }) {
   return (
-    <li className="flex items-center gap-3 px-4 py-2.5">
-      <span className="w-28 shrink-0 truncate font-semibold sm:w-32">{label}</span>
-      <span className="tabular w-12 shrink-0 text-right text-[13px] text-fg-3">{t('profile.gamesShort', { count: n })}</span>
-      <span
-        className="flex h-2 min-w-0 flex-1 overflow-hidden rounded-full bg-raise"
-        role="img"
-        aria-label={`${t('profile.won')} ${r.win}, ${t('profile.drawn')} ${r.draw}, ${t('profile.lost')} ${r.loss}`}
-      >
-        <span className="bg-accent" style={{ width: pct(r.win) }} />
-        <span className="bg-fg-3" style={{ width: pct(r.draw) }} />
-        <span className="bg-danger" style={{ width: pct(r.loss) }} />
+    <Link to={to} className="group relative block p-4 hover:bg-raise">
+      <span className="flex items-center justify-between gap-2 text-sm font-bold text-fg-3">
+        {label}
+        <CaretRight size={18} className="shrink-0" aria-hidden />
       </span>
-      <span className="tabular w-24 shrink-0 text-right text-[14px]" aria-hidden>
-        <b className="text-accent">{r.win}</b> / <span className="text-fg-2">{r.draw}</span> / <b className="text-danger">{r.loss}</b>
-      </span>
-    </li>
+      <span className="tabular mt-1 block text-display leading-none font-extrabold">{value ?? <SkeletonText width="3ch" />}</span>
+      {sub && <span className="mt-2 block text-sm text-fg-2 text-pretty">{sub}</span>}
+    </Link>
   )
 }
 
-function Stat({ label, value }: { label: string; value: number | string | undefined }) {
+function Stat({ label, value, sub }: { label: string; value: string | undefined; sub?: string }) {
   return (
-    <Panel className="p-4">
-      <div className="text-[12px] font-bold text-fg-3">{label}</div>
-      <div className="tabular mt-1 text-[26px] font-extrabold leading-none">{value ?? <SkeletonText width="2.5ch" />}</div>
-    </Panel>
+    <div>
+      <dt className="text-sm text-fg-3">{label}</dt>
+      <dd className="tabular mt-0.5 text-xl leading-tight font-bold">{value ?? <SkeletonText width="2.5ch" />}</dd>
+      {sub && <dd className="text-xs text-fg-3">{sub}</dd>}
+    </div>
   )
+}
+
+function ColHead({ children, last = false }: { children: ReactNode; last?: boolean }) {
+  return (
+    <th scope="col" className={`py-2 text-right align-bottom whitespace-nowrap ${last ? 'pr-4 pl-2' : 'px-2'}`}>
+      {children}
+    </th>
+  )
+}
+
+/** Won, drawn and lost headings; the swatch ties each word to its segment of the result bars. */
+function WdlHeads() {
+  const { t } = useTranslation()
+  return (
+    <>
+      <ColHead>
+        <Swatch className="bg-win-text" /> {t('profile.won')}
+      </ColHead>
+      <ColHead>
+        <Swatch className="bg-side-draw" /> {t('profile.drawn')}
+      </ColHead>
+      <ColHead last>
+        <Swatch className="bg-loss-text" /> {t('profile.lost')}
+      </ColHead>
+    </>
+  )
+}
+
+const Swatch = ({ className }: { className: string }) => <span className={`inline-block h-2 w-2 rounded-full align-middle ${className}`} aria-hidden />
+
+function WdlCells({ r, int }: { r: Wdl; int: (n: number) => string }) {
+  return (
+    <>
+      <td className="tabular px-2 text-right font-bold text-win-text">{int(r.w)}</td>
+      <td className="tabular px-2 text-right text-fg-2">{int(r.d)}</td>
+      <td className="tabular pr-4 pl-2 text-right font-bold text-loss-text">{int(r.l)}</td>
+    </>
+  )
+}
+
+/** Won, drawn and lost as one bar, with a gap between segments so they part without colour. The table gives the figures. */
+function WdlBar({ r }: { r: Wdl }) {
+  return (
+    <span className="flex h-2 w-full gap-0.5" aria-hidden>
+      {r.w > 0 && <span className="rounded-full bg-win-text" style={{ flex: `${r.w} 0 0` }} />}
+      {r.d > 0 && <span className="rounded-full bg-side-draw" style={{ flex: `${r.d} 0 0` }} />}
+      {r.l > 0 && <span className="rounded-full bg-loss-text" style={{ flex: `${r.l} 0 0` }} />}
+    </span>
+  )
+}
+
+/** One line of the results table. On a phone the bar takes a line of its own, at full width. Empty speeds are skipped. */
+function ResultRow({ label, r, int }: { label: string; r: Wdl; int: (n: number) => string }) {
+  const n = wdlGames(r)
+  if (!n) return null
+  return (
+    <>
+      <tr className="border-t border-line">
+        <th scope="row" className="pt-2.5 pb-1 pl-4 text-left font-semibold whitespace-nowrap sm:pb-2.5">
+          {label}
+        </th>
+        <td className="tabular px-2 text-right text-fg-2">{int(n)}</td>
+        <td className="hidden px-2 sm:table-cell">
+          <WdlBar r={r} />
+        </td>
+        <WdlCells r={r} int={int} />
+      </tr>
+      <tr className="sm:hidden" aria-hidden>
+        <td colSpan={5} className="px-4 pb-2.5">
+          <WdlBar r={r} />
+        </td>
+      </tr>
+    </>
+  )
+}
+
+function VsAvatar({ row }: { row: VsRow }) {
+  if (row.bot) return <BotAvatar bot={row.bot} size={32} />
+  if (row.kind === 'league')
+    return (
+      <span className="grid h-8 w-8 shrink-0 place-items-center rounded-ui bg-raise text-fg-2" aria-hidden>
+        <Trophy size={18} weight="bold" />
+      </span>
+    )
+  return <Avatar label={row.name} size={32} />
 }
 
 function SyncPanel({ lang }: { lang: string }) {
@@ -218,22 +437,21 @@ function SyncPanel({ lang }: { lang: string }) {
   const { user, syncing, lastSync, error } = useSync()
   const [email, setEmail] = useState('')
   const [sent, setSent] = useState(false)
+  const [sending, setSending] = useState(false)
 
   return (
     <Panel className="p-4">
-      <h2 className="mb-2 flex items-center gap-2 font-extrabold">
-        <CloudArrowUp size={22} weight="bold" /> {t('profile.sync')}
-      </h2>
-      {!syncConfigured ? (
-        <p className="text-[14px] text-fg-3">{t('profile.syncOff')}</p>
-      ) : user ? (
+      <h2 className="mb-2 font-extrabold">{t('profile.sync')}</h2>
+      {user ? (
         <div className="grid gap-3">
-          <p className="text-[14px] text-fg-2">{t('profile.signedAs', { email: user.email })}</p>
-          <p className="text-[13px] text-fg-3">{t('profile.lastSync', { when: lastSync ? timeAgo(lastSync, lang) : t('profile.never') })}</p>
-          {error && <p className="text-[13px] font-semibold text-danger">{error}</p>}
+          <p className="text-ui text-fg-2 [overflow-wrap:anywhere]">{t('profile.signedAs', { email: user.email })}</p>
+          <p className="text-sm text-fg-3">
+            <Trans i18nKey="profile.lastSync" values={{ when: lastSync ? timeAgo(lastSync, lang) : t('profile.never') }} components={{ time: lastSync ? <TimeAgo ts={lastSync} lang={lang} /> : <span /> }} />
+          </p>
+          {error && <p className="text-sm font-semibold text-danger">{error}</p>}
           <div className="flex flex-wrap gap-2">
             <button className="btn btn-primary" onClick={() => void syncNow()} disabled={syncing}>
-              <ArrowsClockwise size={18} weight="bold" className={syncing ? 'animate-spin' : ''} /> {t('profile.syncNow')}
+              <ArrowsClockwise size={18} weight="bold" className={syncing ? 'animate-spin motion-reduce:animate-none' : ''} /> {t('profile.syncNow')}
             </button>
             <button className="btn" onClick={() => void signOut()}>
               <SignOut size={18} weight="bold" /> {t('profile.signOut')}
@@ -246,24 +464,47 @@ function SyncPanel({ lang }: { lang: string }) {
             className="grid gap-2"
             onSubmit={async (e) => {
               e.preventDefault()
+              // one request per tap: a second tap while the first is on its way would send a second email
+              if (sending) return
+              setSending(true)
               try {
                 await signInWithEmail(email)
                 setSent(true)
               } catch (err) {
                 toast(err instanceof Error ? err.message : t('common.error'), 'error')
+              } finally {
+                setSending(false)
               }
             }}
           >
-            <label htmlFor="sync-email" className="text-[13px] font-bold text-fg-3">
+            <label htmlFor="sync-email" className="text-sm font-bold text-fg-3">
               {t('profile.email')}
             </label>
-            <div className="flex gap-2">
-              <input id="sync-email" type="email" required className="field" value={email} onChange={(e) => setEmail(e.target.value)} />
-              <button className="btn btn-primary">
-                <EnvelopeSimple size={18} weight="bold" /> <span className="hidden sm:inline">{t('profile.sendLink')}</span>
+            <div className="flex flex-wrap gap-2">
+              <input
+                id="sync-email"
+                type="email"
+                autoComplete="email"
+                inputMode="email"
+                required
+                className="field min-w-0 flex-1 basis-56"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+              />
+              <button className="btn btn-primary" disabled={sending} aria-busy={sending}>
+                {sending ? (
+                  <CircleNotch size={18} weight="bold" className="animate-spin motion-reduce:animate-none" />
+                ) : (
+                  <EnvelopeSimple size={18} weight="bold" />
+                )}{' '}
+                {sending ? t('profile.sending') : t('profile.sendLink')}
               </button>
             </div>
-            {sent && <p className="text-[13px] text-accent">{t('profile.linkSent')}</p>}
+            {sent && (
+              <p className="text-sm text-fg-2" role="status">
+                {t('profile.linkSent')}
+              </p>
+            )}
           </form>
           <button className="btn" onClick={() => void signInWithGoogle().catch((e) => toast(String(e.message ?? e), 'error'))}>
             <GoogleLogo size={18} weight="bold" /> {t('profile.google')}
@@ -276,40 +517,67 @@ function SyncPanel({ lang }: { lang: string }) {
 
 function BackupPanel() {
   const { t } = useTranslation()
+  const file = useRef<HTMLInputElement>(null)
+  // a failed export or restore stays on screen, with its cause, until the next attempt
+  const [error, setError] = useState<string | null>(null)
   const download = async () => {
+    setError(null)
     try {
       await saveTextFile(`open-chess-${localDay()}.json`, await exportBackup(), 'application/json')
     } catch {
       // saveTextFile already ignores the share sheet being closed
-      toast(t('common.error'), 'error')
+      setError(t('profile.exportError'))
+    }
+  }
+  const restore = async (f: File) => {
+    setError(null)
+    try {
+      await importBackup(await f.text())
+      toast(t('profile.restored'), 'success')
+    } catch (e) {
+      // importBackup checks the whole file before writing, so a bad file leaves everything as it was
+      const msg = e instanceof Error ? e.message : ''
+      setError(
+        e instanceof SyntaxError || msg === 'not an Open Chess backup'
+          ? t('profile.backupNotOurs')
+          : msg.startsWith('bad ')
+            ? t('profile.backupDamaged')
+            : t('profile.backupReadError'),
+      )
     }
   }
   return (
     <Panel className="p-4">
-      <h2 className="mb-3 font-extrabold">{t('profile.backup')}</h2>
-      <div className="flex flex-wrap gap-2">
-        <button className="btn" onClick={() => void download()}>
-          <DownloadSimple size={18} weight="bold" /> {t('profile.export')}
-        </button>
-        <label className="btn cursor-pointer">
-          <UploadSimple size={18} weight="bold" /> {t('profile.importBackup')}
+      <div id="backup" className="scroll-mt-4">
+        <h2 className="mb-3 font-extrabold outline-none" tabIndex={-1}>
+          {t('profile.backup')}
+        </h2>
+        <div className="flex flex-wrap gap-2">
+          <button className="btn" onClick={() => void download()}>
+            <DownloadSimple size={18} weight="bold" /> {t('profile.export')}
+          </button>
+          {/* a real button, so the focus ring shows; it opens the hidden file input */}
+          <button className="btn" onClick={() => file.current?.click()}>
+            <UploadSimple size={18} weight="bold" /> {t('profile.importBackup')}
+          </button>
           <input
+            ref={file}
             type="file"
             accept="application/json,.json"
-            className="sr-only"
-            onChange={async (e) => {
+            hidden
+            onChange={(e) => {
               const f = e.target.files?.[0]
-              if (!f) return
-              try {
-                await importBackup(await f.text())
-                toast(t('profile.restored'), 'success')
-              } catch {
-                toast(t('common.error'), 'error')
-              }
               e.target.value = ''
+              if (f) void restore(f)
             }}
           />
-        </label>
+        </div>
+        {error && (
+          <p role="alert" className="mt-3 flex items-start gap-2 text-sm font-semibold text-danger">
+            <WarningCircle size={18} weight="bold" className="mt-px shrink-0" aria-hidden />
+            {error}
+          </p>
+        )}
       </div>
     </Panel>
   )

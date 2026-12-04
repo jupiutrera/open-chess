@@ -16,6 +16,25 @@ export interface RemoteGame {
   url?: string
 }
 
+/** The username last fetched from a site, kept so the import and the clone screens can offer it again. */
+const userKey = (source: RemoteGame['source']) => `oc-user-${source}`
+
+export function rememberedUser(source: RemoteGame['source']): string {
+  try {
+    return localStorage.getItem(userKey(source)) ?? ''
+  } catch {
+    return ''
+  }
+}
+
+export function rememberUser(source: RemoteGame['source'], user: string) {
+  try {
+    localStorage.setItem(userKey(source), user)
+  } catch {
+    // private mode: the name just isn't offered next time
+  }
+}
+
 export class NotFoundError extends Error {}
 /** The site asked us to slow down (HTTP 429); Lichess wants a full minute before retrying. */
 export class RateLimitError extends Error {}

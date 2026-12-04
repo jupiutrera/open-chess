@@ -2,6 +2,7 @@ import { useRef, useState } from 'react'
 import { Chess, type Move, type PieceSymbol, type Square } from 'chess.js'
 import type { Engine } from '../../engine/engine'
 import { START_FEN, playUci, uciOf } from '../../chess/util'
+import { PIECE_VALUE } from '../../chess/pieces'
 import { budgetMs, engineHistory, playAtElo, rankMoves, type Bot, type BotClock, type GameHistory, type RankedMove } from './bots'
 import { timeControl } from './timeControl'
 
@@ -252,8 +253,6 @@ export function pickGrudge(fen: string, moves: RankedMove[], piece: PieceSymbol)
   })
   return hunt ?? moves[0]
 }
-
-const PIECE_VALUE: Record<string, number> = { p: 1, n: 3, b: 3, r: 5, q: 9 }
 
 /** The captures that take the most valuable piece on offer. */
 export function greediestCaptures(fen: string): string[] {

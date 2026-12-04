@@ -1,19 +1,18 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Navigate, useNavigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { X, Lightning, Fire, Trophy, Eye, ArrowCounterClockwise, MagnifyingGlass, CaretLeft, CaretRight, SkipForward } from '@phosphor-icons/react'
-import { Chess } from 'chess.js'
+import { X, Lightning, Fire, Trophy, CaretLeft, CaretRight, SkipForward } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel, Skeleton } from '../../ui/kit'
-import { getPuzzleRating, runPuzzle, rushPuzzle, recordAttempt, type Puzzle } from './puzzlesData'
+import { getPuzzleRating, runPuzzle, rushPuzzle, recordAttempt, themeList, type Puzzle } from './puzzlesData'
 import { streakTarget } from './streak'
 import { usePuzzle } from './usePuzzle'
-import { StatusBlock } from './PuzzleRated'
+import { PuzzleStatus } from './TrainerStatus'
+import { ActionGrid, AnalyzeButton, PuzzleBoard, RetryButton, SolutionButton } from './PuzzleBoard'
 import { formatClock } from '../../board/PlayerBar'
 import { kvGet, kvSet } from '../../db/db'
 import { play } from '../../chess/sounds'
-import { playUci } from '../../chess/util'
 
 /** One puzzle of the run, kept for the review on the end screen. */
 interface Played {
@@ -160,40 +159,15 @@ function RushRun({ mode }: { mode: string }) {
     setReviewKey((k) => k + 1)
   }
 
-  const analysisFen = (p: Puzzle) => {
-    const c = new Chess(p.fen)
-    playUci(c, p.moves[0])
-    return c.fen()
-  }
-
-  const orientation = pz.solverColor === 'w' ? 'white' : 'black'
-  const rvOrientation = rv.solverColor === 'w' ? 'white' : 'black'
-
   return (
     <BoardLayout
       board={
         phase === 'running' && puzzle ? (
-          <Board
-            key={puzzle.id}
-            fen={pz.fen}
-            orientation={orientation}
-            lastMove={pz.lastMove}
-            highlights={pz.highlights}
-            movable={pz.status === 'playing' || pz.status === 'correct' ? orientation : 'none'}
-            onMove={pz.onMove}
-          />
+          <PuzzleBoard key={puzzle.id} pz={pz} />
         ) : phase === 'running' ? (
           <Skeleton className="aspect-square w-full" />
         ) : phase === 'over' && reviewing ? (
-          <Board
-            key={`review-${reviewKey}`}
-            fen={rv.fen}
-            orientation={rvOrientation}
-            lastMove={rv.lastMove}
-            highlights={rv.highlights}
-            movable={rv.status === 'playing' || rv.status === 'correct' ? rvOrientation : 'none'}
-            onMove={rv.onMove}
-          />
+          <PuzzleBoard key={`review-${reviewKey}`} pz={rv} />
         ) : (
           <Board fen="r1bqkbnr/pppp1ppp/2n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 2 3" />
         )
@@ -202,7 +176,7 @@ function RushRun({ mode }: { mode: string }) {
         <Panel className="overflow-hidden">
           <div className="flex items-center gap-2 border-b border-line p-4">
             {streak ? <Fire size={22} weight="fill" className="text-warn" /> : <Lightning size={22} weight="fill" className="text-[#e3742f]" />}
-            <h1 className="text-[17px] font-extrabold">
+            <h1 className="text-lg font-extrabold">
               {streak
                 ? t('puzzles.streakMode')
                 : `${t('puzzles.rush')} · ${mode === 'survival' ? t('puzzles.survival') : mode === '5' ? t('puzzles.rush5') : t('puzzles.rush3')}`}
@@ -225,13 +199,13 @@ function RushRun({ mode }: { mode: string }) {
             <div className="p-4">
               <div className="flex items-center justify-between">
                 <div>
-                  <div className="text-[12px] font-bold text-fg-3">{t('puzzles.score')}</div>
-                  <div key={score} className="pop tabular text-[44px] font-extrabold leading-none">
+                  <div className="text-xs font-bold text-fg-3">{t('puzzles.score')}</div>
+                  <div key={score} className="pop tabular text-display font-extrabold leading-none">
                     {score}
                   </div>
                 </div>
                 {seconds > 0 && (
-                  <div className={`tabular rounded-md px-3 py-1.5 font-mono text-[26px] font-bold ${left < 15000 ? 'bg-danger text-white' : 'bg-panel-2'}`}>
+                  <div className={`tabular rounded-md px-3 py-1.5 font-mono text-2xl font-bold ${left < 15000 ? 'bg-danger text-white' : 'bg-panel-2'}`}>
                     {formatClock(left)}
                   </div>
                 )}
@@ -249,7 +223,7 @@ function RushRun({ mode }: { mode: string }) {
                 </div>
               )}
               <div className="mt-4 min-h-[60px]">
-                <StatusBlock status={pz.status === 'solved' ? 'correct' : pz.status} color={pz.solverColor} />
+                <PuzzleStatus status={pz.status === 'solved' ? 'correct' : pz.status} color={pz.solverColor} />
               </div>
               <div className="mt-3 flex flex-wrap gap-1">
                 {played.map((r, i) => (
@@ -267,30 +241,21 @@ function RushRun({ mode }: { mode: string }) {
           {phase === 'over' && reviewing && (
             <div>
               <div className="flex min-h-[100px] items-center gap-3 p-4">
-                <StatusBlock status={rv.status} color={rv.solverColor} />
+                <PuzzleStatus status={rv.status} color={rv.solverColor} />
               </div>
-              <p className="tabular px-4 pb-3 text-[13px] text-fg-3">
+              <p className="tabular px-4 pb-3 text-sm text-fg-3">
                 {t('puzzles.puzzleRating', { rating: reviewing.rating })}
                 {' · '}
-                {reviewing.themes
-                  .slice(0, 3)
-                  .map((th) => t(`themes.${th}`, th))
-                  .join(', ')}
+                {themeList(reviewing.themes, t)}
               </p>
-              <div className="grid grid-cols-2 gap-2 border-t border-line p-3">
-                <button className="btn" onClick={rv.showSolution} disabled={rv.status === 'loading'}>
-                  <Eye size={20} weight="bold" /> {t('puzzles.solution')}
-                </button>
-                <button className="btn" onClick={() => openReview(reviewing)}>
-                  <ArrowCounterClockwise size={20} weight="bold" /> {t('puzzles.retry')}
-                </button>
-                <button className="btn" onClick={() => nav(`/analysis?fen=${encodeURIComponent(analysisFen(reviewing))}`)}>
-                  <MagnifyingGlass size={20} weight="bold" /> {t('puzzles.analyze')}
-                </button>
+              <ActionGrid>
+                <SolutionButton pz={rv} />
+                <RetryButton onClick={() => openReview(reviewing)} />
+                <AnalyzeButton puzzle={reviewing} />
                 <button className="btn" onClick={() => setReviewing(null)}>
                   <CaretLeft size={20} weight="bold" /> {t('puzzles.results')}
                 </button>
-              </div>
+              </ActionGrid>
             </div>
           )}
 
@@ -298,8 +263,8 @@ function RushRun({ mode }: { mode: string }) {
             <>
               <div className="pop p-5 text-center">
                 <Trophy size={40} weight="fill" className="mx-auto text-[#e3742f]" />
-                <div className="mt-2 text-[15px] font-bold text-fg-2">{streak ? t('puzzles.streakOver') : t('puzzles.rushOver')}</div>
-                <div className="tabular text-[56px] font-extrabold leading-tight">{score}</div>
+                <div className="mt-2 text-base font-bold text-fg-2">{streak ? t('puzzles.streakOver') : t('puzzles.rushOver')}</div>
+                <div className="tabular text-display font-extrabold leading-tight">{score}</div>
                 {record ? (
                   <div className="font-bold text-accent">{t('puzzles.newRecord')}</div>
                 ) : (
@@ -318,7 +283,7 @@ function RushRun({ mode }: { mode: string }) {
               </div>
               {missed.length > 0 && (
                 <div className="border-t border-line">
-                  <h2 className="px-4 pt-3 pb-1 text-[13px] font-bold text-fg-3">{t('puzzles.missed')}</h2>
+                  <h2 className="px-4 pt-3 pb-1 text-sm font-bold text-fg-3">{t('puzzles.missed')}</h2>
                   <ul className="divide-y divide-line">
                     {missed.map((p) => (
                       <li key={p.id}>
@@ -327,11 +292,8 @@ function RushRun({ mode }: { mode: string }) {
                           onClick={() => openReview(p)}
                         >
                           <span className="tabular w-12 shrink-0 font-bold">{p.rating}</span>
-                          <span className="min-w-0 flex-1 truncate text-[14px] text-fg-2">
-                            {p.themes
-                              .slice(0, 3)
-                              .map((th) => t(`themes.${th}`, th))
-                              .join(', ')}
+                          <span className="min-w-0 flex-1 truncate text-ui text-fg-2">
+                            {themeList(p.themes, t)}
                           </span>
                           <CaretRight size={18} className="shrink-0 text-fg-3" aria-hidden />
                           <span className="sr-only">{t('puzzles.view')}</span>

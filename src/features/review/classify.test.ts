@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { terminalScore, winPercent, moveAccuracy, gameAccuracy, isSacrifice, classifyMoves, estimateRating, repetitionDraws, retryAccepted, scoreFromWin, type PositionEval } from './classify'
+import { BAD_QUALITIES, KEY_QUALITIES, isBestLike, terminalScore, winPercent, moveAccuracy, gameAccuracy, isSacrifice, classifyMoves, estimateRating, repetitionDraws, retryAccepted, scoreFromWin, type PositionEval } from './classify'
 import { parseInfo } from '../../engine/engine'
 
 describe('winPercent', () => {
@@ -208,5 +208,17 @@ describe('parseInfo', () => {
     const l = parseInfo('info depth 5 multipv 2 score mate 3 pv d1h5', true)!
     expect(l.score.mate).toBe(3)
     expect(l.multipv).toBe(2)
+  })
+})
+
+describe('quality groups', () => {
+  it('offers no better move after a best-like move', () => {
+    expect((['best', 'book', 'forced', 'brilliant', 'great'] as const).every(isBestLike)).toBe(true)
+    expect((['excellent', 'good', 'inaccuracy', 'mistake', 'miss', 'blunder'] as const).some(isBestLike)).toBe(false)
+  })
+
+  it('keeps inaccuracies out of the key moments', () => {
+    expect(BAD_QUALITIES).toEqual(['inaccuracy', 'mistake', 'miss', 'blunder'])
+    expect(KEY_QUALITIES.filter((q) => BAD_QUALITIES.includes(q))).toEqual(['miss', 'mistake', 'blunder'])
   })
 })

@@ -16,6 +16,7 @@ import {
   type CloneSource,
 } from './clone'
 import { PHASES } from '../weaknesses/profile'
+import { userAccuracy } from '../profile/gameFilter'
 
 /** Downloading and reading the games of the player a clone is built from. */
 
@@ -69,7 +70,8 @@ export async function fetchGames(
   const report = () => progress({ step: 'download', done: out.length, total: MAX_GAMES })
 
   if (opts.source === 'local') {
-    const rows = await db.games.filter((g) => !g.deleted && !!g.userColor && inRange(g.date)).toArray()
+    // variant games are another game: neither their openings nor their PGN (chess.js can't read it) belong in a clone
+    const rows = await db.games.filter((g) => !g.deleted && !g.variant && !!g.userColor && inRange(g.date)).toArray()
     return rows
       .sort((a, b) => b.date - a.date)
       .slice(0, MAX_GAMES)
@@ -131,7 +133,10 @@ export async function buildClone(opts: BuildOptions, engine: Engine, progress: (
   }
 
   // ratings from the games; for the user's own unrated games, what their accuracy suggests
-  const accuracy = reviewed.map((g) => (g.color === 'w' ? g.review!.accuracy.white : g.review!.accuracy.black))
+  const accuracy = reviewed.flatMap((g) => {
+    const acc = userAccuracy({ review: g.review, userColor: g.color })
+    return acc === null ? [] : [acc]
+  })
   const fromAccuracy = accuracy.length ? estimateRating(accuracy.reduce((s, a) => s + a, 0) / accuracy.length) : null
   const byAccuracy = fromAccuracy ? Math.round(fromAccuracy / 50) * 50 : null
   // the ratings stored with the user's own games are often the bot's, not theirs

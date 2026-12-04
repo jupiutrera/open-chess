@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Segmented, Sheet, Toggle, toast } from '../../../ui/kit'
-import { useSettings } from '../../../settings'
+import { usePrefersReducedMotion, useSettings } from '../../../settings'
 import { fmtDecimal, localDay } from '../../../i18n/format'
 import { saveBlobFile } from '../../../ui/files'
 import type { GameRow } from '../../../db/db'
@@ -12,6 +12,7 @@ import { loadTheme, type VideoGame, type VideoText } from './render'
 import { HiddenError, recordVideo, videoFormat, type VideoOptions } from './record'
 import type { VideoMode, VideoSpeed } from './timeline'
 import { WEB_ADDRESS } from '../../../ui/links'
+import { formatResult } from '../../../chess/util'
 
 
 /** Whether this browser can record the video at all (MediaRecorder on a canvas). */
@@ -44,7 +45,7 @@ export function VideoExport({
   const preview = useRef<HTMLDivElement>(null)
   const abort = useRef<AbortController | null>(null)
   // the live preview is the video playing: left out when motion is reduced
-  const reduced = typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches
+  const reduced = usePrefersReducedMotion()
 
   useEffect(() => () => abort.current?.abort(), [])
   // each opening starts from the app's sound setting as it is now
@@ -73,7 +74,7 @@ export function VideoExport({
     const data: VideoGame = {
       white: whiteName,
       black: blackName,
-      result: game.result.replace('1/2-1/2', '½-½'),
+      result: formatResult(game.result),
       accuracy: review.accuracy,
       fens: parsed.fens,
       moves: parsed.moves,
@@ -111,7 +112,7 @@ export function VideoExport({
   return (
     <Sheet open={open} onClose={close} title={t('review.video.title')}>
       <div className="space-y-4">
-        <p className="text-[14px] text-fg-2">{t('review.video.intro')}</p>
+        <p className="text-ui text-fg-2">{t('review.video.intro')}</p>
         <Segmented
           label={t('review.video.what')}
           value={mode}
@@ -147,7 +148,7 @@ export function VideoExport({
             >
               <div className="h-full origin-left rounded-full bg-accent" style={{ transform: `scaleX(${progress})` }} />
             </div>
-            <p className="text-[13px] text-fg-3">
+            <p className="text-sm text-fg-3">
               {t('review.video.recording', {
                 percent: Math.round(progress * 100),
               })}

@@ -1,26 +1,32 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { ArrowsClockwise, Info, Play } from '@phosphor-icons/react'
-import { PageHeader, Panel, Segmented, SkeletonText, toast } from '../../ui/kit'
+import { ArrowsClockwise, CaretRight, Info, Play, ShieldCheck } from '@phosphor-icons/react'
+import { PageHeader, Panel, Segmented, Skeleton, SkeletonRows, toast } from '../../ui/kit'
+import { RatingChart } from '../profile/RatingChart'
 import { BotAvatar } from '../play/BotAvatar'
-import { clearLiveGame, loadLiveGame } from '../play/liveGame'
+import { clearLiveGame, loadLiveGame, type LiveGame } from '../play/liveGame'
 import { useReplaceSaved } from '../play/ReplaceSaved'
+import { botGameUrl, resumeUrl } from '../play/resume'
 import { timeControl } from '../play/timeControl'
 import {
   LEAGUE_CLOCKS,
   START_LEVELS,
   findRival,
+  gamesUntilSettled,
   isProvisional,
+  leagueClock,
   meetAgain,
   newLeague,
   parseRivalId,
+  proposedRival,
   recentRivals,
   record,
   rivalBot,
   rivalId,
   rivalProfile,
   settlePending,
+  withRival,
   type LeagueGame,
   type LeagueState,
   type Rival,
@@ -45,18 +51,16 @@ export default function League() {
   return (
     <div className="mx-auto max-w-4xl pb-8">
       <PageHeader title={t('league.title')} back="/play" />
-      <div className="grid gap-4 px-4 lg:px-6">
+      {/* minmax(0) lets a narrow screen shrink the cards instead of clipping them */}
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-4 px-4 lg:px-6">
         {league === undefined ? (
-          <Panel className="space-y-3 p-4">
-            <SkeletonText width="60%" />
-            <SkeletonText width="80%" />
-          </Panel>
+          <LeagueSkeleton />
         ) : league === null ? (
           <StartPicker />
         ) : (
           <LeagueHome league={league} />
         )}
-        <p className="flex gap-2 text-[13px] text-fg-3">
+        <p className="flex gap-2 text-sm text-fg-3">
           <Info size={18} weight="bold" className="shrink-0" />
           {t('league.note')}
         </p>
@@ -69,7 +73,7 @@ function StartPicker() {
   const { t } = useTranslation()
   return (
     <Panel className="flex flex-col gap-3 p-5">
-      <h2 className="text-[20px] font-extrabold">{t('league.startTitle')}</h2>
+      <h2 className="text-xl font-extrabold">{t('league.startTitle')}</h2>
       <p className="text-fg-2">{t('league.startHint')}</p>
       <div className="grid gap-2 sm:grid-cols-2">
         {START_LEVELS.map((l) => (
@@ -84,18 +88,21 @@ function StartPicker() {
 }
 
 function LeagueHome({ league }: { league: LeagueState }) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const nav = useNavigate()
   const rating = league.rating.rating
-  const [rival, setRival] = useState<Rival>(() => findRival(rating))
-  // a result moves the rating: the next rival is found around the new one
-  const shownFor = useRef(rating)
+  // the proposed rival is stored, so it stays the same across visits until a result or "Another rival"
+  const rival = proposedRival(league)
   useEffect(() => {
-    if (shownFor.current === rating) return
-    shownFor.current = rating
-    setRival(findRival(rating))
-  }, [rating])
-  const [tc, setTc] = useState<string>('10+0')
+    if (!rival) void updateLeague((s) => withRival(s))
+  }, [rival])
+  // the last clock picked comes back on the next visit
+  const [tc, setTcState] = useState(() => leagueClock(league))
+  const setTc = (v: string) => {
+    setTcState(v)
+    void updateLeague((s) => ({ ...s, clock: v }))
+  }
+  const another = () => void updateLeague((s) => ({ ...s, next: findRival(s.rating.rating) }))
   const live = loadLiveGame('bot')
   const liveRival = live?.botId ? parseRivalId(live.botId) : null
 
@@ -104,30 +111,42 @@ function LeagueHome({ league }: { league: LeagueState }) {
   const play = (r: Rival) =>
     guard(rivalId(r), () => {
       clearLiveGame('bot')
-      nav(`/play/bot/${rivalId(r)}?${new URLSearchParams({ color: 'r', tc })}`)
+      nav(botGameUrl(rivalId(r), { color: 'r', tc }))
     })
   const overall = record(league.games)
+  // the last 50 games, from the rating before the first of them
+  const points = useMemo(() => {
+    const shown = league.games.slice(-50)
+    return shown.length ? [{ date: shown[0].at, rating: shown[0].before }, ...shown.map((g) => ({ date: g.at, rating: g.after }))] : []
+  }, [league.games])
 
   return (
     <>
       <Panel className="flex flex-col gap-3 p-4 sm:flex-row sm:items-center">
         <div className="shrink-0">
-          <div className="text-[13px] font-semibold text-fg-3">{t('league.rating')}</div>
-          <div className="tabular text-[40px] font-extrabold leading-none" data-testid="league-rating">
+          <div className="text-sm font-semibold text-fg-3">{t('league.rating')}</div>
+          <div className="tabular text-display font-extrabold leading-none" data-testid="league-rating">
             {rating}
             {isProvisional(league.rating) && <span className="text-fg-3">?</span>}
           </div>
-          <div className="tabular mt-1 text-[13px] text-fg-3">
-            {isProvisional(league.rating) ? t('league.provisional') : t('league.record', overall)}
+          <div className="tabular mt-1 text-sm text-fg-3">
+            {isProvisional(league.rating) ? t('league.provisionalLeft', { count: gamesUntilSettled(league.rating) }) : t('league.record', overall)}
           </div>
         </div>
-        <RatingLine games={league.games} rating={rating} />
+        {/* under three points there is no line to read; the provisional line already asks for games */}
+        {points.length >= 3 && (
+          <div className="min-w-0 flex-1">
+            <RatingChart points={points} lang={i18n.language} label={t('league.rating')} compact height={72} />
+          </div>
+        )}
       </Panel>
 
       {liveRival && live ? (
-        <ContinueCard rival={liveRival} tc={live.tc} color={live.userColor ?? 'w'} />
+        <ContinueCard rival={liveRival} live={live} />
+      ) : rival ? (
+        <RivalCard rival={rival} games={league.games} tc={tc} setTc={setTc} onPlay={() => play(rival)} onAnother={another} />
       ) : (
-        <RivalCard rival={rival} games={league.games} tc={tc} setTc={setTc} onPlay={() => play(rival)} onAnother={() => setRival(findRival(rating))} />
+        <RivalSkeleton />
       )}
 
       <RecentRivals games={league.games} rating={rating} onRematch={liveRival ? undefined : (r) => play(meetAgain(r, rating))} />
@@ -137,47 +156,61 @@ function LeagueHome({ league }: { league: LeagueState }) {
   )
 }
 
-/** The user's rating after each game; the list below is its table view. */
-function RatingLine({ games, rating }: { games: LeagueGame[]; rating: number }) {
-  const { t } = useTranslation()
-  const [hover, setHover] = useState<number | null>(null)
-  // the last 50 games, from the rating before the first of them
-  const points = useMemo(() => {
-    const shown = games.slice(-50)
-    return [shown[0]?.before ?? rating, ...shown.map((g) => g.after)]
-  }, [games, rating])
-  if (points.length < 3) return <p className="flex-1 text-[14px] text-fg-3 sm:text-right">{t('league.lineEmpty')}</p>
-  const W = 320
-  const H = 72
-  const pad = 6
-  const lo = Math.min(...points)
-  const hi = Math.max(...points)
-  const span = Math.max(20, hi - lo)
-  const x = (i: number) => pad + (i / (points.length - 1)) * (W - 2 * pad)
-  const y = (v: number) => H - pad - ((v - lo) / span) * (H - 2 * pad)
-  const d = points.map((v, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ')
-  const at = hover ?? points.length - 1
+/** Placeholder with the blocks of the loaded league, so nothing below jumps when it arrives. */
+function LeagueSkeleton() {
   return (
-    <div className="relative min-w-0 flex-1">
-      <svg
-        viewBox={`0 0 ${W} ${H}`}
-        className="h-[72px] w-full overflow-visible"
-        role="img"
-        aria-label={t('league.lineLabel', { from: points[0], to: points[points.length - 1] })}
-        onPointerMove={(e) => {
-          const box = e.currentTarget.getBoundingClientRect()
-          const px = ((e.clientX - box.left) / box.width) * W
-          const i = Math.round(((px - pad) / (W - 2 * pad)) * (points.length - 1))
-          setHover(Math.max(0, Math.min(points.length - 1, i)))
-        }}
-        onPointerLeave={() => setHover(null)}
-      >
-        <line x1={pad} x2={W - pad} y1={y(points[0])} y2={y(points[0])} stroke="var(--line)" strokeDasharray="3 4" />
-        <path d={d} fill="none" stroke="var(--accent)" strokeWidth={2} strokeLinejoin="round" strokeLinecap="round" vectorEffect="non-scaling-stroke" />
-        <circle cx={x(at)} cy={y(points[at])} r={4.5} fill="var(--accent)" stroke="var(--panel)" strokeWidth={2} />
-      </svg>
-      <span className="tabular pointer-events-none absolute right-0 top-0 rounded bg-raise-2 px-1.5 py-0.5 text-[12px] font-semibold">{points[at]}</span>
-    </div>
+    <>
+      <Panel className="flex flex-col gap-2 p-4">
+        <Skeleton className="h-4 w-36" />
+        <Skeleton className="h-11 w-28" />
+        <Skeleton className="h-4 w-52" />
+      </Panel>
+      <RivalSkeleton />
+      <Panel className="overflow-hidden">
+        <SkeletonRows count={3} />
+      </Panel>
+    </>
+  )
+}
+
+function RivalSkeleton() {
+  return (
+    <Panel className="flex flex-col gap-4 p-4">
+      <div className="flex items-center justify-between gap-2">
+        <Skeleton className="h-6 w-40" />
+        <Skeleton className="h-11 w-36" />
+      </div>
+      <div className="flex items-center gap-3">
+        <Skeleton className="h-16 w-16 shrink-0" />
+        <div className="min-w-0 flex-1 space-y-2">
+          <Skeleton className="h-5 w-40 max-w-full" />
+          <Skeleton className="h-4 w-24" />
+          <Skeleton className="h-4 w-full" />
+        </div>
+      </div>
+      <div className="space-y-2">
+        <Skeleton className="h-4 w-24" />
+        <Skeleton className="h-11 w-full" />
+      </div>
+      <Skeleton className="h-14 w-full" />
+      <Skeleton className="h-4 w-3/4" />
+    </Panel>
+  )
+}
+
+/** "3+2": one format for every clock; the accessible name spells out the increment. */
+function ClockLabel({ id }: { id: string }) {
+  const { t } = useTranslation()
+  const c = timeControl(id)
+  const min = c.base / 60
+  const name = c.inc ? t('league.clockInc', { min, inc: c.inc }) : t('league.clockNoInc', { min })
+  return (
+    <span title={name}>
+      <span aria-hidden className="tabular">
+        {min}+{c.inc}
+      </span>
+      <span className="sr-only">{name}</span>
+    </span>
   )
 }
 
@@ -202,45 +235,54 @@ function RivalCard({
   const vs = record(games, rival.seed)
   const met = vs.w + vs.d + vs.l > 0
   return (
-    <Panel className="flex flex-col gap-4 p-4">
-      <h2 className="text-[18px] font-extrabold">{t('league.findTitle')}</h2>
-      <div key={rival.seed} className="enter flex items-center gap-3">
-        <BotAvatar bot={bot} size={64} />
-        <div className="min-w-0 flex-1">
-          <div className="text-[18px] font-bold" data-testid="rival-name">
-            {p.handle} <span className="tabular font-normal text-fg-3">{rival.elo}</span>
+    <Panel className="flex min-w-0 flex-col gap-4 p-4">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <h2 className="text-lg font-extrabold">{t('league.findTitle')}</h2>
+        <button className="btn" onClick={onAnother}>
+          <ArrowsClockwise size={18} weight="bold" /> {t('league.another')}
+        </button>
+      </div>
+      {/* a new rival is read out: the focus stays on "Another rival" */}
+      <div aria-live="polite" aria-atomic="true">
+        <div key={rival.seed} className="enter flex items-center gap-3">
+          <BotAvatar bot={bot} size={64} />
+          <div className="min-w-0 flex-1">
+            <div className="text-lg font-bold [overflow-wrap:anywhere]" data-testid="rival-name">
+              {p.handle} <span className="tabular font-normal text-fg-3">{rival.elo}</span>
+            </div>
+            <div className="text-sm font-semibold text-fg-2">{t(`league.style.${p.style}`)}</div>
+            <p className="text-ui text-fg-2">{t(`league.bio.${p.style}`)}</p>
+            <p className="tabular text-sm text-fg-3">{met ? t('league.vsYou', vs) : t('league.firstMeet')}</p>
           </div>
-          <div className="text-[13px] font-semibold text-accent">{t(`league.style.${p.style}`)}</div>
-          <p className="text-[14px] text-fg-2">{t(`league.bio.${p.style}`)}</p>
-          <p className="tabular text-[13px] text-fg-3">{met ? t('league.vsYou', vs) : t('league.firstMeet')}</p>
         </div>
       </div>
-      <Segmented
-        value={tc}
-        onChange={setTc}
-        label={t('league.time')}
-        options={LEAGUE_CLOCKS.map((id) => ({ value: id, label: timeControl(id).label }))}
-      />
-      <div className="grid grid-cols-[1fr_auto] gap-2">
-        <button className="btn btn-primary btn-lg" onClick={onPlay}>
+      <div className="min-w-0">
+        <div className="mb-2 text-sm font-semibold text-fg-3">
+          {t('league.time')}
+        </div>
+        <Segmented value={tc} onChange={setTc} label={t('league.time')} options={LEAGUE_CLOCKS.map((id) => ({ value: id, label: <ClockLabel id={id} /> }))} />
+      </div>
+      <div className="flex flex-col gap-2">
+        <button className="btn btn-primary btn-lg w-full" onClick={onPlay}>
           <Play size={20} weight="fill" /> {t('league.play')}
         </button>
-        <button className="btn btn-lg" onClick={onAnother}>
-          <ArrowsClockwise size={20} weight="bold" /> {t('league.another')}
-        </button>
+        <p className="flex gap-2 text-sm text-fg-2">
+          <ShieldCheck size={18} weight="bold" className="shrink-0" />
+          {t('league.ratedRules')}
+        </p>
       </div>
     </Panel>
   )
 }
 
-function ContinueCard({ rival, tc, color }: { rival: Rival; tc: string; color: string }) {
+function ContinueCard({ rival, live }: { rival: Rival; live: LiveGame }) {
   const { t } = useTranslation()
   const bot = rivalBot(rival)
   return (
     <Panel className="flex flex-wrap items-center gap-3 p-4">
       <BotAvatar bot={bot} size={48} />
       <div className="min-w-0 flex-1 font-bold">{t('league.continue', { name: bot.name })}</div>
-      <Link to={`/play/bot/${rivalId(rival)}?${new URLSearchParams({ tc, color, resume: '1' })}`} className="btn btn-primary">
+      <Link to={resumeUrl(rivalId(rival), live)} className="btn btn-primary">
         {t('play.continue')}
       </Link>
     </Panel>
@@ -253,7 +295,7 @@ function RecentRivals({ games, rating, onRematch }: { games: LeagueGame[]; ratin
   if (!rivals.length) return null
   return (
     <section>
-      <h2 className="mb-2 text-[18px] font-extrabold">{t('league.recent')}</h2>
+      <h2 className="mb-2 text-lg font-extrabold">{t('league.recent')}</h2>
       <Panel className="divide-y divide-line overflow-hidden">
         {rivals.map((r) => {
           const again = meetAgain(r, rating)
@@ -263,13 +305,14 @@ function RecentRivals({ games, rating, onRematch }: { games: LeagueGame[]; ratin
               <BotAvatar bot={rivalBot(again)} size={36} />
               <div className="min-w-0 flex-1">
                 <div className="truncate font-bold">
-                  {rivalProfile(r.seed).handle} <span className="tabular font-normal text-fg-3">{again.elo}</span>
+                  {rivalProfile(r.seed).handle} <span className="tabular font-normal text-fg-3">{r.elo}</span>
                 </div>
-                <div className="tabular text-[13px] text-fg-3">{t('league.vsYou', vs)}</div>
+                <div className="tabular text-sm text-fg-3">{t('league.vsYou', vs)}</div>
               </div>
               {onRematch && (
-                <button className="btn shrink-0" onClick={() => onRematch(r)}>
-                  {t('league.rematch')}
+                // the figure is the strength the rival plays at now, which may differ from the last game
+                <button className="btn tabular shrink-0" onClick={() => onRematch(r)}>
+                  {t('league.rematchAt', { elo: again.elo })}
                 </button>
               )}
             </div>
@@ -280,42 +323,67 @@ function RecentRivals({ games, rating, onRematch }: { games: LeagueGame[]; ratin
   )
 }
 
+const HISTORY_SHOWN = 15
+
 function History({ games }: { games: LeagueGame[] }) {
   const { t } = useTranslation()
-  const last = games.slice(-15).reverse()
+  const [all, setAll] = useState(false)
+  const last = (all ? games : games.slice(-HISTORY_SHOWN)).slice().reverse()
+  // "Show all" disappears once used, so focus moves to the first revealed row instead of the document
+  const revealed = useRef<HTMLElement | null>(null)
+  useEffect(() => {
+    if (all) revealed.current?.focus()
+  }, [all])
   return (
     <section>
-      <h2 className="mb-2 text-[18px] font-extrabold">{t('league.history')}</h2>
+      <h2 className="mb-2 text-lg font-extrabold">{t('league.history')}</h2>
       {!last.length ? (
         <Panel className="p-4 text-fg-2">{t('league.empty')}</Panel>
       ) : (
         <Panel className="divide-y divide-line overflow-hidden">
           {last.map((g, i) => {
             const delta = g.after - g.before
+            const shownDelta = `${delta >= 0 ? '+' : '−'}${Math.abs(delta)}`
             const label = g.abandoned ? t('league.abandonedTag') : t(g.score === 1 ? 'league.won' : g.score === 0.5 ? 'league.drew' : 'league.lost')
             const row = (
               <>
-                <span className={`w-20 shrink-0 text-[13px] font-semibold ${g.score === 1 ? 'text-accent' : 'text-fg-3'}`}>{label}</span>
+                <span className={`w-20 shrink-0 text-sm font-semibold ${g.score === 1 ? 'text-accent' : 'text-fg-3'}`}>{label}</span>
                 <span className="min-w-0 flex-1 truncate">
                   {g.handle} <span className="tabular text-fg-3">{g.elo}</span>
                 </span>
-                <span className="tabular shrink-0 text-[14px] font-semibold">
-                  {delta >= 0 ? '+' : '−'}
-                  {Math.abs(delta)}
-                </span>
+                <span className="tabular shrink-0 text-ui font-semibold">{shownDelta}</span>
               </>
             )
             return g.gameId ? (
-              <Link key={`${g.at}-${i}`} to={`/review/${g.gameId}`} className="flex items-center gap-3 px-4 py-2.5 transition-colors duration-150 hover:bg-raise">
+              <Link
+                key={`${g.at}-${i}`}
+                ref={i === HISTORY_SHOWN ? (el) => void (revealed.current = el) : undefined}
+                to={`/review/${g.gameId}`}
+                aria-label={t('league.reviewGame', { name: g.handle, result: label, delta: shownDelta })}
+                className="flex min-h-11 items-center gap-3 px-4 py-2 hover:bg-raise focus-visible:-outline-offset-2"
+              >
                 {row}
+                <CaretRight size={16} weight="bold" className="shrink-0 text-fg-3" aria-hidden />
               </Link>
             ) : (
-              <div key={`${g.at}-${i}`} className="flex items-center gap-3 px-4 py-2.5">
+              // the spacer keeps the figures in line with the rows that carry a chevron
+              <div
+                key={`${g.at}-${i}`}
+                ref={i === HISTORY_SHOWN ? (el) => void (revealed.current = el) : undefined}
+                tabIndex={i === HISTORY_SHOWN ? -1 : undefined}
+                className="flex min-h-11 items-center gap-3 px-4 py-2"
+              >
                 {row}
+                <span className="w-4 shrink-0" />
               </div>
             )
           })}
         </Panel>
+      )}
+      {!all && games.length > HISTORY_SHOWN && (
+        <button className="btn mt-2 w-full" onClick={() => setAll(true)}>
+          {t('league.showAll', { count: games.length })}
+        </button>
       )}
     </section>
   )

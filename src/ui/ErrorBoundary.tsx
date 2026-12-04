@@ -22,8 +22,6 @@ export function reloadOnce(): boolean {
   return true
 }
 
-/** Called once the app has run fine for a while: a later deploy in the same session may reload again. */
-
 const isChunkError = (e: unknown) =>
   e instanceof Error && /dynamically imported module|Importing a module script failed|Unable to preload|Loading chunk/i.test(e.message)
 
@@ -55,10 +53,10 @@ function ErrorScreen() {
   const { t } = useTranslation()
   return (
     <div role="alert" className="mx-auto grid max-w-md justify-items-center gap-3 px-6 py-16 text-center">
-      <h1 tabIndex={-1} className="text-[22px] font-extrabold tracking-tight">
+      <h1 tabIndex={-1} className="text-xl font-extrabold tracking-tight">
         {t('common.errorTitle')}
       </h1>
-      <p className="text-[15px] text-fg-2">{t('common.errorBody')}</p>
+      <p className="text-base text-fg-2">{t('common.errorBody')}</p>
       <button className="btn btn-primary mt-2" onClick={() => location.reload()}>
         {t('common.reload')}
       </button>

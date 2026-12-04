@@ -1,0 +1,113 @@
+import { test, expect, type Page } from '@playwright/test'
+
+/** A move on a variant board, square by square. */
+async function move(page: Page, from: string, to: string) {
+  await page.locator(`[data-sq="${from}"]`).click()
+  await page.locator(`[data-sq="${to}"]`).click()
+}
+
+/** In Gardner Black's ten pieces start on its two back ranks: fewer there means Black has moved. */
+async function blackHasMoved(page: Page) {
+  const blackAtHome = page.locator('[data-sq$="5"][aria-label*="Black"], [data-sq$="4"][aria-label*="Black"]')
+  await expect(async () => expect(await blackAtHome.count()).toBeLessThan(10)).toPass({ timeout: 30_000 })
+}
+
+test('a variant game against a bot runs a clock, comes back after a reload and lands in the history', { tag: '@mobile' }, async ({ page }) => {
+  await page.goto('/#/variants/gardner')
+  await page.getByRole('button', { name: /Lola\s*400/ }).click()
+  await page.getByRole('button', { name: /^Time:/ }).click()
+  await page.getByRole('dialog').getByRole('button', { name: '5 + 0', exact: true }).click()
+  await page.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect(page).toHaveURL(/#\/variants\/gardner\/play\?bot=lola&color=w&tc=5%2B0/)
+  await expect(page).toHaveTitle(/^Gardner/)
+
+  const whiteClock = page.locator('[data-clock="w"]')
+  await expect(whiteClock).toHaveText('5:00')
+  await move(page, 'b2', 'b3')
+  await blackHasMoved(page)
+  // the game is saved as it goes: the address now picks it up on a reload
+  await expect(page).toHaveURL(/resume=1/)
+
+  // the pawn may have been taken on b3, but it has left b2
+  await page.reload()
+  await expect(page.locator('[data-sq="b2"]')).toHaveAccessibleName('b2')
+  await expect(whiteClock).toBeVisible()
+
+  await page.getByRole('button', { name: 'Resign' }).first().click()
+  await page.getByRole('dialog').getByRole('button', { name: 'Resign' }).click()
+  const over = page.getByRole('dialog', { name: 'You lost' })
+  await expect(over).toBeVisible()
+  // the review of a variant game is its replay on the variant's own board
+  await over.getByRole('button', { name: 'Game review' }).click()
+  await expect(page).toHaveURL(/#\/variants\/gardner\/play\?game=/)
+  // the replay: nothing to play or review, only to step through and play again
+  await expect(page.getByRole('button', { name: 'Game review' })).toHaveCount(0)
+  await expect(page.getByRole('heading', { name: 'Gardner', level: 1 })).toBeVisible()
+  await expect(page.getByText('You lost by resignation')).toBeVisible()
+  await expect(page.locator('[data-sq="b2"]')).toHaveAccessibleName('b2')
+  await expect(page.getByRole('button', { name: 'Rematch' })).toBeVisible()
+  await expect(page.getByRole('button', { name: 'Resign' })).toHaveCount(0)
+
+  await page.goto('/#/games')
+  const row = page.getByRole('link', { name: /Lola.*Gardner/ })
+  await expect(row).toBeVisible()
+  await row.click()
+  await expect(page).toHaveURL(/#\/variants\/gardner\/play\?game=/)
+
+  // the saved game in progress is gone: the variants list offers nothing to continue
+  await page.goto('/#/variants')
+  await expect(page.getByRole('button', { name: 'Continue' })).toHaveCount(0)
+})
+
+test('a variant game left half-way is continued from the variants list', { tag: '@mobile' }, async ({ page }) => {
+  await page.goto('/#/variants/gardner/play?bot=lola&color=w&tc=none')
+  await move(page, 'c2', 'c3')
+  await blackHasMoved(page)
+  await page.goto('/#/variants')
+  await expect(page.getByText('Gardner in progress against Lola')).toBeVisible()
+  await page.getByRole('button', { name: 'Continue' }).click()
+  await expect(page).toHaveURL(/#\/variants\/gardner\/play\?.*resume=1/)
+  // both moves are back: the game can no longer be aborted, only resigned
+  await expect(page.getByRole('button', { name: 'Resign' })).toBeVisible()
+  await expect(page.locator('[data-sq="c2"]')).toHaveAccessibleName('c2')
+})
+
+test('with Black, Undo does nothing before the user has moved', async ({ page }) => {
+  await page.goto('/#/variants/gardner/play?bot=lola&color=b&tc=none')
+  await expect(page.locator('.vboard .vsq')).toHaveCount(25)
+  // the bot opens, then the user has not moved yet: nothing of theirs to take back
+  await expect(async () => expect(await page.locator('[data-sq$="2"][aria-label*="White"]').count()).toBeLessThan(5)).toPass({ timeout: 30_000 })
+  await expect(page.getByRole('button', { name: 'Undo' })).toBeDisabled()
+  await expect(page.getByRole('button', { name: 'Abort' })).toBeVisible()
+})
+
+test('a typed move is read as the game writes it, or as squares', async ({ page }) => {
+  await page.goto('/#/variants/gardner/play?vs=human&tc=none')
+  const field = page.getByPlaceholder('Type a move (e4, Nf3, O-O)')
+  await field.fill('b3')
+  await field.press('Enter')
+  await expect(page.locator('[data-sq="b2"]')).toHaveAccessibleName('b2')
+  await expect(page.locator('[data-sq="b3"]')).toHaveAccessibleName(/White/)
+  await field.fill('a4a3')
+  await field.press('Enter')
+  await expect(page.locator('[data-sq="a3"]')).toHaveAccessibleName(/Black/)
+})
+
+test('two players play a variant at one screen with a clock, agree a draw and find it in the history', { tag: '@mobile' }, async ({ page }) => {
+  await page.goto('/#/variants/gardner')
+  await page.getByRole('button', { name: 'Two players' }).click()
+  const setup = page.getByRole('dialog', { name: 'Two players' })
+  await setup.getByRole('button', { name: '1 + 0', exact: true }).click()
+  await setup.getByRole('button', { name: 'Play', exact: true }).click()
+  await expect(page).toHaveURL(/#\/variants\/gardner\/play\?vs=human&tc=1%2B0/)
+  await expect(page.locator('[data-clock="b"]')).toHaveText('1:00')
+
+  await move(page, 'b2', 'b3')
+  await move(page, 'a4', 'a3')
+  await page.getByRole('button', { name: 'Offer draw' }).click()
+  await page.getByRole('dialog').getByRole('button', { name: 'Agree to a draw' }).click()
+  await expect(page.getByRole('dialog', { name: 'Draw' })).toBeVisible()
+
+  await page.goto('/#/games')
+  await expect(page.getByRole('link', { name: /White.*Black.*Gardner/ })).toBeVisible()
+})

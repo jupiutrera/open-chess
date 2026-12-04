@@ -1,11 +1,10 @@
 import { useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import type { MoveReview } from './classify'
+import { KEY_QUALITIES, type MoveReview } from './classify'
 import { qualityColor } from '../../board/QualityIcon'
 import { formatScore } from '../../engine/engine'
 import { moveNumberLabel } from './moveNumber'
-
-const KEY: MoveReview['quality'][] = ['brilliant', 'great', 'miss', 'mistake', 'blunder']
+import { qualityText } from './qualityText'
 
 /**
  * White's win probability over the game. The light area is White's share,
@@ -92,7 +91,7 @@ export function EvalGraph({
         ref={ref}
         viewBox={`0 0 ${W} ${H}`}
         preserveAspectRatio="none"
-        className="block w-full cursor-pointer touch-none rounded-md bg-[#403d39]"
+        className="block w-full cursor-pointer touch-none rounded-md bg-eval-track"
         style={{ height: H }}
         role="slider"
         tabIndex={0}
@@ -106,31 +105,31 @@ export function EvalGraph({
         onPointerLeave={() => setHover(null)}
         onPointerDown={(e) => onSelect(pick(e.clientX))}
       >
-        <path d={area} fill="#f1f1f1" />
-        <line x1={0} x2={W} y1={H / 2} y2={H / 2} stroke="#8b8987" strokeWidth={1} vectorEffect="non-scaling-stroke" opacity={0.6} />
+        <path d={area} fill="var(--side-white)" />
+        <line x1={0} x2={W} y1={H / 2} y2={H / 2} stroke="var(--side-draw)" strokeWidth={1} vectorEffect="non-scaling-stroke" opacity={0.6} />
         <line x1={x(ply)} x2={x(ply)} y1={0} y2={H} stroke="var(--accent)" strokeWidth={2} vectorEffect="non-scaling-stroke" />
         {hv !== null && hv !== ply && (
-          <line x1={x(hv)} x2={x(hv)} y1={0} y2={H} stroke="#8b8987" strokeWidth={1} vectorEffect="non-scaling-stroke" />
+          <line x1={x(hv)} x2={x(hv)} y1={0} y2={H} stroke="var(--side-draw)" strokeWidth={1} vectorEffect="non-scaling-stroke" />
         )}
       </svg>
       {/* dots drawn in HTML so they stay round under the stretched viewBox */}
       {moves.map((m, i) =>
-        KEY.includes(m.quality) ? (
+        KEY_QUALITIES.includes(m.quality) ? (
           <span
             key={i}
-            className="pointer-events-none absolute h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full ring-2 ring-[#403d39]"
+            className="pointer-events-none absolute h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full ring-2 ring-eval-track"
             style={{ left: `${(x(i + 1) / W) * 100}%`, top: y(curve[i + 1]), background: qualityColor(m.quality) }}
           />
         ) : null,
       )}
       {hoverMove && hv !== null && (
         <div
-          className="pointer-events-none absolute -top-9 z-10 -translate-x-1/2 whitespace-nowrap rounded-md bg-raise-2 px-2 py-1 text-[12px] font-semibold shadow-lg"
+          className="pointer-events-none absolute -top-9 z-(--z-sticky) -translate-x-1/2 whitespace-nowrap rounded-md bg-raise-2 px-2 py-1 text-xs font-semibold shadow-lg"
           style={{ left: `${Math.min(92, Math.max(8, (x(hv) / W) * 100))}%` }}
         >
           <span className="tabular text-fg-3">{moveNumberLabel(hv, startFen)}</span>{' '}
           {hoverMove.san} <span className="tabular text-fg-3">{formatScore(hoverMove.scoreAfter)}</span>{' '}
-          <span style={{ color: qualityColor(hoverMove.quality) }}>{t(`review.q.${hoverMove.quality}`)}</span>
+          <span style={{ color: qualityText(hoverMove.quality) }}>{t(`review.q.${hoverMove.quality}`)}</span>
         </div>
       )}
     </div>

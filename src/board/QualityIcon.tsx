@@ -44,24 +44,3 @@ export function QualityBadge({ quality, style }: { quality: Quality; style: CSSP
   )
 }
 
-/** A single cburnett piece rendered with the board's sprite CSS. */
-export function PieceIcon({ piece, color, size = 20 }: { piece: string; color: 'w' | 'b'; size?: number }) {
-  const role: Record<string, string> = { p: 'pawn', n: 'knight', b: 'bishop', r: 'rook', q: 'queen', k: 'king' }
-  return (
-    <span className="cg-wrap relative inline-block shrink-0" style={{ width: size, height: size }}>
-      <PieceSprite role={role[piece]} color={color} />
-    </span>
-  )
-}
-
-/** chessground's sprite CSS targets a <piece> element, which React can't create directly. */
-export function PieceSprite({ role, color }: { role: string; color: 'w' | 'b' }) {
-  return (
-    <span
-      style={{ position: 'absolute', inset: 0 }}
-      dangerouslySetInnerHTML={{
-        __html: `<piece class="${role} ${color === 'w' ? 'white' : 'black'}" style="position:absolute;inset:0;width:100%;height:100%;transform:none"></piece>`,
-      }}
-    />
-  )
-}

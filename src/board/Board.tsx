@@ -1,5 +1,4 @@
 import { memo, useEffect, useMemo, useRef, useState } from 'react'
-import { useShallow } from 'zustand/react/shallow'
 import { Chessground } from '@lichess-org/chessground'
 import type { Api } from '@lichess-org/chessground/api'
 import type { Config } from '@lichess-org/chessground/config'
@@ -8,18 +7,23 @@ import type { DrawShape } from '@lichess-org/chessground/draw'
 import { Chess } from 'chess.js'
 import { useTranslation } from 'react-i18next'
 import { toDests, isPromotion } from '../chess/util'
+import { ROLE_BY_LETTER } from '../chess/pieces'
+import type { GameEnd, Side } from '../chess/types'
 import { useSettings } from '../settings'
 import type { Quality } from '../features/review/classify'
-import { QualityBadge, PieceSprite } from './QualityIcon'
+import { QualityBadge } from './QualityIcon'
+import { PieceSprite } from './PieceIcon'
 import { OutcomeMarks } from './OutcomeMarks'
+import { cornerPercent, squareCell, toSide, type BoardSide } from './geometry'
+import { useBoardPrefs } from './useBoardPrefs'
 import { addPremove, plyOf, premoveLegal, virtualPlacement, type Premove } from './premoves'
 import { PromotionPicker } from './PromotionPicker'
 
 export interface BoardProps {
   fen: string
-  orientation?: 'white' | 'black'
+  orientation?: BoardSide
   /** which side may move; 'none' locks the board */
-  movable?: 'white' | 'black' | 'both' | 'none'
+  movable?: BoardSide | 'both' | 'none'
   lastMove?: [string, string] | null
   onMove?: (from: string, to: string, promotion?: string) => void
   shapes?: DrawShape[]
@@ -27,14 +31,12 @@ export interface BoardProps {
   /** extra square classes, e.g. hints or wrong-move flashes */
   highlights?: Map<string, string>
   premoves?: boolean
-  /** finished game: marks both kings with the outcome */
-  outcome?: { result: '1-0' | '0-1' | '1/2-1/2'; reason: string } | null
+  /** finished game: marks both kings with the outcome (an imported game's reason may be any text) */
+  outcome?: GameEnd<string> | null
   className?: string
 }
 
-const FILES = 'abcdefgh'
-const PROMOTIONS = ['q', 'n', 'r', 'b']
-const PROMOTION_ROLE: Record<string, string> = { q: 'queen', n: 'knight', r: 'rook', b: 'bishop' }
+const PROMOTIONS = ['q', 'n', 'r', 'b'] as const
 
 /** Re-renders only when what it shows changes; `onMove` is read through a ref, so a new callback doesn't count. */
 export const Board = memo(BoardView, (a, b) => {
@@ -44,8 +46,8 @@ export const Board = memo(BoardView, (a, b) => {
 
 function BoardView({
   fen,
-  orientation = 'white',
-  movable = 'none',
+  orientation: orientationProp = 'w',
+  movable: movableProp = 'none',
   lastMove,
   onMove,
   shapes,
@@ -62,9 +64,11 @@ function BoardView({
   onMoveRef.current = onMove
   const fenRef = useRef(fen)
   fenRef.current = fen
-  const settings = useSettings(useShallow((s) => ({ coords: s.coords, animation: s.animation, showDests: s.showDests })))
-  // honour the OS setting even when piece animation is on in the app
-  const reducedMotion = useMemo(() => typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches, [])
+  const settings = useBoardPrefs()
+  const side = toSide(orientationProp)
+  // chessground names the sides in full
+  const orientation = side === 'w' ? 'white' : 'black'
+  const movable = movableProp === 'both' || movableProp === 'none' ? movableProp : toSide(movableProp) === 'w' ? 'white' : 'black'
   const [promo, setPromo] = useState<{ from: string; to: string } | null>(null)
   // moves queued while the opponent thinks; chessground holds only one, so the queue lives here
   const [queue, setQueue] = useState<Premove[]>([])
@@ -104,7 +108,7 @@ function BoardView({
       check: chess?.inCheck() ? turn : false,
       lastMove: (lastMove ?? undefined) as Key[] | undefined,
       coordinates: settings.coords,
-      animation: { enabled: settings.animation && !reducedMotion, duration: 180 },
+      animation: { enabled: settings.animation, duration: 180 },
       highlight: { lastMove: true, check: true, custom: queued as Map<Key, string> | undefined },
       movable: {
         free: false,
@@ -116,7 +120,7 @@ function BoardView({
       draggable: { enabled: true, showGhost: true },
       drawable: { enabled: true, autoShapes: shapes ?? [] },
     }
-  }, [boardFen, orientation, movable, lastMove, settings.coords, settings.animation, settings.showDests, shapes, queued, chess, queueOn, reducedMotion])
+  }, [boardFen, orientation, movable, lastMove, settings.coords, settings.animation, settings.showDests, shapes, queued, chess, queueOn])
 
   // mount once
   useEffect(() => {
@@ -182,12 +186,13 @@ function BoardView({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [fen, myTurn, queueOn, queue.length])
 
-  // tapping an empty or enemy square with nothing selected, or Escape, cancels the queue
+  // a right-click, tapping an empty or enemy square with nothing selected, or Escape cancels the queue
   useEffect(() => {
     const root = el.current
     if (!root || !queue.length) return
     const down = (e: PointerEvent) => {
       const cg = api.current
+      if (e.button === 2) return setQueue([])
       if (!cg || e.button !== 0 || cg.state.selected) return
       const key = cg.getKeyAtDomPos([e.clientX, e.clientY])
       const piece = key && cg.state.pieces.get(key)
@@ -205,27 +210,22 @@ function BoardView({
   }, [queue.length])
 
   // Badge position as a percentage of the board
-  const badgePos = useMemo(() => {
-    if (!badge) return null
-    const f = FILES.indexOf(badge.square[0])
-    const r = Number(badge.square[1]) - 1
-    const col = orientation === 'white' ? f : 7 - f
-    const row = orientation === 'white' ? 7 - r : r
-    return { left: `${((col + 1) / 8) * 100 - 1.5}%`, top: `${(row / 8) * 100 + 1.5}%` }
-  }, [badge, orientation])
+  const badgePos = useMemo(() => (badge ? cornerPercent(badge.square, side, 1.5) : null), [badge, side])
+  const kings = useMemo(() => (outcome && chess ? kingSquares(chess) : null), [outcome, chess])
 
   const promoColor = chess?.turn() === 'b' ? 'b' : 'w'
 
   return (
     <div className={`relative aspect-square w-full select-none ${className}`}>
-      <div ref={el} style={{ position: 'absolute', inset: 0 }} />
+      {/* chessground rounds the board down to whole pixels per square: centre it so the spare pixels split on both sides */}
+      <div ref={el} style={{ position: 'absolute', inset: 0 }} className="[&_cg-container]:left-1/2 [&_cg-container]:-translate-x-1/2" />
       {badge && badgePos && <QualityBadge quality={badge.quality} style={badgePos} />}
-      {outcome && chess && <OutcomeMarks chess={chess} outcome={outcome} orientation={orientation} />}
+      {outcome && kings && <OutcomeMarks kings={kings} outcome={outcome} orientation={side} />}
       {promo && (
         <PromotionPicker
-          col={orientation === 'white' ? FILES.indexOf(promo.to[0]) : 7 - FILES.indexOf(promo.to[0])}
-          fromTop={(promoColor === 'w') === (orientation === 'white')}
-          options={PROMOTIONS.map((p) => ({ id: p, label: t(`common.piece.${PROMOTION_ROLE[p]}`), piece: <PieceSprite role={PROMOTION_ROLE[p]} color={promoColor} /> }))}
+          col={squareCell(promo.to, side).col}
+          fromTop={promoColor === side}
+          options={PROMOTIONS.map((p) => ({ id: p, label: t(`common.piece.${ROLE_BY_LETTER[p]}`), piece: <PieceSprite role={ROLE_BY_LETTER[p]} color={promoColor} /> }))}
           onPick={(p) => {
             const m = promo
             setPromo(null)
@@ -236,6 +236,13 @@ function BoardView({
       )}
     </div>
   )
+}
+
+/** Where each king stands. */
+function kingSquares(chess: Chess): Partial<Record<Side, string>> {
+  const kings: Partial<Record<Side, string>> = {}
+  for (const row of chess.board()) for (const p of row) if (p?.type === 'k') kings[p.color] = p.square
+  return kings
 }
 
 /**
