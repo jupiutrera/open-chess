@@ -244,13 +244,25 @@ function saturatedQuality(before: Score, after: Score, color: 'w' | 'b'): Qualit
   return cpLoss < 50 ? 'best' : cpLoss < 150 ? 'excellent' : 'good'
 }
 
+/** Where a graded stretch of moves starts when it is not the start of the game. */
+export interface GradeFrom {
+  /** moves played before the first one given */
+  ply: number
+  /** grade of the move just before, when known (a missed chance follows the opponent's mistake) */
+  prev?: Quality
+  /** whether every move so far was in the opening book */
+  book: boolean
+}
+
 export function classifyMoves(
   positions: PositionEval[],
   moves: { san: string; uci: string }[],
   isBook: (fenAfter: string, ply: number) => boolean,
+  from?: GradeFrom,
 ): MoveReview[] {
   const out: MoveReview[] = []
-  let bookRun = true
+  const offset = from?.ply ?? 0
+  let bookRun = from?.book ?? true
   for (let i = 0; i < moves.length; i++) {
     const before = positions[i]
     const after = positions[i + 1]
@@ -265,7 +277,7 @@ export function classifyMoves(
     const { san, uci } = moves[i]
 
     let quality: Quality
-    if (bookRun && isBook(after.fen, i + 1)) {
+    if (bookRun && isBook(after.fen, offset + i + 1)) {
       quality = 'book'
     } else {
       bookRun = false
@@ -278,8 +290,8 @@ export function classifyMoves(
       else if (loss < 20) quality = 'mistake'
       else quality = 'blunder'
 
-      const prev = out[i - 1]
-      const opponentErred = prev && (prev.quality === 'mistake' || prev.quality === 'blunder' || prev.quality === 'miss')
+      const prev = i > 0 ? out[i - 1].quality : from?.prev
+      const opponentErred = prev === 'mistake' || prev === 'blunder' || prev === 'miss'
       if (opponentErred && (quality === 'inaccuracy' || quality === 'mistake' || quality === 'blunder') && loss >= 8 && winBefore >= 60 && winAfter >= 50) {
         quality = 'miss'
       }
@@ -308,7 +320,7 @@ export function classifyMoves(
       bestSan = playUci(c, best)?.san ?? null
     }
     out.push({
-      ply: i + 1,
+      ply: offset + i + 1,
       san,
       uci,
       color,
