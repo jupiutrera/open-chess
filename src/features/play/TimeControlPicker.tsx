@@ -49,7 +49,7 @@ export function TimeControlPicker({
     },
   })
   const chip = (active: boolean) =>
-    `tabular min-h-10 rounded-md px-2 text-ui font-bold transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-45 ${
+    `tabular min-h-10 rounded-md px-2 text-ui font-bold disabled:cursor-not-allowed disabled:opacity-45 ${
       active ? 'bg-raise-2 text-fg ring-2 ring-accent' : 'bg-panel-2 text-fg-2 enabled:hover:bg-raise'
     }`
   const hint = (key: 'min' | 'inc', { lo, hi }: typeof MIN) => (

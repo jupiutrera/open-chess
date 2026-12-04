@@ -35,7 +35,8 @@ function useBotRecord(botId: string) {
     const games = await db.games.where('source').equals('bot').toArray()
     const r = emptyWdl()
     for (const g of games) {
-      const outcome = g.deleted || g.botId !== botId ? null : gameOutcome(g)
+      // a variant game against the same bot is another game: its results are on the variant's own setup screen
+      const outcome = g.deleted || g.variant || g.botId !== botId ? null : gameOutcome(g)
       if (outcome) addOutcome(r, outcome)
     }
     return r

@@ -91,6 +91,8 @@ export default function Profile() {
       if (!outcome) return
       addOutcome(results.all, outcome)
       addOutcome(results[uc], outcome)
+      // the per-speed and per-bot tables are about standard chess; variant games count only in the totals
+      if (g.variant) return
       const speed = gameSpeed(g.timeControl)
       if (speed) addOutcome(results[speed], outcome)
       if (g.botId) {
@@ -324,7 +326,7 @@ export default function Profile() {
 /** One of the two ratings: the big number, its name, and the screen where it moves. */
 function RatingBlock({ to, label, value, sub }: { to: string; label: string; value: string | undefined; sub?: string }) {
   return (
-    <Link to={to} className="group relative block p-4 transition-colors duration-150 hover:bg-raise">
+    <Link to={to} className="group relative block p-4 hover:bg-raise">
       <span className="flex items-center justify-between gap-2 text-sm font-bold text-fg-3">
         {label}
         <CaretRight size={18} className="shrink-0" aria-hidden />

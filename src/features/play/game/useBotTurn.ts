@@ -22,6 +22,9 @@ export interface BotTurnOptions {
   clockLeft?: () => number | undefined
 }
 
+/** A hint or a draw offer supersedes a search now and then; this many empty answers in a row is a stuck engine. */
+const MAX_EMPTY_ANSWERS = 5
+
 /**
  * The bot's turn, whatever the rules: thinks, waits a human-looking moment, plays. A search that
  * was cut short thinks again; a failed engine is tried once more on its own, then the user retries.
@@ -34,6 +37,8 @@ export function useBotTurn(options: BotTurnOptions) {
   const [attempt, setAttempt] = useState(0)
   // the position already retried after a failure
   const retriedAt = useRef<string | null>(null)
+  // searches in a row that came back without a move
+  const emptyAnswers = useRef(0)
   const latest = useRef(options)
   latest.current = options
   const { position, side } = options
@@ -56,10 +61,17 @@ export function useBotTurn(options: BotTurnOptions) {
         setThinking(false)
         if (latest.current.isOver()) return
         if (!uci) {
-          // the search was superseded (e.g. by a hint or a draw offer): think again
-          setAttempt((n) => n + 1)
+          // the search was superseded (e.g. by a hint or a draw offer): think again, but an engine that keeps
+          // answering nothing is a failure, not a superseded search
+          if (++emptyAnswers.current < MAX_EMPTY_ANSWERS) {
+            setAttempt((n) => n + 1)
+            return
+          }
+          toast(t('play.botFailed'), 'error')
+          setFailed(true)
           return
         }
+        emptyAnswers.current = 0
         latest.current.onMove(uci)
       })
       .catch(() => {
@@ -82,12 +94,16 @@ export function useBotTurn(options: BotTurnOptions) {
   }, [position, side, attempt])
 
   /** Thinks again on the same position: the user's retry after a failure. */
-  const retry = useCallback(() => setAttempt((n) => n + 1), [])
+  const retry = useCallback(() => {
+    emptyAnswers.current = 0
+    setAttempt((n) => n + 1)
+  }, [])
   /** Takes the failure notice down (a takeback leaves the failed position). */
   const dismiss = useCallback(() => setFailed(false), [])
   /** A new game: the automatic retry is available again. */
   const reset = useCallback(() => {
     retriedAt.current = null
+    emptyAnswers.current = 0
     setFailed(false)
   }, [])
 

@@ -86,7 +86,7 @@ export function GameRowItem({ game, onDelete }: { game: GameRow; onDelete?: () =
   const opponent = game.userColor === 'w' ? black : game.userColor === 'b' ? white : null
   const deleteLabel = opponent ? t('games.deleteVs', { name: opponent }) : t('games.deleteBetween', { white, black })
   return (
-    <div className="flex items-center gap-1 pr-2 transition-colors duration-150 hover:bg-raise/50">
+    <div className="flex items-center gap-1 pr-2 hover:bg-raise/50">
       {/* the link holds the whole row, so a tap anywhere on it opens the game */}
       <Link to={to} className="flex min-w-0 flex-1 items-center gap-3 py-3 pl-4">
         <span role="img" aria-label={sourceName} title={sourceName} className="shrink-0 text-fg-3">

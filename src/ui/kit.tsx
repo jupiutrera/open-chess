@@ -73,8 +73,7 @@ function parentPath(path: string): string {
   return '/' + parts.slice(0, -1).join('/')
 }
 
-/** True when the previous history entry is a screen of the app: React Router numbers its entries from 0. */
-/** Whether the history has an earlier entry inside the app, so going back stays in it. */
+/** Whether the history has an earlier entry inside the app, so going back stays in it: React Router numbers its entries from 0. */
 export const previousIsInApp = () => ((window.history.state as { idx?: number } | null)?.idx ?? 0) > 0
 
 /**
@@ -111,7 +110,7 @@ export function LinkCard({ to, className = '', children }: { to: string; classNa
   return (
     // block and rounded so the focus ring follows the card
     <Link to={to} className="group block h-full rounded-ui-lg">
-      <Panel className={`transition-colors duration-150 group-hover:bg-raise ${className}`}>{children}</Panel>
+      <Panel className={`group-hover:bg-raise ${className}`}>{children}</Panel>
     </Link>
   )
 }

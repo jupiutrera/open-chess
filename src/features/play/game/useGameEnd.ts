@@ -73,6 +73,8 @@ export function useGameEnd<E extends { result: GameResult }>(options: GameEndOpt
           setSavedId(row.id)
         } else toast(t('play.saveFailed'), 'error')
         await o.onSaved?.(row?.id ?? null)
+        // a rematch while the rating change was being written: this end's dialog must not open on the new game
+        if (game !== token.current) return
       }
       timer.current = setTimeout(() => setDialog(true), o.dialogDelay)
     },
