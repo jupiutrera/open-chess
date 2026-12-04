@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.13.0](https://github.com/jupiutrera/open-chess/compare/v0.12.0...v0.13.0) (2026-12-04)
+
+
+### Features
+
+* Variant games have the eval bar, move feedback and suggestions ([#81](https://github.com/jupiutrera/open-chess/issues/81)) ([396dc33](https://github.com/jupiutrera/open-chess/commit/396dc33b55c713c91766aad78f3703fee07895bd))
+
+
+### Bug fixes
+
+* Move feedback during a game matches the game review ([#79](https://github.com/jupiutrera/open-chess/issues/79)) ([a3e9d97](https://github.com/jupiutrera/open-chess/commit/a3e9d97321cc5982324bc4c826366ead9e34b00d))
+
 ## [0.12.0](https://github.com/jupiutrera/open-chess/compare/v0.11.0...v0.12.0) (2026-12-04)
 
 
