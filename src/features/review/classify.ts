@@ -254,11 +254,26 @@ export interface GradeFrom {
   book: boolean
 }
 
+/** The rules the grading asks about; standard chess unless a variant gives its own. */
+export interface GradeRules {
+  legalCount(fen: string): number
+  /** how `uci` is written in `fen`, null when it can't be played there */
+  san(fen: string, uci: string): string | null
+  isSacrifice(fen: string, uci: string): boolean
+}
+
+const CHESS_RULES: GradeRules = {
+  legalCount: (fen) => new Chess(fen).moves().length,
+  san: (fen, uci) => playUci(new Chess(fen), uci)?.san ?? null,
+  isSacrifice,
+}
+
 export function classifyMoves(
   positions: PositionEval[],
   moves: { san: string; uci: string }[],
   isBook: (fenAfter: string, ply: number) => boolean,
   from?: GradeFrom,
+  rules: GradeRules = CHESS_RULES,
 ): MoveReview[] {
   const out: MoveReview[] = []
   const offset = from?.ply ?? 0
@@ -273,7 +288,7 @@ export function classifyMoves(
     const loss = Math.max(0, winBefore - winAfter)
     const best = before.lines[0]?.pv[0] ?? null
     const second = before.lines[1]
-    const legal = new Chess(before.fen).moves().length
+    const legal = rules.legalCount(before.fen)
     const { san, uci } = moves[i]
 
     let quality: Quality
@@ -306,7 +321,7 @@ export function classifyMoves(
 
       if (quality === 'best' || quality === 'excellent') {
         const secondWin = second ? pov(winPercent(second.score)) : null
-        if (winAfter >= 50 && winBefore < 97 && loss < 2 && isSacrifice(before.fen, uci)) {
+        if (winAfter >= 50 && winBefore < 97 && loss < 2 && rules.isSacrifice(before.fen, uci)) {
           quality = 'brilliant'
         } else if (uci === best && secondWin !== null && winAfter - secondWin >= 15 && winBefore < 90 && legal > 1) {
           quality = 'great'
@@ -314,11 +329,7 @@ export function classifyMoves(
       }
     }
 
-    let bestSan: string | null = null
-    if (best) {
-      const c = new Chess(before.fen)
-      bestSan = playUci(c, best)?.san ?? null
-    }
+    const bestSan = best ? rules.san(before.fen, best) : null
     out.push({
       ply: offset + i + 1,
       san,

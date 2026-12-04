@@ -2,8 +2,9 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { ArrowCounterClockwise, Flag, Handshake, Lightbulb, X } from '@phosphor-icons/react'
+import { ArrowCounterClockwise, Flag, Handshake, Lightbulb, SlidersHorizontal, X } from '@phosphor-icons/react'
 import { BoardLayout } from '../../board/BoardLayout'
+import { EvalBar, EvalStrip } from '../../board/EvalBar'
 import { PlayerBar, SideAvatar, sideBar } from '../../board/PlayerBar'
 import { useBoardKeys } from '../../board/useBoardKeys'
 import { GameAnnouncer } from '../../board/GameAnnouncer'
@@ -14,10 +15,11 @@ import { isUciMove, parseUci } from '../../chess/util'
 import { db, type GameRow } from '../../db/db'
 import { saveGame } from '../../db/games'
 import { localize } from '../../i18n/content'
-import { BoardScreenSkeleton, ConfirmSheet, toast } from '../../ui/kit'
+import { BoardScreenSkeleton, ConfirmSheet, Sheet, toast } from '../../ui/kit'
 import { NotFound } from '../../ui/NotFound'
-import { useSettings } from '../../settings'
+import { useSettings, type AssistSettings } from '../../settings'
 import { botAcceptsDraw, botName } from '../play/bots'
+import { AssistToggles } from '../play/AssistToggles'
 import { BotAvatar, type Mood } from '../play/BotAvatar'
 import { ActionButton, ActionRow, BotCard, BotFailedAlert, BotTitle, EndActions, GameHeading, GameMoves, GameNav, GameSidePanel, ResignSidesSheet } from '../play/game/GamePanel'
 import { botMood, userOutcome } from '../play/game/result'
@@ -37,6 +39,7 @@ import { variantGameUrl, variantReplayUrl } from './links'
 import { pgnHeader } from './pgn'
 import { rivalById } from './rival'
 import { loadRules, type Rules } from './rules'
+import { useVariantAssist } from './useVariantAssist'
 import { useVariantGame } from './useVariantGame'
 import { VariantBoard, iconLetter } from './VariantBoard'
 
@@ -79,6 +82,7 @@ export default function VariantPlay() {
 
 const NO_MOVES: VariantMove[] = []
 const NO_SQUARES: string[] = []
+const VARIANT_NO_ASSIST: (keyof AssistSettings)[] = ['threats', 'engine']
 const other = (s: Side): Side => (s === 'w' ? 'b' : 'w')
 
 /** The pieces each side has taken and who is ahead, at the viewed position. */
@@ -143,6 +147,8 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
   const twoPlayers = params.get('vs') === 'human'
   const autoFlip = twoPlayers && params.get('flip') === '1'
   const lang = useSettings((s) => s.lang)
+  const assist = useSettings((s) => s.assist)
+  const [assistOpen, setAssistOpen] = useState(false)
   const bot = rivalById(params.get('bot'))
   const tc = timeControl(params.get('tc'))
   const rivalName = botName(bot, lang)
@@ -331,6 +337,41 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
 
   const userTurn = !end && game.atLive && (twoPlayers || game.turn === userColor)
   const userMoves = userTurn ? game.legal : NO_MOVES
+
+  // the helps, against the bot only: two players at one screen have nobody to be helped against
+  const help = useVariantAssist({
+    assist,
+    on: !twoPlayers,
+    variant,
+    rules,
+    startFen: game.startFen,
+    moves: game.moves,
+    fens: game.fens,
+    sans: game.sans,
+    ply: game.ply,
+    over: game.over,
+    rate: userColor,
+    paused: thinking,
+  })
+  // the clock re-renders this screen every 100ms: the board's props stay the same objects between moves
+  const suggested = assist.suggest && userTurn && !twoPlayers ? help.lines[0]?.pv[0] : undefined
+  const suggestion = useMemo(() => (suggested && isUciMove(suggested) ? parseUci(suggested) : null), [suggested])
+  const viewedUci = game.ply > 0 ? game.moves[game.ply - 1] : undefined
+  const viewedQuality = assist.feedback ? help.quality(game.ply) : undefined
+  const badge = useMemo(
+    () => (viewedUci && viewedQuality && isUciMove(viewedUci) ? { square: parseUci(viewedUci).to, quality: viewedQuality } : null),
+    [viewedUci, viewedQuality],
+  )
+  const qualityList = game.moves.map((_, i) => help.quality(i + 1))
+  const qualityKey = qualityList.join()
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const qualities = useMemo(() => qualityList, [game.moves, qualityKey])
+  // the bot notices a blunder, as in standard chess
+  const lastFeedback = help.quality(moveCount)
+  useEffect(() => {
+    if (lastFeedback === 'blunder' && !endRef.current) botChat.remark('blunder', 0.7, moveCount)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [lastFeedback])
   const onUserMove = (m: VariantMove) => {
     if (endRef.current || !game.atLive || game.over) return
     const mover = game.turn
@@ -489,13 +530,16 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
       }
     : undefined
   const toReplay = (id: string) => nav(variantReplayUrl({ id, variant: variant.id }))
+  const showEval = assist.eval && !twoPlayers
 
   return (
     <>
       <GameAnnouncer moves={spoken} result={end ? endAnnouncement(end, twoPlayers ? undefined : userColor, t) : null} />
       <BoardLayout
+        above={showEval ? <EvalStrip score={help.score} orientation={orientation} /> : undefined}
         top={bar(other(orientation))}
         bottom={bar(orientation)}
+        evalBar={showEval ? <EvalBar score={help.score} orientation={orientation} /> : undefined}
         board={
           <VariantBoard
             position={position}
@@ -509,7 +553,8 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
             onMove={onUserMove}
             outcome={end && game.atLive ? end : null}
             premoves={!twoPlayers && !end && game.atLive ? userColor : undefined}
-            hint={game.atLive ? hint : null}
+            hint={game.atLive ? (hint ?? suggestion) : null}
+            badge={badge}
           />
         }
         side={
@@ -517,14 +562,22 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
             heading={<VariantHeading variant={variant} aside={tc.base > 0 && <span className="tabular shrink-0 text-sm text-fg-3">{tc.label}</span>} />}
             card={
               !twoPlayers && (
-                <BotCard bot={bot} mood={mood}>
+                <BotCard
+                  bot={bot}
+                  mood={mood}
+                  aside={
+                    <button className="btn btn-ghost btn-icon -mr-1 shrink-0" onClick={() => setAssistOpen(true)} aria-label={t('play.assist')} title={t('play.assist')}>
+                      <SlidersHorizontal size={20} weight="bold" />
+                    </button>
+                  }
+                >
                   <BotTitle name={rivalName} elo={bot.elo} />
                   {/* the bot's lines are in its bubble over the board; here its story */}
                   <p className="truncate text-sm text-fg-2">{localize(bot.bio, lang, `bots.${bot.id}.bio`)}</p>
                 </BotCard>
               )
             }
-            moves={<GameMoves sans={game.sans} ply={game.ply} onSelect={game.goto} {...numbering} ordered />}
+            moves={<GameMoves sans={game.sans} ply={game.ply} onSelect={game.goto} qualities={assist.feedback && !twoPlayers ? qualities : undefined} {...numbering} ordered />}
             nav={<GameNav ply={game.ply} goto={game.goto} flip={flip} ordered typing={typing} />}
             alert={botTurn.failed && !end && <BotFailedAlert onRetry={botTurn.retry} />}
             actions={
@@ -580,6 +633,12 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
           onRematch={restart}
           onNew={() => nav(setup)}
         />
+      )}
+      {!twoPlayers && (
+        <Sheet open={assistOpen} onClose={() => setAssistOpen(false)} title={t('play.assist')}>
+          {/* Fairy-Stockfish gives no threats or lines here: only the helps it can give */}
+          <AssistToggles hide={VARIANT_NO_ASSIST} />
+        </Sheet>
       )}
       {twoPlayers && <ResignSidesSheet open={confirm === 'resign'} onResign={resign} onCancel={() => setConfirm(null)} />}
       <ConfirmSheet

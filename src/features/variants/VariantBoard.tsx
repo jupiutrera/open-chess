@@ -4,12 +4,14 @@ import { defaults as chessgroundDefaults } from '@lichess-org/chessground/state'
 import { PieceSprite } from '../../board/PieceIcon'
 import { PromotionPicker } from '../../board/PromotionPicker'
 import { OutcomeMarks } from '../../board/OutcomeMarks'
-import { FILES, squareCell, squareCoords, squareName } from '../../board/geometry'
+import { FILES, cornerPercent, squareCell, squareCoords, squareName } from '../../board/geometry'
+import { QualityBadge } from '../../board/QualityIcon'
 import { reach } from '../../board/reach'
 import { useBoardPrefs } from '../../board/useBoardPrefs'
 import { LETTER_BY_ROLE, type Role } from '../../chess/pieces'
 import type { GameEnd, Side } from '../../chess/types'
 import { movesByOrigin } from '../../chess/util'
+import type { Quality } from '../review/classify'
 import type { FairyKind } from './catalog'
 import { pieceKind, type BoardPiece, type Position, type VariantMove } from './fen'
 
@@ -92,6 +94,8 @@ export interface VariantBoardProps {
   premoves?: Side
   /** the engine's suggestion, drawn as an arrow over the user's own drawings */
   hint?: { from: string; to: string } | null
+  /** the quality of the move shown, on its destination square */
+  badge?: { square: string; quality: Quality } | null
   /** a small picture of a position: no coordinates */
   preview?: boolean
   className?: string
@@ -148,6 +152,7 @@ export const VariantBoard = memo(function VariantBoard({
   outcome,
   premoves,
   hint,
+  badge,
   preview = false,
   className = '',
 }: VariantBoardProps) {
@@ -448,6 +453,7 @@ export const VariantBoard = memo(function VariantBoard({
         </div>
         <Drawings shapes={hint ? [{ orig: hint.from, dest: hint.to, brush: 'green' }, ...shapes] : shapes} drawing={drawing} orientation={orientation} width={width} height={height} />
         {outcome && kings && <OutcomeMarks kings={kings} outcome={outcome} orientation={orientation} width={width} height={height} />}
+        {badge && <QualityBadge key={`${badge.square}${badge.quality}`} quality={badge.quality} style={cornerPercent(badge.square, orientation, 1.5, width, height)} />}
         {asking && promoTo && (
           <PromotionPicker
             columns={width}

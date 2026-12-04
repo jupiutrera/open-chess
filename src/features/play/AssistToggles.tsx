@@ -4,14 +4,17 @@ import { Toggle } from '../../ui/kit'
 
 const KEYS: (keyof AssistSettings)[] = ['eval', 'threats', 'suggest', 'feedback', 'engine']
 
-/** The five in-game helps, stored in settings so they carry over between games. */
-export function AssistToggles() {
+/**
+ * The five in-game helps, stored in settings so they carry over between games. A mode that
+ * can't give some of them (the variants) leaves those out.
+ */
+export function AssistToggles({ hide = [] }: { hide?: (keyof AssistSettings)[] }) {
   const { t } = useTranslation()
   const assist = useSettings((s) => s.assist)
   const set = useSettings((s) => s.set)
   return (
     <div className="divide-y divide-line">
-      {KEYS.map((k) => (
+      {KEYS.filter((k) => !hide.includes(k)).map((k) => (
         <Toggle
           key={k}
           checked={assist[k]}

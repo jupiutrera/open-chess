@@ -72,6 +72,29 @@ test('a variant game left half-way is continued from the variants list', { tag: 
   await expect(page.locator('[data-sq="c2"]')).toHaveAccessibleName('c2')
 })
 
+test('a variant game against a bot has the evaluation bar and move feedback', async ({ page }) => {
+  await page.goto('/#/variants/gardner/play?bot=lola&color=w&tc=none')
+  await page.getByRole('button', { name: 'Assistance' }).click()
+  const sheet = page.getByRole('dialog')
+  // only the helps Fairy-Stockfish can give here
+  await expect(sheet.getByText('Threat arrows')).toHaveCount(0)
+  await expect(sheet.getByText('Engine', { exact: true })).toHaveCount(0)
+  const evalSwitch = sheet.locator('label', { hasText: 'Evaluation bar' }).getByRole('switch')
+  if ((await evalSwitch.getAttribute('aria-checked')) !== 'true') await evalSwitch.click()
+  const feedback = sheet.locator('label', { hasText: 'Move feedback' }).getByRole('switch')
+  if ((await feedback.getAttribute('aria-checked')) !== 'true') await feedback.click()
+  await page.keyboard.press('Escape')
+
+  await expect(page.getByRole('meter', { name: /Evaluation/ }).first()).toBeVisible()
+  await move(page, 'b2', 'b3')
+  await blackHasMoved(page)
+  // the user's move gets its grade once the engine has looked at it: in the move list, and on the board when viewed
+  const graded = page.getByRole('button', { name: /^1\. b3, \w/ })
+  await expect(graded).toBeVisible({ timeout: 30_000 })
+  await graded.click()
+  await expect(page.locator('.q-badge')).toBeVisible()
+})
+
 test('with Black, Undo does nothing before the user has moved', async ({ page }) => {
   await page.goto('/#/variants/gardner/play?bot=lola&color=b&tc=none')
   await expect(page.locator('.vboard .vsq')).toHaveCount(25)
