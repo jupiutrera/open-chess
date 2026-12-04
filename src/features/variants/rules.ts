@@ -31,12 +31,14 @@ interface Board {
 export interface Ffish {
   loadVariantConfig(ini: string): void
   startingFen(variant: string): string
-  Board: new (variant: string) => Board
+  Board: new (variant: string, fen?: string) => Board
 }
 
 export interface Rules {
   startFen(v: Variant): string
   newGame(v: Variant): VariantGame
+  /** What the move grading needs to know of a position: how many legal moves it has, and how one of them is written. */
+  inspect(v: Variant, fen: string, uci?: string | null): { legalCount: number; san: string | null }
 }
 
 /** Wraps a loaded ffish module; the variants Fairy-Stockfish doesn't ship are added once. */
@@ -45,6 +47,17 @@ export function createRules(ffish: Ffish): Rules {
   return {
     startFen: (v) => ffish.startingFen(v.engine),
     newGame: (v) => new VariantGame(new ffish.Board(v.engine), v),
+    inspect: (v, fen, uci) => {
+      const b = new ffish.Board(v.engine, fen)
+      try {
+        const legal = b.legalMoves()
+        const ucis = legal ? legal.split(' ') : []
+        return { legalCount: ucis.length, san: uci && ucis.includes(uci) ? b.sanMove(uci) : null }
+      } finally {
+        // the board lives in WebAssembly memory
+        b.delete()
+      }
+    },
   }
 }
 

@@ -51,7 +51,7 @@ const moveKey = (m: Move) => `${m.before}|${m.from}${m.to}${m.promotion ?? ''}`
  * How far back a move's grading reaches when no move before it is graded yet (feedback turned
  * on mid-game): the moves that can change its grade are the last few, not the whole game.
  */
-const GRADE_WINDOW = 8
+export const GRADE_WINDOW = 8
 
 /**
  * Moves before the stretch graded for move `p` (1-based): back to the last graded move, whose
