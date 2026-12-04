@@ -2,6 +2,7 @@ import { DEFAULT_GLICKO, updateGlicko, type Glicko } from '../puzzles/glicko'
 import type { Bot } from '../play/bots'
 import type { ChatStyle } from '../play/botChat'
 import type { PlayStyle } from '../play/styles'
+import { addOutcome, emptyWdl, type Wdl } from '../profile/gameFilter'
 
 /**
  * The league: rated games against rivals the app makes up, each one rebuilt from a seed, so a
@@ -46,6 +47,10 @@ export interface LeagueState {
   games: LeagueGame[]
   /** a rated game in progress: it counts as lost unless it is finished or picked up again */
   pending?: { rival: string; handle: string; elo: number; at: number }
+  /** the rival proposed on the league screen: kept across visits until a result or "Another rival" */
+  next?: Rival
+  /** the clock last picked for a league game */
+  clock?: string
 }
 
 export const RIVAL_PORTRAITS = 12
@@ -222,7 +227,30 @@ export function recordResult(
     abandoned: opts.abandoned || undefined,
   }
   const id = rivalId(rival)
-  return { rating, games: [...state.games, game].slice(-HISTORY), pending: state.pending?.rival === id ? undefined : state.pending }
+  // the rating moved: the proposed rival is found again around the new one
+  return {
+    ...state,
+    rating,
+    games: [...state.games, game].slice(-HISTORY),
+    pending: state.pending?.rival === id ? undefined : state.pending,
+    next: undefined,
+  }
+}
+
+/** The proposed rival, if the stored one is usable (an older or synced state may lack it). */
+export function proposedRival(state: LeagueState): Rival | null {
+  const n = state.next
+  return n && typeof n.seed === 'number' && typeof n.elo === 'number' ? n : null
+}
+
+/** The state with a proposed rival: the stored one, or a new one around the rating. */
+export function withRival(state: LeagueState, rnd = Math.random): LeagueState {
+  return proposedRival(state) ? state : { ...state, next: findRival(state.rating.rating, rnd) }
+}
+
+/** The clock to offer: the last one picked, when it is still a league clock. */
+export function leagueClock(state: LeagueState): string {
+  return (LEAGUE_CLOCKS as readonly string[]).includes(state.clock ?? '') ? state.clock! : '10+0'
 }
 
 /** A game left unfinished counts as lost, unless it is the one still saved to continue. */
@@ -235,13 +263,11 @@ export function settlePending(state: LeagueState, resumable: string | null, now 
 }
 
 /** Wins, draws and losses, overall or against one rival (by seed, whatever the strength). */
-export function record(games: LeagueGame[], seed?: number): { w: number; d: number; l: number } {
-  const out = { w: 0, d: 0, l: 0 }
+export function record(games: LeagueGame[], seed?: number): Wdl {
+  const out = emptyWdl()
   for (const g of games) {
     if (seed !== undefined && parseRivalId(g.rival)?.seed !== seed) continue
-    if (g.score === 1) out.w++
-    else if (g.score === 0.5) out.d++
-    else out.l++
+    addOutcome(out, g.score === 1 ? 'win' : g.score === 0.5 ? 'draw' : 'loss')
   }
   return out
 }
@@ -257,6 +283,17 @@ export function recentRivals(games: LeagueGame[], max = 5): Rival[] {
     out.push(r)
   }
   return out
+}
+
+/** Games left before the rating stops being provisional, counted as even games against a usual rival. */
+export function gamesUntilSettled(g: Glicko, now = Date.now()): number {
+  let r = g
+  let n = 0
+  while (r.rd > PROVISIONAL_RD && n < 50) {
+    r = updateGlicko(r, r.rating, RIVAL_RD, 0.5, now)
+    n++
+  }
+  return n
 }
 
 export function isProvisional(g: Glicko): boolean {

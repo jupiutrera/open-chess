@@ -28,10 +28,10 @@ export function SetupLayout({
   bot: Bot
   /** the start position, shown on wide screens only */
   preview: ReactNode
-  /** a short accent line under the bot's name */
+  /** a short secondary line under the bot's name */
   tagline?: ReactNode
-  /** the text under the name, cut to three lines */
-  about: ReactNode
+  /** the text under the name, cut to three lines; left out when the list already shows it */
+  about?: ReactNode
   /** a line below that text */
   extra?: ReactNode
   /** a switch above the list */
@@ -55,7 +55,7 @@ export function SetupLayout({
               <BotAvatar bot={bot} size={40} />
               <div className="relative min-w-0 flex-1">
                 <span className="font-bold">
-                  {botName(bot, lang)} <span className="font-normal text-fg-3">({bot.elo})</span>
+                  {botName(bot, lang)} <span className="tabular font-normal text-fg-3">{bot.elo}</span>
                 </span>
                 <div key={bot.id} className="speech">
                   <span>{greeting}</span>
@@ -73,14 +73,15 @@ export function SetupLayout({
               <div className="text-lg font-extrabold lg:text-xl">
                 {botName(bot, lang)} <span className="tabular font-semibold text-fg-3">{bot.elo}</span>
               </div>
-              {tagline && <div className="text-xs font-bold uppercase tracking-wide text-accent">{tagline}</div>}
-              <p className="line-clamp-3 text-ui leading-snug text-fg-2">{about}</p>
+              {tagline && <div className="text-sm text-fg-2">{tagline}</div>}
+              {about && <p className="line-clamp-3 text-ui leading-snug text-fg-2">{about}</p>}
               {extra}
             </div>
           </div>
 
           {tabs && <div className="shrink-0 border-b border-line p-2 lg:p-3">{tabs}</div>}
-          <div className="min-h-[132px] flex-1 overflow-y-auto p-3">{list}</div>
+          {/* contained: reaching the end of the list doesn't scroll or bounce the page behind it */}
+          <div className="min-h-[132px] flex-1 overflow-y-auto overscroll-contain p-3">{list}</div>
 
           <div className="shrink-0 space-y-3 border-t border-line p-3 lg:p-4">{footer}</div>
         </Panel>

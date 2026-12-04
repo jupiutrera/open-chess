@@ -4,6 +4,7 @@ import { KEY_QUALITIES, type MoveReview } from './classify'
 import { qualityColor } from '../../board/QualityIcon'
 import { formatScore } from '../../engine/engine'
 import { moveNumberLabel } from './moveNumber'
+import { qualityText } from './qualityText'
 
 /**
  * White's win probability over the game. The light area is White's share,
@@ -128,7 +129,7 @@ export function EvalGraph({
         >
           <span className="tabular text-fg-3">{moveNumberLabel(hv, startFen)}</span>{' '}
           {hoverMove.san} <span className="tabular text-fg-3">{formatScore(hoverMove.scoreAfter)}</span>{' '}
-          <span style={{ color: qualityColor(hoverMove.quality) }}>{t(`review.q.${hoverMove.quality}`)}</span>
+          <span style={{ color: qualityText(hoverMove.quality) }}>{t(`review.q.${hoverMove.quality}`)}</span>
         </div>
       )}
     </div>

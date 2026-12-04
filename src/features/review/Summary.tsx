@@ -1,13 +1,17 @@
 import { useTranslation } from 'react-i18next'
 import { DownloadSimple, ArrowsClockwise, FilmStrip } from '@phosphor-icons/react'
-import { QualityIcon, qualityColor } from '../../board/QualityIcon'
+import { QualityIcon } from '../../board/QualityIcon'
 import type { GameRow } from '../../db/db'
 import { fmtDecimal } from '../../i18n/format'
 import { EvalGraph } from './EvalGraph'
 import { MIN_RATED_MOVES, QUALITY_ORDER, countQualities, estimateRating, type MoveReview, type Quality } from './classify'
 import { moveNumberLabel } from './moveNumber'
+import { qualityText } from './qualityText'
 
-/** The game at a glance: graph, accuracy, move counts, rating, key moments and what to do next. */
+// the two players' columns; both tables share them so the figures line up
+const COL = 'w-[88px] pl-3 text-center'
+
+/** The game at a glance: accuracy, what to do next, graph, move counts, rating and key moments. */
 export function Summary({
   game,
   whiteName,
@@ -51,34 +55,81 @@ export function Summary({
   const ratedB = rated('b')
   return (
     <div className="enter flex-1 overflow-y-auto p-4">
-      <EvalGraph curve={curve} moves={moves} ply={ply} onSelect={onSelect} startFen={startFen} height={72} />
-      <div className="mt-4 grid grid-cols-[1fr_auto_auto] items-center gap-x-3 gap-y-2">
-        <span />
-        <span className="w-[76px] truncate text-center text-sm font-bold">{whiteName}</span>
-        <span className="w-[76px] truncate text-center text-sm font-bold">{blackName}</span>
+      <table className="w-full">
+        <thead>
+          <tr>
+            <td />
+            <th scope="col" className={`${COL} pb-2`}>
+              <span className="block truncate text-sm font-bold">{whiteName}</span>
+            </th>
+            <th scope="col" className={`${COL} pb-2`}>
+              <span className="block truncate text-sm font-bold">{blackName}</span>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row" className="text-left font-semibold text-fg-2">
+              {t('review.accuracy')}
+            </th>
+            <td className={COL}>
+              <span className={`tabular block rounded-md bg-side-white py-1.5 text-xl font-extrabold text-side-white-fg ${userColor === 'w' ? 'ring-2 ring-accent' : ''}`}>
+                {fmtDecimal(accuracy.white)}
+              </span>
+            </td>
+            <td className={COL}>
+              <span className={`tabular block rounded-md bg-side-black py-1.5 text-xl font-extrabold text-side-black-fg ${userColor === 'b' ? 'ring-2 ring-accent' : ''}`}>
+                {fmtDecimal(accuracy.black)}
+              </span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
 
-        <span className="font-semibold text-fg-2">{t('review.accuracy')}</span>
-        <span className={`tabular rounded-md bg-side-white py-1.5 text-center text-xl font-extrabold text-side-white-fg ${userColor === 'w' ? 'ring-2 ring-accent' : ''}`}>
-          {fmtDecimal(accuracy.white)}
-        </span>
-        <span className={`tabular rounded-md bg-side-black py-1.5 text-center text-xl font-extrabold text-side-black-fg ${userColor === 'b' ? 'ring-2 ring-accent' : ''}`}>
-          {fmtDecimal(accuracy.black)}
-        </span>
+      {/* right under the accuracy, so on phones the next step is on the first screen */}
+      <button className="btn btn-primary btn-lg mt-4 w-full" onClick={onStart}>
+        {t('review.start')}
+      </button>
+
+      <div className="mt-4">
+        <EvalGraph curve={curve} moves={moves} ply={ply} onSelect={onSelect} startFen={startFen} height={72} />
       </div>
 
-      <div className="mt-3 grid grid-cols-[1fr_auto_auto_auto] items-center gap-x-3 gap-y-1">
-        {QUALITY_ORDER.map((q) => (
-          <QualityRow key={q} q={q} w={w[q]} b={b[q]} />
-        ))}
-      </div>
-
-      {(ratedW || ratedB) && (
-        <div className="mt-3 grid grid-cols-[1fr_auto_auto] items-center gap-x-3 border-t border-line pt-3">
-          <span className="font-semibold text-fg-2">{t('review.gameRating')}</span>
-          <span className="tabular w-[76px] rounded-md border border-line py-1 text-center text-lg font-extrabold">{ratedW ? estimateRating(accuracy.white) : '–'}</span>
-          <span className="tabular w-[76px] rounded-md border border-line py-1 text-center text-lg font-extrabold">{ratedB ? estimateRating(accuracy.black) : '–'}</span>
-        </div>
-      )}
+      <table className="mt-3 w-full">
+        <caption className="sr-only">{t('review.qualityTable')}</caption>
+        {/* the names are shown once, above the accuracy; screen readers still need them as this table's headers */}
+        <thead>
+          <tr>
+            <td className="p-0" />
+            <th scope="col" className="p-0">
+              <span className="sr-only">{whiteName}</span>
+            </th>
+            <th scope="col" className="p-0">
+              <span className="sr-only">{blackName}</span>
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {QUALITY_ORDER.map((q) => (
+            <QualityRow key={q} q={q} w={w[q]} b={b[q]} />
+          ))}
+        </tbody>
+        {(ratedW || ratedB) && (
+          <tfoot>
+            <tr className="border-t border-line">
+              <th scope="row" className="pt-3 text-left font-semibold text-fg-2">
+                {t('review.gameRating')}
+              </th>
+              <td className={`${COL} pt-3`}>
+                <span className="tabular block rounded-md border border-line py-1 text-lg font-extrabold">{ratedW ? estimateRating(accuracy.white) : '–'}</span>
+              </td>
+              <td className={`${COL} pt-3`}>
+                <span className="tabular block rounded-md border border-line py-1 text-lg font-extrabold">{ratedB ? estimateRating(accuracy.black) : '–'}</span>
+              </td>
+            </tr>
+          </tfoot>
+        )}
+      </table>
       {game.opening && (
         <p className="mt-3 text-sm text-fg-3">
           {t('review.opening')}: <span className="text-fg-2">{game.opening}</span>
@@ -96,7 +147,7 @@ export function Summary({
                     {moveNumberLabel(m.ply, startFen, '...')}
                   </span>
                   <span className="font-bold">{m.san}</span>
-                  <span className="ml-auto truncate text-sm" style={{ color: qualityColor(m.quality) }}>
+                  <span className="ml-auto truncate text-sm" style={{ color: qualityText(m.quality) }}>
                     {t(`review.q.${m.quality}`)}
                   </span>
                 </button>
@@ -105,22 +156,37 @@ export function Summary({
           </ul>
         </div>
       )}
-      <button className="btn btn-primary btn-lg mt-4 w-full" onClick={onStart}>
-        {t('review.start')}
+      <ReviewActions className="mt-4" onExport={onExport} onReanalyze={onReanalyze} onVideo={onVideo} />
+    </div>
+  )
+}
+
+/** Export PGN, analyze again and export video: in the summary, and in the moves view's sheet. */
+export function ReviewActions({
+  onExport,
+  onReanalyze,
+  onVideo,
+  className = '',
+}: {
+  onExport: () => void
+  onReanalyze: () => void
+  onVideo?: () => void
+  className?: string
+}) {
+  const { t } = useTranslation()
+  return (
+    <div className={`grid grid-cols-2 gap-2 ${className}`}>
+      <button className="btn" onClick={onExport}>
+        <DownloadSimple size={18} weight="bold" /> {t('review.exportPgn')}
       </button>
-      <div className="mt-2 grid grid-cols-2 gap-2">
-        <button className="btn" onClick={onExport}>
-          <DownloadSimple size={18} weight="bold" /> {t('review.exportPgn')}
+      <button className="btn" onClick={onReanalyze}>
+        <ArrowsClockwise size={18} weight="bold" /> {t('review.reanalyze')}
+      </button>
+      {onVideo && (
+        <button className="btn col-span-2" onClick={onVideo}>
+          <FilmStrip size={18} weight="bold" /> {t('review.video.button')}
         </button>
-        <button className="btn" onClick={onReanalyze}>
-          <ArrowsClockwise size={18} weight="bold" /> {t('review.reanalyze')}
-        </button>
-        {onVideo && (
-          <button className="btn col-span-2" onClick={onVideo}>
-            <FilmStrip size={18} weight="bold" /> {t('review.video.button')}
-          </button>
-        )}
-      </div>
+      )}
     </div>
   )
 }
@@ -128,13 +194,16 @@ export function Summary({
 function QualityRow({ q, w, b }: { q: Quality; w: number; b: number }) {
   const { t } = useTranslation()
   return (
-    <>
-      <span className="text-ui font-semibold" style={{ color: qualityColor(q) }}>
-        {t(`review.q.${q}`)}
-      </span>
-      <span className={`tabular w-[60px] text-center font-bold ${w ? '' : 'text-fg-3'}`}>{w}</span>
-      <QualityIcon quality={q} size={22} />
-      <span className={`tabular w-[60px] text-center font-bold ${b ? '' : 'text-fg-3'}`}>{b}</span>
-    </>
+    <tr>
+      {/* the colour stays on the icon; the label is text that has to read at 4.5:1 */}
+      <th scope="row" className="py-1 text-left">
+        <span className="flex items-center gap-2 text-ui font-semibold" style={{ color: qualityText(q) }}>
+          <QualityIcon quality={q} size={22} />
+          {t(`review.q.${q}`)}
+        </span>
+      </th>
+      <td className={`tabular py-1 font-bold ${COL} ${w ? '' : 'text-fg-3'}`}>{w}</td>
+      <td className={`tabular py-1 font-bold ${COL} ${b ? '' : 'text-fg-3'}`}>{b}</td>
+    </tr>
   )
 }

@@ -1,8 +1,8 @@
-import { useCallback, useEffect, useMemo, useReducer, useRef, useState } from 'react'
+import { useCallback, useEffect, useId, useMemo, useReducer, useRef, useState } from 'react'
 import { Link, Navigate, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Chess } from 'chess.js'
-import { CaretLeft, CaretRight, ArrowsDownUp, ChartLineUp, MagnifyingGlass } from '@phosphor-icons/react'
+import { CaretLeft, CaretRight, ArrowsDownUp, ChartLineUp, MagnifyingGlass, DotsThreeVertical } from '@phosphor-icons/react'
 import { VideoExport, canExportVideo } from './video/VideoExport'
 import type { DrawShape } from '@lichess-org/chessground/draw'
 import { Board } from '../../board/Board'
@@ -20,7 +20,7 @@ import { playMoveSound, play } from '../../chess/sounds'
 import { sharedEngine, type PvLine, type Score } from '../../engine/engine'
 import type { GameRow } from '../../db/db'
 import { useSettings } from '../../settings'
-import { BoardScreenSkeleton, Panel, toast } from '../../ui/kit'
+import { BoardScreenSkeleton, Panel, ProgressBar, Sheet, focusPageHeading, previousIsInApp, toast } from '../../ui/kit'
 import { NotFound } from '../../ui/NotFound'
 import { botById } from '../play/bots'
 import { BotAvatar } from '../play/BotAvatar'
@@ -32,27 +32,34 @@ import { annotatedPgn } from './pgnExport'
 import { aboutReply, bestLineAt, explainPly, positionScore, type StoredReview } from './explain'
 import { playLine } from './line'
 import { NO_OVERLAY, overlayReducer, overlayView, type OverlayAction } from './overlay'
-import { Summary } from './Summary'
-import { Coach } from './Coach'
+import { ReviewActions, Summary } from './Summary'
+import { Coach, coachSentence, describeWhy } from './Coach'
+import { moveNumberLabel } from './moveNumber'
+import { spokenSan } from '../../board/speech'
 import { EngineLines } from './EngineLines'
 import { MoveNav, NavButton } from '../analysis/MoveNav'
 import { variantReplayUrl } from '../variants/links'
 
 type Mode = 'summary' | 'moves'
+/** analysis progress; `eta` is the estimated time left in ms, once there is a pace to go by */
+type Progress = { done: number; total: number; eta: number | null }
 
 export default function Review() {
   const { id = '' } = useParams()
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const nav = useNavigate()
   const depth = useSettings((s) => s.reviewDepth)
   const [game, setGame] = useState<GameRow | null | undefined>(undefined)
-  const [progress, setProgress] = useState<{ done: number; total: number } | null>(null)
+  const [progress, setProgress] = useState<Progress | null>(null)
   const [engineFailed, setEngineFailed] = useState(false)
-  // ?ply=N opens the moves view on that move
-  const [search] = useSearchParams()
+  // ?ply=N is the moves view on that move (0 too); without it, the summary. Kept in the URL so a reload stays put
+  const [search, setSearch] = useSearchParams()
   const startPly = Math.max(0, Math.floor(Number(search.get('ply')) || 0))
-  const [mode, setMode] = useState<Mode>(startPly ? 'moves' : 'summary')
+  const [mode, setMode] = useState<Mode>(search.has('ply') ? 'moves' : 'summary')
   const [ply, setPly] = useState(startPly)
+  const [moreOpen, setMoreOpen] = useState(false)
+  const headerRef = useRef<HTMLDivElement>(null)
+  const keyLabelId = useId()
   const [orientation, setOrientation] = useState<'white' | 'black'>('white')
   // the best move, a retry or a picked engine line, shown over the viewed move
   const [overlay, dispatch] = useReducer(overlayReducer, NO_OVERLAY)
@@ -95,9 +102,13 @@ export default function Review() {
   useEffect(() => {
     if (!game || game.review || game.variant) return
     const signal = { cancelled: false }
-    setProgress({ done: 0, total: 1 })
+    setProgress({ done: 0, total: 1, eta: null })
     setEngineFailed(false)
-    analyzeGame(game, depth, (done, total) => setProgress({ done, total }), signal).then(
+    const t0 = performance.now()
+    // time left from the pace so far; the first moves include the engine's start-up, so wait for a few
+    const onProgress = (done: number, total: number) =>
+      setProgress({ done, total, eta: done >= 3 && done < total ? ((performance.now() - t0) / done) * (total - done) : null })
+    analyzeGame(game, depth, onProgress, signal).then(
       (review) => {
         if (review && !signal.cancelled) {
           setGame({ ...game, review })
@@ -117,6 +128,8 @@ export default function Review() {
   const qualities = useMemo(() => game?.review?.moves.map((m) => m.quality), [game?.review])
   const review = game?.review
   const total = parsed?.moves.length ?? 0
+  // the summary shows where the game ended, with the result on the kings
+  const at = mode === 'summary' && review ? total : ply
   // the turning points: great finds and errors, the user's own when we know their colour
   const keyMoments = useMemo(
     () =>
@@ -140,31 +153,63 @@ export default function Review() {
     setGame(fresh)
   }
 
-  const goto = useCallback(
-    (p: number) => {
+  // shows move `p`, coming from move `from`; any step from the summary opens the moves view
+  const moveTo = useCallback(
+    (p: number, from: number) => {
       if (!parsed) return
       const next = Math.max(0, Math.min(total, p))
       switchOverlay({ type: 'clear' })
-      setPly((cur) => {
-        if (next === cur + 1) {
-          const c = new Chess(parsed.fens[cur])
-          const m = playUci(c, parsed.moves[cur].uci)
-          if (m) playMoveSound(m)
-        }
-        return next
-      })
+      if (next === from + 1 && from < total) {
+        const c = new Chess(parsed.fens[from])
+        const m = playUci(c, parsed.moves[from].uci)
+        if (m) playMoveSound(m)
+      }
+      if (review) setMode('moves')
+      setPly(next)
     },
-    [parsed, total, switchOverlay],
+    [parsed, total, switchOverlay, review],
   )
+  const goto = useCallback((p: number) => moveTo(p, at), [moveTo, at])
+  const startReview = () => moveTo(1, 0)
+  const backToSummary = () => {
+    switchOverlay({ type: 'clear' })
+    setMode('summary')
+    // the back button goes away with the moves view
+    focusPageHeading()
+  }
 
   // why the viewed move was bad; the line after it starts with the opponent's reply
   const { why, replyLine } = useMemo(() => {
-    if (!review || !parsed || ply === 0) return { why: null, replyLine: undefined }
-    return { why: explainPly(review, parsed.fens, ply), replyLine: bestLineAt(review, ply) }
-  }, [review, parsed, ply])
+    if (!review || !parsed || at === 0) return { why: null, replyLine: undefined }
+    return { why: explainPly(review, parsed.fens, at), replyLine: bestLineAt(review, at) }
+  }, [review, parsed, at])
 
   const keyGoto = useCallback((p: number) => lineKeys.current?.(p) || goto(p), [goto])
-  useBoardKeys({ ply, total, goto: keyGoto, flip })
+  useBoardKeys({ ply: at, total, goto: keyGoto, flip })
+
+  // the view and the move go to the URL (replacing the entry), so a reload or a shared link opens the same place
+  const wantPly = mode === 'moves' ? String(ply) : null
+  useEffect(() => {
+    if (!parsed || ply > parsed.moves.length || search.get('ply') === wantPly) return
+    setSearch(
+      (prev) => {
+        const next = new URLSearchParams(prev)
+        if (wantPly === null) next.delete('ply')
+        else next.set('ply', wantPly)
+        return next
+      },
+      { replace: true },
+    )
+  }, [parsed, ply, wantPly, search, setSearch])
+
+  // on phones the summary leaves the page scrolled down to the panel: bring the whole board back into view
+  const prevMode = useRef(mode)
+  useEffect(() => {
+    const was = prevMode.current
+    prevMode.current = mode
+    if (was !== 'summary' || mode !== 'moves' || !matchMedia('(max-width: 63.98rem)').matches) return
+    headerRef.current?.closest('.board-layout')?.querySelector('.bl-board')?.scrollIntoView({ block: 'start' })
+  }, [mode])
 
   // a ?ply past the end of the game lands on its last move
   useEffect(() => {
@@ -187,16 +232,16 @@ export default function Review() {
       />
     )
 
-  const current: MoveReview | undefined = review && ply > 0 ? review.moves[ply - 1] : undefined
-  const positionLines = mode === 'moves' && !variation && !retry ? review?.lines?.[ply] : undefined
+  const current: MoveReview | undefined = review && at > 0 ? review.moves[at - 1] : undefined
+  const positionLines = mode === 'moves' && !variation && !retry ? review?.lines?.[at] : undefined
   const pickedLine = lineArrow !== null ? positionLines?.[lineArrow] : undefined
-  const lineView = pickedLine && lineStep > 0 ? playLine(parsed.fens[ply], pickedLine.pv, lineStep) : null
-  const lineLength = pickedLine ? playLine(parsed.fens[ply], pickedLine.pv, pickedLine.pv.length).played : 0
+  const lineView = pickedLine && lineStep > 0 ? playLine(parsed.fens[at], pickedLine.pv, lineStep) : null
+  const lineLength = pickedLine ? playLine(parsed.fens[at], pickedLine.pv, pickedLine.pv.length).played : 0
   const stepLine = (d: number) => {
     const next = Math.max(0, Math.min(lineLength, lineStep + d))
     if (next === lineStep || !pickedLine) return
     if (next > lineStep) {
-      const m = playLine(parsed.fens[ply], pickedLine.pv, next).last
+      const m = playLine(parsed.fens[at], pickedLine.pv, next).last
       if (m) playMoveSound(m)
     }
     dispatch({ type: 'step', step: next })
@@ -204,25 +249,25 @@ export default function Review() {
   lineKeys.current = pickedLine
     ? (p) => {
         // ← → step the line (also at the game's ends, where the target ply is clamped); ← from its start leaves it
-        if (p === ply + 1 || (p === ply && ply === total)) stepLine(1)
-        else if (p === ply - 1 || (p === ply && ply === 0)) {
+        if (p === at + 1 || (p === at && at === total)) stepLine(1)
+        else if (p === at - 1 || (p === at && at === 0)) {
           if (lineStep > 0) stepLine(-1)
           else dispatch({ type: 'clear' })
         } else return false
         return true
       }
     : null
-  const fen = variation?.fen ?? lineView?.fen ?? (retry ? parsed.fens[ply - 1] : parsed.fens[ply])
+  const fen = variation?.fen ?? lineView?.fen ?? (retry ? parsed.fens[at - 1] : parsed.fens[at])
   const lastMove: [string, string] | null = variation
     ? variation.lastMove
     : lineView?.last
       ? [lineView.last.from, lineView.last.to]
       : retry
-      ? ply > 1
-        ? [parsed.moves[ply - 2].from, parsed.moves[ply - 2].to]
+      ? at > 1
+        ? [parsed.moves[at - 2].from, parsed.moves[at - 2].to]
         : null
-      : ply > 0
-        ? [parsed.moves[ply - 1].from, parsed.moves[ply - 1].to]
+      : at > 0
+        ? [parsed.moves[at - 1].from, parsed.moves[at - 1].to]
         : null
   const score: Score | undefined = current ? current.scoreAfter : review ? positionScore(review, 0) : undefined
 
@@ -241,12 +286,12 @@ export default function Review() {
     mode === 'moves' && !retry
       ? variation
         ? variation.quality && { square: variation.lastMove[1], quality: variation.quality }
-        : !lineView && current && { square: parsed.moves[ply - 1].to, quality: current.quality }
+        : !lineView && current && { square: parsed.moves[at - 1].to, quality: current.quality }
       : null
 
   const h = parsed.headers
   const result = (h.Result ?? game.result) as '1-0' | '0-1' | '1/2-1/2' | '*'
-  const outcome = ply === total && !variation && !retry && !lineView && result !== '*' ? { result, reason: endReason(h.Termination, fen) } : null
+  const outcome = at === total && !variation && !retry && !lineView && result !== '*' ? { result, reason: endReason(h.Termination, fen) } : null
 
   const cap = capturedPieces(fen, parsed.startFen)
   const bot = game.botId ? botById(game.botId) : undefined
@@ -268,7 +313,7 @@ export default function Review() {
 
   const showBest = () => {
     if (!current?.bestUci) return
-    const c = new Chess(parsed.fens[ply - 1])
+    const c = new Chess(parsed.fens[at - 1])
     const m = playUci(c, current.bestUci)
     if (!m) return
     playMoveSound(m)
@@ -279,7 +324,7 @@ export default function Review() {
 
   const onRetryMove = async (from: string, to: string, promotion?: string) => {
     if (!current) return
-    const before = parsed.fens[ply - 1]
+    const before = parsed.fens[at - 1]
     const c = new Chess(before)
     const m = playUci(c, from + to + (promotion ?? ''))
     if (!m) return
@@ -289,14 +334,14 @@ export default function Review() {
     const uci = uciOf(m)
     let good = uci === current.bestUci && uci !== current.uci
     if (!good && uci !== current.uci) {
-      const moves = [...parsed.moves.slice(0, ply - 1).map((x) => x.uci), uci]
+      const moves = [...parsed.moves.slice(0, at - 1).map((x) => x.uci), uci]
       let after: Score
       try {
         // a mating or stalemating retry ends the game, so the engine has no lines to score it;
         // nor does a third repetition, which is a draw
         after =
           terminalScore(c.fen()) ??
-          (repetitionDraws([...parsed.fens.slice(0, ply), c.fen()])[ply] ? { cp: 0 } : null) ??
+          (repetitionDraws([...parsed.fens.slice(0, at), c.fen()])[at] ? { cp: 0 } : null) ??
           (await sharedEngine().search(c.fen(), { depth: 12, history: { startFen: parsed.startFen, moves } })).lines[0]?.score ?? { cp: 0 }
       } catch {
         if (gen !== retryGen.current) return
@@ -306,7 +351,7 @@ export default function Review() {
       }
       // the user moved on (or moved again) while the engine was thinking
       if (gen !== retryGen.current) return
-      const beforePos = { fen: before, score: positionScore(review!, ply - 1), lines: positionLinesFor(review!, ply - 1, current.bestUci) }
+      const beforePos = { fen: before, score: positionScore(review!, at - 1), lines: positionLinesFor(review!, at - 1, current.bestUci) }
       good = retryAccepted(beforePos, { fen: c.fen(), lines: [], score: after }, uci, current.uci)
     }
     if (good) {
@@ -321,6 +366,20 @@ export default function Review() {
 
   const userColor = game.userColor
   const retryable = current && BAD_QUALITIES.includes(current.quality)
+  const inMoves = mode === 'moves' && !!review
+  const onVideo = canExportVideo() ? () => setVideoOpen(true) : undefined
+  const announcement = !inMoves
+    ? ''
+    : current
+      ? [
+          `${moveNumberLabel(at, parsed.startFen, '...')} ${coachSentence(current, retry, spokenSan(current.san, t), t)}`,
+          why && !retry ? describeWhy(why, t, i18n.language) : '',
+        ]
+          .filter(Boolean)
+          .join(' ')
+      : t('review.graphStart')
+  // leaving drops the analysis: the effect's cleanup cancels it and stops the engine
+  const cancelAnalysis = () => (previousIsInApp() ? nav(-1) : nav('/games', { replace: true }))
 
   return (
     <BoardLayout
@@ -342,16 +401,43 @@ export default function Review() {
       }
       side={
         <Panel className="flex flex-col overflow-hidden lg:h-full">
-          <div className="flex items-center gap-2 border-b border-line px-4 py-3">
-            <ChartLineUp size={20} weight="bold" className="text-accent" />
+          <div ref={headerRef} className="flex items-center gap-2 border-b border-line px-4 py-3">
+            {inMoves ? (
+              <button
+                className="btn btn-ghost btn-icon -ml-2"
+                onClick={backToSummary}
+                aria-label={t('review.backToSummary')}
+                title={t('review.backToSummary')}
+              >
+                <CaretLeft size={20} weight="bold" />
+              </button>
+            ) : (
+              <ChartLineUp size={20} weight="bold" className="text-accent" />
+            )}
             <h1 className="text-lg font-extrabold">{t('review.title')}</h1>
-            <button className="btn btn-ghost btn-icon ml-auto -mr-2" onClick={flip} aria-label={t('common.flip')}>
+            {inMoves && (
+              <button
+                className="btn btn-ghost btn-icon ml-auto"
+                onClick={() => setMoreOpen(true)}
+                aria-label={t('review.more')}
+                title={t('review.more')}
+                aria-haspopup="dialog"
+              >
+                <DotsThreeVertical size={20} weight="bold" />
+              </button>
+            )}
+            <button
+              className={`btn btn-ghost btn-icon -mr-2 ${inMoves ? '' : 'ml-auto'}`}
+              onClick={flip}
+              aria-label={t('common.flip')}
+              title={t('common.flip')}
+            >
               <ArrowsDownUp size={20} weight="bold" />
             </button>
           </div>
 
           {!review ? (
-            <Analyzing progress={progress} failed={engineFailed} />
+            <Analyzing progress={progress} failed={engineFailed} onCancel={cancelAnalysis} />
           ) : mode === 'summary' ? (
             <Summary
               game={game}
@@ -360,21 +446,15 @@ export default function Review() {
               moves={review.moves}
               accuracy={review.accuracy}
               userColor={userColor}
-              onStart={() => {
-                setMode('moves')
-                goto(1)
-              }}
+              onStart={startReview}
               curve={review.curve}
-              ply={ply}
-              onSelect={(p) => {
-                setMode('moves')
-                goto(p)
-              }}
+              ply={at}
+              onSelect={goto}
               keyMoments={keyMoments}
               startFen={parsed.startFen}
               onExport={exportPgn}
               onReanalyze={reanalyze}
-              onVideo={canExportVideo() ? () => setVideoOpen(true) : undefined}
+              onVideo={onVideo}
             />
           ) : (
             <>
@@ -385,47 +465,52 @@ export default function Review() {
                 variation={!!variation && !retry}
                 onBest={showBest}
                 onRetry={retryable ? startRetry : undefined}
+                opening={game.opening}
               />
               {!variation && !retry && (
                 <EngineLines
-                  fen={parsed.fens[ply]}
+                  fen={parsed.fens[at]}
                   lines={positionLines}
                   missing={!review.lines}
                   picked={lineArrow}
                   step={lineStep}
                   onPick={(i) => switchOverlay({ type: 'pick', index: i })}
                   onStep={stepLine}
+                  onReanalyze={reanalyze}
                 />
               )}
-              <div className="px-3 pt-3">
-                <EvalGraph curve={review.curve} moves={review.moves} ply={ply} onSelect={goto} startFen={parsed.startFen} height={64} />
+              {/* the key-moment arrows belong to the graph, whose dots mark those moments; the move list is its own block */}
+              <div className="border-b border-line px-3 py-3">
+                <EvalGraph curve={review.curve} moves={review.moves} ply={at} onSelect={goto} startFen={parsed.startFen} height={64} />
+                {keyMoments.length > 0 && (
+                  <div className="mt-2 flex items-center gap-2 text-sm" role="group" aria-labelledby={keyLabelId}>
+                    <span id={keyLabelId} className="font-semibold text-fg-3">
+                      {t('review.keyMoments')}
+                    </span>
+                    <button
+                      className="btn btn-ghost btn-icon ml-auto"
+                      aria-label={t('review.prevKey')}
+                      title={t('review.prevKey')}
+                      disabled={!keyMoments.some((m) => m.ply < at)}
+                      onClick={() => goto([...keyMoments].reverse().find((m) => m.ply < at)!.ply)}
+                    >
+                      <CaretLeft size={18} weight="bold" />
+                    </button>
+                    <button
+                      className="btn btn-ghost btn-icon -mr-1"
+                      aria-label={t('review.nextKey')}
+                      title={t('review.nextKey')}
+                      disabled={!keyMoments.some((m) => m.ply > at)}
+                      onClick={() => goto(keyMoments.find((m) => m.ply > at)!.ply)}
+                    >
+                      <CaretRight size={18} weight="bold" />
+                    </button>
+                  </div>
+                )}
               </div>
-              {keyMoments.length > 0 && (
-                <div className="flex items-center gap-2 px-3 pt-2 text-sm">
-                  <span className="font-semibold text-fg-3">{t('review.keyMoments')}</span>
-                  <button
-                    className="btn btn-ghost btn-icon ml-auto"
-                    aria-label={t('review.prevKey')}
-                    title={t('review.prevKey')}
-                    disabled={!keyMoments.some((m) => m.ply < ply)}
-                    onClick={() => goto([...keyMoments].reverse().find((m) => m.ply < ply)!.ply)}
-                  >
-                    <CaretLeft size={18} weight="bold" />
-                  </button>
-                  <button
-                    className="btn btn-ghost btn-icon"
-                    aria-label={t('review.nextKey')}
-                    title={t('review.nextKey')}
-                    disabled={!keyMoments.some((m) => m.ply > ply)}
-                    onClick={() => goto(keyMoments.find((m) => m.ply > ply)!.ply)}
-                  >
-                    <CaretRight size={18} weight="bold" />
-                  </button>
-                </div>
-              )}
               <MoveList
                 sans={sans}
-                ply={ply}
+                ply={at}
                 onSelect={goto}
                 qualities={qualities}
                 {...moveNumbering(parsed.startFen)}
@@ -433,26 +518,27 @@ export default function Review() {
               />
             </>
           )}
+          {/* the move, its verdict and the coach's reason, read out as the viewed move changes */}
+          <div role="status" aria-live="polite" aria-atomic className="sr-only">
+            {announcement}
+          </div>
 
           <MoveNav
-            ply={ply}
+            ply={at}
             total={total}
             goto={goto}
             iconSize={22}
             titled
             next={
+              // neutral like its neighbours: "Start review" is the one primary action of the summary
               <button
-                className="btn btn-primary"
-                onClick={() => {
-                  if (mode === 'summary' && review) {
-                    setMode('moves')
-                    goto(Math.max(ply, 1))
-                  } else goto(ply + 1)
-                }}
+                className="btn px-0"
+                onClick={() => (inMoves ? goto(at + 1) : startReview())}
                 aria-label={t('review.next')}
+                title={t('review.next')}
                 disabled={!review}
               >
-                <CaretRight size={24} weight="bold" />
+                <CaretRight size={22} weight="bold" />
               </button>
             }
             extra={
@@ -473,6 +559,26 @@ export default function Review() {
               orientation={orientation}
             />
           )}
+          {/* the summary's other actions, for the moves view */}
+          <Sheet open={moreOpen} onClose={() => setMoreOpen(false)} title={t('review.more')}>
+            <ReviewActions
+              onExport={() => {
+                setMoreOpen(false)
+                exportPgn()
+              }}
+              onReanalyze={() => {
+                setMoreOpen(false)
+                void reanalyze()
+              }}
+              onVideo={
+                onVideo &&
+                (() => {
+                  setMoreOpen(false)
+                  onVideo()
+                })
+              }
+            />
+          </Sheet>
         </Panel>
       }
     />
@@ -495,7 +601,7 @@ function endReason(termination: string | undefined, fen: string): string {
   return t || 'other'
 }
 
-function Analyzing({ progress, failed }: { progress: { done: number; total: number } | null; failed: boolean }) {
+function Analyzing({ progress, failed, onCancel }: { progress: Progress | null; failed: boolean; onCancel: () => void }) {
   const { t } = useTranslation()
   if (failed) {
     return (
@@ -507,19 +613,23 @@ function Analyzing({ progress, failed }: { progress: { done: number; total: numb
       </div>
     )
   }
-  const pct = progress ? (progress.done / Math.max(1, progress.total)) * 100 : 0
+  const eta = progress?.eta
+  // rounded so the figure does not flicker from move to move
+  const etaText =
+    eta == null ? null : eta < 55_000 ? t('review.etaSeconds', { count: Math.max(5, Math.round(eta / 5000) * 5) }) : t('review.etaMinutes', { count: Math.round(eta / 60_000) })
   return (
     <div className="flex flex-1 flex-col items-center justify-center gap-4 p-8 text-center">
       <div className="text-lg font-bold">{t('review.analyzing')}</div>
-      <div className="h-2 w-full max-w-[260px] overflow-hidden rounded-full bg-panel-2">
-        <div
-          className="h-full rounded-full bg-accent"
-          style={{ transform: `translateX(${pct - 100}%)`, transition: 'transform 250ms var(--ease-out)' }}
-        />
-      </div>
+      <ProgressBar value={progress?.done ?? 0} max={Math.max(1, progress?.total ?? 1)} label={t('review.analyzing')} className="w-full max-w-[260px]" />
       {progress && (
-        <div className="tabular text-sm text-fg-3">{t('review.progress', { n: progress.done, total: progress.total })}</div>
+        <div className="tabular text-sm text-fg-3">
+          <p>{t('review.progress', { n: progress.done, total: progress.total })}</p>
+          {etaText && <p>{etaText}</p>}
+        </div>
       )}
+      <button className="btn" onClick={onCancel}>
+        {t('common.cancel')}
+      </button>
     </div>
   )
 }

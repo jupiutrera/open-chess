@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { ArrowCounterClockwise, Flag, Handshake, Lightbulb, X } from '@phosphor-icons/react'
 import { BoardLayout } from '../../board/BoardLayout'
-import { PlayerBar, SIDE_HUE, sideBar } from '../../board/PlayerBar'
+import { PlayerBar, SideAvatar, sideBar } from '../../board/PlayerBar'
 import { useBoardKeys } from '../../board/useBoardKeys'
 import { GameAnnouncer } from '../../board/GameAnnouncer'
 import { play } from '../../chess/sounds'
@@ -14,12 +14,12 @@ import { isUciMove, parseUci } from '../../chess/util'
 import { db, type GameRow } from '../../db/db'
 import { saveGame } from '../../db/games'
 import { localize } from '../../i18n/content'
-import { BoardScreenSkeleton, ConfirmSheet, Panel, toast } from '../../ui/kit'
+import { BoardScreenSkeleton, ConfirmSheet, toast } from '../../ui/kit'
 import { NotFound } from '../../ui/NotFound'
 import { useSettings } from '../../settings'
 import { botAcceptsDraw, botName } from '../play/bots'
 import { BotAvatar, type Mood } from '../play/BotAvatar'
-import { ActionButton, ActionRow, BotCard, BotFailedAlert, BotTitle, EndActions, GameMoves, GameNav } from '../play/game/GamePanel'
+import { ActionButton, ActionRow, BotCard, BotFailedAlert, BotTitle, EndActions, GameHeading, GameMoves, GameNav, GameSidePanel, ResignSidesSheet } from '../play/game/GamePanel'
 import { botMood, userOutcome } from '../play/game/result'
 import { useBotChat } from '../play/game/useBotChat'
 import { useBotTurn } from '../play/game/useBotTurn'
@@ -128,17 +128,11 @@ function numberingOf(startFen: string) {
 function VariantHeading({ variant, aside, children }: { variant: Variant; aside?: ReactNode; children?: ReactNode }) {
   const { t } = useTranslation()
   return (
-    <div className="border-b border-line p-3 max-lg:order-first">
-      <div className="flex items-baseline gap-2">
-        <h1 tabIndex={-1} className="min-w-0 flex-1 text-lg font-bold leading-tight text-balance">
-          {t(`variants.v.${variant.id}.name`)}
-        </h1>
-        {aside}
-      </div>
+    <GameHeading title={t(`variants.v.${variant.id}.name`)} aside={aside}>
       {children}
       {/* the rule is what the game is about: it wraps instead of being cut off */}
       <p className="mt-0.5 text-sm text-fg-2 text-pretty">{t(`variants.v.${variant.id}.rule`)}</p>
-    </div>
+    </GameHeading>
   )
 }
 
@@ -398,13 +392,16 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
     } else toast(t('play.drawDeclined', { name: rivalName }))
   }
 
+  // with two players either side may give up; against the bot, the user
+  const resign = (loser: Side) => {
+    setConfirm(null)
+    if (!endRef.current) void finish({ result: loser === 'w' ? '0-1' : '1-0', reason: 'resign' })
+  }
   const decide = () => {
     const kind = confirm
     setConfirm(null)
     if (endRef.current) return
-    // with two players, the side to move is the one giving up
-    const loser = twoPlayers ? game.turn : userColor
-    if (kind === 'resign') void finish({ result: loser === 'w' ? '0-1' : '1-0', reason: 'resign' })
+    if (kind === 'resign') resign(userColor)
     else if (kind === 'draw') void finish({ result: '1/2-1/2', reason: 'agreement' })
   }
 
@@ -468,9 +465,10 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
         rating={tags.length ? tags.join(' · ') : undefined}
         {...sideBar(c, material, clock)}
         thinking={isBot && thinking ? t('play.thinking') : undefined}
-        avatar={isBot ? <BotAvatar bot={bot} mood={mood} size={40} /> : undefined}
+        // two players at one screen: nothing else says whose turn it is when there is no clock
+        turn={twoPlayers && !end && game.atLive && game.turn === c ? t('play.toMove') : undefined}
+        avatar={isBot ? <BotAvatar bot={bot} mood={mood} size={40} /> : twoPlayers ? <SideAvatar side={c} /> : undefined}
         bubble={isBot ? (chat ?? undefined) : undefined}
-        hue={twoPlayers ? SIDE_HUE[c] : undefined}
       />
     )
   }
@@ -515,39 +513,59 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
           />
         }
         side={
-          <Panel className="flex flex-col lg:h-full">
-            <VariantHeading variant={variant} aside={tc.base > 0 && <span className="tabular shrink-0 text-sm text-fg-3">{tc.label}</span>} />
-            {/* on phones the game actions come first, right under the rule; the bot card goes last */}
-            {!twoPlayers && (
-              <BotCard bot={bot} mood={mood}>
-                <BotTitle name={rivalName} elo={bot.elo} />
-                <p key={chat?.key} className="enter truncate text-sm text-fg-2" title={chat?.text}>
-                  {chat?.text ?? localize(bot.bio, lang, `bots.${bot.id}.bio`)}
-                </p>
-              </BotCard>
-            )}
-            <GameMoves sans={game.sans} ply={game.ply} onSelect={game.goto} {...numbering} ordered />
-            <GameNav ply={game.ply} goto={game.goto} flip={flip} ordered typing={typing} />
-            {botTurn.failed && !end && <BotFailedAlert onRetry={botTurn.retry} />}
-            <ActionRow cols={twoPlayers ? 3 : 4} ordered>
-              {end ? (
-                <EndActions savedId={savedId} onReview={toReplay} onRematch={restart} onNew={() => nav(setup)} />
-              ) : (
-                <>
-                  {!twoPlayers && (
-                    <ActionButton icon={<Lightbulb size={22} weight="bold" />} label={t('play.hint')} onClick={showHint} disabled={game.turn !== userColor || !game.atLive} />
-                  )}
-                  <ActionButton icon={<ArrowCounterClockwise size={22} weight="bold" />} label={t('play.undo')} onClick={takeback} disabled={moveCount < undoPlies} />
-                  <ActionButton icon={<Handshake size={22} weight="bold" />} label={t('play.draw')} onClick={offerDraw} disabled={thinking || offering || canAbort} />
-                  {canAbort ? (
-                    <ActionButton icon={<X size={22} weight="bold" />} label={t('play.abort')} onClick={abort} />
-                  ) : (
-                    <ActionButton icon={<Flag size={22} weight="bold" />} label={t('play.resign')} onClick={() => setConfirm('resign')} />
-                  )}
-                </>
-              )}
-            </ActionRow>
-          </Panel>
+          <GameSidePanel
+            heading={<VariantHeading variant={variant} aside={tc.base > 0 && <span className="tabular shrink-0 text-sm text-fg-3">{tc.label}</span>} />}
+            card={
+              !twoPlayers && (
+                <BotCard bot={bot} mood={mood}>
+                  <BotTitle name={rivalName} elo={bot.elo} />
+                  {/* the bot's lines are in its bubble over the board; here its story */}
+                  <p className="truncate text-sm text-fg-2">{localize(bot.bio, lang, `bots.${bot.id}.bio`)}</p>
+                </BotCard>
+              )
+            }
+            moves={<GameMoves sans={game.sans} ply={game.ply} onSelect={game.goto} {...numbering} ordered />}
+            nav={<GameNav ply={game.ply} goto={game.goto} flip={flip} ordered typing={typing} />}
+            alert={botTurn.failed && !end && <BotFailedAlert onRetry={botTurn.retry} />}
+            actions={
+              <ActionRow cols={twoPlayers ? 3 : 4} ordered note={!end && canAbort ? t('play.abortNote') : undefined}>
+                {end ? (
+                  <EndActions savedId={savedId} onReview={toReplay} onRematch={restart} onNew={() => nav(setup)} />
+                ) : (
+                  <>
+                    {!twoPlayers && (
+                      <ActionButton
+                        icon={<Lightbulb size={22} weight="bold" />}
+                        label={t('play.hint')}
+                        onClick={showHint}
+                        disabled={game.turn !== userColor || !game.atLive}
+                        reason={t('play.reasonHint')}
+                      />
+                    )}
+                    <ActionButton
+                      icon={<ArrowCounterClockwise size={22} weight="bold" />}
+                      label={t('play.undo')}
+                      onClick={takeback}
+                      disabled={moveCount < undoPlies}
+                      reason={t('play.reasonUndo')}
+                    />
+                    <ActionButton
+                      icon={<Handshake size={22} weight="bold" />}
+                      label={t('play.draw')}
+                      onClick={offerDraw}
+                      disabled={thinking || offering || canAbort}
+                      reason={canAbort ? t('play.reasonDraw') : t('play.reasonWait', { name: rivalName })}
+                    />
+                    {canAbort ? (
+                      <ActionButton icon={<X size={22} weight="bold" />} label={t('play.abort')} onClick={abort} />
+                    ) : (
+                      <ActionButton icon={<Flag size={22} weight="bold" />} label={t('play.resign')} onClick={() => setConfirm('resign')} />
+                    )}
+                  </>
+                )}
+              </ActionRow>
+            }
+          />
         }
       />
       {end && (
@@ -563,12 +581,11 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
           onNew={() => nav(setup)}
         />
       )}
+      {twoPlayers && <ResignSidesSheet open={confirm === 'resign'} onResign={resign} onCancel={() => setConfirm(null)} />}
       <ConfirmSheet
-        open={!!confirm}
+        open={confirm === 'draw' || (!twoPlayers && confirm === 'resign')}
         title={confirm === 'draw' ? t('play.draw') : t('play.resign')}
-        body={
-          confirm === 'draw' ? t('play.confirmDraw') : twoPlayers ? t('play.confirmResignSide', { side: sideName(game.turn) }) : t('play.confirmResign')
-        }
+        body={confirm === 'draw' ? t('play.confirmDraw') : t('play.confirmResign')}
         confirmLabel={confirm === 'draw' ? t('play.acceptDraw') : t('play.resign')}
         danger={confirm !== 'draw'}
         onConfirm={decide}
@@ -635,8 +652,7 @@ function Replay({ row, variant, rules }: { row: GameRow; variant: Variant; rules
         name={isBot && bot ? botName(bot, lang) : name}
         rating={elo}
         {...sideBar(c, material)}
-        avatar={isBot && bot ? <BotAvatar bot={bot} size={40} /> : undefined}
-        hue={row.source === 'local' ? SIDE_HUE[c] : undefined}
+        avatar={isBot && bot ? <BotAvatar bot={bot} size={40} /> : row.source === 'local' ? <SideAvatar side={c} /> : undefined}
       />
     )
   }
@@ -676,25 +692,29 @@ function Replay({ row, variant, rules }: { row: GameRow; variant: Variant; rules
           />
         }
         side={
-          <Panel className="flex flex-col lg:h-full">
-            <VariantHeading variant={variant}>
-              {end && (
-                <p className="text-ui font-bold" role="status">
-                  {endTitle(end, row.userColor, t)} {reason && <span className="font-normal text-fg-2">{t(`play.by.${reason}`)}</span>}
-                </p>
-              )}
-            </VariantHeading>
-            <GameMoves sans={game.sans} ply={game.ply} onSelect={game.goto} {...numbering} ordered />
-            <GameNav ply={game.ply} goto={game.goto} flip={flip} ordered />
-            <ActionRow cols={2} ordered>
-              <button className="btn btn-primary" onClick={rematch}>
-                {t('play.rematch')}
-              </button>
-              <button className="btn" onClick={() => nav(`/variants/${variant.id}`)}>
-                {t('play.newGame')}
-              </button>
-            </ActionRow>
-          </Panel>
+          <GameSidePanel
+            heading={
+              <VariantHeading variant={variant}>
+                {end && (
+                  <p className="text-ui font-bold" role="status">
+                    {endTitle(end, row.userColor, t)} {reason && <span className="font-normal text-fg-2">{t(`play.by.${reason}`)}</span>}
+                  </p>
+                )}
+              </VariantHeading>
+            }
+            moves={<GameMoves sans={game.sans} ply={game.ply} onSelect={game.goto} {...numbering} ordered />}
+            nav={<GameNav ply={game.ply} goto={game.goto} flip={flip} ordered />}
+            actions={
+              <ActionRow cols={2} ordered>
+                <button className="btn btn-primary" onClick={rematch}>
+                  {t('play.rematch')}
+                </button>
+                <button className="btn" onClick={() => nav(`/variants/${variant.id}`)}>
+                  {t('play.newGame')}
+                </button>
+              </ActionRow>
+            }
+          />
         }
       />
       <ConfirmSheet

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { GameRow } from '../../db/db'
-import { addOutcome, emptyWdl, gameMatcher, gameOutcome, gameSpeed, NO_FILTER, outcomeScore, userAccuracy, wdlGames } from './gameFilter'
+import { addOutcome, emptyWdl, formatResult, gameMatcher, gameOutcome, gameSpeed, NO_FILTER, outcomeScore, UNTIMED, userAccuracy, wdlGames } from './gameFilter'
 
 const g = (over: Partial<GameRow>): GameRow => ({
   id: 'x',
@@ -97,5 +97,20 @@ describe('gameSpeed', () => {
     expect(blitz(g({ timeControl: '300+0' }))).toBe(true)
     expect(blitz(g({ timeControl: '600+0' }))).toBe(false)
     expect(blitz(g({}))).toBe(false)
+  })
+  it('finds the games played without a clock', () => {
+    const untimed = gameMatcher({ ...NO_FILTER, speed: UNTIMED })
+    expect(untimed(g({ timeControl: '-' }))).toBe(true)
+    expect(untimed(g({}))).toBe(true)
+    expect(untimed(g({ timeControl: '300+0' }))).toBe(false)
+    // an imported game with an unknown clock is not "no clock"
+    expect(untimed(g({ source: 'pgn' }))).toBe(false)
+  })
+})
+
+describe('formatResult', () => {
+  it('writes a draw as ½-½ and leaves the other results alone', () => {
+    expect(formatResult('1/2-1/2')).toBe('½-½')
+    expect(formatResult('0-1')).toBe('0-1')
   })
 })

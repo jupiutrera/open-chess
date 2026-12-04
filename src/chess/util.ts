@@ -242,3 +242,6 @@ export function positionProblem(fen: string): PositionProblem | null {
 export function uid(): string {
   return crypto.randomUUID()
 }
+
+/** A result as people write it: a draw is ½-½. */
+export const formatResult = (result: string): string => result.replace('1/2-1/2', '½-½')

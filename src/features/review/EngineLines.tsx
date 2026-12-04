@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next'
-import { CaretLeft, CaretRight } from '@phosphor-icons/react'
+import { ArrowsClockwise, CaretLeft, CaretRight } from '@phosphor-icons/react'
 import { uciLineToSan } from '../../chess/util'
 import type { PvLine } from '../../engine/engine'
 import { EngineLine } from '../analysis/EngineLine'
@@ -13,6 +13,7 @@ export function EngineLines({
   step,
   onPick,
   onStep,
+  onReanalyze,
 }: {
   fen: string
   lines?: PvLine[]
@@ -23,9 +24,19 @@ export function EngineLines({
   step: number
   onPick: (i: number) => void
   onStep: (d: number) => void
+  /** runs the analysis again, which stores the lines */
+  onReanalyze: () => void
 }) {
   const { t } = useTranslation()
-  if (missing) return <p className="border-b border-line px-4 py-2 text-xs text-fg-3">{t('review.engineLinesHint')}</p>
+  if (missing)
+    return (
+      <div className="flex items-center gap-3 border-b border-line px-4 py-2">
+        <p className="min-w-0 flex-1 text-xs text-fg-3">{t('review.engineLinesHint')}</p>
+        <button className="btn shrink-0" onClick={onReanalyze}>
+          <ArrowsClockwise size={18} weight="bold" /> {t('review.reanalyze')}
+        </button>
+      </div>
+    )
   // game-over positions have nothing to show
   if (!lines?.length) return null
   return (

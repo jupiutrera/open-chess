@@ -33,7 +33,7 @@
     "rating": "Rating",
     "flip": "Flip board",
     "copied": "Copied",
-    "error": "Something went wrong",
+    "error": "Something went wrong. Try again.",
     "updateReady": "A new version of Open Chess is ready",
     "update": "Update",
     "later": "Later",
@@ -57,7 +57,7 @@
     },
     "notFoundTitle": "Page not found",
     "notFoundBody": "This link doesn't lead anywhere in Open Chess.",
-    "goHome": "Go to home",
+    "goHome": "Go home",
     "errorTitle": "Something went wrong",
     "errorBody": "This screen hit an error. Reloading usually fixes it; your games and progress are saved.",
     "reload": "Reload"
@@ -68,8 +68,8 @@
     "playBotSub": "From beginner to grandmaster",
     "dailyPuzzle": "Daily puzzle",
     "puzzles": "Solve puzzles",
-    "rush": "Puzzle Sprint",
-    "review": "Review my last game",
+    "rush": "Puzzle sprint",
+    "review": "Review your last game",
     "import": "Import from chess.com or Lichess",
     "recent": "Recent games",
     "noGames": "No games yet. Play a bot or import your games to start reviewing them.",
@@ -81,7 +81,13 @@
     "training": "Your weak spots",
     "trainingSub": "What you get wrong most, and a week of puzzles for it",
     "openSource": "Open Chess is free and open source.",
-    "star": "Star it on GitHub"
+    "star": "Star it on GitHub",
+    "ratingValue": "Rating {{rating}}",
+    "leagueStart": "Choose your starting level",
+    "challengesCount_one": "{{count}} bot with a special rule",
+    "challengesCount_other": "{{count}} bots with special rules",
+    "variantsCount_one": "{{count}} variant",
+    "variantsCount_other": "{{count}} variants"
   },
   "play": {
     "botsTab": "Bots",
@@ -142,7 +148,7 @@
     "continue": "Continue",
     "discard": "Discard",
     "saved": "Game saved. You can continue it from Play.",
-    "localInProgress": "Unfinished two-player game",
+    "localInProgress": "Unfinished game",
     "custom": "Custom",
     "minutes": "Minutes",
     "increment": "Increment (s)",
@@ -165,7 +171,26 @@
     "challenge_check": "{{delta}} Elo: you gave check",
     "challenge_broken": "It can no longer copy you: now it thinks for itself",
     "challenge_grudge": "Grudge: now it goes after your {{piece}} pieces",
-    "challengeCapture": "Capture: it now plays at {{elo}} Elo"
+    "challengeCapture": "Capture: it now plays at {{elo}} Elo",
+    "range": "From {{min}} to {{max}}",
+    "adjusted": "Changed to {{value}}, the closest allowed value",
+    "clockFormat": "Minutes + seconds added per move",
+    "needsClock": "{{name}} always plays on a clock",
+    "youPlayWhite": "You play White",
+    "youPlayBlack": "You play Black",
+    "assistCount": "Assistance: {{n}}",
+    "toMove": "To move",
+    "localAbout": "Two people take turns on this device. The game saves after every move.",
+    "resignWhich": "Which side resigns?",
+    "whiteResigns": "White resigns",
+    "blackResigns": "Black resigns",
+    "replaceSavedLocal": "You have an unfinished two-player game. Starting a new one will discard it.",
+    "abortNote": "Until both sides have moved, Abort ends the game without a result.",
+    "reasonHint": "Hints are for your turn",
+    "reasonUndo": "No moves to take back yet",
+    "reasonDraw": "You can offer a draw once both sides have moved",
+    "reasonWait": "Wait for {{name}}",
+    "discardSavedLocal": "The unfinished two-player game will be deleted. You can't get it back."
   },
   "bots": {
     "group": {
@@ -191,7 +216,7 @@
     "retry": "Retry",
     "retryPrompt": "Find a better move",
     "retryWrong": "Not that one. Try again",
-    "retryRight": "That's it!",
+    "retryRight": "That is the best move.",
     "keyMoments": "Key moments",
     "next": "Next",
     "prev": "Previous",
@@ -200,7 +225,7 @@
     "evalGraph": "Evaluation graph",
     "bestWas": "Best was {{san}}",
     "engineLines": "Engine lines",
-    "engineLinesHint": "Re-analyze the game to see engine lines",
+    "engineLinesHint": "This review was saved without engine lines.",
     "opening": "Opening",
     "depth": "Depth {{d}}",
     "reanalyze": "Analyze again",
@@ -278,17 +303,24 @@
       "create": "Create video",
       "recording": "Recording: {{percent}}%. Keep this screen open.",
       "saved": "Video saved",
-      "failed": "Could not create the video",
+      "failed": "Couldn't create the video. Keep this screen open and try again.",
       "accuracy": "Accuracy {{value}}",
       "wins": "{{name}} wins",
       "draw": "Draw",
       "hidden": "Recording stopped: the screen was no longer visible. Try again without leaving it."
-    }
+    },
+    "backToSummary": "Back to summary",
+    "more": "More actions",
+    "qualityTable": "Moves by quality",
+    "etaSeconds_one": "About {{count}} second left",
+    "etaSeconds_other": "About {{count}} seconds left",
+    "etaMinutes_one": "About {{count}} minute left",
+    "etaMinutes_other": "About {{count}} minutes left"
   },
   "puzzles": {
     "title": "Puzzles",
     "rated": "Rated puzzles",
-    "rush": "Puzzle Sprint",
+    "rush": "Puzzle sprint",
     "daily": "Daily puzzle",
     "themes": "By theme",
     "yourTurn": "White to move",
@@ -305,7 +337,7 @@
     "hint": "Hint",
     "puzzleRating": "Puzzle {{rating}}",
     "noData": "Puzzles aren't included in this version of the app.",
-    "streak": "Streak",
+    "streak": "In a row",
     "best": "Best",
     "rush3": "3 minutes",
     "rush5": "5 minutes",
@@ -319,20 +351,20 @@
     "history": "History",
     "mistakes": "Your mistakes",
     "mistakesSub": "Replay the positions you got wrong in your reviewed games",
-    "mistakesEmpty": "No mistakes to practise yet. Play or import games, review them, and the positions you got wrong will show up here.",
+    "mistakesEmpty": "No mistakes to practice yet. Play or import games, review them, and the positions you got wrong will show up here.",
     "mistakeContext": "Against {{opponent}} you played {{san}} ({{quality}}). Find the best move.",
     "memoryCounts": "{{due}} to review · {{fresh}} new · {{learned}} learned",
     "memoryHow": "A position you solve comes back after 1, 3, 7, 14 and 30 days. One you miss stays for today.",
-    "memoryAhead": "Nothing to review today. You can practise ahead.",
+    "memoryAhead": "Nothing to review today. You can practice ahead.",
     "memoryDone": "That is all for today.",
-    "memoryAll": "Practise all",
-    "memoryAllOn": "Practising all of them, including the ones not due yet.",
+    "memoryAll": "Practice all",
+    "memoryAllOn": "Practicing all of them, including the ones not due yet.",
     "memoryToday": "Only today's",
     "seeGame": "See game",
     "missed": "Missed puzzles",
     "view": "View puzzle",
     "results": "Results",
-    "streakMode": "Puzzle Streak",
+    "streakMode": "Puzzle streak",
     "streakSub": "No clock. Each puzzle is a little harder and one miss ends the run.",
     "streakOver": "Streak over",
     "checking": "Checking your move…",
@@ -342,7 +374,25 @@
     "themeEmpty": "There are no puzzles of this theme around your rating.",
     "includePlayed": "Include puzzles already played",
     "skip": "Skip this puzzle (once per run)",
-    "skipUsed": "Skip used"
+    "skipUsed": "Skip used",
+    "modes": "Run modes",
+    "ruleTimed": "Timed · 3 misses",
+    "ruleSurvival": "No clock · 3 misses",
+    "ruleStreak": "No clock · 1 miss",
+    "group": {
+      "mates": "Mates",
+      "tactics": "Tactics",
+      "attack": "Attack",
+      "phase": "Phase of the game",
+      "outcome": "Advantage and solution length"
+    },
+    "difficulty": "Difficulty {{rating}}",
+    "unrated": "Not rated",
+    "dailySub": "One puzzle a day, the same for everyone",
+    "dailyDone": "Played today",
+    "dailyTodo": "Not played yet",
+    "historyMore": "Show more",
+    "historyLess": "Show less"
   },
   "themes": {
     "mateIn1": "Mate in 1",
@@ -425,14 +475,17 @@
     "badToken": "Lichess didn't accept your token. Check it in",
     "rateLimited": "Too many requests to Lichess. Try again in a minute; showing known openings.",
     "explorerError": "Couldn't load Lichess stats. Showing known openings.",
-    "playShown": "Play the arrow's move to continue."
+    "playShown": "Play the arrow's move to continue.",
+    "source": "Stats from",
+    "searchLabel": "Opening name or ECO code",
+    "searchExample": "Sicilian, Italian, B20…"
   },
   "lessons": {
     "title": "Lessons",
     "endgames": "Endgames",
     "start": "Start",
     "continue": "Continue",
-    "review": "Review",
+    "review": "Replay",
     "completed": "Completed",
     "step": "Step {{n}} of {{total}}",
     "notFound": "Lesson not found",
@@ -469,15 +522,15 @@
     "clear": "Clear board",
     "toMove": "To move",
     "done": "Done",
-    "invalidFen": "Invalid FEN",
-    "invalidPgn": "Invalid PGN",
+    "invalidFen": "That FEN isn't a valid position. Check it and paste it again.",
+    "invalidPgn": "Couldn't read that PGN. Check that you pasted the whole game and try again.",
     "editHelp": "Pick a piece and tap a square. Tap a piece with the eraser to remove it.",
     "eraser": "Eraser",
     "castling": "Castling",
     "editorShort": "Editor",
     "playFromHere": "Play a bot from here",
     "illegal": {
-      "invalid": "Invalid FEN",
+      "invalid": "This FEN isn't valid. Check it and try again.",
       "kings": "Each side needs exactly one king",
       "pawns": "Pawns can't stand on the first or last rank",
       "count": "Too many pieces for one side",
@@ -496,12 +549,13 @@
       "mateIn_one": "· mate in {{count}}",
       "mateIn_other": "· mate in {{count}}",
       "dtz_one": "· DTZ {{count}}",
-      "dtz_other": "· DTZ {{count}}"
+      "dtz_other": "· DTZ {{count}}",
+      "error": "The tablebase didn’t answer."
     },
     "showThreat": "Show threat"
   },
   "games": {
-    "title": "My games",
+    "title": "Your games",
     "empty": "No saved games yet.",
     "review": "Review",
     "vs": "vs",
@@ -526,7 +580,25 @@
     "rapid": "Rapid",
     "classical": "Classical",
     "daily": "Daily",
-    "untimed": "No clock"
+    "untimed": "No clock",
+    "source": "Source",
+    "sourcePlayed": "Played here",
+    "sourceImported": "Imported",
+    "srcBot": "Against a bot",
+    "srcLocal": "Two players",
+    "srcChesscom": "Imported from chess.com",
+    "srcLichess": "Imported from Lichess",
+    "srcPgn": "Imported from a PGN",
+    "resultWon": "Won",
+    "resultLost": "Lost",
+    "resultDraw": "Draw",
+    "accuracy": "Accuracy {{value}}%",
+    "deleteVs": "Delete the game against {{name}}",
+    "deleteBetween": "Delete the game {{white}} vs {{black}}",
+    "count_one": "{{count}} game",
+    "count_other": "{{count}} games",
+    "exportCount_one": "Export PGN, {{count}} game",
+    "exportCount_other": "Export PGN, {{count}} games"
   },
   "import": {
     "title": "Import games",
@@ -540,7 +612,7 @@
     "importPgn": "Import PGN",
     "file": "or upload a .pgn file",
     "notFound": "User not found",
-    "none": "No games in that period",
+    "none": "No public games found for this user.",
     "importAll": "Import all",
     "loadMore": "Load older games",
     "imported_one": "{{count}} game imported",
@@ -553,7 +625,10 @@
     "importing": "Importing {{done}} of {{total}}…",
     "sharedNote": "Shared from another app. Check it and tap “Import PGN”.",
     "sharedTooLarge": "What was shared is too large. The limit is 2 MB.",
-    "sharedUnreadable": "What was shared could not be read."
+    "sharedUnreadable": "Couldn't read what was shared. Export it as a .pgn file and import that.",
+    "userRequired": "Enter a username to find its games.",
+    "fetchFailed": "Couldn't download the games from {{source}}. Check your connection and try again.",
+    "noneMonth": "No games in this month. Pick another month above."
   },
   "profile": {
     "title": "Profile",
@@ -596,7 +671,26 @@
     "withBlack": "As Black",
     "won": "Won",
     "drawn": "Drawn",
-    "lost": "Lost"
+    "lost": "Lost",
+    "leagueRating": "League rating",
+    "leagueNone": "Play a league game to get a rating",
+    "accuracyBasis_one": "from {{count}} reviewed game",
+    "accuracyBasis_other": "from {{count}} reviewed games",
+    "puzzleRatingHistory": "Puzzle rating history",
+    "chartEmpty": "Solve rated puzzles to see how your puzzle rating changes.",
+    "chartEmptyAction": "Solve rated puzzles",
+    "noGames": "Play a game to see your results, how you do against each bot and in each opening.",
+    "colGames": "Games",
+    "colScore": "Score (%)",
+    "colAccuracy": "Accuracy (%)",
+    "leagueRivals": "League rivals",
+    "sending": "Sending…",
+    "exportError": "Couldn't export your data. Try again.",
+    "backupNotOurs": "This file isn't an Open Chess backup. Nothing was changed.",
+    "backupDamaged": "This backup is damaged and couldn't be restored. Nothing was changed.",
+    "backupReadError": "Couldn't restore this file. Nothing was changed. Try again.",
+    "chartSummary": "From {{from}} to {{to}}: started at {{first}}, now {{last}}, lowest {{min}}, highest {{max}}.",
+    "date": "Date"
   },
   "settings": {
     "title": "Settings",
@@ -633,16 +727,19 @@
       "futuristic": "Futuristic"
     },
     "highContrast": "High contrast",
-    "highContrastHint": "More readable buttons and secondary text (WCAG AA)",
+    "highContrastHint": "Clearer secondary text and a stronger accent color.",
     "system": "System",
-    "source": "Source code on GitHub"
+    "source": "Source code on GitHub",
+    "showToken": "Show token",
+    "hideToken": "Hide token",
+    "backupSub": "Export your data to a file or restore a backup, on your profile"
   },
   "training": {
     "title": "Your weak spots",
     "basedOn_one": "Based on {{count}} reviewed game ({{moves}} of your moves).",
     "basedOn_other": "Based on {{count}} reviewed games ({{moves}} of your moves).",
-    "empty": "I need at least {{count}} of your games reviewed to find your weak spots. Review some games or import yours.",
-    "toGames": "Go to my games",
+    "empty": "Review at least {{count}} of your games to see your weak spots, or import some.",
+    "toGames": "Go to your games",
     "toImport": "Import games",
     "weakTitle": "What you get wrong most",
     "noThemes": "Your mistakes do not fit a clear tactical theme. Look at the phase and opening figures.",
@@ -650,8 +747,8 @@
     "times_other": "{{count}} times",
     "example": "Game of {{date}}",
     "train": "Train this theme",
-    "trendBetter": "Getting better: {{recent}} mistakes per {{games}}0 moves in your last 10 games, {{before}} before.",
-    "trendWorse": "Watch out: {{recent}} mistakes per {{games}}0 moves in your last 10 games, {{before}} before.",
+    "trendBetter": "Getting better: {{recent}} mistakes per 100 moves in your last {{games}} games, {{before}} before.",
+    "trendWorse": "Watch out: {{recent}} mistakes per 100 moves in your last {{games}} games, {{before}} before.",
     "planTitle": "This week’s plan",
     "regenerate": "Redo",
     "mistakesDay": "Puzzles from your mistakes",
@@ -676,9 +773,9 @@
   },
   "clone": {
     "title": "Clones",
-    "intro": "Build a bot that plays like anyone: its openings come from their real games and its mistakes from how they go wrong in each phase. Try a friend, a grandmaster or yourself a year ago.",
+    "intro": "Create a bot that plays like a real player. It copies their openings and how often they go wrong in each phase. Try it with yourself a year ago.",
     "source": "Where the games come from",
-    "local": "My games",
+    "local": "Your games",
     "period": "Games from",
     "periods": {
       "recent": "the last 3 months",
@@ -726,7 +823,7 @@
   },
   "league": {
     "title": "League",
-    "note": "League rivals are made up by the app: they are bots with names of their own, not people. Games are played without help, and leaving one unfinished counts as a loss.",
+    "note": "League rivals are made up by the app: they are bots with names of their own, not people.",
     "startTitle": "Where do you start?",
     "startHint": "It is only a starting point: your first games adjust your rating quickly.",
     "level": {
@@ -736,9 +833,13 @@
       "strong": "Strong player"
     },
     "rating": "Your league rating",
-    "provisional": "Provisional: it settles after a few more games",
+    "provisional": "Provisional rating: it settles as you play.",
+    "provisionalLeft_one": "Provisional until you play {{count}} more game.",
+    "provisionalLeft_other": "Provisional until you play {{count}} more games.",
     "record": "{{w}} won · {{d}} drawn · {{l}} lost",
-    "lineEmpty": "Play a few games to see how your rating moves.",
+    "lineEmpty": "Play more games to see how your rating moves.",
+    "lineEmptyLeft_one": "Play {{count}} more game to see how your rating moves.",
+    "lineEmptyLeft_other": "Play {{count}} more games to see how your rating moves.",
     "lineLabel": "Rating over time, from {{from}} to {{to}}",
     "findTitle": "Your next rival",
     "style": {
@@ -771,7 +872,13 @@
     "abandoned": "The game against {{name}} was left unfinished and counts as a loss.",
     "abandonedTag": "Abandoned",
     "ratingChange": "Rating {{before}} → {{after}}",
-    "replaceSaved": "You have an unfinished league game against {{name}}. Starting another one counts it as a loss."
+    "replaceSaved": "You have an unfinished league game against {{name}}. Starting another one counts it as a loss.",
+    "ratedRules": "Rated game: no help, and leaving it unfinished counts as a loss.",
+    "clockInc": "{{min}} min + {{inc}} s per move",
+    "clockNoInc": "{{min}} min, no increment",
+    "rematchAt": "Rematch · {{elo}}",
+    "reviewGame": "Review the game against {{name}}: {{result}}, {{delta}}",
+    "showAll": "Show all games ({{count}})"
   },
   "variants": {
     "title": "Variants",
@@ -850,7 +957,7 @@
       },
       "kingofthehill": {
         "name": "King of the hill",
-        "rule": "Whoever brings their king to one of the four centre squares wins. Checkmate counts too."
+        "rule": "Whoever brings their king to one of the four center squares wins. Checkmate counts too."
       },
       "threecheck": {
         "name": "Three-check",
@@ -858,7 +965,7 @@
       },
       "atomic": {
         "name": "Atomic",
-        "rule": "Every capture explodes: the capturing piece, the captured one and their neighbours that are not pawns all vanish. Blow up the enemy king to win."
+        "rule": "Every capture explodes: the capturing piece, the captured one and their neighbors that are not pawns all vanish. Blow up the enemy king to win."
       },
       "antichess": {
         "name": "Antichess",
@@ -882,7 +989,7 @@
     "replaceSaved": "You have an unfinished game of {{variant}}. Starting a new one will discard it.",
     "saved": "Game saved. You can continue it from Variants.",
     "checksGiven": "Checks: {{n}}/3",
-    "loadFailed": "The variants' rules could not be loaded."
+    "loadFailed": "Couldn't load the variants' rules. Reload the app and try again."
   },
   "goals": {
     "title": "Daily goals",

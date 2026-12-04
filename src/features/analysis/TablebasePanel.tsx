@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { SkeletonText, useOnline } from '../../ui/kit'
 import { forMover, mateInMoves, pieceCount, tablebase, TB_MAX_PIECES, type TbCategory, type TbResult } from './tablebase'
 
 const TONE: Record<string, string> = { win: 'text-accent', loss: 'text-danger', draw: 'text-fg-2' }
@@ -10,6 +11,9 @@ export function TablebasePanel({ fen, onPlay }: { fen: string; onPlay: (uci: str
   const { t } = useTranslation()
   const [result, setResult] = useState<{ fen: string; tb: TbResult | null } | null>(null)
   const small = pieceCount(fen) <= TB_MAX_PIECES
+  const online = useOnline()
+  // bumped by the retry button: a failed lookup is not cached, so asking again reaches the service
+  const [attempt, setAttempt] = useState(0)
   useEffect(() => {
     if (!small) return
     let alive = true
@@ -17,7 +21,7 @@ export function TablebasePanel({ fen, onPlay }: { fen: string; onPlay: (uci: str
     return () => {
       alive = false
     }
-  }, [fen, small])
+  }, [fen, small, attempt])
   if (!small) return null
   const tb = result?.fen === fen ? result.tb : undefined
   const distance = (d: { category: TbCategory; dtm?: number | null; dtz?: number | null }, move = false) =>
@@ -34,9 +38,24 @@ export function TablebasePanel({ fen, onPlay }: { fen: string; onPlay: (uci: str
       <div className="flex items-baseline gap-2">
         <span className="font-bold text-fg-3">{t('analysis.tb.title')}</span>
         {tb === undefined ? (
-          <span className="text-fg-3">…</span>
+          <SkeletonText width="12ch" />
         ) : tb === null ? (
-          <span className="text-fg-3">{t('common.offline')}</span>
+          online ? (
+            <span className="flex flex-wrap items-center gap-2 text-fg-3">
+              {t('analysis.tb.error')}
+              <button
+                className="btn btn-ghost min-h-9 px-2"
+                onClick={() => {
+                  setResult(null)
+                  setAttempt((n) => n + 1)
+                }}
+              >
+                {t('common.retry')}
+              </button>
+            </span>
+          ) : (
+            <span className="text-fg-3">{t('common.offline')}</span>
+          )
         ) : (
           <span className={`font-semibold ${tone(tb.category)}`}>
             {t(`analysis.tb.${tb.category}`)} {distance(tb)}

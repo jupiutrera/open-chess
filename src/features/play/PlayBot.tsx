@@ -28,7 +28,7 @@ import { GameAnnouncer } from '../../board/GameAnnouncer'
 import { saveGame } from '../../db/games'
 import { clearLiveGame, loadLiveGame } from './liveGame'
 import { winPercent } from '../review/classify'
-import { BoardScreenSkeleton, ConfirmSheet, Panel, Sheet, toast } from '../../ui/kit'
+import { BoardScreenSkeleton, ConfirmSheet, Sheet, toast } from '../../ui/kit'
 import { useSettings } from '../../settings'
 import { useAssist } from './useAssist'
 import { AssistToggles } from './AssistToggles'
@@ -38,7 +38,8 @@ import { PLAYER } from './playerName'
 import { customStartFen } from './startPosition'
 import { rivalBot, rivalProfile } from '../league/league'
 import { useLeagueGame, useRatedGameInPlay } from '../league/useLeagueGame'
-import { ActionButton, ActionRow, BotCard, BotFailedAlert, BotTitle, EndActions, GameMoves, GameNav } from './game/GamePanel'
+import { ActionButton, ActionRow, BotCard, BotFailedAlert, BotTitle, EndActions, GameMoves, GameNav, GameSidePanel } from './game/GamePanel'
+import { playHubUrl } from './game/exits'
 import { cloneWithHistory } from './game/cloneWithHistory'
 import { botMood, userOutcome } from './game/result'
 import { useBotChat } from './game/useBotChat'
@@ -198,8 +199,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [moveCount])
 
-  const turn = game.chess.turn()
-  const liveFen = game.fens[game.fens.length - 1]
+  const { turn, liveFen } = game
   // before both sides have moved, the game can be dropped without a result
   const canAbort = game.moves.length < 2
 
@@ -242,9 +242,8 @@ function PlayBotGame({ bot }: { bot: Bot }) {
 
   // check end of game after every move
   useEffect(() => {
-    const r = gameResultText(game.chess)
-    if (r) void finish(r)
-  }, [liveFen, finish, game.chess])
+    if (game.over) void finish(game.over)
+  }, [game.over, finish])
 
   // bot to move
   const botTurn = useBotTurn({
@@ -377,13 +376,15 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   }
 
   useRatedGameInPlay(bot, !canAbort && !end)
+  // back to Play with this bot and clock still selected; the league has its own screen
+  const exitTo = league.exitTo === '/play' ? playHubUrl(bot, tc.id) : league.exitTo
   const abort = () => {
     aborted.current = true
     clock.stop()
     sharedEngine().stop()
     clearLiveGame('bot')
     toast(t('play.aborted'))
-    nav(league.exitTo)
+    nav(exitTo)
   }
 
   const restart = (sameColor: boolean) => {
@@ -454,75 +455,93 @@ function PlayBotGame({ bot }: { bot: Bot }) {
           />
         }
         side={
-          <Panel className="flex flex-col lg:h-full">
-            {/* on phones the game actions come first, right under the board; the bot card goes last */}
-            <BotCard
-              bot={bot}
-              mood={mood}
-              aside={
-                <>
-                  {tc.base > 0 && <span className="tabular shrink-0 text-sm text-fg-3">{tc.label}</span>}
-                  {!rated && (
-                    <button
-                      className="btn btn-ghost btn-icon -mr-1 shrink-0"
-                      onClick={() => setAssistOpen(true)}
-                      aria-label={t('play.assist')}
-                      title={t('play.assist')}
-                    >
-                      <SlidersHorizontal size={20} weight="bold" />
-                    </button>
-                  )}
-                </>
-              }
-            >
-              <BotTitle name={name} elo={challenge.elo} dynamic={!!rules?.dynamic} />
-              {/* a challenge's rule is what the game is about: let it wrap instead of cutting it off */}
-              <p key={chat?.key} className={`enter text-sm text-fg-2 ${bot.challenge ? 'line-clamp-3' : 'truncate'}`} title={chat?.text}>
-                {chat?.text ?? localize(bot.bio, lang, `bots.${bot.id}.bio`)}
-              </p>
-            </BotCard>
-            {assist.engine && (
-              <div className="border-b border-line py-1 max-lg:order-5">
-                {[0, 1, 2].map((i) => {
-                  const l = help.lines[i]
-                  return (
-                    <div key={i} className="flex items-baseline gap-2 px-3 py-1 text-sm">
-                      <ScoreChip score={l?.score} />
-                      <span className="truncate text-fg-2">{l ? lineSans[i] : ''}</span>
-                    </div>
-                  )
-                })}
-              </div>
-            )}
-            <GameMoves sans={game.sans} ply={game.ply} onSelect={game.goto} qualities={assist.feedback ? qualities : undefined} {...numbering} ordered />
-            <GameNav ply={game.ply} goto={game.goto} flip={flip} ordered typing={!end ? { fen: liveFen, disabled: !userTurn, onMove: onUserMove } : undefined} />
-            {botTurn.failed && !end && <BotFailedAlert onRetry={botTurn.retry} />}
-            <ActionRow cols={4} ordered>
-              {end ? (
-                <EndActions savedId={savedId} onReview={(id) => nav(`/review/${id}`)} onRematch={() => restart(true)} onNew={() => nav(league.exitTo)} />
-              ) : (
-                <>
-                  {/* rated games: no hints or takebacks, so the two that remain take the row */}
-                  {!rated && <ActionButton icon={<Lightbulb size={22} weight="bold" />} label={t('play.hint')} onClick={showHint} disabled={turn !== userColor} />}
-                  {!rated && (
-                    <ActionButton icon={<ArrowCounterClockwise size={22} weight="bold" />} label={t('play.undo')} onClick={takeback} disabled={game.moves.length < 1} />
-                  )}
-                  <ActionButton
-                    icon={<Handshake size={22} weight="bold" />}
-                    label={t('play.draw')}
-                    onClick={offerDraw}
-                    disabled={thinking || offering || canAbort}
-                    className={rated ? 'col-span-2' : ''}
-                  />
-                  {canAbort ? (
-                    <ActionButton icon={<X size={22} weight="bold" />} label={t('play.abort')} onClick={abort} className={rated ? 'col-span-2' : ''} />
-                  ) : (
-                    <ActionButton icon={<Flag size={22} weight="bold" />} label={t('play.resign')} onClick={() => setConfirmResign(true)} className={rated ? 'col-span-2' : ''} />
-                  )}
-                </>
-              )}
-            </ActionRow>
-          </Panel>
+          <GameSidePanel
+            card={
+              <BotCard
+                bot={bot}
+                mood={mood}
+                aside={
+                  <>
+                    {tc.base > 0 && <span className="tabular shrink-0 text-sm text-fg-3">{tc.label}</span>}
+                    {!rated && (
+                      <button
+                        className="btn btn-ghost btn-icon -mr-1 shrink-0"
+                        onClick={() => setAssistOpen(true)}
+                        aria-label={t('play.assist')}
+                        title={t('play.assist')}
+                      >
+                        <SlidersHorizontal size={20} weight="bold" />
+                      </button>
+                    )}
+                  </>
+                }
+              >
+                <BotTitle name={name} elo={challenge.elo} dynamic={!!rules?.dynamic} />
+                {/* the bot's lines are in its bubble over the board; here its story, or a challenge's rule (wrapped, it is the point) */}
+                <p className={`text-sm text-fg-2 ${bot.challenge ? 'line-clamp-3' : 'truncate'}`}>{localize(bot.bio, lang, `bots.${bot.id}.bio`)}</p>
+              </BotCard>
+            }
+            extra={
+              assist.engine && (
+                <div className="border-b border-line py-1 max-lg:order-5">
+                  {[0, 1, 2].map((i) => {
+                    const l = help.lines[i]
+                    return (
+                      <div key={i} className="flex items-baseline gap-2 px-3 py-1 text-sm">
+                        <ScoreChip score={l?.score} />
+                        <span className="truncate text-fg-2">{l ? lineSans[i] : ''}</span>
+                      </div>
+                    )
+                  })}
+                </div>
+              )
+            }
+            moves={<GameMoves sans={game.sans} ply={game.ply} onSelect={game.goto} qualities={assist.feedback ? qualities : undefined} {...numbering} ordered />}
+            nav={<GameNav ply={game.ply} goto={game.goto} flip={flip} ordered typing={!end ? { fen: liveFen, disabled: !userTurn, onMove: onUserMove } : undefined} />}
+            alert={botTurn.failed && !end && <BotFailedAlert onRetry={botTurn.retry} />}
+            actions={
+              <ActionRow cols={4} ordered note={!end && canAbort ? t('play.abortNote') : undefined}>
+                {end ? (
+                  <EndActions savedId={savedId} onReview={(id) => nav(`/review/${id}`)} onRematch={() => restart(true)} onNew={() => nav(exitTo)} />
+                ) : (
+                  <>
+                    {/* rated games: no hints or takebacks, so the two that remain take the row */}
+                    {!rated && (
+                      <ActionButton
+                        icon={<Lightbulb size={22} weight="bold" />}
+                        label={t('play.hint')}
+                        onClick={showHint}
+                        disabled={turn !== userColor}
+                        reason={t('play.reasonHint')}
+                      />
+                    )}
+                    {!rated && (
+                      <ActionButton
+                        icon={<ArrowCounterClockwise size={22} weight="bold" />}
+                        label={t('play.undo')}
+                        onClick={takeback}
+                        disabled={game.moves.length < 1}
+                        reason={t('play.reasonUndo')}
+                      />
+                    )}
+                    <ActionButton
+                      icon={<Handshake size={22} weight="bold" />}
+                      label={t('play.draw')}
+                      onClick={offerDraw}
+                      disabled={thinking || offering || canAbort}
+                      reason={canAbort ? t('play.reasonDraw') : t('play.reasonWait', { name })}
+                      className={rated ? 'col-span-2' : ''}
+                    />
+                    {canAbort ? (
+                      <ActionButton icon={<X size={22} weight="bold" />} label={t('play.abort')} onClick={abort} className={rated ? 'col-span-2' : ''} />
+                    ) : (
+                      <ActionButton icon={<Flag size={22} weight="bold" />} label={t('play.resign')} onClick={() => setConfirmResign(true)} className={rated ? 'col-span-2' : ''} />
+                    )}
+                  </>
+                )}
+              </ActionRow>
+            }
+          />
         }
       />
       {end && (
@@ -534,7 +553,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
           onReview={() => savedId && nav(`/review/${savedId}`)}
           reviewReady={!!savedId}
           onRematch={() => restart(true)}
-          onNew={() => nav(league.exitTo)}
+          onNew={() => nav(exitTo)}
           ratingChange={league.ratingChange}
         />
       )}

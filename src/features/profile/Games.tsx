@@ -7,7 +7,7 @@ import { EmptyState, PageHeader, Panel, Segmented, SkeletonRows, focusPageHeadin
 import { useUrlRecord } from '../../ui/useUrlState'
 import { DownloadSimple, MagnifyingGlass } from '@phosphor-icons/react'
 import { GameRowItem } from './GameRowItem'
-import { gameMatcher, NO_FILTER, SPEEDS, type GameFilter } from './gameFilter'
+import { gameMatcher, NO_FILTER, SPEEDS, UNTIMED, type GameFilter } from './gameFilter'
 import { gamesPgn } from '../review/pgnExport'
 import { playerName } from '../play/playerName'
 import { localDay } from '../../i18n/format'
@@ -20,7 +20,7 @@ const URL_ALLOWED = {
   source: ['all', 'bot', 'imported'],
   result: ['all', 'win', 'draw', 'loss'],
   color: ['all', 'w', 'b'],
-  speed: ['all', ...SPEEDS],
+  speed: ['all', ...SPEEDS, UNTIMED],
 }
 
 export default function Games() {
@@ -58,6 +58,8 @@ export default function Games() {
   const page = useLiveQuery(() => db.games.orderBy('date').reverse().filter(match).limit(limit + 1).toArray(), [match, limit])
   const games = page?.slice(0, limit)
   const more = !!page && page.length > limit
+  // every match, not only the pages loaded, so the count and the export agree
+  const total = useLiveQuery(() => db.games.filter(match).count(), [match])
 
   const change = (patch: Partial<GameFilter>) => {
     const { query, ...rest } = patch
@@ -82,23 +84,49 @@ export default function Games() {
         title={t('games.title')}
         right={
           games?.length ? (
-            <button className="btn" aria-label={t('review.exportPgn')} onClick={() => void exportPgn()}>
+            <button className="btn" aria-label={total !== undefined ? t('games.exportCount', { count: total }) : t('review.exportPgn')} onClick={() => void exportPgn()}>
               <DownloadSimple size={18} weight="bold" /> <span className="hidden sm:inline">{t('review.exportPgn')}</span>
             </button>
           ) : undefined
         }
       />
       <div className="px-4 lg:px-6">
-        <Segmented
-          className="mb-3 max-w-md"
-          value={filter.source}
-          onChange={(source) => change({ source })}
-          options={[
-            { value: 'all', label: t('games.all') },
-            { value: 'bot', label: t('nav.play') },
-            { value: 'imported', label: t('nav.import') },
-          ]}
-        />
+        <div className="mb-3 flex flex-wrap gap-2">
+          <Segmented
+            className="w-full sm:w-auto sm:min-w-72"
+            label={t('games.source')}
+            value={filter.source}
+            onChange={(source) => change({ source })}
+            options={[
+              { value: 'all', label: t('games.all') },
+              { value: 'bot', label: t('games.sourcePlayed') },
+              { value: 'imported', label: t('games.sourceImported') },
+            ]}
+          />
+          <Segmented
+            className="w-full sm:w-auto sm:min-w-80"
+            label={t('games.result')}
+            value={filter.result}
+            onChange={(result) => change({ result })}
+            options={[
+              { value: 'all', label: t('games.all') },
+              { value: 'win', label: t('games.wins') },
+              { value: 'draw', label: t('games.draws') },
+              { value: 'loss', label: t('games.losses') },
+            ]}
+          />
+          <Segmented
+            className="w-full sm:w-auto sm:min-w-64"
+            label={t('games.color')}
+            value={filter.color}
+            onChange={(color) => change({ color })}
+            options={[
+              { value: 'all', label: t('games.all') },
+              { value: 'w', label: t('common.white') },
+              { value: 'b', label: t('common.black') },
+            ]}
+          />
+        </div>
         <div className="mb-3 flex flex-wrap gap-2">
           <label className="relative min-w-[200px] flex-1">
             <span className="sr-only">{t('games.search')}</span>
@@ -115,28 +143,7 @@ export default function Games() {
             />
           </label>
           <select
-            className="field w-auto"
-            aria-label={t('games.result')}
-            value={filter.result}
-            onChange={(e) => change({ result: e.target.value as GameFilter['result'] })}
-          >
-            <option value="all">{t('games.anyResult')}</option>
-            <option value="win">{t('games.wins')}</option>
-            <option value="draw">{t('games.draws')}</option>
-            <option value="loss">{t('games.losses')}</option>
-          </select>
-          <select
-            className="field w-auto"
-            aria-label={t('games.color')}
-            value={filter.color}
-            onChange={(e) => change({ color: e.target.value as GameFilter['color'] })}
-          >
-            <option value="all">{t('games.anyColor')}</option>
-            <option value="w">{t('common.white')}</option>
-            <option value="b">{t('common.black')}</option>
-          </select>
-          <select
-            className="field w-auto"
+            className="field w-full sm:w-auto"
             aria-label={t('games.speed')}
             value={filter.speed}
             onChange={(e) => change({ speed: e.target.value as GameFilter['speed'] })}
@@ -147,8 +154,14 @@ export default function Games() {
                 {t(`games.${s}`)}
               </option>
             ))}
+            <option value={UNTIMED}>{t('games.untimed')}</option>
           </select>
         </div>
+        {total !== undefined && (
+          <p className="tabular mb-2 text-sm text-fg-3" role="status">
+            {t('games.count', { count: total })}
+          </p>
+        )}
         <Panel className="overflow-hidden">
           {games?.length === 0 &&
             (filtered ? (

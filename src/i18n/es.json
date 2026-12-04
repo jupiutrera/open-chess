@@ -33,7 +33,7 @@
     "rating": "Puntuación",
     "flip": "Girar tablero",
     "copied": "Copiado",
-    "error": "Algo ha fallado",
+    "error": "Algo ha fallado. Inténtalo de nuevo.",
     "updateReady": "Hay una versión nueva de Open Chess",
     "update": "Actualizar",
     "later": "Luego",
@@ -69,7 +69,7 @@
     "dailyPuzzle": "Puzzle del día",
     "puzzles": "Resolver puzzles",
     "rush": "Sprint de puzzles",
-    "review": "Revisar mi última partida",
+    "review": "Revisar tu última partida",
     "import": "Importar de chess.com o Lichess",
     "recent": "Partidas recientes",
     "noGames": "Aún no hay partidas. Juega contra un bot o importa las tuyas para empezar a revisarlas.",
@@ -81,7 +81,13 @@
     "training": "Tu talón de Aquiles",
     "trainingSub": "Lo que más fallas y un plan de puzzles para esta semana",
     "openSource": "Open Chess es gratis y de código abierto.",
-    "star": "Dale una estrella en GitHub"
+    "star": "Dale una estrella en GitHub",
+    "ratingValue": "Puntuación {{rating}}",
+    "leagueStart": "Elige tu nivel de partida",
+    "challengesCount_one": "{{count}} bot con una regla especial",
+    "challengesCount_other": "{{count}} bots con reglas especiales",
+    "variantsCount_one": "{{count}} variante",
+    "variantsCount_other": "{{count}} variantes"
   },
   "play": {
     "botsTab": "Bots",
@@ -142,7 +148,7 @@
     "continue": "Continuar",
     "discard": "Descartar",
     "saved": "Partida guardada. Puedes continuarla desde Jugar.",
-    "localInProgress": "Partida de dos jugadores sin terminar",
+    "localInProgress": "Partida sin terminar",
     "custom": "Otro",
     "minutes": "Minutos",
     "increment": "Incremento (s)",
@@ -165,7 +171,26 @@
     "challenge_check": "{{delta}} Elo: le has dado jaque",
     "challenge_broken": "Ya no puede copiarte: ahora piensa por su cuenta",
     "challenge_grudge": "Rencor: ahora va a por tus piezas de tipo {{piece}}",
-    "challengeCapture": "Captura: ahora juega a {{elo}} de Elo"
+    "challengeCapture": "Captura: ahora juega a {{elo}} de Elo",
+    "range": "De {{min}} a {{max}}",
+    "adjusted": "Cambiado a {{value}}, el valor permitido más cercano",
+    "clockFormat": "Minutos + segundos que se suman en cada jugada",
+    "needsClock": "{{name}} siempre juega con reloj",
+    "youPlayWhite": "Juegas con blancas",
+    "youPlayBlack": "Juegas con negras",
+    "assistCount": "Ayudas: {{n}}",
+    "toMove": "Le toca",
+    "localAbout": "Dos personas se turnan en este dispositivo. La partida se guarda tras cada jugada.",
+    "resignWhich": "¿Qué bando abandona?",
+    "whiteResigns": "Abandonan blancas",
+    "blackResigns": "Abandonan negras",
+    "replaceSavedLocal": "Tienes una partida de dos jugadores sin terminar. Si empiezas otra, se descartará.",
+    "abortNote": "Hasta que muevan los dos bandos, Abortar termina la partida sin resultado.",
+    "reasonHint": "Las pistas son para tu turno",
+    "reasonUndo": "Aún no hay jugadas que deshacer",
+    "reasonDraw": "Puedes ofrecer tablas cuando hayan movido los dos bandos",
+    "reasonWait": "Espera a {{name}}",
+    "discardSavedLocal": "Se borrará la partida de dos jugadores sin terminar. No se puede recuperar."
   },
   "bots": {
     "group": {
@@ -191,7 +216,7 @@
     "retry": "Reintentar",
     "retryPrompt": "Busca una jugada mejor",
     "retryWrong": "Esa no es. Prueba otra vez",
-    "retryRight": "¡Eso es!",
+    "retryRight": "Esa es la mejor jugada.",
     "keyMoments": "Momentos clave",
     "next": "Siguiente",
     "prev": "Anterior",
@@ -200,7 +225,7 @@
     "evalGraph": "Gráfica de evaluación",
     "bestWas": "La mejor era {{san}}",
     "engineLines": "Líneas del motor",
-    "engineLinesHint": "Vuelve a analizar la partida para ver las líneas del motor",
+    "engineLinesHint": "Esta revisión se guardó sin las líneas del motor.",
     "opening": "Apertura",
     "depth": "Profundidad {{d}}",
     "reanalyze": "Volver a analizar",
@@ -278,12 +303,19 @@
       "create": "Crear vídeo",
       "recording": "Grabando: {{percent}} %. Deja esta pantalla abierta.",
       "saved": "Vídeo guardado",
-      "failed": "No se pudo crear el vídeo",
+      "failed": "No se pudo crear el vídeo. Mantén esta pantalla abierta e inténtalo de nuevo.",
       "accuracy": "Precisión {{value}}",
       "wins": "Gana {{name}}",
       "draw": "Tablas",
       "hidden": "Grabación detenida: la pantalla dejó de estar visible. Vuelve a intentarlo sin salir de ella."
-    }
+    },
+    "backToSummary": "Volver al resumen",
+    "more": "Más acciones",
+    "qualityTable": "Jugadas por calidad",
+    "etaSeconds_one": "Queda alrededor de {{count}} segundo",
+    "etaSeconds_other": "Quedan alrededor de {{count}} segundos",
+    "etaMinutes_one": "Queda alrededor de {{count}} minuto",
+    "etaMinutes_other": "Quedan alrededor de {{count}} minutos"
   },
   "puzzles": {
     "title": "Puzzles",
@@ -305,7 +337,7 @@
     "hint": "Pista",
     "puzzleRating": "Puzzle {{rating}}",
     "noData": "Esta versión de la app no incluye puzzles.",
-    "streak": "Racha",
+    "streak": "Seguidos",
     "best": "Récord",
     "rush3": "3 minutos",
     "rush5": "5 minutos",
@@ -329,11 +361,11 @@
     "memoryAllOn": "Estás practicando todos, también los que aún no tocan.",
     "memoryToday": "Solo los de hoy",
     "seeGame": "Ver partida",
-    "missed": "Problemas fallados",
-    "view": "Ver problema",
+    "missed": "Puzzles fallados",
+    "view": "Ver puzzle",
     "results": "Resultados",
-    "streakMode": "Racha de problemas",
-    "streakSub": "Sin reloj. Cada problema es más difícil y un solo fallo termina la racha.",
+    "streakMode": "Racha de puzzles",
+    "streakSub": "Sin reloj. Cada puzzle es más difícil y un solo fallo termina la racha.",
     "streakOver": "Fin de la racha",
     "checking": "Comprobando tu jugada…",
     "offline": "No se pudieron cargar los puzzles. Revisa tu conexión y vuelve a intentarlo; los puzzles que abras con conexión seguirán disponibles sin ella.",
@@ -342,7 +374,25 @@
     "themeEmpty": "No hay puzzles de este tema cerca de tu nivel.",
     "includePlayed": "Incluir puzzles ya jugados",
     "skip": "Saltar este puzzle (una vez por racha)",
-    "skipUsed": "Salto usado"
+    "skipUsed": "Salto usado",
+    "modes": "Modos de carrera",
+    "ruleTimed": "Con reloj · 3 fallos",
+    "ruleSurvival": "Sin reloj · 3 fallos",
+    "ruleStreak": "Sin reloj · 1 fallo",
+    "group": {
+      "mates": "Mates",
+      "tactics": "Tácticas",
+      "attack": "Ataque",
+      "phase": "Fase de la partida",
+      "outcome": "Ventaja y longitud de la solución"
+    },
+    "difficulty": "Dificultad {{rating}}",
+    "unrated": "Sin puntuar",
+    "dailySub": "Un puzzle al día, el mismo para todos",
+    "dailyDone": "Jugado hoy",
+    "dailyTodo": "Sin jugar",
+    "historyMore": "Ver más",
+    "historyLess": "Ver menos"
   },
   "themes": {
     "mateIn1": "Mate en 1",
@@ -425,7 +475,10 @@
     "badToken": "Lichess no ha aceptado tu token. Revísalo en",
     "rateLimited": "Demasiadas peticiones a Lichess. Vuelve a intentarlo en un minuto; se muestran las aperturas conocidas.",
     "explorerError": "No se pudieron cargar las estadísticas de Lichess. Se muestran las aperturas conocidas.",
-    "playShown": "Juega la jugada de la flecha para continuar."
+    "playShown": "Juega la jugada de la flecha para continuar.",
+    "source": "Estadísticas de",
+    "searchLabel": "Nombre de la apertura o código ECO",
+    "searchExample": "Sicilian, Italian, B20…"
   },
   "lessons": {
     "title": "Lecciones",
@@ -469,15 +522,15 @@
     "clear": "Vaciar tablero",
     "toMove": "Mueve",
     "done": "Listo",
-    "invalidFen": "FEN no válido",
-    "invalidPgn": "PGN no válido",
+    "invalidFen": "Ese FEN no es una posición válida. Revísalo y pégalo de nuevo.",
+    "invalidPgn": "No se pudo leer ese PGN. Comprueba que has pegado la partida entera e inténtalo de nuevo.",
     "editHelp": "Elige una pieza y toca una casilla. Toca una pieza del tablero con la goma para quitarla.",
     "eraser": "Goma",
     "castling": "Enroques",
     "editorShort": "Editor",
     "playFromHere": "Jugar contra un bot desde aquí",
     "illegal": {
-      "invalid": "FEN no válido",
+      "invalid": "Este FEN no es válido. Revísalo e inténtalo de nuevo.",
       "kings": "Cada bando necesita exactamente un rey",
       "pawns": "No puede haber peones en la primera ni en la última fila",
       "count": "Demasiadas piezas para un bando",
@@ -496,12 +549,13 @@
       "mateIn_one": "· mate en {{count}}",
       "mateIn_other": "· mate en {{count}}",
       "dtz_one": "· DTZ {{count}}",
-      "dtz_other": "· DTZ {{count}}"
+      "dtz_other": "· DTZ {{count}}",
+      "error": "La tablebase no ha respondido."
     },
     "showThreat": "Mostrar amenaza"
   },
   "games": {
-    "title": "Mis partidas",
+    "title": "Tus partidas",
     "empty": "Todavía no hay partidas guardadas.",
     "review": "Revisar",
     "vs": "contra",
@@ -526,7 +580,25 @@
     "rapid": "Rápidas",
     "classical": "Clásicas",
     "daily": "Diarias",
-    "untimed": "Sin reloj"
+    "untimed": "Sin reloj",
+    "source": "Origen",
+    "sourcePlayed": "Jugadas aquí",
+    "sourceImported": "Importadas",
+    "srcBot": "Contra un bot",
+    "srcLocal": "Dos jugadores",
+    "srcChesscom": "Importada de chess.com",
+    "srcLichess": "Importada de Lichess",
+    "srcPgn": "Importada de un PGN",
+    "resultWon": "Ganada",
+    "resultLost": "Perdida",
+    "resultDraw": "Tablas",
+    "accuracy": "Precisión {{value}} %",
+    "deleteVs": "Borrar la partida contra {{name}}",
+    "deleteBetween": "Borrar la partida {{white}} contra {{black}}",
+    "count_one": "{{count}} partida",
+    "count_other": "{{count}} partidas",
+    "exportCount_one": "Exportar PGN, {{count}} partida",
+    "exportCount_other": "Exportar PGN, {{count}} partidas"
   },
   "import": {
     "title": "Importar partidas",
@@ -540,7 +612,7 @@
     "importPgn": "Importar PGN",
     "file": "o sube un archivo .pgn",
     "notFound": "No se encontró ese usuario",
-    "none": "No hay partidas en ese periodo",
+    "none": "No hay partidas públicas de este usuario.",
     "importAll": "Importar todas",
     "loadMore": "Cargar partidas anteriores",
     "imported_one": "{{count}} partida importada",
@@ -553,7 +625,10 @@
     "importing": "Importando {{done}} de {{total}}…",
     "sharedNote": "Compartido desde otra aplicación. Revísalo y pulsa «Importar PGN».",
     "sharedTooLarge": "Lo que se ha compartido es demasiado grande. El límite son 2 MB.",
-    "sharedUnreadable": "No se ha podido leer lo que se ha compartido."
+    "sharedUnreadable": "No se pudo leer lo que se compartió. Expórtalo como archivo .pgn e impórtalo.",
+    "userRequired": "Escribe un nombre de usuario para buscar sus partidas.",
+    "fetchFailed": "No se pudieron descargar las partidas de {{source}}. Revisa tu conexión y vuelve a intentarlo.",
+    "noneMonth": "No hay partidas este mes. Elige otro mes arriba."
   },
   "profile": {
     "title": "Perfil",
@@ -596,7 +671,26 @@
     "withBlack": "Con negras",
     "won": "Ganadas",
     "drawn": "Tablas",
-    "lost": "Perdidas"
+    "lost": "Perdidas",
+    "leagueRating": "Rating de liga",
+    "leagueNone": "Juega una partida de liga para tener rating",
+    "accuracyBasis_one": "de {{count}} partida revisada",
+    "accuracyBasis_other": "de {{count}} partidas revisadas",
+    "puzzleRatingHistory": "Evolución de la puntuación de puzzles",
+    "chartEmpty": "Resuelve puzzles puntuados para ver cómo cambia tu puntuación de puzzles.",
+    "chartEmptyAction": "Resolver puzzles puntuados",
+    "noGames": "Juega una partida para ver tus resultados, contra cada bot y con cada apertura.",
+    "colGames": "Partidas",
+    "colScore": "Puntos (%)",
+    "colAccuracy": "Precisión (%)",
+    "leagueRivals": "Rivales de liga",
+    "sending": "Enviando…",
+    "exportError": "No se han podido exportar tus datos. Vuelve a intentarlo.",
+    "backupNotOurs": "Este archivo no es una copia de Open Chess. No se ha cambiado nada.",
+    "backupDamaged": "Esta copia está dañada y no se ha podido restaurar. No se ha cambiado nada.",
+    "backupReadError": "No se ha podido restaurar este archivo. No se ha cambiado nada. Vuelve a intentarlo.",
+    "chartSummary": "Del {{from}} al {{to}}: empezó en {{first}}, ahora {{last}}, mínimo {{min}}, máximo {{max}}.",
+    "date": "Fecha"
   },
   "settings": {
     "title": "Ajustes",
@@ -633,16 +727,19 @@
       "futuristic": "Futurista"
     },
     "highContrast": "Contraste alto",
-    "highContrastHint": "Botones y textos secundarios más legibles (WCAG AA)",
+    "highContrastHint": "Texto secundario más nítido y un color de acento más fuerte.",
     "system": "Sistema",
-    "source": "Código fuente en GitHub"
+    "source": "Código fuente en GitHub",
+    "showToken": "Mostrar token",
+    "hideToken": "Ocultar token",
+    "backupSub": "Exporta tus datos a un archivo o restaura una copia, en tu perfil"
   },
   "training": {
     "title": "Tu talón de Aquiles",
     "basedOn_one": "Basado en {{count}} partida revisada ({{moves}} jugadas tuyas).",
     "basedOn_other": "Basado en {{count}} partidas revisadas ({{moves}} jugadas tuyas).",
-    "empty": "Necesito al menos {{count}} partidas tuyas revisadas para encontrar tus puntos débiles. Revisa partidas o importa las tuyas.",
-    "toGames": "Ir a mis partidas",
+    "empty": "Revisa al menos {{count}} de tus partidas para ver tus puntos débiles, o importa algunas.",
+    "toGames": "Ir a tus partidas",
     "toImport": "Importar partidas",
     "weakTitle": "Lo que más fallas",
     "noThemes": "Tus errores no encajan en un tema táctico concreto. Mira los datos por fase y por apertura.",
@@ -676,9 +773,9 @@
   },
   "clone": {
     "title": "Clones",
-    "intro": "Crea un bot que juegue como cualquier jugador: sus aperturas salen de sus partidas reales y sus errores de cómo falla en cada fase. Prueba con un amigo, con un gran maestro o con tu yo de hace un año.",
+    "intro": "Crea un bot que juegue como un jugador real. Copia sus aperturas y con qué frecuencia falla en cada fase. Prueba con tu yo de hace un año.",
     "source": "De dónde salen las partidas",
-    "local": "Mis partidas",
+    "local": "Tus partidas",
     "period": "Partidas de",
     "periods": {
       "recent": "los últimos 3 meses",
@@ -726,7 +823,7 @@
   },
   "league": {
     "title": "Liga",
-    "note": "Los rivales de la liga los genera la app: son bots con nombre propio, no personas. Las partidas se juegan sin ayudas y dejar una a medias cuenta como derrota.",
+    "note": "Los rivales de la liga los genera la app: son bots con nombre propio, no personas.",
     "startTitle": "¿Desde qué nivel empiezas?",
     "startHint": "Es solo el punto de partida: las primeras partidas ajustan tu rating enseguida.",
     "level": {
@@ -736,9 +833,13 @@
       "strong": "Jugador fuerte"
     },
     "rating": "Tu rating de liga",
-    "provisional": "Provisional: se asienta con unas partidas más",
+    "provisional": "Rating provisional: se asienta según juegas.",
+    "provisionalLeft_one": "Provisional hasta que juegues {{count}} partida más.",
+    "provisionalLeft_other": "Provisional hasta que juegues {{count}} partidas más.",
     "record": "{{w}} ganadas · {{d}} tablas · {{l}} perdidas",
-    "lineEmpty": "Juega unas partidas para ver cómo evoluciona tu rating.",
+    "lineEmpty": "Juega más partidas para ver cómo evoluciona tu rating.",
+    "lineEmptyLeft_one": "Juega {{count}} partida más para ver cómo evoluciona tu rating.",
+    "lineEmptyLeft_other": "Juega {{count}} partidas más para ver cómo evoluciona tu rating.",
     "lineLabel": "Evolución del rating, de {{from}} a {{to}}",
     "findTitle": "Tu próximo rival",
     "style": {
@@ -746,7 +847,7 @@
       "aggressive": "Agresivo",
       "solid": "Sólido",
       "simplifier": "Simplificador",
-      "tricky": "Tramposo"
+      "tricky": "Astuto"
     },
     "bio": {
       "balanced": "Juega de todo un poco y se adapta a la posición.",
@@ -771,7 +872,13 @@
     "abandoned": "La partida contra {{name}} quedó sin terminar y cuenta como derrota.",
     "abandonedTag": "Abandonada",
     "ratingChange": "Rating {{before}} → {{after}}",
-    "replaceSaved": "Tienes una partida de liga sin terminar contra {{name}}. Si empiezas otra, contará como derrota."
+    "replaceSaved": "Tienes una partida de liga sin terminar contra {{name}}. Si empiezas otra, contará como derrota.",
+    "ratedRules": "Partida puntuada: sin ayudas, y abandonarla cuenta como derrota.",
+    "clockInc": "{{min}} min + {{inc}} s por jugada",
+    "clockNoInc": "{{min}} min, sin incremento",
+    "rematchAt": "Revancha · {{elo}}",
+    "reviewGame": "Revisar la partida contra {{name}}: {{result}}, {{delta}}",
+    "showAll": "Ver todas las partidas ({{count}})"
   },
   "variants": {
     "title": "Variantes",
@@ -882,7 +989,7 @@
     "replaceSaved": "Tienes una partida de {{variant}} sin terminar. Si empiezas otra, se descartará.",
     "saved": "Partida guardada. Puedes continuarla desde Variantes.",
     "checksGiven": "Jaques: {{n}}/3",
-    "loadFailed": "No se han podido cargar las reglas de las variantes."
+    "loadFailed": "No se pudieron cargar las reglas de las variantes. Recarga la app e inténtalo de nuevo."
   },
   "goals": {
     "title": "Metas diarias",

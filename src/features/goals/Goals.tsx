@@ -40,7 +40,7 @@ export default function Goals() {
             <section>
               <div className="mb-2 flex items-center justify-between gap-2">
                 <h2 className="text-lg font-extrabold">{t('goals.today')}</h2>
-                <span className={`flex items-center gap-1.5 text-ui font-bold ${progress.streak ? 'text-accent' : 'text-fg-3'}`}>
+                <span className={`flex items-center gap-1.5 text-ui font-bold ${progress.streak ? 'text-[var(--accent-mark,var(--win-text))]' : 'text-fg-3'}`}>
                   <Fire size={20} weight="fill" aria-hidden="true" />
                   {t('goals.streak', { count: progress.streak })}
                 </span>
@@ -53,7 +53,7 @@ export default function Goals() {
                       <div className="flex items-center gap-3">
                         <span className="min-w-0 flex-1 font-bold">{t(`goals.goal.${id}`, { n: GOALS[id] })}</span>
                         {have >= GOALS[id] ? (
-                          <CheckCircle size={22} weight="fill" className="shrink-0 text-accent" aria-label={t('training.dayDone')} />
+                          <CheckCircle size={22} weight="fill" className="shrink-0 text-[var(--accent-mark,var(--win-text))]" aria-label={t('training.dayDone')} />
                         ) : (
                           <span className="tabular shrink-0 text-sm text-fg-3">
                             {have} / {GOALS[id]}
@@ -81,7 +81,7 @@ export default function Goals() {
                       </span>
                       <span aria-hidden="true" className="flex gap-1">
                         {GOAL_IDS.map((id, i) => (
-                          <span key={id} className={`h-2 w-2 rounded-full ${i < d.met ? 'bg-accent' : 'bg-line'}`} />
+                          <span key={id} className={`h-2 w-2 rounded-full ${i < d.met ? 'bg-[var(--accent-mark,var(--win-text))]' : 'border border-line-strong'}`} />
                         ))}
                       </span>
                     </li>
@@ -96,7 +96,7 @@ export default function Goals() {
                 {progress.badges.map((b) => (
                   <li key={b.id}>
                     <Panel className="flex h-full items-center gap-3 p-4">
-                      <Medal size={32} weight={b.earned ? 'fill' : 'regular'} className={`shrink-0 ${b.earned ? 'text-accent' : 'text-fg-3'}`} aria-hidden="true" />
+                      <Medal size={32} weight={b.earned ? 'fill' : 'regular'} className={`shrink-0 ${b.earned ? 'text-[var(--accent-mark,var(--win-text))]' : 'text-fg-3'}`} aria-hidden="true" />
                       <span className="min-w-0 flex-1">
                         <span className={`block font-bold ${b.earned ? '' : 'text-fg-2'}`}>{t(`goals.badge.${b.id}`)}</span>
                         <span className="tabular block text-sm text-fg-3">{b.earned ? t('goals.earned') : `${b.have} / ${b.need}`}</span>

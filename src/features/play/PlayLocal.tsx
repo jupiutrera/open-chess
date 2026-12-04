@@ -1,14 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { ArrowCounterClockwise, Flag, Handshake, X } from '@phosphor-icons/react'
+import { ArrowCounterClockwise, Flag, Handshake, Timer, X } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { useBoardKeys } from '../../board/useBoardKeys'
 import { BoardLayout } from '../../board/BoardLayout'
-import { PlayerBar, SIDE_HUE, sideBar } from '../../board/PlayerBar'
+import { PlayerBar, SideAvatar, sideBar } from '../../board/PlayerBar'
 import { useGame } from '../../chess/useGame'
 import { useClock } from '../../chess/useClock'
-import { capturedPieces, gameResultText, moveNumbering, timeoutResult } from '../../chess/util'
+import { START_FEN, capturedPieces, moveNumbering, timeoutResult } from '../../chess/util'
 import { play } from '../../chess/sounds'
 import type { Side } from '../../chess/types'
 import { saveGame } from '../../db/games'
@@ -16,10 +16,10 @@ import { GameOverDialog, endAnnouncement, type GameEnd } from './GameOver'
 import { GameAnnouncer } from '../../board/GameAnnouncer'
 import { timeControl } from './timeControl'
 import { TimeControlPicker } from './TimeControlPicker'
-import { ConfirmSheet, Panel, Toggle, toast } from '../../ui/kit'
-import { ActionButton, ActionRow, EndActions, GameMoves, GameNav } from './game/GamePanel'
+import { ConfirmSheet, PageHeader, Panel, Sheet, Toggle, toast } from '../../ui/kit'
+import { ActionButton, ActionRow, EndActions, GameHeading, GameMoves, GameNav, GameSidePanel, ResignSidesSheet } from './game/GamePanel'
 import { cloneWithHistory } from './game/cloneWithHistory'
-import { useGameEnd } from './game/useGameEnd'
+import { refocusIfLost, useGameEnd } from './game/useGameEnd'
 import { useLiveGameAutosave } from './game/useLiveGameAutosave'
 import { clearLiveGame, loadLiveGame, type LiveGame } from './liveGame'
 import { PLAYER } from './playerName'
@@ -37,11 +37,18 @@ export default function PlayLocal() {
   // applied once the chosen time control has reset the clock
   const pendingResume = useRef<LiveGame | null>(null)
   const [confirm, setConfirm] = useState<'resign' | 'draw' | null>(null)
+  const [sheet, setSheet] = useState<'time' | 'replace' | 'discard' | null>(null)
+  const heading = useRef<HTMLHeadingElement>(null)
+  const playButton = useRef<HTMLButtonElement>(null)
 
   const { end, endRef, finish, savedId, dialog, setDialog, reset: resetEnd } = useGameEnd<GameEnd>({
     // two players at one screen: nobody to cheer for
     sound: () => 'end',
-    onEnd: () => clock.stop(),
+    onEnd: () => {
+      clock.stop()
+      // a question left open (resign?) is about a game that no longer goes on
+      setConfirm(null)
+    },
     save: (e) =>
       saveGame({
         source: 'local',
@@ -57,7 +64,6 @@ export default function PlayLocal() {
   })
 
   const clock = useClock(tc.base, tc.inc, (side) => void finish(timeoutResult(game.chess, side)))
-  const liveFen = game.fens[game.fens.length - 1]
 
   useEffect(() => {
     const g = pendingResume.current
@@ -67,6 +73,21 @@ export default function PlayLocal() {
     if (g.clock) clock.restore(g.clock, game.chess.turn())
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [started, tc.base])
+
+  // the setup's button leaves with the setup: focus lands on the game's heading, not on the page
+  useEffect(() => {
+    if (started) heading.current?.focus({ preventScroll: true })
+  }, [started])
+
+  const begin = () => {
+    setSheet(null)
+    clearLiveGame('local')
+    setSaved(null)
+    setStarted(true)
+    play('start')
+  }
+  // a new game takes the only slot of the unfinished one: ask first
+  const start = () => (saved ? setSheet('replace') : begin())
 
   const resume = (g: LiveGame) => {
     pendingResume.current = g
@@ -78,7 +99,7 @@ export default function PlayLocal() {
 
   // autosave after every move and when the page is hidden or left
   const autosave = useLiveGameAutosave('local', {
-    position: liveFen,
+    position: game.liveFen,
     skip: () => !!endRef.current || !started,
     snapshot: () => {
       const sans = game.chess.history()
@@ -89,61 +110,115 @@ export default function PlayLocal() {
   })
 
   useEffect(() => {
-    const r = gameResultText(game.chess)
-    if (r) void finish(r)
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [liveFen])
+    if (game.over) void finish(game.over)
+  }, [game.over, finish])
 
   useBoardKeys({ ply: game.ply, total: game.moves.length, goto: game.goto, flip: () => setFlip((f) => !f) })
 
-  const turn = game.chess.turn()
+  const turn = game.turn
   const orientation = (autoFlip ? turn === 'b' : false) !== flip ? 'b' : 'w'
   const cap = useMemo(() => capturedPieces(game.fen, game.startFen), [game.fen, game.startFen])
   const numbering = useMemo(() => moveNumbering(game.startFen), [game.startFen])
 
-  const bar = (c: Side) => <PlayerBar name={c === 'w' ? t('common.white') : t('common.black')} {...sideBar(c, cap, clock)} hue={SIDE_HUE[c]} />
+  const sideName = (c: Side) => (c === 'w' ? t('common.white') : t('common.black'))
+  const bar = (c: Side) => (
+    <PlayerBar
+      name={sideName(c)}
+      {...sideBar(c, cap, clock)}
+      // nothing else says whose turn it is when there is no clock
+      turn={!end && game.atLive && turn === c ? t('play.toMove') : undefined}
+      avatar={<SideAvatar side={c} />}
+    />
+  )
 
   if (!started) {
+    const timeLabel = tcId === 'none' ? t('play.noTime') : tc.label
+    const savedTc = saved ? timeControl(saved.tc) : null
     return (
-      <div className="mx-auto max-w-md p-4 lg:p-6">
-        <h1 className="mb-4 text-xl font-extrabold">{t('play.local')}</h1>
-        {saved && (
-          <Panel className="mb-4 flex items-center gap-3 p-3">
-            <div className="min-w-0 flex-1">
-              <div className="font-bold">{t('play.localInProgress')}</div>
-              <div className="tabular text-sm text-fg-3">{t('play.movesPlayed', { count: Math.ceil(saved.sans.length / 2) })}</div>
-            </div>
-            <button
-              className="btn"
-              onClick={() => {
-                clearLiveGame('local')
-                setSaved(null)
-              }}
-            >
-              {t('play.discard')}
-            </button>
-            <button className="btn btn-primary" onClick={() => resume(saved)}>
-              {t('play.continue')}
-            </button>
-          </Panel>
-        )}
-        <Panel className="space-y-4 p-4">
-          <div>
-            <div className="mb-1.5 text-sm font-bold text-fg-3">{t('play.time')}</div>
-            <TimeControlPicker value={tcId} onChange={setTcId} />
+      <div className="mx-auto flex max-w-6xl flex-col lg:h-full">
+        <PageHeader title={t('play.local')} back="/play" />
+        {saved && savedTc && (
+          <div className="shrink-0 px-4 pb-3 lg:px-6">
+            <Panel className="flex flex-wrap items-center gap-3 p-3">
+              <div className="min-w-48 flex-1">
+                <div className="font-bold">{t('play.localInProgress')}</div>
+                <div className="tabular text-sm text-fg-3">
+                  {t('play.movesPlayed', { count: Math.ceil(saved.sans.length / 2) })} · {savedTc.id === 'none' ? t('play.noTime') : savedTc.label}
+                </div>
+              </div>
+              <div className="flex gap-2">
+                <button className="btn" onClick={() => setSheet('discard')} aria-haspopup="dialog">
+                  {t('play.discard')}
+                </button>
+                <button className="btn btn-primary" onClick={() => resume(saved)}>
+                  {t('play.continue')}
+                </button>
+              </div>
+            </Panel>
           </div>
-          <Toggle checked={autoFlip} onChange={setAutoFlip} label={t('play.autoFlip')} />
-          <button
-            className="btn btn-primary btn-lg w-full"
-            onClick={() => {
-              clearLiveGame('local')
-              setStarted(true)
-              play('start')
-            }}
-          >
-            {t('common.start')}
+        )}
+        {/* laid out as Play and the variants' setup: the start position, then a panel with the options */}
+        <div className="flex flex-col gap-4 px-4 pb-4 lg:grid lg:min-h-0 lg:flex-1 lg:grid-cols-[minmax(0,1fr)_380px] lg:grid-rows-[minmax(0,1fr)] lg:gap-5 lg:px-6 lg:pb-6">
+          <div className="mx-auto w-full max-w-[min(100%,45dvh)] lg:max-w-[min(100%,calc(100dvh-160px))]">
+            {/* a picture of the start position: the game is played on the next screen */}
+            <div className="pointer-events-none" aria-hidden inert>
+              <Board fen={START_FEN} orientation="w" />
+            </div>
+          </div>
+          <Panel className="flex flex-col lg:min-h-0 lg:overflow-hidden">
+            <div className="flex shrink-0 items-center gap-3 border-b border-line p-3 lg:gap-4 lg:p-4">
+              <div className="flex shrink-0 gap-1">
+                <SideAvatar side="w" size={44} />
+                <SideAvatar side="b" size={44} />
+              </div>
+              <p className="min-w-0 text-ui leading-snug text-fg-2 text-pretty">{t('play.localAbout')}</p>
+            </div>
+            <div className="p-3 lg:flex-1 lg:overflow-y-auto lg:p-4">
+              <Toggle checked={autoFlip} onChange={setAutoFlip} label={t('play.autoFlip')} />
+            </div>
+            <div className="shrink-0 space-y-3 border-t border-line p-3 lg:p-4">
+              <button className="btn w-full min-w-0 px-3" onClick={() => setSheet('time')} aria-haspopup="dialog" aria-label={`${t('play.time')}: ${timeLabel}`}>
+                <Timer size={20} weight="bold" className="shrink-0 text-fg-3" />
+                <span className="tabular truncate">{timeLabel}</span>
+              </button>
+              {/* with a game to continue, Continue is the one primary action */}
+              <button ref={playButton} className={`btn btn-lg w-full ${saved ? '' : 'btn-primary'}`} onClick={start}>
+                {t('play.play')}
+              </button>
+            </div>
+          </Panel>
+        </div>
+        <Sheet open={sheet === 'time'} onClose={() => setSheet(null)} title={t('play.time')}>
+          <div role="group" aria-label={t('play.time')}>
+            <TimeControlPicker value={tcId} onChange={setTcId} onPreset={() => setSheet(null)} />
+          </div>
+          <button className="btn mt-4 w-full" onClick={() => setSheet(null)}>
+            {t('common.close')}
           </button>
-        </Panel>
+        </Sheet>
+        <ConfirmSheet
+          open={sheet === 'replace'}
+          title={t('play.newGame')}
+          body={t('play.replaceSavedLocal')}
+          confirmLabel={t('play.discard')}
+          onConfirm={begin}
+          onCancel={() => setSheet(null)}
+        />
+        {/* the saved game can't be brought back: ask first */}
+        <ConfirmSheet
+          open={sheet === 'discard'}
+          title={t('play.localInProgress')}
+          body={t('play.discardSavedLocal')}
+          confirmLabel={t('play.discard')}
+          onConfirm={() => {
+            setSheet(null)
+            clearLiveGame('local')
+            setSaved(null)
+            // the notice and its button go: Play, now the one primary action, takes focus
+            refocusIfLost(() => playButton.current)
+          }}
+          onCancel={() => setSheet(null)}
+        />
       </div>
     )
   }
@@ -176,11 +251,13 @@ export default function PlayLocal() {
     toast(t('play.aborted'))
   }
 
-  const decide = () => {
-    const kind = confirm
+  const resign = (side: Side) => {
     setConfirm(null)
-    if (kind === 'resign') void finish({ result: turn === 'w' ? '0-1' : '1-0', reason: 'resign' })
-    else if (kind === 'draw') void finish({ result: '1/2-1/2', reason: 'agreement' })
+    if (!endRef.current) void finish({ result: side === 'w' ? '0-1' : '1-0', reason: 'resign' })
+  }
+  const agreeDraw = () => {
+    setConfirm(null)
+    if (!endRef.current) void finish({ result: '1/2-1/2', reason: 'agreement' })
   }
 
   return (
@@ -200,35 +277,53 @@ export default function PlayLocal() {
           />
         }
         side={
-          <Panel className="flex flex-col lg:h-full">
-            <GameMoves sans={game.sans} ply={game.ply} onSelect={game.goto} {...numbering} />
-            <GameNav ply={game.ply} goto={game.goto} flip={() => setFlip((f) => !f)} typing={!end ? { fen: liveFen, disabled: !game.atLive, onMove } : undefined} />
-            <ActionRow cols={3}>
-              {end ? (
-                <EndActions savedId={savedId} onReview={(id) => nav(`/review/${id}`)} onRematch={newGame} onNew={toSetup} />
-              ) : (
-                <>
-                  <ActionButton
-                    icon={<ArrowCounterClockwise size={22} weight="bold" />}
-                    label={t('play.undo')}
-                    onClick={() => {
-                      const last = game.moves[game.moves.length - 1]
-                      if (last) clock.unpress(last.color)
-                      game.undo(1)
-                      clock.setTurn(game.chess.turn())
-                    }}
-                    disabled={!game.moves.length}
-                  />
-                  <ActionButton icon={<Handshake size={22} weight="bold" />} label={t('play.draw')} onClick={() => setConfirm('draw')} disabled={canAbort} />
-                  {canAbort ? (
-                    <ActionButton icon={<X size={22} weight="bold" />} label={t('play.abort')} onClick={abort} />
-                  ) : (
-                    <ActionButton icon={<Flag size={22} weight="bold" />} label={t('play.resign')} onClick={() => setConfirm('resign')} />
-                  )}
-                </>
-              )}
-            </ActionRow>
-          </Panel>
+          <GameSidePanel
+            heading={<GameHeading title={t('play.local')} headingRef={heading} aside={tc.base > 0 && <span className="tabular shrink-0 text-sm text-fg-3">{tc.label}</span>} />}
+            moves={<GameMoves sans={game.sans} ply={game.ply} onSelect={game.goto} {...numbering} ordered />}
+            nav={
+              <GameNav
+                ply={game.ply}
+                goto={game.goto}
+                flip={() => setFlip((f) => !f)}
+                ordered
+                typing={!end ? { fen: game.liveFen, disabled: !game.atLive, onMove } : undefined}
+              />
+            }
+            actions={
+              <ActionRow cols={3} ordered note={!end && canAbort ? t('play.abortNote') : undefined}>
+                {end ? (
+                  <EndActions savedId={savedId} onReview={(id) => nav(`/review/${id}`)} onRematch={newGame} onNew={toSetup} />
+                ) : (
+                  <>
+                    <ActionButton
+                      icon={<ArrowCounterClockwise size={22} weight="bold" />}
+                      label={t('play.undo')}
+                      onClick={() => {
+                        const last = game.moves[game.moves.length - 1]
+                        if (last) clock.unpress(last.color)
+                        game.undo(1)
+                        clock.setTurn(game.chess.turn())
+                      }}
+                      disabled={!game.moves.length}
+                      reason={t('play.reasonUndo')}
+                    />
+                    <ActionButton
+                      icon={<Handshake size={22} weight="bold" />}
+                      label={t('play.draw')}
+                      onClick={() => setConfirm('draw')}
+                      disabled={canAbort}
+                      reason={t('play.reasonDraw')}
+                    />
+                    {canAbort ? (
+                      <ActionButton icon={<X size={22} weight="bold" />} label={t('play.abort')} onClick={abort} />
+                    ) : (
+                      <ActionButton icon={<Flag size={22} weight="bold" />} label={t('play.resign')} onClick={() => setConfirm('resign')} />
+                    )}
+                  </>
+                )}
+              </ActionRow>
+            }
+          />
         }
       />
       {end && (
@@ -242,12 +337,14 @@ export default function PlayLocal() {
           onNew={toSetup}
         />
       )}
+      <ResignSidesSheet open={confirm === 'resign'} onResign={resign} onCancel={() => setConfirm(null)} />
       <ConfirmSheet
-        open={!!confirm}
-        title={confirm === 'draw' ? t('play.draw') : t('play.resign')}
-        body={confirm === 'draw' ? t('play.confirmDraw') : t('play.confirmResignSide', { side: turn === 'w' ? t('common.white') : t('common.black') })}
-        confirmLabel={confirm === 'draw' ? t('play.acceptDraw') : t('play.resign')}
-        onConfirm={decide}
+        open={confirm === 'draw'}
+        title={t('play.draw')}
+        body={t('play.confirmDraw')}
+        confirmLabel={t('play.acceptDraw')}
+        danger={false}
+        onConfirm={agreeDraw}
         onCancel={() => setConfirm(null)}
       />
     </>

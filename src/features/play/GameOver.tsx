@@ -3,6 +3,7 @@ import type { TFunction } from 'i18next'
 import { Trophy, Handshake, SmileySad, MagnifyingGlass } from '@phosphor-icons/react'
 import { Sheet } from '../../ui/kit'
 import type { GameEnd } from '../../chess/types'
+import { formatResult } from '../../chess/util'
 import { userOutcome } from './game/result'
 
 export type { GameEnd }
@@ -69,7 +70,7 @@ export function GameOverDialog({
         </span>
         <h2 className="text-2xl font-extrabold">{title}</h2>
         <p className="text-fg-2">{t(`play.by.${end.reason}`)}</p>
-        <p className="tabular mt-1 font-mono text-lg font-bold text-fg-3">{end.result.replace('1/2', '½')}</p>
+        <p className="tabular mt-1 font-mono text-lg font-bold text-fg-3">{formatResult(end.result)}</p>
         {ratingChange && (
           <p className="tabular mt-1 text-base font-semibold" data-testid="rating-change">
             {t('league.ratingChange', { before: ratingChange.before, after: ratingChange.after })}{' '}

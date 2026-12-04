@@ -12,6 +12,7 @@ import { loadTheme, type VideoGame, type VideoText } from './render'
 import { HiddenError, recordVideo, videoFormat, type VideoOptions } from './record'
 import type { VideoMode, VideoSpeed } from './timeline'
 import { WEB_ADDRESS } from '../../../ui/links'
+import { formatResult } from '../../../chess/util'
 
 
 /** Whether this browser can record the video at all (MediaRecorder on a canvas). */
@@ -73,7 +74,7 @@ export function VideoExport({
     const data: VideoGame = {
       white: whiteName,
       black: blackName,
-      result: game.result.replace('1/2-1/2', '½-½'),
+      result: formatResult(game.result),
       accuracy: review.accuracy,
       fens: parsed.fens,
       moves: parsed.moves,

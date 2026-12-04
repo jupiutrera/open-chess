@@ -2,8 +2,22 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { play, type SoundKind } from '../../../chess/sounds'
 import type { GameResult } from '../../../chess/types'
-import { toast } from '../../../ui/kit'
+import { focusPageHeading, toast } from '../../../ui/kit'
 import { clearLiveGame, type LiveGame } from '../liveGame'
+
+/**
+ * Once a closing sheet has finished (its exit transition is 150 ms), moves focus to `target` (the page h1 by
+ * default) if it was lost: the control that opened the sheet may have gone with what the sheet confirmed.
+ */
+export function refocusIfLost(target?: () => HTMLElement | null | undefined) {
+  return setTimeout(() => {
+    const active = document.activeElement
+    if (active && active !== document.body && active.isConnected && !active.closest('dialog:not([open])')) return
+    const el = target?.()
+    if (el) el.focus({ preventScroll: true })
+    else focusPageHeading()
+  }, 200)
+}
 
 export interface GameEndOptions<E extends { result: GameResult }> {
   /** the sound of this end */
@@ -34,6 +48,7 @@ export function useGameEnd<E extends { result: GameResult }>(options: GameEndOpt
   // bumped on every new game, so a save still running for the previous game can't attach its id to this one
   const token = useRef(0)
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined)
+  const refocus = useRef<ReturnType<typeof setTimeout>>(undefined)
   const latest = useRef(options)
   latest.current = options
 
@@ -45,6 +60,10 @@ export function useGameEnd<E extends { result: GameResult }>(options: GameEndOpt
       o.onEnd?.(e)
       setEnd(e)
       play(o.sound(e))
+      // the control that ended it (Resign in a closing sheet, Abort) is gone with the end: the game's h1 takes focus.
+      // After the sheet's exit transition, which returns focus first when it can.
+      clearTimeout(refocus.current)
+      refocus.current = refocusIfLost()
       if (o.save) {
         const game = token.current
         const row = await o.save(e).catch(() => null)
@@ -63,13 +82,20 @@ export function useGameEnd<E extends { result: GameResult }>(options: GameEndOpt
   const reset = useCallback(() => {
     token.current++
     clearTimeout(timer.current)
+    clearTimeout(refocus.current)
     endRef.current = null
     setEnd(null)
     setDialog(false)
     setSavedId(null)
   }, [])
 
-  useEffect(() => () => clearTimeout(timer.current), [])
+  useEffect(
+    () => () => {
+      clearTimeout(timer.current)
+      clearTimeout(refocus.current)
+    },
+    [],
+  )
 
   return { end, endRef, finish, savedId, dialog, setDialog, reset }
 }

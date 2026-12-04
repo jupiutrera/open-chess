@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { MagnifyingGlass, DownloadSimple, CheckCircle, FileArrowUp } from '@phosphor-icons/react'
-import { PageHeader, Panel, Segmented, Skeleton, toast, useOnline } from '../../ui/kit'
+import { MagnifyingGlass, DownloadSimple, CheckCircle, FileArrowUp, WarningCircle } from '@phosphor-icons/react'
+import { EmptyState, PageHeader, Panel, Segmented, Skeleton, toast, useOnline } from '../../ui/kit'
 import {
   chesscomArchives,
   chesscomMonth,
@@ -18,6 +18,8 @@ import {
 } from './sources'
 import { useSettings } from '../../settings'
 import { useSharedPgn } from './shared'
+import { Players, ResultChip } from '../profile/GameRowItem'
+import { userOutcome } from '../play/game/result'
 
 type Source = 'chesscom' | 'lichess' | 'pgn'
 
@@ -39,7 +41,8 @@ export default function Import() {
   const [month, setMonth] = useState<string>('')
   const [games, setGames] = useState<RemoteGame[] | null>(null)
   const [loading, setLoading] = useState(false)
-  const [error, setError] = useState<string | null>(null)
+  /** what failed, shown under the username field; `retry` repeats the request that failed */
+  const [error, setError] = useState<{ text: string; retry?: () => void } | null>(null)
   const [have, setHave] = useState<Set<string>>(new Set())
   const [pgn, setPgn] = useState('')
   // a game shared from another Android app lands in the PGN box, for the user to check and import
@@ -60,11 +63,14 @@ export default function Import() {
   /** an import running (games stored / to store); the ref stops a second one starting before React re-renders */
   const [busy, setBusy] = useState<{ done: number; total: number } | null>(null)
   const busyRef = useRef(false)
+  /** set by Cancel: the import loop stops between games and keeps what is already stored */
+  const cancelRef = useRef(false)
 
   /** Runs one import at a time; a second tap while one runs is ignored. */
   const exclusive = async (job: () => Promise<void>) => {
     if (busyRef.current) return
     busyRef.current = true
+    cancelRef.current = false
     setBusy({ done: 0, total: 0 })
     try {
       await job()
@@ -81,8 +87,14 @@ export default function Import() {
     return ctrl
   }
 
-  const errorText = (e: unknown) =>
-    e instanceof NotFoundError ? t('import.notFound') : e instanceof RateLimitError ? t('import.rateLimited') : online ? t('common.error') : t('common.offline')
+  const sourceName = source === 'lichess' ? t('import.lichess') : t('import.chesscom')
+  const failure = (e: unknown, retry: () => void): { text: string; retry?: () => void } => {
+    // an unknown user cannot be retried: the name is what to fix
+    if (e instanceof NotFoundError) return { text: t('import.notFound') }
+    if (e instanceof RateLimitError) return { text: t('import.rateLimited'), retry }
+    return { text: online ? t('import.fetchFailed', { source: sourceName }) : t('common.offline'), retry }
+  }
+  const errorText = (e: unknown) => failure(e, () => undefined).text
 
   useEffect(() => {
     let live = true
@@ -108,7 +120,11 @@ export default function Import() {
 
   const fetchGames = async () => {
     const u = user.trim()
-    if (!u) return
+    if (!u) {
+      setError({ text: t('import.userRequired') })
+      document.getElementById('imp-user')?.focus()
+      return
+    }
     if (source !== 'pgn') rememberUser(source, u)
     const ctrl = begin()
     setFetchedUser(u)
@@ -137,7 +153,7 @@ export default function Import() {
         setLichessNext(page.next)
       }
     } catch (e) {
-      if (!ctrl.signal.aborted && !isAbort(e)) setError(errorText(e))
+      if (!ctrl.signal.aborted && !isAbort(e)) setError(failure(e, () => void fetchGames()))
     } finally {
       if (request.current === ctrl) setLoading(false)
     }
@@ -152,7 +168,7 @@ export default function Import() {
       const gs = await chesscomMonth(m, ctrl.signal)
       if (!ctrl.signal.aborted) setGames(gs)
     } catch (e) {
-      if (!ctrl.signal.aborted && !isAbort(e)) setError(errorText(e))
+      if (!ctrl.signal.aborted && !isAbort(e)) setError(failure(e, () => void changeMonth(m)))
     } finally {
       if (request.current === ctrl) setLoading(false)
     }
@@ -193,6 +209,7 @@ export default function Import() {
       let failed = 0
       let already = 0
       for (const [i, g] of list.entries()) {
+        if (cancelRef.current) break
         if (i % 10 === 0) setBusy({ done: i, total: list.length })
         if (have.has(g.externalId)) {
           already++
@@ -261,7 +278,7 @@ export default function Import() {
         {source !== 'pgn' ? (
           <>
             <Panel className="p-4">
-              <label htmlFor="imp-user" className="mb-1.5 block text-sm font-bold text-fg-3">
+              <label htmlFor="imp-user" className="mb-1.5 block text-sm font-bold text-fg-2">
                 {t('import.username')}
               </label>
               <form
@@ -275,17 +292,36 @@ export default function Import() {
                   id="imp-user"
                   className="field"
                   value={user}
-                  onChange={(e) => setUser(e.target.value)}
+                  onChange={(e) => {
+                    setUser(e.target.value)
+                    // a reminder to type a name goes away once typing starts; a failed request keeps its Retry
+                    if (error && !error.retry) setError(null)
+                  }}
+                  aria-invalid={error ? true : undefined}
+                  aria-describedby={error ? 'imp-user-error' : undefined}
                   autoCapitalize="off"
                   autoCorrect="off"
                   spellCheck={false}
                   placeholder={source === 'chesscom' ? 'hikaru' : 'DrNykterstein'}
                 />
-                <button className="btn btn-primary" disabled={!user.trim() || loading} aria-label={t('import.fetch')}>
-                  <MagnifyingGlass size={20} weight="bold" /> <span className="hidden sm:inline">{t('import.fetch')}</span>
+                {/* enabled when empty: submitting says what is missing instead of a silent grey button */}
+                <button className="btn btn-primary shrink-0" disabled={loading}>
+                  <MagnifyingGlass size={20} weight="bold" /> {t('import.fetch')}
                 </button>
               </form>
-              {error && <p className="mt-2 text-ui font-semibold text-danger">{error}</p>}
+              {error && (
+                <div id="imp-user-error" role="alert" className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-2">
+                  <p className="flex items-start gap-1.5 text-ui font-semibold text-danger wrap-anywhere">
+                    <WarningCircle size={18} weight="bold" className="mt-0.5 shrink-0" aria-hidden />
+                    {error.text}
+                  </p>
+                  {error.retry && (
+                    <button type="button" className="btn min-h-9 px-3 text-ui" onClick={error.retry}>
+                      {t('common.retry')}
+                    </button>
+                  )}
+                </div>
+              )}
               {archives.length > 0 && (
                 <div className="mt-3 flex items-center gap-2">
                   <label htmlFor="imp-month" className="text-sm font-bold text-fg-3">
@@ -317,38 +353,35 @@ export default function Import() {
                   {games.length > 0 && (
                     <div className="flex items-center gap-3">
                       {progress}
-                      <button className="btn btn-ghost -mr-2 min-h-9 text-ui" disabled={!!busy} onClick={() => void importAll()}>
-                        <DownloadSimple size={18} weight="bold" /> {t('import.importAll')}
-                      </button>
+                      {busy ? (
+                        <button className="btn btn-ghost -mr-2 min-h-9 text-ui" onClick={() => (cancelRef.current = true)}>
+                          {t('common.cancel')}
+                        </button>
+                      ) : (
+                        <button className="btn btn-ghost -mr-2 min-h-9 text-ui" onClick={() => void importAll()}>
+                          <DownloadSimple size={18} weight="bold" /> {t('import.importAll')}
+                        </button>
+                      )}
                     </div>
                   )}
                 </div>
-                {games.length === 0 && <p className="p-4 text-fg-2">{t('import.none')}</p>}
+                {games.length === 0 && <EmptyState text={archives.length > 0 ? t('import.noneMonth') : t('import.none')} />}
                 <ul className="divide-y divide-line">
                   {games.map((g) => {
                     const u = fetchedUser.toLowerCase()
                     const mine = g.white.toLowerCase() === u ? 'w' : g.black.toLowerCase() === u ? 'b' : null
-                    const won = mine && g.result !== '1/2-1/2' && (g.result === '1-0') === (mine === 'w')
-                    const lost = mine && g.result !== '1/2-1/2' && !won
+                    const outcome = mine && g.result !== '*' ? userOutcome(g.result, mine) : null
                     return (
                       <li key={g.externalId} className="flex items-center gap-3 px-4 py-3">
                         <div className="min-w-0 flex-1">
-                          <div className="truncate text-base font-semibold">
-                            {g.white} <span className="tabular font-normal text-fg-3">({g.whiteElo ?? '?'})</span>
-                            <span className="font-normal text-fg-3"> {t('games.vs')} </span>
-                            {g.black} <span className="tabular font-normal text-fg-3">({g.blackElo ?? '?'})</span>
+                          <div className="text-base font-semibold wrap-anywhere">
+                            <Players white={g.white} black={g.black} whiteElo={g.whiteElo} blackElo={g.blackElo} unknownElo="?" />
                           </div>
                           <div className="tabular text-sm text-fg-3">
                             {new Date(g.date).toLocaleDateString(lang)} {g.timeControl ? `· ${g.timeControl}` : ''}
                           </div>
                         </div>
-                        <span
-                          className={`tabular w-12 rounded px-1 py-0.5 text-center text-sm font-bold ${
-                            won ? 'bg-accent/20 text-accent' : lost ? 'bg-danger/20 text-danger' : 'bg-raise text-fg-2'
-                          }`}
-                        >
-                          {g.result.replace('1/2-1/2', '½-½')}
-                        </span>
+                        <ResultChip result={g.result} outcome={outcome} />
                         <button className="btn min-h-10 px-3 text-ui" disabled={!!busy} onClick={() => void review(g)}>
                           {have.has(g.externalId) && <CheckCircle size={18} weight="fill" className="text-accent" />}
                           {t('games.review')}

@@ -2,7 +2,7 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { PieceIcon } from './PieceIcon'
 import type { Side } from '../chess/types'
 
-/** The avatar hue of each side when both players sit at this screen. */
+/** The avatar hue of each side in a saved two-player game (the review); live games use SideAvatar. */
 export const SIDE_HUE: Record<Side, number> = { w: 40, b: 230 }
 
 /**
@@ -41,6 +41,15 @@ export function Avatar({ label, hue, size = 40, className = '', children }: { la
   )
 }
 
+/** A side's own avatar when both players sit at one screen: its king, so the picture says which pieces it has. */
+export function SideAvatar({ side, size = 40 }: { side: Side; size?: number }) {
+  return (
+    <Avatar label="" size={size}>
+      <PieceIcon piece="k" color={side} size={Math.round(size * 0.8)} />
+    </Avatar>
+  )
+}
+
 export function formatClock(ms: number): string {
   const total = Math.max(0, ms)
   const s = Math.floor(total / 1000)
@@ -61,6 +70,7 @@ export function PlayerBar({
   clock,
   clockActive,
   thinking,
+  turn,
   avatar,
   bubble,
 }: {
@@ -74,6 +84,8 @@ export function PlayerBar({
   clock?: number
   clockActive?: boolean
   thinking?: string
+  /** this side is to move: the label beside the name ("To move"), for games where no clock says so */
+  turn?: string
   avatar?: ReactNode
   /** a line the player says; shown as a speech bubble for a few seconds */
   bubble?: { text: string; key: number }
@@ -90,8 +102,15 @@ export function PlayerBar({
       <div className="min-w-0">
         <div className="flex items-baseline gap-1.5 text-base font-bold">
           <span className="min-w-0 truncate">{name}</span>
-          {rating !== undefined && <span className="tabular shrink-0 whitespace-nowrap font-normal text-fg-3">({rating})</span>}
+          {/* the rating as the panel's bot card writes it: plain, after the name */}
+          {rating !== undefined && <span className="tabular shrink-0 whitespace-nowrap font-normal text-fg-3">{rating}</span>}
           {thinking && <span className="ml-1 shrink-0 animate-pulse whitespace-nowrap text-xs font-semibold text-fg-3">{thinking}</span>}
+          {turn && (
+            <span className="ml-1 inline-flex shrink-0 items-center gap-1 self-center whitespace-nowrap text-xs font-semibold text-fg-2">
+              <span className="size-2 rounded-full bg-accent" aria-hidden />
+              {turn}
+            </span>
+          )}
         </div>
         <div className="flex h-4 items-center overflow-hidden">
           {captured.map((p, i) => (

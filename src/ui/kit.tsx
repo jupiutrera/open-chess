@@ -74,7 +74,8 @@ function parentPath(path: string): string {
 }
 
 /** True when the previous history entry is a screen of the app: React Router numbers its entries from 0. */
-const previousIsInApp = () => ((window.history.state as { idx?: number } | null)?.idx ?? 0) > 0
+/** Whether the history has an earlier entry inside the app, so going back stays in it. */
+export const previousIsInApp = () => ((window.history.state as { idx?: number } | null)?.idx ?? 0) > 0
 
 /**
  * `back`: true for the parent route, or the path of the parent section. The arrow goes back in history when the
@@ -101,14 +102,15 @@ export function PageHeader({ title, back, right }: { title: string; back?: boole
   )
 }
 
-export function Panel({ children, className = '' }: { children: ReactNode; className?: string }) {
-  return <section className={`rounded-ui-lg bg-panel ${className}`}>{children}</section>
+export function Panel({ children, className = '', as: Tag = 'section' }: { children: ReactNode; className?: string; as?: 'section' | 'div' | 'li' }) {
+  return <Tag className={`rounded-ui-lg bg-panel ${className}`}>{children}</Tag>
 }
 
 /** A whole card that is a link: the panel lightens on hover. */
 export function LinkCard({ to, className = '', children }: { to: string; className?: string; children: ReactNode }) {
   return (
-    <Link to={to} className="group">
+    // block and rounded so the focus ring follows the card
+    <Link to={to} className="group block h-full rounded-ui-lg">
       <Panel className={`transition-colors duration-150 group-hover:bg-raise ${className}`}>{children}</Panel>
     </Link>
   )
@@ -171,9 +173,9 @@ export function ProgressBar({ value, max = 1, label, className = '' }: { value: 
   const ratio = max > 0 ? Math.min(1, Math.max(0, value / max)) : 0
   const a11y = label ? { role: 'progressbar', 'aria-label': label, 'aria-valuenow': value, 'aria-valuemin': 0, 'aria-valuemax': max } : { 'aria-hidden': true }
   return (
-    <div className={`h-2 overflow-hidden rounded-full bg-panel-2 ${className}`} {...a11y}>
+    <div className={`h-2 overflow-hidden rounded-full bg-raise-2 ${className}`} {...a11y}>
       <div
-        className="h-full origin-left rounded-full bg-accent transition-transform duration-200 motion-reduce:transition-none"
+        className="h-full origin-left rounded-full bg-accent-mark transition-transform duration-200 motion-reduce:transition-none"
         style={{ transform: `scaleX(${ratio})` }}
       />
     </div>
@@ -228,7 +230,7 @@ export function Segmented<T extends string | number>({
 
 export function Toggle({ checked, onChange, label, hint }: { checked: boolean; onChange: (v: boolean) => void; label: string; hint?: string }) {
   return (
-    <label className="flex cursor-pointer items-center justify-between gap-4 py-3">
+    <label className="flex cursor-pointer select-none items-center justify-between gap-4 py-3">
       <span>
         <span className="block font-semibold">{label}</span>
         {hint && <span className="block text-sm text-fg-3">{hint}</span>}
@@ -325,8 +327,9 @@ export function Sheet({
       el.removeAttribute('data-closing')
       el.close()
       setMounted(false)
+      // focus left on a control inside the closed dialog, or on one that is gone, counts as lost
       const active = document.activeElement
-      if (active && active !== document.body) return
+      if (active && active !== document.body && active.isConnected && !el.contains(active)) return
       const target = latest.current.returnFocus?.()
       if (target) target.focus({ preventScroll: true })
       else focusPageHeading()

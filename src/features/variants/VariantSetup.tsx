@@ -155,7 +155,7 @@ function Setup({ variant }: { variant: Variant }) {
         <TimeControlPicker value={tc} onChange={setTc} />
         <Toggle checked={autoFlip} onChange={setAutoFlip} label={t('play.autoFlip')} />
         <button className="btn btn-primary btn-lg mt-2 w-full" onClick={startLocal}>
-          {t('common.start')}
+          {t('play.play')}
         </button>
       </Sheet>
       <ConfirmSheet

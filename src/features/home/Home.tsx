@@ -1,26 +1,35 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { DownloadSimple, Target, GithubLogo, SquaresFour, Medal } from '@phosphor-icons/react'
-import { AppIcon, type AppIconName } from '../../ui/AppIcon'
+import { CaretRight, DownloadSimple, GithubLogo } from '@phosphor-icons/react'
 import { PieceIcon } from '../../board/PieceIcon'
 import { Board } from '../../board/Board'
-import { LinkCard, LinkRow, Panel, Skeleton, SkeletonRows, useNow } from '../../ui/kit'
+import { EmptyState, LinkCard, LinkRow, Panel, Skeleton, SkeletonRows, SkeletonText, useNow } from '../../ui/kit'
 import { Logo } from '../../ui/Logo'
-import { db } from '../../db/db'
+import { db, kvGet } from '../../db/db'
 import { gamesSince, useRecentGames } from '../../db/games'
 import { dailyPuzzle, getPuzzleRating, puzzleStartFen, solverColor, type Puzzle } from '../puzzles/puzzlesData'
 import type { Side } from '../../chess/types'
 import { GameRowItem } from '../profile/GameRowItem'
 import { playerName } from '../play/playerName'
+import { CHALLENGE_BOTS } from '../play/standardBots'
+import { useLeague } from '../league/store'
+import { isProvisional } from '../league/league'
+import { VARIANTS } from '../variants/catalog'
 import { REPO_URL } from '../../ui/links'
+import { formatResult } from '../../chess/util'
 import { GOAL_IDS, goalProgress } from '../goals/progress'
+
+/* LinkCard's anchor is inline: as a block with the card's radius, its focus ring wraps the whole card */
+const CARD_ITEM = '[&>a]:block [&>a]:h-full [&>a]:rounded-ui-lg'
 
 export function Home() {
   const { t } = useTranslation()
   const games = useRecentGames(5)
   const rating = useLiveQuery(() => getPuzzleRating(), [])
+  const rushBest = useLiveQuery(() => kvGet<Record<string, number>>('rushBest', {}), [])
+  const league = useLeague()
   // cards fall due and the day changes as time passes, not only when a table changes
   const now = useNow()
   const due = useLiveQuery(() => db.repertoire.where('due').below(now).filter((r) => !r.deleted).count(), [now])
@@ -44,6 +53,13 @@ export function Home() {
   }, [])
 
   const last = games?.[0]
+  // undefined while loading: the tile waits rather than flashing the call to start
+  const leagueSub =
+    league === undefined
+      ? undefined
+      : league
+        ? t('home.ratingValue', { rating: `${league.rating.rating}${isProvisional(league.rating) ? '?' : ''}` })
+        : t('home.leagueStart')
 
   return (
     <div className="mx-auto max-w-6xl px-4 pb-8 pt-4 lg:px-6 lg:pt-6">
@@ -51,43 +67,46 @@ export function Home() {
         <Logo size={34} />
         <span className="text-xl font-extrabold tracking-tight">Open Chess</span>
       </div>
-      <h1 className="mb-4 text-xl font-extrabold tracking-tight lg:text-2xl">{t('home.greeting')}</h1>
+      <h1 className="mb-4 text-xl font-extrabold tracking-tight text-balance lg:text-2xl">{t('home.greeting')}</h1>
 
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_340px]">
         <div className="grid content-start gap-3">
-          <LinkRow to="/play" size="hero" icon={<PieceIcon piece="n" color="w" size={50} />} title={t('home.playBot')} sub={t('home.playBotSub')} />
-
-          <div className="grid grid-cols-2 gap-3">
-            <Tile to="/puzzles/rated" icon="puzzles" title={t('home.puzzles')} sub={rating ? `${t('home.puzzleRating')}: ${rating.rating}` : undefined} />
-            <Tile to="/puzzles" icon="rush" title={t('home.rush')} />
-            <Tile to="/lessons" icon="learn" title={t('home.lessons')} />
-            <Tile
-              to="/openings"
-              icon="openings"
-              title={t('home.openings')}
-              sub={due ? t('home.due', { count: due }) : undefined}
-            />
+          <div className={CARD_ITEM}>
+            <LinkRow to="/play" size="hero" icon={<PieceIcon piece="n" color="w" size={50} />} title={t('home.playBot')} sub={t('home.playBotSub')} />
           </div>
 
-          {last && (
-            <LinkRow
-              to={`/review/${last.id}`}
-              icon={<AppIcon name="analysis" size={30} />}
-              title={t('home.review')}
-              sub={`${playerName(last.white, last.source, t)} ${t('games.vs')} ${playerName(last.black, last.source, t)} · ${last.result.replace('1/2-1/2', '½-½')}`}
-              subClassName="truncate"
+          {/* the other ways to play, one tap away and above everything else */}
+          <ul role="list" className="grid grid-cols-3 gap-3">
+            <ModeTile to="/league" title={t('league.title')} sub={leagueSub} testId="home-league" />
+            <ModeTile to="/play?tab=challenges" title={t('bots.group.challenge')} sub={t('home.challengesCount', { count: CHALLENGE_BOTS.length })} testId="home-challenges" />
+            <ModeTile to="/variants" title={t('variants.title')} sub={t('home.variantsCount', { count: VARIANTS.length })} testId="home-variants" />
+          </ul>
+
+          <ul role="list" className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+            <Tile to="/puzzles/rated" title={t('home.puzzles')} sub={rating ? t('home.ratingValue', { rating: rating.rating }) : undefined} />
+            <Tile
+              to="/puzzles/rush/3"
+              title={t('home.rush')}
+              sub={rushBest ? `${t('puzzles.rush3')} · ${t('puzzles.best')}: ${rushBest['3'] ?? 0}` : undefined}
             />
-          )}
+            <Tile to="/lessons" title={t('home.lessons')} />
+            <Tile to="/openings" title={t('home.openings')} sub={due ? t('home.due', { count: due }) : undefined} />
+          </ul>
 
-          <LinkRow to="/training" icon={<Target size={30} weight="duotone" />} title={t('home.training')} sub={t('home.trainingSub')} />
-
-          <LinkRow
-            to="/goals"
-            icon={<Medal size={30} weight="duotone" />}
-            title={t('goals.title')}
-            sub={t('goals.todayDone', { done: goalsMet ?? 0, total: GOAL_IDS.length })}
-            subClassName="tabular"
-          />
+          <Panel className="overflow-hidden">
+            <ul role="list" className="divide-y divide-line">
+              {last && (
+                <Row
+                  to={`/review/${last.id}`}
+                  title={t('home.review')}
+                  sub={`${playerName(last.white, last.source, t)} ${t('games.vs')} ${playerName(last.black, last.source, t)} · ${formatResult(last.result)}`}
+                  truncate
+                />
+              )}
+              <Row to="/training" title={t('home.training')} sub={t('home.trainingSub')} />
+              <Row to="/goals" title={t('goals.title')} sub={<span className="tabular">{t('goals.todayDone', { done: goalsMet ?? 0, total: GOAL_IDS.length })}</span>} />
+            </ul>
+          </Panel>
 
           <Panel className="overflow-hidden">
             <div className="flex items-center justify-between border-b border-line px-4 py-3">
@@ -97,12 +116,14 @@ export function Home() {
               </Link>
             </div>
             {games && games.length === 0 ? (
-              <div className="flex flex-col items-start gap-3 p-4">
-                <p className="text-fg-2">{t('home.noGames')}</p>
+              <EmptyState text={t('home.noGames')} className="p-4">
+                <Link to="/play" className="btn btn-primary">
+                  {t('nav.play')}
+                </Link>
                 <Link to="/import" className="btn">
                   <DownloadSimple size={20} weight="bold" /> {t('home.import')}
                 </Link>
-              </div>
+              </EmptyState>
             ) : (
               <div className="divide-y divide-line">{games ? games.map((g) => <GameRowItem key={g.id} game={g} />) : <SkeletonRows count={3} />}</div>
             )}
@@ -110,31 +131,23 @@ export function Home() {
         </div>
 
         <div className="grid content-start gap-3">
-          <LinkCard to="/puzzles/daily" className="overflow-hidden">
-            <div className="flex items-center justify-between px-4 py-3">
-              <h2 className="flex items-center gap-2 font-extrabold">
-                <AppIcon name="daily" size={22} /> {t('home.dailyPuzzle')}
-              </h2>
-              {daily && <span className="tabular text-sm text-fg-3">{daily.p.rating}</span>}
-            </div>
-            <div className="px-3 pb-3">
-              {daily ? (
-                <Board fen={daily.fen} orientation={daily.color} />
-              ) : dailyFailed ? (
-                <div className="grid aspect-square w-full place-items-center rounded bg-panel-2 p-4 text-center text-ui text-fg-3">{t('common.offline')}</div>
-              ) : (
-                <Skeleton className="aspect-square w-full rounded" />
-              )}
-            </div>
-          </LinkCard>
-          <LinkRow
-            to="/variants"
-            size="compact"
-            icon={<SquaresFour size={28} weight="fill" className="shrink-0 text-accent" />}
-            title={t('variants.title')}
-            sub={t('variants.short')}
-          />
-          <LinkRow to="/import" size="compact" icon={<AppIcon name="import" size={28} />} title={t('home.import')} />
+          <div className={CARD_ITEM}>
+            <LinkCard to="/puzzles/daily" className="overflow-hidden">
+              <div className="flex items-center justify-between gap-2 px-4 py-3">
+                <h2 className="font-extrabold">{t('home.dailyPuzzle')}</h2>
+                {daily && <span className="tabular text-sm text-fg-3">{t('home.ratingValue', { rating: daily.p.rating })}</span>}
+              </div>
+              <div className="px-3 pb-3">
+                {daily ? (
+                  <Board fen={daily.fen} orientation={daily.color} />
+                ) : dailyFailed ? (
+                  <div className="grid aspect-square w-full place-items-center rounded bg-panel-2 p-4 text-center text-ui text-fg-3">{t('common.offline')}</div>
+                ) : (
+                  <Skeleton className="aspect-square w-full rounded" />
+                )}
+              </div>
+            </LinkCard>
+          </div>
           <p className="px-1 text-sm text-fg-3">
             {t('home.openSource')}{' '}
             <a href={REPO_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 font-semibold text-fg-2 underline underline-offset-2 hover:text-fg">
@@ -147,14 +160,41 @@ export function Home() {
   )
 }
 
-function Tile({ to, icon, title, sub }: { to: string; icon: AppIconName; title: string; sub?: string }) {
+/** A way to play: the name and one figure (rating, count), no icon. */
+function ModeTile({ to, title, sub, testId }: { to: string; title: string; sub?: string; testId: string }) {
   return (
-    <LinkCard to={to} className="flex h-full flex-col gap-2 p-4">
-      <span className="grid h-11 w-11 place-items-center">
-        <AppIcon name={icon} size={40} />
-      </span>
-      <div className="text-base font-extrabold leading-tight">{title}</div>
-      {sub && <div className="tabular -mt-1 text-sm text-fg-3">{sub}</div>}
-    </LinkCard>
+    <li className={CARD_ITEM} data-testid={testId}>
+      <LinkCard to={to} className="flex h-full flex-col gap-1 p-3 lg:p-4">
+        <span className="text-base font-extrabold leading-tight [overflow-wrap:anywhere] lg:text-lg">{title}</span>
+        {sub ? <span className="tabular text-sm text-fg-2 text-pretty">{sub}</span> : <SkeletonText width="6ch" className="text-sm" />}
+      </LinkCard>
+    </li>
+  )
+}
+
+/** Puzzles and learning: lighter than the modes, the figure under the name. */
+function Tile({ to, title, sub }: { to: string; title: string; sub?: string }) {
+  return (
+    <li className={CARD_ITEM}>
+      <LinkCard to={to} className="flex h-full flex-col gap-1 p-3 lg:p-4">
+        <span className="text-ui font-bold leading-tight">{title}</span>
+        {sub && <span className="tabular text-sm text-fg-3 text-pretty">{sub}</span>}
+      </LinkCard>
+    </li>
+  )
+}
+
+/** A row of the compact list: the whole row is the link. */
+function Row({ to, title, sub, truncate = false }: { to: string; title: string; sub: ReactNode; truncate?: boolean }) {
+  return (
+    <li>
+      <Link to={to} className="flex items-center gap-3 px-4 py-3 hover:bg-raise focus-visible:-outline-offset-2!">
+        <span className="min-w-0 flex-1">
+          <span className="block text-ui font-semibold">{title}</span>
+          <span className={`block text-sm text-fg-3 ${truncate ? 'truncate' : 'text-pretty'}`}>{sub}</span>
+        </span>
+        <CaretRight size={20} className="shrink-0 text-fg-3" aria-hidden />
+      </Link>
+    </li>
   )
 }

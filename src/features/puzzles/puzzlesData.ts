@@ -236,58 +236,57 @@ export async function recordAttempt(p: Puzzle, solved: boolean, mode: PuzzleAtte
   })
 }
 
-/** Lichess theme tags offered in the hub: the ones present in the bundled puzzles often enough to play a session. */
-export const THEMES = [
-  // mates
-  'mate',
-  'mateIn1',
-  'mateIn2',
-  'mateIn3',
-  'mateIn4',
-  'backRankMate',
-  'smotheredMate',
-  // tactics
-  'fork',
-  'pin',
-  'skewer',
-  'discoveredAttack',
-  'discoveredCheck',
-  'doubleCheck',
-  'hangingPiece',
-  'sacrifice',
-  'deflection',
-  'attraction',
-  'clearance',
-  'intermezzo',
-  'capturingDefender',
-  'interference',
-  'xRayAttack',
-  'trappedPiece',
-  'promotion',
-  'advancedPawn',
-  'zugzwang',
-  'quietMove',
-  'defensiveMove',
-  // attack
-  'kingsideAttack',
-  'queensideAttack',
-  'exposedKing',
-  'attackingF2F7',
-  // phase
-  'opening',
-  'middlegame',
-  'endgame',
-  'pawnEndgame',
-  'rookEndgame',
-  'bishopEndgame',
-  'knightEndgame',
-  'queenEndgame',
-  'queenRookEndgame',
-  // goal and length
-  'crushing',
-  'advantage',
-  'oneMove',
-  'short',
-  'long',
-  'veryLong',
+/** Lichess theme tags offered in the hub, in groups: the ones present in the bundled puzzles often enough to play a session. */
+export const THEME_GROUPS: { id: 'mates' | 'tactics' | 'attack' | 'phase' | 'outcome'; themes: string[] }[] = [
+  { id: 'mates', themes: ['mate', 'mateIn1', 'mateIn2', 'mateIn3', 'mateIn4', 'backRankMate', 'smotheredMate'] },
+  {
+    id: 'tactics',
+    themes: [
+      'fork',
+      'pin',
+      'skewer',
+      'discoveredAttack',
+      'discoveredCheck',
+      'doubleCheck',
+      'hangingPiece',
+      'sacrifice',
+      'deflection',
+      'attraction',
+      'clearance',
+      'intermezzo',
+      'capturingDefender',
+      'interference',
+      'xRayAttack',
+      'trappedPiece',
+      'promotion',
+      'advancedPawn',
+      'zugzwang',
+      'quietMove',
+      'defensiveMove',
+    ],
+  },
+  { id: 'attack', themes: ['kingsideAttack', 'queensideAttack', 'exposedKing', 'attackingF2F7'] },
+  {
+    id: 'phase',
+    themes: ['opening', 'middlegame', 'endgame', 'pawnEndgame', 'rookEndgame', 'bishopEndgame', 'knightEndgame', 'queenEndgame', 'queenRookEndgame'],
+  },
+  // how big the advantage is and how long the solution is: not themes of the position
+  { id: 'outcome', themes: ['crushing', 'advantage', 'oneMove', 'short', 'long', 'veryLong'] },
 ]
+
+export const THEMES: string[] = THEME_GROUPS.flatMap((g) => g.themes)
+
+const isRatedMode = (a: PuzzleAttemptRow) => !a.deleted && (a.mode === 'rated' || a.mode === 'theme' || a.mode === 'daily')
+
+/** Puzzles solved in a row, newest first, up to the first miss: read page by page so a long run is not capped. */
+export async function solvedRun(): Promise<number> {
+  const PAGE = 100
+  let run = 0
+  for (let offset = 0; ; offset += PAGE) {
+    const page = await db.puzzleAttempts.orderBy('date').reverse().filter(isRatedMode).offset(offset).limit(PAGE).toArray()
+    const miss = page.findIndex((a) => !a.solved)
+    if (miss !== -1) return run + miss
+    run += page.length
+    if (page.length < PAGE) return run
+  }
+}

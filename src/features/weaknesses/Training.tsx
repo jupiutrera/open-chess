@@ -89,10 +89,10 @@ function Weaknesses({ profile }: { profile: Profile }) {
                 </span>
                 <span className="tabular shrink-0 text-sm text-fg-3">{t('training.times', { count: w.count })}</span>
               </div>
-              <ul className="space-y-1 text-ui">
+              <ul className="text-ui">
                 {w.examples.map((m) => (
                   <li key={`${m.gameId}:${m.ply}`}>
-                    <Link to={`/review/${m.gameId}?ply=${m.ply}`} className="text-fg-2 underline-offset-2 hover:text-fg hover:underline">
+                    <Link to={`/review/${m.gameId}?ply=${m.ply}`} className="block py-1 text-fg-2 underline underline-offset-2 hover:text-fg">
                       {t('training.example', { date: date.format(m.date) })}
                     </Link>
                   </li>

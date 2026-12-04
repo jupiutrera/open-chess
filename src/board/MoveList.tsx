@@ -1,7 +1,7 @@
 import { memo, useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
 import type { Quality } from '../features/review/classify'
-import { QualityIcon, qualityColor } from './QualityIcon'
+import { QualityIcon } from './QualityIcon'
 import { prefersReducedMotion } from '../settings'
 
 export interface MoveListProps {
@@ -81,7 +81,7 @@ function MoveListView({ sans, ply, onSelect, qualities, startNumber = 1, blackFi
         }`}
       >
         {q && q !== 'best' && q !== 'excellent' && q !== 'good' && q !== 'forced' && <QualityIcon quality={q} size={16} />}
-        <span style={q && ['brilliant', 'great', 'blunder', 'mistake', 'miss', 'inaccuracy'].includes(q) ? { color: qualityColor(q) } : undefined}>
+        <span style={q && ['brilliant', 'great', 'blunder', 'mistake', 'miss', 'inaccuracy'].includes(q) ? { color: `var(--q-${q}-text, var(--text))` } : undefined}>
           {sans[idx]}
         </span>
       </button>

@@ -1,5 +1,7 @@
+import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { PageHeader, Panel, Segmented, Toggle } from '../../ui/kit'
+import { DownloadSimple, Eye, EyeSlash } from '@phosphor-icons/react'
+import { LinkRow, PageHeader, Panel, Segmented, Toggle } from '../../ui/kit'
 import { useSettings, BOARD_THEMES, PIECE_SETS, SOUND_SETS, LANGS, LANG_NAMES } from '../../settings'
 import { play, preloadSounds } from '../../chess/sounds'
 import { REPO_URL } from '../../ui/links'
@@ -11,6 +13,8 @@ const pieceUrl = (all: Record<string, string>, set: string) => Object.entries(al
 export default function SettingsPage() {
   const { t } = useTranslation()
   const s = useSettings()
+  // the token is pasted from another page: showing it lets the player check what was pasted
+  const [showToken, setShowToken] = useState(false)
   return (
     <div className="mx-auto max-w-2xl pb-8">
       <PageHeader title={t('settings.title')} />
@@ -147,15 +151,28 @@ export default function SettingsPage() {
             <label htmlFor="lichess-token" className="font-semibold">
               {t('settings.lichessToken')}
             </label>
-            <input
-              id="lichess-token"
-              type="password"
-              autoComplete="off"
-              className="field mt-2 font-mono text-sm"
-              value={s.lichessToken}
-              onChange={(e) => s.set({ lichessToken: e.target.value })}
-              placeholder="lip_…"
-            />
+            <div className="mt-2 flex gap-2">
+              <input
+                id="lichess-token"
+                type={showToken ? 'text' : 'password'}
+                autoComplete="off"
+                spellCheck={false}
+                className="field min-w-0 flex-1 font-mono text-sm"
+                value={s.lichessToken}
+                onChange={(e) => s.set({ lichessToken: e.target.value })}
+                placeholder="lip_…"
+              />
+              <button
+                type="button"
+                className="btn btn-icon"
+                onClick={() => setShowToken((v) => !v)}
+                aria-label={t(showToken ? 'settings.hideToken' : 'settings.showToken')}
+                title={t(showToken ? 'settings.hideToken' : 'settings.showToken')}
+                aria-controls="lichess-token"
+              >
+                {showToken ? <EyeSlash size={20} weight="bold" /> : <Eye size={20} weight="bold" />}
+              </button>
+            </div>
             <p className="mt-1 text-sm text-fg-3">
               {t('settings.lichessTokenHelp')}{' '}
               <a href="https://lichess.org/account/oauth/token" target="_blank" rel="noreferrer" className="font-semibold text-accent underline underline-offset-2">
@@ -164,6 +181,15 @@ export default function SettingsPage() {
             </p>
           </div>
         </Panel>
+
+        {/* the backup lives on the profile; this is the way to it from where people look for data tasks */}
+        <LinkRow
+          to="/profile#backup"
+          size="compact"
+          icon={<DownloadSimple size={20} weight="bold" className="shrink-0 text-fg-3" aria-hidden />}
+          title={t('profile.backup')}
+          sub={t('settings.backupSub')}
+        />
 
         <p className="px-1 text-sm text-fg-3">
           {t('settings.about')}{' '}

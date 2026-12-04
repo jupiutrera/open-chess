@@ -217,7 +217,8 @@ function BoardView({
 
   return (
     <div className={`relative aspect-square w-full select-none ${className}`}>
-      <div ref={el} style={{ position: 'absolute', inset: 0 }} />
+      {/* chessground rounds the board down to whole pixels per square: centre it so the spare pixels split on both sides */}
+      <div ref={el} style={{ position: 'absolute', inset: 0 }} className="[&_cg-container]:left-1/2 [&_cg-container]:-translate-x-1/2" />
       {badge && badgePos && <QualityBadge quality={badge.quality} style={badgePos} />}
       {outcome && kings && <OutcomeMarks kings={kings} outcome={outcome} orientation={side} />}
       {promo && (

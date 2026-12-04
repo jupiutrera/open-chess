@@ -30,6 +30,7 @@ export default function Openings() {
   const [named, setNamed] = useState<{ san: string; uci: string; opening: Opening }[]>([])
   const [opening, setOpening] = useState<Opening | undefined>()
   const [search, setSearch] = useState(false)
+  const [saving, setSaving] = useState(false)
   const online = useOnline()
 
   useEffect(() => {
@@ -73,8 +74,16 @@ export default function Openings() {
   }
 
   const addToRepertoire = async () => {
-    const n = await addLine(game.sans.slice(0, game.ply), orientation)
-    toast(`${t('openings.added')} (+${n})`, 'success')
+    if (saving) return
+    setSaving(true)
+    try {
+      const n = await addLine(game.sans.slice(0, game.ply), orientation)
+      toast(`${t('openings.added')} (+${n})`, 'success')
+    } catch {
+      toast(t('common.error'), 'error')
+    } finally {
+      setSaving(false)
+    }
   }
 
   return (
@@ -98,6 +107,7 @@ export default function Openings() {
               <Segmented
                 value={tab}
                 onChange={setTab}
+                label={t('openings.title')}
                 options={[
                   { value: 'explorer', label: t('openings.explorer') },
                   { value: 'repertoire', label: t('openings.trainer') },
@@ -120,16 +130,17 @@ export default function Openings() {
                     <MagnifyingGlass size={20} weight="bold" />
                   </button>
                 </div>
-                <div className="flex gap-1 border-b border-line px-3 py-2">
-                  {(['local', 'masters', 'lichess'] as const).map((s) => (
-                    <button
-                      key={s}
-                      onClick={() => setSource(s)}
-                      className={`rounded-md px-2.5 py-1 text-sm font-bold ${source === s ? 'bg-raise-2 text-fg' : 'text-fg-3 hover:text-fg'}`}
-                    >
-                      {s === 'local' ? t('openings.known') : s === 'masters' ? t('openings.masters') : t('openings.lichess')}
-                    </button>
-                  ))}
+                <div className="border-b border-line px-3 py-2">
+                  <Segmented
+                    value={source}
+                    onChange={setSource}
+                    label={t('openings.source')}
+                    options={[
+                      { value: 'local', label: <span className="text-center leading-tight">{t('openings.known')}</span> },
+                      { value: 'masters', label: t('openings.masters') },
+                      { value: 'lichess', label: t('openings.lichess') },
+                    ]}
+                  />
                 </div>
                 <div className="min-h-[160px] flex-1 overflow-y-auto">
                   {remote && stats ? (
@@ -168,7 +179,7 @@ export default function Openings() {
                             <li key={n.uci}>
                               <button
                                 onClick={() => play(n.uci)}
-                                className="flex w-full items-baseline gap-3 px-4 py-2 text-left transition-colors duration-100 hover:bg-raise"
+                                className="flex w-full items-baseline gap-3 px-4 py-2 text-left hover:bg-raise"
                               >
                                 <span className="w-14 shrink-0 font-bold">{n.san}</span>
                                 <span className="truncate text-sm text-fg-2">
@@ -196,7 +207,7 @@ export default function Openings() {
                   <button className="btn btn-icon" onClick={() => setOrientation((o) => (o === 'w' ? 'b' : 'w'))} aria-label={t('common.flip')}>
                     <ArrowsDownUp size={20} weight="bold" />
                   </button>
-                  <button className="btn btn-primary px-3 text-ui" onClick={addToRepertoire} disabled={game.ply === 0}>
+                  <button className="btn btn-primary px-3 text-ui" onClick={addToRepertoire} disabled={game.ply === 0 || saving}>
                     <Plus size={18} weight="bold" /> {t('openings.addToRepertoire')}
                   </button>
                 </div>
@@ -231,7 +242,7 @@ function StatsTable({ stats, onPlay }: { stats: ExplorerResult; onPlay: (uci: st
   if (!stats.moves.length) return <p className="px-4 py-3 text-ui text-fg-3">{t('openings.noStats')}</p>
   return (
     <table className="w-full text-sm">
-      <thead>
+      <thead className="sticky top-0 z-(--z-sticky) bg-panel">
         <tr className="text-left text-xs text-fg-3">
           <th className="px-3 py-1.5 font-semibold">{t('openings.moves')}</th>
           <th className="px-2 py-1.5 text-right font-semibold">{t('openings.games')}</th>
@@ -245,8 +256,19 @@ function StatsTable({ stats, onPlay }: { stats: ExplorerResult; onPlay: (uci: st
           const d = (m.draws / n) * 100
           const b = 100 - w - d
           return (
-            <tr key={m.uci} onClick={() => onPlay(m.uci)} className="cursor-pointer transition-colors duration-100 hover:bg-raise">
-              <td className="px-3 py-1.5 font-bold">{m.san}</td>
+            // the row is a pointer shortcut; the SAN button is what keyboards and screen readers use
+            <tr key={m.uci} onClick={() => onPlay(m.uci)} className="cursor-pointer hover:bg-raise">
+              <td className="px-1 py-0.5 font-bold">
+                <button
+                  className="min-h-9 min-w-14 rounded-ui px-2 text-left font-bold"
+                  onClick={(e) => {
+                    e.stopPropagation()
+                    onPlay(m.uci)
+                  }}
+                >
+                  {m.san}
+                </button>
+              </td>
               <td className="tabular px-2 py-1.5 text-right text-fg-2">{fmt(n)}</td>
               <td className="w-[55%] px-3 py-1.5">
                 <div className="tabular flex h-5 overflow-hidden rounded-sm text-xs font-bold leading-5" title={`${w.toFixed(0)}% / ${d.toFixed(0)}% / ${b.toFixed(0)}%`}>
@@ -357,15 +379,24 @@ function SearchSheet({ open, onClose, onPick }: { open: boolean; onClose: () => 
   const [q, setQ] = useState('')
   const [results, setResults] = useState<Opening[]>([])
   useEffect(() => {
-    void searchOpenings(q).then(setResults)
+    // wait for a pause in typing, and drop an answer that arrives after a newer question
+    let alive = true
+    const timer = setTimeout(() => void searchOpenings(q).then((r) => alive && setResults(r)), 200)
+    return () => {
+      alive = false
+      clearTimeout(timer)
+    }
   }, [q])
   return (
     <Sheet open={open} onClose={onClose} title={t('openings.search')}>
-      <input data-autofocus className="field mb-3" placeholder="Sicilian, Italian, B20…" value={q} onChange={(e) => setQ(e.target.value)} aria-label={t('openings.search')} />
+      <label className="mb-1.5 block text-sm font-bold text-fg-2" htmlFor="opening-q">
+        {t('openings.searchLabel')}
+      </label>
+      <input id="opening-q" data-autofocus className="field mb-3" placeholder={t('openings.searchExample')} value={q} onChange={(e) => setQ(e.target.value)} />
       <ul className="max-h-[50dvh] overflow-y-auto">
         {results.map((o) => (
           <li key={o.epd}>
-            <button className="w-full rounded-md px-2 py-2 text-left hover:bg-raise" onClick={() => onPick(o)}>
+            <button className="w-full rounded-ui px-2 py-2 text-left hover:bg-raise" onClick={() => onPick(o)}>
               <div className="text-ui font-semibold">
                 <span className="tabular text-fg-3">{o.eco}</span> {o.name}
               </div>

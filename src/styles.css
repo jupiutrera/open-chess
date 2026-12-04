@@ -31,6 +31,20 @@
   /* result labels on a tinted background: >= 4.5:1 */
   --win-text: #9fd46a;
   --loss-text: #f08a7c;
+  /* marks that carry meaning (chart lines, progress fills): >= 3:1 on the panels */
+  --accent-mark: var(--accent);
+  /* text that names a move quality: >= 4.5:1 on the panels */
+  --q-brilliant-text: #caa9fa;
+  --q-great-text: #8fbaf5;
+  --q-best-text: #77c89f;
+  --q-excellent-text: #81c975;
+  --q-good-text: #a9bcad;
+  --q-book-text: #cbb39c;
+  --q-inaccuracy-text: #e8ae23;
+  --q-mistake-text: #f2a773;
+  --q-miss-text: #efa1ba;
+  --q-blunder-text: #e7a7a5;
+  --q-forced-text: #afb8c4;
   /* light text on dark reads heavier: the heaviest weight drops a little in the dark theme */
   --w-heavy: 760;
 
@@ -96,6 +110,18 @@
   --line-strong: #858179;
   --win-text: #3d6b1f;
   --loss-text: #a8321f;
+  --accent-mark: #4e8228;
+  --q-brilliant-text: #7e4bc7;
+  --q-great-text: #2666be;
+  --q-best-text: #0f7643;
+  --q-excellent-text: #327428;
+  --q-good-text: #576c5b;
+  --q-book-text: #7f6245;
+  --q-inaccuracy-text: #876106;
+  --q-mistake-text: #a64d0f;
+  --q-miss-text: #c32557;
+  --q-blunder-text: #c4231e;
+  --q-forced-text: #5f6874;
   --w-heavy: 800;
   --text: #22201d;
   --text-2: #4c4a47;
@@ -146,6 +172,7 @@
   --color-side-draw: var(--side-draw);
   --color-line-strong: var(--line-strong);
   --color-win-text: var(--win-text);
+  --color-accent-mark: var(--accent-mark);
   --color-loss-text: var(--loss-text);
   --color-danger-strong: var(--danger-strong);
   --color-success-strong: var(--success-strong);

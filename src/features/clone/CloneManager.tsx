@@ -84,42 +84,45 @@ export default function CloneManager() {
       <div className="grid gap-4 px-4 lg:px-6">
         <Panel className="space-y-4 p-4">
           <p className="text-fg-2">{t('clone.intro')}</p>
-          <Segmented
-            label={t('clone.source')}
-            value={source}
-            onChange={(s) => !busy && pickSource(s)}
-            options={[
-              { value: 'chesscom', label: t('import.chesscom') },
-              { value: 'lichess', label: t('import.lichess') },
-              { value: 'local', label: t('clone.local') },
-            ]}
-          />
-          <div className="grid gap-3 sm:grid-cols-2">
-            {source !== 'local' && (
+          {/* a disabled fieldset locks every choice (source buttons too) while a clone is built */}
+          <fieldset disabled={busy} className="min-w-0 space-y-4">
+            <Segmented
+              className={busy ? 'opacity-45 [&_button]:cursor-not-allowed' : ''}
+              label={t('clone.source')}
+              value={source}
+              onChange={pickSource}
+              options={[
+                { value: 'chesscom', label: t('import.chesscom') },
+                { value: 'lichess', label: t('import.lichess') },
+                { value: 'local', label: t('clone.local') },
+              ]}
+            />
+            <div className="grid gap-3 sm:grid-cols-2">
+              {source !== 'local' && (
+                <label className="text-sm font-semibold text-fg-3">
+                  {t('import.username')}
+                  <input
+                    className="field mt-1"
+                    value={username}
+                    onChange={(e) => setUsername(e.target.value)}
+                    autoCapitalize="off"
+                    autoCorrect="off"
+                    spellCheck={false}
+                  />
+                </label>
+              )}
               <label className="text-sm font-semibold text-fg-3">
-                {t('import.username')}
-                <input
-                  className="field mt-1"
-                  value={username}
-                  onChange={(e) => setUsername(e.target.value)}
-                  autoCapitalize="off"
-                  autoCorrect="off"
-                  spellCheck={false}
-                  disabled={busy}
-                />
+                {t('clone.period')}
+                <select className="field mt-1" value={period} onChange={(e) => setPeriod(e.target.value as ClonePeriod)}>
+                  {PERIODS.map((p) => (
+                    <option key={p} value={p}>
+                      {t(`clone.periods.${p}`)}
+                    </option>
+                  ))}
+                </select>
               </label>
-            )}
-            <label className="text-sm font-semibold text-fg-3">
-              {t('clone.period')}
-              <select className="field mt-1" value={period} onChange={(e) => setPeriod(e.target.value as ClonePeriod)} disabled={busy}>
-                {PERIODS.map((p) => (
-                  <option key={p} value={p}>
-                    {t(`clone.periods.${p}`)}
-                  </option>
-                ))}
-              </select>
-            </label>
-          </div>
+            </div>
+          </fieldset>
           {progress ? (
             <div className="flex flex-wrap items-center gap-3" role="status">
               <span className="min-w-0 flex-1 text-ui text-fg-2">
