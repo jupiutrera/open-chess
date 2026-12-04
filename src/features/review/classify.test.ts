@@ -196,6 +196,34 @@ describe('classifyMoves', () => {
     )
     expect(r[0].quality).toBe('book')
   })
+  it('grades a move by the game before it: book ends for good, a miss needs the earlier mistake', () => {
+    // 1.e4 (book) a6 (out of book, a mistake) 2.Nf3 (back to a "book" position, a big drop)
+    const afterA6 = 'rnbqkbnr/1ppppppp/p7/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2'
+    const afterNf3 = 'rnbqkbnr/1ppppppp/p7/8/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2'
+    const line = (cp: number, pv: string[]) => [{ multipv: 1, depth: 14, score: { cp }, pv }]
+    const positions: PositionEval[] = [
+      { fen: start, score: { cp: 30 }, lines: line(30, ['e2e4']) },
+      { fen: afterE4, score: { cp: 30 }, lines: line(30, ['e7e5']) },
+      { fen: afterA6, score: { cp: 400 }, lines: line(400, ['d2d4']) },
+      { fen: afterNf3, score: { cp: 120 }, lines: line(120, ['e7e5']) },
+    ]
+    const moves = [
+      { san: 'e4', uci: 'e2e4' },
+      { san: 'a6', uci: 'a7a6' },
+      { san: 'Nf3', uci: 'g1f3' },
+    ]
+    const book = (f: string) => f === afterE4 || f === afterNf3
+    const whole = classifyMoves(positions, moves, book)
+    expect(whole.map((m) => m.quality)).toEqual(['book', 'blunder', 'miss'])
+    // graded alone, the last move would be "book": the reason feedback during a game uses the whole history
+    expect(classifyMoves(positions.slice(2), moves.slice(2), book)[0].quality).toBe('book')
+    // with the grade before it carried on, a stretch is graded as within the whole game
+    expect(classifyMoves(positions.slice(2), moves.slice(2), book, { ply: 2, prev: 'blunder', book: false })).toEqual(whole.slice(2))
+    // the grade of a move never depends on what comes after it
+    for (let n = 1; n <= moves.length; n++) {
+      expect(classifyMoves(positions.slice(0, n + 1), moves.slice(0, n), book)).toEqual(whole.slice(0, n))
+    }
+  })
 })
 
 describe('parseInfo', () => {

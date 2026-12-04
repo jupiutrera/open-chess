@@ -1,5 +1,6 @@
 import { Chess } from 'chess.js'
-import { sharedEngine, type SearchResult } from '../../engine/engine'
+import { sharedEngine } from '../../engine/engine'
+import { getCachedEval, isCut, putCachedEval, reviewSearchOptions, toPositionEval } from './positionEval'
 import { classifyMoves, gameAccuracy, repetitionDraws, terminalScore, winPercent, type PositionEval } from './classify'
 import { bookChecker } from '../openings/openingsData'
 import { db, put, type GameRow } from '../../db/db'
@@ -26,16 +27,11 @@ export function parseGame(pgn: string): ParsedGame {
   }
 }
 
-const PV_KEEP = 8
+export { isCut }
+
 const SAVE_EVERY = 8
-const MOVETIME = 1200
 const MAX_RETRIES = 3
 const RETRY_DELAY_MS = 300
-
-/** True when a search of a non-terminal position was interrupted: no lines, or short of `depth` well before the time cap. */
-export function isCut(r: SearchResult, depth: number, ms: number): boolean {
-  return !r.lines.length || (r.depth < depth && ms < MOVETIME * 0.8)
-}
 
 /** Runs Stockfish over every position and stores the review on the game row. */
 export async function analyzeGame(
@@ -66,15 +62,18 @@ export async function analyzeGame(
     // a third repetition that ends the game is a draw however the engine would play on;
     // one the players went past (the draw has to be claimed) is searched like any other
     const term = terminalScore(fen) ?? (repeated[i] && i === total - 1 ? { cp: 0 } : null)
+    // the moves so far let the engine see a repetition coming
+    const history = { startFen: parsed.startFen, moves: ucis.slice(0, i) }
+    const cached = term ? undefined : getCachedEval(depth, fen, history)
     if (term) {
       positions.push({ fen, lines: [], score: term })
+    } else if (cached) {
+      // searched already, e.g. for the feedback during the game: the same numbers give the same labels
+      positions.push(cached)
     } else {
-      // depth is the target; the time cap keeps a long game on a slow phone from taking minutes
-      // the moves so far let the engine see a repetition coming
-      const history = { startFen: parsed.startFen, moves: ucis.slice(0, i) }
       const run = async () => {
         const t0 = Date.now()
-        const res = await engine.search(fen, { depth, multipv: 2, movetime: MOVETIME, history })
+        const res = await engine.search(fen, reviewSearchOptions(depth, history))
         return { res, ms: Date.now() - t0 }
       }
       let { res: r, ms } = await run()
@@ -87,8 +86,9 @@ export async function analyzeGame(
       }
       if (signal?.cancelled) return stop()
       // short PVs are all the review keeps, and they keep the resume save small
-      const lines = r.lines.map((l) => ({ ...l, pv: l.pv.slice(0, PV_KEEP) }))
-      positions.push({ fen, lines, score: r.lines[0]?.score ?? { cp: 0 } })
+      const pos = toPositionEval(fen, r)
+      if (!isCut(r, depth, ms)) putCachedEval(depth, pos, history)
+      positions.push(pos)
       // every few positions: the whole array is rewritten each time, and at most a few get redone
       if (positions.length % SAVE_EVERY === 0) savePartial(game.id, depth, game.pgn, positions)
     }
