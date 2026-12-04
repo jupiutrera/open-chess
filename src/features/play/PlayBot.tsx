@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { Chess } from 'chess.js'
+import { Chess, type Square } from 'chess.js'
 import { Lightbulb, ArrowCounterClockwise, Flag, Handshake, SlidersHorizontal, X } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { useBoardKeys } from '../../board/useBoardKeys'
@@ -46,6 +46,7 @@ import { useBotChat } from './game/useBotChat'
 import { useBotTurn } from './game/useBotTurn'
 import { useGameEnd } from './game/useGameEnd'
 import { useLiveGameAutosave } from './game/useLiveGameAutosave'
+import { gradeBadge } from './game/gradeBadge'
 
 /** The bot from the URL: a built-in one, or a clone read from the database. */
 export default function PlayBot() {
@@ -127,8 +128,8 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   const announce = (c: EloChange) => {
     // the per-move drift shows on the rating alone
     if (c.reason === 'move') return
-    const delta = `${c.to > c.from ? '+' : '−'}${Math.abs(c.to - c.from)}`
-    // the app's language, not the device's: Turkish lowercases İ and I its own way
+    const delta = `${c.to > c.from ? '+' : 'âˆ’'}${Math.abs(c.to - c.from)}`
+    // the app's language, not the device's: Turkish lowercases Ä° and I its own way
     const piece = c.piece && t(`common.piece.${roleOf(c.piece)}`).toLocaleLowerCase(lang)
     toast(c.reason === 'capture' ? t('play.challengeCapture', { elo: c.to }) : t(`play.challenge_${c.reason}`, { delta, piece }))
   }
@@ -292,9 +293,32 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     return out
   }, [hint, game.atLive, assist.suggest, assist.threats, suggestion, threat])
 
-  const viewedMove = game.ply > 0 ? game.moves[game.ply - 1] : undefined
-  const viewedQuality = assist.feedback ? help.quality(viewedMove) : undefined
-  const badge = useMemo(() => (viewedMove && viewedQuality ? { square: viewedMove.to, quality: viewedQuality } : null), [viewedMove, viewedQuality])
+  // read only when a grade is carried over, and never fatal: it only decides whether to show a badge
+  const pieceColorAt = useMemo(() => {
+    let board: Chess | null | undefined
+    return (sq: string) => {
+      if (board === undefined) {
+        try {
+          board = new Chess(game.fen)
+        } catch {
+          board = null
+        }
+      }
+      return board?.get(sq as Square)?.color
+    }
+  }, [game.fen])
+  const shownGrade = gradeBadge(
+    game.ply,
+    (p) => {
+      const m = game.moves[p - 1]
+      const q = assist.feedback ? help.quality(m) : undefined
+      return m && q ? { square: m.to, quality: q } : null
+    },
+    (p) => pieceColorAt(game.moves[p - 1].to) === game.moves[p - 1].color,
+  )
+  // the clock re-renders this screen every 100ms: the board gets the same object until the grade changes
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const badge = useMemo(() => shownGrade, [shownGrade?.square, shownGrade?.quality])
   // help.quality is a new function every render; the ratings only change as moves get rated
   const qualityList = game.moves.map((m) => help.quality(m))
   const qualityKey = qualityList.join()

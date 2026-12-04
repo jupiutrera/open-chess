@@ -27,6 +27,7 @@ import { useBotChat } from '../play/game/useBotChat'
 import { useBotTurn } from '../play/game/useBotTurn'
 import { useGameEnd } from '../play/game/useGameEnd'
 import { useLiveGameAutosave } from '../play/game/useLiveGameAutosave'
+import { gradeBadge } from '../play/game/gradeBadge'
 import { GameOverDialog, endAnnouncement, endTitle } from '../play/GameOver'
 import { clearLiveGame, loadLiveGame } from '../play/liveGame'
 import { PLAYER, playerName } from '../play/playerName'
@@ -356,12 +357,20 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
   // the clock re-renders this screen every 100ms: the board's props stay the same objects between moves
   const suggested = assist.suggest && userTurn && !twoPlayers ? help.lines[0]?.pv[0] : undefined
   const suggestion = useMemo(() => (suggested && isUciMove(suggested) ? parseUci(suggested) : null), [suggested])
-  const viewedUci = game.ply > 0 ? game.moves[game.ply - 1] : undefined
-  const viewedQuality = assist.feedback ? help.quality(game.ply) : undefined
-  const badge = useMemo(
-    () => (viewedUci && viewedQuality && isUciMove(viewedUci) ? { square: parseUci(viewedUci).to, quality: viewedQuality } : null),
-    [viewedUci, viewedQuality],
+  const shownGrade = gradeBadge(
+    game.ply,
+    (p) => {
+      const uci = game.moves[p - 1]
+      const q = assist.feedback ? help.quality(p) : undefined
+      return uci && q && isUciMove(uci) ? { square: parseUci(uci).to, quality: q } : null
+    },
+    (p) => {
+      const uci = game.moves[p - 1]
+      return isUciMove(uci) && game.position?.pieces.get(parseUci(uci).to)?.color === game.colorAt(p - 1)
+    },
   )
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const badge = useMemo(() => shownGrade, [shownGrade?.square, shownGrade?.quality])
   const qualityList = game.moves.map((_, i) => help.quality(i + 1))
   const qualityKey = qualityList.join()
   // eslint-disable-next-line react-hooks/exhaustive-deps
