@@ -91,6 +91,10 @@ test('a variant game against a bot has the evaluation bar and move feedback', as
   // the user's move gets its grade once the engine has looked at it: in the move list, and on the board when viewed
   const graded = page.getByRole('button', { name: /^1\. b3, \w/ })
   await expect(graded).toBeVisible({ timeout: 30_000 })
+  // after the bot's reply the grade stays on the user's pawn, unless the bot has taken it
+  const onB3 = (await page.locator('[data-sq="b3"]').getAttribute('aria-label')) ?? ''
+  if (/White/.test(onB3)) await expect(page.locator('.q-badge')).toBeVisible()
+  else expect(onB3).toMatch(/Black/)
   await graded.click()
   await expect(page.locator('.q-badge')).toBeVisible()
 })
