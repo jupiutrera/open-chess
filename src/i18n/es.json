@@ -194,7 +194,14 @@
     "reasonDraw": "Puedes ofrecer tablas cuando hayan movido los dos bandos",
     "reasonWait": "Espera a {{name}}",
     "discardSavedLocal": "Se borrará la partida de dos jugadores sin terminar. No se puede recuperar.",
-    "xpGain": "+{{xp}} XP"
+    "xpGain": "+{{xp}} XP",
+    "coachOpt": {
+      "title": "Entrenador en vivo",
+      "off": "No",
+      "key": "Momentos clave",
+      "full": "Total",
+      "hint": "Momentos clave habla solo ante errores, fallos y hallazgos brillantes — el silencio es la norma."
+    }
   },
   "bots": {
     "group": {

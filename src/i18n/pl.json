@@ -194,7 +194,14 @@
     "reasonDraw": "Remis można zaproponować, gdy obie strony wykonają ruch",
     "reasonWait": "Poczekaj na: {{name}}",
     "discardSavedLocal": "Niedokończona partia dwóch graczy zostanie usunięta. Nie da się jej odzyskać.",
-    "xpGain": "+{{xp}} XP"
+    "xpGain": "+{{xp}} XP",
+    "coachOpt": {
+      "title": "Trener na żywo",
+      "off": "Wył.",
+      "key": "Kluczowe momenty",
+      "full": "Pełny",
+      "hint": "Kluczowe momenty mówi tylko o błędach, przeoczeniach i genialnych znaleziskach — cisza jest normą."
+    }
   },
   "bots": {
     "group": {

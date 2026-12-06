@@ -57,6 +57,8 @@ export interface Settings {
   assist: AssistSettings
   /** optional personal token: the Lichess opening explorer requires one */
   lichessToken: string
+  /** live coach verbosity: off, key moments only, or full commentary */
+  coach: 'off' | 'key' | 'full'
   set: (patch: Partial<Omit<Settings, 'set'>>) => void
 }
 
@@ -78,6 +80,7 @@ export const useSettings = create<Settings>()(
       reviewDepth: 14,
       assist: { eval: false, threats: false, suggest: false, feedback: true, engine: false },
       lichessToken: '',
+      coach: 'full',
       set: (patch) => set(patch),
     }),
     {
@@ -106,6 +109,7 @@ const CHOICES: Partial<Record<keyof Settings, readonly string[]>> = {
   board: BOARD_THEMES,
   pieces: PIECE_SETS,
   soundSet: SOUND_SETS,
+  coach: ['off', 'key', 'full'],
 }
 
 /** The valid part of backed-up settings, as a patch over `current`; unknown or mistyped values are dropped. */

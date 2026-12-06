@@ -95,6 +95,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   // league rivals play rated games: no help, on a league clock
   const league = useLeagueGame(bot, tcParam)
   const { rated, assist } = league
+  const coachVerbosity = useSettings((st) => st.coach)
   const lang = useSettings((s) => s.lang)
   const name = botName(bot, lang)
   // a challenge may fix the start position and the user's side
@@ -350,7 +351,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   // the coach speaks once the user's move is graded; re-renders keep it until the next move lands
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const coachEntry = useMemo(
-    () => (assist.feedback ? coachEntryFor(game.moves, userColor, (m) => help.reviewOf(m)) : null),
+    () => (assist.feedback ? coachEntryFor(game.moves, userColor, (m) => help.reviewOf(m), coachVerbosity) : null),
     [game.moves, userColor, assist.feedback, qualityKey],
   )
   useEffect(() => {

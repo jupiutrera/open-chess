@@ -194,7 +194,14 @@
     "reasonDraw": "両者が1手指した後に引き分けを提案できます",
     "reasonWait": "{{name}}を待っています",
     "discardSavedLocal": "途中の2人対局が削除されます。元に戻せません。",
-    "xpGain": "+{{xp}} XP"
+    "xpGain": "+{{xp}} XP",
+    "coachOpt": {
+      "title": "ライブコーチ",
+      "off": "オフ",
+      "key": "重要な場面のみ",
+      "full": "フル",
+      "hint": "重要な場面のみでは、ミス・見落とし・妙手のときだけ話します——無言がデフォルトです。"
+    }
   },
   "bots": {
     "group": {

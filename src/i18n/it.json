@@ -194,7 +194,14 @@
     "reasonDraw": "Puoi proporre patta quando entrambi i colori hanno mosso",
     "reasonWait": "Aspetta {{name}}",
     "discardSavedLocal": "La partita a due giocatori non finita verrà eliminata. Non si potrà recuperare.",
-    "xpGain": "+{{xp}} XP"
+    "xpGain": "+{{xp}} XP",
+    "coachOpt": {
+      "title": "Coach dal vivo",
+      "off": "No",
+      "key": "Momenti chiave",
+      "full": "Completo",
+      "hint": "Momenti chiave parla solo per errori, sviste e trovate brillanti — il silenzio è la norma."
+    }
   },
   "bots": {
     "group": {

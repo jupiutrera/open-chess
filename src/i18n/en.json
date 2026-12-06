@@ -194,7 +194,14 @@
     "reasonDraw": "You can offer a draw once both sides have moved",
     "reasonWait": "Wait for {{name}}",
     "discardSavedLocal": "The unfinished two-player game will be deleted. You can't get it back.",
-    "xpGain": "+{{xp}} XP"
+    "xpGain": "+{{xp}} XP",
+    "coachOpt": {
+      "title": "Live coach",
+      "off": "Off",
+      "key": "Key moments",
+      "full": "Full",
+      "hint": "Key moments speaks only for mistakes, misses and brilliant finds — silence is the default."
+    }
   },
   "bots": {
     "group": {

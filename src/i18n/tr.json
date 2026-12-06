@@ -194,7 +194,14 @@
     "reasonDraw": "Her iki taraf da hamle yaptıktan sonra beraberlik teklif edebilirsiniz",
     "reasonWait": "{{name}} bekleniyor",
     "discardSavedLocal": "Bitmemiş iki oyunculu oyun silinecek. Geri getirilemez.",
-    "xpGain": "+{{xp}} XP"
+    "xpGain": "+{{xp}} XP",
+    "coachOpt": {
+      "title": "Canlı koç",
+      "off": "Kapalı",
+      "key": "Kritik anlar",
+      "full": "Tam",
+      "hint": "Kritik anlar yalnızca hatalar, kaçırılanlar ve parlak buluşlar için konuşur — sessizlik esastır."
+    }
   },
   "bots": {
     "group": {

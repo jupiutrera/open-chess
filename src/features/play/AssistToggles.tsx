@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { useSettings, type AssistSettings } from '../../settings'
-import { Toggle } from '../../ui/kit'
+import { Segmented, Toggle } from '../../ui/kit'
 
 const KEYS: (keyof AssistSettings)[] = ['eval', 'threats', 'suggest', 'feedback', 'engine']
 
@@ -12,8 +12,23 @@ export function AssistToggles({ hide = [] }: { hide?: (keyof AssistSettings)[] }
   const { t } = useTranslation()
   const assist = useSettings((s) => s.assist)
   const set = useSettings((s) => s.set)
+  const coach = useSettings((s) => s.coach)
   return (
     <div className="divide-y divide-line">
+      <div className="py-3">
+        <div className="mb-1.5 text-sm font-bold">{t('play.coachOpt.title')}</div>
+        <Segmented
+          value={coach}
+          onChange={(v) => set({ coach: v })}
+          label={t('play.coachOpt.title')}
+          options={[
+            { value: 'off', label: t('play.coachOpt.off') },
+            { value: 'key', label: t('play.coachOpt.key') },
+            { value: 'full', label: t('play.coachOpt.full') },
+          ]}
+        />
+        <p className="mt-1 text-xs text-fg-3">{t('play.coachOpt.hint')}</p>
+      </div>
       {KEYS.filter((k) => !hide.includes(k)).map((k) => (
         <Toggle
           key={k}

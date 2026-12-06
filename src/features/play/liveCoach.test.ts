@@ -33,6 +33,20 @@ describe('coachEntryFor', () => {
     expect(coachEntryFor(moves, 'w', () => undefined)).toBeNull()
   })
 
+  it('key mode keeps mistakes but lets routine moves pass in silence', () => {
+    const moves = gameMoves(['e4', 'e5'])
+    const blunderEntry = entry('blunder')
+    expect(coachEntryFor(moves, 'w', () => blunderEntry, 'key')).toBe(blunderEntry)
+    expect(coachEntryFor(moves, 'w', () => entry('good'), 'key')).toBeNull()
+    expect(coachEntryFor(moves, 'w', () => entry('best'), 'key')).toBeNull()
+    expect(coachEntryFor(moves, 'w', () => entry('brilliant'), 'key')).not.toBeNull()
+  })
+
+  it('off mode says nothing at all', () => {
+    const moves = gameMoves(['e4', 'e5'])
+    expect(coachEntryFor(moves, 'w', () => entry('blunder'), 'off')).toBeNull()
+  })
+
   it('works for the black user', () => {
     const moves = gameMoves(['e4', 'c5', 'Nf3'])
     const mine = entry('mistake')

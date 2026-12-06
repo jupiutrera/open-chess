@@ -43,16 +43,25 @@ export function LiveCoach({ entry }: { entry: CoachEntry | null | undefined }) {
   )
 }
 
+/** Qualities worth interrupting for in key-moments mode: the lessons and the brilliance. */
+const KEY_MOMENTS = new Set(['brilliant', 'mistake', 'miss', 'blunder'])
+
 /** The user's latest move's grading context, once rated — what the coach speaks about. */
 export function coachEntryFor(
   moves: readonly Move[],
   userColor: 'w' | 'b',
   reviewOf: (m: Move | undefined) => CoachEntry | undefined,
+  verbosity: 'off' | 'key' | 'full' = 'full',
 ): CoachEntry | null {
+  if (verbosity === 'off') return null
   for (let i = moves.length - 1; i >= 0 && i >= moves.length - 2; i--) {
     const m = moves[i]
     if (m.color !== userColor) continue
-    return reviewOf(m) ?? null
+    const entry = reviewOf(m)
+    if (!entry) return null
+    // key mode: routine moves pass in silence — commentary that never shuts up becomes invisible
+    if (verbosity === 'key' && !KEY_MOMENTS.has(entry.review.quality)) return null
+    return entry
   }
   return null
 }
