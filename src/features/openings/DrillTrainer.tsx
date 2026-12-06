@@ -8,6 +8,7 @@ import { Panel } from '../../ui/kit'
 import { useDrill } from './useDrill'
 import { whyMove, type Why } from './whyMove'
 import { levelProgress } from '../xp'
+import { LevelChip } from '../LevelChip'
 import { packNote } from './starterPacks'
 import { accuracyByPosition } from './accuracy'
 import { localize } from '../../i18n/content'
@@ -169,9 +170,7 @@ export default function DrillTrainer() {
               <h1 className="truncate text-lg font-extrabold">{openingName ?? t('openings.drill.title')}</h1>
               {openingName && <p className="text-xs text-fg-3">{t('openings.drill.title')}</p>}
             </div>
-            <span className="ml-auto flex items-center gap-1 rounded-full bg-accent/15 px-2 py-0.5 text-xs font-extrabold text-accent" title={t('common.level', { level: levelProgress(lifetimeXp).level })}>
-              Lv.{levelProgress(lifetimeXp).level}
-            </span>
+            <span className="ml-auto"><LevelChip refreshKey={drill.score.xp} /></span>
             <span className="tabular flex items-center gap-1 text-sm font-bold text-accent">
               <Lightning size={16} weight="fill" /> {score.xp} XP
               <XpPops pops={drill.pops} />

@@ -20,6 +20,7 @@ import { VARIANTS } from '../variants/catalog'
 import { REPO_URL } from '../../ui/links'
 import { formatResult } from '../../chess/util'
 import { GOAL_IDS, goalProgress } from '../goals/progress'
+import { LevelChip } from '../LevelChip'
 
 /* LinkCard's anchor is inline: as a block with the card's radius, its focus ring wraps the whole card */
 const CARD_ITEM = '[&>a]:block [&>a]:h-full [&>a]:rounded-ui-lg'
@@ -67,7 +68,12 @@ export function Home() {
         <Logo size={34} />
         <span className="text-xl font-extrabold tracking-tight">Open Chess</span>
       </div>
-      <h1 className="mb-4 text-xl font-extrabold tracking-tight text-balance lg:text-2xl">{t('home.greeting')}</h1>
+      <div className="mb-4 flex items-start justify-between gap-3">
+        <h1 className="text-xl font-extrabold tracking-tight text-balance lg:text-2xl">{t('home.greeting')}</h1>
+        <div className="pt-1">
+          <LevelChip />
+        </div>
+      </div>
 
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_340px]">
         <div className="grid content-start gap-3">

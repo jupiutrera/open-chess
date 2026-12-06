@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useMemo } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Crown, Fire, Lightning, ArrowCounterClockwise, ArrowLeft } from '@phosphor-icons/react'
@@ -11,7 +11,7 @@ import { TrainerStatus } from '../puzzles/TrainerStatus'
 import { PATTERN_BY_ID, userRole, type EndgamePattern } from './patterns'
 import { useEndgameDrill, type XpPop } from './useEndgameDrill'
 import { endgameRowId } from './schedule'
-import { levelProgress, xpTotal } from '../xp'
+import { LevelChip } from '../LevelChip'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../../db/db'
 
@@ -42,11 +42,6 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
   // priming the technique helps before the very first attempt; afterwards it is noise —
   // the steps come back exactly when they are needed: at a failure
   const row = useLiveQuery(() => db.endgames.get(endgameRowId(pattern.id, drill.userColor)), [pattern.id, drill.userColor])
-  // the persistent level this session's XP feeds — reloaded after every success
-  const [lifetimeXp, setLifetimeXp] = useState(0)
-  useEffect(() => {
-    void xpTotal().then(setLifetimeXp)
-  }, [drill.score.xp])
   const defending = userRole(pattern) === 'defender'
   const holdGoal = pattern.goal === 'hold' ? pattern.hold ?? 0 : 0
 
@@ -87,9 +82,7 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
             <div className="flex items-center gap-2 border-b border-line p-4">
               <Crown size={22} weight="fill" className="text-[#b07f3e]" />
               <h1 className="min-w-0 flex-1 truncate text-lg font-extrabold">{t(`endgames.patterns.${pattern.id}.name`)}</h1>
-              <span className="ml-auto flex items-center gap-1 rounded-full bg-accent/15 px-2 py-0.5 text-xs font-extrabold text-accent" title={t('common.level', { level: levelProgress(lifetimeXp).level })}>
-                Lv.{levelProgress(lifetimeXp).level}
-              </span>
+              <span className="ml-auto"><LevelChip refreshKey={drill.score.xp} /></span>
               <span className="tabular flex items-center gap-1 text-sm font-bold text-accent">
                 <Lightning size={16} weight="fill" /> {drill.score.xp} XP
                 <XpPops pops={drill.pops} />
