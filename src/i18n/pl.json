@@ -600,12 +600,12 @@
         "idea": "Król otoczony własnymi pionkami nie ma pola ucieczki. Wieża lądująca na tylnym szeregu to mat – szukaj jej zawsze, gdy król nigdy nie wykonał luftu."
       },
       "kbbk": {
-        "name": "Współpracownik dwóch biskupów",
+        "name": "Współpracownik dwóch gońców",
         "idea": "Biskupi działają jak nożyczki, ramię w ramię, popychając króla w kąt. Zmniejsz pudełko, umieszczając króla i mata w rogu – każdy róg będzie odpowiedni."
       },
       "kbnk": {
-        "name": "Przyjaciel biskupa i rycerza",
-        "idea": "Najtrudniejszy podstawowy mat: król musi zostać wepchnięty w róg kontrolowany przez twojego biskupa. Stado z manewrem W — goniec i rycerz na zmianę odcinają pola, podczas gdy twój król blokuje ucieczkę."
+        "name": "Przyjaciel gońca i rycerza",
+        "idea": "Najtrudniejszy podstawowy mat: król musi zostać wepchnięty w róg kontrolowany przez twojego gońca. Stado z manewrem W — goniec i rycerz na zmianę odcinają pola, podczas gdy twój król blokuje ucieczkę."
       },
       "opposition": {
         "name": "Opozycja",
@@ -652,7 +652,7 @@
         "idea": "Połączone, przekazane pionki potrzebują tarczy, a nie ochroniarza: przesuwaj je razem z królem obok nich i używaj wieży, aby blokować czeki, gdy nadejdą."
       },
       "wrong-bishop": {
-        "name": "Zły biskup",
+        "name": "Zły goniec",
         "idea": "Pionek wieży nie może dać królowej przeciwko królowi w rogu, jeśli goniec nie kontroluje pola narożnego. Biegnij do rogu i siedź spokojnie – nawet kawałek w dół to remis."
       },
       "opposite-bishops": {
