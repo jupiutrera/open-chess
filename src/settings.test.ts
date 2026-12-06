@@ -46,6 +46,8 @@ describe('saved settings on load', () => {
   it('survives a missing or corrupt save', () => {
     expect(mergeSettings(undefined, defaults)).toEqual(defaults)
     expect(mergeSettings('garbage', defaults)).toEqual(defaults)
+    // typeof null is 'object': a corrupted nested flag must not crash the merge or stick
+    expect(mergeSettings({ assist: null }, defaults)).toEqual(defaults)
   })
 
   it('new users follow the system theme', () => {
