@@ -64,6 +64,15 @@ export interface Settings {
   set: (patch: Partial<Omit<Settings, 'set'>>) => void
 }
 
+const CHOICES: Partial<Record<keyof Settings, readonly string[]>> = {
+  lang: LANGS,
+  theme: ['system', 'dark', 'light'] satisfies ThemeChoice[],
+  board: BOARD_THEMES,
+  pieces: PIECE_SETS,
+  soundSet: SOUND_SETS,
+  coach: ['off', 'key', 'full'],
+}
+
 export const useSettings = create<Settings>()(
   persist(
     (set) => ({
@@ -106,15 +115,6 @@ export function backupSettings(s: Settings = useSettings.getState()): BackupSett
   return out as unknown as BackupSettings
 }
 
-const CHOICES: Partial<Record<keyof Settings, readonly string[]>> = {
-  lang: LANGS,
-  theme: ['system', 'dark', 'light'] satisfies ThemeChoice[],
-  board: BOARD_THEMES,
-  pieces: PIECE_SETS,
-  soundSet: SOUND_SETS,
-  coach: ['off', 'key', 'full'],
-}
-
 /** The valid part of backed-up settings, as a patch over `current`; unknown or mistyped values are dropped. */
 export function settingsPatch(raw: unknown, current: Settings): Partial<BackupSettings> {
   const patch: Record<string, unknown> = {}
@@ -125,8 +125,9 @@ export function settingsPatch(raw: unknown, current: Settings): Partial<BackupSe
     if (key === 'set' || key === 'lichessToken' || !(key in current) || typeof v !== typeof now) continue
     if (CHOICES[key] && !CHOICES[key].includes(v as string)) continue
     if (typeof now === 'object' && now) {
-      // nested flags (assist): only known keys of the same type
-      const sub = Object.fromEntries(Object.entries(v as object).filter(([sk, sv]) => sk in now && typeof sv === typeof (now as unknown as Record<string, unknown>)[sk]))
+      // nested flags (assist): only known keys of the same type; a null or non-object backup value can't crash the merge
+      if (!v || typeof v !== 'object') continue
+      const sub = Object.fromEntries(Object.entries(v).filter(([sk, sv]) => sk in now && typeof sv === typeof (now as unknown as Record<string, unknown>)[sk]))
       patch[key] = { ...now, ...sub }
     } else patch[key] = v
   }
