@@ -251,3 +251,20 @@ with persistent IndexedDB cache already covers realistic weighting offline.
   reported as jupiutrera/open-chess#85.
 - Fork confirmed current with upstream (0 behind, 28 ahead).
 
+### 2026-12-07 (sparring) — bots that play your repertoire back at you
+
+- **Settings hydration fixed at the root**: zustand rehydrates synchronously inside `create()` for
+  synchronous storage, so the merge ran before the module's validation table initialized and threw
+  every single time — no setting (theme, language, board, assists) ever survived a reload, for any
+  user, since the merge validation shipped. Reordering the declaration above the store and
+  hardening the null-nested-value path fixed a silent data-loss bug affecting the whole app.
+- **Coach verbosity**: three levels — full commentary, key moments only (brilliant moves, mistakes,
+  misses, blunders), or silence — replacing the binary on/off, defaulting to full.
+- **Coach voice**: the coach can read its lines aloud (Web Speech), off by default, gated by the
+  sound master switch.
+- **Opening sparring**: with the toggle on, bot games steer into the user's trained repertoire —
+  the bot picks, frequency-weighted like the drill opponent, only moves that lead into positions
+  the repertoire actually covers, falling back to normal play the moment the game leaves trained
+  territory. Practice time goes to the lines the user will actually face.
+- 621 unit tests green; steering verified end-to-end live (1.e4 e5 2.Nf3 Nc6 mirroring the
+  installed Italian against the weakest bot, which otherwise plays random noise).
