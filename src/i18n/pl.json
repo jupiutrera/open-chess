@@ -519,6 +519,19 @@
       "done_one": "{{count}} Zaimportowano <liczbę> wierszy",
       "label": "Wklej swój PGN",
       "title": "Importuj repertuar"
+    },
+    "why": {
+      "attacks": "Atakuje{{piece}} — przeciwnik musi odpowiedzieć.",
+      "capture": "Wygrywa lub wymienia{{piece}}.",
+      "solidMove": "Solidne, przydatne posunięcie w twoim repertuarze.",
+      "castleKing": "Bezpieczeństwo króla — król się chowa, a do gry dołącza wieża.",
+      "castleQueen": "Bezpieczeństwo króla — król się chowa, a do gry dołącza wieża.",
+      "develops": "Rozwija{{piece}} — pionki z tyłu kontrolują grę.",
+      "fork": "Widelec! Jeden ruch atakuje dwa pionki wroga na raz.",
+      "fianchetto": "Fianchetto — biskup jest właścicielem długiej przekątnej i strzeże domu królewskiego.",
+      "pin": "Przypina{{piece}} — przesunięcie go odsłoni większy element znajdujący się z tyłu.",
+      "fightsCenter": "Walki o centralne pola — kontroluj środek, kontroluj grę.",
+      "centerPawn": "Zajmuje centrum — przestrzeń oznacza wolność dla Twoich elementów."
     }
   },
   "lessons": {

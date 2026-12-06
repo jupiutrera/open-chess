@@ -519,6 +519,19 @@
       "done_one": "{{count}} ligne importée",
       "done_other": "{{count}} lignes importées",
       "none": "Aucune ligne jouable trouvée dans ce PGN."
+    },
+    "why": {
+      "castleKing": "Sécurité du roi — le roi se met à l'abri et la tour entre en jeu.",
+      "castleQueen": "Sécurité du roi — le roi se met à l'abri et la tour entre en jeu.",
+      "capture": "Gagne ou échange le/la {{piece}}.",
+      "fork": "Fourchette ! Un coup attaque deux pièces ennemies à la fois.",
+      "pin": "Cloue le/la {{piece}} — le bouger exposerait une pièce plus importante derrière.",
+      "attacks": "Attaque le/la {{piece}} — l'adversaire doit répondre.",
+      "develops": "Développe le/la {{piece}} — les pièces sorties de la dernière rangée contrôlent la partie.",
+      "centerPawn": "Prend le centre — l'espace, c'est la liberté pour vos pièces.",
+      "fianchetto": "Fianchetto — le fou domine la grande diagonale et garde la maison du roi.",
+      "fightsCenter": "Se bat pour les cases centrales — contrôler le centre, c'est contrôler la partie.",
+      "solidMove": "Un coup solide et utile de votre répertoire."
     }
   },
   "lessons": {

@@ -28,6 +28,8 @@ export interface DrillBoard {
   lastMove: [string, string] | null
   highlights: Map<string, string> | undefined
   correctArrow: string | null
+  /** the last correct recall, for explaining why it is the move */
+  lastCorrect: { fenBefore: string; uci: string } | null
   phase: DrillPhase
   score: DrillScore
   pops: XpPop[]
@@ -55,6 +57,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
   const [lastMove, setLastMove] = useState<[string, string] | null>(null)
   const [highlights, setHighlights] = useState<Map<string, string> | undefined>()
   const [correctArrow, setCorrectArrow] = useState<string | null>(null)
+  const [lastCorrect, setLastCorrect] = useState<{ fenBefore: string; uci: string } | null>(null)
   const [phase, setPhase] = useState<DrillPhase>('starting')
   const [score, setScore] = useState<DrillScore>(freshScore)
   const [pops, setPops] = useState<XpPop[]>([])
@@ -177,6 +180,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
       const ms = performance.now() - shownAt.current
 
       if (uci === exp.uci) {
+        setLastCorrect({ fenBefore: chess.current.fen(), uci })
         chess.current = trial
         playMoveSound(m)
         setLastMove([m.from, m.to])
@@ -218,5 +222,5 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
     startWalkRef.current?.()
   }, [])
 
-  return { tree, fen, lastMove, highlights, correctArrow, phase, score, pops, onMove, keepGoing, userColor: color, target }
+  return { tree, fen, lastMove, highlights, correctArrow, lastCorrect, phase, score, pops, onMove, keepGoing, userColor: color, target }
 }

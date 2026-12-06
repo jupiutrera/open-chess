@@ -6,6 +6,9 @@ import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel } from '../../ui/kit'
 import { useDrill } from './useDrill'
+import { whyMove, type Why } from './whyMove'
+import { ROLE_BY_LETTER } from '../../chess/pieces'
+import { Lightbulb } from '@phosphor-icons/react'
 import { sessionTarget } from './drill'
 import { db, type RepertoireRow } from '../../db/db'
 import { uciArrow } from '../../board/shapes'
@@ -21,6 +24,45 @@ function XpPops({ pops }: { pops: { id: number; amount: number }[] }) {
         </span>
       ))}
     </span>
+  )
+}
+
+/** The move just recalled, explained in principle language: the why at the exact moment it lands. */
+function WhyLine({ fenBefore, uci }: { fenBefore: string; uci: string }) {
+  const { t } = useTranslation()
+  const reasons = useMemo(() => whyMove(fenBefore, uci), [fenBefore, uci])
+  const piece = (p: keyof typeof ROLE_BY_LETTER) => t(`common.piece.${ROLE_BY_LETTER[p]}`)
+  const text = (w: Why): string => {
+    switch (w.key) {
+      case 'castleKing':
+        return t('openings.why.castleKing')
+      case 'castleQueen':
+        return t('openings.why.castleQueen')
+      case 'capture':
+        return t('openings.why.capture', { piece: piece(w.piece) })
+      case 'fork':
+        return t('openings.why.fork')
+      case 'pin':
+        return t('openings.why.pin', { piece: piece(w.pinned.piece) })
+      case 'attacks':
+        return t('openings.why.attacks', { piece: piece(w.piece) })
+      case 'develops':
+        return t('openings.why.develops', { piece: piece(w.piece) })
+      case 'centerPawn':
+        return t('openings.why.centerPawn')
+      case 'fianchetto':
+        return t('openings.why.fianchetto')
+      case 'fightsCenter':
+        return t('openings.why.fightsCenter')
+      default:
+        return t('openings.why.solidMove')
+    }
+  }
+  return (
+    <div className="pop mt-3 flex items-start gap-2 rounded-xl bg-accent/10 p-3 text-sm">
+      <Lightbulb size={18} weight="fill" className="mt-0.5 shrink-0 text-accent" />
+      <p className="text-fg-2">{reasons.map(text).join(' ')}</p>
+    </div>
   )
 }
 
@@ -112,6 +154,7 @@ export default function DrillTrainer() {
                 <p className="text-lg font-extrabold text-accent">{t('openings.drill.walkDone')}</p>
               </div>
             )}
+            {drill.lastCorrect && drill.phase !== 'session-done' && <WhyLine fenBefore={drill.lastCorrect.fenBefore} uci={drill.lastCorrect.uci} />}
             {drill.phase === 'session-done' && (
               <div className="pop">
                 <p className="mb-3 flex items-center gap-2 text-lg font-extrabold text-accent">

@@ -519,6 +519,19 @@
       "done_one": "{{count}} línea importada",
       "done_other": "{{count}} líneas importadas",
       "none": "No se encontraron líneas jugables en ese PGN."
+    },
+    "why": {
+      "castleKing": "Seguridad del rey — el rey se refugia y la torre entra en juego.",
+      "castleQueen": "Seguridad del rey — el rey se refugia y la torre entra en juego.",
+      "capture": "Gana o cambia el/la {{piece}}.",
+      "fork": "¡Horquilla! Una jugada ataca dos piezas enemigas a la vez.",
+      "pin": "Clava el/la {{piece}} — moverla expondría una pieza mayor detrás.",
+      "attacks": "Ataca el/la {{piece}} — el rival tiene que responder.",
+      "develops": "Desarrolla el/la {{piece}} — las piezas fuera de la última fila controlan la partida.",
+      "centerPawn": "Toma el centro — el espacio significa libertad para tus piezas.",
+      "fianchetto": "Fianchetto — el alfil domina la gran diagonal y protege la casa del rey.",
+      "fightsCenter": "Lucha por las casillas centrales — controla el centro, controla la partida.",
+      "solidMove": "Una jugada sólida y útil de tu repertorio."
     }
   },
   "lessons": {

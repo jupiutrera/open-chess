@@ -97,6 +97,8 @@ test('drill: correct moves score XP, a miss replays the line, clean walks finish
   await awaitUserTurn(page)
   await move(page, 'e2', 'e4')
   await expect(page.getByText(/[1-9]\d* XP/).first()).toBeVisible({ timeout: 5000 })
+  // the why lands with the correct move: e2e4 claims the center
+  await expect(page.getByText(/claims the center/i)).toBeVisible({ timeout: 5000 })
   await awaitUserTurn(page)
   await move(page, 'g1', 'f3')
   await awaitUserTurn(page)

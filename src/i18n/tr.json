@@ -519,6 +519,19 @@
       "label": "PGN'nizi yapıştırın",
       "done_other": "{{count}} satır içe aktarıldı",
       "done_one": "{{count}} satır içe aktarıldı"
+    },
+    "why": {
+      "centerPawn": "Merkeze sahip çıkıyor; alan, parçalarınız için özgürlük anlamına geliyor.",
+      "fianchetto": "Fianchetto — piskopos uzun diyagonalin sahibidir ve kralın evini korur.",
+      "develops": "{{piece}}'i geliştirir — arka sıradaki parçalar oyunu kontrol eder.",
+      "castleQueen": "Şah güvenliği — şah saklanır ve kale oyuna katılır.",
+      "castleKing": "Şah güvenliği — şah saklanır ve kale oyuna katılır.",
+      "capture": "{{piece}}'i kazanır veya takas eder.",
+      "pin": "{{piece}} öğesini sabitler — hareket ettirildiğinde arkadaki daha büyük bir parça ortaya çıkar.",
+      "attacks": "{{piece}}'e saldırır — rakibin cevap vermesi gerekir.",
+      "fightsCenter": "Merkezi kareler için savaşır; ortayı kontrol edin, oyunu kontrol edin.",
+      "solidMove": "Repertuarınızda sağlam ve kullanışlı bir hareket.",
+      "fork": "Bir çatal! Bir hamle aynı anda iki düşman parçasına saldırır."
     }
   },
   "lessons": {

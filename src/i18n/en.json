@@ -519,6 +519,19 @@
       "done_one": "{{count}} line imported",
       "done_other": "{{count}} lines imported",
       "none": "No playable lines found in that PGN."
+    },
+    "why": {
+      "castleKing": "King safety — the king tucks away and the rook joins the game.",
+      "castleQueen": "King safety — the king tucks away and the rook joins the game.",
+      "capture": "Wins or trades the {{piece}}.",
+      "fork": "A fork! One move attacks two enemy pieces at once.",
+      "pin": "Pins the {{piece}} — moving it would expose a bigger piece behind.",
+      "attacks": "Attacks the {{piece}} — the opponent has to answer.",
+      "develops": "Develops the {{piece}} — pieces off the back rank control the game.",
+      "centerPawn": "Claims the center — space means freedom for your pieces.",
+      "fianchetto": "Fianchetto — the bishop owns the long diagonal and guards the king's house.",
+      "fightsCenter": "Fights for the central squares — control the middle, control the game.",
+      "solidMove": "A solid, useful move in your repertoire."
     }
   },
   "lessons": {
