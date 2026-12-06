@@ -199,3 +199,23 @@ with persistent IndexedDB cache already covers realistic weighting offline.
   decodeAudioData on first click — the app was completely unusable for every Apple user. Playback on
   WebKit now uses plain audio elements; reported upstream as jupiutrera/open-chess#84.
 
+### 2026-12-07 — teaching depth: notes, tree, accuracy, opponent explanations
+
+- **Authored teaching notes**: every starter repertoire now carries human-written explanations at its
+  key moves (Italian's bishop on f7, why the London bishop leaves the chain before e3, the Caro
+  `...d5` break, the Nimzo structural dare), surfaced exactly at the decision moment in the drill hint
+  and the post-move WHY line. Position-keyed so transpositions share notes; mechanistic explanations
+  cover everything unnotated. 18 notes across four packs, translatable via content overlays.
+- **Repertoire tree view**: third openings tab — the repertoire as a branching tree with opponent
+  replies weighted by their share of masters play at each position, transpositions marked ⇄.
+- **Accuracy history** (schema v5): every drill answer recorded locally, append-only. Per-line
+  accuracy chips in the repertoire list once a line has enough attempts; drill summaries close with
+  lifetime accuracy — the number that answers "am I actually getting better".
+- **Opponent explanations**: the opponent's drill replies are now explained in one quiet line —
+  "Their move: claims the center" — because understanding what their move does is the first half of
+  countering it. WHY copy neutralized across all 8 languages so it reads correctly for both sides.
+- **Terminology repair**: machine translation rendered "bishop" as the clergyman in every language
+  that distinguishes them (évêque, vescovo, 主教, biskup, piskopos) — corrected to the chess piece
+  across all endgame/pack translations.
+- 601 unit tests, 30 e2e green, lint/tsc clean; everything above live in production.
+
