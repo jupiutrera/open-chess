@@ -1,0 +1,121 @@
+import { useMemo } from 'react'
+import { Link, useParams } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
+import { Crown, Fire, Lightning, ArrowCounterClockwise, ArrowLeft } from '@phosphor-icons/react'
+import { Board } from '../../board/Board'
+import { BoardLayout } from '../../board/BoardLayout'
+import { Panel } from '../../ui/kit'
+import { NotFound } from '../../ui/NotFound'
+import { ActionGrid, HintButton } from '../puzzles/PuzzleBoard'
+import { TrainerStatus } from '../puzzles/TrainerStatus'
+import { PATTERN_BY_ID, userRole, type EndgamePattern } from './patterns'
+import { useEndgameDrill, type XpPop } from './useEndgameDrill'
+
+/** XP gains float up next to the counter and fade — every success pays visibly. */
+function XpPops({ pops }: { pops: XpPop[] }) {
+  return (
+    <span className="pointer-events-none relative inline-block">
+      {pops.map((p) => (
+        <span key={p.id} className="xp-pop absolute -top-1 left-0 text-sm font-extrabold text-accent">
+          +{p.amount}
+        </span>
+      ))}
+    </span>
+  )
+}
+
+export default function EndgameTrainer() {
+  const { patternId = '' } = useParams()
+  const { t } = useTranslation()
+  const pattern = PATTERN_BY_ID.get(patternId)
+  return pattern ? <Trainer key={pattern.id} pattern={pattern} /> : <NotFound title={t('endgames.session.notFound')} action={<Link to="/endgames" className="btn btn-primary">{t('endgames.title')}</Link>} />
+}
+
+
+function Trainer({ pattern }: { pattern: EndgamePattern }) {
+  const { t } = useTranslation()
+  const drill = useEndgameDrill(pattern)
+  const defending = userRole(pattern) === 'defender'
+  const holdGoal = pattern.goal === 'hold' ? pattern.hold ?? 0 : 0
+
+  const status = useMemo(() => {
+    switch (drill.phase) {
+      case 'preparing':
+        return (
+          <div className="flex items-center gap-3" aria-live="polite">
+            <span className="h-8 w-8 animate-spin rounded-full border-4 border-raise border-t-accent motion-reduce:animate-none" aria-hidden />
+            <span className="font-bold text-fg-2">{t('endgames.session.preparing')}</span>
+          </div>
+        )
+      case 'success':
+        return <TrainerStatus key="s" size="sm" tone="right" title={t('endgames.session.success')} />
+      case 'failed':
+        return <TrainerStatus key="f" size="sm" tone="wrong" title={t('endgames.session.failed')} />
+      default:
+        return null
+    }
+  }, [drill.phase, t])
+
+  return (
+    <BoardLayout
+      board={
+        <Board
+          key={drill.cardNo}
+          fen={drill.fen}
+          orientation={drill.userColor}
+          lastMove={drill.lastMove}
+          highlights={drill.highlights}
+          movable={drill.phase === 'playing' ? drill.userColor : 'none'}
+          onMove={drill.onMove}
+        />
+      }
+      side={
+        <div data-endgame-phase={drill.phase} data-fen={drill.fen}>
+          <Panel className="overflow-hidden">
+            <div className="flex items-center gap-2 border-b border-line p-4">
+              <Crown size={22} weight="fill" className="text-[#b07f3e]" />
+              <h1 className="min-w-0 flex-1 truncate text-lg font-extrabold">{t(`endgames.patterns.${pattern.id}.name`)}</h1>
+              <span className="tabular ml-auto flex items-center gap-1 text-sm font-bold text-accent">
+                <Lightning size={16} weight="fill" /> {drill.score.xp} XP
+                <XpPops pops={drill.pops} />
+              </span>
+              {drill.score.combo >= 2 && (
+                <span className="tabular flex items-center gap-1 text-sm font-bold text-orange-500">
+                  <Fire size={16} weight="fill" /> ×{drill.score.combo}
+                </span>
+              )}
+            </div>
+
+            <div className="border-b border-line px-4 py-2.5 text-sm text-fg-3">
+              {pattern.goal === 'hold'
+                ? t('endgames.goal.hold', { count: holdGoal })
+                : t(`endgames.goal.${pattern.goal}`)}{' '}
+              · <span className="tabular">{t('endgames.session.strength', { elo: drill.elo })}</span>
+            </div>
+
+            <div className="min-h-[120px] p-4">
+              <p className="text-lg font-bold">{defending ? t('endgames.session.youDefend') : t('endgames.session.youAttack')}</p>
+              {pattern.goal === 'hold' && drill.phase !== 'preparing' && (
+                <p className="tabular mt-1 text-sm text-fg-3">{t('endgames.session.holdProgress', { done: drill.holdDone, total: holdGoal })}</p>
+              )}
+              <div className="mt-3">{status}</div>
+              {drill.phase === 'failed' && (
+                <p className="pop mt-3 rounded-xl bg-accent/10 p-3 text-ui text-fg-2">{t(`endgames.patterns.${pattern.id}.idea`)}</p>
+              )}
+            </div>
+
+            <ActionGrid>
+              <HintButton onClick={drill.hint} disabled={drill.phase !== 'playing'} />
+              <button className="btn" onClick={drill.retry}>
+                <ArrowCounterClockwise size={20} weight="bold" /> {t('endgames.session.retryFresh')}
+              </button>
+              <Link to="/endgames" className="btn col-span-2 text-center">
+                <ArrowLeft size={18} weight="bold" /> {t('endgames.session.backToHub')}
+              </Link>
+            </ActionGrid>
+          </Panel>
+        </div>
+      }
+    />
+  )
+}

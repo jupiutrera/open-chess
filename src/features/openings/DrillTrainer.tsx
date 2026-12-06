@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Brain, Fire, Lightning, Repeat, Trophy } from '@phosphor-icons/react'
@@ -7,6 +7,8 @@ import { BoardLayout } from '../../board/BoardLayout'
 import { Panel } from '../../ui/kit'
 import { useDrill } from './useDrill'
 import { whyMove, type Why } from './whyMove'
+import { levelProgress } from './xp'
+import { xpTotal } from './xp'
 import { latestOpening } from './openingsData'
 import { ROLE_BY_LETTER } from '../../chess/pieces'
 import { Lightbulb } from '@phosphor-icons/react'
@@ -92,6 +94,14 @@ export default function DrillTrainer() {
   const drill = useDrill(cards ?? null, side, useMemo(() => (cards?.length ? sessionTarget(cards.length) : 3), [cards]))
   const [openingName, setOpeningName] = useState<string | null>(null)
   const [hintFor, setHintFor] = useState<string | null>(null)
+  const [lifetimeXp, setLifetimeXp] = useState(0)
+  const sessionStartXp = useRef<number | null>(null)
+  useEffect(() => {
+    void xpTotal().then((xp) => {
+      if (sessionStartXp.current === null) sessionStartXp.current = xp
+      setLifetimeXp(xp)
+    })
+  }, [drill.score.xp])
   useEffect(() => {
     let live = true
     void latestOpening(drill.walkFens).then((o) => {
@@ -133,7 +143,10 @@ export default function DrillTrainer() {
               <h1 className="truncate text-lg font-extrabold">{openingName ?? t('openings.drill.title')}</h1>
               {openingName && <p className="text-xs text-fg-3">{t('openings.drill.title')}</p>}
             </div>
-            <span className="tabular ml-auto flex items-center gap-1 text-sm font-bold text-accent">
+            <span className="ml-auto flex items-center gap-1 rounded-full bg-accent/15 px-2 py-0.5 text-xs font-extrabold text-accent" title={t('openings.drill.level', { level: levelProgress(lifetimeXp).level })}>
+              Lv.{levelProgress(lifetimeXp).level}
+            </span>
+            <span className="tabular flex items-center gap-1 text-sm font-bold text-accent">
               <Lightning size={16} weight="fill" /> {score.xp} XP
               <XpPops pops={drill.pops} />
             </span>
@@ -187,6 +200,11 @@ export default function DrillTrainer() {
                 <p className="mb-3 flex items-center gap-2 text-lg font-extrabold text-accent">
                   <Trophy size={24} weight="fill" /> {t('openings.drill.sessionDone')}
                 </p>
+                {levelProgress(lifetimeXp).level > levelProgress(sessionStartXp.current ?? 0).level && (
+                  <p className="pop mb-3 rounded-lg bg-accent/15 px-3 py-2 text-center text-base font-extrabold text-accent">
+                    {t('openings.drill.levelUp', { level: levelProgress(lifetimeXp).level })}
+                  </p>
+                )}
                 <dl className="tabular mb-4 grid grid-cols-2 gap-x-4 gap-y-1 text-sm">
                   <dt className="text-fg-3">{t('openings.drill.sumXp')}</dt>
                   <dd className="text-right font-bold">{score.xp}</dd>

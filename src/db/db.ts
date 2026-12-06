@@ -123,6 +123,27 @@ export interface KvRow extends SyncRow {
   value: unknown
 }
 
+/**
+ * SM-2 state of one endgame pattern card (pattern + side), local only like the bots' books: a
+ * position is generated fresh from `seed` for every card, so there is nothing to sync but the
+ * schedule — and even that is a training aid, not user content.
+ */
+export interface EndgameRow {
+  /** `endgame:<patternId>:<w|b>` */
+  id: string
+  patternId: string
+  color: 'w' | 'b'
+  /** SM-2 */
+  ease: number
+  interval: number
+  due: number
+  reps: number
+  /** consecutive successes; the defending engine's strength ramps with it */
+  streak: number
+  /** next generator seed for this card: positions are reproducible but never repeat */
+  seed: number
+}
+
 export class OpenChessDB extends Dexie {
   games!: EntityTable<GameRow, 'id'>
   puzzleAttempts!: EntityTable<PuzzleAttemptRow, 'id'>
@@ -131,6 +152,7 @@ export class OpenChessDB extends Dexie {
   kv!: EntityTable<KvRow, 'id'>
   clones!: EntityTable<CloneRow, 'id'>
   book!: EntityTable<BookRow, 'id'>
+  endgames!: EntityTable<EndgameRow, 'id'>
 
   constructor() {
     super('open-chess')
@@ -143,6 +165,7 @@ export class OpenChessDB extends Dexie {
     })
     this.version(2).stores({ clones: 'id, createdAt' })
     this.version(3).stores({ book: 'id' })
+    this.version(4).stores({ endgames: 'id, patternId, due' })
   }
 }
 

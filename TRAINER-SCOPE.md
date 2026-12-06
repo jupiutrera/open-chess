@@ -175,3 +175,23 @@ repertoire packs + PGN import, the WHY layer (principle explanations at the exac
 recall + on-demand hint before moving), opening names in the drill, mastery dots + weakest
 positions, line pause/activate. Frequency snapshot (item 4) deferred: the live masters fetch
 with persistent IndexedDB cache already covers realistic weighting offline.
+
+## Status log
+
+### 2026-12-07 — phases 1-2 shipped, critical webkit fix
+
+- **Phase 0 done**: dev environment green, fork CI configured, production live at
+  https://demetre19.github.io/open-chess/ (branch-deployed; Actions need the account billing unlock).
+- **Phase 1 done**: drill sessions replace flashcards — root-to-leaf line walks with frequency-weighted
+  opponent replies (masters explorer + persistent cache + bundled 1200-position offline snapshot),
+  Lotus-style immediate repetition on misses, XP/combo scoring with persistent levels, why-explanations
+  at recall time plus a hint button at decision time, starter repertoires (Italian, London, Caro-Kann,
+  Nimzo/QGD) one tap from empty, PGN import, mastery dots, weakest-positions list, line pause/activate,
+  coverage-gap analysis. e2e proven on chromium desktop+mobile and webkit.
+- **Phase 2 done**: 21 endgame patterns across mates/pawn/rook/minor/queen with seeded procedural
+  generation (a fresh position every card — memorization impossible), engine-validated, strength-ramped
+  defending engine, hold/mate/promote goal detection, SM-2 per pattern+side, mastery belts.
+- **Critical upstream fix**: WebKit (all of Safari/iOS) wedged its whole web process inside
+  decodeAudioData on first click — the app was completely unusable for every Apple user. Playback on
+  WebKit now uses plain audio elements; reported upstream as jupiutrera/open-chess#84.
+

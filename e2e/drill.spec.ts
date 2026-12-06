@@ -85,7 +85,7 @@ async function awaitUserTurn(page: Page) {
 }
 
 
-test('drill @mobile: correct moves score XP, a miss replays the line, clean walks finish the session', async ({ page }) => {
+test('drill @mobile @webkit: correct moves score XP, a miss replays the line, clean walks finish the session', async ({ page }) => {
   const rows = cardsFor('e4 e5 Nf3 Nc6 Bc4', 'w')
   await page.goto('/#/openings/trainer/w')
   await expect(page.locator('cg-board')).toBeVisible()

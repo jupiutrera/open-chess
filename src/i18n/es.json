@@ -5,6 +5,7 @@
     "puzzles": "Puzzles",
     "learn": "Aprender",
     "openings": "Aperturas",
+    "endgames": "Finales",
     "analysis": "Análisis",
     "games": "Partidas",
     "import": "Importar",
@@ -491,7 +492,9 @@
       "sumWalks": "Recorridos",
       "keepGoing": "Seguir entrenando",
       "empty": "Añade primero líneas a tu repertorio desde el explorador.",
-      "hint": "Pista"
+      "hint": "Pista",
+      "level": "Nivel {{level}}",
+      "levelUp": "¡Subes de nivel! Nivel {{level}}"
     },
     "packs": {
       "title": "Repertorios de inicio",
@@ -537,7 +540,131 @@
     "mastery": "Dominio",
     "needsWork": "Por repasar",
     "pause": "Pausar línea",
-    "activate": "Activar línea"
+    "activate": "Activar línea",
+    "coverage": "Cobertura {{pct}}%",
+    "coverageGaps": "Huecos de cobertura",
+    "gapNote": "se juega en el {{pct}}% de las partidas — ninguna línea responde"
+  },
+  "endgames": {
+    "title": "Finales",
+    "intro": "Patrones de finales con una posición nueva cada vez: entrena la técnica, no la posición.",
+    "dueSection": "Pendientes de repaso",
+    "nothingDue": "Nada pendiente — elige cualquier patrón para practicar libremente.",
+    "dueCount_one": "{{count}} patrón pendiente",
+    "dueCount_other": "{{count}} patrones pendientes",
+    "train": "Entrenar",
+    "hard": "Avanzado",
+    "masteryLabel": "Nivel de maestría {{tier}} de 5",
+    "category": {
+      "mate": "Mates",
+      "pawn": "Finales de peones",
+      "rook": "Finales de torres",
+      "minor": "Finales de piezas menores",
+      "queen": "Finales de dama"
+    },
+    "goal": {
+      "mate": "Objetivo: dar mate",
+      "promote": "Objetivo: coronar un peón",
+      "hold": "Objetivo: aguantar las tablas {{count}} jugadas"
+    },
+    "session": {
+      "preparing": "Preparando una posición nueva…",
+      "youAttack": "Llevas la ventaja — conviértela",
+      "youDefend": "Defiendes — aguanta las tablas",
+      "success": "¡Bien hecho! Viene una posición nueva.",
+      "failed": "Se escapó. La idea clave:",
+      "retryFresh": "Nueva posición",
+      "holdProgress": "{{done}} de {{total}} jugadas aguantadas",
+      "strength": "Motor {{elo}}",
+      "notFound": "Patrón de final no encontrado",
+      "backToHub": "Todos los finales"
+    },
+    "patterns": {
+      "kqk": {
+        "name": "Mate de la dama",
+        "idea": "Encierra al rey con la dama, cortándole filas sin dar jaque. Acerca a tu rey para la red final — y cuidado con el ahogado al terminar."
+      },
+      "krk": {
+        "name": "Mate de la torre",
+        "idea": "Corta al rey con la torre, fila a fila. Cuando los reyes se enfrenten en oposición, un jaque de torre empuja al rey rival una fila más atrás."
+      },
+      "two-rooks": {
+        "name": "Mate de la escalera",
+        "idea": "Las torres se turnan: una da jaque, la otra cubre la fila de escape. Sube la escalera hacia el borde — el rey apenas necesita ayudar."
+      },
+      "back-rank": {
+        "name": "Mate del pasillo",
+        "idea": "Un rey encerrado por sus propios peones no tiene casilla de escape. Una torre que aterriza en la última fila es mate — búscalo cuando el rey no se hizo luft."
+      },
+      "kbbk": {
+        "name": "Mate de los dos alfiles",
+        "idea": "Los alfiles trabajan como tijeras, uno junto al otro, empujando al rey hacia una esquina. Encoge la caja con tu rey y da mate en la esquina — cualquiera vale."
+      },
+      "kbnk": {
+        "name": "Mate de alfil y caballo",
+        "idea": "El mate básico más difícil: hay que llevar al rey a la esquina que controla tu alfil. Pastorea con la maniobra de la W — alfil y caballo se turnan cortando casillas mientras tu rey bloquea la huida."
+      },
+      "opposition": {
+        "name": "La oposición",
+        "idea": "Reyes cara a cara, a una casilla: quien tiene que mover pierde la oposición. Tómala, rodea al rey rival y escolta a tu peón hasta coronar."
+      },
+      "key-squares": {
+        "name": "Casillas clave",
+        "idea": "Mientras el peón aún está atrás, las casillas delante de él deciden la partida. Planta a tu rey en una casilla clave y el peón coronará solo."
+      },
+      "triangulation": {
+        "name": "Triangulación",
+        "idea": "A veces hay que perder un tiempo. Tu rey dibuja un triángulo y vuelve a la misma casilla — pero ahora le toca al rival, y todas sus jugadas pierden algo."
+      },
+      "square-rule": {
+        "name": "La regla del cuadrado",
+        "idea": "Dibuja el cuadrado del peón: si el rey rival puede entrar en él, el peón es atrapado — si no, corre libre. Cuenta la geometría antes de mover nada."
+      },
+      "breakthrough": {
+        "name": "Ruptura de peones",
+        "idea": "Tres contra tres aún pueden romper: sacrifica primero el peón correcto para que los peones rivales capturen lejos de la columna por la que correrá el tuyo."
+      },
+      "outside-passer": {
+        "name": "El peón pasado exterior",
+        "idea": "Un peón pasado lejos de la acción es un señuelo. El rey rival tiene que ir a atraparlo — mientras tu rey se come todo en el otro flanco."
+      },
+      "lucena": {
+        "name": "Lucena: el puente",
+        "idea": "El final de torres ganador más importante: escapa de los jaques construyendo un puente — torre a la cuarta fila, interpónla cuando lleguen los jaques, y el peón corona."
+      },
+      "philidor": {
+        "name": "Defensa Philidor",
+        "idea": "Mantén tu torre en la tercera fila y el rey rival no puede cruzar. Cuando el peón avance hasta la fila de tu torre, pásate detrás y da jaques eternos — las tablas son tuyas."
+      },
+      "vancura": {
+        "name": "Defensa Vancura",
+        "idea": "Contra un peón de torre, atácalo de frente con tu torre. Cuando el rey rival se esconda junto a su peón, dale jaques por el lado — el peón nunca avanzará tranquilo."
+      },
+      "cutoff": {
+        "name": "Cortar al rey",
+        "idea": "Una torre que aparta al rey rival del peón gana media batalla. Mantén el corte, avanza el peón con tu rey al lado, y el defensor llegará tarde."
+      },
+      "bridge": {
+        "name": "Escoltar peones ligados",
+        "idea": "Los peones pasados ligados necesitan un escudo, no un guardaespaldas: avánzalos juntos con el rey al lado y usa la torre para interponerte a los jaques cuando lleguen."
+      },
+      "wrong-bishop": {
+        "name": "El alfil equivocado",
+        "idea": "Un peón de torre no puede coronar contra un rey en la esquina cuando el alfil no controla la casilla de coronación. Corre a la esquina y aguanta — incluso con pieza de menos, son tablas."
+      },
+      "opposite-bishops": {
+        "name": "Alfiles de distinto color",
+        "idea": "Los alfiles de distinto color son el gran igualador: tu alfil bloquea lo que el suyo nunca puede atacar. Plántalo en el camino de los peones y siéntate sobre las tablas."
+      },
+      "q-vs-pawn": {
+        "name": "Dama contra peón en séptima",
+        "idea": "Un peón a un paso de coronar aún pierde: acerca la dama en zigzag con jaques y clavadas, fuerza al rey delante de su propio peón y usa ese tiempo gratis para acercar a tu rey."
+      },
+      "q-vs-rook": {
+        "name": "Dama contra torre",
+        "idea": "Ganador pero delicado: empuja al defensor hacia el borde, espera a que la torre se separe de su rey y cosecha el ataque doble. Paciencia primero — el doble llegará."
+      }
+    }
   },
   "lessons": {
     "title": "Lecciones",

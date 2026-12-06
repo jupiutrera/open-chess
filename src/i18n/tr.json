@@ -5,6 +5,7 @@
     "puzzles": "Bulmacalar",
     "learn": "Öğren",
     "openings": "Açılışlar",
+    "endgames": "Oyunsonları",
     "analysis": "Analiz",
     "games": "Oyunlar",
     "import": "İçe Aktar",
@@ -491,7 +492,9 @@
       "sumWalks": "Turlar",
       "keepGoing": "Devam et",
       "empty": "Önce gezginden repertuvarına hatlar ekle.",
-      "hint": "İpucu"
+      "hint": "İpucu",
+      "level": "Seviye {{level}}",
+      "levelUp": "Seviye atladın! Seviye {{level}}"
     },
     "packs": {
       "title": "Başlangıç ​​repertuarları",
@@ -537,7 +540,131 @@
     "mastery": "Ustalık",
     "needsWork": "Çalışmaya ihtiyaç var",
     "pause": "Satırı duraklat",
-    "activate": "Hattı etkinleştir"
+    "activate": "Hattı etkinleştir",
+    "coverage": "Kapsam{{pct}}%",
+    "coverageGaps": "Kapsam boşlukları ( %)",
+    "gapNote": "Oyunların %{{pct}}'sinde oynandı — buna cevap veren bir satır yok"
+  },
+  "endgames": {
+    "title": "Oyunsonları",
+    "intro": "Her seferinde yeni bir pozisyona sahip oyunsonu desenleri: pozisyonu değil tekniği geliştirin.",
+    "dueSection": "İnceleme zamanı geldi",
+    "nothingDue": "Hiçbir şeyin zamanı gelmedi - ücretsiz pratik için herhangi bir desen seçin.",
+    "dueCount_one": "{{count}} modelinin vadesi geldi",
+    "dueCount_other": "{{count}} kalıpların vadesi doluyor",
+    "train": "Tren",
+    "hard": "Gelişmiş",
+    "masteryLabel": "Ustalık seviyesi {{tier}} / 5",
+    "category": {
+      "mate": "Şah matlar",
+      "pawn": "Piyon oyunsonları",
+      "rook": "Kale oyunsonları",
+      "minor": "Küçük parçalı oyunsonları",
+      "queen": "Kraliçe oyunsonları"
+    },
+    "goal": {
+      "mate": "Hedef: şah mat",
+      "promote": "Hedef: bir piyonu terfi ettirmek",
+      "hold": "Hedef: {{count}} hamle boyunca beraberliği sürdürmek"
+    },
+    "session": {
+      "preparing": "Yeni bir pozisyon hazırlanıyor…",
+      "youAttack": "Daha güçlü bir yanın var; onu dönüştür",
+      "youDefend": "Sen savun – beraberliği koru",
+      "success": "Tebrikler! Yeni bir pozisyon geliyor.",
+      "failed": "Kayıp gitti. Anahtar fikir:",
+      "retryFresh": "Yeni pozisyon",
+      "holdProgress": "{{done}} / {{total}} hamle tutuldu",
+      "strength": "Motor {{elo}}",
+      "notFound": "Oyun sonu modeli bulunamadı",
+      "backToHub": "Tüm oyunsonları"
+    },
+    "patterns": {
+      "kqk": {
+        "name": "Kraliçe eşi",
+        "idea": "Şahı vezirle aynı kutuya koyun, çek vermeden sıra sıra keserek. Son ağa ulaşmak için şahınızı yaklaştırın ve sondaki çıkmaza dikkat edin."
+      },
+      "krk": {
+        "name": "Kale arkadaşı",
+        "idea": "Şahı kaleyle teker teker kesin. Şahlar karşı karşıya geldiğinde kale kontrolü, düşman şahını tekrar geri iter."
+      },
+      "two-rooks": {
+        "name": "İki kaleli merdiven arkadaşı",
+        "idea": "Kaleler sırayla hareket eder: biri çek verir, diğeri kaçış sırasını korur. Merdiveni kenara doğru tırmanın; kralın yardıma ihtiyacı yok."
+      },
+      "back-rank": {
+        "name": "Arka sıradaki dostum",
+        "idea": "Kendi piyonları tarafından duvarla çevrilmiş bir şahın kaçış karesi yoktur. Kalenin arka sıraya inmesi mattır; şahın hiç hamle yapmadığı durumlarda bunu arayın."
+      },
+      "kbbk": {
+        "name": "İki fil arkadaşı",
+        "idea": "Filler yan yana makas gibi çalışarak şahı köşeye doğru iterler. Kutuyu şahınız ve arkadaşınızın köşede olacağı şekilde küçültün; her köşe işe yarar."
+      },
+      "kbnk": {
+        "name": "Piskopos ve şövalye arkadaşı",
+        "idea": "En zor temel mat: Şahın, filinizin kontrol ettiği köşeye itilmesi gerekir. W manevrasıyla sürüyü takip edin; fil ve at sırayla kareleri keserken şahınız kaçışı engeller."
+      },
+      "opposition": {
+        "name": "Muhalefet",
+        "idea": "Şahlar yüz yüze, bir kare aralıklarla: Kim hareket etmek zorunda kalırsa rakibini kaybeder. Onu alın, düşman şahının etrafından dolaşın ve piyonunuza eve kadar eşlik edin."
+      },
+      "key-squares": {
+        "name": "Anahtar kareler",
+        "idea": "Piyon hâlâ gerideyken, önündeki kareler oyunu belirler. Şahınızı anahtar kareye yerleştirin ve piyon vezir olacaktır."
+      },
+      "triangulation": {
+        "name": "Nirengi",
+        "idea": "Bazen tempoyu kaybetmeniz gerekir. Şahınız bir üçgende yürür ve aynı kareye döner; ancak bu artık rakibin hamlesidir ve yaptığı her hamle bir şey kaybeder."
+      },
+      "square-rule": {
+        "name": "Kare kuralı",
+        "idea": "Piyonun karesini çizin: Eğer rakip şah içeri girebilirse piyon yakalanır, aksi halde serbest kalır. Herhangi bir şeyi taşımadan önce geometriyi sayın."
+      },
+      "breakthrough": {
+        "name": "Piyon atılımı",
+        "idea": "Üçe karşı üç yine de kırılabilir: önce sağ piyonu feda edin, böylece düşman piyonları son piyonunuzun koşacağı hattan uzaklaşsın."
+      },
+      "outside-passer": {
+        "name": "Dışarıdan geçen piyon",
+        "idea": "Aksiyonun uzağında geçen bir piyon bir tuzaktır. Düşman kralının gidip onu yakalaması gerekiyor; bu sırada kralınız diğer kanattaki her şeyi yer."
+      },
+      "lucena": {
+        "name": "Lucena: köprü",
+        "idea": "Kalenin oyun sonundaki en önemli kazancı: bir köprü inşa ederek şahlardan kaçmak; kaleyi dördüncü sıraya taşımak, şahlar geldiğinde araya girmek ve piyon vezirleri."
+      },
+      "philidor": {
+        "name": "Philidor savunması",
+        "idea": "Kalenizi üçüncü sırada tutarsanız düşman şahı geçemez. Piyon kalenizin rütbesine ilerlediğinde, arkanıza geçin ve sonsuza kadar kontrol edin; beraberlik sizindir."
+      },
+      "vancura": {
+        "name": "Vancura savunması",
+        "idea": "Bir kale piyonuna karşı kalenizle önden saldırın. Düşman şah piyonunun yanına saklandığında yandan kontrol edin; piyon asla huzur içinde ilerleyemez."
+      },
+      "cutoff": {
+        "name": "Kralın kesilmesi",
+        "idea": "Düşman şahını piyondan ayıran kale savaşın yarısını kazanır. Kesimi koruyun, şahınız da yanında olacak şekilde piyonu ilerletin ve defans oyuncusu çok geç gelecektir."
+      },
+      "bridge": {
+        "name": "Bağlantılı yoldan geçenlere eşlik etme",
+        "idea": "Bağlantılı geçen piyonların bir korumaya değil, bir kalkana ihtiyacı vardır: onları yanlarındaki şahla birlikte ilerletin ve geldiklerinde şahları engellemek için kaleyi kullanın."
+      },
+      "wrong-bishop": {
+        "name": "Yanlış piskopos",
+        "idea": "Fil köşe karesini kontrol etmediğinde, kale piyonu köşedeki şaha karşı vezir olamaz. Köşeye koşun ve sıkı oturun; bir puan düşse bile beraberlik olur."
+      },
+      "opposite-bishops": {
+        "name": "Zıt renkli piskoposlar",
+        "idea": "Zıt renkli filler harika bir dengeleyicidir: filiniz, onların asla saldıramayacağı filleri abluka altına alır. Piyonların yoluna yerleştirin ve çekilişe oturun."
+      },
+      "q-vs-pawn": {
+        "name": "Yedincide vezir vs piyon",
+        "idea": "Vezir olmaya bir adım kala bir piyon yine de kaybediyor: şahı şah ve lobutlarla zikzak çizerek yaklaştırın, şahı kendi piyonunun önüne zorlayın ve bu serbest tempoyu şahınızı daha da yakına getirmek için kullanın."
+      },
+      "q-vs-rook": {
+        "name": "Kraliçe vs kale",
+        "idea": "Kazandıran ama zorlu: Savunmacıyı kenara doğru itin, kalenin şahından uzaklaşmasını bekleyin ve çatalı hasat edin. Önce sabır; çatal gelecektir."
+      }
+    }
   },
   "lessons": {
     "title": "Dersler",

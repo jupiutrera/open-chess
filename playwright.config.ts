@@ -15,6 +15,9 @@ export default defineConfig({
     { name: 'desktop', use: { viewport: { width: 1280, height: 860 } } },
     // the phone layout (bottom bar, stacked board screens) on the quick page checks only
     { name: 'mobile', use: { ...devices['Pixel 7'], locale: 'en-US' }, grep: /@mobile/ },
+    // webkit matters twice over: it is every iOS browser, and decodeAudioData once wedged the whole
+    // app behind a single click — the tagged smoke checks keep that class of freeze visible
+    { name: 'webkit', use: { ...devices['Desktop Safari'], locale: 'en-US' }, grep: /@webkit/ },
   ],
   // the production build, so the CSP, service worker and copied engine are what gets tested
   webServer: {

@@ -5,6 +5,7 @@ import { play, playMoveSound } from '../../chess/sounds'
 import { useSettings } from '../../settings'
 import type { RepertoireRow } from '../../db/db'
 import { answerQuality, grade } from './repertoire'
+import { xpAdd } from './xp'
 import { db } from '../../db/db'
 import { buildTree, chooseOpponent, freshScore, scoreCorrect, scoreMiss, scoreWalk, type DrillScore, type DrillTree } from './drill'
 import { bookMoves, prefetchBook, warmBook } from './bookCache'
@@ -204,6 +205,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
         const next = scoreCorrect(scoreRef.current, ms)
         setScore(next.score)
         pop(next.gained)
+        void xpAdd(next.gained)
         gradeFresh(exp.card, answerQuality(true, ms))
         later(() => {
           setHighlights(undefined)

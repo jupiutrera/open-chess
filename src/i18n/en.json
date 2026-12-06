@@ -5,6 +5,7 @@
     "puzzles": "Puzzles",
     "learn": "Learn",
     "openings": "Openings",
+    "endgames": "Endgames",
     "analysis": "Analysis",
     "games": "Games",
     "import": "Import",
@@ -491,7 +492,9 @@
       "sumWalks": "Walks",
       "keepGoing": "Keep drilling",
       "empty": "Add lines to your repertoire from the explorer first.",
-      "hint": "Hint"
+      "hint": "Hint",
+      "level": "Level {{level}}",
+      "levelUp": "Level up! You reached level {{level}}"
     },
     "packs": {
       "title": "Starter repertoires",
@@ -537,7 +540,131 @@
     "mastery": "Mastery",
     "needsWork": "Needs work",
     "pause": "Pause line",
-    "activate": "Activate line"
+    "activate": "Activate line",
+    "coverage": "Coverage {{pct}}%",
+    "coverageGaps": "Coverage gaps",
+    "gapNote": "played in {{pct}}% of games — no line answers it"
+  },
+  "endgames": {
+    "title": "Endgames",
+    "intro": "Endgame patterns with a fresh position every time: drill the technique, not the position.",
+    "dueSection": "Due for review",
+    "nothingDue": "Nothing due — pick any pattern for free practice.",
+    "dueCount_one": "{{count}} pattern due",
+    "dueCount_other": "{{count}} patterns due",
+    "train": "Train",
+    "hard": "Advanced",
+    "masteryLabel": "Mastery level {{tier}} of 5",
+    "category": {
+      "mate": "Checkmates",
+      "pawn": "Pawn endgames",
+      "rook": "Rook endgames",
+      "minor": "Minor-piece endgames",
+      "queen": "Queen endgames"
+    },
+    "goal": {
+      "mate": "Goal: checkmate",
+      "promote": "Goal: promote a pawn",
+      "hold": "Goal: hold the draw for {{count}} moves"
+    },
+    "session": {
+      "preparing": "Preparing a fresh position…",
+      "youAttack": "You have the stronger side — convert it",
+      "youDefend": "You defend — hold the draw",
+      "success": "Well done! A fresh position is coming.",
+      "failed": "It slipped away. The key idea:",
+      "retryFresh": "New position",
+      "holdProgress": "{{done}} of {{total}} moves held",
+      "strength": "Engine {{elo}}",
+      "notFound": "Endgame pattern not found",
+      "backToHub": "All endgames"
+    },
+    "patterns": {
+      "kqk": {
+        "name": "Queen mate",
+        "idea": "Box the king in with the queen, cutting it off rank by rank without giving check. Bring your king close for the final net — and watch out for stalemate at the end."
+      },
+      "krk": {
+        "name": "Rook mate",
+        "idea": "Cut the king off with the rook, one rank at a time. When the kings face each other in opposition, a rook check pushes the enemy king back again."
+      },
+      "two-rooks": {
+        "name": "Two-rook ladder mate",
+        "idea": "The rooks take turns: one gives check, the other covers the escape rank. Climb the ladder toward the edge — the king barely needs to help."
+      },
+      "back-rank": {
+        "name": "Back-rank mate",
+        "idea": "A king walled in by its own pawns has no escape square. A rook landing on the back rank is mate — look for it whenever the king never made luft."
+      },
+      "kbbk": {
+        "name": "Two-bishop mate",
+        "idea": "The bishops work like scissors, side by side, driving the king toward a corner. Shrink the box with your king and mate in the corner — any corner works."
+      },
+      "kbnk": {
+        "name": "Bishop and knight mate",
+        "idea": "The hardest basic mate: the king must be driven into the corner your bishop controls. Herd with the W maneuver — bishop and knight take turns cutting off squares while your king blocks the escape."
+      },
+      "opposition": {
+        "name": "The opposition",
+        "idea": "Kings face to face, one square apart: whoever has to move loses the opposition. Take it, step around the enemy king, and escort your pawn home."
+      },
+      "key-squares": {
+        "name": "Key squares",
+        "idea": "While the pawn is still back, the squares in front of it decide the game. Plant your king on a key square and the pawn will queen itself."
+      },
+      "triangulation": {
+        "name": "Triangulation",
+        "idea": "Sometimes you must lose a tempo. Your king walks a triangle and returns to the same square — but now it is the opponent's move, and every move they have loses something."
+      },
+      "square-rule": {
+        "name": "The square rule",
+        "idea": "Draw the pawn's square: if the enemy king can step inside it, the pawn is caught — otherwise it runs free. Count the geometry before moving anything."
+      },
+      "breakthrough": {
+        "name": "Pawn breakthrough",
+        "idea": "Three against three can still break: sacrifice the right pawn first so the enemy pawns capture away from the file your last pawn will run on."
+      },
+      "outside-passer": {
+        "name": "The outside passed pawn",
+        "idea": "A passed pawn far from the action is a decoy. The enemy king must go and catch it — while your king eats everything on the other wing."
+      },
+      "lucena": {
+        "name": "Lucena: the bridge",
+        "idea": "The most important rook endgame win: escape the checks by building a bridge — rook to the fourth rank, then interpose it when the checks come, and the pawn queens."
+      },
+      "philidor": {
+        "name": "Philidor defense",
+        "idea": "Keep your rook on the third rank and the enemy king cannot cross. Once the pawn advances to your rook's rank, switch behind and check forever — the draw is yours."
+      },
+      "vancura": {
+        "name": "Vancura defense",
+        "idea": "Against a rook pawn, attack it from the front with your rook. Whenever the enemy king hides beside its pawn, check from the side — the pawn can never advance in peace."
+      },
+      "cutoff": {
+        "name": "Cutting off the king",
+        "idea": "A rook that slices the enemy king away from the pawn wins half the battle. Keep the cut, advance the pawn with your king beside it, and the defender arrives too late."
+      },
+      "bridge": {
+        "name": "Escorting connected passers",
+        "idea": "Connected passed pawns need a shield, not a bodyguard: advance them together with the king beside them, and use the rook to block the checks when they come."
+      },
+      "wrong-bishop": {
+        "name": "The wrong bishop",
+        "idea": "A rook pawn cannot queen against a king in the corner when the bishop does not control the corner square. Run to the corner and sit tight — even a piece down, it is a draw."
+      },
+      "opposite-bishops": {
+        "name": "Opposite-colored bishops",
+        "idea": "Opposite-colored bishops are the great equalizer: your bishop blockades what theirs can never attack. Plant it on the pawns' path and sit on the draw."
+      },
+      "q-vs-pawn": {
+        "name": "Queen vs pawn on the seventh",
+        "idea": "A pawn one step from queening still loses: zigzag the queen closer with checks and pins, force the king in front of its own pawn, and use that free tempo to bring your king nearer."
+      },
+      "q-vs-rook": {
+        "name": "Queen vs rook",
+        "idea": "Winning but tricky: push the defender toward the edge, wait for the rook to stray from its king, and harvest the fork. Patience first — the fork will come."
+      }
+    }
   },
   "lessons": {
     "title": "Lessons",

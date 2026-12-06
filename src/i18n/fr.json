@@ -5,6 +5,7 @@
     "puzzles": "Problèmes",
     "learn": "Apprendre",
     "openings": "Ouvertures",
+    "endgames": "Finales",
     "analysis": "Analyse",
     "games": "Parties",
     "import": "Importer",
@@ -491,7 +492,9 @@
       "sumWalks": "Parcours",
       "keepGoing": "Continuer l’entraînement",
       "empty": "Ajoute d’abord des lignes à ton répertoire depuis l’explorateur.",
-      "hint": "Indice"
+      "hint": "Indice",
+      "level": "Niveau {{level}}",
+      "levelUp": "Niveau supérieur ! Niveau {{level}}"
     },
     "packs": {
       "title": "Répertoires de départ",
@@ -537,7 +540,131 @@
     "mastery": "Maîtrise",
     "needsWork": "À retravailler",
     "pause": "Suspendre la ligne",
-    "activate": "Activer la ligne"
+    "activate": "Activer la ligne",
+    "coverage": "Couverture {{pct}}%",
+    "coverageGaps": "Lacunes de couverture",
+    "gapNote": "joué dans {{pct}}% des parties — aucune ligne ne répond"
+  },
+  "endgames": {
+    "title": "Finales",
+    "intro": "Des motifs de finales avec une position nouvelle à chaque fois : travaillez la technique, pas la position.",
+    "dueSection": "À réviser",
+    "nothingDue": "Rien à réviser — choisissez n'importe quel motif pour vous entraîner librement.",
+    "dueCount_one": "{{count}} motif à réviser",
+    "dueCount_other": "{{count}} motifs à réviser",
+    "train": "S'entraîner",
+    "hard": "Avancé",
+    "masteryLabel": "Niveau de maîtrise {{tier}} sur 5",
+    "category": {
+      "mate": "Mats",
+      "pawn": "Finales de pions",
+      "rook": "Finales de tours",
+      "minor": "Finales de pièces mineures",
+      "queen": "Finales de dames"
+    },
+    "goal": {
+      "mate": "Objectif : mater",
+      "promote": "Objectif : promouvoir un pion",
+      "hold": "Objectif : tenir la nulle {{count}} coups"
+    },
+    "session": {
+      "preparing": "Préparation d'une nouvelle position…",
+      "youAttack": "Vous avez l'avantage — convertissez-le",
+      "youDefend": "Vous défendez — tenez la nulle",
+      "success": "Bien joué ! Une nouvelle position arrive.",
+      "failed": "C'est parti en fumée. L'idée clé :",
+      "retryFresh": "Nouvelle position",
+      "holdProgress": "{{done}} coups sur {{total}} tenus",
+      "strength": "Moteur {{elo}}",
+      "notFound": "Motif de finale introuvable",
+      "backToHub": "Toutes les finales"
+    },
+    "patterns": {
+      "kqk": {
+        "name": "Mat avec la dame",
+        "idea": "Enfermez le roi avec la dame en lui coupant les traverses sans échec. Approchez votre roi pour le filet final — et attention au pat à la fin."
+      },
+      "krk": {
+        "name": "Mat avec la tour",
+        "idea": "Coupez le roi avec la tour, traverse par traverse. Quand les rois se font face en opposition, un échec de la tour repousse le roi adverse d'une traverse."
+      },
+      "two-rooks": {
+        "name": "Mat en échelle",
+        "idea": "Les tours se relaient : l'une donne échec, l'autre couvre la traverse de fuite. Montez l'échelle vers le bord — le roi n'a presque pas besoin d'aider."
+      },
+      "back-rank": {
+        "name": "Mat du couloir",
+        "idea": "Un roi muré par ses propres pions n'a aucune case de fuite. Une tour qui atterrit sur la dernière rangée, c'est mat — cherchez-le quand le roi n'a pas de trou d'air."
+      },
+      "kbbk": {
+        "name": "Mat avec les deux fous",
+        "idea": "Les fous travaillent comme des ciseaux, côte à côte, poussant le roi vers un coin. Rétrécissez la boîte avec votre roi et matez au coin — n'importe lequel convient."
+      },
+      "kbnk": {
+        "name": "Mat avec fou et cavalier",
+        "idea": "Le mat de base le plus difficile : le roi doit être poussé dans le coin que contrôle votre fou. Rassemblez avec la manœuvre du W — fou et cavalier se relaient pour couper les cases pendant que votre roi bloque la fuite."
+      },
+      "opposition": {
+        "name": "L'opposition",
+        "idea": "Rois face à face, à une case : celui qui doit jouer perd l'opposition. Prenez-la, contournez le roi adverse et escortez votre pion jusqu'à la promotion."
+      },
+      "key-squares": {
+        "name": "Les cases clés",
+        "idea": "Tant que le pion est encore loin, les cases devant lui décident de la partie. Plantez votre roi sur une case clé et le pion se promouvra tout seul."
+      },
+      "triangulation": {
+        "name": "La triangulation",
+        "idea": "Parfois il faut perdre un tempo. Votre roi décrit un triangle et revient sur la même case — mais c'est désormais à l'adversaire de jouer, et chacun de ses coups perd quelque chose."
+      },
+      "square-rule": {
+        "name": "La règle du carré",
+        "idea": "Tracez le carré du pion : si le roi adverse peut y entrer, le pion est rattrapé — sinon il file librement. Comptez la géométrie avant de rien bouger."
+      },
+      "breakthrough": {
+        "name": "La percée de pions",
+        "idea": "Trois contre trois peuvent quand même percer : sacrifiez le bon pion d'abord pour que les pions adverses capturent loin de la colonne où filera le vôtre."
+      },
+      "outside-passer": {
+        "name": "Le pion passé extérieur",
+        "idea": "Un pion passé loin de l'action est un leurre. Le roi adverse doit aller le capturer — pendant que le vôtre dévore tout sur l'autre aile."
+      },
+      "lucena": {
+        "name": "Lucena : le pont",
+        "idea": "La plus importante finale de tours gagnante : échappez aux échecs en construisant un pont — tour à la quatrième rangée, interposez-la quand les échecs arrivent, et le pion se promeut."
+      },
+      "philidor": {
+        "name": "Défense Philidor",
+        "idea": "Gardez votre tour à la troisième rangée et le roi adverse ne peut pas passer. Quand le pion avance jusqu'à la rangée de votre tour, passez derrière et faites échec sans fin — la nulle est à vous."
+      },
+      "vancura": {
+        "name": "Défense Vancura",
+        "idea": "Contre un pion de tour, attaquez-le de front avec votre tour. Quand le roi adverse se cache à côté de son pion, faites échec par le flanc — le pion n'avancera jamais tranquille."
+      },
+      "cutoff": {
+        "name": "Couper le roi",
+        "idea": "Une tour qui tranche le roi adverse loin du pion gagne la moitié de la bataille. Maintenez la coupure, avancez le pion avec votre roi à côté, et le défenseur arrivera trop tard."
+      },
+      "bridge": {
+        "name": "Escorter des pions liés",
+        "idea": "Les pions passés liés ont besoin d'un bouclier, pas d'un garde du corps : avancez-les ensemble avec le roi à côté et utilisez la tour pour vous interposer aux échecs."
+      },
+      "wrong-bishop": {
+        "name": "Le mauvais fou",
+        "idea": "Un pion de tour ne peut pas se promouvoir contre un roi dans le coin quand le fou ne contrôle pas la case de promotion. Courez au coin et tenez bon — même avec une pièce de moins, c'est nul."
+      },
+      "opposite-bishops": {
+        "name": "Fous de couleurs opposées",
+        "idea": "Les fous de couleurs opposées sont le grand égalisateur : votre fou bloque ce que le leur ne pourra jamais attaquer. Plantez-le sur le chemin des pions et asseyez-vous sur la nulle."
+      },
+      "q-vs-pawn": {
+        "name": "Dame contre pion à la septième",
+        "idea": "Un pion à un pas de la promotion perd encore : rapprochez la dame en zigzag avec échecs et clouages, forcez le roi devant son propre pion et utilisez ce tempo gratuit pour approcher votre roi."
+      },
+      "q-vs-rook": {
+        "name": "Dame contre tour",
+        "idea": "Gagnant mais délicat : poussez le défenseur vers le bord, attendez que la tour s'éloigne de son roi et récoltez la fourchette. La patience d'abord — la fourchette viendra."
+      }
+    }
   },
   "lessons": {
     "title": "Leçons",

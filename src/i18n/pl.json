@@ -5,6 +5,7 @@
     "puzzles": "Zadania",
     "learn": "Nauka",
     "openings": "Debiuty",
+    "endgames": "Końcówki",
     "analysis": "Analiza",
     "games": "Partie",
     "import": "Import",
@@ -491,7 +492,9 @@
       "sumWalks": "Przejścia",
       "keepGoing": "Trenuj dalej",
       "empty": "Najpierw dodaj linie do repertuaru w eksploratorze.",
-      "hint": "Wskazówka"
+      "hint": "Wskazówka",
+      "level": "Poziom {{level}}",
+      "levelUp": "Awans! Poziom {{level}}"
     },
     "packs": {
       "title": "Repertuary startowe",
@@ -537,7 +540,131 @@
     "mastery": "Mistrzostwo",
     "needsWork": "Potrzebuje pracy",
     "pause": "Linia pauzy",
-    "activate": "Aktywuj linię"
+    "activate": "Aktywuj linię",
+    "coverage": "Pokrycie {{pct}}%",
+    "coverageGaps": "Luki w pokryciu",
+    "gapNote": "rozegrany w {{pct}}% gier — żadna linia nie odpowiada"
+  },
+  "endgames": {
+    "title": "Końcówki",
+    "intro": "Schematy gry końcowej ze świeżą pozycją za każdym razem: ćwicz technikę, a nie pozycję.",
+    "dueSection": "Do przeglądu",
+    "nothingDue": "Nic nie jest wymagane — wybierz dowolny wzór do swobodnego ćwiczenia.",
+    "dueCount_one": "Termin {{count}} wzorca",
+    "dueCount_other": "Wymagane wzorce {{count}}",
+    "train": "Pociąg",
+    "hard": "Zaawansowany",
+    "masteryLabel": "Poziom mistrzostwa {{tier}} 5",
+    "category": {
+      "mate": "Maty",
+      "pawn": "Końcówki pionków",
+      "rook": "Końcówki wieży",
+      "minor": "Drobne końcówki",
+      "queen": "Zakończenia królowej"
+    },
+    "goal": {
+      "mate": "Cel: mat",
+      "promote": "Cel: wypromować pionka",
+      "hold": "Cel: utrzymać losowanie dla ruchów {{count}}"
+    },
+    "session": {
+      "preparing": "Przygotowanie nowego stanowiska…",
+      "youAttack": "Masz silniejszą stronę – przemień ją",
+      "youDefend": "Bronisz się – utrzymaj remis",
+      "success": "Dobrze zrobiony! Nadchodzi nowe stanowisko.",
+      "failed": "To się wymknęło. Kluczowa idea:",
+      "retryFresh": "Nowe stanowisko",
+      "holdProgress": "Wstrzymano {{done}} z {{total}} ruchów",
+      "strength": "Silnik {{elo}}",
+      "notFound": "Nie znaleziono wzoru gry końcowej",
+      "backToHub": "Wszystkie końcówki"
+    },
+    "patterns": {
+      "kqk": {
+        "name": "Królowa, partnerko",
+        "idea": "Połącz króla z królową, odcinając go szereg po szeregu, bez sprawdzania. Przybliż swojego króla do ostatniej siatki i uważaj na impas na końcu."
+      },
+      "krk": {
+        "name": "Rook, kolego",
+        "idea": "Odetnij króla wieżą, rząd po szeregu. Kiedy królowie stają naprzeciw siebie w opozycji, czek wieży ponownie odpycha wrogiego króla."
+      },
+      "two-rooks": {
+        "name": "Mat z drabiny dwuwieżowej",
+        "idea": "Wieże na zmianę: jedna daje czek, druga zakrywa stopień ucieczki. Wspinaj się po drabinie w stronę krawędzi — król ledwo potrzebuje pomocy."
+      },
+      "back-rank": {
+        "name": "Kolega z tylnej półki",
+        "idea": "Król otoczony własnymi pionkami nie ma pola ucieczki. Wieża lądująca na tylnym szeregu to mat – szukaj jej zawsze, gdy król nigdy nie wykonał luftu."
+      },
+      "kbbk": {
+        "name": "Współpracownik dwóch biskupów",
+        "idea": "Biskupi działają jak nożyczki, ramię w ramię, popychając króla w kąt. Zmniejsz pudełko, umieszczając króla i mata w rogu – każdy róg będzie odpowiedni."
+      },
+      "kbnk": {
+        "name": "Przyjaciel biskupa i rycerza",
+        "idea": "Najtrudniejszy podstawowy mat: król musi zostać wepchnięty w róg kontrolowany przez twojego biskupa. Stado z manewrem W — goniec i rycerz na zmianę odcinają pola, podczas gdy twój król blokuje ucieczkę."
+      },
+      "opposition": {
+        "name": "Opozycja",
+        "idea": "Królowie twarzą w twarz, w odstępie jednego pola: ten, kto musi się ruszyć, przegrywa opozycję. Weź go, omiń wrogiego króla i eskortuj swojego pionka do domu."
+      },
+      "key-squares": {
+        "name": "Kluczowe kwadraty",
+        "idea": "Podczas gdy pionek jest wciąż z powrotem, pola przed nim decydują o losach partii. Postaw swojego króla na kluczowym polu, a pionek sam będzie królową."
+      },
+      "triangulation": {
+        "name": "Triangulacja",
+        "idea": "Czasem trzeba stracić tempo. Twój król przechodzi przez trójkąt i wraca na to samo pole – ale teraz jest to ruch przeciwnika i każdy jego ruch coś traci."
+      },
+      "square-rule": {
+        "name": "Zasada kwadratu",
+        "idea": "Narysuj pole pionka: jeśli wrogi król może w niego wejść, pionek zostaje złapany – w przeciwnym razie ucieka. Policz geometrię, zanim cokolwiek przesuniesz."
+      },
+      "breakthrough": {
+        "name": "Przełom pionka",
+        "idea": "Trzej na trzech wciąż mogą się przełamać: najpierw poświęć prawego pionka, aby pionki wroga przechwyciły z dala od linii, po której będzie biegał twój ostatni pionek."
+      },
+      "outside-passer": {
+        "name": "Zewnętrzna strona przeszła pionkiem",
+        "idea": "Pionek przekazany daleko od akcji jest przynętą. Wrogi król musi iść i go złapać, podczas gdy twój król zjada wszystko na drugim skrzydle."
+      },
+      "lucena": {
+        "name": "Lucena: most",
+        "idea": "Najważniejsza wygrana wieży w końcówce gry: uniknij kontroli, budując most - wieża do czwartego rzędu, a następnie wstaw ją, gdy nadejdą czeki i hetmanów pionków."
+      },
+      "philidor": {
+        "name": "Obrona Philidora",
+        "idea": "Utrzymuj swoją wieżę na trzecim rzędzie, a wrogi król nie będzie mógł jej przekroczyć. Gdy pionek awansuje do rangi Twojej wieży, zmień pozycję i czekaj na zawsze – losowanie należy do Ciebie."
+      },
+      "vancura": {
+        "name": "Obrona Vancury",
+        "idea": "Przeciwko pionkowi wieży zaatakuj go wieżą od przodu. Ilekroć wrogi król chowa się obok swojego pionka, sprawdź z boku – pionek nigdy nie będzie mógł spokojnie posuwać się naprzód."
+      },
+      "cutoff": {
+        "name": "Odcięcie króla",
+        "idea": "Wieża, która odcina wrogiego króla od pionka, wygrywa połowę bitwy. Trzymaj cięcie, przesuwaj pionka ze swoim królem obok, a obrońca przybędzie za późno."
+      },
+      "bridge": {
+        "name": "Eskortowanie połączonych przechodniów",
+        "idea": "Połączone, przekazane pionki potrzebują tarczy, a nie ochroniarza: przesuwaj je razem z królem obok nich i używaj wieży, aby blokować czeki, gdy nadejdą."
+      },
+      "wrong-bishop": {
+        "name": "Zły biskup",
+        "idea": "Pionek wieży nie może dać królowej przeciwko królowi w rogu, jeśli goniec nie kontroluje pola narożnego. Biegnij do rogu i siedź spokojnie – nawet kawałek w dół to remis."
+      },
+      "opposite-bishops": {
+        "name": "Biskupi w przeciwnych kolorach",
+        "idea": "Biskupi w przeciwnych kolorach są świetnym wyrównywaczem: twój goniec blokuje to, czego jego goniec nigdy nie będzie w stanie zaatakować. Posadź go na ścieżce pionków i usiądź na losowaniu."
+      },
+      "q-vs-pawn": {
+        "name": "Królowa kontra pionek na siódmym",
+        "idea": "Pionek znajdujący się o krok od hetmana nadal przegrywa: zygzakuj hetman bliżej za pomocą szachów i szpilek, wypchnij króla przed jego własny pionek i użyj tego wolnego tempa, aby zbliżyć swojego króla."
+      },
+      "q-vs-rook": {
+        "name": "Królowa kontra wieża",
+        "idea": "Zwycięstwo, ale trudne: popchnij obrońcę w stronę krawędzi, poczekaj, aż wieża odejdzie od króla i zbierz widelec. Przede wszystkim cierpliwość – widelec przyjdzie."
+      }
+    }
   },
   "lessons": {
     "title": "Lekcje",

@@ -15,6 +15,10 @@ import { ExplorerError, cachedExplorer, fetchExplorer, type ExplorerDb, type Exp
 import { addLine, removeLine, setLineActive } from './repertoire'
 import { StarterPacks, ImportPgnSheet } from './RepertoireContent'
 import { lineMastery, weaknessOf } from './repertoireStats'
+import { buildTree } from './drill'
+import { measureCoverage } from './coverage'
+import { bookMoves, prefetchBook, warmBook } from './bookCache'
+import { Chess } from 'chess.js'
 import { db, type RepertoireRow } from '../../db/db'
 import { fmtCompact } from '../../i18n/format'
 
@@ -320,6 +324,32 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
     [rows],
   )
 
+  // coverage: what share of what humans actually play does the repertoire answer?
+  const [bookTick, setBookTick] = useState(0)
+  const coverageRows = useMemo(() => rows ?? [], [rows])
+  useEffect(() => {
+    if (!coverageRows.length) return
+    let live = true
+    const oppKeys = (['w', 'b'] as const).flatMap((c) => [...buildTree(coverageRows.filter((r) => r.color === c), c).oppMoves.keys()])
+    void warmBook()
+      .then(() => prefetchBook(oppKeys.slice(0, 60)))
+      .then(() => {
+        if (live) setBookTick((x) => x + 1)
+      })
+    return () => {
+      live = false
+    }
+  }, [coverageRows])
+  const coverage = useMemo(() => {
+    void bookTick // re-measure when the book fills
+    const out = new Map<'w' | 'b', ReturnType<typeof measureCoverage>>()
+    for (const c of ['w', 'b'] as const) {
+      const tree = buildTree(coverageRows.filter((r) => r.color === c), c)
+      if (tree.oppMoves.size) out.set(c, measureCoverage(tree, bookMoves))
+    }
+    return out
+  }, [coverageRows, bookTick])
+
   if (!rows)
     return (
       <div className="grid gap-2 p-3" aria-busy>
@@ -341,6 +371,17 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
                 <div className="tabular text-sm text-fg-3">
                   {t('openings.positions', { count: all.length })} · {t('openings.dueCount', { count: due })}
                 </div>
+                {coverage.get(c) && coverage.get(c)!.measured > 0 && (
+                  <div className="tabular mt-0.5 flex items-center gap-1.5 text-xs text-fg-3">
+                    <span>{t('openings.coverage', { pct: Math.round(coverage.get(c)!.share * 100) })}</span>
+                    <span className="h-1 w-16 overflow-hidden rounded-full bg-line">
+                      <span
+                        className={`block h-full rounded-full ${coverage.get(c)!.share >= 0.8 ? 'bg-accent' : coverage.get(c)!.share >= 0.5 ? 'bg-[var(--q-inaccuracy)]' : 'bg-[var(--q-mistake)]'}`}
+                        style={{ width: `${Math.round(coverage.get(c)!.share * 100)}%` }}
+                      />
+                    </span>
+                  </div>
+                )}
               </div>
               <Link to={`/openings/trainer/${c}`} className={`btn ${due ? 'btn-primary' : ''}`} aria-disabled={!all.length}>
                 <Brain size={18} weight="bold" /> {t('openings.train')}
@@ -349,6 +390,33 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
           )
         })}
       </div>
+      {(() => {
+        const gaps = [...coverage.values()].flatMap((cov) => cov.gaps).sort((a, b) => b.share - a.share).slice(0, 3)
+        if (!gaps.length) return null
+        return (
+          <div className="mt-4">
+            <h2 className="mb-2 text-sm font-extrabold uppercase tracking-wide text-fg-3">{t('openings.coverageGaps')}</h2>
+            <ul className="divide-y divide-line rounded-lg bg-panel-2">
+              {gaps.map((g) => {
+                let san = g.uci
+                try {
+                  const c2 = new Chess(g.epd + ' 0 1')
+                  const m2 = c2.move({ from: g.uci.slice(0, 2), to: g.uci.slice(2, 4), promotion: g.uci[4] })
+                  if (m2) san = m2.san
+                } catch {
+                  // the raw uci stands in when the move will not parse for display
+                }
+                return (
+                  <li key={g.epd + g.uci} className="flex items-center gap-2 p-2">
+                    <span className="font-mono text-sm font-bold">{san}</span>
+                    <span className="min-w-0 flex-1 truncate text-xs text-fg-3">{t('openings.gapNote', { pct: Math.round(g.share * 100) })}</span>
+                  </li>
+                )
+              })}
+            </ul>
+          </div>
+        )
+      })()}
       {weak.length > 0 && (
         <div className="mt-4">
           <h2 className="mb-2 text-sm font-extrabold uppercase tracking-wide text-fg-3">{t('openings.needsWork')}</h2>

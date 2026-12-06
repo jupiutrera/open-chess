@@ -74,13 +74,13 @@ async function worker() {
         queue.push({ fen: t.fen(), ply: item.ply + 1 })
       }
     }
-    if (fetched % 100 === 0) console.log(`${fetched} positions, queue ${queue.length}`)
+    if (fetched % 50 === 0) console.log(`${fetched} positions, queue ${queue.length}, failed ${failed}`)
     // stay friendly: ~3 requests a second across two workers
-    await new Promise((r) => setTimeout(r, 600))
+    await new Promise((r) => setTimeout(r, 900))
   }
 }
 
-await Promise.all([worker(), worker()])
+await worker()
 const entries = Object.entries(out).sort((a, b) => b[1].total - a[1].total)
 const slim = {}
 for (const [k, v] of entries) slim[k] = v.moves

@@ -5,6 +5,7 @@
     "puzzles": "Problemi",
     "learn": "Impara",
     "openings": "Aperture",
+    "endgames": "Finali",
     "analysis": "Analisi",
     "games": "Partite",
     "import": "Importa",
@@ -491,7 +492,9 @@
       "sumWalks": "Percorsi",
       "keepGoing": "Continua ad allenarti",
       "empty": "Aggiungi prima delle linee al tuo repertorio dall’esploratore.",
-      "hint": "Suggerimento"
+      "hint": "Suggerimento",
+      "level": "Livello {{level}}",
+      "levelUp": "Livello superiore! Livello {{level}}"
     },
     "packs": {
       "title": "Repertori iniziali",
@@ -537,7 +540,131 @@
     "mastery": "Padronanza",
     "needsWork": "Da ripassare",
     "pause": "Metti in pausa la linea",
-    "activate": "Attiva la linea"
+    "activate": "Attiva la linea",
+    "coverage": "Copertura {{pct}}%",
+    "coverageGaps": "Lacune di copertura",
+    "gapNote": "giocato nel {{pct}}% delle partite — nessuna linea risponde"
+  },
+  "endgames": {
+    "title": "Finali",
+    "intro": "Schemi di finali con una posizione nuova ogni volta: allena la tecnica, non la posizione.",
+    "dueSection": "Da ripassare",
+    "nothingDue": "Niente da ripassare — scegli qualsiasi schema per allenarti liberamente.",
+    "dueCount_one": "{{count}} schema da ripassare",
+    "dueCount_other": "{{count}} schemi da ripassare",
+    "train": "Allenati",
+    "hard": "Avanzato",
+    "masteryLabel": "Livello di padronanza {{tier}} di 5",
+    "category": {
+      "mate": "Scacchi matti",
+      "pawn": "Finali di pedoni",
+      "rook": "Finali di torri",
+      "minor": "Finali di pezzi minori",
+      "queen": "Finali di donne"
+    },
+    "goal": {
+      "mate": "Obiettivo: dare scaccomatto",
+      "promote": "Obiettivo: promuovere un pedone",
+      "hold": "Obiettivo: tenere la patta per {{count}} mosse"
+    },
+    "session": {
+      "preparing": "Preparazione di una nuova posizione…",
+      "youAttack": "Hai il vantaggio — convertilo",
+      "youDefend": "Difendi — tieni la patta",
+      "success": "Ben fatto! Sta arrivando una nuova posizione.",
+      "failed": "È sfuggita. L'idea chiave:",
+      "retryFresh": "Nuova posizione",
+      "holdProgress": "{{done}} mosse su {{total}} tenute",
+      "strength": "Motore {{elo}}",
+      "notFound": "Schema di finale non trovato",
+      "backToHub": "Tutti i finali"
+    },
+    "patterns": {
+      "kqk": {
+        "name": "Matto con la donna",
+        "idea": "Rinchiudi il re con la donna, tagliandogli le traverse senza dare scacco. Avvicina il tuo re per la rete finale — e attento allo stallo alla fine."
+      },
+      "krk": {
+        "name": "Matto con la torre",
+        "idea": "Taglia il re con la torre, una traversa alla volta. Quando i re si fronteggiano in opposizione, uno scacco di torre spinge indietro il re avversario di un'altra traversa."
+      },
+      "two-rooks": {
+        "name": "Matto a scala",
+        "idea": "Le torri si alternano: una dà scacco, l'altra copre la traversa di fuga. Sali la scala verso il bordo — il re non ha quasi bisogno di aiutare."
+      },
+      "back-rank": {
+        "name": "Matto del corridoio",
+        "idea": "Un re murato dai propri pedoni non ha case di fuga. Una torre che atterra sull'ultima traversa è matto — cercalo quando il re non si è fatto il luft."
+      },
+      "kbbk": {
+        "name": "Matto con i due alfieri",
+        "idea": "Gli alfieri lavorano come forbici, fianco a fianco, spingendo il re verso un angolo. Restringi la gabbia con il tuo re e dai matto all'angolo — va bene qualsiasi angolo."
+      },
+      "kbnk": {
+        "name": "Matto con alfiere e cavallo",
+        "idea": "Il matto di base più difficile: il re va spinto nell'angolo controllato dal tuo alfiere. Raduna con la manovra a W — alfiere e cavallo si alternano a tagliare case mentre il tuo re blocca la fuga."
+      },
+      "opposition": {
+        "name": "L'opposizione",
+        "idea": "Re faccia a faccia, a una casa: chi deve muovere perde l'opposizione. Prendila, aggira il re avversario e scorta il tuo pedone fino alla promozione."
+      },
+      "key-squares": {
+        "name": "Le case chiave",
+        "idea": "Finché il pedone è ancora indietro, le case davanti a lui decidono la partita. Pianta il tuo re su una casa chiave e il pedone si promuoverà da solo."
+      },
+      "triangulation": {
+        "name": "La triangolazione",
+        "idea": "A volte bisogna perdere un tempo. Il tuo re disegna un triangolo e torna sulla stessa casa — ma ora tocca all'avversario, e ogni sua mossa perde qualcosa."
+      },
+      "square-rule": {
+        "name": "La regola del quadrato",
+        "idea": "Disegna il quadrato del pedone: se il re avversario può entrarci, il pedone viene catturato — altrimenti corre libero. Conta la geometria prima di muovere."
+      },
+      "breakthrough": {
+        "name": "La sfondamento dei pedoni",
+        "idea": "Tre contro tre possono ancora sfondare: sacrifica prima il pedone giusto, così i pedoni avversari catturano lontano dalla colonna dove correrà il tuo."
+      },
+      "outside-passer": {
+        "name": "Il pedone passato esterno",
+        "idea": "Un pedone passato lontano dall'azione è un'esca. Il re avversario deve andare a catturarlo — mentre il tuo re mangia tutto sull'altra ala."
+      },
+      "lucena": {
+        "name": "Lucena: il ponte",
+        "idea": "Il più importante finale di torri vincente: sfuggi agli scacchi costruendo un ponte — torre in quarta traversa, interponila quando arrivano gli scacchi, e il pedone promuove."
+      },
+      "philidor": {
+        "name": "Difesa Philidor",
+        "idea": "Tieni la torre in terza traversa e il re avversario non può passare. Quando il pedone avanza fino alla traversa della torre, spostati dietro e dai scacchi infiniti — la patta è tua."
+      },
+      "vancura": {
+        "name": "Difesa Vancura",
+        "idea": "Contro un pedone di torre, attaccalo frontalmente con la tua torre. Quando il re avversario si nasconde accanto al pedone, dagli scacco di lato — il pedone non avanzerà mai in pace."
+      },
+      "cutoff": {
+        "name": "Tagliare fuori il re",
+        "idea": "Una torre che taglia il re avversario lontano dal pedone vince metà della battaglia. Mantieni il taglio, avanza il pedone con il re accanto, e il difensore arriverà troppo tardi."
+      },
+      "bridge": {
+        "name": "Scortare i pedoni passati uniti",
+        "idea": "I pedoni passati uniti hanno bisogno di uno scudo, non di una guardia del corpo: falli avanzare insieme con il re accanto e usa la torre per interporti agli scacchi quando arrivano."
+      },
+      "wrong-bishop": {
+        "name": "L'alfiere sbagliato",
+        "idea": "Un pedone di torre non può promuovere contro un re nell'angolo quando l'alfiere non controlla la casa di promozione. Corri all'angolo e resisti — anche con un pezzo in meno, è patta."
+      },
+      "opposite-bishops": {
+        "name": "Alfieri di colore opposto",
+        "idea": "Gli alfieri di colore opposto sono il grande equalizzatore: il tuo alfiere blocca ciò che il loro non potrà mai attaccare. Piantalo sul cammino dei pedoni e siediti sulla patta."
+      },
+      "q-vs-pawn": {
+        "name": "Donna contro pedone in settima",
+        "idea": "Un pedone a un passo dalla promozione perde ancora: avvicina la donna a zigzag con scacchi e inchiodature, forza il re davanti al proprio pedone e usa quel tempo gratis per avvicinare il tuo re."
+      },
+      "q-vs-rook": {
+        "name": "Donna contro torre",
+        "idea": "Vincente ma delicato: spingi il difensore verso il bordo, aspetta che la torre si allontani dal suo re e raccogli la forchetta. Prima la pazienza — la forchetta arriverà."
+      }
+    }
   },
   "lessons": {
     "title": "Lezioni",
