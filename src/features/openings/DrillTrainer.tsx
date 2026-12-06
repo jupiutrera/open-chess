@@ -91,6 +91,7 @@ export default function DrillTrainer() {
   }, [side])
   const drill = useDrill(cards ?? null, side, useMemo(() => (cards?.length ? sessionTarget(cards.length) : 3), [cards]))
   const [openingName, setOpeningName] = useState<string | null>(null)
+  const [hintFor, setHintFor] = useState<string | null>(null)
   useEffect(() => {
     let live = true
     void latestOpening(drill.walkFens).then((o) => {
@@ -155,7 +156,19 @@ export default function DrillTrainer() {
           </div>
 
           <div className="min-h-[120px] p-4">
-            {drill.phase === 'user' && <p className="pop text-lg font-bold">{t('openings.yourMove')}</p>}
+            {drill.phase === 'user' && (
+              <div className="pop">
+                <div className="flex items-center gap-2">
+                  <p className="text-lg font-bold">{t('openings.yourMove')}</p>
+                  {drill.armed && hintFor !== drill.armed.uci && (
+                    <button className="btn btn-ghost flex items-center gap-1 text-sm text-accent" onClick={() => setHintFor(drill.armed!.uci)}>
+                      <Lightbulb size={16} weight="bold" /> {t('openings.drill.hint')}
+                    </button>
+                  )}
+                </div>
+                {drill.armed && hintFor === drill.armed.uci && <WhyLine fenBefore={drill.armed.fen} uci={drill.armed.uci} />}
+              </div>
+            )}
             {drill.phase === 'missed' && (
               <div className="pop rounded-xl bg-accent/10 p-3">
                 <p className="flex items-center gap-2 font-bold text-accent">

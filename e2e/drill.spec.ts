@@ -95,6 +95,9 @@ test('drill: correct moves score XP, a miss replays the line, clean walks finish
 
   // one full clean walk: every move waits for its turn; the opponent answers by itself
   await awaitUserTurn(page)
+  // the hint explains the principle before the move, without naming it
+  await page.getByRole('button', { name: /hint/i }).click()
+  await expect(page.getByText(/claims the center/i)).toBeVisible({ timeout: 3000 })
   await move(page, 'e2', 'e4')
   await expect(page.getByText(/[1-9]\d* XP/).first()).toBeVisible({ timeout: 5000 })
   // the why lands with the correct move: e2e4 claims the center

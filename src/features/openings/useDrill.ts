@@ -32,6 +32,8 @@ export interface DrillBoard {
   walkFens: string[]
   /** the last correct recall, for explaining why it is the move */
   lastCorrect: { fenBefore: string; uci: string } | null
+  /** the armed user position, for hinting before the move */
+  armed: { fen: string; uci: string } | null
   phase: DrillPhase
   score: DrillScore
   pops: XpPop[]
@@ -60,6 +62,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
   const [highlights, setHighlights] = useState<Map<string, string> | undefined>()
   const [correctArrow, setCorrectArrow] = useState<string | null>(null)
   const [lastCorrect, setLastCorrect] = useState<{ fenBefore: string; uci: string } | null>(null)
+  const [armed, setArmed] = useState<{ fen: string; uci: string } | null>(null)
   const [walkFens, setWalkFens] = useState<string[]>([])
   const [phase, setPhase] = useState<DrillPhase>('starting')
   const [score, setScore] = useState<DrillScore>(freshScore)
@@ -114,6 +117,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
       return
     }
     shownAt.current = performance.now()
+    setArmed({ fen: chess.current.fen(), uci: exp.uci })
     setPhase('user')
   }, [tree, finishWalk])
 
@@ -188,6 +192,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
       const ms = performance.now() - shownAt.current
 
       if (uci === exp.uci) {
+        setArmed(null)
         setLastCorrect({ fenBefore: chess.current.fen(), uci })
         chess.current = trial
         playMoveSound(m)
@@ -213,6 +218,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
       setFen(trial.fen())
       setLastMove([m.from, m.to])
       setPhase('missed')
+      setArmed(null)
       walkHadMiss.current = true
       setScore((s) => scoreMiss(s))
       gradeFresh(exp.card, answerQuality(false, 0))
@@ -230,5 +236,5 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
     startWalkRef.current?.()
   }, [])
 
-  return { tree, fen, lastMove, highlights, correctArrow, walkFens, lastCorrect, phase, score, pops, onMove, keepGoing, userColor: color, target }
+  return { tree, fen, lastMove, highlights, correctArrow, walkFens, lastCorrect, armed, phase, score, pops, onMove, keepGoing, userColor: color, target }
 }
