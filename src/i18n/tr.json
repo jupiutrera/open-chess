@@ -533,7 +533,7 @@
     },
     "why": {
       "centerPawn": "Merkezi ele geçirir — alan, taşlara özgürlük demektir.",
-      "fianchetto": "Fianchetto — piskopos uzun diyagonalin sahibidir ve kralın evini korur.",
+      "fianchetto": "Fianchetto — fil uzun diyagonalin sahibidir ve kralın evini korur.",
       "develops": "{{piece}}'i geliştirir — arka sıradaki parçalar oyunu kontrol eder.",
       "castleQueen": "Şah güvenliği — şah saklanır ve kale oyuna katılır.",
       "castleKing": "Şah güvenliği — şah saklanır ve kale oyuna katılır.",
@@ -554,7 +554,9 @@
     "tree": "Ağaç",
     "treeShareHint": "Bu konumda insan oyunlarının payı",
     "treeTransposition": "Bu konum repertuvarınızın başka bir yerinde de oluşur",
-    "accuracyHint": "Bu varyanttaki toplam doğruluğun"
+    "accuracyHint": "Bu varyanttaki toplam doğruluğun",
+    "branchRemoved": "{{san}} dalı silindi",
+    "cutBranch": "{{san}} dalını kes"
   },
   "endgames": {
     "title": "Oyunsonları",
@@ -593,87 +595,108 @@
     "patterns": {
       "kqk": {
         "name": "Kraliçe eşi",
-        "idea": "Şahı vezirle aynı kutuya koyun, çek vermeden sıra sıra keserek. Son ağa ulaşmak için şahınızı yaklaştırın ve sondaki çıkmaza dikkat edin."
+        "idea": "Şahı vezirle aynı kutuya koyun, çek vermeden sıra sıra keserek. Son ağa ulaşmak için şahınızı yaklaştırın ve sondaki çıkmaza dikkat edin.",
+        "steps": "Vezirin sakin hamleleriyle rakip şahın çevresindeki kutuyu daraltın; şah çekmeyi sona saklayın.\nKendi şahınızı yaklaştırın: vezir tek başına mat yapamaz.\nRakip şah kenarda kıstırıldığında, vezir ve şahınız birlikte bütün kaçış karelerini kapatır.\nMat kenarda ya da köşede gelir. Son vuruşa kadar rakip şaha daima bir kare bırakın: pat kazancı çalar."
       },
       "krk": {
         "name": "Kale arkadaşı",
-        "idea": "Şahı kaleyle teker teker kesin. Şahlar karşı karşıya geldiğinde kale kontrolü, düşman şahını tekrar geri iter."
+        "idea": "Şahı kaleyle teker teker kesin. Şahlar karşı karşıya geldiğinde kale kontrolü, düşman şahını tekrar geri iter.",
+        "steps": "Rakip şahı kaleyle kesin: geçemeyeceği bütün bir yatayı ya da dikeyi kapatın.\nŞahınızı onunkinin karşısına getirin: sıkıştırma iki taşı da gerektirir.\nŞahlar karşı karşıya geldiğinde, kaleyle şah çekmek rakip şahı bir yatay geri iter.\nKenara kadar tekrarlayın, sonra kenar boyunca mat edin. Kale tek başına bitiremez: şahınız yakın olmalıdır."
       },
       "two-rooks": {
         "name": "İki kaleli merdiven arkadaşı",
-        "idea": "Kaleler sırayla hareket eder: biri çek verir, diğeri kaçış sırasını korur. Merdiveni kenara doğru tırmanın; kralın yardıma ihtiyacı yok."
+        "idea": "Kaleler sırayla hareket eder: biri çek verir, diğeri kaçış sırasını korur. Merdiveni kenara doğru tırmanın; kralın yardıma ihtiyacı yok.",
+        "steps": "Merdiven matı: bir kale şahı keser, diğeri şah çeker.\nHer şah çekiş, rakip şahı bir yatay daha kenara iter.\nKaleleri dönüşümlü kullanın: şah çeken kale hiç savunmaya muhtaç olmaz, çünkü diğeri onu korur.\nMat son yatayda olur. Şahınız yedek kulübesinden izleyebilir."
       },
       "back-rank": {
         "name": "Arka sıradaki dostum",
-        "idea": "Kendi piyonları tarafından duvarla çevrilmiş bir şahın kaçış karesi yoktur. Kalenin arka sıraya inmesi mattır; şahın hiç hamle yapmadığı durumlarda bunu arayın."
+        "idea": "Kendi piyonları tarafından duvarla çevrilmiş bir şahın kaçış karesi yoktur. Kalenin arka sıraya inmesi mattır; şahın hiç hamle yapmadığı durumlarda bunu arayın.",
+        "steps": "Rakip şah kendi piyonlarıyla kutu içine alınmıştır; kaçış karesi yoktur.\nBir kaleyi şah çekerek onun son yatayına getirin.\nBir taş araya girebilir ya da alabilirse, önce onu saptırın ya da ortadan kaldırın.\nHiçbir şey araya giremediğinde çekilen şah mattır."
       },
       "kbbk": {
         "name": "İki fil arkadaşı",
-        "idea": "Filler yan yana makas gibi çalışarak şahı köşeye doğru iterler. Kutuyu şahınız ve arkadaşınızın köşede olacağı şekilde küçültün; her köşe işe yarar."
+        "idea": "Filler yan yana makas gibi çalışarak şahı köşeye doğru iterler. Kutuyu şahınız ve arkadaşınızın köşede olacağı şekilde küçültün; her köşe işe yarar.",
+        "steps": "İki fil ancak köşede mat yapar: bütün teknik, şahı oraya sürmektir.\nFiller çift olarak çalışır: her biri diğerinin kontrol edemediği kaçış karelerini kapatır ve kutuyu hamle hamle daraltır.\nŞahınızı yaklaştırın: son ağ üç taşın da yakın olmasını ister.\nMat köşede gelir; filler sırayla şah çeker. Yalnızca en son adımda pat yapmamaya dikkat edin."
       },
       "kbnk": {
         "name": "Fil ve şövalye arkadaşı",
-        "idea": "En zor temel mat: Şahın, filinizin kontrol ettiği köşeye itilmesi gerekir. W manevrasıyla sürüyü takip edin; fil ve at sırayla kareleri keserken şahınız kaçışı engeller."
+        "idea": "En zor temel mat: Şahın, filinizin kontrol ettiği köşeye itilmesi gerekir. W manevrasıyla sürüyü takip edin; fil ve at sırayla kareleri keserken şahınız kaçışı engeller.",
+        "steps": "En zor temel mat: yalnızca filinizin rengindeki bir köşede işler; hedefi ezberleyin.\nBirinci aşama: üç taş tek bir ağ gibi çalışarak şahı kenara sürün.\nİkinci aşama: onu kenar boyunca doğru köşeye güdün; at, filin kontrol edemediği kareleri tam olarak kapatır.\nBitiş, at ve fil şahlarının sabit bir dizisidir. Sabırlı olun: kesinlik hızı yener ve elli hamleniz var."
       },
       "opposition": {
         "name": "Muhalefet",
-        "idea": "Şahlar yüz yüze, bir kare aralıklarla: Kim hareket etmek zorunda kalırsa rakibini kaybeder. Onu alın, düşman şahının etrafından dolaşın ve piyonunuza eve kadar eşlik edin."
+        "idea": "Şahlar yüz yüze, bir kare aralıklarla: Kim hareket etmek zorunda kalırsa rakibini kaybeder. Onu alın, düşman şahının etrafından dolaşın ve piyonunuza eve kadar eşlik edin.",
+        "steps": "Şahlar yan yana duramaz: geri adım atmak zorunda kalan zemin kaybeder.\nOpozisyonu alın: rakip şahın karşısına aranızda bir kare varken durun ve hamle onda olsun.\nBunu, rakip şahı piyonun yolundan uzaklaştırmak için kullanın.\nSonra piyona yukarı doğru eşlik edin: önce şah, arkada piyon."
       },
       "key-squares": {
         "name": "Anahtar kareler",
-        "idea": "Piyon hâlâ gerideyken, önündeki kareler oyunu belirler. Şahınızı anahtar kareye yerleştirin ve piyon vezir olacaktır."
+        "idea": "Piyon hâlâ gerideyken, önündeki kareler oyunu belirler. Şahınızı anahtar kareye yerleştirin ve piyon vezir olacaktır.",
+        "steps": "Piyon, sizin şahınız onun kilit karelerini — önündeki kareleri — kontrol ettiğinde terfi eder.\nŞahınızı piyonun önüne, ideal olarak altıncı yataya getirin.\nRakip şah yolu kapatırsa opozisyonu alın ve onu kenara itin.\nŞahınız önden yol gösterdiğinde piyon doğrudan ilerleyip terfi eder."
       },
       "triangulation": {
         "name": "Nirengi",
-        "idea": "Bazen tempoyu kaybetmeniz gerekir. Şahınız bir üçgende yürür ve aynı kareye döner; ancak bu artık rakibin hamlesidir ve yaptığı her hamle bir şey kaybeder."
+        "idea": "Bazen tempoyu kaybetmeniz gerekir. Şahınız bir üçgende yürür ve aynı kareye döner; ancak bu artık rakibin hamlesidir ve yaptığı her hamle bir şey kaybeder.",
+        "steps": "Bazen aynı konumda hamlenin onda olmasını istersiniz: bilinçli olarak bir tempo kaybetmelisiniz.\nÜçgen çizin: şahınız üç hamlelik küçük bir üçgen dolaşıp karesine döner ve sırayı ona verir.\nŞimdi rakip şah zemin vermek zorundadır: aynı konum, ama hamle yanlış tarafta.\nSonra kırılma gelir. Dikkat edin: ileri geri gezinmek tekrar beraberliğine yol açabilir."
       },
       "square-rule": {
         "name": "Kare kuralı",
-        "idea": "Piyonun karesini çizin: Eğer rakip şah içeri girebilirse piyon yakalanır, aksi halde serbest kalır. Herhangi bir şeyi taşımadan önce geometriyi sayın."
+        "idea": "Piyonun karesini çizin: Eğer rakip şah içeri girebilirse piyon yakalanır, aksi halde serbest kalır. Herhangi bir şeyi taşımadan önce geometriyi sayın.",
+        "steps": "Kareyi canlandırın: piyondan terfi karesine kadar ve aynı mesafe yanlara doğru.\nRakip şah bu karenin dışındaysa piyon yakalanamaz; sadece sürün.\nİçindeyse piyon avlanır; önce şahınız yardım etmelidir.\nKendinizi bağlamadan önce tam olarak sayın; kural asla yalan söylemez."
       },
       "breakthrough": {
         "name": "Piyon atılımı",
-        "idea": "Üçe karşı üç yine de kırılabilir: önce sağ piyonu feda edin, böylece düşman piyonları son piyonunuzun koşacağı hattan uzaklaşsın."
+        "idea": "Üçe karşı üç yine de kırılabilir: önce sağ piyonu feda edin, böylece düşman piyonları son piyonunuzun koşacağı hattan uzaklaşsın.",
+        "steps": "Bağlı üç piyon, üç piyonluk duvarı yıkabilir; ama ancak fedayla.\nÖnce adayı sürün: tam önünde düşman piyonu olmayan piyonu.\nNe alırlarsa alsınlar, başka bir piyon geri alır ve yol açılır; geçer piyon sprinte çıkar.\nKırılmadan sonra rakip şah neredeyse her zaman karenin dışında kalır: zamanlama her şeydir."
       },
       "outside-passer": {
         "name": "Dışarıdan geçen piyon",
-        "idea": "Aksiyonun uzağında geçen bir piyon bir tuzaktır. Düşman kralının gidip onu yakalaması gerekiyor; bu sırada kralınız diğer kanattaki her şeyi yer."
+        "idea": "Aksiyonun uzağında geçen bir piyon bir tuzaktır. Düşman kralının gidip onu yakalaması gerekiyor; bu sırada kralınız diğer kanattaki her şeyi yer.",
+        "steps": "Olaylardan uzaktaki bir geçer piyon yemdir; görevi dikkat dağıtmaktır.\nOnu sürün: rakip şah onu bütün tahta boyunca kovalamak zorunda kalır.\nRakip şah koşarken sizinki diğer kanattaki bütün piyonları yer.\nGeçer piyon bunu denerken ölebilir bile; kazandıran şey yarattığı mesafedir."
       },
       "lucena": {
         "name": "Lucena: köprü",
-        "idea": "Kalenin oyun sonundaki en önemli kazancı: bir köprü inşa ederek şahlardan kaçmak; kaleyi dördüncü sıraya taşımak, şahlar geldiğinde araya girmek ve piyon vezirleri."
+        "idea": "Kalenin oyun sonundaki en önemli kazancı: bir köprü inşa ederek şahlardan kaçmak; kaleyi dördüncü sıraya taşımak, şahlar geldiğinde araya girmek ve piyon vezirleri.",
+        "steps": "Kale oyun sonundaki en önemli kazanç: piyonunuz yedinci yataya ulaşır ve şahınız onun önüne sığınır.\nSorun şah çekişlerdir: hiçbir şey yapmazsanız rakip kale şahınızı sonsuza dek taciz eder.\nKöprü: kaleyi araya girmeye hazır biçimde dördüncü yataya getirin.\nŞahınızı sığınağından çıkarın; çekişler geldiğinde kaleyi araya koyun ve piyon terfi eder."
       },
       "philidor": {
         "name": "Philidor savunması",
-        "idea": "Kalenizi üçüncü sırada tutarsanız düşman şahı geçemez. Piyon kalenizin rütbesine ilerlediğinde, arkanıza geçin ve sonsuza kadar kontrol edin; beraberlik sizindir."
+        "idea": "Kalenizi üçüncü sırada tutarsanız düşman şahı geçemez. Piyon kalenizin rütbesine ilerlediğinde, arkanıza geçin ve sonsuza kadar kontrol edin; beraberlik sizindir.",
+        "steps": "Beraberlik yöntemi: kaleyi üçüncü yatayınıza koyarak rakip şahın ilerlemesini kesin.\nPiyonu sürmeden ilerleme kaydedemezler; bu yüzden kaleyi dikili tutup bekleyin.\nPiyon altıncıya adım attığı anda planı değiştirin: kale son yataya kadar gider.\nŞimdi arkadan sonsuza dek şah çekin; rakip şahın arka çekişlerden sığınağı yoktur ve beraberlik sizindir."
       },
       "vancura": {
         "name": "Vancura savunması",
-        "idea": "Bir kale piyonuna karşı kalenizle önden saldırın. Düşman şah piyonunun yanına saklandığında yandan kontrol edin; piyon asla huzur içinde ilerleyemez."
+        "idea": "Bir kale piyonuna karşı kalenizle önden saldırın. Düşman şah piyonunun yanına saklandığında yandan kontrol edin; piyon asla huzur içinde ilerleyemez.",
+        "steps": "Kale piyonuna karşı arkadan çekişler işe yaramaz; rakip şah uzak kanatta saklanır. Savunma yandan yapılır.\nPiyona yandan saldırın: kaleniz onu yataylar boyunca bağlar ya da baskı altında tutar.\nRakip kale pasif savunmaya bağlıdır ve pasif bir kale piyona ileriye doğru eşlik edemez.\nKalenizi yandan aktif, şahınızı menzilde tutun; baskı onlara bitişi asla organize ettirmez."
       },
       "cutoff": {
         "name": "Kralın kesilmesi",
-        "idea": "Düşman şahını piyondan ayıran kale savaşın yarısını kazanır. Kesimi koruyun, şahınız da yanında olacak şekilde piyonu ilerletin ve defans oyuncusu çok geç gelecektir."
+        "idea": "Düşman şahını piyondan ayıran kale savaşın yarısını kazanır. Kesimi koruyun, şahınız da yanında olacak şekilde piyonu ilerletin ve defans oyuncusu çok geç gelecektir.",
+        "steps": "Kale oyun sonları, rakip şahı piyondan keserek kazanılır.\nKalenizi rakip şah ile olayların arasındaki bir dikeye dikin; geçemeyeceği bir duvar olsun.\nHer ek yatay mesafe, savunmalarını bir hamle daha yavaşlatır.\nSonra piyona şahınızla yukarı doğru eşlik edin: rakip şah çok geç varır."
       },
       "bridge": {
         "name": "Bağlantılı yoldan geçenlere eşlik etme",
-        "idea": "Bağlantılı geçen piyonların bir korumaya değil, bir kalkana ihtiyacı vardır: onları yanlarındaki şahla birlikte ilerletin ve geldiklerinde şahları engellemek için kaleyi kullanın."
+        "idea": "Bağlantılı geçen piyonların bir korumaya değil, bir kalkana ihtiyacı vardır: onları yanlarındaki şahla birlikte ilerletin ve geldiklerinde şahları engellemek için kaleyi kullanın.",
+        "steps": "Bağlı iki piyonla girişim kazandırır; rakip kale ikisini birden durduramaz.\nPiyonları birlikte yukarı sürün, şahınız önden yürüsün.\nŞah çekişler geldiğinde piyonların kendisi sığınaktır; arkalarına geçin.\nBir piyon, diğerini terfi ettirmek için feda edilmek zorundaysa doğru değişim budur."
       },
       "wrong-bishop": {
         "name": "Yanlış fil",
-        "idea": "Fil köşe karesini kontrol etmediğinde, kale piyonu köşedeki şaha karşı vezir olamaz. Köşeye koşun ve sıkı oturun; bir puan düşse bile beraberlik olur."
+        "idea": "Fil köşe karesini kontrol etmediğinde, kale piyonu köşedeki şaha karşı vezir olamaz. Köşeye koşun ve sıkı oturun; bir puan düşse bile beraberlik olur.",
+        "steps": "Kale piyonu ile yanlış renkteki fil kazanamaz; fil terfi karesini asla kontrol etmez.\nBütün savunmanız köşedir: şahınızı oraya götürün ve orada kalın.\nRakip şah sizi pat yapmadan köşeden çıkaramaz; savunma dayanır.\nKaybeden tek fikir köşeyi terk etmektir. Başka hiçbir şey önemli değildir."
       },
       "opposite-bishops": {
         "name": "Zıt renkli filler",
-        "idea": "Zıt renkli filler harika bir dengeleyicidir: filiniz, onların asla saldıramayacağı filleri abluka altına alır. Piyonların yoluna yerleştirin ve çekilişe oturun."
+        "idea": "Zıt renkli filler harika bir dengeleyicidir: filiniz, onların asla saldıramayacağı filleri abluka altına alır. Piyonların yoluna yerleştirin ve çekilişe oturun.",
+        "steps": "Zıt renkli filler beraberliğe götürür çünkü filiniz, onların filinin asla saldıramayacağı karelerde bloke eder.\nFilinizi geçer piyonların önüne dikin; ellerindeki hiçbir şey onu yerinden edemez.\nPiyon fedaları bile bloğu kıramaz: rakip fil tamamen yanlış renge saldırır.\nPasif ama kesin kalın; dikkatsiz bir çapraz ve savunma çöker."
       },
       "q-vs-pawn": {
         "name": "Yedincide vezir vs piyon",
-        "idea": "Vezir olmaya bir adım kala bir piyon yine de kaybediyor: şahı şah ve lobutlarla zikzak çizerek yaklaştırın, şahı kendi piyonunun önüne zorlayın ve bu serbest tempoyu şahınızı daha da yakına getirmek için kullanın."
+        "idea": "Vezir olmaya bir adım kala bir piyon yine de kaybediyor: şahı şah ve lobutlarla zikzak çizerek yaklaştırın, şahı kendi piyonunun önüne zorlayın ve bu serbest tempoyu şahınızı daha da yakına getirmek için kullanın.",
+        "steps": "Yöntem: rakip şaha, kendi piyonunun önüne geçmek zorunda kalana dek şah çekin.\nBunu her yaptığında piyon terfi edemez; bu bedava hamleyi şahınızı bir adım yaklaştırmak için kullanın.\nDöngüyü tekrarlayın: çekişler bloğu zorlar, şahınız içeri yürür ve piyon alınır.\nKöşeye yakın kale ve fil piyonları, şahınız uzaktaysa beraberlik yapabilir; ama konum kazançsa bu yöntem asla başarısız olmaz."
       },
       "q-vs-rook": {
         "name": "Kraliçe vs kale",
-        "idea": "Kazandıran ama zorlu: Savunmacıyı kenara doğru itin, kalenin şahından uzaklaşmasını bekleyin ve çatalı hasat edin. Önce sabır; çatal gelecektir."
+        "idea": "Kazandıran ama zorlu: Savunmacıyı kenara doğru itin, kalenin şahından uzaklaşmasını bekleyin ve çatalı hasat edin. Önce sabır; çatal gelecektir.",
+        "steps": "Vezir kazanır; ama ancak kalenin şahını savunmasını kırarak.\nMerkezileşin: vezirinizin çekişleri ve bağlamaları kalenin durabileceği kareleri daraltır.\nAnahtar fikir zugzwang'dir: kaleyi şahından uzaklaşmaya zorlayın, sonra ikisine çatal yapın.\nAvlanmaya yardım etmesi için şahınızı yaklaştırın. Bu uzun ve kesin bir iştir; büyükustalar bile tahta başında başarısız olmuştur."
       }
     }
   },

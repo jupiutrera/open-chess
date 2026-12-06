@@ -10,6 +10,9 @@ import { ActionGrid, HintButton } from '../puzzles/PuzzleBoard'
 import { TrainerStatus } from '../puzzles/TrainerStatus'
 import { PATTERN_BY_ID, userRole, type EndgamePattern } from './patterns'
 import { useEndgameDrill, type XpPop } from './useEndgameDrill'
+import { endgameRowId } from './schedule'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { db } from '../../db/db'
 
 /** XP gains float up next to the counter and fade — every success pays visibly. */
 function XpPops({ pops }: { pops: XpPop[] }) {
@@ -35,6 +38,9 @@ export default function EndgameTrainer() {
 function Trainer({ pattern }: { pattern: EndgamePattern }) {
   const { t } = useTranslation()
   const drill = useEndgameDrill(pattern)
+  // priming the technique helps before the very first attempt; afterwards it is noise —
+  // the steps come back exactly when they are needed: at a failure
+  const row = useLiveQuery(() => db.endgames.get(endgameRowId(pattern.id, drill.userColor)), [pattern.id, drill.userColor])
   const defending = userRole(pattern) === 'defender'
   const holdGoal = pattern.goal === 'hold' ? pattern.hold ?? 0 : 0
 
@@ -101,6 +107,11 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
               <div className="mt-3">{status}</div>
               {drill.phase === 'failed' && (
                 <p className="pop mt-3 rounded-xl bg-accent/10 p-3 text-ui text-fg-2">{t(`endgames.patterns.${pattern.id}.idea`)}</p>
+              )}
+              {/* the technique, step by step: primed before the first card, recalled after every failure —
+                  muscle memory starts with knowing what you are even trying to do */}
+              {(drill.phase === 'failed' || ((row === undefined || row.reps === 0) && drill.cardNo <= 1 && (drill.phase === 'playing' || drill.phase === 'preparing'))) && (
+                <p className="pop mt-2 whitespace-pre-line rounded-xl border border-line p-3 text-sm text-fg-3">{t(`endgames.patterns.${pattern.id}.steps`)}</p>
               )}
             </div>
 

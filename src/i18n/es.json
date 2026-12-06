@@ -554,7 +554,9 @@
     "tree": "Árbol",
     "treeShareHint": "Proporción de partidas humanas en esta posición",
     "treeTransposition": "Esta posición también surge en otra parte de tu repertorio",
-    "accuracyHint": "Tu precisión histórica en esta línea"
+    "accuracyHint": "Tu precisión histórica en esta línea",
+    "branchRemoved": "Rama {{san}} eliminada",
+    "cutBranch": "Cortar la rama {{san}}"
   },
   "endgames": {
     "title": "Finales",
@@ -593,87 +595,108 @@
     "patterns": {
       "kqk": {
         "name": "Mate de la dama",
-        "idea": "Encierra al rey con la dama, cortándole filas sin dar jaque. Acerca a tu rey para la red final — y cuidado con el ahogado al terminar."
+        "idea": "Encierra al rey con la dama, cortándole filas sin dar jaque. Acerca a tu rey para la red final — y cuidado con el ahogado al terminar.",
+        "steps": "Reduce la caja alrededor del rey enemigo con movimientos tranquilos de dama; guarda los jaques para el final.\nAcerca tu propio rey: la dama no puede dar mate sola.\nCuando su rey quede atrapado en el borde, la dama y tu rey le quitarán juntos todas las casillas de escape.\nEl mate llega en el borde o en la esquina. Hasta el golpe final, deja siempre una casilla a su rey: el ahogado roba la victoria."
       },
       "krk": {
         "name": "Mate de la torre",
-        "idea": "Corta al rey con la torre, fila a fila. Cuando los reyes se enfrenten en oposición, un jaque de torre empuja al rey rival una fila más atrás."
+        "idea": "Corta al rey con la torre, fila a fila. Cuando los reyes se enfrenten en oposición, un jaque de torre empuja al rey rival una fila más atrás.",
+        "steps": "Corta al rey enemigo con la torre: una fila o columna entera que no pueda cruzar.\nAcerca tu rey hasta enfrentarlo: la reducción necesita ambas piezas.\nCuando los reyes se enfrenten, un jaque con la torre empuja a su rey una fila hacia atrás.\nRepite hasta el borde y luego da mate a lo largo de él. La torre sola no puede terminar: tu rey debe estar cerca."
       },
       "two-rooks": {
         "name": "Mate de la escalera",
-        "idea": "Las torres se turnan: una da jaque, la otra cubre la fila de escape. Sube la escalera hacia el borde — el rey apenas necesita ayudar."
+        "idea": "Las torres se turnan: una da jaque, la otra cubre la fila de escape. Sube la escalera hacia el borde — el rey apenas necesita ayudar.",
+        "steps": "El mate de la escalera: una torre corta al rey y la otra da jaque.\nCada jaque empuja a su rey una fila más cerca del borde.\nAlterna las torres: la que da jaque nunca necesita defensa, porque la otra la protege.\nEl mate ocurre en la última fila. Tu rey puede mirar desde el banquillo."
       },
       "back-rank": {
         "name": "Mate del pasillo",
-        "idea": "Un rey encerrado por sus propios peones no tiene casilla de escape. Una torre que aterriza en la última fila es mate — búscalo cuando el rey no se hizo luft."
+        "idea": "Un rey encerrado por sus propios peones no tiene casilla de escape. Una torre que aterriza en la última fila es mate — búscalo cuando el rey no se hizo luft.",
+        "steps": "Su rey está encerrado por sus propios peones: no tiene casilla de escape.\nLleva una torre a su última fila dando jaque.\nSi una pieza puede interponerse o capturar, desvíala o elimínala primero.\nCuando nada pueda interponerse, el jaque es mate."
       },
       "kbbk": {
         "name": "Mate de los dos alfiles",
-        "idea": "Los alfiles trabajan como tijeras, uno junto al otro, empujando al rey hacia una esquina. Encoge la caja con tu rey y da mate en la esquina — cualquiera vale."
+        "idea": "Los alfiles trabajan como tijeras, uno junto al otro, empujando al rey hacia una esquina. Encoge la caja con tu rey y da mate en la esquina — cualquiera vale.",
+        "steps": "Dos alfiles dan mate solo en una esquina: toda la técnica consiste en llevar al rey allí.\nLos alfiles trabajan en pareja: cada uno cubre las casillas de escape que el otro no puede, reduciendo la caja jugada a jugada.\nAcerca tu rey: la red final necesita las tres piezas cerca.\nEl mate llega en la esquina, con los alfiles dando jaques por turnos. Cuidado con el ahogado solo en el último paso."
       },
       "kbnk": {
         "name": "Mate de alfil y caballo",
-        "idea": "El mate básico más difícil: hay que llevar al rey a la esquina que controla tu alfil. Pastorea con la maniobra de la W — alfil y caballo se turnan cortando casillas mientras tu rey bloquea la huida."
+        "idea": "El mate básico más difícil: hay que llevar al rey a la esquina que controla tu alfil. Pastorea con la maniobra de la W — alfil y caballo se turnan cortando casillas mientras tu rey bloquea la huida.",
+        "steps": "El mate básico más difícil: solo funciona en una esquina del color de tu alfil; memoriza ese objetivo.\nPrimera fase: lleva al rey al borde con las tres piezas trabajando como una sola red.\nSegunda fase: condúcelo por el borde hacia la esquina correcta; el caballo cubre exactamente las casillas que el alfil no puede.\nEl final es una secuencia fija de jaques de caballo y alfil. Ten paciencia: la precisión supera a la velocidad, y tienes cincuenta jugadas."
       },
       "opposition": {
         "name": "La oposición",
-        "idea": "Reyes cara a cara, a una casilla: quien tiene que mover pierde la oposición. Tómala, rodea al rey rival y escolta a tu peón hasta coronar."
+        "idea": "Reyes cara a cara, a una casilla: quien tiene que mover pierde la oposición. Tómala, rodea al rey rival y escolta a tu peón hasta coronar.",
+        "steps": "Los reyes no pueden estar uno junto al otro: quien se ve obligado a retroceder pierde terreno.\nToma la oposición: colócate frente a su rey con una casilla entre ambos y que le toque mover a él.\nÚsala para apartar a su rey del camino del peón.\nLuego escolta al peón hacia arriba: primero el rey, el peón detrás."
       },
       "key-squares": {
         "name": "Casillas clave",
-        "idea": "Mientras el peón aún está atrás, las casillas delante de él deciden la partida. Planta a tu rey en una casilla clave y el peón coronará solo."
+        "idea": "Mientras el peón aún está atrás, las casillas delante de él deciden la partida. Planta a tu rey en una casilla clave y el peón coronará solo.",
+        "steps": "Un peón corona cuando tu rey controla sus casillas clave: las casillas que tiene delante.\nColoca tu rey por delante del peón, idealmente en la sexta fila.\nSi su rey bloquea el camino, toma la oposición y empújalo a un lado.\nCuando tu rey lidera desde el frente, el peón simplemente avanza hasta coronar."
       },
       "triangulation": {
         "name": "Triangulación",
-        "idea": "A veces hay que perder un tiempo. Tu rey dibuja un triángulo y vuelve a la misma casilla — pero ahora le toca al rival, y todas sus jugadas pierden algo."
+        "idea": "A veces hay que perder un tiempo. Tu rey dibuja un triángulo y vuelve a la misma casilla — pero ahora le toca al rival, y todas sus jugadas pierden algo.",
+        "steps": "A veces necesitas que sea su jugada en la misma posición: debes perder un tiempo a propósito.\nTriangula: tu rey recorre un pequeño triángulo de tres jugadas y vuelve a su casilla, entregándole el turno.\nSu rey ahora tiene que ceder terreno: misma posición, pero le toca mover al bando equivocado.\nEntonces llega la ruptura. Cuidado: ir y volver puede caer en las tablas por repetición."
       },
       "square-rule": {
         "name": "La regla del cuadrado",
-        "idea": "Dibuja el cuadrado del peón: si el rey rival puede entrar en él, el peón es atrapado — si no, corre libre. Cuenta la geometría antes de mover nada."
+        "idea": "Dibuja el cuadrado del peón: si el rey rival puede entrar en él, el peón es atrapado — si no, corre libre. Cuenta la geometría antes de mover nada.",
+        "steps": "Imagina el cuadrado: desde el peón hasta su casilla de coronación y la misma distancia hacia un lado.\nSi el rey enemigo está fuera de ese cuadrado, no puede atrapar al peón: simplemente empuja.\nSi está dentro, el peón será cazado: tu rey debe ayudar primero.\nCalcúlalo exactamente antes de comprometerte; la regla nunca miente."
       },
       "breakthrough": {
         "name": "Ruptura de peones",
-        "idea": "Tres contra tres aún pueden romper: sacrifica primero el peón correcto para que los peones rivales capturen lejos de la columna por la que correrá el tuyo."
+        "idea": "Tres contra tres aún pueden romper: sacrifica primero el peón correcto para que los peones rivales capturen lejos de la columna por la que correrá el tuyo.",
+        "steps": "Tres peones conectados pueden romper una muralla de tres, pero solo mediante sacrificio.\nEmpuja primero el candidato: el peón que no tiene enemigo directamente delante.\nCapturen lo que capturen, otro peón recaptura y se abre el camino: el peón pasado echa a correr.\nSu rey casi siempre queda fuera del cuadrado después de la ruptura: el momento lo es todo."
       },
       "outside-passer": {
         "name": "El peón pasado exterior",
-        "idea": "Un peón pasado lejos de la acción es un señuelo. El rey rival tiene que ir a atraparlo — mientras tu rey se come todo en el otro flanco."
+        "idea": "Un peón pasado lejos de la acción es un señuelo. El rey rival tiene que ir a atraparlo — mientras tu rey se come todo en el otro flanco.",
+        "steps": "Un peón pasado alejado de la acción es un señuelo: su trabajo es distraer.\nEmpújalo: su rey se verá obligado a perseguirlo por todo el tablero.\nMientras su rey corre, el tuyo se come todos los peones del otro flanco.\nEl peón pasado puede incluso morir en el intento: la distancia que creó es lo que gana."
       },
       "lucena": {
         "name": "Lucena: el puente",
-        "idea": "El final de torres ganador más importante: escapa de los jaques construyendo un puente — torre a la cuarta fila, interpónla cuando lleguen los jaques, y el peón corona."
+        "idea": "El final de torres ganador más importante: escapa de los jaques construyendo un puente — torre a la cuarta fila, interpónla cuando lleguen los jaques, y el peón corona.",
+        "steps": "El final de torres ganador más importante: tu peón llega a la séptima y tu rey se refugia delante de él.\nEl problema son los jaques: su torre hostigará a tu rey eternamente si no haces nada.\nEl puente: lleva tu torre a la cuarta fila, lista para interponerse.\nSaca a tu rey de su refugio; cuando lleguen los jaques, interpón la torre — y el peón corona."
       },
       "philidor": {
         "name": "Defensa Philidor",
-        "idea": "Mantén tu torre en la tercera fila y el rey rival no puede cruzar. Cuando el peón avance hasta la fila de tu torre, pásate detrás y da jaques eternos — las tablas son tuyas."
+        "idea": "Mantén tu torre en la tercera fila y el rey rival no puede cruzar. Cuando el peón avance hasta la fila de tu torre, pásate detrás y da jaques eternos — las tablas son tuyas.",
+        "steps": "El método de tablas: coloca tu torre en tu tercera fila, impidiendo que su rey avance.\nNo pueden progresar sin empujar el peón, así que simplemente espera con la torre plantada.\nEn el momento en que el peón llegue a la sexta, cambia de plan: torre hasta la última fila.\nAhora da jaques desde atrás, eternamente: su rey no tiene refugio contra los jaques por la retaguardia y las tablas son tuyas."
       },
       "vancura": {
         "name": "Defensa Vancura",
-        "idea": "Contra un peón de torre, atácalo de frente con tu torre. Cuando el rey rival se esconda junto a su peón, dale jaques por el lado — el peón nunca avanzará tranquilo."
+        "idea": "Contra un peón de torre, atácalo de frente con tu torre. Cuando el rey rival se esconda junto a su peón, dale jaques por el lado — el peón nunca avanzará tranquilo.",
+        "steps": "Contra un peón de torre, los jaques por la retaguardia fallan: su rey se esconde en el otro flanco. La defensa es lateral.\nAtaca el peón desde un lado: tu torre lo clava o lo presiona a lo largo de las filas.\nSu torre queda atada a defender pasivamente, y una torre pasiva no puede escoltar al peón hacia adelante.\nMantén tu torre activa lateralmente y tu rey dentro del alcance: la presión nunca les deja organizar el final."
       },
       "cutoff": {
         "name": "Cortar al rey",
-        "idea": "Una torre que aparta al rey rival del peón gana media batalla. Mantén el corte, avanza el peón con tu rey al lado, y el defensor llegará tarde."
+        "idea": "Una torre que aparta al rey rival del peón gana media batalla. Mantén el corte, avanza el peón con tu rey al lado, y el defensor llegará tarde.",
+        "steps": "Los finales de torres se ganan cortando al rey enemigo del peón.\nPlanta tu torre en una columna entre su rey y la acción: una muralla que no puede cruzar.\nCada fila de distancia extra hace que su defensa sea una jugada más lenta.\nLuego escolta al peón hacia arriba con tu rey: su rey sencillamente llega demasiado tarde."
       },
       "bridge": {
         "name": "Escoltar peones ligados",
-        "idea": "Los peones pasados ligados necesitan un escudo, no un guardaespaldas: avánzalos juntos con el rey al lado y usa la torre para interponerte a los jaques cuando lleguen."
+        "idea": "Los peones pasados ligados necesitan un escudo, no un guardaespaldas: avánzalos juntos con el rey al lado y usa la torre para interponerte a los jaques cuando lleguen.",
+        "steps": "Con dos peones conectados, la interferencia gana: su torre no puede detener ambos.\nEmpuja los peones juntos, con tu rey al frente.\nCuando lleguen los jaques, los propios peones son el refugio: ponte detrás de ellos.\nSi hay que sacrificar un peón para que el otro corone, ese es el cambio correcto."
       },
       "wrong-bishop": {
         "name": "El alfil equivocado",
-        "idea": "Un peón de torre no puede coronar contra un rey en la esquina cuando el alfil no controla la casilla de coronación. Corre a la esquina y aguanta — incluso con pieza de menos, son tablas."
+        "idea": "Un peón de torre no puede coronar contra un rey en la esquina cuando el alfil no controla la casilla de coronación. Corre a la esquina y aguanta — incluso con pieza de menos, son tablas.",
+        "steps": "Un peón de torre más un alfil del color equivocado no puede ganar: el alfil nunca controla la casilla de coronación.\nToda tu defensa es la esquina: lleva allí a tu rey y quédate.\nSu rey no puede expulsarte sin dejarte ahogado: la fortaleza aguanta.\nLa única idea perdedora es abandonar la esquina. Nada más importa."
       },
       "opposite-bishops": {
         "name": "Alfiles de distinto color",
-        "idea": "Los alfiles de distinto color son el gran igualador: tu alfil bloquea lo que el suyo nunca puede atacar. Plántalo en el camino de los peones y siéntate sobre las tablas."
+        "idea": "Los alfiles de distinto color son el gran igualador: tu alfil bloquea lo que el suyo nunca puede atacar. Plántalo en el camino de los peones y siéntate sobre las tablas.",
+        "steps": "Los alfiles de distinto color hacen tablas porque tu alfil bloquea en casillas que el suyo nunca puede atacar.\nPlanta tu alfil delante de los peones pasados: nada de lo que tienen puede desalojarlo.\nNi siquiera los sacrificios de peón pueden romper el bloqueo: su alfil ataca el color completamente equivocado.\nMantente pasivo pero preciso: una diagonal descuidada y la fortaleza cae."
       },
       "q-vs-pawn": {
         "name": "Dama contra peón en séptima",
-        "idea": "Un peón a un paso de coronar aún pierde: acerca la dama en zigzag con jaques y clavadas, fuerza al rey delante de su propio peón y usa ese tiempo gratis para acercar a tu rey."
+        "idea": "Un peón a un paso de coronar aún pierde: acerca la dama en zigzag con jaques y clavadas, fuerza al rey delante de su propio peón y usa ese tiempo gratis para acercar a tu rey.",
+        "steps": "El método: da jaques a su rey hasta obligarlo a situarse delante de su propio peón.\nCada vez que lo hace, el peón no puede coronar: usa esa jugada libre para acercar tu rey un paso.\nRepite el ciclo: los jaques fuerzan el bloqueo, tu rey marcha hacia dentro y acabas ganando el peón.\nLos peones de torre y de alfil cerca de la esquina pueden hacer tablas si tu rey está lejos; pero cuando la posición es ganadora, este método nunca falla."
       },
       "q-vs-rook": {
         "name": "Dama contra torre",
-        "idea": "Ganador pero delicado: empuja al defensor hacia el borde, espera a que la torre se separe de su rey y cosecha el ataque doble. Paciencia primero — el doble llegará."
+        "idea": "Ganador pero delicado: empuja al defensor hacia el borde, espera a que la torre se separe de su rey y cosecha el ataque doble. Paciencia primero — el doble llegará.",
+        "steps": "La dama gana, pero solo rompiendo la defensa que la torre hace de su rey.\nCentraliza: los jaques y clavadas de tu dama reducen las casillas en las que la torre puede situarse.\nLa idea clave es el zugzwang: obliga a la torre a separarse de su rey y luego ataca a rey y torre con una horquilla.\nAcerca tu rey para ayudar en la caza. Es un trabajo largo y preciso; incluso los grandes maestros han fallado sobre el tablero."
       }
     }
   },
