@@ -25,6 +25,31 @@ export type SoundKind =
 
 const KINDS: SoundKind[] = ['move', 'capture', 'check', 'castle', 'promote', 'end', 'win', 'lose', 'draw', 'correct', 'wrong', 'start', 'lowtime']
 
+/**
+ * WebKit (Safari and every iOS browser, Chrome included) hangs its whole web process inside
+ * decodeAudioData — verified empirically against synthetic WAV and MP3 alike, the page never
+ * returns. There is no way to detect the wedge from inside it, so WebKit never touches
+ * decodeAudioData at all: playback uses plain audio elements, and consumers of decoded buffers
+ * (video export) quietly get no audio there.
+ */
+export const IS_WEBKIT_AUDIO_BROKEN =
+  typeof navigator !== 'undefined' &&
+  (/iPad|iPhone|iPod/.test(navigator.userAgent) ||
+    (/AppleWebKit/.test(navigator.userAgent) && !/Chrome|Chromium|Edg|OPR|Firefox|Android/.test(navigator.userAgent)))
+
+const elements = new Map<string, HTMLAudioElement>()
+
+function element(key: string): HTMLAudioElement {
+  let el = elements.get(key)
+  if (!el) {
+    el = new Audio(`${import.meta.env.BASE_URL}sounds/${key}.mp3`)
+    el.preload = 'auto'
+    el.volume = 0.9
+    elements.set(key, el)
+  }
+  return el
+}
+
 let ctx: AudioContext | null = null
 const buffers = new Map<string, Promise<AudioBuffer | null>>()
 
@@ -55,6 +80,11 @@ function load(set: SoundSet, kind: SoundKind): Promise<AudioBuffer | null> {
   const key = `${set}/${kind}`
   let p = buffers.get(key)
   if (!p) {
+    if (IS_WEBKIT_AUDIO_BROKEN) {
+      p = Promise.resolve(null)
+      buffers.set(key, p)
+      return p
+    }
     const a = audio()
     p = !a
       ? Promise.resolve(null)
@@ -90,6 +120,10 @@ export function sanSound(san: string): SoundKind {
 
 /** Fetches and decodes a whole set ahead of time. */
 export function preloadSounds(set: SoundSet = useSettings.getState().soundSet) {
+  if (IS_WEBKIT_AUDIO_BROKEN) {
+    for (const k of KINDS) element(`${set}/${k}`)
+    return
+  }
   for (const k of KINDS) void load(set, k)
 }
 
@@ -99,6 +133,12 @@ export function play(kind: SoundKind) {
     void Haptics.impact({ style: kind === 'move' ? ImpactStyle.Light : ImpactStyle.Medium })
   }
   if (!s.sound) return
+  if (IS_WEBKIT_AUDIO_BROKEN) {
+    const el = element(`${s.soundSet}/${kind}`)
+    el.currentTime = 0
+    void el.play().catch(() => {})
+    return
+  }
   const a = audio()
   if (!a) return
   void load(s.soundSet, kind).then((buf) => {
