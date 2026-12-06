@@ -33,6 +33,7 @@ import { aboutReply, bestLineAt, explainPly, positionScore, type StoredReview } 
 import { playLine } from './line'
 import { NO_OVERLAY, overlayReducer, overlayView, type OverlayAction } from './overlay'
 import { ReviewActions, Summary } from './Summary'
+import { endgameHandoffs } from './endgameHandoff'
 import { Coach, coachSentence, describeWhy } from './Coach'
 import { moveNumberLabel } from './moveNumber'
 import { spokenSan } from '../../board/speech'
@@ -137,6 +138,11 @@ export default function Review() {
         (m) => KEY_QUALITIES.includes(m.quality) && (!game?.userColor || m.color === game.userColor || m.quality === 'blunder'),
       ),
     [review, game?.userColor],
+  )
+  // a trainable endgame technique the game slipped away in, deduplicated — the drill deep link
+  const endgameHandoffList = useMemo(
+    () => (parsed && review && game?.userColor ? endgameHandoffs(parsed.fens, review.curve, review.moves, game.userColor) : []),
+    [parsed, review, game?.userColor],
   )
 
   const exportPgn = () => {
@@ -451,6 +457,7 @@ export default function Review() {
               ply={at}
               onSelect={goto}
               keyMoments={keyMoments}
+              endgameHandoffs={endgameHandoffList}
               startFen={parsed.startFen}
               onExport={exportPgn}
               onReanalyze={reanalyze}

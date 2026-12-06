@@ -1,5 +1,7 @@
 import { useTranslation } from 'react-i18next'
-import { DownloadSimple, ArrowsClockwise, FilmStrip } from '@phosphor-icons/react'
+import { Link } from 'react-router-dom'
+import { DownloadSimple, ArrowsClockwise, FilmStrip, GraduationCap } from '@phosphor-icons/react'
+import type { EndgameHandoff } from './endgameHandoff'
 import { QualityIcon } from '../../board/QualityIcon'
 import type { GameRow } from '../../db/db'
 import { fmtDecimal } from '../../i18n/format'
@@ -24,12 +26,14 @@ export function Summary({
   ply,
   onSelect,
   keyMoments,
+  endgameHandoffs = [],
   startFen,
   onExport,
   onReanalyze,
   onVideo,
 }: {
   keyMoments: MoveReview[]
+  endgameHandoffs?: EndgameHandoff[]
   startFen: string
   onExport: () => void
   onReanalyze: () => void
@@ -151,6 +155,25 @@ export function Summary({
                     {t(`review.q.${m.quality}`)}
                   </span>
                 </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {endgameHandoffs.length > 0 && (
+        <div className="mt-4 border-t border-line pt-3">
+          <h2 className="mb-1.5 text-sm font-bold text-fg-3">{t('review.endgameHandoffTitle')}</h2>
+          <ul className="grid gap-1">
+            {endgameHandoffs.slice(0, 2).map((h) => (
+              <li key={h.patternId}>
+                <Link
+                  to={`/endgames/train/${h.patternId}`}
+                  className="flex w-full items-center gap-2 rounded-md border border-accent/40 bg-accent/10 px-3 py-2 text-left font-semibold text-accent hover:bg-accent/20"
+                >
+                  <GraduationCap size={20} weight="bold" className="shrink-0" />
+                  <span className="min-w-0 flex-1 truncate">{t(`endgames.patterns.${h.patternId}.name`)}</span>
+                  <span className="shrink-0 text-sm font-normal text-fg-2">{t('review.endgameHandoff')}</span>
+                </Link>
               </li>
             ))}
           </ul>
