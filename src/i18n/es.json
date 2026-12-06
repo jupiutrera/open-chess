@@ -491,6 +491,34 @@
       "sumWalks": "Recorridos",
       "keepGoing": "Seguir entrenando",
       "empty": "Añade primero líneas a tu repertorio desde el explorador."
+    },
+    "packs": {
+      "title": "Repertorios de inicio",
+      "blurb": "Un toque instala un conjunto completo de líneas — empieza a entrenar en segundos.",
+      "add": "Añadir",
+      "added_one": "{{count}} posición añadida",
+      "added_other": "{{count}} posiciones añadidas",
+      "lines_one": "{{count}} línea",
+      "lines_other": "{{count}} líneas",
+      "italianName": "Apertura Italiana",
+      "italianDesc": "Control clásico del centro y desarrollo rápido — la mejor primera apertura para entender.",
+      "londonName": "Sistema Londres",
+      "londonDesc": "Un esquema sólido contra casi todo — los mismos planes, cada partida.",
+      "caroName": "Caro-Kann",
+      "caroDesc": "Respuesta sólida al 1.e4 — planes claros, pocas trampas que memorizar.",
+      "nimzoName": "Nimzo y Gambito de Dama",
+      "nimzoDesc": "Lucha por el centro contra 1.d4 con desarrollo clásico sano."
+    },
+    "import": {
+      "btn": "Importar PGN",
+      "title": "Importar un repertorio",
+      "side": "Entrenar como",
+      "label": "Pega tu PGN",
+      "hint": "Cada partida pegada se convierte en una línea para entrenar; las variantes se ignoran.",
+      "go": "Importar líneas",
+      "done_one": "{{count}} línea importada",
+      "done_other": "{{count}} líneas importadas",
+      "none": "No se encontraron líneas jugables en ese PGN."
     }
   },
   "lessons": {

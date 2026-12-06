@@ -491,6 +491,34 @@
       "sumWalks": "Przejścia",
       "keepGoing": "Trenuj dalej",
       "empty": "Najpierw dodaj linie do repertuaru w eksploratorze."
+    },
+    "packs": {
+      "title": "Repertuary startowe",
+      "londonName": "System londyński",
+      "added_other": "{{count}} Dodano pozycji",
+      "added_one": "{{count}} Dodano <liczbę> pozycji",
+      "nimzoName": "Nimzo i gambit królowej",
+      "caroDesc": "Solidna odpowiedź na 1.e4 — jasne plany, kilka pułapek do zapamiętania.",
+      "londonDesc": "Solidna konfiguracja przeciwko niemal wszystkiemu — te same plany, w każdej grze.",
+      "lines_one": "{{count}} Linia",
+      "caroName": "Caro-Kann",
+      "italianName": "Włoska gra",
+      "italianDesc": "Klasyczne centralne sterowanie i szybki rozwój — najlepsze pierwsze otwarcie do zrozumienia.",
+      "add": "Dodać",
+      "blurb": "Jedno dotknięcie instaluje pełny zestaw linii — rozpocznij wiercenie w ciągu kilku sekund.",
+      "nimzoDesc": "Walcz o środek przeciwko 1.d4 z solidnym klasycznym rozwojem.",
+      "lines_other": "{{count}} linii"
+    },
+    "import": {
+      "none": "W tym PGN nie znaleziono żadnych linii, które można odtwarzać.",
+      "side": "Pociąg jako",
+      "hint": "Każda gra w paście staje się jedną linią do ćwiczenia; różnice są ignorowane.",
+      "done_other": "{{count}} Zaimportowano wierszy",
+      "go": "Importuj linie",
+      "btn": "Importuj PGN",
+      "done_one": "{{count}} Zaimportowano <liczbę> wierszy",
+      "label": "Wklej swój PGN",
+      "title": "Importuj repertuar"
     }
   },
   "lessons": {

@@ -491,6 +491,34 @@
       "sumWalks": "Walks",
       "keepGoing": "Keep drilling",
       "empty": "Add lines to your repertoire from the explorer first."
+    },
+    "packs": {
+      "title": "Starter repertoires",
+      "blurb": "One tap installs a full set of lines — start drilling in seconds.",
+      "add": "Add",
+      "added_one": "{{count}} position added",
+      "added_other": "{{count}} positions added",
+      "lines_one": "{{count}} line",
+      "lines_other": "{{count}} lines",
+      "italianName": "Italian Game",
+      "italianDesc": "Classic central control and fast development — the best first opening to understand.",
+      "londonName": "London System",
+      "londonDesc": "A solid setup against almost anything — same plans, every game.",
+      "caroName": "Caro-Kann",
+      "caroDesc": "Rock-solid answer to 1.e4 — clear plans, few traps to memorize.",
+      "nimzoName": "Nimzo & Queen's Gambit",
+      "nimzoDesc": "Fight for the centre against 1.d4 with sound classical development."
+    },
+    "import": {
+      "btn": "Import PGN",
+      "title": "Import a repertoire",
+      "side": "Train as",
+      "label": "Paste your PGN",
+      "hint": "Every game in the paste becomes one line to drill; variations are ignored.",
+      "go": "Import lines",
+      "done_one": "{{count}} line imported",
+      "done_other": "{{count}} lines imported",
+      "none": "No playable lines found in that PGN."
     }
   },
   "lessons": {

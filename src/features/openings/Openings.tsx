@@ -13,6 +13,7 @@ import { Panel, Segmented, Sheet, Skeleton, focusPageHeading, toast, useOnline }
 import { latestOpening, namedContinuations, searchOpenings, type Opening } from './openingsData'
 import { ExplorerError, cachedExplorer, fetchExplorer, type ExplorerDb, type ExplorerErrorKind, type ExplorerResult } from './explorerApi'
 import { addLine, removeLine } from './repertoire'
+import { StarterPacks, ImportPgnSheet } from './RepertoireContent'
 import { db, type RepertoireRow } from '../../db/db'
 import { fmtCompact } from '../../i18n/format'
 
@@ -293,6 +294,7 @@ function StatsTable({ stats, onPlay }: { stats: ExplorerResult; onPlay: (uci: st
 
 function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') => void }) {
   const { t } = useTranslation()
+  const [importOpen, setImportOpen] = useState(false)
   const rows = useLiveQuery(() => db.repertoire.filter((r) => !r.deleted).toArray(), [])
   const now = Date.now()
   const lines = useMemo(() => {
@@ -330,6 +332,11 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
           )
         })}
       </div>
+      <div className="mt-3">
+        <button className="btn w-full" onClick={() => setImportOpen(true)}>
+          {t('openings.import.btn')}
+        </button>
+      </div>
       {lines.length === 0 ? (
         <p className="mt-4 text-ui text-fg-2">{t('openings.emptyRepertoire')}</p>
       ) : (
@@ -351,6 +358,8 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
           ))}
         </ul>
       )}
+      <StarterPacks />
+      <ImportPgnSheet open={importOpen} onClose={() => setImportOpen(false)} />
     </div>
   )
 }

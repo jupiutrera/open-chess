@@ -491,6 +491,34 @@
       "sumWalks": "Turlar",
       "keepGoing": "Devam et",
       "empty": "Önce gezginden repertuvarına hatlar ekle."
+    },
+    "packs": {
+      "title": "Başlangıç ​​repertuarları",
+      "nimzoName": "Nimzo ve Vezir Gambiti",
+      "italianDesc": "Klasik merkezi kontrol ve hızlı geliştirme; anlaşılması gereken en iyi ilk açılış.",
+      "add": "Eklemek",
+      "londonDesc": "Neredeyse her şeye karşı sağlam bir kurulum; her oyunda aynı planlar.",
+      "caroDesc": "1.e4'e çok sağlam cevap — net planlar, ezberlenecek birkaç tuzak.",
+      "nimzoDesc": "Sağlam klasik gelişimle 1.d4'e karşı merkez için savaşın.",
+      "italianName": "İtalyan Oyunu",
+      "lines_other": "{{count}} satır",
+      "londonName": "Londra Sistemi",
+      "added_other": "{{count}} pozisyon eklendi",
+      "added_one": "{{count}} konumu eklendi",
+      "blurb": "Tek dokunuşla tüm hatlar kurulur; saniyeler içinde delmeye başlayın.",
+      "lines_one": "{{count}} satırı",
+      "caroName": "Caro-Kann"
+    },
+    "import": {
+      "btn": "PGN'yi içe aktar",
+      "none": "Bu PGN'de oynanabilir satır bulunamadı.",
+      "side": "Şu şekilde eğit:",
+      "title": "Bir repertuvarı içe aktar",
+      "go": "Hatları içe aktar",
+      "hint": "Macundaki her oyun, üzerinde çalışılacak bir satır haline gelir; varyasyonlar göz ardı edilir.",
+      "label": "PGN'nizi yapıştırın",
+      "done_other": "{{count}} satır içe aktarıldı",
+      "done_one": "{{count}} satır içe aktarıldı"
     }
   },
   "lessons": {

@@ -491,6 +491,34 @@
       "sumWalks": "Parcours",
       "keepGoing": "Continuer l’entraînement",
       "empty": "Ajoute d’abord des lignes à ton répertoire depuis l’explorateur."
+    },
+    "packs": {
+      "title": "Répertoires de départ",
+      "blurb": "Un tap installe un jeu complet de lignes — commencez à vous entraîner en quelques secondes.",
+      "add": "Ajouter",
+      "added_one": "{{count}} position ajoutée",
+      "added_other": "{{count}} positions ajoutées",
+      "lines_one": "{{count}} ligne",
+      "lines_other": "{{count}} lignes",
+      "italianName": "Partie italienne",
+      "italianDesc": "Contrôle classique du centre et développement rapide — la meilleure première ouverture à comprendre.",
+      "londonName": "Système de Londres",
+      "londonDesc": "Un schéma solide contre presque tout — les mêmes plans, à chaque partie.",
+      "caroName": "Caro-Kann",
+      "caroDesc": "Réponse très solide à 1.e4 — plans clairs, peu de pièges à mémoriser.",
+      "nimzoName": "Nimzo & Gambit Dame",
+      "nimzoDesc": "Battez-vous pour le centre contre 1.d4 avec un développement classique sain."
+    },
+    "import": {
+      "btn": "Importer un PGN",
+      "title": "Importer un répertoire",
+      "side": "Jouer comme",
+      "label": "Collez votre PGN",
+      "hint": "Chaque partie collée devient une ligne à travailler ; les variantes sont ignorées.",
+      "go": "Importer les lignes",
+      "done_one": "{{count}} ligne importée",
+      "done_other": "{{count}} lignes importées",
+      "none": "Aucune ligne jouable trouvée dans ce PGN."
     }
   },
   "lessons": {

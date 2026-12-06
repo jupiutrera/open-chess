@@ -491,6 +491,34 @@
       "sumWalks": "步行",
       "keepGoing": "继续钻探",
       "empty": "首先从资源管理器将台词添加到您的曲目中。"
+    },
+    "packs": {
+      "blurb": "一个水龙头即可安装全套管线 - 几秒钟内即可开始钻孔。",
+      "lines_one": "{{count}} <计数>行",
+      "italianDesc": "经典中控、快速开发——最好的入门了解。",
+      "added_other": "已添加{{count}} 个职位",
+      "caroName": "卡罗-卡恩",
+      "caroDesc": "1.e4 坚如磐石的答案——清晰的计划，很少的陷阱需要记住。",
+      "nimzoName": "尼姆佐和后弃兵",
+      "italianName": "意大利游戏",
+      "londonDesc": "几乎可以应对任何事情的可靠设置——每场比赛都采用相同的计划。",
+      "added_one": "已添加{{count}} 个位置",
+      "title": "入门曲目",
+      "nimzoDesc": "与 1.d4 争夺中心，并拥有良好的古典发展。",
+      "add": "添加",
+      "londonName": "伦敦体系",
+      "lines_other": "{{count}} 行"
+    },
+    "import": {
+      "title": "导入曲目",
+      "btn": "进口PGN",
+      "side": "训练为",
+      "label": "粘贴您的 PGN",
+      "hint": "粘贴中的每一场比赛都成为一条线来演练；变化被忽略。",
+      "done_one": "已导入{{count}} 行",
+      "none": "该 PGN 中未找到可播放的台词。",
+      "go": "进口线路",
+      "done_other": "导入{{count}} 行"
     }
   },
   "lessons": {

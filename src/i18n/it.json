@@ -491,6 +491,34 @@
       "sumWalks": "Percorsi",
       "keepGoing": "Continua ad allenarti",
       "empty": "Aggiungi prima delle linee al tuo repertorio dall’esploratore."
+    },
+    "packs": {
+      "title": "Repertori iniziali",
+      "blurb": "Un tap installa un set completo di linee — inizia ad allenarti in pochi secondi.",
+      "add": "Aggiungi",
+      "added_one": "{{count}} posizione aggiunta",
+      "added_other": "{{count}} posizioni aggiunte",
+      "lines_one": "{{count}} linea",
+      "lines_other": "{{count}} linee",
+      "italianName": "Partita italiana",
+      "italianDesc": "Controllo classico del centro e sviluppo rapido — la migliore prima apertura da capire.",
+      "londonName": "Sistema di Londra",
+      "londonDesc": "Uno schema solido contro quasi tutto — stessi piani, ogni partita.",
+      "caroName": "Caro-Kann",
+      "caroDesc": "Risposta solidissima a 1.e4 — piani chiari, poche trappole da memorizzare.",
+      "nimzoName": "Nimzo & Gambetto di Donna",
+      "nimzoDesc": "Lotta per il centro contro 1.d4 con sviluppo classico sano."
+    },
+    "import": {
+      "btn": "Importa PGN",
+      "title": "Importa un repertorio",
+      "side": "Allenati come",
+      "label": "Incolla il tuo PGN",
+      "hint": "Ogni partita incollata diventa una linea da allenare; le varianti sono ignorate.",
+      "go": "Importa linee",
+      "done_one": "{{count}} linea importata",
+      "done_other": "{{count}} linee importate",
+      "none": "Nessuna linea giocabile trovata in quel PGN."
     }
   },
   "lessons": {
