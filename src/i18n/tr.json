@@ -62,7 +62,8 @@
     "errorTitle": "Bir şeyler ters gitti",
     "errorBody": "Bu ekranda bir hata oluştu. Sayfayı yenilemek genellikle sorunu çözer; oyunlarınız ve ilerlemeniz kaydedilir.",
     "reload": "Yenile",
-    "level": "Seviye {{level}}"
+    "level": "Seviye {{level}}",
+    "levelUp": "Seviye atladın! Seviye {{level}}"
   },
   "home": {
     "greeting": "Bugün ne çalışıyoruz?",
@@ -499,7 +500,6 @@
       "keepGoing": "Devam et",
       "empty": "Önce gezginden repertuvarına hatlar ekle.",
       "hint": "İpucu",
-      "levelUp": "Seviye atladın! Seviye {{level}}",
       "sumLifetime": "Genel doğruluk",
       "oppDid": "Rakibin hamlesi: {{what}}"
     },

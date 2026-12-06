@@ -228,7 +228,7 @@ export default function DrillTrainer() {
                 </p>
                 {levelProgress(lifetimeXp).level > levelProgress(sessionStartXp.current ?? 0).level && (
                   <p className="pop mb-3 rounded-lg bg-accent/15 px-3 py-2 text-center text-base font-extrabold text-accent">
-                    {t('openings.drill.levelUp', { level: levelProgress(lifetimeXp).level })}
+                    {t('common.levelUp', { level: levelProgress(lifetimeXp).level })}
                   </p>
                 )}
                 <dl className="tabular mb-4 grid grid-cols-2 gap-x-4 gap-y-1 text-sm">

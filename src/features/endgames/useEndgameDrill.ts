@@ -4,7 +4,9 @@ import { fenTurn, parseUci, playUci } from '../../chess/util'
 import { play, playMoveSound } from '../../chess/sounds'
 import { sharedEngine } from '../../engine/engine'
 import { SETUP_DELAY } from '../puzzles/usePuzzle'
-import { xpAdd } from '../xp'
+import { xpAdd, levelOf } from '../xp'
+import { toast } from '../../ui/kit'
+import i18n from 'i18next'
 import { eloForRow, gradeEndgame, loadEndgameRow, sessionColor } from './schedule'
 import { engineValidate, generateValidated } from './validate'
 import type { EndgamePattern } from './patterns'
@@ -120,8 +122,11 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
       setPhase('success')
       const gained = xpForSuccess(elo, scoreRef.current.combo)
       pop(gained)
-      // endgame work feeds the same persistent levels as openings — XP is only ever added
-      void xpAdd(gained)
+      // endgame work feeds the same persistent levels as openings — XP is only ever added;
+      // a crossing is celebrated the moment it happens, endgame sessions never end formally
+      void xpAdd(gained).then((total) => {
+        if (levelOf(total) > levelOf(total - gained)) toast(i18n.t('common.levelUp', { level: levelOf(total) }), 'success')
+      })
       setScore((s) => {
         const combo = s.combo + 1
         return { ...s, combo, bestCombo: Math.max(s.bestCombo, combo), successes: s.successes + 1, xp: s.xp + gained }

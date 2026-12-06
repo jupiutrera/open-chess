@@ -62,7 +62,8 @@
     "errorTitle": "Un problème est survenu",
     "errorBody": "Cet écran a rencontré une erreur. Recharger règle généralement le problème ; vos parties et votre progression sont enregistrées.",
     "reload": "Recharger",
-    "level": "Niveau {{level}}"
+    "level": "Niveau {{level}}",
+    "levelUp": "Niveau supérieur ! Niveau {{level}}"
   },
   "home": {
     "greeting": "On s’entraîne à quoi aujourd’hui ?",
@@ -499,7 +500,6 @@
       "keepGoing": "Continuer l’entraînement",
       "empty": "Ajoute d’abord des lignes à ton répertoire depuis l’explorateur.",
       "hint": "Indice",
-      "levelUp": "Niveau supérieur ! Niveau {{level}}",
       "sumLifetime": "Précision globale",
       "oppDid": "Leur coup : {{what}}"
     },

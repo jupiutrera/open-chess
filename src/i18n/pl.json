@@ -62,7 +62,8 @@
     "errorTitle": "Coś poszło nie tak",
     "errorBody": "Na tym ekranie wystąpił błąd. Odświeżenie zwykle pomaga; partie i postępy są zapisane.",
     "reload": "Odśwież",
-    "level": "Poziom {{level}}"
+    "level": "Poziom {{level}}",
+    "levelUp": "Awans! Poziom {{level}}"
   },
   "home": {
     "greeting": "Co dziś trenujemy?",
@@ -499,7 +500,6 @@
       "keepGoing": "Trenuj dalej",
       "empty": "Najpierw dodaj linie do repertuaru w eksploratorze.",
       "hint": "Wskazówka",
-      "levelUp": "Awans! Poziom {{level}}",
       "sumLifetime": "Celność ogólna",
       "oppDid": "Jego ruch: {{what}}"
     },

@@ -62,7 +62,8 @@
     "errorTitle": "Algo ha ido mal",
     "errorBody": "Esta pantalla ha fallado. Recargar suele arreglarlo; tus partidas y tu progreso están guardados.",
     "reload": "Recargar",
-    "level": "Nivel {{level}}"
+    "level": "Nivel {{level}}",
+    "levelUp": "¡Subes de nivel! Nivel {{level}}"
   },
   "home": {
     "greeting": "¿Qué entrenamos hoy?",
@@ -499,7 +500,6 @@
       "keepGoing": "Seguir entrenando",
       "empty": "Añade primero líneas a tu repertorio desde el explorador.",
       "hint": "Pista",
-      "levelUp": "¡Subes de nivel! Nivel {{level}}",
       "sumLifetime": "Precisión total",
       "oppDid": "Su jugada: {{what}}"
     },

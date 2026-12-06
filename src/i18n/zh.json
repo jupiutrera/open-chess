@@ -62,7 +62,8 @@
     "errorTitle": "出了点问题",
     "errorBody": "此页面出现错误。重新加载通常可以解决；你的对局和进度都已保存。",
     "reload": "重新加载",
-    "level": "等级 {{level}}"
+    "level": "等级 {{level}}",
+    "levelUp": "升级！达到 {{level}} 级"
   },
   "home": {
     "greeting": "今天练什么？",
@@ -499,7 +500,6 @@
       "keepGoing": "继续钻探",
       "empty": "首先从资源管理器将台词添加到您的曲目中。",
       "hint": "暗示",
-      "levelUp": "升级！达到 {{level}} 级",
       "sumLifetime": "累计准确率",
       "oppDid": "对手的这步棋：{{what}}"
     },

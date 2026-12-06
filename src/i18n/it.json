@@ -62,7 +62,8 @@
     "errorTitle": "Qualcosa è andato storto",
     "errorBody": "Questa schermata ha avuto un errore. Ricaricare di solito risolve; le tue partite e i tuoi progressi sono salvati.",
     "reload": "Ricarica",
-    "level": "Livello {{level}}"
+    "level": "Livello {{level}}",
+    "levelUp": "Livello superiore! Livello {{level}}"
   },
   "home": {
     "greeting": "Cosa alleniamo oggi?",
@@ -499,7 +500,6 @@
       "keepGoing": "Continua ad allenarti",
       "empty": "Aggiungi prima delle linee al tuo repertorio dall’esploratore.",
       "hint": "Suggerimento",
-      "levelUp": "Livello superiore! Livello {{level}}",
       "sumLifetime": "Precisione totale",
       "oppDid": "La loro mossa: {{what}}"
     },
