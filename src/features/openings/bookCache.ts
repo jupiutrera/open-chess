@@ -17,12 +17,22 @@ export function bookMoves(epdKey: string): Record<string, number> | null {
   return mem.get(epdKey) ?? null
 }
 
-/** Loads every cached row into memory once per session. */
+/** Loads every cached row into memory once per session, then the bundled offline snapshot. */
 export async function warmBook(): Promise<void> {
   if (warmed) return
   warmed = true
   const rows = await db.book.toArray()
   for (const r of rows) mem.set(r.id, r.moves)
+  // the snapshot is the floor, never overriding fresher fetched data
+  try {
+    const res = await fetch(`${import.meta.env.BASE_URL}data/book-snapshot.json`)
+    if (res.ok) {
+      const snap = (await res.json()) as Record<string, Record<string, number>>
+      for (const [k, v] of Object.entries(snap)) if (!mem.has(k)) mem.set(k, v)
+    }
+  } catch {
+    // offline without a bundled snapshot: repertoire-count weighting already covers the drill
+  }
 }
 
 interface MastersReply {

@@ -11,11 +11,11 @@ async function clickSquare(page: Page, sq: string, orientation: 'white' | 'black
   await page.mouse.click(box.x + size * (col + 0.5), box.y + size * (row + 0.5))
 }
 
-async function move(page: Page, from: string, to: string) {
+async function move(page: Page, from: string, to: string, orientation: 'white' | 'black' = 'white') {
   // chessground needs its selection cycle between the two clicks; instant clicks lose the move
-  await clickSquare(page, from)
+  await clickSquare(page, from, orientation)
   await page.waitForTimeout(150)
-  await clickSquare(page, to)
+  await clickSquare(page, to, orientation)
   await page.waitForTimeout(100)
 }
 
@@ -85,7 +85,7 @@ async function awaitUserTurn(page: Page) {
 }
 
 
-test('drill: correct moves score XP, a miss replays the line, clean walks finish the session', async ({ page }) => {
+test('drill @mobile: correct moves score XP, a miss replays the line, clean walks finish the session', async ({ page }) => {
   const rows = cardsFor('e4 e5 Nf3 Nc6 Bc4', 'w')
   await page.goto('/#/openings/trainer/w')
   await expect(page.locator('cg-board')).toBeVisible()
@@ -123,4 +123,27 @@ test('drill: correct moves score XP, a miss replays the line, clean walks finish
   }
   await expect(page.getByText(/session complete/i)).toBeVisible({ timeout: 15_000 })
   await expect(page.getByText(/keep drilling/i)).toBeVisible()
+})
+
+test('drill as black: the opponent moves first, then the user recalls', async ({ page }) => {
+  // a caro-kann line: black answers 1.e4 with c6 and recaptures on e4
+  const rows = cardsFor('e4 c6 d4 d5 Nc3 dxe4 Nxe4 Bf5', 'b')
+  await page.goto('/#/openings/trainer/b')
+  await expect(page.locator('cg-board')).toBeVisible()
+  await seed(page, 'repertoire', rows)
+  await page.reload()
+  await expect(page.locator('cg-board')).toBeVisible()
+
+  // white opens e4 by itself, then black is asked: c6
+  await awaitUserTurn(page)
+  await move(page, 'c7', 'c6', 'black')
+  await expect(page.getByText(/[1-9]\d* XP/).first()).toBeVisible({ timeout: 5000 })
+  await awaitUserTurn(page)
+  await move(page, 'd7', 'd5', 'black')
+  await awaitUserTurn(page)
+  await move(page, 'd5', 'e4', 'black')
+  await awaitUserTurn(page)
+  await move(page, 'c8', 'f5', 'black')
+  // a clean walk must register
+  await expect(page.getByText(/1 of \d+ clean walks/)).toBeVisible({ timeout: 8000 })
 })
