@@ -273,7 +273,12 @@
       "allowsPin": "It allows {{san}}, pinning {{pinned}} to {{behind}}.",
       "missedPin": "{{san}} would have pinned {{pinned}} to {{behind}}.",
       "trapped": "After {{san}}, {{piece}} has no safe square left.",
-      "losingTrade": "The trade leads to an ending that is no longer winning."
+      "losingTrade": "The trade leads to an ending that is no longer winning.",
+      "exposesKing": "It strips the pawn cover in front of the king — attacks on it will land much faster now.",
+      "weakensPawns": {
+        "isolated": "It leaves the pawn on {{square}} isolated — no other pawn can defend it anymore.",
+        "doubled": "It doubles the pawns on {{square}} — they can no longer defend each other."
+      }
     },
     "pieceOn": {
       "p": "the pawn on {{square}}",

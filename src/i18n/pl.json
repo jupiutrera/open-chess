@@ -273,7 +273,12 @@
       "allowsPin": "Dopuszcza {{san}} i związanie {{pinned}} z {{behind}}.",
       "missedPin": "{{san}} związałoby {{pinned}} z {{behind}}.",
       "trapped": "Po {{san}} {{piece}} nie ma już bezpiecznego pola.",
-      "losingTrade": "Wymiana prowadzi do końcówki, która nie jest już wygrana."
+      "losingTrade": "Wymiana prowadzi do końcówki, która nie jest już wygrana.",
+      "exposesKing": "Pozbawia króla osłony pionkowej — ataki będą teraz trafiać znacznie szybciej.",
+      "weakensPawns": {
+        "isolated": "Zostawia pionka na {{square}} izolowanego — żaden inny pionek nie może go już bronić.",
+        "doubled": "Podwaja pionki na {{square}} — nie mogą się już nawzajem bronić."
+      }
     },
     "pieceOn": {
       "p": "pion na {{square}}",

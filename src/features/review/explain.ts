@@ -3,7 +3,7 @@ import type { Score } from '../../engine/engine'
 import type { GameRow } from '../../db/db'
 import type { THEMES } from '../puzzles/puzzlesData'
 import { playUci } from '../../chess/util'
-import { backRankMate, forkAfter, pinAfter, trappedAfter, tradeIntoEndgame, type Target } from '../../chess/tactics'
+import { backRankMate, forkAfter, isEndgame, pinAfter, shelterLoss, structureDamage, trappedAfter, tradeIntoEndgame, type Target } from '../../chess/tactics'
 import { BAD_QUALITIES, isSacrifice, scoreFromWin, winPercent, type MoveReview } from './classify'
 
 export type Explanation =
@@ -15,6 +15,8 @@ export type Explanation =
   | { key: 'allowsPin' | 'missedPin'; san: string; pinned: Target; behind: Target }
   | { key: 'trapped'; san: string; piece: Target }
   | { key: 'losingTrade' }
+  | { key: 'exposesKing' }
+  | { key: 'weakensPawns'; kind: 'isolated' | 'doubled'; square: string }
 
 export type Theme = (typeof THEMES)[number]
 
@@ -96,6 +98,12 @@ export function explainMove(move: MoveReview, fenBefore: string, before?: Score,
     const pin = pinAfter(fenBefore, move.bestUci)
     if (pin) return { key: 'missedPin', san: move.bestSan, ...pin }
   }
+
+  // no tactical reason found: the loss is probably positional — name the structural damage.
+  // king exposure stops mattering once few attackers remain, so endgames are exempt.
+  if (!isEndgame(new Chess(fenBefore)) && shelterLoss(fenBefore, move.uci)) return { key: 'exposesKing' }
+  const damage = structureDamage(fenBefore, move.uci)
+  if (damage) return { key: 'weakensPawns', ...damage }
   return null
 }
 
@@ -113,7 +121,7 @@ export function aboutReply(e: Explanation): boolean {
 }
 
 /** The puzzle theme an explanation belongs to, for training what went wrong. */
-export function explanationTheme(e: Explanation): Theme {
+export function explanationTheme(e: Explanation): Theme | null {
   switch (e.key) {
     case 'allowsMate':
     case 'missedMate':
@@ -132,5 +140,10 @@ export function explanationTheme(e: Explanation): Theme {
       return 'trappedPiece'
     case 'losingTrade':
       return 'endgame'
+    case 'exposesKing':
+      return 'exposedKing'
+    // pawn-structure damage has no puzzle theme to train it with
+    case 'weakensPawns':
+      return null
   }
 }

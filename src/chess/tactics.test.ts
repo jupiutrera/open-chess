@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { backRankMate, forkAfter, pinAfter, trappedAfter, tradeIntoEndgame } from './tactics'
+import { backRankMate, forkAfter, pinAfter, trappedAfter, tradeIntoEndgame , shelterLoss, structureDamage } from './tactics'
 
 describe('forkAfter', () => {
   it('finds a knight hitting king and rook', () => {
@@ -55,6 +55,43 @@ describe('trappedAfter', () => {
   })
   it('is not trapped when it can take its way out', () => {
     expect(trappedAfter('r3k3/Bp6/8/8/8/8/8/4K3 b - - 0 1', 'b7b6')).toBeNull()
+  })
+})
+
+describe('structureDamage', () => {
+  it('spots pawns doubled by a capture', () => {
+    // bxc3 stacks the b-pawn onto the c-file, next to the c2 pawn
+    const r = structureDamage('q3k3/8/8/8/8/2n5/1PPP4/4K2Q w - - 0 1', 'b2c3')
+    expect(r?.kind).toBe('doubled')
+    expect(r?.square[0]).toBe('c')
+  })
+  it('spots a pawn left isolated', () => {
+    // dxe3 strands the c2 pawn with no neighbor
+    const r = structureDamage('q3k3/8/8/8/8/4p3/2PP4/4K2Q w - - 0 1', 'd2e3')
+    expect(r?.kind).toBe('isolated')
+  })
+  it('stays silent on a healthy center push', () => {
+    expect(structureDamage('rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1', 'e2e4')).toBeNull()
+  })
+  it('does not count a pawn advancing while already isolated as new damage', () => {
+    // the a-pawn is isolated already; pushing it changes nothing
+    expect(structureDamage('q3k3/8/8/8/8/8/P7/4K2Q w - - 0 1', 'a2a4')).toBeNull()
+  })
+})
+
+describe('shelterLoss', () => {
+  it('fires when a shelter pawn storms forward', () => {
+    expect(shelterLoss('r3k2q/8/8/8/8/8/5PPP/R4QK1 w - - 0 1', 'g2g4')).toBe(true)
+  })
+  it('does not fire on a modest one-step push', () => {
+    expect(shelterLoss('r3k2q/8/8/8/8/8/5PPP/R4QK1 w - - 0 1', 'h2h3')).toBe(false)
+  })
+  it('does not fire on castling', () => {
+    expect(shelterLoss('r3k2q/8/8/8/8/8/5PPP/4K2R w K - 0 1', 'e1g1')).toBe(false)
+  })
+  it('fires when an advanced shelter pawn captures out of the cover zone', () => {
+    // fxg4: the f3 pawn leaves the two ranks in front of the king for good
+    expect(shelterLoss('r3k2q/8/8/8/6n1/5P2/6PP/R4QK1 w - - 0 1', 'f3g4')).toBe(true)
   })
 })
 

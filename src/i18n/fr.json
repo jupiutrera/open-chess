@@ -273,7 +273,12 @@
       "allowsPin": "Elle permet {{san}}, qui cloue {{pinned}} devant {{behind}}.",
       "missedPin": "{{san}} clouait {{pinned}} devant {{behind}}.",
       "trapped": "Après {{san}}, {{piece}} n’a plus de case sûre.",
-      "losingTrade": "L’échange mène à une finale qui n’est plus gagnante."
+      "losingTrade": "L’échange mène à une finale qui n’est plus gagnante.",
+      "exposesKing": "Dégarnit la couverture de pions devant le roi — les attaques passeront bien plus vite.",
+      "weakensPawns": {
+        "isolated": "Laisse le pion en {{square}} isolé — aucun autre pion ne peut plus le défendre.",
+        "doubled": "Double les pions en {{square}} — ils ne peuvent plus se défendre l’un l’autre."
+      }
     },
     "pieceOn": {
       "p": "le pion en {{square}}",

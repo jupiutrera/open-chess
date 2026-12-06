@@ -273,7 +273,12 @@
       "allowsPin": "{{san}} hamlesine izin veriyor, {{pinned}} taşını {{behind}} önünde açmaza alıyor.",
       "missedPin": "{{san}} {{pinned}} taşını {{behind}} önünde açmaza alırdı.",
       "trapped": "{{san}} sonrası, {{piece}} taşının güvenli karesi kalmıyor.",
-      "losingTrade": "Değişim artık kazançlı olmayan bir oyun sonuna yol açıyor."
+      "losingTrade": "Değişim artık kazançlı olmayan bir oyun sonuna yol açıyor.",
+      "exposesKing": "Şahın önündeki piyon örtüsünü kaldırır — saldırılar artık çok daha hızlı gelir.",
+      "weakensPawns": {
+        "isolated": "{{square}} karesindeki piyonu yalnız bırakır — onu savunabilecek başka piyon kalmaz.",
+        "doubled": "{{square}} karesinde piyonları katlar — artık birbirlerini savunamazlar."
+      }
     },
     "pieceOn": {
       "p": "{{square}} karesindeki piyon",

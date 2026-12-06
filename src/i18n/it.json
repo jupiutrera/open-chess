@@ -273,7 +273,12 @@
       "allowsPin": "Concede {{san}}, che inchioda {{pinned}} (dietro c’è {{behind}}).",
       "missedPin": "{{san}} inchiodava {{pinned}} (dietro c’era {{behind}}).",
       "trapped": "Dopo {{san}}, {{piece}} resta senza case sicure.",
-      "losingTrade": "Il cambio porta a un finale che non è più vinto."
+      "losingTrade": "Il cambio porta a un finale che non è più vinto.",
+      "exposesKing": "Toglie la copertura di pedoni davanti al re — gli attacchi arriveranno molto più in fretta.",
+      "weakensPawns": {
+        "isolated": "Lascia il pedone in {{square}} isolato — nessun altro pedone può più difenderlo.",
+        "doubled": "Raddoppia i pedoni in {{square}} — non possono più difendersi a vicenda."
+      }
     },
     "pieceOn": {
       "p": "il pedone in {{square}}",

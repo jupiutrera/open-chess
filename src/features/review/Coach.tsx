@@ -100,5 +100,9 @@ export function describeWhy(why: Explanation, t: TFunction, lang: string): strin
       return t('review.why.trapped', { san: why.san, piece: on(why.piece) })
     case 'losingTrade':
       return t('review.why.losingTrade')
+    case 'exposesKing':
+      return t('review.why.exposesKing')
+    case 'weakensPawns':
+      return t(`review.why.weakensPawns.${why.kind}`, { square: why.square })
   }
 }

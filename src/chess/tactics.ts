@@ -166,6 +166,73 @@ export function isEndgame(c: Chess): boolean {
   return material('w') <= limit && material('b') <= limit
 }
 
+/**
+ * Pawn-structure defects for `color`: isolated pawns (no friendly pawn on either neighboring file)
+ * and doubled pawns (two or more on one file — every pawn past the first is dead weight).
+ */
+export function pawnDefects(c: Chess, color: Color): { isolated: Square[]; doubled: Square[] } {
+  const byFile = new Map<number, Square[]>()
+  for (const p of piecesOf(c, color)) {
+    if (p.piece !== 'p') continue
+    const f = FILES.indexOf(p.square[0])
+    byFile.set(f, [...(byFile.get(f) ?? []), p.square])
+  }
+  const isolated: Square[] = []
+  const doubled: Square[] = []
+  for (const [f, squares] of byFile) {
+    if (squares.length > 1) doubled.push(...squares.slice(1))
+    const neighbors = (byFile.get(f - 1)?.length ?? 0) + (byFile.get(f + 1)?.length ?? 0)
+    if (!neighbors) isolated.push(...squares)
+  }
+  return { isolated, doubled }
+}
+
+/**
+ * The pawn-structure defect `uci` creates for the mover, if any: more isolated or doubled
+ * pawns after the move than before. Counts, not squares — a pawn that advances while staying
+ * isolated is the same weakness, not a new one.
+ */
+export function structureDamage(fen: string, uci: string): { kind: 'isolated' | 'doubled'; square: Square } | null {
+  const before = new Chess(fen)
+  const color = before.turn()
+  const b = pawnDefects(before, color)
+  if (!playUci(before, uci)) return null
+  const a = pawnDefects(before, color)
+  for (const kind of ['isolated', 'doubled'] as const) {
+    if (a[kind].length > b[kind].length) {
+      const fresh = a[kind].find((sq) => !b[kind].includes(sq)) ?? a[kind][0]
+      return { kind, square: fresh }
+    }
+  }
+  return null
+}
+
+/** Pawns shielding `color`'s king: friendly pawns on the two ranks in front of it, its file and the neighbors'. */
+export function shelterCount(c: Chess, color: Color): number {
+  const king = piecesOf(c, color).find((p) => p.piece === 'k')
+  if (!king) return 0
+  const kf = FILES.indexOf(king.square[0])
+  const kr = Number(king.square[1])
+  const dir = color === 'w' ? 1 : -1
+  let n = 0
+  for (const p of piecesOf(c, color)) {
+    if (p.piece !== 'p') continue
+    const df = Math.abs(FILES.indexOf(p.square[0]) - kf)
+    const dr = (Number(p.square[1]) - kr) * dir
+    if (df <= 1 && (dr === 1 || dr === 2)) n++
+  }
+  return n
+}
+
+/** `uci` strips pawn cover from the mover's own king: fewer shelter pawns after it than before. */
+export function shelterLoss(fen: string, uci: string): boolean {
+  const c = new Chess(fen)
+  const color = c.turn()
+  const before = shelterCount(c, color)
+  if (!playUci(c, uci)) return false
+  return shelterCount(c, color) < before
+}
+
 /** `uci` captures and the reply `reply` takes back on the same square, leaving an endgame. */
 export function tradeIntoEndgame(fen: string, uci: string, reply: string | undefined): boolean {
   const c = new Chess(fen)

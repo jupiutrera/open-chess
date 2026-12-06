@@ -273,7 +273,12 @@
       "allowsPin": "让对方走 {{san}}，把{{pinned}}牵制在{{behind}}前面。",
       "missedPin": "{{san}} 可以把{{pinned}}牵制在{{behind}}前面。",
       "trapped": "对方走 {{san}} 后，{{piece}}已无安全格可去。",
-      "losingTrade": "这次兑换进入的残局已经赢不了了。"
+      "losingTrade": "这次兑换进入的残局已经赢不了了。",
+      "exposesKing": "削弱了王前兵阵的掩护——对方的攻击将会更快到来。",
+      "weakensPawns": {
+        "isolated": "{{square}}格的兵成了孤兵——再也没有兵能保护它。",
+        "doubled": "{{square}}格一线出现叠兵——它们无法再互相保护。"
+      }
     },
     "pieceOn": {
       "p": "{{square}} 的兵",

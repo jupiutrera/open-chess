@@ -273,7 +273,12 @@
       "allowsPin": "{{san}}を許し、{{pinned}}が{{behind}}の前でピンされます。",
       "missedPin": "{{san}}で{{pinned}}を{{behind}}の前にピンできました。",
       "trapped": "{{san}}の後、{{piece}}に安全なマスがなくなります。",
-      "losingTrade": "この交換で、もう勝てない終盤に入ります。"
+      "losingTrade": "この交換で、もう勝てない終盤に入ります。",
+      "exposesKing": "キング前方のポーンの覆いを失います——攻撃がはるかに速く届くようになります。",
+      "weakensPawns": {
+        "isolated": "{{square}}のポーンが孤立します——もう他のポーンでは守れません。",
+        "doubled": "{{square}}でポーンが重なります——互いに守り合えなくなります。"
+      }
     },
     "pieceOn": {
       "p": "{{square}}のポーン",

@@ -273,7 +273,12 @@
       "allowsPin": "Permite {{san}}, que clava {{pinned}} contra {{behind}}.",
       "missedPin": "{{san}} clavaba {{pinned}} contra {{behind}}.",
       "trapped": "Tras {{san}}, {{piece}} se queda sin casillas seguras.",
-      "losingTrade": "El cambio lleva a un final que ya no está ganado."
+      "losingTrade": "El cambio lleva a un final que ya no está ganado.",
+      "exposesKing": "Deja al rey sin su cobertura de peones — los ataques llegarán mucho más rápido.",
+      "weakensPawns": {
+        "isolated": "Deja el peón de {{square}} aislado — ningún otro peón puede defenderlo ya.",
+        "doubled": "Dobla los peones en {{square}} — ya no pueden defenderse entre sí."
+      }
     },
     "pieceOn": {
       "p": "el peón de {{square}}",

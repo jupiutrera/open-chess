@@ -12,6 +12,32 @@ const mv = (over: Partial<MoveReview>): MoveReview => ({
   ply: 1, san: 'x', uci: 'a2a3', color: 'w', quality: 'blunder', loss: 40, accuracy: 10, bestUci: null, bestSan: null, scoreAfter: { cp: 0 }, ...over,
 })
 
+describe('explainMove positional', () => {
+  it('names king exposure when a shelter pawn storms forward', () => {
+    // g4 strips the king's cover; nothing tactical is going on
+    const fen = 'r3k2q/8/8/8/8/8/5PPP/R4QK1 w - - 0 1'
+    expect(explainMove(mv({ uci: 'g2g4', san: 'g4', scoreAfter: { cp: -250 } }), fen, { cp: 0 })).toEqual({ key: 'exposesKing' })
+  })
+  it('names pawn-structure damage when a capture doubles pawns', () => {
+    const fen = 'q3k3/8/8/8/8/2n5/1PPP4/4K2Q w - - 0 1'
+    expect(explainMove(mv({ uci: 'b2c3', san: 'bxc3', scoreAfter: { cp: -200 } }), fen, { cp: 0 })).toEqual({
+      key: 'weakensPawns',
+      kind: 'doubled',
+      square: 'c2',
+    })
+  })
+  it('does not blame king exposure in endgames, where the king belongs in the fight', () => {
+    // bare kings and pawns: g4 loses cover but the king is in no danger — no explanation
+    const fen = '4k3/8/8/8/8/8/5PPP/6K1 w - - 0 1'
+    expect(explainMove(mv({ uci: 'g2g4', san: 'g4', scoreAfter: { cp: -250 } }), fen, { cp: 0 })).toBeNull()
+  })
+  it('prefers the tactical reason when there is one', () => {
+    // the knight jump both hangs the piece and (hypothetically) weakens nothing: tactical wins
+    const fen = '4k3/8/4p3/8/8/2N5/8/4K3 w - - 0 1'
+    expect(explainMove(mv({ uci: 'c3d5', san: 'Nd5' }), fen)).toEqual({ key: 'hangs', piece: 'n', square: 'd5' })
+  })
+})
+
 describe('explainMove', () => {
   it('says when a move allows mate', () => {
     expect(explainMove(mv({ scoreAfter: { mate: -2 } }), '4k3/8/8/8/8/8/P7/4K3 w - - 0 1')).toEqual({ key: 'allowsMate', n: 2 })
