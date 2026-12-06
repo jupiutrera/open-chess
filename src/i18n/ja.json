@@ -478,7 +478,20 @@
     "playShown": "矢印の手を指して続けましょう。",
     "source": "統計の出典",
     "searchLabel": "オープニング名または ECO コード",
-    "searchExample": "Sicilian, Italian, B20…"
+    "searchExample": "Sicilian, Italian, B20…",
+    "drill": {
+      "title": "レパートリードリル",
+      "repetition": "繰り返しが鍵です！見る — ラインを再生します。",
+      "walkDone": "ラインが完成しました — もう一度！",
+      "walkProgress": "{{target}} 件中 {{done}} のクリーン ウォーク",
+      "sessionDone": "セッション完了！",
+      "sumXp": "獲得XP",
+      "sumAccuracy": "正確さ",
+      "sumCombo": "ベストコンボ",
+      "sumWalks": "散歩",
+      "keepGoing": "掘削を続ける",
+      "empty": "まずエクスプローラーからセリフをレパートリーに追加します。"
+    }
   },
   "lessons": {
     "title": "レッスン",

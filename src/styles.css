@@ -1028,3 +1028,31 @@ cg-board square.right {
     animation: none;
   }
 }
+
+/* XP gains float up from the drill counter and fade: every correct move pays visibly. */
+.xp-pop {
+  animation: xp-pop-in 1000ms var(--ease-out) both;
+}
+@keyframes xp-pop-in {
+  0% {
+    opacity: 0;
+    transform: translateY(4px) scale(0.8);
+  }
+  15% {
+    opacity: 1;
+    transform: translateY(-6px) scale(1.1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-26px) scale(1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .xp-pop {
+    animation-duration: 400ms;
+  }
+  .xp-pop,
+  .xp-pop * {
+    transform: none !important;
+  }
+}

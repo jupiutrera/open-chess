@@ -478,7 +478,20 @@
     "playShown": "走出箭头所示的着法以继续。",
     "source": "统计来源",
     "searchLabel": "开局名称或 ECO 代码",
-    "searchExample": "Sicilian, Italian, B20…"
+    "searchExample": "Sicilian, Italian, B20…",
+    "drill": {
+      "title": "曲目演练",
+      "repetition": "重复是关键！观看——重播台词。",
+      "walkDone": "线路完成——再次！",
+      "walkProgress": "{{target}}干净步行的{{done}}",
+      "sessionDone": "会议结束！",
+      "sumXp": "获得 XP",
+      "sumAccuracy": "准确性",
+      "sumCombo": "最佳组合",
+      "sumWalks": "步行",
+      "keepGoing": "继续钻探",
+      "empty": "首先从资源管理器将台词添加到您的曲目中。"
+    }
   },
   "lessons": {
     "title": "课程",

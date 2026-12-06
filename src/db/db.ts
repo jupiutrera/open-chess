@@ -88,6 +88,15 @@ export interface ErrorCounts {
   blunder: number
 }
 
+/** Cached masters-book frequencies for one position: how often humans play each reply. */
+export interface BookRow {
+  /** the EPD is the id: transpositions share one entry */
+  id: string
+  /** UCI → master games with that move */
+  moves: Record<string, number>
+  at: number
+}
+
 /**
  * A bot that plays like someone: their opening moves and how often they err. Local only (not
  * synced): it is rebuilt from public games whenever wanted.
@@ -119,6 +128,7 @@ export class OpenChessDB extends Dexie {
   lessonProgress!: EntityTable<LessonProgressRow, 'id'>
   kv!: EntityTable<KvRow, 'id'>
   clones!: EntityTable<CloneRow, 'id'>
+  book!: EntityTable<BookRow, 'id'>
 
   constructor() {
     super('open-chess')
@@ -130,6 +140,7 @@ export class OpenChessDB extends Dexie {
       kv: 'id, updatedAt',
     })
     this.version(2).stores({ clones: 'id, createdAt' })
+    this.version(3).stores({ book: 'id' })
   }
 }
 

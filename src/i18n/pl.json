@@ -478,7 +478,20 @@
     "playShown": "Wykonaj ruch wskazany strzałką, aby kontynuować.",
     "source": "Statystyki z",
     "searchLabel": "Nazwa debiutu lub kod ECO",
-    "searchExample": "Sicilian, Italian, B20…"
+    "searchExample": "Sicilian, Italian, B20…",
+    "drill": {
+      "title": "Trening repertuaru",
+      "repetition": "Powtarzanie to klucz! Patrz — powtarzamy linię.",
+      "walkDone": "Linia ukończona — jeszcze raz!",
+      "walkProgress": "{{done}} z {{target}} czystych przejść",
+      "sessionDone": "Sesja ukończona!",
+      "sumXp": "Zdobyte XP",
+      "sumAccuracy": "Celność",
+      "sumCombo": "Najlepsze combo",
+      "sumWalks": "Przejścia",
+      "keepGoing": "Trenuj dalej",
+      "empty": "Najpierw dodaj linie do repertuaru w eksploratorze."
+    }
   },
   "lessons": {
     "title": "Lekcje",

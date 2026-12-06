@@ -478,7 +478,20 @@
     "playShown": "Gioca la mossa della freccia per continuare.",
     "source": "Statistiche da",
     "searchLabel": "Nome dell’apertura o codice ECO",
-    "searchExample": "Sicilian, Italian, B20…"
+    "searchExample": "Sicilian, Italian, B20…",
+    "drill": {
+      "title": "Allenamento del repertorio",
+      "repetition": "La ripetizione è la chiave! Osserva — si riparte dall’inizio.",
+      "walkDone": "Linea completata — ancora!",
+      "walkProgress": "{{done}} di {{target}} percorsi puliti",
+      "sessionDone": "Sessione completata!",
+      "sumXp": "XP guadagnati",
+      "sumAccuracy": "Precisione",
+      "sumCombo": "Miglior combo",
+      "sumWalks": "Percorsi",
+      "keepGoing": "Continua ad allenarti",
+      "empty": "Aggiungi prima delle linee al tuo repertorio dall’esploratore."
+    }
   },
   "lessons": {
     "title": "Lezioni",

@@ -478,7 +478,20 @@
     "playShown": "Devam etmek için okun hamlesini oynayın.",
     "source": "İstatistik kaynağı",
     "searchLabel": "Açılış adı veya ECO kodu",
-    "searchExample": "Sicilian, Italian, B20…"
+    "searchExample": "Sicilian, Italian, B20…",
+    "drill": {
+      "title": "Repertuvar antrenmanı",
+      "repetition": "Tekrar anahtardır! İzle — hat baştan oynanıyor.",
+      "walkDone": "Hat tamamlandı — yine!",
+      "walkProgress": "{{target}} temiz turun {{done}} tanesi",
+      "sessionDone": "Oturum tamamlandı!",
+      "sumXp": "Kazanılan XP",
+      "sumAccuracy": "Doğruluk",
+      "sumCombo": "En iyi kombo",
+      "sumWalks": "Turlar",
+      "keepGoing": "Devam et",
+      "empty": "Önce gezginden repertuvarına hatlar ekle."
+    }
   },
   "lessons": {
     "title": "Dersler",

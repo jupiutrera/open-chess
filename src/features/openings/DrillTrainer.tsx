@@ -1,0 +1,152 @@
+import { useEffect, useMemo, useState } from 'react'
+import { Link, useParams } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
+import { Brain, Fire, Lightning, Repeat, Trophy } from '@phosphor-icons/react'
+import { Board } from '../../board/Board'
+import { BoardLayout } from '../../board/BoardLayout'
+import { Panel } from '../../ui/kit'
+import { useDrill } from './useDrill'
+import { sessionTarget } from './drill'
+import { db, type RepertoireRow } from '../../db/db'
+import { uciArrow } from '../../board/shapes'
+import type { DrawShape } from '@lichess-org/chessground/draw'
+
+/** XP gains float up next to the counter and fade — every correct move pays visibly. */
+function XpPops({ pops }: { pops: { id: number; amount: number }[] }) {
+  return (
+    <span className="pointer-events-none relative inline-block">
+      {pops.map((p) => (
+        <span key={p.id} className="xp-pop absolute -top-1 left-0 text-sm font-extrabold text-accent">
+          +{p.amount}
+        </span>
+      ))}
+    </span>
+  )
+}
+
+export default function DrillTrainer() {
+  const { color = 'w' } = useParams()
+  const side = color === 'b' ? 'b' : 'w'
+  const { t } = useTranslation()
+  // one snapshot per session: grading writes rows on every answer, and a live query would
+  // rebuild the tree and restart the walk each time
+  const [cards, setCards] = useState<RepertoireRow[] | null>(null)
+  useEffect(() => {
+    setCards(null)
+    let live = true
+    void db.repertoire
+      .where('color')
+      .equals(side)
+      .filter((r) => !r.deleted)
+      .toArray()
+      .then((rows) => {
+        if (live) setCards(rows)
+      })
+    return () => {
+      live = false
+    }
+  }, [side])
+  const drill = useDrill(cards ?? null, side, useMemo(() => (cards?.length ? sessionTarget(cards.length) : 3), [cards]))
+
+  const shapes: DrawShape[] | undefined = useMemo(() => {
+    if (!drill.correctArrow || drill.phase !== 'missed') return undefined
+    return [uciArrow(drill.correctArrow, 'green')]
+  }, [drill.correctArrow, drill.phase])
+
+  const canMove = drill.phase === 'user'
+  const { score } = drill
+  const accuracy = score.corrects + score.misses ? Math.round((score.corrects / (score.corrects + score.misses)) * 100) : 100
+
+  return (
+    <BoardLayout
+      board={
+        <Board
+          fen={drill.fen}
+          orientation={side}
+          lastMove={drill.lastMove}
+          highlights={drill.highlights}
+          shapes={shapes}
+          movable={canMove ? side : 'none'}
+          onMove={drill.onMove}
+        />
+      }
+      side={
+        <div data-drill-phase={drill.phase}>
+        <Panel className="overflow-hidden">
+          <div className="flex items-center gap-2 border-b border-line p-4">
+            <Brain size={22} weight="fill" className="text-[var(--q-book)]" />
+            <h1 className="text-lg font-extrabold">{t('openings.drill.title')}</h1>
+            <span className="tabular ml-auto flex items-center gap-1 text-sm font-bold text-accent">
+              <Lightning size={16} weight="fill" /> {score.xp} XP
+              <XpPops pops={drill.pops} />
+            </span>
+            {score.combo >= 2 && (
+              <span className="tabular flex items-center gap-1 text-sm font-bold text-orange-500">
+                <Fire size={16} weight="fill" /> ×{score.combo}
+              </span>
+            )}
+          </div>
+
+          {/* the Lotus bar: clean walks towards the session target, always visible */}
+          <div className="border-b border-line px-4 py-3">
+            <div className="h-2 overflow-hidden rounded-full bg-raise">
+              <div
+                className="h-full rounded-full bg-accent transition-all duration-200"
+                style={{ width: `${Math.min(100, (score.cleanWalks / Math.max(1, drill.target ?? 3)) * 100)}%` }}
+              />
+            </div>
+            <p className="tabular mt-1 text-xs text-fg-3">{t('openings.drill.walkProgress', { done: score.cleanWalks, target: drill.target })}</p>
+          </div>
+
+          <div className="min-h-[120px] p-4">
+            {drill.phase === 'user' && <p className="pop text-lg font-bold">{t('openings.yourMove')}</p>}
+            {drill.phase === 'missed' && (
+              <div className="pop rounded-xl bg-accent/10 p-3">
+                <p className="flex items-center gap-2 font-bold text-accent">
+                  <Repeat size={20} weight="bold" /> {t('openings.drill.repetition')}
+                </p>
+              </div>
+            )}
+            {drill.phase === 'walk-done' && (
+              <div className="pop">
+                <p className="text-lg font-extrabold text-accent">{t('openings.drill.walkDone')}</p>
+              </div>
+            )}
+            {drill.phase === 'session-done' && (
+              <div className="pop">
+                <p className="mb-3 flex items-center gap-2 text-lg font-extrabold text-accent">
+                  <Trophy size={24} weight="fill" /> {t('openings.drill.sessionDone')}
+                </p>
+                <dl className="tabular mb-4 grid grid-cols-2 gap-x-4 gap-y-1 text-sm">
+                  <dt className="text-fg-3">{t('openings.drill.sumXp')}</dt>
+                  <dd className="text-right font-bold">{score.xp}</dd>
+                  <dt className="text-fg-3">{t('openings.drill.sumAccuracy')}</dt>
+                  <dd className="text-right font-bold">{accuracy}%</dd>
+                  <dt className="text-fg-3">{t('openings.drill.sumCombo')}</dt>
+                  <dd className="text-right font-bold">×{score.bestCombo}</dd>
+                  <dt className="text-fg-3">{t('openings.drill.sumWalks')}</dt>
+                  <dd className="text-right font-bold">{score.walks}</dd>
+                </dl>
+                <button className="btn btn-primary btn-lg mb-2 w-full" onClick={drill.keepGoing}>
+                  {t('openings.drill.keepGoing')}
+                </button>
+                <Link to="/openings" className="btn w-full">
+                  {t('common.back')}
+                </Link>
+              </div>
+            )}
+          </div>
+
+          {cards && !cards.length && (
+            <div className="border-t border-line p-4">
+              <p className="mb-3 text-sm text-fg-2">{t('openings.drill.empty')}</p>
+              <Link to="/openings" className="btn btn-primary w-full">
+              </Link>
+            </div>
+          )}
+        </Panel>
+        </div>
+      }
+    />
+  )
+}

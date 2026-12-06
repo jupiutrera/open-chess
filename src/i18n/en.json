@@ -478,7 +478,20 @@
     "playShown": "Play the arrow's move to continue.",
     "source": "Stats from",
     "searchLabel": "Opening name or ECO code",
-    "searchExample": "Sicilian, Italian, B20…"
+    "searchExample": "Sicilian, Italian, B20…",
+    "drill": {
+      "title": "Repertoire drill",
+      "repetition": "Repetition is key! Watch — replaying the line.",
+      "walkDone": "Line complete — again!",
+      "walkProgress": "{{done}} of {{target}} clean walks",
+      "sessionDone": "Session complete!",
+      "sumXp": "XP earned",
+      "sumAccuracy": "Accuracy",
+      "sumCombo": "Best combo",
+      "sumWalks": "Walks",
+      "keepGoing": "Keep drilling",
+      "empty": "Add lines to your repertoire from the explorer first."
+    }
   },
   "lessons": {
     "title": "Lessons",

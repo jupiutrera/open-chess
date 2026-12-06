@@ -478,7 +478,20 @@
     "playShown": "Joue le coup de la flèche pour continuer.",
     "source": "Statistiques de",
     "searchLabel": "Nom de l’ouverture ou code ECO",
-    "searchExample": "Sicilian, Italian, B20…"
+    "searchExample": "Sicilian, Italian, B20…",
+    "drill": {
+      "title": "Entraînement du répertoire",
+      "repetition": "La répétition est la clé ! Regarde — on rejoue la ligne.",
+      "walkDone": "Ligne terminée — encore !",
+      "walkProgress": "{{done}} sur {{target}} parcours parfaits",
+      "sessionDone": "Séance terminée !",
+      "sumXp": "XP gagnés",
+      "sumAccuracy": "Précision",
+      "sumCombo": "Meilleur combo",
+      "sumWalks": "Parcours",
+      "keepGoing": "Continuer l’entraînement",
+      "empty": "Ajoute d’abord des lignes à ton répertoire depuis l’explorateur."
+    }
   },
   "lessons": {
     "title": "Leçons",
