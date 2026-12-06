@@ -135,7 +135,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   const announce = (c: EloChange) => {
     // the per-move drift shows on the rating alone
     if (c.reason === 'move') return
-    const delta = `${c.to > c.from ? '+' : 'âˆ’'}${Math.abs(c.to - c.from)}`
+    const delta = `${c.to > c.from ? '+' : '−'}${Math.abs(c.to - c.from)}`
     // the app's language, not the device's: Turkish lowercases Ä° and I its own way
     const piece = c.piece && t(`common.piece.${roleOf(c.piece)}`).toLocaleLowerCase(lang)
     toast(c.reason === 'capture' ? t('play.challengeCapture', { elo: c.to }) : t(`play.challenge_${c.reason}`, { delta, piece }))
