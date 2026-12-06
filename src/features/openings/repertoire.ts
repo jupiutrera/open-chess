@@ -190,3 +190,9 @@ export function nextInSession<T>(rest: T[], missed: T[], reasking: boolean): { q
   if (!reasking && missed.length) return { queue: missed, reasking: true }
   return null
 }
+
+/** Activates or pauses a whole line: paused lines stay in the repertoire but leave the drill. */
+export async function setLineActive(line: string, color: 'w' | 'b', active: boolean): Promise<void> {
+  const rows = await db.repertoire.where('color').equals(color).filter((r) => !r.deleted && r.line === line).toArray()
+  await db.repertoire.bulkPut(rows.map((r) => ({ ...r, inactive: active ? undefined : true, updatedAt: Date.now() })))
+}

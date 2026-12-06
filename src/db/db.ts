@@ -72,6 +72,8 @@ export interface RepertoireRow extends SyncRow {
   due: number
   reps: number
   line: string
+  /** paused lines leave the drill without leaving the repertoire */
+  inactive?: boolean
 }
 
 export interface LessonProgressRow extends SyncRow {

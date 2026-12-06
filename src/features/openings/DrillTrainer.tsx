@@ -80,7 +80,7 @@ export default function DrillTrainer() {
     void db.repertoire
       .where('color')
       .equals(side)
-      .filter((r) => !r.deleted)
+      .filter((r) => !r.deleted && !r.inactive)
       .toArray()
       .then((rows) => {
         if (live) setCards(rows)

@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { CaretLeft, CaretRight, ArrowsDownUp, Plus, MagnifyingGlass, ArrowCounterClockwise, Trash, Brain } from '@phosphor-icons/react'
+import { CaretLeft, CaretRight, ArrowsDownUp, Plus, MagnifyingGlass, ArrowCounterClockwise, Trash, Brain, Pause, Play } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { MoveList } from '../../board/MoveList'
@@ -12,7 +12,7 @@ import { parseUci } from '../../chess/util'
 import { Panel, Segmented, Sheet, Skeleton, focusPageHeading, toast, useOnline } from '../../ui/kit'
 import { latestOpening, namedContinuations, searchOpenings, type Opening } from './openingsData'
 import { ExplorerError, cachedExplorer, fetchExplorer, type ExplorerDb, type ExplorerErrorKind, type ExplorerResult } from './explorerApi'
-import { addLine, removeLine } from './repertoire'
+import { addLine, removeLine, setLineActive } from './repertoire'
 import { StarterPacks, ImportPgnSheet } from './RepertoireContent'
 import { lineMastery, weaknessOf } from './repertoireStats'
 import { db, type RepertoireRow } from '../../db/db'
@@ -299,11 +299,12 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
   const rows = useLiveQuery(() => db.repertoire.filter((r) => !r.deleted).toArray(), [])
   const now = Date.now()
   const lines = useMemo(() => {
-    const m = new Map<string, { line: string; color: 'w' | 'b'; rows: NonNullable<typeof rows> }>()
+    const m = new Map<string, { line: string; color: 'w' | 'b'; rows: NonNullable<typeof rows>; paused?: boolean }>()
     for (const r of rows ?? []) {
       const key = `${r.color}|${r.line}`
       const entry = m.get(key) ?? { line: r.line, color: r.color, rows: [] }
       entry.rows.push(r)
+      entry.paused = entry.paused || !!r.inactive
       m.set(key, entry)
     }
     return [...m.values()]
@@ -374,7 +375,7 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
       ) : (
         <ul className="mt-3 divide-y divide-line">
           {lines.map((l) => (
-            <li key={`${l.color}${l.line}`} className="flex items-center gap-2 py-2">
+            <li key={`${l.color}${l.line}`} className={`flex items-center gap-2 py-2 ${l.paused ? 'opacity-50' : ''}`}>
               <PieceIcon piece="k" color={l.color} size={18} />
               <span className="flex shrink-0 gap-0.5" aria-label={t('openings.mastery')}>
                 {[0, 1, 2, 3, 4].map((dot) => (
@@ -383,6 +384,13 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
               </span>
               <button className="min-w-0 flex-1 truncate text-left text-sm text-fg-2 hover:text-fg" onClick={() => onShow(l.line, l.color)}>
                 {l.line}
+              </button>
+              <button
+                className="btn btn-ghost btn-icon"
+                aria-label={l.paused ? t('openings.activate') : t('openings.pause')}
+                onClick={() => void setLineActive(l.line, l.color, !!l.paused)}
+              >
+                {l.paused ? <Play size={16} /> : <Pause size={16} />}
               </button>
               <button
                 className="btn btn-ghost btn-icon"
