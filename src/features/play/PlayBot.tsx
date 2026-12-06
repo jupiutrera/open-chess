@@ -36,6 +36,9 @@ import { clearLiveGame, loadLiveGame } from './liveGame'
 import { winPercent } from '../review/classify'
 import { BoardScreenSkeleton, ConfirmSheet, Sheet, toast } from '../../ui/kit'
 import { useSettings } from '../../settings'
+import { sparringCandidates, pickSparring } from '../openings/sparring'
+import { bookMoves } from '../openings/bookCache'
+import { epd } from '../../chess/util'
 import { useAssist } from './useAssist'
 import { AssistToggles } from './AssistToggles'
 import type { DrawShape } from '@lichess-org/chessground/draw'
@@ -96,6 +99,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   const league = useLeagueGame(bot, tcParam)
   const { rated, assist } = league
   const coachVerbosity = useSettings((st) => st.coach)
+  const sparringOn = useSettings((st) => st.sparring)
   const lang = useSettings((s) => s.lang)
   const name = botName(bot, lang)
   // a challenge may fix the start position and the user's side
@@ -280,7 +284,19 @@ function PlayBotGame({ bot }: { bot: Bot }) {
       const botClock = clock.enabled ? { left: clock.left(turn), inc: tc.inc * 1000, base: tc.base * 1000 } : undefined
       const history = { startFen: game.startFen, moves: game.moves }
       if (bot.clone) return cloneMove(bot.clone, sharedEngine(), liveFen, history, botClock)
-      if (!challenge.kind) return botMove(bot, sharedEngine(), liveFen, history, botClock)
+      if (!challenge.kind) {
+        // opening sparring: while any move leads into trained positions, play one — the user
+        // faces their drilled lines in a real game. Frequency-weighted, like the drill's opponent.
+        if (sparringOn) {
+          // queried inside the think, not reactive state: the first bot move comes too fast
+          // for a live query to have resolved, and a few hundred rows cost microseconds here
+          const rows = await db.repertoire.where('color').equals(userColor).filter((r) => !r.deleted && !r.inactive).toArray()
+          const cands = rows.length ? sparringCandidates(liveFen, new Set(rows.map((r) => r.epd))) : []
+          const steer = rows.length ? pickSparring(cands, bookMoves(epd(liveFen))) : null
+          if (steer) return steer
+        }
+        return botMove(bot, sharedEngine(), liveFen, history, botClock)
+      }
       // count the user's move first (rating it when the rules need it), then play by the new state
       const state = await challenge.catchUp(sharedEngine(), history, userColor, announce, alive, botClock)
       return state && challengeMove(challenge.kind, sharedEngine(), liveFen, state, history, botClock)

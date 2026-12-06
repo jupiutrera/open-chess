@@ -61,6 +61,8 @@ export interface Settings {
   coach: 'off' | 'key' | 'full'
   /** read coach lines aloud with the device's speech synthesis */
   coachVoice: boolean
+  /** opening sparring: bots steer the game into the user's repertoire lines */
+  sparring: boolean
   set: (patch: Partial<Omit<Settings, 'set'>>) => void
 }
 
@@ -93,6 +95,7 @@ export const useSettings = create<Settings>()(
       lichessToken: '',
       coach: 'full',
       coachVoice: false,
+      sparring: false,
       set: (patch) => set(patch),
     }),
     {
