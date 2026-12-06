@@ -191,6 +191,10 @@ with persistent IndexedDB cache already covers realistic weighting offline.
 - **Phase 2 done**: 21 endgame patterns across mates/pawn/rook/minor/queen with seeded procedural
   generation (a fresh position every card — memorization impossible), engine-validated, strength-ramped
   defending engine, hold/mate/promote goal detection, SM-2 per pattern+side, mastery belts.
+- **Phase 3 started**: the live coach speaks in bot games — the instant a move is graded, the strip
+  above the player bar says how it was and exactly why in principle terms, reusing the review's
+  explanation machinery (same voice, same 8 languages, zero new translations). League games stay
+  coach-free by design: rated games test you, bot games teach you.
 - **Critical upstream fix**: WebKit (all of Safari/iOS) wedged its whole web process inside
   decodeAudioData on first click — the app was completely unusable for every Apple user. Playback on
   WebKit now uses plain audio elements; reported upstream as jupiutrera/open-chess#84.
