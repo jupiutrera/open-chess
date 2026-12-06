@@ -47,6 +47,7 @@ import { useBotTurn } from './game/useBotTurn'
 import { useGameEnd } from './game/useGameEnd'
 import { useLiveGameAutosave } from './game/useLiveGameAutosave'
 import { gradeBadge } from './game/gradeBadge'
+import { LiveCoach, coachEntryFor } from './LiveCoach'
 
 /** The bot from the URL: a built-in one, or a clone read from the database. */
 export default function PlayBot() {
@@ -326,6 +327,12 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   const qualities = useMemo(() => qualityList, [game.moves, qualityKey])
 
   const lastFeedback = help.quality(game.moves[moveCount - 1])
+  // the coach speaks once the user's move is graded; re-renders keep it until the next move lands
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const coachEntry = useMemo(
+    () => (assist.feedback ? coachEntryFor(game.moves, userColor, (m) => help.reviewOf(m)) : null),
+    [game.moves, userColor, assist.feedback, qualityKey],
+  )
   useEffect(() => {
     if (lastFeedback === 'blunder' && !endRef.current) botChat.remark('blunder', 0.7, moveCount)
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -454,7 +461,12 @@ function PlayBotGame({ bot }: { bot: Bot }) {
       bubble={chat ?? undefined}
     />
   )
-  const userBar = <PlayerBar name={t('common.you')} rating={league.userRating} {...sideBar(userColor, cap, clock)} />
+  const userBar = (
+    <>
+      <LiveCoach entry={coachEntry} />
+      <PlayerBar name={t('common.you')} rating={league.userRating} {...sideBar(userColor, cap, clock)} />
+    </>
+  )
   const flipped = orientation !== userColor
 
   return (

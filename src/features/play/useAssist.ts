@@ -3,7 +3,7 @@ import { Chess, type Move } from 'chess.js'
 import { legalMoveCount, type Engine, type PvLine, type Score } from '../../engine/engine'
 import { useOwnEngine } from '../../engine/useOwnEngine'
 import { uciOf } from '../../chess/util'
-import { classifyMoves, terminalScore, type PositionEval, type Quality } from '../review/classify'
+import { classifyMoves, terminalScore, type MoveReview, type PositionEval, type Quality } from '../review/classify'
 import { bookChecker } from '../openings/openingsData'
 import { useSettings, type AssistSettings } from '../../settings'
 import { getCachedEval, isCut, putCachedEval, reviewSearchOptions, toPositionEval } from '../review/positionEval'
@@ -277,6 +277,8 @@ export function useAssist({
   const rating = useRef(new Set<string>())
   // every graded move, the opponent's too: its grade is the context of the next one
   const grades = useRef(new Map<string, Quality>())
+  /** full grading context per move, for the live coach's explanations */
+  const reviews = useRef(new Map<string, { review: MoveReview; fenBefore: string; before: Score | undefined; line: string[] | undefined }>())
   useEffect(() => {
     if (!assist.feedback) return
     const rated = (m: Move) => rate === 'both' || m.color === rate
@@ -307,6 +309,13 @@ export function useAssist({
         stretch.forEach((m, i) => {
           const k = gradeKey(m)
           grades.current.set(k, results[i].quality)
+          // the coach reads the full review: the explanation of a mistake needs the best line after it
+          reviews.current.set(k, {
+            review: results[i],
+            fenBefore: fens[i],
+            before: positions[i].score,
+            line: positions[i + 1]?.lines[0]?.pv,
+          })
           if (keys.has(k)) graded[k] = results[i].quality
         })
         setFeedback((fb) => ({ ...fb, ...graded }))
@@ -326,5 +335,7 @@ export function useAssist({
     threat: threat?.fen === fen ? threat.uci : null,
     /** feedback for a move, once rated */
     quality: (m: Move | undefined): Quality | undefined => (m ? feedback[gradeKey(m)] : undefined),
+    /** the full grading context of a move, for the coach's explanation; undefined until rated */
+    reviewOf: (m: Move | undefined) => (m ? reviews.current.get(gradeKey(m)) : undefined),
   }
 }
