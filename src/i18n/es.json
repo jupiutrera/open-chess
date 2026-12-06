@@ -495,7 +495,8 @@
       "hint": "Pista",
       "level": "Nivel {{level}}",
       "levelUp": "¡Subes de nivel! Nivel {{level}}",
-      "sumLifetime": "Precisión total"
+      "sumLifetime": "Precisión total",
+      "oppDid": "Su jugada: {{what}}"
     },
     "packs": {
       "title": "Repertorios de inicio",
@@ -533,10 +534,10 @@
       "pin": "Clava el/la {{piece}} — moverla expondría una pieza mayor detrás.",
       "attacks": "Ataca el/la {{piece}} — el rival tiene que responder.",
       "develops": "Desarrolla el/la {{piece}} — las piezas fuera de la última fila controlan la partida.",
-      "centerPawn": "Toma el centro — el espacio significa libertad para tus piezas.",
+      "centerPawn": "Ocupa el centro — el espacio significa libertad para las piezas.",
       "fianchetto": "Fianchetto — el alfil domina la gran diagonal y protege la casa del rey.",
       "fightsCenter": "Lucha por las casillas centrales — controla el centro, controla la partida.",
-      "solidMove": "Una jugada sólida y útil de tu repertorio."
+      "solidMove": "Una jugada sólida y útil."
     },
     "mastery": "Dominio",
     "needsWork": "Por repasar",

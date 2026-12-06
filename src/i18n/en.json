@@ -495,7 +495,8 @@
       "hint": "Hint",
       "level": "Level {{level}}",
       "levelUp": "Level up! You reached level {{level}}",
-      "sumLifetime": "Lifetime accuracy"
+      "sumLifetime": "Lifetime accuracy",
+      "oppDid": "Their move: {{what}}"
     },
     "packs": {
       "title": "Starter repertoires",
@@ -533,10 +534,10 @@
       "pin": "Pins the {{piece}} — moving it would expose a bigger piece behind.",
       "attacks": "Attacks the {{piece}} — the opponent has to answer.",
       "develops": "Develops the {{piece}} — pieces off the back rank control the game.",
-      "centerPawn": "Claims the center — space means freedom for your pieces.",
+      "centerPawn": "Claims the center — space means freedom for the pieces.",
       "fianchetto": "Fianchetto — the bishop owns the long diagonal and guards the king's house.",
       "fightsCenter": "Fights for the central squares — control the middle, control the game.",
-      "solidMove": "A solid, useful move in your repertoire."
+      "solidMove": "A solid, useful move."
     },
     "mastery": "Mastery",
     "needsWork": "Needs work",

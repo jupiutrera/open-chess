@@ -35,44 +35,56 @@ function XpPops({ pops }: { pops: { id: number; amount: number }[] }) {
 }
 
 /** The move just recalled, explained in principle language: the why at the exact moment it lands. */
+function whyText(w: Why, t: ReturnType<typeof useTranslation>['t']): string {
+  const piece = (p: keyof typeof ROLE_BY_LETTER) => t(`common.piece.${ROLE_BY_LETTER[p]}`)
+  switch (w.key) {
+    case 'castleKing':
+      return t('openings.why.castleKing')
+    case 'castleQueen':
+      return t('openings.why.castleQueen')
+    case 'capture':
+      return t('openings.why.capture', { piece: piece(w.piece) })
+    case 'fork':
+      return t('openings.why.fork')
+    case 'pin':
+      return t('openings.why.pin', { piece: piece(w.pinned.piece) })
+    case 'attacks':
+      return t('openings.why.attacks', { piece: piece(w.piece) })
+    case 'develops':
+      return t('openings.why.develops', { piece: piece(w.piece) })
+    case 'centerPawn':
+      return t('openings.why.centerPawn')
+    case 'fianchetto':
+      return t('openings.why.fianchetto')
+    case 'fightsCenter':
+      return t('openings.why.fightsCenter')
+    default:
+      return t('openings.why.solidMove')
+  }
+}
+
 function WhyLine({ fenBefore, uci }: { fenBefore: string; uci: string }) {
   const { t, i18n } = useTranslation()
   // authored teaching notes win over mechanistic explanations: a human wrote them for this exact move
   const note = useMemo(() => packNote(fenBefore, uci), [fenBefore, uci])
   const reasons = useMemo(() => whyMove(fenBefore, uci), [fenBefore, uci])
-  const piece = (p: keyof typeof ROLE_BY_LETTER) => t(`common.piece.${ROLE_BY_LETTER[p]}`)
-  const text = (w: Why): string => {
-    switch (w.key) {
-      case 'castleKing':
-        return t('openings.why.castleKing')
-      case 'castleQueen':
-        return t('openings.why.castleQueen')
-      case 'capture':
-        return t('openings.why.capture', { piece: piece(w.piece) })
-      case 'fork':
-        return t('openings.why.fork')
-      case 'pin':
-        return t('openings.why.pin', { piece: piece(w.pinned.piece) })
-      case 'attacks':
-        return t('openings.why.attacks', { piece: piece(w.piece) })
-      case 'develops':
-        return t('openings.why.develops', { piece: piece(w.piece) })
-      case 'centerPawn':
-        return t('openings.why.centerPawn')
-      case 'fianchetto':
-        return t('openings.why.fianchetto')
-      case 'fightsCenter':
-        return t('openings.why.fightsCenter')
-      default:
-        return t('openings.why.solidMove')
-    }
-  }
   return (
     <div className="pop mt-3 flex items-start gap-2 rounded-xl bg-accent/10 p-3 text-sm">
       <Lightbulb size={18} weight="fill" className="mt-0.5 shrink-0 text-accent" />
-      <p className="text-fg-2">{note ? localize(note, i18n.language as Lang, note.path) : reasons.map(text).join(' ')}</p>
+      <p className="text-fg-2">{note ? localize(note, i18n.language as Lang, note.path) : reasons.map((w) => whyText(w, t)).join(' ')}</p>
     </div>
   )
+}
+
+/**
+ * What the opponent's reply just did, in one quiet line: understanding their move is half of
+ * countering it — the user's own words. Shown while they think, never in the celebratory accent.
+ */
+function OpponentLine({ fenBefore, uci }: { fenBefore: string; uci: string }) {
+  const { t } = useTranslation()
+  const reasons = useMemo(() => whyMove(fenBefore, uci), [fenBefore, uci])
+  if (!reasons.length) return null
+  return <p className="mt-1.5 text-xs italic text-fg-3">{t('openings.drill.oppDid', { what: reasons.map((w) => whyText(w, t)).join(' ') })}</p>
 }
 
 export default function DrillTrainer() {
@@ -209,6 +221,7 @@ export default function DrillTrainer() {
               </div>
             )}
             {drill.lastCorrect && drill.phase !== 'session-done' && <WhyLine fenBefore={drill.lastCorrect.fenBefore} uci={drill.lastCorrect.uci} />}
+            {drill.lastOpponent && drill.phase !== 'session-done' && <OpponentLine fenBefore={drill.lastOpponent.fenBefore} uci={drill.lastOpponent.uci} />}
             {drill.phase === 'session-done' && (
               <div className="pop">
                 <p className="mb-3 flex items-center gap-2 text-lg font-extrabold text-accent">

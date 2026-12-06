@@ -495,7 +495,8 @@
       "hint": "暗示",
       "level": "等级 {{level}}",
       "levelUp": "升级！达到 {{level}} 级",
-      "sumLifetime": "累计准确率"
+      "sumLifetime": "累计准确率",
+      "oppDid": "对手的这步棋：{{what}}"
     },
     "packs": {
       "blurb": "一个水龙头即可安装全套管线 - 几秒钟内即可开始钻孔。",
@@ -526,13 +527,13 @@
       "done_other": "导入{{count}} 行"
     },
     "why": {
-      "solidMove": "在你的技能中，这是一个可靠、有用的动作。",
+      "solidMove": "稳健有用的一步棋。",
       "castleQueen": "国王安全——国王躲开，车加入游戏。",
       "fightsCenter": "争夺中心方格——控制中间，控制比赛。",
       "fianchetto": "Fianchetto——主教拥有长对角线并守卫国王的宫殿。",
       "pin": "固定<棋子>——移动它会暴露后面更大的棋子 — {{piece}}.",
       "castleKing": "国王安全——国王躲开，车加入游戏。",
-      "centerPawn": "占据中心——空间意味着您的作品的自由。",
+      "centerPawn": "占领中心——空间意味着棋子的自由。",
       "develops": "开发<棋子>——后面的棋子控制游戏 — {{piece}}.",
       "attacks": "攻击<棋子>——对手必须回答 — {{piece}}.",
       "capture": "赢得或交易<棋子> — {{piece}}.",

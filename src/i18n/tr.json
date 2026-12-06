@@ -495,7 +495,8 @@
       "hint": "İpucu",
       "level": "Seviye {{level}}",
       "levelUp": "Seviye atladın! Seviye {{level}}",
-      "sumLifetime": "Genel doğruluk"
+      "sumLifetime": "Genel doğruluk",
+      "oppDid": "Rakibin hamlesi: {{what}}"
     },
     "packs": {
       "title": "Başlangıç ​​repertuarları",
@@ -526,7 +527,7 @@
       "done_one": "{{count}} satır içe aktarıldı"
     },
     "why": {
-      "centerPawn": "Merkeze sahip çıkıyor; alan, parçalarınız için özgürlük anlamına geliyor.",
+      "centerPawn": "Merkezi ele geçirir — alan, taşlara özgürlük demektir.",
       "fianchetto": "Fianchetto — piskopos uzun diyagonalin sahibidir ve kralın evini korur.",
       "develops": "{{piece}}'i geliştirir — arka sıradaki parçalar oyunu kontrol eder.",
       "castleQueen": "Şah güvenliği — şah saklanır ve kale oyuna katılır.",
@@ -535,7 +536,7 @@
       "pin": "{{piece}} öğesini sabitler — hareket ettirildiğinde arkadaki daha büyük bir parça ortaya çıkar.",
       "attacks": "{{piece}}'e saldırır — rakibin cevap vermesi gerekir.",
       "fightsCenter": "Merkezi kareler için savaşır; ortayı kontrol edin, oyunu kontrol edin.",
-      "solidMove": "Repertuarınızda sağlam ve kullanışlı bir hareket.",
+      "solidMove": "Sağlam, kullanışlı bir hamle.",
       "fork": "Bir çatal! Bir hamle aynı anda iki düşman parçasına saldırır."
     },
     "mastery": "Ustalık",

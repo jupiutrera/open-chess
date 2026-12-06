@@ -34,6 +34,8 @@ export interface DrillBoard {
   walkFens: string[]
   /** the last correct recall, for explaining why it is the move */
   lastCorrect: { fenBefore: string; uci: string } | null
+  /** the opponent's last reply, for explaining what their move does */
+  lastOpponent: { fenBefore: string; uci: string } | null
   /** the armed user position, for hinting before the move */
   armed: { fen: string; uci: string } | null
   phase: DrillPhase
@@ -64,6 +66,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
   const [highlights, setHighlights] = useState<Map<string, string> | undefined>()
   const [correctArrow, setCorrectArrow] = useState<string | null>(null)
   const [lastCorrect, setLastCorrect] = useState<{ fenBefore: string; uci: string } | null>(null)
+  const [lastOpponent, setLastOpponent] = useState<{ fenBefore: string; uci: string } | null>(null)
   const [armed, setArmed] = useState<{ fen: string; uci: string } | null>(null)
   const [walkFens, setWalkFens] = useState<string[]>([])
   const [phase, setPhase] = useState<DrillPhase>('starting')
@@ -129,7 +132,9 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
     later(() => {
       const key = epd(chess.current.fen())
       const uci = chooseOpponent(tree?.oppMoves.get(key), bookMoves(key))
+      const fenBeforeOpp = chess.current.fen()
       const m = uci ? playUci(chess.current, uci) : null
+      if (m && uci) setLastOpponent({ fenBefore: fenBeforeOpp, uci })
       if (!m) {
         finishWalk()
         return
@@ -146,6 +151,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
     chess.current = new Chess()
     setWalkFens([])
     setLastMove(null)
+    setLastOpponent(null)
     setHighlights(undefined)
     setCorrectArrow(null)
     sync()
@@ -241,5 +247,5 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
     startWalkRef.current?.()
   }, [])
 
-  return { tree, fen, lastMove, highlights, correctArrow, walkFens, lastCorrect, armed, phase, score, pops, onMove, keepGoing, userColor: color, target }
+  return { tree, fen, lastMove, highlights, correctArrow, walkFens, lastCorrect, lastOpponent, armed, phase, score, pops, onMove, keepGoing, userColor: color, target }
 }

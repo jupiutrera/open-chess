@@ -495,7 +495,8 @@
       "hint": "Wskazówka",
       "level": "Poziom {{level}}",
       "levelUp": "Awans! Poziom {{level}}",
-      "sumLifetime": "Celność ogólna"
+      "sumLifetime": "Celność ogólna",
+      "oppDid": "Jego ruch: {{what}}"
     },
     "packs": {
       "title": "Repertuary startowe",
@@ -528,7 +529,7 @@
     "why": {
       "attacks": "Atakuje{{piece}} — przeciwnik musi odpowiedzieć.",
       "capture": "Wygrywa lub wymienia{{piece}}.",
-      "solidMove": "Solidne, przydatne posunięcie w twoim repertuarze.",
+      "solidMove": "Solidny, użyteczny ruch.",
       "castleKing": "Bezpieczeństwo króla — król się chowa, a do gry dołącza wieża.",
       "castleQueen": "Bezpieczeństwo króla — król się chowa, a do gry dołącza wieża.",
       "develops": "Rozwija{{piece}} — pionki z tyłu kontrolują grę.",
@@ -536,7 +537,7 @@
       "fianchetto": "Fianchetto — biskup jest właścicielem długiej przekątnej i strzeże domu królewskiego.",
       "pin": "Przypina{{piece}} — przesunięcie go odsłoni większy element znajdujący się z tyłu.",
       "fightsCenter": "Walki o centralne pola — kontroluj środek, kontroluj grę.",
-      "centerPawn": "Zajmuje centrum — przestrzeń oznacza wolność dla Twoich elementów."
+      "centerPawn": "Zajmuje centrum — przestrzeń to swoboda figur."
     },
     "mastery": "Mistrzostwo",
     "needsWork": "Potrzebuje pracy",

@@ -495,7 +495,8 @@
       "hint": "Suggerimento",
       "level": "Livello {{level}}",
       "levelUp": "Livello superiore! Livello {{level}}",
-      "sumLifetime": "Precisione totale"
+      "sumLifetime": "Precisione totale",
+      "oppDid": "La loro mossa: {{what}}"
     },
     "packs": {
       "title": "Repertori iniziali",
@@ -533,10 +534,10 @@
       "pin": "Inchioda il/la {{piece}} — muoverlo esporrebbe un pezzo più grande dietro.",
       "attacks": "Attacca il/la {{piece}} — l'avversario deve rispondere.",
       "develops": "Sviluppa il/la {{piece}} — i pezzi fuori dall'ultima traversa controllano la partita.",
-      "centerPawn": "Prende il centro — spazio significa libertà per i tuoi pezzi.",
+      "centerPawn": "Occupa il centro — lo spazio significa libertà per i pezzi.",
       "fianchetto": "Fianchetto — l'alfiere domina la grande diagonale e protegge la casa del re.",
       "fightsCenter": "Lotta per le case centrali — controllare il centro, controllare la partita.",
-      "solidMove": "Una mossa solida e utile del tuo repertorio."
+      "solidMove": "Una mossa solida e utile."
     },
     "mastery": "Padronanza",
     "needsWork": "Da ripassare",
