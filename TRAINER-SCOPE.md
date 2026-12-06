@@ -1,0 +1,153 @@
+# Fork Scope: Open Chess → personal no-limits trainer
+
+Working scope for the demetre19 fork of `jupiutrera/open-chess` (GPL-3.0).
+North star: **get better at chess with no limits** — openings first, general play with a
+Dr.-Wolf-style live coach, endgame pattern training, full board/piece styling.
+
+Reference teardowns (2026-12-06): Dr. Wolf APK dissection, Lotus Chess, macOS Chess.app.
+
+---
+
+## 1. What the upstream baseline already is
+
+Verified by reading the source at fork time (`upstream/main`):
+
+| Area | Exists upstream | Where |
+|---|---|---|
+| Opening explorer | 3,865 named openings (local JSON, CC0), Lichess explorer API stats (master/lichess), offline cache, token optional | `src/features/openings/` |
+| Repertoire trainer | SM-2 spaced repetition, one card per side+position (canonical id = EPD), lines added from the explorer position, missed cards re-asked once per session | `repertoire.ts`, `OpeningTrainer.tsx` |
+| Lessons | puzzle + **practice** step kinds — practice = play vs engine at set Elo with a win/draw/promote goal. 16 lessons incl. 8 endgame ones (KQvK, KRvK, two-rooks, promote-pawn, opposition, square-rule, Lucena, Philidor) | `src/features/lessons/lessonData.ts` |
+| Game review | Stockfish move classification (brilliant…blunder), accuracy, eval graph, **concrete why-explanations** (fork/pin/trapped/back-rank/mate/trade — `explain.ts`), retry-mistakes overlay, coach sentence per move | `src/features/review/` |
+| Bots | 13 personality bots with banter (`botChat.ts`), 17 challenge bots, league with Glicko, clone bots | `src/features/play/` |
+| Puzzles | 104k Lichess puzzles, rated (Glicko), rush, themes, mistake re-drilling with its own SRS-ish schedule | `src/features/puzzles/` |
+| Weaknesses | training queue derived from what you actually fail | `src/features/weaknesses/` |
+| Styling | 9 piece sets, 5 board themes, 5 sound sets, dark/light/system, high-contrast, coords/dests/animation toggles | `settings.ts`, `styles.css` |
+| Platform | PWA (offline, vite-plugin-pwa) + Android via Capacitor 8, Dexie/IndexedDB, i18n in 8 langs enforced by test | whole repo |
+
+**Conclusion: the chassis is already a no-limits trainer. Our fork adds depth where upstream
+is thin — drill realism, endgame patterns, live coaching — plus personal styling.**
+
+## 2. Gap analysis vs. the goal
+
+### 2a. Openings (primary focus)
+
+| Gap | Detail |
+|---|---|
+| Drill realism | Cards test one move at a position, but sessions don't walk down lines with the app playing opponent replies **weighted by what humans actually play** (Lichess explorer frequencies). This is the Chessable/Lotus core loop. |
+| Repertoire building UX | Lines are added one linear continuation at a time from the explorer. No branching tree view, no PGN import of an existing repertoire, no line management (rename/delete groups, activate/deactivate). |
+| Repertoire stats | No per-line accuracy/lapse stats, no "weakest positions this week", no coverage view of the tree. |
+| Offline frequencies | Explorer stats need network + optional Lichess token. Drills should not need either: bundle a compressed frequency snapshot for early plies. |
+
+### 2b. General play — Dr.-Wolf-style live coach
+
+Dr. Wolf (from the APK teardown): Stockfish + explanation engine + **in-game** commentary
+position-triggers, template lines, warnings before/after moves. Upstream has all the
+post-game machinery (`classify.ts`, `explain.ts`) but nothing narrates *during* the game.
+
+| Gap | Detail |
+|---|---|
+| Live move feedback | Classify the user's move in real time (shallow fast analysis) and comment: blunder warnings with the *reason*, threat narration after opponent moves ("your knight is attacked"), praise with the tactic named. |
+| Hint-with-why | Hint that explains the idea, not just the best move — reuse `explain.ts` vocabulary. |
+| Voice | Optional Web Speech API TTS for coach lines (free, on-device; no mp3 pipeline needed). |
+| Difficulty teaching | Bots already have personalities; coach layer should be independent of opponent so it works in league/challenge games too. |
+
+### 2c. Endgame patterns trainer
+
+Upstream has the *mechanism* (practice-vs-engine lesson steps) but thin content:
+8 endgame lessons, mostly 1–2 fixed positions. Memorizing fixed positions ≠ learning the pattern.
+
+| Gap | Detail |
+|---|---|
+| Pattern curriculum | Structured tree: checkmates (KQvK, KRvK, two-rooks, back-rank, KBBvK, KBNvK), pawn endgames (opposition, key squares, triangulation, square rule, breakthrough, outside passed pawn), rook endgames (Lucena, Philidor, Vancura, cutting off, bridge building), minor-piece and queen basics, fortresses. |
+| Infinite fresh positions | **Procedural position generator per pattern** — random legal placements matching the material balance, validated as won/drawn-in-theory by Stockfish (offline) or tablebase API (online). This is what makes it "no limits": the pattern is drilled, not the position memorized. |
+| SRS for patterns | Reuse the SM-2 core; a pattern card = pattern id + side, scheduling when the pattern re-appears with a fresh generated position. |
+| Weak-endgame detection | Later: use review of the user's own endgames (imported games) to prioritize which patterns to drill. |
+
+### 2d. Board / piece styling
+
+Already good (9+5+5). Cheap wins:
+
+| Gap | Detail |
+|---|---|
+| Custom square colors | Color pickers for light/dark squares (stored in settings, applied via `[data-board]` CSS custom properties) — small change, big personal feel. |
+| More piece sets | Lichess piece sets are freely licensed (cburnett GPL, merida etc.); adding more is mechanical. |
+| Settings preview | Live preview board in settings instead of pick-and-navigate-back. |
+
+## 3. Phases
+
+Each phase: short branch per feature, `lint`/`test`/`typecheck` green, `e2e` when a screen is
+touched, conventional-commit PR — per upstream `AGENTS.md` rules, which this fork keeps.
+
+### Phase 0 — Baseline (before any feature)
+
+- [ ] Dev environment on the MacBook per workspace rule (dev servers never on the Mini):
+      clone via bundle/ssh path, `npm install`, green `lint` + `test` + `typecheck`.
+- [ ] GitHub Pages deploy enabled on the fork so `main` publishes a personal instance.
+- [ ] Decide fork display name (default: keep "Open Chess"; GPL-3.0 retained either way).
+- Acceptance: `npm run dev` reachable through the MacBook tunnel; CI green on the fork.
+
+### Phase 1 — Openings depth
+
+1. **Weighted drill sessions**: session walks lines from the root; opponent replies picked
+   by explorer frequency (bundled snapshot, API as enrichment); user recalls their move.
+   Wrong answer = show once, re-ask (existing session logic extends naturally).
+2. **Repertoire tree manager**: branching view per side, add/remove branches, import PGN
+   (one or many lines), activate/deactivate lines without deleting.
+3. **Line stats**: accuracy/lapses per position and per line; "weakest 10 positions" entry point.
+4. **Offline frequency snapshot**: build script compressing top-move frequencies for plies 1–14
+   into `public/data`; drill works fully offline.
+- Acceptance: a full drill session offline, building and editing a real Sicilian repertoire,
+  stats visible after the session.
+
+### Phase 2 — Endgame patterns
+
+1. Pattern curriculum data model (id, category, material balance, key ideas text, generator spec).
+2. Procedural generator + Stockfish validation, seeded RNG so positions are reproducible.
+3. Practice mode vs engine with ramping strength (reuse lesson `practice` machinery), plus
+   "technique steps" mode for the few forced-sequence patterns.
+4. SM-2 scheduling per pattern; due queue on the endgames hub.
+5. Launch set: ≥20 patterns across checkmates / pawn / rook / minor-piece.
+- Acceptance: drill K+Q v K or Lucena with a never-before-seen position every card;
+  due queue schedules across days.
+
+### Phase 3 — Live coach (Dr. Wolf layer)
+
+1. In-game shallow classification pipeline (fast depth, debounced, cancel on move).
+2. Coach panel in the game screen: post-move reasons (reuse `explain.ts`), threat narration
+   after opponent moves, blunder warning *before* confirm when assist allows.
+3. Hint-with-why button.
+4. Optional TTS voice toggle (Web Speech API).
+5. On/off granularity in settings (off / key moments / full commentary).
+- Acceptance: play a full league game with commentary on key moments; no visible text added
+  outside the 8-language i18n system.
+
+### Phase 4 — Styling
+
+1. Custom square colors + a few extra piece sets + live preview in settings.
+- Acceptance: custom theme persists, all boards render it, WCAG contrast check for pieces.
+
+### Phase 5 — Integration
+
+- Opening sparring: bots steered toward *your* repertoire lines so you practice against them.
+- Review→endgame handoff: "this endgame technique lost you half a point — drill it" deep link.
+- Coach coverage for endgame practice sessions.
+
+## 4. Standing decisions
+
+- **License**: GPL-3.0 inherited; fork stays public and open. chessground is GPL — no way around it, none wanted.
+- **Upstream sync**: `upstream/main` tracked; sync opportunistically per area, no schedule.
+  Our heavy changes (openings, endgames, coach) are exactly where upstream is thin, so
+  conflicts should stay rare.
+- **i18n**: upstream test requires key parity across es/en/fr/it/zh/ja/pl/tr. Keep the rule;
+  author en+es carefully, fill the rest machine-assisted. Do not strip languages — that would
+  fork the UI text files away from upstream permanently.
+- **No online play** between people — upstream scope rule, matches our goal anyway.
+- **No feature gates, ever.** "No limits" is the product.
+- **Supabase sync**: leave optional/dormant as upstream has it.
+
+## 5. Explicit non-goals (this fork)
+
+- No accounts/paywalls/ads. No copying chess.com or Dr. Wolf assets, audio, or text —
+  the *architecture* is the lesson, the content is ours.
+- No native iOS build (PWA on the phone is enough; Android APK exists if wanted).
+- No rewrite of the engine layer — Stockfish WASM as-is.
