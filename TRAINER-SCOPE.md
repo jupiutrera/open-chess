@@ -239,3 +239,15 @@ with persistent IndexedDB cache already covers realistic weighting offline.
   spaced-repetition puzzles automatically (`/puzzles/mistakes`).
 - 613 unit tests green; everything live in production.
 
+### 2026-12-07 (final) — one progression system across all three pillars
+
+- **XP unification**: endgame XP was session-only and evaporated; games paid nothing at all. Now
+  every pillar feeds the persistent levels — drills, endgame successes, and finished bot games
+  (win 30 / draw 15 / loss 10; sub-ten-ply games pay nothing so resignation cannot be farmed).
+- **The level chip goes global**: beside the Home greeting with a hairline fill toward the next
+  level, shared as one component across both trainers. Level-ups in endgames toast the moment they
+  happen (endgame sessions have no summary screen).
+- **Upstream fix**: challenge elo toasts rendered 'âˆ’25' — the minus sign was double-encoded UTF-8;
+  reported as jupiutrera/open-chess#85.
+- Fork confirmed current with upstream (0 behind, 28 ahead).
+
