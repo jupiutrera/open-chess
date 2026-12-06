@@ -200,7 +200,9 @@
       "off": "No",
       "key": "Momentos clave",
       "full": "Total",
-      "hint": "Momentos clave habla solo ante errores, fallos y hallazgos brillantes — el silencio es la norma."
+      "hint": "Momentos clave habla solo ante errores, fallos y hallazgos brillantes — el silencio es la norma.",
+      "voice": "Leer los comentarios en voz alta",
+      "voiceHint": "El dispositivo los pronuncia en el idioma de la app — sin descargas de audio."
     }
   },
   "bots": {

@@ -13,6 +13,8 @@ export function AssistToggles({ hide = [] }: { hide?: (keyof AssistSettings)[] }
   const assist = useSettings((s) => s.assist)
   const set = useSettings((s) => s.set)
   const coach = useSettings((s) => s.coach)
+  const voice = useSettings((s) => s.coachVoice)
+  const setVoice = (v: boolean) => set({ coachVoice: v })
   return (
     <div className="divide-y divide-line">
       <div className="py-3">
@@ -28,6 +30,9 @@ export function AssistToggles({ hide = [] }: { hide?: (keyof AssistSettings)[] }
           ]}
         />
         <p className="mt-1 text-xs text-fg-3">{t('play.coachOpt.hint')}</p>
+        <div className="mt-2">
+          <Toggle checked={voice} onChange={setVoice} label={t('play.coachOpt.voice')} hint={t('play.coachOpt.voiceHint')} />
+        </div>
       </div>
       {KEYS.filter((k) => !hide.includes(k)).map((k) => (
         <Toggle

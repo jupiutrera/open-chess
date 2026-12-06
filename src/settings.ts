@@ -59,6 +59,8 @@ export interface Settings {
   lichessToken: string
   /** live coach verbosity: off, key moments only, or full commentary */
   coach: 'off' | 'key' | 'full'
+  /** read coach lines aloud with the device's speech synthesis */
+  coachVoice: boolean
   set: (patch: Partial<Omit<Settings, 'set'>>) => void
 }
 
@@ -81,6 +83,7 @@ export const useSettings = create<Settings>()(
       assist: { eval: false, threats: false, suggest: false, feedback: true, engine: false },
       lichessToken: '',
       coach: 'full',
+      coachVoice: false,
       set: (patch) => set(patch),
     }),
     {

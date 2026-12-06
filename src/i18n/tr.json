@@ -200,7 +200,9 @@
       "off": "Kapalı",
       "key": "Kritik anlar",
       "full": "Tam",
-      "hint": "Kritik anlar yalnızca hatalar, kaçırılanlar ve parlak buluşlar için konuşur — sessizlik esastır."
+      "hint": "Kritik anlar yalnızca hatalar, kaçırılanlar ve parlak buluşlar için konuşur — sessizlik esastır.",
+      "voice": "Koç yorumlarını sesli oku",
+      "voiceHint": "Cihaz, uygulamanın dilinde seslendirir — ses indirme yok."
     }
   },
   "bots": {
