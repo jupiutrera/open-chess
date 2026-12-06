@@ -606,5 +606,33 @@
         "Remis. Nietypowe."
       ]
     }
+  },
+  "packs": {
+    "italian-white": {
+      "0x4": "Włoski goniec spogląda na f7 — najsłabsze pole w obozie czarnych, którego broni jedynie król. Z tej presji wyrasta każdy włoski pomysł.",
+      "0x6": "c3 przygotowuje d4 : pionek wspiera później drugiego centralnego pionka, niczego nie blokując. Cichy, ale trujący — środek jest bronią długoterminową.",
+      "0x8": "Giuoco Piano — cicha gra. Wzmacniasz e4 i utrzymujesz elastyczność środka, zamiast zajmować miejsce, zanim Twoje elementy będą gotowe.",
+      "0x10": "Bezpieczeństwo króla przede wszystkim: roszada łączy także wieże, aby mogły walczyć o centralne pliki, które za chwilę się otworzą.",
+      "0x12": "Wieża należy do e1: naciska na półotwarty e-pilot i wspiera przygotowywane przez ciebie centralne uderzenie.",
+      "1x4": "Włoski goniec spogląda na f7 — najsłabsze pole w obozie czarnych, którego broni jedynie król.",
+      "1x6": "Przeciwko Dwóm Rycerzom zachowujesz spokój: d3 utrzymuje wszystko w dobrej kondycji. Aktywni rycerze czarnych nie mają jeszcze celów – spraw, żeby to udowodnili.",
+      "3x6": "Czarne wybrały ciche Be7 , więc od razu uderzasz w środek: d4 zajmuje miejsce, zanim zakończą się rozwijać.",
+      "3x10": "Handluj hetmanami, gdy twoje figury są lepsze: nie musisz się bać ataku w grze środkowej, a bardziej aktywna armia wygrywa zakończenie."
+    },
+    "london-white": {
+      "0x2": "Londyński goniec wychodzi PRZED e3 — rozwijaj go poza łańcuchem pionków, w przeciwnym razie byłby zamknięty na zawsze. Cały sens systemu.",
+      "0x4": "Solidna ściana: e3 obsługuje d4 . Tak, wiąże się to z drugim gońcem – właśnie dlatego goniec londyński ruszył pierwszy.",
+      "0x12": "Bg3 wycofuje się zamiast handlować: wymiana na d6 rozwiązałaby dla nich problem złego gońca czarnych. Trzymaj swojego gońca; to w nich leży problem."
+    },
+    "caro-black": {
+      "0x1": "Caro-Kann: następnie uderzysz w środek ...d5 i w przeciwieństwie do Francuzów, twój goniec z jasnymi kwadratami pozostanie wolny.",
+      "0x3": "...d5 na raz — cały punkt otwarcia. Nigdy nie broń się pasywnie: Caro walczy o środek od pierwszego ruchu.",
+      "0x7": "Nagroda Caro: goniec aktywnie rozwija się do f5 PRZED ...e6 — jeden ruch później i zostanie zablokowany.",
+      "1x9": "Przeciwko Natarciu, wkrótce uderz w podstawę łańcucha białych za pomocą ...c5 — łańcuch jest tak silny, jak jego najbardziej wysunięty do tyłu pionek."
+    },
+    "nimzo-black": {
+      "0x5": "Przypinka Nimzo-Indian: walczysz o środek bez pionków — nacisk na e4 — a białe muszą wybierać pomiędzy podwojonymi pionkami c lub powolnym rozwojem.",
+      "1x5": "Ta sama przypinka, ten sam pomysł: Bxc3+ kolejne rozdania Białe podwójne pionki — trwała słabość, którą możesz atakować przez całą grę."
+    }
   }
 }

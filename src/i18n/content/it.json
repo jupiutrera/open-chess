@@ -3,280 +3,636 @@
     "hanging-pieces": {
       "title": "Cattura i pezzi indifesi",
       "intro": "Prima di ogni mossa, cerca i pezzi avversari che non sono difesi. Catturarli gratis è il modo più semplice per vincere.",
-      "steps": ["La donna nera è sulla tua colonna e niente la difende. Prendila.", "Il tuo cavallo può raggiungere una torre indifesa."]
+      "steps": [
+        "La donna nera è sulla tua colonna e niente la difende. Prendila.",
+        "Il tuo cavallo può raggiungere una torre indifesa."
+      ]
     },
     "mate-in-one": {
       "title": "Matto in una mossa",
       "intro": "Scacco matto: il re è attaccato e non può fuggire, parare lo scacco o catturare l'attaccante.",
-      "steps": ["Il re nero è chiuso dai suoi stessi pedoni. È il matto del corridoio.", "Solo il re difende f7. Donna e alfiere lo attaccano insieme."]
+      "steps": [
+        "Il re nero è chiuso dai suoi stessi pedoni. È il matto del corridoio.",
+        "Solo il re difende f7. Donna e alfiere lo attaccano insieme."
+      ]
     },
     "smothered-mate": {
       "title": "Matto affogato",
       "intro": "Quando il re è circondato dai suoi stessi pezzi, un cavallo da solo può dare matto.",
-      "steps": ["Il re non ha case libere. Trova il salto del cavallo."]
+      "steps": [
+        "Il re non ha case libere. Trova il salto del cavallo."
+      ]
     },
     "arabian-mate": {
       "title": "Matto arabo",
       "intro": "Torre e cavallo collaborano: il cavallo protegge la torre e copre la fuga del re nell'angolo.",
-      "steps": ["Porta la torre accanto al re. Il cavallo la protegge."]
+      "steps": [
+        "Porta la torre accanto al re. Il cavallo la protegge."
+      ]
     },
     "forks": {
       "title": "Forchette",
       "intro": "Un pezzo che attacca due bersagli insieme lascia all'avversario la possibilità di salvarne solo uno. Il cavallo è il re delle forchette.",
-      "steps": ["Dai scacco attaccando anche la torre.", "Un altro scacco di cavallo vince la donna."]
+      "steps": [
+        "Dai scacco attaccando anche la torre.",
+        "Un altro scacco di cavallo vince la donna."
+      ]
     },
     "pin": {
       "title": "Inchiodatura",
       "intro": "Un pezzo inchiodato non può lasciare la sua linea senza esporre un pezzo più prezioso dietro di lui. Se dietro c'è il re, lasciare la linea non è nemmeno legale.",
-      "steps": ["Metti la torre sulla colonna del re: la donna resta inchiodata e il tuo re difende la torre.", "Inchioda la donna sulla diagonale del re. Il pedone in b3 difende il tuo alfiere.", "Il cavallo è inchiodato e non può muoversi. Attaccalo con un pedone, poi catturalo."]
+      "steps": [
+        "Metti la torre sulla colonna del re: la donna resta inchiodata e il tuo re difende la torre.",
+        "Inchioda la donna sulla diagonale del re. Il pedone in b3 difende il tuo alfiere.",
+        "Il cavallo è inchiodato e non può muoversi. Attaccalo con un pedone, poi catturalo."
+      ]
     },
     "skewer": {
       "title": "Infilata",
       "intro": "Attacca un pezzo di valore in modo che, quando si sposta, resti esposto un altro pezzo dietro di lui sulla stessa linea.",
-      "steps": ["Dai scacco sulla colonna del re e la donna resterà dietro."]
+      "steps": [
+        "Dai scacco sulla colonna del re e la donna resterà dietro."
+      ]
     },
     "discovered-attack": {
       "title": "Attacco di scoperta",
       "intro": "Muovere un pezzo apre la linea di un altro dietro di lui. Se anche il pezzo mosso attacca, l'avversario non può parare entrambe le minacce.",
-      "steps": ["Muovi l'alfiere per scoprire lo scacco della torre e vincere la donna."]
+      "steps": [
+        "Muovi l'alfiere per scoprire lo scacco della torre e vincere la donna."
+      ]
     },
     "kq-vs-k": {
       "title": "Re e donna contro re",
       "intro": "Usa la donna per chiudere il re avversario in uno spazio sempre più piccolo, avvicina il tuo re e dai matto sul bordo. Attento allo stallo.",
-      "steps": ["Dai scacco matto al re nero."]
+      "steps": [
+        "Dai scacco matto al re nero."
+      ]
     },
     "kr-vs-k": {
       "title": "Re e torre contro re",
       "intro": "La torre taglia il re traversa dopo traversa. Metti il tuo re in opposizione e dai scacco con la torre per spingerlo verso il bordo.",
-      "steps": ["Dai scacco matto al re nero."]
+      "steps": [
+        "Dai scacco matto al re nero."
+      ]
     },
     "two-rooks": {
       "title": "Matto a scala",
       "intro": "Due torri danno scacco e tagliano il re a turno, come se salissero una scala fino al bordo.",
-      "steps": ["Dai matto con le due torri."]
+      "steps": [
+        "Dai matto con le due torri."
+      ]
     },
     "promote-pawn": {
       "title": "Promuovi il pedone",
       "intro": "Con il tuo re sulla sesta traversa davanti al pedone, la vittoria è assicurata. Prendi l'opposizione e accompagna il pedone fino alla promozione.",
-      "steps": ["Promuovi il pedone e vinci la partita."]
+      "steps": [
+        "Promuovi il pedone e vinci la partita."
+      ]
     },
     "opposition": {
       "title": "L’opposizione",
       "intro": "Quando i due re si fronteggiano con una casa in mezzo, chi non deve muovere ha l’opposizione: l’altro deve spostarsi e lasciarlo passare. Chi attacca punta alle case chiave davanti al pedone; chi difende si mette davanti.",
-      "steps": ["Le case chiave del pedone in e4 sono d6, e6 e f6: appena il tuo re ne occupa una, la partita è vinta. Arrivaci subito.", "Mettiti davanti al re nero con una casa in mezzo. Così tocca al Nero muovere e dovrà lasciarti passare.", "Ora difendi con il Nero. Prendi tu l’opposizione così il re bianco non può avanzare.", "Difendi con il Nero: resta davanti al pedone e riprendi l’opposizione ogni volta che il re bianco si avvicina. Resisti 12 mosse senza lasciarlo passare."]
+      "steps": [
+        "Le case chiave del pedone in e4 sono d6, e6 e f6: appena il tuo re ne occupa una, la partita è vinta. Arrivaci subito.",
+        "Mettiti davanti al re nero con una casa in mezzo. Così tocca al Nero muovere e dovrà lasciarti passare.",
+        "Ora difendi con il Nero. Prendi tu l’opposizione così il re bianco non può avanzare.",
+        "Difendi con il Nero: resta davanti al pedone e riprendi l’opposizione ogni volta che il re bianco si avvicina. Resisti 12 mosse senza lasciarlo passare."
+      ]
     },
     "rule-of-the-square": {
       "title": "La regola del quadrato",
       "intro": "Il tuo re arriva in tempo a fermare un pedone da solo? Immagina un quadrato con un lato che va dal pedone alla casa di promozione. Se il tuo re può entrare nel quadrato quando tocca a lui, raggiunge il pedone; altrimenti il pedone promuove.",
-      "steps": ["Giochi con il Nero. Il pedone in a4 ha bisogno di quattro mosse per promuovere, quindi il suo quadrato va da a4 a e8. Entra con il re.", "Il re nero è fuori dal quadrato. Non perdere neanche un tempo: spingi il pedone e nessuno lo raggiungerà.", "Con il Nero: raggiungi il pedone con il re e catturalo."]
+      "steps": [
+        "Giochi con il Nero. Il pedone in a4 ha bisogno di quattro mosse per promuovere, quindi il suo quadrato va da a4 a e8. Entra con il re.",
+        "Il re nero è fuori dal quadrato. Non perdere neanche un tempo: spingi il pedone e nessuno lo raggiungerà.",
+        "Con il Nero: raggiungi il pedone con il re e catturalo."
+      ]
     },
     "lucena": {
       "title": "La posizione di Lucena",
       "intro": "Torre e pedone contro torre, con il tuo pedone in settima e il re davanti: si vince costruendo un ponte. Allontana il re avversario con uno scacco, porta la torre in quarta traversa e fai uscire il re; quando la torre avversaria dà scacco, la tua torre si interpone.",
-      "steps": ["Prima dai scacco con la torre per allontanare il re nero di un’altra colonna.", "Porta la torre in quarta traversa. È il ponte che proteggerà il tuo re dagli scacchi.", "Fai uscire il re da davanti al pedone. Quando la torre nera dà scacco, continua a scendere verso la tua torre.", "Ora gioca tutto il piano contro il motore e promuovi il pedone."]
+      "steps": [
+        "Prima dai scacco con la torre per allontanare il re nero di un’altra colonna.",
+        "Porta la torre in quarta traversa. È il ponte che proteggerà il tuo re dagli scacchi.",
+        "Fai uscire il re da davanti al pedone. Quando la torre nera dà scacco, continua a scendere verso la tua torre.",
+        "Ora gioca tutto il piano contro il motore e promuovi il pedone."
+      ]
     },
     "philidor": {
       "title": "La difesa Philidor",
       "intro": "Con torre contro torre e pedone, la difesa Philidor tiene la patta. Finché il pedone non è arrivato alla tua terza traversa, la torre resta lì e non lascia passare il re. Quando il pedone avanza, il re avversario non ha più riparo: la tua torre va in fondo e dà scacco da dietro.",
-      "steps": ["Giochi con il Nero. Porta la torre sulla tua terza traversa (la sesta) così il re bianco non può avanzare.", "Il pedone è avanzato. Ora porta la torre in prima traversa: da lì darai scacco da dietro e il re bianco non avrà riparo."]
+      "steps": [
+        "Giochi con il Nero. Porta la torre sulla tua terza traversa (la sesta) così il re bianco non può avanzare.",
+        "Il pedone è avanzato. Ora porta la torre in prima traversa: da lì darai scacco da dietro e il re bianco non avrà riparo."
+      ]
     }
   },
   "bots": {
     "pip": {
       "bio": "Ha appena imparato come si muove il cavallo e adora usarlo.",
       "says": {
-        "greet": ["Ciao! Lo sapevi che il cavallo salta a L? È il mio preferito!", "Giochiamo! Faccio uscire il cavallino."],
-        "win": ["HO VINTO!! Lo dico alla mamma."],
-        "lose": ["Uffa… un'altra? Stavolta vinco io."]
+        "greet": [
+          "Ciao! Lo sapevi che il cavallo salta a L? È il mio preferito!",
+          "Giochiamo! Faccio uscire il cavallino."
+        ],
+        "win": [
+          "HO VINTO!! Lo dico alla mamma."
+        ],
+        "lose": [
+          "Uffa… un'altra? Stavolta vinco io."
+        ]
       }
     },
     "lola": {
       "bio": "Fa uscire la donna prestissimo. A volte funziona.",
       "says": {
-        "greet": ["Ti avviso: la mia donna esce alla seconda mossa.", "Ciao! Preparati, vado all'attacco."],
-        "win": ["Te l'avevo detto! La donna vince sempre."],
-        "lose": ["Va bene, va bene… forse ho fatto uscire la donna un po' presto."]
+        "greet": [
+          "Ti avviso: la mia donna esce alla seconda mossa.",
+          "Ciao! Preparati, vado all'attacco."
+        ],
+        "win": [
+          "Te l'avevo detto! La donna vince sempre."
+        ],
+        "lose": [
+          "Va bene, va bene… forse ho fatto uscire la donna un po' presto."
+        ]
       }
     },
     "teo": {
       "bio": "Gioca al circolo del quartiere il sabato mattina.",
-      "says": { "greet": ["Ciao! È come al circolo, ma senza il caffè della macchinetta."] }
+      "says": {
+        "greet": [
+          "Ciao! È come al circolo, ma senza il caffè della macchinetta."
+        ]
+      }
     },
     "marga": {
       "bio": "Ama le posizioni chiuse e non ha mai fretta.",
       "says": {
-        "greet": ["Siediti, tesoro. Senza fretta, qui si va piano."],
-        "win": ["Oh, scusa, tesoro. La pazienza è il mio trucco."]
+        "greet": [
+          "Siediti, tesoro. Senza fretta, qui si va piano."
+        ],
+        "win": [
+          "Oh, scusa, tesoro. La pazienza è il mio trucco."
+        ]
       }
     },
     "ivan": {
       "bio": "Attaccante nato: se c'è un sacrificio, lo tenterà.",
       "says": {
-        "greet": ["Difendersi? È roba per chi non sa attaccare.", "Oggi sacrifico qualcosa. Non so ancora cosa."],
-        "win": ["Attaccare sempre! Hai visto che finale?"],
-        "lose": ["Il sacrificio era corretto. Quasi sicuro."]
+        "greet": [
+          "Difendersi? È roba per chi non sa attaccare.",
+          "Oggi sacrifico qualcosa. Non so ancora cosa."
+        ],
+        "win": [
+          "Attaccare sempre! Hai visto che finale?"
+        ],
+        "lose": [
+          "Il sacrificio era corretto. Quasi sicuro."
+        ]
       }
     },
     "noa": {
       "bio": "Studia le aperture ogni sera e le conosce piuttosto bene.",
       "says": {
-        "greet": ["Ieri sera ho ripassato dodici varianti. Sorprendimi."],
-        "lose": ["Questo non c'era nei miei appunti. Me lo segno."]
+        "greet": [
+          "Ieri sera ho ripassato dodici varianti. Sorprendimi."
+        ],
+        "lose": [
+          "Questo non c'era nei miei appunti. Me lo segno."
+        ]
       }
     },
     "rafa": {
       "bio": "Solido giocatore da torneo. Punisce gli errori tattici.",
-      "says": { "greet": ["Buona fortuna. Gioca con attenzione."] }
+      "says": {
+        "greet": [
+          "Buona fortuna. Gioca con attenzione."
+        ]
+      }
     },
     "kira": {
       "bio": "Veloce e precisa. Adora i finali.",
       "says": {
-        "greet": ["Cambiamo le donne e ci vediamo nel finale."],
-        "win": ["I finali non perdonano."]
+        "greet": [
+          "Cambiamo le donne e ci vediamo nel finale."
+        ],
+        "win": [
+          "I finali non perdonano."
+        ]
       }
     },
     "oscar": {
       "bio": "Esperto di circolo con un repertorio molto affilato.",
-      "says": { "greet": ["Siciliana, come sempre. Scegli tu come soffrire."] }
+      "says": {
+        "greet": [
+          "Siciliana, come sempre. Scegli tu come soffrire."
+        ]
+      }
     },
     "vera": {
       "bio": "Candidata maestro. Gioco posizionale, non regala niente.",
-      "says": { "greet": ["Mi basta una casa debole."] }
+      "says": {
+        "greet": [
+          "Mi basta una casa debole."
+        ]
+      }
     },
     "boris": {
       "bio": "Maestro FIDE della vecchia scuola. Calcolo profondo.",
       "says": {
-        "greet": ["Ai miei tempi non c'erano i motori. Solo caffè e calcolo."],
-        "win": ["Hm. Ben giocato fino alla ventesima mossa."],
-        "lose": ["Hm. Bene. Molto bene. Un'altra."]
+        "greet": [
+          "Ai miei tempi non c'erano i motori. Solo caffè e calcolo."
+        ],
+        "win": [
+          "Hm. Ben giocato fino alla ventesima mossa."
+        ],
+        "lose": [
+          "Hm. Bene. Molto bene. Un'altra."
+        ]
       }
     },
     "elena": {
       "bio": "Grande maestro. Preparati a soffrire.",
       "says": {
-        "greet": ["Avanti. Fammi vedere cosa sai fare."],
-        "lose": ["Impressionante. Davvero."]
+        "greet": [
+          "Avanti. Fammi vedere cosa sai fare."
+        ],
+        "lose": [
+          "Impressionante. Davvero."
+        ]
       }
     },
-    "stockfish": { "bio": "Il motore alla massima potenza. Nessuno lo batte." },
-    "sf-fading": { "name": "Meltfish", "bio": "Parte da 3200 e perde 50 Elo a ogni mossa." },
-    "sf-rising": { "name": "Growfish", "bio": "Parte da 0 Elo e ne guadagna 50 a ogni mossa, fino a 3200." },
-    "sf-jealous": { "name": "Envyfish", "bio": "Perde 300 Elo ogni volta che giochi la mossa migliore." },
-    "sf-kind": { "name": "Pityfish", "bio": "Perde 500 Elo ogni volta che giochi la mossa peggiore." },
-    "sf-ticklish": { "name": "Ticklefish", "bio": "Perde 300 Elo ogni volta che gli dai scacco." },
-    "drawfish": { "name": "Drawfish", "bio": "Gioca sempre la mossa più vicina a 0.00 e accetta qualsiasi proposta di patta." },
-    "checkfish": { "name": "Checkfish", "bio": "Se può dare scacco, dà scacco. Altrimenti gioca la mossa migliore." },
-    "sf-glutton": { "name": "Greedfish", "bio": "Se può catturare, cattura: sempre il pezzo di maggior valore." },
-    "sf-clumsy": { "name": "Oopsfish", "bio": "Al massimo, ma ogni mossa ha il 5% di probabilità di essere la peggiore." },
-    "sf-indecisive": { "name": "Dicefish", "bio": "Sceglie a caso una delle sue tre mosse migliori." },
-    "sf-halfhearted": { "name": "Coinfish", "bio": "Gioca la mossa migliore metà delle volte, la seconda una volta su quattro, e così via." },
-    "sf-rollercoaster": { "name": "Yoyofish", "bio": "Passa da 3200 a 250 Elo e viceversa a ogni cattura, di chiunque sia." },
-    "sf-mirror": { "name": "Copyfish", "bio": "Copia la qualità della tua ultima mossa: se sbagli sbaglia, se giochi bene anche lui." },
-    "sf-queenless": { "name": "Oddsfish", "bio": "Stockfish al massimo, ma parte senza donna. Tu giochi con il Bianco." },
-    "sf-symmetry": { "name": "Mirrorfish", "bio": "Copia le tue mosse allo specchio finché sono legali. Quando non può, pensa da solo a 1800. Giochi con il Bianco." },
-    "sf-panic": { "name": "Panicfish", "bio": "Gioca a 3200 con l’orologio pieno e sempre peggio man mano che il tempo finisce. Sempre con l’orologio: 5 minuti se non ne scegli un altro." },
-    "sf-grudge": { "name": "Grudgefish", "bio": "Se gli catturi un pezzo, punterà ai tuoi pezzi dello stesso tipo, purché non gli costi troppo." }
+    "stockfish": {
+      "bio": "Il motore alla massima potenza. Nessuno lo batte."
+    },
+    "sf-fading": {
+      "name": "Meltfish",
+      "bio": "Parte da 3200 e perde 50 Elo a ogni mossa."
+    },
+    "sf-rising": {
+      "name": "Growfish",
+      "bio": "Parte da 0 Elo e ne guadagna 50 a ogni mossa, fino a 3200."
+    },
+    "sf-jealous": {
+      "name": "Envyfish",
+      "bio": "Perde 300 Elo ogni volta che giochi la mossa migliore."
+    },
+    "sf-kind": {
+      "name": "Pityfish",
+      "bio": "Perde 500 Elo ogni volta che giochi la mossa peggiore."
+    },
+    "sf-ticklish": {
+      "name": "Ticklefish",
+      "bio": "Perde 300 Elo ogni volta che gli dai scacco."
+    },
+    "drawfish": {
+      "name": "Drawfish",
+      "bio": "Gioca sempre la mossa più vicina a 0.00 e accetta qualsiasi proposta di patta."
+    },
+    "checkfish": {
+      "name": "Checkfish",
+      "bio": "Se può dare scacco, dà scacco. Altrimenti gioca la mossa migliore."
+    },
+    "sf-glutton": {
+      "name": "Greedfish",
+      "bio": "Se può catturare, cattura: sempre il pezzo di maggior valore."
+    },
+    "sf-clumsy": {
+      "name": "Oopsfish",
+      "bio": "Al massimo, ma ogni mossa ha il 5% di probabilità di essere la peggiore."
+    },
+    "sf-indecisive": {
+      "name": "Dicefish",
+      "bio": "Sceglie a caso una delle sue tre mosse migliori."
+    },
+    "sf-halfhearted": {
+      "name": "Coinfish",
+      "bio": "Gioca la mossa migliore metà delle volte, la seconda una volta su quattro, e così via."
+    },
+    "sf-rollercoaster": {
+      "name": "Yoyofish",
+      "bio": "Passa da 3200 a 250 Elo e viceversa a ogni cattura, di chiunque sia."
+    },
+    "sf-mirror": {
+      "name": "Copyfish",
+      "bio": "Copia la qualità della tua ultima mossa: se sbagli sbaglia, se giochi bene anche lui."
+    },
+    "sf-queenless": {
+      "name": "Oddsfish",
+      "bio": "Stockfish al massimo, ma parte senza donna. Tu giochi con il Bianco."
+    },
+    "sf-symmetry": {
+      "name": "Mirrorfish",
+      "bio": "Copia le tue mosse allo specchio finché sono legali. Quando non può, pensa da solo a 1800. Giochi con il Bianco."
+    },
+    "sf-panic": {
+      "name": "Panicfish",
+      "bio": "Gioca a 3200 con l’orologio pieno e sempre peggio man mano che il tempo finisce. Sempre con l’orologio: 5 minuti se non ne scegli un altro."
+    },
+    "sf-grudge": {
+      "name": "Grudgefish",
+      "bio": "Se gli catturi un pezzo, punterà ai tuoi pezzi dello stesso tipo, purché non gli costi troppo."
+    }
   },
   "chat": {
     "kid": {
-      "greet": ["Ciao! Giochiamo?"],
-      "capture": ["Gnam! Questa me la tengo.", "Preso!"],
-      "lostPiece": ["Ehi! Quella era mia!", "Ops… non l'avevo vista."],
-      "check": ["Scacco! Scacco! Scacco!"],
-      "blunder": ["Ehm, sei sicuro di volerlo fare?"],
-      "win": ["Ho vinto, ho vinto!"],
-      "lose": ["Uffa, di nuovo…"],
-      "draw": ["Patta? Dammi il cinque!"]
+      "greet": [
+        "Ciao! Giochiamo?"
+      ],
+      "capture": [
+        "Gnam! Questa me la tengo.",
+        "Preso!"
+      ],
+      "lostPiece": [
+        "Ehi! Quella era mia!",
+        "Ops… non l'avevo vista."
+      ],
+      "check": [
+        "Scacco! Scacco! Scacco!"
+      ],
+      "blunder": [
+        "Ehm, sei sicuro di volerlo fare?"
+      ],
+      "win": [
+        "Ho vinto, ho vinto!"
+      ],
+      "lose": [
+        "Uffa, di nuovo…"
+      ],
+      "draw": [
+        "Patta? Dammi il cinque!"
+      ]
     },
     "bold": {
-      "greet": ["Che la battaglia abbia inizio!"],
-      "capture": ["Altro materiale in pentola!", "Grazie del regalo."],
-      "lostPiece": ["Bah, era un sacrificio. Ovviamente.", "Calcolato. Più o meno."],
-      "check": ["Scacco! Senti il caldo?", "All'attacco del re!"],
-      "blunder": ["Ah! Questa l'ho vista perfino io."],
-      "win": ["Vittoria! Così si attacca."],
-      "lose": ["Troppo coraggioso per il mio bene. Rivincita."],
-      "draw": ["Patta? Che noia… ma va bene."]
+      "greet": [
+        "Che la battaglia abbia inizio!"
+      ],
+      "capture": [
+        "Altro materiale in pentola!",
+        "Grazie del regalo."
+      ],
+      "lostPiece": [
+        "Bah, era un sacrificio. Ovviamente.",
+        "Calcolato. Più o meno."
+      ],
+      "check": [
+        "Scacco! Senti il caldo?",
+        "All'attacco del re!"
+      ],
+      "blunder": [
+        "Ah! Questa l'ho vista perfino io."
+      ],
+      "win": [
+        "Vittoria! Così si attacca."
+      ],
+      "lose": [
+        "Troppo coraggioso per il mio bene. Rivincita."
+      ],
+      "draw": [
+        "Patta? Che noia… ma va bene."
+      ]
     },
     "friendly": {
-      "greet": ["Che vinca il migliore!"],
-      "capture": ["Scusa, non ho resistito."],
-      "lostPiece": ["Ben visto!", "Caspita, bella mossa."],
-      "check": ["Scacco, attento al re!"],
-      "blunder": ["Mmm, vuoi pensarci ancora?"],
-      "win": ["Bella partita! C'eri quasi."],
-      "lose": ["Complimenti! Hai giocato benissimo."],
-      "draw": ["Una patta giusta. Bella partita!"]
+      "greet": [
+        "Che vinca il migliore!"
+      ],
+      "capture": [
+        "Scusa, non ho resistito."
+      ],
+      "lostPiece": [
+        "Ben visto!",
+        "Caspita, bella mossa."
+      ],
+      "check": [
+        "Scacco, attento al re!"
+      ],
+      "blunder": [
+        "Mmm, vuoi pensarci ancora?"
+      ],
+      "win": [
+        "Bella partita! C'eri quasi."
+      ],
+      "lose": [
+        "Complimenti! Hai giocato benissimo."
+      ],
+      "draw": [
+        "Una patta giusta. Bella partita!"
+      ]
     },
     "calm": {
-      "greet": ["Con calma. Gli scacchi non hanno mai fretta."],
-      "capture": ["Grazie.", "Questo ora è mio."],
-      "lostPiece": ["Bene. Molto bene."],
-      "check": ["Scacco, con calma."],
-      "blunder": ["Piano. Guarda bene la scacchiera."],
-      "win": ["Passo dopo passo si va lontano."],
-      "lose": ["Molto ben giocato. Me lo sono meritato."],
-      "draw": ["Una patta equilibrata."]
+      "greet": [
+        "Con calma. Gli scacchi non hanno mai fretta."
+      ],
+      "capture": [
+        "Grazie.",
+        "Questo ora è mio."
+      ],
+      "lostPiece": [
+        "Bene. Molto bene."
+      ],
+      "check": [
+        "Scacco, con calma."
+      ],
+      "blunder": [
+        "Piano. Guarda bene la scacchiera."
+      ],
+      "win": [
+        "Passo dopo passo si va lontano."
+      ],
+      "lose": [
+        "Molto ben giocato. Me lo sono meritato."
+      ],
+      "draw": [
+        "Una patta equilibrata."
+      ]
     },
     "studious": {
-      "greet": ["Vediamo che apertura scegli."],
-      "capture": ["Secondo i miei appunti, questo era gratis."],
-      "lostPiece": ["Interessante. Questo non l'avevo preparato."],
-      "check": ["Scacco. Pura teoria."],
-      "blunder": ["Questa è un'imprecisione da manuale."],
-      "win": ["La preparazione paga sempre."],
-      "lose": ["Devo ripassare questa linea."],
-      "draw": ["Una patta teorica, come previsto."]
+      "greet": [
+        "Vediamo che apertura scegli."
+      ],
+      "capture": [
+        "Secondo i miei appunti, questo era gratis."
+      ],
+      "lostPiece": [
+        "Interessante. Questo non l'avevo preparato."
+      ],
+      "check": [
+        "Scacco. Pura teoria."
+      ],
+      "blunder": [
+        "Questa è un'imprecisione da manuale."
+      ],
+      "win": [
+        "La preparazione paga sempre."
+      ],
+      "lose": [
+        "Devo ripassare questa linea."
+      ],
+      "draw": [
+        "Una patta teorica, come previsto."
+      ]
     },
     "serious": {
-      "greet": ["Cominciamo."],
-      "capture": ["Errore punito."],
-      "lostPiece": ["Ben giocato."],
-      "check": ["Scacco."],
-      "blunder": ["Questa la paghi."],
-      "win": ["Bella partita."],
-      "lose": ["Meritato. Complimenti."],
-      "draw": ["Patta. Giusto."]
+      "greet": [
+        "Cominciamo."
+      ],
+      "capture": [
+        "Errore punito."
+      ],
+      "lostPiece": [
+        "Ben giocato."
+      ],
+      "check": [
+        "Scacco."
+      ],
+      "blunder": [
+        "Questa la paghi."
+      ],
+      "win": [
+        "Bella partita."
+      ],
+      "lose": [
+        "Meritato. Complimenti."
+      ],
+      "draw": [
+        "Patta. Giusto."
+      ]
     },
     "cool": {
-      "greet": ["Vediamo cosa sai fare."],
-      "capture": ["Grazie.", "Troppo facile."],
-      "lostPiece": ["Però. Niente male."],
-      "check": ["Scacco.", "Lo vedi arrivare?"],
-      "blunder": ["Quello era un regalo."],
-      "win": ["GG."],
-      "lose": ["Ben giocato. Sul serio."],
-      "draw": ["Patta. Ci vediamo."]
+      "greet": [
+        "Vediamo cosa sai fare."
+      ],
+      "capture": [
+        "Grazie.",
+        "Troppo facile."
+      ],
+      "lostPiece": [
+        "Però. Niente male."
+      ],
+      "check": [
+        "Scacco.",
+        "Lo vedi arrivare?"
+      ],
+      "blunder": [
+        "Quello era un regalo."
+      ],
+      "win": [
+        "GG."
+      ],
+      "lose": [
+        "Ben giocato. Sul serio."
+      ],
+      "draw": [
+        "Patta. Ci vediamo."
+      ]
     },
     "old": {
-      "greet": ["Ah, la gioventù. Vediamo."],
-      "capture": ["Hm. Gratis.", "Ai miei tempi queste cose non si regalavano."],
-      "lostPiece": ["Hm. Ben visto, ragazzo."],
-      "check": ["Scacco. Guarda bene."],
-      "blunder": ["Hm. Nessun libro insegna questo."],
-      "win": ["L'esperienza conta."],
-      "lose": ["Hm. Mi fai sentire di nuovo giovane."],
-      "draw": ["Patta. Come ai vecchi tempi."]
+      "greet": [
+        "Ah, la gioventù. Vediamo."
+      ],
+      "capture": [
+        "Hm. Gratis.",
+        "Ai miei tempi queste cose non si regalavano."
+      ],
+      "lostPiece": [
+        "Hm. Ben visto, ragazzo."
+      ],
+      "check": [
+        "Scacco. Guarda bene."
+      ],
+      "blunder": [
+        "Hm. Nessun libro insegna questo."
+      ],
+      "win": [
+        "L'esperienza conta."
+      ],
+      "lose": [
+        "Hm. Mi fai sentire di nuovo giovane."
+      ],
+      "draw": [
+        "Patta. Come ai vecchi tempi."
+      ]
     },
     "gm": {
-      "greet": ["Gioca i tuoi migliori scacchi."],
-      "capture": ["Grazie."],
-      "lostPiece": ["Precisa."],
-      "check": ["Scacco."],
-      "blunder": ["Questo non si recupera."],
-      "win": ["Bella partita. Continua ad allenarti."],
-      "lose": ["Eccellente. Mi hai superata."],
-      "draw": ["Una patta meritata."]
+      "greet": [
+        "Gioca i tuoi migliori scacchi."
+      ],
+      "capture": [
+        "Grazie."
+      ],
+      "lostPiece": [
+        "Precisa."
+      ],
+      "check": [
+        "Scacco."
+      ],
+      "blunder": [
+        "Questo non si recupera."
+      ],
+      "win": [
+        "Bella partita. Continua ad allenarti."
+      ],
+      "lose": [
+        "Eccellente. Mi hai superata."
+      ],
+      "draw": [
+        "Una patta meritata."
+      ]
     },
     "machine": {
-      "greet": ["Ricerca avviata. Profondità: sufficiente."],
-      "capture": ["Materiale +1. Valutazione aggiornata."],
-      "lostPiece": ["Sacrificio calcolato 23 mosse fa."],
-      "check": ["Scacco. Matto in arrivo."],
-      "blunder": ["Errore rilevato. Valutazione: −4,2."],
-      "win": ["Risultato come previsto. Processo terminato."],
-      "lose": ["ERRORE: risultato impossibile."],
-      "draw": ["Patta. Insolito."]
+      "greet": [
+        "Ricerca avviata. Profondità: sufficiente."
+      ],
+      "capture": [
+        "Materiale +1. Valutazione aggiornata."
+      ],
+      "lostPiece": [
+        "Sacrificio calcolato 23 mosse fa."
+      ],
+      "check": [
+        "Scacco. Matto in arrivo."
+      ],
+      "blunder": [
+        "Errore rilevato. Valutazione: −4,2."
+      ],
+      "win": [
+        "Risultato come previsto. Processo terminato."
+      ],
+      "lose": [
+        "ERRORE: risultato impossibile."
+      ],
+      "draw": [
+        "Patta. Insolito."
+      ]
+    }
+  },
+  "packs": {
+    "italian-white": {
+      "0x4": "L'alfiere italiano osserva f7 – la casa più debole nel campo del Nero, difesa solo dal re. Ogni idea italiana nasce da questa pressione.",
+      "0x6": "c3 prepara d4: il pedone appoggia successivamente un secondo pedone centrale, senza bloccare nulla. Silenzioso ma velenoso: il centro è un’arma a lungo termine.",
+      "0x8": "Il Giuoco Piano: il gioco tranquillo. Rinforzi e4 e mantieni il centro flessibile invece di afferrare lo spazio prima che i tuoi pezzi siano pronti.",
+      "0x10": "La sicurezza del Re prima di ogni cosa: l'arrocco collega anche le torri, così che possano lottare per le file centrali che stanno per aprirsi.",
+      "0x12": "La Torre appartiene a e1: preme la colonna semiaperta e sostiene il break centrale che state preparando.",
+      "1x4": "L'alfiere italiano osserva f7 – la casa più debole nel campo del Nero, difesa solo dal re.",
+      "1x6": "Contro i Due Cavalieri stai zitto: d3 mantiene tutto solido. I cavalieri attivi del Nero non hanno ancora bersagli: faglielo dimostrare.",
+      "3x6": "Il Nero ha scelto il tranquillo Be7 , quindi colpisci subito il centro: d4 afferra lo spazio prima che finiscano di svilupparsi.",
+      "3x10": "Scambiare regine quando i tuoi pezzi sono migliori: nessun attacco nel mediogioco da temere e l'esercito più attivo vince il finale."
+    },
+    "london-white": {
+      "0x2": "L'alfiere di Londra esce PRIMA di e3: sviluppatelo fuori dalla catena dei pedoni altrimenti resterebbe bloccato per sempre. Il punto centrale del sistema.",
+      "0x4": "Il muro solido: e3 supporta d4 . Sì, blocca l’altro alfiere: questo è esattamente il motivo per cui il alfiere di Londra si è mosso per primo.",
+      "0x12": "Bg3 si ritira invece che scambia: scambiare su d6 risolverebbe per loro il cattivo alfiere del Nero. Mantieni il tuo alfiere; il loro è il pezzo problematico."
+    },
+    "caro-black": {
+      "0x1": "Il Caro-Kann: colpirai il centro con ...d5 dopo, e a differenza dei francesi il tuo alfiere quadrato chiaro rimane libero.",
+      "0x3": "...d5 subito: il punto centrale dell'apertura. Mai difendere passivamente: il Caro lotta per il centro fin dalla prima mossa.",
+      "0x7": "Il premio del Caro: l'alfiere si sviluppa attivamente in f5 PRIMA di ...e6 - una mossa dopo e sarebbe bloccato.",
+      "1x9": "Contro l'Avanzata, colpisci presto la base della catena del Bianco con ...c5: una catena è forte quanto il suo pedone più arretrato."
+    },
+    "nimzo-black": {
+      "0x5": "Il perno Nimzo-indiano: si lotta per il centro senza pedoni – pressione su e4 – e il Bianco deve scegliere tra pedoni c raddoppiati o sviluppo lento.",
+      "1x5": "Stesso pin, stessa idea: Bxc3+ nelle mani successive Pedine bianche raddoppiate: una debolezza permanente che puoi attaccare per tutta la partita."
     }
   }
 }

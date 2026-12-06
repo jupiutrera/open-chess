@@ -16,6 +16,7 @@ import { createInstance } from 'i18next'
 import { polishPlurals } from './polishPlurals'
 import { detectLang } from '../settings'
 import { localize, localizeList } from './content'
+import { STARTER_PACKS } from '../features/openings/starterPacks'
 import { LESSONS } from '../features/lessons/lessonData'
 import { BOTS } from '../features/play/bots'
 import { POOLS } from '../features/play/botChat'
@@ -70,6 +71,7 @@ describe('content translations', () => {
     for (const [ev, lines] of Object.entries(b.says ?? {})) expected.set(`bots.${b.id}.says.${ev}`, lines!.en.length)
   }
   for (const [style, pool] of Object.entries(POOLS)) for (const [ev, lines] of Object.entries(pool)) expected.set(`chat.${style}.${ev}`, lines.en.length)
+  for (const pack of STARTER_PACKS) for (const n of pack.notes ?? []) expected.set(`packs.${pack.id}.${n.line}x${n.ply}`, 'string')
 
   for (const [lang, json] of Object.entries({ fr: contentFr, it: contentIt, zh: contentZh, ja: contentJa, pl: contentPl })) {
     it(`${lang} covers every lesson and bot line`, () => {

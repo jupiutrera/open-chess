@@ -8,6 +8,9 @@ import { Panel } from '../../ui/kit'
 import { useDrill } from './useDrill'
 import { whyMove, type Why } from './whyMove'
 import { levelProgress } from './xp'
+import { packNote } from './starterPacks'
+import { localize } from '../../i18n/content'
+import type { Lang } from '../../settings'
 import { xpTotal } from './xp'
 import { latestOpening } from './openingsData'
 import { ROLE_BY_LETTER } from '../../chess/pieces'
@@ -32,7 +35,9 @@ function XpPops({ pops }: { pops: { id: number; amount: number }[] }) {
 
 /** The move just recalled, explained in principle language: the why at the exact moment it lands. */
 function WhyLine({ fenBefore, uci }: { fenBefore: string; uci: string }) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
+  // authored teaching notes win over mechanistic explanations: a human wrote them for this exact move
+  const note = useMemo(() => packNote(fenBefore, uci), [fenBefore, uci])
   const reasons = useMemo(() => whyMove(fenBefore, uci), [fenBefore, uci])
   const piece = (p: keyof typeof ROLE_BY_LETTER) => t(`common.piece.${ROLE_BY_LETTER[p]}`)
   const text = (w: Why): string => {
@@ -64,7 +69,7 @@ function WhyLine({ fenBefore, uci }: { fenBefore: string; uci: string }) {
   return (
     <div className="pop mt-3 flex items-start gap-2 rounded-xl bg-accent/10 p-3 text-sm">
       <Lightbulb size={18} weight="fill" className="mt-0.5 shrink-0 text-accent" />
-      <p className="text-fg-2">{reasons.map(text).join(' ')}</p>
+      <p className="text-fg-2">{note ? localize(note, i18n.language as Lang, note.path) : reasons.map(text).join(' ')}</p>
     </div>
   )
 }
