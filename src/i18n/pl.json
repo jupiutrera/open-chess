@@ -494,7 +494,8 @@
       "empty": "Najpierw dodaj linie do repertuaru w eksploratorze.",
       "hint": "Wskazówka",
       "level": "Poziom {{level}}",
-      "levelUp": "Awans! Poziom {{level}}"
+      "levelUp": "Awans! Poziom {{level}}",
+      "sumLifetime": "Celność ogólna"
     },
     "packs": {
       "title": "Repertuary startowe",
@@ -546,7 +547,8 @@
     "gapNote": "rozegrany w {{pct}}% gier — żadna linia nie odpowiada",
     "tree": "Drzewo",
     "treeShareHint": "Udział partii ludzkich w tej pozycji",
-    "treeTransposition": "Ta pozycja pojawia się również gdzie indziej w Twoim repertuarze"
+    "treeTransposition": "Ta pozycja pojawia się również gdzie indziej w Twoim repertuarze",
+    "accuracyHint": "Twoja całkowita celność w tej linii"
   },
   "endgames": {
     "title": "Końcówki",

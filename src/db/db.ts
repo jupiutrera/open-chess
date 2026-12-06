@@ -128,6 +128,19 @@ export interface KvRow extends SyncRow {
  * position is generated fresh from `seed` for every card, so there is nothing to sync but the
  * schedule — and even that is a training aid, not user content.
  */
+/**
+ * One drill answer, append-only and local: the accuracy history of every position. Deliberately
+ * not synced — it is training telemetry, not content, and it grows without bound.
+ */
+export interface DrillAttemptRow {
+  id?: number
+  epd: string
+  color: 'w' | 'b'
+  correct: number
+  ms: number
+  at: number
+}
+
 export interface EndgameRow {
   /** `endgame:<patternId>:<w|b>` */
   id: string
@@ -153,6 +166,7 @@ export class OpenChessDB extends Dexie {
   clones!: EntityTable<CloneRow, 'id'>
   book!: EntityTable<BookRow, 'id'>
   endgames!: EntityTable<EndgameRow, 'id'>
+  drillAttempts!: EntityTable<DrillAttemptRow, 'id'>
 
   constructor() {
     super('open-chess')
@@ -166,6 +180,7 @@ export class OpenChessDB extends Dexie {
     this.version(2).stores({ clones: 'id, createdAt' })
     this.version(3).stores({ book: 'id' })
     this.version(4).stores({ endgames: 'id, patternId, due' })
+    this.version(5).stores({ drillAttempts: '++id, epd, at' })
   }
 }
 

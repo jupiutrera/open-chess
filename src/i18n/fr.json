@@ -494,7 +494,8 @@
       "empty": "Ajoute d’abord des lignes à ton répertoire depuis l’explorateur.",
       "hint": "Indice",
       "level": "Niveau {{level}}",
-      "levelUp": "Niveau supérieur ! Niveau {{level}}"
+      "levelUp": "Niveau supérieur ! Niveau {{level}}",
+      "sumLifetime": "Précision globale"
     },
     "packs": {
       "title": "Répertoires de départ",
@@ -546,7 +547,8 @@
     "gapNote": "joué dans {{pct}}% des parties — aucune ligne ne répond",
     "tree": "Arbre",
     "treeShareHint": "Part des parties humaines dans cette position",
-    "treeTransposition": "Cette position apparaît aussi ailleurs dans votre répertoire"
+    "treeTransposition": "Cette position apparaît aussi ailleurs dans votre répertoire",
+    "accuracyHint": "Votre précision cumulée sur cette ligne"
   },
   "endgames": {
     "title": "Finales",

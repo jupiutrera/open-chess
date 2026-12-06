@@ -494,7 +494,8 @@
       "empty": "Aggiungi prima delle linee al tuo repertorio dall’esploratore.",
       "hint": "Suggerimento",
       "level": "Livello {{level}}",
-      "levelUp": "Livello superiore! Livello {{level}}"
+      "levelUp": "Livello superiore! Livello {{level}}",
+      "sumLifetime": "Precisione totale"
     },
     "packs": {
       "title": "Repertori iniziali",
@@ -546,7 +547,8 @@
     "gapNote": "giocato nel {{pct}}% delle partite — nessuna linea risponde",
     "tree": "Albero",
     "treeShareHint": "Quota di partite umane in questa posizione",
-    "treeTransposition": "Questa posizione si presenta anche altrove nel tuo repertorio"
+    "treeTransposition": "Questa posizione si presenta anche altrove nel tuo repertorio",
+    "accuracyHint": "La tua precisione complessiva su questa linea"
   },
   "endgames": {
     "title": "Finali",

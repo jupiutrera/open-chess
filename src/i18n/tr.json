@@ -494,7 +494,8 @@
       "empty": "Önce gezginden repertuvarına hatlar ekle.",
       "hint": "İpucu",
       "level": "Seviye {{level}}",
-      "levelUp": "Seviye atladın! Seviye {{level}}"
+      "levelUp": "Seviye atladın! Seviye {{level}}",
+      "sumLifetime": "Genel doğruluk"
     },
     "packs": {
       "title": "Başlangıç ​​repertuarları",
@@ -546,7 +547,8 @@
     "gapNote": "Oyunların %{{pct}}'sinde oynandı — buna cevap veren bir satır yok",
     "tree": "Ağaç",
     "treeShareHint": "Bu konumda insan oyunlarının payı",
-    "treeTransposition": "Bu konum repertuvarınızın başka bir yerinde de oluşur"
+    "treeTransposition": "Bu konum repertuvarınızın başka bir yerinde de oluşur",
+    "accuracyHint": "Bu varyanttaki toplam doğruluğun"
   },
   "endgames": {
     "title": "Oyunsonları",

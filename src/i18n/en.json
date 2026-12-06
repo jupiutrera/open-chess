@@ -494,7 +494,8 @@
       "empty": "Add lines to your repertoire from the explorer first.",
       "hint": "Hint",
       "level": "Level {{level}}",
-      "levelUp": "Level up! You reached level {{level}}"
+      "levelUp": "Level up! You reached level {{level}}",
+      "sumLifetime": "Lifetime accuracy"
     },
     "packs": {
       "title": "Starter repertoires",
@@ -546,7 +547,8 @@
     "gapNote": "played in {{pct}}% of games — no line answers it",
     "tree": "Tree",
     "treeShareHint": "Share of human play at this position",
-    "treeTransposition": "This position also arises elsewhere in your repertoire"
+    "treeTransposition": "This position also arises elsewhere in your repertoire",
+    "accuracyHint": "Your lifetime drill accuracy on this line"
   },
   "endgames": {
     "title": "Endgames",

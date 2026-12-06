@@ -17,6 +17,7 @@ import { StarterPacks, ImportPgnSheet } from './RepertoireContent'
 import { lineMastery, weaknessOf } from './repertoireStats'
 import { buildTree } from './drill'
 import { measureCoverage } from './coverage'
+import { lineAccuracy } from './accuracy'
 import { bookMoves, prefetchBook, warmBook } from './bookCache'
 import { TreePanel } from './TreePanel'
 import { Chess } from 'chess.js'
@@ -305,6 +306,7 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
   const { t } = useTranslation()
   const [importOpen, setImportOpen] = useState(false)
   const rows = useLiveQuery(() => db.repertoire.filter((r) => !r.deleted).toArray(), [])
+  const attempts = useLiveQuery(() => db.drillAttempts.toArray(), [])
   const now = Date.now()
   const lines = useMemo(() => {
     const m = new Map<string, { line: string; color: 'w' | 'b'; rows: NonNullable<typeof rows>; paused?: boolean }>()
@@ -317,6 +319,24 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
     }
     return [...m.values()]
   }, [rows])
+
+  // lifetime accuracy per line from drill telemetry; positions the line was never drilled on simply do not count
+  const accuracyOfLine = useMemo(() => {
+    const byLine = new Map<string, number>()
+    if (!attempts?.length || !rows?.length) return byLine
+    const epdsOf = new Map<string, string[]>()
+    for (const r of rows) {
+      const k = `${r.color}|${r.line}`
+      const list = epdsOf.get(k) ?? []
+      list.push(r.epd)
+      epdsOf.set(k, list)
+    }
+    for (const [k, epds] of epdsOf) {
+      const acc = lineAccuracy(attempts, epds)
+      if (acc.rate !== undefined && acc.attempts >= 3) byLine.set(k, acc.rate)
+    }
+    return byLine
+  }, [attempts, rows])
 
   const weak = useMemo(
     () =>
@@ -457,6 +477,11 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
               <button className="min-w-0 flex-1 truncate text-left text-sm text-fg-2 hover:text-fg" onClick={() => onShow(l.line, l.color)}>
                 {l.line}
               </button>
+              {accuracyOfLine.get(`${l.color}|${l.line}`) !== undefined && (
+                <span className="tabular shrink-0 rounded bg-panel-2 px-1.5 py-0.5 text-xs font-bold text-fg-2" title={t('openings.accuracyHint')}>
+                  {Math.round(accuracyOfLine.get(`${l.color}|${l.line}`)! * 100)}%
+                </span>
+              )}
               <button
                 className="btn btn-ghost btn-icon"
                 aria-label={l.paused ? t('openings.activate') : t('openings.pause')}

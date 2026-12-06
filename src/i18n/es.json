@@ -494,7 +494,8 @@
       "empty": "Añade primero líneas a tu repertorio desde el explorador.",
       "hint": "Pista",
       "level": "Nivel {{level}}",
-      "levelUp": "¡Subes de nivel! Nivel {{level}}"
+      "levelUp": "¡Subes de nivel! Nivel {{level}}",
+      "sumLifetime": "Precisión total"
     },
     "packs": {
       "title": "Repertorios de inicio",
@@ -546,7 +547,8 @@
     "gapNote": "se juega en el {{pct}}% de las partidas — ninguna línea responde",
     "tree": "Árbol",
     "treeShareHint": "Proporción de partidas humanas en esta posición",
-    "treeTransposition": "Esta posición también surge en otra parte de tu repertorio"
+    "treeTransposition": "Esta posición también surge en otra parte de tu repertorio",
+    "accuracyHint": "Tu precisión histórica en esta línea"
   },
   "endgames": {
     "title": "Finales",

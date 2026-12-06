@@ -6,6 +6,7 @@ import { useSettings } from '../../settings'
 import type { RepertoireRow } from '../../db/db'
 import { answerQuality, grade } from './repertoire'
 import { xpAdd } from './xp'
+import { recordAttempt } from './accuracy'
 import { db } from '../../db/db'
 import { buildTree, chooseOpponent, freshScore, scoreCorrect, scoreMiss, scoreWalk, type DrillScore, type DrillTree } from './drill'
 import { bookMoves, prefetchBook, warmBook } from './bookCache'
@@ -206,6 +207,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
         setScore(next.score)
         pop(next.gained)
         void xpAdd(next.gained)
+        recordAttempt(epd(chess.current.fen()), color, true, ms)
         gradeFresh(exp.card, answerQuality(true, ms))
         later(() => {
           setHighlights(undefined)
@@ -222,6 +224,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
       setPhase('missed')
       setArmed(null)
       walkHadMiss.current = true
+      recordAttempt(epd(chess.current.fen()), color, false, Date.now() - shownAt.current)
       setScore((s) => scoreMiss(s))
       gradeFresh(exp.card, answerQuality(false, 0))
       setCorrectArrow(exp.uci)

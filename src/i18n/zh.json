@@ -494,7 +494,8 @@
       "empty": "首先从资源管理器将台词添加到您的曲目中。",
       "hint": "暗示",
       "level": "等级 {{level}}",
-      "levelUp": "升级！达到 {{level}} 级"
+      "levelUp": "升级！达到 {{level}} 级",
+      "sumLifetime": "累计准确率"
     },
     "packs": {
       "blurb": "一个水龙头即可安装全套管线 - 几秒钟内即可开始钻孔。",
@@ -546,7 +547,8 @@
     "gapNote": "玩过{{pct}}% 的游戏 — 没有线路回答这个问题",
     "tree": "树",
     "treeShareHint": "此局面人类对局的占比",
-    "treeTransposition": "此局面也出现在您开局库的其他位置"
+    "treeTransposition": "此局面也出现在您开局库的其他位置",
+    "accuracyHint": "您在该变例中的累计训练准确率"
   },
   "endgames": {
     "title": "残局",

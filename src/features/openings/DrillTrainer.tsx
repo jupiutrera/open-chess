@@ -9,6 +9,7 @@ import { useDrill } from './useDrill'
 import { whyMove, type Why } from './whyMove'
 import { levelProgress } from './xp'
 import { packNote } from './starterPacks'
+import { accuracyByPosition } from './accuracy'
 import { localize } from '../../i18n/content'
 import type { Lang } from '../../settings'
 import { xpTotal } from './xp'
@@ -107,6 +108,14 @@ export default function DrillTrainer() {
       setLifetimeXp(xp)
     })
   }, [drill.score.xp])
+  const [lifetimeAccuracy, setLifetimeAccuracy] = useState<number | null>(null)
+  useEffect(() => {
+    if (drill.phase !== 'session-done') return
+    void db.drillAttempts.toArray().then((rows) => {
+      const { total } = accuracyByPosition(rows)
+      if (total.rate !== undefined) setLifetimeAccuracy(total.rate)
+    })
+  }, [drill.phase])
   useEffect(() => {
     let live = true
     void latestOpening(drill.walkFens).then((o) => {
@@ -217,6 +226,12 @@ export default function DrillTrainer() {
                   <dd className="text-right font-bold">{accuracy}%</dd>
                   <dt className="text-fg-3">{t('openings.drill.sumCombo')}</dt>
                   <dd className="text-right font-bold">×{score.bestCombo}</dd>
+                  {lifetimeAccuracy !== null && (
+                    <>
+                      <dt className="text-fg-3">{t('openings.drill.sumLifetime')}</dt>
+                      <dd className="text-right font-bold text-accent">{Math.round(lifetimeAccuracy * 100)}%</dd>
+                    </>
+                  )}
                   <dt className="text-fg-3">{t('openings.drill.sumWalks')}</dt>
                   <dd className="text-right font-bold">{score.walks}</dd>
                 </dl>

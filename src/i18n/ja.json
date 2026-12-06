@@ -494,7 +494,8 @@
       "empty": "まずエクスプローラーからセリフをレパートリーに追加します。",
       "hint": "ヒント",
       "level": "レベル {{level}}",
-      "levelUp": "レベルアップ！レベル {{level}}"
+      "levelUp": "レベルアップ！レベル {{level}}",
+      "sumLifetime": "累積精度"
     },
     "packs": {
       "added_other": "{{count}} 個の位置が追加されました",
@@ -546,7 +547,8 @@
     "gapNote": "ゲームの{{pct}}% でプレイされました - 回答する行はありません",
     "tree": "ツリー",
     "treeShareHint": "この局面での人間の対局の割合",
-    "treeTransposition": "この局面はレパートリーの他の場所でも現れます"
+    "treeTransposition": "この局面はレパートリーの他の場所でも現れます",
+    "accuracyHint": "このラインでの累積ドリル精度"
   },
   "endgames": {
     "title": "エンドゲーム",
