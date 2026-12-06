@@ -219,3 +219,23 @@ with persistent IndexedDB cache already covers realistic weighting offline.
   across all endgame/pack translations.
 - 601 unit tests, 30 e2e green, lint/tsc clean; everything above live in production.
 
+### 2026-12-07 (later) — positional WHY, endgame lessons, tree editing
+
+- **Positional explanations**: the review/live-coach explanation engine no longer goes silent on
+  positional mistakes — deterministic detectors name king-shelter exposure (endgames exempt: the
+  king belongs in the fight there) and pawn-structure damage (isolated/doubled creation), placed
+  last in the chain so concrete tactical reasons always win. Surfaces in post-game review and the
+  live coach alike, all 8 languages.
+- **Endgame technique lessons**: all 21 patterns carry authored step-by-step method text (Lucena's
+  bridge, Philidor's wait-then-switch, triangulation's lost tempo), primed before the first-ever
+  attempt and recalled at every failure; once a pattern is beaten the priming stops. Translated to
+  all 8 languages with chess-terminology repair (the bishop-as-clergyman trap caught in Polish,
+  Turkish and Chinese).
+- **Tree branch deletion**: user-move nodes in the repertoire tree can be cut with undo — the card
+  at the position is removed, the drill stops offering the move, the branch vanishes.
+- **Deeper pack notes**: ten more authored notes in London/Caro/Nimzo at the moments that carry the
+  opening's logic (the London triangle, the Panov blockade of d5, the Bxc3+ timing).
+- Review→training handoff confirmed already complete upstream: reviewed-game mistakes become
+  spaced-repetition puzzles automatically (`/puzzles/mistakes`).
+- 613 unit tests green; everything live in production.
+
