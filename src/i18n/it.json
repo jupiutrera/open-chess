@@ -543,7 +543,10 @@
     "activate": "Attiva la linea",
     "coverage": "Copertura {{pct}}%",
     "coverageGaps": "Lacune di copertura",
-    "gapNote": "giocato nel {{pct}}% delle partite — nessuna linea risponde"
+    "gapNote": "giocato nel {{pct}}% delle partite — nessuna linea risponde",
+    "tree": "Albero",
+    "treeShareHint": "Quota di partite umane in questa posizione",
+    "treeTransposition": "Questa posizione si presenta anche altrove nel tuo repertorio"
   },
   "endgames": {
     "title": "Finali",

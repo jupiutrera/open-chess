@@ -543,7 +543,10 @@
     "activate": "激活线路",
     "coverage": "覆盖率{{pct}}%",
     "coverageGaps": "覆盖范围差距 ( %)",
-    "gapNote": "玩过{{pct}}% 的游戏 — 没有线路回答这个问题"
+    "gapNote": "玩过{{pct}}% 的游戏 — 没有线路回答这个问题",
+    "tree": "树",
+    "treeShareHint": "此局面人类对局的占比",
+    "treeTransposition": "此局面也出现在您开局库的其他位置"
   },
   "endgames": {
     "title": "残局",

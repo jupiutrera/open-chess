@@ -543,7 +543,10 @@
     "activate": "Aktywuj linię",
     "coverage": "Pokrycie {{pct}}%",
     "coverageGaps": "Luki w pokryciu",
-    "gapNote": "rozegrany w {{pct}}% gier — żadna linia nie odpowiada"
+    "gapNote": "rozegrany w {{pct}}% gier — żadna linia nie odpowiada",
+    "tree": "Drzewo",
+    "treeShareHint": "Udział partii ludzkich w tej pozycji",
+    "treeTransposition": "Ta pozycja pojawia się również gdzie indziej w Twoim repertuarze"
   },
   "endgames": {
     "title": "Końcówki",

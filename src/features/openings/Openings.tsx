@@ -18,11 +18,12 @@ import { lineMastery, weaknessOf } from './repertoireStats'
 import { buildTree } from './drill'
 import { measureCoverage } from './coverage'
 import { bookMoves, prefetchBook, warmBook } from './bookCache'
+import { TreePanel } from './TreePanel'
 import { Chess } from 'chess.js'
 import { db, type RepertoireRow } from '../../db/db'
 import { fmtCompact } from '../../i18n/format'
 
-type Tab = 'explorer' | 'repertoire'
+type Tab = 'explorer' | 'repertoire' | 'tree'
 
 export default function Openings() {
   const { t } = useTranslation()
@@ -117,6 +118,7 @@ export default function Openings() {
                 options={[
                   { value: 'explorer', label: t('openings.explorer') },
                   { value: 'repertoire', label: t('openings.trainer') },
+                  { value: 'tree', label: t('openings.tree') },
                 ]}
               />
             </div>
@@ -218,13 +220,15 @@ export default function Openings() {
                   </button>
                 </div>
               </>
-            ) : (
+            ) : tab === 'repertoire' ? (
               <RepertoirePanel
                 onShow={(line, color) => {
                   game.replay(line.split(' '))
                   setOrientation(color)
                 }}
               />
+            ) : (
+              <TreePanel />
             )}
           </Panel>
         }

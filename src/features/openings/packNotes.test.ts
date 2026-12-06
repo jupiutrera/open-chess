@@ -38,7 +38,7 @@ describe('pack notes', () => {
 
   it('unknown moves have no note', () => {
     const c = new Chess()
-    const m = c.move('h4')
+    c.move('h4')
     expect(packNote(c.fen(), 'x')).toBeNull()
     expect(packNotesIndex().size).toBeGreaterThan(10)
   })

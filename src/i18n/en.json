@@ -543,7 +543,10 @@
     "activate": "Activate line",
     "coverage": "Coverage {{pct}}%",
     "coverageGaps": "Coverage gaps",
-    "gapNote": "played in {{pct}}% of games — no line answers it"
+    "gapNote": "played in {{pct}}% of games — no line answers it",
+    "tree": "Tree",
+    "treeShareHint": "Share of human play at this position",
+    "treeTransposition": "This position also arises elsewhere in your repertoire"
   },
   "endgames": {
     "title": "Endgames",

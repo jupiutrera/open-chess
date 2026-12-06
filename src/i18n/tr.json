@@ -543,7 +543,10 @@
     "activate": "Hattı etkinleştir",
     "coverage": "Kapsam{{pct}}%",
     "coverageGaps": "Kapsam boşlukları ( %)",
-    "gapNote": "Oyunların %{{pct}}'sinde oynandı — buna cevap veren bir satır yok"
+    "gapNote": "Oyunların %{{pct}}'sinde oynandı — buna cevap veren bir satır yok",
+    "tree": "Ağaç",
+    "treeShareHint": "Bu konumda insan oyunlarının payı",
+    "treeTransposition": "Bu konum repertuvarınızın başka bir yerinde de oluşur"
   },
   "endgames": {
     "title": "Oyunsonları",

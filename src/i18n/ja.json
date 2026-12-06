@@ -543,7 +543,10 @@
     "activate": "ラインをアクティブにする",
     "coverage": "カバレッジ{{pct}}%",
     "coverageGaps": "カバレッジギャップ ( %)",
-    "gapNote": "ゲームの{{pct}}% でプレイされました - 回答する行はありません"
+    "gapNote": "ゲームの{{pct}}% でプレイされました - 回答する行はありません",
+    "tree": "ツリー",
+    "treeShareHint": "この局面での人間の対局の割合",
+    "treeTransposition": "この局面はレパートリーの他の場所でも現れます"
   },
   "endgames": {
     "title": "エンドゲーム",
