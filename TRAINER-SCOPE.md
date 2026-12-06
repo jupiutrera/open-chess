@@ -151,3 +151,27 @@ touched, conventional-commit PR — per upstream `AGENTS.md` rules, which this f
   the *architecture* is the lesson, the content is ours.
 - No native iOS build (PWA on the phone is enough; Android APK exists if wanted).
 - No rewrite of the engine layer — Stockfish WASM as-is.
+
+## Amendments (2026-12-07 session)
+
+**ADHD-first design — a standing principle, not a feature.** Every flow: instant feedback on
+every action, zero dead time (a miss immediately restarts the line — never a dead end), one
+obvious next action on every screen, micro-wins close together (XP per correct move, combo
+streaks, clean-walk targets), and no-shame mechanics — streaks and misses inform, they never
+punish or lock out. Sessions must be startable in one tap from anywhere.
+
+**Repetition exactly like Lotus Chess.** The drill replays a line immediately until it is clean,
+and clean walks — not single correct answers — are the unit of completion. Muscle memory comes
+from within-session repetition loops; SM-2 underneath handles the across-days retention.
+
+**Gamification.** XP per correct recall with speed bonuses and combo multipliers, visible always;
+clean-walk progress bar as the session target; mastery belts per line and per endgame pattern;
+session summary with a keep-going endless mode. No dark patterns: nothing expires, nothing is
+lost for missing a day.
+
+**Shipped 2026-12-07 (phase-1 partial):** weighted drill sessions replacing flashcards
+(frequency-driven opponent from the masters book, offline repertoire-count fallback), starter
+repertoire packs + PGN import, the WHY layer (principle explanations at the exact moment of
+recall + on-demand hint before moving), opening names in the drill, mastery dots + weakest
+positions, line pause/activate. Frequency snapshot (item 4) deferred: the live masters fetch
+with persistent IndexedDB cache already covers realistic weighting offline.
