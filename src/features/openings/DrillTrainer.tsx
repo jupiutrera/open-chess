@@ -7,6 +7,7 @@ import { BoardLayout } from '../../board/BoardLayout'
 import { Panel } from '../../ui/kit'
 import { useDrill } from './useDrill'
 import { whyMove, type Why } from './whyMove'
+import { latestOpening } from './openingsData'
 import { ROLE_BY_LETTER } from '../../chess/pieces'
 import { Lightbulb } from '@phosphor-icons/react'
 import { sessionTarget } from './drill'
@@ -89,6 +90,16 @@ export default function DrillTrainer() {
     }
   }, [side])
   const drill = useDrill(cards ?? null, side, useMemo(() => (cards?.length ? sessionTarget(cards.length) : 3), [cards]))
+  const [openingName, setOpeningName] = useState<string | null>(null)
+  useEffect(() => {
+    let live = true
+    void latestOpening(drill.walkFens).then((o) => {
+      if (live) setOpeningName(o?.name ?? null)
+    })
+    return () => {
+      live = false
+    }
+  }, [drill.walkFens])
 
   const shapes: DrawShape[] | undefined = useMemo(() => {
     if (!drill.correctArrow || drill.phase !== 'missed') return undefined
@@ -117,7 +128,10 @@ export default function DrillTrainer() {
         <Panel className="overflow-hidden">
           <div className="flex items-center gap-2 border-b border-line p-4">
             <Brain size={22} weight="fill" className="text-[var(--q-book)]" />
-            <h1 className="text-lg font-extrabold">{t('openings.drill.title')}</h1>
+            <div className="min-w-0">
+              <h1 className="truncate text-lg font-extrabold">{openingName ?? t('openings.drill.title')}</h1>
+              {openingName && <p className="text-xs text-fg-3">{t('openings.drill.title')}</p>}
+            </div>
             <span className="tabular ml-auto flex items-center gap-1 text-sm font-bold text-accent">
               <Lightning size={16} weight="fill" /> {score.xp} XP
               <XpPops pops={drill.pops} />

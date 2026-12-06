@@ -532,7 +532,9 @@
       "attacks": "攻击<棋子>——对手必须回答 — {{piece}}.",
       "capture": "赢得或交易<棋子> — {{piece}}.",
       "fork": "叉子！一招同时攻击敌方两个棋子。"
-    }
+    },
+    "mastery": "精通",
+    "needsWork": "需要工作"
   },
   "lessons": {
     "title": "课程",

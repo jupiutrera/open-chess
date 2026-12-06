@@ -28,6 +28,8 @@ export interface DrillBoard {
   lastMove: [string, string] | null
   highlights: Map<string, string> | undefined
   correctArrow: string | null
+  /** positions of the current walk, for naming the opening being drilled */
+  walkFens: string[]
   /** the last correct recall, for explaining why it is the move */
   lastCorrect: { fenBefore: string; uci: string } | null
   phase: DrillPhase
@@ -58,6 +60,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
   const [highlights, setHighlights] = useState<Map<string, string> | undefined>()
   const [correctArrow, setCorrectArrow] = useState<string | null>(null)
   const [lastCorrect, setLastCorrect] = useState<{ fenBefore: string; uci: string } | null>(null)
+  const [walkFens, setWalkFens] = useState<string[]>([])
   const [phase, setPhase] = useState<DrillPhase>('starting')
   const [score, setScore] = useState<DrillScore>(freshScore)
   const [pops, setPops] = useState<XpPop[]>([])
@@ -80,7 +83,11 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
     timers.current = []
   }, [])
 
-  const sync = useCallback(() => setFen(chess.current.fen()), [])
+  const sync = useCallback(() => {
+    const fen = chess.current.fen()
+    setFen(fen)
+    setWalkFens((w) => (w[w.length - 1] === fen ? w : [...w, fen]))
+  }, [])
 
   const pop = useCallback((amount: number) => {
     const id = ++popId.current
@@ -131,6 +138,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
   const startWalk = useCallback(() => {
     walkHadMiss.current = false
     chess.current = new Chess()
+    setWalkFens([])
     setLastMove(null)
     setHighlights(undefined)
     setCorrectArrow(null)
@@ -222,5 +230,5 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
     startWalkRef.current?.()
   }, [])
 
-  return { tree, fen, lastMove, highlights, correctArrow, lastCorrect, phase, score, pops, onMove, keepGoing, userColor: color, target }
+  return { tree, fen, lastMove, highlights, correctArrow, walkFens, lastCorrect, phase, score, pops, onMove, keepGoing, userColor: color, target }
 }

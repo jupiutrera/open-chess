@@ -14,6 +14,7 @@ import { latestOpening, namedContinuations, searchOpenings, type Opening } from 
 import { ExplorerError, cachedExplorer, fetchExplorer, type ExplorerDb, type ExplorerErrorKind, type ExplorerResult } from './explorerApi'
 import { addLine, removeLine } from './repertoire'
 import { StarterPacks, ImportPgnSheet } from './RepertoireContent'
+import { lineMastery, weaknessOf } from './repertoireStats'
 import { db, type RepertoireRow } from '../../db/db'
 import { fmtCompact } from '../../i18n/format'
 
@@ -298,10 +299,25 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
   const rows = useLiveQuery(() => db.repertoire.filter((r) => !r.deleted).toArray(), [])
   const now = Date.now()
   const lines = useMemo(() => {
-    const m = new Map<string, { line: string; color: 'w' | 'b' }>()
-    for (const r of rows ?? []) m.set(`${r.color}|${r.line}`, { line: r.line, color: r.color })
+    const m = new Map<string, { line: string; color: 'w' | 'b'; rows: NonNullable<typeof rows> }>()
+    for (const r of rows ?? []) {
+      const key = `${r.color}|${r.line}`
+      const entry = m.get(key) ?? { line: r.line, color: r.color, rows: [] }
+      entry.rows.push(r)
+      m.set(key, entry)
+    }
     return [...m.values()]
   }, [rows])
+
+  const weak = useMemo(
+    () =>
+      (rows ?? [])
+        .map((r) => ({ r, w: weaknessOf(r) }))
+        .filter((x) => x.w >= 60 && x.r.reps > 0)
+        .sort((a, b) => b.w - a.w)
+        .slice(0, 5),
+    [rows],
+  )
 
   if (!rows)
     return (
@@ -332,6 +348,22 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
           )
         })}
       </div>
+      {weak.length > 0 && (
+        <div className="mt-4">
+          <h2 className="mb-2 text-sm font-extrabold uppercase tracking-wide text-fg-3">{t('openings.needsWork')}</h2>
+          <ul className="divide-y divide-line rounded-lg bg-panel-2">
+            {weak.map(({ r }) => (
+              <li key={r.id}>
+                <button className="flex w-full items-center gap-2 p-2 text-left hover:bg-raise" onClick={() => onShow(r.line, r.color)}>
+                  <PieceIcon piece="k" color={r.color} size={16} />
+                  <span className="font-mono text-sm font-bold">{r.san}</span>
+                  <span className="min-w-0 flex-1 truncate text-xs text-fg-3">{r.line}</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
       <div className="mt-3">
         <button className="btn w-full" onClick={() => setImportOpen(true)}>
           {t('openings.import.btn')}
@@ -344,6 +376,11 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
           {lines.map((l) => (
             <li key={`${l.color}${l.line}`} className="flex items-center gap-2 py-2">
               <PieceIcon piece="k" color={l.color} size={18} />
+              <span className="flex shrink-0 gap-0.5" aria-label={t('openings.mastery')}>
+                {[0, 1, 2, 3, 4].map((dot) => (
+                  <span key={dot} className={`h-1.5 w-1.5 rounded-full ${lineMastery(l.rows) > dot ? 'bg-accent' : 'bg-line'}`} />
+                ))}
+              </span>
               <button className="min-w-0 flex-1 truncate text-left text-sm text-fg-2 hover:text-fg" onClick={() => onShow(l.line, l.color)}>
                 {l.line}
               </button>
