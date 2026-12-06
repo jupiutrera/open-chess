@@ -61,7 +61,8 @@
     "goHome": "Go home",
     "errorTitle": "Something went wrong",
     "errorBody": "This screen hit an error. Reloading usually fixes it; your games and progress are saved.",
-    "reload": "Reload"
+    "reload": "Reload",
+    "level": "Level {{level}}"
   },
   "home": {
     "greeting": "What are we training today?",
@@ -498,7 +499,6 @@
       "keepGoing": "Keep drilling",
       "empty": "Add lines to your repertoire from the explorer first.",
       "hint": "Hint",
-      "level": "Level {{level}}",
       "levelUp": "Level up! You reached level {{level}}",
       "sumLifetime": "Lifetime accuracy",
       "oppDid": "Their move: {{what}}"

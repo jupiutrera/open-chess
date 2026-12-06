@@ -61,7 +61,8 @@
     "goHome": "Vai alla home",
     "errorTitle": "Qualcosa è andato storto",
     "errorBody": "Questa schermata ha avuto un errore. Ricaricare di solito risolve; le tue partite e i tuoi progressi sono salvati.",
-    "reload": "Ricarica"
+    "reload": "Ricarica",
+    "level": "Livello {{level}}"
   },
   "home": {
     "greeting": "Cosa alleniamo oggi?",
@@ -498,7 +499,6 @@
       "keepGoing": "Continua ad allenarti",
       "empty": "Aggiungi prima delle linee al tuo repertorio dall’esploratore.",
       "hint": "Suggerimento",
-      "level": "Livello {{level}}",
       "levelUp": "Livello superiore! Livello {{level}}",
       "sumLifetime": "Precisione totale",
       "oppDid": "La loro mossa: {{what}}"
@@ -596,107 +596,107 @@
       "kqk": {
         "name": "Matto con la donna",
         "idea": "Rinchiudi il re con la donna, tagliandogli le traverse senza dare scacco. Avvicina il tuo re per la rete finale — e attento allo stallo alla fine.",
-        "steps": "Riduci la scatola intorno al re nemico con mosse tranquille di donna; conserva gli scacchi per la fine.\nAvvicina il tuo re: la donna non può dare matto da sola.\nQuando il suo re è intrappolato sul bordo, la donna e il tuo re gli tolgono insieme ogni casa di fuga.\nIl matto arriva sul bordo o nell'angolo. Fino al colpo finale, lascia sempre una casa al suo re: lo stallo ruba la vittoria."
+        "steps": "1. Riduci la scatola intorno al re nemico con mosse tranquille di donna; conserva gli scacchi per la fine.\n2. Avvicina il tuo re: la donna non può dare matto da sola.\n3. Quando il suo re è intrappolato sul bordo, la donna e il tuo re gli tolgono insieme ogni casa di fuga.\n4. Il matto arriva sul bordo o nell'angolo. Fino al colpo finale, lascia sempre una casa al suo re: lo stallo ruba la vittoria."
       },
       "krk": {
         "name": "Matto con la torre",
         "idea": "Taglia il re con la torre, una traversa alla volta. Quando i re si fronteggiano in opposizione, uno scacco di torre spinge indietro il re avversario di un'altra traversa.",
-        "steps": "Taglia fuori il re nemico con la torre: un'intera traversa o colonna che non possa attraversare.\nAvvicina il tuo re fino a fronteggiare il suo: la compressione richiede entrambi i pezzi.\nQuando i re si fronteggiano, uno scacco con la torre respinge il suo re di una traversa.\nRipeti fino al bordo, poi dai matto lungo di esso. La torre da sola non può concludere: il tuo re deve essere vicino."
+        "steps": "1. Taglia fuori il re nemico con la torre: un'intera traversa o colonna che non possa attraversare.\n2. Avvicina il tuo re fino a fronteggiare il suo: la compressione richiede entrambi i pezzi.\n3. Quando i re si fronteggiano, uno scacco con la torre respinge il suo re di una traversa.\n4. Ripeti fino al bordo, poi dai matto lungo di esso. La torre da sola non può concludere: il tuo re deve essere vicino."
       },
       "two-rooks": {
         "name": "Matto a scala",
         "idea": "Le torri si alternano: una dà scacco, l'altra copre la traversa di fuga. Sali la scala verso il bordo — il re non ha quasi bisogno di aiutare.",
-        "steps": "Il matto a scala: una torre taglia fuori il re, l'altra dà scacco.\nOgni scacco spinge il suo re di una traversa più vicino al bordo.\nAlterna le torri: quella che dà scacco non ha mai bisogno di difesa, perché l'altra la protegge.\nIl matto avviene sull'ultima traversa. Il tuo re può guardare dalla panchina."
+        "steps": "1. Il matto a scala: una torre taglia fuori il re, l'altra dà scacco.\n2. Ogni scacco spinge il suo re di una traversa più vicino al bordo.\n3. Alterna le torri: quella che dà scacco non ha mai bisogno di difesa, perché l'altra la protegge.\n4. Il matto avviene sull'ultima traversa. Il tuo re può guardare dalla panchina."
       },
       "back-rank": {
         "name": "Matto del corridoio",
         "idea": "Un re murato dai propri pedoni non ha case di fuga. Una torre che atterra sull'ultima traversa è matto — cercalo quando il re non si è fatto il luft.",
-        "steps": "Il suo re è chiuso dentro dai propri pedoni: non ha case di fuga.\nPorta una torre sulla sua ultima traversa con scacco.\nSe un pezzo può interporre o catturare, devialo o eliminalo prima.\nQuando nulla può interporre, lo scacco è matto."
+        "steps": "1. Il suo re è chiuso dentro dai propri pedoni: non ha case di fuga.\n2. Porta una torre sulla sua ultima traversa con scacco.\n3. Se un pezzo può interporre o catturare, devialo o eliminalo prima.\n4. Quando nulla può interporre, lo scacco è matto."
       },
       "kbbk": {
         "name": "Matto con i due alfieri",
         "idea": "Gli alfieri lavorano come forbici, fianco a fianco, spingendo il re verso un angolo. Restringi la gabbia con il tuo re e dai matto all'angolo — va bene qualsiasi angolo.",
-        "steps": "Due alfieri danno matto solo in un angolo: tutta la tecnica consiste nel portare il re lì.\nGli alfieri lavorano in coppia: ciascuno copre le case di fuga che l'altro non può coprire, restringendo la scatola mossa dopo mossa.\nAvvicina il tuo re: la rete finale richiede tutti e tre i pezzi vicini.\nIl matto arriva nell'angolo, con gli alfieri che danno scacco a turno. Attento allo stallo solo all'ultimo passo."
+        "steps": "1. Due alfieri danno matto solo in un angolo: tutta la tecnica consiste nel portare il re lì.\n2. Gli alfieri lavorano in coppia: ciascuno copre le case di fuga che l'altro non può coprire, restringendo la scatola mossa dopo mossa.\n3. Avvicina il tuo re: la rete finale richiede tutti e tre i pezzi vicini.\n4. Il matto arriva nell'angolo, con gli alfieri che danno scacco a turno. Attento allo stallo solo all'ultimo passo."
       },
       "kbnk": {
         "name": "Matto con alfiere e cavallo",
         "idea": "Il matto di base più difficile: il re va spinto nell'angolo controllato dal tuo alfiere. Raduna con la manovra a W — alfiere e cavallo si alternano a tagliare case mentre il tuo re blocca la fuga.",
-        "steps": "Il matto base più difficile: funziona solo in un angolo del colore del tuo alfiere — memorizza quell'obiettivo.\nPrima fase: spingi il re verso il bordo con tutti e tre i pezzi che formano una sola rete.\nSeconda fase: guidalo lungo il bordo verso l'angolo giusto — il cavallo copre esattamente le case che l'alfiere non può coprire.\nIl finale è una sequenza fissa di scacchi di cavallo e alfiere. Sii paziente: la precisione batte la velocità, e hai cinquanta mosse."
+        "steps": "1. Il matto base più difficile: funziona solo in un angolo del colore del tuo alfiere — memorizza quell'obiettivo.\n2. Prima fase: spingi il re verso il bordo con tutti e tre i pezzi che formano una sola rete.\n3. Seconda fase: guidalo lungo il bordo verso l'angolo giusto — il cavallo copre esattamente le case che l'alfiere non può coprire.\n4. Il finale è una sequenza fissa di scacchi di cavallo e alfiere. Sii paziente: la precisione batte la velocità, e hai cinquanta mosse."
       },
       "opposition": {
         "name": "L'opposizione",
         "idea": "Re faccia a faccia, a una casa: chi deve muovere perde l'opposizione. Prendila, aggira il re avversario e scorta il tuo pedone fino alla promozione.",
-        "steps": "I re non possono stare uno accanto all'altro: chi è costretto a indietreggiare perde terreno.\nPrendi l'opposizione: fronteggia il suo re con una casa in mezzo, con la mossa a lui.\nUsala per spingere il suo re lontano dal cammino del pedone.\nPoi scorta il pedone in avanti: prima il re, il pedone dietro."
+        "steps": "1. I re non possono stare uno accanto all'altro: chi è costretto a indietreggiare perde terreno.\n2. Prendi l'opposizione: fronteggia il suo re con una casa in mezzo, con la mossa a lui.\n3. Usala per spingere il suo re lontano dal cammino del pedone.\n4. Poi scorta il pedone in avanti: prima il re, il pedone dietro."
       },
       "key-squares": {
         "name": "Le case chiave",
         "idea": "Finché il pedone è ancora indietro, le case davanti a lui decidono la partita. Pianta il tuo re su una casa chiave e il pedone si promuoverà da solo.",
-        "steps": "Un pedone promuove quando il tuo re controlla le sue case chiave — le case davanti a esso.\nPorta il tuo re davanti al pedone, idealmente sulla sesta traversa.\nSe il suo re blocca la strada, prendi l'opposizione e spingilo di lato.\nQuando il tuo re guida davanti, il pedone semplicemente sale fino alla promozione."
+        "steps": "1. Un pedone promuove quando il tuo re controlla le sue case chiave — le case davanti a esso.\n2. Porta il tuo re davanti al pedone, idealmente sulla sesta traversa.\n3. Se il suo re blocca la strada, prendi l'opposizione e spingilo di lato.\n4. Quando il tuo re guida davanti, il pedone semplicemente sale fino alla promozione."
       },
       "triangulation": {
         "name": "La triangolazione",
         "idea": "A volte bisogna perdere un tempo. Il tuo re disegna un triangolo e torna sulla stessa casa — ma ora tocca all'avversario, e ogni sua mossa perde qualcosa.",
-        "steps": "A volte ti serve che tocchi a lui nella stessa posizione: devi perdere un tempo apposta.\nTriangola: il tuo re percorre un piccolo triangolo di tre mosse e torna sulla sua casa, passandogli il turno.\nIl suo re ora deve cedere terreno — stessa posizione, ma tocca al campo sbagliato.\nAllora arriva la rottura. Attento: andare avanti e indietro può finire nella patta per ripetizione."
+        "steps": "1. A volte ti serve che tocchi a lui nella stessa posizione: devi perdere un tempo apposta.\n2. Triangola: il tuo re percorre un piccolo triangolo di tre mosse e torna sulla sua casa, passandogli il turno.\n3. Il suo re ora deve cedere terreno — stessa posizione, ma tocca al campo sbagliato.\n4. Allora arriva la rottura. Attento: andare avanti e indietro può finire nella patta per ripetizione."
       },
       "square-rule": {
         "name": "La regola del quadrato",
         "idea": "Disegna il quadrato del pedone: se il re avversario può entrarci, il pedone viene catturato — altrimenti corre libero. Conta la geometria prima di muovere.",
-        "steps": "Immagina il quadrato: dal pedone alla sua casa di promozione e la stessa distanza lateralmente.\nSe il re nemico è fuori da quel quadrato, il pedone non può essere preso — spingi e basta.\nSe è dentro, il pedone viene raggiunto — prima deve aiutare il tuo re.\nConta esattamente prima di impegnarti; la regola non mente mai."
+        "steps": "1. Immagina il quadrato: dal pedone alla sua casa di promozione e la stessa distanza lateralmente.\n2. Se il re nemico è fuori da quel quadrato, il pedone non può essere preso — spingi e basta.\n3. Se è dentro, il pedone viene raggiunto — prima deve aiutare il tuo re.\n4. Conta esattamente prima di impegnarti; la regola non mente mai."
       },
       "breakthrough": {
         "name": "La sfondamento dei pedoni",
         "idea": "Tre contro tre possono ancora sfondare: sacrifica prima il pedone giusto, così i pedoni avversari catturano lontano dalla colonna dove correrà il tuo.",
-        "steps": "Tre pedoni collegati possono sfondare un muro di tre — ma solo con un sacrificio.\nSpingi prima il candidato: il pedone senza nemici direttamente davanti.\nQualunque cosa catturino, un altro pedone riprende e il cammino si apre — il pedone passato scatta.\nIl loro re è quasi sempre fuori dal quadrato dopo la rottura: il tempismo è tutto."
+        "steps": "1. Tre pedoni collegati possono sfondare un muro di tre — ma solo con un sacrificio.\n2. Spingi prima il candidato: il pedone senza nemici direttamente davanti.\n3. Qualunque cosa catturino, un altro pedone riprende e il cammino si apre — il pedone passato scatta.\n4. Il loro re è quasi sempre fuori dal quadrato dopo la rottura: il tempismo è tutto."
       },
       "outside-passer": {
         "name": "Il pedone passato esterno",
         "idea": "Un pedone passato lontano dall'azione è un'esca. Il re avversario deve andare a catturarlo — mentre il tuo re mangia tutto sull'altra ala.",
-        "steps": "Un pedone passato lontano dall'azione è un'esca — il suo compito è distrarre.\nSpingilo: il loro re è costretto a inseguirlo attraverso tutta la scacchiera.\nMentre il suo re corre, il tuo mangia tutti i pedoni dell'altra ala.\nIl pedone passato può anche morire provandoci — è la distanza che ha creato a vincere."
+        "steps": "1. Un pedone passato lontano dall'azione è un'esca — il suo compito è distrarre.\n2. Spingilo: il loro re è costretto a inseguirlo attraverso tutta la scacchiera.\n3. Mentre il suo re corre, il tuo mangia tutti i pedoni dell'altra ala.\n4. Il pedone passato può anche morire provandoci — è la distanza che ha creato a vincere."
       },
       "lucena": {
         "name": "Lucena: il ponte",
         "idea": "Il più importante finale di torri vincente: sfuggi agli scacchi costruendo un ponte — torre in quarta traversa, interponila quando arrivano gli scacchi, e il pedone promuove.",
-        "steps": "Il più importante finale di torri vincente: il tuo pedone arriva in settima e il tuo re si ripara davanti a esso.\nIl problema sono gli scacchi — la loro torre molesterà il tuo re per sempre se non fai nulla.\nIl ponte: porta la tua torre in quarta traversa, pronta a interporre.\nPorta fuori il tuo re dal riparo; quando arrivano gli scacchi, interponi la torre — e il pedone promuove."
+        "steps": "1. Il più importante finale di torri vincente: il tuo pedone arriva in settima e il tuo re si ripara davanti a esso.\n2. Il problema sono gli scacchi — la loro torre molesterà il tuo re per sempre se non fai nulla.\n3. Il ponte: porta la tua torre in quarta traversa, pronta a interporre.\n4. Porta fuori il tuo re dal riparo; quando arrivano gli scacchi, interponi la torre — e il pedone promuove."
       },
       "philidor": {
         "name": "Difesa Philidor",
         "idea": "Tieni la torre in terza traversa e il re avversario non può passare. Quando il pedone avanza fino alla traversa della torre, spostati dietro e dai scacchi infiniti — la patta è tua.",
-        "steps": "Il metodo della patta: metti la tua torre sulla tua terza traversa, impedendo al loro re di avanzare.\nNon possono fare progressi senza spingere il pedone — aspetta semplicemente, con la torre piantata lì.\nNon appena il pedone arriva in sesta, cambia piano: torre fino all'ultima traversa.\nOra dai scacchi da dietro, per sempre — il loro re non ha riparo dagli scacchi posteriori e la patta è tua."
+        "steps": "1. Il metodo della patta: metti la tua torre sulla tua terza traversa, impedendo al loro re di avanzare.\n2. Non possono fare progressi senza spingere il pedone — aspetta semplicemente, con la torre piantata lì.\n3. Non appena il pedone arriva in sesta, cambia piano: torre fino all'ultima traversa.\n4. Ora dai scacchi da dietro, per sempre — il loro re non ha riparo dagli scacchi posteriori e la patta è tua."
       },
       "vancura": {
         "name": "Difesa Vancura",
         "idea": "Contro un pedone di torre, attaccalo frontalmente con la tua torre. Quando il re avversario si nasconde accanto al pedone, dagli scacco di lato — il pedone non avanzerà mai in pace.",
-        "steps": "Contro un pedone di torre, gli scacchi da dietro falliscono — il loro re si nasconde sull'ala opposta. La difesa è laterale.\nAttacca il pedone di lato: la tua torre lo inchioda o lo pressa lungo le traverse.\nLa loro torre è legata a difendere passivamente, e una torre passiva non può scortare il pedone in avanti.\nMantieni la torre attiva lateralmente e il re a portata — la pressione non permette mai loro di organizzare la conclusione."
+        "steps": "1. Contro un pedone di torre, gli scacchi da dietro falliscono — il loro re si nasconde sull'ala opposta. La difesa è laterale.\n2. Attacca il pedone di lato: la tua torre lo inchioda o lo pressa lungo le traverse.\n3. La loro torre è legata a difendere passivamente, e una torre passiva non può scortare il pedone in avanti.\n4. Mantieni la torre attiva lateralmente e il re a portata — la pressione non permette mai loro di organizzare la conclusione."
       },
       "cutoff": {
         "name": "Tagliare fuori il re",
         "idea": "Una torre che taglia il re avversario lontano dal pedone vince metà della battaglia. Mantieni il taglio, avanza il pedone con il re accanto, e il difensore arriverà troppo tardi.",
-        "steps": "I finali di torri si vincono tagliando fuori il re nemico dal pedone.\nPianta la tua torre su una colonna tra il loro re e l'azione — un muro che non può attraversare.\nOgni traversa di distanza in più rende la loro difesa più lenta di una mossa.\nPoi scorta il pedone in alto con il tuo re: il loro re arriva semplicemente troppo tardi."
+        "steps": "1. I finali di torri si vincono tagliando fuori il re nemico dal pedone.\n2. Pianta la tua torre su una colonna tra il loro re e l'azione — un muro che non può attraversare.\n3. Ogni traversa di distanza in più rende la loro difesa più lenta di una mossa.\n4. Poi scorta il pedone in alto con il tuo re: il loro re arriva semplicemente troppo tardi."
       },
       "bridge": {
         "name": "Scortare i pedoni passati uniti",
         "idea": "I pedoni passati uniti hanno bisogno di uno scudo, non di una guardia del corpo: falli avanzare insieme con il re accanto e usa la torre per interporti agli scacchi quando arrivano.",
-        "steps": "Con due pedoni collegati, l'interferenza vince — la loro torre non può fermarli entrambi.\nSpingi i pedoni insieme, con il tuo re davanti.\nQuando arrivano gli scacchi, i pedoni stessi sono il riparo — mettiti dietro di loro.\nSe un pedone deve essere sacrificato per promuovere l'altro, questo è lo scambio corretto."
+        "steps": "1. Con due pedoni collegati, l'interferenza vince — la loro torre non può fermarli entrambi.\n2. Spingi i pedoni insieme, con il tuo re davanti.\n3. Quando arrivano gli scacchi, i pedoni stessi sono il riparo — mettiti dietro di loro.\n4. Se un pedone deve essere sacrificato per promuovere l'altro, questo è lo scambio corretto."
       },
       "wrong-bishop": {
         "name": "L'alfiere sbagliato",
         "idea": "Un pedone di torre non può promuovere contro un re nell'angolo quando l'alfiere non controlla la casa di promozione. Corri all'angolo e resisti — anche con un pezzo in meno, è patta.",
-        "steps": "Un pedone di torre più un alfiere del colore sbagliato non può vincere — l'alfiere non controlla mai la casa di promozione.\nTutta la tua difesa è l'angolo: portaci il tuo re e resta lì.\nIl loro re non può cacciarti senza provocare stallo — la fortezza regge.\nL'unica idea perdente è lasciare l'angolo. Nient'altro conta."
+        "steps": "1. Un pedone di torre più un alfiere del colore sbagliato non può vincere — l'alfiere non controlla mai la casa di promozione.\n2. Tutta la tua difesa è l'angolo: portaci il tuo re e resta lì.\n3. Il loro re non può cacciarti senza provocare stallo — la fortezza regge.\n4. L'unica idea perdente è lasciare l'angolo. Nient'altro conta."
       },
       "opposite-bishops": {
         "name": "Alfieri di colore opposto",
         "idea": "Gli alfieri di colore opposto sono il grande equalizzatore: il tuo alfiere blocca ciò che il loro non potrà mai attaccare. Piantalo sul cammino dei pedoni e siediti sulla patta.",
-        "steps": "Gli alfieri di colore opposto fanno patta perché il tuo alfiere blocca su case che il loro non potrà mai attaccare.\nPianta il tuo alfiere davanti ai pedoni passati — nulla di ciò che hanno può smuoverlo.\nNemmeno i sacrifici di pedone possono rompere il blocco: il loro alfiere attacca completamente il colore sbagliato.\nResta passivo ma preciso — una diagonale incauta e la fortezza cade."
+        "steps": "1. Gli alfieri di colore opposto fanno patta perché il tuo alfiere blocca su case che il loro non potrà mai attaccare.\n2. Pianta il tuo alfiere davanti ai pedoni passati — nulla di ciò che hanno può smuoverlo.\n3. Nemmeno i sacrifici di pedone possono rompere il blocco: il loro alfiere attacca completamente il colore sbagliato.\n4. Resta passivo ma preciso — una diagonale incauta e la fortezza cade."
       },
       "q-vs-pawn": {
         "name": "Donna contro pedone in settima",
         "idea": "Un pedone a un passo dalla promozione perde ancora: avvicina la donna a zigzag con scacchi e inchiodature, forza il re davanti al proprio pedone e usa quel tempo gratis per avvicinare il tuo re.",
-        "steps": "Il metodo: dai scacchi al loro re finché non è costretto a mettersi davanti al proprio pedone.\nOgni volta che lo fa, il pedone non può promuovere — usa quella mossa libera per avvicinare il tuo re di un passo.\nRipeti il ciclo: gli scacchi forzano il blocco, il tuo re avanza e il pedone viene vinto.\nI pedoni di torre e di alfiere vicini all'angolo possono fare patta se il tuo re è lontano — ma quando la posizione è vincente, questo metodo non fallisce mai."
+        "steps": "1. Il metodo: dai scacchi al loro re finché non è costretto a mettersi davanti al proprio pedone.\n2. Ogni volta che lo fa, il pedone non può promuovere — usa quella mossa libera per avvicinare il tuo re di un passo.\n3. Ripeti il ciclo: gli scacchi forzano il blocco, il tuo re avanza e il pedone viene catturato.\n4. I pedoni di torre e di alfiere vicini all'angolo possono fare patta se il tuo re è lontano — ma quando la posizione è vincente, questo metodo non fallisce mai."
       },
       "q-vs-rook": {
         "name": "Donna contro torre",
         "idea": "Vincente ma delicato: spingi il difensore verso il bordo, aspetta che la torre si allontani dal suo re e raccogli la forchetta. Prima la pazienza — la forchetta arriverà.",
-        "steps": "La donna vince — ma solo rompendo la difesa che la torre fa del suo re.\nCentralizza: gli scacchi e le inchiodature della tua donna riducono le case su cui la torre può stare.\nL'idea chiave è lo zugzwang — costringi la torre ad allontanarsi dal suo re, poi attacca entrambi con una forchetta.\nAvvicina il tuo re per aiutare la caccia. È un lavoro lungo e preciso; anche i grandi maestri lo hanno fallito sulla scacchiera."
+        "steps": "1. La donna vince — ma solo rompendo la difesa che la torre fa del suo re.\n2. Centralizza: gli scacchi e le inchiodature della tua donna riducono le case su cui la torre può stare.\n3. L'idea chiave è lo zugzwang — costringi la torre ad allontanarsi dal suo re, poi attacca entrambi con una forchetta.\n4. Avvicina il tuo re per aiutare la caccia. È un lavoro lungo e preciso; anche i grandi maestri lo hanno fallito sulla scacchiera."
       }
     }
   },

@@ -61,7 +61,8 @@
     "goHome": "Aller à l'accueil",
     "errorTitle": "Un problème est survenu",
     "errorBody": "Cet écran a rencontré une erreur. Recharger règle généralement le problème ; vos parties et votre progression sont enregistrées.",
-    "reload": "Recharger"
+    "reload": "Recharger",
+    "level": "Niveau {{level}}"
   },
   "home": {
     "greeting": "On s’entraîne à quoi aujourd’hui ?",
@@ -498,7 +499,6 @@
       "keepGoing": "Continuer l’entraînement",
       "empty": "Ajoute d’abord des lignes à ton répertoire depuis l’explorateur.",
       "hint": "Indice",
-      "level": "Niveau {{level}}",
       "levelUp": "Niveau supérieur ! Niveau {{level}}",
       "sumLifetime": "Précision globale",
       "oppDid": "Leur coup : {{what}}"
@@ -596,107 +596,107 @@
       "kqk": {
         "name": "Mat avec la dame",
         "idea": "Enfermez le roi avec la dame en lui coupant les traverses sans échec. Approchez votre roi pour le filet final — et attention au pat à la fin.",
-        "steps": "Réduis la boîte autour du roi adverse avec des coups tranquilles de dame ; garde les échecs pour la fin.\nApproche ton propre roi : la dame ne peut pas mater seule.\nUne fois son roi piégé au bord, la dame et ton roi lui enlèvent ensemble toutes les cases de fuite.\nLe mat arrive au bord ou dans le coin. Jusqu'au coup final, laisse toujours une case à son roi : le pat vole la victoire."
+        "steps": "1. Réduis la boîte autour du roi adverse avec des coups tranquilles de dame ; garde les échecs pour la fin.\n2. Approche ton propre roi : la dame ne peut pas mater seule.\n3. Une fois son roi piégé au bord, la dame et ton roi lui enlèvent ensemble toutes les cases de fuite.\n4. Le mat arrive au bord ou dans le coin. Jusqu'au coup final, laisse toujours une case à son roi : le pat vole la victoire."
       },
       "krk": {
         "name": "Mat avec la tour",
         "idea": "Coupez le roi avec la tour, traverse par traverse. Quand les rois se font face en opposition, un échec de la tour repousse le roi adverse d'une traverse.",
-        "steps": "Coupe le roi adverse avec la tour — une rangée ou une colonne entière qu'il ne peut pas traverser.\nApproche ton roi pour faire face au sien : l'étau exige les deux pièces.\nQuand les rois se font face, un échec avec la tour repousse son roi d'une rangée.\nRecommence jusqu'au bord, puis mate le long de celui-ci. La tour seule ne peut pas finir : ton roi doit être proche."
+        "steps": "1. Coupe le roi adverse avec la tour — une rangée ou une colonne entière qu'il ne peut pas traverser.\n2. Approche ton roi pour faire face au sien : l'étau exige les deux pièces.\n3. Quand les rois se font face, un échec avec la tour repousse son roi d'une rangée.\n4. Recommence jusqu'au bord, puis mate le long de celui-ci. La tour seule ne peut pas finir : ton roi doit être proche."
       },
       "two-rooks": {
         "name": "Mat en échelle",
         "idea": "Les tours se relaient : l'une donne échec, l'autre couvre la traverse de fuite. Montez l'échelle vers le bord — le roi n'a presque pas besoin d'aider.",
-        "steps": "Le mat en escalier : une tour coupe le roi, l'autre fait échec.\nChaque échec pousse son roi d'une rangée vers le bord.\nAlterne les tours : celle qui fait échec n'a jamais besoin d'être défendue, car l'autre la protège.\nLe mat a lieu sur la dernière rangée. Ton roi peut regarder depuis le banc."
+        "steps": "1. Le mat en escalier : une tour coupe le roi, l'autre fait échec.\n2. Chaque échec pousse son roi d'une rangée vers le bord.\n3. Alterne les tours : celle qui fait échec n'a jamais besoin d'être défendue, car l'autre la protège.\n4. Le mat a lieu sur la dernière rangée. Ton roi peut regarder depuis le banc."
       },
       "back-rank": {
         "name": "Mat du couloir",
         "idea": "Un roi muré par ses propres pions n'a aucune case de fuite. Une tour qui atterrit sur la dernière rangée, c'est mat — cherchez-le quand le roi n'a pas de trou d'air.",
-        "steps": "Son roi est enfermé par ses propres pions : il n'a aucune case de fuite.\nAmène une tour sur sa dernière rangée avec échec.\nSi une pièce peut s'interposer ou capturer, dévie-la ou élimine-la d'abord.\nQuand rien ne peut s'interposer, l'échec est mat."
+        "steps": "1. Son roi est enfermé par ses propres pions : il n'a aucune case de fuite.\n2. Amène une tour sur sa dernière rangée avec échec.\n3. Si une pièce peut s'interposer ou capturer, dévie-la ou élimine-la d'abord.\n4. Quand rien ne peut s'interposer, l'échec est mat."
       },
       "kbbk": {
         "name": "Mat avec les deux fous",
         "idea": "Les fous travaillent comme des ciseaux, côte à côte, poussant le roi vers un coin. Rétrécissez la boîte avec votre roi et matez au coin — n'importe lequel convient.",
-        "steps": "Deux fous ne matent que dans un coin : toute la technique consiste à y chasser le roi.\nLes fous travaillent en paire : chacun couvre les cases de fuite que l'autre ne peut pas couvrir, réduisant la boîte coup après coup.\nApproche ton roi : le filet final exige les trois pièces proches.\nLe mat arrive dans le coin, les fous faisant échec à tour de rôle. Attention au pat seulement à la toute dernière étape."
+        "steps": "1. Deux fous ne matent que dans un coin : toute la technique consiste à y chasser le roi.\n2. Les fous travaillent en paire : chacun couvre les cases de fuite que l'autre ne peut pas couvrir, réduisant la boîte coup après coup.\n3. Approche ton roi : le filet final exige les trois pièces proches.\n4. Le mat arrive dans le coin, les fous faisant échec à tour de rôle. Attention au pat seulement à la toute dernière étape."
       },
       "kbnk": {
         "name": "Mat avec fou et cavalier",
         "idea": "Le mat de base le plus difficile : le roi doit être poussé dans le coin que contrôle votre fou. Rassemblez avec la manœuvre du W — fou et cavalier se relaient pour couper les cases pendant que votre roi bloque la fuite.",
-        "steps": "Le mat de base le plus difficile : il ne marche que dans un coin de la couleur de ton fou — mémorise cette cible.\nPremière phase : chasse le roi vers le bord avec les trois pièces formant un seul filet.\nDeuxième phase : conduis-le le long du bord vers le bon coin — le cavalier couvre exactement les cases que le fou ne peut pas couvrir.\nLa finale est une séquence fixe d'échecs du cavalier et du fou. Sois patient : la précision bat la vitesse, et tu as cinquante coups."
+        "steps": "1. Le mat de base le plus difficile : il ne marche que dans un coin de la couleur de ton fou — mémorise cette cible.\n2. Première phase : chasse le roi vers le bord avec les trois pièces formant un seul filet.\n3. Deuxième phase : conduis-le le long du bord vers le bon coin — le cavalier couvre exactement les cases que le fou ne peut pas couvrir.\n4. La finale est une séquence fixe d'échecs du cavalier et du fou. Sois patient : la précision bat la vitesse, et tu as cinquante coups."
       },
       "opposition": {
         "name": "L'opposition",
         "idea": "Rois face à face, à une case : celui qui doit jouer perd l'opposition. Prenez-la, contournez le roi adverse et escortez votre pion jusqu'à la promotion.",
-        "steps": "Les rois ne peuvent pas se tenir côte à côte : celui qui est forcé de reculer perd du terrain.\nPrends l'opposition : fais face à son roi avec une case entre vous, à lui de jouer.\nUtilise-la pour écarter son roi du chemin du pion.\nPuis escorte le pion vers l'avant : le roi devant, le pion derrière."
+        "steps": "1. Les rois ne peuvent pas se tenir côte à côte : celui qui est forcé de reculer perd du terrain.\n2. Prends l'opposition : fais face à son roi avec une case entre vous, à lui de jouer.\n3. Utilise-la pour écarter son roi du chemin du pion.\n4. Puis escorte le pion vers l'avant : le roi devant, le pion derrière."
       },
       "key-squares": {
         "name": "Les cases clés",
         "idea": "Tant que le pion est encore loin, les cases devant lui décident de la partie. Plantez votre roi sur une case clé et le pion se promouvra tout seul.",
-        "steps": "Un pion se promeut quand ton roi contrôle ses cases clés — les cases devant lui.\nPlace ton roi devant le pion, idéalement sur la sixième rangée.\nSi son roi bloque le passage, prends l'opposition et pousse-le de côté.\nUne fois ton roi en tête, le pion monte tout simplement."
+        "steps": "1. Un pion se promeut quand ton roi contrôle ses cases clés — les cases devant lui.\n2. Place ton roi devant le pion, idéalement sur la sixième rangée.\n3. Si son roi bloque le passage, prends l'opposition et pousse-le de côté.\n4. Une fois ton roi en tête, le pion monte tout simplement."
       },
       "triangulation": {
         "name": "La triangulation",
         "idea": "Parfois il faut perdre un tempo. Votre roi décrit un triangle et revient sur la même case — mais c'est désormais à l'adversaire de jouer, et chacun de ses coups perd quelque chose.",
-        "steps": "Parfois, il faut que ce soit à lui de jouer dans la même position : tu dois perdre volontairement un temps.\nTriangule : ton roi parcourt un petit triangle en trois coups et revient sur sa case, lui cédant le trait.\nSon roi doit maintenant céder du terrain — même position, mais au mauvais camp de jouer.\nAlors la percée arrive. Attention : faire des allers-retours peut tomber dans la nulle par répétition."
+        "steps": "1. Parfois, il faut que ce soit à lui de jouer dans la même position : tu dois perdre volontairement un temps.\n2. Triangule : ton roi parcourt un petit triangle en trois coups et revient sur sa case, lui cédant le trait.\n3. Son roi doit maintenant céder du terrain — même position, mais au mauvais camp de jouer.\n4. Alors la percée arrive. Attention : faire des allers-retours peut tomber dans la nulle par répétition."
       },
       "square-rule": {
         "name": "La règle du carré",
         "idea": "Tracez le carré du pion : si le roi adverse peut y entrer, le pion est rattrapé — sinon il file librement. Comptez la géométrie avant de rien bouger.",
-        "steps": "Imagine le carré : du pion à sa case de promotion, et la même distance sur le côté.\nSi le roi adverse est hors de ce carré, le pion ne peut pas être rattrapé — pousse simplement.\nS'il est dedans, le pion sera rattrapé — ton roi doit d'abord aider.\nCompte exactement avant de t'engager ; la règle ne ment jamais."
+        "steps": "1. Imagine le carré : du pion à sa case de promotion, et la même distance sur le côté.\n2. Si le roi adverse est hors de ce carré, le pion ne peut pas être rattrapé — pousse simplement.\n3. S'il est dedans, le pion sera rattrapé — ton roi doit d'abord aider.\n4. Compte exactement avant de t'engager ; la règle ne ment jamais."
       },
       "breakthrough": {
         "name": "La percée de pions",
         "idea": "Trois contre trois peuvent quand même percer : sacrifiez le bon pion d'abord pour que les pions adverses capturent loin de la colonne où filera le vôtre.",
-        "steps": "Trois pions liés peuvent percer un mur de trois — mais seulement par un sacrifice.\nPousse d'abord le candidat : le pion qui n'a aucun ennemi directement devant lui.\nQuoi qu'ils capturent, un autre pion reprend et le chemin s'ouvre — le pion passé sprinte.\nLeur roi est presque toujours hors du carré après la percée : le timing est tout."
+        "steps": "1. Trois pions liés peuvent percer un mur de trois — mais seulement par un sacrifice.\n2. Pousse d'abord le candidat : le pion qui n'a aucun ennemi directement devant lui.\n3. Quoi qu'ils capturent, un autre pion reprend et le chemin s'ouvre — le pion passé sprinte.\n4. Leur roi est presque toujours hors du carré après la percée : le timing est tout."
       },
       "outside-passer": {
         "name": "Le pion passé extérieur",
         "idea": "Un pion passé loin de l'action est un leurre. Le roi adverse doit aller le capturer — pendant que le vôtre dévore tout sur l'autre aile.",
-        "steps": "Un pion passé loin de l'action est un leurre — sa mission est de distraire.\nPousse-le : leur roi est obligé de le poursuivre à travers tout l'échiquier.\nPendant que son roi court, le tien mange tous les pions de l'autre aile.\nLe pion passé peut même mourir en essayant — c'est la distance qu'il a créée qui gagne."
+        "steps": "1. Un pion passé loin de l'action est un leurre — sa mission est de distraire.\n2. Pousse-le : leur roi est obligé de le poursuivre à travers tout l'échiquier.\n3. Pendant que son roi court, le tien mange tous les pions de l'autre aile.\n4. Le pion passé peut même mourir en essayant — c'est la distance qu'il a créée qui gagne."
       },
       "lucena": {
         "name": "Lucena : le pont",
         "idea": "La plus importante finale de tours gagnante : échappez aux échecs en construisant un pont — tour à la quatrième rangée, interposez-la quand les échecs arrivent, et le pion se promeut.",
-        "steps": "La plus importante finale de tours gagnante : ton pion atteint la septième et ton roi s'abrite devant lui.\nLe problème, ce sont les échecs — leur tour harcèlera ton roi indéfiniment si tu ne fais rien.\nLe pont : amène ta tour à la quatrième rangée, prête à interposer.\nFais sortir ton roi de son abri ; quand les échecs arrivent, interpose la tour — et le pion se promeut."
+        "steps": "1. La plus importante finale de tours gagnante : ton pion atteint la septième et ton roi s'abrite devant lui.\n2. Le problème, ce sont les échecs — leur tour harcèlera ton roi indéfiniment si tu ne fais rien.\n3. Le pont : amène ta tour à la quatrième rangée, prête à interposer.\n4. Fais sortir ton roi de son abri ; quand les échecs arrivent, interpose la tour — et le pion se promeut."
       },
       "philidor": {
         "name": "Défense Philidor",
         "idea": "Gardez votre tour à la troisième rangée et le roi adverse ne peut pas passer. Quand le pion avance jusqu'à la rangée de votre tour, passez derrière et faites échec sans fin — la nulle est à vous.",
-        "steps": "La méthode de nulle : place ta tour sur ta troisième rangée, coupant leur roi de toute avancée.\nIls ne peuvent pas progresser sans pousser le pion — attends simplement, tour plantée.\nDès que le pion passe à la sixième, change de plan : tour jusqu'à la dernière rangée.\nMaintenant fais échec par-derrière, sans fin — leur roi n'a aucun abri contre les échecs arrière et la nulle est à toi."
+        "steps": "1. La méthode de nulle : place ta tour sur ta troisième rangée, coupant leur roi de toute avancée.\n2. Ils ne peuvent pas progresser sans pousser le pion — attends simplement, tour plantée.\n3. Dès que le pion passe à la sixième, change de plan : tour jusqu'à la dernière rangée.\n4. Maintenant fais échec par-derrière, sans fin — leur roi n'a aucun abri contre les échecs arrière et la nulle est à toi."
       },
       "vancura": {
         "name": "Défense Vancura",
         "idea": "Contre un pion de tour, attaquez-le de front avec votre tour. Quand le roi adverse se cache à côté de son pion, faites échec par le flanc — le pion n'avancera jamais tranquille.",
-        "steps": "Contre un pion de tour, les échecs par l'arrière échouent — leur roi se cache sur l'aile opposée. La défense est latérale.\nAttaque le pion de côté : ta tour le cloue ou le met sous pression le long des rangées.\nLeur tour est liée à une défense passive, et une tour passive ne peut pas escorter le pion vers l'avant.\nGarde ta tour active latéralement et ton roi à portée — la pression ne les laisse jamais organiser la finale."
+        "steps": "1. Contre un pion de tour, les échecs par l'arrière échouent — leur roi se cache sur l'aile opposée. La défense est latérale.\n2. Attaque le pion de côté : ta tour le cloue ou le met sous pression le long des rangées.\n3. Leur tour est liée à une défense passive, et une tour passive ne peut pas escorter le pion vers l'avant.\n4. Garde ta tour active latéralement et ton roi à portée — la pression ne les laisse jamais organiser la finale."
       },
       "cutoff": {
         "name": "Couper le roi",
         "idea": "Une tour qui tranche le roi adverse loin du pion gagne la moitié de la bataille. Maintenez la coupure, avancez le pion avec votre roi à côté, et le défenseur arrivera trop tard.",
-        "steps": "Les finales de tours se gagnent en coupant le roi adverse du pion.\nPlante ta tour sur une colonne entre leur roi et l'action — un mur qu'il ne peut pas traverser.\nChaque rangée de distance supplémentaire rend leur défense plus lente d'un coup.\nPuis escorte le pion vers le haut avec ton roi : leur roi arrive tout simplement trop tard."
+        "steps": "1. Les finales de tours se gagnent en coupant le roi adverse du pion.\n2. Plante ta tour sur une colonne entre leur roi et l'action — un mur qu'il ne peut pas traverser.\n3. Chaque rangée de distance supplémentaire rend leur défense plus lente d'un coup.\n4. Puis escorte le pion vers le haut avec ton roi : leur roi arrive tout simplement trop tard."
       },
       "bridge": {
         "name": "Escorter des pions liés",
         "idea": "Les pions passés liés ont besoin d'un bouclier, pas d'un garde du corps : avancez-les ensemble avec le roi à côté et utilisez la tour pour vous interposer aux échecs.",
-        "steps": "Avec deux pions liés, l'interférence gagne — leur tour ne peut pas arrêter les deux.\nPousse les pions ensemble, ton roi devant.\nQuand les échecs arrivent, les pions eux-mêmes sont l'abri — mets-toi derrière eux.\nSi un pion doit être sacrifié pour promouvoir l'autre, c'est le bon échange."
+        "steps": "1. Avec deux pions liés, l'interférence gagne — leur tour ne peut pas arrêter les deux.\n2. Pousse les pions ensemble, ton roi devant.\n3. Quand les échecs arrivent, les pions eux-mêmes sont l'abri — mets-toi derrière eux.\n4. Si un pion doit être sacrifié pour promouvoir l'autre, c'est le bon échange."
       },
       "wrong-bishop": {
         "name": "Le mauvais fou",
         "idea": "Un pion de tour ne peut pas se promouvoir contre un roi dans le coin quand le fou ne contrôle pas la case de promotion. Courez au coin et tenez bon — même avec une pièce de moins, c'est nul.",
-        "steps": "Un pion de tour plus un fou de la mauvaise couleur ne peut pas gagner — le fou ne contrôle jamais la case de promotion.\nToute ta défense est le coin : mets-y ton roi et restes-y.\nLeur roi ne peut pas t'en expulser sans provoquer le pat — la forteresse tient.\nLa seule idée perdante est de quitter le coin. Rien d'autre ne compte."
+        "steps": "1. Un pion de tour plus un fou de la mauvaise couleur ne peut pas gagner — le fou ne contrôle jamais la case de promotion.\n2. Toute ta défense est le coin : mets-y ton roi et restes-y.\n3. Leur roi ne peut pas t'en expulser sans provoquer le pat — la forteresse tient.\n4. La seule idée perdante est de quitter le coin. Rien d'autre ne compte."
       },
       "opposite-bishops": {
         "name": "Fous de couleurs opposées",
         "idea": "Les fous de couleurs opposées sont le grand égalisateur : votre fou bloque ce que le leur ne pourra jamais attaquer. Plantez-le sur le chemin des pions et asseyez-vous sur la nulle.",
-        "steps": "Les fous de couleur opposée font nulle parce que ton fou bloque sur des cases que le leur ne peut jamais attaquer.\nPlante ton fou devant les pions passés — rien de ce qu'ils ont ne peut l'en déloger.\nMême les sacrifices de pions ne peuvent pas briser le blocus : leur fou attaque complètement la mauvaise couleur.\nReste passif mais précis — une diagonale négligente et la forteresse tombe."
+        "steps": "1. Les fous de couleur opposée font nulle parce que ton fou bloque sur des cases que le leur ne peut jamais attaquer.\n2. Plante ton fou devant les pions passés — rien de ce qu'ils ont ne peut l'en déloger.\n3. Même les sacrifices de pions ne peuvent pas briser le blocus : leur fou attaque complètement la mauvaise couleur.\n4. Reste passif mais précis — une diagonale négligente et la forteresse tombe."
       },
       "q-vs-pawn": {
         "name": "Dame contre pion à la septième",
         "idea": "Un pion à un pas de la promotion perd encore : rapprochez la dame en zigzag avec échecs et clouages, forcez le roi devant son propre pion et utilisez ce tempo gratuit pour approcher votre roi.",
-        "steps": "La méthode : fais échec à leur roi jusqu'à ce qu'il soit forcé de se placer devant son propre pion.\nChaque fois qu'il le fait, le pion ne peut pas se promouvoir — utilise ce coup gratuit pour rapprocher ton roi d'un pas.\nRépète le cycle : les échecs forcent le blocage, ton roi marche vers l'avant, et le pion est gagné.\nLes pions de tour et de fou proches du coin peuvent faire nulle si ton roi est loin — mais quand la position est gagnante, cette méthode ne rate jamais."
+        "steps": "1. La méthode : fais échec à leur roi jusqu'à ce qu'il soit forcé de se placer devant son propre pion.\n2. Chaque fois qu'il le fait, le pion ne peut pas se promouvoir — utilise ce coup gratuit pour rapprocher ton roi d'un pas.\n3. Répète le cycle : les échecs forcent le blocage, ton roi marche vers l'avant, et le pion est gagné.\n4. Les pions de tour et de fou proches du coin peuvent faire nulle si ton roi est loin — mais quand la position est gagnante, cette méthode ne rate jamais."
       },
       "q-vs-rook": {
         "name": "Dame contre tour",
         "idea": "Gagnant mais délicat : poussez le défenseur vers le bord, attendez que la tour s'éloigne de son roi et récoltez la fourchette. La patience d'abord — la fourchette viendra.",
-        "steps": "La dame gagne — mais seulement en brisant la défense de son roi par la tour.\nCentralise : les échecs et les clouages de ta dame réduisent les cases sur lesquelles la tour peut se placer.\nL'idée clé est le zugzwang — force la tour à s'éloigner de son roi, puis fourchette les deux pièces.\nApproche ton roi pour aider à la chasse. C'est un travail long et précis ; même les grands maîtres y ont échoué sur l'échiquier."
+        "steps": "1. La dame gagne — mais seulement en brisant la défense de son roi par la tour.\n2. Centralise : les échecs et les clouages de ta dame réduisent les cases sur lesquelles la tour peut se placer.\n3. L'idée clé est le zugzwang — force la tour à s'éloigner de son roi, puis fais une fourchette contre les deux pièces.\n4. Approche ton roi pour aider à la chasse. C'est un travail long et précis ; même les grands maîtres y ont échoué sur l'échiquier."
       }
     }
   },
