@@ -268,3 +268,16 @@ with persistent IndexedDB cache already covers realistic weighting offline.
   territory. Practice time goes to the lines the user will actually face.
 - 621 unit tests green; steering verified end-to-end live (1.e4 e5 2.Nf3 Nc6 mirroring the
   installed Italian against the weakest bot, which otherwise plays random noise).
+
+### 2026-12-07 (handoff + endgame coach) — phase 5 burned down
+
+- **Review→endgame handoff**: a reviewed game that reaches exact tablebase material of a trainable
+  pattern and slips out of the zone the technique teaches now names the drill in the summary —
+  "Queen mate — cost you, drill it" — deep-linked into the running trainer. Exact material only
+  (approximations would nag about positions nothing like the drill); win patterns hand off to the
+  attacker, hold patterns to the defender; the opponent's collapse is never the user's lesson.
+- **Coach coverage in endgame practice**: a failed try now re-scores the user's last moves at full
+  strength and explains the biggest collapse with the review's detectors — "there was mate in 7
+  starting with Ke7, best was Ke7" — landing progressively after the failure shows, so feedback
+  never waits on the engine. Silent when the failure was cumulative; the technique steps carry it.
+- 639 unit tests green.
