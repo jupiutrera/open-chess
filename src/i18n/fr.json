@@ -193,7 +193,8 @@
     "reasonUndo": "Aucun coup à reprendre pour l'instant",
     "reasonDraw": "Vous pourrez proposer nulle quand les deux camps auront joué",
     "reasonWait": "Attendez {{name}}",
-    "discardSavedLocal": "La partie à deux joueurs non terminée sera supprimée. Elle ne pourra pas être récupérée."
+    "discardSavedLocal": "La partie à deux joueurs non terminée sera supprimée. Elle ne pourra pas être récupérée.",
+    "xpGain": "+{{xp}} XP"
   },
   "bots": {
     "group": {

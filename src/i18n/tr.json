@@ -193,7 +193,8 @@
     "reasonUndo": "Henüz geri alınacak hamle yok",
     "reasonDraw": "Her iki taraf da hamle yaptıktan sonra beraberlik teklif edebilirsiniz",
     "reasonWait": "{{name}} bekleniyor",
-    "discardSavedLocal": "Bitmemiş iki oyunculu oyun silinecek. Geri getirilemez."
+    "discardSavedLocal": "Bitmemiş iki oyunculu oyun silinecek. Geri getirilemez.",
+    "xpGain": "+{{xp}} XP"
   },
   "bots": {
     "group": {

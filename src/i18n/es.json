@@ -193,7 +193,8 @@
     "reasonUndo": "Aún no hay jugadas que deshacer",
     "reasonDraw": "Puedes ofrecer tablas cuando hayan movido los dos bandos",
     "reasonWait": "Espera a {{name}}",
-    "discardSavedLocal": "Se borrará la partida de dos jugadores sin terminar. No se puede recuperar."
+    "discardSavedLocal": "Se borrará la partida de dos jugadores sin terminar. No se puede recuperar.",
+    "xpGain": "+{{xp}} XP"
   },
   "bots": {
     "group": {

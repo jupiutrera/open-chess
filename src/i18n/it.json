@@ -193,7 +193,8 @@
     "reasonUndo": "Ancora nessuna mossa da annullare",
     "reasonDraw": "Puoi proporre patta quando entrambi i colori hanno mosso",
     "reasonWait": "Aspetta {{name}}",
-    "discardSavedLocal": "La partita a due giocatori non finita verrà eliminata. Non si potrà recuperare."
+    "discardSavedLocal": "La partita a due giocatori non finita verrà eliminata. Non si potrà recuperare.",
+    "xpGain": "+{{xp}} XP"
   },
   "bots": {
     "group": {

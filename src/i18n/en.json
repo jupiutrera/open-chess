@@ -193,7 +193,8 @@
     "reasonUndo": "No moves to take back yet",
     "reasonDraw": "You can offer a draw once both sides have moved",
     "reasonWait": "Wait for {{name}}",
-    "discardSavedLocal": "The unfinished two-player game will be deleted. You can't get it back."
+    "discardSavedLocal": "The unfinished two-player game will be deleted. You can't get it back.",
+    "xpGain": "+{{xp}} XP"
   },
   "bots": {
     "group": {

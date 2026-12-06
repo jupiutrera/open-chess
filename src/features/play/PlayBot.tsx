@@ -1,5 +1,11 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import { xpAdd, levelOf } from '../xp'
+
+/** finishing a game pays by result — always something, never nothing */
+const XP_WIN = 30
+const XP_DRAW = 15
+const XP_LOSS = 10
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Chess, type Square } from 'chess.js'
@@ -146,6 +152,20 @@ function PlayBotGame({ bot }: { bot: Bot }) {
       clock.stop()
       // a rated result goes in first, before anything can interrupt it; the saved game's id follows
       league.onFinished(e.result, userColor)
+      // games are the third pillar: finishing one always pays — resignation before move five
+      // is the one exception, or farming a loss would be faster than playing chess
+      const plies = game.chess.history().length
+      const gained = outcome === 'win' ? XP_WIN : outcome === 'draw' ? XP_DRAW : XP_LOSS
+      if (plies >= 10) {
+        void xpAdd(gained).then((total) => {
+          toast(
+            levelOf(total) > levelOf(total - gained)
+              ? `${t('play.xpGain', { xp: gained })} — ${t('common.levelUp', { level: levelOf(total) })}`
+              : t('play.xpGain', { xp: gained }),
+            'success',
+          )
+        })
+      }
     },
     save: (e) => {
       // a challenge bot is saved at the Elo it ended on

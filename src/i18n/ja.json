@@ -193,7 +193,8 @@
     "reasonUndo": "まだ戻せる手がありません",
     "reasonDraw": "両者が1手指した後に引き分けを提案できます",
     "reasonWait": "{{name}}を待っています",
-    "discardSavedLocal": "途中の2人対局が削除されます。元に戻せません。"
+    "discardSavedLocal": "途中の2人対局が削除されます。元に戻せません。",
+    "xpGain": "+{{xp}} XP"
   },
   "bots": {
     "group": {

@@ -193,7 +193,8 @@
     "reasonUndo": "Nie ma jeszcze ruchów do cofnięcia",
     "reasonDraw": "Remis można zaproponować, gdy obie strony wykonają ruch",
     "reasonWait": "Poczekaj na: {{name}}",
-    "discardSavedLocal": "Niedokończona partia dwóch graczy zostanie usunięta. Nie da się jej odzyskać."
+    "discardSavedLocal": "Niedokończona partia dwóch graczy zostanie usunięta. Nie da się jej odzyskać.",
+    "xpGain": "+{{xp}} XP"
   },
   "bots": {
     "group": {

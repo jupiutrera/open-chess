@@ -193,7 +193,8 @@
     "reasonUndo": "还没有可以悔的棋",
     "reasonDraw": "双方都走棋后才能提和",
     "reasonWait": "请等待 {{name}}",
-    "discardSavedLocal": "未完成的双人对局将被删除，且无法恢复。"
+    "discardSavedLocal": "未完成的双人对局将被删除，且无法恢复。",
+    "xpGain": "+{{xp}} XP"
   },
   "bots": {
     "group": {
