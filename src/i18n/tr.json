@@ -606,7 +606,7 @@
       "two-rooks": {
         "name": "İki kaleli merdiven arkadaşı",
         "idea": "Kaleler sırayla hareket eder: biri çek verir, diğeri kaçış sırasını korur. Merdiveni kenara doğru tırmanın; kralın yardıma ihtiyacı yok.",
-        "steps": "Merdiven matı: bir kale şahı keser, diğeri şah çeker.\nHer şah çekiş, rakip şahı bir yatay daha kenara iter.\nKaleleri dönüşümlü kullanın: şah çeken kale hiç savunmaya muhtaç olmaz, çünkü diğeri onu korur.\nMat son yatayda olur. Şahınız yedek kulübesinden izleyebilir."
+        "steps": "Merdiven matı: bir kale şahı keser, diğeri şah çeker.\nHer şah verdiğinizde, rakip şah bir yatay daha kenara iter.\nKaleleri dönüşümlü kullanın: şah çeken kale hiç savunmaya muhtaç olmaz, çünkü diğeri onu korur.\nMat son yatayda olur. Şahınız yedek kulübesinden izleyebilir."
       },
       "back-rank": {
         "name": "Arka sıradaki dostum",
@@ -621,7 +621,7 @@
       "kbnk": {
         "name": "Fil ve şövalye arkadaşı",
         "idea": "En zor temel mat: Şahın, filinizin kontrol ettiği köşeye itilmesi gerekir. W manevrasıyla sürüyü takip edin; fil ve at sırayla kareleri keserken şahınız kaçışı engeller.",
-        "steps": "En zor temel mat: yalnızca filinizin rengindeki bir köşede işler; hedefi ezberleyin.\nBirinci aşama: üç taş tek bir ağ gibi çalışarak şahı kenara sürün.\nİkinci aşama: onu kenar boyunca doğru köşeye güdün; at, filin kontrol edemediği kareleri tam olarak kapatır.\nBitiş, at ve fil şahlarının sabit bir dizisidir. Sabırlı olun: kesinlik hızı yener ve elli hamleniz var."
+        "steps": "En zor temel mat: yalnızca filinizin rengindeki bir köşede işler; hedefi ezberleyin.\nBirinci aşama: üç taş tek bir ağ gibi çalışarak şahı kenara sürün.\nİkinci aşama: onu kenar boyunca doğru köşeye güdün; at, filin kontrol edemediği kareleri tam olarak kapatır.\nBitiş, at ve fille verilen şahların sabit bir dizisidir. Sabırlı olun: kesinlik hızı yener ve elli hamleniz var."
       },
       "opposition": {
         "name": "Muhalefet",
@@ -656,17 +656,17 @@
       "lucena": {
         "name": "Lucena: köprü",
         "idea": "Kalenin oyun sonundaki en önemli kazancı: bir köprü inşa ederek şahlardan kaçmak; kaleyi dördüncü sıraya taşımak, şahlar geldiğinde araya girmek ve piyon vezirleri.",
-        "steps": "Kale oyun sonundaki en önemli kazanç: piyonunuz yedinci yataya ulaşır ve şahınız onun önüne sığınır.\nSorun şah çekişlerdir: hiçbir şey yapmazsanız rakip kale şahınızı sonsuza dek taciz eder.\nKöprü: kaleyi araya girmeye hazır biçimde dördüncü yataya getirin.\nŞahınızı sığınağından çıkarın; çekişler geldiğinde kaleyi araya koyun ve piyon terfi eder."
+        "steps": "Kale oyun sonundaki en önemli kazanç: piyonunuz yedinci yataya ulaşır ve şahınız onun önüne sığınır.\nSorun sürekli şah çekilmesidir: hiçbir şey yapmazsanız rakip kale şahınızı sonsuza dek taciz eder.\nKöprü: kaleyi araya girmeye hazır biçimde dördüncü yataya getirin.\nŞahınızı sığınağından çıkarın; şah çekildiğinde kaleyi araya koyun ve piyon terfi eder."
       },
       "philidor": {
         "name": "Philidor savunması",
         "idea": "Kalenizi üçüncü sırada tutarsanız düşman şahı geçemez. Piyon kalenizin rütbesine ilerlediğinde, arkanıza geçin ve sonsuza kadar kontrol edin; beraberlik sizindir.",
-        "steps": "Beraberlik yöntemi: kaleyi üçüncü yatayınıza koyarak rakip şahın ilerlemesini kesin.\nPiyonu sürmeden ilerleme kaydedemezler; bu yüzden kaleyi dikili tutup bekleyin.\nPiyon altıncıya adım attığı anda planı değiştirin: kale son yataya kadar gider.\nŞimdi arkadan sonsuza dek şah çekin; rakip şahın arka çekişlerden sığınağı yoktur ve beraberlik sizindir."
+        "steps": "Beraberlik yöntemi: kaleyi üçüncü yatayınıza koyarak rakip şahın ilerlemesini kesin.\nPiyonu sürmeden ilerleme kaydedemezler; bu yüzden kaleyi dikili tutup bekleyin.\nPiyon altıncıya adım attığı anda planı değiştirin: kale son yataya kadar gider.\nŞimdi arkadan sonsuza dek şah çekin; rakip şahın arkadan gelen şahlardan sığınağı yoktur ve beraberlik sizindir."
       },
       "vancura": {
         "name": "Vancura savunması",
         "idea": "Bir kale piyonuna karşı kalenizle önden saldırın. Düşman şah piyonunun yanına saklandığında yandan kontrol edin; piyon asla huzur içinde ilerleyemez.",
-        "steps": "Kale piyonuna karşı arkadan çekişler işe yaramaz; rakip şah uzak kanatta saklanır. Savunma yandan yapılır.\nPiyona yandan saldırın: kaleniz onu yataylar boyunca bağlar ya da baskı altında tutar.\nRakip kale pasif savunmaya bağlıdır ve pasif bir kale piyona ileriye doğru eşlik edemez.\nKalenizi yandan aktif, şahınızı menzilde tutun; baskı onlara bitişi asla organize ettirmez."
+        "steps": "Kale piyonuna karşı arkadan şah çekmek işe yaramaz; rakip şah uzak kanatta saklanır. Savunma yandan yapılır.\nPiyona yandan saldırın: kaleniz onu yataylar boyunca bağlar ya da baskı altında tutar.\nRakip kale pasif savunmaya bağlıdır ve pasif bir kale piyona ileriye doğru eşlik edemez.\nKalenizi yandan aktif, şahınızı menzilde tutun; baskı onlara bitişi asla organize ettirmez."
       },
       "cutoff": {
         "name": "Kralın kesilmesi",
@@ -676,12 +676,12 @@
       "bridge": {
         "name": "Bağlantılı yoldan geçenlere eşlik etme",
         "idea": "Bağlantılı geçen piyonların bir korumaya değil, bir kalkana ihtiyacı vardır: onları yanlarındaki şahla birlikte ilerletin ve geldiklerinde şahları engellemek için kaleyi kullanın.",
-        "steps": "Bağlı iki piyonla girişim kazandırır; rakip kale ikisini birden durduramaz.\nPiyonları birlikte yukarı sürün, şahınız önden yürüsün.\nŞah çekişler geldiğinde piyonların kendisi sığınaktır; arkalarına geçin.\nBir piyon, diğerini terfi ettirmek için feda edilmek zorundaysa doğru değişim budur."
+        "steps": "Bağlı iki piyonla girişim kazandırır; rakip kale ikisini birden durduramaz.\nPiyonları birlikte yukarı sürün, şahınız önden yürüsün.\nŞah çekildiğinde piyonların kendisi sığınaktır; arkalarına geçin.\nBir piyon, diğerini terfi ettirmek için feda edilmek zorundaysa doğru değişim budur."
       },
       "wrong-bishop": {
         "name": "Yanlış fil",
         "idea": "Fil köşe karesini kontrol etmediğinde, kale piyonu köşedeki şaha karşı vezir olamaz. Köşeye koşun ve sıkı oturun; bir puan düşse bile beraberlik olur.",
-        "steps": "Kale piyonu ile yanlış renkteki fil kazanamaz; fil terfi karesini asla kontrol etmez.\nBütün savunmanız köşedir: şahınızı oraya götürün ve orada kalın.\nRakip şah sizi pat yapmadan köşeden çıkaramaz; savunma dayanır.\nKaybeden tek fikir köşeyi terk etmektir. Başka hiçbir şey önemli değildir."
+        "steps": "Kale piyonu ile yanlış renkteki fil kazanamaz; fil terfi karesini asla kontrol etmez.\nBütün savunmanız köşedir: şahınızı oraya götürün ve orada kalın.\nRakip şah sizi pat etmeden köşeden çıkaramaz; savunma dayanır.\nKaybeden tek fikir köşeyi terk etmektir. Başka hiçbir şey önemli değildir."
       },
       "opposite-bishops": {
         "name": "Zıt renkli filler",
@@ -691,12 +691,12 @@
       "q-vs-pawn": {
         "name": "Yedincide vezir vs piyon",
         "idea": "Vezir olmaya bir adım kala bir piyon yine de kaybediyor: şahı şah ve lobutlarla zikzak çizerek yaklaştırın, şahı kendi piyonunun önüne zorlayın ve bu serbest tempoyu şahınızı daha da yakına getirmek için kullanın.",
-        "steps": "Yöntem: rakip şaha, kendi piyonunun önüne geçmek zorunda kalana dek şah çekin.\nBunu her yaptığında piyon terfi edemez; bu bedava hamleyi şahınızı bir adım yaklaştırmak için kullanın.\nDöngüyü tekrarlayın: çekişler bloğu zorlar, şahınız içeri yürür ve piyon alınır.\nKöşeye yakın kale ve fil piyonları, şahınız uzaktaysa beraberlik yapabilir; ama konum kazançsa bu yöntem asla başarısız olmaz."
+        "steps": "Yöntem: rakip şaha, kendi piyonunun önüne geçmek zorunda kalana dek şah çekin.\nBunu her yaptığında piyon terfi edemez; bu bedava hamleyi şahınızı bir adım yaklaştırmak için kullanın.\nDöngüyü tekrarlayın: şah çekmek bloğu zorlar, şahınız yaklaşır ve piyon alınır.\nKöşeye yakın kale ve fil piyonları, şahınız uzaktaysa beraberlik yapabilir; ama konum kazançsa bu yöntem asla başarısız olmaz."
       },
       "q-vs-rook": {
         "name": "Kraliçe vs kale",
         "idea": "Kazandıran ama zorlu: Savunmacıyı kenara doğru itin, kalenin şahından uzaklaşmasını bekleyin ve çatalı hasat edin. Önce sabır; çatal gelecektir.",
-        "steps": "Vezir kazanır; ama ancak kalenin şahını savunmasını kırarak.\nMerkezileşin: vezirinizin çekişleri ve bağlamaları kalenin durabileceği kareleri daraltır.\nAnahtar fikir zugzwang'dir: kaleyi şahından uzaklaşmaya zorlayın, sonra ikisine çatal yapın.\nAvlanmaya yardım etmesi için şahınızı yaklaştırın. Bu uzun ve kesin bir iştir; büyükustalar bile tahta başında başarısız olmuştur."
+        "steps": "Vezir kazanır; ama ancak kalenin şahına verdiği korumayı kırarak.\nVezirinizi merkezileştirin: şah çekerek ve bağlayarak kalenin durabileceği kareleri daraltın.\nAnahtar fikir zugzwang'dir: kaleyi şahından uzaklaşmaya zorlayın, sonra şah ve kaleye çatal yapın.\nAvlanmaya yardım etmesi için şahınızı yaklaştırın. Bu uzun ve kesin bir iştir; büyükustalar bile tahta başında başarısız olmuştur."
       }
     }
   },

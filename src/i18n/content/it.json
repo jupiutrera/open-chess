@@ -622,17 +622,28 @@
     "london-white": {
       "0x2": "L'alfiere di Londra esce PRIMA di e3: sviluppatelo fuori dalla catena dei pedoni altrimenti resterebbe bloccato per sempre. Il punto centrale del sistema.",
       "0x4": "Il muro solido: e3 supporta d4 . Sì, blocca l’altro alfiere: questo è esattamente il motivo per cui il alfiere di Londra si è mosso per primo.",
-      "0x12": "Bg3 si ritira invece che scambia: scambiare su d6 risolverebbe per loro il cattivo alfiere del Nero. Mantieni il tuo alfiere; il loro è il pezzo problematico."
+      "0x12": "Bg3 si ritira invece che scambia: scambiare su d6 risolverebbe per loro il cattivo alfiere del Nero. Mantieni il tuo alfiere; il loro è il pezzo problematico.",
+      "0x8": "c3 completa il triangolo Londinese — d4, e3, c3. Il muro non ha bisogno di difesa, quindi tutti i pezzi sono liberi di attaccare.",
+      "0x10": "Il cavallo va in d2, non in c3 — nel Londinese, c3 appartiene a un pedone. Da d2 il cavallo punta e5, l’avamposto di tutto il sistema."
     },
     "caro-black": {
       "0x1": "Il Caro-Kann: colpirai il centro con ...d5 dopo, e a differenza dei francesi il tuo alfiere quadrato chiaro rimane libero.",
       "0x3": "...d5 subito: il punto centrale dell'apertura. Mai difendere passivamente: il Caro lotta per il centro fin dalla prima mossa.",
       "0x7": "Il premio del Caro: l'alfiere si sviluppa attivamente in f5 PRIMA di ...e6 - una mossa dopo e sarebbe bloccato.",
-      "1x9": "Contro l'Avanzata, colpisci presto la base della catena del Bianco con ...c5: una catena è forte quanto il suo pedone più arretrato."
+      "1x9": "Contro l'Avanzata, colpisci presto la base della catena del Bianco con ...c5: una catena è forte quanto il suo pedone più arretrato.",
+      "0x9": "L’alfiere indietreggia in g6, non in h5: da g6 conserva la sua diagonale e nessun pedone può inseguirlo oltre.",
+      "0x13": "Cd7 prima — il cavallo arriva in f6 senza bloccare nulla, e da d7 sostiene la rottura liberatrice ...c5.",
+      "1x5": "Stessa regola della Caro, più critica qui: l’alfiere scappa in f5 prima che ...e6 chiuda la catena. Una mossa dopo è troppo tardi.",
+      "2x5": "Il Panov lascia al Bianco un pedone isolato in d4 — combattetelo bloccando la casa davanti a esso. d5 sarà dei vostri cavalli per tutta la partita.",
+      "3x7": "Contro la catena fragile della Fantasia, colpite subito il centro con ...e5 — il gioco centrale basato sui principi è la punizione delle aperture stravaganti."
     },
     "nimzo-black": {
       "0x5": "Il perno Nimzo-indiano: si lotta per il centro senza pedoni – pressione su e4 – e il Bianco deve scegliere tra pedoni c raddoppiati o sviluppo lento.",
-      "1x5": "Stesso pin, stessa idea: Bxc3+ nelle mani successive Pedine bianche raddoppiate: una debolezza permanente che puoi attaccare per tutta la partita."
+      "1x5": "Stesso pin, stessa idea: Bxc3+ nelle mani successive Pedine bianche raddoppiate: una debolezza permanente che puoi attaccare per tutta la partita.",
+      "0x11": "Il secondo fronte: ...c5 attacca d4 mentre la vostra inchiodatura immobilizza il cavallo che lo difende. La Nimzo è un assedio del centro, non una corsa.",
+      "1x9": "Catturate ora, quando a3 pone la domanda: i pedoni raddoppiati in c sono permanenti — la struttura bianca non guarirà mai.",
+      "2x5": "Niente cavallo in c3, niente inchiodatura — combattete il centro alla maniera classica: ...d5, la struttura del Gambetto di Donna rifiutato.",
+      "3x7": "Contro il Londinese, offrite il cambio degli alfieri: il vostro in d6 è l’alfiere cattivo, rinchiuso dietro e6 — cambiatelo volentieri."
     }
   }
 }

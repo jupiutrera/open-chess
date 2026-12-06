@@ -67,6 +67,8 @@ export const STARTER_PACKS: StarterPack[] = [
       { line: 0, ply: 2, en: 'The London bishop comes out BEFORE e3 — develop it outside the pawn chain or it would be locked in forever. The whole point of the system.', es: 'El alfil del sistema Londres sale ANTES de e3: hay que desarrollarlo fuera de la cadena de peones o quedaría encerrado para siempre. Es la clave del sistema.' },
       { line: 0, ply: 4, en: 'The solid wall: e3 supports d4. Yes, it locks in the other bishop — that is exactly why the London bishop moved first.', es: 'El muro sólido: e3 apoya d4. Sí, encierra al otro alfil — exactamente por eso el alfil de Londres salió primero.' },
       { line: 0, ply: 12, en: 'Bg3 retreats rather than trades: exchanging on d6 would solve Black\'s bad bishop for them. Keep your bishop; theirs is the problem piece.', es: 'Ag3 retrocede en vez de cambiar: cambiar en d6 resolvería el alfil malo de las negras. Conserva tu alfil; el suyo es la pieza problema.' },
+      { line: 0, ply: 8, en: 'c3 completes the London triangle — d4, e3, c3. The wall needs no defending, so every piece is free to attack.', es: 'c3 completa el triángulo Londres: d4, e3, c3. El muro no necesita defensa, así que todas las piezas quedan libres para atacar.' },
+      { line: 0, ply: 10, en: 'The knight goes to d2, not c3 — in the London, c3 belongs to a pawn. From d2 the knight eyes e5, the outpost of the whole system.', es: 'El caballo va a d2, no a c3: en el Londres, c3 es del peón. Desde d2 el caballo apunta a e5, el puesto avanzado de todo el sistema.' },
     ],
   },
   {
@@ -89,6 +91,11 @@ export const STARTER_PACKS: StarterPack[] = [
       { line: 0, ply: 3, en: '...d5 at once — the whole point of the opening. Never defend passively: the Caro fights for the centre from move one.', es: '...d5 de inmediato: la clave de la apertura. Nunca te defiendas pasivamente: la Caro lucha por el centro desde la primera jugada.' },
       { line: 0, ply: 7, en: 'The prize of the Caro: the bishop develops actively to f5 BEFORE ...e6 — one move later and it would be locked in.', es: 'El premio de la Caro: el alfil se desarrolla activamente a f5 ANTES de ...e6 — una jugada más tarde y quedaría encerrado.' },
       { line: 1, ply: 9, en: 'Against the Advance, hit the base of White\'s chain with ...c5 soon — a chain is only as strong as its rearmost pawn.', es: 'Contra el Avance, golpea la base de la cadena blanca con ...c5 pronto: una cadena solo es tan fuerte como su último eslabón.' },
+      { line: 0, ply: 9, en: 'The bishop drops back to g6, not h5: from g6 it keeps its diagonal and no pawn can chase it further.', es: 'El alfil retrocede a g6, no a h5: desde g6 conserva su diagonal y ningún peón puede perseguirlo más.' },
+      { line: 0, ply: 13, en: 'Nd7 first — the knight reaches f6 without blocking anything, and from d7 it supports the freeing ...c5 break.', es: 'Cd7 primero: el caballo llega a f6 sin bloquear nada, y desde d7 apoya la ruptura liberadora ...c5.' },
+      { line: 1, ply: 5, en: 'Same Caro rule, sharper here: the bishop escapes to f5 before ...e6 locks the chain. One move later is too late.', es: 'La misma regla de la Caro, más crítica aquí: el alfil escapa a f5 antes de que ...e6 cierre la cadena. Una jugada después ya es tarde.' },
+      { line: 2, ply: 5, en: 'The Panov leaves White an isolated pawn on d4 — fight it by blocking the square in front of it. d5 will belong to your knights all game.', es: 'El Panov deja a las blancas un peón aislado en d4: lucha contra él bloqueando la casilla delante. d5 será de tus caballos toda la partida.' },
+      { line: 3, ply: 7, en: 'Against the loose Fantasy chain, strike the center at once with ...e5 — principled central play is the punishment for offbeat openings.', es: 'Contra la cadena endeble de la Fantasía, golpea el centro de inmediato con ...e5: el juego central con principios es el castigo a las aperturas raras.' },
     ],
   },
   {
@@ -109,6 +116,10 @@ export const STARTER_PACKS: StarterPack[] = [
     notes: [
       { line: 0, ply: 5, en: 'The Nimzo-Indian pin: you fight for the centre without pawns — pressure on e4 — and White must choose between doubled c-pawns or slow development.', es: 'La clavada Nimzoindia: luchas por el centro sin peones — presión sobre e4 — y las blancas deben elegir entre peones doblados en c o un desarrollo lento.' },
       { line: 1, ply: 5, en: 'Same pin, same idea: Bxc3+ next hands White doubled pawns — a permanent weakness you can attack all game.', es: 'La misma clavada, la misma idea: Axc3+ después deja a las blancas peones doblados, una debilidad permanente que puedes atacar toda la partida.' },
+      { line: 0, ply: 11, en: 'The second front: ...c5 attacks d4 while your pin ties down the knight defending it. The Nimzo is a siege of the center, not a race.', es: 'El segundo frente: ...c5 ataca d4 mientras tu clavada inmoviliza al caballo que lo defiende. La Nimzo es un asedio al centro, no una carrera.' },
+      { line: 1, ply: 9, en: 'Take now, when a3 asks the question: the doubled c-pawns are permanent — White\'s structure will never heal.', es: 'Toma ahora, cuando a3 plantea la pregunta: los peones doblados en c son permanentes — la estructura blanca nunca sanará.' },
+      { line: 2, ply: 5, en: 'No knight on c3 means no pin — so fight the center the classical way instead: ...d5, the Queen\'s Gambit Declined structure.', es: 'Sin caballo en c3 no hay clavada: lucha por el centro a la manera clásica — ...d5, la estructura del Gambito de Dama Rehusado.' },
+      { line: 3, ply: 7, en: 'Against the London, offer the bishop trade: yours on d6 is the bad bishop, locked behind e6 — swap it off gladly.', es: 'Contra el Londres, ofrece el cambio de alfiles: el tuyo en d6 es el alfil malo, encerrado tras e6 — cámbialo con gusto.' },
     ],
   },
 ]

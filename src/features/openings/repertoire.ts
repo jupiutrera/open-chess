@@ -169,6 +169,19 @@ export async function removeLine(line: string, color: 'w' | 'b') {
   })
 }
 
+/**
+ * Cuts one branch decision out of the repertoire: the user-move card at `epdKey` is soft-deleted,
+ * so the drill never offers that move again and the tree walk stops there. Lines through the
+ * position stay in the line list untouched — removing them wholesale is the list's own action.
+ * Returns the removed card for undo, or null when the position has no card.
+ */
+export async function removeBranchCard(epdKey: string, color: 'w' | 'b'): Promise<RepertoireRow | null> {
+  const row = (await cardsOf(color)).find((r) => r.epd === epdKey)
+  if (!row) return null
+  await softDelete('repertoire', row.id)
+  return row
+}
+
 export async function dueCards(color: 'w' | 'b'): Promise<RepertoireRow[]> {
   const now = Date.now()
   const rows = (await cardsOf(color)).filter((r) => r.due <= now)

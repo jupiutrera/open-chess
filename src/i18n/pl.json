@@ -631,7 +631,7 @@
       "key-squares": {
         "name": "Kluczowe kwadraty",
         "idea": "Podczas gdy pionek jest wciąż z powrotem, pola przed nim decydują o losach partii. Postaw swojego króla na kluczowym polu, a pionek sam będzie królową.",
-        "steps": "Pionek promuje, gdy twój król kontroluje jego pola kluczowe — pola przed nim.\nUstaw króla przed pionkiem, najlepiej na szóstej linii.\nJeśli król przeciwnika blokuje drogę, weź opozycję i odepchnij go na bok.\nGdy twój król prowadzi z przodu, pionek po prostu wchodzi do promocji."
+        "steps": "Pionek dociera do promocji, gdy twój król kontroluje jego pola kluczowe — pola przed nim.\nUstaw króla przed pionkiem, najlepiej na szóstej linii.\nJeśli król przeciwnika blokuje drogę, weź opozycję i odepchnij go na bok.\nGdy twój król prowadzi z przodu, pionek po prostu dociera do promocji."
       },
       "triangulation": {
         "name": "Triangulacja",
@@ -656,7 +656,7 @@
       "lucena": {
         "name": "Lucena: most",
         "idea": "Najważniejsza wygrana wieży w końcówce gry: uniknij kontroli, budując most - wieża do czwartego rzędu, a następnie wstaw ją, gdy nadejdą czeki i hetmanów pionków.",
-        "steps": "Najważniejsza wygrana końcówka wieżowa: twój pionek dociera do siódmej linii, a król chroni się przed nim.\nProblem stanowią szachy — wieża przeciwnika będzie bez końca dręczyć twojego króla, jeśli nic nie zrobisz.\nMost: ustaw wieżę na czwartej linii, gotową do zasłonięcia.\nWyprowadź króla z schronienia; gdy nadejdą szachy, wstaw wieżę — a pionek promuje."
+        "steps": "Najważniejsza wygrana końcówka wieżowa: twój pionek dociera do siódmej linii, a król chroni się przed nim.\nProblem stanowią szachy — wieża przeciwnika będzie bez końca dręczyć twojego króla, jeśli nic nie zrobisz.\nMost: ustaw wieżę na czwartej linii, gotową do zasłonięcia.\nWyprowadź króla z schronienia; gdy nadejdą szachy, wstaw wieżę — a pionek zostaje promowany."
       },
       "philidor": {
         "name": "Obrona Philidora",
@@ -666,7 +666,7 @@
       "vancura": {
         "name": "Obrona Vancury",
         "idea": "Przeciwko pionkowi wieży zaatakuj go wieżą od przodu. Ilekroć wrogi król chowa się obok swojego pionka, sprawdź z boku – pionek nigdy nie będzie mógł spokojnie posuwać się naprzód.",
-        "steps": "Przeciwko pionkowi wieży szachy z tyłu zawodzą — król przeciwnika ukrywa się na przeciwnym skrzydle. Obrona jest boczna.\nAtakuj pionka z boku: twoja wieża wiąże go albo wywiera presję wzdłuż linii.\nWieża przeciwnika jest przywiązana do biernej obrony, a bierna wieża nie może eskortować pionka naprzód.\nUtrzymuj wieżę aktywnie z boku, a króla w zasięgu — presja nigdy nie pozwala im zorganizować zakończenia."
+        "steps": "Przeciwko pionkowi wieżowemu szachy z tyłu zawodzą — król przeciwnika ukrywa się na przeciwnym skrzydle. Obrona jest boczna.\nAtakuj pionka z boku: twoja wieża wiąże go albo wywiera presję wzdłuż linii.\nWieża przeciwnika jest przywiązana do biernej obrony, a bierna wieża nie może eskortować pionka naprzód.\nUtrzymuj wieżę aktywnie z boku, a króla w zasięgu — presja nigdy nie pozwala im zorganizować zakończenia."
       },
       "cutoff": {
         "name": "Odcięcie króla",
@@ -676,12 +676,12 @@
       "bridge": {
         "name": "Eskortowanie połączonych przechodniów",
         "idea": "Połączone, przekazane pionki potrzebują tarczy, a nie ochroniarza: przesuwaj je razem z królem obok nich i używaj wieży, aby blokować czeki, gdy nadejdą.",
-        "steps": "Z dwoma połączonymi pionkami interferencja wygrywa — wieża przeciwnika nie zatrzyma obu.\nPchaj pionki razem, a twój król niech prowadzi z przodu.\nGdy nadejdą szachy, same pionki są schronieniem — stań za nimi.\nJeśli jeden pionek trzeba poświęcić, by drugi promował, to jest właściwa wymiana."
+        "steps": "Z dwoma połączonymi pionkami interferencja wygrywa — wieża przeciwnika nie zatrzyma obu.\nPchaj pionki razem, a twój król niech prowadzi z przodu.\nGdy nadejdą szachy, same pionki są schronieniem — stań za nimi.\nJeśli jeden pionek trzeba poświęcić, by drugi awansował na hetmana, to jest właściwa wymiana."
       },
       "wrong-bishop": {
         "name": "Zły goniec",
         "idea": "Pionek wieży nie może dać królowej przeciwko królowi w rogu, jeśli goniec nie kontroluje pola narożnego. Biegnij do rogu i siedź spokojnie – nawet kawałek w dół to remis.",
-        "steps": "Pionek wieży i goniec złego koloru nie mogą wygrać — goniec nigdy nie kontroluje pola promocji.\nCała twoja obrona to róg: zaprowadź tam króla i zostań.\nKról przeciwnika nie może cię wypędzić bez spowodowania pata — twierdza wytrzymuje.\nJedyny przegrywający pomysł to opuszczenie rogu. Nic innego się nie liczy."
+        "steps": "Pionek wieżowy i goniec złego koloru nie mogą wygrać — goniec nigdy nie kontroluje pola promocji.\nCała twoja obrona to róg: zaprowadź tam króla i zostań.\nKról przeciwnika nie może cię wypędzić bez spowodowania pata — twierdza wytrzymuje.\nJedyny przegrywający pomysł to opuszczenie rogu. Nic innego się nie liczy."
       },
       "opposite-bishops": {
         "name": "Różnokolorowe gońce",
@@ -691,7 +691,7 @@
       "q-vs-pawn": {
         "name": "Królowa kontra pionek na siódmym",
         "idea": "Pionek znajdujący się o krok od hetmana nadal przegrywa: zygzakuj hetman bliżej za pomocą szachów i szpilek, wypchnij króla przed jego własny pionek i użyj tego wolnego tempa, aby zbliżyć swojego króla.",
-        "steps": "Metoda: szachuj króla przeciwnika, aż zostanie zmuszony stanąć przed własnym pionkiem.\nZa każdym razem, gdy to robi, pionek nie może promować — wykorzystaj ten wolny ruch, by przybliżyć swojego króla o krok.\nPowtarzaj cykl: szachy wymuszają blokadę, twój król maszeruje do środka, a pionek zostaje zbity.\nPionki wieży i gońca blisko rogu mogą remisować, gdy twój król jest daleko — ale gdy pozycja jest wygrana, ta metoda nigdy nie zawodzi."
+        "steps": "Metoda: szachuj króla przeciwnika, aż zostanie zmuszony stanąć przed własnym pionkiem.\nZa każdym razem, gdy to robi, pionek nie może zostać promowany — wykorzystaj ten wolny ruch, by przybliżyć swojego króla o krok.\nPowtarzaj cykl: szachy wymuszają blokadę, twój król maszeruje do środka, a pionek zostaje zbity.\nPionki wieżowe i gońcowe blisko rogu mogą remisować, gdy twój król jest daleko — ale gdy pozycja jest wygrana, ta metoda nigdy nie zawodzi."
       },
       "q-vs-rook": {
         "name": "Królowa kontra wieża",

@@ -622,17 +622,28 @@
     "london-white": {
       "0x2": "Le fou de Londres sort AVANT e3 – développez-le en dehors de la chaîne de pions, sinon il serait verrouillé pour toujours. Tout l’intérêt du système.",
       "0x4": "Le mur solide : e3 prend en charge d4 . Oui, cela verrouille l’autre fou – c’est exactement pourquoi l’fou de Londres a agi en premier.",
-      "0x12": "Bg3 recule plutôt que d'échanger : échanger sur d6 résoudrait pour eux le mauvais fou des Noirs. Gardez votre fou ; c’est le leur qui pose problème."
+      "0x12": "Bg3 recule plutôt que d'échanger : échanger sur d6 résoudrait pour eux le mauvais fou des Noirs. Gardez votre fou ; c’est le leur qui pose problème.",
+      "0x8": "c3 complète le triangle London — d4, e3, c3. Le mur n’a besoin d’aucune défense, donc toutes les pièces sont libres d’attaquer.",
+      "0x10": "Le cavalier va en d2, pas en c3 — dans le London, c3 appartient à un pion. De d2, il vise e5, l’avant-poste de tout le système."
     },
     "caro-black": {
       "0x1": "Le Caro-Kann : vous frapperez ensuite le centre avec ...d5, et contrairement aux Français votre fou aux cases claires reste libre.",
       "0x3": "...d5 à la fois - tout l'intérêt de l'ouverture. Ne défendez jamais passivement : le Caro se bat pour le centre dès le premier coup.",
       "0x7": "Le prix du Caro : le fou se développe activement en f5 AVANT ...e6 — un coup plus tard et il serait verrouillé.",
-      "1x9": "Contre l'avance, frappez bientôt la base de la chaîne blanche avec ...c5 — une chaîne est aussi solide que son pion le plus en arrière."
+      "1x9": "Contre l'avance, frappez bientôt la base de la chaîne blanche avec ...c5 — une chaîne est aussi solide que son pion le plus en arrière.",
+      "0x9": "Le fou recule en g6, pas en h5 : depuis g6 il garde sa diagonale et aucun pion ne peut le chasser davantage.",
+      "0x13": "Cd7 d’abord — le cavalier arrive en f6 sans rien bloquer, et de d7 il soutient la poussée libératrice ...c5.",
+      "1x5": "Même règle de la Caro, plus cruciale ici : le fou s’échappe en f5 avant que ...e6 ne ferme la chaîne. Un coup plus tard, il est trop tard.",
+      "2x5": "Le Panov laisse aux Blancs un pion isolé en d4 — combattez-le en bloquant la case devant lui. d5 appartiendra à vos cavaliers toute la partie.",
+      "3x7": "Contre la chaîne fragile de la Fantaisie, frappez le centre immédiatement avec ...e5 — le jeu central principiel est la punition des ouvertures excentriques."
     },
     "nimzo-black": {
       "0x5": "Le pin Nimzo-Indien : vous vous battez pour le centre sans pions — pression sur e4 — et les Blancs doivent choisir entre des pions c doublés ou un développement lent.",
-      "1x5": "Même épingle, même idée : Bxc3+ prochaines mains Pions blancs doublés – une faiblesse permanente que vous pouvez attaquer tout au long de la partie."
+      "1x5": "Même épingle, même idée : Bxc3+ prochaines mains Pions blancs doublés – une faiblesse permanente que vous pouvez attaquer tout au long de la partie.",
+      "0x11": "Le second front : ...c5 attaque d4 pendant que votre clouage immobilise le cavalier qui le défend. La Nimzo est un siège du centre, pas une course.",
+      "1x9": "Prenez maintenant, quand a3 pose la question : les pions doublés en c sont permanents — la structure blanche ne guérira jamais.",
+      "2x5": "Pas de cavalier en c3, pas de clouage — combattez donc le centre de façon classique : ...d5, la structure du Gambit Dame refusé.",
+      "3x7": "Contre le London, proposez l’échange des fous : le vôtre en d6 est le mauvais fou, enfermé derrière e6 — échangez-le avec plaisir."
     }
   }
 }

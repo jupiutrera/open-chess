@@ -622,17 +622,28 @@
     "london-white": {
       "0x2": "Londyński goniec wychodzi PRZED e3 — rozwijaj go poza łańcuchem pionków, w przeciwnym razie byłby zamknięty na zawsze. Cały sens systemu.",
       "0x4": "Solidna ściana: e3 obsługuje d4 . Tak, wiąże się to z drugim gońcem – właśnie dlatego goniec londyński ruszył pierwszy.",
-      "0x12": "Bg3 wycofuje się zamiast handlować: wymiana na d6 rozwiązałaby dla nich problem złego gońca czarnych. Trzymaj swojego gońca; to w nich leży problem."
+      "0x12": "Bg3 wycofuje się zamiast handlować: wymiana na d6 rozwiązałaby dla nich problem złego gońca czarnych. Trzymaj swojego gońca; to w nich leży problem.",
+      "0x8": "c3 domyka trójkąt londyński — d4, e3, c3. Mur nie wymaga obrony, więc wszystkie figury mogą swobodnie atakować.",
+      "0x10": "Skoczek idzie na d2, nie na c3 — w londyńskim c3 należy do pionka. Z d2 skoczek celuje w e5, placówkę całego systemu."
     },
     "caro-black": {
       "0x1": "Caro-Kann: następnie uderzysz w środek ...d5 i w przeciwieństwie do Francuzów, twój goniec z jasnymi kwadratami pozostanie wolny.",
       "0x3": "...d5 na raz — cały punkt otwarcia. Nigdy nie broń się pasywnie: Caro walczy o środek od pierwszego ruchu.",
       "0x7": "Nagroda Caro: goniec aktywnie rozwija się do f5 PRZED ...e6 — jeden ruch później i zostanie zablokowany.",
-      "1x9": "Przeciwko Natarciu, wkrótce uderz w podstawę łańcucha białych za pomocą ...c5 — łańcuch jest tak silny, jak jego najbardziej wysunięty do tyłu pionek."
+      "1x9": "Przeciwko Natarciu, wkrótce uderz w podstawę łańcucha białych za pomocą ...c5 — łańcuch jest tak silny, jak jego najbardziej wysunięty do tyłu pionek.",
+      "0x9": "Goniec cofa się na g6, nie na h5: z g6 zachowuje swoją przekątną i żaden pionek nie może go dalej przepędzać.",
+      "0x13": "Najpierw Sd7 — skoczek dociera na f6 niczego nie blokując, a z d7 wspiera wyzwalające przebicie ...c5.",
+      "1x5": "Ta sama zasada Caro, tu bardziej krytyczna: goniec ucieka na f5, zanim ...e6 zamknie łańcuch. Jedno posunięcie później jest za późno.",
+      "2x5": "Panov zostawia białym izolowanego pionka na d4 — walcz z nim blokując pole przed nim. d5 będzie należało do twoich skoczków przez całą partię.",
+      "3x7": "Przeciw luźnemu łańcuchowi Fantazji uderz natychmiast w centrum przez ...e5 — zasadnicza gra centralna jest karą za ekscentryczne otwarcia."
     },
     "nimzo-black": {
       "0x5": "Przypinka Nimzo-Indian: walczysz o środek bez pionków — nacisk na e4 — a białe muszą wybierać pomiędzy podwojonymi pionkami c lub powolnym rozwojem.",
-      "1x5": "Ta sama przypinka, ten sam pomysł: Bxc3+ kolejne rozdania Białe podwójne pionki — trwała słabość, którą możesz atakować przez całą grę."
+      "1x5": "Ta sama przypinka, ten sam pomysł: Bxc3+ kolejne rozdania Białe podwójne pionki — trwała słabość, którą możesz atakować przez całą grę.",
+      "0x11": "Drugi front: ...c5 atakuje d4, podczas gdy twoje związanie unieruchamia skoczka, który go broni. Nimzo to oblężenie centrum, nie wyścig.",
+      "1x9": "Bij teraz, gdy a3 stawia pytanie: podwojone pionki na c są trwałe — struktura białych nigdy się nie zagoi.",
+      "2x5": "Brak skoczka na c3 oznacza brak związania — walcz więc o centrum klasycznie: ...d5, struktura odrzuconego gambitu hetmańskiego.",
+      "3x7": "Przeciw londyńskiemu zaproponuj wymianę gońców: twój na d6 to zły goniec, zamknięty za e6 — wymień go chętnie."
     }
   }
 }

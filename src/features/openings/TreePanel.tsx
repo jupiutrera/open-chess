@@ -1,9 +1,12 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { db } from '../../db/db'
-import { Segmented } from '../../ui/kit'
+import { db, put } from '../../db/db'
+import { Segmented, toast } from '../../ui/kit'
 import { flattenTree, treeFromRows, type TreeRow } from './repertoireTree'
+import { removeBranchCard } from './repertoire'
+import { epd } from '../../chess/util'
+import { Trash } from '@phosphor-icons/react'
 import { bookMoves, prefetchBook, warmBook } from './bookCache'
 
 /**
@@ -54,7 +57,7 @@ export function TreePanel() {
         ) : (
           <ul className="font-mono text-sm">
             {flat.map((r, i) => (
-              <TreeRowView key={i} row={r} />
+              <TreeRowView key={i} row={r} color={color} />
             ))}
           </ul>
         )}
@@ -63,11 +66,18 @@ export function TreePanel() {
   )
 }
 
-function TreeRowView({ row }: { row: TreeRow }) {
+function TreeRowView({ row, color }: { row: TreeRow; color: 'w' | 'b' }) {
   const { t } = useTranslation()
+  // cutting a branch deletes the user-move card at this position: the drill stops offering
+  // the move and the subtree disappears. Undo puts the exact card back, progress included.
+  const cut = async () => {
+    const removed = await removeBranchCard(epd(row.fenBefore), color)
+    if (!removed) return
+    toast(t('openings.branchRemoved', { san: row.san }), 'info', { undo: () => void put('repertoire', { ...removed, updatedAt: Date.now() }) })
+  }
   return (
     <li
-      className={`flex items-center gap-1.5 rounded px-1.5 py-0.5 ${row.role === 'user' ? 'font-bold' : 'text-fg-2'}`}
+      className={`group flex items-center gap-1.5 rounded px-1.5 py-0.5 ${row.role === 'user' ? 'font-bold' : 'text-fg-2'}`}
       style={{ paddingLeft: `${8 + row.depth * 14}px` }}
     >
       <span className={`inline-block h-2 w-2 shrink-0 rounded-full ${row.role === 'user' ? 'bg-accent' : 'bg-line'}`} aria-hidden />
@@ -78,6 +88,15 @@ function TreeRowView({ row }: { row: TreeRow }) {
         </span>
       )}
       {row.transposition && <span className="text-xs text-fg-3" title={t('openings.treeTransposition')}>⇄</span>}
+      {row.role === 'user' && !row.transposition && (
+        <button
+          className="btn btn-ghost btn-icon -my-0.5 ml-auto h-6 w-6 text-fg-3 hover:text-fg lg:opacity-0 lg:group-hover:opacity-100"
+          aria-label={t('openings.cutBranch', { san: row.san })}
+          onClick={() => void cut()}
+        >
+          <Trash size={13} />
+        </button>
+      )}
     </li>
   )
 }
