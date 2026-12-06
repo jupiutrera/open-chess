@@ -12,6 +12,7 @@ import { PATTERN_BY_ID, userRole, type EndgamePattern } from './patterns'
 import { useEndgameDrill, type XpPop } from './useEndgameDrill'
 import { endgameRowId } from './schedule'
 import { LevelChip } from '../LevelChip'
+import { describeWhy } from '../review/Coach'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../../db/db'
 
@@ -37,7 +38,7 @@ export default function EndgameTrainer() {
 
 
 function Trainer({ pattern }: { pattern: EndgamePattern }) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const drill = useEndgameDrill(pattern)
   // priming the technique helps before the very first attempt; afterwards it is noise —
   // the steps come back exactly when they are needed: at a failure
@@ -107,6 +108,12 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
                 <p className="tabular mt-1 text-sm text-fg-3">{t('endgames.session.holdProgress', { done: drill.holdDone, total: holdGoal })}</p>
               )}
               <div className="mt-3">{status}</div>
+              {drill.phase === 'failed' && drill.failureWhy && (
+                <div className="pop mt-3 rounded-xl border border-danger/40 bg-danger/10 p-3">
+                  <p className="text-ui font-semibold text-fg">{describeWhy(drill.failureWhy.explanation, t, i18n.language)}</p>
+                  {drill.failureWhy.bestSan && <p className="mt-0.5 text-sm text-fg-3">{t('review.bestWas', { san: drill.failureWhy.bestSan })}</p>}
+                </div>
+              )}
               {drill.phase === 'failed' && (
                 <p className="pop mt-3 rounded-xl bg-accent/10 p-3 text-ui text-fg-2">{t(`endgames.patterns.${pattern.id}.idea`)}</p>
               )}

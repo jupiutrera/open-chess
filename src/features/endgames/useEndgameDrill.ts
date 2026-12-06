@@ -9,6 +9,7 @@ import { toast } from '../../ui/kit'
 import i18n from 'i18next'
 import { eloForRow, gradeEndgame, loadEndgameRow, sessionColor } from './schedule'
 import { engineValidate, generateValidated } from './validate'
+import { analyzeEndgameFailure, type FailureWhy, type TryMove } from './failureWhy'
 import type { EndgamePattern } from './patterns'
 
 /**
@@ -53,6 +54,8 @@ export interface EndgameDrill {
   holdDone: number
   /** increments with every card, so the board can key on it */
   cardNo: number
+  /** why the failed try collapsed, move-level — lands after the failure shows, null when cumulative */
+  failureWhy: FailureWhy | null
   onMove: (from: string, to: string, promotion?: string) => void
   retry: () => void
   hint: () => void
@@ -77,6 +80,7 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
   const [pops, setPops] = useState<XpPop[]>([])
   const [holdDone, setHoldDone] = useState(0)
   const [cardNo, setCardNo] = useState(0)
+  const [failureWhy, setFailureWhy] = useState<FailureWhy | null>(null)
   const [colorReady, setColorReady] = useState(false)
 
   const chess = useRef(new Chess())
@@ -86,6 +90,8 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
   const popId = useRef(0)
   const shownAt = useRef(0)
   const userMoves = useRef(0)
+  /** the try's user moves in order, for the post-mortem */
+  const tryMoves = useRef<TryMove[]>([])
   const seedUsed = useRef(0)
   const validationFails = useRef(0)
   const scoreRef = useRef(score)
@@ -144,6 +150,13 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
       setPhase('failed')
       setScore((s) => ({ ...s, combo: 0, failures: s.failures + 1 }))
       void gradeEndgame(pattern.id, userColor, false, ms, seedUsed.current)
+      // the post-mortem lands when it is ready: the general technique steps are already up,
+      // the concrete why-this-move joins them without making the failure wait for the engine
+      void analyzeEndgameFailure(sharedEngine(), tryMoves.current, userColor, () => mine === round.current)
+        .then((why) => {
+          if (mine === round.current) setFailureWhy(why)
+        })
+        .catch(() => undefined)
     },
     [pattern.id, userColor],
   )
@@ -225,6 +238,8 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
     chess.current = new Chess(pos.fen)
     setFen(pos.fen)
     userMoves.current = 0
+    tryMoves.current = []
+    setFailureWhy(null)
     setHoldDone(0)
     shownAt.current = performance.now()
     setCardNo((n) => n + 1)
@@ -263,8 +278,11 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
     (from: string, to: string, promotion?: string) => {
       if (phaseRef.current !== 'playing') return
       const mine = round.current
-      const m = playUci(chess.current, from + to + (promotion ?? ''))
+      const fenBefore = chess.current.fen()
+      const uci = from + to + (promotion ?? '')
+      const m = playUci(chess.current, uci)
       if (!m) return
+      tryMoves.current.push({ fenBefore, uci, san: m.san })
       setHighlights(undefined)
       playMoveSound(m)
       setLastMove([m.from, m.to])
@@ -306,5 +324,5 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
       .catch(() => undefined)
   }, [])
 
-  return { phase, fen, lastMove, highlights, userColor, elo, score, pops, holdDone, cardNo, onMove, retry, hint }
+  return { phase, fen, lastMove, highlights, userColor, elo, score, pops, holdDone, cardNo, failureWhy, onMove, retry, hint }
 }
