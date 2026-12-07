@@ -1265,12 +1265,12 @@
   },
   "goals": {
     "title": "Cele dnia",
-    "intro": "Trzy małe cele dziennie, liczone z rozwiązanych zadań i rozegranych partii.",
+    "intro": "Małe cele każdego dnia, liczone ze wszystkiego, co trenujesz.",
     "today": "Dzisiaj",
     "todayDone": "Dziś osiągnięto: {{done}} z {{total}}",
     "streak_one": "Dni z rzędu: {{count}}",
     "streak_other": "Dni z rzędu: {{count}}",
-    "streakHelp": "Dzień się liczy, gdy rozwiążesz zadanie lub dokończysz partię z botem. Wczorajsza seria jest ważna do końca dzisiejszego dnia.",
+    "streakHelp": "Dzień się liczy, gdy rozwiążesz zadanie, dokończysz partię z botem albo potrenujesz debiuty lub końcówki. Wczorajsza seria trwa do końca dzisiejszego dnia.",
     "week": "Ostatnie 7 dni",
     "dayLabel": "{{date}}: cele {{done}} z {{total}}",
     "badges": "Odznaki",
@@ -1279,7 +1279,9 @@
     "goal": {
       "puzzles": "Rozwiąż {{n}} różnych zadań",
       "mistakes": "Rozwiąż {{n}} zadania z własnych błędów",
-      "games": "Dokończ partię z botem"
+      "games": "Dokończ partię z botem",
+      "cards": "Powtórz {{n}} karty debiutowe",
+      "endgames": "Trenuj {{n}} technikę końcówki"
     },
     "badge": {
       "firstPuzzle": "Pierwsze rozwiązane zadanie",

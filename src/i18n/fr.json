@@ -1265,12 +1265,12 @@
   },
   "goals": {
     "title": "Objectifs du jour",
-    "intro": "Trois petits objectifs par jour, comptés à partir des problèmes que vous résolvez et des parties que vous jouez.",
+    "intro": "De petits objectifs chaque jour, comptés sur tout ce que vous travaillez.",
     "today": "Aujourd’hui",
     "todayDone": "{{done}} sur {{total}} atteints aujourd’hui",
     "streak_one": "{{count}} jour d’affilée",
     "streak_other": "{{count}} jours d’affilée",
-    "streakHelp": "Un jour compte quand vous résolvez un problème ou terminez une partie contre un bot. La série d’hier tient jusqu’à la fin de la journée.",
+    "streakHelp": "Un jour compte quand vous résolvez un puzzle, finissez une partie contre un bot ou travaillez ouvertures ou finales. La série d’hier tient jusqu’à la fin d’aujourd’hui.",
     "week": "7 derniers jours",
     "dayLabel": "{{date}} : {{done}} objectifs sur {{total}}",
     "badges": "Badges",
@@ -1279,7 +1279,9 @@
     "goal": {
       "puzzles": "Résolvez {{n}} problèmes différents",
       "mistakes": "Résolvez {{n}} problèmes tirés de vos erreurs",
-      "games": "Terminez une partie contre un bot"
+      "games": "Terminez une partie contre un bot",
+      "cards": "Révisez {{n}} cartes d’ouverture",
+      "endgames": "Travaillez {{n}} technique de finale"
     },
     "badge": {
       "firstPuzzle": "Premier problème résolu",

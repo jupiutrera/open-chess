@@ -1,8 +1,8 @@
 import { db, type DrillAttemptRow } from '../../db/db'
 
 /** Record one drill answer. Fire-and-forget: telemetry must never slow the loop. */
-export function recordAttempt(epd: string, color: 'w' | 'b', correct: boolean, ms: number): void {
-  void db.drillAttempts.add({ epd, color, correct: correct ? 1 : 0, ms, at: Date.now() }).catch(() => {})
+export function recordAttempt(epd: string, color: 'w' | 'b', correct: boolean, ms: number, kind?: 'endgame'): void {
+  void db.drillAttempts.add({ epd, color, correct: correct ? 1 : 0, ms, at: Date.now(), kind }).catch(() => {})
 }
 
 export interface Accuracy {

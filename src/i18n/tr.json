@@ -1265,12 +1265,12 @@
   },
   "goals": {
     "title": "Günlük hedefler",
-    "intro": "Günde üç küçük hedef; çözdüğünüz bulmacalardan ve oynadığınız oyunlardan sayılır.",
+    "intro": "Her gün küçük hedefler, çalıştığın her şeyden sayılır.",
     "today": "Bugün",
     "todayDone": "Bugün {{total}} hedeften {{done}} tamamlandı",
     "streak_one": "Art arda {{count}} gün",
     "streak_other": "Art arda {{count}} gün",
-    "streakHelp": "Bir bulmaca çözdüğünüzde veya bota karşı bir oyunu bitirdiğinizde o gün sayılır. Dünkü seri bugünün sonuna kadar geçerlidir.",
+    "streakHelp": "Bir bulmaca çözdüğünde, bota karşı bir oyun bitirdiğinde ya da açılış veya oyun sonu çalıştığında gün sayılır. Dünkü seri bugünün sonuna kadar geçerli.",
     "week": "Son 7 gün",
     "dayLabel": "{{date}}: {{total}} hedeften {{done}}",
     "badges": "Rozetler",
@@ -1279,7 +1279,9 @@
     "goal": {
       "puzzles": "{{n}} farklı bulmaca çözün",
       "mistakes": "Kendi hatalarınızdan {{n}} bulmaca çözün",
-      "games": "Bota karşı bir oyunu bitirin"
+      "games": "Bota karşı bir oyunu bitirin",
+      "cards": "{{n}} açılış kartını hatırla",
+      "endgames": "{{n}} oyun sonu tekniği çalış"
     },
     "badge": {
       "firstPuzzle": "İlk bulmaca çözüldü",

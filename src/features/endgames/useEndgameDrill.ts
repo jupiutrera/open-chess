@@ -8,6 +8,8 @@ import { xpAdd, levelOf } from '../xp'
 import { toast } from '../../ui/kit'
 import i18n from 'i18next'
 import { eloForRow, gradeEndgame, loadEndgameRow, sessionColor } from './schedule'
+import { recordAttempt } from '../openings/accuracy'
+import { epd } from '../../chess/util'
 import { engineValidate, generateValidated } from './validate'
 import { analyzeEndgameFailure, type FailureWhy, type TryMove } from './failureWhy'
 import type { EndgamePattern } from './patterns'
@@ -138,6 +140,7 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
         return { ...s, combo, bestCombo: Math.max(s.bestCombo, combo), successes: s.successes + 1, xp: s.xp + gained }
       })
       void gradeEndgame(pattern.id, userColor, true, ms, seedUsed.current)
+      recordAttempt(epd(chess.current.fen()), userColor, true, ms, 'endgame')
       later(() => prepareRef.current?.(), SUCCESS_PAUSE)
     },
     [elo, later, pattern.id, pop, userColor],
@@ -150,6 +153,7 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
       setPhase('failed')
       setScore((s) => ({ ...s, combo: 0, failures: s.failures + 1 }))
       void gradeEndgame(pattern.id, userColor, false, ms, seedUsed.current)
+      recordAttempt(epd(chess.current.fen()), userColor, false, ms, 'endgame')
       // the post-mortem lands when it is ready: the general technique steps are already up,
       // the concrete why-this-move joins them without making the failure wait for the engine
       void analyzeEndgameFailure(sharedEngine(), tryMoves.current, userColor, () => mine === round.current)

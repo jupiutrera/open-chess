@@ -1,4 +1,4 @@
-import type { GameRow, PuzzleAttemptRow } from '../../db/db'
+import type { DrillAttemptRow, GameRow, PuzzleAttemptRow } from '../../db/db'
 import { dayFromKey, localDay } from '../../i18n/format'
 
 /**
@@ -10,7 +10,7 @@ import { dayFromKey, localDay } from '../../i18n/format'
  * What a day asks for: different puzzles solved, some of them from the user's own mistakes, and bot
  * games finished. The texts of `goals.goal` decline their nouns for these numbers (Polish does).
  */
-export const GOALS = { puzzles: 5, mistakes: 2, games: 1 } as const
+export const GOALS = { puzzles: 5, mistakes: 2, games: 1, cards: 3, endgames: 1 } as const
 export type GoalId = keyof typeof GOALS
 export const GOAL_IDS = Object.keys(GOALS) as GoalId[]
 
@@ -54,7 +54,7 @@ export interface GoalProgress {
 }
 
 type Sets = Record<GoalId, Set<string>>
-const sets = (): Sets => ({ puzzles: new Set(), mistakes: new Set(), games: new Set() })
+const sets = (): Sets => ({ puzzles: new Set(), mistakes: new Set(), games: new Set(), cards: new Set(), endgames: new Set() })
 
 /** Noon of the local day `offset` days from `timestamp`: clear of the hour a clock change moves. */
 function noon(timestamp: number, offset = 0): number {
@@ -62,7 +62,7 @@ function noon(timestamp: number, offset = 0): number {
   return new Date(d.getFullYear(), d.getMonth(), d.getDate() + offset, 12).getTime()
 }
 
-export function goalProgress(attempts: readonly PuzzleAttemptRow[], games: readonly GameRow[], now = Date.now()): GoalProgress {
+export function goalProgress(attempts: readonly PuzzleAttemptRow[], games: readonly GameRow[], drills: readonly DrillAttemptRow[] = [], now = Date.now()): GoalProgress {
   const days = new Map<string, Sets>()
   const totals = sets()
   // a date that is missing or still to come (a clock set wrong, a bad import) belongs to no day
@@ -83,6 +83,11 @@ export function goalProgress(attempts: readonly PuzzleAttemptRow[], games: reado
   for (const g of games) {
     if (g.deleted || g.source !== 'bot' || g.result === '*' || !valid(g.date)) continue
     add(g.date, 'games', g.id)
+  }
+  // drill and endgame successes count by distinct position — repeating the same card is still one
+  for (const d of drills) {
+    if (!d.correct || !valid(d.at)) continue
+    add(d.at, d.kind === 'endgame' ? 'endgames' : 'cards', d.epd)
   }
 
   const progressOn = (date: number): DayProgress => {

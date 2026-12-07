@@ -54,7 +54,7 @@ export default function Profile() {
   const lang = useSettings((s) => s.lang)
   const fmt = useNumbers(lang)
   const league = useLeague()
-  const streak = useLiveQuery(async () => goalProgress(await db.puzzleAttempts.toArray(), await botGames()).streak, [])
+  const streak = useLiveQuery(async () => goalProgress(await db.puzzleAttempts.toArray(), await botGames(), await db.drillAttempts.toArray()).streak, [])
   const data = useLiveQuery(async () => {
     // rows are streamed with each() and reduced to a few numbers, so the PGNs and
     // reviews of every game are never held in memory at once

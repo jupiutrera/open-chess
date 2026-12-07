@@ -1265,12 +1265,12 @@
   },
   "goals": {
     "title": "Daily goals",
-    "intro": "Three small goals a day, counted from the puzzles you solve and the games you play.",
+    "intro": "Small goals each day, counted from everything you train.",
     "today": "Today",
     "todayDone": "{{done}} of {{total}} done today",
     "streak_one": "{{count}} day in a row",
     "streak_other": "{{count}} days in a row",
-    "streakHelp": "A day counts when you solve a puzzle or finish a game against a bot. Yesterday’s run lasts until the end of today.",
+    "streakHelp": "A day counts when you solve a puzzle, finish a game against a bot, or train openings or endgames. Yesterday’s run lasts until the end of today.",
     "week": "Last 7 days",
     "dayLabel": "{{date}}: {{done}} of {{total}} goals",
     "badges": "Badges",
@@ -1279,7 +1279,9 @@
     "goal": {
       "puzzles": "Solve {{n}} different puzzles",
       "mistakes": "Solve {{n}} puzzles from your own mistakes",
-      "games": "Finish a game against a bot"
+      "games": "Finish a game against a bot",
+      "cards": "Recall {{n}} opening cards",
+      "endgames": "Train {{n}} endgame pattern"
     },
     "badge": {
       "firstPuzzle": "First puzzle solved",

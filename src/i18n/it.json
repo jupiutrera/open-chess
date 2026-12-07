@@ -1265,12 +1265,12 @@
   },
   "goals": {
     "title": "Obiettivi del giorno",
-    "intro": "Tre piccoli obiettivi al giorno, contati dai problemi che risolvi e dalle partite che giochi.",
+    "intro": "Piccoli obiettivi ogni giorno, contati su tutto ciò che alleni.",
     "today": "Oggi",
     "todayDone": "{{done}} su {{total}} raggiunti oggi",
     "streak_one": "{{count}} giorno di fila",
     "streak_other": "{{count}} giorni di fila",
-    "streakHelp": "Un giorno conta quando risolvi un problema o finisci una partita contro un bot. La serie di ieri resta valida fino a fine giornata.",
+    "streakHelp": "Un giorno conta quando risolvi un puzzle, finisci una partita contro un bot o alleni aperture o finali. La serie di ieri vale fino alla fine di oggi.",
     "week": "Ultimi 7 giorni",
     "dayLabel": "{{date}}: {{done}} obiettivi su {{total}}",
     "badges": "Distintivi",
@@ -1279,7 +1279,9 @@
     "goal": {
       "puzzles": "Risolvi {{n}} problemi diversi",
       "mistakes": "Risolvi {{n}} problemi tratti dai tuoi errori",
-      "games": "Finisci una partita contro un bot"
+      "games": "Finisci una partita contro un bot",
+      "cards": "Ripassa {{n}} carte di apertura",
+      "endgames": "Allena {{n}} tecnica di finale"
     },
     "badge": {
       "firstPuzzle": "Primo problema risolto",

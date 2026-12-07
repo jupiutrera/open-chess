@@ -139,6 +139,8 @@ export interface DrillAttemptRow {
   correct: number
   ms: number
   at: number
+  /** absent means openings drill; endgame training logs its attempts in the same table */
+  kind?: 'endgame'
 }
 
 export interface EndgameRow {

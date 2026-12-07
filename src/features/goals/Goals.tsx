@@ -9,7 +9,7 @@ import { useSettings } from '../../settings'
 import { GOALS, GOAL_IDS, goalProgress, type GoalId } from './progress'
 
 /** Where each goal is worked on. */
-const WHERE: Record<GoalId, string> = { puzzles: '/puzzles/rated', mistakes: '/puzzles/mistakes', games: '/play' }
+const WHERE: Record<GoalId, string> = { puzzles: '/puzzles/rated', mistakes: '/puzzles/mistakes', games: '/play', cards: '/openings', endgames: '/endgames' }
 
 /** Today's three goals, the last week, the streak and the badges, all read from the history. */
 export default function Goals() {
@@ -18,7 +18,7 @@ export default function Goals() {
   // `now` only re-runs the query: the day changes at midnight with the screen open
   const now = useNow()
   const progress = useLiveQuery(
-    async () => goalProgress(await db.puzzleAttempts.toArray(), await botGames()),
+    async () => goalProgress(await db.puzzleAttempts.toArray(), await botGames(), await db.drillAttempts.toArray()),
     [now],
   )
   const weekday = new Intl.DateTimeFormat(lang, { weekday: 'short' })

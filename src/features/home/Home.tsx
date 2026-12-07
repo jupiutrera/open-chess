@@ -37,8 +37,8 @@ export function Home() {
   // only today's rows: the home screen needs the count, not the streak or the badges
   const goalsMet = useLiveQuery(async () => {
     const midnight = new Date().setHours(0, 0, 0, 0)
-    const [attempts, played] = await Promise.all([db.puzzleAttempts.where('date').aboveOrEqual(midnight).toArray(), gamesSince(midnight)])
-    return goalProgress(attempts, played).today.met
+    const [attempts, played, drills] = await Promise.all([db.puzzleAttempts.where('date').aboveOrEqual(midnight).toArray(), gamesSince(midnight), db.drillAttempts.where('at').aboveOrEqual(midnight).toArray()])
+    return goalProgress(attempts, played, drills).today.met
   }, [now])
   const [daily, setDaily] = useState<{ p: Puzzle; fen: string; color: Side } | null>(null)
   const [dailyFailed, setDailyFailed] = useState(false)

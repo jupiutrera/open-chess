@@ -1265,12 +1265,12 @@
   },
   "goals": {
     "title": "Metas diarias",
-    "intro": "Tres metas pequeñas al día, contadas a partir de los puzzles que resuelves y las partidas que juegas.",
+    "intro": "Metas pequeñas cada día, contadas desde todo lo que entrenas.",
     "today": "Hoy",
     "todayDone": "{{done}} de {{total}} cumplidas hoy",
     "streak_one": "{{count}} día seguido",
     "streak_other": "{{count}} días seguidos",
-    "streakHelp": "Un día cuenta cuando resuelves un puzzle o terminas una partida contra un bot. La racha de ayer aguanta hasta que acabe hoy.",
+    "streakHelp": "Un día cuenta cuando resuelves un puzzle, terminas una partida contra un bot o entrenas aperturas o finales. La racha de ayer dura hasta el final de hoy.",
     "week": "Últimos 7 días",
     "dayLabel": "{{date}}: {{done}} de {{total}} metas",
     "badges": "Insignias",
@@ -1279,7 +1279,9 @@
     "goal": {
       "puzzles": "Resuelve {{n}} puzzles distintos",
       "mistakes": "Resuelve {{n}} puzzles de tus propios errores",
-      "games": "Termina una partida contra un bot"
+      "games": "Termina una partida contra un bot",
+      "cards": "Repasa {{n}} tarjetas de apertura",
+      "endgames": "Entrena {{n}} patrón de final"
     },
     "badge": {
       "firstPuzzle": "Primer puzzle resuelto",
