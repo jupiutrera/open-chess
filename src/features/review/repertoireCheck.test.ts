@@ -91,3 +91,31 @@ describe('buildReport', () => {
     expect(report.deviations).toEqual([])
   })
 })
+
+describe('creditableCards', () => {
+  it('collects one card per in-book position, deduped', async () => {
+    const { creditableCards } = await import('./repertoireCheck')
+    const rows = cardsFor(ITALIAN, 'w')
+    const parsed = parseGame(`[Event "x"]\n\n1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 1-0`)
+    const ids = creditableCards(parsed, 'w', rows)
+    // five white moves in book — five distinct cards
+    expect(ids).toHaveLength(5)
+    expect(new Set(ids).size).toBe(5)
+  })
+
+  it('deviating moves earn nothing and never block later in-book credit', async () => {
+    const { creditableCards } = await import('./repertoireCheck')
+    const rows = cardsFor(ITALIAN, 'w')
+    // 4.a4 deviates but the game transposes back: 5.d3 is a trained move in its position — wait, no:
+    // after 4.a4 Nf6 the position differs from the trained one, so only the first three count
+    const parsed = parseGame(`[Event "x"]\n\n1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. a4 Nf6 5. d3 1-0`)
+    const ids = creditableCards(parsed, 'w', rows)
+    expect(ids).toHaveLength(3)
+  })
+
+  it('is empty when nothing is trained', async () => {
+    const { creditableCards } = await import('./repertoireCheck')
+    const parsed = parseGame('[Event "x"]\n\n1. e4 e5 1-0')
+    expect(creditableCards(parsed, 'w', [])).toEqual([])
+  })
+})

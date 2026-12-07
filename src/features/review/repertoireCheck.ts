@@ -1,5 +1,6 @@
 import { epd, fenTurn } from '../../chess/util'
-import { db } from '../../db/db'
+import { db, type GameRow } from '../../db/db'
+import { cardId, grade } from '../openings/repertoire'
 import type { ParsedGame } from './analyze'
 
 /**
@@ -69,4 +70,42 @@ export function buildReport(
     }
   }
   return report.trainedPositions ? report : null
+}
+
+/**
+ * The card ids a game proves known: every in-book user move is a successful real-game recall of
+ * that card. Pure — the grading itself is the db wrapper's job. Repeating the same card twice in
+ * one game (transpositions, repetitions) still grades once.
+ */
+export function creditableCards(parsed: ParsedGame, color: 'w' | 'b', rows: { epd: string; uci: string }[]): string[] {
+  if (!rows.length) return []
+  const trained = new Map(rows.map((r) => [`${r.epd}|${r.uci}`, cardId(color, r.epd)]))
+  const ids = new Set<string>()
+  for (let ply = 0; ply < parsed.moves.length; ply++) {
+    if (fenTurn(parsed.fens[ply]) !== color) continue
+    const id = trained.get(`${epd(parsed.fens[ply])}|${parsed.moves[ply].uci}`)
+    if (id) ids.add(id)
+  }
+  return [...ids]
+}
+
+/**
+ * OnlyMove's trick: a game played in book IS the review — no extra drill time for what real play
+ * already proves. Grades every in-book card as a correct recall, once per game ever (the
+ * repCredited flag), so reanalysis never double-counts. Quality is a flat 4: correct, but without
+ * the hesitation data a drill would measure.
+ */
+export async function creditGameRepertoire(game: GameRow, parsed: ParsedGame): Promise<number> {
+  if (!game.userColor || game.repCredited) return 0
+  const rows = (await db.repertoire.toArray()).filter((r) => r.color === game.userColor && !r.deleted && !r.inactive)
+  if (!rows.length) return 0
+  const ids = creditableCards(parsed, game.userColor, rows)
+  let graded = 0
+  for (const id of ids) {
+    const card = rows.find((r) => cardId(r.color, r.epd) === id)
+    if (!card?.id) continue
+    await grade(card, 4)
+    graded++
+  }
+  return graded
 }

@@ -22,6 +22,8 @@ export interface GameRow extends SyncRow {
   result: GameResult | '*'
   /** which side the user played, when known */
   userColor?: 'w' | 'b'
+  /** set once the in-book moves of this game have been graded as repertoire reviews — credit is once-ever */
+  repCredited?: number
   botId?: string
   timeControl?: string
   date: number

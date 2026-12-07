@@ -5,6 +5,7 @@ import { classifyMoves, gameAccuracy, repetitionDraws, terminalScore, winPercent
 import { bookChecker } from '../openings/openingsData'
 import { db, put, type GameRow } from '../../db/db'
 import { clearPartial, loadPartial, savePartial } from './partial'
+import { creditGameRepertoire } from './repertoireCheck'
 import { fenTurn, uciOf } from '../../chess/util'
 
 export interface ParsedGame {
@@ -99,7 +100,9 @@ export async function analyzeGame(
   // short PVs are all the lines panel shows, and keep the synced row small
   const lines = positions.map((p) => p.lines)
   const review = { depth, accuracy: gameAccuracy(curve, fenTurn(parsed.startFen)), moves, curve, lines }
-  await put<GameRow>('games', { ...game, review })
+  // a game played in book is the review of those cards — grade them before anyone drills cold
+  const credited = game.userColor && !game.repCredited ? await creditGameRepertoire(game, parsed) : 0
+  await put<GameRow>('games', { ...game, review, ...(credited > 0 ? { repCredited: Date.now() } : {}) })
   clearPartial(game.id)
   return review
 }
