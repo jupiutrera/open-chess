@@ -92,3 +92,34 @@ describe('curriculum content', () => {
     for (const tier of [1, 2, 3]) expect(CURRICULUM.some((c) => c.tier === tier)).toBe(true)
   })
 })
+
+describe('nextTheme', () => {
+  it('points at the first theme when nothing is solved', async () => {
+    const { nextTheme, CURRICULUM } = await import('./curriculum')
+    expect(nextTheme(new Map())?.id).toBe(CURRICULUM[0].id)
+  })
+
+  it('skips mastered themes but never locked tiers', async () => {
+    const { nextTheme } = await import('./curriculum')
+    // hangingPiece maxed (100+), fork at level 2 — tier 2 open but hangingPiece done first means mateIn1 next
+    const p = progress([
+      ['hangingPiece', 100],
+      ['fork', 20],
+    ])
+    expect(nextTheme(p)?.id).toBe('mateIn1')
+    // everything in tier 1 maxed: the pointer walks into tier 2
+    const p2 = progress([
+      ['hangingPiece', 100],
+      ['mateIn1', 100],
+      ['fork', 100],
+      ['pin', 100],
+    ])
+    expect(nextTheme(p2)?.id).toBe('skewer')
+  })
+
+  it('is null when the whole path is mastered', async () => {
+    const { nextTheme, CURRICULUM } = await import('./curriculum')
+    const p = progress(CURRICULUM.map((c) => [c.id, 100]))
+    expect(nextTheme(p)).toBeNull()
+  })
+})

@@ -90,7 +90,12 @@
     "challengesCount_one": "特別ルールのボット {{count}} 体",
     "challengesCount_other": "特別ルールのボット {{count}} 体",
     "variantsCount_one": "バリアント {{count}} 種類",
-    "variantsCount_other": "バリアント {{count}} 種類"
+    "variantsCount_other": "バリアント {{count}} 種類",
+    "yourPaths": "あなたのパス",
+    "tacticsPath": "戦術パス",
+    "endgamePath": "エンドゲームパス",
+    "pathNext": "次：{{name}}",
+    "pathStart": "パスを始める"
   },
   "play": {
     "botsTab": "ボット",

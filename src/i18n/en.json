@@ -90,7 +90,12 @@
     "challengesCount_one": "{{count}} bot with a special rule",
     "challengesCount_other": "{{count}} bots with special rules",
     "variantsCount_one": "{{count}} variant",
-    "variantsCount_other": "{{count}} variants"
+    "variantsCount_other": "{{count}} variants",
+    "yourPaths": "Your paths",
+    "tacticsPath": "Tactics path",
+    "endgamePath": "Endgame path",
+    "pathNext": "next: {{name}}",
+    "pathStart": "start the path"
   },
   "play": {
     "botsTab": "Bots",

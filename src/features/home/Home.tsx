@@ -1,6 +1,8 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import { loadThemeProgress, nextTheme, themeProgress } from '../puzzles/curriculum'
+import { buildPath, pathKey } from '../endgames/path'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { CaretRight, DownloadSimple, GithubLogo } from '@phosphor-icons/react'
 import { PieceIcon } from '../../board/PieceIcon'
@@ -40,6 +42,15 @@ export function Home() {
     const [attempts, played, drills] = await Promise.all([db.puzzleAttempts.where('date').aboveOrEqual(midnight).toArray(), gamesSince(midnight), db.drillAttempts.where('at').aboveOrEqual(midnight).toArray()])
     return goalProgress(attempts, played, drills).today.met
   }, [now])
+
+  // the paths answer "what's the smallest win available right now" — one tap into the exact trainer
+  const pathRows = useLiveQuery(async () => {
+    const themeP = await loadThemeProgress()
+    const next = nextTheme(themeP)
+    const endgameRows = await db.endgames.toArray()
+    const frontier = buildPath(pathKey(endgameRows)).find((n) => n.state === 'frontier' || n.state === 'open')
+    return { next, themeP, frontier }
+  }, [])
   const [daily, setDaily] = useState<{ p: Puzzle; fen: string; color: Side } | null>(null)
   const [dailyFailed, setDailyFailed] = useState(false)
 
@@ -107,6 +118,30 @@ export function Home() {
                   title={t('home.review')}
                   sub={`${playerName(last.white, last.source, t)} ${t('games.vs')} ${playerName(last.black, last.source, t)} · ${formatResult(last.result)}`}
                   truncate
+                />
+              )}
+              {pathRows?.next && (
+                <Row
+                  to={`/puzzles/rated?theme=${pathRows.next.id}`}
+                  title={t('home.tacticsPath')}
+                  sub={
+                    <span className="tabular">
+                      {t(`themes.${pathRows.next.id}`, pathRows.next.id)}
+                      {' · '}
+                      {t('puzzles.toNextLevel', {
+                        solved: (pathRows.themeP.get(pathRows.next.id) ?? themeProgress(0)).intoLevel,
+                        needed: (pathRows.themeP.get(pathRows.next.id) ?? themeProgress(0)).neededForNext,
+                        level: (pathRows.themeP.get(pathRows.next.id) ?? themeProgress(0)).level + 1,
+                      })}
+                    </span>
+                  }
+                />
+              )}
+              {pathRows?.frontier && (
+                <Row
+                  to={`/endgames/train/${pathRows.frontier.pattern.id}`}
+                  title={t('home.endgamePath')}
+                  sub={t(`endgames.patterns.${pathRows.frontier.pattern.id}.name`)}
                 />
               )}
               <Row to="/training" title={t('home.training')} sub={t('home.trainingSub')} />

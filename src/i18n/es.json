@@ -90,7 +90,12 @@
     "challengesCount_one": "{{count}} bot con una regla especial",
     "challengesCount_other": "{{count}} bots con reglas especiales",
     "variantsCount_one": "{{count}} variante",
-    "variantsCount_other": "{{count}} variantes"
+    "variantsCount_other": "{{count}} variantes",
+    "yourPaths": "Tus rutas",
+    "tacticsPath": "Ruta de táctica",
+    "endgamePath": "Ruta de finales",
+    "pathNext": "siguiente: {{name}}",
+    "pathStart": "empieza la ruta"
   },
   "play": {
     "botsTab": "Bots",

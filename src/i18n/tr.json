@@ -90,7 +90,12 @@
     "challengesCount_one": "Özel kurallı {{count}} bot",
     "challengesCount_other": "Özel kurallı {{count}} bot",
     "variantsCount_one": "{{count}} varyant",
-    "variantsCount_other": "{{count}} varyant"
+    "variantsCount_other": "{{count}} varyant",
+    "yourPaths": "Yolların",
+    "tacticsPath": "Taktik yolu",
+    "endgamePath": "Oyun sonu yolu",
+    "pathNext": "sonraki: {{name}}",
+    "pathStart": "yola başla"
   },
   "play": {
     "botsTab": "Botlar",

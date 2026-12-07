@@ -109,6 +109,18 @@ export function unlockGap(tier: 2 | 3, progress: ProgressByTheme): number {
   return Math.max(0, rule.count - qualified)
 }
 
+/**
+ * The theme the path points at next: the first not-yet-mastered theme in walking order whose tier
+ * is open. Null when everything is maxed — the home row hides then, the work is done.
+ */
+export function nextTheme(progress: ProgressByTheme): CurriculumTheme | null {
+  for (const c of CURRICULUM) {
+    if (!tierUnlocked(c.tier, progress)) continue
+    if (!(progress.get(c.id)?.maxed ?? false)) return c
+  }
+  return null
+}
+
 /** Solved counts per theme across all time, derived from recorded attempts. */
 export async function loadThemeProgress(): Promise<ProgressByTheme> {
   const rows = await db.puzzleAttempts.where('mode').equals('theme').toArray()

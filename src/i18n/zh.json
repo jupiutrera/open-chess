@@ -90,7 +90,12 @@
     "challengesCount_one": "{{count}} 个特殊规则机器人",
     "challengesCount_other": "{{count}} 个特殊规则机器人",
     "variantsCount_one": "{{count}} 种变体",
-    "variantsCount_other": "{{count}} 种变体"
+    "variantsCount_other": "{{count}} 种变体",
+    "yourPaths": "你的路径",
+    "tacticsPath": "战术路径",
+    "endgamePath": "残局路径",
+    "pathNext": "下一个：{{name}}",
+    "pathStart": "开始路径"
   },
   "play": {
     "botsTab": "机器人",
