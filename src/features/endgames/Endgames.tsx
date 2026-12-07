@@ -134,9 +134,9 @@ function PathNodeCard({ node }: { node: PathNode }) {
 
   const meta = (
     <span className="grid min-w-0">
-      <span className={`truncate text-sm font-bold ${locked ? 'text-fg-3' : ''}`}>
+      <span className={`text-sm font-bold leading-tight ${locked ? 'text-fg-3' : ''}`}>
         {name}
-        {state === 'frontier' && <span className="ml-2 rounded-full bg-accent/15 px-2 py-0.5 text-xs font-bold text-accent">{t('endgames.startHere')}</span>}
+        {state === 'frontier' && <span className="ml-2 inline-block rounded-full bg-accent/15 px-2 py-0.5 text-xs font-bold whitespace-nowrap text-accent">{t('endgames.startHere')}</span>}
       </span>
       <span className="flex items-center gap-2">
         <Belt tier={belt} label={t('endgames.masteryLabel', { tier: belt })} />

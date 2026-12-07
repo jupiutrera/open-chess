@@ -46,9 +46,9 @@ export function CurriculumGrid() {
                     const gap = progress ? unlockGap(tier as 2 | 3, progress) : 0
                     return (
                       <li key={c.id} className="rounded-lg bg-panel-2 p-3 opacity-70" aria-disabled>
-                        <div className="flex items-center gap-1.5 font-semibold text-fg-3">
-                          <LockIcon size={14} weight="bold" className="shrink-0" />
-                          <span className="truncate">{t(`themes.${c.id}`, c.id)}</span>
+                        <div className="flex items-start gap-1.5 font-semibold leading-tight text-fg-3">
+                          <LockIcon size={14} weight="bold" className="mt-0.5 shrink-0" />
+                          <span>{t(`themes.${c.id}`, c.id)}</span>
                         </div>
                         <div className="mt-1 text-xs leading-snug text-fg-3">
                           {t('puzzles.lockedTier', { count: gap, level: 2 })}
@@ -62,10 +62,8 @@ export function CurriculumGrid() {
                         to={`/puzzles/rated?theme=${c.id}`}
                         className="block rounded-lg bg-panel-2 p-3 transition-colors hover:bg-raise"
                       >
-                        <div className="flex items-center justify-between gap-2">
-                          <span className="truncate font-semibold">{t(`themes.${c.id}`, c.id)}</span>
-                          <LevelPips level={p.level} maxed={p.maxed} />
-                        </div>
+                        <div className="font-semibold leading-tight">{t(`themes.${c.id}`, c.id)}</div>
+                        <div className="mt-1"><LevelPips level={p.level} maxed={p.maxed} /></div>
                         {p.maxed ? (
                           <div className="mt-1.5 text-xs font-bold text-accent">{t('puzzles.mastered')}</div>
                         ) : (

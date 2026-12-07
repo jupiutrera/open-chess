@@ -242,7 +242,7 @@ export function SuggestedLines({ onAdded }: { onAdded?: () => void }) {
           <li key={sg.sans.join(' ') + sg.color} className="flex items-center gap-3 rounded-lg bg-panel-2 p-3">
             <PieceIcon piece="p" color={sg.color} size={30} />
             <div className="min-w-0 flex-1">
-              <div className="truncate font-bold">{sg.sans.slice(0, 7).join(' ')}{sg.sans.length > 7 ? '…' : ''}</div>
+              <div className="font-bold leading-snug break-words">{sg.sans.join(' ')}</div>
               <div className="text-sm text-fg-3 tabular">{t('openings.suggestGames', { count: sg.games })}</div>
             </div>
             <button className="btn btn-primary" disabled={busy !== null} onClick={() => void add(sg)}>
