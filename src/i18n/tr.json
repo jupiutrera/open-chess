@@ -862,7 +862,9 @@
     "sharedUnreadable": "Paylaşılan içerik okunamadı. .pgn dosyası olarak dışa aktarıp o dosyayı içe aktarın.",
     "userRequired": "Oyunlarını bulmak için bir kullanıcı adı yazın.",
     "fetchFailed": "{{source}} üzerinden oyunlar indirilemedi. Bağlantınızı kontrol edip yeniden deneyin.",
-    "noneMonth": "Bu ayda oyun yok. Yukarıdan başka bir ay seçin."
+    "noneMonth": "Bu ayda oyun yok. Yukarıdan başka bir ay seçin.",
+    "autoSyncDone_one": "{{count}} yeni oyun içe aktarıldı",
+    "autoSyncDone_other": "{{count}} yeni oyun içe aktarıldı"
   },
   "profile": {
     "title": "Profil",

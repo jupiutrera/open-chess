@@ -3,6 +3,7 @@ import { HashRouter, Route, Routes, useNavigate } from 'react-router-dom'
 import { App as CapApp } from '@capacitor/app'
 import { Capacitor } from '@capacitor/core'
 import { useTranslation } from 'react-i18next'
+import i18n from 'i18next'
 import { StatusBar, Style } from '@capacitor/status-bar'
 import { Layout } from './ui/Layout'
 import { UpdateBanner } from './ui/UpdateBanner'
@@ -10,6 +11,8 @@ import { requestPersistentStorage } from './ui/files'
 import { Toaster, closeTopOverlay, toast } from './ui/kit'
 import { applyDocumentSettings, useResolvedTheme, useSettings } from './settings'
 import { startSync } from './sync/sync'
+import { startAutoSync } from './features/import/autoSync'
+import { startAnalysisQueue } from './features/review/analysisQueue'
 import { preloadSounds } from './chess/sounds'
 import { onShare, useSharedPgn } from './features/import/shared'
 import { APP_ROUTES } from './ui/routes'
@@ -53,6 +56,16 @@ export function App() {
   const highContrast = useSettings((s) => s.highContrast)
   useEffect(() => applyDocumentSettings({ theme, board, lang, pieces, highContrast }), [theme, board, lang, pieces, highContrast])
   useEffect(() => startSync(), [])
+  // remembered chess.com/lichess accounts sync new games by themselves; the background queue
+  // analyzes whatever the user played or imported, so training always learns from fresh games
+  useEffect(() => {
+    const stopSync = startAutoSync((total) => toast(i18n.t('import.autoSyncDone', { count: total }), 'success'))
+    const stopQueue = startAnalysisQueue()
+    return () => {
+      stopSync()
+      stopQueue()
+    }
+  }, [])
   useEffect(() => requestPersistentStorage(), [])
   const soundSet = useSettings((s) => s.soundSet)
   // sounds can only play after a user gesture anyway; fetching them then keeps startup light

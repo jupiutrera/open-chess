@@ -862,7 +862,9 @@
     "sharedUnreadable": "Impossible de lire le contenu partagé. Exportez-le en fichier .pgn et importez ce fichier.",
     "userRequired": "Saisissez un nom d'utilisateur pour chercher ses parties.",
     "fetchFailed": "Impossible de télécharger les parties de {{source}}. Vérifiez votre connexion et réessayez.",
-    "noneMonth": "Aucune partie ce mois-ci. Choisissez un autre mois ci-dessus."
+    "noneMonth": "Aucune partie ce mois-ci. Choisissez un autre mois ci-dessus.",
+    "autoSyncDone_one": "{{count}} nouvelle partie importée",
+    "autoSyncDone_other": "{{count}} nouvelles parties importées"
   },
   "profile": {
     "title": "Profil",

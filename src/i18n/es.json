@@ -862,7 +862,9 @@
     "sharedUnreadable": "No se pudo leer lo que se compartió. Expórtalo como archivo .pgn e impórtalo.",
     "userRequired": "Escribe un nombre de usuario para buscar sus partidas.",
     "fetchFailed": "No se pudieron descargar las partidas de {{source}}. Revisa tu conexión y vuelve a intentarlo.",
-    "noneMonth": "No hay partidas este mes. Elige otro mes arriba."
+    "noneMonth": "No hay partidas este mes. Elige otro mes arriba.",
+    "autoSyncDone_one": "{{count}} partida nueva importada",
+    "autoSyncDone_other": "{{count}} partidas nuevas importadas"
   },
   "profile": {
     "title": "Perfil",

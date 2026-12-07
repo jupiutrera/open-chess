@@ -862,7 +862,9 @@
     "sharedUnreadable": "Nie udało się odczytać udostępnionej treści. Wyeksportuj ją jako plik .pgn i zaimportuj ten plik.",
     "userRequired": "Wpisz nazwę użytkownika, aby znaleźć jego partie.",
     "fetchFailed": "Nie udało się pobrać partii z {{source}}. Sprawdź połączenie i spróbuj ponownie.",
-    "noneMonth": "Brak partii w tym miesiącu. Wybierz inny miesiąc powyżej."
+    "noneMonth": "Brak partii w tym miesiącu. Wybierz inny miesiąc powyżej.",
+    "autoSyncDone_one": "Zaimportowano {{count}} nową partię",
+    "autoSyncDone_other": "Zaimportowano {{count}} nowe partie"
   },
   "profile": {
     "title": "Profil",

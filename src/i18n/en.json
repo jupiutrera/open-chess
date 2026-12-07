@@ -862,7 +862,9 @@
     "sharedUnreadable": "Couldn't read what was shared. Export it as a .pgn file and import that.",
     "userRequired": "Enter a username to find its games.",
     "fetchFailed": "Couldn't download the games from {{source}}. Check your connection and try again.",
-    "noneMonth": "No games in this month. Pick another month above."
+    "noneMonth": "No games in this month. Pick another month above.",
+    "autoSyncDone_one": "{{count}} new game imported",
+    "autoSyncDone_other": "{{count}} new games imported"
   },
   "profile": {
     "title": "Profile",

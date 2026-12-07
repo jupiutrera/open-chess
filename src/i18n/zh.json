@@ -862,7 +862,9 @@
     "sharedUnreadable": "无法读取分享的内容。请导出为 .pgn 文件后再导入。",
     "userRequired": "请输入用户名以查找其对局。",
     "fetchFailed": "无法从 {{source}} 下载对局。请检查网络后重试。",
-    "noneMonth": "本月没有对局。请在上方选择其他月份。"
+    "noneMonth": "本月没有对局。请在上方选择其他月份。",
+    "autoSyncDone_one": "已导入 {{count}} 盘新对局",
+    "autoSyncDone_other": "已导入 {{count}} 盘新对局"
   },
   "profile": {
     "title": "个人资料",

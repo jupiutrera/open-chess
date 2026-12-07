@@ -862,7 +862,9 @@
     "sharedUnreadable": "Impossibile leggere il contenuto condiviso. Esportalo come file .pgn e importa quel file.",
     "userRequired": "Scrivi un nome utente per cercare le sue partite.",
     "fetchFailed": "Impossibile scaricare le partite da {{source}}. Controlla la connessione e riprova.",
-    "noneMonth": "Nessuna partita in questo mese. Scegli un altro mese qui sopra."
+    "noneMonth": "Nessuna partita in questo mese. Scegli un altro mese qui sopra.",
+    "autoSyncDone_one": "{{count}} nuova partita importata",
+    "autoSyncDone_other": "{{count}} nuove partite importate"
   },
   "profile": {
     "title": "Profilo",
