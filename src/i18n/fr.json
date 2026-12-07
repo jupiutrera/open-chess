@@ -343,7 +343,9 @@
     "repFollowed_other": "Vous avez suivi votre préparation pendant {{count}} coups",
     "repPerfect": "toutes les positions entraînées jouées selon la préparation — elle a tenu",
     "repDeviated": "{{played}} a quitté votre préparation ici — vous travaillez {{trained}}",
-    "repDrill": "Travailler"
+    "repDrill": "Travailler",
+    "reveal": "révéler",
+    "blindMode": "Cacher les réponses"
   },
   "puzzles": {
     "title": "Problèmes",

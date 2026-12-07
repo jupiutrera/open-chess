@@ -343,7 +343,9 @@
     "repFollowed_other": "{{count}} hamle boyunca hazırlığını izledin",
     "repPerfect": "her çalışılmış pozisyon hazırlığa uygun oynandı — hazırlık tuttu",
     "repDeviated": "{{played}} hazırlığın dışına çıktı — çalıştığın hamle {{trained}}",
-    "repDrill": "Çalış"
+    "repDrill": "Çalış",
+    "reveal": "göster",
+    "blindMode": "Cevapları gizle"
   },
   "puzzles": {
     "title": "Bulmacalar",

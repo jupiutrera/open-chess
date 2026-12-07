@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import type { TFunction } from 'i18next'
-import { Crown, ArrowCounterClockwise } from '@phosphor-icons/react'
+import { Crown, ArrowCounterClockwise, Question, Eye } from '@phosphor-icons/react'
 import { QualityIcon } from '../../board/QualityIcon'
 import { formatScore } from '../../engine/engine'
 import { isBestLike, type MoveReview } from './classify'
@@ -16,6 +16,7 @@ export function Coach({
   variation,
   onBest,
   onRetry,
+  onReveal,
   opening,
 }: {
   move?: MoveReview
@@ -26,6 +27,8 @@ export function Coach({
   variation: boolean
   onBest: () => void
   onRetry?: () => void
+  /** abandons the hunt and shows the verdict — the escape the blind review needs */
+  onReveal?: () => void
 }) {
   const { t, i18n } = useTranslation()
   if (!move)
@@ -45,15 +48,26 @@ export function Coach({
   return (
     <div key={move.ply + (retry ?? '')} className="enter border-b border-line p-4">
       <div className="flex items-start gap-3">
-        <QualityIcon quality={retry === 'right' ? 'best' : retry === 'wrong' ? 'mistake' : move.quality} size={30} />
+        {retry === 'waiting' ? (
+          <Question size={30} weight="bold" className="shrink-0 text-fg-3" />
+        ) : (
+          <QualityIcon quality={retry === 'right' ? 'best' : retry === 'wrong' ? 'mistake' : move.quality} size={30} />
+        )}
         <div className="min-w-0 flex-1">
           <p className="text-base font-bold leading-snug" style={{ color: retry ? undefined : qualityText(move.quality) }}>
             {text}
           </p>
           {whyText && <p className="mt-0.5 text-ui text-fg">{whyText}</p>}
           {showBestLine && <p className="mt-0.5 text-ui text-fg-2">{t('review.bestWas', { san: move.bestSan })}</p>}
+          {retry === 'waiting' && onReveal && (
+            <button className="btn btn-ghost mt-2 -ml-2 text-sm" onClick={onReveal}>
+              <Eye size={16} weight="bold" /> {t('review.reveal')}
+            </button>
+          )}
         </div>
-        <span className="tabular rounded bg-panel-2 px-2 py-1 font-mono text-sm font-bold">{formatScore(move.scoreAfter)}</span>
+        {retry !== 'waiting' && (
+          <span className="tabular rounded bg-panel-2 px-2 py-1 font-mono text-sm font-bold">{formatScore(move.scoreAfter)}</span>
+        )}
       </div>
       {showBestLine && (
         <div className="mt-3 grid grid-cols-2 gap-2">

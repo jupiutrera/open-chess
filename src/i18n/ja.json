@@ -343,7 +343,9 @@
     "repFollowed_other": "{{count}} 手の間準備通りに指しました",
     "repPerfect": "すべての学習済みポジションで準備通り——準備が活きました",
     "repDeviated": "ここで {{played}} は準備から外れました——学習しているのは {{trained}} です",
-    "repDrill": "ドリルする"
+    "repDrill": "ドリルする",
+    "reveal": "答えを見る",
+    "blindMode": "答えを隠す"
   },
   "puzzles": {
     "title": "パズル",

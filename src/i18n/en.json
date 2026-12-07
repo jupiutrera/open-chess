@@ -343,7 +343,9 @@
     "repFollowed_other": "You followed your preparation for {{count}} moves",
     "repPerfect": "every trained position answered in book — the preparation held",
     "repDeviated": "{{played}} left your preparation here — you train {{trained}}",
-    "repDrill": "Drill it"
+    "repDrill": "Drill it",
+    "reveal": "reveal",
+    "blindMode": "Hide answers"
   },
   "puzzles": {
     "title": "Puzzles",

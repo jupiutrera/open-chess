@@ -343,7 +343,9 @@
     "repFollowed_other": "Seguiste tu preparación durante {{count}} jugadas",
     "repPerfect": "todas las posiciones entrenadas respondidas según lo preparado — la preparación aguantó",
     "repDeviated": "{{played}} salió de tu preparación aquí — entrenas {{trained}}",
-    "repDrill": "Entrenarlo"
+    "repDrill": "Entrenarlo",
+    "reveal": "revelar",
+    "blindMode": "Ocultar respuestas"
   },
   "puzzles": {
     "title": "Puzzles",

@@ -3,7 +3,7 @@ import { Link, Navigate, useNavigate, useParams, useSearchParams } from 'react-r
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Chess } from 'chess.js'
-import { CaretLeft, CaretRight, ArrowsDownUp, ChartLineUp, MagnifyingGlass, DotsThreeVertical } from '@phosphor-icons/react'
+import { CaretLeft, CaretRight, ArrowsDownUp, ChartLineUp, MagnifyingGlass, DotsThreeVertical, EyeSlash } from '@phosphor-icons/react'
 import { VideoExport, canExportVideo } from './video/VideoExport'
 import type { DrawShape } from '@lichess-org/chessground/draw'
 import { Board } from '../../board/Board'
@@ -64,6 +64,10 @@ export default function Review() {
   const headerRef = useRef<HTMLDivElement>(null)
   const keyLabelId = useId()
   const [orientation, setOrientation] = useState<'white' | 'black'>('white')
+  // blind review: answers hidden until the move is hunted — active recall before passive reading
+  const [blind, setBlind] = useState(false)
+  /** plies already hunted or revealed this visit: re-entering them shows the verdict directly */
+  const blindDone = useRef(new Set<number>())
   // the best move, a retry or a picked engine line, shown over the viewed move
   const [overlay, dispatch] = useReducer(overlayReducer, NO_OVERLAY)
   const { variation, retry, lineArrow, lineStep } = overlayView(overlay)
@@ -224,6 +228,28 @@ export default function Review() {
   useEffect(() => {
     if (parsed && ply > parsed.moves.length) setPly(parsed.moves.length)
   }, [parsed, ply])
+
+  // blind review: landing on a bad move starts the hunt at once — the verdict only ever shows
+  // after the user has searched for the move themselves or asked for the reveal
+  useEffect(() => {
+    if (!blind || mode !== 'moves' || !review || at === 0 || retry || blindDone.current.has(at)) return
+    const move: MoveReview | undefined = review.moves[at - 1]
+    if (!move || !BAD_QUALITIES.includes(move.quality)) return
+    switchOverlay({ type: 'retry', phase: 'waiting' })
+  }, [blind, mode, at, review, retry, switchOverlay])
+  // a finished hunt frees the verdict for this ply — right or wrong, the searching happened
+  useEffect(() => {
+    if (retry === 'right') blindDone.current.add(at)
+  }, [retry, at])
+  const reveal = useCallback(() => {
+    blindDone.current.add(at)
+    switchOverlay({ type: 'clear' })
+  }, [at, switchOverlay])
+  const toggleBlind = useCallback(() => {
+    cancelRetry()
+    switchOverlay({ type: 'clear' })
+    setBlind((b) => !b)
+  }, [cancelRetry, switchOverlay])
 
   if (game === undefined) return <BoardScreenSkeleton />
   // a variant game's PGN isn't standard chess: its moves are shown on the variant's own board
@@ -392,10 +418,10 @@ export default function Review() {
 
   return (
     <BoardLayout
-      above={review ? <EvalStrip score={score} orientation={orientation} /> : undefined}
+      above={review && !blind ? <EvalStrip score={score} orientation={orientation} /> : undefined}
       top={orientation === 'white' ? bar('b') : bar('w')}
       bottom={orientation === 'white' ? bar('w') : bar('b')}
-      evalBar={review ? <EvalBar score={score} orientation={orientation} /> : undefined}
+      evalBar={review && !blind ? <EvalBar score={score} orientation={orientation} /> : undefined}
       board={
         <Board
           fen={fen}
@@ -433,6 +459,17 @@ export default function Review() {
                 aria-haspopup="dialog"
               >
                 <DotsThreeVertical size={20} weight="bold" />
+              </button>
+            )}
+            {inMoves && (
+              <button
+                className={`btn btn-ghost btn-icon ${blind ? 'text-accent' : ''}`}
+                onClick={toggleBlind}
+                aria-label={t('review.blindMode')}
+                title={t('review.blindMode')}
+                aria-pressed={blind}
+              >
+                <EyeSlash size={20} weight="bold" />
               </button>
             )}
             <button
@@ -476,6 +513,7 @@ export default function Review() {
                 variation={!!variation && !retry}
                 onBest={showBest}
                 onRetry={retryable ? startRetry : undefined}
+                onReveal={retry ? reveal : undefined}
                 opening={game.opening}
               />
               {!variation && !retry && (
@@ -492,7 +530,13 @@ export default function Review() {
               )}
               {/* the key-moment arrows belong to the graph, whose dots mark those moments; the move list is its own block */}
               <div className="border-b border-line px-3 py-3">
-                <EvalGraph curve={review.curve} moves={review.moves} ply={at} onSelect={goto} startFen={parsed.startFen} height={64} />
+                {blind ? (
+                  <div className="flex h-16 items-center justify-center gap-2 rounded-ui bg-panel-2 text-sm text-fg-3">
+                    <EyeSlash size={18} weight="bold" /> {t('review.blindMode')}
+                  </div>
+                ) : (
+                  <EvalGraph curve={review.curve} moves={review.moves} ply={at} onSelect={goto} startFen={parsed.startFen} height={64} />
+                )}
                 {keyMoments.length > 0 && (
                   <div className="mt-2 flex items-center gap-2 text-sm" role="group" aria-labelledby={keyLabelId}>
                     <span id={keyLabelId} className="font-semibold text-fg-3">
