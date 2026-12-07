@@ -570,7 +570,15 @@
     "treeTransposition": "This position also arises elsewhere in your repertoire",
     "accuracyHint": "Your lifetime drill accuracy on this line",
     "branchRemoved": "Branch {{san}} removed",
-    "cutBranch": "Cut the {{san}} branch"
+    "cutBranch": "Cut the {{san}} branch",
+    "theory": {
+      "button": "Ideas",
+      "goalTitle": "The goal",
+      "plansTitle": "Your plans",
+      "opponentTitle": "What they will try",
+      "mistakesTitle": "Typical mistakes",
+      "signatureTitle": "The signature position"
+    }
   },
   "endgames": {
     "title": "Endgames",

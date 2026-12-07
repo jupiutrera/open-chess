@@ -1,15 +1,21 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { DownloadSimple, Plus } from '@phosphor-icons/react'
+import { BookOpen, DownloadSimple, Plus } from '@phosphor-icons/react'
+import { Chess } from 'chess.js'
 import { Sheet, Segmented, toast } from '../../ui/kit'
 import { PieceIcon } from '../../board/PieceIcon'
+import { Board } from '../../board/Board'
 import { STARTER_PACKS, installPack, validLines, type StarterPack } from './starterPacks'
+import { packTheory } from './theory'
+import { localize, localizeList } from '../../i18n/content'
+import type { Lang } from '../../settings'
 import { importPgn } from './pgnImport'
 
 /** The zero-setup onboarding: one tap installs a curated repertoire and the drill has content. */
 export function StarterPacks({ onInstalled }: { onInstalled?: () => void }) {
   const { t } = useTranslation()
   const [busy, setBusy] = useState<string | null>(null)
+  const [theoryPack, setTheoryPack] = useState<StarterPack | null>(null)
 
   const install = async (pack: StarterPack) => {
     setBusy(pack.id)
@@ -39,13 +45,83 @@ export function StarterPacks({ onInstalled }: { onInstalled?: () => void }) {
                 </span>
               </div>
             </div>
+            <button
+              className="btn btn-ghost shrink-0"
+              onClick={() => setTheoryPack(pack)}
+              aria-label={t('openings.theory.button')}
+              title={t('openings.theory.button')}
+            >
+              <BookOpen size={18} weight="bold" />
+            </button>
             <button className="btn btn-primary" disabled={busy !== null} onClick={() => void install(pack)}>
               <Plus size={16} weight="bold" /> {busy === pack.id ? '…' : t('openings.packs.add')}
             </button>
           </li>
         ))}
       </ul>
+      <TheorySheet pack={theoryPack} onClose={() => setTheoryPack(null)} />
     </div>
+  )
+}
+
+/** The position a system is recognized by: the first line of its pack, a few moves in. */
+function signatureFen(pack: StarterPack, ply: number): string | null {
+  const line = validLines(pack)[0]
+  if (!line) return null
+  const chess = new Chess()
+  try {
+    for (const san of line.split(' ').filter(Boolean).slice(0, ply)) chess.move(san)
+    return chess.fen()
+  } catch {
+    return null
+  }
+}
+
+/**
+ * Goals-and-plans sheet for one starter pack: what the system tries to achieve, both sides'
+ * plans, and the mistakes that ruin it — the layer of understanding the drillable lines assume.
+ */
+export function TheorySheet({ pack, onClose }: { pack: StarterPack | null; onClose: () => void }) {
+  const { t, i18n } = useTranslation()
+  const lang = i18n.language as Lang
+  const theory = pack ? packTheory(pack.id) : null
+  const fen = useMemo(() => (pack && theory ? signatureFen(pack, theory.signaturePly) : null), [pack, theory])
+  if (!pack || !theory) return <Sheet open={false} onClose={onClose}>{null}</Sheet>
+
+  const bullets = (titleKey: string, items: string[]) => (
+    <section>
+      <h3 className="mb-1 text-xs font-extrabold uppercase tracking-wide text-fg-3">{t(titleKey)}</h3>
+      <ul className="grid gap-1.5">
+        {items.map((item, i) => (
+          <li key={i} className="flex gap-2 text-sm leading-snug text-fg-2">
+            <span className="text-accent" aria-hidden>•</span>
+            <span>{item}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+
+  return (
+    <Sheet open onClose={onClose} title={t(`openings.packs.${pack.nameKey}`)}>
+      <div className="grid gap-4 pb-2">
+        {fen && (
+          <figure className="grid gap-1.5">
+            <div className="mx-auto w-44 max-w-full overflow-hidden rounded-lg">
+              <Board fen={fen} orientation={pack.color} movable="none" />
+            </div>
+            <figcaption className="text-center text-xs text-fg-3">{t('openings.theory.signatureTitle')}</figcaption>
+          </figure>
+        )}
+        <section>
+          <h3 className="mb-1 text-xs font-extrabold uppercase tracking-wide text-fg-3">{t('openings.theory.goalTitle')}</h3>
+          <p className="text-sm leading-snug text-fg-2">{localize(theory.goal, lang, `theory.${pack.id}.goal`)}</p>
+        </section>
+        {bullets('openings.theory.plansTitle', localizeList(theory.plans, lang, `theory.${pack.id}.plans`))}
+        {bullets('openings.theory.opponentTitle', localizeList(theory.opponent, lang, `theory.${pack.id}.opponent`))}
+        {bullets('openings.theory.mistakesTitle', localizeList(theory.mistakes, lang, `theory.${pack.id}.mistakes`))}
+      </div>
+    </Sheet>
   )
 }
 

@@ -570,7 +570,15 @@
     "treeTransposition": "この局面はレパートリーの他の場所でも現れます",
     "accuracyHint": "このラインでの累積ドリル精度",
     "branchRemoved": "{{san}} の分岐を削除しました",
-    "cutBranch": "{{san}} の分岐を切る"
+    "cutBranch": "{{san}} の分岐を切る",
+    "theory": {
+      "button": "アイデア",
+      "goalTitle": "目標",
+      "plansTitle": "自分のプラン",
+      "opponentTitle": "相手の狙い",
+      "mistakesTitle": "典型的なミス",
+      "signatureTitle": "代表的なポジション"
+    }
   },
   "endgames": {
     "title": "エンドゲーム",

@@ -570,7 +570,15 @@
     "treeTransposition": "Questa posizione si presenta anche altrove nel tuo repertorio",
     "accuracyHint": "La tua precisione complessiva su questa linea",
     "branchRemoved": "Ramo {{san}} rimosso",
-    "cutBranch": "Taglia il ramo {{san}}"
+    "cutBranch": "Taglia il ramo {{san}}",
+    "theory": {
+      "button": "Idee",
+      "goalTitle": "L’obiettivo",
+      "plansTitle": "I tuoi piani",
+      "opponentTitle": "Cosa proveranno",
+      "mistakesTitle": "Errori tipici",
+      "signatureTitle": "La posizione caratteristica"
+    }
   },
   "endgames": {
     "title": "Finali",

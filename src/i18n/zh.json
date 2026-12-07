@@ -570,7 +570,15 @@
     "treeTransposition": "此局面也出现在您开局库的其他位置",
     "accuracyHint": "您在该变例中的累计训练准确率",
     "branchRemoved": "已删除 {{san}} 分支",
-    "cutBranch": "剪掉 {{san}} 分支"
+    "cutBranch": "剪掉 {{san}} 分支",
+    "theory": {
+      "button": "思路",
+      "goalTitle": "目标",
+      "plansTitle": "你的计划",
+      "opponentTitle": "对手的企图",
+      "mistakesTitle": "典型错误",
+      "signatureTitle": "标志性局面"
+    }
   },
   "endgames": {
     "title": "残局",

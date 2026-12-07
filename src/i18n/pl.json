@@ -570,7 +570,15 @@
     "treeTransposition": "Ta pozycja pojawia się również gdzie indziej w Twoim repertuarze",
     "accuracyHint": "Twoja całkowita celność w tej linii",
     "branchRemoved": "Usunięto gałąź {{san}}",
-    "cutBranch": "Wytnij gałąź {{san}}"
+    "cutBranch": "Wytnij gałąź {{san}}",
+    "theory": {
+      "button": "Idee",
+      "goalTitle": "Cel",
+      "plansTitle": "Twoje plany",
+      "opponentTitle": "Co będą próbować",
+      "mistakesTitle": "Typowe błędy",
+      "signatureTitle": "Pozycja charakterystyczna"
+    }
   },
   "endgames": {
     "title": "Końcówki",

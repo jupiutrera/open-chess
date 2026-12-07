@@ -570,7 +570,15 @@
     "treeTransposition": "Bu konum repertuvarınızın başka bir yerinde de oluşur",
     "accuracyHint": "Bu varyanttaki toplam doğruluğun",
     "branchRemoved": "{{san}} dalı silindi",
-    "cutBranch": "{{san}} dalını kes"
+    "cutBranch": "{{san}} dalını kes",
+    "theory": {
+      "button": "Fikirler",
+      "goalTitle": "Amaç",
+      "plansTitle": "Planların",
+      "opponentTitle": "Rakibin deneyecekleri",
+      "mistakesTitle": "Tipik hatalar",
+      "signatureTitle": "Karakteristik pozisyon"
+    }
   },
   "endgames": {
     "title": "Oyunsonları",
