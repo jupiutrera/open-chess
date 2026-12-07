@@ -63,7 +63,8 @@
     "errorBody": "Bu ekranda bir hata oluştu. Sayfayı yenilemek genellikle sorunu çözer; oyunlarınız ve ilerlemeniz kaydedilir.",
     "reload": "Yenile",
     "level": "Seviye {{level}}",
-    "levelUp": "Seviye atladın! Seviye {{level}}"
+    "levelUp": "Seviye atladın! Seviye {{level}}",
+    "redo": "Yinele"
   },
   "home": {
     "greeting": "Bugün ne çalışıyoruz?",
@@ -643,7 +644,8 @@
       "holdProgress": "{{done}} / {{total}} hamle tutuldu",
       "strength": "Motor {{elo}}",
       "notFound": "Oyun sonu modeli bulunamadı",
-      "backToHub": "Tüm oyunsonları"
+      "backToHub": "Tüm oyunsonları",
+      "redoPosition": "Bu konumu tekrar dene"
     },
     "patterns": {
       "kqk": {
@@ -785,7 +787,12 @@
       "tactics": "Taktikler",
       "endgames": "Oyun Sonları",
       "strategy": "Strateji"
-    }
+    },
+    "undo": "Geri al",
+    "redo": "Yinele",
+    "stars_one": "{{count}} yıldız",
+    "stars_other": "{{count}} yıldız",
+    "drillNow": "Şimdi çalış"
   },
   "analysis": {
     "title": "Analiz tahtası",

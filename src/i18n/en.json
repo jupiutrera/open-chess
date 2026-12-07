@@ -63,7 +63,8 @@
     "errorBody": "This screen hit an error. Reloading usually fixes it; your games and progress are saved.",
     "reload": "Reload",
     "level": "Level {{level}}",
-    "levelUp": "Level up! You reached level {{level}}"
+    "levelUp": "Level up! You reached level {{level}}",
+    "redo": "Redo"
   },
   "home": {
     "greeting": "What are we training today?",
@@ -643,7 +644,8 @@
       "holdProgress": "{{done}} of {{total}} moves held",
       "strength": "Engine {{elo}}",
       "notFound": "Endgame pattern not found",
-      "backToHub": "All endgames"
+      "backToHub": "All endgames",
+      "redoPosition": "Try this position again"
     },
     "patterns": {
       "kqk": {
@@ -785,7 +787,12 @@
       "tactics": "Tactics",
       "endgames": "Endgames",
       "strategy": "Strategy"
-    }
+    },
+    "undo": "Undo",
+    "redo": "Redo",
+    "stars_one": "{{count}} star",
+    "stars_other": "{{count}} stars",
+    "drillNow": "Now drill it"
   },
   "analysis": {
     "title": "Analysis board",

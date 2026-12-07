@@ -63,7 +63,8 @@
     "errorBody": "Na tym ekranie wystąpił błąd. Odświeżenie zwykle pomaga; partie i postępy są zapisane.",
     "reload": "Odśwież",
     "level": "Poziom {{level}}",
-    "levelUp": "Awans! Poziom {{level}}"
+    "levelUp": "Awans! Poziom {{level}}",
+    "redo": "Ponów"
   },
   "home": {
     "greeting": "Co dziś trenujemy?",
@@ -643,7 +644,8 @@
       "holdProgress": "Wstrzymano {{done}} z {{total}} ruchów",
       "strength": "Silnik {{elo}}",
       "notFound": "Nie znaleziono wzoru gry końcowej",
-      "backToHub": "Wszystkie końcówki"
+      "backToHub": "Wszystkie końcówki",
+      "redoPosition": "Powtórz tę pozycję"
     },
     "patterns": {
       "kqk": {
@@ -785,7 +787,12 @@
       "tactics": "Taktyka",
       "endgames": "Końcówki",
       "strategy": "Strategia"
-    }
+    },
+    "undo": "Cofnij",
+    "redo": "Ponów",
+    "stars_one": "{{count}} gwiazdka",
+    "stars_other": "{{count}} gwiazdki",
+    "drillNow": "Teraz trenuj"
   },
   "analysis": {
     "title": "Szachownica analityczna",

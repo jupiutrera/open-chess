@@ -61,13 +61,6 @@
         "Déplacez le fou pour découvrir l’échec de la tour et gagner la dame."
       ]
     },
-    "kq-vs-k": {
-      "title": "Roi et dame contre roi",
-      "intro": "Utilisez la dame pour enfermer le roi adverse dans une zone de plus en plus petite, rapprochez votre roi et matez sur le bord. Attention au pat.",
-      "steps": [
-        "Matez le roi noir."
-      ]
-    },
     "kr-vs-k": {
       "title": "Roi et tour contre roi",
       "intro": "La tour coupe le roi rangée après rangée. Placez votre roi en opposition et faites échec avec la tour pour le pousser vers le bord.",
@@ -124,6 +117,19 @@
       "steps": [
         "Vous jouez les Noirs. Placez la tour sur votre troisième rangée (la sixième) pour que le roi blanc ne puisse pas avancer.",
         "Le pion a avancé. Mettez maintenant la tour sur la première rangée : de là, vous donnerez des échecs par derrière et le roi blanc n’aura aucun abri."
+      ]
+    },
+    "kq-vs-k": {
+      "title": "Roi et dame contre roi",
+      "intro": "La méthode de la boîte : la dame construit un mur, le rétrécit sans faire échec, votre roi n'approche que quand la boîte est petite — et attention au pat dans le coin. Vous l'apprenez d'abord pas à pas, puis vous l'exécutez contre le moteur.",
+      "steps": [
+        "La dame est un mur, pas une machine à échecs. Ne faites pas échec — coupez-le ! Trouvez le coup qui enferme le roi — il ne franchira plus jamais la sixième rangée. (Échec avec Qe4+ ou Qd5+ a l'air actif, mais le roi la capture simplement.)",
+        "Maintenant rétrécissez la boîte — encore sans échec. La dame glisse vers le centre et resserre les murs. Faire échec ici (Qd6+) est plus lent : un échec ne fait que pousser le roi, un mur le piège.",
+        "La boîte est petite maintenant et la dame ne peut plus la rétrécir seule. À votre roi : marchez vers le combat, deux pas de suite. La dame ne peut pas mater toute seule — elle a besoin de son roi.",
+        "La dame danse à une case de cavalier du roi adverse : assez près pour presser, assez loin pour n'être ni prise ni faire pat. Rétrécissez la boîte une fois de plus.",
+        "Attention ! Le roi est presque coincé dans le coin. Qf5 semble naturel — mais cela ne lui laisse aucune case et aucun échec : pat, partie nulle. Au lieu de cela, amenez votre roi. La dame attend à distance jusqu'à l'arrivée de votre roi.",
+        "Le roi adverse est au bord et votre roi lui fait face. Terminez.",
+        "Maintenant tout seul : enfermez-le, rétrécissez, amenez le roi et matez. Pas d'échecs inutiles — chaque échec qui ne rétrécit pas la boîte est du temps perdu."
       ]
     }
   },

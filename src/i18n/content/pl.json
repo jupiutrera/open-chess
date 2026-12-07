@@ -61,13 +61,6 @@
         "Przesuń gońca, aby odsłonić szacha wieżą i zdobyć hetmana."
       ]
     },
-    "kq-vs-k": {
-      "title": "Król i hetman przeciwko królowi",
-      "intro": "Hetmanem ograniczaj przestrzeń przeciwnika, zbliż swojego króla i daj mata na brzegu szachownicy. Uważaj na pat.",
-      "steps": [
-        "Daj mata czarnemu królowi."
-      ]
-    },
     "kr-vs-k": {
       "title": "Król i wieża przeciwko królowi",
       "intro": "Wieża odcina króla kolejnymi liniami. Ustaw swojego króla w opozycji i szachuj wieżą, aby zepchnąć przeciwnika do brzegu.",
@@ -124,6 +117,19 @@
       "steps": [
         "Grasz czarnymi. Ustaw wieżę na swojej trzeciej linii (szóstej), aby biały król nie mógł przejść.",
         "Pion się posunął. Przestaw wieżę na pierwszą linię: stamtąd będziesz szachować od tyłu, a biały król nie znajdzie schronienia."
+      ]
+    },
+    "kq-vs-k": {
+      "title": "Król i hetman przeciw królowi",
+      "intro": "Metoda pudełka: hetman buduje mur, zmniejsza go bez szacha, twój król podchodzi dopiero gdy pudełko jest małe — i uważaj na pat w rogu. Najpierw uczysz się krok po kroku, potem wykonujesz to przeciw silnikowi.",
+      "steps": [
+        "Hetman to mur, nie maszyna do szachów. Nie szachuj — odetnij go! Znajdź ruch, który zamyka króla w pułapce — nigdy więcej nie przekroczy szóstej linii. (Szach Qe4+ lub Qd5+ wygląda aktywnie, ale król po prostu go bierze.)",
+        "Teraz zmniejsz pudełko — znowu bez szacha. Hetman sunie do centrum i zacieśnia ściany. Szach tutaj (Qd6+) jest wolniejszy: szach tylko popycha króla, mur go więzi.",
+        "Pudełko jest już małe i hetman nie może go dalej zmniejszać sam. Kolej twojego króla: idź w stronę walki, dwa kroki z rzędu. Hetman nie może dać mata sama — potrzebuje swojego króla.",
+        "Hetman tańczy w odległości skoku konia od wrogiego króla: wystarczająco blisko by ścisnąć, wystarczająco daleko by nie zostać zbitym ani zapatować. Zmniejsz pudełko jeszcze raz.",
+        "Uwaga! Król jest prawie w rogu. Qf5 wygląda naturalnie — ale nie zostawia mu pól i nie daje szacha: pat, remis. Zamiast tego podprowadź swojego króla. Hetman czeka z daleka, aż przyjdzie twój król.",
+        "Wrogi król jest na krawędzi, a twój król stoi naprzeciw. Dokończ.",
+        "Teraz sam: zamknij go, zmniejszaj, podprowadź króla i daj mata. Bez zbędnych szachów — każdy szach, który nie zmniejsza pudełka, to stracony czas."
       ]
     }
   },

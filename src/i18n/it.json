@@ -63,7 +63,8 @@
     "errorBody": "Questa schermata ha avuto un errore. Ricaricare di solito risolve; le tue partite e i tuoi progressi sono salvati.",
     "reload": "Ricarica",
     "level": "Livello {{level}}",
-    "levelUp": "Livello superiore! Livello {{level}}"
+    "levelUp": "Livello superiore! Livello {{level}}",
+    "redo": "Ripeti"
   },
   "home": {
     "greeting": "Cosa alleniamo oggi?",
@@ -643,7 +644,8 @@
       "holdProgress": "{{done}} mosse su {{total}} tenute",
       "strength": "Motore {{elo}}",
       "notFound": "Schema di finale non trovato",
-      "backToHub": "Tutti i finali"
+      "backToHub": "Tutti i finali",
+      "redoPosition": "Riprova questa posizione"
     },
     "patterns": {
       "kqk": {
@@ -785,7 +787,12 @@
       "tactics": "Tattica",
       "endgames": "Finali",
       "strategy": "Strategia"
-    }
+    },
+    "undo": "Annulla",
+    "redo": "Ripeti",
+    "stars_one": "{{count}} stella",
+    "stars_other": "{{count}} stelle",
+    "drillNow": "Allenati ora"
   },
   "analysis": {
     "title": "Scacchiera di analisi",

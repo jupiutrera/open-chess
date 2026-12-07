@@ -22,7 +22,7 @@
     "start": "开始",
     "cancel": "取消",
     "close": "关闭",
-    "undo": "撤销",
+    "undo": "",
     "save": "保存",
     "delete": "删除",
     "back": "返回",
@@ -63,7 +63,8 @@
     "errorBody": "此页面出现错误。重新加载通常可以解决；你的对局和进度都已保存。",
     "reload": "重新加载",
     "level": "等级 {{level}}",
-    "levelUp": "升级！达到 {{level}} 级"
+    "levelUp": "升级！达到 {{level}} 级",
+    "redo": ""
   },
   "home": {
     "greeting": "今天练什么？",
@@ -643,7 +644,8 @@
       "holdProgress": "{{done}} 步（共 {{total}} 步）",
       "strength": "引擎 {{elo}}",
       "notFound": "未找到残局模式",
-      "backToHub": "所有残局"
+      "backToHub": "所有残局",
+      "redoPosition": ""
     },
     "patterns": {
       "kqk": {
@@ -785,7 +787,12 @@
       "tactics": "战术",
       "endgames": "残局",
       "strategy": "战略"
-    }
+    },
+    "undo": "",
+    "redo": "",
+    "stars_one": "{{count}} ",
+    "stars_other": "{{count}} ",
+    "drillNow": ""
   },
   "analysis": {
     "title": "分析棋盘",

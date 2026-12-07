@@ -28,6 +28,8 @@ export interface Lesson {
   title: L10n
   intro: L10n
   steps: LessonStep[]
+  /** endgame pattern this lesson teaches — the completion screen hands off to its drill for spaced repetition */
+  drill?: string
 }
 
 export const LESSONS: Lesson[] = [
@@ -200,16 +202,81 @@ export const LESSONS: Lesson[] = [
   {
     id: 'kq-vs-k',
     category: 'endgames',
+    drill: 'kqk',
     title: { es: 'Rey y dama contra rey', en: 'King and queen vs king' },
     intro: {
-      es: 'Usa la dama para encerrar al rey contrario en una caja cada vez más pequeña, acerca tu rey y da mate en el borde. Cuidado con el ahogado.',
-      en: 'Use the queen to box the enemy king into a shrinking area, bring your king closer and mate on the edge. Watch out for stalemate.',
+      es: 'El método de la caja: la dama levanta un muro, lo encoge sin dar jaque, tu rey se acerca solo cuando la caja es pequeña — y cuidado con el ahogado en la esquina. Primero lo aprendes paso a paso, luego lo ejecutas contra el motor.',
+      en: 'The box method: the queen builds a wall, shrinks it without checking, your king approaches only when the box is small — and beware stalemate in the corner. First you learn it step by step, then you execute it against the engine.',
     },
     steps: [
       {
+        kind: 'puzzle',
+        fen: '8/8/8/4k3/8/8/8/4K2Q w - - 0 1',
+        text: {
+          es: 'La dama es un muro, no una máquina de jaques. No des jaque: ¡córtalo! Encuentra la jugada que encierra al rey — nunca cruzará la sexta fila. (Jugar Qe4+ o Qd5+ parece activo, pero el rey simplemente la captura.)',
+          en: 'The queen is a wall, not a checking machine. Don\'t check — cut him off! Find the move that boxes the king in — he will never cross the sixth rank. (Checking with Qe4+ or Qd5+ looks active, but the king simply takes her.)',
+        },
+        // Qc6! — the unique fastest win (dtm-12); the adjacent checks literally lose the queen
+        moves: ['h1c6', 'e5f4'],
+      },
+      {
+        kind: 'puzzle',
+        fen: '8/8/2Q5/8/5k2/8/8/4K3 w - - 0 1',
+        text: {
+          es: 'Ahora encoge la caja — otra vez sin jaque. La dama se acerca al centro y aprieta las paredes. Jaquear aquí (Qd6+) es más lento: el jaque solo empuja al rey, el muro lo atrapa.',
+          en: 'Now shrink the box — again without checking. The queen glides toward the center and tightens the walls. Checking here (Qd6+) is slower: a check just pushes the king, a wall traps him.',
+        },
+        // Qd5! — Qc5 and Qe6 shrink just as fast, all three count
+        moves: ['c6d5'],
+        also: ['c6c5', 'c6e6'],
+      },
+      {
+        kind: 'puzzle',
+        fen: '8/8/8/3Q4/8/4k3/8/4K3 w - - 0 1',
+        text: {
+          es: 'La caja ya es pequeña y la dama no puede encogerla más sola. Turno de tu rey: camina hacia la lucha, dos pasos seguidos. La dama sola no puede dar mate — necesita a su rey.',
+          en: 'The box is small now and the queen cannot shrink it alone anymore. Your king\'s turn: walk toward the fight, two steps in a row. The queen cannot mate by herself — she needs her king.',
+        },
+        // Kf1! then Kf2! — both strictly fastest; the king march begins
+        moves: ['e1f1', 'e3f4', 'f1f2', 'f4g4'],
+      },
+      {
+        kind: 'puzzle',
+        fen: '8/8/8/3Q4/6k1/8/5K2/8 w - - 0 1',
+        text: {
+          es: 'La dama baila a distancia de caballo del rey enemigo: cerca para apretar, lejos para no ser capturada ni ahogar. Encoge la caja una vez más.',
+          en: 'The queen dances a knight\'s move away from the enemy king: close enough to squeeze, far enough never to be taken or to stalemate. Shrink the box once more.',
+        },
+        // Qe5! — strictly fastest (dtm-4); every queen check here throws the win
+        moves: ['d5e5', 'g4h4'],
+      },
+      {
+        kind: 'puzzle',
+        fen: '8/8/8/4Q3/7k/8/5K2/8 w - - 0 1',
+        text: {
+          es: '¡Cuidado! El rey está casi en la esquina. Qf5 parece natural — pero lo deja sin casillas y sin jaque: ahogado, tablas. En vez de eso, acerca tu rey. La dama espera a distancia hasta que llegue tu rey.',
+          en: 'Careful! The king is almost cornered. Qf5 looks natural — but it leaves him with no squares and no check: stalemate, a draw. Instead, bring your king up. The queen waits at distance until your king arrives.',
+        },
+        // Kf3! — the only winning idea; Qf5?? is the classic stalemate
+        moves: ['f2f3', 'h4h3'],
+      },
+      {
+        kind: 'puzzle',
+        fen: '8/8/8/4Q3/8/5K1k/8/8 w - - 0 1',
+        text: {
+          es: 'El rey enemigo está en el borde y tu rey lo tiene enfrente. Remata.',
+          en: 'The enemy king is on the edge and your king faces him. Finish it.',
+        },
+        // Qg3# — any mate counts on the final move
+        moves: ['e5g3'],
+      },
+      {
         kind: 'practice',
         fen: '8/8/8/4k3/8/8/8/4K2Q w - - 0 1',
-        text: { es: 'Da jaque mate al rey negro.', en: 'Checkmate the black king.' },
+        text: {
+          es: 'Ahora tú solo: encierra, encoge, acerca el rey y da mate. Sin jaques innecesarios — cada jaque que no encoge la caja es tiempo perdido.',
+          en: 'Now on your own: box him, shrink, bring the king and mate. No pointless checks — every check that doesn\'t shrink the box is wasted time.',
+        },
         goal: 'win',
       },
     ],

@@ -22,7 +22,7 @@
     "start": "開始",
     "cancel": "キャンセル",
     "close": "閉じる",
-    "undo": "元に戻す",
+    "undo": "",
     "save": "保存",
     "delete": "削除",
     "back": "戻る",
@@ -63,7 +63,8 @@
     "errorBody": "この画面でエラーが発生しました。再読み込みすると通常は直ります。対局と進捗は保存されています。",
     "reload": "再読み込み",
     "level": "レベル {{level}}",
-    "levelUp": "レベルアップ！レベル {{level}}"
+    "levelUp": "レベルアップ！レベル {{level}}",
+    "redo": ""
   },
   "home": {
     "greeting": "今日は何を練習しますか？",
@@ -643,7 +644,8 @@
       "holdProgress": "{{done}}/{{total}} の移動が保留されます",
       "strength": "エンジン{{elo}}",
       "notFound": "エンドゲームパターンが見つかりません",
-      "backToHub": "すべてのエンドゲーム"
+      "backToHub": "すべてのエンドゲーム",
+      "redoPosition": ""
     },
     "patterns": {
       "kqk": {
@@ -785,7 +787,12 @@
       "tactics": "タクティクス",
       "endgames": "エンドゲーム",
       "strategy": "戦略"
-    }
+    },
+    "undo": "",
+    "redo": "",
+    "stars_one": "{{count}}",
+    "stars_other": "{{count}}",
+    "drillNow": ""
   },
   "analysis": {
     "title": "解析ボード",

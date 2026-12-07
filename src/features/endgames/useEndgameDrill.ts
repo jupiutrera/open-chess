@@ -60,10 +60,26 @@ export interface EndgameDrill {
   failureWhy: FailureWhy | null
   onMove: (from: string, to: string, promotion?: string) => void
   retry: () => void
+  /** re-serve the failed position exactly as dealt — repetition of what beat you, never a convenient fresh one */
+  redoPosition: () => void
+  /** take back the last user move plus the engine's answer — free, always */
+  undo: () => void
+  /** re-play what undo took back, engine answer included — no re-search */
+  redo: () => void
+  canUndo: boolean
+  canRedo: boolean
   hint: () => void
 }
 
 const freshScore = (): EndgameScore => ({ xp: 0, combo: 0, bestCombo: 0, successes: 0, failures: 0 })
+
+/** A move undo popped, kept so redo can restore it exactly — engine replies included, without re-asking. */
+interface UndoneMove {
+  uci: string
+  san: string
+  fenBefore: string
+  color: 'w' | 'b'
+}
 
 /** Success XP scales with the strength the engine was beaten at; combos multiply. */
 export function xpForSuccess(elo: number, combo: number): number {
@@ -84,6 +100,8 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
   const [cardNo, setCardNo] = useState(0)
   const [failureWhy, setFailureWhy] = useState<FailureWhy | null>(null)
   const [colorReady, setColorReady] = useState(false)
+  /** undo/redo availability mirrored into state — the chess instance itself lives in a ref */
+  const [stacks, setStacks] = useState({ canUndo: false, canRedo: false })
 
   const chess = useRef(new Chess())
   /** bumped with every card and on unmount: stale engine answers are dropped */
@@ -94,6 +112,14 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
   const userMoves = useRef(0)
   /** the try's user moves in order, for the post-mortem */
   const tryMoves = useRef<TryMove[]>([])
+  /** the served position, kept so a failed card can be re-dealt exactly */
+  const posFen = useRef('')
+  /** history length at the user's first decision point — undo never rewinds past it */
+  const floorMoves = useRef(0)
+  /** moves undo popped, in original play order — redo replays them without re-asking the engine */
+  const redoStack = useRef<UndoneMove[]>([])
+  /** a re-dealt failed position: success repairs but does not re-grade the card or grow the combo */
+  const repair = useRef(false)
   const seedUsed = useRef(0)
   const validationFails = useRef(0)
   const scoreRef = useRef(score)
@@ -123,12 +149,23 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
     window.setTimeout(() => setPops((p) => p.filter((x) => x.id !== id)), 1100)
   }, [])
 
+  /** the undo/redo buttons mirror the real stacks after every board mutation */
+  const syncStacks = useCallback(() => {
+    setStacks({
+      canUndo: chess.current.history().length > floorMoves.current,
+      canRedo: redoStack.current.length > 0,
+    })
+  }, [])
+
   const succeed = useCallback(
     (mine: number, ms: number) => {
       if (mine !== round.current) return
       play('correct')
       setPhase('success')
-      const gained = xpForSuccess(elo, scoreRef.current.combo)
+      // a repair rep pays base XP at half rate: converting what beat you is real work and must feel
+      // like it — but the card is not re-graded (the failure already rescheduled it) and the combo
+      // the failure broke stays broken
+      const gained = repair.current ? Math.ceil(xpForSuccess(elo, 0) / 2) : xpForSuccess(elo, scoreRef.current.combo)
       pop(gained)
       // endgame work feeds the same persistent levels as openings — XP is only ever added;
       // a crossing is celebrated the moment it happens, endgame sessions never end formally
@@ -136,11 +173,15 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
         if (levelOf(total) > levelOf(total - gained)) toast(i18n.t('common.levelUp', { level: levelOf(total) }), 'success')
       })
       setScore((s) => {
+        if (repair.current) return { ...s, xp: s.xp + gained }
         const combo = s.combo + 1
         return { ...s, combo, bestCombo: Math.max(s.bestCombo, combo), successes: s.successes + 1, xp: s.xp + gained }
       })
-      void gradeEndgame(pattern.id, userColor, true, ms, seedUsed.current)
-      recordAttempt(epd(chess.current.fen()), userColor, true, ms, 'endgame')
+      if (!repair.current) {
+        void gradeEndgame(pattern.id, userColor, true, ms, seedUsed.current)
+        recordAttempt(epd(chess.current.fen()), userColor, true, ms, 'endgame')
+      }
+      repair.current = false
       later(() => prepareRef.current?.(), SUCCESS_PAUSE)
     },
     [elo, later, pattern.id, pop, userColor],
@@ -152,7 +193,9 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
       play('wrong')
       setPhase('failed')
       setScore((s) => ({ ...s, combo: 0, failures: s.failures + 1 }))
-      void gradeEndgame(pattern.id, userColor, false, ms, seedUsed.current)
+      // a failed repair does not grade the card down twice for the same position — the first
+      // failure already rescheduled it; the attempt is still recorded honestly
+      if (!repair.current) void gradeEndgame(pattern.id, userColor, false, ms, seedUsed.current)
       recordAttempt(epd(chess.current.fen()), userColor, false, ms, 'endgame')
       // the post-mortem lands when it is ready: the general technique steps are already up,
       // the concrete why-this-move joins them without making the failure wait for the engine
@@ -203,19 +246,52 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
             scoreLine && (scoreLine.mate !== undefined ? scoreLine.mate * sign > 0 : (scoreLine.cp ?? 0) * sign > HOLD_MARGIN)
           if (scoreLine && !attackerWins) return succeed(mine, ms)
         }
+        // the engine's opening answer in a hold goal is part of the deal: the undo floor rises past it
+        if (userMoves.current === 0) floorMoves.current = chess.current.history().length
         setPhase('playing')
+        syncStacks()
       } catch {
         // a crashed engine must not freeze the card: count it as a failed try, the retry deals fresh
         if (mine === round.current) fail(mine, performance.now() - shownAt.current)
       }
     },
-    [elo, fail, pattern, succeed, userColor],
+    [elo, fail, pattern, succeed, userColor, syncStacks],
+  )
+
+  /** Puts a position on the board and starts the try — shared by fresh deals and same-position redos. */
+  const serveFen = useCallback(
+    (serveThis: string, mine: number) => {
+      posFen.current = serveThis
+      chess.current = new Chess(serveThis)
+      setFen(serveThis)
+      floorMoves.current = 0
+      redoStack.current = []
+      userMoves.current = 0
+      tryMoves.current = []
+      setFailureWhy(null)
+      setHoldDone(0)
+      shownAt.current = performance.now()
+      setCardNo((n) => n + 1)
+      // hold goals: the attacker moves first and the user answers
+      if (fenTurn(serveThis) !== userColor) {
+        setPhase('thinking')
+        syncStacks()
+        later(() => {
+          if (round.current === mine) void engineReply(mine)
+        }, SETUP_DELAY)
+      } else {
+        setPhase('playing')
+        syncStacks()
+      }
+    },
+    [userColor, engineReply, later, syncStacks],
   )
 
   /** Deals a fresh generated position: validated by the engine before it is served. */
   const prepare = useCallback(async () => {
     const mine = ++round.current
     clearTimers()
+    repair.current = false
     setPhase('preparing')
     setHighlights(undefined)
     setLastMove(null)
@@ -239,24 +315,8 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
     if (mine !== round.current) return
     // generateValidated returns the seed of the served position: every seed up to it was consumed
     seedUsed.current = pos.seed
-    chess.current = new Chess(pos.fen)
-    setFen(pos.fen)
-    userMoves.current = 0
-    tryMoves.current = []
-    setFailureWhy(null)
-    setHoldDone(0)
-    shownAt.current = performance.now()
-    setCardNo((n) => n + 1)
-    // hold goals: the attacker moves first and the user answers
-    if (fenTurn(pos.fen) !== userColor) {
-      setPhase('thinking')
-      later(() => {
-        if (round.current === mine) void engineReply(mine)
-      }, SETUP_DELAY)
-    } else {
-      setPhase('playing')
-    }
-  }, [pattern, userColor, clearTimers, engineReply, later])
+    serveFen(pos.fen, mine)
+  }, [pattern, userColor, clearTimers, later, serveFen])
   const prepareRef = useRef(prepare)
   prepareRef.current = prepare
 
@@ -287,12 +347,15 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
       const m = playUci(chess.current, uci)
       if (!m) return
       tryMoves.current.push({ fenBefore, uci, san: m.san })
+      // a real move buries the redo stack — the future the undo kept no longer exists
+      redoStack.current = []
       setHighlights(undefined)
       playMoveSound(m)
       setLastMove([m.from, m.to])
       setFen(chess.current.fen())
       userMoves.current++
       setHoldDone(userMoves.current)
+      syncStacks()
       const ms = performance.now() - shownAt.current
       if (chess.current.isCheckmate()) return succeed(mine, ms)
       if (chess.current.isGameOver()) {
@@ -306,12 +369,84 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
       }
       void engineReply(mine)
     },
-    [engineReply, fail, pattern.goal, succeed],
+    [engineReply, fail, pattern.goal, succeed, syncStacks],
   )
 
   const retry = useCallback(() => {
     void prepareRef.current?.()
   }, [])
+
+  /**
+   * The failed position again, exactly as it was dealt: repetition is how a technique becomes a
+   * reflex, and you repeat the one that beat you — never a convenient fresh one. The repair rep
+   * pays reduced XP and neither re-grades the card nor grows the combo; the fresh stream grades.
+   */
+  const redoPosition = useCallback(() => {
+    if (!posFen.current) return
+    repair.current = true
+    const mine = ++round.current
+    clearTimers()
+    setHighlights(undefined)
+    setLastMove(null)
+    serveFen(posFen.current, mine)
+  }, [clearTimers, serveFen])
+
+  /**
+   * Take back the last user move — and the engine's answer with it, so the position returns to the
+   * exact decision point. Free, always: taking a move back is how learning works, never a penalty.
+   * The popped moves wait on the redo stack for a swipe right.
+   */
+  const undo = useCallback(() => {
+    if (phaseRef.current !== 'playing' && phaseRef.current !== 'thinking') return
+    if (chess.current.history().length <= floorMoves.current) return
+    // drop any engine reply still on its way
+    round.current++
+    const popped: UndoneMove[] = []
+    const pack = (mv: { from: string; to: string; promotion?: string; san: string; before: string; color: 'w' | 'b' } | null) => {
+      if (mv) popped.unshift({ uci: mv.from + mv.to + (mv.promotion ?? ''), san: mv.san, fenBefore: mv.before, color: mv.color })
+    }
+    pack(chess.current.undo() ?? null)
+    // when the engine already answered, its move went first — the user undoes their own choice too
+    if (chess.current.turn() !== userColor && chess.current.history().length > floorMoves.current) {
+      pack(chess.current.undo() ?? null)
+    }
+    if (!popped.length) return
+    redoStack.current = popped
+    // the undone user moves leave the post-mortem record — they never happened now
+    const undoneUser = popped.filter((mv) => mv.color === userColor).length
+    for (let i = 0; i < undoneUser; i++) tryMoves.current.pop()
+    userMoves.current = tryMoves.current.length
+    setHoldDone(userMoves.current)
+    setFen(chess.current.fen())
+    setLastMove(null)
+    setHighlights(undefined)
+    setPhase('playing')
+    syncStacks()
+  }, [userColor, syncStacks])
+
+  /** Re-play what undo took back — the engine's recorded answer comes with it, no re-search. */
+  const redo = useCallback(() => {
+    if (phaseRef.current !== 'playing' || !redoStack.current.length) return
+    let last: ReturnType<typeof playUci> = null
+    for (const mv of redoStack.current) {
+      const m = playUci(chess.current, mv.uci)
+      if (!m) break
+      if (mv.color === userColor) tryMoves.current.push({ fenBefore: mv.fenBefore, uci: mv.uci, san: mv.san })
+      last = m
+    }
+    redoStack.current = []
+    userMoves.current = tryMoves.current.length
+    setHoldDone(userMoves.current)
+    if (last) {
+      playMoveSound(last)
+      setLastMove([last.from, last.to])
+    }
+    setFen(chess.current.fen())
+    syncStacks()
+    // an undo taken while the engine was still thinking leaves the engine to move after the
+    // replay — its answer was never recorded, so it must actually move now
+    if (chess.current.turn() !== userColor && !chess.current.isGameOver()) void engineReply(round.current)
+  }, [userColor, syncStacks, engineReply])
 
   const hint = useCallback(() => {
     if (phaseRef.current !== 'playing') return
@@ -328,5 +463,25 @@ export function useEndgameDrill(pattern: EndgamePattern): EndgameDrill {
       .catch(() => undefined)
   }, [])
 
-  return { phase, fen, lastMove, highlights, userColor, elo, score, pops, holdDone, cardNo, failureWhy, onMove, retry, hint }
+  return {
+    phase,
+    fen,
+    lastMove,
+    highlights,
+    userColor,
+    elo,
+    score,
+    pops,
+    holdDone,
+    cardNo,
+    failureWhy,
+    onMove,
+    retry,
+    redoPosition,
+    undo,
+    redo,
+    canUndo: stacks.canUndo,
+    canRedo: stacks.canRedo,
+    hint,
+  }
 }

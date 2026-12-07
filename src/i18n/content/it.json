@@ -61,13 +61,6 @@
         "Muovi l'alfiere per scoprire lo scacco della torre e vincere la donna."
       ]
     },
-    "kq-vs-k": {
-      "title": "Re e donna contro re",
-      "intro": "Usa la donna per chiudere il re avversario in uno spazio sempre più piccolo, avvicina il tuo re e dai matto sul bordo. Attento allo stallo.",
-      "steps": [
-        "Dai scacco matto al re nero."
-      ]
-    },
     "kr-vs-k": {
       "title": "Re e torre contro re",
       "intro": "La torre taglia il re traversa dopo traversa. Metti il tuo re in opposizione e dai scacco con la torre per spingerlo verso il bordo.",
@@ -124,6 +117,19 @@
       "steps": [
         "Giochi con il Nero. Porta la torre sulla tua terza traversa (la sesta) così il re bianco non può avanzare.",
         "Il pedone è avanzato. Ora porta la torre in prima traversa: da lì darai scacco da dietro e il re bianco non avrà riparo."
+      ]
+    },
+    "kq-vs-k": {
+      "title": "Re e donna contro re",
+      "intro": "Il metodo della scatola: la donna costruisce un muro, lo restringe senza dare scacco, il tuo re si avvicina solo quando la scatola è piccola — e attento allo stallo nell'angolo. Prima lo impari passo dopo passo, poi lo esegui contro il motore.",
+      "steps": [
+        "La donna è un muro, non una macchina di scacchi. Non dare scacco — taglialo fuori! Trova la mossa che intrappola il re — non attraverserà mai più la sesta traversa. (Dare scacco con Qe4+ o Qd5+ sembra attivo, ma il re la cattura e basta.)",
+        "Ora restringi la scatola — di nuovo senza scacco. La donna scivola verso il centro e stringe le pareti. Dare scacco qui (Qd6+) è più lento: uno scacco spinge solo il re, un muro lo intrappola.",
+        "La scatola è piccola ora e la donna non può più restringerla da sola. Tocca al tuo re: cammina verso la lotta, due passi di fila. La donna non può dare matto da sola — ha bisogno del suo re.",
+        "La donna danza a una mossa di cavallo dal re nemico: abbastanza vicina per stringere, abbastanza lontana per non essere catturata né fare stallo. Restringi la scatola ancora una volta.",
+        "Attenzione! Il re è quasi in angolo. Qf5 sembra naturale — ma non gli lascia case né scacco: stallo, patta. Invece, porta avanti il tuo re. La donna aspetta a distanza finché arriva il tuo re.",
+        "Il re nemico è sul bordo e il tuo re gli è di fronte. Finiscilo.",
+        "Ora da solo: intrappolalo, restringi, porta il re e dai matto. Niente scacchi inutili — ogni scacco che non restringe la scatola è tempo perso."
       ]
     }
   },

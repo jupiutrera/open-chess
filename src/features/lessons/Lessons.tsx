@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { CheckCircle, CaretRight } from '@phosphor-icons/react'
+import { CheckCircle, CaretRight, Star } from '@phosphor-icons/react'
 import { PageHeader, Panel } from '../../ui/kit'
 import { CATEGORIES, LESSONS } from './lessonData'
 import { db } from '../../db/db'
@@ -15,6 +15,7 @@ export default function Lessons() {
   const lang = useSettings((s) => s.lang)
   const progress = useLiveQuery(() => db.lessonProgress.filter((p) => !p.deleted).toArray(), [])
   const done = new Set(progress?.filter((p) => p.completed).map((p) => p.lessonId))
+  const starsOf = new Map(progress?.map((p) => [p.lessonId, p.stars ?? 0]))
   const total = LESSONS.length
   const completed = LESSONS.filter((l) => done.has(l.id)).length
   const next = LESSONS.find((l) => !done.has(l.id))
@@ -53,7 +54,15 @@ export default function Lessons() {
                     <div className="font-bold">{localize(l.title, lang, `lessons.${l.id}.title`)}</div>
                     <div className="truncate text-sm text-fg-3">{localize(l.intro, lang, `lessons.${l.id}.intro`)}</div>
                   </div>
-                  <span className="tabular text-xs text-fg-3">{l.steps.length}</span>
+                  {done.has(l.id) && (starsOf.get(l.id) ?? 0) > 0 ? (
+                    <span className="flex shrink-0 items-center gap-0.5" aria-label={t('lessons.stars', { count: starsOf.get(l.id) })}>
+                      {[1, 2, 3].map((i) => (
+                        <Star key={i} size={14} weight={i <= (starsOf.get(l.id) ?? 0) ? 'fill' : 'bold'} className={i <= (starsOf.get(l.id) ?? 0) ? 'text-warn' : 'text-fg-3 opacity-40'} />
+                      ))}
+                    </span>
+                  ) : (
+                    <span className="tabular text-xs text-fg-3">{l.steps.length}</span>
+                  )}
                   <CaretRight size={18} className="text-fg-3" />
                 </Link>
               ))}

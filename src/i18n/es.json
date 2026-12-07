@@ -63,7 +63,8 @@
     "errorBody": "Esta pantalla ha fallado. Recargar suele arreglarlo; tus partidas y tu progreso están guardados.",
     "reload": "Recargar",
     "level": "Nivel {{level}}",
-    "levelUp": "¡Subes de nivel! Nivel {{level}}"
+    "levelUp": "¡Subes de nivel! Nivel {{level}}",
+    "redo": "Rehacer"
   },
   "home": {
     "greeting": "¿Qué entrenamos hoy?",
@@ -643,7 +644,8 @@
       "holdProgress": "{{done}} de {{total}} jugadas aguantadas",
       "strength": "Motor {{elo}}",
       "notFound": "Patrón de final no encontrado",
-      "backToHub": "Todos los finales"
+      "backToHub": "Todos los finales",
+      "redoPosition": "Repetir esta posición"
     },
     "patterns": {
       "kqk": {
@@ -785,7 +787,12 @@
       "tactics": "Táctica",
       "endgames": "Finales",
       "strategy": "Estrategia"
-    }
+    },
+    "undo": "Deshacer",
+    "redo": "Rehacer",
+    "stars_one": "{{count}} estrella",
+    "stars_other": "{{count}} estrellas",
+    "drillNow": "Ahora entrénalo"
   },
   "analysis": {
     "title": "Tablero de análisis",

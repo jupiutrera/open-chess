@@ -1,7 +1,7 @@
 import { useMemo } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { Crown, Fire, Lightning, ArrowCounterClockwise, ArrowLeft } from '@phosphor-icons/react'
+import { Crown, Fire, Lightning, ArrowCounterClockwise, ArrowLeft, ArrowUUpLeft, ArrowUUpRight, Repeat } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel } from '../../ui/kit'
@@ -13,6 +13,7 @@ import { useEndgameDrill, type XpPop } from './useEndgameDrill'
 import { endgameRowId } from './schedule'
 import { LevelChip } from '../LevelChip'
 import { describeWhy } from '../review/Coach'
+import { useUndoRedoInput } from '../../ui/useUndoRedoInput'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../../db/db'
 
@@ -40,6 +41,8 @@ export default function EndgameTrainer() {
 function Trainer({ pattern }: { pattern: EndgamePattern }) {
   const { t, i18n } = useTranslation()
   const drill = useEndgameDrill(pattern)
+  // cmd/ctrl+z + swipe-left take back, shift or swipe-right replay — wired deep in the training surface
+  useUndoRedoInput(drill.undo, drill.redo)
   // priming the technique helps before the very first attempt; afterwards it is noise —
   // the steps come back exactly when they are needed: at a failure
   const row = useLiveQuery(() => db.endgames.get(endgameRowId(pattern.id, drill.userColor)), [pattern.id, drill.userColor])
@@ -125,6 +128,20 @@ function Trainer({ pattern }: { pattern: EndgamePattern }) {
             </div>
 
             <ActionGrid>
+              {drill.phase === 'failed' ? (
+                <button className="btn btn-primary col-span-2" onClick={drill.redoPosition} data-testid="redo-position">
+                  <Repeat size={20} weight="bold" /> {t('endgames.session.redoPosition')}
+                </button>
+              ) : (
+                <>
+                  <button className="btn" onClick={drill.undo} disabled={!drill.canUndo} aria-label={t('common.undo')} title={t('common.undo')} data-testid="undo">
+                    <ArrowUUpLeft size={18} weight="bold" /> {t('common.undo')}
+                  </button>
+                  <button className="btn" onClick={drill.redo} disabled={!drill.canRedo} aria-label={t('common.redo')} title={t('common.redo')} data-testid="redo">
+                    <ArrowUUpRight size={18} weight="bold" /> {t('common.redo')}
+                  </button>
+                </>
+              )}
               <HintButton onClick={drill.hint} disabled={drill.phase !== 'playing'} />
               <button className="btn" onClick={drill.retry}>
                 <ArrowCounterClockwise size={20} weight="bold" /> {t('endgames.session.retryFresh')}

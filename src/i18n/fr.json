@@ -63,7 +63,8 @@
     "errorBody": "Cet écran a rencontré une erreur. Recharger règle généralement le problème ; vos parties et votre progression sont enregistrées.",
     "reload": "Recharger",
     "level": "Niveau {{level}}",
-    "levelUp": "Niveau supérieur ! Niveau {{level}}"
+    "levelUp": "Niveau supérieur ! Niveau {{level}}",
+    "redo": "Rétablir"
   },
   "home": {
     "greeting": "On s’entraîne à quoi aujourd’hui ?",
@@ -643,7 +644,8 @@
       "holdProgress": "{{done}} coups sur {{total}} tenus",
       "strength": "Moteur {{elo}}",
       "notFound": "Motif de finale introuvable",
-      "backToHub": "Toutes les finales"
+      "backToHub": "Toutes les finales",
+      "redoPosition": "Rejouer cette position"
     },
     "patterns": {
       "kqk": {
@@ -785,7 +787,12 @@
       "tactics": "Tactique",
       "endgames": "Finales",
       "strategy": "Stratégie"
-    }
+    },
+    "undo": "Annuler",
+    "redo": "Rétablir",
+    "stars_one": "{{count}} étoile",
+    "stars_other": "{{count}} étoiles",
+    "drillNow": "Entraînez-le"
   },
   "analysis": {
     "title": "Échiquier d’analyse",

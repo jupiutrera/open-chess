@@ -159,6 +159,13 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
           step.current++
           setHighlights(undefined)
           sync()
+          // a line may end on the scripted reply (teaching sequences show the answer to the
+          // answer) — waiting for another solver move that never comes would hang the step
+          if (step.current >= puzzle.moves.length) {
+            if (!failed || optsRef.current.chimeAfterMiss !== false) play('correct')
+            finish(!failed)
+            return
+          }
           setStatus('playing')
         }, REPLY_DELAY)
       }
