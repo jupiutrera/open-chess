@@ -1,7 +1,8 @@
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
-import { DownloadSimple, ArrowsClockwise, FilmStrip, GraduationCap } from '@phosphor-icons/react'
+import { DownloadSimple, ArrowsClockwise, FilmStrip, BookOpen, GraduationCap } from '@phosphor-icons/react'
 import type { EndgameHandoff } from './endgameHandoff'
+import type { RepertoireReport } from './repertoireCheck'
 import { QualityIcon } from '../../board/QualityIcon'
 import type { GameRow } from '../../db/db'
 import { fmtDecimal } from '../../i18n/format'
@@ -27,6 +28,7 @@ export function Summary({
   onSelect,
   keyMoments,
   endgameHandoffs = [],
+  repertoire = null,
   startFen,
   onExport,
   onReanalyze,
@@ -34,6 +36,7 @@ export function Summary({
 }: {
   keyMoments: MoveReview[]
   endgameHandoffs?: EndgameHandoff[]
+  repertoire?: RepertoireReport | null
   startFen: string
   onExport: () => void
   onReanalyze: () => void
@@ -155,6 +158,33 @@ export function Summary({
                     {t(`review.q.${m.quality}`)}
                   </span>
                 </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {repertoire && userColor && (
+        <div className="mt-4 border-t border-line pt-3">
+          <h2 className="mb-1.5 text-sm font-bold text-fg-3">{t('review.repTitle')}</h2>
+          {repertoire.streak > 0 && (
+            <p className="mb-1 text-sm text-fg-2">
+              {t('review.repFollowed', { count: repertoire.streak })}
+              {repertoire.deviations.length === 0 && <span className="text-accent"> — {t('review.repPerfect')}</span>}
+            </p>
+          )}
+          <ul className="grid gap-1">
+            {repertoire.deviations.slice(0, 2).map((d) => (
+              <li key={d.ply}>
+                <Link
+                  to={`/openings/trainer/${userColor}`}
+                  className="flex w-full items-center gap-2 rounded-md border border-accent/40 bg-accent/10 px-3 py-2 text-left font-semibold text-accent hover:bg-accent/20"
+                >
+                  <BookOpen size={20} weight="bold" className="shrink-0" />
+                  <span className="min-w-0 flex-1 truncate text-sm">
+                    {t('review.repDeviated', { played: d.san, trained: d.trained.join(' / ') })}
+                  </span>
+                  <span className="shrink-0 text-sm font-normal text-fg-2">{t('review.repDrill')}</span>
+                </Link>
               </li>
             ))}
           </ul>

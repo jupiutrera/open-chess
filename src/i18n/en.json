@@ -337,7 +337,13 @@
     "etaSeconds_one": "About {{count}} second left",
     "etaSeconds_other": "About {{count}} seconds left",
     "etaMinutes_one": "About {{count}} minute left",
-    "etaMinutes_other": "About {{count}} minutes left"
+    "etaMinutes_other": "About {{count}} minutes left",
+    "repTitle": "Your repertoire",
+    "repFollowed_one": "You followed your preparation for {{count}} move",
+    "repFollowed_other": "You followed your preparation for {{count}} moves",
+    "repPerfect": "every trained position answered in book — the preparation held",
+    "repDeviated": "{{played}} left your preparation here — you train {{trained}}",
+    "repDrill": "Drill it"
   },
   "puzzles": {
     "title": "Puzzles",

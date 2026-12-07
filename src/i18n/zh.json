@@ -337,7 +337,13 @@
     "etaSeconds_one": "大约还剩 {{count}} 秒",
     "etaSeconds_other": "大约还剩 {{count}} 秒",
     "etaMinutes_one": "大约还剩 {{count}} 分钟",
-    "etaMinutes_other": "大约还剩 {{count}} 分钟"
+    "etaMinutes_other": "大约还剩 {{count}} 分钟",
+    "repTitle": "你的开局库",
+    "repFollowed_one": "你按准备走了 {{count}} 步",
+    "repFollowed_other": "你按准备走了 {{count}} 步",
+    "repPerfect": "所有训练过的局面都按谱应对——准备经受住了考验",
+    "repDeviated": "{{played}} 在此偏离了你的准备——你训练的是 {{trained}}",
+    "repDrill": "去训练"
   },
   "puzzles": {
     "title": "谜题",

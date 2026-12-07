@@ -337,7 +337,13 @@
     "etaSeconds_one": "Pozostało około {{count}} s",
     "etaSeconds_other": "Pozostało około {{count}} s",
     "etaMinutes_one": "Pozostało około {{count}} min",
-    "etaMinutes_other": "Pozostało około {{count}} min"
+    "etaMinutes_other": "Pozostało około {{count}} min",
+    "repTitle": "Twój repertuar",
+    "repFollowed_one": "Stosowałeś się do przygotowania przez {{count}} ruch",
+    "repFollowed_other": "Stosowałeś się do przygotowania przez {{count}} ruchy",
+    "repPerfect": "każda trenowana pozycja zagrana zgodnie z przygotowaniem — wytrzymało",
+    "repDeviated": "{{played}} opuściło twoje przygotowanie — trenujesz {{trained}}",
+    "repDrill": "Trenuj"
   },
   "puzzles": {
     "title": "Zadania",

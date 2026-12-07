@@ -337,7 +337,13 @@
     "etaSeconds_one": "Environ {{count}} seconde restante",
     "etaSeconds_other": "Environ {{count}} secondes restantes",
     "etaMinutes_one": "Environ {{count}} minute restante",
-    "etaMinutes_other": "Environ {{count}} minutes restantes"
+    "etaMinutes_other": "Environ {{count}} minutes restantes",
+    "repTitle": "Votre répertoire",
+    "repFollowed_one": "Vous avez suivi votre préparation pendant {{count}} coup",
+    "repFollowed_other": "Vous avez suivi votre préparation pendant {{count}} coups",
+    "repPerfect": "toutes les positions entraînées jouées selon la préparation — elle a tenu",
+    "repDeviated": "{{played}} a quitté votre préparation ici — vous travaillez {{trained}}",
+    "repDrill": "Travailler"
   },
   "puzzles": {
     "title": "Problèmes",

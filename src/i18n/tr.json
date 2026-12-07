@@ -337,7 +337,13 @@
     "etaSeconds_one": "Yaklaşık {{count}} saniye kaldı",
     "etaSeconds_other": "Yaklaşık {{count}} saniye kaldı",
     "etaMinutes_one": "Yaklaşık {{count}} dakika kaldı",
-    "etaMinutes_other": "Yaklaşık {{count}} dakika kaldı"
+    "etaMinutes_other": "Yaklaşık {{count}} dakika kaldı",
+    "repTitle": "Repertuvarın",
+    "repFollowed_one": "{{count}} hamle boyunca hazırlığını izledin",
+    "repFollowed_other": "{{count}} hamle boyunca hazırlığını izledin",
+    "repPerfect": "her çalışılmış pozisyon hazırlığa uygun oynandı — hazırlık tuttu",
+    "repDeviated": "{{played}} hazırlığın dışına çıktı — çalıştığın hamle {{trained}}",
+    "repDrill": "Çalış"
   },
   "puzzles": {
     "title": "Bulmacalar",

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useId, useMemo, useReducer, useRef, useState } from 'react'
 import { Link, Navigate, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import { useLiveQuery } from 'dexie-react-hooks'
 import { Chess } from 'chess.js'
 import { CaretLeft, CaretRight, ArrowsDownUp, ChartLineUp, MagnifyingGlass, DotsThreeVertical } from '@phosphor-icons/react'
 import { VideoExport, canExportVideo } from './video/VideoExport'
@@ -14,6 +15,7 @@ import { EvalBar, EvalStrip } from '../../board/EvalBar'
 import { uciArrow } from '../../board/shapes'
 import { EvalGraph } from './EvalGraph'
 import { analyzeGame, getGame, parseGame } from './analyze'
+import { repertoireReport } from './repertoireCheck'
 import { BAD_QUALITIES, KEY_QUALITIES, isBestLike, repetitionDraws, retryAccepted, terminalScore, type MoveReview } from './classify'
 import { capturedPieces, moveNumbering, playUci, uciOf } from '../../chess/util'
 import { playMoveSound, play } from '../../chess/sounds'
@@ -125,6 +127,7 @@ export default function Review() {
   }, [game, depth])
 
   const parsed = useMemo(() => (game && !game.variant ? parseGame(game.pgn) : null), [game])
+  const repReport = useLiveQuery(() => (parsed && game?.userColor ? repertoireReport(parsed, game.userColor) : null), [parsed, game?.userColor])
   const sans = useMemo(() => parsed?.moves.map((m) => m.san) ?? [], [parsed])
   const qualities = useMemo(() => game?.review?.moves.map((m) => m.quality), [game?.review])
   const review = game?.review
@@ -458,6 +461,7 @@ export default function Review() {
               onSelect={goto}
               keyMoments={keyMoments}
               endgameHandoffs={endgameHandoffList}
+              repertoire={repReport}
               startFen={parsed.startFen}
               onExport={exportPgn}
               onReanalyze={reanalyze}

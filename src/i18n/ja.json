@@ -337,7 +337,13 @@
     "etaSeconds_one": "残り約 {{count}} 秒",
     "etaSeconds_other": "残り約 {{count}} 秒",
     "etaMinutes_one": "残り約 {{count}} 分",
-    "etaMinutes_other": "残り約 {{count}} 分"
+    "etaMinutes_other": "残り約 {{count}} 分",
+    "repTitle": "あなたのレパートリー",
+    "repFollowed_one": "{{count}} 手の間準備通りに指しました",
+    "repFollowed_other": "{{count}} 手の間準備通りに指しました",
+    "repPerfect": "すべての学習済みポジションで準備通り——準備が活きました",
+    "repDeviated": "ここで {{played}} は準備から外れました——学習しているのは {{trained}} です",
+    "repDrill": "ドリルする"
   },
   "puzzles": {
     "title": "パズル",
