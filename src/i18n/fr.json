@@ -598,7 +598,11 @@
       "opponentTitle": "Ce qu’ils vont tenter",
       "mistakesTitle": "Erreurs typiques",
       "signatureTitle": "La position caractéristique"
-    }
+    },
+    "suggestTitle": "De vos parties",
+    "suggestBlurb": "Des lignes que vous jouez déjà par habitude — rendez-les délibérées.",
+    "suggestGames_one": "{{count}} partie",
+    "suggestGames_other": "{{count}} parties"
   },
   "endgames": {
     "title": "Finales",

@@ -598,7 +598,11 @@
       "opponentTitle": "Co będą próbować",
       "mistakesTitle": "Typowe błędy",
       "signatureTitle": "Pozycja charakterystyczna"
-    }
+    },
+    "suggestTitle": "Z twoich partii",
+    "suggestBlurb": "Linie, które już grasz z przyzwyczajenia — uczyń je świadomymi.",
+    "suggestGames_one": "{{count}} partia",
+    "suggestGames_other": "{{count}} partie"
   },
   "endgames": {
     "title": "Końcówki",

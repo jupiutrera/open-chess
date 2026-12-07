@@ -598,7 +598,11 @@
       "opponentTitle": "What they will try",
       "mistakesTitle": "Typical mistakes",
       "signatureTitle": "The signature position"
-    }
+    },
+    "suggestTitle": "From your games",
+    "suggestBlurb": "Lines you already play by habit — make them deliberate.",
+    "suggestGames_one": "{{count}} game",
+    "suggestGames_other": "{{count}} games"
   },
   "endgames": {
     "title": "Endgames",

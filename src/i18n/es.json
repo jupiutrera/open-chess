@@ -598,7 +598,11 @@
       "opponentTitle": "Lo que intentarán",
       "mistakesTitle": "Errores típicos",
       "signatureTitle": "La posición característica"
-    }
+    },
+    "suggestTitle": "De tus partidas",
+    "suggestBlurb": "Líneas que ya juegas por costumbre — hazlas deliberadas.",
+    "suggestGames_one": "{{count}} partida",
+    "suggestGames_other": "{{count}} partidas"
   },
   "endgames": {
     "title": "Finales",

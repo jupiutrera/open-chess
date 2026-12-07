@@ -598,7 +598,11 @@
       "opponentTitle": "Rakibin deneyecekleri",
       "mistakesTitle": "Tipik hatalar",
       "signatureTitle": "Karakteristik pozisyon"
-    }
+    },
+    "suggestTitle": "Oyunlarından",
+    "suggestBlurb": "Zaten alışkanlıkla oynadığın hatlar — bilinçli hale getir.",
+    "suggestGames_one": "{{count}} oyun",
+    "suggestGames_other": "{{count}} oyun"
   },
   "endgames": {
     "title": "Oyunsonları",

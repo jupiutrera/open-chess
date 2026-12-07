@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { useLiveQuery } from 'dexie-react-hooks'
 import { useTranslation } from 'react-i18next'
 import { BookOpen, DownloadSimple, Plus } from '@phosphor-icons/react'
 import { Chess } from 'chess.js'
@@ -10,6 +11,10 @@ import { packTheory } from './theory'
 import { localize, localizeList } from '../../i18n/content'
 import type { Lang } from '../../settings'
 import { importPgn } from './pgnImport'
+import { suggestLines, type GameLineInput } from './suggestLines'
+import { addLine } from './repertoire'
+import { parseGame } from '../review/analyze'
+import { db } from '../../db/db'
 
 /** The zero-setup onboarding: one tap installs a curated repertoire and the drill has content. */
 export function StarterPacks({ onInstalled }: { onInstalled?: () => void }) {
@@ -176,5 +181,76 @@ export function ImportPgnSheet({ open, onClose, onDone }: { open: boolean; onClo
         <DownloadSimple size={18} weight="bold" /> {busy ? '…' : t('openings.import.go')}
       </button>
     </Sheet>
+  )
+}
+
+/**
+ * Repertoire suggestions mined from the user's own games: sequences at least three games share,
+ * still untrained. One tap makes the habit deliberate — the easiest yes in the whole hub, because
+ * the line is already theirs.
+ */
+export function SuggestedLines({ onAdded }: { onAdded?: () => void }) {
+  const { t } = useTranslation()
+  const [busy, setBusy] = useState<string | null>(null)
+  const [dismissed, setDismissed] = useState<Set<string>>(new Set())
+
+  const suggestions = useLiveQuery(async () => {
+    const rows = await db.games.toArray()
+    const games: GameLineInput[] = []
+    for (const row of rows) {
+      if (row.deleted || row.variant || !row.userColor) continue
+      try {
+        const parsed = parseGame(row.pgn)
+        // standard-start games only: a scan over chess960 or setup positions teaches nothing reusable
+        if (parsed.startFen !== 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1') continue
+        games.push({ sans: parsed.moves.map((m) => m.san), color: row.userColor })
+      } catch {
+        // a pgn that does not parse is skipped, never fatal — the same mercy the review queue shows
+      }
+    }
+    if (games.length < 3) return []
+    const trained = (await db.repertoire.toArray()).filter((r) => !r.deleted && !r.inactive)
+    return suggestLines(games, trained)
+  }, [])
+
+  const visible = useMemo(
+    () => (suggestions ?? []).filter((sg) => !dismissed.has(sg.sans.join(' ') + sg.color)),
+    [suggestions, dismissed],
+  )
+  if (!visible.length) return null
+
+  const add = async (sg: (typeof visible)[number]) => {
+    const key = sg.sans.join(' ') + sg.color
+    setBusy(key)
+    try {
+      const added = await addLine(sg.sans, sg.color)
+      toast(t('openings.packs.added', { count: added }))
+      // whether or not cards were new, the suggestion has served its purpose here
+      setDismissed((d) => new Set(d).add(key))
+      onAdded?.()
+    } finally {
+      setBusy(null)
+    }
+  }
+
+  return (
+    <div className="mt-4">
+      <h2 className="mb-1 text-sm font-extrabold uppercase tracking-wide text-fg-3">{t('openings.suggestTitle')}</h2>
+      <p className="mb-3 text-sm text-fg-2">{t('openings.suggestBlurb')}</p>
+      <ul className="grid gap-2">
+        {visible.map((sg) => (
+          <li key={sg.sans.join(' ') + sg.color} className="flex items-center gap-3 rounded-lg bg-panel-2 p-3">
+            <PieceIcon piece="p" color={sg.color} size={30} />
+            <div className="min-w-0 flex-1">
+              <div className="truncate font-bold">{sg.sans.slice(0, 7).join(' ')}{sg.sans.length > 7 ? '…' : ''}</div>
+              <div className="text-sm text-fg-3 tabular">{t('openings.suggestGames', { count: sg.games })}</div>
+            </div>
+            <button className="btn btn-primary" disabled={busy !== null} onClick={() => void add(sg)}>
+              <Plus size={16} weight="bold" /> {busy === sg.sans.join(' ') + sg.color ? '…' : t('openings.packs.add')}
+            </button>
+          </li>
+        ))}
+      </ul>
+    </div>
   )
 }

@@ -13,7 +13,7 @@ import { Panel, Segmented, Sheet, Skeleton, focusPageHeading, toast, useOnline }
 import { latestOpening, namedContinuations, searchOpenings, type Opening } from './openingsData'
 import { ExplorerError, cachedExplorer, fetchExplorer, type ExplorerDb, type ExplorerErrorKind, type ExplorerResult } from './explorerApi'
 import { addLine, removeLine, setLineActive } from './repertoire'
-import { StarterPacks, ImportPgnSheet } from './RepertoireContent'
+import { StarterPacks, SuggestedLines, ImportPgnSheet } from './RepertoireContent'
 import { lineMastery, weaknessOf } from './repertoireStats'
 import { buildTree } from './drill'
 import { measureCoverage } from './coverage'
@@ -501,6 +501,7 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
         </ul>
       )}
       <StarterPacks />
+      <SuggestedLines />
       <ImportPgnSheet open={importOpen} onClose={() => setImportOpen(false)} />
     </div>
   )

@@ -598,7 +598,11 @@
       "opponentTitle": "相手の狙い",
       "mistakesTitle": "典型的なミス",
       "signatureTitle": "代表的なポジション"
-    }
+    },
+    "suggestTitle": "あなたの対局から",
+    "suggestBlurb": "すでに癖として指しているライン——意識的な準備に変えましょう。",
+    "suggestGames_one": "{{count}} 局",
+    "suggestGames_other": "{{count}} 局"
   },
   "endgames": {
     "title": "エンドゲーム",

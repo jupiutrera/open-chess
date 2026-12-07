@@ -598,7 +598,11 @@
       "opponentTitle": "对手的企图",
       "mistakesTitle": "典型错误",
       "signatureTitle": "标志性局面"
-    }
+    },
+    "suggestTitle": "来自你的对局",
+    "suggestBlurb": "你已经习惯性下出的开局——让它们成为有意识的准备。",
+    "suggestGames_one": "{{count}} 局",
+    "suggestGames_other": "{{count}} 局"
   },
   "endgames": {
     "title": "残局",
