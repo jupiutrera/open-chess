@@ -6,7 +6,8 @@ import { Timer, Infinity as InfinityIcon, CaretRight, CheckCircle, XCircle, Fire
 import { AppIcon } from '../../ui/AppIcon'
 import { LinkCard, PageHeader, Panel, SkeletonText } from '../../ui/kit'
 import { db, kvGet, type PuzzleAttemptRow } from '../../db/db'
-import { getPuzzleRating, solvedRun, THEME_GROUPS } from './puzzlesData'
+import { getPuzzleRating, solvedRun } from './puzzlesData'
+import { CurriculumGrid, MoreThemes } from './CurriculumGrid'
 import { forToday, mistakePuzzles } from './mistakes'
 import { useSettings } from '../../settings'
 
@@ -205,28 +206,9 @@ export default function PuzzlesHub() {
           </Panel>
         )}
 
-        <Panel className="p-5">
-          <h2 className="mb-4 text-lg font-bold">{t('puzzles.themes')}</h2>
-          <div className="grid gap-5">
-            {THEME_GROUPS.map((g) => (
-              <div key={g.id}>
-                <h3 className="mb-2 text-ui font-bold text-fg-2">{t(`puzzles.group.${g.id}`)}</h3>
-                <ul className="flex flex-wrap gap-2">
-                  {g.themes.map((th) => (
-                    <li key={th}>
-                      <Link
-                        to={`/puzzles/rated?theme=${th}`}
-                        className="inline-flex min-h-11 items-center rounded-ui bg-panel-2 px-3 text-ui font-semibold text-fg-2 hover:bg-raise hover:text-fg"
-                      >
-                        {t(`themes.${th}`, th)}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </Panel>
+        <CurriculumGrid />
+
+        <MoreThemes />
       </div>
     </div>
   )

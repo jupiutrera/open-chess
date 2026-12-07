@@ -6,6 +6,7 @@ import { BoardLayout } from '../../board/BoardLayout'
 import { Panel, Skeleton } from '../../ui/kit'
 import { dailyPuzzle, getPuzzleRating, nextPuzzle, noPuzzleReason, recordAttempt, themeList, triedIn, type NoPuzzleReason, type Puzzle } from './puzzlesData'
 import { usePuzzle } from './usePuzzle'
+import { loadThemeProgress } from './curriculum'
 import { PuzzleStatus } from './TrainerStatus'
 import { AnalyzeButton, PuzzleActions, PuzzleBoard } from './PuzzleBoard'
 
@@ -23,6 +24,19 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
   const [seenOk, setSeenOk] = useState<string | null>(null)
   const includeSeen = seenOk === (theme ?? '')
   const setIncludeSeen = () => setSeenOk(theme ?? '')
+
+  // counted sessions for themed training: five puzzles is the pre-sized commitment,
+  // then a soft stop — continuing starts a fresh session, never a wall
+  const SESSION_SIZE = 5
+  const [session, setSession] = useState({ total: 0, solved: 0 })
+  const [levelUp, setLevelUp] = useState<number | null>(null)
+  const levelBefore = useRef<number | null>(null)
+  useEffect(() => {
+    levelBefore.current = null
+    setSession({ total: 0, solved: 0 })
+    setLevelUp(null)
+    if (theme) void loadThemeProgress().then((m) => (levelBefore.current = m.get(theme)?.level ?? 0))
+  }, [theme])
 
   // the attempt guard: one result per puzzle shown (a puzzle served twice in a row is a new attempt)
   const recorded = useRef<string | null>(null)
@@ -66,6 +80,16 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
       if (after !== undefined) {
         setDelta(after - before)
         setRating(after)
+      }
+      if (theme) {
+        setSession((ses) => ({ total: ses.total + 1, solved: ses.solved + (solved ? 1 : 0) }))
+        if (solved) {
+          const levelNow = (await loadThemeProgress()).get(theme)?.level ?? 0
+          if (levelBefore.current !== null && levelNow > levelBefore.current) {
+            setLevelUp(levelNow)
+            levelBefore.current = levelNow
+          }
+        }
       }
     },
   })
@@ -134,9 +158,32 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
             </p>
           )}
 
-          <PuzzleActions pz={pz} onNext={daily ? undefined : () => void load()} onRetry={retry}>
-            <AnalyzeButton puzzle={puzzle} />
-          </PuzzleActions>
+          {theme && done && session.total > 0 && session.total % SESSION_SIZE === 0 ? (
+            <div className="pop border-t border-line p-4">
+              <div className="text-ui font-extrabold">{t('puzzles.sessionDone')}</div>
+              <div className="tabular mt-1 text-sm text-fg-2">{t('puzzles.sessionStats', { solved: session.solved, total: session.total })}</div>
+              {levelUp !== null && <div className="pop mt-1 text-sm font-bold text-accent">{t('puzzles.levelUp', { level: levelUp })}</div>}
+              <div className="mt-3 flex flex-wrap gap-2">
+                <button
+                  className="btn btn-primary"
+                  onClick={() => {
+                    setSession({ total: 0, solved: 0 })
+                    setLevelUp(null)
+                    void load()
+                  }}
+                >
+                  {t('puzzles.keepGoing')}
+                </button>
+                <button className="btn" onClick={() => nav('/puzzles')}>
+                  {t('puzzles.backToPath')}
+                </button>
+              </div>
+            </div>
+          ) : (
+            <PuzzleActions pz={pz} onNext={daily ? undefined : () => void load()} onRetry={retry}>
+              <AnalyzeButton puzzle={puzzle} />
+            </PuzzleActions>
+          )}
         </Panel>
       }
     />
