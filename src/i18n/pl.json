@@ -734,7 +734,11 @@
         "idea": "Zwycięstwo, ale trudne: popchnij obrońcę w stronę krawędzi, poczekaj, aż wieża odejdzie od króla i zbierz widelec. Przede wszystkim cierpliwość – widelec przyjdzie.",
         "steps": "1. Hetman wygrywa — ale tylko przez zniszczenie osłony, jaką wieża daje swojemu królowi.\n2. Centralizuj: szachy i wiązania twojego hetmana zmniejszają liczbę pól, na których może stać wieża.\n3. Kluczowa idea to zugzwang — zmuś wieżę do odejścia od króla, a potem widelcem zaatakuj obie bierki.\n4. Przybliż swojego króla, by pomógł w polowaniu. To długa i precyzyjna praca; nawet arcymistrzowie zawodzili przy szachownicy."
       }
-    }
+    },
+    "path": "Ścieżka końcówek",
+    "lockedHint": "Zalicz poprzednie techniki, aby odblokować",
+    "startHere": "zacznij tutaj",
+    "eloFrom": "od ~{{elo}}"
   },
   "lessons": {
     "title": "Lekcje",

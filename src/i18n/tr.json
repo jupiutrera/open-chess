@@ -734,7 +734,11 @@
         "idea": "Kazandıran ama zorlu: Savunmacıyı kenara doğru itin, kalenin şahından uzaklaşmasını bekleyin ve çatalı hasat edin. Önce sabır; çatal gelecektir.",
         "steps": "1. Vezir kazanır; ama ancak kalenin şahına verdiği korumayı kırarak.\n2. Vezirinizi merkezileştirin: şah çekerek ve bağlayarak kalenin durabileceği kareleri daraltın.\n3. Anahtar fikir zugzwang'dir: kaleyi şahından uzaklaşmaya zorlayın, sonra şah ve kaleye çatal yapın.\n4. Avlanmaya yardım etmesi için şahınızı yaklaştırın. Bu uzun ve kesin bir iştir; büyükustalar bile tahta başında başarısız olmuştur."
       }
-    }
+    },
+    "path": "Oyun sonu yolu",
+    "lockedHint": "Açmak için önceki teknikleri geç",
+    "startHere": "buradan başla",
+    "eloFrom": "~{{elo}} itibaren"
   },
   "lessons": {
     "title": "Dersler",

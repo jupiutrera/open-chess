@@ -734,7 +734,11 @@
         "idea": "Gagnant mais délicat : poussez le défenseur vers le bord, attendez que la tour s'éloigne de son roi et récoltez la fourchette. La patience d'abord — la fourchette viendra.",
         "steps": "1. La dame gagne — mais seulement en brisant la défense de son roi par la tour.\n2. Centralise : les échecs et les clouages de ta dame réduisent les cases sur lesquelles la tour peut se placer.\n3. L'idée clé est le zugzwang — force la tour à s'éloigner de son roi, puis fais une fourchette contre les deux pièces.\n4. Approche ton roi pour aider à la chasse. C'est un travail long et précis ; même les grands maîtres y ont échoué sur l'échiquier."
       }
-    }
+    },
+    "path": "Le parcours de finales",
+    "lockedHint": "Réussissez les techniques précédentes pour l’ouvrir",
+    "startHere": "commencez ici",
+    "eloFrom": "dès ~{{elo}}"
   },
   "lessons": {
     "title": "Leçons",

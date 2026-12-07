@@ -734,7 +734,11 @@
         "idea": "Winning but tricky: push the defender toward the edge, wait for the rook to stray from its king, and harvest the fork. Patience first — the fork will come.",
         "steps": "1. The queen wins — but only by breaking the rook's defense of its king.\n2. Centralize: your queen's checks and pins shrink the squares the rook can sit on.\n3. The key idea is zugzwang — force the rook away from its king, then fork the two apart.\n4. Bring your king up to help hunt. It is long and precise work; even grandmasters have failed it over the board."
       }
-    }
+    },
+    "path": "The endgame path",
+    "lockedHint": "Pass the techniques before it to open",
+    "startHere": "start here",
+    "eloFrom": "from ~{{elo}}"
   },
   "lessons": {
     "title": "Lessons",

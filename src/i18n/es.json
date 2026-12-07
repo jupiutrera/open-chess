@@ -734,7 +734,11 @@
         "idea": "Ganador pero delicado: empuja al defensor hacia el borde, espera a que la torre se separe de su rey y cosecha el ataque doble. Paciencia primero — el doble llegará.",
         "steps": "1. La dama gana, pero solo rompiendo la protección que la torre da a su rey.\n2. Centraliza: los jaques y clavadas de tu dama reducen las casillas en las que la torre puede situarse.\n3. La idea clave es el zugzwang: obliga a la torre a separarse de su rey y luego ataca a rey y torre con una horquilla.\n4. Acerca tu rey para ayudar en la caza. Es un trabajo largo y preciso; incluso los grandes maestros han fallado sobre el tablero."
       }
-    }
+    },
+    "path": "La ruta de finales",
+    "lockedHint": "Supera las técnicas anteriores para abrirla",
+    "startHere": "empieza aquí",
+    "eloFrom": "desde ~{{elo}}"
   },
   "lessons": {
     "title": "Lecciones",
