@@ -1006,7 +1006,10 @@
     "source": "Source code on GitHub",
     "showToken": "Show token",
     "hideToken": "Hide token",
-    "backupSub": "Export your data to a file or restore a backup, on your profile"
+    "backupSub": "Export your data to a file or restore a backup, on your profile",
+    "opponentModel": "Drill opponents play like",
+    "bandMasters": "Masters",
+    "opponentModelHelp": "Masters needs no token and models best play. Rating bands imitate the opponents you actually face — they use the lichess explorer with your token."
   },
   "training": {
     "title": "Your weak spots",

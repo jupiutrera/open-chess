@@ -148,6 +148,25 @@ export default function SettingsPage() {
             <p className="text-sm text-fg-3">{t('settings.reviewDepthHelp')}</p>
           </div>
           <div>
+            <label htmlFor="opponent-band" className="font-semibold">
+              {t('settings.opponentModel')}
+            </label>
+            <select
+              id="opponent-band"
+              className="field mt-2 w-full"
+              value={s.opponentBand}
+              onChange={(e) => s.set({ opponentBand: e.target.value as typeof s.opponentBand })}
+            >
+              <option value="masters">{t('settings.bandMasters')}</option>
+              {['1200', '1400', '1600', '1800', '2000', '2200', '2500'].map((b) => (
+                <option key={b} value={b}>
+                  {b}
+                </option>
+              ))}
+            </select>
+            <p className="mt-1 text-sm text-fg-3">{t('settings.opponentModelHelp')}</p>
+          </div>
+          <div>
             <label htmlFor="lichess-token" className="font-semibold">
               {t('settings.lichessToken')}
             </label>

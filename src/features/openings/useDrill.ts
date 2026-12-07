@@ -60,6 +60,7 @@ function gradeFresh(card: RepertoireRow, quality: number): void {
 }
 
 export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target: number): DrillBoard {
+  const band = useSettings((s) => s.opponentBand)
   const tree: DrillTree | null = useMemo(() => (cards?.length ? buildTree(cards, color) : null), [cards, color])
   const [fen, setFen] = useState(START_FEN)
   const [lastMove, setLastMove] = useState<[string, string] | null>(null)
@@ -131,7 +132,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
     setPhase('opponent')
     later(() => {
       const key = epd(chess.current.fen())
-      const uci = chooseOpponent(tree?.oppMoves.get(key), bookMoves(key))
+      const uci = chooseOpponent(tree?.oppMoves.get(key), bookMoves(key, band))
       const fenBeforeOpp = chess.current.fen()
       const m = uci ? playUci(chess.current, uci) : null
       if (m && uci) setLastOpponent({ fenBefore: fenBeforeOpp, uci })
@@ -144,7 +145,7 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
       sync()
       userTurn()
     }, REPLY_DELAY)
-  }, [tree, later, sync, userTurn, finishWalk])
+  }, [tree, band, later, sync, userTurn, finishWalk])
 
   const startWalk = useCallback(() => {
     walkHadMiss.current = false
@@ -167,8 +168,8 @@ export function useDrill(cards: RepertoireRow[] | null, color: 'w' | 'b', target
   // prefetch the masters book for every opponent position once the tree is known
   useEffect(() => {
     if (!tree) return
-    void warmBook().then(() => prefetchBook([...tree.oppMoves.keys()].slice(0, 60)))
-  }, [tree])
+    void warmBook().then(() => prefetchBook([...tree.oppMoves.keys()].slice(0, 60), band))
+  }, [tree, band])
 
   // kick off the first walk
   useEffect(() => {

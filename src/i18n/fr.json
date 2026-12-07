@@ -1006,7 +1006,10 @@
     "source": "Code source sur GitHub",
     "showToken": "Afficher le jeton",
     "hideToken": "Masquer le jeton",
-    "backupSub": "Exporte tes données dans un fichier ou restaure une sauvegarde, sur ton profil"
+    "backupSub": "Exporte tes données dans un fichier ou restaure une sauvegarde, sur ton profil",
+    "opponentModel": "Les adversaires du drill jouent comme",
+    "bandMasters": "Maîtres",
+    "opponentModelHelp": "Maîtres ne demande pas de jeton et modélise le meilleur jeu. Les tranches imitent les adversaires que vous affrontez vraiment — via l’explorateur lichess avec votre jeton."
   },
   "training": {
     "title": "Vos points faibles",

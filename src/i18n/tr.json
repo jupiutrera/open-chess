@@ -1006,7 +1006,10 @@
     "source": "GitHub'da kaynak kodu",
     "showToken": "Jetonu göster",
     "hideToken": "Jetonu gizle",
-    "backupSub": "Profilinizde verilerinizi bir dosyaya aktarın veya bir yedeği geri yükleyin"
+    "backupSub": "Profilinizde verilerinizi bir dosyaya aktarın veya bir yedeği geri yükleyin",
+    "opponentModel": "Antrenman rakipleri şöyle oynar",
+    "bandMasters": "Ustalar",
+    "opponentModelHelp": "Ustalar token gerektirmez ve en iyi oyunu örnek alır. Rating dilimleri gerçekten karşılaştığın rakipleri taklit eder — tokenınla lichess explorer kullanır."
   },
   "training": {
     "title": "Zayıf noktalarınız",

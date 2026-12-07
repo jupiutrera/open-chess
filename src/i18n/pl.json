@@ -1006,7 +1006,10 @@
     "source": "Kod źródłowy na GitHubie",
     "showToken": "Pokaż token",
     "hideToken": "Ukryj token",
-    "backupSub": "Wyeksportuj dane do pliku lub przywróć kopię zapasową w swoim profilu"
+    "backupSub": "Wyeksportuj dane do pliku lub przywróć kopię zapasową w swoim profilu",
+    "opponentModel": "Przeciwnicy w treningu grają jak",
+    "bandMasters": "Arcymistrzowie",
+    "opponentModelHelp": "Arcymistrzowie nie wymagają tokenu i modelują najlepszą grę. Przedziały imitują przeciwników, z jakimi naprawdę grasz — używają eksplorera lichess z twoim tokenem."
   },
   "training": {
     "title": "Twoje słabe strony",

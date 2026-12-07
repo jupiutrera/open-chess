@@ -1006,7 +1006,10 @@
     "source": "Código fuente en GitHub",
     "showToken": "Mostrar token",
     "hideToken": "Ocultar token",
-    "backupSub": "Exporta tus datos a un archivo o restaura una copia, en tu perfil"
+    "backupSub": "Exporta tus datos a un archivo o restaura una copia, en tu perfil",
+    "opponentModel": "Los rivales del entrenamiento juegan como",
+    "bandMasters": "Maestros",
+    "opponentModelHelp": "Maestros no necesita token y modela el mejor juego. Las bandas de elo imitan a los rivales que realmente enfrentas — usan el explorador de lichess con tu token."
   },
   "training": {
     "title": "Tu talón de Aquiles",

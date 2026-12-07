@@ -1006,7 +1006,10 @@
     "source": "Codice sorgente su GitHub",
     "showToken": "Mostra token",
     "hideToken": "Nascondi token",
-    "backupSub": "Esporta i tuoi dati in un file o ripristina un backup, nel tuo profilo"
+    "backupSub": "Esporta i tuoi dati in un file o ripristina un backup, nel tuo profilo",
+    "opponentModel": "Gli avversari del drill giocano come",
+    "bandMasters": "Maestri",
+    "opponentModelHelp": "Maestri non richiede token e modella il gioco migliore. Le fasce imitano gli avversari che affronti davvero — usano l’explorer lichess con il tuo token."
   },
   "training": {
     "title": "I tuoi punti deboli",

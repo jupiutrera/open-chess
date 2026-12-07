@@ -63,6 +63,8 @@ export interface Settings {
   coachVoice: boolean
   /** opening sparring: bots steer the game into the user's repertoire lines */
   sparring: boolean
+  /** whose replies the openings drill imitates: masters, or lichess players of a rating band */
+  opponentBand: 'masters' | '1200' | '1400' | '1600' | '1800' | '2000' | '2200' | '2500'
   set: (patch: Partial<Omit<Settings, 'set'>>) => void
 }
 
@@ -73,6 +75,7 @@ const CHOICES: Partial<Record<keyof Settings, readonly string[]>> = {
   pieces: PIECE_SETS,
   soundSet: SOUND_SETS,
   coach: ['off', 'key', 'full'],
+  opponentBand: ['masters', '1200', '1400', '1600', '1800', '2000', '2200', '2500'],
 }
 
 export const useSettings = create<Settings>()(
@@ -96,6 +99,7 @@ export const useSettings = create<Settings>()(
       coach: 'full',
       coachVoice: false,
       sparring: false,
+      opponentBand: 'masters',
       set: (patch) => set(patch),
     }),
     {

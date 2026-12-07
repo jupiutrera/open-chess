@@ -1006,7 +1006,10 @@
     "source": "GitHub 上的源代码",
     "showToken": "显示令牌",
     "hideToken": "隐藏令牌",
-    "backupSub": "在个人资料页将数据导出为文件，或恢复备份"
+    "backupSub": "在个人资料页将数据导出为文件，或恢复备份",
+    "opponentModel": "训练对手模仿",
+    "bandMasters": "大师",
+    "opponentModelHelp": "大师模式无需令牌，模仿最佳下法。等级分段模仿你实际遇到的对手——使用你的令牌通过 lichess 浏览器。"
   },
   "training": {
     "title": "你的薄弱环节",
