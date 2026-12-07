@@ -116,6 +116,30 @@ paid content, video courses, coach marketplace. Each requires either a backend o
 this project deliberately does not have. Sharing of anything (repertoire, lessons) happens through
 export files/URLs only.
 
+## Status — as of 2026-12-07
+
+Shipped since the PRD was written (each with its own PR):
+
+- **P0-1 auto-sync + background analysis queue** — done (#33)
+- **P0-2 theory section** — done (#34): goal/plans/opponent/mistakes per pack, signature-position board
+- **P1-3 themed puzzle curriculum** — done (#35): 20 themes, 5 levels, tier locks, counted sessions — **without lives** (evidence: mistakes cost nothing; Duolingo itself abolished hearts)
+- **P1-4 endgame path** — done (#37): snake road, frontier, generous pass-once locks
+- **P1-5 repertoire deviation detection** — done (#38), plus the in-book-credit trick (#43)
+- **P1-6 repertoire from own games** — done (#39)
+- **P2-7 rating-band weighting** — done (#44): masters default, lichess bands with token
+- **P2-8 unified daily session** — done (#41) by extension of the existing goals system rather than a parallel build: goals now count drill cards + endgame training
+- **P2-9 habit loops** — partially done (#41): streak widened to any practice (maximally forgiving, evidence-corrected). Lives deliberately rejected per evidence. Shareable daily-puzzle result not done.
+- **P2-10 find-it-yourself review** — done (#42): blind review mode
+- **P2-11 placement/calibration** — **deliberately descoped**: glicko RD-350 self-corrects within ~10 puzzles, endgame elo ramps adapt by streak, bots show their strength openly. A placement quiz is friction before value — the ADHD tax with the least return.
+- **Mobile text visibility** — done (#40)
+
+### Remaining
+
+- **P3**: middlegame curriculum, guess-the-move, coordinates trainer, per-theme puzzle ratings
+- **P2-9 remainder**: shareable daily-puzzle result
+- chess.com relay — awaits the user's server (§3)
+
+
 ## 4b. Gamification design system — how ADHD brains actually learn
 
 *This section is the umbrella over every feature in this PRD. It is not a copy of any product —
