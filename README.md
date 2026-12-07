@@ -9,21 +9,21 @@
 Stockfish game review, 13 bots with personality, 17 challenge bots, 104,000 puzzles, an opening trainer and lessons.<br/>
 In the browser or as an Android app. **No ads, no subscription and no account.**
 
-[![Release](https://img.shields.io/github/v/release/jupiutrera/open-chess?style=for-the-badge&label=version&color=81b64c)](https://github.com/jupiutrera/open-chess/releases/latest)
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-81b64c?style=for-the-badge)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/jupiutrera/open-chess?style=for-the-badge&color=f2b43c&label=%E2%AD%90%20stars)](https://github.com/jupiutrera/open-chess/stargazers)
-[![Deploy](https://img.shields.io/github/actions/workflow/status/jupiutrera/open-chess/pages.yml?style=for-the-badge&label=web)](https://jupiutrera.github.io/open-chess/)
+[![Stars](https://img.shields.io/github/stars/demetre19/open-chess?style=for-the-badge&color=f2b43c&label=%E2%AD%90%20stars)](https://github.com/demetre19/open-chess/stargazers)
 
 ![Stockfish 19](https://img.shields.io/badge/engine-Stockfish%2019%20WASM-262421?style=flat-square)
-![6 languages](https://img.shields.io/badge/languages-6-f2b43c?style=flat-square)
+![6 languages](https://img.shields.io/badge/languages-8-f2b43c?style=flat-square)
 ![Offline PWA](https://img.shields.io/badge/PWA-works%20offline-5a0fc8?style=flat-square)
 ![Android](https://img.shields.io/badge/Android-Capacitor%208-3ddc84?style=flat-square&logo=android&logoColor=white)
 ![React 19](https://img.shields.io/badge/React%2019-TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
 
 <h3>
-  <a href="https://jupiutrera.github.io/open-chess/">▶ Try it now</a> ·
-  <a href="https://github.com/jupiutrera/open-chess/releases/latest">📱 Download the APK</a>
+  <a href="https://demetre19.github.io/open-chess/">▶ Try it now</a>
 </h3>
+
+*Fork of [jupiutrera/open-chess](https://github.com/jupiutrera/open-chess) — all credit for the original project goes to its author; development continues independently here.*
+
 
 [Español](README.es.md) · [Features](#-features) · [Screenshots](#-screenshots) · [How it works](#-how-it-works) · [Getting started](#-getting-started) · [Contributing](#-contributing)
 
@@ -177,7 +177,7 @@ Your data lives in IndexedDB. Every row carries `updatedAt` and a soft delete, s
 You need Node 22 or later.
 
 ```bash
-git clone https://github.com/jupiutrera/open-chess.git
+git clone https://github.com/demetre19/open-chess.git
 cd open-chess
 npm install          # also copies Stockfish into public/stockfish
 npm run dev          # http://localhost:5173
