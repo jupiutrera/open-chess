@@ -76,8 +76,8 @@ const SEED_FEN = '4Q3/8/8/8/8/2K5/k7/8 w - - 0 1'
 
 test('endgames: a KQvK session starts from the hub and a mate-in-progress completes', async ({ page }) => {
   await page.goto('/#/endgames')
-  // the hub lists the curriculum with its categories
-  await expect(page.getByRole('heading', { name: /checkmates/i })).toBeVisible()
+  // the hub shows the endgame path with the queen mate as its first node
+  await expect(page.getByRole('heading', { name: /endgame path/i })).toBeVisible()
   await expect(page.getByText(/queen mate/i).first()).toBeVisible()
 
   // the seed row makes the first card deterministic; reps tie picks White for the session
