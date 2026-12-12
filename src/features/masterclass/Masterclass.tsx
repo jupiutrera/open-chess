@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { CheckCircle } from '@phosphor-icons/react'
+import { CaretRight, CheckCircle } from '@phosphor-icons/react'
 import { db } from '../../db/db'
 import { PageHeader, Panel, ProgressBar } from '../../ui/kit'
 import { LESSONS } from '../lessons/lessonData'
@@ -81,6 +81,7 @@ export default function Masterclass() {
   const lang = i18n.language as Lang
   const progress = useLiveQuery(() => db.lessonProgress.toArray(), [])
   const progressById = new Map((progress ?? []).map((r) => [r.lessonId, r]))
+  const [openTeacher, setOpenTeacher] = useState<string | null>(null)
   return (
     <div className="mx-auto max-w-3xl pb-8">
       <PageHeader title={t('masterclass.title')} back="/lessons" />
@@ -122,30 +123,46 @@ export default function Masterclass() {
                 </div>
                 {lessons.length ? (
                   <div className="mt-3">
-                    <div className="text-sm font-extrabold">
-                      {t('masterclass.lessons')}
-                      <span className="tabular text-fg-3"> · {lessons.filter((l) => progressById.get(l.id)?.completed).length}/{lessons.length}</span>
-                    </div>
-                    <div className="mt-2 grid gap-2">
-                      {lessons.map((lesson) => {
-                        const row = progressById.get(lesson.id)
-                        const done = row?.completed ? lesson.steps.length : Math.min(row?.stepsDone ?? 0, lesson.steps.length)
-                        return (
-                          <div key={lesson.id} className="flex min-w-0 flex-col gap-1.5 sm:flex-row sm:items-center sm:gap-3">
-                            <Link to={`/lessons/${lesson.id}`} className="btn min-h-11 w-full justify-start text-left sm:flex-1">
-                              {localize(lesson.title, lang, `lessons.${lesson.id}.title`)}
+                    <button
+                      type="button"
+                      className="flex min-h-11 w-full items-center gap-2 text-left"
+                      aria-expanded={openTeacher === teacher.id}
+                      onClick={() => setOpenTeacher(openTeacher === teacher.id ? null : teacher.id)}
+                    >
+                      <span className="shrink-0 text-sm font-extrabold">{t('masterclass.lessons')}</span>
+                      <span className="tabular shrink-0 text-xs font-bold text-fg-3">
+                        {lessons.filter((l) => progressById.get(l.id)?.completed).length}/{lessons.length}
+                      </span>
+                      <ProgressBar
+                        value={lessons.filter((l) => progressById.get(l.id)?.completed).length}
+                        max={lessons.length}
+                        className="min-w-0 flex-1"
+                      />
+                      <CaretRight
+                        size={18}
+                        className={`shrink-0 text-fg-3 transition-transform duration-150 ${openTeacher === teacher.id ? 'rotate-90' : ''}`}
+                        aria-hidden="true"
+                      />
+                    </button>
+                    {openTeacher === teacher.id && (
+                      <div className="mt-2 grid gap-2">
+                        {lessons.map((lesson) => {
+                          const row = progressById.get(lesson.id)
+                          const fullTitle = localize(lesson.title, lang, `lessons.${lesson.id}.title`)
+                          const shortTitle = fullTitle.replace(/^[^:]{3,40}:\s*/, '')
+                          return (
+                            <Link
+                              key={lesson.id}
+                              to={`/lessons/${lesson.id}`}
+                              className="btn min-h-11 w-full justify-start whitespace-normal text-left leading-snug"
+                            >
+                              {row?.completed && <CheckCircle size={18} weight="fill" className="mr-1.5 shrink-0 text-accent" aria-hidden="true" />}
+                              {shortTitle}
                             </Link>
-                            <div className="flex items-center gap-2 pl-1 sm:w-44 sm:shrink-0 sm:pl-0" aria-hidden="true">
-                              <ProgressBar value={done} max={lesson.steps.length} className="flex-1" />
-                              <span className="tabular text-xs font-bold text-fg-3">
-                                {done}/{lesson.steps.length}
-                              </span>
-                              {row?.completed && <CheckCircle size={18} weight="fill" className="shrink-0 text-accent" />}
-                            </div>
-                          </div>
-                        )
-                      })}
-                    </div>
+                          )
+                        })}
+                      </div>
+                    )}
                   </div>
                 ) : (
                   <span className="mt-3 inline-flex min-h-11 items-center rounded-full bg-panel-2 px-4 text-xs font-extrabold uppercase tracking-wide text-fg-3">
