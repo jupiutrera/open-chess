@@ -877,18 +877,17 @@
       "title": "Szkoła Nakamury: szachy szybkie przeciw Zemanian",
       "intro": "Hikaru Nakamura to najszybszy umysł szachowy świata — bullet i blitz z nieludzką prędkością i niemal silnikową dokładnością. Każda lekcja: prawdziwy moment szachów szybkich i wymuszony wzorzec, który go wygrał.",
       "steps": [
-        "Zobacz ostatnie ruchy. Zemanian wciąż jest komfortowo — Hikaru nie. Zauważ osłonę króla i zegar: w szachach szybkich najpierw idzie ruch wymuszony.",
         "Nie ma czasu liczyć wszystkiego. Wzorzec do wypatrzenia: król z cienką osłoną i jeden wymuszony cios, który wygrywa od razu. Jaki jest najszybszy sposób otwarcia króla?",
         "Białe grają — Nakamura, 1998 vs Zemanian. Znajdź cios.",
         "Logika: najpierw sekwencje wymuszone. Szachy i bicia redukują opcje przeciwnika do garstki — dlatego są szybkie i dewastujące, gdy geometria (cienka osłona, uwięziony król) jest właściwa.",
         "Co sprawia, że cios w szachach szybkich działa?"
       ],
       "why": {
-        "2": "Bf3! Nxd4 — w szachach szybkich nie liczysz dwudziestu ruchów: wypatrujesz wymuszoną sekwencję (szachy, bicia, groźby) i ją grasz. Dar Hikaru to dostrzeganie pierwszych trzech wymuszonych ruchów natychmiastowo — trenuj tu to oko.",
-        "4": "Szachy szybkie to szachy ruchów wymuszonych: szachy, bicia i groźby redukują wybory przeciwnika do kilku. Wypatrz sekwencję, zagraj najpierw, licz później."
+        "1": "Bf3! Nxd4 — w szachach szybkich nie liczysz dwudziestu ruchów: wypatrujesz wymuszoną sekwencję (szachy, bicia, groźby) i ją grasz. Dar Hikaru to dostrzeganie pierwszych trzech wymuszonych ruchów natychmiastowo — trenuj tu to oko.",
+        "3": "Szachy szybkie to szachy ruchów wymuszonych: szachy, bicia i groźby redukują wybory przeciwnika do kilku. Wypatrz sekwencję, zagraj najpierw, licz później."
       },
       "options": {
-        "4": [
+        "3": [
           "Ruchy wymuszone zawężają ich opcje",
           "Mat następuje i tak w kolejnym ruchu",
           "Liczniki nazywają to na oko równym"

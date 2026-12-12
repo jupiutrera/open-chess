@@ -877,18 +877,17 @@
       "title": "L’école de Nakamura : échecs rapides contre Zemanian",
       "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
       "steps": [
-        "Regardez les derniers coups. Zemanian est encore confortable — Hikaru non. Remarquez la couverture du roi et l’horloge : aux échecs rapides, le coup forcé vient d’abord.",
         "Pas le temps de tout calculer. Le schéma à repérer : un roi à la couverture fine et un coup forcé qui gagne sur-le-champ. Quelle est la façon la plus rapide d’ouvrir le roi ?",
         "Les Blancs jouent — Nakamura, 1998 vs Zemanian. Trouve le coup.",
         "La logique : les séquences forcées d’abord. Échecs et captures réduisent les options de l’adversaire à une poignée — c’est ce qui les rend rapides, et dévastatrices quand la géométrie (couverture fine, roi piégé) est juste.",
         "Qu’est-ce qui fait fonctionner un coup d’échecs rapides ?"
       ],
       "why": {
-        "2": "Bf3 ! Nxd4 — aux échecs rapides on ne calcule pas vingt coups : on repère la séquence forcée (échecs, captures, menaces) et on la joue. Le don de Hikaru est de voir instantanément les trois premiers coups forcés — entraînez cet œil ici.",
-        "4": "Les échecs rapides sont des échecs de coups forcés : échecs, captures et menaces réduisent les choix de l’adversaire à quelques-uns. Repérez la séquence, jouez-la d’abord, calculez après."
+        "1": "Bf3 ! Nxd4 — aux échecs rapides on ne calcule pas vingt coups : on repère la séquence forcée (échecs, captures, menaces) et on la joue. Le don de Hikaru est de voir instantanément les trois premiers coups forcés — entraînez cet œil ici.",
+        "3": "Les échecs rapides sont des échecs de coups forcés : échecs, captures et menaces réduisent les choix de l’adversaire à quelques-uns. Repérez la séquence, jouez-la d’abord, calculez après."
       },
       "options": {
-        "4": [
+        "3": [
           "Les coups forcés réduisent leurs options",
           "Le mat suit de toute façon au coup suivant",
           "Les compteurs le disent égal à première vue"

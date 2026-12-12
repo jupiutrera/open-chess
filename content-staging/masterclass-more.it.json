@@ -877,18 +877,17 @@
       "title": "La scuola di Nakamura: scacchi veloci contro Zemanian",
       "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
       "steps": [
-        "Guarda le ultime mosse. Zemanian è ancora a suo agio — Hikaru no. Nota la copertura del re e l’orologio: negli scacchi veloci prima viene la mossa forzata.",
         "Niente tempo per calcolare tutto. Lo schema da individuare: un re con copertura sottile e un colpo forzato che vince sul momento. Qual è il modo più rapido per aprire il re?",
         "Giocano i Bianchi — Nakamura, 1998 vs Zemanian. Trova il colpo.",
         "La logica: prima le sequenze forzate. Scacchi e catture riducono le opzioni dell’avversario a una manciata — ecco perché sono veloci, e devastanti quando la geometria (copertura sottile, re intrappolato) è giusta.",
         "Cosa fa funzionare un colpo negli scacchi veloci?"
       ],
       "why": {
-        "2": "Bf3! Nxd4 — negli scacchi veloci non calcoli venti mosse: individui la sequenza forzata (scacchi, catture, minacce) e la giochi. Il dono di Hikaru è vedere all’istante le prime tre mosse forzate — allena quell’occhio qui.",
-        "4": "Gli scacchi veloci sono scacchi di mosse forzate: scacchi, catture e minacce riducono le scelte dell’avversario a poche. Individua la sequenza, giocalla prima, calcola dopo."
+        "1": "Bf3! Nxd4 — negli scacchi veloci non calcoli venti mosse: individui la sequenza forzata (scacchi, catture, minacce) e la giochi. Il dono di Hikaru è vedere all’istante le prime tre mosse forzate — allena quell’occhio qui.",
+        "3": "Gli scacchi veloci sono scacchi di mosse forzate: scacchi, catture e minacce riducono le scelte dell’avversario a poche. Individua la sequenza, giocalla prima, calcola dopo."
       },
       "options": {
-        "4": [
+        "3": [
           "Le mosse forzate riducono le sue opzioni",
           "Il matto segue comunque alla mossa successiva",
           "I contatori lo chiamano pari a prima vista"

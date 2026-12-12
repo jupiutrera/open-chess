@@ -1,32 +1,46 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { CheckCircle } from '@phosphor-icons/react'
+import { db } from '../../db/db'
 import { PageHeader, Panel, ProgressBar } from '../../ui/kit'
+import { LESSONS } from '../lessons/lessonData'
+import { localize } from '../../i18n/content'
+import type { Lang } from '../../settings'
 import type { StyleId } from '../evolution/evolution'
 
 /**
  * Masterclasses: learn principles from the great players' real games. Each teacher is a
- * collector card — real portrait (Wikipedia), overall rating, four headline stats, bio,
- * what they are known for, and what you will learn from them. Lessons are engine-verified
+ * collector card — real portrait (Wikipedia) in a gold-ringed circle with the text wrapped
+ * around it, overall rating badge, four headline stats, bio, known-for / you-will-learn
+ * lines, and every lesson of theirs listed full-width below. Lessons are engine-verified
  * real-game moments (depth 24+ offline), not invented puzzles.
  */
 interface Teacher {
   id: string
   styleId: StyleId | null
   piece: string
-  lessonId?: string
+  pilotId?: string
   overall: number
   stats: { attack: number; defence: number; endgame: number; speed: number }
 }
 
 const TEACHERS: Teacher[] = [
-  { id: 'tal', styleId: 'eldritch', piece: 'pawn', lessonId: 'tal-school-sacrifice', overall: 91, stats: { attack: 97, defence: 62, endgame: 70, speed: 78 } },
-  { id: 'carlsen', styleId: 'winter-fairy', piece: 'king', lessonId: 'masterclass-carlsen-closing', overall: 97, stats: { attack: 88, defence: 92, endgame: 99, speed: 85 } },
-  { id: 'kasparov', styleId: 'steampunk', piece: 'king', lessonId: 'masterclass-kasparov-fight', overall: 95, stats: { attack: 96, defence: 88, endgame: 90, speed: 82 } },
-  { id: 'fischer', styleId: 'summer-fairy', piece: 'king', lessonId: 'masterclass-fischer-clarity', overall: 94, stats: { attack: 92, defence: 85, endgame: 98, speed: 70 } },
+  { id: 'tal', styleId: 'eldritch', piece: 'pawn', pilotId: 'tal-school-sacrifice', overall: 91, stats: { attack: 97, defence: 62, endgame: 70, speed: 78 } },
+  { id: 'carlsen', styleId: 'winter-fairy', piece: 'king', pilotId: 'masterclass-carlsen-closing', overall: 97, stats: { attack: 88, defence: 92, endgame: 99, speed: 85 } },
+  { id: 'kasparov', styleId: 'steampunk', piece: 'king', pilotId: 'masterclass-kasparov-fight', overall: 95, stats: { attack: 96, defence: 88, endgame: 90, speed: 82 } },
+  { id: 'fischer', styleId: 'summer-fairy', piece: 'king', pilotId: 'masterclass-fischer-clarity', overall: 94, stats: { attack: 92, defence: 85, endgame: 98, speed: 70 } },
   { id: 'sindarov', styleId: null, piece: 'pawn', overall: 87, stats: { attack: 90, defence: 68, endgame: 66, speed: 88 } },
   { id: 'hikaru', styleId: null, piece: 'pawn', overall: 89, stats: { attack: 85, defence: 74, endgame: 70, speed: 99 } },
 ]
+
+/** All of a teacher's lessons: the hand-built pilot first, then the mined set in order. */
+function teacherLessons(teacher: Teacher) {
+  const mined = LESSONS.filter((l) => l.id.startsWith(`masterclass-${teacher.id}-`))
+  const pilot = teacher.pilotId ? LESSONS.filter((l) => l.id === teacher.pilotId) : []
+  return [...pilot, ...mined]
+}
 
 function TeacherPhoto({ teacher }: { teacher: Teacher }) {
   const [failed, setFailed] = useState(false)
@@ -36,7 +50,7 @@ function TeacherPhoto({ teacher }: { teacher: Teacher }) {
       : null
     : `${import.meta.env.BASE_URL}teachers/${teacher.id}.jpg`
   return (
-    <span className="relative shrink-0">
+    <span className="relative float-left mr-4 mb-2 shrink-0">
       {src ? (
         <img
           src={src}
@@ -63,22 +77,26 @@ function TeacherPhoto({ teacher }: { teacher: Teacher }) {
 }
 
 export default function Masterclass() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
+  const lang = i18n.language as Lang
+  const progress = useLiveQuery(() => db.lessonProgress.toArray(), [])
+  const progressById = new Map((progress ?? []).map((r) => [r.lessonId, r]))
   return (
     <div className="mx-auto max-w-3xl pb-8">
       <PageHeader title={t('masterclass.title')} back="/lessons" />
       <div className="grid gap-5 px-4 lg:px-6">
         <p className="text-sm font-semibold text-fg-2">{t('masterclass.intro')}</p>
-        {TEACHERS.map((teacher) => (
-          <div
-            key={teacher.id}
-            className="rounded-3xl p-[2px]"
-            style={{ background: 'linear-gradient(135deg,var(--warn,#c9a227),transparent 45%,var(--warn,#c9a227))' }}
-          >
-            <Panel className="rounded-[22px] p-4 pr-4 pb-4" data-testid={`teacher-${teacher.id}`}>
-              <div className="flex items-start gap-4">
-                <TeacherPhoto teacher={teacher} />
-                <div className="min-w-0 flex-1">
+        {TEACHERS.map((teacher) => {
+          const lessons = teacherLessons(teacher)
+          return (
+            <div
+              key={teacher.id}
+              className="min-w-0 rounded-3xl p-[2px]"
+              style={{ background: 'linear-gradient(135deg,var(--warn,#c9a227),transparent 45%,var(--warn,#c9a227))' }}
+            >
+              <Panel className="rounded-[22px] p-4 pr-4 pb-4" data-testid={`teacher-${teacher.id}`}>
+                <div>
+                  <TeacherPhoto teacher={teacher} />
                   <div className="text-xs font-bold text-fg-3">
                     {t(`masterclass.teachers.${teacher.id}.years`)} · {t(`masterclass.teachers.${teacher.id}.epithet`)}
                   </div>
@@ -93,28 +111,51 @@ export default function Masterclass() {
                     {t(`masterclass.teachers.${teacher.id}.learns`)}
                   </p>
                 </div>
-              </div>
-              <div className="mt-3 grid grid-cols-4 gap-2">
-                {(['attack', 'defence', 'endgame', 'speed'] as const).map((k) => (
-                  <div key={k} className="text-center">
-                    <div className="truncate text-[11px] font-bold text-fg-3">{t(`masterclass.stats.${k}`)}</div>
-                    <div className="text-sm font-extrabold tabular">{teacher.stats[k]}</div>
-                    <ProgressBar value={teacher.stats[k]} max={100} className="mt-1" />
+                <div className="clear-both mt-3 grid grid-cols-4 gap-2">
+                  {(['attack', 'defence', 'endgame', 'speed'] as const).map((k) => (
+                    <div key={k} className="text-center">
+                      <div className="truncate text-[11px] font-bold text-fg-3">{t(`masterclass.stats.${k}`)}</div>
+                      <div className="text-sm font-extrabold tabular">{teacher.stats[k]}</div>
+                      <ProgressBar value={teacher.stats[k]} max={100} className="mt-1" />
+                    </div>
+                  ))}
+                </div>
+                {lessons.length ? (
+                  <div className="mt-3">
+                    <div className="text-sm font-extrabold">
+                      {t('masterclass.lessons')}
+                      <span className="tabular text-fg-3"> · {lessons.filter((l) => progressById.get(l.id)?.completed).length}/{lessons.length}</span>
+                    </div>
+                    <div className="mt-2 grid gap-2">
+                      {lessons.map((lesson) => {
+                        const row = progressById.get(lesson.id)
+                        const done = row?.completed ? lesson.steps.length : Math.min(row?.stepsDone ?? 0, lesson.steps.length)
+                        return (
+                          <div key={lesson.id} className="flex min-w-0 flex-col gap-1.5 sm:flex-row sm:items-center sm:gap-3">
+                            <Link to={`/lessons/${lesson.id}`} className="btn min-h-11 w-full justify-start text-left sm:flex-1">
+                              {localize(lesson.title, lang, `lessons.${lesson.id}.title`)}
+                            </Link>
+                            <div className="flex items-center gap-2 pl-1 sm:w-44 sm:shrink-0 sm:pl-0" aria-hidden="true">
+                              <ProgressBar value={done} max={lesson.steps.length} className="flex-1" />
+                              <span className="tabular text-xs font-bold text-fg-3">
+                                {done}/{lesson.steps.length}
+                              </span>
+                              {row?.completed && <CheckCircle size={18} weight="fill" className="shrink-0 text-accent" />}
+                            </div>
+                          </div>
+                        )
+                      })}
+                    </div>
                   </div>
-                ))}
-              </div>
-              {teacher.lessonId ? (
-                <Link to={`/lessons/${teacher.lessonId}`} className="btn btn-primary mt-3 min-h-11">
-                  {t('masterclass.open')}
-                </Link>
-              ) : (
-                <span className="mt-3 inline-flex min-h-11 items-center rounded-full bg-panel-2 px-4 text-xs font-extrabold uppercase tracking-wide text-fg-3">
-                  {t('masterclass.comingSoon')}
-                </span>
-              )}
-            </Panel>
-          </div>
-        ))}
+                ) : (
+                  <span className="mt-3 inline-flex min-h-11 items-center rounded-full bg-panel-2 px-4 text-xs font-extrabold uppercase tracking-wide text-fg-3">
+                    {t('masterclass.comingSoon')}
+                  </span>
+                )}
+              </Panel>
+            </div>
+          )
+        })}
       </div>
     </div>
   )

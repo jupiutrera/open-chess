@@ -626,7 +626,10 @@ export default function LessonPlayer() {
     else setFinished(true)
   }
   nextRef.current = next
-  const nextLesson = LESSONS[idx + 1]
+  const teacherOf = (id: string) =>
+    id.startsWith('tal-school') ? 'tal' : (/^masterclass-(tal|kasparov|fischer|carlsen|hikaru|sindarov)-/.exec(id)?.[1] ?? null)
+  const myTeacher = teacherOf(lesson.id)
+  const nextLesson = myTeacher ? LESSONS.find((l, j) => j > idx && teacherOf(l.id) === myTeacher) : LESSONS[idx + 1]
   /** jump to any step, forward or back — no gate: progress lives on one device, so knowing it is enough */
   const goTo = (i: number) => {
     setFinished(false)

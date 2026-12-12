@@ -918,14 +918,14 @@ export const MASTERCLASS_MORE: Lesson[] = [
       moment(
         '1r1bqrk1/3b1ppp/p2p1n2/npp1p3/3PP3/2P2NNP/PPB2PP1/R1BQR1K1 w - - 0 15',
         ['c7', 'c5'],
-        'dxe5 dxe5 Qd6 Nc6 Qxc5 Bb6 Qa3',
+        'dxe5 dxe5 Qd6 Nc6 Qxc5 h6 Qd6',
         l('White to move — Fischer, 1956 vs Sharp. Find the clearest move.', 'Juegan las blancas — Fischer, 1956 contra Sharp. Encuentra la jugada más clara.'),
         l('dxe5! dxe5 — no drama, no gamble: the clearly best move improves the position on every axis at once. When only one move keeps the advantage, find it by elimination.', '¡dxe5! dxe5 — sin drama, sin apuesta: la jugada claramente mejor mejora la posición en todos los ejes a la vez. Cuando solo una jugada conserva la ventaja, encuéntrala por eliminación.'),
         arrows('key', 'd4e5'),
         [marks('weak', 'g8')[0], marks('key', 'e5')[0]],
       ),
       pattern(
-        '1r2qrk1/3b1ppp/pbn2n2/1p2p3/4P3/Q1P2NNP/PPB2PP1/R1B1R1K1 b - - 2 18',
+        '1r1bqrk1/3b1pp1/p1nQ1n1p/1p2p3/4P3/2P2NNP/PPB2PP1/R1B1R1K1 b - - 1 18',
         l('The logic: the clearest move needed no calculation beyond one ply of elimination — every alternative allowed counterplay. Clarity is a technique: find the move that loses nothing.', 'La lógica: la jugada más clara no necesitó cálculo más allá de un ply de eliminación: cada alternativa permitía contrajuego. La claridad es una técnica: encuentra la jugada que no pierde nada.'),
         arrows('key', 'c5a3'),
         [marks('weak', 'g8')[0], marks('key', 'e5')[0]],
@@ -1628,7 +1628,7 @@ export const MASTERCLASS_MORE: Lesson[] = [
     title: l("Nakamura's School: speed chess vs Zemanian", 'La escuela de Nakamura: ajedrez rápido contra Zemanian'),
     intro: l('Hikaru Nakamura is the fastest chess mind alive — bullet and blitz at inhuman speed with near-engine accuracy. Each lesson: a real speed-chess moment and the forcing pattern that won it.', 'Hikaru Nakamura es la mente ajedrecística más rápida del mundo: bullet y blitz a velocidad inhumana con precisión casi de motor. Cada lección: un momento real de ajedrez rápido y el patrón forzado que lo ganó.'),
     steps: [
-      { kind: 'walk', fen: 'r2qk2r/1ppbbppp/p1np1n2/8/3NP3/2N1BP2/PPP1B1PP/R2QK2R w KQkq - 0 9', text: l("Watch the last moves. Zemanian is still comfortable — Hikaru is not. Notice the king's cover and the clock: in speed chess, the forcing move comes first.", 'Mira las últimas jugadas. Zemanian aún está cómodo: Hikaru no. Observa la cobertura del rey y el reloj: en el ajedrez rápido, primero va la jugada forzada.'), line: 'f4 Qc8 h3 b5', side: 'w', mode: 'guided' },
+
       pattern(
         'r1q1k2r/2pbbppp/p1np1n2/1p6/3NPP2/2N1B2P/PPP1B1P1/R2QK2R w KQkq - 0 11',
         l('No time to calculate everything. The pattern to spot: a king with thin cover and one forcing blow that wins on the spot. What is the fastest way to open the king?', 'No hay tiempo para calcularlo todo. El patrón a detectar: un rey con cobertura fina y un golpe forzado que gana al instante. ¿Cuál es la forma más rápida de abrir al rey?'),
