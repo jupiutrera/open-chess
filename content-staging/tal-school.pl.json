@@ -6,7 +6,7 @@
       "steps": [
         "Czarny król jest zamknięty własnym pionkiem i wieżą. Policz jego pola ucieczki: prawie żadne.",
         "Twój ruch. Poświęć skoczka — otwórz klatkę.",
-        "Zobacz ciąg dalszy: szachy wieżą czarnych umierają, wyścig pionka już przegrany."
+        "Oglądaj dalszy ciąg: desperackie szachy wieżą zawodzą, a białe wygrywają końcówkę."
       ],
       "why": {
         "1": "Cxe5 odciąga wieżę. Cd7+ odciąga gońca. cxd7 — pionek biegnie do hetmana, gdy król wciąż jest w klatce."
@@ -14,15 +14,15 @@
       "notes": {
         "2": {
           "1": "Wieża bierze wieżę szachującą — prawdziwą robotę zrobił pionek przeszły.",
-          "3": "b6 blokuje drogę wieży do pionka — klatka i tak wytrzymuje.",
-          "5": "Wieża na a1 czuwa, gdy pionek c przygotowuje się do biegu."
+          "3": "b6! Pionek na d pada tak czy inaczej — wieża na d8 zabierze go w następnym ruchu — więc białe zaczynają drugi wyścig na skrzydle hetmańskim.",
+          "5": "Ra1! Szachująca wieża zniknęła, a ostatnia wieża czarnych została wciągnięta na d7 — białe wygrywają końcówkę."
         }
       },
       "theirNotes": {
         "2": {
           "0": "Czarne dają szacha wieżą — desperacki ruch.",
           "2": "Wieża na d8 kryje pole pionka.",
-          "4": "Wieża bierze pionka — ale wieża i pionek c białych wygrywają wyścig."
+          "4": "Wieża bierze pionka — ale zostaje wciągnięta na d7, z dala od pionków skrzydła hetmańskiego, a białe nadal wygrywają."
         }
       }
     }

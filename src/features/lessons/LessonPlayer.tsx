@@ -863,6 +863,23 @@ export default function LessonPlayer() {
                 <p className="text-lg font-bold">
                   <GlossaryText text={localize(step.text, lang, `lessons.${lesson.id}.steps.${keyIdx}`)} />
                 </p>
+                {state === 'frozen' && step.kind === 'puzzle' && (
+                  <div className="pop mt-2 rounded-xl border-2 border-danger/60 bg-danger/10 px-3.5 py-3" data-testid="frozen-mistake">
+                    <p className="text-base font-extrabold text-danger">{t('lessons.frozen.title')}</p>
+                    {step.why ? (
+                      <p className="mt-1 text-ui font-semibold leading-snug text-fg">
+                        <GlossaryText text={localize(step.why, lang, `lessons.${lesson.id}.why.${keyIdx}`)} />
+                      </p>
+                    ) : null}
+                  </div>
+                )}
+                {state === 'stepDone' && (step.kind === 'quiz' || (step.kind === 'puzzle' && step.why)) && (
+                  <div className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5" data-testid="lesson-why">
+                    <p className="text-ui font-semibold leading-snug text-fg">
+                      <GlossaryText text={localize(step.why!, lang, `lessons.${lesson.id}.why.${keyIdx}`)} />
+                    </p>
+                  </div>
+                )}
                 {step.kind === 'walk' && (
                   <div className="mt-2" data-testid="walk-panel">
                     <div className="flex flex-wrap items-center gap-2 text-xs font-bold">
@@ -900,12 +917,12 @@ export default function LessonPlayer() {
                         </p>
                       </div>
                     )}
-                    <LogicTrain steps={train} />
                     {wk.notePly !== null && step.notes?.[wk.notePly] && (
                       <div key={wk.notePly} className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5" data-testid="walk-note">
                         <p className="text-base font-semibold leading-snug text-fg lg:text-lg"><GlossaryText text={localize(step.notes[wk.notePly], lang, `lessons.${lesson.id}.notes.${keyIdx}.${wk.notePly}`)} /></p>
                       </div>
                     )}
+                    <LogicTrain steps={train} />
                   </div>
                 )}
                 {step.kind === 'practice' && (
@@ -966,16 +983,6 @@ export default function LessonPlayer() {
                     <TrainerStatus size="sm" tone="right" title={step.kind === 'practice' ? t('lessons.success') : t('lessons.wellDone')} />
                   )}
                   {state === 'failed' && <TrainerStatus size="sm" tone="wrong" title={t('lessons.failure')} />}
-                  {state === 'frozen' && step.kind === 'puzzle' && (
-                    <div className="pop mt-2 rounded-xl border-2 border-danger/60 bg-danger/10 px-3.5 py-3" data-testid="frozen-mistake">
-                      <p className="text-base font-extrabold text-danger">{t('lessons.frozen.title')}</p>
-                      {step.why ? (
-                        <p className="mt-1 text-ui font-semibold leading-snug text-fg">
-                          <GlossaryText text={localize(step.why, lang, `lessons.${lesson.id}.why.${keyIdx}`)} />
-                        </p>
-                      ) : null}
-                    </div>
-                  )}
                   {step.kind === 'puzzle' && state !== 'stepDone' && state !== 'frozen' && (
                     <>
                     {pz.tutorial ? (
@@ -1010,13 +1017,6 @@ export default function LessonPlayer() {
                       </button>
                     )}
                     </>
-                  )}
-                  {state === 'stepDone' && (step.kind === 'quiz' || (step.kind === 'puzzle' && step.why)) && (
-                    <div className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5" data-testid="lesson-why">
-                      <p className="text-ui font-semibold leading-snug text-fg">
-                        <GlossaryText text={localize(step.why!, lang, `lessons.${lesson.id}.why.${keyIdx}`)} />
-                      </p>
-                    </div>
                   )}
                   {state === 'failed' && failureWhy && (
                     <div className="pop mt-2 rounded-xl border border-danger/40 bg-danger/10 p-3">

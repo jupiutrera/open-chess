@@ -113,8 +113,13 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
   const step = useMemo(() => (item ? itemStep(item) : undefined), [item])
   const itemLesson = item ? LESSON_BY_ID.get(item.lessonId) : undefined
   // a peer drill teaches its own lesson's idea: the method card must state that idea, not the
-  // round's lesson (a cage-sacrifice rule over a knight-fork position marks sound moves wrong)
+  // round's lesson (a cage-sacrifice rule over a knight-fork position marks sound moves wrong).
+  // Principle clarity first: the origin lesson's concept step states the rule to apply; the
+  // intro is only the fallback for lessons without one.
   const methodLesson = item?.drill ? LESSON_BY_ID.get(item.drill.origin) : itemLesson
+  const methodConceptIdx = methodLesson?.steps.findIndex((s) => s.kind === 'concept') ?? -1
+  const methodText = methodLesson ? (methodConceptIdx >= 0 ? methodLesson.steps[methodConceptIdx].text : methodLesson.intro) : null
+  const methodKey = methodLesson ? (methodConceptIdx >= 0 ? `lessons.${methodLesson.id}.steps.${methodConceptIdx}` : `lessons.${methodLesson.id}.intro`) : ''
   const [attempt, setAttempt] = useState(0)
   const [wrong, setWrong] = useState(false)
   const [done, setDone] = useState(false)
@@ -407,6 +412,13 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                 <p className="text-lg font-bold">
                   <GlossaryText text={prompt} />
                 </p>
+                  {done && why && (
+                    <div className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5" data-testid="practice-why">
+                      <p className="text-ui font-semibold leading-snug text-fg">
+                        <GlossaryText text={why} />
+                      </p>
+                    </div>
+                  )}
                   {pz.frozen && step.kind === 'puzzle' && (
                     <div className="pop mt-2 rounded-xl border-2 border-danger/60 bg-danger/10 px-3.5 py-3" data-testid="frozen-mistake">
                       <p className="text-base font-extrabold text-danger">{t('lessons.frozen.title')}</p>
@@ -425,7 +437,7 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                     </p>
                   </div>
                 )}
-                {methodLesson && kind !== 'exam' && <MethodCard text={localize(methodLesson.intro, lang, `lessons.${methodLesson.id}.intro`)} />}
+                {methodLesson && methodText && kind !== 'exam' && <MethodCard text={localize(methodText, lang, methodKey)} />}
                 {step.kind === 'walk' && (
                   <p className="tabular mt-1 text-xs font-bold text-fg-3">{t('lessons.walk.progress', { done: wk.progress.done, total: wk.progress.total })}</p>
                 )}
@@ -449,13 +461,6 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                   {step.kind === 'puzzle' && !done && !pz.frozen && kind !== 'exam' && <ShowMe buttonClassName="max-lg:hidden" shown={pz.shown} logic={why} onShow={pz.status === 'playing' ? pz.show : undefined} />}
                   {done && <TrainerStatus size="sm" tone={wrong ? 'wrong' : 'right'} title={wrong ? t('practice.comesAgain') : t('lessons.quizRight')} />}
                   {done && <XpGainChip gain={pz.gain} />}
-                  {done && why && (
-                    <div className="pop mt-2 rounded-xl border border-accent/50 bg-panel-2 px-3.5 py-2.5">
-                      <p className="text-ui font-semibold leading-snug text-fg">
-                        <GlossaryText text={why} />
-                      </p>
-                    </div>
-                  )}
                 </div>
               </>
             )}

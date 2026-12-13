@@ -36,7 +36,7 @@ export const MASTERCLASS_MORE: Lesson[] = [
     steps: [
       pattern(
         "2Q5/8/p7/2p1k3/5qbP/2P3R1/P1P3PK/3r4 w - - 5 44",
-        l("The king on e5 is surrounded by its own pieces. Drag its last defender off, then check it out.", "El rey en e5 está rodeado por sus propias piezas. Arrastra a su último defensor y dale jaque."),
+        l("A king hemmed in by its own pieces has no flight square. Offer the queen to drag off its last defender — then check it out of the pocket.", "Un rey encerrado por sus propias piezas no tiene casilla de escape. Ofrece la dama para arrastrar a su último defensor y dale jaque fuera del bolsillo."),
         [],
         [marks('weak', "e5")[0], marks('key', "g4")[0]],
       ),
@@ -44,7 +44,7 @@ export const MASTERCLASS_MORE: Lesson[] = [
         "2Q5/8/p7/2p1k3/5qbP/2P3R1/P1P3PK/3r4 w - - 5 44",
         ["f5", "e5"],
         "Qxg4 Qxg4 Rxg4 Rd2 Rg5+ Kf4 Rxc5",
-        l("Your move. Take on g4 with the queen.", "Tu turno. Toma en g4 con la dama."),
+        l("Your move. The king has no flight square — offer the queen to drag its defender off.", "Tu turno. El rey no tiene escape: ofrece la dama y arrastra a su defensor."),
         l("Qxg4! offers the queen. The bishop must take — refusing loses the g4-rook too. Rxg4 recaptures, Rd2! threatens Rg5+, the king has no flight square so Kf4 is forced, and Rxc5 simply wins the rook.", "¡Qxg4! ofrece la dama. El alfil debe tomar — rechazarla también pierde la torre de g4. Txg4 recaptura, ¡Td2! amenaza Tg5+, el rey no tiene casilla de huida, Kf4 es forzado y Txc5 gana la torre."),
         arrows('key', "c8g4"),
         [marks('weak', "e5")[0], marks('key', "g4")[0]],
@@ -69,7 +69,7 @@ export const MASTERCLASS_MORE: Lesson[] = [
     steps: [
       pattern(
         "3R4/2qb1rkp/2p2pp1/1rNp4/1P6/2QP3P/5PP1/4R1K1 w - - 3 29",
-        l("Both rooks guard d7, but whichever recaptures walks into the knight check.", "Ambas torres guardan d7, pero quien recapture entra en el jaque de caballo."),
+        l("Overload the guards: offer on a square two rooks defend. Whichever recaptures walks into a knight check — the king must come out.", "Sobrecarga a los guardianes: ofrece en una casilla defendida por dos torres. Quien recapture entra en jaque de caballo y el rey debe salir."),
         [],
         [marks('weak', "g7")[0], marks('key', "d7")[0]],
       ),
@@ -77,7 +77,7 @@ export const MASTERCLASS_MORE: Lesson[] = [
         "3R4/2qb1rkp/2p2pp1/1rNp4/1P6/2QP3P/5PP1/4R1K1 w - - 3 29",
         ["d6", "c7"],
         "Rxd7 Rxd7 Ne6+",
-        l("Your move. Take on d7 with the rook.", "Tu turno. Toma en d7 con la torre."),
+        l("Your move. Overload the two rooks guarding d7.", "Tu turno. Sobrecarga las dos torres que guardan d7."),
         l("Rxd7! Whichever rook recaptures, Ne6+ follows and drives the king out — Kf7 is forced. Then Nxc7: the rook must take, and White's bishop and pawns besiege the bare king with a won attack.", "¡Rxd7! Quien capture con la torre recibirá Ce6+, que expulsa al rey: Kf7 es forzado. Entonces Cxc7: la torre debe tomar, y el alfil con los peones asedian al rey desnudo con un ataque ganado."),
         arrows('key', "d8d7"),
         [marks('weak', "g7")[0], marks('key', "d7")[0]],
@@ -102,7 +102,7 @@ export const MASTERCLASS_MORE: Lesson[] = [
     steps: [
       pattern(
         "rn1r2k1/pbq2ppp/1p1bp3/2pPN3/4PB2/6PB/PPQ2P1P/R4RK1 w - - 5 16",
-        l("Knight takes f7: drag the king into the open, where every check gains a tempo.", "Caballo toma en f7: arrastra al rey al descubierto, donde cada jaque gana un tiempo."),
+        l("A king short of defenders is worth a piece: drag him into the open with a sacrifice, and every developing check gains a tempo.", "Un rey sin defensores cercanos vale una pieza: arrástralo al descubierto con un sacrificio y cada jaque de desarrollo ganará un tiempo."),
         [],
         [marks('weak', "g8")[0], marks('key', "f7")[0]],
       ),
@@ -110,8 +110,8 @@ export const MASTERCLASS_MORE: Lesson[] = [
         "rn1r2k1/pbq2ppp/1p1bp3/2pPN3/4PB2/6PB/PPQ2P1P/R4RK1 w - - 5 16",
         ["e7", "d6"],
         "Nxf7 Kxf7 Bxe6+ Ke8 e5 Bf8 Qxh7",
-        l("Your move. Knight takes f7.", "Tu turno. El caballo toma en f7."),
-        l("Nxf7! Kxf7 is forced — the king walks into the open. Bxe6+ drives it further out, e5! opens lines while it is homeless, Bf8 blocks, and Qxh7 pockets a pawn with the attack still raging.", "¡Cxf7! Kxf7 es forzado: el rey camina al descubierto. Axe6+ lo expulsa más lejos, ¡e5! abre líneas mientras no tiene casa, Af8 bloquea y Dxh7 se embolsa un peón con el ataque en plena furia."),
+        l("Your move. The king has no defenders near — drag him into the open.", "Tu turno. El rey no tiene defensores cerca: arrástralo al descubierto."),
+        l("Nxf7! Kxf7 accepts — the king walks into the open (refusing with ...Bxf4 loses too, the engine gives about seven pawns). Bxe6+ drives it further out, e5! opens lines while it is homeless, ...Bf8 blocks, and Qxh7 pockets a pawn: White is winning.", "¡Cxf7! Kxf7 acepta: el rey camina al descubierto (rechazar con ...Axf4 también pierde, el motor da unas siete unidades de peón). Axe6+ lo expulsa más lejos, ¡e5! abre líneas mientras no tiene casa, ...Af8 bloquea y Dxh7 se embolsa un peón: las blancas ganan."),
         arrows('key', "e5f7"),
         [marks('weak', "g8")[0], marks('key', "f7")[0]],
       ),
@@ -135,7 +135,7 @@ export const MASTERCLASS_MORE: Lesson[] = [
     steps: [
       pattern(
         "r2r2k1/1pq1bp1p/p1n1bnp1/3p2B1/P1pP4/2P1N3/1P1N1PPP/RB1Q1RK1 b - - 1 16",
-        l("Give the knight for attack: open lines against the king and make the material last.", "Entrega el caballo por ataque: abre líneas contra el rey y haz que el material dure."),
+        l("Drag a defender off its square: give the knight so the bishop's diagonal opens onto the king's cover — and the queenside files open with it.", "Arrastra a un defensor fuera de su casilla: entrega el caballo para abrir la diagonal del alfil sobre la cobertura del rey, y las columnas del ala de dama con ella."),
         [],
         [marks('weak', "g1")[0], marks('key', "g4")[0]],
       ),
@@ -143,7 +143,7 @@ export const MASTERCLASS_MORE: Lesson[] = [
         "r2r2k1/1pq1bp1p/p1n1bnp1/3p2B1/P1pP4/2P1N3/1P1N1PPP/RB1Q1RK1 b - - 1 16",
         ["f3", "d2"],
         "Ng4 Nxg4 Bxg5 Ne3 b5 axb5 axb5",
-        l("Black to move. Knight takes g4.", "Juegan las negras. El caballo toma en g4."),
+        l("Black to move. Give the knight to drag a defender away.", "Juegan las negras. Entrega el caballo para arrastrar a un defensor."),
         l("Ng4! Nxg4 is accepted for the attack. Bxg5 opens the diagonal onto the king's cover, Ne3 invades, and b5! opens the queenside. Honest verdict: compensation is real but about equal — lasting activity, not a free piece.", "¡Cg4! Cxg4 se acepta por el ataque. Axg5 abre la diagonal contra la cobertura del rey, Ce3 invade y ¡b5! abre el lado de dama. Veredicto honesto: la compensación es real pero casi igual — actividad duradera, no una pieza gratis."),
         arrows('key', "f6g4"),
         [marks('weak', "g1")[0], marks('key', "g4")[0]],
@@ -168,7 +168,7 @@ export const MASTERCLASS_MORE: Lesson[] = [
     steps: [
       pattern(
         "r3r1k1/1p1q1bb1/p1n3p1/3p1p2/P1pP1P2/2P1NQ1R/1PBN1KP1/R7 b - - 9 27",
-        l("Knight to d4: it attacks the queen, and after the knight trade the bishop lands on d4 aiming at the king on f2.", "Caballo a d4: ataca a la dama y, tras el cambio de caballos, el alfil aterriza en d4 apuntando al rey en f2."),
+        l("Offer the knight trade: the recapturing bishop lands on a battering square aimed at the enemy king, and the trade is played on your terms.", "Ofrece el cambio de caballos: el alfil que recapture aterriza en una casilla de asedio apuntando al rey enemigo, y el cambio se juega en tus términos."),
         [],
         [marks('weak', "f2")[0], marks('key', "d4")[0]],
       ),
@@ -176,7 +176,7 @@ export const MASTERCLASS_MORE: Lesson[] = [
         "r3r1k1/1p1q1bb1/p1n3p1/3p1p2/P1pP1P2/2P1NQ1R/1PBN1KP1/R7 b - - 9 27",
         ["h1", "h3"],
         "Nxd4 cxd4 Bxd4 Re1 Qd6 Kg1 Qb4",
-        l("Black to move. Knight to d4.", "Juegan las negras. Caballo a d4."),
+        l("Black to move. Offer the knight trade — land the bishop aimed at the king.", "Juegan las negras. Ofrece el cambio de caballos: deja el alfil apuntando al rey."),
         l("Nd4! attacks the queen and offers the trade: Nxd4 Bxd4 plants the bishop on d4 aimed at the king on f2, Re1 drives the king back, Kg1 steps out, and Qb4 keeps the grip. Honest verdict: full compensation, about equal.", "¡Cd4! ataca a la dama y ofrece el cambio: Cxd4 Axd4 clava el alfil en d4 apuntando al rey en f2, Te1 expulsa al rey, Kg1 sale y Db4 mantiene el agarre. Veredicto honesto: compensación completa, casi igual."),
         arrows('key', "c6d4"),
         [marks('weak', "f2")[0], marks('key', "d4")[0]],
@@ -201,7 +201,7 @@ export const MASTERCLASS_MORE: Lesson[] = [
     steps: [
       pattern(
         "r1b1k1nr/2p1qpp1/p5n1/1p1Pp2p/4P2P/1QN3PB/PP3P2/R3K1NR w KQkq - 0 13",
-        l("Pawn decoy: a4! bxa4 opens the a-file and the long diagonal for the queen check.", "Peón de decoy: ¡a4! bxa4 abre la columna a y la diagonal larga para el jaque de dama."),
+        l("Decoy a pawn: offer it so the recapture opens a file and a long diagonal — the queen check is already loaded.", "Atrae un peón: ofrécelo para que la recaptura abra una columna y una diagonal larga; el jaque de dama ya está cargado."),
         [],
         [marks('weak', "e8")[0], marks('key', "a4")[0]],
       ),
@@ -209,8 +209,8 @@ export const MASTERCLASS_MORE: Lesson[] = [
         "r1b1k1nr/2p1qpp1/p5n1/1p1Pp2p/4P2P/1QN3PB/PP3P2/R3K1NR w KQkq - 0 13",
         ["b7", "b5"],
         "a4 bxa4 Qxa4+ Bd7 Nb5 Kf8 Bxd7",
-        l("Your move. Pawn to a4.", "Tu turno. Peón a a4."),
-        l("a4! bxa4 opens the queenside. Qxa4+ is the point of the decoy — Bd7 blocks, Nb5 hits the queen and threatens the rook, Kf8 steps out, and Bxd7 wins the bishop pair with a lasting attack.", "¡a4! bxa4 abre el lado de dama. Da4+ es el punto del decoy: Ad7 bloquea, Cb5 ataca a la dama y amenaza la torre, Kf8 sale y Axd7 gana la pareja de alfiles con un ataque duradero."),
+        l("Your move. Decoy the pawn to open the queen's road.", "Tu turno. Atrae al peón para abrir el camino de la dama."),
+        l("a4! bxa4 opens the queenside. Qxa4+ is the point of the decoy — Bd7 blocks, Nb5 hits the queen and threatens the rook, Kf8 steps out, and Bxd7 keeps the bishop pair with a lasting edge.", "¡a4! bxa4 abre el lado de dama. Da4+ es el punto del decoy: Ad7 bloquea, Cb5 ataca a la dama y amenaza la torre, Kf8 sale y Axd7 conserva la pareja de alfiles con una ventaja duradera."),
         arrows('key', "a2a4"),
         [marks('weak', "e8")[0], marks('key', "a4")[0]],
       ),
@@ -234,7 +234,7 @@ export const MASTERCLASS_MORE: Lesson[] = [
     steps: [
       pattern(
         "1rr3k1/1Q3ppn/2pq4/p2Pp2p/Pp2P1nP/1P1N1NP1/2R2P2/5RK1 w - - 4 27",
-        l("Rook takes c6: whichever rook recaptures loses d6, then the second sacrifice wins the exchange.", "Torre toma en c6: quien capture pierde d6, y el segundo sacrificio gana el cambio."),
+        l("Deflection, twice: offer the rook so the recapture drags a defender away — then offer again on the weakened square.", "Desvío, dos veces: ofrece la torre para que la recaptura arrastre a un defensor; luego ofrece otra vez en la casilla debilitada."),
         [],
         [marks('weak', "g8")[0], marks('key', "c6")[0]],
       ),
@@ -242,7 +242,7 @@ export const MASTERCLASS_MORE: Lesson[] = [
         "1rr3k1/1Q3ppn/2pq4/p2Pp2p/Pp2P1nP/1P1N1NP1/2R2P2/5RK1 w - - 4 27",
         ["a8", "b8"],
         "Rxc6 Rxb7 Rxd6 f6 Rc6 Rxc6 dxc6",
-        l("Your move. Rook takes c6.", "Tu turno. La torre toma en c6."),
+        l("Your move. Deflect the defender — offer the rook on c6.", "Tu turno. Desvía al defensor: ofrece la torre en c6."),
         l("Rxc6! Rxb7 is forced — Rxd6 wins the pawn, and f6 walks into Rc6! again: Rxc6 dxc6, the recapturing pawn fixes Black's queenside while White keeps the attack and the better pawn structure.", "¡Txc6! Txb7 es forzado: Txd6 gana el peón, y f6 entra en ¡Tc6! otra vez: Txc6 dxc6, el peón que recaptura fija el lado de dama negro mientras las blancas mantienen el ataque y mejor estructura."),
         arrows('key', "c2c6"),
         [marks('weak', "g8")[0], marks('key', "c6")[0]],
@@ -267,7 +267,7 @@ export const MASTERCLASS_MORE: Lesson[] = [
     steps: [
       pattern(
         "r1bqr1k1/1p3pbp/2pp1np1/2n5/pPPNPB2/2N3PP/P4PB1/R2QR1K1 b - - 0 14",
-        l("Knight takes e6: trade into the bishop pair and a pawn wedge on e5.", "Caballo toma en e6: cambia a la pareja de alfiles y una cuña de peón en e5."),
+        l("Trade into the bishop pair: give the knight so the recapture leaves you two bishops and a pawn wedge fixing the center.", "Cambia hacia la pareja de alfiles: entrega el caballo para que la recaptura te deje dos alfiles y una cuña de peón fijando el centro."),
         [],
         [marks('weak', "g1")[0], marks('key', "e6")[0]],
       ),
@@ -275,7 +275,7 @@ export const MASTERCLASS_MORE: Lesson[] = [
         "r1bqr1k1/1p3pbp/2pp1np1/2n5/pPPNPB2/2N3PP/P4PB1/R2QR1K1 b - - 0 14",
         ["b3", "b4"],
         "Ne6 Nxe6 Bxe6 Bxd6 Bxc4 e5 Nd7",
-        l("Black to move. Knight takes e6.", "Juegan las negras. El caballo toma en e6."),
+        l("Black to move. Trade into the bishop pair and the wedge.", "Juegan las negras. Cambia hacia la pareja de alfiles y la cuña."),
         l("Ne6! Nxe6 is accepted — Bxe6 keeps the bishop pair, Bxd6 and Bxc4 win queenside pawns, and e5 fixes the center wedge. Engine verdict: about equal, but Black's compensation is positional and lasting.", "¡Ce6! Cxe6 se acepta: Axe6 mantiene la pareja de alfiles, Axd6 y Axc4 ganan peones de dama, y e5 fija la cuña central. Veredicto del motor: casi igual, pero la compensación negra es posicional y duradera."),
         arrows('key', "c5e6"),
         [marks('weak', "g1")[0], marks('key', "e6")[0]],
@@ -300,28 +300,28 @@ export const MASTERCLASS_MORE: Lesson[] = [
     steps: [
       pattern(
         "3N2R1/p4p2/kp3B2/3pP3/3P1nB1/n1r5/5P2/3b2K1 w - - 6 38",
-        l("Knight takes f7: drag the bishop off the king, then tour the knight through the ruins.", "Caballo toma en f7: arrastra al alfil lejos del rey y recorre las ruinas con el caballo."),
+        l("Decoy the bishop guarding the king: sacrifice to drag it off its square, then tour your knight through the ruins it left.", "Atrae al alfil que guarda al rey: sacrifica para arrastrarlo fuera de su casilla y luego pasea tu caballo por las ruinas."),
         [],
         [marks('weak', "a6")[0], marks('key', "f7")[0]],
       ),
       moment(
         "3N2R1/p4p2/kp3B2/3pP3/3P1nB1/n1r5/5P2/3b2K1 w - - 6 38",
         ["a4", "d1"],
-        "Nxf7 Bxg4 Rxg4 Ne6 Ng5 Rc6 Nxe6",
-        l("Your move. Knight takes f7.", "Tu turno. El caballo toma en f7."),
-        l("Nxf7! Bxg4 accepts the decoy bishop. Rxg4 recaptures — Ne6 and Ng5 tour the black king's ruins, Rc6! deflects, and Nxe6 wins the bishop: White comes out clearly ahead.", "¡Cxf7! Axg4 acepta el alfil de decoy. Txg4 recaptura: Ce6 y Cg5 recorren las ruinas del rey negro, ¡Tc6! desvía y Cxe6 gana el alfil: las blancas salen claramente por delante."),
+        "Nxf7 Bxg4 Rxg4 Ne6 Ng5",
+        l("Your move. Decoy the king's bishop off its square.", "Tu turno. Atrae al alfil del rey fuera de su casilla."),
+        l("Nxf7! Bxg4 accepts the decoy bishop. Rxg4 recaptures — Ne6 and Ng5 tour the black king's ruins with tempo. Honest verdict: best defence (...Ng5) trades the tour knight and material stays level; White's gain is activity, not a piece.", "¡Cxf7! Axg4 acepta el alfil de cebo. Txg4 recaptura: Ce6 y Cg5 recorren las ruinas del rey negro con tempo. Veredicto honesto: la mejor defensa (...Cg5) cambia al caballo de gira y el material queda igual; la ganancia blanca es actividad, no una pieza."),
         arrows('key', "d8f7"),
         [marks('weak', "a6")[0], marks('key', "f7")[0]],
       ),
       {
         kind: 'walk',
-        fen: "8/p7/kpr1NB2/3pP3/3P2R1/n7/5P2/6K1 b - - 0 41",
-        text: l("Watch the rest: the knight tour ends, the bishops declare.", "Mira el resto: el recorrido del caballo termina, los alfiles sentencian."),
-        line: "Rxe6 f4 Re8 f5 Nc2 Bg5",
+        fen: "8/p7/kp2nB2/3pP1N1/3P2R1/n1r5/5P2/6K1 b - - 2 40",
+        text: l("Watch the rest: the tour knight is traded, the pawns roll.", "Mira el resto: el caballo de gira se cambia, los peones avanzan."),
+        line: "Ng5 Rxg5 Rc6 f4 Nc2 f5 Nd4",
         side: 'w',
         mode: 'watch',
-        notes: { 1: l("Pawn f4 opens the bishop's diagonal.", "El peón en f4 abre la diagonal del alfil."), 3: l("f5 drives into Black's camp — the king has no shelter.", "f5 penetra en el campamento negro: el rey no tiene refugio."), 5: l("Bishop g5 seals it — White is simply winning.", "El alfil en g5 lo sella: las blancas ganan simplemente.") },
-        theirNotes: { 0: l("Rook recaptures the knight — White keeps the attack.", "La torre recaptura el caballo: las blancas mantienen el ataque."), 2: l("Rook e8 defends — too passive to save the position.", "La torre en e8 defiende: demasiado pasiva para salvar la posición."), 4: l("Knight c2 raids — Black is lost on every wing.", "El caballo en c2 incursiona: las negras están perdidas en ambas alas.") },
+        notes: { 1: l("Rook recaptures — material is level; the pawns and bishops play now.", "La torre recaptura: material igual; ahora juegan los peones y los alfiles."), 3: l("f4 starts the pawn roll toward the exposed king.", "f4 inicia el avance de peones hacia el rey expuesto."), 5: l("f5 penetrates — the initiative is White's, the material level.", "f5 penetra: la iniciativa es blanca, el material igual.") },
+        theirNotes: { 0: l("Knight takes the tour knight — best defence.", "El caballo toma al de gira: mejor defensa."), 2: l("Rook c6 deflects with tempo.", "Torre en c6 desvía con tempo."), 4: l("Knight c2 raids — Black grabs what he can.", "El caballo en c2 incursiona: las negras toman lo que pueden."), 6: l("Knight d4 — material level, White keeps the initiative.", "Caballo en d4: material igual, las blancas conservan la iniciativa.") },
       },
     ],
   },

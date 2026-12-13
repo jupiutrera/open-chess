@@ -6,7 +6,7 @@
       "steps": [
         "Le roi noir est enfermé par son propre pion et sa tour. Comptez ses cases de fuite : presque aucune.",
         "À vous de jouer. Sacrifiez le cavalier — ouvrez la cage.",
-        "Regardez la suite : les échecs de tour des Noirs meurent, la course du pion est déjà perdue."
+        "Regardez la suite : les échecs désespérés de la tour échouent, et les Blancs convertissent la finale."
       ],
       "why": {
         "1": "Cxe5 attire la tour hors de d7. Cd7+ attire le fou. cxd7 : le pion court à la dame pendant que le roi reste enfermé."
@@ -14,15 +14,15 @@
       "notes": {
         "2": {
           "1": "La tour prend la tour d'échec — le pion passé a fait le vrai travail.",
-          "3": "b6 bloque la route de la tour vers le pion — la cage tient quand même.",
-          "5": "Tour en a1 aux aguets pendant que le pion c se prépare à courir."
+          "3": "b6 ! Le pion en d tombe quoi que fassent les Blancs — la tour en d8 le prend au coup suivant — alors les Blancs ouvrent une seconde course côté dame.",
+          "5": "Ta1 ! La tour qui donnait échec a disparu et la dernière tour noire est traînée en d7 — les Blancs gagnent la finale."
         }
       },
       "theirNotes": {
         "2": {
           "0": "Les Noirs donnent échec avec la tour — un coup désespéré.",
           "2": "Tour en d8 couvre la case du pion.",
-          "4": "La tour prend le pion — mais la tour et le pion c blancs gagnent la course."
+          "4": "La tour prend le pion — mais elle est traînée en d7, loin des pions côté dame, et les Blancs restent gagnants."
         }
       }
     }
