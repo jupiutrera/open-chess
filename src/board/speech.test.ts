@@ -23,4 +23,18 @@ describe('spokenSan', () => {
     expect(spokenSan('e8=Q+', t)).toBe('e8, promotes to Queen, check')
     expect(spokenSan('Qh7#', t)).toBe('Queen h7, checkmate')
   })
+  it('names the pieces of a variant by its own letters', () => {
+    // capablanca: "a" is the archbishop and "c" the chancellor, not a bishop or a castle
+    const names: Record<string, string> = { a: 'Archbishop', c: 'Chancellor', n: 'Knight', k: 'King' }
+    const name = (letter: string) => names[letter]
+    expect(spokenSan('Ac4', t, name)).toBe('Archbishop c4')
+    expect(spokenSan('Cxf3+', t, name)).toBe('Chancellor takes f3, check')
+    expect(spokenSan('Nf3', t, name)).toBe('Knight f3')
+    expect(spokenSan('e8=A', t, name)).toBe('e8, promotes to Archbishop')
+    expect(spokenSan('b4', t, name)).toBe('b4')
+    expect(spokenSan('O-O', t, name)).toBe('castles kingside')
+  })
+  it('does not read a variant letter as a standard piece without the names', () => {
+    expect(spokenSan('Ac4', t)).toBe('Ac4')
+  })
 })

@@ -143,6 +143,7 @@
       "engine": "Najlepsze warianty Stockfisha"
     },
     "inProgress": "Trwa partia przeciwko {{name}}",
+    "gameVs": "Partia przeciwko {{name}}",
     "movesPlayed_one": "{{count}} ruch",
     "movesPlayed_other": "Liczba ruchów: {{count}}",
     "continue": "Kontynuuj",
@@ -188,6 +189,7 @@
     "replaceSavedLocal": "Masz niedokończoną partię dwóch graczy. Rozpoczęcie nowej spowoduje jej odrzucenie.",
     "abortNote": "Dopóki obie strony nie wykonają ruchu, „Przerwij” kończy partię bez wyniku.",
     "reasonHint": "Podpowiedzi są dostępne w Twoim ruchu",
+    "reasonHintBack": "Wróć do ostatniego ruchu, aby zobaczyć podpowiedź",
     "reasonUndo": "Nie ma jeszcze ruchów do cofnięcia",
     "reasonDraw": "Remis można zaproponować, gdy obie strony wykonają ruch",
     "reasonWait": "Poczekaj na: {{name}}",
@@ -880,6 +882,7 @@
     "ratingChange": "Ranking {{before}} → {{after}}",
     "replaceSaved": "Masz niedokończoną partię ligową przeciwko {{name}}. Rozpoczęcie kolejnej oznacza przegraną w tej partii.",
     "discardSaved": "Niedokończona partia ligowa przeciwko {{name}} zostanie usunięta i będzie liczona jako przegrana.",
+    "saved": "Partia zapisana. Możesz ją kontynuować w zakładce Liga; jeśli wcześniej zaczniesz inną, zostanie policzona jako przegrana.",
     "ratedRules": "Partia rankingowa: bez pomocy, a niedokończona liczy się jako przegrana.",
     "clockInc": "{{min}} min + {{inc}} s na ruch",
     "clockNoInc": "{{min}} min, bez dodawania czasu",

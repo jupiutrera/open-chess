@@ -143,6 +143,7 @@
       "engine": "Le linee migliori di Stockfish"
     },
     "inProgress": "Partita in corso contro {{name}}",
+    "gameVs": "Partita contro {{name}}",
     "movesPlayed_one": "{{count}} mossa",
     "movesPlayed_other": "{{count}} mosse",
     "continue": "Riprendi",
@@ -188,6 +189,7 @@
     "replaceSavedLocal": "Hai una partita a due giocatori non finita. Iniziarne un'altra la scarterà.",
     "abortNote": "Finché entrambi i colori non hanno mosso, «Annulla partita» la chiude senza risultato.",
     "reasonHint": "I suggerimenti sono per il tuo turno",
+    "reasonHintBack": "Torna all'ultima mossa per chiedere un suggerimento",
     "reasonUndo": "Ancora nessuna mossa da annullare",
     "reasonDraw": "Puoi proporre patta quando entrambi i colori hanno mosso",
     "reasonWait": "Aspetta {{name}}",
@@ -880,6 +882,7 @@
     "ratingChange": "Rating {{before}} → {{after}}",
     "replaceSaved": "Hai una partita di lega non finita contro {{name}}. Iniziarne un’altra la conta come sconfitta.",
     "discardSaved": "La partita di lega non finita contro {{name}} verrà eliminata e conterà come sconfitta.",
+    "saved": "Partita salvata. Puoi riprenderla da Lega; se ne inizi un'altra prima, conterà come sconfitta.",
     "ratedRules": "Partita valida per il rating: senza aiuti, e lasciarla a metà conta come sconfitta.",
     "clockInc": "{{min}} min + {{inc}} s a mossa",
     "clockNoInc": "{{min}} min, senza incremento",

@@ -46,6 +46,7 @@ import { parsePosition } from '../variants/fen'
 import { variantMaterial } from '../variants/material'
 import { variantSource } from '../variants/review'
 import { loadRules, type Rules } from '../variants/rules'
+import { pieceNameKey } from '../variants/VariantBoard'
 import { VariantPositionBoard } from '../variants/VariantPositionBoard'
 
 type Mode = 'summary' | 'moves'
@@ -452,11 +453,13 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
   const variantName = variant ? t(`variants.v.${variant.id}.name`) : undefined
   // a retry is one move: none while the one just tried is being looked at
   const movable = retry === 'waiting' && !variation && !!current
+  // a variant's letters are read with that variant's names, as during the game ("Ac4" is an archbishop)
+  const spokenPiece = variant ? (letter: string) => t(pieceNameKey(letter, variant.fairy)) : undefined
   const announcement = !inMoves
     ? ''
     : current
       ? [
-          `${moveNumberLabel(at, parsed.startFen, '...')} ${coachSentence(current, retry, spokenSan(current.san, t), t)}`,
+          `${moveNumberLabel(at, parsed.startFen, '...')} ${coachSentence(current, retry, spokenSan(current.san, t, spokenPiece), t)}`,
           why && !retry ? describeWhy(why, t, i18n.language) : '',
         ]
           .filter(Boolean)

@@ -936,7 +936,8 @@ cg-board square.right {
   background: var(--sq-last);
 }
 .vsq.sel::before {
-  background: rgba(20, 85, 30, 0.5);
+  /* as the standard board's selected square */
+  background: rgba(255, 255, 51, 0.5);
 }
 .vsq.check::before {
   background: radial-gradient(ellipse at center, var(--sq-check) 0%, rgba(231, 0, 0, 0.55) 30%, rgba(169, 0, 0, 0) 85%);
@@ -1002,14 +1003,22 @@ cg-board square.right {
   width: 30%;
   height: 30%;
   border-radius: 50%;
-  background: rgba(20, 85, 30, 0.5);
+  /* the standard board's dots and rings */
+  background: rgba(0, 0, 0, 0.16);
   pointer-events: none;
 }
 .vdest.capture {
   width: 100%;
   height: 100%;
   border-radius: 0;
-  background: radial-gradient(transparent 0%, transparent 78%, rgba(20, 85, 0, 0.35) 80%);
+  background: radial-gradient(transparent 0%, transparent 77%, rgba(0, 0, 0, 0.16) 79%);
+}
+/* pointing at a destination shades the whole square, as on the standard board */
+.vsq.dest:hover .vdest {
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  background: rgba(0, 0, 0, 0.12);
 }
 /* variant boards: queued premoves and their destinations, in the standard board's premove blue */
 .vsq.premove::before {

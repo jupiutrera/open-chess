@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { useNavigate, useParams } from 'react-router-dom'
+import { useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { SlidersHorizontal, Timer, Users } from '@phosphor-icons/react'
@@ -68,7 +68,9 @@ function Setup({ variant }: { variant: Variant }) {
     setAutoFlip(v)
     rememberSetup(variant, { autoFlip: v })
   }
-  const [sheet, setSheet] = useState<'time' | 'assist' | 'local' | null>(null)
+  // "new game" after a game between two players comes back to its own options
+  const [params] = useSearchParams()
+  const [sheet, setSheet] = useState<'time' | 'assist' | 'local' | null>(params.get('vs') === 'human' ? 'local' : null)
   const { live, discard, sheet: discardSheet } = useVariantLive()
   const assist = useSettings((s) => s.assist)
   const helps = Object.entries(assist).filter(([k, on]) => on && !VARIANT_NO_ASSIST.includes(k as keyof typeof assist)).length

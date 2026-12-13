@@ -143,6 +143,7 @@
       "engine": "Les meilleures lignes de Stockfish"
     },
     "inProgress": "Partie en cours contre {{name}}",
+    "gameVs": "Partie contre {{name}}",
     "movesPlayed_one": "{{count}} coup",
     "movesPlayed_other": "{{count}} coups",
     "continue": "Reprendre",
@@ -188,6 +189,7 @@
     "replaceSavedLocal": "Vous avez une partie à deux joueurs non terminée. En commencer une autre l'abandonnera.",
     "abortNote": "Tant que les deux camps n'ont pas joué, « Annuler la partie » la termine sans résultat.",
     "reasonHint": "Les indices sont pour votre tour",
+    "reasonHintBack": "Revenez au dernier coup pour demander un indice",
     "reasonUndo": "Aucun coup à reprendre pour l'instant",
     "reasonDraw": "Vous pourrez proposer nulle quand les deux camps auront joué",
     "reasonWait": "Attendez {{name}}",
@@ -880,6 +882,7 @@
     "ratingChange": "Classement {{before}} → {{after}}",
     "replaceSaved": "Tu as une partie de ligue inachevée contre {{name}}. En commencer une autre la compte comme une défaite.",
     "discardSaved": "La partie de ligue inachevée contre {{name}} sera supprimée et comptera comme une défaite.",
+    "saved": "Partie enregistrée. Reprenez-la depuis Ligue ; si vous en commencez une autre avant, elle comptera comme une défaite.",
     "ratedRules": "Partie classée : sans aide, et la laisser inachevée compte comme une défaite.",
     "clockInc": "{{min}} min + {{inc}} s par coup",
     "clockNoInc": "{{min}} min, sans incrément",

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { Navigate, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { ArrowCounterClockwise, Flag, Handshake, Lightbulb, SlidersHorizontal, X } from '@phosphor-icons/react'
+import { ArrowCounterClockwise, Flag, Handshake, SlidersHorizontal, X } from '@phosphor-icons/react'
 import { BoardLayout } from '../../board/BoardLayout'
 import { EvalBar, EvalStrip } from '../../board/EvalBar'
 import { PlayerBar, SideAvatar, sideBar } from '../../board/PlayerBar'
@@ -19,10 +19,12 @@ import { useSettings } from '../../settings'
 import { botAcceptsDraw, botName } from '../play/bots'
 import { AssistToggles } from '../play/AssistToggles'
 import { BotAvatar, type Mood } from '../play/BotAvatar'
-import { ActionButton, ActionRow, BotCard, BotFailedAlert, BotTitle, EndActions, GameHeading, GameMoves, GameNav, GameSidePanel, ResignSidesSheet } from '../play/game/GamePanel'
+import { ActionButton, ActionRow, BotCard, BotFailedAlert, BotTitle, EndActions, GameHeading, GameMoves, GameNav, GameSidePanel, HintButton, ResignSidesSheet } from '../play/game/GamePanel'
 import { botMood, userOutcome } from '../play/game/result'
+import { takebackPlies } from '../play/game/takeback'
 import { useBotChat } from '../play/game/useBotChat'
 import { useBotTurn } from '../play/game/useBotTurn'
+import { useFreshMoves } from '../play/game/useFreshMoves'
 import { useGameEnd } from '../play/game/useGameEnd'
 import { useLiveGameAutosave } from '../play/game/useLiveGameAutosave'
 import { gradeBadge } from '../play/game/gradeBadge'
@@ -34,13 +36,13 @@ import { winPercent } from '../review/classify'
 import { strengthFor, variantById, type Variant } from './catalog'
 import { FairyEngine } from './fairyEngine'
 import { VARIANT_NO_ASSIST } from './assist'
-import { parsePosition, type Position, type VariantMove } from './fen'
+import { castlingRook, parsePosition, type Position, type VariantMove } from './fen'
 import { variantMaterial } from './material'
 import { rivalById } from './rival'
 import { loadRules, type Rules } from './rules'
 import { useVariantAssist } from './useVariantAssist'
 import { useVariantGame } from './useVariantGame'
-import { VariantBoard } from './VariantBoard'
+import { VariantBoard, pieceNameKey, type BoardShape } from './VariantBoard'
 
 /** The variant from the URL, once the rules library has loaded. */
 export default function VariantPlay() {
@@ -82,6 +84,7 @@ export default function VariantPlay() {
 
 const NO_MOVES: VariantMove[] = []
 const NO_SQUARES: string[] = []
+const NO_SHAPES: BoardShape[] = []
 const other = (s: Side): Side => (s === 'w' ? 'b' : 'w')
 
 /** The pieces each side has taken and who is ahead, at the viewed position. */
@@ -221,24 +224,13 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
 
   // the bot reacts to captures and checks, without talking on every move
   const moveCount = game.moves.length
-  const seen = useRef(moveCount)
-  // the moves of a resumed game coming back are not moves to comment on; only once, a rematch clears it
-  const resuming = useRef(!!resumed && moveCount === 0)
-  useEffect(() => {
-    const before = seen.current
-    seen.current = moveCount
-    if (resuming.current && before === 0 && moveCount > 0) {
-      resuming.current = false
-      return
-    }
-    // a takeback or a rematch is not a move to comment on either
-    if (twoPlayers || moveCount !== before + 1 || endRef.current) return
-    const i = moveCount - 1
+  // a takeback, a resumed game or a rematch brings old moves back: those are not moves to comment on
+  const fresh = useFreshMoves(moveCount, resumed?.moves?.length ?? 0, (i, count) => {
+    if (twoPlayers || endRef.current) return
     const uci = game.moves[i]
     const taken = isUciMove(uci) ? parsePosition(game.fens[i]).pieces.get(parseUci(uci).to) : undefined
-    botChat.react({ san: game.sans[i], byBot: game.colorAt(i) === botSide, captured: taken?.letter }, moveCount)
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [moveCount])
+    botChat.react({ san: game.sans[i], byBot: game.colorAt(i) === botSide, captured: taken?.letter }, count)
+  })
 
   // before both sides have moved, the game can be dropped without a result
   const canAbort = moveCount < 2
@@ -338,6 +330,12 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
   // the clock re-renders this screen every 100ms: the board's props stay the same objects between moves
   const suggested = assist.suggest && userTurn && !twoPlayers ? help.lines[0]?.pv[0] : undefined
   const suggestion = useMemo(() => (suggested && isUciMove(suggested) ? parseUci(suggested) : null), [suggested])
+  // the arrows of the standard board: the asked-for hint in pale green, the always-on suggestion in green (the hint wins)
+  const arrows = useMemo<BoardShape[]>(() => {
+    if (!game.atLive) return NO_SHAPES
+    if (hint) return [{ orig: hint.from, dest: hint.to, brush: 'paleGreen' }]
+    return suggestion ? [{ orig: suggestion.from, dest: suggestion.to, brush: 'green' }] : NO_SHAPES
+  }, [game.atLive, hint, suggestion])
   const shownGrade = gradeBadge(
     game.ply,
     (p) => {
@@ -352,6 +350,9 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
   )
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const badge = useMemo(() => shownGrade, [shownGrade?.square, shownGrade?.quality])
+  // a castling move slides its rook too, as on the standard board
+  const { lastMove, fens, ply, position: shown, slide } = game
+  const rookMove = useMemo(() => (slide && lastMove && shown && ply > 0 ? castlingRook(parsePosition(fens[ply - 1]), shown, lastMove) : null), [slide, lastMove, fens, ply, shown])
   const qualityList = game.moves.map((_, i) => help.quality(i + 1))
   const qualityKey = qualityList.join()
   // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -359,7 +360,7 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
   // the bot notices a blunder, as in standard chess
   const lastFeedback = help.quality(moveCount)
   useEffect(() => {
-    if (lastFeedback === 'blunder' && !endRef.current) botChat.remark('blunder', 0.7, moveCount)
+    if (lastFeedback === 'blunder' && !endRef.current && fresh.isFresh(moveCount)) botChat.remark('blunder', 0.7, moveCount)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [lastFeedback])
   const onUserMove = (m: VariantMove) => {
@@ -371,7 +372,7 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
   }
 
   const showHint = async () => {
-    if (twoPlayers || game.turn !== userColor || endRef.current) return
+    if (twoPlayers || game.turn !== userColor || !game.atLive || endRef.current) return
     const g = game.current()
     if (!g) return
     const fen = g.fen
@@ -386,7 +387,7 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
   }
 
   // back to the user's own last move: both plies when the bot has already answered
-  const undoPlies = twoPlayers ? 1 : game.turn === userColor ? 2 : 1
+  const undoPlies = takebackPlies(game.turn, twoPlayers ? null : userColor)
   const takeback = () => {
     if (endRef.current || moveCount < undoPlies) return
     // the bot's search is stopped here; its turn is cancelled by the position change
@@ -436,7 +437,8 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
     else if (kind === 'draw') void finish({ result: '1/2-1/2', reason: 'agreement' })
   }
 
-  const setup = `/variants/${variant.id}`
+  // after a game between two players, back to the options of another one
+  const setup = `/variants/${variant.id}${twoPlayers ? '?vs=human' : ''}`
   const abort = () => {
     aborted.current = true
     clock.stop()
@@ -450,7 +452,7 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
     // against the bot the colours swap; two players at one screen keep their seats
     const c = twoPlayers ? userColor : other(userColor)
     engine.current?.cancel()
-    resuming.current = false
+    fresh.reset()
     resetEnd()
     autosave.forget()
     botTurn.reset()
@@ -478,6 +480,8 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
   const numbering = useMemo(() => moveNumbering(game.startFen), [game.startFen])
   const { sans, colorAt } = game
   const spoken = useMemo(() => sans.map((san, i) => ({ san, color: colorAt(i) })), [sans, colorAt])
+  // the variant's letters are not all standard pieces: "A" may be an archbishop or an amazon
+  const pieceName = useMemo(() => (letter: string) => t(pieceNameKey(letter, variant.fairy)), [t, variant.fairy])
 
   if (!game.ready || !game.position) return <BoardScreenSkeleton />
   const position = game.position
@@ -524,7 +528,7 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
 
   return (
     <>
-      <GameAnnouncer moves={spoken} result={end ? endAnnouncement(end, twoPlayers ? undefined : userColor, t) : null} />
+      <GameAnnouncer moves={spoken} pieceName={pieceName} result={end ? endAnnouncement(end, twoPlayers ? undefined : userColor, t) : null} />
       <BoardLayout
         above={showEval ? <EvalStrip score={help.score} orientation={orientation} /> : undefined}
         top={bar(other(orientation))}
@@ -538,12 +542,13 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
             moves={userMoves}
             lastMove={game.lastMove}
             slide={game.slide}
+            rookMove={rookMove}
             checked={game.atLive ? game.checked : NO_SQUARES}
             marks={variant.marks}
             onMove={onUserMove}
             outcome={end && game.atLive ? end : null}
             premoves={!twoPlayers && !end && game.atLive ? userColor : undefined}
-            hint={game.atLive ? (hint ?? suggestion) : null}
+            shapes={arrows}
             badge={badge}
           />
         }
@@ -577,13 +582,7 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
                 ) : (
                   <>
                     {!twoPlayers && (
-                      <ActionButton
-                        icon={<Lightbulb size={22} weight="bold" />}
-                        label={t('play.hint')}
-                        onClick={showHint}
-                        disabled={game.turn !== userColor || !game.atLive}
-                        reason={t('play.reasonHint')}
-                      />
+                      <HintButton onClick={showHint} yourTurn={game.turn === userColor} atLive={game.atLive} />
                     )}
                     <ActionButton
                       icon={<ArrowCounterClockwise size={22} weight="bold" />}
