@@ -49,7 +49,7 @@ export function GameOverDialog({
   userColor?: 'w' | 'b'
   open: boolean
   onClose: () => void
-  /** left out where there is no review (variants) */
+  /** left out where the game is not saved to be reviewed */
   onReview?: () => void
   onRematch?: () => void
   onNew?: () => void

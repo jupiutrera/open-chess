@@ -71,8 +71,10 @@ export function epd(fen: string): string {
 
 /** How a move list from this FEN is numbered: its first move number and whether Black moves first. */
 export function moveNumbering(fen: string): { startNumber: number; blackFirst: boolean } {
-  const parts = fen.split(' ')
-  return { startNumber: Math.max(1, Number(parts[5]) || 1), blackFirst: parts[1] === 'b' }
+  const parts = fen.trim().split(/\s+/)
+  // the move number is the last field: a variant's FEN may carry a counter of its own before the clocks
+  const last = parts.length >= 6 ? parts[parts.length - 1] : undefined
+  return { startNumber: Math.max(1, Number(last) || 1), blackFirst: parts[1] === 'b' }
 }
 
 /** Converts a list of UCI moves from a FEN to SAN. */

@@ -1,11 +1,13 @@
+import { useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 import { ArrowsClockwise, CaretLeft, CaretRight } from '@phosphor-icons/react'
-import { uciLineToSan } from '../../chess/util'
 import type { PvLine } from '../../engine/engine'
 import { EngineLine } from '../analysis/EngineLine'
+import { lineSans, type ReviewRules } from './rules'
 
 /** The stored engine lines for the viewed position; picking one draws its first move. */
 export function EngineLines({
+  rules,
   fen,
   lines,
   missing,
@@ -15,6 +17,8 @@ export function EngineLines({
   onStep,
   onReanalyze,
 }: {
+  /** the rules the game was played by: they write the lines' moves */
+  rules: ReviewRules
   fen: string
   lines?: PvLine[]
   /** review made before lines were stored */
@@ -28,6 +32,9 @@ export function EngineLines({
   onReanalyze: () => void
 }) {
   const { t } = useTranslation()
+  // written once per position and pick: a variant's rules play every move on a board of their own.
+  // The picked line shows all its moves, the one on the board in bold
+  const shown = useMemo(() => (lines ?? []).slice(0, 2).map((l, i) => lineSans(rules, fen, l.pv, picked === i ? undefined : 6)), [rules, fen, lines, picked])
   if (missing)
     return (
       <div className="flex items-center gap-3 border-b border-line px-4 py-2">
@@ -43,8 +50,7 @@ export function EngineLines({
     <div className="border-b border-line py-1" role="group" aria-label={t('review.engineLines')}>
       {lines.slice(0, 2).map((l, i) => {
         const open = picked === i
-        // the picked line shows all its moves, the one on the board in bold
-        const sans = uciLineToSan(fen, l.pv, open ? undefined : 6)
+        const sans = shown[i]
         return (
           <div key={i} className={open ? 'bg-raise' : ''}>
             <EngineLine score={l.score} sans={sans} open={open} step={step} pressed={open} onClick={() => onPick(i)} />

@@ -116,6 +116,8 @@ export interface Strength {
   elo?: number
   /** how long it may think, in ms */
   movetime: number
+  /** a depth to stop at when it gets there before the time is up (the review's search) */
+  depth?: number
   /** how often it plays any legal move instead, for ratings below what the limiter reaches */
   random: number
 }

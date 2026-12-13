@@ -17,10 +17,13 @@ export function Coach({
   onBest,
   onRetry,
   opening,
+  variant,
 }: {
   move?: MoveReview
   /** named at the start position, where there is no move to judge yet */
   opening?: string
+  /** the variant's name, in the opening's place for a variant game */
+  variant?: string
   why: Explanation | null
   retry: RetryPhase | null
   variation: boolean
@@ -32,9 +35,9 @@ export function Coach({
     return (
       <div className="border-b border-line p-4">
         <p className="font-bold">{t('review.graphStart')}</p>
-        {opening && (
+        {(variant || opening) && (
           <p className="mt-0.5 text-ui text-fg-2">
-            {t('review.opening')}: {opening}
+            {variant ? `${t('review.variant')}: ${variant}` : `${t('review.opening')}: ${opening}`}
           </p>
         )}
       </div>

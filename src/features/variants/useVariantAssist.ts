@@ -1,43 +1,23 @@
 import { useEffect, useRef, useState } from 'react'
 import type { GameEnd, Side } from '../../chess/types'
 import { fenTurn } from '../../chess/util'
-import type { Score } from '../../engine/engine'
 import { GRADE_WINDOW, gradeStart } from '../play/useAssist'
-import { classifyMoves, type GradeRules, type PositionEval, type Quality } from '../review/classify'
-import { PV_KEEP } from '../review/positionEval'
-import type { AssistSettings } from '../../settings'
-import type { Strength, Variant } from './catalog'
+import { classifyMoves, type PositionEval, type Quality } from '../review/classify'
+import { useSettings, type AssistSettings } from '../../settings'
+import type { Variant } from './catalog'
 import { FairyEngine } from './fairyEngine'
+import { endScore, variantEval, variantGradeRules } from './review'
 import type { Rules } from './rules'
 
-/** A short look at full strength: the helps must keep up with the game. */
-const LOOK: Strength = { movetime: 1000, random: 0 }
-/** Two lines: the second is what tells a "great" move apart. */
-const MULTIPV = 2
 const NO_LINES: PositionEval['lines'] = []
 const MAX_TRIES = 3
 const RETRY_MS = 1000
 
-/** The score of the position a game ended in, from White's side, as the review scores a mate or a draw. */
-export function endScore(end: GameEnd): Score {
-  if (end.result === '1-0') return { mate: 0, cp: 1 }
-  if (end.result === '0-1') return { mate: 0, cp: -1 }
-  return { cp: 0 }
-}
-
-/** The variant's rules as the move grading asks for them; no variant has an opening book or "brilliant" sacrifices. */
-export function variantGradeRules(rules: Rules, variant: Variant): GradeRules {
-  return {
-    legalCount: (fen) => rules.inspect(variant, fen).legalCount,
-    san: (fen, uci) => rules.inspect(variant, fen, uci).san,
-    isSacrifice: () => false,
-  }
-}
-
 /**
  * The helps of a game against a bot, in a variant: evaluation, the engine's suggestion and
  * move feedback, from a Fairy-Stockfish of its own (the bot's search can't be shared: a single-threaded
- * worker is only stopped by ending it). Jobs run one after another and are kept per position.
+ * worker is only stopped by ending it). Jobs run one after another and are kept per position. The
+ * search is the review's, so a move gets the same label here and when the game is reviewed.
  */
 export function useVariantAssist({
   assist,
@@ -74,6 +54,7 @@ export function useVariantAssist({
   paused: boolean
 }) {
   const enabled = on && (assist.eval || assist.suggest || assist.feedback)
+  const depth = useSettings((s) => s.reviewDepth)
   const engine = useRef<FairyEngine | null>(null)
   // once the screen is gone, searches still queued must not start a new worker
   const gone = useRef(false)
@@ -116,21 +97,21 @@ export function useVariantAssist({
   /** The position after `i` moves of this game. */
   const evaluate = (i: number): Promise<PositionEval> => {
     const fen = fens[i]
-    let p = evals.current.get(fen)
+    // by depth too: a search made before the setting changed is not this one
+    const key = `${depth}|${fen}`
+    let p = evals.current.get(key)
     if (!p) {
       if (over && i === fens.length - 1) p = Promise.resolve({ fen, lines: [], score: endScore(over) })
       else {
-        // Fairy-Stockfish needs the moves, not a bare position: repetitions and the variants' counters
         const played = moves.slice(0, i)
-        p = run((e) => e.search(variant, startFen, [...played], LOOK, fenTurn(fen), MULTIPV)).then((r) => {
-          if (!r?.lines[0]) throw new Error('search interrupted')
-          const lines = r.lines.map((l) => ({ ...l, pv: l.pv.slice(0, PV_KEEP) }))
-          return { fen, lines, score: lines[0].score }
+        p = run((e) => variantEval(e, variant, startFen, [...played], fen, depth)).then((r) => {
+          if (!r) throw new Error('search interrupted')
+          return r
         })
       }
-      evals.current.set(fen, p)
+      evals.current.set(key, p)
       // failures are not kept, so the position is evaluated again next time
-      p.catch(() => evals.current.get(fen) === p && evals.current.delete(fen))
+      p.catch(() => evals.current.get(key) === p && evals.current.delete(key))
     }
     return p
   }

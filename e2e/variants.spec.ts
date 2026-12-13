@@ -37,22 +37,34 @@ test('a variant game against a bot runs a clock, comes back after a reload and l
   await page.getByRole('dialog').getByRole('button', { name: 'Resign' }).click()
   const over = page.getByRole('dialog', { name: 'You lost' })
   await expect(over).toBeVisible()
-  // the review of a variant game is its replay on the variant's own board
+  // a variant game is reviewed like any other: the same screen, on the variant's own board
   await over.getByRole('button', { name: 'Game review' }).click()
-  await expect(page).toHaveURL(/#\/variants\/gardner\/play\?game=/)
-  // the replay: nothing to play or review, only to step through and play again
-  await expect(page.getByRole('button', { name: 'Game review' })).toHaveCount(0)
-  await expect(page.getByRole('heading', { name: 'Gardner', level: 1 })).toBeVisible()
-  await expect(page.getByText('You lost by resignation')).toBeVisible()
+  await expect(page).toHaveURL(/#\/review\/[\w-]+$/)
+  const reviewUrl = page.url()
+  await expect(page.getByRole('heading', { name: 'Game review', level: 1 })).toBeVisible()
+  // Fairy-Stockfish analyses it, as Stockfish does a standard game
+  const start = page.getByRole('button', { name: 'Start review' })
+  await expect(start).toBeVisible({ timeout: 90_000 })
+  await expect(page.getByRole('rowheader', { name: 'Accuracy', exact: true })).toBeVisible()
+  await expect(page.getByText('Variant: Gardner')).toBeVisible()
   await expect(page.locator('[data-sq="b2"]')).toHaveAccessibleName('b2')
-  await expect(page.getByRole('button', { name: 'Rematch' })).toBeVisible()
+  await expect(page.locator('[data-sq="a6"]')).toHaveCount(0)
   await expect(page.getByRole('button', { name: 'Resign' })).toHaveCount(0)
+  // the moves view: the first move with its verdict and the engine's lines
+  await start.click()
+  await expect(page).toHaveURL(/ply=1/)
+  await expect(page.getByRole('group', { name: 'Engine lines' })).toBeVisible()
+  await expect(page.getByRole('button', { name: /^1\. b3/ })).toBeVisible()
 
   await page.goto('/#/games')
   const row = page.getByRole('link', { name: /Lola.*Gardner/ })
   await expect(row).toBeVisible()
   await row.click()
-  await expect(page).toHaveURL(/#\/variants\/gardner\/play\?game=/)
+  await expect(page).toHaveURL(reviewUrl)
+  await expect(page.getByRole('button', { name: 'Start review' })).toBeVisible()
+  // a link to the old replay of a saved game still lands on it
+  await page.goto(`/#/variants/gardner/play?game=${reviewUrl.split('/').pop()}`)
+  await expect(page).toHaveURL(reviewUrl)
 
   // the saved game in progress is gone: the variants list offers nothing to continue
   await page.goto('/#/variants')

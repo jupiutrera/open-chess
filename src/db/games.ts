@@ -99,7 +99,7 @@ export function useRecentGames(limit = 20): GameRow[] | undefined {
 
 /** Games the user played and reviewed: what the training profile and the mistake puzzles read. */
 export function reviewedUserGames(): Promise<GameRow[]> {
-  return db.games.filter((g) => !g.deleted && !!g.review && !!g.userColor).toArray()
+  return db.games.filter((g) => !g.deleted && !!g.review && !!g.userColor && !g.variant).toArray()
 }
 
 /** Every game against a bot, deleted ones included: callers skip tombstones themselves. */

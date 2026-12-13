@@ -60,4 +60,19 @@ describe('positionEval', () => {
     expect(getCachedEval(14, fen, undefined)).toBeUndefined()
     expect(getCachedEval(14, 'x2999 w - - 0 1', undefined)).toBeDefined()
   })
+
+  it('keeps the same FEN apart under other rules', () => {
+    const pos = toPositionEval(fen, result(['e2e4']))
+    putCachedEval(14, pos, undefined, 'atomic')
+    expect(getCachedEval(14, fen, undefined, 'atomic')).toBe(pos)
+    expect(getCachedEval(14, fen, undefined)).toBeUndefined()
+    expect(getCachedEval(14, fen, undefined, 'horde')).toBeUndefined()
+  })
+
+  it('reads the halfmove clock past the three-check counter', () => {
+    // the counter sits before the clocks: this position has two moves a repetition could go back over
+    const checks = 'rnbqkb1r/pppppppp/5n2/8/8/5N2/PPPPPPPP/RNBQKB1R w KQkq - 3+3 2 2'
+    expect(evalKey(14, checks, undefined, '3check')).toBeNull()
+    expect(evalKey(14, checks, { startFen: fen, moves: ['g1f3', 'g8f6'] }, '3check')).toBe(`3check14|${checks}|g1f3 g8f6`)
+  })
 })

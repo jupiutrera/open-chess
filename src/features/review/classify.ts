@@ -353,9 +353,9 @@ const RETRY_GOOD: Quality[] = ['brilliant', 'great', 'best', 'excellent']
  * Grades a retry of a reviewed move with the classifier itself, so a retry that lets a short
  * mate go (still "+12") is not accepted, nor is the move that was played in the game.
  */
-export function retryAccepted(before: PositionEval, after: PositionEval, uci: string, playedUci: string): boolean {
+export function retryAccepted(before: PositionEval, after: PositionEval, uci: string, playedUci: string, rules?: GradeRules): boolean {
   if (uci === playedUci) return false
-  const [r] = classifyMoves([before, after], [{ san: '', uci }], () => false)
+  const [r] = classifyMoves([before, after], [{ san: '', uci }], () => false, undefined, rules)
   return RETRY_GOOD.includes(r.quality)
 }
 

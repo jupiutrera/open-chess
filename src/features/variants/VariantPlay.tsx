@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import { Navigate, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { useLiveQuery } from 'dexie-react-hooks'
 import { ArrowCounterClockwise, Flag, Handshake, Lightbulb, SlidersHorizontal, X } from '@phosphor-icons/react'
 import { BoardLayout } from '../../board/BoardLayout'
 import { EvalBar, EvalStrip } from '../../board/EvalBar'
@@ -9,10 +8,9 @@ import { PlayerBar, SideAvatar, sideBar } from '../../board/PlayerBar'
 import { useBoardKeys } from '../../board/useBoardKeys'
 import { GameAnnouncer } from '../../board/GameAnnouncer'
 import { play } from '../../chess/sounds'
-import type { EndReason, GameEnd, Side } from '../../chess/types'
+import type { GameEnd, Side } from '../../chess/types'
 import { useClock } from '../../chess/useClock'
-import { isUciMove, parseUci } from '../../chess/util'
-import { db, type GameRow } from '../../db/db'
+import { isUciMove, moveNumbering, parseUci } from '../../chess/util'
 import { saveGame } from '../../db/games'
 import { localize } from '../../i18n/content'
 import { BoardScreenSkeleton, ConfirmSheet, Sheet, toast } from '../../ui/kit'
@@ -28,23 +26,22 @@ import { useBotTurn } from '../play/game/useBotTurn'
 import { useGameEnd } from '../play/game/useGameEnd'
 import { useLiveGameAutosave } from '../play/game/useLiveGameAutosave'
 import { gradeBadge } from '../play/game/gradeBadge'
-import { GameOverDialog, endAnnouncement, endTitle } from '../play/GameOver'
+import { GameOverDialog, endAnnouncement } from '../play/GameOver'
 import { clearLiveGame, loadLiveGame } from '../play/liveGame'
-import { PLAYER, playerName } from '../play/playerName'
+import { PLAYER } from '../play/playerName'
 import { timeControl } from '../play/timeControl'
 import { winPercent } from '../review/classify'
 import { strengthFor, variantById, type Variant } from './catalog'
 import { FairyEngine } from './fairyEngine'
-import { capturedPieces, materialDiff, parsePosition, type Position, type VariantMove } from './fen'
-import { variantGameUrl, variantReplayUrl } from './links'
-import { pgnHeader } from './pgn'
+import { parsePosition, type Position, type VariantMove } from './fen'
+import { variantMaterial } from './material'
 import { rivalById } from './rival'
 import { loadRules, type Rules } from './rules'
 import { useVariantAssist } from './useVariantAssist'
 import { useVariantGame } from './useVariantGame'
-import { VariantBoard, iconLetter } from './VariantBoard'
+import { VariantBoard } from './VariantBoard'
 
-/** The variant from the URL, once the rules library has loaded; with ?game=<id>, a saved game to step through. */
+/** The variant from the URL, once the rules library has loaded. */
 export default function VariantPlay() {
   const { t } = useTranslation()
   const { id } = useParams()
@@ -67,6 +64,8 @@ export default function VariantPlay() {
   }, [attempt])
 
   if (!variant) return <NotFound />
+  // a saved game used to be stepped through here; it is reviewed like any other game now, and old links still land on it
+  if (savedGame) return <Navigate to={`/review/${encodeURIComponent(savedGame)}`} replace />
   if (failed)
     return (
       <div className="flex flex-col items-start gap-3 p-6">
@@ -77,7 +76,6 @@ export default function VariantPlay() {
       </div>
     )
   if (!rules) return <BoardScreenSkeleton />
-  if (savedGame) return <SavedGame key={savedGame} id={savedGame} rules={rules} />
   return <Game key={variant.id} variant={variant} rules={rules} />
 }
 
@@ -88,18 +86,7 @@ const other = (s: Side): Side => (s === 'w' ? 'b' : 'w')
 
 /** The pieces each side has taken and who is ahead, at the viewed position. */
 function useMaterial(variant: Variant, position: Position | null) {
-  const start = useMemo(() => parsePosition(variant.fen), [variant])
-  return useMemo(() => {
-    // where losing pieces is the aim there is nothing to show off
-    if (!position || variant.noMaterial) return { byWhite: [] as string[], byBlack: [] as string[], diff: 0 }
-    const c = capturedPieces(start, position, variant.fairy)
-    return {
-      byWhite: c.byWhite.map((l) => iconLetter(l, variant.fairy)),
-      byBlack: c.byBlack.map((l) => iconLetter(l, variant.fairy)),
-      // who has gained material since the start: the armies of some variants are uneven from move one
-      diff: materialDiff(position, variant.fairy) - materialDiff(start, variant.fairy),
-    }
-  }, [position, start, variant])
+  return useMemo(() => variantMaterial(variant, position), [variant, position])
 }
 
 /** SAN without the check, mate and annotation marks, castling written with letters. */
@@ -121,12 +108,6 @@ function typedMove(text: string, legal: VariantMove[], g: { san(uci: string): st
   // "nf3" for "Nf3": only when the letters name a single move ("b" is a file as well as a bishop)
   const loose = sans.filter((x) => x.san.toLowerCase() === typed.toLowerCase())
   return loose.length === 1 ? loose[0].move : null
-}
-
-/** Move numbers from the start position: its move number and whether Black moves first. */
-function numberingOf(startFen: string) {
-  const f = startFen.trim().split(/\s+/)
-  return { startNumber: Number(f[f.length - 1]) || 1, blackFirst: f[1] === 'b' }
 }
 
 /** The variant's name and its rule, at the top of the panel; first on phones, right under the board. */
@@ -494,7 +475,7 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
   }
 
   const material = useMaterial(variant, game.position)
-  const numbering = useMemo(() => numberingOf(game.startFen), [game.startFen])
+  const numbering = useMemo(() => moveNumbering(game.startFen), [game.startFen])
   const { sans, colorAt } = game
   const spoken = useMemo(() => sans.map((san, i) => ({ san, color: colorAt(i) })), [sans, colorAt])
 
@@ -538,7 +519,7 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
         },
       }
     : undefined
-  const toReplay = (id: string) => nav(variantReplayUrl({ id, variant: variant.id }))
+  const toReview = (id: string) => nav(`/review/${id}`)
   const showEval = assist.eval && !twoPlayers
 
   return (
@@ -592,7 +573,7 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
             actions={
               <ActionRow cols={twoPlayers ? 3 : 4} ordered note={!end && canAbort ? t('play.abortNote') : undefined}>
                 {end ? (
-                  <EndActions savedId={savedId} onReview={toReplay} onRematch={restart} onNew={() => nav(setup)} />
+                  <EndActions savedId={savedId} onReview={toReview} onRematch={restart} onNew={() => nav(setup)} />
                 ) : (
                   <>
                     {!twoPlayers && (
@@ -636,8 +617,7 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
           userColor={twoPlayers ? undefined : userColor}
           open={dialog}
           onClose={() => setDialog(false)}
-          // the review of a variant game is its replay: the moves on its own board (Stockfish can't evaluate it)
-          onReview={() => savedId && toReplay(savedId)}
+          onReview={() => savedId && toReview(savedId)}
           reviewReady={!!savedId}
           onRematch={restart}
           onNew={() => nav(setup)}
@@ -658,140 +638,6 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
         danger={confirm !== 'draw'}
         onConfirm={decide}
         onCancel={() => setConfirm(null)}
-      />
-    </>
-  )
-}
-
-const END_REASONS: EndReason[] = ['checkmate', 'stalemate', 'insufficient', 'repetition', 'fifty', 'resign', 'timeout', 'agreement', 'timeoutVsInsufficient', 'goal']
-
-/** The clock a saved game was played on ("300+2" in seconds), as a time control id ("5+2"). */
-function tcOf(stored: string | undefined): string {
-  const m = /^(\d+)\+(\d+)$/.exec(stored ?? '')
-  return m && Number(m[1]) >= 60 ? timeControl(`${Math.round(Number(m[1]) / 60)}+${m[2]}`).id : 'none'
-}
-
-/** A finished variant game from the history, loaded by id. */
-function SavedGame({ id, rules }: { id: string; rules: Rules }) {
-  const { t } = useTranslation()
-  const row = useLiveQuery(async () => (await db.games.get(id)) ?? null, [id])
-  if (row === undefined) return <BoardScreenSkeleton />
-  const variant = row && !row.deleted && row.moves ? variantById(row.variant) : undefined
-  if (!row || !variant)
-    return (
-      <NotFound
-        title={t('review.notFound')}
-        action={
-          <Link to="/games" className="btn btn-primary">
-            {t('nav.games')}
-          </Link>
-        }
-      />
-    )
-  return <Replay row={row} variant={variant} rules={rules} />
-}
-
-/** The saved game move by move on the variant's board: nothing to play, only to step through, then play again. */
-function Replay({ row, variant, rules }: { row: GameRow; variant: Variant; rules: Rules }) {
-  const { t } = useTranslation()
-  const nav = useNavigate()
-  const [moves] = useState(() => row.moves ?? [])
-  const game = useVariantGame(rules, variant, moves)
-  const [orientation, setOrientation] = useState<Side>(row.userColor ?? 'w')
-  const flip = () => setOrientation(other)
-  useBoardKeys({ ply: game.ply, total: game.moves.length, goto: game.goto, flip })
-  const material = useMaterial(variant, game.position)
-  const numbering = useMemo(() => numberingOf(game.startFen), [game.startFen])
-  const lang = useSettings((s) => s.lang)
-  // the name of the unfinished variant game a rematch would replace, while that is being asked
-  const [replacing, setReplacing] = useState<string | null>(null)
-
-  if (!game.ready || !game.position) return <BoardScreenSkeleton />
-  const termination = pgnHeader(row.pgn, 'Termination')
-  const reason = END_REASONS.find((r) => r === termination)
-  const end: GameEnd | null = row.result === '*' ? null : { result: row.result, reason: reason ?? 'goal' }
-  const bot = row.botId ? rivalById(row.botId) : null
-  const bar = (c: Side) => {
-    const isBot = !!bot && c !== row.userColor
-    const name = playerName(c === 'w' ? row.white : row.black, row.source, t)
-    const elo = c === 'w' ? row.whiteElo : row.blackElo
-    return (
-      <PlayerBar
-        name={isBot && bot ? botName(bot, lang) : name}
-        rating={elo}
-        {...sideBar(c, material)}
-        avatar={isBot && bot ? <BotAvatar bot={bot} size={40} /> : row.source === 'local' ? <SideAvatar side={c} /> : undefined}
-      />
-    )
-  }
-  const tc = tcOf(row.timeControl)
-  const startRematch = () => {
-    setReplacing(null)
-    clearLiveGame('variant')
-    nav(
-      row.source === 'local' || !row.botId
-        ? variantGameUrl(variant.id, { tc, twoPlayers: true })
-        : // against the bot the colours swap, as after a game
-          variantGameUrl(variant.id, { bot: row.botId, color: row.userColor ? other(row.userColor) : 'r', tc }),
-    )
-  }
-  // the new game would take the only slot of an unfinished one: ask first, as the setup screen does
-  const rematch = () => {
-    const live = loadLiveGame('variant')
-    if (live) setReplacing(t(`variants.v.${live.variantId}.name`))
-    else startRematch()
-  }
-
-  return (
-    <>
-      <BoardLayout
-        top={bar(other(orientation))}
-        bottom={bar(orientation)}
-        board={
-          <VariantBoard
-            position={game.position}
-            fairy={variant.fairy}
-            orientation={orientation}
-            lastMove={game.lastMove}
-            slide={game.slide}
-            checked={game.atLive ? game.checked : NO_SQUARES}
-            marks={variant.marks}
-            outcome={end && game.atLive ? end : null}
-          />
-        }
-        side={
-          <GameSidePanel
-            heading={
-              <VariantHeading variant={variant}>
-                {end && (
-                  <p className="text-ui font-bold" role="status">
-                    {endTitle(end, row.userColor, t)} {reason && <span className="font-normal text-fg-2">{t(`play.by.${reason}`)}</span>}
-                  </p>
-                )}
-              </VariantHeading>
-            }
-            moves={<GameMoves sans={game.sans} ply={game.ply} onSelect={game.goto} {...numbering} ordered />}
-            nav={<GameNav ply={game.ply} goto={game.goto} flip={flip} ordered />}
-            actions={
-              <ActionRow cols={2} ordered>
-                <button className="btn btn-primary" onClick={rematch}>
-                  {t('play.rematch')}
-                </button>
-                <button className="btn" onClick={() => nav(`/variants/${variant.id}`)}>
-                  {t('play.newGame')}
-                </button>
-              </ActionRow>
-            }
-          />
-        }
-      />
-      <ConfirmSheet
-        open={replacing !== null}
-        title={t('play.newGame')}
-        body={t('variants.replaceSaved', { variant: replacing ?? '' })}
-        confirmLabel={t('play.discard')}
-        onConfirm={startRematch}
-        onCancel={() => setReplacing(null)}
       />
     </>
   )

@@ -6,7 +6,7 @@ The interface follows the category standard (see PRODUCT.md, Brand Commitments):
 
 ## Principles
 
-1. **One game screen.** Bot games, league games, challenges, variants and two-player games share the board layout, the player bars, the side panel, the action row, the end-of-game dialog, autosave and the history. A mode may hide a control it cannot support (a variant without a tablebase has no review lines), never redraw one.
+1. **One game screen.** Bot games, league games, challenges, variants and two-player games share the board layout, the player bars, the side panel, the action row, the end-of-game dialog, autosave and the history. A mode may hide a control it cannot support (the review of a variant has no video export or analysis board, which draw standard chess), never redraw one. The review is one screen too: a variant game is analysed and shown exactly like a standard one, on its own board.
 2. **Every place to play is one tap from the navigation.** Play, League and Variants are navigation items; Challenges and Two players are links with visible text on the Play screen; Home has a row of modes under its main card.
 3. **The accent is for acting.** `--accent` marks primary buttons, the selected option of a control and the current move. Labels, tags and headings never use it.
 4. **Numbers are tabular.** Every figure that changes in place (clocks, ratings, evaluations, counts) uses `.tabular`; clocks and evaluations use Geist Mono.

@@ -61,7 +61,8 @@ test('play a bot, resign, review the game', async ({ page }) => {
 
   await page.getByRole('button', { name: /Abandonar|Resign/ }).first().click()
   await page.getByRole('dialog').getByRole('button', { name: /Abandonar|Resign/ }).click()
-  await page.getByRole('button', { name: /Revisar partida|Game review/ }).first().click()
+  // from the end-of-game dialog: once it opens it covers the panel's own button
+  await page.getByRole('dialog', { name: /Has perdido|You lost/ }).getByRole('button', { name: /Revisar partida|Game review/ }).click()
 
   await expect(page).toHaveURL(/#\/review\//)
   const start = page.getByRole('button', { name: /Empezar revisión|Start review/ })

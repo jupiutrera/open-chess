@@ -95,7 +95,7 @@ export class FairyEngine {
     w.post(`setoption name UCI_LimitStrength value ${strength.elo !== undefined}`)
     if (strength.elo !== undefined) w.post(`setoption name UCI_Elo value ${strength.elo}`)
     w.post(`position fen ${startFen}${moves.length ? ` moves ${moves.join(' ')}` : ''}`)
-    w.post(`go movetime ${strength.movetime}`)
+    w.post(`go movetime ${strength.movetime}${strength.depth ? ` depth ${strength.depth}` : ''}`)
     return new Promise((resolve, reject) => {
       const waiting: Waiting = { resolve, reject }
       this.waiting = waiting

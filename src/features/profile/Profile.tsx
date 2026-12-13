@@ -82,7 +82,8 @@ export default function Profile() {
       // imported games of other players have no side and are not the user's; two-player games on this device are
       if (uc || g.source === 'local') gamesPlayed++
       if (!uc) return
-      const acc = userAccuracy(g)
+      // the average is of standard chess, like the tables below: a variant's review is graded by another engine
+      const acc = g.variant ? null : userAccuracy(g)
       if (acc !== null) {
         accSum += acc
         accN++
