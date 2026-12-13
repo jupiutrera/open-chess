@@ -42,7 +42,7 @@ import { variantById } from '../variants/catalog'
 import { parsePosition } from '../variants/fen'
 import { variantMaterial } from '../variants/material'
 import { variantSource } from '../variants/review'
-import { loadRules } from '../variants/rules'
+import { loadRules, type Rules } from '../variants/rules'
 import { VariantPositionBoard } from '../variants/VariantPositionBoard'
 
 type Mode = 'summary' | 'moves'
@@ -54,22 +54,33 @@ interface Loaded {
   source: ReviewSource
 }
 
-/** The stored game and what it is reviewed with: chess and Stockfish, or its variant's rules and Fairy-Stockfish. */
-async function loadReview(id: string): Promise<Loaded | null> {
+/** The variants' rules library did not load: the one failure that trying again can fix. */
+const NO_RULES = 'no-rules'
+
+/**
+ * The stored game and what it is reviewed with: chess and Stockfish, or its variant's rules and
+ * Fairy-Stockfish. Null when there is no such game, or none that can be read.
+ */
+async function loadReview(id: string): Promise<Loaded | typeof NO_RULES | null> {
   const game = await getGame(id)
   if (!game) return null
-  if (!game.variant) {
+  const variant = variantById(game.variant)
+  if (game.variant && (!variant || !game.moves)) return null
+  let rules: Rules | undefined
+  if (variant) {
     try {
-      return { game, source: chessSource(game.pgn) }
+      // downloaded on first use
+      rules = await loadRules()
     } catch {
-      // a PGN chess.js can't read is no game to show
-      return null
+      return NO_RULES
     }
   }
-  const variant = variantById(game.variant)
-  if (!variant || !game.moves) return null
-  // the rules library downloads on first use; a failure here can be tried again
-  return { game, source: variantSource(game, variant, await loadRules()) }
+  try {
+    return { game, source: variant && rules ? variantSource(game, variant, rules) : chessSource(game.pgn) }
+  } catch {
+    // a PGN chess.js can't read, or a start position the variant's rules don't take, is no game to show
+    return null
+  }
 }
 
 /** The review of a saved game, standard or variant: the same screen over whatever the game was played with. */
@@ -88,11 +99,13 @@ export default function Review() {
     setFailed(false)
     loadReview(id).then(
       (r) => {
+        if (r === NO_RULES) return alive && setFailed(true)
         if (!alive) return r?.source.dispose()
         source = r?.source
         setLoaded(r)
       },
-      () => alive && setFailed(true),
+      // the database could not be read: no game to show
+      () => alive && setLoaded(null),
     )
     return () => {
       alive = false
@@ -285,8 +298,13 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
   const current: MoveReview | undefined = review && at > 0 ? review.moves[at - 1] : undefined
   const positionLines = mode === 'moves' && !variation && !retry ? review?.lines?.[at] : undefined
   const pickedLine = lineArrow !== null ? positionLines?.[lineArrow] : undefined
-  const lineView = pickedLine && lineStep > 0 ? playLine(rules, parsed.fens[at], pickedLine.pv, lineStep) : null
-  const lineLength = pickedLine ? playLine(rules, parsed.fens[at], pickedLine.pv, pickedLine.pv.length).played : 0
+  // played once per line and step, not per render: a variant's rules make a board for every move
+  const lineFen = parsed.fens[at]
+  const lineView = useMemo(
+    () => (pickedLine && lineStep > 0 ? playLine(rules, lineFen, pickedLine.pv, lineStep) : null),
+    [rules, lineFen, pickedLine, lineStep],
+  )
+  const lineLength = useMemo(() => (pickedLine ? playLine(rules, lineFen, pickedLine.pv, pickedLine.pv.length).played : 0), [rules, lineFen, pickedLine])
   const stepLine = (d: number) => {
     const next = Math.max(0, Math.min(lineLength, lineStep + d))
     if (next === lineStep || !pickedLine) return
@@ -307,17 +325,13 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
       }
     : null
   const fen = variation?.fen ?? lineView?.fen ?? (retry ? parsed.fens[at - 1] : parsed.fens[at])
-  const lastMove: [string, string] | null = variation
-    ? variation.lastMove
-    : lineView?.last
-      ? [lineView.last.from, lineView.last.to]
-      : retry
-      ? at > 1
-        ? [parsed.moves[at - 2].from, parsed.moves[at - 2].to]
-        : null
-      : at > 0
-        ? [parsed.moves[at - 1].from, parsed.moves[at - 1].to]
-        : null
+  // the move that led to what the board shows; a retry starts from the position before the game's move
+  const led = variation ? variation.lastMove : lineView?.last ? [lineView.last.from, lineView.last.to] : null
+  const gameMove = retry ? parsed.moves[at - 2] : parsed.moves[at - 1]
+  const lastFrom = led ? led[0] : gameMove?.from
+  const lastTo = led ? led[1] : gameMove?.to
+  // the boards are memoized: what they are given stays the same object while it says the same
+  const lastMove = useMemo<[string, string] | null>(() => (lastFrom && lastTo ? [lastFrom, lastTo] : null), [lastFrom, lastTo])
   const score: Score | undefined = current ? current.scoreAfter : review ? positionScore(review, 0) : undefined
 
   // the reply the explanation is about, drawn in red next to the green best move
@@ -326,25 +340,24 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
     mode === 'moves' && !variation && !retry && current?.bestUci && !isBestLike(current.quality)
   // the line's next move
   const pickedUci = pickedLine?.pv[lineStep]
-  const shapes: DrawShape[] = pickedUci
-    ? [uciArrow(pickedUci, 'paleBlue')]
-    : showArrow
-      ? [uciArrow(current!.bestUci!, 'green'), ...(threat ? [uciArrow(threat, 'red')] : [])]
-      : []
-  const badge =
-    mode === 'moves' && !retry
-      ? variation
-        ? variation.quality && { square: variation.lastMove[1], quality: variation.quality }
-        : !lineView && current && { square: parsed.moves[at - 1].to, quality: current.quality }
-      : null
+  const bestArrow = showArrow ? current.bestUci : null
+  const shapes = useMemo<DrawShape[]>(
+    () => (pickedUci ? [uciArrow(pickedUci, 'paleBlue')] : bestArrow ? [uciArrow(bestArrow, 'green'), ...(threat ? [uciArrow(threat, 'red')] : [])] : []),
+    [pickedUci, bestArrow, threat],
+  )
+  const badgeSquare = mode !== 'moves' || retry ? null : variation ? (variation.quality ? variation.lastMove[1] : null) : !lineView && current ? parsed.moves[at - 1].to : null
+  const badgeQuality = variation ? variation.quality : current?.quality
+  const badge = useMemo(() => (badgeSquare && badgeQuality ? { square: badgeSquare, quality: badgeQuality } : null), [badgeSquare, badgeQuality])
 
   const h = parsed.headers
   const result = (h.Result ?? game.result) as '1-0' | '0-1' | '1/2-1/2' | '*'
-  const outcome =
-    at === total && !variation && !retry && !lineView && result !== '*' ? { result, reason: endReason(h.Termination, rules.isCheckmate(fen)) } : null
+  // what the last position itself says of the end, asked of the rules once
+  const reason = useMemo(() => endReason(h.Termination, rules.isCheckmate(parsed.fens[total])), [h.Termination, rules, parsed, total])
+  const ended = at === total && !variation && !retry && !lineView && result !== '*'
+  const outcome = useMemo(() => (ended ? { result, reason } : null), [ended, result, reason])
 
-  const position = variant ? parsePosition(fen) : null
-  const cap = variant ? variantMaterial(variant, position) : capturedPieces(fen, parsed.startFen)
+  const position = useMemo(() => (variant ? parsePosition(fen) : null), [variant, fen])
+  const cap = useMemo(() => (variant ? variantMaterial(variant, position) : capturedPieces(fen, parsed.startFen)), [variant, position, fen, parsed.startFen])
   const bot = game.botId ? botById(game.botId) : undefined
   // chess.js fills missing headers with "?": the names stored with the game are better then
   const header = (v: string | undefined) => (v && v !== '?' ? v : undefined)
@@ -456,7 +469,7 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
             lastMove={lastMove}
             slide={played === fen}
             shapes={shapes}
-            badge={badge || null}
+            badge={badge}
             outcome={outcome}
             movable={movable}
             onMove={onRetryMove}
@@ -467,7 +480,7 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
             orientation={orientation}
             lastMove={lastMove}
             shapes={shapes}
-            badge={badge || null}
+            badge={badge}
             outcome={outcome}
             movable={movable ? (current.color === 'w' ? 'white' : 'black') : 'none'}
             onMove={onRetryMove}

@@ -13,18 +13,18 @@ export function variantMovetext(sans: readonly string[], startFen: string, resul
   const blackFirst = fields[1] === 'b'
   // the move number is the last field (three-check puts its counter before it)
   let n = Number(fields[fields.length - 1]) || 1
+  // a brace would end the comment early; a note with nothing else in it is no note
+  const notes = comments?.map((c) => c?.replace(/[{}]/g, '').trim() || undefined)
   const out: string[] = []
   sans.forEach((san, i) => {
     const white = blackFirst ? i % 2 === 1 : i % 2 === 0
     if (white) out.push(`${n}. ${san}`)
     else {
-      if (i === 0 || comments?.[i - 1]) out.push(`${n}... ${san}`)
+      if (i === 0 || notes?.[i - 1]) out.push(`${n}... ${san}`)
       else out.push(san)
       n++
     }
-    // a brace would end the comment early
-    const note = comments?.[i]?.replace(/[{}]/g, '')
-    if (note) out.push(`{${note}}`)
+    if (notes?.[i]) out.push(`{${notes[i]}}`)
   })
   out.push(result)
   return out.join(' ')

@@ -18,6 +18,8 @@ describe('variantMovetext', () => {
     expect(variantMovetext(['b3', 'a3', 'c3'], start, '*', ['[%eval 0.2]', undefined, '?? Blunder. {d3}!'])).toBe(
       '1. b3 {[%eval 0.2]} 1... a3 2. c3 {?? Blunder. d3!} *',
     )
+    // a note that is only braces is no note: the next move is not numbered again
+    expect(variantMovetext(['b3', 'a3'], start, '*', ['{}'])).toBe('1. b3 a3 *')
   })
 })
 

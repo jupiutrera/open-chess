@@ -45,7 +45,7 @@ test('a variant game against a bot runs a clock, comes back after a reload and l
   // Fairy-Stockfish analyses it, as Stockfish does a standard game
   const start = page.getByRole('button', { name: 'Start review' })
   await expect(start).toBeVisible({ timeout: 90_000 })
-  await expect(page.getByText('Accuracy')).toBeVisible()
+  await expect(page.getByRole('rowheader', { name: 'Accuracy', exact: true })).toBeVisible()
   await expect(page.getByText('Variant: Gardner')).toBeVisible()
   await expect(page.locator('[data-sq="b2"]')).toHaveAccessibleName('b2')
   await expect(page.locator('[data-sq="a6"]')).toHaveCount(0)

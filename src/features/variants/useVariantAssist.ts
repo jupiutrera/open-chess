@@ -97,7 +97,9 @@ export function useVariantAssist({
   /** The position after `i` moves of this game. */
   const evaluate = (i: number): Promise<PositionEval> => {
     const fen = fens[i]
-    let p = evals.current.get(fen)
+    // by depth too: a search made before the setting changed is not this one
+    const key = `${depth}|${fen}`
+    let p = evals.current.get(key)
     if (!p) {
       if (over && i === fens.length - 1) p = Promise.resolve({ fen, lines: [], score: endScore(over) })
       else {
@@ -107,9 +109,9 @@ export function useVariantAssist({
           return r
         })
       }
-      evals.current.set(fen, p)
+      evals.current.set(key, p)
       // failures are not kept, so the position is evaluated again next time
-      p.catch(() => evals.current.get(fen) === p && evals.current.delete(fen))
+      p.catch(() => evals.current.get(key) === p && evals.current.delete(key))
     }
     return p
   }
