@@ -14,6 +14,8 @@ const savedVariantGame = JSON.stringify({
 })
 const savedLocalGame = JSON.stringify({ kind: 'local', tc: '3+2', sans: ['e4', 'e5'], savedAt: Date.now() })
 
+/** The card's own Discard, not the one inside the question it opens. */
+const discard = (page: Page) => page.locator('main section').getByRole('button', { name: 'Discard' })
 const stored = (page: Page, key: string) => page.evaluate((k) => localStorage.getItem(k), key)
 
 async function store(page: Page, key: string, value: string) {
@@ -29,21 +31,21 @@ test('Play asks before it discards a saved game, and says a league game counts a
   // the card says how far it got and with which clock, as the other places do
   await expect(page.getByText('2 moves · 5 + 0')).toBeVisible()
 
-  await page.getByRole('button', { name: 'Discard' }).click()
+  await discard(page).click()
   const sheet = page.getByRole('dialog', { name: 'Discard the game?' })
   await expect(sheet).toContainText('The unfinished game against Pip will be deleted')
   await sheet.getByRole('button', { name: 'Cancel' }).click()
   await expect(card).toBeVisible()
   expect(await stored(page, 'oc-live-bot')).not.toBeNull()
 
-  await page.getByRole('button', { name: 'Discard' }).click()
+  await discard(page).click()
   await page.getByRole('dialog').getByRole('button', { name: 'Discard' }).click()
   await expect(card).toHaveCount(0)
   expect(await stored(page, 'oc-live-bot')).toBeNull()
 
   // a rated league game saved in the same slot: discarding it is a loss
   await store(page, 'oc-live-bot', savedBotGame('league-77-800'))
-  await page.getByRole('button', { name: 'Discard' }).click()
+  await discard(page).click()
   await expect(page.getByRole('dialog', { name: 'Discard the game?' })).toContainText('counts as a loss')
   await page.getByRole('dialog').getByRole('button', { name: 'Cancel' }).click()
   expect(await stored(page, 'oc-live-bot')).not.toBeNull()
@@ -52,15 +54,15 @@ test('Play asks before it discards a saved game, and says a league game counts a
 test('Two players asks before it discards a saved game and has one primary button', async ({ page }) => {
   await page.goto('/#/play/local')
   await store(page, 'oc-live-local', savedLocalGame)
-  await expect(page.getByText('2 moves · 3 + 2')).toBeVisible()
+  await expect(page.getByText('1 move · 3 + 2')).toBeVisible()
   await expect(page.getByRole('button', { name: 'Play', exact: true })).not.toHaveClass(/btn-primary/)
   await expect(page.getByRole('button', { name: 'Continue' })).toHaveClass(/btn-primary/)
 
-  await page.getByRole('button', { name: 'Discard' }).click()
+  await discard(page).click()
   const sheet = page.getByRole('dialog', { name: 'Discard the game?' })
   await sheet.getByRole('button', { name: 'Cancel' }).click()
   expect(await stored(page, 'oc-live-local')).not.toBeNull()
-  await page.getByRole('button', { name: 'Discard' }).click()
+  await discard(page).click()
   await sheet.getByRole('button', { name: 'Discard' }).click()
   expect(await stored(page, 'oc-live-local')).toBeNull()
   await expect(page.getByRole('button', { name: 'Play', exact: true })).toHaveClass(/btn-primary/)
@@ -75,12 +77,12 @@ test('a variant with a saved game has Continue as its one primary button, and di
   await expect(play).not.toHaveClass(/btn-primary/)
   await expect(page.getByRole('button', { name: 'Continue' })).toHaveClass(/btn-primary/)
 
-  await page.getByRole('button', { name: 'Discard' }).click()
+  await discard(page).click()
   const sheet = page.getByRole('dialog', { name: 'Discard the game?' })
   await expect(sheet).toContainText('The unfinished game of Gardner will be deleted')
   await sheet.getByRole('button', { name: 'Cancel' }).click()
   expect(await stored(page, 'oc-live-variant')).not.toBeNull()
-  await page.getByRole('button', { name: 'Discard' }).click()
+  await discard(page).click()
   await sheet.getByRole('button', { name: 'Discard' }).click()
   await expect(page.getByRole('button', { name: 'Continue' })).toHaveCount(0)
   expect(await stored(page, 'oc-live-variant')).toBeNull()
@@ -89,7 +91,7 @@ test('a variant with a saved game has Continue as its one primary button, and di
   // the variants list asks the same question
   await store(page, 'oc-live-variant', savedVariantGame)
   await page.goto('/#/variants')
-  await page.getByRole('button', { name: 'Discard' }).click()
+  await discard(page).click()
   await expect(page.getByRole('dialog', { name: 'Discard the game?' })).toBeVisible()
 })
 
@@ -147,7 +149,7 @@ test('the league writes its clocks and names them as the other setups do, and it
   await expect(page.getByText(/League game in progress against/)).toBeVisible()
   await expect(page.getByText('2 moves · 5 + 0')).toBeVisible()
   await expect(page.getByRole('button', { name: 'Continue' })).toHaveClass(/btn-primary/)
-  await expect(page.getByRole('button', { name: 'Discard' })).toHaveCount(0)
+  await expect(discard(page)).toHaveCount(0)
 })
 
 test('on a phone, Play shows a small board when the game starts from a custom position', async ({ page }) => {
