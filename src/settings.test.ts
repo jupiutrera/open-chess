@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest'
+import { afterEach, describe, expect, it, vi } from 'vitest'
 import { backupSettings, detectLang, mergeSettings, settingsPatch, useSettings } from './settings'
 
 describe('settings in backups', () => {
@@ -46,11 +46,37 @@ describe('saved settings on load', () => {
   it('survives a missing or corrupt save', () => {
     expect(mergeSettings(undefined, defaults)).toEqual(defaults)
     expect(mergeSettings('garbage', defaults)).toEqual(defaults)
+    expect(mergeSettings({ assist: null, board: 'blue' }, defaults)).toEqual({ ...defaults, board: 'blue' })
   })
 
   it('new users follow the system theme', () => {
     expect(defaults.theme).toBe('system')
     expect(mergeSettings({ theme: 'light' }, defaults).theme).toBe('light')
+  })
+})
+
+describe('settings kept in the browser', () => {
+  afterEach(() => {
+    vi.unstubAllGlobals()
+    vi.resetModules()
+  })
+
+  // the store reads localStorage while the module is still being evaluated
+  it('are back after a reload', async () => {
+    const saved = new Map([['oc-settings', JSON.stringify({ state: { board: 'blue', sound: false, assist: { eval: true } }, version: 1 })]])
+    vi.stubGlobal('window', {
+      localStorage: {
+        getItem: (k: string) => saved.get(k) ?? null,
+        setItem: (k: string, v: string) => void saved.set(k, v),
+        removeItem: (k: string) => void saved.delete(k),
+      },
+    })
+    vi.resetModules()
+    const fresh = (await import('./settings')).useSettings.getState()
+    expect(fresh.board).toBe('blue')
+    expect(fresh.sound).toBe(false)
+    expect(fresh.assist.eval).toBe(true)
+    expect(fresh.assist.feedback).toBe(true)
   })
 })
 
