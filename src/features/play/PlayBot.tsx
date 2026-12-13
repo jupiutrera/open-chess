@@ -198,7 +198,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   // the bot reacts to captures and checks, without talking on every move
   const moveCount = game.moves.length
   // a takeback or a resumed game brings old moves back: those are not moves to comment on
-  const fresh = useFreshMoves(moveCount, !!resumed, (i, count) => {
+  const fresh = useFreshMoves(moveCount, resumed?.sans.length ?? 0, (i, count) => {
     const m = game.moves[i]
     if (!m || endRef.current) return
     botChat.react({ san: m.san, byBot: m.color !== userColor, captured: m.captured }, count)

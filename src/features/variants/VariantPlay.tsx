@@ -225,7 +225,7 @@ function Game({ variant, rules }: { variant: Variant; rules: Rules }) {
   // the bot reacts to captures and checks, without talking on every move
   const moveCount = game.moves.length
   // a takeback, a resumed game or a rematch brings old moves back: those are not moves to comment on
-  const fresh = useFreshMoves(moveCount, !!resumed, (i, count) => {
+  const fresh = useFreshMoves(moveCount, resumed?.moves?.length ?? 0, (i, count) => {
     if (twoPlayers || endRef.current) return
     const uci = game.moves[i]
     const taken = isUciMove(uci) ? parsePosition(game.fens[i]).pieces.get(parseUci(uci).to) : undefined

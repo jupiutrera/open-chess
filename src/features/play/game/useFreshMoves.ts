@@ -8,8 +8,11 @@ export interface FreshState {
   freshAt: number
 }
 
-/** The state of a game that has `count` moves on the board; `resumed` when they are about to be put back from a save. */
-export const startFresh = (count: number, resumed: boolean): FreshState => ({ seen: count, resuming: resumed && count === 0, freshAt: 0 })
+/**
+ * The state of a game that has `count` moves on the board; `resumedMoves` is how many a save is about to put back.
+ * A save with no moves brings nothing: the first move after it is a move played.
+ */
+export const startFresh = (count: number, resumedMoves: number): FreshState => ({ seen: count, resuming: resumedMoves > 0 && count === 0, freshAt: 0 })
 
 /** The game now has `count` moves: was the last one played just now (and not brought back)? */
 export function stepFresh(s: FreshState, count: number): { state: FreshState; fresh: boolean } {
@@ -26,8 +29,8 @@ export function stepFresh(s: FreshState, count: number): { state: FreshState; fr
  * move and the move count; `isFresh(count)` says whether the last move of a game of that length
  * was played just now (for lines that wait for the engine's verdict on it).
  */
-export function useFreshMoves(count: number, resumed: boolean, onMove: (index: number, count: number) => void) {
-  const state = useRef(startFresh(count, resumed))
+export function useFreshMoves(count: number, resumedMoves: number, onMove: (index: number, count: number) => void) {
+  const state = useRef(startFresh(count, resumedMoves))
   const latest = useRef(onMove)
   latest.current = onMove
 
