@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.14.0](https://github.com/jupiutrera/open-chess/compare/v0.13.2...v0.14.0) (2026-12-13)
+
+
+### ⚠ BREAKING CHANGES
+
+* The Android app moves to Capacitor 9 and needs Android 8.0 or later ([#94](https://github.com/jupiutrera/open-chess/issues/94))
+
+### Build
+
+* The Android app moves to Capacitor 9 and needs Android 8.0 or later ([#94](https://github.com/jupiutrera/open-chess/issues/94)) ([5fe5e67](https://github.com/jupiutrera/open-chess/commit/5fe5e67ccd94a8ea9204c671e5469f3fddda9c64))
+
 ## [0.13.2](https://github.com/jupiutrera/open-chess/compare/v0.13.1...v0.13.2) (2026-12-13)
 
 
