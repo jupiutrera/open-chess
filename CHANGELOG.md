@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.15.0](https://github.com/jupiutrera/open-chess/compare/v0.14.0...v0.15.0) (2026-12-13)
+
+
+### Features
+
+* Variant games get the same review as standard games ([#96](https://github.com/jupiutrera/open-chess/issues/96)) ([f830711](https://github.com/jupiutrera/open-chess/commit/f830711f0342e81a146f567db6588894e5987ecb))
+
+
+### Bug fixes
+
+* Bot, two-player and variant games behave alike while playing ([#102](https://github.com/jupiutrera/open-chess/issues/102)) ([ff1ace1](https://github.com/jupiutrera/open-chess/commit/ff1ace11e8e2b255bacd85064c6a0aecfca62de7))
+* Game review and the analysis board work alike ([#100](https://github.com/jupiutrera/open-chess/issues/100)) ([47e5af1](https://github.com/jupiutrera/open-chess/commit/47e5af14fda837adcf5c518b0e63c4a9a5194679))
+* Hub pages share their headings, empty states, error notices and tabs ([#101](https://github.com/jupiutrera/open-chess/issues/101)) ([ec2b47b](https://github.com/jupiutrera/open-chess/commit/ec2b47bd3fcc7d5a1b602af355caa5fb018e6f26))
+* Puzzle, lesson and opening trainers behave alike ([#98](https://github.com/jupiutrera/open-chess/issues/98)) ([adb1d1e](https://github.com/jupiutrera/open-chess/commit/adb1d1ee418b2e99f365778bcacd310f220fb7af))
+* Setting up a game works the same in Play, Variants, Two players and League ([#99](https://github.com/jupiutrera/open-chess/issues/99)) ([6ec35ab](https://github.com/jupiutrera/open-chess/commit/6ec35aba12c1f4305810d58eb3cb21df087e87a8))
+
 ## [0.14.0](https://github.com/jupiutrera/open-chess/compare/v0.13.2...v0.14.0) (2026-12-13)
 
 
