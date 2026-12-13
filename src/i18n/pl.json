@@ -380,7 +380,8 @@
       "mistake": "Błąd: oddaje realną przewagę (jeden–dwa piony). Do uratowania, ale kosztuje.",
       "blunder": "Podstawka: traci dużo — figurę, partię albo prowadzi do mata.",
       "miss": "Przeoczenie: przeciwnik coś zostawił, a ten ruch tego nie wziął."
-    }
+    },
+    "keepPlaying": "Graj dalej stąd"
   },
   "puzzles": {
     "xpGain": "+{{amount}} XP",
@@ -519,7 +520,16 @@
     "tutorialNext": "Zagraj ten ruch",
     "tutorialWatch": "Zobacz strzałkę i zagraj go.",
     "tutorialDone": "Oto technika — teraz zagraj sam.",
-    "tutorialExit": "Wyjdź z samouczka"
+    "tutorialExit": "Wyjdź z samouczka",
+    "mistakeThemes": {
+      "title": "Twoje powtarzające się błędy",
+      "sub": "Wzorce kryjące się za Twoimi błędami w analizowanych partiach — trenuj dokładnie to.",
+      "train": "Trenuj moje błędy",
+      "trainer": "Trener zadań",
+      "count": "{{count}} błędów",
+      "calculation": "Błąd w obliczeniach",
+      "pawnStructure": "Słabości pionów"
+    }
   },
   "themes": {
     "mateIn1": "Mat w 1 ruchu",

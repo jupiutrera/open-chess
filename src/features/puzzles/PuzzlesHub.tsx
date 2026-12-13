@@ -9,6 +9,7 @@ import { db, kvGet, type PuzzleAttemptRow } from '../../db/db'
 import { getPuzzleRating, solvedRun } from './puzzlesData'
 import { CurriculumGrid, MoreThemes } from './CurriculumGrid'
 import { forToday, mistakePuzzles } from './mistakes'
+import MistakeThemes from './MistakeThemePanel'
 import { useSettings } from '../../settings'
 
 const HISTORY_SHORT = 5
@@ -143,6 +144,8 @@ export default function PuzzlesHub() {
             ) : undefined
           }
         />
+
+        <MistakeThemes />
 
         <ModeRow
           to="/puzzles/daily"

@@ -380,7 +380,8 @@
       "mistake": "悪手：はっきりした優勢を渡してしまう（約1〜2ポーン）。まだ持ちこたえられるが、代償は大きい。",
       "blunder": "大悪手：大きく損をする——駒損、負け、またはメイト。",
       "miss": "見逃し：相手がチャンスを残したのに、この手はそれを取らなかった。"
-    }
+    },
+    "keepPlaying": "ここから対局を続ける"
   },
   "puzzles": {
     "xpGain": "+{{amount}} XP",
@@ -519,7 +520,16 @@
     "tutorialNext": "この手を指す",
     "tutorialWatch": "矢印を見て、指してください。",
     "tutorialDone": "これがテクニックです — 次はあなたが指してください。",
-    "tutorialExit": "チュートリアルを終了"
+    "tutorialExit": "チュートリアルを終了",
+    "mistakeThemes": {
+      "title": "繰り返すミス",
+      "sub": "検討した対局でのミスのパターン — それを集中的に練習しよう。",
+      "train": "自分のミスを練習",
+      "trainer": "パズルトレーナー",
+      "count": "ミス{{count}}回",
+      "calculation": "読み違い",
+      "pawnStructure": "ポーンの弱さ"
+    }
   },
   "themes": {
     "mateIn1": "1手詰め",

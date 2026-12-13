@@ -14,6 +14,8 @@ interface SaveGameBase {
   result: GameRow['result']
   userColor?: 'w' | 'b'
   botId?: string
+  /** origin game id for a keep-playing fork (unscored) */
+  forkOf?: string
   timeControl?: string
   termination?: string
 }
@@ -77,6 +79,7 @@ export async function saveGame(input: SaveGameInput): Promise<GameRow> {
     date: Date.now(),
     opening,
     ...(input.variant ? { variant: input.variant.id, moves: input.variant.moves, startFen: input.variant.startFen } : {}),
+    ...(input.forkOf ? { forkOf: input.forkOf } : {}),
   }
   return put<GameRow>('games', row)
 }
@@ -99,15 +102,16 @@ export function useRecentGames(limit = 20): GameRow[] | undefined {
 
 /** Games the user played and reviewed: what the training profile and the mistake puzzles read. */
 export function reviewedUserGames(): Promise<GameRow[]> {
-  return db.games.filter((g) => !g.deleted && !!g.review && !!g.userColor).toArray()
+  return db.games.filter((g) => !g.deleted && !!g.review && !!g.userColor && !g.forkOf).toArray()
 }
 
 /** Every game against a bot, deleted ones included: callers skip tombstones themselves. */
 export function botGames(): Promise<GameRow[]> {
-  return db.games.where('source').equals('bot').toArray()
+  // keep-playing forks are bot games too, but unscored: they never count in goals or streaks
+  return db.games.where('source').equals('bot').toArray().then((rows) => rows.filter((g) => !g.forkOf))
 }
 
 /** Games saved since `date` (ms), deleted ones included. */
 export function gamesSince(date: number): Promise<GameRow[]> {
-  return db.games.where('date').aboveOrEqual(date).toArray()
+  return db.games.where('date').aboveOrEqual(date).toArray().then((rows) => rows.filter((g) => !g.forkOf))
 }

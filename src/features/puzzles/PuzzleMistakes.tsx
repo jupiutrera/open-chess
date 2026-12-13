@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { MagnifyingGlass } from '@phosphor-icons/react'
 import { BoardLayout } from '../../board/BoardLayout'
@@ -19,6 +19,8 @@ import { unlock } from '../achievements/achievements'
 export default function PuzzleMistakes() {
   const { t, i18n } = useTranslation()
   const nav = useNavigate()
+  const [params] = useSearchParams()
+  const theme = params.get('theme') ?? undefined
   // every puzzle with its schedule, for the counts; `list` is the run being practised
   const [all, setAll] = useState<ScheduledMistake[] | null>(null)
   const [list, setList] = useState<ScheduledMistake[] | null>(null)
@@ -29,10 +31,11 @@ export default function PuzzleMistakes() {
 
   useEffect(() => {
     void mistakePuzzles().then(verifyMistakePuzzles).then((items) => {
-      const today = items.filter(forToday)
+      const themed = theme ? items.filter((p) => p.theme === theme) : items
+      const today = themed.filter(forToday)
       setAll(items)
       // nothing due: practising ahead beats an empty screen
-      setList(today.length ? today : items)
+      setList(today.length ? today : themed)
       setEverything(!today.length)
     })
   }, [])

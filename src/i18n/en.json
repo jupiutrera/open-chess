@@ -380,7 +380,8 @@
       "mistake": "A mistake: it hands over a real advantage (about one to two pawns). Still savable — but it costs.",
       "blunder": "A blunder: it loses big — a piece, the game, or into a mate.",
       "miss": "A miss: the opponent left something on the table, and this move did not take it."
-    }
+    },
+    "keepPlaying": "Keep playing from here"
   },
   "puzzles": {
     "xpGain": "+{{amount}} XP",
@@ -519,7 +520,16 @@
     "tutorialNext": "Play this move",
     "tutorialWatch": "Watch the arrow, then play it.",
     "tutorialDone": "That's the technique — now play it yourself.",
-    "tutorialExit": "Exit tutorial"
+    "tutorialExit": "Exit tutorial",
+    "mistakeThemes": {
+      "title": "Your recurring mistakes",
+      "sub": "The patterns behind your mistakes in reviewed games — train exactly those.",
+      "train": "Train my mistakes",
+      "trainer": "Puzzle trainer",
+      "count": "{{count}} mistakes",
+      "calculation": "Miscalculation",
+      "pawnStructure": "Pawn weaknesses"
+    }
   },
   "themes": {
     "mateIn1": "Mate in 1",

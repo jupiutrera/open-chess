@@ -3,7 +3,7 @@ import { Link, Navigate, useNavigate, useParams, useSearchParams } from 'react-r
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Chess } from 'chess.js'
-import { CaretLeft, CaretRight, ArrowsDownUp, ChartLineUp, MagnifyingGlass, DotsThreeVertical, EyeSlash } from '@phosphor-icons/react'
+import { CaretLeft, CaretRight, ArrowsDownUp, ChartLineUp, MagnifyingGlass, DotsThreeVertical, EyeSlash, Play } from '@phosphor-icons/react'
 import { VideoExport, canExportVideo } from './video/VideoExport'
 import type { DrawShape } from '@lichess-org/chessground/draw'
 import { Board } from '../../board/Board'
@@ -24,7 +24,9 @@ import type { GameRow } from '../../db/db'
 import { useSettings } from '../../settings'
 import { BoardScreenSkeleton, Panel, ProgressBar, Sheet, focusPageHeading, previousIsInApp, toast } from '../../ui/kit'
 import { NotFound } from '../../ui/NotFound'
-import { botById } from '../play/bots'
+import { BOTS, botById } from '../play/bots'
+import { botGameUrl } from '../play/resume'
+import { customStartFen } from '../play/startPosition'
 import { BotAvatar } from '../play/BotAvatar'
 import { playerName } from '../play/playerName'
 import { localDay } from '../../i18n/format'
@@ -297,6 +299,17 @@ export default function Review() {
       }
     : null
   const fen = variation?.fen ?? lineView?.fen ?? (retry ? parsed.fens[at - 1] : parsed.fens[at])
+  // keep playing from here: fork the reviewed game into an unscored bot game at this position
+  const forkUrl = (() => {
+    if (!game?.userColor || !customStartFen(fen)) return null
+    const oppElo = game.userColor === 'w' ? game.blackElo : game.whiteElo
+    const botId =
+      game.botId && botById(game.botId) && !game.botId.startsWith('league-')
+        ? game.botId
+        : BOTS.reduce((best, b) => (Math.abs(b.elo - (oppElo ?? 1000)) < Math.abs(best.elo - (oppElo ?? 1000)) ? b : best), BOTS[0]).id
+    const tc = /^\d+\+\d+$/.test(game.timeControl ?? '') ? game.timeControl! : 'none'
+    return botGameUrl(botId, { color: game.userColor, tc, fen, forkOf: game.id })
+  })()
   const lastMove: [string, string] | null = variation
     ? variation.lastMove
     : lineView?.last
@@ -601,9 +614,16 @@ export default function Review() {
               </button>
             }
             extra={
-              <NavButton titled label={t('nav.analysis')} onClick={() => nav(`/analysis?fen=${encodeURIComponent(fen)}`)}>
-                <MagnifyingGlass size={22} weight="bold" />
-              </NavButton>
+              <>
+                <NavButton titled label={t('nav.analysis')} onClick={() => nav(`/analysis?fen=${encodeURIComponent(fen)}`)}>
+                  <MagnifyingGlass size={22} weight="bold" />
+                </NavButton>
+                {forkUrl && (
+                  <NavButton titled label={t('review.keepPlaying')} onClick={() => nav(forkUrl)}>
+                    <Play size={22} weight="bold" />
+                  </NavButton>
+                )}
+              </>
             }
           />
           {/* a sheet: fixed on screen, so it can live in the panel */}

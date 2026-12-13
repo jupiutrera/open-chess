@@ -13,6 +13,12 @@ describe('botGameUrl', () => {
     )
     expect(botGameUrl('martin', { color: 'b', tc: 'none', fen: null })).toBe('/play/bot/martin?color=b&tc=none')
   })
+
+  it('carries a keep-playing fork origin', () => {
+    expect(botGameUrl('martin', { color: 'w', tc: '10+0', forkOf: 'game-1' })).toBe(
+      '/play/bot/martin?color=w&tc=10%2B0&forkOf=game-1',
+    )
+  })
 })
 
 describe('resumeUrl', () => {

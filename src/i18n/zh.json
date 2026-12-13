@@ -380,7 +380,8 @@
       "mistake": "错误：交出了实实在在的优势（约一到两个兵）。还能挽救，但代价不小。",
       "blunder": "严重失误：损失巨大——丢子、输棋或被将杀。",
       "miss": "错失良机：对手留下了机会，这步棋却没有抓住。"
-    }
+    },
+    "keepPlaying": "从这里继续下棋"
   },
   "puzzles": {
     "xpGain": "+{{amount}} XP",
@@ -519,7 +520,16 @@
     "tutorialNext": "走这一步",
     "tutorialWatch": "看箭头，然后走出这步。",
     "tutorialDone": "这就是诀窍——现在你来走。",
-    "tutorialExit": "退出教程"
+    "tutorialExit": "退出教程",
+    "mistakeThemes": {
+      "title": "你常犯的错误",
+      "sub": "已复盘对局中失误背后的模式——就练这些。",
+      "train": "练习我的失误",
+      "trainer": "残局训练",
+      "count": "{{count}}次失误",
+      "calculation": "算错",
+      "pawnStructure": "兵形弱点"
+    }
   },
   "themes": {
     "mateIn1": "一步杀",

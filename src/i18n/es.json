@@ -380,7 +380,8 @@
       "mistake": "Un error: entrega una ventaja real (uno o dos peones). Aún se puede salvar, pero cuesta.",
       "blunder": "Un error grave: pierde mucho — una pieza, la partida o un mate.",
       "miss": "Una oportunidad perdida: el rival dejó algo en la mesa y esta jugada no lo tomó."
-    }
+    },
+    "keepPlaying": "Seguir jugando desde aquí"
   },
   "puzzles": {
     "xpGain": "+{{amount}} XP",
@@ -519,7 +520,16 @@
     "tutorialNext": "Jugar esta jugada",
     "tutorialWatch": "Mira la flecha y luego juégala.",
     "tutorialDone": "Esa es la técnica — ahora juégala tú.",
-    "tutorialExit": "Salir del tutorial"
+    "tutorialExit": "Salir del tutorial",
+    "mistakeThemes": {
+      "title": "Tus errores recurrentes",
+      "sub": "Los patrones detrás de tus errores en partidas revisadas: entrena justo eso.",
+      "train": "Entrenar mis errores",
+      "trainer": "Entrenador de puzzles",
+      "count": "{{count}} errores",
+      "calculation": "Error de cálculo",
+      "pawnStructure": "Debilidades de peones"
+    }
   },
   "themes": {
     "mateIn1": "Mate en 1",

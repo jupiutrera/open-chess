@@ -380,7 +380,8 @@
       "mistake": "Un errore: consegna un vero vantaggio (uno o due pedoni). Ancora salvabile, ma costa.",
       "blunder": "Un grave errore: perde molto — un pezzo, la partita o un matto.",
       "miss": "Un’occasione persa: l’avversario ha lasciato qualcosa e questa mossa non l’ha preso."
-    }
+    },
+    "keepPlaying": "Continua a giocare da qui"
   },
   "puzzles": {
     "xpGain": "+{{amount}} XP",
@@ -519,7 +520,16 @@
     "tutorialNext": "Gioca questa mossa",
     "tutorialWatch": "Guarda la freccia, poi giocala.",
     "tutorialDone": "Ecco la tecnica — ora tocca a te.",
-    "tutorialExit": "Esci dal tutorial"
+    "tutorialExit": "Esci dal tutorial",
+    "mistakeThemes": {
+      "title": "I tuoi errori ricorrenti",
+      "sub": "Gli schemi dietro i tuoi errori nelle partite analizzate: allena proprio quelli.",
+      "train": "Allena i miei errori",
+      "trainer": "Allenatore di puzzle",
+      "count": "{{count}} errori",
+      "calculation": "Errore di calcolo",
+      "pawnStructure": "Debolezze dei pedoni"
+    }
   },
   "themes": {
     "mateIn1": "Matto in 1",

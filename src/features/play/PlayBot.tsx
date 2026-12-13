@@ -120,6 +120,8 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   // a game from a given position ("play this position" from analysis); kept for rematches
   // rated games always start from the usual position
   const [startFen] = useState(() => customStartFen(rules?.startFen ?? (resumed ? resumed.fen : rated ? null : params.get('fen'))) ?? START_FEN)
+  /** a keep-playing fork from game review: unscored — no XP, no stats, just education */
+  const forkOf = params.get('forkOf') ?? undefined
   const pickColor = useCallback(() => {
     if (rules?.userColor) return rules.userColor
     const c = params.get('color')
@@ -176,14 +178,14 @@ function PlayBotGame({ bot }: { bot: Bot }) {
       // the Dr. Wolf honesty achievements: winning clean means without the assists the game
       // offered. Rated games never offer them, so a rated win earns nothing here — the league
       // rating is its celebration instead
-      if (outcome === 'win' && !league.rated) {
+      if (outcome === 'win' && !league.rated && !forkOf) {
         if (!hintCount.current) void unlock('no-hint-win')
         if (!undoCount.current) void unlock('no-undo-win')
         if (!hintCount.current && !undoCount.current) void unlock('flawless-game')
       }
       const plies = game.chess.history().length
       const gained = outcome === 'win' ? XP_WIN : outcome === 'draw' ? XP_DRAW : XP_LOSS
-      if (plies >= 10) {
+      if (plies >= 10 && !forkOf) {
         void xpAdd(gained).then((total) => {
           toast(
             levelOf(total) > levelOf(total - gained)
@@ -209,6 +211,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
         botId: bot.id,
         timeControl: tc.base ? `${tc.base}+${tc.inc}` : '-',
         termination: e.reason,
+        forkOf,
       })
     },
     // until it's in the DB the game stays resumable

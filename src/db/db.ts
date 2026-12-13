@@ -26,6 +26,8 @@ export interface GameRow extends SyncRow {
   /** set once the in-book moves of this game have been graded as repertoire reviews — credit is once-ever */
   repCredited?: number
   botId?: string
+  /** unscored continuation forked from a reviewed game (keep playing): excluded from stats and mistake mining */
+  forkOf?: string
   timeControl?: string
   date: number
   externalId?: string

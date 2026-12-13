@@ -380,7 +380,8 @@
       "mistake": "Une erreur : elle donne un vrai avantage (un à deux pions). Encore sauvable, mais ça coûte.",
       "blunder": "Une gaffe : elle perd gros — une pièce, la partie ou un mat.",
       "miss": "Une occasion manquée : l’adversaire a laissé quelque chose et ce coup ne l’a pas pris."
-    }
+    },
+    "keepPlaying": "Continuer à jouer depuis ici"
   },
   "puzzles": {
     "xpGain": "+{{amount}} XP",
@@ -519,7 +520,16 @@
     "tutorialNext": "Jouer ce coup",
     "tutorialWatch": "Regarde la flèche, puis joue-le.",
     "tutorialDone": "Voilà la technique — à toi de jouer.",
-    "tutorialExit": "Quitter le tutoriel"
+    "tutorialExit": "Quitter le tutoriel",
+    "mistakeThemes": {
+      "title": "Vos erreurs récurrentes",
+      "sub": "Les motifs derrière vos erreurs dans les parties analysées — entraînez-vous précisément dessus.",
+      "train": "Entraîner mes erreurs",
+      "trainer": "Entraîneur de puzzles",
+      "count": "{{count}} erreurs",
+      "calculation": "Erreur de calcul",
+      "pawnStructure": "Faiblesses de pions"
+    }
   },
   "themes": {
     "mateIn1": "Mat en 1",

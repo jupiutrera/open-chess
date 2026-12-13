@@ -6,6 +6,7 @@ import { Chess } from 'chess.js'
 import { sharedEngine, type Score } from '../../engine/engine'
 import { playUci } from '../../chess/util'
 import { mistakeSchedule, type MemorySchedule } from './mistakeSchedule'
+import { themeOfPly, type MistakeTheme } from './mistakeThemes'
 import { reviewedUserGames } from '../../db/games'
 
 export interface MistakePuzzle extends Puzzle {
@@ -14,6 +15,8 @@ export interface MistakePuzzle extends Puzzle {
   san: string
   /** the played move as UCI, so the label can be re-verified before the puzzle is offered */
   playedUci: string
+  /** the recurring-mistake theme this puzzle trains */
+  theme: MistakeTheme
   quality: Quality
   opponent: string
 }
@@ -51,6 +54,7 @@ export function mistakesFromGame(game: GameRow): MistakePuzzle[] {
       gameId: game.id,
       san: m.san,
       playedUci: parsed.moves[m.ply - 1].uci,
+      theme: themeOfPly(review, parsed.fens, m.ply),
       quality: m.quality,
       opponent: game.userColor === 'w' ? game.black : game.white,
     })

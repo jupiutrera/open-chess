@@ -380,7 +380,8 @@
       "mistake": "Hata: gerçek bir avantajı verir (bir-iki piyon). Kurtarılabilir ama bedeli var.",
       "blunder": "Büyük hata: çok kaybettirir — bir taş, oyun ya da mat.",
       "miss": "Kaçırılan fırsat: rakip bir şey bıraktı ve bu hamle onu almadı."
-    }
+    },
+    "keepPlaying": "Buradan oynamaya devam et"
   },
   "puzzles": {
     "xpGain": "+{{amount}} XP",
@@ -519,7 +520,16 @@
     "tutorialNext": "Bu hamleyi oyna",
     "tutorialWatch": "Ok işaretini izle, sonra hamleyi oyna.",
     "tutorialDone": "Teknik bu — şimdi sıra sende.",
-    "tutorialExit": "Eğitimden çık"
+    "tutorialExit": "Eğitimden çık",
+    "mistakeThemes": {
+      "title": "Tekrar eden hataların",
+      "sub": "İncelenen oyunlarındaki hatalarının ardındaki desenler — tam olarak onları çalış.",
+      "train": "Hatalarımı çalış",
+      "trainer": "Puzzle antrenörü",
+      "count": "{{count}} hata",
+      "calculation": "Hesap hatası",
+      "pawnStructure": "Piyon zayıflıkları"
+    }
   },
   "themes": {
     "mateIn1": "1 Hamlede Mat",
