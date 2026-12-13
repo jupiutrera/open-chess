@@ -1,6 +1,8 @@
 /**
  * Thin UCI client around Stockfish running in a Web Worker.
  * Jobs are serialized: a new search stops the running one first.
+ * Positions with material Stockfish refuses are searched by Fairy-Stockfish instead (see crowded.ts),
+ * so every caller gets an answer for any position the board accepts.
  */
 
 export interface Score {
@@ -40,8 +42,21 @@ export interface SearchOptions {
 }
 
 import { Chess } from 'chess.js'
+import { CrowdedEngine } from './crowded'
+import { bestmoveOf, lineCollector } from './info'
+import { stockfishTakes } from './material'
 import { UciWorker } from './uci'
 import { fenTurn } from '../chess/util'
+
+export { parseInfo } from './info'
+
+/** A search that was superseded before it started. */
+const NOT_RUN: SearchResult = { bestmove: null, lines: [], depth: 0 }
+
+/** The engine that searches `fen`, by its name. */
+export function engineName(fen: string): string {
+  return stockfishTakes(fen) ? 'Stockfish' : 'Fairy-Stockfish'
+}
 
 const ENGINE_URL = `${import.meta.env.BASE_URL}stockfish/stockfish-19-lite-single.js`
 
@@ -51,6 +66,8 @@ export class Engine {
   private queue: Promise<unknown> = Promise.resolve()
   private gen = 0
   private current: { multipv: number; elo?: number; skill?: number } = { multipv: 1 }
+  /** made on the first position Stockfish does not take */
+  private crowded: CrowdedEngine | null = null
 
   constructor() {
     this.ready = (async () => {
@@ -83,6 +100,7 @@ export class Engine {
   newGame(): Promise<void> {
     this.stop()
     const job = this.queue.then(async () => {
+      this.crowded?.newGame()
       await this.ready
       this.send('ucinewgame')
       await this.isReady()
@@ -95,6 +113,7 @@ export class Engine {
   stop() {
     this.gen++
     this.send('stop')
+    this.crowded?.cancel()
   }
 
   search(fen: string, opts: SearchOptions = {}): Promise<SearchResult> {
@@ -106,10 +125,15 @@ export class Engine {
   }
 
   private async run(fen: string, opts: SearchOptions, gen: number): Promise<SearchResult> {
-    await this.ready
-    if (gen !== this.gen) return { bestmove: null, lines: [], depth: 0 }
     // Stockfish never reports more lines than there are legal moves
     const multipv = Math.max(1, Math.min(opts.multipv ?? 1, legalMoveCount(fen)))
+    // a game keeps the engine it started with: Stockfish would refuse the first position of its history
+    if (!stockfishTakes(opts.history?.startFen ?? fen)) {
+      if (gen !== this.gen) return NOT_RUN
+      return (this.crowded ??= new CrowdedEngine()).search(fen, opts, multipv)
+    }
+    await this.ready
+    if (gen !== this.gen) return NOT_RUN
     if (multipv !== this.current.multipv) {
       this.send(`setoption name MultiPV value ${multipv}`)
       this.current.multipv = multipv
@@ -131,32 +155,10 @@ export class Engine {
     await this.isReady()
 
     // a newer search may have arrived while waiting for readyok
-    if (gen !== this.gen) return { bestmove: null, lines: [], depth: 0 }
+    if (gen !== this.gen) return NOT_RUN
 
-    const whiteToMove = fenTurn(fen) === 'w'
-    const lines = new Map<number, PvLine>()
-    let lastDepth = 0
-
-    const done = this.uci
-      .waitFor((l) => {
-        if (l.startsWith('info') && l.includes(' pv ')) {
-          const parsed = parseInfo(l, whiteToMove)
-          if (!parsed) return false
-          if (parsed.depth > lastDepth && parsed.multipv === 1) {
-            lastDepth = parsed.depth
-          }
-          lines.set(parsed.multipv, parsed)
-          if (parsed.multipv === multipv || multipv === 1) {
-            opts.onInfo?.(sortedLines(lines), lastDepth)
-          }
-          return false
-        }
-        return l.startsWith('bestmove')
-      })
-      .then((l): SearchResult => {
-        const bm = l.split(' ')[1]
-        return { bestmove: bm && bm !== '(none)' ? bm : null, lines: sortedLines(lines), depth: lastDepth }
-      })
+    const found = lineCollector(fenTurn(fen) === 'w', multipv, opts.onInfo)
+    const done = this.uci.waitFor(found.take).then((l) => found.result(bestmoveOf(l)))
 
     const h = opts.history
     this.send(h?.moves.length ? `position fen ${h.startFen} moves ${h.moves.join(' ')}` : `position fen ${fen}`)
@@ -169,6 +171,7 @@ export class Engine {
   /** Terminates the worker; anything still waiting on it rejects instead of hanging. */
   destroy() {
     this.uci.terminate(new Error('Engine destroyed'))
+    this.crowded?.destroy()
   }
 }
 
@@ -179,31 +182,6 @@ export function legalMoveCount(fen: string): number {
   } catch {
     return Infinity
   }
-}
-
-function sortedLines(lines: Map<number, PvLine>): PvLine[] {
-  return [...lines.values()].sort((a, b) => a.multipv - b.multipv)
-}
-
-export function parseInfo(line: string, whiteToMove: boolean): PvLine | null {
-  const tok = line.split(' ')
-  const get = (k: string) => {
-    const i = tok.indexOf(k)
-    return i >= 0 ? tok[i + 1] : undefined
-  }
-  const depth = Number(get('depth'))
-  const multipv = Number(get('multipv') ?? 1)
-  const scoreIdx = tok.indexOf('score')
-  if (scoreIdx < 0 || !depth) return null
-  // fail-high/low bounds are not real scores
-  if (tok.includes('lowerbound') || tok.includes('upperbound')) return null
-  const kind = tok[scoreIdx + 1]
-  const val = Number(tok[scoreIdx + 2])
-  const sign = whiteToMove ? 1 : -1
-  const score: Score = kind === 'mate' ? { mate: val * sign } : { cp: val * sign }
-  const pvIdx = tok.indexOf('pv')
-  const pv = pvIdx >= 0 ? tok.slice(pvIdx + 1) : []
-  return { multipv, depth, score, pv }
 }
 
 /** `engine`, or a new one in its place when its worker has crashed. */

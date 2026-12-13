@@ -541,11 +541,11 @@
     "castling": "王车易位",
     "editorShort": "编辑器",
     "playFromHere": "从此局面与机器人对弈",
+    "playOver": "此局面下对局已经结束",
     "illegal": {
       "invalid": "这个 FEN 无效。请检查后重试。",
       "kings": "双方必须各有且仅有一个王",
       "pawns": "兵不能位于第一或最后一横排",
-      "count": "一方棋子过多",
       "check": "非行棋方不能处于被将军状态"
     },
     "tb": {

@@ -1,11 +1,11 @@
-import { useState } from 'react'
+import { useId, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Eraser } from '@phosphor-icons/react'
 import { PieceIcon, PieceSprite } from '../../board/PieceIcon'
 import { squareName } from '../../board/geometry'
 import { roleOf } from '../../chess/pieces'
 import { START_FEN, fenTurn, positionProblem } from '../../chess/util'
-import { Segmented, toast } from '../../ui/kit'
+import { ErrorNotice, Segmented } from '../../ui/kit'
 
 type Grid = (string | null)[][] // [rank 8..1][file a..h], FEN letters
 
@@ -72,12 +72,11 @@ export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone
     return `${boardToFen(grid)} ${turn} ${c} - 0 1`
   }
 
-  const done = () => {
-    const f = fen()
-    const problem = positionProblem(f)
-    if (problem) toast(t(`analysis.illegal.${problem}`), 'error')
-    else onDone(f)
-  }
+  // said here, beside the button: the editor is a sheet, and a toast would come up underneath it
+  const position = fen()
+  const problem = positionProblem(position)
+  const problemText = problem ? t(`analysis.illegal.${problem}`) : undefined
+  const problemId = useId()
 
   const toggleCastle = (flag: string) =>
     setCastling((c) => {
@@ -118,6 +117,8 @@ export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone
             onClick={() => setTool(p)}
             className={`relative aspect-square rounded-md transition-colors duration-100 ${tool === p ? 'bg-raise-2 ring-2 ring-accent' : 'bg-panel-2 hover:bg-raise'}`}
             aria-pressed={tool === p}
+            // the sprite says nothing to a screen reader
+            aria-label={`${t(`common.piece.${roleOf(p.toLowerCase())}`)} · ${t(p === p.toUpperCase() ? 'common.white' : 'common.black')}`}
           >
             <span className="absolute inset-[10%]">
               <span className="cg-wrap block h-full w-full">
@@ -129,6 +130,7 @@ export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone
         <button
           onClick={() => setTool('x')}
           className={`col-start-7 row-start-1 grid aspect-square place-items-center rounded-md ${tool === 'x' ? 'bg-raise-2 ring-2 ring-accent' : 'bg-panel-2'}`}
+          aria-pressed={tool === 'x'}
           aria-label={t('analysis.eraser')}
         >
           <Eraser size={24} weight="bold" />
@@ -176,7 +178,14 @@ export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone
         <button className="btn" onClick={() => setGrid(parseBoard('8/8/8/8/8/8/8/8 w - - 0 1'))}>
           {t('analysis.clear')}
         </button>
-        <button className="btn btn-primary col-span-2" onClick={done}>
+        {problemText && <ErrorNotice id={problemId} className="col-span-2" text={problemText} />}
+        <button
+          className="btn btn-primary col-span-2"
+          onClick={() => onDone(position)}
+          disabled={!!problem}
+          title={problemText}
+          aria-describedby={problem ? problemId : undefined}
+        >
           {t('analysis.done')}
         </button>
       </div>

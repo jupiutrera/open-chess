@@ -541,11 +541,11 @@
     "castling": "Roques",
     "editorShort": "Éditeur",
     "playFromHere": "Jouer contre un bot à partir d’ici",
+    "playOver": "Dans cette position, la partie est déjà terminée",
     "illegal": {
       "invalid": "Ce FEN n’est pas valide. Vérifiez-le et réessayez.",
       "kings": "Chaque camp doit avoir exactement un roi",
       "pawns": "Aucun pion ne peut se trouver sur la première ou la dernière rangée",
-      "count": "Trop de pièces pour un camp",
       "check": "Le camp qui ne joue pas ne peut pas être en échec"
     },
     "tb": {

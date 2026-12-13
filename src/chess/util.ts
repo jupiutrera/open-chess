@@ -207,36 +207,32 @@ export function normalizeFen(fen: string): string {
   return parts.slice(0, 6).join(' ')
 }
 
-export type PositionProblem = 'invalid' | 'kings' | 'pawns' | 'count' | 'check'
+export type PositionProblem = 'invalid' | 'kings' | 'pawns' | 'check'
 
 /**
  * Why a FEN is not a playable position, or null. chess.js accepts some impossible ones
- * (e.g. the side not to move in check), which the engine cannot handle.
+ * (e.g. the side not to move in check), which no engine can handle. How many pieces there are is not a
+ * problem: a board set up by hand may hold forty pawns or nine queens (the engine layer copes, see
+ * engine/material.ts). A pawn on the first or last rank is one: the rules have no move for it.
  */
 export function positionProblem(fen: string): PositionProblem | null {
+  // chess.js refuses a missing king and a pawn on a back rank too, but only as "invalid": read off the
+  // board first, they get their own reason
+  const rows = fen.trim().split(/\s+/)[0].split('/')
+  if (rows.length === 8 && rows.every((row) => /^[pnbrqkPNBRQK1-8]+$/.test(row))) {
+    const pieces = rows.join('')
+    const count = (piece: string) => pieces.split(piece).length - 1
+    if (count('K') !== 1 || count('k') !== 1) return 'kings'
+    if (/[pP]/.test(rows[0] + rows[7])) return 'pawns'
+  }
   let c: Chess
   try {
     c = new Chess(fen)
   } catch {
     return 'invalid'
   }
-  const n = { w: { k: 0, p: 0, all: 0 }, b: { k: 0, p: 0, all: 0 } }
-  const board = c.board()
-  for (let r = 0; r < 8; r++)
-    for (const sq of board[r]) {
-      if (!sq) continue
-      const side = n[sq.color]
-      side.all++
-      if (sq.type === 'k') side.k++
-      if (sq.type === 'p') {
-        side.p++
-        if (r === 0 || r === 7) return 'pawns'
-      }
-    }
-  if (n.w.k !== 1 || n.b.k !== 1) return 'kings'
-  if (n.w.p > 8 || n.b.p > 8 || n.w.all > 16 || n.b.all > 16) return 'count'
   const waiting: Color = c.turn() === 'w' ? 'b' : 'w'
-  const king = board.flat().find((sq) => sq?.type === 'k' && sq.color === waiting)!
+  const king = c.board().flat().find((sq) => sq?.type === 'k' && sq.color === waiting)!
   if (c.isAttacked(king.square, c.turn())) return 'check'
   return null
 }

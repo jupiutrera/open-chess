@@ -541,11 +541,11 @@
     "castling": "Rok",
     "editorShort": "Editör",
     "playFromHere": "Buradan bir bota karşı oyna",
+    "playOver": "Bu konumda oyun zaten bitmiş",
     "illegal": {
       "invalid": "Bu FEN geçersiz. Kontrol edip tekrar deneyin.",
       "kings": "Her iki tarafın da tam olarak bir şahı olmalıdır",
       "pawns": "Piyonlar birinci veya son sırada olamaz",
-      "count": "Bir taraf için çok fazla taş",
       "check": "Sırası olmayan taraf şahta olamaz"
     },
     "tb": {

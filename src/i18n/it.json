@@ -541,11 +541,11 @@
     "castling": "Arrocchi",
     "editorShort": "Editor",
     "playFromHere": "Gioca contro un bot da qui",
+    "playOver": "In questa posizione la partita è già finita",
     "illegal": {
       "invalid": "Questo FEN non è valido. Controllalo e riprova.",
       "kings": "Ogni lato deve avere esattamente un re",
       "pawns": "Non ci possono essere pedoni sulla prima o sull'ultima traversa",
-      "count": "Troppi pezzi per un lato",
       "check": "Il lato che non muove non può essere sotto scacco"
     },
     "tb": {
