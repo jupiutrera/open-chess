@@ -174,7 +174,7 @@ Tus datos viven en IndexedDB. Cada fila lleva `updatedAt` y borrado lógico, as�
 
 ## 🚀 Empezar
 
-Necesitas Node 22 o superior.
+Necesitas Node 24 o superior.
 
 ```bash
 git clone https://github.com/jupiutrera/open-chess.git
@@ -198,7 +198,7 @@ npm run dev          # http://localhost:5173
 <details>
 <summary><b>📱 APK de Android</b></summary>
 
-También hacen falta JDK 21 y el Android SDK.
+También hacen falta JDK 21 y el Android SDK. El APK funciona en Android 8.0 o superior.
 
 ```bash
 npm run android                      # build web + sincroniza con el proyecto Android
