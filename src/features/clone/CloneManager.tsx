@@ -34,6 +34,8 @@ export default function CloneManager() {
   const [error, setError] = useState<{ text: string; retry?: () => void } | null>(null)
   const [removing, setRemoving] = useState<CloneRow | null>(null)
   const abort = useRef<AbortController | null>(null)
+  /** how far the build had got, so a failure is blamed on the right step */
+  const step = useRef<BuildProgress['step']>('download')
   // leaving the screen must not leave a build hogging the shared engine
   useEffect(() => () => abort.current?.abort(), [])
   const nav = useNavigate()
@@ -41,11 +43,11 @@ export default function CloneManager() {
   const { guard, sheet: replaceSheet } = useReplaceSaved()
   const [saved] = useState(() => loadLiveGame('bot'))
 
-  const pickSource = (s: CloneSource) => {
-    setSource(s)
-    setUsername(remembered(s))
+  // the tab can also change from the address: each source starts with its own name and no old error (as in Import)
+  useEffect(() => {
+    setUsername(remembered(source))
     setError(null)
-  }
+  }, [source])
 
   // a missing player or an empty period cannot be fixed by repeating the request: the name or the period is what to change
   const failure = (e: unknown, opts: BuildOptions): { text: string; retry?: () => void } => {
@@ -53,19 +55,26 @@ export default function CloneManager() {
     if (e instanceof NotFoundError) return { text: t('import.notFound') }
     const retry = () => void run(opts)
     if (e instanceof RateLimitError) return { text: t('import.rateLimited'), retry }
+    // past the download the site is not to blame: the analysis or the saving failed
+    if (opts.source === 'local' || step.current !== 'download') return { text: t('common.error'), retry }
     if (!online) return { text: t('common.offline'), retry }
-    const site = opts.source === 'lichess' ? t('import.lichess') : t('import.chesscom')
-    return { text: opts.source === 'local' ? t('common.error') : t('import.fetchFailed', { source: site }), retry }
+    return { text: t('import.fetchFailed', { source: opts.source === 'lichess' ? t('import.lichess') : t('import.chesscom') }), retry }
   }
 
   const run = async (opts: BuildOptions) => {
     abort.current?.abort()
     const ctrl = new AbortController()
     abort.current = ctrl
+    step.current = 'download'
     setError(null)
     setProgress({ step: 'download', done: 0, total: 1 })
+    const report = (p: BuildProgress) => {
+      if (ctrl.signal.aborted) return
+      step.current = p.step
+      setProgress(p)
+    }
     try {
-      const row = await buildClone(opts, sharedEngine(), (p) => !ctrl.signal.aborted && setProgress(p), ctrl.signal)
+      const row = await buildClone(opts, sharedEngine(), report, ctrl.signal)
       if (ctrl.signal.aborted) return
       await db.clones.put(row)
       toast(t('clone.ready', { name: row.name }), 'success')
@@ -107,7 +116,7 @@ export default function CloneManager() {
                 className={busy ? 'opacity-45 [&_button]:cursor-not-allowed' : ''}
                 label={t('clone.source')}
                 value={source}
-                onChange={pickSource}
+                onChange={setSource}
                 options={[
                   { value: 'chesscom', label: t('import.chesscom') },
                   { value: 'lichess', label: t('import.lichess') },
@@ -121,7 +130,11 @@ export default function CloneManager() {
                     <input
                       className="field mt-1"
                       value={username}
-                      onChange={(e) => setUsername(e.target.value)}
+                      onChange={(e) => {
+                        setUsername(e.target.value)
+                        // the notice and its Retry were about the request that failed, not the one being written now
+                        setError(null)
+                      }}
                       autoCapitalize="off"
                       autoCorrect="off"
                       spellCheck={false}
@@ -130,7 +143,14 @@ export default function CloneManager() {
                 )}
                 <label className="text-sm font-semibold text-fg-3">
                   {t('clone.period')}
-                  <select className="field mt-1" value={period} onChange={(e) => setPeriod(e.target.value as ClonePeriod)}>
+                  <select
+                    className="field mt-1"
+                    value={period}
+                    onChange={(e) => {
+                      setPeriod(e.target.value as ClonePeriod)
+                      setError(null)
+                    }}
+                  >
                     {PERIODS.map((p) => (
                       <option key={p} value={p}>
                         {t(`clone.periods.${p}`)}

@@ -359,7 +359,8 @@ function History({ games }: { games: LeagueGame[] }) {
               const { tone, Glyph } = RESULT_MARK[g.abandoned || g.score === 0 ? 'loss' : g.score === 1 ? 'win' : 'draw']
               const row = (
                 <>
-                  <span className={`flex w-24 shrink-0 items-center gap-1 text-sm font-semibold ${tone}`}>
+                  {/* at least as wide as the short labels, so the names line up; a longer word widens its own row instead of wrapping */}
+                  <span className={`flex min-w-24 shrink-0 items-center gap-1 whitespace-nowrap text-sm font-semibold ${tone}`}>
                     <Glyph size={14} weight="bold" aria-hidden />
                     {label}
                   </span>
