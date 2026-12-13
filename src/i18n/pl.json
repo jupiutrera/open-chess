@@ -156,6 +156,7 @@
     "customStart": "Początek z własnej pozycji",
     "standardStart": "Pozycja początkowa",
     "invalidStart": "Z tej pozycji nie można grać, więc partia rozpocznie się ze standardowego ustawienia.",
+    "challengeStart": "To wyzwanie zaczyna się od tej pozycji",
     "typeMove": "Wpisz ruch (e4, Nf3, O-O)",
     "typeMoveButton": "Wpisz ruch",
     "illegalMove": "„{{move}}” nie jest tu dozwolonym ruchem",
@@ -190,6 +191,8 @@
     "reasonUndo": "Nie ma jeszcze ruchów do cofnięcia",
     "reasonDraw": "Remis można zaproponować, gdy obie strony wykonają ruch",
     "reasonWait": "Poczekaj na: {{name}}",
+    "discardTitle": "Odrzucić partię?",
+    "discardSaved": "Niedokończona partia przeciwko {{name}} zostanie usunięta. Nie da się jej odzyskać.",
     "discardSavedLocal": "Niedokończona partia dwóch graczy zostanie usunięta. Nie da się jej odzyskać."
   },
   "bots": {
@@ -865,8 +868,6 @@
     },
     "vsYou": "Przeciwko Tobie: {{w}}-{{d}}-{{l}}",
     "firstMeet": "Pierwsza partia z tym przeciwnikiem",
-    "time": "Tempo gry",
-    "play": "Graj",
     "another": "Inny przeciwnik",
     "continue": "Trwa partia ligowa przeciwko {{name}}",
     "recent": "Ostatni przeciwnicy",
@@ -880,6 +881,7 @@
     "abandonedTag": "Przerwana",
     "ratingChange": "Ranking {{before}} → {{after}}",
     "replaceSaved": "Masz niedokończoną partię ligową przeciwko {{name}}. Rozpoczęcie kolejnej oznacza przegraną w tej partii.",
+    "discardSaved": "Niedokończona partia ligowa przeciwko {{name}} zostanie usunięta i będzie liczona jako przegrana.",
     "ratedRules": "Partia rankingowa: bez pomocy, a niedokończona liczy się jako przegrana.",
     "clockInc": "{{min}} min + {{inc}} s na ruch",
     "clockNoInc": "{{min}} min, bez dodawania czasu",
@@ -994,6 +996,7 @@
     "inProgress": "Trwa partia {{variant}} przeciwko {{name}}",
     "inProgressLocal": "Trwa partia {{variant}} dwóch graczy",
     "replaceSaved": "Masz niedokończoną partię {{variant}}. Rozpoczęcie nowej spowoduje jej odrzucenie.",
+    "discardSaved": "Niedokończona partia {{variant}} zostanie usunięta. Nie da się jej odzyskać.",
     "saved": "Partia zapisana. Możesz ją kontynuować w zakładce Warianty.",
     "checksGiven": "Szachy: {{n}}/3",
     "loadFailed": "Nie udało się wczytać zasad wariantów. Przeładuj aplikację i spróbuj ponownie."

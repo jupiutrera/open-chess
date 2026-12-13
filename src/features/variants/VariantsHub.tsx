@@ -9,13 +9,14 @@ import { VariantResumeCard, useVariantLive } from './ResumeCard'
 
 export default function VariantsHub() {
   const { t } = useTranslation()
-  const { live, discard } = useVariantLive()
+  const { live, discard, sheet } = useVariantLive()
   return (
     <div className="mx-auto max-w-5xl pb-8">
       <PageHeader title={t('variants.title')} back="/play" />
       <div className="grid gap-6 px-4 lg:px-6">
         <p className="-mt-1 max-w-[65ch] text-fg-2 text-pretty">{t('variants.intro')}</p>
         {live && <VariantResumeCard live={live} onDiscard={discard} />}
+        {sheet}
         {FAMILIES.map((family) => (
           <section key={family} aria-labelledby={`family-${family}`}>
             <h2 id={`family-${family}`} className="text-lg font-extrabold text-balance">

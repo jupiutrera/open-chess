@@ -15,7 +15,7 @@ import { saveGame } from '../../db/games'
 import { localize } from '../../i18n/content'
 import { BoardScreenSkeleton, ConfirmSheet, Sheet, toast } from '../../ui/kit'
 import { NotFound } from '../../ui/NotFound'
-import { useSettings, type AssistSettings } from '../../settings'
+import { useSettings } from '../../settings'
 import { botAcceptsDraw, botName } from '../play/bots'
 import { AssistToggles } from '../play/AssistToggles'
 import { BotAvatar, type Mood } from '../play/BotAvatar'
@@ -33,6 +33,7 @@ import { timeControl } from '../play/timeControl'
 import { winPercent } from '../review/classify'
 import { strengthFor, variantById, type Variant } from './catalog'
 import { FairyEngine } from './fairyEngine'
+import { VARIANT_NO_ASSIST } from './assist'
 import { parsePosition, type Position, type VariantMove } from './fen'
 import { variantMaterial } from './material'
 import { rivalById } from './rival'
@@ -81,7 +82,6 @@ export default function VariantPlay() {
 
 const NO_MOVES: VariantMove[] = []
 const NO_SQUARES: string[] = []
-const VARIANT_NO_ASSIST: (keyof AssistSettings)[] = ['threats', 'engine']
 const other = (s: Side): Side => (s === 'w' ? 'b' : 'w')
 
 /** The pieces each side has taken and who is ahead, at the viewed position. */

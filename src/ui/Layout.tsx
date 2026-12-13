@@ -4,7 +4,7 @@ import { DotsThreeOutline } from '@phosphor-icons/react'
 import { Suspense, useEffect, useRef, useState, type MouseEvent } from 'react'
 import { Logo } from './Logo'
 import { AppIcon } from './AppIcon'
-import { BoardScreenSkeleton, HubSkeleton, useDismiss } from './kit'
+import { BoardScreenSkeleton, HubSkeleton, SetupSkeleton, useDismiss } from './kit'
 import { ErrorBoundary } from './ErrorBoundary'
 import { useRouteChange } from './useRouteChange'
 import { NAV_ROUTES, navItemFor, skeletonFor, type NavItem } from './routes'
@@ -13,6 +13,12 @@ const railTop = NAV_ROUTES.filter((i) => i.rail === 'top')
 const railBottom = NAV_ROUTES.filter((i) => i.rail === 'bottom')
 const mobileMain = NAV_ROUTES.filter((i) => i.mobile === 'bar')
 const mobileMore = NAV_ROUTES.filter((i) => i.mobile === 'more')
+
+/** The placeholder shown while a screen's code loads: the shape of the screen it stands in for. */
+function Fallback({ kind }: { kind: ReturnType<typeof skeletonFor> }) {
+  if (kind === 'board') return <BoardScreenSkeleton />
+  return kind === 'setup' ? <SetupSkeleton /> : <HubSkeleton />
+}
 
 /** Switching the theme repaints everything at once: transitions are held for the frame it happens in. */
 function useInstantThemeSwitch() {
@@ -84,7 +90,7 @@ export function Layout() {
 
       <main ref={main} id="main" tabIndex={-1} className="app-main min-w-0 flex-1 overflow-y-auto">
         <ErrorBoundary resetKey={location.pathname}>
-          <Suspense fallback={skeletonFor(location.pathname) === 'board' ? <BoardScreenSkeleton /> : <HubSkeleton />}>
+          <Suspense fallback={<Fallback kind={skeletonFor(location.pathname)} />}>
             <Outlet />
           </Suspense>
         </ErrorBoundary>

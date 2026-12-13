@@ -156,6 +156,7 @@
     "customStart": "Özel bir konumdan başlıyor",
     "standardStart": "Standart başlangıç",
     "invalidStart": "Bu konum oynanamaz, bu nedenle oyun normal konumdan başlıyor.",
+    "challengeStart": "Bu meydan okuma bu konumdan başlar",
     "typeMove": "Bir hamle yazın (e4, Nf3, O-O)",
     "typeMoveButton": "Hamle yaz",
     "illegalMove": "“{{move}}” burada geçerli bir hamle değil",
@@ -190,6 +191,8 @@
     "reasonUndo": "Henüz geri alınacak hamle yok",
     "reasonDraw": "Her iki taraf da hamle yaptıktan sonra beraberlik teklif edebilirsiniz",
     "reasonWait": "{{name}} bekleniyor",
+    "discardTitle": "Oyundan vazgeçilsin mi?",
+    "discardSaved": "{{name}} ile bitmemiş oyun silinecek. Geri getirilemez.",
     "discardSavedLocal": "Bitmemiş iki oyunculu oyun silinecek. Geri getirilemez."
   },
   "bots": {
@@ -865,8 +868,6 @@
     },
     "vsYou": "Size karşı: {{w}}-{{d}}-{{l}}",
     "firstMeet": "Bu rakiple ilk oyun",
-    "time": "Zaman kontrolü",
-    "play": "Oyna",
     "another": "Başka bir rakip",
     "continue": "{{name}} ile devam eden lig oyunu",
     "recent": "Son rakipler",
@@ -880,6 +881,7 @@
     "abandonedTag": "Terk edildi",
     "ratingChange": "Puan {{before}} → {{after}}",
     "replaceSaved": "{{name}} ile bitmemiş bir lig oyununuz var. Başka bir oyuna başlamak bunu kayıp sayar.",
+    "discardSaved": "{{name}} ile bitmemiş lig oyunu silinecek ve kayıp sayılacak.",
     "ratedRules": "Puanlı oyun: yardım yok ve yarım bırakmak kayıp sayılır.",
     "clockInc": "{{min}} dk + hamle başına {{inc}} sn",
     "clockNoInc": "{{min}} dk, ek süre yok",
@@ -994,6 +996,7 @@
     "inProgress": "{{name}} ile devam eden {{variant}} oyunu",
     "inProgressLocal": "Devam eden iki oyunculu {{variant}} oyunu",
     "replaceSaved": "Bitmemiş bir {{variant}} oyununuz var. Yeni bir oyuna başlamak bunu iptal eder.",
+    "discardSaved": "Bitmemiş {{variant}} oyunu silinecek. Geri getirilemez.",
     "saved": "Oyun kaydedildi. Varyantlar sekmesinden devam edebilirsiniz.",
     "checksGiven": "Şah: {{n}}/3",
     "loadFailed": "Varyantların kuralları yüklenemedi. Uygulamayı yeniden yükleyip tekrar deneyin."

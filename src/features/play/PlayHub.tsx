@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useState, type ReactNode } from 'react'
 import { useNavigate, useSearchParams, Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
@@ -9,7 +9,8 @@ import { BotGrid, BotRow, ColorPicker, type ColorChoice } from './BotGrid'
 import { CHALLENGE_BOTS, DEFAULT_BOT, STANDARD_BOTS } from './standardBots'
 import { CHALLENGES, challengeClock } from './challenges'
 import { clearLiveGame, loadLiveGame } from './liveGame'
-import { useReplaceSaved } from './ReplaceSaved'
+import { useDiscardSaved, useReplaceSaved } from './ReplaceSaved'
+import { SavedGameCard } from './SavedGameCard'
 import { botGameUrl, resumeUrl } from './resume'
 import { SetupLayout } from './SetupLayout'
 import { TimeControlPicker } from './TimeControlPicker'
@@ -25,6 +26,7 @@ import { useSettings } from '../../settings'
 import { localize } from '../../i18n/content'
 import { START_FEN } from '../../chess/util'
 import { customStartFen } from './startPosition'
+import { useWide } from './game/useWide'
 import { cloneBot } from '../clone/clone'
 import { rivalBot } from '../league/league'
 import { addOutcome, emptyWdl, gameOutcome, wdlGames } from '../profile/gameFilter'
@@ -50,6 +52,15 @@ function savedBot(id: string, clones: Bot[]): Bot | undefined {
   if (ref.kind === 'builtin') return ref.bot
   if (ref.kind === 'clone') return clones.find((b) => b.id === id)
   return rivalBot(ref.rival)
+}
+
+/** A small picture of the start position, on phones only (wide screens show the big board beside the panel). */
+function Thumbnail({ children }: { children: ReactNode }) {
+  return (
+    <div className="pointer-events-none w-24 shrink-0 lg:hidden" aria-hidden inert>
+      {children}
+    </div>
+  )
 }
 
 export default function PlayHub() {
@@ -105,12 +116,28 @@ export default function PlayHub() {
   // a challenge may fix the start position and the user's side
   const rules = selected.challenge ? CHALLENGES[selected.challenge] : undefined
   const side = rules?.userColor ?? color
+  // the start position: a challenge's own, a custom one from the URL or the usual one
+  const startPosition = rules?.startFen ?? startFen ?? START_FEN
+  const preview = <Board fen={startPosition} orientation={side === 'b' ? 'b' : 'w'} />
+  // the thumbnail is the phone's stand-in for the big board: one board on the page, not a hidden second one
+  const wide = useWide()
   // a challenge that needs a clock gets one when none was picked
   const clockTc = challengeClock(selected.challenge, tc) ?? tc
   const timeLabel = clockTc === 'none' ? t('play.noTime') : timeControl(clockTc).label
   const helps = Object.values(useSettings((s) => s.assist)).filter(Boolean).length
 
   const { guard, sheet: replaceSheet } = useReplaceSaved()
+  const { confirmDiscard, sheet: discardSheet } = useDiscardSaved()
+  // a saved rated league game: leaving it unfinished counts as a loss on the next League visit
+  const savedIsLeague = !!live?.botId && resolveBot(live.botId)?.kind === 'rival'
+  const discardSaved = () => {
+    if (!liveBot) return
+    const name = botName(liveBot, lang)
+    confirmDiscard(t(savedIsLeague ? 'league.discardSaved' : 'play.discardSaved', { name }), () => {
+      clearLiveGame('bot')
+      setLive(null)
+    })
+  }
   const begin = () => {
     clearLiveGame('bot')
     nav(botGameUrl(selected.id, { color: side, tc: clockTc, fen: startFen }))
@@ -145,6 +172,8 @@ export default function PlayHub() {
           {fenParam && (
             <div className="shrink-0 px-4 pb-3 lg:px-6">
               <Panel className="flex flex-wrap items-center gap-3 p-3">
+                {/* phones have no room for the big board: a start position that isn't the usual one shows small, as in the variants */}
+                {!wide && startPosition !== START_FEN && <Thumbnail>{preview}</Thumbnail>}
                 <PuzzlePiece size={22} weight="bold" className="shrink-0 text-fg-3" />
                 <div className="min-w-0 flex-1 text-ui font-semibold">{startFen ? t('play.customStart') : t('play.invalidStart')}</div>
                 {startFen && (
@@ -166,33 +195,31 @@ export default function PlayHub() {
               </Panel>
             </div>
           )}
+          {!wide && !fenParam && rules?.startFen && startPosition !== START_FEN && (
+            <div className="shrink-0 px-4 pb-3 lg:hidden">
+              <Panel className="flex items-center gap-3 p-3">
+                <Thumbnail>{preview}</Thumbnail>
+                {/* the rule itself is the detail of the row below: here only what the picture is */}
+                <p className="min-w-0 flex-1 text-ui font-semibold">{t('play.challengeStart')}</p>
+              </Panel>
+            </div>
+          )}
           {live && liveBot && (
             <div className="shrink-0 px-4 pb-3 lg:px-6">
-              <Panel className="flex flex-wrap items-center gap-3 p-3">
-                <BotAvatar bot={liveBot} size={40} />
-                <div className="min-w-0 flex-1">
-                  <div className="font-bold">{t('play.inProgress', { name: botName(liveBot, lang) })}</div>
-                  <div className="tabular text-sm text-fg-3">{t('play.movesPlayed', { count: Math.ceil(live.sans.length / 2) })}</div>
-                </div>
-                <button
-                  className="btn"
-                  onClick={() => {
-                    clearLiveGame('bot')
-                    setLive(null)
-                  }}
-                >
-                  {t('play.discard')}
-                </button>
-                <button className="btn btn-primary" onClick={() => nav(resumeUrl(liveBot.id, live))}>
-                  {t('play.continue')}
-                </button>
-              </Panel>
+              <SavedGameCard
+                avatar={<BotAvatar bot={liveBot} size={40} />}
+                title={t('play.inProgress', { name: botName(liveBot, lang) })}
+                plies={live.sans.length}
+                tc={live.tc}
+                onContinue={() => nav(resumeUrl(liveBot.id, live))}
+                onDiscard={discardSaved}
+              />
             </div>
           )}
         </>
       }
       bot={selected}
-      preview={<Board fen={rules?.startFen ?? startFen ?? START_FEN} orientation={side === 'b' ? 'b' : 'w'} />}
+      preview={preview}
       // a challenge's rule is the detail of its row in the list just below: it is not repeated here
       about={selected.challenge ? undefined : localize(selected.bio, lang, `bots.${selected.id}.bio`)}
       extra={record && wdlGames(record) > 0 && <p className="tabular mt-1 text-sm text-fg-3">{t('play.record', record)}</p>}
@@ -292,6 +319,7 @@ export default function PlayHub() {
         </button>
       </Sheet>
       {replaceSheet}
+      {discardSheet}
     </SetupLayout>
   )
 }

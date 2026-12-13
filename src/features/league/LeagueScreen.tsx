@@ -1,12 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { ArrowsClockwise, CaretRight, Info, Play, ShieldCheck } from '@phosphor-icons/react'
+import { ArrowsClockwise, CaretRight, Info, ShieldCheck } from '@phosphor-icons/react'
 import { PageHeader, Panel, Segmented, Skeleton, SkeletonRows, toast } from '../../ui/kit'
 import { RatingChart } from '../profile/RatingChart'
 import { BotAvatar } from '../play/BotAvatar'
 import { clearLiveGame, loadLiveGame, type LiveGame } from '../play/liveGame'
 import { useReplaceSaved } from '../play/ReplaceSaved'
+import { SavedGameCard } from '../play/SavedGameCard'
 import { botGameUrl, resumeUrl } from '../play/resume'
 import { timeControl } from '../play/timeControl'
 import {
@@ -72,7 +73,7 @@ export default function League() {
 function StartPicker() {
   const { t } = useTranslation()
   return (
-    <Panel className="flex flex-col gap-3 p-5">
+    <Panel className="flex flex-col gap-3 p-4">
       <h2 className="text-xl font-extrabold">{t('league.startTitle')}</h2>
       <p className="text-fg-2">{t('league.startHint')}</p>
       <div className="grid gap-2 sm:grid-cols-2">
@@ -198,7 +199,7 @@ function RivalSkeleton() {
   )
 }
 
-/** "3+2": one format for every clock; the accessible name spells out the increment. */
+/** The clock as every setup writes it ("3 + 2"); the accessible name spells out the increment. */
 function ClockLabel({ id }: { id: string }) {
   const { t } = useTranslation()
   const c = timeControl(id)
@@ -207,7 +208,7 @@ function ClockLabel({ id }: { id: string }) {
   return (
     <span title={name}>
       <span aria-hidden className="tabular">
-        {min}+{c.inc}
+        {c.label}
       </span>
       <span className="sr-only">{name}</span>
     </span>
@@ -257,14 +258,12 @@ function RivalCard({
         </div>
       </div>
       <div className="min-w-0">
-        <div className="mb-2 text-sm font-semibold text-fg-3">
-          {t('league.time')}
-        </div>
-        <Segmented value={tc} onChange={setTc} label={t('league.time')} options={LEAGUE_CLOCKS.map((id) => ({ value: id, label: <ClockLabel id={id} /> }))} />
+        <div className="mb-2 text-sm font-semibold text-fg-3">{t('play.time')}</div>
+        <Segmented value={tc} onChange={setTc} label={t('play.time')} options={LEAGUE_CLOCKS.map((id) => ({ value: id, label: <ClockLabel id={id} /> }))} />
       </div>
       <div className="flex flex-col gap-2">
         <button className="btn btn-primary btn-lg w-full" onClick={onPlay}>
-          <Play size={20} weight="fill" /> {t('league.play')}
+          {t('play.play')}
         </button>
         <p className="flex gap-2 text-sm text-fg-2">
           <ShieldCheck size={18} weight="bold" className="shrink-0" />
@@ -275,17 +274,19 @@ function RivalCard({
   )
 }
 
+/** The rated game in progress. It has no Discard: leaving it unfinished counts as a loss, so it is played out or left. */
 function ContinueCard({ rival, live }: { rival: Rival; live: LiveGame }) {
   const { t } = useTranslation()
+  const nav = useNavigate()
   const bot = rivalBot(rival)
   return (
-    <Panel className="flex flex-wrap items-center gap-3 p-4">
-      <BotAvatar bot={bot} size={48} />
-      <div className="min-w-0 flex-1 font-bold">{t('league.continue', { name: bot.name })}</div>
-      <Link to={resumeUrl(rivalId(rival), live)} className="btn btn-primary">
-        {t('play.continue')}
-      </Link>
-    </Panel>
+    <SavedGameCard
+      avatar={<BotAvatar bot={bot} size={40} />}
+      title={t('league.continue', { name: bot.name })}
+      plies={live.sans.length}
+      tc={live.tc}
+      onContinue={() => nav(resumeUrl(rivalId(rival), live))}
+    />
   )
 }
 

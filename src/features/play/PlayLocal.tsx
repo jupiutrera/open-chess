@@ -15,6 +15,9 @@ import { saveGame } from '../../db/games'
 import { GameOverDialog, endAnnouncement, type GameEnd } from './GameOver'
 import { GameAnnouncer } from '../../board/GameAnnouncer'
 import { timeControl } from './timeControl'
+import { readLocalSetup, rememberLocalSetup } from './localSetup'
+import { useDiscardSaved } from './ReplaceSaved'
+import { PeopleAvatar, SavedGameCard } from './SavedGameCard'
 import { TimeControlPicker } from './TimeControlPicker'
 import { ConfirmSheet, PageHeader, Panel, Sheet, Toggle, toast } from '../../ui/kit'
 import { ActionButton, ActionRow, EndActions, GameHeading, GameMoves, GameNav, GameSidePanel, ResignSidesSheet } from './game/GamePanel'
@@ -27,9 +30,19 @@ import { PLAYER } from './playerName'
 export default function PlayLocal() {
   const { t } = useTranslation()
   const nav = useNavigate()
-  const [tcId, setTcId] = useState('none')
+  // the last clock and auto-flip come back on the next visit
+  const [memory] = useState(readLocalSetup)
+  const [tcId, setTcId] = useState(memory.tc)
   const [started, setStarted] = useState(false)
-  const [autoFlip, setAutoFlip] = useState(false)
+  const [autoFlip, setAutoFlip] = useState(memory.autoFlip)
+  const pickClock = (id: string) => {
+    setTcId(id)
+    rememberLocalSetup({ tc: id })
+  }
+  const pickFlip = (v: boolean) => {
+    setAutoFlip(v)
+    rememberLocalSetup({ autoFlip: v })
+  }
   const tc = timeControl(tcId)
   const game = useGame()
   const [flip, setFlip] = useState(false)
@@ -37,7 +50,8 @@ export default function PlayLocal() {
   // applied once the chosen time control has reset the clock
   const pendingResume = useRef<LiveGame | null>(null)
   const [confirm, setConfirm] = useState<'resign' | 'draw' | null>(null)
-  const [sheet, setSheet] = useState<'time' | 'replace' | 'discard' | null>(null)
+  const [sheet, setSheet] = useState<'time' | 'replace' | null>(null)
+  const { confirmDiscard, sheet: discardSheet } = useDiscardSaved()
   const heading = useRef<HTMLHeadingElement>(null)
   const playButton = useRef<HTMLButtonElement>(null)
 
@@ -133,28 +147,27 @@ export default function PlayLocal() {
 
   if (!started) {
     const timeLabel = tcId === 'none' ? t('play.noTime') : tc.label
-    const savedTc = saved ? timeControl(saved.tc) : null
     return (
       <div className="mx-auto flex max-w-6xl flex-col lg:h-full">
         <PageHeader title={t('play.local')} back="/play" />
-        {saved && savedTc && (
+        {saved && (
           <div className="shrink-0 px-4 pb-3 lg:px-6">
-            <Panel className="flex flex-wrap items-center gap-3 p-3">
-              <div className="min-w-48 flex-1">
-                <div className="font-bold">{t('play.localInProgress')}</div>
-                <div className="tabular text-sm text-fg-3">
-                  {t('play.movesPlayed', { count: Math.ceil(saved.sans.length / 2) })} · {savedTc.id === 'none' ? t('play.noTime') : savedTc.label}
-                </div>
-              </div>
-              <div className="flex gap-2">
-                <button className="btn" onClick={() => setSheet('discard')} aria-haspopup="dialog">
-                  {t('play.discard')}
-                </button>
-                <button className="btn btn-primary" onClick={() => resume(saved)}>
-                  {t('play.continue')}
-                </button>
-              </div>
-            </Panel>
+            <SavedGameCard
+              avatar={<PeopleAvatar />}
+              title={t('play.localInProgress')}
+              plies={saved.sans.length}
+              tc={saved.tc}
+              onContinue={() => resume(saved)}
+              onDiscard={() =>
+                // the saved game can't be brought back: ask first
+                confirmDiscard(t('play.discardSavedLocal'), () => {
+                  clearLiveGame('local')
+                  setSaved(null)
+                  // the notice and its button go: Play, now the one primary action, takes focus
+                  refocusIfLost(() => playButton.current)
+                })
+              }
+            />
           </div>
         )}
         {/* laid out as Play and the variants' setup: the start position, then a panel with the options */}
@@ -174,7 +187,7 @@ export default function PlayLocal() {
               <p className="min-w-0 text-ui leading-snug text-fg-2 text-pretty">{t('play.localAbout')}</p>
             </div>
             <div className="p-3 lg:flex-1 lg:overflow-y-auto lg:p-4">
-              <Toggle checked={autoFlip} onChange={setAutoFlip} label={t('play.autoFlip')} />
+              <Toggle checked={autoFlip} onChange={pickFlip} label={t('play.autoFlip')} />
             </div>
             <div className="shrink-0 space-y-3 border-t border-line p-3 lg:p-4">
               <button className="btn w-full min-w-0 px-3" onClick={() => setSheet('time')} aria-haspopup="dialog" aria-label={`${t('play.time')}: ${timeLabel}`}>
@@ -190,7 +203,7 @@ export default function PlayLocal() {
         </div>
         <Sheet open={sheet === 'time'} onClose={() => setSheet(null)} title={t('play.time')}>
           <div role="group" aria-label={t('play.time')}>
-            <TimeControlPicker value={tcId} onChange={setTcId} onPreset={() => setSheet(null)} />
+            <TimeControlPicker value={tcId} onChange={pickClock} onPreset={() => setSheet(null)} />
           </div>
           <button className="btn mt-4 w-full" onClick={() => setSheet(null)}>
             {t('common.close')}
@@ -204,21 +217,7 @@ export default function PlayLocal() {
           onConfirm={begin}
           onCancel={() => setSheet(null)}
         />
-        {/* the saved game can't be brought back: ask first */}
-        <ConfirmSheet
-          open={sheet === 'discard'}
-          title={t('play.localInProgress')}
-          body={t('play.discardSavedLocal')}
-          confirmLabel={t('play.discard')}
-          onConfirm={() => {
-            setSheet(null)
-            clearLiveGame('local')
-            setSaved(null)
-            // the notice and its button go: Play, now the one primary action, takes focus
-            refocusIfLost(() => playButton.current)
-          }}
-          onCancel={() => setSheet(null)}
-        />
+        {discardSheet}
       </div>
     )
   }

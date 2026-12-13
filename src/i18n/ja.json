@@ -156,6 +156,7 @@
     "customStart": "カスタム局面から開始",
     "standardStart": "通常の初期配置",
     "invalidStart": "この局面は対局できないため、通常の初期配置から始めます。",
+    "challengeStart": "このチャレンジはこの局面から始まります",
     "typeMove": "指し手を入力（e4、Nf3、O-O）",
     "typeMoveButton": "指し手を入力",
     "illegalMove": "「{{move}}」はこの局面では指せません",
@@ -190,6 +191,8 @@
     "reasonUndo": "まだ戻せる手がありません",
     "reasonDraw": "両者が1手指した後に引き分けを提案できます",
     "reasonWait": "{{name}}を待っています",
+    "discardTitle": "対局を破棄しますか？",
+    "discardSaved": "{{name}}との途中の対局が削除されます。元に戻せません。",
     "discardSavedLocal": "途中の2人対局が削除されます。元に戻せません。"
   },
   "bots": {
@@ -865,8 +868,6 @@
     },
     "vsYou": "あなたとの対戦：{{w}}-{{d}}-{{l}}",
     "firstMeet": "この相手とは初対局です",
-    "time": "持ち時間",
-    "play": "対局する",
     "another": "別の相手",
     "continue": "{{name}} とのリーグ対局が進行中",
     "recent": "最近の対戦相手",
@@ -880,6 +881,7 @@
     "abandonedTag": "放棄",
     "ratingChange": "レーティング {{before}} → {{after}}",
     "replaceSaved": "{{name}} との未完了のリーグ対局があります。新しく始めると負けになります。",
+    "discardSaved": "{{name}} との未完了のリーグ対局が削除され、負けになります。",
     "ratedRules": "レーティング対局：アシストなし。途中でやめると負けになります。",
     "clockInc": "{{min}}分 + 1手ごとに{{inc}}秒",
     "clockNoInc": "{{min}}分、加算なし",
@@ -994,6 +996,7 @@
     "inProgress": "{{name}}との{{variant}}が進行中",
     "inProgressLocal": "{{variant}}の2人対局が進行中",
     "replaceSaved": "{{variant}}の対局が途中です。新しく始めると破棄されます。",
+    "discardSaved": "途中の{{variant}}の対局が削除されます。元に戻せません。",
     "saved": "対局を保存しました。「バリアント」から再開できます。",
     "checksGiven": "チェック：{{n}}/3",
     "loadFailed": "バリアントのルールを読み込めませんでした。アプリを再読み込みして、もう一度お試しください。"

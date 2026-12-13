@@ -2,22 +2,25 @@ import { useMemo, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { Timer, Users } from '@phosphor-icons/react'
+import { SlidersHorizontal, Timer, Users } from '@phosphor-icons/react'
 import { ConfirmSheet, PageHeader, Panel, Sheet, Toggle } from '../../ui/kit'
+import { useSettings } from '../../settings'
 import { NotFound } from '../../ui/NotFound'
 import { db } from '../../db/db'
 import type { Bot } from '../play/bots'
 import { BotGrid, ColorPicker, type ColorChoice } from '../play/BotGrid'
+import { AssistToggles } from '../play/AssistToggles'
 import { clearLiveGame } from '../play/liveGame'
 import { SetupLayout } from '../play/SetupLayout'
 import { TimeControlPicker } from '../play/TimeControlPicker'
 import { timeControl } from '../play/timeControl'
 import { addOutcome, emptyWdl, gameOutcome, wdlGames } from '../profile/gameFilter'
+import { VARIANT_NO_ASSIST } from './assist'
 import { variantById, type Variant } from './catalog'
 import { parsePosition } from './fen'
 import { variantGameUrl } from './links'
 import { VariantResumeCard, useVariantLive } from './ResumeCard'
-import { rememberRival, rememberSetup, savedClock, savedColor, savedRival } from './rival'
+import { rememberRival, rememberSetup, savedAutoFlip, savedClock, savedColor, savedRival } from './rival'
 import { VariantBoard } from './VariantBoard'
 
 /** Before a variant game: who to play, with which colour and clock, laid out as the Play screen. */
@@ -47,9 +50,28 @@ function Setup({ variant }: { variant: Variant }) {
   const [selected, setSelected] = useState<Bot>(savedRival)
   const [color, setColor] = useState<ColorChoice>(() => savedColor(variant))
   const [tc, setTc] = useState(savedClock)
-  const [autoFlip, setAutoFlip] = useState(false)
-  const [sheet, setSheet] = useState<'time' | 'local' | null>(null)
-  const { live, discard } = useVariantLive()
+  const [autoFlip, setAutoFlip] = useState(savedAutoFlip)
+  // each choice is remembered as it is made, as on Play
+  const pickRival = (bot: Bot) => {
+    setSelected(bot)
+    rememberRival(bot)
+  }
+  const pickColor = (c: ColorChoice) => {
+    setColor(c)
+    rememberSetup(variant, { color: c })
+  }
+  const pickClock = (id: string) => {
+    setTc(id)
+    rememberSetup(variant, { tc: id })
+  }
+  const pickFlip = (v: boolean) => {
+    setAutoFlip(v)
+    rememberSetup(variant, { autoFlip: v })
+  }
+  const [sheet, setSheet] = useState<'time' | 'assist' | 'local' | null>(null)
+  const { live, discard, sheet: discardSheet } = useVariantLive()
+  const assist = useSettings((s) => s.assist)
+  const helps = Object.entries(assist).filter(([k, on]) => on && !VARIANT_NO_ASSIST.includes(k as keyof typeof assist)).length
   // a new game would replace the saved one: what to start once that is confirmed
   const [replacing, setReplacing] = useState<{ go: () => void } | null>(null)
   const record = useVariantRecord(variant.id, selected.id)
@@ -62,15 +84,12 @@ function Setup({ variant }: { variant: Variant }) {
   const start = () =>
     guard(() => {
       clearLiveGame('variant')
-      rememberRival(selected)
-      rememberSetup(variant, { color, tc })
       nav(variantGameUrl(variant.id, { bot: selected.id, color, tc }))
     })
   const startLocal = () => {
     setSheet(null)
     guard(() => {
       clearLiveGame('variant')
-      rememberSetup(variant, { tc })
       nav(variantGameUrl(variant.id, { tc, twoPlayers: true, autoFlip }))
     })
   }
@@ -127,24 +146,37 @@ function Setup({ variant }: { variant: Variant }) {
           </div>
         </>
       }
-      list={<BotGrid selected={selected} onSelect={setSelected} />}
+      list={<BotGrid selected={selected} onSelect={pickRival} />}
       footer={
+        // as Play: colour on its own row, the clock and the helps beside each other, Play alone below
         <>
+          <ColorPicker value={color} onChange={pickColor} />
           <div className="grid grid-cols-2 gap-2">
-            <ColorPicker value={color} onChange={setColor} />
             <button className="btn min-w-0 px-3" onClick={() => setSheet('time')} aria-haspopup="dialog" aria-label={`${t('play.time')}: ${timeLabel}`}>
               <Timer size={20} weight="bold" className="shrink-0 text-fg-3" />
               <span className="tabular truncate">{timeLabel}</span>
             </button>
+            <button className="btn min-w-0 px-3" onClick={() => setSheet('assist')} aria-haspopup="dialog">
+              <SlidersHorizontal size={20} weight="bold" className="shrink-0 text-fg-3" />
+              <span className="tabular truncate">{helps ? t('play.assistCount', { n: helps }) : t('play.assist')}</span>
+            </button>
           </div>
-          <button className="btn btn-primary btn-lg w-full" onClick={start}>
+          {/* with a saved game, Continue is the one primary action: a new game is the second choice */}
+          <button className={`btn btn-lg w-full ${live ? '' : 'btn-primary'}`} onClick={start}>
             {t('play.play')}
           </button>
         </>
       }
     >
       <Sheet open={sheet === 'time'} onClose={() => setSheet(null)} title={t('play.time')}>
-        <TimeControlPicker value={tc} onChange={setTc} onPreset={() => setSheet(null)} />
+        <TimeControlPicker value={tc} onChange={pickClock} onPreset={() => setSheet(null)} />
+        <button className="btn mt-4 w-full" onClick={() => setSheet(null)}>
+          {t('common.close')}
+        </button>
+      </Sheet>
+      <Sheet open={sheet === 'assist'} onClose={() => setSheet(null)} title={t('play.assist')}>
+        {/* Fairy-Stockfish gives no threats or lines here: only the helps it can give, as in the game */}
+        <AssistToggles hide={VARIANT_NO_ASSIST} />
         <button className="btn mt-4 w-full" onClick={() => setSheet(null)}>
           {t('common.close')}
         </button>
@@ -152,12 +184,13 @@ function Setup({ variant }: { variant: Variant }) {
       {/* two players at one screen: the options of a two-player game, then the same board */}
       <Sheet open={sheet === 'local'} onClose={() => setSheet(null)} title={t('play.local')}>
         <div className="mb-1.5 text-sm font-bold text-fg-3">{t('play.time')}</div>
-        <TimeControlPicker value={tc} onChange={setTc} />
-        <Toggle checked={autoFlip} onChange={setAutoFlip} label={t('play.autoFlip')} />
+        <TimeControlPicker value={tc} onChange={pickClock} />
+        <Toggle checked={autoFlip} onChange={pickFlip} label={t('play.autoFlip')} />
         <button className="btn btn-primary btn-lg mt-2 w-full" onClick={startLocal}>
           {t('play.play')}
         </button>
       </Sheet>
+      {discardSheet}
       <ConfirmSheet
         open={!!replacing}
         title={t('play.newGame')}

@@ -1,6 +1,7 @@
 import type { Bot } from '../play/bots'
 import type { ColorChoice } from '../play/BotGrid'
 import { DEFAULT_BOT, STANDARD_BOTS } from '../play/standardBots'
+import { timeControl } from '../play/timeControl'
 import type { Variant } from './catalog'
 
 const RIVAL_KEY = 'oc-variant-rival'
@@ -28,18 +29,34 @@ export function rememberRival(bot: Bot) {
   }
 }
 
-/** The colour picked last time for each variant, and the clock of the last variant game. */
+/** The colour picked last time for each variant, and the clock and auto-flip of the last variant game set up. */
 interface SetupMemory {
   colors: Record<string, ColorChoice>
   tc: string
+  autoFlip: boolean
+}
+
+/** Reads a stored memory; anything missing or malformed falls back to the first-visit choice. */
+export function parseSetup(raw: string | null): SetupMemory {
+  try {
+    const s = JSON.parse(raw ?? '{}') as Partial<SetupMemory> | null
+    if (!s || typeof s !== 'object') return { colors: {}, tc: 'none', autoFlip: false }
+    return {
+      colors: s.colors && typeof s.colors === 'object' ? s.colors : {},
+      // a clock nobody can read means no clock, as the game itself would take it
+      tc: timeControl(typeof s.tc === 'string' ? s.tc : null).id,
+      autoFlip: s.autoFlip === true,
+    }
+  } catch {
+    return { colors: {}, tc: 'none', autoFlip: false }
+  }
 }
 
 function readSetup(): SetupMemory {
   try {
-    const raw = JSON.parse(localStorage.getItem(SETUP_KEY) ?? '{}') as Partial<SetupMemory>
-    return { colors: raw.colors && typeof raw.colors === 'object' ? raw.colors : {}, tc: typeof raw.tc === 'string' ? raw.tc : 'none' }
+    return parseSetup(localStorage.getItem(SETUP_KEY))
   } catch {
-    return { colors: {}, tc: 'none' }
+    return parseSetup(null)
   }
 }
 
@@ -56,10 +73,17 @@ export function savedClock(): string {
   return readSetup().tc
 }
 
-export function rememberSetup(v: Variant, choice: { color?: ColorChoice; tc: string }) {
+/** Whether the last two-player variant game set up flipped the board every turn. */
+export function savedAutoFlip(): boolean {
+  return readSetup().autoFlip
+}
+
+/** Called as each choice is made: the colour applies to one variant, the clock and auto-flip to all of them. */
+export function rememberSetup(v: Variant, choice: { color?: ColorChoice; tc?: string; autoFlip?: boolean }) {
   const s = readSetup()
   if (choice.color) s.colors[v.id] = choice.color
-  s.tc = choice.tc
+  if (choice.tc !== undefined) s.tc = choice.tc
+  if (choice.autoFlip !== undefined) s.autoFlip = choice.autoFlip
   try {
     localStorage.setItem(SETUP_KEY, JSON.stringify(s))
   } catch {
