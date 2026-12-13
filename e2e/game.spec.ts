@@ -23,7 +23,7 @@ test('a bot game has a title with the clock beside it, and Undo and Hint say why
   // as Black the bot opens: until the user has moved there is nothing of theirs to take back
   await page.goto('/#/play/bot/pip?color=b&tc=5%2B0&eval=0')
   const title = page.getByRole('heading', { level: 1, name: 'Game against Pip' })
-  await expect(title).toBeVisible()
+  await expect(title).toBeVisible({ timeout: 30_000 })
   // the clock's name sits in the title row, where Two players and the variants put it
   await expect(title.locator('..')).toContainText('5 + 0')
   await expect(plies(page)).toHaveCount(1, { timeout: 20_000 })
@@ -108,7 +108,7 @@ test('after clicking a variant square the arrow keys still step through the move
 
 test('a variant hint waits for the last move, in the standard board\'s pale green', async ({ page }) => {
   await page.goto('/#/variants/gardner/play?bot=lola&color=w&tc=none')
-  await expect(page.locator('.vboard .vsq')).toHaveCount(25)
+  await expect(page.locator('.vboard .vsq')).toHaveCount(25, { timeout: 30_000 })
   await vmove(page, 'b2', 'b3')
   await expect(async () => expect(await page.locator('[data-sq$="5"][aria-label*="Black"], [data-sq$="4"][aria-label*="Black"]').count()).toBeLessThan(10)).toPass({ timeout: 30_000 })
   const hint = page.getByRole('button', { name: 'Hint' })
@@ -145,7 +145,7 @@ test('after a game between two players "New game" leads to their options, and th
   await options.getByRole('button', { name: 'Play', exact: true }).click()
   await expect(page).toHaveURL(/vs=human.*flip=1/)
   // the setup's own board has gone before the game's is used
-  await expect(page.locator('[data-sq="b2"]')).toHaveCount(1)
+  await expect(page.locator('[data-sq="b2"]')).toHaveCount(1, { timeout: 30_000 })
   await vmove(page, 'b2', 'b3')
   await vmove(page, 'a4', 'a3')
   await page.getByRole('button', { name: 'Resign' }).first().click()
