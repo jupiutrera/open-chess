@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { MagnifyingGlass, Target } from '@phosphor-icons/react'
+import { ChartLineUp, Target } from '@phosphor-icons/react'
 import { BoardLayout } from '../../board/BoardLayout'
 import { EmptyState, Panel, Skeleton } from '../../ui/kit'
 import { recordAttempt } from './puzzlesData'
@@ -42,8 +42,8 @@ export default function PuzzleMistakes() {
   // eslint-disable-next-line react-hooks/exhaustive-deps -- `key` is the retry counter
   const puzzle = useMemo(() => (list?.[i] ? { ...list[i] } : null), [list, i, key])
   const pz = usePuzzle(puzzle, {
-    // the stored answer is one engine move; another one about as strong is right too
-    acceptAlternative: (fen, uci) => (puzzle ? isGoodAlternative(fen, uci, puzzle.moves[1]) : Promise.resolve(false)),
+    // the stored answer is one engine move; another one the review would call as good is right too
+    acceptAlternative: (_fen, uci) => (puzzle ? isGoodAlternative(puzzle, uci) : Promise.resolve(false)),
     onDone: (solved) => {
       if (!puzzle || recorded.current.has(puzzle.id)) return
       recorded.current.add(puzzle.id)
@@ -140,7 +140,7 @@ export default function PuzzleMistakes() {
             onRetry={() => setKey((k) => k + 1)}
           >
             <button className="btn" onClick={() => puzzle && nav(`/review/${puzzle.gameId}?ply=${puzzle.ply}`)}>
-              <MagnifyingGlass size={20} weight="bold" /> {t('puzzles.seeGame')}
+              <ChartLineUp size={20} weight="bold" /> {t('puzzles.seeGame')}
             </button>
           </PuzzleActions>
         </Panel>

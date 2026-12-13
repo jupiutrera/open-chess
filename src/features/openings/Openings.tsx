@@ -131,8 +131,12 @@ export default function Openings() {
                       <div className="font-bold text-fg-3">{t('openings.title')}</div>
                     )}
                   </div>
-                  <button className="btn btn-ghost btn-icon -mr-2" onClick={() => setSearch(true)} aria-label={t('openings.search')}>
+                  <button className="btn btn-ghost btn-icon" onClick={() => setSearch(true)} aria-label={t('openings.search')} title={t('openings.search')}>
                     <MagnifyingGlass size={20} weight="bold" />
+                  </button>
+                  {/* where Review and Analysis have it: the top corner of the panel */}
+                  <button className="btn btn-ghost btn-icon -mr-2" onClick={flip} aria-label={t('common.flip')} title={t('common.flip')}>
+                    <ArrowsDownUp size={20} weight="bold" />
                   </button>
                 </div>
                 <div className="border-b border-line px-3 py-2">
@@ -208,14 +212,11 @@ export default function Openings() {
                 }}
               />
             )}
-            <MoveNav ply={game.ply} total={game.sans.length} goto={game.goto} iconSize={20} titled />
+            <MoveNav ply={game.ply} total={game.sans.length} goto={game.goto} />
             {tab === 'explorer' && (
-              <div className="grid grid-cols-[auto_auto_1fr] gap-1.5 border-t border-line p-2.5">
+              <div className="grid grid-cols-[auto_1fr] gap-1.5 border-t border-line p-2.5">
                 <button className="btn btn-icon" onClick={() => game.reset()} aria-label={t('analysis.reset')} title={t('analysis.reset')}>
                   <ArrowCounterClockwise size={20} weight="bold" />
-                </button>
-                <button className="btn btn-icon" onClick={flip} aria-label={t('common.flip')} title={t('common.flip')}>
-                  <ArrowsDownUp size={20} weight="bold" />
                 </button>
                 <button className="btn btn-primary px-3 text-ui" onClick={addToRepertoire} disabled={game.ply === 0 || saving}>
                   <Plus size={18} weight="bold" /> {t('openings.addToRepertoire')}

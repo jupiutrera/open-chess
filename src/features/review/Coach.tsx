@@ -44,27 +44,30 @@ export function Coach({
     )
   const text = coachSentence(move, retry, move.san, t)
   const whyText = why && !retry ? describeWhy(why, t, i18n.language) : null
-  const showBestLine = !retry && move.bestSan && !isBestLike(move.quality)
+  const offerBest = !!move.bestSan && !isBestLike(move.quality)
   return (
-    <div key={move.ply + (retry ?? '')} className="enter border-b border-line p-4">
-      <div className="flex items-start gap-3">
+    // keyed by the move alone: the buttons below outlive the phases of a retry, focus included
+    <div key={move.ply} className="enter border-b border-line p-4">
+      <div key={retry ?? 'move'} className={`flex items-start gap-3 ${retry ? 'enter' : ''}`}>
         <QualityIcon quality={retry === 'right' ? 'best' : retry === 'wrong' ? 'mistake' : move.quality} size={30} />
         <div className="min-w-0 flex-1">
           <p className="text-base font-bold leading-snug" style={{ color: retry ? undefined : qualityText(move.quality) }}>
             {text}
           </p>
           {whyText && <p className="mt-0.5 text-ui text-fg">{whyText}</p>}
-          {showBestLine && <p className="mt-0.5 text-ui text-fg-2">{t('review.bestWas', { san: move.bestSan })}</p>}
+          {/* naming the best move would give a retry away */}
+          {offerBest && !retry && <p className="mt-0.5 text-ui text-fg-2">{t('review.bestWas', { san: move.bestSan })}</p>}
         </div>
         <span className="tabular rounded bg-panel-2 px-2 py-1 font-mono text-sm font-bold">{formatScore(move.scoreAfter)}</span>
       </div>
-      {showBestLine && (
+      {/* the two ways on stay through a retry, as Hint and Solution do in a puzzle */}
+      {offerBest && (
         <div className="mt-3 grid grid-cols-2 gap-2">
           <button className={`btn ${variation ? 'ring-2 ring-accent' : ''}`} onClick={onBest}>
             <Crown size={18} weight="fill" style={{ color: 'var(--q-best)' }} /> {t('review.showBest')}
           </button>
           {onRetry && (
-            <button className="btn" onClick={onRetry}>
+            <button className={`btn ${retry ? 'ring-2 ring-accent' : ''}`} onClick={onRetry} aria-pressed={!!retry}>
               <ArrowCounterClockwise size={18} weight="bold" /> {t('review.retry')}
             </button>
           )}
@@ -77,6 +80,7 @@ export function Coach({
 /** The coach's headline for a move, or the retry prompt; `san` is how the move is written (or spoken). */
 export function coachSentence(move: MoveReview, retry: RetryPhase | null, san: string, t: TFunction): string {
   if (retry === 'waiting') return t('review.retryPrompt')
+  if (retry === 'checking') return t('puzzles.checking')
   if (retry === 'wrong') return t('review.retryWrong')
   if (retry === 'right') return move.bestSan ? t('review.explain.best', { san: move.bestSan }) : t('review.retryRight')
   return t(`review.explain.${move.quality}`, { san })

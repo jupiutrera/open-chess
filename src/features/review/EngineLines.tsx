@@ -2,7 +2,7 @@ import { useMemo } from 'react'
 import { useTranslation } from 'react-i18next'
 import { ArrowsClockwise, CaretLeft, CaretRight } from '@phosphor-icons/react'
 import type { PvLine } from '../../engine/engine'
-import { EngineLine } from '../analysis/EngineLine'
+import { EngineLine, LINE_MOVES } from '../analysis/EngineLine'
 import { lineSans, type ReviewRules } from './rules'
 
 /** The stored engine lines for the viewed position; picking one draws its first move. */
@@ -34,7 +34,7 @@ export function EngineLines({
   const { t } = useTranslation()
   // written once per position and pick: a variant's rules play every move on a board of their own.
   // The picked line shows all its moves, the one on the board in bold
-  const shown = useMemo(() => (lines ?? []).slice(0, 2).map((l, i) => lineSans(rules, fen, l.pv, picked === i ? undefined : 6)), [rules, fen, lines, picked])
+  const shown = useMemo(() => (lines ?? []).slice(0, 2).map((l, i) => lineSans(rules, fen, l.pv, picked === i ? undefined : LINE_MOVES)), [rules, fen, lines, picked])
   if (missing)
     return (
       <div className="flex items-center gap-3 border-b border-line px-4 py-2">

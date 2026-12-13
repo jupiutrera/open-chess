@@ -7,7 +7,8 @@ export interface Variation {
   quality?: Quality
 }
 
-export type RetryPhase = 'waiting' | 'wrong' | 'right'
+/** A retry: waiting for a move, checking the one played with the engine, and its verdict. */
+export type RetryPhase = 'waiting' | 'checking' | 'wrong' | 'right'
 
 /** What the board shows over the viewed move. One at a time, so switching mode is one action. */
 export type Overlay =

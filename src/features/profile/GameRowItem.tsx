@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { Trash, CaretRight, Robot, Users, Globe, FileText, SquaresFour, Trophy, Handshake, XCircle } from '@phosphor-icons/react'
+import { Trash, CaretRight, Robot, Users, Globe, FileText, Trophy, Handshake, XCircle } from '@phosphor-icons/react'
 import type { GameRow } from '../../db/db'
 import { TimeAgo } from '../../ui/kit'
 import { useSettings } from '../../settings'
@@ -67,10 +67,11 @@ export function Players({
 export function GameRowItem({ game, onDelete }: { game: GameRow; onDelete?: () => void }) {
   const { t } = useTranslation()
   const lang = useSettings((s) => s.lang)
-  const Icon = game.variant ? SquaresFour : SOURCE_ICON[game.source]
+  // where the game comes from, variants included: what was played is the detail next to the clock
+  const Icon = SOURCE_ICON[game.source]
   const to = `/review/${game.id}`
   const variantName = game.variant ? t(`variants.v.${game.variant}.name`) : null
-  const sourceName = variantName ?? t(SOURCE_NAME[game.source])
+  const sourceName = t(SOURCE_NAME[game.source])
   const outcome = gameOutcome(game)
   const acc = userAccuracy(game)
   const white = playerName(game.white, game.source, t)

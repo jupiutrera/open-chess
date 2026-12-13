@@ -534,6 +534,7 @@
     "done": "Terminé",
     "invalidFen": "Ce FEN n’est pas une position valide. Vérifiez-le et collez-le de nouveau.",
     "invalidPgn": "Impossible de lire ce PGN. Vérifiez que vous avez collé toute la partie et réessayez.",
+    "variantPgn": "Cette partie est une variante et l’échiquier d’analyse est réservé aux échecs classiques. Ajoutez-la depuis Importer pour la revoir avec ses règles.",
     "editHelp": "Choisissez une pièce et touchez une case. Touchez une pièce avec la gomme pour l’enlever.",
     "eraser": "Gomme",
     "castling": "Roques",

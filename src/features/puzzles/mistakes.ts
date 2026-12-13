@@ -1,9 +1,9 @@
 import { db, type GameRow, type PuzzleAttemptRow } from '../../db/db'
-import type { Quality } from '../review/classify'
-import { parseGame } from '../review/analyze'
+import { retryAccepted, type PositionEval, type Quality } from '../review/classify'
+import { parseGame, type ParsedGame } from '../review/analyze'
+import { evalBefore, gameRetryScore } from '../review/retry'
 import type { Puzzle } from './puzzlesData'
 import { Chess } from 'chess.js'
-import { sharedEngine, type Score } from '../../engine/engine'
 import { playUci } from '../../chess/util'
 import { mistakeSchedule, type MemorySchedule } from './mistakeSchedule'
 import { reviewedUserGames } from '../../db/games'
@@ -14,6 +14,11 @@ export interface MistakePuzzle extends Puzzle {
   ply: number
   /** the move that was played instead */
   san: string
+  playedUci: string
+  /** what the game's review knew of the position to solve: another answer is graded against it */
+  reviewed: PositionEval
+  /** the game it comes from (one object for all its puzzles): another answer is scored with its history */
+  game: ParsedGame
   quality: Quality
   opponent: string
 }
@@ -51,6 +56,9 @@ export function mistakesFromGame(game: GameRow): MistakePuzzle[] {
       gameId: game.id,
       ply: m.ply,
       san: m.san,
+      playedUci: m.uci,
+      reviewed: evalBefore(review, parsed.fens, m.ply),
+      game: parsed,
       quality: m.quality,
       opponent: game.userColor === 'w' ? game.black : game.white,
     })
@@ -80,52 +88,16 @@ export async function mistakePuzzles(now = Date.now()): Promise<ScheduledMistake
     .sort((a, b) => TURN[a.schedule.status] - TURN[b.schedule.status] || Number(solved.has(a.id)) - Number(solved.has(b.id)) || rank(a.quality) - rank(b.quality))
 }
 
-/** How much worse than the engine's move another answer may be and still count. */
-export const ALT_MARGIN = 50
-/** An answer that keeps at least this edge counts even when the best move wins more. */
-export const ALT_WINNING = 300
-
-/** A score as centipawns for `color`, mates folded in as huge values (nearer mates higher). */
-export function cpFor(score: Score, color: 'w' | 'b'): number {
-  const sign = color === 'w' ? 1 : -1
-  if (score.mate !== undefined) return sign * (score.mate >= 0 ? 100_000 - score.mate : -100_000 - score.mate)
-  return sign * (score.cp ?? 0)
-}
-
-/** From here up a score is a forced mate (see cpFor). */
-const MATE = 90_000
-
-/** Whether an answer scored `alt` is as good as the best one scored `best` (both for the solver). */
-export function goodEnough(best: number, alt: number): boolean {
-  // the exercise was a mate: winning material instead is the mistake being practised
-  if (best >= MATE && alt < MATE) return false
-  return alt >= best - ALT_MARGIN || alt >= ALT_WINNING
-}
-
-const DEPTH = 12
-
-/** Score (for `color`, who plays `uci`) of the position after it, or null when the engine gave none. */
-async function scoreAfter(fen: string, uci: string, color: 'w' | 'b'): Promise<number | null> {
-  const c = new Chess(fen)
-  if (!playUci(c, uci)) return null
-  if (c.isCheckmate()) return 100_000
-  if (c.isDraw()) return 0
-  const r = await sharedEngine().search(c.fen(), { depth: DEPTH })
-  const line = r.lines[0]
-  // a search cut short by another one is no verdict
-  if (!line || r.depth < DEPTH - 4) return null
-  return cpFor(line.score, color)
-}
-
 /**
- * Engine check for a mistake puzzle answer that isn't the stored best move: accepted when it is
- * within ALT_MARGIN of the best move at a quick depth, or still clearly winning and no mate was missed.
+ * Whether an answer that isn't the stored best move still solves a mistake puzzle. It is the verdict the game's
+ * review gives a retried move (the same evaluation before, the same search after with the game so far, the
+ * same bar), so a move passes here exactly when it passes there. Rejects when the engine gave no verdict.
  */
-export async function isGoodAlternative(fen: string, uci: string, bestUci: string): Promise<boolean> {
-  const color = new Chess(fen).turn()
-  const alt = await scoreAfter(fen, uci, color)
-  if (alt === null) return false
-  // the best move is scored even for a winning answer: it may be a forced mate
-  const best = await scoreAfter(fen, bestUci, color)
-  return best !== null && goodEnough(best, alt)
+export async function isGoodAlternative(p: MistakePuzzle, uci: string): Promise<boolean> {
+  // the game's own move is the mistake being practised
+  if (uci === p.playedUci) return false
+  const c = new Chess(p.reviewed.fen)
+  if (!playUci(c, uci)) return false
+  const after = await gameRetryScore(p.game, p.ply, uci, c.fen())
+  return retryAccepted(p.reviewed, { fen: c.fen(), lines: [], score: after }, uci, p.playedUci)
 }

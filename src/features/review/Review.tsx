@@ -14,22 +14,25 @@ import { uciArrow } from '../../board/shapes'
 import { EvalGraph } from './EvalGraph'
 import { analyzeGame, getGame } from './analyze'
 import { BAD_QUALITIES, KEY_QUALITIES, isBestLike, retryAccepted, type MoveReview } from './classify'
-import { capturedPieces, moveNumbering } from '../../chess/util'
+import { START_FEN, capturedPieces, moveNumbering } from '../../chess/util'
 import { playMoveSound, play } from '../../chess/sounds'
-import type { PvLine, Score } from '../../engine/engine'
+import type { Score } from '../../engine/engine'
 import type { GameRow } from '../../db/db'
 import { useSettings } from '../../settings'
 import { BoardScreenSkeleton, Panel, ProgressBar, Sheet, focusPageHeading, previousIsInApp, toast } from '../../ui/kit'
 import { NotFound } from '../../ui/NotFound'
-import { botById } from '../play/bots'
+import { useBotById } from '../play/useBotById'
+import { OpeningRow, useOpeningAt } from '../openings/OpeningRow'
 import { BotAvatar } from '../play/BotAvatar'
 import { playerName } from '../play/playerName'
 import { localDay } from '../../i18n/format'
 import { put } from '../../db/db'
 import { saveTextFile } from '../../ui/files'
 import { annotatedPgn } from './pgnExport'
-import { aboutReply, bestLineAt, explainPly, positionScore, type StoredReview } from './explain'
+import { aboutReply, bestLineAt, explainPly, positionScore } from './explain'
 import { playLine } from './rules'
+import { evalBefore } from './retry'
+import { SNAP_BACK_DELAY } from '../puzzles/usePuzzle'
 import { chessSource, type ReviewSource } from './source'
 import { NO_OVERLAY, overlayReducer, overlayView, type OverlayAction } from './overlay'
 import { ReviewActions, Summary } from './Summary'
@@ -37,7 +40,7 @@ import { Coach, coachSentence, describeWhy } from './Coach'
 import { moveNumberLabel } from './moveNumber'
 import { spokenSan } from '../../board/speech'
 import { EngineLines } from './EngineLines'
-import { MoveNav, NavButton } from '../analysis/MoveNav'
+import { MoveNav, NAV_ICON, NavButton } from '../analysis/MoveNav'
 import { variantById } from '../variants/catalog'
 import { parsePosition } from '../variants/fen'
 import { variantMaterial } from '../variants/material'
@@ -46,6 +49,7 @@ import { loadRules, type Rules } from '../variants/rules'
 import { VariantPositionBoard } from '../variants/VariantPositionBoard'
 
 type Mode = 'summary' | 'moves'
+const NO_FENS: readonly string[] = []
 /** analysis progress; `eta` is the estimated time left in ms, once there is a pace to go by */
 type Progress = { done: number; total: number; eta: number | null }
 
@@ -216,6 +220,8 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
   const review = game.review
   // the summary shows where the game ended, with the result on the kings
   const at = mode === 'summary' && review ? total : ply
+  // the opening reached at the viewed move, as on the analysis board; the book is standard chess
+  const openingAt = useOpeningAt(variant ? NO_FENS : parsed.fens, at)
   // the turning points: great finds and errors, the user's own when we know their colour
   const keyMoments = useMemo(
     () =>
@@ -348,6 +354,10 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
   const badgeSquare = mode !== 'moves' || retry ? null : variation ? (variation.quality ? variation.lastMove[1] : null) : !lineView && current ? parsed.moves[at - 1].to : null
   const badgeQuality = variation ? variation.quality : current?.quality
   const badge = useMemo(() => (badgeSquare && badgeQuality ? { square: badgeSquare, quality: badgeQuality } : null), [badgeSquare, badgeQuality])
+  // a retried move is marked as every trainer marks an answer: its square green or red
+  const verdict = retry === 'right' || retry === 'wrong' ? retry : null
+  const verdictSquare = verdict && variation ? variation.lastMove[1] : null
+  const highlights = useMemo(() => (verdict && verdictSquare ? new Map([[verdictSquare, verdict]]) : undefined), [verdict, verdictSquare])
 
   const h = parsed.headers
   const result = (h.Result ?? game.result) as '1-0' | '0-1' | '1/2-1/2' | '*'
@@ -358,7 +368,8 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
 
   const position = useMemo(() => (variant ? parsePosition(fen) : null), [variant, fen])
   const cap = useMemo(() => (variant ? variantMaterial(variant, position) : capturedPieces(fen, parsed.startFen)), [variant, position, fen, parsed.startFen])
-  const bot = game.botId ? botById(game.botId) : undefined
+  // a clone or a league rival keeps the face it had during the game, as the built-in bots do
+  const bot = useBotById(game.botId)
   // chess.js fills missing headers with "?": the names stored with the game are better then
   const header = (v: string | undefined) => (v && v !== '?' ? v : undefined)
   const whiteName = playerName(header(h.White) ?? game.white, game.source, t)
@@ -391,7 +402,8 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
     switchOverlay({ type: 'best', variation: { fen: m.fen, lastMove: [m.from, m.to], quality: 'best' } })
   }
 
-  const startRetry = () => switchOverlay({ type: 'retry', phase: 'waiting' })
+  // the button is a switch: pressed while a retry is on, and pressing it again leaves the retry
+  const toggleRetry = () => switchOverlay(retry ? { type: 'clear' } : { type: 'retry', phase: 'waiting' })
 
   const onRetryMove = async (from: string, to: string, promotion?: string) => {
     if (!current || !review) return
@@ -404,8 +416,8 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
     cancelRetry()
     const gen = retryGen.current
     const lastMove: [string, string] = [m.from, m.to]
-    // the move stays on the board while the engine looks at it
-    dispatch({ type: 'retry', phase: 'waiting', variation: { fen: m.fen, lastMove } })
+    // the move stays on the board, locked, while the engine looks at it
+    dispatch({ type: 'retry', phase: 'checking', variation: { fen: m.fen, lastMove } })
     let good = uci === current.bestUci && uci !== current.uci
     if (!good && uci !== current.uci) {
       let after: Score
@@ -419,16 +431,16 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
       }
       // the user moved on (or moved again) while the engine was thinking
       if (gen !== retryGen.current) return
-      const beforePos = { fen: before, score: positionScore(review, at - 1), lines: positionLinesFor(review, at - 1, current.bestUci) }
-      good = retryAccepted(beforePos, { fen: m.fen, lines: [], score: after }, uci, current.uci, rules.grade)
+      good = retryAccepted(evalBefore(review, parsed.fens, at), { fen: m.fen, lines: [], score: after }, uci, current.uci, rules.grade)
     }
     if (good) {
       play('correct')
-      dispatch({ type: 'retry', phase: 'right', variation: { fen: m.fen, lastMove, quality: 'best' } })
+      dispatch({ type: 'retry', phase: 'right', variation: { fen: m.fen, lastMove } })
     } else {
       play('wrong')
-      dispatch({ type: 'retry', phase: 'wrong', variation: { fen: m.fen, lastMove, quality: 'mistake' } })
-      retryTimer.current = setTimeout(() => dispatch({ type: 'retry', phase: 'waiting' }), 900)
+      dispatch({ type: 'retry', phase: 'wrong', variation: { fen: m.fen, lastMove } })
+      // back to the position to try again, at the pace of the other trainers
+      retryTimer.current = setTimeout(() => dispatch({ type: 'retry', phase: 'waiting' }), SNAP_BACK_DELAY)
     }
   }
 
@@ -450,6 +462,18 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
           .filter(Boolean)
           .join(' ')
       : t('review.graphStart')
+  // the analysis board takes the game as it is being looked at: every move, the one on screen and the board's side.
+  // A position off the game's line (the best move, a retry, an engine line) goes alone
+  const toAnalysis = () => {
+    const q = new URLSearchParams({ orientation })
+    if (variation || retry || lineView) q.set('fen', fen)
+    else {
+      if (parsed.startFen !== START_FEN) q.set('fen', parsed.startFen)
+      q.set('moves', sans.join(' '))
+      q.set('ply', String(at))
+    }
+    nav(`/analysis?${q}`)
+  }
   // leaving drops the analysis: the effect's cleanup cancels it and stops the engine
   const cancelAnalysis = () => (previousIsInApp() ? nav(-1) : nav('/games', { replace: true }))
 
@@ -469,6 +493,7 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
             lastMove={lastMove}
             slide={played === fen}
             shapes={shapes}
+            highlights={highlights}
             badge={badge}
             outcome={outcome}
             movable={movable}
@@ -480,6 +505,7 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
             orientation={orientation}
             lastMove={lastMove}
             shapes={shapes}
+            highlights={highlights}
             badge={badge}
             outcome={outcome}
             movable={movable ? (current.color === 'w' ? 'white' : 'black') : 'none'}
@@ -553,7 +579,7 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
                 retry={retry}
                 variation={!!variation && !retry}
                 onBest={showBest}
-                onRetry={retryable ? startRetry : undefined}
+                onRetry={retryable ? toggleRetry : undefined}
                 opening={game.opening}
                 variant={variantName}
               />
@@ -599,6 +625,7 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
                   </div>
                 )}
               </div>
+              <OpeningRow opening={openingAt} />
               <MoveList
                 sans={sans}
                 ply={at}
@@ -618,25 +645,17 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
             ply={at}
             total={total}
             goto={goto}
-            iconSize={22}
-            titled
             next={
               // neutral like its neighbours: "Start review" is the one primary action of the summary
-              <button
-                className="btn px-0"
-                onClick={() => (inMoves ? goto(at + 1) : startReview())}
-                aria-label={t('review.next')}
-                title={t('review.next')}
-                disabled={!review}
-              >
-                <CaretRight size={22} weight="bold" />
-              </button>
+              <NavButton label={t('review.next')} onClick={() => (inMoves ? goto(at + 1) : startReview())} disabled={!review}>
+                <CaretRight size={NAV_ICON} weight="bold" />
+              </NavButton>
             }
             extra={
               // the analysis board is Stockfish's: it knows standard chess only
               variant ? undefined : (
-                <NavButton titled label={t('nav.analysis')} onClick={() => nav(`/analysis?fen=${encodeURIComponent(fen)}`)}>
-                  <MagnifyingGlass size={22} weight="bold" />
+                <NavButton label={t('nav.analysis')} onClick={toAnalysis}>
+                  <MagnifyingGlass size={NAV_ICON} weight="bold" />
                 </NavButton>
               )
             }
@@ -677,13 +696,6 @@ function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
       }
     />
   )
-}
-
-/** Stored engine lines of position `i`, or just the best move for reviews made before lines were kept. */
-function positionLinesFor(review: StoredReview, i: number, bestUci: string | null): PvLine[] {
-  const stored = review.lines?.[i]
-  if (stored?.length) return stored
-  return bestUci ? [{ multipv: 1, depth: review.depth, score: positionScore(review, i), pv: [bestUci] }] : []
 }
 
 /** Normalises our own, Lichess and chess.com termination headers; `mate` is what the final position itself says. */

@@ -1,12 +1,9 @@
 import { sharedEngine, type Score } from '../../engine/engine'
+import { gameRetryScore } from './retry'
 import type { Variant } from '../variants/catalog'
 import type { Rules } from '../variants/rules'
 import { chessAnalyst, parseGame, type Analyst, type ParsedGame } from './analyze'
-import { repetitionDraws, terminalScore } from './classify'
 import { CHESS_REVIEW, type ReviewRules } from './rules'
-
-/** How deep a retried move is looked at: enough to tell a good move from the one played. */
-const RETRY_DEPTH = 12
 
 /**
  * A game as the review screen takes it, whatever it was played with: its moves, the rules to play
@@ -38,15 +35,7 @@ export function chessSource(pgn: string): ReviewSource {
     parsed,
     rules: CHESS_REVIEW,
     analyst: (depth) => chessAnalyst(parsed, depth),
-    retryScore: async (ply, uci, fenAfter) => {
-      // a mating or stalemating retry ends the game, so the engine has no lines to score it;
-      // nor does a third repetition, which is a draw
-      const over = terminalScore(fenAfter) ?? (repetitionDraws([...parsed.fens.slice(0, ply), fenAfter])[ply] ? { cp: 0 } : null)
-      if (over) return over
-      const moves = [...parsed.moves.slice(0, ply - 1).map((m) => m.uci), uci]
-      const r = await sharedEngine().search(fenAfter, { depth: RETRY_DEPTH, history: { startFen: parsed.startFen, moves } })
-      return r.lines[0]?.score ?? { cp: 0 }
-    },
+    retryScore: (ply, uci, fenAfter) => gameRetryScore(parsed, ply, uci, fenAfter),
     stop: () => sharedEngine().stop(),
     dispose: () => {},
   }

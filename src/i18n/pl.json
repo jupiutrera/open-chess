@@ -534,6 +534,7 @@
     "done": "Gotowe",
     "invalidFen": "Ten FEN nie jest prawidłową pozycją. Sprawdź go i wklej ponownie.",
     "invalidPgn": "Nie udało się odczytać tego PGN. Sprawdź, czy cała partia została wklejona, i spróbuj ponownie.",
+    "variantPgn": "Ta partia to wariant, a szachownica analityczna obsługuje tylko szachy standardowe. Dodaj ją przez Import, aby przejrzeć ją według jej zasad.",
     "editHelp": "Wybierz figurę i dotknij pola. Dotknij figury gumką, aby ją usunąć.",
     "eraser": "Gumka",
     "castling": "Roszada",
