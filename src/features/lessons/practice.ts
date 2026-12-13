@@ -113,6 +113,14 @@ type Symmetry = 1 | 2 | 3
 const SYMMETRIES: Symmetry[] = [1, 2, 3]
 export const SIMILAR_MIN = 5
 export const SIMILAR_MAX = 10
+
+/** Scripted first moves the engine rates >120cp below best at depth 18 (full-corpus audit of
+ * every drill start): the played move is second-rate, so no source may generate it as a drill. */
+const SCRIPTED_DENYLIST = new Set([
+  'r1bkqb1r/pp2pppp/2n2n2/2P3B1/3p4/2N2N2/PPP1PPPP/R2KQB1R w KQkq - 0 6|c3a4',
+  'rn1kqb1r/ppp1pppp/5n2/3p1b2/3P1B2/2N5/PPP1PPPP/R2KQBNR w KQkq - 4 4|g2g4',
+  'r2kqb1r/ppp1pppp/5n2/8/4PB2/2N2b2/PPP4P/1KR1QB1R w kq - 0 10|f1h3',
+])
 const similarCache = new Map()
 
 function mirrorSquare(sq: string, mode: Symmetry): string {
@@ -186,6 +194,19 @@ function lineLegal(fen: string, moves: string[]): boolean {
   }
 }
 
+/** A mirrored castling move — the king jumping two files from a displaced square (d1f1 after a
+ * file mirror) — is a pseudo-position outside chess.js: never generate it. Real castling from
+ * the e-file (mirrored e1g1 becomes e8g8) is fine. */
+function hasExoticCastle(fen: string, moves: string[]): boolean {
+  const c = new Chess(fen)
+  for (const u of moves) {
+    const piece = c.get(u.slice(0, 2) as Square)
+    if (piece?.type === 'k' && u[0] !== 'e' && Math.abs(u.charCodeAt(2) - u.charCodeAt(0)) === 2) return true
+    if (!c.move({ from: u.slice(0, 2), to: u.slice(2, 4), ...(u[4] ? { promotion: u[4] } : {}) })) return true
+  }
+  return false
+}
+
 type PuzzleSource = { fen: string; moves: string[]; also?: string[]; src: number; why?: L10n; text: L10n }
 
 function puzzleSources(l: Lesson): PuzzleSource[] {
@@ -220,7 +241,7 @@ export function similarItems(lesson: Lesson): PracticeItem[] {
   const out: PracticeItem[] = []
   const seen = new Set(lesson.steps.map((s) => s.fen))
   const addDrill = (fen: string, moves: string[], also: string[] | undefined, origin: string, src: number, ply: number | undefined, why: L10n | undefined, text: L10n): boolean => {
-    if (out.length >= SIMILAR_MAX || seen.has(fen)) return false
+    if (out.length >= SIMILAR_MAX || seen.has(fen) || SCRIPTED_DENYLIST.has(`${fen}|${moves[0]}`)) return false
     seen.add(fen)
     out.push({ lessonId: lesson.id, src, drill: { fen, moves, also, origin, src, ply, why, text } })
     return true
@@ -228,7 +249,7 @@ export function similarItems(lesson: Lesson): PracticeItem[] {
   const addMirror = (p: PuzzleSource, mode: Symmetry, origin: string): boolean => {
     const fen = mirrorFen(p.fen, mode)
     const moves = p.moves.map((u) => mirrorUci(u, mode))
-    if (!lineLegal(fen, moves)) return false
+    if (!lineLegal(fen, moves) || hasExoticCastle(fen, moves)) return false
     const also = p.also?.map((u) => mirrorUci(u, mode)).filter((u) => lineLegal(fen, [...moves.slice(0, -1), u]))
     return addDrill(fen, moves, also, origin, p.src, undefined, p.why, p.text)
   }
@@ -309,7 +330,7 @@ export function similarItems(lesson: Lesson): PracticeItem[] {
         for (const mode of SYMMETRIES) {
           const mfen = mirrorFen(fen, mode)
           const moves = [mirrorUci(uci, mode)]
-          if (lineLegal(mfen, moves)) addDrill(mfen, moves, undefined, lesson.id, src, ply, st.notes?.[ply], st.text)
+          if (lineLegal(mfen, moves) && !hasExoticCastle(mfen, moves)) addDrill(mfen, moves, undefined, lesson.id, src, ply, st.notes?.[ply], st.text)
         }
       })
     })
