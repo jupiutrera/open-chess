@@ -32,8 +32,6 @@ export interface PuzzleOptions {
   stopOnWrong?: boolean
   /** false: a mate on the final move counts only if it is the expected move (opening cards) */
   mateCounts?: boolean
-  /** false: a line finished after a miss ends without the success chime (opening cards) */
-  chimeAfterMiss?: boolean
   onDone?: (solved: boolean) => void
   /** the first wrong move (or hint) of the line */
   onMiss?: () => void
@@ -145,7 +143,8 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
         sync()
         step.current++
         if (step.current >= puzzle.moves.length) {
-          if (!failed || optsRef.current.chimeAfterMiss !== false) play('correct')
+          // a line finished after a miss reads as failed, so it gets no success chime
+          if (!failed) play('correct')
           finish(!failed)
           return
         }

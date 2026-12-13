@@ -176,6 +176,11 @@ export async function dueCards(color: 'w' | 'b'): Promise<RepertoireRow[]> {
   return rows.sort((a, b) => Number(a.fen.split(' ')[5]) - Number(b.fen.split(' ')[5]) || a.due - b.due)
 }
 
+/** How many cards a side has, due or not: tells an empty repertoire from one with nothing due. */
+export async function cardCount(color: 'w' | 'b'): Promise<number> {
+  return (await cardsOf(color)).length
+}
+
 /** Schedules the card after an answer; returns it as stored. */
 export async function grade(card: RepertoireRow, quality: number): Promise<RepertoireRow> {
   return put<RepertoireRow>('repertoire', { ...card, ...sm2(card, quality) })

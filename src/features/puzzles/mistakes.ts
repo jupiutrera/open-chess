@@ -10,6 +10,8 @@ import { reviewedUserGames } from '../../db/games'
 
 export interface MistakePuzzle extends Puzzle {
   gameId: string
+  /** the ply of the move that was played instead, to open the game on it */
+  ply: number
   /** the move that was played instead */
   san: string
   quality: Quality
@@ -47,6 +49,7 @@ export function mistakesFromGame(game: GameRow): MistakePuzzle[] {
       rating: 0,
       themes: [],
       gameId: game.id,
+      ply: m.ply,
       san: m.san,
       quality: m.quality,
       opponent: game.userColor === 'w' ? game.black : game.white,

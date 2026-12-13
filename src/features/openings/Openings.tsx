@@ -2,9 +2,10 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { CaretLeft, CaretRight, ArrowsDownUp, Plus, MagnifyingGlass, ArrowCounterClockwise, Trash, Brain } from '@phosphor-icons/react'
+import { ArrowsDownUp, Plus, MagnifyingGlass, ArrowCounterClockwise, Trash, Brain } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
+import { useBoardKeys } from '../../board/useBoardKeys'
 import { MoveList } from '../../board/MoveList'
 import { PieceIcon } from '../../board/PieceIcon'
 import { useGame } from '../../chess/useGame'
@@ -15,6 +16,7 @@ import { ExplorerError, cachedExplorer, fetchExplorer, type ExplorerDb, type Exp
 import { addLine, removeLine } from './repertoire'
 import { db, type RepertoireRow } from '../../db/db'
 import { fmtCompact } from '../../i18n/format'
+import { MoveNav } from '../analysis/MoveNav'
 
 type Tab = 'explorer' | 'repertoire'
 
@@ -67,6 +69,9 @@ export default function Openings() {
       ctrl.abort()
     }
   }, [game.fen, source, online])
+
+  const flip = () => setOrientation((o) => (o === 'w' ? 'b' : 'w'))
+  useBoardKeys({ ply: game.ply, total: game.sans.length, goto: game.goto, flip })
 
   const play = (uci: string) => {
     const { from, to, promotion } = parseUci(uci)
@@ -194,23 +199,6 @@ export default function Openings() {
                   )}
                 </div>
                 <MoveList sans={game.sans} ply={game.ply} onSelect={game.goto} className="max-h-28 border-t border-line py-1" />
-                <div className="grid grid-cols-[auto_auto_auto_auto_1fr] gap-1.5 border-t border-line p-2.5">
-                  <button className="btn btn-icon" onClick={() => game.goto(game.ply - 1)} aria-label={t('review.prev')}>
-                    <CaretLeft size={20} weight="bold" />
-                  </button>
-                  <button className="btn btn-icon" onClick={() => game.goto(game.ply + 1)} aria-label={t('review.next')}>
-                    <CaretRight size={20} weight="bold" />
-                  </button>
-                  <button className="btn btn-icon" onClick={() => game.reset()} aria-label={t('analysis.reset')}>
-                    <ArrowCounterClockwise size={20} weight="bold" />
-                  </button>
-                  <button className="btn btn-icon" onClick={() => setOrientation((o) => (o === 'w' ? 'b' : 'w'))} aria-label={t('common.flip')}>
-                    <ArrowsDownUp size={20} weight="bold" />
-                  </button>
-                  <button className="btn btn-primary px-3 text-ui" onClick={addToRepertoire} disabled={game.ply === 0 || saving}>
-                    <Plus size={18} weight="bold" /> {t('openings.addToRepertoire')}
-                  </button>
-                </div>
               </>
             ) : (
               <RepertoirePanel
@@ -219,6 +207,20 @@ export default function Openings() {
                   setOrientation(color)
                 }}
               />
+            )}
+            <MoveNav ply={game.ply} total={game.sans.length} goto={game.goto} iconSize={20} titled />
+            {tab === 'explorer' && (
+              <div className="grid grid-cols-[auto_auto_1fr] gap-1.5 border-t border-line p-2.5">
+                <button className="btn btn-icon" onClick={() => game.reset()} aria-label={t('analysis.reset')} title={t('analysis.reset')}>
+                  <ArrowCounterClockwise size={20} weight="bold" />
+                </button>
+                <button className="btn btn-icon" onClick={flip} aria-label={t('common.flip')} title={t('common.flip')}>
+                  <ArrowsDownUp size={20} weight="bold" />
+                </button>
+                <button className="btn btn-primary px-3 text-ui" onClick={addToRepertoire} disabled={game.ply === 0 || saving}>
+                  <Plus size={18} weight="bold" /> {t('openings.addToRepertoire')}
+                </button>
+              </div>
             )}
           </Panel>
         }
@@ -323,9 +325,16 @@ function RepertoirePanel({ onShow }: { onShow: (line: string, color: 'w' | 'b') 
                   {t('openings.positions', { count: all.length })} · {t('openings.dueCount', { count: due })}
                 </div>
               </div>
-              <Link to={`/openings/trainer/${c}`} className={`btn ${due ? 'btn-primary' : ''}`} aria-disabled={!all.length}>
-                <Brain size={18} weight="bold" /> {t('openings.train')}
-              </Link>
+              {all.length ? (
+                <Link to={`/openings/trainer/${c}`} className={`btn ${due ? 'btn-primary' : ''}`}>
+                  <Brain size={18} weight="bold" /> {t('openings.train')}
+                </Link>
+              ) : (
+                // nothing to train: a real disabled button, so it cannot be followed
+                <button className="btn" disabled title={t('openings.trainNeedsLine')}>
+                  <Brain size={18} weight="bold" /> {t('openings.train')}
+                </button>
+              )}
             </div>
           )
         })}

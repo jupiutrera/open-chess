@@ -16,7 +16,7 @@ import { db, put, type LessonProgressRow } from '../../db/db'
 import { localize } from '../../i18n/content'
 import { usePuzzle, type PuzzleStatus } from '../puzzles/usePuzzle'
 import { TrainerStatus } from '../puzzles/TrainerStatus'
-import { ActionGrid, HintButton, NextButton, RetryButton } from '../puzzles/PuzzleBoard'
+import { ActionGrid, HintButton, NextButton, RetryButton, SolutionButton } from '../puzzles/PuzzleBoard'
 
 type State = 'playing' | 'wrong' | 'stepDone' | 'failed' | 'thinking'
 /** An engine score below this (centipawns, for the attacker) means a held draw is really held. */
@@ -89,7 +89,7 @@ export default function LessonPlayer() {
   // a fresh line per try: Retry restarts it
   // eslint-disable-next-line react-hooks/exhaustive-deps -- `attempt` is the retry counter
   const line = useMemo(() => (step?.kind === 'puzzle' ? { ...step } : null), [step, attempt])
-  // usePuzzle plays the success sound itself
+  // usePuzzle plays the success sound itself, and only for a step solved without a miss, a hint or the solution
   const pz = usePuzzle(line, { setupMove: false, onDone: saveStep })
   const state: State = line ? puzzleState(pz.status) : practiceState
   const board = line ? pz : { fen, lastMove, highlights }
@@ -203,6 +203,8 @@ export default function LessonPlayer() {
     else setFinished(true)
   }
   const nextLesson = LESSONS[idx + 1]
+  /** a puzzle step finished after a miss, a hint or the solution is done, not "well done" */
+  const cleanStep = pz.status === 'solved'
 
   return (
     <BoardLayout
@@ -220,7 +222,7 @@ export default function LessonPlayer() {
       side={
         <Panel className="overflow-hidden">
           <div className="flex items-center gap-2 border-b border-line p-4">
-            <GraduationCap size={22} weight="fill" className="text-[#3d8fd1]" />
+            <GraduationCap size={22} weight="fill" className="text-fg-2" />
             <h1 className="min-w-0 flex-1 truncate text-lg font-extrabold">{localize(lesson.title, lang, `lessons.${lesson.id}.title`)}</h1>
             <span className="tabular text-sm text-fg-3">{t('lessons.step', { n: stepIdx + 1, total: lesson.steps.length })}</span>
           </div>
@@ -261,9 +263,11 @@ export default function LessonPlayer() {
                     {t('lessons.practice')} · {t('lessons.practiceGoal', { goal: t(`lessons.goal.${step.goal}`) })}
                   </p>
                 )}
-                <div className="mt-4 min-h-10">
-                  {state === 'wrong' && <TrainerStatus size="sm" tone="wrong" title={t('lessons.tryAgain')} />}
-                  {state === 'stepDone' && <TrainerStatus size="sm" tone="right" title={step.kind === 'practice' ? t('lessons.success') : t('lessons.wellDone')} />}
+                <div className="mt-4 min-h-10" role="status">
+                  {state === 'wrong' && <TrainerStatus size="sm" tone="wrong" title={t('puzzles.incorrect')} />}
+                  {state === 'stepDone' && (
+                    <TrainerStatus size="sm" tone="right" title={step.kind === 'practice' ? t('lessons.success') : cleanStep ? t('lessons.wellDone') : t('lessons.stepDone')} />
+                  )}
                   {state === 'failed' && <TrainerStatus size="sm" tone="wrong" title={t('lessons.failure')} />}
                 </div>
               </>
@@ -272,11 +276,15 @@ export default function LessonPlayer() {
           {!finished && (
             <ActionGrid>
               {state === 'stepDone' ? (
-                <NextButton onClick={next}>{t('common.next')}</NextButton>
+                <>
+                  <NextButton onClick={next}>{t('common.next')}</NextButton>
+                  {line && !cleanStep && <RetryButton className="col-span-2" onClick={() => setAttempt((a) => a + 1)} />}
+                </>
               ) : (
                 <>
                   <HintButton onClick={hint} disabled={state !== 'playing'} />
-                  <RetryButton onClick={() => setAttempt((a) => a + 1)}>{t('common.retry')}</RetryButton>
+                  {line ? <SolutionButton pz={pz} /> : <RetryButton onClick={() => setAttempt((a) => a + 1)}>{t('common.retry')}</RetryButton>}
+                  {line && <RetryButton className="col-span-2" onClick={() => setAttempt((a) => a + 1)} />}
                 </>
               )}
             </ActionGrid>

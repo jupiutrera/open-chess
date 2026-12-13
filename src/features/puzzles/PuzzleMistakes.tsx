@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { MagnifyingGlass } from '@phosphor-icons/react'
+import { MagnifyingGlass, Target } from '@phosphor-icons/react'
 import { BoardLayout } from '../../board/BoardLayout'
-import { Panel, Skeleton } from '../../ui/kit'
+import { EmptyState, Panel, Skeleton } from '../../ui/kit'
 import { recordAttempt } from './puzzlesData'
 import { usePuzzle } from './usePuzzle'
-import { PuzzleStatus } from './TrainerStatus'
+import { StatusBlock } from './TrainerStatus'
 import { PuzzleActions, PuzzleBoard } from './PuzzleBoard'
 import { forToday, isGoodAlternative, mistakePuzzles, type ScheduledMistake } from './mistakes'
 
@@ -23,7 +23,8 @@ export default function PuzzleMistakes() {
   const [everything, setEverything] = useState(false)
   const [i, setI] = useState(0)
   const [key, setKey] = useState(0)
-  const recorded = useRef<string | null>(null)
+  /** puzzles of this run already recorded: only the first finish counts, a Retry never records again */
+  const recorded = useRef(new Set<string>())
 
   useEffect(() => {
     void mistakePuzzles().then((items) => {
@@ -42,8 +43,8 @@ export default function PuzzleMistakes() {
     // the stored answer is one engine move; another one about as strong is right too
     acceptAlternative: (fen, uci) => (puzzle ? isGoodAlternative(fen, uci, puzzle.moves[1]) : Promise.resolve(false)),
     onDone: (solved) => {
-      if (!puzzle || recorded.current === puzzle.id + key) return
-      recorded.current = puzzle.id + key
+      if (!puzzle || recorded.current.has(puzzle.id)) return
+      recorded.current.add(puzzle.id)
       // the run in progress keeps its order; only the counts follow the new attempt
       void recordAttempt(puzzle, solved, 'mistakes', false)
         .then(() => mistakePuzzles())
@@ -59,6 +60,8 @@ export default function PuzzleMistakes() {
   const pending = counts.due + counts.new
   const last = !!list && i + 1 >= list.length
   const start = (items: ScheduledMistake[], withEverything: boolean) => {
+    // a new run asks its puzzles afresh, and what they answer counts again
+    recorded.current = new Set()
     setList(items)
     setEverything(withEverything)
     setI(0)
@@ -68,12 +71,13 @@ export default function PuzzleMistakes() {
   if (list && !list.length)
     return (
       <div className="mx-auto max-w-md p-6">
-        <Panel className="space-y-3 p-5">
-          <h1 className="text-lg font-extrabold">{t('puzzles.mistakes')}</h1>
-          <p className="text-fg-2">{t('puzzles.mistakesEmpty')}</p>
-          <Link to="/games" className="btn btn-primary">
-            {t('nav.games')}
-          </Link>
+        <Panel>
+          <h1 className="px-5 pt-5 text-lg font-extrabold">{t('puzzles.mistakes')}</h1>
+          <EmptyState icon={<Target size={28} weight="bold" />} text={t('puzzles.mistakesEmpty')}>
+            <Link to="/games" className="btn btn-primary">
+              {t('nav.games')}
+            </Link>
+          </EmptyState>
         </Panel>
       </div>
     )
@@ -108,14 +112,11 @@ export default function PuzzleMistakes() {
                     )}
               </div>
               <p className="pb-1.5 text-fg-3">
-                {everything ? t(pending ? 'puzzles.memoryAllOn' : 'puzzles.memoryAhead') : t(done && last ? 'puzzles.memoryDone' : 'puzzles.memoryHow')}
+                {everything ? t(pending ? 'puzzles.memoryAllOn' : 'puzzles.memoryAhead') : done && last ? (pending ? t('puzzles.memoryLeft', { count: pending }) : t('puzzles.memoryDone')) : t('puzzles.memoryHow')}
               </p>
             </div>
           )}
-          {/* shorter on a phone: the review row above must not push the buttons under the tab bar */}
-          <div className="flex min-h-[80px] items-center gap-3 p-4 lg:min-h-[132px]">
-            <PuzzleStatus status={pz.status} color={pz.solverColor} />
-          </div>
+          <StatusBlock status={pz.status} color={pz.solverColor} />
           {puzzle && (
             <p className="px-4 pb-3 text-ui text-fg-2">
               {t('puzzles.mistakeContext', { opponent: puzzle.opponent, san: puzzle.san, quality: t(`review.q.${puzzle.quality}`).toLocaleLowerCase(i18n.language) })}
@@ -125,15 +126,16 @@ export default function PuzzleMistakes() {
             pz={pz}
             onNext={
               last
-                ? undefined
+                ? () => nav('/puzzles')
                 : () => {
                     setI(i + 1)
                     setKey((k) => k + 1)
                   }
             }
+            nextLabel={last ? t('puzzles.more') : undefined}
             onRetry={() => setKey((k) => k + 1)}
           >
-            <button className="btn" onClick={() => puzzle && nav(`/review/${puzzle.gameId}`)}>
+            <button className="btn" onClick={() => puzzle && nav(`/review/${puzzle.gameId}?ply=${puzzle.ply}`)}>
               <MagnifyingGlass size={20} weight="bold" /> {t('puzzles.seeGame')}
             </button>
           </PuzzleActions>
