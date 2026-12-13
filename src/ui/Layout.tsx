@@ -42,6 +42,66 @@ export function Layout() {
   useRouteChange(main)
   useInstantThemeSwitch()
 
+  useEffect(() => {
+    const root = main.current
+    if (!root) return
+
+    const finePointer = matchMedia('(hover: hover) and (pointer: fine)')
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)')
+    let activeTilt: HTMLElement | null = null
+
+    const clearTilt = () => {
+      activeTilt?.removeAttribute('data-pointer-active')
+      activeTilt?.style.removeProperty('--tilt-x')
+      activeTilt?.style.removeProperty('--tilt-y')
+      activeTilt = null
+    }
+
+    const onPointerMove = (event: PointerEvent) => {
+      if (!finePointer.matches || reducedMotion.matches || event.pointerType !== 'mouse') {
+        onPointerLeave()
+        return
+      }
+
+      root.style.setProperty('--pointer-x', `${event.clientX}px`)
+      root.style.setProperty('--pointer-y', `${event.clientY}px`)
+      root.setAttribute('data-pointer-glow', '')
+
+      const target = event.target instanceof Element ? event.target.closest<HTMLElement>('[data-pointer-tilt]') : null
+      if (target !== activeTilt) {
+        clearTilt()
+        activeTilt = target
+      }
+      if (!target) return
+
+      const bounds = target.getBoundingClientRect()
+      const x = (event.clientX - bounds.left) / bounds.width - 0.5
+      const y = (event.clientY - bounds.top) / bounds.height - 0.5
+      target.style.setProperty('--tilt-x', `${x * 4}deg`)
+      target.style.setProperty('--tilt-y', `${y * -4}deg`)
+      target.setAttribute('data-pointer-active', '')
+    }
+
+    const onPointerLeave = () => {
+      clearTilt()
+      root.removeAttribute('data-pointer-glow')
+    }
+
+    root.addEventListener('pointermove', onPointerMove)
+    root.addEventListener('pointerleave', onPointerLeave)
+    finePointer.addEventListener('change', onPointerLeave)
+    reducedMotion.addEventListener('change', onPointerLeave)
+    return () => {
+      root.removeEventListener('pointermove', onPointerMove)
+      root.removeEventListener('pointerleave', onPointerLeave)
+      finePointer.removeEventListener('change', onPointerLeave)
+      reducedMotion.removeEventListener('change', onPointerLeave)
+      onPointerLeave()
+      root.style.removeProperty('--pointer-x')
+      root.style.removeProperty('--pointer-y')
+    }
+  }, [])
+
   const more = useMoreSheet(location.pathname)
   const inMore = mobileMore.some((i) => i.to === current)
 

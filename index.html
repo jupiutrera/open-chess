@@ -18,6 +18,104 @@
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta name="twitter:card" content="summary_large_image" />
+    <style>
+      :root {
+        color-scheme: dark;
+        --boot-bg: #302e2b;
+        --boot-rail: #262421;
+      }
+
+      @media (prefers-color-scheme: light) {
+        :root:not([data-theme='dark']) {
+          color-scheme: light;
+          --boot-bg: #f1f0ee;
+          --boot-rail: #ffffff;
+        }
+      }
+
+      :root[data-theme='light'] {
+        color-scheme: light;
+        --boot-bg: #f1f0ee;
+        --boot-rail: #ffffff;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body,
+      #root {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+      }
+
+      body {
+        overflow: hidden;
+        background: var(--boot-bg);
+      }
+
+      .boot {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: 24px;
+        background:
+          radial-gradient(circle at 50% 42%, color-mix(in srgb, #81b64c 10%, transparent) 0, transparent 180px),
+          var(--boot-bg);
+      }
+
+      .boot-logo {
+        width: 72px;
+        height: 72px;
+        filter: drop-shadow(0 8px 18px rgb(0 0 0 / 18%));
+      }
+
+      .boot-mark {
+        width: 72px;
+        height: 4px;
+        overflow: hidden;
+        border-radius: 4px;
+        background: color-mix(in srgb, var(--boot-rail) 78%, #81b64c);
+      }
+
+      .boot-mark::after {
+        content: '';
+        display: block;
+        width: 38%;
+        height: 100%;
+        border-radius: inherit;
+        background: #81b64c;
+        animation: boot-slide 1.1s cubic-bezier(.23, 1, .32, 1) infinite;
+      }
+
+      @keyframes boot-slide {
+        from {
+          transform: translateX(-110%);
+        }
+        to {
+          transform: translateX(270%);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .boot-mark::after {
+          width: 100%;
+          opacity: .55;
+          animation: none;
+        }
+      }
+    </style>
+    <script>
+      try {
+        const saved = JSON.parse(localStorage.getItem('oc-settings') || '{}')
+        const theme = saved.state?.theme
+        if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme
+      } catch {}
+    </script>
     <!-- tells search engines this is a free app, for richer results -->
     <script type="application/ld+json">
       {
@@ -38,7 +136,12 @@
     </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div class="boot" aria-label="Open Chess">
+        <img class="boot-logo" src="./icon.svg" alt="" />
+        <div class="boot-mark" aria-hidden="true"></div>
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

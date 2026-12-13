@@ -2,13 +2,13 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { CaretRight, DownloadSimple, GithubLogo } from '@phosphor-icons/react'
+import { CaretRight, CheckCircle, DownloadSimple, Fire, GithubLogo } from '@phosphor-icons/react'
 import { PieceIcon } from '../../board/PieceIcon'
 import { Board } from '../../board/Board'
 import { EmptyState, LinkCard, LinkRow, Panel, Skeleton, SkeletonRows, SkeletonText, useNow } from '../../ui/kit'
 import { Logo } from '../../ui/Logo'
 import { db, kvGet } from '../../db/db'
-import { gamesSince, useRecentGames } from '../../db/games'
+import { botGames, useRecentGames } from '../../db/games'
 import { dailyPuzzle, getPuzzleRating, puzzleStartFen, solverColor, type Puzzle } from '../puzzles/puzzlesData'
 import type { Side } from '../../chess/types'
 import { GameRowItem } from '../profile/GameRowItem'
@@ -19,7 +19,7 @@ import { isProvisional } from '../league/league'
 import { VARIANTS } from '../variants/catalog'
 import { REPO_URL } from '../../ui/links'
 import { formatResult } from '../../chess/util'
-import { GOAL_IDS, goalProgress } from '../goals/progress'
+import { GOALS, GOAL_IDS, goalProgress } from '../goals/progress'
 
 /* LinkCard's anchor is inline: as a block with the card's radius, its focus ring wraps the whole card */
 const CARD_ITEM = '[&>a]:block [&>a]:h-full [&>a]:rounded-ui-lg'
@@ -34,11 +34,7 @@ export function Home() {
   const now = useNow()
   const due = useLiveQuery(() => db.repertoire.where('due').below(now).filter((r) => !r.deleted).count(), [now])
   // only today's rows: the home screen needs the count, not the streak or the badges
-  const goalsMet = useLiveQuery(async () => {
-    const midnight = new Date().setHours(0, 0, 0, 0)
-    const [attempts, played] = await Promise.all([db.puzzleAttempts.where('date').aboveOrEqual(midnight).toArray(), gamesSince(midnight)])
-    return goalProgress(attempts, played).today.met
-  }, [now])
+  const progress = useLiveQuery(async () => goalProgress(await db.puzzleAttempts.toArray(), await botGames(), now), [now])
   const [daily, setDaily] = useState<{ p: Puzzle; fen: string; color: Side } | null>(null)
   const [dailyFailed, setDailyFailed] = useState(false)
 
@@ -71,7 +67,7 @@ export function Home() {
 
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_340px]">
         <div className="grid content-start gap-3">
-          <div className={CARD_ITEM}>
+          <div className={CARD_ITEM} data-pointer-tilt>
             <LinkRow to="/play" size="hero" icon={<PieceIcon piece="n" color="w" size={50} />} title={t('home.playBot')} sub={t('home.playBotSub')} />
           </div>
 
@@ -81,6 +77,44 @@ export function Home() {
             <ModeTile to="/play?tab=challenges" title={t('bots.group.challenge')} sub={t('home.challengesCount', { count: CHALLENGE_BOTS.length })} testId="home-challenges" />
             <ModeTile to="/variants" title={t('variants.title')} sub={t('home.variantsCount', { count: VARIANTS.length })} testId="home-variants" />
           </ul>
+
+          <Panel className="p-4">
+            <div className="mb-3 flex items-center justify-between gap-3">
+              <h2 className="text-lg font-extrabold">{t('goals.today')}</h2>
+              <span className="flex items-center gap-1.5 text-ui font-bold text-fg-2">
+                <Fire size={18} weight={progress?.streak ? 'fill' : 'regular'} className={progress?.streak ? 'text-warn' : 'text-fg-3'} aria-hidden="true" />
+                {progress ? t('goals.streak', { count: progress.streak }) : <SkeletonText width="7ch" />}
+              </span>
+            </div>
+            <ul role="list" className="grid grid-cols-1 gap-2 sm:grid-cols-3">
+              {GOAL_IDS.map((id) => {
+                const have = progress ? Math.min(progress.today.counts[id], GOALS[id]) : 0
+                const done = have >= GOALS[id]
+                const where = id === 'puzzles' ? '/puzzles/rated' : id === 'mistakes' ? '/puzzles/mistakes' : '/play'
+                return (
+                  <li key={id}>
+                    <Link
+                      to={where}
+                      className="flex min-h-20 items-center gap-3 rounded-ui bg-panel-2 p-3 hover:bg-raise focus-visible:-outline-offset-2!"
+                      aria-label={`${t(`goals.goal.${id}`, { n: GOALS[id] })}: ${have} / ${GOALS[id]}`}
+                    >
+                      {done ? (
+                        <CheckCircle size={24} weight="fill" className="shrink-0 text-accent-mark" aria-hidden="true" />
+                      ) : (
+                        <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full border border-line-strong text-xs font-bold tabular text-fg-3">
+                          {have}
+                        </span>
+                      )}
+                      <span className="min-w-0 flex-1">
+                        <span className="block text-sm font-bold leading-tight text-pretty">{t(`goals.goal.${id}`, { n: GOALS[id] })}</span>
+                        <span className="mt-1 block text-xs tabular text-fg-3">{have} / {GOALS[id]}</span>
+                      </span>
+                    </Link>
+                  </li>
+                )
+              })}
+            </ul>
+          </Panel>
 
           <ul role="list" className="grid grid-cols-2 gap-3 lg:grid-cols-4">
             <Tile to="/puzzles/rated" title={t('home.puzzles')} sub={rating ? t('home.ratingValue', { rating: rating.rating }) : undefined} />
@@ -104,7 +138,7 @@ export function Home() {
                 />
               )}
               <Row to="/training" title={t('home.training')} sub={t('home.trainingSub')} />
-              <Row to="/goals" title={t('goals.title')} sub={<span className="tabular">{t('goals.todayDone', { done: goalsMet ?? 0, total: GOAL_IDS.length })}</span>} />
+              <Row to="/goals" title={t('goals.title')} sub={<span className="tabular">{t('goals.todayDone', { done: progress?.today.met ?? 0, total: GOAL_IDS.length })}</span>} />
             </ul>
           </Panel>
 
@@ -131,7 +165,7 @@ export function Home() {
         </div>
 
         <div className="grid content-start gap-3">
-          <div className={CARD_ITEM}>
+          <div className={CARD_ITEM} data-pointer-tilt>
             <LinkCard to="/puzzles/daily" className="overflow-hidden">
               <div className="flex items-center justify-between gap-2 px-4 py-3">
                 <h2 className="font-extrabold">{t('home.dailyPuzzle')}</h2>
@@ -163,7 +197,7 @@ export function Home() {
 /** A way to play: the name and one figure (rating, count), no icon. */
 function ModeTile({ to, title, sub, testId }: { to: string; title: string; sub?: string; testId: string }) {
   return (
-    <li className={CARD_ITEM} data-testid={testId}>
+    <li className={CARD_ITEM} data-testid={testId} data-pointer-tilt>
       <LinkCard to={to} className="flex h-full flex-col gap-1 p-3 lg:p-4">
         <span className="text-base font-extrabold leading-tight [overflow-wrap:anywhere] lg:text-lg">{title}</span>
         {sub ? <span className="tabular text-sm text-fg-2 text-pretty">{sub}</span> : <SkeletonText width="6ch" className="text-sm" />}
@@ -175,7 +209,7 @@ function ModeTile({ to, title, sub, testId }: { to: string; title: string; sub?:
 /** Puzzles and learning: lighter than the modes, the figure under the name. */
 function Tile({ to, title, sub }: { to: string; title: string; sub?: string }) {
   return (
-    <li className={CARD_ITEM}>
+    <li className={CARD_ITEM} data-pointer-tilt>
       <LinkCard to={to} className="flex h-full flex-col gap-1 p-3 lg:p-4">
         <span className="text-ui font-bold leading-tight">{title}</span>
         {sub && <span className="tabular text-sm text-fg-3 text-pretty">{sub}</span>}
