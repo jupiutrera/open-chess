@@ -72,7 +72,7 @@ export function BoardEditor({ initialFen, onDone }: { initialFen: string; onDone
     return `${boardToFen(grid)} ${turn} ${c} - 0 1`
   }
 
-  // said here, beside the button: the editor is a sheet, and a toast would come up underneath it
+  // said here, beside the button, for as long as it holds: a toast would go away and leave Done disabled with no reason
   const position = fen()
   const problem = positionProblem(position)
   const problemText = problem ? t(`analysis.illegal.${problem}`) : undefined

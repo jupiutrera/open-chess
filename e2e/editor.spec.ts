@@ -19,7 +19,7 @@ test('a board filled with white pawns is saved, analysed and played against a bo
   const problem = editor.getByRole('alert')
   const square = (name: string) => editor.getByRole('button', { name, exact: true })
 
-  // what is wrong is said beside the button, inside the sheet: a toast would come up underneath it
+  // what is wrong is said beside the button for as long as it is wrong: a toast would go away
   await editor.getByRole('button', { name: 'Clear board' }).click()
   await expect(problem).toContainText('Each side needs exactly one king')
   await expect(done).toBeDisabled()

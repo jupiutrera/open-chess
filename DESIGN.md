@@ -88,7 +88,7 @@ The route table `src/ui/routes.ts` is the only place a section is declared; App,
 - Panels are flat (no shadow). Separation comes from tone steps and 1px `--line` dividers.
 - Buttons carry a lip: `box-shadow: 0 3-4px 0` in a darker shade. Pressing translates 2px down and shrinks the lip.
 - Sheets and dialogs sit above a 50% black backdrop and carry `0 12px 32px rgb(0 0 0 / 0.35)`.
-- Layers use tokens: `--z-sticky` 10, `--z-nav` 20, `--z-overlay` 40, `--z-toast` 50.
+- Layers use tokens: `--z-sticky` 10, `--z-nav` 20, `--z-overlay` 40, `--z-toast` 50. Modal dialogs and the toasts are in the browser's top layer, above all of them.
 
 ## Motion
 
@@ -146,6 +146,7 @@ The route table `src/ui/routes.ts` is the only place a section is declared; App,
 
 - Bottom centre above the bottom bar, never over the primary button of the screen (it sits above the panel's action row on game screens).
 - Information: 4s. Errors and anything with an action: 8s, `role="alert"`, with a close button. The timer pauses on hover, on focus and while the tab is hidden. Exit animation 150ms fade.
+- Always seen: the toasts are a manual popover (top layer) that sits inside the open sheet, or any other modal dialog, for as long as it is open. Outside it they would be under the backdrop, inert and silent for screen readers. A toast on screen follows the sheet in and out without entering again, so a sheet needs no notice of its own for what a toast already says.
 
 ### List row and link card
 
