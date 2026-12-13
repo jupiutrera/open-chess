@@ -100,6 +100,7 @@ export class Engine {
   newGame(): Promise<void> {
     this.stop()
     const job = this.queue.then(async () => {
+      this.crowded?.newGame()
       await this.ready
       this.send('ucinewgame')
       await this.isReady()

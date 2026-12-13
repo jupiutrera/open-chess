@@ -52,6 +52,8 @@ test('a board filled with white pawns is saved, analysed and played against a bo
   await expect(page.getByText('Starting from a custom position')).toBeVisible()
   await page.getByRole('button', { name: 'Play', exact: true }).click()
   await expect(page).toHaveURL(/#\/play\/bot\//)
+  // the setup page has a board of its own: the game's is the one to play on
+  await expect(page.getByRole('heading', { name: /^Game against/ })).toBeVisible({ timeout: 15_000 })
   await expect(page.locator('cg-board')).toBeVisible()
 
   // White to move, so the user has White: a king step, and the bot answers

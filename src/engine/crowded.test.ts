@@ -68,12 +68,12 @@ describe('CrowdedEngine', () => {
   it('searches with the same options and answers in the same shape', async () => {
     const engine = new CrowdedEngine()
     const onInfo = vi.fn()
-    const search = engine.search(FULL, { movetime: 300, depth: 12, elo: 900, onInfo }, 2)
+    const search = engine.search(FULL, { movetime: 300, depth: 12, elo: 1600, onInfo }, 2)
     await settle()
     const [w] = fairy()
     expect(w.posted).toContain('setoption name MultiPV value 2')
     expect(w.posted).toContain('setoption name UCI_LimitStrength value true')
-    expect(w.posted).toContain('setoption name UCI_Elo value 900')
+    expect(w.posted).toContain('setoption name UCI_Elo value 1600')
     expect(w.last('position')).toBe(`position fen ${FULL}`)
     expect(w.last('go')).toBe('go movetime 300 depth 12')
 
@@ -92,14 +92,24 @@ describe('CrowdedEngine', () => {
     expect(w.terminated).toBe(false)
   })
 
-  it('keeps a bot’s rating inside the range the engine has', async () => {
+  it('keeps a bot’s rating between Stockfish’s floor and the most this engine has', async () => {
     const engine = new CrowdedEngine()
     void engine.search(FULL, { movetime: 100, elo: 250 }, 1)
     await settle()
-    expect(fairy()[0].posted).toContain('setoption name UCI_Elo value 500')
+    expect(fairy()[0].posted).toContain('setoption name UCI_Elo value 1320')
     void engine.search(FULL, { movetime: 100, elo: 3190 }, 1)
     await settle()
     expect(fairy()[1].posted).toContain('setoption name UCI_Elo value 2850')
+  })
+
+  it('takes a rating or a time of 0 as none, as Stockfish’s client does', async () => {
+    const engine = new CrowdedEngine()
+    void engine.search(FULL, { movetime: 0, depth: 8, elo: 0 }, 1)
+    await settle()
+    const [w] = fairy()
+    expect(w.posted).toContain('setoption name UCI_LimitStrength value false')
+    expect(w.posted.some((m) => m.includes('UCI_Elo'))).toBe(false)
+    expect(w.last('go')).toBe('go movetime 4000 depth 8')
   })
 
   it('gives a search without a time one, since it cannot be stopped', async () => {
@@ -149,7 +159,7 @@ describe('CrowdedEngine', () => {
     expect(fairy()[1].last('go')).toBe('go movetime 100')
   })
 
-  it('answers a cancelled search with its lines and no move', async () => {
+  it('answers a cancelled search with its lines and the move of the best one', async () => {
     const engine = new CrowdedEngine()
     const search = engine.search(FULL, { movetime: 1000 }, 1)
     await settle()
@@ -157,9 +167,27 @@ describe('CrowdedEngine', () => {
     w.say('info depth 2 multipv 1 score cp 400 pv a7a8q')
     engine.cancel()
     const result = await search
-    expect(result.bestmove).toBeNull()
+    expect(result.bestmove).toBe('a7a8q')
     expect(result.lines).toHaveLength(1)
     expect(w.terminated).toBe(true)
+  })
+
+  it('has no move to give when it is cancelled before its first line', async () => {
+    const engine = new CrowdedEngine()
+    const search = engine.search(FULL, { movetime: 1000 }, 1)
+    engine.cancel()
+    expect(await search).toEqual({ bestmove: null, lines: [], depth: 0 })
+  })
+
+  it('clears the last game from an idle engine', async () => {
+    const engine = new CrowdedEngine()
+    const search = engine.search(FULL, { movetime: 100 }, 1)
+    await settle()
+    fairy()[0].say('bestmove a1b1')
+    await search
+    engine.newGame()
+    expect(fairy()[0].last('ucinewgame')).toBe('ucinewgame')
+    expect(fairy()[0].terminated).toBe(false)
   })
 
   it('ends the running search when a new one arrives', async () => {
@@ -241,6 +269,17 @@ describe('Engine', () => {
     engine.stop()
     expect((await search).bestmove).toBeNull()
     expect(fairy()[0].terminated).toBe(true)
+  })
+
+  it('starts a new game on both engines', async () => {
+    const engine = new Engine()
+    const search = engine.search(FULL, { movetime: 100 })
+    await settle()
+    fairy()[0].say('bestmove a1b1')
+    await search
+    await engine.newGame()
+    expect(stockfish()[0].last('ucinewgame')).toBe('ucinewgame')
+    expect(fairy()[0].last('ucinewgame')).toBe('ucinewgame')
   })
 
   it('ends both workers when destroyed', async () => {
