@@ -143,6 +143,7 @@
       "engine": "Stockfish 的最佳变化"
     },
     "inProgress": "与 {{name}} 的对局进行中",
+    "gameVs": "与 {{name}} 的对局",
     "movesPlayed_one": "{{count}} 步",
     "movesPlayed_other": "{{count}} 步",
     "continue": "继续",
@@ -188,6 +189,7 @@
     "replaceSavedLocal": "你有一局未完成的双人对局。开始新对局将放弃它。",
     "abortNote": "双方都走棋之前，“中止”会结束对局且不计结果。",
     "reasonHint": "轮到你走棋时才能看提示",
+    "reasonHintBack": "回到最后一步才能查看提示",
     "reasonUndo": "还没有可以悔的棋",
     "reasonDraw": "双方都走棋后才能提和",
     "reasonWait": "请等待 {{name}}",
@@ -880,6 +882,7 @@
     "ratingChange": "等级分 {{before}} → {{after}}",
     "replaceSaved": "你与 {{name}} 有一局未完成的联赛对局。开始新对局会将其算作负局。",
     "discardSaved": "与 {{name}} 的未完成联赛对局将被删除，并算作负局。",
+    "saved": "对局已保存，可在“联赛”中继续；若先开始另一局，这一局将算作负局。",
     "ratedRules": "计分对局：不提供任何辅助，中途离开算作负局。",
     "clockInc": "{{min}} 分钟 + 每步 {{inc}} 秒",
     "clockNoInc": "{{min}} 分钟，无加秒",

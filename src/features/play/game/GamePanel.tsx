@@ -1,6 +1,6 @@
 import { Fragment, useId, useState, type ReactNode, type Ref } from 'react'
 import { useTranslation } from 'react-i18next'
-import { ArrowsDownUp, CaretLeft, CaretRight, Keyboard } from '@phosphor-icons/react'
+import { ArrowsDownUp, CaretLeft, CaretRight, Keyboard, Lightbulb } from '@phosphor-icons/react'
 import { MoveList, MoveStrip } from '../../../board/MoveList'
 import { MoveInput, type TypedMove } from '../../../board/MoveInput'
 import type { Side } from '../../../chess/types'
@@ -58,6 +58,20 @@ export function ActionButton({
         </span>
       )}
     </>
+  )
+}
+
+/** Hint: the engine's best move, for the user's turn at the last move (not while browsing earlier ones, where it would not show). */
+export function HintButton({ onClick, yourTurn, atLive }: { onClick: () => void; yourTurn: boolean; atLive: boolean }) {
+  const { t } = useTranslation()
+  return (
+    <ActionButton
+      icon={<Lightbulb size={22} weight="bold" />}
+      label={t('play.hint')}
+      onClick={onClick}
+      disabled={!yourTurn || !atLive}
+      reason={t(atLive ? 'play.reasonHint' : 'play.reasonHintBack')}
+    />
   )
 }
 

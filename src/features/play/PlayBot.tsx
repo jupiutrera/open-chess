@@ -3,7 +3,7 @@ import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Chess, type Square } from 'chess.js'
-import { Lightbulb, ArrowCounterClockwise, Flag, Handshake, SlidersHorizontal, X } from '@phosphor-icons/react'
+import { ArrowCounterClockwise, Flag, Handshake, SlidersHorizontal, X } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { useBoardKeys } from '../../board/useBoardKeys'
 import { BoardLayout } from '../../board/BoardLayout'
@@ -38,12 +38,14 @@ import { PLAYER } from './playerName'
 import { customStartFen } from './startPosition'
 import { rivalBot, rivalProfile } from '../league/league'
 import { useLeagueGame, useRatedGameInPlay } from '../league/useLeagueGame'
-import { ActionButton, ActionRow, BotCard, BotFailedAlert, BotTitle, EndActions, GameMoves, GameNav, GameSidePanel } from './game/GamePanel'
+import { ActionButton, ActionRow, BotCard, BotFailedAlert, BotTitle, EndActions, GameHeading, GameMoves, GameNav, GameSidePanel, HintButton } from './game/GamePanel'
 import { playHubUrl } from './game/exits'
 import { cloneWithHistory } from './game/cloneWithHistory'
 import { botMood, userOutcome } from './game/result'
+import { takebackPlies } from './game/takeback'
 import { useBotChat } from './game/useBotChat'
 import { useBotTurn } from './game/useBotTurn'
+import { useFreshMoves } from './game/useFreshMoves'
 import { useGameEnd } from './game/useGameEnd'
 import { useLiveGameAutosave } from './game/useLiveGameAutosave'
 import { gradeBadge } from './game/gradeBadge'
@@ -143,6 +145,8 @@ function PlayBotGame({ bot }: { bot: Bot }) {
       const outcome = userOutcome(e.result, userColor)
       say(outcome === 'draw' ? 'draw' : outcome === 'win' ? 'lose' : 'win')
       clock.stop()
+      // a question left open (resign?) is about a game that no longer goes on
+      setConfirmResign(false)
       // a rated result goes in first, before anything can interrupt it; the saved game's id follows
       league.onFinished(e.result, userColor)
     },
@@ -193,12 +197,12 @@ function PlayBotGame({ bot }: { bot: Bot }) {
 
   // the bot reacts to captures and checks, without talking on every move
   const moveCount = game.moves.length
-  useEffect(() => {
-    const m = game.moves[moveCount - 1]
+  // a takeback or a resumed game brings old moves back: those are not moves to comment on
+  const fresh = useFreshMoves(moveCount, !!resumed, (i, count) => {
+    const m = game.moves[i]
     if (!m || endRef.current) return
-    botChat.react({ san: m.san, byBot: m.color !== userColor, captured: m.captured }, moveCount)
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [moveCount])
+    botChat.react({ san: m.san, byBot: m.color !== userColor, captured: m.captured }, count)
+  })
 
   const { turn, liveFen } = game
   // before both sides have moved, the game can be dropped without a result
@@ -224,7 +228,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     },
     // read at unmount: the live game object is replaced on resume and rematch
     onLeave: () => {
-      if (!endRef.current && !aborted.current && game.chess.history().length) toast(t('play.saved'))
+      if (!endRef.current && !aborted.current && game.chess.history().length) toast(t(rated ? 'league.saved' : 'play.saved'))
     },
   })
   // once there is a saved game, mark the URL so a reload picks it up instead of starting over it
@@ -327,7 +331,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
 
   const lastFeedback = help.quality(game.moves[moveCount - 1])
   useEffect(() => {
-    if (lastFeedback === 'blunder' && !endRef.current) botChat.remark('blunder', 0.7, moveCount)
+    if (lastFeedback === 'blunder' && !endRef.current && fresh.isFresh(moveCount)) botChat.remark('blunder', 0.7, moveCount)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [lastFeedback])
 
@@ -343,7 +347,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   }
 
   const showHint = async () => {
-    if (turn !== userColor || endRef.current) return
+    if (turn !== userColor || !game.atLive || endRef.current) return
     // read the live game, not this render's state: it goes stale while the engine thinks
     const fen = game.chess.fen()
     const r = await sharedEngine().search(fen, { depth: 12 })
@@ -351,16 +355,17 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     setHint([uciArrow(r.bestmove, 'paleGreen')])
   }
 
+  // back to the user's own last move: both plies when the bot has already answered
+  const undoPlies = takebackPlies(turn, userColor)
   const takeback = () => {
     if (endRef.current) return
     // while the bot thinks only the user's last move is undone; the bot's search is stopped
     // here and its effect is cancelled by the position change
-    const n = turn === userColor ? 2 : 1
-    if (game.moves.length < n) return
+    if (game.moves.length < undoPlies) return
     sharedEngine().stop()
-    for (const m of game.moves.slice(-n)) clock.unpress(m.color)
-    game.undo(n)
-    challenge.truncate(game.moves.length - n)
+    for (const m of game.moves.slice(-undoPlies)) clock.unpress(m.color)
+    game.undo(undoPlies)
+    challenge.truncate(game.moves.length - undoPlies)
     clock.setTurn(game.chess.turn())
     setHint([])
     botTurn.dismiss()
@@ -419,6 +424,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     league.reset()
     setHint([])
     botChat.reset()
+    fresh.reset()
     clearLiveGame('bot')
     setTimeout(() => say('greet'), 500)
     game.reset(startFen)
@@ -480,24 +486,17 @@ function PlayBotGame({ bot }: { bot: Bot }) {
         }
         side={
           <GameSidePanel
+            heading={<GameHeading title={t('play.gameVs', { name })} aside={tc.base > 0 && <span className="tabular shrink-0 text-sm text-fg-3">{tc.label}</span>} />}
             card={
               <BotCard
                 bot={bot}
                 mood={mood}
                 aside={
-                  <>
-                    {tc.base > 0 && <span className="tabular shrink-0 text-sm text-fg-3">{tc.label}</span>}
-                    {!rated && (
-                      <button
-                        className="btn btn-ghost btn-icon -mr-1 shrink-0"
-                        onClick={() => setAssistOpen(true)}
-                        aria-label={t('play.assist')}
-                        title={t('play.assist')}
-                      >
-                        <SlidersHorizontal size={20} weight="bold" />
-                      </button>
-                    )}
-                  </>
+                  !rated && (
+                    <button className="btn btn-ghost btn-icon -mr-1 shrink-0" onClick={() => setAssistOpen(true)} aria-label={t('play.assist')} title={t('play.assist')}>
+                      <SlidersHorizontal size={20} weight="bold" />
+                    </button>
+                  )
                 }
               >
                 <BotTitle name={name} elo={challenge.elo} dynamic={!!rules?.dynamic} />
@@ -531,20 +530,14 @@ function PlayBotGame({ bot }: { bot: Bot }) {
                   <>
                     {/* rated games: no hints or takebacks, so the two that remain take the row */}
                     {!rated && (
-                      <ActionButton
-                        icon={<Lightbulb size={22} weight="bold" />}
-                        label={t('play.hint')}
-                        onClick={showHint}
-                        disabled={turn !== userColor}
-                        reason={t('play.reasonHint')}
-                      />
+                      <HintButton onClick={showHint} yourTurn={turn === userColor} atLive={game.atLive} />
                     )}
                     {!rated && (
                       <ActionButton
                         icon={<ArrowCounterClockwise size={22} weight="bold" />}
                         label={t('play.undo')}
                         onClick={takeback}
-                        disabled={game.moves.length < 1}
+                        disabled={game.moves.length < undoPlies}
                         reason={t('play.reasonUndo')}
                       />
                     )}

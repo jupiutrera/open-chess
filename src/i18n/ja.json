@@ -143,6 +143,7 @@
       "engine": "Stockfish の最善の読み筋"
     },
     "inProgress": "{{name}}との対局が進行中",
+    "gameVs": "{{name}}との対局",
     "movesPlayed_one": "{{count}}手",
     "movesPlayed_other": "{{count}}手",
     "continue": "続ける",
@@ -188,6 +189,7 @@
     "replaceSavedLocal": "途中の2人対局があります。新しく始めると破棄されます。",
     "abortNote": "両者が1手指すまでは、「中止」で結果なしに対局を終えられます。",
     "reasonHint": "ヒントは自分の手番で使えます",
+    "reasonHintBack": "ヒントを見るには最後の手に戻ってください",
     "reasonUndo": "まだ戻せる手がありません",
     "reasonDraw": "両者が1手指した後に引き分けを提案できます",
     "reasonWait": "{{name}}を待っています",
@@ -880,6 +882,7 @@
     "ratingChange": "レーティング {{before}} → {{after}}",
     "replaceSaved": "{{name}} との未完了のリーグ対局があります。新しく始めると負けになります。",
     "discardSaved": "{{name}} との未完了のリーグ対局が削除され、負けになります。",
+    "saved": "対局を保存しました。「リーグ」から再開できます。先に別の対局を始めると負けになります。",
     "ratedRules": "レーティング対局：アシストなし。途中でやめると負けになります。",
     "clockInc": "{{min}}分 + 1手ごとに{{inc}}秒",
     "clockNoInc": "{{min}}分、加算なし",

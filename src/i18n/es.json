@@ -143,6 +143,7 @@
       "engine": "Las mejores líneas de Stockfish"
     },
     "inProgress": "Partida en curso contra {{name}}",
+    "gameVs": "Partida contra {{name}}",
     "movesPlayed_one": "{{count}} jugada",
     "movesPlayed_other": "{{count}} jugadas",
     "continue": "Continuar",
@@ -188,6 +189,7 @@
     "replaceSavedLocal": "Tienes una partida de dos jugadores sin terminar. Si empiezas otra, se descartará.",
     "abortNote": "Hasta que muevan los dos bandos, Abortar termina la partida sin resultado.",
     "reasonHint": "Las pistas son para tu turno",
+    "reasonHintBack": "Vuelve a la última jugada para pedir una pista",
     "reasonUndo": "Aún no hay jugadas que deshacer",
     "reasonDraw": "Puedes ofrecer tablas cuando hayan movido los dos bandos",
     "reasonWait": "Espera a {{name}}",
@@ -880,6 +882,7 @@
     "ratingChange": "Rating {{before}} → {{after}}",
     "replaceSaved": "Tienes una partida de liga sin terminar contra {{name}}. Si empiezas otra, contará como derrota.",
     "discardSaved": "Se borrará la partida de liga sin terminar contra {{name}} y contará como derrota.",
+    "saved": "Partida guardada. Puedes continuarla desde Liga; si empiezas otra antes, contará como derrota.",
     "ratedRules": "Partida puntuada: sin ayudas, y abandonarla cuenta como derrota.",
     "clockInc": "{{min}} min + {{inc}} s por jugada",
     "clockNoInc": "{{min}} min, sin incremento",

@@ -143,6 +143,7 @@
       "engine": "Stockfish'in en iyi varyantları"
     },
     "inProgress": "{{name}} ile devam eden oyun",
+    "gameVs": "{{name}} ile oyun",
     "movesPlayed_one": "{{count}} hamle",
     "movesPlayed_other": "{{count}} hamle",
     "continue": "Devam et",
@@ -188,6 +189,7 @@
     "replaceSavedLocal": "Bitmemiş bir iki oyunculu oyununuz var. Yeni bir oyuna başlamak bunu iptal eder.",
     "abortNote": "Her iki taraf da hamle yapana kadar «İptal et» oyunu sonuçsuz bitirir.",
     "reasonHint": "İpuçları sıra sizdeyken kullanılabilir",
+    "reasonHintBack": "İpucu görmek için son hamleye dönün",
     "reasonUndo": "Henüz geri alınacak hamle yok",
     "reasonDraw": "Her iki taraf da hamle yaptıktan sonra beraberlik teklif edebilirsiniz",
     "reasonWait": "{{name}} bekleniyor",
@@ -880,6 +882,7 @@
     "ratingChange": "Puan {{before}} → {{after}}",
     "replaceSaved": "{{name}} ile bitmemiş bir lig oyununuz var. Başka bir oyuna başlamak bunu kayıp sayar.",
     "discardSaved": "{{name}} ile bitmemiş lig oyunu silinecek ve kayıp sayılacak.",
+    "saved": "Oyun kaydedildi. Lig sekmesinden devam edebilirsiniz; önce başka bir oyun başlatırsanız kayıp sayılır.",
     "ratedRules": "Puanlı oyun: yardım yok ve yarım bırakmak kayıp sayılır.",
     "clockInc": "{{min}} dk + hamle başına {{inc}} sn",
     "clockNoInc": "{{min}} dk, ek süre yok",

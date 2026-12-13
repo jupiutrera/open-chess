@@ -143,6 +143,7 @@
       "engine": "Stockfish's top lines"
     },
     "inProgress": "Game in progress against {{name}}",
+    "gameVs": "Game against {{name}}",
     "movesPlayed_one": "{{count}} move",
     "movesPlayed_other": "{{count}} moves",
     "continue": "Continue",
@@ -188,6 +189,7 @@
     "replaceSavedLocal": "You have an unfinished two-player game. Starting a new one will discard it.",
     "abortNote": "Until both sides have moved, Abort ends the game without a result.",
     "reasonHint": "Hints are for your turn",
+    "reasonHintBack": "Go back to the last move to get a hint",
     "reasonUndo": "No moves to take back yet",
     "reasonDraw": "You can offer a draw once both sides have moved",
     "reasonWait": "Wait for {{name}}",
@@ -880,6 +882,7 @@
     "ratingChange": "Rating {{before}} → {{after}}",
     "replaceSaved": "You have an unfinished league game against {{name}}. Starting another one counts it as a loss.",
     "discardSaved": "The unfinished league game against {{name}} will be deleted and counts as a loss.",
+    "saved": "Game saved. You can continue it from League; if you start another game first, it counts as a loss.",
     "ratedRules": "Rated game: no help, and leaving it unfinished counts as a loss.",
     "clockInc": "{{min}} min + {{inc}} s per move",
     "clockNoInc": "{{min}} min, no increment",

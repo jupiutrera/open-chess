@@ -100,3 +100,24 @@ export function materialDiff(pos: Position, fairy?: Record<string, string>): num
   for (const p of pos.pieces.values()) diff += (p.color === 'w' ? 1 : -1) * worthOf(p.letter, fairy)
   return diff
 }
+
+/**
+ * The rook that went with the king when `move` was a castling move, as [from, to]; null for any
+ * other move. Found by what changed on the board, so it holds for any board size and any
+ * castling notation: a piece of the mover's own side appeared on a square (not the move's
+ * target) and the same piece left another one (not the move's origin).
+ */
+export function castlingRook(before: Position, after: Position, move: [string, string]): [string, string] | null {
+  const mover = before.pieces.get(move[0])
+  if (!mover) return null
+  for (const [to, p] of after.pieces) {
+    const was = before.pieces.get(to)
+    if (to === move[1] || p.color !== mover.color || (was && was.color === p.color && was.letter === p.letter)) continue
+    for (const [from, q] of before.pieces) {
+      if (from === move[0] || q.color !== p.color || q.letter !== p.letter) continue
+      const now = after.pieces.get(from)
+      if (!now || now.color !== q.color || now.letter !== q.letter) return [from, to]
+    }
+  }
+  return null
+}

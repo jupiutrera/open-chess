@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { useNavigate, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { ArrowCounterClockwise, Flag, Handshake, Timer, X } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
@@ -30,11 +30,15 @@ import { PLAYER } from './playerName'
 export default function PlayLocal() {
   const { t } = useTranslation()
   const nav = useNavigate()
+  const [params, setParams] = useSearchParams()
   // the last clock and auto-flip come back on the next visit
   const [memory] = useState(readLocalSetup)
-  const [tcId, setTcId] = useState(memory.tc)
-  const [started, setStarted] = useState(false)
-  const [autoFlip, setAutoFlip] = useState(memory.autoFlip)
+  const [saved, setSaved] = useState(() => loadLiveGame('local'))
+  // a reload of a game in progress (the address says so, as in the bot game) goes back to it, not to the setup
+  const [reloaded] = useState(() => (params.get('resume') ? saved : null))
+  const [tcId, setTcId] = useState(() => (reloaded ? timeControl(reloaded.tc).id : memory.tc))
+  const [started, setStarted] = useState(!!reloaded)
+  const [autoFlip, setAutoFlip] = useState(() => (reloaded ? !!reloaded.autoFlip : memory.autoFlip))
   const pickClock = (id: string) => {
     setTcId(id)
     rememberLocalSetup({ tc: id })
@@ -46,9 +50,8 @@ export default function PlayLocal() {
   const tc = timeControl(tcId)
   const game = useGame()
   const [flip, setFlip] = useState(false)
-  const [saved, setSaved] = useState(() => loadLiveGame('local'))
   // applied once the chosen time control has reset the clock
-  const pendingResume = useRef<LiveGame | null>(null)
+  const pendingResume = useRef<LiveGame | null>(reloaded)
   const [confirm, setConfirm] = useState<'resign' | 'draw' | null>(null)
   const [sheet, setSheet] = useState<'time' | 'replace' | null>(null)
   const { confirmDiscard, sheet: discardSheet } = useDiscardSaved()
@@ -121,7 +124,23 @@ export default function PlayLocal() {
         ? { kind: 'local', tc: tcId, autoFlip, sans, clock: clock.enabled ? { w: clock.left('w'), b: clock.left('b') } : undefined }
         : null
     },
+    // read at unmount: the live game object is replaced on resume and rematch
+    onLeave: () => {
+      if (!endRef.current && game.chess.history().length) toast(t('play.saved'))
+    },
   })
+  // once there is a saved game, mark the address so a reload picks it up instead of starting over it
+  const hasMoves = game.moves.length > 0
+  useEffect(() => {
+    if (!started || !hasMoves || endRef.current || params.get('resume')) return
+    setParams(
+      (p) => {
+        p.set('resume', '1')
+        return p
+      },
+      { replace: true },
+    )
+  }, [started, hasMoves, params, setParams, endRef])
 
   useEffect(() => {
     if (game.over) void finish(game.over)
@@ -235,6 +254,15 @@ export default function PlayLocal() {
     clearLiveGame('local')
     game.reset()
     clock.reset()
+    // the board turns back to the side to move: a flip by hand belonged to the game before
+    setFlip(false)
+    setParams(
+      (p) => {
+        p.delete('resume')
+        return p
+      },
+      { replace: true },
+    )
   }
 
   // before both sides have moved the game is dropped without a result, back to the setup

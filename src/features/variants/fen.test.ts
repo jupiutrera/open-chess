@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { capturedPieces, materialDiff, parsePosition, pieceKind, toVariantMove } from './fen'
+import { capturedPieces, castlingRook, materialDiff, parsePosition, pieceKind, toVariantMove } from './fen'
 import { squareCoords, squareName } from '../../board/geometry'
 import { movesByOrigin } from '../../chess/util'
 import { strengthFor } from './catalog'
@@ -92,5 +92,34 @@ describe('strengthFor', () => {
     expect(pip.elo).toBe(500)
     expect(pip.random).toBeGreaterThan(strengthFor(400).random)
     expect(strengthFor(400).random).toBeGreaterThan(0)
+  })
+})
+
+describe('castlingRook', () => {
+  const at = (fen: string) => parsePosition(fen)
+
+  it('finds the rook of a short and of a long castling move', () => {
+    const before = at('r3k2r/8/8/8/8/8/8/R3K2R w KQkq - 0 1')
+    expect(castlingRook(before, at('r3k2r/8/8/8/8/8/8/R4RK1 b kq - 1 1'), ['e1', 'g1'])).toEqual(['h1', 'f1'])
+    expect(castlingRook(before, at('r3k2r/8/8/8/8/8/8/2KR3R b kq - 1 1'), ['e1', 'c1'])).toEqual(['a1', 'd1'])
+  })
+
+  it('finds it on a wider board too', () => {
+    const before = at('r4k3r/10/10/10/10/10/10/R4K3R w KQkq - 0 1')
+    expect(castlingRook(before, at('r4k3r/10/10/10/10/10/10/R6RK1 b kq - 1 1'), ['f1', 'i1'])).toEqual(['j1', 'h1'])
+  })
+
+  it('is null for moves that are not castling', () => {
+    const before = at('r3k2r/8/8/8/8/8/P7/R3K2R w KQkq - 0 1')
+    // a pawn step, a king step, a rook move and a capture
+    expect(castlingRook(before, at('r3k2r/8/8/8/8/P7/8/R3K2R b KQkq - 0 1'), ['a2', 'a3'])).toBeNull()
+    expect(castlingRook(before, at('r3k2r/8/8/8/8/8/P7/R4K1R b kq - 1 1'), ['e1', 'f1'])).toBeNull()
+    expect(castlingRook(before, at('r3k2r/8/8/8/8/8/P7/R3K1R1 b Qkq - 1 1'), ['h1', 'g1'])).toBeNull()
+    expect(castlingRook(before, at('R3k2r/8/8/8/8/8/P7/4K2R b Kk - 0 1'), ['a1', 'a8'])).toBeNull()
+  })
+
+  it('is null for a promotion and an explosion', () => {
+    expect(castlingRook(at('4k3/P7/8/8/8/8/8/4K3 w - - 0 1'), at('Q3k3/8/8/8/8/8/8/4K3 b - - 0 1'), ['a7', 'a8'])).toBeNull()
+    expect(castlingRook(at('4k3/8/8/8/8/8/1p6/R3K3 w - - 0 1'), at('4k3/8/8/8/8/8/8/4K3 b - - 0 1'), ['a1', 'b2'])).toBeNull()
   })
 })

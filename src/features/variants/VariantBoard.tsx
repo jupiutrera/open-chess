@@ -77,6 +77,8 @@ export interface VariantBoardProps {
   lastMove?: [string, string] | null
   /** the last move has just been played: its piece slides in (not when going back through the game) */
   slide?: boolean
+  /** the rook that went with the king in a castling move, which slides in beside it */
+  rookMove?: [string, string] | null
   /** royal pieces in check */
   checked?: string[]
   /** squares the variant's goal is about */
@@ -94,8 +96,6 @@ export interface VariantBoardProps {
    * cancels them. Pass it only while the game is live and shown at its last move.
    */
   premoves?: Side
-  /** the engine's suggestion, drawn as an arrow over the user's own drawings */
-  hint?: { from: string; to: string } | null
   /** arrows and circles the screen draws itself (the review's best move and lines), in chessground's brushes */
   shapes?: BoardShape[]
   /** the quality of the move shown, on its destination square */
@@ -156,13 +156,13 @@ export const VariantBoard = memo(function VariantBoard({
   moves = NO_MOVES,
   lastMove,
   slide: slideIn = false,
+  rookMove,
   checked,
   marks,
   highlights,
   onMove,
   outcome,
   premoves,
-  hint,
   shapes: given = NO_SHAPES,
   badge,
   preview = false,
@@ -313,6 +313,8 @@ export const VariantBoard = memo(function VariantBoard({
   }
 
   const down = (e: ReactPointerEvent<HTMLDivElement>) => {
+    // a square focused earlier by the keyboard gives the arrow keys back to the game's moves
+    if (root.current?.contains(document.activeElement)) (document.activeElement as HTMLElement).blur()
     const sq = squareAt(e)
     if (e.button === 2) {
       // the right button draws, as on the standard board, and drops what was pending
@@ -368,8 +370,8 @@ export const VariantBoard = memo(function VariantBoard({
   }
 
   const lastKey = lastMove ? lastMove.join('') : ''
-  const slide = slideIn && settings.animation && lastMove && dropped.current !== lastKey ? lastMove : null
-  const slideFrom = slide ? squareCoords(slide[0]) : null
+  // the piece moved by hand is already where it goes; a castling rook still slides
+  const slides = (slideIn && settings.animation ? [dropped.current !== lastKey ? lastMove : null, rookMove] : []).filter((m): m is [string, string] => !!m)
   const pieceName = (letter: string) => t(pieceNameKey(letter, fairy))
 
   const keyDown = (e: ReactKeyboardEvent<HTMLDivElement>) => {
@@ -399,8 +401,8 @@ export const VariantBoard = memo(function VariantBoard({
 
   // the screen's own shapes first, the user's drawings over them
   const drawn = useMemo<BoardShape[]>(
-    () => [...given, ...(hint ? [{ orig: hint.from, dest: hint.to, brush: 'green' }] : []), ...shapes],
-    [given, hint, shapes],
+    () => [...given, ...shapes],
+    [given, shapes],
   )
 
   const squares = []
@@ -420,9 +422,12 @@ export const VariantBoard = memo(function VariantBoard({
         marks?.includes(sq) ? 'mark' : '',
         highlights?.get(sq) ?? '',
         queued.has(sq) ? 'premove' : '',
+        // pointing at a destination shades it, as on the standard board
+        isDest && settings.showDests && !premoving ? 'dest' : '',
       ]
-      const sliding = slide && slideFrom && sq === slide[1]
-      const offset = sliding ? ({ '--dx': col(slideFrom.file) - c, '--dy': row(slideFrom.rank) - r } as CSSProperties) : undefined
+      const sliding = slides.find((m) => m[1] === sq)
+      const slideFrom = sliding ? squareCoords(sliding[0]) : null
+      const offset = slideFrom ? ({ '--dx': col(slideFrom.file) - c, '--dy': row(slideFrom.rank) - r } as CSSProperties) : undefined
       const label = piece ? `${sq}, ${t(piece.color === 'w' ? 'common.white' : 'common.black')} ${pieceName(piece.letter)}` : sq
       squares.push(
         <button
@@ -459,8 +464,9 @@ export const VariantBoard = memo(function VariantBoard({
           className="vboard"
           style={{ gridTemplateColumns: `repeat(${width}, 1fr)` }}
           onKeyDown={keyDown}
-          // the press that opens the promotion picker must not take the focus the picker has just taken
-          onMouseDown={asking ? (e) => e.preventDefault() : undefined}
+          // a press with the mouse or a finger must not leave a square focused (the arrow keys would then walk the
+          // squares instead of stepping through the moves); it also keeps the focus the promotion picker has just taken
+          onMouseDown={(e) => e.preventDefault()}
           onPointerDown={down}
           onPointerMove={dragMove}
           onPointerUp={up}
