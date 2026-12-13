@@ -1,201 +1,19 @@
 {
   "lessons": {
-    "french-1": {
-      "title": "Francese: solida ma soffocante",
-      "intro": "La Francese costruisce un muro centrale solido, poi attacca la base della catena del Bianco. Impara il muro, le spinte liberatorie e il prezzo che il Nero paga: il famoso alfiere cattivo.",
-      "steps": [
-        "…e6 sembra tranquilla, ma è un mattone di costruzione: il pedone e protegge d5 prima che il Nero ci metta un pedone. Accetti meno spazio ora in cambio di un centro che non crolla.",
-        "Perché sostenere …d5 con il pedone e invece di copiare …e5?",
-        "La variante di Avanzata. Il pedone e5 del Bianco è una lancia nella tua posizione, ma ogni catena di pedoni ha una base. Qui d4 alimenta e5 — attacca d4 e la lancia comincia a morire di fame.",
-        "Il Bianco ha conquistato spazio. Colpisci subito la base della catena.",
-        "La pressione arriva a strati: …c5 attacca il pedone, …Nc6 lo attacca di nuovo, e …Qb6 aggiunge la donna puntando anche b2. Ecco perché il Bianco di solito spende un tempo a difendere d4.",
-        "Perché attaccare d4 prima di preoccuparsi del pedone e5 stesso?",
-        "Il costo della Francese è l'alfiere in c8. I tuoi pedoni in e6 e d5 gli bloccano la diagonale. Se resta dietro la catena per sempre, il Nero gioca praticamente senza un pezzo.",
-        "Qual è l'atteggiamento corretto verso l'alfiere francese «cattivo»?",
-        "Ricostruisci la pressione contro l’Avanzata dalla prima mossa, senza frecce.",
-        "Il Bianco ha appena difeso il centro con Cf3. Aggiungi la donna alla pressione prima di continuare lo sviluppo."
-      ],
-      "why": {
-        "1": "La Francese è una difesa a mattoni: prima sostieni, poi occupi. È solida, ma la diagonale c8-h3 si chiude, quindi il contrattacco deve partire in fretta.",
-        "3": "…c5! attacca d4, il pedone che alimenta e5. Se la base sparisce o diventa debole, il vantaggio di spazio del Bianco si trasforma in un bersaglio.",
-        "5": "Attacca il fondo della catena di pedoni, non solo la testa. Il pedone e5 è forte perché d4 lo protegge; mina le fondamenta e tutta la struttura trema.",
-        "7": "Un pezzo cattivo ha bisogno di un piano di riparazione. Nella Francese significa cambio dell'alfiere, …b6 e …Bb7, o la lunga manovra …Bd7-e8-g6. I pezzi passivi perdono posizioni altrimenti pari.",
-        "9": "…Db6! attacca d4 e b2 insieme. La donna non sta passeggiando: si unisce a un assedio concreto della base della catena."
-      },
-      "options": {
-        "1": [
-          "Il Nero mantiene una presenza centrale preparando il contrattacco invece di copiare il Bianco",
-          "…e6 apre soprattutto la diagonale dell’alfiere f8, più importante di qualsiasi lotta al centro",
-          "Il Nero vuole tenere chiusa la colonna e così il Bianco non potrà mai attaccare sul lato di re"
-        ],
-        "5": [
-          "d4 è la base; togli il sostegno ed e5 diventa debole o troppo esteso",
-          "Colpire prima e5 con …f6 è meglio, perché la testa è l’anello più debole",
-          "Attaccare d4 serve soprattutto ad aprire più avanti la colonna c alle torri nere"
-        ],
-        "7": [
-          "Cambialo, portalo fuori dalla catena o reindirizzalo — mai accettarlo come spettatore permanente",
-          "Tenerlo in c8 dietro i pedoni, perché difende e6 e le case chiare vicino al re",
-          "Liberarlo subito con un …f6 precoce, anche se lascia e6 debole e il re esposto"
-        ]
-      },
-      "notes": {
-        "8": {
-          "1": "Prepara prima …d5; il pedone e è la tua guardia centrale.",
-          "3": "Occupa il centro mentre e6 lo mantiene protetto.",
-          "5": "Attacca subito d4 — la base della catena bianca.",
-          "7": "Aggiungi un secondo attaccante su d4 mentre sviluppi.",
-          "9": "La donna si unisce alla pressione su d4 e guarda anche b2."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …e6 prepara …d5 per contestarlo subito.",
-          "2": "Il bianco costruisce il centro ideale di due pedoni — e tutta la Francese esiste per attaccarlo; il tuo …d5 colpisce e4 subito.",
-          "4": "Il bianco prende spazio e soffoca — ma la base della catena in d4 è esposta; il tuo …c5 colpisce quella base subito.",
-          "6": "Il bianco rinforza d4 — ma è lento e ruba la casa migliore del cavallo; il tuo …Cc6 sviluppa direttamente su d4.",
-          "8": "Il bianco sviluppa, difendendo ancora d4 — solido ma passivo; il tuo …Db6 si accumula su d4 e punta b2."
-        }
-      }
-    },
-    "french-2": {
-      "title": "Francese: pressione e riparazione",
-      "intro": "La Francese non è difesa passiva. Impara la manovra del cavallo che strangola d4, la seconda spinta …f6, e come le strutture Winawer e di Cambio trasformano la lotta.",
-      "steps": [
-        "Il cavallo in h6 non è perso sul bordo. Sta viaggiando verso f5, dove si unisce all'attacco su d4 e blocca lo spazio centrale del Bianco. I pezzi della Francese lavorano in squadra.",
-        "Manda il cavallo sul bordo al suo vero posto di lavoro.",
-        "Perché il Nero può accettare Bxh6 con raddoppio dei pedoni h in alcune posizioni della Francese?",
-        "La base è sotto pressione. Ora scardina la punta della catena.",
-        "La rottura della catena francese è un piano a due punte: …c5 sega la base d4, poi …f6 attacca la testa e5. Usale entrambe solo quando i tuoi pezzi sono pronti — l'allentamento colpisce da entrambe le parti.",
-        "Nella Winawer, perché il Nero cambia l'alfiere in c3?",
-        "La Winawer è un campo di battaglia diviso. Il Bianco attacca g7 e il lato di re; il Nero attacca c3, le case della colonna c e il centro. Il tuo piano è contropressione, non conteggio passivo dei pedoni.",
-        "Nella Francese di Cambio i pedoni si rispecchiano, ma i piani non devono farlo. Sviluppa attivamente, scegli l'ala opposta per il tuo re, o usa la pressione dei pezzi — mai rispecchiare per sempre.",
-        "Ricostruisci la pressione contro l’Avanzata finché il cavallo è pronto a lasciare h6.",
-        "Il Bianco ha appena arroccato. Manda il cavallo dal bordo alla casa da cui strangola d4."
-      ],
-      "why": {
-        "1": "…Nf5! aggiunge un terzo attaccante su d4 e punta e3 e h4. Il cavallo non decorava h6 — stava usando una scala.",
-        "2": "I pedoni doppiati sono un costo, non un disastro automatico. Se il Bianco spende un alfiere e due tempi mentre la tua pressione e le linee aperte crescono, il cambio può favorire il Nero.",
-        "3": "…f6! attacca e5 direttamente. Anche se il Bianco cattura, i pezzi soffocati del Nero prendono aria, la colonna f si apre, e il fiero vantaggio di spazio comincia a evaporare.",
-        "5": "La Winawer è uno scambio: i Neri cedono la coppia degli alfieri e spesso lasciano g7 scoperto, mentre i Bianchi restano con pedoni c raddoppiati, buchi sulle case scure e nessun cavallo che controlli e4 o d5.",
-        "9": "…Cf5! è la destinazione di tutta la rotta. Da f5 il cavallo attacca d4, si coordina con …Db6 e trasforma lo spazio in pressione."
-      },
-      "options": {
-        "2": [
-          "Il Bianco spende tempo e cede l'alfiere di case scure, mentre la colonna g aperta e la pressione sulle case scure possono compensare",
-          "Il cavallo in h6 era comunque mal piazzato, quindi cederlo per un alfiere è puro guadagno a prescindere dalla struttura",
-          "I pedoni h doppiati controllano g5 e g6, e questo da solo basta a fermare per sempre ogni attacco bianco sul lato di re"
-        ],
-        "5": [
-          "Raddoppia i pedoni c del Bianco e crea bersagli fissi, mentre i pezzi rimanenti attaccano le case scure",
-          "Risparmia tempo, perché l’alfiere in b4 era attaccato da a3 e ogni ritirata perderebbe semplicemente tempi",
-          "In cambio dà al Nero la coppia degli alfieri, così le case chiare attorno al re bianco si indeboliscono"
-        ]
-      },
-      "notes": {
-        "8": {
-          "1": "Prepara prima …d5; il pedone e è la tua guardia centrale.",
-          "3": "Occupa il centro mentre e6 lo mantiene protetto.",
-          "5": "Attacca subito d4 — la base della catena bianca.",
-          "7": "Aggiungi un secondo attaccante su d4 mentre sviluppi.",
-          "9": "La donna si unisce alla pressione su d4 e guarda anche b2.",
-          "11": "Scambia la base quando questo allenta il centro bianco.",
-          "13": "Il bordo è solo una scala: il cavallo va verso f5."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …e6 prepara …d5 per contestarlo subito.",
-          "2": "Il bianco costruisce il centro ideale di due pedoni — e tutta la Francese esiste per attaccarlo; il tuo …d5 colpisce e4 subito.",
-          "4": "Il bianco prende spazio e soffoca — ma la base della catena in d4 è esposta; il tuo …c5 colpisce quella base subito.",
-          "6": "Il bianco rinforza d4 — ma è lento e ruba la casa migliore del cavallo; il tuo …Cc6 sviluppa direttamente su d4.",
-          "8": "Il bianco sviluppa, difendendo ancora d4 — solido ma passivo; il tuo …Db6 si accumula su d4 e punta b2.",
-          "10": "Il bianco sviluppa modestamente, verso l’arrocco — niente di aggressivo; il tuo …cxd4 allenta il centro mentre è lento.",
-          "12": "Il bianco ricattura, mantenendo un pedone centrale — ma d4 ora è isolato e debole; il tuo …Ch6 si instrada a f5 dal bordo.",
-          "14": "Il bianco arrocca al sicuro — senza creare minacce; il tuo …Cf5 atterra con pressione massima su d4."
-        }
-      }
-    },
-    "french-3": {
-      "title": "Trappole e tattiche della Francese",
-      "intro": "Le tattiche della Francese puniscono chi afferra pedoni, attacca il re troppo presto o lascia pezzi in presa dentro la tensione della catena. Calcola prima; poi il muro solido morde.",
-      "steps": [
-        "Le trappole della Francese nascono dalla stessa tensione che crei tu. Il centro del Bianco sembra forte, ma ogni difensore ha un compito. Quando un pezzo dimentica il suo compito, la catena crolla.",
-        "Il Nero è pronto e l'alfiere di case scure non può salvare d4. Vinci il pedone centrale.",
-        "I due cavalli centrali del Bianco sono in presa. Usa la donna con tempo, poi colpiscili entrambi.",
-        "La donna del Bianco sta per saccheggiare g7 mentre il re resta al centro. Punisci l'avidità.",
-        "Il cavallo del Bianco si è avventurato in profondità nella tua posizione. Infliggi il matto creato dall'inchiodatura.",
-        "Questo è il pericolo del sacrificio greco. L'alfiere in d3 vede già h7; se il Bianco aggiunge Qh5 e Ng5, Bxh7+ può squarciare il tuo re. Non lasciare mai che quella batteria si costruisca gratis.",
-        "Costruisci la barriera prima che parta l'attacco sul lato di re del Bianco.",
-        "Qual è il filo conduttore delle trappole della Francese?",
-        "Ricostruisci la Winawer finché l’alfiere bianco arriva in d3 e il regalo greco si avvicina.",
-        "Costruisci la barriera, poi riprendi attivamente se il Bianco accetta il pedone."
-      ],
-      "why": {
-        "1": "Nxd4! funziona perché …Bd7 impedisce il trucco Bb5+. Se il Bianco ricattura, Qxd4 lascia il Nero con un pedone pulito in più — la ricompensa per aver prima messo pressione sulla base.",
-        "2": "Qa5+ costringe l'alfiere a ritirarsi, poi Qe5! attacca entrambi i cavalli. Il centro del Bianco sembrava grande, ma era fatto di pezzi senza abbastanza difensori.",
-        "3": "Nxd4! vince il pedone e porta il cavallo in c2 con scacco. Mentre la donna del Bianco mangia g7, Qd3 è matto perché il re non è mai fuggito dal centro.",
-        "4": "Bb4 è matto. Il Bianco ha afferrato pedoni e pezzi con i cavalli mentre il re restava non sviluppato; lo scacco dell'alfiere non può essere parato né respinto.",
-        "6": "…f5! blocca la strada dell'alfiere verso h7 e attacca e5. Anche dopo l'en passant, il Nero apre linee per i pezzi soffocati e mantiene copertura sufficiente intorno al re.",
-        "7": "Il muro francese non è passivo. Crea tensione; quando il Bianco spende tempi ad afferrare, la tua pressione su d4, e5, c3 e h7 diventa improvvisamente tattica.",
-        "9": "…f5! blocca h7 e sfida e5. Dopo exf6, …Txf6 attiva la torre e tiene il re coperto: la difesa pratica completa, non solo la prima mossa."
-      },
-      "options": {
-        "7": [
-          "Il Bianco afferra o attacca prima dello sviluppo, e la tensione della catena si trasforma in pezzi in presa e linee aperte",
-          "Il Nero vince tenendo fermi tutti i pedoni e aspettando, perché il vantaggio di spazio bianco crolla da solo",
-          "Tutte le trappole si basano sull’alfiere campochiaro nero che esce presto sulla grande diagonale"
-        ]
-      },
-      "notes": {
-        "8": {
-          "1": "Prepara prima …d5; il pedone e è la tua guardia centrale.",
-          "3": "Occupa il centro mentre e6 lo mantiene protetto.",
-          "5": "Inchioda il cavallo e aumenta la pressione su e4.",
-          "7": "Colpisci la base della catena prima che il Bianco consolidi la presa di spazio.",
-          "9": "Raddoppia i pedoni c e rimuovi un difensore centrale; l’alfiere ha fatto il suo lavoro.",
-          "11": "Sviluppa il cavallo senza bloccare la pressione sul lato di donna.",
-          "13": "Arrocca nel patto Winawer: g7 è il prezzo del controgioco."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …e6 prepara …d5 per contestarlo subito.",
-          "2": "Il bianco costruisce il centro ideale di due pedoni — e tutta la Francese esiste per attaccarlo; il tuo …d5 colpisce e4 subito.",
-          "4": "Il bianco difende e4 con il cavallo — ma può essere inchiodato; il tuo …Ab4 lo inchioda e moltiplica la pressione su e4.",
-          "6": "Il bianco prende spazio e soffoca — ma la base della catena in d4 è esposta; il tuo …c5 colpisce quella base subito.",
-          "8": "Il bianco spende un tempo per interrogare l’alfiere — ma vince la coppia degli alfieri se cambi; il tuo …Axc3+ raddoppia i pedoni c di proposito.",
-          "10": "Il bianco ricattura verso il centro, accettando i pedoni doppi per la coppia degli alfieri — il tuo …Ce7 sviluppa senza bloccare nulla.",
-          "12": "Il bianco attacca g7 e inizia l’assalto diretto — donna esposta e fuori gioco; il tuo …O-O difende g7 con il re e lo sfida a continuare.",
-          "14": "Il bianco piazza l’alfiere sulla diagonale di h7 — il sacrificio del dono greco incombe; funziona solo se sbatti le palpebre, ecco perché conta il muro …f5."
-        }
-      }
-    },
     "french-setup": {
       "title": "Costruisci la Francese dalla prima mossa",
       "intro": "Costruirai la difesa Francese con le tue mani: prima guidato, poi a memoria, poi contro i cinque tentativi bianchi che incontrerai davvero.",
       "steps": [
-        "Questa è la lotta francese: …e6 e …d5 formano il muro, poi …c5 attacca la sua base. Contro Cc3 l’inchiodatura diventa pedoni raddoppiati e controgioco sulle case scure. Costruiscila ora.",
-        "Contro la linea principale con Cc3, segui le frecce fino al patto Winawer.",
+        "Questa è la lotta francese, …e6 e …d5 formano il muro.",
+        "Contro la linea principale con Cc3.",
         "Ora ricostruisci la struttura Winawer a memoria.",
-        "Perché …c5 deve arrivare subito dopo che il Bianco avanza e5?",
-        "Il Bianco sceglie la Tarrasch. Segui le frecce: sfida, riprendi, pezzi attivi.",
+        "Il Bianco sceglie la Tarrasch.",
         "La struttura contro la Tarrasch, a memoria.",
-        "Il Bianco prende spazio con l’Avanzata. A memoria: attacca d4 e porta il cavallo in f5.",
+        "Il Bianco prende spazio con l’Avanzata.",
         "Il Bianco scambia. A memoria: la simmetria non significa passività.",
-        "Il Bianco prova la Winawer con Ce2. A memoria: prendi e4, raddoppia i pedoni c e sviluppa.",
-        "Hai costruito la Francese in cinque modi. …e6 e …d5 sono il muro; …c5 è la leva. Contro Cc3 inchiodi sia dopo e5 sia dopo Ce2, contro Cd2 sfidi, contro e5 pressioni d4 e contro gli scambi sviluppi attivamente."
+        "Il Bianco prova la Winawer con Ce2.",
+        "Hai costruito la Francese in cinque modi."
       ],
-      "why": {
-        "3": "Una catena di pedoni è forte quanto la sua base. Colpisci d4 prima che c3, Cc3 e Dd2 la rendano comoda; lo sviluppo lento lascia al Bianco spazio gratis."
-      },
-      "options": {
-        "3": [
-          "Attacca d4, la base che nutre il pedone e5",
-          "Mira alla testa in e5, che è l’anello più debole della catena",
-          "Guadagna spazio sul lato di donna prima che il Bianco giochi c4"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Prepara prima …d5; il pedone e è la tua guardia centrale.",
@@ -215,6 +33,17 @@
           "11": "Sviluppa il cavallo senza bloccare la pressione sul lato di donna.",
           "13": "Arrocca nel patto Winawer: g7 è il prezzo del controgioco."
         },
+        "3": {
+          "1": "Prepara prima …d5; il pedone e è la tua guardia centrale.",
+          "3": "Occupa il centro mentre e6 lo mantiene protetto.",
+          "5": "Sfida subito il centro; il cavallo Tarrasch non difende e4.",
+          "7": "Sviluppa con pressione su d4 invece di difendere passivamente.",
+          "9": "Riprendi con il pedone e mantieni una presenza centrale sana.",
+          "11": "Sviluppa l’alfiere attivamente e mantieni c5 flessibile.",
+          "13": "Riprendi verso il centro; i tuoi pezzi diventano attivi, non avidi.",
+          "15": "Usa la rotta flessibile del cavallo; f5 e g6 sono case utili.",
+          "17": "Indietreggia quando sei attaccato e tieni l’alfiere puntato al centro."
+        },
         "4": {
           "1": "Prepara prima …d5; il pedone e è la tua guardia centrale.",
           "3": "Occupa il centro mentre e6 lo mantiene protetto.",
@@ -229,17 +58,6 @@
         "5": {
           "1": "Prepara prima …d5; il pedone e è la tua guardia centrale.",
           "3": "Occupa il centro mentre e6 lo mantiene protetto.",
-          "5": "Sfida subito il centro; il cavallo Tarrasch non difende e4.",
-          "7": "Sviluppa con pressione su d4 invece di difendere passivamente.",
-          "9": "Riprendi con il pedone e mantieni una presenza centrale sana.",
-          "11": "Sviluppa l’alfiere attivamente e mantieni c5 flessibile.",
-          "13": "Riprendi verso il centro; i tuoi pezzi diventano attivi, non avidi.",
-          "15": "Usa la rotta flessibile del cavallo; f5 e g6 sono case utili.",
-          "17": "Indietreggia quando sei attaccato e tieni l’alfiere puntato al centro."
-        },
-        "6": {
-          "1": "Prepara prima …d5; il pedone e è la tua guardia centrale.",
-          "3": "Occupa il centro mentre e6 lo mantiene protetto.",
           "5": "Attacca subito d4 — la base della catena bianca.",
           "7": "Aggiungi un secondo attaccante su d4 mentre sviluppi.",
           "9": "La donna si unisce alla pressione su d4 e guarda anche b2.",
@@ -247,7 +65,7 @@
           "13": "Il bordo è solo una scala: il cavallo va verso f5.",
           "15": "Arriva in f5 e aggiungi ancora più pressione su d4."
         },
-        "7": {
+        "6": {
           "1": "Prepara prima …d5; il pedone e è la tua guardia centrale.",
           "3": "Occupa il centro mentre e6 lo mantiene protetto.",
           "5": "Riprendi con il pedone e mantieni la simmetria senza passività.",
@@ -256,7 +74,7 @@
           "11": "Usa la rotta flessibile del cavallo e mantieni vive le idee di f5.",
           "13": "Arrocca, poi rompi la simmetria con pressione dei pezzi."
         },
-        "8": {
+        "7": {
           "1": "Prepara prima …d5; il pedone e è la tua guardia centrale.",
           "3": "Occupa il centro anche quando il Bianco rimanda d4.",
           "5": "Riprendi con il pedone e mantieni una presenza centrale solida.",
@@ -269,70 +87,124 @@
         "1": {
           "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …e6 prepara …d5 per contestarlo subito.",
           "2": "Il bianco costruisce il centro ideale di due pedoni — e tutta la Francese esiste per attaccarlo; il tuo …d5 colpisce e4 subito.",
-          "4": "Il bianco difende e4 con il cavallo — ma può essere inchiodato; il tuo …Ab4 lo inchioda e moltiplica la pressione su e4.",
+          "4": "Il bianco difende e4 con il cavallo, ma può essere inchiodato.",
           "6": "Il bianco prende spazio e soffoca — ma la base della catena in d4 è esposta; il tuo …c5 colpisce quella base subito.",
-          "8": "Il bianco spende un tempo per interrogare l’alfiere — ma vince la coppia degli alfieri se cambi; il tuo …Axc3+ raddoppia i pedoni c di proposito.",
+          "8": "Il bianco spende un tempo per interrogare l’alfiere, ma vince la coppia degli alfieri se cambi.",
           "10": "Il bianco ricattura verso il centro, accettando i pedoni doppi per la coppia degli alfieri — il tuo …Ce7 sviluppa senza bloccare nulla.",
-          "12": "Il bianco attacca g7 e inizia l’assalto diretto — donna esposta e fuori gioco; il tuo …O-O difende g7 con il re e lo sfida a continuare."
+          "12": "Il bianco attacca g7 e inizia l’assalto diretto, donna esposta e fuori gioco."
         },
         "2": {
           "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …e6 prepara …d5 per contestarlo subito.",
           "2": "Il bianco costruisce il centro ideale di due pedoni — e tutta la Francese esiste per attaccarlo; il tuo …d5 colpisce e4 subito.",
-          "4": "Il bianco difende e4 con il cavallo — ma può essere inchiodato; il tuo …Ab4 lo inchioda e moltiplica la pressione su e4.",
+          "4": "Il bianco difende e4 con il cavallo, ma può essere inchiodato.",
           "6": "Il bianco prende spazio e soffoca — ma la base della catena in d4 è esposta; il tuo …c5 colpisce quella base subito.",
-          "8": "Il bianco spende un tempo per interrogare l’alfiere — ma vince la coppia degli alfieri se cambi; il tuo …Axc3+ raddoppia i pedoni c di proposito.",
+          "8": "Il bianco spende un tempo per interrogare l’alfiere, ma vince la coppia degli alfieri se cambi.",
           "10": "Il bianco ricattura verso il centro, accettando i pedoni doppi per la coppia degli alfieri — il tuo …Ce7 sviluppa senza bloccare nulla.",
-          "12": "Il bianco attacca g7 e inizia l’assalto diretto — donna esposta e fuori gioco; il tuo …O-O difende g7 con il re e lo sfida a continuare."
+          "12": "Il bianco attacca g7 e inizia l’assalto diretto, donna esposta e fuori gioco."
+        },
+        "3": {
+          "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …e6 prepara …d5 per contestarlo subito.",
+          "2": "Il bianco costruisce il centro ideale di due pedoni — e tutta la Francese esiste per attaccarlo; il tuo …d5 colpisce e4 subito.",
+          "4": "Il bianco difende e4 senza bloccare il pedone c, ma il cavallo è passivo in d2.",
+          "6": "Il bianco sviluppa e rinforza le idee di e5 — ancora nessuna pressione su di te; il tuo …Cc6 sviluppa con pressione su d4.",
+          "8": "Il bianco cambia, puntando sull’attività dei pezzi — ma libera anche il tuo gioco; il tuo …exd5 ricattura con un centro sano.",
+          "10": "Il bianco inchioda il cavallo e preme il centro, un tempo speso in un’inchiiodatura che puoi ignorare.",
+          "12": "Il bianco rilascia i pedoni centrali, aprendo linee — rinuncia all’influenza del pedone d; il tuo …Axc5 sviluppa con tempo.",
+          "14": "Il bianco arrocca, fidandosi dell’attività — nessuna minaccia concreta; il tuo …Cge7 usa la strada flessibile verso f5 e g6.",
+          "16": "Il bianco caccia l’alfiere e punta le case deboli, tempo speso per poco, il tuo …Ad6 arretra."
         },
         "4": {
           "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …e6 prepara …d5 per contestarlo subito.",
           "2": "Il bianco costruisce il centro ideale di due pedoni — e tutta la Francese esiste per attaccarlo; il tuo …d5 colpisce e4 subito.",
-          "4": "Il bianco difende e4 senza bloccare il pedone c — ma il cavallo è passivo in d2; il tuo …c5 sfida il centro subito.",
+          "4": "Il bianco difende e4 senza bloccare il pedone c, ma il cavallo è passivo in d2.",
           "6": "Il bianco sviluppa e rinforza le idee di e5 — ancora nessuna pressione su di te; il tuo …Cc6 sviluppa con pressione su d4.",
           "8": "Il bianco cambia, puntando sull’attività dei pezzi — ma libera anche il tuo gioco; il tuo …exd5 ricattura con un centro sano.",
-          "10": "Il bianco inchioda il cavallo e preme il centro — un tempo speso in un’inchiiodatura che puoi ignorare; il tuo …Ad6 sviluppa attivamente.",
+          "10": "Il bianco inchioda il cavallo e preme il centro, un tempo speso in un’inchiiodatura che puoi ignorare.",
           "12": "Il bianco rilascia i pedoni centrali, aprendo linee — rinuncia all’influenza del pedone d; il tuo …Axc5 sviluppa con tempo.",
           "14": "Il bianco arrocca, fidandosi dell’attività — nessuna minaccia concreta; il tuo …Cge7 usa la strada flessibile verso f5 e g6.",
-          "16": "Il bianco caccia l’alfiere e punta le case deboli — tempo speso per poco; il tuo …Ad6 arretra, sempre puntando il centro."
+          "16": "Il bianco caccia l’alfiere e punta le case deboli, tempo speso per poco, il tuo …Ad6 arretra."
         },
         "5": {
-          "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …e6 prepara …d5 per contestarlo subito.",
-          "2": "Il bianco costruisce il centro ideale di due pedoni — e tutta la Francese esiste per attaccarlo; il tuo …d5 colpisce e4 subito.",
-          "4": "Il bianco difende e4 senza bloccare il pedone c — ma il cavallo è passivo in d2; il tuo …c5 sfida il centro subito.",
-          "6": "Il bianco sviluppa e rinforza le idee di e5 — ancora nessuna pressione su di te; il tuo …Cc6 sviluppa con pressione su d4.",
-          "8": "Il bianco cambia, puntando sull’attività dei pezzi — ma libera anche il tuo gioco; il tuo …exd5 ricattura con un centro sano.",
-          "10": "Il bianco inchioda il cavallo e preme il centro — un tempo speso in un’inchiiodatura che puoi ignorare; il tuo …Ad6 sviluppa attivamente.",
-          "12": "Il bianco rilascia i pedoni centrali, aprendo linee — rinuncia all’influenza del pedone d; il tuo …Axc5 sviluppa con tempo.",
-          "14": "Il bianco arrocca, fidandosi dell’attività — nessuna minaccia concreta; il tuo …Cge7 usa la strada flessibile verso f5 e g6.",
-          "16": "Il bianco caccia l’alfiere e punta le case deboli — tempo speso per poco; il tuo …Ad6 arretra, sempre puntando il centro."
-        },
-        "6": {
           "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …e6 prepara …d5 per contestarlo subito.",
           "2": "Il bianco costruisce il centro ideale di due pedoni — e tutta la Francese esiste per attaccarlo; il tuo …d5 colpisce e4 subito.",
           "4": "Il bianco prende spazio e soffoca — ma la base della catena in d4 è esposta; il tuo …c5 colpisce quella base subito.",
           "6": "Il bianco rinforza d4 — ma è lento e ruba la casa migliore del cavallo; il tuo …Cc6 sviluppa direttamente su d4.",
           "8": "Il bianco sviluppa, difendendo ancora d4 — solido ma passivo; il tuo …Db6 si accumula su d4 e punta b2.",
           "10": "Il bianco sviluppa modestamente, verso l’arrocco — niente di aggressivo; il tuo …cxd4 allenta il centro mentre è lento.",
-          "12": "Il bianco ricattura, mantenendo un pedone centrale — ma d4 ora è isolato e debole; il tuo …Ch6 si instrada a f5 dal bordo.",
+          "12": "Il bianco ricattura, mantenendo un pedone centrale, ma d4 ora è isolato e debole.",
           "14": "Il bianco arrocca al sicuro — senza creare minacce; il tuo …Cf5 atterra con pressione massima su d4."
         },
-        "7": {
+        "6": {
           "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …e6 prepara …d5 per contestarlo subito.",
           "2": "Il bianco costruisce il centro ideale di due pedoni — e tutta la Francese esiste per attaccarlo; il tuo …d5 colpisce e4 subito.",
-          "4": "Il bianco cambia tutto il centro per una partita tranquilla — libera per sempre il tuo alfiere di case chiare; il tuo …exd5 mantiene la simmetria senza passività.",
+          "4": "Il bianco cambia tutto il centro per una partita tranquilla, libera per sempre il tuo alfiere di case chiare.",
           "6": "Il bianco sviluppa in calma — nessuna pressione; il tuo …Cc6 sviluppa verso il centro, rifiutando di copiare per sempre.",
           "8": "Il bianco piazza l’alfiere verso h7 — ambizione a lenta combustione; il tuo …Ad6 risponde attivamente, sfidando la stessa diagonale.",
           "10": "Il bianco arrocca, niente di forzato nella simmetria — il tuo …Cge7 mantiene la strada flessibile e le idee di f5 vive.",
           "12": "Il bianco solidifica d4 per un mediogioco tranquillo — senza ambizione; il tuo …O-O arrocca, poi rompe la simmetria con pressione di pezzi."
         },
-        "8": {
+        "7": {
           "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …e6 prepara …d5 per contestarlo subito.",
           "2": "Il bianco costruisce il centro ideale di due pedoni — e tutta la Francese esiste per attaccarlo; il tuo …d5 colpisce e4 subito.",
-          "4": "Il bianco difende e4 con il cavallo — ma può essere inchiodato; il tuo …Ab4 lo inchioda e moltiplica la pressione su e4.",
-          "6": "Il bianco schiva l’inchiiodatura, mantenendo i pedoni intatti — ma e4 non è più ben difeso; il tuo …dxe4 lo rimuove prima che si districhi.",
+          "4": "Il bianco difende e4 con il cavallo, ma può essere inchiodato.",
+          "6": "Il bianco schiva l’inchiiodatura, mantenendo i pedoni intatti, ma e4 non è più ben difeso.",
           "8": "Il bianco spende un tempo per interrogare l’alfiere — ma i pedoni c raddoppieranno; il tuo …Axc3+ rimuove un difensore centrale.",
           "10": "Il bianco ricattura attivamente, cavallo di nuovo in gioco — ma la struttura è segnata per sempre; il tuo …Cc6 sviluppa, struttura prima degli alfieri."
         }
+      }
+    },
+    "french-1": {
+      "title": "Francese: solida ma soffocante",
+      "intro": "La Francese costruisce un muro centrale solido, poi attacca la base della catena del Bianco. Impara il muro, le spinte liberatorie e il prezzo che il Nero paga: il famoso alfiere cattivo.",
+      "steps": [
+        "…e6 sembra tranquilla, ma è un mattone di costruzione.",
+        "La variante di Avanzata.",
+        "Colpisci subito la base della catena.",
+        "Aggiungi la donna alla pressione prima di continuare lo sviluppo.",
+        "…Db6! attacca d4 e b2 insieme."
+      ],
+      "why": {
+        "2": "…c5! attacca d4, il pedone che alimenta e5. Se la base sparisce o diventa debole, il vantaggio di spazio del Bianco si trasforma in un bersaglio.",
+        "3": "…Db6! attacca d4 e b2 insieme. La donna non sta passeggiando: si unisce a un assedio concreto della base della catena."
+      }
+    },
+    "french-2": {
+      "title": "Francese: pressione e riparazione",
+      "intro": "La Francese non è difesa passiva. Impara la manovra del cavallo che strangola d4, la seconda spinta …f6, e come le strutture Winawer e di Cambio trasformano la lotta.",
+      "steps": [
+        "Il cavallo in h6 non è perso sul bordo.",
+        "Manda il cavallo sul bordo al suo vero posto di lavoro.",
+        "Ora scardina la punta della catena.",
+        "Manda il cavallo dal bordo alla casa da cui strangola.",
+        "…Cf5! è la destinazione di tutta la rotta."
+      ],
+      "why": {
+        "1": "…Nf5! aggiunge un terzo attaccante su d4 e punta e3 e h4. Il cavallo non decorava h6 — stava usando una scala.",
+        "2": "…f6! attacca e5 direttamente. Anche se il Bianco cattura, i pezzi soffocati del Nero prendono aria, la colonna f si apre, e il fiero vantaggio di spazio comincia a evaporare.",
+        "3": "…Cf5! è la destinazione di tutta la rotta. Da f5 il cavallo attacca d4, si coordina con …Db6 e trasforma lo spazio in pressione."
+      }
+    },
+    "french-3": {
+      "title": "Trappole e tattiche della Francese",
+      "intro": "Le tattiche della Francese puniscono chi afferra pedoni, attacca il re troppo presto o lascia pezzi in presa dentro la tensione della catena. Calcola prima; poi il muro solido morde.",
+      "steps": [
+        "Le trappole della Francese nascono dalla stessa tensione che crei tu.",
+        "Vinci il pedone centrale.",
+        "Usa la donna con tempo, poi colpiscili entrambi.",
+        "Punisci l'avidità.",
+        "Infliggi il matto creato dall'inchiodatura.",
+        "Questo è il pericolo del sacrificio greco.",
+        "Costruisci la barriera prima che parta l'attacco sul lato di re del Bianco.",
+        "Costruisci la barriera, poi riprendi attivamente se il Bianco accetta.",
+        "…f5! blocca h7 e sfida e5."
+      ],
+      "why": {
+        "1": "Nxd4! funziona perché …Bd7 impedisce il trucco Bb5+. Se il Bianco ricattura, Qxd4 lascia il Nero con un pedone pulito in più — la ricompensa per aver prima messo pressione sulla base.",
+        "2": "Qa5+ costringe l'alfiere a ritirarsi, poi Qe5! attacca entrambi i cavalli. Il centro del Bianco sembrava grande, ma era fatto di pezzi senza abbastanza difensori.",
+        "3": "Nxd4! vince il pedone e porta il cavallo in c2 con scacco. Mentre la donna del Bianco mangia g7, Qd3 è matto perché il re non è mai fuggito dal centro.",
+        "4": "Bb4 è matto. Il Bianco ha afferrato pedoni e pezzi con i cavalli mentre il re restava non sviluppato; lo scacco dell'alfiere non può essere parato né respinto.",
+        "6": "…f5! blocca la strada dell'alfiere verso h7 e attacca e5. Anche dopo l'en passant, il Nero apre linee per i pezzi soffocati e mantiene copertura sufficiente intorno al re.",
+        "7": "…f5! blocca h7 e sfida e5. Dopo exf6, …Txf6 attiva la torre e tiene il re coperto: la difesa pratica completa, non solo la prima mossa."
       }
     }
   },

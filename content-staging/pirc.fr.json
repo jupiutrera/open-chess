@@ -1,205 +1,19 @@
 {
   "lessons": {
-    "pirc-1": {
-      "title": "Le défi de la Pirc",
-      "intro": "La Pirc laisse les Blancs construire un large centre, puis l'attaque par la pression des pièces, …c5 ou …e5, et le contre-jeu à l'aile dame. L'espace n'est une force que s'il survit.",
-      "steps": [
-        "…d6 semble modeste, mais c'est un premier coup flexible. Vous n'occupez pas encore le centre ; vous observez quelle structure de pions les Blancs choisissent avant de lancer votre contre-attaque.",
-        "…Nf6 attaque e4 et force généralement Nc3. C'est une petite victoire : le cavalier bloque le pion c des Blancs, donc les structures les plus étouffantes de l'Est-indienne sont hors jeu. Puis …g6 complète le filet des cases noires.",
-        "Pourquoi ce répertoire choisit-il 2…Nf6 avant …g6 ?",
-        "C'est l'attaque autrichienne : la réponse la plus dangereuse des Blancs. Les pions en e4, d4 et f4 veulent e4-e5, une avalanche sur l'aile roi et l'étouffement. Vous devez frapper la chaîne maintenant, pas après le roque.",
-        "Yrjölä et Tella choisissent 5…c5. Ce coup attaque la base du centre autrichien alors que le roi blanc est encore central. La ligne est étroite, forcée et plus facile à contrôler que la jungle du …O-O principal.",
-        "Les Blancs ont mis leur fou en c4 comme si les Noirs n'avaient plus de punch. Faites exploser le centre.",
-        "Contre le jeu classique calme, …Bg4 et …Nc6 pressent d4 ; puis …e5 est le contre central. Vous ne cherchez jamais à tenir le centre indéfiniment — vous choisissez le moment de le briser.",
-        "Quand les Blancs jouent Be3 et Qd2, le fou c8 peut attendre. …c6 et …b5 préparent …b4, qui frappe le cavalier en c3, et lancent le contre-jeu à l’aile dame avant même le plan d’échange Bh6.",
-        "Quel est le marché central de la Pirc ?",
-        "Reconstruisez la Pirc Classique jusqu'au contrecoup …e5. Énoncez chaque raison en jouant.",
-        "Les Blancs sont calmement développés. Lancez la pression sur d4 avec votre fou."
-      ],
-      "why": {
-        "2": "L'ordre des coups compte. Après …Nf6, les Blancs doivent défendre e4, et Nc3 bloque c2-c4. Un …g6 rapide sans …Nf6 peut permettre c4, où les Blancs choisissent un avantage d'espace complètement différent.",
-        "5": "…b5 ! est le truc autrichien. …Nxe4 détruit le pion central, …Qa5+ attaque b5 avec échec, puis …Bxc3+ suivi de …Qxb5 achève la liquidation. Le matériel est égal, mais le large centre blanc a disparu.",
-        "8": "La Pirc est une ouverture de contre-attaque. Si les Blancs gardent leur large centre en bonne santé, ils sont mieux ; tout votre travail consiste à faire bouger ce centre, le fragiliser et en faire une cible avant qu'il ne vous écrase.",
-        "10": "…Bg4! cloue le cavalier en f3. Avec …Nc6, cela transforme le solide pion d4 des Blancs en la cible autour de laquelle toute la Pirc est construite."
-      },
-      "options": {
-        "2": [
-          "Il attaque e4 et attire Nc3, bloquant le pion c des Blancs",
-          "Il prépare …e5 tout de suite pour frapper le centre d’abord",
-          "Il écarte l’agressive attaque autrichienne avec f4"
-        ],
-        "8": [
-          "Les Noirs cèdent temporairement l'espace, puis attaquent le centre comme une cible",
-          "Les Noirs gardent une coquille solide et attendent que les Blancs se surétendent seuls",
-          "Les Noirs sacrifient tôt un pion central pour un développement rapide à l’aile roi"
-        ]
-      },
-      "notes": {
-        "9": {
-          "1": "Gardez le premier coup flexible. Vous contrerez le centre blanc une fois sa forme révélée.",
-          "3": "Attaquez e4 immédiatement et forcez les Blancs à le défendre avant de construire librement.",
-          "5": "Préparez le fianchetto ; votre fou pressurera les cases noires et le centre.",
-          "7": "Placez le fou sur la grande diagonale avant d'engager vos pions centraux.",
-          "9": "Roquez tôt dans la variante Classique ; un roi en sécurité vous permet de frapper le centre.",
-          "11": "Clouez le cavalier et augmentez la pression sur d4.",
-          "13": "Ajoutez un deuxième attaquant sur d4 ; le centre devient une cible, pas un monument.",
-          "15": "Contestez le centre maintenant que vos pièces sont développées. Voici le contrecoup de la Pirc."
-        }
-      },
-      "theirNotes": {
-        "9": {
-          "0": "Les Blancs prennent le centre et ouvrent des lignes pour leur développement, mais le pion peut être attaqué. Vous répondez …d6 et restez flexible.",
-          "2": "Les Blancs construisent un centre de deux pions et recherchent l'espace, mais ces deux pions sont des cibles fixes. Vous répondez …Nf6, en attaquant e4.",
-          "4": "Les Blancs défendent e4 et développent, mais bloquent le pion c tant que le cavalier y reste. Vous répondez …g6 et gardez le centre fluide.",
-          "6": "Les Blancs développent et protègent d4, mais engagent le cavalier avant de choisir une rupture de pions. Vous répondez …Bg7 et achevez le fianchetto.",
-          "8": "Les Blancs préparent un roque sûr et conservent des options flexibles, mais leur dispositif est lent. Vous roquez avant que la tension centrale n'explose.",
-          "10": "Les Blancs mettent le roi en sécurité et relient les tours, mais perdent un tempo sans gagner d'espace. Vous répondez …Bg4, en accentuant la pression sur d4.",
-          "12": "Les Blancs renforcent d4 et coordonnent leurs pièces, mais bloquent l'avance du pion e. Vous répondez …Nc6 et attaquez à nouveau d4.",
-          "14": "Les Blancs relient les tours et soutiennent les idées de Bh6, mais laissent d4 défendu de manière statique. Vous répondez …e5, le contre-coup central."
-        }
-      }
-    },
-    "pirc-2": {
-      "title": "Plans de contre-jeu",
-      "intro": "Apprenez les trois moteurs de la Pirc : le contre-coup …c5 contre l'Autrichienne, la poussée flexible …e5, et l'expansion …c6/…b5 à l'aile dame.",
-      "steps": [
-        "Après dxc5, ne panique pas pour le pion. …Qa5 l’attaque et le récupère, puis …Bg4 et …Nc6 se jettent sur d4. Les pièces noires s’activent pendant que les Blancs doivent encore défendre leur grand centre.",
-        "Les Blancs posent une question à votre fou. Donnez la réponse qui garde les cases noires vivantes.",
-        "Pourquoi les Noirs peuvent-ils échanger volontiers le fou en f3 ici ?",
-        "Si les Blancs se précipitent avec e5, le cavalier recule sans honte. Le pion avancé devient un point d'accroche : …c5 attaque d4, et …dxe5 ou …f6 peuvent faire disparaître toute la chaîne autrichienne.",
-        "Les Blancs ont chassé le cavalier et tout avancé. Trouvez le contre-coup qui maintient les Noirs en vie.",
-        "Le plan …c6/…b5 n’est pas une poussée d’aile au hasard. Il menace …b4, défiant le cavalier c3, gagne de l’espace pour …Nbd7 et …Qc7, et demande si le vrai objectif est le centre ou l’aile dame.",
-        "Pourquoi …b5 est-il opportun dans cette position ?",
-        "Quand les Blancs ferment avec d5, la partie change de forme. Désormais …c6, …f5 ou le contre-jeu …b5 à l'aile dame comptent plus que le pion lui-même. Un centre fermé vous laisse le temps de vous regrouper.",
-        "Le même cerveau 1…d6 fonctionne après 1.d4. Si les Blancs revendiquent le centre avec c4 et d4, …e5 est la question directe. Vous pouvez transposer vers un jeu indépendant de type anglaise plutôt qu'une défense passive.",
-        "Rejouez le contrecoup contre l'Autrichienne jusqu'à ce que chaque pièce noire rejoigne la pression sur d4.",
-        "Les Blancs ont capturé votre pion c. Récupérez-le avec l'activité plutôt que de paniquer."
-      ],
-      "why": {
-        "1": "…Bxf3 ! n'est pas abandonner le « bon » fou pour rien. Il enlève un défenseur de d4 et e5 avant que g4 ne le piège, puis les Noirs roquent avec la pression intacte. La Pirc est une question de contrôle, pas d'adoration des pièces.",
-        "2": "Le fou n'est pas mauvais, mais il est vulnérable à g4 et moins important que le cavalier qui maintient le centre blanc. Échangez la pièce dont les Blancs ont besoin, pas celle à laquelle vous êtes émotionnellement attaché.",
-        "4": "…c5 ! attaque d4 avant que les Blancs ne consolident e5. Les coups passifs laissent le pion e4 et l'espace blanc intacts ; cette frappe transforme le centre blanc en champ de bataille.",
-        "6": "…b5 menace b4 et éloigne le cavalier c3 de la défense d’e4. Le coup fonctionne parce que les Noirs restent flexibles : le roi n’est pas engagé et le fou de cases noires peut encore choisir son poste.",
-        "10": "…Qa5! attaque le pion c5 et garde la dame active. La Pirc rend souvent le matériel immédiatement en échange de la pression des pièces."
-      },
-      "options": {
-        "2": [
-          "Le cavalier était un défenseur clé du centre, et le fou n'avait pas de bonne retraite",
-          "Il force les Blancs à reprendre du pion g, ruinant la structure de l’aile roi",
-          "Le fou de cases blanches noir est une mauvaise pièce ici, donc tout échange améliore les Noirs"
-        ],
-        "6": [
-          "Il menace …b4 et chasse le défenseur d’e4 avant que les Blancs ne soient coordonnés",
-          "Il gagne de l’espace à l’aile dame et prépare le grand roque derrière les pions",
-          "Il prépare …Fb7 pour faire pression sur e4 le long de la grande diagonale blanche"
-        ]
-      },
-      "notes": {
-        "9": {
-          "1": "Gardez le premier coup flexible. Vous contrerez le centre blanc une fois sa forme révélée.",
-          "3": "Attaquez e4 immédiatement et forcez les Blancs à le défendre avant de construire librement.",
-          "5": "Préparez le fianchetto ; votre fou pressurera les cases noires et le centre.",
-          "7": "Placez le fou sur la grande diagonale avant d'engager vos pions centraux.",
-          "9": "Frappez la base de la chaîne de pions avant que f4–f5 et e4–e5 ne deviennent permanents.",
-          "11": "Attaquez c5 et clouez la reprise ; ne paniquez pas pour le pion.",
-          "13": "Récupérez le pion avec l'activité ; votre dame est centrale mais difficile à chasser.",
-          "15": "Clouez un autre défenseur du centre et continuez à poser des questions.",
-          "17": "Reculez avec intention : la dame reste active et maintient la pression centrale.",
-          "19": "Attaquez d4 à nouveau et finissez le développement ; l'activité est votre compensation."
-        }
-      },
-      "theirNotes": {
-        "9": {
-          "0": "Les Blancs prennent le centre et ouvrent des lignes pour leur développement, mais le pion peut être attaqué. Vous répondez …d6 et restez flexible.",
-          "2": "Les Blancs construisent un centre de deux pions et recherchent l'espace, mais ces deux pions sont des cibles fixes. Vous répondez …Nf6, en attaquant e4.",
-          "4": "Les Blancs défendent e4 et développent, mais bloquent le pion c tant que le cavalier y reste. Vous répondez …g6 et gardez le centre fluide.",
-          "6": "Les Blancs prennent un maximum d'espace et préparent e5, mais leur chaîne avancée devient une cible. Vous répondez …Bg7 et visez sa base.",
-          "8": "Les Blancs développent et soutiennent e5, mais laissent d4 dépendant des pièces. Vous répondez …c5 avant que la chaîne ne se consolide.",
-          "10": "Les Blancs relâchent la tension centrale et gagnent un pion temporaire, mais ouvrent des lignes vers le centre. Vous répondez …Qa5 et attaquez c5.",
-          "12": "Les Blancs développent activement et mettent le roi à l'abri, mais laissent le pion supplémentaire sans défense. Vous répondez …Qxc5 et le récupérez.",
-          "14": "Les Blancs surprotègent e4 et préparent le roque, mais rendent l'initiative. Vous répondez …Bg4 et clouez un autre défenseur.",
-          "16": "Les Blancs contestent le clouage et renforcent d4, mais offrent à ta dame une retraite utile. Tu réponds …Qa5 et maintiens la pression.",
-          "18": "Les Blancs retirent enfin le roi du centre, mais laissent d4 cloué par les pièces. Tu réponds …Nc6 et ajoutes le dernier attaquant."
-        }
-      }
-    },
-    "pirc-3": {
-      "title": "Brûlez le grand centre",
-      "intro": "Les tactiques de la Pirc punissent l'avidité et la surextension. Apprenez à reculer à temps, à frapper la base et à ramasser le matériel que les Blancs laissent derrière eux.",
-      "steps": [
-        "Le centre autrichien semble terrifiant, mais chaque pion avancé est aussi un point d'accroche. Une fois que les Noirs placent …c5, les Blancs doivent calculer chaque capture ; « plus d'espace » est devenu « plus de cibles ».",
-        "Les Blancs poussent avant de se développer. Sauvez le cavalier, puis frappez la chaîne de pions immédiatement.",
-        "Les pièces blanches fourmillent, mais le fou en b5 est en l'air. Lancez une séquence forcée.",
-        "Les Blancs viennent de pousser e5 un coup trop tard. Enlevez la chaîne et ramassez ce qui tombe.",
-        "Parfois la poussée …e5 liquide tout. Ne mesurez pas la position à la seule structure de pions : l'activité de la tour, du fou et du cavalier noirs peut compenser pleinement une formation légèrement lâche.",
-        "Les Blancs viennent de prendre en e5 dans un milieu de jeu sans dames. Utilisez la capture en moulinet.",
-        "Les Blancs ont précipité Bh6 avant de sécuriser le cavalier c3. Chassez-le, puis prenez ce qu'il gardait.",
-        "Les Blancs peuvent maintenant échanger les dames. Pourquoi les Noirs ne sont-ils pas automatiquement moins bien ?",
-        "Reconstruisez la retraite contre l'Autrichienne : sauvez le cavalier, puis frappez la base avec …c5.",
-        "Les Blancs ont dépensé des coups sur les ailes. Contestez le centre avant qu'il ne durcisse."
-      ],
-      "why": {
-        "1": "…Nfd7 ! est une retraite avec un but. …c5 ! suit immédiatement car le pion e5 n'est fort que tant que d4 est protégé. Ne laissez jamais l'avalanche blanche devenir permanente.",
-        "2": "…Bxb5 ! attire le cavalier en b5, où …Qa5+ l'attaque avec échec. Après c3, …Qxb5 ramasse la pièce. Les Noirs doivent encore respecter les cavaliers blancs, mais le premier point est le matériel.",
-        "3": "…dxe5 ! enlève d'abord le pion avancé. Après fxe5, la dame ramasse le pion en l'air en e5. Les Blancs ont poussé le centre sans assez de défenseurs — l'avalanche autrichienne s'évapore.",
-        "5": "…Nxe4 ! prend le pion central. Si les Blancs reprennent le cavalier, …Bxe5 gagne le cavalier en e5. La séquence échange cavalier contre cavalier mais laisse les Noirs avec un pion de plus en bonne santé.",
-        "6": "…b4 ! attaque le seul défenseur d'e4. Après Nd1, …Nxe4 gagne le pion car le cavalier qui le gardait a été chassé. La poussée à l'aile dame était tactique, pas seulement positionnelle.",
-        "7": "Après Qxd8, les Noirs peuvent reprendre avec une tour et continuer à jouer activement. Le vrai danger n'est pas l'échange des dames lui-même mais la prise de matériel paresseuse — comme le montre le truc …Nxe4/…Bxe5.",
-        "9": "…d5! est la question directe. Comme les Blancs ont investi dans h3 et a4, le centre est moins soutenu qu'il n'y paraît."
-      },
-      "options": {
-        "7": [
-          "Une tour peut reprendre, et les pièces actives des Noirs comptent plus que la structure relâchée",
-          "Après l’échange des dames, les Noirs gagnent simplement le pion e4 par force avec …Cxe4 tout de suite",
-          "Les Blancs n’ont pas encore roqué, donc l’échange des dames laisse leur roi exposé au centre"
-        ]
-      },
-      "notes": {
-        "8": {
-          "1": "Gardez le premier coup flexible. Vous contrerez le centre blanc une fois sa forme révélée.",
-          "3": "Attaquez e4 immédiatement et forcez les Blancs à le défendre avant de construire librement.",
-          "5": "Préparez le fianchetto ; votre fou pressurera les cases noires et le centre.",
-          "7": "Placez le fou sur la grande diagonale avant d'engager vos pions centraux.",
-          "9": "Reculez sans honte ; le pion e avancé est désormais une cible fixe.",
-          "11": "Attaquez la base avant que les Blancs ne consolident. L'avalanche ne survit que tant que d4 est en sécurité."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Les Blancs prennent le centre et ouvrent des lignes pour leur développement, mais le pion peut être attaqué. Vous répondez …d6 et restez flexible.",
-          "2": "Les Blancs construisent un centre de deux pions et recherchent l'espace, mais ces deux pions sont des cibles fixes. Vous répondez …Nf6, en attaquant e4.",
-          "4": "Les Blancs défendent e4 et développent, mais bloquent le pion c tant que le cavalier y reste. Vous répondez …g6 et gardez le centre fluide.",
-          "6": "Les Blancs prennent un maximum d'espace et préparent e5, mais leur chaîne avancée devient une cible. Vous répondez …Bg7 et visez sa base.",
-          "8": "Les Blancs gagnent de l'espace et attaquent ton cavalier, mais avancent la chaîne vers une cible fixe. Tu recules …Nfd7 et preserves le contre-jeu.",
-          "10": "Les Blancs développent et protègent d4, mais ne peuvent effacer le pion e5 trop avancé. Tu réponds …c5 contre la base de la chaîne."
-        }
-      }
-    },
     "pirc-setup": {
       "title": "Construisez la Pirc dès le premier coup",
       "intro": "La Pirc ne fonctionne que si la mise en place est automatique. Jouez à la main un répertoire cohérent avec …d6, …Nf6 et …g6 : d'abord guidé, puis de mémoire, puis contre les cinq principaux schémas d'attaque des Blancs.",
       "steps": [
-        "Voici la machine Pirc : fou en g7, roi en sécurité, pièces pressant d4, puis …e5 contestant le centre. Construisez la machine vous-même.",
-        "Jouez la variante Classique — suivez les flèches et lisez pourquoi chaque coup noir compte.",
+        "Voici la machine Pirc, fou en g7, roi en sécurité, pièces pressant d4.",
+        "Jouez la variante Classique.",
         "Maintenant, construisez la Pirc Classique de mémoire.",
-        "Pourquoi …Nf6 doit-il venir avant …g6 dans ce répertoire ?",
-        "Les Blancs choisissent l'Attaque Autrichienne. Suivez les flèches : frappez la chaîne avec …c5.",
+        "Les Blancs choisissent l'Attaque Autrichienne.",
         "Le contrecoup contre l'Autrichienne, de mémoire.",
-        "Les Blancs construisent la 150 Attack avec Be3 et Qd2. De mémoire : utilisez …c6 et …b5.",
-        "Les Blancs font aussi fianchetto. De mémoire : finissez le développement, puis frappez avec …e5.",
-        "Les Blancs perdent du temps avec h3 et a4. De mémoire : restez compact, puis frappez …d5.",
-        "Vous avez affronté cinq schémas blancs. Les trois premiers coups ne changent jamais ; ensuite, attaquez exactement le centre que les Blancs ont construit. L'espace n'est fort que tant qu'on ne peut pas le frapper."
+        "Les Blancs construisent la 150 Attack avec Be3 et Qd2.",
+        "Les Blancs font aussi fianchetto.",
+        "Les Blancs perdent du temps avec h3 et a4.",
+        "Vous avez affronté cinq schémas blancs."
       ],
-      "why": {
-        "3": "L'ordre des coups est la clé. …Nf6 force les Blancs à passer un coup à défendre e4 ; après Nc3, le pion c est bloqué, et les structures suffocantes avec c4 disparaissent."
-      },
-      "options": {
-        "3": [
-          "Il attaque e4 et provoque généralement Nc3, bloquant le pion c des Blancs",
-          "Il développe d’abord une pièce pour que les Noirs roquent plus vite côté roi",
-          "Il empêche les Blancs de jouer f4 et de monter l’attaque autrichienne"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Gardez le premier coup flexible. Vous contrerez le centre blanc une fois sa forme révélée.",
@@ -221,6 +35,16 @@
           "13": "Ajoutez un deuxième attaquant sur d4 ; le centre devient une cible, pas un monument.",
           "15": "Contestez le centre maintenant que vos pièces sont développées. Voici le contrecoup de la Pirc."
         },
+        "3": {
+          "1": "Gardez le premier coup flexible. Vous contrerez le centre blanc une fois sa forme révélée.",
+          "3": "Attaquez e4 immédiatement et forcez les Blancs à le défendre avant de construire librement.",
+          "5": "Préparez le fianchetto ; votre fou pressurera les cases noires et le centre.",
+          "7": "Placez le fou sur la grande diagonale avant d'engager vos pions centraux.",
+          "9": "Frappez la base de la chaîne de pions avant que f4–f5 et e4–e5 ne deviennent permanents.",
+          "11": "Attaquez c5 et clouez la reprise ; ne paniquez pas pour le pion.",
+          "13": "Récupérez le pion avec l'activité ; votre dame est centrale mais difficile à chasser.",
+          "15": "Clouez un autre défenseur du centre et continuez à poser des questions."
+        },
         "4": {
           "1": "Gardez le premier coup flexible. Vous contrerez le centre blanc une fois sa forme révélée.",
           "3": "Attaquez e4 immédiatement et forcez les Blancs à le défendre avant de construire librement.",
@@ -235,21 +59,11 @@
           "1": "Gardez le premier coup flexible. Vous contrerez le centre blanc une fois sa forme révélée.",
           "3": "Attaquez e4 immédiatement et forcez les Blancs à le défendre avant de construire librement.",
           "5": "Préparez le fianchetto ; votre fou pressurera les cases noires et le centre.",
-          "7": "Placez le fou sur la grande diagonale avant d'engager vos pions centraux.",
-          "9": "Frappez la base de la chaîne de pions avant que f4–f5 et e4–e5 ne deviennent permanents.",
-          "11": "Attaquez c5 et clouez la reprise ; ne paniquez pas pour le pion.",
-          "13": "Récupérez le pion avec l'activité ; votre dame est centrale mais difficile à chasser.",
-          "15": "Clouez un autre défenseur du centre et continuez à poser des questions."
-        },
-        "6": {
-          "1": "Gardez le premier coup flexible. Vous contrerez le centre blanc une fois sa forme révélée.",
-          "3": "Attaquez e4 immédiatement et forcez les Blancs à le défendre avant de construire librement.",
-          "5": "Préparez le fianchetto ; votre fou pressurera les cases noires et le centre.",
           "7": "Gardez le centre flexible et préparez …b5 avant d'engager le roi.",
           "9": "Expandissez avec des idées de tempo : …b4 chassera le cavalier qui défend e4.",
           "11": "Terminez le fianchetto avant de roquer dans le dispositif d'attaque blanc."
         },
-        "7": {
+        "6": {
           "1": "Gardez le premier coup flexible. Vous contrerez le centre blanc une fois sa forme révélée.",
           "3": "Attaquez e4 immédiatement et forcez les Blancs à le défendre avant de construire librement.",
           "5": "Préparez le fianchetto ; votre fou pressurera les cases noires et le centre.",
@@ -257,7 +71,7 @@
           "9": "Roquez avant le contre-jeu ; contre un fianchetto, la vitesse de développement compte le plus.",
           "11": "Frappez le centre pendant que les cavaliers blancs manquent de leur case f3 habituelle."
         },
-        "8": {
+        "7": {
           "1": "Gardez le premier coup flexible. Vous contrerez le centre blanc une fois sa forme révélée.",
           "3": "Attaquez e4 immédiatement et forcez les Blancs à le défendre avant de construire librement.",
           "5": "Préparez le fianchetto ; votre fou pressurera les cases noires et le centre.",
@@ -269,63 +83,63 @@
       },
       "theirNotes": {
         "1": {
-          "0": "Les Blancs prennent le centre et ouvrent des lignes pour leur développement, mais le pion peut être attaqué. Vous répondez …d6 et restez flexible.",
+          "0": "Les Blancs prennent le centre et ouvrent des lignes pour leur développement, mais le pion peut être attaqué.",
           "2": "Les Blancs construisent un centre de deux pions et recherchent l'espace, mais ces deux pions sont des cibles fixes. Vous répondez …Nf6, en attaquant e4.",
           "4": "Les Blancs défendent e4 et développent, mais bloquent le pion c tant que le cavalier y reste. Vous répondez …g6 et gardez le centre fluide.",
-          "6": "Les Blancs développent et protègent d4, mais engagent le cavalier avant de choisir une rupture de pions. Vous répondez …Bg7 et achevez le fianchetto.",
+          "6": "Les Blancs développent et protègent d4, mais engagent le cavalier avant de choisir une rupture de pions.",
           "8": "Les Blancs préparent un roque sûr et conservent des options flexibles, mais leur dispositif est lent. Vous roquez avant que la tension centrale n'explose.",
-          "10": "Les Blancs mettent le roi en sécurité et relient les tours, mais perdent un tempo sans gagner d'espace. Vous répondez …Bg4, en accentuant la pression sur d4.",
+          "10": "Les Blancs mettent le roi en sécurité et relient les tours, mais perdent un tempo sans gagner d'espace.",
           "12": "Les Blancs renforcent d4 et coordonnent leurs pièces, mais bloquent l'avance du pion e. Vous répondez …Nc6 et attaquez à nouveau d4.",
           "14": "Les Blancs relient les tours et soutiennent les idées de Bh6, mais laissent d4 défendu de manière statique. Vous répondez …e5, le contre-coup central."
         },
         "2": {
-          "0": "Les Blancs prennent le centre et ouvrent des lignes pour leur développement, mais le pion peut être attaqué. Vous répondez …d6 et restez flexible.",
+          "0": "Les Blancs prennent le centre et ouvrent des lignes pour leur développement, mais le pion peut être attaqué.",
           "2": "Les Blancs construisent un centre de deux pions et recherchent l'espace, mais ces deux pions sont des cibles fixes. Vous répondez …Nf6, en attaquant e4.",
           "4": "Les Blancs défendent e4 et développent, mais bloquent le pion c tant que le cavalier y reste. Vous répondez …g6 et gardez le centre fluide.",
-          "6": "Les Blancs développent et protègent d4, mais engagent le cavalier avant de choisir une rupture de pions. Vous répondez …Bg7 et achevez le fianchetto.",
+          "6": "Les Blancs développent et protègent d4, mais engagent le cavalier avant de choisir une rupture de pions.",
           "8": "Les Blancs préparent un roque sûr et conservent des options flexibles, mais leur dispositif est lent. Vous roquez avant que la tension centrale n'explose.",
-          "10": "Les Blancs mettent le roi en sécurité et relient les tours, mais perdent un tempo sans gagner d'espace. Vous répondez …Bg4, en accentuant la pression sur d4.",
+          "10": "Les Blancs mettent le roi en sécurité et relient les tours, mais perdent un tempo sans gagner d'espace.",
           "12": "Les Blancs renforcent d4 et coordonnent leurs pièces, mais bloquent l'avance du pion e. Vous répondez …Nc6 et attaquez à nouveau d4.",
           "14": "Les Blancs relient les tours et soutiennent les idées de Bh6, mais laissent d4 défendu de manière statique. Vous répondez …e5, le contre-coup central."
         },
-        "4": {
-          "0": "Les Blancs prennent le centre et ouvrent des lignes pour leur développement, mais le pion peut être attaqué. Vous répondez …d6 et restez flexible.",
+        "3": {
+          "0": "Les Blancs prennent le centre et ouvrent des lignes pour leur développement, mais le pion peut être attaqué.",
           "2": "Les Blancs construisent un centre de deux pions et recherchent l'espace, mais ces deux pions sont des cibles fixes. Vous répondez …Nf6, en attaquant e4.",
           "4": "Les Blancs défendent e4 et développent, mais bloquent le pion c tant que le cavalier y reste. Vous répondez …g6 et gardez le centre fluide.",
-          "6": "Les Blancs prennent un maximum d'espace et préparent e5, mais leur chaîne avancée devient une cible. Vous répondez …Bg7 et visez sa base.",
+          "6": "Les Blancs prennent un maximum d'espace et préparent e5, mais leur chaîne avancée devient une cible.",
           "8": "Les Blancs développent et soutiennent e5, mais laissent d4 dépendant des pièces. Vous répondez …c5 avant que la chaîne ne se consolide.",
-          "10": "Les Blancs relâchent la tension centrale et gagnent un pion temporaire, mais ouvrent des lignes vers le centre. Vous répondez …Qa5 et attaquez c5.",
+          "10": "Les Blancs relâchent la tension centrale et gagnent un pion temporaire, mais ouvrent des lignes vers le centre.",
+          "12": "Les Blancs développent activement et mettent le roi à l'abri, mais laissent le pion supplémentaire sans défense. Vous répondez …Qxc5 et le récupérez.",
+          "14": "Les Blancs surprotègent e4 et préparent le roque, mais rendent l'initiative. Vous répondez …Bg4 et clouez un autre défenseur."
+        },
+        "4": {
+          "0": "Les Blancs prennent le centre et ouvrent des lignes pour leur développement, mais le pion peut être attaqué.",
+          "2": "Les Blancs construisent un centre de deux pions et recherchent l'espace, mais ces deux pions sont des cibles fixes. Vous répondez …Nf6, en attaquant e4.",
+          "4": "Les Blancs défendent e4 et développent, mais bloquent le pion c tant que le cavalier y reste. Vous répondez …g6 et gardez le centre fluide.",
+          "6": "Les Blancs prennent un maximum d'espace et préparent e5, mais leur chaîne avancée devient une cible.",
+          "8": "Les Blancs développent et soutiennent e5, mais laissent d4 dépendant des pièces. Vous répondez …c5 avant que la chaîne ne se consolide.",
+          "10": "Les Blancs relâchent la tension centrale et gagnent un pion temporaire, mais ouvrent des lignes vers le centre.",
           "12": "Les Blancs développent activement et mettent le roi à l'abri, mais laissent le pion supplémentaire sans défense. Vous répondez …Qxc5 et le récupérez.",
           "14": "Les Blancs surprotègent e4 et préparent le roque, mais rendent l'initiative. Vous répondez …Bg4 et clouez un autre défenseur."
         },
         "5": {
-          "0": "Les Blancs prennent le centre et ouvrent des lignes pour leur développement, mais le pion peut être attaqué. Vous répondez …d6 et restez flexible.",
-          "2": "Les Blancs construisent un centre de deux pions et recherchent l'espace, mais ces deux pions sont des cibles fixes. Vous répondez …Nf6, en attaquant e4.",
-          "4": "Les Blancs défendent e4 et développent, mais bloquent le pion c tant que le cavalier y reste. Vous répondez …g6 et gardez le centre fluide.",
-          "6": "Les Blancs prennent un maximum d'espace et préparent e5, mais leur chaîne avancée devient une cible. Vous répondez …Bg7 et visez sa base.",
-          "8": "Les Blancs développent et soutiennent e5, mais laissent d4 dépendant des pièces. Vous répondez …c5 avant que la chaîne ne se consolide.",
-          "10": "Les Blancs relâchent la tension centrale et gagnent un pion temporaire, mais ouvrent des lignes vers le centre. Vous répondez …Qa5 et attaquez c5.",
-          "12": "Les Blancs développent activement et mettent le roi à l'abri, mais laissent le pion supplémentaire sans défense. Vous répondez …Qxc5 et le récupérez.",
-          "14": "Les Blancs surprotègent e4 et préparent le roque, mais rendent l'initiative. Vous répondez …Bg4 et clouez un autre défenseur."
-        },
-        "6": {
-          "0": "Les Blancs prennent le centre et ouvrent des lignes pour leur développement, mais le pion peut être attaqué. Vous répondez …d6 et restez flexible.",
+          "0": "Les Blancs prennent le centre et ouvrent des lignes pour leur développement, mais le pion peut être attaqué.",
           "2": "Les Blancs construisent un centre de deux pions et recherchent l'espace, mais ces deux pions sont des cibles fixes. Vous répondez …Nf6, en attaquant e4.",
           "4": "Les Blancs défendent e4 et développent, mais bloquent le pion c tant que le cavalier y reste. Vous répondez …g6 et gardez le centre fluide.",
           "6": "Les Blancs développent en direction de Bh6 et soutiennent le centre, mais révèlent tôt leur plan d'attaque. Vous répondez …c6 et restez flexible.",
           "8": "Les Blancs coordonnent la dame et le fou pour Bh6, mais laissent l'aile dame avec trop peu de défenseurs. Vous répondez …b5 et gagnez de l'espace.",
           "10": "Les Blancs renforcent e4 et limitent …Ng4, mais affaiblissent les cases noires et retardent leur développement. Vous répondez …Bg7 et complétez votre dispositif."
         },
-        "7": {
-          "0": "Les Blancs prennent le centre et ouvrent des lignes pour leur développement, mais le pion peut être attaqué. Vous répondez …d6 et restez flexible.",
+        "6": {
+          "0": "Les Blancs prennent le centre et ouvrent des lignes pour leur développement, mais le pion peut être attaqué.",
           "2": "Les Blancs construisent un centre de deux pions et recherchent l'espace, mais ces deux pions sont des cibles fixes. Vous répondez …Nf6, en attaquant e4.",
           "4": "Les Blancs défendent e4 et développent, mais bloquent le pion c tant que le cavalier y reste. Vous répondez …g6 et gardez le centre fluide.",
           "6": "Les Blancs imitent le fianchetto et visent une structure solide, mais concèdent du temps et de l'ambition au centre. Vous répondez …Bg7 symétriquement.",
           "8": "Les Blancs placent le fou sur la grande diagonale et contrôlent e4, mais n'exercent aucune pression. Vous roquez avant de frapper.",
-          "10": "Les Blancs développent tout en gardant le pion f flexible, mais le cavalier ne peut pas lutter fortement pour le centre. Vous répondez …e5 avant que les Blancs ne se consolident."
+          "10": "Les Blancs développent tout en gardant le pion f flexible."
         },
-        "8": {
-          "0": "Les Blancs prennent le centre et ouvrent des lignes pour leur développement, mais le pion peut être attaqué. Vous répondez …d6 et restez flexible.",
+        "7": {
+          "0": "Les Blancs prennent le centre et ouvrent des lignes pour leur développement, mais le pion peut être attaqué.",
           "2": "Les Blancs construisent un centre de deux pions et recherchent l'espace, mais ces deux pions sont des cibles fixes. Vous répondez …Nf6, en attaquant e4.",
           "4": "Les Blancs défendent e4 et développent, mais bloquent le pion c tant que le cavalier y reste. Vous répondez …g6 et gardez le centre fluide.",
           "6": "Les Blancs perdent un tempo à empêcher …Bg4, mais ne développent rien et ne revendiquent pas d'espace. Vous répondez …Bg7 et poursuivez votre dispositif.",
@@ -333,6 +147,58 @@
           "10": "Les Blancs freinent …b5 et gagnent de l'espace à l'aile dame, mais dépensent encore un tempo loin du centre. Tu roques d'abord.",
           "12": "Les Blancs développent enfin et stabilisent e4, mais les investissements sur l'aile demeurent. Tu réponds …d5 avant que le centre ne se fige."
         }
+      }
+    },
+    "pirc-1": {
+      "title": "Le défi de la Pirc",
+      "intro": "La Pirc laisse les Blancs construire un large centre, puis l'attaque par la pression des pièces, …c5 ou …e5, et le contre-jeu à l'aile dame. L'espace n'est une force que s'il survit.",
+      "steps": [
+        "…d6 semble modeste, mais c'est un premier coup flexible.",
+        "Faites exploser le centre.",
+        "Lancez la pression sur d4 avec votre fou.",
+        "…Bg4! cloue le cavalier en f3."
+      ],
+      "why": {
+        "1": "…b5 ! est le truc autrichien. …Nxe4 détruit le pion central, …Qa5+ attaque b5 avec échec, puis …Bxc3+ suivi de …Qxb5 achève la liquidation.",
+        "2": "…Bg4! cloue le cavalier en f3. Avec …Nc6, cela transforme le solide pion d4 des Blancs en la cible autour de laquelle toute la Pirc est construite."
+      }
+    },
+    "pirc-2": {
+      "title": "Plans de contre-jeu",
+      "intro": "Apprenez les trois moteurs de la Pirc : le contre-coup …c5 contre l'Autrichienne, la poussée flexible …e5, et l'expansion …c6/…b5 à l'aile dame.",
+      "steps": [
+        "Après dxc5, ne panique pas pour le pion.",
+        "Donnez la réponse qui garde les cases noires vivantes.",
+        "Trouvez le contre-coup qui maintient les Noirs en vie.",
+        "Récupérez-le avec l'activité plutôt que de paniquer.",
+        "…Qa5! attaque le pion c5 et garde la dame active."
+      ],
+      "why": {
+        "1": "…Bxf3 ! n'est pas abandonner le « bon » fou pour rien.",
+        "2": "…c5 ! attaque d4 avant que les Blancs ne consolident e5. Les coups passifs laissent le pion e4 et l'espace blanc intacts ; cette frappe transforme le centre blanc en champ de bataille.",
+        "3": "…Qa5! attaque le pion c5 et garde la dame active. La Pirc rend souvent le matériel immédiatement en échange de la pression des pièces."
+      }
+    },
+    "pirc-3": {
+      "title": "Brûlez le grand centre",
+      "intro": "Les tactiques de la Pirc punissent l'avidité et la surextension. Apprenez à reculer à temps, à frapper la base et à ramasser le matériel que les Blancs laissent derrière eux.",
+      "steps": [
+        "Le centre autrichien semble terrifiant, mais chaque pion avancé est aussi un point d'accroche.",
+        "Sauvez le cavalier, puis frappez la chaîne de pions immédiatement.",
+        "Lancez une séquence forcée.",
+        "Enlevez la chaîne et ramassez ce qui tombe.",
+        "Utilisez la capture en moulinet.",
+        "Chassez-le, puis prenez ce qu'il gardait.",
+        "Contestez le centre avant qu'il ne durcisse.",
+        "…d5! est la question directe."
+      ],
+      "why": {
+        "1": "…Nfd7 ! est une retraite avec un but. …c5 ! suit immédiatement car le pion e5 n'est fort que tant que d4 est protégé. Ne laissez jamais l'avalanche blanche devenir permanente.",
+        "2": "…Bxb5 ! attire le cavalier en b5, où …Qa5+ l'attaque avec échec. Après c3, …Qxb5 ramasse la pièce. Les Noirs doivent encore respecter les cavaliers blancs, mais le premier point est le matériel.",
+        "3": "…dxe5 ! enlève d'abord le pion avancé. Après fxe5, la dame ramasse le pion en l'air en e5. Les Blancs ont poussé le centre sans assez de défenseurs — l'avalanche autrichienne s'évapore.",
+        "4": "…Nxe4 ! prend le pion central. Si les Blancs reprennent le cavalier, …Bxe5 gagne le cavalier en e5. La séquence échange cavalier contre cavalier mais laisse les Noirs avec un pion de plus en bonne santé.",
+        "5": "…b4 ! attaque le seul défenseur d'e4. Après Nd1, …Nxe4 gagne le pion car le cavalier qui le gardait a été chassé.",
+        "6": "…d5! est la question directe. Comme les Blancs ont investi dans h3 et a4, le centre est moins soutenu qu'il n'y paraît."
       }
     }
   },

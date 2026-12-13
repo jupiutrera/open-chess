@@ -4,31 +4,14 @@
       "title": "Wymiana: połknij centrum, odpowiedz mniejszości",
       "intro": "Wymieniasz c4 za d5, a potem cierpliwie bronisz bliźniaczych pionów Carlsbad. Twój przeciwnik ma dodatkowy centralny pion — ty masz centralizację, wymiany i jedną czystą odpowiedź na atak mniejszości.",
       "steps": [
-        "Oto twoja tabija Carlsbad: piony na c6/d5 przeciw c3/d4. Zauważ, czego nie masz — w czystej Wymianie nie istnieje przełamanie …e5 ani …c5, ponieważ twoje piony e i c zniknęły. Twoją bronią są centralizacja, wymiany i czekanie. Jedynymi prawdziwymi przełamaniami przeciwnika są e4 z f3 oraz atak mniejszości b4-b5 przeciwko c6.",
+        "Tabija Carlsbadu: c6/d5 przeciw c3/d4. Nie ma przełamania …e5 ani …c5 — centralizuj, wymieniaj, czekaj.",
         "Zagraj tabiję Wymiany własnymi rękami. Najpierw …c6, potem centralizuj i roszuj.",
         "Teraz z pamięci. Ta sama para Carlsbad, ta sama cierpliwość — bez strzałek.",
-        "W tej czystej strukturze Wymiany, dlaczego nie masz przełamania …e5 ani …c5?",
         "Tabija z Game 7 prowadzi przez Qc2 i …Nf8. Podążaj za lekarstwem: …a5, …Bd6, a potem …Bg4 z tempem.",
         "Antidotum na mniejszość z pamięci. …a5 zyskuje przestrzeń, …Bd6 centralizuje, …Bg4 uderza z tempem.",
-        "Twój przeciwnik wybrał Bf4 zamiast Bg5. Co to zmienia dla twojego przełamania …c5?",
-        "Twoja recepta na Wymianę to cierpliwość z jednym żądłem: centralizuj wszystko, wymieniaj się, gdy ktoś ci to oferuje, i spotykaj Rab1/a3/b4 ruchem …a5, …Bd6 i …Bg4. Nigdy nie marnuj tempa na …f5, zanim twoje bierki wyjdą — i nigdy nie sięgaj po …Bf5 przed …c6. Zobaczysz dlaczego w lekcji o pułapkach."
+        "Przepis: centralizuj, wymieniaj, na mniejszość odpowiadaj …a5, …Gd6, …Gg4."
       ],
-      "why": {
-        "3": "Po cxd5 exd5 twój pion e i pion c zniknęły w wymianie. Nie możesz przełamać pionami, których nie masz, więc centralizujesz, wymieniasz bierki i wykorzystujesz dziury takie jak g4 — cierpliwość jest przełamaniem.",
-        "6": "Jedno pole gońca zmienia wszystko. Przy Bg5 przypięcie zakazuje wyzwalającego przełamania; przy Bf4 nic nie zatrzymuje …c5, dxc5 Bxc5, a twój goniec ląduje w centrum za darmo."
-      },
-      "options": {
-        "3": [
-          "Ponieważ twoje piony e i c zniknęły — piony do przełamania już nie istnieją",
-          "Ponieważ …c5 jest nielegalne, dopóki twój goniec siedzi na e7",
-          "Ponieważ musisz roszować na hetmańskie skrzydło, zanim jakiekolwiek przełamanie pionem będzie dozwolone"
-        ],
-        "6": [
-          "…c5 jest teraz wolne — nic nie przypina z g5, więc uderzasz od razu",
-          "…c5 pozostaje zablokowane, dopóki przeciwnik nie pozwoli ci najpierw zagrać …e5",
-          "…c5 traci bierkę, ponieważ goniec z f4 pokrywa zarówno c7, jak i d6"
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "1": "Najpierw zajmij d5. Ten pion jest kotwicą całej twojej struktury Carlsbad.",
@@ -52,6 +35,21 @@
           "15": "Teraz roszuj. Twój król jest bezpieczny, zanim centrum otworzy się bardziej.",
           "17": "Postaw swoją wieżę na e8. Centralizuj każdą bierkę i wymieniaj się, kiedy możesz — ta cierpliwość to tutaj twoja strategia."
         },
+        "3": {
+          "1": "Najpierw zajmij d5. Ten pion jest kotwicą całej twojej struktury Carlsbad.",
+          "3": "Zagraj …e6, aby otworzyć twój goniec z f8 i utrwalić centrum, które właśnie przejąłeś.",
+          "5": "Rozwiń …Nf6. Przygotowujesz wymianę na d5 z odbiciem w stronę centrum w następnym kroku.",
+          "7": "Odbij w stronę centrum ruchem …exd5. Twoje piony na c6 i d5 teraz stają naprzeciw c3 i d4.",
+          "9": "Zagraj …c6 przed wszystkim innym. Wspiera d5 i na razie usuwa każdą myśl o …Bf5.",
+          "11": "Najpierw przenieś skoczka z hetmańskiego skrzydła na d7, patrząc na centrum i zwalniając przekątną twojego gońca z c8.",
+          "13": "Rozwiń gońca na e7. Wspiera twoje centrum i trzyma twojego króla w bezpieczeństwie.",
+          "15": "Teraz roszuj, zanim piony mniejszości przeciwnika zaczną się toczyć.",
+          "17": "Postaw swoją wieżę na e8. Centralizuj każdą bierkę i wymieniaj się, kiedy możesz.",
+          "19": "Cofnij się …Nf8, ruchem tabiji z Game 7. Twój skoczek zwalnia d7 dla trasy jasnopolowego gońca na g4.",
+          "21": "Spotkaj Rab1 ruchem …a5. Zyskujesz przestrzeń na hetmańskim skrzydle i przygotowujesz kontrę …b5 przeciwko b4.",
+          "23": "Centralizuj ruchem …Bd6. Twój goniec patrzy na centrum i wspiera twoją kontrę na hetmańskim skrzydle.",
+          "25": "Wykorzystaj lukę na g4: …Gg4! uderza skoczka f3 z tempem."
+        },
         "4": {
           "1": "Najpierw zajmij d5. Ten pion jest kotwicą całej twojej struktury Carlsbad.",
           "3": "Zagraj …e6, aby otworzyć twój goniec z f8 i utrwalić centrum, które właśnie przejąłeś.",
@@ -65,22 +63,7 @@
           "19": "Cofnij się …Nf8, ruchem tabiji z Game 7. Twój skoczek zwalnia d7 dla trasy jasnopolowego gońca na g4.",
           "21": "Spotkaj Rab1 ruchem …a5. Zyskujesz przestrzeń na hetmańskim skrzydle i przygotowujesz kontrę …b5 przeciwko b4.",
           "23": "Centralizuj ruchem …Bd6. Twój goniec patrzy na centrum i wspiera twoją kontrę na hetmańskim skrzydle.",
-          "25": "Wykorzystaj dziurę na g4: …Bg4! Twój goniec uderza skoczka z f3 z tempem — po Nd2 twoje bierki są w pełni aktywne."
-        },
-        "5": {
-          "1": "Najpierw zajmij d5. Ten pion jest kotwicą całej twojej struktury Carlsbad.",
-          "3": "Zagraj …e6, aby otworzyć twój goniec z f8 i utrwalić centrum, które właśnie przejąłeś.",
-          "5": "Rozwiń …Nf6. Przygotowujesz wymianę na d5 z odbiciem w stronę centrum w następnym kroku.",
-          "7": "Odbij w stronę centrum ruchem …exd5. Twoje piony na c6 i d5 teraz stają naprzeciw c3 i d4.",
-          "9": "Zagraj …c6 przed wszystkim innym. Wspiera d5 i na razie usuwa każdą myśl o …Bf5.",
-          "11": "Najpierw przenieś skoczka z hetmańskiego skrzydła na d7, patrząc na centrum i zwalniając przekątną twojego gońca z c8.",
-          "13": "Rozwiń gońca na e7. Wspiera twoje centrum i trzyma twojego króla w bezpieczeństwie.",
-          "15": "Teraz roszuj, zanim piony mniejszości przeciwnika zaczną się toczyć.",
-          "17": "Postaw swoją wieżę na e8. Centralizuj każdą bierkę i wymieniaj się, kiedy możesz.",
-          "19": "Cofnij się …Nf8, ruchem tabiji z Game 7. Twój skoczek zwalnia d7 dla trasy jasnopolowego gońca na g4.",
-          "21": "Spotkaj Rab1 ruchem …a5. Zyskujesz przestrzeń na hetmańskim skrzydle i przygotowujesz kontrę …b5 przeciwko b4.",
-          "23": "Centralizuj ruchem …Bd6. Twój goniec patrzy na centrum i wspiera twoją kontrę na hetmańskim skrzydle.",
-          "25": "Wykorzystaj dziurę na g4: …Bg4! Twój goniec uderza skoczka z f3 z tempem — po Nd2 twoje bierki są w pełni aktywne."
+          "25": "Wykorzystaj lukę na g4: …Gg4! uderza skoczka f3 z tempem."
         }
       },
       "theirNotes": {
@@ -106,7 +89,7 @@
           "14": "Twój przeciwnik kończy rozwój ruchem Nf3, nadal trzymając dodatkowy centralny pion.",
           "16": "Twój przeciwnik roszuje. Odtąd jedynymi prawdziwymi przełamaniami są e4 z f3 oraz atak mniejszości."
         },
-        "4": {
+        "3": {
           "0": "Twój przeciwnik zajmuje d4 i oferuje pion z c4, aby odciągnąć twój pion z d5.",
           "2": "Twój przeciwnik awansuje c4, ustalając twój pion z d5 jako pierwszy cel.",
           "4": "Twój przeciwnik rozwija Nc3, wspierając d5 i patrząc na twoje centralne piony.",
@@ -121,7 +104,7 @@
           "22": "Twój przeciwnik gra a3, przygotowując b4 bez wcześniejszego wieszania piona.",
           "24": "Twój przeciwnik gra Rfe1, utrzymując pomysł e4 przy życiu, podczas gdy b4 jest przygotowywane."
         },
-        "5": {
+        "4": {
           "0": "Twój przeciwnik zajmuje d4 i oferuje pion z c4, aby odciągnąć twój pion z d5.",
           "2": "Twój przeciwnik awansuje c4, ustalając twój pion z d5 jako pierwszy cel.",
           "4": "Twój przeciwnik rozwija Nc3, wspierając d5 i patrząc na twoje centralne piony.",
@@ -142,27 +125,14 @@
       "title": "Uwolnij swoje gońce: bicie w Wiedniu, przełamanie Semi-Tarrasch, Tartakower",
       "intro": "Trzy drogi wyjścia z bierności. Bij c4 przed …c5 w Wiedniu, uderz …c5 natychmiast w Semi-Tarrasch albo najpierw fianchettuj, a potem rozszerz się …c5 w Tartakowerze. Moment bicia to cała lekcja.",
       "steps": [
-        "Oto książkowy Wiedeń (linie z Game 10–12 Rizzitano): …Bb4 przypina Nc3, Qa4+ spotyka się z …Nc6, a ty bierzesz …dxc4 przed jakimkolwiek …c5 — więc żadnego izolowanego piona na d5. …Bd7 rozwija jasnopolowego gońca, a …h6 pyta Bg5, dokąd idzie; potem nadchodzi rozszerzenie …b5.",
+        "Kolejność Wiednia: …Gb4, …dxc4 przed …c5, …Gd7, …h6 — bez izolowanego piona na d5.",
         "Zagraj książkowy Wiedeń własnymi rękami: przypięcie …Bb4, blokada …Nc6, …dxc4 przed …c5, potem …Bd7 i …h6.",
         "Wiedeń z pamięci. Najpierw przypnij, bij c4 przed …c5, rozwijaj …Bd7, pytaj ruchem …h6.",
-        "Wiedeń o smaku Ragozina, do 9.Qc2 — nie przedłużaj go z pamięci poza zweryfikowaną tabiję. Zagrałeś …dxc4 przed …c5, potem …c5, a …Qa5 łamie przypięcie na g5, naciskając Nc3. Odtąd twój plan w prozie jest prosty: rozszerzaj się …c4 i …b5 na hetmańskim skrzydle, podczas gdy przeciwnik kończy roszadę.",
-        "Ta pozycja to Semi-Tarrasch: …c5, gdy tylko pojawi się Nf3, a skoczek odbija na d5. Da się to grać — ale angażuje to twoje centrum, zanim wiesz, gdzie stoją gońce. Twój repertuar odpowiada na Nf3 wiedeńskim przypięciem …Bb4 i trzyma …c5 w rezerwie. Zapamiętaj różnicę: …c5 teraz to system; …c5 później to broń.",
-        "Gdy przełamanie naprawdę ląduje, skoczek odbija na d5 — nigdy pion. Izolowany pion na d5 to cena, którą czarne płacą w właściwym Tarraschu, a cała twoja kolejność ruchów istnieje po to, by jej nie płacić. Potem …Bb4+ sprawdza ich koordynację, zanim zrobisz roszadę: przełamanie najpierw uwalnia twoje bierki, a pytania zadaje później.",
-        "Twoja tabija Tartakowera: …h6 zapytało gońca, …b6 otworzyło przekątną, …Bb7 strzeże centrum za pionami. Teraz twój goniec czeka, aż …c5 lub …dxc4 rozmontuje centrum. Jeśli rozszerzysz się …c5, a przeciwnik odpowie dxc5, zostajesz z wyborem między wiszącymi pionami na c5/d5 a wywołaniem …dxc4, aby zamiast tego dojść do izolowanego piona na d5. Nazwij wybór, zanim pchniesz.",
         "Zbuduj Tartakowera własnymi rękami: najpierw rozwiń wszystko, potem …h6, …b6, …Bb7.",
         "Tartakower z pamięci. …Be7 i …O-O przed …b6 — kolejność to tu wszystko.",
-        "Dlaczego bijesz c4 przed …c5 w Wiedniu, ale rozszerzasz się …c5 dopiero po fianchette tutaj?"
+        "Najpierw Wiedeń, potem Tartakower — rozwój przed przełamaniami."
       ],
-      "why": {
-        "9": "Czas to cały system. W Wiedniu dxc4 przed …c5 zapobiega izolowanemu pionowi na d5 i kupuje rozszerzenie b5. W Tartakowerze najpierw kończysz rozwój i roszadę, więc …c5 ląduje z twoimi gońcami gotowymi skorzystać z otwartego centrum."
-      },
-      "options": {
-        "9": [
-          "Bicie najpierw unika izolowanego piona na d5; rozszerz się …c5 po …Bb7.",
-          "Obie kolejności są identyczne — pole bicia nigdy nie ma znaczenia w Gambicie Hetmańskim",
-          "…dxc4 jako pierwsze działa tylko wtedy, gdy przeciwnik już roszował na królewskie skrzydło."
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "1": "Zajmij d5. W Wiedniu wkrótce go wymienisz — w swoim czasie, nie w jego.",
@@ -184,7 +154,7 @@
           "13": "Rozwiń …Bd7, książkowy ruch Wiednia. Twój jasnopolowy goniec przygotowuje rozszerzenie …b5 i strzeże centrum.",
           "15": "Zapytaj gońca, dokąd chce iść, ruchem …h6. Po Bd2 twój plan to rozszerzyć się …b5 z tempem."
         },
-        "7": {
+        "3": {
           "1": "Zajmij d5. W Tartakowerze trzymasz tego piona jako strażnika, podczas gdy twoi gońce wychodzą.",
           "3": "Zagraj …e6, uwalniając gońca z f8. Rozwój jest tu przed każdym fianchettem.",
           "5": "Rozwiń …Nf6. Wszystkie twoje królewskie bierki wychodzą, zanim dotkniesz hetmańskiego skrzydła.",
@@ -194,7 +164,7 @@
           "13": "Przygotuj fianchette ruchem …b6. Twój goniec z c8 ma teraz swoją przekątną.",
           "15": "Fianchettuj …Bb7. Twój goniec pozostaje strażnikiem jasnych pól za pionami, aż …c5 lub …dxc4 rozmontuje centrum."
         },
-        "8": {
+        "4": {
           "1": "Zajmij d5. W Tartakowerze trzymasz tego piona jako strażnika, podczas gdy twoi gońce wychodzą.",
           "3": "Zagraj …e6, uwalniając gońca z f8. Rozwój jest tu przed każdym fianchettem.",
           "5": "Rozwiń …Nf6. Wszystkie twoje królewskie bierki wychodzą, zanim dotkniesz hetmańskiego skrzydła.",
@@ -226,7 +196,7 @@
           "12": "Twój przeciwnik przejmuje centrum ruchem e4 — przestrzeń, którą Wiedeń oddaje ci na hetmańskim skrzydle.",
           "14": "Twój przeciwnik broni piona z c4 ruchem Qc2, patrząc na twoje rozszerzenie na hetmańskim skrzydle."
         },
-        "7": {
+        "3": {
           "0": "Twój przeciwnik zajmuje d4 i oferuje c4, aby trzymać cię zajętym w centrum.",
           "2": "Twój przeciwnik awansuje c4, ustalając d5 jako pion, który musisz bronić.",
           "4": "Twój przeciwnik rozwija Nc3, naciskając d5, zanim skończysz rozwój.",
@@ -236,7 +206,7 @@
           "12": "Twój przeciwnik cofa Bh4. Goniec pilnuje e7, ale już niczego nie przypina.",
           "14": "Twój przeciwnik rozwija Bd3, celując w twoje królewskie skrzydło, podczas gdy kończysz fianchetto."
         },
-        "8": {
+        "4": {
           "0": "Twój przeciwnik zajmuje d4 i oferuje c4, aby trzymać cię zajętym w centrum.",
           "2": "Twój przeciwnik awansuje c4, ustalając d5 jako pion, który musisz bronić.",
           "4": "Twój przeciwnik rozwija Nc3, naciskając d5, zanim skończysz rozwój.",
@@ -252,25 +222,17 @@
       "title": "Pułapki, w które wpadasz: wczesne …Bf5 i przedwczesne …Bb7",
       "intro": "Te dwa prezenty możesz odrzucić. Jeden pośpiech gońca traci piona na b7 i d5; drugi zamyka twojego własnego gońca, zanim centrum się otworzy. Naucz się kar teraz, abyś nigdy ich nie płacił.",
       "steps": [
-        "Pogoniłeś …Bf5 zbyt wcześnie, przed …c6. Po Bxf6 przeciwnik ląduje z Qb3, uderzając b7 w dół otwartej linii b i d5 przez opróżnione pole c4 — nie możesz obronić obu. Morał jest prosty: zawsze graj najpierw …c6.",
-        "Twój ruch zamiast fatalnego …Bf5. Wybierz bezpieczne lekarstwo i spokojnie spotkaj Qc2.",
-        "Pogoniłeś …b6 i …Bb7 przed …Be7 i roszadą, a przeciwnik natychmiast odpowiada e4! Centrum otwiera się przeciw f7, podczas gdy twój goniec z b7 patrzy na własny łańcuch pionów — zamknięty poza przekątną a2-g8, dla której fianchettowałeś. Najpierw rozwiń królewskie skrzydło.",
-        "Kara biegnie do 12...Qxe5 i twoja pozycja jest już zepsuta: król przeciągnięty na f8, piony rozproszone, a twój goniec z b7 wciąż niczego nie wypatruje. Sekwencja do zapamiętania to ostrzeżenie — e4, Ne5, Qg4, Bc4 — wszystko, ponieważ fianchettowałeś przed rozwojem.",
-        "Twój ruch zamiast pośpiesznego …Bb7. Najpierw rozwiń królewskie skrzydło, a roszuj potem.",
-        "Przed …Bf5 ani …Bb7, co jest pierwsze w twoim rozwoju Gambitu Hetmańskiego?"
+        "…Gf5 przed …c6 przegrywa: Gxf6, potem Db3 uderza w b7 i d5.",
+        "Bezpieczniej niż …Gf5: odpowiedz na Dc2.",
+        "Najpierw rozwiń: potem roszuj.",
+        "Najpierw roszuj: centrum trzyma, goniec żyje."
       ],
       "why": {
-        "1": "Najpierw …c6! Twój pion teraz wspiera d5, więc pomysły …Bf5 mogą poczekać. Po Qc2 — broni anty-…Bf5 — …Bd6 centralizuje twojego gońca i trzyma Carlsbad mocno. Odmowa pośpiechu to cała uniknięta pułapka.",
-        "4": "Najpierw …Be7! Twój królewski goniec się rozwija, roszada przychodzi potem i dopiero wtedy …b6/…Bb7 cokolwiek znaczy. Po cxd5 exd5 twoje centrum czysto odbija i żadna zasadzka e4! nie przeciągnie twojego króla na f8.",
-        "5": "Obie pułapki to ten sam błąd w różnych ubraniach: pośpiech gońca, zanim jego wsparcie istnieje. …c6 wspiera d5 przed …Bf5; …Be7 i roszada wspierają …b6/…Bb7. Najpierw rozwój, nigdy pośpiech."
+        "1": "Najpierw …c6! Wspiera d5, więc …Gf5 może poczekać. Po Dc2 …Gd6 centralizuje przy nienaruszonym centrum.",
+        "2": "Najpierw …Ge7! Rozwiń, roszuj i dopiero potem …b6. Po cxd5 exd5 centrum czysto odzyskuje — bez zasadzki e4!"
       },
-      "options": {
-        "5": [
-          "Najpierw …c6 w Wymianie; …Be7/O-O przed …b6 w Tartakowerze",
-          "…Bf5 od razu, ponieważ Qc2 dziś nigdy naprawdę nie jest grane przeciwko tobie",
-          "…Bb7 od razu, ponieważ długa przekątna broni się sama bez wsparcia"
-        ]
-      }
+      "notes": {},
+      "theirNotes": {}
     }
   },
   "systems": {

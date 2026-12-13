@@ -4,181 +4,75 @@
       "title": "Angielska: kontrola bez zobowiązań",
       "intro": "Angielska atakuje centrum ze skrzydła. Zrozum, dlaczego d5 jest ważne, dlaczego …e5 to odwrócona Sycylijska i jak łączą się elastyczne ustawienia.",
       "steps": [
-        "c4 nie zajmuje centrum; kontroluje je. Pion atakuje d5, podczas gdy białe czekają, którą centralną strukturę wybiorą czarne, zanim zdecydują się na piony d i e.",
-        "Dlaczego wybrać 1.c4 zamiast natychmiastowego centralnego piona?",
-        "Po …e5 grasz Sycylijską z dodatkowym tempem: wyobraź sobie, że czarny pion e5 to twój „pion c5” w odwróconych kolorach. To tempo jest twoją przewagą.",
+        "c4 kontroluje centrum; d5 to pole za milion.",
         "Czarne od razu rzucają wyzwanie twojemu pionowi skrzydłowemu w centrum. Odpowiedz typowym biciem.",
-        "Goniec g2 dołącza do walki o d5 bez wydawania centralnego piona. Z g2 pilnuje też e4 i długiej przekątnej.",
-        "Oba skoczki pomagają: Nc3 i Nf3 atakują d5. W innych wariantach skoczek królewski idzie na e2, zachowując idee piona f i unikając wiązań.",
-        "Dlaczego d5 jest polem milionowym Angielskiej?",
-        "Mur Botwinnika: piony c4, d3 i e4, goniec g2, skoczek często na e2. Jest powolny, ale blokuje d5 i pozwala białym rozszerzać się na skrzydłach.",
-        "Ceną elastyczności jest …c5: czarne mogą cię kopiować. Symetria nie jest straszna, ale musisz użyć dodatkowego tempa, aby przełamać pierwszy.",
-        "Odbuduj angielską walkę o d5 od pierwszego ruchu aż do zakończenia centralnej wymiany.",
-        "Czarne odbiły na d5 koniem. Dokończ ustawienie gońcem, który utrzymuje presję."
+        "Czarne odbiły na d5 koniem. Dokończ ustawienie gońcem, który utrzymuje presję.",
+        "Walka o d5 wygrana: Gg2 utrzymuje presję."
       ],
       "why": {
-        "1": "Angielska jest bronią kolejności ruchów. Białe mogą wejść w struktury d4, pozostać w odwróconej Sycylijskiej albo wybrać Botwinnika po zobaczeniu odpowiedzi czarnych.",
-        "3": "cxd5 pokazuje działanie Angielskiej: twój pion skrzydłowy wymienia się za centralnego. Czarne muszą uzasadnić odbicie, podczas gdy białe rozwijają się dalej.",
-        "6": "Cały system celuje w d5. Jeśli białe zajmują lub kontrolują to pole, centrum czarnych traci wolność; jeśli czarne je zabezpieczą, zaczyna się prawdziwa walka odwróconej Sycylijskiej.",
-        "10": "Bg2! dopełnia fianchetto i natychmiast atakuje d5 z długiej przekątnej. Angielska działa, ponieważ każda figura dołącza do tej samej centralnej rozmowy."
+        "1": "cxd5 pokazuje działanie Angielskiej: twój pion skrzydłowy wymienia się za centralnego. Czarne muszą uzasadnić odbicie, podczas gdy białe rozwijają się dalej.",
+        "2": "Bg2! dopełnia fianchetto i natychmiast atakuje d5 z długiej przekątnej. Angielska działa, ponieważ każda figura dołącza do tej samej centralnej rozmowy."
       },
-      "options": {
-        "1": [
-          "Zachowuje elastyczność kolejności i czyni przygotowanie czarnych mniej użytecznym",
-          "Całkowicie zniechęca do ...e5, więc czarne muszą przyjąć pasywne ustawienie",
-          "Zdobywa więcej przestrzeni w centrum niż 1.d4 lub 1.e4 w tej samej pozycji"
-        ],
-        "6": [
-          "Pierwszy pion, oba skoczki i goniec g2 mogą o nią walczyć",
-          "Figury czarnych nie mogą dotrzeć na d5, więc białe mogą je zająć bez pośpiechu",
-          "To głównie placówka dla białego hetmana, by później naciskać na f7"
-        ]
-      },
-      "notes": {
-        "9": {
-          "0": "c4 kontroluje d5 ze skrzydła.",
-          "2": "Nc3 rozwija się i atakuje d5.",
-          "4": "g3 przygotowuje angielskiego gońca.",
-          "6": "cxd5 wymienia pion skrzydłowy za centralny pion.",
-          "8": "Bg2 utrzymuje presję na konia i długą przekątną."
-        }
-      },
-      "theirNotes": {
-        "9": {
-          "1": "Czarne chwytają centrum jak w obronie sycylijskiej, lecz oddają ci dodatkowe tempo; Nc3 atakuje d5.",
-          "3": "Czarne rozwijają się, zachowując elastyczność, ale opóźniają zajęcie centrum; g3 przygotowuje gońca do wywierania presji.",
-          "5": "Czarne zajmują centrum bezpośrednio, lecz pozwalają twojemu pionowi flankowemu bić do przodu; cxd5 przyjmuje wymianę.",
-          "7": "Czarne odbijają figurą i nie wystawiają hetmana, lecz skoczek staje się celem; Bg2 naciska go."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "english-2": {
       "title": "Środkowe gry odwróconej Sycylijskiej",
       "intro": "Zamień teraz elastyczne otwarcie w środkową grę: centralne przełamania, ekspansja skrzydłowa, posterunek d5 i troska o gonca fianchetto.",
       "steps": [
-        "Czarne rozwinęły się aktywnie, ale zostawiły króla w centrum. W odwróconej Sycylijskiej dobrze wymierzone d4 często zamienia dodatkowe tempo w otwarte linie.",
+        "Odwrócona sycylijska: dodatkowe tempo otwiera linie — uderz najpierw d4.",
         "Uderz, zanim czarne zroshają się i ukończą strukturę.",
-        "Przeciw symetrycznym ustawieniom klasyczny plan to Rb1, a3 i b4. Nie atakujesz króla; kupujesz przestrzeń i zmuszasz czarnego piona c do deklaracji.",
         "Użyj przygotowanej dźwigni, zanim czarne skończą kopiować ustawienie.",
-        "Pomysł …Qd7–…Bh3 chce wymienić twojego najsilniejszego gońca. Cichą odpowiedzią jest Re1: po …Bh3 goniec chowa się na h1 i pozostaje żywy.",
-        "Dlaczego Bh1 bywa lepsze niż wymiana na h3?",
         "Czarne wiążą skoczka na c3. Użyj pola, o które walczyło całe twoje otwarcie.",
-        "Dlaczego przygotowywać b4 przez Rb1 i a3 zamiast pchać je ślepo?",
-        "Zagraj od pierwszego ruchu do pozycji odwróconego Sycylijczyka, w której d4 jest kluczowym przebiciem.",
-        "Czarne w końcu zagrały …Bh3, aby wymienić twojego potwornego gońca. Zachowaj duszę angielskiej."
+        "Czarne w końcu zagrały …Bh3, aby wymienić twojego potwornego gońca. Zachowaj duszę angielskiej.",
+        "Gh1 ratuje gońca: potwór z g2 przeżywa."
       ],
       "why": {
         "1": "d4 rzuca wyzwanie e5, gdy król czarnych wciąż stoi na e8. Jeśli centrum się otworzy, każda rozwinięta biała figura zyska przestrzeń.",
-        "3": "b4 jest sensem Rb1 i a3. Czarne muszą wymienić, cofnąć się albo pozwolić na b5; każda odpowiedź daje linię, centralny chwyt lub przestrzeń.",
-        "5": "Goniec fianchetto jest często najcenniejszą lekką figurą systemu. Jeśli czarne tracą dwa ruchy bez wymienienia go, białe zyskują czas.",
-        "6": "Nd5 ignoruje wiązanie, bo sam skoczek staje się zagrożeniem. Atakuje b4, patrzy na c7 i pyta, co właściwie dało wyjście gońca.",
-        "7": "Dźwignia pionowa działa najlepiej, gdy figury za nią korzystają. Rb1 aktywizuje się po wymianach, a a3 chroni b4 przed przepędzeniem lub darmową utratą.",
-        "9": "Bh1! wygląda skromnie, ale utrzymuje gońca długiej przekątnej przy życiu. Czarne poświęciły dwa ruchy na przygotowanie wymiany i odchodzą z niczym, podczas gdy twoja presja pozostaje."
+        "2": "b4 jest sensem Rb1 i a3. Czarne muszą wymienić, cofnąć się albo pozwolić na b5; każda odpowiedź daje linię, centralny chwyt lub przestrzeń.",
+        "3": "Nd5 ignoruje wiązanie, bo sam skoczek staje się zagrożeniem. Atakuje b4, patrzy na c7 i pyta, co właściwie dało wyjście gońca.",
+        "4": "Bh1! wygląda skromnie, ale utrzymuje gońca długiej przekątnej przy życiu. Czarne poświęciły dwa ruchy na przygotowanie wymiany i odchodzą z niczym, podczas gdy twoja presja pozostaje."
       },
-      "options": {
-        "5": [
-          "Goniec g2 kontroluje centrum i długą przekątną, więc zachowanie go utrzymuje presję",
-          "Po wymianie na h3 czarny hetman bije z powrotem i rozpoczyna szybki atak matowy na białych polach",
-          "Odwrót na h1 zwalnia g2 dla króla i to jest główna idea unikania wymiany"
-        ],
-        "7": [
-          "Wieża używa otwartej linii b, a pion a chroni wysuniętego piona b",
-          "Wieża na b1 schodzi z długiej przekątnej czarnego gońca g7, zanim otworzy się linia b",
-          "a3 głównie zapobiega ...Sb4, a samo b4 to tylko opcjonalny dodatek"
-        ]
-      },
-      "notes": {
-        "8": {
-          "0": "c4 kontroluje d5 ze skrzydła.",
-          "2": "Nc3 rozwija się i atakuje d5.",
-          "4": "g3 przygotowuje angielskiego gońca.",
-          "6": "Bg2 walczy o długą przekątną.",
-          "8": "e3 przygotowuje centralne przebicie d4.",
-          "10": "Nge2 rozwija się bez blokowania gońca."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "1": "Czarne chwytają centrum jak w obronie sycylijskiej, lecz oddają ci dodatkowe tempo; Nc3 atakuje d5.",
-          "3": "Czarne rozwijają się, zachowując elastyczność, ale opóźniają zajęcie centrum; g3 przygotowuje gońca do wywierania presji.",
-          "5": "Czarne rozwijają się naturalnie i wspierają e5, lecz zostawiają luźne d5; Bg2 zwiększa presję.",
-          "7": "Czarne rozwijają się aktywnie w stronę f2, ale angażują gońca przed roszadą; e3 spokojnie wspiera d4.",
-          "9": "Czarne bronią e5 i otwierają drogę gońcowi z c8, lecz pozostają ściśnięte; Nge2 utrzymuje elastyczność twojej pozycji.",
-          "11": "Czarne rozwijają się aktywnie i celują w c2, ale król wciąż stoi w centrum; d4 otwiera linie przeciwko niemu."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "english-3": {
       "title": "Angielskie pułapki i kontrola taktyczna",
       "intro": "Angielska karze automatyczną grę: nieostrożne odbicia na d5, przedwczesne pchnięcia i ślepe kopiowanie natrafiają na konkretne ciosy taktyczne.",
       "steps": [
-        "Centralna geometria ma znaczenie. Twój skoczek c3 już atakuje d5, więc czarne muszą odbijać ostrożnie; hetman nie jest tam automatycznie bezpieczny.",
+        "Najpierw kontrola: d5 i e4 — taktyka idzie za geometrią.",
         "Czarne odbiły na d5 hetmanem, nie patrząc na skoczka. Ukartaj to.",
         "Czarne pchały …e4 przed rozwojem. Wybierz skok skoczka, który nadal go atakuje.",
         "Czarne próbują ratować przeciągniętego piona przez …d5. Usuń podporę.",
         "Czarne kopiują ekspansję i pchają …b5. Pokaż, dlaczego twój pion c czekał.",
-        "Dlaczego ślepe kopiowanie zwykle zawodzi w symetrycznej Angielskiej?",
-        "Praktyczna zasada jest prosta: każda angielska taktyka zaczyna się od kontroli. Pilnuj d5 i e4, a karz tylko wtedy, gdy automatyczny ruch tworzy konkretną słabość.",
-        "Odbuduj centralną wymianę od pierwszego ruchu aż do momentu, gdy czarne nieostrożnie odbiją hetmanem.",
-        "Czarne odzyskały konia, ale zapłaciły za to hetmanem. Wykorzystaj przewagę, zanim pozycja się uspokoi."
+        "Czarne odzyskały konia, ale zapłaciły za to hetmanem. Wykorzystaj przewagę, zanim pozycja się uspokoi.",
+        "Kontrola zapłacona: hetman wygrany, przewaga w ręku."
       ],
       "why": {
-        "1": "Nxd5 wygrywa czarnego hetmana; mimo że skoczek może odbić, czarne wymieniły hetmana za skoczka. Dlatego d5 jest polem Angielskiej.",
+        "1": "Cxd5 wygrywa hetmana: odzyskanie to tylko wymiana hetmana za skoczka. d5 to angielskie pole — twoje figury celowały tam pierwsze.",
         "2": "Ng5 odsuwa się, ale atakuje e4 i utrzymuje groźby taktyczne. Czarny pion jest rozciągnięty, a nie silny; potem przychodzi d3 albo presja Nc3.",
         "3": "cxd5 wygrywa centralną bitwę. Pion e4 pozostaje odsłonięty, a czarny skoczek zostanie przepędzony na pasywne pola.",
         "4": "cxb5 po prostu bierze piona: czarne zapomniały o wpływie piona skrzydłowego. „Darmowa” przestrzeń często kosztuje materiał w Angielskiej.",
-        "5": "Kopiowanie nie kasuje przewagi ruchu. Białe jako pierwsze wybierają moment b4, d4 lub e4, a skopiowana struktura staje się stałym celem.",
-        "8": "Qb3! rozwija się z podwójnym atakiem na d5 i b7. Po zdobyciu hetmana za konia aktywna gra figurami nie pozwala czarnym zorganizować obrony."
+        "5": "Qb3! rozwija się z podwójnym atakiem na d5 i b7. Po zdobyciu hetmana za konia aktywna gra figurami nie pozwala czarnym zorganizować obrony."
       },
-      "options": {
-        "5": [
-          "Dodatkowe tempo pozwala białym przełamać pierwszym i zamienić kopie w cele",
-          "Symetria daje czarnym inicjatywę, bo drugi gracz może reagować na każdy ruch",
-          "Lustrzane pionki zbytnio zamykają pozycję, więc żadna strona nie stworzy realnej gry"
-        ]
-      },
-      "notes": {
-        "7": {
-          "0": "c4 kontroluje d5 ze skrzydła.",
-          "2": "Nc3 rozwija się i atakuje d5.",
-          "4": "g3 przygotowuje angielskiego gońca.",
-          "6": "cxd5 sprawdza, jak czarne odbiją."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "1": "Czarne chwytają centrum jak w obronie sycylijskiej, lecz oddają ci dodatkowe tempo; Nc3 atakuje d5.",
-          "3": "Czarne rozwijają się, zachowując elastyczność, ale opóźniają zajęcie centrum; g3 przygotowuje gońca do wywierania presji.",
-          "5": "Czarne zajmują centrum bezpośrednio, lecz pozwalają twojemu pionowi flankowemu bić do przodu; cxd5 przyjmuje wymianę.",
-          "7": "Czarne odbijają hetmanem dla szybkości, lecz zapominają, że twój skoczek już atakuje d5; Nxd5 wygrywa go."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "english-setup": {
       "title": "Zbuduj angielską od pierwszego ruchu",
       "intro": "Angielska zmienia kształt w zależności od pierwszej odpowiedzi czarnych. Zbuduj każdą wersję sam: najpierw z podpowiedziami, potem z pamięci, a na końcu wobec pięciu odpowiedzi, które spotykasz najczęściej.",
       "steps": [
-        "Wobec …e5 to jest elastyczny dom angielskiej: koń c3, goniec g2, koń e2, król bezpieczny. Naucz się jej, wykonując każdy ruch osobiście.",
+        "Dom angielski: Cc3, Gg2, Ce2, król bezpieczny — najpierw elastycznie.",
         "Zagraj główne ustawienie odwróconego Sycylijczyka wobec …e5, krok po kroku z podpowiedziami.",
         "Teraz odbuduj ustawienie wobec …e5 z pamięci.",
-        "Dlaczego angielska zaczyna się pionem skrzydłowym c4?",
         "Czarne kopiują ruchem …c5. Podążaj za prowadzonym ustawieniem Botwinnika.",
         "Powtórz symetryczne ustawienie angielskiej z pamięci.",
         "Czarne zaczynają elastycznym …Nf6. Z pamięci odpowiedz na plan z fianchettem.",
         "Czarne wybierają …e6 i …d5. Z pamięci wymień piony i zajmij centrum.",
         "Czarne od razu grają …d5. Z pamięci ukarz wczesne odbicie hetmanem.",
-        "Zbudowałeś pięć kształtów angielskiej. Pierwszy ruch nigdy się nie zmienia; potem wybierasz elastyczny rozwój wobec …e5, mur Botwinnika wobec naśladowania i centralne wymiany, gdy czarne się zdecydują."
+        "Pięć kształtów: c4 zawsze, potem dopasuj się do centrum czarnych."
       ],
-      "why": {
-        "3": "Pion c działa jak centralny pion sterowany zdalnie. Białe najpierw poznają strukturę czarnych, a potem wybierają d4, e4 albo czysty atak na skrzydle."
-      },
-      "options": {
-        "3": [
-          "Walczy o d5, nie angażując centralnych pionów białych",
-          "Ma na celu zdobycie przestrzeni na skrzydle hetmańskim przez b4-b5 przed rozwojem figur",
-          "Wiąże białe z zamkniętą, pozycyjną grą i wyklucza d4"
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "0": "c4 kontroluje d5 bez angażowania centralnego piona.",
@@ -198,6 +92,16 @@
           "10": "Nge2 rozwija się bez blokowania gońca i piona f.",
           "12": "Zrób roszadę przed otwarciem centrum."
         },
+        "3": {
+          "0": "c4 kontroluje d5 ze skrzydła.",
+          "2": "Nc3 rozwija się w kierunku centrum.",
+          "4": "g3 przygotowuje angielskiego gońca.",
+          "6": "Bg2 kontroluje długą przekątną.",
+          "8": "e4 tworzy kleszcze Botwinnika na d5.",
+          "10": "Nge2 pozostawia wolne pole gońcowi i pionowi f.",
+          "12": "d3 dopełnia solidny mur c4–d3–e4.",
+          "14": "Zrób roszadę, a potem rozszerzaj grę na dowolnym skrzydle."
+        },
         "4": {
           "0": "c4 kontroluje d5 ze skrzydła.",
           "2": "Nc3 rozwija się w kierunku centrum.",
@@ -210,16 +114,6 @@
         },
         "5": {
           "0": "c4 kontroluje d5 ze skrzydła.",
-          "2": "Nc3 rozwija się w kierunku centrum.",
-          "4": "g3 przygotowuje angielskiego gońca.",
-          "6": "Bg2 kontroluje długą przekątną.",
-          "8": "e4 tworzy kleszcze Botwinnika na d5.",
-          "10": "Nge2 pozostawia wolne pole gońcowi i pionowi f.",
-          "12": "d3 dopełnia solidny mur c4–d3–e4.",
-          "14": "Zrób roszadę, a potem rozszerzaj grę na dowolnym skrzydle."
-        },
-        "6": {
-          "0": "c4 kontroluje d5 ze skrzydła.",
           "2": "Nc3 rozwija się bez ujawniania centrum.",
           "4": "g3 odpowiada na fianchetto własnym gońcem.",
           "6": "Bg2 walczy o długą przekątną.",
@@ -227,7 +121,7 @@
           "10": "Nge2 pozostawia żywe idee f4.",
           "12": "d3 dopełnia mur przed ekspansją."
         },
-        "7": {
+        "6": {
           "0": "c4 kontroluje d5 ze skrzydła.",
           "2": "Nc3 rozwija się i obserwuje d5.",
           "4": "Gdy czarne decydują się na …d5, wymień swój pion skrzydłowy za niego.",
@@ -235,7 +129,7 @@
           "8": "Bg5 rozwija się z presją na konia.",
           "10": "e3 wspiera d4 i dopełnia solidną strukturę."
         },
-        "8": {
+        "7": {
           "0": "c4 kontroluje d5 ze skrzydła.",
           "2": "cxd5 sprawia, że pion skrzydłowy wymienia się za centralny pion.",
           "4": "Nc3 atakuje odsłoniętego hetmana, rozwijając się.",
@@ -262,6 +156,16 @@
           "9": "Czarne bronią e5 i otwierają drogę gońcowi z c8, lecz pozostają ściśnięte; Nge2 utrzymuje elastyczność twojej pozycji.",
           "11": "Czarne zabezpieczają króla, zanim pęknie napięcie w centrum, ale to ty wybierasz pierwszy; ty też zrób roszadę."
         },
+        "3": {
+          "1": "Czarne kopiują twoją presję na skrzydle i walczą o d4, lecz odbijają lustrzanie bez przewagi ruchu; Nc3 rozwija się pierwszy.",
+          "3": "Czarne rozwijają się w stronę d4 i trzymają symetrię, lecz kopiują biernie; g3 przygotowuje twoją presję na długiej przekątnej.",
+          "5": "Czarne budują to samo fianchetto i odkładają konflikt w centrum; Bg2 spotyka się z nim na przekątnej.",
+          "7": "Czarne dopełniają lustro i kontrolują d4, lecz wciąż tylko reagują; e4 zapewnia ci kleszcze Botwinnika.",
+          "9": "Czarne wspierają ideę …e5 i otwierają gońca, lecz pozostają w tyle pod względem przestrzeni; Nge2 zachowuje elastyczność.",
+          "11": "Czarne chwytają przestrzeń w centrum i odbijają twoje kleszcze, lecz tworzą stały cel; d3 dopełnia twój mur.",
+          "13": "Czarne rozwijają się, naśladując trasę twojego skoczka, lecz pozostają reaktywne; roszada kończy rozwój pierwsza.",
+          "15": "Czarne roszują w symetrycznej strukturze, lecz nie mają własnego planu; twoje dodatkowe tempo wybiera moment przełamania."
+        },
         "4": {
           "1": "Czarne kopiują twoją presję na skrzydle i walczą o d4, lecz odbijają lustrzanie bez przewagi ruchu; Nc3 rozwija się pierwszy.",
           "3": "Czarne rozwijają się w stronę d4 i trzymają symetrię, lecz kopiują biernie; g3 przygotowuje twoją presję na długiej przekątnej.",
@@ -273,16 +177,6 @@
           "15": "Czarne roszują w symetrycznej strukturze, lecz nie mają własnego planu; twoje dodatkowe tempo wybiera moment przełamania."
         },
         "5": {
-          "1": "Czarne kopiują twoją presję na skrzydle i walczą o d4, lecz odbijają lustrzanie bez przewagi ruchu; Nc3 rozwija się pierwszy.",
-          "3": "Czarne rozwijają się w stronę d4 i trzymają symetrię, lecz kopiują biernie; g3 przygotowuje twoją presję na długiej przekątnej.",
-          "5": "Czarne budują to samo fianchetto i odkładają konflikt w centrum; Bg2 spotyka się z nim na przekątnej.",
-          "7": "Czarne dopełniają lustro i kontrolują d4, lecz wciąż tylko reagują; e4 zapewnia ci kleszcze Botwinnika.",
-          "9": "Czarne wspierają ideę …e5 i otwierają gońca, lecz pozostają w tyle pod względem przestrzeni; Nge2 zachowuje elastyczność.",
-          "11": "Czarne chwytają przestrzeń w centrum i odbijają twoje kleszcze, lecz tworzą stały cel; d3 dopełnia twój mur.",
-          "13": "Czarne rozwijają się, naśladując trasę twojego skoczka, lecz pozostają reaktywne; roszada kończy rozwój pierwsza.",
-          "15": "Czarne roszują w symetrycznej strukturze, lecz nie mają własnego planu; twoje dodatkowe tempo wybiera moment przełamania."
-        },
-        "6": {
           "1": "Czarne rozwijają się elastycznie, ale nie roszczą sobie praw do centrum; Nc3 rozwija się bez ujawniania twoich planów.",
           "3": "Czarne przygotowują fianchetto na skrzydle królewskim, lecz rezygnują z natychmiastowej obecności w centrum; g3 kontestuje tę samą przekątną.",
           "5": "Czarne kontrolują d4 z daleka, ale nie mają centrum pionowego; Bg2 otwiera długą przekątną.",
@@ -290,14 +184,14 @@
           "9": "Czarne wspierają …e5 pozostając zwartymi, ale godzą się z małą przestrzenią; Nge2 zostawia f4 wolnym.",
           "11": "Czarne wreszcie zdobywają przestrzeń w centrum, lecz blokują gońca g7; d3 domyka twoją ścianę przed ekspansją."
         },
-        "7": {
+        "6": {
           "1": "Czarne przygotowują …d5 i trzymają solidne centrum, ale blokują gońca na c8; Nc3 obserwuje d5.",
           "3": "Czarne zajmują centrum bezpośrednio, lecz pozwalają twojemu pionowi flankowemu bić do przodu; cxd5 przyjmuje wymianę.",
           "5": "Czarne odrabiają materiał i zachowują centralnego piona, ale otwierają linie; d4 zajmuje teraz środek.",
           "7": "Czarne rozwijają się i zachowują solidność, lecz pokazują strukturę; Bg5 wiąże, zanim pozycja się ustabilizuje.",
           "9": "Czarne zrywają wiązanie i szykują roszadę, ale bronią się zamiast kontratakować; e3 umacnia twoje centrum."
         },
-        "8": {
+        "7": {
           "1": "Czarne odpowiadają na piona flankowego centrum, lecz pozwalają na korzystną wymianę; cxd5 usuwa go.",
           "3": "Czarne odrabiają materiał hetmanem, ale wystawiają go zbyt wcześnie; Nc3 atakuje rozwijając się.",
           "5": "Czarne utrzymują hetmana aktywnym i celują w c3, lecz tracą na niego kolejne tempo; Nf3 rozwija się swobodnie.",

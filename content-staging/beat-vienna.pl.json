@@ -4,26 +4,15 @@
       "title": "Zmierz się z wiedeńską od pierwszego ruchu",
       "intro": "Odpowiesz na wiedeńską własnymi rękami: skontrolujesz gambit przez ...d5, użyjesz bicia Frankenstein-Dracula przeciwko Gc4 i zachowasz aktywność przeciwko spokojnym wersjom.",
       "steps": [
-        "To obraz anty-gambitu: twój skoczek jest bezpieczny na e4, twój król jest bezpieczny, a Białe wciąż muszą uzasadnić osłabiające f4. Zbuduj drogę samodzielnie.",
+        "To obraz anty-gambitu, twój skoczek jest bezpieczny na e4, twój król jest bezpieczny.",
         "Zagraj główną odpowiedź na gambit wiedeński, prowadzony ruch po ruchu.",
         "Powtórz z pamięci antidotum na gambit wiedeński.",
-        "Dlaczego ...d5 jest kluczową odpowiedzią na gambit wiedeński?",
         "Białe wybierają Bc4. Przejdź ostrożnie kontrę Frankensteina-Draculi.",
         "Powtórz z pamięci obronę Frankensteina-Draculi.",
-        "Białe grają spokojną Wiedeńską. Z pamięci zwiąż ważnego skoczka i dokończ rozwinięcie.",
-        "Białe grają fianchetto. Z pamięci uderz w centrum, zanim goniec stanie się silny.",
-        "Znasz teraz cztery odpowiedzi na Wiedeńską. Zasada jest prosta: na f4 odpowiadaj ...d5, na Bc4 odpowiadaj taktycznym biciem, a na spokojną grę aktywnym rozwojem."
+        "Białe grają spokojną Wiedeńską.",
+        "Białe grają fianchetto. Z pamięci uderz w centrum, zanim goniec.",
+        "Znasz teraz cztery odpowiedzi na Wiedeńską."
       ],
-      "why": {
-        "3": "Gambit chce ...exf4, gdy e5 kopie twojego skoczka, a Białe budują szerokie centrum. ...d5 kontratakuje natychmiast, więc skoczek później ląduje na e4 z sensem."
-      },
-      "options": {
-        "3": [
-          "Podważa centrum, zanim Białe zdążą kopnąć skoczka przez e5",
-          "Od razu wygrywa piona f4, bo białe nie mogą go już bronić",
-          "Uniemożliwia białym kiedykolwiek wyprowadzenie hetmana na f3 lub h5"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Opanuj centrum i daj Białym piona e4, którego muszą bronić.",
@@ -43,6 +32,14 @@
           "11": "Rozwijaj się i osłoń króla, zanim otworzysz linię e.",
           "13": "Zrób roszadę z centrum przy równym materiale i aktywnych figurach."
         },
+        "3": {
+          "1": "Opanuj centrum i daj Białym piona e4, którego muszą bronić.",
+          "3": "Atakuj e4 i zachęć gracza wiedeńskiego do ujawnienia f4, zanim się zobowiążesz.",
+          "5": "Bierz piona: jeśli Białe go odbiją, ...d5 widełkuje gońca i skoczka.",
+          "7": "Wycofaj się z zyskiem czasu, atakując gońca na c4 i kryjąc f7.",
+          "9": "Rozwijaj gońca i przygotuj roszadę; spokojne ruchy osłabiają Qh5.",
+          "11": "Rozwijaj się ku centrum i zwiększaj presję na luźną pozycję Białych."
+        },
         "4": {
           "1": "Opanuj centrum i daj Białym piona e4, którego muszą bronić.",
           "3": "Atakuj e4 i zachęć gracza wiedeńskiego do ujawnienia f4, zanim się zobowiążesz.",
@@ -54,20 +51,12 @@
         "5": {
           "1": "Opanuj centrum i daj Białym piona e4, którego muszą bronić.",
           "3": "Atakuj e4 i zachęć gracza wiedeńskiego do ujawnienia f4, zanim się zobowiążesz.",
-          "5": "Bierz piona: jeśli Białe go odbiją, ...d5 widełkuje gońca i skoczka.",
-          "7": "Wycofaj się z zyskiem czasu, atakując gońca na c4 i kryjąc f7.",
-          "9": "Rozwijaj gońca i przygotuj roszadę; spokojne ruchy osłabiają Qh5.",
-          "11": "Rozwijaj się ku centrum i zwiększaj presję na luźną pozycję Białych."
-        },
-        "6": {
-          "1": "Opanuj centrum i daj Białym piona e4, którego muszą bronić.",
-          "3": "Atakuj e4 i zachęć gracza wiedeńskiego do ujawnienia f4, zanim się zobowiążesz.",
           "5": "Rozwijaj się symetrycznie i kontroluj d4; teraz Białe muszą ogłosić plan.",
           "7": "Zwiąż skoczka, który broni e4, i przygotuj się na zniszczenie koordynacji Białych.",
           "9": "Zrób roszadę, zanim napięcie w centrum otworzy szachownicę.",
           "11": "Zabezpiecz e5 i otwórz gońca na białych polach bez osłabiania króla."
         },
-        "7": {
+        "6": {
           "1": "Opanuj centrum i daj Białym piona e4, którego muszą bronić.",
           "3": "Atakuj e4 i zachęć gracza wiedeńskiego do ujawnienia f4, zanim się zobowiążesz.",
           "5": "Uderz, zanim fianchetto się ułoży; centrum liczy się bardziej niż symetria.",
@@ -95,6 +84,14 @@
           "10": "Białe budują szerokie centrum, które gambit miał wykupić.",
           "12": "Białe rozwijają się wokół hetmana i przygotowują bezpieczne wyrównanie."
         },
+        "3": {
+          "0": "Białe zajmują centrum i otwierają linie dla szybkiej gry figurami.",
+          "2": "Białe bronią e4, zachowując f4 i wczesne ruchy hetmanem.",
+          "4": "Białe celują w f7 i liczą, że bicie skoczkiem to tylko chciwość.",
+          "6": "Białe atakują e5 i spoglądają na f7, próbując zamienić pozycję w pułapkę.",
+          "8": "Białe trzymają gońca wymierzonego w f7 na późniejszy odkryty strzał.",
+          "10": "Białe wreszcie się rozwijają i szukają Nb5 lub presji na e5."
+        },
         "4": {
           "0": "Białe zajmują centrum i otwierają linie dla szybkiej gry figurami.",
           "2": "Białe bronią e4, zachowując f4 i wczesne ruchy hetmanem.",
@@ -106,20 +103,12 @@
         "5": {
           "0": "Białe zajmują centrum i otwierają linie dla szybkiej gry figurami.",
           "2": "Białe bronią e4, zachowując f4 i wczesne ruchy hetmanem.",
-          "4": "Białe celują w f7 i liczą, że bicie skoczkiem to tylko chciwość.",
-          "6": "Białe atakują e5 i spoglądają na f7, próbując zamienić pozycję w pułapkę.",
-          "8": "Białe trzymają gońca wymierzonego w f7 na późniejszy odkryty strzał.",
-          "10": "Białe wreszcie się rozwijają i szukają Nb5 lub presji na e5."
-        },
-        "6": {
-          "0": "Białe zajmują centrum i otwierają linie dla szybkiej gry figurami.",
-          "2": "Białe bronią e4, zachowując f4 i wczesne ruchy hetmanem.",
           "4": "Białe rozwijają się normalnie i mogą przejść do spokojniejszych struktur włoskich.",
           "6": "Białe celują w f7, ale nie mają już tego samego wczesnego wyskoku hetmanem.",
           "8": "Białe usuwają króla z centrum, zanim pęknie napięcie.",
           "10": "Białe utrzymują zwarte centrum i czekają, aż twój goniec się zdecyduje."
         },
-        "7": {
+        "6": {
           "0": "Białe zajmują centrum i otwierają linie dla szybkiej gry figurami.",
           "2": "Białe bronią e4, zachowując f4 i wczesne ruchy hetmanem.",
           "4": "Białe wybierają powolne fianchetto i liczą na kontrolę centrum z dystansu.",
@@ -133,111 +122,30 @@
       "title": "Wykorzystaj luźność wiedeńskiej",
       "intro": "Wiedeńska ukrywa agresję za Sc3, ale f4 osłabia króla, a Hf3 może blokować własnego skoczka białych. Naucz się, jak czarne zamieniają te koszty w centralną kontrgrę.",
       "steps": [
-        "Pozycja gambitowa to rachunek. Białe otworzyły linię f i zbudowały d4-e5, ale król jest luźniejszy, a hetman zużył ruch na f3. Twoje figury są naturalne i bezpieczne.",
-        "Dlaczego zgarnianie pionka f4 jest zwykle błędem Czarnego?",
+        "Pozycja gambitowa to rachunek.",
         "Białe właśnie pchnęły f4. Wybierz ruch, który odbiera gambitowi sens.",
-        "Bc4 wygląda jak normalny ruch rozwojowy, ale Nc3 blokuje pionka c, a f2 jest delikatne. ...Nxe4 sprawdza, czy Białe rozumieją taktykę Frankensteina-Draculi.",
-        "Wykorzystaj luźną kolejność ruchów. Weź pionka centralnego, a potem wróć przez widełki.",
-        "Odbuduj z pamięci antidotum na gambit, kończąc z bezpiecznym skoczkiem i zroszadowanym królem.",
-        "Qf3 jest szybkie, ale kosztowne. Hetman blokuje skoczka królewskiego, więc Białe często potrzebują niezręcznego rozwoju Nge2. Czarny może wzmocnić e4 zamiast uciekać."
+        "Bc4 wygląda jak normalny ruch rozwojowy, ale Nc3 blokuje pionka c, a f2 jest delikatne.",
+        "Weź pionka centralnego, a potem wróć przez widełki.",
+        "Qf3 jest szybkie, ale kosztowne."
       ],
       "why": {
-        "1": "Po ...exf4 Białe grają e5 i skoczek nie ma pola do przodu. Pionek gambitowy kosztuje Białe niewiele, bo Czarny płaci czasem, kontrolą centrum i bezpieczeństwem króla.",
-        "2": "...d5! kontratakuje, zanim e5 zdąży kopnąć skoczka. Centrum staje się walką, którą Czarny wita, a nie pułapką, którą akceptuje.",
-        "4": "...Nxe4! działa, bo ...d5 tworzy widełki na gońca i skoczka po odbiciu Białych. Czarny tymczasowo inwestuje figurę i odzyskuje ją z kontrolą centrum."
-      },
-      "options": {
-        "1": [
-          "Białe kopią skoczka przez e5 i zdobywają centrum z tempem",
-          "Pion f jest broniony przez hetmana, więc tak naprawdę nie da się go zdobyć",
-          "Czarne od razu tracą prawo do roszady i król utyka w miejscu"
-        ]
-      },
-      "notes": {
-        "5": {
-          "1": "Opanuj centrum i daj Białym piona e4, którego muszą bronić.",
-          "3": "Atakuj e4 i zachęć gracza wiedeńskiego do ujawnienia f4, zanim się zobowiążesz.",
-          "5": "Kontruj w centrum; przyjęcie f4 tylko pomaga Białym wyprzeć twojego skoczka.",
-          "7": "Odzyskaj piona i postaw skoczka tam, gdzie Białe muszą tracić na niego czas.",
-          "9": "Dokarm skoczka zamiast go wycofywać; twoje szerokie centrum jest antidotum.",
-          "11": "Rozwijaj się i osłoń króla, zanim otworzysz linię e.",
-          "13": "Zrób roszadę z centrum przy równym materiale i aktywnych figurach."
-        }
-      },
-      "theirNotes": {
-        "5": {
-          "0": "Białe zajmują centrum i otwierają linie dla szybkiej gry figurami.",
-          "2": "Białe bronią e4, zachowując f4 i wczesne ruchy hetmanem.",
-          "4": "Białe oferują piona f, licząc, że przyjęcie pozwoli e5 wyprzeć twojego skoczka.",
-          "6": "Białe usuwają twojego piona centralnego i otwierają linię f przed rozwojem figur.",
-          "8": "Białe szybko atakują e4, ale hetman blokuje teraz skoczka królewskiego.",
-          "10": "Białe budują szerokie centrum, które gambit miał wykupić.",
-          "12": "Białe rozwijają się wokół hetmana i przygotowują bezpieczne wyrównanie."
-        }
+        "1": "...d5! kontratakuje, zanim e5 zdąży kopnąć skoczka. Centrum staje się walką, którą Czarny wita, a nie pułapką, którą akceptuje.",
+        "3": "...Nxe4! działa, bo ...d5 tworzy widełki na gońca i skoczka po odbiciu Białych. Czarny tymczasowo inwestuje figurę i odzyskuje ją z kontrolą centrum."
       }
     },
     "beat-vienna-2": {
       "title": "Pułapki wiedeńskiej odwrócone",
       "intro": "Gracze wiedeńskiej polegają na tempie: przynęcie pionem f4, ataku Hh5 i taktycznych trikach wokół f7. Poznaj ich zamiary, a potem odwróć te same triki porządku ruchów przeciwko nim.",
       "steps": [
-        "Pierwsza pułapka wiedeńska to akceptacja. Pionek f wygląda na wolnego, ale czeka e5 i twój skoczek cofa się. Kontra ...d5 usuwa pułapkę, zanim się zacznie.",
-        "Przejdź z pamięci bezpieczną drogą gambitu wiedeńskiego i zauważ każdą przynętę pionkową.",
-        "Jaki jest sygnał ostrzegawczy, gdy Białe grają f4 tak wcześnie?",
-        "Pułapka Frankensteina-Draculi zaczyna się od Qh5. Białe atakują e5 i spoglądają na f7, licząc na twoją panikę. Spokojne wycofanie ...Nd6 atakuje gońca i utrzymuje wszystko pod kontrolą.",
-        "Powtórz z pamięci bezpieczną drogę Frankensteina-Draculi.",
+        "Pierwsza pułapka wiedeńska to akceptacja.",
+        "Pułapka Frankensteina-Draculi zaczyna się od Qh5.",
         "Hetman Białych wyskoczył. Znajdź spokojny odwrót skoczka, który rozbraja pułapkę.",
-        "Biały skopiował włoską strukturę bez właściwego wsparcia. Ukarz luźną kolejność posunięć.",
-        "Wiedeńska jest groźna tylko wtedy, gdy przyjmiesz jej ramy. Kontruj gambit w centrum, spokojnie odpowiadaj na skoki hetmana i w wolnych wariantach wiąż lub wymieniaj kluczowych obrońców białego."
+        "Ukarz luźną kolejność posunięć.",
+        "Wiedeńska jest groźna tylko wtedy, gdy przyjmiesz jej ramy."
       ],
       "why": {
-        "2": "Wczesne f4 to oferta taktyczna, nie wolny pionek. Chodzi o e5 z tempem i szerokie centrum. Rozpoznaj przynętę i odpowiedz w centrum.",
-        "5": "...Nd6! to odwrót z zyskiem czasu. Atakuje gońca na c4, kryje f7 i pozostawia hetmana białych odsłoniętego.",
-        "6": "...Nxe4! to kontrapułapka. Jeśli biały odbije, ...d5 atakuje jednocześnie figury i czarny wygrywa spór o centrum."
-      },
-      "options": {
-        "2": [
-          "Białe używają kopnięcia pionkiem jako przynęty przed rozwinięciem skoczka królewskiego",
-          "Białe już złapały czarnego hetmana, więc czarne muszą natychmiast reagować",
-          "Pion f4 już nigdy nie będzie broniony, więc można go zabrać za darmo"
-        ]
-      },
-      "notes": {
-        "1": {
-          "1": "Opanuj centrum i daj Białym piona e4, którego muszą bronić.",
-          "3": "Atakuj e4 i zachęć gracza wiedeńskiego do ujawnienia f4, zanim się zobowiążesz.",
-          "5": "Kontruj w centrum; przyjęcie f4 tylko pomaga Białym wyprzeć twojego skoczka.",
-          "7": "Odzyskaj piona i postaw skoczka tam, gdzie Białe muszą tracić na niego czas.",
-          "9": "Dokarm skoczka zamiast go wycofywać; twoje szerokie centrum jest antidotum.",
-          "11": "Rozwijaj się i osłoń króla, zanim otworzysz linię e.",
-          "13": "Zrób roszadę z centrum przy równym materiale i aktywnych figurach."
-        },
-        "4": {
-          "1": "Opanuj centrum i daj Białym piona e4, którego muszą bronić.",
-          "3": "Atakuj e4 i zachęć gracza wiedeńskiego do ujawnienia f4, zanim się zobowiążesz.",
-          "5": "Bierz piona: jeśli Białe go odbiją, ...d5 widełkuje gońca i skoczka.",
-          "7": "Wycofaj się z zyskiem czasu, atakując gońca na c4 i kryjąc f7.",
-          "9": "Rozwijaj gońca i przygotuj roszadę; spokojne ruchy osłabiają Qh5.",
-          "11": "Rozwijaj się ku centrum i zwiększaj presję na luźną pozycję Białych."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Białe zajmują centrum i otwierają linie dla szybkiej gry figurami.",
-          "2": "Białe bronią e4, zachowując f4 i wczesne ruchy hetmanem.",
-          "4": "Białe oferują piona f, licząc, że przyjęcie pozwoli e5 wyprzeć twojego skoczka.",
-          "6": "Białe usuwają twojego piona centralnego i otwierają linię f przed rozwojem figur.",
-          "8": "Białe szybko atakują e4, ale hetman blokuje teraz skoczka królewskiego.",
-          "10": "Białe budują szerokie centrum, które gambit miał wykupić.",
-          "12": "Białe rozwijają się wokół hetmana i przygotowują bezpieczne wyrównanie."
-        },
-        "4": {
-          "0": "Białe zajmują centrum i otwierają linie dla szybkiej gry figurami.",
-          "2": "Białe bronią e4, zachowując f4 i wczesne ruchy hetmanem.",
-          "4": "Białe celują w f7 i liczą, że bicie skoczkiem to tylko chciwość.",
-          "6": "Białe atakują e5 i spoglądają na f7, próbując zamienić pozycję w pułapkę.",
-          "8": "Białe trzymają gońca wymierzonego w f7 na późniejszy odkryty strzał.",
-          "10": "Białe wreszcie się rozwijają i szukają Nb5 lub presji na e5."
-        }
+        "2": "...Nd6! to odwrót z zyskiem czasu. Atakuje gońca na c4, kryje f7 i pozostawia hetmana białych odsłoniętego.",
+        "3": "...Nxe4! to kontrapułapka. Jeśli biały odbije, ...d5 atakuje jednocześnie figury i czarny wygrywa spór o centrum."
       }
     }
   },

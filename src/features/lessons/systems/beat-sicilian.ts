@@ -100,8 +100,6 @@ const NC6_THEIR = {
 }
 
 const MAIN_FEN = after(MAIN)
-const NF6_FEN = after(NF6)
-const E6_FEN = after(E6)
 const IQP = after('e4 c5 c3 d5 exd5 Qxd5 d4 Nc6 Nf3 Bg4 Be2 cxd4 cxd4 e6')
 const AL_C4 = after('e4 c5 c3 d5 exd5 Qxd5 d4 e6 Nf3 Nf6 Bd3 c4')
 const AL_MATE = after('e4 c5 c3 Nf6 e5 Nd5 Bc4 Nf4 Qf3 Ng6')
@@ -124,53 +122,29 @@ const BEAT_SICILIAN_SETUP: Lesson = {
     {
       kind: 'concept',
       fen: MAIN_FEN,
-      text: l(
-        'Your target: pawns on d4 and e4 (or e5), a knight on c3, and Black’s queen or d-pawn under pressure. The Alapin is not a trick — it is a centre you understand.',
-        'Tu objetivo: peones en d4 y e4 (o e5), un caballo en c3 y la dama o el peón d negro bajo presión. La Alapin no es un truco: es un centro que entiendes.',
-      ),
+      text: l("Your target, pawns on d4 and e4 (or e5), a knight on c3.", "Tu objetivo, peones en d4 y e4 (o e5)."),
       marks: marks('key', 'd4 e4'),
       arrows: arrows('plan', 'c3d4 f3d4'),
     },
-    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: MAIN, notes: MAIN_NOTES, theirNotes: MAIN_THEIR, text: l('Black strikes with …d5. Follow the arrows and watch the queen become a target.', 'Las negras golpean con …d5. Sigue las flechas y observa cómo la dama se vuelve un objetivo.') },
+    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: MAIN, notes: MAIN_NOTES, theirNotes: MAIN_THEIR, text: l("Black strikes with …d5.", "Las negras golpean con …d5.") },
     { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: MAIN, notes: MAIN_NOTES, theirNotes: MAIN_THEIR, text: l('The …d5 main line from memory.', 'La línea principal con …d5, de memoria.') },
-    {
-      kind: 'quiz',
-      fen: after('e4 c5'),
-      text: l('Why does 2.c3 answer the Sicilian so well?', '¿Por qué 2.c3 responde tan bien a la Siciliana?'),
-      options: [
-        l('It supports d4, so …cxd4 is met by cxd4 and White keeps a full centre', 'Apoya d4, así que …cxd4 se responde con cxd4 y las blancas conservan un centro completo'),
-        l('It prepares b4, hitting the c5 pawn and dragging it away from the centre', 'Prepara b4, que golpea el peón de c5 y lo aleja del centro'),
-        l('It prepares Qa4+, pinning the d7 pawn before Black can develop', 'Prepara Da4+, clavando el peón de d7 antes de que las negras desarrollen'),
-      ],
-      answer: 0,
-      why: l(
-        'The Open Sicilian gives Black a pawn trade and a target on d4. The Alapin keeps the pawns together: c3 supports d4, and if Black takes, cxd4 recaptures toward the centre.',
-        'La Siciliana Abierta le da a las negras un cambio de peón y un objetivo en d4. La Alapin mantiene los peones juntos: c3 apoya d4, y si las negras toman, cxd4 recaptura hacia el centro.',
-      ),
-      arrows: arrows('route', 'c2c3'),
-    },
-    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: NF6, notes: NF6_NOTES, theirNotes: NF6_THEIR, text: l('Black develops with …Nf6. The knight on d5 becomes the target: play e5 and build behind it.', 'Las negras desarrollan con …Cf6. El caballo de d5 se vuelve el objetivo: juega e5 y construye detrás.') },
+    
+    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: NF6, notes: NF6_NOTES, theirNotes: NF6_THEIR, text: l("Black develops with …Nf6.", "Las negras desarrollan con …Cf6.") },
     { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: NF6, notes: NF6_NOTES, theirNotes: NF6_THEIR, text: l('The …Nf6 line from memory.', 'La línea con …Cf6, de memoria.') },
-    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: E6, notes: E6_NOTES, theirNotes: E6_THEIR, text: l('Black plays …e6 and builds a French wall. From memory: take space and fix the chain.', 'Las negras juegan …e6 y construyen un muro francés. De memoria: gana espacio y fija la cadena.') },
-    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: NC6, notes: NC6_NOTES, theirNotes: NC6_THEIR, text: l('Black develops with …Nc6. From memory: full centre, then e5 and Nh4.', 'Las negras desarrollan con …Cc6. De memoria: centro completo, luego e5 y Ch4.') },
+    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: E6, notes: E6_NOTES, theirNotes: E6_THEIR, text: l("Black plays …e6 and builds a French wall.", "Las negras juegan …e6 y construyen un muro francés.") },
+    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: NC6, notes: NC6_NOTES, theirNotes: NC6_THEIR, text: l("Black develops with …Nc6.", "Las negras desarrollan con …Cc6.") },
     {
       kind: 'concept',
       fen: MAIN_FEN,
-      text: l(
-        'Four replies, one idea: a full centre, pieces on active squares, and the d4–d5 break or the e5 clamp. The Sicilian’s counterplay comes later — your centre comes first.',
-        'Cuatro respuestas, una idea: un centro completo, piezas en casillas activas y la ruptura d4–d5 o la pinza e5. El contrajuego siciliano llega después; tu centro va primero.',
-      ),
+      text: l("Four replies, one idea, a full centre, pieces on active squares.", "Cuatro respuestas, una idea, un centro completo."),
       marks: marks('key', 'd4 e4 e5'),
     },
     {
       kind: 'puzzle',
       fen: AL_MATE,
-      text: l('Black’s knight has wandered to g6. Punish the missing f7 defender.', 'El caballo negro se ha ido a g6. Castiga la falta de defensor de f7.'),
+      text: l("Punish the missing f7 defender.", "Castiga la falta de defensor de f7."),
       moves: uci(AL_MATE, 'Qxf7#'),
-      why: l(
-        'Qxf7 is mate: the bishop on c4 covers the diagonal and the knight on f6 is gone. The wandering knight trap is the Alapin’s fastest win.',
-        'Dxf7 es mate: el alfil de c4 cubre la diagonal y el caballo de f6 ya no está. La trampa del caballo errante es la victoria más rápida de la Alapin.',
-      ),
+      why: l("Qxf7 is mate: the bishop on c4 covers the diagonal and the knight on f6 is gone. The wandering knight trap is the Alapin’s fastest win.", "Dxf7 es mate: el alfil de c4 cubre la diagonal y el caballo de f6 ya no está."),
       arrows: arrows('key', 'f3f7 c4f7'),
       marks: marks('key', 'f7'),
     },
@@ -192,88 +166,30 @@ const BEAT_SICILIAN_1: Lesson = {
     {
       kind: 'concept',
       fen: IQP,
-      text: l(
-        'Structure one: the isolated d-pawn. Black’s queen is active but the d5 pawn has no pawn partner. Put a knight on c3, a bishop on e2, castle, and play d4–d5 or pile on d5.',
-        'Estructura uno: el peón aislado. La dama negra está activa pero el peón de d5 no tiene compañero. Coloca un caballo en c3, un alfil en e2, enroca y juega d4–d5 o acumula presión sobre d5.',
-      ),
+      text: l("Structure one: the isolated d-pawn.", "Estructura uno: el peón aislado."),
       marks: marks('weak', 'd5'),
       arrows: arrows('plan', 'd4d5 c3d5'),
     },
-    {
-      kind: 'concept',
-      fen: NF6_FEN,
-      text: l(
-        'Structure two: the e5 chain. The pawn on e5 takes f6 and d6 away from Black. Your plan is on the kingside: Bc4–b3, Nbd2–f1–g3, and a slow build against f7.',
-        'Estructura dos: la cadena con e5. El peón de e5 le quita f6 y d6 a las negras. Tu plan está en el flanco de rey: Ac4–b3, Cbd2–f1–g3 y una construcción lenta contra f7.',
-      ),
-      marks: marks('key', 'e5 f7'),
-      arrows: arrows('plan', 'c4b3 d2f1 f1g3'),
-    },
-    {
-      kind: 'quiz',
-      fen: IQP,
-      text: l('Why does Nc3 come with tempo in the …d5 line?', '¿Por qué Cc3 gana tiempo en la línea con …d5?'),
-      options: [
-        l('The knight attacks the queen on d5 and supports the d4–d5 break', 'El caballo ataca a la dama de d5 y apoya la ruptura d4–d5'),
-        l('It guards the e4 square and stops ...Qe4+ from trading queens', 'Cubre la casilla e4 e impide que ...De4+ cambie las damas'),
-        l('It prepares queenside castling and a quick attack on the king', 'Prepara el enroque largo y un ataque rápido contra el rey'),
-      ],
-      answer: 0,
-      why: l(
-        'Black’s queen is on d5. Nc3 hits it, gains a tempo, and puts the knight on the square that supports d5. Every piece should join the fight against the isolated pawn.',
-        'La dama negra está en d5. Cc3 la golpea, gana un tiempo y coloca al caballo en la casilla que apoya d5. Cada pieza debe unirse a la lucha contra el peón aislado.',
-      ),
-      arrows: arrows('key', 'c3d5'),
-      marks: marks('key', 'd5'),
-    },
+    
+    
     {
       kind: 'puzzle',
       fen: AL_NH4,
-      text: l('Black’s bishop on f5 is loose. Find the knight jump that attacks it.', 'El alfil negro de f5 está flojo. Encuentra el salto de caballo que lo ataca.'),
+      text: l("Find the knight jump that attacks it.", "Encuentra el salto de caballo que lo ataca."),
       moves: uci(AL_NH4, 'Nh4'),
-      why: l(
-        'Nh4 hits the f5 bishop and prepares to trade it. The bishop must move or be exchanged, and your e5 pawn keeps the centre fixed — the standard plan against …Bf5.',
-        'Ch4 ataca al alfil de f5 y prepara cambiarlo. El alfil debe moverse o cambiarse, y tu peón de e5 mantiene fijo el centro: el plan estándar contra …Af5.',
-      ),
+      why: l("Nh4 hits the f5 bishop and prepares to trade it.", "Ch4 ataca al alfil de f5 y prepara cambiarlo. El alfil debe moverse o cambiarse, y tu peón de e5 mantiene fijo el centro: el plan estándar contra …Af5."),
       arrows: arrows('key', 'f3h4 f5h7'),
       marks: marks('key', 'h4 f5'),
     },
-    {
-      kind: 'walk',
-      fen: START,
-      side: 'w',
-      mode: 'recall',
-      line: MAIN,
-      notes: MAIN_NOTES,
-      theirNotes: MAIN_THEIR,
-      text: l('Rebuild the IQP position from memory and stop where the pressure starts.', 'Reconstruye la posición del peón aislado de memoria y detente donde empieza la presión.'),
-    },
+    
     {
       kind: 'concept',
-      fen: E6_FEN,
-      text: l(
-        'Structure three: the French wall. Black’s …e6 and …d5 block the c8 bishop. Your plan is the kingside and the queenside squeeze: a3, b4, and a knight on f3–h4 or d2–b3.',
-        'Estructura tres: el muro francés. Los peones …e6 y …d5 negros bloquean al alfil de c8. Tu plan es el flanco de rey y la presión en el flanco de dama: a3, b4 y un caballo en f3–h4 o d2–b3.',
-      ),
+      fen: after("Nh4 Be4 Be3 Nf5", AL_NH4),
+      text: l("Structure three: the French wall. Black’s …e6 and …d5 block the c8 bishop.", "Estructura tres: el muro francés."),
       marks: marks('weak', 'c8'),
       arrows: arrows('plan', 'a2a3 b2b4'),
     },
-    {
-      kind: 'quiz',
-      fen: E6_FEN,
-      text: l('What is Black’s permanent problem in the French wall?', '¿Cuál es el problema permanente de las negras en el muro francés?'),
-      options: [
-        l('The c8 bishop is blocked by its own …e6 and …d5 pawns', 'El alfil de c8 está bloqueado por sus propios peones …e6 y …d5'),
-        l('The king is already exposed, because f7 has no defender left', 'El rey ya está expuesto, porque f7 no tiene ningún defensor'),
-        l('Black has no queenside pawn moves left to start counterplay', 'Las negras no tienen jugadas de peón en el flanco de dama para crear contrajuego'),
-      ],
-      answer: 0,
-      why: l(
-        'A bishop behind its own chain is nearly a spectator. That is why the French player needs …b6 and …Bb7 or a bishop trade. Your space on the kingside is the other half of the same coin.',
-        'Un alfil detrás de su propia cadena es casi un espectador. Por eso el jugador francés necesita …b6 y …Ab7 o cambiar el alfil. Tu espacio en el flanco de rey es la otra cara de la misma moneda.',
-      ),
-      marks: marks('weak', 'c8'),
-    },
+    
   ],
 }
 
@@ -292,73 +208,25 @@ const BEAT_SICILIAN_2: Lesson = {
     {
       kind: 'concept',
       fen: AL_C4,
-      text: l(
-        'Black’s …c4 hits your d3 bishop and fixes the queenside. The tempting Qa4+ looks like a tempo gain, but …b5! blocks the check and attacks the queen, and the bishop on d3 falls next.',
-        'El …c4 negro golpea a tu alfil de d3 y fija el flanco de dama. La tentadora Da4+ parece ganar un tiempo, pero ¡…b5! bloquea el jaque y ataca a la dama, y el alfil de d3 cae después.',
-      ),
+      text: l("Black’s …c4 hits your d3 bishop and fixes the queenside.", "El …c4 negro golpea a tu alfil de d3 y fija el flanco de dama."),
       marks: marks('weak', 'd3 c4'),
       arrows: arrows('threat', 'c4d3 d8a5'),
     },
-    {
-      kind: 'quiz',
-      fen: AL_C4,
-      text: l('Why is 7.Qa4+ a mistake here?', '¿Por qué 7.Da4+ es un error aquí?'),
-      options: [
-        l('…b5! blocks the check, attacks the queen, and the d3 bishop is lost', '¡…b5! bloquea el jaque, ataca a la dama y el alfil de d3 se pierde'),
-        l('It allows …Qxd4 at once, because the queen no longer guards d4', 'Permite …Dxd4 de inmediato, porque la dama ya no protege d4'),
-        l('It lets Black castle long with tempo, hitting the d4 pawn twice', 'Permite a las negras enrocar largo ganando tiempo y atacar dos veces el peón de d4'),
-      ],
-      answer: 0,
-      why: l(
-        'A check is not a tempo if the block also attacks you. Be2 is the quiet move: it saves the bishop and keeps the centre. The trap works because Qa4+ looks active.',
-        'Un jaque no es un tiempo si el bloqueo también te ataca. Ae2 es la jugada tranquila: salva el alfil y mantiene el centro. La trampa funciona porque Da4+ parece activa.',
-      ),
-      arrows: arrows('key', 'b7b5 a4d1 c4d3'),
-      marks: marks('weak', 'd3'),
-    },
-    {
-      kind: 'walk',
-      fen: START,
-      side: 'w',
-      mode: 'recall',
-      line: 'e4 c5 c3 d5 exd5 Qxd5 d4 e6 Nf3 Nf6 Bd3 c4 Be2 Nc6 Nbd2',
-      notes: {
-        0: l('e4.', 'e4.'),
-        2: l('c3: the Alapin.', 'c3: la Alapin.'),
-        4: l('Trade on d5 and make the queen recapture.', 'Cambia en d5 y haz que la dama recapture.'),
-        6: l('Build the centre.', 'Construye el centro.'),
-        8: l('Develop and cover d4.', 'Desarrolla y cubre d4.'),
-        10: l('The bishop takes the b1–h7 diagonal.', 'El alfil ocupa la diagonal b1–h7.'),
-        12: l('The quiet move: Be2 saves the bishop and refuses the Qa4+ bait.', 'La jugada tranquila: Ae2 salva el alfil y rechaza el cebo Da4+.'),
-        14: l('The knight supports the centre and prepares to meet …c4.', 'El caballo apoya el centro y prepara responder a …c4.'),
-      },
-      theirNotes: {
-        1: l('Black trades a flank pawn for the centre.', 'Las negras cambian un peón de flanco por el centro.'),
-        3: l('Black strikes the centre with …d5.', 'Las negras golpean el centro con …d5.'),
-        5: l('Black recaptures with the queen.', 'Las negras recapturan con la dama.'),
-        7: l('Black builds the French wall.', 'Las negras construyen el muro francés.'),
-        9: l('Black develops and attacks e4.', 'Las negras desarrollan y atacan e4.'),
-        11: l('Black grabs space with …c4 and attacks the d3 bishop.', 'Las negras ganan espacio con …c4 y atacan al alfil de d3.'),
-        13: l('Black develops and keeps the queenside fixed.', 'Las negras desarrollan y mantienen fijo el flanco de dama.'),
-      },
-      text: l('Take the safe road: meet …c4 with Be2, not Qa4+.', 'Toma el camino seguro: responde a …c4 con Ae2, no con Da4+.'),
-    },
+    
+    
     {
       kind: 'puzzle',
       fen: AL_QA4,
-      text: l('Black grabbed the e4 pawn, but the a4–e8 diagonal is open. Win the piece back with check.', 'Las negras tomaron el peón de e4, pero la diagonal a4–e8 está abierta. Recupera la pieza con jaque.'),
+      text: l("Win the piece back with check.", "Recupera la pieza con jaque."),
       moves: uci(AL_QA4, 'Qa4+ Nc6 Qxe4'),
-      why: l(
-        'Qa4+ checks the king and attacks the knight on e4. After the forced block, Qxe4 wins the piece. The trap is the free pawn: the knight on e4 and the king share a diagonal.',
-        'Da4+ da jaque al rey y ataca al caballo de e4. Tras el bloqueo forzado, Dxe4 gana la pieza. La trampa es el peón gratis: el caballo de e4 y el rey comparten diagonal.',
-      ),
+      why: l("Qa4+ checks the king and attacks the knight on e4. After the forced block, Qxe4 wins the piece.", "Da4+ da jaque al rey y ataca al caballo de e4. Tras el bloqueo forzado, Dxe4 gana la pieza."),
       arrows: arrows('key', 'd1a4 a4e4'),
       marks: marks('key', 'e4 a4'),
     },
     {
       kind: 'puzzle',
       fen: AL_BB5,
-      text: l('Black took the queen on d1. Ignore it: the b5 check wins everything back.', 'Las negras tomaron la dama en d1. Ignóralo: el jaque en b5 lo recupera todo.'),
+      text: l("Ignore it: the b5 check wins everything back.", "Ignóralo: el jaque en b5 lo recupera todo."),
       moves: uci(AL_BB5, 'Bb5+ Qd7 Bxd7+ Kd8 Nxf7+ Kxd7 Kxd1 Nf6 Nxh8'),
       why: l(
         'Bb5+ forces the queen to block, Bxd7+ drags the king out, and Nxf7+ forks king and rook. The queen on d1 was bait; the checks are worth more.',
@@ -379,29 +247,11 @@ const BEAT_SICILIAN_2: Lesson = {
       arrows: arrows('key', 'f3f7 c4f7'),
       marks: marks('key', 'f7'),
     },
-    {
-      kind: 'quiz',
-      fen: AL_BB5,
-      text: l('Why does Bb5+ work even though Black is a queen up?', '¿Por qué funciona Ab5+ aunque las negras tengan una dama de más?'),
-      options: [
-        l('The checks come first: the king is dragged out and the knight forks the rook, so material follows', 'Primero vienen los jaques: el rey es arrastrado y el caballo da horquilla a la torre, así que el material llega después'),
-        l('Because Black’s queen is stuck on d8 and can never reach the kingside defence in time', 'Porque la dama negra está atascada en d8 y nunca llega a tiempo a defender el flanco de rey'),
-        l('Because Black can no longer castle, and a king stuck on e8 always loses to two bishops', 'Porque las negras ya no pueden enrocar, y un rey atascado en e8 siempre pierde ante dos alfiles'),
-      ],
-      answer: 0,
-      why: l(
-        'A queen win only counts if the king survives. Here every White move is a check, so Black never gets a free move to consolidate. Count checks before material.',
-        'Ganar una dama solo cuenta si el rey sobrevive. Aquí cada jugada blanca es jaque, así que las negras nunca tienen un turno libre para consolidar. Cuenta los jaques antes que el material.',
-      ),
-      marks: marks('key', 'b5 f7'),
-    },
+    
     {
       kind: 'concept',
-      fen: MAIN_FEN,
-      text: l(
-        'Three triggers: a queen on d5 with a loose knight on c6, a king on e8 behind its own pieces, and a knight that leaves f6. Spot the trigger, calculate the checks, and the trap becomes yours.',
-        'Tres detonantes: una dama en d5 con un caballo de c6 flojo, un rey en e8 detrás de sus propias piezas y un caballo que deja f6. Ve el detonante, calcula los jaques y la trampa se vuelve tuya.',
-      ),
+      fen: after("Qxf7#", AL_MATE),
+      text: l("Spot the trigger — loose queen, caged king, missing defender.", "Encuentra el detonante: dama suelta, rey encerrado, defensor ausente."),
       marks: marks('key', 'd5 c6 f7'),
       arrows: arrows('threat', 'a4e4 f1b5 f3f7'),
     },

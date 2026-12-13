@@ -2,338 +2,178 @@
   "lessons": {
     "checkmate-patterns-back-rank": {
       "title": "Mats du couloir",
-      "intro": "Un roi derrière trois pions jamais avancés n’a pas d’air. Une tour ou une dame qui atterrit sur la dernière rangée termine la partie. Apprends à le voir pour toi, et contre toi.",
+      "intro": "Trois pions jamais bougés enferment le roi ; l’échec en dernière rangée fait mat.",
       "steps": [
-        "Le motif : les propres pions noirs f7, g7 et h7 sont les barreaux de la cage. Une tour en e8 fait échec le long de la rangée et toutes les cases de fuite sont déjà bouchées. Cherche-le dès que la dernière rangée n’a plus de défenseur.",
-        "Le remède, c’est la « luft » : un pas de pion comme …h6 offre une case au roi. Désormais Ke8+ n’est qu’un échec : Kh7 et l’attaque est finie. Avant d’attaquer, dépense un temps pour ta propre luft ; avant de mater, compte qui garde sa dernière rangée.",
-        "Les Blancs jouent. Les deux tours noires sont parties chasser à l’aile dame. Punis-les en un coup.",
-        "Les Blancs jouent : mat en 2. Quelle pièce noire est la seule gardienne de la dernière rangée ?",
-        "Les Blancs jouent : mat en 3. Ta dame et ta tour sont déjà sur la colonne f.",
-        "Les Blancs jouent : mat en 3. La tour noire c5 est la seule amie de la dernière rangée… et ta propre dernière rangée est faible aussi.",
-        "Les Blancs jouent : mat en 3. Les deux tours visent f8, mais le roi peut encore se cacher en g8. Enlève-lui d’abord cette case.",
-        "Les Blancs jouent : mat en 4. La dame noire est en e3, donc seuls les échecs comptent. Commence par le plus gros sacrifice.",
-        "Ton roi se cache derrière f2, g2, h2 et une seule tour garde ta dernière rangée. Avant de lancer ta propre attaque, quelle est la meilleure habitude ?"
+        "Ses pions enferment le roi : échec en dernière rangée, mat.",
+        "Blancs : punis les gardes absents de la dernière rangée.",
+        "Blancs : retire le seul garde de la dernière rangée.",
+        "Blancs : mat en trois avec des échecs.",
+        "Le leurre a attiré la tour : mat en dernière rangée."
       ],
       "why": {
-        "2": "Re8#. Les tours b6 et c4 ne peuvent pas revenir sur la 8e rangée, et f7, g7, h7 prennent toutes les cases de fuite. Un coup lent comme Ke2 laisserait le temps de jouer …h6 ou …Rb8 : quand la dernière rangée est vide, frappe tout de suite.",
-        "3": "Qxf8+ ! élimine la gardienne. Rxf8 est forcé, puis Rxf8# car g7 et h7 bloquent le roi. Rxf6 ? échoue sur …Qxb8 : la dame noire n’était en prise que tant que ta dame l’attaquait.",
-        "4": "Qxf7+ Kh8, puis l’appât Qf8+ ! Rxf8 Rxf8# : la tour e8 est attirée en f8 et prise avec mat pendant que g7 et h7 ferment le coin. Prendre un pion par Qxd5 ? permet …Be6, et la dame e2 commence à donner des échecs.",
-        "5": "Qc8+ ! Rxc8 Rxc8+ Qe8 Rxe8#. Le sacrifice de dame attire la tour en c8 où la tienne la prend avec échec, et la dame qui s’interpose tombe aussi. Qxe5 ?? gagne un cavalier mais tombe dans …Rxc1# : vérifie toujours d’abord ta propre dernière rangée.",
-        "6": "Bc4+ Kh8 pousse le roi dans le coin. Puis Raxf8+ ! Rxf8 Rxf8# : la tour noire f2 doit partir pour reprendre, ce qui ouvre la colonne f à ton autre tour. Rxf8+ tout de suite ? Kxf8 et le roi s’en va.",
-        "7": "Qxf7+ ! Rxf7 Rb8+ Rf8 Bxe6+ Kh8 Rxf8#. Le sacrifice attire la tour en f7, Rb8+ la force à revenir clouée sur la 8e rangée, et Bxe6+ envoie le roi en h8 : la tour clouée tombe avec mat. Rxf7 ? permet …Qe4+ et ce sont les Noirs qui font échec.",
-        "8": "Une luft comme h3 coûte un temps et supprime tous les pièges du couloir pour le reste de la partie : tes tours sont libres d’attaquer. Doubler les tours enchaîne deux pièces à la défense, et une tour noire seule en e1 peut encore mater sans les dames."
-      },
-      "options": {
-        "8": [
-          "Dépenser un temps pour une luft tranquille",
-          "Doubler les tours pour garder la 1re rangée",
-          "Échanger les dames pour éviter tout mat"
-        ]
+        "1": "Re8# : les tours sont trop loin pour revenir, f7 g7 h7 bloquent les fuites. Frappe maintenant.",
+        "2": "Qxf8+ Rxf8 Rxf8# : le sacrifice retire le garde. g7 h7 scellent le roi.",
+        "3": "Qxf7+ Kh8 Qf8+ Rxf8 Rxf8# : le leurre attire la tour en f8, les pions scellent le coin."
       }
     },
     "checkmate-patterns-anastasia": {
       "title": "Mat d’Anastasia",
-      "intro": "Un cavalier à côté du roi et une tour ou une dame sur la colonne du bord : le roi est écrasé contre le bord par son propre pion g. Le nom vient d’un vieux roman allemand ; le motif, lui, revient sans cesse dans les vraies parties.",
+      "intro": "Cavalier près du roi, tour fait échec sur la colonne du bord.",
       "steps": [
-        "Le motif : le cavalier e7 contrôle g8 et g6, le propre pion noir bouche g7, et la tour fait échec sur la colonne h. La recette : échec de cavalier en e7, le roi passe sur la colonne h, la tour ou la dame bascule.",
-        "Les Noirs jouent. Le cavalier e2 prend déjà g1 et g3 au roi blanc. Conclus.",
-        "Les Blancs jouent : mat en 2. Ton cavalier e6 surveille déjà g5 et g7.",
-        "Les Blancs jouent : mat en 2. Trouve l’échec de cavalier qui pousse le roi vers la colonne h.",
-        "Les Blancs jouent : mat en 3. D’abord l’échec de cavalier, puis amène la dame sur la colonne h.",
-        "Les Blancs jouent : mat en 3. Les Noirs proposent l’échange des dames. Accepte : la reprise t’ouvre une colonne.",
-        "Les Blancs jouent : mat en 4. La dame noire et le pion e3 sont près de ton roi, donc uniquement des échecs. Regarde ce qu’un coup de cavalier fait à la diagonale b1–h7.",
-        "Dans le mat d’Anastasia, c’est la tour qui fait échec. Quel est exactement le rôle du cavalier ?"
+        "Le cavalier couvre g8 g6 ; la tour fait échec sur la colonne h.",
+        "Noirs : le cavalier couvre déjà les fuites.",
+        "Blancs : la tour fait échec sur la colonne h.",
+        "Blancs : l’échec de cavalier pousse le roi dehors.",
+        "Roi bloqué sur la colonne h : le cavalier scelle les fuites."
       ],
       "why": {
-        "1": "…Rh5#. La tour fait échec sur la colonne h, le cavalier couvre g1 et g3, et g2 est le propre pion blanc. C’est le mat d’Anastasia vu de l’autre côté de l’échiquier.",
-        "2": "Rh3+ Bh4 Rxh4#. Le fou ne peut que s’interposer, et une fois pris le roi est enfermé : le cavalier couvre g5 et g7, la colonne h est à toi et g6 est son propre pion. Nxg5 ? échange justement le cavalier qui tisse le filet.",
-        "3": "Ne7+ Kh7 Rh4#. Le cavalier e7 couvre g8 et g6, g7 est bouchée par le propre pion noir, et la tour bascule par la 4e rangée. Nh6+ ? gxh6 ouvre l’abri du roi au lieu de l’enfermer.",
-        "4": "Ne7+ Kh7 Qh4+ Bh5 Qxh5#. Le seul bouclier noir sur la colonne h est le fou, et il tombe tout simplement. Bxf7+ ? Rxf7 donne un fou et laisse la tour défendre le long de la 7e rangée.",
-        "5": "Qxg5 hxg5 Ne7+ Kh7 Rh1#. En reprenant par …hxg5, le pion h disparaît : ta tour atteint la colonne h pendant que e7 garde g8 et g6 et que g7 est bouchée. Ne7+ d’abord ? Qxe7, et le cavalier est perdu.",
-        "6": "Ne7+ Kh8 Qxh7+ ! Kxh7 Rh2+ Qh5 Rxh5#. L’échec de cavalier ouvre aussi b1–h7, le sacrifice de dame arrache le pion h, et la tour d2 glisse sur la 2e rangée jusqu’à la colonne h. Nxg7 ? permet …Qh1+ et c’est toi qui es maté.",
-        "7": "La tour fait échec de loin, elle n’a donc pas besoin de protection, et un cavalier ne cloue jamais. Le cavalier e7 prend g8 et g6, et le propre pion g7 ferme la dernière porte. Sans le cavalier, le roi fait simplement un pas de côté."
-      },
-      "options": {
-        "7": [
-          "Prendre g8 et g6, les cases à côté de la colonne",
-          "Protéger la tour pour que le roi ne la prenne",
-          "Clouer le pion g7 pour qu’il ne bouge pas"
-        ]
+        "1": "Rh5# : le cavalier couvre g1 g3, son pion bloque g2. Mat sur la colonne du bord.",
+        "2": "Rh3+ Bh4 Rxh4# : le fou bloque seulement. Le cavalier couvre g5 g7, le pion bloque g6.",
+        "3": "Ne7+ Kh7 Rh4# : le cavalier couvre g8 g6, son pion bloque g7."
       }
     },
     "checkmate-patterns-boden": {
       "title": "Mat de Boden : deux fous en croix",
-      "intro": "Deux fous sur des diagonales qui se croisent peuvent mater seuls, tant que les propres pièces du roi bouchent ses dernières cases. La cible préférée : un roi qui a roqué du côté dame.",
+      "intro": "Deux fous croisent les diagonales ; ses pièces bloquent le roi.",
       "steps": [
-        "Le motif : le fou a6 fait échec à travers b7, le fou f4 couvre c7 et b8, et la tour et le cavalier noirs en d8 et d7 bouchent le reste. Les deux diagonales forment un X sur le roi. Cherche-le quand le pion b a quitté b7.",
-        "Les Blancs jouent. Ton fou a6 garde déjà b7 et c8. Fais entrer le second fou.",
-        "Les Noirs jouent. Les Blancs ont roqué du côté dame, et ton fou d3 prend déjà c2 et b1.",
-        "Les Blancs jouent. Les Noirs viennent de prendre en g1 et menacent …Rxd1+. Ne reprends pas : regarde c8.",
-        "Les Blancs jouent. Ton fou b6 contrôle c7 et d8. D’où l’autre fait-il échec ?",
-        "Les Blancs jouent : mat en 2. Les Noirs proposent l’échange des dames en h5. Tu as mieux : ouvrir la diagonale a6–c8.",
-        "Les Blancs jouent : mat en 3. Le roi n’a jamais roqué, et e6 protège les cases blanches devant lui.",
-        "Pourquoi le mat de Boden commence-t-il si souvent par un sacrifice en c6 ou b7 ?"
+        "Les fous croisés font échec ; ses pièces bloquent les fuites.",
+        "Blancs : amène le second fou.",
+        "Noirs : croise les fous, mat du roi petit roqué.",
+        "Blancs : ignore le vol de tour, fais mat.",
+        "Fous croisés, mat : ses pièces murent le roi."
       ],
       "why": {
-        "1": "Bxd6#. Les fous se croisent : d6 fait échec sur c7–b8 pendant que a6 couvre b7 et c8, et a7 et a8 sont noirs. Bxf6 ? n’échange qu’un fou contre un cavalier après gxf6, et le roi s’en tire.",
-        "2": "…Ba3#. Le fou e7 fait échec sur a3–c1, le fou d3 couvre c2 et b1, et d1 et d2 sont la tour et le pion blancs. …Bxf1 ? ne fait qu’échanger ton meilleur fou.",
-        "3": "Ba6#. a6 fait échec par b7, f4 couvre c7 et b8, et le cavalier et la tour en d7 et d8 emmurent le roi. Rxg1 ? permet …Nb8 qui couvre tout ; Bxd7+ ne fait que regagner une pièce.",
-        "4": "Be6#. Un fou fait échec sur e6–c8, l’autre couvre c7 et d8, et la tour et le cavalier noirs occupent b8 et b7. Un échec à la découverte comme Kd3+ a l’air brillant, mais …Kd7 et le roi sort.",
-        "5": "Qxc6+ ! bxc6 Ba6#. Le sacrifice détourne le pion b7, a6 fait échec par b7, f4 couvre b8 et c7, et d7 et d8 sont des pièces noires : la même conclusion que Boden lui-même en 1853. Qxh5 ? gxh5 échange les dames et le mat disparaît.",
-        "6": "Qxe6+ ! fxe6 Bh5+ g6 Bxg6#. Reprendre avec le pion f ouvre la diagonale h5–e8 ; le fou g5 couvre e7 et d8, et d7 et f8 sont des pièces noires. Encore deux fous en croix, cette fois à l’aile roi. Nd6+ ? Bxd6 perd juste le cavalier.",
-        "7": "La diagonale a6–c8 est d’habitude fermée par le pion b7 ou une pièce en c6. Y donner la dame l’ouvre d’un coup ; le roi reste chez lui, le second fou est déjà en place, et d7 et d8 font le reste."
-      },
-      "options": {
-        "7": [
-          "Elle ouvre la diagonale au fou qui fait échec",
-          "Elle attire le roi en avant, sur l’échiquier ouvert",
-          "Elle libère une case d’arrivée pour le second fou"
-        ]
+        "1": "Bxd6# : les fous se croisent, a6 couvre b7 c8. a7 a8 sont ses pièces.",
+        "2": "Ba3# : le fou d3 couvre c2 b1, sa tour et son pion bloquent d1 d2.",
+        "3": "Ba6# : échec par b7, f4 couvre c7 b8. d7 d8 murent le roi."
       }
     },
     "checkmate-patterns-epaulette": {
       "title": "Épaulettes et queue d’aronde",
-      "intro": "Ici le roi est étouffé par ses propres pièces, à côté ou derrière lui. Une dame devant suffit : à deux cases si les côtés sont pleins, ou collée au roi si les coins arrière sont occupés.",
+      "intro": "Roi serré par ses pièces ; un échec de dame devant fait mat.",
       "steps": [
-        "Mat des épaulettes : le roi est coincé entre ses propres tours d8 et f8, comme des épaulettes. Une dame deux cases devant, en e6, couvre d7, e7 et f7. Plus rien. Les coupables : des tours restées sur la dernière rangée.",
-        "Queue d’aronde : la dame se tient juste devant le roi, protégée par le pion d5, et les deux cases en diagonale derrière le roi, d8 et f8, sont sa propre dame et sa tour. Dans les deux mats, les murs sont les pièces du roi lui-même.",
-        "Les Noirs jouent. Le roi blanc s’est aventuré en e2, juste devant sa propre dame et sa tour.",
-        "Les Blancs jouent. Le roi noir est en g7, avec sa tour en h8 et son pion en h6.",
-        "Les Blancs jouent : mat en 2. La dame noire est près de ton roi, alors fais échec maintenant. Regarde les tours d8 et f8.",
-        "Les Blancs jouent. Le roi noir est venu en e7, juste devant sa dame et sa tour.",
-        "Les Noirs jouent : mat en 4. Rabats le roi à coups d’échecs de dame vers sa propre dame et sa tour.",
-        "Les Blancs jouent : mat en 3. Ta dame et ton cavalier peuvent guider le roi entre sa tour e8 et son pion e6.",
-        "Les épaulettes et la queue d’aronde semblent différentes. Qu’ont-elles en commun ?"
+        "Ses pièces serrent le roi ; échec de dame devant, mat.",
+        "Noirs : la dame atterrit devant.",
+        "Blancs : la dame prend près du roi.",
+        "Blancs : pousse le roi entre les tours.",
+        "Entre ses propres tours : l’échec de dame fait mat."
       ],
       "why": {
-        "2": "…Qe3#. La dame atterrit devant le roi, protégée par le fou f4, et les cases derrière lui, d1 et f1, portent la dame et la tour blanches : une queue d’aronde. …Qxf3+ ? Rxf3 donne simplement la dame.",
-        "3": "Qxf7#. La dame prend f7 juste à côté du roi, le fou c4 la protège, et h8 et h6, de l’autre côté, sont la tour et le pion noirs. Qxg4 ? Qxg4 ne fait qu’échanger les dames.",
-        "4": "Qd5+ Ke8 Qe6#. Le roi est poussé entre ses propres tours, les épaulettes, et la dame deux cases devant, protégée par f5, couvre d7, e7 et f7. Qe8+ ? Rdxe8 perd juste la dame.",
-        "5": "Qxe6#. La dame atterrit devant le roi, soutenue par la tour h6 le long de la 6e rangée, et d8 et f8, la queue d’aronde, sont la dame et la tour noires. Qxg7+ ? Rf7 laisse respirer le roi ; il ne te reste qu’un petit avantage.",
-        "6": "…Qh5+ Kg1 Qh2+ Kf1 Qh1+ Ke2 Qe1#. Chaque échec rapproche le roi d’un pas ; en e2, sa propre dame et sa tour occupent d3 et f3, et le fou g3 protège e1. …Qxd4 ? Qxd4 échange juste les dames.",
-        "7": "Qb8+ Kd7 Nc5+ Ke7 Qc7#. La tour e8 et le pion e6 sont les épaulettes, couchées sur le côté ; la dame à deux cases couvre d6, d7, d8 et la 7e rangée, g5 prend f6 et f8 est la tour noire. Qxg7 ? permet …Qg2+ et les Noirs font échec.",
-        "8": "Dans les deux, les murs sont les pièces du roi : des tours à côté, ou dame et tour derrière. Dans les épaulettes, la dame n’a même pas besoin de protection, et le roque ne change rien. Quand un roi est serré par sa propre armée, cherche un échec de dame par devant."
-      },
-      "options": {
-        "8": [
-          "Les pièces du roi bouchent ses cases de fuite",
-          "La dame est toujours protégée par une tour",
-          "Le roi a déjà perdu le droit de roquer"
-        ]
+        "1": "Qe3# : dame gardée par le fou f4, sa dame et sa tour bloquent d1 f1.",
+        "2": "Qxf7# : le fou c4 garde la dame, sa tour et son pion bloquent h8 h6.",
+        "3": "Qd5+ Ke8 Qe6# : la dame deux cases devant couvre d7 e7 f7."
       }
     },
     "checkmate-patterns-damiano-greco": {
       "title": "Mats de Damiano et de Greco",
-      "intro": "Deux des plus vieux mats, tous deux sur la colonne h. Damiano : un pion en g6 soutient la dame en h7. Greco : un fou couvre g8 pendant que la dame ou la tour fait échec sur la colonne h.",
+      "intro": "Le pion garde Qh7 ; le fou garde g8, mats sur la colonne h.",
       "steps": [
-        "Mat de Damiano : la dame en h7 fait échec, le pion g6 la protège, et la tour et le pion noirs en f8 et f7 bloquent la sortie. Surveille un pion à toi qui arrive en g6 face à un roi roqué : h7 devient une piste d’atterrissage.",
-        "Mat de Greco : le roi en h8 est enfermé par son propre pion g7, le fou c4 couvre g8 de loin, et la dame fait échec sur la colonne h ouverte. Souvent, la colonne h s’ouvre d’abord par un sacrifice en g3 ou h6.",
-        "Les Blancs jouent. Ton pion g6 est enfoncé dans le camp noir.",
-        "Les Blancs jouent. Les Noirs viennent de jouer …hxg5 et la colonne h est ouverte. Quelle pièce couvre déjà g8 ?",
-        "Les Blancs jouent : mat en 2. Le pion g6 est prêt ; enlève d’abord la tour qui garde f8 et la dernière rangée.",
-        "Les Noirs jouent : mat en 2. Le roi blanc est en h1 et ton fou e3 couvre déjà g1. Ouvre la colonne h.",
-        "Les Blancs jouent : mat en 3. Le pion g6 attend ; il faut attirer le roi noir en h8 et ouvrir la colonne h à ta dame.",
-        "Les Noirs jouent : mat en 3. Le roi blanc est en h1 et ton fou d4 couvre g1.",
-        "Dans le mat de Greco, la dame fait échec sur la colonne h. Pourquoi le roi ne peut-il pas aller en g8 ?"
+        "Le pion g6 garde Qh7 ; le fou garde g8, la dame fait échec sur h.",
+        "Blancs : le pion g6 garde h7.",
+        "Blancs : ton fou couvre déjà g8.",
+        "Blancs : retire d’abord le garde de f8.",
+        "Garde retiré : le pion g6 garde le mat Damiano."
       ],
       "why": {
-        "2": "Qh7#. Le pion g6 protège h7, et f8 et f7 sont la tour et le pion noirs : mat de Damiano. Qxe5 ? gagne un fou, mais …fxg6 supprime le pion qui rendait le mat possible.",
-        "3": "Qh5#. Le fou b3 couvre g8 sur la diagonale a2–g8, g7 est le pion noir, et la dame fait échec sur la colonne h : mat de Greco. Qxd7 ? Qxd7 échange juste les dames.",
-        "4": "Rxf8+ Qxf8 Qh7#. La dame doit reprendre et bouche elle-même f8 ; g6 protège h7 et f7, donc le roi est coincé. Qh7+ ? Qxh7 gxh7+ Kxh7 échange tout.",
-        "5": "…Ng3+ ! hxg3 Qh6#. L’échec de cavalier force le pion h à prendre, la dame bascule par la 6e rangée, g2 est le pion blanc et e3 couvre g1 : l’idée de Greco, couleurs inversées. …Qxd5 ? exd5 perd juste la dame.",
-        "6": "Rh8+ ! Kxh8 Qh2+ Kg8 Qh7#. Le sacrifice de tour dégage la colonne h, la dame fait échec depuis h2, et quand le roi revient en g8 c’est l’image de Damiano : g6 protège h7, f8 est la tour noire. Qxc6 ? bxc6 donne la dame.",
-        "7": "…Ng3+ ! hxg3 Qh6+ Qh5 Qxh5#. On donne le cavalier pour ouvrir la colonne h, la dame blanche ne peut que s’interposer, et une fois prise le fou d4 couvre toujours g1 pendant que g2 est le pion blanc. …Qxe5 ? permet Re1, qui cloue et gagne ta dame.",
-        "8": "La dame h5 fait échec sur la colonne h seulement ; elle n’atteint pas g8. Le pion g7 bouche g7, pas g8. C’est le fou lointain c4 qui scelle g8 : avant d’ouvrir la colonne h, place un fou sur cette diagonale."
-      },
-      "options": {
-        "8": [
-          "Un fou sur la diagonale a2–g8 la couvre",
-          "La dame la couvre le long de la 8e rangée",
-          "Son propre pion g7 la lui interdit"
-        ]
+        "1": "Qh7# : g6 garde la dame, sa tour et son pion bloquent f8 f7. Mat Damiano.",
+        "2": "Qh5# : le fou b3 couvre g8, son pion bloque g7. Mat Greco sur la colonne h.",
+        "3": "Rxf8+ Qxf8 Qh7# : la reprise bloque f8 elle-même. g6 garde h7."
       }
     },
     "checkmate-patterns-hook": {
       "title": "Le mat du crochet",
-      "intro": "Tour, cavalier et pion accrochés en chaîne : le pion protège le cavalier, le cavalier protège la tour, et la tour mate tout contre le roi.",
+      "intro": "Le pion garde le cavalier, le cavalier la tour : chaîne qui fait mat près du roi.",
       "steps": [
-        "Le motif : la tour c8 fait échec, le cavalier d6 protège la tour, le pion e5 protège le cavalier, et le pion et la tour du roi bouchent b6 et d7. Chaque maillon protège le suivant : le roi ne peut rien prendre.",
-        "Les Blancs jouent. Ton cavalier d6 est à côté du roi, protégé par le pion e5.",
-        "Les Blancs jouent. Le cavalier f6, soutenu par e5, touche déjà h7.",
-        "Les Blancs jouent. Le roi noir est monté en f6. Accroche-le.",
-        "Les Blancs jouent : mat en 2. D’abord un échec de pion à l’air anodin, puis forme la chaîne.",
-        "Les Blancs jouent : mat en 2. Le cavalier d6 garde déjà c8 et b7. Pousse le roi là-bas.",
-        "Les Blancs jouent : mat en 3. Les Noirs menacent …Qh3#, il te faut donc des échecs. Ton cavalier g6 s’appuie sur le pion h5.",
-        "Dans le mat du crochet, pourquoi le pion e5 compte-t-il autant ?"
+        "Pion garde cavalier, cavalier garde tour près du roi.",
+        "Blancs : la tour atterrit près du roi.",
+        "Blancs : le cavalier f6 touche déjà h7.",
+        "Blancs : le roi est allé en f6. Accroche-le.",
+        "La chaîne tient : pion garde cavalier, cavalier garde tour."
       ],
       "why": {
-        "1": "Rxf7#. La tour atterrit à côté du roi, le cavalier d6 la protège, e5 protège le cavalier, le cavalier b7 couvre d8 et e6 est le pion noir. Nc8+ ? Rhxc8 donne juste un cavalier.",
-        "2": "Rh7#. La tour fait échec en h7, le cavalier f6 la protège et couvre g8, e5 protège le cavalier, g6 et f8 sont noirs. Nh5+ ? gxh5 ouvre le roi au lieu de l’accrocher.",
-        "3": "Rxf7#. La tour à côté du roi est protégée par le cavalier e5, lui-même protégé par f4 ; f4 prend aussi g5, e5 couvre g6, et e6 est le pion noir. g5+ ? Kg7 et le roi se glisse en arrière.",
-        "4": "g4+ Kf4 Re4#. La tour e4 est protégée par le cavalier g5, le cavalier par h4 ; g4 prend f5, le cavalier couvre f3, et le roi h3 protège g3 et g4. Rf6+ ? Kxf6 donne la tour.",
-        "5": "Rf8+ Kc7 Rc8#. Exactement l’image de la leçon : la tour en c8, protégée par d6, protégé par e5, avec b6 et d7 bouchées par le pion et la tour noirs. Nf7+ ? Ke7 laisse le roi fuir au centre.",
-        "6": "Qd8+ ! Nxd8 Rf8+ Kh7 Rh8#. Le sacrifice de dame détourne le cavalier e6 de f8, la tour fait échec et en h8 elle est protégée par le cavalier g6, lui-même protégé par h5 ; g7 et h6 sont des pions noirs. Qxg5 ?? permet …Qh3#.",
-        "7": "Sans e5, le roi prend simplement le cavalier d6, et alors la tour c8 n’est plus protégée non plus. Le pion est l’ancre de la chaîne. La case c6 est couverte par la tour sur la colonne c, pas par le pion."
-      },
-      "options": {
-        "7": [
-          "Il protège le cavalier qui protège la tour",
-          "Il enlève la case c6 au roi",
-          "Il abrite ton propre roi de la tour noire"
-        ]
+        "1": "Rxf7# : le cavalier d6 garde la tour, e5 garde le cavalier. Son pion bloque e6.",
+        "2": "Rh7# : f6 garde la tour, e5 garde le cavalier. g6 f8 sont ses pièces.",
+        "3": "Rxf7# : le cavalier e5 garde la tour, f4 garde le cavalier. e6 est son pion."
       }
     },
     "checkmate-patterns-lolli-morphy-pillsbury": {
       "title": "Lolli, Morphy et Pillsbury",
-      "intro": "Trois mats autour de la colonne g. Lolli : un pion en f6 permet à la dame d’atterrir en g7. Morphy et Pillsbury : tour et fou se partagent la colonne g et la grande diagonale ; l’un fait échec, l’autre ferme.",
+      "intro": "Pion-coin en f6, ou tour et fou sur la colonne g.",
       "steps": [
-        "Mat de Lolli : ton pion f6 est un coin enfoncé dans l’abri du roi. La dame atterrit en g7, protégée par f6, et couvre f8, h8, f7 et h7. Le pion noir g6 a laissé un trou en g7. Un pion en f6 face à un roi roqué est déjà une menace de mat.",
-        "Le mat de Morphy et celui de Pillsbury partagent une idée : la tour tient la colonne g, le fou la grande diagonale a1–h8, et le propre pion h7 bouche le coin. Dans le mat de Morphy, le fou fait échec en h8 et la tour scelle g8 et g7.",
-        "Le mat de Pillsbury inverse les rôles : la tour fait échec sur la colonne g et le fou b2 scelle h8 de loin. f8, f7 et h7 sont noirs. Retiens les deux : quand tour et fou visent ensemble g7 et h8, l’un des deux peut souvent mater.",
-        "Les Noirs jouent. Le roi blanc vient de prendre en g1. Ton fou b7 regarde déjà h1.",
-        "Les Blancs jouent : mat en 2. Tour sur la colonne g, fou sur la grande diagonale : dans quel ordre ?",
-        "Les Blancs jouent : mat en 2. Ton pion f6 est le coin. Où le roi doit-il aller d’abord ?",
-        "Les Blancs jouent : mat en 3. Ton fou b2 garde déjà h8. Utilise la colonne g.",
-        "Les Noirs jouent : mat en 3. Ton pion f3 est le coin près du roi blanc. Dégage la route de la dame.",
-        "Les Blancs jouent : mat en 3. Le premier coup, tranquille, menace Qxg7#. Si les Noirs prennent, la colonne g s’ouvre à ta tour.",
-        "Les mats de Morphy et de Pillsbury utilisent la même tour et le même fou. Quelle est la vraie différence ?"
+        "Le pion f6 garde Qg7 ; tour et fou partagent la colonne g.",
+        "Noirs : ton fou scelle déjà h1.",
+        "Blancs : échec de tour d’abord, le fou fait mat.",
+        "Blancs : le pion f6 est le coin.",
+        "Le pion-coin garde la dame : Lolli fait mat en g7."
       ],
       "why": {
-        "3": "…Rg8#. Mat de Pillsbury : la tour fait échec sur la colonne g ouverte, le fou b7 scelle h1 par la grande diagonale, et f1, f2 et h2 sont des pièces blanches. …Bxd4 ? ne fait qu’échanger et le roi a le temps de fuir.",
-        "4": "Rg4+ Kh8 Bxf6#. L’échec de tour d’abord, qui pousse le roi dans le coin ; puis le fou prend f6 avec échec, la tour scelle g8 et g7, et h7 est le pion noir : mat de Morphy. Bxf6 d’abord ? Les Noirs se défendent tranquillement.",
-        "5": "Qh6+ Kg8 Qg7#. L’échec de h6 envoie le roi en g8, et la dame atterrit en g7, protégée par f6 : mat de Lolli. Bxg6 ?? a l’air offensif mais permet …Rd2+ et les Noirs matent les premiers.",
-        "6": "Rg1+ Qg4 Rxg4+ Bg5 Rxg5#. Les Noirs ne peuvent que poser des pièces sur la colonne g et tu prends chacune avec échec ; b2 scelle h8, et f8, f7, h7 sont noirs. Le mat de Pillsbury à l’état pur.",
-        "7": "…Rh1+ ! Kxh1 Qh3+ Kg1 Qg2#. Le sacrifice de tour attire le roi dans le coin, la dame arrive avec échec, et g2 est protégée par f3 : mat de Lolli côté noir. …Qxe1 ? Rxe1 échange ta dame contre une tour.",
-        "8": "Qf6 !! gxf6 Rg3+ Kh8 Bxf6#. Prendre la dame ouvre la colonne g et laisse un pion en f6 que le fou prend avec échec ; la tour scelle g8 et h7 bouche le coin : mat de Morphy. Bxg7 ? exf3 perd juste la dame.",
-        "9": "Mêmes pièces, mêmes lignes, rôles inversés. Dans le mat de Morphy, le fou fait échec sur la diagonale et la tour scelle la colonne g ; dans celui de Pillsbury, la tour fait échec sur la colonne g et le fou scelle h8. Aucune dame n’est nécessaire."
-      },
-      "options": {
-        "9": [
-          "Laquelle des deux pièces fait échec",
-          "De quel côté de l’échiquier est le roi",
-          "Si une dame soutient l’échec final"
-        ]
+        "1": "Rg8# : la tour fait échec sur la colonne g, b7 scelle h1. Ses pièces bloquent les fuites.",
+        "2": "Rg4+ Kh8 Bxf6# : la tour scelle g8 g7, son pion bloque h7. Mat Morphy.",
+        "3": "Qh6+ Kg8 Qg7# : f6 garde la dame en g7. Mat Lolli."
       }
     },
     "checkmate-patterns-legal": {
       "title": "Mat de Légal",
-      "intro": "Un cavalier cloué peut quand même bouger. Si le fou quitte son roi pour prendre ta dame, Bxf7+ et le saut du second cavalier matent au centre.",
+      "intro": "Le cavalier cloué peut bouger s’il fait mat au roi.",
       "steps": [
-        "La finale : le cavalier d5 fait échec et couvre f8 et f6. Le cavalier e5 protège le fou f7 et couvre d7 ; le fou couvre e6 et e8. Les propres pièces noires ferment le reste.",
-        "Les Blancs jouent : mat en 2. Les Noirs viennent de prendre ta dame en d1. Ne reprends pas le fou.",
-        "Les Blancs jouent : mat en 2. Même idée, avec davantage de pièces. Trouve d’abord la pièce qui fait échec.",
-        "Les Noirs jouent : mat en 2. Les Blancs viennent de prendre ta dame en d8, mais leur roi est encore au centre.",
-        "Les Blancs jouent. Le fou g4 cloue ton cavalier f3 contre la dame. Ce clouage est-il vraiment absolu ?",
-        "Les Blancs jouent : mat en 3 si les Noirs prennent la dame. Le cavalier c6 peut reprendre en e5 : joue le sacrifice quand même.",
-        "Quand un cavalier cloué peut-il bouger malgré tout ?"
+        "Le cavalier cloué bouge s’il construit le filet de mat.",
+        "Blancs : ne reprends pas le fou.",
+        "Noirs : même filet, couleurs inversées.",
+        "Blancs : le cavalier cloué saute quand même.",
+        "Le fou glouton meurt : le cavalier cloué fait mat."
       ],
       "why": {
-        "1": "Bxf7+ Ke7 Nd5#. Le fou est protégé par le cavalier e5, donc le roi ne peut pas le prendre ; puis le second cavalier arrive en d5 avec tout le filet de Légal. Kxd1 ? ne regagne qu’un fou pour une dame perdue et laisse les Noirs avec la seule dame.",
-        "2": "Bxf7+ Ke7 Nd5#. L’échec doit venir du fou : il arrive en f7 sous la protection du cavalier e5. Nxf7 ? prend le même pion mais ne fait pas échec du tout, donc les Noirs gardent leur matériel en plus et le filet ne se forme jamais.",
-        "3": "Bxf2+ Ke2 Nd4# : le filet de Légal avec les couleurs inversées. Le fou f2 est protégé par le cavalier e4, et le cavalier c6 arrive en d4 avec mat. Nxf2 ? attaque la dame mais ne fait pas échec ; les Blancs la déplacent simplement et survivent.",
-        "4": "Nxe5 ! brise le clouage parce que prendre la dame perd contre un mat forcé. Après la meilleure défense …dxe5, Qxg4 gagne simplement le fou ; après …Bxd1, Bxf7+ Ke7 Nd5# est le mat que tu viens d’apprendre. h3 ? permet …Bxf3, qui échange le fou contre le cavalier, et le moment passe.",
-        "5": "Nxe5 ! Bxd1 Bxf7+ Ke7 Nd5#. Le fou gourmand abandonne son roi pendant un coup de trop. Si les Noirs jouent plutôt …Nxe5, Qxh5 gagne le fou et les Blancs gardent la meilleure position. g4 ? repousse seulement le fou en g6 et dépense le seul moment où la dame pouvait être offerte.",
-        "6": "Un clouage contre la dame n’est qu’un clouage matériel, pas une règle. Si le cavalier qui bouge lance un mat forcé, le fou n’a pas le temps de prendre la dame. Voilà tout le truc de Légal."
-      },
-      "options": {
-        "6": [
-          "Quand le coup crée une menace plus grande contre son roi",
-          "Quand le cavalier est protégé par deux de tes pièces",
-          "Quand le fou adverse est déjà très actif"
-        ]
+        "1": "Bxf7+ Ke7 Nd5# : le cavalier e5 garde le fou, le cavalier d5 complète le filet.",
+        "2": "Bxf2+ Ke2 Nd4# : le cavalier e4 garde le fou, le cavalier c6 atterrit en mat.",
+        "3": "Nxe5! : Bxd1 perd contre Bxf7+ Ke7 Nd5#. Le clouage ignore la menace de mat."
       }
     },
     "checkmate-patterns-queen-knight": {
       "title": "Mats de dame et cavalier",
-      "intro": "La dame atterrit juste à côté du roi, et le cavalier la protège. Une pièce fait échec, l’autre ferme les cases de fuite.",
+      "intro": "La dame atterrit près du roi ; le cavalier la garde.",
       "steps": [
-        "La dame mate depuis g7 parce que le cavalier f5 la protège. Elle couvre f8 et h8, pendant que les propres pions noirs bloquent f7 et h7. Quand un cavalier garde la case d’atterrissage de la dame, le roi ne peut pas la prendre.",
-        "Les Blancs jouent. Ton cavalier h5 vise déjà g7. Conclus en un coup.",
-        "Les Blancs jouent. Ton cavalier e5 garde déjà f7. Pose la dame sur cette case.",
-        "Les Noirs jouent : mat en 3. Le roi blanc vient d’aller en c1, sur la même diagonale que ta dame par b2.",
-        "Les Blancs jouent : mat en 2. Ta dame et ton cavalier sont tous deux sur la dernière rangée. Bouge le cavalier avec effet.",
-        "Les Blancs jouent : mat en 2. Le cavalier g6 bloque la diagonale de ta dame vers h7. Bouge-le sans perdre son rôle.",
-        "Les Blancs jouent : mat en 4. Chaque coup blanc peut être un échec. Commence par le fou.",
-        "Pourquoi la dame peut-elle se placer juste à côté du roi adverse ?"
+        "Le cavalier garde la dame qui atterrit près du roi.",
+        "Blancs : ton cavalier touche déjà g7.",
+        "Blancs : le cavalier e5 garde f7.",
+        "Noirs : le cavalier protège l’atterrissage en a2.",
+        "Dame près du roi, cavalier en garde : mat."
       ],
       "why": {
-        "1": "Qxg7#. Le cavalier h5 protège la dame, f8 est la propre tour noire, h7 le propre cavalier noir, et h8 est couverte en diagonale. Qxh4 ? prend un fou mais perd ta dame après …Qxh4.",
-        "2": "Qf7#. La dame fait échec depuis le côté du roi et le cavalier e5 la protège. Ng6+ ? est un échec et une fourchette tentants, mais après …Kg8 le cavalier ne fait que chasser la tour h8 : tu as échangé le mat contre du matériel.",
-        "3": "Qa3+ Kb1 Nxc3+ Ka1 Qxa2#. Le cavalier prend c3 avec échec puis protège a2, donc la dame peut atterrir à côté du roi. Nxc3 ? d’abord n’est même pas échec : le cavalier attaque b1, pas c1, et le roi s’échappe.",
-        "4": "Ne6+ ! ouvre la ligne de la dame sur la huitième rangée et contrôle d8. Après Kd7, Qd8# arrive à côté du roi sous la protection du cavalier. Be4 ? attaque la dame noire, mais …Qxb2+ et …Qa1+ donnent le perpétuel.",
-        "5": "Nf8+ ! est un double échec : le cavalier attaque h7 et la diagonale de la dame s’ouvre en même temps. Après Kh8, Qh7# est protégée par le cavalier. Ne5+ ? ouvre la même ligne mais abandonne h7, donc …Kg8 s’échappe.",
-        "6": "Bh7+ ! Kh8 Ng6+ Kxh7 Nf8+ Kg8 Qh7#. Le fou pousse le roi sur le côté, le cavalier saute et dégage la diagonale, et f8 est la case qui fait échec tout en protégeant h7. Ng6 ? d’abord n’est pas échec : …Nf6 couvre h7 pendant que ton fou bloque encore c2–h7.",
-        "7": "Un roi peut prendre une pièce qui fait échec si elle n’est pas protégée. Ici cette prise est illégale parce que le cavalier défend la dame ; le cavalier enlève aussi des cases que la dame ne couvre pas."
-      },
-      "options": {
-        "7": [
-          "Le cavalier protège la dame et contrôle les fuites",
-          "La dame attaque dans deux directions à la fois",
-          "Le roi ne peut pas prendre pendant qu’il est en échec"
-        ]
+        "1": "Qxg7# : le cavalier h5 garde la dame, ses pièces bloquent f8 h7.",
+        "2": "Qf7# : dame près du roi, le cavalier e5 la garde. Mat, pas du matériel.",
+        "3": "Qa3+ Kb1 Nxc3+ Ka1 Qxa2# : le cavalier garde la dame près du roi."
       }
     },
     "checkmate-patterns-two-rooks-opera": {
       "title": "Deux tours et le mat de l’opéra",
-      "intro": "Deux tours peuvent pousser le roi jusqu’au bord, rangée après rangée. Dans le mat de l’opéra, une tour donne le dernier échec tandis qu’un fou la protège de loin.",
+      "intro": "Les tours coupent les rangées ; ou la tour fait échec, le fou garde.",
       "steps": [
-        "La fin de l’échelle : la tour a8 fait échec sur la huitième rangée pendant que la tour b7 possède la septième. Les tours ne se pressent pas contre le roi ; elles coupent toutes les cases de loin.",
-        "Mat de l’opéra : la tour d8 fait échec à côté du roi et le fou g5 la protège par f6 et e7. Le fou et le pion noirs ferment f8 et f7. Une pièce fait échec ; le fou est le garde du corps.",
-        "Les Blancs jouent. Une tour noire est encore sur la dernière rangée. Enlève-la.",
-        "Les Noirs jouent : mat en 2. Les deux tours sont sur la deuxième rangée. Laquelle doit faire échec en premier ?",
-        "Les Blancs jouent : mat en 2. Les Noirs viennent de prendre ta dame en e8. Reprends la tour avec une idée de mat.",
-        "Les Blancs jouent : mat en 2. Ton propre roi est exposé, donc l’attaque doit finir maintenant.",
-        "Les Blancs jouent : mat en 2. La dame noire mange tes pièces. Ne défends pas : force.",
-        "Les Blancs jouent : mat en 3. Le pion h7 est le crochet. Sacrifie la dame pour ouvrir la colonne h.",
-        "Dans le mat de l’opéra, pourquoi la tour peut-elle se placer à côté du roi ?",
-        "À toi de jouer. Une tour fait échec, l’autre garde la rangée que tu viens de gagner, et l’échelle monte jusqu’à ce que le roi atteigne le bord."
+        "Deux tours coupent les rangées ; le fou garde la tour de loin.",
+        "Blancs : retire le dernier défenseur de la dernière rangée.",
+        "Noirs : quelle tour fait échec d’abord ?",
+        "Blancs : la tour fait échec, le fou garde.",
+        "Le fou garde la tour de loin : mat de l’opéra."
       ],
       "why": {
-        "2": "Rxf8#. La tour qui fait échec enlève la seule défense pendant que la tour c7 possède la septième rangée ; h7 est le propre pion noir. Rcc8 ? garde les deux tours mais donne le premier échec aux Noirs avec …Rd1+, et ton roi devient la cible.",
-        "3": "Ra1+ ! garde la tour h2 sur la deuxième rangée. Après le bloc Rc1, Rxc1# fait échec sur la première rangée pendant que h2 ferme e2, f2 et g2. Rh1+ ? utilise la mauvaise tour et permet Qxh1.",
-        "4": "Rxe8+ ! Rf8 Rxf8#. La première prise enlève le défenseur de la dernière rangée ; la seconde pose la tour en f8, protégée par le fou c5 par d6 et e7. Kh1 ? ou un autre coup calme permet …Rxe1+ et l’attaque se retourne.",
-        "5": "Re8+ ! Bf8 Rxf8#. Le fou noir ne peut que s’interposer en f8, où la tour le prend sous la protection du fou h6 par g7. Bxf5 ? gagne une pièce mais permet …Qxe1, et les tours sont ramenées en défense.",
-        "6": "Qxf8+ ! Kxf8 Rb8#. La dame enlève le cavalier f8 et traîne le roi sur la dernière rangée ; puis Rb8# fait échec pendant que la tour c7 contrôle la septième. Qf4 ? garde la dame mais perd la tour b1 après …Qxb1+.",
-        "7": "Qxh7+ ! Kxh7 Rh4+ Kg8 Rh8#. Le roi est attiré sur la colonne h, et la tour finale en h8 est protégée par le fou f6 par g7. Rxe6 ? ne gagne qu’un cavalier et reçoit …Qxe6+.",
-        "8": "Le bord ne protège pas les pièces, et un roi peut prendre une pièce qui fait échec si elle n’est pas défendue. Dans le mat de l’opéra, le fou est le garde du corps : il protège la tour et couvre la case de fuite en diagonale."
-      },
-      "options": {
-        "8": [
-          "Un fou protège la tour le long d’une diagonale",
-          "La tour est protégée par le bord de l’échiquier",
-          "Le roi ne peut jamais prendre une pièce d’échec"
-        ]
+        "1": "Rxf8# : la tour c7 possède la septième rangée, son pion bloque h7.",
+        "2": "Ra1+ Rc1 Rxc1# : la tour h2 scelle la deuxième rangée. La mauvaise tour permet Qxh1.",
+        "3": "Rxe8+ Rf8 Rxf8# : le fou c5 garde la tour par e7. Mat de l’opéra."
       }
     },
     "checkmate-patterns-forcing-lines": {
       "title": "Mat en deux et trois : lignes forcées",
-      "intro": "Quand chaque coup est un échec, le défenseur n’a jamais de tour libre. C’est pourquoi une dame peut être sacrifiée sans compensation matérielle : le roi est déjà pris.",
+      "intro": "Chaque coup est échec : le défenseur n’a jamais son tour.",
       "steps": [
-        "Les Noirs sont à un coup de promouvoir en e1, mais les Blancs gagnent parce que leurs deux coups sont des échecs. Qxh7+ ! n’est pas un pari : Kxh7 est la seule réponse, puis la tour vient en h3. Les échecs choisissent les coups adverses.",
-        "Le filet final : la tour fait échec sur la colonne h, le fou b3 ferme g8, le pion f5 ferme g6, et le propre pion g7 bouche la dernière case. Compte les gardiens, pas les pièces sacrifiées.",
-        "Les Blancs jouent : mat en 2. Le cavalier noir f8 garde la dernière rangée. Enlève-le avec tempo.",
-        "Les Blancs jouent : mat en 2. Le cavalier noir e8 bloque à la fois ta dame et ta tour.",
-        "Les Blancs jouent : mat en 2. Ta dame est attaquée par la tour f7, donc le coup de tour doit être échec.",
-        "Les Blancs jouent : mat en 3. Le pion h7 n’est défendu que par le roi. Sacrifie sur cette case.",
-        "Les Blancs jouent : mat en 3. Ton fou c4 garde déjà f7. Sacrifie la dame sur cette case.",
-        "Les Blancs jouent : mat en 3. Tu es en échec par le fou d4. Réponds à l’échec par un échec.",
-        "Quel est le super-pouvoir d’une séquence d’échecs ?"
+        "Que des échecs : le défenseur ne répond que, jamais contre.",
+        "Blancs : retire le garde de f8 avec échec.",
+        "Blancs : retire le blocage e8 avec échec.",
+        "Blancs : sacrifie la tour, continue les échecs.",
+        "Que des échecs ont forcé le mat : le roi n’a pas contre-attaqué."
       ],
       "why": {
-        "2": "Rxf8+ ! Kxf8 Qd8#. Le sacrifice de tour enlève le cavalier et traîne le roi en f8, exactement là où la dame peut faire échec sur la dernière rangée. Nb3 ? attaque la dame noire mais n’est pas échec, donc elle bouge simplement.",
-        "3": "Qxe8+ ! Kxe8 Rd8#. La dame enlève le bloqueur et traîne le roi d’une case à gauche ; la tour mate alors en d8 sous la protection du fou a5. Rd8 ? d’abord est bloqué par le cavalier et n’est même pas échec.",
-        "4": "Rh5+ ! Kxh5 Qg5#. Le sacrifice de tour attire le roi d’un pas vers le bas ; la dame arrive en g5, protégée par le pion h4. Rg3 ? sauve la tour mais perd ta dame après …Rxf6.",
-        "5": "Qxh7+ ! Kxh7 Rh3+ Qh4 Rxh4#. Le sacrifice de dame ouvre la colonne h ; même le bloc de la dame en h4 est pris avec échec pendant que e6, f5 et c1 ferment g8, g6 et h6. Rg4 ? est trop lent : …Bd4+ donne le premier échec aux Noirs.",
-        "6": "Qxf7+ ! Rxf7 Rd8+ Qe8 Rxe8#. La tour est attirée hors de f8, la dernière rangée s’ouvre, et chaque réponse noire n’est qu’un bloc. Nf6+ ? est aussi échec, mais …Qxf6 prend simplement le cavalier.",
-        "7": "Qxd4+ ! Nxd4 Be5+ Qf6 Bxf6#. La dame enlève le fou qui faisait échec et fait échec sur d4–h8 ; quand le cavalier la prend, le fou reprend la même diagonale. Kh2 ? répond à l’échec mais rend le coup aux Noirs, et leur attaque continue.",
-        "8": "On peut répondre à un échec en bougeant, en s’interposant ou en prenant, pas toujours en bougeant le roi. Leur pouvoir est que le défenseur n’a pas le temps de contre-attaquer. Mais ils ne gagnent que si tu as compté la position finale."
-      },
-      "options": {
-        "8": [
-          "Ils forcent les réponses, donc tu contrôles la séquence",
-          "Ils gagnent toujours du matériel en quelques coups",
-          "Ils obligent le roi adverse à bouger à chaque fois"
-        ]
+        "1": "Rxf8+ Kxf8 Qd8# : il traîne le roi en f8 où la dame fait mat.",
+        "2": "Qxe8+ Kxe8 Rd8# : le fou a5 garde d8. Chaque réponse était forcée.",
+        "3": "Rh5+ Kxh5 Qg5# : le pion h4 garde la dame. Les échecs ont choisi chaque réponse."
       }
     }
   }

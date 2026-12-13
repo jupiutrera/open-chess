@@ -1,283 +1,208 @@
 {
- "lessons": {
-  "petroff-setup": {
-   "title": "Buduj Petrowa od pierwszego ruchu",
-   "intro": "Petrow nie broni e5 — kontratakuje e4. Buduj repertuar ręcznie: nowoczesną linię główną, uderzenie 3.d4 i odpowiedź …Gb4 na 3.Sc3, w dokładnych kolejnościach ruchów, którym ufa Dhopade.",
-   "steps": [
-    "To jest skorupa Petrowa przeciw nowoczesnej linii głównej: skoczki wymienione, goniec na e7, król bezpieczny na g8, a twój skoczek przekierowany na c5. Białe mają szybkość i parę gońców — ty masz zdrowszą strukturę i końcówkę. Teraz zbuduj to sam.",
-    "Zagraj nowoczesną linię główną przeciw 3.Sxe5 — podążaj za strzałkami i powodami, najpierw kolejność ruchów.",
-    "Teraz z pamięci. Te same ruchy, to samo wyczucie, bez strzałek.",
-    "Białe właśnie wzięły na e5. Dlaczego 3…d6 musi przyjść przed jakimkolwiek zbiciem na e4?",
-    "Białe oferują wymianę skoczków przez 5.Sc3. Dlaczego Dhopade bierze przez …Sxc3 zamiast się cofać?",
-    "Białe uderzają w centrum przez 3.d4. Podążaj za strzałkami — Dhopade odpowiada przez …Sxe4!.",
-    "Główna linia 3.d4 z pamięci: …Sxe4, …d5, wymień skoczki i uderzenie …c5!.",
-    "Białe zamiast tego odbijają gońcem. Z pamięci: ten sam przełom …c5, spokojniejszy rozwój.",
-    "Białe wybierają klasyczne 5.d4. Z pamięci: zbuduj tabiję przez …d5, …Gd6, roszadę i …c6.",
-    "Białe zapraszają do Czterech Skoczków przez 3.Sc3. Z pamięci: pozostań graczem Petrowa przez …Gb4!?.",
-    "Odbudowałeś Petrowa na pięć sposobów. Stałą jest kolejność ruchów: …Sf6 kontratakuje, …d6 najpierw kwestionuje skoczka, …Sxe4 dopiero potem. Przeciw 3.d4 i tak uderzasz przez …Sxe4!; przeciw 3.Sc3 pozostajesz sobą przez …Gb4!?."
-   ],
-   "why": {
-    "3": "Przedwczesne zbicie to najstarsza katastrofa Petrowa: 3…Sxe4?? 4.He2! atakuje skoczka, a nieostrożna obrona wchodzi w Sc6+, odkryty szach, który wygrywa czarnego hetmana. Najpierw kwestionuj skoczka, potem bierz — …d6, Sf3, …Sxe4, zawsze w tej kolejności.",
-    "4": "Nowoczesna linia główna to układ: białe dostają szybki rozwój i długą roszadę, czarne dostają zdwojone pionki c jako trwały atut końcówkowy. Walka o utrzymanie skoczka przez …Sf6 lub …Sc5 tylko pomaga szybkości białych się pokazać."
-   },
-   "options": {
-    "3": [
-     "Skoczek musi zostać najpierw zakwestionowany — chwytanie e4 od razu wpada w He2 ze śmiertelnym odkrytym szachem",
-     "…d6 przygotowuje …Ge7, kończąc rozwój, nim jakikolwiek pionek zostanie wzięty",
-     "…d6 wygrywa tempo, bo skoczek nie ma żadnych dobrych pól odwrotu"
-    ],
-    "4": [
-     "Wymiana wygrywa figurę, bo skoczek c3 jest przypięty do białego króla",
-     "Odwrót marnuje czas; wymiana podwaja pionki c białych i daje czarnym zdrowszą strukturę w każdej końcówce",
-     "Przygotowuje natychmiastowy przełom …d5, zajmując centrum, nim białe zdążą roszować"
-    ]
-   },
-   "notes": {
-    "1": {
-     "1": "Odbijaj lustrzanie pionka centralnego. Petrow zaczyna się od symetrii, ale to ty wybierasz walkę.",
-     "3": "Kontratakuj e4 zamiast bronić e5. Ten ruch skoczka jest duszą Petrowa.",
-     "5": "Najpierw kwestionuj skoczka. …d6 musi przyjść przed zbiciem na e4 — kolejność to całe otwarcie.",
-     "7": "Teraz bierz e4. Gdy biały skoczek wróci na f3, zbicie jest bezpieczne i równe.",
-     "9": "Wymieniaj się zamiast się cofać. Zdwojone pionki c to twój długoterminowy atut końcówkowy.",
-     "11": "Rozwijaj gońca na e7 i przygotuj krótką roszadę. Solidność tutaj jest siłą, nie pasywnością.",
-     "13": "Roszuj krótko. Cokolwiek białe przygotują, twój król należy na g8 w tym systemie.",
-     "15": "Przekieruj hetmańskiego skoczka przez d7. Jego następny skok zależy od tego, gdzie białe postawią gońca.",
-     "17": "Przy gońcu na f4 …Sc5 jest właściwą trasą — aktywną, centralną i uderzającą w obóz białych."
+  "lessons": {
+    "petroff-setup": {
+      "title": "Buduj Petrowa od pierwszego ruchu",
+      "intro": "Petrow nie broni e5 — kontratakuje e4. Buduj repertuar ręcznie: nowoczesną linię główną, uderzenie 3.d4 i odpowiedź …Gb4 na 3.Sc3, w dokładnych kolejnościach ruchów, którym ufa Dhopade.",
+      "steps": [
+        "To jest skorupa Petrowa przeciw nowoczesnej linii głównej, skoczki wymienione, goniec na e7.",
+        "Zagraj nowoczesną linię główną przeciw 3.Sxe5.",
+        "Teraz z pamięci. Te same ruchy, to samo wyczucie, bez strzałek.",
+        "Białe uderzają w centrum przez 3.d4.",
+        "Główna linia 3.d4 z pamięci, …Sxe4, …d5.",
+        "Białe zamiast tego odbijają gońcem.",
+        "Białe wybierają klasyczne 5.d4.",
+        "Białe zapraszają do Czterech Skoczków przez 3.Sc3.",
+        "Odbudowałeś Petrowa na pięć sposobów."
+      ],
+      "notes": {
+        "1": {
+          "1": "Odbijaj lustrzanie pionka centralnego. Petrow zaczyna się od symetrii, ale to ty wybierasz walkę.",
+          "3": "Kontratakuj e4 zamiast bronić e5. Ten ruch skoczka jest duszą Petrowa.",
+          "5": "Najpierw kwestionuj skoczka. …d6 musi przyjść przed zbiciem na e4 — kolejność to całe otwarcie.",
+          "7": "Teraz bierz e4. Gdy biały skoczek wróci na f3, zbicie jest bezpieczne i równe.",
+          "9": "Wymieniaj się zamiast się cofać. Zdwojone pionki c to twój długoterminowy atut końcówkowy.",
+          "11": "Rozwijaj gońca na e7 i przygotuj krótką roszadę. Solidność tutaj jest siłą, nie pasywnością.",
+          "13": "Roszuj krótko. Cokolwiek białe przygotują, twój król należy na g8 w tym systemie.",
+          "15": "Przekieruj hetmańskiego skoczka przez d7. Jego następny skok zależy od tego, gdzie białe postawią gońca.",
+          "17": "Przy gońcu na f4 …Sc5 jest właściwą trasą — aktywną, centralną i uderzającą w obóz białych."
+        },
+        "2": {
+          "1": "Odbijaj lustrzanie pionka centralnego. Petrow zaczyna się od symetrii, ale to ty wybierasz walkę.",
+          "3": "Kontratakuj e4 zamiast bronić e5. Ten ruch skoczka jest duszą Petrowa.",
+          "5": "Najpierw kwestionuj skoczka. …d6 musi przyjść przed zbiciem na e4 — kolejność to całe otwarcie.",
+          "7": "Teraz bierz e4. Gdy biały skoczek wróci na f3, zbicie jest bezpieczne i równe.",
+          "9": "Wymieniaj się zamiast się cofać. Zdwojone pionki c to twój długoterminowy atut końcówkowy.",
+          "11": "Rozwijaj gońca na e7 i przygotuj krótką roszadę. Solidność tutaj jest siłą, nie pasywnością.",
+          "13": "Roszuj krótko. Cokolwiek białe przygotują, twój król należy na g8 w tym systemie.",
+          "15": "Przekieruj hetmańskiego skoczka przez d7. Jego następny skok zależy od tego, gdzie białe postawią gońca.",
+          "17": "Przy gońcu na f4 …Sc5 jest właściwą trasą — aktywną, centralną i uderzającą w obóz białych."
+        },
+        "3": {
+          "1": "Odbijaj lustrzanie pionka centralnego i poczekaj na trzeci ruch białych.",
+          "3": "Kontratakuj e4. Przeciw 3.d4 wciąż grasz Petrowa, nie pasywną obronę.",
+          "5": "Wbij skoczka w e4, nim centrum białych się skonsoliduje. Wybór Dhopade'a — nigdy pasywne …exd4.",
+          "7": "Zakotwicz skoczka przez …d5. Jeśli białe zbiją en passant, rozwijasz się z tempem.",
+          "9": "Wymieniaj wyzywającego skoczka zamiast się cofać. Twoja struktura pozostaje zdrowa i zwarta.",
+          "11": "Uderz w biały łańcuch pionkowy przez …c5!, nim białe się skonsolidują. To kluczowy ruch całej linii.",
+          "13": "Przełam przez …d4, gdy białe ścisną przez c4. Zyskujesz przestrzeń na własnych warunkach.",
+          "15": "Rozwijaj skoczka z presją centralną. Pionek e5 jest teraz trwałym celem.",
+          "17": "Dokończ rozwój. Twoje plany obejmują …Gg4 lub …Ge6, …Hd7 i czasem nawet długą roszadę."
+        },
+        "4": {
+          "1": "Odbijaj lustrzanie pionka centralnego i poczekaj na trzeci ruch białych.",
+          "3": "Kontratakuj e4. Przeciw 3.d4 wciąż grasz Petrowa, nie pasywną obronę.",
+          "5": "Wbij skoczka w e4, nim centrum białych się skonsoliduje. Wybór Dhopade'a — nigdy pasywne …exd4.",
+          "7": "Zakotwicz skoczka przez …d5. Jeśli białe zbiją en passant, rozwijasz się z tempem.",
+          "9": "Wymieniaj wyzywającego skoczka zamiast się cofać. Twoja struktura pozostaje zdrowa i zwarta.",
+          "11": "Uderz w biały łańcuch pionkowy przez …c5!, nim białe się skonsolidują. To kluczowy ruch całej linii.",
+          "13": "Przełam przez …d4, gdy białe ścisną przez c4. Zyskujesz przestrzeń na własnych warunkach.",
+          "15": "Rozwijaj skoczka z presją centralną. Pionek e5 jest teraz trwałym celem.",
+          "17": "Dokończ rozwój. Twoje plany obejmują …Gg4 lub …Ge6, …Hd7 i czasem nawet długą roszadę."
+        },
+        "5": {
+          "1": "Odbij lustrzanie pionka centralnego.",
+          "3": "Kontratakuj e4 skoczkiem.",
+          "5": "Uderz w e4, nim centrum się skonsoliduje.",
+          "7": "Zakotwicz skoczka przez …d5.",
+          "9": "Wymieniaj wyzywającego skoczka zamiast się cofać.",
+          "11": "Rozwijaj się spokojnie. Odbicie gońcem jest pasywne — możesz pozwolić sobie na najspokojniejszy rozwój.",
+          "13": "Mimo to uderz w centrum przez …c5. Przełom jest tematem każdej linii 3.d4, z hetmanem na d2 lub bez niego.",
+          "15": "Rozwijaj się ku centrum. Pionek e5 i pole d4 są twoimi stałymi celami."
+        },
+        "6": {
+          "1": "Odbij lustrzanie pionka centralnego.",
+          "3": "Kontratakuj e4 skoczkiem.",
+          "5": "Najpierw kwestionuj skoczka e5 — zawsze przed braniem na e4.",
+          "7": "Teraz zbicie jest bezpieczne. Bierz e4.",
+          "9": "Spotkaj klasyczne centrum białych własną kotwicą. …d5 wspiera skoczka i rości twój udział.",
+          "11": "Rozwijaj gońca aktywnie. Patrzy na stronę królewską, podczas gdy twój skoczek pozostaje wbity na e4.",
+          "13": "Roszuj do tabiji. Obie strony znają tę pozycję — decydują plany.",
+          "15": "Wspieraj d5 przez …c6. Solidnie, elastycznie i gotowo na …Sa6 lub …Gf5 zależnie od białych."
+        },
+        "7": {
+          "1": "Odbij lustrzanie pionka centralnego.",
+          "3": "Kontratakuj e4 skoczkiem.",
+          "5": "Pozostań graczem Petrowa: …Gb4!? przypina, przygotowuje szybką roszadę i całkowicie unika Czterech Skoczków.",
+          "7": "Roszuj od razu. Pionek e5 to pożyczka — odzyskasz ją za kilka ruchów.",
+          "9": "Postaw wieżę na linii e. Skoczek na e5 jest przypięty do linii króla i musi się cofnąć.",
+          "11": "Oddaj parę gońców, by odzyskać pionka. Hetmańska struktura białych płaci cenę.",
+          "13": "Zbierz pionka e4. Materiał jest równy, a twoja struktura jest zdrowsza.",
+          "15": "Postaw pionka d na ciemnym polu, by uzupełnić pozostałego gońca. Skoczek z b8 przyjdzie na d7."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Białe zajmują przestrzeń centralną pionkiem królewskim; odpowiadasz symetrycznie, nim kontratakujesz.",
+          "2": "Białe rozwijają się i atakują e5, oczekując pasywnej obrony; twoje …Sf6 ignoruje groźbę.",
+          "4": "Białe chwytają pionka e5 — kluczowy test Petrowa. Twoje …d6 musi od razu kwestionować skoczka.",
+          "6": "Skoczek cofa się na f3, a napięcie na linii e znika; dopiero teraz …Sxe4 jest dla ciebie bezpieczne.",
+          "8": "Białe wybierają nowoczesną linię główną: wymień skoczka, rozwijaj się szybko i roszuj długo.",
+          "10": "Białe akceptują zdwojone pionki c w zamian za szybkość — szybkie gońce, Hd2 i długa roszada.",
+          "12": "Goniec przychodzi na f4, patrząc na c7 i wspierając długą roszadę; twój skoczek odpowiada trasą c5.",
+          "14": "Białe łączą wieże i przygotowują roszadę hetmańską, czasem z pomysłami Gh6.",
+          "16": "Białe roszują długo i ogłaszają wyścig przeciwnych stron; twoja kontrgra nadejdzie po stronie hetmańskiej przez …c5."
+        },
+        "2": {
+          "0": "Białe zajmują przestrzeń centralną pionkiem królewskim; odpowiadasz symetrycznie, nim kontratakujesz.",
+          "2": "Białe rozwijają się i atakują e5, oczekując pasywnej obrony; twoje …Sf6 ignoruje groźbę.",
+          "4": "Białe chwytają pionka e5 — kluczowy test Petrowa. Twoje …d6 musi od razu kwestionować skoczka.",
+          "6": "Skoczek cofa się na f3, a napięcie na linii e znika; dopiero teraz …Sxe4 jest dla ciebie bezpieczne.",
+          "8": "Białe wybierają nowoczesną linię główną: wymień skoczka, rozwijaj się szybko i roszuj długo.",
+          "10": "Białe akceptują zdwojone pionki c w zamian za szybkość — szybkie gońce, Hd2 i długa roszada.",
+          "12": "Goniec przychodzi na f4, patrząc na c7 i wspierając długą roszadę; twój skoczek odpowiada trasą c5.",
+          "14": "Białe łączą wieże i przygotowują roszadę hetmańską, czasem z pomysłami Gh6.",
+          "16": "Białe roszują długo i ogłaszają wyścig przeciwnych stron; twoja kontrgra nadejdzie po stronie hetmańskiej przez …c5."
+        },
+        "3": {
+          "0": "Białe zajmują przestrzeń centralną pionkiem królewskim; odpowiadasz symetrycznie, nim kontratakujesz.",
+          "2": "Białe rozwijają się i atakują e5, oczekując pasywnej obrony; twoje …Sf6 ignoruje groźbę.",
+          "4": "Białe bezpośrednio uderzają w centrum zamiast brać na e5; luźność pozwala na twoje …Sxe4.",
+          "6": "Białe zamykają centrum i zachowują przewagę przestrzeni; twoje …d5 kotwiczy skoczka na e4.",
+          "8": "Skoczek wyzywa twój posterunek e4, niczego nie osłabiając; wymiana go to czysta odpowiedź.",
+          "10": "Białe odbijają hetmanem i zachowują oba gońce, ale nie mają czasu na konsolidację przeciw …c5!.",
+          "12": "Białe ściskają przez c4 i zajmują przestrzeń; twoje pchnięcie …d4 przejmuje strukturę na twoich warunkach.",
+          "14": "Goniec aktywnie się rozwija, patrząc na h7 i pokrywając e4; ty po prostu budujesz wokół niego.",
+          "16": "Białe krótko roszują i kończą skorupę; twoje …Ge7 dopełnia solidną, bogatą w cele pozycję."
+        },
+        "4": {
+          "0": "Białe zajmują przestrzeń centralną pionkiem królewskim; odpowiadasz symetrycznie, nim kontratakujesz.",
+          "2": "Białe rozwijają się i atakują e5, oczekując pasywnej obrony; twoje …Sf6 ignoruje groźbę.",
+          "4": "Białe bezpośrednio uderzają w centrum zamiast brać na e5; luźność pozwala na twoje …Sxe4.",
+          "6": "Białe zamykają centrum i zachowują przewagę przestrzeni; twoje …d5 kotwiczy skoczka na e4.",
+          "8": "Skoczek wyzywa twój posterunek e4, niczego nie osłabiając; wymiana go to czysta odpowiedź.",
+          "10": "Białe odbijają hetmanem i zachowują oba gońce, ale nie mają czasu na konsolidację przeciw …c5!.",
+          "12": "Białe ściskają przez c4 i zajmują przestrzeń; twoje pchnięcie …d4 przejmuje strukturę na twoich warunkach.",
+          "14": "Goniec aktywnie się rozwija, patrząc na h7 i pokrywając e4; ty po prostu budujesz wokół niego.",
+          "16": "Białe krótko roszują i kończą skorupę; twoje …Ge7 dopełnia solidną, bogatą w cele pozycję."
+        },
+        "5": {
+          "0": "Białe zajmują przestrzeń centralną pionkiem królewskim.",
+          "2": "Białe rozwijają się i atakują e5.",
+          "4": "Białe bezpośrednio uderzają w centrum przez d4.",
+          "6": "Białe zamykają centrum i zachowują przewagę przestrzeni.",
+          "8": "Skoczek wyzywa twój posterunek e4.",
+          "10": "Białe odbijają gońcem — ciszej niż Hxd2, ale znacznie mniej testująco.",
+          "12": "Goniec celuje w twoją stronę królewską; odpowiedz w centrum, nim białe roszują.",
+          "14": "Białe wzmacniają d4 przez c3; kontynuuj rozwój z presją centralną."
+        },
+        "6": {
+          "0": "Białe zajmują przestrzeń centralną pionkiem królewskim.",
+          "2": "Białe rozwijają się i atakują e5.",
+          "4": "Białe chwytają pionka e5 — kluczowy test.",
+          "6": "Skoczek się cofa, a linia e się czyści.",
+          "8": "Białe wybierają klasyczną linię główną, budując pełne centrum zamiast wymieniać skoczki.",
+          "10": "Goniec aktywnie się rozwija i patrzy na twojego skoczka e4.",
+          "12": "Białe zabezpieczają króla, nim nacisną przez c4.",
+          "14": "Białe kwestionują twoje centrum przez c4; …c6 to solidna odpowiedź trzymająca wszystko razem."
+        },
+        "7": {
+          "0": "Białe zajmują przestrzeń centralną pionkiem królewskim.",
+          "2": "Białe rozwijają się i atakują e5.",
+          "4": "Białe zapraszają do Czterech Skoczków; twoje …Gb4 odrzuca zaproszenie.",
+          "6": "Białe chwytają pionka e5, ale nie mogą go utrzymać — twoje figury już celują w linię e.",
+          "8": "Goniec broni i przygotowuje roszadę, podczas gdy skoczek jest atakowany.",
+          "10": "Skoczek wraca na d3, wciąż patrząc na twojego gońca; wymieniasz się na własnych warunkach.",
+          "12": "Białe akceptują zdwojone pionki c i zachowują dwóch gońców jako kompensację.",
+          "14": "Białe roszują i liczą na parę gońców; twoja lepsza struktura i jasne pola to twoja odpowiedź."
+        }
+      }
     },
-    "2": {
-     "1": "Odbijaj lustrzanie pionka centralnego. Petrow zaczyna się od symetrii, ale to ty wybierasz walkę.",
-     "3": "Kontratakuj e4 zamiast bronić e5. Ten ruch skoczka jest duszą Petrowa.",
-     "5": "Najpierw kwestionuj skoczka. …d6 musi przyjść przed zbiciem na e4 — kolejność to całe otwarcie.",
-     "7": "Teraz bierz e4. Gdy biały skoczek wróci na f3, zbicie jest bezpieczne i równe.",
-     "9": "Wymieniaj się zamiast się cofać. Zdwojone pionki c to twój długoterminowy atut końcówkowy.",
-     "11": "Rozwijaj gońca na e7 i przygotuj krótką roszadę. Solidność tutaj jest siłą, nie pasywnością.",
-     "13": "Roszuj krótko. Cokolwiek białe przygotują, twój król należy na g8 w tym systemie.",
-     "15": "Przekieruj hetmańskiego skoczka przez d7. Jego następny skok zależy od tego, gdzie białe postawią gońca.",
-     "17": "Przy gońcu na f4 …Sc5 jest właściwą trasą — aktywną, centralną i uderzającą w obóz białych."
+    "petroff-plans": {
+      "title": "Kontrgra w strukturach Petrowa",
+      "intro": "Petrow to otwarcie kontratakujące. Naucz się, gdzie należy skoczek przeciw każdemu ustawieniu białych, jak działa ofensywa hetmańska i które przełomy pionkowe zamieniają solidność w przewagę.",
+      "steps": [
+        "Diagram kontrataku nowoczesnej linii głównej.",
+        "Rb1 wygląda na użyteczny ruch czekający, ale to sygnał: …b5! uderza natychmiast.",
+        "Rozpocznij ofensywę hetmańską, a potem przyprowadź wieżę za pionka.",
+        "Gambit Cochrane'a: białe oddają skoczka za dwa pionki i spacer twojego króla."
+      ],
+      "why": {
+        "2": "…b5! to uderzenie Dhopade'a — dokładna odpowiedź na Rb1. Po …Tb8 linia b to autostrada, nadchodzi …b4, a białe muszą już myśleć o obronie zamiast planowanego ataku królewskiego."
+      }
     },
-    "5": {
-     "1": "Odbijaj lustrzanie pionka centralnego i poczekaj na trzeci ruch białych.",
-     "3": "Kontratakuj e4. Przeciw 3.d4 wciąż grasz Petrowa, nie pasywną obronę.",
-     "5": "Wbij skoczka w e4, nim centrum białych się skonsoliduje. Wybór Dhopade'a — nigdy pasywne …exd4.",
-     "7": "Zakotwicz skoczka przez …d5. Jeśli białe zbiją en passant, rozwijasz się z tempem.",
-     "9": "Wymieniaj wyzywającego skoczka zamiast się cofać. Twoja struktura pozostaje zdrowa i zwarta.",
-     "11": "Uderz w biały łańcuch pionkowy przez …c5!, nim białe się skonsolidują. To kluczowy ruch całej linii.",
-     "13": "Przełam przez …d4, gdy białe ścisną przez c4. Zyskujesz przestrzeń na własnych warunkach.",
-     "15": "Rozwijaj skoczka z presją centralną. Pionek e5 jest teraz trwałym celem.",
-     "17": "Dokończ rozwój. Twoje plany obejmują …Gg4 lub …Ge6, …Hd7 i czasem nawet długą roszadę."
-    },
-    "6": {
-     "1": "Odbijaj lustrzanie pionka centralnego i poczekaj na trzeci ruch białych.",
-     "3": "Kontratakuj e4. Przeciw 3.d4 wciąż grasz Petrowa, nie pasywną obronę.",
-     "5": "Wbij skoczka w e4, nim centrum białych się skonsoliduje. Wybór Dhopade'a — nigdy pasywne …exd4.",
-     "7": "Zakotwicz skoczka przez …d5. Jeśli białe zbiją en passant, rozwijasz się z tempem.",
-     "9": "Wymieniaj wyzywającego skoczka zamiast się cofać. Twoja struktura pozostaje zdrowa i zwarta.",
-     "11": "Uderz w biały łańcuch pionkowy przez …c5!, nim białe się skonsolidują. To kluczowy ruch całej linii.",
-     "13": "Przełam przez …d4, gdy białe ścisną przez c4. Zyskujesz przestrzeń na własnych warunkach.",
-     "15": "Rozwijaj skoczka z presją centralną. Pionek e5 jest teraz trwałym celem.",
-     "17": "Dokończ rozwój. Twoje plany obejmują …Gg4 lub …Ge6, …Hd7 i czasem nawet długą roszadę."
-    },
-    "7": {
-     "1": "Odbij lustrzanie pionka centralnego.",
-     "3": "Kontratakuj e4 skoczkiem.",
-     "5": "Uderz w e4, nim centrum się skonsoliduje.",
-     "7": "Zakotwicz skoczka przez …d5.",
-     "9": "Wymieniaj wyzywającego skoczka zamiast się cofać.",
-     "11": "Rozwijaj się spokojnie. Odbicie gońcem jest pasywne — możesz pozwolić sobie na najspokojniejszy rozwój.",
-     "13": "Mimo to uderz w centrum przez …c5. Przełom jest tematem każdej linii 3.d4, z hetmanem na d2 lub bez niego.",
-     "15": "Rozwijaj się ku centrum. Pionek e5 i pole d4 są twoimi stałymi celami."
-    },
-    "8": {
-     "1": "Odbij lustrzanie pionka centralnego.",
-     "3": "Kontratakuj e4 skoczkiem.",
-     "5": "Najpierw kwestionuj skoczka e5 — zawsze przed braniem na e4.",
-     "7": "Teraz zbicie jest bezpieczne. Bierz e4.",
-     "9": "Spotkaj klasyczne centrum białych własną kotwicą. …d5 wspiera skoczka i rości twój udział.",
-     "11": "Rozwijaj gońca aktywnie. Patrzy na stronę królewską, podczas gdy twój skoczek pozostaje wbity na e4.",
-     "13": "Roszuj do tabiji. Obie strony znają tę pozycję — decydują plany.",
-     "15": "Wspieraj d5 przez …c6. Solidnie, elastycznie i gotowo na …Sa6 lub …Gf5 zależnie od białych."
-    },
-    "9": {
-     "1": "Odbij lustrzanie pionka centralnego.",
-     "3": "Kontratakuj e4 skoczkiem.",
-     "5": "Pozostań graczem Petrowa: …Gb4!? przypina, przygotowuje szybką roszadę i całkowicie unika Czterech Skoczków.",
-     "7": "Roszuj od razu. Pionek e5 to pożyczka — odzyskasz ją za kilka ruchów.",
-     "9": "Postaw wieżę na linii e. Skoczek na e5 jest przypięty do linii króla i musi się cofnąć.",
-     "11": "Oddaj parę gońców, by odzyskać pionka. Hetmańska struktura białych płaci cenę.",
-     "13": "Zbierz pionka e4. Materiał jest równy, a twoja struktura jest zdrowsza.",
-     "15": "Postaw pionka d na ciemnym polu, by uzupełnić pozostałego gońca. Skoczek z b8 przyjdzie na d7."
+    "petroff-traps": {
+      "title": "Pułapki Petrowa i kary",
+      "intro": "Petrow karze chciwość i złe kolejności ruchów — po obu stronach. Naucz się, dlaczego przedwczesne zbicie przegrywa, jak rozbić gambit 3.Gc4 i odkrytego szacha, w który nigdy nie wolno ci wejść.",
+      "steps": [
+        "Najstarsze ostrzeżenie Petrowa. Jeśli chwyciłeś e4, nim zakwestionowałeś skoczka — 3…Sxe4??",
+        "Czarne właśnie cofnęły się …Sf6??: uderz.",
+        "Zagraj dokładną karę: najpierw zabezpiecz f7, potem rozwijaj się.",
+        "Obal to od razu.",
+        "Odpowiedz śmiałym uderzeniem Dhopade'a.",
+        "Możesz znać to jako Gambit Stafforda — pułapkową broń internetową."
+      ],
+      "why": {
+        "1": "Sc6+! to odkryty szach — biały hetman strzela wzdłuż linii e, podczas gdy skoczek atakuje hetmana na d8.",
+        "2": "…f6! to kluczowy ruch całej linii. Przy pokrytej e5 i niemożliwym Sg5 …Sc6 rozwija się bezpiecznie — czarne zachowują dodatkowego centralnego pionka i wyraźną przewagę w każdym wariancie.",
+        "3": "…De7! to szach i atak na konia jednocześnie — potem …Kxf7 wygrywa go czysto.",
+        "4": "…d5! śmiało utrzymuje skoczka na e4 — pionek go broni. Plan białych c3, Gc2 i d4 zajmuje o wiele za dużo czasu, a po …Ge7 to ty dyktujesz grę."
+      }
     }
-   },
-   "theirNotes": {
-    "1": {
-     "0": "Białe zajmują przestrzeń centralną pionkiem królewskim; odpowiadasz symetrycznie, nim kontratakujesz.",
-     "2": "Białe rozwijają się i atakują e5, oczekując pasywnej obrony; twoje …Sf6 ignoruje groźbę.",
-     "4": "Białe chwytają pionka e5 — kluczowy test Petrowa. Twoje …d6 musi od razu kwestionować skoczka.",
-     "6": "Skoczek cofa się na f3, a napięcie na linii e znika; dopiero teraz …Sxe4 jest dla ciebie bezpieczne.",
-     "8": "Białe wybierają nowoczesną linię główną: wymień skoczka, rozwijaj się szybko i roszuj długo.",
-     "10": "Białe akceptują zdwojone pionki c w zamian za szybkość — szybkie gońce, Hd2 i długa roszada.",
-     "12": "Goniec przychodzi na f4, patrząc na c7 i wspierając długą roszadę; twój skoczek odpowiada trasą c5.",
-     "14": "Białe łączą wieże i przygotowują roszadę hetmańską, czasem z pomysłami Gh6.",
-     "16": "Białe roszują długo i ogłaszają wyścig przeciwnych stron; twoja kontrgra nadejdzie po stronie hetmańskiej przez …c5."
-    },
-    "2": {
-     "0": "Białe zajmują przestrzeń centralną pionkiem królewskim; odpowiadasz symetrycznie, nim kontratakujesz.",
-     "2": "Białe rozwijają się i atakują e5, oczekując pasywnej obrony; twoje …Sf6 ignoruje groźbę.",
-     "4": "Białe chwytają pionka e5 — kluczowy test Petrowa. Twoje …d6 musi od razu kwestionować skoczka.",
-     "6": "Skoczek cofa się na f3, a napięcie na linii e znika; dopiero teraz …Sxe4 jest dla ciebie bezpieczne.",
-     "8": "Białe wybierają nowoczesną linię główną: wymień skoczka, rozwijaj się szybko i roszuj długo.",
-     "10": "Białe akceptują zdwojone pionki c w zamian za szybkość — szybkie gońce, Hd2 i długa roszada.",
-     "12": "Goniec przychodzi na f4, patrząc na c7 i wspierając długą roszadę; twój skoczek odpowiada trasą c5.",
-     "14": "Białe łączą wieże i przygotowują roszadę hetmańską, czasem z pomysłami Gh6.",
-     "16": "Białe roszują długo i ogłaszają wyścig przeciwnych stron; twoja kontrgra nadejdzie po stronie hetmańskiej przez …c5."
-    },
-    "5": {
-     "0": "Białe zajmują przestrzeń centralną pionkiem królewskim; odpowiadasz symetrycznie, nim kontratakujesz.",
-     "2": "Białe rozwijają się i atakują e5, oczekując pasywnej obrony; twoje …Sf6 ignoruje groźbę.",
-     "4": "Białe bezpośrednio uderzają w centrum zamiast brać na e5; luźność pozwala na twoje …Sxe4.",
-     "6": "Białe zamykają centrum i zachowują przewagę przestrzeni; twoje …d5 kotwiczy skoczka na e4.",
-     "8": "Skoczek wyzywa twój posterunek e4, niczego nie osłabiając; wymiana go to czysta odpowiedź.",
-     "10": "Białe odbijają hetmanem i zachowują oba gońce, ale nie mają czasu na konsolidację przeciw …c5!.",
-     "12": "Białe ściskają przez c4 i zajmują przestrzeń; twoje pchnięcie …d4 przejmuje strukturę na twoich warunkach.",
-     "14": "Goniec aktywnie się rozwija, patrząc na h7 i pokrywając e4; ty po prostu budujesz wokół niego.",
-     "16": "Białe krótko roszują i kończą skorupę; twoje …Ge7 dopełnia solidną, bogatą w cele pozycję."
-    },
-    "6": {
-     "0": "Białe zajmują przestrzeń centralną pionkiem królewskim; odpowiadasz symetrycznie, nim kontratakujesz.",
-     "2": "Białe rozwijają się i atakują e5, oczekując pasywnej obrony; twoje …Sf6 ignoruje groźbę.",
-     "4": "Białe bezpośrednio uderzają w centrum zamiast brać na e5; luźność pozwala na twoje …Sxe4.",
-     "6": "Białe zamykają centrum i zachowują przewagę przestrzeni; twoje …d5 kotwiczy skoczka na e4.",
-     "8": "Skoczek wyzywa twój posterunek e4, niczego nie osłabiając; wymiana go to czysta odpowiedź.",
-     "10": "Białe odbijają hetmanem i zachowują oba gońce, ale nie mają czasu na konsolidację przeciw …c5!.",
-     "12": "Białe ściskają przez c4 i zajmują przestrzeń; twoje pchnięcie …d4 przejmuje strukturę na twoich warunkach.",
-     "14": "Goniec aktywnie się rozwija, patrząc na h7 i pokrywając e4; ty po prostu budujesz wokół niego.",
-     "16": "Białe krótko roszują i kończą skorupę; twoje …Ge7 dopełnia solidną, bogatą w cele pozycję."
-    },
-    "7": {
-     "0": "Białe zajmują przestrzeń centralną pionkiem królewskim.",
-     "2": "Białe rozwijają się i atakują e5.",
-     "4": "Białe bezpośrednio uderzają w centrum przez d4.",
-     "6": "Białe zamykają centrum i zachowują przewagę przestrzeni.",
-     "8": "Skoczek wyzywa twój posterunek e4.",
-     "10": "Białe odbijają gońcem — ciszej niż Hxd2, ale znacznie mniej testująco.",
-     "12": "Goniec celuje w twoją stronę królewską; odpowiedz w centrum, nim białe roszują.",
-     "14": "Białe wzmacniają d4 przez c3; kontynuuj rozwój z presją centralną."
-    },
-    "8": {
-     "0": "Białe zajmują przestrzeń centralną pionkiem królewskim.",
-     "2": "Białe rozwijają się i atakują e5.",
-     "4": "Białe chwytają pionka e5 — kluczowy test.",
-     "6": "Skoczek się cofa, a linia e się czyści.",
-     "8": "Białe wybierają klasyczną linię główną, budując pełne centrum zamiast wymieniać skoczki.",
-     "10": "Goniec aktywnie się rozwija i patrzy na twojego skoczka e4.",
-     "12": "Białe zabezpieczają króla, nim nacisną przez c4.",
-     "14": "Białe kwestionują twoje centrum przez c4; …c6 to solidna odpowiedź trzymająca wszystko razem."
-    },
-    "9": {
-     "0": "Białe zajmują przestrzeń centralną pionkiem królewskim.",
-     "2": "Białe rozwijają się i atakują e5.",
-     "4": "Białe zapraszają do Czterech Skoczków; twoje …Gb4 odrzuca zaproszenie.",
-     "6": "Białe chwytają pionka e5, ale nie mogą go utrzymać — twoje figury już celują w linię e.",
-     "8": "Goniec broni i przygotowuje roszadę, podczas gdy skoczek jest atakowany.",
-     "10": "Skoczek wraca na d3, wciąż patrząc na twojego gońca; wymieniasz się na własnych warunkach.",
-     "12": "Białe akceptują zdwojone pionki c i zachowują dwóch gońców jako kompensację.",
-     "14": "Białe roszują i liczą na parę gońców; twoja lepsza struktura i jasne pola to twoja odpowiedź."
-    }
-   }
   },
-  "petroff-plans": {
-   "title": "Kontrgra w strukturach Petrowa",
-   "intro": "Petrow to otwarcie kontratakujące. Naucz się, gdzie należy skoczek przeciw każdemu ustawieniu białych, jak działa ofensywa hetmańska i które przełomy pionkowe zamieniają solidność w przewagę.",
-   "steps": [
-    "Diagram kontrataku nowoczesnej linii głównej. …c5 zajmuje pole d4 i przestrzeń hetmańską, a potem …Ha5, …Tb8 i …b5 budują ofensywę przeciw królowi białych. Para gońców białych wygląda ładnie — twoja struktura gra dłuższą grę.",
-    "Trasa skoczka zależy od gońca białych. Przeciw Gf4 skoczek skacze na c5, aktywny i centralny. Przeciw Ge3 wraca zamiast tego na f6, wspierając …c5 i pozostając elastycznym. Ten sam system, inne skoki — czytaj gońca.",
-    "Białe zroszowały długo. Jaki jest główny plan kontrataku czarnych w tej strukturze?",
-    "Rb1 wygląda na użyteczny ruch czekający, ale to sygnał: …b5! uderza natychmiast. Jeśli białe wezmą pionka, …Ge6 grozi …Gxa2+, a podniesienie wieży …Tb8 utrzymuje atak w ruchu. Szybkość rozwoju bije tu materiał.",
-    "Rozpocznij ofensywę hetmańską, a potem przyprowadź wieżę za pionka.",
-    "Przeciw 3.d4 uderzenie …c5! definiuje grę czarnych. Jeśli białe ścisną przez c4, pchasz …d4 i zajmujesz przestrzeń; potem …h6, …Ge6 lub …Gg4, …Hd7 i czasem nawet długa roszada z …g5 — Petrow też potrafi atakować.",
-    "Gdy białe trzymają gońca przez Gd3 i zamykają przez dxe5, skoczek ląduje na c5 z tempem. Pozostań solidny, wymień go za gońca d3, gdy zostanie zaoferowany — wtedy punktualny przełom …f6 otwiera pozycję dokładnie, gdy twoje figury są gotowe.",
-    "Białe naciskają twojego skoczka e4 przez Hc2. Dhopade gra 9…Sa6!, ignorując to. Dlaczego poświęcenie pionka jest zdrowe?",
-    "Gambit Cochrane'a: białe oddają skoczka za dwa pionki i spacer twojego króla. Traktuj go poważnie, ale bez strachu — spotkaj zarówno 5.d4, jak i 5.Sc3 przez …c5!, zapobiegając wymarzonemu centrum pionków na d4, e4 i f4. Materiał opowie swoje później."
-   ],
-   "why": {
-    "2": "Roszada po przeciwnych stronach znaczy atakowanie tam, gdzie mieszka враży król. …c5 już kontroluje d4; hetman ślizga się na a5, wieża wspiera pionka b, a …b5-b4 przybywa szybko. Ten sam pomysł karze luźne ruchy jak Gxb5 przez …Ge6 i pomysły …Gxa2.",
-    "4": "…b5! to uderzenie Dhopade'a — dokładna odpowiedź na Rb1. Po …Tb8 linia b to autostrada, nadchodzi …b4, a białe muszą już myśleć o obronie zamiast planowanego ataku królewskiego.",
-    "7": "Hetman białych kończy odsłonięty na linii e: …Te8 zyskuje tempo, …Sb4 znów w niego uderza, a aktywne figury czarnych z nadwyżką rekompensują pionka. Zapamiętaj pomysł — zachłanne przyjęcie to dokładnie to, co Petrow karze."
-   },
-   "options": {
-    "2": [
-     "Królewska burza pionków przez …f5 i …g5, atakująca bezpośrednio białego króla",
-     "Hetmańska ekspansja przez …Ha5, …Tb8 i …b5 — tam mieszka biały król",
-     "Natychmiastowy przełom …d5, otwierający centrum, nim białe się rozwiną"
-    ],
-    "7": [
-     "Skoczek z a6 zbije na c4, więc białe nigdy naprawdę nie mogą wziąć na e4",
-     "Szybki rozwój bije pionka: po Gxe4 dxe4 Hxe4 czarne odbijają przez …Te8 i …Sb4, odzyskując pionka z inicjatywą",
-     "Skoczek jest w rzeczywistości odporny, bo zbicie go traci pionka c4"
-    ]
-   }
-  },
-  "petroff-traps": {
-   "title": "Pułapki Petrowa i kary",
-   "intro": "Petrow karze chciwość i złe kolejności ruchów — po obu stronach. Naucz się, dlaczego przedwczesne zbicie przegrywa, jak rozbić gambit 3.Gc4 i odkrytego szacha, w który nigdy nie wolno ci wejść.",
-   "steps": [
-    "Najstarsze ostrzeżenie Petrowa. Jeśli chwyciłeś e4, nim zakwestionowałeś skoczka — 3…Sxe4?? — białe grają 4.He2!, atakując twojego skoczka, podczas gdy linia e jest załadowaną bronią. Nieostrożny odwrót …Sf6?? traci hetmana na odkrytym szachu. Nigdy nie ucz się tego na własnej skórze.",
-    "Czarne za wcześnie chwyciły e4, a białe zagrały He2. Co się dzieje po nieostrożnym 4…Sf6??",
-    "Zagraj karę sam, by nigdy w nią nie wejść. Czarne właśnie cofnęły się …Sf6??: uderz.",
-    "Gdy białe kopiują Włoską przez 3.Gc4?!, podziękuj im i weź centralnego pionka. Gambit 4.Sc3 Sxc3 5.dxc3 to jedyna trudna próba — a odpowiedź Dhopade'a to jeden precyzyjny kluczowy ruch.",
-    "Białe otworzyły linię d i celują w f7. Dlaczego 5…f6! musi przyjść przed jakimkolwiek ruchem rozwojowym?",
-    "Zagraj dokładną karę: najpierw zabezpiecz f7, potem rozwijaj się.",
-    "Pełna kara z pamięci: bierz pionka, przyjmij gambit i zagraj kluczowe …f6!, nim się rozwiniesz.",
-    "Białe chwyciły na f7 skoczkiem — zachłannie i przedwcześnie. Obal to od razu.",
-    "Goniec atakuje twojego skoczka e4 i blokuje własnego pionka d. Odpowiedz śmiałym uderzeniem Dhopade'a.",
-    "Możesz znać to jako Gambit Stafforda — pułapkową broń internetową. Jest obiektywnie niezdrowa, a repertuar Dhopade'a nigdy jej nie dotyka: białe obalają ją dokładnymi, cichymi ruchami. Zdrową odpowiedzią Petrowa tutaj jest zawsze 3…d6. Pułapki są dla twoich przeciwników, by w nie wpadali, a nie po to, byś na nich polegał."
-   ],
-   "why": {
-    "1": "Gdy oba skoczki opuszczą linię e, biały hetman na e2 widzi czarnego króla na e8 — szach. Skoczek lądujący na c6 jednocześnie atakuje hetmana na d8 i żadna blokada jej nie ratuje. Dlatego …d6 zawsze idzie jako pierwsze.",
-    "2": "Sc6+! to odkryty szach — biały hetman strzela wzdłuż linii e, podczas gdy skoczek atakuje hetmana na d8. Blokowanie przez …Ge7 niczego nie zmienia: skoczek bierze hetmana, a nawet odbicie królem zostawia białym figurę za hetmana z przodu. Zapamiętaj mechanizm; bój się go jako czarne.",
-    "4": "Cały gambit celuje w f7. Rozwijanie się najpierw wchodzi prosto w Sg5, gdy punkt f7 się załamuje. …f6! utrzymuje obronę pionka e5, zamyka trasę skoczka do g5, a dopiero potem czarne się rozwijają — po prostu pionek do przodu.",
-    "5": "…f6! to kluczowy ruch całej linii. Przy pokrytej e5 i niemożliwym Sg5 …Sc6 rozwija się bezpiecznie — czarne zachowują dodatkowego centralnego pionka i wyraźną przewagę w każdym wariancie.",
-    "7": "…He7! to jednocześnie szach i atak na skoczka — sednem jest otwarta linia e. Białe muszą odpowiedzieć na szacha, a potem skoczek na f7 po prostu pada. Chciwość na f7 przegrywa na miejscu.",
-    "8": "…d5! śmiało utrzymuje skoczka na e4 — pionek go broni. Plan białych c3, Gc2 i d4 zajmuje o wiele za dużo czasu, a po …Ge7 to ty dyktujesz grę. Dhopade preferuje to uderzenie tam, gdzie inni tylko się cofają."
-   },
-   "options": {
-    "1": [
-     "Białe wygrywają pionka po Hxe4, ale czarne zachowują grywalną pozycję",
-     "Nic — skoczek po prostu wrócił, a pozycja jest znowu równa",
-     "Sc6+ — odkryty szach białego hetmana, podczas gdy skoczek atakuje d8: czarny hetman jest stracony"
-    ],
-    "4": [
-     "Bo …f6 atakuje pole e4 i przygotowuje późniejszy przełom …d5 w centrum",
-     "Bo 5…d6?? lub 5…Sc6?? pozwalają Sg5 z katastrofą na f7 — …f6 pokrywa e5 i zabija pomysł u narodzin",
-     "Bo pionek f musi zwolnić f7 dla króla, który później roszuje ręcznie"
-    ]
-   },
-   "notes": {
-    "6": {
-     "1": "Odbij lustrzanie pionka centralnego.",
-     "3": "Kontratakuj e4 skoczkiem.",
-     "5": "Natychmiast ukórz przedwczesnego gońca. …Sxe4! bierze centralnego pionka, póki jest do wzięcia.",
-     "7": "Przyjmij gambit. Białe kupują szybkość rozwoju — ty kupujesz strukturę i materiał.",
-     "9": "Kluczowy ruch: …f6! pokrywa e5 i zabija każdy pomysł Sg5, nim się narodzi. Nigdy nie rozwijaj się, nim to zabezpieczysz.",
-     "11": "Dopiero teraz się rozwijaj. Przy bulletproof f7 czarne są po prostu lepsze — dodatkowy centralny pionek, żadnych słabości."
+  "systems": {
+    "petroff": {
+      "name": "Petrow",
+      "tagline": "Kontratakuj e4, najpierw kwestionuj skoczka, wygraj końcówkę"
     }
-   },
-   "theirNotes": {
-    "6": {
-     "0": "Białe zajmują przestrzeń centralną pionkiem królewskim.",
-     "2": "Białe rozwijają się i atakują e5.",
-     "4": "Goniec w stylu włoskim to błąd przeciw Petrowowi — centralny pionek jest ceną.",
-     "6": "Białe oferują skoczka jako gambit, kupując otwarte linie i szanse ataku przeciw f7.",
-     "8": "Białe odbijają i otwierają linię d. Cały sens to Sg5, uderzające w f7, nim się skonsolidujesz.",
-     "10": "Białe roszują i ustawiają pomysły Te1 i Sh4-f4, ale ty już się konsolidujesz."
-    }
-   }
   }
- },
- "systems": {
-  "petroff": {
-   "name": "Petrow",
-   "tagline": "Kontratakuj e4, najpierw kwestionuj skoczka, wygraj końcówkę"
-  }
- }
 }

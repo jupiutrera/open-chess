@@ -4,298 +4,120 @@
       "title": "Une routine pour chaque coup",
       "intro": "La plupart des parties sous le niveau maître se jouent sur une menace manquée ou une gaffe en un coup. Une routine fixe, appliquée à chaque coup, attrape les deux : son coup, tes coups forcés, puis la vérification anti-gaffe.",
       "steps": [
-        "Étape un : qu’a changé son coup ? Ng5 ressemble à un simple saut de cavalier, mais il rejoint le fou contre f7 : deux attaquants sur une case que seul ton roi défend. Ignore-le et Nxf7 attaque dame et tour.",
-        "Étape deux : tes échecs, captures et attaques. Nxe5 gagne un pion. Étape trois, la vérification : dans la position après ton coup, quels sont SES échecs, captures et attaques ? …Qg5 frappe le cavalier et g2 en même temps.",
-        "Pourquoi la vérification rejette-t-elle 4.Nxe5 ici ?",
-        "Les Noirs viennent de prendre ta tour et ont des cavaliers partout. Avant de reprendre, applique l’étape deux : les échecs d’abord.",
-        "Les Blancs viennent de prendre ta dame en d8. Reprendre est naturel, mais regarde d’abord tes échecs.",
-        "Les Noirs menacent …Qg2 mat. Ne te réfugie pas dans la défense par panique : dans la routine, les échecs passent en premier.",
-        "Les Blancs viennent de doubler leurs tours sur la colonne e. Applique la routine à LEUR dernière rangée : qu’a laissé ce coup derrière lui ?",
-        "Quel ordre fait marcher la routine quand le temps presse ?"
+        "Leur coup, vos échecs, vérification anti-gaffe.",
+        "Échec d'abord : fourche roi et dame.",
+        "Dame gagnée par échec — recapture après."
       ],
       "why": {
-        "2": "Après Nxe5, la dame bondit en g5 et attaque deux cibles mal protégées : le cavalier et le pion g2 qui abrite ton roi. Se demander dix secondes « que peut-il faire maintenant ? » sauve toute la partie.",
-        "3": "Ne6+ attaque roi et dame : les Noirs doivent bouger le roi et la dame tombe. La tentante Nxf1 récupère la tour mais te laisse deux pièces de moins. Un échec qui gagne la dame passe avant toute reprise.",
-        "4": "Ton cavalier d2 est attaqué. Nxf3+ le sauve avec gain de temps, et seulement ensuite Rxd8 reprend la dame : une pièce de plus. Reprendre tout de suite permet Kxd2 et tu perds le cavalier. D’abord l’échec, ensuite la reprise.",
-        "5": "Qxb8+ détourne le cavalier de la garde de e8, puis Re8 est mat : le roi est enfermé par ses propres pions et la tour h8. Une défense tranquille laisserait aux Noirs le temps de te mater d’abord.",
-        "6": "Le roi g1 n’a aucune case de fuite et ta tour e8 voit à travers la tour blanche e6. Qxe1+ Rxe1 vide e6, et Rxe1 est mat. Les Blancs ont sauté la vérification : une dernière rangée sans issue est toujours une cible.",
-        "7": "Son coup peut rendre ton plan inutile, il vient donc en premier. Les coups forcés suivent, car ils limitent les réponses à calculer. La vérification vient en dernier, car elle teste le coup que tu as vraiment choisi."
-      },
-      "options": {
-        "2": [
-          "Les Noirs répondent …Qg5, qui frappe e5 et g2 à la fois",
-          "Les Noirs répondent …Nxc2+, fourchette du roi et de la tour",
-          "Les Noirs répondent …Bc5 et piègent le cavalier en e5"
-        ],
-        "7": [
-          "Sa menace, mes coups forcés, puis la vérification anti-gaffe",
-          "Mon plan d’abord, puis sa menace s’il me reste du temps",
-          "Mes coups forcés, puis mon plan, et j’oublie le reste"
-        ]
+        "1": "Ne6+ attaque roi et dame ; Kf7 forcé, Nxd4 gagne la dame. Échecs avant recaptures."
       }
     },
     "middlegame-practical-plan": {
       "title": "Plan : plusieurs coups d’affilée",
       "intro": "Pas de plan ? Demande-toi : « Si je pouvais jouer trois coups d’affilée, comment materais-je ? » La réponse désigne la cible. Demande ensuite ce qui l’empêche, et attaque d’abord cette pièce.",
       "steps": [
-        "Rêve d’abord. Avec trois coups libres, les Blancs joueraient e4, e5 et Qc2 : le pion chasse le cavalier f6, et dame plus fou donnent Qxh7 mat. Tu connais la cible, h7, et le plan : e4–e5 et la batterie b1–h7.",
-        "Puis réveille-toi : l’adversaire joue aussi. Le cavalier f6 est la seule pièce qui tient h7, donc tes vrais coups le visent : e4 pour le chasser, ou un échange qui l’élimine. Espérer qu’il ne voie pas la menace ne marche plus quand ton niveau monte.",
-        "Ta dame est en h6. Si tu avais un coup libre, où materait-elle ? Trouve la pièce qui rend ce mat réel.",
-        "Le fou noir de cases noires a quitté l’aile roi. Imagine trois coups d’affilée contre g7, puis joue le premier.",
-        "Ta dame vise la tour e1, mais la dame blanche la défend. Demande ce qui empêche ton idée de marcher, et élimine-le.",
-        "La case rêvée de ton cavalier est f6, avec Qg7 ensuite. Le pion g6 et la dame d8 montent la garde. Ouvre la route.",
-        "Pourquoi se demander « comment materais-je avec plusieurs coups d’affilée » ?",
-        "Ton plan a une défense évidente. Quel est le choix pratique ?"
+        "Rêve le mat d'abord ; retire son défenseur.",
+        "Rêve Qg7 mat : ajoute un deuxième attaquant.",
+        "Défenseur surchargé — cavalier atterrit en f6."
       ],
       "why": {
-        "2": "Qg7 serait mat, mais g7 n’a qu’un attaquant. Nh5 ajoute le second, et la seule parade, …Qf6, tombe sur Nxf6+. Nf5 semble pareil, mais exf5 le prend : le cavalier doit aller là où aucun pion ne peut le capturer.",
-        "3": "Le rêve : Qh6, Bg5–f6 et Qg7 mat. Qh6 le lance ; après Bg5, le fou est à un pas de f6. …f6 est le seul blocage, mais il ne protège plus e6, et Bxe6+ gagne une pièce avec échec. Bxf7+ ne fait que donner le fou.",
-        "4": "Seule la dame e4 tient e1. Bxf3 force un choix : Qxf3 abandonne la tour à Qxe1+, et gxf3 ouvre le roi. Prendre en e1 tout de suite échoue sur Qxe1 : il faut d’abord détourner le gardien.",
-        "5": "Nh5 menace Qg7 mat. Le prendre avec gxh5 ouvre la colonne g mais libère f6 pour l’autre cavalier : Nf6+ attaque roi et dame. Nf6+ tout de suite échoue sur Qxf6, car la dame n’est pas encore surchargée.",
-        "6": "Le rêve n’est pas une ligne que tu obtiendras. C’est une carte : il nomme la case faible (h7, g7) et la pièce qui la garde, pour que chaque vrai coup serve le plan : chasser, échanger ou détourner ce gardien.",
-        "7": "Une menace facile à parer gaspille un temps. Prépare-la, chasse un défenseur, ajoute un attaquant, pour que sa seule défense affaiblisse autre chose. C’est ainsi que …Qf6 et …f6 ont perdu du matériel dans les exercices ci-dessus."
-      },
-      "options": {
-        "6": [
-          "Il montre la cible et quel défenseur éliminer",
-          "Il trouve un mat forcé que l’adversaire ne peut pas arrêter",
-          "Il te dit de ne bouger que la dame jusqu’au mat"
-        ],
-        "7": [
-          "La préparer pour que la défense lui coûte quelque chose",
-          "La jouer tout de suite en espérant qu’il rate la défense",
-          "Abandonner l’idée et échanger jusqu’à l’égalité"
-        ]
+        "1": "Nh5 ajoute un deuxième attaquant en g7 ; seule parade Qf6 entre dans Nxf6+. Nf5 échoue sur exf5."
       }
     },
     "middlegame-practical-castled-king": {
       "title": "Attaquer le roi après le roque",
       "intro": "Un roi rocké est en sécurité, pas intouchable. Prépare le levier, compte les attaquants, et sacrifie seulement ensuite. La même attaque gagne souvent du matériel même quand le mat est défendu.",
       "steps": [
-        "Les deux rois sont à l’aile roi, donc h4–h5 n’est pas gratuit : chaque pas de pion fragilise aussi ton propre abri. Cela devient un plan seulement avec un centre stable et des pièces derrière. Le …g6 noir est le crochet que ton pion h peut attaquer.",
-        "Avant de sacrifier, compte qui peut rejoindre l’attaque après le premier coup. Le fou frappe h7 tout de suite ; la dame peut entrer par d3 et le cavalier f3 sauter en g5. Si seul le roi couvre la muraille, deux attaquants de plus comptent.",
-        "Les Noirs viennent de roquer. Ouvre l’abri du roi avec le sacrifice classique du fou.",
-        "Ta dame est en h6, mais h7 est encore couvert. Ajoute l’attaquant manquant sans précipiter le sacrifice.",
-        "La tour est déjà à la troisième rangée. Utilise-la pour dénuder le roi, même si les Noirs peuvent bloquer une fois.",
-        "Une attaque gagnante ne doit pas forcément mater. Élimine le fou, puis utilise h7 pour éloigner le roi de la dame.",
-        "Pourquoi une poussée de pions du même côté est-elle un engagement, et non le choix automatique ?",
-        "Joue l’attaque : monte d’abord la tour, puis ouvre h7 et utilise la colonne h. Ne sacrifie pas avant que la tour soit prête."
+        "Compte les attaquants en h7 avant le sacrifice.",
+        "Sacrifice en h7 : compte les attaquants d'abord.",
+        "Roi attiré dehors — l'attaque continue."
       ],
       "why": {
-        "2": "Bxh7+ marche parce que …Rxh7 fait sortir le roi : Ng5+ et Qd3+ ajoutent deux attaquants avec échec, et Qg3 le laisse exposé. Roquer d’abord semble sûr, mais permet …f6 et la fenêtre se ferme.",
-        "3": "Rf3 prépare Rh3. Après …Bf8, Qxh7+! attire le roi sur la colonne h et la tour achève. Qxh7+ tout de suite échoue : le roi prend et aucune tour n’est prête à se joindre.",
-        "4": "Rxh3+ est un vrai sacrifice : …Nh7 bloque, mais Rxh7+ enlève ce défenseur et Qh5 est mat. Si Qh5 d’abord, …Nxh5 répond ; l’ordre des échecs décide tout.",
-        "5": "Rxd5 invite …Qxd5, après quoi Bxh7+ dévie le roi et Qxd5 gagne la dame. Bxh7+ d’abord ne fait que perdre le fou : il fallait enlever le défenseur de d5 avant le sacrifice.",
-        "6": "Avec les deux rois sur la même aile, tes pions d’attaque et ton bouclier défensif sont les mêmes. Ne les pousse que si le centre est stable ou si ses pièces ne peuvent pas contre-attaquer."
-      },
-      "options": {
-        "6": [
-          "Elle bouge les mêmes pions qui abritent ton propre roi",
-          "Elle est lente car les pions ne peuvent pas capturer de pièces",
-          "Elle bloque toutes les tours et tous les fous derrière eux"
-        ]
+        "1": "Bxh7+ attire le roi dehors ; Ng5+ et Qd3+ ajoutent des attaquants avec échec, Qg3 le garde exposé."
       }
     },
     "middlegame-practical-opposite-castling": {
       "title": "Courses avec roques opposés",
       "intro": "Quand les rois rockent sur des ailes opposées, les avalanches de pions coûtent peu et le temps devient la monnaie. Le vainqueur est rarement le pion le plus avancé, mais le camp qui ouvre le premier une ligne vers le roi.",
       "steps": [
-        "Le roque opposé change le prix d’une avalanche : les pions que tu lances en avant n’abritent pas ton roi. Blanc attaque g6 avec h4–h5 ; Noir répond par …b5 et met la pression vers c2 et b2.",
-        "Quand les pions se touchent, le choix normal est d’échanger, pas de passer devant. hxg6 ouvre la colonne h pour la tour ; fermer la colonne laisse au roi le temps de se réorganiser. Les lignes ouvertes sont la vraie ligne d’arrivée.",
-        "La dame et la tour noires sont déjà proches, mais g3 est encore solide. Lance le levier de pion qui le fait s’effondrer.",
-        "Le pion blanc est déjà en b5 et le roi noir en c8. Utilise le pion comme un bélier, pas comme une décoration.",
-        "La tour blanche est à la troisième rangée et le roi noir n’a que des pions autour de lui. Choisis le bon premier échec.",
-        "La dame noire est dans la position blanche et les deux tours peuvent utiliser la colonne h. Brise le dernier pion devant le roi.",
-        "Le roi blanc est loin en a1, donc l’attaque peut investir du matériel. Enlève le pion g6 qui tient la dame à distance.",
-        "Quel est le premier objectif d’une avalanche avec roques opposés ?",
-        "Mène l’attaque noire : utilise le pion h comme levier, ouvre l’abri et fais entrer la dame seulement quand elle ne peut pas être capturée."
+        "Les tempêtes de pions ouvrent des colonnes, pas des courses.",
+        "Levier d'abord : ouvre g3 avant l'entrée de la dame.",
+        "Colonne ouverte — la dame entre en sécurité."
       ],
       "why": {
-        "2": "…h4 d’abord est essentiel : après …hxg3+, Blanc doit reprendre avec le pion f, et seulement alors Qxg3+ est sûr. Capturer tout de suite en g3 perd la dame après fxg3.",
-        "3": "b6 attaque la dame et la chasse de la colonne c. Alors Qxc5+ est sûr parce qu’elle ne défend plus c5. Jouer Qxc5 d’abord ne fait qu’échanger les dames et gaspille le moment d’attaque.",
-        "4": "Qxh7+ vient d’abord pour que …Kxh7 place le roi sur la colonne h avant Rh3+. L’ordre inverse échoue : après Rh3, Noir joue …h6 et garde la colonne fermée.",
-        "5": "Rxh2+ attire le roi sur la colonne h ; après Kxh2, la deuxième tour arrive en h8 avec échec. Qxe2 échange au contraire l’attaquante qui a rendu l’invasion possible et l’attaque disparaît.",
-        "6": "Rxg6+ dévie le pion h ; après hxg6, la dame entre avec échec et gagne la tour f7. Qxg6+ tout de suite est impossible en pratique parce que hxg6 la capture simplement.",
-        "7": "Le pion est un ouvre-boîte : son travail est de créer un contact et d’ouvrir des lignes pour la dame et les tours. La promotion est un bonus lointain, et l’espace sans ligne ouverte donne souvent du temps au roi."
-      },
-      "options": {
-        "7": [
-          "Ouvrir une colonne ou arracher les pions autour du roi",
-          "Avancer un pion le plus loin possible vers la promotion",
-          "Gagner assez d’espace pour immobiliser toutes ses pièces"
-        ]
+        "1": "h4 d'abord force la reprise fxg3 ; alors seulement Qxg3+ est sûre. hxg3 immédiat perd la dame sur fxg3."
       }
     },
     "middlegame-practical-uncastled-king": {
       "title": "Le roi bloqué au centre",
       "intro": "Un roi non rocké est une cible temporaire. Ouvre le centre, utilise les échecs pour gagner du temps et frappe avant qu’un coup tranquille ne laisse le roi s’échapper.",
       "steps": [
-        "Un roi au centre ne perd pas par lui-même. Le danger est le temps : chaque échec coûte un coup au défenseur et peut garder le roi exactement là où les lignes vont s’ouvrir. Ici Noir est proche du roque : il faut l’utiliser maintenant.",
-        "La colonne e est la route naturelle vers un roi non rocké. Mets une tour dessus, enlève les pièces qui la bouchent et ouvre le centre avant de compter le matériel. Si chaque réponse est forcée, le roi n’obtient jamais le tempo nécessaire.",
-        "Le cavalier blanc attaque les deux tours noires. Au lieu d’un sauvetage passif, punis le roi encore en e1.",
-        "Le roi noir est encore en e8. Force-le à bouger avant d’envoyer le cavalier dans la position.",
-        "Noir est presque en sécurité, mais le fou en d4 est en prise indirecte. Utilise la position du roi pour l’atteindre avec tempo.",
-        "Le cavalier noir en d3 bloque tes pièces. Choisis l’ordre qui l’élimine et ouvre la route vers le roi.",
-        "Pourquoi l’attaquant doit-il se dépêcher contre un roi non rocké ?",
-        "Joue les Noirs : ouvre le roi non rocké avec le sacrifice de tour, continue d’abord les échecs, puis ramasse seulement ensuite le matériel."
+        "Roi au centre : frappe avant le roque.",
+        "Sacrifice de tour : brise l'abri, échec d'abord.",
+        "Abri brisé — dame gagnée par des échecs."
       ],
       "why": {
-        "2": "Rxe4+ sacrifie une tour pour briser l’abri : après dxe4, la dame donne échec et le pion d prend finalement la dame blanche. …Rc8 sauve une tour mais perd l’autre et laisse Blanc consolider.",
-        "3": "Qh5+ pousse d’abord le roi en d8, donc Nf7+ arrive avec échec et fourchette la tour. Nf7 immédiat n’est pas une fourchette avec tempo : Noir répond simplement Qxf7.",
-        "4": "Bb5+ force …Bd7, et Bxd7+ enlève le défenseur tout en gardant l’initiative. Seulement alors la dame a un chemin libre vers d4. Bxf5 ne gagne qu’un pion et donne à Noir le temps de se réorganiser.",
-        "5": "Bxd3 enlève d’abord le cavalier. Quand le fou reprend, e2 est vide et Re1+ utilise enfin la colonne e. Re1 d’abord échoue tactiquement parce que le cavalier peut capturer en e1.",
-        "6": "La cible est temporaire. Si le roi roque ou si le centre se ferme, les mêmes échecs peuvent devenir inoffensifs. Frappe pendant que chaque réponse est forcée ; ne dépense pas le tempo clé pour prendre du matériel en prise."
-      },
-      "options": {
-        "6": [
-          "Un coup défensif calme peut fermer la fenêtre tactique",
-          "Les rois centraux deviennent plus forts après chaque échec",
-          "Les colonnes ouvertes perdent leur valeur si les dames restent"
-        ]
+        "1": "Rxe4+ brise l'abri ; dxe4 Qxe4+ Qe3 dxe3 gagne la dame. Sauver les tours les perd toutes les deux lentement."
       }
     },
     "middlegame-practical-defence": {
       "title": "Défendre activement sous l’attaque",
       "intro": "La défense passive tient rarement longtemps. Défie les pièces attaquantes, échange les bons attaquants et conserve assez d’activité pour créer du contre-jeu.",
       "steps": [
-        "La première question défensive n’est pas « où mon roi fuit-il ? » mais « quelle pièce attaquante puis-je défier ? ». Dame et fou noirs coopèrent sur g2. Un défenseur qui attaque la dame peut changer tout le calcul.",
-        "Avec du matériel en moins, le mauvais réflexe est de liquider tes pièces actives et d’espérer. Garde du contre-jeu, mais échange les pièces qui t’attaquent. Ici Blanc active d’abord la tour et reprend seulement ensuite le cavalier.",
-        "Le fou est arrivé en h3 et g2 est cloué. Réponds à l’invasion avec un défenseur qui riposte.",
-        "Noir a sacrifié le fou près de ton roi. Limite les dégâts et construis le dernier bouclier défensif.",
-        "La dame et le fou sont dans ton aile roi. Force l’échange qui enlève l’attaque au lieu de bouger le roi.",
-        "Blanc a du matériel en moins et le cavalier noir attaque. Utilise l’activité pour rendre la capture sûre avant de prendre.",
-        "En défendant une position inférieure, quel échange est généralement correct ?"
+        "Défends en attaquant leur dame attaquante.",
+        "Attaque la dame d'abord, puis capture le fou.",
+        "Dame chassée — fou capturé en sécurité."
       ],
       "why": {
-        "2": "Nh4 attaque d’abord la dame, donc elle doit quitter la ligne g6–g2 ; ensuite seulement la tour peut capturer le fou en sécurité. Le passif Kh1 n’est pas une défense : Qxg2 est mat en un.",
-        "3": "gxh3 enlève la pièce invasive même si la dame reprend le pion. Nh2 couvre ensuite g4 et les cases claires clés autour du roi. Kh1 laisse intacte la coopération de la dame et du cavalier et perd l’initiative.",
-        "4": "Nh4 commence encore par attaquer la dame. Quand elle vient en g4, Qxh3 enlève le fou et les dames sont échangées. Kh1 échoue immédiatement sur Qxg2 mat parce que le pion g est cloué.",
-        "5": "Rg3 attaque la dame et la chasse de la colonne h ; ensuite Nxh4 gagne vraiment le cavalier car Qxh4 n’est plus disponible. Prendre d’abord par Nxh4 rend aussitôt le cavalier à la dame.",
-        "6": "La simplification aide seulement quand elle enlève leur puissance d’attaque. Si tu liquides aussi tes pièces actives, le défenseur reste passif et toujours moins bien. Le contre-jeu est ce qui oblige l’adversaire à ralentir."
-      },
-      "options": {
-        "6": [
-          "Échanger leurs attaquants actifs et garder tes pièces de contre-jeu",
-          "Échanger ta pièce la plus active avant qu’elle soit exposée",
-          "Échanger le plus de pièces possible, peu importe leur activité"
-        ]
+        "1": "Nh4 attaque la dame, la forçant à quitter la ligne g6-g2 ; alors seulement Rxh3 retire le fou en sécurité."
       }
     },
     "middlegame-practical-conversion": {
       "title": "Convertir un avantage en victoire",
       "intro": "Un avantage n’est pas un point au tableau. Convertis-le en quelque chose de permanent : matériel, finale gagnante, pion passé ou mat direct.",
       "steps": [
-        "Avant de convertir, nomme ton vrai atout. Ici, ce n’est pas « être mieux » dans l’abstrait : c’est le pion a très avancé. La bonne conversion enlève d’abord le contre-jeu de la dame, puis laisse le pion décider.",
-        "La domination doit aussi être encaissée. Parfois la conversion gagnante n’est pas la simplification immédiate : augmente d’abord l’attaque, puis accepte l’échange exactement quand il mène au matériel ou à une finale nette.",
-        "La dame noire attaque la tienne et n’est défendue que par le fou. Transforme cette protection fragile en gain de pièce permanent.",
-        "Noir a une pression dynamique, mais elle s’évaporera si elle ne devient pas du matériel. Force l’échange des dames exactement au bon moment.",
-        "Les pièces blanches dominent l’aile roi, mais la domination est temporaire. Encaisse-la par l’attaque, puis simplifie à tes conditions.",
-        "Le pion a est l’atout, mais la dame noire peut créer du contre-jeu. Choisis la séquence de conversion qui rend le pion passé décisif.",
-        "Quand tu es gagnant, qu’est-ce qui rend la simplification correcte ?",
-        "Joue les Blancs : neutralise le contre-jeu de la dame avant d’avancer le pion passé, puis convertis prudemment le matériel en plus."
+        "Échange le contre-jeu, garde ton atout.",
+        "Échange forcé, fou gagné : convertis maintenant.",
+        "Dames parties, fou gardé — conversion faite."
       ],
       "why": {
-        "2": "Qxb4 force Bxb4, et Rxb4 reprend le fou avec intérêt : les dames disparaissent et Blanc garde la pièce en plus. Reculer par Qa2 laisse Noir actif et toujours avec un pion de plus.",
-        "3": "Qd4+ est d’abord un échec, donc Blanc n’a pas le temps de sauver la tour g1. Après l’échange des dames, le roi est attiré en e3 et Rxg1 la gagne. Prendre la tour tout de suite permet à Kxg1 de reprendre et laisse Noir sans rien de concret.",
-        "4": "Rxh6 commence par démonter l’abri. Quand Noir propose les dames par Qe5, accepter est correct car dxe5 expose le fou h5 et Rxh5 le gagne. Si Blanc joue Qe5 d’abord, Noir capture simplement la dame par Qxe5.",
-        "5": "Qxc5+ enlève d’abord la dame et force le roi à reprendre ; seulement alors a7 devient écrasant. Avancer a7 immédiatement échoue à cause de Qxg1+ et d’un contre-jeu dévastateur avant la promotion.",
-        "6": "Les positions gagnantes ne se simplifient pas par habitude. Échange les pièces qui donnent du contre-jeu à l’adversaire tout en gardant le pion, la pièce ou l’attaque qui te fait gagner. Sinon, simplifier peut être l’erreur qui perd."
-      },
-      "options": {
-        "6": [
-          "Elle enlève le contre-jeu et préserve ton atout décisif",
-          "Elle est toujours correcte dès que tu as un pion de plus",
-          "Elle réduit le calcul, même si elle abandonne ton atout principal"
-        ]
+        "1": "Qxb4 force Bxb4, Rxb4 reprend : dames parties, fou supplémentaire gardé. Reculer laisse les Noirs avec un pion de plus."
       }
     },
     "middlegame-practical-opening-plans": {
       "title": "Plans de milieu de partie par famille d’ouverture",
       "intro": "Ne mémorise pas seulement les coups. Apprends la structure de pions créée par ton ouverture : ce qu’elle protège, quelle pièce est difficile à développer, et quel levier de pion change la position.",
       "steps": [
-        "Les familles d’ouvertures sont des familles de structures. Le triangle du London vise à garder d4 solide, utiliser e5 comme avant-poste et préparer e4 plus tard. Quand Noir attaque la base par …c5, la première question est comment la structure survit.",
-        "Les défenses classiques tournent autour des ruptures libératrices. Dans la Caro-Kann d’avance, Noir frappe vite d4 avec …c5. Dans les structures du Gambit Dame, la pièce problème est souvent le fou c8 : …b6 la résout tout en gardant …c5 en réserve.",
-        "Noir vient d’attaquer la base d4 du triangle London. Choisis le coup qui permet à la structure de continuer son travail.",
-        "Noir a pris le pion viennois en f4. Avant de penser à le récupérer, utilise l’atout central que Blanc possède déjà.",
-        "Blanc a construit le centre idéal c3+d4 de l’Alapine. Défie-le avant que les pions ne roulent en avant.",
-        "La dame scandinave est active en a5 mais exposée. Construis la retraite et la structure au lieu de poursuivre des astuces immédiates.",
-        "Blanc vient d’avancer e5 et de créer une chaîne de pions. Trouve le levier de la Caro-Kann contre sa base.",
-        "Noir a presque terminé le développement, mais le fou c8 n’a pas d’avenir. Choisis le plan structurel.",
-        "Quelle question identifie le mieux le plan de milieu de partie d’une famille d’ouvertures ?"
+        "Familles de structures : base solide d'abord.",
+        "Base attaquée : renforce d4 d'abord.",
+        "Base renforcée — la structure reste solide."
       ],
       "why": {
-        "2": "c3 renforce d4 et garde la pyramide intacte ; Blanc peut encore se développer puis viser e4. Prendre par dxc5 abandonne le fort point central et donne à Noir un développement facile après Bxc5.",
-        "3": "e5 utilise le pion avancé pour chasser le cavalier f6 avant qu’il ne s’installe. Le tentant Bc4 développe une pièce, mais laisse le cavalier stable et donne à Noir le temps de …c6 et …d5 au centre.",
-        "4": "…d5 conteste immédiatement le centre et empêche Blanc de garder ses deux pions sans opposition. …Nf6 semble naturel, mais d5 et e5 peuvent le chasser avec tempo pendant que le centre grandit.",
-        "5": "…c6 contrôle d5 et donne à la dame une retraite calme en c7, donc Noir se développe avec …Bf5, …e6 et …Nbd7. L’ambitieux …e5 relâche la tension et perd simplement la bataille centrale après dxe5.",
-        "6": "…c5 attaque d4 immédiatement, avant que Blanc ne protège confortablement la chaîne avec c3 et Nf3. …e6 est solide, mais enferme le fou c8 et laisse la chaîne sans pression pour le moment.",
-        "7": "…b6 prépare …Bb7, donne au fou une vraie diagonale et garde …c5 comme rupture centrale libératrice. …Qe8 n’est qu’un mouvement passif : il ne développe ni le fou ni ne conteste le centre blanc.",
-        "8": "La structure de l’ouverture indique où se trouve le levier. Les coups de développement sont nécessaires, mais le plan commence quand tu sais quelle rupture libère tes pièces ou endommage leur chaîne de pions."
-      },
-      "options": {
-        "8": [
-          "Quel levier de pion libère mes pièces ou attaque leur base ?",
-          "Quelle pièce puis-je bouger deux fois avant la fin du développement ?",
-          "À quelle vitesse puis-je copier le dernier coup de l’adversaire ?"
-        ]
+        "1": "c3 renforce d4, pyramide intacte, e4 encore possible plus tard. dxc5 libère le centre pour un développement facile."
       }
     },
     "middlegame-practical-amateur-errors": {
       "title": "Punir les erreurs typiques d’amateur",
       "intro": "Les parties de club répètent les mêmes erreurs : prendre des pions avec la dame, sorties prématurées de la dame, dernière rangée sans air, et prise de matériel avec le roi exposé. Apprends la punition standard de chacune.",
       "steps": [
-        "La plupart des erreurs d’amateur ont une racine commune : un coup qui gagne quelque chose mais ignore ce que l’adversaire peut faire ensuite. Quand ton adversaire prend, fais la routine à sa place : quels échecs, captures et menaces cette prise a-t-elle permis ?",
-        "Blanc vient de prendre le pion e5 avec le cavalier. Punis la gourmandise avec une double attaque.",
-        "La dame blanche est sortie tôt et vise de nouveau f7. Pas de panique : réponds à la dame précoce par le développement.",
-        "La dame noire a pris le pion b2 et se trouve profondément dans ta position. Coupe sa retraite.",
-        "Le roi noir n’a pas de case de fuite et f7 n’est défendu que par le roi. Exploite la dernière rangée.",
-        "Le cavalier blanc vient de fourchetter tes tours. Ignore le matériel et regarde d’abord le roi blanc.",
-        "Quelle est la leçon commune derrière ces punitions ?",
-        "Joue les Blancs après que la dame a pris b2 : piège-la, ramasse le matériel et convertis l’avantage de la dame sans rendre d’échecs."
+        "La gloutonnerie autorise des réponses forcées : punis-les.",
+        "Punis la gloutonnerie : double attaque maintenant.",
+        "Double attaque réussie — gloutonnerie punie."
       ],
       "why": {
-        "1": "Qg5 attaque en même temps le cavalier e5 et le pion g2. Blanc ne peut pas tout garder, et Noir regagne du matériel avec des pièces actives. …d5 est moins clair : Blanc garde le pion de plus après Bxd5.",
-        "2": "Nf6 développe, bloque la colonne f devant f7 et prépare un roque rapide. La sortie de la dame n’a rien obtenu et Blanc doit encore perdre du temps pour la replacer. Des coups de pion passifs rendraient le temps que la dame a coûté.",
-        "3": "Na4 attaque la dame et ferme ses sorties. Elle ne peut que prendre la tour a1, et Qxa1 gagne la dame contre tour et pion. C’est le prix classique du pion empoisonné b2.",
-        "4": "Qxf7+ pousse le roi en h8, puis Qf8+ sacrifie la dame pour dévier la tour e8 : Rxf8 est mat parce qu’aucun coup de pion n’a jamais donné d’air au roi. Un calme …h6 plus tôt aurait tout évité.",
-        "5": "Nc2+ force Kf1, car d2 et d1 sont couvertes par la tour d8. Ensuite Rd1 est mat. Déplacer une tour attaquée laisserait Blanc garder le matériel ; les échecs passent avant de sauver des pièces.",
-        "6": "Les erreurs semblent différentes, mais chaque joueur s’est arrêté à « je gagne quelque chose ». La punition vient des échecs, captures et menaces que cette prise a permis. Appliquer la routine évite de commettre ces erreurs et de les manquer."
-      },
-      "options": {
-        "6": [
-          "Chaque prise ou incursion doit être vérifiée contre les réponses forcées de l’adversaire",
-          "Le matériel doit toujours être accepté quand l’adversaire l’offre",
-          "Les dames doivent quitter l’échiquier tôt pour éviter tout danger"
-        ]
+        "1": "Qg5 attaque le cavalier e5 et le pion g2 ensemble ; les Blancs ne peuvent pas tout sauver. La gloutonnerie a financé votre attaque."
       }
     },
     "middlegame-practical-decisions": {
       "title": "Décisions pratiques à l’échiquier",
       "intro": "Les joueurs pratiques forts ne calculent pas tout. Ils repèrent le moment critique, comparent les menaces des deux camps et choisissent le coup qui garde le plus de pression avec le moins de risque.",
       "steps": [
-        "Dépense ton temps là où il compte. Une position avec des échecs, des clouages, des pièces mal défendues ou une course de menaces est critique ; une manœuvre tranquille non. Ici le cavalier e3 est cloué au roi par la dame b6 : c’est un signal pour s’arrêter et regarder.",
-        "Quand les deux camps attaquent, compte les coups, pas les pièces. Demande-toi : « si j’ignore sa menace, la mienne est-elle plus rapide ou plus forcée ? » Une menace de mat ou un échec peut valoir plus que le matériel et retourner une position plus mauvaise.",
-        "Le cavalier e3 est cloué et ne peut pas bouger. Choisis le coup tranquille qui ajoute de la pression au lieu de te précipiter.",
-        "Le cavalier d4 attaque ta tour f3. Avant de sauver le matériel, compare-le avec la plus grande menace que tu peux créer.",
-        "Tu as moins de matériel et Noir menace ton roi. Trouve le coup d’attaque plus rapide que l’attaque de Noir.",
-        "Noir vient d’avancer le pion f et a affaibli la grande diagonale. Crée une menace qui force une nouvelle concession.",
-        "Le roi blanc est en f1 et la plupart de ses pièces ne sont pas développées. Amène ta dernière pièce inactive dans l’attaque.",
-        "Ta tour est attaquée. Quelle est la première question pratique ?"
+        "Position critique : ajoute des attaquants, réfléchis là.",
+        "Épingle-les : ajoute un troisième attaquant en silence.",
+        "Troisième attaquant ajouté — la pièce épinglée tombe."
       ],
       "why": {
-        "2": "Rae8 ajoute un troisième attaquant au cavalier cloué. Blanc ne peut pas ajouter assez de défenseurs, donc Noir le gagne au coup suivant. Prendre tout de suite est prématuré : …Rxe3 Rxe3 laisse Noir sans suite gagnante.",
-        "3": "Rh3 sauve la tour avec une menace de mat sur h7. Noir doit bloquer avec …Bh4, et Rxh4 gagne la dame après …Qxh4 Qxh4. Des retraites ordinaires comme Rg3 ou Rd3 perdent du temps et laissent Noir dans une partie confortable.",
-        "4": "Qh2 menace Qh7 mat. L’attaque de Noir arrive un coup trop tard, donc …Qxc2+ ne force qu’un échange, et après Kxc2 Blanc a gagné l’échange. Des coups défensifs comme Kb1 laissent Noir continuer l’attaque.",
-        "5": "Qc3 forme une batterie avec le fou b2 et menace Qg7 mat. Après …f6, c5 attaque le fou d6, et Noir ne peut pas garder à la fois le fou et le pion c6. Un tranquille f4 laisserait Noir se réorganiser.",
-        "6": "Rae8 double les tours avant que Blanc puisse se démêler. Après Nf3, …Re2 envahit la deuxième rangée, et d4 est répondu par …Bxd4. Prendre g4 avec …Rxg4 est tentant mais plus lent et laisse Blanc se développer.",
-        "7": "Les menaces de matériel comptent, mais une contre-menace plus forte peut les rendre sans objet. Compare d’abord les idées les plus forcées ; si aucune ne marche, choisis la case la plus sûre sans gaspiller l’horloge."
-      },
-      "options": {
-        "7": [
-          "Ai-je une menace plus forte que sauver la tour ?",
-          "Quelle case est la plus sûre pour la tour à long terme ?",
-          "Puis-je passer le plus de temps sur ce coup pour être sûr ?"
-        ]
+        "1": "Rae8 ajoute un troisième attaquant sur le cavalier épinglé e3 ; les Blancs ne peuvent pas ajouter de défenseurs, Rxe3 le gagne."
       }
     }
   }

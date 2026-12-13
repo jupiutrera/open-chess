@@ -4,33 +4,15 @@
       "title": "Battez la française : le Tarrasch dès le premier coup",
       "intro": "La française construit un mur et frappe d4 avec …c5. Vous répondez par le Tarrasch : 3.Nd2 soutient e4, garde c3 libre et évite le clouage …Bb4. Jouez les lignes principales à la main, puis de mémoire.",
       "steps": [
-        "Votre objectif : un cavalier sur d4, un fou sur b5 et le pion d5 des Noirs isolé sur une colonne ouverte. Le Tarrasch échange les pions c, puis pressure d5 avec toutes les pièces.",
-        "Les Noirs jouent …c5 immédiatement. Suivez les flèches et lisez les deux plans.",
+        "Votre objectif, un cavalier sur d4.",
+        "Les Noirs jouent …c5 immédiatement.",
         "La ligne principale …c5 de mémoire.",
-        "Pourquoi 3.Nd2 plutôt que 3.Nc3 dans la française ?",
-        "Les Noirs se développent avec …Nf6. Le centre devient une chaîne : jouez e5 et construisez derrière.",
+        "Les Noirs se développent avec …Nf6.",
         "La chaîne …Nf6 de mémoire.",
-        "Les Noirs prennent sur e4. De mémoire : reprenez, échangez sur f6, développez.",
-        "Les Noirs échangent sur d4. De mémoire : reprenez, puis évitez la fourchette …Qa5+.",
-        "Une règle couvre les quatre lignes : développez les cavaliers, soutenez e4 et faites payer …c5 ou …dxe4 des Noirs en ouvrant une colonne. Le mur de la française n’est fort que tant qu’il reste fermé.",
-        "Dans la position de chaîne, pourquoi les Blancs attaquent-ils d4 et e6 plutôt que le roi ?"
+        "Les Noirs prennent sur e4.",
+        "Les Noirs échangent sur d4.",
+        "Une règle couvre les quatre lignes, développez les cavaliers."
       ],
-      "why": {
-        "3": "3.Nc3 invite …Bb4 et la tempête de pions Winawer. 3.Nd2 garde le pion c mobile et le pion e4 défendu, si bien que la percée …c5 des Noirs coûte une structure de pions, pas une pièce.",
-        "9": "Une chaîne n’est solide que par sa base. Frappez d4 avec …c5 et toute la structure se relâche ; ensuite les pions e6/d6 deviennent des cibles pour les tours et le cavalier f3."
-      },
-      "options": {
-        "3": [
-          "Il soutient e4, garde c3 libre pour le pion et évite le clouage …Bb4",
-          "Il prépare Cb3 et c4, en visant tôt la case c5 avec le cavalier",
-          "Il garde ouverte la diagonale du fou c1 pour qu’il aille en g5 tout de suite"
-        ],
-        "9": [
-          "La base de la chaîne est d4 et sa tête est e5 ; pressurez la base, puis les pions arriérés",
-          "Parce que le roi noir est toujours à l’abri derrière le pion e6, donc l’attaquer est inutile",
-          "Parce que seuls les fous pourraient atteindre le roi, et le pion blanc e5 les bloque"
-        ]
-      },
       "notes": {
         "1": {
           "0": "Prenez le centre ; la française frappera d4, donc e4 doit être prêt à avancer.",
@@ -54,7 +36,7 @@
           "14": "Roquez avant d’ouvrir la position ; le roi doit être en sécurité pour le milieu de partie.",
           "16": "Le cavalier s’écarte et vise c5/d4 ; le fou en c5 est la cible."
         },
-        "4": {
+        "3": {
           "0": "e4 : la Française commence de la même façon.",
           "2": "d4 construit le centre avant l’arrivée de …c5.",
           "4": "Nd2 : le cavalier Tarrasch, prêt à soutenir e4.",
@@ -67,7 +49,7 @@
           "18": "Le cavalier revient en f3, couvrant d4 et attaquant les pions arriérés e6/d6.",
           "20": "Roquez : le roi quitte le centre avant que la position ne s’ouvre."
         },
-        "5": {
+        "4": {
           "0": "e4 : la Française commence de la même façon.",
           "2": "d4 construit le centre avant l’arrivée de …c5.",
           "4": "Nd2 : le cavalier Tarrasch, prêt à soutenir e4.",
@@ -80,7 +62,7 @@
           "18": "Le cavalier revient en f3, couvrant d4 et attaquant les pions e6/d6 en retard.",
           "20": "Roque : le roi quitte le centre avant que la position ne s'ouvre."
         },
-        "6": {
+        "5": {
           "0": "e4.",
           "2": "d4 revendique le centre.",
           "4": "Nd2 conserve la structure Tarrasch.",
@@ -90,7 +72,7 @@
           "12": "Le fou prend la diagonale b1–h7 et vise l'aile roi.",
           "14": "Roquez et reliez les tours."
         },
-        "7": {
+        "6": {
           "0": "e4.",
           "2": "d4.",
           "4": "Nd2.",
@@ -124,6 +106,19 @@
           "15": "Les Noirs développent le cavalier vers f5/g6, où il peut bloquer ou attaquer d4.",
           "17": "Les Noirs reculent le fou, le gardant sur la diagonale a7–g1."
         },
+        "3": {
+          "1": "Les Noirs préparent …d5.",
+          "3": "Les Noirs revendiquent le centre.",
+          "5": "Les Noirs développent et attaquent e4, vous invitant à avancer ou à défendre.",
+          "7": "Les Noirs reculent le cavalier et préparent …c5 contre votre chaîne.",
+          "9": "Les Noirs frappent la base de la chaîne : la contre-attaque française standard.",
+          "11": "Les Noirs ajoutent un second attaquant sur d4.",
+          "13": "Les Noirs échangent sur d4 pour desserrer la chaîne.",
+          "15": "Les Noirs attaquent la tête de la chaîne avec la seconde percée française.",
+          "17": "Les Noirs reprennent et contestent votre pion e5.",
+          "19": "Les Noirs développent et visent h2, en préparant le roque.",
+          "21": "Les Noirs roquent ; la course entre les deux rois commence."
+        },
         "4": {
           "1": "Les Noirs préparent …d5.",
           "3": "Les Noirs revendiquent le centre.",
@@ -140,19 +135,6 @@
         "5": {
           "1": "Les Noirs préparent …d5.",
           "3": "Les Noirs revendiquent le centre.",
-          "5": "Les Noirs développent et attaquent e4, vous invitant à avancer ou à défendre.",
-          "7": "Les Noirs reculent le cavalier et préparent …c5 contre votre chaîne.",
-          "9": "Les Noirs frappent la base de la chaîne : la contre-attaque française standard.",
-          "11": "Les Noirs ajoutent un second attaquant sur d4.",
-          "13": "Les Noirs échangent sur d4 pour desserrer la chaîne.",
-          "15": "Les Noirs attaquent la tête de la chaîne avec la seconde percée française.",
-          "17": "Les Noirs reprennent et contestent votre pion e5.",
-          "19": "Les Noirs développent et visent h2, en préparant le roque.",
-          "21": "Les Noirs roquent ; la course entre les deux rois commence."
-        },
-        "6": {
-          "1": "Les Noirs préparent …d5.",
-          "3": "Les Noirs revendiquent le centre.",
           "5": "Les Noirs prennent le pion e4, l’échange central de la Française.",
           "7": "Les Noirs développent et préparent …Ngf6 pour contester le cavalier e4.",
           "9": "Les Noirs développent et attaquent de nouveau e4.",
@@ -160,7 +142,7 @@
           "13": "Les Noirs développent et préparent le roque.",
           "15": "Les Noirs roquent ; la position est symétrique mais votre fou est plus actif."
         },
-        "7": {
+        "6": {
           "1": "Les Noirs préparent …d5.",
           "3": "Les Noirs revendiquent le centre.",
           "5": "Les Noirs frappent d4 immédiatement.",
@@ -175,115 +157,25 @@
       "title": "Battez la Française : jouez contre le pion isolé",
       "intro": "L’échange central de la Française laisse aux Noirs un pion en d5 sans pion partenaire. Ce pion n’est pas faible en soi — il le devient lorsque vos pièces contrôlent la case située devant lui.",
       "steps": [
-        "Le pion d5 isolé. Il ne peut être défendu par un autre pion, il a donc besoin de pièces. Votre tâche est de bloquer la case d4, d’accumuler sur d5 et d’échanger les pièces — la finale rend la faiblesse permanente.",
-        "Le plan : Re1, Be3 ou Bg5, et Nb3–d4. La tour en e1 soutient la percée e5 ; le fou cloue le cavalier c6 ; le cavalier en d4 bloque la case devant le pion.",
-        "Pourquoi l’échange de pièces est-il favorable aux Blancs ici ?",
-        "Les Noirs viennent de reculer le fou en d6. Trouvez le coup de tour qui prend la colonne e.",
-        "Contre la chaîne, la cible change : la base d4 et les pions arriérés e6/d6. Utilisez la colonne c et la colonne e, et seulement ensuite cherchez le roi.",
-        "Quel est le bon ordre contre une chaîne de pions ?",
-        "Reconstituez toute la ligne principale de mémoire et arrêtez-vous sur la position du pion isolé."
+        "Le pion d5 isolé.",
+        "Le plan : Re1, Be3 ou Bg5, et Nb3–d4.",
+        "Trouvez le coup de tour qui prend la colonne e.",
+        "Contre la chaîne, la cible change : la base d4 et les pions arriérés e6/d6."
       ],
       "why": {
-        "2": "Un pion isolé est une gêne en milieu de jeu et un handicap en finale. Échangez les pièces qui défendent d5, gardez une tour et un cavalier, et le pion tombe ou se fige pour toujours.",
-        "3": "Re1 s’empare de la colonne e avant que les Noirs puissent la contester. Ce coup soutient e5, protège le pion e4 et prépare le doublage avec la dame — la pression standard contre le pion isolé.",
-        "5": "La base d4 soutient la tête e5. Minez d4 avec des idées …c5 ou c3, et la tête perd son soutien. C’est la même logique que les Noirs utilisent contre vous — maintenant vous l’utilisez en premier."
-      },
-      "options": {
-        "2": [
-          "Chaque échange laisse au pion d5 des Noirs moins de défenseurs, et la finale l’expose",
-          "Parce que les Blancs sont en retard de développement, et chaque échange réduit l’avance noire en activité",
-          "Parce que le fou français est mauvais dans toute structure, et les échanges laissent les Noirs avec lui"
-        ],
-        "5": [
-          "Attaquez d’abord la base, puis la tête — la base soutient tout",
-          "Attaquez d’abord la tête — une fois le pion de devant tombé, la base ne tient plus",
-          "Échangez tous les pions tout de suite, car les positions ouvertes favorisent toujours l’attaquant"
-        ]
-      },
-      "notes": {
-        "6": {
-          "0": "Prenez le centre ; la Française frappera d4, donc e4 doit être prêt à avancer.",
-          "2": "Construisez le grand centre avant que …c5 des Noirs ne le frappe.",
-          "4": "Le cavalier Tarrasch : il soutient e4, laisse c3 libre pour le pion et évite le clouage …Bb4.",
-          "6": "Le second cavalier soutient d4 et prépare e5 si les Noirs le permettent.",
-          "8": "Échangez sur d5 : le pion noir quitte le centre et d5 devient la cible.",
-          "10": "Le fou cloue le cavalier c6 et fait pression sur le pion d5.",
-          "12": "Prenez le pion c5 : le fou noir doit reprendre et d5 reste isolé.",
-          "14": "Roquez avant d'ouvrir la position ; le roi doit être en sécurité pour le milieu de jeu.",
-          "16": "Le cavalier s'écarte et vise c5/d4 ; le fou en c5 est la cible."
-        }
-      },
-      "theirNotes": {
-        "6": {
-          "1": "Les Noirs préparent …d5 et gardent le fou c8 derrière la chaîne pour l'instant.",
-          "3": "Les Noirs revendiquent le centre et contestent e4.",
-          "5": "Les Noirs frappent immédiatement la base de votre centre — la percée principale de la Française.",
-          "7": "Les Noirs développent et ajoutent un second attaquant sur d5/d4.",
-          "9": "Les Noirs reprennent du pion, conservant un pion central mais laissant d5 seul.",
-          "11": "Les Noirs se développent activement et visent h2 ; le fou soutient aussi les idées …c5.",
-          "13": "Les Noirs reprennent vers le centre et acceptent un pion d5 isolé.",
-          "15": "Les Noirs développent le cavalier vers f5/g6, où il peut bloquer ou attaquer d4.",
-          "17": "Les Noirs reculent le fou, le gardant sur la diagonale a7–g1."
-        }
+        "2": "Re1 s’empare de la colonne e avant que les Noirs puissent la contester. Ce coup soutient e5, protège le pion e4 et prépare le doublage avec la dame — la pression standard contre le pion isolé."
       }
     },
     "beat-french-2": {
       "title": "Battez la Française : la fourchette de la dame et la colonne e",
       "intro": "Le joueur de la Française a un piège favori — la fourchette …Qa5+ — et un cauchemar récurrent — la colonne e et la diagonale h7. Apprenez à repérer la fourchette, puis dirigez le cauchemar vers les Noirs.",
       "steps": [
-        "La fourchette …Qa5+. La dame noire donne échec en a5, et après Bd2, …Qe5 attaque les deux cavaliers. Elle apparaît chaque fois que les Blancs jouent Bg5 trop tôt et que les cavaliers d4/e4 perdent leur couverture.",
-        "Les Blancs viennent de jouer Bg5. Quelle est la réfutation des Noirs ?",
-        "Prenez la voie sûre : reprenez sur d4, échangez sur f6 et gardez les cavaliers couverts.",
-        "Le dernier coup des Noirs …b6 était naturel. Trouvez la double attaque sur la colonne e.",
-        "Pourquoi …b6 perd-il une tour ici ?",
-        "Deux leçons françaises en une : ne laissez jamais la fourchette …Qa5+ attraper vos cavaliers centraux, et comptez toujours la diagonale a8–h1 avant que les Noirs ne jouent …b6. La même géométrie gagne et perd des parties.",
-        "Quel est le fil conducteur des deux pièges de la Française ?"
+        "La fourchette …Qa5+. La dame noire donne échec en a5, et après Bd2, …Qe5 attaque.",
+        "Trouvez la double attaque sur la colonne e.",
+        "Deux leçons françaises en une, ne laissez jamais la fourchette …Qa5+ attraper vos cavaliers centraux."
       ],
       "why": {
-        "1": "L'échec gagne un tempo et la dame arrive en e5 avec une double attaque. La leçon n'est pas « ne jouez jamais Bg5 » — c'est « comptez les défenseurs de vos cavaliers centraux avant de clouer ».",
-        "3": "Qe4 ! attaque h7 et la tour a8 à la fois. Le fou en d3 couvre h7, donc …g6 est forcé, et Qxa8 prend la tour. Le …b6 du joueur de la Française est le coup qui ouvre la diagonale.",
-        "4": "L'ordre des coups constitue tout le piège. …b6 est bon une fois …Bb7 prêt ; joué un coup trop tôt, il laisse la tour a8 derrière la diagonale ouverte. La fourchette de la dame fait le reste.",
-        "6": "Les pièges français sont des pièges de géométrie : les diagonales a4–e8 et a8–h1. Gardez votre roi et votre dame hors de ces diagonales jusqu'à ce que vos pièces soient développées, et les pièges disparaissent."
-      },
-      "options": {
-        "1": [
-          "L'échec en a5 force Bd2, puis la dame atterrit en e5 et attaque les deux cavaliers centraux",
-          "La dame va en d6 et attaque le cavalier d4, que les Blancs ne peuvent défendre à temps",
-          "Le fou se développe calmement en d7, et les Noirs roquent avant que le clouage ne compte"
-        ],
-        "4": [
-          "Cela ouvre la diagonale a8–h1 avant que le fou c8 puisse l'occuper, et Qe4 attaque à la fois h7 et a8",
-          "Il permet Dxb6 tout de suite, car le pion b6 n’est défendu que par un pion cloué",
-          "Il piège la propre dame noire après Cc4, et les Noirs doivent donner la tour pour la libérer"
-        ],
-        "6": [
-          "Un échec de la dame ou une fourchette de la dame sur une diagonale ouverte décide la partie avant que le développement ne soit terminé",
-          "Les gains de pions gagnent toujours contre la Française, car les Noirs sont trop lents pour punir",
-          "Le mauvais fou ne compte pas : les deux pièges marchent seulement car les Noirs roquent trop tôt"
-        ]
-      },
-      "notes": {
-        "2": {
-          "0": "e4.",
-          "2": "d4.",
-          "4": "Nd2.",
-          "6": "Le second cavalier soutient d4.",
-          "8": "Reprise : le cavalier en d4 est un roc, et …dxe4 ne gagnera pas un pion.",
-          "10": "Reprise : le cavalier en e4 attaque f6 et d6.",
-          "12": "Échangez avant que les Noirs ne se démêlent ; la reprise de la dame bloque la diagonale d8–h4.",
-          "14": "Le cavalier se dirige vers c7/d6 et s'écarte des idées …Qe5."
-        }
-      },
-      "theirNotes": {
-        "2": {
-          "1": "Les Noirs préparent …d5.",
-          "3": "Les Noirs revendiquent le centre.",
-          "5": "Les Noirs attaquent d4 immédiatement.",
-          "7": "Les Noirs échangent en d4 pour ouvrir la colonne c et libérer la position.",
-          "9": "Les Noirs prennent le pion e4, espérant que la reprise du cavalier laisse d4 fragile.",
-          "11": "Les Noirs se développent et attaquent e4.",
-          "13": "Les Noirs reprennent de la dame, gardant les pions intacts mais exposant la dame."
-        }
+        "1": "Qe4 ! attaque h7 et la tour a8 à la fois. Le fou en d3 couvre h7, donc …g6 est forcé, et Qxa8 prend la tour."
       }
     }
   },

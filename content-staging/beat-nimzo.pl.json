@@ -4,26 +4,15 @@
       "title": "Zmierz się z Nimzo-Indyjską od pierwszego ruchu",
       "intro": "Nimzo-Indyjska wiąże twojego skoczka c3 i oferuje wymianę: para gońców za podwojone piony. Twoja odpowiedź to 4.Qc2 i a3: utrzymaj piony zdrowe, zdobądź parę gońców i graj na linii c oraz w centrum.",
       "steps": [
-        "To pozycja, której chcesz: piony skrzydła hetmańskiego są zdrowe, para gońców należy do ciebie, a przełamania …c5 i …e5 czarnych są pod kontrolą. Gra białych jest spokojna i długofalowa.",
-        "Zagraj klasyczną główną linię 4.Qc2. Śledź strzałki i czytaj, dlaczego gra się każdy ruch.",
+        "To pozycja, której chcesz, piony skrzydła hetmańskiego są zdrowe, para gońców należy do ciebie.",
+        "Zagraj klasyczną główną linię 4.Qc2.",
         "Teraz z pamięci. Ta sama linia, bez strzałek.",
-        "Dlaczego białe odbijają przez Qxc3 zamiast bxc3?",
         "Czarne uderzają …c5. Śledź strzałki: dxc5, a3 i pułapka b4.",
         "Linia …c5 z pamięci.",
         "Czarne grają …d5. Z pamięci: cxd5, Bg5, Bh4, e3.",
-        "Czarne wbijają …Ne4 i pchają …f5. Z pamięci: Qc2, e3, Nh3, Be2.",
-        "Cztery próby czarnych, jedna metoda białych: Qc2, a3, Qxc3, potem rozwiń się i graj b4 lub e4. Nimzo to wymiana — twoim zadaniem jest upewnić się, że dostajesz jej lepszą połowę."
+        "Czarne wbijają …Ne4 i pchają …f5.",
+        "Cztery próby czarnych, jedna metoda białych, Qc2, a3, Qxc3."
       ],
-      "why": {
-        "3": "bxc3 daje ci podwojone piony c i uszkodzone skrzydło hetmańskie — dokładnie to, czego chce gracz Nimzo. Qxc3 utrzymuje strukturę czystą, a hetman na c3 wspiera c4 i kontroluje linię c. Para gońców to rekompensata; nie wyrzucaj jej nieostrożnym odbiciem."
-      },
-      "options": {
-        "3": [
-          "Utrzymuje piony zdrowe, a hetmana aktywnego na c3",
-          "Wygrywa piona, bo linia c otwiera się na piona c7",
-          "Unika pary gońców, która i tak jest słaba w zamkniętych pozycjach"
-        ]
-      },
       "notes": {
         "1": {
           "0": "d4 zajmuje centrum.",
@@ -49,6 +38,16 @@
           "16": "Be2 chroni gońca przed sztuczkami …Ne4.",
           "18": "O-O: król bezpieczny; para gońców to długoterminowy atut."
         },
+        "3": {
+          "0": "d4 zajmuje centrum.",
+          "2": "c4 buduje przestrzeń skrzydła hetmańskiego, którą Nimzo chce kwestionować.",
+          "4": "Nc3 to skoczek, który goniec Nimzo chce związać.",
+          "6": "Qc2 to klasyczne: hetman broni c3 i przygotowuje a3.",
+          "8": "dxc5 zdobywa piona i otwiera linię d dla hetmana.",
+          "10": "a3 od razu zadaje gońcowi pytanie.",
+          "12": "Qxc3 odbija hetmanem, utrzymując piony zdrowe.",
+          "14": "b4! łapie skoczka a6 i utrzymuje dodatkowego piona."
+        },
         "4": {
           "0": "d4 zajmuje centrum.",
           "2": "c4 buduje przestrzeń skrzydła hetmańskiego, którą Nimzo chce kwestionować.",
@@ -64,22 +63,12 @@
           "2": "c4 buduje przestrzeń skrzydła hetmańskiego, którą Nimzo chce kwestionować.",
           "4": "Nc3 to skoczek, który goniec Nimzo chce związać.",
           "6": "Qc2 to klasyczne: hetman broni c3 i przygotowuje a3.",
-          "8": "dxc5 zdobywa piona i otwiera linię d dla hetmana.",
-          "10": "a3 od razu zadaje gońcowi pytanie.",
-          "12": "Qxc3 odbija hetmanem, utrzymując piony zdrowe.",
-          "14": "b4! łapie skoczka a6 i utrzymuje dodatkowego piona."
-        },
-        "6": {
-          "0": "d4 zajmuje centrum.",
-          "2": "c4 buduje przestrzeń skrzydła hetmańskiego, którą Nimzo chce kwestionować.",
-          "4": "Nc3 to skoczek, który goniec Nimzo chce związać.",
-          "6": "Qc2 to klasyczne: hetman broni c3 i przygotowuje a3.",
           "8": "cxd5 otwiera centrum i unieruchamia piona d5 czarnych.",
           "10": "Bg5 wiąże skoczka f6 i walczy o e4.",
           "12": "Bh4 utrzymuje wiązanie po …h6.",
           "14": "e3 otwiera gońca i przygotowuje Be2."
         },
-        "7": {
+        "6": {
           "0": "d4 zajmuje centrum.",
           "2": "c4 buduje przestrzeń skrzydła hetmańskiego, którą Nimzo chce kwestionować.",
           "4": "Nc3 to skoczek, który goniec Nimzo chce związać.",
@@ -115,6 +104,15 @@
           "15": "…d6 powściąga e4 i przygotowuje …Nbd7.",
           "17": "…Nbd7 wspiera …c5 i …e5."
         },
+        "3": {
+          "1": "…Nf6 kontroluje e4.",
+          "3": "…e6 otwiera gońca i zachowuje …d5 oraz …Bb4 dostępne.",
+          "5": "…Bb4 wiąże skoczka i walczy o e4.",
+          "7": "…c5 rzuca wyzwanie d4 i otwiera pozycję dla pary gońców.",
+          "9": "…O-O: czarne roszują, zanim centrum się otworzy.",
+          "11": "…Bxc3+ sprzedaje gońca za strukturalne zniszczenia.",
+          "13": "…Na6 atakuje piona c5 i przygotowuje …Nxc5."
+        },
         "4": {
           "1": "…Nf6 kontroluje e4.",
           "3": "…e6 otwiera gońca i zachowuje …d5 oraz …Bb4 dostępne.",
@@ -128,21 +126,12 @@
           "1": "…Nf6 kontroluje e4.",
           "3": "…e6 otwiera gońca i zachowuje …d5 oraz …Bb4 dostępne.",
           "5": "…Bb4 wiąże skoczka i walczy o e4.",
-          "7": "…c5 rzuca wyzwanie d4 i otwiera pozycję dla pary gońców.",
-          "9": "…O-O: czarne roszują, zanim centrum się otworzy.",
-          "11": "…Bxc3+ sprzedaje gońca za strukturalne zniszczenia.",
-          "13": "…Na6 atakuje piona c5 i przygotowuje …Nxc5."
-        },
-        "6": {
-          "1": "…Nf6 kontroluje e4.",
-          "3": "…e6 otwiera gońca i zachowuje …d5 oraz …Bb4 dostępne.",
-          "5": "…Bb4 wiąże skoczka i walczy o e4.",
           "7": "…d5 zdobywa centrum i rzuca wyzwanie c4.",
           "9": "…exd5 odbija i utrzymuje piona na d5.",
           "11": "…h6 przepędza gońca i każe mu się zdeklarować.",
           "13": "…O-O: czarne roszują, zanim centrum się otworzy."
         },
-        "7": {
+        "6": {
           "1": "…Nf6 kontroluje e4.",
           "3": "…e6 otwiera gońca i zachowuje …d5 oraz …Bb4 dostępne.",
           "5": "…Bb4 wiąże skoczka i walczy o e4.",
@@ -159,134 +148,26 @@
       "title": "Nimzo-Indyjska: para gońców i przełamanie b4",
       "intro": "Gracz Nimzo oddaje parę gońców, by uszkodzić twoje piony. Jeśli utrzymasz piony zdrowe, dwa gońce staną się długoterminową bronią — a piony skrzydła hetmańskiego czarnych staną się celami.",
       "steps": [
-        "Twoja para gońców nie ma natychmiastowej taktyki; jej siła to groźba dobrej końcówki. Przełamanie …c5 czarnych to główny wyrównywacz. Odpowiedz mu przez dxc5 i b4, nie pasywną obroną.",
-        "Dlaczego b4 odbiera piona c5 z powrotem?",
-        "Drugi plan czarnych to …Ne4 i …f5. Skoczek na e4 jest irytujący, ale też jest celem. e3 odbiera mu g3, a Nh3–f4 rzuca mu bezpośrednie wyzwanie.",
-        "Czarne wspierają skoczka e4 przez …f5. Znajdź cichy ruch, który odbiera skoczkowi jego najlepsze pole.",
-        "Dlaczego e3 jest tu lepsze niż f3?",
-        "Odbuduj klasyczną główną linię od pierwszego ruchu, kończąc na pozycji po O-O.",
-        "Czarne zagrały …b6, by rozwinąć gońca. Znajdź ruch skoczka, który zmierza na f4 i rzuca wyzwanie skoczkowi e4."
+        "Twoja para gońców nie ma natychmiastowej taktyki; jej siła to groźba dobrej końcówki.",
+        "Znajdź cichy ruch, który odbiera skoczkowi jego najlepsze pole.",
+        "Znajdź ruch skoczka, który zmierza na f4 i rzuca wyzwanie.",
+        "Nh3! przekierowuje skoczka na f4, skąd atakuje skoczka e4 i wspiera d5."
       ],
       "why": {
-        "1": "b4! atakuje skoczka a6 i broni c5 gońcem c1. Skoczek nie ma dobrego pola — na …Nxb4 odpowiada cxb4 — a czarne muszą spędzić czas na rozplątaniu. Tak pozycyjna ofiara piona staje się strukturalną wygraną.",
-        "3": "e3! zatrzymuje …Nxg3 i przygotowuje Be2 oraz Nh3–f4. Skoczek na e4 nie ma bezpiecznego odwrotu, a każda wymiana pomaga stronie z parą gońców. Ciche ruchy wygrywają bitwy pozycyjne.",
-        "4": "f3 pcha piona przed twoim królem i wciąż zostawia g3 dostępne dla skoczka. e3 to ruch profesjonalny: kryje g3, otwiera gońca i utrzymuje osłonę króla nienaruszoną. Przeciw Nimzo małe słabości są trwałe.",
-        "6": "Nh3! przekierowuje skoczka na f4, skąd atakuje skoczka e4 i wspiera d5. Skoczek e4 nie ma wygodnego pola, a para gońców rośnie z każdą wymianą."
-      },
-      "options": {
-        "1": [
-          "Atakuje skoczka na a6 i chroni piona c5 gońcem",
-          "Więzi czarnego hetmana na a5, więc czarne muszą oddać piona",
-          "Wymusza wymianę hetmanów, po której pion c5 jest nie do obrony"
-        ],
-        "4": [
-          "Kryje g3 i chroni króla — f3 osłabiłoby króla i nadal pozwalało na …Sxg3",
-          "Od razu wygrywa skoczka e4, bo po e3 skoczek nie ma już bezpiecznego pola",
-          "f3 tylko przegania skoczka na lepsze pole, a e3 otwiera hetmanowi drogę na c2"
-        ]
-      },
-      "notes": {
-        "5": {
-          "0": "d4 zajmuje centrum.",
-          "2": "c4 buduje przestrzeń skrzydła hetmańskiego, którą Nimzo chce kwestionować.",
-          "4": "Nc3 to skoczek, który goniec Nimzo chce związać.",
-          "6": "Qc2 to klasyczne: hetman broni c3 i przygotowuje a3.",
-          "8": "a3 od razu zadaje gońcowi pytanie.",
-          "10": "Qxc3 odbija hetmanem, utrzymując piony zdrowe.",
-          "12": "Nf3 rozwija się i kontroluje e5.",
-          "14": "e3 otwiera gońca i przygotowuje Be2.",
-          "16": "Be2 chroni gońca przed sztuczkami …Ne4.",
-          "18": "O-O: król bezpieczny; para gońców to długoterminowy atut."
-        }
-      },
-      "theirNotes": {
-        "5": {
-          "1": "…Nf6 kontroluje e4.",
-          "3": "…e6 otwiera gońca i zachowuje …d5 oraz …Bb4 dostępne.",
-          "5": "…Bb4 wiąże skoczka i walczy o e4.",
-          "7": "…O-O: czarne roszują, zanim centrum się otworzy.",
-          "9": "…Bxc3+ oddaje parę gońców, by uszkodzić strukturę białych.",
-          "11": "…b6 przygotowuje …Bb7 i długą przekątną.",
-          "13": "…Bb7 zerka na e4 i długą przekątną.",
-          "15": "…d6 powściąga e4 i przygotowuje …Nbd7.",
-          "17": "…Nbd7 wspiera …c5 i …e5."
-        }
+        "1": "e3! zatrzymuje …Nxg3 i przygotowuje Be2 oraz Nh3–f4. Skoczek na e4 nie ma bezpiecznego odwrotu, a każda wymiana pomaga stronie z parą gońców. Ciche ruchy wygrywają bitwy pozycyjne.",
+        "2": "Nh3! przekierowuje skoczka na f4, skąd atakuje skoczka e4 i wspiera d5. Skoczek e4 nie ma wygodnego pola, a para gońców rośnie z każdą wymianą."
       }
     },
     "beat-nimzo-2": {
       "title": "Pułapki Nimzo: sieć b4 i antidotum e3",
       "intro": "Gracz Nimzo ma dwie ulubione przynęty: …c5–…Na6, by zdobyć piona c5, oraz …Ne4–…f5, by udusić twojego gońca. Poznaj sieć b4 i antidotum e3, a obie przynęty staną się twoimi szansami.",
       "steps": [
-        "…Na6 czarnych wygląda naturalnie: atakuje c5 i przygotowuje …Nxc5. Ale skoczek jest daleko od domu, a b4 odwraca polowanie. To pułapka, którą zastawiają białe, nie ta, której unikają.",
-        "Zagraj ponownie linię …c5, kończąc siecią b4. Z pamięci.",
-        "Jaki jest znak ostrzegawczy, że …Na6 czarnych posunął się za daleko?",
-        "Zamknij sieć: znajdź ruch pionem, który łapie skoczka a6 i utrzymuje dodatkowego piona.",
-        "…Ne4–…f5 czarnych wygląda agresywnie. Jakie jest zagrożenie dla białych?",
-        "Zagraj ponownie linię …Ne4, tym razem kończąc na ustawieniu Be2–Nh3. Z pamięci.",
-        "Nimzo to otwarcie pozycyjne, a jej pułapki też są pozycyjne: skoczek na bandzie, skoczek na e4, pion na c5. Odpowiedz przez b4, e3 i Nh3, a para gońców zrobi resztę."
+        "…Na6 czarnych wygląda naturalnie: atakuje c5 i przygotowuje …Nxc5.",
+        "Zamknij sieć, znajdź ruch pionem.",
+        "Nimzo to otwarcie pozycyjne, a jej pułapki też są pozycyjne, skoczek na bandzie."
       ],
       "why": {
-        "2": "Skoczek na a6 jest dobry tylko, jeśli może skoczyć na c5 lub b4 ze wsparciem. Tu b4 odbiera oba pola, a goniec na c1 broni c5. Znakiem ostrzegawczym jest skoczek bez pola do przodu — wtedy go atakujesz.",
-        "3": "b4! atakuje skoczka i broni c5. Jeśli …Nxb4, cxb4 zdobywa figurę; jeśli skoczek się cofnie, białe mają czystego piona więcej i parę gońców. Pułapka jest zdrowa, bo każda próba czarnych traci materiał.",
-        "4": "Skoczek na e4 zerka na g3 i f2. Jeśli wyląduje na g3, uderza w gońca e2 i wieżę h1 — klasyczna taktyka Nimzo. Antidotum to nie panika: e3 odbiera g3, a Nh3–f4 rzuca wyzwanie skoczkowi."
-      },
-      "options": {
-        "2": [
-          "Skoczek jest na bandzie, a pion c5 jest broniony przez gońca",
-          "Czarne nie zroszowały, więc król wciąż jest odsłonięty na linii e",
-          "Białe mają więcej przestrzeni, więc każdy ruch czarnego skoczka to strata czasu"
-        ],
-        "4": [
-          "Skoczek e4 może skoczyć na g3 i wymienić gońca broniącego króla",
-          "Czarne grożą matem na h2 hetmanem we współpracy ze skoczkiem e4",
-          "Białe stracą hetmana przez odkryty atak na przekątnej a5–e1"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "d4 zajmuje centrum.",
-          "2": "c4 buduje przestrzeń skrzydła hetmańskiego, którą Nimzo chce kwestionować.",
-          "4": "Nc3 to skoczek, który goniec Nimzo chce związać.",
-          "6": "Qc2 to klasyczne: hetman broni c3 i przygotowuje a3.",
-          "8": "dxc5 zdobywa piona i otwiera linię d dla hetmana.",
-          "10": "a3 od razu zadaje gońcowi pytanie.",
-          "12": "Qxc3 odbija hetmanem, utrzymując piony zdrowe.",
-          "14": "b4! łapie skoczka a6 i utrzymuje dodatkowego piona."
-        },
-        "5": {
-          "0": "d4 zajmuje centrum.",
-          "2": "c4 buduje przestrzeń skrzydła hetmańskiego, którą Nimzo chce kwestionować.",
-          "4": "Nc3 to skoczek, który goniec Nimzo chce związać.",
-          "6": "Qc2 to klasyczne: hetman broni c3 i przygotowuje a3.",
-          "8": "a3 od razu zadaje gońcowi pytanie.",
-          "10": "Qxc3 odbija hetmanem, utrzymując piony zdrowe.",
-          "12": "Qc2 cofa się i utrzymuje hetmana aktywnym.",
-          "14": "e3! zatrzymuje …Nxg3 i przygotowuje Be2 bez osłabiania króla.",
-          "16": "Nh3 przekierowuje skoczka na f4, skąd rzuca wyzwanie skoczkowi e4.",
-          "18": "Be2 rozwija się i przygotowuje Nf4."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "…Nf6 kontroluje e4.",
-          "3": "…e6 otwiera gońca i zachowuje …d5 oraz …Bb4 dostępne.",
-          "5": "…Bb4 wiąże skoczka i walczy o e4.",
-          "7": "…c5 rzuca wyzwanie d4 i otwiera pozycję dla pary gońców.",
-          "9": "…O-O: czarne roszują, zanim centrum się otworzy.",
-          "11": "…Bxc3+ sprzedaje gońca za strukturalne zniszczenia.",
-          "13": "…Na6 atakuje piona c5 i przygotowuje …Nxc5."
-        },
-        "5": {
-          "1": "…Nf6 kontroluje e4.",
-          "3": "…e6 otwiera gońca i zachowuje …d5 oraz …Bb4 dostępne.",
-          "5": "…Bb4 wiąże skoczka i walczy o e4.",
-          "7": "…O-O: czarne roszują, zanim centrum się otworzy.",
-          "9": "…Bxc3+ oddaje parę gońców, by uszkodzić strukturę białych.",
-          "11": "…Ne4 wbija skoczka w centrum i zerka na g3.",
-          "13": "…f5 wspiera skoczka i zaczyna koncentrację na skrzydle królewskim.",
-          "15": "…b6 przygotowuje …Bb7 i utrzymuje centrum elastyczne.",
-          "17": "…Bb7 rozwija się i naciska e4."
-        }
+        "1": "b4! atakuje skoczka i broni c5. Jeśli …Nxb4, cxb4 zdobywa figurę; jeśli skoczek się cofnie, białe mają czystego piona więcej i parę gońców."
       }
     }
   },

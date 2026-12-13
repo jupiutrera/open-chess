@@ -4,26 +4,15 @@
       "title": "Zmierz się z Indyjską królewską od pierwszego ruchu",
       "intro": "Indyjska królewska oddaje ci centrum, a potem je atakuje. Twoja odpowiedź to klasyczna klampa: d5 zamyka pozycję, Ne1–d3 przekierowuje skoczka, a twój plan skrzydła hetmańskiego zaczyna się, zanim nadejdzie burza czarnych.",
       "steps": [
-        "To jest klasyczna klampa: centrum zamknięte, twój skoczek zmierza na d3, a goniec czarnych na g7 patrzy w mur. Gra białych toczy się na skrzydle hetmańskim — b4, a4, Rc1 — nie w centrum.",
-        "Zagraj klasyczną główną linię. Śledź strzałki i czytaj, dlaczego gra się każdy ruch.",
+        "To jest klasyczna klampa, centrum zamknięte, twój skoczek zmierza na d3.",
+        "Zagraj klasyczną główną linię.",
         "Teraz z pamięci. Ta sama klampa, bez strzałek.",
-        "Dlaczego białe grają tu d5 zamiast dxe5?",
-        "Czarne grają …Na6 i …Ng4. Śledź strzałki: Bg5, potem spokojne Bc1.",
+        "Czarne grają …Na6 i …Ng4.",
         "Linia …Na6 z pamięci.",
-        "Czarne utrzymują piona c wolnego przez …Nbd7. Z pamięci: Be3, potem d5.",
-        "Czarne wybierają …c5 i strukturę Benoni. Z pamięci: d5, O-O, exd5.",
-        "Cztery ustawienia czarnych, jedna idea białych: zamknij centrum przez d5, przekieruj skoczka na d3 i graj na skrzydle hetmańskim. Indyjska królewska jest niebezpieczna tylko przy otwartym centrum — trzymaj je zamknięte."
+        "Czarne utrzymują piona c wolnego przez …Nbd7.",
+        "Czarne wybierają …c5 i strukturę Benoni.",
+        "Cztery ustawienia czarnych, jedna idea białych, zamknij centrum przez d5."
       ],
-      "why": {
-        "3": "dxe5 otwiera pozycję, a Indyjska królewska uwielbia otwarte pozycje: goniec na g7 i skoczki stają się aktywne. d5 mówi: nie, dziękuję. Centrum jest zamknięte, twoja przestrzeń trwała, a czarne muszą znaleźć plan bez …e5."
-      },
-      "options": {
-        "3": [
-          "Zamyka centrum i odbiera c5 oraz e5 skoczkom czarnych",
-          "Przygotowuje c5 i zdobywa piona e5, gdy czarnym zabraknie obrońców",
-          "Przygotowuje długą roszadę, bo król jest bezpieczniejszy na c1 niż na g1"
-        ]
-      },
       "notes": {
         "1": {
           "0": "d4 zajmuje centrum i rozpoczyna klasyczne ustawienie.",
@@ -49,6 +38,18 @@
           "16": "Ne1 przekierowuje się na d3, skąd wspiera c5 i skrzydło hetmańskie.",
           "18": "Be3 zajmuje długą przekątną i przygotowuje f3 oraz f4."
         },
+        "3": {
+          "0": "d4 zajmuje centrum i rozpoczyna klasyczne ustawienie.",
+          "2": "c4 buduje wielkie centrum, które Indyjska królewska chce atakować.",
+          "4": "Nc3 wspiera e4 i kontroluje d5.",
+          "6": "e4: oba centralne piony razem, dokładnie cel, o którym marzą czarne.",
+          "8": "Nf3 rozwija się i chroni d4.",
+          "10": "Be2 jest elastyczne: unika …Bg4 i chroni gońca przed …Nh5.",
+          "12": "O-O: król bezpieczny, zanim centrum się zamknie.",
+          "14": "Be3 zajmuje długą przekątną i zaprasza …Ng4.",
+          "16": "Bg5! wiąże skoczka i na razie zatrzymuje …f5.",
+          "18": "Bc1 cofa się spokojnie; goniec zostaje na przekątnej h6–c1."
+        },
         "4": {
           "0": "d4 zajmuje centrum i rozpoczyna klasyczne ustawienie.",
           "2": "c4 buduje wielkie centrum, które Indyjska królewska chce atakować.",
@@ -69,22 +70,10 @@
           "8": "Nf3 rozwija się i chroni d4.",
           "10": "Be2 jest elastyczne: unika …Bg4 i chroni gońca przed …Nh5.",
           "12": "O-O: król bezpieczny, zanim centrum się zamknie.",
-          "14": "Be3 zajmuje długą przekątną i zaprasza …Ng4.",
-          "16": "Bg5! wiąże skoczka i na razie zatrzymuje …f5.",
-          "18": "Bc1 cofa się spokojnie; goniec zostaje na przekątnej h6–c1."
-        },
-        "6": {
-          "0": "d4 zajmuje centrum i rozpoczyna klasyczne ustawienie.",
-          "2": "c4 buduje wielkie centrum, które Indyjska królewska chce atakować.",
-          "4": "Nc3 wspiera e4 i kontroluje d5.",
-          "6": "e4: oba centralne piony razem, dokładnie cel, o którym marzą czarne.",
-          "8": "Nf3 rozwija się i chroni d4.",
-          "10": "Be2 jest elastyczne: unika …Bg4 i chroni gońca przed …Nh5.",
-          "12": "O-O: król bezpieczny, zanim centrum się zamknie.",
           "14": "Be3 zajmuje długą przekątną i pilnuje d4.",
           "16": "d5! zamyka centrum, zanim czarne zagrają …c6 i …b5."
         },
-        "7": {
+        "6": {
           "0": "d4 zajmuje centrum i rozpoczyna klasyczne ustawienie.",
           "2": "c4 buduje wielkie centrum, które Indyjska królewska chce atakować.",
           "4": "Nc3 wspiera e4 i kontroluje d5.",
@@ -121,6 +110,17 @@
           "17": "…Nd7 wspiera burzę …f5.",
           "19": "…f5 rozpoczyna atak czarnych na skrzydle królewskim."
         },
+        "3": {
+          "1": "…Nf6 kontroluje e4 i rozwija się.",
+          "3": "…g6 przygotowuje fianchetto.",
+          "5": "…Bg7 stawia gońca na długiej przekątnej.",
+          "7": "…d6 powściąga e5 i przygotowuje …e5.",
+          "9": "…O-O: czarne roszują przed centralnym uderzeniem.",
+          "11": "…Na6 utrzymuje piona c7 wolnego i przygotowuje …c5 lub …Nc5.",
+          "13": "…e5 to kontratak Indyjskiej królewskiej.",
+          "15": "…Ng4 próbuje wymienić gońca i zmiękczyć skrzydło królewskie.",
+          "17": "…f6 przepędza gońca i przygotowuje …f5."
+        },
         "4": {
           "1": "…Nf6 kontroluje e4 i rozwija się.",
           "3": "…g6 przygotowuje fianchetto.",
@@ -138,22 +138,11 @@
           "5": "…Bg7 stawia gońca na długiej przekątnej.",
           "7": "…d6 powściąga e5 i przygotowuje …e5.",
           "9": "…O-O: czarne roszują przed centralnym uderzeniem.",
-          "11": "…Na6 utrzymuje piona c7 wolnego i przygotowuje …c5 lub …Nc5.",
-          "13": "…e5 to kontratak Indyjskiej królewskiej.",
-          "15": "…Ng4 próbuje wymienić gońca i zmiękczyć skrzydło królewskie.",
-          "17": "…f6 przepędza gońca i przygotowuje …f5."
-        },
-        "6": {
-          "1": "…Nf6 kontroluje e4 i rozwija się.",
-          "3": "…g6 przygotowuje fianchetto.",
-          "5": "…Bg7 stawia gońca na długiej przekątnej.",
-          "7": "…d6 powściąga e5 i przygotowuje …e5.",
-          "9": "…O-O: czarne roszują przed centralnym uderzeniem.",
           "11": "…Nbd7 utrzymuje piona c7 wolnego i wspiera …e5.",
           "13": "…e5 to kontratak Indyjskiej królewskiej.",
           "15": "…c6 przygotowuje …b5 i …Qc7."
         },
-        "7": {
+        "6": {
           "1": "…Nf6 kontroluje e4 i rozwija się.",
           "3": "…g6 przygotowuje fianchetto.",
           "5": "…Bg7 stawia gońca na długiej przekątnej.",
@@ -169,139 +158,26 @@
       "title": "Indyjska królewska: plan skrzydła hetmańskiego",
       "intro": "Gdy centrum jest zamknięte, partia staje się wyścigiem: czarne szturmują skrzydło królewskie, ty przebijasz się na skrzydle hetmańskim. Poznaj ruchy, które czynią twoją stronę wyścigu szybszą.",
       "steps": [
-        "Nadchodzący plan czarnych to …f5–…f4 i lawina na skrzydle królewskim. Twój plan to b4, a4 oraz c5 lub b5. Gracz, który pierwszy otworzy linię, zwykle wygrywa wyścig — a twoja linia to linia c.",
-        "Dlaczego …f5 czarnych nie jest jeszcze straszne?",
-        "Czarne właśnie zagrały …f5. Znajdź ruch, który zatrzymuje …f4 i przygotowuje spotkanie z burzą.",
-        "Jaki jest sens f3 poza zatrzymaniem …f4?",
-        "Odbuduj klasyczną klampę od pierwszego ruchu, kończąc na ustawieniu Be3–f3.",
-        "Czarne zabrały na f5 i odbiły pionem g. Znajdź ruch, który zdobywa skoczka na g4."
+        "Nadchodzący plan czarnych to …f5–…f4 i lawina na skrzydle królewskim.",
+        "Znajdź ruch, który zatrzymuje …f4 i przygotowuje spotkanie z burzą.",
+        "Znajdź ruch, który zdobywa skoczka na g4.",
+        "h3! atakuje skoczka na g4, a skoczek nie ma dobrego pola: …Nf6 wchodzi w e5."
       ],
       "why": {
-        "1": "Burza pionowa jest szybka tylko wtedy, gdy centrum jest otwarte albo obrońca nie ma kontrgry. Tu d5 zamknęło centrum, a twój plan b4–c5 otwiera linię c prosto na hetmana i wieżę czarnych. Szybkość bije przestrzeń.",
-        "2": "f3! to cichy ruch, który odbiera …f4. Jeśli czarne i tak pchną, exf5 otwiera centrum, gdy król czarnych jest już zaangażowany na skrzydle królewskim. Burza pionowa potrzebuje pól, a f3 odmawia jej tego najważniejszego.",
-        "3": "f3 to ruch dwukierunkowy: zatrzymuje …f4 i przygotowuje exf5. Gdy tylko król czarnych wejdzie w burzę, każda centralna wymiana ci pomaga. To głębszy sens klasycznej klampy.",
-        "5": "h3! atakuje skoczka na g4, a skoczek nie ma dobrego pola: …Nf6 wchodzi w e5, na …Nh6 odpowiada Bxh6, a na …Ne5 odpowiada dxe5. Burza pionowa zostawiła skoczka na mieliźnie."
-      },
-      "options": {
-        "1": [
-          "Centrum jest zamknięte, więc burza pionowa jest wolna, a twoja gra skrzydłowa szybsza",
-          "Bo …f5 po exf5 traci piona w sposób wymuszony, a czarne długo go nie odzyskają",
-          "Bo czarne nie mają figur na skrzydle królewskim, więc za szturmem nic nie stoi"
-        ],
-        "3": [
-          "Przygotowuje exf5, otwierając centrum, gdy król czarnych jest zaangażowany",
-          "Przygotowuje g4 i h4, rozpoczynając własny atak białych na czarnego króla",
-          "Zwalnia f2 dla króla, by białe mogły wcześnie przeprowadzić go na skrzydło hetmańskie"
-        ]
-      },
-      "notes": {
-        "4": {
-          "0": "d4 zajmuje centrum i rozpoczyna klasyczne ustawienie.",
-          "2": "c4 buduje wielkie centrum, które Indyjska królewska chce atakować.",
-          "4": "Nc3 wspiera e4 i kontroluje d5.",
-          "6": "e4: oba centralne piony razem, dokładnie cel, o którym marzą czarne.",
-          "8": "Nf3 rozwija się i chroni d4.",
-          "10": "Be2 jest elastyczne: unika …Bg4 i chroni gońca przed …Nh5.",
-          "12": "O-O: król bezpieczny, zanim centrum się zamknie.",
-          "14": "d5! zamyka centrum i odbiera c5 oraz e5 skoczkom czarnych.",
-          "16": "Ne1 przekierowuje się na d3, skąd wspiera c5 i skrzydło hetmańskie.",
-          "18": "Be3 zajmuje długą przekątną i przygotowuje f3 oraz f4."
-        }
-      },
-      "theirNotes": {
-        "4": {
-          "1": "…Nf6 kontroluje e4 i rozwija się.",
-          "3": "…g6 przygotowuje fianchetto.",
-          "5": "…Bg7 stawia gońca na długiej przekątnej.",
-          "7": "…d6 powściąga e5 i przygotowuje …e5.",
-          "9": "…O-O: czarne roszują przed centralnym uderzeniem.",
-          "11": "…e5 to kontratak Indyjskiej królewskiej.",
-          "13": "…Nc6 zwiększa presję na d4.",
-          "15": "…Ne7 przekierowuje skoczka w stronę f5 i g6.",
-          "17": "…Nd7 wspiera burzę …f5.",
-          "19": "…f5 rozpoczyna atak czarnych na skrzydle królewskim."
-        }
+        "1": "f3! to cichy ruch, który odbiera …f4. Jeśli czarne i tak pchną, exf5 otwiera centrum, gdy król czarnych jest już zaangażowany na skrzydle królewskim.",
+        "2": "h3! atakuje skoczka na g4, a skoczek nie ma dobrego pola: …Nf6 wchodzi w e5, na …Nh6 odpowiada Bxh6, a na …Ne5 odpowiada dxe5. Burza pionowa zostawiła skoczka na mieliźnie."
       }
     },
     "beat-kings-indian-2": {
       "title": "Pułapki Indyjskiej królewskiej: burza f5 i skoczek na mieliźnie",
       "intro": "Gracz Indyjskiej królewskiej chce, byś spanikował, gdy nadejdzie …f5. Poznaj dwie spokojne odpowiedzi — exf5 i h3 — a burza zamieni się w cel.",
       "steps": [
-        "Czarne wydały trzy ruchy na …Ng4, …f6 i …f5, by rozbić twoje skrzydło królewskie. Rachunek nadchodzi: skoczek na g4 jest luźny, a pion e5 związany z obroną króla.",
-        "Zagraj ponownie linię …Na6, tym razem uważając na moment, gdy skoczek ląduje na g4.",
-        "Jaki jest znak ostrzegawczy, że burza …f5 czarnych jest przedwczesna?",
-        "Czarne pchają …f5, by otworzyć skrzydło królewskie. Znajdź spokojne bicie, które obraca burzę przeciw niemu.",
-        "Dlaczego exf5 działa, choć otwiera linie w pobliżu twojego własnego króla?",
-        "Odbuduj główną klampę i zakończ na pozycji Be3. Z pamięci.",
-        "Dwie odpowiedzi na burzę: f3 zatrzymuje …f4, a exf5 lub h3 karze przedwczesne …f5. Indyjska królewska to wyścig — ale tylko jeśli pozwolisz. Zamknij centrum, a potem uczyń piony czarnych celem."
+        "Czarne wydały trzy ruchy na …Ng4, …f6 i …f5, by rozbić twoje skrzydło królewskie.",
+        "Znajdź spokojne bicie, które obraca burzę przeciw niemu.",
+        "Dwie odpowiedzi na burzę: f3 zatrzymuje …f4, a exf5 lub h3 karze przedwczesne …f5."
       ],
       "why": {
-        "2": "Burza jest zdrowa tylko wtedy, gdy figury za nią są bezpieczne. Tu …Ng4 skoczył na pole, gdzie h3 go zdobywa, a …f6 osłabiło e6. Znakiem ostrzegawczym nie jest pion na f5 — to skoczek na mieliźnie.",
-        "3": "exf5! otwiera centrum, póki król czarnych wciąż jest głównym celem. Jeśli …gxf5, h3 zdobywa skoczka na g4; jeśli czarne odbiją gońcem, twoje centrum jest mobilne, a atak czarnych stracił paliwo.",
-        "4": "Otwarcie centrum to rachunek, nie nastrój. Policz królów: czarny ma wokół siebie dziury …f6 i …g6, a skoczek g4 jest luźny. Twój ma piony na f2, g3 i h3. Otwarte linie sprzyjają stronie, której król jest bezpieczniejszy."
-      },
-      "options": {
-        "2": [
-          "Skoczek na g4 nie ma odwrotu, a pion e5 jest związany",
-          "Czarne jeszcze nie zroszowały, więc król wciąż tkwi w centrum",
-          "Białe mają więcej pionów na skrzydle hetmańskim, więc wyścig jest już wygrany"
-        ],
-        "4": [
-          "Ponieważ to król czarnych ma osłabione ciemne pola i skoczka na mieliźnie",
-          "Bo biały król jest całkiem bezpieczny, gdy skoczek f3 kryje h2 i g5",
-          "Bo otwieranie linii zawsze sprzyja stronie z większą przestrzenią, bez względu na królów"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "d4 zajmuje centrum i rozpoczyna klasyczne ustawienie.",
-          "2": "c4 buduje wielkie centrum, które Indyjska królewska chce atakować.",
-          "4": "Nc3 wspiera e4 i kontroluje d5.",
-          "6": "e4: oba centralne piony razem, dokładnie cel, o którym marzą czarne.",
-          "8": "Nf3 rozwija się i chroni d4.",
-          "10": "Be2 jest elastyczne: unika …Bg4 i chroni gońca przed …Nh5.",
-          "12": "O-O: król bezpieczny, zanim centrum się zamknie.",
-          "14": "Be3 zajmuje długą przekątną i zaprasza …Ng4.",
-          "16": "Bg5! wiąże skoczka i na razie zatrzymuje …f5.",
-          "18": "Bc1 cofa się spokojnie; goniec zostaje na przekątnej h6–c1."
-        },
-        "5": {
-          "0": "d4 zajmuje centrum i rozpoczyna klasyczne ustawienie.",
-          "2": "c4 buduje wielkie centrum, które Indyjska królewska chce atakować.",
-          "4": "Nc3 wspiera e4 i kontroluje d5.",
-          "6": "e4: oba centralne piony razem, dokładnie cel, o którym marzą czarne.",
-          "8": "Nf3 rozwija się i chroni d4.",
-          "10": "Be2 jest elastyczne: unika …Bg4 i chroni gońca przed …Nh5.",
-          "12": "O-O: król bezpieczny, zanim centrum się zamknie.",
-          "14": "d5! zamyka centrum i odbiera c5 oraz e5 skoczkom czarnych.",
-          "16": "Ne1 przekierowuje się na d3, skąd wspiera c5 i skrzydło hetmańskie.",
-          "18": "Be3 zajmuje długą przekątną i przygotowuje f3 oraz f4."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "…Nf6 kontroluje e4 i rozwija się.",
-          "3": "…g6 przygotowuje fianchetto.",
-          "5": "…Bg7 stawia gońca na długiej przekątnej.",
-          "7": "…d6 powściąga e5 i przygotowuje …e5.",
-          "9": "…O-O: czarne roszują przed centralnym uderzeniem.",
-          "11": "…Na6 utrzymuje piona c7 wolnego i przygotowuje …c5 lub …Nc5.",
-          "13": "…e5 to kontratak Indyjskiej królewskiej.",
-          "15": "…Ng4 próbuje wymienić gońca i zmiękczyć skrzydło królewskie.",
-          "17": "…f6 przepędza gońca i przygotowuje …f5."
-        },
-        "5": {
-          "1": "…Nf6 kontroluje e4 i rozwija się.",
-          "3": "…g6 przygotowuje fianchetto.",
-          "5": "…Bg7 stawia gońca na długiej przekątnej.",
-          "7": "…d6 powściąga e5 i przygotowuje …e5.",
-          "9": "…O-O: czarne roszują przed centralnym uderzeniem.",
-          "11": "…e5 to kontratak Indyjskiej królewskiej.",
-          "13": "…Nc6 zwiększa presję na d4.",
-          "15": "…Ne7 przekierowuje skoczka w stronę f5 i g6.",
-          "17": "…Nd7 wspiera burzę …f5.",
-          "19": "…f5 rozpoczyna atak czarnych na skrzydle królewskim."
-        }
+        "1": "exf5! otwiera centrum, póki król czarnych wciąż jest głównym celem. Jeśli …gxf5, h3 zdobywa skoczka na g4; jeśli czarne odbiją gońcem, twoje centrum jest mobilne, a atak czarnych stracił paliwo."
       }
     }
   },

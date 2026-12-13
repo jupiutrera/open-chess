@@ -4,180 +4,73 @@
       "title": "Słowiańska: utrzymaj centrum",
       "intro": "Obrona słowiańska jest siostrą Caro-Kann przeciwko 1.d4: …c6 wspiera …d5 bez zamykania jasnego gońca. Poznaj strukturę, jej swobodę i jedyny luźny pion.",
       "steps": [
-        "Białe c4 atakuje twojego piona d5. …c6 odpowiada ochroniarzem: jeśli nastąpi cxd5, odbijesz pionem i zachowasz centralny punkt zamiast dryfować wstecz.",
-        "Dlaczego w słowiańskiej zwykle wybiera się …c6 zamiast …e6?",
-        "Główne skrzyżowanie. Czarne mogą utrzymać …e6, zbić …dxc4, przygotować …b5 przez …a6 albo zagrać fianchetto przez …g6. Ta ścieżka skupia się na dwóch najbardziej systemowych ideach: aktywny goniec i dobrze wyczekane zbicie.",
-        "Gdy białe wybierają spokojne e3, użyj wolnego czasu na …Bf5. Potem goniec żyje poza twoim łańcuchem, więc …e6 staje się solidnym rozwojem, a nie dożywotnim wyrokiem.",
+        "…c6 to ochroniarz: cxd5 spotyka się z odbiciem pionem, nie z cofaniem.",
         "Białe właśnie zagrały spokojne e3. Wyprowadź gońca, zanim zamkniesz łańcuch.",
-        "Swoboda gońca ma cenę: nie broni już b7. Biały hetman na b3 uderza w ten pion, podczas gdy c4 naciska d5. To dzwonek alarmowy gracza słowiańskiej, nie powód paniki.",
-        "Białe zadają podwójne pytanie przez Qb3. Jaka jest najczystsza odpowiedź?",
-        "Jeśli białe wymienią wcześnie, nie nazywaj tego nudnym i nie zasypiaj. Symetria kryje wyścig: aktywne skoczki, gońce poza łańcuchami oraz presja na b2 i b7 decydują, kto zdobędzie inicjatywę.",
-        "Odbuduj spokojną słowiańską, aż biały hetman stanie na b3.",
-        "Biały hetman atakuje b7, a centralne napięcie trwa. Zagraj aktywną obronę własną ręką."
+        "Biały hetman atakuje b7, a centralne napięcie trwa. Zagraj aktywną obronę własną ręką.",
+        "…Db6 odpowiada na Db3: broń aktywnie."
       ],
       "why": {
-        "1": "…c6 i …e6 bronią d5, ale …e6 murują jasnego gońca. Cały luksus słowiańskiej polega na aktywnym rozwinięciu tego gońca najpierw. Koszt: …c6 zajmuje naturalne pole skoczka z b8 i nie rozwija figury.",
-        "4": "…Bf5! jest najczystszym posunięciem słowiańskim. Ponieważ …e6 nie zostało jeszcze zagrane, goniec osiąga aktywne stanowisko; dopiero potem zamykasz strukturę przez …e6.",
-        "6": "…Qb6! broni b7, stawia czoła białemu hetmanowi i utrzymuje napięcie centralne. Pasywne rozwijanie może stracić b7 albo oddać inicjatywę. Czasem najlepszą obroną jest bezpośrednie rzucenie wyzwania atakującemu.",
-        "9": "…Qb6! broni b7, atakuje białego hetmana i utrzymuje d5 mocno. Słowiańska odpowiada na presję kontrepresją, nie pasywnością."
+        "1": "…Bf5! jest najczystszym posunięciem słowiańskim. Ponieważ …e6 nie zostało jeszcze zagrane, goniec osiąga aktywne stanowisko; dopiero potem zamykasz strukturę przez …e6.",
+        "2": "…Qb6! broni b7, atakuje białego hetmana i utrzymuje d5 mocno. Słowiańska odpowiada na presję kontrepresją, nie pasywnością."
       },
-      "options": {
-        "1": [
-          "Broni d5, utrzymując gońca c8 poza łańcuchem",
-          "Przygotowuje natychmiastowe …dxc4 i utrzymanie piona przez …b5",
-          "Zapobiega związaniom przez Gb5 i dla bezpieczeństwa trzyma linię e zamkniętą"
-        ],
-        "6": [
-          "Qb6 — staw czoła hetmanowi i broń b7",
-          "Nbd7 — rozwiń się, zostawiając b7 luźny",
-          "e6 — zamknij pozycję i zignoruj hetmana"
-        ]
-      },
-      "notes": {
-        "8": {
-          "1": "Najpierw zajmij centrum; każda decyzja w słowiańskiej zaczyna się tutaj.",
-          "3": "Broń d5 bez blokowania jasnego gońca.",
-          "5": "Rozwiń skoczka i utrzymaj elastyczne napięcie centralne.",
-          "7": "Wykorzystaj spokojne e3 białych, by najpierw wyprowadzić goniec."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Białe zajmują centrum i otwierają czarnopolowego gońca — solidnie, lecz wolno atakują; twoje …d5 stawia im czoło.",
-          "2": "Białe atakują d5 gambitem hetmańskim — ale sam pion c staje się celem; twoje …c6 broni d5, nie blokując gońca.",
-          "4": "Białe rozwijają się i kontrolują e5 — spokojnie, nic nie zagraża; twój …Sf6 rozwija się i utrzymuje elastyczne napięcie centralne.",
-          "6": "Białe wybierają cichy mur zamiast presji na d5 — wolno; twój …Gf5 najpierw wyprowadza gońca na zewnątrz.",
-          "8": "Białe atakują b7 wczesnym wypadem hetmana — rozwój zaniedbany; twoja odpowiedź to kontrpresja, nigdy pasywna obrona."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "slav-2": {
       "title": "Plany przełamania słowiańskiej",
       "intro": "Otwarta słowiańska to nie chciwość: …dxc4 jest rozważnym rozluźnieniem napięcia. Poznaj, kiedy …b5 jest prawdziwym zasobem, dlaczego a4 jest odpowiedzią białych i jak rozwijać się bez utraty wątku.",
       "steps": [
-        "…dxc4 jeszcze nie „wygrywa” piona. Rozluźnia napięcie centralne, zmusza białe do poświęcenia czasu na odzyskanie piona i daje czarnym większość na skrzydle hetmańskim do wykorzystania po uzupełnieniu rozwoju.",
-        "Posunięcie Gellera e4 to marzenie białych: szerokie centrum i łatwe odzyskanie piona c4. Antidotum to natychmiastowy opór na skrzydle hetmańskim — czarne nie mogą podziwiać centrum białych ani przez jeden ruch.",
+        "…dxc4 jeszcze nie wygrywa piona: zwalnia napięcie i kupuje większość.",
         "Białe właśnie przejęły centrum przez e4. Użyj piona c4 jako tarczy twojego taranu.",
-        "Białe odpowiadają na …dxc4 przez a4. Co ten ruch ma zatrzymać?",
-        "Prawidłowy scenariusz przeciwko a4: najpierw wychodzi goniec, potem …e6, a gdy białe odbiją, nic nie straciłeś. Rozwiń …Bb4 lub …Nbd7, zrób roszadę i później użyj półotwartych linii skrzydła hetmańskiego.",
-        "W otwartej słowiańskiej, czym jest prawdziwe osiągnięcie …dxc4?",
         "Białe atakują twojego piona b5 przez a4. Pchnij łańcuch naprzód i przeganiaj skoczka.",
-        "Odbuduj otwartą słowiańską, aż pojawi się centrum Gellera.",
-        "Białe właśnie zbudowały wymarzone centrum. Odpowiedz tarczą pionów, którą ćwiczyłeś."
+        "Białe właśnie zbudowały wymarzone centrum. Odpowiedz tarczą pionów, którą ćwiczyłeś.",
+        "Tarcza pionowa w górę: …b5 przeciwko e4."
       ],
       "why": {
-        "2": "…b5! wspiera c4 i zmusza białe do liczenia każdego posunięcia. e5 można spotkać przez …Nd5, gdy czarna masa hetmańska i centralny skoczek rekompensują białą przestrzeń.",
-        "3": "a4 kontroluje b5 i przygotowuje się do atakowania go. Czarne mogą nadal normalnie się rozwijać, ale zwykle powinny traktować c4 jako tymczasowe: zmuszenie białych do tracenia czasu już jest sukcesem.",
-        "5": "Chciwe trzymanie piona oddaje białym druzgocące centrum. Silny gracz słowiańskiej używa …dxc4 jako broni timingu: białe tracą tempa, czarne wyprowadzają gońca, roszują i wracają do walki o centrum.",
-        "6": "…b4! jest zasobem, który zamienia obronę w kontratak. Biały skoczek musi się cofnąć, czarne zyskują przestrzeń na skrzydle hetmańskim, a …Ba6 może potem z dala bronić piona c4.",
-        "8": "…b5! broni c4 i każe białym udowodnić centrum. Nie gromadzisz materiału; kupujesz czas i przestrzeń na skrzydle hetmańskim."
+        "1": "…b5! wspiera c4 i zmusza białe do liczenia każdego posunięcia. e5 można spotkać przez …Nd5, gdy czarna masa hetmańska i centralny skoczek rekompensują białą przestrzeń.",
+        "2": "…b4! jest zasobem, który zamienia obronę w kontratak. Biały skoczek musi się cofnąć, czarne zyskują przestrzeń na skrzydle hetmańskim, a …Ba6 może potem z dala bronić piona c4.",
+        "3": "…b5! broni c4 i każe białym udowodnić centrum. Nie gromadzisz materiału; kupujesz czas i przestrzeń na skrzydle hetmańskim."
       },
-      "options": {
-        "3": [
-          "…b5, pchnięcie które chroniłoby c4",
-          "…Bf5, ponieważ goniec nie ma już drogi",
-          "Roszadę, kontrolując ósmą linię"
-        ],
-        "5": [
-          "Zmuszenie białych do tracenia czasu na odzyskanie piona, podczas gdy czarne aktywnie się rozwijają",
-          "Utrzymanie dodatkowego piona c4 przez …b5, by białe nigdy nie odzyskały materiału",
-          "Otwarcie linii d, by czarny hetman od razu zaczął naciskać na d4"
-        ]
-      },
-      "notes": {
-        "7": {
-          "1": "Najpierw zajmij centrum; każda decyzja w słowiańskiej zaczyna się tutaj.",
-          "3": "Broń d5 bez blokowania jasnego gońca.",
-          "5": "Rozwiń skoczka i utrzymaj elastyczne napięcie centralne.",
-          "7": "Rozwiąż napięcie, gdy odzyskanie piona kosztuje białe czas."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Białe zajmują centrum i otwierają czarnopolowego gońca — solidnie, lecz wolno atakują; twoje …d5 stawia im czoło.",
-          "2": "Białe atakują d5 gambitem hetmańskim — ale sam pion c staje się celem; twoje …c6 broni d5, nie blokując gońca.",
-          "4": "Białe rozwijają się i kontrolują e5 — spokojnie, nic nie zagraża; twój …Sf6 rozwija się i utrzymuje elastyczne napięcie centralne.",
-          "6": "Białe dokładają presję na d5, rozwijając się — to zaprasza do bicia; twoje …dxc4 zdobywa piona, którego odzyskanie kosztuje białe czas.",
-          "8": "Białe zagarniają całe centrum naraz — sen Gellera, lecz przeciągnięty; twoja tarcza …b5 każe mu udowodnić wartość."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "slav-3": {
       "title": "Pułapki i taktyka słowiańska",
       "intro": "Taktyka słowiańska rodzi się z luźnych skrzydeł hetmańskich i zbyt rozbudowanych centrów. Poznaj skok skoczka, który poluje na białego hetmana, cichy zasób gońca i centralną ofiarę rozrywającą e4.",
       "steps": [
-        "W wymiennej słowiańskiej Qb3 wygląda irytująco, bo b7 jest miękki. Ale hetman wszedł na teren polowania skoczka z c6. Odpowiadaj aktywnie na wczesne rajdy hetmana; nie broń się pasywnie wiecznie.",
+        "Słowiańska wymiana: odpowiadaj na Db3 aktywnie; Ca5 skacze na hetmana.",
         "Biały hetman zerka na b7. Skocz na niego, zanim presja w ogóle się zacznie.",
-        "Białe zapędziły skoczka aż do domu, ale c4 nadal wydaje się skazane, bo goniec z f1 może go zbić. Ukrytym zasobem jest zdalna ochrona: goniec może bronić piona, nie dotykając go.",
         "Chroń swojego zaawansowanego piona spokojnym ruchem gońca.",
         "Białe mimo to zbiły c4. Pokaż, dlaczego twoja zdalna straż miała znaczenie.",
         "Białe zbudowały szerokie centrum przez e4, podczas gdy ich król wciąż jest w centrum. Użyj sekwencji taktycznej, która je rozrywa.",
-        "Jaka lekcja taktyczna łączy Qb3, a4 i białe zbić e4?",
-        "Odbuduj słowiańską wymiany, aż pojawi się Qb3, potem przypomnij kontratak.",
-        "Hetman właśnie znowu stanął na b3. Ćwicz skok skoczka, aż stanie się automatyczny."
+        "Hetman właśnie znowu stanął na b3. Ćwicz skok skoczka, aż stanie się automatyczny.",
+        "…Ca5 automatyczne: rajdy hetmana giną młodo."
       ],
       "why": {
         "1": "…Na5! atakuje hetmana i celuje w c4. Białe muszą poświęcić ruch na ratowanie hetmana, a presja na b7 znika, zanim stanie się realna.",
-        "3": "…Ba6! broni c4 wzdłuż wielkiej diagonali. Teraz Bxc4 po prostu traci gońca po …Bxc4, więc białe muszą spędzić jeszcze więcej czasu na rozplątywaniu.",
-        "4": "…Bxc4 wygrywa gońca. Pion nigdy nie był naprawdę luźny: był przynętą na długiej diagonali. Tak otwarta słowiańska karze tych, którzy najpierw biją, a potem liczą.",
-        "5": "Ofiara jest tymczasowa. …Bxe4, …Nxe4 i …Qxd4 rozbierają centrum; jeśli białe nieostrożnie odbiją skoczka, …Qxe4+ odzyska go z szachem. Celem jest zniszczenie i aktywność, nie darmowa figura.",
-        "6": "Słowiańska jest obroną kontratakującą. Gdy białe spędzają ruchy na Qb3, a4 lub szerokie centrum pionów, zapytaj, co stało się luźne: b2, skoczek c3, pole c4 albo król w centrum.",
-        "8": "…Na5! to aktywna odpowiedź: uderz w hetmana, zanim b7 stanie się prawdziwym problemem. Wczesny kontratak to sposób, w jaki słowiańska karze wypady hetmana."
+        "2": "…Ba6! broni c4 wzdłuż wielkiej diagonali. Teraz Bxc4 po prostu traci gońca po …Bxc4, więc białe muszą spędzić jeszcze więcej czasu na rozplątywaniu.",
+        "3": "…Bxc4 wygrywa gońca. Pion był przynętą na długiej przekątnej. Tak Otwarta Słowiańska karze tych, którzy biorą najpierw, a liczą potem.",
+        "4": "Poświęcenie jest tymczasowe: …Bxe4, …Cxe4 i …Dxd4 rozbierają centrum e4; niedbałe odbicie spotyka …Dxe4+. Zniszczenie i aktywność, nie darmowa figura.",
+        "5": "…Na5! to aktywna odpowiedź: uderz w hetmana, zanim b7 stanie się prawdziwym problemem. Wczesny kontratak to sposób, w jaki słowiańska karze wypady hetmana."
       },
-      "options": {
-        "6": [
-          "Każde zdobycie przestrzeni lub materiału kosztuje czas i zostawia luźne pole",
-          "Hb3 i a4 celują głównie w b7, więc czarne powinny go biernie bronić",
-          "Dodatkowa przestrzeń białych zawsze przeważa nad tempami straconymi na jej zdobycie"
-        ]
-      },
-      "notes": {
-        "7": {
-          "1": "Najpierw zajmij centrum; każda decyzja w słowiańskiej zaczyna się tutaj.",
-          "3": "Broń d5 bez blokowania jasnego gońca.",
-          "5": "Odbij pionem i zachowaj centralne oparcie.",
-          "7": "Rozwijaj się w stronę centrum; symetria nie oznacza pasywności.",
-          "9": "Dodaj nacisk na d4, kończąc rozwój skrzydła hetmańskiego.",
-          "11": "Goniec nadal wychodzi przed …e6."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Białe zajmują centrum i otwierają czarnopolowego gońca — solidnie, lecz wolno atakują; twoje …d5 stawia im czoło.",
-          "2": "Białe atakują d5 gambitem hetmańskim — ale sam pion c staje się celem; twoje …c6 broni d5, nie blokując gońca.",
-          "4": "Białe wymieniają, dążąc do cichego symetrycznego ścisku — zwalnia to całe napięcie centralne; twoje …cxd5 utrzymuje przyczółek.",
-          "6": "Białe rozwijają się, lekko naciskając d5 — symetria wymaga aktywności, nie kopiowania; twój …Sf6 rozwija się ku centrum.",
-          "8": "Białe stawiają gońca aktywnie poza łańcuchem — powolna presja; twój …Sc6 napiera na d4 i kończy rozwój strony hetmańskiej.",
-          "10": "Białe cicho się umacniają — bez zębów; twój …Gf5 wciąż umyka, zanim …e6 go zamknie.",
-          "12": "Białe atakują miękkie b7, wchodząc na teren łowów skoczka c6 — twój …Sa5 skacze na hetmana, zanim presja się zacznie."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "slav-setup": {
       "title": "Zbuduj słowiańską od pierwszego ruchu",
       "intro": "Zbudujesz obronę słowiańską własnymi rękami: najpierw z prowadzeniem, potem z pamięci, a następnie przeciw pięciu białym układom, które naprawdę spotykasz.",
       "steps": [
-        "To jest struktura słowiańska: d5 bronione przez c6, jasny goniec na zewnątrz, bicie na c4 we właściwym momencie, figury rozwinięte i król bezpieczny. Teraz zbuduj ją sam.",
+        "Ustawienie słowiańskie: d5 strzeżony przez c6, goniec poza łańcuchem, król bezpieczny.",
         "Przeciw głównej linii z Nc3 podążaj za strzałkami i zbuduj otwartą słowiańską.",
         "Teraz odbuduj główną otwartą słowiańską z pamięci.",
-        "Dlaczego …Bf5 pojawia się przed …e6 w słowiańskiej?",
         "Białe wybierają spokojne e3. Podążaj za strzałkami: goniec na zewnątrz, mur, aktywny rozwój.",
         "Struktura przeciw spokojnemu e3 z pamięci.",
         "Białe wcześnie wymieniają. Z pamięci: symetria, ale nigdy pasywność.",
         "Białe próbują Qc2. Z pamięci: spraw, by hetman tracił czas, potem rozwijaj się aktywnie.",
         "Białe odkładają c4. Z pamięci: uwolnij goniec, a potem odpowiedz na c4 przez …c6.",
-        "Zbudowałeś słowiańską na pięć sposobów. Stałe to …d5, ochroniarz c6 i goniec na zewnątrz przed …e6; umiejętnością jest wybrać, kiedy …dxc4 jest bronią timingu, a nie chciwością."
+        "Stałe: …d5, ochroniarz …c6, goniec poza łańcuchem przed …e6."
       ],
-      "why": {
-        "3": "Ta kolejność jest nagrodą słowiańskiej. Najpierw aktywnie rozwiń goniec, potem zagraj …e6; odwróć ją, a twój najlepszy lekki kawałek zostanie widzem."
-      },
-      "options": {
-        "3": [
-          "Bo …e6 uwięziłoby goniec za własnymi pionami",
-          "Ponieważ najpierw …Gf5 jest potrzebne, by powstrzymać pomysł Hb3 białych",
-          "Ponieważ …Gf5 kontroluje e4 i to samo w sobie rozstrzyga walkę o centrum"
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "1": "Najpierw zajmij centrum; każda decyzja w słowiańskiej zaczyna się tutaj.",
@@ -199,6 +92,15 @@
           "13": "Zwiąż skoczka i dokończ rozwój z naciskiem, bez chciwości.",
           "15": "Zrób roszadę: król jest bezpieczny, a większość na skrzydle hetmańskim stanie się późniejszym planem."
         },
+        "3": {
+          "1": "Najpierw zajmij centrum; każda decyzja w słowiańskiej zaczyna się tutaj.",
+          "3": "Broń d5 bez blokowania jasnego gońca.",
+          "5": "Rozwiń skoczka i utrzymaj elastyczne napięcie centralne.",
+          "7": "Wykorzystaj spokojne e3 białych, by najpierw wyprowadzić goniec.",
+          "9": "Teraz zamknij mur; goniec jest już na zewnątrz.",
+          "11": "Rozwiń goniec aktywnie, w stronę centrum, zamiast chować go na e7.",
+          "13": "Zrób roszadę, potem wybierz …Nbd7 i centralny przełom."
+        },
         "4": {
           "1": "Najpierw zajmij centrum; każda decyzja w słowiańskiej zaczyna się tutaj.",
           "3": "Broń d5 bez blokowania jasnego gońca.",
@@ -211,22 +113,13 @@
         "5": {
           "1": "Najpierw zajmij centrum; każda decyzja w słowiańskiej zaczyna się tutaj.",
           "3": "Broń d5 bez blokowania jasnego gońca.",
-          "5": "Rozwiń skoczka i utrzymaj elastyczne napięcie centralne.",
-          "7": "Wykorzystaj spokojne e3 białych, by najpierw wyprowadzić goniec.",
-          "9": "Teraz zamknij mur; goniec jest już na zewnątrz.",
-          "11": "Rozwiń goniec aktywnie, w stronę centrum, zamiast chować go na e7.",
-          "13": "Zrób roszadę, potem wybierz …Nbd7 i centralny przełom."
-        },
-        "6": {
-          "1": "Najpierw zajmij centrum; każda decyzja w słowiańskiej zaczyna się tutaj.",
-          "3": "Broń d5 bez blokowania jasnego gońca.",
           "5": "Odbij pionem i zachowaj centralne oparcie.",
           "7": "Rozwijaj się w stronę centrum; symetria nie oznacza pasywności.",
           "9": "Dodaj nacisk na d4, kończąc rozwój skrzydła hetmańskiego.",
           "11": "Goniec nadal wychodzi przed …e6.",
           "13": "Dopiero teraz zamknij mur i przygotuj …Bd6 albo …Qb6."
         },
-        "7": {
+        "6": {
           "1": "Najpierw zajmij centrum; każda decyzja w słowiańskiej zaczyna się tutaj.",
           "3": "Broń d5 bez blokowania jasnego gońca.",
           "5": "Rozwiń skoczka i utrzymaj elastyczne napięcie centralne.",
@@ -236,7 +129,7 @@
           "13": "Wybierz bezpieczeństwo: hetman na c4 czyni …Bb4 mniej użytecznym.",
           "15": "Zrób roszadę i później użyj linii c do kontrgry."
         },
-        "8": {
+        "7": {
           "1": "Najpierw zajmij centrum; każda decyzja w słowiańskiej zaczyna się tutaj.",
           "3": "Rozwiń skoczka, gdy białe odkładają c4.",
           "5": "Spokojne e3 znowu daje czas na uwolnienie gońca.",
@@ -267,6 +160,15 @@
           "12": "Białe odzyskują piona z rozwiniętym gońcem — ale b4 i linia c zachęcają do kontrgry; twoje …Gb4 wiąże z presją.",
           "14": "Białe roszują, zwarte i bezpieczne — bez konkretnej groźby; twoje …O-O je naśladuje, a większość hetmańska to twój późniejszy plan."
         },
+        "3": {
+          "0": "Białe zajmują centrum i otwierają czarnopolowego gońca — solidnie, lecz wolno atakują; twoje …d5 stawia im czoło.",
+          "2": "Białe atakują d5 gambitem hetmańskim — ale sam pion c staje się celem; twoje …c6 broni d5, nie blokując gońca.",
+          "4": "Białe rozwijają się i kontrolują e5 — spokojnie, nic nie zagraża; twój …Sf6 rozwija się i utrzymuje elastyczne napięcie centralne.",
+          "6": "Białe wybierają cichy mur zamiast presji na d5 — wolno; twój …Gf5 najpierw wyprowadza gońca na zewnątrz.",
+          "8": "Białe rozwijają się ku centrum — jeszcze bez groźby dla d5; twoje …e6 zamyka mur, a goniec już jest na zewnątrz.",
+          "10": "Białe skromnie się rozwijają, szykując roszadę — pasywnie; twój …Gd6 stawia gońca aktywnie, twarzą do centrum.",
+          "12": "Białe roszują ku powolnej grze manewrowej — nic nie wymuszają; twoje …O-O też roszuje, potem …Sbd7 i centralne przebicie."
+        },
         "4": {
           "0": "Białe zajmują centrum i otwierają czarnopolowego gońca — solidnie, lecz wolno atakują; twoje …d5 stawia im czoło.",
           "2": "Białe atakują d5 gambitem hetmańskim — ale sam pion c staje się celem; twoje …c6 broni d5, nie blokując gońca.",
@@ -279,22 +181,13 @@
         "5": {
           "0": "Białe zajmują centrum i otwierają czarnopolowego gońca — solidnie, lecz wolno atakują; twoje …d5 stawia im czoło.",
           "2": "Białe atakują d5 gambitem hetmańskim — ale sam pion c staje się celem; twoje …c6 broni d5, nie blokując gońca.",
-          "4": "Białe rozwijają się i kontrolują e5 — spokojnie, nic nie zagraża; twój …Sf6 rozwija się i utrzymuje elastyczne napięcie centralne.",
-          "6": "Białe wybierają cichy mur zamiast presji na d5 — wolno; twój …Gf5 najpierw wyprowadza gońca na zewnątrz.",
-          "8": "Białe rozwijają się ku centrum — jeszcze bez groźby dla d5; twoje …e6 zamyka mur, a goniec już jest na zewnątrz.",
-          "10": "Białe skromnie się rozwijają, szykując roszadę — pasywnie; twój …Gd6 stawia gońca aktywnie, twarzą do centrum.",
-          "12": "Białe roszują ku powolnej grze manewrowej — nic nie wymuszają; twoje …O-O też roszuje, potem …Sbd7 i centralne przebicie."
-        },
-        "6": {
-          "0": "Białe zajmują centrum i otwierają czarnopolowego gońca — solidnie, lecz wolno atakują; twoje …d5 stawia im czoło.",
-          "2": "Białe atakują d5 gambitem hetmańskim — ale sam pion c staje się celem; twoje …c6 broni d5, nie blokując gońca.",
           "4": "Białe wymieniają, dążąc do cichego symetrycznego ścisku — zwalnia to całe napięcie centralne; twoje …cxd5 utrzymuje przyczółek.",
           "6": "Białe rozwijają się, lekko naciskając d5 — symetria wymaga aktywności, nie kopiowania; twój …Sf6 rozwija się ku centrum.",
           "8": "Białe stawiają gońca aktywnie poza łańcuchem — powolna presja; twój …Sc6 napiera na d4 i kończy rozwój strony hetmańskiej.",
           "10": "Białe cicho się umacniają — bez zębów; twój …Gf5 wciąż umyka, zanim …e6 go zamknie.",
           "12": "Białe rozwijają ostatniego skoczka, kontrolując e5 — wciąż bez groźby; twoje …e6 zamyka mur i szykuje …Gd6 lub …Hb6."
         },
-        "7": {
+        "6": {
           "0": "Białe zajmują centrum i otwierają czarnopolowego gońca — solidnie, lecz wolno atakują; twoje …d5 stawia im czoło.",
           "2": "Białe atakują d5 gambitem hetmańskim — ale sam pion c staje się celem; twoje …c6 broni d5, nie blokując gońca.",
           "4": "Białe rozwijają się i kontrolują e5 — spokojnie, nic nie zagraża; twój …Sf6 rozwija się i utrzymuje elastyczne napięcie centralne.",
@@ -304,7 +197,7 @@
           "12": "Białe wreszcie się rozwijają i naciskają d5 — bez realnej groźby; twój …Ge7 wybiera bezpieczeństwo, bo hetman czyni …Gb4 bezcelowym.",
           "14": "Białe spokojnie kończą rozwój — nic nie wymuszają; twoje …O-O roszuje i celuje w linię c dla kontrgry."
         },
-        "8": {
+        "7": {
           "0": "Białe zajmują centrum i otwierają czarnopolowego gońca — solidnie, lecz wolno atakują; twoje …d5 stawia im czoło.",
           "2": "Białe rozwijają się elastycznie, odkładając c4 — mniej bezpośredniej presji; twój …Sf6 rozwija się i czeka, aż białe się zdeklarują.",
           "4": "Białe wybierają cichy mur zamiast presji na d5 — wolno; twój …Gf5 najpierw wyprowadza gońca na zewnątrz.",

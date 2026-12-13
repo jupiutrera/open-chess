@@ -1,350 +1,148 @@
 {
- "lessons": {
-  "middlegame-imbalances-read": {
-   "title": "Leggi gli squilibri, poi pianifica",
-   "intro": "Uno squilibrio è qualsiasi differenza reale tra le due posizioni: pezzi minori, pedoni, spazio, colonne, case, materiale, sviluppo, sicurezza del re. Prima fai la lista: il piano nasce da lì, non dal tuo umore.",
-   "steps": [
-    "Fai la lista. Bianco: più spazio, un pedone passato protetto in d5, nessun controgioco nero. Nero: vuole piazzare il cavallo in d6, la casa ideale di blocco. E l’alfiere f8 è chiuso dai propri pedoni. Tre squilibri, un piano: lottare per d6 e f5.",
-    "Muove il Bianco. Trova la mossa di cavallo che serve il piano della lista.",
-    "I pedoni indicano la strada. La catena bianca d5-e4 punta a e5: è la rottura del Bianco. La catena nera d6-c5 punta all’ala di donna, quindi il Nero vuole …b5 — ma a4 l’ha impedito, restano solo …e6 o …f5. Conosci le rotture di entrambi prima di muovere.",
-    "Qual è il motivo principale per cui a2-a4 è stato utile al Bianco?",
-    "Muove il Bianco. Lista: vantaggio di sviluppo, buco in e6, un pedone da recuperare. Una mossa naturale serve tutte e tre.",
-    "Muove il Bianco. Il Nero ha pedoni deboli in b6 e d6. Quale salto di cavallo li mantiene come bersagli?",
-    "Muove il Nero. In una frase, di cosa tratta questa posizione?"
-   ],
-   "why": {
-    "1": "Ng3 punta a f5, avamposto permanente che nessun pedone nero potrà attaccare. Da f5 il cavallo controlla d6: il bloccatore che arriverà lì potrà essere cambiato, e resterà il cavallo bianco contro l’alfiere imprigionato. Spingere prima i pedoni (g4) crea solo buchi.",
-    "3": "I pedoni neri (c5, d6) puntano all’ala di donna, quindi …b5 è la migliore fonte di gioco del Nero. a4 la elimina sul nascere. È profilassi guidata dalla struttura: togli il piano che i pedoni chiedevano.",
-    "4": "Bxc4 recupera il pedone, sviluppa, prepara l’arrocco e mira dritto a e6, indebolita da …f6. In partita il Bianco giocò il complicato 7.d5?, e dopo 7…Bxd5 8.Nxd5 Qxd5 gran parte del vantaggio era sparita. Quando tutti gli squilibri concordano, gioca semplice.",
-    "5": "Nf5 attacca subito d6 e mira anche a h6 e al re nero. Il tentante Nd5? Nxd5 cxd5 dà un pedone bianco in d5 che protegge d6: copriresti il tuo stesso bersaglio. In partita Nf5 vinse presto il pedone d6.",
-    "6": "Il Bianco ha più spazio centrale ed è pronto a f2-f4 per prenderne ancora. L’unica risposta nera sono rotture contro il centro (…b5, …e6, a volte …f5). Aspettare lascia crescere il centro fino a schiacciare; in partita il Nero fu troppo lento."
-   },
-   "options": {
-    "3": [
-     "Toglie al Nero la sua rottura naturale …b5 sull’ala di donna",
-     "Prepara un rapido attacco a4-a5 di pedoni contro il re",
-     "Apre subito la colonna a per la torre in a1"
-    ],
-    "6": [
-     "Il Nero deve minare il grande centro con …b5 o …e6 prima di f2-f4",
-     "Il Nero deve restare indietro e aspettare che il Bianco esageri",
-     "Il Nero deve aprire la colonna h con …h5-h4 contro il re"
-    ]
-   }
-  },
-  "middlegame-imbalances-knights": {
-   "title": "Cavalli: avamposti, percorsi, ritirate",
-   "intro": "Un cavallo vale quanto la sua casa. Vuole un avamposto che nessun pedone avversario possa attaccare, e farà volentieri marcia indietro per arrivarci. Chiediti: dove deve stare questo cavallo, e come ci arriva?",
-   "steps": [
-    "I pedoni neri in c6 ed e5 hanno lasciato buchi in b6 e d6 — case che nessun pedone nero potrà mai più difendere. Un cavallo in c4 le raggiungerebbe entrambe. Il percorso è Nf3-d2-c4. I buchi sono case per cavalli.",
-    "Muove il Nero. f4 è difeso da due torri. Quale mossa di cavallo scaccia uno dei difensori?",
-    "Muove il Nero. Il cavallo è arrivato e la torre ha lasciato d4. Incassa.",
-    "Muove il Bianco. La torre nera in d7 è indifesa. Trova il sorprendente salto di cavallo.",
-    "Muove il Bianco. Il cavallo nero in f8 vuole andare in e6 e poi in d4 o f4. Togligli il sogno con una mossa di pedone.",
-    "Dopo d5 il cavallo f8 è prigioniero: e6 è coperta, d7 è la sua casa migliore e si limita a difendere. Dominare un cavallo è questione di case: togligli gli avamposti e vale poco più di un pedone.",
-    "Muove il Nero. L’avanzata d4-d5 ha ceduto il controllo di c5 — e con esso b3 e d3. Metti un cavallo al lavoro.",
-    "Il Nero ha un pedone in meno. Perché …b5-b4 è la mossa tematica qui?",
-    "Fischer giocò 18.Nb1!, ritirando il cavallo di d2. Cosa cerca?"
-   ],
-   "why": {
-    "1": "Nb8! va verso c6, da dove attacca la torre in d4. Appena quella torre deve muoversi, f4 cade. Spingere prima con …e5 o …g5 non ottiene nulla: il Bianco prende semplicemente il pedone. Una ritirata può essere la mossa più aggressiva sulla scacchiera.",
-    "2": "Rxf4 vince un pedone pulito: dopo Rxf4 Rxf4 la colonna f è del Nero e il cavallo può saltare in d4. Radjabov convertì il pedone in più. Il piano era semplice: premere un bersaglio, poi eliminarne il difensore.",
-    "3": "Nc8! attacca l’alfiere e7 mentre la torre bianca mira alla torre indifesa in d7. Dopo 24…Rxd1 25.Nxe7+ Kf7 26.Rxd1 Kxe7 il Bianco domina la colonna d e ha il finale migliore. Il naturale Nf5? fallisce per …Bxf5. I cavalli vanno di rado in ottava traversa — a meno che un pezzo indifeso li inviti.",
-    "4": "d5 chiude il centro, guadagna spazio e toglie e6 al cavallo: ora non ha nessuna buona casa. Un centro chiuso rende anche sicuro l’attacco h2-h4-h5. Iniziare con h4 permette …Ne6 e il salto in d4.",
-    "6": "Nb3 si posa su un buco che nessun pedone bianco può attaccare e attacca l’alfiere c1. L’altro cavallo può seguire via d7-c5 verso d3. Guadagnare spazio lascia sempre case alle spalle; i cavalli di Petrosian se ne nutrirono.",
-    "7": "I cavalli bianchi sono splendidi in d4 ed e4 — e questo conta più del pedone. …b4 attacca il pedone c3 che sostiene d4. Strategia anticavallo: togli l’appoggio del pedone e l’avamposto non è più permanente.",
-    "8": "d5 è un buco enorme (nessun pedone nero di c o e può coprirlo) e anche b5 è debole. Da c3 il cavallo raggiunge entrambi. Fischer poi saltò in b5, cambiò i cavalli e i suoi due alfieri dominarono. Arretrare va bene quando la casa d’arrivo è migliore."
-   },
-   "options": {
-    "7": [
-     "Mina c3, così il cavallo d4 perde il suo appoggio permanente",
-     "Vince per forza il pedone b3 in un paio di mosse",
-     "Apre la colonna b perché le torri attacchino il re bianco"
-    ],
-    "8": [
-     "La casa c3, da dove punta ai buchi b5 e d5",
-     "La casa a3, per difendere per sempre il pedone b2",
-     "Liberare d2 perché la donna si unisca a un attacco al re"
-    ]
-   }
-  },
-  "middlegame-imbalances-bishops": {
-   "title": "Alfieri: attivi, cattivi, di colore opposto",
-   "intro": "Un alfiere si giudica dalle sue diagonali. I pedoni del suo stesso colore lo riducono a un “pedone alto”; le linee aperte lo trasformano in un missile. Gli alfieri raramente si svegliano da soli: devi aprirgli la strada.",
-   "steps": [
-    "L’alfiere nero b7 guarda i propri pedoni c6 e d5: un pedone alto. Anche l’alfiere bianco g2 urta il muro in d5. Stesso problema, ma il Bianco può risolverlo: una rottura che apre la lunga diagonale al suo alfiere e non a quello nero.",
-    "Muove il Bianco. Risveglia l’alfiere g2.",
-    "Alfieri di colore opposto: il Nero ha un pedone in più, ma il punto vero è che il suo alfiere di case scure può attaccare ciò che l’alfiere di case chiare bianco non potrà mai difendere. Con donne e torri, gli alfieri opposti favoriscono l’attaccante. La casa bersaglio del Nero: d4, puntando a f2.",
-    "Muove il Nero. Metti l’alfiere sulla sua casa migliore.",
-    "Muove il Nero. Il Bianco ha appena giocato Bg4?. Il pedone f2 è sotto lo sguardo dell’alfiere da dieci mosse.",
-    "Muove il Nero. La donna bianca attacca l’alfiere in f2. Concludi l’attacco.",
-    "Ivanchuk ha due torri contro donna e pedone e ha giocato 21.Be3!. Qual è l’idea principale?",
-    "Aronian ha giocato 17.g4!. I pedoni neri sono in e6, f7, g6 e h7. Perché g4?"
-   ],
-   "why": {
-    "1": "e4! Dopo …dxe4 Nxe4 Nxe4 Bxe4 l’alfiere g2 è libero, la colonna d si apre per la torre d1 e il buco in d6 diventa raggiungibile. 21…d4? è peggio: 22.Ne2 e il pedone d tagliato fuori cade. Anche Bf4 prima va bene, ma il vero compito è l’alfiere morto in g2, non quello attivo.",
-    "3": "Bd4 blocca la colonna d contro le torri bianche e mira a f2. Il pedone extra in c5 tiene l’alfiere al sicuro lì; l’alfiere bianco non potrà mai contrastarlo. Ora il Nero può rafforzarsi con calma (…b6, …h5) mentre il Bianco non ha nulla da attaccare.",
-    "4": "Bxf2 prende il pedone e denuda il re. L’alfiere di case chiare non può aiutare sulle case scure, e donna e torre nere entrano in azione. La lunga pressione da d4 era la preparazione; la cattura è il premio.",
-    "5": "Rd2! attacca la donna. Se 32.Qxd2, allora …Qc6+ 33.Qd5 Qxd5+ 34.Bf3 Qxf3 è matto — la lunga diagonale chiara ora è aperta. Alfieri opposti più pezzi pesanti: l’attaccante gioca di fatto con un pezzo in più.",
-    "6": "L’alfiere a8 e la donna nera sognano la lunga diagonale verso g2, e …e4-e3 la aprirebbe. Be3 pianta un pezzo davanti al pedone. Prima uccidi la diagonale dell’alfiere avversario; le torri prenderanno il sopravvento dopo.",
-    "7": "L’alfiere bianco è di case chiare e i pedoni neri dell’arrocco sono su case chiare. g4 impedisce a …f5 e …h5 di cambiarlo, così quei pedoni restano bersagli per sempre. Fissare i pedoni avversari sul colore del tuo alfiere rende un buon alfiere ancora migliore."
-   },
-   "options": {
-    "6": [
-     "Fermare …e3, che aprirebbe la lunga diagonale all’alfiere a8",
-     "Cambiare gli alfieri in d4 e raggiungere presto un finale di torri facile",
-     "Preparare subito Bxc5, vincendo un pedone sull’ala di donna"
-    ],
-    "7": [
-     "Fissare i pedoni neri sulle case chiare come bersagli",
-     "Iniziare l’attacco di matto al re nero con g5 e h4-h5",
-     "Fare spazio al re in g3 prima del finale di torri"
-    ]
-   }
-  },
-  "middlegame-imbalances-bishop-knight": {
-   "title": "Alfiere contro cavallo",
-   "intro": "Sono pedoni e case a decidere quale pezzo minore è migliore. Le linee aperte favoriscono gli alfieri; i pedoni fissi e gli avamposti permanenti favoriscono i cavalli. L’abilità è guidare i cambi per conservare il pezzo migliore.",
-   "steps": [
-    "Il Bianco ha la coppia degli alfieri in posizione aperta — normalmente un vantaggio. L’antidoto è semplice: cambiarne uno. Qui …Nfd5 seguito da …Bf4 propone il cambio degli alfieri di case scure, e il vantaggio bianco sparisce. La partita fu pattata proprio qui.",
-    "Muove il Bianco. Gioca per ottenere un grande cavallo contro un alfiere povero.",
-    "Muove il Bianco. Proponi il cambio che lascia cavallo contro alfiere cattivo.",
-    "Muove il Bianco. I cavalli neri sono gli unici guardiani di d5. Eliminali.",
-    "Muove il Bianco. Vinci la lotta per e4 — e conserva il pezzo minore migliore.",
-    "Muove il Nero. Il Bianco ti ha appena dato la coppia degli alfieri ma ha chiuso il centro con e4. Aprilo prima che il Bianco arrocchi.",
-    "Carlsen ha giocato 18.Nc7!?, cambiando il suo buon cavallo con il brutto alfiere e6. Perché?"
-   ],
-   "why": {
-    "1": "Bxc5! dxc5 elimina il miglior pezzo minore nero e lascia i pedoni neri in c5 ed e5 — case scure, proprio dove vorrebbe lavorare l’alfiere di case scure rimasto. Il cavallo d5 ora domina le case chiare. Conservare l’alfiere (Rd2) lascia una bella vita al cavallo nero.",
-    "2": "L’alfiere e6 puntava a d5: …Bxd5 Bxd5 avrebbe lasciato alfieri di colore opposto e chances di patta. Ne3 scarta di lato e conserva il cavallo. Se …Bxb3 axb3, resta solo il cavallo (diretto a f5, d5 o c4) contro l’alfiere d8, chiuso dai propri pedoni c5 ed e5.",
-    "3": "Bg5 prepara Bxf6, eliminando un difensore di d5. L’alfiere di case scure bianco non potrà mai toccare d5, quindi cambiarlo con un guardiano di d5 non costa nulla. Il sogno: un cavallo bianco in d5 contro l’alfiere nero, con dietro il pedone arretrato d6.",
-    "4": "Bg5! Bxe4 Bxf6! elimina prima il cavallo; dopo …Qxf6 Nxe4 il cavallo bianco si installa in e4 per sempre (nessun pedone nero può toccarlo) contro l’alfiere g7, bloccato dal proprio pedone e5. La disattenta 16.Nxe4? Nxe4 17.fxe4 cambia il cavallo bianco, e quel sogno svanisce.",
-    "5": "…f5! apre la posizione mentre il re bianco è ancora al centro, e gli alfieri hanno improvvisamente diagonali. Staunton sperava in d3, f4 e un arrocco tranquillo — il Nero non glielo permise mai. Se consegni la coppia degli alfieri, assicurati che la posizione resti chiusa.",
-    "6": "Un alfiere cattivo può comunque essere utile. L’alfiere e6 era passivo, ma teneva insieme d5 e f5. Quando sparisce, re e cavallo devono occuparsi di quei compiti, mentre torre e alfiere bianchi premono i pedoni deboli."
-   },
-   "options": {
-    "6": [
-     "Il brutto alfiere difendeva bene d5 e f5",
-     "Il cavallo in b5 era intrappolato e andava incassato",
-     "Vince per forza il pedone d5 dopo la ripresa"
-    ]
-   }
-  },
-  "middlegame-imbalances-pawns": {
-   "title": "Struttura pedonale: crea bersagli, non buchi",
-   "intro": "I pedoni non possono tornare indietro. Ogni spinta cede case per sempre, e ogni debolezza fissa è un bersaglio futuro. Prima leggi lo scheletro pedonale: ti dice cosa attaccare, cosa conservare e quale leva cambia la posizione.",
-   "steps": [
-    "Ogni mossa di pedone è permanente. Se il Bianco gioca c3-c4 qui, il pedone non controlla più d4 — e poiché il pedone e bianco è sparito, nessun pedone bianco lo farà mai più. I cavalli neri ottengono una casa gratis. Non creare mai un buco per una minaccia di una mossa.",
-    "Muove il Nero. I pedoni c raddoppiati del Bianco sono deboli. Comincia a mangiarli.",
-    "Un pedone arretrato su una colonna semiaperta è un prigioniero se non può avanzare. Il metodo: cambia i pezzi minori che danno controgioco, metti un pezzo davanti al pedone e poi ammassa donna e torri. Qui d4 è il prigioniero.",
-    "Muove il Nero. Prima elimina il difensore, poi congela il pedone arretrato.",
-    "Muove il Nero. L’ala di donna bianca sembra sana. Danneggiala in modo permanente.",
-    "Muove il Nero. La spinta g4 del Bianco vuole la casa e4. Rifiuta il dono e crea un buco tutto tuo.",
-    "Perché il Nero è felice di offrire il pedone e con …e4?"
-   ],
-   "why": {
-    "1": "Qa5 attacca a3 e c3 insieme, mentre il cavallo e5 preme già su c4. Il Bianco non può coprire tutto e perderà materiale. La meccanica …Rfd8 centralizza, ma lascia il Bianco arroccare e incollare le debolezze.",
-    "3": "Bxe4 elimina un pezzo minore che poteva difendere o creare controgioco; dopo Qxe4, …Rd5 blocca d4 per sempre. La immediata …Rd5 è l’errore invitante: il Bianco conserva l’alfiere utile e il pedone arretrato ha ancora un guardiano.",
-    "4": "Bxc3! cede apposta l’alfiere in fianchetto: dopo bxc3 il Bianco ha pedoni c raddoppiati e isolati, e le colonne a e c non sono più sicure. …Ra4 li fissa poi come bersagli. La naturale …Rc8 sviluppa, ma non tocca la struttura bianca.",
-    "5": "…e4! offre un pedone per cambiare la struttura. Dopo fxe4 il Nero gioca …f4, possiede l’avamposto e5 e attacca l’arrocco esposto; il pedone bianco in più blocca persino i propri pezzi. …fxg4 è ciò che il Bianco vuole: il cavallo atterra in e4.",
-    "6": "La struttura riguarda il futuro, non la prossima cattura. Il sacrificio di pedone apre la colonna f, rende e5 una casa permanente per il cavallo e lascia il pedone centrale bianco in più intralciare alfiere e cavallo."
-   },
-   "options": {
-    "6": [
-     "Compra l’avamposto e5 e linee aperte; il pedone bianco in più si autoblocca",
-     "Riprende subito il pedone sacrificato e lascia il Bianco passivo",
-     "Costringe il Bianco ad accettare pedoni doppiati deboli sulla colonna e"
-    ]
-   }
-  },
-  "middlegame-imbalances-space": {
-   "title": "Spazio: conquistalo, poi combattilo",
-   "intro": "Lo spazio è libertà di movimento per i tuoi pezzi. Avere più spazio serve solo se limita i pezzi avversari o sostiene un piano; quando sei schiacciato, le rotture pedonali sono le uscite di emergenza.",
-   "steps": [
-    "I pedoni bianchi in a5, b4, c4, d4 ed e4 formano un muro di spazio. Gli alfieri e i cavalli neri hanno poche case, mentre il Bianco sposta i pezzi dietro il muro. Eppure il muro non è indistruttibile: il Nero deve colpirlo con …exd4 e …c5.",
-    "Muove il Bianco. Il Nero è flessibile ma schiacciato. Prendi altro spazio prima che …d5 pareggi.",
-    "Il lato con meno spazio dovrebbe cercare il contatto centrale. Ogni cambio di pedoni toglie una parte della morsa e apre linee ai pezzi schiacciati. Se il Nero aspetta qui, la catena c5-d4 detterà tutta la partita.",
-    "Muove il Nero. Spezza la catena di spazio prima che diventi permanente.",
-    "Muove il Bianco. L’unica vera leva del Nero è il pedone c. Bloccala.",
-    "Muove il Bianco. I pezzi neri si intralciano a vicenda. Rendi permanente l’ingorgo.",
-    "Muove il Nero dopo 21.c4. Perché il cambio centrale …exd4 ha lo spirito giusto?"
-   ],
-   "why": {
-    "1": "d5! guadagna spazio, fissa il pedone d6 e limita entrambi gli alfieri neri. La naturale Rad1 centralizza soltanto: dopo …d5 il Nero liquida il centro e il vantaggio di spazio sparisce. Karpov prima applicò la morsa, poi manovrò dietro di essa.",
-    "3": "…e5! contesta subito d4. Se il Bianco cattura, il Nero sviluppa con …exd4 e gioco attivo; se non lo fa, il fiero centro sparisce comunque. Una mossa calma come …Be7 lascia intatta la catena c5-d4 e il Nero perennemente schiacciato.",
-    "4": "c5! prende altro spazio sull’ala di donna e ferma …c5 prima ancora che inizi. I pezzi neri restano dietro il muro d6-e5 mentre il Bianco migliora i cavalli con calma. La tematica Nf1 è lenta: …c6 dà contatto e aria al Nero.",
-    "5": "e5! conquista spazio centrale e taglia fuori il cavallo h7 e l’alfiere h8. Poi il Bianco attacca sull’ala di re con f5. La semplice preparazione Rcf2 dà al Nero tempo di sbrogliarsi con …Nf6 o …Bd7-e8.",
-    "6": "Dopo …exd4 cxd4, la prosecuzione …c5 può liquidare tutto il centro. Il lato schiacciato non deve vincere subito un pedone; gli servono cambi, linee aperte e spazio per i pezzi."
-   },
-   "options": {
-    "6": [
-     "Liquida la massa pedonale bianca e dà case utili ai pezzi schiacciati",
-     "Vince subito il pedone d4 perché il Bianco non può riprendere",
-     "Tiene chiuso il centro così il Nero attacca sull’ala di donna"
-    ]
-   }
-  },
-  "middlegame-imbalances-files": {
-   "title": "Torri: colonne, case di ingresso e bersagli",
-   "intro": "Una torre senza colonna è solo una spettatrice. Ma una colonna aperta non è un premio di per sé: conta quando la torre può penetrare, pressare una debolezza o legare i pezzi nemici alla difesa.",
-   "steps": [
-    "Una colonna aperta è una strada; un bersaglio dà una destinazione alla strada. Il pedone arretrato d6 non può essere difeso da un pedone né avanzare in sicurezza. Il sogno del Bianco è triplicare i pezzi pesanti sulla colonna d, con la donna dietro le torri.",
-    "Muove il Bianco. Inizia la corretta costruzione dei pezzi pesanti contro d6.",
-    "Quando una colonna è tua, metti il pezzo più forte in fondo. La torre deve penetrare per prima perché costa meno; la donna sostiene da dietro e trasforma ogni mossa di torre in una minaccia. La penetrazione richiede comunque un bersaglio o una casa di ingresso.",
-    "Muove il Bianco. Sistema donna e torre per una vera invasione della colonna d.",
-    "Muove il Bianco. La colonna d è aperta e l’ultima traversa nera è tenera. Penetra.",
-    "Muove il Nero. Il Bianco vuole accumulare con calma contro d5. Rispondi con attività, non con difesa passiva.",
-    "Quando una colonna aperta diventa un vero vantaggio?"
-   ],
-   "why": {
-    "1": "Qd1! non è una ritirata: la donna lascia spazio alle torri e si metterà dietro di esse, dove sostiene l’invasione senza bloccarla. Tenere la donna in d5 sembra centrale, ma le torri non possono entrare nella colonna d dietro la propria donna.",
-    "3": "Qd1! mette la donna dietro la torre. Allora Rd7 o Rd8 diventa una vera invasione, non la visita di un solo pezzo. La apparentemente attiva Qe4 centralizza la donna, ma non punta a nessun bersaglio e lascia la colonna com’era.",
-    "4": "Rd8! invade l’ottava traversa, attacca l’alfiere in f8 e prepara il raddoppio con Rc8. Rc8 è la stessa idea. La più lenta Rd7 prende la settima, ma torre e alfiere neri possono cacciarla prima che il Bianco raddoppi.",
-    "5": "…Nc3! pianta il cavallo nel cuore della posizione bianca e crea controgioco prima che la pressione sulla colonna diventi fatale. La difensiva …Qd6 si limita a guardare d5; il Bianco migliora allora i pezzi pesanti con calma. Quando una colonna ti lega, l’interferenza attiva può contare più della copertura passiva.",
-    "6": "Una colonna è una strada, non la destinazione. Il controllo diventa vantaggio quando porta a penetrazione, a un bersaglio fisso o a paralisi. Altrimenti le torri guardano l’autostrada mentre il resto della posizione non decide nulla."
-   },
-   "options": {
-    "6": [
-     "Quando una torre può entrarvi e attaccare qualcosa che il difensore non copre",
-     "Ogni volta che nessun pedone la blocca, anche se tutte le case nemiche sono coperte",
-     "Quando puoi raddoppiare su di essa, anche se non esiste alcuna casa di ingresso"
-    ]
-   }
-  },
-  "middlegame-imbalances-material": {
-   "title": "Il materiale e il suo compenso",
-   "intro": "Il materiale è potente, ma è solo uno squilibrio. Vale la pena prendere un pedone o un pezzo quando l’attività avversaria può essere contenuta — e rifiutarlo quando la cattura dà nuova vita all’altro esercito.",
-   "steps": [
-    "Il materiale è lo squilibrio più rumoroso, ma non l’unico. Prima di prendere, chiediti cosa riceve l’avversario: sviluppo, linee aperte, attacco al re, struttura o iniziativa. Se quel compenso è vago e puoi consolidare, prendi il materiale.",
-    "Muove il Nero. I pedoni centrali bianchi sembrano impressionanti, ma il compenso è scarso. Mangia.",
-    "La disciplina inversa è altrettanto importante: non convertire un vantaggio posizionale in materiale se la cattura dona all’avversario linee aperte e attività. Confronta ciò che vinci con ciò che guadagnano i suoi pezzi. Un pedone non vale il risveglio di un esercito addormentato.",
-    "Muove il Bianco. Rxc6 è disponibile, ma alimenta il controgioco centrale del Nero. Mantieni la morsa.",
-    "Muove il Nero. Hai catturato in g2. Donna e alfiere bianchi mirano al tuo re. Dimostra che l’avidità era giustificata.",
-    "Muove il Nero. Hai un pedone in più, ma la donna bianca guarda d7. Non restituire il vantaggio.",
-    "Quando è giustificata una presa di materiale?"
-   ],
-   "why": {
-    "1": "Bxe5! elimina il pedone avanzato e lascia il Bianco senza abbastanza sviluppo o attacco in cambio. La prudente …Be6 conserva tutti i pedoni, ma lascia dettare il gioco al centro e ai cavalli bianchi. Un compenso non dimostrato non deve spaventarti davanti a materiale gratis.",
-    "3": "h5! continua a stringere l’ala di re e conserva ogni vantaggio posizionale. Rxc6 è la conversione invitante: il Bianco vince un pedone, ma il Nero ottiene …e5, torri attive e un centro da attaccare. Kalod valutò correttamente la passività nera più del pedone.",
-    "4": "Prima …Kb8 difende il pedone a7. Dopo Bf4+ Ka8 Bc7, il contrattacco …Rd5! colpisce la donna bianca e non lascia tempo per costruire il matto. Un’altra presa avida come …Qxh2 ignorerebbe completamente l’attacco; anche chi difende materiale in più deve calcolare.",
-    "5": "…Rd6! esce dalla linea della donna e toglie la giustificazione tattica della pressione bianca. La naturale …Rcd8 entra nelle idee di Qxd7 basate sull’ultima traversa. Quando sei in vantaggio, il primo compito non è altra avidità, ma eliminare i trucchi avversari.",
-    "6": "Materiale e compenso sono una transazione. Prendi quando il prezzo è solo disagio temporaneo; rifiuta quando l’acquisto paga sviluppo, linee aperte o attacco per l’avversario."
-   },
-   "options": {
-    "6": [
-     "Quando puoi neutralizzare l’attività avversaria e conservare il materiale in più",
-     "Quando il pedone è gratis; sviluppo e sicurezza del re non ripagano mai un pedone",
-     "Mai; anche un solo pedone vale più di qualsiasi fattore posizionale"
-    ]
-   }
-  },
-  "middlegame-imbalances-development": {
-   "title": "Sviluppo e iniziativa",
-   "intro": "Un vantaggio di sviluppo evapora quando l’avversario completa lo sviluppo. L’iniziativa è l’arte di spendere quel vantaggio temporaneo in mosse forzanti, linee aperte e problemi che il difensore non ha tempo di risolvere.",
-   "steps": [
-    "Un vantaggio di sviluppo è deperibile. Se l’avversario ha bisogno di due mosse per arroccare e collegare le torri, ogni mossa tranquilla che fai gli restituisce una di quelle mosse. L’iniziativa significa usare il vantaggio per forzare risposte prima che la posizione diventi statica.",
-    "Muove il Bianco. Il re nero è ancora al centro. Comincia subito a creare minacce concrete.",
-    "L’iniziativa non è solo una caccia al re. È il diritto di far porre domande alla posizione. Le rotture dinamiche di pedoni possono costare struttura o materiale, ma aprono linee prima che l’avversario si coordini. Valuta ciò che sarà vero tra due mosse, non solo adesso.",
-    "Muove il Nero. Il Bianco non ha ancora arroccato. Spendi un pedone se serve per far danzare i tuoi pezzi.",
-    "Muove il Nero. Il Bianco ha appena sfidato il tuo pedone avanzato c4 con b3. Mantieni viva l’iniziativa.",
-    "Muove il Nero. Hai un pedone in meno e il re bianco è ancora centrale. Apri la posizione prima che il Bianco consolidi.",
-    "Che cosa richiede un vantaggio di sviluppo?"
-   ],
-   "why": {
-    "1": "g4! attacca l’alfiere e crea problemi immediati mentre il Nero non è arroccato. Dopo …Bg6 il Bianco può saltare in c4 e costruire pressione prima di …Be7 e …O-O. Una tranquilla spinta come a4 regala al Nero esattamente il tempo necessario per completare lo sviluppo.",
-    "3": "…c4! offre il pedone perché a Bxc4 si può rispondere con …Qc7 e …Nc5: tutti i pezzi neri diventano attivi mentre il Bianco ha ancora bisogno di tempo per svilupparsi. Giocare prima …Qc7 è la versione prudente, ma concede al Bianco un tempo per organizzare il centro e arroccare.",
-    "4": "…b5! sostiene la punta avanzata c4, guadagna spazio sull’ala di donna e costringe il Bianco a risolvere problemi immediati prima di completare lo sviluppo. …cxb3 è la liberazione invitante: cambia il tuo pedone più avanzato e lascia il Bianco riprendere verso il centro.",
-    "5": "…Bxf3! elimina il cavallo che difende e5 e aiuta i preparativi dell’arrocco; dopo gxf3, …Ne7-f5 dà al Nero gioco attivo contro la danneggiata posizione del re bianco. La tranquilla …Be7 lascia consolidare con Nbd2, e il pedone in più diventa un vantaggio reale.",
-    "6": "Lo sviluppo è tempo. Il tempo non si può immagazzinare: se non lo converti in pressione, linee aperte o danno strutturale, l’avversario arrocca e il vantaggio sparisce."
-   },
-   "options": {
-    "6": [
-     "Aprire linee e creare minacce ora, prima che il difensore completi lo sviluppo",
-     "Completare prima lo sviluppo, poi usare il tempo extra per vincere un pedone",
-     "Cambiare pezzi verso un finale, dove il vantaggio di sviluppo dura più a lungo"
-    ]
-   }
-  },
-  "middlegame-imbalances-king-safety": {
-   "title": "Sicurezza del re: concreta, non automatica",
-   "intro": "La sicurezza del re non è uno slogan da lista. È un confronto concreto tra forza d’attacco e tempo di fuga: si può raggiungere il re, può scappare e che cosa succede se il centro si apre?",
-   "steps": [
-    "La sicurezza del re è concreta, non obbedienza agli slogan. I pedoni avanzati neri sembrano spaventosi, ma donna, torri e alfieri neri dormono. Chiediti quale re può davvero essere attaccato, non quale posizione sembra soltanto pericolosa.",
-    "Muove il Bianco. Porta il re fuori dal centro e collega le torri.",
-    "Un re non arroccato non è debole di per sé. Diventa un bersaglio quando il centro può aprirsi o un difensore chiave può essere inchiodato. Qui contano la colonna e e l’alfiere e7: se il Nero arrocca senza cura, l’alfiere può restare indifeso.",
-    "Muove il Bianco. Usa la colonna e per rendere scomoda l’evacuazione del re nero.",
-    "Muove il Bianco. Il re nero non è arroccato e il cavallo a5 è esposto. Rendi veloce la posizione.",
-    "Muove il Bianco. Il re nero è centrale e i suoi pezzi sono lenti. Colpisci prima di …O-O.",
-    "Quando un re centrale diventa un vero bersaglio?"
-   ],
-   "why": {
-    "1": "O-O-O! è sicuro perché la tempesta pedonale nera non ha pezzi dietro. Il re lascia il centro, la torre arriva in d1 e il re nero diventa il più vulnerabile. Be2 è naturale, ma lascia il re bianco esattamente dove un’esplosione centrale può colpirlo.",
-    "3": "Qe2! si allinea con l’alfiere e7. Se il Nero arrocca semplicemente, il re smette di difendere l’alfiere e il Bianco può prenderlo. Sviluppare con Bf4 è invitante, ma lascia risolvere ogni problema con …O-O. L’inchiodatura guadagna tempo e mantiene rilevante il re centrale.",
-    "4": "b4! attacca il cavallo a5 e prepara a4, aprendo l’ala di donna prima che il Nero possa giocare …Ne7 e …O-O. Anche Nb3 è forte, ma b4 è la versione più forzante. Una mossa calma come Re2 regala al Nero i due tempi necessari per evacuare il re.",
-    "5": "Nc6! colpisce e7 e sfrutta l’impossibilità del re di arroccare in sicurezza. Se …bxc6, il Bianco ha Qd8+! Bxd8 Rxd8+ con invasione centrale decisiva. Una ritirata come Nf3 conserva il pezzo, ma regala al Nero il tempo necessario per …O-O.",
-    "6": "Un re centrale è uno squilibrio dinamico. Conta quando colonne aperte, difensori lenti o un vantaggio di sviluppo possono creare minacce concrete prima che l’arrocco le risolva."
-   },
-   "options": {
-    "6": [
-     "Quando linee centrali e pezzi attivi possono raggiungerlo prima che scappi",
-     "Ogni volta che il re è al centro, anche se tutte le linee sono chiuse",
-     "Solo quando esiste già un matto forzato; altrimenti ignora il re"
-    ]
-   }
-  },
-  "middlegame-imbalances-statics": {
-   "title": "Statico contro dinamico",
-   "intro": "I vantaggi statici — struttura, case deboli, pezzi minori superiori — tendono a durare. Quelli dinamici — sviluppo, attività, attacco — evaporano. La battaglia strategica è spesso una lotta per decidere quale orologio corra più veloce.",
-   "steps": [
-    "Per prima cosa identifica chi possiede ogni tipo di vantaggio. Il Nero ha pressione duratura contro c4; il Bianco ha energia temporanea nel centro e sull’ala di re. Il lato statico vuole rallentare il gioco. Il lato dinamico vuole accelerarlo.",
-    "Muove il Nero. Il Bianco minaccia f5 e un’esplosione sull’ala di re. Proteggi la tua pressione a lungo termine fermando il piano dinamico.",
-    "Quando una debolezza strutturale è condannata, non regalarla. Vendila. Il pedone c4 del Bianco non può essere difeso, quindi avanza e compra spazio, tempo ed energia centrale in cambio di cicatrici strutturali. Il compenso dinamico è una decisione, non un incidente.",
-    "Muove il Bianco. Il pedone c4 è attaccato da entrambi i pezzi minori neri. Ottieni il miglior prezzo possibile.",
-    "Muove il Nero. Il Bianco vuole una lenta abrasione tecnica contro il pedone arretrato c6 — ma il suo re è ancora centrale.",
-    "Muove il Nero. Il Bianco vuole h5, un bersaglio fisso in h6 e una lenta abrasione tecnica. Scegli la soluzione dinamica.",
-    "Qual è la differenza essenziale tra vantaggi statici e dinamici?"
-   ],
-   "why": {
-    "1": "…f5! congela il pedone f bianco, blocca l’alfiere e3 e nega e4 ai pezzi minori bianchi. Il bersaglio statico c4 sarà ancora lì domani. …Qa4 è invitante perché attacca subito c4, ma f5 scatena torri, alfiere e cavallo bianchi proprio quando prendono vita.",
-    "3": "c5! accetta pedoni c raddoppiati o isolati solo perché la mossa guadagna spazio e dà al centro possibilità dinamiche. Qa4 è la difesa passiva che fallisce: il pedone cade comunque e il Bianco ha speso un tempo senza ottenere nulla. Se una debolezza deve morire, fai pagare il funerale all’avversario.",
-    "4": "…c5! trasforma il pedone arretrato in un soldato dinamico e colpisce d4 prima che il Bianco possa accumulare lentamente. …Be7 è la soluzione statica: solida, ma accetta la debolezza a lungo termine mentre il Bianco organizza Rc1 e pressione. Qui il re centrale esige velocità.",
-    "5": "…h5! ferma h4-h5, controlla g4 e prepara …c5. Il Bianco può spendere tempo per vincere il pedone con Nf4xh5, ma allora la rottura centrale e i pezzi attivi neri prendono il comando. …h6 è la risposta statica e fallisce contro h5, quando il pedone diventa esattamente il bersaglio voluto dal Bianco.",
-    "6": "Nessuna famiglia è moralmente migliore. I vantaggi statici danno tempo ma possono non diventare mai attivi; quelli dinamici esigono uso immediato. I giocatori forti chiedono quale tipo possiedono prima di scegliere un piano."
-   },
-   "options": {
-    "6": [
-     "I vantaggi statici durano; quelli dinamici devono essere convertiti prima di evaporare",
-     "I vantaggi statici vincono sempre perché le debolezze contano più dell’attività",
-     "I vantaggi dinamici vincono sempre perché l’iniziativa conta più della struttura"
-    ]
-   }
-  },
-  "middlegame-imbalances-targets": {
-   "title": "Bersagli e profilassi",
-   "intro": "Ogni squilibrio finisce con una domanda: che cosa attaccherò, e che cosa vuole l’avversario? I piani forti indicano un bersaglio davvero raggiungibile e prima spengono il miglior controgioco avversario.",
-   "steps": [
-    "Un vantaggio che non dà gioco è solo una promessa. La sana maggioranza bianca sull’ala di re non si muoverà per molto tempo, mentre gli alfieri neri aspettano …f5. Il consiglio di Silman: cambiare la struttura perché il Nero abbia un bersaglio che il Bianco possa raggiungere oggi.",
-    "Muove il Bianco. Prepara il cambio che lascia al Nero un pedone d6 da difendere.",
-    "La profilassi comincia chiedendosi che cosa vuole l’avversario. Il Nero sogna …d5, che trasformerebbe il pedone arretrato d6 in un centro mobile. Se il Bianco ferma prima quella rottura, d6 resta una debolezza statica per il resto della partita.",
-    "Muove il Bianco. Ferma …d5 e comincia a colpire d6 con una sola mossa.",
-    "Muove il Bianco. Il Nero ha un pedone d isolato. Cambia uno dei pezzi che lo rendono attivo.",
-    "Muove il Bianco. Il pedone isolato d5 è il bersaglio, ma l’alfiere c2 non lo colpisce ancora. Porta un altro pezzo.",
-    "Che cosa rende forte un piano?"
-   ],
-   "why": {
-    "1": "Rd1! prepara Bxd6: dopo …cxd6 i pedoni neri non sono più doppiati, ma d6 diventa un bersaglio arretrato su colonna aperta e c4 aggiungerà spazio. Il Bianco rinuncia a una maggioranza astratta per un piano concreto. Nc3 sviluppa normalmente e lascia al Nero libertà di giocare …f5.",
-    "3": "Ra2! punta a d2: la torre controlla la colonna d contro …d5 e si aggiunge alla pressione su d6. Leko proseguì con Re1-d1 e Qa3. Qa1 attacca subito a5, ma toglie pressione al centro e il Nero si libera con …d5.",
-    "4": "Nh4! forza il cambio degli alfieri campochiaro. Contro un pedone isolato, ogni cambio di pezzi minori toglie attività al suo proprietario e avvicina il pedone a una debolezza pura. Rc1 è utile, ma lascia al Nero l’attivo alfiere h5.",
-    "5": "Bb1! inizia il percorso a3 e Ba2, dove l’alfiere si unisce all’attacco su d5. Bb3 si scontra con …Nxb3, e b4 indebolisce la colonna c dopo …Na6. Una ritirata tranquilla può essere la mossa più aggressiva quando porta un pezzo sul bersaglio.",
-    "6": "Gli squilibri dicono dove guardare; un bersaglio dice che cosa fare. La profilassi tiene fisso quel bersaglio eliminando la rottura liberatoria avversaria prima di accumulare pezzi."
-   },
-   "options": {
-    "6": [
-     "Punta a un bersaglio raggiungibile e prima ferma l’idea migliore dell’avversario",
-     "Conserva ogni squilibrio favorevole, anche se nessuno dà gioco",
-     "Attacca dove si possono muovere rapidamente più pezzi"
-    ]
-   }
+  "lessons": {
+    "middlegame-imbalances-read": {
+      "title": "Leggi gli squilibri, poi pianifica",
+      "intro": "Uno squilibrio è qualsiasi differenza reale tra le due posizioni: pezzi minori, pedoni, spazio, colonne, case, materiale, sviluppo, sicurezza del re. Prima fai la lista: il piano nasce da lì, non dal tuo umore.",
+      "steps": [
+        "Elenca gli squilibri prima; il piano segue.",
+        "Mossa di cavallo al servizio della lista.",
+        "Cavallo piazzato in f5, che guarda d6."
+      ],
+      "why": {
+        "1": "Ng3 va verso f5, una casa che nessun pedone attacca; da f5 guarda d6, la casa del bloccante."
+      }
+    },
+    "middlegame-imbalances-knights": {
+      "title": "Cavalli: avamposti, percorsi, ritirate",
+      "intro": "Un cavallo vale quanto la sua casa. Vuole un avamposto che nessun pedone avversario possa attaccare, e farà volentieri marcia indietro per arrivarci. Chiediti: dove deve stare questo cavallo, e come ci arriva?",
+      "steps": [
+        "I buchi sono case dei cavalli: arretra inseguendo i difensori.",
+        "Arretra il cavallo: insegui il difensore.",
+        "Cavallo reindirizzato a c6, attaccando la torre."
+      ],
+      "why": {
+        "1": "Nb8 va verso c6, attaccando la torre d4 che difende f4. Quando la torre si muove, f4 cade."
+      }
+    },
+    "middlegame-imbalances-bishops": {
+      "title": "Alfieri: attivi, cattivi, di colore opposto",
+      "intro": "Un alfiere si giudica dalle sue diagonali. I pedoni del suo stesso colore lo riducono a un “pedone alto”; le linee aperte lo trasformano in un missile. Gli alfieri raramente si svegliano da soli: devi aprirgli la strada.",
+      "steps": [
+        "I tuoi pedoni bloccano l'alfiere: spezza la catena.",
+        "Sveglia l'alfiere g2: spezza il centro.",
+        "Centro aperto — diagonale dell'alfiere viva."
+      ],
+      "why": {
+        "1": "e4 scambia i pedoni centrali, aprendo l'alfiere g2 e la colonna d. Dopo dxe4 Nxe4, l'alfiere punta attraverso e4."
+      }
+    },
+    "middlegame-imbalances-bishop-knight": {
+      "title": "Alfiere contro cavallo",
+      "intro": "Sono pedoni e case a decidere quale pezzo minore è migliore. Le linee aperte favoriscono gli alfieri; i pedoni fissi e gli avamposti permanenti favoriscono i cavalli. L’abilità è guidare i cambi per conservare il pezzo migliore.",
+      "steps": [
+        "Scambia verso cavallo contro alfiere cattivo.",
+        "Scambia gli alfieri, tieni il cavallo migliore.",
+        "Alfiere cattivo chiuso dai propri pedoni."
+      ],
+      "why": {
+        "1": "Bxc5 rimuove il miglior alfiere nero; i pedoni finiscono in c5/e5 e bloccano l'altro. Il cavallo d5 ora domina."
+      }
+    },
+    "middlegame-imbalances-pawns": {
+      "title": "Struttura pedonale: crea bersagli, non buchi",
+      "intro": "I pedoni non possono tornare indietro. Ogni spinta cede case per sempre, e ogni debolezza fissa è un bersaglio futuro. Prima leggi lo scheletro pedonale: ti dice cosa attaccare, cosa conservare e quale leva cambia la posizione.",
+      "steps": [
+        "Struttura debole: attacca ogni pedone fissato.",
+        "Colpisci entrambi i pedoni deboli insieme.",
+        "Entrambe le debolezze sotto fuoco insieme."
+      ],
+      "why": {
+        "1": "Qa5 attacca a3 e c3; il cavallo e5 già preme c4. Il Bianco non può coprire tutto."
+      }
+    },
+    "middlegame-imbalances-space": {
+      "title": "Spazio: conquistalo, poi combattilo",
+      "intro": "Lo spazio è libertà di movimento per i tuoi pezzi. Avere più spazio serve solo se limita i pezzi avversari o sostiene un piano; quando sei schiacciato, le rotture pedonali sono le uscite di emergenza.",
+      "steps": [
+        "Più spazio: stringi, non liberarli.",
+        "Prendi spazio: stringi il centro ora.",
+        "Spazio stretto — i Neri restano compressi."
+      ],
+      "why": {
+        "1": "d5 guadagna spazio, fissa d6 e restringe entrambi gli alfieri. Aspettare permette ai Neri di liquidare la stretta."
+      }
+    },
+    "middlegame-imbalances-files": {
+      "title": "Torri: colonne, case di ingresso e bersagli",
+      "intro": "Una torre senza colonna è solo una spettatrice. Ma una colonna aperta non è un premio di per sé: conta quando la torre può penetrare, pressare una debolezza o legare i pezzi nemici alla difesa.",
+      "steps": [
+        "Colonna aperta richiede un bersaglio: donna dietro le torri.",
+        "Donna dietro le torri: accumula su d6.",
+        "Donna in coda dietro le torri sulla colonna d."
+      ],
+      "why": {
+        "1": "Qd1 fa spazio alle torri, la donna sostiene l'invasione da dietro. Donna in d5 blocca le proprie torri."
+      }
+    },
+    "middlegame-imbalances-material": {
+      "title": "Il materiale e il suo compenso",
+      "intro": "Il materiale è potente, ma è solo uno squilibrio. Vale la pena prendere un pedone o un pezzo quando l’attività avversaria può essere contenuta — e rifiutarlo quando la cattura dà nuova vita all’altro esercito.",
+      "steps": [
+        "Prendi il materiale se il compenso non è provato.",
+        "Compenso scarso: cattura, consolida.",
+        "Materiale preso — compenso non provato."
+      ],
+      "why": {
+        "1": "Bxe5 rimuove il pedone avanzato; al Bianco mancano sviluppo o attacco per ripagarlo. Prendi e consolida."
+      }
+    },
+    "middlegame-imbalances-development": {
+      "title": "Sviluppo e iniziativa",
+      "intro": "Un vantaggio di sviluppo evapora quando l’avversario completa lo sviluppo. L’iniziativa è l’arte di spendere quel vantaggio temporaneo in mosse forzanti, linee aperte e problemi che il difensore non ha tempo di risolvere.",
+      "steps": [
+        "Il vantaggio di sviluppo scade: minaccia ora.",
+        "Re al centro: attacca l'alfiere, minaccia ora.",
+        "Alfiere inseguito con re ancora al centro."
+      ],
+      "why": {
+        "1": "g4 colpisce l'alfiere h5 mentre il re non è arroccato; Bg6 permette pressione Nc4 prima dell'arrocco nero."
+      }
+    },
+    "middlegame-imbalances-king-safety": {
+      "title": "Sicurezza del re: concreta, non automatica",
+      "intro": "La sicurezza del re non è uno slogan da lista. È un confronto concreto tra forza d’attacco e tempo di fuga: si può raggiungere il re, può scappare e che cosa succede se il centro si apre?",
+      "steps": [
+        "Re al centro debole solo se le linee lo raggiungono.",
+        "Arrocca lungo: sicurezza concreta, non slogan.",
+        "Re sicuro, torre centrale — concreto, non slogan."
+      ],
+      "why": {
+        "1": "O-O-O è sicuro: la tempesta nera non ha pezzi dietro, la torre va in d1, l'energia si volta verso il re e8."
+      }
+    },
+    "middlegame-imbalances-statics": {
+      "title": "Statico contro dinamico",
+      "intro": "I vantaggi statici — struttura, case deboli, pezzi minori superiori — tendono a durare. Quelli dinamici — sviluppo, attività, attacco — evaporano. La battaglia strategica è spesso una lotta per decidere quale orologio corra più veloce.",
+      "steps": [
+        "I bersagli statici aspettano; ferma prima quelli dinamici.",
+        "Lato statico: congela il loro piano dinamico.",
+        "Piano dinamico congelato — bersaglio statico aspetta."
+      ],
+      "why": {
+        "1": "f5 congela il pedone f, blocca l'alfiere e3 e nega e4. Il bersaglio c4 aspetta; l'esplosione dinamica no."
+      }
+    },
+    "middlegame-imbalances-targets": {
+      "title": "Bersagli e profilassi",
+      "intro": "Ogni squilibrio finisce con una domanda: che cosa attaccherò, e che cosa vuole l’avversario? I piani forti indicano un bersaglio davvero raggiungibile e prima spengono il miglior controgioco avversario.",
+      "steps": [
+        "Bersaglio raggiungibile batte vantaggio astratto.",
+        "Prepara Bxd6: crea il bersaglio di oggi.",
+        "Bersaglio d6 creato — l'astratto diventa concreto."
+      ],
+      "why": {
+        "1": "Rd1 prepara Bxd6; dopo cxd6, d6 è un bersaglio arretrato su colonna aperta. La maggioranza astratta diventa concreta."
+      }
+    }
   }
- }
 }

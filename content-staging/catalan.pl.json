@@ -4,190 +4,75 @@
       "title": "Długa przekątna Katalońskiej",
       "intro": "Poznaj strukturę katalońską, dlaczego pion c4 jest tylko pożyczką i jak goniec g2 zamienia zdobycz w trwałą presję.",
       "steps": [
-        "Katalońska to gambit hetmanowy z fianchetto skrzydła królewskiego. Białe zostawiają centralne pytanie otwarte, rozwijają Nf3, a potem kierują gońca przez centrum.",
-        "Goniec na g2 jest duszą otwarcia. Patrzy przez d5 na c6, b7 i a8; każda centralna wymiana czyni jego spojrzenie groźniejszym.",
-        "Czarne zbiły na c4. Dlaczego zwykle jest to tylko pożyczka?",
-        "Czarne używają skoczka, aby zasłonić szach. Rozpocznij operację hetmana przeciw c4.",
-        "Qc2 to cicha siostra Qa4. Atakuje c4 i wspiera e2-e4, centralną ekspansję, która dopełnia pozycyjną maszynę.",
-        "Jeśli czarne odmawiają przyjęcia piona, nie spiesz się z wymianą na d5. Utrzymanie napięcia zachowuje presję; przedwczesne cxd5 często rozwiązuje problemy czarnych.",
-        "Dlaczego utrzymywać napięcie c4-d5 zamiast od razu wymienić?",
-        "Gdy czarne bronią piona przez …b5, skrzydło hetmańskie przestaje być solidne. Piony a i c stają się celami, a długa przekątna budzi się za nimi.",
-        "Czarne próbują zatrzymać piona. Podkop łańcuch natychmiast.",
-        "Dotrzyj tam sam: osiągnij moment, gdy czarne próbują utrzymać katalońskiego piona przez …b5.",
-        "Czarne wzmocniły b5 przez …c6. Piłuj dalej podstawę łańcucha."
+        "Gambit Hetmański plus Gg2: c4 pyta, goniec patrzy przez centrum.",
+        "Operacja hetmana: Da4 uderza w c4.",
+        "Podcinaj łańcuch b5: a4!",
+        "Dalej piłuj podstawę łańcucha.",
+        "Łańcuch przepiłowany: axb5 cofa c6."
       ],
       "why": {
-        "2": "Qa4, Qc2, Na3 i Ne5 patrzą na tego piona. Bronienie go przez …b5 osłabia skrzydło; czarne zwykle go oddają, a białe zachowują lepszą strukturę.",
-        "3": "Qa4 łączy idee: pilnuje c4, tworzy taktyczne groźby i przygotowuje odzyskanie piona bez opóźniania rozwoju.",
-        "6": "Groźba jest często silniejsza niż wymiana. Czarne muszą liczyć cxd5 i czasem …dxc4, podczas gdy białe rozwijają się i wybierają korzystny moment.",
-        "8": "a4 atakuje piona chroniącego c4. Po wymianach albo …b4, c4 staje się luźne, a goniec g2 patrzy prosto na skrzydło hetmańskie.",
-        "10": "axb5! otwiera stronę hetmańską, zanim czarne będą gotowe. Każda wymiana wokół c4 i b5 budzi gońca g2 i czyni pożyczonego piona drogim."
+        "1": "Qa4 łączy idee: pilnuje c4, tworzy taktyczne groźby i przygotowuje odzyskanie piona bez opóźniania rozwoju.",
+        "2": "a4 atakuje piona chroniącego c4. Po wymianach albo …b4, c4 staje się luźne, a goniec g2 patrzy prosto na skrzydło hetmańskie.",
+        "3": "axb5! otwiera stronę hetmańską, zanim czarne będą gotowe. Każda wymiana wokół c4 i b5 budzi gońca g2 i czyni pożyczonego piona drogim."
       },
-      "options": {
-        "2": [
-          "Białe atakują c4 wielokrotnie, zyskując tempo i przestrzeń",
-          "Czarne nie mają figur zdolnych bronić c4, pozostają im tylko ruchy pionami jak ...b5",
-          "Dodatkowy pion czarnych staje się słaby dopiero po wymianie hetmanów"
-        ],
-        "6": [
-          "Czarne muszą nadal liczyć zdobycz, podczas gdy białe rozwijają się swobodnie",
-          "Wymiana na d5 natychmiast otworzyłaby długą przekątną dla Gg2",
-          "Utrzymanie napięcia służy głównie temu, by czarne nigdy nie zagrały później ...c5"
-        ]
-      },
-      "notes": {
-        "9": {
-          "0": "d4 najpierw zajmuje centrum; w sercu katalońskiego systemu wciąż pozostaje gambit hetmanowy.",
-          "2": "c4 zadaje centralne pytanie, zanim czarne się ustawią.",
-          "4": "Nf3 jest pewnym rozwojem i kontroluje e5 przed zobowiązaniem gońca.",
-          "6": "g3 zaczyna fianchetto: goniec będzie naciskał centrum z bezpiecznego pola.",
-          "8": "Czarne wzięły pożyczkę. Najpierw dokończ katedrę — pion nie ucieknie."
-        }
-      },
-      "theirNotes": {
-        "9": {
-          "1": "Czarne zajmują centrum i godzą się na cel na d5; c4 od razu zamienia tego piona w twoją dźwignię.",
-          "3": "Czarne wzmacniają d5 i otwierają gońca f8; goniec c8 jest zamknięty w środku, a Nf3 rozwija się naturalnie.",
-          "5": "Czarne rozwijają się i kontrolują e4, nie rozstrzygając centrum; g3 zaczyna twoją presję na długiej diagonali.",
-          "7": "Czarne łapią piona i liczą, że go pogonisz; centrum znika, więc Bg2 kończy rozwój, zanim odzyska piona.",
-          "9": "Czarne kurczowo trzymają się dodatkowego piona i rozszerzają się; łańcuch jest kruchy, więc a4 od razu podpiłowuje jego podstawę."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "catalan-2": {
       "title": "Presja, odzyskiwanie i ekspansja",
       "intro": "Po ukończeniu struktury Katalońska staje się systemem presji: odbierz c4, przygotuj e4, zajmij linie i atakuj ciemne pola pozostawione z tyłu.",
       "steps": [
-        "To idealna wymiana. Białe odzyskały piona, goniec nadal oddycha na przekątnej, a czarne muszą rozwiązać c6, b7 i pasywnego gońca c8.",
-        "Wybierz ruch hetmanem, który atakuje c4 i przygotowuje centralną ekspansję.",
-        "e4 to przełamanie, nie kaprys. Przygotuj je przez Qc2, Nbd2 i Rd1; otwarcie centrum uderza w czarne figury, zanim się zreorganizują.",
-        "Dlaczego przygotowywać e4 zamiast pchać je przy pierwszej okazji?",
-        "…a6 i …b5 wyglądają jak zdobycz przestrzeni. W rzeczywistości każdy wysunięty pion przestaje bronić figur za sobą, zwłaszcza skoczka c6 i wieży a8.",
-        "Użyj skoczka, aby otworzyć przekątną i zaatakować osłabione skrzydło.",
-        "Jeśli czarne uwalniają się przez …c5, wiszące piony c5 i d5 stają się twoją mapą. Blokuj je, wymieniaj we właściwym czasie i atakuj figurami.",
-        "Jaki jest długoterminowy cel, gdy czarne bronią c4 przez …a6 i …b5?",
-        "Dotrzyj tam sam: zbuduj zamkniętą pozycję Katalonii gotową na ekspansję e4.",
-        "Qc2, Nbd2 i Rd1 są gotowe. Otwórz teraz centrum."
+        "Pion odzyskany, goniec oddycha: czarne muszą rozwiązać c6, b7 i śpiącego gońca c8.",
+        "Dc2 atakuje c4 i przygotowuje e4.",
+        "Se5 otwiera przekątną.",
+        "Wszystko gotowe: teraz e4!",
+        "e4 otwarte: i centrum, i przekątna oddychają."
       ],
       "why": {
         "1": "Qc2 to elastyczna presja. Piona nie da się wygodnie bronić wiecznie; gdy padnie, często następują e4, Rd1 i potężne centrum.",
-        "3": "Przełamanie pionem jest jak drzwi. Jeśli twoje figury stoją za nim, otwarcie uwalnia energię; jeśli nie, czarne po prostu biją i wyrównują.",
-        "5": "Ne5 zwalnia f3 z tempem. Goniec patrzy teraz przez długą przekątną, a skoczek celuje w c6 i c4 — pola porzucone przez …b5.",
-        "7": "Piony nie mogą się cofnąć. Po …a6 i …b5 pola c6, c4 oraz wieża a8 stają się trwałymi problemami; kataloński goniec jest do tego stworzony.",
-        "9": "e4! jest przygotowanym przełamaniem. Gdy wszystkie figury są za nim, centrum otwiera się przeciw ściśniętym czarnym figurom zamiast dawać im cel."
+        "2": "Ne5 zwalnia f3 z tempem. Goniec patrzy teraz przez długą przekątną, a skoczek celuje w c6 i c4 — pola porzucone przez …b5.",
+        "3": "e4! jest przygotowanym przełamaniem. Gdy wszystkie figury są za nim, centrum otwiera się przeciw ściśniętym czarnym figurom zamiast dawać im cel."
       },
-      "options": {
-        "3": [
-          "Przygotowane przełamanie otwiera linie, gdy figury są gotowe",
-          "e4 gra się głównie po to, by uwolnić gońca c1, więc moment niemal nie ma znaczenia",
-          "Poczekanie, aż czarne najpierw zagrają ...c5, automatycznie czyni e4 bezpiecznym"
-        ],
-        "7": [
-          "Osłabione ciemne pola i figury za wysuniętymi pionami",
-          "Sam pion c4, który białe powinny po prostu szybko odzyskać",
-          "Pole f7, ponieważ figury czarnych przesunęły się na skrzydło hetmańskie"
-        ]
-      },
-      "notes": {
-        "8": {
-          "0": "d4 najpierw zajmuje centrum; w sercu katalońskiego systemu wciąż pozostaje gambit hetmanowy.",
-          "2": "c4 zadaje centralne pytanie, zanim czarne się ustawią.",
-          "4": "Nf3 jest pewnym rozwojem i kontroluje e5 przed zobowiązaniem gońca.",
-          "6": "g3 zaczyna fianchetto: goniec będzie naciskał centrum z bezpiecznego pola.",
-          "8": "Bg2 jest duszą otwarcia, patrząc przez d5 na stronę hetmańską.",
-          "10": "Zrób roszadę przed otwarciem przekątnej; presja działa najlepiej z bezpiecznym królem.",
-          "12": "Qc2 wspiera e4 i obserwuje c4, gdy czarne zbiją.",
-          "14": "Skoczek idzie na d2, więc c3 pozostaje wolne, a e4 zyskuje pomocnika."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "1": "Czarne zajmują centrum i godzą się na cel na d5; c4 od razu zamienia tego piona w twoją dźwignię.",
-          "3": "Czarne wzmacniają d5 i otwierają gońca f8; goniec c8 jest zamknięty w środku, a Nf3 rozwija się naturalnie.",
-          "5": "Czarne rozwijają się i kontrolują e4, nie rozstrzygając centrum; g3 zaczyna twoją presję na długiej diagonali.",
-          "7": "Czarne rozwijają się solidnie i przygotowują roszadę; goniec jest pasywny, a Bg2 zajmuje groźniejszą diagonalę.",
-          "9": "Czarne zabezpieczają króla przed kontrgrą; dają spokojne tempo, a roszada utrzymuje twoją presję bezpieczną.",
-          "11": "Czarne wzmacniają d5 i przygotowują zwarte ustawienie; oddają napięcie w centrum, więc Qc2 przygotowuje e4.",
-          "13": "Czarne rozwiązują gońca c8 fianchettem; to luzuje c6, a Nbd2 dodaje kolejnego pomocnika do e4.",
-          "15": "Czarne w końcu aktywują c8 i rywalizują o e4; figura pozostaje za d5, a twoje przygotowane przełamanie e4 jest w pełni gotowe."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "catalan-3": {
       "title": "Katalońskie uderzenia taktyczne",
       "intro": "Taktyka Katalońskiej nie jest przypadkowa: przekątna się otwiera, łańcuch zostaje podkopany i nagle pada wieża a8 albo pion c4.",
       "steps": [
-        "Oto geometria. Czarny skoczek stoi na c6, pion b opuścił b7, a twój skoczek f3 jest jedyną zasłoną przed gońcem g2.",
+        "Geometria: Sc6 i Sf3 zasłaniają twoją przekątną Gg2. Przesuń zasłonę.",
         "Odsuń zasłonę i wymuś otwarcie długiej przekątnej.",
-        "Czarne przesunęły się za twojego piona a. Skocz na pola, które łańcuch porzucił.",
-        "Hetman wykonał pracę presji. Odbierz pożyczonego piona.",
-        "Czarne atakują twojego wysuniętego piona, ale zapominają o łańcuchu za nim. Bij naprzód.",
-        "Dlaczego trzymanie piona jest mocniej karane przeciw Katalońskiej?",
-        "Praktyczna zasada: atakuj c4 natychmiast, podkopuj …b5 natychmiast i nie panikuj, jeśli pion przetrwa kilka ruchów. Presja jest twoim zyskiem.",
-        "Dotrzyj tam sam: osiągnij luźną pozycję na stronie hetmańskiej, gdzie wielka przekątna staje się bronią.",
-        "Skoczek c6 jest jedyną zasłoną. Usuń go i użyj przekątnej, jeśli czarne odbiją."
+        "Skacz na porzucone pola.",
+        "Odbierz pożyczonego piona.",
+        "Zbij do przodu w łańcuch.",
+        "Usuń zasłonę, potem uderz w c6.",
+        "Zasłona zniknęła: długa przekątna płaci."
       ],
       "why": {
         "1": "Ne5! atakuje c6. Jeśli czarne zbiją, skoczek opuszcza c6 i Bg2xa8 widzi aż do rogu: wieża jest ceną za …b5.",
         "2": "Ne5 uderza w c4 i c6, jednocześnie otwierając gońca. Im dalej czarne piony idą naprzód, tym mniej bronią figur za sobą.",
         "3": "Qxc4 przywraca równowagę pionów i utrzymuje hetmana aktywnym. Chodziło nie o chciwość, lecz o zmuszenie czarnych do obrony i zwrotu piona.",
         "4": "bxa6! wyrywa obrońcę i ściąga figury na złe pola. Skrzydło otwiera się, zanim czarne ukończą rozwój.",
-        "5": "Całe otwarcie zbudowano wokół tej przekątnej. …b5 i …a6 bronią c4 przez chwilę, ale eksponują c6, b7 i a8 do końca partii.",
-        "8": "Nxc6! usuwa obrońcę. Jeśli goniec odbije, Bxc6+ używa wielkiej przekątnej z szachem — taktyczny sens osłabienia …b5."
+        "5": "Nxc6! usuwa obrońcę. Jeśli goniec odbije, Bxc6+ używa wielkiej przekątnej z szachem — taktyczny sens osłabienia …b5."
       },
-      "options": {
-        "5": [
-          "Piony obronne zostawiają dziury dokładnie na przekątnej gońca g2",
-          "W katalońskiej hetman czarnych znacznie częściej zostaje uwięziony na skrzydle hetmańskim",
-          "Fianchetto białych na skrzydle królewskim sprawia, że bezpośredni atak matowy jest nie do powstrzymania"
-        ]
-      },
-      "notes": {
-        "7": {
-          "0": "d4 najpierw zajmuje centrum; w sercu katalońskiego systemu wciąż pozostaje gambit hetmanowy.",
-          "2": "c4 zadaje centralne pytanie, zanim czarne się ustawią.",
-          "4": "Nf3 jest pewnym rozwojem i kontroluje e5 przed zobowiązaniem gońca.",
-          "6": "g3 zaczyna fianchetto: goniec będzie naciskał centrum z bezpiecznego pola.",
-          "8": "Czarne wzięły pożyczkę. Najpierw dokończ katedrę — pion nie ucieknie.",
-          "10": "Zrób roszadę i dopiero potem wybierz najczystszy atak na c4."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "1": "Czarne zajmują centrum i godzą się na cel na d5; c4 od razu zamienia tego piona w twoją dźwignię.",
-          "3": "Czarne wzmacniają d5 i otwierają gońca f8; goniec c8 jest zamknięty w środku, a Nf3 rozwija się naturalnie.",
-          "5": "Czarne rozwijają się i kontrolują e4, nie rozstrzygając centrum; g3 zaczyna twoją presję na długiej diagonali.",
-          "7": "Czarne łapią piona i liczą, że go pogonisz; centrum znika, więc Bg2 kończy rozwój, zanim odzyska piona.",
-          "9": "Czarne rozwijają się, naciskają d4 i zasłaniają diagonalę; blokują piona c, a roszada ignoruje blef.",
-          "11": "Czarne rozszerzają się, by utrzymać c4 i atakować twoją strukturę; skrzydło hetmańskie staje się luźne, przygotowując Ne5 i długą diagonalę."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "catalan-setup": {
       "title": "Zbuduj Katalonię od pierwszego ruchu",
       "intro": "Katalonia ma sens dopiero, gdy struktura jest automatyczna. Zbuduj ją sam od pierwszego ruchu i powtórz przeciw sposobom, w jakie czarne przyjmują, trzymają albo odrzucają piona.",
       "steps": [
-        "To jest katalońska maszyna: presja c4, skoczek f3, goniec g2, król po roszadzie i przygotowane e4. Teraz zbuduj ją sam.",
+        "Maszyna katalońska: c4, Sf3, Gg2, król roszowany — e4 przygotowane za gońcem.",
         "Zagraj zamkniętą strukturę Katalonii — podążaj za strzałkami i poznaj kolejność ruchów.",
         "Teraz z pamięci. Ta sama katedra, bez strzałek.",
-        "Czarne zabrały c4. Dlaczego Bg2 jest przed gonieniem piona?",
         "Czarne przyjmują przez …dxc4. Podążaj za strzałkami: rozwiń, naciśnij, potem odzyskaj.",
         "Otwarta Katalonia z pamięci.",
         "Czarne próbują utrzymać piona przez …b5. Z pamięci — natychmiast atakuj łańcuch.",
         "Czarne wybierają słowiański pancerz przez …c6. Z pamięci — fianchetto i tak przychodzi.",
         "Czarne opóźniają …d5 w stylu indyjskim. Z pamięci — najpierw zbuduj tego samego gońca.",
-        "Zbudowałeś Katalonię przeciw pięciu odpowiedziom. Jeśli czarne biorą, atakuj c4; jeśli trzymają, podkopuj łańcuch; w przeciwnym razie trzymaj przekątną i przygotuj e4."
+        "Pięć odpowiedzi rozstrzygniętych: weź c4, podcinaj b5 albo celuj w e4."
       ],
-      "why": {
-        "3": "Całe otwarcie opiera się na gońcu g2. Czarne zwykle nie utrzymają c4 bez zniszczenia strony hetmańskiej, więc rozwój najpierw zyskuje czas."
-      },
-      "options": {
-        "3": [
-          "Piona nie da się bezpiecznie utrzymać, więc najpierw jest wielka przekątna",
-          "Gg2 służy głównie do obrony piona d4, zagrożonego przez figury czarnych",
-          "Białe zamierzają na stałe poświęcić c4 w zamian za atak na skrzydle królewskim"
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "0": "d4 najpierw zajmuje centrum; w sercu katalońskiego systemu wciąż pozostaje gambit hetmanowy.",
@@ -209,6 +94,17 @@
           "12": "Qc2 wspiera e4 i obserwuje c4, gdy czarne zbiją.",
           "14": "Skoczek idzie na d2, więc c3 pozostaje wolne, a e4 zyskuje pomocnika."
         },
+        "3": {
+          "0": "d4 najpierw zajmuje centrum; w sercu katalońskiego systemu wciąż pozostaje gambit hetmanowy.",
+          "2": "c4 zadaje centralne pytanie, zanim czarne się ustawią.",
+          "4": "Nf3 jest pewnym rozwojem i kontroluje e5 przed zobowiązaniem gońca.",
+          "6": "g3 zaczyna fianchetto: goniec będzie naciskał centrum z bezpiecznego pola.",
+          "8": "Czarne wzięły pożyczkę. Najpierw dokończ katedrę — pion nie ucieknie.",
+          "10": "Zrób roszadę i dopiero potem wybierz najczystszy atak na c4.",
+          "12": "Qc2 wspiera e4 i obserwuje c4, gdy czarne zbiją.",
+          "14": "a4 zatrzymuje …b5 i utrzymuje rozciągniętą czarną stronę hetmańską.",
+          "16": "Odzyskaj piona. Nagrodą nie jest chciwość, lecz trwała presja."
+        },
         "4": {
           "0": "d4 najpierw zajmuje centrum; w sercu katalońskiego systemu wciąż pozostaje gambit hetmanowy.",
           "2": "c4 zadaje centralne pytanie, zanim czarne się ustawią.",
@@ -221,17 +117,6 @@
           "16": "Odzyskaj piona. Nagrodą nie jest chciwość, lecz trwała presja."
         },
         "5": {
-          "0": "d4 najpierw zajmuje centrum; w sercu katalońskiego systemu wciąż pozostaje gambit hetmanowy.",
-          "2": "c4 zadaje centralne pytanie, zanim czarne się ustawią.",
-          "4": "Nf3 jest pewnym rozwojem i kontroluje e5 przed zobowiązaniem gońca.",
-          "6": "g3 zaczyna fianchetto: goniec będzie naciskał centrum z bezpiecznego pola.",
-          "8": "Czarne wzięły pożyczkę. Najpierw dokończ katedrę — pion nie ucieknie.",
-          "10": "Zrób roszadę i dopiero potem wybierz najczystszy atak na c4.",
-          "12": "Qc2 wspiera e4 i obserwuje c4, gdy czarne zbiją.",
-          "14": "a4 zatrzymuje …b5 i utrzymuje rozciągniętą czarną stronę hetmańską.",
-          "16": "Odzyskaj piona. Nagrodą nie jest chciwość, lecz trwała presja."
-        },
-        "6": {
           "0": "d4 najpierw zajmuje centrum; w sercu katalońskiego systemu wciąż pozostaje gambit hetmanowy.",
           "2": "c4 zadaje centralne pytanie, zanim czarne się ustawią.",
           "4": "Nf3 jest pewnym rozwojem i kontroluje e5 przed zobowiązaniem gońca.",
@@ -241,7 +126,7 @@
           "12": "Bij w stronę centrum: rozluźnij c6 i wielką przekątną.",
           "14": "Rozrywaj łańcuch dalej, póki czarne są nierozwinięte."
         },
-        "7": {
+        "6": {
           "0": "d4 najpierw zajmuje centrum; w sercu katalońskiego systemu wciąż pozostaje gambit hetmanowy.",
           "2": "c4 zadaje centralne pytanie, zanim czarne się ustawią.",
           "4": "Nf3 jest pewnym rozwojem i kontroluje e5 przed zobowiązaniem gońca.",
@@ -249,7 +134,7 @@
           "8": "Bg2 jest duszą otwarcia, patrząc przez d5 na stronę hetmańską.",
           "10": "Zrób roszadę przed otwarciem przekątnej; presja działa najlepiej z bezpiecznym królem."
         },
-        "8": {
+        "7": {
           "0": "d4 najpierw zajmuje centrum; w sercu katalońskiego systemu wciąż pozostaje gambit hetmanowy.",
           "2": "c4 zadaje centralne pytanie, zanim czarne się ustawią.",
           "4": "Nf3 jest pewnym rozwojem i kontroluje e5 przed zobowiązaniem gońca.",
@@ -279,6 +164,16 @@
           "13": "Czarne rozwiązują gońca c8 fianchettem; to luzuje c6, a Nbd2 dodaje kolejnego pomocnika do e4.",
           "15": "Czarne w końcu aktywują c8 i rywalizują o e4; figura pozostaje za d5, a twoje przygotowane przełamanie e4 jest w pełni gotowe."
         },
+        "3": {
+          "1": "Czarne zajmują centrum i godzą się na cel na d5; c4 od razu zamienia tego piona w twoją dźwignię.",
+          "3": "Czarne wzmacniają d5 i otwierają gońca f8; goniec c8 jest zamknięty w środku, a Nf3 rozwija się naturalnie.",
+          "5": "Czarne rozwijają się i kontrolują e4, nie rozstrzygając centrum; g3 zaczyna twoją presję na długiej diagonali.",
+          "7": "Czarne łapią piona i liczą, że go pogonisz; centrum znika, więc Bg2 kończy rozwój, zanim odzyska piona.",
+          "9": "Czarne rozwijają się, nie broniąc łupu; przyznają, że piona nie da się utrzymać, a roszada utrzymuje twoją inicjatywę czystą.",
+          "11": "Czarne osiągają bezpieczeństwo, ale zostawiają c4 odsłonięte; Qc2 atakuje je bez tracenia tempa.",
+          "13": "Czarne przygotowują...b5, by chronić piona; to osłabia b6 i kosztuje czas, więc a4 zapobiega łańcuchowi.",
+          "15": "Czarne rozwijają gońca i bronią c6; nie mogą uratować c4, więc Qxc4 wyrównuje materiał z trwałą presją."
+        },
         "4": {
           "1": "Czarne zajmują centrum i godzą się na cel na d5; c4 od razu zamienia tego piona w twoją dźwignię.",
           "3": "Czarne wzmacniają d5 i otwierają gońca f8; goniec c8 jest zamknięty w środku, a Nf3 rozwija się naturalnie.",
@@ -294,21 +189,11 @@
           "3": "Czarne wzmacniają d5 i otwierają gońca f8; goniec c8 jest zamknięty w środku, a Nf3 rozwija się naturalnie.",
           "5": "Czarne rozwijają się i kontrolują e4, nie rozstrzygając centrum; g3 zaczyna twoją presję na długiej diagonali.",
           "7": "Czarne łapią piona i liczą, że go pogonisz; centrum znika, więc Bg2 kończy rozwój, zanim odzyska piona.",
-          "9": "Czarne rozwijają się, nie broniąc łupu; przyznają, że piona nie da się utrzymać, a roszada utrzymuje twoją inicjatywę czystą.",
-          "11": "Czarne osiągają bezpieczeństwo, ale zostawiają c4 odsłonięte; Qc2 atakuje je bez tracenia tempa.",
-          "13": "Czarne przygotowują...b5, by chronić piona; to osłabia b6 i kosztuje czas, więc a4 zapobiega łańcuchowi.",
-          "15": "Czarne rozwijają gońca i bronią c6; nie mogą uratować c4, więc Qxc4 wyrównuje materiał z trwałą presją."
-        },
-        "6": {
-          "1": "Czarne zajmują centrum i godzą się na cel na d5; c4 od razu zamienia tego piona w twoją dźwignię.",
-          "3": "Czarne wzmacniają d5 i otwierają gońca f8; goniec c8 jest zamknięty w środku, a Nf3 rozwija się naturalnie.",
-          "5": "Czarne rozwijają się i kontrolują e4, nie rozstrzygając centrum; g3 zaczyna twoją presję na długiej diagonali.",
-          "7": "Czarne łapią piona i liczą, że go pogonisz; centrum znika, więc Bg2 kończy rozwój, zanim odzyska piona.",
           "9": "Czarne kurczowo trzymają się dodatkowego piona i rozszerzają się; łańcuch jest kruchy, więc a4 od razu podpiłowuje jego podstawę.",
           "11": "Czarne rozwijają gońca i utrzymują materiał; ignorują twoją dźwignię, więc axb5 rozrywa łańcuch.",
-          "13": "Czarne atakują twojego piona b5, by utrzymać dodatkowego piona; otwierają linię a, a bxa6 wyciąga obrońcę na otwarte pole."
+          "13": "Czarne atakują b5, by utrzymać piona; bxa6 wyciąga obrońcę na zewnątrz."
         },
-        "7": {
+        "6": {
           "1": "Czarne zajmują centrum i godzą się na cel na d5; c4 od razu zamienia tego piona w twoją dźwignię.",
           "3": "Czarne wspierają d5, nie blokując c8; to kosztuje tempo i oddaje inicjatywę, więc Nf3 rozwija się pierwszy.",
           "5": "Czarne rozwijają się i kontrolują e4, nie rozstrzygając centrum; g3 zaczyna twoją presję na długiej diagonali.",
@@ -316,7 +201,7 @@
           "9": "Czarne przygotowują roszadę, nie kwestionując twojego planu; to pasywne, a roszada utrzymuje twoją budowę bezpieczną.",
           "11": "Czarne kończą solidną skorupę, ale nie mają jeszcze aktywnego przełamania; twoja długa diagonala i plan e4 odpowiadają na pasywność."
         },
-        "8": {
+        "7": {
           "1": "Czarne rozwijają się elastycznie i opóźniają...d5; ustępują przestrzeń w centrum, więc c4 od razu ją zajmuje.",
           "3": "Czarne utrzymują centrum zwarte i otwierają gońca f8; zamykają c8 w środku, a Nf3 rozwija się bez zobowiązań.",
           "5": "Czarne wybierają Hetmański Indyjski i rozwiązują problem c8; opóźniają zajęcie centrum, więc g3 najpierw buduje silniejszą diagonalę.",

@@ -4,312 +4,108 @@
       "title": "Pola krytyczne i triangulacja",
       "intro": "W końcówce króla i piona nie trzeba liczyć wszystkiego. Każdy pion ma pola krytyczne: postaw na jednym z nich króla, a pion przejdzie na hetmana. Gdy króle się blokują, trójkąt z trzech ruchów oddaje przeciwnikowi obowiązek ruchu.",
       "steps": [
-        "Pion na swojej 2., 3. lub 4. linii ma trzy pola krytyczne: dwie linie przed sobą, na swojej kolumnie i na dwóch sąsiednich. Dla e4 to d6, e6 i f6. Postaw króla na jednym z nich, a pion przejdzie na hetmana, bez względu na to, kto ma ruch.",
-        "Gdy pion przekroczy połowę szachownicy, liczą się też pola o linię przed nim: dla e5 to d6, e6, f6 oraz d7, e7, f7. Prowadź króla przed pionem, nigdy za nim. Zbyt wczesne pchnięcie piona tylko oddala cel od twojego króla.",
-        "Triangulacja. Przy ruchu białych czarne się bronią: ich król na d7 odpowiada białemu na d5. Gdyby ruch miały czarne, musiałyby ustąpić. Białe obchodzą trójkąt d5–e5–d4–d5: trzy ruchy, by wrócić. Czarny król nie ma własnego trójkąta, więc ta sama pozycja wraca z ruchem czarnych.",
-        "Ruch białych. Idź w stronę pól krytycznych piona e4.",
-        "Ruch białych. Tylko jeden ruch od razu wygrywa. Który?",
-        "Grasz czarnymi. Trzymaj białego króla z dala od pól krytycznych d6, e6 i f6.",
-        "Białe zagrały Ke5, a czarne …Kc6. Dokończ trójkąt i oddaj ruch czarnym.",
-        "Alburt–Kasparow, 1978. Czarne zagrały …Kf5, a białe Kg1. Grasz czarnymi: zamknij trójkąt, aby białe musiały ustąpić.",
-        "Ruch białych. Czarne mają opozycję. Jaki jest werdykt?",
-        "Dlaczego triangulacja działa tu dla białych, a nie dla czarnych?",
-        "Teraz przeciw silnikowi. Po kolei: obejdź trójkąt Ke5, Kd4, Kd5, aby oddać ruch czarnym, zajmij opozycję, gdy ich król ustąpi, maszeruj w stronę c7 lub b8 i promuj piona c."
+        "Król na polu kluczowym przed pionkiem: pionek damkuje.",
+        "Idź na pola kluczowe.",
+        "Pole kluczowe zajęte. Pionek idzie do domu za królem."
       ],
       "why": {
-        "3": "Kd5 celuje jednocześnie w d6 i e6, a czarny król nie upilnuje obu. Po …Kf7 Kd6 staje na polu krytycznym i pion dochodzi sam. Kd4? pozwala na …Ke6 i czarny król staje tuż przed polami krytycznymi.",
-        "4": "Kf6 wchodzi od razu na pole krytyczne piona e4, a stamtąd pion idzie za królem. Kusząca e5+? to błąd: pion się przesuwa, jego pola krytyczne przechodzą na szóstą i siódmą linię, a czarny król staje przed nim.",
-        "5": "…Kf6 ustawia króle naprzeciw siebie. Biały król nie może już iść naprzód: e5, f5 i g5 sąsiadują z twoim królem. Każdy inny ruch pozwala mu dojść do f5 lub e5, a potem na pole krytyczne.",
-        "6": "Kd4 i tak jest wymuszone, bo c5 potrzebuje obrony; potem Kd5 zamyka trójkąt. To pozycja wyjściowa z ruchem czarnych, a ich król musi zejść z drogi. Od razu Ke6? oddałoby piona c5 po …Kxc5.",
-        "7": "e4–f5–e5–e4 to trójkąt. Po powrocie na e4 pozycja jest ta sama, ale ruch mają białe i ich król musi opuścić f1: …Kf4 i …Kg3 zdobywają piona h3. Biały król ma tylko f1, g1 i f2, więc nie może powtórzyć tej sztuczki.",
-        "8": "Pion na e2 ma pola krytyczne d4, e4 i f4, a biały król stoi na e4. Opozycja nie ma tu znaczenia: białe tracą tempo ruchem piona (e3), a król idzie dalej po wygraną. Pola krytyczne są ważniejsze niż opozycja.",
-        "9": "Czarny król musi pilnować c6, d6 i piona c, więc może tylko kołysać się między dwoma polami. Białe mają miejsce wokół d5 i mogą zużyć trzy ruchy na powrót, gdy czarne zużywają dwa. Pion b7 w ogóle nie może się ruszyć: blokuje go b6."
-      },
-      "options": {
-        "8": [
-          "Wygrywają białe: ich król już stoi na polu krytycznym",
-          "Remis: dzięki opozycji czarne nie przepuszczą króla",
-          "Remis: pion e2 stoi za daleko, by przejść na hetmana"
-        ],
-        "9": [
-          "Czarny król jest przywiązany do kilku pól i nie ma trójkąta",
-          "Biały król stoi bliżej centrum, więc porusza się szybciej",
-          "Pion b7 mógłby się ruszyć i to on straciłby tempo"
-        ]
+        "1": "Kd5 celuje w d6 i e6 naraz. Czarne nie bronią obu; Kd6 ląduje."
       }
     },
     "endgame-theory-corresponding-squares": {
       "title": "Pola korespondujące i daleki wolny pion",
       "intro": "Gdy króle nie mogą się minąć, każde pole jednego króla ma pole partnerskie dla drugiego. A gdy piony są rozproszone, wolny pion daleko od akcji jest wart więcej, niż się wydaje: odciąga wrogiego króla.",
       "steps": [
-        "Lasker–Reichhelm, 1901. Biały król chce dojść na b5, by zdobyć a5. Czarny król może to powstrzymać, ale tylko odpowiadając na każde pole białego jego partnerem: c1 – b7, c2 – b8, b1 – a7 lub c7. Jeśli czarny stoi na partnerze przy ruchu białych, broni się; jeśli stoi tam przy własnym ruchu, przegrywa.",
-        "Daleki wolny pion to wolny pion z dala od pozostałych. Nawet jeśli nigdy nie dojdzie do promocji, jest przynętą: czarny król musi go zbić, a gdy idzie na kolumnę a, biały król zjada piony na skrzydle królewskim.",
-        "Ruch białych. Wygrywa tylko jeden pierwszy ruch. Znajdź go, a potem następny.",
-        "Grasz czarnymi w tej samej strukturze. Biały król stoi na c2. Wejdź na jego pole partnerskie.",
-        "Ruch białych. Masz daleki wolny pion na a4, ale czarne też mają wolnego piona. Najpierw to, co najważniejsze.",
-        "Ruch białych. Czarny król jest już blisko twojego piona a. Wykorzystaj czas, który traci na jego zbicie.",
-        "Dlaczego tu 1.Kb1 wygrywa, a 1.Kb2 tylko remisuje?",
-        "Materiał jest równy. Dlaczego białe wygrywają?",
-        "Teraz przeciw silnikowi. Po kolei: scentralizuj króla, pchnij piona a, by odciągnąć czarnego króla na skrzydło hetmańskie, maszeruj królem na g5, zbij piony na skrzydle królewskim i promuj."
+        "Dopasuj każde pole króla do pola bliźniaczego. Decyduje timing.",
+        "Znajdź wygrywający ruch króla.",
+        "Pole bliźniacze skradzione. Czarny król musi ustąpić."
       ],
       "why": {
-        "2": "Czarny stoi na a7, partnerze b1, ale ma ruch, a z a7 nie dojdzie do c7, drugiego partnera. Po …Kb7 Kc1 powtarza sztuczkę: b7 to partner c1 i czarny musi z niego zejść. Kb2? lub Ka2? zostawiają czarnym partnera w zasięgu: remis.",
-        "3": "c2 łączy się z b8. Teraz cokolwiek zrobią białe, czarne odpowiadają polem partnerskim i biały król nigdy nie dojdzie do b5 przy ruchu czarnych. …Kb7? lub …Ka8? chybiają partnera i białe wchodzą.",
-        "4": "Ke4 blokuje piona e; teraz pion a może biec, a czarny król musi go gonić. Chciwe Kxg6?? przegrywa: …e4 i czarny pion promuje pierwszy, bo twój król jest poza jego kwadratem.",
-        "5": "Twój król od razu idzie na skrzydło królewskie, póki pion a5 wciąż kosztuje czarne ruch. Po …Kxa5 czarny król stoi na brzegu, cztery kolumny od akcji, a Ke6 zdobywa f6, g6 i h5. a6? oddaje przynętę o ruch wcześniej i tylko remisuje.",
-        "6": "b1 łączy się z a7 lub c7; czarny stoi na a7, ale musi się ruszyć, a c7 jest dwa kroki dalej. b2 łączy się z a8 lub c8, a …Ka8 od razu dochodzi do jednego z nich. Żaden z tych ruchów jeszcze niczego nie atakuje: liczą się tylko pola partnerskie i ruch.",
-        "7": "Czarny król może dogonić piona a, ale płaci czasem i odległością: po biciu na kolumnie a stoi daleko od f7, g6 i h5. Biały król już tam jest i je zjada. Oto daleki wolny pion: przynęta, nie biegacz."
-      },
-      "options": {
-        "6": [
-          "Po Kb1 czarne nie dojdą do pola partnerskiego w jednym ruchu",
-          "Kb1 atakuje piona a5 o ruch szybciej niż Kb2",
-          "Kb2 zamyka białemu królowi drogę na b5"
-        ],
-        "7": [
-          "Pion a odciąga czarnego króla od skrzydła królewskiego",
-          "Pion a dojdzie do promocji, nikt go nie dogoni",
-          "Białe piony na skrzydle królewskim są dalej z przodu"
-        ]
+        "1": "Kb1 zmusza czarne z pól bliźniaczych. Kc1 powtarza; czarne muszą ustąpić."
       }
     },
     "endgame-theory-breakthroughs": {
       "title": "Przełamania i wyścigi pionów",
       "intro": "Końcówki pionowe rozstrzyga liczenie. Trzy piony przeciw trzem mogą przełamać się poświęceniem, król może gonić dwa cele jednym marszem po przekątnej, a w wyścigu pierwszy nowy hetman może połknąć drugiego.",
       "steps": [
-        "Trzy na trzy, naprzeciw siebie, króle daleko. Pierwszy idzie pion środkowy: b6! Jeśli …axb6, to c6! i biegnie pion a; jeśli …cxb6, to a6! i biegnie pion c. Dwa czarne piony nie zatrzymają ostatniego białego.",
-        "Réti, 1921. Biały król wydaje się bez szans: za daleko od piona h i za daleko, by pomóc c6. Ale król idący po przekątnej zbliża się do dwóch miejsc naraz. Kg7, Kf6, Ke5 jednocześnie wchodzi w kwadrat piona h i zbliża się do c6.",
-        "Ruch białych. Przełam się i zrób hetmana.",
-        "Grasz czarnymi. Ten sam pomysł na drugim skrzydle: przebij się do pierwszej linii.",
-        "Studium Rétiego. Białe zaczynają i remisują. Prowadź króla do obu celów naraz.",
-        "Ruch białych. Oba piony biegną. Policz, i zobacz, co będzie widział twój nowy hetman.",
-        "Dlaczego przełamanie musi zacząć się od środkowego piona, b6?",
-        "Dlaczego w studium Rétiego Kg7 jest lepsze niż Kh7?",
-        "Utrzymaj remis Rétiego przeciw silnikowi. Po kolei: schodź królem po przekątnej Kg7–Kf6–Ke5; jeśli czarne biorą c6, dogoń piona h; jeśli biegną, wspieraj swojego piona i też promuj."
+        "Środkowy pionek pierwszy. Poświęcenie otwiera lukę; skrzydłowy biegnie wolny.",
+        "Przełam się: najpierw b6.",
+        "Łańcuch rozerwany. Ostatni pionek biegnie do damy."
       ],
       "why": {
-        "2": "Najpierw b6, potem pion z drugiej strony, a trzeci ma wolną drogę do a8. Zaczęcie od a6? lub c6? zawodzi: czarne biją pionem b, a ich pozostałe piony wciąż blokują twoje.",
-        "3": "Najpierw …g3, pion środkowy. Po fxg3 …h3! i gxh3 zostawia piona f nie do zatrzymania; po hxg3 …f3! robi to samo z drugiej strony. Biały król na b1 jest daleko poza kwadratem.",
-        "4": "Każdy krok po przekątnej zyskuje w obu zadaniach. Po …h4 Kf6, jeśli czarne idą po c6, król wraca do kwadratu piona h; jeśli biegną …h3, Ke7 wspiera c7 i obie strony promują. Gonienie piona h wzdłuż kolumny (Kh7?) spóźnia się o ruch.",
-        "5": "Promujesz pierwszy, na h8, a stamtąd długa przekątna celuje prosto w a1. Gdy czarne promują, nowy hetman od razu pada. W wyścigu policz ruchy, a potem sprawdź, co kontroluje pierwszy hetman.",
-        "6": "Wszystkie trzy białe piony stoją na piątej linii: żaden nie jest dalej. b6 atakuje a7 i c7 naraz; którykolwiek bije, biały pion z tej strony idzie naprzód i zostaje jeden czarny pion na dwa białe.",
-        "7": "Na szachownicy krok króla po przekątnej przesuwa go o kolumnę i linię naraz, więc zbliżanie się do dwóch celów nic nie kosztuje. Kh7 tylko goni piona h, który już jest poza zasięgiem, i nie pomaga c6."
-      },
-      "options": {
-        "6": [
-          "Którykolwiek bije, pion skrzydłowy zostaje bez obrony",
-          "Pion b jest najdalej, więc najszybciej promuje",
-          "Nie pozwala czarnemu królowi zbliżyć się do skrzydła"
-        ],
-        "7": [
-          "Krok po przekątnej zbliża do piona h i do c6 naraz",
-          "Kg7 zajmuje opozycję wobec czarnego króla na a6",
-          "Kg7 bezpośrednio pilnuje pola promocji h1"
-        ]
+        "1": "b6 atakuje a7 i c7. Każde bicie uwalnia skrzydłowego; dwóch nie zatrzyma jednego."
       }
     },
     "endgame-theory-rook-cutoff-activity": {
       "title": "Końcówki wieżowe: odcięcie króla",
       "intro": "Wieża jest ogrodzeniem. Potrafi zamknąć całą linię albo kolumnę przed królem rywala, gdy twój król maszeruje z pionem. W końcówkach wieżowych aktywność jest najważniejsza: bierna wieża, która tylko blokuje, często jest już przegrana.",
       "steps": [
-        "Idealne odcięcie. Wieża na c5 zamyka piątą linię, a pion b4 ją broni: czarny król na d4 nie może przejść w stronę piona. Biały król i pion idą za ogrodzeniem; obrońca może tylko patrzeć.",
-        "Aktywność przed materiałem. Biała wieża stoi za wolnym pionem: każdy krok piona a daje jej więcej pola. Czarna wieża na a8 stoi przed pionem i będzie musiała biernie siedzieć na a7. W końcówkach wieżowych ta różnica często jest warta piona.",
-        "Ruch białych. Podnieś ogrodzenie o jedną linię, nie przepuszczając czarnego króla.",
-        "Ruch białych. Czarny król jest odcięty na h5. Wyprowadź króla wolnej strony piona.",
-        "Pozycja Capablanki. Ruch białych: czarna wieża nie jest gotowa do szachów frontalnych. Zacznij zwycięskie ustawienie.",
-        "Ruch białych. Użyj aktywnej wieży za wolnym pionem i zacznij zwycięski plan.",
-        "Dlaczego reguła pięciu mówi, że białe wygrywają?",
-        "Co czyni czarną wieżę na a7 bierną?",
-        "Zrealizuj to przeciw silnikowi. Po kolei: popchnij piona a, zatrzymaj bierną wieżę na a7, przeprowadź króla przez centrum, zdobądź piony na skrzydle królewskim i promuj."
+        "Bariera wieży odcina króla. Król i pionek idą za nią.",
+        "Podnieś barierę: Tc6.",
+        "Król odcięty. Pionek eskortowany przez króla i wieżę."
       ],
       "why": {
-        "2": "Wc6 trzyma czarnego króla poniżej szóstej linii i przygotowuje b5. Potem wieża przesuwa się na a6, z drogi, a Ka4 zaczyna eskortować piona. Natychmiastowe b5? burzy ogrodzenie: czarny król przechodzi i końcówka zmierza do remisu.",
-        "3": "Pion jest na czwartej linii, a czarny król jest odcięty o dwie kolumny: cztery plus dwa to więcej niż pięć, zwycięska reguła pięciu. Biały król używa kolumn b i c, bo czarna wieża może tylko szachować frontalnie. Wf8? porzuca odcięcie i pozwala królowi wrócić.",
-        "4": "Wd1 oczyszcza drugą linię i trzyma czarnego króla w ryzach. Po …Wh8 wieża wreszcie stoi na kolumnie szachów, lecz jest za późno: f4 dociera do czwartej linii, a biały król używa piona jako osłony podczas marszu. Bierne We2? daje czarnym czas na zorganizowanie szachów.",
-        "5": "a6 zmusza czarną wieżę do biernego pola a7. Dopiero potem biały król idzie do centrum; nie trzeba bronić piona a, bo wieża z tyłu wspiera każdy krok. Wa2? albo f3? tracą czas i pozwalają czarnemu królowi zbliżyć się przed ruchem piona.",
-        "6": "Dodaj linię piona do liczby kolumn, o które odcięty jest broniący król: 4 + 2 = 6. Gdy suma przekracza pięć, atakujący król ma czas iść naprzód z pionem. Wieże i materiał nie mają tu znaczenia.",
-        "7": "Wieża jest związana zatrzymaniem a7-a8. Nie może na długo opuścić kolumny a, więc czarne mają tylko ruchy królem, gdy białe poprawiają wszystko. Wieża pilnująca piona z przodu jest bierna; wieża wspierająca go z tyłu jest aktywna."
-      },
-      "options": {
-        "6": [
-          "Pion jest na czwartej linii, a król odcięty o dwie kolumny",
-          "Biała wieża atakuje czarną wieżę, więc białe zdobywają materiał",
-          "Każdy dodatni pion w końcówce wieżowej jest wymuszonym zwycięstwem"
-        ],
-        "7": [
-          "Musi pilnować a8, gdy biały król może swobodnie wejść",
-          "Jest atakowana przez piona a6 i znowu musi się ruszyć",
-          "Nie może opuścić siódmej linii z powodu króla"
-        ]
+        "1": "Tc6 trzyma króla poniżej szóstej, przygotowuje b5. Wieża odsuwa się; pionek maszeruje w eskorcie."
       }
     },
     "endgame-theory-rook-defences": {
       "title": "Końcówki wieżowe: krótki bok i Vancura",
       "intro": "Gdy twój król nie może stanąć przed pionem rywala, nie wszystko stracone. Postaw go po krótkiej stronie, trzymaj wieżę daleko po długiej stronie i szachuj z boku. Przeciw pionowi wieżowemu ustawienie Vancury daje drugą sieć remisową.",
       "steps": [
-        "Pion e dzieli szachownicę: a–d to długa strona, f–h krótka. Czarny król stoi po krótkiej stronie, na g7, a wieża czeka daleko na a2. Dystans ma znaczenie: biały król nie może jednocześnie zbliżyć się do wieży i bronić e7.",
-        "Sieć Vancury przeciw pionowi wieżowemu. Czarna wieża atakuje a6 z boku z f6 i jest gotowa szachować białego króla z flanki. Jeśli pion wejdzie na a7, wieża przechodzi za niego. Czarny król zostaje koło h7, z dala, lecz nie przeszkadza.",
-        "Grasz czarnymi. Tylko jeden ruch ratuje. Użyj dystansu szachowego wieży.",
-        "Grasz czarnymi. Biały król właśnie doszedł na f6. Wybierz właściwą stronę dla króla, a potem utrzymaj wieżę aktywną.",
-        "Vancura, grasz czarnymi. Biały król wyszedł na b5. Utrzymaj presję z boku.",
-        "Grasz czarnymi. Pion dotarł na a7. Natychmiast zmień zadanie wieży.",
-        "Dlaczego czarny król musi wybrać krótką stronę w tej obronie?",
-        "Jakie jest podwójne zadanie czarnej wieży na f6 w pozycji Vancury?",
-        "Utrzymaj Vancurę przeciw silnikowi. Po kolei: szachuj z boku, wracaj na f6, utrzymuj boczny nacisk na piona a i przejdź za niego, gdy tylko osiągnie a7."
+        "Króla strona krótka, wieża daleko: szachy z boku trzymają remis.",
+        "Tylko jeden ruch broni. Szach z dystansu.",
+        "Szachy trzymają dystans. Remis stoi."
       ],
       "why": {
-        "2": "…Wa8+ zaczyna szachy z boku. Wieża jest cztery kolumny od piona e: gdy biały król się do niej zbliża, oddala się od piona; potem wieża wraca i zdobywa e7. …Wa1? wygląda aktywnie, lecz zostawia szachy zbyt blisko i przegrywa.",
-        "3": "…Kg8! idzie na krótką stronę. Po szachu …Kh7 wychodzi z matowej sieci rogu, a …Wa1! wysyła wieżę daleko na długą stronę do szachów z boku. …Ke8? to błąd długiej strony: wieża nie ma miejsca i białe osiągają Lucenę.",
-        "4": "…Wf5+! szachuje bez rezygnacji z ataku szóstej linii na a6. Gdy król wchodzi wyżej, …Wf6+ wraca na f6: kluczowe pole, które atakuje piona z boku i zachowuje dystans szachowy. Bicie a6? jest niemożliwe, dopóki biała wieża broni go z a8.",
-        "5": "…Wa6! stawia wieżę bezpośrednio za pionem. Potem …Wa1 czeka z daleka, a gdy biały król dotyka piona, …Wb1+ zaczyna szachy od tyłu. Zostanie w kolumnie f gubi wątek: następuje a8=H.",
-        "6": "Król się nie ukrywa; czyści długą stronę dla własnej wieży. Gdy stoi na g7, kolumna a jest otwarta dla szachów. Na długiej stronie król zasłaniałby wieżę i białe wygrałyby jak w Lucenie.",
-        "7": "Z f6 wieża unieruchamia piona a6 na szóstej linii bez dotykania go, a ta sama kolumna daje miejsce do szachów. Gdy pion osiągnie a7, to zadanie się kończy i wieża przechodzi za piona."
-      },
-      "options": {
-        "6": [
-          "Aby wieża miała miejsce na szachy z długiej strony",
-          "Ponieważ krótka strona jest bliżej białego piona",
-          "Ponieważ tam król jest bezpieczny przed każdym szachem"
-        ],
-        "7": [
-          "Atakuje a6 z boku i zachowuje dystans szachowy",
-          "Chroni czarnego króla i blokuje białą wieżę na a8",
-          "Czeka, aby poświęcić się za piona na a6"
-        ]
+        "1": "Ra8+ szachuje z długiej strony. Przy zbliżaniu wieża odchodzi od e7; wraca i go zdobywa."
       }
     },
     "endgame-theory-tarrasch-rule": {
       "title": "Reguła Tarrascha: wieże za wolnymi pionami",
       "intro": "Reguła Tarrascha jest prosta: ustaw wieżę za wolnym pionem — za własnym i za nieprzyjacielskim. Za własnym pcha go naprzód; za cudzym atakuje go, nie będąc uwięzioną z przodu.",
       "steps": [
-        "Biały pion a4 jest wolny. Wa3! stawia wieżę za nim: każdy dalszy krok a5, a6 i a7 jest już wsparty, a kolumna wieży otwiera się wraz z jego marszem. W tej dokładnej pozycji to jedyny ruch zachowujący zwycięstwo.",
-        "Ta sama reguła w obronie. Czarna wieża na a2 stoi za białym pionem a4: atakuje go, może szachować od tyłu i może zdobyć piona g2. Wieża zaparkowana z przodu na a5 tylko by blokowała i nie miałaby ruchów.",
-        "Ruch białych. Znajdź pole Tarrascha, a potem rusz piona.",
-        "Teraz grasz czarnymi w tej samej pozycji. Nie siadaj przed pionem. Przejdź za niego.",
-        "Przykład Nimzowitscha, ruch czarnych. Odmów biernej obrony a5 i uaktywnij wieżę.",
-        "Grasz czarnymi. Pion d7 jest o krok od promocji. Ustaw wieżę na właściwym posterunku.",
-        "Dlaczego wieża jest silniejsza za własnym wolnym pionem niż przed nim?",
-        "Reguła Tarrascha to domyślna zasada, nie prawo. Kiedy wieża może zostać przed wolnym pionem rywala?",
-        "Wygraj przeciw silnikowi. Po kolei: ustaw wieżę za pionem a, popchnij go najdalej jak się da, sprowadź króla, odciągnij czarną wieżę i promuj."
+        "Wieża zawsze za passerem: popychaj go albo goń.",
+        "Stań za pionkiem: Ra3.",
+        "Wieża za passerem. Każdy krok wsparty."
       ],
       "why": {
-        "2": "Wa3! to aktywny ruch wieży. Po …Wa8 czarne są uwięzione przed pionem, a a5 jest bronione od tyłu. Potem dołącza biały król. Najpierw a5? pozwala czarnej wieży uaktywnić się szachami, a każdy bierny ruch wieży pozwala czarnym wygodnie blokować.",
-        "3": "…Wd2+! najpierw szachem dociera do drugiej linii, potem …Wa2! atakuje piona a4 od tyłu. Wieża może też ugryźć g2 i szachować białego króla, gdy ten pójdzie naprzód. …Wa8? to bierna blokada, przed którą ostrzegał Tarrasch.",
-        "4": "…Wb2! porzuca piona a5, lecz nie partię. Gdy białe go biorą, …Wa2! ustawia wieżę za nowym wolnym pionem a4, z presją na g2 i szachami od tyłu. Bierna obrona oznacza patrzenie, jak białe poprawiają króla, piona i wieżę ruch za ruchem.",
-        "5": "…Wd1! przechodzi za piona. Stamtąd wieża co ruch atakuje d7 i jest gotowa do szachów z tyłu; biały król nie może ukryć się za własnym pionem. Szachy frontalne czasem ratują, lecz to wyjątek do policzenia — za pionem jest domyślne.",
-        "6": "Za pionem wieża chroni każde pole jego marszu, więc pchanie zwiększa zarówno groźbę piona, jak i zasięg wieży. Z przodu wieża jest przywiązana do pola promocji i sama staje się biernym blokerem.",
-        "7": "Obrona frontalna bywa prawdziwą metodą: wieża szachuje albo się oferuje, bo powstająca końcówka królewska jest remisowa. To jednak konkretny rachunek, nie ustawienie domyślne. Bez powodu właściwe miejsce jest za wolnym pionem."
-      },
-      "options": {
-        "6": [
-          "Każde posunięcie piona wspiera następne i otwiera wieżę",
-          "Pion osłania wtedy wieżę przed wszystkimi szachami",
-          "Wieża może wtedy szybciej zdobyć nieprzyjacielskiego króla"
-        ],
-        "7": [
-          "Gdy policzone są szachy frontalne albo konkretna taktyka",
-          "Gdy wieża atakuje też jakiegoś piona gdzie indziej",
-          "Tylko gdy broniący król zajmuje już róg"
-        ]
+        "1": "Ra3 wspiera każdy krok pionka. Czarna wieża jest związana z przodu; a5 chroniony z tyłu."
       }
     },
     "endgame-theory-bishop-or-knight": {
       "title": "Goniec czy skoczek: decyduje geometria",
       "intro": "Werdykt w walce gońca ze skoczkiem zapisują piony. Jeśli są na obu skrzydłach, długie nogi gońca zwykle wygrywają. Jeśli walka toczy się na wąskim froncie, skoki, blokady i taktyka skoczka ożywają.",
       "steps": [
-        "Dwa wolne piony na przeciwnych skrzydłach to koszmar skoczka. Goniec na c4 może wspierać a4 i h4 bez ruchu, a skoczek na h8 potrzebuje kilku temp, by wyjść z rogu. Dystans jest supermocą gońca.",
-        "Odpowiedzią skoczka jest blokada. Skoczek przed wolnym pionem nie staje się bierny: zachowuje wszystkie skoki. Jeśli pole blokady ma kolor, którego goniec rywala nie kontroluje, goniec nie może go nawet przegnać.",
-        "Ruch białych. Skoczek stoi źle na h6. Rusz zewnętrznego wolnego piona, zanim zdąży wrócić.",
-        "Ruch białych. Najpierw użyj właściwego piona i zmuś skoczka do biegu przez całą szachownicę.",
-        "Grasz czarnymi. Król jest daleko, więc sam skoczek musi zatrzymać piona d.",
-        "Ruch białych. Przekształć końcówkę lekkich figur w najprostszą końcówkę zwycięską.",
-        "Która cecha najmocniej sprzyja tu gońcowi?",
-        "Dlaczego skoczek często jest lepszym blokerem niż goniec?",
-        "Zrealizuj przeciw silnikowi. Po kolei: wymień lekkie figury we właściwym momencie, popchnij zewnętrznego piona a, aktywnie użyj króla i promuj."
+        "Passery na obu stronach rozciągają skoczka za mocno.",
+        "Uruchom zewnętrznego passera: a6.",
+        "Skoczek sprintuje z powrotem. Passer jest już zaawansowany."
       ],
       "why": {
-        "2": "a6 wykorzystuje krótkie nogi skoczka. …Sf7 i …Sd6 ledwo zdążą zobaczyć piona, lecz a7 wymaga od czarnych idealnej obrony, podczas gdy goniec i król białych poprawiają się swobodnie. Wolne ruchy gońcem dają skoczkowi potrzebne tempa.",
-        "3": "a5 to dokładna kolejność. Skoczek musi opuścić h8 i biec na stronę hetmańską; tymczasem pion h pozostaje drugą groźbą na drugim skrzydle. Najpierw h5 pozwala czarnemu królowi usunąć jednego piona, zanim skoczek się zwiąże.",
-        "4": "…Sd6+! to blokada. d6 jest ciemnym polem, a biały goniec jest jasnopolowy, więc w ogóle nie może atakować skoczka. Szach zyskuje tempo, a …Kg7 sprowadza króla do obrony. Ruchy skoczka bez blokady pozwalają pionowi ruszyć.",
-        "5": "Sxe6! to nie tylko bicie; to transformacja. Po Kxe6 lekkie figury znikają, a dodatni pion a rozstrzyga końcówkę pionową. Gdy masz lepszą końcówkę skoczka przeciw gońcowi, zawsze licz wymianę na końcówkę pionową.",
-        "6": "Goniec może wpływać na oba skrzydła z jednej sieci przekątnych. Skoczek nie ma takiego zasięgu: każda podróż przeciw jednemu pionowi zostawia drugiego bez opieki. Róg pogarsza problem czarnych, lecz decyduje geografia pionów.",
-        "7": "Blokujący skoczek nadal kontroluje pola we wszystkich kierunkach i może odskoczyć z tempem. Blokujący goniec często staje się ozdobą ściany. Kolor też ma znaczenie: na polu, którego goniec rywala nie kontroluje, skoczek nie może być przez niego kwestionowany."
-      },
-      "options": {
-        "6": [
-          "Otwarte linie i wolne piony na przeciwnych skrzydłach",
-          "Skoczek zaczyna w rogu i jest mniej wart",
-          "Biały goniec jest jasnopolowy, najlepszego koloru"
-        ],
-        "7": [
-          "Blokuje, nie tracąc skoków w żadną stronę",
-          "Nieprzyjacielski król w ogóle nie może go zbić",
-          "Atakuje oba pola promocji każdego wolnego piona"
-        ]
+        "1": "a6 wykorzystuje krótkie nogi skoczka. Wraca za późno; a7 wymaga perfekcyjnej obrony."
       }
     },
     "endgame-theory-opposite-bishops": {
       "title": "Gońce różnych kolorów: forteca",
       "intro": "Kiedy gońce stoją na różnych kolorach, szachownica dzieli się na pół: jeden goniec nigdy nie dotknie pól drugiego. To najlepsza broń na remis w szachach — o ile obrońca zdąży wznieść fortecę na swoim mocnym kolorze.",
       "steps": [
-        "Dwa połączone wolne piony przeciw nagiemu gońcowi — a jednak czarne bronią się na zawsze. Ich król zajmuje a8, jasne pole, którego jego goniec nigdy nie obejmie, a ciemny goniec strzeże b8, pola, przez które muszą przejść piony. Razem zamykają każdą drogę do hetmana.",
-        "Łańcuch, który daje remis. Goniec stanął na a7, tuż przed własnym królem na b8: goniec chroni króla, król chroni gońca. Biały pion na b7 jest zablokowany, a żadna biała figura nie zaatakuje żadnego z tych pól. Ten łańcuch to cała obrona.",
-        "Grasz czarnymi. Piony są jeszcze na piątej linii. Ruszaj w bieg do strefy remisu.",
-        "Biały król doszedł na c6 i wypatruje dróg obu pionów. Postaw gońca na jedynym polu, które się liczy.",
-        "Pion doszedł na b6. Zbuduj niezdobyty łańcuch.",
-        "Dlaczego białe nigdy nie zdobędą tej fortecy, nawet z dwoma wolnymi pionami?",
-        "Twój król stoi na d7, o krok poza strefą remisu. Jaki jest werdykt?",
-        "Broni fortecy przeciw silnikowi. Po kolei: zablokuj b8 gońcem, idź na a7, gdy pion dojdzie na b6, dokończ łańcuch po b7+ …Kb8 i nigdy nie pozwól, by oba pola upadły."
+        "Gońce przeciwnych kolorów dzielą planszę. Król i goniec bronią obu kolorów.",
+        "Biegnij królem szybko do rogu.",
+        "Król w strefie rogu. Twierdza prawie gotowa."
       ],
       "why": {
-        "2": "Król musi dojść do strefy narożnika, zanim piony podjadą: …Gc8! prosto ku b8 i a8. O temp później piony byłyby na szóstej linii, a król dotarłby, gdy łańcuch jest już niemożliwy. Czekanie gońcem też na razie wystarcza, ale planem jest marsz króla.",
-        "3": "…Gb8! blokuje pole, którego potrzebuje pion b. Z b8 goniec może jeszcze iść na a7 i spiąć się z królem, więc oba pola promocji pozostają osłonięte. Czekanie na wielkiej przekątnej też na razie trzyma, ale blokadę trzeba wznieść, zanim pion dojdzie na b6.",
-        "4": "…Ga7! staje przed przyszłym polem króla. Po b7+ …Kb8 łańcuch jest gotowy: goniec chroni króla, król chroni gońca, a biały pion jest przybity do b7. …Gd6? wpada pod pion: b7 nadlatuje z tempem i blokada się wali.",
-        "5": "Piony promują się na a8 (jasne) i b8 (ciemne). Czarny król trzyma jasne pole, jego goniec ciemne — a goniec nigdy nie zmienia koloru. Każda droga prowadzi przez jedno z tych dwóch pól, więc forteca stoi, cokolwiek robią piony.",
-        "6": "Z d7 król jeszcze zdąży: …Gc8, …Kb8, …Ka8 i łańcuch stoi. Z e7 byłoby już za późno — piony dochodzą na szóstą linię, a król przybywa, gdy oba pola promocji są stracone. Strefa jest mała; biegaj wcześnie."
-      },
-      "options": {
-        "5": [
-          "Król i goniec razem obejmują oba kolory promocji",
-          "Piony blokują się nawzajem i nigdy nie ruszą do przodu",
-          "Goniec za darmo weźmie piona przy każdym posunięciu"
-        ],
-        "6": [
-          "Remis, ale tylko jeśli król natychmiast pobiegnie do narożnika",
-          "Przegrana: krok poza strefą to już za dużo",
-          "Remis: sam goniec trzyma oba piony na zawsze"
-        ]
+        "1": "Kc8 pędzi do strefy a8-b8, zanim pionki wejdą. Król trzyma jasne pole; goniec ciemne."
       }
     },
     "endgame-theory-wrong-bishop": {
       "title": "Goniec złego koloru",
       "intro": "Pion wieżowy promuje się na polu narożnym jednego koloru. Jeśli twój goniec nigdy nie dotknie tego koloru, pion nie będzie hetmanem, dopóki król broniący siedzi w narożniku — niezależnie od przewagi materialnej.",
       "steps": [
-        "Białe mają króla, piona wieżowego i gońca — i nie mogą wygrać. Pion promuje na a8, jasnym polu. Goniec na f2 jest ciemnopolem: nigdy nie obejmie a8, cokolwiek by robił. Cała obrona to jedna myśl: trzymać czarnego króla w strefie narożnika a8–b8–c8.",
-        "Narożnik w pełnej krasie. Pion doszedł na a7 i atakuje b8, więc król chowa się na a8. Spójrz teraz na ruchy czarnego króla: b8 jest bite przez piona, b7 przez białego króla, a a7 to sam pion. Jeśli ruch mają czarne, to nie jest szach — to pat. Najlepszy przyjaciel obrońcy.",
-        "Grasz czarnymi. Pion stoi na a5, a biały król już osłania jego marsz. Jedno pole ratuje partię.",
-        "Grasz czarnymi. Biały król stoi na b6, a pion na a6. Wybierz pole narożnika.",
-        "Ruch białych, pion na a7, czarny król na a8. Dlaczego białe nie mogą nawet spróbować wygrać?",
-        "Ten sam materiał, ale czarny król startuje z g7 zamiast z d7. Co się zmienia?",
-        "Utrzymaj remis przeciw silnikowi. Po kolei: pograj królem od razu na c8, odpowiedz na a6 …Kb8, na a7+ …Ka8 i nigdy nie opuszczaj strefy narożnika."
+        "Goniec złego koloru nigdy nie broni pola promocji. Róg trzyma remis.",
+        "Biegnij królem do rogu: Kc8.",
+        "Król w rogu. Pionek zatrzymany na zawsze."
       ],
       "why": {
-        "2": "…Kc8! to jedyny ruch. Król odpowiada potem na a6 …Kb8, a na a7+ …Ka8 — tanec narożnika, a białe nie robią postępu. Każde inne pole przegrywa od razu: …Kd8 albo …Ke8 i pion wraca do domu, gdy król jest jeszcze w drodze.",
-        "3": "…Ka8! to właściwe pole. Po a7+ król wraca na miejsce startu, a białe nie mają postępu: każdy ruch gońca zostawia czarne w pacie albo w wahaniu. …Kc8? przegrywa: po a7 król jest przeganiany wzdłuż ósmej linii, a nowy hetman daje mu pościg.",
-        "4": "Czarny król na a8 nie ma legalnego pola: b8 bije pion, b7 król, a a7 to sam pion. Białe nie dają szacha, więc ruch jakiejkolwiek figury poza królem to pat — remis. Możliwe są tylko ruchy króla, a one nic nie zmieniają.",
-        "5": "Strefa remisu jest malutka: a8, b8 i c8 — i d7, dopóki pion jest jeszcze na a5. Z g7 król potrzebuje czterech ruchów, by dojść na c8, a pion trzech (a6, a7, a8=H). Kolor gońca nigdy się nie zmienia, więc dystans znaczy wszystko — król musi mieszkać blisko narożnika na długo, zanim przyjdzie pion."
-      },
-      "options": {
-        "4": [
-          "Każdy czekający ruch króla od razu daje czarnym pata",
-          "Goniec zostałby zbity, gdyby się zbliżył",
-          "Pion jest związany i nie może promować"
-        ],
-        "5": [
-          "Białe wygrywają: król jest za daleko od narożnika",
-          "Nic się nie zmienia: król i tak zdąży do narożnika",
-          "Białe wygrywają, bo goniec teraz obejmuje a8"
-        ]
+        "1": "Kc8 zdąża do strefy rogu na czas. Kb8 i Ka8 odpowiadają marszowi pionka."
       }
     }
   }

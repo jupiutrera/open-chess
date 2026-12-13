@@ -1,205 +1,19 @@
 {
   "lessons": {
-    "pirc-1": {
-      "title": "Pirc — zuchwałe wyzwanie",
-      "intro": "Pirc pozwala białym zbudować szerokie centrum, a potem atakuje je presją figur, …c5 lub …e5 oraz kontrą na skrzydle hetmańskim. Przestrzeń jest siłą tylko wtedy, gdy przetrwa.",
-      "steps": [
-        "…d6 wygląda skromnie, ale to elastyczny pierwszy ruch. Nie zajmujesz jeszcze centrum; obserwujesz, jaką strukturę pionową wybiorą białe, zanim zdecydujesz się na kontratak.",
-        "…Nf6 atakuje e4 i zwykle wymusza Nc3. To małe zwycięstwo: skoczek blokuje piona c białych, więc najbardziej duszące struktury z obrony królewskoindyjskiej znikają z planszy. Potem …g6 domyka siatkę ciemnych pól.",
-        "Dlaczego ten repertuar wybiera 2…Nf6 przed …g6?",
-        "To atak austriacki: najniebezpieczniejsza odpowiedź białych. Piony na e4, d4 i f4 chcą zagrać e4-e5, lawinę na skrzydle królewskim i ciasnotę. Musisz uderzyć w łańcuch teraz, a nie po roszadzie.",
-        "Yrjölä i Tella wybierają 5…c5. Atakuje to podstawę austriackiego centrum, gdy król białych wciąż jest w centrum. Wariant jest wąski, forsowny i łatwiejszy do kontrolowania niż główna dżungla z …O-O.",
-        "Białe postawiły gońca na c4, jakby czarne nie miały już żadnego ciosu. Wysadź centrum w powietrze.",
-        "Przeciwko spokojnej, klasycznej grze …Bg4 i …Nc6 wywierają presję na d4; potem …e5 to kontra w centrum. Nigdy nie próbujesz trzymać centrum wiecznie — wybierasz moment, by je rozbić.",
-        "Gdy białe grają Be3 i Qd2, goniec c8 może poczekać. …c6 i …b5 przygotowują …b4, uderzając w skoczka na c3, i rozpoczynają kontrę na skrzydle hetmańskim zanim zacznie się plan wymiany przez Bh6.",
-        "Na czym polega centralny układ w obronie Pirc?",
-        "Odbuduj klasycznego Pirca aż do kontrataku …e5. Wypowiadaj każdy powód podczas gry.",
-        "Białe są spokojnie rozwinięte. Rozpocznij presję na d4 swoim gońcem."
-      ],
-      "why": {
-        "2": "Kolejność ruchów ma znaczenie. Po …Nf6 białe muszą bronić e4, a Nc3 blokuje c2-c4. Szybkie …g6 bez …Nf6 może pozwolić na c4, gdy białe wybierają zupełnie inną przewagę przestrzeni.",
-        "5": "…b5! to austriacka sztuczka. …Nxe4 niszczy centralnego piona, …Qa5+ atakuje b5 z szachem, a …Bxc3+ i następnie …Qxb5 kończy likwidację. Materiał jest wyrównany, ale szerokie centrum białych zniknęło.",
-        "8": "Pirc to otwarcie kontratakujące. Jeśli białe utrzymają szerokie centrum w zdrowiu, stoją lepiej; całe twoje zadanie to zmusić to centrum do ruchu, rozluźnić je i zamienić w cel, zanim cię zmiażdży.",
-        "10": "…Bg4! wiąże skoczka na f3. Razem z …Nc6 zamienia solidnego piona d4 białych w cel, wokół którego zbudowany jest cały Pirc."
-      },
-      "options": {
-        "2": [
-          "Atakuje e4 i wabi Nc3, blokując piona c białych",
-          "Przygotowuje od razu …e5, by pierwsze uderzyć w centrum",
-          "Wyklucza agresywny atak austriacki z f4"
-        ],
-        "8": [
-          "Czarne tymczasowo oddają białym przestrzeń, a potem atakują centrum jako cel",
-          "Czarne trzymają solidną skorupę i czekają, aż białe same się przeciągną",
-          "Czarne wcześnie gambitują centralnego piona dla szybkiego rozwoju na skrzydle królewskim"
-        ]
-      },
-      "notes": {
-        "9": {
-          "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
-          "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
-          "5": "Przygotuj fianchetto; twój goniec będzie naciskał ciemne pola i centrum.",
-          "7": "Postaw gońca na długiej przekątnej, zanim zwiążesz się centralnymi pionami.",
-          "9": "Zrób roszadę wcześnie w wariancie klasycznym; bezpieczny król pozwala uderzyć w centrum.",
-          "11": "Zwiąż skoczka i zwiększ presję na d4.",
-          "13": "Dodaj drugiego napastnika na d4; centrum staje się celem, a nie pomnikiem.",
-          "15": "Skwestionuj centrum, gdy twoje figury są już rozwinięte. To jest kontratak Pirca."
-        }
-      },
-      "theirNotes": {
-        "9": {
-          "0": "Białe zajmują centrum i otwierają linie dla rozwoju, ale pion może być atakowany. Odpowiadasz …d6 i zachowujesz elastyczność.",
-          "2": "Białe budują centrum z dwóch pionów i pragną przestrzeni, ale oba piony są stałymi celami. Odpowiadasz …Nf6, atakując e4.",
-          "4": "Białe bronią e4 i rozwijają figury, ale blokują piona c, dopóki skoczek pozostaje na swoim polu. Odpowiadasz …g6, utrzymując płynne centrum.",
-          "6": "Białe rozwijają figury i pilnują d4, ale angażują skoczka przed wyborem przełamania pionowego. Odpowiadasz …Bg7 i kończysz fianchetto.",
-          "8": "Białe przygotowują bezpieczną roszadę i zachowują elastyczność, ale ustawienie jest powolne. Roszujesz, zanim centralne napięcie eksploduje.",
-          "10": "Białe zabezpieczają króla i łączą wieże, ale tracą tempo bez ekspansji. Odpowiadasz …Bg4, zwiększając presję na d4.",
-          "12": "Białe wzmacniają d4 i łączą figury, ale blokują marsz piona e. Odpowiadasz …Nc6 i ponownie atakujesz d4.",
-          "14": "Białe łączą wieże i wspierają ideę Bh6, ale zostawiają d4 statycznie bronione. Odpowiadasz …e5, centralny kontratak."
-        }
-      }
-    },
-    "pirc-2": {
-      "title": "Plany kontrgry",
-      "intro": "Poznaj trzy silniki obrony Pirc: austriacki kontratak …c5, elastyczne wybicie …e5 oraz ekspansję …c6/…b5 na skrzydle hetmańskim.",
-      "steps": [
-        "Po dxc5 nie panikuj z powodu piona. …Qa5 atakuje go i odzyskuje, a potem …Bg4 i …Nc6 naciskają na d4. Figury czarnych stają się aktywne, podczas gdy białe wciąż muszą bronić szerokiego centrum.",
-        "Białe zadają twojemu gońcowi pytanie. Udziel odpowiedzi, która utrzyma ciemne pola przy życiu.",
-        "Dlaczego czarne mogą tu chętnie wymienić gońca na f3?",
-        "Jeśli białe rzucą się do e5, skoczek cofa się bez wstydu. Wysunięty pion staje się haczykiem: …c5 atakuje d4, a …dxe5 lub …f6 mogą sprawić, że cały austriacki łańcuch zniknie.",
-        "Białe przepędziły skoczka i wysunęły wszystko. Znajdź kontratak, który utrzyma czarne przy życiu.",
-        "Plan …c6/…b5 to nie przypadkowe pchanie na skrzydle. Grozi …b4, co rzuca wyzwanie skoczkowi c3, zyskuje miejsce dla …Nbd7 i …Qc7 oraz pyta białe, czy prawdziwym celem jest centrum, czy skrzydło hetmańskie.",
-        "Dlaczego …b5 jest w tej pozycji trafne czasowo?",
-        "Gdy białe zamykają przez d5, gra zmienia kształt. Teraz kontra przez …c6, …f5 lub …b5 na skrzydle hetmańskim liczy się bardziej niż sam pion. Zamknięte centrum daje ci czas na przegrupowanie.",
-        "Ten sam mózg 1…d6 działa po 1.d4. Jeśli białe zajmują centrum przez c4 i d4, …e5 to bezpośrednie pytanie. Możesz przejść do niezależnej gry w typie angielskim zamiast biernej obrony.",
-        "Powtórz austriacki kontratak, aż każda czarna figura dołączy do presji na d4.",
-        "Białe zbiły twojego piona c. Odzyskaj go z aktywnością zamiast panikować."
-      ],
-      "why": {
-        "1": "…Bxf3! to nie oddawanie „dobrego” gońca za darmo. Usuwa obrońcę d4 i e5, zanim g4 go uwięzi, a potem czarne roszują z zachowaną presją. Pirc to kontrola, nie cześć dla figur.",
-        "2": "Goniec nie jest zły, ale jest narażony na g4 i mniej ważny niż skoczek trzymający centrum białych w ryzach. Wymień figurę, której białe potrzebują, a nie tę, do której jesteś emocjonalnie przywiązany.",
-        "4": "…c5! atakuje d4, zanim białe umocnią e5. Bierne ruchy zostawiają piona e4 i przestrzeń białych nietknięte; to uderzenie zamienia centrum białych w pole bitwy.",
-        "6": "…b5 grozi b4, odciągając skoczka c3 od obrony e4. Ruch działa, bo czarne pozostają elastyczne: król nie jest związany, a goniec czarnych pól może jeszcze wybrać swoje stanowisko.",
-        "10": "…Qa5! atakuje piona c5 i utrzymuje hetmana aktywnego. Pirc często oddaje materiał natychmiast w zamian za presję figur."
-      },
-      "options": {
-        "2": [
-          "Skoczek był kluczowym obrońcą centrum, a goniec nie miał dobrego odwrotu",
-          "Zmusza białe do odbicia pionem g, co rujnuje strukturę na skrzydle królewskim",
-          "Czarnopolowy… nie: biały goniec czarnych jest tu złą figurą, więc każda wymiana poprawia grę czarnych"
-        ],
-        "6": [
-          "Grozi …b4, odpędzając obrońcę e4, zanim białe się skoordynują",
-          "Zdobywa przestrzeń na skrzydle hetmańskim i przygotowuje długą roszadę za pionami",
-          "Przygotowuje …Gb7, by naciskać e4 wzdłuż długiej jasnopolowej przekątnej"
-        ]
-      },
-      "notes": {
-        "9": {
-          "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
-          "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
-          "5": "Przygotuj fianchetto; twój goniec będzie naciskał ciemne pola i centrum.",
-          "7": "Postaw gońca na długiej przekątnej, zanim zwiążesz się centralnymi pionami.",
-          "9": "Uderz w podstawę łańcucha pionów, zanim f4–f5 i e4–e5 staną się trwałe.",
-          "11": "Atakuj c5 i zwiąż odbicie; nie panikuj z powodu piona.",
-          "13": "Odzyskaj piona z aktywnością; twój hetman jest centralny, ale trudny do przepędzenia.",
-          "15": "Zwiąż kolejnego obrońcę centrum i zadawaj dalej pytania.",
-          "17": "Wycofaj się z celem: hetman pozostaje aktywny i utrzymuje presję na centrum.",
-          "19": "Znów zaatakuj d4 i dokończ rozwój; aktywność to twoja rekompensata."
-        }
-      },
-      "theirNotes": {
-        "9": {
-          "0": "Białe zajmują centrum i otwierają linie dla rozwoju, ale pion może być atakowany. Odpowiadasz …d6 i zachowujesz elastyczność.",
-          "2": "Białe budują centrum z dwóch pionów i pragną przestrzeni, ale oba piony są stałymi celami. Odpowiadasz …Nf6, atakując e4.",
-          "4": "Białe bronią e4 i rozwijają figury, ale blokują piona c, dopóki skoczek pozostaje na swoim polu. Odpowiadasz …g6, utrzymując płynne centrum.",
-          "6": "Białe zdobywają maksymalnie dużo przestrzeni i przygotowują e5, ale wysunięty łańcuch staje się celem. Odpowiadasz …Bg7 i celujesz w jego podstawę.",
-          "8": "Białe rozwijają figury i wspierają e5, ale d4 zależy od obrony figurami. Odpowiadasz …c5, zanim łańcuch się utwardzi.",
-          "10": "Białe zwalniają centralne napięcie i zdobywają tymczasowego piona, ale otwierają linie do centrum. Odpowiadasz …Qa5 i atakujesz c5.",
-          "12": "Białe rozwijają się aktywnie i osłaniają króla, ale zostawiają dodatkowego piona bez obrony. Odpowiadasz …Qxc5 i odzyskujesz go.",
-          "14": "Białe przesadnie chronią e4 i przygotowują roszadę, ale oddają inicjatywę. Odpowiadasz …Bg4 i wiążesz kolejnego obrońcę.",
-          "16": "Biały podważa wiązanie i wzmacnia d4, ale daje twojemu hetmanowi użyteczne wycofanie. Odpowiadasz …Qa5 i utrzymujesz presję.",
-          "18": "Biały wreszcie usuwa króla z centrum, ale pozostawia d4 związane figurami. Odpowiadasz …Nc6 i dodajesz ostatniego atakującego."
-        }
-      }
-    },
-    "pirc-3": {
-      "title": "Spal wielkie centrum",
-      "intro": "Taktyka obrony Pirc karze chciwość i nadmierne rozpasanie. Naucz się wycofywać w porę, uderzać w podstawę i zbierać materiał, który białe zostawiają.",
-      "steps": [
-        "Austriackie centrum wygląda przerażająco, ale każdy wysunięty pion to także haczyk. Gdy czarne zagrają …c5, białe muszą liczyć każde bicie; „więcej przestrzeni” stało się „więcej celów”.",
-        "Białe pchają przed rozwojem. Uratuj skoczka, a potem natychmiast uderz w łańcuch pionowy.",
-        "Figury białych roią się wszędzie, ale goniec na b5 jest luźny. Rozpocznij forsowną sekwencję.",
-        "Białe właśnie pchnęły e5 o ruch za późno. Usuń łańcuch i zbierz to, co spadnie.",
-        "Czasem wybicie …e5 likwiduje wszystko. Nie mierz pozycji samą strukturą pionową: aktywność wieży, gońca i skoczka czarnych może w pełni zrekompensować nieco luźne ustawienie.",
-        "Białe właśnie zbiły na e5 w środkowej grze bez hetmanów. Użyj podwójnego bicia.",
-        "Białe pospieszyły z Bh6 przed zabezpieczeniem skoczka c3. Przepędź go, a potem zabierz to, czego pilnował.",
-        "Białe mogą teraz wymienić hetmany. Dlaczego czarne nie stoją automatycznie gorzej?",
-        "Odbuduj austriackie wycofanie: uratuj skoczka, potem uderz w podstawę przez …c5.",
-        "Białe poświęciły ruchy na skrzydła. Skwestionuj centrum, zanim się utwardzi."
-      ],
-      "why": {
-        "1": "…Nfd7! to odwrót z celem. …c5! następuje natychmiast, bo pion e5 jest silny tylko wtedy, gdy d4 jest bronione. Nigdy nie pozwól, by lawina białych stała się trwała.",
-        "2": "…Bxb5! wabi skoczka na b5, gdzie …Qa5+ atakuje go z szachem. Po c3 …Qxb5 zbiera figurę. Czarne wciąż muszą szanować skoczki białych, ale pierwszy punkt to materiał.",
-        "3": "…dxe5! najpierw usuwa wysuniętego piona. Po fxe5 hetman zbiera luźnego piona na e5. Białe pchnęły centrum bez wystarczającej liczby obrońców — austriacka lawina wyparowuje.",
-        "5": "…Nxe4! bierze piona centralnego. Jeśli białe odbiją skoczka, …Bxe5 wygrywa skoczka na e5. Sekwencja wymienia skoczka za skoczka, ale zostawia czarne z czystym pionem więcej.",
-        "6": "…b4! uderza w jedynego obrońcę e4. Po Nd1 …Nxe4 wygrywa piona, bo skoczek, który go pilnował, został przepędzony. Pchnięcie na skrzydle hetmańskim było taktyczne, nie tylko pozycyjne.",
-        "7": "Po Qxd8 czarne mogą odbić wieżą i grać dalej aktywnie. Prawdziwe zagrożenie to nie sama wymiana hetmanów, lecz leniwe zbieranie materiału — jak pokazuje trik …Nxe4/…Bxe5.",
-        "9": "…d5! to bezpośrednie pytanie. Ponieważ białe zainwestowały w h3 i a4, centrum jest słabiej wsparte, niż wygląda."
-      },
-      "options": {
-        "7": [
-          "Wieża może odbić, a aktywne figury czarnych liczą się bardziej niż rozluźniona struktura",
-          "Po wymianie hetmanów czarne po prostu wygrywają siłą piona e4 natychmiastowym …Sxe4",
-          "Białe jeszcze nie zrobiły roszady, więc wymiana hetmanów zostawia ich króla odsłoniętego w centrum"
-        ]
-      },
-      "notes": {
-        "8": {
-          "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
-          "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
-          "5": "Przygotuj fianchetto; twój goniec będzie naciskał ciemne pola i centrum.",
-          "7": "Postaw gońca na długiej przekątnej, zanim zwiążesz się centralnymi pionami.",
-          "9": "Wycofaj się bez wstydu; wysunięty pion e jest teraz stałym celem.",
-          "11": "Zaatakuj podstawę, zanim białe się umocnią. Lawina przetrwa tylko, dopóki d4 jest bezpieczne."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Białe zajmują centrum i otwierają linie dla rozwoju, ale pion może być atakowany. Odpowiadasz …d6 i zachowujesz elastyczność.",
-          "2": "Białe budują centrum z dwóch pionów i pragną przestrzeni, ale oba piony są stałymi celami. Odpowiadasz …Nf6, atakując e4.",
-          "4": "Białe bronią e4 i rozwijają figury, ale blokują piona c, dopóki skoczek pozostaje na swoim polu. Odpowiadasz …g6, utrzymując płynne centrum.",
-          "6": "Białe zdobywają maksymalnie dużo przestrzeni i przygotowują e5, ale wysunięty łańcuch staje się celem. Odpowiadasz …Bg7 i celujesz w jego podstawę.",
-          "8": "Biały zdobywa przestrzeń i atakuje twojego skoczka, ale przesuwa łańcuch w stały cel. Wycofujesz się …Nfd7 i zachowujesz kontrgrę.",
-          "10": "Biały rozwija figury i chroni d4, ale nie może zniwelować nadmiernie wysuniętego pionka e5. Odpowiadasz …c5 przeciw podstawie łańcucha."
-        }
-      }
-    },
     "pirc-setup": {
       "title": "Zbuduj Pirca od pierwszego ruchu",
       "intro": "Pirc działa tylko wtedy, gdy ustawienie jest automatyczne. Zagrywaj jeden spójny repertuar …d6, …Nf6 i …g6 na pamięć: najpierw z prowadzeniem, potem z pamięci, a na końcu przeciwko pięciu głównym atakującym konfiguracjom białych.",
       "steps": [
-        "To jest maszyna Pirca: goniec na g7, król bezpieczny, figury naciskają d4, a potem …e5 kwestionuje centrum. Zbuduj tę maszynę sam.",
-        "Zagraj ustawienie klasyczne — podążaj za strzałkami i czytaj, dlaczego każdy ruch czarnych ma znaczenie.",
+        "To jest maszyna Pirca, goniec na g7, król bezpieczny, figury naciskają d4.",
+        "Zagraj ustawienie klasyczne, podążaj za strzałkami i czytaj.",
         "Teraz zbuduj klasycznego Pirca z pamięci.",
-        "Dlaczego w tym repertuarze …Nf6 musi nastąpić przed …g6?",
-        "Białe wybierają atak austriacki. Podążaj za strzałkami: uderz w łańcuch pionów przez …c5.",
+        "Białe wybierają atak austriacki.",
         "Austriacki kontratak z pamięci.",
-        "Białe budują atak 150 z Be3 i Qd2. Z pamięci: użyj …c6 i …b5.",
-        "Białe też grają fianchetto. Z pamięci: dokończ rozwój, potem uderz …e5.",
-        "Białe tracą czas na h3 i a4. Z pamięci: zostań zwarty, potem uderz …d5.",
-        "Poznałeś pięć konfiguracji białych. Pierwsze trzy ruchy nigdy się nie zmieniają; potem atakuj dokładnie to centrum, które białe zbudowały. Przestrzeń jest silna tylko wtedy, gdy nie da się w nią uderzyć."
+        "Białe budują atak 150 z Be3 i Qd2.",
+        "Białe też grają fianchetto.",
+        "Białe tracą czas na h3 i a4.",
+        "Poznałeś pięć konfiguracji białych."
       ],
-      "why": {
-        "3": "Kolejność ruchów to klucz. …Nf6 zmusza białe do poświęcenia ruchu na obronę e4; po Nc3 pion c jest zablokowany, więc najbardziej duszące struktury z c4 znikają."
-      },
-      "options": {
-        "3": [
-          "Atakuje e4 i zwykle prowokuje Nc3, blokując piona c białych",
-          "Najpierw rozwija figurę, by czarne mogły szybciej zrobić krótką roszadę",
-          "Uniemożliwia białym zagranie f4 i zbudowanie ataku austriackiego"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
@@ -221,6 +35,16 @@
           "13": "Dodaj drugiego napastnika na d4; centrum staje się celem, a nie pomnikiem.",
           "15": "Skwestionuj centrum, gdy twoje figury są już rozwinięte. To jest kontratak Pirca."
         },
+        "3": {
+          "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
+          "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
+          "5": "Przygotuj fianchetto; twój goniec będzie naciskał ciemne pola i centrum.",
+          "7": "Postaw gońca na długiej przekątnej, zanim zwiążesz się centralnymi pionami.",
+          "9": "Uderz w podstawę łańcucha pionów, zanim f4–f5 i e4–e5 staną się trwałe.",
+          "11": "Atakuj c5 i zwiąż odbicie; nie panikuj z powodu piona.",
+          "13": "Odzyskaj piona z aktywnością; twój hetman jest centralny, ale trudny do przepędzenia.",
+          "15": "Zwiąż kolejnego obrońcę centrum i zadawaj dalej pytania."
+        },
         "4": {
           "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
           "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
@@ -235,21 +59,11 @@
           "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
           "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
           "5": "Przygotuj fianchetto; twój goniec będzie naciskał ciemne pola i centrum.",
-          "7": "Postaw gońca na długiej przekątnej, zanim zwiążesz się centralnymi pionami.",
-          "9": "Uderz w podstawę łańcucha pionów, zanim f4–f5 i e4–e5 staną się trwałe.",
-          "11": "Atakuj c5 i zwiąż odbicie; nie panikuj z powodu piona.",
-          "13": "Odzyskaj piona z aktywnością; twój hetman jest centralny, ale trudny do przepędzenia.",
-          "15": "Zwiąż kolejnego obrońcę centrum i zadawaj dalej pytania."
-        },
-        "6": {
-          "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
-          "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
-          "5": "Przygotuj fianchetto; twój goniec będzie naciskał ciemne pola i centrum.",
           "7": "Utrzymaj elastyczne centrum i przygotuj …b5, zanim zdecydujesz o pozycji króla.",
           "9": "Rozszerzaj się z ideami tempowymi: …b4 przepędzi skoczka broniącego e4.",
           "11": "Dokończ fianchetto, zanim zroszujesz w stronę ataku białych."
         },
-        "7": {
+        "6": {
           "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
           "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
           "5": "Przygotuj fianchetto; twój goniec będzie naciskał ciemne pola i centrum.",
@@ -257,7 +71,7 @@
           "9": "Zroszuj przed kontrogry; przeciw fianchetto najważniejsze jest tempo rozwoju.",
           "11": "Uderz w centrum, gdy skoczki białych nie mają swojego zwykłego pola f3."
         },
-        "8": {
+        "7": {
           "1": "Pierwszy ruch zostaw elastyczny. Skontrujesz centrum białych, gdy pokaże swój kształt.",
           "3": "Atakuj e4 od razu i zmuś białe do obrony, zanim rozwiną się swobodnie.",
           "5": "Przygotuj fianchetto; twój goniec będzie naciskał ciemne pola i centrum.",
@@ -288,11 +102,21 @@
           "12": "Białe wzmacniają d4 i łączą figury, ale blokują marsz piona e. Odpowiadasz …Nc6 i ponownie atakujesz d4.",
           "14": "Białe łączą wieże i wspierają ideę Bh6, ale zostawiają d4 statycznie bronione. Odpowiadasz …e5, centralny kontratak."
         },
+        "3": {
+          "0": "Białe zajmują centrum i otwierają linie dla rozwoju, ale pion może być atakowany. Odpowiadasz …d6 i zachowujesz elastyczność.",
+          "2": "Białe budują centrum z dwóch pionów i pragną przestrzeni, ale oba piony są stałymi celami. Odpowiadasz …Nf6, atakując e4.",
+          "4": "Białe bronią e4 i rozwijają figury, ale blokują piona c, dopóki skoczek pozostaje na swoim polu. Odpowiadasz …g6, utrzymując płynne centrum.",
+          "6": "Białe zdobywają maksymalnie dużo przestrzeni i przygotowują e5, ale wysunięty łańcuch staje się celem.",
+          "8": "Białe rozwijają figury i wspierają e5, ale d4 zależy od obrony figurami. Odpowiadasz …c5, zanim łańcuch się utwardzi.",
+          "10": "Białe zwalniają centralne napięcie i zdobywają tymczasowego piona, ale otwierają linie do centrum. Odpowiadasz …Qa5 i atakujesz c5.",
+          "12": "Białe rozwijają się aktywnie i osłaniają króla, ale zostawiają dodatkowego piona bez obrony. Odpowiadasz …Qxc5 i odzyskujesz go.",
+          "14": "Białe przesadnie chronią e4 i przygotowują roszadę, ale oddają inicjatywę. Odpowiadasz …Bg4 i wiążesz kolejnego obrońcę."
+        },
         "4": {
           "0": "Białe zajmują centrum i otwierają linie dla rozwoju, ale pion może być atakowany. Odpowiadasz …d6 i zachowujesz elastyczność.",
           "2": "Białe budują centrum z dwóch pionów i pragną przestrzeni, ale oba piony są stałymi celami. Odpowiadasz …Nf6, atakując e4.",
           "4": "Białe bronią e4 i rozwijają figury, ale blokują piona c, dopóki skoczek pozostaje na swoim polu. Odpowiadasz …g6, utrzymując płynne centrum.",
-          "6": "Białe zdobywają maksymalnie dużo przestrzeni i przygotowują e5, ale wysunięty łańcuch staje się celem. Odpowiadasz …Bg7 i celujesz w jego podstawę.",
+          "6": "Białe zdobywają maksymalnie dużo przestrzeni i przygotowują e5, ale wysunięty łańcuch staje się celem.",
           "8": "Białe rozwijają figury i wspierają e5, ale d4 zależy od obrony figurami. Odpowiadasz …c5, zanim łańcuch się utwardzi.",
           "10": "Białe zwalniają centralne napięcie i zdobywają tymczasowego piona, ale otwierają linie do centrum. Odpowiadasz …Qa5 i atakujesz c5.",
           "12": "Białe rozwijają się aktywnie i osłaniają króla, ale zostawiają dodatkowego piona bez obrony. Odpowiadasz …Qxc5 i odzyskujesz go.",
@@ -302,29 +126,19 @@
           "0": "Białe zajmują centrum i otwierają linie dla rozwoju, ale pion może być atakowany. Odpowiadasz …d6 i zachowujesz elastyczność.",
           "2": "Białe budują centrum z dwóch pionów i pragną przestrzeni, ale oba piony są stałymi celami. Odpowiadasz …Nf6, atakując e4.",
           "4": "Białe bronią e4 i rozwijają figury, ale blokują piona c, dopóki skoczek pozostaje na swoim polu. Odpowiadasz …g6, utrzymując płynne centrum.",
-          "6": "Białe zdobywają maksymalnie dużo przestrzeni i przygotowują e5, ale wysunięty łańcuch staje się celem. Odpowiadasz …Bg7 i celujesz w jego podstawę.",
-          "8": "Białe rozwijają figury i wspierają e5, ale d4 zależy od obrony figurami. Odpowiadasz …c5, zanim łańcuch się utwardzi.",
-          "10": "Białe zwalniają centralne napięcie i zdobywają tymczasowego piona, ale otwierają linie do centrum. Odpowiadasz …Qa5 i atakujesz c5.",
-          "12": "Białe rozwijają się aktywnie i osłaniają króla, ale zostawiają dodatkowego piona bez obrony. Odpowiadasz …Qxc5 i odzyskujesz go.",
-          "14": "Białe przesadnie chronią e4 i przygotowują roszadę, ale oddają inicjatywę. Odpowiadasz …Bg4 i wiążesz kolejnego obrońcę."
+          "6": "Białe rozwijają się w stronę Bh6 i wspierają centrum, ale zbyt wcześnie zdradzają plan ataku. Odpowiadasz …c6 i zachowujesz elastyczność.",
+          "8": "Białe łączą hetmana i gońca dla Bh6, ale pozostawiają hetmańskie skrzydło z małą liczbą obrońców. Odpowiadasz …b5 i rozszerzasz pozycję.",
+          "10": "Białe wzmacniają e4 i ograniczają …Ng4, ale osłabiają ciemne pola i opóźniają rozwój. Odpowiadasz …Bg7 i dopełniasz swojej skorupy."
         },
         "6": {
           "0": "Białe zajmują centrum i otwierają linie dla rozwoju, ale pion może być atakowany. Odpowiadasz …d6 i zachowujesz elastyczność.",
           "2": "Białe budują centrum z dwóch pionów i pragną przestrzeni, ale oba piony są stałymi celami. Odpowiadasz …Nf6, atakując e4.",
           "4": "Białe bronią e4 i rozwijają figury, ale blokują piona c, dopóki skoczek pozostaje na swoim polu. Odpowiadasz …g6, utrzymując płynne centrum.",
-          "6": "Białe rozwijają się w stronę Bh6 i wspierają centrum, ale zbyt wcześnie zdradzają plan ataku. Odpowiadasz …c6 i zachowujesz elastyczność.",
-          "8": "Białe łączą hetmana i gońca dla Bh6, ale pozostawiają hetmańskie skrzydło z małą liczbą obrońców. Odpowiadasz …b5 i rozszerzasz pozycję.",
-          "10": "Białe wzmacniają e4 i ograniczają …Ng4, ale osłabiają ciemne pola i opóźniają rozwój. Odpowiadasz …Bg7 i dopełniasz swojej skorupy."
-        },
-        "7": {
-          "0": "Białe zajmują centrum i otwierają linie dla rozwoju, ale pion może być atakowany. Odpowiadasz …d6 i zachowujesz elastyczność.",
-          "2": "Białe budują centrum z dwóch pionów i pragną przestrzeni, ale oba piony są stałymi celami. Odpowiadasz …Nf6, atakując e4.",
-          "4": "Białe bronią e4 i rozwijają figury, ale blokują piona c, dopóki skoczek pozostaje na swoim polu. Odpowiadasz …g6, utrzymując płynne centrum.",
           "6": "Białe kopiują fianchetto i dążą do solidnej skorupy, ale tracą czas i centralne ambicje. Odpowiadasz …Bg7 symetrycznie.",
           "8": "Białe stawiają gońca na długiej przekątnej i kontrolują e4, ale nie wywierają na ciebie presji. Roszujesz przed uderzeniem.",
-          "10": "Białe rozwijają się, zachowując elastyczność piona f, ale skoczek nie może mocno walczyć o centrum. Odpowiadasz …e5, zanim Białe się skonsolidują."
+          "10": "Białe rozwijają się, zachowując elastyczność piona f, ale skoczek nie może mocno walczyć o centrum."
         },
-        "8": {
+        "7": {
           "0": "Białe zajmują centrum i otwierają linie dla rozwoju, ale pion może być atakowany. Odpowiadasz …d6 i zachowujesz elastyczność.",
           "2": "Białe budują centrum z dwóch pionów i pragną przestrzeni, ale oba piony są stałymi celami. Odpowiadasz …Nf6, atakując e4.",
           "4": "Białe bronią e4 i rozwijają figury, ale blokują piona c, dopóki skoczek pozostaje na swoim polu. Odpowiadasz …g6, utrzymując płynne centrum.",
@@ -333,6 +147,58 @@
           "10": "Biały ogranicza …b5 i zdobywa przestrzeń na skrzydle hetmańskim, ale traci kolejne tempo poza centrum. Najpierw roszujesz.",
           "12": "Biały wreszcie rozwija figury i stabilizuje e4, ale inwestycje na skrzydle pozostają. Odpowiadasz …d5, zanim centrum się utrwali."
         }
+      }
+    },
+    "pirc-1": {
+      "title": "Pirc — zuchwałe wyzwanie",
+      "intro": "Pirc pozwala białym zbudować szerokie centrum, a potem atakuje je presją figur, …c5 lub …e5 oraz kontrą na skrzydle hetmańskim. Przestrzeń jest siłą tylko wtedy, gdy przetrwa.",
+      "steps": [
+        "…d6 wygląda skromnie, ale to elastyczny pierwszy ruch.",
+        "Wysadź centrum w powietrze.",
+        "Białe są spokojnie rozwinięte. Rozpocznij presję na d4 swoim gońcem.",
+        "…Bg4! wiąże skoczka na f3."
+      ],
+      "why": {
+        "1": "…b5! to austriacka sztuczka. …Nxe4 niszczy centralnego piona, …Qa5+ atakuje b5 z szachem, a …Bxc3+ i następnie …Qxb5 kończy likwidację. Materiał jest wyrównany, ale szerokie centrum białych zniknęło.",
+        "2": "…Bg4! wiąże skoczka na f3. Razem z …Nc6 zamienia solidnego piona d4 białych w cel, wokół którego zbudowany jest cały Pirc."
+      }
+    },
+    "pirc-2": {
+      "title": "Plany kontrgry",
+      "intro": "Poznaj trzy silniki obrony Pirc: austriacki kontratak …c5, elastyczne wybicie …e5 oraz ekspansję …c6/…b5 na skrzydle hetmańskim.",
+      "steps": [
+        "Po dxc5 nie panikuj z powodu piona.",
+        "Udziel odpowiedzi, która utrzyma ciemne pola przy życiu.",
+        "Znajdź kontratak, który utrzyma czarne przy życiu.",
+        "Odzyskaj go z aktywnością zamiast panikować.",
+        "…Qa5! atakuje piona c5 i utrzymuje hetmana aktywnego."
+      ],
+      "why": {
+        "1": "…Bxf3! to nie oddawanie „dobrego” gońca za darmo. Usuwa obrońcę d4 i e5, zanim g4 go uwięzi, a potem czarne roszują z zachowaną presją.",
+        "2": "…c5! atakuje d4, zanim białe umocnią e5. Bierne ruchy zostawiają piona e4 i przestrzeń białych nietknięte; to uderzenie zamienia centrum białych w pole bitwy.",
+        "3": "…Qa5! atakuje piona c5 i utrzymuje hetmana aktywnego. Pirc często oddaje materiał natychmiast w zamian za presję figur."
+      }
+    },
+    "pirc-3": {
+      "title": "Spal wielkie centrum",
+      "intro": "Taktyka obrony Pirc karze chciwość i nadmierne rozpasanie. Naucz się wycofywać w porę, uderzać w podstawę i zbierać materiał, który białe zostawiają.",
+      "steps": [
+        "Austriackie centrum wygląda przerażająco, ale każdy wysunięty pion to także haczyk.",
+        "Uratuj skoczka, a potem natychmiast uderz w łańcuch pionowy.",
+        "Rozpocznij forsowną sekwencję.",
+        "Usuń łańcuch i zbierz to, co spadnie.",
+        "Użyj podwójnego bicia.",
+        "Przepędź go, a potem zabierz to, czego pilnował.",
+        "Białe poświęciły ruchy na skrzydła. Skwestionuj centrum, zanim się utwardzi.",
+        "…d5! to bezpośrednie pytanie."
+      ],
+      "why": {
+        "1": "…Nfd7! to odwrót z celem. …c5! następuje natychmiast, bo pion e5 jest silny tylko wtedy, gdy d4 jest bronione. Nigdy nie pozwól, by lawina białych stała się trwała.",
+        "2": "…Bxb5! wabi skoczka na b5, gdzie …Qa5+ atakuje go z szachem. Po c3 …Qxb5 zbiera figurę. Czarne wciąż muszą szanować skoczki białych, ale pierwszy punkt to materiał.",
+        "3": "…dxe5! najpierw usuwa wysuniętego piona. Po fxe5 hetman zbiera luźnego piona na e5. Białe pchnęły centrum bez wystarczającej liczby obrońców — austriacka lawina wyparowuje.",
+        "4": "…Nxe4! bierze piona centralnego. Jeśli białe odbiją skoczka, …Bxe5 wygrywa skoczka na e5. Sekwencja wymienia skoczka za skoczka, ale zostawia czarne z czystym pionem więcej.",
+        "5": "…b4! uderza w jedynego obrońcę e4. Po Nd1 …Nxe4 wygrywa piona, bo skoczek, który go pilnował, został przepędzony. Pchnięcie na skrzydle hetmańskim było taktyczne, nie tylko pozycyjne.",
+        "6": "…d5! to bezpośrednie pytanie. Ponieważ białe zainwestowały w h3 i a4, centrum jest słabiej wsparte, niż wygląda."
       }
     }
   },

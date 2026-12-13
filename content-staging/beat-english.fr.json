@@ -4,27 +4,16 @@
       "title": "Affronte l’Anglaise dès le premier coup",
       "intro": "Tu vas répondre à 1.c4 par ...e5 et jouer toi-même la sicilienne inversée : le coup principal ...d5, le clouage ...Fb4 et les branches à fianchetto lent.",
       "steps": [
-        "Voici le tableau anti-Anglaise : les Blancs ont échangé un pion de flanc contre votre pion central, mais votre cavalier est actif, le développement est facile et la dame est restée à la maison.",
-        "Jouez la réponse principale de la Sicilienne inversée, guidé coup par coup.",
+        "Voici le tableau anti-Anglaise.",
+        "Jouez la réponse principale de la Sicilienne inversée.",
         "Répétez de mémoire la réponse principale ...d5.",
-        "Pourquoi ...e5 répond-il si directement à l'Anglaise ?",
-        "Les Blancs développent les deux cavaliers. Parcourez le clouage ...Bb4 et la poussée ...e4 au bon moment.",
+        "Les Blancs développent les deux cavaliers.",
         "Répétez de mémoire la réponse des quatre cavaliers à l'Anglaise.",
-        "Les Blancs gardent un petit centre avec d3. De mémoire, frappez quand même avec ...d5.",
+        "Les Blancs gardent un petit centre avec d3.",
         "Les Blancs fianchettent immédiatement. Apprenez la réponse centrale directe.",
         "Répétez de mémoire la réponse au fianchetto précoce.",
-        "Quatre formes, une seule logique : ne copiez pas l'Anglaise. Frappez le centre avec ...d5, reprenez activement, et n'utilisez clouages ou poussées de pions que lorsqu'ils gagnent du temps réel."
+        "Quatre formes, une seule logique : ne copiez pas l'Anglaise."
       ],
-      "why": {
-        "3": "L'Anglaise est une structure sicilienne aux couleurs inversées. ...e5 revendique l'espace central et force les Blancs à prouver que le tempo supplémentaire compte."
-      },
-      "options": {
-        "3": [
-          "Cela donne aux Noirs une Sicilienne inversée et empêche les Blancs de cacher le centre pour toujours",
-          "Il attaque tout de suite le pion c4 et oblige les Blancs à le défendre par d3 ou b3",
-          "Il empêche le fianchetto blanc en g2, car le pion e5 couvre la grande diagonale"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
@@ -44,6 +33,15 @@
           "11": "Développez le dernier cavalier et pressionnez d4 avant l'expansion blanche.",
           "13": "Préparez le roque et gardez le fou souple face à la grande diagonale."
         },
+        "3": {
+          "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
+          "3": "Développez vers e4 et d5 ; ce cavalier appartient ici avant l'ouverture du centre.",
+          "5": "Développez et disputez d4 ; ne copiez pas passivement.",
+          "7": "Clouez le cavalier qui contrôle e4 et d5.",
+          "9": "Roquez avant que la tension centrale n'ouvre les lignes.",
+          "11": "Avancez seulement maintenant : cette poussée attaque le cavalier en f3 et prend de l'espace au centre.",
+          "13": "Échangez au bon moment et laissez aux Blancs des pions d'aile dame endommagés."
+        },
         "4": {
           "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
           "3": "Développez vers e4 et d5 ; ce cavalier appartient ici avant l'ouverture du centre.",
@@ -56,28 +54,19 @@
         "5": {
           "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
           "3": "Développez vers e4 et d5 ; ce cavalier appartient ici avant l'ouverture du centre.",
-          "5": "Développez et disputez d4 ; ne copiez pas passivement.",
-          "7": "Clouez le cavalier qui contrôle e4 et d5.",
-          "9": "Roquez avant que la tension centrale n'ouvre les lignes.",
-          "11": "Avancez seulement maintenant : cette poussée attaque le cavalier en f3 et prend de l'espace au centre.",
-          "13": "Échangez au bon moment et laissez aux Blancs des pions d'aile dame endommagés."
-        },
-        "6": {
-          "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
-          "3": "Développez vers e4 et d5 ; ce cavalier appartient ici avant l'ouverture du centre.",
           "5": "Frappez immédiatement et faites échanger aux Blancs un pion de flanc contre votre pion central.",
           "7": "Reprenez du cavalier, pas de la dame, pour ne pas perdre de tempo.",
           "9": "Gardez le cavalier actif, évitez les échanges et surveillez c4 et d5.",
           "11": "Développez le dernier cavalier et pressionnez d4 avant l'expansion blanche."
         },
-        "7": {
+        "6": {
           "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
           "3": "Frappez avant que le fianchetto ne soit confortable ; l'espace central est votre compensation.",
           "5": "Développez avec tempo, en attaquant le pion d5 tout en gardant la dame à la maison.",
           "7": "Reprenez du cavalier et centralisez-le sans exposer la dame.",
           "9": "Gardez le cavalier actif et surveillez les cases claires affaiblies autour de c4."
         },
-        "8": {
+        "7": {
           "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
           "3": "Frappez avant que le fianchetto ne soit confortable ; l'espace central est votre compensation.",
           "5": "Développez avec tempo, en attaquant le pion d5 tout en gardant la dame à la maison.",
@@ -104,6 +93,15 @@
           "10": "Les Blancs développent, contrôlent e5 et préparent le roque.",
           "12": "Les Blancs sécurisent le roi avant l'expansion à l'aile dame."
         },
+        "3": {
+          "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
+          "2": "Les Blancs développent et ajoutent un second contrôleur sur d5 et e4.",
+          "4": "Les Blancs développent directement et tentent de contrôler e4 avant votre avancée.",
+          "6": "Les Blancs préparent Bg2, espérant que la grande diagonale disciplinera votre centre.",
+          "8": "Les Blancs complètent le fianchetto et surveillent vos pions centraux.",
+          "10": "Les Blancs roquent avant d'utiliser les pions de l'aile dame.",
+          "12": "Les Blancs avancent, attaquant e4 et espérant que votre pion devienne surchargé."
+        },
         "4": {
           "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
           "2": "Les Blancs développent et ajoutent un second contrôleur sur d5 et e4.",
@@ -116,28 +114,19 @@
         "5": {
           "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
           "2": "Les Blancs développent et ajoutent un second contrôleur sur d5 et e4.",
-          "4": "Les Blancs développent directement et tentent de contrôler e4 avant votre avancée.",
-          "6": "Les Blancs préparent Bg2, espérant que la grande diagonale disciplinera votre centre.",
-          "8": "Les Blancs complètent le fianchetto et surveillent vos pions centraux.",
-          "10": "Les Blancs roquent avant d'utiliser les pions de l'aile dame.",
-          "12": "Les Blancs avancent, attaquant e4 et espérant que votre pion devienne surchargé."
-        },
-        "6": {
-          "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
-          "2": "Les Blancs développent et ajoutent un second contrôleur sur d5 et e4.",
           "4": "Les Blancs gardent un petit centre et attendent votre plan avant de s'engager.",
           "6": "Les Blancs échangent le pion de flanc contre votre pion central et espèrent une reprise maladroite.",
           "8": "Les Blancs préparent le fou de la grande diagonale sans affaiblir le roi.",
           "10": "Les Blancs complètent le fianchetto et pressent votre cavalier centralisé."
         },
-        "7": {
+        "6": {
           "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
           "2": "Les Blancs fianchettent immédiatement et veulent que le fou règne sur la grande diagonale.",
           "4": "Les Blancs échangent le pion de flanc contre votre pion central et invitent une reprise de dame.",
           "6": "Les Blancs complètent le fianchetto et pressent votre cavalier centralisé.",
           "8": "Les Blancs développent et attaquent le cavalier avant qu'il ne s'installe."
         },
-        "8": {
+        "7": {
           "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
           "2": "Les Blancs fianchettent immédiatement et veulent que le fou règne sur la grande diagonale.",
           "4": "Les Blancs échangent le pion de flanc contre votre pion central et invitent une reprise de dame.",
@@ -150,110 +139,31 @@
       "title": "Utilise la sicilienne inversée",
       "intro": "L’Anglaise veut le contrôle sans engagement. Ta réponse est un engagement utile : échange son pion d’aile contre le centre, presse c3 et pousse e4 seulement quand la tactique le soutient.",
       "steps": [
-        "Une Sicilienne inversée n'est pas une copie passive. Les Blancs ont un tempo de plus, vous devez donc utiliser l'espace central et un développement rapide avant que la grande diagonale ne devienne puissante.",
-        "Pourquoi les Noirs doivent-ils reprendre en d5 avec le cavalier plutôt qu'avec la dame ?",
+        "Une Sicilienne inversée n'est pas une copie passive.",
         "Les Blancs viennent d'échanger le pion c. Choisissez la reprise propre.",
-        "Le fou en b4 attaque c3, le cavalier est donc cloué. Maintenant ...e4 frappe le cavalier en f3 et prend de l'espace au centre ; le timing est primordial.",
+        "Le fou en b4 attaque c3, le cavalier est donc cloué.",
         "Utilisez la pression sur c3 et lancez la contre-attaque centrale.",
-        "Reconstruisez de mémoire la Sicilienne inversée principale avec ...d5.",
-        "Lorsque le fou attaque d'abord c3, la poussée de pion gagne en force ; sans cette pression, ...e4 n'est qu'une cible. Cette distinction est au cœur de la victoire contre l'Anglaise flexible."
+        "Lorsque le fou attaque d'abord c3, la poussée de pion gagne en force."
       ],
       "why": {
-        "1": "Qxd5 sort la dame trop tôt et invite Nxd5 ou Nc3 à gagner des tempi. Nxd5 garde un développement fluide et laisse l'échange du pion d'aile blanc sans cible.",
-        "2": "...Nxd5 ! centralise une pièce et garde la dame en sécurité. Les Blancs doivent maintenant prouver que la grande diagonale compte avant que les Noirs ne terminent leur développement.",
-        "4": "...e4 ! est fort car ce coup attaque le cavalier en f3 et prend de l'espace au centre avant que le fianchetto des Blancs ne contrôle l'échiquier."
-      },
-      "options": {
-        "1": [
-          "Le cavalier se centralise sans offrir de tempi de développement gratuits aux Blancs",
-          "La dame ne peut pas reprendre en d5 à cause d’un clouage sur la colonne d",
-          "Un cavalier en d5 ne pourra jamais être chassé par un pion blanc de toute la partie"
-        ]
-      },
-      "notes": {
-        "5": {
-          "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
-          "3": "Développez vers e4 et d5 ; ce cavalier appartient ici avant l'ouverture du centre.",
-          "5": "Frappez immédiatement et faites échanger aux Blancs un pion de flanc contre votre pion central.",
-          "7": "Reprenez du cavalier, pas de la dame, pour ne pas perdre de tempo.",
-          "9": "Gardez le cavalier actif, évitez les échanges et surveillez c4 et d5.",
-          "11": "Développez le dernier cavalier et pressionnez d4 avant l'expansion blanche.",
-          "13": "Préparez le roque et gardez le fou souple face à la grande diagonale."
-        }
-      },
-      "theirNotes": {
-        "5": {
-          "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
-          "2": "Les Blancs développent et ajoutent un second contrôleur sur d5 et e4.",
-          "4": "Les Blancs préparent Bg2, espérant que la grande diagonale disciplinera votre centre.",
-          "6": "Les Blancs échangent le pion de flanc contre votre pion central et espèrent une reprise maladroite.",
-          "8": "Les Blancs placent le fou sur la grande diagonale et pressent votre cavalier.",
-          "10": "Les Blancs développent, contrôlent e5 et préparent le roque.",
-          "12": "Les Blancs sécurisent le roi avant l'expansion à l'aile dame."
-        }
+        "1": "...Nxd5 ! centralise une pièce et garde la dame en sécurité. Les Blancs doivent maintenant prouver que la grande diagonale compte avant que les Noirs ne terminent leur développement.",
+        "3": "...e4 ! est fort car ce coup attaque le cavalier en f3 et prend de l'espace au centre avant que le fianchetto des Blancs ne contrôle l'échiquier."
       }
     },
     "beat-english-2": {
       "title": "Les pièges de l’Anglaise retournés",
       "intro": "Les joueurs d’Anglaise tendent des pièges avec les reprises de dame, les poussées de pion prématurées et la copie passive. Apprends leurs déclencheurs, garde la sicilienne inversée active et punis les sauts de cavalier mal supportés.",
       "steps": [
-        "Le premier piège est la reprise de la dame. Les Blancs veulent Qxd5 pour que la dame devienne une cible des coups de développement. Votre reprise du cavalier élimine le piège.",
-        "Parcourez de mémoire la voie sûre du fianchetto précoce et remarquez le piège de la dame.",
-        "Quel est le signal d'alarme après cxd5 des Blancs ?",
-        "Un Nd5 prématuré semble effrayant, mais le cavalier n'a aucun soutien. Les Noirs peuvent le frapper en avançant d'abord e4, transformant le saut blanc en cible tactique.",
-        "Les Blancs ont sauté en d5 trop tôt. Poursuivez les cavaliers et récupérez la pièce en l'air.",
-        "Le piège de la surextension joue dans les deux sens. ...e4 est fort car il attaque le cavalier en f3 et prend de l'espace ; ensuite ...Bxc3 affaiblit l'aile dame des Blancs avant que le pion ne puisse être encerclé.",
-        "Parcourez de mémoire la ligne ...Bb4 et ...e4, y compris l'échange au bon moment.",
-        "Le cavalier s'est enfui en g5. Abîmez la structure de défense avant que les Blancs n'encerclent e4.",
-        "La règle anti-Anglaise est l'exactitude active. Reprenez avec des pièces, frappez d5 avant que le fianchetto ne domine, et poussez les pions seulement quand ils gagnent du temps. Alors la flexibilité blanche devient de la dérive."
+        "Le premier piège est la reprise de la dame.",
+        "Un Nd5 prématuré semble effrayant, mais le cavalier n'a aucun soutien.",
+        "Poursuivez les cavaliers et récupérez la pièce en l'air.",
+        "Le piège de la surextension joue dans les deux sens.",
+        "Abîmez la structure de défense avant que les Blancs n'encerclent.",
+        "La règle anti-Anglaise est l'exactitude active."
       ],
       "why": {
-        "2": "L'échange lui-même est normal, mais la reprise compte. Une dame en d5 donne aux Blancs des tempi de développement gratuits ; un cavalier en d5 est simplement bien placé.",
-        "4": "...e4 ! attaque le cavalier. Si l'autre cavalier blanc saute en g5, ...Nxd5 élimine l'intrus ; après cxd5, ...Qxg5 gagne le cavalier en g5.",
-        "7": "...Bxc3 ! affaiblit l'aile dame des Blancs. Les Blancs reprennent en créant des pions séparés, et le pion e4 gagne du temps pour devenir une force plutôt qu'une cible."
-      },
-      "options": {
-        "2": [
-          "Les Blancs invitent une reprise de dame qui perd du temps",
-          "Les Blancs ouvrent la colonne c pour gagner c7 avec Da4 et Tc1",
-          "Le cavalier f6 doit reculer tout de suite avant que e4 ne le piège"
-        ]
-      },
-      "notes": {
-        "1": {
-          "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
-          "3": "Frappez avant que le fianchetto ne soit confortable ; l'espace central est votre compensation.",
-          "5": "Développez avec tempo, en attaquant le pion d5 tout en gardant la dame à la maison.",
-          "7": "Reprenez du cavalier et centralisez-le sans exposer la dame.",
-          "9": "Gardez le cavalier actif et surveillez les cases claires affaiblies autour de c4."
-        },
-        "6": {
-          "1": "Répondez au pion de flanc par un pion central ; vous jouez une Sicilienne inversée.",
-          "3": "Développez vers e4 et d5 ; ce cavalier appartient ici avant l'ouverture du centre.",
-          "5": "Développez et disputez d4 ; ne copiez pas passivement.",
-          "7": "Clouez le cavalier qui contrôle e4 et d5.",
-          "9": "Roquez avant que la tension centrale n'ouvre les lignes.",
-          "11": "Avancez seulement maintenant : cette poussée attaque le cavalier en f3 et prend de l'espace au centre.",
-          "13": "Échangez au bon moment et laissez aux Blancs des pions d'aile dame endommagés."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
-          "2": "Les Blancs fianchettent immédiatement et veulent que le fou règne sur la grande diagonale.",
-          "4": "Les Blancs échangent le pion de flanc contre votre pion central et invitent une reprise de dame.",
-          "6": "Les Blancs complètent le fianchetto et pressent votre cavalier centralisé.",
-          "8": "Les Blancs développent et attaquent le cavalier avant qu'il ne s'installe."
-        },
-        "6": {
-          "0": "Les Blancs attaquent d5 depuis le flanc tout en masquant la structure de pions centrale.",
-          "2": "Les Blancs développent et ajoutent un second contrôleur sur d5 et e4.",
-          "4": "Les Blancs développent directement et tentent de contrôler e4 avant votre avancée.",
-          "6": "Les Blancs préparent Bg2, espérant que la grande diagonale disciplinera votre centre.",
-          "8": "Les Blancs complètent le fianchetto et surveillent vos pions centraux.",
-          "10": "Les Blancs roquent avant d'utiliser les pions de l'aile dame.",
-          "12": "Les Blancs avancent, attaquant e4 et espérant que votre pion devienne surchargé."
-        }
+        "2": "...e4 ! attaque le cavalier. Si l'autre cavalier blanc saute en g5, ...Nxd5 élimine l'intrus ; après cxd5, ...Qxg5 gagne le cavalier en g5.",
+        "4": "...Bxc3 ! affaiblit l'aile dame des Blancs. Les Blancs reprennent en créant des pions séparés, et le pion e4 gagne du temps pour devenir une force plutôt qu'une cible."
       }
     }
   },

@@ -4,27 +4,18 @@
       "title": "Batti la Siciliana: l'Alapin fin dalla prima mossa",
       "intro": "Una mossa risponde a tutta la Siciliana: 2.c3. Sostiene d4, risponde a …cxd4 con cxd4 e aggira la teoria della Siciliana Aperta. Gioca a mano le quattro risposte principali, poi a memoria.",
       "steps": [
-        "Il tuo obiettivo: pedoni in d4 ed e4 (o e5), un cavallo in c3 e la donna o il pedone d del Nero sotto pressione. L'Alapin non è un trucco: è un centro che capisci.",
-        "Il Nero colpisce con …d5. Segui le frecce e guarda la donna diventare un bersaglio.",
+        "Il tuo obiettivo, pedoni in d4 ed e4 (o e5).",
+        "Il Nero colpisce con …d5.",
         "La linea principale con …d5 a memoria.",
-        "Perché 2.c3 risponde così bene alla Siciliana?",
-        "Il Nero si sviluppa con …Nf6. Il cavallo in d5 diventa il bersaglio: gioca e5 e costruisci alle sue spalle.",
+        "Il Nero si sviluppa con …Nf6.",
         "La linea con …Nf6 a memoria.",
-        "Il Nero gioca …e6 e costruisce un muro francese. A memoria: prendi spazio e fissa la catena.",
-        "Il Nero si sviluppa con …Nc6. A memoria: centro pieno, poi e5 e Nh4.",
-        "Quattro risposte, un'idea: un centro pieno, pezzi su case attive e la rottura d4–d5 o la morsa e5. Il contrattacco della Siciliana arriva dopo: prima viene il tuo centro.",
-        "Il cavallo del Nero è finito in g6. Puniscilo per l'assenza del difensore f7."
+        "Il Nero gioca …e6 e costruisce un muro francese.",
+        "Il Nero si sviluppa con …Nc6.",
+        "Quattro risposte, un'idea, un centro pieno.",
+        "Puniscilo per l'assenza del difensore f7."
       ],
       "why": {
-        "3": "La Siciliana Aperta dà al Nero uno scambio di pedoni e un bersaglio in d4. L'Alapin tiene insieme i pedoni: c3 sostiene d4 e, se il Nero cattura, cxd4 ricattura verso il centro.",
-        "9": "Qxf7 è matto: l'alfiere in c4 copre la diagonale e il cavallo in f6 non c'è più. La trappola del cavallo vagante è la vittoria più rapida dell'Alapin."
-      },
-      "options": {
-        "3": [
-          "Sostiene d4, così a …cxd4 si risponde con cxd4 e il Bianco mantiene un centro pieno",
-          "Prepara b4, che colpisce il pedone c5 e lo allontana dal centro",
-          "Prepara Da4+, inchiodando il pedone d7 prima che il Nero si sviluppi"
-        ]
+        "8": "Qxf7 è matto: l'alfiere in c4 copre la diagonale e il cavallo in f6 non c'è più. La trappola del cavallo vagante è la vittoria più rapida dell'Alapin."
       },
       "notes": {
         "1": {
@@ -49,6 +40,17 @@
           "14": "Il cavallo attacca la donna su d5 e sostiene la rottura d4.",
           "16": "Arrocca: il re lascia il centro prima che la posizione si apra."
         },
+        "3": {
+          "0": "e4.",
+          "2": "c3: l'Alapin, pronto a sostenere d4.",
+          "4": "Il pedone scaccia il cavallo f6 e toglie f6/d6 al Nero.",
+          "6": "Costruisci il centro; il pedone e5 è la testa della catena.",
+          "8": "Sviluppa e copri d4.",
+          "10": "L'alfiere punta f7 e sostiene l'attacco.",
+          "12": "L'alfiere arretra e mantiene la diagonale a2–g8.",
+          "14": "Prendi su d6: la struttura del Nero è danneggiata e la colonna e si apre.",
+          "16": "Arrocca e collega le torri."
+        },
         "4": {
           "0": "e4.",
           "2": "c3: l'Alapin, pronto a sostenere d4.",
@@ -62,17 +64,6 @@
         },
         "5": {
           "0": "e4.",
-          "2": "c3: l'Alapin, pronto a sostenere d4.",
-          "4": "Il pedone scaccia il cavallo f6 e toglie f6/d6 al Nero.",
-          "6": "Costruisci il centro; il pedone e5 è la testa della catena.",
-          "8": "Sviluppa e copri d4.",
-          "10": "L'alfiere punta f7 e sostiene l'attacco.",
-          "12": "L'alfiere arretra e mantiene la diagonale a2–g8.",
-          "14": "Prendi su d6: la struttura del Nero è danneggiata e la colonna e si apre.",
-          "16": "Arrocca e collega le torri."
-        },
-        "6": {
-          "0": "e4.",
           "2": "c3: l'Alapin.",
           "4": "Costruisci il centro; il …e6 del Nero è un muro francese.",
           "6": "Prendi spazio e fissa la catena; l'attacco arriverà sul lato di re.",
@@ -80,7 +71,7 @@
           "10": "a3 allontana b4 dai pezzi del Nero e prepara b4.",
           "12": "Il cavallo sostiene il centro e si prepara a fronteggiare …c4."
         },
-        "7": {
+        "6": {
           "0": "e4.",
           "2": "c3.",
           "4": "Costruisci il centro; …Nc6 è la risposta più comune a livello di club.",
@@ -114,6 +105,17 @@
           "15": "La donna del Nero lascia la colonna d e punta a idee a5–e1.",
           "17": "Il Nero sviluppa e contesta e4."
         },
+        "3": {
+          "1": "Il Nero scambia un pedone di ala per il centro.",
+          "3": "Il Nero sviluppa e attacca e4, invitando e5 o la difesa.",
+          "5": "Il Nero centralizza il cavallo, ma diventa un bersaglio.",
+          "7": "Il Nero scambia in d4.",
+          "9": "Il Nero sviluppa e attacca d4.",
+          "11": "Il Nero attacca l'alfiere in c4 e difende d5.",
+          "13": "Il Nero contrattacca al centro.",
+          "15": "Il Nero riprende con la donna, mantenendo il centro.",
+          "17": "Il Nero sviluppa e sfida l'alfiere in b3."
+        },
         "4": {
           "1": "Il Nero scambia un pedone di ala per il centro.",
           "3": "Il Nero sviluppa e attacca e4, invitando e5 o la difesa.",
@@ -127,24 +129,13 @@
         },
         "5": {
           "1": "Il Nero scambia un pedone di ala per il centro.",
-          "3": "Il Nero sviluppa e attacca e4, invitando e5 o la difesa.",
-          "5": "Il Nero centralizza il cavallo, ma diventa un bersaglio.",
-          "7": "Il Nero scambia in d4.",
-          "9": "Il Nero sviluppa e attacca d4.",
-          "11": "Il Nero attacca l'alfiere in c4 e difende d5.",
-          "13": "Il Nero contrattacca al centro.",
-          "15": "Il Nero riprende con la donna, mantenendo il centro.",
-          "17": "Il Nero sviluppa e sfida l'alfiere in b3."
-        },
-        "6": {
-          "1": "Il Nero scambia un pedone di ala per il centro.",
           "3": "Il Nero costruisce il muro francese e prepara …d5.",
           "5": "Il Nero rivendica il centro.",
           "7": "Il Nero attacca d4.",
           "9": "Il Nero fa pressione su d4 e b2.",
           "11": "Il Nero guadagna spazio e fissa l'ala di donna."
         },
-        "7": {
+        "6": {
           "1": "Il Nero scambia un pedone di ala per il centro.",
           "3": "Il Nero sviluppa e attacca d4.",
           "5": "Il Nero scambia in d4.",
@@ -159,112 +150,28 @@
       "title": "Batti la Siciliana: il centro e la rottura d5",
       "intro": "L'Alapin ti offre tre strutture: un pedone d isolato, una catena di spazio con e5 e un muro in stile francese. Ognuna ha un piano. Impara a riconoscere la struttura prima di muovere.",
       "steps": [
-        "Struttura uno: il pedone d isolato. La donna nera è attiva ma il pedone d5 non ha un pedone compagno. Metti un cavallo su c3, un alfiere su e2, arrocca e gioca d4–d5 oppure accumula pressione su d5.",
-        "Struttura due: la catena con e5. Il pedone su e5 toglie f6 e d6 al Nero. Il tuo piano è sul lato di re: Bc4–b3, Nbd2–f1–g3 e una lenta costruzione contro f7.",
-        "Perché Nc3 viene con tempo nella linea con …d5?",
-        "L'alfiere nero su f5 è indifeso. Trova il salto di cavallo che lo attacca.",
-        "Ricostruisci a memoria la posizione dell'IQP e fermati dove inizia la pressione.",
-        "Struttura tre: il muro francese. …e6 e …d5 del Nero bloccano l'alfiere c8. Il tuo piano è la spinta sul lato di re e la morsa sul lato di donna: a3, b4 e un cavallo su f3–h4 o d2–b3.",
-        "Qual è il problema permanente del Nero nel muro francese?"
+        "Struttura uno: il pedone d isolato.",
+        "Trova il salto di cavallo che lo attacca.",
+        "Struttura tre: il muro francese. …e6 e …d5 del Nero bloccano l'alfiere c8."
       ],
       "why": {
-        "2": "La donna nera è su d5. Nc3 la colpisce, guadagna un tempo e porta il cavallo sulla casa che sostiene d5. Ogni pezzo dovrebbe unirsi alla lotta contro il pedone isolato.",
-        "3": "Nh4 colpisce l'alfiere f5 e prepara lo scambio. L'alfiere deve muoversi o essere scambiato, e il tuo pedone e5 tiene fermo il centro — il piano standard contro …Bf5.",
-        "6": "Un alfiere dietro la propria catena è quasi uno spettatore. Ecco perché il giocatore francese ha bisogno di …b6 e …Bb7 o di uno scambio di alfieri. Il tuo spazio sul lato di re è l'altra faccia della stessa medaglia."
-      },
-      "options": {
-        "2": [
-          "Il cavallo attacca la donna su d5 e sostiene la rottura d4–d5",
-          "Copre la casa e4 e impedisce a ...De4+ di cambiare le donne",
-          "Prepara l’arrocco lungo e un attacco rapido contro il re"
-        ],
-        "6": [
-          "L'alfiere c8 è bloccato dai propri pedoni …e6 e …d5",
-          "Il re è già esposto, perché f7 non ha più alcun difensore",
-          "Il Nero non ha più mosse di pedone sul lato di donna per creare controgioco"
-        ]
-      },
-      "notes": {
-        "4": {
-          "0": "Prendi il centro; il Siciliano risponderà sul fianco.",
-          "2": "La mossa dell'Alapin: c3 sostiene d4, quindi a …cxd4 si risponde con cxd4.",
-          "4": "Scambia su d5: la donna nera ricattura e diventa un bersaglio per Nc3.",
-          "6": "Costruisci il grande centro; il pedone d4 è la base di tutto.",
-          "8": "Sviluppa e copri d4; il cavallo prepara anche Nc3 con tempo.",
-          "10": "Sviluppa e prepara l'arrocco; Be2 spezza anche il pin …Bg4.",
-          "12": "Ricattura: il pedone d4 è isolato ma forte, e la colonna c si apre.",
-          "14": "Il cavallo attacca la donna su d5 e sostiene la rottura d4.",
-          "16": "Arrocca: il re lascia il centro prima che la posizione si apra."
-        }
-      },
-      "theirNotes": {
-        "4": {
-          "1": "Il Nero scambia un pedone di fianco per il centro — il patto del Siciliano.",
-          "3": "Il Nero colpisce subito il centro, la principale risposta all'Alapin.",
-          "5": "Il Nero ricattura con la donna; la donna è attiva ma esposta.",
-          "7": "Il Nero sviluppa e attacca d4.",
-          "9": "Il Nero inchioda il cavallo in f3 e mette pressione su d4.",
-          "11": "Il Nero scambia su d4 per aprire la colonna c e liberare la posizione.",
-          "13": "Il Nero costruisce un muro solido e prepara …Nf6.",
-          "15": "La donna del Nero lascia la colonna d e punta a idee a5–e1.",
-          "17": "Il Nero si sviluppa e sfida e4."
-        }
+        "1": "Nh4 colpisce l'alfiere f5 e prepara lo scambio. L'alfiere deve muoversi o essere scambiato, e il tuo pedone e5 tiene fermo il centro — il piano standard contro …Bf5."
       }
     },
     "beat-sicilian-2": {
       "title": "Batti la Siciliana: trappole di donna e reti di matto",
       "intro": "La Siciliana è terra di trappole. Il Nero tende la trappola dell'alfiere con …c4 e la caccia alla donna con …Qa4+; tu tendi la forchetta Qa4+, la trappola materiale Bb5+ e il matto del cavallo errante. Individua, evita, poi scatta.",
       "steps": [
-        "Il …c4 del Nero colpisce il tuo alfiere in d3 e blocca l'ala di donna. Il tentante Qa4+ sembra un guadagno di tempo, ma …b5! para lo scacco e attacca la donna, e l'alfiere in d3 cade subito dopo.",
-        "Perché 7.Qa4+ è un errore qui?",
-        "Prendi la strada sicura: rispondi a …c4 con Be2, non con Qa4+.",
-        "Il Nero ha preso il pedone e4, ma la diagonale a4–e8 è aperta. Recupera il pezzo con scacco.",
-        "Il Nero ha preso la donna in d1. Ignoralo: lo scacco in b5 recupera tutto.",
+        "Il …c4 del Nero colpisce il tuo alfiere in d3 e blocca l'ala di donna.",
+        "Recupera il pezzo con scacco.",
+        "Ignoralo: lo scacco in b5 recupera tutto.",
         "Il cavallo errante ha lasciato f6. Dai il matto.",
-        "Perché Bb5+ funziona anche se il Nero è in vantaggio di una donna?",
-        "Tre segnali: una donna in d5 con un cavallo indifeso in c6, un re in e8 dietro i propri pezzi e un cavallo che lascia f6. Individua il segnale, calcola gli scacchi e la trappola è tua."
+        "Tre segnali, una donna in d5 con un cavallo indifeso in c6."
       ],
       "why": {
-        "1": "Uno scacco non è un tempo se il blocco ti attacca anche. Be2 è la mossa tranquilla: salva l'alfiere e mantiene il centro. La trappola funziona perché Qa4+ sembra attiva.",
-        "3": "Qa4+ dà scacco al re e attacca il cavallo in e4. Dopo il blocco forzato, Qxe4 vince il pezzo. La trappola è il pedone gratis: il cavallo in e4 e il re condividono una diagonale.",
-        "4": "Bb5+ costringe la donna a bloccare, Bxd7+ trascina fuori il re e Nxf7+ fa forchetta tra re e torre. La donna in d1 era un'esca; gli scacchi valgono di più.",
-        "5": "Qxf7#: l'alfiere in c4 copre la fuga e f7 non ha difensori. Nell'Alapin, un cavallo che lascia f6 è un invito al matto.",
-        "6": "Una donna vinta conta solo se il re sopravvive. Qui ogni mossa del Bianco è uno scacco, quindi il Nero non ha mai una mossa libera per consolidare. Conta gli scacchi prima del materiale."
-      },
-      "options": {
-        "1": [
-          "…b5! para lo scacco, attacca la donna e l'alfiere in d3 è perso",
-          "Permette subito …Dxd4, perché la donna non protegge più d4",
-          "Permette al Nero di arroccare lungo con tempo, attaccando due volte il pedone d4"
-        ],
-        "6": [
-          "Prima gli scacchi: il re viene trascinato fuori e il cavallo fa forchetta alla torre, così il materiale segue",
-          "Perché la donna nera è bloccata in d8 e non arriva mai in tempo a difendere il lato di re",
-          "Perché il Nero non può più arroccare, e un re bloccato in e8 perde sempre contro due alfieri"
-        ]
-      },
-      "notes": {
-        "2": {
-          "0": "e4.",
-          "2": "c3: l'Alapin.",
-          "4": "Scambia su d5 e fai ricatturare alla donna.",
-          "6": "Costruisci il centro.",
-          "8": "Sviluppa e copri d4.",
-          "10": "L'alfiere prende la diagonale b1–h7.",
-          "12": "La mossa tranquilla: Be2 salva l'alfiere e rifiuta l'esca Qa4+.",
-          "14": "Il cavallo sostiene il centro e si prepara a fronteggiare …c4."
-        }
-      },
-      "theirNotes": {
-        "2": {
-          "1": "Il Nero scambia un pedone di lato per il centro.",
-          "3": "Il Nero colpisce il centro con …d5.",
-          "5": "Il Nero ricattura con la donna.",
-          "7": "Il Nero costruisce il muro francese.",
-          "9": "Il Nero si sviluppa e attacca e4.",
-          "11": "Il Nero guadagna spazio con …c4 e attacca l'alfiere in d3.",
-          "13": "Il Nero si sviluppa e mantiene fisso il lato di donna."
-        }
+        "1": "Qa4+ dà scacco al re e attacca il cavallo in e4. Dopo il blocco forzato, Qxe4 vince il pezzo.",
+        "2": "Bb5+ costringe la donna a bloccare, Bxd7+ trascina fuori il re e Nxf7+ fa forchetta tra re e torre. La donna in d1 era un'esca; gli scacchi valgono di più.",
+        "3": "Qxf7#: l'alfiere in c4 copre la fuga e f7 non ha difensori. Nell'Alapin, un cavallo che lascia f6 è un invito al matto."
       }
     }
   },

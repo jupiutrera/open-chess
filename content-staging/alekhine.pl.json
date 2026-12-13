@@ -1,250 +1,211 @@
 {
- "lessons": {
-  "alekhine-setup": {
-   "title": "Buduj Alekhina od pierwszego ruchu",
-   "intro": "Nie ucz się na pamięć wędrówki skoczka — naucz się układu. Pozwalasz białym zbudować szerokie centrum, a potem podważasz je przez …d6, …c6, …Gg7 i wyzwalający przełom …c5.",
-   "steps": [
-    "To jest skorupa Kengisa: skoczek wciąż stoi na d5, goniec strzeże króla z g7, …c6 wspiera centrum, a …Ge6 wyzywa gońca białych. Potem nadchodzą …Sd7, czasem …Sxe5, i wyzwalający przełom …c5. Teraz zbuduj to sam.",
-    "Zagraj główną linię Kengisa — podążaj za strzałkami i powodem każdego czarnego ruchu.",
-    "Teraz z pamięci. Prowokuj, podważaj, fianchettuj i zostaw skoczka na d5.",
-    "Białe odbiły na e5 skoczkiem. Dlaczego …g6 jest nowoczesną odpowiedzią Kengisa?",
-    "Białe odbiły na e5 pionkiem. Dlaczego kolejność ruchów musi przejść na …Gg4?",
-    "Białe wybierają 3.Sc3 i odbijają ku centrum przez bxc3. Podążaj za strzałkami: wymień się, zajmij, a potem uderz przez …c5.",
-    "Gałąź bxc3 z pamięci: …Sxc3, …d5 i natychmiastowa dźwignia …c5.",
-    "Białe odbijają przez dxc3. Z pamięci: zajmij centrum, rozwijaj się, a potem rozszerz się przez …b5 i …c5.",
-    "Białe odbijają na e5 pionkiem. Z pamięci: przejdź na …Gg4 i celuj w słabego pionka.",
-    "Wariant Pościgu z pamięci: pozwól pionkowi c biec, wymień się na c3, a potem uderz go przez …b6.",
-    "Odbudowałeś Alekhina przeciw ważnym kolejnościom ruchów. Logika nigdy się nie zmienia: sprowokuj pionka na e5, wymień go albo zaatakuj, trzymaj własne centrum zwarte i użyj …c5, nim przestrzeń białych stanie się trwała."
-   ],
-   "why": {
-    "3": "Pomysł Kengisa to cierpliwość. Czarne nie spieszą się, by wyzwać skoczka przez …Sd7; zamiast tego …g6, …Gg7, …c6 i roszada budują zwartą skorupę. Skoczek d5 pozostaje centralny, dopóki białe nie zużyją ruchu, by go stamtąd zmusić.",
-    "4": "Po dxe5 sam pionek jest słaby, a skoczek f3 jest jego ważnym obrońcą. …Gg4! wymienia tego obrońcę. Automatyczne …g6 jest tu mniej dokładne, bo białe mogą użyć Gc4 i Sc3, nim rozpocznie się twoja kontrgra."
-   },
-   "options": {
-    "3": [
-     "Rozwija gońca, utrzymuje skoczka na d5 i unika gwałtownych linii polowania na króla …Sd7",
-     "Przygotowuje …Gg4 następnym ruchem, przypinając skoczka, nim zdąży cokolwiek zbić",
-     "Od razu wygrywa e5, bo skoczek jest przypięty do króla"
-    ],
-    "4": [
-     "Bo przypięcie usuwa skoczka broniącego teraz luźnego pionka e5",
-     "Bo …Gg4 przygotowuje wymuszonego mata, nim białe się rozwiną",
-     "Bo goniec nie miał przyszłości na c8 po …e6 w każdym wariancie"
-    ]
-   },
-   "notes": {
-    "1": {
-     "1": "Natychmiast wyzywaj e4. Zapraszasz pionka naprzód, zamiast bronić biernie.",
-     "3": "Centralizuj skoczka, gdy zostanie kopnięty. d5 to silny posterunek, nie wstydliwy odwrót.",
-     "5": "Od razu podważ klin. Pionek e5 to dziś przestrzeń, a jutro cel.",
-     "7": "Wymieniaj wysuniętego pionka, nim białe otoczą go figurami.",
-     "9": "Wybierz ruch Kengisa …g6. Rozwijasz ciemnopolowego gońca i zostawiasz skoczka d5 w miejscu, aż białe go ruszą.",
-     "11": "Wspieraj d5 i przygotuj wyzwalający przełom …c5. Ten mały ruch pionka to kręgosłup Kengisa.",
-     "13": "Dokończ fianchetto. Goniec z g7 chroni króla i obserwuje centralne ciemne pola.",
-     "15": "Roszuj, nim otworzysz centrum. Kontrgra jest najsilniejsza, gdy twój król jest już bezpieczny.",
-     "17": "Rozwijaj gońca na e6 i wyzywaj aktywnego gońca białych. Skoczek na d5 wciąż czeka na właściwy moment."
+  "lessons": {
+    "alekhine-setup": {
+      "title": "Buduj Alekhina od pierwszego ruchu",
+      "intro": "Nie ucz się na pamięć wędrówki skoczka — naucz się układu. Pozwalasz białym zbudować szerokie centrum, a potem podważasz je przez …d6, …c6, …Gg7 i wyzwalający przełom …c5.",
+      "steps": [
+        "To jest skorupa Kengisa, skoczek wciąż stoi na d5, goniec strzeże króla z g7.",
+        "Zagraj główną linię Kengisa.",
+        "Teraz z pamięci. Prowokuj, podważaj, fianchettuj i zostaw skoczka.",
+        "Białe wybierają 3.Sc3 i odbijają ku centrum przez bxc3.",
+        "Gałąź bxc3 z pamięci: …Sxc3, …d5 i natychmiastowa dźwignia …c5.",
+        "Białe odbijają przez dxc3.",
+        "Białe odbijają na e5 pionkiem.",
+        "Wariant Pościgu z pamięci, pozwól pionkowi c biec.",
+        "Odbudowałeś Alekhina przeciw ważnym kolejnościom ruchów."
+      ],
+      "notes": {
+        "1": {
+          "1": "Natychmiast wyzywaj e4. Zapraszasz pionka naprzód, zamiast bronić biernie.",
+          "3": "Centralizuj skoczka, gdy zostanie kopnięty. d5 to silny posterunek, nie wstydliwy odwrót.",
+          "5": "Od razu podważ klin. Pionek e5 to dziś przestrzeń, a jutro cel.",
+          "7": "Wymieniaj wysuniętego pionka, nim białe otoczą go figurami.",
+          "9": "Wybierz ruch Kengisa …g6. Rozwijasz ciemnopolowego gońca i zostawiasz skoczka d5 w miejscu, aż białe go ruszą.",
+          "11": "Wspieraj d5 i przygotuj wyzwalający przełom …c5. Ten mały ruch pionka to kręgosłup Kengisa.",
+          "13": "Dokończ fianchetto. Goniec z g7 chroni króla i obserwuje centralne ciemne pola.",
+          "15": "Roszuj, nim otworzysz centrum. Kontrgra jest najsilniejsza, gdy twój król jest już bezpieczny.",
+          "17": "Rozwijaj gońca na e6 i wyzywaj aktywnego gońca białych. Skoczek na d5 wciąż czeka na właściwy moment."
+        },
+        "2": {
+          "1": "Natychmiast wyzywaj e4. Zapraszasz pionka naprzód, zamiast bronić biernie.",
+          "3": "Centralizuj skoczka, gdy zostanie kopnięty. d5 to silny posterunek, nie wstydliwy odwrót.",
+          "5": "Od razu podważ klin. Pionek e5 to dziś przestrzeń, a jutro cel.",
+          "7": "Wymieniaj wysuniętego pionka, nim białe otoczą go figurami.",
+          "9": "Wybierz ruch Kengisa …g6. Rozwijasz ciemnopolowego gońca i zostawiasz skoczka d5 w miejscu, aż białe go ruszą.",
+          "11": "Wspieraj d5 i przygotuj wyzwalający przełom …c5. Ten mały ruch pionka to kręgosłup Kengisa.",
+          "13": "Dokończ fianchetto. Goniec z g7 chroni króla i obserwuje centralne ciemne pola.",
+          "15": "Roszuj, nim otworzysz centrum. Kontrgra jest najsilniejsza, gdy twój król jest już bezpieczny.",
+          "17": "Rozwijaj gońca na e6 i wyzywaj aktywnego gońca białych. Skoczek na d5 wciąż czeka na właściwy moment."
+        },
+        "3": {
+          "1": "Natychmiast wyzywaj e4; nie bój się bezpośredniego ataku skoczka na d5.",
+          "3": "Centralizuj skoczka i spraw, by białe udowodniły, że atak jest użyteczny.",
+          "5": "Wymieniaj się, gdy zostaniesz wyzywany. Zdwojenie pionków c białych to strukturalne osiągnięcie, nie ustępstwo.",
+          "7": "Od razu zajmij centrum przez …d5. Szybkość liczy się bardziej niż zachowanie skoczka.",
+          "9": "Uderz przez …c5, nim białe wesprą szerokie centrum. Atakuj zarówno d4, jak i zdwojone pionki c.",
+          "11": "Rozwijaj się z presją na d4 zamiast bronić biernie.",
+          "13": "Przypnij skoczka i dodaj kolejne pytanie do centrum białych.",
+          "15": "Zabezpiecz pozycję króla przez …e6, utrzymując napięcie centralne przy życiu."
+        },
+        "4": {
+          "1": "Natychmiast wyzywaj e4; nie bój się bezpośredniego ataku skoczka na d5.",
+          "3": "Centralizuj skoczka i spraw, by białe udowodniły, że atak jest użyteczny.",
+          "5": "Wymieniaj się, gdy zostaniesz wyzywany. Zdwojenie pionków c białych to strukturalne osiągnięcie, nie ustępstwo.",
+          "7": "Od razu zajmij centrum przez …d5. Szybkość liczy się bardziej niż zachowanie skoczka.",
+          "9": "Uderz przez …c5, nim białe wesprą szerokie centrum. Atakuj zarówno d4, jak i zdwojone pionki c.",
+          "11": "Rozwijaj się z presją na d4 zamiast bronić biernie.",
+          "13": "Przypnij skoczka i dodaj kolejne pytanie do centrum białych.",
+          "15": "Zabezpiecz pozycję króla przez …e6, utrzymując napięcie centralne przy życiu."
+        },
+        "5": {
+          "1": "Natychmiast wyzywaj e4; bezpośrednia gałąź Sc3 zaczyna się tak samo.",
+          "3": "Centralizuj skoczka i poczekaj, aż białe wybiorą odbicie.",
+          "5": "Wymieniaj skoczka. Zyskujesz czas na centrum, podczas gdy struktura pionkowa białych zmienia kształt.",
+          "7": "Zajmij centrum przez …d5, nim hetman i gońce białych się skoordynują.",
+          "9": "Wspieraj centrum i trzymaj jasne pola mocno, nim się rozszerzysz.",
+          "11": "Rozwijaj gońca aktywnie poza łańcuchem pionków.",
+          "13": "Buduj mur …e6 dopiero po ucieczce gońca.",
+          "15": "Użyj …h6, by dać gońcowi powietrza i spowolnić królewską burzę pionków białych.",
+          "17": "Aktywuj hetmana i rozpocznij kontrgrę hetmańską, podczas gdy białe są zaangażowane długo.",
+          "19": "Rozszerz się przez …b5. To nie chciwość; to przygotowana fala pionkowa w stylu mniejszościowym.",
+          "21": "Dodaj …c5 i otwórz linie ku królowi białych. Centralna okupacja staje się atakiem hetmańskim."
+        },
+        "6": {
+          "1": "Natychmiast wyzywaj e4; ta sama prowokacja obowiązuje, nim białe wybiorą odbicie.",
+          "3": "Centralizuj skoczka i spraw, by białe wspierały wysuniętego pionka.",
+          "5": "Od razu podważ e5; cała kolejność ruchów zbudowana jest wokół tej dźwigni.",
+          "7": "Wymieniaj klin, zapraszając białe do wyboru wyglądu centrum.",
+          "9": "Przejdź na …Gg4, gdy pionek odbije. Przypnij skoczka, który broniłby luźnego pionka e5.",
+          "11": "Wymieniaj obrońcę zamiast się cofać. Hetman białych musi opuścić idealne pole.",
+          "13": "Buduj zwarty mur …e6 i trzymaj pionka e5 jako długoterminowy cel."
+        },
+        "7": {
+          "1": "Wyzywaj e4 i zapraszaj pościg. Każdy krok pionka naprzód to pole zostawione w tyle.",
+          "3": "Centralizuj skoczka; pierwszy pościg ci nie zaszkodził.",
+          "5": "Cofnij się z tempem i skusić pionka c o krok za daleko.",
+          "7": "Wróć na d5. Skoczek stracił czas, ale białe zapłaciły nadmiernie rozciągniętym łańcuchem pionków.",
+          "9": "Wspieraj skoczka i otwórz ciemnopolowego gońca, nim uderzysz w łańcuch.",
+          "11": "Wymieniaj się, gdy skoczek zostanie wyzywany; zdwojone pionki c osłabiają stronę hetmańską białych.",
+          "13": "Atakuj wysuniętego pionka c przez …b6. Pionek pościgu staje się celem.",
+          "15": "Odbijaj pionkiem a i otwórz linię a, zachowując zdrową strukturę.",
+          "17": "Rozwijaj gońca na b7 i skieruj go w centrum, które białe próbowały zbudować."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Białe zajmują centrum i otwierają linie hetmanowi i gońcowi; twój skoczek zaczyna prowokację.",
+          "2": "Białe przyjmują zaproszenie i zyskują przestrzeń, ale pionek na e5 staje się stałym celem.",
+          "4": "Białe wspierają klin przez d4 i próbują uczynić zajęcie przestrzeni trwałym.",
+          "6": "Białe rozwijają się i bronią e5, przygotowując się do odbicia bez utraty centrum.",
+          "8": "Białe odbijają ku centrum i stawiają skoczka głęboko na twojej połowie.",
+          "10": "Białe aktywnie rozwijają gońca i patrzą na skoczka, f7 oraz centralne jasne pola.",
+          "12": "Białe roszują, nim zdecydują, jak chronić wysuniętego skoczka i centralne pionki.",
+          "14": "Białe centralizują wieżę i przygotowują się do utrzymywania obrony e5 tak długo, jak to możliwe.",
+          "16": "Białe cofają gońca zamiast go wymieniać, zachowując presję na jasnych polach."
+        },
+        "2": {
+          "0": "Białe zajmują centrum i otwierają linie hetmanowi i gońcowi; twój skoczek zaczyna prowokację.",
+          "2": "Białe przyjmują zaproszenie i zyskują przestrzeń, ale pionek na e5 staje się stałym celem.",
+          "4": "Białe wspierają klin przez d4 i próbują uczynić zajęcie przestrzeni trwałym.",
+          "6": "Białe rozwijają się i bronią e5, przygotowując się do odbicia bez utraty centrum.",
+          "8": "Białe odbijają ku centrum i stawiają skoczka głęboko na twojej połowie.",
+          "10": "Białe aktywnie rozwijają gońca i patrzą na skoczka, f7 oraz centralne jasne pola.",
+          "12": "Białe roszują, nim zdecydują, jak chronić wysuniętego skoczka i centralne pionki.",
+          "14": "Białe centralizują wieżę i przygotowują się do utrzymywania obrony e5 tak długo, jak to możliwe.",
+          "16": "Białe cofają gońca zamiast go wymieniać, zachowując presję na jasnych polach."
+        },
+        "3": {
+          "0": "Białe zajmują centrum; twój skoczek zaczyna znajomą prowokację.",
+          "2": "Białe zyskują przestrzeń i spodziewają się, że twój skoczek będzie dalej uciekał.",
+          "4": "Białe bezpośrednio atakują d5 i zapraszają do wymiany, która definiuje ten wariant.",
+          "6": "Białe odbijają ku centrum, ale akceptują zdwojone pionki c i słabości hetmańskie.",
+          "8": "Białe odbudowują centrum przez d4 i mają nadzieję, że masa pionków cię ograniczy.",
+          "10": "Białe rozwijają się i chronią centralne pola przed roszadą.",
+          "12": "Białe rozwijają się skromnie i przygotowują zabezpieczenie króla.",
+          "14": "Białe roszują, ale pionki c3 i d4 wciąż potrzebują ochrony figur."
+        },
+        "4": {
+          "0": "Białe zajmują centrum; twój skoczek zaczyna znajomą prowokację.",
+          "2": "Białe zyskują przestrzeń i spodziewają się, że twój skoczek będzie dalej uciekał.",
+          "4": "Białe bezpośrednio atakują d5 i zapraszają do wymiany, która definiuje ten wariant.",
+          "6": "Białe odbijają ku centrum, ale akceptują zdwojone pionki c i słabości hetmańskie.",
+          "8": "Białe odbudowują centrum przez d4 i mają nadzieję, że masa pionków cię ograniczy.",
+          "10": "Białe rozwijają się i chronią centralne pola przed roszadą.",
+          "12": "Białe rozwijają się skromnie i przygotowują zabezpieczenie króla.",
+          "14": "Białe roszują, ale pionki c3 i d4 wciąż potrzebują ochrony figur."
+        },
+        "5": {
+          "0": "Białe zajmują centrum; twój skoczek zaczyna znajomą prowokację.",
+          "2": "Białe zyskują przestrzeń i spodziewają się, że twój skoczek znów się ruszy.",
+          "4": "Białe bezpośrednio atakują d5, zmuszając do wymiany, którą i tak chciałeś zrobić.",
+          "6": "Białe odbijają pionkiem d, unikając zdwojonych pionków c, ale otwierając szybki rozwój obu stronom.",
+          "8": "Białe wcześnie centralizują hetmana i przygotowują długą roszadę.",
+          "10": "Białe aktywnie rozwijają gońca i wspierają atakujące ustawienie.",
+          "12": "Białe roszują długo i ogłaszają wyścig: twoja gra hetmańska musi być bezpośrednia.",
+          "14": "Białe bezpieczniej centralizują hetmana i utrzymują dostępną królewską burzę pionków.",
+          "16": "Białe pchają h4 i próbują sprawić, by pozycja twojego króla bez fianchetta stała się niewygodna.",
+          "18": "Białe schodzą z linii c i przyznają, że twoja hetmańska ekspansja jest niebezpieczna.",
+          "20": "Białe rozwijają ostatniego skoczka, ale twoje …c5 otwiera linie, nim atak wyląduje."
+        },
+        "6": {
+          "0": "Białe zajmują centrum; twój skoczek zaczyna znajomą prowokację.",
+          "2": "Białe zyskują przestrzeń i spodziewają się, że twój skoczek zmarnuje czas.",
+          "4": "Białe wspierają e5 przez d4 i próbują zbudować ustalone szerokie centrum.",
+          "6": "Białe rozwijają się i przygotowują odbicie na e5 skoczkiem lub pionkiem.",
+          "8": "Białe odbijają pionkiem, trzymając figury w domu, ale pozostawiając e5 odsłonięte.",
+          "10": "Białe natychmiast kwestionują gońca, ale zużywają tempo, nim się rozwiną.",
+          "12": "Białe odbijają hetmanem i wcześnie go centralizują, akceptując przyszły cel."
+        },
+        "7": {
+          "0": "Białe zajmują centrum; twój skoczek od razu żąda decyzji.",
+          "2": "Białe pchają skoczka i zyskują przestrzeń, akceptując układ Alekhina.",
+          "4": "Białe rozpoczynają Wariant Pościgu, używając pionka c jako taranu.",
+          "6": "Białe ponownie ścigają skoczka i zajmują przestrzeń hetmańską, ale zostawiają dziury za sobą.",
+          "8": "Białe atakują skoczka po raz trzeci i próbują wymusić ustępstwo.",
+          "10": "Białe budują centrum przez d4 i mają nadzieję, że łańcuch c5-e5 cię skrępuje.",
+          "12": "Białe odbijają ku centrum, ale akceptują zdwojone pionki c i kruchą stronę hetmańską.",
+          "14": "Białe wymieniają nadmiernie rozciągniętego pionka, nim stanie się trwałą słabością.",
+          "16": "Białe rozwijają się i chronią centralne pola po wymianie strukturalnej."
+        }
+      }
     },
-    "2": {
-     "1": "Natychmiast wyzywaj e4. Zapraszasz pionka naprzód, zamiast bronić biernie.",
-     "3": "Centralizuj skoczka, gdy zostanie kopnięty. d5 to silny posterunek, nie wstydliwy odwrót.",
-     "5": "Od razu podważ klin. Pionek e5 to dziś przestrzeń, a jutro cel.",
-     "7": "Wymieniaj wysuniętego pionka, nim białe otoczą go figurami.",
-     "9": "Wybierz ruch Kengisa …g6. Rozwijasz ciemnopolowego gońca i zostawiasz skoczka d5 w miejscu, aż białe go ruszą.",
-     "11": "Wspieraj d5 i przygotuj wyzwalający przełom …c5. Ten mały ruch pionka to kręgosłup Kengisa.",
-     "13": "Dokończ fianchetto. Goniec z g7 chroni króla i obserwuje centralne ciemne pola.",
-     "15": "Roszuj, nim otworzysz centrum. Kontrgra jest najsilniejsza, gdy twój król jest już bezpieczny.",
-     "17": "Rozwijaj gońca na e6 i wyzywaj aktywnego gońca białych. Skoczek na d5 wciąż czeka na właściwy moment."
+    "alekhine-plans": {
+      "title": "Cierpliwość Kengisa i przełom c5",
+      "intro": "Alekhine to nie pasywna obrona. Naucz się, dlaczego skoczek może zostać na d5, kiedy nadchodzi …Sd7, jak …c5 uwalnia pozycję i dlaczego odbicie na e5 zmienia twoją kolejność ruchów.",
+      "steps": [
+        "Układ otwarcia jest już widoczny, białe mają więcej przestrzeni.",
+        "Rozpocznij manewr Kengisa skoczkiem, który wyzywa e5 bez paniki.",
+        "Użyj przełomu Kengisa, nim łańcuch się ustabilizuje.",
+        "Przeciw 4.Sc3 spójną syntezą jest …Sxc3, po którym następuje …dxe5."
+      ],
+      "why": {
+        "1": "…Sd7! atakuje wysuniętego skoczka. Gdy się cofnie, …Sc7 utrzymuje drugiego skoczka elastycznym i zwalnia pomysły d5; czarne reorganizują się, nie uciekają.",
+        "2": "…c5! natychmiast uderza w d4. Likwidacja jest dobra dla czarnych: hetmany schodzą, goniec z g7 zjada luźnego skoczka e5, a przestrzeń białych stała się słabymi polami."
+      }
     },
-    "5": {
-     "1": "Natychmiast wyzywaj e4; nie bój się bezpośredniego ataku skoczka na d5.",
-     "3": "Centralizuj skoczka i spraw, by białe udowodniły, że atak jest użyteczny.",
-     "5": "Wymieniaj się, gdy zostaniesz wyzywany. Zdwojenie pionków c białych to strukturalne osiągnięcie, nie ustępstwo.",
-     "7": "Od razu zajmij centrum przez …d5. Szybkość liczy się bardziej niż zachowanie skoczka.",
-     "9": "Uderz przez …c5, nim białe wesprą szerokie centrum. Atakuj zarówno d4, jak i zdwojone pionki c.",
-     "11": "Rozwijaj się z presją na d4 zamiast bronić biernie.",
-     "13": "Przypnij skoczka i dodaj kolejne pytanie do centrum białych.",
-     "15": "Zabezpiecz pozycję króla przez …e6, utrzymując napięcie centralne przy życiu."
-    },
-    "6": {
-     "1": "Natychmiast wyzywaj e4; nie bój się bezpośredniego ataku skoczka na d5.",
-     "3": "Centralizuj skoczka i spraw, by białe udowodniły, że atak jest użyteczny.",
-     "5": "Wymieniaj się, gdy zostaniesz wyzywany. Zdwojenie pionków c białych to strukturalne osiągnięcie, nie ustępstwo.",
-     "7": "Od razu zajmij centrum przez …d5. Szybkość liczy się bardziej niż zachowanie skoczka.",
-     "9": "Uderz przez …c5, nim białe wesprą szerokie centrum. Atakuj zarówno d4, jak i zdwojone pionki c.",
-     "11": "Rozwijaj się z presją na d4 zamiast bronić biernie.",
-     "13": "Przypnij skoczka i dodaj kolejne pytanie do centrum białych.",
-     "15": "Zabezpiecz pozycję króla przez …e6, utrzymując napięcie centralne przy życiu."
-    },
-    "7": {
-     "1": "Natychmiast wyzywaj e4; bezpośrednia gałąź Sc3 zaczyna się tak samo.",
-     "3": "Centralizuj skoczka i poczekaj, aż białe wybiorą odbicie.",
-     "5": "Wymieniaj skoczka. Zyskujesz czas na centrum, podczas gdy struktura pionkowa białych zmienia kształt.",
-     "7": "Zajmij centrum przez …d5, nim hetman i gońce białych się skoordynują.",
-     "9": "Wspieraj centrum i trzymaj jasne pola mocno, nim się rozszerzysz.",
-     "11": "Rozwijaj gońca aktywnie poza łańcuchem pionków.",
-     "13": "Buduj mur …e6 dopiero po ucieczce gońca.",
-     "15": "Użyj …h6, by dać gońcowi powietrza i spowolnić królewską burzę pionków białych.",
-     "17": "Aktywuj hetmana i rozpocznij kontrgrę hetmańską, podczas gdy białe są zaangażowane długo.",
-     "19": "Rozszerz się przez …b5. To nie chciwość; to przygotowana fala pionkowa w stylu mniejszościowym.",
-     "21": "Dodaj …c5 i otwórz linie ku królowi białych. Centralna okupacja staje się atakiem hetmańskim."
-    },
-    "8": {
-     "1": "Natychmiast wyzywaj e4; ta sama prowokacja obowiązuje, nim białe wybiorą odbicie.",
-     "3": "Centralizuj skoczka i spraw, by białe wspierały wysuniętego pionka.",
-     "5": "Od razu podważ e5; cała kolejność ruchów zbudowana jest wokół tej dźwigni.",
-     "7": "Wymieniaj klin, zapraszając białe do wyboru wyglądu centrum.",
-     "9": "Przejdź na …Gg4, gdy pionek odbije. Przypnij skoczka, który broniłby luźnego pionka e5.",
-     "11": "Wymieniaj obrońcę zamiast się cofać. Hetman białych musi opuścić idealne pole.",
-     "13": "Buduj zwarty mur …e6 i trzymaj pionka e5 jako długoterminowy cel."
-    },
-    "9": {
-     "1": "Wyzywaj e4 i zapraszaj pościg. Każdy krok pionka naprzód to pole zostawione w tyle.",
-     "3": "Centralizuj skoczka; pierwszy pościg ci nie zaszkodził.",
-     "5": "Cofnij się z tempem i skusić pionka c o krok za daleko.",
-     "7": "Wróć na d5. Skoczek stracił czas, ale białe zapłaciły nadmiernie rozciągniętym łańcuchem pionków.",
-     "9": "Wspieraj skoczka i otwórz ciemnopolowego gońca, nim uderzysz w łańcuch.",
-     "11": "Wymieniaj się, gdy skoczek zostanie wyzywany; zdwojone pionki c osłabiają stronę hetmańską białych.",
-     "13": "Atakuj wysuniętego pionka c przez …b6. Pionek pościgu staje się celem.",
-     "15": "Odbijaj pionkiem a i otwórz linię a, zachowując zdrową strukturę.",
-     "17": "Rozwijaj gońca na b7 i skieruj go w centrum, które białe próbowały zbudować."
+    "alekhine-traps": {
+      "title": "Ukórz zachłanne chwyty pionków",
+      "intro": "Taktyki Alekhina karzą cenę chciwości: hetmany, które rabują przed rozwojem, pionki pchnięte poza wsparcie i figury odciągnięte od gońca, którego chroniły.",
+      "steps": [
+        "Hetman białych zjadł b7 w najostrzejszej linii bocznej Kengisa.",
+        "Ukórz wypad hetmana książkową sekwencją, szach, bierz wieżę.",
+        "Pułapka Pościgu zaczyna się od cierpliwości: …Gxc5!",
+        "Użyj przypięcia i szacha, a potem scentralizuj hetmana.",
+        "Nawet spokojny Kengis ma taktyki.",
+        "Użyj odciągnięcia, przeciągnij pionka b na c3, bierz odsłoniętego gońca.",
+        "…Sxc3! nie jest przypadkowym poświęceniem."
+      ],
+      "why": {
+        "1": "…Gxb7! bierze hetmana i od razu się rozwija. Po Ge2, …GxG2! wygrywa więcej materiału, a biały król pozostaje przesunięty.",
+        "3": "…Gxc3+! jest sednem odciągnięcia. Biały król jest zmuszony na f1, a …He7! centralizuje się z presją na e5 i ciemne pola, podczas gdy białe pozostają nieskoordynowane.",
+        "5": "…Sxc3! nie jest przypadkowym poświęceniem. Po bxc3 goniec c4 jest luźny, …Gxc4 go wygrywa, a późniejsze …e5 daje czarnym centralny pęd przeciw uszkodzonej strukturze białych."
+      }
     }
-   },
-   "theirNotes": {
-    "1": {
-     "0": "Białe zajmują centrum i otwierają linie hetmanowi i gońcowi; twój skoczek zaczyna prowokację.",
-     "2": "Białe przyjmują zaproszenie i zyskują przestrzeń, ale pionek na e5 staje się stałym celem.",
-     "4": "Białe wspierają klin przez d4 i próbują uczynić zajęcie przestrzeni trwałym.",
-     "6": "Białe rozwijają się i bronią e5, przygotowując się do odbicia bez utraty centrum.",
-     "8": "Białe odbijają ku centrum i stawiają skoczka głęboko na twojej połowie.",
-     "10": "Białe aktywnie rozwijają gońca i patrzą na skoczka, f7 oraz centralne jasne pola.",
-     "12": "Białe roszują, nim zdecydują, jak chronić wysuniętego skoczka i centralne pionki.",
-     "14": "Białe centralizują wieżę i przygotowują się do utrzymywania obrony e5 tak długo, jak to możliwe.",
-     "16": "Białe cofają gońca zamiast go wymieniać, zachowując presję na jasnych polach."
-    },
-    "2": {
-     "0": "Białe zajmują centrum i otwierają linie hetmanowi i gońcowi; twój skoczek zaczyna prowokację.",
-     "2": "Białe przyjmują zaproszenie i zyskują przestrzeń, ale pionek na e5 staje się stałym celem.",
-     "4": "Białe wspierają klin przez d4 i próbują uczynić zajęcie przestrzeni trwałym.",
-     "6": "Białe rozwijają się i bronią e5, przygotowując się do odbicia bez utraty centrum.",
-     "8": "Białe odbijają ku centrum i stawiają skoczka głęboko na twojej połowie.",
-     "10": "Białe aktywnie rozwijają gońca i patrzą na skoczka, f7 oraz centralne jasne pola.",
-     "12": "Białe roszują, nim zdecydują, jak chronić wysuniętego skoczka i centralne pionki.",
-     "14": "Białe centralizują wieżę i przygotowują się do utrzymywania obrony e5 tak długo, jak to możliwe.",
-     "16": "Białe cofają gońca zamiast go wymieniać, zachowując presję na jasnych polach."
-    },
-    "5": {
-     "0": "Białe zajmują centrum; twój skoczek zaczyna znajomą prowokację.",
-     "2": "Białe zyskują przestrzeń i spodziewają się, że twój skoczek będzie dalej uciekał.",
-     "4": "Białe bezpośrednio atakują d5 i zapraszają do wymiany, która definiuje ten wariant.",
-     "6": "Białe odbijają ku centrum, ale akceptują zdwojone pionki c i słabości hetmańskie.",
-     "8": "Białe odbudowują centrum przez d4 i mają nadzieję, że masa pionków cię ograniczy.",
-     "10": "Białe rozwijają się i chronią centralne pola przed roszadą.",
-     "12": "Białe rozwijają się skromnie i przygotowują zabezpieczenie króla.",
-     "14": "Białe roszują, ale pionki c3 i d4 wciąż potrzebują ochrony figur."
-    },
-    "6": {
-     "0": "Białe zajmują centrum; twój skoczek zaczyna znajomą prowokację.",
-     "2": "Białe zyskują przestrzeń i spodziewają się, że twój skoczek będzie dalej uciekał.",
-     "4": "Białe bezpośrednio atakują d5 i zapraszają do wymiany, która definiuje ten wariant.",
-     "6": "Białe odbijają ku centrum, ale akceptują zdwojone pionki c i słabości hetmańskie.",
-     "8": "Białe odbudowują centrum przez d4 i mają nadzieję, że masa pionków cię ograniczy.",
-     "10": "Białe rozwijają się i chronią centralne pola przed roszadą.",
-     "12": "Białe rozwijają się skromnie i przygotowują zabezpieczenie króla.",
-     "14": "Białe roszują, ale pionki c3 i d4 wciąż potrzebują ochrony figur."
-    },
-    "7": {
-     "0": "Białe zajmują centrum; twój skoczek zaczyna znajomą prowokację.",
-     "2": "Białe zyskują przestrzeń i spodziewają się, że twój skoczek znów się ruszy.",
-     "4": "Białe bezpośrednio atakują d5, zmuszając do wymiany, którą i tak chciałeś zrobić.",
-     "6": "Białe odbijają pionkiem d, unikając zdwojonych pionków c, ale otwierając szybki rozwój obu stronom.",
-     "8": "Białe wcześnie centralizują hetmana i przygotowują długą roszadę.",
-     "10": "Białe aktywnie rozwijają gońca i wspierają atakujące ustawienie.",
-     "12": "Białe roszują długo i ogłaszają wyścig: twoja gra hetmańska musi być bezpośrednia.",
-     "14": "Białe bezpieczniej centralizują hetmana i utrzymują dostępną królewską burzę pionków.",
-     "16": "Białe pchają h4 i próbują sprawić, by pozycja twojego króla bez fianchetta stała się niewygodna.",
-     "18": "Białe schodzą z linii c i przyznają, że twoja hetmańska ekspansja jest niebezpieczna.",
-     "20": "Białe rozwijają ostatniego skoczka, ale twoje …c5 otwiera linie, nim atak wyląduje."
-    },
-    "8": {
-     "0": "Białe zajmują centrum; twój skoczek zaczyna znajomą prowokację.",
-     "2": "Białe zyskują przestrzeń i spodziewają się, że twój skoczek zmarnuje czas.",
-     "4": "Białe wspierają e5 przez d4 i próbują zbudować ustalone szerokie centrum.",
-     "6": "Białe rozwijają się i przygotowują odbicie na e5 skoczkiem lub pionkiem.",
-     "8": "Białe odbijają pionkiem, trzymając figury w domu, ale pozostawiając e5 odsłonięte.",
-     "10": "Białe natychmiast kwestionują gońca, ale zużywają tempo, nim się rozwiną.",
-     "12": "Białe odbijają hetmanem i wcześnie go centralizują, akceptując przyszły cel."
-    },
-    "9": {
-     "0": "Białe zajmują centrum; twój skoczek od razu żąda decyzji.",
-     "2": "Białe pchają skoczka i zyskują przestrzeń, akceptując układ Alekhina.",
-     "4": "Białe rozpoczynają Wariant Pościgu, używając pionka c jako taranu.",
-     "6": "Białe ponownie ścigają skoczka i zajmują przestrzeń hetmańską, ale zostawiają dziury za sobą.",
-     "8": "Białe atakują skoczka po raz trzeci i próbują wymusić ustępstwo.",
-     "10": "Białe budują centrum przez d4 i mają nadzieję, że łańcuch c5-e5 cię skrępuje.",
-     "12": "Białe odbijają ku centrum, ale akceptują zdwojone pionki c i kruchą stronę hetmańską.",
-     "14": "Białe wymieniają nadmiernie rozciągniętego pionka, nim stanie się trwałą słabością.",
-     "16": "Białe rozwijają się i chronią centralne pola po wymianie strukturalnej."
+  },
+  "systems": {
+    "alekhine": {
+      "name": "Obrona Alekhina",
+      "tagline": "Prowokuj klin e5, podważ go, kontratakuj"
     }
-   }
-  },
-  "alekhine-plans": {
-   "title": "Cierpliwość Kengisa i przełom c5",
-   "intro": "Alekhine to nie pasywna obrona. Naucz się, dlaczego skoczek może zostać na d5, kiedy nadchodzi …Sd7, jak …c5 uwalnia pozycję i dlaczego odbicie na e5 zmienia twoją kolejność ruchów.",
-   "steps": [
-    "Układ otwarcia jest już widoczny: białe mają więcej przestrzeni, ale pionek e5 wyszedł poza swoich przyjaciół. Twój plan to sprawić, by każdy wysunięty pionek bronił się sam, a nie cofać się na zawsze.",
-    "Pozycja Kengisa jest celowo cierpliwa. Czarne nie ruszyły jeszcze skoczka d5, bo białe go do tego nie zmusiły. …Sd7 wyzywa e5, …Sc7 może przekierować skoczka, a …c5 pozostaje wyzwalającym przełomem.",
-    "Dlaczego czarne grają tu …g6, zamiast od razu wyzywać skoczka przez …Sd7?",
-    "Białe spokojnie zagrały c3. Rozpocznij manewr Kengisa skoczkiem, który wyzywa e5 bez paniki.",
-    "Odbicie pionkiem zmienia wszystko. Po …Gg4 i …Gxf3 hetman białych trzyma pozycję w całości, podczas gdy pionek e5 pozostaje słaby. Mur …e6 czarnych jest zwarty, a skoczek wciąż siedzi na d5.",
-    "Przeciw wczesnemu c4 wyzwalający przełom jest konkretny: …c5, …Hxd1+ i …Sxe5 wymieniają hetmany, podczas gdy centrum białych się rozpuszcza. Szeroki front nigdy nie był trwały.",
-    "Białe ścigały skoczka przez c4 i rozwinęły się za centrum. Użyj przełomu Kengisa, nim łańcuch się ustabilizuje.",
-    "Po 3.Sc3 Sxc3 4.bxc3 liczy się szybkie zajęcie centrum: najpierw …d5, potem …c5. Czarne atakują zdwojoną strukturę, nim białe zdążą użyć jej jako platformy.",
-    "Przeciw 4.Sc3 spójną syntezą jest …Sxc3, po którym następuje …dxe5. Żadne źródło nie traktuje 4.Sc3 jako niezależnej linii głównej, więc lekcja używa tej samej logiki zdwojonych pionków c, zamiast wymyślać osobny repertuar."
-   ],
-   "why": {
-    "2": "Stare linie …Sd7 mogą prowadzić do chaosu w stylu Sxf7. …g6! Kengisa unika tego wyścigu wymuszonej pamięci, rozwija gońca i utrzymuje każdą decyzję centralną w zasięgu.",
-    "3": "…Sd7! atakuje wysuniętego skoczka. Gdy się cofnie, …Sc7 utrzymuje drugiego skoczka elastycznym i zwalnia pomysły d5; czarne reorganizują się, nie uciekają.",
-    "6": "…c5! natychmiast uderza w d4. Likwidacja jest dobra dla czarnych: hetmany schodzą, goniec z g7 zjada luźnego skoczka e5, a przestrzeń białych stała się słabymi polami."
-   },
-   "options": {
-    "2": [
-     "Bo …Sd7 zaprasza gwałtowne linie poświęceń, podczas gdy …g6 rozwija się i utrzymuje zwartą pozycję",
-     "Bo …Sd7 blokuje hetmana i natychmiast traci skoczka d5",
-     "Bo …g6 atakuje skoczka na e5 i zmusza go do natychmiastowego odwrotu"
-    ]
-   }
-  },
-  "alekhine-traps": {
-   "title": "Ukórz zachłanne chwyty pionków",
-   "intro": "Taktyki Alekhina karzą cenę chciwości: hetmany, które rabują przed rozwojem, pionki pchnięte poza wsparcie i figury odciągnięte od gońca, którego chroniły.",
-   "steps": [
-    "Hetman białych zjadł b7 w najostrzejszej linii bocznej Kengisa. Naturalne …Hxd4 nie jest książkową odpowiedzią; karą jest skok skoczka …Sc2+, przeciągający króla i rozdzierający koordynację białych.",
-    "Dlaczego …Sc2+ jest właściwą karą zamiast odzyskiwania pionka przez …Hxd4?",
-    "Ukórz wypad hetmana książkową sekwencją: szach, bierz wieżę, a potem rozwijaj się przeciw odsłoniętemu królowi białych.",
-    "Pułapka Pościgu zaczyna się od cierpliwości: …Gxc5! przyjmuje wysuniętego pionka tylko, gdy wyczucie jest właściwe, a …Sxc3! odciąga pionka b białych od obrony hetmańskiej.",
-    "Białe odbiły przez bxc3 i poluzowały króla. Użyj przypięcia i szacha, a potem scentralizuj hetmana.",
-    "Nawet spokojny Kengis ma taktyki. Odwrót skoczka białych na d3 wygląda naturalnie, ale goniec na c4 jest chroniony przez pionka b. …Sxc3! odciąga tego pionka.",
-    "Użyj odciągnięcia: przeciągnij pionka b na c3, bierz odsłoniętego gońca, a potem przełam w centrum."
-   ],
-   "why": {
-    "1": "Pozycja dotyczy inicjatywy, nie księgowości. …Sc2+! zmusza króla do ruchu i następuje …Sxa1; nawet gdy białe odbiją na a8, czarne rozwijają się przez …Gg7 i uderzają w centrum przez …c5.",
-    "2": "…Sc2+! to ruch, o którym chciwość białych zapomniała. Po …Sxa1 i Hxa8 …Gg7 kończy rozwój, podczas gdy biały król pozostaje przesunięty; …c5 jest następnym centralnym uderzeniem.",
-    "4": "…Gxc3+! jest sednem odciągnięcia. Biały król jest zmuszony na f1, a …He7! centralizuje się z presją na e5 i ciemne pola, podczas gdy białe pozostają nieskoordynowane.",
-    "6": "…Sxc3! nie jest przypadkowym poświęceniem. Po bxc3 goniec c4 jest luźny, …Gxc4 go wygrywa, a późniejsze …e5 daje czarnym centralny pęd przeciw uszkodzonej strukturze białych."
-   },
-   "options": {
-    "1": [
-     "Najpierw daje szacha, przesuwa króla i utrzymuje inicjatywę, zamiast pozwolić białym skonsolidować wypad hetmana",
-     "Natychmiast wygrywa hetmana, bo a1 jest chronione przez wieżę",
-     "To jedyny sposób, by powstrzymać białe przed krótką roszadą w następnym ruchu"
-    ]
-   }
   }
- },
- "systems": {
-  "alekhine": {
-   "name": "Obrona Alekhina",
-   "tagline": "Prowokuj klin e5, podważ go, kontratakuj"
-  }
- }
 }

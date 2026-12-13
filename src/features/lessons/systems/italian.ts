@@ -10,26 +10,14 @@ const BISHOP = after('e4 e5 Nf3 Nc6 Bc4')
 const BISHOP_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bc4')
 const GIUOCO = after('e4 e5 Nf3 Nc6 Bc4 Bc5')
 const GIUOCO_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bc4 Bc5')
-const CENTRAL = after('e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4 cxd4 Bb4+ Nc3 Nxe4 O-O')
-const CENTRAL_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4 cxd4 Bb4+ Nc3 Nxe4 O-O')
-const TWO_KNIGHTS = after('e4 e5 Nf3 Nc6 Bc4 Nf6')
-const TWO_KNIGHTS_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bc4 Nf6')
-const EVANS = after('e4 e5 Nf3 Nc6 Bc4 Bc5 b4')
-const EVANS_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bc4 Bc5 b4')
 const PIANISSIMO = after('e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d3 d6 O-O O-O')
 const PIANISSIMO_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d3 d6 O-O O-O')
-const PIN_BASE = after('e4 e5 Nf3 Nc6 Bc4 Bc5 d3 Nf6 Nc3 O-O Bg5')
-const PIN_BASE_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bc4 Bc5 d3 Nf6 Nc3 O-O Bg5')
 const PINNED = after('e4 e5 Nf3 Nc6 Bc4 Bc5 d3 Nf6 Nc3 O-O Bg5 d6 Nd5 h6')
 const PINNED_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bc4 Bc5 d3 Nf6 Nc3 O-O Bg5 d6 Nd5 h6')
-const H6_PLAN = after('e4 e5 Nf3 Nc6 Bc4 Bc5 d3 Nf6 Nc3 h6 O-O d6 Be3')
-const H6_PLAN_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bc4 Bc5 d3 Nf6 Nc3 h6 O-O d6 Be3')
 const D5_POSITION = after('e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4 cxd4 Bb4+ Nc3 Nxe4 O-O Bxc3')
 const D5_POSITION_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4 cxd4 Bb4+ Nc3 Nxe4 O-O Bxc3')
 const FRIED = after('e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5 Nxd5')
 const FRIED_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5 Nxd5')
-const BLACKBURNE = after('e4 e5 Nf3 Nc6 Bc4 Nd4')
-const BLACKBURNE_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bc4 Nd4')
 const TRAXLER = after('e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 Bc5')
 const TRAXLER_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 Bc5')
 const ITTRAP = after('e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4 cxd4 Bb4+ Nc3 Nxe4 O-O Nxc3 bxc3 Bxc3')
@@ -137,41 +125,6 @@ const SETUP_G6_THEIR_NOTES = {
   9: l('Black releases tension to avoid being squeezed, but opens the c3 pawn’s road; recapture toward the centre.', 'Las negras sueltan la tensión para no ser estranguladas, pero abren el camino del peón c3; recaptura hacia el centro.'),
   11: l('Black consolidates e5 and finishes development, but remains cramped; Nc3 protects your broad centre.', 'Las negras consolidan e5 y terminan el desarrollo, pero siguen apretadas; Cc3 protege tu centro amplio.'),
 }
-const CENTRAL_WALK = 'e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4 cxd4 Bb4+ Nc3 Nxe4 O-O'
-const CENTRAL_WALK_NOTES = {
-  0: l('e4 claims the centre immediately.', 'e4 ocupa el centro de inmediato.'),
-  2: l('Nf3 develops while attacking e5.', 'Cf3 desarrolla mientras ataca e5.'),
-  4: l('Bc4 points at f7.', 'Ac4 apunta a f7.'),
-  6: l('c3 loads the central break.', 'c3 carga la ruptura central.'),
-  8: l('d4 strikes before Black is ready.', 'd4 golpea antes de que las negras estén listas.'),
-  10: l('Recapture toward the centre.', 'Recaptura hacia el centro.'),
-  12: l('Nc3 develops with the threat of central pressure.', 'Cc3 desarrolla con amenaza de presión central.'),
-  14: l('Castle and let the open e-file work.', 'Enroca y deja trabajar a la columna e abierta.'),
-}
-const CENTRAL_THEIR_NOTES = {
-  ...SETUP_MAIN_THEIR_NOTES,
-  13: l('Black grabs a pawn and centralises the knight, but falls behind in development; castle and open the e-file.', 'Las negras toman un peón y centralizan el caballo, pero se atrasan en desarrollo; enroca y abre la columna e.'),
-}
-const D5_THEIR_NOTES = {
-  ...CENTRAL_THEIR_NOTES,
-  15: l('Black removes the attacking knight and wins material, but tangles pieces; d5 hits before they coordinate.', 'Las negras eliminan el caballo atacante y ganan material, pero enredan piezas; d5 golpea antes de que se coordinen.'),
-}
-const FRIED_THEIR_NOTES = {
-  1: l('Black claims centre space and opens the bishops; e5 becomes a target, and your Nf3 attacks it immediately.', 'Las negras toman espacio central y abren los alfiles; e5 queda como objetivo, y tu Cf3 lo ataca de inmediato.'),
-  3: l('Black defends e5 and develops, but blocks the c-pawn; Bc4 keeps pointing your bishop at f7.', 'Las negras defienden e5 y desarrollan, pero bloquean el peón c; Ac4 sigue apuntando tu alfil a f7.'),
-  5: l('Black counterattacks e4 instead of copying, but leaves f7 tender; Ng5 exploits that before castling.', 'Las negras contraatacan e4 en vez de copiar, pero dejan tierno f7; Cg5 lo explota antes del enroque.'),
-  7: l('Black blocks the bishop and frees pieces, sacrificing a pawn for speed; exd5 keeps lines opening.', 'Las negras bloquean al alfil y liberan piezas, sacrificando un peón por velocidad; exd5 sigue abriendo líneas.'),
-  9: l('Black recovers material with the knight, but walks onto the f7 firing line; Nxf7 drags the king outward.', 'Las negras recuperan material con el caballo, pero entran en la línea de fuego de f7; Cxf7 arrastra al rey fuera.'),
-}
-const D5_WALK = 'e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d4 exd4 cxd4 Bb4+ Nc3 Nxe4 O-O Bxc3'
-const FRIED_WALK = 'e4 e5 Nf3 Nc6 Bc4 Nf6 Ng5 d5 exd5 Nxd5'
-const FRIED_WALK_NOTES = {
-  0: l('e4 claims the centre immediately.', 'e4 ocupa el centro de inmediato.'),
-  2: l('Nf3 develops while attacking e5.', 'Cf3 desarrolla mientras ataca e5.'),
-  4: l('Bc4 points at f7.', 'Ac4 apunta a f7.'),
-  6: l('Ng5 attacks f7 before Black can castle.', 'Cg5 ataca f7 antes de que las negras enroquen.'),
-  8: l('exd5 opens the centre for the attack.', 'exd5 abre el centro para el ataque.'),
-}
 
 const ITALIAN_SETUP: Lesson = {
   id: 'italian-setup',
@@ -190,8 +143,8 @@ const ITALIAN_SETUP: Lesson = {
       fen: SETUP_TARGET,
           before: SETUP_TARGET_LAST,
       text: l(
-        'This is the attacking Italian: bishop on c4, knight on f3, then c3 and d4. Build it with your own hands first — theory only sticks after that.',
-        'Esta es la Italiana de ataque: alfil en c4, caballo en f3, luego c3 y d4. Primero constrúyela con tus propias manos; solo así se fija la teoría.',
+        'Italian setup: Bc4 eyes f7, then c3 and d4 strike.',
+        'Estructura italiana: Ac4 apunta a f7, luego c3 y d4 golpean.',
       ),
       arrows: [...arrows('key', 'c4f7'), ...arrows('plan', 'c2c3 d2d4')],
       marks: marks('key', 'd4 f7'),
@@ -200,23 +153,6 @@ const ITALIAN_SETUP: Lesson = {
           before: INITIAL_LAST, side: 'w', mode: 'guided', line: SETUP_MAIN, notes: SETUP_MAIN_NOTES, theirNotes: SETUP_MAIN_THEIR_NOTES, text: l('Play the main Italian setup against …Bc5. Follow every arrow and read the reason.', 'Juega la estructura principal contra …Ac5. Sigue cada flecha y lee la razón.') },
     { kind: 'walk', fen: INITIAL,
           before: INITIAL_LAST, side: 'w', mode: 'recall', line: SETUP_MAIN, notes: SETUP_MAIN_NOTES, theirNotes: SETUP_MAIN_THEIR_NOTES, text: l('Now rebuild the same …Bc5 line from memory.', 'Ahora reconstruye de memoria la misma línea de …Ac5.') },
-    {
-      kind: 'quiz',
-      fen: after('e4 e5'),
-          before: lastMoveOf('e4 e5'),
-      text: l('Why does the Italian start with Nf3 before the bishop comes to c4?', '¿Por qué la Italiana empieza con Cf3 antes de llevar el alfil a c4?'),
-      options: [
-        l('It develops, attacks e5, and asks Black to declare a defence', 'Desarrolla, ataca e5 y obliga a las negras a declarar una defensa'),
-        l('It prepares Ng5 at once, hitting f7 before Black can develop', 'Prepara Ng5 de inmediato, atacando f7 antes de que las negras se desarrollen'),
-        l('It mainly stops ...Qh4 and keeps White’s kingside safe early on', 'Sobre todo impide ...Dh4 y mantiene seguro el flanco de rey blanco al principio'),
-      ],
-      answer: 0,
-      why: l(
-        'Nf3 is the move every Italian wants anyway. It attacks e5, develops a piece, and Black’s answer tells you whether you face …Bc5, the Two Knights, or a sideline.',
-        'Cf3 es una jugada que toda Italiana quiere de todos modos. Ataca e5, desarrolla una pieza, y la respuesta negra revela si verás …Ac5, el Dos Caballos o una línea secundaria.',
-      ),
-      arrows: [...arrows('key', 'g1f3'), ...arrows('threat', 'f3e5')],
-    },
     { kind: 'walk', fen: INITIAL,
           before: INITIAL_LAST, side: 'w', mode: 'guided', line: SETUP_TK, notes: SETUP_TK_NOTES, theirNotes: SETUP_TK_THEIR_NOTES, text: l('Black chooses the Two Knights with …Nf6. Follow the guided moves through the sharp main line.', 'Las negras eligen el Dos Caballos con …Cf6. Sigue las jugadas guiadas por la línea principal aguda.') },
     { kind: 'walk', fen: INITIAL,
@@ -232,8 +168,8 @@ const ITALIAN_SETUP: Lesson = {
       fen: SETUP_TARGET,
           before: SETUP_TARGET_LAST,
       text: l(
-        'You have played the Italian against five replies. The first three moves stay fixed; then c3–d4 against …Bc5, Ng5 against …Nf6, and direct central play against quiet sidelines.',
-        'Has jugado la Italiana contra cinco respuestas. Las tres primeras jugadas no cambian; luego c3–d4 contra …Ac5, Cg5 contra …Cf6 y juego central directo contra líneas tranquilas.',
+        'Five answers: c3–d4, Ng5, or direct central play.',
+        'Cinco respuestas: c3–d4, Cg5 o juego central directo.',
       ),
       arrows: [...arrows('key', 'c4f7'), ...arrows('plan', 'c2c3 d2d4')],
       marks: marks('key', 'd4 f7'),
@@ -269,45 +205,17 @@ export const ITALIAN: Lesson[] = [
         fen: BISHOP,
           before: BISHOP_LAST,
         text: l(
-          'Bc4 is the signature. The bishop looks straight at f7, the only pawn in Black’s camp defended by the king alone. You are not attacking yet — you are storing pressure.',
-          'Ac4 es la firma. El alfil mira directamente a f7, el único peón del campo negro defendido solo por el rey. Todavía no atacas: estás acumulando presión.',
+          'Bc4 stores pressure on f7 — the king’s only defender.',
+          'Ac4 acumula presión sobre f7: el único defensor es el rey.',
         ),
         arrows: arrows('key', 'c4f7'),
         marks: marks('weak', 'f7'),
       },
       {
-        kind: 'concept',
-        fen: GIUOCO,
-          before: GIUOCO_LAST,
-        text: l(
-          'Black mirrors you with …Bc5. Now c3 is the Italian’s spine: it prepares d4, when your two centre pawns hit e5 and the bishop on c5 in one move.',
-          'Las negras te copian con …Ac5. Ahora c3 es la espina dorsal de la Italiana: prepara d4, cuando tus dos peones centrales golpean e5 y al alfil de c5 en una jugada.',
-        ),
-        arrows: [...arrows('plan', 'c2c3 d2d4'), ...arrows('threat', 'd4e5')],
-        marks: marks('key', 'd4'),
-      },
-      {
-        kind: 'quiz',
-        fen: GIUOCO,
-          before: GIUOCO_LAST,
-        text: l('Why spend a move on c3 when it blocks your b1 knight?', '¿Por qué gastar una jugada en c3 si bloquea a tu caballo de b1?'),
-        options: [
-          l('The centre is worth more than one perfect square for a knight', 'El centro vale más que una casilla perfecta para un caballo'),
-          l('It mainly prepares Qb3 to hit f7 before Black can castle short', 'Sobre todo prepara Db3 para atacar f7 antes de que las negras enroquen corto'),
-          l('It gives the c4 bishop a safe retreat on c2 if it is attacked', 'Da al alfil de c4 una retirada segura a c2 si es atacado'),
-        ],
-        answer: 0,
-        why: l(
-          'd4 wins space with tempo. The knight can develop through d2 or a3; a broad centre and rapid development matter much more than its first-choice square.',
-          'd4 gana espacio con tiempo. El caballo puede desarrollarse por d2 o a3; un centro amplio y el desarrollo rápido importan mucho más que su casilla favorita.',
-        ),
-        arrows: arrows('plan', 'c2c3 d2d4'),
-      },
-      {
         kind: 'puzzle',
         fen: GIUOCO,
           before: GIUOCO_LAST,
-        text: l('White to move. Choose the quiet move that gives the Italian its spine.', 'Juegan las blancas. Elige la jugada tranquila que da espina dorsal a la Italiana.'),
+        text: l('Give the Italian its spine: c3!', '¡Dale su espina dorsal a la Italiana: c3!'),
         moves: uci(GIUOCO, 'c3'),
         why: l(
           'c3! You do not attack yet — you load the spring. Next d4 hits the centre, gains space, and forces Black to make decisions before finishing development.',
@@ -316,75 +224,24 @@ export const ITALIAN: Lesson[] = [
         arrows: [...arrows('key', 'c2c3'), ...arrows('plan', 'd2d4')],
       },
       {
-        kind: 'concept',
-        fen: CENTRAL,
-          before: CENTRAL_LAST,
-        text: l(
-          'This is the Italian fight. Black grabbed e4, but you castled and the e-file is open. Development and central breaks are your money — not the pawn you temporarily lost.',
-          'Esta es la lucha de la Italiana. Las negras tomaron e4, pero tú enrocaste y la columna e está abierta. El desarrollo y las rupturas centrales son tu dinero, no el peón que perdiste temporalmente.',
-        ),
-        arrows: [...arrows('route', 'f1e1'), ...arrows('plan', 'd4d5')],
-        marks: marks('key', 'e4'),
-      },
-      {
-        kind: 'quiz',
-        fen: CENTRAL,
-          before: CENTRAL_LAST,
-        text: l('Why did White castle instead of defending the knight on c3?', '¿Por qué enrocaron las blancas en vez de defender el caballo de c3?'),
-        options: [
-          l('To win time: the open e-file and lead in development are the real threat', 'Para ganar tiempo: la columna e abierta y la ventaja de desarrollo son la verdadera amenaza'),
-          l('Because the c3 knight was never in danger, so no defence was needed', 'Porque el caballo de c3 nunca estuvo en peligro, así que no hacía falta defenderlo'),
-          l('Mainly for king safety, before Black can open the centre with ...d5', 'Sobre todo por la seguridad del rey, antes de que las negras abran el centro con ...d5'),
-        ],
-        answer: 0,
-        why: l(
-          'The Italian is an initiative opening. Castling unpins the knight, activates the rook on e1, and asks Black whether greed was worth falling behind in development.',
-          'La Italiana es una apertura de iniciativa. Enrocar desclava el caballo, activa la torre en e1 y pregunta a las negras si la avaricia valía quedarse atrás en desarrollo.',
-        ),
-        arrows: arrows('route', 'e1g1 f1e1'),
-      },
-      {
-        kind: 'concept',
-        fen: TWO_KNIGHTS,
-          before: TWO_KNIGHTS_LAST,
-        text: l(
-          'The Two Knights is Black’s counterpunch: …Nf6 attacks your e4 pawn instead of copying you. Now choose your mood — solid d3, or the sharper Ng5 that again points at f7.',
-          'El Dos Caballos es el contragolpe negro: …Cf6 ataca tu peón e4 en vez de copiarte. Ahora elige tu estado de ánimo: el sólido d3 o el más afilado Cg5, que otra vez apunta a f7.',
-        ),
-        arrows: [...arrows('threat', 'f6e4'), ...arrows('plan', 'f3g5')],
-        marks: marks('weak', 'f7'),
-      },
-      {
-        kind: 'concept',
-        fen: EVANS,
-          before: EVANS_LAST,
-        text: l(
-          'The Evans Gambit is the Italian with the volume up: b4 deflects the bishop so c3 and d4 arrive with even more speed. You are buying time and central control, not donating a pawn.',
-          'El Gambito Evans es la Italiana a todo volumen: b4 desvía al alfil para que c3 y d4 lleguen con aún más velocidad. Compras tiempo y control central; no regalas un peón.',
-        ),
-        arrows: [...arrows('key', 'b2b4'), ...arrows('plan', 'c2c3 d2d4')],
-        marks: marks('key', 'd4'),
-      },
-      {
-        kind: 'walk',
-        fen: INITIAL,
-          before: INITIAL_LAST,
-        side: 'w',
-        mode: 'recall',
-        line: CENTRAL_WALK,
-        notes: CENTRAL_WALK_NOTES,
-        theirNotes: CENTRAL_THEIR_NOTES,
-        text: l('Rebuild the central Italian from move one, right into the open-e-file position.', 'Reconstruye la Italiana central desde la primera jugada hasta la posición de la columna e abierta.'),
-      },
-      {
         kind: 'puzzle',
         fen: RECAPTURE_CENTRE,
           before: RECAPTURE_CENTRE_LAST,
-        text: l('Black has exchanged on d4. Choose the recapture that keeps the Italian centre alive.', 'Las negras han cambiado en d4. Elige la recaptura que mantiene vivo el centro italiano.'),
+        text: l('Keep the centre alive: cxd4!', '¡Mantén vivo el centro: cxd4!'),
         moves: uci(RECAPTURE_CENTRE, 'cxd4'),
         why: l(
           'cxd4! restores the broad centre and opens the c-file for pressure. Recapturing toward the middle is the whole point of playing c3 first.',
           '¡cxd4! restaura el centro amplio y abre la columna c para presionar. Recapturar hacia el centro es la razón misma de jugar antes c3.',
+        ),
+        arrows: [...arrows('key', 'c3d4'), ...arrows('plan', 'e4e5')],
+        marks: marks('key', 'd4'),
+      },
+      {
+        kind: 'concept',
+        fen: 'r1bqk2r/pppp1ppp/2n5/8/1bBPn3/5N2/PP1B1PPP/RN1QK2R w KQkq - 0 8',
+        text: l(
+          'Centre alive: cxd4 keeps tension and pressure.',
+          'Centro vivo: cxd4 mantiene tensión y presión.',
         ),
         arrows: [...arrows('key', 'c3d4'), ...arrows('plan', 'e4e5')],
         marks: marks('key', 'd4'),
@@ -408,28 +265,17 @@ export const ITALIAN: Lesson[] = [
         fen: PIANISSIMO,
           before: PIANISSIMO_LAST,
         text: l(
-          'In the Giuoco Pianissimo you keep tension with d3 instead of releasing everything with d4. Knights often travel b1-d2-f1-g3, closer to Black’s king while the centre stays elastic.',
-          'En el Giuoco Pianissimo mantienes la tensión con d3 en vez de soltarlo todo con d4. Los caballos suelen viajar b1-d2-f1-g3, más cerca del rey negro mientras el centro sigue elástico.',
+          'Giuoco tension: d3 keeps the centre elastic, knights reroute.',
+          'Tensión del Giuoco: d3 mantiene elástico el centro y los caballos se reubican.',
         ),
         arrows: arrows('route', 'b1d2 d2f1 f1g3'),
         marks: marks('key', 'd3 e4'),
       },
       {
-        kind: 'concept',
-        fen: PIN_BASE,
-          before: PIN_BASE_LAST,
-        text: l(
-          'Bg5 pins the f6 knight to Black’s queen. The pin is not a decoration: Nd5 adds a second attacker, and Black must calculate every move around the knight that cannot move.',
-          'Ag5 clava el caballo de f6 contra la dama negra. La clavada no es decoración: Cd5 añade un segundo atacante y las negras deben calcular cada jugada alrededor del caballo que no puede moverse.',
-        ),
-        arrows: [...arrows('key', 'g5f6'), ...arrows('plan', 'c3d5')],
-        marks: marks('key', 'f6'),
-      },
-      {
         kind: 'puzzle',
         fen: PINNED,
           before: PINNED_LAST,
-        text: l('Black kicked the pinned pieces with …h6. Punish the pin before it disappears.', 'Las negras golpearon las piezas clavadas con …h6. Castiga la clavada antes de que desaparezca.'),
+        text: l('Punish the pin: Nxf6+!', '¡Castiga la clavada: Cxf6+!'),
         moves: uci(PINNED, 'Nxf6+ gxf6 Bxh6'),
         why: l(
           'Nxf6+! tears the king open because the pinned knight had to be taken. After …gxf6, Bxh6 wins the pawn and leaves Black’s king naked on the dark squares.',
@@ -439,55 +285,10 @@ export const ITALIAN: Lesson[] = [
         marks: marks('weak', 'g7 h6'),
       },
       {
-        kind: 'quiz',
-        fen: PIN_BASE,
-          before: PIN_BASE_LAST,
-        text: l('Why is a pin useful even when you cannot win material immediately?', '¿Por qué es útil una clavada aunque no puedas ganar material de inmediato?'),
-        options: [
-          l('It removes a defender and lets you choose when the position opens', 'Elimina un defensor y te deja elegir cuándo se abre la posición'),
-          l('It forces Black to break the pin at once with ...h6 and ...g5', 'Obliga a las negras a romper la clavada de inmediato con ...h6 y ...g5'),
-          l('It guarantees the pinned knight will fall once enough attackers pile up', 'Garantiza que el caballo clavado caerá en cuanto se acumulen suficientes atacantes'),
-        ],
-        answer: 0,
-        why: l(
-          'A pinned piece is a frozen defender. You can pile up, improve every other piece, and release the tension only when the tactics favour you.',
-          'Una pieza clavada es un defensor congelado. Puedes acumular presión, mejorar todas tus demás piezas y soltar la tensión solo cuando las tácticas te favorecen.',
-        ),
-        arrows: arrows('key', 'g5f6'),
-      },
-      {
-        kind: 'concept',
-        fen: H6_PLAN,
-          before: H6_PLAN_LAST,
-        text: l(
-          'If …h6 keeps your bishop out of g5, switch plans. Be3 offers the bishop trade; if Black takes, fxe3 opens the f-file, and Qe1-g3 plus Nh4 becomes a direct kingside plan.',
-          'Si …h6 mantiene tu alfil fuera de g5, cambia de plan. Ae3 ofrece el cambio de alfiles; si las negras toman, fxe3 abre la columna f, y De1-g3 más Ch4 se convierte en un plan directo contra el rey.',
-        ),
-        arrows: [...arrows('route', 'd1e1 e1g3'), ...arrows('route', 'f3h4')],
-        marks: marks('key', 'f2 g7'),
-      },
-      {
-        kind: 'quiz',
-        fen: PIANISSIMO,
-          before: PIANISSIMO_LAST,
-        text: l('Why do Italian players often tuck in the quiet move a3?', '¿Por qué los jugadores de la Italiana suelen incluir la tranquila a3?'),
-        options: [
-          l('It gives the c4 bishop an escape square on a2', 'Da al alfil de c4 una casilla de escape en a2'),
-          l('It wins a pawn on b4', 'Gana un peón en b4'),
-          l('It prevents Black from developing the c8 bishop', 'Impide que las negras desarrollen el alfil de c8'),
-        ],
-        answer: 0,
-        why: l(
-          'The light-squared bishop is the soul of the opening. a3 means …Na5 no longer trades it off; the bishop slips to a2 and keeps staring down the long diagonal.',
-          'El alfil de casillas claras es el alma de la apertura. a3 hace que …Ca5 ya no lo cambie; el alfil se escabulle a a2 y sigue mirando por la gran diagonal.',
-        ),
-        arrows: arrows('plan', 'a2a3 c4a2'),
-      },
-      {
         kind: 'puzzle',
         fen: D5_POSITION,
           before: D5_POSITION_LAST,
-        text: l('Do not recapture automatically. Black’s pieces are tangled — strike the centre now.', 'No recaptures automáticamente. Las piezas negras están enredadas: golpea ahora el centro.'),
+        text: l('Strike the centre: d5!', '¡Golpea el centro: d5!'),
         moves: uci(D5_POSITION, 'd5'),
         why: l(
           'd5! attacks the knight before Black can consolidate with …d5. The open e-file, loose minor pieces, and your space advantage all become part of one attack.',
@@ -497,25 +298,24 @@ export const ITALIAN: Lesson[] = [
         marks: marks('key', 'd5'),
       },
       {
-        kind: 'walk',
-        fen: INITIAL,
-          before: INITIAL_LAST,
-        side: 'w',
-        mode: 'recall',
-        line: D5_WALK,
-        notes: CENTRAL_WALK_NOTES,
-        text: l('Play from move one into the tangled central position where d5 becomes the key break.', 'Juega desde la primera jugada hasta la enredada posición central donde d5 es la ruptura clave.'),
-        theirNotes: D5_THEIR_NOTES,
-      },
-      {
         kind: 'puzzle',
         fen: PIN_QUESTION,
           before: PIN_QUESTION_LAST,
-        text: l('The pin is in place and Black has played …d6. Add a second attacker to the pinned knight.', 'La clavada está lista y las negras jugaron …d6. Añade un segundo atacante al caballo clavado.'),
+        text: l('Second attacker on the pin: Nd5!', '¡Segundo atacante sobre la clavada: Cd5!'),
         moves: uci(PIN_QUESTION, 'Nd5'),
         why: l(
           'Nd5! exploits the pin immediately: the f6 knight cannot move without losing the queen, so your knight lands in the centre with tempo.',
           '¡Cd5! explota la clavada de inmediato: el caballo f6 no puede moverse sin perder la dama, así que tu caballo entra al centro con tiempo.',
+        ),
+        arrows: [...arrows('key', 'c3d5'), ...arrows('threat', 'd5f6')],
+        marks: marks('key', 'd5 f6'),
+      },
+      {
+        kind: 'concept',
+        fen: 'r2q1rk1/ppp2p1p/2npbp2/2b1p1B1/2B1P3/3P1N2/PPP2PPP/R2QK2R w KQ - 0 9',
+        text: l(
+          'Nd5 added: pinned knight cannot move, strike lands.',
+          'Cd5 añadido: el caballo clavado no puede moverse; el golpe entra.',
         ),
         arrows: [...arrows('key', 'c3d5'), ...arrows('threat', 'd5f6')],
         marks: marks('key', 'd5 f6'),
@@ -539,8 +339,8 @@ export const ITALIAN: Lesson[] = [
         fen: FRIED,
           before: FRIED_LAST,
         text: l(
-          'After Ng5, Black’s natural …Nxd5 walks into the Fried Liver. Strong players usually choose …Na5 or …b5 instead; recapturing “naturally” is exactly what White hopes for.',
-          'Tras Cg5, la natural …Cxd5 cae en el Hígado Frito. Los jugadores fuertes suelen elegir …Ca5 o …b5 en su lugar; recapturar “naturalmente” es exactamente lo que esperan las blancas.',
+          '…Nxd5 walks into Fried Liver — never recapture naturally.',
+          '…Cxd5 cae en el Hígado Frito: nunca recaptures naturalmente.',
         ),
         arrows: [...arrows('threat', 'g5f7'), ...arrows('key', 'd1f3')],
         marks: marks('weak', 'f7 d5'),
@@ -549,37 +349,20 @@ export const ITALIAN: Lesson[] = [
         kind: 'puzzle',
         fen: FRIED,
           before: FRIED_LAST,
-        text: l('Black just recaptured on d5. Drag the king into the open before it can run.', 'Las negras acaban de recapturar en d5. Arrastra al rey a la intemperie antes de que pueda huir.'),
+        text: l('Drag the king out: Nxf7!', '¡Arrastra al rey fuera: Cxf7!'),
         moves: uci(FRIED, 'Nxf7 Kxf7 Qf3+'),
         why: l(
-          'Nxf7! is a real sacrifice, not a cheap trick: the king must take, then Qf3+ attacks the exposed king and the d5 knight. Black survives only by walking into the centre.',
-          '¡Cxf7! es un sacrificio real, no un truco barato: el rey debe tomar, luego Df3+ ataca al rey expuesto y al caballo de d5. Las negras solo sobreviven caminando hacia el centro.',
+          'Nxf7! is a real sacrifice: Kxf7 forced, Qf3+ hits king and knight. Black survives only walking to the centre.',
+          '¡Cxf7! es un sacrificio real: Rxf7 forzado, Df3+ golpea rey y caballo. Las negras solo sobreviven caminando al centro.',
         ),
         arrows: [...arrows('key', 'g5f7'), ...arrows('threat', 'd1f3')],
         marks: marks('weak', 'e6 d5'),
       },
       {
-        kind: 'quiz',
-        fen: BLACKBURNE,
-          before: BLACKBURNE_LAST,
-        text: l('The Blackburne Shilling Gambit: Black offers both the knight and the e5 pawn. What punishes it?', 'El gambito Blackburne Shilling: las negras ofrecen tanto el caballo como el peón e5. ¿Qué lo castiga?'),
-        options: [
-          l('Nxd4 — take the offered knight', 'Cxd4 — tomar el caballo ofrecido'),
-          l('Nxe5 — grab the loose pawn', 'Cxe5 — comer el peón suelto'),
-          l('O-O — castle and ignore everything', 'O-O — enrocar e ignorarlo todo'),
-        ],
-        answer: 0,
-        why: l(
-          'Nxd4! takes the piece Black actually offered. The trap is Nxe5? Qg5!, hitting the knight and g2; after the correct capture, Black has spent moves moving one knight instead of developing.',
-          '¡Cxd4! toma la pieza que las negras realmente ofrecieron. La trampa es ¿Cxe5? Dg5!, golpeando el caballo y g2; tras la captura correcta, las negras han gastado tiempos moviendo un caballo en vez de desarrollar.',
-        ),
-        arrows: [...arrows('key', 'f3d4'), ...arrows('threat', 'd8g5')],
-      },
-      {
         kind: 'puzzle',
         fen: TRAXLER,
           before: TRAXLER_LAST,
-        text: l('The Traxler is coming: Black wants …Bxf2+ chaos. Choose the capture that keeps control.', 'Se acerca el Traxler: las negras quieren el caos de …Axf2+. Elige la captura que mantiene el control.'),
+        text: l('Traxler coming: take f7, Bxf7!', '¡Traxler en camino: toma f7, Axf7!'),
         moves: uci(TRAXLER, 'Bxf7+'),
         why: l(
           'Bxf7+! is the cleaner capture. The knight capture allows the famous …Bxf2+ firestorm; taking with the bishop checks first and keeps the king’s exposure under your control.',
@@ -592,7 +375,7 @@ export const ITALIAN: Lesson[] = [
         kind: 'puzzle',
         fen: ITTRAP,
           before: ITTRAP_LAST,
-        text: l('Black greedily captured on c3 and your rook is attacked. Do not save it — punish the king.', 'Las negras capturaron avariciosamente en c3 y tu torre está atacada. No la salves: castiga al rey.'),
+        text: l('Rook attacked? Ignore it: Ba3!', '¿Torre atacada? Ignórala: Aa3!'),
         moves: uci(ITTRAP, 'Ba3'),
         why: l(
           'Ba3! is the point of the whole trap. The bishop cuts off castling, Re1+ comes next, and Black’s king stays in the centre while your pieces flood in.',
@@ -605,7 +388,7 @@ export const ITALIAN: Lesson[] = [
         kind: 'puzzle',
         fen: GIUOCO,
           before: GIUOCO_LAST,
-        text: l('Finish with the boldest Italian weapon. Offer a pawn to buy the centre and time.', 'Termina con el arma italiana más audaz. Ofrece un peón para comprar centro y tiempo.'),
+        text: l('Boldest weapon: offer b4!', '¡Arma más audaz: ofrece b4!'),
         moves: uci(GIUOCO, 'b4'),
         why: l(
           'b4! is the Evans Gambit. If the bishop takes, c3 attacks it while building d4; Black is a pawn up but must solve development under fire.',
@@ -615,25 +398,24 @@ export const ITALIAN: Lesson[] = [
         marks: marks('key', 'd4'),
       },
       {
-        kind: 'walk',
-        fen: INITIAL,
-          before: INITIAL_LAST,
-        side: 'w',
-        mode: 'recall',
-        line: FRIED_WALK,
-        notes: FRIED_WALK_NOTES,
-        text: l('Rebuild the Two Knights path from move one until Black walks into the Fried Liver position.', 'Reconstruye el camino del Dos Caballos desde la primera jugada hasta que las negras caen en el Hígado Frito.'),
-        theirNotes: FRIED_THEIR_NOTES,
-      },
-      {
         kind: 'puzzle',
         fen: EVANS_ACCEPTED,
           before: EVANS_ACCEPTED_LAST,
-        text: l('Black accepted the Evans pawn. Turn the deflected bishop into speed and centre control.', 'Las negras aceptaron el peón Evans. Convierte el alfil desviado en velocidad y control central.'),
+        text: l('Evans accepted: turn deflection into speed, c3!', '¡Evans aceptado: convierte la desviación en velocidad, c3!'),
         moves: uci(EVANS_ACCEPTED, 'c3 Ba5 d4'),
         why: l(
           'c3! attacks the bishop while preparing d4. After the retreat, d4 occupies the centre and Black must defend instead of enjoying the extra pawn.',
           '¡c3! ataca al alfil mientras prepara d4. Tras la retirada, d4 ocupa el centro y las negras deben defenderse en vez de disfrutar el peón extra.',
+        ),
+        arrows: [...arrows('key', 'c2c3'), ...arrows('plan', 'd2d4')],
+        marks: marks('key', 'd4'),
+      },
+      {
+        kind: 'concept',
+        fen: 'r1b1k1nr/pppq1ppp/2np4/b3p3/2BPP3/1QP2N2/P4PPP/RNB1K2R w KQkq - 2 8',
+        text: l(
+          'Tempo converted: c3–d4 centre arrives fast.',
+          'Tiempo convertido: el centro c3–d4 llega rápido.',
         ),
         arrows: [...arrows('key', 'c2c3'), ...arrows('plan', 'd2d4')],
         marks: marks('key', 'd4'),

@@ -1,165 +1,19 @@
 {
   "lessons": {
-    "kings-indian-1": {
-      "title": "Est-indienne : le contre",
-      "intro": "Les noirs laissent les blancs bâtir un grand centre, puis l’attaquent avec pièces et poussées. Apprenez la structure, la frappe e5 et la route du cavalier.",
-      "steps": [
-        "Cf6 contrôle déjà e4. Puis g6 prépare le fou en g7. Vous n’ignorez pas le centre : vous invitez les blancs à le suretendre d’abord.",
-        "Les blancs ont de l’espace pour l’instant. Le petit pion d6 est la clé : il empêche e5 de chasser votre cavalier et soutient votre frappe centrale.",
-        "Les blancs pressent quatre cases centrales. Pourquoi les noirs dépensent-ils un temps en …d6 ?",
-        "Voici …e5, le contre. Vous défiez d4, forcez les blancs à choisir, et chaque échange ou avance peut rouvrir la grande diagonale de votre fou.",
-        "Les blancs ont roqué en gardant la tension centrale. Choisissez le coup flexible du cavalier qui vise c5.",
-        "L’idée apparaît : cavalier c5, pion a5. Les blancs ne peuvent jouer b4, car vous prendriez simplement ; votre “cavalier au bord” devient un roc central.",
-        "Les blancs jouent a3 pour préparer b4. Pourquoi est-ce souvent une erreur positionnelle ici ?",
-        "Le marché : les blancs ont l’espace, les noirs le contre-jeu. Sans …f5, vos pièces suffoquent ; tout plan est-indien doit viser cette poussée.",
-        "Reconstruisez l’est-indienne contre la Classique depuis le premier coup jusqu’à …Cc6. C’est la position de lancement.",
-        "Les Blancs veulent b4 pour chasser votre cavalier. Sécurisez le poste avant de continuer."
-      ],
-      "why": {
-        "2": "d6 empêche le pion e blanc d’avancer avec tempo et donne aux noirs la poussée …e5 soutenue. L’est-indienne est un contre, pas une coquille passive.",
-        "4": "Ca6 paraît étrange, mais le cavalier va vraiment en c5. De là il attaque e4, et …a5 empêchera b4 de le chasser.",
-        "6": "Après …a4, b4 peut être pris en passant ou laisser une cible fixe en b3/a3. Les blancs ont dépensé un temps pour créer un crochet pendant que votre cavalier reste stable.",
-        "9": "a5 empêche b4 à la source. Le cavalier reste en c5, attaque e4 et maintient la pression centrale."
-      },
-      "options": {
-        "2": [
-          "Il cache le fou de roi",
-          "Il contient e5 et prépare …e5",
-          "Il gagne tout de suite le pion e4"
-        ],
-        "6": [
-          "Parce que …a4 interdit b4 durablement",
-          "Parce que a3 perd la dame",
-          "Parce que b4 était déjà mat"
-        ]
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
-          "2": "Les Blancs ajoutent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …g6 et prépares le fou de la grande diagonale.",
-          "4": "Les Blancs développent et soutiennent e4, mais le cavalier bloque le pion c. Tu réponds …Bg7 et pointes le centre.",
-          "6": "Les Blancs construisent un large centre et menacent e5, mais créent une chaîne vulnérable. Tu réponds …d6, freinant l'avance.",
-          "8": "Les Blancs développent naturellement et contrôlent e5, mais s'engagent avant de connaître ta poussée centrale. Tu roques avant de défier d4.",
-          "10": "Les Blancs développent tranquillement et gardent le centre flexible, mais permettent …e5. Tu frappes aussitôt avant que les pièces ne se coordonnent.",
-          "12": "Les Blancs mettent le roi en sécurité et attendent ton choix central, mais abandonnent l'initiative. Tu réponds …Nc6, attaquant d4 et e5."
-        }
-      }
-    },
-    "kings-indian-2": {
-      "title": "Les plans de l’est-indienne",
-      "intro": "Quand le centre se ferme, l’échiquier indique où attaquer. Apprenez l’assaut f5-f4-g5, la course blanche à l’aile dame et quand frapper le centre.",
-      "steps": [
-        "Règle du centre fermé : attaquez là où pointe votre chaîne de pions. Celle des blancs vise c5 et l’aile dame ; la masse noire e5-f7 vise f5 et le roi.",
-        "Les blancs réacheminent le cavalier et gardent le centre fermé. Préparez votre poussée principale sans bloquer vos pièces.",
-        "Le centre est verrouillé et votre pion f a avancé. Lancez l’avalanche de pions.",
-        "Voici l’assaut Mar del Plata. D’abord …f5 gagne de l’espace, puis …f4 scelle le centre, enfin …g5-g4 attaque directement le mur défensif.",
-        "Pourquoi pousser …f4 au lieu d’échanger en e4 et d’ouvrir le centre ?",
-        "Les blancs courent aussi. c5 sape d6 et ouvre la colonne c : le milieu de partie est une course. Trop retarder l’assaut et l’aile dame s’effondre d’abord.",
-        "Contre le dispositif Sämisch, les blancs veulent Dd2, Fh6 et un assaut de pions. Quelle est la meilleure réponse stratégique noire ?",
-        "Rappelez-vous toute la route contre la Classique depuis le premier coup jusqu’à la rupture …f5.",
-        "Les Blancs ont renforcé e4 avec f3. Fermez le centre et commencez la course à l’aile roi."
-      ],
-      "why": {
-        "1": "Cd7 libère f6 pour l’avance du pion f et garde le cavalier flexible. De d7 il peut ensuite soutenir …f5, …c5 ou revenir au centre.",
-        "2": "g5 n’est pas une poussée gratuite. Il prépare …g4 pour ébranler f3 et ouvrir des colonnes pendant que cavaliers et dame suivent les pions.",
-        "4": "Si le centre reste fermé, les blancs ne peuvent pas distraire votre attaque par du contre-jeu central. Fermer avec …f4 rend l’assaut logique.",
-        "6": "Le roi blanc est encore au centre et son développement est derrière les pions. Ouvrir le centre avec …c5 et …e6 transforme la machine d’attaque blanche en cible.",
-        "8": "f4 scelle le centre : les Blancs ne peuvent plus répondre à votre assaut par du contre-jeu central. Ensuite viennent …g5-g4."
-      },
-      "options": {
-        "4": [
-          "Un centre fermé sécurise la course à l’aile roi",
-          "…f4 libère le fou g7 pour utiliser la grande diagonale",
-          "Les Noirs veulent garder la colonne f fermée pour se défendre"
-        ],
-        "6": [
-          "Frapper le centre avec …c5 et …e6",
-          "Copier les blancs et pousser le pion h",
-          "Cacher le fou pour toujours en h8"
-        ]
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
-          "2": "Les Blancs ajoutent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …g6 et prépares le fou de la grande diagonale.",
-          "4": "Les Blancs développent et soutiennent e4, mais le cavalier bloque le pion c. Tu réponds …Bg7 et pointes le centre.",
-          "6": "Les Blancs construisent un large centre et menacent e5, mais créent une chaîne vulnérable. Tu réponds …d6, freinant l'avance.",
-          "8": "Les Blancs développent naturellement et contrôlent e5, mais s'engagent avant de connaître ta poussée centrale. Tu roques avant de défier d4.",
-          "10": "Les Blancs développent tranquillement et gardent le centre flexible, mais permettent …e5. Tu frappes aussitôt avant que les pièces ne se coordonnent.",
-          "12": "Les Blancs mettent le roi en sécurité et attendent ton choix central, mais abandonnent l'initiative. Tu réponds …Nc6, attaquant d4 et e5.",
-          "14": "Les Blancs gagnent de l'espace et attaquent ton cavalier, mais ferment le centre et libèrent ton marche de pions à l'aile roi. Tu retrais …Ne7.",
-          "16": "Les Blancs réacheminent le cavalier vers l'aile dame, mais laissent l'aile roi moins gardée. Tu réponds …Nd7 et prépares …f5.",
-          "18": "Les Blancs développent et soutiennent l'avance à l'aile dame, mais n'empêchent pas ta poussée. Tu réponds …f5 et lances la chasse au roi."
-        }
-      }
-    },
-    "kings-indian-3": {
-      "title": "Pièges de l’est-indienne",
-      "intro": "Les mêmes structures créent des tactiques répétitives : défenseurs surchargés, grande diagonale, sacrifices de cavalier en e4 et ruptures contre le roi.",
-      "steps": [
-        "Quand les blancs dressent le mur Sämisch, n’attendez pas le mat. …c5 et …e6 ont ouvert des lignes alors que le roi blanc était encore au centre et les pièces peu développées.",
-        "Pourquoi l’ouverture du centre rend-elle le plan d’attaque blanc moins effrayant ?",
-        "Les blancs jouent Fh6 pour échanger le meilleur défenseur de votre roi. Punissez ce coup immédiatement.",
-        "Le centre des Quatre Pions paraît immense, mais manque de défenseurs. Frappez le point le plus en prise.",
-        "Un joueur du London vient de prendre en e5. Les deux fous blancs sont soudain en danger. Encaissez l’un d’eux.",
-        "L’avalanche à l’aile roi est prête et les blancs sont encore occupés à l’aile dame. Brisez le mur.",
-        "Rappelez-vous la route anti-Sämisch depuis le premier coup : roquez, frappez …c5, puis ouvrez avec …e6.",
-        "Les pièces du Londres se sont installées. Frappez le centre avant qu’elles ne soient confortables."
-      ],
-      "why": {
-        "1": "Une attaque lancée avant la fin du développement coupe dans les deux sens. Les lignes ouvertes exposent le roi non roqué et font de chaque pièce en prise un crochet tactique.",
-        "2": "Le sacrifice de cavalier dévie le défenseur. Dh4+ est une double attaque : échec d’abord, puis la dame capture le fou exposé en h6.",
-        "3": "Cfxe4 exploite le centre suretendu. Après la reprise, Ff5 cloue le cavalier sur la dame et les pièces noires s’animent sur les lignes ouvertes.",
-        "4": "La reprise ouvre la colonne d. Le pion attaque f4 pendant que la dame voit d3 : double attaque contre les deux fous, et les blancs ne peuvent tout sauver.",
-        "5": "g3 échange un pion pour déchirer l’abri du roi. Après fxg3, les colonnes f et h ainsi que les cases noires deviennent des routes d’invasion.",
-        "7": "e5 défie le fou du Londres et crée des possibilités tactiques contre les deux fous. La passivité laisse la pyramide durcir."
-      },
-      "options": {
-        "1": [
-          "Le roi blanc et ses pièces en prise deviennent des cibles",
-          "Les lignes ouvertes donnent aux tours blanches plus de colonnes pour attaquer",
-          "La majorité noire à l’aile dame devient aussitôt décisive"
-        ]
-      },
-      "theirNotes": {
-        "6": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
-          "2": "Les Blancs ajoutent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …g6 et prépares le fou de la grande diagonale.",
-          "4": "Les Blancs développent et soutiennent e4, mais le cavalier bloque le pion c. Tu réponds …Bg7 et pointes le centre.",
-          "6": "Les Blancs construisent un large centre et menacent e5, mais créent une chaîne vulnérable. Tu réponds …d6, freinant l'avance.",
-          "8": "Les Blancs renforcent e4 et bâtissent un mur, mais affaiblissent les cases noires et ralentissent le développement. Tu roques avant de frapper la chaîne.",
-          "10": "Les Blancs développent et protègent d4, mais révèlent tôt leur dispositif d'attaque. Tu réponds …c5, attaquant la base du mur.",
-          "12": "Les Blancs ferment le centre et gagnent de l'espace, mais créent une chaîne de pions cible claire. Tu réponds …e6 et la sape immédiatement.",
-          "14": "Les Blancs connectent les pièces lourdes et visent l'aile roi, mais ne peuvent pas maintenir tous leurs pions centraux. Tu réponds …exd5 et ouvres des lignes.",
-          "16": "Les Blancs reprennent et gardent de l'espace au centre, mais ouvrent la colonne e pour ton contre-jeu. Tu réponds …Re8 avec une pression immédiate."
-        }
-      }
-    },
     "kings-indian-setup": {
       "title": "Construisez l’est-indienne dès le premier coup",
       "intro": "Une position est-indienne ne surgit pas par accident. Construisez-la vous-même dès le premier coup : guidée, puis de mémoire, puis contre cinq systèmes blancs réels.",
       "steps": [
-        "Voici la cible : cavalier f6, fou g7, roi en sécurité, pions g6 et d6, puis …e5 et …Cc6. Les Blancs ont l’espace ; vous avez le contre.",
-        "Jouez la ligne principale classique à la main. Suivez les flèches et lisez pourquoi chaque coup noir est utile.",
+        "Voici la cible, cavalier f6, fou g7, roi en sécurité, pions g6 et d6.",
+        "Jouez la ligne principale classique à la main.",
         "Maintenant reconstruisez la structure contre la Classique de mémoire, sans aide.",
-        "Pourquoi les noirs roquent-ils avant de lancer le contre central ?",
-        "Les Blancs choisissent le mur Sämisch avec f3. Même coquille, réponse centrale plus vive.",
+        "Les Blancs choisissent le mur Sämisch avec f3.",
         "Rappelez-vous la réponse à la Sämisch depuis le premier coup.",
-        "Les Blancs bâtissent le centre des Quatre Pions. Rappelez-vous la route du cavalier et la frappe.",
+        "Les Blancs bâtissent le centre des Quatre Pions.",
         "Les Blancs font un fianchetto calme. Rappelez-vous la structure flexible avec …Cc6.",
-        "Un joueur du Londres apparaît. Rappelez-vous comment la structure est-indienne le frappe.",
-        "Cinq systèmes blancs, une identité noire : …Cf6, …g6, …Fg7, …d6 et le roque d’abord. Ensuite frappez : …e5 contre la Classique, …c5 contre la Sämisch, pression de pièces contre le reste."
+        "Un joueur du Londres apparaît.",
+        "Cinq systèmes blancs, une identité noire : …Cf6, …g6, …Fg7, …d6 et le roque d’abord."
       ],
-      "why": {
-        "3": "L’est-indienne invite la tension centrale. Si la position s’ouvre avec votre roi au centre, le contre se retourne contre vous ; roquez d’abord, puis frappez."
-      },
-      "options": {
-        "3": [
-          "Le centre peut s’ouvrir, donc le roi doit être en sécurité d’abord",
-          "Cela empêche la poussée e4-e5 blanche d’attaquer le cavalier f6",
-          "La tour doit atteindre e8 avant de pouvoir jouer …e5"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Cf6 contrôle e4 et développe une pièce.",
@@ -179,6 +33,14 @@
           "11": "Frappez d4 : les Blancs doivent fermer, échanger ou garder la tension.",
           "13": "Le cavalier presse d4 et e5 tout en gardant …f5 vivant."
         },
+        "3": {
+          "1": "Cf6 contrôle e4 et développe une pièce.",
+          "3": "g6 prépare le fou en g7.",
+          "5": "Le fou presse le centre depuis la grande diagonale.",
+          "7": "d6 contient e5 et prépare votre contre …e5.",
+          "9": "Roquez avant de lancer le contre central.",
+          "11": "Frappez le centre avant que Dd2 et Fh6 ne complètent la machine d’attaque."
+        },
         "4": {
           "1": "Cf6 contrôle e4 et développe une pièce.",
           "3": "g6 prépare le fou en g7.",
@@ -193,18 +55,10 @@
           "5": "Le fou presse le centre depuis la grande diagonale.",
           "7": "d6 contient e5 et prépare votre contre …e5.",
           "9": "Roquez avant de lancer le contre central.",
-          "11": "Frappez le centre avant que Dd2 et Fh6 ne complètent la machine d’attaque."
-        },
-        "6": {
-          "1": "Cf6 contrôle e4 et développe une pièce.",
-          "3": "g6 prépare le fou en g7.",
-          "5": "Le fou presse le centre depuis la grande diagonale.",
-          "7": "d6 contient e5 et prépare votre contre …e5.",
-          "9": "Roquez avant de lancer le contre central.",
           "11": "Le cavalier vise c5 pour attaquer le pion e4 suretendu.",
           "13": "Contestez le grand centre avant que l’espace blanc ne devienne permanent."
         },
-        "7": {
+        "6": {
           "1": "Cf6 contrôle e4 et développe une pièce.",
           "3": "g6 prépare le fou en g7.",
           "5": "Le fou presse le centre depuis la grande diagonale.",
@@ -212,7 +66,7 @@
           "9": "d6 contient e5 et prépare votre contre …e5.",
           "11": "Développez vers d4 et e5 ; la rupture attendra une cible réelle."
         },
-        "8": {
+        "7": {
           "1": "Cf6 contrôle e4 et développe une pièce.",
           "3": "g6 prépare le fou en g7.",
           "5": "Le fou presse le centre depuis la grande diagonale.",
@@ -224,25 +78,33 @@
       },
       "theirNotes": {
         "1": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
+          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe.",
           "2": "Les Blancs ajoutent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …g6 et prépares le fou de la grande diagonale.",
           "4": "Les Blancs développent et soutiennent e4, mais le cavalier bloque le pion c. Tu réponds …Bg7 et pointes le centre.",
           "6": "Les Blancs construisent un large centre et menacent e5, mais créent une chaîne vulnérable. Tu réponds …d6, freinant l'avance.",
           "8": "Les Blancs développent naturellement et contrôlent e5, mais s'engagent avant de connaître ta poussée centrale. Tu roques avant de défier d4.",
           "10": "Les Blancs développent tranquillement et gardent le centre flexible, mais permettent …e5. Tu frappes aussitôt avant que les pièces ne se coordonnent.",
-          "12": "Les Blancs mettent le roi en sécurité et attendent ton choix central, mais abandonnent l'initiative. Tu réponds …Nc6, attaquant d4 et e5."
+          "12": "Les Blancs mettent le roi en sécurité et attendent ton choix central, mais abandonnent l'initiative."
         },
         "2": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
+          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe.",
           "2": "Les Blancs ajoutent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …g6 et prépares le fou de la grande diagonale.",
           "4": "Les Blancs développent et soutiennent e4, mais le cavalier bloque le pion c. Tu réponds …Bg7 et pointes le centre.",
           "6": "Les Blancs construisent un large centre et menacent e5, mais créent une chaîne vulnérable. Tu réponds …d6, freinant l'avance.",
           "8": "Les Blancs développent naturellement et contrôlent e5, mais s'engagent avant de connaître ta poussée centrale. Tu roques avant de défier d4.",
           "10": "Les Blancs développent tranquillement et gardent le centre flexible, mais permettent …e5. Tu frappes aussitôt avant que les pièces ne se coordonnent.",
-          "12": "Les Blancs mettent le roi en sécurité et attendent ton choix central, mais abandonnent l'initiative. Tu réponds …Nc6, attaquant d4 et e5."
+          "12": "Les Blancs mettent le roi en sécurité et attendent ton choix central, mais abandonnent l'initiative."
+        },
+        "3": {
+          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe.",
+          "2": "Les Blancs ajoutent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …g6 et prépares le fou de la grande diagonale.",
+          "4": "Les Blancs développent et soutiennent e4, mais le cavalier bloque le pion c. Tu réponds …Bg7 et pointes le centre.",
+          "6": "Les Blancs construisent un large centre et menacent e5, mais créent une chaîne vulnérable. Tu réponds …d6, freinant l'avance.",
+          "8": "Les Blancs renforcent e4 et bâtissent un mur, mais affaiblissent les cases noires et ralentissent le développement. Tu roques avant de frapper la chaîne.",
+          "10": "Les Blancs développent et protègent d4, mais révèlent tôt leur dispositif d'attaque. Tu réponds …c5, attaquant la base du mur."
         },
         "4": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
+          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe.",
           "2": "Les Blancs ajoutent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …g6 et prépares le fou de la grande diagonale.",
           "4": "Les Blancs développent et soutiennent e4, mais le cavalier bloque le pion c. Tu réponds …Bg7 et pointes le centre.",
           "6": "Les Blancs construisent un large centre et menacent e5, mais créent une chaîne vulnérable. Tu réponds …d6, freinant l'avance.",
@@ -250,39 +112,81 @@
           "10": "Les Blancs développent et protègent d4, mais révèlent tôt leur dispositif d'attaque. Tu réponds …c5, attaquant la base du mur."
         },
         "5": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
-          "2": "Les Blancs ajoutent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …g6 et prépares le fou de la grande diagonale.",
-          "4": "Les Blancs développent et soutiennent e4, mais le cavalier bloque le pion c. Tu réponds …Bg7 et pointes le centre.",
-          "6": "Les Blancs construisent un large centre et menacent e5, mais créent une chaîne vulnérable. Tu réponds …d6, freinant l'avance.",
-          "8": "Les Blancs renforcent e4 et bâtissent un mur, mais affaiblissent les cases noires et ralentissent le développement. Tu roques avant de frapper la chaîne.",
-          "10": "Les Blancs développent et protègent d4, mais révèlent tôt leur dispositif d'attaque. Tu réponds …c5, attaquant la base du mur."
-        },
-        "6": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
+          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe.",
           "2": "Les Blancs ajoutent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …g6 et prépares le fou de la grande diagonale.",
           "4": "Les Blancs développent et soutiennent e4, mais le cavalier bloque le pion c. Tu réponds …Bg7 et pointes le centre.",
           "6": "Les Blancs construisent un large centre et menacent e5, mais créent une chaîne vulnérable. Tu réponds …d6, freinant l'avance.",
           "8": "Les Blancs prennent le maximum d'espace et menacent e5, mais l'avalanche de pions est fragile. Tu roques avant d'attaquer sa base.",
-          "10": "Les Blancs développent et soutiennent e5, mais laissent l'immense centre dépendre des pièces. Tu réponds …Na6, en route vers c5 avant …e5.",
+          "10": "Les Blancs développent et soutiennent e5, mais laissent l'immense centre dépendre des pièces.",
           "12": "Les Blancs développent et préparent le roque, mais te donnent un tempo de plus. Tu réponds …e5 et défies le large centre."
         },
-        "7": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
+        "6": {
+          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe.",
           "2": "Les Blancs ajoutent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …g6 et prépares le fou de la grande diagonale.",
           "4": "Les Blancs développent avec souplesse et évitent d'engager le centre, mais permettent ta carapace. Tu réponds …Bg7 sans craindre encore e4.",
-          "6": "Les Blancs imitent ton fianchetto et contrôlent la grande diagonale, mais te laissent du temps pour développer. Tu fais roque avant de choisir la poussée centrale.",
+          "6": "Les Blancs imitent ton fianchetto et contrôlent la grande diagonale, mais te laissent du temps pour développer.",
           "8": "Les Blancs complètent leur schéma sur la grande diagonale, mais n'ont toujours pas de centre large. Tu réponds …d6 et gardes …e5 et …c5 en réserve.",
-          "10": "Les Blancs roquent dans une position flexible, mais l'absence de tension centrale te laisse libre. Tu réponds …Nc6 et mets la pression sur d4."
+          "10": "Les Blancs roquent dans une position flexible, mais l'absence de tension centrale te laisse libre."
         },
-        "8": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
-          "2": "Les Blancs développent en dehors de la chaîne de pions et visent c7, mais abandonnent toute ambition centrale. Tu réponds …g6 et construis le dispositif est-indien.",
+        "7": {
+          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe.",
+          "2": "Les Blancs développent en dehors de la chaîne de pions et visent c7, mais abandonnent toute ambition centrale.",
           "4": "Les Blancs consolident d4 et gardent une structure sûre, mais jouent sans ambition centrale. Tu réponds …Bg7 et prépares …e5.",
           "6": "Les Blancs développent vers l'aile roi et visent h7, mais ne contestent pas vraiment e4. Tu réponds …d6, en préparant …e5.",
           "8": "Les Blancs renforcent d4 dans la pyramide classique, mais te concèdent un tempo de développement. Tu roques avant de briser avec …e5.",
           "10": "Les Blancs développent et protègent e5, mais la structure London reste passive. Tu réponds …Nc6 et augmentes la pression sur d4.",
           "12": "Les Blancs complètent leur dispositif tranquille, mais les cavaliers ne contrôlent pas assez e5. Tu réponds …e5, en saisissant la poussée libératrice."
         }
+      }
+    },
+    "kings-indian-1": {
+      "title": "Est-indienne : le contre",
+      "intro": "Les noirs laissent les blancs bâtir un grand centre, puis l’attaquent avec pièces et poussées. Apprenez la structure, la frappe e5 et la route du cavalier.",
+      "steps": [
+        "Cf6 contrôle déjà e4. Puis g6 prépare le fou en g7.",
+        "Choisissez le coup flexible du cavalier qui vise c5.",
+        "Sécurisez le poste avant de continuer.",
+        "a5 empêche b4 à la source."
+      ],
+      "why": {
+        "1": "Ca6 paraît étrange, mais le cavalier va vraiment en c5. De là il attaque e4, et …a5 empêchera b4 de le chasser.",
+        "2": "a5 empêche b4 à la source. Le cavalier reste en c5, attaque e4 et maintient la pression centrale."
+      }
+    },
+    "kings-indian-2": {
+      "title": "Les plans de l’est-indienne",
+      "intro": "Quand le centre se ferme, l’échiquier indique où attaquer. Apprenez l’assaut f5-f4-g5, la course blanche à l’aile dame et quand frapper le centre.",
+      "steps": [
+        "Règle du centre fermé : attaquez là où pointe votre chaîne de pions.",
+        "Préparez votre poussée principale sans bloquer vos pièces.",
+        "Lancez l’avalanche de pions.",
+        "Fermez le centre et commencez la course à l’aile roi.",
+        "f4 scelle le centre."
+      ],
+      "why": {
+        "1": "Cd7 libère f6 pour l’avance du pion f et garde le cavalier flexible. De d7 il peut ensuite soutenir …f5, …c5 ou revenir au centre.",
+        "2": "g5 n’est pas une poussée gratuite. Il prépare …g4 pour ébranler f3 et ouvrir des colonnes pendant que cavaliers et dame suivent les pions.",
+        "3": "f4 scelle le centre : les Blancs ne peuvent plus répondre à votre assaut par du contre-jeu central. Ensuite viennent …g5-g4."
+      }
+    },
+    "kings-indian-3": {
+      "title": "Pièges de l’est-indienne",
+      "intro": "Les mêmes structures créent des tactiques répétitives : défenseurs surchargés, grande diagonale, sacrifices de cavalier en e4 et ruptures contre le roi.",
+      "steps": [
+        "Quand les blancs dressent le mur Sämisch, n’attendez pas le mat.",
+        "Punissez ce coup immédiatement.",
+        "Frappez le point le plus en prise.",
+        "Encaissez l’un d’eux.",
+        "Brisez le mur.",
+        "Frappez le centre avant qu’elles ne soient confortables.",
+        "e5 défie le fou du Londres et crée des possibilités tactiques contre les deux fous."
+      ],
+      "why": {
+        "1": "Le sacrifice de cavalier dévie le défenseur. Dh4+ est une double attaque : échec d’abord, puis la dame capture le fou exposé en h6.",
+        "2": "Cfxe4 exploite le centre suretendu. Après la reprise, Ff5 cloue le cavalier sur la dame et les pièces noires s’animent sur les lignes ouvertes.",
+        "3": "La reprise ouvre la colonne d. Le pion attaque f4 pendant que la dame voit d3 : double attaque contre les deux fous, et les blancs ne peuvent tout sauver.",
+        "4": "g3 échange un pion pour déchirer l’abri du roi. Après fxg3, les colonnes f et h ainsi que les cases noires deviennent des routes d’invasion.",
+        "5": "e5 défie le fou du Londres et crée des possibilités tactiques contre les deux fous. La passivité laisse la pyramide durcir."
       }
     }
   },

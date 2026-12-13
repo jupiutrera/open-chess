@@ -1553,20 +1553,28 @@
       "gym-streak-15": "Rispondi correttamente 15 volte di fila in un round",
       "gym-score-20": "Segna 20 o più in un singolo round",
       "gym-days-3": "Allenati nella palestra di notazione 3 giorni di fila",
-      "gym-days-7": "Allenati nella palestra di notazione 7 giorni di fila"
+      "gym-days-7": "Allenati nella palestra di notazione 7 giorni di fila",
+      "underpromotion": "Promuovi un pedone a cavallo, torre o alfiere invece di una donna",
+      "queen-promotions-10": "Promuovi 10 pedoni a donne",
+      "queen-promotions-50": "Promuovi 50 pedoni a donne"
     },
     "stats": {
       "games": "Partite giocate",
       "lessons": "Lezioni fatte",
       "level": "Livello",
-      "streak": "Serie di giorni"
+      "streak": "Serie di giorni",
+      "queens": "Promozioni a donna",
+      "underpromotions": "Sotto-promozioni"
     },
     "gym-first-round": "Primo round in palestra",
     "gym-perfect-run": "Round perfetto",
     "gym-streak-15": "15 risposte corrette di fila",
     "gym-score-20": "20 in un round",
     "gym-days-3": "3 giorni di fila ad allenarsi",
-    "gym-days-7": "Una settimana di palestra"
+    "gym-days-7": "Una settimana di palestra",
+    "underpromotion": "Sotto-promozione!",
+    "queen-promotions-10": "Fabbrica-regine ×10",
+    "queen-promotions-50": "Fabbrica-regine ×50"
   },
   "notation": {
     "title": "Palestra di notazione",

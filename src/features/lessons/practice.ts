@@ -1,4 +1,4 @@
-import { Chess } from 'chess.js'
+import { Chess, type Square } from 'chess.js'
 import { kvGet, kvSet } from '../../db/db'
 import { uciOf } from '../../chess/util'
 import { LESSONS, teacherOfLesson, type Lesson, type LessonStep, type L10n } from './lessonData'
@@ -201,6 +201,15 @@ function peerLessons(lesson: Lesson): Lesson[] {
   return LESSONS.filter((l) => l.category === lesson.category && l.id !== lesson.id)
 }
 
+/** The piece a puzzle's first solver move moves — drills should ask for the same TYPE of move. */
+function firstMovePiece(fen: string, uci: string): string {
+  try {
+    return new Chess(fen).get(uci.slice(0, 2) as Square)?.type ?? ''
+  } catch {
+    return ''
+  }
+}
+
 /** 5-10 similar positions for a lesson's drill round. Deterministic pool; buildRound shuffles it. */
 export function similarItems(lesson: Lesson): PracticeItem[] {
   const hit = similarCache.get(lesson.id) as PracticeItem[] | undefined
@@ -228,14 +237,33 @@ export function similarItems(lesson: Lesson): PracticeItem[] {
     if (ownCount >= 5) break
     if (addMirror(p, 1, lesson.id)) ownCount++
   }
-  // real puzzles from peer lessons: same teacher, system or category — same type of move, new game.
-  // rotated by this lesson's place in the list, so a teacher's lessons do not all drill the same
-  // first peers over and over: each lesson's round draws a different slice of the pool
+  // real puzzles from peer lessons (same teacher, system or category), rotated by this lesson's
+  // place in the list so a teacher's lessons do not all drill the same first peers over and over.
+  // Peers whose first move moves the same PIECE as this lesson's puzzles come first: a pawn-push
+  // lesson drills pawn pushes, not whichever knight blow a template generated next door.
   const peers = peerLessons(lesson)
   const start = peers.length ? LESSONS.indexOf(lesson) % peers.length : 0
-  for (const peer of [...peers.slice(start), ...peers.slice(0, start)]) {
-    for (const p of puzzleSources(peer)) addDrill(p.fen, p.moves, p.also, peer.id, p.src, undefined, p.why, p.text)
+  const rotatedPeers = [...peers.slice(start), ...peers.slice(0, start)]
+  const ownTypes = new Set(ownPuzzles.map((p) => firstMovePiece(p.fen, p.moves[0] ?? '')))
+  const addPeerPuzzles = (sameTypeOnly: boolean) => {
+    for (const peer of rotatedPeers) {
+      for (const p of puzzleSources(peer)) {
+        if (sameTypeOnly && !ownTypes.has(firstMovePiece(p.fen, p.moves[0] ?? ''))) continue
+        addDrill(p.fen, p.moves, p.also, peer.id, p.src, undefined, p.why, p.text)
+      }
+    }
   }
+  addPeerPuzzles(true)
+  // still short of same-type positions: own tactic from the other side (colour-swapped mirrors)
+  // beats unrelated peer puzzles — for each mode, one mirror per own puzzle, until the minimum
+  for (const mode of SYMMETRIES.slice(1)) {
+    for (const p of ownPuzzles) {
+      if (out.length >= SIMILAR_MIN) break
+      addMirror(p, mode, lesson.id)
+    }
+    if (out.length >= SIMILAR_MIN) break
+  }
+  addPeerPuzzles(false)
   // mirrors of the lesson's own walk moves, for lessons whose teaching is the walk itself
   if (SIMILAR_MIN > out.length) {
     lesson.steps.forEach((st, src) => {
@@ -266,6 +294,15 @@ export function similarItems(lesson: Lesson): PracticeItem[] {
   if (SIMILAR_MIN > out.length) {
     for (const mode of SYMMETRIES) {
       for (const p of ownPuzzles) addMirror(p, mode, lesson.id)
+    }
+  }
+  // final fallback for lessons with no peer pool of their own (a category of one): any real puzzle
+  if (SIMILAR_MIN > out.length) {
+    const startAt = LESSONS.indexOf(lesson)
+    const rotated = [...LESSONS.slice(startAt), ...LESSONS.slice(0, startAt)]
+    for (const peer of rotated) {
+      for (const p of puzzleSources(peer)) addDrill(p.fen, p.moves, p.also, peer.id, p.src, undefined, p.why, p.text)
+      if (out.length >= SIMILAR_MIN) break
     }
   }
   similarCache.set(lesson.id, out)

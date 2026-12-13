@@ -2,319 +2,171 @@
   "lessons": {
     "hanging-pieces": {
       "title": "Prenez les pièces non défendues",
-      "intro": "Avant chaque coup, cherchez les pièces adverses qui ne sont pas défendues. Les prendre gratuitement est le moyen le plus simple de gagner.",
+      "intro": "Cherchez les pièces non défendues avant chaque coup. Elles gagnent des parties.",
       "steps": [
-        "La dame noire est sur votre colonne et rien ne la défend. Prenez-la.",
-        "Votre cavalier peut atteindre une tour non défendue.",
-        "Avant tout, parcourez l’échiquier : une pièce adverse n’est pas défendue. Prenez-la.",
-        "Avant tout, parcourez l’échiquier : une pièce adverse n’est pas défendue. Prenez-la.",
-        "Avant tout, parcourez l’échiquier : une pièce adverse n’est pas défendue. Prenez-la.",
-        "Avant tout, parcourez l’échiquier : une pièce adverse n’est pas défendue. Prenez-la."
+        "Pièce non défendue : cherchez ce que rien ne protège. Prenez le matériel gratuit.",
+        "Prenez la dame gratuite.",
+        "Dame perdue, tour gardée. Une pièce gratuite gagne du matériel."
       ],
       "why": {
-        "2": "Pièce en l’air : rien ne défend la cible, donc la prendre gagne du matériel — parfois avec mat.",
-        "3": "Pièce en l’air : rien ne défend la cible, donc la prendre gagne du matériel — parfois avec mat.",
-        "4": "Pièce en l’air : rien ne défend la cible, donc la prendre gagne du matériel — parfois avec mat.",
-        "5": "Pièce en l’air : rien ne défend la cible, donc la prendre gagne du matériel — parfois avec mat."
+        "1": "Rien ne défend d5 : la tour prend la dame pour rien. Parcourez d’abord les pièces non défendues."
       }
     },
     "mate-in-one": {
       "title": "Mat en un coup",
-      "intro": "Échec et mat : le roi est attaqué et ne peut ni s’échapper, ni parer l’échec, ni prendre l’attaquant.",
+      "intro": "Roi attaqué sans fuite, blocage ni capture : mat. Trouvez des mats en un.",
       "steps": [
-        "Le roi noir est enfermé par ses propres pions. C’est le mat du couloir.",
-        "Seul le roi défend f7. La dame et le fou l’attaquent ensemble.",
-        "Vous avez mat en un coup. Examinez tous les échecs et terminez la partie.",
-        "Vous avez mat en un coup. Examinez tous les échecs et terminez la partie.",
-        "Vous avez mat en un coup. Examinez tous les échecs et terminez la partie.",
-        "Vous avez mat en un coup. Examinez tous les échecs et terminez la partie."
+        "Roi piégé derrière ses pions : le mat du couloir en un échec.",
+        "Mat en un. Trouvez l’échec.",
+        "Mat : roi piégé, tour en huitième, aucune issue."
       ],
       "why": {
-        "2": "Mat en un coup : l’échec ne laisse ni fuite, ni blocage, ni capture.",
-        "3": "Mat en un coup : l’échec ne laisse ni fuite, ni blocage, ni capture.",
-        "4": "Mat en un coup : l’échec ne laisse ni fuite, ni blocage, ni capture.",
-        "5": "Mat en un coup : l’échec ne laisse ni fuite, ni blocage, ni capture."
+        "1": "Ra8 fait mat : ses pions piègent le roi, la tour couvre la huitième rangée. Aucune fuite."
       }
     },
     "smothered-mate": {
       "title": "Mat étouffé",
-      "intro": "Quand le roi est entouré de ses propres pièces, un cavalier seul peut donner mat.",
+      "intro": "Ses propres pièces enferment le roi, donc un cavalier mate seul.",
       "steps": [
-        "Le roi n’a aucune case libre. Trouvez le saut du cavalier.",
-        "Le roi adverse est enfermé par ses propres pièces. Trouvez le saut de cavalier qui le mate.",
-        "Le roi adverse est enfermé par ses propres pièces. Trouvez le saut de cavalier qui le mate.",
-        "Le roi adverse est enfermé par ses propres pièces. Trouvez le saut de cavalier qui le mate.",
-        "Le roi adverse est enfermé par ses propres pièces. Trouvez le saut de cavalier qui le mate.",
-        "Le roi adverse est enfermé par ses propres pièces. Trouvez le saut de cavalier qui le mate."
+        "Roi étouffé par ses pièces : un cavalier seul fait mat.",
+        "Le cavalier mate seul. Trouvez le saut.",
+        "Mat : ses pièces étouffent le roi ; le cavalier n’a pas besoin d’aide."
       ],
       "why": {
-        "1": "Mat étouffé : le cavalier donne échec à un roi dont les propres pièces bloquent toutes les issues.",
-        "2": "Mat étouffé : le cavalier donne échec à un roi dont les propres pièces bloquent toutes les issues.",
-        "3": "Mat étouffé : le cavalier donne échec à un roi dont les propres pièces bloquent toutes les issues.",
-        "4": "Mat étouffé : le cavalier donne échec à un roi dont les propres pièces bloquent toutes les issues.",
-        "5": "Mat étouffé : le cavalier donne échec à un roi dont les propres pièces bloquent toutes les issues."
+        "1": "Cf7 échec le roi dont la tour et les pions bloquent toutes les fuites. Étouffé."
       }
     },
     "arabian-mate": {
       "title": "Mat arabe",
-      "intro": "Tour et cavalier coopèrent : le cavalier protège la tour et couvre la fuite du roi dans le coin.",
+      "intro": "Le cavalier garde la tour et couvre les fuites : la tour mate au coin.",
       "steps": [
-        "Amenez la tour à côté du roi. Le cavalier la protège.",
-        "La tour et le cavalier coopèrent. Trouvez le coup de tour qui mate le roi acculé.",
-        "La tour et le cavalier coopèrent. Trouvez le coup de tour qui mate le roi acculé.",
-        "La tour et le cavalier coopèrent. Trouvez le coup de tour qui mate le roi acculé.",
-        "La tour et le cavalier coopèrent. Trouvez le coup de tour qui mate le roi acculé.",
-        "La tour et le cavalier coopèrent. Trouvez le coup de tour qui mate le roi acculé."
+        "Tour et cavalier coincent le roi : le cavalier garde la tour, couvre les fuites.",
+        "La tour mate le roi coincé. Finissez.",
+        "Mat : tour gardée par le cavalier, roi coincé au coin."
       ],
       "why": {
-        "1": "Mat arabe : le cavalier protège la tour et couvre les cases de fuite du roi.",
-        "2": "Mat arabe : le cavalier protège la tour et couvre les cases de fuite du roi.",
-        "3": "Mat arabe : le cavalier protège la tour et couvre les cases de fuite du roi.",
-        "4": "Mat arabe : le cavalier protège la tour et couvre les cases de fuite du roi.",
-        "5": "Mat arabe : le cavalier protège la tour et couvre les cases de fuite du roi."
+        "1": "Rh7 fait mat : le cavalier garde la tour et couvre g8. Roi coincé au coin."
       }
     },
     "forks": {
       "title": "Fourchettes",
-      "intro": "Une pièce qui attaque deux cibles à la fois ne laisse l’adversaire en sauver qu’une. Le cavalier est le roi des fourchettes.",
+      "intro": "Une pièce attaque deux cibles ; l’adversaire n’en sauve qu’une.",
       "steps": [
-        "Faites échec tout en attaquant la tour.",
-        "Un autre échec du cavalier gagne la dame.",
-        "Jouez la fourchette de cavalier : faites échec tout en attaquant une deuxième pièce, puis gagnez-la.",
-        "Jouez la fourchette de cavalier : faites échec tout en attaquant une deuxième pièce, puis gagnez-la.",
-        "Jouez la fourchette de cavalier : faites échec tout en attaquant une deuxième pièce, puis gagnez-la.",
-        "Jouez la fourchette de cavalier : faites échec tout en attaquant une deuxième pièce, puis gagnez-la."
+        "Fourchette : un échec de cavalier attaque roi et seconde pièce.",
+        "Fourchette roi et tour. Sautez.",
+        "Le cavalier a pris la tour : la fourchette a forcé le roi à s’écarter."
       ],
       "why": {
-        "2": "Fourchette : un coup attaque deux cibles ; le roi doit bouger, donc l’autre pièce tombe.",
-        "3": "Fourchette : un coup attaque deux cibles ; le roi doit bouger, donc l’autre pièce tombe.",
-        "4": "Fourchette : un coup attaque deux cibles ; le roi doit bouger, donc l’autre pièce tombe.",
-        "5": "Fourchette : un coup attaque deux cibles ; le roi doit bouger, donc l’autre pièce tombe."
+        "1": "Cc7 fourchette roi et tour ; le roi bouge, le cavalier prend la tour."
       }
     },
     "pin": {
       "title": "Clouage",
-      "intro": "Une pièce clouée ne peut pas quitter sa ligne sans exposer une pièce plus précieuse derrière elle. Si c’est le roi qui est derrière, quitter la ligne n’est même pas légal.",
+      "intro": "Une pièce clouée ne peut quitter sa ligne sans exposer roi ou plus grosse pièce.",
       "steps": [
-        "Placez la tour sur la colonne du roi : la dame est clouée et votre roi protège la tour.",
-        "Clouez la dame sur la diagonale du roi. Le pion b3 protège votre fou.",
-        "Le cavalier est cloué et ne peut pas bouger. Attaquez-le avec un pion, puis prenez-le.",
-        "Utilisez le clouage : attaquez sur la ligne pour que le défenseur ne puisse pas bouger, puis gagnez la pièce clouée.",
-        "Utilisez le clouage : attaquez sur la ligne pour que le défenseur ne puisse pas bouger, puis gagnez la pièce clouée.",
-        "Utilisez le clouage : attaquez sur la ligne pour que le défenseur ne puisse pas bouger, puis gagnez la pièce clouée."
+        "Clouage : pièce bloquée sur la ligne entre attaquant et roi.",
+        "Clouez la dame au roi. Frappez.",
+        "Dame clouée et perdue : le roi a repris après la prise forcée."
       ],
       "why": {
-        "3": "Clouage : la pièce ne peut pas quitter la ligne sans exposer le roi ou une pièce plus précieuse.",
-        "4": "Clouage : la pièce ne peut pas quitter la ligne sans exposer le roi ou une pièce plus précieuse.",
-        "5": "Clouage : la pièce ne peut pas quitter la ligne sans exposer le roi ou une pièce plus précieuse."
+        "1": "Te1 cloue la dame contre le roi ; elle doit prendre, le roi reprend et gagne la dame."
       }
     },
     "skewer": {
       "title": "Enfilade",
-      "intro": "Attaquez une pièce de valeur pour que, lorsqu’elle s’écarte, une autre pièce derrière elle sur la même ligne soit exposée.",
+      "intro": "Frappez d’abord la pièce précieuse ; en bougeant, elle expose celle derrière.",
       "steps": [
-        "Faites échec sur la colonne du roi et la dame restera derrière lui.",
-        "Donnez l’échec de l’enfilade : quand le roi s’écarte, prenez la pièce derrière lui.",
-        "Donnez l’échec de l’enfilade : quand le roi s’écarte, prenez la pièce derrière lui.",
-        "Donnez l’échec de l’enfilade : quand le roi s’écarte, prenez la pièce derrière lui.",
-        "Donnez l’échec de l’enfilade : quand le roi s’écarte, prenez la pièce derrière lui.",
-        "Donnez l’échec de l’enfilade : quand le roi s’écarte, prenez la pièce derrière lui."
+        "Enfilade : la pièce précieuse de devant bouge, exposant celle derrière.",
+        "Enfilez le roi, exposez la dame. Échec.",
+        "Le roi a bougé, la dame est tombée : l’enfilade attaque à travers la pièce précieuse."
       ],
       "why": {
-        "1": "Enfilade : la pièce précieuse devant doit bouger, exposant la pièce située derrière elle sur la même ligne.",
-        "2": "Enfilade : la pièce précieuse devant doit bouger, exposant la pièce située derrière elle sur la même ligne.",
-        "3": "Enfilade : la pièce précieuse devant doit bouger, exposant la pièce située derrière elle sur la même ligne.",
-        "4": "Enfilade : la pièce précieuse devant doit bouger, exposant la pièce située derrière elle sur la même ligne.",
-        "5": "Enfilade : la pièce précieuse devant doit bouger, exposant la pièce située derrière elle sur la même ligne."
+        "1": "Te1+ force le roi hors de la colonne e, exposant la dame derrière. Txe8 gagne la dame."
       }
     },
     "discovered-attack": {
       "title": "Attaque à la découverte",
-      "intro": "Déplacer une pièce ouvre la ligne d’une autre derrière elle. Si la pièce déplacée attaque aussi, l’adversaire ne peut parer les deux menaces.",
+      "intro": "Déplacez le bloqueur, ouvrez la ligne derrière, créez deux menaces à la fois.",
       "steps": [
-        "Déplacez le fou pour découvrir l’échec de la tour et gagner la dame.",
-        "Déplacez la pièce de devant avec un effet maximal et découvrez l’attaque derrière elle.",
-        "Déplacez la pièce de devant avec un effet maximal et découvrez l’attaque derrière elle.",
-        "Déplacez la pièce de devant avec un effet maximal et découvrez l’attaque derrière elle.",
-        "Déplacez la pièce de devant avec un effet maximal et découvrez l’attaque derrière elle.",
-        "Déplacez la pièce de devant avec un effet maximal et découvrez l’attaque derrière elle."
+        "Attaque découverte : déplacez le bloqueur, ouvrez l’échec de tour, frappez la dame.",
+        "Ouvrez l’échec de tour. Gagnez la dame.",
+        "Dame prise, échec de tour découvert : deux menaces, une réponse."
       ],
       "why": {
-        "1": "Attaque à la découverte : bouger la pièce de devant ouvre une ligne, donc l’adversaire ne peut pas répondre aux deux menaces.",
-        "2": "Attaque à la découverte : bouger la pièce de devant ouvre une ligne, donc l’adversaire ne peut pas répondre aux deux menaces.",
-        "3": "Attaque à la découverte : bouger la pièce de devant ouvre une ligne, donc l’adversaire ne peut pas répondre aux deux menaces.",
-        "4": "Attaque à la découverte : bouger la pièce de devant ouvre une ligne, donc l’adversaire ne peut pas répondre aux deux menaces.",
-        "5": "Attaque à la découverte : bouger la pièce de devant ouvre une ligne, donc l’adversaire ne peut pas répondre aux deux menaces."
+        "1": "Fa8 déplace le bloqueur et prend la dame ; l’échec de tour derrière gagne un tempo."
       }
     },
     "kq-vs-k": {
       "title": "Roi et dame contre roi",
-      "intro": "La méthode de la boîte : la dame construit un mur, le rétrécit sans faire échec, votre roi n'approche que quand la boîte est petite — et attention au pat dans le coin. Vous l'apprenez d'abord pas à pas, puis vous l'exécutez contre le moteur.",
+      "intro": "La dame enferme le roi dans une boîte qui rétrécit sans échecs, puis mate avec l’aide du roi.",
       "steps": [
-        "La boîte bleue : Qc6 enferme son roi derrière la colonne c et la sixième rangée. Pas d'échecs — chaque coup tranquille de la dame rétrécit la boîte bleue.",
-        "Le piège : son roi n'a aucun coup légal, mais il n'est pas en échec — pat, partie nulle. Près du coin, laissez-lui toujours une case.",
-        "La dame est un mur, pas une machine à échecs. Ne faites pas échec — coupez-le ! Trouvez le coup qui enferme le roi — il ne franchira plus jamais la sixième rangée. (Échec avec Qe4+ ou Qd5+ a l'air actif, mais le roi la capture simplement.)",
-        "Maintenant rétrécissez la boîte bleue — encore sans échec. La dame glisse vers le centre et resserre les murs. Faire échec ici (Qd6+) est plus lent : un échec ne fait que pousser le roi, un mur le piège.",
-        "La boîte est petite maintenant et la dame ne peut plus la rétrécir seule. À votre roi : marchez vers le combat, deux pas de suite. La dame ne peut pas mater toute seule — elle a besoin de son roi.",
-        "La dame danse à une case de cavalier du roi adverse : assez près pour presser, assez loin pour n'être ni prise ni faire pat. Rétrécissez la boîte une fois de plus.",
-        "Attention ! Le roi est presque coincé dans le coin. Qf5 semble naturel — mais cela ne lui laisse aucune case et aucun échec : pat, partie nulle. Au lieu de cela, amenez votre roi. La dame attend à distance jusqu'à l'arrivée de votre roi.",
-        "Le roi adverse est au bord et votre roi lui fait face. Terminez.",
-        "Maintenant tout seul, dans l'ordre : Qc6 pour l'enfermer, rétrécissez la boîte bleue sans échec, amenez votre roi quand la boîte est petite, puis matez. Laissez-lui toujours une case jusqu'au mat.",
-        "Encore une répétition sous un nouvel angle : d'abord le mur (la dame coupe rangées et colonnes sans faire échec), puis rétrécissez la boîte bleue, amenez votre roi et matez sans faire pat."
-      ],
-      "why": {
-        "2": "Qc6 coupe la colonne c et la sixième rangée sans toucher le roi : il est enfermé. Des échecs comme Qe4+ ou Qd5+ mettent la dame à côté de lui — il la prend.",
-        "3": "Chaque pas tranquille de la dame retire des rangées et des colonnes à la boîte, et il ne peut pas en sortir. Un échec ne fait que l'envoyer ailleurs ; le mur le garde enfermé.",
-        "4": "La dame seule ne peut jamais mater : votre roi doit garder les cases voisines du sien. La boîte tient toute seule, donc chaque pas du roi est un progrès.",
-        "5": "Qe5 prend la cinquième rangée et la case f4 : il ne lui reste que la colonne h. À un saut de cavalier, la dame ne peut pas être prise et il a encore des cases.",
-        "6": "Qf5 laisserait son roi sans coup et sans échec : pat, partie nulle. Kf3 amène plutôt le dernier renfort ; la dame mate au coup suivant.",
-        "7": "Qg3 fait échec et couvre h2 et h4 ; votre roi en f3 protège la dame et garde g2 et g4. Aucune sortie : mat."
-      }
+        "Rétrécissez la boîte de la dame sans échecs ; votre roi rejoint pour mater.",
+        "Enfermez le roi, rétrécissez sans échecs, matez.",
+        "Mat : roi en boîte, la dame couvre le bord, votre roi garde."
+      ]
     },
     "kr-vs-k": {
       "title": "Roi et tour contre roi",
-      "intro": "La tour ne peut pas enfermer le roi silencieusement comme la dame — mais elle n’en a pas besoin : son mur vient avec échec. Coupez-le, marchez votre roi dès le premier coup, glissez la tour le long du mur quand elle est attaquée, et finissez avec l’opposition. D’abord pas à pas, ensuite contre le moteur.",
+      "intro": "La tour coupe le roi avec échec ; votre roi avance et mate au bord.",
       "steps": [
-        "Ra5+ construit un mur sur la cinquième rangée : son roi reste en dessous. La tour ne peut pas le rétrécir seule — votre roi doit monter.",
-        "La fin : les rois face à face, le sien au bord. La tour fait échec le long de ce bord et toutes les fuites sont couvertes : mat.",
-        "La tour est trop faible pour enfermer le roi silencieusement — mais son mur est un échec. Coupez-le ! Enfermez le roi sous la cinquième rangée : il ne la franchira jamais.",
-        "La tour seule ne peut jamais mater — elle ne peut même pas rétrécir son propre mur. Votre roi commence à marcher MAINTENANT, droit vers le combat. Chaque pas du roi est un coup gagné.",
-        "Il s’est éloigné du mur — alors le mur le suit. La tour descend d’une rangée et la boîte rétrécit : il est maintenant confiné sous la quatrième rangée. (Il vient chercher la tour — très bien, regardez la suite.)",
-        "Il se dirige vers la tour — mais fuir le long du mur ne coûte rien. Glissez-la à l'autre bout : même mur, même coupure, maintenant loin de son roi. La tour ne combat jamais au corps à corps.",
-        "Votre roi a traversé tout le plateau (cette marche est la partie ennuyeuse — mais c’est elle qui gagne). Maintenant le final : il est collé au bord et votre roi lui fait face. Descendez la tour d’une rangée de plus — la boîte devient une cage.",
-        "Regardez — le coup final n’est même pas un échec. La tour se plante devant lui et toutes les fuites sont déjà couvertes : il ne reste que le bord. Puis votre roi se met face à face — opposition — et le sien doit reculer dans le coin. Deux coups.",
-        "Il est dans le trou du coin et votre roi garde toutes les sorties. Terminez.",
-        "Maintenant tout seul, dans l'ordre : Ra5+ pour le couper, faites marcher votre roi, abaissez le mur quand il s'éloigne, glissez la tour si elle est attaquée, et matez avec les rois face à face.",
-        "Encore une répétition avec la tour : coupez le roi avec échec, faites marcher le vôtre, glissez la tour quand elle est attaquée et matez avec l'opposition."
-      ],
-      "why": {
-        "2": "Ra5+ trace sur la cinquième rangée un mur que son roi ne franchira jamais. Une tour ne peut pas enfermer silencieusement comme la dame, donc la coupure vient avec échec.",
-        "3": "La tour tient le mur de loin et rien ne peut l'atteindre. Seul votre roi peut repousser le sien, alors il part tout de suite.",
-        "4": "Son roi est descendu en e3 et a quitté la quatrième rangée. Ra4 abaisse le mur derrière lui : une rangée de moins pour vivre, et il ne peut pas remonter.",
-        "5": "Rh4 reste sur la même rangée, donc le mur tient toujours, mais son roi ne peut plus l'atteindre. Défendre la tour avec votre roi serait une perte de temps.",
-        "6": "Rh3 abaisse encore le mur : il n'a plus que les deux premières rangées. Votre roi est assez proche pour aider à chaque étape.",
-        "7": "Rb3 ferme la colonne b : son roi ne peut qu'aller et venir entre a1 et a2. Votre roi prend c2, et il doit reculer dans le coin pour le mat.",
-        "8": "Ra3 fait échec le long de la colonne a ; votre roi en c2 couvre b1 et b2. Plus aucune case : mat."
-      }
+        "La tour coupe le roi avec échec ; votre roi avance pour mater.",
+        "Coupez le roi, avancez votre roi, matez.",
+        "Mat : tour sur la colonne du bord, votre roi couvre les fuites."
+      ]
     },
     "two-rooks": {
       "title": "Mat de l’escalier",
-      "intro": "Deux tours donnent échec et coupent le roi à tour de rôle, comme si l’on montait un escalier jusqu’au bord.",
+      "intro": "Deux tours alternent les échecs et montent l’échelle rang par rang jusqu’au mat au bord.",
       "steps": [
-        "L'échelle : une tour garde une rangée, l'autre fait échec sur la suivante. À tour de rôle, elles montent échelon par échelon jusqu'au bord.",
-        "Commencez l'échelle : donnez le premier échec le long d'une rangée.",
-        "La tour a5 garde la cinquième rangée. Montez d'un échelon avec l'autre.",
-        "Ra7+ ressemble à l'échelon suivant, mais son roi est juste là. Préparez l'échec en sécurité.",
-        "Les deux tours sont loin de son roi. Montez le dernier échelon avant le bord.",
-        "Le roi est au bord. Terminez.",
-        "Maintenant tout seul : une tour garde une rangée, l'autre fait échec sur la suivante, échelon par échelon. Si son roi s'approche d'une tour, basculez-la de l'autre côté avant de continuer à monter."
-      ],
-      "why": {
-        "1": "Ra5+ chasse le roi de la cinquième rangée. Maintenant les tours alternent : l'une garde la rangée déjà gagnée, l'autre fait échec sur la suivante.",
-        "2": "Ra5 fermant la cinquième rangée, Rh6+ fait échec sur la sixième et le roi doit encore monter. Un échelon plus haut.",
-        "3": "Ra7+ placerait la tour à côté de son roi et il la prendrait. Basculez-la de l'autre côté (g5) : de là, elle fait échec en sécurité.",
-        "4": "Rh6 garde la sixième rangée et Rg7+ fait échec sur la septième : il ne reste que la huitième rangée.",
-        "5": "Rg7 ferme la septième rangée et Rh8 fait échec sur la huitième : le roi est au bord, sans issue. Mat."
-      }
+        "Deux tours alternent les échecs, montant rang par rang jusqu’au mat.",
+        "Alternez les échecs de tour dans l’échelle. Matez.",
+        "Mat : les tours ont monté l’échelle jusqu’au bord, roi piégé."
+      ]
     },
     "promote-pawn": {
       "title": "Promouvoir le pion",
-      "intro": "Avec votre roi sur la sixième rangée devant le pion, la victoire est assurée. Prenez l’opposition et escortez le pion jusqu’à la promotion.",
+      "intro": "Roi en sixième devant le pion gagne toujours : le roi guide, le pion dame.",
       "steps": [
-        "Votre roi en sixième, devant son pion : ça gagne toujours. Le roi ouvre la route ; le pion ne fait que suivre.",
-        "Le piège : pion en e7, votre roi derrière, trait aux Noirs — pat, partie nulle. Guidez le pion avec votre roi à côté, en d7 ou f7.",
-        "Le roi d'abord, le pion ensuite. Placez votre roi sur la sixième rangée devant le pion.",
-        "Votre roi bloque son propre pion. Écartez-vous sans quitter la sixième rangée.",
-        "Son roi fait face au vôtre et doit céder le passage. Maintenant poussez : amenez le pion jusqu'en e7 avec votre roi à côté.",
-        "Maintenant contre le moteur : écartez-vous en d6 ou f6, ne poussez que quand votre roi couvre la case suivante, et amenez le pion en septième sans échec. Promouvez.",
-        "Encore une répétition : d'abord votre roi en sixième (d6, e6 ou f6) devant le pion, puis écartez le roi noir avec l'opposition et laissez le pion suivre."
-      ],
-      "why": {
-        "2": "Kd6 (ou Ke6) installe votre roi en sixième devant le pion : ça gagne toujours. Pousser e6 d'abord permet ...Ke7, qui bloque le pion — seulement nulle.",
-        "3": "Kd6 (ou Kf6) libère e6 et garde toujours d7 et e7 : le pion peut maintenant avancer sous protection. Redescendre en cinquième rangée donne l'opposition aux Noirs et la nulle.",
-        "4": "Le pion monte sans échec pendant que votre roi garde e7 ; puis Kd7 contrôle e8 et le pion va à dame. Un pion qui atteint la septième avec échec permettrait ...Ke8 et le pat."
-      }
+        "Roi en sixième devant le pion : le roi ouvre la route, le pion suit, toujours gagnant.",
+        "Roi d’abord, pion ensuite. Damez en sécurité.",
+        "Dame en sécurité près du roi : le roi a escorté le pion jusqu’à dame."
+      ]
     },
     "opposition": {
       "title": "L’opposition",
-      "intro": "Quand les deux rois se font face avec une case entre eux, le camp qui n’a pas à jouer a l’opposition : l’autre doit s’écarter et le laisser passer. L’attaquant vise les cases clés devant son pion ; le défenseur se place en face.",
+      "intro": "Rois face à face à une case d’écart : celui qui joue doit céder le passage.",
       "steps": [
-        "Cases clés : dès que votre roi atteint d6, e6 ou f6, ce pion va à dame quoi que fassent les Noirs. Faites courir votre roi — pas le pion.",
-        "Opposition : rois face à face, une case entre eux. Celui qui doit jouer cède le passage. Ici les Blancs jouent, donc les Noirs gardent la porte fermée.",
-        "Les cases clés du pion e4 sont d6, e6 et f6 : dès que votre roi en occupe une, la partie est gagnée. Allez-y maintenant.",
-        "Les cases clés du pion d4 sont c6, d6 et e6. Posez-vous sur l'une d'elles.",
-        "Placez-vous face au roi noir avec une case entre vous. C’est alors aux Noirs de jouer et de vous laisser passer.",
-        "Prenez l'opposition contre le roi en d7.",
-        "Vous défendez maintenant avec les Noirs. Prenez vous-même l’opposition pour que le roi blanc ne puisse pas avancer.",
-        "Défendez avec les Noirs : gardez votre roi devant le pion. Quand le roi blanc avance, placez-vous en face avec une case entre vous pour qu'il doive s'écarter. Tenez 12 coups."
-      ],
-      "why": {
-        "2": "Depuis une case clé, votre roi escorte le pion jusqu'au bout, quoi que fassent les Noirs. Le roi d'abord, le pion ensuite.",
-        "3": "Kc6 est sur une case clé du pion d4 : d'ici, la victoire est assurée.",
-        "4": "Ke5 fait face à son roi avec e6 entre eux : vous avez l'opposition. Les Noirs doivent s'écarter et votre roi entre sur une case clé.",
-        "5": "Kd5 fait face à son roi avec d6 entre eux : il doit jouer et lâcher c6 ou e6, deux cases clés.",
-        "6": "Ke6 prend l'opposition : les Blancs doivent jouer et ne peuvent pas avancer. Reculer laisserait son roi atteindre d5, e5 ou f5 — les cases clés — et le pion irait à dame."
-      }
+        "Opposition : rois face à face, une case entre eux. Celui qui joue s’écarte.",
+        "Affrontez le roi blanc, gardez la porte. Nulle.",
+        "Opposition tenue : celui qui joue s’écarte, la porte reste fermée."
+      ]
     },
     "rule-of-the-square": {
       "title": "La règle du carré",
-      "intro": "Votre roi rattrapera-t-il un pion isolé à temps ? Imaginez un carré dont un côté va du pion à sa case de promotion. Si votre roi peut entrer dans ce carré à son tour de jouer, il rattrape le pion ; sinon, le pion va à dame.",
+      "intro": "Votre roi peut-il atteindre le pion à temps ? Entrez dans son carré pour le prendre.",
       "steps": [
-        "Le carré du pion va de b4 à f8. Il devient vert quand votre roi peut y entrer à son tour de jouer — Kf5 : rattrapé. Orange : le pion va à dame.",
-        "Vous jouez les Noirs. Le pion a4 a besoin de quatre coups pour aller à dame, donc son carré va de a4 à e8. Il est vert : vous pouvez y entrer. Entrez dedans.",
-        "Encore les Noirs : le carré vert du pion h4 va de d4 à h8. Entrez dedans.",
-        "Le carré est orange : le roi noir ne peut pas y entrer. Ne perdez pas un seul temps : poussez le pion et rien ne le rattrapera.",
-        "Maintenant avec les Blancs : vert ou orange ? Si son roi ne peut pas entrer, ne perdez pas un temps.",
-        "Avec les Noirs : le carré du pion c4 va de c4 à g8. Entrez-y maintenant avec Ke4 ou Kf4 — le carré devient vert — puis chassez le pion en diagonale et prenez-le.",
-        "Encore une répétition avec les Noirs : le carré du pion g4 va de c4 à g8. Entrez avec Kd4 pour qu'il devienne vert, chassez le pion et tenez la nulle."
-      ],
-      "why": {
-        "1": "Kd4 (ou Ke4) entre dans le carré a4–e4–e8–a8, donc vous arrivez à temps. Kf4 reste dehors : après a5, le carré rétrécit et le pion va à dame.",
-        "2": "Kd4 (ou Ke4) entre dans le carré h4–d4–d8–h8, donc votre roi atteint h8 à temps.",
-        "3": "Le carré du pion a4 ne va que jusqu'à la colonne e et son roi est en f5 : dehors. Chaque poussée rétrécit le carré. Un coup de roi lui donnerait le temps d'y entrer.",
-        "4": "Son roi en c5 est hors du carré h4–d4–d8–h8. h5 le réduit à e5–h8 et il ne peut plus y entrer."
-      }
+        "Roi dans le carré du pion le prend ; dehors, le pion dame.",
+        "Entrez dans le carré, chassez le pion en diagonale. Prenez-le.",
+        "Pris : le roi est entré dans le carré et a pris le pion avant la dame."
+      ]
     },
     "lucena": {
       "title": "La position de Lucena",
-      "intro": "Tour et pion contre tour, avec votre pion en septième et votre roi devant lui : on gagne en construisant un pont. Éloignez le roi adverse par un échec, montez votre tour sur la quatrième rangée et sortez votre roi ; quand la tour adverse donne des échecs, votre tour s’interpose.",
+      "intro": "Construisez un pont avec la tour en quatrième rangée pour bloquer les échecs, puis damez.",
       "steps": [
-        "Votre roi est coincé devant son pion. Le plan : éloignez son roi d'une colonne par un échec, montez votre tour sur la quatrième rangée, puis sortez votre roi.",
-        "Le pont : quand sa tour donne échec par derrière, Rb4 s'interpose. Les échecs s'arrêtent et le pion va à dame.",
-        "Donnez d’abord un échec avec la tour pour éloigner le roi noir d’une colonne de plus.",
-        "Montez la tour sur la quatrième rangée. C’est le pont qui protégera votre roi des échecs.",
-        "Sortez le roi de devant le pion. Quand la tour noire donne échec, continuez à descendre vers votre tour.",
-        "Son roi est déjà coupé. Construisez le pont.",
-        "Vous êtes en échec sur la colonne e. Terminez le pont.",
-        "Maintenant tout le plan contre le moteur, dans l'ordre : éloignez son roi par un échec, tour en quatrième rangée, roi vers votre tour, et interposez la tour contre les échecs. Promouvez."
-      ],
-      "why": {
-        "2": "Rd1+ chasse son roi loin de c7 et c8. Avec la colonne d coupée, votre roi pourra ensuite sortir en c7 sans que son roi le gêne.",
-        "3": "Rd4 prépare le pont : quand votre roi sortira et que les échecs commenceront, cette tour pourra s'interposer en b4. Si vous sortez d'abord, les échecs ne finissent jamais.",
-        "4": "Votre roi descend vers sa tour. Après ...Rb1+, Rb4 s'interpose — le pont — et le pion va à dame.",
-        "5": "Rc4 monte la tour sur la quatrième rangée : quand votre roi sortira et que les échecs descendront la colonne e, elle s'interposera en e4.",
-        "6": "Re4 pare l'échec : c'est le pont. Plus d'échecs, et e8 suit."
-      }
+        "Pont : écartez son roi avec un échec, tour en quatrième, votre roi sort, la tour bloque les échecs.",
+        "Écartez son roi par un échec, pont de tour, damez.",
+        "Le pont a bloqué les échecs : le pion dame en sécurité derrière la tour."
+      ]
     },
     "philidor": {
       "title": "La défense Philidor",
-      "intro": "Avec tour contre tour et pion, la défense Philidor tient la nulle. Tant que le pion n’a pas atteint votre troisième rangée, votre tour y reste et empêche le roi d’avancer. Quand le pion avance, le roi adverse n’a plus d’abri : votre tour part au fond et donne des échecs par derrière.",
+      "intro": "Votre tour barre la sixième rangée, puis passe aux échecs depuis l’arrière.",
       "steps": [
-        "Votre tour sur la sixième rangée empêche le roi blanc d'aller en d6 et e6. Tenez cette rangée et attendez.",
-        "Dès que le pion arrive en sixième, son roi n'a plus d'abri devant lui. Descendez la tour sur la première rangée et donnez des échecs par derrière.",
-        "Vous jouez les Noirs. Placez la tour sur votre troisième rangée (la sixième) pour que le roi blanc ne puisse pas avancer.",
-        "La même position, en miroir. Fermez la sixième rangée.",
-        "Le pion a avancé. Mettez maintenant la tour sur la première rangée : de là, vous donnerez des échecs par derrière et le roi blanc n’aura aucun abri.",
-        "Encore en miroir : le pion est arrivé en sixième. Changez de phase.",
-        "Maintenant contre le moteur, en deux phases : tour sur la sixième rangée et attendez ; dès que le pion y arrive, descendez la tour sur la première rangée et donnez des échecs par derrière.",
-        "La position en miroir : même plan. Tour sur la sixième rangée, puis, dès que le pion avance, échecs par derrière depuis la première rangée."
-      ],
-      "why": {
-        "2": "Rb6 garde la sixième rangée : le roi blanc ne peut pas aller en d6 ou e6. Laissez votre tour passive en huitième et le roi atteint la sixième — cette défense s'effondre généralement.",
-        "3": "Rg6 garde la sixième rangée : le roi blanc ne peut pas aller en d6 ou e6 et n'avance plus.",
-        "4": "Avec le pion en e6, le roi blanc n'a aucune case devant lui pour s'abriter des échecs. Depuis la première rangée, votre tour fait échec encore et encore, de loin.",
-        "5": "Le pion en d6 prive le roi blanc de son abri. Rg1 descend au fond pour donner des échecs par derrière jusqu'au bout."
-      }
+        "Tour en sixième rangée barrée au roi ; le pion avance, passez aux échecs depuis l’arrière.",
+        "Barrez la sixième rangée, puis échecs depuis l’arrière. Tenez.",
+        "Les échecs depuis l’arrière continuent : le roi blanc n’a aucun abri."
+      ]
     }
   }
 }

@@ -1,204 +1,19 @@
 {
   "lessons": {
-    "caro-kann-1": {
-      "title": "Caro-Kann : l’idée de c6",
-      "intro": "La Caro-Kann construit un pion central avec un garde du corps. Apprends pourquoi …c6 vient d’abord, pourquoi le fou de cases claires sort avant …e6 et comment répondre aux trois choix des Blancs.",
-      "steps": [
-        "…c6 n’est pas passif. C’est un garde du corps pour …d5 : ton pion entre au centre déjà protégé, attaque e4 et force les Blancs à choisir — pousser, prendre ou défendre.",
-        "Si les Blancs prennent, tu reprends avec le pion c et gardes un pion au centre. Contrairement à la Française, ton fou de c8 reste hors de la cage : cette liberté est la grande récompense de la Caro.",
-        "Pourquoi les Noirs préparent-ils …d5 avec …c6 au lieu de développer d’abord une pièce ?",
-        "Quand les Blancs défendent e4 avec un cavalier, prends-le. Ne t’accroche pas passivement à d5 ; échange les centres, puis défie le cavalier blanc avec …Cf6 ou développe-toi activement avec …Ff5.",
-        "La structure rêvée du cambio : cavaliers sortis, fou clair développé avant …e6, puis …Fe7 et roque. Les Noirs sont solides, harmonieux et sans pièce passive à réparer plus tard.",
-        "Pourquoi le fou de cases claires doit-il généralement sortir avant de jouer …e6 ?",
-        "La variante Avance, qui cherche l’espace, paraît effrayant car …Cf6 est impossible. Ne recule pas vers la passivité : frappe la chaîne immédiatement avec …c5 avant que les Blancs ne la consolident avec c3.",
-        "Les Blancs viennent de pousser e5. Contre-attaque tout de suite la base de la chaîne de pions.",
-        "Reconstruis le modèle de l’Échange depuis le premier coup, sans flèches.",
-        "Les Blancs viennent de développer Ff4. Utilise l’ordre de la Caro avant que la porte ne se ferme."
-      ],
-      "why": {
-        "2": "La structure de pions est l’ouverture. …c6 soutient d5 à l’avance, donc un échange ne traîne ni ta dame ni une pièce au centre. Le prix est réel aussi : c6 prend la case favorite du cavalier de b8.",
-        "5": "L’ordre des coups est tout le secret. …Ff5 ou …Fg4 d’abord, puis …e6 : le fou vit hors de la chaîne pendant que la structure reste solide. Inverse l’ordre et tu crées gratuitement un mauvais fou à la française.",
-        "7": "…c5 ! utilise le pion c une deuxième fois, mais avec un but : il attaque d4 avant que les Blancs soient prêts. S’ils échangent, tout leur centre devient lâche ; sinon, ta pression continue de grandir.",
-        "9": "…Ff5 ! est toute la logique de la Caro : le fou devient actif avant …e6. Attends un coup et la porte peut se fermer pour toute l’ouverture."
-      },
-      "options": {
-        "2": [
-          "Pour répondre à exd5 par cxd5 et garder un pion central protégé",
-          "Pour ouvrir la diagonale d8–a5 en vue d’un échec rapide de la dame en a5",
-          "Pour préparer …b5 et une avalanche de pions à l’aile dame avant de développer"
-        ],
-        "5": [
-          "Parce que …e6 l’enferme derrière ta propre chaîne de pions",
-          "Parce que le fou doit défendre le pion c6",
-          "Parce que les fous ne peuvent plus bouger après le roque"
-        ]
-      },
-      "notes": {
-        "8": {
-          "1": "Prépare …d5 avant que les Blancs ne l’attaquent.",
-          "3": "Occupe le centre ; les Blancs doivent maintenant décider la structure.",
-          "5": "Reprends avec le pion et garde un point fort central.",
-          "7": "Développe vers le centre et prépare la pression sur d4.",
-          "9": "Développe le cavalier avant de décider la place des fous.",
-          "11": "Sors le fou avant que …e6 ne l’enferme.",
-          "13": "Ferme maintenant la structure avec un fou sain déjà dehors.",
-          "15": "Termine simplement l’aile roi ; le roque est le coup suivant."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Les blancs prennent le centre, libérant dame et fou — ton …c6 prépare …d5 pour le contester avant qu’il ne s’installe.",
-          "2": "Les blancs bâtissent le centre idéal à deux pions — mais il devient une cible ; ton …d5 attaque e4 avant qu’il ne durcisse.",
-          "4": "Les blancs échangent, choisissant une partie simple et symétrique — ils abandonnent tout avantage d’espace ; ton …cxd5 garde un point fort central.",
-          "6": "Les blancs développent calmement, visant e5 — aucune pression sur toi ; ton …Cc6 développe et commence la pression sur d4.",
-          "8": "Les blancs copient ton développement — d4 reste une cible à long terme ; ton …Cf6 développe avant d’engager les fous.",
-          "10": "Les blancs sortent le fou hors de la chaîne — actif mais lent ; ton …Ff5 copie l’idée avant que …e6 ne l’enferme.",
-          "12": "Les blancs préparent le roque, solide mais inoffensif — ton …e6 ferme le mur, ton fou déjà actif dehors.",
-          "14": "Les blancs roquent vers un milieu de partie tranquille — rien de menacé ; ton …Fe7 finit le développement, prêt à roquer."
-        }
-      }
-    },
-    "caro-kann-2": {
-      "title": "Plans de la Caro-Kann",
-      "intro": "Une fois la structure construite, la Caro devient une machine de pression : mine la chaîne du Avance, utilise le pion isolé du Panov et transforme les pions doublés de la Classique en forteresse.",
-      "steps": [
-        "Contre le coin du Avance, tes pièces visent d4 et e5. …Cc6 ajoute de la pression, …Fg4 enlève un défenseur, et seulement ensuite …e6 construit ta maison. L’ordre garde ton fou vivant.",
-        "Voici le plan de clouage en action : le fou est sorti avant …e6 et le cavalier de f3 ne peut pas bouger sans abandonner d4. Les Noirs ne prennent pas encore les pions : d’abord toutes les pièces rejoignent la pression.",
-        "Pourquoi les Noirs sont-ils souvent contents d’échanger le fou en f3 ?",
-        "Le fou blanc vient d’arriver en d3. Oblige-le à bouger encore pendant que ta structure reste saine.",
-        "Après la reprise, ne t’obsède pas avec le pion c4. La vraie faiblesse blanche à long terme est le pion isolé d4. Développe vite, élargis avec …b5 si possible et place des pièces qui bloquent ou attaquent d4.",
-        "Les Blancs viennent de prendre ton cavalier en f6. Pourquoi choisir la tranquille reprise …exf6 ?",
-        "Les Blancs chassent ton fou avec le pion h. Crée sa case de fuite avant de continuer le développement.",
-        "Reconstruis la route du Panov depuis le premier coup jusqu’à la reprise blanche en c4.",
-        "Les Blancs viennent de passer un tempo à reprendre le pion. Développe immédiatement vers le pion isolé."
-      ],
-      "why": {
-        "2": "Le fou a été développé avec une mission : clouer, puis parfois prendre. Après …Fxf3, le pion d4 perd un défenseur et les Blancs peuvent garder des pions affaiblis. L’échange sert à presser le centre, pas à échanger au hasard.",
-        "3": "…dxc4 ! gagne un tempo car Fxc4 est forcé. Tout aussi important, le pion blanc de d4 est maintenant isolé : il devra être défendu pendant tout le milieu de partie.",
-        "5": "Les pions doublés de f semblent laids mais travaillent : ils couvrent e5 et g5, tandis que ton fou sort encore avant le roque. …gxf6 est la branche plus tranchante et risquée avec la colonne g ouverte — pas la version forteresse.",
-        "6": "…h6 ! n’est pas lent : c’est la survie. Après h5, le fou recule en h7 et reste actif au lieu d’être piégé derrière les pions adverses.",
-        "8": "…Cc6 ! attaque d4 avant que les Blancs ne consolident. Dans le Panov, chaque développement doit poser une question au pion isolé."
-      },
-      "options": {
-        "2": [
-          "Il enlève un défenseur clé du pion d4",
-          "Il gagne le cavalier gratuitement",
-          "Il empêche les Blancs de roquer pour toujours"
-        ],
-        "5": [
-          "Il garde le roi couvert et laisse le fou clair libre",
-          "Elle crée une majorité saine à l’aile roi qui gagne les finales",
-          "Elle reprend vers le centre et prépare la poussée immédiate …e5"
-        ]
-      },
-      "notes": {
-        "7": {
-          "1": "Prépare …d5 avant que les Blancs ne l’attaquent.",
-          "3": "Occupe le centre ; les Blancs doivent maintenant décider la structure.",
-          "5": "Reprends avec le pion et garde un point fort central.",
-          "7": "Réponds à c4 par le développement et la pression centrale, pas par la panique.",
-          "9": "Soutiens d5 tout en ouvrant le fou de cases noires.",
-          "11": "Développe le fou et prépare le roque avant de toucher à la tension.",
-          "13": "Prends seulement quand Fxc4 coûte un tempo aux Blancs et isole d4.",
-          "15": "Roque, puis bloque et attaque le pion isolé de d4."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Les blancs prennent le centre, libérant dame et fou — ton …c6 prépare …d5 pour le contester avant qu’il ne s’installe.",
-          "2": "Les blancs bâtissent le centre idéal à deux pions — mais il devient une cible ; ton …d5 attaque e4 avant qu’il ne durcisse.",
-          "4": "Les blancs échangent, choisissant une partie simple et symétrique — ils abandonnent tout avantage d’espace ; ton …cxd5 garde un point fort central.",
-          "6": "Les blancs attaquent encore d5, vers un pion dame isolé — actif mais le pion d4 sera faible ; ton …Cf6 développe et presse.",
-          "8": "Les blancs défendent d4 et développent — désormais engagés avec l’isolé ; ton …e6 soutient d5 et ouvre le fou de cases noires.",
-          "10": "Les blancs développent, gardant e5 et d4 — pas encore de menace ; ton …Fe7 prépare le roque avant de toucher la tension.",
-          "12": "Les blancs visent h7 mais laissent c4 faible — ton …dxc4 fait bouger le fou deux fois et isole le pion d4.",
-          "14": "Les blancs reprennent du fou, actif mais coincé avec le pion d4 isolé — ton …O-O roque, puis bloque d4."
-        }
-      }
-    },
-    "caro-kann-3": {
-      "title": "Pièges et tactique Caro-Kann",
-      "intro": "La Caro est solide, pas endormie. Ces tactiques punissent le développement négligent et la gourmandise matérielle — y compris le célèbre mat étouffé de Cd6 qui piège même des joueurs expérimentés.",
-      "steps": [
-        "La dame blanche protège le cavalier de e4. Quel coup te garde hors du filet de mate ?",
-        "Les Noirs viennent de tomber dans …Cgf6??. Aux Blancs de jouer : exécute le schéma que tu ne dois jamais permettre.",
-        "La variante Fantaisie construit un grand centre avec f3, mais ce pion ouvre la diagonale de son roi. Contre au centre avec …e5 ; si les Blancs prennent négligemment, la dame peut atterrir en h4 avec échec.",
-        "Les Blancs ont pris en e5 et laissé la diagonale de leur roi grande ouverte. Sonne l’alarme.",
-        "Les Blancs ont bloqué avec g3, mais le centre reste en prise. Maintiens l’attaque en mouvement.",
-        "Les Blancs ont bloqué l’échec avec la dame. Ramasse le matériel lâche que la diagonale a exposé.",
-        "Quel est le défaut tactique caché dans le f3 précoce des Blancs ?",
-        "Répète le châtiment de la Fantaisie depuis le premier coup jusqu’à la chute de la tour.",
-        "La dame blanche protège le cavalier dangereux. Choisis le coup de cavalier qui survit et contre-attaque."
-      ],
-      "why": {
-        "0": "…Cdf6 ! attaque immédiatement le cavalier dangereux. …Cgf6?? semble naturel, mais ignore le danger et perd aussitôt contre Cd6 mate : le cavalier couvre f7 pendant que tes propres pièces enferment le roi.",
-        "1": "Cd6 est échec et mat. Le cavalier donne échec et couvre f7, tandis que les propres pièces noires occupent d7, d8, e7 et f8. Un échec de contact ne peut pas être bloqué : il n’y a aucune défense.",
-        "3": "…Dh4+ ! est la clé du contre. Comme f3 a affaibli e1–h4, les Blancs doivent répondre à l’échec pendant que le pion e4 et la tour h1 deviennent lâches.",
-        "4": "…Dxe4+ ! reprend le pion avec échec. Le roi blanc ne peut pas se stabiliser et la tour h1 est maintenant exposée sur la diagonale : le vrai prix de la capture gourmande.",
-        "5": "…Dxh1 gagne la tour. La tactique a marché parce que le pion f blanc a abandonné le roi : un seul coup relâchant a créé l’échec, le centre lâche et enfin la tour lâche.",
-        "6": "f3 soutient bien e4, mais ouvre aussi la diagonale qu’une dame noire peut utiliser avec …Dh4+. La meilleure réponse n’est donc pas la peur, mais le contre-jeu central rapide avec …e5.",
-        "8": "…Cdf6 ! défie e4 sans entrer dans le mat de Cd6. Le naturel …Cgf6 perd parce que tes propres pièces deviennent les murs du filet de mat."
-      },
-      "options": {
-        "0": [
-          "Ndf6 — défier le cavalier avec le bon cavalier",
-          "Ngf6 — développer le cavalier de l’aile roi et préparer le roque",
-          "e6 — libérer le fou f8 et garder une structure solide"
-        ],
-        "6": [
-          "Il affaiblit la diagonale h4–e1 vers son roi",
-          "Elle prive le cavalier g1 de la case f3",
-          "Elle affaiblit la case e3 pour l’arrivée d’un cavalier noir"
-        ]
-      },
-      "notes": {
-        "7": {
-          "1": "Prépare …d5 avant que les Blancs ne l’attaquent.",
-          "3": "Occupe le centre ; les Blancs doivent maintenant décider la structure.",
-          "5": "Prends le pion central avant que f3 ne le soutienne gratuitement.",
-          "7": "Contre au centre pendant que la diagonale du roi blanc est lâche.",
-          "9": "Utilise aussitôt la diagonale ouverte : l’échec est toute la clé.",
-          "11": "Reprends le pion avec échec et garde le roi blanc au centre.",
-          "13": "Ramasse la tour lâche exposée par la diagonale de dame."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Les blancs prennent le centre, libérant dame et fou — ton …c6 prépare …d5 pour le contester avant qu’il ne s’installe.",
-          "2": "Les blancs bâtissent le centre idéal à deux pions — mais il devient une cible ; ton …d5 attaque e4 avant qu’il ne durcisse.",
-          "4": "Les blancs renforcent e4 pour un grand centre de pions — mais f3 déchire la diagonale du roi ; ton …dxe4 l’oblige à faire ses preuves.",
-          "6": "Les blancs reprennent, deux pions centraux côte à côte — mais la diagonale du roi est grande ouverte ; ton …e5 frappe le roi nu.",
-          "8": "Les blancs prennent un pion — pure avidité avec le roi exposé ; ton …Dh4+ utilise aussitôt la diagonale ouverte.",
-          "10": "Les blancs bloquent l’échec mais laissent la tour h1 en prise sur la diagonale — ton …Dxe4+ regagne le pion avec échec.",
-          "12": "Les blancs proposent l’échange des dames pour finir les échecs — cela coûte la tour h1 ; ton …Dxh1 la ramasse."
-        }
-      }
-    },
     "caro-kann-setup": {
       "title": "Construis la Caro dès le premier coup",
       "intro": "Tu vas construire la Caro-Kann de tes propres mains : d’abord guidé, puis de mémoire, puis contre les cinq essais blancs que tu rencontres vraiment.",
       "steps": [
-        "Voici une Caro aboutie : centre échangé, fou clair sorti avant …e6 et ayant fait son travail, et cavaliers attaquant e4 derrière un mur solide comme un roc. Maintenant construis-la.",
-        "Contre le cavalier classique, suis les flèches et construis la structure principale de la Caro.",
+        "Voici une Caro aboutie, centre échangé.",
+        "Contre le cavalier classique.",
         "Maintenant construis la structure classique de mémoire.",
-        "Pourquoi …Ff5 doit-il venir avant …e6 dans la Caro ?",
-        "Les Blancs prennent de l’espace avec l’Avance. Suis les flèches : attaque la chaîne puis développe.",
-        "La structure contre l’Avance de mémoire : frappe d4, sors le fou et amène le cavalier en f5.",
-        "Les Blancs choisissent l’Échange. De mémoire : d’abord le fou dehors, puis …e6.",
-        "Les Blancs essaient le Panov. De mémoire : développe, puis prends quand cela isole d4.",
-        "Les Blancs jouent les Deux Cavaliers. De mémoire : cloue, échange, puis construis le mur.",
-        "Tu as construit la Caro de cinq façons. …c6 et …d5 ne changent jamais ; contre Cc3 échange et développe, contre e5 frappe d4, contre cxd5 garde le fou libre, et contre le Panov ou les Deux Cavaliers utilise le bon timing."
+        "Les Blancs prennent de l’espace avec l’Avance.",
+        "La structure contre l’Avance de mémoire, frappe d4.",
+        "Les Blancs choisissent l’Échange.",
+        "Les Blancs essaient le Panov.",
+        "Les Blancs jouent les Deux Cavaliers.",
+        "Tu as construit la Caro de cinq façons."
       ],
-      "why": {
-        "3": "L’ordre des coups est le luxe de la Caro : d’abord le fou dehors, puis le mur …e6. Inverse-le et tu construis volontairement le mauvais fou de la Française."
-      },
-      "options": {
-        "3": [
-          "Parce que …e6 enfermerait le fou derrière sa propre chaîne de pions",
-          "Parce que …e6 d’abord inviterait d4-d5, étouffant tout le centre noir",
-          "Parce que …Ff5 empêche les Blancs de jouer Fd3 et de roquer côté roi"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Prépare …d5 avant que les Blancs ne l’attaquent.",
@@ -222,6 +37,17 @@
           "15": "Seulement maintenant, ferme la chaîne — le fou a déjà travaillé dehors.",
           "17": "Termine le développement et attaque e4 ; le roque vient ensuite."
         },
+        "3": {
+          "1": "Prépare …d5 avant que les Blancs ne l’attaquent.",
+          "3": "Occupe le centre et fais payer la prise d’espace blanche.",
+          "5": "Attaque d4 immédiatement ; la base compte plus que le fier pion e5.",
+          "7": "Ajoute un deuxième attaquant contre d4 tout en développant.",
+          "9": "Supprime la base avant que les Blancs ne finissent de la soutenir.",
+          "11": "Le fou sort avant …e6 et cloue un défenseur de d4.",
+          "13": "Construis maintenant le mur solide ; le fou est déjà actif.",
+          "15": "Le cavalier va vers f5, d’où il rejoint l’attaque contre d4.",
+          "17": "Installe-toi en f5 et pressionne d4 avec presque toutes tes pièces."
+        },
         "4": {
           "1": "Prépare …d5 avant que les Blancs ne l’attaquent.",
           "3": "Occupe le centre et fais payer la prise d’espace blanche.",
@@ -235,17 +61,6 @@
         },
         "5": {
           "1": "Prépare …d5 avant que les Blancs ne l’attaquent.",
-          "3": "Occupe le centre et fais payer la prise d’espace blanche.",
-          "5": "Attaque d4 immédiatement ; la base compte plus que le fier pion e5.",
-          "7": "Ajoute un deuxième attaquant contre d4 tout en développant.",
-          "9": "Supprime la base avant que les Blancs ne finissent de la soutenir.",
-          "11": "Le fou sort avant …e6 et cloue un défenseur de d4.",
-          "13": "Construis maintenant le mur solide ; le fou est déjà actif.",
-          "15": "Le cavalier va vers f5, d’où il rejoint l’attaque contre d4.",
-          "17": "Installe-toi en f5 et pressionne d4 avec presque toutes tes pièces."
-        },
-        "6": {
-          "1": "Prépare …d5 avant que les Blancs ne l’attaquent.",
           "3": "Occupe le centre ; les Blancs doivent maintenant décider la structure.",
           "5": "Reprends avec le pion et garde un point fort central.",
           "7": "Développe vers le centre et prépare la pression sur d4.",
@@ -254,7 +69,7 @@
           "13": "Ferme maintenant la structure avec un fou sain déjà dehors.",
           "15": "Termine simplement l’aile roi ; le roque est le coup suivant."
         },
-        "7": {
+        "6": {
           "1": "Prépare …d5 avant que les Blancs ne l’attaquent.",
           "3": "Occupe le centre ; les Blancs doivent maintenant décider la structure.",
           "5": "Reprends avec le pion et garde un point fort central.",
@@ -264,7 +79,7 @@
           "13": "Prends seulement quand Fxc4 coûte un tempo aux Blancs et isole d4.",
           "15": "Roque, puis bloque et attaque le pion isolé de d4."
         },
-        "8": {
+        "7": {
           "1": "Prépare …d5 avant que les Blancs ne l’attaquent.",
           "3": "Occupe le centre même si les Blancs gardent le pion d à la maison.",
           "5": "Cloue le cavalier avant qu’il ne saute en e4 ou e5.",
@@ -277,75 +92,127 @@
         "1": {
           "0": "Les blancs prennent le centre, libérant dame et fou — ton …c6 prépare …d5 pour le contester avant qu’il ne s’installe.",
           "2": "Les blancs bâtissent le centre idéal à deux pions — mais il devient une cible ; ton …d5 attaque e4 avant qu’il ne durcisse.",
-          "4": "Les blancs défendent e4 et développent — mais le cavalier bloque le pion c ; ton …dxe4 force une reprise de pièce et libère ton jeu.",
-          "6": "Les blancs reprennent avec un cavalier actif en e4 — mais les deux pions centraux ont disparu ; ton …Ff5 se développe dehors avant …e6.",
+          "4": "Les blancs défendent e4 et développent, mais le cavalier bloque le pion c.",
+          "6": "Les blancs reprennent avec un cavalier actif en e4, mais les deux pions centraux ont disparu.",
           "8": "Les blancs attaquent ton fou et libèrent le pion f — lent, cependant ; ton …Fg6 recule en gardant la diagonale active.",
           "10": "Les blancs développent et visent e5 — rien de forcé encore ; ton …Cd7 développe calmement, prêt à défier le cavalier e4.",
-          "12": "Les blancs pointent le fou vers h7, rêvant d’une attaque — cela coûte du temps ; ton …Fxd3 l’échange avant tout sacrifice.",
+          "12": "Les blancs pointent le fou vers h7, rêvant d’une attaque, cela coûte du temps, ton …Fxd3 l’échange avant tout sacrifice.",
           "14": "Les blancs reprennent de la dame, centrale mais exposée — ton …e6 bâtit le mur, le fou dangereux déjà parti.",
           "16": "Les blancs roquent, préparant le jeu de pièces central — sans vraie menace ; ton …Cgf6 finit le développement et frappe le cavalier e4."
         },
         "2": {
           "0": "Les blancs prennent le centre, libérant dame et fou — ton …c6 prépare …d5 pour le contester avant qu’il ne s’installe.",
           "2": "Les blancs bâtissent le centre idéal à deux pions — mais il devient une cible ; ton …d5 attaque e4 avant qu’il ne durcisse.",
-          "4": "Les blancs défendent e4 et développent — mais le cavalier bloque le pion c ; ton …dxe4 force une reprise de pièce et libère ton jeu.",
-          "6": "Les blancs reprennent avec un cavalier actif en e4 — mais les deux pions centraux ont disparu ; ton …Ff5 se développe dehors avant …e6.",
+          "4": "Les blancs défendent e4 et développent, mais le cavalier bloque le pion c.",
+          "6": "Les blancs reprennent avec un cavalier actif en e4, mais les deux pions centraux ont disparu.",
           "8": "Les blancs attaquent ton fou et libèrent le pion f — lent, cependant ; ton …Fg6 recule en gardant la diagonale active.",
           "10": "Les blancs développent et visent e5 — rien de forcé encore ; ton …Cd7 développe calmement, prêt à défier le cavalier e4.",
-          "12": "Les blancs pointent le fou vers h7, rêvant d’une attaque — cela coûte du temps ; ton …Fxd3 l’échange avant tout sacrifice.",
+          "12": "Les blancs pointent le fou vers h7, rêvant d’une attaque, cela coûte du temps, ton …Fxd3 l’échange avant tout sacrifice.",
           "14": "Les blancs reprennent de la dame, centrale mais exposée — ton …e6 bâtit le mur, le fou dangereux déjà parti.",
           "16": "Les blancs roquent, préparant le jeu de pièces central — sans vraie menace ; ton …Cgf6 finit le développement et frappe le cavalier e4."
+        },
+        "3": {
+          "0": "Les blancs prennent le centre, libérant dame et fou — ton …c6 prépare …d5 pour le contester avant qu’il ne s’installe.",
+          "2": "Les blancs bâtissent le centre idéal à deux pions — mais il devient une cible ; ton …d5 attaque e4 avant qu’il ne durcisse.",
+          "4": "Les blancs prennent de l’espace avant de développer — mais la base de la chaîne en d4 est exposée ; ton …c5 l’attaque aussitôt.",
+          "6": "Les blancs renforcent d4 et gardent la chaîne vivante, mais c’est lent et bloque la meilleure case du cavalier.",
+          "8": "Les blancs développent et défendent encore d4 — solide mais passif ; ton …cxd4 retire la base avant qu’elle ne soit soutenue.",
+          "10": "Les blancs reprennent et gardent un pion central — mais d4 reste faible ; ton …Fg4 cloue le cavalier qui le défend.",
+          "12": "Les blancs développent modestement, préparant le roque — sans ambition ; ton …e6 bâtit le mur, le fou déjà actif dehors.",
+          "14": "Les blancs roquent en sécurité avant l’étau, sans créer de menace.",
+          "16": "Les blancs réacheminent le cavalier par le bord pour étayer d4, cela coûte du temps."
         },
         "4": {
           "0": "Les blancs prennent le centre, libérant dame et fou — ton …c6 prépare …d5 pour le contester avant qu’il ne s’installe.",
           "2": "Les blancs bâtissent le centre idéal à deux pions — mais il devient une cible ; ton …d5 attaque e4 avant qu’il ne durcisse.",
           "4": "Les blancs prennent de l’espace avant de développer — mais la base de la chaîne en d4 est exposée ; ton …c5 l’attaque aussitôt.",
-          "6": "Les blancs renforcent d4 et gardent la chaîne vivante — mais c’est lent et bloque la meilleure case du cavalier ; ton …Cc6 attaque d4.",
+          "6": "Les blancs renforcent d4 et gardent la chaîne vivante, mais c’est lent et bloque la meilleure case du cavalier.",
           "8": "Les blancs développent et défendent encore d4 — solide mais passif ; ton …cxd4 retire la base avant qu’elle ne soit soutenue.",
           "10": "Les blancs reprennent et gardent un pion central — mais d4 reste faible ; ton …Fg4 cloue le cavalier qui le défend.",
           "12": "Les blancs développent modestement, préparant le roque — sans ambition ; ton …e6 bâtit le mur, le fou déjà actif dehors.",
-          "14": "Les blancs roquent en sécurité avant l’étau — sans créer de menace ; ton …Cge7 achemine le cavalier vers f5 et plus de pression sur d4.",
-          "16": "Les blancs réacheminent le cavalier par le bord pour étayer d4 — cela coûte du temps ; ton …Cf5 atterrit et s’empile sur d4."
+          "14": "Les blancs roquent en sécurité avant l’étau, sans créer de menace.",
+          "16": "Les blancs réacheminent le cavalier par le bord pour étayer d4, cela coûte du temps."
         },
         "5": {
-          "0": "Les blancs prennent le centre, libérant dame et fou — ton …c6 prépare …d5 pour le contester avant qu’il ne s’installe.",
-          "2": "Les blancs bâtissent le centre idéal à deux pions — mais il devient une cible ; ton …d5 attaque e4 avant qu’il ne durcisse.",
-          "4": "Les blancs prennent de l’espace avant de développer — mais la base de la chaîne en d4 est exposée ; ton …c5 l’attaque aussitôt.",
-          "6": "Les blancs renforcent d4 et gardent la chaîne vivante — mais c’est lent et bloque la meilleure case du cavalier ; ton …Cc6 attaque d4.",
-          "8": "Les blancs développent et défendent encore d4 — solide mais passif ; ton …cxd4 retire la base avant qu’elle ne soit soutenue.",
-          "10": "Les blancs reprennent et gardent un pion central — mais d4 reste faible ; ton …Fg4 cloue le cavalier qui le défend.",
-          "12": "Les blancs développent modestement, préparant le roque — sans ambition ; ton …e6 bâtit le mur, le fou déjà actif dehors.",
-          "14": "Les blancs roquent en sécurité avant l’étau — sans créer de menace ; ton …Cge7 achemine le cavalier vers f5 et plus de pression sur d4.",
-          "16": "Les blancs réacheminent le cavalier par le bord pour étayer d4 — cela coûte du temps ; ton …Cf5 atterrit et s’empile sur d4."
-        },
-        "6": {
           "0": "Les blancs prennent le centre, libérant dame et fou — ton …c6 prépare …d5 pour le contester avant qu’il ne s’installe.",
           "2": "Les blancs bâtissent le centre idéal à deux pions — mais il devient une cible ; ton …d5 attaque e4 avant qu’il ne durcisse.",
           "4": "Les blancs échangent, choisissant une partie simple et symétrique — ils abandonnent tout avantage d’espace ; ton …cxd5 garde un point fort central.",
           "6": "Les blancs développent calmement, visant e5 — aucune pression sur toi ; ton …Cc6 développe et commence la pression sur d4.",
           "8": "Les blancs copient ton développement — d4 reste une cible à long terme ; ton …Cf6 développe avant d’engager les fous.",
-          "10": "Les blancs sortent le fou hors de la chaîne — actif mais lent ; ton …Ff5 copie l’idée avant que …e6 ne l’enferme.",
+          "10": "Les blancs sortent le fou hors de la chaîne, actif mais lent.",
           "12": "Les blancs préparent le roque, solide mais inoffensif — ton …e6 ferme le mur, ton fou déjà actif dehors.",
           "14": "Les blancs roquent vers un milieu de partie tranquille — rien de menacé ; ton …Fe7 finit le développement, prêt à roquer."
         },
-        "7": {
+        "6": {
           "0": "Les blancs prennent le centre, libérant dame et fou — ton …c6 prépare …d5 pour le contester avant qu’il ne s’installe.",
           "2": "Les blancs bâtissent le centre idéal à deux pions — mais il devient une cible ; ton …d5 attaque e4 avant qu’il ne durcisse.",
           "4": "Les blancs échangent, choisissant une partie simple et symétrique — ils abandonnent tout avantage d’espace ; ton …cxd5 garde un point fort central.",
-          "6": "Les blancs attaquent encore d5, vers un pion dame isolé — actif mais le pion d4 sera faible ; ton …Cf6 développe et presse.",
+          "6": "Les blancs attaquent encore d5, vers un pion dame isolé, actif mais le pion d4 sera faible.",
           "8": "Les blancs défendent d4 et développent — désormais engagés avec l’isolé ; ton …e6 soutient d5 et ouvre le fou de cases noires.",
           "10": "Les blancs développent, gardant e5 et d4 — pas encore de menace ; ton …Fe7 prépare le roque avant de toucher la tension.",
-          "12": "Les blancs visent h7 mais laissent c4 faible — ton …dxc4 fait bouger le fou deux fois et isole le pion d4.",
+          "12": "Les blancs visent h7 mais laissent c4 faible.",
           "14": "Les blancs reprennent du fou, actif mais coincé avec le pion d4 isolé — ton …O-O roque, puis bloque d4."
         },
-        "8": {
+        "7": {
           "0": "Les blancs prennent le centre, libérant dame et fou — ton …c6 prépare …d5 pour le contester avant qu’il ne s’installe.",
           "2": "Les blancs défendent e4 mais gardent le pion d à la maison — moins de contrôle central ; ton …d5 prend le centre quand même.",
           "4": "Les blancs développent, visant e5 — pas de menace immédiate ; ton …Fg4 cloue le cavalier avant qu’il ne saute.",
           "6": "Les blancs dépensent un temps pour questionner le fou — temps concédé ; ton …Fxf3 échange et continue à développer, structure saine.",
           "8": "Les blancs reprennent de la dame, active mais exposée tôt — ton …e6 bâtit le mur, indifférent à la sortie de dame.",
-          "10": "Les blancs bâtissent enfin le centre — mais la dame est sortie et sans appui du pion c ; ton …Cf6 développe et vise le pion e4."
+          "10": "Les blancs bâtissent enfin le centre, mais la dame est sortie et sans appui du pion c."
         }
+      }
+    },
+    "caro-kann-1": {
+      "title": "Caro-Kann : l’idée de c6",
+      "intro": "La Caro-Kann construit un pion central avec un garde du corps. Apprends pourquoi …c6 vient d’abord, pourquoi le fou de cases claires sort avant …e6 et comment répondre aux trois choix des Blancs.",
+      "steps": [
+        "…c6 n’est pas passif.",
+        "La variante Avance, qui cherche l’espace, paraît effrayant car …Cf6 est impossible.",
+        "Contre-attaque tout de suite la base de la chaîne.",
+        "Utilise l’ordre de la Caro avant que la porte ne.",
+        "…Ff5 ! est toute la logique de la Caro : le fou devient actif avant."
+      ],
+      "why": {
+        "2": "…c5 ! utilise le pion c une deuxième fois, mais avec un but : il attaque d4 avant que les Blancs soient prêts.",
+        "3": "…Ff5 ! est toute la logique de la Caro : le fou devient actif avant …e6. Attends un coup et la porte peut se fermer pour toute l’ouverture."
+      }
+    },
+    "caro-kann-2": {
+      "title": "Plans de la Caro-Kann",
+      "intro": "Une fois la structure construite, la Caro devient une machine de pression : mine la chaîne du Avance, utilise le pion isolé du Panov et transforme les pions doublés de la Classique en forteresse.",
+      "steps": [
+        "Contre le coin du Avance, tes pièces visent d4 et e5.",
+        "Oblige-le à bouger encore pendant que ta structure reste saine.",
+        "Crée sa case de fuite avant de continuer le développement.",
+        "Développe immédiatement vers le pion isolé.",
+        "…Cc6 ! attaque d4 avant que les Blancs ne consolident."
+      ],
+      "why": {
+        "1": "…dxc4 ! gagne un tempo car Fxc4 est forcé. Tout aussi important, le pion blanc de d4 est maintenant isolé : il devra être défendu pendant tout le milieu de partie.",
+        "2": "…h6 ! n’est pas lent : c’est la survie. Après h5, le fou recule en h7 et reste actif au lieu d’être piégé derrière les pions adverses.",
+        "3": "…Cc6 ! attaque d4 avant que les Blancs ne consolident. Dans le Panov, chaque développement doit poser une question au pion isolé."
+      }
+    },
+    "caro-kann-3": {
+      "title": "Pièges et tactique Caro-Kann",
+      "intro": "La Caro est solide, pas endormie. Ces tactiques punissent le développement négligent et la gourmandise matérielle — y compris le célèbre mat étouffé de Cd6 qui piège même des joueurs expérimentés.",
+      "steps": [
+        "Les Noirs viennent de tomber dans …Cgf6??.",
+        "Aux Blancs de jouer.",
+        "La variante Fantaisie construit un grand centre avec f3.",
+        "Sonne l’alarme.",
+        "Maintiens l’attaque en mouvement.",
+        "Ramasse le matériel lâche que la diagonale a exposé.",
+        "Choisis le coup de cavalier qui survit et contre-attaque.",
+        "…Cdf6 ! défie e4 sans entrer dans le mat de Cd6."
+      ],
+      "why": {
+        "1": "Cd6 est échec et mat. Le cavalier donne échec et couvre f7, tandis que les propres pièces noires occupent d7, d8, e7 et f8.",
+        "3": "…Dh4+ ! est la clé du contre. Comme f3 a affaibli e1–h4, les Blancs doivent répondre à l’échec pendant que le pion e4 et la tour h1 deviennent lâches.",
+        "4": "…Dxe4+ ! reprend le pion avec échec. Le roi blanc ne peut pas se stabiliser et la tour h1 est maintenant exposée sur la diagonale : le vrai prix de la capture gourmande.",
+        "5": "…Dxh1 gagne la tour. La tactique a marché parce que le pion f blanc a abandonné le roi : un seul coup relâchant a créé l’échec, le centre lâche et enfin la tour lâche.",
+        "6": "…Cdf6 ! défie e4 sans entrer dans le mat de Cd6. Le naturel …Cgf6 perd parce que tes propres pièces deviennent les murs du filet de mat."
       }
     }
   },

@@ -4,315 +4,132 @@
       "title": "Est-Indienne : l’échange des dames avec dxe5",
       "intro": "Dans la Défense est-indienne et dans Battre l’Est-Indienne, les Blancs peuvent répondre à ...e5 par dxe5 dxe5 et échanger les dames. Cela semble nul, mais la lutte porte sur d5 et d6, et le fou noir de g7 bute sur son propre pion e5.",
       "steps": [
-        "Après dxe5 dxe5 Qxd8 Rxd8, Nd5 saute en avant et attaque c7. Si les Noirs prennent, cxd5 donne aux Blancs un pion d protégé par e4 et de l’espace à l’aile dame. Le fou de g7 regarde son propre pion e5 : un mauvais fou.",
-        "Même famille, autre plan : le pion c5 enlève b6 et d6 aux Noirs pour toujours. Sans dames, rien ne chasse les cavaliers blancs de ces trous. Mène-les par Nb3–a5 et Nc3–a4–b6 ; le roi reste à l’abri en b1.",
-        "Aux Blancs de jouer. Choisis le moment d’échanger les dames.",
-        "Aux Blancs de jouer. Le pion c5 est toute la tenaille. Prends-en soin.",
-        "Aux Blancs de jouer. Le cavalier noir de f4 est sa seule pièce active.",
-        "Aux Blancs de jouer. Ouvre une colonne à l’aile dame, où les pions noirs sont fragiles.",
-        "Aux Blancs de jouer. L’échange en d5 au 9e coup a laissé aux Blancs un pion d passé. Pousse-le, puis gagne du matériel.",
-        "Les dames sont parties et les pions semblent symétriques. Pourquoi les Blancs ont-ils quand même le jeu le plus facile ?"
+        "Échangez les dames dans une pince durable : c5 interdit b6 et d6.",
+        "Échangez les dames : Dxc7.",
+        "Dames parties. La pince tient les trous b6 et d6."
       ],
       "why": {
-        "2": "Le fou de f8 attaque ta dame. Qxc7 Nxc7 mène à une finale où aucun pion noir ne pourra jamais couvrir b6 ni d6 ; ensuite Na5 et Na4 filent vers b6 pendant que c5 tient la tenaille. Qd2? garde les dames et donne aux Noirs le temps de se regrouper et de rompre par ...b6.",
-        "3": "Le cavalier de e6 et le fou de f8 visent tous deux c5. b4 le protège avec un pion, donc le cavalier de b6 et la case d6 restent aux Blancs pour le reste de la partie. Na4?! occupe les pièces à défendre c5 au lieu d’attaquer.",
-        "4": "Bxf4 exf4 donne le fou pour éliminer la meilleure pièce noire, et le cavalier de b6 obtient aussitôt d7 : Nd7 fourche f6 et b8. Kc2?! est naturel mais laisse le cavalier de f4 presser g2 et d3.",
-        "5": "a4 attaque b5, le soutien du pion noir c5. Après ...bxa4 bxa4, la colonne b s’ouvre pour les tours blanches et c5 et a6 deviennent des cibles. g4?! joue sur la mauvaise aile, où les pions noirs sont solides.",
-        "6": "d6 menace d7, donc les Noirs doivent échanger une paire de tours ; Rxb7+ et Rxh7 placent ensuite la dernière tour sur la septième, qui mange h7 et protège le pion de côté. h4?! est trop lent : les Noirs amènent la tour en d7 et bloquent.",
-        "7": "Le pion e5 est sur une case noire et enferme son propre fou, et le cavalier de d5 attaque c7 ; le chasser par ...c6 cède d6 pour toujours. Les tours noires peuvent disputer la colonne d, et sans dames il n’y a pas d’attaque sur h7."
-      },
-      "options": {
-        "7": [
-          "Le fou de g7 bute sur e5, et d5 est un avant-poste solide",
-          "Le roi blanc roque côté dame et attaque le pion h7",
-          "Les tours noires ne disputeront jamais la colonne d"
-        ]
+        "1": "Dxc7 Cxc7 mène à une finale sans pion couvrant b6 ni d6. Les cavaliers y vont."
       }
     },
     "endgame-structures-d5-wedge": {
       "title": "Le coin en d5 sans les dames",
       "intro": "Quand les Blancs répondent à ...c5 ou ...e5 par d5, un coin de pions coupe l’échiquier : la Benoni et la Benoni tchèque que tu rencontres dans Battre l’Est-Indienne, et les lignes avec d5 de la Défense est-indienne. Sans dames, les Noirs perdent leur attaque à l’aile roi et gardent le pion faible d6.",
       "steps": [
-        "Le coin de la Benoni tchèque après l’échange des dames. Le roi blanc va en d2 sans danger. Le plan : a3 et b4 pour ouvrir l’aile dame, où les Blancs ont de l’espace, puis un cavalier en b5. La riposte noire est le levier ...f5, alors garde bien e4.",
-        "Ce que le coin laisse aux Noirs en finale : d6 bloqué derrière e5 et un pion a isolé. Nc4 attaque d6 depuis une case qu’aucun pion ne peut toucher, et la tour sur la colonne a ouverte attaque a7. Deux cibles épuisent un seul défenseur.",
-        "Aux Blancs de jouer. L’aile dame noire dort encore. Frappe la chaîne.",
-        "Aux Blancs de jouer. Le cavalier de a4 est hors jeu. Échange-le contre quelque chose d’utile.",
-        "Aux Blancs de jouer. Les échanges sur la colonne a ont laissé un trou. Profites-en.",
-        "Aux Blancs de jouer. g5 a fixé h7. Amène la tour inactive, puis le cavalier.",
-        "Aux Blancs de jouer. Gagne le pion a7 en offrant le cavalier.",
-        "Les dames sont échangées dans le coin. Quel pion noir est la cible à long terme des Blancs ?"
+        "Le coin fend l'échiquier. Frappez la base e5 avant la coordination adverse.",
+        "Frappez la base : f4.",
+        "Base frappée. d6 reste la cible des Blancs."
       ],
       "why": {
-        "2": "f4 attaque e5, la base de la chaîne noire, avant que le cavalier de b8 et le fou de c8 n’entrent en jeu. Après ...exf4 et le roque, Rxf4 attaque f5 et peut passer en h4 contre le cavalier de h6. h4 est correct aussi, mais laisse la chaîne noire intacte.",
-        "3": "Nxb6 Qxb6 échange le cavalier égaré contre le meilleur gardien noir de c4. Ensuite Be3 gagne un temps sur la dame et Nd2–c4 plante un cavalier devant d6. Nb2?! garde un cavalier passif et laisse le cavalier noir de b6 contrôler c4.",
-        "4": "Nb5 s’installe dans le trou créé par les échanges à l’aile dame : il attaque d6 et c7, et aucun pion noir ne peut le chasser. Rxb7+? gagne un pion, mais après ...Bxb7 Rxb7+ les Blancs ont donné une tour pour un fou et un pion.",
-        "5": "Rh1 bascule la tour inactive sur la colonne h contre h7, et après ...Rf7, Nb5 attaque de nouveau d6 : deux fronts pour un seul roi noir. Bd1?! ne fait que garder f3 et laisse la tour noire se promener sur la troisième rangée.",
-        "6": "Na3 défie le cavalier de b5, la seule pièce active des Noirs. Après ...Nxa3 Rxa7+ et Rxa3, les Blancs ont un pion net de plus et un pion b passé. Na5?! vise c6 mais laisse le cavalier de b5 garder a7.",
-        "7": "d6 ne peut jamais avancer tant que e5 et d5 le bloquent, et aucun pion noir ne peut couvrir c4 ni b5. e5 est protégé par d6, donc f4 ne fait que l’échanger. h7 ne devient une cible qu’une fois fixé par g5."
-      },
-      "options": {
-        "7": [
-          "d6 : bloqué derrière e5, attaqué depuis c4 et b5",
-          "e5 : f4 l’attaque et le gagne plus tard sans plus",
-          "h7 : la colonne h s’ouvre et la tour le mange"
-        ]
+        "1": "f4 frappe e5, la base de la chaîne. Le roque suit ; la tour frappe f5 et bifurque vers h4."
       }
     },
     "endgame-structures-conceded-centre": {
       "title": "Quand les Noirs cèdent le centre",
       "intro": "Dans l’Est-Indienne avec fianchetto (Défense est-indienne, Battre l’Est-Indienne), les Noirs échangent parfois leurs pions centraux. Les Blancs gardent le pion e et, avec le pion f à côté, obtiennent une majorité mobile : f4 et e5 gagnent de l’espace et enferment le fou de g7.",
       "steps": [
-        "Les Noirs n’ont plus de pion d ni e. Les pions e4 et f blancs forment la seule majorité centrale : f4, puis e5, gagne de l’espace et chasse les cavaliers noirs. La majorité noire à l’aile dame est lente et le fou de g7 butera contre un mur en e5.",
-        "Une fois le pion en e5, d6 est la case d’entrée : aucun pion noir ne peut la couvrir. Les tours se doublent sur la colonne d et un cavalier vise d6 via e4. Les échanges aident les Blancs, car le fou noir reste enfermé.",
-        "Aux Blancs de jouer. Le cavalier de e5 est la meilleure pièce noire.",
-        "Aux Blancs de jouer. Un cavalier a sauté en g4. Gagne du temps sur lui.",
-        "Aux Blancs de jouer. e4 est attaqué deux fois.",
-        "Aux Blancs de jouer. Ta tour est déjà en d6. Soutiens-la.",
-        "Aux Blancs de jouer. Échange vers une finale de pièces mineures, puis amène le second cavalier.",
-        "Les Noirs n’ont plus de pions centraux. Quel est le principal atout des Blancs ?"
+        "Plus de pions centraux pour vous arrêter. f4 et e5 roulent en avant.",
+        "Chassez le cavalier : f4.",
+        "Majorité centrale en marche. Le fou adverse est enfermé dehors."
       ],
       "why": {
-        "2": "f4 chasse le cavalier de e5 et aligne e4 et f4 pour la poussée e5. f3?! protège e4 mais laisse le cavalier sur son poste central pour de bon.",
-        "3": "h3 oblige le cavalier à partir tout de suite : ...Nh6 l’envoie sur le bord, alors les Noirs ont joué ...c5, et après Bxf6 Nxf6 e5 les pions avancent avec gain de temps. e5? tout de suite laisse le cavalier en g4, qui attaque e3 et f2.",
-        "4": "e5 sauve le pion en attaquant le cavalier de f6, gagne de l’espace et ouvre la grande diagonale pour que les fous de cases blanches s’échangent. Rad1? laisse les Noirs prendre en e4 gratuitement.",
-        "5": "Rfd1 double sur la colonne : si les Noirs échangent en d6, une tour blanche reprend et la contrôle toujours. Rc6?! va chercher c5 mais livre la colonne d aux Noirs.",
-        "6": "Les deux échanges de tours laissent deux cavaliers contre cavalier et un fou qui bute sur e5. N2c3 file vers d5, en visant b6 et c7. Kf2?! garde les tours et laisse les Noirs disputer la colonne d.",
-        "7": "La seule majorité blanche est au centre et à l’aile roi : f4 et e5 gagnent de l’espace, chassent les cavaliers et éteignent le fou de g7. À l’aile dame les Noirs ont trois pions contre deux, donc aucun pion passé blanc n’arrive, et ...Bb7 peut échanger le fou."
-      },
-      "options": {
-        "7": [
-          "Les pions e et f : ils avancent et gagnent de l’espace",
-          "Les pions a et b : ils feront bientôt un pion passé",
-          "Le fou de g2 : les Noirs ne peuvent jamais l’échanger"
-        ]
+        "1": "f4 chasse le meilleur cavalier et prépare e5. Le fou en g7 se heurte au mur de pions."
       }
     },
     "endgame-structures-benko": {
       "title": "La finale Benko : un pion de moins, des colonnes ouvertes",
       "intro": "Après 1.d4 Nf6 2.c4 c5 3.d5 b5, les Noirs donnent un pion contre les colonnes a et b ouvertes : le Gambit Benko, qui surgit des lignes avec ...c5 de Battre l’Est-Indienne. Son secret : la pression survit à l’échange des dames, donc les Noirs échangent les dames volontiers.",
       "steps": [
-        "Les dames sont parties et les Noirs ont un pion de moins, pourtant ce sont les Blancs qui souffrent. Les tours sur les colonnes a et b attaquent a3 et b2, le fou de g7 balaie la grande diagonale jusqu’à c3, et le roi noir ira en f8 pour couvrir le centre.",
-        "Tu joues les Noirs. Place tes tours là où le pion du gambit a ouvert des lignes.",
-        "Tu joues les Noirs. Propose l’échange que les Blancs préféreraient éviter.",
-        "Tu joues les Noirs. Récupère le pion du gambit.",
-        "Tu joues les Noirs. Force l’échange des dames à tes conditions.",
-        "Tu joues les Noirs. Sape le pion qui soutient d5.",
-        "Les Noirs ont un pion de moins après l’échange des dames. Qu’est-ce qui leur donne assez de jeu ?"
+        "Pion de moins, colonnes ouvertes. Les tours pressent a3 et b2 pour toujours.",
+        "Batterie de tours sur la colonne b.",
+        "Colonnes conquises. Les pions de dame sous le feu."
       ],
       "why": {
-        "1": "...Rfb8 forme une batterie : dame et tour ensemble sur la colonne b visent b2, et la tour de a8 surveille a2. ...Nb6?! place le cavalier sur la colonne b devant la dame et bouche la pression noire.",
-        "2": "...Qa6 propose les dames en a6. Après Qxa6 Rxa6 la tour se trouve de toute façon sur la colonne ouverte, et l’aile dame blanche reste sous le feu sans aucune chance d’attaque sur le roi. ...Qc8?! garde les dames mais renonce à la pression sur la colonne a.",
-        "3": "...Nxc3 élimine le cavalier qui gardait a2, et après Bxc3 la dame prend en a2 : le matériel est égal et les colonnes a et b restent ouvertes. Un coup lent comme ...Rb7 est jouable, mais les Blancs gardent pour l’instant le pion de plus.",
-        "4": "...Qd4 propose l’échange sur une case centrale. Après Qxd4+ cxd4 les Noirs ont un pion d passé, et la colonne b attaque toujours b2. ...Nf6?! garde les dames, les Blancs se dégagent avec Nf3 et le pion de plus reste.",
-        "5": "...f5 attaque e4, le seul défenseur de d5. Après exf5 gxf5, le pion d5 est seul et le pion d4 est passé : le cavalier se dirige vers b6 ou c5 pour gagner d5 et attaquer b3, tandis que ...d3 reste une menace constante. ...Nc5 ? attaque plutôt b3 tout de suite, mais laisse la chaîne e4–d5 intacte.",
-        "6": "Le gambit a acheté des colonnes ouvertes, et les colonnes n’ont pas besoin de dame : les tours et le fou de g7 lient les pièces blanches à a3 et b2. Les Noirs n’ont pas de majorité centrale, car d5 bloque leur pion d, et le roi blanc rejoint l’aile dame à temps."
-      },
-      "options": {
-        "6": [
-          "Les tours sur les colonnes a et b pressent a3 et b2",
-          "Sa majorité centrale : ...e6 et ...d5 avancent seuls",
-          "Le roi blanc en g2 est trop loin de l’aile dame"
-        ]
+        "1": "Tfb8 vise b2 avec dame et tour ; l'autre tour guette a2. La pression survit à l'échange de dames."
       }
     },
     "endgame-structures-nimzo-light-squares": {
       "title": "Nimzo-Indienne : maître des cases blanches",
       "intro": "Dans la Défense nimzo-indienne (et dans Battre la Nimzo-Indienne, vue de l’autre côté), les Noirs donnent le fou de b4 contre le cavalier de c3. Les Blancs obtiennent la paire de fous et des pions c doublés. Après ...c4, les cases blanches b3, c4 et e4 appartiennent aux Noirs, et en finale elles décident.",
       "steps": [
-        "La poussée ...c4 a fixé les pions blancs sur cases noires : c3, d4, e3. Désormais b3 est un trou qu’aucun pion blanc ne pourra toucher. Le plan noir : ...b5 pour ouvrir la colonne b, ...Na5–b3, et échanger les dames pour que la paire de fous blanche n’ait rien à attaquer.",
-        "Tu joues les Noirs. Les Blancs ont pris en e4. Reprends de la bonne façon.",
-        "Tu joues les Noirs. Ton levier ...b5 a été pris. Choisis la reprise.",
-        "Tu joues les Noirs. Saute dans le trou.",
-        "Tu joues les Noirs. Les dames sont parties. Mets le fou sur sa meilleure case.",
-        "Quelle case est le poste rêvé des Noirs dans cette structure ?"
+        "Les pions foncés fixés laissent des trous clairs. La chaîne c4-d5 possède b3.",
+        "Recapturez en gardant la chaîne : Txe4.",
+        "Chaîne intacte. Les cases claires appartiennent aux Noirs."
       ],
       "why": {
-        "1": "...Rxe4 garde le pion d5, donc la chaîne c4–d5 contrôle toujours b3 et e4, et la tour est active sur la quatrième rangée. ...dxe4?! abandonne l’ancre de d5 et le pion e4 devient une cible pour Nd2.",
-        "2": "...Qxb5 regagne le pion et s’aligne sur la colonne b vers b2 et b3, en soutenant le pion c4. ...Qb6? laisse les Noirs avec un pion de moins sans rien en échange.",
-        "3": "...Nb3 attaque la tour de a1 et le cavalier de d2 depuis le trou. Après Nxb3 cxb3 les Noirs ont un pion passé en b3, et l’échange des dames qui suit laisse le fou de cases noires blanc sans cibles. Un coup calme comme ...Qc6 tient, mais laisse le cavalier inactif au bord.",
-        "4": "...Bc4 s’installe sur une case blanche qu’aucun pion blanc ne peut attaquer et attaque b3 avec gain de temps. Quand la tour va en b7, ...Rxe3 ramasse le pion e3, fixé sur case noire par la structure. ...a6?! est passif et laisse les Blancs se regrouper.",
-        "5": "Le pion a blanc a déjà dépassé b3 et son pion c est en c3, donc rien ne peut jamais attaquer b3. e5 est couverte par le pion d4 et n’est pas un poste du tout, et un fou en f5 peut être chassé par g4."
-      },
-      "options": {
-        "5": [
-          "b3 : aucun pion blanc ne peut en chasser une pièce",
-          "e5 : de là un cavalier attaque c4, d3 et f3",
-          "f5 : un fou y domine la diagonale b1–h7"
-        ]
+        "1": "Txe4 garde le pion d5, la chaîne contrôle encore b3 et e4. Tour active sur la quatrième."
       }
     },
     "endgame-structures-open-centre": {
       "title": "Centre ouvert : la symétrie n’est pas nulle",
       "intro": "Dans le Gambit Dame et dans Battre le Gambit Dame, ...dxc4 ou dxc5 peut ouvrir le centre ; dans la Défense est-indienne et dans Battre l’Est-Indienne, dxc5 dxc5 crée la même symétrie. Quand aucun pion central ne bloque les colonnes, l’activité, les cases d’entrée et le roi comptent plus que le nombre de pions.",
       "steps": [
-        "Les dames ont disparu et la structure de pions est symétrique, mais les Noirs ont encore un plan : ...b5 et ...Fb7 pour gagner de l’espace à l’aile dame, ...Re7 vers le centre, puis ...Cbd7-b6 avec pression sur la colonne c. Ce « fianchetto élargi » est un développement actif, pas une décoration.",
-        "La structure dxc5 de l’Est-Indienne est tout aussi symétrique, mais les Blancs jouent en premier. Fe3, Cd5 ou Ch4 et les tours en d1 créent la pression initiale. Les Noirs doivent disputer la colonne d et libérer leurs pièces par ...Fe6, ...De7, ...Tfd8 et parfois ...e5 ; copier passivement abandonne d6 et la colonne.",
-        "Aux Noirs de jouer. Quel échange aggrave la position statique blanche ?",
-        "Aux Noirs de jouer. Élimine le défenseur et trouve l’invasion qui suit.",
-        "Aux Noirs de jouer. Centralise le cavalier et réponds à l’échec.",
-        "Aux Noirs de jouer. Le cavalier attaque ton fou : choisis la retraite qui garde la défense élastique.",
-        "Aux Blancs de jouer. Les Noirs sont proches de l’égalité : comment conserver la colonne d ?",
-        "Dans un final symétrique à centre ouvert, qu’est-ce qui décide généralement la partie ?"
+        "La symétrie n'est pas nulle. L'activité, les colonnes et le roi décident.",
+        "Agravez les pions statiques : Fxf3.",
+        "Couverture du roi brisée. Le fou central domine."
       ],
       "why": {
-        "2": "Fxf3 est le bon échange : les Blancs doivent reprendre du pion g, les pions f sont doublés et le roi perd sa protection. L’autre fou s’installe ensuite en e5, centralisé et sans adversaire.",
-        "3": "Fxb2 n’est pas un échange de fous gratuit. Après Cxb2, le cavalier est passif et a3 et e3 sont tous deux libres : Tc3 les attaque sur la troisième rangée et, si les Blancs défendent par Td3, la tour reste active et reviendra plus tard en c1. Tc1+ ? s’empare de la colonne avec échec, mais Td1 bloque et domine la tour sur la première rangée.",
-        "4": "Le cavalier en d5 domine le centre et soutient l’invasion de la tour. Après Cc6+, le roi avance en f6 : dans ce final, c’est une pièce combative, pas une pièce à cacher.",
-        "5": "Fe6 garde le fou influent et laisse d7 libre au cavalier ou à la dame. Rester sur une case sans importance ou perdre du temps rend permanent l’avantage de développement blanc.",
-        "6": "Les Blancs proposent l’échange des dames parce que les Noirs ne peuvent pas garder la dame sur la colonne. Après Dxd6 Txd6, la tour reste en d6, le cavalier h6 est loin et le final est plus facile à jouer pour les Blancs.",
-        "7": "La symétrie ne concerne que les pions. Celui qui occupe le premier la colonne ouverte, centralise son roi et crée un avant-poste peut encore presser ; le jeu passif perd même à nombre de pions égal."
-      },
-      "options": {
-        "7": [
-          "L’activité : colonnes ouvertes, cases d’entrée et roi actif",
-          "Rien : sans les dames, la position est nulle",
-          "Celui qui pousse d’abord un pion d’aile, peu importe les pièces"
-        ]
+        "1": "Fxf3 force gxf3 : pions f doublés, roi exposé. Le fou restant siège au centre en e5."
       }
     },
     "endgame-structures-slav-exchange": {
       "title": "Slave d’échange : utilise le tempo supplémentaire",
       "intro": "Dans la Défense slave et dans Battre la Slave, cxd5 cxd5 donne une structure de pions parfaitement symétrique. Elle n’est pas automatiquement morte : les Blancs peuvent frapper les premiers sur la colonne c ou au centre, et les Noirs doivent cesser de copier pour créer un déséquilibre libérateur.",
       "steps": [
-        "Les Noirs ont copié par ...Ff5 et ...Fb4, mais la symétrie ne peut pas durer : les Blancs jouent en premier et créent donc la première menace concrète. La colonne c et la case c6 sont les cibles naturelles. L’antidote sain des Noirs est ...Fd7, ...Tc8 et une structure avec ...e5 ou ...c5 au bon moment, pas l’imitation.",
-        "Après e4-e5, la Slave d’échange peut même ressembler à une structure de Française : les Blancs ont de l’espace, les Noirs peu de place pour manœuvrer et les échanges de pièces soulagent le défenseur. Avec l’espace, conserve des pièces quand c’est possible ; le roi blanc entre souvent par d4 et c5.",
-        "Aux Blancs de jouer. Impose un déséquilibre structurel avant que les Noirs finissent leur développement.",
-        "Aux Blancs de jouer. Crée la deuxième faiblesse par une rupture centrale.",
-        "Aux Blancs de jouer. Les Noirs viennent d’échanger en e5 : choisis la reprise conforme à l’avantage d’espace.",
-        "Aux Blancs de jouer. Améliore l’étau à l’aile dame avant d’envahir.",
-        "Aux Blancs de jouer. Où va le roi dans ce final ?",
-        "Quel est le plan de final le plus sain des Noirs contre la Slave d’échange ?"
+        "Copier la symétrie, c'est la gâcher. Forcez d'abord un déséquilibre.",
+        "Forcez un déséquilibre : Fxc6+.",
+        "Déséquilibre créé. Point de pression fixé sur la colonne c ouverte."
       ],
       "why": {
-        "2": "Fxc6+ concède la paire de fous pour une raison concrète : le pion b noir doit quitter la colonne b, et le pion en c6 se trouve sur la colonne c ouverte comme un point de pression permanent, les Blancs gagnant la course pour l’exploiter.",
-        "3": "Le pion passé a est déjà une faiblesse. e5 ouvre l’aile roi et fixe ou élimine le pion f6 ; les Noirs doivent donc défendre les deux ailes au lieu de bloquer un seul pion.",
-        "4": "dxe5 maintient la colonne f fermée et empêche les échanges de tours faciles. Avec plus d’espace, moins de colonnes ouvertes favorisent le camp supérieur ; en plus, le roi gagne la route d4-c5.",
-        "5": "a5 fixe b6 et c5 comme cases d’invasion et gagne de l’espace exactement là où les Noirs n’ont pas de contre-jeu. Ensuite seulement le cavalier et le roi pénètrent.",
-        "6": "Le roi doit aller devant les pièces, en c5 puis b6, pour attaquer les faiblesses de l’aile dame. Le matériel compte moins que les cases d’entrée : le cavalier noir peut gagner un pion et arriver trop tard.",
-        "7": "Le défenseur a besoin d’un déséquilibre, pas d’imitation. ...Fd7 et ...Tc8 disputent la colonne, tandis que ...e5 au bon moment change la structure avant que le tempo supplémentaire blanc devienne un étau permanent."
-      },
-      "options": {
-        "7": [
-          "Disputer la colonne c et utiliser une rupture centrale au bon moment",
-          "Copier les coups blancs le plus longtemps possible ; la symétrie doit être sûre",
-          "Échanger toutes les pièces immédiatement, même si les Blancs entrent en c6"
-        ]
+        "1": "Fxc6+ traîne le pion b en c6 sur colonne ouverte : cible permanente, les Blancs les premiers à l'exploiter."
       }
     },
     "endgame-structures-central-majority": {
       "title": "Majorité centrale contre majorité de l’aile dame",
       "intro": "Les finales du Gambit Dame, de la Grünfeld et de la Catalane laissent souvent aux Blancs des pions centraux contre une majorité noire de l’aile dame. La masse centrale est puissante tant qu’il reste des pièces, mais la majorité extérieure est un atout à long terme si le jeu se simplifie trop.",
       "steps": [
-        "Les pions d et e blancs contrôlent le centre ; les pions a et b noirs forment la majorité de l’aile dame. La majorité centrale soutient le jeu de pièces, e4-e5 et la poussée des pions de l’aile roi. Les Noirs doivent faire avancer leur majorité avant que le roi et les pions blancs ne dominent le centre.",
-        "La version Grünfeld est plus vive : les pions a et b noirs peuvent devenir une machine à pions passés si les pièces disparaissent. Les Blancs doivent d’abord utiliser la pression des pièces et la majorité centrale. Gagner un pion trop tôt peut coûter l’initiative et laisser rouler la majorité extérieure.",
-        "Aux Blancs de jouer. Les dames viennent d’être échangées : comment reprends-tu ?",
-        "Aux Blancs de jouer. Trouve le coup de pièce central qui prépare la poussée de pions.",
-        "Aux Blancs de jouer. Les pièces noires sont liées à l’aile dame : active l’autre aile.",
-        "Aux Blancs de jouer. Tu peux gagner du matériel, mais la pression vaut plus : choisis l’amélioration calme.",
-        "Aux Blancs de jouer. Mets la majorité centrale en mouvement.",
-        "Avec une majorité centrale contre une majorité de l’aile dame, quel est le bon plan de final ?"
+        "La majorité centrale exige des pièces et un roi près du centre.",
+        "Le roi appartient au centre : Rxd2.",
+        "Roi central. La majorité est prête à bouger."
       ],
       "why": {
-        "2": "Rxd2 est exactement la place du roi dans ce final : près du centre, il défend c3/e3 et est prêt pour e3 ou c2. Cxd2 ? garde l’option de roquer, mais roquer ne ferait que l’éloigner du vrai champ de bataille.",
-        "3": "Ce5 domine le centre, vise c6 et f7 et ouvre la voie à f4, g4 et g5. La majorité devient dangereuse lorsque les pièces obligent d’abord les Noirs à réagir.",
-        "4": "g4 et f4 utilisent directement la majorité centrale et royale. La poussée chasse le cavalier, ouvre des colonnes et crée une deuxième faiblesse pendant que les Noirs défendent encore l’aile dame.",
-        "5": "Fg3 garde toutes les pièces actives et laisse les Noirs liés aux cases noires faibles. Prendre du matériel relâche la pression et donne à la majorité de l’aile dame le temps de devenir un contre-jeu.",
-        "6": "Les Blancs ne peuvent pas arrêter indéfiniment la majorité de l’aile dame, donc le centre doit bouger. g4 et gxf5 ouvrent des lignes et créent des pions passés centraux liés avant que les pions extérieurs ne décident de la course.",
-        "7": "La majorité centrale est dynamique : elle a besoin de pièces, d’espace et de poussées de pions opportunes. Si tout disparaît, la majorité extérieure éloignée devient souvent le facteur décisif."
-      },
-      "options": {
-        "7": [
-          "Centraliser, garder les pièces actives et pousser les pions centraux à temps",
-          "Tout échanger : la majorité centrale gagne toujours le final de pions",
-          "Ignorer le centre et courir avec le roi sur la colonne a"
-        ]
+        "1": "Rxd2 reste près du centre et défend c3/e3. Roquer abandonnerait le vrai champ de bataille."
       }
     },
     "endgame-structures-maroczy-hedgehog": {
       "title": "Étau de Maroczy et Hérisson : quand le petit centre mord",
       "intro": "La Défense sicilienne, Battre la Sicilienne, l’Ouverture anglaise et Battre l’Anglaise produisent des structures de Maroczy et de Hérisson. L’étau blanc c4-e4 restreint ...d5 et ...b5 ; le petit centre noir n’est passif que jusqu’à ce qu’une de ces ruptures aboutisse.",
       "steps": [
-        "Les pions en c4 et e4 forment l’étau : c4 contrôle b5 et d5, e4 contrôle d5 et f5. Les Noirs doivent préparer une rupture avec leurs pièces, pas en rêvant : pression sur la colonne c, ...a6 et seulement ensuite ...b5, ou parfois ...f5. Si les Blancs échangent les dames, l’avantage d’espace survit généralement au final.",
-        "Le Hérisson ajoute des pions noirs en a6, b6, d6 et e6. Les Blancs attaquent vite la plus petite cible, d6 : Td1, Cg5-e4, Fe3 et parfois Db6. Les Noirs ne doivent pas bouger leurs épines sans raison ; le moment d’égaliser est une rupture concrète ...b5 ou ...d5.",
-        "Aux Blancs de jouer. Utilise la case clé de l’étau avant que la rupture noire ne prenne de la vitesse.",
-        "Aux Blancs de jouer. Défie la dame noire active sans craindre le final.",
-        "Aux Blancs de jouer. Frappe le Hérisson avant qu’il ne finisse de se coordonner.",
-        "Aux Blancs de jouer. Envahis la case que la structure de Hérisson ne peut pas couvrir.",
-        "Aux Noirs de jouer. Les pièces sont prêtes : choisis la rupture du Hérisson.",
-        "Quand les Noirs doivent-ils jouer ...b5 ou ...d5 dans une structure de Hérisson ou de Maroczy ?"
+        "La pince c4-e4 survit à l'échange de dames. L'espace reste, les bris restent durs.",
+        "Accueillez l'échange de dames : Cd5.",
+        "Dames parties. Pince et avantage d'espace restent."
       ],
       "why": {
-        "2": "Cd5 attaque la dame et accepte la position sans dames. L’étau c4-e4 ne disparaît pas avec les dames : les Noirs ont toujours moins d’espace et ...b5 comme ...d5 restent difficiles.",
-        "3": "Df3 force les Noirs à décider. Après Dxf3+ Cxf3, les Blancs perdent les dames mais gardent l’espace, les meilleures pièces mineures et la pression contre d6 ; c’est pourquoi l’échange est acceptable.",
-        "4": "Cg5 commence la route rapide vers e4 et met aussitôt une pression sur les cases noires. Le Hérisson est résistant une fois développé, donc les Blancs doivent créer des cibles concrètes avant que ...Dc7, ...Cbd7 et ...Tfd8 soient prêts.",
-        "5": "Db6 exploite les trous laissés par ...b6 et ...b5. Même après l’échange des dames, Fxb6 maintient les Noirs liés à d6 et à l’aile dame au lieu de leur laisser un regroupement confortable.",
-        "6": "Maintenant ...b5 fonctionne parce que les Noirs pressent la colonne c et peuvent reprendre avec une pièce. Cxb5 active le cavalier, ouvre la position pour les tours et transforme le petit centre en contre-jeu plutôt qu’en cible passive.",
-        "7": "L’étau fait perdre matériel ou structure à une rupture prématurée. Toute l’idée du Hérisson est de rester solide jusqu’à ce que la pression des pièces justifie tactiquement ...b5 ou ...d5."
-      },
-      "options": {
-        "7": [
-          "Quand les pièces rendent la reprise concrète",
-          "Le plus tôt possible, même si toutes les pièces sont encore en dernière rangée",
-          "Jamais : l’étau rend les deux ruptures impossibles pour toujours"
-        ]
+        "1": "Cd5 attaque la dame et accepte la finale : la pince c4-e4 reste, les bris b5/d5 sont durs."
       }
     },
     "endgame-structures-isolani-hanging": {
       "title": "Pion isolé et pions suspendus au final",
       "intro": "Le Gambit Dame, Battre le Gambit Dame, l’Ouverture anglaise et Battre l’Anglaise produisent souvent un pion d isolé ou des pions c et d suspendus. Au milieu de partie, ils donnent de l’espace ; au final, leur propriétaire veut généralement garder des pièces, tandis que le défenseur veut les échanger.",
       "steps": [
-        "Le pion isolé blanc d4 contrôle c5 et e5 et soutient des pièces actives. Au final, ces cases comptent moins que l’absence de protection par un pion. Le défenseur bloque en d5 et échange des pièces ; le propriétaire de l’isolani conserve les pièces, utilise les avant-postes ou cherche une rupture d4-d5 opportune.",
-        "Les Noirs ont maintenant des pions suspendus en c6 et d5. Ils sont forts quand ils sont mobiles car ils contrôlent le centre, mais faibles une fois fixés car aucun ne protège l’autre. Attaque-les, oblige l’un à avancer, puis occupe les cases de blocage devant eux.",
-        "Aux Noirs de jouer. Neutralise le pion central blanc en choisissant le bon échange.",
-        "Aux Noirs de jouer. Quel échange de pièces laisse l’isolani indéfendable en pratique ?",
-        "Aux Blancs de jouer. Transforme la structure de pions noire en cible fixe.",
-        "Aux Blancs de jouer. Lie les Noirs avant d’amener ton propre roi.",
-        "Aux Blancs de jouer. Réduis les défenseurs des pions suspendus, puis attaque-les sur la colonne.",
-        "Quelle est la règle habituelle de final contre un pion isolé ou des pions suspendus ?"
+        "Contre l'isolani : échangez, bloquez devant, attaquez le pion.",
+        "Centralisez et échangez les dames : Dd5.",
+        "Case de blocage conquise. L'isolani est fixé et attaqué."
       ],
       "why": {
-        "2": "Dd5 centralise et force l’échange des dames. Sans dames, les Blancs ont moins de moyens d’utiliser dynamiquement le pion central avancé, tandis que la tour et les pièces mineures noires peuvent le bloquer et l’attaquer.",
-        "3": "Cxe3 élimine le cavalier, la pièce qui luttait le mieux pour c4, e4 et l’aile dame. Après Fxe3, le roi noir arrive en d5, juste devant le pion isolé, et les Blancs restent passifs.",
-        "4": "Cxc6 commence la transformation. Après Tc8 Tc5, la reprise ...bxc6 laisse aux Noirs des pions suspendus en c6 et d5, fixés et pressionnés sur la colonne c.",
-        "5": "Ta5 attaque le pion a6 et force la tour noire à une défense passive. Seulement après avoir fixé cette faiblesse, le roi marche en d4, où il bloque et attaque les pions suspendus.",
-        "6": "Fxe5 élimine une paire de pièces mineures. Moins les Noirs ont de pièces, moins les pions suspendus sont dynamiques ; Tfc1 met immédiatement le pion c6 sous une pression durable.",
-        "7": "Ces pions sont dynamiques tant que les pièces leur donnent de l’activité. La simplification montre qu’ils ne peuvent pas être protégés par d’autres pions ; ensuite le blocage et la pression directe décident."
-      },
-      "options": {
-        "7": [
-          "Accepter les échanges, puis bloquer et attaquer les pions fixés",
-          "Garder toutes les pièces pour que ces pions aient plus de soutien",
-          "Les laisser avancer automatiquement ; les pions avancés sont toujours faibles"
-        ]
+        "1": "Dd5 force l'échange de dames. Moins de pièces aident à bloquer d5 et à attaquer l'isolani."
       }
     },
     "endgame-structures-two-bishops-catalan": {
       "title": "La paire de fous et le fou catalan",
       "intro": "Les finales de la Nimzo-indienne, du Gambit Dame et de la Catalane tournent souvent autour de la paire de fous. Dans l’Ouverture catalane et dans Battre la Catalane, le fou de g2 est l’atout à long terme du système : il continue à presser l’aile dame même après la disparition des dames.",
       "steps": [
-        "Les dames ont disparu, mais la paire de fous blanche est un vrai avantage de final parce que la position est ouverte et que les deux ailes comptent. La méthode est d’abord de restreindre : fixer a7, limiter le fou noir, centraliser le roi et seulement ensuite pousser les pions.",
-        "Le fou catalan en g2 n’est pas seulement une pièce d’ouverture. Sans dames, il regarde encore b7 et c6 sur la grande diagonale, si bien que chaque poussée noire de l’aile dame crée des trous, et il soutient les sauts de cavalier vers b5. Ne l’échange pas à la légère sauf gain concret clair.",
-        "Aux Blancs de jouer. Choisis la transition vers le final qui convient à la paire de fous.",
-        "Aux Blancs de jouer. Fixe la faiblesse de l’aile dame avant de continuer à manœuvrer.",
-        "Aux Blancs de jouer. Où doit aller le roi dans ce final avec la paire de fous ?",
-        "Aux Blancs de jouer. Transforme le centre pour donner du champ aux fous.",
-        "Aux Blancs de jouer. Conserve la paire de fous, puis exploite les trous de l’aile dame.",
-        "Avec la paire de fous au final, quelle politique d’échanges est normalement correcte ?"
+        "La paire de fous grandit quand les pièces disparaissent. Diagonales ouvertes, cibles stables.",
+        "Offrez l'échange de dames : Db4.",
+        "Dames échangées. Les fous gagnent portée et cibles."
       ],
       "why": {
-        "2": "Db4 invite à l’échange des dames. Avec moins de pièces pour attaquer ou défendre dynamiquement, les défauts structurels noirs et la paire de fous blanche pèsent davantage.",
-        "3": "b5 empêche ...a6, fixe a7 comme pion arriéré et restreint le fou noir. Les fous ont besoin de cibles stables ; cette poussée en crée une avant que les tours ne disputent la colonne c.",
-        "4": "Le roi est une pièce active. Rb4 soutient la masse de pions de l’aile dame, attaque les cases noires et libère les fous pour changer d’aile ; le cacher céderait le centre aux Noirs.",
-        "5": "exd5 est plus qu’une reprise : cela crée un pion passé d, libère la colonne e et ouvre de grandes diagonales. Les fous deviennent plus forts quand le centre cesse de les bloquer.",
-        "6": "Fe3 conserve les deux fous au lieu de laisser ...g5 imposer une concession. Une fois les pièces noires de l’aile dame déplacées, Cdb5 utilise l’avant-poste b5 avec le fou catalan qui surveille depuis g2.",
-        "7": "La paire de fous grandit avec des diagonales ouvertes et moins de pièces mineures adverses. Mais ce n’est pas une religion : un échange concret de fou est bon s’il gagne du matériel ou supprime le défenseur d’une cible décisive."
-      },
-      "options": {
-        "7": [
-          "Garder tes fous ; échanger les pièces lourdes ou son fou restant",
-          "Échanger automatiquement un fou contre un cavalier ; deux cavaliers calculent mieux",
-          "Éviter tout échange, même un échange de fous clairement gagnant"
-        ]
+        "1": "Db4 invite à l'échange. Les défauts de structure et les deux fous comptent davantage sans dames."
       }
     }
   }

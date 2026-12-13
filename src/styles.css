@@ -1126,6 +1126,22 @@ cg-board square.mark-weak {
   z-index: 5;
   pointer-events: none;
 }
+/* the queen carries a small gold dot on her crown, so she is never mistaken for the king */
+.cg-board piece.queen::after,
+.vpiece.queen::after {
+  content: '';
+  position: absolute;
+  top: 4%;
+  left: 50%;
+  width: 20%;
+  height: 20%;
+  margin-left: -10%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #ffe9a8, #d4a017 60%, #9a7410);
+  box-shadow: 0 0 0 1px rgba(60, 40, 0, 0.55), 0 1px 2px rgba(0, 0, 0, 0.4);
+  pointer-events: none;
+  z-index: 3;
+}
 .vslide {
   animation: vslide 180ms var(--ease-out);
 }

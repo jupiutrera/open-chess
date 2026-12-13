@@ -4,26 +4,15 @@
       "title": "Affronte la Slave dès le premier coup",
       "intro": "La Slave est solide parce que d5 est gardé par c6 et que le fou de cases claires s'échappe. Ta réponse est la Slave lente : e3, échange sur d5, et fais de la colonne c et de la perceuse e4 tes armes. Joue-la d'abord à la main.",
       "steps": [
-        "Voici la position que tu vises : les dames sont parties, les pions b noirs sont doublés, et ton fou en b5 cloue le cavalier. Les Blancs ont un avantage propre et pratique.",
-        "Joue la ligne principale de la Slave lente. Suis les flèches et lis pourquoi chaque coup est joué.",
+        "Voici la position que tu vises, les dames sont parties.",
+        "Joue la ligne principale de la Slave lente.",
         "Maintenant de mémoire. Même ligne, sans flèches.",
-        "Pourquoi les Blancs choisissent-ils e3 ici plutôt que Nc3 ?",
-        "Les Noirs prennent en c4. Suis les flèches : reprends, roque, puis frappe les défenseurs de d4.",
+        "Les Noirs prennent en c4.",
         "La réponse de la Slave ouverte, de mémoire.",
-        "Les Noirs construisent le triangle semi-slave. De mémoire : Bd3, Bxc4 et la perceuse e4.",
+        "Les Noirs construisent le triangle semi-slave.",
         "Les Noirs fianchettent avec …g6. De mémoire : Be2, O-O, cxd5, Qb3.",
-        "Quatre dispositifs noirs, une seule méthode blanche : e3, échange sur d5, développe le fou en c4 ou b5, et utilise la colonne c et la perceuse e4. La Slave est solide — mais elle est aussi passive si tu ne lui poses jamais de question."
+        "Quatre dispositifs noirs, une seule méthode blanche, e3, échange sur d5."
       ],
-      "why": {
-        "3": "Nc3 invite …dxc4 et une Slave ouverte tranchante. e3 dit : je reprendrai en c4 avec le fou, je me développerai normalement et je jouerai e4 au bon moment. Le prix est un début plus lent — la récompense est une position que tu comprends."
-      },
-      "options": {
-        "3": [
-          "Il garde le centre solide, évite la théorie de la Slave ouverte et ouvre la route du fou vers c4",
-          "Il gagne tout de suite le pion d5, car cxd5 cxd5 Db3 frappe b7 et d5 en même temps",
-          "Il prépare le grand roque, car le roi est plus sûr en c1 quand le centre reste fermé"
-        ]
-      },
       "notes": {
         "1": {
           "0": "d4 prend le centre ; chaque décision slave concerne d5.",
@@ -47,6 +36,18 @@
           "14": "Nc3 développe et vise d5 et e4.",
           "16": "Bb5+ utilise le pion e6 : l'échec gagne du temps et cloue le cavalier c6."
         },
+        "3": {
+          "0": "d4 prend le centre ; chaque décision slave concerne d5.",
+          "2": "c4 conteste d5 immédiatement.",
+          "4": "Nf3 développe et soutient les cases e5 et d4.",
+          "6": "e3 est la Slave lente : solide, peu théorique, et elle ouvre la route du fou vers c4.",
+          "8": "Bxc4 reprend avec le fou, en visant f7.",
+          "10": "O-O : roi en sécurité avant que le centre ne s'ouvre.",
+          "12": "Qe2 soutient e4 et connecte les tours.",
+          "14": "Rd1 place la tour sur la colonne d et soutient d4.",
+          "16": "Bb3 garde le fou sur la diagonale a2–g8 et évite …c4.",
+          "18": "Nc3 complète le développement et prépare e4."
+        },
         "4": {
           "0": "d4 prend le centre ; chaque décision slave concerne d5.",
           "2": "c4 conteste d5 immédiatement.",
@@ -64,25 +65,13 @@
           "2": "c4 conteste d5 immédiatement.",
           "4": "Nf3 développe et soutient les cases e5 et d4.",
           "6": "e3 est la Slave lente : solide, peu théorique, et elle ouvre la route du fou vers c4.",
-          "8": "Bxc4 reprend avec le fou, en visant f7.",
-          "10": "O-O : roi en sécurité avant que le centre ne s'ouvre.",
-          "12": "Qe2 soutient e4 et connecte les tours.",
-          "14": "Rd1 place la tour sur la colonne d et soutient d4.",
-          "16": "Bb3 garde le fou sur la diagonale a2–g8 et évite …c4.",
-          "18": "Nc3 complète le développement et prépare e4."
-        },
-        "6": {
-          "0": "d4 prend le centre ; chaque décision slave concerne d5.",
-          "2": "c4 conteste d5 immédiatement.",
-          "4": "Nf3 développe et soutient les cases e5 et d4.",
-          "6": "e3 est la Slave lente : solide, peu théorique, et elle ouvre la route du fou vers c4.",
           "8": "Nc3 développe et soutient e4.",
           "10": "Bd3 vise h7 et prépare la perceuse e4.",
           "12": "Bxc4 reprend ; le fou est actif sur la diagonale a2–g8.",
           "14": "Bd3 recule sur la diagonale — la perceuse e4 arrive.",
           "16": "e4 ! frappe au centre avant que les Noirs finissent …c5."
         },
-        "7": {
+        "6": {
           "0": "d4 prend le centre ; chaque décision slave concerne d5.",
           "2": "c4 conteste d5 immédiatement.",
           "4": "Nf3 développe et soutient les cases e5 et d4.",
@@ -117,6 +106,17 @@
           "15": "…e6 ouvre le fou et prépare …Nc6.",
           "17": "…Nc6 bloque l'échec et développe."
         },
+        "3": {
+          "1": "Les Noirs gardent d5 avec c6 — le garde du corps slave.",
+          "3": "…c6 soutient d5 sans enfermer le fou de cases claires.",
+          "5": "…Nf6 développe et frappe e4.",
+          "7": "…dxc4 prend le pion et libère la position.",
+          "9": "…e6 ouvre le fou et prépare …c5.",
+          "11": "…c5 frappe d4 et prend de l'espace.",
+          "13": "…a6 prépare …b5.",
+          "15": "…b5 gagne de l'espace à l'aile dame et chasse le fou.",
+          "17": "…Bb7 développe et vise la grande diagonale."
+        },
         "4": {
           "1": "Les Noirs gardent d5 avec c6 — le garde du corps slave.",
           "3": "…c6 soutient d5 sans enfermer le fou de cases claires.",
@@ -132,24 +132,13 @@
           "1": "Les Noirs gardent d5 avec c6 — le garde du corps slave.",
           "3": "…c6 soutient d5 sans enfermer le fou de cases claires.",
           "5": "…Nf6 développe et frappe e4.",
-          "7": "…dxc4 prend le pion et libère la position.",
-          "9": "…e6 ouvre le fou et prépare …c5.",
-          "11": "…c5 frappe d4 et prend de l'espace.",
-          "13": "…a6 prépare …b5.",
-          "15": "…b5 gagne de l'espace à l'aile dame et chasse le fou.",
-          "17": "…Bb7 développe et vise la grande diagonale."
-        },
-        "6": {
-          "1": "Les Noirs gardent d5 avec c6 — le garde du corps slave.",
-          "3": "…c6 soutient d5 sans enfermer le fou de cases claires.",
-          "5": "…Nf6 développe et frappe e4.",
           "7": "…e6 construit le triangle semi-slave.",
           "9": "…Nbd7 soutient e5 et c5 et prépare …dxc4.",
           "11": "…dxc4 prend le pion.",
           "13": "…b5 gagne de l'espace et tient c4.",
           "15": "…Bb7 développe et presse e4."
         },
-        "7": {
+        "6": {
           "1": "Les Noirs gardent d5 avec c6 — le garde du corps slave.",
           "3": "…c6 soutient d5 sans enfermer le fou de cases claires.",
           "5": "…Nf6 développe et frappe e4.",
@@ -165,138 +154,26 @@
       "title": "Slave : la colonne c et la perceuse e4",
       "intro": "La structure slave a deux points faibles : le pion d5 est une cible permanente, et le pion b7 est en l'air dès que le fou de cases claires part. Apprends les plans qui transforment ces points en avantage.",
       "steps": [
-        "Après l'échange des dames, les pions b6 noirs sont doublés et le pion d5 est fixé. Ta tour va sur la colonne c, ton cavalier en c3 ou e5, et la perceuse e4 vient quand les pièces noires sont liées à d5.",
-        "Pourquoi Qxb6 est-il le bon coup, et pas Qxd5 ?",
-        "Dans la Slave ouverte, la colonne c est déjà semi-ouverte et ton fou est sur la diagonale a2–g8. Le plan est Rd1, Nc3 et e4 — la perceuse qui conteste enfin le pion d5 noir.",
-        "Les Noirs viennent de jouer …Nbd7. Trouve la perceuse centrale qui punit le pion d5 en l'air.",
-        "Pourquoi e4 fonctionne-t-il alors que le pion noir en b5 peut pousser en b4 ?",
-        "Reconstruis le plan de la Slave ouverte depuis le premier coup, en finissant sur la configuration Rd1–Nc3–e4.",
-        "Les Noirs poussent …b4 pour chasser ton cavalier. Trouve le coup qui transforme l'attaque d'aile en perceuse centrale."
+        "Après l'échange des dames.",
+        "Trouve la perceuse centrale qui punit le pion d5.",
+        "Trouve le coup qui transforme l'attaque d'aile en perceuse centrale.",
+        "e5 ! frappe le cavalier f6 et ouvre la diagonale a2–g8 pour ton fou."
       ],
       "why": {
-        "1": "Qxd5 ?? perd la dame sur …Bxc2+ ou …Nc6. Qxb6 est un vrai échange : les Noirs doivent reprendre avec le pion a, et ces pions b doublés deviennent des cibles pour le reste de la partie. Tu ne cherches pas à gagner du matériel ici — tu améliores la structure.",
-        "3": "e4 ! frappe d5 et ouvre la position pendant que le roi noir est encore au centre. Si les Noirs prennent, Bxd5 regagne le pion avec un fou dominant ; si les Noirs poussent …b4, e5 gagne encore plus d'espace.",
-        "4": "Une attaque d'aile n'est dangereuse que si le centre est fermé. Ici e4 ouvre le centre immédiatement, et le roi noir est encore en e8. C'est la règle générale contre la Slave : réponds à une poussée d'aile par une perceuse centrale, pas par la panique.",
-        "6": "e5 ! frappe le cavalier f6 et ouvre la diagonale a2–g8 pour ton fou. Si les Noirs prennent en e5, Bxe5 gagne une pièce ; si le cavalier recule, d5 tombe et ton centre avance."
-      },
-      "options": {
-        "1": [
-          "Il retire la dame active des Noirs et laisse des pions b doublés",
-          "Il gagne un second pion, car b7 tombe juste après l’échange",
-          "Il évite Dxd5, qui ne fait qu’échanger les dames et laisse les Noirs égaliser"
-        ],
-        "4": [
-          "Parce que le centre s'ouvre d'abord et que le roi noir n'a pas encore roqué",
-          "Parce que …b4 perd simplement un pion de force après Ca4 puis Dxb4",
-          "Parce que dans la Slave les Blancs peuvent ignorer complètement l’aile dame"
-        ]
-      },
-      "notes": {
-        "5": {
-          "0": "d4 prend le centre ; chaque décision slave concerne d5.",
-          "2": "c4 conteste d5 immédiatement.",
-          "4": "Nf3 développe et soutient les cases e5 et d4.",
-          "6": "e3 est la Slave lente : solide, peu théorique, et elle ouvre la route du fou vers c4.",
-          "8": "Bxc4 reprend avec le fou, en visant f7.",
-          "10": "O-O : roi en sécurité avant que le centre ne s'ouvre.",
-          "12": "Qe2 soutient e4 et connecte les tours.",
-          "14": "Rd1 place la tour sur la colonne d et soutient d4.",
-          "16": "Bb3 garde le fou sur la diagonale a2–g8 et évite …c4.",
-          "18": "Nc3 complète le développement et prépare e4."
-        }
-      },
-      "theirNotes": {
-        "5": {
-          "1": "Les Noirs gardent d5 avec c6 — le garde du corps slave.",
-          "3": "…c6 soutient d5 sans enfermer le fou de cases claires.",
-          "5": "…Nf6 développe et frappe e4.",
-          "7": "…dxc4 prend le pion et libère la position.",
-          "9": "…e6 ouvre le fou et prépare …c5.",
-          "11": "…c5 frappe d4 et prend de l'espace.",
-          "13": "…a6 prépare …b5.",
-          "15": "…b5 gagne de l'espace à l'aile dame et chasse le fou.",
-          "17": "…Bb7 développe et vise la grande diagonale."
-        }
+        "1": "e4 ! frappe d5 et ouvre la position pendant que le roi noir est encore au centre.",
+        "2": "e5 ! frappe le cavalier f6 et ouvre la diagonale a2–g8 pour ton fou."
       }
     },
     "beat-slav-2": {
       "title": "Pièges de la Slave : le fou en b3 et la perceuse e5",
       "intro": "Le truc favori du joueur de Slave est …b5–…c4, piégeant le fou en b3. Apprends à le voir venir, recule avec Bc2, puis transforme le même espace d'aile en cible avec e5.",
       "steps": [
-        "Le …b5 des Noirs n'est pas que de l'espace : il prépare …c4. Dès que ce pion arrive, ton fou en b3 n'a plus qu'une seule case sûre. Vois le piège avant qu'il ne se referme.",
-        "Joue la route sûre : …b5, …c4 et le calme Bc2. De mémoire.",
-        "Quel est le signe avant-coureur de l'arrivée de …c4 ?",
-        "Le dernier coup des Noirs …Nc6 a bloqué l'échec mais laissé une case sans garde. Punis-le.",
-        "Pourquoi les Noirs ne peuvent-ils pas simplement jouer …f6 pour chasser le cavalier ?",
-        "Maintenant joue toi-même la ligne du piège, en finissant par Ne5. De mémoire.",
-        "Deux pièges slaves, deux réponses : contre …b5–…c4, recule avec Bc2 et garde le fou ; contre un …Nc6 passif, plante le cavalier en e5. Ne défends jamais la Slave avec peur — toujours avec une case concrète."
+        "Le …b5 des Noirs n'est pas que de l'espace : il prépare …c4.",
+        "Le dernier coup des Noirs …Nc6 a bloqué l'échec mais.",
+        "Deux pièges slaves, deux réponses, contre …b5–…c4, recule avec Bc2 et garde le fou."
       ],
       "why": {
-        "2": "Le pion …b5 est le déclencheur. Une fois soutenu par …c5, le pion c peut avancer sans être pris, et le fou en b3 devient la cible. Bc2 sort du chemin du pion et garde le fou actif sur la diagonale b1–h7.",
-        "3": "Ne5 ! le cavalier est soutenu par d4 et ne peut pas être chassé par …f6 sans affaiblir le roi. Le pion e6 noir est cloué par le fou en b5, donc le cavalier en e5 est une épine permanente.",
-        "4": "Le pion e6 est cloué contre le roi par Bb5. …f6 ne retirerait pas le cavalier et laisserait e6 en prise. C'est la valeur pratique de l'échec : il crée une case que ton cavalier peut occuper pour le reste de la partie."
-      },
-      "options": {
-        "2": [
-          "Le pion b noir a avancé et le pion c5 est prêt à pousser",
-          "Les Noirs ont échangé les dames, donc les coups de pion ne coûtent plus de temps",
-          "Les Blancs ont roqué côté roi, donc l’aile dame reste sans défense"
-        ],
-        "4": [
-          "Parce que …f6 affaiblit e6 et que le cavalier en e5 ne peut pas être pris",
-          "Parce que …f6 est illégal tant que le fou est en b5 et donne échec",
-          "Parce que le pion f est nécessaire pour protéger g6 contre la dame"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "d4 prend le centre ; chaque décision slave concerne d5.",
-          "2": "c4 conteste d5 immédiatement.",
-          "4": "Nf3 développe et soutient les cases e5 et d4.",
-          "6": "e3 est la Slave lente : solide, peu théorique, et elle ouvre la route du fou vers c4.",
-          "8": "Bxc4 reprend avec le fou, en visant f7.",
-          "10": "O-O : roi en sécurité avant que le centre ne s'ouvre.",
-          "12": "Qe2 soutient e4 et connecte les tours.",
-          "14": "Rd1 place la tour sur la colonne d et soutient d4.",
-          "16": "Fb3 garde le fou sur la diagonale a2–g8 — mais maintenant …c4 peut le frapper.",
-          "18": "Bc2 ! recule avant que …c4 ne piège le fou en b3."
-        },
-        "5": {
-          "0": "d4 prend le centre ; chaque décision slave concerne d5.",
-          "2": "c4 conteste d5 immédiatement.",
-          "4": "Nf3 développe et soutient les cases e5 et d4.",
-          "6": "e3 est la Slave lente : solide, peu théorique, et elle ouvre la route du fou vers c4.",
-          "8": "Échange sur d5 pendant que le fou noir est en f5 ; la reprise ouvre la colonne c.",
-          "10": "Qb3 frappe b7 et d5 et force les Noirs à répondre.",
-          "12": "Qxb6 ! retire la dame active des Noirs et laisse des pions b doublés.",
-          "14": "Nc3 développe et vise d5 et e4.",
-          "16": "Bb5+ utilise le pion e6 : l'échec gagne du temps et cloue le cavalier c6.",
-          "18": "Ne5 ! le cavalier atterrit sur la case que le pion e6 ne peut pas couvrir."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Les Noirs gardent d5 avec c6 — le garde du corps slave.",
-          "3": "…c6 soutient d5 sans enfermer le fou de cases claires.",
-          "5": "…Nf6 développe et frappe e4.",
-          "7": "…dxc4 prend le pion et libère la position.",
-          "9": "…e6 ouvre le fou et prépare …c5.",
-          "11": "…c5 frappe d4 et prend de l'espace.",
-          "13": "…a6 prépare …b5.",
-          "15": "…b5 gagne de l'espace à l'aile dame et chasse le fou.",
-          "17": "…c4 chasse le fou et essaie de fixer l'aile dame."
-        },
-        "5": {
-          "1": "Les Noirs gardent d5 avec c6 — le garde du corps slave.",
-          "3": "…c6 soutient d5 sans enfermer le fou de cases claires.",
-          "5": "…Nf6 développe et frappe e4.",
-          "7": "…Bf5 sort le fou avant …e6.",
-          "9": "…cxd5 reprend et garde un pion en d5.",
-          "11": "…Qb6 défie la dame et vise b2.",
-          "13": "…axb6 reprend en s'éloignant du centre, laissant des pions b doublés.",
-          "15": "…e6 ouvre le fou et prépare …Nc6.",
-          "17": "…Nc6 a bloqué l'échec mais laissé e5 sans garde."
-        }
+        "1": "Ne5 ! le cavalier est soutenu par d4 et ne peut pas être chassé par …f6 sans affaiblir le roi."
       }
     }
   },

@@ -11,12 +11,10 @@ const VI_NF3 = "e4 e5 Nc3 Nf6 Nf3 Nc6 Bc4 Bb4 O-O O-O d3 d6"
 const VI_G3 = "e4 e5 Nc3 Nf6 g3 d5 exd5 Nxd5 Bg2 Nxc3 bxc3 Bc5"
 const START = after('')
 const VI_OFFER = after('e4 e5 Nc3 Nf6 f4')
-const VI_AFTER_QF3 = after('e4 e5 Nc3 Nf6 f4 d5 fxe5 Nxe4 Qf3')
 const VI_GAMBIT_POS = after(VI_GAMBIT)
 const VI_FD_START = after('e4 e5 Nc3 Nf6 Bc4')
 const VI_FD_QH5 = after('e4 e5 Nc3 Nf6 Bc4 Nxe4 Qh5')
 const VI_FD_POS = after(VI_FD)
-const VI_CALM = after(VI_NF3)
 const VI_GAMBIT_NOTES = {
   1: l("Take the centre and give White the e4 pawn that must be defended.", "Toma el centro y entrega a las blancas el peón de e4 que deben defender."),
   3: l("Attack e4 and invite the Vienna player to reveal f4 before you commit.", "Ataca e4 e invita al jugador de la Vienesa a revelar f4 antes de comprometerte."),
@@ -97,7 +95,7 @@ export const BEAT_VIENNA: Lesson[] = [
     {
       kind: 'concept',
       fen: VI_GAMBIT_POS,
-      text: l("This is the anti-gambit picture: your knight is secure on e4, your king is safe, and White still has to justify the loosening f4. Build the road yourself.", "Esta es la imagen anti-gambito: tu caballo está seguro en e4, tu rey está a salvo y las blancas todavía tienen que justificar el debilitamiento f4. Construye el camino tú mismo."),
+      text: l("This is the anti-gambit picture, your knight is secure on e4, your king is safe.", "Esta es la imagen anti-gambito, tu caballo está seguro en e4."),
       arrows: arrows('key','d7d5 f7f5'),
       marks: marks('key','e4 d5 f4'),
     },
@@ -109,7 +107,7 @@ export const BEAT_VIENNA: Lesson[] = [
       line: VI_GAMBIT,
       notes: VI_GAMBIT_NOTES,
       theirNotes: VI_GAMBIT_THEIR,
-      text: l("Play the main answer to the Vienna Gambit, guided one move at a time.", "Juega la respuesta principal al Gambito de Viena, guiado movimiento a movimiento."),
+      text: l("Play the main answer to the Vienna Gambit.", "Juega la respuesta principal al Gambito de Viena."),
     },
     {
       kind: 'walk',
@@ -121,20 +119,7 @@ export const BEAT_VIENNA: Lesson[] = [
       theirNotes: VI_GAMBIT_THEIR,
       text: l("Repeat the Vienna Gambit antidote from memory.", "Repite de memoria el antídoto contra el Gambito de Viena."),
     },
-    {
-      kind: 'quiz',
-      fen: VI_OFFER,
-      options: [
-        l("It challenges the centre before White can kick the knight with e5", "Desafía el centro antes de que las blancas puedan expulsar el caballo con e5"),
-        l("It wins the f4 pawn immediately, since White can no longer defend it", "Gana el peón de f4 de inmediato, porque las blancas ya no pueden defenderlo"),
-        l("It prevents White from ever developing the queen to f3 or h5", "Impide que las blancas desarrollen nunca la dama a f3 o h5")
-      ],
-      answer: 0,
-      text: l("Why is ...d5 the key answer to the Vienna Gambit?", "¿Por qué es ...d5 la respuesta clave al Gambito de Viena?"),
-      why: l("The gambit wants ...exf4, when e5 kicks your knight and White builds a broad centre. ...d5 counterattacks at once, so the knight later lands on e4 with purpose.", "El gambito busca ...exf4, cuando e5 expulsa tu caballo y las blancas construyen un centro amplio. ...d5 contraataca de inmediato, así que el caballo llega después a e4 con sentido."),
-      arrows: arrows('key','d7d5'),
-      marks: marks('weak','f4'),
-    },
+    
     {
       kind: 'walk',
       fen: START,
@@ -163,7 +148,7 @@ export const BEAT_VIENNA: Lesson[] = [
       line: VI_NF3,
       notes: VI_NF3_NOTES,
       theirNotes: VI_NF3_THEIR,
-      text: l("White plays the calm Vienna. From memory, pin the important knight and finish development.", "Las blancas juegan la Viena tranquila. De memoria, fija el caballo importante y termina el desarrollo."),
+      text: l("White plays the calm Vienna.", "Las blancas juegan la Viena tranquila."),
     },
     {
       kind: 'walk',
@@ -173,12 +158,12 @@ export const BEAT_VIENNA: Lesson[] = [
       line: VI_G3,
       notes: VI_G3_NOTES,
       theirNotes: VI_G3_THEIR,
-      text: l("White fianchettoes. From memory, strike the centre before the bishop becomes strong.", "Las blancas hacen fianchetto. De memoria, golpea el centro antes de que el alfil se vuelva fuerte."),
+      text: l("White fianchettoes. From memory, strike the centre before the bishop.", "Las blancas hacen fianchetto."),
     },
     {
       kind: 'concept',
       fen: VI_FD_POS,
-      text: l("You now own four Vienna answers. The rule is simple: meet f4 with ...d5, meet Bc4 with a tactical capture, and meet slow play with active development.", "Ahora dominas cuatro respuestas a la Viena. La regla es simple: responde a f4 con ...d5, responde a Bc4 con una captura táctica y responde al juego lento con desarrollo activo."),
+      text: l("You now own four Vienna answers.", "Ahora dominas cuatro respuestas a la Viena."),
       arrows: arrows('key','f6e4 d7d5'),
       marks: marks('key','e4 f2'),
     },
@@ -196,29 +181,16 @@ export const BEAT_VIENNA: Lesson[] = [
     {
       kind: 'concept',
       fen: VI_GAMBIT_POS,
-      text: l("The gambit position is a receipt. White opened the f-file and built d4-e5, but the king is looser and the queen spent a move on f3. Your pieces are natural and safe.", "La posición del gambito es un recibo. Las blancas abrieron la columna f y construyeron d4-e5, pero el rey está más expuesto y la dama gastó un movimiento en f3. Tus piezas son naturales y seguras."),
+      text: l("The gambit position is a receipt.", "La posición del gambito es un recibo."),
       arrows: arrows('key','e8g8 f7f5'),
       marks: marks('weak','f4 e5'),
     },
-    {
-      kind: 'quiz',
-      fen: VI_OFFER,
-      options: [
-        l("White kicks the knight with e5 and gains the centre with tempo", "Las blancas expulsan el caballo con e5 y ganan el centro con tempo"),
-        l("The f-pawn is defended by the queen, so it cannot really be won", "El peón f está defendido por la dama, así que en realidad no se puede ganar"),
-        l("Black loses the right to castle at once and the king gets stuck", "Las negras pierden de inmediato el derecho a enrocar y el rey queda atascado")
-      ],
-      answer: 0,
-      text: l("Why is grabbing the f4 pawn usually wrong for Black?", "¿Por qué capturar el peón de f4 suele ser un error para las negras?"),
-      why: l("After ...exf4 White plays e5 and the knight has no forward square. The gambit pawn costs White little because Black pays with time, central control, and king safety.", "Tras ...exf4 las blancas juegan e5 y el caballo no tiene casilla hacia delante. El peón de gambito le cuesta poco a las blancas porque las negras pagan con tiempo, control del centro y seguridad del rey."),
-      arrows: arrows('threat','e4e5 f6g8'),
-      marks: marks('weak','f4'),
-    },
+    
     {
       kind: 'puzzle',
       fen: VI_OFFER,
       moves: uci(VI_OFFER, 'd5'),
-      text: l("White has just pushed f4. Choose the move that takes away the gambit's point.", "Las blancas acaban de jugar f4. Elige el movimiento que le quita la razón de ser al gambito."),
+      text: l("Choose the move that takes away the gambit's point.", "Elige el movimiento que quita sentido al gambito."),
       why: l("...d5! counterattacks before e5 can kick the knight. The centre becomes a fight Black welcomes, not a trap Black accepts.", "¡...d5! contraataca antes de que e5 pueda expulsar el caballo. El centro se convierte en una lucha que las negras reciben con gusto, no en una trampa que aceptan."),
       arrows: arrows('key','d7d5'),
       marks: marks('key','d5'),
@@ -226,7 +198,7 @@ export const BEAT_VIENNA: Lesson[] = [
     {
       kind: 'concept',
       fen: VI_FD_START,
-      text: l("Bc4 looks like a normal developing move, but Nc3 blocks the c-pawn and f2 is tender. ...Nxe4 tests whether White understands the Frankenstein-Dracula tactics.", "Bc4 parece un movimiento normal de desarrollo, pero Nc3 bloquea el peón c y f2 está tierno. ...Nxe4 comprueba si las blancas entienden las tácticas Frankenstein-Dracula."),
+      text: l("Bc4 looks like a normal developing move.", "Bc4 parece un movimiento normal de desarrollo."),
       arrows: arrows('key','f6e4'),
       marks: marks('weak','f2 c4'),
     },
@@ -234,25 +206,16 @@ export const BEAT_VIENNA: Lesson[] = [
       kind: 'puzzle',
       fen: VI_FD_START,
       moves: uci(VI_FD_START, 'Nxe4 Nxe4 d5'),
-      text: l("Use the loose move order. Take the central pawn, then fork your way back.", "Aprovecha el orden de movimientos flojo. Toma el peón central y luego vuelve con la horquilla."),
+      text: l("Take the central pawn, then fork your way back.", "Toma el peón central y luego vuelve con la horquilla."),
       why: l("...Nxe4! works because ...d5 forks bishop and knight after White recaptures. Black temporarily invests a piece and gets it back with central control.", "¡...Nxe4! funciona porque ...d5 hace una horquilla a alfil y caballo después de que las blancas recapturen. Las negras invierten temporalmente una pieza y la recuperan con control del centro."),
       arrows: arrows('key','f6e4 d7d5'),
       marks: marks('key','e4 d5'),
     },
-    {
-      kind: 'walk',
-      fen: START,
-      side: 'b',
-      mode: 'recall',
-      line: VI_GAMBIT,
-      notes: VI_GAMBIT_NOTES,
-      theirNotes: VI_GAMBIT_THEIR,
-      text: l("Rebuild the gambit antidote from memory, ending with the knight secure and the king castled.", "Reconstruye de memoria el antídoto del gambito, terminando con el caballo seguro y el rey enrocado."),
-    },
+    
     {
       kind: 'concept',
-      fen: VI_AFTER_QF3,
-      text: l("Qf3 is fast but costly. The queen blocks the king knight, so White often needs awkward Nge2 development. Black can reinforce e4 instead of running away.", "Qf3 es rápido pero costoso. La dama bloquea el caballo de rey, así que las blancas a menudo necesitan un desarrollo incómodo con Nge2. Las negras pueden reforzar e4 en lugar de huir."),
+      fen: after("Nxe4 Nxe4 d5 Bd3 dxe4 Bxe4", VI_FD_START),
+      text: l("Qf3 is fast but costly.", "Qf3 es rápido pero costoso."),
       arrows: arrows('key','f7f5'),
       marks: marks('weak','f3 e4'),
     },
@@ -270,56 +233,25 @@ export const BEAT_VIENNA: Lesson[] = [
     {
       kind: 'concept',
       fen: VI_OFFER,
-      text: l("The first Vienna trap is acceptance. The f-pawn looks free, but e5 is waiting and your knight goes backwards. Countering with ...d5 removes the trap before it starts.", "La primera trampa de la Viena es la aceptación. El peón f parece libre, pero e5 está esperando y tu caballo retrocede. Contrarrestar con ...d5 elimina la trampa antes de que empiece."),
+      text: l("The first Vienna trap is acceptance.", "La primera trampa de la Viena es la aceptación."),
       arrows: arrows('threat','e5f4 e4e5'),
       marks: marks('weak','f4'),
     },
-    {
-      kind: 'walk',
-      fen: START,
-      side: 'b',
-      mode: 'recall',
-      line: VI_GAMBIT,
-      notes: VI_GAMBIT_NOTES,
-      theirNotes: VI_GAMBIT_THEIR,
-      text: l("Walk the safe Vienna Gambit road from memory and notice every pawn bait.", "Recorre de memoria el camino seguro del Gambito Viena y fíjate en cada cebo de peón."),
-    },
-    {
-      kind: 'quiz',
-      fen: VI_OFFER,
-      options: [
-        l("White is using a pawn kick as bait before developing the king knight", "Las blancas usan una patada de peón como cebo antes de desarrollar el caballo de rey"),
-        l("White has already trapped the black queen, so Black must react now", "Las blancas ya han atrapado a la dama negra, así que las negras deben reaccionar ya"),
-        l("The f4 pawn can never be defended again, so it is free to take", "El peón de f4 ya nunca podrá defenderse, así que se puede tomar gratis")
-      ],
-      answer: 0,
-      text: l("What is the warning sign when White plays f4 this early?", "¿Cuál es la señal de advertencia cuando las blancas juegan f4 tan pronto?"),
-      why: l("Early f4 is a tactical offer, not a free pawn. The point is e5 with tempo and a broad centre. Recognize the bait and answer in the centre instead.", "Un f4 temprano es una oferta táctica, no un peón gratis. La clave es e5 con tempo y un centro amplio. Reconoce el cebo y responde en el centro."),
-      arrows: arrows('threat','f4e5 e4e5'),
-      marks: marks('key','d5'),
-    },
+    
+    
     {
       kind: 'concept',
       fen: VI_FD_QH5,
-      text: l("The Frankenstein-Dracula trap begins with Qh5. White attacks e5 and eyes f7, hoping you panic. The calm retreat ...Nd6 attacks the bishop and keeps everything covered.", "La trampa Frankenstein-Dracula comienza con Qh5. Las blancas atacan e5 y apuntan a f7, esperando que entres en pánico. La retirada tranquila ...Nd6 ataca el alfil y mantiene todo cubierto."),
+      text: l("The Frankenstein-Dracula trap begins with Qh5. White attacks e5 and eyes f7, hoping you panic.", "La trampa Frankenstein-Dracula comienza con Qh5."),
       arrows: arrows('threat','h5e5 h5e4'),
       marks: marks('key','d6'),
     },
-    {
-      kind: 'walk',
-      fen: START,
-      side: 'b',
-      mode: 'recall',
-      line: VI_FD,
-      notes: VI_FD_NOTES,
-      theirNotes: VI_FD_THEIR,
-      text: l("Repeat the Frankenstein-Dracula safe road from memory.", "Repite de memoria el camino seguro del Frankenstein-Dracula."),
-    },
+    
     {
       kind: 'puzzle',
       fen: VI_FD_QH5,
       moves: uci(VI_FD_QH5, 'Nd6'),
-      text: l("White's queen has jumped out. Find the calm knight retreat that defuses the trap.", "La dama blanca ha salido. Encuentra la retirada tranquila del caballo que desactiva la trampa."),
+      text: l("Find the calm knight retreat that defuses the trap.", "Encuentra la retirada tranquila del caballo que desactiva la trampa."),
       why: l("...Nd6! retreats with gain of time. It attacks the c4 bishop, covers f7, and leaves White's queen exposed.", "...Nd6! retrocede ganando tiempo. Ataca el alfil de c4, cubre f7 y deja expuesta a la dama blanca."),
       arrows: arrows('key','e4d6'),
       marks: marks('key','d6'),
@@ -328,15 +260,15 @@ export const BEAT_VIENNA: Lesson[] = [
       kind: 'puzzle',
       fen: VI_FD_START,
       moves: uci(VI_FD_START, 'Nxe4 Nxe4 d5'),
-      text: l("White has copied the Italian shape without the right support. Punish the loose move order.", "Las blancas han copiado la estructura italiana sin el apoyo adecuado. Castiga el orden de jugadas flojo."),
+      text: l("Punish the loose move order.", "Castiga el orden de jugadas flojo."),
       why: l("...Nxe4! is the counter-trap. If White recaptures, ...d5 forks the pieces and Black wins the central argument.", "...Nxe4! es la contramedida. Si las blancas recapturan, ...d5 bifurca las piezas y las negras ganan el debate central."),
       arrows: arrows('key','f6e4 d7d5'),
       marks: marks('key','d5'),
     },
     {
       kind: 'concept',
-      fen: VI_CALM,
-      text: l("The Vienna is dangerous only when you accept its framing. Counter the gambit in the centre, answer queen jumps calmly, and use slow lines to pin or exchange White's key defenders.", "La Viena solo es peligrosa cuando aceptas su planteamiento. Contrarresta el gambito en el centro, responde con calma a los saltos de dama y usa líneas lentas para fijar o cambiar a los defensores clave de las blancas."),
+      fen: after("Nxe4 Nxe4 d5 Bd3 dxe4 Bxe4", VI_FD_START),
+      text: l("The Vienna is dangerous only when you accept its framing.", "La Viena solo es peligrosa cuando aceptas su planteamiento."),
       arrows: arrows('plan','d7d5 f6e4'),
       marks: marks('key','d5 e4 c3'),
     },

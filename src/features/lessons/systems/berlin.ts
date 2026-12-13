@@ -23,22 +23,12 @@ const WALL_NC3_LAST = lastMoveOf(WALL_NC3_LINE)
 const RD1_CHECK_LINE = `${BERLIN_ENDGAME_LINE} Rd1+`
 const RD1_CHECK = after(RD1_CHECK_LINE)
 const RD1_CHECK_LAST = lastMoveOf(RD1_CHECK_LINE)
-const RD1_BRANCH_LINE = `${BERLIN_ENDGAME_LINE} Rd1+ Ke8`
-const RD1_BRANCH = after(RD1_BRANCH_LINE)
-const RD1_BRANCH_LAST = lastMoveOf(RD1_BRANCH_LINE)
-const H3_BRANCH_LINE = `${BERLIN_ENDGAME_LINE} h3 Be7`
-const H3_BRANCH = after(H3_BRANCH_LINE)
-const H3_BRANCH_LAST = lastMoveOf(H3_BRANCH_LINE)
 const H3_NC3_LINE = `${BERLIN_ENDGAME_LINE} h3 Be7 Nc3`
 const H3_NC3 = after(H3_NC3_LINE)
 const H3_NC3_LAST = lastMoveOf(H3_NC3_LINE)
 const C5_BREAK_LINE = `${BERLIN_ENDGAME_LINE} h3 Be7 Nc3 h5 Rd1+ Ke8 g3 b6 a4 Bb7 a5 Rd8 axb6 Rxd1+ Nxd1 axb6 Nc3`
 const C5_BREAK = after(C5_BREAK_LINE)
 const C5_BREAK_LAST = lastMoveOf(C5_BREAK_LINE)
-const FIVE_D4 = after('e4 e5 Nf3 Nc6 Bb5 Nf6 O-O Nxe4 d4')
-const FIVE_D4_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bb5 Nf6 O-O Nxe4 d4')
-const OPEN_BF6_QUIZ = after('e4 e5 Nf3 Nc6 Bb5 Nf6 O-O Nxe4 Re1 Nd6 Nxe5 Be7 Bf1 Nxe5 Rxe5 O-O d4')
-const OPEN_BF6_QUIZ_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bb5 Nf6 O-O Nxe4 Re1 Nd6 Nxe5 Be7 Bf1 Nxe5 Rxe5 O-O d4')
 const DXE5_TRAP = after('e4 e5 Nf3 Nc6 Bb5 Nf6 O-O Nxe4 d4 Nd6 dxe5 Nxb5 a4 d6 Re1')
 const DXE5_TRAP_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bb5 Nf6 O-O Nxe4 d4 Nd6 dxe5 Nxb5 a4 d6 Re1')
 const QE2_START = after('e4 e5 Nf3 Nc6 Bb5 Nf6 O-O Nxe4 Qe2')
@@ -58,7 +48,7 @@ const BERLIN_WALL_NOTES = {
   3: l('Develop and defend e5. The knight also gives White the Ruy Lopez target on c6.', 'Desarrolla y defiende e5. El caballo también ofrece a las blancas el objetivo español de c6.'),
   5: l('Counterattack e4 at once. This is the Berlin: you question White’s centre instead of spending a move on …a6.', 'Contraataca e4 de inmediato. Esta es la Berlín: cuestionas el centro blanco en vez de gastar un tiempo en …a6.'),
   7: l('Take the pawn. White has castled, so the e-file pin is manageable and the centre must prove itself.', 'Toma el peón. Las blancas ya enrocaron, así que la clavada de la columna e es manejable y el centro debe demostrarse.'),
-  9: l('Retreat to d6 with tempo on the bishop. Do not capture on d4 and pin your own knight against the king.', 'Retrocede a d6 atacando al alfil. No captures en d4 clavando tu propio caballo contra el rey.'),
+  9: l("Retreat to d6 with tempo on the bishop.", "Retrocede a d6 atacando al alfil. No captures en d4 clavando tu propio caballo contra el rey."),
   11: l('Recapture toward the centre. You accept doubled c-pawns and keep the bishop pair as long-term compensation.', 'Recaptura hacia el centro. Aceptas los peones doblados de c y conservas la pareja de alfiles como compensación.'),
   13: l('Centralise the knight on f5. It controls key squares and keeps White’s e5 pawn under observation.', 'Centraliza el caballo en f5. Controla casillas clave y vigila el peón blanco de e5.'),
   15: l('Recapture with the king. Losing castling is safe here because the queens have just left the board.', 'Recaptura con el rey. Perder el enroque es seguro aquí porque las damas acaban de abandonar el tablero.'),
@@ -142,67 +132,27 @@ const BERLIN_SETUP: Lesson = {
       kind: 'concept',
       fen: WALL_NC3,
           before: WALL_NC3_LAST,
-      text: l(
-        'This is the Berlin Wall endgame: no queens, doubled c-pawns, a king that cannot castle — and the bishop pair plus very few targets. White has the healthier majority; Black has the pieces. Now build it yourself.',
-        'Este es el final del Muro de Berlín: sin damas, peones c doblados y un rey que no puede enrocar, pero con pareja de alfiles y muy pocos objetivos. Las blancas tienen la mayoría más sana; las negras tienen las piezas. Ahora constrúyelo tú.',
-      ),
+      text: l("This is the Berlin Wall endgame, no queens, doubled c-pawns, a king that cannot castle.", "Este es el final del Muro de Berlín, sin damas."),
       arrows: [...arrows('plan', 'h7h5 c6c5'), ...arrows('route', 'd8c8 c8d7')],
       marks: [marks('key', 'e5')[0], marks('weak', 'c6')[0]],
     },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'guided', line: BERLIN_WALL, notes: BERLIN_WALL_NOTES, theirNotes: BERLIN_WALL_THEIR_NOTES, text: l('Play the Berlin Wall against the main 5.d4 line — follow the arrows and the reasons.', 'Juega el Muro de Berlín contra la línea principal 5.d4: sigue las flechas y las razones.') },
+          before: START_LAST, side: 'b', mode: 'guided', line: BERLIN_WALL, notes: BERLIN_WALL_NOTES, theirNotes: BERLIN_WALL_THEIR_NOTES, text: l("Play the Berlin Wall against the main 5.d4 line.", "Juega el Muro de Berlín contra la línea principal 5.d4.") },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'recall', line: BERLIN_WALL, notes: BERLIN_WALL_NOTES, theirNotes: BERLIN_WALL_THEIR_NOTES, text: l('Now from memory. Same counterattack, same queenless endgame, no arrows.', 'Ahora de memoria. Mismo contraataque, mismo final sin damas, sin flechas.') },
-    {
-      kind: 'quiz',
-      fen: FIVE_D4,
-          before: FIVE_D4_LAST,
-      text: l('White has just played 5.d4. Why is …Nd6 the Berlin move?', 'Las blancas acaban de jugar 5.d4. ¿Por qué …Cd6 es la jugada berlinesa?'),
-      options: [
-        l('It saves the knight with tempo on the bishop and avoids the e-file pin', 'Salva el caballo atacando al alfil y evita la clavada de la columna e'),
-        l('It prepares to castle queenside before the centre opens', 'Prepara el enroque largo antes de que se abra el centro'),
-        l('It wins the d4 pawn because White cannot defend it again', 'Gana el peón d4 porque las blancas no pueden defenderlo otra vez'),
-      ],
-      answer: 0,
-      why: l(
-        '…Nd6! attacks Bb5 while stepping out of danger. Capturing on d4 instead allows Re1 with a nasty pin: the knight is tied to the king and White wins the central battle.',
-        '¡…Cd6! ataca Ab5 mientras sale del peligro. Capturar en d4 permite Te1 con una clavada desagradable: el caballo queda atado al rey y las blancas ganan la batalla central.',
-      ),
-      arrows: [...arrows('route', 'e4d6'), ...arrows('threat', 'd6b5')],
-      marks: [marks('key', 'd6')[0], marks('weak', 'e4')[0]],
-    },
-    {
-      kind: 'quiz',
-      fen: OPEN_BF6_QUIZ,
-          before: OPEN_BF6_QUIZ_LAST,
-      text: l('White has just claimed the centre with d4 in the Open Berlin. Why does …Bf6 fit the position?', 'Las blancas acaban de reclamar el centro con d4 en la Berlín Abierta. ¿Por qué encaja …Af6 en la posición?'),
-      options: [
-        l('It attacks the exposed rook while completing Black’s harmonious development', 'Ataca la torre expuesta mientras completa el desarrollo armonioso de las negras'),
-        l('It wins the d4 pawn immediately because White has no way to defend it', 'Gana el peón d4 de inmediato porque las blancas no tienen forma de defenderlo'),
-        l('It prepares to hide the bishop on g7 and give up the centre', 'Prepara esconder el alfil en g7 y abandonar el centro'),
-      ],
-      answer: 0,
-      why: l(
-        'The rook on e5 is active but loose. …Bf6! questions it at once, so White must spend a tempo moving it while Black has already castled and developed every kingside piece.',
-        'La torre de e5 está activa pero floja. ¡…Af6! la interroga de inmediato, así que las blancas deben gastar un tiempo en moverla mientras las negras ya enrocaron y desarrollaron todas las piezas del flanco de rey.',
-      ),
-      arrows: [...arrows('key', 'e7f6'), ...arrows('threat', 'f6e5')],
-      marks: [marks('weak', 'e5')[0], marks('key', 'f6')[0]],
-    },
+          before: START_LAST, side: 'b', mode: 'recall', line: BERLIN_WALL, notes: BERLIN_WALL_NOTES, theirNotes: BERLIN_WALL_THEIR_NOTES, text: l("Now from memory. Same counterattack, same queenless endgame, no arrows.", "Ahora de memoria. Mismo contraataque, mismo final sin damas, sin.") },
+    
+    
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'guided', line: OPEN_BERLIN, notes: OPEN_BERLIN_NOTES, theirNotes: OPEN_BERLIN_THEIR_NOTES, text: l('White chooses 5.Re1 to avoid the endgame. Follow the arrows into the Open Berlin tabiya.', 'Las blancas eligen 5.Te1 para evitar el final. Sigue las flechas hasta el tabiya de la Berlín Abierta.') },
+          before: START_LAST, side: 'b', mode: 'guided', line: OPEN_BERLIN, notes: OPEN_BERLIN_NOTES, theirNotes: OPEN_BERLIN_THEIR_NOTES, text: l("White chooses 5.Re1 to avoid the endgame.", "Las blancas eligen 5.Te1 para evitar el final.") },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'recall', line: OPEN_BERLIN, notes: OPEN_BERLIN_NOTES, theirNotes: OPEN_BERLIN_THEIR_NOTES, text: l('The Open Berlin from memory: retreat, block the file, exchange, castle, hit the rook.', 'La Berlín Abierta de memoria: retira, bloquea la columna, cambia, enroca y golpea la torre.') },
+          before: START_LAST, side: 'b', mode: 'recall', line: OPEN_BERLIN, notes: OPEN_BERLIN_NOTES, theirNotes: OPEN_BERLIN_THEIR_NOTES, text: l("The Open Berlin from memory, retreat, block the file, exchange.", "La Berlín Abierta de memoria, retira, bloquea la columna, cambia.") },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'recall', line: IMMEDIATE_D4, notes: IMMEDIATE_D4_NOTES, theirNotes: IMMEDIATE_D4_THEIR_NOTES, text: l('White plays 4.d4 immediately. From memory: take with the knight, hit the bishop with …c6, then rebuild the centre.', 'Las blancas juegan 4.d4 de inmediato. De memoria: captura con el caballo, golpea al alfil con …c6 y reconstruye el centro.') },
+          before: START_LAST, side: 'b', mode: 'recall', line: IMMEDIATE_D4, notes: IMMEDIATE_D4_NOTES, theirNotes: IMMEDIATE_D4_THEIR_NOTES, text: l("White plays 4.d4 immediately.", "Las blancas juegan 4.d4 de inmediato.") },
     {
       kind: 'concept',
       fen: after(OPEN_BERLIN),
           before: lastMoveOf(OPEN_BERLIN),
-      text: l(
-        'You have built the Berlin three ways. Against 5.d4 you enter the Wall; against 5.Re1 you develop and castle before hitting the rook; against 4.d4 the tactical …Nxd4 and …c6 sequence keeps White honest.',
-        'Construiste la Berlín de tres maneras. Contra 5.d4 entras en el Muro; contra 5.Te1 desarrollas y enrocas antes de golpear la torre; contra 4.d4 la secuencia táctica …Cxd4 y …c6 mantiene honestas a las blancas.',
-      ),
+      text: l("Three ways, one Wall: answer e4, accept the endgame.", "Tres caminos, un Muro: responde a e4, acepta el final."),
       arrows: [...arrows('key', 'f6d4'), ...arrows('route', 'f8e7 e7f6')],
       marks: [marks('key', 'e4')[0], marks('key', 'f6')[0]],
     },
@@ -227,82 +177,29 @@ export const BERLIN: Lesson[] = [
         kind: 'concept',
         fen: WALL_ENDGAME,
           before: WALL_ENDGAME_LAST,
-        text: l(
-          'White’s trumps are visible: the e5 wedge, the healthy kingside majority and your uncastled king. Black’s trumps are quieter but real: two bishops, no pawn weakness White can attack at once, and c6 controlling b5 and d5.',
-          'Los triunfos blancos son visibles: la cuña e5, la mayoría sana de rey y tu rey sin enrocar. Los triunfos negros son más discretos pero reales: dos alfiles, ninguna debilidad atacable de inmediato y c6 controlando b5 y d5.',
-        ),
+        text: l("White’s trumps are visible: the e5 wedge, the healthy kingside majority and your uncastled king.", "Los triunfos blancos son visibles, la cuña e5."),
         arrows: [...arrows('key', 'c6d5 c6b5'), ...arrows('plan', 'h7h5')],
         marks: [marks('key', 'c6')[0], marks('weak', 'e5')[0]],
       },
-      {
-        kind: 'quiz',
-        fen: WALL_ENDGAME,
-          before: WALL_ENDGAME_LAST,
-        text: l('Why is this endgame holdable despite the doubled c-pawns and lost castling rights?', '¿Por qué se puede sostener este final pese a los peones doblados y a la pérdida del enroque?'),
-        options: [
-          l('The bishop pair and lack of immediate targets compensate the structural damage', 'La pareja de alfiles y la ausencia de objetivos inmediatos compensan el daño estructural'),
-          l('Black is already winning because White has no queenside majority', 'Las negras ya ganan porque las blancas no tienen mayoría en el flanco de dama'),
-          l('The king on d8 is safe because kings can never be active in endgames', 'El rey de d8 está seguro porque los reyes nunca pueden activarse en los finales'),
-        ],
-        answer: 0,
-        why: l(
-          'The damage is real, but static. White cannot attack both c-pawns at once, while the bishops cover long diagonals and the black king is close to the centre. Hold first; later the structure can even become a weapon.',
-          'El daño es real pero estático. Las blancas no pueden atacar ambos peones c a la vez, mientras los alfiles cubren grandes diagonales y el rey negro está cerca del centro. Sostén primero; luego la estructura incluso puede ser arma.',
-        ),
-        arrows: [...arrows('route', 'c8d7 f8e7'), ...arrows('key', 'd8e8')],
-        marks: marks('key', 'c6 d7 e7'),
-      },
-      {
-        kind: 'concept',
-        fen: WALL_NC3,
-          before: WALL_NC3_LAST,
-        text: l(
-          'The 9.Nc3 Bd7 branch is a development lesson. …Bd7 is not passive: it clears c8 for the king or the bishop, protects c6 indirectly, and keeps both bishops flexible before committing them.',
-          'La rama 9.Cc3 Ad7 es una lección de desarrollo. …Ad7 no es pasivo: libera c8 para el rey o el alfil, protege indirectamente c6 y mantiene flexibles a ambos alfiles antes de comprometerlos.',
-        ),
-        arrows: [...arrows('route', 'd8c8 c8b8'), ...arrows('key', 'd7c6')],
-        marks: [marks('key', 'd7')[0], marks('key', 'c8')[0]],
-      },
-      {
-        kind: 'concept',
-        fen: RD1_BRANCH,
-          before: RD1_BRANCH_LAST,
-        text: l(
-          'After 9.Rd1+ the king chooses e8. It looks exposed, but there are no queens and the e-file is not yet decisive. From e8 the king can later reach d7, while the f8 bishop and h8 rook become easier to coordinate.',
-          'Tras 9.Td1+ el rey elige e8. Parece expuesto, pero no hay damas y la columna e aún no decide. Desde e8 el rey puede llegar luego a d7, mientras el alfil f8 y la torre h8 se coordinan con más facilidad.',
-        ),
-        arrows: [...arrows('key', 'd8e8'), ...arrows('route', 'f8e7 h8d8')],
-        marks: marks('key', 'e8'),
-      },
+      
+      
+      
       {
         kind: 'puzzle',
         fen: RD1_CHECK,
           before: RD1_CHECK_LAST,
-        text: l('White has just checked with Rd1. Choose the calm king move.', 'Las blancas acaban de dar jaque con Td1. Elige la jugada tranquila de rey.'),
+        text: l("Choose the calm king move.", "Elige la jugada tranquila de rey."),
         moves: uci(RD1_CHECK, 'Ke8'),
-        why: l(
-          '…Ke8! is the point of the branch: the king sidesteps without conceding the centre. Panic moves or passive defence only help White connect the rook pressure with Nc3 and Bf4.',
-          '¡…Re8! es la clave de la rama: el rey se aparta sin conceder el centro. Las jugadas de pánico o la defensa pasiva solo ayudan a las blancas a conectar la presión de torre con Cc3 y Af4.',
-        ),
+        why: l("…Ke8! is the point of the branch: the king sidesteps without conceding the centre. Panic moves or passive defence only help White connect the rook pressure with Nc3 and Bf4.", "¡…Re8! es la clave de la rama: el rey se aparta sin conceder el centro."),
         arrows: arrows('key', 'd8e8'),
         marks: marks('key', 'e8'),
       },
-      {
-        kind: 'concept',
-        fen: H3_BRANCH,
-          before: H3_BRANCH_LAST,
-        text: l(
-          'The 9.h3 Be7 branch prepares a different fight. White wants g4 or a slow kingside squeeze; Black first finishes development with …Be7, then restrains the majority before it starts rolling.',
-          'La rama 9.h3 Ae7 prepara otra lucha. Las blancas quieren g4 o una presión lenta en el flanco de rey; las negras primero completan el desarrollo con …Ae7 y luego frenan la mayoría antes de que ruede.',
-        ),
-        arrows: [...arrows('route', 'f8e7'), ...arrows('threat', 'g2g4')],
-        marks: [marks('key', 'e7')[0], marks('weak', 'g4')[0]],
-      },
+      
       {
         kind: 'puzzle',
         fen: H3_NC3,
           before: H3_NC3_LAST,
-        text: l('White is ready to expand with g4. Restrain the kingside majority now.', 'Las blancas están listas para expandirse con g4. Frena ahora la mayoría de flanco de rey.'),
+        text: l("Restrain the kingside majority now.", "Frena ahora la mayoría de flanco de rey."),
         moves: uci(H3_NC3, 'h5'),
         why: l(
           '…h5! is a structural move, not a weakening reflex. It makes g4 harder, fixes dark-square control and gives Black time to coordinate the bishops before the pawn storm exists.',
@@ -315,10 +212,7 @@ export const BERLIN: Lesson[] = [
         kind: 'concept',
         fen: C5_BREAK,
           before: C5_BREAK_LAST,
-        text: l(
-          'The doubled c-pawns are not dead wood. Once the position is stable, the front pawn can advance with …c5, challenging White’s centre, freeing c6 and turning the “weakness” into a breaker of space.',
-          'Los peones doblados de c no son madera muerta. Cuando la posición se estabiliza, el peón delantero puede avanzar con …c5, desafiando el centro blanco, liberando c6 y convirtiendo la “debilidad” en una ruptura de espacio.',
-        ),
+        text: l("The doubled c-pawns are not dead wood.", "Los peones doblados de c no son madera muerta."),
         arrows: [...arrows('plan', 'c6c5'), ...arrows('key', 'b7d5')],
         marks: [marks('key', 'c6')[0], marks('key', 'd5')[0]],
       },
@@ -326,11 +220,18 @@ export const BERLIN: Lesson[] = [
         kind: 'puzzle',
         fen: C5_BREAK,
           before: C5_BREAK_LAST,
-        text: l('The position is stable and White has no immediate tactic. Use the hidden break in the doubled pawns.', 'La posición es estable y las blancas no tienen táctica inmediata. Usa la ruptura oculta de los peones doblados.'),
+        text: l("Use the hidden break in the doubled pawns.", "Usa la ruptura oculta de los peones doblados."),
         moves: uci(C5_BREAK, 'c5'),
-        why: l(
-          '…c5! is why the c6 pawn matters. It attacks the centre from a square that also guarded d5 and b5; if White ignores it, Black gains space and the bishops wake up.',
-          '¡…c5! es la razón de ser del peón c6. Ataca el centro desde una casilla que también vigilaba d5 y b5; si las blancas lo ignoran, las negras ganan espacio y los alfiles despiertan.',
+        why: l("…c5! is why the c6 pawn matters.", "¡…c5! es la razón de ser del peón c6."),
+        arrows: [...arrows('plan', 'c6c5'), ...arrows('key', 'b7e4')],
+        marks: [marks('key', 'c5')[0], marks('weak', 'e5')[0]],
+      },
+      {
+        kind: 'concept',
+        fen: after("c5 Ng5 Bc6 Ra7", C5_BREAK),
+        text: l(
+          "…c5! is why the c6 pawn matters.",
+          "¡…c5! es la razón de ser del peón c6.",
         ),
         arrows: [...arrows('plan', 'c6c5'), ...arrows('key', 'b7e4')],
         marks: [marks('key', 'c5')[0], marks('weak', 'e5')[0]],
@@ -353,11 +254,8 @@ export const BERLIN: Lesson[] = [
         kind: 'concept',
         fen: DXE5_TRAP,
           before: DXE5_TRAP_LAST,
-        text: l(
-          'After 6.dxe5 Nxb5 7.a4 d6 8.Re1? White thinks the e-file and e5 pawn are assets. In fact both knights are ready: one jumps to d4, and if it is captured, the other lands on e5.',
-          'Tras 6.dxe5 Cxb5 7.a4 d6 8.Te1? las blancas creen que la columna e y el peón e5 son ventajas. En realidad ambos caballos están listos: uno salta a d4 y, si lo capturan, el otro aterriza en e5.',
-        ),
-        arrows: [...arrows('route', 'b5d4 c6e5'), ...arrows('threat', 'd4f3')],
+        text: l("After 6.dxe5 Nxb5 7.a4 d6 8.Re1? White thinks the e-file and e5 pawn are assets.", "Tras 6.dxe5 Cxb5 7.a4 d6 8.Te1?"),
+        arrows: [...arrows('route', 'b5d4 d6e5'), ...arrows('threat', 'd4f3')],
         marks: [marks('weak', 'e5')[0], marks('key', 'd4')[0]],
       },
       {
@@ -365,22 +263,16 @@ export const BERLIN: Lesson[] = [
         fen: DXE5_TRAP,
           before: DXE5_TRAP_LAST,
         text: l('Exploit the premature Re1. Win the e5 pawn cleanly.', 'Explota el Te1 prematuro. Gana limpiamente el peón e5.'),
-        moves: uci(DXE5_TRAP, 'Nbd4 Nxd4 Nxe5'),
-        why: l(
-          '…Nbd4! attacks the knight on f3. If White exchanges, …Nxe5 removes the advanced pawn with the other knight. Black is not just regaining material — the centre disappears and the pieces become active.',
-          '¡…Cbd4! ataca al caballo de f3. Si las blancas cambian, …Cxe5 elimina el peón avanzado con el otro caballo. Las negras no solo recuperan material: el centro desaparece y las piezas se activan.',
-        ),
-        arrows: [...arrows('key', 'b5d4'), ...arrows('threat', 'd4f3 c6e5')],
+        moves: uci(DXE5_TRAP, 'Nbd4 Nxd4 dxe5'),
+        why: l("…Nbd4! attacks the knight on f3. If White exchanges, …dxe5 removes the advanced pawn with the d-pawn.", "¡…Cbd4! ataca al caballo de f3. Si las blancas cambian, …dxe5 elimina el peón avanzado con el peón de d."),
+        arrows: [...arrows('key', 'b5d4'), ...arrows('threat', 'd4f3 d6e5')],
         marks: [marks('weak', 'e5')[0], marks('key', 'd4')[0]],
       },
       {
         kind: 'concept',
         fen: QE2_START,
           before: QE2_START_LAST,
-        text: l(
-          'White’s 5.Qe2 attacks the knight while defending e4. The Berlin answer is counterintuitive: do not defend passively — retreat with …Ng5!? and invite White to grab e5.',
-          'La jugada 5.De2 ataca al caballo mientras defiende e4. La respuesta berlinesa es contraintuitiva: no defiendas pasivamente; retrocede con …Cg5!? e invita a las blancas a tomar e5.',
-        ),
+        text: l("White’s 5.Qe2 attacks the knight while defending e4.", "La jugada 5.De2 ataca al caballo mientras defiende e4."),
         arrows: [...arrows('route', 'e4g5 c6d4'), ...arrows('threat', 'f3e5')],
         marks: [marks('key', 'g5')[0], marks('key', 'e5')[0]],
       },
@@ -388,12 +280,9 @@ export const BERLIN: Lesson[] = [
         kind: 'puzzle',
         fen: QE2_START,
           before: QE2_START_LAST,
-        text: l('Use the Berlin counterattack. Retreat the knight, then hit White’s queen after Nxe5.', 'Usa el contraataque berlinés. Retira el caballo y luego golpea a la dama blanca tras Cxe5.'),
+        text: l("Retreat the knight, then hit White’s queen after Nxe5.", "Usa el contraataque berlinés."),
         moves: uci(QE2_START, 'Ng5 Nxe5 Nd4'),
-        why: l(
-          '…Ng5!? keeps the piece active. After Nxe5, …Nd4! attacks the queen and forces White to spend another tempo; Black regains the pawn with development and central influence.',
-          '¡…Cg5!? mantiene activa la pieza. Tras Cxe5, ¡…Cd4! ataca a la dama y obliga a las blancas a gastar otro tiempo; las negras recuperan el peón con desarrollo e influencia central.',
-        ),
+        why: l("…Ng5!? keeps the piece active. After Nxe5, …Nd4! attacks the queen and forces White to spend another tempo; Black regains the pawn with development and central influence.", "¡…Cg5!? mantiene activa la pieza. Tras Cxe5, ¡…Cd4!"),
         arrows: [...arrows('route', 'e4g5'), ...arrows('key', 'c6d4')],
         marks: [marks('key', 'd4')[0], marks('weak', 'e2')[0]],
       },
@@ -401,12 +290,9 @@ export const BERLIN: Lesson[] = [
         kind: 'puzzle',
         fen: NC2_TRAP,
           before: NC2_TRAP_LAST,
-        text: l('White tried to kick the d4 knight with c3. Find the square that ignores the threat and invades the camp.', 'Las blancas intentaron expulsar al caballo de d4 con c3. Encuentra la casilla que ignora la amenaza e invade el campo enemigo.'),
+        text: l("Find the invading square that ignores the threat.", "Encuentra la casilla invasora que ignora la amenaza."),
         moves: uci(NC2_TRAP, 'Nc2'),
-        why: l(
-          '…Nc2! is the tactical point. The knight cannot be chased by the pawn it has just jumped past, attacks the a1 rook, and leaves White’s queen and bishop badly coordinated. Activity matters more than retreating.',
-          '¡…Cc2! es la clave táctica. El peón que acaba de saltar ya no puede expulsar al caballo, que ataca la torre a1 y deja mal coordinadas a dama y alfil blancos. La actividad importa más que retirarse.',
-        ),
+        why: l("…Nc2! is the tactical point. The knight cannot be chased by the pawn it has just jumped past, attacks the a1 rook, and leaves White’s queen and bishop badly coordinated.", "¡…Cc2! es la clave táctica."),
         arrows: [...arrows('key', 'd4c2'), ...arrows('threat', 'c2a1')],
         marks: [marks('weak', 'a1')[0], marks('key', 'c2')[0]],
       },
@@ -414,10 +300,7 @@ export const BERLIN: Lesson[] = [
         kind: 'concept',
         fen: ROOK_TRAP,
           before: ROOK_TRAP_LAST,
-        text: l(
-          'White’s rook reached a7 in the Wall endgame, but activity is not the same as safety. Black’s king can step toward the queenside while the bishop on b7 controls the a8 square.',
-          'La torre blanca llegó a a7 en el final del Muro, pero actividad no es lo mismo que seguridad. El rey negro puede acercarse al flanco de dama mientras el alfil de b7 controla la casilla a8.',
-        ),
+        text: l("White’s rook reached a7 in the Wall endgame.", "La torre blanca llegó a a7 en el final del Muro."),
         arrows: [...arrows('route', 'e8d7'), ...arrows('key', 'b7a8')],
         marks: [marks('weak', 'a7')[0], marks('key', 'a8')[0]],
       },
@@ -425,13 +308,20 @@ export const BERLIN: Lesson[] = [
         kind: 'puzzle',
         fen: ROOK_TRAP,
           before: ROOK_TRAP_LAST,
-        text: l('Corner the a7 rook. Bring the king closer, then challenge the rook along the a-file.', 'Arrincona la torre de a7. Acerca el rey y luego desafía a la torre por la columna a.'),
-        moves: uci(ROOK_TRAP, 'Kd7 Nc3 Ra8'),
-        why: l(
-          '…Kd7! first improves the king and covers the seventh rank. After a neutral move such as Nc3, …Ra8! uses the bishop’s protection of a8: White’s rook must exchange itself or remain cornered on the edge.',
-          '¡…Rd7! primero mejora al rey y cubre la séptima fila. Tras una jugada neutra como Cc3, ¡…Ta8! usa la protección del alfil sobre a8: la torre blanca debe cambiarse o quedarse arrinconada en el borde.',
+        text: l("Corner the a7 rook.", "Arrincona la torre de a7."),
+        moves: uci(ROOK_TRAP, 'Kd7 Nc3 Kc8'),
+        why: l("…Kd7! first improves the king and covers the seventh rank. After a neutral move such as Nc3, …Kc8 seals the corner.", "¡…Rd7! primero mejora al rey y cubre la séptima fila. Tras una jugada neutra como Cc3, ¡…Rc8! sella la esquina."),
+        arrows: [...arrows('route', 'e8d7 d7c8'), ...arrows('key', 'b7a8')],
+        marks: [marks('weak', 'a7')[0], marks('key', 'a8')[0]],
+      },
+      {
+        kind: 'concept',
+        fen: after("Kd7 Nc3 Kc8 Ra4 c5 Rf4", ROOK_TRAP),
+        text: l(
+          "…Kd7! first improves the king and covers the seventh rank.",
+          "¡…Rd7! primero mejora al rey y cubre la séptima fila.",
         ),
-        arrows: [...arrows('route', 'e8d7 h8a8'), ...arrows('key', 'b7a8')],
+        arrows: [...arrows('route', 'e8d7 d7c8'), ...arrows('key', 'b7a8')],
         marks: [marks('weak', 'a7')[0], marks('key', 'a8')[0]],
       },
     ],

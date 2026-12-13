@@ -35,23 +35,16 @@ const B1_LAST = lastMoveOf(B1_LINE)
 const B2 = after(B2_LINE)
 const B2_LAST = lastMoveOf(B2_LINE)
 const NF3_QUIZ_LINE = 'e4 d5 exd5 Qxd5 Nf3'
-const NC3_QUIZ_LINE =
-  'e4 d5 exd5 Qxd5 Nf3 Bg4 Be2 Nc6 d4 O-O-O Be3 e5 c4 Qa5+ Bd2 Bb4 d5 Bxf3 Bxf3 Nd4 Nc3'
 const T1_PREFIX_LINE =
   'e4 d5 exd5 Qxd5 Nf3 Bg4 Be2 Nc6 d4 O-O-O Be3 e5 c4 Qa5+ Bd2 Bb4'
 const T1_PREFIX = after(T1_PREFIX_LINE)
 const T1_PREFIX_LAST = lastMoveOf(T1_PREFIX_LINE)
-const T2_LINE =
-  'e4 d5 exd5 Nf6 Nf3 Nxd5 d4 Bf5 Bd3 Bxd3 Qxd3 e6 O-O Nc6 c4 Nb6 Nc3 Be7 Bf4 g5 Bg3'
 const T2_PREFIX_LINE =
   'e4 d5 exd5 Nf6 Nf3 Nxd5 d4 Bf5 Bd3 Bxd3 Qxd3 e6 O-O Nc6 c4 Nb6 Nc3 Be7 Bf4 g5'
-const T2 = after(T2_LINE)
-const T2_LAST = lastMoveOf(T2_LINE)
 const T2_PREFIX = after(T2_PREFIX_LINE)
 const T2_PREFIX_LAST = lastMoveOf(T2_PREFIX_LINE)
 const T3_LINE = 'e4 d5 exd5 Nf6 Nf3 Nxd5 d4 Bg4 c4 Nb6 c5 Nd5 Qb3 b6 Ne5'
 const T3_PREFIX_LINE = 'e4 d5 exd5 Nf6 Nf3 Nxd5 d4 Bg4 c4 Nb6 c5 Nd5 Qb3 b6'
-const T3 = after(T3_LINE)
 const T3_LAST = lastMoveOf(T3_LINE)
 const T3_PREFIX = after(T3_PREFIX_LINE)
 const T3_PREFIX_LAST = lastMoveOf(T3_PREFIX_LINE)
@@ -59,7 +52,7 @@ const T3_PREFIX_LAST = lastMoveOf(T3_PREFIX_LINE)
 const MAIN_NOTES = {
   0: l('You claim the centre and invite 1...d5.', 'Reclamas el centro e invitas 1...d5.'),
   2: l('You trade on d5 and keep the structure simple, with no pawn centre to defend.', 'Cambias en d5 y mantienes la estructura simple, sin centro de peones que defender.'),
-  4: l('You develop quietly with Nf3!?, Greet’s low-maintenance choice instead of Nc3. Your knight eyes e5 and d4 and can still reach c3 later.', 'Desarrollas en silencio con Cf3!?, la elección sencilla de Greet en vez de Cc3. Tu caballo mira e5 y d4 y aún puede llegar a c3 después.'),
+  4: l("You develop quietly with Nf3!?, Greet’s low-maintenance choice instead of Nc3.", "Desarrollas en silencio con Cf3!?, la elección sencilla de Greet en vez de Cc3."),
   6: l('You develop Be2 toward castling and guard f3 in case …Bg4 comes.', 'Desarrollas Ae2 hacia el enroque y proteges f3 por si llega …Ag4.'),
   8: l('You build d4 now that the d-file is ready; d4 prepares Be3 and a later d5 wedge.', 'Construyes d4 ahora que la columna d está lista; d4 prepara Ae3 y una cuña d5 después.'),
   10: l('You develop Be3 and invite …e5, planning to meet the break with d5 and gain space.', 'Desarrollas Ae3 e invitas …e5, planeando responder a la ruptura con d5 y ganar espacio.'),
@@ -148,25 +141,6 @@ const B3_THEIR = {
   5: l('…e5?! is the early sortie; you punish it with Nc3!, hitting the queen.', '…e5?! es la salida temprana; la castigas con Cc3!, golpeando a la dama.'),
   7: l('…Qe6 retreats; your Bb5+ check follows at once.', '…De6 se retira; tu jaque Ab5+ sigue de inmediato.'),
 }
-const T3_NOTES = {
-  0: MAIN_NOTES[0],
-  2: MAIN_NOTES[2],
-  4: B1_NOTES[4],
-  6: B1_NOTES[6],
-  8: B1_NOTES[8],
-  10: B1_NOTES[12],
-  12: l('You play Qb3, eyeing b7 and f7 and preparing Ne5 ideas against …Bg4.', 'Juegas Db3, mirando b7 y f7 y preparando Ce5 contra …Ag4.'),
-  14: l('You punish …b6?? with Ne5! — your knight attacks Bg4 and threatens Qb5.', 'Castigas …b6?? con Ce5!: tu caballo ataca Ag4 y amenaza Db5.'),
-}
-const T3_THEIR = {
-  1: MAIN_THEIR[1],
-  3: B1_THEIR[3],
-  5: B1_THEIR[5],
-  7: MAIN_THEIR[5],
-  9: B1_THEIR[9],
-  11: B1_THEIR[13],
-  13: l('…b6?? weakens a6 and c6 and drops the Ne5 punishment on you; Greet calls it losing a piece by force.', '…b6?? debilita a6 y c6 y te deja caer el castigo Ce5; Greet lo llama perder una pieza por fuerza.'),
-}
 
 const BEAT_SCANDINAVIAN_SETUP: Lesson = {
   id: 'beat-scandinavian-setup',
@@ -184,10 +158,7 @@ const BEAT_SCANDINAVIAN_SETUP: Lesson = {
       kind: 'concept',
       fen: MAIN,
       before: MAIN_LAST,
-      text: l(
-        'This is your model position: you have the d5 wedge, castled short, and Nc3 is in. Next you expand with a3 and b4 on the queenside. Now build it move by move.',
-        'Esta es tu posición modelo: tienes la cuña d5, enrocaste corto y Cc3 ya está en juego. Después te expandes con a3 y b4 por la dama. Ahora constrúyela jugada a jugada.',
-      ),
+      text: l("This is your model position, you have the d5 wedge, castled short.", "Esta es tu posición modelo, tienes la cuña d5."),
       arrows: [...arrows('plan', 'a2a3 b2b4'), ...arrows('key', 'd5d6')],
       marks: [...marks('key', 'd5'), ...marks('key', 'c3')],
     },
@@ -195,43 +166,20 @@ const BEAT_SCANDINAVIAN_SETUP: Lesson = {
       kind: 'concept',
       fen: after(NF3_QUIZ_LINE),
       before: lastMoveOf(NF3_QUIZ_LINE),
-      text: l(
-        'Why Nf3 and not Nc3? With Nc3 your knight challenges the queen at once and play turns sharp (deviation …Qa5 lines); with Nf3 you develop quietly, eyes e5 and d4, keep the c3 square for later, and make Black spend time proving …Bg4 ideas. Greet calls 3.Nf3 a low-maintenance option against the sharp 3.Nc3 main lines.',
-        '¿Por qué Cf3 y no Cc3? Con Cc3 tu caballo desafía a la dama de inmediato y el juego se vuelve agudo (las líneas …Da5); con Cf3 desarrollas en silencio, miras e5 y d4, guardas c3 para después y obligas a las negras a gastar tiempo probando las ideas …Ag4. Greet llama a 3.Cf3 una opción sencilla frente a las líneas agudas de 3.Cc3.',
-      ),
+      text: l("Nf3 develops quietly — eyes e5 and d4, no sharp duel.", "Cf3 desarrolla tranquilo: mira e5 y d4, sin duelo agudo."),
       arrows: [...arrows('plan', 'g1f3'), ...arrows('route', 'b1c3')],
       marks: marks('key', 'f3'),
     },
-    { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'guided', line: MAIN_LINE, notes: MAIN_NOTES, theirNotes: MAIN_THEIR, text: l('Play the long-castling main line. Follow the reasons: Be3 invites …e5, Bd2 blocks the check, d5 wedges, Nc3 expands.', 'Juega la línea principal con enroque largo. Sigue las razones: Ae3 invita …e5, Ad2 bloquea el jaque, d5 fija la cuña y Cc3 expande.') },
-    { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: MAIN_LINE, notes: MAIN_NOTES, theirNotes: MAIN_THEIR, text: l('Now from memory. Same quiet poison, same d5 wedge.', 'Ahora de memoria. El mismo veneno tranquilo, la misma cuña d5.') },
-    {
-      kind: 'quiz',
-      fen: after(NC3_QUIZ_LINE),
-      before: lastMoveOf(NC3_QUIZ_LINE),
-      text: l('You have just played 11.Nc3. What is your plan?', 'Acabas de jugar 11.Cc3. ¿Cuál es tu plan?'),
-      options: [
-        l('a3 followed by b4, expanding on the queenside once you are ready', 'a3 seguido de b4, expandiéndote por la dama cuando estés listo'),
-        l('h4–h5 at once, racing a pawn storm against the long-castled king', 'h4–h5 de inmediato, corriendo una avalancha contra el rey enroque largo'),
-        l('Grab the centre pawn with a knight excursion before …Qc5 settles', 'Agarra el peón central con una excursión de caballo antes de que …Dc5 se asiente'),
-      ],
-      answer: 0,
-      why: l(
-        'Nc3 first, then a3 and b4: your most promising set-up. Rushing a3 before Nc3 lets …Bxd2+ and …f5 counterplay arrive on time (Greet, Game 3), so develop the knight first and expand after.',
-        'Primero Cc3 y luego a3 y b4: tu estructura más prometedora. Apresurar a3 antes de Cc3 deja llegar a tiempo el contrajuego …Axd2+ y …f5 (Greet, partida 3), así que desarrolla el caballo primero y expándete después.',
-      ),
-      arrows: [...arrows('plan', 'a2a3 b2b4'), ...arrows('route', 'b1c3')],
-      marks: marks('key', 'c3'),
-    },
-    { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'guided', line: B3_LINE, notes: B3_NOTES, theirNotes: B3_THEIR, text: l('If your opponent tries the early sortie 3...e5?!, punish it: Nc3! hits the queen before she retreats.', 'Si tu rival prueba la salida temprana 3...e5?!, castígala: Cc3! golpea a la dama antes de que se retire.') },
+    { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'guided', line: MAIN_LINE, notes: MAIN_NOTES, theirNotes: MAIN_THEIR, text: l("Play the long-castling main line.", "Juega la línea principal con enroque largo.") },
+    { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: MAIN_LINE, notes: MAIN_NOTES, theirNotes: MAIN_THEIR, text: l("Now from memory. Same quiet poison, same d5 wedge.", "Ahora de memoria. El mismo veneno tranquilo, la misma cuña.") },
+    
+    { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'guided', line: B3_LINE, notes: B3_NOTES, theirNotes: B3_THEIR, text: l("If your opponent tries the early sortie 3...e5?!, punish it.", "Si tu rival prueba la salida temprana 3...e5?!, castígala: Cc3!") },
     { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: B3_LINE, notes: B3_NOTES, theirNotes: B3_THEIR, text: l('The early …e5?! sortie from memory: Nc3!, then Bb5+.', 'La salida temprana …e5?!, de memoria: Cc3! y luego Ab5+.') },
     {
       kind: 'concept',
       fen: MAIN,
       before: MAIN_LAST,
-      text: l(
-        'Your route map in one line: exd5, Nf3, Be2 and d4, long castling for your opponent, Be3 inviting …e5, c4 and Bd2, the d5 wedge, then Nc3 and queenside expansion. Quiet first, space second.',
-        'Tu mapa de ruta en una línea: exd5, Cf3, Ae2 y d4, enroque largo de tu rival, Ae3 invitando …e5, c4 y Ad2, la cuña d5 y luego Cc3 con expansión de dama. Primero lo tranquilo, después el espacio.',
-      ),
+      text: l("Your route map in one line, exd5, Nf3, Be2 and d4.", "Tu mapa de ruta en una línea, exd5, Cf3, Ae2 y d4."),
       marks: [...marks('key', 'd5'), ...marks('key', 'f3')],
     },
   ],
@@ -255,58 +203,32 @@ export const BEAT_SCANDINAVIAN: Lesson[] = [
         kind: 'concept',
         fen: MAIN,
         before: MAIN_LAST,
-        text: l(
-          'Your wedge is already in: pawn on d5, cramping Nc6 and claiming the centre. Play a3 and b4 next; against …Qa6 (the most popular retreat) the same queenside expansion works, only slower.',
-          'Tu cuña ya está puesta: peón en d5, estorbando a Cc6 y dominando el centro. Juega a3 y b4 después; contra …Da6 (la retirada más popular) la misma expansión de dama funciona, solo que más lenta.',
-        ),
+        text: l("Your wedge is already in: pawn on d5, cramping Nc6 and claiming the centre.", "Tu cuña ya está puesta: peón en d5, estorbando a Cc6 y dominando el centro."),
         arrows: [...arrows('plan', 'a2a3 b2b4'), ...arrows('key', 'd5d6')],
         marks: [...marks('key', 'd5'), ...marks('weak', 'c5')],
       },
-      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: MAIN_LINE, notes: MAIN_NOTES, theirNotes: MAIN_THEIR, text: l('Rebuild the main line from move one, ending on the Nc3 queenside set-up.', 'Reconstruye la línea principal desde la primera jugada, terminando en la estructura Cc3 de dama.') },
+      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: MAIN_LINE, notes: MAIN_NOTES, theirNotes: MAIN_THEIR, text: l("Rebuild the main line from move one.", "Reconstruye la línea principal desde la primera jugada.") },
       {
         kind: 'concept',
         fen: B1,
         before: B1_LAST,
-        text: l(
-          'Against 2...Nf6 your space game is c4, c5 and Bc4: chase the knight before completing development, wedge with c5, then develop Bc4 to the active square instead of Be2. Both kings castle short and you own the territory.',
-          'Contra 2...Cf6 tu juego de espacio es c4, c5 y Ac4: persigue al caballo antes de completar el desarrollo, fija la cuña c5 y desarrolla Ac4 a la casilla activa en vez de Ae2. Ambos reyes enrocan corto y el territorio es tuyo.',
-        ),
+        text: l("Against 2...Nf6 your space game is c4, c5 and Bc4.", "Contra 2...Cf6 tu juego de espacio es c4, c5 y Ac4."),
         arrows: [...arrows('plan', 'c4c5'), ...arrows('route', 'f1c4')],
         marks: [...marks('key', 'c5'), ...marks('key', 'c4')],
       },
-      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'guided', line: B1_LINE, notes: B1_NOTES, theirNotes: B1_THEIR, text: l('Play the 2...Nf6 branch: c4! chases the knight, c5! wedges, Bc4 develops actively.', 'Juega la rama 2...Cf6: c4! persigue al caballo, c5! fija la cuña y Ac4 desarrolla activamente.') },
+      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'guided', line: B1_LINE, notes: B1_NOTES, theirNotes: B1_THEIR, text: l("Play the 2...Nf6 branch: c4! chases the knight, c5!", "Juega la rama 2...Cf6: c4! persigue al caballo, c5!") },
       { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: B1_LINE, notes: B1_NOTES, theirNotes: B1_THEIR, text: l('The 2...Nf6 branch from memory: c4, c5, Bc4.', 'La rama 2...Cf6 de memoria: c4, c5, Ac4.') },
       {
         kind: 'concept',
         fen: B2,
         before: B2_LAST,
-        text: l(
-          'Against short castling your typical scheme is complete: Be2, O-O, c4, Nc3, Be3, Qd2. Next comes Rfd1 (rook to d1, e1 kept) and a3, pressing on …c6 while …Nd5 shuffling equalises nothing.',
-          'Contra el enroque corto tu esquema típico está completo: Ae2, O-O, c4, Cc3, Ae3, Dd2. Después viene Tfd1 (torre a d1, e1 guardada) y a3, presionando …c6 mientras …Cd5 no iguala nada.',
-        ),
+        text: l("Against short castling your typical scheme is complete: Be2, O-O, c4, Nc3, Be3, Qd2.", "Contra el enroque corto tu esquema típico está completo: Ae2, O-O, c4, Cc3, Ae3, Dd2."),
         arrows: [...arrows('plan', 'f1d1 a2a3'), ...arrows('key', 'e3d5')],
         marks: [...marks('key', 'e3'), ...marks('weak', 'c6')],
       },
-      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'guided', line: B2_LINE, notes: B2_NOTES, theirNotes: B2_THEIR, text: l('Play the short-castling scheme: Be2, O-O, c4, Nc3, Bce3, Qd2.', 'Juega el esquema de enroque corto: Ae2, O-O, c4, Cc3, Ace3, Dd2.') },
-      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: B2_LINE, notes: B2_NOTES, theirNotes: B2_THEIR, text: l('The short-castling scheme from memory: Be3 and Qd2 in, Rfd1 next.', 'El esquema de enroque corto de memoria: Ae3 y Dd2 dentro, Tfd1 después.') },
-      {
-        kind: 'quiz',
-        fen: T1_PREFIX,
-        before: T1_PREFIX_LAST,
-        text: l('Your opponent has just played …e5. How do you meet the break?', 'Tu rival acaba de jugar …e5. ¿Cómo respondes a la ruptura?'),
-        options: [
-          l('d5 — wedge the centre and gain space', 'd5: fija la cuña en el centro y gana espacio'),
-          l('Nxe5 — grab the pawn before it walks away', 'Cxe5: agarra el peón antes de que escape'),
-          l('Nxc6 — trade the knight and settle for calm', 'Cxc6: cambia el caballo y busca calma'),
-      ],
-        answer: 0,
-        why: l(
-          'd5 every time. The wedge takes space and cramps Nc6, and your c4 pawn supports it. Nxe5?? is the blunder you will study in the traps lesson: …Bxe2, Nxc6, …Re8+! wins you by force.',
-          'd5 siempre. La cuña gana espacio y estorba a Cc6, y tu peón c4 la apoya. Cxe5?? es el error que estudiarás en las trampas: …Axe2, Cxc6, …Te8+! te gana por fuerza.',
-        ),
-        arrows: [...arrows('plan', 'd4d5'), ...arrows('threat', 'f3e5')],
-        marks: [...marks('key', 'd5'), ...marks('weak', 'e5')],
-      },
+      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'guided', line: B2_LINE, notes: B2_NOTES, theirNotes: B2_THEIR, text: l("Play the short-castling scheme: Be2, O-O, c4, Nc3, Bce3, Qd2.", "Juega el esquema de enroque corto, Ae2, O-O, c4, Cc3.") },
+      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: B2_LINE, notes: B2_NOTES, theirNotes: B2_THEIR, text: l("The short-castling scheme from memory, Be3 and Qd2 in.", "El esquema de enroque corto de memoria.") },
+      
     ],
   },
   {
@@ -325,10 +247,7 @@ export const BEAT_SCANDINAVIAN: Lesson[] = [
         kind: 'concept',
         fen: T1_PREFIX,
         before: T1_PREFIX_LAST,
-        text: l(
-          'Meet …e5 with d5, never with a grab. Your wedge cramps Nc6 and keeps the centre yours; your own greed is the trap to avoid here.',
-          'Responde a …e5 con d5, nunca agarrando. Tu cuña estorba a Cc6 y mantiene el centro tuyo; tu propia codicia es la trampa a evitar aquí.',
-        ),
+        text: l("Meet …e5 with d5, never with a grab.", "Responde a …e5 con d5, nunca agarrando."),
         arrows: [...arrows('plan', 'd4d5'), ...arrows('threat', 'f3e5')],
         marks: [...marks('key', 'd5'), ...marks('weak', 'e5')],
       },
@@ -336,109 +255,43 @@ export const BEAT_SCANDINAVIAN: Lesson[] = [
         kind: 'puzzle',
         fen: T1_PREFIX,
         before: T1_PREFIX_LAST,
-        text: l('Black has just played …Bb4. Find the move that wedges the centre — and dodge the grab.', 'Las negras acaban de jugar …Ab4. Encuentra la jugada que fija la cuña en el centro, y evita agarrar.'),
+        text: l("Wedge the centre and dodge the grab.", "Clava el centro y esquiva la captura."),
         moves: uci(T1_PREFIX, 'd5'),
-        why: l(
-          'd5! gains space and cramps Nc6. The tempting 9.Nxe5?? loses by force to …Bxe2, 10.Nxc6 …Re8+! (the rook from d8, after …O-O-O): Greet’s fatal-loss line. Your wedge first, always.',
-          '¡d5! gana espacio y estorba a Cc6. La tentadora 9.Cxe5?? pierde por fuerza ante …Axe2, 10.Cxc6 …Te8+! (la torre de d8, tras …O-O-O): la línea de pérdida fatal de Greet. Primero tu cuña, siempre.',
-        ),
+        why: l("d5! gains space and cramps Nc6. The tempting 9.Nxe5?? loses by force to …Bxe2, 10.Nxc6 …Re8+! (the rook from d8, after …O-O-O): Greet’s fatal-loss line. Your wedge first, always.", "¡d5! gana espacio y estorba a Cc6. La tentadora 9.Cxe5?? pierde por fuerza ante …Axe2, 10.Cxc6 …Te8+! (la torre de d8, tras …O-O-O): la línea de pérdida fatal de Greet."),
         arrows: [...arrows('plan', 'd4d5'), ...arrows('threat', 'e8e5')],
         marks: marks('key', 'd5'),
       },
-      {
-        kind: 'concept',
-        fen: T2,
-        before: T2_LAST,
-        text: l(
-          'Your bishop has slipped to g3 and the …g5 pawn is already overextended. Topalov’s point: …g4 meets Ne5!, and grabbing the d4 pawn with …Qxd4 allows c5! with a powerful initiative for the pawn.',
-          'Tu alfil se escapó a g3 y el peón …g5 ya está sobreextendido. La idea de Topalov: …g4 recibe Ce5! y agarrar el peón d4 con …Dxd4 permite c5! con una iniciativa potente por el peón.',
-        ),
-        arrows: [...arrows('plan', 'f3e5'), ...arrows('threat', 'g5g4')],
-        marks: [...marks('key', 'g3'), ...marks('weak', 'g5')],
-      },
-      {
-        kind: 'quiz',
-        fen: T2_PREFIX,
-        before: T2_PREFIX_LAST,
-        text: l('Black has just overextended with …g5?. How do you punish it?', 'Las negras acaban de sobreextender con …g5?. ¿Cómo lo castigas?'),
-        options: [
-          l('Bg3! — slip away and sacrifice a pawn for the initiative', '¡Ag3!: escápate y sacrifica un peón por la iniciativa'),
-          l('Bxc7 — grab the pawn before the bishop is trapped', 'Axc7: agarra el peón antes de que el alfil quede atrapado'),
-          l('Bd2 — retreat and keep everything solid', 'Ad2: retrocede y mantén todo sólido'),
-        ],
-        answer: 0,
-        why: l(
-          'Bg3! is Topalov’s judgement (Game 12): …g4 12.Ne5! and after …Qxd4, 13.c5!? throws another pawn into the fire with a huge initiative. Bxc7?? loses the bishop to …Qxc7.',
-          '¡Ag3! es el juicio de Topalov (partida 12): …g4 12.Ce5! y tras …Dxd4, 13.c5!? echa otro peón al fuego con una iniciativa enorme. Axc7?? pierde el alfil ante …Dxc7.',
-        ),
-        arrows: arrows('plan', 'f4g3'),
-        marks: marks('key', 'g3'),
-      },
+      
+      
       {
         kind: 'puzzle',
         fen: T2_PREFIX,
         before: T2_PREFIX_LAST,
-        text: l('Black has just played …g5. Find the bishop move that punishes the overextension.', 'Las negras acaban de jugar …g5. Encuentra la jugada de alfil que castiga la sobreextensión.'),
+        text: l("Find the bishop move that punishes the overextension.", "Encuentra la jugada de alfil que castiga la sobreextensión."),
         moves: uci(T2_PREFIX, 'Bg3'),
-        why: l(
-          'Bg3! slips out and offers a pawn for a powerful initiative: …g4 12.Ne5! frees your pieces, and …Qxd4 meets 13.c5!? (Greet’s main-game line, Topalov–Kamsky 2006). …g5? was too ambitious — your bishop was never trapped.',
-          '¡Ag3! se escapa y ofrece un peón por una iniciativa potente: …g4 12.Ce5! libera tus piezas y …Dxd4 recibe 13.c5!? (la línea principal de Greet, Topalov–Kamsky 2006). …g5? fue demasiado ambicioso: tu alfil nunca estuvo atrapado.',
-        ),
+        why: l("Bg3! slips out and offers a pawn for a powerful initiative: …g4 12.Ne5! frees your pieces, and …Qxd4 meets 13.c5!? (Greet’s main-game line, Topalov–Kamsky 2006). …g5?", "¡Ag3! se escapa y ofrece un peón por una iniciativa potente: …g4 12.Ce5! libera tus piezas y …Dxd4 recibe 13.c5!? (la línea principal de Greet, Topalov–Kamsky 2006). …g5?"),
         arrows: arrows('plan', 'f4g3'),
         marks: marks('key', 'g3'),
       },
-      {
-        kind: 'concept',
-        fen: T3,
-        before: T3_LAST,
-        text: l(
-          'Your knight has landed on e5, attacking Bg4 and threatening Qb5. The …b6 pawn weakened a6 and c6 for nothing — …Ne5! wins a piece by force in Greet’s Game 11.',
-          'Tu caballo aterrizó en e5, atacando Ag4 y amenazando Db5. El peón …b6 debilitó a6 y c6 para nada: ¡Ce5! gana una pieza por fuerza en la partida 11 de Greet.',
-        ),
-        arrows: [...arrows('plan', 'f3e5'), ...arrows('threat', 'e5g4 b3b5')],
-        marks: [...marks('key', 'e5'), ...marks('weak', 'g4')],
-      },
-      {
-        kind: 'quiz',
-        fen: T3_PREFIX,
-        before: T3_PREFIX_LAST,
-        text: l('Black has just weakened the queenside with …b6??. Which piece punishes it?', 'Las negras acaban de debilitar la dama con …b6??. ¿Qué pieza lo castiga?'),
-        options: [
-          l('Ne5 (knight) — attacks Bg4 and threatens Qb5', 'Ce5 (caballo): ataca Ag4 y amenaza Db5'),
-          l('Qe5 (queen) — centralises with the same idea', 'De5 (dama): centraliza con la misma idea'),
-          l('Qxb6 — grab the weak pawn at once', 'Dxb6: agarra el peón débil de inmediato'),
-        ],
-        answer: 0,
-        why: l(
-          'Ne5! from the knight — your queen on b3 cannot reach e5 (your c4 pawn blocks the diagonal). The knight hits Bg4 and threatens Qb5, and because …b6 loosened a6/c6, Black loses a piece by force.',
-          '¡Ce5! con el caballo: tu dama de b3 no puede llegar a e5 (tu peón c4 bloquea la diagonal). El caballo golpea Ag4 y amenaza Db5, y como …b6 aflojó a6/c6, las negras pierden una pieza por fuerza.',
-        ),
-        arrows: [...arrows('plan', 'f3e5'), ...arrows('threat', 'e5g4')],
-        marks: marks('key', 'e5'),
-      },
+      
+      
       {
         kind: 'puzzle',
         fen: T3_PREFIX,
         before: T3_PREFIX_LAST,
-        text: l('Black has just played …b6. Find the knight move that wins a piece by force.', 'Las negras acaban de jugar …b6. Encuentra la jugada de caballo que gana una pieza por fuerza.'),
+        text: l("Find the knight move that wins a piece by force.", "Encuentra la jugada de caballo que gana pieza."),
         moves: uci(T3_PREFIX, 'Ne5'),
-        why: l(
-          'Ne5! attacks Bg4 and threatens Qb5 against the loosened queenside. Retreating the bishop drops material; ignoring the threat loses it with the queen raid. …b6?? was the mistake — your knight collects.',
-          '¡Ce5! ataca Ag4 y amenaza Db5 contra el flanco de dama aflojado. Retirar el alfil pierde material; ignorar la amenaza lo pierde con la incursión de dama. …b6?? fue el error: tu caballo cobra.',
-        ),
+        why: l("Ne5! attacks Bg4 and threatens Qb5 against the loosened queenside. Retreating the bishop drops material; ignoring the threat loses it with the queen raid. …b6??", "¡Ce5! ataca Ag4 y amenaza Db5 contra el flanco de dama aflojado. Retirar el alfil pierde material; ignorar la amenaza lo pierde con la incursión de dama. …b6??"),
         arrows: [...arrows('plan', 'f3e5'), ...arrows('threat', 'e5g4 b3b5')],
         marks: [...marks('key', 'e5'), ...marks('weak', 'g4')],
       },
-      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: B1_LINE, notes: B1_NOTES, theirNotes: B1_THEIR, text: l('Replay the 2...Nf6 branch from memory: c4! chases the knight, c5! wedges, Bc4 develops actively.', 'Repite de memoria la rama 2...Cf6: c4! persigue al caballo, c5! fija la cuña y Ac4 desarrolla activamente.') },
-      { kind: 'walk', fen: START, before: START_LAST, side: 'w', mode: 'recall', line: T3_LINE, notes: T3_NOTES, theirNotes: T3_THEIR, text: l('Replay the …Bg4 line from memory, ending with Ne5! against …b6.', 'Repite de memoria la línea …Ag4, terminando con Ce5! contra …b6.') },
+      
+      
       {
         kind: 'concept',
-        fen: T3,
+        fen: after("Ne5 e6 Nxg4 bxc5", T3_PREFIX),
         before: T3_LAST,
-        text: l(
-          'Three baits, three answers: against …e5 play d5 (never Nxe5??), against …g5? play Bg3! at once, against …b6?? play Ne5!. Your wedge and your knight punish every overextension — quietly.',
-          'Tres cebos, tres respuestas: contra …e5 juega d5 (nunca Cxe5??), contra …g5? juega Ag3! de inmediato y contra …b6?? juega Ce5!. Tu cuña y tu caballo castigan cada sobreextensión, en silencio.',
-        ),
+        text: l("Three baits, three answers: against …e5 play d5 (never Nxe5??), against …g5? play Bg3!", "Tres cebos, tres respuestas: contra …e5 juega d5 (nunca Cxe5??), contra …g5? juega Ag3!"),
         marks: [...marks('key', 'd5'), ...marks('key', 'g3'), ...marks('key', 'e5')],
       },
     ],

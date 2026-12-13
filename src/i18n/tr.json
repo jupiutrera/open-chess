@@ -1553,20 +1553,28 @@
       "gym-streak-15": "Bir tur içinde üst üste 15 kez doğru cevapla",
       "gym-score-20": "Tek bir turda 20 veya daha fazla puan al",
       "gym-days-3": "Notasyon salonunda üst üste 3 gün antrenman yap",
-      "gym-days-7": "Notasyon salonunda üst üste 7 gün antrenman yap"
+      "gym-days-7": "Notasyon salonunda üst üste 7 gün antrenman yap",
+      "underpromotion": "Bir piyonu vezir yerine at, kale veya fil yap",
+      "queen-promotions-10": "10 piyonu vezir yap",
+      "queen-promotions-50": "50 piyonu vezir yap"
     },
     "stats": {
       "games": "Oynanan oyunlar",
       "lessons": "Biten dersler",
       "level": "Seviye",
-      "streak": "Günlük seri"
+      "streak": "Günlük seri",
+      "queens": "Vezir terfileri",
+      "underpromotions": "Zayıf terfiler"
     },
     "gym-first-round": "İlk salon turu",
     "gym-perfect-run": "Kusursuz tur",
     "gym-streak-15": "Üst üste 15 doğru",
     "gym-score-20": "Bir turda 20",
     "gym-days-3": "Üst üste 3 gün antrenman",
-    "gym-days-7": "Bir hafta salon"
+    "gym-days-7": "Bir hafta salon",
+    "underpromotion": "Zayıf terfi!",
+    "queen-promotions-10": "Vezir üreticisi ×10",
+    "queen-promotions-50": "Vezir üreticisi ×50"
   },
   "notation": {
     "title": "Notasyon salonu",

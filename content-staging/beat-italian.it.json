@@ -4,29 +4,18 @@
       "title": "Affronta la Italiana dalla prima mossa",
       "intro": "Risponderai alla Italiana con le tue mani: prima i Due Cavalli, poi le varianti Giuoco ed Evans, poi i tentativi centrali più incisivi del Bianco.",
       "steps": [
-        "La tua immagine di base: pezzi neri sviluppati, re arroccato, e5 solido e centro pronto ad aprirsi. Il giocatore italiano sta ancora preparando c3-d4.",
-        "Gioca l'Italiana tranquilla con il Nero. Segui le frecce e ascolta cosa vuole il Bianco.",
+        "La tua immagine di base, pezzi neri sviluppati, re arroccato.",
+        "Gioca l'Italiana tranquilla con il Nero.",
         "Ora ripeti a memoria la difesa dell'Italiana tranquilla.",
-        "Perché Nf6 è la mossa chiave anti-italiana qui?",
-        "Il Bianco usa l'ordine di mosse con l'alfiere prima. Rispondi al piano del Giuoco con gioco centrale attivo.",
-        "Ripeti a memoria la risposta al Giuoco, soprattutto lo scacco e la cattura centrale.",
-        "Ora affronta il Gambetto Evans. Prendi il pedone, poi contrattacca il centro invece di nasconderti.",
+        "Il Bianco usa l'ordine di mosse con l'alfiere prima.",
+        "Ripeti a memoria la risposta al Giuoco.",
+        "Ora affronta il Gambetto Evans.",
         "Ripeti a memoria la risposta all'Evans.",
         "Il Bianco attacca subito f7. Segui il sicuro antidoto delle Due Cavalli.",
         "Ripeti a memoria l'antidoto al Fegatello.",
-        "Il Bianco colpisce con d4 immediata. A memoria, apri il centro e contrattacca.",
-        "Ora hai cinque risposte: sviluppo tranquillo, contromisure centrali, l'antidoto all'Evans e la strada sicura delle Due Cavalli. La logica comune è l'attività prima che il Bianco completi lo sviluppo."
+        "Il Bianco colpisce con d4 immediata.",
+        "Ora hai cinque risposte, sviluppo tranquillo, contromisure centrali."
       ],
-      "why": {
-        "3": "Nf6 sviluppa mentre attacca e4. Poiché non hai ancora giocato Bc5, il Bianco non può entrare allo stesso modo nel normale ordine di mosse del Giuoco o dell'Evans."
-      },
-      "options": {
-        "3": [
-          "Attacca e4 ed evita l'esatto ordine di mosse del Giuoco e dell'Evans",
-          "Impedisce Cg5 per il resto della partita, perché il cavallo in f6 controlla g4",
-          "Vince l’alfiere c4 dopo ...Ca5, perché l’alfiere non ha ritirata"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Prendi la tua parte del centro prima che il Bianco vi costruisca un secondo pedone.",
@@ -44,6 +33,15 @@
           "9": "Blocca saldamente e5 e apri c8 per l'alfiere; l'arrocco è il passo successivo.",
           "11": "Metti al sicuro il re prima; solo allora apri il centro senza timore."
         },
+        "3": {
+          "1": "Prendi la tua parte del centro prima che il Bianco vi costruisca un secondo pedone.",
+          "3": "Rispecchia solo perché il Bianco si è impegnato presto; l'alfiere mira a f2 e invita la discussione sull'Evans.",
+          "5": "Sviluppa verso il centro e difendi e5; non inseguire fantasmi per ora.",
+          "7": "Sviluppa con tempo: attacca e4 prima che il centro d4 del Bianco sia al sicuro.",
+          "9": "Apri il centro mentre il re del Bianco è ancora lì.",
+          "11": "Prima lo scacco: forza il cavallo del Bianco su c3 e interrompi uno sviluppo fluido.",
+          "13": "Prendi il pedone centrale; il vantaggio del Bianco è la giustificazione, non solo l'avidità."
+        },
         "4": {
           "1": "Prendi la tua parte del centro prima che il Bianco vi costruisca un secondo pedone.",
           "3": "Rispecchia solo perché il Bianco si è impegnato presto; l'alfiere mira a f2 e invita la discussione sull'Evans.",
@@ -57,10 +55,11 @@
           "1": "Prendi la tua parte del centro prima che il Bianco vi costruisca un secondo pedone.",
           "3": "Rispecchia solo perché il Bianco si è impegnato presto; l'alfiere mira a f2 e invita la discussione sull'Evans.",
           "5": "Sviluppa verso il centro e difendi e5; non inseguire fantasmi per ora.",
-          "7": "Sviluppa con tempo: attacca e4 prima che il centro d4 del Bianco sia al sicuro.",
-          "9": "Apri il centro mentre il re del Bianco è ancora lì.",
-          "11": "Prima lo scacco: forza il cavallo del Bianco su c3 e interrompi uno sviluppo fluido.",
-          "13": "Prendi il pedone centrale; il vantaggio del Bianco è la giustificazione, non solo l'avidità."
+          "7": "Accetta il pedone e fai dimostrare al Bianco che lo sviluppo vale il materiale.",
+          "9": "Tieni l'alfiere attivo fuori dalla catena di pedoni e lascia c6 libero per il cavallo.",
+          "11": "Apri il centro mentre il re del Bianco è ancora lì.",
+          "13": "Contrattacca subito con e4; la difesa passiva è esattamente ciò che l'Evans vuole.",
+          "15": "Rispondi al calcio del pedone con un contrattacco centrale, liberando il tuo gioco con tempo."
         },
         "6": {
           "1": "Prendi la tua parte del centro prima che il Bianco vi costruisca un secondo pedone.",
@@ -74,13 +73,12 @@
         },
         "7": {
           "1": "Prendi la tua parte del centro prima che il Bianco vi costruisca un secondo pedone.",
-          "3": "Rispecchia solo perché il Bianco si è impegnato presto; l'alfiere mira a f2 e invita la discussione sull'Evans.",
-          "5": "Sviluppa verso il centro e difendi e5; non inseguire fantasmi per ora.",
-          "7": "Accetta il pedone e fai dimostrare al Bianco che lo sviluppo vale il materiale.",
-          "9": "Tieni l'alfiere attivo fuori dalla catena di pedoni e lascia c6 libero per il cavallo.",
-          "11": "Apri il centro mentre il re del Bianco è ancora lì.",
-          "13": "Contrattacca subito con e4; la difesa passiva è esattamente ciò che l'Evans vuole.",
-          "15": "Rispondi al calcio del pedone con un contrattacco centrale, liberando il tuo gioco con tempo."
+          "3": "Sviluppa verso il centro e difendi e5; non inseguire fantasmi per ora.",
+          "5": "Attacca e4 e scegli i Due Cavalli, tagliando fuori l'ordine di mosse Giuoco ed Evans del Bianco.",
+          "7": "Rispondi all'attacco su f7 colpendo il centro; non difenderti mai passivamente.",
+          "9": "Insegui l'alfiere e accetta un pedone in meno; questo evita la strada del Fegatello.",
+          "11": "Apri le linee e sfida d5 prima che il Bianco completi lo sviluppo.",
+          "13": "Riprendi verso il centro; i pedoni rovinati comprano attività e la coppia degli alfieri."
         },
         "8": {
           "1": "Prendi la tua parte del centro prima che il Bianco vi costruisca un secondo pedone.",
@@ -92,15 +90,6 @@
           "13": "Riprendi verso il centro; i pedoni rovinati comprano attività e la coppia degli alfieri."
         },
         "9": {
-          "1": "Prendi la tua parte del centro prima che il Bianco vi costruisca un secondo pedone.",
-          "3": "Sviluppa verso il centro e difendi e5; non inseguire fantasmi per ora.",
-          "5": "Attacca e4 e scegli i Due Cavalli, tagliando fuori l'ordine di mosse Giuoco ed Evans del Bianco.",
-          "7": "Rispondi all'attacco su f7 colpendo il centro; non difenderti mai passivamente.",
-          "9": "Insegui l'alfiere e accetta un pedone in meno; questo evita la strada del Fegatello.",
-          "11": "Apri le linee e sfida d5 prima che il Bianco completi lo sviluppo.",
-          "13": "Riprendi verso il centro; i pedoni rovinati comprano attività e la coppia degli alfieri."
-        },
-        "10": {
           "1": "Prendi la tua parte del centro prima che il Bianco vi costruisca un secondo pedone.",
           "3": "Sviluppa verso il centro e difendi e5; non inseguire fantasmi per ora.",
           "5": "Attacca e4 e scegli i Due Cavalli, tagliando fuori l'ordine di mosse Giuoco ed Evans del Bianco.",
@@ -126,6 +115,15 @@
           "8": "Il Bianco carica d4 e accetta un cavallo di donna bloccato come prezzo.",
           "10": "Il Bianco mette al sicuro il re prima di aprire il centro."
         },
+        "3": {
+          "0": "Il Bianco rivendica il centro e apre entrambi gli alfieri, aspettandosi uno sviluppo rapido.",
+          "2": "Il Bianco punta su f7 prima di decidere se Nf3 debba venire dopo.",
+          "4": "Il Bianco attacca e5 e prepara il normale ordine di mosse italiano.",
+          "6": "Il Bianco carica d4 e accetta un cavallo di donna bloccato come prezzo.",
+          "8": "Il Bianco colpisce e5 e il tuo alfiere insieme prima che tu completi lo sviluppo.",
+          "10": "Il Bianco riprende verso il centro e apre la colonna e per la pressione.",
+          "12": "Il Bianco offre e4 temporaneamente, scommettendo che sviluppo e colonne aperte contino di più."
+        },
         "4": {
           "0": "Il Bianco rivendica il centro e apre entrambi gli alfieri, aspettandosi uno sviluppo rapido.",
           "2": "Il Bianco punta su f7 prima di decidere se Nf3 debba venire dopo.",
@@ -139,10 +137,11 @@
           "0": "Il Bianco rivendica il centro e apre entrambi gli alfieri, aspettandosi uno sviluppo rapido.",
           "2": "Il Bianco punta su f7 prima di decidere se Nf3 debba venire dopo.",
           "4": "Il Bianco attacca e5 e prepara il normale ordine di mosse italiano.",
-          "6": "Il Bianco carica d4 e accetta un cavallo di donna bloccato come prezzo.",
-          "8": "Il Bianco colpisce e5 e il tuo alfiere insieme prima che tu completi lo sviluppo.",
-          "10": "Il Bianco riprende verso il centro e apre la colonna e per la pressione.",
-          "12": "Il Bianco offre e4 temporaneamente, scommettendo che sviluppo e colonne aperte contino di più."
+          "6": "Il Bianco offre un pedone d'ala per deviare il tuo alfiere e guadagnare c3-d4 con tempo.",
+          "8": "Il Bianco attacca l'alfiere e prepara la rottura centrale d4.",
+          "10": "Il Bianco colpisce e5 e il tuo alfiere insieme prima che tu completi lo sviluppo.",
+          "12": "Il Bianco arrocca verso l'attacco e lascia il pedone c3 come esca.",
+          "14": "Il Bianco caccia il cavallo e spera di tenerti sulla difensiva."
         },
         "6": {
           "0": "Il Bianco rivendica il centro e apre entrambi gli alfieri, aspettandosi uno sviluppo rapido.",
@@ -156,13 +155,12 @@
         },
         "7": {
           "0": "Il Bianco rivendica il centro e apre entrambi gli alfieri, aspettandosi uno sviluppo rapido.",
-          "2": "Il Bianco punta su f7 prima di decidere se Nf3 debba venire dopo.",
-          "4": "Il Bianco attacca e5 e prepara il normale ordine di mosse italiano.",
-          "6": "Il Bianco offre un pedone d'ala per deviare il tuo alfiere e guadagnare c3-d4 con tempo.",
-          "8": "Il Bianco attacca l'alfiere e prepara la rottura centrale d4.",
-          "10": "Il Bianco colpisce e5 e il tuo alfiere insieme prima che tu completi lo sviluppo.",
-          "12": "Il Bianco arrocca verso l'attacco e lascia il pedone c3 come esca.",
-          "14": "Il Bianco caccia il cavallo e spera di tenerti sulla difensiva."
+          "2": "Il Bianco attacca e5 e prepara Bc4 senza perdere tempo.",
+          "4": "Il Bianco punta su f7 e sogna c3-d4 o un rapido Ng5.",
+          "6": "Il Bianco attacca f7 e spera che riprenda con negligenza nel Fegatello.",
+          "8": "Il Bianco apre il centro e invita Nxd5, la mossa di cui il Fegatello ha bisogno.",
+          "10": "Il Bianco usa lo scacco per mantenere l'iniziativa e disturbare il tuo lato di donna.",
+          "12": "Il Bianco cattura nella tua posizione, aspettandosi di mantenere un pedone in più."
         },
         "8": {
           "0": "Il Bianco rivendica il centro e apre entrambi gli alfieri, aspettandosi uno sviluppo rapido.",
@@ -177,15 +175,6 @@
           "0": "Il Bianco rivendica il centro e apre entrambi gli alfieri, aspettandosi uno sviluppo rapido.",
           "2": "Il Bianco attacca e5 e prepara Bc4 senza perdere tempo.",
           "4": "Il Bianco punta su f7 e sogna c3-d4 o un rapido Ng5.",
-          "6": "Il Bianco attacca f7 e spera che riprenda con negligenza nel Fegatello.",
-          "8": "Il Bianco apre il centro e invita Nxd5, la mossa di cui il Fegatello ha bisogno.",
-          "10": "Il Bianco usa lo scacco per mantenere l'iniziativa e disturbare il tuo lato di donna.",
-          "12": "Il Bianco cattura nella tua posizione, aspettandosi di mantenere un pedone in più."
-        },
-        "10": {
-          "0": "Il Bianco rivendica il centro e apre entrambi gli alfieri, aspettandosi uno sviluppo rapido.",
-          "2": "Il Bianco attacca e5 e prepara Bc4 senza perdere tempo.",
-          "4": "Il Bianco punta su f7 e sogna c3-d4 o un rapido Ng5.",
           "6": "Il Bianco colpisce subito, contando sullo sviluppo rapido invece che sul lento c3.",
           "8": "Il Bianco caccia il tuo cavallo e cerca di congelare il centro prima che tu contrattacchi.",
           "10": "Il Bianco inchioda c6 e vuole che tu perda tempo a risolvere l'inchiodatura."
@@ -196,114 +185,28 @@
       "title": "Attacca il centro della Italiana",
       "intro": "La Italiana sembra classica, ma il suo centro costa tempo e il suo alfiere può diventare un bersaglio. Impara quando catturare e4, quando restituire materiale e perché l’attività centrale batte la difesa passiva.",
       "steps": [
-        "L'Italiana lenta ha un costo nascosto: c3 blocca il cavallo di donna e d4 richiede ancora preparazione. Mentre il Bianco carica il centro, tu completi lo sviluppo e prepari un contrattacco.",
-        "Perché il Nero dovrebbe combattere al centro prima che il Bianco completi c3-d4?",
-        "Il Bianco ha appena offerto il pedone e per velocità. Prendilo con il pezzo giusto.",
-        "L'Evans è uno scambio: il Bianco dà un pedone per velocità. Il tuo compito non è tenere ogni pedone, ma colpire prima che il vantaggio di sviluppo diventi un attacco.",
-        "Il Bianco ha arroccato e vuole far avanzare il centro. Inizia il contrattacco dell'Evans.",
-        "Ricostruisci a memoria la lotta del Giuoco e chiudi con la cattura centrale.",
-        "Ricorda lo schema anti-italiano: pressione su e4, apri il centro mentre il Bianco non ha arroccato e usa d5 o Na5 per cacciare l'alfiere. La difesa passiva è ciò che il sistema vuole."
+        "L'Italiana lenta ha un costo nascosto.",
+        "Prendilo con il pezzo giusto.",
+        "L'Evans è uno scambio: il Bianco dà un pedone per velocità.",
+        "Inizia il contrattacco dell'Evans.",
+        "Ricorda lo schema anti-italiano, pressione su e4."
       ],
       "why": {
-        "1": "c3-d4 è il sogno italiano. Se resta senza contestazione, il Bianco ottiene spazio, diagonali aperte e sviluppo facile. Contrattacca presto e l'alfiere in c4 diventa un bersaglio invece di un eroe.",
-        "2": "Nxe4! è la contromisura centrale. Il Nero vince il pedone perché il Bianco ha speso mosse su c3 e d4 invece di arroccare; è l'attività, non l'avidità, a giustificare la cattura.",
-        "4": "Nf6! attacca e4 prima che il Bianco sia pronto. Se e5 caccia il cavallo, d5! contrattacca l'alfiere e apre la partita mentre il Bianco è indietro nello sviluppo."
-      },
-      "options": {
-        "1": [
-          "Il centro italiano è più forte prima che entrambi i lati si sviluppino",
-          "Una volta consolidata d4, il Bianco guadagna spazio e libera ogni pezzo",
-          "Il Nero deve sempre attaccare f2 prima della decima mossa"
-        ]
-      },
-      "notes": {
-        "5": {
-          "1": "Prendi la tua parte del centro prima che il Bianco vi costruisca un secondo pedone.",
-          "3": "Rispecchia solo perché il Bianco si è impegnato presto; l'alfiere mira a f2 e invita la discussione sull'Evans.",
-          "5": "Sviluppa verso il centro e difendi e5; non inseguire fantasmi per ora.",
-          "7": "Sviluppa con tempo: attacca e4 prima che il centro d4 del Bianco sia al sicuro.",
-          "9": "Apri il centro mentre il re del Bianco è ancora lì.",
-          "11": "Prima lo scacco: forza il cavallo del Bianco su c3 e interrompi uno sviluppo fluido.",
-          "13": "Prendi il pedone centrale; il vantaggio del Bianco è la giustificazione, non solo l'avidità."
-        }
-      },
-      "theirNotes": {
-        "5": {
-          "0": "Il Bianco rivendica il centro e apre entrambi gli alfieri, aspettandosi uno sviluppo rapido.",
-          "2": "Il Bianco punta su f7 prima di decidere se Nf3 debba venire dopo.",
-          "4": "Il Bianco attacca e5 e prepara il normale ordine di mosse italiano.",
-          "6": "Il Bianco carica d4 e accetta un cavallo di donna bloccato come prezzo.",
-          "8": "Il Bianco colpisce e5 e il tuo alfiere insieme prima che tu completi lo sviluppo.",
-          "10": "Il Bianco riprende verso il centro e apre la colonna e per la pressione.",
-          "12": "Il Bianco offre e4 temporaneamente, scommettendo che sviluppo e colonne aperte contino di più."
-        }
+        "1": "Nxe4! è la contromisura centrale. Il Nero vince il pedone perché il Bianco ha speso mosse su c3 e d4 invece di arroccare; è l'attività, non l'avidità, a giustificare la cattura.",
+        "3": "Nf6! attacca e4 prima che il Bianco sia pronto. Se e5 caccia il cavallo, d5! contrattacca l'alfiere e apre la partita mentre il Bianco è indietro nello sviluppo."
       }
     },
     "beat-italian-2": {
       "title": "Trappole della Italiana rivolte contro",
       "intro": "I giocatori della Italiana vivono dei trucchi su f7, della velocità dell’Evans e della speranza che tu prenda materiale al momento sbagliato. Impara i segnali, le vie sicure e il contraccolpo in stile Traxler.",
       "steps": [
-        "Il Fegatello inizia quando il Bianco invita Nxd5. Quella ricattura finisce sotto Nxf7 o la pressione di d4. La strada sicura è Na5: caccia l'alfiere e accetta il gioco dinamico con i pedoni.",
-        "Segui a memoria la strada sicura anti-Fegatello. Nota ogni esca che il Bianco tende.",
-        "Cosa dovrebbe allarmare il Nero dopo exd5 nelle Due Cavalli?",
-        "Il gioco in stile Traxler è un contrattacco pratico: dopo che il Bianco cattura in f7, f2 diventa la vera debolezza. La mossa d'apertura è un azzardo, ma lo schema tattico è essenziale.",
-        "Il Bianco ha preso il pedone f7. Ribalta l'attacco contro f2.",
-        "La trappola Evans è la passività. Se difendi il pedone in più mossa dopo mossa, il vantaggio di sviluppo del Bianco diventa reale. Contrattacca e4 e usa d5 per restituire il pedone alle tue condizioni.",
-        "Ripeti a memoria la strada sicura Evans, incluso il contrattacco centrale.",
-        "Il segnale d'allarme comune è la velocità. Quando il Bianco offre materiale per linee aperte, chiediti se puoi colpire il centro, restituire materiale o attaccare f2. Non rispondere mai a un gambetto dinamico con una difesa passiva."
+        "Il Fegatello inizia quando il Bianco invita Nxd5.",
+        "Il gioco in stile Traxler è un contrattacco pratico.",
+        "Ribalta l'attacco contro f2.",
+        "Il segnale d'allarme comune è la velocità."
       ],
       "why": {
-        "2": "Dopo exd5 la posizione è aperta e f7 è debole. Una ricattura automatica può finire nel Fegatello. Il contrattacco e la caccia all'alfiere contano più del ripristino immediato del materiale.",
-        "4": "Bxf2+! trascina il re in avanti. Dopo Kxf2, Nxe4+ recupera materiale con scacco mentre il re del Bianco sta al centro. Questo è lo schema del contrattacco Traxler."
-      },
-      "options": {
-        "2": [
-          "Il Bianco ha reso f7 e la colonna e aperta più importanti del pedone",
-          "Il cavallo in f6 è attaccato da due pedoni e deve ritirarsi subito",
-          "Il Bianco minaccia un cambio di donne immediato che uccide tutto il gioco nero"
-        ]
-      },
-      "notes": {
-        "1": {
-          "1": "Prendi la tua parte del centro prima che il Bianco vi costruisca un secondo pedone.",
-          "3": "Sviluppa verso il centro e difendi e5; non inseguire fantasmi per ora.",
-          "5": "Attacca e4 e scegli i Due Cavalli, tagliando fuori l'ordine di mosse Giuoco ed Evans del Bianco.",
-          "7": "Rispondi all'attacco su f7 colpendo il centro; non difenderti mai passivamente.",
-          "9": "Insegui l'alfiere e accetta un pedone in meno; questo evita la strada del Fegatello.",
-          "11": "Apri le linee e sfida d5 prima che il Bianco completi lo sviluppo.",
-          "13": "Riprendi verso il centro; i pedoni rovinati comprano attività e la coppia degli alfieri."
-        },
-        "6": {
-          "1": "Prendi la tua parte del centro prima che il Bianco vi costruisca un secondo pedone.",
-          "3": "Rispecchia solo perché il Bianco si è impegnato presto; l'alfiere mira a f2 e invita la discussione sull'Evans.",
-          "5": "Sviluppa verso il centro e difendi e5; non inseguire fantasmi per ora.",
-          "7": "Accetta il pedone e fai dimostrare al Bianco che lo sviluppo vale il materiale.",
-          "9": "Tieni l'alfiere attivo fuori dalla catena di pedoni e lascia c6 libero per il cavallo.",
-          "11": "Apri il centro mentre il re del Bianco è ancora lì.",
-          "13": "Contrattacca subito con e4; la difesa passiva è esattamente ciò che l'Evans vuole.",
-          "15": "Rispondi al calcio del pedone con un contrattacco centrale, liberando il tuo gioco con tempo."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Il Bianco rivendica il centro e apre entrambi gli alfieri, aspettandosi uno sviluppo rapido.",
-          "2": "Il Bianco attacca e5 e prepara Bc4 senza perdere tempo.",
-          "4": "Il Bianco punta su f7 e sogna c3-d4 o un rapido Ng5.",
-          "6": "Il Bianco attacca f7 e spera che riprenda con negligenza nel Fegatello.",
-          "8": "Il Bianco apre il centro e invita Nxd5, la mossa di cui il Fegatello ha bisogno.",
-          "10": "Il Bianco usa lo scacco per mantenere l'iniziativa e disturbare il tuo lato di donna.",
-          "12": "Il Bianco cattura nella tua posizione, aspettandosi di mantenere un pedone in più."
-        },
-        "6": {
-          "0": "Il Bianco rivendica il centro e apre entrambi gli alfieri, aspettandosi uno sviluppo rapido.",
-          "2": "Il Bianco punta su f7 prima di decidere se Nf3 debba venire dopo.",
-          "4": "Il Bianco attacca e5 e prepara il normale ordine di mosse italiano.",
-          "6": "Il Bianco offre un pedone d'ala per deviare il tuo alfiere e guadagnare c3-d4 con tempo.",
-          "8": "Il Bianco attacca l'alfiere e prepara la rottura centrale d4.",
-          "10": "Il Bianco colpisce e5 e il tuo alfiere insieme prima che tu completi lo sviluppo.",
-          "12": "Il Bianco arrocca verso l'attacco e lascia il pedone c3 come esca.",
-          "14": "Il Bianco caccia il cavallo e spera di tenerti sulla difensiva."
-        }
+        "2": "Bxf2+! trascina il re in avanti. Dopo Kxf2, Nxe4+ recupera materiale con scacco mentre il re del Bianco sta al centro. Questo è lo schema del contrattacco Traxler."
       }
     }
   },

@@ -91,27 +91,16 @@ export function Home() {
 
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_340px]">
         <div className="grid content-start gap-3">
+          {/* today first: daily goals right at the top, specific next actions below it, general modes further down */}
+          <Panel className="overflow-hidden">
+            <ul role="list" className="divide-y divide-line">
+              <Row to="/goals" title={t('goals.title')} sub={<span className="tabular">{t('goals.todayDone', { done: goalsMet ?? 0, total: GOAL_IDS.length })}</span>} />
+            </ul>
+          </Panel>
+
           <div className={CARD_ITEM}>
             <LinkRow to="/play" size="hero" icon={<PieceIcon piece="n" color="w" size={50} />} title={t('home.playBot')} sub={t('home.playBotSub')} />
           </div>
-
-          {/* the other ways to play, one tap away and above everything else */}
-          <ul role="list" className="grid grid-cols-3 gap-3">
-            <ModeTile to="/league" title={t('league.title')} sub={leagueSub} testId="home-league" />
-            <ModeTile to="/play?tab=challenges" title={t('bots.group.challenge')} sub={t('home.challengesCount', { count: CHALLENGE_BOTS.length })} testId="home-challenges" />
-            <ModeTile to="/variants" title={t('variants.title')} sub={t('home.variantsCount', { count: VARIANTS.length })} testId="home-variants" />
-          </ul>
-
-          <ul role="list" className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-            <Tile to="/puzzles/rated" title={t('home.puzzles')} sub={rating ? t('home.ratingValue', { rating: rating.rating }) : undefined} />
-            <Tile
-              to="/puzzles/rush/3"
-              title={t('home.rush')}
-              sub={rushBest ? `${t('puzzles.rush3')} · ${t('puzzles.best')}: ${rushBest['3'] ?? 0}` : undefined}
-            />
-            <Tile to="/lessons" title={t('home.lessons')} />
-            <Tile to="/openings" title={t('home.openings')} sub={due ? t('home.due', { count: due }) : undefined} />
-          </ul>
 
           <Panel className="overflow-hidden">
             <ul role="list" className="divide-y divide-line">
@@ -148,9 +137,26 @@ export function Home() {
                 />
               )}
               <Row to="/training" title={t('home.training')} sub={t('home.trainingSub')} />
-              <Row to="/goals" title={t('goals.title')} sub={<span className="tabular">{t('goals.todayDone', { done: goalsMet ?? 0, total: GOAL_IDS.length })}</span>} />
             </ul>
           </Panel>
+
+          {/* the other ways to play, one tap away and above everything else */}
+          <ul role="list" className="grid grid-cols-3 gap-3">
+            <ModeTile to="/league" title={t('league.title')} sub={leagueSub} testId="home-league" />
+            <ModeTile to="/play?tab=challenges" title={t('bots.group.challenge')} sub={t('home.challengesCount', { count: CHALLENGE_BOTS.length })} testId="home-challenges" />
+            <ModeTile to="/variants" title={t('variants.title')} sub={t('home.variantsCount', { count: VARIANTS.length })} testId="home-variants" />
+          </ul>
+
+          <ul role="list" className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+            <Tile to="/puzzles/rated" title={t('home.puzzles')} sub={rating ? t('home.ratingValue', { rating: rating.rating }) : undefined} />
+            <Tile
+              to="/puzzles/rush/3"
+              title={t('home.rush')}
+              sub={rushBest ? `${t('puzzles.rush3')} · ${t('puzzles.best')}: ${rushBest['3'] ?? 0}` : undefined}
+            />
+            <Tile to="/lessons" title={t('home.lessons')} />
+            <Tile to="/openings" title={t('home.openings')} sub={due ? t('home.due', { count: due }) : undefined} />
+          </ul>
 
           <Panel className="overflow-hidden">
             <div className="flex items-center justify-between border-b border-line px-4 py-3">

@@ -4,163 +4,74 @@
       "title": "Nimzo-indienne : clouer et provoquer",
       "intro": "Un seul coup de fou cloue un cavalier, lutte pour e4 et incite les blancs à abîmer leur structure. Comprenez le marché : paire de fous contre pions doublés et cases.",
       "steps": [
-        "Les noirs restent d’abord flexibles. Cf6 contrôle e4, tandis qu’e6 ouvre le fou et garde …d5 et …Fb4 disponibles. Aucun grand centre de pions n’est offert en cible.",
-        "Fb4 est le coup nimzo. Le fou cloue le cavalier qui soutiendrait e4 : les noirs contrôlent une case centrale avec une pièce au lieu de l’occuper avec un pion.",
-        "Pourquoi le clouage en c3 est-il plus qu’une menace facile ?",
-        "Quand a3 pose la question, les noirs répondent souvent Fxc3+. Les blancs gardent deux fous, mais bxc3 crée des pions c doublés et difficiles à défendre.",
-        "Qu’ont exactement acheté les noirs en cédant la paire de fous ?",
-        "Les blancs ont un centre immense et deux fous. Lancez le plan qui encercle la vraie cible.",
-        "C’est la guerre statique contre dynamique. Les blancs veulent des diagonales ouvertes et une attaque de roi ; les noirs veulent chaque pièce sur c4 tout en enfermant les fous.",
-        "Contre Dc2, les blancs peuvent reprendre de la dame et éviter les pions doublés. Les noirs passent alors au contrôle par les pièces : …b6, …Fb7, …d6, …Cbd7 et souvent …Ce4.",
-        "Reconstruisez la branche Sämisch depuis le premier coup jusqu’à l’arrivée du fou en a6.",
-        "Le fou vise c4. Ajoutez le cavalier qui rejoint le siège."
+        "Reste flexible : Cf6 lutte pour e4, e6 garde …d5 et …Fb4 disponibles.",
+        "Encercle la vraie cible : …Fa6.",
+        "Rejoins le siège de c4.",
+        "…Fa6 et …Cc6 achèvent le siège de c4."
       ],
       "why": {
-        "2": "Le cavalier cloué ne peut ni renforcer e4 librement ni reprendre sans conséquences. Les noirs luttent pour l’influence centrale avant d’engager leurs pions centraux.",
-        "4": "La paire de fous est un potentiel dynamique ; les pions doublés sont des faiblesses statiques durables. Si les noirs contiennent la position, les cavaliers peuvent dominer les fous.",
-        "5": "c4 est le pion à abattre. Fa6 l’attaque immédiatement, tandis que …Cc6-a5, …Tc8 et parfois …c5 ajoutent de la pression jusqu’à l’effondrement.",
-        "9": "Cc6 vise a5 sans abandonner le centre. Fou, cavalier puis colonne c convergent sur les pions doublés."
+        "1": "c4 est le pion à abattre. Fa6 l’attaque immédiatement, tandis que …Cc6-a5, …Tc8 et parfois …c5 ajoutent de la pression jusqu’à l’effondrement.",
+        "2": "Cc6 vise a5 sans abandonner le centre. Fou, cavalier puis colonne c convergent sur les pions doublés."
       },
-      "options": {
-        "2": [
-          "Il prépare …Ce4 pour gagner le cavalier cloué",
-          "Il réduit le contrôle blanc de e4",
-          "Il force les Blancs à dépenser tout de suite un temps pour a3"
-        ],
-        "4": [
-          "Une avance de développement et une attaque rapide à l’aile roi",
-          "Des cibles statiques et des cases favorables aux cavaliers",
-          "Une finale avec un pion de plus après l’échange des dames"
-        ]
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
-          "2": "Les Blancs prennent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …e6, en ouvrant le fou tout en restant flexible.",
-          "4": "Les Blancs développent et préparent e4, mais le cavalier devient une cible de clouage. Tu réponds …Bb4 et contestes e4 sans pion.",
-          "6": "Les Blancs obligent le fou à se déclarer et gagnent la paire de fous, mais te donnent des cibles avec les pions doublés. Tu réponds …Bxc3+.",
-          "8": "Les Blancs acceptent les pions c doublés pour la paire de fous et le contrôle du centre, mais créent des cibles fixes. Tu roques avant d'attaquer c4.",
-          "10": "Les Blancs renforcent e4 et chassent les pièces de g4, mais affaiblissent le roi et les cases noires. Tu réponds …Ne8, en redirigeant vers d6.",
-          "12": "Les Blancs construisent enfin le grand centre, mais il repose sur des pions doublés fragiles. Tu réponds …b6 et cibles c4 avec …Ba6.",
-          "14": "Les Blancs développent agressivement vers l'aile roi, mais ne peuvent réparer c4. Tu réponds …Ba6 et attaques le pion faible."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "nimzo-2": {
       "title": "Plans de milieu nimzo-indiens",
       "intro": "L’ouverture devient un problème de milieu de partie : parfois assiéger c4, parfois enfermer les fous, parfois occuper e4. Choisissez le plan selon la structure.",
       "steps": [
-        "Voici la “structure dorée” : fou b7, pions d6/e6, cavaliers d7/f6. Elle est flexible, mais la case de rêve est e4, juste devant le centre blanc.",
-        "La structure dorée est complète. Occupez la case pour laquelle tout votre système a lutté.",
-        "Maintenant …f5 soutient le cavalier et lance le jeu à l’aile roi. La réponse blanche la plus propre est souvent Cd2 et f3, pour prouver que ce fier cavalier n’est qu’une cible.",
-        "Pourquoi les noirs dépensent-ils un coup de pion en …f5 derrière le cavalier ?",
-        "Les blancs ont pris votre pion c et le gardent un instant. Utilisez la pièce qui le récupère avec le maximum d’activité.",
-        "Quand les pions sont doublés, …c5 est un pied-de-biche. Il attaque c4 latéralement et, après les échanges, la colonne c devient une autoroute vers la structure blanche abîmée.",
-        "Dans la structure Hübner, les noirs viennent de jouer …e5. Pourquoi fermer volontairement le centre ?",
-        "Rappelez-vous la branche Dc2 depuis le premier coup jusqu’à la structure dorée complète.",
-        "Votre cavalier est arrivé en e4. Fixez l’avant-poste avant que les Blancs ne le chassent."
+        "Setup doré : Fb7, d6/e6, Cd7/Cf6 — case de rêve e4.",
+        "Occupe e4 : …Ce4 !",
+        "Récupère c4 avec activité.",
+        "Colle l’avant-poste : …f5.",
+        "Avant-poste collé : …f5 soutient le cavalier."
       ],
       "why": {
         "1": "Ce4 centralise avec tempo car le cavalier attaque aussi la dame blanche en c3. Si les blancs ne peuvent pas l’expulser proprement, …f5 le fixera solidement.",
-        "3": "Un cavalier n’est fort que s’il ne peut pas être chassé. …f5 donne à l’avant-poste e4 un soutien de pion : les blancs doivent dépenser du temps et faire des concessions pour l’enlever.",
-        "4": "Ca6 récupère en c5 tout en se développant. Le cavalier gagne un avant-poste central au lieu que le fou perde du temps à reprendre et devienne une cible.",
-        "6": "La compensation blanche est l’activité dynamique des fous. Fermer le centre laisse ces fous derrière des murs, tandis que les cavaliers noirs gagnent des cases stables et que les pions doublés restent des cibles.",
-        "8": "f5 donne au cavalier un soutien de pion. Les Blancs devront payer du temps et des concessions pour l’enlever."
+        "2": "Ca6 récupère en c5 tout en se développant. Le cavalier gagne un avant-poste central au lieu que le fou perde du temps à reprendre et devienne une cible.",
+        "3": "f5 donne au cavalier un soutien de pion. Les Blancs devront payer du temps et des concessions pour l’enlever."
       },
-      "options": {
-        "3": [
-          "Pour maintenir l’avant-poste e4 en vie",
-          "Pour ouvrir immédiatement la colonne h",
-          "Pour empêcher le roque pour toujours"
-        ],
-        "6": [
-          "Les positions fermées étouffent la paire de fous blanche",
-          "Il prépare un assaut immédiat à l’aile roi avec …f5",
-          "Il gagne immédiatement le pion d4 par …exd4"
-        ]
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
-          "2": "Les Blancs prennent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …e6, en ouvrant le fou tout en restant flexible.",
-          "4": "Les Blancs développent et préparent e4, mais le cavalier devient une cible de clouage. Tu réponds …Bb4 et contestes e4 sans pion.",
-          "6": "Les Blancs protègent c3 et préparent e4, mais développent la dame tôt. Tu réponds …b6 et résous ton fou immédiatement.",
-          "8": "Les Blancs développent et contrôlent e5, mais tardent à contester ton clouage. Tu réponds …Bb7 et renforces le contrôle de e4.",
-          "10": "Les Blancs obligent le fou à se déclarer et gagnent la paire de fous, mais te donnent des cibles avec les pions doublés. Tu réponds …Bxc3+.",
-          "12": "Les Blancs reprennent sans abîmer les pions, mais placent la dame où des tempi pourront la chasser. Tu roques avant d'en profiter.",
-          "14": "Les Blancs consolident d4 et ouvrent le fou, mais ne créent aucune menace centrale. Tu réponds …d6 et gardes …e5 et …c5 en réserve.",
-          "16": "Les Blancs développent modestement et gardent la paire de fous intacte, mais n'offrent aucune menace immédiate. Tu réponds …Nbd7 et tu achèves ton développement.",
-          "18": "Les Blancs roquent enfin et conservent la paire de fous, mais ont cédé du temps et le contrôle du centre. Tu répliques par la pression de …e5 ou …c5."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "nimzo-3": {
       "title": "Pièges et tactiques nimzo",
       "intro": "La nimzo produit des tactiques concrètes : clouages, pions c surchargés, invasions de cavaliers et coups de tempo sur la dame. Apprenez les schémas avant votre adversaire.",
       "steps": [
-        "Les pions doublés ne sont pas seulement des faiblesses de finale. Ils créent une géométrie tactique : fou en a6, cavalier par a5, tour en c8, tous convergent sur c4.",
-        "Avant de prendre un pion faible, quelle question tactique devez-vous toujours poser ?",
-        "Les blancs prennent tout le centre avec e4 en ignorant le clouage. Montrez pourquoi le contrôle par les pièces compte.",
-        "Le pion c4 est immobilisé par la pression du fou et du cavalier. Encaissez.",
-        "La dame blanche s’est retirée en laissant des pièces en prise derrière elle. Trouvez le saut de cavalier qui ouvre la position par une fourchette.",
-        "Le fou blanc a été chassé sur une case passive et le cavalier c3 est cloué. Lancez la séquence forcée.",
-        "Rappelez-vous la branche de clouage et chasse : …b6, …Fb7, puis …h6 et …g5.",
-        "La dame et la tour blanches sont en prise pendant que votre cavalier attend en a5. Trouvez la fourchette."
+        "Les pions doublés convergent : Fa6, Ca5, Tc8 visent tous c4.",
+        "Ignorer le clouage ? …Cxe4 montre pourquoi non.",
+        "Encaisse en c4.",
+        "Trouve la fourchette de cavalier.",
+        "Lance la séquence forcée …Cxc3.",
+        "Trouve la fourchette : …Cb3.",
+        "Fourchette plantée : dame et tour sont prises."
       ],
       "why": {
-        "1": "Un pion “faible” n’est pas gratuit parce qu’il est attaqué. Comptez attaquants et défenseurs, puis examinez les pièces en prise et les coups tactiques créés après chaque reprise.",
-        "2": "Cxe4 gagne le pion central : le cavalier c3 est cloué et les blancs n’ont pas assez défendu e4. Contrôler une case avec des pièces peut être aussi réel que l’occuper.",
-        "3": "Fxc4 enlève la pierre angulaire du centre blanc. La pression créée par …Fa6, …Ca5 et …c5 n’était pas décorative : elle devient du matériel quand les défenseurs manquent.",
-        "4": "Cb3 attaque à la fois la dame et la tour a1. Le cavalier qui semblait coincé au bord devient une machine à fourchettes car le camp blanc est plein de pièces en prise.",
-        "5": "Ce4 attaque le cavalier cloué et centralise. Après que Fxc3+ double les pions, Cxg3 ramasse le fou isolé : toute la séquence utilise clouages, tempo et pièces en prise.",
-        "7": "Cb3 attaque la dame et la tour à la fois. La pression sur le flanc dame abîmé se transforme en matériel."
+        "1": "Cxe4 gagne le pion — Cc3 est cloué et e4 est sous-défendue. Contrôler une case avec des pièces vaut autant que l’occuper.",
+        "2": "Fxc4 enlève la pierre angulaire du centre blanc. La pression créée par …Fa6, …Ca5 et …c5 n’était pas décorative : elle devient du matériel quand les défenseurs manquent.",
+        "3": "Cb3 attaque à la fois la dame et la tour a1. Le cavalier qui semblait coincé au bord devient une machine à fourchettes car le camp blanc est plein de pièces en prise.",
+        "4": "Ce4 attaque le cavalier cloué et centralise. Après que Fxc3+ double les pions, Cxg3 ramasse le fou isolé : toute la séquence utilise clouages, tempo et pièces en prise.",
+        "5": "Cb3 attaque la dame et la tour à la fois. La pression sur le flanc dame abîmé se transforme en matériel."
       },
-      "options": {
-        "1": [
-          "Qui reprend, et qu’est-ce qui reste en prise ensuite ?",
-          "Le pion est-il sur une case que mon fou contrôle déjà ?",
-          "Est-ce un pion passé qui comptera en finale ?"
-        ]
-      },
-      "theirNotes": {
-        "6": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
-          "2": "Les Blancs prennent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …e6, en ouvrant le fou tout en restant flexible.",
-          "4": "Les Blancs développent et préparent e4, mais le cavalier devient une cible de clouage. Tu réponds …Bb4 et contestes e4 sans pion.",
-          "6": "Les Blancs protègent c3 et préparent e4, mais développent la dame tôt. Tu réponds …b6 et résous ton fou immédiatement.",
-          "8": "Les Blancs développent et contrôlent e5, mais tardent à contester ton clouage. Tu réponds …Bb7 et renforces le contrôle de e4.",
-          "10": "Les Blancs clouent ton cavalier et attaquent sa défense de e4, mais exposent le fou à une chasse par les pions. Tu réponds …h6 et tu l'interroges.",
-          "12": "Les Blancs maintiennent le clouage et la pression, mais le fou a peu de cases de retraite. Tu réponds …g5 et tu le forces à reculer.",
-          "14": "Les Blancs préservent le fou et surveillent ton roque affaibli, mais tes pions ont gagné de l'espace. Tu réponds en développant, sans poursuivre la chasse."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "nimzo-setup": {
       "title": "Construisez la Nimzo dès le premier coup",
       "intro": "La Nimzo est une compétence d’ordre de coups : attendez le cavalier, clouez-le, puis choisissez le plan permis par le quatrième coup blanc. Jouez chaque branche vous-même.",
       "steps": [
-        "Voici une position Nimzo saine : le clouage est devenu pression centrale, les Noirs ont roqué, et c4 comme d4 sont interrogés. Construisez maintenant l’ordre vous-même.",
+        "Nimzo sain : le clouage devient pression centrale, roi roqué, c4 et d4 interrogés.",
         "Jouez la ligne principale Rubinstein à la main, depuis le premier coup.",
         "Reconstruisez la branche Rubinstein de mémoire.",
-        "Pourquoi attendre Cc3 avant de jouer …Fb4 ?",
         "Les Blancs protègent c3 avec Dc2. Suivez les flèches vers la structure avec b6.",
         "Rappelez-vous la branche classique avec Dc2 depuis le premier coup.",
         "Les Blancs chassent le fou avec a3. Rappelez-vous comment le vendre et attaquer c4.",
         "Les Blancs préparent e4 avec f3. Rappelez-vous la réponse centrale …d5.",
         "Les Blancs choisissent 4.Cf3 après Cc3. Rappelez-vous …c5 et la structure Hübner.",
         "Les Blancs évitent complètement Cc3. Rappelez-vous le passage à l’est-indienne de dame avec …b6.",
-        "L’ordre est à vous : clouez seulement si c3 est occupé ; frappez le centre contre e3 et f3 ; fianchetto contre Dc2 ; vendez le fou contre a3 ; passez à …b6 si les Blancs évitent la Nimzo."
+        "À toi l’ordre : clouer Cc3, frapper e3/f3, fianchetter contre Dc2, …b6 sans Cc3."
       ],
-      "why": {
-        "3": "La Nimzo n’est pas simplement « fou en b4 ». C’est un clouage contre Cc3 qui réduit le contrôle blanc d’e4. Sans ce cavalier, choisissez une autre structure."
-      },
-      "options": {
-        "3": [
-          "Le coup de fou ne crée un clouage que lorsque le cavalier est en c3",
-          "Sans Cc3, …Fb4+ est simplement contré par Fd2 et perd un temps",
-          "Les Noirs veulent garder l’option …d5 ouverte un coup de plus"
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "1": "Cf6 contrôle e4 avant de fixer un pion central.",
@@ -182,6 +93,16 @@
           "13": "Prenez c4 : les Blancs doivent perdre un temps avec le fou.",
           "15": "Le cavalier se développe sans bloquer la diagonale."
         },
+        "3": {
+          "1": "Cf6 contrôle e4 avant de fixer un pion central.",
+          "3": "e6 ouvre le fou tout en gardant les options centrales.",
+          "5": "Clouez le cavalier qui soutient e4 : c’est l’arme Nimzo.",
+          "7": "Contre Dc2, …b6 prépare le fou vers b7 et e4.",
+          "9": "Depuis b7, le fou devient votre arme centrale.",
+          "11": "Vendez le fou : la reprise de la dame coûte de la coordination.",
+          "13": "Roquez avant de fixer le centre.",
+          "15": "d6 maintient le centre restreint et prépare …Cbd7 puis …Ce4."
+        },
         "4": {
           "1": "Cf6 contrôle e4 avant de fixer un pion central.",
           "3": "e6 ouvre le fou tout en gardant les options centrales.",
@@ -196,23 +117,13 @@
           "1": "Cf6 contrôle e4 avant de fixer un pion central.",
           "3": "e6 ouvre le fou tout en gardant les options centrales.",
           "5": "Clouez le cavalier qui soutient e4 : c’est l’arme Nimzo.",
-          "7": "Contre Dc2, …b6 prépare le fou vers b7 et e4.",
-          "9": "Depuis b7, le fou devient votre arme centrale.",
-          "11": "Vendez le fou : la reprise de la dame coûte de la coordination.",
-          "13": "Roquez avant de fixer le centre.",
-          "15": "d6 maintient le centre restreint et prépare …Cbd7 puis …Ce4."
-        },
-        "6": {
-          "1": "Cf6 contrôle e4 avant de fixer un pion central.",
-          "3": "e6 ouvre le fou tout en gardant les options centrales.",
-          "5": "Clouez le cavalier qui soutient e4 : c’est l’arme Nimzo.",
           "7": "Prenez quand a3 le demande : les Blancs héritent de pions c doublés.",
           "9": "Roquez avant d’ouvrir les lignes.",
           "11": "Le cavalier quitte les clouages et vise le flanc dame abîmé.",
           "13": "b6 amène le fou vers a6, route directe vers c4.",
           "15": "Visez c4 immédiatement : le pion doublé devient une cible durable."
         },
-        "7": {
+        "6": {
           "1": "Cf6 contrôle e4 avant de fixer un pion central.",
           "3": "e6 ouvre le fou tout en gardant les options centrales.",
           "5": "Clouez le cavalier qui soutient e4 : c’est l’arme Nimzo.",
@@ -220,7 +131,7 @@
           "9": "Vendez le fou contre des pions endommagés.",
           "11": "c5 fait levier contre les pions c doublés."
         },
-        "8": {
+        "7": {
           "1": "Cf6 contrôle e4 avant de fixer un pion central.",
           "3": "e6 ouvre le fou tout en gardant les options centrales.",
           "5": "Le clouage lutte toujours pour e4 ; Cf3 renforce maintenant le centre avant votre frappe.",
@@ -229,7 +140,7 @@
           "11": "Cédez le fou seulement contre des dégâts structurels et des cases pour les cavaliers.",
           "13": "d6 restreint le centre : c’est le plan Hübner."
         },
-        "9": {
+        "8": {
           "1": "Cf6 contrôle e4 avant de fixer un pion central.",
           "3": "e6 ouvre le fou tout en gardant les options centrales.",
           "5": "Sans cavalier en c3, pas de clouage Nimzo : passez à …b6.",
@@ -259,6 +170,16 @@
           "12": "Les Blancs roquent avant de régler le centre, mais laissent c4 et d4 sous tension. Tu réponds …dxc4 et forces le fou à bouger encore.",
           "14": "Les Blancs reprennent et développent le fou, mais perdent du temps avec la même pièce. Tu réponds …Nbd7 et poursuis sans accroc."
         },
+        "3": {
+          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
+          "2": "Les Blancs prennent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …e6, en ouvrant le fou tout en restant flexible.",
+          "4": "Les Blancs développent et préparent e4, mais le cavalier devient une cible de clouage. Tu réponds …Bb4 et contestes e4 sans pion.",
+          "6": "Les Blancs protègent c3 et préparent e4, mais développent la dame tôt. Tu réponds …b6 et résous ton fou immédiatement.",
+          "8": "Les Blancs développent et contrôlent e5, mais tardent à contester ton clouage. Tu réponds …Bb7 et renforces le contrôle de e4.",
+          "10": "Les Blancs obligent le fou à se déclarer et gagnent la paire de fous, mais te donnent des cibles avec les pions doublés. Tu réponds …Bxc3+.",
+          "12": "Les Blancs reprennent sans abîmer les pions, mais placent la dame où des tempi pourront la chasser. Tu roques avant d'en profiter.",
+          "14": "Les Blancs consolident d4 et ouvrent le fou, mais ne créent aucune menace centrale. Tu réponds …d6 et gardes …e5 et …c5 en réserve."
+        },
         "4": {
           "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
           "2": "Les Blancs prennent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …e6, en ouvrant le fou tout en restant flexible.",
@@ -273,23 +194,13 @@
           "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
           "2": "Les Blancs prennent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …e6, en ouvrant le fou tout en restant flexible.",
           "4": "Les Blancs développent et préparent e4, mais le cavalier devient une cible de clouage. Tu réponds …Bb4 et contestes e4 sans pion.",
-          "6": "Les Blancs protègent c3 et préparent e4, mais développent la dame tôt. Tu réponds …b6 et résous ton fou immédiatement.",
-          "8": "Les Blancs développent et contrôlent e5, mais tardent à contester ton clouage. Tu réponds …Bb7 et renforces le contrôle de e4.",
-          "10": "Les Blancs obligent le fou à se déclarer et gagnent la paire de fous, mais te donnent des cibles avec les pions doublés. Tu réponds …Bxc3+.",
-          "12": "Les Blancs reprennent sans abîmer les pions, mais placent la dame où des tempi pourront la chasser. Tu roques avant d'en profiter.",
-          "14": "Les Blancs consolident d4 et ouvrent le fou, mais ne créent aucune menace centrale. Tu réponds …d6 et gardes …e5 et …c5 en réserve."
-        },
-        "6": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
-          "2": "Les Blancs prennent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …e6, en ouvrant le fou tout en restant flexible.",
-          "4": "Les Blancs développent et préparent e4, mais le cavalier devient une cible de clouage. Tu réponds …Bb4 et contestes e4 sans pion.",
           "6": "Les Blancs obligent le fou à se déclarer et gagnent la paire de fous, mais te donnent des cibles avec les pions doublés. Tu réponds …Bxc3+.",
           "8": "Les Blancs acceptent les pions c doublés pour la paire de fous et le contrôle du centre, mais créent des cibles fixes. Tu roques avant d'attaquer c4.",
           "10": "Les Blancs renforcent e4 et chassent les pièces de g4, mais affaiblissent le roi et les cases noires. Tu réponds …Ne8, en redirigeant vers d6.",
           "12": "Les Blancs construisent enfin le grand centre, mais il repose sur des pions doublés fragiles. Tu réponds …b6 et cibles c4 avec …Ba6.",
           "14": "Les Blancs développent agressivement vers l'aile roi, mais ne peuvent réparer c4. Tu réponds …Ba6 et attaques le pion faible."
         },
-        "7": {
+        "6": {
           "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
           "2": "Les Blancs prennent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …e6, en ouvrant le fou tout en restant flexible.",
           "4": "Les Blancs développent et préparent e4, mais le cavalier devient une cible de clouage. Tu réponds …Bb4 et contestes e4 sans pion.",
@@ -297,7 +208,7 @@
           "8": "Les Blancs obligent le fou à se déclarer et gagnent la paire de fous, mais te donnent des cibles avec les pions doublés. Tu réponds …Bxc3+.",
           "10": "Les Blancs acceptent les pions c doublés et gardent la paire de fous, mais c4 devient une cible permanente. Tu réponds …c5 immédiatement."
         },
-        "8": {
+        "7": {
           "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
           "2": "Les Blancs prennent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …e6, en ouvrant le fou tout en restant flexible.",
           "4": "Les Blancs développent et préparent e4, mais le cavalier devient une cible de clouage. Tu réponds …Bb4 et contestes e4 sans pion.",
@@ -306,7 +217,7 @@
           "10": "Les Blancs développent vers e4, mais offrent à ton fou un échange utile. Tu réponds …Bxc3+ et doubles les pions.",
           "12": "Les Blancs gardent la paire de fous et un large centre, mais acceptent des cibles fixes parmi les pions c. Tu réponds …d6 et construis un blocus solide."
         },
-        "9": {
+        "8": {
           "0": "Les Blancs s'emparent du centre et ouvrent le fou de dame, mais te donnent une cible fixe. Tu réponds …Nf6 et luttes pour e4.",
           "2": "Les Blancs prennent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …e6, en ouvrant le fou tout en restant flexible.",
           "4": "Les Blancs évitent entièrement le clouage et développent souplement, mais renoncent au centre le plus agressif. Tu passes à …b6 et contrôles e4.",

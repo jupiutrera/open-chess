@@ -4,298 +4,120 @@
       "title": "Rutyna na każdy ruch",
       "intro": "Większość partii poniżej poziomu mistrzowskiego rozstrzyga przeoczona groźba albo podstawka w jednym ruchu. Stała rutyna, powtarzana w każdym ruchu, wyłapuje jedno i drugie: jego ruch, twoje ruchy wymuszające, a na koniec kontrola podstawek.",
       "steps": [
-        "Krok pierwszy: co zmienił jego ruch? Ng5 wygląda na samotny skok skoczka, ale razem z gońcem atakuje f7 — dwóch napastników na pole bronione tylko przez króla. Zignorujesz to, a Nxf7 zaatakuje hetmana i wieżę.",
-        "Krok drugi: twoje szachy, bicia i ataki. Nxe5 zdobywa pionka. Krok trzeci, kontrola podstawek: w pozycji po twoim ruchu jakie są JEGO szachy, bicia i ataki? …Qg5 uderza jednocześnie w skoczka i w g2.",
-        "Dlaczego kontrola podstawek odrzuca tu 4.Nxe5?",
-        "Czarne właśnie zabrały ci wieżę i mają skoczki wszędzie. Zanim odbijesz, wykonaj krok drugi: najpierw szachy.",
-        "Białe właśnie zabrały ci hetmana na d8. Odbicie jest naturalne, ale najpierw sprawdź swoje szachy.",
-        "Czarne grożą matem …Qg2. Nie uciekaj w obronę z paniki: w rutynie szachy idą pierwsze.",
-        "Białe właśnie zdublowały wieże na linii e. Zastosuj rutynę do ICH ostatniej linii: co ten ruch zostawił za sobą?",
-        "Jaka kolejność sprawia, że rutyna działa w niedoczasie?"
+        "Ich ruch, twoje szachy, kontrola błędów.",
+        "Najpierw szach: widełki na króla i hetmana.",
+        "Hetman wygrany szachem — odbij później."
       ],
       "why": {
-        "2": "Po Nxe5 hetman skacze na g5 i atakuje dwa słabo bronione cele: skoczka i pionka g2, który osłania twojego króla. Dziesięć sekund pytania „co on może teraz zrobić?” ratuje całą partię.",
-        "3": "Ne6+ atakuje króla i hetmana, więc czarne muszą ruszyć królem i hetman pada. Kuszące Nxf1 odzyskuje wieżę, ale zostawia cię z dwiema figurami mniej. Szach, który wygrywa hetmana, ma pierwszeństwo przed każdym odbiciem.",
-        "4": "Twój skoczek na d2 jest atakowany. Nxf3+ ratuje go z tempem i dopiero potem Rxd8 odbiera hetmana: figura więcej. Natychmiastowe odbicie pozwala na Kxd2 i tracisz skoczka. Najpierw szach, potem odbicie.",
-        "5": "Qxb8+ odciąga skoczka od obrony e8, a Re8 daje mata: król jest zamknięty przez własne pionki i wieżę z h8. Spokojna obrona dałaby czarnym czas, by dać mata pierwsze.",
-        "6": "Król na g1 nie ma pola ucieczki, a twoja wieża z e8 patrzy przez białą wieżę na e6. Qxe1+ Rxe1 opróżnia e6 i Rxe1 to mat. Białe pominęły kontrolę: ostatnia linia bez „okienka” zawsze jest celem.",
-        "7": "Jego ruch może unieważnić twój plan, więc idzie pierwszy. Potem ruchy wymuszające, bo ograniczają odpowiedzi do policzenia. Kontrola podstawek jest ostatnia, bo sprawdza ruch, który naprawdę wybrałeś."
-      },
-      "options": {
-        "2": [
-          "Czarne odpowiadają …Qg5, atakując naraz e5 i g2",
-          "Czarne odpowiadają …Nxc2+, widełki na króla i wieżę",
-          "Czarne odpowiadają …Bc5 i łapią skoczka na e5"
-        ],
-        "7": [
-          "Jego groźba, moje ruchy wymuszające, potem kontrola",
-          "Najpierw mój plan, a jego groźba, gdy zostanie czas",
-          "Moje ruchy wymuszające, potem plan, a resztę pomijam"
-        ]
+        "1": "Ne6+ atakuje króla i hetmana; Kf7 wymuszone, Nxd4 wygrywa hetmana. Szachy przed odbiciami."
       }
     },
     "middlegame-practical-plan": {
       "title": "Plan: kilka ruchów z rzędu",
       "intro": "Brak planu? Zapytaj: „Gdybym mógł zagrać trzy ruchy z rzędu, jak dałbym mata?”. Odpowiedź wskazuje cel. Potem zapytaj, co temu przeszkadza, i najpierw zaatakuj tę figurę.",
       "steps": [
-        "Najpierw pomarz. Mając trzy wolne ruchy, białe zagrałyby e4, e5 i Qc2: pionek przegania skoczka z f6, a hetman z gońcem dają mata Qxh7. Znasz już cel, h7, i plan: e4–e5 oraz baterię b1–h7.",
-        "Potem się obudź: przeciwnik też się rusza. Skoczek f6 to jedyna figura, która trzyma h7, więc twoje prawdziwe ruchy celują w niego: e4, by go przegonić, albo wymiana, która go usunie. Liczenie, że przeoczy groźbę, przestaje działać wraz ze wzrostem rankingu.",
-        "Twój hetman stoi na h6. Gdybyś miał jeden wolny ruch, gdzie dałby mata? Znajdź figurę, która urzeczywistni ten pomysł.",
-        "Czarnopolowy goniec czarnych opuścił skrzydło królewskie. Wyobraź sobie trzy ruchy z rzędu przeciw g7 i zagraj pierwszy.",
-        "Twój hetman celuje w wieżę e1, ale broni jej biały hetman. Zapytaj, co blokuje twój pomysł, i to usuń.",
-        "Wymarzone pole dla twojego skoczka to f6, a potem Qg7. Pionek g6 i hetman d8 trzymają straż. Otwórz drogę.",
-        "Po co pytać „jak dałbym mata kilkoma ruchami z rzędu”?",
-        "Twój plan ma jedną oczywistą obronę. Jaki jest praktyczny wybór?"
+        "Najpierw wymarz mata; usuń jego obrońcę.",
+        "Wymarz mata Qg7: dodaj drugiego atakującego.",
+        "Obrońca przeciążony — skoczek wylądował na f6."
       ],
       "why": {
-        "2": "Qg7 byłoby matem, ale g7 ma tylko jednego napastnika. Nh5 dodaje drugiego, a jedyna obrona, …Qf6, wpada na Nxf6+. Nf5 wygląda podobnie, ale exf5 go bije: skoczek musi stanąć tam, gdzie żaden pionek go nie zbije.",
-        "3": "Marzenie to Qh6, Bg5–f6 i mat Qg7. Qh6 to zaczyna; po Bg5 goniec jest o krok od f6. …f6 to jedyna zapora, ale przestaje bronić e6 i Bxe6+ zdobywa figurę z szachem. Bxf7+ tylko oddaje gońca.",
-        "4": "Tylko hetman z e4 trzyma e1. Bxf3 wymusza wybór: Qxf3 zostawia wieżę na Qxe1+, a gxf3 odsłania króla. Natychmiastowe bicie na e1 przegrywa po Qxe1: najpierw trzeba odciągnąć obrońcę.",
-        "5": "Nh5 grozi matem Qg7. Bicie gxh5 otwiera linię g, ale oddaje f6 drugiemu skoczkowi: Nf6+ atakuje króla i hetmana. Natychmiastowe Nf6+ przegrywa po Qxf6, bo hetman nie jest jeszcze przeciążony.",
-        "6": "Marzenie to nie wariant, który dostaniesz. To mapa: wskazuje słabe pole (h7, g7) i figurę, która go broni, więc każdy prawdziwy ruch służy planowi: przegonić, wymienić albo odciągnąć tego obrońcę.",
-        "7": "Groźba łatwa do odparcia marnuje tempo. Przygotuj ją, przegoń obrońcę, dodaj napastnika, aby jego jedyna obrona osłabiła coś innego. Tak właśnie …Qf6 i …f6 straciły materiał w zadaniach powyżej."
-      },
-      "options": {
-        "6": [
-          "Pokazuje cel i którego obrońcę trzeba usunąć",
-          "Znajduje wymuszonego mata, którego rywal nie zatrzyma",
-          "Każe ruszać tylko hetmanem aż do mata"
-        ],
-        "7": [
-          "Przygotować go tak, by obrona coś rywala kosztowała",
-          "Zagrać od razu i liczyć, że przeoczy obronę",
-          "Porzucić pomysł i wymieniać figury do równowagi"
-        ]
+        "1": "Nh5 dokłada drugiego atakującego na g7; jedyna obrona Qf6 wpada w Nxf6+. Nf5 przegrywa z exf5."
       }
     },
     "middlegame-practical-castled-king": {
       "title": "Atak na króla po roszadzie",
       "intro": "Król po roszadzie jest bezpieczny, ale nie nietykalny. Przygotuj dźwignię, policz atakujące figury i dopiero potem poświęć. Ten sam atak często wygrywa materiał, nawet gdy mat zostanie obroniony.",
       "steps": [
-        "Oba króle są na skrzydle królewskim, więc h4–h5 nie jest darmowe: każdy ruch piona osłabia też twoją osłonę. To plan tylko przy stabilnym centrum i figurach za pionami. Czarne …g6 jest hakiem, który twój pion h może atakować.",
-        "Przed ofiarą policz, kto może dołączyć po pierwszym ciosie. Goniec od razu bije h7; hetman może wejść przez d3, a skoczek z f3 skoczyć na g5. Jeśli tylko król chroni mur, dwóch dodatkowych atakujących ma znaczenie.",
-        "Czarne właśnie wykonały roszadę. Otwórz osłonę króla klasyczną ofiarą gońca.",
-        "Twój hetman stoi na h6, ale h7 nadal jest bronione. Dodaj brakującego atakującego bez pośpiechu z ofiarą.",
-        "Wieża jest już w trzecim rzędzie. Użyj jej, aby obnażyć króla, nawet jeśli czarne mogą raz zablokować.",
-        "Wygrywający atak nie musi kończyć się matem. Usuń gońca, a potem użyj h7, aby odsunąć króla od hetmana.",
-        "Dlaczego marsz pionów na tym samym skrzydle jest zobowiązaniem, a nie wyborem domyślnym?",
-        "Zagraj atak: najpierw podnieś wieżę, potem otwórz h7 i użyj linii h. Nie składaj ofiary, zanim wieża będzie gotowa."
+        "Policz atakujących na h7 przed poświęceniem.",
+        "Poświęcenie na h7: najpierw policz atakujących.",
+        "Król wyciągnięty — atak trwa."
       ],
       "why": {
-        "2": "Bxh7+ działa, bo …Kxh7 wyciąga króla: Ng5+ i Qd3+ dodają dwóch atakujących z szaciem, a Qg3 utrzymuje go odkrytego. Roszada najpierw wygląda bezpiecznie, ale pozwala …f6 i okno się zamyka.",
-        "3": "Rf3 przygotowuje Rh3. Po …Bf8, Qxh7+! ściąga króla na linię h, a wieża kończy. Natychmiastowe Qxh7+ zawodzi: król bije i żadna wieża nie jest gotowa dołączyć.",
-        "4": "Rxh3+ to prawdziwa ofiara: …Nh7 blokuje, lecz Rxh7+ usuwa tego obrońcę i Qh5 jest matem. Najpierw Qh5 spotyka się z …Nxh5; kolejność szachów decyduje o wszystkim.",
-        "5": "Rxd5 zaprasza …Qxd5, po czym Bxh7+ odciąga króla, a Qxd5 wygrywa hetmana. Najpierw Bxh7+ tylko traci gońca: obrońcę d5 trzeba było usunąć przed ofiarą.",
-        "6": "Gdy oba króle są na jednym skrzydle, twoje piony atakujące i tarcza obronna to te same piony. Pchaj je tylko wtedy, gdy centrum jest stabilne albo jego figury nie mogą kontratakować."
-      },
-      "options": {
-        "6": [
-          "Porusza te same piony, które osłaniają twojego króla",
-          "Jest powolny, ponieważ piony nie mogą bić figur",
-          "Blokuje wszystkie wieże i gońce stojące za nimi"
-        ]
+        "1": "Bxh7+ wyciąga króla; Ng5+ i Qd3+ dokładają atakujących z szachem, Qg3 trzyma go odsłoniętego."
       }
     },
     "middlegame-practical-opposite-castling": {
       "title": "Wyścigi przy roszadach na przeciwne skrzydła",
       "intro": "Gdy króle roszują na przeciwnych skrzydłach, marsze pionów niewiele kosztują, a czas staje się walutą. Zwykle nie wygrywa najdalej wysunięty pion, lecz strona, która pierwsza otworzy linię do króla.",
       "steps": [
-        "Roszada na przeciwne skrzydła zmienia cenę marszu pionów: piony, które rzucasz naprzód, nie osłaniają twojego króla. Białe atakują g6 przez h4–h5; czarne odpowiadają …b5 i presją na c2 oraz b2.",
-        "Gdy piony się stykają, normalnym wyborem jest wymiana, a nie przejście obok. hxg6 otwiera linię h dla wieży; zamknięcie linii daje królowi czas na reorganizację. Otwarte linie są prawdziwą metą wyścigu.",
-        "Czarne hetman i wieża są już blisko, ale g3 nadal jest solidne. Rozpocznij dźwignię pionową, która ją zawali.",
-        "Biały pion jest już na b5, a czarny król na c8. Użyj piona jako tarana, nie jako ozdoby.",
-        "Biała wieża jest w trzecim rzędzie, a czarny król ma wokół tylko piony. Wybierz właściwy pierwszy szach.",
-        "Czarny hetman jest wewnątrz pozycji białych, a obie wieże mogą użyć linii h. Zbij ostatni pion przed królem.",
-        "Biały król jest daleko na a1, więc atak może zainwestować materiał. Usuń piona g6, który nie wpuszcza hetmana.",
-        "Jaki jest pierwszy cel marszu pionów przy roszadach na przeciwne skrzydła?",
-        "Poprowadź atak czarnych: użyj piona h jako dźwigni, otwórz osłonę i wprowadź hetmana tylko wtedy, gdy nie może zostać zbity."
+        "Burze pionów otwierają linie, nie wyścig do promocji.",
+        "Najpierw dźwignia: otwórz g3, zanim wejdzie hetman.",
+        "Linia otwarta — hetman wchodzi bezpiecznie."
       ],
       "why": {
-        "2": "Najpierw …h4 jest kluczowe: po …hxg3+ białe muszą bić pionem f, i dopiero wtedy Qxg3+ jest bezpieczne. Natychmiastowe bicie na g3 traci hetmana po fxg3.",
-        "3": "b6 atakuje hetmana i zepycha go z linii c. Wtedy Qxc5+ jest bezpieczne, ponieważ hetman nie broni już c5. Zagranie Qxc5 najpierw tylko wymienia hetmany i marnuje moment ataku.",
-        "4": "Qxh7+ musi być pierwsze, aby …Kxh7 postawiło króla na linii h przed Rh3+. Odwrotna kolejność zawodzi: po Rh3 czarne grają …h6 i utrzymują linię zamkniętą.",
-        "5": "Rxh2+ ściąga króla na linię h; po Kxh2 druga wieża wchodzi na h8 z szachem. Qxe2 natomiast wymienia atakującą figurę, która umożliwiła inwazję, i atak znika.",
-        "6": "Rxg6+ odciąga piona h; po hxg6 hetman wchodzi z szachem i wygrywa wieżę f7. Natychmiastowe Qxg6+ w praktyce jest niemożliwe, bo hxg6 po prostu go bije.",
-        "7": "Pion jest otwieraczem: jego zadaniem jest stworzyć kontakt i otworzyć linie dla hetmana oraz wież. Promocja to odległy bonus, a przestrzeń bez otwartej linii często daje królowi czas."
-      },
-      "options": {
-        "7": [
-          "Otworzyć linię albo zedrzeć piony wokół króla",
-          "Posunąć piona jak najdalej w stronę promocji",
-          "Zdobyć dość przestrzeni, by unieruchomić wszystkie jego figury"
-        ]
+        "1": "h4 najpierw wymusza odbicie fxg3; dopiero wtedy Qxg3+ jest bezpieczne. Natychmiastowe hxg3 traci hetmana po fxg3."
       }
     },
     "middlegame-practical-uncastled-king": {
       "title": "Król uwięziony w centrum",
       "intro": "Król bez roszady jest tymczasowym celem. Otwórz centrum, używaj szachów do zyskiwania czasu i uderz, zanim jeden spokojny ruch pozwoli królowi uciec.",
       "steps": [
-        "Król w centrum nie przegrywa sam z siebie. Niebezpieczeństwem jest czas: każdy szach kosztuje obrońcę ruch i może utrzymać króla dokładnie tam, gdzie otworzą się linie. Tu czarne są blisko roszady, więc trzeba to wykorzystać natychmiast.",
-        "Linia e jest naturalną drogą do króla bez roszady. Postaw na niej wieżę, usuń figury blokujące ją i otwórz centrum przed liczeniem materiału. Jeśli każda odpowiedź jest wymuszona, król nigdy nie dostaje potrzebnego tempa.",
-        "Biały skoczek atakuje obie czarne wieże. Zamiast biernego ratowania, ukarz króla wciąż stojącego na e1.",
-        "Czarny król wciąż jest na e8. Zmuś go do ruchu, zanim wyślesz skoczka w pozycję.",
-        "Czarne są prawie bezpieczne, ale goniec na d4 jest słaby. Użyj pozycji króla, aby zaatakować go z tempem.",
-        "Czarny skoczek na d3 blokuje twoje figury. Wybierz kolejność, która usuwa go i otwiera drogę do króla.",
-        "Dlaczego atakujący musi się spieszyć przeciwko królowi bez roszady?",
-        "Zagraj czarnymi: ofiarą wieży otwórz króla bez roszady, najpierw kontynuuj szachy, a dopiero potem zbieraj materiał."
+        "Król w centrum: uderz, zanim roszada zamknie okno.",
+        "Poświęcenie wieży: rozbij osłonę, najpierw szach.",
+        "Osłona rozbita — hetman wygrany szachami."
       ],
       "why": {
-        "2": "Rxe4+ poświęca wieżę, aby zniszczyć osłonę: po dxe4 hetman szachuje, a pion d wreszcie bije białego hetmana. …Rc8 ratuje jedną wieżę, ale traci drugą i pozwala białym się umocnić.",
-        "3": "Najpierw Qh5+ spycha króla na d8, więc Nf7+ wchodzi z szachem i atakuje wieżę. Natychmiastowe Nf7 nie jest widelcem z tempem: czarne po prostu grają Qxf7.",
-        "4": "Bb5+ wymusza …Bd7, a Bxd7+ usuwa obrońcę przy zachowaniu inicjatywy. Dopiero wtedy hetman ma wolną drogę na d4. Bxf5 wygrywa tylko piona i daje czarnym czas na reorganizację.",
-        "5": "Najpierw Bxd3 usuwa skoczka. Gdy goniec odbije, e2 jest puste i Re1+ wreszcie używa linii e. Re1 najpierw przegrywa taktycznie, ponieważ skoczek może bić na e1.",
-        "6": "Cel jest tymczasowy. Jeśli król zrozzuje albo centrum się zamknie, te same szachy mogą stać się nieszkodliwe. Uderzaj, gdy każda odpowiedź jest wymuszona; nie tracę kluczowego tempa na zbieranie luźnego materiału."
-      },
-      "options": {
-        "6": [
-          "Jeden spokojny ruch obronny może zamknąć okno taktyczne",
-          "Centralne króle stają się silniejsze po każdym szachu",
-          "Otwarte linie tracą wartość, gdy hetmany pozostają na planszy"
-        ]
+        "1": "Rxe4+ rozbija osłonę; dxe4 Qxe4+ Qe3 dxe3 wygrywa hetmana. Ratowanie wież traci obie powoli."
       }
     },
     "middlegame-practical-defence": {
       "title": "Aktywna obrona pod atakiem",
       "intro": "Bierna obrona rzadko wytrzymuje długo. Atakuj wrogie figury atakujące, wymieniaj właściwe z nich i zachowaj dość aktywności, by tworzyć kontrgrę.",
       "steps": [
-        "Pierwsze pytanie obronne nie brzmi „dokąd ucieka mój król?”, lecz „którą atakującą figurę mogę zaatakować?”. Czarne hetman i goniec współpracują na g2. Obrońca atakujący hetmana może zmienić cały rachunek.",
-        "Przy mniejszym materiale złym odruchem jest wymiana własnych aktywnych figur i nadzieja. Zachowaj kontrgrę, ale wymieniaj figury atakujące ciebie. Tu białe najpierw aktywizują wieżę i dopiero potem odzyskują skoczka.",
-        "Goniec wszedł na h3, a g2 jest związany. Odpowiedz na inwazję obrońcą, który kontratakuje.",
-        "Czarne poświęciły gońca przy twoim królu. Ogranicz szkody i zbuduj ostatnią tarczę obronną.",
-        "Hetman i goniec są w twoim skrzydle królewskim. Wymuś wymianę, która usuwa atak, zamiast ruszać króla.",
-        "Białe mają mniej materiału, a czarny skoczek atakuje. Użyj aktywności, aby zrobić bezpieczne bicie przed jego wykonaniem.",
-        "Broniąc gorszej pozycji, która wymiana jest zwykle poprawna?"
+        "Broń, atakując ich atakującego hetmana.",
+        "Najpierw atakuj hetmana, potem weź gońca.",
+        "Hetman przepędzony — goniec bezpiecznie wzięty."
       ],
       "why": {
-        "2": "Nh4 najpierw atakuje hetmana, więc musi on opuścić linię g6–g2; dopiero wtedy wieża może bezpiecznie zbić gońca. Bierne Kh1 nie jest obroną: Qxg2 to mat w jednym.",
-        "3": "gxh3 usuwa najeżdżającą figurę, nawet jeśli hetman odbije piona. Nh2 osłania potem g4 i kluczowe jasne pola wokół króla. Kh1 zostawia współpracę hetmana i skoczka nietkniętą oraz traci inicjatywę.",
-        "4": "Nh4 ponownie zaczyna od ataku na hetmana. Gdy wchodzi na g4, Qxh3 usuwa gońca, a hetmany zostają wymienione. Kh1 przegrywa od razu przez Qxg2 mat, ponieważ pion g jest związany.",
-        "5": "Rg3 atakuje hetmana i spycha go z linii h; potem Nxh4 naprawdę zdobywa skoczka, bo Qxh4 już nie istnieje. Najpierw Nxh4 oddaje skoczka od razu hetmanowi.",
-        "6": "Uproszczenie pomaga tylko wtedy, gdy usuwa siłę ataku przeciwnika. Jeśli zlikwidujesz także własne aktywne figury, obrońca pozostaje bierny i nadal gorszy. Kontrgra zmusza przeciwnika do zwolnienia."
-      },
-      "options": {
-        "6": [
-          "Wymień ich aktywnych napastników i zachowaj figury kontrgry",
-          "Wymień swoją najbardziej aktywną figurę, zanim się odsłoni",
-          "Wymień jak najwięcej figur, niezależnie od ich aktywności"
-        ]
+        "1": "Nh4 atakuje hetmana, zmuszając ją do opuszczenia linii g6-g2; dopiero wtedy Rxh3 bezpiecznie usuwa gońca."
       }
     },
     "middlegame-practical-conversion": {
       "title": "Zamień przewagę na zwycięstwo",
       "intro": "Przewaga nie jest punktem na tablicy wyników. Zamień ją w coś trwałego: materiał, wygrywającą końcówkę, wolnego piona albo bezpośredniego mata.",
       "steps": [
-        "Przed konwersją nazwij swój prawdziwy atut. Tu nie jest to abstrakcyjne „jestem lepszy”, lecz daleko wysunięty pion a. Poprawna konwersja najpierw usuwa kontrgrę hetmana, a potem pozwala pionowi rozstrzygnąć partię.",
-        "Dominację też trzeba spieniężyć. Czasem zwycięska konwersja nie jest natychmiastowym uproszczeniem: najpierw zwiększ atak, a wymianę przyjmij dokładnie wtedy, gdy prowadzi do materiału albo czystej końcówki.",
-        "Czarny hetman atakuje twojego i broni go tylko goniec. Zamień tę kruchą ochronę w trwałe zdobycie figury.",
-        "Czarne mają dynamiczną presję, ale zniknie, jeśli nie stanie się materiałem. Wymuś wymianę hetmanów dokładnie we właściwym momencie.",
-        "Białe figury dominują na skrzydle królewskim, ale dominacja jest tymczasowa. Spienięż ją atakiem, a potem uprość na własnych warunkach.",
-        "Pion a jest atutem, lecz czarny hetman może tworzyć kontrgrę. Wybierz sekwencję konwersji, która czyni wolnego piona decydującym.",
-        "Gdy wygrywasz, co sprawia, że uproszczenie jest poprawne?",
-        "Zagraj białymi: zneutralizuj kontrgrę hetmana przed posunięciem wolnego piona, potem ostrożnie zamień dodatkowy materiał na zwycięstwo."
+        "Wymień kontratak, zachowaj swój atut.",
+        "Wymuszona wymiana wygrywa gońca: konwertuj teraz.",
+        "Hetmani wymienieni, goniec zostaje — konwersja skończona."
       ],
       "why": {
-        "2": "Qxb4 wymusza Bxb4, a Rxb4 odzyskuje gońca z zyskiem: hetmany znikają, a białe zachowują dodatnią figurę. Wycofanie Qa2 pozostawia czarne aktywne i wciąż z pionem więcej.",
-        "3": "Qd4+ jest najpierw szachem, więc białe nie mają czasu uratować wieży g1. Po wymianie hetmanów król zostaje ściągnięty na e3, a Rxg1 ją wygrywa. Natychmiastowe zabranie wieży pozwala Kxg1 odbić i zostawia czarne bez niczego konkretnego.",
-        "4": "Rxh6 zaczyna od rozbicia osłony. Gdy czarne proponują hetmany przez Qe5, przyjęcie jest poprawne, bo dxe5 odsłania gońca h5 i Rxh5 go zdobywa. Jeśli białe zagrają Qe5 najpierw, czarne po prostu biją hetmana przez Qxe5.",
-        "5": "Qxc5+ najpierw usuwa hetmana i zmusza króla do odbicia; dopiero wtedy a7 staje się przytłaczające. Natychmiastowe a7 zawodzi przez Qxg1+ i niszczycielski kontratak przed promocją.",
-        "6": "Wygrywających pozycji nie upraszcza się z przyzwyczajenia. Wymieniaj figury dające przeciwnikowi kontrgrę, zachowując piona, figurę albo atak, który daje ci zwycięstwo. Inaczej uproszczenie może być przegrywającym błędem."
-      },
-      "options": {
-        "6": [
-          "Usuwa kontrgrę i zachowuje twój decydujący atut",
-          "Jest zawsze poprawne, gdy masz jednego piona więcej",
-          "Zmniejsza liczenie, nawet jeśli oddaje główny atut"
-        ]
+        "1": "Qxb4 zmusza Bxb4, Rxb4 odbija: hetmani znikają, dodatkowy goniec zostaje. Cofnięcie zostawia czarnych z pionem więcej."
       }
     },
     "middlegame-practical-opening-plans": {
       "title": "Plany środkowej gry według rodzin otwarć",
       "intro": "Nie zapamiętuj tylko ruchów. Poznaj strukturę pionów tworzoną przez twoje otwarcie: co chroni, która figura trudno się rozwija i która dźwignia pionowa zmienia pozycję.",
       "steps": [
-        "Rodziny otwarć są rodzinami struktur. Trójkąt londyński ma utrzymać solidne d4, użyć e5 jako przedpolu i później przygotować e4. Gdy czarne atakują podstawę przez …c5, pierwsze pytanie brzmi, jak struktura przetrwa.",
-        "Klasyczne obrony opierają się na wyzwalających przebiciach pionowych. W Caro-Kann Advance czarne szybko uderzają w d4 przez …c5. W strukturach gambitu hetmanowego problematyczną figurą jest często goniec c8: …b6 rozwiązuje ten problem, zachowując …c5 w zapasie.",
-        "Czarne właśnie zaatakowały podstawę d4 londyńskiego trójkąta. Wybierz ruch, który pozwala strukturze nadal spełniać swoją rolę.",
-        "Czarne zbiły wiedeńskiego piona na f4. Zanim pomyślisz o jego odzyskaniu, użyj centralnego atutu, który białe już mają.",
-        "Białe zbudowały idealne centrum c3+d4 z Alapina. Zaatakuj je, zanim piony zaczną toczyć się naprzód.",
-        "Hetman skandynawski jest aktywny na a5, ale odsłonięty. Zbuduj odwrót i strukturę zamiast gonić natychmiastowe sztuczki.",
-        "Białe właśnie posunęły e5, tworząc łańcuch pionów. Znajdź dźwignię Caro-Kann przeciwko jej podstawie.",
-        "Czarne prawie ukończyły rozwój, ale goniec c8 nie ma przyszłości. Wybierz strukturalny plan.",
-        "Które pytanie najlepiej identyfikuje plan środkowej gry dla rodziny otwarć?"
+        "Rodziny struktur: najpierw solidna podstawa.",
+        "Podstawa atakowana: najpierw wzmocnij d4.",
+        "Podstawa wzmocniona — struktura solidna."
       ],
       "why": {
-        "2": "c3 wzmacnia d4 i utrzymuje piramidę nietkniętą; białe nadal mogą się rozwijać i później celować w e4. Bicie dxc5 oddaje silny punkt centralny i daje czarnym łatwy rozwój po Bxc5.",
-        "3": "e5 używa wysuniętego piona, aby przepędzić skoczka f6, zanim się ustabilizuje. Kuszące Bc4 rozwija figurę, ale zostawia skoczka stabilnego i daje czarnym czas na …c6 oraz …d5 w centrum.",
-        "4": "…d5 natychmiast kontestuje centrum i nie pozwala białym utrzymać obu pionów bez oporu. …Nf6 wygląda naturalnie, lecz d5 i e5 mogą przepędzać go z tempem, podczas gdy centrum rośnie.",
-        "5": "…c6 kontroluje d5 i daje hetmanowi spokojny odwrót na c7, więc czarne rozwijają się przez …Bf5, …e6 i …Nbd7. Pozornie ambitne …e5 rozluźnia napięcie i po prostu przegrywa walkę o centrum po dxe5.",
-        "6": "…c5 atakuje d4 od razu, zanim białe wygodnie obronią łańcuch przez c3 i Nf3. …e6 jest solidne, ale zamyka gońca c8 w środku i na razie zostawia łańcuch bez presji.",
-        "7": "…b6 przygotowuje …Bb7, daje gońcowi prawdziwą przekątną i zachowuje …c5 jako centralne przebicie wyzwalające. …Qe8 jest tylko biernym przestawieniem: ani nie rozwija gońca, ani nie kontestuje centrum białych.",
-        "8": "Struktura otwarcia mówi, gdzie jest dźwignia. Ruchy rozwojowe są konieczne, ale plan zaczyna się wtedy, gdy wiesz, które przebicie pionowe wyzwala twoje figury lub niszczy ich łańcuch."
-      },
-      "options": {
-        "8": [
-          "Która dźwignia pionowa uwalnia moje figury albo atakuje ich podstawę?",
-          "Którą figurę mogę poruszyć dwa razy przed końcem rozwoju?",
-          "Jak szybko mogę skopiować ostatni ruch przeciwnika?"
-        ]
+        "1": "c3 wzmacnia d4, piramida nienaruszona, e4 nadal możliwe później. dxc5 uwalnia centrum dla łatwego rozwoju."
       }
     },
     "middlegame-practical-amateur-errors": {
       "title": "Karz typowe błędy amatorów",
       "intro": "Partie klubowe powtarzają te same błędy: zbieranie pionów hetmanem, wczesne wypady hetmana, ostatni rząd bez luftu i branie materiału przy odsłoniętym królu. Poznaj standardową karę za każdy z nich.",
       "steps": [
-        "Większość błędów amatorów ma wspólny korzeń: ruch, który coś zdobywa, ale ignoruje następną możliwość przeciwnika. Gdy przeciwnik coś bierze, wykonaj za niego rutynę: jakie szachy, bicia i groźby umożliwiło to bicie?",
-        "Białe właśnie zbiły piona e5 skoczkiem. Ukarz chciwość podwójnym atakiem.",
-        "Biały hetman wyszedł wcześnie i ponownie celuje w f7. Bez paniki: na wczesnego hetmana odpowiedz rozwojem.",
-        "Czarny hetman zbił piona b2 i jest głęboko w twojej pozycji. Odetnij mu odwrót.",
-        "Czarny król nie ma pola ucieczki, a f7 broni tylko król. Wykorzystaj ostatni rząd.",
-        "Biały skoczek właśnie zaatakował widełkami twoje wieże. Zignoruj materiał i najpierw spójrz na białego króla.",
-        "Jaka jest wspólna lekcja tych kar?",
-        "Zagraj białymi po tym, jak hetman zbił b2: złap go, zbierz materiał i zamień przewagę hetmana bez oddawania szachów."
+        "Chciwość dopuszcza wymuszone odpowiedzi: ukarz je.",
+        "Ukarz chciwość: podwójny atak teraz.",
+        "Podwójny atak trafił — chciwość ukarana."
       ],
       "why": {
-        "1": "Qg5 atakuje jednocześnie skoczka e5 i piona g2. Białe nie mogą utrzymać wszystkiego, a czarne odzyskują materiał aktywnymi figurami. …d5 jest mniej jasne: po Bxd5 białe zachowują dodatkowego piona.",
-        "2": "Nf6 rozwija figurę, blokuje linię f przed f7 i przygotowuje szybką roszadę. Wypad hetmana nic nie dał, a białe muszą tracić czas, aby go przestawić. Bierne ruchy pionami oddałyby czas, który kosztował wypad hetmana.",
-        "3": "Na4 atakuje hetmana i zamyka mu wyjścia. Może tylko zbić wieżę a1, a Qxa1 zdobywa hetmana za wieżę i piona. To klasyczna cena zatrutego piona b2.",
-        "4": "Qxf7+ spycha króla na h8, a potem Qf8+ poświęca hetmana, aby odciągnąć wieżę e8: Rxf8 to mat, bo żaden ruch pionem nie dał królowi luftu. Wcześniejsze spokojne …h6 zapobiegłoby temu wszystkiemu.",
-        "5": "Nc2+ wymusza Kf1, ponieważ d2 i d1 kontroluje wieża d8. Następnie Rd1 daje mata. Przestawienie atakowanej wieży pozwoliłoby białym zachować materiał; szachy idą przed ratowaniem figur.",
-        "6": "Błędy wyglądają różnie, ale każdy gracz zatrzymał się na „coś zdobywam”. Kara wynika z szachów, bić i gróźb, na które to bicie pozwoliło. Rutyna pomaga zarówno nie popełniać tych błędów, jak i ich nie przeoczyć."
-      },
-      "options": {
-        "6": [
-          "Każde bicie lub wypad trzeba sprawdzić pod kątem wymuszających odpowiedzi rywala",
-          "Materiał zawsze należy przyjmować, gdy przeciwnik go oferuje",
-          "Hetmany powinny wcześnie zniknąć z planszy, aby uniknąć niebezpieczeństwa"
-        ]
+        "1": "Qg5 atakuje skoczka e5 i piona g2 razem; białe nie uratują obu. Chciwość sfinansowała twój atak."
       }
     },
     "middlegame-practical-decisions": {
       "title": "Praktyczne decyzje przy szachownicy",
       "intro": "Silni gracze praktyczni nie liczą wszystkiego. Wychwytują krytyczny moment, porównują zagrożenia obu stron i wybierają ruch, który daje największą presję przy najmniejszym ryzyku.",
       "steps": [
-        "Wydawaj czas tam, gdzie ma znaczenie. Pozycja z szachami, wiązaniem, słabo bronionymi bierkami lub wyścigiem zagrożeń jest krytyczna; spokojny manewr nie. Tu skoczek e3 jest związany królem przez hetmana b6: to sygnał, by się zatrzymać i przyjrzeć.",
-        "Gdy obie strony atakują, licz ruchy, a nie bierki. Zapytaj: „jeśli zignoruję jego zagrożenie, czy moje jest szybsze albo bardziej wymuszone?”. Groźba mata lub szach może przeważyć nad materiałem i odwrócić gorszą pozycję.",
-        "Skoczek e3 jest związany i nie może ruszyć. Wybierz spokojny ruch, który dodaje presji, zamiast się spieszyć.",
-        "Skoczek d4 atakuje twoją wieżę f3. Zanim uratujesz materiał, porównaj go z największym zagrożeniem, jakie możesz stworzyć.",
-        "Masz mniej materiału, a Czarny grozi twojemu królowi. Znajdź atak szybszy niż atak Czarnego.",
-        "Czarny właśnie wysunął pionka f i osłabił długą przekątną. Stwórz zagrożenie, które wymusza kolejną koncesję.",
-        "Biały król stoi na f1, a większość bierek białych jest nierozwinięta. Wprowadź do ataku swoją ostatnią bierną bierkę.",
-        "Twoja wieża jest atakowana. Jakie jest pierwsze praktyczne pytanie?"
+        "Pozycja krytyczna: dodaj atakujących, myśl tam.",
+        "Przypnij ich: cicho dodaj trzeciego atakującego.",
+        "Trzeci atakujący dodany — przypięta figura pada."
       ],
       "why": {
-        "2": "Rae8 dodaje trzeciego napastnika do związanego skoczka. Biały nie może dołożyć wystarczających obrońców, więc Czarny wygrywa go następnym ruchem. Natychmiastowe bicie jest przedwczesne: …Rxe3 Rxe3 zostawia Czarnego bez wygrywającej kontynuacji.",
-        "3": "Rh3 ratuje wieżę pod groźbą mata na h7. Czarny musi zablokować …Bh4, a po …Qxh4 Qxh4 Rxh4 wygrywa hetmana. Zwykłe odwroty jak Rg3 czy Rd3 tracą czas i zostawiają Czarnemu komfortową grę.",
-        "4": "Qh2 grozi matem Qh7. Atak Czarnego przychodzi o ruch za późno, więc …Qxc2+ wymusza tylko wymianę, a po Kxc2 Biały ma o jakość więcej. Ruchy obronne jak Kb1 pozwalają Czarnemu kontynuować atak.",
-        "5": "Qc3 tworzy baterię z gońcem b2 i grozi matem Qg7. Po …f6 c5 atakuje gońca d6, a Czarny nie może utrzymać naraz gońca i pionka c6. Spokojne f4 pozwoliłoby Czarnemu zreorganizować się.",
-        "6": "Rae8 podwaja wieże, zanim Biały się rozplącze. Po Nf3 …Re2 wdziera się na drugi rząd, a na d4 odpowiada …Bxd4. Kuszące …Rxg4 jest wolniejsze i pozwala Białemu się rozwijać.",
-        "7": "Zagrożenia materiałem się liczą, ale silniejsze przeciwzagrożenie może je unieważnić. Najpierw porównaj najbardziej wymuszone pomysły; jeśli żadne nie działa, wybierz najbezpieczniejsze pole, nie marnując zegara."
-      },
-      "options": {
-        "7": [
-          "Czy mam silniejsze zagrożenie niż ratunek wieży?",
-          "Które pole jest dla wieży najbezpieczniejsze na dłuższą metę?",
-          "Czy mogę poświęcić temu ruchowi najwięcej czasu dla pewności?"
-        ]
+        "1": "Rae8 dokłada trzeciego atakującego na przypiętego skoczka e3; białe nie dodadzą obrońców, Rxe3 wygrywa figurę."
       }
     }
   }

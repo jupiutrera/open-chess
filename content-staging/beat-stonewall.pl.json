@@ -1,264 +1,176 @@
 {
- "lessons": {
-  "beat-stonewall-setup": {
-   "title": "Przełam Stonewall już od pierwszego posunięcia",
-   "intro": "Białe budują mur na e3 i f4, by rozpocząć atak na skrzydło królewskie. Odpowiedź: uderz w d4 ruchem ...c5, zaatakuj atakującego gońca ruchem ...Gd6 i wykorzystaj słabe pole e4, które zostawiają piony białych",
-   "steps": [
-    "Przeciw Stonewall: piony na d5 i c5, goniec na d6 atakujący najlepszego atakującego gońca białych oraz ...b6 przygotowujące ...Gb7. Mur białych kontroluje e5, lecz zostawia e4 słabe — to twoje długoterminowe pole",
-    "Zagraj główną linię przeciw Stonewall. Zapamiętaj kolejność: najpierw ...c5, potem ...Gd6, potem ...b6",
-    "Główna linia z pamięci",
-    "Dlaczego ...Gd6 następuje przed roszadą?",
-    "Białe od razu grają f4. Uderz ruchem ...c5, a potem uwolnij gońca c8 ruchem ...Gf5",
-    "Wczesna linia z f4 z pamięci",
-    "Białe opóźniają Sf3. Z pamięci: ten sam schemat ...c5, ...Gd6, ...b6",
-    "Białe rozwijają skoczka przed c3. Z pamięci: ...b6 i ...Gb7 walczą o długą przekątną",
-    "Wzorzec jest zawsze ten sam: ...c5 uderza w d4, ...Gd6 lub ...Gf5 radzi sobie z atakującym gońcem, a słabe pole e4 pozostaje. Mur białych jest solidny, ale powolny — twoje bierki przejmują inicjatywę"
-   ],
-   "why": {
-    "3": "Cały atak białych opiera się na Gd3 celującym w h7. ...Gd6 oferuje wymianę; jeśli białe wymienią, hetman odbije i atak straci główną bierkę. Roszadę można odłożyć o jedno posunięcie"
-   },
-   "options": {
-    "3": [
-     "Uderza ona w najlepszego atakującego gońca białych i kontroluje e5",
-     "Przygotowuje od razu ...e5 i przełamuje centrum, nim białe zrobią roszadę",
-     "Zyskuje piona na f4, atakowanego dwukrotnie i bronionego tylko raz"
-    ]
-   },
-   "notes": {
-    "1": {
-     "1": "Zajmij centrum. Stonewall to także system czarnych: ten sam schemat działa przy odwróconych kolorach",
-     "3": "Rozwijaj się i obserwuj e4. Mur białych na e3 i f4 zostawi e4 słabe — to twoja przyszła pozycja wysunięta",
-     "5": "Wesprzyj d5 i uwolnij gońca f8. Goniec c8 to problematyczna bierka, więc zaplanuj mu trasę",
-     "7": "Uderz w d4 natychmiast. Białe chcą mieć swobodne ręce do ataku na skrzydło królewskie; najpierw postaw pod znakiem zapytania centrum",
-     "9": "Naciskaj d4 i przygotuj ...cxd4. Każda wymiana, po której biały pion d4 zostaje izolowany, pomaga ci",
-     "11": "Zaatakuj atakującego gońca białych. Jeśli białe go wymienią, hetman odbije i atak straci główną broń",
-     "13": "Zabezpiecz króla, nim centrum się otworzy. Pion białych na f4 sprawia, że kolumna e staje się groźna",
-     "15": "Rozpocznij manewr gońcem. ...Gb7 lub ...Ga6 będą walczyć o długą przekątną kontrolowaną przez gońca białych na d3"
+  "lessons": {
+    "beat-stonewall-setup": {
+      "title": "Przełam Stonewall już od pierwszego posunięcia",
+      "intro": "Białe budują mur na e3 i f4, by rozpocząć atak na skrzydło królewskie. Odpowiedź: uderz w d4 ruchem ...c5, zaatakuj atakującego gońca ruchem ...Gd6 i wykorzystaj słabe pole e4, które zostawiają piony białych",
+      "steps": [
+        "Przeciw Stonewall, piony na d5 i c5.",
+        "Zagraj główną linię przeciw Stonewall.",
+        "Główna linia z pamięci",
+        "Białe od razu grają f4.",
+        "Wczesna linia z f4 z pamięci",
+        "Białe opóźniają Sf3. Z pamięci: ten sam schemat ...c5, ...Gd6.",
+        "Białe rozwijają skoczka przed c3.",
+        "Wzorzec jest zawsze ten sam, ...c5 uderza w d4."
+      ],
+      "notes": {
+        "1": {
+          "1": "Zajmij centrum. Stonewall to także system czarnych: ten sam schemat działa przy odwróconych kolorach",
+          "3": "Rozwijaj się i obserwuj e4. Mur białych na e3 i f4 zostawi e4 słabe — to twoja przyszła pozycja wysunięta",
+          "5": "Wesprzyj d5 i uwolnij gońca f8. Goniec c8 to problematyczna bierka, więc zaplanuj mu trasę",
+          "7": "Uderz w d4 natychmiast. Białe chcą mieć swobodne ręce do ataku na skrzydło królewskie; najpierw postaw pod znakiem zapytania centrum",
+          "9": "Naciskaj d4 i przygotuj ...cxd4. Każda wymiana, po której biały pion d4 zostaje izolowany, pomaga ci",
+          "11": "Zaatakuj atakującego gońca białych. Jeśli białe go wymienią, hetman odbije i atak straci główną broń",
+          "13": "Zabezpiecz króla, nim centrum się otworzy. Pion białych na f4 sprawia, że kolumna e staje się groźna",
+          "15": "Rozpocznij manewr gońcem. ...Gb7 lub ...Ga6 będą walczyć o długą przekątną kontrolowaną przez gońca białych na d3"
+        },
+        "2": {
+          "1": "Zajmij centrum. Stonewall to także system czarnych: ten sam schemat działa przy odwróconych kolorach",
+          "3": "Rozwijaj się i obserwuj e4. Mur białych na e3 i f4 zostawi e4 słabe — to twoja przyszła pozycja wysunięta",
+          "5": "Wesprzyj d5 i uwolnij gońca f8. Goniec c8 to problematyczna bierka, więc zaplanuj mu trasę",
+          "7": "Uderz w d4 natychmiast. Białe chcą mieć swobodne ręce do ataku na skrzydło królewskie; najpierw postaw pod znakiem zapytania centrum",
+          "9": "Naciskaj d4 i przygotuj ...cxd4. Każda wymiana, po której biały pion d4 zostaje izolowany, pomaga ci",
+          "11": "Zaatakuj atakującego gońca białych. Jeśli białe go wymienią, hetman odbije i atak straci główną broń",
+          "13": "Zabezpiecz króla, nim centrum się otworzy. Pion białych na f4 sprawia, że kolumna e staje się groźna",
+          "15": "Rozpocznij manewr gońcem. ...Gb7 lub ...Ga6 będą walczyć o długą przekątną kontrolowaną przez gońca białych na d3"
+        },
+        "3": {
+          "1": "Zajmij centrum",
+          "3": "Rozwijaj się i obserwuj e4",
+          "5": "Zaatakuj, nim białe ukończą mur. Jeśli poczekasz, ...e5 stanie się niemożliwe i zostaniesz ściśnięty",
+          "7": "Rozwijaj się z naciskiem. Białe muszą zdecydować, czy brać na c5, czy utrzymać centrum",
+          "9": "Wymień na d4. Pion białych z c odbije i pion d4 stanie się długoterminowym celem",
+          "11": "Uwolnij złego gońca, nim ...e6 go unieruchomi. Cały sens opóźnienia ...e6 polega właśnie na tym",
+          "13": "Wymień gońce o polach jasnych. Atakujący goniec białych zniknie, a hetman odbije",
+          "15": "Teraz ...e6 jest bezpieczne: goniec jest już poza łańcuchem pionów"
+        },
+        "4": {
+          "1": "Zajmij centrum",
+          "3": "Rozwijaj się i obserwuj e4",
+          "5": "Zaatakuj, nim białe ukończą mur. Jeśli poczekasz, ...e5 stanie się niemożliwe i zostaniesz ściśnięty",
+          "7": "Rozwijaj się z naciskiem. Białe muszą zdecydować, czy brać na c5, czy utrzymać centrum",
+          "9": "Wymień na d4. Pion białych z c odbije i pion d4 stanie się długoterminowym celem",
+          "11": "Uwolnij złego gońca, nim ...e6 go unieruchomi. Cały sens opóźnienia ...e6 polega właśnie na tym",
+          "13": "Wymień gońce o polach jasnych. Atakujący goniec białych zniknie, a hetman odbije",
+          "15": "Teraz ...e6 jest bezpieczne: goniec jest już poza łańcuchem pionów"
+        },
+        "5": {
+          "1": "Zajmij centrum",
+          "3": "Rozwijaj się i obserwuj e4",
+          "5": "Wesprzyj d5 i uwolnij gońca f8",
+          "7": "Uderz w d4, nim białe ukończą mur",
+          "9": "Naciskaj d4 i przygotuj ...cxd4",
+          "11": "Zaatakuj atakującego gońca",
+          "13": "Zabezpiecz króla",
+          "15": "Rozpocznij manewr gońcem"
+        },
+        "6": {
+          "1": "Zajmij centrum",
+          "3": "Rozwijaj się i obserwuj e4",
+          "5": "Wesprzyj d5 i uwolnij gońca f8",
+          "7": "Uderz w d4, nim mur zostanie ukończony",
+          "9": "Rozwijaj się i wspieraj e5. F4 białych pojawiło się już wcześniej, więc ...c5 jest na czasie",
+          "11": "Rozwiń gońca hetmańskiego przez fianchetto. ...Gb7 walczy o długą przekątną kontrolowaną przez gońca białych na d3",
+          "13": "Białe utrwalają d4. Twój goniec na e7 wspiera ...cxd4 i zabezpiecza króla",
+          "15": "Zabezpiecz króla. Ustawienie jest gotowe i słabe pole e4 pozostaje"
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Białe wybierają Stonewall: e3 wspiera d4 i przygotowuje Gd3",
+          "2": "Goniec celuje w h7 — cały atak białych zmierza właśnie tutaj",
+          "4": "Mur jest gotowy: e3 i f4 kontrolują e5 i przygotowują Se5",
+          "6": "Białe utrwalają d4 i przygotowują Sbd2",
+          "8": "Białe rozwijają się i wspierają e5",
+          "10": "Białe robią roszadę",
+          "12": "Skoczek zmierza na e5 — to pole wysunięte, o które muszą walczyć ...Gd6 i ...c5",
+          "14": "Białe są gotowe na Se5 i manewr wieży"
+        },
+        "2": {
+          "0": "Białe wybierają Stonewall: e3 wspiera d4 i przygotowuje Gd3",
+          "2": "Goniec celuje w h7 — cały atak białych zmierza właśnie tutaj",
+          "4": "Mur jest gotowy: e3 i f4 kontrolują e5 i przygotowują Se5",
+          "6": "Białe utrwalają d4 i przygotowują Sbd2",
+          "8": "Białe rozwijają się i wspierają e5",
+          "10": "Białe robią roszadę",
+          "12": "Skoczek zmierza na e5 — to pole wysunięte, o które muszą walczyć ...Gd6 i ...c5",
+          "14": "Białe są gotowe na Se5 i manewr wieży"
+        },
+        "3": {
+          "0": "Białe wybierają Stonewall",
+          "2": "Białe pospiesznie stawiają mur — ...c5 musisz zagrać natychmiast",
+          "4": "Mur jest gotowy",
+          "6": "Białe utrwalają d4",
+          "8": "Białe rozwijają się",
+          "10": "Białe odbijają pionem z c, zostawiając d4 izolowane",
+          "12": "Białe rozwijają atakującego gońca",
+          "14": "Białe odbijają hetmanem; atak stracił gońca"
+        },
+        "4": {
+          "0": "Białe wybierają Stonewall",
+          "2": "Białe pospiesznie stawiają mur — ...c5 musisz zagrać natychmiast",
+          "4": "Mur jest gotowy",
+          "6": "Białe utrwalają d4",
+          "8": "Białe rozwijają się",
+          "10": "Białe odbijają pionem z c, zostawiając d4 izolowane",
+          "12": "Białe rozwijają atakującego gońca",
+          "14": "Białe odbijają hetmanem; atak stracił gońca"
+        },
+        "5": {
+          "0": "Białe wybierają Stonewall",
+          "2": "Białe najpierw rozwijają gońca",
+          "4": "Białe opóźniają Sf3 i zostawiają skoczka na d2",
+          "6": "Białe utrwalają d4",
+          "8": "Białe kończą mur",
+          "10": "Białe rozwijają się",
+          "12": "Białe robią roszadę",
+          "14": "Białe są gotowe na Se5"
+        },
+        "6": {
+          "0": "Białe przejmują centrum",
+          "2": "Białe rozwijają się przed e3",
+          "4": "Białe budują Stonewall",
+          "6": "Białe rozwijają atakującego gońca",
+          "8": "Białe kończą mur i rozwijają skoczka",
+          "10": "Białe utrwalają d4",
+          "12": "Białe robią roszadę",
+          "14": "Białe są gotowe na Se5"
+        }
+      }
     },
-    "2": {
-     "1": "Zajmij centrum. Stonewall to także system czarnych: ten sam schemat działa przy odwróconych kolorach",
-     "3": "Rozwijaj się i obserwuj e4. Mur białych na e3 i f4 zostawi e4 słabe — to twoja przyszła pozycja wysunięta",
-     "5": "Wesprzyj d5 i uwolnij gońca f8. Goniec c8 to problematyczna bierka, więc zaplanuj mu trasę",
-     "7": "Uderz w d4 natychmiast. Białe chcą mieć swobodne ręce do ataku na skrzydło królewskie; najpierw postaw pod znakiem zapytania centrum",
-     "9": "Naciskaj d4 i przygotuj ...cxd4. Każda wymiana, po której biały pion d4 zostaje izolowany, pomaga ci",
-     "11": "Zaatakuj atakującego gońca białych. Jeśli białe go wymienią, hetman odbije i atak straci główną broń",
-     "13": "Zabezpiecz króla, nim centrum się otworzy. Pion białych na f4 sprawia, że kolumna e staje się groźna",
-     "15": "Rozpocznij manewr gońcem. ...Gb7 lub ...Ga6 będą walczyć o długą przekątną kontrolowaną przez gońca białych na d3"
+    "beat-stonewall-1": {
+      "title": "Słabe pole e4 i kolumna c",
+      "intro": "Mur białych kontroluje e5, ale nie obejmuje e4. Twoje plany: postaw tam skoczka, wymień na d4, by zablokować piony białych, i otwórz kolumnę c dla wież",
+      "steps": [
+        "Policz pola. Piony białych na c3, d4, e3 i f4 kontrolują e5 — lecz nic.",
+        "Postaw tam skoczka i rozpocznij grę na skrzydle hetmańskim",
+        "Lista kontrolna dla gry środkowej, skoczek na e4."
+      ],
+      "why": {
+        "1": "Se4! zajmuje słabe pole. Białe nie mogą zepchnąć skoczka pionem, a po ...a5 ustalić pozycję na skrzydle hetmańskim. Skoczek na e4 jest tu wart więcej niż pion"
+      }
     },
-    "4": {
-     "1": "Zajmij centrum",
-     "3": "Rozwijaj się i obserwuj e4",
-     "5": "Zaatakuj, nim białe ukończą mur. Jeśli poczekasz, ...e5 stanie się niemożliwe i zostaniesz ściśnięty",
-     "7": "Rozwijaj się z naciskiem. Białe muszą zdecydować, czy brać na c5, czy utrzymać centrum",
-     "9": "Wymień na d4. Pion białych z c odbije i pion d4 stanie się długoterminowym celem",
-     "11": "Uwolnij złego gońca, nim ...e6 go unieruchomi. Cały sens opóźnienia ...e6 polega właśnie na tym",
-     "13": "Wymień gońce o polach jasnych. Atakujący goniec białych zniknie, a hetman odbije",
-     "15": "Teraz ...e6 jest bezpieczne: goniec jest już poza łańcuchem pionów"
-    },
-    "5": {
-     "1": "Zajmij centrum",
-     "3": "Rozwijaj się i obserwuj e4",
-     "5": "Zaatakuj, nim białe ukończą mur. Jeśli poczekasz, ...e5 stanie się niemożliwe i zostaniesz ściśnięty",
-     "7": "Rozwijaj się z naciskiem. Białe muszą zdecydować, czy brać na c5, czy utrzymać centrum",
-     "9": "Wymień na d4. Pion białych z c odbije i pion d4 stanie się długoterminowym celem",
-     "11": "Uwolnij złego gońca, nim ...e6 go unieruchomi. Cały sens opóźnienia ...e6 polega właśnie na tym",
-     "13": "Wymień gońce o polach jasnych. Atakujący goniec białych zniknie, a hetman odbije",
-     "15": "Teraz ...e6 jest bezpieczne: goniec jest już poza łańcuchem pionów"
-    },
-    "6": {
-     "1": "Zajmij centrum",
-     "3": "Rozwijaj się i obserwuj e4",
-     "5": "Wesprzyj d5 i uwolnij gońca f8",
-     "7": "Uderz w d4, nim białe ukończą mur",
-     "9": "Naciskaj d4 i przygotuj ...cxd4",
-     "11": "Zaatakuj atakującego gońca",
-     "13": "Zabezpiecz króla",
-     "15": "Rozpocznij manewr gońcem"
-    },
-    "7": {
-     "1": "Zajmij centrum",
-     "3": "Rozwijaj się i obserwuj e4",
-     "5": "Wesprzyj d5 i uwolnij gońca f8",
-     "7": "Uderz w d4, nim mur zostanie ukończony",
-     "9": "Rozwijaj się i wspieraj e5. F4 białych pojawiło się już wcześniej, więc ...c5 jest na czasie",
-     "11": "Rozwiń gońca hetmańskiego przez fianchetto. ...Gb7 walczy o długą przekątną kontrolowaną przez gońca białych na d3",
-     "13": "Białe utrwalają d4. Twój goniec na e7 wspiera ...cxd4 i zabezpiecza króla",
-     "15": "Zabezpiecz króla. Ustawienie jest gotowe i słabe pole e4 pozostaje"
+    "beat-stonewall-2": {
+      "title": "Pułapki Stonewalla: dar grecki i szturm pionowy przez g4",
+      "intro": "Gracze Stonewalla lubią dar grecki i szturm pionowy przez g4. Obie pułapki możesz przewidzieć, uniknąć i zamienić na kontratak przy słabym polu e4.",
+      "steps": [
+        "Białe poświęcają na h7.",
+        "Białe pchają g4, by rozbić pozycję króla.",
+        "Zbij go i przeciwdziałaj posuwaniu centrum",
+        "Białe mają dwa skoczki i żadnym pionem nie mogą dotknąć e4.",
+        "Postaw skoczka, a potem zabezpiecz pozycję na skrzydle hetmańskim",
+        "Se4! nie może być spędzony pionem. Po Hc2 ...a5 zyskuje przestrzeń i przygotowuje ...b5."
+      ],
+      "why": {
+        "2": "Sxg4! wygrywa piona. Po He2 ...f6 utrzymuje centrum i przygotowuje ...e5. Atak białych stracił impet, a twoje bierki są wolne",
+        "4": "Se4! nie może być spędzony pionem. Po Hc2 ...a5 zyskuje przestrzeń i przygotowuje ...b5. Mur białych zamienił się w klatkę dla ich własnych bierek"
+      }
     }
-   },
-   "theirNotes": {
-    "1": {
-     "0": "Białe wybierają Stonewall: e3 wspiera d4 i przygotowuje Gd3",
-     "2": "Goniec celuje w h7 — cały atak białych zmierza właśnie tutaj",
-     "4": "Mur jest gotowy: e3 i f4 kontrolują e5 i przygotowują Se5",
-     "6": "Białe utrwalają d4 i przygotowują Sbd2",
-     "8": "Białe rozwijają się i wspierają e5",
-     "10": "Białe robią roszadę",
-     "12": "Skoczek zmierza na e5 — to pole wysunięte, o które muszą walczyć ...Gd6 i ...c5",
-     "14": "Białe są gotowe na Se5 i manewr wieży"
-    },
-    "2": {
-     "0": "Białe wybierają Stonewall: e3 wspiera d4 i przygotowuje Gd3",
-     "2": "Goniec celuje w h7 — cały atak białych zmierza właśnie tutaj",
-     "4": "Mur jest gotowy: e3 i f4 kontrolują e5 i przygotowują Se5",
-     "6": "Białe utrwalają d4 i przygotowują Sbd2",
-     "8": "Białe rozwijają się i wspierają e5",
-     "10": "Białe robią roszadę",
-     "12": "Skoczek zmierza na e5 — to pole wysunięte, o które muszą walczyć ...Gd6 i ...c5",
-     "14": "Białe są gotowe na Se5 i manewr wieży"
-    },
-    "4": {
-     "0": "Białe wybierają Stonewall",
-     "2": "Białe pospiesznie stawiają mur — ...c5 musisz zagrać natychmiast",
-     "4": "Mur jest gotowy",
-     "6": "Białe utrwalają d4",
-     "8": "Białe rozwijają się",
-     "10": "Białe odbijają pionem z c, zostawiając d4 izolowane",
-     "12": "Białe rozwijają atakującego gońca",
-     "14": "Białe odbijają hetmanem; atak stracił gońca"
-    },
-    "5": {
-     "0": "Białe wybierają Stonewall",
-     "2": "Białe pospiesznie stawiają mur — ...c5 musisz zagrać natychmiast",
-     "4": "Mur jest gotowy",
-     "6": "Białe utrwalają d4",
-     "8": "Białe rozwijają się",
-     "10": "Białe odbijają pionem z c, zostawiając d4 izolowane",
-     "12": "Białe rozwijają atakującego gońca",
-     "14": "Białe odbijają hetmanem; atak stracił gońca"
-    },
-    "6": {
-     "0": "Białe wybierają Stonewall",
-     "2": "Białe najpierw rozwijają gońca",
-     "4": "Białe opóźniają Sf3 i zostawiają skoczka na d2",
-     "6": "Białe utrwalają d4",
-     "8": "Białe kończą mur",
-     "10": "Białe rozwijają się",
-     "12": "Białe robią roszadę",
-     "14": "Białe są gotowe na Se5"
-    },
-    "7": {
-     "0": "Białe przejmują centrum",
-     "2": "Białe rozwijają się przed e3",
-     "4": "Białe budują Stonewall",
-     "6": "Białe rozwijają atakującego gońca",
-     "8": "Białe kończą mur i rozwijają skoczka",
-     "10": "Białe utrwalają d4",
-     "12": "Białe robią roszadę",
-     "14": "Białe są gotowe na Se5"
-    }
-   }
   },
-  "beat-stonewall-1": {
-   "title": "Słabe pole e4 i kolumna c",
-   "intro": "Mur białych kontroluje e5, ale nie obejmuje e4. Twoje plany: postaw tam skoczka, wymień na d4, by zablokować piony białych, i otwórz kolumnę c dla wież",
-   "steps": [
-    "Policz pola. Piony białych na c3, d4, e3 i f4 kontrolują e5 — lecz nic nie kontroluje e4. Czarny skoczek na e4 nie może zostać zepchnięty pionem i atakuje d2, f2 oraz c5",
-    "Dlaczego e4 jest takim mocnym polem dla czarnych?",
-    "Białe mają dwa skoczki i żadnym pionem nie mogą dotknąć e4. Postaw tam skoczka i rozpocznij grę na skrzydle hetmańskim",
-    "Wymiana na d4 nie upraszcza pozycji białych — tworzy izolowanego piona d4. Zablokuj go i kolumna c stanie się twoja",
-    "Dlaczego ...cxd4 jest dobrą wymianą dla czarnych?",
-    "Przywołaj plan: wymień na d4, uwolnij gońca i zablokuj izolowanego piona",
-    "Lista kontrolna dla gry środkowej: skoczek na e4, wieże na c8 i e8 oraz nacisk na d4. Atak białych potrzebuje bierek blisko króla — twoje wymiany zabierają je"
-   ],
-   "why": {
-    "1": "Piony Stonewall na c3, d4, e3 i f4 celują w e5. e4 to słabe pole za nimi: skoczek stojący tam jest bezpieczny przed pionami i atakuje d2, f2 oraz c5",
-    "2": "Se4! zajmuje słabe pole. Białe nie mogą zepchnąć skoczka pionem, a po ...a5 ustalić pozycję na skrzydle hetmańskim. Skoczek na e4 jest tu wart więcej niż pion",
-    "4": "Po cxd4 pion d4 białych nie ma sąsiedniego pionu, który mogłby go bronić. Twoje bierki mogą na niego naciskać, a kolumna c otworzy się dla wież. To długoterminowa przewaga, nie uproszczenie"
-   },
-   "options": {
-    "1": [
-     "Piony białych kontrolują e5, ale żadnym z nich nie można zaatakować e4",
-     "To jedyne pole, na które może dojść czarny skoczek",
-     "Daje to automatyczny zysk piona"
-    ],
-    "4": [
-     "Pozostawia ona białych z izolowanym pionem d4 i otwiera kolumnę c",
-     "Wygrywa piona, ponieważ białe nie mogą odbić na d4 pionem",
-     "Uwalnia pole e4 dla skoczka czarnych i zamyka kolumnę e"
-    ]
-   },
-   "notes": {
-    "5": {
-     "1": "Zajmij centrum",
-     "3": "Rozwijaj się i obserwuj e4",
-     "5": "Uderz w d4, nim mur zostanie ukończony",
-     "7": "Rozwijaj się z naciskiem",
-     "9": "Wymień na d4: pion c białych odbija, a d4 staje się izolowane",
-     "11": "Uwolnij złego gońca",
-     "13": "Wymień gońce o polach jasnych",
-     "15": "Wspieraj centrum i przygotuj ...e5"
+  "systems": {
+    "beat-stonewall": {
+      "name": "Pokonaj Stonewall",
+      "tagline": "Uderz w d4 ruchem ...c5, wymień atakującego gońca i wykorzystaj słabe pole e4"
     }
-   },
-   "theirNotes": {
-    "5": {
-     "0": "Białe wybierają Stonewall",
-     "2": "Białe pędzą z murami",
-     "4": "Mur jest gotowy",
-     "6": "Białe utrwalają d4",
-     "8": "Białe rozwijają się",
-     "10": "Białe odbijają pionem z c",
-     "12": "Białe rozwijają atakującego gońca",
-     "14": "Białe odbijają hetmanem"
-    }
-   }
-  },
-  "beat-stonewall-2": {
-   "title": "Pułapki Stonewalla: dar grecki i szturm pionowy przez g4",
-   "intro": "Gracze Stonewalla lubią dar grecki i szturm pionowy przez g4. Obie pułapki możesz przewidzieć, uniknąć i zamienić na kontratak przy słabym polu e4.",
-   "steps": [
-    "Białe poświęcają na h7. Dar grecki działa tylko wtedy, gdy król musi zbić i białe mogą zalać skrzydło królewskie. Tu skoczek f6 broni h7 — czarne odbijają skoczkiem, a goniec zostaje po prostu stracony",
-    "Dlaczego tu Gxh7+ zawodzi?",
-    "Widzisz nadchodzący dar grecki i obalasz go ruchem ...Sxh7, kończąc atak",
-    "Białe pchają g4, by rozbić pozycję króla. Pion jest niebroniony, a pole e4 nagle staje się dostępne: najpierw zbij, potem uderz w centrum",
-    "Pion g4 białych jest niebroniony. Zbij go i przeciwdziałaj posuwaniu centrum",
-    "Białe mają dwa skoczki i żadnym pionem nie mogą dotknąć e4. To sygnał: ...Se4 wprowadza bierkę, której nie można spędzić, i rozpoczyna grę na skrzydle hetmańskim",
-    "Słabe pole e4 jest otwarte. Postaw skoczka, a potem zabezpiecz pozycję na skrzydle hetmańskim"
-   ],
-   "why": {
-    "1": "Dar grecki działa tylko wtedy, gdy król musi zbić na h7. Tu skoczek f6 odbija, a nawet po Sg5 ...Sxg5 utrzymuje: czarne po prostu mają przewagę bierki. Policz obrońców h7, nim spanikujesz",
-    "4": "Sxg4! wygrywa piona. Po He2 ...f6 utrzymuje centrum i przygotowuje ...e5. Atak białych stracił impet, a twoje bierki są wolne",
-    "6": "Se4! nie może być spędzony pionem. Po Hc2 ...a5 zyskuje przestrzeń i przygotowuje ...b5. Mur białych zamienił się w klatkę dla ich własnych bierek"
-   },
-   "options": {
-    "1": [
-     "Skoczek f6 broni h7, więc ...Sxh7 wygrywa gońca, a król nie musi wychodzić",
-     "Pion h7 jest broniony przez wieżę, więc białe po prostu tracą bierkę za nic",
-     "Hetman białych stoi na złym polu, więc nie może dołączyć do ataku na h7"
-    ]
-   },
-   "notes": {
-    "2": {
-     "1": "Zajmij centrum",
-     "3": "Rozwijaj się i obserwuj e4",
-     "5": "Wesprzyj d5 i uwolnij gońca f8",
-     "7": "Uderz w d4",
-     "9": "Naciskaj d4",
-     "11": "Zaatakuj atakującego gońca",
-     "13": "Zabezpiecz króla",
-     "15": "Rozpocznij manewr gońcem",
-     "17": "Białe poświęcają na h7. Zbij skoczkiem: f6 broni h7, więc twój król nie musi wychodzić"
-    }
-   },
-   "theirNotes": {
-    "2": {
-     "0": "Białe wybierają Stonewall",
-     "2": "Białe rozwijają gońca",
-     "4": "Białe kończą mur",
-     "6": "Białe utrwalają d4",
-     "8": "Białe rozwijają się",
-     "10": "Białe robią roszadę",
-     "12": "Białe są gotowe na Se5",
-     "14": "Białe przygotowują manewr wieży",
-     "16": "Białe grają dar grecki — ale tu nie ma takiej okazji"
-    }
-   }
   }
- },
- "systems": {
-  "beat-stonewall": {
-   "name": "Pokonaj Stonewall",
-   "tagline": "Uderz w d4 ruchem ...c5, wymień atakującego gońca i wykorzystaj słabe pole e4"
-  }
- }
 }

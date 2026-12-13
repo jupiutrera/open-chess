@@ -17,6 +17,9 @@ export type AchievementId =
   | 'no-undo-win'
   | 'first-win'
   | 'pawn-promotion'
+  | 'underpromotion'
+  | 'queen-promotions-10'
+  | 'queen-promotions-50'
   | 'first-3star-lesson'
   | 'lessons-5'
   | 'first-endgame-convert'
@@ -37,7 +40,7 @@ export type AchievementId =
 export interface AchievementDef {
   id: AchievementId
   /** phosphor icon name resolved in the host component */
-  icon: 'trophy' | 'lightbulb-off' | 'undo-off' | 'star' | 'target' | 'crown' | 'pawn' | 'medal' | 'fire' | 'brain' | 'book' | 'shield' | 'sword' | 'graduation' | 'rocket' | 'search'
+  icon: 'trophy' | 'lightbulb-off' | 'undo-off' | 'star' | 'target' | 'crown' | 'pawn' | 'medal' | 'fire' | 'brain' | 'book' | 'shield' | 'sword' | 'graduation' | 'rocket' | 'search' | 'knight'
 }
 
 /** the collection order: play first, then the three training pillars, then the meta grind */
@@ -47,6 +50,9 @@ export const ACHIEVEMENTS: Record<AchievementId, AchievementDef> = {
   'no-hint-win': { id: 'no-hint-win', icon: 'lightbulb-off' },
   'no-undo-win': { id: 'no-undo-win', icon: 'undo-off' },
   'pawn-promotion': { id: 'pawn-promotion', icon: 'pawn' },
+  'underpromotion': { id: 'underpromotion', icon: 'knight' },
+  'queen-promotions-10': { id: 'queen-promotions-10', icon: 'crown' },
+  'queen-promotions-50': { id: 'queen-promotions-50', icon: 'crown' },
   'first-review': { id: 'first-review', icon: 'search' },
   'first-3star-lesson': { id: 'first-3star-lesson', icon: 'star' },
   'lessons-5': { id: 'lessons-5', icon: 'graduation' },
@@ -97,4 +103,36 @@ export async function unlock(id: AchievementId): Promise<boolean> {
 /** Everything ever unlocked, for the profile/collection view. */
 export async function unlockedAchievements(): Promise<Unlocked> {
   return kvGet<Unlocked>(KEY, {})
+}
+
+// --- promotion counters: every pawn the learner promotes, tallied for the collection page ---
+
+export interface PromotionCounts {
+  queen: number
+  knight: number
+  rook: number
+  bishop: number
+}
+
+const PROMO_KEY = 'promotionCounts'
+const PROMO_EMPTY: PromotionCounts = { queen: 0, knight: 0, rook: 0, bishop: 0 }
+
+/** Every promotion ever played on a board, by resulting piece. */
+export async function promotionCounts() {
+  return { ...PROMO_EMPTY, ...(await kvGet(PROMO_KEY, PROMO_EMPTY)) }
+}
+
+/** Tallies one promotion the learner just played and unlocks the matching badges. */
+export async function recordPromotion(piece: string) {
+  const counts = await promotionCounts()
+  const key = piece === 'q' ? 'queen' : piece === 'n' ? 'knight' : piece === 'r' ? 'rook' : piece === 'b' ? 'bishop' : null
+  if (!key) return counts
+  counts[key]++
+  await kvSet(PROMO_KEY, counts)
+  void unlock('pawn-promotion')
+  if (key === 'queen') {
+    if (counts.queen >= 10) void unlock('queen-promotions-10')
+    if (counts.queen >= 50) void unlock('queen-promotions-50')
+  } else void unlock('underpromotion')
+  return counts
 }

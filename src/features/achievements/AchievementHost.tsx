@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Trophy, Lightbulb, ArrowUUpLeft, Star, Crosshair, Crown, PawPrint, Medal, Fire, Brain, Book, Shield, Sword, GraduationCap, Rocket, MagnifyingGlass } from '@phosphor-icons/react'
+import { Trophy, Lightbulb, ArrowUUpLeft, Star, Crosshair, Crown, PawPrint, Medal, Fire, Brain, Book, Shield, Sword, GraduationCap, Rocket, MagnifyingGlass, Horse } from '@phosphor-icons/react'
 import { onAchievement, type AchievementId } from './achievements'
 
 const ICONS = {
@@ -20,6 +20,7 @@ const ICONS = {
   graduation: GraduationCap,
   rocket: Rocket,
   search: MagnifyingGlass,
+  knight: Horse,
 } as const
 
 import { ACHIEVEMENTS } from './achievements'

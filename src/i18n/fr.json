@@ -1553,20 +1553,28 @@
       "gym-streak-15": "Répondez correctement 15 fois de suite dans une manche",
       "gym-score-20": "Marquez 20 ou plus en une seule manche",
       "gym-days-3": "Entraînez-vous dans la salle de notation 3 jours de suite",
-      "gym-days-7": "Entraînez-vous dans la salle de notation 7 jours de suite"
+      "gym-days-7": "Entraînez-vous dans la salle de notation 7 jours de suite",
+      "underpromotion": "Promouvoir un pion en cavalier, tour ou fou au lieu d'une dame",
+      "queen-promotions-10": "Promouvoir 10 pions en dames",
+      "queen-promotions-50": "Promouvoir 50 pions en dames"
     },
     "stats": {
       "games": "Parties jouées",
       "lessons": "Leçons faites",
       "level": "Niveau",
-      "streak": "Série de jours"
+      "streak": "Série de jours",
+      "queens": "Promotions en dame",
+      "underpromotions": "Sous-promotions"
     },
     "gym-first-round": "Première manche de la salle",
     "gym-perfect-run": "Manche parfaite",
     "gym-streak-15": "15 bonnes réponses de suite",
     "gym-score-20": "20 en une manche",
     "gym-days-3": "3 jours d’entraînement de suite",
-    "gym-days-7": "Une semaine de salle"
+    "gym-days-7": "Une semaine de salle",
+    "underpromotion": "Sous-promotion !",
+    "queen-promotions-10": "Fabricant de dames ×10",
+    "queen-promotions-50": "Fabricant de dames ×50"
   },
   "notation": {
     "title": "Salle de notation",

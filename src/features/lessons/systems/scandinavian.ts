@@ -23,7 +23,7 @@ const START_LAST = lastMoveOf('')
 const SC_MAIN = 'e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Nf3 c6 Bc4 Bf5 Bd2 e6'
 const SC_MAIN_NOTES = {
   1: l('Challenge e4 immediately. You offer a central trade, not a pawn hunt: the point is fast, open development.', 'Desafía e4 de inmediato. Ofreces un cambio central, no una caza de peones: la clave es un desarrollo rápido y abierto.'),
-  3: l('Recapture centrally. The queen comes out early, but only White’s next few tempi can tell whether that is a real problem.', 'Recaptura en el centro. La dama sale pronto, pero solo los próximos tiempos blancos dirán si eso es un problema real.'),
+  3: l("Recapture centrally. The queen comes out early, but only White’s next few tempi can tell whether that is a real.", "Recaptura en el centro."),
   5: l('Retreat to a5, not home. The queen leaves the centre, stays active, and no longer blocks your minor pieces.', 'Retira la dama a a5, no a casa. Sale del centro, sigue activa y ya no bloquea a tus piezas menores.'),
   7: l('Develop the knight and attack e4. The answer to White’s lead is more development, not fearful defence.', 'Desarrolla el caballo y ataca e4. La respuesta a la ventaja de desarrollo blanca es más desarrollo, no defensa temerosa.'),
   9: l('Play c6 before e6. It controls d5 and opens the a5–c7 diagonal, so the queen always has a retreat.', 'Juega c6 antes que e6. Controla d5 y abre la diagonal a5–c7, de modo que la dama siempre tenga retirada.'),
@@ -44,7 +44,7 @@ const SC_NF3 = 'e4 d5 exd5 Qxd5 Nf3 Bg4 Be2 Nc6 d4 Nf6 Nc3 Qa5 O-O e6'
 const SC_NF3_NOTES = {
   1: l('Challenge e4 immediately. You accept the central trade because it gives your pieces open lines.', 'Desafía e4 de inmediato. Aceptas el cambio central porque da líneas abiertas a tus piezas.'),
   3: l('Recapture with the queen. The exposure is temporary if every next move develops or creates pressure.', 'Recaptura con la dama. La exposición es temporal si cada jugada siguiente desarrolla o crea presión.'),
-  5: l('Pin the knight at once. Because White chose Nf3 instead of Nc3, your bishop can become a weapon before it is shut in.', 'Clava el caballo de inmediato. Como las blancas eligieron Cf3 en vez de Cc3, tu alfil puede ser un arma antes de quedar encerrado.'),
+  5: l("Pin the knight at once.", "Clava el caballo de inmediato."),
   7: l('Develop toward d4. The knight pressures the centre and keeps the queen connected to the fight.', 'Desarrolla hacia d4. El caballo presiona el centro y mantiene a la dama conectada con la lucha.'),
   9: l('Attack e4 while finishing kingside development. You are still not spending moves guarding pawns.', 'Ataca e4 mientras completas el desarrollo del flanco de rey. Todavía no gastas jugadas defendiendo peones.'),
   11: l('When Nc3 finally attacks the queen, use the same retreat. a5 is active, centralised enough, and difficult to hit again.', 'Cuando Cc3 por fin ataca a la dama, usa la misma retirada. a5 es activa, suficientemente central y difícil de volver a atacar.'),
@@ -104,14 +104,9 @@ const SC_D4_TAKE_THEIR_NOTES = {
   14: l('White preserves the bishop and protects e5 again. The position is exactly the gambit bargain: pawn against activity.', 'Las blancas conservan el alfil y protegen otra vez e5. La posición es exactamente el trueque del gambito: peón contra actividad.'),
 }
 
-const SC_QA5_QUIZ = after('e4 d5 exd5 Qxd5 Nc3')
-const SC_QA5_QUIZ_LAST = lastMoveOf('e4 d5 exd5 Qxd5 Nc3')
-const SC_C6_QUIZ = after('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Nf3')
-const SC_C6_QUIZ_LAST = lastMoveOf('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Nf3')
 
 const SC_MAIN_FEN = after(SC_MAIN)
 const SC_MAIN_LAST = lastMoveOf(SC_MAIN)
-const SC_D4_TAKE_FEN = after(SC_D4_TAKE)
 const SC_D4_TAKE_LAST = lastMoveOf(SC_D4_TAKE)
 
 const SCANDINAVIAN_SETUP: Lesson = {
@@ -130,87 +125,39 @@ const SCANDINAVIAN_SETUP: Lesson = {
       kind: 'concept',
       fen: SC_MAIN_FEN,
       before: SC_MAIN_LAST,
-      text: l(
-        'This is the standard Scandinavian centre: queen safe on a5, knight on f6, c6 controlling d5, bishop outside on f5 and …e6 closing the shell. White has space, but Black has a clean development plan. Build it yourself.',
-        'Este es el centro escandinavo estándar: dama segura en a5, caballo en f6, c6 controlando d5, alfil fuera en f5 y …e6 cerrando la coraza. Las blancas tienen espacio, pero las negras tienen un plan limpio de desarrollo. Constrúyelo tú.',
-      ),
+      text: l("This is the standard Scandinavian centre, queen safe on a5, knight on f6.", "Este es el centro escandinavo estándar, dama segura en a5, caballo en f6."),
       arrows: [...arrows('plan', 'c6c5 f8e7 e8g8'), ...arrows('route', 'd8a5')],
       marks: marks('key', 'a5 c6 f5 d4'),
     },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'guided', line: SC_MAIN, notes: SC_MAIN_NOTES, theirNotes: SC_MAIN_THEIR_NOTES, text: l('Play the main …Qa5 Scandinavian against White’s natural centre — follow the arrows and the reasons.', 'Juega la Escandinava principal con …Da5 contra el centro natural blanco: sigue las flechas y las razones.') },
+          before: START_LAST, side: 'b', mode: 'guided', line: SC_MAIN, notes: SC_MAIN_NOTES, theirNotes: SC_MAIN_THEIR_NOTES, text: l("Play the main …Qa5 Scandinavian against White’s natural centre.", "Juega la Escandinava principal con …Da5 contra el centro natural.") },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'recall', line: SC_MAIN, notes: SC_MAIN_NOTES, theirNotes: SC_MAIN_THEIR_NOTES, text: l('Now from memory. Same queen retreat, same development order, no arrows.', 'Ahora de memoria. Misma retirada de dama, mismo orden de desarrollo, sin flechas.') },
-    {
-      kind: 'quiz',
-      fen: SC_QA5_QUIZ,
-      before: SC_QA5_QUIZ_LAST,
-      text: l('White has developed Nc3 with tempo. Why is …Qa5 the repertoire retreat?', 'Las blancas han desarrollado Cc3 ganando tiempo. ¿Por qué …Da5 es la retirada del repertorio?'),
-      options: [
-        l('It leaves the centre without blocking development, and the queen is hard to attack again', 'Sale del centro sin bloquear el desarrollo, y la dama es difícil de atacar otra vez'),
-        l('It attacks the a2 pawn immediately, forcing White to defend the queenside', 'Ataca el peón de a2 de inmediato, obligando a las blancas a defender el flanco de dama'),
-        l('It prepares to hide the queen forever behind the c6 pawn', 'Prepara esconder la dama para siempre detrás del peón c6'),
-      ],
-      answer: 0,
-      why: l(
-        '…Qa5 is active safety. The queen is no longer in the centre, does not block the bishops, and can later use c7 or b6. White won the tempo with Nc3, but cannot keep hitting the queen for free.',
-        '…Da5 es seguridad activa. La dama ya no está en el centro, no bloquea a los alfiles y luego puede usar c7 o b6. Las blancas ganaron un tiempo con Cc3, pero no pueden seguir golpeándola gratis.',
-      ),
-      arrows: [...arrows('route', 'd5a5'), ...arrows('plan', 'a5c7 a5b6')],
-      marks: marks('key', 'a5 c7 b6'),
-    },
-    {
-      kind: 'quiz',
-      fen: SC_C6_QUIZ,
-      before: SC_C6_QUIZ_LAST,
-      text: l('Why does the standard setup use …c6 before …e6?', '¿Por qué la estructura estándar usa …c6 antes de …e6?'),
-      options: [
-        l('It prepares …Qxb2 while keeping the queen defended', 'Prepara …Dxb2 manteniendo protegida a la dama'),
-        l('It controls d5 and opens c7 as a queen retreat, while keeping the c8 bishop free', 'Controla d5 y abre c7 como retirada de dama, manteniendo libre al alfil de c8'),
-        l('It prevents Bb5 and makes castling queenside automatic', 'Impide Ab5 y hace automático el enroque largo'),
-      ],
-      answer: 1,
-      why: l(
-        '…c6 is a move of restraint. It strengthens the centre and gives the queen a future, but it does not grab anything. The bishop still comes to f5 or g4 before …e6 closes it in.',
-        '…c6 es una jugada de contención. Refuerza el centro y da futuro a la dama, pero no captura nada. El alfil aún sale a f5 o g4 antes de que …e6 lo encierre.',
-      ),
-      arrows: [...arrows('plan', 'c7c6 c8f5'), ...arrows('route', 'a5c7')],
-      marks: marks('key', 'c6 d5 c7'),
-    },
+          before: START_LAST, side: 'b', mode: 'recall', line: SC_MAIN, notes: SC_MAIN_NOTES, theirNotes: SC_MAIN_THEIR_NOTES, text: l("Same queen retreat, same order — from memory.", "Misma retirada de dama, mismo orden: de memoria.") },
+    
+    
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'guided', line: SC_NF3, notes: SC_NF3_NOTES, theirNotes: SC_NF3_THEIR_NOTES, text: l('White chooses the quiet 3.Nf3 order. Follow the arrows and use the …Bg4 development branch.', 'Las blancas eligen el tranquilo orden 3.Cf3. Sigue las flechas y usa la rama de desarrollo …Ag4.') },
+          before: START_LAST, side: 'b', mode: 'guided', line: SC_NF3, notes: SC_NF3_NOTES, theirNotes: SC_NF3_THEIR_NOTES, text: l("White chooses the quiet 3.Nf3 order.", "Las blancas eligen el tranquilo orden 3.Cf3.") },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'recall', line: SC_NF3, notes: SC_NF3_NOTES, theirNotes: SC_NF3_THEIR_NOTES, text: l('The 3.Nf3 branch from memory: pin, develop, retreat only when attacked.', 'La rama 3.Cf3 de memoria: clava, desarrolla y retira la dama solo cuando la ataquen.') },
+          before: START_LAST, side: 'b', mode: 'recall', line: SC_NF3, notes: SC_NF3_NOTES, theirNotes: SC_NF3_THEIR_NOTES, text: l("The 3.Nf3 branch from memory, pin, develop.", "La rama 3.Cf3 de memoria, clava.") },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'recall', line: SC_D4_NC3, notes: SC_D4_NC3_NOTES, theirNotes: SC_D4_NC3_THEIR_NOTES, text: l('White grabs d4 immediately. From memory: offer …e5, pin with …Bb4, then finish development.', 'Las blancas ocupan d4 de inmediato. De memoria: ofrece …e5, clava con …Ab4 y completa el desarrollo.') },
+          before: START_LAST, side: 'b', mode: 'recall', line: SC_D4_NC3, notes: SC_D4_NC3_NOTES, theirNotes: SC_D4_NC3_THEIR_NOTES, text: l("White grabs d4 immediately.", "Las blancas ocupan d4 de inmediato.") },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'recall', line: SC_D4_TAKE, notes: SC_D4_TAKE_NOTES, theirNotes: SC_D4_TAKE_THEIR_NOTES, text: l('White accepts the …e5 gambit. From memory: trade queens, develop with threats, attack e5.', 'Las blancas aceptan el gambito …e5. De memoria: cambia damas, desarrolla con amenazas y ataca e5.') },
+          before: START_LAST, side: 'b', mode: 'recall', line: SC_D4_TAKE, notes: SC_D4_TAKE_NOTES, theirNotes: SC_D4_TAKE_THEIR_NOTES, text: l("White accepts the …e5 gambit.", "Las blancas aceptan el gambito …e5.") },
     {
       kind: 'concept',
       fen: SC_MAIN_FEN,
       before: SC_MAIN_LAST,
-      text: l(
-        'You have built the same answer three ways. Against Nc3 the queen goes to a5; against Nf3 the bishop uses g4; against early d4 the …e5 gambit fights back. The constant is disciplined development, never pawn greed.',
-        'Construiste la misma respuesta de tres maneras. Contra Cc3 la dama va a a5; contra Cf3 el alfil usa g4; contra un d4 temprano el gambito …e5 contraataca. La constante es desarrollo disciplinado, nunca avaricia por peones.',
-      ),
+      text: l("Same answer three ways: queen safe, centre contested.", "Misma respuesta tres veces: dama segura, centro disputado."),
       marks: marks('key', 'a5 c6 f5'),
       arrows: arrows('plan', 'c8g4 e7e5 c6c5'),
     },
   ],
 }
 
-const SC_VIKING_NC6 = after('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Bc4 Nc6 Nf3 Bg4 O-O e6')
-const SC_VIKING_NC6_LAST = lastMoveOf('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Bc4 Nc6 Nf3 Bg4 O-O e6')
-const SC_VIKING_CHOICE = after('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Bc4')
-const SC_VIKING_CHOICE_LAST = lastMoveOf('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Bc4')
-const SC_VIKING_BG4 = after('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Bc4 Bg4 f3 Bf5 Ne2 e6 Bd2 Qb6')
-const SC_VIKING_BG4_LAST = lastMoveOf('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Bc4 Bg4 f3 Bf5 Ne2 e6 Bd2 Qb6')
 const SC_D4_PIN = after('e4 d5 exd5 Qxd5 d4 e5 Nc3')
 const SC_D4_PIN_LAST = lastMoveOf('e4 d5 exd5 Qxd5 d4 e5 Nc3')
 const SC_D4_ACCEPTED = after('e4 d5 exd5 Qxd5 d4 e5 dxe5')
 const SC_D4_ACCEPTED_LAST = lastMoveOf('e4 d5 exd5 Qxd5 d4 e5 dxe5')
-const SC_GREEDY_CHOICE = after('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Nf3 c6 Bc4 Bf5 Bd2 e6 Qe2')
-const SC_GREEDY_CHOICE_LAST = lastMoveOf('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Nf3 c6 Bc4 Bf5 Bd2 e6 Qe2')
 
 const SCANDINAVIAN_PLANS: Lesson = {
   id: 'scandinavian-plans',
@@ -228,71 +175,28 @@ const SCANDINAVIAN_PLANS: Lesson = {
       kind: 'concept',
       fen: SC_MAIN_FEN,
       before: SC_MAIN_LAST,
-      text: l(
-        'The solid centre is a launching pad, not a hiding place. Finish with …Be7, …O-O and …Nbd7, then choose …c5 or a bishop exchange on f3. The queen on a5 joins pressure rather than grabbing pawns.',
-        'El centro sólido es una plataforma de lanzamiento, no un escondite. Termina con …Ae7, …O-O y …Cbd7; después elige …c5 o un cambio de alfil en f3. La dama de a5 se une a la presión en vez de capturar peones.',
-      ),
+      text: l("The solid centre is a launching pad, not a hiding place.", "El centro sólido es una plataforma de lanzamiento, no un escondite."),
       arrows: [...arrows('plan', 'f8e7 e8g8 b8d7 c6c5'), ...arrows('key', 'a5d5')],
       marks: marks('key', 'a5 c5 d4'),
     },
-    {
-      kind: 'concept',
-      fen: SC_VIKING_NC6,
-      before: SC_VIKING_NC6_LAST,
-      text: l(
-        'The Viking centre is the aggressive alternative: …Nc6, …Bg4 and often …O-O-O. Instead of the c6 shell, Black uses direct piece pressure against d4 and the pinned knight.',
-        'El centro vikingo es la alternativa agresiva: …Cc6, …Ag4 y a menudo …O-O-O. En vez de la coraza con c6, las negras usan presión directa de piezas contra d4 y el caballo clavado.',
-      ),
-      arrows: [...arrows('plan', 'e8c8 f8b4'), ...arrows('threat', 'c6d4 g4f3')],
-      marks: marks('key', 'c6 g4 d4'),
-    },
-    {
-      kind: 'quiz',
-      fen: SC_VIKING_CHOICE,
-      before: SC_VIKING_CHOICE_LAST,
-      text: l('White has chosen 5.Bc4. Why are …Nc6 and …Bg4 playable instead of automatic …c6?', 'Las blancas eligieron 5.Ac4. ¿Por qué …Cc6 y …Ag4 son jugables en vez del automático …c6?'),
-      options: [
-        l('Because the queen is already safe, so Black can spend the move on immediate piece pressure', 'Porque la dama ya está segura, así que las negras pueden gastar la jugada en presión inmediata de piezas'),
-        l('Because c6 is illegal once the bishop reaches c4', 'Porque c6 es ilegal cuando el alfil llega a c4'),
-        l('Because Black must win the b2 pawn before White can castle', 'Porque las negras deben ganar el peón de b2 antes de que las blancas enroquen'),
-      ],
-      answer: 0,
-      why: l(
-        'The c6 shell is solid, but it is not compulsory. The Viking idea uses the safe queen as a platform for rapid piece play: knight to c6, bishop to g4, often queenside castling. It is active, not greedy.',
-        'La coraza con c6 es sólida, pero no obligatoria. La idea vikinga usa la dama segura como plataforma para juego rápido de piezas: caballo a c6, alfil a g4 y a menudo enroque largo. Es activa, no avara.',
-      ),
-      arrows: [...arrows('plan', 'b8c6 c8g4'), ...arrows('threat', 'c6d4')],
-      marks: marks('key', 'c6 g4 d4'),
-    },
-    {
-      kind: 'concept',
-      fen: SC_VIKING_BG4,
-      before: SC_VIKING_BG4_LAST,
-      text: l(
-        'The queen can also become active with …Qb6. That is pressure with a purpose: it eyes d4 and b2 while the bishop and knight are already developed. The pawn itself is not the plan.',
-        'La dama también puede activarse con …Db6. Eso es presión con propósito: mira d4 y b2 mientras el alfil y el caballo ya están desarrollados. El peón mismo no es el plan.',
-      ),
-      arrows: [...arrows('route', 'a5b6'), ...arrows('threat', 'b6d4 f6d5')],
-      marks: marks('key', 'b6 d4'),
-    },
+    
+    
+    
     {
       kind: 'puzzle',
       fen: SC_D4_PIN,
       before: SC_D4_PIN_LAST,
-      text: l('White has attacked your queen with Nc3. Use the pin that makes the attack meaningless, then retreat only when forced.', 'Las blancas atacaron tu dama con Cc3. Usa la clavada que vuelve inútil el ataque y retírate solo cuando te obliguen.'),
-      moves: uci(SC_D4_PIN, 'Bb4 Bd2 Qa5'),
-      why: l(
-        '…Bb4! pins the knight to the king, so Nxd5 is illegal. Only after Bd2 breaks the pin does the queen step to a5. This is how the Scandinavian answers free tempi: with tactics, not panic.',
-        '¡…Ab4! clava el caballo contra el rey, así que Cxd5 es ilegal. Solo después de que Ad2 rompe la clavada la dama va a a5. Así responde la Escandinava a los tiempos gratis: con táctica, no con pánico.',
-      ),
-      arrows: [...arrows('key', 'f8b4 b4e1'), ...arrows('route', 'd5a5')],
+      text: l("Use the pin, ignore the attack.", "Usa la clavada e ignora el ataque."),
+      moves: uci(SC_D4_PIN, 'Bb4 Bd2 Qxd4'),
+      why: l("…Bb4! pins the knight to the king, so Nxd5 is illegal. Only after Bd2 breaks the pin does the queen take d4.", "¡…Ab4! clava el caballo contra el rey, así que Cxd5 es ilegal. Solo después de que Ad2 rompe la clavada la dama toma d4."),
+      arrows: [...arrows('key', 'f8b4 b4e1'), ...arrows('route', 'd5d4')],
       marks: marks('weak', 'c3 e1'),
     },
     {
       kind: 'puzzle',
       fen: SC_D4_ACCEPTED,
       before: SC_D4_ACCEPTED_LAST,
-      text: l('White has accepted the …e5 gambit. Trade queens on your terms, then attack the extra pawn while developing.', 'Las blancas aceptaron el gambito …e5. Cambia damas en tus términos y luego ataca el peón extra mientras desarrollas.'),
+      text: l("Trade queens, then attack the extra pawn.", "Cambia damas y ataca el peón extra."),
       moves: uci(SC_D4_ACCEPTED, 'Qxd1+ Kxd1 Nc6'),
       why: l(
         '…Qxd1+! forces the king to recapture and surrender castling rights. …Nc6 then attacks e5 while developing. The pawn was a price for open lines and coordination.',
@@ -303,48 +207,22 @@ const SCANDINAVIAN_PLANS: Lesson = {
     },
     {
       kind: 'concept',
-      fen: SC_D4_TAKE_FEN,
+      fen: after("Qxd1+ Kxd1 Nc6 Nf3 Bg4 Be3", SC_D4_ACCEPTED),
       before: SC_D4_TAKE_LAST,
-      text: l(
-        'This is the gambit bargain after the queen trade: White has an extra pawn on e5, but the king is stuck in the centre and Black’s knights already attack the pawn. Development is the compensation.',
-        'Este es el trueque del gambito tras el cambio de damas: las blancas tienen un peón extra en e5, pero su rey queda en el centro y los caballos negros ya atacan al peón. El desarrollo es la compensación.',
-      ),
+      text: l("Queens traded, king stuck — knights hunt the extra pawn.", "Damas cambiadas, rey atrapado: los caballos cazan el peón extra."),
       arrows: [...arrows('threat', 'c6e5 g6e5'), ...arrows('route', 'c8e6')],
       marks: [marks('weak', 'e5')[0], marks('weak', 'd1')[0]],
     },
-    {
-      kind: 'quiz',
-      fen: SC_GREEDY_CHOICE,
-      before: SC_GREEDY_CHOICE_LAST,
-      text: l('The c2 pawn is visible behind White’s centre. What is the correct Scandinavian priority?', 'El peón de c2 es visible detrás del centro blanco. ¿Cuál es la prioridad correcta en la Escandinava?'),
-      options: [
-        l('Take it at once, because the bishop cannot be attacked there', 'Tomarlo de inmediato, porque el alfil no puede ser atacado ahí'),
-        l('Finish development first; the pawn is a trap and the centre matters more', 'Terminar primero el desarrollo; el peón es una trampa y el centro importa más'),
-        l('Retreat the queen to d8 so the bishop can keep the pawn', 'Retirar la dama a d8 para que el alfil conserve el peón'),
-      ],
-      answer: 1,
-      why: l(
-        'The Scandinavian accepts a material trade at the start, then plays for piece health. …Bxc2 looks free, but it spends a developing piece on a pawn while White breaks with d5. Castle and finish development first.',
-        'La Escandinava acepta un cambio material al inicio y luego juega por la salud de las piezas. …Axc2 parece gratis, pero gasta una pieza de desarrollo en un peón mientras las blancas rompen con d5. Enroca y completa primero el desarrollo.',
-      ),
-      arrows: [...arrows('plan', 'f8e7 e8g8'), ...arrows('threat', 'f5c2')],
-      marks: [marks('weak', 'c2')[0], marks('key', 'd4')[0]],
-    },
+    
   ],
 }
 
 const SC_PIN_PRE = after('e4 d5 exd5 Qxd5 Nc3 Qc6 Nf3 Bg4')
 const SC_PIN_PRE_LAST = lastMoveOf('e4 d5 exd5 Qxd5 Nc3 Qc6 Nf3 Bg4')
-const SC_NA4_CHOICE = after('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Nf3 c6 Bc4 Bf5 Bd2 e6 O-O Qb6 a3')
-const SC_NA4_CHOICE_LAST = lastMoveOf('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Nf3 c6 Bc4 Bf5 Bd2 e6 O-O Qb6 a3')
 const SC_NA4_TAKEN = after('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Nf3 c6 Bc4 Bf5 Bd2 e6 O-O Qb6 a3 Qxb2')
 const SC_NA4_TAKEN_LAST = lastMoveOf('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Nf3 c6 Bc4 Bf5 Bd2 e6 O-O Qb6 a3 Qxb2')
-const SC_B2_OFFER = after('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Bc4 Bg4 f3 Bf5 Ne2 e6 Bd2 Qb6 g4 Bg6 Nf4')
-const SC_B2_OFFER_LAST = lastMoveOf('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Bc4 Bg4 f3 Bf5 Ne2 e6 Bd2 Qb6 g4 Bg6 Nf4')
 const SC_B2_TAKEN = after('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Bc4 Bg4 f3 Bf5 Ne2 e6 Bd2 Qb6 g4 Bg6 Nf4 Qxb2')
 const SC_B2_TAKEN_LAST = lastMoveOf('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Bc4 Bg4 f3 Bf5 Ne2 e6 Bd2 Qb6 g4 Bg6 Nf4 Qxb2')
-const SC_B2_NET = after('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Bc4 Bg4 f3 Bf5 Ne2 e6 Bd2 Qb6 g4 Bg6 Nf4 Qxb2 Bb3 Qa3 Nb5')
-const SC_B2_NET_LAST = lastMoveOf('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Bc4 Bg4 f3 Bf5 Ne2 e6 Bd2 Qb6 g4 Bg6 Nf4 Qxb2 Bb3 Qa3 Nb5')
 const SC_GREEDY_TAKEN = after('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Nf3 c6 Bc4 Bf5 Bd2 e6 Qe2 Bxc2')
 const SC_GREEDY_TAKEN_LAST = lastMoveOf('e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Nf3 c6 Bc4 Bf5 Bd2 e6 Qe2 Bxc2')
 
@@ -364,10 +242,7 @@ const SCANDINAVIAN_TRAPS: Lesson = {
       kind: 'concept',
       fen: SC_PIN_PRE,
       before: SC_PIN_PRE_LAST,
-      text: l(
-        '…Qc6 looks like a natural central retreat, but it places the queen exactly on the b5–e8 diagonal. The bishop on g4 does not rescue her: White can simply recapture on f3 and keep the pin.',
-        '…Dc6 parece una retirada central natural, pero coloca a la dama exactamente en la diagonal b5–e8. El alfil de g4 no la rescata: las blancas pueden recapturar en f3 y mantener la clavada.',
-      ),
+      text: l("…Qc6 looks safe — the queen is a target, not a shield.", "…Qc6 parece seguro: la dama es diana, no escudo."),
       arrows: [...arrows('key', 'f1b5 c6e8'), ...arrows('threat', 'g4f3 d1f3')],
       marks: marks('weak', 'c6 e8'),
     },
@@ -375,121 +250,55 @@ const SCANDINAVIAN_TRAPS: Lesson = {
       kind: 'puzzle',
       fen: SC_PIN_PRE,
       before: SC_PIN_PRE_LAST,
-      text: l('Black chose …Qc6 instead of the disciplined …Qa5. Play the pinning move White is dreaming of.', 'Las negras eligieron …Dc6 en vez de la disciplinada …Da5. Juega la clavada que sueñan las blancas.'),
+      text: l("Play the pinning move White is dreaming of.", "Juega la clavada que sueñan las blancas."),
       moves: uci(SC_PIN_PRE, 'Bb5'),
-      why: l(
-        'Bb5! pins the queen to the king. …Bxf3 fails to Qxf3, and …Qxb5 fails to Nxb5. This is why the repertoire queen goes to the edge at a5, not onto a central pin line.',
-        '¡Ab5! clava la dama contra el rey. …Axf3 falla por Dxf3, y …Dxb5 falla por Cxb5. Por eso la dama del repertorio va al borde en a5, no a una diagonal central de clavada.',
-      ),
+      why: l("Bb5! pins the queen to the king. …Bxf3 fails to Qxf3, and …Qxb5 fails to Nxb5.", "¡Ab5! clava la dama contra el rey. …Axf3 falla por Dxf3, y …Dxb5 falla por Cxb5."),
       arrows: [...arrows('key', 'f1b5'), ...arrows('threat', 'c3b5 d1f3')],
       marks: marks('weak', 'c6 e8'),
     },
-    {
-      kind: 'quiz',
-      fen: SC_QA5_QUIZ,
-      before: SC_QA5_QUIZ_LAST,
-      text: l('What is the hidden positional reason …Qa5 is safer than …Qc6?', '¿Cuál es la razón posicional oculta de que …Da5 sea más segura que …Dc6?'),
-      options: [
-        l('a5 keeps the queen off the b5–e8 diagonal and away from the central traffic', 'a5 mantiene a la dama fuera de la diagonal b5–e8 y lejos del tráfico central'),
-        l('a5 attacks the a2 pawn, so White never has time for Bb5', 'a5 ataca el peón de a2, así que las blancas nunca tienen tiempo para Ab5'),
-        l('a5 lets the queen capture on b2 without needing development', 'a5 permite a la dama capturar en b2 sin necesidad de desarrollo'),
-      ],
-      answer: 0,
-      why: l(
-        'Safety is geometric. On c6 the queen sits in front of the king on the long diagonal; on a5 she is active but outside the central pin lines. That is why the edge is not passivity.',
-        'La seguridad es geometría. En c6 la dama queda delante del rey en la diagonal larga; en a5 está activa pero fuera de las diagonales centrales de clavada. Por eso el borde no es pasividad.',
-      ),
-      arrows: [...arrows('route', 'd5a5'), ...arrows('threat', 'f1b5')],
-      marks: marks('key', 'a5'),
-    },
-    {
-      kind: 'concept',
-      fen: SC_NA4_CHOICE,
-      before: SC_NA4_CHOICE_LAST,
-      text: l(
-        'White’s a3 is not only a defensive move: it is bait. If the queen leaves b6 for b2, Na4 attacks her while the a-pawn, rook, bishop and queen cover the escape squares.',
-        'El a3 blanco no es solo defensa: es un cebo. Si la dama sale de b6 a b2, Ca4 la ataca mientras el peón a, la torre, el alfil y la dama cubren las salidas.',
-      ),
-      arrows: [...arrows('threat', 'b6b2 c3a4'), ...arrows('key', 'a1b1 c4b3')],
-      marks: [marks('weak', 'b2')[0], marks('key', 'a3')[0]],
-    },
+    
+    
     {
       kind: 'puzzle',
       fen: SC_NA4_TAKEN,
       before: SC_NA4_TAKEN_LAST,
-      text: l('Black has eaten the poisoned b2 pawn. Trap the queen with the bishop.', 'Las negras comieron el peón envenenado de b2. Atrapa a la dama con el alfil.'),
+      text: l("Trap the queen with the bishop.", "Atrapa a la dama con el alfil."),
       moves: uci(SC_NA4_TAKEN, 'Bb3'),
-      why: l(
-        'Bb3! attacks the queen and cuts her road home. Qxa3 loses to Rxa3, Qxb3 wins a bishop but leaves the queen boxed in by rook and knight, and every other exit is covered. Greed loses the queen.',
-        '¡Ab3! ataca a la dama y corta su regreso. Dxa3 pierde por una torre, Dxb3 gana un alfil pero deja a la dama encerrada por la torre y el caballo, y todas las demás salidas están cubiertas. La avaricia pierde la dama.',
-      ),
+      why: l("Bb3! attacks the queen and cuts her road home.", "¡Ab3! ataca a la dama y corta su regreso."),
       arrows: [...arrows('key', 'c4b3'), ...arrows('threat', 'a1a3 c3a4')],
       marks: [marks('weak', 'b2')[0], marks('key', 'b3')[0]],
     },
-    {
-      kind: 'quiz',
-      fen: SC_B2_OFFER,
-      before: SC_B2_OFFER_LAST,
-      text: l('In the active …Bg4 line, Black’s queen can still grab b2. Why is it wrong here?', 'En la línea activa con …Ag4, la dama negra aún puede tomar b2. ¿Por qué es incorrecto aquí?'),
-      options: [
-        l('Bb3 cuts the queen’s road back, and Nb5 then attacks her while also eyeing c7', 'Ab3 corta el camino de regreso de la dama, y Cb5 luego la ataca mientras mira c7'),
-        l('The b2 pawn is protected directly by the white queen', 'El peón de b2 está protegido directamente por la dama blanca'),
-        l('Black is already checkmated after Qxb2', 'Las negras ya reciben mate tras Dxb2'),
-      ],
-      answer: 0,
-      why: l(
-        'The queen hunt is a network, not one capture. Bb3 blocks the b-file retreat; if the queen steps to a3, Nb5 attacks her and c7 at once. Active pressure does not mean eating every pawn.',
-        'La caza de dama es una red, no una sola captura. Ab3 bloquea la retirada por la columna b; si la dama va a a3, Cb5 la ataca a ella y a c7 a la vez. La presión activa no significa comer todos los peones.',
-      ),
-      arrows: [...arrows('threat', 'b6b2 c4b3 c3b5'), ...arrows('key', 'b5c7')],
-      marks: [marks('weak', 'b2')[0], marks('key', 'b3 b5')[0]],
-    },
+    
     {
       kind: 'puzzle',
       fen: SC_B2_TAKEN,
       before: SC_B2_TAKEN_LAST,
-      text: l('Black grabbed b2 in the …Bg4 line. Spring the queen-hunt net exactly.', 'Las negras tomaron b2 en la línea …Ag4. Dispara exactamente la red contra la dama.'),
-      moves: uci(SC_B2_TAKEN, 'Bb3 Qa3 Nb5'),
-      why: l(
-        'Bb3! blocks the b-file. When the queen steps to a3, Nb5 attacks her and points at c7. Even if she escapes by retreating, White has turned one greedy pawn into tempi, targets and a huge initiative.',
-        '¡Ab3! bloquea la columna b. Cuando la dama va a a3, Cb5 la ataca y apunta a c7. Aunque escape retirándose, las blancas convirtieron un peón avaricioso en tiempos, objetivos y enorme iniciativa.',
-      ),
-      arrows: [...arrows('key', 'c4b3 c3b5'), ...arrows('threat', 'b5c7 b5a3')],
+      text: l("Spring the queen-hunt net exactly.", "Dispara exactamente la red contra la dama."),
+      moves: uci(SC_B2_TAKEN, 'Nxg6 hxg6 Nb5'),
+      why: l("Nxg6! drives the rook out and keeps the net closed. After …hxg6, Nb5 covers a3 and eyes c7 — the queen on b2 has no road home.", "¡Cxg6! expulsa a la torre y mantiene la red cerrada. Tras …hxg6, Cb5 cubre a3 y mira a c7: la dama de b2 no tiene regreso."),
+      arrows: [...arrows('key', 'f4g6 c3b5'), ...arrows('threat', 'b5c7 b5a3')],
       marks: [marks('weak', 'a3')[0], marks('key', 'c7')[0]],
     },
-    {
-      kind: 'concept',
-      fen: SC_B2_NET,
-      before: SC_B2_NET_LAST,
-      text: l(
-        'Compare this queen with the queen on a5 in the main line. Activity means pressure with retreat squares and development behind it. A queen alone on a3 is not activity — it is a target.',
-        'Compara esta dama con la dama de a5 en la línea principal. Actividad significa presión con retiradas y desarrollo detrás. Una dama sola en a3 no es actividad: es un objetivo.',
-      ),
-      arrows: [...arrows('threat', 'b5a3 b5c7'), ...arrows('route', 'a3e7')],
-      marks: [marks('weak', 'a3')[0], marks('key', 'c7')[0]],
-    },
-    {
-      kind: 'concept',
-      fen: SC_GREEDY_CHOICE,
-      before: SC_GREEDY_CHOICE_LAST,
-      text: l(
-        'The same anti-greed rule applies to the bishop. …Bxc2 wins a pawn but moves an already developed piece again while White still owns the centre. The punishment is immediate.',
-        'La misma regla contra la avaricia se aplica al alfil. …Axc2 gana un peón, pero mueve otra vez una pieza ya desarrollada mientras las blancas aún dominan el centro. El castigo es inmediato.',
-      ),
-      arrows: [...arrows('threat', 'f5c2 d4d5'), ...arrows('plan', 'f8e7 e8g8')],
-      marks: [marks('weak', 'c2')[0], marks('key', 'd4')[0]],
-    },
+    
+    
     {
       kind: 'puzzle',
       fen: SC_GREEDY_TAKEN,
       before: SC_GREEDY_TAKEN_LAST,
-      text: l('Black grabbed c2 with the bishop. Punish the greed through the centre before the pieces resettle.', 'Las negras tomaron c2 con el alfil. Castiga la avaricia por el centro antes de que las piezas se reorganicen.'),
-      moves: uci(SC_GREEDY_TAKEN, 'd5 cxd5 Nxd5 Qd8 Rc1'),
-      why: l(
-        'd5! opens the centre while the bishop is off duty. After …cxd5, Nxd5 drives the queen home because Nc7+ is coming, and Rc1 turns the “won” pawn into a target. Development and central breaks beat greed.',
-        '¡d5! abre el centro mientras el alfil está fuera de servicio. Tras …cxd5, Cxd5 envía a la dama a casa porque viene Cc7+, y Tc1 convierte el peón “ganado” en objetivo. El desarrollo y las rupturas centrales vencen a la avaricia.',
+      text: l("Punish the greed through the centre before the pieces resettle.", "Castiga la avaricia por el centro."),
+      moves: uci(SC_GREEDY_TAKEN, 'd5 cxd5 Nxd5 Qd8 Nxf6+'),
+      why: l("d5! opens the centre while the bishop is off duty. After …cxd5, Nxd5 drives the queen home because Nc7+ is coming, and Nf6 keeps the pressure on.", "¡d5! abre el centro mientras el alfil está fuera de servicio."),
+      arrows: [...arrows('key', 'd4d5 c3d5 d5f6'), ...arrows('threat', 'd5c7 f6g4')],
+      marks: [marks('weak', 'c2')[0], marks('key', 'd5 c7')[0]],
+    },
+    {
+      kind: 'concept',
+      fen: after("d5 cxd5 Nxd5 Qd8 Nxf6+ gxf6 Bb5+ Nd7", SC_GREEDY_TAKEN),
+      text: l(
+        "d5! opens the centre while the bishop is off duty.",
+        "¡d5! abre el centro mientras el alfil está fuera de servicio.",
       ),
-      arrows: [...arrows('key', 'd4d5 c3d5 a1c1'), ...arrows('threat', 'd5c7 c1c2')],
+      arrows: [...arrows('key', 'd4d5 c3d5 d5f6'), ...arrows('threat', 'd5c7 f6g4')],
       marks: [marks('weak', 'c2')[0], marks('key', 'd5 c7')[0]],
     },
   ],

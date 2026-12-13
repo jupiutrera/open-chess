@@ -4,707 +4,660 @@
       "title": "L’école de Tal : sacrifice contre Klasup",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "Regardez comment nous en sommes arrivés là. Klasup vient de prendre quelque chose — Tal ne reprend pas. Remarquez les cases de fuite du roi et qui est lié.",
-        "Le roi en e5 manque de cases de fuite. Avant tout sacrifice : comptez-les — un roi sans cases est déjà perdu, quoi que dise le matériel.",
-        "Les Blancs jouent — Tal, 1952 vs Klasup. Trouve le sacrifice. Compte les cases du roi avant le matériel.",
-        "La logique : la pièce n’était jamais la cible — le chemin du pion l’était. Chaque réponse a perdu plus que la pièce offerte : un défenseur dévié, une ligne ouverte, une case de fuite en moins. Comptez ce que le roi a perdu, pas ce que vous avez donné."
+        "Qxg4 frappe en g4 : le roi en e5 n’a presque aucune case de fuite.",
+        "Trouve le sacrifice. Compte d’abord les cases du roi.",
+        "Un défenseur détourné, une ligne ouverte : compte les cases perdues, pas le matériel donné."
       ],
       "why": {
-        "2": "Qxg4 ! Qxg4 — le matériel n’était jamais le but : le sacrifice dévie et ouvre des lignes vers un roi sans cases de fuite. Chaque réponse ennemie perd autre chose que la pièce offerte. Un sacrifice est sain quand la géométrie le dit, pas le compteur."
+        "1": "Qxg4 ! Qxg4 entraîne un défenseur : le roi en e5 n’a aucune case de fuite, et chaque réponse perd plus que la pièce donnée."
       }
     },
     "masterclass-tal-3": {
       "title": "L’école de Tal : sacrifice contre Segal",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "Regardez comment nous en sommes arrivés là. Segal vient de prendre quelque chose — Tal ne reprend pas. Remarquez les cases de fuite du roi et qui est lié.",
-        "Le roi en g7 manque de cases de fuite. Avant tout sacrifice : comptez-les — un roi sans cases est déjà perdu, quoi que dise le matériel.",
-        "Les Blancs jouent — Tal, 1952 vs Segal. Trouve le sacrifice. Compte les cases du roi avant le matériel.",
-        "La logique : la pièce n’était jamais la cible — le chemin du pion l’était. Chaque réponse a perdu plus que la pièce offerte : un défenseur dévié, une ligne ouverte, une case de fuite en moins. Comptez ce que le roi a perdu, pas ce que vous avez donné."
+        "Rxd7 frappe en d7 : le roi en g7 n’a presque aucune case de fuite.",
+        "Trouve le sacrifice. Compte d’abord les cases du roi.",
+        "Un défenseur détourné, une ligne ouverte : compte les cases perdues, pas le matériel donné."
       ],
       "why": {
-        "2": "Rxd7 ! Rxd7 — le matériel n’était jamais le but : le sacrifice dévie et ouvre des lignes vers un roi sans cases de fuite. Chaque réponse ennemie perd autre chose que la pièce offerte. Un sacrifice est sain quand la géométrie le dit, pas le compteur."
+        "1": "Rxd7 ! Rxd7 entraîne un défenseur : le roi en g7 n’a aucune case de fuite, et chaque réponse perd plus que la pièce donnée."
       }
     },
     "masterclass-tal-4": {
       "title": "L’école de Tal : sacrifice contre Lozov",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "Regardez comment nous en sommes arrivés là. Lozov vient de prendre quelque chose — Tal ne reprend pas. Remarquez les cases de fuite du roi et qui est lié.",
-        "Le roi en g8 manque de cases de fuite. Avant tout sacrifice : comptez-les — un roi sans cases est déjà perdu, quoi que dise le matériel.",
-        "Les Blancs jouent — Tal, 1952 vs Lozov. Trouve le sacrifice. Compte les cases du roi avant le matériel.",
-        "La logique : la pièce n’était jamais la cible — le chemin du pion l’était. Chaque réponse a perdu plus que la pièce offerte : un défenseur dévié, une ligne ouverte, une case de fuite en moins. Comptez ce que le roi a perdu, pas ce que vous avez donné."
+        "Nxf7 frappe en f7 : le roi en g8 n’a presque aucune case de fuite.",
+        "Trouve le sacrifice. Compte d’abord les cases du roi.",
+        "Un défenseur détourné, une ligne ouverte : compte les cases perdues, pas le matériel donné."
       ],
       "why": {
-        "2": "Nxf7 ! Kxf7 — le matériel n’était jamais le but : le sacrifice dévie et ouvre des lignes vers un roi sans cases de fuite. Chaque réponse ennemie perd autre chose que la pièce offerte. Un sacrifice est sain quand la géométrie le dit, pas le compteur."
+        "1": "Nxf7 ! Kxf7 entraîne un défenseur : le roi en g8 n’a aucune case de fuite, et chaque réponse perd plus que la pièce donnée."
       }
     },
     "masterclass-tal-5": {
       "title": "L’école de Tal : sacrifice contre Klevitzki",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "Regardez comment nous en sommes arrivés là. Klevitzki vient de prendre quelque chose — Tal ne reprend pas. Remarquez les cases de fuite du roi et qui est lié.",
-        "Le roi en g1 manque de cases de fuite. Avant tout sacrifice : comptez-les — un roi sans cases est déjà perdu, quoi que dise le matériel.",
-        "Les Noirs jouent — Tal, 1952 vs Klevitzki. Trouve le sacrifice. Compte les cases du roi avant le matériel.",
-        "La logique : la pièce n’était jamais la cible — le chemin du pion l’était. Chaque réponse a perdu plus que la pièce offerte : un défenseur dévié, une ligne ouverte, une case de fuite en moins. Comptez ce que le roi a perdu, pas ce que vous avez donné."
+        "Ng4 frappe en g4 : le roi en g1 n’a presque aucune case de fuite.",
+        "Trouve le sacrifice. Compte d’abord les cases du roi.",
+        "Un défenseur détourné, une ligne ouverte : compte les cases perdues, pas le matériel donné."
       ],
       "why": {
-        "2": "Ng4 ! Nxg4 — le matériel n’était jamais le but : le sacrifice dévie et ouvre des lignes vers un roi sans cases de fuite. Chaque réponse ennemie perd autre chose que la pièce offerte. Un sacrifice est sain quand la géométrie le dit, pas le compteur."
+        "1": "Ng4 ! Nxg4 entraîne un défenseur : le roi en g1 n’a aucune case de fuite, et chaque réponse perd plus que la pièce donnée."
       }
     },
     "masterclass-tal-6": {
       "title": "L’école de Tal : sacrifice contre Klevitzki",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "Regardez comment nous en sommes arrivés là. Klevitzki vient de prendre quelque chose — Tal ne reprend pas. Remarquez les cases de fuite du roi et qui est lié.",
-        "Le roi en f2 manque de cases de fuite. Avant tout sacrifice : comptez-les — un roi sans cases est déjà perdu, quoi que dise le matériel.",
-        "Les Noirs jouent — Tal, 1952 vs Klevitzki. Trouve le sacrifice. Compte les cases du roi avant le matériel.",
-        "La logique : la pièce n’était jamais la cible — le chemin du pion l’était. Chaque réponse a perdu plus que la pièce offerte : un défenseur dévié, une ligne ouverte, une case de fuite en moins. Comptez ce que le roi a perdu, pas ce que vous avez donné."
+        "Nxd4 frappe en d4 : le roi en f2 n’a presque aucune case de fuite.",
+        "Trouve le sacrifice. Compte d’abord les cases du roi.",
+        "Un défenseur détourné, une ligne ouverte : compte les cases perdues, pas le matériel donné."
       ],
       "why": {
-        "2": "Nxd4 ! cxd4 — le matériel n’était jamais le but : le sacrifice dévie et ouvre des lignes vers un roi sans cases de fuite. Chaque réponse ennemie perd autre chose que la pièce offerte. Un sacrifice est sain quand la géométrie le dit, pas le compteur."
+        "1": "Nxd4 ! cxd4 entraîne un défenseur : le roi en f2 n’a aucune case de fuite, et chaque réponse perd plus que la pièce donnée."
       }
     },
     "masterclass-tal-7": {
       "title": "L’école de Tal : sacrifice contre Zaid",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "Regardez comment nous en sommes arrivés là. Zaid vient de prendre quelque chose — Tal ne reprend pas. Remarquez les cases de fuite du roi et qui est lié.",
-        "Le roi en e8 manque de cases de fuite. Avant tout sacrifice : comptez-les — un roi sans cases est déjà perdu, quoi que dise le matériel.",
-        "Les Blancs jouent — Tal, 1952 vs Zaid. Trouve le sacrifice. Compte les cases du roi avant le matériel.",
-        "La logique : la pièce n’était jamais la cible — le chemin du pion l’était. Chaque réponse a perdu plus que la pièce offerte : un défenseur dévié, une ligne ouverte, une case de fuite en moins. Comptez ce que le roi a perdu, pas ce que vous avez donné."
+        "a4 frappe en a4 : le roi en e8 n’a presque aucune case de fuite.",
+        "Trouve le sacrifice. Compte d’abord les cases du roi.",
+        "Un défenseur détourné, une ligne ouverte : compte les cases perdues, pas le matériel donné."
       ],
       "why": {
-        "2": "a4 ! Bxh3 — le matériel n’était jamais le but : le sacrifice dévie et ouvre des lignes vers un roi sans cases de fuite. Chaque réponse ennemie perd autre chose que la pièce offerte. Un sacrifice est sain quand la géométrie le dit, pas le compteur."
+        "1": "a4 ! bxa4 entraîne un défenseur : le roi en e8 n’a aucune case de fuite, et chaque réponse perd plus que la pièce donnée."
       }
     },
     "masterclass-tal-8": {
       "title": "L’école de Tal : sacrifice contre Zaid",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "Regardez comment nous en sommes arrivés là. Zaid vient de prendre quelque chose — Tal ne reprend pas. Remarquez les cases de fuite du roi et qui est lié.",
-        "Le roi en g8 manque de cases de fuite. Avant tout sacrifice : comptez-les — un roi sans cases est déjà perdu, quoi que dise le matériel.",
-        "Les Blancs jouent — Tal, 1952 vs Zaid. Trouve le sacrifice. Compte les cases du roi avant le matériel.",
-        "La logique : la pièce n’était jamais la cible — le chemin du pion l’était. Chaque réponse a perdu plus que la pièce offerte : un défenseur dévié, une ligne ouverte, une case de fuite en moins. Comptez ce que le roi a perdu, pas ce que vous avez donné."
+        "Rxc6 frappe en c6 : le roi en g8 n’a presque aucune case de fuite.",
+        "Trouve le sacrifice. Compte d’abord les cases du roi.",
+        "Un défenseur détourné, une ligne ouverte : compte les cases perdues, pas le matériel donné."
       ],
       "why": {
-        "2": "Rxc6 ! Rxb7 — le matériel n’était jamais le but : le sacrifice dévie et ouvre des lignes vers un roi sans cases de fuite. Chaque réponse ennemie perd autre chose que la pièce offerte. Un sacrifice est sain quand la géométrie le dit, pas le compteur."
+        "1": "Rxc6 ! Rxb7 entraîne un défenseur : le roi en g8 n’a aucune case de fuite, et chaque réponse perd plus que la pièce donnée."
       }
     },
     "masterclass-tal-9": {
       "title": "L’école de Tal : sacrifice contre Gradus",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "Regardez comment nous en sommes arrivés là. Gradus vient de prendre quelque chose — Tal ne reprend pas. Remarquez les cases de fuite du roi et qui est lié.",
-        "Le roi en g1 manque de cases de fuite. Avant tout sacrifice : comptez-les — un roi sans cases est déjà perdu, quoi que dise le matériel.",
-        "Les Noirs jouent — Tal, 1953 vs Gradus. Trouve le sacrifice. Compte les cases du roi avant le matériel.",
-        "La logique : la pièce n’était jamais la cible — le chemin du pion l’était. Chaque réponse a perdu plus que la pièce offerte : un défenseur dévié, une ligne ouverte, une case de fuite en moins. Comptez ce que le roi a perdu, pas ce que vous avez donné."
+        "Ne6 frappe en e6 : le roi en g1 n’a presque aucune case de fuite.",
+        "Trouve le sacrifice. Compte d’abord les cases du roi.",
+        "Un défenseur détourné, une ligne ouverte : compte les cases perdues, pas le matériel donné."
       ],
       "why": {
-        "2": "Ne6 ! Nxe6 — le matériel n’était jamais le but : le sacrifice dévie et ouvre des lignes vers un roi sans cases de fuite. Chaque réponse ennemie perd autre chose que la pièce offerte. Un sacrifice est sain quand la géométrie le dit, pas le compteur."
+        "1": "Ne6 ! Nxe6 entraîne un défenseur : le roi en g1 n’a aucune case de fuite, et chaque réponse perd plus que la pièce donnée."
       }
     },
     "masterclass-tal-10": {
       "title": "L’école de Tal : sacrifice contre Erepov",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "Regardez comment nous en sommes arrivés là. Erepov vient de prendre quelque chose — Tal ne reprend pas. Remarquez les cases de fuite du roi et qui est lié.",
-        "Le roi en a6 manque de cases de fuite. Avant tout sacrifice : comptez-les — un roi sans cases est déjà perdu, quoi que dise le matériel.",
-        "Les Blancs jouent — Tal, 1953 vs Erepov. Trouve le sacrifice. Compte les cases du roi avant le matériel.",
-        "La logique : la pièce n’était jamais la cible — le chemin du pion l’était. Chaque réponse a perdu plus que la pièce offerte : un défenseur dévié, une ligne ouverte, une case de fuite en moins. Comptez ce que le roi a perdu, pas ce que vous avez donné."
+        "Nxf7 frappe en f7 : le roi en a6 n’a presque aucune case de fuite.",
+        "Trouve le sacrifice. Compte d’abord les cases du roi.",
+        "Un défenseur détourné, une ligne ouverte : compte les cases perdues, pas le matériel donné."
       ],
       "why": {
-        "2": "Nxf7 ! Bxg4 — le matériel n’était jamais le but : le sacrifice dévie et ouvre des lignes vers un roi sans cases de fuite. Chaque réponse ennemie perd autre chose que la pièce offerte. Un sacrifice est sain quand la géométrie le dit, pas le compteur."
+        "1": "Nxf7 ! Bxg4 entraîne un défenseur : le roi en a6 n’a aucune case de fuite, et chaque réponse perd plus que la pièce donnée."
       }
     },
     "masterclass-kasparov-2": {
-      "title": "L’école de Kasparov : percée contre Galle",
-      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Karpov, 1993 — regardez un seul pion marcher jusqu’à la dame parce que les pièces blanches ne se sont jamais organisées.",
+      "title": "L’école de Kasparov : le coup de tour contre Galle",
+      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Ici un coup de tour — Rxd5 — frappe des défenseurs désorganisés.",
       "steps": [
-        "Les pièces ennemies sont désorganisées et le front de pions est prêt à rouler. Kasparov demande d’abord ce que fait l’ennemi — puis frappe la coordination.",
-        "Les Blancs jouent — Kasparov, 1976 vs Galle. Trouve la percée.",
-        "Les Blancs jouent — Kasparov, 1976 vs Galle. Trouve la percée."
+        "Rxd5 en d5 : un coup de tour contre des défenseurs désorganisés près de c7.",
+        "Trouve le coup de tour.",
+        "Chaque défenseur a reçu le coup seul : frappe la coordination avant qu’elle se forme."
       ],
       "why": {
-        "1": "Rxd5 ! exd5 — la percée atterrit parce que les défenseurs sont désorganisés : chaque pièce ennemie seule ne peut pas faire face à la menace. La leçon de Kasparov : quand les pièces ennemies sont désorganisées, les poussées de pions frappent comme des coups de poing."
+        "1": "Rxd5 ! exd5 : chaque défenseur près de c7 reçoit le coup seul. Frappe la coordination avant qu’elle n’existe."
       }
     },
     "masterclass-kasparov-3": {
-      "title": "L’école de Kasparov : percée contre Roos",
-      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Karpov, 1993 — regardez un seul pion marcher jusqu’à la dame parce que les pièces blanches ne se sont jamais organisées.",
+      "title": "L’école de Kasparov : le coup de cavalier contre Roos",
+      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Ici un coup de cavalier — Nf4 — frappe des défenseurs désorganisés.",
       "steps": [
-        "Regardez les derniers coups. Roos s’organise — Kasparov non. Remarquez quelles pièces ennemies sont liées à de mauvaises cases.",
-        "Les pièces ennemies sont désorganisées et le front de pions est prêt à rouler. Kasparov demande d’abord ce que fait l’ennemi — puis frappe la coordination.",
-        "Les Noirs jouent — Kasparov, 1976 vs Roos. Trouve la percée.",
-        "La logique : la percée a fonctionné parce que les défenseurs étaient désorganisés — chaque pièce ennemie a affronté la menace seule. Coordonnez d’abord, frappez ensuite."
+        "Nf4 en f4 : un coup de cavalier contre des défenseurs désorganisés près de h2.",
+        "Trouve le coup de cavalier.",
+        "Chaque défenseur a reçu le coup seul : frappe la coordination avant qu’elle se forme."
       ],
       "why": {
-        "2": "Nf4 ! Bxf4 — la percée atterrit parce que les défenseurs sont désorganisés : chaque pièce ennemie seule ne peut pas faire face à la menace. La leçon de Kasparov : quand les pièces ennemies sont désorganisées, les poussées de pions frappent comme des coups de poing."
+        "1": "Nf4 ! Bxf4 : chaque défenseur près de h2 reçoit le coup seul. Frappe la coordination avant qu’elle n’existe."
       }
     },
     "masterclass-kasparov-4": {
-      "title": "L’école de Kasparov : percée contre Dunne",
-      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Karpov, 1993 — regardez un seul pion marcher jusqu’à la dame parce que les pièces blanches ne se sont jamais organisées.",
+      "title": "L’école de Kasparov : le coup de cavalier contre Dunne",
+      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Ici un coup de cavalier — Nc5 — frappe des défenseurs désorganisés.",
       "steps": [
-        "Les pièces ennemies sont désorganisées et le front de pions est prêt à rouler. Kasparov demande d’abord ce que fait l’ennemi — puis frappe la coordination.",
-        "Les Noirs jouent — Kasparov, 1976 vs Dunne. Trouve la percée.",
-        "Les Noirs jouent — Kasparov, 1976 vs Dunne. Trouve la percée."
+        "Nc5 en c5 : un coup de cavalier contre des défenseurs désorganisés près de g1.",
+        "Trouve le coup de cavalier.",
+        "Chaque défenseur a reçu le coup seul : frappe la coordination avant qu’elle se forme."
       ],
       "why": {
-        "1": "Nc5 ! Bxc5 — la percée atterrit parce que les défenseurs sont désorganisés : chaque pièce ennemie seule ne peut pas faire face à la menace. La leçon de Kasparov : quand les pièces ennemies sont désorganisées, les poussées de pions frappent comme des coups de poing."
+        "1": "Nc5 ! Bxc5 : chaque défenseur près de g1 reçoit le coup seul. Frappe la coordination avant qu’elle n’existe."
       }
     },
     "masterclass-kasparov-5": {
-      "title": "L’école de Kasparov : percée contre Rogers",
-      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Karpov, 1993 — regardez un seul pion marcher jusqu’à la dame parce que les pièces blanches ne se sont jamais organisées.",
+      "title": "L’école de Kasparov : le coup de cavalier contre Rogers",
+      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Ici un coup de cavalier — Ncd5 — frappe des défenseurs désorganisés.",
       "steps": [
-        "Regardez les derniers coups. Rogers s’organise — Kasparov non. Remarquez quelles pièces ennemies sont liées à de mauvaises cases.",
-        "Les pièces ennemies sont désorganisées et le front de pions est prêt à rouler. Kasparov demande d’abord ce que fait l’ennemi — puis frappe la coordination.",
-        "Les Blancs jouent — Kasparov, 1976 vs Rogers. Trouve la percée.",
-        "La logique : la percée a fonctionné parce que les défenseurs étaient désorganisés — chaque pièce ennemie a affronté la menace seule. Coordonnez d’abord, frappez ensuite."
+        "Ncd5 en d5 : un coup de cavalier contre des défenseurs désorganisés près de g8.",
+        "Trouve le coup de cavalier.",
+        "Chaque défenseur a reçu le coup seul : frappe la coordination avant qu’elle se forme."
       ],
       "why": {
-        "2": "Ncd5 ! Nxb3 — la percée atterrit parce que les défenseurs sont désorganisés : chaque pièce ennemie seule ne peut pas faire face à la menace. La leçon de Kasparov : quand les pièces ennemies sont désorganisées, les poussées de pions frappent comme des coups de poing."
+        "1": "Ncd5 ! Nxb3 : chaque défenseur près de g8 reçoit le coup seul. Frappe la coordination avant qu’elle n’existe."
       }
     },
     "masterclass-kasparov-6": {
-      "title": "L’école de Kasparov : percée contre Rogers",
-      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Karpov, 1993 — regardez un seul pion marcher jusqu’à la dame parce que les pièces blanches ne se sont jamais organisées.",
+      "title": "L’école de Kasparov : le coup de cavalier contre Rogers",
+      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Ici un coup de cavalier — Nxd6 — frappe des défenseurs désorganisés.",
       "steps": [
-        "Regardez les derniers coups. Rogers s’organise — Kasparov non. Remarquez quelles pièces ennemies sont liées à de mauvaises cases.",
-        "Les pièces ennemies sont désorganisées et le front de pions est prêt à rouler. Kasparov demande d’abord ce que fait l’ennemi — puis frappe la coordination.",
-        "Les Blancs jouent — Kasparov, 1976 vs Rogers. Trouve la percée.",
-        "La logique : la percée a fonctionné parce que les défenseurs étaient désorganisés — chaque pièce ennemie a affronté la menace seule. Coordonnez d’abord, frappez ensuite."
+        "Nxd6 en d6 : un coup de cavalier contre des défenseurs désorganisés près de h8.",
+        "Trouve le coup de cavalier.",
+        "Chaque défenseur a reçu le coup seul : frappe la coordination avant qu’elle se forme."
       ],
       "why": {
-        "2": "Nxd6 ! Bxd1 — la percée atterrit parce que les défenseurs sont désorganisés : chaque pièce ennemie seule ne peut pas faire face à la menace. La leçon de Kasparov : quand les pièces ennemies sont désorganisées, les poussées de pions frappent comme des coups de poing."
+        "1": "Nxd6 ! Bxd1 : chaque défenseur près de h8 reçoit le coup seul. Frappe la coordination avant qu’elle n’existe."
       }
     },
     "masterclass-kasparov-7": {
-      "title": "L’école de Kasparov : percée contre Sendur",
-      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Karpov, 1993 — regardez un seul pion marcher jusqu’à la dame parce que les pièces blanches ne se sont jamais organisées.",
+      "title": "L’école de Kasparov : la percée de pion contre Sendur",
+      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Ici une percée de pion — f5 — frappe des défenseurs désorganisés.",
       "steps": [
-        "Regardez les derniers coups. Sendur s’organise — Kasparov non. Remarquez quelles pièces ennemies sont liées à de mauvaises cases.",
-        "Les pièces ennemies sont désorganisées et le front de pions est prêt à rouler. Kasparov demande d’abord ce que fait l’ennemi — puis frappe la coordination.",
-        "Les Blancs jouent — Kasparov, 1976 vs Sendur. Trouve la percée.",
-        "La logique : la percée a fonctionné parce que les défenseurs étaient désorganisés — chaque pièce ennemie a affronté la menace seule. Coordonnez d’abord, frappez ensuite."
+        "f5 en f5 : une percée de pion contre des défenseurs désorganisés près de g8.",
+        "Trouve la percée de pion.",
+        "Chaque défenseur a reçu le coup seul : frappe la coordination avant qu’elle se forme."
       ],
       "why": {
-        "2": "f5 ! Bxc7 — la percée atterrit parce que les défenseurs sont désorganisés : chaque pièce ennemie seule ne peut pas faire face à la menace. La leçon de Kasparov : quand les pièces ennemies sont désorganisées, les poussées de pions frappent comme des coups de poing."
+        "1": "f5 ! Bxc7 : chaque défenseur près de g8 reçoit le coup seul. Frappe la coordination avant qu’elle n’existe."
       }
     },
     "masterclass-kasparov-8": {
-      "title": "L’école de Kasparov : percée contre Sendur",
-      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Karpov, 1993 — regardez un seul pion marcher jusqu’à la dame parce que les pièces blanches ne se sont jamais organisées.",
+      "title": "L’école de Kasparov : le coup de tour contre Sendur",
+      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Ici un coup de tour — Rad1 — frappe des défenseurs désorganisés.",
       "steps": [
-        "Regardez les derniers coups. Sendur s’organise — Kasparov non. Remarquez quelles pièces ennemies sont liées à de mauvaises cases.",
-        "Les pièces ennemies sont désorganisées et le front de pions est prêt à rouler. Kasparov demande d’abord ce que fait l’ennemi — puis frappe la coordination.",
-        "Les Blancs jouent — Kasparov, 1976 vs Sendur. Trouve la percée.",
-        "La logique : la percée a fonctionné parce que les défenseurs étaient désorganisés — chaque pièce ennemie a affronté la menace seule. Coordonnez d’abord, frappez ensuite."
+        "Rad1 en d1 : un coup de tour contre des défenseurs désorganisés près de g8.",
+        "Trouve le coup de tour.",
+        "Chaque défenseur a reçu le coup seul : frappe la coordination avant qu’elle se forme."
       ],
       "why": {
-        "2": "Rad1 ! Rxd1 — la percée atterrit parce que les défenseurs sont désorganisés : chaque pièce ennemie seule ne peut pas faire face à la menace. La leçon de Kasparov : quand les pièces ennemies sont désorganisées, les poussées de pions frappent comme des coups de poing."
+        "1": "Rad1 ! Rxd1 : chaque défenseur près de g8 reçoit le coup seul. Frappe la coordination avant qu’elle n’existe."
       }
     },
     "masterclass-kasparov-9": {
-      "title": "L’école de Kasparov : percée contre Panchenko",
-      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Karpov, 1993 — regardez un seul pion marcher jusqu’à la dame parce que les pièces blanches ne se sont jamais organisées.",
+      "title": "L’école de Kasparov : le coup de fou contre Panchenko",
+      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Ici un coup de fou — Be4 — frappe des défenseurs désorganisés.",
       "steps": [
-        "Regardez les derniers coups. Panchenko s’organise — Kasparov non. Remarquez quelles pièces ennemies sont liées à de mauvaises cases.",
-        "Les pièces ennemies sont désorganisées et le front de pions est prêt à rouler. Kasparov demande d’abord ce que fait l’ennemi — puis frappe la coordination.",
-        "Les Blancs jouent — Kasparov, 1978 vs Panchenko. Trouve la percée.",
-        "La logique : la percée a fonctionné parce que les défenseurs étaient désorganisés — chaque pièce ennemie a affronté la menace seule. Coordonnez d’abord, frappez ensuite."
+        "Be4 en e4 : un coup de fou contre des défenseurs désorganisés près de e8.",
+        "Trouve le coup de fou.",
+        "Chaque défenseur a reçu le coup seul : frappe la coordination avant qu’elle se forme."
       ],
       "why": {
-        "2": "Be4 ! Bxe4 — la percée atterrit parce que les défenseurs sont désorganisés : chaque pièce ennemie seule ne peut pas faire face à la menace. La leçon de Kasparov : quand les pièces ennemies sont désorganisées, les poussées de pions frappent comme des coups de poing."
+        "1": "Be4 ! Bxe4 : chaque défenseur près de e8 reçoit le coup seul. Frappe la coordination avant qu’elle n’existe."
       }
     },
     "masterclass-kasparov-10": {
-      "title": "L’école de Kasparov : percée contre Panchenko",
-      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Karpov, 1993 — regardez un seul pion marcher jusqu’à la dame parce que les pièces blanches ne se sont jamais organisées.",
+      "title": "L’école de Kasparov : le coup de roi contre Panchenko",
+      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Ici le roi lui-même avance — Ke2 — pendant que les défenseurs restent désorganisés.",
       "steps": [
-        "Regardez les derniers coups. Panchenko s’organise — Kasparov non. Remarquez quelles pièces ennemies sont liées à de mauvaises cases.",
-        "Les pièces ennemies sont désorganisées et le front de pions est prêt à rouler. Kasparov demande d’abord ce que fait l’ennemi — puis frappe la coordination.",
-        "Les Blancs jouent — Kasparov, 1978 vs Panchenko. Trouve la percée.",
-        "La logique : la percée a fonctionné parce que les défenseurs étaient désorganisés — chaque pièce ennemie a affronté la menace seule. Coordonnez d’abord, frappez ensuite."
+        "Ke2 en e2 : le roi se centralise — les défenseurs près de h8 restent désorganisés.",
+        "Trouve le coup de roi.",
+        "Chaque défenseur a reçu le coup seul : frappe la coordination avant qu’elle se forme."
       ],
       "why": {
-        "2": "Ke2 ! Rgxg7 — la percée atterrit parce que les défenseurs sont désorganisés : chaque pièce ennemie seule ne peut pas faire face à la menace. La leçon de Kasparov : quand les pièces ennemies sont désorganisées, les poussées de pions frappent comme des coups de poing."
+        "1": "Ke2 ! Rgxg7 : chaque défenseur près de h8 reçoit le coup seul. Frappe la coordination avant qu’elle n’existe."
       }
     },
     "masterclass-fischer-2": {
       "title": "L’école de Fischer : le coup clair contre Sharp",
       "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame. Chaque leçon : le coup que les ordinateurs classent toujours premier, et pourquoi rien d’autre n’était proche.",
       "steps": [
-        "Regardez les derniers coups. Sharp vient de gagner un pion. Fischer ne réagit pas — il améliore sa pire pièce.",
-        "Aucune tactique ne gagne encore. Le coup le plus clair améliore la pire pièce et garde toutes les options. Trouvez le coup qui ne perd rien et ne s’engage pas prématurément.",
-        "Les Blancs jouent — Fischer, 1956 vs Sharp. Trouve le coup le plus clair.",
-        "La logique : le coup le plus clair n’a eu besoin que d’une élimination d’un ply — chaque alternative permettait du contre-jeu. La clarté est une technique : trouvez le coup qui ne perd rien."
+        "Qa3 en a3 : améliore la pire pièce, sans rien perdre ni s’engager.",
+        "Trouve le coup le plus clair.",
+        "Le coup le plus clair a tout gardé : avantage intact, options ouvertes, rien perdu."
       ],
       "why": {
-        "2": "Qa3 ! a5 — ni drame ni pari : le coup clairement meilleur améliore la position sur tous les axes à la fois. Quand un seul coup garde l’avantage, trouvez-le par élimination."
+        "1": "Qa3 ! h6 : aucune tactique ne gagne encore — améliore la pire pièce en a3, sans rien perdre, toutes options ouvertes."
       }
     },
     "masterclass-fischer-3": {
       "title": "L’école de Fischer : le coup clair contre Sharp",
       "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame. Chaque leçon : le coup que les ordinateurs classent toujours premier, et pourquoi rien d’autre n’était proche.",
       "steps": [
-        "Aucune tactique ne gagne encore. Le coup le plus clair améliore la pire pièce et garde toutes les options. Trouvez le coup qui ne perd rien et ne s’engage pas prématurément.",
-        "Les Blancs jouent — Fischer, 1956 vs Sharp. Trouve le coup le plus clair.",
-        "Les Blancs jouent — Fischer, 1956 vs Sharp. Trouve le coup le plus clair."
+        "Bb3 en b3 : améliore la pire pièce, sans rien perdre ni s’engager.",
+        "Trouve le coup le plus clair.",
+        "Le coup le plus clair a tout gardé : avantage intact, options ouvertes, rien perdu."
       ],
       "why": {
-        "1": "Bb3 ! Rc5 — ni drame ni pari : le coup clairement meilleur améliore la position sur tous les axes à la fois. Quand un seul coup garde l’avantage, trouvez-le par élimination."
+        "1": "Bb3 ! Rc5 : aucune tactique ne gagne encore — améliore la pire pièce en b3, sans rien perdre, toutes options ouvertes."
       }
     },
     "masterclass-fischer-4": {
       "title": "L’école de Fischer : le coup clair contre Walz",
       "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame. Chaque leçon : le coup que les ordinateurs classent toujours premier, et pourquoi rien d’autre n’était proche.",
       "steps": [
-        "Aucune tactique ne gagne encore. Le coup le plus clair améliore la pire pièce et garde toutes les options. Trouvez le coup qui ne perd rien et ne s’engage pas prématurément.",
-        "Les Noirs jouent — Fischer, 1956 vs Walz. Trouve le coup le plus clair.",
-        "Les Noirs jouent — Fischer, 1956 vs Walz. Trouve le coup le plus clair."
+        "Qd7 en d7 : améliore la pire pièce, sans rien perdre ni s’engager.",
+        "Trouve le coup le plus clair.",
+        "Le coup le plus clair a tout gardé : avantage intact, options ouvertes, rien perdu."
       ],
       "why": {
-        "1": "Qd7 ! fxe7 — ni drame ni pari : le coup clairement meilleur améliore la position sur tous les axes à la fois. Quand un seul coup garde l’avantage, trouvez-le par élimination."
+        "1": "Qd7 ! fxe7 : aucune tactique ne gagne encore — améliore la pire pièce en d7, sans rien perdre, toutes options ouvertes."
       }
     },
     "masterclass-fischer-5": {
       "title": "L’école de Fischer : le coup clair contre Sharp",
       "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame. Chaque leçon : le coup que les ordinateurs classent toujours premier, et pourquoi rien d’autre n’était proche.",
       "steps": [
-        "Regardez les derniers coups. Sharp vient de gagner un pion. Fischer ne réagit pas — il améliore sa pire pièce.",
-        "Aucune tactique ne gagne encore. Le coup le plus clair améliore la pire pièce et garde toutes les options. Trouvez le coup qui ne perd rien et ne s’engage pas prématurément.",
-        "Les Blancs jouent — Fischer, 1956 vs Sharp. Trouve le coup le plus clair.",
-        "La logique : le coup le plus clair n’a eu besoin que d’une élimination d’un ply — chaque alternative permettait du contre-jeu. La clarté est une technique : trouvez le coup qui ne perd rien."
+        "Bc2 en c2 : améliore la pire pièce, sans rien perdre ni s’engager.",
+        "Trouve le coup le plus clair.",
+        "Le coup le plus clair a tout gardé : avantage intact, options ouvertes, rien perdu."
       ],
       "why": {
-        "2": "Bc2 ! c5 — ni drame ni pari : le coup clairement meilleur améliore la position sur tous les axes à la fois. Quand un seul coup garde l’avantage, trouvez-le par élimination."
+        "1": "Bc2 ! c5 : aucune tactique ne gagne encore — améliore la pire pièce en c2, sans rien perdre, toutes options ouvertes."
       }
     },
     "masterclass-fischer-6": {
       "title": "L’école de Fischer : le coup clair contre Sharp",
       "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame. Chaque leçon : le coup que les ordinateurs classent toujours premier, et pourquoi rien d’autre n’était proche.",
       "steps": [
-        "Regardez les derniers coups. Sharp vient de gagner un pion. Fischer ne réagit pas — il améliore sa pire pièce.",
-        "Aucune tactique ne gagne encore. Le coup le plus clair améliore la pire pièce et garde toutes les options. Trouvez le coup qui ne perd rien et ne s’engage pas prématurément.",
-        "Les Blancs jouent — Fischer, 1956 vs Sharp. Trouve le coup le plus clair.",
-        "La logique : le coup le plus clair n’a eu besoin que d’une élimination d’un ply — chaque alternative permettait du contre-jeu. La clarté est une technique : trouvez le coup qui ne perd rien."
+        "dxe5 en e5 : améliore la pire pièce, sans rien perdre ni s’engager.",
+        "Trouve le coup le plus clair.",
+        "Le coup le plus clair a tout gardé : avantage intact, options ouvertes, rien perdu."
       ],
       "why": {
-        "2": "dxe5 ! dxe5 — ni drame ni pari : le coup clairement meilleur améliore la position sur tous les axes à la fois. Quand un seul coup garde l’avantage, trouvez-le par élimination."
+        "1": "dxe5 ! dxe5 : aucune tactique ne gagne encore — améliore la pire pièce en e5, sans rien perdre, toutes options ouvertes."
       }
     },
     "masterclass-fischer-7": {
       "title": "L’école de Fischer : le coup clair contre Walz",
       "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame. Chaque leçon : le coup que les ordinateurs classent toujours premier, et pourquoi rien d’autre n’était proche.",
       "steps": [
-        "Regardez les derniers coups. Walz vient de gagner un pion. Fischer ne réagit pas — il améliore sa pire pièce.",
-        "Aucune tactique ne gagne encore. Le coup le plus clair améliore la pire pièce et garde toutes les options. Trouvez le coup qui ne perd rien et ne s’engage pas prématurément.",
-        "Les Noirs jouent — Fischer, 1956 vs Walz. Trouve le coup le plus clair.",
-        "La logique : le coup le plus clair n’a eu besoin que d’une élimination d’un ply — chaque alternative permettait du contre-jeu. La clarté est une technique : trouvez le coup qui ne perd rien."
+        "Qxe7 en e7 : améliore la pire pièce, sans rien perdre ni s’engager.",
+        "Trouve le coup le plus clair.",
+        "Le coup le plus clair a tout gardé : avantage intact, options ouvertes, rien perdu."
       ],
       "why": {
-        "2": "Qxe7 ! Bg2 — ni drame ni pari : le coup clairement meilleur améliore la position sur tous les axes à la fois. Quand un seul coup garde l’avantage, trouvez-le par élimination."
+        "1": "Qxe7 ! Bg2 : aucune tactique ne gagne encore — améliore la pire pièce en e7, sans rien perdre, toutes options ouvertes."
       }
     },
     "masterclass-fischer-8": {
       "title": "L’école de Fischer : le coup clair contre Reshevsky",
       "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame. Chaque leçon : le coup que les ordinateurs classent toujours premier, et pourquoi rien d’autre n’était proche.",
       "steps": [
-        "Aucune tactique ne gagne encore. Le coup le plus clair améliore la pire pièce et garde toutes les options. Trouvez le coup qui ne perd rien et ne s’engage pas prématurément.",
-        "Les Noirs jouent — Fischer, 1961 vs Reshevsky. Trouve le coup le plus clair.",
-        "Les Noirs jouent — Fischer, 1961 vs Reshevsky. Trouve le coup le plus clair."
+        "Bxe4+ en e4 : améliore la pire pièce, sans rien perdre ni s’engager.",
+        "Trouve le coup le plus clair.",
+        "Le coup le plus clair a tout gardé : avantage intact, options ouvertes, rien perdu."
       ],
       "why": {
-        "1": "Bxe4+ ! Nxe4 — ni drame ni pari : le coup clairement meilleur améliore la position sur tous les axes à la fois. Quand un seul coup garde l’avantage, trouvez-le par élimination."
+        "1": "Bxe4+ ! Nxe4 : aucune tactique ne gagne encore — améliore la pire pièce en e4, sans rien perdre, toutes options ouvertes."
       }
     },
     "masterclass-fischer-9": {
       "title": "L’école de Fischer : le coup clair contre Reshevsky",
       "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame. Chaque leçon : le coup que les ordinateurs classent toujours premier, et pourquoi rien d’autre n’était proche.",
       "steps": [
-        "Regardez les derniers coups. Reshevsky vient de gagner un pion. Fischer ne réagit pas — il améliore sa pire pièce.",
-        "Aucune tactique ne gagne encore. Le coup le plus clair améliore la pire pièce et garde toutes les options. Trouvez le coup qui ne perd rien et ne s’engage pas prématurément.",
-        "Les Noirs jouent — Fischer, 1961 vs Reshevsky. Trouve le coup le plus clair.",
-        "La logique : le coup le plus clair n’a eu besoin que d’une élimination d’un ply — chaque alternative permettait du contre-jeu. La clarté est une technique : trouvez le coup qui ne perd rien."
+        "Nxb5 en b5 : améliore la pire pièce, sans rien perdre ni s’engager.",
+        "Trouve le coup le plus clair.",
+        "Le coup le plus clair a tout gardé : avantage intact, options ouvertes, rien perdu."
       ],
       "why": {
-        "2": "Nxb5 ! Nf6+ — ni drame ni pari : le coup clairement meilleur améliore la position sur tous les axes à la fois. Quand un seul coup garde l’avantage, trouvez-le par élimination."
+        "1": "Nxb5 ! Nf6+ : aucune tactique ne gagne encore — améliore la pire pièce en b5, sans rien perdre, toutes options ouvertes."
       }
     },
     "masterclass-carlsen-2": {
       "title": "L’école de Carlsen : fermer contre Fant",
       "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Chaque leçon : le moment où la pression devient achèvement.",
       "steps": [
-        "La position est gagnée — la tâche est la conversion. Cherchez la séquence forcée qui termine la résistance : échecs et captures d’abord, coups calmes ensuite si besoin.",
-        "Les Blancs jouent — Carlsen, 2001 vs Fant. Trouve le coup de conversion.",
-        "Les Blancs jouent — Carlsen, 2001 vs Fant. Trouve le coup de conversion."
+        "Nxe6+ en e6 convertit : dépense l’avantage à chaud par des coups forcés.",
+        "Trouve le coup de conversion.",
+        "D’abord les coups forcés, ensuite les calmes : l’avantage à chaud est dépensé, la résistance est finie."
       ],
       "why": {
-        "1": "Nxe6+ ! Qxe6 — le coup de conversion : des coups forcés pendant que l’avantage est chaud, avant que l’adversaire s’organise. Les positions gagnées se terminent par des séquences, pas en dérivant."
+        "1": "Nxe6+ ! Qxe6 : coups forcés tant que l’avantage est chaud — échecs et captures d’abord, coups calmes ensuite, la résistance tombe."
       }
     },
     "masterclass-carlsen-3": {
       "title": "L’école de Carlsen : fermer contre Fant",
       "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Chaque leçon : le moment où la pression devient achèvement.",
       "steps": [
-        "Regardez les derniers coups. Carlsen serre — chaque coup réduit les options des Noirs. Remarquez que les Noirs n’ont fait aucun progrès.",
-        "La position est gagnée — la tâche est la conversion. Cherchez la séquence forcée qui termine la résistance : échecs et captures d’abord, coups calmes ensuite si besoin.",
-        "Les Blancs jouent — Carlsen, 2001 vs Fant. Trouve le coup de conversion.",
-        "La logique : convertir est une technique — coups forcés d’abord, calmes ensuite. L’avantage est périssable ; dépensez-le pendant qu’il est chaud."
+        "Rxe6 en e6 convertit : dépense l’avantage à chaud par des coups forcés.",
+        "Trouve le coup de conversion.",
+        "D’abord les coups forcés, ensuite les calmes : l’avantage à chaud est dépensé, la résistance est finie."
       ],
       "why": {
-        "2": "Rxe6 ! Kxe6 — le coup de conversion : des coups forcés pendant que l’avantage est chaud, avant que l’adversaire s’organise. Les positions gagnées se terminent par des séquences, pas en dérivant."
+        "1": "Rxe6 ! Kxe6 : coups forcés tant que l’avantage est chaud — échecs et captures d’abord, coups calmes ensuite, la résistance tombe."
       }
     },
     "masterclass-carlsen-4": {
       "title": "L’école de Carlsen : fermer contre Johansen",
       "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Chaque leçon : le moment où la pression devient achèvement.",
       "steps": [
-        "La position est gagnée — la tâche est la conversion. Cherchez la séquence forcée qui termine la résistance : échecs et captures d’abord, coups calmes ensuite si besoin.",
-        "Les Blancs jouent — Carlsen, 2001 vs Johansen. Trouve le coup de conversion.",
-        "Les Blancs jouent — Carlsen, 2001 vs Johansen. Trouve le coup de conversion."
+        "Bxf7 en f7 convertit : dépense l’avantage à chaud par des coups forcés.",
+        "Trouve le coup de conversion.",
+        "D’abord les coups forcés, ensuite les calmes : l’avantage à chaud est dépensé, la résistance est finie."
       ],
       "why": {
-        "1": "Bxf7 ! Qxf7 — le coup de conversion : des coups forcés pendant que l’avantage est chaud, avant que l’adversaire s’organise. Les positions gagnées se terminent par des séquences, pas en dérivant."
+        "1": "Bxf7 ! Qxf7 : coups forcés tant que l’avantage est chaud — échecs et captures d’abord, coups calmes ensuite, la résistance tombe."
       }
     },
     "masterclass-carlsen-5": {
       "title": "L’école de Carlsen : fermer contre Johansen",
       "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Chaque leçon : le moment où la pression devient achèvement.",
       "steps": [
-        "Regardez les derniers coups. Carlsen serre — chaque coup réduit les options des Noirs. Remarquez que les Noirs n’ont fait aucun progrès.",
-        "La position est gagnée — la tâche est la conversion. Cherchez la séquence forcée qui termine la résistance : échecs et captures d’abord, coups calmes ensuite si besoin.",
-        "Les Blancs jouent — Carlsen, 2001 vs Johansen. Trouve le coup de conversion.",
-        "La logique : convertir est une technique — coups forcés d’abord, calmes ensuite. L’avantage est périssable ; dépensez-le pendant qu’il est chaud."
+        "Qf2 en f2 convertit : dépense l’avantage à chaud par des coups forcés.",
+        "Trouve le coup de conversion.",
+        "D’abord les coups forcés, ensuite les calmes : l’avantage à chaud est dépensé, la résistance est finie."
       ],
       "why": {
-        "2": "Qf2 ! Nd8 — le coup de conversion : des coups forcés pendant que l’avantage est chaud, avant que l’adversaire s’organise. Les positions gagnées se terminent par des séquences, pas en dérivant."
+        "1": "Qf2 ! Qc4 : coups forcés tant que l’avantage est chaud — échecs et captures d’abord, coups calmes ensuite, la résistance tombe."
       }
     },
     "masterclass-carlsen-6": {
       "title": "L’école de Carlsen : fermer contre Johansen",
       "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Chaque leçon : le moment où la pression devient achèvement.",
       "steps": [
-        "Regardez les derniers coups. Carlsen serre — chaque coup réduit les options des Noirs. Remarquez que les Noirs n’ont fait aucun progrès.",
-        "La position est gagnée — la tâche est la conversion. Cherchez la séquence forcée qui termine la résistance : échecs et captures d’abord, coups calmes ensuite si besoin.",
-        "Les Blancs jouent — Carlsen, 2001 vs Johansen. Trouve le coup de conversion.",
-        "La logique : convertir est une technique — coups forcés d’abord, calmes ensuite. L’avantage est périssable ; dépensez-le pendant qu’il est chaud."
+        "Nxe5 en e5 convertit : dépense l’avantage à chaud par des coups forcés.",
+        "Trouve le coup de conversion.",
+        "D’abord les coups forcés, ensuite les calmes : l’avantage à chaud est dépensé, la résistance est finie."
       ],
       "why": {
-        "2": "Nxe5 ! Qd6 — le coup de conversion : des coups forcés pendant que l’avantage est chaud, avant que l’adversaire s’organise. Les positions gagnées se terminent par des séquences, pas en dérivant."
+        "1": "Nxe5 ! Qc8 : coups forcés tant que l’avantage est chaud — échecs et captures d’abord, coups calmes ensuite, la résistance tombe."
       }
     },
     "masterclass-carlsen-7": {
       "title": "L’école de Carlsen : fermer contre Johansen",
       "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Chaque leçon : le moment où la pression devient achèvement.",
       "steps": [
-        "Regardez les derniers coups. Carlsen serre — chaque coup réduit les options des Noirs. Remarquez que les Noirs n’ont fait aucun progrès.",
-        "La position est gagnée — la tâche est la conversion. Cherchez la séquence forcée qui termine la résistance : échecs et captures d’abord, coups calmes ensuite si besoin.",
-        "Les Blancs jouent — Carlsen, 2001 vs Johansen. Trouve le coup de conversion.",
-        "La logique : convertir est une technique — coups forcés d’abord, calmes ensuite. L’avantage est périssable ; dépensez-le pendant qu’il est chaud."
+        "Rxa4 en a4 convertit : dépense l’avantage à chaud par des coups forcés.",
+        "Trouve le coup de conversion.",
+        "D’abord les coups forcés, ensuite les calmes : l’avantage à chaud est dépensé, la résistance est finie."
       ],
       "why": {
-        "2": "Rxa4 ! Rxh5 — le coup de conversion : des coups forcés pendant que l’avantage est chaud, avant que l’adversaire s’organise. Les positions gagnées se terminent par des séquences, pas en dérivant."
+        "1": "Rxa4 ! Qxd1 : coups forcés tant que l’avantage est chaud — échecs et captures d’abord, coups calmes ensuite, la résistance tombe."
       }
     },
     "masterclass-carlsen-8": {
       "title": "L’école de Carlsen : fermer contre Flaata",
       "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Chaque leçon : le moment où la pression devient achèvement.",
       "steps": [
-        "Regardez les derniers coups. Carlsen serre — chaque coup réduit les options des Noirs. Remarquez que les Noirs n’ont fait aucun progrès.",
-        "La position est gagnée — la tâche est la conversion. Cherchez la séquence forcée qui termine la résistance : échecs et captures d’abord, coups calmes ensuite si besoin.",
-        "Les Blancs jouent — Carlsen, 2001 vs Flaata. Trouve le coup de conversion.",
-        "La logique : convertir est une technique — coups forcés d’abord, calmes ensuite. L’avantage est périssable ; dépensez-le pendant qu’il est chaud."
+        "Nxf7 en f7 convertit : dépense l’avantage à chaud par des coups forcés.",
+        "Trouve le coup de conversion.",
+        "D’abord les coups forcés, ensuite les calmes : l’avantage à chaud est dépensé, la résistance est finie."
       ],
       "why": {
-        "2": "Nxf7 ! Qxf7 — le coup de conversion : des coups forcés pendant que l’avantage est chaud, avant que l’adversaire s’organise. Les positions gagnées se terminent par des séquences, pas en dérivant."
+        "1": "Nxf7 ! Qxf7 : coups forcés tant que l’avantage est chaud — échecs et captures d’abord, coups calmes ensuite, la résistance tombe."
       }
     },
     "masterclass-carlsen-9": {
       "title": "L’école de Carlsen : fermer contre Flaata",
       "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Chaque leçon : le moment où la pression devient achèvement.",
       "steps": [
-        "Regardez les derniers coups. Carlsen serre — chaque coup réduit les options des Noirs. Remarquez que les Noirs n’ont fait aucun progrès.",
-        "La position est gagnée — la tâche est la conversion. Cherchez la séquence forcée qui termine la résistance : échecs et captures d’abord, coups calmes ensuite si besoin.",
-        "Les Blancs jouent — Carlsen, 2001 vs Flaata. Trouve le coup de conversion.",
-        "La logique : convertir est une technique — coups forcés d’abord, calmes ensuite. L’avantage est périssable ; dépensez-le pendant qu’il est chaud."
+        "Qd5+ en d5 convertit : dépense l’avantage à chaud par des coups forcés.",
+        "Trouve le coup de conversion.",
+        "D’abord les coups forcés, ensuite les calmes : l’avantage à chaud est dépensé, la résistance est finie."
       ],
       "why": {
-        "2": "Qd5+ ! Kh8 — le coup de conversion : des coups forcés pendant que l’avantage est chaud, avant que l’adversaire s’organise. Les positions gagnées se terminent par des séquences, pas en dérivant."
+        "1": "Qd5+ ! Kh8 : coups forcés tant que l’avantage est chaud — échecs et captures d’abord, coups calmes ensuite, la résistance tombe."
       }
     },
     "masterclass-carlsen-10": {
       "title": "L’école de Carlsen : fermer contre Scheffknecht",
       "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Chaque leçon : le moment où la pression devient achèvement.",
       "steps": [
-        "Regardez les derniers coups. Carlsen serre — chaque coup réduit les options des Noirs. Remarquez que les Noirs n’ont fait aucun progrès.",
-        "La position est gagnée — la tâche est la conversion. Cherchez la séquence forcée qui termine la résistance : échecs et captures d’abord, coups calmes ensuite si besoin.",
-        "Les Blancs jouent — Carlsen, 2001 vs Scheffknecht. Trouve le coup de conversion.",
-        "La logique : convertir est une technique — coups forcés d’abord, calmes ensuite. L’avantage est périssable ; dépensez-le pendant qu’il est chaud."
+        "Qf6+ en f6 convertit : dépense l’avantage à chaud par des coups forcés.",
+        "Trouve le coup de conversion.",
+        "D’abord les coups forcés, ensuite les calmes : l’avantage à chaud est dépensé, la résistance est finie."
       ],
       "why": {
-        "2": "Qf6+ ! Kg8 — le coup de conversion : des coups forcés pendant que l’avantage est chaud, avant que l’adversaire s’organise. Les positions gagnées se terminent par des séquences, pas en dérivant."
+        "1": "Qf6+ ! Kg8 : coups forcés tant que l’avantage est chaud — échecs et captures d’abord, coups calmes ensuite, la résistance tombe."
       }
     },
     "masterclass-hikaru-2": {
       "title": "L’école de Nakamura : échecs rapides contre Eryomenko",
       "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
       "steps": [
-        "Regardez les derniers coups. Eryomenko est encore confortable — Hikaru non. Remarquez la couverture du roi et l’horloge : aux échecs rapides, le coup forcé vient d’abord.",
-        "Pas le temps de tout calculer. Le schéma à repérer : un roi à la couverture fine et un coup forcé qui gagne sur-le-champ. Quelle est la façon la plus rapide d’ouvrir le roi ?",
-        "Les Blancs jouent — Nakamura, 1997 vs Eryomenko. Trouve le coup.",
-        "La logique : les séquences forcées d’abord. Échecs et captures réduisent les options de l’adversaire à une poignée — c’est ce qui les rend rapides, et dévastatrices quand la géométrie (couverture fine, roi piégé) est juste."
+        "cxd6 en d6 : le coup forcé contre le roi mal couvert en g8.",
+        "Trouve le coup le plus rapide.",
+        "D’abord les séquences forcées : échecs et captures laissent le roi sans air."
       ],
       "why": {
-        "2": "cxd6 ! Bxf3 — aux échecs rapides on ne calcule pas vingt coups : on repère la séquence forcée (échecs, captures, menaces) et on la joue. Le don de Hikaru est de voir instantanément les trois premiers coups forcés — entraînez cet œil ici."
+        "1": "cxd6 ! Bxf3 : en blitz, repère la séquence forcée (échecs, captures, menaces) avant tout autre calcul."
       }
     },
     "masterclass-hikaru-3": {
       "title": "L’école de Nakamura : échecs rapides contre Eryomenko",
       "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
       "steps": [
-        "Regardez les derniers coups. Eryomenko est encore confortable — Hikaru non. Remarquez la couverture du roi et l’horloge : aux échecs rapides, le coup forcé vient d’abord.",
-        "Pas le temps de tout calculer. Le schéma à repérer : un roi à la couverture fine et un coup forcé qui gagne sur-le-champ. Quelle est la façon la plus rapide d’ouvrir le roi ?",
-        "Les Blancs jouent — Nakamura, 1997 vs Eryomenko. Trouve le coup.",
-        "La logique : les séquences forcées d’abord. Échecs et captures réduisent les options de l’adversaire à une poignée — c’est ce qui les rend rapides, et dévastatrices quand la géométrie (couverture fine, roi piégé) est juste."
+        "b3 en b3 : le coup forcé contre le roi mal couvert en g8.",
+        "Trouve le coup le plus rapide.",
+        "D’abord les séquences forcées : échecs et captures laissent le roi sans air."
       ],
       "why": {
-        "2": "b3 ! Rxc1+ — aux échecs rapides on ne calcule pas vingt coups : on repère la séquence forcée (échecs, captures, menaces) et on la joue. Le don de Hikaru est de voir instantanément les trois premiers coups forcés — entraînez cet œil ici."
+        "1": "b3 ! Rxc1+ : en blitz, repère la séquence forcée (échecs, captures, menaces) avant tout autre calcul."
       }
     },
     "masterclass-hikaru-4": {
       "title": "L’école de Nakamura : échecs rapides contre Lepan",
       "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
       "steps": [
-        "Regardez les derniers coups. Lepan est encore confortable — Hikaru non. Remarquez la couverture du roi et l’horloge : aux échecs rapides, le coup forcé vient d’abord.",
-        "Pas le temps de tout calculer. Le schéma à repérer : un roi à la couverture fine et un coup forcé qui gagne sur-le-champ. Quelle est la façon la plus rapide d’ouvrir le roi ?",
-        "Les Noirs jouent — Nakamura, 1997 vs Lepan. Trouve le coup.",
-        "La logique : les séquences forcées d’abord. Échecs et captures réduisent les options de l’adversaire à une poignée — c’est ce qui les rend rapides, et dévastatrices quand la géométrie (couverture fine, roi piégé) est juste."
+        "e4 en e4 : le coup forcé contre le roi mal couvert en g1.",
+        "Trouve le coup le plus rapide.",
+        "D’abord les séquences forcées : échecs et captures laissent le roi sans air."
       ],
       "why": {
-        "2": "e4 ! Bxg7 — aux échecs rapides on ne calcule pas vingt coups : on repère la séquence forcée (échecs, captures, menaces) et on la joue. Le don de Hikaru est de voir instantanément les trois premiers coups forcés — entraînez cet œil ici."
+        "1": "e4 ! Bxg7 : en blitz, repère la séquence forcée (échecs, captures, menaces) avant tout autre calcul."
       }
     },
     "masterclass-hikaru-5": {
       "title": "L’école de Nakamura : échecs rapides contre Lepan",
       "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
       "steps": [
-        "Regardez les derniers coups. Lepan est encore confortable — Hikaru non. Remarquez la couverture du roi et l’horloge : aux échecs rapides, le coup forcé vient d’abord.",
-        "Pas le temps de tout calculer. Le schéma à repérer : un roi à la couverture fine et un coup forcé qui gagne sur-le-champ. Quelle est la façon la plus rapide d’ouvrir le roi ?",
-        "Les Noirs jouent — Nakamura, 1997 vs Lepan. Trouve le coup.",
-        "La logique : les séquences forcées d’abord. Échecs et captures réduisent les options de l’adversaire à une poignée — c’est ce qui les rend rapides, et dévastatrices quand la géométrie (couverture fine, roi piégé) est juste."
+        "exf3 en f3 : le coup forcé contre le roi mal couvert en g1.",
+        "Trouve le coup le plus rapide.",
+        "D’abord les séquences forcées : échecs et captures laissent le roi sans air."
       ],
       "why": {
-        "2": "exf3 ! Bxf8 — aux échecs rapides on ne calcule pas vingt coups : on repère la séquence forcée (échecs, captures, menaces) et on la joue. Le don de Hikaru est de voir instantanément les trois premiers coups forcés — entraînez cet œil ici."
+        "1": "exf3 ! Bxf8 : en blitz, repère la séquence forcée (échecs, captures, menaces) avant tout autre calcul."
       }
     },
     "masterclass-hikaru-6": {
       "title": "L’école de Nakamura : échecs rapides contre Krush",
       "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
       "steps": [
-        "Regardez les derniers coups. Krush est encore confortable — Hikaru non. Remarquez la couverture du roi et l’horloge : aux échecs rapides, le coup forcé vient d’abord.",
-        "Pas le temps de tout calculer. Le schéma à repérer : un roi à la couverture fine et un coup forcé qui gagne sur-le-champ. Quelle est la façon la plus rapide d’ouvrir le roi ?",
-        "Les Blancs jouent — Nakamura, 1998 vs Krush. Trouve le coup.",
-        "La logique : les séquences forcées d’abord. Échecs et captures réduisent les options de l’adversaire à une poignée — c’est ce qui les rend rapides, et dévastatrices quand la géométrie (couverture fine, roi piégé) est juste."
+        "Nd5 en d5 : le coup forcé contre le roi mal couvert en c5.",
+        "Trouve le coup le plus rapide.",
+        "D’abord les séquences forcées : échecs et captures laissent le roi sans air."
       ],
       "why": {
-        "2": "Nd5 ! Bxd5 — aux échecs rapides on ne calcule pas vingt coups : on repère la séquence forcée (échecs, captures, menaces) et on la joue. Le don de Hikaru est de voir instantanément les trois premiers coups forcés — entraînez cet œil ici."
+        "1": "Nd5 ! Bxd5 : en blitz, repère la séquence forcée (échecs, captures, menaces) avant tout autre calcul."
       }
     },
     "masterclass-hikaru-7": {
       "title": "L’école de Nakamura : échecs rapides contre Zemanian",
       "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
       "steps": [
-        "Pas le temps de tout calculer. Le schéma à repérer : un roi à la couverture fine et un coup forcé qui gagne sur-le-champ. Quelle est la façon la plus rapide d’ouvrir le roi ?",
-        "Les Blancs jouent — Nakamura, 1998 vs Zemanian. Trouve le coup.",
-        "Les Blancs jouent — Nakamura, 1998 vs Zemanian. Trouve le coup."
+        "Bf3 en f3 : le coup forcé contre le roi mal couvert en e8.",
+        "Trouve le coup le plus rapide.",
+        "D’abord les séquences forcées : échecs et captures laissent le roi sans air."
       ],
       "why": {
-        "1": "Bf3 ! Nxd4 — aux échecs rapides on ne calcule pas vingt coups : on repère la séquence forcée (échecs, captures, menaces) et on la joue. Le don de Hikaru est de voir instantanément les trois premiers coups forcés — entraînez cet œil ici."
+        "1": "Bf3 ! Nxd4 : en blitz, repère la séquence forcée (échecs, captures, menaces) avant tout autre calcul."
       }
     },
     "masterclass-hikaru-8": {
       "title": "L’école de Nakamura : échecs rapides contre Zemanian",
       "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
       "steps": [
-        "Regardez les derniers coups. Zemanian est encore confortable — Hikaru non. Remarquez la couverture du roi et l’horloge : aux échecs rapides, le coup forcé vient d’abord.",
-        "Pas le temps de tout calculer. Le schéma à repérer : un roi à la couverture fine et un coup forcé qui gagne sur-le-champ. Quelle est la façon la plus rapide d’ouvrir le roi ?",
-        "Les Blancs jouent — Nakamura, 1998 vs Zemanian. Trouve le coup.",
-        "La logique : les séquences forcées d’abord. Échecs et captures réduisent les options de l’adversaire à une poignée — c’est ce qui les rend rapides, et dévastatrices quand la géométrie (couverture fine, roi piégé) est juste."
+        "Bf2 en f2 : le coup forcé contre le roi mal couvert en g8.",
+        "Trouve le coup le plus rapide.",
+        "D’abord les séquences forcées : échecs et captures laissent le roi sans air."
       ],
       "why": {
-        "2": "Bf2 ! Bxf2+ — aux échecs rapides on ne calcule pas vingt coups : on repère la séquence forcée (échecs, captures, menaces) et on la joue. Le don de Hikaru est de voir instantanément les trois premiers coups forcés — entraînez cet œil ici."
+        "1": "Bf2 ! Bxf2+ : en blitz, repère la séquence forcée (échecs, captures, menaces) avant tout autre calcul."
       }
     },
     "masterclass-hikaru-9": {
       "title": "L’école de Nakamura : échecs rapides contre Sedgwick",
       "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
       "steps": [
-        "Regardez les derniers coups. Sedgwick est encore confortable — Hikaru non. Remarquez la couverture du roi et l’horloge : aux échecs rapides, le coup forcé vient d’abord.",
-        "Pas le temps de tout calculer. Le schéma à repérer : un roi à la couverture fine et un coup forcé qui gagne sur-le-champ. Quelle est la façon la plus rapide d’ouvrir le roi ?",
-        "Les Noirs jouent — Nakamura, 1999 vs Sedgwick. Trouve le coup.",
-        "La logique : les séquences forcées d’abord. Échecs et captures réduisent les options de l’adversaire à une poignée — c’est ce qui les rend rapides, et dévastatrices quand la géométrie (couverture fine, roi piégé) est juste."
+        "Qe3 en e3 : le coup forcé contre le roi mal couvert en h1.",
+        "Trouve le coup le plus rapide.",
+        "D’abord les séquences forcées : échecs et captures laissent le roi sans air."
       ],
       "why": {
-        "2": "Qe3 ! Qxe3 — aux échecs rapides on ne calcule pas vingt coups : on repère la séquence forcée (échecs, captures, menaces) et on la joue. Le don de Hikaru est de voir instantanément les trois premiers coups forcés — entraînez cet œil ici."
+        "1": "Qe3 ! Qxe3 : en blitz, repère la séquence forcée (échecs, captures, menaces) avant tout autre calcul."
       }
     },
     "masterclass-hikaru-10": {
       "title": "L’école de Nakamura : échecs rapides contre Rajlich",
       "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
       "steps": [
-        "Regardez les derniers coups. Rajlich est encore confortable — Hikaru non. Remarquez la couverture du roi et l’horloge : aux échecs rapides, le coup forcé vient d’abord.",
-        "Pas le temps de tout calculer. Le schéma à repérer : un roi à la couverture fine et un coup forcé qui gagne sur-le-champ. Quelle est la façon la plus rapide d’ouvrir le roi ?",
-        "Les Blancs jouent — Nakamura, 1999 vs Rajlich. Trouve le coup.",
-        "La logique : les séquences forcées d’abord. Échecs et captures réduisent les options de l’adversaire à une poignée — c’est ce qui les rend rapides, et dévastatrices quand la géométrie (couverture fine, roi piégé) est juste."
+        "Nd5 en d5 : le coup forcé contre le roi mal couvert en e8.",
+        "Trouve le coup le plus rapide.",
+        "D’abord les séquences forcées : échecs et captures laissent le roi sans air."
       ],
       "why": {
-        "2": "Nd5 ! Bxd5 — aux échecs rapides on ne calcule pas vingt coups : on repère la séquence forcée (échecs, captures, menaces) et on la joue. Le don de Hikaru est de voir instantanément les trois premiers coups forcés — entraînez cet œil ici."
+        "1": "Nd5 ! Bxd5 : en blitz, repère la séquence forcée (échecs, captures, menaces) avant tout autre calcul."
       }
     },
     "masterclass-sindarov-2": {
       "title": "L’école de Sindarov : l’attaque sans peur contre Firouzja",
       "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
       "steps": [
-        "Regardez les derniers coups. Firouzja se croit en sécurité — Sindarov s’en moque. Remarquez la couverture du roi : mince, et Sindarov le sait.",
-        "Le roi en f1 manque de défenseurs et l’attaque est déjà chargée. La question de Sindarov n’est jamais de frapper ou non — mais quel coup forcé frappe le plus fort.",
-        "Les Noirs jouent — Sindarov, 2026 vs Firouzja. Trouve le coup.",
-        "La logique : visez les sacrifices sur l’abri du roi, pas sur le matériel. La déviation et les lignes ouvertes font le reste — et quand chaque réponse perd plus que la pièce offerte, le sacrifice se rembourse lui-même."
+        "Rxa2 en a2 vise le roi en f1, à court de défenseurs.",
+        "Vise l’abri : trouve le coup.",
+        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
       ],
       "why": {
-        "2": "Rxa2 ! Nxd4 — la manière Sindarov moderne : le sacrifice n’est pas calculé jusqu’au bout, il est visé. Les défenseurs sont attirés loin, les lignes s’ouvrent, et le roi n’a nulle part où fuir. Sans peur, mais jamais au hasard : la géométrie a été vérifiée d’abord."
+        "1": "Rxa2 ! Nxd4 : vise l’abri du roi en f1, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
       }
     },
     "masterclass-sindarov-3": {
       "title": "L’école de Sindarov : l’attaque sans peur contre Nepomniachtchi",
       "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
       "steps": [
-        "Regardez les derniers coups. Nepomniachtchi se croit en sécurité — Sindarov s’en moque. Remarquez la couverture du roi : mince, et Sindarov le sait.",
-        "Le roi en g1 manque de défenseurs et l’attaque est déjà chargée. La question de Sindarov n’est jamais de frapper ou non — mais quel coup forcé frappe le plus fort.",
-        "Les Noirs jouent — Sindarov, 2026 vs Nepomniachtchi. Trouve le coup.",
-        "La logique : visez les sacrifices sur l’abri du roi, pas sur le matériel. La déviation et les lignes ouvertes font le reste — et quand chaque réponse perd plus que la pièce offerte, le sacrifice se rembourse lui-même."
+        "Nb4 en b4 vise le roi en g1, à court de défenseurs.",
+        "Vise l’abri : trouve le coup.",
+        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
       ],
       "why": {
-        "2": "Nb4 ! Bxd7 — la manière Sindarov moderne : le sacrifice n’est pas calculé jusqu’au bout, il est visé. Les défenseurs sont attirés loin, les lignes s’ouvrent, et le roi n’a nulle part où fuir. Sans peur, mais jamais au hasard : la géométrie a été vérifiée d’abord."
+        "1": "Nb4 ! Bxd7 : vise l’abri du roi en g1, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
       }
     },
     "masterclass-sindarov-4": {
       "title": "L’école de Sindarov : l’attaque sans peur contre Nepomniachtchi",
       "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
       "steps": [
-        "Regardez les derniers coups. Nepomniachtchi se croit en sécurité — Sindarov s’en moque. Remarquez la couverture du roi : mince, et Sindarov le sait.",
-        "Le roi en g1 manque de défenseurs et l’attaque est déjà chargée. La question de Sindarov n’est jamais de frapper ou non — mais quel coup forcé frappe le plus fort.",
-        "Les Noirs jouent — Sindarov, 2026 vs Nepomniachtchi. Trouve le coup.",
-        "La logique : visez les sacrifices sur l’abri du roi, pas sur le matériel. La déviation et les lignes ouvertes font le reste — et quand chaque réponse perd plus que la pièce offerte, le sacrifice se rembourse lui-même."
+        "Nd4 en d4 vise le roi en g1, à court de défenseurs.",
+        "Vise l’abri : trouve le coup.",
+        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
       ],
       "why": {
-        "2": "Nd4 ! Nxd4 — la manière Sindarov moderne : le sacrifice n’est pas calculé jusqu’au bout, il est visé. Les défenseurs sont attirés loin, les lignes s’ouvrent, et le roi n’a nulle part où fuir. Sans peur, mais jamais au hasard : la géométrie a été vérifiée d’abord."
+        "1": "Nd4 ! Nxd4 : vise l’abri du roi en g1, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
       }
     },
     "masterclass-sindarov-5": {
       "title": "L’école de Sindarov : l’attaque sans peur contre Vachier Lagrave",
       "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
       "steps": [
-        "Regardez les derniers coups. Vachier Lagrave se croit en sécurité — Sindarov s’en moque. Remarquez la couverture du roi : mince, et Sindarov le sait.",
-        "Le roi en h7 manque de défenseurs et l’attaque est déjà chargée. La question de Sindarov n’est jamais de frapper ou non — mais quel coup forcé frappe le plus fort.",
-        "Les Blancs jouent — Sindarov, 2026 vs Vachier Lagrave. Trouve le coup.",
-        "La logique : visez les sacrifices sur l’abri du roi, pas sur le matériel. La déviation et les lignes ouvertes font le reste — et quand chaque réponse perd plus que la pièce offerte, le sacrifice se rembourse lui-même."
+        "Bxb7 en b7 vise le roi en h7, à court de défenseurs.",
+        "Vise l’abri : trouve le coup.",
+        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
       ],
       "why": {
-        "2": "Bxb7 ! Nxc2 — la manière Sindarov moderne : le sacrifice n’est pas calculé jusqu’au bout, il est visé. Les défenseurs sont attirés loin, les lignes s’ouvrent, et le roi n’a nulle part où fuir. Sans peur, mais jamais au hasard : la géométrie a été vérifiée d’abord."
+        "1": "Bxb7 ! Nxc2 : vise l’abri du roi en h7, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
       }
     },
     "masterclass-sindarov-6": {
       "title": "L’école de Sindarov : l’attaque sans peur contre Vachier Lagrave",
       "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
       "steps": [
-        "Regardez les derniers coups. Vachier Lagrave se croit en sécurité — Sindarov s’en moque. Remarquez la couverture du roi : mince, et Sindarov le sait.",
-        "Le roi en h7 manque de défenseurs et l’attaque est déjà chargée. La question de Sindarov n’est jamais de frapper ou non — mais quel coup forcé frappe le plus fort.",
-        "Les Blancs jouent — Sindarov, 2026 vs Vachier Lagrave. Trouve le coup.",
-        "La logique : visez les sacrifices sur l’abri du roi, pas sur le matériel. La déviation et les lignes ouvertes font le reste — et quand chaque réponse perd plus que la pièce offerte, le sacrifice se rembourse lui-même."
+        "Bc6 en c6 vise le roi en h7, à court de défenseurs.",
+        "Vise l’abri : trouve le coup.",
+        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
       ],
       "why": {
-        "2": "Bc6 ! Nxe1 — la manière Sindarov moderne : le sacrifice n’est pas calculé jusqu’au bout, il est visé. Les défenseurs sont attirés loin, les lignes s’ouvrent, et le roi n’a nulle part où fuir. Sans peur, mais jamais au hasard : la géométrie a été vérifiée d’abord."
+        "1": "Bc6 ! Nxe1 : vise l’abri du roi en h7, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
       }
     },
     "masterclass-sindarov-7": {
       "title": "L’école de Sindarov : l’attaque sans peur contre Anand",
       "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
       "steps": [
-        "Regardez les derniers coups. Anand se croit en sécurité — Sindarov s’en moque. Remarquez la couverture du roi : mince, et Sindarov le sait.",
-        "Le roi en g1 manque de défenseurs et l’attaque est déjà chargée. La question de Sindarov n’est jamais de frapper ou non — mais quel coup forcé frappe le plus fort.",
-        "Les Noirs jouent — Sindarov, 2026 vs Anand. Trouve le coup.",
-        "La logique : visez les sacrifices sur l’abri du roi, pas sur le matériel. La déviation et les lignes ouvertes font le reste — et quand chaque réponse perd plus que la pièce offerte, le sacrifice se rembourse lui-même."
+        "cxb4 en b4 vise le roi en g1, à court de défenseurs.",
+        "Vise l’abri : trouve le coup.",
+        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
       ],
       "why": {
-        "2": "cxb4 ! Bxf6 — la manière Sindarov moderne : le sacrifice n’est pas calculé jusqu’au bout, il est visé. Les défenseurs sont attirés loin, les lignes s’ouvrent, et le roi n’a nulle part où fuir. Sans peur, mais jamais au hasard : la géométrie a été vérifiée d’abord."
+        "1": "cxb4 ! Bxf6 : vise l’abri du roi en g1, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
       }
     },
     "masterclass-sindarov-8": {
       "title": "L’école de Sindarov : l’attaque sans peur contre Firouzja",
       "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
       "steps": [
-        "Regardez les derniers coups. Firouzja se croit en sécurité — Sindarov s’en moque. Remarquez la couverture du roi : mince, et Sindarov le sait.",
-        "Le roi en e8 manque de défenseurs et l’attaque est déjà chargée. La question de Sindarov n’est jamais de frapper ou non — mais quel coup forcé frappe le plus fort.",
-        "Les Blancs jouent — Sindarov, 2026 vs Firouzja. Trouve le coup.",
-        "La logique : visez les sacrifices sur l’abri du roi, pas sur le matériel. La déviation et les lignes ouvertes font le reste — et quand chaque réponse perd plus que la pièce offerte, le sacrifice se rembourse lui-même."
+        "Ne5 en e5 vise le roi en e8, à court de défenseurs.",
+        "Vise l’abri : trouve le coup.",
+        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
       ],
       "why": {
-        "2": "Ne5 ! Bxe5 — la manière Sindarov moderne : le sacrifice n’est pas calculé jusqu’au bout, il est visé. Les défenseurs sont attirés loin, les lignes s’ouvrent, et le roi n’a nulle part où fuir. Sans peur, mais jamais au hasard : la géométrie a été vérifiée d’abord."
+        "1": "Ne5 ! Bxe5 : vise l’abri du roi en e8, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
       }
     },
     "masterclass-sindarov-9": {
       "title": "L’école de Sindarov : l’attaque sans peur contre Vachier Lagrave",
       "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
       "steps": [
-        "Regardez les derniers coups. Vachier Lagrave se croit en sécurité — Sindarov s’en moque. Remarquez la couverture du roi : mince, et Sindarov le sait.",
-        "Le roi en g1 manque de défenseurs et l’attaque est déjà chargée. La question de Sindarov n’est jamais de frapper ou non — mais quel coup forcé frappe le plus fort.",
-        "Les Noirs jouent — Sindarov, 2026 vs Vachier Lagrave. Trouve le coup.",
-        "La logique : visez les sacrifices sur l’abri du roi, pas sur le matériel. La déviation et les lignes ouvertes font le reste — et quand chaque réponse perd plus que la pièce offerte, le sacrifice se rembourse lui-même."
+        "axb5 en b5 vise le roi en g1, à court de défenseurs.",
+        "Vise l’abri : trouve le coup.",
+        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
       ],
       "why": {
-        "2": "axb5 ! Rxa8 — la manière Sindarov moderne : le sacrifice n’est pas calculé jusqu’au bout, il est visé. Les défenseurs sont attirés loin, les lignes s’ouvrent, et le roi n’a nulle part où fuir. Sans peur, mais jamais au hasard : la géométrie a été vérifiée d’abord."
+        "1": "axb5 ! Rxa8 : vise l’abri du roi en g1, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
       }
     },
     "masterclass-sindarov-10": {
       "title": "L’école de Sindarov : l’attaque sans peur contre Vachier Lagrave",
       "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
       "steps": [
-        "Regardez les derniers coups. Vachier Lagrave se croit en sécurité — Sindarov s’en moque. Remarquez la couverture du roi : mince, et Sindarov le sait.",
-        "Le roi en e8 manque de défenseurs et l’attaque est déjà chargée. La question de Sindarov n’est jamais de frapper ou non — mais quel coup forcé frappe le plus fort.",
-        "Les Blancs jouent — Sindarov, 2026 vs Vachier Lagrave. Trouve le coup.",
-        "La logique : visez les sacrifices sur l’abri du roi, pas sur le matériel. La déviation et les lignes ouvertes font le reste — et quand chaque réponse perd plus que la pièce offerte, le sacrifice se rembourse lui-même."
+        "Bd2 en d2 vise le roi en e8, à court de défenseurs.",
+        "Vise l’abri : trouve le coup.",
+        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
       ],
       "why": {
-        "2": "Bd2 ! Bxd2+ — la manière Sindarov moderne : le sacrifice n’est pas calculé jusqu’au bout, il est visé. Les défenseurs sont attirés loin, les lignes s’ouvrent, et le roi n’a nulle part où fuir. Sans peur, mais jamais au hasard : la géométrie a été vérifiée d’abord."
+        "1": "Bd2 ! a5 : vise l’abri du roi en e8, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
       }
     },
     "masterclass-sindarov-11": {
       "title": "L’école de Sindarov : l’attaque sans peur contre Carlsen",
       "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
       "steps": [
-        "Regardez les derniers coups. Carlsen se croit en sécurité — Sindarov s’en moque. Remarquez la couverture du roi : mince, et Sindarov le sait.",
-        "Le roi en h7 manque de défenseurs et l’attaque est déjà chargée. La question de Sindarov n’est jamais de frapper ou non — mais quel coup forcé frappe le plus fort.",
-        "Les Blancs jouent — Sindarov, 2026 vs Carlsen. Trouve le coup.",
-        "La logique : visez les sacrifices sur l’abri du roi, pas sur le matériel. La déviation et les lignes ouvertes font le reste — et quand chaque réponse perd plus que la pièce offerte, le sacrifice se rembourse lui-même."
+        "Nxc4 en c4 vise le roi en h7, à court de défenseurs.",
+        "Vise l’abri : trouve le coup.",
+        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
       ],
       "why": {
-        "2": "Nxc4 ! Bxc4 — la manière Sindarov moderne : le sacrifice n’est pas calculé jusqu’au bout, il est visé. Les défenseurs sont attirés loin, les lignes s’ouvrent, et le roi n’a nulle part où fuir. Sans peur, mais jamais au hasard : la géométrie a été vérifiée d’abord."
+        "1": "Nxc4 ! Bxc4 : vise l’abri du roi en h7, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
       }
     },
     "masterclass-sindarov-12": {
       "title": "L’école de Sindarov : l’attaque sans peur contre Nepomniachtchi",
       "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
       "steps": [
-        "Regardez les derniers coups. Nepomniachtchi se croit en sécurité — Sindarov s’en moque. Remarquez la couverture du roi : mince, et Sindarov le sait.",
-        "Le roi en e8 manque de défenseurs et l’attaque est déjà chargée. La question de Sindarov n’est jamais de frapper ou non — mais quel coup forcé frappe le plus fort.",
-        "Les Blancs jouent — Sindarov, 2026 vs Nepomniachtchi. Trouve le coup.",
-        "La logique : visez les sacrifices sur l’abri du roi, pas sur le matériel. La déviation et les lignes ouvertes font le reste — et quand chaque réponse perd plus que la pièce offerte, le sacrifice se rembourse lui-même."
+        "h3 en h3 vise le roi en e8, à court de défenseurs.",
+        "Vise l’abri : trouve le coup.",
+        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
       ],
       "why": {
-        "2": "h3 ! Nxf4 — la manière Sindarov moderne : le sacrifice n’est pas calculé jusqu’au bout, il est visé. Les défenseurs sont attirés loin, les lignes s’ouvrent, et le roi n’a nulle part où fuir. Sans peur, mais jamais au hasard : la géométrie a été vérifiée d’abord."
+        "1": "h3 ! Nxf4 : vise l’abri du roi en e8, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
       }
     }
   }

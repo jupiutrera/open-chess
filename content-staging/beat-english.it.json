@@ -4,27 +4,16 @@
       "title": "Affronta l’Inglese dalla prima mossa",
       "intro": "Risponderai a 1.c4 con ...e5 e giocherai tu stesso la siciliana rovesciata: il colpo principale ...d5, l’inchiodatura ...Ab4 e le varianti di fianchetto lento.",
       "steps": [
-        "Questa è la situazione anti-Inglese: il Bianco ha scambiato un pedone di fianco con il tuo pedone centrale, ma il tuo cavallo è attivo, lo sviluppo è facile e la donna è rimasta a casa.",
-        "Gioca la risposta principale della Siciliana invertita, guidato una mossa alla volta.",
+        "Questa è la situazione anti-Inglese.",
+        "Gioca la risposta principale della Siciliana invertita.",
         "Ripeti a memoria la risposta principale ...d5.",
-        "Perché ...e5 risponde all'Inglese in modo così diretto?",
-        "Il Bianco sviluppa entrambi i cavalli. Segui il pin ...Bb4 e la spinta ...e4 al momento giusto.",
+        "Il Bianco sviluppa entrambi i cavalli.",
         "Ripeti a memoria la risposta inglese delle quattro cavalli.",
-        "Il Bianco mantiene un centro piccolo con d3. A memoria, colpisci comunque con ...d5.",
+        "Il Bianco mantiene un centro piccolo con d3.",
         "Il Bianco fianchetta subito. Impara la risposta centrale diretta.",
         "Ripeti a memoria la risposta al fianchetto precoce.",
-        "Quattro forme, una logica: non copiare l'Inglese. Colpisci il centro con ...d5, riprendi attivamente e usa pin o spinte di pedone solo quando guadagnano tempo reale."
+        "Quattro forme, una logica: non copiare l'Inglese."
       ],
-      "why": {
-        "3": "L'Inglese è una struttura Siciliana a colori invertiti. ...e5 rivendica spazio centrale e costringe il Bianco a dimostrare che il tempo extra conta."
-      },
-      "options": {
-        "3": [
-          "Dà al Nero una Siciliana invertita e impedisce al Bianco di nascondere il centro per sempre",
-          "Attacca subito il pedone c4 e costringe il Bianco a difenderlo con d3 o b3",
-          "Impedisce il fianchetto bianco in g2, perché il pedone e5 copre la grande diagonale"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Rispondi al pedone di fianco con un pedone centrale; stai giocando una Siciliana a colori invertiti.",
@@ -44,6 +33,15 @@
           "11": "Sviluppa l'ultimo cavallo e metti pressione su d4 prima che il Bianco si espanda.",
           "13": "Prepara l'arrocco e mantieni l'alfiere flessibile sulla diagonale lunga."
         },
+        "3": {
+          "1": "Rispondi al pedone di fianco con un pedone centrale; stai giocando una Siciliana a colori invertiti.",
+          "3": "Sviluppa verso e4 e d5; questo cavallo appartiene qui prima che il centro si apra.",
+          "5": "Sviluppa e contesta d4; non limitarti a rispecchiare passivamente.",
+          "7": "Inchioda il cavallo che controlla e4 e d5.",
+          "9": "Arrocca prima che la tensione centrale apra le linee.",
+          "11": "Spingi solo ora: l'avanzata attacca il cavallo in f3 e conquista spazio al centro.",
+          "13": "Scambia al momento giusto e lascia il Bianco con pedoni danneggiati sul lato di donna."
+        },
         "4": {
           "1": "Rispondi al pedone di fianco con un pedone centrale; stai giocando una Siciliana a colori invertiti.",
           "3": "Sviluppa verso e4 e d5; questo cavallo appartiene qui prima che il centro si apra.",
@@ -56,28 +54,19 @@
         "5": {
           "1": "Rispondi al pedone di fianco con un pedone centrale; stai giocando una Siciliana a colori invertiti.",
           "3": "Sviluppa verso e4 e d5; questo cavallo appartiene qui prima che il centro si apra.",
-          "5": "Sviluppa e contesta d4; non limitarti a rispecchiare passivamente.",
-          "7": "Inchioda il cavallo che controlla e4 e d5.",
-          "9": "Arrocca prima che la tensione centrale apra le linee.",
-          "11": "Spingi solo ora: l'avanzata attacca il cavallo in f3 e conquista spazio al centro.",
-          "13": "Scambia al momento giusto e lascia il Bianco con pedoni danneggiati sul lato di donna."
-        },
-        "6": {
-          "1": "Rispondi al pedone di fianco con un pedone centrale; stai giocando una Siciliana a colori invertiti.",
-          "3": "Sviluppa verso e4 e d5; questo cavallo appartiene qui prima che il centro si apra.",
           "5": "Colpisci subito e costringi il Bianco a scambiare un pedone di fianco con il tuo pedone centrale.",
           "7": "Ricattura con il cavallo, non con la donna, così non perdi tempo.",
           "9": "Mantieni attivo il cavallo, evita gli scambi e controlla c4 e d5.",
           "11": "Sviluppa l'ultimo cavallo e metti pressione su d4 prima che il Bianco si espanda."
         },
-        "7": {
+        "6": {
           "1": "Rispondi al pedone di fianco con un pedone centrale; stai giocando una Siciliana a colori invertiti.",
           "3": "Colpisci prima che il fianchetto sia comodo; lo spazio centrale è il tuo compenso.",
           "5": "Sviluppa con tempo, attaccando il pedone d5 e tenendo la donna a casa.",
           "7": "Ricattura con il cavallo e centralizzalo senza esporre la donna.",
           "9": "Mantieni attivo il cavallo e osserva le case chiare indebolite intorno a c4."
         },
-        "8": {
+        "7": {
           "1": "Rispondi al pedone di fianco con un pedone centrale; stai giocando una Siciliana a colori invertiti.",
           "3": "Colpisci prima che il fianchetto sia comodo; lo spazio centrale è il tuo compenso.",
           "5": "Sviluppa con tempo, attaccando il pedone d5 e tenendo la donna a casa.",
@@ -104,6 +93,15 @@
           "10": "Il Bianco sviluppa, controlla e5 e prepara l'arrocco.",
           "12": "Il Bianco mette al sicuro il re prima dell'espansione sul lato di donna."
         },
+        "3": {
+          "0": "Il Bianco attacca d5 dal fianco mentre nasconde la struttura dei pedoni centrali.",
+          "2": "Il Bianco sviluppa e aggiunge un secondo controllo su d5 ed e4.",
+          "4": "Il Bianco sviluppa direttamente e cerca di controllare e4 prima che avanzi.",
+          "6": "Il Bianco prepara Bg2, sperando che la diagonale lunga disciplini il tuo centro.",
+          "8": "Il Bianco completa il fianchetto e osserva i tuoi pedoni centrali.",
+          "10": "Il Bianco arrocca prima di usare i pedoni del lato di donna.",
+          "12": "Il Bianco balza in avanti, attaccando e4 e sperando che il tuo pedone diventi troppo esposto."
+        },
         "4": {
           "0": "Il Bianco attacca d5 dal fianco mentre nasconde la struttura dei pedoni centrali.",
           "2": "Il Bianco sviluppa e aggiunge un secondo controllo su d5 ed e4.",
@@ -116,28 +114,19 @@
         "5": {
           "0": "Il Bianco attacca d5 dal fianco mentre nasconde la struttura dei pedoni centrali.",
           "2": "Il Bianco sviluppa e aggiunge un secondo controllo su d5 ed e4.",
-          "4": "Il Bianco sviluppa direttamente e cerca di controllare e4 prima che avanzi.",
-          "6": "Il Bianco prepara Bg2, sperando che la diagonale lunga disciplini il tuo centro.",
-          "8": "Il Bianco completa il fianchetto e osserva i tuoi pedoni centrali.",
-          "10": "Il Bianco arrocca prima di usare i pedoni del lato di donna.",
-          "12": "Il Bianco balza in avanti, attaccando e4 e sperando che il tuo pedone diventi troppo esposto."
-        },
-        "6": {
-          "0": "Il Bianco attacca d5 dal fianco mentre nasconde la struttura dei pedoni centrali.",
-          "2": "Il Bianco sviluppa e aggiunge un secondo controllo su d5 ed e4.",
           "4": "Il Bianco mantiene un centro piccolo e aspetta il tuo piano prima di impegnarsi.",
           "6": "Il Bianco scambia il pedone di fianco con il tuo pedone centrale e spera che ricatturi male.",
           "8": "Il Bianco prepara l'alfiere sulla diagonale lunga senza indebolire il re.",
           "10": "Il Bianco completa il fianchetto e mette pressione al tuo cavallo centralizzato."
         },
-        "7": {
+        "6": {
           "0": "Il Bianco attacca d5 dal fianco mentre nasconde la struttura dei pedoni centrali.",
           "2": "Il Bianco fa subito il fianchetto e vuole che l'alfiere domini la diagonale lunga.",
           "4": "Il Bianco scambia il pedone di fianco con il tuo pedone centrale e invita la ricattura di donna.",
           "6": "Il Bianco completa il fianchetto e mette pressione al tuo cavallo centralizzato.",
           "8": "Il Bianco sviluppa e attacca il cavallo prima che si sistemi."
         },
-        "8": {
+        "7": {
           "0": "Il Bianco attacca d5 dal fianco mentre nasconde la struttura dei pedoni centrali.",
           "2": "Il Bianco fa subito il fianchetto e vuole che l'alfiere domini la diagonale lunga.",
           "4": "Il Bianco scambia il pedone di fianco con il tuo pedone centrale e invita la ricattura di donna.",
@@ -150,110 +139,31 @@
       "title": "Usa la siciliana rovesciata",
       "intro": "L’Inglese vuole controllo senza impegno. La tua risposta è impegno con uno scopo: scambia il suo pedone di ala per il centro, pressa c3 e spingi e4 solo quando la tattica lo sostiene.",
       "steps": [
-        "Una Siciliana invertita non è una copia passiva. Il Bianco ha un tempo extra, quindi devi usare lo spazio centrale e lo sviluppo rapido prima che la grande diagonale diventi potente.",
-        "Perché il Nero dovrebbe riprendere su d5 con il cavallo invece che con la donna?",
+        "Una Siciliana invertita non è una copia passiva.",
         "Il Bianco ha appena scambiato il pedone c. Scegli la ripresa pulita.",
-        "L'alfiere in b4 attacca c3, quindi il cavallo è legato. Ora ...e4 colpisce il cavallo in f3 e conquista spazio al centro; il tempismo è tutto.",
+        "L'alfiere in b4 attacca c3, quindi il cavallo è legato.",
         "Sfrutta la pressione su c3 e avvia il contrattacco centrale.",
-        "Ricostruisci a memoria la principale Siciliana invertita con ...d5.",
-        "Quando l'alfiere attacca prima c3, la spinta del pedone acquista forza; senza quella pressione, ...e4 è solo un bersaglio. Questa distinzione è il cuore per battere l'Inglese flessibile."
+        "Quando l'alfiere attacca prima c3, la spinta del pedone acquista forza, senza quella pressione."
       ],
       "why": {
-        "1": "Qxd5 porta la donna fuori presto e invita idee di tempo come Nxd5 o Nc3. Nxd5 mantiene lo sviluppo fluido e lascia lo scambio del pedone di ala del Bianco senza bersaglio.",
-        "2": "...Nxd5! centralizza un pezzo e tiene la donna al sicuro. Ora il Bianco deve dimostrare che la grande diagonale conta prima che il Nero completi lo sviluppo.",
-        "4": "...e4! è forte perché attacca il cavallo in f3 e conquista spazio al centro prima che la fianchettatura del Bianco controlli la scacchiera."
-      },
-      "options": {
-        "1": [
-          "Il cavallo si centralizza senza regalare tempi di sviluppo al Bianco",
-          "La donna non può riprendere in d5 a causa di un’inchiodatura sulla colonna d",
-          "Un cavallo in d5 non potrà mai essere scacciato da un pedone bianco per tutta la partita"
-        ]
-      },
-      "notes": {
-        "5": {
-          "1": "Rispondi al pedone di fianco con un pedone centrale; stai giocando una Siciliana a colori invertiti.",
-          "3": "Sviluppa verso e4 e d5; questo cavallo appartiene qui prima che il centro si apra.",
-          "5": "Colpisci subito e costringi il Bianco a scambiare un pedone di fianco con il tuo pedone centrale.",
-          "7": "Ricattura con il cavallo, non con la donna, così non perdi tempo.",
-          "9": "Mantieni attivo il cavallo, evita gli scambi e controlla c4 e d5.",
-          "11": "Sviluppa l'ultimo cavallo e metti pressione su d4 prima che il Bianco si espanda.",
-          "13": "Prepara l'arrocco e mantieni l'alfiere flessibile sulla diagonale lunga."
-        }
-      },
-      "theirNotes": {
-        "5": {
-          "0": "Il Bianco attacca d5 dal fianco mentre nasconde la struttura dei pedoni centrali.",
-          "2": "Il Bianco sviluppa e aggiunge un secondo controllo su d5 ed e4.",
-          "4": "Il Bianco prepara Bg2, sperando che la diagonale lunga disciplini il tuo centro.",
-          "6": "Il Bianco scambia il pedone di fianco con il tuo pedone centrale e spera che ricatturi male.",
-          "8": "Il Bianco mette l'alfiere sulla diagonale lunga e mette pressione al tuo cavallo.",
-          "10": "Il Bianco sviluppa, controlla e5 e prepara l'arrocco.",
-          "12": "Il Bianco mette al sicuro il re prima dell'espansione sul lato di donna."
-        }
+        "1": "...Nxd5! centralizza un pezzo e tiene la donna al sicuro. Ora il Bianco deve dimostrare che la grande diagonale conta prima che il Nero completi lo sviluppo.",
+        "3": "...e4! è forte perché attacca il cavallo in f3 e conquista spazio al centro prima che la fianchettatura del Bianco controlli la scacchiera."
       }
     },
     "beat-english-2": {
       "title": "Trappole dell’Inglese rivolte contro",
       "intro": "I giocatori dell’Inglese attirano ricatture di donna, spinte di pedone premature e copiature passive. Impara i loro segnali, mantieni attiva la siciliana rovesciata e punisci i salti scoperti di cavallo.",
       "steps": [
-        "La prima esca è la ripresa con la donna. Il Bianco vuole Qxd5 così la donna diventa un bersaglio per le mosse di sviluppo. La tua ripresa con il cavallo elimina la trappola.",
-        "Percorri a memoria la strada sicura del fianchetto precoce e nota l'esca della donna.",
-        "Qual è il segnale d'allarme dopo che il Bianco gioca cxd5?",
-        "Un Nd5 prematuro sembra spaventoso, ma il cavallo non ha sostegno. Il Nero può colpirlo avanzando prima e4, trasformando il salto del Bianco in un bersaglio tattico.",
-        "Il Bianco è saltato su d5 troppo presto. Insegui i cavalli e raccogli il pezzo sciolto.",
-        "La trappola della sovraestensione funziona in entrambe le direzioni. ...e4 è forte perché attacca il cavallo in f3 e guadagna spazio; poi ...Bxc3 danneggia il lato di donna del Bianco prima che il pedone possa essere circondato.",
-        "Percorri a memoria la linea con ...Bb4 e ...e4, incluso lo scambio al momento giusto.",
-        "Il cavallo è fuggito su g5. Danneggia la struttura difensiva prima che il Bianco circondi e4.",
-        "La regola anti-Inglese è precisione attiva. Riprendi con i pezzi, colpisci d5 prima che il fianchetto comandi e spingi i pedoni solo quando guadagnano tempo. Allora la flessibilità del Bianco diventa deriva."
+        "La prima esca è la ripresa con la donna.",
+        "Un Nd5 prematuro sembra spaventoso, ma il cavallo non ha sostegno.",
+        "Insegui i cavalli e raccogli il pezzo sciolto.",
+        "La trappola della sovraestensione funziona in entrambe le direzioni.",
+        "Danneggia la struttura difensiva prima che il Bianco circondi e4.",
+        "La regola anti-Inglese è precisione attiva."
       ],
       "why": {
-        "2": "Lo scambio in sé è normale, ma la ripresa conta. Una donna su d5 dà al Bianco tempi di sviluppo gratuiti; un cavallo su d5 è semplicemente ben piazzato.",
-        "4": "...e4! attacca il cavallo. Se l'altro cavallo del Bianco salta in g5, ...Nxd5 elimina l'intruso; dopo cxd5, ...Qxg5 vince il cavallo in g5.",
-        "7": "...Bxc3! danneggia il lato di donna del Bianco. Il Bianco riprende creando pedoni separati, e il pedone in e4 guadagna tempo per diventare una forza invece di un bersaglio."
-      },
-      "options": {
-        "2": [
-          "Il Bianco invita a una ripresa con la donna che perde tempo",
-          "Il Bianco apre la colonna c per vincere c7 con Da4 e Tc1",
-          "Il cavallo in f6 deve ritirarsi subito prima che e4 lo intrappoli"
-        ]
-      },
-      "notes": {
-        "1": {
-          "1": "Rispondi al pedone di fianco con un pedone centrale; stai giocando una Siciliana a colori invertiti.",
-          "3": "Colpisci prima che il fianchetto sia comodo; lo spazio centrale è il tuo compenso.",
-          "5": "Sviluppa con tempo, attaccando il pedone d5 e tenendo la donna a casa.",
-          "7": "Ricattura con il cavallo e centralizzalo senza esporre la donna.",
-          "9": "Mantieni attivo il cavallo e osserva le case chiare indebolite intorno a c4."
-        },
-        "6": {
-          "1": "Rispondi al pedone di fianco con un pedone centrale; stai giocando una Siciliana a colori invertiti.",
-          "3": "Sviluppa verso e4 e d5; questo cavallo appartiene qui prima che il centro si apra.",
-          "5": "Sviluppa e contesta d4; non limitarti a rispecchiare passivamente.",
-          "7": "Inchioda il cavallo che controlla e4 e d5.",
-          "9": "Arrocca prima che la tensione centrale apra le linee.",
-          "11": "Spingi solo ora: l'avanzata attacca il cavallo in f3 e conquista spazio al centro.",
-          "13": "Scambia al momento giusto e lascia il Bianco con pedoni danneggiati sul lato di donna."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Il Bianco attacca d5 dal fianco mentre nasconde la struttura dei pedoni centrali.",
-          "2": "Il Bianco fa subito il fianchetto e vuole che l'alfiere domini la diagonale lunga.",
-          "4": "Il Bianco scambia il pedone di fianco con il tuo pedone centrale e invita la ricattura di donna.",
-          "6": "Il Bianco completa il fianchetto e mette pressione al tuo cavallo centralizzato.",
-          "8": "Il Bianco sviluppa e attacca il cavallo prima che si sistemi."
-        },
-        "6": {
-          "0": "Il Bianco attacca d5 dal fianco mentre nasconde la struttura dei pedoni centrali.",
-          "2": "Il Bianco sviluppa e aggiunge un secondo controllo su d5 ed e4.",
-          "4": "Il Bianco sviluppa direttamente e cerca di controllare e4 prima che avanzi.",
-          "6": "Il Bianco prepara Bg2, sperando che la diagonale lunga disciplini il tuo centro.",
-          "8": "Il Bianco completa il fianchetto e osserva i tuoi pedoni centrali.",
-          "10": "Il Bianco arrocca prima di usare i pedoni del lato di donna.",
-          "12": "Il Bianco balza in avanti, attaccando e4 e sperando che il tuo pedone diventi troppo esposto."
-        }
+        "2": "...e4! attacca il cavallo. Se l'altro cavallo del Bianco salta in g5, ...Nxd5 elimina l'intruso; dopo cxd5, ...Qxg5 vince il cavallo in g5.",
+        "4": "...Bxc3! danneggia il lato di donna del Bianco. Il Bianco riprende creando pedoni separati, e il pedone in e4 guadagna tempo per diventare una forza invece di un bersaglio."
       }
     }
   },

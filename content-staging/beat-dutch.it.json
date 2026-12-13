@@ -4,26 +4,15 @@
       "title": "Affronta l'Olandese dalla prima mossa",
       "intro": "L'Olandese è un sistema aggressivo: …f5 prende spazio e mira al tuo re. La tua risposta è g3 e Bg2 — la lunga diagonale — più c4 e d5 per bloccare il centro e giocare sul lato di donna.",
       "steps": [
-        "Questa è la morsa Leningrado: il tuo alfiere in g2 spazza la lunga diagonale, d5 ha chiuso il centro, e i cavalli neri sono stati spinti in fascia. Il Bianco gioca b3, Bb2 ed e4.",
-        "Gioca la linea principale Leningrado. Segui le frecce e leggi perché si gioca ogni mossa.",
+        "Questa è la morsa Leningrado, il tuo alfiere in g2 spazza la lunga diagonale.",
+        "Gioca la linea principale Leningrado.",
         "Ora a memoria. Stessa morsa, senza frecce.",
-        "Perché il Bianco fianchetta l'alfiere contro l'Olandese?",
-        "Il Nero costruisce lo Stonewall. Segui le frecce: c4, Nc3, Qc2, e la morsa a4.",
+        "Il Nero costruisce lo Stonewall.",
         "La risposta allo Stonewall, a memoria.",
-        "Il Nero gioca l'Olandese classica con …Be7 e …Qe8. A memoria: c4, Nc3, b4.",
+        "Il Nero gioca l'Olandese classica con …Be7 e …Qe8.",
         "Il Nero colpisce presto con …e5. A memoria: prendilo.",
-        "Quattro schieramenti olandesi, un solo metodo bianco: g3, Bg2, c4 e d5. Contro lo Stonewall, morsa con a4; contro la Classica, espandi con b4; contro un …e5 precoce, prendi il pedone."
+        "Quattro schieramenti olandesi, un solo metodo bianco: g3, Bg2, c4 e d5."
       ],
-      "why": {
-        "3": "…f5 indebolisce e5 ed e6. L'alfiere in g2 mira esattamente a quelle case e al lato di donna nero. Tiene anche il tuo re al sicuro dopo O-O. Ecco perché g3–Bg2 è l'antidoto standard all'Olandese."
-      },
-      "options": {
-        "3": [
-          "Controlla la lunga diagonale e le case e4 ed e5 indebolite",
-          "Prepara Ah3, che colpisce allo stesso tempo il pedone f5 e la casa e6",
-          "Prepara h4–h5 coprendo prima la casa h3 con l’alfiere"
-        ]
-      },
       "notes": {
         "1": {
           "0": "d4 prende il centro e avvia lo schieramento g3.",
@@ -47,6 +36,17 @@
           "14": "d5! blocca il centro e toglie c5 ed e5 ai cavalli neri.",
           "16": "b3 prepara Bb2 e la lunga diagonale."
         },
+        "3": {
+          "0": "d4 prende il centro e avvia lo schieramento g3.",
+          "2": "g3 prepara Bg2 — l'alfiere che punirà le case scure indebolite del Nero.",
+          "4": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "6": "Nf3 sviluppa e controlla e5, la casa che …f5 ha indebolito.",
+          "8": "O-O: re al sicuro prima che il centro si apra.",
+          "10": "c4 contesta il pedone d6 nero e costruisce spazio sul lato di donna.",
+          "12": "Nc3 sostiene d5 e prepara e4.",
+          "14": "Qc2 sostiene e4 e collega le torri.",
+          "16": "a4! guadagna spazio sul lato di donna e ferma …b5."
+        },
         "4": {
           "0": "d4 prende il centro e avvia lo schieramento g3.",
           "2": "g3 prepara Bg2 — l'alfiere che punirà le case scure indebolite del Nero.",
@@ -66,20 +66,9 @@
           "8": "O-O: re al sicuro prima che il centro si apra.",
           "10": "c4 contesta il pedone d6 nero e costruisce spazio sul lato di donna.",
           "12": "Nc3 sostiene d5 e prepara e4.",
-          "14": "Qc2 sostiene e4 e collega le torri.",
-          "16": "a4! guadagna spazio sul lato di donna e ferma …b5."
-        },
-        "6": {
-          "0": "d4 prende il centro e avvia lo schieramento g3.",
-          "2": "g3 prepara Bg2 — l'alfiere che punirà le case scure indebolite del Nero.",
-          "4": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
-          "6": "Nf3 sviluppa e controlla e5, la casa che …f5 ha indebolito.",
-          "8": "O-O: re al sicuro prima che il centro si apra.",
-          "10": "c4 contesta il pedone d6 nero e costruisce spazio sul lato di donna.",
-          "12": "Nc3 sostiene d5 e prepara e4.",
           "14": "b4! prende spazio sul lato di donna e prepara b5."
         },
-        "7": {
+        "6": {
           "0": "d4 prende il centro e avvia lo schieramento g3.",
           "2": "g3 prepara Bg2 — l'alfiere che punirà le case scure indebolite del Nero.",
           "4": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
@@ -108,6 +97,16 @@
           "13": "…Nc6 attacca d4 e prepara …e5.",
           "15": "…Na5 punta a c5, da dove può sfidare d5."
         },
+        "3": {
+          "1": "…f5 prende spazio ma indebolisce e5 ed e6.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…e6 costruisce lo Stonewall: pedoni in f5, e6 e d5.",
+          "7": "…d5 completa lo Stonewall e fissa il centro.",
+          "9": "…c6 sostiene d5 e mantiene il lato di donna flessibile.",
+          "11": "…Bd6 mette l'alfiere sulla diagonale b8–h2, mirando a h2.",
+          "13": "…O-O: il Nero arrocca prima che il centro si apra.",
+          "15": "…Nbd7 sostiene …e5 e …c5."
+        },
         "4": {
           "1": "…f5 prende spazio ma indebolisce e5 ed e6.",
           "3": "…Nf6 controlla e4 e sviluppa.",
@@ -122,22 +121,12 @@
           "1": "…f5 prende spazio ma indebolisce e5 ed e6.",
           "3": "…Nf6 controlla e4 e sviluppa.",
           "5": "…e6 costruisce lo Stonewall: pedoni in f5, e6 e d5.",
-          "7": "…d5 completa lo Stonewall e fissa il centro.",
-          "9": "…c6 sostiene d5 e mantiene il lato di donna flessibile.",
-          "11": "…Bd6 mette l'alfiere sulla diagonale b8–h2, mirando a h2.",
-          "13": "…O-O: il Nero arrocca prima che il centro si apra.",
-          "15": "…Nbd7 sostiene …e5 e …c5."
-        },
-        "6": {
-          "1": "…f5 prende spazio ma indebolisce e5 ed e6.",
-          "3": "…Nf6 controlla e4 e sviluppa.",
-          "5": "…e6 costruisce lo Stonewall: pedoni in f5, e6 e d5.",
           "7": "…Be7 sviluppa solidamente e mantiene …d6 e …e5 disponibili.",
           "9": "…O-O: il Nero arrocca prima dello scontro centrale.",
           "11": "…d6 sostiene …e5 e mantiene il centro flessibile.",
           "13": "…Qe8 prepara …Qh5 e l'attacco sul lato di re."
         },
-        "7": {
+        "6": {
           "1": "…f5 prende spazio ma indebolisce e5 ed e6.",
           "3": "…Nf6 controlla e4 e sviluppa.",
           "5": "…d6 sostiene …e5 ma lascia il centro flessibile.",
@@ -149,123 +138,28 @@
       "title": "Olandese: la lunga diagonale e la morsa d5",
       "intro": "L'Olandese dà al Nero spazio sul lato di re ma indebolisce le case scure e il pedone e5. I tuoi piani sono semplici: morsa su d5, cambia gli alfieri camposcuro, ed espanditi sul lato di donna.",
       "steps": [
-        "Il pedone …f5 del Nero è sia una lancia sia una debolezza: toglie e5 al cavallo ma lascia e5 ed e6 teneri. Il tuo alfiere in g2 e il tuo pedone d5 trasformano quelle case tenere in una morsa permanente.",
-        "Perché il Bianco gioca d5 qui?",
-        "Il Nero ha appena giocato …Nc6. Trova la mossa che blocca il centro e seppellisce il cavallo.",
-        "Contro lo Stonewall, perché a4 è il piano giusto?",
-        "Ricostruisci la risposta allo Stonewall dalla prima mossa, finendo sulla morsa a4.",
-        "Il Nero ha completato lo Stonewall. Trova la mossa che avvia la morsa sul lato di donna."
+        "Il pedone …f5 del Nero è sia una lancia sia una debolezza.",
+        "Trova la mossa che blocca il centro e seppellisce.",
+        "Trova la mossa che avvia la morsa sul lato di.",
+        "a4! ferma …b5 e prepara b4 o a5."
       ],
       "why": {
-        "1": "d5 è la morsa. I cavalli neri vogliono c5 ed e5; d5 prende entrambe. Il centro si chiude, il tuo spazio diventa permanente, e l'attacco nero sul lato di re deve correre senza supporto centrale.",
-        "2": "d5! toglie c5 ed e5 a entrambi i cavalli neri e fissa il centro. L'alfiere in g2 ha ora mano libera sulla lunga diagonale, e la rottura …e5 del Nero è sparita per sempre.",
-        "3": "Lo Stonewall è stretto sul lato di donna. a4 toglie b5 al Nero e prepara b4 o a5. Senza …b5, la posizione nera è un guscio passivo: l'alfiere in d6 non ha bersagli, e la rottura e5 è bloccata.",
-        "5": "a4! ferma …b5 e prepara b4 o a5. Il Nero non ha contropiede sul lato di donna, e l'alfiere in d6 è ridotto a difendere. Ecco come si batte uno Stonewall: togliendogli il suo unico pedone liberatorio."
-      },
-      "options": {
-        "1": [
-          "Chiude il centro e toglie c5 ed e5 ai cavalli neri",
-          "Libera d4 per il cavallo, che salta in e6 prima che il Nero arrocchi",
-          "Prepara c4–c5, così i pedoni del lato di donna avanzano prima dell’arrocco nero"
-        ],
-        "3": [
-          "Guadagna spazio sul lato di donna e ferma …b5, il pedone che libererebbe il Nero",
-          "Prepara Ta3, portando la torre sul lato di re per attaccare il re",
-          "Prepara Aa3 per cambiare l’alfiere in d6, il miglior pezzo del Nero"
-        ]
-      },
-      "notes": {
-        "4": {
-          "0": "d4 prende il centro e avvia lo schieramento g3.",
-          "2": "g3 prepara Bg2 — l'alfiere che punirà le case scure indebolite del Nero.",
-          "4": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
-          "6": "Nf3 sviluppa e controlla e5, la casa che …f5 ha indebolito.",
-          "8": "O-O: re al sicuro prima che il centro si apra.",
-          "10": "c4 contesta il pedone d6 nero e costruisce spazio sul lato di donna.",
-          "12": "Nc3 sostiene d5 e prepara e4.",
-          "14": "Qc2 sostiene e4 e collega le torri.",
-          "16": "a4! guadagna spazio sul lato di donna e ferma …b5."
-        }
-      },
-      "theirNotes": {
-        "4": {
-          "1": "…f5 prende spazio ma indebolisce e5 ed e6.",
-          "3": "…Nf6 controlla e4 e sviluppa.",
-          "5": "…e6 costruisce lo Stonewall: pedoni in f5, e6 e d5.",
-          "7": "…d5 completa lo Stonewall e fissa il centro.",
-          "9": "…c6 sostiene d5 e mantiene il lato di donna flessibile.",
-          "11": "…Bd6 mette l'alfiere sulla diagonale b8–h2, mirando a h2.",
-          "13": "…O-O: il Nero arrocca prima che il centro si apra.",
-          "15": "…Nbd7 sostiene …e5 e …c5."
-        }
+        "1": "d5! toglie c5 ed e5 a entrambi i cavalli neri e fissa il centro.",
+        "2": "a4! ferma …b5 e prepara b4 o a5. Il Nero non ha contropiede sul lato di donna, e l'alfiere in d6 è ridotto a difendere."
       }
     },
     "beat-dutch-2": {
       "title": "Trappole dell'Olandese: l'attacco Qh5 e il e5 prematuro",
       "intro": "Il giocatore di Olandese vuole due cose: un attacco sul lato di re con …Qh5 e …g5, e una rottura centrale con …e5. Impara a rispondere alla prima con b5 e alla seconda con dxe5.",
       "steps": [
-        "Il Nero ha speso due mosse su …Qe8–…Qh5. La donna sembra pericolosa, ma ha lasciato il lato di donna senza difesa. Il tuo piano b4–b5 è più veloce dell'attacco.",
-        "Rigioca la linea classica, questa volta osservando …Qe8–…Qh5.",
-        "Qual è il segnale di avvertimento che l'attacco …Qh5 del Nero è prematuro?",
-        "La donna nera è andata in h5. Trova la mossa che apre il lato di donna e ignora la minaccia vuota.",
-        "Il Nero gioca …e5 presto. Qual è la risposta corretta?",
+        "Il Nero ha speso due mosse su …Qe8–…Qh5.",
+        "Trova la mossa che apre il lato di donna.",
         "Il Nero ha appena giocato …e5. Puniscilo.",
-        "Rigioca la linea del …e5 precoce, finendo con dxe5. A memoria.",
-        "Due trappole olandesi, due risposte: contro …Qh5, gioca b5 e apri il lato di donna; contro …e5, prendi con dxe5. L'Olandese è aggressiva, ma la sua aggressività lascia dietro case e pedoni."
+        "Due trappole olandesi, due risposte, contro …Qh5, gioca b5 e apri il lato di donna."
       ],
       "why": {
-        "2": "Un attacco ha bisogno di pezzi, non solo di una donna. …Qh5 da sola non dà matto, e mentre la donna è via, b5 colpisce c6 e apre il lato di donna. Il segnale di avvertimento è una donna che fa tutto il lavoro da sola.",
-        "3": "b5! colpisce c6 e apre la colonna b. Il …Qh5 del Nero non ha seguito perché cavalli e alfieri non sono coordinati. Se il Nero prova …Qxh2+, il re va in h1 e l'attacco muore.",
-        "4": "…e5 è una rottura in due mosse: il pedone non è sostenuto da …d6 come al solito e può essere preso. dxe5 apre la colonna d mentre il re nero è ancora al centro. Contro l'Olandese, punisci subito un …e5 prematuro.",
-        "5": "dxe5! vince un pedone e apre la colonna d. Se …dxe5, Qxd8+ vince la donna; se il cavallo riprende, Bxb7 colpisce la torre. Il …e5 precoce ha lasciato re e donna neri sulla stessa colonna."
-      },
-      "options": {
-        "2": [
-          "La donna ha lasciato il lato di donna, dove la tua rottura b5 è già più veloce",
-          "La donna in h5 sta per essere intrappolata da g4, quindi l’attacco deve fermarsi",
-          "Il Bianco ha un pedone in più, quindi ogni attacco nero è per definizione prematuro"
-        ],
-        "4": [
-          "dxe5, vincendo un pedone e aprendo la colonna d",
-          "c4, guadagnando spazio e lasciando e5 per dopo",
-          "O-O, arroccando prima che il centro si apra"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "d4 prende il centro e avvia lo schieramento g3.",
-          "2": "g3 prepara Bg2 — l'alfiere che punirà le case scure indebolite del Nero.",
-          "4": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
-          "6": "Nf3 sviluppa e controlla e5, la casa che …f5 ha indebolito.",
-          "8": "O-O: re al sicuro prima che il centro si apra.",
-          "10": "c4 contesta il pedone d6 nero e costruisce spazio sul lato di donna.",
-          "12": "Nc3 sostiene d5 e prepara e4.",
-          "14": "b4! prende spazio sul lato di donna e prepara b5."
-        },
-        "6": {
-          "0": "d4 prende il centro e avvia lo schieramento g3.",
-          "2": "g3 prepara Bg2 — l'alfiere che punirà le case scure indebolite del Nero.",
-          "4": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
-          "6": "Nf3 sviluppa e controlla e5, la casa che …f5 ha indebolito.",
-          "8": "dxe5! vince un pedone e apre la colonna d mentre il re nero non ha arroccato."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "…f5 prende spazio ma indebolisce e5 ed e6.",
-          "3": "…Nf6 controlla e4 e sviluppa.",
-          "5": "…e6 costruisce lo Stonewall: pedoni in f5, e6 e d5.",
-          "7": "…Be7 sviluppa solidamente e mantiene …d6 e …e5 disponibili.",
-          "9": "…O-O: il Nero arrocca prima dello scontro centrale.",
-          "11": "…d6 sostiene …e5 e mantiene il centro flessibile.",
-          "13": "…Qe8 prepara …Qh5 e l'attacco sul lato di re."
-        },
-        "6": {
-          "1": "…f5 prende spazio ma indebolisce e5 ed e6.",
-          "3": "…Nf6 controlla e4 e sviluppa.",
-          "5": "…d6 sostiene …e5 ma lascia il centro flessibile.",
-          "7": "…e5 colpisce d4, ma il pedone è mal difeso."
-        }
+        "1": "b5! colpisce c6 e apre la colonna b. Il …Qh5 del Nero non ha seguito perché cavalli e alfieri non sono coordinati.",
+        "2": "dxe5! vince un pedone e apre la colonna d. Se …dxe5, Qxd8+ vince la donna; se il cavallo riprende, Bxb7 colpisce la torre."
       }
     }
   },

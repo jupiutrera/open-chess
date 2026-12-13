@@ -4,163 +4,74 @@
       "title": "Nimzo-indiana: inchioda e provoca",
       "intro": "Una mossa di alfiere inchioda un cavallo, lotta per e4 e tenta il bianco a danneggiare la struttura. Impara il patto: coppia di alfieri contro pedoni doppiati e case.",
       "steps": [
-        "Il nero resta flessibile. Cf6 controlla e4, mentre e6 apre l’alfiere e conserva …d5 e …Ab4. Non offre un grande centro di pedoni come bersaglio.",
-        "Ab4 è la mossa nimzo. L’alfiere inchioda il cavallo che sosterrebbe e4, così il nero controlla una casa centrale con un pezzo invece di occuparla con un pedone.",
-        "Perché l’inchiodatura in c3 è più di una minaccia superficiale?",
-        "Quando a3 pone la domanda, il nero spesso risponde Axc3+. Il bianco conserva due alfieri, ma bxc3 crea pedoni c doppiati e difficili da difendere.",
-        "Che cosa ha comprato esattamente il nero cedendo la coppia di alfieri?",
-        "Il bianco ha un centro enorme e due alfieri. Avvia il piano che circonda il vero bersaglio.",
-        "Questa è la guerra tra statico e dinamico. Il bianco vuole diagonali aperte e attacco al re; il nero vuole ogni pezzo contro c4 tenendo chiusi gli alfieri.",
-        "Contro Dc2 il bianco può riprendere di donna ed evitare i pedoni doppiati. Il nero passa allora al controllo con i pezzi: …b6, …Ab7, …d6, …Cbd7 e spesso …Ce4.",
-        "Ricostruisci il ramo Sämisch dalla prima mossa fino all’arrivo dell’alfiere in a6.",
-        "L’alfiere mira a c4. Aggiungi il cavallo che si unisce all’assedio."
+        "Resta flessibile: Cf6 lotta per e4, e6 tiene …d5 e …Ab4 disponibili.",
+        "Circonda il vero bersaglio: …Aa6.",
+        "Unisciti all’assedio di c4.",
+        "…Aa6 e …Cc6 completano l’assedio di c4."
       ],
       "why": {
-        "2": "Il cavallo inchiodato non può rafforzare e4 liberamente né riprendere senza conseguenze. Il nero lotta per l’influenza centrale prima di impegnare i pedoni centrali.",
-        "4": "La coppia di alfieri è potenziale dinamico; i pedoni doppiati sono debolezze statiche durature. Se il nero contiene la posizione, i cavalli possono superare gli alfieri.",
-        "5": "c4 è il pedone da abbattere. Aa6 lo colpisce subito, mentre …Cc6-a5, …Tc8 e talvolta …c5 aggiungono pressione fino al crollo della struttura.",
-        "9": "Cc6 va verso a5 senza cedere influenza centrale. Alfiere, cavallo e poi colonna c convergono sui pedoni raddoppiati."
+        "1": "c4 è il pedone da abbattere. Aa6 lo colpisce subito, mentre …Cc6-a5, …Tc8 e talvolta …c5 aggiungono pressione fino al crollo della struttura.",
+        "2": "Cc6 va verso a5 senza cedere influenza centrale. Alfiere, cavallo e poi colonna c convergono sui pedoni raddoppiati."
       },
-      "options": {
-        "2": [
-          "Prepara …Ce4 per vincere il cavallo inchiodato",
-          "Riduce il controllo bianco di e4",
-          "Costringe il Bianco a spendere subito un tempo per a3"
-        ],
-        "4": [
-          "Un vantaggio di sviluppo e un rapido attacco sull’ala di re",
-          "Bersagli statici e case favorevoli ai cavalli",
-          "Un finale con un pedone in più dopo il cambio delle donne"
-        ]
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
-          "2": "Il Bianco conquista spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …e6, aprendo l'alfiere restando flessibile.",
-          "4": "Il Bianco sviluppa e prepara e4, ma il cavallo diventa bersaglio di inchiodatura. Rispondi …Bb4 e combatti e4 senza pedone.",
-          "6": "Il Bianco costringe l'alfiere a dichiararsi e conquista la coppia degli alfieri, ma ti offre bersagli nei pedoni doppiati. Rispondi …Bxc3+.",
-          "8": "Il Bianco accetta i pedoni doppiati in c per la coppia degli alfieri e il controllo centrale, ma crea bersagli fissi. Arrocchi prima di attaccare c4.",
-          "10": "Il Bianco rinforza e4 e scaccia i pezzi da g4, ma indebolisce il re e le case scure. Rispondi …Ne8, rimanovreando verso d6.",
-          "12": "Il Bianco finalmente costruisce il grande centro, ma poggia su pedoni doppiati fragili. Rispondi …b6 e punti c4 con …Ba6.",
-          "14": "Il Bianco sviluppa aggressivamente verso l'ala di re, ma non può riparare c4. Rispondi …Ba6 e attacchi il pedone debole."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "nimzo-2": {
       "title": "Piani di mediogioco nimzo",
       "intro": "L’apertura diventa un problema di mediogioco: a volte assedi c4, a volte chiudi fuori gli alfieri, a volte occupi e4. Scegli il piano in base alla struttura.",
       "steps": [
-        "Questa è la “struttura dorata”: alfiere b7, pedoni d6/e6, cavalli d7/f6. È flessibile, ma la casa dei sogni è e4, davanti al centro bianco.",
-        "La struttura dorata è completa. Occupare la casa per cui tutto il tuo sistema ha lottato.",
-        "Ora …f5 sostiene il cavallo e avvia il gioco sul lato di re. La risposta bianca più pulita è di solito Cd2 e f3, per dimostrare che il fiero cavallo è solo un bersaglio.",
-        "Perché il nero spende una mossa di pedone in …f5 dietro il cavallo?",
-        "Il bianco ha preso il tuo pedone c e lo conserva per un momento. Usa il pezzo che lo recupera con la massima attività.",
-        "Quando i pedoni sono doppiati, …c5 è un piede di porco. Attacca c4 lateralmente e, dopo i cambi, la colonna c diventa un’autostrada verso la struttura danneggiata del bianco.",
-        "Nella struttura Hübner il nero ha appena giocato …e5. Perché chiudere volontariamente il centro?",
-        "Ricorda il ramo Dc2 dalla prima mossa fino alla struttura dorata completa.",
-        "Il tuo cavallo è arrivato in e4. Fissa l’avamposto prima che il Bianco lo cacci."
+        "Setup dorato: Ab7, d6/e6, Cd7/Cf6 — casa dei sogni e4.",
+        "Occupa e4: …Ce4!",
+        "Riprendi c4 con attività.",
+        "Incolla l’avamposto: …f5.",
+        "Avamposto incollato: …f5 sostiene il cavallo."
       ],
       "why": {
         "1": "Ce4 centralizza con tempo perché il cavallo attacca anche la donna bianca in c3. Se il bianco non può espellerlo, …f5 lo fisserà stabilmente.",
-        "3": "Un cavallo è forte solo se non può essere cacciato. …f5 dà all’avamposto e4 il sostegno di un pedone, quindi il bianco deve spendere tempo e concessioni per eliminarlo.",
-        "4": "Ca6 recupera in c5 sviluppando. Il cavallo arriva a un avamposto centrale, invece di far perdere tempo all’alfiere che riprende e diventa bersaglio.",
-        "6": "Il compenso bianco è l’attività dinamica degli alfieri. Chiudere il centro lascia quegli alfieri dietro muri, mentre i cavalli neri guadagnano case stabili e i pedoni doppiati restano bersagli.",
-        "8": "f5 dà al cavallo il sostegno di un pedone. Il Bianco dovrà spendere tempo e concessioni per rimuoverlo."
+        "2": "Ca6 recupera in c5 sviluppando. Il cavallo arriva a un avamposto centrale, invece di far perdere tempo all’alfiere che riprende e diventa bersaglio.",
+        "3": "f5 dà al cavallo il sostegno di un pedone. Il Bianco dovrà spendere tempo e concessioni per rimuoverlo."
       },
-      "options": {
-        "3": [
-          "Per mantenere vivo l’avamposto e4",
-          "Per aprire subito la colonna h",
-          "Per impedire l’arrocco per sempre"
-        ],
-        "6": [
-          "Le posizioni chiuse smorzano la coppia di alfieri bianca",
-          "Prepara un assalto immediato sull’ala di re con …f5",
-          "Vince subito il pedone d4 con …exd4"
-        ]
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
-          "2": "Il Bianco conquista spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …e6, aprendo l'alfiere restando flessibile.",
-          "4": "Il Bianco sviluppa e prepara e4, ma il cavallo diventa bersaglio di inchiodatura. Rispondi …Bb4 e combatti e4 senza pedone.",
-          "6": "Il Bianco protegge c3 e prepara e4, ma sviluppa la donna troppo presto. Rispondi …b6 e sistemi subito il tuo alfiere.",
-          "8": "Il Bianco sviluppa e controlla e5, ma ritarda la sfida alla tua inchiodatura. Rispondi …Bb7 e aumenti il controllo di e4.",
-          "10": "Il Bianco costringe l'alfiere a dichiararsi e conquista la coppia degli alfieri, ma ti offre bersagli nei pedoni doppiati. Rispondi …Bxc3+.",
-          "12": "Il Bianco riprende senza rovinare i pedoni, ma piazza la donna dove i tempi possono cacciarla. Arrocchi prima di sfruttarlo.",
-          "14": "Il Bianco consolida d4 e apre l'alfiere, ma non crea alcuna minaccia centrale. Rispondi …d6 e tieni pronti …e5 e …c5.",
-          "16": "Il bianco sviluppa modestamente e mantiene intatta la coppia degli alfieri, ma non offre alcuna minaccia immediata. Rispondi …Nbd7 e completi lo sviluppo.",
-          "18": "Il bianco finalmente arrocca e mantiene la coppia degli alfieri, ma ha ceduto tempo e controllo del centro. Incontri la mossa con pressione …e5 o …c5."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "nimzo-3": {
       "title": "Trappole e tattiche nimzo",
       "intro": "La nimzo genera tattiche concrete: inchiodature, pedoni c sovraccarichi, invasioni di cavallo e tempi contro la donna. Impara gli schemi prima dell’avversario.",
       "steps": [
-        "I pedoni doppiati non sono solo debolezze di finale. Creano geometria tattica: alfiere in a6, cavallo via a5, torre in c8, tutti convergono su c4.",
-        "Prima di prendere un pedone debole, quale domanda tattica devi sempre porre?",
-        "Il bianco prende tutto il centro con e4, ignorando l’inchiodatura. Mostra perché conta il controllo con i pezzi.",
-        "Il pedone c4 è bloccato dalla pressione di alfiere e cavallo. Incassa.",
-        "La donna bianca si è spostata, lasciando pezzi scoperti dietro di sé. Trova il salto di cavallo che apre la posizione con una forchetta.",
-        "L’alfiere bianco è stato cacciato su una casa passiva e il cavallo in c3 è inchiodato. Avvia la sequenza forzata.",
-        "Ricorda il ramo di inchiodatura e caccia: …b6, …Ab7, poi …h6 e …g5.",
-        "Donna e torre bianche sono esposte mentre il tuo cavallo aspetta in a5. Trova la forchetta."
+        "I pedoni doppiati convergono: Aa6, Ca5, Tc8 puntano a c4.",
+        "Ignorare l’inchiodo? …Cxe4 mostra perché no.",
+        "Incassa su c4.",
+        "Trova la forchetta di cavallo.",
+        "Avvia la sequenza forzante …Cxc3.",
+        "Trova la forchetta: …Cb3.",
+        "Forchetta piantata: donna e torre pendono."
       ],
       "why": {
-        "1": "Un pedone “debole” non è gratis solo perché è attaccato. Conta attaccanti e difensori, poi controlla i pezzi in presa e i colpi tattici creati dopo ogni ripresa.",
-        "2": "Cxe4 vince il pedone centrale perché il cavallo in c3 è inchiodato e il bianco non ha difeso abbastanza e4. Controllare una casa con i pezzi può essere reale quanto occuparla.",
-        "3": "Axc4 elimina la pietra angolare del centro bianco. La pressione creata da …Aa6, …Ca5 e …c5 non era decorativa: diventa materiale quando i difensori finiscono.",
-        "4": "Cb3 attacca allo stesso tempo donna e torre a1. Il cavallo che sembrava bloccato in fascia diventa una macchina da forchette perché il campo bianco è pieno di pezzi scoperti.",
-        "5": "Ce4 attacca il cavallo inchiodato e centralizza. Dopo che Axc3+ doppia i pedoni, Cxg3 raccoglie l’alfiere isolato: la sequenza usa inchiodature, tempi e pezzi scoperti.",
-        "7": "Cb3 attacca donna e torre insieme. La pressione sul lato di donna danneggiato si trasforma in materiale."
+        "1": "Cxe4 vince il pedone — Cc3 è inchiodato ed e4 è sottodifesa. Controllare una casa con i pezzi vale quanto occuparla.",
+        "2": "Axc4 elimina la pietra angolare del centro bianco. La pressione creata da …Aa6, …Ca5 e …c5 non era decorativa: diventa materiale quando i difensori finiscono.",
+        "3": "Cb3 attacca allo stesso tempo donna e torre a1. Il cavallo che sembrava bloccato in fascia diventa una macchina da forchette perché il campo bianco è pieno di pezzi scoperti.",
+        "4": "Ce4 attacca il cavallo inchiodato e centralizza. Dopo che Axc3+ doppia i pedoni, Cxg3 raccoglie l’alfiere isolato: la sequenza usa inchiodature, tempi e pezzi scoperti.",
+        "5": "Cb3 attacca donna e torre insieme. La pressione sul lato di donna danneggiato si trasforma in materiale."
       },
-      "options": {
-        "1": [
-          "Chi riprende, e cosa resta in presa dopo?",
-          "Il pedone è su una casa già controllata dal mio alfiere?",
-          "È un pedone passato che conterà nel finale?"
-        ]
-      },
-      "theirNotes": {
-        "6": {
-          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
-          "2": "Il Bianco conquista spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …e6, aprendo l'alfiere restando flessibile.",
-          "4": "Il Bianco sviluppa e prepara e4, ma il cavallo diventa bersaglio di inchiodatura. Rispondi …Bb4 e combatti e4 senza pedone.",
-          "6": "Il Bianco protegge c3 e prepara e4, ma sviluppa la donna troppo presto. Rispondi …b6 e sistemi subito il tuo alfiere.",
-          "8": "Il Bianco sviluppa e controlla e5, ma ritarda la sfida alla tua inchiodatura. Rispondi …Bb7 e aumenti il controllo di e4.",
-          "10": "Il bianco inchioda il tuo cavallo e attacca la sua difesa di e4, ma espone l'alfiere a una caccia dei pedoni. Rispondi …h6 e gli poni la domanda.",
-          "12": "Il bianco mantiene l'inchiodatura e la pressione, ma l'alfiere ha poco spazio di ritirata. Rispondi …g5 e lo costringi indietro.",
-          "14": "Il bianco conserva l'alfiere e osserva il tuo lato di re indebolito, ma i tuoi pedoni hanno guadagnato spazio. Rispondi sviluppando, senza inseguire oltre."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "nimzo-setup": {
       "title": "Costruisci la Nimzo dalla prima mossa",
       "intro": "La Nimzo è un’abilità di ordine delle mosse: aspetta il cavallo, inchiodalo e scegli il piano consentito dalla quarta mossa bianca. Gioca tu stesso ogni ramo.",
       "steps": [
-        "Ecco una posizione Nimzo sana: l’inchiodatura è diventata pressione centrale, il Nero ha arroccato, e sia c4 sia d4 sono sotto attacco. Ora costruisci tu l’ordine delle mosse.",
+        "Nimzo sano: il inchiodo diventa pressione centrale, re arroccato, c4 e d4 sotto esame.",
         "Gioca la linea principale Rubinstein con le tue mani, dalla prima mossa.",
         "Ricostruisci il ramo Rubinstein a memoria.",
-        "Perché aspettare Cc3 prima di giocare …Ab4?",
         "Il Bianco protegge c3 con Dc2. Segui le frecce verso la struttura con b6.",
         "Ricorda il ramo classico con Dc2 dalla prima mossa.",
         "Il Bianco scaccia l’alfiere con a3. Ricorda come venderlo e attaccare c4.",
         "Il Bianco prepara e4 con f3. Ricorda la risposta centrale …d5.",
         "Il Bianco sceglie 4.Cf3 dopo Cc3. Ricorda …c5 e la struttura Hübner.",
         "Il Bianco evita del tutto Cc3. Ricorda il passaggio alla Donna Indiana con …b6.",
-        "Ora l’ordine è tuo: inchioda solo se c3 è occupato; colpisci il centro contro e3 e f3; fianchetta contro Dc2; vendi l’alfiere contro a3; passa a …b6 se il Bianco evita la Nimzo."
+        "Ordine tuo: inchioda Cc3, colpisci e3/f3, fianchetta contro Dc2, …b6 senza Cc3."
       ],
-      "why": {
-        "3": "La Nimzo non è semplicemente “alfiere in b4”. È un’inchiodatura contro Cc3 che riduce il controllo bianco di e4. Senza quel cavallo, scegli un’altra struttura."
-      },
-      "options": {
-        "3": [
-          "La mossa d’alfiere crea un’inchiodatura solo quando il cavallo è in c3",
-          "Senza Cc3, …Ab4+ si risponde con Ad2 e perde un tempo",
-          "Il Nero vuole tenere aperta l’opzione …d5 ancora per una mossa"
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "1": "Nf6 controlla e4 prima di fissare un pedone centrale.",
@@ -182,6 +93,16 @@
           "13": "Prendi c4: il Bianco deve spendere un tempo con l’alfiere.",
           "15": "Il cavallo si sviluppa senza bloccare la diagonale."
         },
+        "3": {
+          "1": "Nf6 controlla e4 prima di fissare un pedone centrale.",
+          "3": "e6 apre l’alfiere mantenendo flessibili le scelte centrali.",
+          "5": "Inchioda il cavallo che sostiene e4: è l’arma della Nimzo.",
+          "7": "Contro Dc2, …b6 prepara l’alfiere verso b7 ed e4.",
+          "9": "Da b7 l’alfiere diventa la tua arma centrale.",
+          "11": "Vendi l’alfiere: la ripresa di donna costa coordinazione.",
+          "13": "Arrocca prima di fissare il centro.",
+          "15": "d6 tiene il centro chiuso e prepara …Cbd7 seguito da …Ce4."
+        },
         "4": {
           "1": "Nf6 controlla e4 prima di fissare un pedone centrale.",
           "3": "e6 apre l’alfiere mantenendo flessibili le scelte centrali.",
@@ -196,23 +117,13 @@
           "1": "Nf6 controlla e4 prima di fissare un pedone centrale.",
           "3": "e6 apre l’alfiere mantenendo flessibili le scelte centrali.",
           "5": "Inchioda il cavallo che sostiene e4: è l’arma della Nimzo.",
-          "7": "Contro Dc2, …b6 prepara l’alfiere verso b7 ed e4.",
-          "9": "Da b7 l’alfiere diventa la tua arma centrale.",
-          "11": "Vendi l’alfiere: la ripresa di donna costa coordinazione.",
-          "13": "Arrocca prima di fissare il centro.",
-          "15": "d6 tiene il centro chiuso e prepara …Cbd7 seguito da …Ce4."
-        },
-        "6": {
-          "1": "Nf6 controlla e4 prima di fissare un pedone centrale.",
-          "3": "e6 apre l’alfiere mantenendo flessibili le scelte centrali.",
-          "5": "Inchioda il cavallo che sostiene e4: è l’arma della Nimzo.",
           "7": "Quando a3 chiede, cambia: il Bianco eredita pedoni c raddoppiati.",
           "9": "Arrocca prima di aprire le linee.",
           "11": "Il cavallo esce dalle inchiodature e mira al lato di donna danneggiato.",
           "13": "b6 porta l’alfiere verso a6, la strada diretta per c4.",
           "15": "Mira subito a c4: il pedone raddoppiato diventa un bersaglio permanente."
         },
-        "7": {
+        "6": {
           "1": "Nf6 controlla e4 prima di fissare un pedone centrale.",
           "3": "e6 apre l’alfiere mantenendo flessibili le scelte centrali.",
           "5": "Inchioda il cavallo che sostiene e4: è l’arma della Nimzo.",
@@ -220,7 +131,7 @@
           "9": "Vendi l’alfiere in cambio di pedoni danneggiati.",
           "11": "c5 fa leva sui pedoni c raddoppiati."
         },
-        "8": {
+        "7": {
           "1": "Nf6 controlla e4 prima di fissare un pedone centrale.",
           "3": "e6 apre l’alfiere mantenendo flessibili le scelte centrali.",
           "5": "L’inchiodatura lotta ancora per e4; ora Cf3 rinforza il centro prima del tuo colpo.",
@@ -229,7 +140,7 @@
           "11": "Cedi l’alfiere solo per danni strutturali e case stabili per i cavalli.",
           "13": "d6 chiude il centro: questo è il piano Hübner."
         },
-        "9": {
+        "8": {
           "1": "Nf6 controlla e4 prima di fissare un pedone centrale.",
           "3": "e6 apre l’alfiere mantenendo flessibili le scelte centrali.",
           "5": "Senza cavallo in c3 non c’è inchiodatura Nimzo: passa a …b6.",
@@ -259,6 +170,16 @@
           "12": "Il Bianco arrocca prima di risolvere il centro, ma lascia c4 e d4 in tensione. Rispondi …dxc4 e costringi l'alfiere a muoversi di nuovo.",
           "14": "Il Bianco riprende e sviluppa l'alfiere, ma perde tempo con lo stesso pezzo. Rispondi …Nbd7 e continua senza problemi."
         },
+        "3": {
+          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
+          "2": "Il Bianco conquista spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …e6, aprendo l'alfiere restando flessibile.",
+          "4": "Il Bianco sviluppa e prepara e4, ma il cavallo diventa bersaglio di inchiodatura. Rispondi …Bb4 e combatti e4 senza pedone.",
+          "6": "Il Bianco protegge c3 e prepara e4, ma sviluppa la donna troppo presto. Rispondi …b6 e sistemi subito il tuo alfiere.",
+          "8": "Il Bianco sviluppa e controlla e5, ma ritarda la sfida alla tua inchiodatura. Rispondi …Bb7 e aumenti il controllo di e4.",
+          "10": "Il Bianco costringe l'alfiere a dichiararsi e conquista la coppia degli alfieri, ma ti offre bersagli nei pedoni doppiati. Rispondi …Bxc3+.",
+          "12": "Il Bianco riprende senza rovinare i pedoni, ma piazza la donna dove i tempi possono cacciarla. Arrocchi prima di sfruttarlo.",
+          "14": "Il Bianco consolida d4 e apre l'alfiere, ma non crea alcuna minaccia centrale. Rispondi …d6 e tieni pronti …e5 e …c5."
+        },
         "4": {
           "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
           "2": "Il Bianco conquista spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …e6, aprendo l'alfiere restando flessibile.",
@@ -273,23 +194,13 @@
           "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
           "2": "Il Bianco conquista spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …e6, aprendo l'alfiere restando flessibile.",
           "4": "Il Bianco sviluppa e prepara e4, ma il cavallo diventa bersaglio di inchiodatura. Rispondi …Bb4 e combatti e4 senza pedone.",
-          "6": "Il Bianco protegge c3 e prepara e4, ma sviluppa la donna troppo presto. Rispondi …b6 e sistemi subito il tuo alfiere.",
-          "8": "Il Bianco sviluppa e controlla e5, ma ritarda la sfida alla tua inchiodatura. Rispondi …Bb7 e aumenti il controllo di e4.",
-          "10": "Il Bianco costringe l'alfiere a dichiararsi e conquista la coppia degli alfieri, ma ti offre bersagli nei pedoni doppiati. Rispondi …Bxc3+.",
-          "12": "Il Bianco riprende senza rovinare i pedoni, ma piazza la donna dove i tempi possono cacciarla. Arrocchi prima di sfruttarlo.",
-          "14": "Il Bianco consolida d4 e apre l'alfiere, ma non crea alcuna minaccia centrale. Rispondi …d6 e tieni pronti …e5 e …c5."
-        },
-        "6": {
-          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
-          "2": "Il Bianco conquista spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …e6, aprendo l'alfiere restando flessibile.",
-          "4": "Il Bianco sviluppa e prepara e4, ma il cavallo diventa bersaglio di inchiodatura. Rispondi …Bb4 e combatti e4 senza pedone.",
           "6": "Il Bianco costringe l'alfiere a dichiararsi e conquista la coppia degli alfieri, ma ti offre bersagli nei pedoni doppiati. Rispondi …Bxc3+.",
           "8": "Il Bianco accetta i pedoni doppiati in c per la coppia degli alfieri e il controllo centrale, ma crea bersagli fissi. Arrocchi prima di attaccare c4.",
           "10": "Il Bianco rinforza e4 e scaccia i pezzi da g4, ma indebolisce il re e le case scure. Rispondi …Ne8, rimanovreando verso d6.",
           "12": "Il Bianco finalmente costruisce il grande centro, ma poggia su pedoni doppiati fragili. Rispondi …b6 e punti c4 con …Ba6.",
           "14": "Il Bianco sviluppa aggressivamente verso l'ala di re, ma non può riparare c4. Rispondi …Ba6 e attacchi il pedone debole."
         },
-        "7": {
+        "6": {
           "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
           "2": "Il Bianco conquista spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …e6, aprendo l'alfiere restando flessibile.",
           "4": "Il Bianco sviluppa e prepara e4, ma il cavallo diventa bersaglio di inchiodatura. Rispondi …Bb4 e combatti e4 senza pedone.",
@@ -297,7 +208,7 @@
           "8": "Il Bianco costringe l'alfiere a dichiararsi e conquista la coppia degli alfieri, ma ti offre bersagli nei pedoni doppiati. Rispondi …Bxc3+.",
           "10": "Il Bianco accetta i pedoni doppiati in c e mantiene la coppia degli alfieri, ma c4 diventa un bersaglio permanente. Rispondi subito …c5."
         },
-        "8": {
+        "7": {
           "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
           "2": "Il Bianco conquista spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …e6, aprendo l'alfiere restando flessibile.",
           "4": "Il Bianco sviluppa e prepara e4, ma il cavallo diventa bersaglio di inchiodatura. Rispondi …Bb4 e combatti e4 senza pedone.",
@@ -306,7 +217,7 @@
           "10": "Il Bianco sviluppa verso e4, ma regala al tuo alfiere un cambio utile. Rispondi …Bxc3+ e doppi i pedoni.",
           "12": "Il Bianco mantiene la coppia degli alfieri e un ampio centro, ma accetta bersagli fissi sui pedoni c. Rispondi …d6 e costruisci un solido blocco."
         },
-        "9": {
+        "8": {
           "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
           "2": "Il Bianco conquista spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …e6, aprendo l'alfiere restando flessibile.",
           "4": "Il Bianco evita del tutto l'inchiodatura e sviluppa in modo flessibile, ma rinuncia al centro più aggressivo. Passi a …b6 e controlli e4.",

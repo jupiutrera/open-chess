@@ -4,26 +4,15 @@
       "title": "Zmierz się z Pircem od pierwszego ruchu",
       "intro": "Pirc pozwala ci zbudować wielkie centrum, a potem je atakuje. Twoja odpowiedź to Pirc z fianchetto: g3, Bg2, Nge2, h3 i Be3 — elastyczna klampa, która utrzymuje centrum silne, a długą przekątną twoją.",
       "steps": [
-        "To jest klampa fianchetto: goniec na g2 przeczesuje długą przekątną, h3 zatrzymało …Bg4, a Be3 przygotowuje d5. Przełamanie …e5 czarnych zostało przyjęte, a centrum wciąż jest twoje.",
-        "Zagraj główną linię fianchetto. Śledź strzałki i czytaj, dlaczego gra się każdy ruch.",
+        "To jest klampa fianchetto, goniec na g2 przeczesuje długą przekątną, h3 zatrzymało …Bg4.",
+        "Zagraj główną linię fianchetto.",
         "Teraz z pamięci. Ta sama klampa, bez strzałek.",
-        "Dlaczego białe rozwijają skoczka na e2 zamiast na f3?",
-        "Czarne grają …c6 i …b5. Śledź strzałki: roszuj, potem przygotuj centralną odpowiedź.",
+        "Czarne grają …c6 i …b5.",
         "Linia …c6/…b5 z pamięci.",
         "Czarne wiążą przez …Bg4. Z pamięci: h3, Qxe2.",
-        "Czarne utrzymują piona c wolnego przez …Nbd7. Z pamięci: h3 i centralna klampa.",
-        "Cztery ustawienia czarnych, jedna metoda białych: g3, Bg2, Nge2, h3 i Be3. Pirc z fianchetto to nie atak matujący — to klampa, która sprawia, że przełamania …e5 i …b5 czarnych kosztują więcej, niż zyskują."
+        "Czarne utrzymują piona c wolnego przez …Nbd7.",
+        "Cztery ustawienia czarnych, jedna metoda białych: g3, Bg2, Nge2, h3 i Be3."
       ],
-      "why": {
-        "3": "Na f3 skoczek jest celem dla sztuczek …Bg4 i …e4. Na e2 wspiera d4 i c3, zostawia f3 wolne dla piona i może później przekierować się na f4 lub d5. Przeciw Pircowi elastyczność bije konwencję."
-      },
-      "options": {
-        "3": [
-          "Utrzymuje f3 wolne dla piona i unika wiązań …Bg4",
-          "Zmierza na c3, a potem b5, zdobywając piona d6 w dwa ruchy",
-          "Przygotowuje długą roszadę, szybciej oczyszczając pierwszą linię"
-        ]
-      },
       "notes": {
         "1": {
           "0": "e4 zajmuje centrum i rozpoczyna Pirca z fianchetto.",
@@ -49,6 +38,15 @@
           "16": "Be3 zajmuje długą przekątną i przygotowuje klampę d4–d5.",
           "18": "Nxd4 odbija skoczkiem i utrzymuje centrum mobilne."
         },
+        "3": {
+          "0": "e4 zajmuje centrum i rozpoczyna Pirca z fianchetto.",
+          "2": "d4 buduje wielkie centrum, które czarne chcą atakować.",
+          "4": "Nc3 wspiera e4 i kontroluje d5.",
+          "6": "g3 przygotowuje Bg2 — gońca, który będzie władał długą przekątną.",
+          "8": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
+          "10": "Nge2 rozwija się bez blokowania piona c ani gońca.",
+          "12": "O-O: król bezpieczny, zanim centrum się otworzy."
+        },
         "4": {
           "0": "e4 zajmuje centrum i rozpoczyna Pirca z fianchetto.",
           "2": "d4 buduje wielkie centrum, które czarne chcą atakować.",
@@ -65,19 +63,10 @@
           "6": "g3 przygotowuje Bg2 — gońca, który będzie władał długą przekątną.",
           "8": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
           "10": "Nge2 rozwija się bez blokowania piona c ani gońca.",
-          "12": "O-O: król bezpieczny, zanim centrum się otworzy."
-        },
-        "6": {
-          "0": "e4 zajmuje centrum i rozpoczyna Pirca z fianchetto.",
-          "2": "d4 buduje wielkie centrum, które czarne chcą atakować.",
-          "4": "Nc3 wspiera e4 i kontroluje d5.",
-          "6": "g3 przygotowuje Bg2 — gońca, który będzie władał długą przekątną.",
-          "8": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
-          "10": "Nge2 rozwija się bez blokowania piona c ani gońca.",
           "12": "h3 każe gońcowi się zdeklarować, zanim zwiąże skoczka.",
           "14": "Qxe2 odbija hetmanem i utrzymuje centrum nienaruszone."
         },
-        "7": {
+        "6": {
           "0": "e4 zajmuje centrum i rozpoczyna Pirca z fianchetto.",
           "2": "d4 buduje wielkie centrum, które czarne chcą atakować.",
           "4": "Nc3 wspiera e4 i kontroluje d5.",
@@ -111,6 +100,15 @@
           "15": "…Re8 wspiera …e5 i przygotowuje …Bf8.",
           "17": "…exd4 otwiera linię e i rzuca wyzwanie centrum."
         },
+        "3": {
+          "1": "…d6 utrzymuje pierwszy ruch elastyczny.",
+          "3": "…Nf6 kontroluje e4 i rozwija się.",
+          "5": "…g6 przygotowuje fianchetto.",
+          "7": "…Bg7 stawia gońca na długiej przekątnej.",
+          "9": "…O-O: czarne roszują przed centralnym uderzeniem.",
+          "11": "…c6 przygotowuje …b5 i …Qc7.",
+          "13": "…b5 zdobywa przestrzeń skrzydła hetmańskiego i przygotowuje …b4."
+        },
         "4": {
           "1": "…d6 utrzymuje pierwszy ruch elastyczny.",
           "3": "…Nf6 kontroluje e4 i rozwija się.",
@@ -126,19 +124,10 @@
           "5": "…g6 przygotowuje fianchetto.",
           "7": "…Bg7 stawia gońca na długiej przekątnej.",
           "9": "…O-O: czarne roszują przed centralnym uderzeniem.",
-          "11": "…c6 przygotowuje …b5 i …Qc7.",
-          "13": "…b5 zdobywa przestrzeń skrzydła hetmańskiego i przygotowuje …b4."
-        },
-        "6": {
-          "1": "…d6 utrzymuje pierwszy ruch elastyczny.",
-          "3": "…Nf6 kontroluje e4 i rozwija się.",
-          "5": "…g6 przygotowuje fianchetto.",
-          "7": "…Bg7 stawia gońca na długiej przekątnej.",
-          "9": "…O-O: czarne roszują przed centralnym uderzeniem.",
           "11": "…Bg4 wiąże skoczka f3 i zerka na d4.",
           "13": "…Bxe2 wymienia gońca za skoczka."
         },
-        "7": {
+        "6": {
           "1": "…d6 utrzymuje pierwszy ruch elastyczny.",
           "3": "…Nf6 kontroluje e4 i rozwija się.",
           "5": "…g6 przygotowuje fianchetto.",
@@ -153,130 +142,28 @@
       "title": "Pirc: centralna klampa i długa przekątna",
       "intro": "Gracz Pirca chce, byś rozciągnął centrum zbyt szeroko, by dało się je atakować. Twoje plany są odwrotne: utrzymaj centrum solidne, zaciśnij przez d5 i używaj długiej przekątnej oraz skrzydła hetmańskiego.",
       "steps": [
-        "Przełamanie …e5 czarnych zostało przyjęte, a centrum wciąż jest twoje. Następny krok to d5: odbiera c5 i e5 skoczkom i zamienia twoją przestrzeń w trwały ucisk.",
-        "Dlaczego d5 to właściwy plan tutaj?",
-        "Czarne właśnie zagrały …Re8. Znajdź ruch, który zaciska centrum na dobre.",
-        "Czarne zagrały …c6 i …b5. Jakie jest zagrożenie?",
-        "Odbuduj główną linię fianchetto od pierwszego ruchu, kończąc na ustawieniu Be3–Nxd4.",
-        "Czarne właśnie zagrały …b5. Znajdź ruch, który otwiera centrum, zanim nadejdzie …b4."
+        "Przełamanie …e5 czarnych zostało przyjęte, a centrum wciąż jest twoje.",
+        "Znajdź ruch, który zaciska centrum na dobre.",
+        "Znajdź ruch, który otwiera centrum, zanim nadejdzie …b4.",
+        "e5! uderza w skoczka f6 i otwiera centrum, gdy król czarnych jest zaangażowany na skrzydle."
       ],
       "why": {
-        "1": "d5 to klampa. Skoczki na c6 i f6 chcą c5 i e5; d5 zabiera oba. Centrum się zamyka, przełamanie …e5 czarnych znika, a twój goniec na g2 ma wolną rękę na długiej przekątnej.",
-        "2": "d5! odbiera c5 i e5 obu skoczkom i unieruchamia centrum. Przełamanie …e5 czarnych znika, a goniec na g2 patrzy teraz prosto na skrzydło hetmańskie czarnych. To najmniej lubiana pozycja gracza Pirca.",
-        "3": "Plan …b5–…b4 to kontrgra skrzydłowa gracza Pirca: uderza w skoczka broniącego e4. Odpowiedzią nie jest czekanie — e5! otwiera centrum, zanim nadejdzie …b4, i zamienia atak skrzydłowy w cel.",
-        "5": "e5! uderza w skoczka f6 i otwiera centrum, gdy król czarnych jest zaangażowany na skrzydle królewskim. Jeśli …b4, exf6 zdobywa figurę; jeśli skoczek się cofnie, d5 pada, a twoje centrum toczy się naprzód."
-      },
-      "options": {
-        "1": [
-          "Zamyka centrum i odbiera c5 oraz e5 skoczkom czarnych",
-          "Zdobywa piona e5, bo czarne nie mogą go już bronić przez ...d6",
-          "Przygotowuje długą roszadę, zyskując przestrzeń przed królem"
-        ],
-        "3": [
-          "…b4 przepędzi skoczka c3 i uderzy w e4",
-          "Czarne grożą matem po długiej przekątnej",
-          "Białe zaraz stracą gońca g2 po ...Gh3"
-        ]
-      },
-      "notes": {
-        "4": {
-          "0": "e4 zajmuje centrum i rozpoczyna Pirca z fianchetto.",
-          "2": "d4 buduje wielkie centrum, które czarne chcą atakować.",
-          "4": "Nc3 wspiera e4 i kontroluje d5.",
-          "6": "g3 przygotowuje Bg2 — gońca, który będzie władał długą przekątną.",
-          "8": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
-          "10": "Nge2 rozwija się bez blokowania piona c ani gońca.",
-          "12": "O-O: król bezpieczny, zanim centrum się otworzy.",
-          "14": "h3 zatrzymuje …Bg4 i przygotowuje Be3.",
-          "16": "Be3 zajmuje długą przekątną i przygotowuje klampę d4–d5.",
-          "18": "Nxd4 odbija skoczkiem i utrzymuje centrum mobilne."
-        }
-      },
-      "theirNotes": {
-        "4": {
-          "1": "…d6 utrzymuje pierwszy ruch elastyczny.",
-          "3": "…Nf6 kontroluje e4 i rozwija się.",
-          "5": "…g6 przygotowuje fianchetto.",
-          "7": "…Bg7 stawia gońca na długiej przekątnej.",
-          "9": "…O-O: czarne roszują przed centralnym uderzeniem.",
-          "11": "…e5 to kontratak Pirca.",
-          "13": "…Nc6 zwiększa presję na d4.",
-          "15": "…Re8 wspiera …e5 i przygotowuje …Bf8.",
-          "17": "…exd4 otwiera linię e i rzuca wyzwanie centrum."
-        }
+        "1": "d5! odbiera c5 i e5 obu skoczkom i unieruchamia centrum. Przełamanie …e5 czarnych znika, a goniec na g2 patrzy teraz prosto na skrzydło hetmańskie czarnych.",
+        "2": "e5! uderza w skoczka f6 i otwiera centrum, gdy król czarnych jest zaangażowany na skrzydle królewskim."
       }
     },
     "beat-pirc-2": {
       "title": "Pułapki Pirca: pchnięcie b5 i wiązanie Bg4",
       "intro": "Dwoma ulubionymi przynętami gracza Pirca są …b5–…b4 i …Bg4. Obie wyglądają aktywnie i obie zostawiają centrum bez obrony. Poznaj odpowiedź e5 i replikę h3.",
       "steps": [
-        "…b5 czarnych to atak skrzydłowy z ukrytym kosztem: zabiera obrońcę z centrum. e5 uderza w f6, otwiera pozycję i zamienia pchnięcie skrzydłowe w słabość.",
-        "Zagraj ponownie linię …c6/…b5, uważając na moment, gdy …b4 staje się groźbą.",
-        "Jaki jest znak ostrzegawczy, że …b5 czarnych jest przedwczesne?",
+        "…b5 czarnych to atak skrzydłowy z ukrytym kosztem: zabiera obrońcę z centrum.",
         "Ukarcz …b5 centralnym przełamaniem.",
-        "Czarne wiążą przez …Bg4. Dlaczego e5 to właściwa odpowiedź?",
         "Czarne właśnie zagrały …Bg4. Znajdź centralne przełamanie, które karze wiązanie.",
-        "Zagraj ponownie linię …Bg4, kończąc na h3 i Qxe2. Z pamięci.",
-        "Dwie pułapki Pirca, dwie odpowiedzi: przeciw …b5–…b4 graj e5 i otwieraj centrum; przeciw …Bg4 graj h3, a potem e5. Pirc to otwarcie kontratakujące — uderz pierwszy, a nie ma czego kontratakować."
+        "Dwie pułapki Pirca, dwie odpowiedzi, przeciw …b5–…b4 graj e5 i otwieraj centrum."
       ],
       "why": {
-        "2": "Atak skrzydłowy jest bezpieczny tylko przy zamkniętym centrum. Tu e4–e5 otwiera pozycję, a skoczek f6 jest przeciążony: broni e4 i d5. Znakiem ostrzegawczym jest otwarte centrum plus pchnięcie skrzydłowe.",
-        "3": "e5! zdobywa figurę albo centrum. Jeśli …b4, exf6 zdobywa skoczka; jeśli …dxe5, dxe5 uderza w hetmana; jeśli skoczek się cofnie, d5 pada i białe wygrywają.",
-        "4": "…Bg4 to wiązanie, nie groźba dla centrum. e5 uderza w f6 i otwiera pozycję, gdy goniec czarnych jest daleko od skrzydła hetmańskiego. Jeśli czarne biją na e2, Qxe2 utrzymuje twoje centrum nienaruszone, a hetmana aktywnego.",
-        "5": "e5! uderza w skoczka f6 i otwiera centrum. Goniec czarnych jest na g4, daleko od skrzydła hetmańskiego, a wiązanie na f3 nie zatrzymuje piona. Figury gracza Pirca nagle są nieskoordynowane."
-      },
-      "options": {
-        "2": [
-          "Centrum wciąż jest otwarte, a skoczek f6 to jedyny obrońca e4",
-          "Czarne jeszcze nie zroszowały, więc król zostanie złapany w centrum",
-          "Białe mają więcej pionów na skrzydle hetmańskim, więc b5 po prostu padnie"
-        ],
-        "4": [
-          "Goniec opuścił skrzydło hetmańskie, więc centrum otwiera się na korzyść białych",
-          "Wygrywa gońca g4, który zostaje odcięty, gdy zniknie skoczek f6",
-          "Zmusza czarne do natychmiastowej roszady, zanim linia d otworzy się na króla"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "e4 zajmuje centrum i rozpoczyna Pirca z fianchetto.",
-          "2": "d4 buduje wielkie centrum, które czarne chcą atakować.",
-          "4": "Nc3 wspiera e4 i kontroluje d5.",
-          "6": "g3 przygotowuje Bg2 — gońca, który będzie władał długą przekątną.",
-          "8": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
-          "10": "Nge2 rozwija się bez blokowania piona c ani gońca.",
-          "12": "O-O: król bezpieczny, zanim centrum się otworzy."
-        },
-        "6": {
-          "0": "e4 zajmuje centrum i rozpoczyna Pirca z fianchetto.",
-          "2": "d4 buduje wielkie centrum, które czarne chcą atakować.",
-          "4": "Nc3 wspiera e4 i kontroluje d5.",
-          "6": "g3 przygotowuje Bg2 — gońca, który będzie władał długą przekątną.",
-          "8": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
-          "10": "Nge2 rozwija się bez blokowania piona c ani gońca.",
-          "12": "h3 każe gońcowi się zdeklarować, zanim zwiąże skoczka.",
-          "14": "Qxe2 odbija hetmanem i utrzymuje centrum nienaruszone."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "…d6 utrzymuje pierwszy ruch elastyczny.",
-          "3": "…Nf6 kontroluje e4 i rozwija się.",
-          "5": "…g6 przygotowuje fianchetto.",
-          "7": "…Bg7 stawia gońca na długiej przekątnej.",
-          "9": "…O-O: czarne roszują przed centralnym uderzeniem.",
-          "11": "…c6 przygotowuje …b5 i …Qc7.",
-          "13": "…b5 zdobywa przestrzeń skrzydła hetmańskiego i przygotowuje …b4."
-        },
-        "6": {
-          "1": "…d6 utrzymuje pierwszy ruch elastyczny.",
-          "3": "…Nf6 kontroluje e4 i rozwija się.",
-          "5": "…g6 przygotowuje fianchetto.",
-          "7": "…Bg7 stawia gońca na długiej przekątnej.",
-          "9": "…O-O: czarne roszują przed centralnym uderzeniem.",
-          "11": "…Bg4 wiąże skoczka f3 i zerka na d4.",
-          "13": "…Bxe2 wymienia gońca za skoczka."
-        }
+        "1": "e5! zdobywa figurę albo centrum. Jeśli …b4, exf6 zdobywa skoczka; jeśli …dxe5, dxe5 uderza w hetmana; jeśli skoczek się cofnie, d5 pada i białe wygrywają.",
+        "2": "e5! uderza w skoczka f6 i otwiera centrum. Goniec czarnych jest na g4, daleko od skrzydła hetmańskiego, a wiązanie na f3 nie zatrzymuje piona. Figury gracza Pirca nagle są nieskoordynowane."
       }
     }
   },

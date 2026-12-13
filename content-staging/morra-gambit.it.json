@@ -4,34 +4,16 @@
       "title": "Costruisci il Morra dalla prima mossa",
       "intro": "Non imparare a memoria un sacrificio di pedone: impara l’intera macchina. Gioca a mano gli ordini accettato, Chicago, declinato e siberiano.",
       "steps": [
-        "Questa è la macchina Morra: cavallo c3, cavallo f3, alfiere c4, re arroccato, donna e2, torre d1 e alfiere e3. Il …e5 del Nero ha fermato e4-e5, ma ha pagato con case deboli d6 e d5. Ora costruiscila tu.",
-        "Gioca la linea Classica accettata: segui le frecce e le ragioni.",
+        "Questa è la macchina Morra, cavallo c3, cavallo f3, alfiere c4, re arroccato, donna e2.",
+        "Gioca la linea Classica accettata.",
         "Ora la linea Classica a memoria. Niente frecce.",
-        "Perché il Bianco gioca 3.c3 invece di semplicemente ricatturare in d4?",
-        "Il Nero ha appena giocato il necessario …e5. Perché Palkovi preferisce 10.Ae3 alla preparazione automatica come 10.h3?",
-        "Il Nero sceglie la corazza Chicago con …a6, …b5 e …Ta7–d7. Segui le frecce fino alla prova acida.",
-        "La Chicago a memoria. Non andare alla deriva quando la torre raggiunge d7.",
-        "Il Nero declina con …d6. A memoria: prendi il centro e proteggi e4 prima di arroccare.",
-        "Il Nero contrattacca con …d5. A memoria: trasponi e guadagna tempo sulla donna.",
-        "Appare la Siberiana. A memoria: rispondi a …Dc7 con Cb5 prima di qualsiasi altra cosa.",
-        "Hai ricostruito il gambetto in cinque direzioni. Il gioco accettato usa Cc3, Cf3, Ac4, l’arrocco, De2 e Td1; la Chicago richiede Ca4; la Siberiana richiede Cb5; i rifiuti diventano pressione centrale, non delusione."
+        "Il Nero sceglie la corazza Chicago con …a6.",
+        "La Chicago a memoria.",
+        "Il Nero declina con …d6.",
+        "Il Nero contrattacca con …d5.",
+        "Appare la Siberiana. A memoria: rispondi a …Dc7 con Cb5.",
+        "Hai ricostruito il gambetto in cinque direzioni."
       ],
-      "why": {
-        "3": "Il Morra è un investimento, non un errore. Se il Nero accetta, il Bianco ricattura con un pezzo e attacca lungo le colonne c e d prima che il pedone extra possa consolidarsi.",
-        "4": "L’inchiodatura dopo …Ag4 non è un disastro. Il Bianco può usare h3, g4 e Ch4 dopo. Giocare h3 prima sembra più sicuro ma è più lento, e il Nero spesso pareggia dopo l’arrocco."
-      },
-      "options": {
-        "3": [
-          "Per comprare tempo di sviluppo e aprire linee con un pedone che il Nero non deve accettare",
-          "Per riconquistare subito il pedone c5 con una forchetta di donna in a4",
-          "Per evitare ogni posizione aperta e raggiungere un finale lento"
-        ],
-        "4": [
-          "Ae3 si sviluppa attivamente e mantiene pressione; h3 spesso dà al Nero tempo di consolidarsi",
-          "Ae3 vince subito il pedone e5 con l’inchiodatura lungo la colonna d",
-          "Ae3 prepara un immediato sacrificio di alfiere in b6"
-        ]
-      },
       "notes": {
         "1": {
           "0": "Prendi il centro e apri il gioco. Il Morra inizia da un normale impianto di Siciliana Aperta.",
@@ -57,35 +39,35 @@
           "16": "Metti la torre di fronte a d6. Ogni attacco Morra inizia con pressione lungo la colonna d.",
           "18": "Gioca Ae3 senza temere l’inchiodatura. Palkovi preferisce la pressione attiva dei pezzi alla preparazione lenta."
         },
+        "3": {
+          "0": "Apri con e4 come sempre. I dettagli dell’ordine di mosse iniziano solo dopo che il Nero accetta.",
+          "2": "Offri lo scambio di Siciliana Aperta. Vuoi la colonna c e un rapido vantaggio di sviluppo.",
+          "4": "Il pedone del gambetto è il prezzo del tempo.",
+          "6": "Sviluppati ricatturando. Il tuo cavallo guarda già b5 e d5.",
+          "8": "Colloca l’alfiere in c4 prima di decidere dove appartengono gli altri pezzi.",
+          "10": "Sviluppa il cavallo. Contro la Chicago devi restare pronto per e5, Ca4 e Cb5.",
+          "12": "Ritirati in b3 guadagnando tempo. Mantieni vivo l’alfiere sulla diagonale a2–g8.",
+          "14": "Arrocca in fretta. La Chicago lascia il re nero al centro, quindi la velocità conta più della routine.",
+          "16": "Centralizza la donna ma non diventare passivo. De2 sostiene e4 e libera d1 per la torre.",
+          "18": "Usa la colonna d prima che il Nero nasconda tutto dietro la salita della torre.",
+          "20": "Sviluppa l’ultimo alfiere con pressione. Nella Chicago ogni tempo fa parte dell’attacco.",
+          "22": "Ca4 è la prova acida. Attacchi b6 e c5, forzi una concessione e rifiuti un impianto stereotipato."
+        },
+        "4": {
+          "0": "Apri con e4 come sempre. I dettagli dell’ordine di mosse iniziano solo dopo che il Nero accetta.",
+          "2": "Offri lo scambio di Siciliana Aperta. Vuoi la colonna c e un rapido vantaggio di sviluppo.",
+          "4": "Il pedone del gambetto è il prezzo del tempo.",
+          "6": "Sviluppati ricatturando. Il tuo cavallo guarda già b5 e d5.",
+          "8": "Colloca l’alfiere in c4 prima di decidere dove appartengono gli altri pezzi.",
+          "10": "Sviluppa il cavallo. Contro la Chicago devi restare pronto per e5, Ca4 e Cb5.",
+          "12": "Ritirati in b3 guadagnando tempo. Mantieni vivo l’alfiere sulla diagonale a2–g8.",
+          "14": "Arrocca in fretta. La Chicago lascia il re nero al centro, quindi la velocità conta più della routine.",
+          "16": "Centralizza la donna ma non diventare passivo. De2 sostiene e4 e libera d1 per la torre.",
+          "18": "Usa la colonna d prima che il Nero nasconda tutto dietro la salita della torre.",
+          "20": "Sviluppa l’ultimo alfiere con pressione. Nella Chicago ogni tempo fa parte dell’attacco.",
+          "22": "Ca4 è la prova acida. Attacchi b6 e c5, forzi una concessione e rifiuti un impianto stereotipato."
+        },
         "5": {
-          "0": "Apri con e4 come sempre. I dettagli dell’ordine di mosse iniziano solo dopo che il Nero accetta.",
-          "2": "Offri lo scambio di Siciliana Aperta. Vuoi la colonna c e un rapido vantaggio di sviluppo.",
-          "4": "Il pedone del gambetto è il prezzo del tempo. Non giocarlo come un trucco a buon mercato; è un investimento posizionale.",
-          "6": "Sviluppati ricatturando. Il tuo cavallo guarda già b5 e d5.",
-          "8": "Colloca l’alfiere in c4 prima di decidere dove appartengono gli altri pezzi.",
-          "10": "Sviluppa il cavallo. Contro la Chicago devi restare pronto per e5, Ca4 e Cb5.",
-          "12": "Ritirati in b3 guadagnando tempo. Mantieni vivo l’alfiere sulla diagonale a2–g8.",
-          "14": "Arrocca in fretta. La Chicago lascia il re nero al centro, quindi la velocità conta più della routine.",
-          "16": "Centralizza la donna ma non diventare passivo. De2 sostiene e4 e libera d1 per la torre.",
-          "18": "Usa la colonna d prima che il Nero nasconda tutto dietro la salita della torre.",
-          "20": "Sviluppa l’ultimo alfiere con pressione. Nella Chicago ogni tempo fa parte dell’attacco.",
-          "22": "Ca4 è la prova acida. Attacchi b6 e c5, forzi una concessione e rifiuti un impianto stereotipato."
-        },
-        "6": {
-          "0": "Apri con e4 come sempre. I dettagli dell’ordine di mosse iniziano solo dopo che il Nero accetta.",
-          "2": "Offri lo scambio di Siciliana Aperta. Vuoi la colonna c e un rapido vantaggio di sviluppo.",
-          "4": "Il pedone del gambetto è il prezzo del tempo. Non giocarlo come un trucco a buon mercato; è un investimento posizionale.",
-          "6": "Sviluppati ricatturando. Il tuo cavallo guarda già b5 e d5.",
-          "8": "Colloca l’alfiere in c4 prima di decidere dove appartengono gli altri pezzi.",
-          "10": "Sviluppa il cavallo. Contro la Chicago devi restare pronto per e5, Ca4 e Cb5.",
-          "12": "Ritirati in b3 guadagnando tempo. Mantieni vivo l’alfiere sulla diagonale a2–g8.",
-          "14": "Arrocca in fretta. La Chicago lascia il re nero al centro, quindi la velocità conta più della routine.",
-          "16": "Centralizza la donna ma non diventare passivo. De2 sostiene e4 e libera d1 per la torre.",
-          "18": "Usa la colonna d prima che il Nero nasconda tutto dietro la salita della torre.",
-          "20": "Sviluppa l’ultimo alfiere con pressione. Nella Chicago ogni tempo fa parte dell’attacco.",
-          "22": "Ca4 è la prova acida. Attacchi b6 e c5, forzi una concessione e rifiuti un impianto stereotipato."
-        },
-        "7": {
           "0": "Gioca prima e4. Il Morra è una scelta d’attacco dentro il tuo normale repertorio siciliano.",
           "2": "Sfida il pedone c. Anche quando il Nero declina, hai forzato una decisione.",
           "4": "Offri comunque c3. Un rifiuto non significa che il Bianco debba ritirarsi.",
@@ -95,7 +77,7 @@
           "12": "Usa comunque l’alfiere attivo. Anche senza un pedone sacrificato, Ac4 guarda f7 e d5.",
           "14": "Proteggi e4 prima di arroccare. Se arroccchi con negligenza, …Cxe4 può sfruttare l’inchiodatura e idee di forchetta con …d5."
         },
-        "8": {
+        "6": {
           "0": "Inizia con e4. Il contrattacco centrale del Nero non confuta il gambetto.",
           "2": "Colpisci prima c5. Il Nero non può ignorare la tensione per sempre.",
           "4": "Offri di nuovo il pedone. …d5 è una risposta di principio, non un motivo di panico.",
@@ -104,7 +86,7 @@
           "10": "Attacca la donna sviluppandoti. Questo tempo è il motivo per cui la trasposizione favorisce il Bianco.",
           "12": "Continua a svilupparti. Hai il centro e un facile gioco di pezzi."
         },
-        "9": {
+        "7": {
           "0": "Inizia con e4. Contro la Siberiana, ordini di mosse precisi contano più dell’abitudine.",
           "2": "Attacca subito il pedone siciliano.",
           "4": "Offri il pedone Morra e chiedi al Nero di pagarlo in tempo di sviluppo.",
@@ -141,33 +123,33 @@
           "15": "Il Nero finisce il muro di re. Se il re raggiunge la sicurezza, il pedone extra inizia a contare.",
           "17": "Il Nero deve fermare la tua rottura e5. Giocare …e5 riesce, ma lascia d6 arretrato e d5 morbido."
         },
+        "3": {
+          "1": "Il Nero inizia la Siciliana e aspetta di vedere se appare il tuo gambetto.",
+          "3": "Il Nero scambia il tuo pedone centrale prima di decidere come accogliere c3.",
+          "5": "Il Nero accetta il pedone e sceglie una struttura flessibile invece immediato sviluppo del cavallo.",
+          "7": "Il Nero prima restringe il tuo alfiere con e6. Questo è l’inizio dell’ordine di mosse Chicago.",
+          "9": "Il Nero prepara b5 e l’espansione di donna prima di toccare il lato di re.",
+          "11": "Il Nero attacca il tuo alfiere e indebolisce allo stesso tempo le case scure di donna.",
+          "13": "Il Nero protegge il centro con d6. Quel pedone è il punto che le tue torri e cavalli devono interrogare.",
+          "15": "Il Nero finalmente sviluppa il cavallo di donna, proteggendo d6 e preparando la manovra della torre.",
+          "17": "Il Nero sviluppa l’alfiere ma spesso ritarda l’arrocco. Quel ritardo è il tuo segnale d’attacco.",
+          "19": "Inizia la salita della torre. …Ta7–d7 è lo scudo Chicago contro la pressione su d6.",
+          "21": "La torre copre d6, ma blocca anche l’alfiere c8 e affolla la donna nera."
+        },
+        "4": {
+          "1": "Il Nero inizia la Siciliana e aspetta di vedere se appare il tuo gambetto.",
+          "3": "Il Nero scambia il tuo pedone centrale prima di decidere come accogliere c3.",
+          "5": "Il Nero accetta il pedone e sceglie una struttura flessibile invece immediato sviluppo del cavallo.",
+          "7": "Il Nero prima restringe il tuo alfiere con e6. Questo è l’inizio dell’ordine di mosse Chicago.",
+          "9": "Il Nero prepara b5 e l’espansione di donna prima di toccare il lato di re.",
+          "11": "Il Nero attacca il tuo alfiere e indebolisce allo stesso tempo le case scure di donna.",
+          "13": "Il Nero protegge il centro con d6. Quel pedone è il punto che le tue torri e cavalli devono interrogare.",
+          "15": "Il Nero finalmente sviluppa il cavallo di donna, proteggendo d6 e preparando la manovra della torre.",
+          "17": "Il Nero sviluppa l’alfiere ma spesso ritarda l’arrocco. Quel ritardo è il tuo segnale d’attacco.",
+          "19": "Inizia la salita della torre. …Ta7–d7 è lo scudo Chicago contro la pressione su d6.",
+          "21": "La torre copre d6, ma blocca anche l’alfiere c8 e affolla la donna nera."
+        },
         "5": {
-          "1": "Il Nero inizia la Siciliana e aspetta di vedere se appare il tuo gambetto.",
-          "3": "Il Nero scambia il tuo pedone centrale prima di decidere come accogliere c3.",
-          "5": "Il Nero accetta il pedone e sceglie una struttura flessibile invece immediato sviluppo del cavallo.",
-          "7": "Il Nero prima restringe il tuo alfiere con e6. Questo è l’inizio dell’ordine di mosse Chicago.",
-          "9": "Il Nero prepara b5 e l’espansione di donna prima di toccare il lato di re.",
-          "11": "Il Nero attacca il tuo alfiere e indebolisce allo stesso tempo le case scure di donna.",
-          "13": "Il Nero protegge il centro con d6. Quel pedone è il punto che le tue torri e cavalli devono interrogare.",
-          "15": "Il Nero finalmente sviluppa il cavallo di donna, proteggendo d6 e preparando la manovra della torre.",
-          "17": "Il Nero sviluppa l’alfiere ma spesso ritarda l’arrocco. Quel ritardo è il tuo segnale d’attacco.",
-          "19": "Inizia la salita della torre. …Ta7–d7 è lo scudo Chicago contro la pressione su d6.",
-          "21": "La torre copre d6, ma blocca anche l’alfiere c8 e affolla la donna nera."
-        },
-        "6": {
-          "1": "Il Nero inizia la Siciliana e aspetta di vedere se appare il tuo gambetto.",
-          "3": "Il Nero scambia il tuo pedone centrale prima di decidere come accogliere c3.",
-          "5": "Il Nero accetta il pedone e sceglie una struttura flessibile invece immediato sviluppo del cavallo.",
-          "7": "Il Nero prima restringe il tuo alfiere con e6. Questo è l’inizio dell’ordine di mosse Chicago.",
-          "9": "Il Nero prepara b5 e l’espansione di donna prima di toccare il lato di re.",
-          "11": "Il Nero attacca il tuo alfiere e indebolisce allo stesso tempo le case scure di donna.",
-          "13": "Il Nero protegge il centro con d6. Quel pedone è il punto che le tue torri e cavalli devono interrogare.",
-          "15": "Il Nero finalmente sviluppa il cavallo di donna, proteggendo d6 e preparando la manovra della torre.",
-          "17": "Il Nero sviluppa l’alfiere ma spesso ritarda l’arrocco. Quel ritardo è il tuo segnale d’attacco.",
-          "19": "Inizia la salita della torre. …Ta7–d7 è lo scudo Chicago contro la pressione su d6.",
-          "21": "La torre copre d6, ma blocca anche l’alfiere c8 e affolla la donna nera."
-        },
-        "7": {
           "1": "Il Nero gioca la Siciliana ma non deve accettare ogni pedone che offri.",
           "3": "Il Nero rimuove il pedone d e aspetta. La tua offerta c3 ora mette alla prova la pazienza del Nero.",
           "5": "Il Nero declina con …d6, mantenendo un centro compatto ed evitando la tua pressione sulle colonne aperte.",
@@ -176,7 +158,7 @@
           "11": "L’alfiere raggiunge la lunga diagonale e sorveglia il tuo centro.",
           "13": "Il Nero arrocca per primo. Il tuo prossimo compito è finire lo sviluppo senza perdere e4."
         },
-        "8": {
+        "6": {
           "1": "Il Nero inizia la Siciliana e tiene in riserva il contrattacco centrale.",
           "3": "Il Nero cattura in d4 prima di colpire con …d5.",
           "5": "Il Nero sfida subito il tuo centro. Accetta la trasposizione invece di aggrapparte al pedone del gambetto.",
@@ -184,7 +166,7 @@
           "9": "Il Nero si sviluppa verso d4, eppure deve ora spendere tempo a salvare la donna.",
           "11": "La donna indietreggia e il Nero perde un altro tempo. Il tuo vantaggio di sviluppo è reale."
         },
-        "9": {
+        "7": {
           "1": "Il Nero sceglie la Siciliana e accetta una lotta per il centro.",
           "3": "Il Nero rimuove il tuo pedone centrale, dandoti la chance di offrire il Morra.",
           "5": "Il Nero prende il pedone e si fida del muro difensivo.",
@@ -202,67 +184,34 @@
       "title": "Trasforma lo sviluppo in pressione",
       "intro": "Il pedone è solo il biglietto d’ingresso. I tuoi veri piani sono la colonna d, rotture e5 tempestive, pressione su d6 e salti di cavallo specifici per ordine di mosse.",
       "steps": [
-        "Nella struttura Classica il Nero ha fermato e5 con …e5. Cambia piano: accumula su d6, guarda il buco d5, porta l’altra torre in c1 e usa a3–b4 quando il cavallo c6 deve essere inseguito.",
-        "Il Nero si è preparato con …a6 ma non ha giocato …Cf6. Perché e5 immediata è prematura?",
-        "Questa è la posizione di avvertimento dopo e5 prematuro e …e6!. Il pedone del Bianco ha spazio ma nessun bersaglio, nessun supporto e nessun attacco. La lezione di Palkovi è il tempismo: gioca e5 una volta che il Nero ha impegnato …Cf6, o scegli un altro piano di sviluppo.",
-        "Il Nero inchioda il cavallo dopo il tuo attivo Ae3. Usa l’antidoto diretto di Palkovi.",
-        "La torre Chicago ha raggiunto d7. La pressione passiva De2–Td1 è ora smussata, quindi il Bianco deve aprire l’ala di donna o il centro. Ca4 è la prova acida di Palkovi: attacca b6 e c5 mentre il re nero è ancora a casa.",
-        "Inizia la prova acida. Se il Nero afferra il cavallo, usa subito la diagonale a4–e8.",
-        "Ecco perché la linea declinata usa De2 prima dell’arrocco. Un arrocco avventato permetteva …Cxe4; dopo la ricattura, …d5 inforca alfiere e cavallo. Proteggi prima il centro, poi arrocca.",
-        "Il Nero ha declinato con …d5 e poi sviluppato …Cc6. Perché Cc3 è la continuazione giusta?",
-        "Confronta la più lenta variante 10.h3: il Nero arrocca e spesso trova controgioco con …Ae6, …De8–g6 o un tempestivo ritorno del pedone. È giocabile, ma l’attivo Ae3 di Palkovi continua a fare domande per primo."
+        "Nella struttura Classica il Nero ha fermato e5 con …e5.",
+        "Usa l’antidoto diretto di Palkovi.",
+        "La torre Chicago ha raggiunto d7.",
+        "Se il Nero afferra il cavallo.",
+        "Confronta la più lenta variante 10.h3, il Nero arrocca e spesso trova controgioco con …Ae6."
       ],
       "why": {
-        "1": "La rottura e5 è più forte quando guadagna tempo contro un cavallo in f6. Senza quel bersaglio, …e6! chiude semplicemente dentro il pedone e il Nero può completare lo sviluppo con il pedone extra intatto.",
-        "3": "h3 pone la domanda, g4 guadagna spazio, e Ch4 sfrutta la posizione esposta dell’alfiere. Il Bianco non è passivo: l’inchiodatura diventa un bene d’attacco di re.",
-        "5": "Ca4! forza una decisione. Dopo bxa4, Axa4 punta al re non arroccato e la struttura di pedoni b5 è sparita. Il seguito è Tac1 ed e5, sfruttando la torre in d7.",
-        "7": "La struttura di pedoni somiglia a un Alapin, ma la donna nera è già fuori. Cc3 forza un’altra mossa di donna e rende favorevole la trasposizione."
-      },
-      "options": {
-        "1": [
-          "Non attacca ancora nessun cavallo, e …e6! blocca il pedone mentre il Nero mantiene un centro sano",
-          "Lascia l’alfiere c4 intrappolato dietro la sua stessa catena di pedoni",
-          "Permette …b5, vincendo subito l’alfiere"
-        ],
-        "7": [
-          "Si sviluppa attaccando la donna esposta, trasformando la trasposizione in un guadagno di tempo",
-          "Prepara Cb5 e uno scacco immediato in d6",
-          "Protegge b2 affinché la donna possa catturare in a7"
-        ]
+        "1": "h3 pone la domanda, g4 guadagna spazio, e Ch4 sfrutta la posizione esposta dell’alfiere. Il Bianco non è passivo: l’inchiodatura diventa un bene d’attacco di re.",
+        "3": "Ca4! forza una decisione. Dopo bxa4, Axa4 punta al re non arroccato e la struttura di pedoni b5 è sparita. Il seguito è Tac1 ed e5, sfruttando la torre in d7."
       }
     },
     "morra-gambit-traps": {
       "title": "Punisci l’avidità Morra e il pilota automatico",
       "intro": "Le trappole del Morra non sono trucchi a buon mercato: sono la prova tattica dietro sviluppo, diagonali aperte e tempismo preciso. Impara sia come farle scattare sia come non cadere in quelle del Nero.",
       "steps": [
-        "Il …b5 del Nero sembra un tempo gratuito sull’alfiere, ma il re è ancora in e8 e f7 è morbida. La trappola dell’angolo di donna di Palkovi inizia con un sacrificio di alfiere che trascina il re verso l’esterno.",
-        "Fai scattare l’intera trappola dell’angolo di donna. Non farti prendere dal panico quando la donna è circondata in a8.",
-        "Il Nero ha giocato …Dc7, il segnale della trappola siberiana. Cosa deve giocare il Bianco prima della mossa di routine di donna?",
-        "Confuta l’ordine di mosse siberiano. Insegui la donna, rompi al centro e accetta il patto delle case scure.",
-        "Il Nero ha giocato …Cf6 prima di prepararsi con …a6 o …e6. Punisci l’errore di ordine di mosse.",
-        "Il Bianco è appena caduto per e5 prematuro. Quale risposta nera confuta il tempismo?",
-        "Anche l’ordine Chicago con la torre per prima può essere colpito dall’altra parte. Con il Nero poco sviluppato e la catena a6–b5 sciolta, Cb5 è un sacrificio che strappa la diagonale a4–e8.",
-        "Usa il sacrificio flipper Chicago. Apri la diagonale prima che il Nero possa arroccare."
+        "Il …b5 del Nero sembra un tempo gratuito sull’alfiere.",
+        "Non farti prendere dal panico quando la donna è circondata.",
+        "Confuta l’ordine di mosse siberiano.",
+        "Punisci l’errore di ordine di mosse.",
+        "Anche l’ordine Chicago con la torre per prima può essere colpito dall’altra parte.",
+        "Apri la diagonale prima che il Nero possa arroccare.",
+        "Cb5! invita axb5, dopo di che Dxb5 atterra con pressione schiacciante lungo la diagonale verso."
       ],
       "why": {
-        "1": "Axf7+ espone il re, Dd5+ centralizza con scacco e Dxa8 invade l’angolo. La donna non è intrappolata: dopo …Ab7, Dxf8+ sacrifica la donna per trascinare il re più avanti, e Axd6+ mantiene decisivo l’attacco.",
-        "2": "Il pilota automatico De2 permette …Cg4!, quando …Cd4 può attaccare la donna e scatenare minacce di matto in h2. Cb5! colpisce prima la donna, forza …Db8 e prepara e5 mentre il Nero non ha arroccato.",
-        "3": "Cb5! cambia la storia prima che appaia …Cg4. Dopo e5, il Nero deve spendere …a6 sul cavallo; Cd6+ si scambia con l’alfiere oscuro e il tuo pedone resta incastonato in d6.",
-        "4": "e5! arriva con tempo perché il cavallo è già in f6. Se il Nero afferra avidamente altro materiale, Axf7+ trascina il re avanti e Dxd8 raccoglie la donna: la compensazione diventa decisiva.",
-        "5": "Perché nessun cavallo nero sta in f6, e5 non vince tempo. …e6! lo blocca sul posto, dopo di che il Nero può svilupparsi e pressare il pedone avanzato. Questo è l’avvertimento inverso che ogni giocatore Morra deve ricordare.",
-        "7": "Cb5! invita axb5, dopo di che Dxb5 atterra con pressione schiacciante lungo la diagonale verso e8. Il materiale conta meno dello sviluppo congelato del Nero e del re centrale."
-      },
-      "options": {
-        "2": [
-          "Cb5 — insegui la donna e ferma …Cg4 prima che inizi",
-          "De2 — continua l’impianto universale senza preoccuparti",
-          "h3 — impedisci …Cg4 anche al costo di un tempo lento"
-        ],
-        "5": [
-          "e6 — blocca il pedone e lascialo senza bersagli né supporto",
-          "dxe5 — afferra il pedone prima che il Bianco possa proteggerlo",
-          "b5 — attacca l’alfiere ignorando il centro"
-        ]
+        "1": "Dd5! colpisce b5 e f7 insieme. Dopo …bxc4, Dxa8 vince la torre — l'incursione della donna paga.",
+        "2": "Cb5! cambia la storia prima di …Cg4. Dopo e5 a6, exf6 apre la posizione — axb5 fxg7 spezza per sempre la coppia di alfieri neri.",
+        "3": "e5! arriva con tempo perché il cavallo è già in f6.",
+        "5": "Cb5! invita axb5, dopo di che Dxb5 atterra con pressione schiacciante lungo la diagonale verso e8. Il materiale conta meno dello sviluppo congelato del Nero e del re centrale."
       }
     }
   },

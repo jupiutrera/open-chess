@@ -1,350 +1,148 @@
 {
- "lessons": {
-  "middlegame-imbalances-read": {
-   "title": "Lis les déséquilibres, puis planifie",
-   "intro": "Un déséquilibre est toute vraie différence entre les deux positions : pièces mineures, pions, espace, colonnes, cases, matériel, développement, sécurité du roi. Fais d’abord la liste : le plan en découle, pas de ton humeur.",
-   "steps": [
-    "Fais la liste. Blancs : plus d’espace, un pion passé protégé en d5, aucun contre-jeu noir. Noirs : ils veulent installer le cavalier en d6, case idéale de blocage. Et le fou f8 est enfermé par ses propres pions. Trois déséquilibres, un plan : lutter pour d6 et f5.",
-    "Les Blancs jouent. Trouve le coup de cavalier qui sert le plan de la liste.",
-    "Les pions montrent la voie. La chaîne blanche d5-e4 vise e5 : c’est la rupture blanche. La chaîne noire d6-c5 vise l’aile dame, donc les Noirs veulent …b5 — mais a4 l’a empêché, il ne reste que …e6 ou …f5. Connais les ruptures des deux camps avant de jouer.",
-    "Quelle est la raison principale de l’utilité de a2-a4 ici ?",
-    "Les Blancs jouent. Liste : avance de développement, trou en e6, un pion à récupérer. Un coup naturel sert les trois.",
-    "Les Blancs jouent. Les Noirs ont des pions faibles en b6 et d6. Quel saut de cavalier les garde comme cibles ?",
-    "Les Noirs jouent. En une phrase, de quoi parle cette position ?"
-   ],
-   "why": {
-    "1": "Ng3 file vers f5, avant-poste permanent qu’aucun pion noir ne peut attaquer. De f5, le cavalier surveille d6 : le bloqueur qui s’y installera pourra être échangé, et il restera le cavalier blanc contre le fou enfermé. Pousser d’abord des pions (g4) ne crée que des trous.",
-    "3": "Les pions noirs (c5, d6) visent l’aile dame, donc …b5 est leur meilleure source de jeu. a4 le tue dans l’œuf. C’est de la prophylaxie guidée par la structure : tu supprimes le plan que réclamaient les pions.",
-    "4": "Bxc4 reprend le pion, développe, prépare le roque et vise directement e6, affaibli par …f6. Dans la partie, les Blancs ont joué le compliqué 7.d5?, et après 7…Bxd5 8.Nxd5 Qxd5 l’essentiel de l’avantage avait disparu. Quand tous les déséquilibres concordent, joue simple.",
-    "5": "Nf5 attaque d6 tout de suite et vise aussi h6 et le roi noir. Le tentant Nd5? Nxd5 cxd5 donne un pion blanc en d5 qui protège d6 : tu couvrirais ta propre cible. Dans la partie, Nf5 a vite gagné le pion d6.",
-    "6": "Les Blancs ont plus d’espace central et préparent f2-f4 pour en gagner encore. La seule réponse noire, ce sont des ruptures contre le centre (…b5, …e6, parfois …f5). Attendre laisse le centre grandir jusqu’à écraser ; dans la partie, les Noirs ont été trop lents."
-   },
-   "options": {
-    "3": [
-     "Il enlève aux Noirs leur rupture naturelle …b5 à l’aile dame",
-     "Il prépare une rapide attaque a4-a5 de pions contre le roi",
-     "Il ouvre tout de suite la colonne a pour la tour a1"
-    ],
-    "6": [
-     "Les Noirs doivent saper le grand centre par …b5 ou …e6 avant f2-f4",
-     "Les Noirs doivent tout garder en arrière et attendre l’excès blanc",
-     "Les Noirs doivent ouvrir la colonne h par …h5-h4 contre le roi"
-    ]
-   }
-  },
-  "middlegame-imbalances-knights": {
-   "title": "Cavaliers : avant-postes, routes, retraites",
-   "intro": "Un cavalier ne vaut que par sa case. Il veut un avant-poste qu’aucun pion adverse ne peut attaquer, et il reculera volontiers pour l’atteindre. Demande-toi : où doit aller ce cavalier, et comment y arrive-t-il ?",
-   "steps": [
-    "Les pions noirs en c6 et e5 ont laissé des trous en b6 et d6 — des cases qu’aucun pion noir ne pourra plus jamais défendre. Un cavalier en c4 atteindrait les deux. La route : Nf3-d2-c4. Les trous sont des maisons pour cavaliers.",
-    "Les Noirs jouent. f4 est défendu par deux tours. Quel coup de cavalier chasse l’un des défenseurs ?",
-    "Les Noirs jouent. Le cavalier est arrivé et la tour a quitté d4. Encaisse.",
-    "Les Blancs jouent. La tour noire d7 n’est pas défendue. Trouve le saut de cavalier surprenant.",
-    "Les Blancs jouent. Le cavalier noir f8 veut aller en e6, puis en d4 ou f4. Ôte-lui ce rêve par un coup de pion.",
-    "Après d5, le cavalier f8 est prisonnier : e6 est couverte, d7 est sa meilleure case, et il ne fait que défendre. Dominer un cavalier, c’est une affaire de cases : prive-le de ses avant-postes et il ne vaut guère plus qu’un pion.",
-    "Les Noirs jouent. L’avance d4-d5 a cédé le contrôle de c5 — et avec lui b3 et d3. Mets un cavalier au travail.",
-    "Les Noirs ont un pion de moins. Pourquoi …b5-b4 est-il le coup thématique ici ?",
-    "Fischer a joué 18.Nb1!, en reculant le cavalier d2. Que cherche-t-il ?"
-   ],
-   "why": {
-    "1": "Nb8! file vers c6, d’où il attaque la tour d4. Dès que cette tour doit bouger, f4 tombe. Pousser d’abord …e5 ou …g5 ne donne rien : les Blancs prennent simplement le pion. Une retraite peut être le coup le plus offensif de l’échiquier.",
-    "2": "Rxf4 gagne un pion net : après Rxf4 Rxf4, la colonne f appartient aux Noirs et le cavalier peut sauter en d4. Radjabov a converti le pion de plus. Le plan était simple : presser une cible, puis éliminer son défenseur.",
-    "3": "Nc8! attaque le fou e7 tandis que la tour blanche vise la tour d7 non défendue. Après 24…Rxd1 25.Nxe7+ Kf7 26.Rxd1 Kxe7, les Blancs tiennent la colonne d et ont la meilleure finale. Le naturel Nf5? échoue sur …Bxf5. Les cavaliers vont rarement en huitième rangée — sauf si une pièce non défendue les y invite.",
-    "4": "d5 ferme le centre, gagne de l’espace et interdit e6 au cavalier : il n’a plus aucune bonne case. Un centre fermé rend aussi sûre l’attaque h2-h4-h5. Commencer par h4 permet …Ne6 puis le saut en d4.",
-    "6": "Nb3 se pose sur un trou qu’aucun pion blanc ne peut attaquer et attaque le fou c1. L’autre cavalier peut suivre par d7-c5 vers d3. Gagner de l’espace laisse toujours des cases derrière soi ; les cavaliers de Petrossian s’en sont nourris.",
-    "7": "Les cavaliers blancs sont superbes en d4 et e4 — cela compte plus que le pion. …b4 attaque le pion c3 qui soutient d4. Stratégie anti-cavalier : retire l’appui de pion et l’avant-poste n’est plus permanent.",
-    "8": "d5 est un trou béant (aucun pion noir c ou e ne peut le couvrir) et b5 est faible aussi. De c3, le cavalier atteint les deux. Fischer a ensuite sauté en b5, échangé les cavaliers, et ses deux fous ont dominé. Reculer est bien quand la case visée est meilleure."
-   },
-   "options": {
-    "7": [
-     "Il sape c3, et le cavalier d4 perd son appui permanent",
-     "Il gagne par force le pion b3 en quelques coups",
-     "Il ouvre la colonne b pour que les tours attaquent le roi blanc"
-    ],
-    "8": [
-     "La case c3, d’où il vise les trous b5 et d5",
-     "La case a3, pour défendre à jamais le pion b2",
-     "Libérer d2 pour que la dame rejoigne une attaque sur le roi"
-    ]
-   }
-  },
-  "middlegame-imbalances-bishops": {
-   "title": "Fous : actifs, mauvais, de couleurs opposées",
-   "intro": "Un fou se juge à ses diagonales. Les pions de sa propre couleur en font un « grand pion » ; les lignes ouvertes en font un missile. Les fous se réveillent rarement seuls : il faut leur ouvrir la route.",
-   "steps": [
-    "Le fou noir b7 regarde ses propres pions c6 et d5 : un grand pion. Le fou blanc g2 heurte aussi le mur d5. Même problème, mais les Blancs peuvent le réparer : une rupture qui ouvre la grande diagonale à leur fou, pas au fou noir.",
-    "Les Blancs jouent. Réveille le fou g2.",
-    "Fous de couleurs opposées : les Noirs ont un pion de plus, mais l’essentiel est que leur fou de cases noires attaque ce que le fou de cases blanches adverse ne pourra jamais défendre. Avec dames et tours, les fous opposés favorisent l’attaquant. La case cible noire : d4, en visant f2.",
-    "Les Noirs jouent. Place le fou sur sa meilleure case.",
-    "Les Noirs jouent. Les Blancs viennent de jouer Bg4?. Le pion f2 est sous l’œil du fou depuis dix coups.",
-    "Les Noirs jouent. La dame blanche attaque le fou en f2. Achève l’attaque.",
-    "Ivanchuk a deux tours contre dame et pion et a joué 21.Be3!. Quelle est l’idée principale ?",
-    "Aronian a joué 17.g4!. Les pions noirs sont en e6, f7, g6 et h7. Pourquoi g4 ?"
-   ],
-   "why": {
-    "1": "e4! Après …dxe4 Nxe4 Nxe4 Bxe4, le fou g2 est libre, la colonne d s’ouvre pour la tour d1 et le trou d6 devient accessible. 21…d4? est pire : 22.Ne2 et le pion d coupé du reste tombe. Bf4 d’abord convient aussi, mais le vrai travail concerne le fou mort de g2, pas le fou actif.",
-    "3": "Bd4 bloque la colonne d contre les tours blanches et vise f2. Le pion c5 de plus protège le fou à cet endroit ; le fou blanc ne pourra jamais le contester. Les Noirs peuvent maintenant se renforcer calmement (…b6, …h5) pendant que les Blancs n’ont rien à attaquer.",
-    "4": "Bxf2 prend le pion et dénude le roi. Le fou de cases blanches ne peut pas aider sur les cases noires, et la dame et la tour noires se joignent à l’attaque. La longue pression depuis d4 était la préparation ; la capture est la récompense.",
-    "5": "Rd2! attaque la dame. Si 32.Qxd2, alors …Qc6+ 33.Qd5 Qxd5+ 34.Bf3 Qxf3 est mat — la grande diagonale claire est maintenant ouverte. Fous opposés plus pièces lourdes : l’attaquant joue en pratique avec une pièce de plus.",
-    "6": "Le fou a8 et la dame noire rêvent de la grande diagonale vers g2, et …e4-e3 l’ouvrirait. Be3 plante une pièce devant le pion. Tue d’abord la diagonale du fou adverse ; les tours prendront le relais ensuite.",
-    "7": "Le fou blanc est de cases blanches et les pions noirs du roque occupent des cases claires. g4 empêche …f5 et …h5 de changer cela : ces pions restent des cibles pour toujours. Fixer les pions adverses sur la couleur de ton fou rend un bon fou encore meilleur."
-   },
-   "options": {
-    "6": [
-     "Arrêter …e3, qui ouvrirait la grande diagonale au fou a8",
-     "Échanger les fous en d4 et atteindre vite une finale de tours facile",
-     "Préparer Bxc5 tout de suite, gagnant un pion à l’aile dame"
-    ],
-    "7": [
-     "Figer les pions noirs sur cases claires comme cibles",
-     "Commencer un mat du roi noir par g5 et h4-h5",
-     "Faire de la place au roi en g3 avant la finale de tours"
-    ]
-   }
-  },
-  "middlegame-imbalances-bishop-knight": {
-   "title": "Fou contre cavalier",
-   "intro": "Ce sont les pions et les cases qui décident quelle pièce mineure est meilleure. Les lignes ouvertes favorisent les fous ; les pions fixés et les avant-postes permanents favorisent les cavaliers. L’art consiste à diriger les échanges pour garder la meilleure.",
-   "steps": [
-    "Les Blancs ont les deux fous en position ouverte — normalement un plus. L’antidote est simple : en échanger un. Ici …Nfd5 suivi de …Bf4 propose l’échange des fous de cases noires, et l’avantage blanc disparaît. La partie fut déclarée nulle juste ici.",
-    "Les Blancs jouent. Joue pour obtenir un grand cavalier contre un mauvais fou.",
-    "Les Blancs jouent. Propose l’échange qui laisse un cavalier contre un mauvais fou.",
-    "Les Blancs jouent. Les cavaliers noirs sont les seuls gardiens de d5. Élimine-les.",
-    "Les Blancs jouent. Gagne la lutte pour e4 — et garde la meilleure pièce mineure.",
-    "Les Noirs jouent. Les Blancs viennent de te donner les deux fous mais ont fermé le centre par e4. Ouvre-le avant que les Blancs ne roquent.",
-    "Carlsen a joué 18.Nc7!?, échangeant son bon cavalier contre le vilain fou e6. Pourquoi ?"
-   ],
-   "why": {
-    "1": "Bxc5! dxc5 élimine la meilleure pièce mineure noire et place les pions noirs en c5 et e5 — cases noires, exactement là où le fou de cases noires restant veut travailler. Le cavalier d5 règne maintenant sur les cases claires. Garder le fou (Rd2) laisse une belle vie au cavalier noir.",
-    "2": "Le fou e6 visait d5 : …Bxd5 Bxd5 aurait laissé des fous de couleurs opposées et des chances de nulle. Ne3 s’écarte et conserve le cavalier. Si …Bxb3 axb3, il ne reste que le cavalier (en route vers f5, d5 ou c4) contre le fou d8, enfermé par ses propres pions c5 et e5.",
-    "3": "Bg5 prépare Bxf6, qui retire un défenseur de d5. Le fou de cases noires blanc ne peut jamais toucher d5, donc l’échanger contre un gardien de d5 ne coûte rien. Le rêve : un cavalier blanc en d5 contre le fou noir, avec le pion arriéré d6 derrière.",
-    "4": "Bg5! Bxe4 Bxf6! enlève d’abord le cavalier ; après …Qxf6 Nxe4, le cavalier blanc s’installe en e4 pour toujours (aucun pion noir ne peut le toucher) face au fou g7, bloqué par son propre pion e5. L’imprudent 16.Nxe4? Nxe4 17.fxe4 échange le cavalier blanc, et ce rêve disparaît.",
-    "5": "…f5! ouvre la position alors que le roi blanc est encore au centre, et les fous ont soudain des diagonales. Staunton espérait d3, f4 puis un roque tranquille — les Noirs ne l’ont jamais permis. Si tu abandonnes la paire de fous, assure-toi que la position reste fermée.",
-    "6": "Un mauvais fou peut rester utile. Le fou e6 noir était passif, mais il tenait ensemble d5 et f5. Une fois parti, le roi et le cavalier doivent assurer ces tâches, pendant que la tour et le fou blancs pressent les pions faibles."
-   },
-   "options": {
-    "6": [
-     "Le vilain fou défendait bien d5 et f5",
-     "Le cavalier b5 était piégé et il fallait le monnayer",
-     "Cela gagne le pion d5 par force après la reprise"
-    ]
-   }
-  },
-  "middlegame-imbalances-pawns": {
-   "title": "Structure de pions : crée des cibles, pas des trous",
-   "intro": "Les pions ne reculent pas. Chaque poussée abandonne des cases pour toujours, et chaque faiblesse fixe devient une cible future. Lis d’abord le squelette de pions : il dit quoi attaquer, quoi préserver et quel levier change la position.",
-   "steps": [
-    "Tout coup de pion est permanent. Si les Blancs jouent c3-c4 ici, le pion ne garde plus d4 — et comme le pion e blanc a disparu, aucun pion blanc ne le fera plus. Les cavaliers noirs gagnent une maison gratuite. Ne crée jamais un trou pour une menace d’un coup.",
-    "Les Noirs jouent. Les pions c doublés des Blancs sont faibles. Commence à les manger.",
-    "Un pion arriéré sur une colonne semi-ouverte est un prisonnier s’il ne peut pas avancer. La méthode : échange les pièces mineures qui donnent du contre-jeu, place une pièce devant le pion, puis empile dame et tours. Ici, d4 est le prisonnier.",
-    "Les Noirs jouent. Élimine d’abord le défenseur, puis gèle le pion arriéré.",
-    "Les Noirs jouent. L’aile dame blanche semble saine. Abîme-la durablement.",
-    "Les Noirs jouent. Le coup g4 blanc convoite la case e4. Refuse le cadeau et crée ton propre trou.",
-    "Pourquoi les Noirs acceptent-ils d’offrir le pion e par …e4 ?"
-   ],
-   "why": {
-    "1": "Qa5 attaque a3 et c3 à la fois, tandis que le cavalier e5 presse déjà c4. Les Blancs ne peuvent pas tout couvrir et perdront du matériel. L’automatique …Rfd8 centralise, mais laisse les Blancs roquer et recoller leurs faiblesses.",
-    "3": "Bxe4 enlève une pièce mineure qui pouvait défendre ou créer du contre-jeu ; après Qxe4, …Rd5 bloque d4 pour toujours. Le …Rd5 immédiat est l’erreur tentante : les Blancs gardent le fou utile et le pion arriéré a encore un gardien.",
-    "4": "Bxc3! abandonne volontairement le fou fianchetté : après bxc3, les Blancs ont des pions c doublés et isolés, et les colonnes a et c ne sont plus sûres. …Ra4 les fixe ensuite comme cibles. Le naturel …Rc8 développe, mais laisse la structure blanche intacte.",
-    "5": "…e4! offre un pion pour changer la structure. Après fxe4, les Noirs jouent …f4, possèdent le poste e5 et attaquent le roque affaibli ; le pion blanc de plus bloque même ses propres pièces. …fxg4 est ce que les Blancs veulent : le cavalier atterrit en e4.",
-    "6": "La structure concerne l’avenir, pas la prochaine capture. Le sacrifice de pion ouvre la colonne f, fait de e5 un foyer permanent pour le cavalier et laisse le pion central blanc supplémentaire gêner son fou et son cavalier."
-   },
-   "options": {
-    "6": [
-     "Il achète le poste e5 et des lignes ouvertes ; le pion blanc de plus se bloque lui-même",
-     "Il reprend aussitôt le pion sacrifié et laisse les Blancs passifs",
-     "Il force les Blancs à accepter des pions doublés faibles sur la colonne e"
-    ]
-   }
-  },
-  "middlegame-imbalances-space": {
-   "title": "Espace : prenez-le, puis combattez-le",
-   "intro": "L’espace est la liberté de mouvement de vos pièces. Avoir plus d’espace ne sert que s’il restreint les pièces ennemies ou soutient un plan ; quand vous êtes à l’étroit, les ruptures de pions sont les issues de secours.",
-   "steps": [
-    "Les pions blancs en a5, b4, c4, d4 et e4 forment un mur d’espace. Les fous et cavaliers noirs ont peu de cases, tandis que les Blancs déplacent leurs pièces derrière le mur. Pourtant il n’est pas indestructible : les Noirs doivent le frapper par …exd4 et …c5.",
-    "Les Blancs jouent. Les Noirs sont flexibles mais à l’étroit. Prenez plus d’espace avant que …d5 n’égalise.",
-    "Le camp qui a moins d’espace doit rechercher le contact central. Chaque échange de pions retire une partie de l’étau et ouvre des lignes aux pièces à l’étroit. Si les Noirs attendent ici, la chaîne c5-d4 dictera toute la partie.",
-    "Les Noirs jouent. Brisez la chaîne spatiale avant qu’elle ne devienne permanente.",
-    "Les Blancs jouent. Le seul vrai levier noir est le pion c. Verrouillez-le.",
-    "Les Blancs jouent. Les pièces noires se marchent dessus. Rendez l’embouteillage permanent.",
-    "Les Noirs jouent après 21.c4. Pourquoi l’échange central …exd4 a-t-il le bon esprit ?"
-   ],
-   "why": {
-    "1": "d5! gagne de l’espace, fixe le pion d6 et restreint les deux fous noirs. Le naturel Rad1 ne fait que centraliser : après …d5, les Noirs liquident le centre et l’avantage d’espace disparaît. Karpov a d’abord mis l’étau, puis manœuvré derrière.",
-    "3": "…e5! conteste d4 aussitôt. Si les Blancs prennent, les Noirs développent avec …exd4 et un jeu actif ; sinon, le centre fier disparaît quand même. Un coup tranquille comme …Be7 laisse la chaîne c5-d4 intacte et les Noirs durablement à l’étroit.",
-    "4": "c5! prend plus d’espace à l’aile dame et empêche …c5 avant même qu’il commence. Les pièces noires restent derrière le mur d6-e5 pendant que les Blancs améliorent leurs cavaliers à loisir. Le thématique Nf1 est lent : …c6 donne contact et air aux Noirs.",
-    "5": "e5! prend l’espace central et met le cavalier h7 et le fou h8 hors jeu. Les Blancs attaquent ensuite au roi par f5. La simple préparation Rcf2 laisse aux Noirs le temps de se dégager par …Nf6 ou …Bd7-e8.",
-    "6": "Après …exd4 cxd4, la suite …c5 peut liquider tout le centre. Le camp à l’étroit n’a pas besoin de gagner un pion immédiatement ; il lui faut des échanges, des lignes ouvertes et de la place pour ses pièces."
-   },
-   "options": {
-    "6": [
-     "Il liquide la masse de pions blanche et donne des cases utiles aux pièces à l’étroit",
-     "Il gagne aussitôt le pion d4 parce que les Blancs ne peuvent pas reprendre",
-     "Il garde le centre fermé pour que les Noirs attaquent l’aile dame"
-    ]
-   }
-  },
-  "middlegame-imbalances-files": {
-   "title": "Tours : colonnes, cases d’entrée et cibles",
-   "intro": "Une tour sans colonne n’est qu’une spectatrice. Mais une colonne ouverte n’est pas un prix en soi : elle compte quand votre tour peut pénétrer, presser une faiblesse ou clouer les pièces ennemies à la défense.",
-   "steps": [
-    "Une colonne ouverte est une route ; une cible donne une destination à cette route. Le pion arriéré d6 ne peut être défendu par un pion ni avancer sans danger. Le rêve blanc est de tripler les pièces lourdes sur la colonne d, avec la dame derrière les tours.",
-    "Les Blancs jouent. Commencez la bonne construction de pièces lourdes contre d6.",
-    "Quand une colonne est à vous, mettez la pièce la plus forte derrière. La tour doit pénétrer en premier parce qu’elle coûte moins ; la dame soutient de l’arrière et transforme chaque coup de tour en menace. La pénétration exige toujours une cible ou une case d’entrée.",
-    "Les Blancs jouent. Organisez dame et tour pour une vraie invasion de la colonne d.",
-    "Les Blancs jouent. La colonne d est ouverte et la dernière rangée noire est tendre. Pénétrez.",
-    "Les Noirs jouent. Les Blancs veulent accumuler calmement contre d5. Répondez par l’activité, pas par une défense passive.",
-    "Quand une colonne ouverte devient-elle un vrai atout ?"
-   ],
-   "why": {
-    "1": "Qd1! n’est pas une retraite : la dame laisse la place aux tours et se placera derrière elles, où elle soutient l’invasion sans la bloquer. Garder la dame en d5 semble central, mais les tours ne peuvent pas rejoindre la colonne d derrière leur propre dame.",
-    "3": "Qd1! place la dame derrière la tour. Alors Rd7 ou Rd8 devient une vraie invasion et non la visite d’une pièce isolée. Le coup actif en apparence Qe4 centralise la dame, mais ne vise aucune cible et laisse la colonne exactement comme avant.",
-    "4": "Rd8! envahit la huitième rangée, attaque le fou en f8 et prépare le doublage par Rc8. Rc8 est la même idée. Le plus lent Rd7 prend la septième rangée, mais la tour et le fou noirs peuvent le chasser avant que les Blancs doublent.",
-    "5": "…Nc3! plante le cavalier au cœur de la position blanche et crée du contre-jeu avant que la pression sur la colonne ne devienne fatale. La défensive …Qd6 ne fait que surveiller d5 ; les Blancs améliorent alors leurs pièces lourdes à loisir. Quand une colonne vous ligote, l’interférence active peut compter plus que la couverture passive.",
-    "6": "Une colonne est une route, pas la destination. Son contrôle devient un avantage quand il mène à une pénétration, une cible fixe ou une paralysie. Sinon, les tours regardent l’autoroute pendant que le reste de la position ne décide rien."
-   },
-   "options": {
-    "6": [
-     "Quand une tour peut y entrer et attaquer quelque chose que le défenseur ne couvre pas",
-     "Chaque fois qu’aucun pion ne la bloque, même si toutes les cases ennemies sont couvertes",
-     "Quand vous pouvez y doubler, même s’il n’existe aucune case d’entrée"
-    ]
-   }
-  },
-  "middlegame-imbalances-material": {
-   "title": "Le matériel et sa compensation",
-   "intro": "Le matériel est puissant, mais ce n’est qu’un déséquilibre. Un pion ou une pièce vaut la peine d’être pris quand l’activité adverse peut être contenue — et refusé quand la capture donne une nouvelle vie à l’autre armée.",
-   "steps": [
-    "Le matériel est le déséquilibre le plus bruyant, mais pas le seul. Avant de prendre, demandez ce que l’adversaire reçoit : développement, lignes ouvertes, attaque contre le roi, structure ou initiative. Si cette compensation est vague et que vous pouvez consolider, prenez le matériel.",
-    "Les Noirs jouent. Les pions centraux blancs impressionnent, mais la compensation est mince. Mangez.",
-    "La discipline inverse est tout aussi importante : ne convertissez pas un avantage positionnel en matériel si la capture donne à l’adversaire des lignes ouvertes et de l’activité. Comparez ce que vous gagnez avec ce que leurs pièces gagnent. Un pion ne vaut pas de réveiller une armée endormie.",
-    "Les Blancs jouent. Rxc6 est possible, mais nourrit le contre-jeu central noir. Gardez l’étau.",
-    "Les Noirs jouent. Vous avez capturé en g2. La dame et le fou blancs visent votre roi. Prouvez que la gourmandise était justifiée.",
-    "Les Noirs jouent. Vous avez un pion de plus, mais la dame blanche regarde d7. Ne rendez pas l’avantage.",
-    "Quand une prise de matériel est-elle justifiée ?"
-   ],
-   "why": {
-    "1": "Bxe5! enlève le pion avancé et laisse les Blancs sans développement ni attaque suffisants en échange. Le prudent …Be6 conserve tous les pions, mais laisse le centre et les cavaliers blancs dicter la partie. Une compensation non prouvée ne doit pas vous effrayer devant du matériel gratuit.",
-    "3": "h5! continue à presser le roque et conserve tous les avantages positionnels. Rxc6 est la conversion tentante : les Blancs gagnent un pion, mais les Noirs obtiennent …e5, des tours actives et un centre à attaquer. Kalod a correctement valu la passivité noire plus haut que le pion.",
-    "4": "D’abord …Kb8 défend le pion a7. Après Bf4+ Ka8 Bc7, le contre-coup …Rd5! frappe la dame blanche et ne laisse pas le temps de construire le mat. Une autre prise gourmande comme …Qxh2 ignorerait complètement l’attaque ; même avec du matériel en plus, il faut calculer.",
-    "5": "…Rd6! sort de la ligne de la dame et retire la justification tactique de la pression blanche. Le naturel …Rcd8 entre dans les idées de Qxd7 fondées sur la dernière rangée. Quand on mène, la première tâche n’est pas une nouvelle prise, mais l’élimination des trucs adverses.",
-    "6": "Matériel et compensation forment une transaction. Prenez quand le prix n’est qu’un inconfort temporaire ; refusez quand l’achat paie le développement, les lignes ouvertes ou l’attaque adverse."
-   },
-   "options": {
-    "6": [
-     "Quand vous pouvez neutraliser l’activité adverse et garder le matériel en plus",
-     "Quand le pion est gratuit ; développement et sécurité du roi ne paient jamais un pion",
-     "Jamais ; même un pion vaut plus que n’importe quel facteur positionnel"
-    ]
-   }
-  },
-  "middlegame-imbalances-development": {
-   "title": "Développement et initiative",
-   "intro": "Une avance de développement s’évapore quand l’adversaire finit de développer. L’initiative est l’art de dépenser cette avance temporaire en coups forçants, lignes ouvertes et problèmes que le défenseur n’a pas le temps de résoudre.",
-   "steps": [
-    "Une avance de développement est périssable. Si l’adversaire a besoin de deux coups pour roquer et connecter ses tours, chaque coup calme que vous jouez lui rend l’un de ces coups. L’initiative consiste à utiliser l’avance pour forcer des réponses avant que la position ne devienne statique.",
-    "Les Blancs jouent. Le roi noir est encore au centre. Commencez à créer des menaces concrètes maintenant.",
-    "L’initiative n’est pas seulement une chasse au roi. C’est le droit de faire poser des questions à la position. Les ruptures dynamiques de pions peuvent coûter structure ou matériel, mais elles ouvrent des lignes avant que l’adversaire ne se coordonne. Jugez ce qui sera vrai dans deux coups, pas seulement maintenant.",
-    "Les Noirs jouent. Les Blancs ne sont pas encore roqués. Dépensez un pion si nécessaire pour faire danser vos pièces.",
-    "Les Noirs jouent. Les Blancs viennent de contester votre pion avancé c4 par b3. Maintenez l’initiative en vie.",
-    "Les Noirs jouent. Vous avez un pion de moins et le roi blanc est encore au centre. Ouvrez la position avant que les Blancs ne consolident.",
-    "Qu’exige une avance de développement ?"
-   ],
-   "why": {
-    "1": "g4! attaque le fou et crée des problèmes immédiats pendant que les Noirs ne sont pas roqués. Après …Bg6, les Blancs peuvent sauter en c4 et accumuler la pression avant …Be7 et …O-O. Un coup de pion calme comme a4 donne aux Noirs exactement le temps de finir leur développement.",
-    "3": "…c4! offre le pion parce que Bxc4 peut être suivi de …Qc7 et …Nc5 : toutes les pièces noires deviennent actives pendant que les Blancs ont encore besoin de temps pour développer. Jouer …Qc7 d’abord est la version prudente, mais donne aux Blancs un tempo pour organiser le centre et roquer.",
-    "4": "…b5! soutient la pointe avancée c4, gagne de l’espace à l’aile dame et force les Blancs à résoudre des problèmes immédiats avant de finir leur développement. …cxb3 est la libération tentante : elle échange votre pion le plus avancé et permet aux Blancs de reprendre vers le centre.",
-    "5": "…Bxf3! enlève le cavalier qui défend e5 et aide la préparation du roque ; après gxf3, …Ne7-f5 donne aux Noirs du jeu actif contre la position endommagée du roi blanc. Le tranquille …Be7 laisse les Blancs consolider par Nbd2, et le pion de plus devient un vrai avantage.",
-    "6": "Le développement est du temps. Le temps ne se stocke pas : si vous ne le convertissez pas en pression, lignes ouvertes ou dommage structurel, l’adversaire roque et l’avantage disparaît."
-   },
-   "options": {
-    "6": [
-     "Ouvrir des lignes et créer des menaces maintenant, avant que le défenseur finisse de développer",
-     "Finir d’abord le développement, puis utiliser le temps gagné pour gagner un pion",
-     "Échanger les pièces vers une finale, où l’avance de développement dure le plus longtemps"
-    ]
-   }
-  },
-  "middlegame-imbalances-king-safety": {
-   "title": "Sécurité du roi : concrète, pas automatique",
-   "intro": "La sécurité du roi n’est pas un slogan de liste. C’est une comparaison concrète entre force d’attaque et temps de fuite : peut-on atteindre le roi, peut-il s’enfuir, et que se passe-t-il si le centre s’ouvre ?",
-   "steps": [
-    "La sécurité du roi est concrète, pas une obéissance à des slogans. Les pions avancés noirs semblent effrayants, mais la dame, les tours et les fous noirs dorment. Demandez quel roi peut réellement être attaqué, pas quelle position semble seulement dangereuse.",
-    "Les Blancs jouent. Sortez votre roi du centre et connectez les tours.",
-    "Un roi non roqué n’est pas faible en soi. Il devient une cible quand le centre peut s’ouvrir ou qu’un défenseur clé peut être cloué. Ici, la colonne e et le fou e7 comptent : si les Noirs roquent négligemment, le fou peut rester sans défense.",
-    "Les Blancs jouent. Utilisez la colonne e pour rendre l’évacuation du roi noir inconfortable.",
-    "Les Blancs jouent. Le roi noir n’est pas roqué et le cavalier a5 est exposé. Faites aller la position vite.",
-    "Les Blancs jouent. Le roi noir est au centre et ses pièces sont lâches. Frappez avant …O-O.",
-    "Quand un roi central devient-il une vraie cible ?"
-   ],
-   "why": {
-    "1": "O-O-O! est sûr parce que l’orage de pions noir n’a aucune pièce derrière lui. Le roi quitte le centre, la tour arrive en d1 et le roi noir devient le plus vulnérable. Be2 est naturel, mais laisse le roi blanc exactement là où une explosion centrale peut le frapper.",
-    "3": "Qe2! s’aligne avec le fou e7. Si les Noirs roquent simplement, le roi cesse de défendre le fou et les Blancs peuvent le prendre. Développer par Bf4 est tentant, mais permet aux Noirs de résoudre tous leurs problèmes par …O-O. Le clouage gagne du temps et maintient le roi central au centre des problèmes.",
-    "4": "b4! attaque le cavalier a5 et prépare a4, ouvrant l’aile dame avant que les Noirs puissent jouer …Ne7 et …O-O. Nb3 est également fort, mais b4 est la version la plus forçante. Un coup calme comme Re2 donne aux Noirs les deux temps nécessaires pour évacuer le roi.",
-    "5": "Nc6! frappe e7 et exploite l’impossibilité pour le roi de roquer en sécurité. Si …bxc6, les Blancs ont Qd8+! Bxd8 Rxd8+ avec une invasion centrale décisive. Une retraite comme Nf3 conserve la pièce, mais donne aux Noirs le tempo nécessaire pour …O-O.",
-    "6": "Un roi central est un déséquilibre dynamique. Il compte quand des colonnes ouvertes, des défenseurs lâches ou une avance de développement peuvent créer des menaces concrètes avant que le roque ne les résolve."
-   },
-   "options": {
-    "6": [
-     "Quand des lignes centrales et des pièces actives peuvent l’atteindre avant sa fuite",
-     "Chaque fois que le roi est au centre, même si toutes les lignes sont fermées",
-     "Seulement quand il existe déjà un mat forcé ; sinon, ignorez le roi"
-    ]
-   }
-  },
-  "middlegame-imbalances-statics": {
-   "title": "Statique contre dynamique",
-   "intro": "Les avantages statiques — structure, cases faibles, meilleures pièces mineures — tendent à durer. Les avantages dynamiques — développement, activité, attaque — s’évaporent. La bataille stratégique est souvent une lutte pour savoir quelle horloge tourne le plus vite.",
-   "steps": [
-    "Identifiez d’abord qui possède chaque type d’avantage. Les Noirs ont une pression durable contre c4 ; les Blancs ont une énergie temporaire au centre et au roi. Le camp statique veut ralentir le jeu. Le camp dynamique veut l’accélérer.",
-    "Les Noirs jouent. Les Blancs menacent f5 et une explosion au roi. Protégez votre pression à long terme en arrêtant le plan dynamique.",
-    "Quand une faiblesse structurelle est condamnée, ne la donnez pas. Vendez-la. Le pion c4 des Blancs ne peut être défendu, donc il avance et achète espace, temps et énergie centrale en échange de cicatrices structurelles. La compensation dynamique est une décision, pas un accident.",
-    "Les Blancs jouent. Le pion c4 est attaqué par les deux pièces mineures noires. Obtenez le meilleur prix possible pour lui.",
-    "Les Noirs jouent. Les Blancs veulent une usure technique lente contre le pion arriéré c6 — mais leur roi est encore au centre.",
-    "Les Noirs jouent. Les Blancs veulent h5, une cible fixe en h6 et une usure technique lente. Choisissez la solution dynamique.",
-    "Quelle est la différence essentielle entre avantages statiques et dynamiques ?"
-   ],
-   "why": {
-    "1": "…f5! gèle le pion f blanc, bloque le fou e3 et refuse e4 aux pièces mineures blanches. La cible statique c4 sera encore là demain. …Qa4 est tentant car il attaque c4 aussitôt, mais f5 libère tours, fou et cavalier blancs exactement au moment où ils prennent vie.",
-    "3": "c5! accepte des pions c doublés ou isolés seulement parce que le coup gagne de l’espace et donne au centre des possibilités dynamiques. Qa4 est la défense passive qui échoue : le pion tombe quand même et les Blancs ont dépensé un temps pour rien. Si une faiblesse doit mourir, faites payer les funérailles à l’adversaire.",
-    "4": "…c5! transforme le pion arriéré en soldat dynamique et frappe d4 avant que les Blancs puissent accumuler lentement. …Be7 est la solution statique : solide, mais elle accepte la faiblesse à long terme pendant que les Blancs organisent Rc1 et la pression. Ici, le roi central exige de la vitesse.",
-    "5": "…h5! arrête h4-h5, contrôle g4 et prépare …c5. Les Blancs peuvent passer du temps à gagner le pion par Nf4xh5, mais alors la rupture centrale et les pièces actives noires prennent le dessus. …h6 est la réponse statique et échoue contre h5, quand le pion devient exactement la cible voulue par les Blancs.",
-    "6": "Aucune famille n’est moralement meilleure. Les avantages statiques donnent du temps mais peuvent ne jamais devenir actifs ; les avantages dynamiques exigent un usage immédiat. Les grands joueurs demandent quel type ils possèdent avant de choisir un plan."
-   },
-   "options": {
-    "6": [
-     "Les avantages statiques durent ; les dynamiques doivent être convertis avant de s’évaporer",
-     "Les avantages statiques gagnent toujours parce que les faiblesses comptent plus que l’activité",
-     "Les avantages dynamiques gagnent toujours parce que l’initiative compte plus que la structure"
-    ]
-   }
-  },
-  "middlegame-imbalances-targets": {
-   "title": "Cibles et prophylaxie",
-   "intro": "Chaque déséquilibre se termine par une question : qu’est-ce que je vais attaquer, et que veut mon adversaire ? Les plans forts désignent une cible réellement accessible et coupent d’abord le meilleur contre-jeu adverse.",
-   "steps": [
-    "Un plus qui ne donne pas de jeu n’est qu’une promesse. La saine majorité blanche à l’aile roi ne bougera pas avant longtemps, tandis que les fous noirs attendent …f5. Le conseil de Silman : changer la structure pour que les Noirs aient une cible que les Blancs peuvent atteindre dès aujourd’hui.",
-    "Les Blancs jouent. Préparez l’échange qui laisse aux Noirs un pion d6 à défendre.",
-    "La prophylaxie commence par la question : que veut l’adversaire ? Les Noirs rêvent de …d5, qui transformerait le pion arriéré d6 en centre mobile. Si les Blancs arrêtent d’abord cette rupture, d6 reste une faiblesse statique pour le reste de la partie.",
-    "Les Blancs jouent. Arrêtez …d5 et commencez à frapper d6 en un seul coup.",
-    "Les Blancs jouent. Les Noirs ont un pion d isolé. Échangez l’une des pièces qui le rendent actif.",
-    "Les Blancs jouent. Le pion isolé d5 est la cible, mais le fou c2 ne le frappe pas encore. Amenez une pièce de plus.",
-    "Qu’est-ce qui rend un plan fort ?"
-   ],
-   "why": {
-    "1": "Rd1! prépare Bxd6 : après …cxd6, les pions noirs ne sont plus doublés, mais d6 devient une cible arriérée sur une colonne ouverte, et c4 ajoutera de l’espace. Les Blancs renoncent à une majorité abstraite pour un plan concret. Nc3 développe normalement et laisse les Noirs libres de jouer …f5.",
-    "3": "Ra2! se dirige vers d2 : la tour contrôle la colonne d contre …d5 et s’ajoute à la pression sur d6. Leko a poursuivi par Re1-d1 et Qa3. Qa1 attaque a5 tout de suite, mais relâche le centre et les Noirs se libèrent par …d5.",
-    "4": "Nh4! force l’échange des fous de cases blanches. Contre un pion isolé, chaque échange de pièces mineures retire de l’activité à son propriétaire et rapproche le pion d’une pure faiblesse. Rc1 est utile, mais laisse aux Noirs leur fou actif h5.",
-    "5": "Bb1! commence la route a3 et Ba2, où le fou rejoint l’attaque contre d5. Bb3 se heurte à …Nxb3, et b4 affaiblit la colonne c après …Na6. Une retraite tranquille peut être le coup le plus agressif quand elle amène une pièce sur la cible.",
-    "6": "Les déséquilibres disent où regarder ; une cible dit quoi faire. La prophylaxie garde cette cible fixe en supprimant la rupture libératrice adverse avant d’empiler les pièces."
-   },
-   "options": {
-    "6": [
-     "Il vise une cible accessible et arrête d’abord la meilleure idée adverse",
-     "Il garde chaque déséquilibre favorable, même si aucun ne donne de jeu",
-     "Il attaque là où le plus de pièces peuvent bouger vite"
-    ]
-   }
+  "lessons": {
+    "middlegame-imbalances-read": {
+      "title": "Lis les déséquilibres, puis planifie",
+      "intro": "Un déséquilibre est toute vraie différence entre les deux positions : pièces mineures, pions, espace, colonnes, cases, matériel, développement, sécurité du roi. Fais d’abord la liste : le plan en découle, pas de ton humeur.",
+      "steps": [
+        "Liste les déséquilibres d'abord ; le plan suit.",
+        "Coup de cavalier servant la liste.",
+        "Cavalier installé en f5, visant d6."
+      ],
+      "why": {
+        "1": "Ng3 vise f5, un poste qu'aucun pion n'attaque ; depuis f5 il vise d6, la case du bloqueur."
+      }
+    },
+    "middlegame-imbalances-knights": {
+      "title": "Cavaliers : avant-postes, routes, retraites",
+      "intro": "Un cavalier ne vaut que par sa case. Il veut un avant-poste qu’aucun pion adverse ne peut attaquer, et il reculera volontiers pour l’atteindre. Demande-toi : où doit aller ce cavalier, et comment y arrive-t-il ?",
+      "steps": [
+        "Les trous sont des maisons de cavaliers : recule pour chasser les défenseurs.",
+        "Recule le cavalier : chasse le défenseur.",
+        "Cavalier redirigé vers c6, attaquant la tour."
+      ],
+      "why": {
+        "1": "Nb8 vise c6, attaquant la tour d4 qui garde f4. Dès que la tour bouge, f4 tombe."
+      }
+    },
+    "middlegame-imbalances-bishops": {
+      "title": "Fous : actifs, mauvais, de couleurs opposées",
+      "intro": "Un fou se juge à ses diagonales. Les pions de sa propre couleur en font un « grand pion » ; les lignes ouvertes en font un missile. Les fous se réveillent rarement seuls : il faut leur ouvrir la route.",
+      "steps": [
+        "Tes pions bloquent le fou : casse la chaîne.",
+        "Réveille le fou g2 : casse le centre.",
+        "Centre ouvert — diagonale du fou vivante."
+      ],
+      "why": {
+        "1": "e4 échange les pions centraux, ouvrant le fou g2 et la colonne d. Après dxe4 Nxe4, le fou vise à travers e4."
+      }
+    },
+    "middlegame-imbalances-bishop-knight": {
+      "title": "Fou contre cavalier",
+      "intro": "Ce sont les pions et les cases qui décident quelle pièce mineure est meilleure. Les lignes ouvertes favorisent les fous ; les pions fixés et les avant-postes permanents favorisent les cavaliers. L’art consiste à diriger les échanges pour garder la meilleure.",
+      "steps": [
+        "Échange vers cavalier contre mauvais fou.",
+        "Échange les fous, garde le meilleur cavalier.",
+        "Mauvais fou enfermé par ses pions."
+      ],
+      "why": {
+        "1": "Bxc5 retire le meilleur fou noir ; les pions tombent en c5/e5 et bloquent l'autre. Le cavalier d5 domine maintenant."
+      }
+    },
+    "middlegame-imbalances-pawns": {
+      "title": "Structure de pions : crée des cibles, pas des trous",
+      "intro": "Les pions ne reculent pas. Chaque poussée abandonne des cases pour toujours, et chaque faiblesse fixe devient une cible future. Lis d’abord le squelette de pions : il dit quoi attaquer, quoi préserver et quel levier change la position.",
+      "steps": [
+        "Structure faible : attaque chaque pion fixé.",
+        "Frappe les deux pions faibles à la fois.",
+        "Les deux faiblesses sous le feu à la fois."
+      ],
+      "why": {
+        "1": "Qa5 attaque a3 et c3 ; le cavalier e5 presse déjà c4. Les Blancs ne peuvent pas tout couvrir."
+      }
+    },
+    "middlegame-imbalances-space": {
+      "title": "Espace : prenez-le, puis combattez-le",
+      "intro": "L’espace est la liberté de mouvement de vos pièces. Avoir plus d’espace ne sert que s’il restreint les pièces ennemies ou soutient un plan ; quand vous êtes à l’étroit, les ruptures de pions sont les issues de secours.",
+      "steps": [
+        "Plus d'espace : referme, ne les libère pas.",
+        "Prends l'espace : referme le centre maintenant.",
+        "Espace refermé — les Noirs restent à l'étroit."
+      ],
+      "why": {
+        "1": "d5 gagne de l'espace, fixe d6 et restreint les deux fous. Attendre laisse les Noirs liquider votre tenaille."
+      }
+    },
+    "middlegame-imbalances-files": {
+      "title": "Tours : colonnes, cases d’entrée et cibles",
+      "intro": "Une tour sans colonne n’est qu’une spectatrice. Mais une colonne ouverte n’est pas un prix en soi : elle compte quand votre tour peut pénétrer, presser une faiblesse ou clouer les pièces ennemies à la défense.",
+      "steps": [
+        "Colonne ouverte exige une cible : dame derrière les tours.",
+        "Dame derrière les tours : empile sur d6.",
+        "Dame en file derrière les tours sur la colonne d."
+      ],
+      "why": {
+        "1": "Qd1 fait de la place aux tours, la dame soutient l'invasion depuis derrière. Dame en d5 bloque ses propres tours."
+      }
+    },
+    "middlegame-imbalances-material": {
+      "title": "Le matériel et sa compensation",
+      "intro": "Le matériel est puissant, mais ce n’est qu’un déséquilibre. Un pion ou une pièce vaut la peine d’être pris quand l’activité adverse peut être contenue — et refusé quand la capture donne une nouvelle vie à l’autre armée.",
+      "steps": [
+        "Prends le matériel si la compensation n'est pas prouvée.",
+        "Compensation mince : capture, consolide.",
+        "Matériel pris — compensation non prouvée."
+      ],
+      "why": {
+        "1": "Bxe5 retire le pion avancé ; les Blancs manquent de développement ou d'attaque pour le payer. Prends et consolide."
+      }
+    },
+    "middlegame-imbalances-development": {
+      "title": "Développement et initiative",
+      "intro": "Une avance de développement s’évapore quand l’adversaire finit de développer. L’initiative est l’art de dépenser cette avance temporaire en coups forçants, lignes ouvertes et problèmes que le défenseur n’a pas le temps de résoudre.",
+      "steps": [
+        "L'avance de développement expire : menace maintenant.",
+        "Roi au centre : attaque le fou, menace maintenant.",
+        "Fou chassé pendant que le roi reste au centre."
+      ],
+      "why": {
+        "1": "g4 frappe le fou h5 pendant que le roi n'a pas roqué ; Bg6 permet une pression Nc4 avant le roque noir."
+      }
+    },
+    "middlegame-imbalances-king-safety": {
+      "title": "Sécurité du roi : concrète, pas automatique",
+      "intro": "La sécurité du roi n’est pas un slogan de liste. C’est une comparaison concrète entre force d’attaque et temps de fuite : peut-on atteindre le roi, peut-il s’enfuir, et que se passe-t-il si le centre s’ouvre ?",
+      "steps": [
+        "Roi au centre faible seulement si des lignes l'atteignent.",
+        "Petit roque long : sécurité concrète, pas de slogan.",
+        "Roi en sécurité, tour centrale — concret, pas un slogan."
+      ],
+      "why": {
+        "1": "O-O-O est sûr : la tempête noire n'a pas de pièces derrière, la tour va en d1, l'énergie se tourne vers le roi e8."
+      }
+    },
+    "middlegame-imbalances-statics": {
+      "title": "Statique contre dynamique",
+      "intro": "Les avantages statiques — structure, cases faibles, meilleures pièces mineures — tendent à durer. Les avantages dynamiques — développement, activité, attaque — s’évaporent. La bataille stratégique est souvent une lutte pour savoir quelle horloge tourne le plus vite.",
+      "steps": [
+        "Les cibles statiques attendent ; arrête les dynamiques d'abord.",
+        "Côté statique : gèle leur plan dynamique.",
+        "Plan dynamique gelé — cible statique attend."
+      ],
+      "why": {
+        "1": "f5 gèle le pion f, bloque le fou e3 et refuse e4. La cible c4 attend ; l'explosion dynamique non."
+      }
+    },
+    "middlegame-imbalances-targets": {
+      "title": "Cibles et prophylaxie",
+      "intro": "Chaque déséquilibre se termine par une question : qu’est-ce que je vais attaquer, et que veut mon adversaire ? Les plans forts désignent une cible réellement accessible et coupent d’abord le meilleur contre-jeu adverse.",
+      "steps": [
+        "Cible atteignable bat avantage abstrait.",
+        "Prépare Bxd6 : crée la cible du jour.",
+        "Cible d6 créée — l'abstrait devient concret."
+      ],
+      "why": {
+        "1": "Rd1 prépare Bxd6 ; après cxd6, d6 est une cible arriérée sur colonne ouverte. La majorité abstraite devient concrète."
+      }
+    }
   }
- }
 }

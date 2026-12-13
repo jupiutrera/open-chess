@@ -1553,20 +1553,28 @@
       "gym-streak-15": "Odpowiedz poprawnie 15 razy z rzędu w jednej rundzie",
       "gym-score-20": "Zdobądź 20 lub więcej w jednej rundzie",
       "gym-days-3": "Trenuj w siłowni notacji 3 dni z rzędu",
-      "gym-days-7": "Trenuj w siłowni notacji 7 dni z rzędu"
+      "gym-days-7": "Trenuj w siłowni notacji 7 dni z rzędu",
+      "underpromotion": "Promuj pionka na skoczka, wieżę lub gońca zamiast hetmana",
+      "queen-promotions-10": "Promuj 10 pionków na hetmany",
+      "queen-promotions-50": "Promuj 50 pionków na hetmany"
     },
     "stats": {
       "games": "Rozegrane partie",
       "lessons": "Ukończone lekcje",
       "level": "Poziom",
-      "streak": "Seria dni"
+      "streak": "Seria dni",
+      "queens": "Promocje do hetmana",
+      "underpromotions": "Słabe promocje"
     },
     "gym-first-round": "Pierwsza runda na siłowni",
     "gym-perfect-run": "Idealna runda",
     "gym-streak-15": "15 poprawnych z rzędu",
     "gym-score-20": "20 w jednej rundzie",
     "gym-days-3": "3 dni treningu z rzędu",
-    "gym-days-7": "Tydzień siłowni"
+    "gym-days-7": "Tydzień siłowni",
+    "underpromotion": "Słaba promocja!",
+    "queen-promotions-10": "Królowa ×10",
+    "queen-promotions-50": "Królowa ×50"
   },
   "notation": {
     "title": "Siłownia notacji",

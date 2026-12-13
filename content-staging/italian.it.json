@@ -10,189 +10,73 @@
       "title": "L’italiano: alfiere, centro, f7",
       "intro": "Il gioco italiano è semplice da imparare e ricco da giocare: sviluppa in fretta, punta l’alfiere su f7 e poi colpisci il centro con c3 e d4 prima che il Nero sia pronto.",
       "steps": [
-        "Bc4 è la firma. L’alfiere guarda direttamente f7, l’unico pedone del campo nero difeso solo dal re. Non stai ancora attaccando: stai accumulando pressione.",
-        "Il Nero ti imita con …Bc5. Ora c3 è la spina dorsale dell’italiano: prepara d4, quando i tuoi due pedoni centrali colpiscono e5 e l’alfiere c5 in una sola mossa.",
-        "Perché spendere una mossa per c3 se blocca il tuo cavallo b1?",
+        "Ac4 accumula pressione su f7 — il re, unico difensore.",
         "Tocca al Bianco. Scegli la mossa tranquilla che dà spina dorsale all’italiano.",
-        "Questa è la vera lotta dell’italiano. Il Nero ha preso e4, ma tu hai arroccato e la colonna e è aperta. Sviluppo e rotture centrali sono la tua ricchezza, non il pedone temporaneamente perso.",
-        "Perché il Bianco ha arroccato invece di difendere il cavallo c3?",
-        "La difesa dei due cavalli è il contrattacco nero: …Nf6 attacca il tuo pedone e4 invece di copiarti. Scegli il tuo stile: il solido d3 oppure il più tagliente Ng5, che punta ancora a f7.",
-        "Il gambetto Evans è l’italiano al massimo volume: b4 devia l’alfiere perché c3 e d4 arrivino ancora più in fretta. Compri tempo e centro; non stai regalando un pedone.",
-        "Ricostruisci l'italiana centrale dalla prima mossa, fino alla posizione con la colonna e aperta.",
-        "Il Nero ha catturato in d4. Scegli la ripresa che mantiene vivo il centro italiano."
+        "Il Nero ha catturato in d4. Scegli la ripresa che mantiene vivo il centro italiano.",
+        "Centro vivo: cxd4 mantiene tensione e pressione."
       ],
       "why": {
-        "2": "d4 guadagna spazio con tempo. Il cavallo può svilupparsi via d2 o a3; un centro ampio e lo sviluppo rapido contano molto più della sua casa preferita.",
-        "3": "c3! Non attacchi ancora: carichi la molla. Poi d4 colpisce il centro, guadagna spazio e obbliga il Nero a decidere prima di completare lo sviluppo.",
-        "5": "L’italiano è un’apertura di iniziativa. Arroccare toglie l’inchiodatura, attiva la torre in e1 e chiede al Nero se l’avidità valesse il ritardo di sviluppo.",
-        "9": "cxd4! ripristina il centro ampio e apre la colonna c per la pressione. Riprendere verso il centro è il vero scopo di aver giocato prima c3."
+        "1": "c3! Non attacchi ancora: carichi la molla. Poi d4 colpisce il centro, guadagna spazio e obbliga il Nero a decidere prima di completare lo sviluppo.",
+        "2": "cxd4! ripristina il centro ampio e apre la colonna c per la pressione. Riprendere verso il centro è il vero scopo di aver giocato prima c3."
       },
-      "options": {
-        "2": [
-          "Il centro vale più di una casa perfetta per un cavallo",
-          "Prepara soprattutto Db3 per colpire f7 prima che il Nero arrocchi corto",
-          "Offre all’alfiere in c4 una ritirata sicura in c2 se viene attaccato"
-        ],
-        "5": [
-          "Per guadagnare tempo: la colonna e aperta e il vantaggio di sviluppo sono la vera minaccia",
-          "Perché il cavallo in c3 non era mai in pericolo, quindi non serviva difenderlo",
-          "Soprattutto per la sicurezza del re, prima che il Nero apra il centro con ...d5"
-        ]
-      },
-      "notes": {
-        "8": {
-          "0": "e4 occupa subito il centro.",
-          "2": "Nf3 sviluppa attaccando e5.",
-          "4": "Bc4 punta su f7.",
-          "6": "c3 carica la spinta centrale.",
-          "8": "d4 colpisce prima che il Nero sia pronto.",
-          "10": "Riprendi verso il centro.",
-          "12": "Nc3 sviluppa con la minaccia di pressione centrale.",
-          "14": "Arrocca e lascia lavorare la colonna e aperta."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "1": "Il Nero occupa spazio centrale e apre la strada agli alfieri; e5 diventa un bersaglio e con Nf3 lo attacchi subito.",
-          "3": "Il Nero difende e5 e sviluppa, ma blocca il pedone c; con Bc4 il tuo alfiere resta puntato su f7.",
-          "5": "Il Nero rispecchia il tuo alfiere attivo e punta f2, ma lascia d4 come bersaglio; c3 prepara quella spinta centrale.",
-          "7": "Il Nero sviluppa e attacca e4, ma lascia il centro in tensione; la tua spinta d4 conta più della difesa passiva.",
-          "9": "Il Nero scioglie la tensione per evitare di essere schiacciato, ma apre la strada al pedone c3; ricattura verso il centro.",
-          "11": "Il Nero dà scacco per disturbare lo sviluppo e inchiodare il cavallo; Nc3 accetta l'inchiodatura perché l'arrocco la spezza.",
-          "13": "Il Nero prende un pedone e centralizza il cavallo, ma resta indietro nello sviluppo; arrocca e apri la colonna e."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "italian-2": {
       "title": "Piani italiani: inchiodature e rotture",
       "intro": "L’italiano tranquillo non è passivo. Costruisci un centro flessibile, inchiodi pezzi che non possono fuggire e scegli il momento esatto in cui d5 cambia tutta la posizione.",
       "steps": [
-        "Nel Giuoco Pianissimo mantieni la tensione con d3 invece di liberare tutto con d4. I cavalli spesso viaggiano b1-d2-f1-g3, più vicini al re nero mentre il centro resta elastico.",
-        "Bg5 inchioda il cavallo f6 contro la donna nera. L’inchiodatura non è decorativa: Nd5 aggiunge un secondo attaccante e il Nero deve calcolare attorno a un cavallo che non può muoversi.",
+        "Tensione del Giuoco: d3 mantiene elastico il centro, i cavalli si ricollocano.",
         "Il Nero ha scacciato i pezzi inchiodati con …h6. Punisci l’inchiodatura prima che scompaia.",
-        "Perché un’inchiodatura è utile anche senza guadagno di materiale immediato?",
-        "Se …h6 tiene il tuo alfiere fuori da g5, cambia piano. Be3 offre il cambio; se il Nero prende, fxe3 apre la colonna f, e Qe1-g3 più Nh4 diventa un piano diretto contro il re.",
-        "Perché i giocatori dell’italiano inseriscono spesso la tranquilla a3?",
         "Non riprendere automaticamente. I pezzi neri sono aggrovigliati: colpisci subito il centro.",
-        "Gioca dalla prima mossa fino alla posizione centrale intricata dove d5 diventa la spinta decisiva.",
-        "L'inchiodatura è in posizione e il Nero ha giocato …d6. Aggiungi un secondo attaccante sul cavallo inchiodato."
+        "L'inchiodatura è in posizione e il Nero ha giocato …d6. Aggiungi un secondo attaccante sul cavallo inchiodato.",
+        "Cd5 aggiunto: il cavallo inchiodato non può muoversi, il colpo entra."
       ],
       "why": {
-        "2": "Nxf6+! apre il re perché il cavallo inchiodato doveva essere catturato. Dopo …gxf6, Bxh6 vince il pedone e lascia il re nero nudo sulle case scure.",
-        "3": "Un pezzo inchiodato è un difensore congelato. Puoi accumulare pressione, migliorare tutti gli altri pezzi e liberare la tensione solo quando la tattica ti favorisce.",
-        "5": "L’alfiere di case chiare è l’anima dell’apertura. a3 fa sì che …Na5 non lo cambi più; l’alfiere scivola in a2 e continua a guardare la grande diagonale.",
-        "6": "d5! attacca il cavallo prima che il Nero consolidi con …d5. La colonna e aperta, i pezzi minori in presa e il tuo vantaggio di spazio diventano un solo attacco.",
-        "8": "Nd5! sfrutta subito l'inchiodatura: il cavallo in f6 non può muoversi senza perdere la donna, così il tuo cavallo arriva al centro con tempo."
+        "1": "Nxf6+! apre il re perché il cavallo inchiodato doveva essere catturato. Dopo …gxf6, Bxh6 vince il pedone e lascia il re nero nudo sulle case scure.",
+        "2": "d5! attacca il cavallo prima che il Nero consolidi con …d5. La colonna e aperta, i pezzi minori in presa e il tuo vantaggio di spazio diventano un solo attacco.",
+        "3": "Nd5! sfrutta subito l'inchiodatura: il cavallo in f6 non può muoversi senza perdere la donna, così il tuo cavallo arriva al centro con tempo."
       },
-      "options": {
-        "3": [
-          "Elimina un difensore e ti lascia scegliere quando aprire la posizione",
-          "Costringe il Nero a rompere subito l’inchiodatura con ...h6 e ...g5",
-          "Garantisce che il cavallo inchiodato cadrà appena si accumulano abbastanza attaccanti"
-        ],
-        "5": [
-          "Dà all’alfiere c4 una casa di fuga in a2",
-          "Vince un pedone in b4",
-          "Impedisce al Nero di sviluppare l’alfiere c8"
-        ]
-      },
-      "notes": {
-        "7": {
-          "0": "e4 occupa subito il centro.",
-          "2": "Nf3 sviluppa attaccando e5.",
-          "4": "Bc4 punta su f7.",
-          "6": "c3 carica la spinta centrale.",
-          "8": "d4 colpisce prima che il Nero sia pronto.",
-          "10": "Riprendi verso il centro.",
-          "12": "Nc3 sviluppa con la minaccia di pressione centrale.",
-          "14": "Arrocca e lascia lavorare la colonna e aperta."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "1": "Il Nero occupa spazio centrale e apre la strada agli alfieri; e5 diventa un bersaglio e con Nf3 lo attacchi subito.",
-          "3": "Il Nero difende e5 e sviluppa, ma blocca il pedone c; con Bc4 il tuo alfiere resta puntato su f7.",
-          "5": "Il Nero rispecchia il tuo alfiere attivo e punta f2, ma lascia d4 come bersaglio; c3 prepara quella spinta centrale.",
-          "7": "Il Nero sviluppa e attacca e4, ma lascia il centro in tensione; la tua spinta d4 conta più della difesa passiva.",
-          "9": "Il Nero scioglie la tensione per evitare di essere schiacciato, ma apre la strada al pedone c3; ricattura verso il centro.",
-          "11": "Il Nero dà scacco per disturbare lo sviluppo e inchiodare il cavallo; Nc3 accetta l'inchiodatura perché l'arrocco la spezza.",
-          "13": "Il Nero prende un pedone e centralizza il cavallo, ma resta indietro nello sviluppo; arrocca e apri la colonna e.",
-          "15": "Il Nero elimina il cavallo attaccante e vince materiale, ma ingarbuglia i propri pezzi; d5 colpisce prima che si coordinino."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "italian-3": {
       "title": "Trappole italiane: l’avidità punita",
       "intro": "L’italiano produce tattiche vere: il Fegato Fritto, il contrattacco Traxler, il Blackburne Shilling e le trappole dell’Evans. Impara le idee senza diventare un giocatore che cerca solo trappole.",
       "steps": [
-        "Dopo Ng5, la naturale …Nxd5 cade nel Fegato Fritto. I giocatori forti scelgono di solito …Na5 o …b5; riprendere “naturalmente” è esattamente ciò che il Bianco spera.",
+        "…Cxd5 cade nel Fegato Fritto — non ricatturare mai naturalmente.",
         "Il Nero ha appena ripreso in d5. Trascina il re allo scoperto prima che possa fuggire.",
-        "Il gambetto Blackburne Shilling: il Nero offre sia il cavallo sia il pedone e5. Che cosa lo punisce?",
         "Il Traxler sta arrivando: il Nero vuole il caos di …Bxf2+. Scegli la cattura che mantiene il controllo.",
         "Il Nero ha catturato avidamente in c3 e la tua torre è attaccata. Non salvarla: punisci il re.",
         "Finisci con l’arma italiana più audace. Offri un pedone per comprare centro e tempo.",
-        "Ricostruisci il percorso dei Due Cavalli dalla prima mossa finché il Nero non entra nella posizione del Fegatello.",
-        "Il Nero ha accettato il pedone Evans. Trasforma l'alfiere deviato in velocità e controllo del centro."
+        "Il Nero ha accettato il pedone Evans. Trasforma l'alfiere deviato in velocità e controllo del centro.",
+        "Tempo convertito: il centro c3–d4 arriva veloce."
       ],
       "why": {
-        "1": "Nxf7! è un sacrificio vero, non un trucco economico: il re deve prendere, poi Qf3+ attacca il re esposto e il cavallo d5. Il Nero sopravvive solo camminando verso il centro.",
-        "2": "Nxd4! prende il pezzo davvero offerto. La trappola è Nxe5? Qg5!, che colpisce cavallo e g2; dopo la cattura corretta, il Nero ha speso tempi muovendo un cavallo invece di sviluppare.",
-        "3": "Bxf7+! è la cattura più pulita. La presa del cavallo permette la famosa tempesta …Bxf2+; prendere con l’alfiere dà prima scacco e tiene sotto il tuo controllo l’esposizione del re.",
-        "4": "Ba3! è il punto di tutta la trappola. L’alfiere impedisce l’arrocco, Re1+ arriva subito dopo, e il re nero resta al centro mentre i tuoi pezzi entrano a fiumi.",
-        "5": "b4! è il gambetto Evans. Se l’alfiere prende, c3 lo attacca mentre costruisci d4; il Nero ha un pedone in più, ma deve risolvere lo sviluppo sotto il fuoco.",
-        "7": "c3! attacca l'alfiere preparando d4. Dopo la ritirata, d4 occupa il centro e il Nero deve difendersi invece di godersi il pedone in più."
+        "1": "Cxf7! è un vero sacrificio: Rxf7 forzato, Df3+ colpisce re e cavallo. I Neri sopravvivono solo avanzando al centro.",
+        "2": "Bxf7+! è la cattura più pulita. La presa del cavallo permette la famosa tempesta …Bxf2+; prendere con l’alfiere dà prima scacco e tiene sotto il tuo controllo l’esposizione del re.",
+        "3": "Ba3! è il punto di tutta la trappola. L’alfiere impedisce l’arrocco, Re1+ arriva subito dopo, e il re nero resta al centro mentre i tuoi pezzi entrano a fiumi.",
+        "4": "b4! è il gambetto Evans. Se l’alfiere prende, c3 lo attacca mentre costruisci d4; il Nero ha un pedone in più, ma deve risolvere lo sviluppo sotto il fuoco.",
+        "5": "c3! attacca l'alfiere preparando d4. Dopo la ritirata, d4 occupa il centro e il Nero deve difendersi invece di godersi il pedone in più."
       },
-      "options": {
-        "2": [
-          "Nxd4 — prendere il cavallo offerto",
-          "Nxe5 — prendere il pedone in presa",
-          "O-O — arroccare e ignorare tutto"
-        ]
-      },
-      "notes": {
-        "6": {
-          "0": "e4 occupa subito il centro.",
-          "2": "Nf3 sviluppa attaccando e5.",
-          "4": "Bc4 punta su f7.",
-          "6": "Ng5 attacca f7 prima che il Nero possa arroccare.",
-          "8": "exd5 apre il centro per l'attacco."
-        }
-      },
-      "theirNotes": {
-        "6": {
-          "1": "Il Nero occupa spazio centrale e apre la strada agli alfieri; e5 diventa un bersaglio e con Nf3 lo attacchi subito.",
-          "3": "Il Nero difende e5 e sviluppa, ma blocca il pedone c; con Bc4 il tuo alfiere resta puntato su f7.",
-          "5": "Il Nero contrattacca e4 invece di copiarti, ma lascia f7 vulnerabile; Ng5 ne approfitta prima dell'arrocco.",
-          "7": "Il Nero blocca l'alfiere e libera i pezzi, sacrificando un pedone per la velocità; exd5 continua ad aprire le linee.",
-          "9": "Il Nero recupera materiale col cavallo, ma finisce sulla linea di fuoco della casa f7; Nxf7 trascina il re allo scoperto."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "italian-setup": {
       "title": "Costruisci l'italiana dalla prima mossa",
       "intro": "Giocherai tu stesso l'impostazione italiana fin dalla prima mossa: prima guidato, poi a memoria, poi contro le difese principali che il Nero sceglie davvero.",
       "steps": [
-        "Questa è l'italiana d'attacco: alfiere in c4, cavallo in f3, poi c3 e d4. Costruiscila prima con le tue mani — la teoria si fissa solo dopo.",
+        "Struttura italiana: Ac4 punta f7, poi c3 e d4 colpiscono.",
         "Gioca l'impostazione italiana principale contro …Bc5. Segui ogni freccia e leggi la spiegazione.",
         "Ora ricostruisci a memoria la stessa variante con …Bc5.",
-        "Perché l'italiana inizia con Nf3 prima che l'alfiere arrivi in c4?",
         "Il Nero sceglie i Due Cavalli con …Nf6. Segui le mosse guidate attraverso la tagliente variante principale.",
         "Ripeti a memoria la variante dei Due Cavalli.",
         "Il Nero difende tranquillamente con …Be7. A memoria, colpisci il centro in modo pulito.",
         "Il Nero sceglie la passiva …d6. A memoria, sfrutta la libertà extra al centro.",
         "Il Nero fianchetta con …g6. A memoria, costruisci il centro ampio.",
-        "Hai giocato l'italiana contro cinque risposte. Le prime tre mosse restano fisse; poi c3–d4 contro …Bc5, Ng5 contro …Nf6, e gioco centrale diretto contro le linee secondarie tranquille."
+        "Cinque risposte: c3–d4, Cg5, o gioco centrale diretto."
       ],
-      "why": {
-        "3": "Nf3 è la mossa che ogni italiana vuole comunque giocare. Attacca e5, sviluppa un pezzo, e la risposta del Nero ti dice se affronterai …Bc5, i Due Cavalli o una linea secondaria."
-      },
-      "options": {
-        "3": [
-          "Sviluppa, attacca e5 e chiede al Nero di dichiarare una difesa",
-          "Prepara subito Cg5, colpendo f7 prima che il Nero possa svilupparsi",
-          "Serve soprattutto a impedire ...Dh4 e a tenere sicuro il lato di re bianco"
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "0": "e4 occupa il centro e apre le linee per entrambi gli alfieri.",
@@ -212,6 +96,16 @@
           "10": "Riprendi verso il centro e apri la colonna e.",
           "12": "Nc3 investe un pedone nello sviluppo rapido."
         },
+        "3": {
+          "0": "e4 occupa subito il centro.",
+          "2": "Nf3 sviluppa attaccando e5.",
+          "4": "Bc4 è il marchio dell'italiana, puntato su f7.",
+          "6": "Contro i Due Cavalli, Ng5 colpisce subito f7.",
+          "8": "exd5 apre le linee prima che il Nero possa arroccare.",
+          "10": "Bb5+ mantiene l'iniziativa con scacco.",
+          "12": "dxc6 squarcia il lato di donna del Nero.",
+          "14": "Be2 mette in sicurezza l'alfiere e completa lo sviluppo."
+        },
         "4": {
           "0": "e4 occupa subito il centro.",
           "2": "Nf3 sviluppa attaccando e5.",
@@ -225,23 +119,13 @@
         "5": {
           "0": "e4 occupa subito il centro.",
           "2": "Nf3 sviluppa attaccando e5.",
-          "4": "Bc4 è il marchio dell'italiana, puntato su f7.",
-          "6": "Contro i Due Cavalli, Ng5 colpisce subito f7.",
-          "8": "exd5 apre le linee prima che il Nero possa arroccare.",
-          "10": "Bb5+ mantiene l'iniziativa con scacco.",
-          "12": "dxc6 squarcia il lato di donna del Nero.",
-          "14": "Be2 mette in sicurezza l'alfiere e completa lo sviluppo."
-        },
-        "6": {
-          "0": "e4 occupa subito il centro.",
-          "2": "Nf3 sviluppa attaccando e5.",
           "4": "Bc4 punta ancora su f7.",
           "6": "Contro la tranquilla …Be7, colpisci subito il centro.",
           "8": "Nxd4 centralizza il cavallo e mantiene la pressione.",
           "10": "Nc3 sviluppa e protegge il cavallo avanzato.",
           "12": "Arrocca: il tuo re lascia il centro aperto."
         },
-        "7": {
+        "6": {
           "0": "e4 occupa subito il centro.",
           "2": "Nf3 sviluppa attaccando e5.",
           "4": "Bc4 punta ancora su f7.",
@@ -250,7 +134,7 @@
           "10": "Nc3 sviluppa e rafforza il centro.",
           "12": "Arrocca prima di aprire altre linee."
         },
-        "8": {
+        "7": {
           "0": "e4 occupa subito il centro.",
           "2": "Nf3 sviluppa attaccando e5.",
           "4": "Bc4 punta ancora su f7.",
@@ -277,6 +161,15 @@
           "9": "Il Nero scioglie la tensione per evitare di essere schiacciato, ma apre la strada al pedone c3; ricattura verso il centro.",
           "11": "Il Nero dà scacco per disturbare lo sviluppo e inchiodare il cavallo; Nc3 accetta l'inchiodatura perché l'arrocco la spezza."
         },
+        "3": {
+          "1": "Il Nero occupa spazio centrale e apre la strada agli alfieri; e5 diventa un bersaglio e con Nf3 lo attacchi subito.",
+          "3": "Il Nero difende e5 e sviluppa, ma blocca il pedone c; con Bc4 il tuo alfiere resta puntato su f7.",
+          "5": "Il Nero contrattacca e4 invece di copiarti, ma lascia f7 vulnerabile; Ng5 ne approfitta prima dell'arrocco.",
+          "7": "Il Nero blocca l'alfiere e libera i pezzi, sacrificando un pedone per la velocità; exd5 continua ad aprire le linee.",
+          "9": "Il Nero conserva il cavallo e attacca il tuo alfiere, ma il cavallo finisce in disparte; Bb5+ sfrutta la confusione sul lato di donna.",
+          "11": "Il Nero cerca di intrappolare il tuo pedone avanzato e conservare materiale, ma indebolisce d6; dxc6 squarcia la struttura.",
+          "13": "Il Nero mantiene i pezzi attivi al prezzo di pedoni rotti; Be2 completa lo sviluppo prima che riesca a sbrogliarsi."
+        },
         "4": {
           "1": "Il Nero occupa spazio centrale e apre la strada agli alfieri; e5 diventa un bersaglio e con Nf3 lo attacchi subito.",
           "3": "Il Nero difende e5 e sviluppa, ma blocca il pedone c; con Bc4 il tuo alfiere resta puntato su f7.",
@@ -289,21 +182,12 @@
         "5": {
           "1": "Il Nero occupa spazio centrale e apre la strada agli alfieri; e5 diventa un bersaglio e con Nf3 lo attacchi subito.",
           "3": "Il Nero difende e5 e sviluppa, ma blocca il pedone c; con Bc4 il tuo alfiere resta puntato su f7.",
-          "5": "Il Nero contrattacca e4 invece di copiarti, ma lascia f7 vulnerabile; Ng5 ne approfitta prima dell'arrocco.",
-          "7": "Il Nero blocca l'alfiere e libera i pezzi, sacrificando un pedone per la velocità; exd5 continua ad aprire le linee.",
-          "9": "Il Nero conserva il cavallo e attacca il tuo alfiere, ma il cavallo finisce in disparte; Bb5+ sfrutta la confusione sul lato di donna.",
-          "11": "Il Nero cerca di intrappolare il tuo pedone avanzato e conservare materiale, ma indebolisce d6; dxc6 squarcia la struttura.",
-          "13": "Il Nero mantiene i pezzi attivi al prezzo di pedoni rotti; Be2 completa lo sviluppo prima che riesca a sbrogliarsi."
-        },
-        "6": {
-          "1": "Il Nero occupa spazio centrale e apre la strada agli alfieri; e5 diventa un bersaglio e con Nf3 lo attacchi subito.",
-          "3": "Il Nero difende e5 e sviluppa, ma blocca il pedone c; con Bc4 il tuo alfiere resta puntato su f7.",
           "5": "Il Nero sviluppa l'alfiere in modo solido ed evita la teoria, ma rinuncia al controgioco; d4 conquista il centro libero.",
           "7": "Il Nero cambia prima di essere travolto, ma cede influenza sul centro; con Nxd4 sviluppi il cavallo guadagnando un tempo.",
           "9": "Il Nero finalmente attacca e4 e sviluppa, ma resta compresso; Nc3 protegge tutto senza rallentare.",
           "11": "Il Nero mette il re al sicuro prima di contrattaccare, ma ti lascia muovere per primo; arrocca anche tu e mantieni la pressione."
         },
-        "7": {
+        "6": {
           "1": "Il Nero occupa spazio centrale e apre la strada agli alfieri; e5 diventa un bersaglio e con Nf3 lo attacchi subito.",
           "3": "Il Nero difende e5 e sviluppa, ma blocca il pedone c; con Bc4 il tuo alfiere resta puntato su f7.",
           "5": "Il Nero rinforza e5 e resta solido, ma chiude l'alfiere camposcuro dietro i pedoni; d4 sfrutta questa passività.",
@@ -311,7 +195,7 @@
           "9": "Il Nero finalmente attacca e4 e sviluppa, ma resta compresso; Nc3 protegge tutto senza rallentare.",
           "11": "Il Nero completa lo sviluppo in modo modesto, ma accetta meno spazio; arrocca prima di aprire ancora più linee."
         },
-        "8": {
+        "7": {
           "1": "Il Nero occupa spazio centrale e apre la strada agli alfieri; e5 diventa un bersaglio e con Nf3 lo attacchi subito.",
           "3": "Il Nero difende e5 e sviluppa, ma blocca il pedone c; con Bc4 il tuo alfiere resta puntato su f7.",
           "5": "Il Nero prepara un fianchetto e la lunga diagonale, ma impiega tempo lontano dal centro; c3 prepara d4.",

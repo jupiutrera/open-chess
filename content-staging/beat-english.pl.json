@@ -4,27 +4,16 @@
       "title": "Zmierz się z angielską od pierwszego ruchu",
       "intro": "Odpowiesz na 1.c4 przez ...e5 i sam zagrasz odwróconą sycylijkę: główne uderzenie ...d5, związanie ...Gb4 oraz gałęzie z powolnym fianchetto.",
       "steps": [
-        "To obraz antyangielski: biały wymienił pionka skrzydłowego na twojego pionka centralnego, ale twój skoczek jest aktywny, rozwój łatwy, a hetman został w domu.",
+        "To obraz antyangielski, biały wymienił pionka skrzydłowego na twojego pionka centralnego.",
         "Graj główną odpowiedź odwróconej sycylijki, posunięcie po posunięciu.",
         "Powtórz z pamięci główną odpowiedź ...d5.",
-        "Dlaczego ...e5 tak bezpośrednio odpowiada na Angielską?",
-        "Biały rozwija oba skoczki. Przejdź pin ...Bb4 i odpowiednio wyczekane pchnięcie ...e4.",
+        "Biały rozwija oba skoczki.",
         "Powtórz z pamięci odpowiedź Angielską z czterema skoczkami.",
-        "Biały utrzymuje małe centrum przez d3. Z pamięci nadal uderzaj ...d5.",
+        "Biały utrzymuje małe centrum przez d3.",
         "Biały od razu gra fianchetto. Poznaj bezpośrednią odpowiedź centralną.",
         "Powtórz z pamięci odpowiedź na wczesne fianchetto.",
-        "Cztery schematy, jedna logika: nie kopiuj Angielskiej. Uderzaj w centrum przez ...d5, odbijaj aktywnie, a pinów lub pchnięć pionków używaj tylko wtedy, gdy zyskują realne tempo."
+        "Cztery schematy, jedna logika: nie kopiuj Angielskiej."
       ],
-      "why": {
-        "3": "Angielska to struktura sycylijska w odwróconych kolorach. ...e5 zajmuje centrum i zmusza Białego do udowodnienia, że dodatkowe tempo ma znaczenie."
-      },
-      "options": {
-        "3": [
-          "Daje Czarnemu odwróconą sycylijkę i nie pozwala Białemu ukryć centrum na zawsze",
-          "Od razu atakuje piona c4 i zmusza białe do obrony przez d3 lub b3",
-          "Uniemożliwia białym fianchetto na g2, bo pion e5 kryje długą przekątną"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Odpowiedz na pionka skrzydłowego pionkiem centralnym; grasz odwróconą sycylijką.",
@@ -44,6 +33,15 @@
           "11": "Rozwiń ostatniego skoczka i naciskaj d4, zanim biały się rozszerzy.",
           "13": "Przygotuj roszadę i utrzymuj gońca elastycznego względem długiej przekątnej."
         },
+        "3": {
+          "1": "Odpowiedz na pionka skrzydłowego pionkiem centralnym; grasz odwróconą sycylijką.",
+          "3": "Rozwijaj się w stronę e4 i d5; ten skoczek należy tutaj, zanim centrum się otworzy.",
+          "5": "Rozwijaj się i walcz o d4; nie naśladuj biernie.",
+          "7": "Wiąż skoczka, który kontroluje e4 i d5.",
+          "9": "Zrób roszadę, zanim napięcie w centrum otworzy linie.",
+          "11": "Teraz posunięcie: ten ruch atakuje skoczka na f3 i zdobywa przestrzeń w centrum.",
+          "13": "Wymień we właściwym momencie i zostaw białego ze zniszczonymi pionkami na skrzydle hetmańskim."
+        },
         "4": {
           "1": "Odpowiedz na pionka skrzydłowego pionkiem centralnym; grasz odwróconą sycylijką.",
           "3": "Rozwijaj się w stronę e4 i d5; ten skoczek należy tutaj, zanim centrum się otworzy.",
@@ -56,28 +54,19 @@
         "5": {
           "1": "Odpowiedz na pionka skrzydłowego pionkiem centralnym; grasz odwróconą sycylijką.",
           "3": "Rozwijaj się w stronę e4 i d5; ten skoczek należy tutaj, zanim centrum się otworzy.",
-          "5": "Rozwijaj się i walcz o d4; nie naśladuj biernie.",
-          "7": "Wiąż skoczka, który kontroluje e4 i d5.",
-          "9": "Zrób roszadę, zanim napięcie w centrum otworzy linie.",
-          "11": "Teraz posunięcie: ten ruch atakuje skoczka na f3 i zdobywa przestrzeń w centrum.",
-          "13": "Wymień we właściwym momencie i zostaw białego ze zniszczonymi pionkami na skrzydle hetmańskim."
-        },
-        "6": {
-          "1": "Odpowiedz na pionka skrzydłowego pionkiem centralnym; grasz odwróconą sycylijką.",
-          "3": "Rozwijaj się w stronę e4 i d5; ten skoczek należy tutaj, zanim centrum się otworzy.",
           "5": "Uderz natychmiast i zmusz białego do wymiany pionka skrzydłowego na twojego pionka centralnego.",
           "7": "Odbij skoczkiem, nie hetmanem, żeby nie stracić tempa.",
           "9": "Utrzymuj skoczka aktywnego, unikaj wymian i pilnuj c4 oraz d5.",
           "11": "Rozwiń ostatniego skoczka i naciskaj d4, zanim biały się rozszerzy."
         },
-        "7": {
+        "6": {
           "1": "Odpowiedz na pionka skrzydłowego pionkiem centralnym; grasz odwróconą sycylijką.",
           "3": "Uderz, zanim fianchetto będzie wygodne; przestrzeń w centrum to twoja rekompensata.",
           "5": "Rozwijaj się z tempem, atakując pionka d5, a hetmana trzymaj w domu.",
           "7": "Odbij skoczkiem i scentralizuj go bez odsłaniania hetmana.",
           "9": "Utrzymuj skoczka aktywnego i pilnuj osłabionych jasnych pól wokół c4."
         },
-        "8": {
+        "7": {
           "1": "Odpowiedz na pionka skrzydłowego pionkiem centralnym; grasz odwróconą sycylijką.",
           "3": "Uderz, zanim fianchetto będzie wygodne; przestrzeń w centrum to twoja rekompensata.",
           "5": "Rozwijaj się z tempem, atakując pionka d5, a hetmana trzymaj w domu.",
@@ -104,6 +93,15 @@
           "10": "Biały się rozwija, kontroluje e5 i przygotowuje roszadę.",
           "12": "Biały zabezpiecza króla przed ekspansją na skrzydle hetmańskim."
         },
+        "3": {
+          "0": "Biały atakuje d5 ze skrzydła, ukrywając centralną strukturę pionków.",
+          "2": "Biały się rozwija i dodaje drugiego kontrolera d5 oraz e4.",
+          "4": "Biały rozwija się bezpośrednio i próbuje kontrolować e4, zanim się posuniesz.",
+          "6": "Biały przygotowuje Bg2, licząc, że długa przekątna zdyscyplinuje twoje centrum.",
+          "8": "Biały kończy fianchetto i obserwuje twoje pionki centralne.",
+          "10": "Biały robi roszadę, zanim użyje pionków skrzydła hetmańskiego.",
+          "12": "Białe skaczą do przodu, atakując e4 i licząc na to, że twój pion stanie się nadmiernie wysunięty."
+        },
         "4": {
           "0": "Biały atakuje d5 ze skrzydła, ukrywając centralną strukturę pionków.",
           "2": "Biały się rozwija i dodaje drugiego kontrolera d5 oraz e4.",
@@ -116,28 +114,19 @@
         "5": {
           "0": "Biały atakuje d5 ze skrzydła, ukrywając centralną strukturę pionków.",
           "2": "Biały się rozwija i dodaje drugiego kontrolera d5 oraz e4.",
-          "4": "Biały rozwija się bezpośrednio i próbuje kontrolować e4, zanim się posuniesz.",
-          "6": "Biały przygotowuje Bg2, licząc, że długa przekątna zdyscyplinuje twoje centrum.",
-          "8": "Biały kończy fianchetto i obserwuje twoje pionki centralne.",
-          "10": "Biały robi roszadę, zanim użyje pionków skrzydła hetmańskiego.",
-          "12": "Białe skaczą do przodu, atakując e4 i licząc na to, że twój pion stanie się nadmiernie wysunięty."
-        },
-        "6": {
-          "0": "Biały atakuje d5 ze skrzydła, ukrywając centralną strukturę pionków.",
-          "2": "Biały się rozwija i dodaje drugiego kontrolera d5 oraz e4.",
           "4": "Biały utrzymuje małe centrum i czeka na twój plan, zanim się zobowiąże.",
           "6": "Biały wymienia pionka skrzydłowego na twojego pionka centralnego i liczy, że odbijesz źle.",
           "8": "Biały przygotowuje gońca na długiej przekątnej bez osłabiania króla.",
           "10": "Biały kończy fianchetto i naciska twojego scentralizowanego skoczka."
         },
-        "7": {
+        "6": {
           "0": "Biały atakuje d5 ze skrzydła, ukrywając centralną strukturę pionków.",
           "2": "Biały od razu robi fianchetto i chce, by goniec rządził na długiej przekątnej.",
           "4": "Biały wymienia pionka skrzydłowego na twojego pionka centralnego i zaprasza hetmana do odbicia.",
           "6": "Biały kończy fianchetto i naciska twojego scentralizowanego skoczka.",
           "8": "Biały się rozwija i atakuje skoczka, zanim ten się zadomowi."
         },
-        "8": {
+        "7": {
           "0": "Biały atakuje d5 ze skrzydła, ukrywając centralną strukturę pionków.",
           "2": "Biały od razu robi fianchetto i chce, by goniec rządził na długiej przekątnej.",
           "4": "Biały wymienia pionka skrzydłowego na twojego pionka centralnego i zaprasza hetmana do odbicia.",
@@ -150,110 +139,31 @@
       "title": "Użyj odwróconej sycylijki",
       "intro": "Angielska chce kontroli bez zobowiązania. Twoja odpowiedź to zobowiązanie z celem: wymień jej piona skrzydłowego na centrum, naciskaj c3 i pchaj e4 tylko wtedy, gdy wspiera to taktyka.",
       "steps": [
-        "Odwrócona sycylijka to nie pasywna kopia. Biały ma dodatkowe tempo, więc musisz wykorzystać przestrzeń w centrum i szybki rozwój, zanim długa diagonala stanie się silna.",
-        "Dlaczego Czarny powinien odbić na d5 skoczkiem, a nie hetmanem?",
+        "Odwrócona sycylijka to nie pasywna kopia.",
         "Biały właśnie wymienił pionka c. Wybierz czyste odbicie.",
-        "Goniec na b4 atakuje c3, więc skoczek jest związany. Teraz ...e4 uderza w skoczka na f3 i zdobywa przestrzeń w centrum; wyczucie czasu jest najważniejsze.",
+        "Goniec na b4 atakuje c3, więc skoczek jest związany.",
         "Wykorzystaj nacisk na c3 i rozpocznij kontratak w centrum.",
-        "Odtwórz z pamięci główną odwróconą sycylijkę z ...d5.",
-        "Gdy goniec najpierw atakuje c3, posunięcie pionem nabiera siły; bez tego nacisku ...e4 jest tylko celem. Ta różnica jest sednem pokonania elastycznego systemu angielskiego."
+        "Gdy goniec najpierw atakuje c3, posunięcie pionem nabiera siły."
       ],
       "why": {
-        "1": "Qxd5 wyprowadza hetmana za wcześnie i zaprasza Nxd5 lub tempo Nc3. Nxd5 utrzymuje płynny rozwój i zostawia wymianę pionka skrzydłowego Białego bez celu.",
-        "2": "...Nxd5! centralizuje figurę i chroni hetmana. Biały musi teraz udowodnić, że długa diagonala ma znaczenie, zanim Czarny dokończy rozwój.",
-        "4": "...e4! jest silne, ponieważ atakuje skoczka na f3 i zdobywa przestrzeń w centrum, zanim fianchetto białego przejmie kontrolę nad szachownicą."
-      },
-      "options": {
-        "1": [
-          "Skoczek centralizuje się, nie dając Białemu darmowych tempi rozwoju",
-          "Hetman nie może odbić na d5 z powodu związania na linii d",
-          "Skoczka na d5 żaden biały pion nie przegoni już do końca partii"
-        ]
-      },
-      "notes": {
-        "5": {
-          "1": "Odpowiedz na pionka skrzydłowego pionkiem centralnym; grasz odwróconą sycylijką.",
-          "3": "Rozwijaj się w stronę e4 i d5; ten skoczek należy tutaj, zanim centrum się otworzy.",
-          "5": "Uderz natychmiast i zmusz białego do wymiany pionka skrzydłowego na twojego pionka centralnego.",
-          "7": "Odbij skoczkiem, nie hetmanem, żeby nie stracić tempa.",
-          "9": "Utrzymuj skoczka aktywnego, unikaj wymian i pilnuj c4 oraz d5.",
-          "11": "Rozwiń ostatniego skoczka i naciskaj d4, zanim biały się rozszerzy.",
-          "13": "Przygotuj roszadę i utrzymuj gońca elastycznego względem długiej przekątnej."
-        }
-      },
-      "theirNotes": {
-        "5": {
-          "0": "Biały atakuje d5 ze skrzydła, ukrywając centralną strukturę pionków.",
-          "2": "Biały się rozwija i dodaje drugiego kontrolera d5 oraz e4.",
-          "4": "Biały przygotowuje Bg2, licząc, że długa przekątna zdyscyplinuje twoje centrum.",
-          "6": "Biały wymienia pionka skrzydłowego na twojego pionka centralnego i liczy, że odbijesz źle.",
-          "8": "Biały stawia gońca na długiej przekątnej i naciska twojego skoczka.",
-          "10": "Biały się rozwija, kontroluje e5 i przygotowuje roszadę.",
-          "12": "Biały zabezpiecza króla przed ekspansją na skrzydle hetmańskim."
-        }
+        "1": "...Nxd5! centralizuje figurę i chroni hetmana. Biały musi teraz udowodnić, że długa diagonala ma znaczenie, zanim Czarny dokończy rozwój.",
+        "3": "...e4! jest silne, ponieważ atakuje skoczka na f3 i zdobywa przestrzeń w centrum, zanim fianchetto białego przejmie kontrolę nad szachownicą."
       }
     },
     "beat-english-2": {
       "title": "Pułapki angielskiej odwrócone",
       "intro": "Gracze angielskiej nastawiają się na hetmańskie odbicia, przedwczesne posunięcia pionów i bierne kopiowanie. Poznaj te sygnały, utrzymaj aktywność odwróconej sycylijki i karz luźne skoki skoczków.",
       "steps": [
-        "Pierwszą przynętą jest odbicie hetmanem. Biały chce Qxd5, by hetman stał się celem ruchów rozwojowych. Odbicie skoczkiem usuwa pułapkę.",
-        "Przejdź z pamięci bezpieczną drogę wczesnego fianchetto i zauważ przynętę na hetmana.",
-        "Co jest sygnałem ostrzegawczym po cxd5 Białego?",
-        "Przedwczesne Nd5 wygląda groźnie, ale skoczek nie ma wsparcia. Czarny może go zaatakować, najpierw grając e4, zamieniając skok Białego w cel taktyczny.",
-        "Biały za wcześnie wskoczył na d5. Goń skoczki i zbierz luźną figurę.",
-        "Pułapka nadmiernego rozciągnięcia działa w obie strony. ...e4 jest silne, ponieważ atakuje skoczka na f3 i zdobywa przestrzeń; następnie ...Bxc3 osłabia skrzydło hetmańskie białego, zanim pion zostanie otoczony.",
-        "Przejdź z pamięci linię ...Bb4 i ...e4, w tym odpowiednio wyczekaną wymianę.",
-        "Skoczek uciekł na g5. Uszkodź strukturę obrońców, zanim Biały otoczy e4.",
-        "Zasada przeciw Angielskiej to aktywna precyzja. Odbijaj figurami, uderzaj d5, zanim fianchetto przejmie kontrolę, i pchaj pionki tylko wtedy, gdy zyskują tempo. Wtedy elastyczność Białego staje się błądzeniem."
+        "Pierwszą przynętą jest odbicie hetmanem. Biały chce Qxd5, by hetman stał się celem ruchów rozwojowych.",
+        "Przedwczesne Nd5 wygląda groźnie, ale skoczek nie ma wsparcia.",
+        "Goń skoczki i zbierz luźną figurę.",
+        "Pułapka nadmiernego rozciągnięcia działa w obie strony.",
+        "Uszkodź strukturę obrońców, zanim Biały otoczy e4.",
+        "Zasada przeciw Angielskiej to aktywna precyzja."
       ],
       "why": {
-        "2": "Sama wymiana jest normalna, ale odbicie ma znaczenie. Hetman na d5 daje Białemu darmowe tempi rozwoju; skoczek na d5 jest po prostu dobrze ustawiony.",
-        "4": "...e4! atakuje skoczka. Jeśli drugi skoczek białych wskoczy na g5, ...Nxd5 usuwa intruza; po cxd5 ...Qxg5 wygrywa skoczka na g5.",
-        "7": "...Bxc3! osłabia skrzydło hetmańskie białego. Biały bije, rozdzielając piony, a pion e4 zyskuje czas, by stać się siłą, a nie celem."
-      },
-      "options": {
-        "2": [
-          "Biały zaprasza odbicie hetmanem, które traci tempo",
-          "Białe otwierają linię c, by zdobyć c7 przez Ha4 i Wc1",
-          "Skoczek z f6 musi się natychmiast cofnąć, zanim e4 go złapie"
-        ]
-      },
-      "notes": {
-        "1": {
-          "1": "Odpowiedz na pionka skrzydłowego pionkiem centralnym; grasz odwróconą sycylijką.",
-          "3": "Uderz, zanim fianchetto będzie wygodne; przestrzeń w centrum to twoja rekompensata.",
-          "5": "Rozwijaj się z tempem, atakując pionka d5, a hetmana trzymaj w domu.",
-          "7": "Odbij skoczkiem i scentralizuj go bez odsłaniania hetmana.",
-          "9": "Utrzymuj skoczka aktywnego i pilnuj osłabionych jasnych pól wokół c4."
-        },
-        "6": {
-          "1": "Odpowiedz na pionka skrzydłowego pionkiem centralnym; grasz odwróconą sycylijką.",
-          "3": "Rozwijaj się w stronę e4 i d5; ten skoczek należy tutaj, zanim centrum się otworzy.",
-          "5": "Rozwijaj się i walcz o d4; nie naśladuj biernie.",
-          "7": "Wiąż skoczka, który kontroluje e4 i d5.",
-          "9": "Zrób roszadę, zanim napięcie w centrum otworzy linie.",
-          "11": "Teraz posunięcie: ten ruch atakuje skoczka na f3 i zdobywa przestrzeń w centrum.",
-          "13": "Wymień we właściwym momencie i zostaw białego ze zniszczonymi pionkami na skrzydle hetmańskim."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Biały atakuje d5 ze skrzydła, ukrywając centralną strukturę pionków.",
-          "2": "Biały od razu robi fianchetto i chce, by goniec rządził na długiej przekątnej.",
-          "4": "Biały wymienia pionka skrzydłowego na twojego pionka centralnego i zaprasza hetmana do odbicia.",
-          "6": "Biały kończy fianchetto i naciska twojego scentralizowanego skoczka.",
-          "8": "Biały się rozwija i atakuje skoczka, zanim ten się zadomowi."
-        },
-        "6": {
-          "0": "Biały atakuje d5 ze skrzydła, ukrywając centralną strukturę pionków.",
-          "2": "Biały się rozwija i dodaje drugiego kontrolera d5 oraz e4.",
-          "4": "Biały rozwija się bezpośrednio i próbuje kontrolować e4, zanim się posuniesz.",
-          "6": "Biały przygotowuje Bg2, licząc, że długa przekątna zdyscyplinuje twoje centrum.",
-          "8": "Biały kończy fianchetto i obserwuje twoje pionki centralne.",
-          "10": "Biały robi roszadę, zanim użyje pionków skrzydła hetmańskiego.",
-          "12": "Białe skaczą do przodu, atakując e4 i licząc na to, że twój pion stanie się nadmiernie wysunięty."
-        }
+        "2": "...e4! atakuje skoczka. Jeśli drugi skoczek białych wskoczy na g5, ...Nxd5 usuwa intruza; po cxd5 ...Qxg5 wygrywa skoczka na g5.",
+        "4": "...Bxc3! osłabia skrzydło hetmańskie białego. Biały bije, rozdzielając piony, a pion e4 zyskuje czas, by stać się siłą, a nie celem."
       }
     }
   },

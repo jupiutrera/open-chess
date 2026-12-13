@@ -1553,20 +1553,28 @@
       "gym-streak-15": "在一轮之内连续答对 15 次",
       "gym-score-20": "在一轮训练中得到 20 分或更多",
       "gym-days-3": "连续 3 天在记谱训练馆训练",
-      "gym-days-7": "连续 7 天在记谱训练馆训练"
+      "gym-days-7": "连续 7 天在记谱训练馆训练",
+      "underpromotion": "把兵升变为马、车或象，而不是后",
+      "queen-promotions-10": "把10个兵升变为后",
+      "queen-promotions-50": "把50个兵升变为后"
     },
     "stats": {
       "games": "对局数",
       "lessons": "已完成课程",
       "level": "等级",
-      "streak": "连续天数"
+      "streak": "连续天数",
+      "queens": "升变为后的次数",
+      "underpromotions": "欠升变次数"
     },
     "gym-first-round": "训练馆第一轮",
     "gym-perfect-run": "完美的一轮",
     "gym-streak-15": "连续答对 15 次",
     "gym-score-20": "一轮拿下 20 分",
     "gym-days-3": "连续训练 3 天",
-    "gym-days-7": "训练馆一整周"
+    "gym-days-7": "训练馆一整周",
+    "underpromotion": "欠升变！",
+    "queen-promotions-10": "女王制造者 ×10",
+    "queen-promotions-50": "女王制造者 ×50"
   },
   "notation": {
     "title": "记谱训练馆",

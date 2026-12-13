@@ -4,26 +4,15 @@
       "title": "Affronte la Nimzo-Indienne dès le premier coup",
       "intro": "La Nimzo-Indienne cloue ton cavalier c3 et propose un marché : la paire de fous contre des pions doublés. Ta réponse est 4.Qc2 et a3 : garde les pions sains, gagne la paire de fous, et joue sur la colonne c et au centre.",
       "steps": [
-        "Voici la position que tu veux : les pions de l'aile dame sont sains, la paire de fous est à toi, et les perceuses …c5 et …e5 des Noirs sont sous contrôle. Le jeu blanc est calme et à long terme.",
-        "Joue la ligne principale classique 4.Qc2. Suis les flèches et lis pourquoi chaque coup est joué.",
+        "Voici la position que tu veux, les pions de l'aile dame sont sains.",
+        "Joue la ligne principale classique 4.Qc2.",
         "Maintenant de mémoire. Même ligne, sans flèches.",
-        "Pourquoi les Blancs reprennent-ils avec Qxc3 plutôt que bxc3 ?",
-        "Les Noirs frappent avec …c5. Suis les flèches : dxc5, a3, et le piège b4.",
+        "Les Noirs frappent avec …c5.",
         "La ligne …c5 de mémoire.",
         "Les Noirs jouent …d5. De mémoire : cxd5, Bg5, Bh4, e3.",
-        "Les Noirs plantent …Ne4 et poussent …f5. De mémoire : Qc2, e3, Nh3, Be2.",
-        "Quatre essais noirs, une seule méthode blanche : Qc2, a3, Qxc3, puis développe et joue b4 ou e4. La Nimzo est un marché — ton travail est de t'assurer d'en avoir la meilleure moitié."
+        "Les Noirs plantent …Ne4 et poussent …f5.",
+        "Quatre essais noirs, une seule méthode blanche, Qc2, a3, Qxc3."
       ],
-      "why": {
-        "3": "bxc3 te donne des pions c doublés et une aile dame abîmée — exactement ce que veut le joueur de Nimzo. Qxc3 garde la structure propre, et la dame en c3 soutient c4 et contrôle la colonne c. La paire de fous est la compensation ; ne la jette pas avec une reprise négligente."
-      },
-      "options": {
-        "3": [
-          "Il garde les pions sains et la dame active en c3",
-          "Il gagne un pion, puisque la colonne c s’ouvre contre le pion c7",
-          "Il évite la paire de fous, de toute façon faible dans les positions fermées"
-        ]
-      },
       "notes": {
         "1": {
           "0": "d4 revendique le centre.",
@@ -49,6 +38,16 @@
           "16": "Be2 met le fou à l'abri des trucs …Ne4.",
           "18": "O-O : roi en sécurité ; la paire de fous est l'atout à long terme."
         },
+        "3": {
+          "0": "d4 revendique le centre.",
+          "2": "c4 construit l'espace d'aile dame que la Nimzo veut questionner.",
+          "4": "Nc3 est le cavalier que le fou de la Nimzo veut clouer.",
+          "6": "Qc2 est le classique : la dame défend c3 et prépare a3.",
+          "8": "dxc5 gagne un pion et ouvre la colonne d pour la dame.",
+          "10": "a3 pose la question au fou immédiatement.",
+          "12": "Qxc3 reprend avec la dame, gardant les pions sains.",
+          "14": "b4 ! piège le cavalier a6 et garde le pion de plus."
+        },
         "4": {
           "0": "d4 revendique le centre.",
           "2": "c4 construit l'espace d'aile dame que la Nimzo veut questionner.",
@@ -64,22 +63,12 @@
           "2": "c4 construit l'espace d'aile dame que la Nimzo veut questionner.",
           "4": "Nc3 est le cavalier que le fou de la Nimzo veut clouer.",
           "6": "Qc2 est le classique : la dame défend c3 et prépare a3.",
-          "8": "dxc5 gagne un pion et ouvre la colonne d pour la dame.",
-          "10": "a3 pose la question au fou immédiatement.",
-          "12": "Qxc3 reprend avec la dame, gardant les pions sains.",
-          "14": "b4 ! piège le cavalier a6 et garde le pion de plus."
-        },
-        "6": {
-          "0": "d4 revendique le centre.",
-          "2": "c4 construit l'espace d'aile dame que la Nimzo veut questionner.",
-          "4": "Nc3 est le cavalier que le fou de la Nimzo veut clouer.",
-          "6": "Qc2 est le classique : la dame défend c3 et prépare a3.",
           "8": "cxd5 ouvre le centre et fixe le pion d5 noir.",
           "10": "Bg5 cloue le cavalier f6 et lutte pour e4.",
           "12": "Bh4 maintient le clouage après …h6.",
           "14": "e3 ouvre le fou et prépare Be2."
         },
-        "7": {
+        "6": {
           "0": "d4 revendique le centre.",
           "2": "c4 construit l'espace d'aile dame que la Nimzo veut questionner.",
           "4": "Nc3 est le cavalier que le fou de la Nimzo veut clouer.",
@@ -115,6 +104,15 @@
           "15": "…d6 retient e4 et prépare …Nbd7.",
           "17": "…Nbd7 soutient …c5 et …e5."
         },
+        "3": {
+          "1": "…Nf6 contrôle e4.",
+          "3": "…e6 ouvre le fou et garde …d5 et …Bb4 disponibles.",
+          "5": "…Bb4 cloue le cavalier et lutte pour e4.",
+          "7": "…c5 conteste d4 et ouvre la position pour la paire de fous.",
+          "9": "…O-O : les Noirs roquent avant que le centre ne s'ouvre.",
+          "11": "…Bxc3+ vend le fou contre des dégâts structurels.",
+          "13": "…Na6 attaque le pion c5 et prépare …Nxc5."
+        },
         "4": {
           "1": "…Nf6 contrôle e4.",
           "3": "…e6 ouvre le fou et garde …d5 et …Bb4 disponibles.",
@@ -128,21 +126,12 @@
           "1": "…Nf6 contrôle e4.",
           "3": "…e6 ouvre le fou et garde …d5 et …Bb4 disponibles.",
           "5": "…Bb4 cloue le cavalier et lutte pour e4.",
-          "7": "…c5 conteste d4 et ouvre la position pour la paire de fous.",
-          "9": "…O-O : les Noirs roquent avant que le centre ne s'ouvre.",
-          "11": "…Bxc3+ vend le fou contre des dégâts structurels.",
-          "13": "…Na6 attaque le pion c5 et prépare …Nxc5."
-        },
-        "6": {
-          "1": "…Nf6 contrôle e4.",
-          "3": "…e6 ouvre le fou et garde …d5 et …Bb4 disponibles.",
-          "5": "…Bb4 cloue le cavalier et lutte pour e4.",
           "7": "…d5 prend le centre et conteste c4.",
           "9": "…exd5 reprend et garde un pion en d5.",
           "11": "…h6 chasse le fou et lui demande de se déclarer.",
           "13": "…O-O : les Noirs roquent avant que le centre ne s'ouvre."
         },
-        "7": {
+        "6": {
           "1": "…Nf6 contrôle e4.",
           "3": "…e6 ouvre le fou et garde …d5 et …Bb4 disponibles.",
           "5": "…Bb4 cloue le cavalier et lutte pour e4.",
@@ -159,134 +148,26 @@
       "title": "Nimzo-Indienne : la paire de fous et la perceuse b4",
       "intro": "Le joueur de Nimzo abandonne la paire de fous pour abîmer tes pions. Si tu gardes les pions sains, les deux fous deviennent une arme à long terme — et les pions de l'aile dame noire deviennent des cibles.",
       "steps": [
-        "Ta paire de fous n'a pas de tactique immédiate ; sa force est la menace d'une bonne finale. La perceuse …c5 des Noirs est le principal égalisateur. Réponds-lui par dxc5 et b4, pas par une défense passive.",
-        "Pourquoi b4 regagne-t-il le pion c5 ?",
-        "L'autre plan noir est …Ne4 et …f5. Le cavalier en e4 est agaçant, mais c'est aussi une cible. e3 lui ôte g3, et Nh3–f4 le défie directement.",
-        "Les Noirs soutiennent le cavalier e4 avec …f5. Trouve le coup tranquille qui ôte au cavalier sa meilleure case.",
-        "Pourquoi e3 est-il meilleur que f3 ici ?",
-        "Reconstruis la ligne principale classique depuis le premier coup, en finissant sur la position O-O.",
-        "Les Noirs ont joué …b6 pour développer le fou. Trouve le coup de cavalier qui file vers f4 et défie le cavalier e4."
+        "Ta paire de fous n'a pas de tactique immédiate.",
+        "Trouve le coup tranquille qui ôte au cavalier sa meilleure.",
+        "Trouve le coup de cavalier qui file vers f4 et.",
+        "Nh3 ! réoriente le cavalier vers f4, d'où il attaque le cavalier e4 et soutient."
       ],
       "why": {
-        "1": "b4 ! attaque le cavalier a6 et défend c5 avec le fou c1. Le cavalier n'a aucune bonne case — …Nxb4 reçoit cxb4 — et les Noirs doivent passer du temps à se dépêtrer. Voilà comment un sacrifice de pion positionnel devient un gain structurel.",
-        "3": "e3 ! stoppe …Nxg3 et prépare Be2 et Nh3–f4. Le cavalier en e4 n'a pas de retraite sûre, et chaque échange aide le camp qui a la paire de fous. Les coups tranquilles gagnent les batailles positionnelles.",
-        "4": "f3 pousse un pion devant ton roi et laisse quand même g3 disponible au cavalier. e3 est le coup professionnel : il couvre g3, ouvre le fou et garde l'abri du roi intact. Contre la Nimzo, les petites faiblesses sont permanentes.",
-        "6": "Nh3 ! réoriente le cavalier vers f4, d'où il attaque le cavalier e4 et soutient d5. Le cavalier e4 n'a pas de case confortable, et la paire de fous se renforce à chaque échange."
-      },
-      "options": {
-        "1": [
-          "Il attaque le cavalier en a6 et protège le pion c5 avec le fou",
-          "Il piège la dame noire en a5, donc les Noirs doivent rendre le pion",
-          "Il force un échange de dames, après quoi le pion c5 ne peut plus être défendu"
-        ],
-        "4": [
-          "Il couvre g3 et garde le roi à l’abri — f3 affaiblirait le roi et permettrait quand même …Cxg3",
-          "Il gagne tout de suite le cavalier e4, car après e3 le cavalier n’a plus de case sûre",
-          "f3 ne fait qu’envoyer le cavalier sur une meilleure case, alors que e3 libère la dame vers c2"
-        ]
-      },
-      "notes": {
-        "5": {
-          "0": "d4 revendique le centre.",
-          "2": "c4 construit l'espace d'aile dame que la Nimzo veut questionner.",
-          "4": "Nc3 est le cavalier que le fou de la Nimzo veut clouer.",
-          "6": "Qc2 est le classique : la dame défend c3 et prépare a3.",
-          "8": "a3 pose la question au fou immédiatement.",
-          "10": "Qxc3 reprend avec la dame, gardant les pions sains.",
-          "12": "Nf3 développe et contrôle e5.",
-          "14": "e3 ouvre le fou et prépare Be2.",
-          "16": "Be2 met le fou à l'abri des trucs …Ne4.",
-          "18": "O-O : roi en sécurité ; la paire de fous est l'atout à long terme."
-        }
-      },
-      "theirNotes": {
-        "5": {
-          "1": "…Nf6 contrôle e4.",
-          "3": "…e6 ouvre le fou et garde …d5 et …Bb4 disponibles.",
-          "5": "…Bb4 cloue le cavalier et lutte pour e4.",
-          "7": "…O-O : les Noirs roquent avant que le centre ne s'ouvre.",
-          "9": "…Bxc3+ abandonne la paire de fous pour abîmer la structure blanche.",
-          "11": "…b6 prépare …Bb7 et la grande diagonale.",
-          "13": "…Bb7 vise e4 et la grande diagonale.",
-          "15": "…d6 retient e4 et prépare …Nbd7.",
-          "17": "…Nbd7 soutient …c5 et …e5."
-        }
+        "1": "e3 ! stoppe …Nxg3 et prépare Be2 et Nh3–f4. Le cavalier en e4 n'a pas de retraite sûre, et chaque échange aide le camp qui a la paire de fous.",
+        "2": "Nh3 ! réoriente le cavalier vers f4, d'où il attaque le cavalier e4 et soutient d5."
       }
     },
     "beat-nimzo-2": {
       "title": "Pièges de la Nimzo : le filet b4 et l'antidote e3",
       "intro": "Le joueur de Nimzo a deux appâts favoris : …c5–…Na6 pour gagner le pion c5, et …Ne4–…f5 pour étouffer ton fou. Apprends le filet b4 et l'antidote e3, et les deux appâts deviennent tes chances.",
       "steps": [
-        "Le …Na6 des Noirs semble naturel : il attaque c5 et prépare …Nxc5. Mais le cavalier est loin de chez lui, et b4 retourne la chasse. C'est le piège que les Blancs tendent, pas celui qu'ils évitent.",
-        "Rejoue la ligne …c5, en finissant avec le filet b4. De mémoire.",
-        "Quel est le signe avant-coureur que le …Na6 des Noirs est allé trop loin ?",
-        "Déclenche le filet : trouve le coup de pion qui piège le cavalier a6 et garde le pion de plus.",
-        "Le …Ne4–…f5 des Noirs semble agressif. Quel est le danger pour les Blancs ?",
-        "Rejoue la ligne …Ne4, cette fois en finissant sur la configuration Be2–Nh3. De mémoire.",
-        "La Nimzo est une ouverture positionnelle, et ses pièges sont positionnels aussi : un cavalier au bord, un cavalier en e4, un pion en c5. Réponds avec b4, e3 et Nh3, et la paire de fous fait le reste."
+        "Le …Na6 des Noirs semble naturel : il attaque c5 et prépare …Nxc5.",
+        "Déclenche le filet : trouve le coup de pion qui.",
+        "La Nimzo est une ouverture positionnelle, et ses pièges sont positionnels aussi."
       ],
       "why": {
-        "2": "Un cavalier en a6 n'est bon que s'il peut sauter en c5 ou b4 avec du soutien. Ici b4 lui ôte les deux cases et le fou en c1 défend c5. Le signe avant-coureur est un cavalier sans case d'avancée — c'est là que tu l'attaques.",
-        "3": "b4 ! attaque le cavalier et défend c5. Si …Nxb4, cxb4 gagne une pièce ; si le cavalier recule, les Blancs ont un pion de plus, propre, avec la paire de fous. Le piège est sain parce que chaque essai noir perd du matériel.",
-        "4": "Le cavalier en e4 vise g3 et f2. S'il atterrit en g3, il touche le fou en e2 et la tour h1 — la tactique classique de la Nimzo. L'antidote n'est pas la panique : e3 ôte g3, et Nh3–f4 défie le cavalier."
-      },
-      "options": {
-        "2": [
-          "Le cavalier est au bord et le pion c5 est défendu par le fou",
-          "Les Noirs n’ont pas roqué, donc le roi reste exposé sur la colonne e",
-          "Les Blancs ont plus d’espace, donc chaque coup de cavalier noir perd du temps"
-        ],
-        "4": [
-          "Le cavalier e4 peut sauter en g3 et échanger le fou qui défend le roi",
-          "Les Noirs menacent mat en h2 avec la dame et le cavalier e4 ensemble",
-          "Les Blancs vont perdre la dame sur une attaque à la découverte le long de la diagonale a5–e1"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "d4 revendique le centre.",
-          "2": "c4 construit l'espace d'aile dame que la Nimzo veut questionner.",
-          "4": "Nc3 est le cavalier que le fou de la Nimzo veut clouer.",
-          "6": "Qc2 est le classique : la dame défend c3 et prépare a3.",
-          "8": "dxc5 gagne un pion et ouvre la colonne d pour la dame.",
-          "10": "a3 pose la question au fou immédiatement.",
-          "12": "Qxc3 reprend avec la dame, gardant les pions sains.",
-          "14": "b4 ! piège le cavalier a6 et garde le pion de plus."
-        },
-        "5": {
-          "0": "d4 revendique le centre.",
-          "2": "c4 construit l'espace d'aile dame que la Nimzo veut questionner.",
-          "4": "Nc3 est le cavalier que le fou de la Nimzo veut clouer.",
-          "6": "Qc2 est le classique : la dame défend c3 et prépare a3.",
-          "8": "a3 pose la question au fou immédiatement.",
-          "10": "Qxc3 reprend avec la dame, gardant les pions sains.",
-          "12": "Qc2 recule et garde la dame active.",
-          "14": "e3 ! stoppe …Nxg3 et prépare Be2 sans affaiblir le roi.",
-          "16": "Nh3 réoriente le cavalier vers f4, d'où il défie le cavalier e4.",
-          "18": "Be2 développe et prépare Nf4."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "…Nf6 contrôle e4.",
-          "3": "…e6 ouvre le fou et garde …d5 et …Bb4 disponibles.",
-          "5": "…Bb4 cloue le cavalier et lutte pour e4.",
-          "7": "…c5 conteste d4 et ouvre la position pour la paire de fous.",
-          "9": "…O-O : les Noirs roquent avant que le centre ne s'ouvre.",
-          "11": "…Bxc3+ vend le fou contre des dégâts structurels.",
-          "13": "…Na6 attaque le pion c5 et prépare …Nxc5."
-        },
-        "5": {
-          "1": "…Nf6 contrôle e4.",
-          "3": "…e6 ouvre le fou et garde …d5 et …Bb4 disponibles.",
-          "5": "…Bb4 cloue le cavalier et lutte pour e4.",
-          "7": "…O-O : les Noirs roquent avant que le centre ne s'ouvre.",
-          "9": "…Bxc3+ abandonne la paire de fous pour abîmer la structure blanche.",
-          "11": "…Ne4 plante le cavalier au centre et vise g3.",
-          "13": "…f5 soutient le cavalier et commence un amass à l'aile roi.",
-          "15": "…b6 prépare …Bb7 et garde le centre flexible.",
-          "17": "…Bb7 développe et presse e4."
-        }
+        "1": "b4 ! attaque le cavalier et défend c5."
       }
     }
   },

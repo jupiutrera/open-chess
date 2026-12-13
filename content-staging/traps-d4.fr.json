@@ -1,856 +1,303 @@
 {
  "lessons": {
   "traps-d4-qg-a": {
-   "title": "Pièges du Gambit Dame I",
-   "intro": "Cinq pièges classiques du Gambit Dame : clouages illusoires, filets de dame cachés, sous-promotion et chaînes de pions empoisonnés. Joue chaque appât à la main, repère le signal d'alarme, déclenche-le, puis emprunte la voie sûre.",
+   "title": "Le faux clouage",
+   "intro": "Cinq pièges du Gambit Dame : faux clouages, filets de dame, sous-promotion, pions empoisonnés.",
    "steps": [
-    "Le clouage est illusoire : le cavalier f6 des Noirs prend en d5, et si tu prends la dame, Bb4+ force Qd2 puis Bxd2+, et les Noirs ont une pièce de plus. Méfie-toi de Bg5 qui incite à jouer Nxd5 avant d'avoir développé tes pièces. Avec les Blancs, joue e3 et continue ton développement au lieu de prendre en d5.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Blancs pensent que Nxd5 gagne un pion car ton cavalier semble cloué. Quel est le signal d'alarme ?",
+    "Le clouage est faux : …Cxd5, et Fb4+ regagne la dame.",
     "Les Blancs viennent de prendre en d5. Punis le faux clouage.",
-    "Maintenant, mets-toi à la place des Blancs. Suis la voie sûre : développe d'abord, et ne considère jamais le clouage comme un gain automatique.",
-    "Les Noirs utilisent ...dxc4 puis la prise intermédiaire ...cxd3 pour que ton naturel Bd3 devienne une pièce perdue. Méfie-toi de la dame en a5, du fou en b4 et de la tension des pions contre c4. Avec les Blancs, joue le modeste Be2 pour que d3 ne devienne jamais une cible tactique.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Blancs s'apprêtent à jouer le Bd3 automatique. Quel élément devrait faire sonner l'alarme ?",
-    "Les Blancs ont joué le Bd3 naturel mais imprudent. Tendez le piège de Cambridge Springs.",
-    "Éloigne les Blancs du piège : le calme Be2 poursuit le développement sans mettre le pied sur la case tactique.",
-    "Le pion noir arrive en f2 avec échec et se promeut en cavalier en g1 avec échec, ce qui fait sortir ton roi. Méfie-toi du coin de l'Albin en d4 quand tu joues e3 et que les Noirs peuvent répondre ...Bb4+ et ...dxe3. Avec les Blancs, joue Nf3 et g3 et n'ouvre jamais e3 trop tôt.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Blancs peuvent gagner votre fou avec Bxb4. Pourquoi la capture est-elle encore dangereuse ?",
-    "Les Blancs ont pris le fou. Libérez la célèbre sous-promotion de Lasker.",
-    "Maintenant, joue avec les Blancs. La voie sûre, c'est Nf3 et un développement calme, pas de tout prendre à vue.",
-    "Les Blancs sacrifient en d5 ; après cxd5, Bc7 enferme la dame noire derrière ses propres pièces. Méfie-toi de ...f5, qui supprime le dernier défenseur flexible de d5. Avec les Noirs, recule avec ...Ndf6 pour que e4 et d5 restent couverts.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Noirs veulent ...f5 pour maintenir le fier cavalier en e4. Quel coût caché devrait alarmer les Noirs ?",
-    "Les Noirs ont soutenu le cavalier par ...f5. Tendez le piège de Rubinstein.",
-    "Sauve les Noirs : la clé est ...Ndf6, qui couvre les cases centrales au lieu de les affaiblir avec ...f5.",
-    "Le coup noir ...cxb5 ouvre la grande diagonale, puis Qf3 des Blancs attaque la tour a8 prisonnière. Méfie-toi de ...b5 et ...c6 pour garder un pion pendant que tes pièces de l'aile dame restent chez elles. Avec les Noirs, joue ...Nf6 et ...e6, en rendant le pion et en développant.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Noirs sont prêts à reprendre par cxb5. Pourquoi ce coup naturel est-il dangereux ?",
-    "Les Noirs ont repris en b5 et ouvert la diagonale. Frappez avant que la tour puisse bouger.",
-    "Maintenant, joue avec les Noirs : prends, rends, développe. La règle sûre du GDA : ne jamais passer l'ouverture à défendre un pion de plus."
+    "Fb4+ — l’échec regagne la dame, une pièce de plus."
    ],
    "why": {
-    "2": "Après Nxd5, tu peux bouger le cavalier « cloué ». Si les Blancs prennent ta dame, Bb4+ force le roi ou la dame et les Noirs récupèrent la dame blanche avec une pièce de plus.",
-    "3": "Nxd5! sacrifie la dame seulement un instant. Bb4+ est le point clé : les Blancs ne peuvent pas répondre proprement à l'échec, et les Noirs en sortent avec une pièce d'avance.",
-    "7": "La tactique de Cambridge Springs est une double attaque par captures : ...dxc4 attaque le fou en d3, et après Bxf6 le coup intermédiaire ...cxd3 laisse les Noirs avec un avantage matériel.",
-    "8": "L'ordre compte. D'abord ...dxc4!, puis ...cxd3! entre les captures. Les Blancs perdent la bataille de la paire de fous et les Noirs gagnent une pièce pour rien.",
-    "12": "Le pion passé est tout l'intérêt de l'Albin. Après exf2+, il atteint f2, et fxg1=N+ est une promotion en cavalier avec échec, pas une promotion en dame.",
-    "13": "exf2+ garde le pion en vie, puis fxg1=N+ promeut en cavalier avec échec. Le roi des Blancs est attiré au dehors et l'attaque des Noirs devient écrasante.",
-    "17": "Une fois f5 joué, c6 est le seul pion couvrant d5. Nxd5 ! exploite la surcharge, car cxd5 permet Bc7 et la dame noire est piégée par ses propres pièces.",
-    "18": "Nxd5 ! est un sacrifice positionnel. Si les Noirs reprennent, Bc7 enferme la dame en d8 derrière ses propres pièces ; les Noirs doivent céder du matériel pour la sauver.",
-    "22": "Après cxb5, la ligne de f3 à a8 est dégagée. Qf3 attaque la tour, et les Noirs ne peuvent la défendre sans offrir du matériel.",
-    "23": "Qf3 ! frappe a8 aussitôt. Nc6 bloque la ligne, mais alors Qxc6+ gagne simplement le cavalier ; l'avidité à conserver le pion a coûté du matériel."
-   },
-   "options": {
-    "2": [
-     "Le clouage est faux : Bxd8 permet un échec intermédiaire gagnant",
-     "Le cavalier d5 se fait piéger plus tard par ...c6 et ...Qa5",
-     "La dame noire échappe au clouage avec ...Qe7 au coup suivant"
-    ],
-    "7": [
-     "dxc4 peut frapper d3 tout en découvrant la dame noire sur le fou g5",
-     "Bd3 bloque le pion d, donc les Blancs ne pourront jamais jouer e4 plus tard",
-     "Bd3 permet à ...e5 de fourchetter à la fois le pion d4 et le fou"
-    ],
-    "12": [
-     "Votre pion survit en f2 et peut se sous-promouvoir avec échec",
-     "Ta dame fait mat en h4 une fois le fou disparu",
-     "Après Bxb4, le roi blanc ne peut plus roquer côté roi"
-    ],
-    "17": [
-     "Cela retire le dernier défenseur flexible de d5 et invite une séquence qui piège la dame",
-     "Il enferme définitivement le fou c8 et laisse la case e6 comme un trou permanent",
-     "Il ouvre la diagonale g8–a2, de sorte qu'un échec du fou en c4 gagne le cavalier e4"
-    ],
-    "22": [
-     "Cela ouvre la diagonale a8-h1 alors que la tour a8 et la case b7 sont encore sans défense",
-     "Il abandonne la chaîne de pions, donc les Blancs regagnent aussitôt le pion c4 avec Bxc4",
-     "Il permet au cavalier blanc de sauter en c3 et b5, fourchettant la dame et le pion a7"
-    ]
-   },
-   "notes": {
-    "1": {
-     "1": "Réponds à d4 par un solide pion central.",
-     "3": "Garde d5 protégé tout en ouvrant ton fou.",
-     "5": "Développe vers le centre et prépare le roque.",
-     "7": "Soutiens le cavalier cloué avant que la tactique ne commence.",
-     "9": "Reprends au centre ; le clouage sur ton cavalier n'est qu'un mirage."
-    },
-    "4": {
-     "0": "Revendique le centre et invite à un combat classique.",
-     "2": "Défie le bastion d5 avec le pion c.",
-     "4": "Développe tout en augmentant la pression centrale.",
-     "6": "Cloue le cavalier, mais ne confonds pas le clouage avec un pion gratuit.",
-     "8": "Choisis un développement solide ; la tension ne va pas disparaître.",
-     "10": "Développe le fou et prépare un roque sûr."
-    },
-    "6": {
-     "1": "Tiens le centre avec une chaîne de pions classique.",
-     "3": "Soutiens d5 sans bloquer tes pièces.",
-     "5": "Développe le cavalier et prépare le roque.",
-     "7": "Garde encore d5 avant d'entamer la contre-attaque.",
-     "9": "Renforce la chaîne ; c6 est l'épine dorsale du Cambridge Springs.",
-     "11": "Brise le clouage et fais pression sur c3 le long de la diagonale a5-e1.",
-     "13": "Ajoute un second clouage ; les pièces de l'aile dame blanche s'emmêlent.",
-     "15": "Roquez d'abord : les tactiques sont plus fortes quand votre roi est en sécurité."
-    },
-    "9": {
-     "0": "Prenez le centre et entamez un Gambit Dame normal.",
-     "2": "Attaquez le pion d5 avant que les Noirs ne soient pleinement organisés.",
-     "4": "Développez et centralisez votre cavalier.",
-     "6": "Clouez le cavalier, mais restez attentif au contre-jeu.",
-     "8": "Préparez votre développement sans rien saisir.",
-     "10": "Développez le cavalier roi et protégez les cases centrales.",
-     "12": "Sortez du clouage avant que les Noirs ne s'accumulent sur c3.",
-     "14": "Défendez c3 et reliez vos pièces lourdes.",
-     "16": "Choisissez le modeste coup de fou, le développement automatique peut coûter du matériel."
-    },
-    "11": {
-     "1": "Affrontez le Gambit Dame de front avec le contre-gambit Albin.",
-     "3": "Sacrifiez de l'espace pour un coin central dangereux.",
-     "5": "Poussez le coin jusqu'en d4 ; il divise le développement des Blancs.",
-     "7": "Donnez échec d'abord et forcez une pièce devant le roi.",
-     "9": "Sacrifiez encore en e3 ; la colonne f et le roi deviennent des cibles."
-    },
-    "14": {
-     "0": "Prenez d'abord le centre.",
-     "2": "N'offrez le gambit qu'une fois votre pion central stable.",
-     "4": "Capturez le pion ; refuser donne aux Noirs un espace central gratuit.",
-     "6": "Développez le cavalier et arrêtez les échecs de la dame avant de toucher à e3.",
-     "8": "Fianchetto calmement ; le pion d4 pourra être attaqué plus tard."
-    },
-    "16": {
-     "0": "Commencez par le pion central le plus flexible.",
-     "2": "Développez avant de décider comment frapper le centre.",
-     "4": "Ne contestez qu'à présent le point fort des Noirs.",
-     "6": "Clouez le cavalier f6 et accentuez la pression sur le centre.",
-     "8": "Soutenez le centre tout en ouvrant le fou.",
-     "10": "Centralisez le second cavalier.",
-     "12": "Placez la tour sur la colonne qui s'ouvrira bientôt.",
-     "14": "Reliez dame et fou sur la colonne c avant de relâcher la tension.",
-     "16": "Échangez quand cela laisse la chaîne de pions des Noirs statique.",
-     "18": "Visez le roi avec le fou pendant que le développement se termine.",
-     "20": "Roquez avant que les coups tactiques ne commencent.",
-     "22": "Écartez-vous ; les pièces clouées sont prêtes à produire un piège."
-    },
-    "19": {
-     "1": "Affrontez le centre de façon classique.",
-     "3": "Développez et couvrez les cases centrales.",
-     "5": "Gardez le point d5 solide.",
-     "7": "Ajoutez un autre défenseur avant que les tactiques n'apparaissent.",
-     "9": "Développez le fou et roquez bientôt.",
-     "11": "Sécurisez votre roi avant d'ouvrir le centre.",
-     "13": "Centralisez la tour derrière le pion e.",
-     "15": "Créez un peu d'espace à l'aile dame sans affaiblir le roi.",
-     "17": "Reprenez au centre et gardez la chaîne intacte.",
-     "19": "Soutenez d5 ; toute la position en dépend.",
-     "21": "Occupez e4 uniquement parce que c'est central et actif.",
-     "23": "Reculez le second cavalier pour couvrir e4 et d5—ne le soutenez jamais imprudemment."
-    },
-    "21": {
-     "0": "Ouvrez avec le pion dame et revendiquez de l'espace.",
-     "2": "Offrez le pion c pour tirer le centre noir de côté.",
-     "4": "Préparez Bxc4 tout en invitant les Noirs à surprotéger le pion.",
-     "6": "A vu immédiatement la chaîne en b5.",
-     "8": "Brisez la chaîne et ouvrez la grande diagonale vers a8."
-    },
-    "24": {
-     "1": "Tenez le centre avec votre pion.",
-     "3": "N'acceptez que si vous êtes prêt à rendre le pion rapidement.",
-     "5": "Développez au lieu de défendre le butin.",
-     "7": "Ouvrez le fou et achevez votre développement."
-    }
-   },
-   "theirNotes": {
-    "1": {
-     "0": "Les Blancs s'emparent de la première tête de pont centrale.",
-     "2": "Le pion c teste si tu vas abandonner d5.",
-     "4": "Le cavalier accentue la pression sur d5 et e4.",
-     "6": "Bg5 feint que le cavalier f6 ne peut pas bouger.",
-     "8": "Les Blancs échangent pour faire paraître d5 chancelant.",
-     "10": "Les Blancs saisissent l'appât et manquent ton échec de fou."
-    },
-    "4": {
-     "1": "Les Noirs imitent ta revendication centrale.",
-     "3": "Les Noirs gardent d5 protégé et ouvrent le fou.",
-     "5": "Le cavalier se développe et garde des cases centrales clés.",
-     "7": "Le second cavalier renforce la pièce clouée.",
-     "9": "Les Noirs ajoutent un autre défenseur à la chaîne centrale."
-    },
-    "6": {
-     "0": "Les Blancs occupent le centre.",
-     "2": "Le pion c attaque votre point d'appui central.",
-     "4": "Le cavalier défend c4 et fait pression sur d5.",
-     "6": "Bg5 cloue votre cavalier roi à la dame.",
-     "8": "Les Blancs se développent tranquillement et gardent le centre.",
-     "10": "Nf3 couvre les cases centrales et prépare le roque.",
-     "12": "Nd2 échappe au clouage mais laisse les pièces mal placées.",
-     "14": "Qc2 protège c3 et lorgne l'aile roi.",
-     "16": "Bd3 semble naturel, mais il tombe dans votre filet tactique à la découverte."
-    },
-    "9": {
-     "1": "Les Noirs imitent le pion central.",
-     "3": "Les Noirs soutiennent le centre et ouvrent le fou.",
-     "5": "Le cavalier se développe vers le centre.",
-     "7": "Le second cavalier couvre d5 et la pièce clouée.",
-     "9": "c6 raffermit la chaîne de pions.",
-     "11": "Qa5 brise le clouage et amorce la pression tactique.",
-     "13": "Bb4 ajoute un second clouage sur votre cavalier.",
-     "15": "Les Noirs roquent avant d'ouvrir la position."
-    },
-    "11": {
-     "0": "Les Blancs revendiquent l'espace central.",
-     "2": "Le pion c demande si votre centre est réel.",
-     "4": "Les Blancs acceptent le pion et espèrent consolider.",
-     "6": "e3 tente de bloquer le pion passé et de se développer.",
-     "8": "Bd2 bloque l'échec tout en proposant un échange.",
-     "10": "Les Blancs prennent le fou et négligent la sous-promotion."
-    },
-    "14": {
-     "1": "Les Noirs reproduisent le centre.",
-     "3": "L'Albin sacrifie un pion pour un coin central.",
-     "5": "Le pion avance et comprime vos pièces.",
-     "7": "Le cavalier se développe et attaque votre pion de plus."
-    },
-    "16": {
-     "1": "Les Noirs reproduisent votre pion central.",
-     "3": "Le cavalier se développe et garde le centre.",
-     "5": "Les Noirs gardent d5 solide.",
-     "7": "Le second cavalier soutient la défense.",
-     "9": "Le fou se développe et prépare le roque.",
-     "11": "Les Noirs mettent le roi à l'abri avant d'ouvrir les lignes.",
-     "13": "La tour se centralise derrière le pion e.",
-     "15": "a6 gagne de l'espace à l'aile dame mais n'aide pas d5.",
-     "17": "Les Noirs reprennent et conservent un pion au centre.",
-     "19": "c6 soutient d5 mais en devient le seul gardien.",
-     "21": "Ne4 semble actif, pourtant le cavalier dépend du pion d5.",
-     "23": "f5 soutient le cavalier et prive d5 de protection."
-    },
-    "19": {
-     "0": "Les Blancs commencent par l'espace central.",
-     "2": "Les Blancs développent avant d'engager le pion c.",
-     "4": "Le pion c attaque votre point d'appui.",
-     "6": "Bg5 cloue le défenseur du centre.",
-     "8": "Les Blancs développent et soutiennent le centre.",
-     "10": "Le cavalier rejoint la lutte centrale.",
-     "12": "La tour attend sur la colonne c bientôt ouverte.",
-     "14": "Qc2 aligne la pression avant l'échange.",
-     "16": "Les Blancs relâchent la tension centrale.",
-     "18": "Le fou vise l'aile roi.",
-     "20": "Les Blancs roquent avant les tactiques.",
-     "22": "Le fou recule mais continue de surveiller le centre."
-    },
-    "21": {
-     "1": "Les Noirs reproduisent le centre.",
-     "3": "Les Noirs acceptent le pion et abandonnent le centre.",
-     "5": "b5 tente de conserver le butin au lieu de se développer.",
-     "7": "c6 soutient b5 mais laisse la tour a8 exposée.",
-     "9": "Les Noirs reprennent et ouvrent la diagonale que votre dame utilisera."
-    },
-    "24": {
-     "0": "Les Blancs revendiquent l'espace central.",
-     "2": "Le pion c tente de tirer votre centre de côté.",
-     "4": "Les Blancs préparent la récupération du pion.",
-     "6": "Le fou reprend avec un développement actif."
-    }
+    "1": "Nxd5! sacrifie la dame seulement un instant. Bb4+ est le point clé : les Blancs ne peuvent pas répondre proprement à l'échec, et les Noirs en sortent avec une pièce d'avance."
+   }
+  },
+  "traps-d4-qg-a-2": {
+   "title": "Cambridge Springs",
+   "intro": "Cinq pièges du Gambit Dame : faux clouages, filets de dame, sous-promotion, pions empoisonnés.",
+   "steps": [
+    "…dxc4 attaque Fd3 : …cxd3 entre prises gagne une pièce.",
+    "Déclenche Cambridge Springs.",
+    "…cxd3 — le fou tombe entre prises. Une pièce nette gagnée."
+   ],
+   "why": {
+    "1": "L'ordre compte. D'abord ...dxc4!, puis ...cxd3! entre les captures. Les Blancs perdent la bataille de la paire de fous et les Noirs gagnent une pièce pour rien."
+   }
+  },
+  "traps-d4-qg-a-3": {
+   "title": "La sous-promotion Lasker",
+   "intro": "Cinq pièges du Gambit Dame : faux clouages, filets de dame, sous-promotion, pions empoisonnés.",
+   "steps": [
+    "…exf2+, puis fxg1=C+ : l’échec de cavalier traîne le roi dehors.",
+    "Les Blancs ont pris le fou. Libérez la célèbre sous-promotion de Lasker.",
+    "fxg1=C+ — sous-promotion avec échec. Le roi est traîné dehors."
+   ],
+   "why": {
+    "1": "exf2+ garde le pion en vie, puis fxg1=N+ promeut en cavalier avec échec. Le roi des Blancs est attiré au dehors et l'attaque des Noirs devient écrasante."
+   }
+  },
+  "traps-d4-qg-a-4": {
+   "title": "Le piège Rubinstein",
+   "intro": "Cinq pièges du Gambit Dame : faux clouages, filets de dame, sous-promotion, pions empoisonnés.",
+   "steps": [
+    "Cxd5 ! — après cxd5, Fc7 enferme la dame derrière ses pièces.",
+    "Déclenche le piège Rubinstein.",
+    "Fc7 — la dame est enfermée en d8 derrière ses pièces."
+   ],
+   "why": {
+    "1": "Nxd5 ! est un sacrifice positionnel. Si les Noirs reprennent, Bc7 enferme la dame en d8 derrière ses propres pièces ; les Noirs doivent céder du matériel pour la sauver."
+   }
+  },
+  "traps-d4-qg-a-5": {
+   "title": "La tour piégée",
+   "intro": "Cinq pièges du Gambit Dame : faux clouages, filets de dame, sous-promotion, pions empoisonnés.",
+   "steps": [
+    "…cxb5 ouvre la diagonale : Qf3 attaque la tour piégée en a8.",
+    "Frappe avant que la tour ne bouge.",
+    "Qxc6+ — le cavalier tombe, et la tour aussi."
+   ],
+   "why": {
+    "1": "Qf3 ! frappe a8 aussitôt. Nc6 bloque la ligne, mais alors Qxc6+ gagne simplement le cavalier ; l'avidité à conserver le pion a coûté du matériel."
    }
   },
   "traps-d4-qg-b": {
-   "title": "Pièges du Gambit Dame II",
-   "intro": "Cinq autres pièges du Gambit Dame : c7 empoisonné, tours trop gourmandes, une fourchette slave, le mat Albin et un échec de dame. Entraînez l'appât, l'avertissement et la voie sûre.",
+   "title": "Le c7 empoisonné",
+   "intro": "Cinq autres pièges du Gambit Dame : les pions empoisonnés perdent sur-le-champ.",
    "steps": [
-    "L'échec noir ...Bb4+ gagne ta dame après Nxc7, car elle doit s'interposer en d2. Méfie-toi de ...h6, ...g5 et du roque qui laissent c7 comme appât. Avec les Blancs, continue avec e3 et le développement ; ne prends jamais le pion empoisonné.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Blancs peuvent gagner le pion c7 par Nxc7. Pourquoi cette capture est-elle un piège ?",
+    "…Fb4+ gagne la dame : elle doit bloquer en d2.",
     "Les Blancs ont avalé c7. Montrez pourquoi le pion était empoisonné.",
-    "Maintenant, prends la voie sûre des Blancs : développe, garde le fou et laisse le pion empoisonné tranquille.",
-    "Le pion c noir devient un bélier : ...dxc3 et ...cxb2 ouvrent b4, où l'échec du fou gagne ta dame. Méfie-toi d'une tour offerte en b8 alors que ton roi est encore au centre. Avec les Blancs, joue e3 et développe au lieu de la prendre.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Blancs peuvent prendre la tour b8. Qu'est-ce qui devrait pousser les Blancs à s'arrêter et à réfléchir ?",
-    "Les Blancs ont pris la tour. Punissez le fou gourmand.",
-    "Jouez prudemment avec les Blancs : reprenez en d4, développez, et n'échangez jamais une tour contre une tempête de pions.",
-    "Le coup noir Qa5+ fait échec à ton roi et attaque en même temps le fou g5 non protégé. Méfie-toi de e3, qui ferme ta diagonale défensive après que tu as pris le cavalier e4. Avec les Blancs, recule avec Bf4 et ne reprends que lorsque c'est sûr.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Blancs veulent jouer le naturel e3. Quel est le problème caché ?",
-    "Les Blancs ont bloqué avec e3. Gagnez le fou par une double attaque.",
-    "Choisis le développement sûr des Blancs : d'abord Bf4, et ne reprends que lorsque le cavalier arrive.",
-    "Les Noirs utilisent Bb4+ pour forcer ton fou en d2, puis Nd3 est mat car ton roi n'a aucune case de fuite. Méfie-toi du coin en d4 qui enferme tes deux cavaliers. Avec les Blancs, réponds à l'Albin par Nf3 et g3 avant de toucher à e3 ou e4.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Blancs attaquent votre cavalier avec Bf4. Pourquoi ce coup naturel est-il le piège ?",
-    "Les Blancs ont bloqué avec Bd2. Donnez le mat d'Albin.",
-    "Maintenant, joue avec les Blancs : Nf3 et g3, et le coin de l'Albin n'obtient jamais de case de mat.",
-    "L'échec Bb5+ des Blancs vient d'abord ; quand les Noirs s'interposent, Qxd4 gagne simplement la dame exposée. Méfie-toi d'un roi non roqué chaque fois que ta dame quitte sa case pour prendre en d4. Avec les Noirs, joue ...e6 et développe ; le pion ne vaut pas la dame.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Noirs pensent à Qxd4. Pourquoi cette capture est-elle un piège ?",
-    "Les Noirs ont pris en d4. Gagnez la dame avec l'échec du fou.",
-    "Joue la voie sûre des Noirs : développe et roque, le pion d4 ne va nulle part."
+    "Fxd2+ — le fou prend la dame. c7 était empoisonné."
    ],
    "why": {
-    "2": "Après Nxc7, Bb4+ frappe le roi et la dame égarée. Les Blancs doivent bloquer par Qd2, et Bxd2+ gagne simplement la dame contre un fou.",
-    "3": "Bb4+ est l'idée de tout le dispositif h6-g5 : l'échec gagne la dame, et le pion c7 ne valait jamais le coup.",
-    "7": "Bxb8 ? semble matérialiste, mais dxc3 ! maintient le pion en marche. Après Be5 cxb2 Bxb2, Bb4+ gagne la dame blanche.",
-    "8": "dxc3 ! transforme le pion c en bélier. Le pion b2 tombe, et Bb4+ gagne la dame sur la grande diagonale.",
-    "12": "e3 ? ferme la diagonale dont les Blancs ont besoin pour défendre. Qa5+ gagne le fou g5 car la dame vise aussi le roi.",
-    "13": "Qa5+ est une fourchette : les Blancs doivent répondre à l'échec, et Qxg5 ramasse le fou au coup suivant.",
-    "17": "Bf4 semble gagner un tempo, mais n’arrête pas l’échec. Bb4+ ! force une interposition ; après Bd2?? le cavalier arrive en d3 avec mat.",
-    "18": "Nd3 est mat : le cavalier couvre e1 et c1, le fou en b4 coupe d2, et aucune pièce blanche ne peut capturer le cavalier.",
-    "22": "Qxd4?? laisse le roi noir en e8. Bb5+ force un blocage, et les Blancs prennent simplement la dame en d4.",
-    "23": "Bb5+ est le zwischenzug : les Blancs donnent d'abord l'échec, et ce n'est qu'après le blocage des Noirs que Qxd4 ramasse la dame."
-   },
-   "options": {
-    "2": [
-     "Bb4+ vient avec échec et gagne la dame blanche",
-     "Le ...Ne4 des Noirs attaque g3 et c3 et gagne une pièce",
-     "La tour f8 noire passe en c8 et piège le cavalier"
-    ],
-    "7": [
-     "dxc3 ouvre c3 pour le fou et le pion b2 tombe avec échec",
-     "Le fou en b8 se fait piéger par ...Qa5 et ne peut jamais s'échapper",
-     "La ...Qa5 des Noirs ramasse ensuite le cavalier c3 non protégé avec échec"
-    ],
-    "12": [
-     "Qa5+ frappe le roi et le fou en g5 en même temps",
-     "Après e3, la rupture noire ...e5 gagne le pion d4 par force",
-     "e3 coupe la retraite du fou, donc ...h6 et ...g5 le piègent"
-    ],
-    "17": [
-     "Bb4+ est d'abord échec — après Bd2, Nd3 est mat car le roi n'a aucune fuite",
-     "Le cavalier doit reculer parce que les fous blancs contrôlent le centre",
-     "Les Noirs doivent sauver le cavalier et oublier l’attaque"
-    ],
-    "22": [
-     "Bb5+ fait échec au roi et gagne la dame",
-     "Le pion d4 est empoisonné par la tour blanche",
-     "Cela permet aux Blancs de promouvoir immédiatement"
-    ]
-   },
-   "notes": {
-    "1": {
-     "3": "Chassez le fou avant qu'il ne s'installe.",
-     "5": "Gagnez de l'espace et demandez au fou où il doit aller.",
-     "7": "Développez et préparez le roque.",
-     "9": "Roquez rapidement et laissez c7 apparemment sans défense."
-    },
-    "4": {
-     "12": "Développez tranquillement et gardez le fou ; ne prenez jamais c7."
-    },
-    "6": {
-     "3": "Défiez le centre avant que les Blancs ne soient prêts.",
-     "5": "Offrez le pion c et invitez la capture gourmande.",
-     "7": "Ouvrez la colonne c et la grande diagonale."
-    },
-    "9": {
-     "4": "Développez avec e3 et gardez le centre sain."
-    },
-    "11": {
-     "5": "Développez et offrez le poste avancé e4.",
-     "7": "Reprenez vers le centre et ouvrez le fou."
-    },
-    "14": {
-     "6": "Gardez le fou actif et évitez la faiblesse e3."
-    },
-    "16": {
-     "1": "Prenez d'abord le centre — l'Albin commence par un défi direct.",
-     "3": "Répondez au gambit de la dame par le coin d'Albin.",
-     "5": "Poussez le pion en d4 et divisez les pièces blanches.",
-     "7": "Développez avec tempo et visez le pion libre en e5.",
-     "9": "Ajoutez le fou à l'attaque et gardez le roi au centre.",
-     "11": "Prenez le pion. Les cavaliers blancs ne peuvent pas le reprendre, et d3 devient la case de mat.",
-     "13": "Échec d'abord — ignorez l'attaque contre votre cavalier car les Blancs doivent répondre à l'échec."
-    },
-    "19": {
-     "0": "Prenez d'abord le centre.",
-     "2": "N'offrez le gambit qu'une fois votre pion central stable.",
-     "4": "Capturez le pion ; refuser donne aux Noirs un espace central gratuit.",
-     "6": "Développez d’abord le cavalier ; n’affaiblissez jamais le roi par un e3 ou e4 imprudent.",
-     "8": "Fianchetto calmement ; le pion d4 pourra être attaqué plus tard."
-    },
-    "21": {
-     "2": "Échangez en d5 pour attirer le cavalier loin du centre.",
-     "4": "Gagnez de l'espace et préparez l'échec du fou.",
-     "6": "Visez h7 et attendez la dame cupide."
-    },
-    "24": {
-     "7": "Développez-vous et gardez la dame à la maison ; ne prenez pas d4."
-    }
-   },
-   "theirNotes": {
-    "1": {
-     "10": "Les Blancs se jettent sur c7 et prennent le pion empoisonné."
-    },
-    "6": {
-     "6": "Les Blancs prennent la tour et ignorent la tempête de pions."
-    },
-    "11": {
-     "6": "Les Blancs acceptent le cavalier puis tentent de se développer avec e3."
-    },
-    "16": {
-     "0": "Les Blancs occupent le centre et invitent une réponse classique.",
-     "2": "Les Blancs offrent le gambit de la dame et attendent une défense tranquille.",
-     "4": "Les Blancs acceptent le pion et espèrent que le matériel en plus compte.",
-     "6": "Les Blancs gagnent de l’espace, mais le coin en d4 enferme leurs pièces.",
-     "8": "Les Blancs réorientent le cavalier car le pion d4 bloque le développement normal.",
-     "10": "Les Blancs développent l’autre cavalier au bord — lent, et il ne couvre jamais e5.",
-     "12": "Les Blancs attaquent votre cavalier et attendent qu’il bouge — le coup naturel fatal.",
-     "14": "Les Blancs bloquent l'échec mais laissent le roi enfermé."
-    },
-    "21": {
-     "7": "Les Noirs prennent le pion d4 et tombent dans un échec."
-    },
-    "19": {
-     "1": "Les Noirs reproduisent le centre.",
-     "3": "L'Albin sacrifie un pion pour un coin central.",
-     "5": "Le pion avance et comprime vos pièces.",
-     "7": "Le cavalier se développe et attaque votre pion de plus."
-    }
+    "1": "Bb4+ est l'idée de tout le dispositif h6-g5 : l'échec gagne la dame, et le pion c7 ne valait jamais le coup."
+   }
+  },
+  "traps-d4-qg-b-2": {
+   "title": "Le fou glouton",
+   "intro": "Cinq autres pièges du Gambit Dame : les pions empoisonnés perdent sur-le-champ.",
+   "steps": [
+    "…dxc4, …cxb2 — le pion bélier ouvre b4 pour …Fb4+.",
+    "Les Blancs ont pris la tour. Punissez le fou gourmand.",
+    "…Fb4+ gagne la dame : la longue diagonale décide."
+   ],
+   "why": {
+    "1": "dxc3 ! transforme le pion c en bélier. Le pion b2 tombe, et Bb4+ gagne la dame sur la grande diagonale."
+   }
+  },
+  "traps-d4-qg-b-3": {
+   "title": "La fourchette en a5",
+   "intro": "Cinq autres pièges du Gambit Dame : les pions empoisonnés perdent sur-le-champ.",
+   "steps": [
+    "…Qa5+ met le roi en échec et attaque le fou libre en g5.",
+    "Déclenche la fourchette : échec et fou.",
+    "Qxg5 — l’échec a forcé le repli ; le fou tombe."
+   ],
+   "why": {
+    "1": "Qa5+ est une fourchette : les Blancs doivent répondre à l'échec, et Qxg5 ramasse le fou au coup suivant."
+   }
+  },
+  "traps-d4-qg-b-4": {
+   "title": "Mat Albin",
+   "intro": "Cinq autres pièges du Gambit Dame : les pions empoisonnés perdent sur-le-champ.",
+   "steps": [
+    "…Fb4+ force Fd2 : puis …Cd3 mate, le roi est enfermé.",
+    "Les Blancs ont bloqué avec Bd2. Donnez le mat d'Albin.",
+    "…Cd3# — mat. Le cavalier couvre e1 et c1 ; d2 est coupé."
+   ],
+   "why": {
+    "1": "Nd3 est mat : le cavalier couvre e1 et c1, le fou en b4 coupe d2, et aucune pièce blanche ne peut capturer le cavalier."
+   }
+  },
+  "traps-d4-qg-b-5": {
+   "title": "Le zwischenzug",
+   "intro": "Cinq autres pièges du Gambit Dame : les pions empoisonnés perdent sur-le-champ.",
+   "steps": [
+    "Fb5+ d’abord : le blocage perd un tempo, Qxd4 gagne la dame.",
+    "Gagne la dame avec l’échec.",
+    "Qxd4 — la dame exposée tombe après le blocage forcé."
+   ],
+   "why": {
+    "1": "Bb5+ est le zwischenzug : les Blancs donnent d'abord l'échec, et ce n'est qu'après le blocage des Noirs que Qxd4 ramasse la dame."
    }
   },
   "traps-d4-indian": {
-   "title": "Pièges indien et de Budapest",
-   "intro": "Mats de Budapest, une dame gagnée dans le Fajarowicz, le mat de Monticelli, un sacrifice Nimzo et une fourchette du Roi indien : cinq systèmes indiens où les coups naturels perdent sur-le-champ.",
+   "title": "Le piège Kieninger",
+   "intro": "Budapest, Fajarowicz, Monticelli, Nimzo, Indienne Roi : les coups naturels y perdent.",
    "steps": [
-    "Le cavalier noir arrive en d3 avec mat : il couvre e1 et c1 tandis que le fou b4 contrôle d2. Méfie-toi de axb4 qui ouvre la case de mat alors que ton roi n'est pas encore roqué. Avec les Blancs, joue e3 et laisse le fou tranquille.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Blancs peuvent gagner le fou avec axb4. Pourquoi cette capture est-elle fatale ?",
+    "…Cd3 mate : le cavalier couvre e1 et c1, le fou coupe d2.",
     "Les Blancs ont pris le fou. Délivrez le mat Kieninger.",
-    "Maintenant, défends avec les Blancs : e3, pas axb4, et le mat du Budapest est neutralisé.",
-    "Les Noirs sacrifient en f2, puis Bxg3+ arrache ton roi de la colonne d et Qxd1 gagne la dame. Méfie-toi de g3, qui crée une cible alors que le cavalier e4 est encore actif. Avec les Blancs, conteste-le avec Nbd2 et garde ton aile roi compacte.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Blancs peuvent prendre le cavalier avec Kxf2. Que s'ensuit-il ?",
-    "Les Blancs ont pris le cavalier puis le fou. Gagnez la dame.",
-    "Maintenant, défends avec les Blancs : Nbd2, pas g3, et le piège de la dame du Fajarowicz n'apparaît jamais.",
-    "La dame blanche et le cavalier g5 convergent vers h7 ; si les Noirs prennent le fou g2, Qxh7 est mat. Méfie-toi du cavalier qui arrive en g5 alors que ton roi a roqué côté roi. Avec les Noirs, rends le cavalier avec ...Ne4 et empêche le mat.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Noirs peuvent prendre le fou en g2. Pourquoi Bxg2 est-il fatal ?",
-    "Les Noirs ont capturé le fou en g2. Terminez par le mat Monticelli.",
-    "Maintenant, sauve les Noirs : Ne4 rend le cavalier, et le mat en h7 disparaît.",
-    "Les Noirs sacrifient Bxf2+, font sortir ton roi, puis Ng4+ fourchette roi et fou avant Qxg5. Méfie-toi de Bg5 qui cloue alors que ton roi n'est pas roqué et que f2 est dégarni. Avec les Blancs, développe d'abord Nf3 et garde f2 protégé.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Blancs veulent jouer Bg5. Pourquoi ce clouage est-il dangereux ?",
-    "Les Blancs ont cloué avec Bg5. Brisez le clouage par un sacrifice.",
-    "Jouez la voie sûre des Blancs : Nf3, b4 et Be7, et les Noirs n'obtiennent jamais le sacrifice en f2.",
-    "Les Blancs font échec avec Ng5+, puis Ne6+ fourchette le roi exposé et la dame noire en d8. Méfie-toi du mauvais repli du cavalier après l'ouverture de la colonne f. Avec les Noirs, conteste avec ...e5 avant la tempête ; si c'est déjà trop tard, choisis ...Nhg8, jamais ...Nd7.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Noirs doivent bouger un cavalier. Pourquoi Nd7 est-il le choix perdant ?",
-    "Les Noirs ont choisi Nd7. Fourchez le roi et la dame.",
-    "Sauve les Noirs avec la rupture classique ...e5 : conteste le centre avant que la tempête de pions blanche ne commence."
+    "…Cd3# — mat dans le Budapest. Le roi n’a aucune fuite."
    ],
    "why": {
-    "2": "Le piège de Budapest se termine par un mat du cavalier en d3. Le roi blanc est enfermé, et aucune pièce ne peut prendre le cavalier.",
-    "3": "Nd3 est mat : le cavalier couvre e1 et c1, le fou en b4 contrôle d2, et le roi blanc n'a aucune case de fuite.",
-    "7": "Après Kxf2, Bxg3+ est le but : l'échec chasse le roi, et Qxd1 ramasse la dame.",
-    "8": "Qxd1 gagne la dame. Les deux pièces mineures étaient un juste prix, et la colonne d ouverte fait le reste.",
-    "12": "Le point Monticelli : Ng5 couvre déjà h7, donc Bxg2?? tombe dans Qxh7 mat. Les Noirs doivent rendre le cavalier par Ne4.",
-    "13": "Qxh7 est mat : la dame atterrit près du roi et le cavalier en g5 la protège.",
-    "17": "Avec le roi blanc encore en e1 et aucun cavalier en f3, Bxf2+ fonctionne : après Kxf2, Ng4+ gagne le fou en g5 et le roi reste coincé au centre.",
-    "18": "Bxf2+ fait sortir le roi, Ng4+ fourche roi et fou, et Qxg5 ramasse la pièce clouée.",
-    "22": "Le cavalier en g5 fait échec au roi et prépare Ne6, qui attaque d8. L'autre repli du cavalier, Nhg8, garde la dame en sécurité.",
-    "23": "Ng5+ met le roi exposé en échec, et Ne6 attaque d8. Les Noirs perdent la dame contre un cavalier."
-   },
-   "options": {
-    "2": [
-     "Nd3 est mat car le roi blanc ne peut pas bouger",
-     "Le fou en b4 était défendu par la dame",
-     "Les Blancs perdent le droit de roquer"
-    ],
-    "7": [
-     "Bxg3+ gagne la dame en d1",
-     "Le cavalier en f2 promeut",
-     "Les Noirs n'ont aucun suivi et sont simplement une pièce de moins"
-    ],
-    "12": [
-     "Qxh7 est mat car le cavalier en g5 couvre h7",
-     "Le fou en g2 défendait la tour",
-     "Cela permet aux Blancs de promouvoir en h8"
-    ],
-    "17": [
-     "Bxf2+ et Ng4+ gagnent le fou et isolent le roi",
-     "Le fou en g5 est immédiatement piégé",
-     "Les Noirs peuvent roquer grand côté et gagner la dame"
-    ],
-    "22": [
-     "Ng5+ fourche le roi et la dame en d8",
-     "Le cavalier en d7 bloque le fou",
-     "Cela permet aux Blancs de promouvoir en e8"
-    ]
-   },
-   "notes": {
-    "1": {
-     "3": "Offrez le pion e et développez-vous avec tempo.",
-     "5": "Reprenez en e5 et maintenez la pression.",
-     "7": "Échec en b4 et provoquez un coup de pion.",
-     "9": "Prenez le pion et invitez la capture cupide."
-    },
-    "4": {
-     "10": "Jouez e3 et laissez le fou tranquille ; le mat n'apparaît jamais."
-    },
-    "6": {
-     "3": "Offrez le pion e et placez le cavalier en e4.",
-     "5": "Frappez le centre et développez le fou.",
-     "7": "Reprenez en d6 et visez g3.",
-     "9": "Sacrifiez le cavalier et exposez le roi.",
-     "11": "L'échec du fou gagne la dame."
-    },
-    "9": {
-     "10": "Attaquez le cavalier avec Nbd2 et gardez g3 en sécurité."
-    },
-    "11": {
-     "2": "Construisez le fou catalan avant de choisir un plan.",
-     "4": "Échangez les fous de cases noires et gardez le centre.",
-     "6": "Centralisez le cavalier et préparez la dame.",
-     "8": "Alignez la dame et invitez l'échange gourmand du cavalier.",
-     "10": "Le cavalier saute en g5 et la menace de mat apparaît."
-    },
-    "14": {
-     "17": "Ramenez le cavalier en e4 et rendez le matériel pour arrêter le mat."
-    },
-    "16": {
-     "3": "Développez le fou et invitez la mise en place de la dame.",
-     "5": "Frappez le centre avant que les Blancs ne roquent.",
-     "7": "Reprenez en c5 et gardez le fou actif.",
-     "9": "Le clouage en g5 laisse f2 à nu."
-    },
-    "19": {
-     "10": "Développez d'abord le cavalier du roi et la tactique en f2 disparaît."
-    },
-    "21": {
-     "2": "Construisez le grand centre et préparez la vague de pions.",
-     "4": "Soutenez e5 et gardez le roi non engagé.",
-     "6": "Poussez les pions et forcez les cavaliers sur le bord.",
-     "8": "Ouvrez la colonne f et poussez le roi vers l'avant.",
-     "10": "Le repli du cavalier est le mauvais."
-    },
-    "24": {
-     "7": "Jouez la poussée standard e5 et gardez la dame couverte."
-    }
-   },
-   "theirNotes": {
-    "1": {
-     "14": "Les Blancs prennent le fou et ouvrent la case de mat d3."
-    },
-    "6": {
-     "12": "Les Blancs fianchettent et tombent dans la double attaque."
-    },
-    "11": {
-     "17": "Les Noirs prennent le fou et ouvrent la diagonale de mat en h7."
-    },
-    "16": {
-     "8": "Les Blancs clouent le cavalier mais oublient le roi en e1."
-    },
-    "21": {
-     "21": "Les Noirs choisissent le mauvais cavalier et permettent la fourchette."
-    }
+    "1": "Nd3 est mat : le cavalier couvre e1 et c1, le fou en b4 contrôle d2, et le roi blanc n'a aucune case de fuite."
+   }
+  },
+  "traps-d4-indian-2": {
+   "title": "Le piège Fajarowicz",
+   "intro": "Budapest, Fajarowicz, Monticelli, Nimzo, Indienne Roi : les coups naturels y perdent.",
+   "steps": [
+    "Les sacrifices sortent le roi de la colonne d : …Qxd1 gagne.",
+    "Gagne la dame le long de la colonne d.",
+    "…Qxd1 — la dame tombe. Deux pièces l’ont achetée."
+   ],
+   "why": {
+    "1": "Qxd1 gagne la dame. Les deux pièces mineures étaient un juste prix, et la colonne d ouverte fait le reste."
+   }
+  },
+  "traps-d4-indian-3": {
+   "title": "Le piège Monticelli",
+   "intro": "Budapest, Fajarowicz, Monticelli, Nimzo, Indienne Roi : les coups naturels y perdent.",
+   "steps": [
+    "Dame et cavalier g5 convergent en h7 : prendre permet Qxh7#.",
+    "Termine par le mat Monticelli.",
+    "Qxh7# — mat. Le cavalier g5 protège la dame."
+   ],
+   "why": {
+    "1": "Qxh7 est mat : la dame atterrit près du roi et le cavalier en g5 la protège."
+   }
+  },
+  "traps-d4-indian-4": {
+   "title": "Le sacrifice Nimzo",
+   "intro": "Budapest, Fajarowicz, Monticelli, Nimzo, Indienne Roi : les coups naturels y perdent.",
+   "steps": [
+    "…Fxf2+ traîne le roi dehors : …Cg4+ fourche roi et fou.",
+    "Brise le clouage par un sacrifice.",
+    "Qxg5 — la chasse du roi gagne le fou cloué."
+   ],
+   "why": {
+    "1": "Bxf2+ fait sortir le roi, Ng4+ fourche roi et fou, et Qxg5 ramasse la pièce clouée."
+   }
+  },
+  "traps-d4-indian-5": {
+   "title": "La fourchette Indienne Roi",
+   "intro": "Budapest, Fajarowicz, Monticelli, Nimzo, Indienne Roi : les coups naturels y perdent.",
+   "steps": [
+    "…Cg5+ met en échec, puis …Ce6 fourche roi et dame.",
+    "Les Noirs ont choisi Nd7. Fourchez le roi et la dame.",
+    "Ce6+ — roi et dame fourchés. Les Noirs perdent la dame pour un cavalier."
+   ],
+   "why": {
+    "1": "Ng5+ met le roi exposé en échec, et Ne6 attaque d8. Les Noirs perdent la dame contre un cavalier."
    }
   },
   "traps-d4-systems": {
-   "title": "Pièges Grünfeld, Benko et Benoni",
-   "intro": "Une dame piégée par une montée de tour, un mat Benko, une fourchette de tour slave, un échec de dame catalan et un gain de cavalier Benoni : cinq systèmes d4 où le développement peut perdre sur-le-champ.",
+   "title": "Le piège de dame Grünfeld",
+   "intro": "Grünfeld, Benko, Slave, Catalane, Benoni : se développer peut y perdre.",
    "steps": [
-    "La montée de tour Rb3 des Blancs enferme la dame noire, et Bb5 couvre la dernière fuite en a4. Méfie-toi de ta dame qui s'engage dans le couloir c3–a3 après Rb5. Avec les Noirs, prends en a2 immédiatement et sors de la boîte.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Noirs sont sur le point de jouer le naturel Nc6. Quel est le problème caché ?",
-    "Les Noirs ont développé en c6. Piégez la dame avec la montée de tour.",
-    "Maintenant, sauve les Noirs : quand la tour attaque la dame, prends a2 et sors de la boîte.",
-    "Le cavalier blanc arrive en d6 avec mat : Qe2 cloue le pion e7, donc rien ne peut le prendre et ton roi n'a aucune case de fuite. Méfie-toi d'un cavalier blanc en b5 et d'une dame en e2 braqués sur ton roi. Avec les Noirs, joue ...d6 et garde la case de mat couverte.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Noirs ont pris le pion e4. Pourquoi Nxe4 est-il gourmand ?",
-    "Les Noirs ont pris en e4. Infligez le mat Benko.",
-    "Défends avec ...d6 : la case de mat reste couverte et les Noirs ne prennent jamais le pion e4 empoisonné.",
-    "La Qf3 des Blancs utilise la grande diagonale ouverte pour attaquer ta tour a8 prisonnière. Méfie-toi de ...cxb5, qui ouvre cette diagonale avant que tes pièces de l'aile dame n'aient bougé. Avec les Noirs, développe avec ...Bf5 au lieu de pousser ...b5.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Noirs peuvent reprendre cxb5. Pourquoi ce coup naturel est-il dangereux ?",
-    "Les Noirs ont repris en b5. Gagnez la qualité avec la dame.",
-    "Jouez la voie sûre des Noirs : Bf5, et la tour a8 ne devient jamais une cible.",
-    "La Qa4+ des Blancs fait échec à ton roi et attaque le fou b4 non protégé, donc l'interposition perd une pièce. Méfie-toi de ...d5, qui prend de l'espace alors que le fou n'a pas de retraite. Avec les Noirs, joue ...Be7 et garde le fou en sécurité.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Noirs veulent jouer d5 pour gagner de l'espace. Pourquoi ce coup naturel est-il une gaffe ?",
-    "Les Noirs ont poussé d5. Gagnez le fou en l'air avec l'échec de la dame.",
-    "Joue ...Be7 : le fou recule et Qa4+ ne gagne jamais de matériel.",
-    "La Qa4+ des Blancs fait échec tout en restant braquée sur e4 ; après l'interposition, Qxe4 gagne le cavalier. Méfie-toi de Nxe4, qui prend un pion avant que ton roi soit en sécurité. Avec les Noirs, fianchette et roque avant de toucher à e4.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Noirs peuvent prendre le pion e4 pendant que la dame le garde. Pourquoi Nxe4 reste-t-il une gaffe ?",
-    "Les Noirs ont pris e4. Gagnez le cavalier avec l'échec de la dame.",
-    "Jouez la voie sûre des Noirs: fianchetto et roque avant de toucher e4. L’échec de dame ne gagne jamais le cavalier."
+    "Tb3 enferme la dame : Fb5 couvre la dernière fuite a4.",
+    "Piège la dame avec la tour levée.",
+    "Fb5 — toutes les fuites sont couvertes. La dame est piégée."
    ],
    "why": {
-    "2": "Après Nc6, Rb3 ! attaque la dame. Qa4 se heurte à Bb5, et la dame n'a plus aucune case sûre.",
-    "3": "Rb3 gagne la dame : Qa4 est la seule tentative, et Bb5 scelle toutes les cases de fuite.",
-    "7": "Le piège Benko : Nd6 est mat. Le cavalier couvre e8 et f7, tandis que les propres pièces des Noirs bloquent toute fuite.",
-    "8": "Nd6 est mat : le cavalier donne échec en e8, couvre c8 et f7, et la dame, le fou et les pions des Noirs bloquent le reste.",
-    "12": "Après cxb5, Qf3 attaque a8 le long de la grande diagonale. La tour ne peut pas s'échapper, et Nc6 ne fait que retarder Qxc6+.",
-    "13": "Qf3 attaque la tour piégée. Nc6 bloque la diagonale, mais Qxc6+ gagne le cavalier et la tour tombe malgré tout.",
-    "17": "Après d5, Qa4+ donne échec et attaque b4. Les Noirs doivent bloquer avec la dame, et Qxb4 gagne une pièce.",
-    "18": "Qa4+ force la dame en d7, et Qxb4 ramasse le fou. Le fou catalan en g2 contrôle les cases claires clés.",
-    "22": "Après Nxe4??, Qa4+ donne échec tout en gardant la dame dirigée vers e4. Le blocage noir ne peut pas sauver le cavalier, et Qxe4 le ramasse.",
-    "23": "Qa4+ donne échec tout en gardant la dame sur la quatrième rangée. Après le blocage, Qxe4+ prend le cavalier; reprendre la dame coûte tout aux Noirs."
-   },
-   "options": {
-    "2": [
-     "Rb3 piège la dame car a4 est couvert par l'échec du fou",
-     "Nc6 permet à Rxc5 de gagner un pion et d'ouvrir la colonne c sur la dame",
-     "Nc6 se heurte à d4–d5, et le cavalier n'a aucune bonne case"
-    ],
-    "7": [
-     "Nd6 est mat car le roi noir n'a aucune case de fuite",
-     "Le cavalier e4 est perdu après f2–f3 car il n'a pas de retraite",
-     "Les Blancs gagnent le pion b4 et obtiennent un pion passé sur la colonne b"
-    ],
-    "12": [
-     "Qf3 attaque la tour a8, qui est enfermée par ses propres pièces",
-     "Le pion b5 est cloué, donc les Blancs le regagnent avec Nxb5",
-     "Le fou blanc prend en c4 et le pion b5 tombe ensuite"
-    ],
-    "17": [
-     "Qa4+ gagne le fou en b4",
-     "Le pion d5 est perdu immédiatement",
-     "Les Blancs peuvent mater en h7 tout de suite"
-    ],
-    "22": [
-     "Qa4+ garde la dame dirigée vers e4 — les Noirs ne peuvent pas sauver le cavalier",
-     "Le cavalier e4 est piégé par le pion d5 et n'a pas de retraite",
-     "Nxe4 permet à Nb5 de fourchetter le pion d6 et c7 avec une attaque gagnante"
-    ]
-   },
-   "notes": {
-    "1": {
-     "2": "Construisez le grand centre et gardez le fou actif.",
-     "4": "Chassez le cavalier et ouvrez la colonne b.",
-     "6": "Utilisez la tour pour frapper la dame et la forcer sur une mauvaise case.",
-     "8": "La dame manque de cases sûres.",
-     "10": "Le dernier coup de développement naturel piège la dame."
-    },
-    "4": {
-     "17": "Prends a2 tout de suite : la dame quitte la boîte avant que la tour la ferme, et le pion de plus est à toi."
-    },
-    "6": {
-     "2": "Prenez le pion Benko et développez-vous rapidement.",
-     "4": "Poussez e4 et ouvrez le centre avant que les Noirs ne consolident.",
-     "6": "Le cavalier va en b5 et vise d6.",
-     "8": "Alignez la dame contre le cavalier mal défendu."
-    },
-    "9": {
-     "13": "Jouez d6 et gardez le roi en sécurité ; ne prenez pas e4."
-    },
-    "11": {
-     "2": "Développez-vous avant de récupérer le pion c4.",
-     "4": "Sci ez en b5 avant que les Noirs ne consolident.",
-     "6": "Ouvrez la colonne a et la grande diagonale.",
-     "8": "La dame attaque la tour a8 piégée."
-    },
-    "14": {
-     "7": "Développez le fou et ne poussez pas b5."
-    },
-    "16": {
-     "2": "Développez le cavalier et invitez l'échec du fou.",
-     "4": "Le cavalier va en g3 et le fou attend en a6.",
-     "6": "Les Noirs gagnent de l'espace et laissent le fou de b4 en l'air."
-    },
-    "19": {
-     "7": "Développez le fou et gardez la case b4 sûre."
-    },
-    "21": {
-     "0": "Prenez d’abord le centre.",
-     "2": "Défiez le centre et invitez la structure Benoni.",
-     "4": "Prenez de l’espace; les Noirs contre-attaqueront le centre.",
-     "6": "Développez-vous derrière le grand centre.",
-     "8": "Reprenez et conservez le large centre — l’appât arrive.",
-     "10": "Offrez le pion e comme appât du piège.",
-     "12": "Développez et attendez — le cavalier en e4 restera en l’air."
-    },
-    "24": {
-     "11": "Fianchetto d’abord — ne prenez pas le pion e4.",
-     "13": "Développez le fou et gardez le roi en sécurité.",
-     "15": "Roquez d’abord; le pion e4 est protégé et l’échec de dame ne gagne jamais de matériel."
-    }
-   },
-   "theirNotes": {
-    "1": {
-     "17": "Les Noirs développent le cavalier et scellent le destin de la dame."
-    },
-    "6": {
-     "13": "Les Noirs prennent e4 et tombent dans un filet de mat."
-    },
-    "11": {
-     "9": "Les Noirs reprennent et ouvrent la diagonale vers a8."
-    },
-    "16": {
-     "7": "Les Noirs poussent d5 et l'échec de la dame apparaît."
-    },
-    "21": {
-     "1": "Les Noirs développent et attaquent votre centre.",
-     "3": "Les Noirs frappent avec le pion Benoni.",
-     "5": "Les Noirs défient immédiatement le pion avancé.",
-     "7": "Les Noirs libèrent le centre et ouvrent des lignes.",
-     "9": "Les Noirs jouent solidement mais passivement.",
-     "11": "Les Noirs alignent la dame avec e4 et préparent la capture gourmande.",
-     "13": "Les Noirs prennent le pion — la gaffe que le piège attendait."
-    },
-    "4": {
-     "16": "Tb5 attaque la dame et c5, en espérant qu’elle file par le couloir c3–a3, où Tb3 l’enferme."
-    },
-    "24": {
-     "10": "Les Blancs développent et espèrent que vous deveniez gourmand."
-    }
+    "1": "Rb3 gagne la dame : Qa4 est la seule tentative, et Bb5 scelle toutes les cases de fuite."
+   }
+  },
+  "traps-d4-systems-2": {
+   "title": "Mat Benko",
+   "intro": "Grünfeld, Benko, Slave, Catalane, Benoni : se développer peut y perdre.",
+   "steps": [
+    "…Cd6 mate : Qe2 cloue e7, les pièces noires bloquent le roi.",
+    "Les Noirs ont pris en e4. Infligez le mat Benko.",
+    "Cd6# — mat. Le cavalier échoue en e8 et couvre f7."
+   ],
+   "why": {
+    "1": "Nd6 est mat : le cavalier donne échec en e8, couvre c8 et f7, et la dame, le fou et les pions des Noirs bloquent le reste."
+   }
+  },
+  "traps-d4-systems-3": {
+   "title": "Le piège de tour slave",
+   "intro": "Grünfeld, Benko, Slave, Catalane, Benoni : se développer peut y perdre.",
+   "steps": [
+    "…cxb5 ouvre la diagonale : Qf3 attaque la tour piégée en a8.",
+    "Gagne la qualité avec la dame.",
+    "Qxc6+ — cavalier pris, la tour tombe quand même. Qualité gagnée."
+   ],
+   "why": {
+    "1": "Qf3 attaque la tour piégée. Nc6 bloque la diagonale, mais Qxc6+ gagne le cavalier et la tour tombe malgré tout."
+   }
+  },
+  "traps-d4-systems-4": {
+   "title": "Échec de dame catalane",
+   "intro": "Grünfeld, Benko, Slave, Catalane, Benoni : se développer peut y perdre.",
+   "steps": [
+    "Qa4+ met en échec et attaque le fou libre en b4 à la fois.",
+    "Gagne le fou libre avec l’échec.",
+    "Qxb4 — l’échec a forcé le blocage ; le fou tombe."
+   ],
+   "why": {
+    "1": "Qa4+ force la dame en d7, et Qxb4 ramasse le fou. Le fou catalan en g2 contrôle les cases claires clés."
+   }
+  },
+  "traps-d4-systems-5": {
+   "title": "Gain du cavalier Benoni",
+   "intro": "Grünfeld, Benko, Slave, Catalane, Benoni : se développer peut y perdre.",
+   "steps": [
+    "Qa4+ met en échec en restant sur la quatrième rangée : Qxe4 gagne.",
+    "Gagne le cavalier avec l’échec de dame.",
+    "Qxe4+ — le cavalier tombe après le blocage forcé."
+   ],
+   "why": {
+    "1": "Qa4+ donne échec tout en gardant la dame sur la quatrième rangée. Après le blocage, Qxe4+ prend le cavalier; reprendre la dame coûte tout aux Noirs."
    }
   },
   "traps-d4-misc": {
-   "title": "Pièges London, Colle et Trompowsky",
-   "intro": "Une fourchette Trompowsky, le saut de cavalier Jobava, la chasse à la dame London, et deux Greek Gifts : cinq systèmes du pion dame où le développement naturel perd du matériel.",
+   "title": "La fourchette Trompowsky",
+   "intro": "Trompowsky, Jobava, Londres, Colle, Stonewall : le développement naturel perd du matériel.",
    "steps": [
-    "La Qa5+ des Noirs fait échec à ton roi et attaque le fou g5, que e3 a laissé sans protection. Méfie-toi de ...c6, qui prépare cette fourchette de dame. Avec les Blancs, joue d'abord Nf3 pour que le fou soit protégé.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Blancs veulent le naturel e3. Pourquoi ce coup est-il une gaffe ?",
-    "Les Blancs ont joué e3. Gagnez le fou avec la fourchette Trompowsky.",
-    "Jouez la voie sûre des Blancs : Nf3 d'abord, et l'échec de la dame ne gagne jamais le fou.",
-    "Le Nb5 et le Bf4 des Blancs convergent vers c7 ; après que la tour s'est cachée, Bxc7 élimine le défenseur et Nxc7+ fourchette roi et tour. Méfie-toi de ...Nc6, qui donne des cibles au cavalier. Avec les Noirs, joue ...a6 avant de développer le cavalier dame.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Noirs ont développé en c6. Pourquoi ce coup naturel est-il dangereux ?",
-    "Les Noirs ont embusqué la tour en b8. Gagnez la qualité avec le fou Jobava.",
-    "Défends avec ...a6 : le saut en b5 ne gagne plus de matériel.",
-    "Les Blancs utilisent Nd5, Rb1 et Nc7+ pour chasser ta dame et fourchetter la tour après qu'elle a mangé b2. Méfie-toi d'un pion b empoisonné quand le cavalier blanc peut sauter en d5. Avec les Noirs, continue à presser avec ...Qb6 et ...c4, mais ne prends jamais b2.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Noirs visent b2. Pourquoi est-il dangereux de le prendre ?",
-    "Les Noirs ont mangé b2. Lancez la chasse à la dame.",
-    "Jouez maintenant prudemment avec les Noirs : Qb6 est contré par Qb3, et le pion b2 n'est jamais un repas gratuit.",
-    "Le Bxh7+ des Blancs est le sacrifice grec : le coin en e5 contrôle f6 tandis que le fou et la dame convergent vers ton roi. Méfie-toi de ...Ba5, qui abandonne g5, et de ...Nd7, qui retire le défenseur de h7. Avec les Noirs, recule le fou en e7 et couvre g5.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Blancs ont poussé e5 au lieu de reprendre en d4. Pourquoi la retraite naturelle Cd7 est-elle fatale ?",
-    "Les Noirs ont retiré le cavalier en d7. Lancez le Cadeau grec de la Colle.",
-    "Maintenant, sauve les Noirs : après c3, recule le fou en e7, pas en a5. Garde g5 couvert et le sacrifice grec ne commence jamais.",
-    "La dame blanche en h5 et le fou en d3 convergent vers h7 ; après fxe5, Bxh7+ ouvre ton roi en grand. Méfie-toi de f6, qui chasse le cavalier e5 mais affaiblit ta propre protection. Avec les Noirs, recule avec ...Nf6 et garde h7 défendu.",
-    "Joue les coups de celui qui tend le piège. Observe comment des réponses d'apparence banale créent la faiblesse tactique.",
-    "Les Noirs ont chassé le cavalier avec f6. Pourquoi fxe5 est-il dangereux ?",
-    "Les Noirs ont pris le cavalier. Percez avec le fou de la Stonewall.",
-    "Jouez la voie sûre des Noirs : Nf6, et le sacrifice en h7 n'aboutit jamais."
+    "…Qa5+ met le roi en échec et attaque le fou libre en g5.",
+    "Gagne le fou avec la fourchette.",
+    "Qxg5 — répondez d’abord à l’échec ; le fou tombe ensuite."
    ],
    "why": {
-    "2": "Après e3, Qa5+ gagne le fou g5 : les Blancs doivent parer l'échec, et Qxg5 cueille la pièce.",
-    "3": "Qa5+ est une double attaque : l'échec doit être paré, et Qxg5 gagne le fou au coup suivant.",
-    "7": "Le saut de cavalier Jobava Nb5 attaque c7 et d6. Après Rb8, Bxc7 ! gagne la qualité car la dame ne peut pas reprendre sans risque.",
-    "8": "Bxc7 ! élimine le défenseur de d6. Si Qxc7, Nxc7+ fait fourchette roi et tour, et les Noirs perdent la qualité.",
-    "12": "L'appât londonien : la dame dépense des tempos à prendre b2 pendant que Nd5, Rb1 et Nc7+ attaquent avec gain de temps.",
-    "13": "Nd5 frappe c7, Rb1 poursuit la dame, et Nc7+ fait fourchette roi et tour. Les deux pions coûtent aux Noirs une tour et une position dévastée.",
-    "17": "Le coin e5 contrôle f6, le fou a5 ne peut pas prendre en g5 et la dame ne peut pas défendre h7 à temps. Cd7 retire la dernière garde du cavalier, donc Bxh7+ est décisif.",
-    "18": "Bxh7+ est décisif ici : le pion e5 contrôle f6, le fou en a5 ne peut pas capturer le cavalier en g5, et la dame noire est coupée de h7.",
-    "22": "Avec la dame en h5 et le fou en d3, fxe5 ouvre le cadeau grec. Bxh7+ gagne parce que la couverture du roi disparaît.",
-    "23": "Bxh7+ est la récompense de la Stonewall : la dame en h5 soutient le sacrifice, et le roi noir est entraîné dans une attaque perdue."
-   },
-   "options": {
-    "2": [
-     "Qa5+ frappe le roi et le fou g5 en même temps",
-     "e3 permet à ...Qb6 de prendre gratuitement le pion b2",
-     "e3 permet à ...Ne4 de piéger aussitôt le fou g5"
-    ],
-    "7": [
-     "Nb5 frappe c7 et d6, et Bxc7 gagne la qualité",
-     "Le cavalier en c6 est piégé par le pion d4",
-     "Les Noirs perdent le droit de roquer"
-    ],
-    "12": [
-     "Nd5 et Rb1 chassent la dame, et Nc7+ gagne la tour",
-     "Le pion b2 est toujours intouchable dans toutes les ouvertures",
-     "Les Noirs peuvent promouvoir en b1 immédiatement"
-    ],
-    "17": [
-     "Cd7 laisse f6 contrôlée par le pion e5 — Bxh7+ est le Cadeau grec",
-     "Nd7 perd le pion d4 et permet aux Blancs de reprendre avec un grand centre",
-     "Il n'y a aucun danger : les Noirs ont roqué et h7 est toujours protégé"
-    ],
-    "22": [
-     "Bxh7+ déchire le roi et la dame est déjà en h5",
-     "Prendre en e5 ouvre la colonne f et perd la tour f8",
-     "Les Blancs reprennent avec fxe5 et obtiennent un centre de pions écrasant"
-    ]
-   },
-   "notes": {
-    "1": {
-     "3": "Offrez le pion c et attendez que le fou s'engage."
-    },
-    "4": {
-     "4": "Développez le cavalier et gardez le fou défendu."
-    },
-    "6": {
-     "2": "Développez le cavalier et le fou avant la frappe.",
-     "4": "Le cavalier va en b5 et vise c7 et d6."
-    },
-    "9": {
-     "5": "Jouez a6 et donnez une protection supplémentaire à la case c7."
-    },
-    "11": {
-     "2": "Développez le fou avant que la chaîne de pions ne se referme.",
-     "4": "Construisez la pyramide et invitez la dame à avancer.",
-     "6": "Le cavalier en c3 est un appât, pas une gaffe.",
-     "8": "Le cavalier saute en d5 et attaque la dame."
-    },
-    "14": {
-     "7": "Couvrez b2 et posez une question à la dame avant de développer."
-    },
-    "16": {
-     "0": "Commencez par le centre Colle — d’abord des pions sobres.",
-     "2": "Développez le cavalier et gardez sa route vers g5 ouverte.",
-     "4": "Construisez le petit triangle et gardez la diagonale de la dame libre.",
-     "6": "Pointez le fou vers h7 — le sacrifice ne fonctionne qu’avec du soutien.",
-     "8": "Chassez le fou tout en gardant la pyramide Colle intacte.",
-     "10": "Développez sans bloquer la route de la dame vers h5.",
-     "12": "Roquez avant d’ouvrir le centre.",
-     "14": "Placez la tour derrière le pion e et préparez la percée.",
-     "16": "Percez au centre et invitez les Noirs à relâcher la pression.",
-     "18": "Ignorez la reprise — e5 chasse le cavalier et contrôle f6."
-    },
-    "19": {
-     "1": "Prenez le centre et développez vite.",
-     "3": "Développez le cavalier roi — il doit rester près de f6.",
-     "5": "Gardez la chaîne solide avant de roquer.",
-     "7": "L’échec est bon si vous connaissez la bonne retraite.",
-     "9": "Reculez en e7, pas en a5 : le fou couvre g5 et garde le Cadeau grec éteint.",
-     "11": "Roquez avec le fou gardant la case d’arrivée du cavalier.",
-     "13": "Frappez le centre avant que le coin e4-e5 ne tombe."
-    },
-    "21": {
-     "2": "Érigez le mur de la Stonewall et visez h7.",
-     "4": "Le cavalier va en e5 et la dame suit.",
-     "6": "Les Noirs prennent le cavalier et ouvrent la colonne h."
-    },
-    "24": {
-     "15": "Reculez le cavalier en f6 et gardez h7 couvert."
-    }
-   },
-   "theirNotes": {
-    "1": {
-     "2": "Les Blancs développent avec e3 et laissent le fou à court de cases."
-    },
-    "6": {
-     "5": "Les Noirs répondent symétriquement avec Nc6 et donnent une cible au cavalier."
-    },
-    "11": {
-     "7": "La dame lorgne b2.",
-     "9": "Les Noirs prennent le pion b2 empoisonné et la chasse à la dame commence."
-    },
-    "16": {
-     "1": "Les Noirs occupent le centre — normal.",
-     "3": "Les Noirs développent le cavalier roi et gardent h7 pour l’instant.",
-     "5": "Les Noirs gardent la chaîne solide mais passive.",
-     "7": "Les Noirs donnent un échec naturel, mais le fou peut être chassé.",
-     "9": "Les Noirs gardent le fou en a5 — en apparence actif, mais il ne couvre plus g5.",
-     "11": "Les Noirs roquent avant de résoudre le centre.",
-     "13": "Les Noirs commencent un contre-jeu naturel à l’aile dame.",
-     "15": "Les Noirs développent la dame sans résoudre le danger à l’aile roi.",
-     "17": "Les Noirs prennent en d4 et ouvrent la colonne c — mais oublient l’aile roi.",
-     "19": "Les Noirs retirent le cavalier attaqué — et ôtent le dernier défenseur de h7."
-    },
-    "21": {
-     "15": "Les Noirs capturent le cavalier et permettent Bxh7+."
-    },
-    "19": {
-     "0": "Les Blancs occupent le centre.",
-     "2": "Les Blancs développent le cavalier vers sa case d’attaque.",
-     "4": "Les Blancs construisent le triangle Colle.",
-     "6": "Les Blancs pointent le fou vers votre roi.",
-     "8": "Les Blancs chassent le fou — la décision clé est sa retraite.",
-     "10": "Les Blancs développent tranquillement derrière le centre.",
-     "12": "Les Blancs roquent avant de préparer la percée centrale."
-    }
+    "1": "Qa5+ est une double attaque : l'échec doit être paré, et Qxg5 gagne le fou au coup suivant."
+   }
+  },
+  "traps-d4-misc-2": {
+   "title": "Le Jobava de Londres",
+   "intro": "Trompowsky, Jobava, Londres, Colle, Stonewall : le développement naturel perd du matériel.",
+   "steps": [
+    "Fxc7 ! retire le défenseur de d6 : Cxc7+ fourche roi et tour.",
+    "Gagne la qualité avec le fou Jobava.",
+    "Cxc7+ — roi et tour fourchés. La qualité est gagnée."
+   ],
+   "why": {
+    "1": "Bxc7 ! élimine le défenseur de d6. Si Qxc7, Nxc7+ fait fourchette roi et tour, et les Noirs perdent la qualité."
+   }
+  },
+  "traps-d4-misc-3": {
+   "title": "La chasse à la dame de Londres",
+   "intro": "Trompowsky, Jobava, Londres, Colle, Stonewall : le développement naturel perd du matériel.",
+   "steps": [
+    "Cd5, Tb1, Cc7+ — la dame en b2 est chassée, puis fourchée.",
+    "Les Noirs ont mangé b2. Lancez la chasse à la dame.",
+    "Cc7+ fourche roi et tour — la chasse gagne la qualité."
+   ],
+   "why": {
+    "1": "Nd5 frappe c7, Rb1 poursuit la dame, et Nc7+ fait fourchette roi et tour. Les deux pions coûtent aux Noirs une tour et une position dévastée."
+   }
+  },
+  "traps-d4-misc-4": {
+   "title": "Le cadeau grec Colle",
+   "intro": "Trompowsky, Jobava, Londres, Colle, Stonewall : le développement naturel perd du matériel.",
+   "steps": [
+    "Fxh7+ — le coin en e5 contrôle f6 ; le cadeau grec ouvre le roi.",
+    "Lancez le cadeau grec Colle.",
+    "Fxh7+ — Fxh7 forcé. La chasse au mat commence, dame ensuite."
+   ],
+   "why": {
+    "1": "Bxh7+ est décisif ici : le pion e5 contrôle f6, le fou en a5 ne peut pas capturer le cavalier en g5, et la dame noire est coupée de h7."
+   }
+  },
+  "traps-d4-misc-5": {
+   "title": "Le cadeau grec Stonewall",
+   "intro": "Trompowsky, Jobava, Londres, Colle, Stonewall : le développement naturel perd du matériel.",
+   "steps": [
+    "Qh5 soutient Fxh7+ : fxe5 a affaibli la couverture de h7.",
+    "Percez avec le fou Stonewall.",
+    "Fxh7+ — le roi est traîné dehors. L’attaque est décisive."
+   ],
+   "why": {
+    "1": "Bxh7+ est la récompense de la Stonewall : la dame en h5 soutient le sacrifice, et le roi noir est entraîné dans une attaque perdue."
    }
   }
  }

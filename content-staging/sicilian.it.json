@@ -1,207 +1,20 @@
 {
   "lessons": {
-    "sicilian-1": {
-      "title": "Siciliana: lotta senza copiare",
-      "intro": "La Siciliana inizia una lotta irregolare già alla prima mossa. Impara cosa compra davvero il pedone c, cosa significa Siciliana aperta e come rispondere alle antisiciliane più tranquille del Bianco.",
-      "steps": [
-        "…c5 non copia il Bianco. Attacca d4 di lato e annuncia una partita squilibrata: non ti stai difendendo passivamente, stai vendendo la simmetria in cambio di controgioco.",
-        "Perché un pedone di ala è un'arma di lotta così forte qui?",
-        "Il Bianco offre il cambio centrale che definisce la Siciliana aperta. Accettalo.",
-        "Guarda il centro dopo il cambio. Il Nero ha ancora i pedoni d ed e; il Bianco ha solo il pedone e. Il costo è il tempo: il Bianco sviluppa più in fretta e il cavallo in d4 è attivo.",
-        "Il premio del Bianco è l'attività dei pezzi. Il cavallo sta al centro e il Nero è indietro nello sviluppo. La tua risposta non è il panico: …Nf6 attacca e4 e costringe il Bianco a spendere tempo per difenderlo.",
-        "Cosa rende preziosa la colonna c semiaperta?",
-        "2.c3 è l'Alapin: il Bianco vuole d4 con ripresa di pedone, evitando la tua Siciliana aperta. Ma c3 non sviluppa un pezzo e blocca la casa migliore del cavallo.",
-        "Perché rispondere all'Alapin con un rapido …d5?",
-        "Ora scegli un sapore. …a6 è la flessibile Najdorf, …g6 è il Dragone con l'alfiere sulla lunga diagonale, e …Nc6 è la via Classica. Le prime mosse sono condivise; i piani no.",
-        "Ricostruisci la Siciliana aperta dalla prima mossa, fermandoti quando il Bianco ha sviluppato il cavallo.",
-        "Sviluppa con tempo. Attacca il pedone che il Bianco ora deve difendere."
-      ],
-      "why": {
-        "1": "Il patto della Siciliana è l'asimmetria. Il tuo pedone c è meno centrale del pedone d del Bianco, quindi quando vengono cambiati mantieni più influenza centrale e guadagni una colonna semiaperta.",
-        "2": "Questo è il patto: il tuo pedone c sparisce, ma sparisce anche il pedone d del Bianco. Ottieni una colonna c semiaperta e conservi due pedoni centrali contro uno solo del Bianco.",
-        "5": "La tua torre e la donna vivranno poi in c8, c7 o b6. Se il Bianco arrocca lungo, la stessa colonna diventa un ariete puntato su c3 e sul re dietro di essa.",
-        "7": "Le antisiciliane non sono magia. Se il Bianco perde tempo a sistemare pedoni invece di sviluppare, devi usare quel tempo per colpire tu stesso il centro.",
-        "10": "…Nf6! sviluppa un pezzo e attacca e4. Il vantaggio di sviluppo del Bianco si riduce perché la mossa successiva serve a difendere, non ad attaccare."
-      },
-      "options": {
-        "1": [
-          "Impedisce del tutto al Bianco di giocare d4, quindi non potrà mai costruire il classico centro a due pedoni",
-          "Se si cambia con il pedone d del Bianco, un pedone laterale ha eliminato un pedone centrale e aperto la colonna c",
-          "Guadagna subito spazio sul lato di donna, così il Nero può proseguire con …b5 e …b4 prima che il Bianco si sviluppi"
-        ],
-        "5": [
-          "Dà alla tua donna e alle torri una strada verso il lato di donna del Bianco e la casa c3",
-          "Permette all’alfiere c8 di svilupparsi liberamente, dato che il pedone c non blocca più la sua diagonale",
-          "Permette al Nero di cambiare rapidamente le torri sulla colonna c e puntare a un finale semplificato e sicuro"
-        ],
-        "7": [
-          "Il Bianco ha speso un tempo su c3, quindi il Nero può lottare per il centro prima che appaia la coppia di pedoni ideale",
-          "Porta a una struttura simmetrica in cui il Nero può semplicemente copiare le mosse del Bianco e pareggiare senza rischi",
-          "Impedisce al Bianco di giocare mai d4, così il pedone in c3 diventa una mossa sprecata per sempre"
-        ]
-      },
-      "notes": {
-        "9": {
-          "1": "Attacca d4 lateralmente invece di copiare e4. Il controgioco inizia subito.",
-          "3": "d6 difende e5 e mantiene la posizione compatta prima di impegnare i pedoni centrali.",
-          "5": "Cambia il pedone di lato con il pedone centrale del Bianco. Questo scambio è la Siciliana.",
-          "7": "Sviluppa con tempo: il cavallo attacca e4 e costringe il Bianco a difenderlo."
-        }
-      },
-      "theirNotes": {
-        "9": {
-          "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c5 attacca il centro di lato invece di copiarlo.",
-          "2": "Il bianco sviluppa, preparando d4 per aprire il centro — il tuo …d6 copre e5 e mantiene tutto compatto.",
-          "4": "Il bianco apre il centro in vantaggio di sviluppo — costa il pedone centrale; il tuo …cxd4 firma il patto siciliano.",
-          "6": "Il bianco ricattura, centralizzando il cavallo — dominante ma cacciabile; il tuo …Cf6 sviluppa attaccando il pedone e4.",
-          "8": "Il bianco difende e4 e sviluppa — solido, senza ambizione; il tuo …a6 tiene i pezzi lontani da b5 e prepara …b5."
-        }
-      }
-    },
-    "sicilian-2": {
-      "title": "Siciliana: la spinta liberatoria",
-      "intro": "I mediogiochi siciliani sono una questione di tempismo. Impara cosa fanno davvero …a6 e …e5, perché la colonna c diventa un'arma da corsa, e quando la spinta …d5 cambia tutto.",
-      "steps": [
-        "Il piccolo …a6 della Najdorf sembra lento. Controlla b5, prepara …b5 e tiene cavalli e alfieri lontani dal pedone arretrato d6. Pedone piccolo, lavoro enorme.",
-        "Qual è il vero scopo di …a6?",
-        "…e5 caccia il cavallo forte, ma lascia indietro la casa d5. I giocatori di Siciliana accettano quel buco quando pezzi attivi e una successiva spinta …d5 possono cancellare il danno.",
-        "Il Bianco ha arroccato lungo nel Dragone. Questa è una corsa, non un assedio: la tua donna e le torri assediano la colonna c mentre il Bianco lancia pedoni contro il tuo re. Il controgioco è sopravvivenza.",
-        "Perché la difesa passiva di solito perde con arrochi opposti?",
-        "I tuoi pezzi sono sviluppati e il pedone arretrato è pronto a sparire. Trova l'evasione.",
-        "Il cavallo e il pedone b del Bianco sono entrambi scoperti. Usa la donna per attaccarli entrambi.",
-        "Se il Bianco rifiuta d4 con la Siciliana chiusa, non giocare a memoria. Non c'è ancora una colonna c aperta. Espanditi con …a6 e …b5, oppure prepara un colpo centrale …d5.",
-        "Rigioca tutta la strada della Najdorf finché la rottura …d5 è pronta. Fermati e osserva la posizione chiave.",
-        "Il cavallo domina il centro. Scaccialo prima che si stabilisca per sempre."
-      ],
-      "why": {
-        "1": "…a6 è scudo e lancia insieme. I pezzi bianchi non possono usare facilmente b5, mentre …b5 può guadagnare spazio e cacciare il cavallo che difende il centro del Bianco.",
-        "4": "Non puoi costruire un muro contro una tempesta di pedoni per sempre. Ti servono minacce tue sulla colonna c e nel centro, così anche il Bianco deve spendere mosse per difendersi.",
-        "5": "…d5! cancella il pedone arretrato, apre i tuoi alfieri e sfida e4 prima che il Bianco possa bloccare d5. Il tempismo è tutto: troppo presto, la stessa mossa perde solo un pedone.",
-        "6": "…Qb6! attacca d4 e b2. Non è un trucchetto fine a se stesso: costringe il Bianco a risolvere due problemi e spesso costa la mossa Nb3 o un altro tempo.",
-        "9": "…e5! scaccia il cavallo e dà spazio ai tuoi pezzi. Il buco in d5 è reale, ma il gioco attivo e la futura rottura …d5 sono il compenso."
-      },
-      "options": {
-        "1": [
-          "Controlla b5 e prepara l'espansione sul lato di donna",
-          "Prepara …a5–a4, guadagnando spazio per soffocare il lato di donna bianco",
-          "È puramente difensiva: copre b5 senza alcun seguito d’attacco previsto"
-        ],
-        "4": [
-          "Gli attacchi sono corse di pedoni; chi si limita a difendere arriva troppo tardi",
-          "Il re nero è più sicuro, quindi manovrare lentamente non dà al Bianco reali possibilità d’attacco",
-          "Cambiare presto i pezzi ferma l’attacco, quindi il Nero dovrebbe semplicemente cambiare tutto"
-        ]
-      },
-      "notes": {
-        "8": {
-          "1": "Attacca d4 lateralmente invece di copiare e4. Il controgioco inizia subito.",
-          "3": "d6 difende e5 e mantiene la posizione compatta prima di impegnare i pedoni centrali.",
-          "5": "Cambia il pedone di lato con il pedone centrale del Bianco. Questo scambio è la Siciliana.",
-          "7": "Sviluppa con tempo: il cavallo attacca e4 e costringe il Bianco a difenderlo.",
-          "9": "a6 tiene lontani i pezzi da b5 e prepara …b5. Questa è la mossa della Najdorf.",
-          "11": "Scaccia subito il cavallo in d4. Accetti il buco in d5 perché i tuoi pezzi diventano attivi.",
-          "13": "Sviluppa l'alfiere e prepara l'arrocco; il re deve lasciare il centro.",
-          "15": "Arrocca prima di aprire i tatticismi. La tua torre è pronta per la colonna c o e.",
-          "17": "Sviluppa l'ultimo alfiere e collega le torri; ogni pezzo deve partecipare prima della rottura.",
-          "19": "Cambia quando apre i tuoi pezzi; le case centrali contano più della simmetria.",
-          "21": "Aggiungi pressione su d4 ed e5. Ora …d5 è una minaccia reale, non una speranza."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c5 attacca il centro di lato invece di copiarlo.",
-          "2": "Il bianco sviluppa, preparando d4 per aprire il centro — il tuo …d6 copre e5 e mantiene tutto compatto.",
-          "4": "Il bianco apre il centro in vantaggio di sviluppo — costa il pedone centrale; il tuo …cxd4 firma il patto siciliano.",
-          "6": "Il bianco ricattura, centralizzando il cavallo — dominante ma cacciabile; il tuo …Cf6 sviluppa attaccando il pedone e4.",
-          "8": "Il bianco difende e4 e sviluppa — solido, senza ambizione; il tuo …a6 tiene i pezzi lontani da b5 e prepara …b5.",
-          "10": "Il bianco sviluppa modestamente, preparando l’arrocco — nessuna aggressione; il tuo …e5 caccia il cavallo prima che si stabilisca per sempre.",
-          "12": "Il bianco ritira il cavallo, concedendo influenza centrale — tempo perso; il tuo …Ae7 sviluppa e prepara l’arrocco.",
-          "14": "Il bianco arrocca verso un mediogioco equilibrato — niente di immediato; il tuo …O-O arrocca prima che la tattica inizi.",
-          "16": "Il bianco si scosta dalla grande diagonale, preparando f4 — lenta preparazione; il tuo …Ae6 sviluppa l’ultimo pezzo e connette le tue torri.",
-          "18": "Il bianco lancia la tempesta di pedoni — ma squarcia il centro che controlli; il tuo …exf4 cambia e apre i tuoi pezzi.",
-          "20": "Il bianco ricattura, alfiere attivo — ma il centro ora appartiene ai tuoi pezzi; il tuo …Cc6 preme d4 ed e5, minacciando …d5.",
-          "22": "Il bianco connette le torri e punta il tuo re — troppo lento; la tua rottura …d5 provata è pronta a contrattaccare."
-        }
-      }
-    },
-    "sicilian-3": {
-      "title": "Trappole e controcolpi della Siciliana",
-      "intro": "La Siciliana punisce l'avidità a grande velocità. Queste tattiche arrivano direttamente dalle sue strutture: cavalli scoperti, il pedone e4, la colonna c e il re bianco dietro c3.",
-      "steps": [
-        "La maggior parte delle trappole siciliane punisce l'avidità. Il Bianco prende un pedone, la donna o un pezzo prima di completare lo sviluppo, e le tue linee aperte contano all'improvviso. Cerca cavalli scoperti e il re dietro c3.",
-        "Il Bianco attacca la tua donna ma dimentica l'inchiodatura. Prendi prima il cavallo scoperto.",
-        "Il Bianco ha appena preso il pedone e5 con il cavallo. Mostra perché l'avidità perde.",
-        "Il gambetto di ala trascina il tuo pedone di lato. Rispondi al gioco sul fianco con il centro.",
-        "Il re bianco si nasconde dietro il cavallo c3. Apri il muro con il sacrificio di cambio del Dragone.",
-        "Il Bianco può prendere il tuo cavallo in d7. Prima prendi l'alfiere, poi caccia la donna avida.",
-        "Cosa hanno in comune queste trappole siciliane?",
-        "Ricostruisci la linea dell'Alapin finché il Bianco attacca la tua donna. Qui inizia la trappola del pezzo in presa.",
-        "L'alfiere del Bianco in c4 è esposto. Espanditi con tempo prima dell'arrocco."
-      ],
-      "why": {
-        "1": "Bxf3! elimina il cavallo. Se il Bianco prende avidamente la tua donna, Bxd1 prende prima la sua; il Nero resta con un pezzo minore in più. Donne scoperte richiedono attenzione ai pezzi scoperti.",
-        "2": "L'alfiere in fianchetto stava già guardando e5. Il cavallo bianco ha catturato un pedone ma non era difeso, quindi il Nero vince semplicemente un pezzo.",
-        "3": "…d5! è la punizione. Il Bianco spende mosse sul bordo, quindi tu apri il centro prima che i pedoni del lato di donna diventino un vero attacco.",
-        "4": "Rxc3! dà torre per cavallo, ma bxc3 lascia il re bianco di fronte alla tua donna e alle torri su pedoni spezzati. Nel Dragone questo è un piano, non un sacrificio casuale.",
-        "5": "Bxf6! è una trappola di donna. Se Qxd7, Rfd8 inchioda la donna sulla colonna d; le case di fuga sono coperte dai pezzi neri e il Bianco deve pagare caro per salvarla.",
-        "6": "Lo squilibrio della Siciliana è carburante. Quando il Bianco perde tempo a razzolare, le tue colonne semiaperte, gli alfieri attivi e le spinte centrali diventano armi tattiche.",
-        "8": "…b5! guadagna spazio e colpisce l'alfiere prima che il Bianco completi lo schieramento d'attacco. Nella Siciliana, l'espansione sul lato di donna è spesso una mossa tattica."
-      },
-      "options": {
-        "6": [
-          "Il Bianco prende materiale o spazio prima dello sviluppo, e il Nero risponde attraverso linee aperte",
-          "Il re bianco resta bloccato al centro, quindi l’attacco nero colpisce sempre un re non arroccato",
-          "Il Nero cattura una pezzo intrappolato sul lato di donna dopo che il Bianco ignora l’avanzata …b5–b4"
-        ]
-      },
-      "notes": {
-        "7": {
-          "1": "Attacca d4 lateralmente invece di copiare e4. Il controgioco inizia subito.",
-          "3": "Colpisci il centro prima che c3 e d4 diventino la coppia di pedoni ideale del Bianco.",
-          "5": "Riprendi al centro. La tua donna è esposta, ma il Bianco deve prima svilupparsi intorno a essa.",
-          "7": "Elimina il pedone centrale del Bianco prima che gli dia una morsa spaziale.",
-          "9": "Sviluppa verso d4 ed e5; pressione, non passività, è la risposta all'Alapin.",
-          "11": "Inchioda il cavallo che difende d4. Ogni pezzo entra nella lotta centrale."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c5 attacca il centro di lato invece di copiarlo.",
-          "2": "Il bianco prepara d4 per il centro di pedoni ideale — costa un tempo e blocca il cavallo; il tuo …d5 colpisce prima che esista.",
-          "4": "Il bianco cambia, attirando la tua donna presto — ma nulla è sviluppato per attaccarla; il tuo …Dxd5 ricattura centralmente.",
-          "6": "Il bianco finalmente costruisce il centro — ma in ritardo di sviluppo; il tuo …cxd4 lo rimuove prima che appaia la morsa.",
-          "8": "Il bianco ricattura, mantenendo un pedone centrale — ma d4 diventa un bersaglio; il tuo …Cc6 sviluppa attaccandolo.",
-          "10": "Il bianco sviluppa, costretto a difendere d4 — necessità passiva; il tuo …Ag4 inchioda il difensore.",
-          "12": "Il bianco attacca la tua donna con tempo, sviluppando — ma i cavalli si intralciano; il tuo cambio …Axf3 avvia la trappola."
-        }
-      }
-    },
     "sicilian-setup": {
       "title": "Costruisci la Siciliana fin dalla prima mossa",
       "intro": "La Siciliana non è un'unica variante imparata a memoria. Giocherai un repertorio coerente con …d6 in stile Najdorf, costruito da te: prima guidato, poi a memoria, poi contro ogni anti-Siciliana comune.",
       "steps": [
-        "Questa è la tua casa nella Siciliana aperta: centro compatto, cavallo in f6, alfiere in e7, re al sicuro e la colonna c semiaperta in attesa. Costruiscila tu per primo.",
-        "Gioca lo schieramento della Siciliana aperta — segui le frecce e leggi perché le mosse del Nero funzionano.",
+        "Questa è la tua casa nella Siciliana aperta, centro compatto, cavallo in f6.",
+        "Gioca lo schieramento della Siciliana aperta.",
         "Ora la stessa Siciliana aperta a memoria.",
-        "Perché questo repertorio sceglie 2…d6 prima di …a6 o …g6?",
-        "Il Bianco sceglie l'Alapin. Segui le frecce: colpisci il centro prima che compaia c3–d4.",
+        "Il Bianco sceglie l'Alapin.",
         "La risposta all'Alapin a memoria.",
-        "Il Bianco chiude la Siciliana con 2.Nc3. A memoria: sviluppa, fianchetta, resta compatto.",
-        "Il Bianco gioca il Grand Prix con f4. A memoria: costruisci il muro sulle case scure.",
-        "Il Bianco sacrifica un pedone con il Smith-Morra. A memoria: accetta con attenzione, poi costruisci il muro.",
-        "Il Bianco dà scacco con la Moscow. A memoria: cambia l'alfiere, sviluppa, resta solido.",
-        "Hai risposto a sei tentativi del Bianco. Il nucleo non cambia mai: centro compatto, sviluppo rapido, pressione su d4, e nessuna caccia avida ai pedoni prima che il tuo re sia al sicuro."
+        "Il Bianco chiude la Siciliana con 2.Nc3.",
+        "Il Bianco gioca il Grand Prix con f4.",
+        "Il Bianco sacrifica un pedone con il Smith-Morra.",
+        "Il Bianco dà scacco con la Moscow.",
+        "Hai risposto a sei tentativi del Bianco."
       ],
-      "why": {
-        "3": "…d6 è la spina dorsale flessibile. Il Bianco deve rivelare per primo un piano; poi tu puoi scegliere la struttura Najdorf senza regalare informazioni extra."
-      },
-      "options": {
-        "3": [
-          "Mantiene il centro compatto, difende e5 e lascia ogni variante disponibile per un'altra mossa",
-          "Prepara un …e5 precoce per guadagnare subito spazio, accettando una casa d5 debole prima che il Bianco si sbilanci",
-          "Libera l’alfiere c8 per un’inchiodatura precoce con …Ag4, motivo principale per ritardare …a6 e …g6"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Attacca d4 lateralmente invece di copiare e4. Il controgioco inizia subito.",
@@ -223,6 +36,16 @@
           "13": "Sviluppa l'alfiere e prepara l'arrocco; il re deve lasciare il centro.",
           "15": "Arrocca prima di aprire i tatticismi. La tua torre è pronta per la colonna c o e."
         },
+        "3": {
+          "1": "Attacca d4 lateralmente invece di copiare e4. Il controgioco inizia subito.",
+          "3": "Colpisci il centro prima che c3 e d4 diventino la coppia di pedoni ideale del Bianco.",
+          "5": "Riprendi al centro. La tua donna è esposta, ma il Bianco deve prima svilupparsi intorno a essa.",
+          "7": "Elimina il pedone centrale del Bianco prima che gli dia una morsa spaziale.",
+          "9": "Sviluppa verso d4 ed e5; pressione, non passività, è la risposta all'Alapin.",
+          "11": "Inchioda il cavallo che difende d4. Ogni pezzo entra nella lotta centrale.",
+          "13": "Apri l'alfiere e consolida il centro; la tua struttura compatta è sana.",
+          "15": "Completa lo sviluppo e aggiungi un altro attaccante alle case centrali."
+        },
         "4": {
           "1": "Attacca d4 lateralmente invece di copiare e4. Il controgioco inizia subito.",
           "3": "Colpisci il centro prima che c3 e d4 diventino la coppia di pedoni ideale del Bianco.",
@@ -235,29 +58,19 @@
         },
         "5": {
           "1": "Attacca d4 lateralmente invece di copiare e4. Il controgioco inizia subito.",
-          "3": "Colpisci il centro prima che c3 e d4 diventino la coppia di pedoni ideale del Bianco.",
-          "5": "Riprendi al centro. La tua donna è esposta, ma il Bianco deve prima svilupparsi intorno a essa.",
-          "7": "Elimina il pedone centrale del Bianco prima che gli dia una morsa spaziale.",
-          "9": "Sviluppa verso d4 ed e5; pressione, non passività, è la risposta all'Alapin.",
-          "11": "Inchioda il cavallo che difende d4. Ogni pezzo entra nella lotta centrale.",
-          "13": "Apri l'alfiere e consolida il centro; la tua struttura compatta è sana.",
-          "15": "Completa lo sviluppo e aggiungi un altro attaccante alle case centrali."
-        },
-        "6": {
-          "1": "Attacca d4 lateralmente invece di copiare e4. Il controgioco inizia subito.",
           "3": "Sviluppa in modo naturale. Senza ancora una colonna c aperta, prima viene la pressione dei pezzi.",
           "5": "Fianchetto: l'alfiere presserà il centro lungo la grande diagonale.",
           "7": "Completa lo schieramento sulle case scure prima di scegliere una spinta di rottura.",
           "9": "Mantieni il centro compatto e prepara …e6, …Nge7 o l'espansione sul lato di donna."
         },
-        "7": {
+        "6": {
           "1": "Attacca d4 lateralmente invece di copiare e4. Il controgioco inizia subito.",
           "3": "Sviluppa in modo naturale e copri d4; non farti prendere dal panico perché f4 sembra aggressiva.",
           "5": "Fianchetta prima che l'attacco inizi. L'alfiere diventa la tua spina dorsale difensiva.",
           "7": "Completa il muro sulle case scure. L'inchiodatura dell'alfiere non può ancora nuocere al tuo re.",
           "9": "Mantieni e5 difesa e il centro compatto prima di scegliere il controgioco."
         },
-        "8": {
+        "7": {
           "1": "Attacca d4 lateralmente invece di copiare e4. Il controgioco inizia subito.",
           "3": "Cambia il pedone di lato con il pedone centrale del Bianco. Questo scambio è la Siciliana.",
           "5": "Prendi il pedone, ma ricorda il prezzo: le prossime mosse devono essere difesa disciplinata.",
@@ -267,7 +80,7 @@
           "13": "Attacca e4 e avvicina il re di un passo all'arrocco.",
           "15": "Prepara l'arrocco. Una volta il re al sicuro, il pedone in più può contare."
         },
-        "9": {
+        "8": {
           "1": "Attacca d4 lateralmente invece di copiare e4. Il controgioco inizia subito.",
           "3": "d6 difende e5 e mantiene la posizione compatta prima di impegnare i pedoni centrali.",
           "5": "Blocca lo scacco e invita il cambio degli alfieri; lo sviluppo conta più di conservare la coppia degli alfieri.",
@@ -298,9 +111,19 @@
           "12": "Il bianco ritira il cavallo, concedendo influenza centrale — tempo perso; il tuo …Ae7 sviluppa e prepara l’arrocco.",
           "14": "Il bianco arrocca verso un mediogioco equilibrato — niente di immediato; il tuo …O-O arrocca prima che la tattica inizi."
         },
+        "3": {
+          "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c5 attacca il centro di lato invece di copiarlo.",
+          "2": "Il bianco prepara d4 per il centro di pedoni ideale, costa un tempo e blocca il cavallo.",
+          "4": "Il bianco cambia, attirando la tua donna presto — ma nulla è sviluppato per attaccarla; il tuo …Dxd5 ricattura centralmente.",
+          "6": "Il bianco finalmente costruisce il centro — ma in ritardo di sviluppo; il tuo …cxd4 lo rimuove prima che appaia la morsa.",
+          "8": "Il bianco ricattura, mantenendo un pedone centrale — ma d4 diventa un bersaglio; il tuo …Cc6 sviluppa attaccandolo.",
+          "10": "Il bianco sviluppa, costretto a difendere d4 — necessità passiva; il tuo …Ag4 inchioda il difensore.",
+          "12": "Il bianco sviluppa in calma, sempre curando d4 — lento; il tuo …e6 apre l’alfiere e solidifica il tuo centro compatto.",
+          "14": "Il bianco arrocca, sviluppo quasi pari — nessun attacco esiste; il tuo …Cf6 completa lo sviluppo con pressione centrale."
+        },
         "4": {
           "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c5 attacca il centro di lato invece di copiarlo.",
-          "2": "Il bianco prepara d4 per il centro di pedoni ideale — costa un tempo e blocca il cavallo; il tuo …d5 colpisce prima che esista.",
+          "2": "Il bianco prepara d4 per il centro di pedoni ideale, costa un tempo e blocca il cavallo.",
           "4": "Il bianco cambia, attirando la tua donna presto — ma nulla è sviluppato per attaccarla; il tuo …Dxd5 ricattura centralmente.",
           "6": "Il bianco finalmente costruisce il centro — ma in ritardo di sviluppo; il tuo …cxd4 lo rimuove prima che appaia la morsa.",
           "8": "Il bianco ricattura, mantenendo un pedone centrale — ma d4 diventa un bersaglio; il tuo …Cc6 sviluppa attaccandolo.",
@@ -310,47 +133,89 @@
         },
         "5": {
           "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c5 attacca il centro di lato invece di copiarlo.",
-          "2": "Il bianco prepara d4 per il centro di pedoni ideale — costa un tempo e blocca il cavallo; il tuo …d5 colpisce prima che esista.",
-          "4": "Il bianco cambia, attirando la tua donna presto — ma nulla è sviluppato per attaccarla; il tuo …Dxd5 ricattura centralmente.",
-          "6": "Il bianco finalmente costruisce il centro — ma in ritardo di sviluppo; il tuo …cxd4 lo rimuove prima che appaia la morsa.",
-          "8": "Il bianco ricattura, mantenendo un pedone centrale — ma d4 diventa un bersaglio; il tuo …Cc6 sviluppa attaccandolo.",
-          "10": "Il bianco sviluppa, costretto a difendere d4 — necessità passiva; il tuo …Ag4 inchioda il difensore.",
-          "12": "Il bianco sviluppa in calma, sempre curando d4 — lento; il tuo …e6 apre l’alfiere e solidifica il tuo centro compatto.",
-          "14": "Il bianco arrocca, sviluppo quasi pari — nessun attacco esiste; il tuo …Cf6 completa lo sviluppo con pressione centrale."
-        },
-        "6": {
-          "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c5 attacca il centro di lato invece di copiarlo.",
           "2": "Il bianco rifiuta la lotta aperta, mantenendo il centro chiuso — concede l’iniziativa; il tuo …Cc6 sviluppa naturalmente, indisturbato.",
           "4": "Il bianco prepara un lento fianchetto — zero pressione centrale; il tuo …g6 lo rispecchia, pressando il centro a lungo termine.",
           "6": "Il bianco completa il fianchetto, puntando la grande diagonale — ancora nulla al centro; il tuo …Ag7 completa la struttura di case scure.",
           "8": "Il bianco si solidifica dietro una casetta di pedoni — passivo; il tuo …d6 mantiene il centro compatto prima di scegliere una rottura."
         },
-        "7": {
+        "6": {
           "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c5 attacca il centro di lato invece di copiarlo.",
-          "2": "Il bianco annuncia una tempesta di pedoni sul re — ma indebolisce il proprio re e ignora il centro; il tuo …Cc6 sviluppa tranquillo, coprendo d4.",
+          "2": "Il bianco annuncia una tempesta di pedoni sul re, ma indebolisce il proprio re e ignora il centro.",
           "4": "Il bianco sviluppa, preparando l’attacco — niente di immediato; il tuo …g6 costruisce il muro del fianchetto prima della tempesta.",
-          "6": "Il bianco inchioda il cavallo, pianificando di rovinare la tua struttura — l’inchiiodatura non può ancora nuocere; il tuo …Ag7 completa il muro di case scure.",
+          "6": "Il bianco inchioda il cavallo, pianificando di rovinare la tua struttura, l’inchiiodatura non può ancora nuocere.",
           "8": "Il bianco arrocca prima di lanciare la tempesta di pedoni — ancora lento; il tuo …d6 tiene e5 coperta e il centro compatto."
         },
-        "8": {
+        "7": {
           "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c5 attacca il centro di lato invece di copiarlo.",
           "2": "Il bianco offre un pedone per lo sviluppo rapido — la scommessa Morra; il tuo …cxd4 accetta, sapendo che la difesa esige disciplina.",
-          "4": "Il bianco offre un secondo pedone per un enorme vantaggio di sviluppo — puro azzardo; il tuo …dxc3 lo prende e accetta il dovere difensivo.",
+          "4": "Il bianco offre un secondo pedone per un enorme vantaggio di sviluppo, puro azzardo.",
           "6": "Il bianco ricattura, cavalli che volano fuori — la compensazione è reale; il tuo …Cc6 sviluppa e copre la casa e5.",
           "8": "Il bianco sviluppa entrambi i cavalli, il vantaggio cresce — pericoloso se dormi; il tuo …d6 costruisce il piccolo muro centrale.",
           "10": "Il bianco punta l’alfiere su f7, la classica minaccia del gambetto — il tuo …e6 completa il muro e blocca la diagonale.",
           "12": "Il bianco arrocca, pienamente mobilitato — minacce ovunque; il tuo …Cf6 attacca e4 e avvicina il re all’arrocco.",
-          "14": "Il bianco ammassa i pezzi per la pressione centrale — ma l’attacco sta finendo il fiato; il tuo …Ae7 prepara l’arrocco verso la salvezza."
+          "14": "Il bianco ammassa i pezzi per la pressione centrale, ma l’attacco sta finendo il fiato."
         },
-        "9": {
+        "8": {
           "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c5 attacca il centro di lato invece di copiarlo.",
           "2": "Il bianco sviluppa, preparando d4 per aprire il centro — il tuo …d6 copre e5 e mantiene tutto compatto.",
-          "4": "Il bianco dà scacco, forzando una risposta — ma offre il cambio degli alfieri invece della lotta; il tuo …Ad7 para e invita il cambio.",
+          "4": "Il bianco dà scacco, forzando una risposta, ma offre il cambio degli alfieri invece della lotta.",
           "6": "Il bianco cambia, cedendo la coppia degli alfieri per velocità — il tuo …Dxd7 ricattura attivamente, sbloccando i tuoi pezzi.",
           "8": "Il bianco arrocca in fretta, in vantaggio di sviluppo — ma senza bersagli; il tuo …Cc6 sviluppa verso il centro.",
           "10": "Il bianco sovraprotegge e4, preparando il gioco centrale — lento; il tuo …Cf6 attacca e4 e completa lo sviluppo del lato di re.",
           "12": "Il bianco prepara d4 con l’appoggio del pedone — un tempo speso in calma; il tuo …e6 mantiene il compatto, appoggiando un …d5 futuro."
         }
+      }
+    },
+    "sicilian-1": {
+      "title": "Siciliana: lotta senza copiare",
+      "intro": "La Siciliana inizia una lotta irregolare già alla prima mossa. Impara cosa compra davvero il pedone c, cosa significa Siciliana aperta e come rispondere alle antisiciliane più tranquille del Bianco.",
+      "steps": [
+        "…c5 non copia il Bianco.",
+        "Il Bianco offre il cambio centrale che definisce la Siciliana.",
+        "Sviluppa con tempo. Attacca il pedone che il Bianco ora deve difendere.",
+        "…Nf6! sviluppa un pezzo e attacca e4."
+      ],
+      "why": {
+        "1": "Questo è il patto: il tuo pedone c sparisce, ma sparisce anche il pedone d del Bianco. Ottieni una colonna c semiaperta e conservi due pedoni centrali contro uno solo del Bianco.",
+        "2": "…Nf6! sviluppa un pezzo e attacca e4. Il vantaggio di sviluppo del Bianco si riduce perché la mossa successiva serve a difendere, non ad attaccare."
+      }
+    },
+    "sicilian-2": {
+      "title": "Siciliana: la spinta liberatoria",
+      "intro": "I mediogiochi siciliani sono una questione di tempismo. Impara cosa fanno davvero …a6 e …e5, perché la colonna c diventa un'arma da corsa, e quando la spinta …d5 cambia tutto.",
+      "steps": [
+        "Il piccolo …a6 della Najdorf sembra lento.",
+        "Trova l'evasione.",
+        "Usa la donna per attaccarli entrambi.",
+        "Scaccialo prima che si stabilisca per sempre.",
+        "…e5! scaccia il cavallo e dà spazio ai tuoi pezzi."
+      ],
+      "why": {
+        "1": "…d5! cancella il pedone arretrato, apre i tuoi alfieri e sfida e4 prima che il Bianco possa bloccare d5. Il tempismo è tutto: troppo presto, la stessa mossa perde solo un pedone.",
+        "2": "…Qb6! attacca d4 e b2. Non è un trucchetto fine a se stesso: costringe il Bianco a risolvere due problemi e spesso costa la mossa Nb3 o un altro tempo.",
+        "3": "…e5! scaccia il cavallo e dà spazio ai tuoi pezzi. Il buco in d5 è reale, ma il gioco attivo e la futura rottura …d5 sono il compenso."
+      }
+    },
+    "sicilian-3": {
+      "title": "Trappole e controcolpi della Siciliana",
+      "intro": "La Siciliana punisce l'avidità a grande velocità. Queste tattiche arrivano direttamente dalle sue strutture: cavalli scoperti, il pedone e4, la colonna c e il re bianco dietro c3.",
+      "steps": [
+        "La maggior parte delle trappole siciliane punisce l'avidità.",
+        "Prendi prima il cavallo scoperto.",
+        "Mostra perché l'avidità perde.",
+        "Rispondi al gioco sul fianco con il centro.",
+        "Apri il muro con il sacrificio di cambio del Dragone.",
+        "Prima prendi l'alfiere, poi caccia la donna avida.",
+        "Espanditi con tempo prima dell'arrocco.",
+        "…b5! guadagna spazio e colpisce l'alfiere prima che il Bianco completi lo schieramento d'attacco."
+      ],
+      "why": {
+        "1": "Bxf3! elimina il cavallo. Se il Bianco prende avidamente la tua donna, Bxd1 prende prima la sua; il Nero resta con un pezzo minore in più. Donne scoperte richiedono attenzione ai pezzi scoperti.",
+        "2": "L'alfiere in fianchetto stava già guardando e5. Il cavallo bianco ha catturato un pedone ma non era difeso, quindi il Nero vince semplicemente un pezzo.",
+        "3": "…d5! è la punizione. Il Bianco spende mosse sul bordo, quindi tu apri il centro prima che i pedoni del lato di donna diventino un vero attacco.",
+        "4": "Rxc3! dà torre per cavallo, ma bxc3 lascia il re bianco di fronte alla tua donna e alle torri su pedoni spezzati. Nel Dragone questo è un piano, non un sacrificio casuale.",
+        "5": "Bxf6! è una trappola di donna. Se Qxd7, Rfd8 inchioda la donna sulla colonna d; le case di fuga sono coperte dai pezzi neri e il Bianco deve pagare caro per salvarla.",
+        "6": "…b5! guadagna spazio e colpisce l'alfiere prima che il Bianco completi lo schieramento d'attacco. Nella Siciliana, l'espansione sul lato di donna è spesso una mossa tattica."
       }
     }
   },

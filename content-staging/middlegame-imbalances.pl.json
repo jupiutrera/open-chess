@@ -1,350 +1,148 @@
 {
- "lessons": {
-  "middlegame-imbalances-read": {
-   "title": "Odczytaj nierównowagi, potem planuj",
-   "intro": "Nierównowaga to każda realna różnica między pozycjami stron: figury lekkie, pionki, przestrzeń, linie, pola, materiał, rozwój, bezpieczeństwo króla. Najpierw zrób listę — plan wynika z niej, a nie z nastroju.",
-   "steps": [
-    "Zrób listę. Białe: więcej przestrzeni, chroniony wolny pionek d5, czarne bez kontrgry. Czarne: chcą postawić skoczka na d6, idealnym polu blokady. A goniec f8 jest zamknięty własnymi pionkami. Trzy nierównowagi, jeden plan: walka o d6 i f5.",
-    "Ruch białych. Znajdź ruch skoczkiem, który służy planowi z listy.",
-    "Pionki wskazują drogę. Biały łańcuch d5-e4 celuje w e5: to przełom białych. Czarny łańcuch d6-c5 celuje w skrzydło hetmańskie, więc czarne chcą …b5 — ale a4 to uniemożliwiło, zostaje tylko …e6 lub …f5. Poznaj przełomy obu stron, zanim zagrasz.",
-    "Jaki jest główny powód, dla którego a2-a4 był tu przydatny dla białych?",
-    "Ruch białych. Lista: przewaga w rozwoju, dziura na e6, pionek do odzyskania. Jeden naturalny ruch służy wszystkim trzem.",
-    "Ruch białych. Czarne mają słabe pionki na b6 i d6. Który skok skoczka utrzymuje je jako cele?",
-    "Ruch czarnych. Jednym zdaniem: o co chodzi w tej pozycji?"
-   ],
-   "why": {
-    "1": "Ng3 zmierza na f5 — stałą placówkę, której żaden czarny pionek nie zaatakuje. Z f5 skoczek pilnuje d6, więc blokujący, który tam stanie, może zostać wymieniony, a zostanie biały skoczek przeciw zamkniętemu gońcowi. Pchanie najpierw pionków (g4) tworzy tylko dziury.",
-    "3": "Czarne pionki (c5, d6) celują w skrzydło hetmańskie, więc …b5 to najlepsze źródło gry czarnych. a4 zabija je w zarodku. To profilaktyka podyktowana strukturą: odbierasz plan, którego domagały się pionki.",
-    "4": "Bxc4 odzyskuje pionka, rozwija, przygotowuje roszadę i celuje prosto w e6, osłabione przez …f6. W partii białe zagrały wymyślne 7.d5?, a po 7…Bxd5 8.Nxd5 Qxd5 większość przewagi zniknęła. Gdy wszystkie nierównowagi się zgadzają, graj prosto.",
-    "5": "Nf5 od razu atakuje d6 i celuje też w h6 oraz czarnego króla. Kuszące Nd5? Nxd5 cxd5 daje białego pionka na d5, który osłania d6 — zasłoniłbyś własny cel. W partii Nf5 szybko zdobył pionka d6.",
-    "6": "Białe mają więcej przestrzeni w centrum i są gotowe na f2-f4, by zdobyć jej jeszcze więcej. Jedyną odpowiedzią czarnych są przełomy uderzające w centrum (…b5, …e6, czasem …f5). Czekanie pozwala centrum rosnąć, aż zmiażdży; w partii czarne były zbyt wolne."
-   },
-   "options": {
-    "3": [
-     "Odbiera czarnym naturalny przełom …b5 na skrzydle hetmańskim",
-     "Przygotowuje szybki atak pionkowy a4-a5 na króla",
-     "Od razu otwiera linię a dla wieży z a1"
-    ],
-    "6": [
-     "Czarne muszą podkopać duże centrum przez …b5 lub …e6 przed f2-f4",
-     "Czarne powinny wszystko trzymać z tyłu i czekać, aż białe przesadzą",
-     "Czarne powinny otworzyć linię h przez …h5-h4 przeciw królowi"
-    ]
-   }
-  },
-  "middlegame-imbalances-knights": {
-   "title": "Skoczki: placówki, trasy, odwroty",
-   "intro": "Skoczek jest wart tyle, co jego pole. Chce zaawansowanej placówki, której żaden pionek rywala nie zaatakuje, i chętnie się cofnie, by tam dotrzeć. Pytaj: gdzie powinien stać ten skoczek i jak tam trafi?",
-   "steps": [
-    "Czarne pionki na c6 i e5 zostawiły dziury na b6 i d6 — pola, których żaden czarny pionek już nie obroni. Skoczek na c4 sięgnąłby obu. Trasa: Nf3-d2-c4. Dziury to domy dla skoczków.",
-    "Ruch czarnych. f4 bronią dwie wieże. Który ruch skoczka przegania jednego z obrońców?",
-    "Ruch czarnych. Skoczek dotarł, a wieża opuściła d4. Zgarnij.",
-    "Ruch białych. Czarna wieża na d7 jest niebroniona. Znajdź zaskakujący skok skoczka.",
-    "Ruch białych. Czarny skoczek z f8 chce na e6, a potem na d4 lub f4. Odbierz mu to marzenie jednym ruchem pionka.",
-    "Po d5 skoczek z f8 jest więźniem: e6 jest kryte, d7 to jego najlepsze pole i tylko się broni. Dominacja nad skoczkiem to kwestia pól: odbierz mu placówki, a skurczy się do rozmiaru pionka.",
-    "Ruch czarnych. Posunięcie d4-d5 oddało kontrolę nad c5 — a wraz z nim b3 i d3. Zaprzęgnij skoczka do pracy.",
-    "Czarne mają pionka mniej. Dlaczego …b5-b4 to tu ruch tematyczny?",
-    "Fischer zagrał 18.Nb1!, cofając skoczka z d2. Do czego zmierza?"
-   ],
-   "why": {
-    "1": "Nb8! idzie na c6, skąd atakuje wieżę d4. Gdy ta wieża musi odejść, f4 pada. Pchnięcie najpierw …e5 lub …g5 nic nie daje: białe po prostu biją pionka. Odwrót może być najbardziej agresywnym ruchem na szachownicy.",
-    "2": "Rxf4 zdobywa czystego pionka: po Rxf4 Rxf4 linia f należy do czarnych, a skoczek może skoczyć na d4. Radjabow wykorzystał dodatkowego pionka. Plan był prosty: naciskać na cel, a potem usunąć jego obrońcę.",
-    "3": "Nc8! atakuje gońca e7, a biała wieża celuje w niebronioną wieżę d7. Po 24…Rxd1 25.Nxe7+ Kf7 26.Rxd1 Kxe7 białe panują na linii d i mają lepszą końcówkę. Naturalne Nf5? przegrywa po …Bxf5. Skoczki rzadko idą na ósmą linię — chyba że zaprasza je niebroniona figura.",
-    "4": "d5 zamyka centrum, zdobywa przestrzeń i odbiera skoczkowi pole e6: teraz nie ma żadnego dobrego pola. Zamknięte centrum czyni też bezpiecznym atak h2-h4-h5. Rozpoczęcie od h4 pozwala na …Ne6 i skok na d4.",
-    "6": "Nb3 ląduje w dziurze, której żaden biały pionek nie zaatakuje, i atakuje gońca c1. Drugi skoczek może pójść przez d7-c5 w stronę d3. Zdobywanie przestrzeni zawsze zostawia pola z tyłu; skoczki Petrosjana się nimi żywiły.",
-    "7": "Białe skoczki są znakomite na d4 i e4 — to ważniejsze niż pionek. …b4 atakuje pionka c3, który podpiera d4. Strategia antyskoczkowa: zabierz oparcie pionka, a placówka przestaje być stała.",
-    "8": "d5 to ogromna dziura (żaden czarny pionek c ani e jej nie pokryje), b5 też jest słabe. Z c3 skoczek sięga obu. Fischer później skoczył na b5, wymienił skoczki, a jego dwa gońce przejęły kontrolę. Cofnięcie jest dobre, gdy pole docelowe jest lepsze."
-   },
-   "options": {
-    "7": [
-     "Podkopuje c3, więc skoczek d4 traci stałe oparcie",
-     "Wygrywa siłą pionka b3 w kilka ruchów",
-     "Otwiera linię b, by wieże zaatakowały białego króla"
-    ],
-    "8": [
-     "Pole c3, skąd celuje w dziury b5 i d5",
-     "Pole a3, by na zawsze bronić pionka b2",
-     "Zwolnienie d2, by hetman dołączył do ataku na króla"
-    ]
-   }
-  },
-  "middlegame-imbalances-bishops": {
-   "title": "Gońce: aktywne, złe, różnopolowe",
-   "intro": "Gońca ocenia się po jego przekątnych. Pionki na polach jego koloru zamieniają go w „wysokiego pionka”; otwarte linie — w pocisk. Gońce rzadko budzą się same: trzeba im otworzyć drogę.",
-   "steps": [
-    "Czarny goniec b7 patrzy na własne pionki c6 i d5: wysoki pionek. Biały goniec g2 też uderza w mur na d5. Ten sam problem, ale białe mogą go naprawić — przełomem, który otwiera długą przekątną ich gońcowi, a nie czarnemu.",
-    "Ruch białych. Obudź gońca g2.",
-    "Różnopolowe gońce: czarne mają pionka więcej, ale sedno jest takie, że ich ciemnopolowy goniec może atakować rzeczy, których biały jasnopolowy goniec nigdy nie obroni. Przy hetmanach i wieżach różnopolowe gońce sprzyjają atakującemu. Docelowe pole czarnych: d4, z celem f2.",
-    "Ruch czarnych. Postaw gońca na najlepszym polu.",
-    "Ruch czarnych. Białe właśnie zagrały Bg4?. Pionek f2 od dziesięciu posunięć jest pod spojrzeniem gońca.",
-    "Ruch czarnych. Biały hetman atakuje gońca na f2. Dokończ atak.",
-    "Iwanańczuk ma dwie wieże przeciw hetmanowi i pionkowi i zagrał 21.Be3!. Jaka jest główna idea?",
-    "Aronian zagrał 17.g4!. Czarne pionki stoją na e6, f7, g6 i h7. Dlaczego g4?"
-   ],
-   "why": {
-    "1": "e4! Po …dxe4 Nxe4 Nxe4 Bxe4 goniec g2 jest wolny, linia d otwiera się dla wieży d1, a dziura d6 staje się osiągalna. 21…d4? jest gorsze: 22.Ne2 i odcięty pionek d pada. Najpierw Bf4 też jest w porządku, ale prawdziwym zadaniem jest martwy goniec g2, nie ten aktywny.",
-    "3": "Bd4 blokuje linię d przed białymi wieżami i celuje w f2. Dodatkowy pionek c5 zabezpiecza tam gońca; biały goniec nigdy nie będzie mógł go zakwestionować. Teraz czarne mogą spokojnie się wzmocnić (…b6, …h5), a białe nie mają czego atakować.",
-    "4": "Bxf2 zabiera pionka i obnaża króla. Biały jasnopolowy goniec nie pomaga na ciemnych polach, a czarny hetman i wieża dołączają do ataku. Długi nacisk z d4 był przygotowaniem; bicie jest zbiorem.",
-    "5": "Rd2! atakuje hetmana. Jeśli 32.Qxd2, wtedy …Qc6+ 33.Qd5 Qxd5+ 34.Bf3 Qxf3 to mat — długa jasna przekątna jest już otwarta. Różnopolowe gońce plus ciężkie figury: atakujący gra praktycznie z figurą więcej.",
-    "6": "Czarny goniec a8 i hetman marzą o długiej przekątnej ku g2, a …e4-e3 by ją otworzyło. Be3 stawia figurę przed pionkiem. Najpierw zabij przekątną wrogiego gońca; wieże przejmą inicjatywę później.",
-    "7": "Biały goniec jest jasnopolowy, a czarne pionki skrzydła królewskiego stoją na jasnych polach. g4 uniemożliwia …f5 i …h5 zmienienie tego, więc te pionki pozostają celami na zawsze. Unieruchomienie pionków rywala na kolorze twojego gońca czyni dobrego gońca jeszcze lepszym."
-   },
-   "options": {
-    "6": [
-     "Zatrzymać …e3, które otworzyłoby długą przekątną gońcowi a8",
-     "Wymienić gońce na d4 i szybko wejść w prostą końcówkę wieżową",
-     "Przygotować natychmiast Bxc5, zdobywając pionka na skrzydle hetmańskim"
-    ],
-    "7": [
-     "Unieruchomić czarne pionki na jasnych polach jako cele",
-     "Rozpocząć matowy atak na czarnego króla przez g5 i h4-h5",
-     "Zrobić miejsce królowi na g3 przed końcówką wieżową"
-    ]
-   }
-  },
-  "middlegame-imbalances-bishop-knight": {
-   "title": "Goniec przeciw skoczkowi",
-   "intro": "O tym, która figura lekka jest lepsza, decydują pionki i pola. Otwarte linie sprzyjają gońcom; unieruchomione pionki i stałe placówki — skoczkom. Umiejętność polega na sterowaniu wymianami tak, by zachować lepszą figurę.",
-   "steps": [
-    "Białe mają parę gońców w otwartej pozycji — zwykle plus. Antidotum jest proste: wymienić jednego. Tu …Nfd5, a potem …Bf4 proponuje wymianę ciemnopolowych gońców i przewaga białych znika. Partię uzgodniono jako remis właśnie w tym miejscu.",
-    "Ruch białych. Zagraj o wielkiego skoczka przeciw ubogiemu gońcowi.",
-    "Ruch białych. Zaproponuj wymianę, która zostawia skoczka przeciw złemu gońcowi.",
-    "Ruch białych. Czarne skoczki są jedynymi strażnikami d5. Usuń je.",
-    "Ruch białych. Wygraj walkę o e4 — i zachowaj lepszą figurę lekką.",
-    "Ruch czarnych. Białe właśnie oddały ci parę gońców, ale zamknęły centrum przez e4. Otwórz je, zanim białe zrobią roszadę.",
-    "Carlsen zagrał 18.Nc7!?, wymieniając dobrego skoczka na brzydkiego gońca e6. Dlaczego?"
-   ],
-   "why": {
-    "1": "Bxc5! dxc5 usuwa najlepszą lekką figurę czarnych i zostawia czarne pionki na c5 oraz e5 — ciemnych polach, dokładnie tam, gdzie chce pracować pozostały ciemnopolowy goniec. Skoczek d5 panuje teraz nad jasnymi polami. Zachowanie gońca (Rd2) daje czarnemu skoczkowi wygodne życie.",
-    "2": "Goniec e6 celował w d5: …Bxd5 Bxd5 zostawiłoby różnopolowe gońce i szanse remisowe. Ne3 uchodzi z wymiany i zachowuje skoczka. Jeśli …Bxb3 axb3, zostaje tylko skoczek (w drodze na f5, d5 lub c4) przeciw gońcowi d8, zamkniętemu przez własne pionki c5 i e5.",
-    "3": "Bg5 zmierza do Bxf6, usuwania obrońcy d5. Biały ciemnopolowy goniec nigdy nie może dotknąć d5, więc zamiana go na strażnika d5 nic nie kosztuje. Marzenie: biały skoczek na d5 przeciw czarnemu gońcowi, a za nim cofnięty pionek d6.",
-    "4": "Bg5! Bxe4 Bxf6! najpierw usuwa skoczka; po …Qxf6 Nxe4 biały skoczek siada na e4 na zawsze (żaden czarny pionek nie może go zaatakować) naprzeciw gońcowi g7, zablokowanemu przez własnego pionka e5. Nieostrożne 16.Nxe4? Nxe4 17.fxe4 wymienia białego skoczka, i ten sen znika.",
-    "5": "…f5! rozrywa pozycję, gdy biały król wciąż jest w centrum, a gońce nagle mają przekątne. Staunton liczył na d3, f4 i spokojną roszadę — czarne nigdy mu na to nie pozwoliły. Jeśli oddajesz parę gońców, upewnij się, że pozycja pozostaje zamknięta.",
-    "6": "Zły goniec nadal może być użyteczny. Czarny goniec e6 był bierny, ale trzymał razem d5 i f5. Gdy znika, król i skoczek muszą przejąć te zadania, a biała wieża i goniec naciskają słabe pionki."
-   },
-   "options": {
-    "6": [
-     "Brzydki goniec dobrze bronił pól d5 i f5",
-     "Skoczek na b5 był uwięziony i trzeba go było spieniężyć",
-     "Po odbiciu wygrywa to siłą pionka d5"
-    ]
-   }
-  },
-  "middlegame-imbalances-pawns": {
-   "title": "Struktura pionków: twórz cele, nie dziury",
-   "intro": "Pionki nie cofają się. Każde posunięcie oddaje pola na zawsze, a każda stała słabość jest przyszłym celem. Najpierw przeczytaj szkielet pionków: mówi, co atakować, co zachować i która dźwignia zmienia pozycję.",
-   "steps": [
-    "Każdy ruch pionkiem jest trwały. Jeśli białe zagrają tu c3-c4, pionek przestanie pilnować d4 — a ponieważ biały pionek e zniknął, żaden biały pionek już tego nie zrobi. Czarne skoczki dostają darmowy dom. Nigdy nie twórz dziury dla groźby na jedno posunięcie.",
-    "Ruch czarnych. Podwojone pionki c białych są luźne. Zacznij je zjadać.",
-    "Cofnięty pionek na półotwartej linii jest więźniem, jeśli nie może ruszyć naprzód. Metoda: wymień figury lekkie dające kontrgrę, postaw figurę przed pionkiem, a potem zgromadź hetmana i wieże. Tu więźniem jest d4.",
-    "Ruch czarnych. Najpierw usuń obrońcę, potem zamroź cofniętego pionka.",
-    "Ruch czarnych. Skrzydło hetmańskie białych wygląda zdrowo. Uszkodź je trwale.",
-    "Ruch czarnych. Posunięcie g4 białych chce pola e4. Odrzuć prezent i stwórz własną dziurę.",
-    "Dlaczego czarne chętnie oferują pionka e przez …e4?"
-   ],
-   "why": {
-    "1": "Qa5 atakuje jednocześnie a3 i c3, a skoczek e5 już naciska c4. Białe nie obronią wszystkiego i stracą materiał. Automatyczne …Rfd8 centralizuje, ale pozwala białym zrobić roszadę i skleić słabości.",
-    "3": "Bxe4 usuwa figurę lekką, która mogła bronić albo tworzyć kontrgrę; po Qxe4 ruch …Rd5 na zawsze blokuje d4. Natychmiastowe …Rd5 to kuszący błąd: białe zachowują użytecznego gońca, a cofnięty pionek nadal ma strażnika.",
-    "4": "Bxc3! celowo oddaje gońca z fianchetta: po bxc3 białe mają izolowane podwojone pionki c, a linie a i c przestają być bezpieczne. Potem …Ra4 utrwala je jako cele. Naturalne …Rc8 rozwija figurę, ale nie rusza struktury białych.",
-    "5": "…e4! oferuje pionka, by zmienić strukturę. Po fxe4 czarne grają …f4, włączają placówkę e5 i atakują rozluźnione skrzydło królewskie; dodatkowy biały pionek zatyka nawet własne figury. …fxg4 jest tym, czego chcą białe — skoczek ląduje na e4.",
-    "6": "Struktura dotyczy przyszłości, nie następnego bicia. Ofiara pionka otwiera linię f, czyni e5 stałym domem skoczka i sprawia, że dodatkowy centralny pionek białych zawadza własnemu gońcowi i skoczkowi."
-   },
-   "options": {
-    "6": [
-     "Kupuje placówkę e5 i otwarte linie; dodatkowy biały pionek sam się blokuje",
-     "Od razu odbiera ofiarowanego pionka i czyni białe biernymi",
-     "Zmusza białe do przyjęcia słabych podwojonych pionków na linii e"
-    ]
-   }
-  },
-  "middlegame-imbalances-space": {
-   "title": "Przestrzeń: zdobądź ją, potem z nią walcz",
-   "intro": "Przestrzeń to swoboda ruchu twoich figur. Większa przestrzeń ma wartość tylko wtedy, gdy ogranicza figury rywala albo wspiera plan; gdy jesteś ściśnięty, przełomy pionków są wyjściami awaryjnymi.",
-   "steps": [
-    "Białe pionki na a5, b4, c4, d4 i e4 tworzą mur przestrzeni. Czarne gońce i skoczki mają mało pól, a białe mogą przestawiać figury za murem. Mur nie jest jednak niezniszczalny: czarne muszą uderzyć przez …exd4 i …c5.",
-    "Ruch białych. Czarne są elastyczne, ale ściśnięte. Zabierz więcej miejsca, zanim …d5 wyrówna.",
-    "Strona z mniejszą przestrzenią powinna szukać kontaktu w centrum. Każda wymiana pionków usuwa część kleszczy i otwiera linie ściśniętym figurom. Jeśli czarne będą tu czekać, łańcuch c5-d4 będzie rządził całą partią.",
-    "Ruch czarnych. Zniszcz łańcuch przestrzeni, zanim stanie się trwały.",
-    "Ruch białych. Jedyną prawdziwą dźwignią czarnych jest pionek c. Zaciśnij na niej kleszcze.",
-    "Ruch białych. Czarne figury zawadzają sobie nawzajem. Utrwal ten korek.",
-    "Ruch czarnych po 21.c4. Dlaczego centralna wymiana …exd4 ma właściwego ducha?"
-   ],
-   "why": {
-    "1": "d5! zdobywa przestrzeń, unieruchamia pionka d6 i ogranicza oba czarne gońce. Naturalne Rad1 tylko centralizuje: po …d5 czarne likwidują centrum i przewaga przestrzeni znika. Karpow najpierw zaciągnął kleszcze, potem manewrował za nimi.",
-    "3": "…e5! natychmiast kwestionuje d4. Jeśli białe biją, czarne rozwijają się przez …exd4 i aktywną grę; jeśli nie, dumne centrum i tak znika. Spokojne …Be7 zostawia łańcuch c5-d4 nietknięty, a czarne na zawsze ściśnięte.",
-    "4": "c5! zdobywa więcej przestrzeni na skrzydle hetmańskim i zatrzymuje …c5, zanim się zacznie. Czarne figury zostają za murem d6-e5, a białe w spokoju poprawiają skoczki. Tematyczne Nf1 jest wolne: …c6 daje czarnym kontakt i powietrze.",
-    "5": "e5! zdobywa centralną przestrzeń i wyłącza z gry skoczka h7 oraz gońca h8. Potem białe atakują skrzydło królewskie przez f5. Samo przygotowanie Rcf2 daje czarnym czas na rozplątanie się przez …Nf6 lub …Bd7-e8.",
-    "6": "Po …exd4 cxd4 kontynuacja …c5 może zlikwidować całe centrum. Ściśnięta strona nie musi od razu zdobywać pionka; potrzebuje wymian, otwartych linii i miejsca dla figur."
-   },
-   "options": {
-    "6": [
-     "Likwiduje masę białych pionków i daje ściśniętym figurom pola robocze",
-     "Od razu zdobywa pionka d4, bo białe nie mogą bezpiecznie odbić",
-     "Utrzymuje centrum zamknięte, aby czarne atakowały skrzydło hetmańskie"
-    ]
-   }
-  },
-  "middlegame-imbalances-files": {
-   "title": "Wieże: linie, pola wejścia i cele",
-   "intro": "Wieża bez linii jest tylko widzem. Ale otwarta linia sama w sobie nie jest nagrodą: liczy się wtedy, gdy wieża może wejść, naciskać słabość albo przywiązać wrogie figury do obrony.",
-   "steps": [
-    "Otwarta linia jest drogą, a cel nadaje tej drodze kierunek. Cofnięty pionek d6 nie może być obroniony przez innego pionka ani bezpiecznie ruszyć naprzód. Marzeniem białych jest potrojenie ciężkich figur na linii d z hetmanem za wieżami.",
-    "Ruch białych. Rozpocznij właściwą budowę ciężkich figur przeciw d6.",
-    "Gdy linia jest twoja, najsilniejszą figurę postaw z tyłu. Wieża powinna wchodzić pierwsza, bo jest tańsza; hetman wspiera z tyłu i zamienia każdy ruch wieży w groźbę. Wejście nadal wymaga celu albo pola wejścia.",
-    "Ruch białych. Ustaw hetmana i wieżę tak, by naprawdę najechać linię d.",
-    "Ruch białych. Linia d jest otwarta, a ostatnia linia czarnych miękka. Wejdź.",
-    "Ruch czarnych. Białe chcą spokojnie piętrzyć presję przeciw d5. Odpowiedz aktywnością, nie bierną obroną.",
-    "Kiedy otwarta linia staje się prawdziwym atutem?"
-   ],
-   "why": {
-    "1": "Qd1! nie jest odwrotem: hetman robi miejsce wieżom i stanie za nimi, skąd wspiera wejście bez blokowania go. Pozostawienie hetmana na d5 wygląda centralnie, ale wieże nie mogą wejść na linię d za własnym hetmanem.",
-    "3": "Qd1! stawia hetmana za wieżą. Wtedy Rd7 albo Rd8 jest prawdziwym wejściem, a nie wizytą jednej figury. Pozornie aktywne Qe4 centralizuje hetmana, ale nie atakuje żadnego celu i nie zwiększa presji na linii.",
-    "4": "Rd8! wchodzi na ósmą linię, atakuje gońca f8 i przygotowuje podwojenie przez Rc8. Rc8 to ta sama idea. Wolniejsze Rd7 zajmuje siódmą linię, ale czarna wieża i goniec mogą je przepędzić, zanim białe podwoją.",
-    "5": "…Nc3! wbija skoczka głęboko w pozycję białych i tworzy kontrgrę, zanim presja na linii stanie się śmiertelna. Obronne …Qd6 tylko patrzy na d5; białe mogą potem spokojnie poprawiać ciężkie figury. Gdy linia cię wiąże, aktywna interferencja bywa ważniejsza niż bierne krycie.",
-    "6": "Linia jest drogą, nie celem. Jej kontrola staje się przewagą, gdy prowadzi do wejścia, stałego celu albo paraliżu. W przeciwnym razie wieże patrzą w autostradę, a reszta pozycji niczego nie rozstrzyga."
-   },
-   "options": {
-    "6": [
-     "Gdy wieża może wejść i zaatakować coś, czego obrońca nie zabezpieczy",
-     "Zawsze, gdy nie blokuje jej pionek, nawet jeśli wszystkie wrogie pola są kryte",
-     "Gdy możesz na niej podwoić, niezależnie od istnienia pola wejścia"
-    ]
-   }
-  },
-  "middlegame-imbalances-material": {
-   "title": "Materiał i jego kompensacja",
-   "intro": "Materiał jest potężny, ale to tylko jedna z nierównowag. Warto brać pionka lub figurę, gdy aktywność rywala da się powstrzymać — i warto odmówić, gdy bicie daje drugiej armii nowe życie.",
-   "steps": [
-    "Materiał jest najgłośniejszą nierównowagą, ale nie jedyną. Zanim weźmiesz, zapytaj, co dostaje przeciwnik: rozwój, otwarte linie, atak na króla, strukturę albo inicjatywę. Jeśli ta rekompensata jest mglista, a ty możesz się umocnić, weź materiał.",
-    "Ruch czarnych. Centralne pionki białych wyglądają imponująco, ale kompensacja jest cienka. Jedz.",
-    "Odwrotna dyscyplina jest równie ważna: nie zamieniaj przewagi pozycyjnej na materiał, jeśli bicie daje rywalowi otwarte linie i aktywność. Porównaj to, co zyskujesz, z tym, co zyskują jego figury. Pionek nie wart jest budzenia śpiącej armii.",
-    "Ruch białych. Rxc6 jest dostępne, ale karmi centralną kontrgrę czarnych. Utrzymaj kleszcze.",
-    "Ruch czarnych. Zdobyłeś pionka na g2. Hetman i goniec białych celują w twojego króla. Udowodnij, że chciwość była uzasadniona.",
-    "Ruch czarnych. Masz pionka więcej, ale biały hetman patrzy na d7. Nie oddawaj przewagi.",
-    "Kiedy zabranie materiału jest uzasadnione?"
-   ],
-   "why": {
-    "1": "Bxe5! usuwa zaawansowanego pionka i zostawia białe bez wystarczającego rozwoju albo ataku w zamian. Ostrożnie wyglądające …Be6 zachowuje wszystkie pionki, ale pozwala centrum i skoczkom białych dyktować grę. Nieudowodniona kompensacja nie powinna odstraszać od darmowego materiału.",
-    "3": "h5! dalej ściska skrzydło królewskie i zachowuje wszystkie przewagi pozycyjne. Rxc6 to kuszące spieniężenie: białe zdobywają pionka, ale czarne dostają …e5, aktywne wieże i centrum do ataku. Kalod słusznie cenił bierność czarnych wyżej niż pionka.",
-    "4": "Najpierw …Kb8 broni pionka a7. Po Bf4+ Ka8 Bc7 kontratakujące …Rd5! uderza w białego hetmana i nie zostawia czasu na budowę mata. Kolejne chciwe …Qxh2 całkowicie zignorowałoby atak; nawet broniąc materiału trzeba liczyć warianty.",
-    "5": "…Rd6! wychodzi z linii hetmana i usuwa taktyczne uzasadnienie presji białych. Naturalne …Rcd8 wchodzi w idee Qxd7 oparte na ostatniej linii. Gdy jesteś na prowadzeniu, pierwszym zadaniem nie jest kolejna grabież, lecz usuwanie sztuczek rywala.",
-    "6": "Materiał i kompensacja to transakcja. Bierz, gdy ceną jest tylko chwilowy dyskomfort; odmawiaj, gdy zakup płaci za rozwój, otwarte linie albo atak przeciwnika."
-   },
-   "options": {
-    "6": [
-     "Gdy możesz zneutralizować aktywność rywala i zachować dodatkowy materiał",
-     "Gdy pionek jest darmowy; rozwój i bezpieczeństwo króla nigdy nie zwracają pionka",
-     "Nigdy; nawet jeden pionek jest wart więcej niż każdy czynnik pozycyjny"
-    ]
-   }
-  },
-  "middlegame-imbalances-development": {
-   "title": "Rozwój i inicjatywa",
-   "intro": "Przewaga rozwoju znika, gdy przeciwnik kończy rozwój. Inicjatywa to sztuka wydawania tej czasowej przewagi na ruchy wymuszające, otwarte linie i problemy, których obrońca nie zdąży rozwiązać.",
-   "steps": [
-    "Przewaga rozwoju jest nietrwała. Jeśli przeciwnik potrzebuje dwóch ruchów na roszadę i połączenie wież, każdy twój spokojny ruch oddaje mu jeden z tych ruchów. Inicjatywa polega na użyciu przewagi do wymuszenia odpowiedzi, zanim pozycja stanie się statyczna.",
-    "Ruch białych. Czarny król wciąż jest w centrum. Zacznij już teraz tworzyć konkretne groźby.",
-    "Inicjatywa to nie tylko polowanie na króla. To prawo sprawiania, że pozycja zadaje pytania. Dynamiczne przełomy pionków mogą kosztować strukturę albo materiał, ale otwierają linie, zanim rywal się skoordynuje. Oceń, co będzie prawdą za dwa ruchy, nie tylko teraz.",
-    "Ruch czarnych. Białe nie zrobiły jeszcze roszady. W razie potrzeby wydaj pionka, by twoje figury zatańczyły.",
-    "Ruch czarnych. Białe właśnie zakwestionowały twojego zaawansowanego pionka c4 przez b3. Utrzymaj inicjatywę przy życiu.",
-    "Ruch czarnych. Masz pionka mniej, a biały król wciąż jest w centrum. Otwórz pozycję, zanim białe się umocnią.",
-    "Czego wymaga przewaga rozwoju?"
-   ],
-   "why": {
-    "1": "g4! atakuje gońca i tworzy natychmiastowe problemy, gdy czarne nie zrobiły roszady. Po …Bg6 białe mogą skoczyć na c4 i budować presję przed …Be7 oraz …O-O. Spokojne posunięcie pionkiem jak a4 daje czarnym dokładnie czas potrzebny do ukończenia rozwoju.",
-    "3": "…c4! oferuje pionka, bo na Bxc4 można odpowiedzieć …Qc7 i …Nc5: wszystkie czarne figury stają się aktywne, a białe wciąż potrzebują czasu na rozwój. Najpierw …Qc7 to ostrożna wersja, ale daje białym tempo na uporządkowanie centrum i roszadę.",
-    "4": "…b5! wspiera zaawansowanego pionka c4, zdobywa przestrzeń na skrzydle hetmańskim i zmusza białe do rozwiązywania natychmiastowych problemów przed ukończeniem rozwoju. …cxb3 to kuszące rozluźnienie: wymienia najbardziej zaawansowanego pionka i pozwala białym odbić w stronę centrum.",
-    "5": "…Bxf3! usuwa skoczka, który broni e5 i pomaga przygotować roszadę; po gxf3 czarne zyskują aktywną grę przez …Ne7-f5 przeciw uszkodzonej pozycji białego króla. Spokojne …Be7 pozwala białym umocnić się przez Nbd2, a wtedy dodatkowy pionek staje się realnym atutem.",
-    "6": "Rozwój to czas. Czasu nie da się przechować: jeśli nie zamienisz go na presję, otwarte linie albo uszkodzenie struktury, przeciwnik zrobi roszadę i przewaga zniknie."
-   },
-   "options": {
-    "6": [
-     "Teraz otworzyć linie i stworzyć groźby, zanim obrońca ukończy rozwój",
-     "Najpierw ukończyć własny rozwój, potem użyć dodatkowego czasu do zdobycia pionka",
-     "Wymienić figury do końcówki, gdzie przewaga rozwoju trwa najdłużej"
-    ]
-   }
-  },
-  "middlegame-imbalances-king-safety": {
-   "title": "Bezpieczeństwo króla: konkretne, nie automatyczne",
-   "intro": "Bezpieczeństwo króla nie jest hasłem z listy. To konkretne porównanie siły ataku i czasu ucieczki: czy można dosięgnąć króla, czy może uciec i co stanie się, gdy centrum się otworzy?",
-   "steps": [
-    "Bezpieczeństwo króla jest konkretne, a nie posłuszeństwem sloganom. Zaawansowane czarne pionki wyglądają groźnie, ale hetman, wieże i gońce czarnych śpią. Pytaj, którego króla można naprawdę zaatakować, a nie która pozycja tylko wygląda niebezpiecznie.",
-    "Ruch białych. Wyprowadź króla z centrum i połącz wieże.",
-    "Król, który nie zrobił roszady, nie jest sam w sobie słaby. Staje się celem, gdy centrum może się otworzyć albo kluczowy obrońca może zostać związany. Tu liczą się linia e i goniec e7: jeśli czarne nieostrożnie zrobią roszadę, goniec może zostać bez obrony.",
-    "Ruch białych. Użyj linii e, by utrudnić ewakuację czarnego króla.",
-    "Ruch białych. Czarny król nie zrobił roszady, a skoczek a5 jest odsłonięty. Spraw, by pozycja ruszyła szybko.",
-    "Ruch białych. Czarny król jest w centrum, a jego figury są luźne. Uderz przed …O-O.",
-    "Kiedy centralny król staje się prawdziwym celem?"
-   ],
-   "why": {
-    "1": "O-O-O! jest bezpieczne, ponieważ za czarnym szturmem pionków nie stoją figury. Król opuszcza centrum, wieża wchodzi na d1, a czarny król staje się bardziej wrażliwy. Be2 jest naturalne, ale zostawia białego króla dokładnie tam, gdzie może go uderzyć centralna eksplozja.",
-    "3": "Qe2! ustawia się w jednej linii z gońcem e7. Jeśli czarne po prostu zrobią roszadę, król przestanie bronić gońca i białe mogą go zabrać. Rozwój przez Bf4 jest kuszący, ale pozwala czarnym rozwiązać wszystko przez …O-O. Związanie zyskuje czas i utrzymuje centralnego króla jako temat.",
-    "4": "b4! atakuje skoczka a5 i przygotowuje a4, rozrywając skrzydło hetmańskie, zanim czarne zagrają …Ne7 i …O-O. Nb3 też jest mocne, ale b4 jest najbardziej wymuszające. Spokojne Re2 daje czarnym dwa tempa potrzebne do ewakuacji króla.",
-    "5": "Nc6! uderza w e7 i wykorzystuje brak bezpiecznej roszady. Jeśli …bxc6, białe mają Qd8+! Bxd8 Rxd8+ z decydującą inwazją w centrum. Odwrót jak Nf3 zachowuje figurę, ale oddaje czarnym tempo potrzebne do …O-O.",
-    "6": "Centralny król jest dynamiczną nierównowagą. Liczy się, gdy otwarte linie, luźni obrońcy albo przewaga rozwoju mogą stworzyć konkretne groźby, zanim roszada je rozwiąże."
-   },
-   "options": {
-    "6": [
-     "Gdy centralne linie i aktywne figury mogą go dosięgnąć przed ucieczką",
-     "Zawsze, gdy król stoi w centrum, nawet jeśli wszystkie linie są zamknięte",
-     "Tylko gdy istnieje już forsowny mat; w przeciwnym razie ignoruj króla"
-    ]
-   }
-  },
-  "middlegame-imbalances-statics": {
-   "title": "Statyczne przeciw dynamicznym",
-   "intro": "Przewagi statyczne — struktura, słabe pola, lepsze figury lekkie — zwykle trwają. Przewagi dynamiczne — rozwój, aktywność, szanse ataku — znikają. Bitwa strategiczna często dotyczy tego, czyj zegar biegnie szybciej.",
-   "steps": [
-    "Najpierw ustal, kto posiada każdy rodzaj przewagi. Czarne mają trwałą presję na c4; białe mają czasową energię w centrum i na skrzydle królewskim. Strona statyczna chce spowolnić grę. Strona dynamiczna chce ją przyspieszyć.",
-    "Ruch czarnych. Białe grożą f5 i eksplozją na skrzydle królewskim. Chroń swoją długoterminową presję, zatrzymując dynamiczny plan.",
-    "Gdy strukturalna słabość jest skazana na zagładę, nie oddawaj jej za darmo. Sprzedaj ją. Biały pionek c4 nie może być obroniony, więc rusza naprzód i kupuje przestrzeń, czas oraz centralną energię w zamian za strukturalne blizny. Dynamiczna kompensacja jest decyzją, nie wypadkiem.",
-    "Ruch białych. Pionek c4 atakują obie czarne figury lekkie. Uzyskaj za niego najlepszą możliwą cenę.",
-    "Ruch czarnych. Białe chcą powolnego technicznego mielenia cofniętego pionka c6 — ale ich król wciąż jest w centrum.",
-    "Ruch czarnych. Białe chcą h5, stałego celu na h6 i powolnego technicznego mielenia. Wybierz dynamiczne rozwiązanie.",
-    "Jaka jest zasadnicza różnica między przewagami statycznymi i dynamicznymi?"
-   ],
-   "why": {
-    "1": "…f5! zamraża białego pionka f, blokuje gońca e3 i odmawia polu e4 białym figurom lekkim. Statyczny cel c4 jutro nadal będzie istniał. …Qa4 jest kuszące, bo od razu atakuje c4, ale f5 uwalnia białe wieże, gońca i skoczka dokładnie wtedy, gdy ożywają.",
-    "3": "c5! akceptuje podwojone albo izolowane pionki c tylko dlatego, że ruch zdobywa przestrzeń i daje centrum dynamiczne możliwości. Qa4 to bierna obrona, która zawodzi: pionek i tak pada, a białe tracą tempo bez niczego. Jeśli słabość musi umrzeć, niech przeciwnik zapłaci za pogrzeb.",
-    "4": "…c5! zamienia cofniętego pionka w dynamicznego żołnierza i uderza w d4, zanim białe powoli zgromadzą presję. …Be7 to statyczne rozwiązanie: solidne, ale akceptuje długoterminową słabość, gdy białe organizują Rc1 i presję. Tutaj centralny król wymaga szybkości.",
-    "5": "…h5! zatrzymuje h4-h5, kontroluje g4 i przygotowuje …c5. Białe mogą poświęcić czas, by zdobyć tego pionka przez Nf4xh5, ale wtedy centralny przełom i aktywne figury czarnych przejmują inicjatywę. …h6 to statyczna odpowiedź i przegrywa z h5, gdy pionek staje się dokładnie celem, którego chciały białe.",
-    "6": "Żadna rodzina nie jest moralnie lepsza. Przewagi statyczne dają czas, ale mogą nigdy nie stać się aktywne; dynamiczne wymagają natychmiastowego użycia. Silni gracze pytają, który rodzaj posiadają, zanim wybiorą plan."
-   },
-   "options": {
-    "6": [
-     "Przewagi statyczne trwają; dynamiczne trzeba zrealizować, zanim wyparują",
-     "Przewagi statyczne zawsze wygrywają, bo słabości są ważniejsze niż aktywność",
-     "Przewagi dynamiczne zawsze wygrywają, bo inicjatywa jest ważniejsza niż struktura"
-    ]
-   }
-  },
-  "middlegame-imbalances-targets": {
-   "title": "Cele i profilaktyka",
-   "intro": "Każda nierównowaga kończy się pytaniem: co zaatakuję i czego chce przeciwnik? Silne plany wskazują cel, do którego naprawdę można dotrzeć, i najpierw wyłączają najlepszą kontrgrę rywala.",
-   "steps": [
-    "Atut, który nie daje gry, jest tylko obietnicą. Zdrowa większość białych na skrzydle królewskim długo nie ruszy, a czarne gońce czekają na …f5. Rada Silmana: zmienić strukturę tak, by czarne miały cel, do którego białe dotrą już dziś.",
-    "Ruch białych. Przygotuj wymianę, po której czarne będą musiały bronić pionka d6.",
-    "Profilaktyka zaczyna się od pytania, czego chce przeciwnik. Czarne marzą o …d5, które zamieniłoby cofniętego pionka d6 w ruchome centrum. Jeśli białe najpierw zatrzymają ten przełom, d6 pozostanie statyczną słabością do końca partii.",
-    "Ruch białych. Jednym ruchem zatrzymaj …d5 i zacznij atakować d6.",
-    "Ruch białych. Czarne mają izolowanego pionka d. Wymień jedną z figur, które utrzymują go w aktywności.",
-    "Ruch białych. Izolowany pionek d5 jest celem, ale goniec c2 jeszcze go nie atakuje. Dołącz kolejną figurę.",
-    "Co czyni plan silnym?"
-   ],
-   "why": {
-    "1": "Rd1! przygotowuje Bxd6: po …cxd6 czarne pionki przestają być zdwojone, ale d6 staje się cofniętym celem na otwartej linii, a c4 doda przestrzeni. Białe oddają abstrakcyjną większość za konkretny plan. Nc3 to normalny rozwój, który zostawia czarnym swobodę grania …f5.",
-    "3": "Ra2! zmierza na d2: wieża kontroluje linię d przeciw …d5 i dołącza do presji na d6. Leko kontynuował Re1-d1 i Qa3. Qa1 od razu atakuje a5, ale zdejmuje presję z centrum i czarne uwalniają się przez …d5.",
-    "4": "Nh4! wymusza wymianę gońców jasnopolowych. Przeciw izolowanemu pionkowi każda wymiana figur lekkich odbiera jego właścicielowi aktywność i zbliża pionka do czystej słabości. Rc1 jest przydatne, ale pozwala czarnym zachować aktywnego gońca h5.",
-    "5": "Bb1! zaczyna marszrutę a3 i Ba2, skąd goniec dołącza do ataku na d5. Bb3 napotyka …Nxb3, a b4 osłabia linię c po …Na6. Spokojny odwrót może być najbardziej agresywnym ruchem, gdy prowadzi figurę do celu.",
-    "6": "Nierównowagi mówią, gdzie patrzeć; cel mówi, co robić. Profilaktyka utrzymuje ten cel unieruchomiony, usuwając uwalniający przełom rywala, zanim zgromadzisz figury."
-   },
-   "options": {
-    "6": [
-     "Celuje w osiągalny cel i najpierw zatrzymuje najlepszą ideę rywala",
-     "Zachowuje każdą korzystną nierównowagę, nawet gdy żadna nie daje gry",
-     "Atakuje tam, gdzie najwięcej figur może szybko się ruszyć"
-    ]
-   }
+  "lessons": {
+    "middlegame-imbalances-read": {
+      "title": "Odczytaj nierównowagi, potem planuj",
+      "intro": "Nierównowaga to każda realna różnica między pozycjami stron: figury lekkie, pionki, przestrzeń, linie, pola, materiał, rozwój, bezpieczeństwo króla. Najpierw zrób listę — plan wynika z niej, a nie z nastroju.",
+      "steps": [
+        "Najpierw wypisz nierównowagi; plan wynika z listy.",
+        "Ruch skoczka służący liście nierównowag.",
+        "Skoczek na f5, patrzący na d6."
+      ],
+      "why": {
+        "1": "Ng3 idzie na f5, pole, którego żaden pion nie atakuje; z f5 patrzy na d6, pole blokującego."
+      }
+    },
+    "middlegame-imbalances-knights": {
+      "title": "Skoczki: placówki, trasy, odwroty",
+      "intro": "Skoczek jest wart tyle, co jego pole. Chce zaawansowanej placówki, której żaden pionek rywala nie zaatakuje, i chętnie się cofnie, by tam dotrzeć. Pytaj: gdzie powinien stać ten skoczek i jak tam trafi?",
+      "steps": [
+        "Dziury to domy skoczków: cofnij się, ścigając obrońców.",
+        "Cofnij skoczka: ścigaj obrońcę.",
+        "Skoczek przekierowany na c6, atakuje wieżę."
+      ],
+      "why": {
+        "1": "Nb8 idzie na c6, atakując wieżę d4, która strzeże f4. Gdy wieża odejdzie, f4 padnie."
+      }
+    },
+    "middlegame-imbalances-bishops": {
+      "title": "Gońce: aktywne, złe, różnopolowe",
+      "intro": "Gońca ocenia się po jego przekątnych. Pionki na polach jego koloru zamieniają go w „wysokiego pionka”; otwarte linie — w pocisk. Gońce rzadko budzą się same: trzeba im otworzyć drogę.",
+      "steps": [
+        "Własne piony blokują gońca: przełam łańcuch.",
+        "Obudź gońca g2: przełam centrum.",
+        "Centrum otwarte — przekątna gońca żyje."
+      ],
+      "why": {
+        "1": "e4 wymienia centralne piony, otwierając gońca g2 i linię d. Po dxe4 Nxe4 goniec celuje przez e4."
+      }
+    },
+    "middlegame-imbalances-bishop-knight": {
+      "title": "Goniec przeciw skoczkowi",
+      "intro": "O tym, która figura lekka jest lepsza, decydują pionki i pola. Otwarte linie sprzyjają gońcom; unieruchomione pionki i stałe placówki — skoczkom. Umiejętność polega na sterowaniu wymianami tak, by zachować lepszą figurę.",
+      "steps": [
+        "Wymień na skoczek przeciw złemu gońcowi.",
+        "Wymień gońce, zachowaj lepszego skoczka.",
+        "Zły goniec zamknięty własnymi pionami."
+      ],
+      "why": {
+        "1": "Bxc5 usuwa najlepszego czarnego gońca; piony lądują na c5/e5, blokując drugiego. Skoczek d5 teraz dominuje."
+      }
+    },
+    "middlegame-imbalances-pawns": {
+      "title": "Struktura pionków: twórz cele, nie dziury",
+      "intro": "Pionki nie cofają się. Każde posunięcie oddaje pola na zawsze, a każda stała słabość jest przyszłym celem. Najpierw przeczytaj szkielet pionków: mówi, co atakować, co zachować i która dźwignia zmienia pozycję.",
+      "steps": [
+        "Słaba struktura: atakuj każdy unieruchomiony pion.",
+        "Uderz w oba słabe piony naraz.",
+        "Oba słabe punkty pod ogniem naraz."
+      ],
+      "why": {
+        "1": "Qa5 atakuje a3 i c3; skoczek e5 już naciska c4. Białe nie mogą pokryć wszystkiego."
+      }
+    },
+    "middlegame-imbalances-space": {
+      "title": "Przestrzeń: zdobądź ją, potem z nią walcz",
+      "intro": "Przestrzeń to swoboda ruchu twoich figur. Większa przestrzeń ma wartość tylko wtedy, gdy ogranicza figury rywala albo wspiera plan; gdy jesteś ściśnięty, przełomy pionków są wyjściami awaryjnymi.",
+      "steps": [
+        "Więcej przestrzeni: zaciskaj, nie uwalniaj ich.",
+        "Zajmij przestrzeń: zaciśnij centrum teraz.",
+        "Przestrzeń zaciśnięta — czarni wciąż ściśnięci."
+      ],
+      "why": {
+        "1": "d5 zdobywa przestrzeń, ustala d6 i ogranicza oba gońce. Czekanie pozwala czarnym zlikwidować zacisk."
+      }
+    },
+    "middlegame-imbalances-files": {
+      "title": "Wieże: linie, pola wejścia i cele",
+      "intro": "Wieża bez linii jest tylko widzem. Ale otwarta linia sama w sobie nie jest nagrodą: liczy się wtedy, gdy wieża może wejść, naciskać słabość albo przywiązać wrogie figury do obrony.",
+      "steps": [
+        "Otwarta linia potrzebuje celu: hetman za wieżami.",
+        "Hetman za wieżami: naciskaj na d6.",
+        "Hetman ustawiony za wieżami na linii d."
+      ],
+      "why": {
+        "1": "Qd1 robi miejsce wieżom, hetman wspiera inwazję z tyłu. Hetman na d5 blokuje własne wieże."
+      }
+    },
+    "middlegame-imbalances-material": {
+      "title": "Materiał i jego kompensacja",
+      "intro": "Materiał jest potężny, ale to tylko jedna z nierównowag. Warto brać pionka lub figurę, gdy aktywność rywala da się powstrzymać — i warto odmówić, gdy bicie daje drugiej armii nowe życie.",
+      "steps": [
+        "Bierz materiał, gdy rekompensata nieudowodniona.",
+        "Słaba rekompensata: weź i umocnij.",
+        "Materiał wzięty — rekompensata nieudowodniona."
+      ],
+      "why": {
+        "1": "Bxe5 usuwa zaawansowanego piona; białym brakuje rozwoju lub ataku, by zapłacić. Weź i umocnij."
+      }
+    },
+    "middlegame-imbalances-development": {
+      "title": "Rozwój i inicjatywa",
+      "intro": "Przewaga rozwoju znika, gdy przeciwnik kończy rozwój. Inicjatywa to sztuka wydawania tej czasowej przewagi na ruchy wymuszające, otwarte linie i problemy, których obrońca nie zdąży rozwiązać.",
+      "steps": [
+        "Przewaga rozwoju wygasa: groź teraz.",
+        "Król w centrum: atakuj gońca, groź teraz.",
+        "Goniec goniony, król wciąż w centrum."
+      ],
+      "why": {
+        "1": "g4 uderza w gońca h5, gdy król jeszcze nie roszował; Bg6 pozwala na nacisk Nc4 przed roszadą czarnych."
+      }
+    },
+    "middlegame-imbalances-king-safety": {
+      "title": "Bezpieczeństwo króla: konkretne, nie automatyczne",
+      "intro": "Bezpieczeństwo króla nie jest hasłem z listy. To konkretne porównanie siły ataku i czasu ucieczki: czy można dosięgnąć króla, czy może uciec i co stanie się, gdy centrum się otworzy?",
+      "steps": [
+        "Król w centrum słaby tylko, gdy sięgają go linie.",
+        "Roszada długa: konkretne bezpieczeństwo, nie slogany.",
+        "Król bezpieczny, wieża centralna — konkretnie, nie slogan."
+      ],
+      "why": {
+        "1": "O-O-O jest bezpieczna: burza czarnych nie ma figur za nią, wieża ląduje na d1, energia zwraca się przeciw królowi e8."
+      }
+    },
+    "middlegame-imbalances-statics": {
+      "title": "Statyczne przeciw dynamicznym",
+      "intro": "Przewagi statyczne — struktura, słabe pola, lepsze figury lekkie — zwykle trwają. Przewagi dynamiczne — rozwój, aktywność, szanse ataku — znikają. Bitwa strategiczna często dotyczy tego, czyj zegar biegnie szybciej.",
+      "steps": [
+        "Statyczne cele poczekają; najpierw zatrzymaj dynamiczne.",
+        "Strona statyczna: zamroź ich dynamiczny plan.",
+        "Dynamiczny plan zamrożony — statyczny cel czeka."
+      ],
+      "why": {
+        "1": "f5 zamraża piona f, blokuje gońca e3 i odmawia e4. Cel c4 poczeka; dynamiczna eksplozja nie."
+      }
+    },
+    "middlegame-imbalances-targets": {
+      "title": "Cele i profilaktyka",
+      "intro": "Każda nierównowaga kończy się pytaniem: co zaatakuję i czego chce przeciwnik? Silne plany wskazują cel, do którego naprawdę można dotrzeć, i najpierw wyłączają najlepszą kontrgrę rywala.",
+      "steps": [
+        "Osiągalny cel bije abstrakcyjną przewagę.",
+        "Przygotuj Bxd6: stwórz dzisiejszy cel.",
+        "Cel d6 stworzony — abstrakcja staje się konkretna."
+      ],
+      "why": {
+        "1": "Rd1 przygotowuje Bxd6; po cxd6 d6 jest cofniętym celem na otwartej linii. Abstrakcyjna przewaga staje się konkretna."
+      }
+    }
   }
- }
 }

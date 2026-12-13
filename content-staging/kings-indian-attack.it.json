@@ -4,151 +4,133 @@
       "title": "Costruisci l’Attacco Indiano di Re",
       "intro": "Non imparare a memoria un tunnel di mosse. Costruisci a mano la flessibile corazza KIA, poi ripetila quando il Nero colpisce con ...c5, scambia in e4, o sceglie un ordine Pirc.",
       "steps": [
-        "Questa è la corazza KIA contro un impianto francese: catena di pedoni d3-e4, cavalli in d2 e f3, alfiere in g2, re arroccato. Da qui il Bianco sceglie e5 contro il centro francese o c3-d4 quando il Nero controlla e5. Ora costruiscila tu.",
-        "Gioca tutta la corazza KIA contro l’ordine francese: segui le frecce e le ragioni.",
-        "Ora a memoria. Stessa corazza, stessa pazienza, niente frecce.",
-        "Il Nero ha giocato ...c5 e ...Cc6. Perché e5 è ora il colpo centrale corretto?",
-        "Nell’ordine Pirc il Nero ha ...d6 e ...c5. Perché mantieni la corazza invece di forzare e5?",
-        "Il Nero usa il contrattacco ...c5. Segui la linea guidata attraverso c3 e il colpo e5.",
-        "Ripeti a memoria la variante ...c5: prima la corazza, c3, poi e5 quando il cavallo si impegna.",
-        "Il Nero rilascia il centro con ...dxe4. A memoria: ricattura, mantieni la corazza e resta flessibile.",
-        "I Neri scelgono l’ordine Pirc. A memoria: rivendica il centro con d4, costruisci lo schema, poi rompi con d5.",
-        "Hai ricostruito la stessa corazza attraverso tre storie diverse. La costante è d3, Cd2, Cgf3, g3, Ag2 e l’arrocco. La decisione viene dopo: e5 quando guadagna tempo, c3-d4 quando il Nero controlla e5."
+        "Corazza KIA: catena d3–e4, cavalli d2/f3, alfiere g2, re arroccato.",
+        "Gioca la corazza KIA francese, guidato mossa per mossa.",
+        "Ricostruisci ora la corazza a memoria.",
+        "Il Nero contrattacca …c5: corazza, c3, poi la punta e5.",
+        "La variante …c5, a memoria.",
+        "Rilascio …dxe4: ricattura, tieni la corazza, resta flessibile.",
+        "Ordine Pirc: presa d4, corazza, poi la rottura d5 — a memoria.",
+        "Stessa corazza, tre piani neri: punta e5 o rottura c3–d4."
       ],
-      "why": {
-        "3": "e5 non è una presa di spazio casuale. Arriva mentre il cavallo è ancora in f6, forza una ritirata, e chiude il centro affinché la costruzione di re possa iniziare senza controgioco centrale.",
-        "4": "Il KIA è un albero decisionale, non un canto. Contro ...e6 e ...d5 spesso colpisci e5; contro una corazza Pirc ...d6 la leva flessibile diventa c3 seguito da d4."
-      },
-      "options": {
-        "3": [
-          "Guadagna spazio con tempo sul cavallo f6 e fissa il bersaglio di re",
-          "Vince subito un pedone perché il Nero non può mai catturare in e5",
-          "Impedisce ...d4 per sempre, così il Nero non ha alcun controgioco centrale"
-        ],
-        "4": [
-          "Perché il Nero controlla e5; prima finisci lo sviluppo, poi usa c3 e d4 come colpo flessibile",
-          "Perché e5 è illegale in ogni struttura Pirc, ovunque si trovino i pezzi o comunque si siano sviluppati i Neri",
-          "Perché il KIA non deve mai attaccare il centro una volta che il Nero fianchetta"
-        ]
-      },
       "notes": {
         "1": {
-          "0": "e4 rivendica il centro, ma il KIA non si affretta a difenderlo convenzionalmente. Stai invitando il Nero a costruire un bersaglio.",
-          "2": "d3 sostiene e4 senza bloccare i tuoi pezzi. Il centro resta flessibile: e5 e d4 sono entrambi ancora possibili.",
-          "4": "Cd2 protegge e4 e tiene il cavallo pronto per la futura rotta d’attacco f1-h2-g4.",
-          "6": "Cgf3 sviluppa l’altro cavallo e rinforza sia e5 sia d4 prima di impegnare il centro.",
-          "8": "g3 inizia la corazza. L’alfiere guarderà il tuo re da g2 invece di combattere ora per una casa appariscente.",
-          "10": "Ag2 completa il fianchetto. L’alfiere è prima un difensore e poi una spia centrale.",
-          "12": "Arrocca prima di scegliere il colpo centrale. L’attacco KIA inizia solo quando il tuo stesso re è sicuro."
+          "0": "e4 occupa il centro, ma il KIA invita il Nero a costruire prima un bersaglio.",
+          "2": "d3 sostiene e4 senza bloccare i pezzi; e5 e d4 restano entrambi possibili.",
+          "4": "Cd2 protegge e4 e mantiene viva la rotta d’attacco f1–h2–g4.",
+          "6": "Cgf3 si sviluppa e rinforza e5 e d4 prima di impegnare il centro.",
+          "8": "g3 inizia la corazza; l’alfiere custodirà il re da g2.",
+          "10": "Ag2 completa il fianchetto: difensore prima, spia centrale poi.",
+          "12": "Arrocca prima di colpire: l’attacco KIA inizia con un re al sicuro."
         },
         "2": {
-          "0": "e4 rivendica il centro, ma il KIA non si affretta a difenderlo convenzionalmente. Stai invitando il Nero a costruire un bersaglio.",
-          "2": "d3 sostiene e4 senza bloccare i tuoi pezzi. Il centro resta flessibile: e5 e d4 sono entrambi ancora possibili.",
-          "4": "Cd2 protegge e4 e tiene il cavallo pronto per la futura rotta d’attacco f1-h2-g4.",
-          "6": "Cgf3 sviluppa l’altro cavallo e rinforza sia e5 sia d4 prima di impegnare il centro.",
-          "8": "g3 inizia la corazza. L’alfiere guarderà il tuo re da g2 invece di combattere ora per una casa appariscente.",
-          "10": "Ag2 completa il fianchetto. L’alfiere è prima un difensore e poi una spia centrale.",
-          "12": "Arrocca prima di scegliere il colpo centrale. L’attacco KIA inizia solo quando il tuo stesso re è sicuro."
+          "0": "e4 occupa il centro, ma il KIA invita il Nero a costruire prima un bersaglio.",
+          "2": "d3 sostiene e4 senza bloccare i pezzi; e5 e d4 restano entrambi possibili.",
+          "4": "Cd2 protegge e4 e mantiene viva la rotta d’attacco f1–h2–g4.",
+          "6": "Cgf3 si sviluppa e rinforza e5 e d4 prima di impegnare il centro.",
+          "8": "g3 inizia la corazza; l’alfiere custodirà il re da g2.",
+          "10": "Ag2 completa il fianchetto: difensore prima, spia centrale poi.",
+          "12": "Arrocca prima di colpire: l’attacco KIA inizia con un re al sicuro."
+        },
+        "3": {
+          "0": "e4 occupa il centro, ma il KIA invita il Nero a costruire prima un bersaglio.",
+          "2": "d3 sostiene e4 senza bloccare i pezzi; e5 e d4 restano entrambi possibili.",
+          "4": "Cd2 protegge e4 e mantiene viva la rotta d’attacco f1–h2–g4.",
+          "6": "Cgf3 si sviluppa e rinforza e5 e d4 prima di impegnare il centro.",
+          "8": "g3 inizia la corazza; l’alfiere custodirà il re da g2.",
+          "10": "Ag2 completa il fianchetto: difensore prima, spia centrale poi.",
+          "12": "Arrocca prima di colpire: l’attacco KIA inizia con un re al sicuro.",
+          "14": "c3 mantiene la tensione e prepara d4. Non rilasciare ancora il centro.",
+          "16": "e5! guadagna spazio con tempo su Cf6 e congela il bersaglio sul lato di re."
+        },
+        "4": {
+          "0": "e4 occupa il centro, ma il KIA invita il Nero a costruire prima un bersaglio.",
+          "2": "d3 sostiene e4 senza bloccare i pezzi; e5 e d4 restano entrambi possibili.",
+          "4": "Cd2 protegge e4 e mantiene viva la rotta d’attacco f1–h2–g4.",
+          "6": "Cgf3 si sviluppa e rinforza e5 e d4 prima di impegnare il centro.",
+          "8": "g3 inizia la corazza; l’alfiere custodirà il re da g2.",
+          "10": "Ag2 completa il fianchetto: difensore prima, spia centrale poi.",
+          "12": "Arrocca prima di colpire: l’attacco KIA inizia con un re al sicuro.",
+          "14": "c3 mantiene la tensione e prepara d4. Non rilasciare ancora il centro.",
+          "16": "e5! guadagna spazio con tempo su Cf6 e congela il bersaglio sul lato di re."
         },
         "5": {
-          "0": "e4 rivendica il centro, ma il KIA non si affretta a difenderlo convenzionalmente. Stai invitando il Nero a costruire un bersaglio.",
-          "2": "d3 sostiene e4 senza bloccare i tuoi pezzi. Il centro resta flessibile: e5 e d4 sono entrambi ancora possibili.",
-          "4": "Cd2 protegge e4 e tiene il cavallo pronto per la futura rotta d’attacco f1-h2-g4.",
-          "6": "Cgf3 sviluppa l’altro cavallo e rinforza sia e5 sia d4 prima di impegnare il centro.",
-          "8": "g3 inizia la corazza. L’alfiere guarderà il tuo re da g2 invece di combattere ora per una casa appariscente.",
-          "10": "Ag2 completa il fianchetto. L’alfiere è prima un difensore e poi una spia centrale.",
-          "12": "Arrocca prima di scegliere il colpo centrale. L’attacco KIA inizia solo quando il tuo stesso re è sicuro.",
-          "14": "c3 mantiene la tensione e prepara d4. Non rilasciare il centro solo perché il Nero lo ha sfidato.",
-          "16": "e5 è il colpo una volta che il cavallo si è impegnato in c6: guadagni spazio con tempo e congeli il bersaglio di re."
+          "0": "e4 occupa prima il centro.",
+          "2": "d3 sostiene e4 senza chiudere la posizione.",
+          "4": "Cd2 protegge e4 e blocca gli scambi di dame dopo un cambio.",
+          "6": "dxe4 ricattura al centro. Il Nero ha rilasciato la tensione — continua a sviluppare.",
+          "8": "Cgf3 si sviluppa e ri-protege il pedone centrale; la corazza sopravvive.",
+          "10": "g3 mantiene lo stesso piano: flessibilità, non una struttura fissa.",
+          "12": "Ag2 completa il fianchetto e osserva le case nere centrali.",
+          "14": "Arrocca prima; centro semplificato, contano di più sicurezza e attività.",
+          "16": "c3 tiene i cavalli fuori da d4/b4 e preserva i piani e5 o Te1."
         },
         "6": {
-          "0": "e4 rivendica il centro, ma il KIA non si affretta a difenderlo convenzionalmente. Stai invitando il Nero a costruire un bersaglio.",
-          "2": "d3 sostiene e4 senza bloccare i tuoi pezzi. Il centro resta flessibile: e5 e d4 sono entrambi ancora possibili.",
-          "4": "Cd2 protegge e4 e tiene il cavallo pronto per la futura rotta d’attacco f1-h2-g4.",
-          "6": "Cgf3 sviluppa l’altro cavallo e rinforza sia e5 sia d4 prima di impegnare il centro.",
-          "8": "g3 inizia la corazza. L’alfiere guarderà il tuo re da g2 invece di combattere ora per una casa appariscente.",
-          "10": "Ag2 completa il fianchetto. L’alfiere è prima un difensore e poi una spia centrale.",
-          "12": "Arrocca prima di scegliere il colpo centrale. L’attacco KIA inizia solo quando il tuo stesso re è sicuro.",
-          "14": "c3 mantiene la tensione e prepara d4. Non rilasciare il centro solo perché il Nero lo ha sfidato.",
-          "16": "e5 è il colpo una volta che il cavallo si è impegnato in c6: guadagni spazio con tempo e congeli il bersaglio di re."
-        },
-        "7": {
-          "0": "e4 rivendica prima il centro.",
-          "2": "d3 sostiene e4 senza chiudere la posizione.",
-          "4": "Cd2 protegge e4 e sta davanti alle dame, così uno scambio in e4 non forza uno scambio di dame.",
-          "6": "dxe4 ricattura verso il centro. Il Nero ha rilasciato la tensione, quindi continua a svilupparti e scegli il prossimo colpo dopo.",
-          "8": "Cgf3 sviluppa e protegge di nuovo il pedone centrale. La corazza non scompare perché il pedone d si è mosso.",
-          "10": "g3 mantiene lo stesso piano. La flessibilità è il punto: non sei sposato con una sola struttura centrale di pedoni.",
-          "12": "Ag2 completa il fianchetto e sorveglia le case scure centrali.",
-          "14": "Arrocca prima. Con il centro semplificato, sicurezza del re e attività dei pezzi contano ancora di più.",
-          "16": "c3 tiene i cavalli neri fuori da d4 e b4 preservando un futuro piano e5 o Te1."
-        },
-        "8": {
-          "0": "e4 rivendica prima il centro.",
-          "2": "d4 rivendica subito il centro contro il fianchetto Pirc. Contro ...g6 la presa diretta è solida perché Cc3 difenderà il pedone.",
-          "4": "Cc3 difende d4 e mantiene aperta la rotta flessibile del cavallo verso e2 o il lato di re.",
-          "6": "Cf3 si sviluppa e rinforza il centro. ...d6 controlla ancora e5, quindi il colpo verrà da d5.",
-          "8": "g3 rispecchia la corazza di re del Nero. Stai costruendo pezzi, non reagendo a ombre.",
-          "10": "Ag2 completa il fianchetto. Il duello di sguardi sulla lunga diagonale è normale in questa variante.",
-          "12": "Arrocca prima di toccare il centro. L’ordine Pirc non cambia questa regola.",
-          "14": "d5 è la rottura centrale prima che i Neri si coordinino: dopo ...cxd5 le linee aperte convengono ai tuoi alfieri e cavalli, e ...e5 non viene mai giocato."
+          "0": "e4 occupa prima il centro.",
+          "2": "d4 prende il centro contro …g6; Cc3 lo difenderà.",
+          "4": "Cc3 difende d4 e mantiene il cavallo flessibile per e2 o il lato di re.",
+          "6": "Cf3 rinforza il centro; …d6 custodisce e5, quindi colpisco con d5.",
+          "8": "g3 rispecchia la corazza nera: costruisci i pezzi, non reagire alle ombre.",
+          "10": "Ag2: il duello di sguardi sulla grande diagonale è normale qui.",
+          "12": "Arrocca prima di toccare il centro — l’ordine Pirc non cambia nulla.",
+          "14": "d5! colpisce prima del coordinamento: dopo …cxd5 i tuoi pezzi possiedono le linee."
         }
       },
       "theirNotes": {
         "1": {
-          "1": "Il Nero sceglie la corazza francese e prepara ...d5, ma accetta un alfiere di case chiare leggermente passivo.",
-          "3": "Il Nero rivendica il centro e attacca e4; è esattamente il bersaglio fisso che il tuo impianto flessibile voleva.",
-          "5": "Il Nero si sviluppa e rinnova la pressione su e4, ma il cavallo diventerà un bersaglio di tempo quando e5 atterrerà.",
-          "7": "Il Nero passa a un fianchetto di re, mantenendo compatta la posizione ma spendendo un’altra mossa di pedone.",
-          "9": "Il Nero completa la lunga diagonale e sorveglia il centro; il tuo alfiere in g2 rispecchia quella corazza difensiva.",
-          "11": "Il Nero mette al sicuro il re prima del controgioco. Ora la domanda è come colpiranno il tuo centro."
+          "1": "Il Nero prepara …d5 contro il tuo centro ma accetta un alfiere chiaro passivo.",
+          "3": "Il Nero attacca e4 — proprio il bersaglio fisso che la tua struttura flessibile voleva.",
+          "5": "Il Nero rinnova la pressione su e4; il cavallo diventerà un bersaglio di tempo dopo e5.",
+          "7": "Il Nero fianchetta sul lato di re, compatto ma spende ancora una mossa di pedone.",
+          "9": "L’alfiere nero osserva il centro sulla grande diagonale, come il tuo in g2.",
+          "11": "Il Nero arrocca prima del controgioco. Ora: come colpiranno il tuo centro?"
         },
         "2": {
-          "1": "Il Nero sceglie la corazza francese e prepara ...d5, ma accetta un alfiere di case chiare leggermente passivo.",
-          "3": "Il Nero rivendica il centro e attacca e4; è esattamente il bersaglio fisso che il tuo impianto flessibile voleva.",
-          "5": "Il Nero si sviluppa e rinnova la pressione su e4, ma il cavallo diventerà un bersaglio di tempo quando e5 atterrerà.",
-          "7": "Il Nero passa a un fianchetto di re, mantenendo compatta la posizione ma spendendo un’altra mossa di pedone.",
-          "9": "Il Nero completa la lunga diagonale e sorveglia il centro; il tuo alfiere in g2 rispecchia quella corazza difensiva.",
-          "11": "Il Nero mette al sicuro il re prima del controgioco. Ora la domanda è come colpiranno il tuo centro."
+          "1": "Il Nero prepara …d5 contro il tuo centro ma accetta un alfiere chiaro passivo.",
+          "3": "Il Nero attacca e4 — proprio il bersaglio fisso che la tua struttura flessibile voleva.",
+          "5": "Il Nero rinnova la pressione su e4; il cavallo diventerà un bersaglio di tempo dopo e5.",
+          "7": "Il Nero fianchetta sul lato di re, compatto ma spende ancora una mossa di pedone.",
+          "9": "L’alfiere nero osserva il centro sulla grande diagonale, come il tuo in g2.",
+          "11": "Il Nero arrocca prima del controgioco. Ora: come colpiranno il tuo centro?"
+        },
+        "3": {
+          "1": "Il Nero prepara …d5 contro il tuo centro ma accetta un alfiere chiaro passivo.",
+          "3": "Il Nero attacca e4 — proprio il bersaglio fisso che la tua struttura flessibile voleva.",
+          "5": "Il Nero rinnova la pressione su e4; il cavallo diventerà un bersaglio di tempo dopo e5.",
+          "7": "Il Nero fianchetta sul lato di re, compatto ma spende ancora una mossa di pedone.",
+          "9": "L’alfiere nero osserva il centro sulla grande diagonale, come il tuo in g2.",
+          "11": "Il Nero arrocca prima del controgioco. Ora: come colpiranno il tuo centro?",
+          "13": "Il Nero contrattacca con …c5; difendere passivo consegna l’iniziativa.",
+          "15": "Il Nero impegna presto il cavallo in c6 — questo dà a e5 il suo tempo."
+        },
+        "4": {
+          "1": "Il Nero prepara …d5 contro il tuo centro ma accetta un alfiere chiaro passivo.",
+          "3": "Il Nero attacca e4 — proprio il bersaglio fisso che la tua struttura flessibile voleva.",
+          "5": "Il Nero rinnova la pressione su e4; il cavallo diventerà un bersaglio di tempo dopo e5.",
+          "7": "Il Nero fianchetta sul lato di re, compatto ma spende ancora una mossa di pedone.",
+          "9": "L’alfiere nero osserva il centro sulla grande diagonale, come il tuo in g2.",
+          "11": "Il Nero arrocca prima del controgioco. Ora: come colpiranno il tuo centro?",
+          "13": "Il Nero contrattacca con …c5; difendere passivo consegna l’iniziativa.",
+          "15": "Il Nero impegna presto il cavallo in c6 — questo dà a e5 il suo tempo."
         },
         "5": {
-          "1": "Il Nero sceglie la corazza francese e prepara ...d5, ma accetta un alfiere di case chiare leggermente passivo.",
-          "3": "Il Nero rivendica il centro e attacca e4; è esattamente il bersaglio fisso che il tuo impianto flessibile voleva.",
-          "5": "Il Nero si sviluppa e rinnova la pressione su e4, ma il cavallo diventerà un bersaglio di tempo quando e5 atterrerà.",
-          "7": "Il Nero passa a un fianchetto di re, mantenendo compatta la posizione ma spendendo un’altra mossa di pedone.",
-          "9": "Il Nero completa la lunga diagonale e sorveglia il centro; il tuo alfiere in g2 rispecchia quella corazza difensiva.",
-          "11": "Il Nero mette al sicuro il re prima del controgioco. Ora la domanda è come colpiranno il tuo centro.",
-          "13": "Il Nero attacca il tuo centro con ...c5, il contrattacco standard. Una difesa passiva regalerebbe l’iniziativa.",
-          "15": "Il Nero si sviluppa e pressa di nuovo il tuo centro, ma impegna presto il cavallo; questo dà a e5 il suo tempo."
+          "1": "Il Nero prepara la sfida centrale francese con …e6.",
+          "3": "Il Nero occupa d5 e attacca e4, invitando a un centro fisso.",
+          "5": "Il Nero cambia in e4 per uccidere la pinza e5; ricattura con calma.",
+          "7": "Il Nero attacca ancora e4 ma ha ceduto lo spazio centrale.",
+          "9": "Il Nero si sviluppa in silenzio, accettando un centro meno attivo.",
+          "11": "Il Nero arrocca prima del controgioco di donna; sei in vantaggio di sviluppo.",
+          "13": "Il Nero colpisce sul lato di donna con …c5, controllando d4: rispondi c3.",
+          "15": "Il Nero si sviluppa al centro. Pazienza: Te1, De2, poi la rottura."
         },
         "6": {
-          "1": "Il Nero sceglie la corazza francese e prepara ...d5, ma accetta un alfiere di case chiare leggermente passivo.",
-          "3": "Il Nero rivendica il centro e attacca e4; è esattamente il bersaglio fisso che il tuo impianto flessibile voleva.",
-          "5": "Il Nero si sviluppa e rinnova la pressione su e4, ma il cavallo diventerà un bersaglio di tempo quando e5 atterrerà.",
-          "7": "Il Nero passa a un fianchetto di re, mantenendo compatta la posizione ma spendendo un’altra mossa di pedone.",
-          "9": "Il Nero completa la lunga diagonale e sorveglia il centro; il tuo alfiere in g2 rispecchia quella corazza difensiva.",
-          "11": "Il Nero mette al sicuro il re prima del controgioco. Ora la domanda è come colpiranno il tuo centro.",
-          "13": "Il Nero attacca il tuo centro con ...c5, il contrattacco standard. Una difesa passiva regalerebbe l’iniziativa.",
-          "15": "Il Nero si sviluppa e pressa di nuovo il tuo centro, ma impegna presto il cavallo; questo dà a e5 il suo tempo."
-        },
-        "7": {
-          "1": "Il Nero sceglie la struttura francese e prepara la sfida centrale.",
-          "3": "Il Nero rivendica d5 e attacca e4, invitandoti in un centro fisso.",
-          "5": "Il Nero scambia in e4 per rimuovere la stretta e5 prima che esista; ricattura con calma e mantieni la corazza.",
-          "7": "Il Nero si sviluppa e attacca di nuovo il pedone, ma ha ceduto il vantaggio di spazio centrale.",
-          "9": "Il Nero sviluppa tranquillamente l’alfiere e prepara l’arrocco, accettando una posizione centrale meno attiva.",
-          "11": "Il Nero arrocca prima del controgioco di donna. Il tuo vantaggio di sviluppo è piccolo ma reale.",
-          "13": "Il Nero inizia lo spazio di donna con ...c5 e controlla d4, quindi c3 è la risposta disciplinata.",
-          "15": "Il Nero si sviluppa verso il centro. La tua prossima scelta è la pazienza: Te1, De2 e solo allora una rottura di pedone."
-        },
-        "8": {
-          "1": "Il Nero sceglie subito la corazza Pirc, concedendo il centro per controgioco.",
-          "3": "Il Nero completa in fretta il fianchetto e guarda il tuo centro.",
-          "5": "Il Nero sostiene un futuro ...e5 e mantiene e5 sotto controllo, rendendo più dura la tua avanzata preferita.",
-          "7": "Il Nero si sviluppa e impedisce un’immediata espansione centrale; continua la corazza invece di forzare le cose.",
-          "9": "Il Nero arrocca prima di scegliere una rottura centrale. Anche il tuo re dovrebbe raggiungere la sicurezza.",
-          "11": "I Neri attaccano il centro dal fianco e preparano il gioco laterale; rispondi con calma alla rottura e completa prima l’arrocco.",
-          "13": "I Neri si sviluppano e aumentano la pressione su d4. La risposta non è e5 contro il muro, ma la rottura d5 prima che la pressione conti."
+          "1": "Il Nero sceglie la corazza Pirc, concedendo il centro per il controgioco.",
+          "3": "Il Nero fianchetta in fretta e guarda il tuo centro.",
+          "5": "Il Nero sostiene …e5 e controlla e5, frenando la tua avanzata preferita.",
+          "7": "Il Nero si sviluppa e blocca l’espansione immediata; continua la corazza.",
+          "9": "Il Nero arrocca prima di scegliere una rottura. Arrocca anche tu.",
+          "11": "Il Nero colpisce il centro dal fianco; finisci l’arrocco con calma.",
+          "13": "Il Nero preme di più su d4. Rispondi: d5 prima che la pressione morda."
         }
       }
     },
@@ -156,207 +138,169 @@
       "title": "Scegli il colpo KIA",
       "intro": "La corazza è solo l’inizio. Impara quando chiudere con e5, quando colpire con d4, e come cavalli e pedone h costruiscono l’attacco di re dietro il cuneo.",
       "steps": [
-        "Contro il centro francese, e5 è il colpo naturale. Attacca il cavallo f6, fissa i pedoni centrali del Nero, e ti dice quale lato della scacchiera possiedi: quello di re.",
-        "Una volta fissato il cuneo, i pezzi si muovono in uno schema provato: Te1 libera f1, Cd2-f1-h2-g4 si unisce all’attacco, Af4 punta al re, e il pedone h ammorbidisce il riparo.",
-        "Perché chiudere il centro con e5 prima di lanciare il pedone h?",
-        "Il centro è fissato e il Nero fa corsa di donna. Avvia la macchina d’attacco.",
-        "Nella struttura Pirc ...d6 protegge già e5, quindi il colpo flessibile è d4. Quando il Nero spende una mossa espandendosi con ...b5, colpisci il centro prima che il rullo di donna si colleghi.",
-        "Il Nero si è appena espanso con ...b5. Perché d4 è qui la mossa KIA?",
-        "L’altra rotta d’attacco è diretta: Cf3-h4-f5. È più forte quando il Nero ha impegnato ...e5 o non può facilmente cacciare il cavallo. Un cavallo in f5 cambia ogni calcolo tattico intorno al re.",
-        "Il Nero ha arroccato e il centro è stabile. Migliora il cavallo con la rotta d’attacco diretta."
+        "La punta e5 fissa il centro. Ora attacca il re, non i pedoni.",
+        "Avvia la macchina sul lato di re: Af4!",
+        "Manda il cavallo in giro: Ch4–f5!",
+        "Cavallo in f5, alfiere cacciato: la punta domina il lato di re."
       ],
       "why": {
-        "2": "Gli attacchi di fianco hanno bisogno di un centro stabile. Se il centro è aperto, ...d4, ...dxe4 o scambi di pezzi centrali interrompono l’attacco; dopo e5, il Nero deve invece fare corsa di donna.",
-        "3": "Bf4! si sviluppa mirando al lato di re e dopo ...a5 il gancio h4 inizia contro il re arroccato. Non devi fermare ogni passo laterale; il tuo attacco deve arrivare prima.",
-        "5": "La corazza ha preparato c3 esattamente per momenti come questo. d4 contesta il centro mentre il Nero investe tempo in spazio di donna; dopo uno scambio lì, cxd4 può mantenere un centro ampio e sano.",
-        "7": "Ch4 e Cf5 riposizionano il cavallo accanto al re nero. Da f5 guarda g7, h6 ed e7, e anche quando può essere catturato il difensore deve calcolare attentamente ogni sacrificio."
-      },
-      "options": {
-        "2": [
-          "Un centro fissato ferma il controgioco centrale del Nero e dà tempo all’attacco di fianco",
-          "Il pedone h non può legalmente muoversi affatto finché il pedone e è ancora in e4",
-          "e5 intrappola per sempre entrambi i cavalli neri di donna"
-        ],
-        "5": [
-          "Usa il supporto preparato di c3 per sfidare il centro prima che il Nero si coordini",
-          "Vince il pedone c5 subito sul posto perché i Neri non possono ricatturare in d4",
-          "Impedisce ...e5 per sempre, lasciando il Nero senza alcuna rottura centrale"
-        ]
+        "1": "Af4! punta al re; dopo …a5, h4 aggancia il re arroccato. Il tuo attacco arriva prima — ignora la corsa di donna.",
+        "2": "Ch4–Cf5 pianta un cavallo accanto al re, mirando g7 e h6. Ogni sacrificio vicino al re va ora calcolato."
       }
     },
     "kings-indian-attack-2": {
       "title": "Trappole KIA: il cuneo morde",
       "intro": "Il KIA punisce i giocatori che arraffano pedoni centrali o dormono durante il cuneo. Impara la forchetta e5, il pedone e4 avvelenato, e la finitura d’attacco resa famosa da Fischer.",
       "steps": [
-        "Il Nero ha appena ritirato l’alfiere in g6 dopo lo scambio in e4. I pezzi sembrano sicuri, ma l’alfiere in d6 e il cavallo in f6 stanno esattamente sulle due case che un pedone in e5 attacca.",
-        "Perché il calmo …Ag6 del Nero è in realtà un errore di ordine di mosse?",
-        "Usa il centro assonnato come arma. Inforca i due pezzi minori.",
-        "Il Nero ha appena afferrato il pedone e4 con il cavallo. Confuta l’avidità prima che la posizione si semplifichi.",
-        "L’attacco modello di Fischer: il cuneo e5 è sopravvissuto a ogni tentativo di rimuoverlo, l’alfiere ha raggiunto f6, la donna è venuta in g5, e il pedone h è a un passo dall’aprire il re. Il pedone di donna del Nero sembra spaventoso, ma è tardivo.",
-        "Il Nero ha fermato il matto immediato in g7, ma il riparo del re è sovraccarico. Finisci come Fischer."
+        "Centro addormentato, punta affilata: e5 inforchetta alfiere e cavallo insieme.",
+        "Inforchetta i pezzi addormentati: e5!",
+        "Il Nero ha preso e4. Punisci l’ingordigia: Ce5!",
+        "Termina come Fischer: Dxh7+!",
+        "Th8#: l’attacco della punta finisce in matto."
       ],
       "why": {
-        "1": "Il centro KIA può sembrare assonnato, ma e4-e5 può diventare un doppio attacco in una mossa. Il Nero doveva rispettare il cuneo prima di preservare casualmente l’alfiere.",
-        "2": "e5! attacca d6 e f6 allo stesso tempo. Il Nero può salvare solo un pezzo, quindi la tranquilla corazza KIA vince improvvisamente materiale.",
-        "3": "Ce5! crea minacce prima che il cavallo possa ritirarsi. Dopo che gli alfieri escono in b7, Df3 colpisce f7 e il cavallo sciolto; la difesa nera abbandona la torre a8. Il pedone e4 era avvelenato.",
-        "5": "Dxh7+! trascina il re allo scoperto. Dopo hxg6+ la torre si unisce con effetto decisivo, e Th8 è matto. Il sacrificio funziona perché ogni pezzo KIA mirava già al re."
-      },
-      "options": {
-        "1": [
-          "Lascia alfiere e cavallo sulle due case inforicate da e5",
-          "Blocca il pedone g, così il Nero non può mai arroccare corto",
-          "Dà al Bianco uno scambio di dame gratis in d8 prima dello sviluppo"
-        ]
+        "1": "e5! attacca d6 e f6 insieme. Il Nero salva un solo pezzo — la corazza tranquilla vince all’improvviso materiale.",
+        "2": "Ce5! crea minacce prima della ritirata. Gli alfieri si cambiano in b7, Df3 colpisce f7 e il cavallo libero; cade la torre a8. Pedone avvelenato!",
+        "3": "Dxh7+! trascina il re allo scoperto. hxg6+ apre la colonna h, Th8# dà matto — ogni pezzo KIA già mirava al re."
       }
     },
     "kings-indian-attack-branches": {
       "title": "Uno schema, tre rami",
       "intro": "Conosci già lo schema. Ora impara a leggere l’ultima mossa dei Neri: il colpo ...c5, la liberazione tardiva ...dxe4 dopo lo schema e l’ordine Pirc che arriva alla stessa struttura per un’altra strada.",
       "steps": [
-        "Uno schema, tre storie dei Neri. Da questa posizione i Neri possono colpire con ...c5, liberare con ...dxe4 ora che lo schema è completo, oppure aver risposto a un ordine Pirc con d4 e lo stesso schema g3. Riconosci prima il ramo; la risposta viene dopo.",
-        "Il Nero usa il contrattacco ...c5. Segui la linea guidata attraverso c3 e il colpo e5.",
-        "Ripeti a memoria la variante ...c5: prima la corazza, c3, poi e5 quando il cavallo si impegna.",
-        "I Neri aspettano che il tuo schema sia completo, poi liberano con ...dxe4. Segui il ramo guidato: ricattura verso il centro, poi colpisci e5.",
-        "Ripeti a memoria il ramo tardivo ...dxe4: ricattura dxe4, conserva lo schema e colpisci e5 dopo ...c5.",
-        "I Neri scelgono l’ordine Pirc. Segui il ramo guidato: rivendica il centro con d4, costruisci lo schema, poi rompi con d5.",
-        "I Neri scelgono l’ordine Pirc. A memoria: rivendica il centro con d4, costruisci lo schema, poi rompi con d5.",
-        "I Neri hanno atteso lo schema, poi liberato con ...dxe4 e colpito con ...c5. Perché e5 è ora il colpo decisivo?",
-        "Tre rami, un riflesso. Completa prima lo schema, poi leggi l’ultima mossa centrale dei Neri: ...c5 invita c3-e5, il tardivo ...dxe4 chiede una ricattura tranquilla e il colpo e5, e l’ordine Pirc punta a d4 e alla rottura d5. Lo schema non cambia mai; cambia solo la risposta."
+        "Una corazza, tre risposte: leggi il centro nero, poi colpisci.",
+        "Variante …c5 guidata: corazza, c3, punta e5.",
+        "Variante …c5, a memoria.",
+        "…dxe4 tardivo guidato: ricattura, poi colpisci e5.",
+        "Variante …dxe4 tardiva, a memoria.",
+        "Ordine Pirc guidato: presa d4, corazza, rottura d5.",
+        "Ordine Pirc a memoria: d4, corazza, d5.",
+        "Corazza finita, variante letta: la punta e5 chiude il lato di re."
       ],
-      "why": {
-        "7": "Con il pedone d dei Neri sparito da d5, e5 non urta più in una presa preparata: guadagna semplicemente spazio con tempo sul cavallo f6. c3-d4 resta un’alternativa più lenta, ma il cuneo è pronto ora."
-      },
-      "options": {
-        "7": [
-          "e5 guadagna spazio con tempo sul cavallo f6 ora che il pedone d è sparito",
-          "c3 deve venire prima, perché e5 perde il pedone e a una ricattura immediata",
-          "La ricattura dxe4 era sbagliata, quindi cambia le dame ora per punire la liberazione"
-        ]
-      },
       "notes": {
         "1": {
-          "0": "e4 rivendica il centro, ma il KIA non si affretta a difenderlo convenzionalmente. Stai invitando il Nero a costruire un bersaglio.",
-          "2": "d3 sostiene e4 senza bloccare i tuoi pezzi. Il centro resta flessibile: e5 e d4 sono entrambi ancora possibili.",
-          "4": "Cd2 protegge e4 e tiene il cavallo pronto per la futura rotta d’attacco f1-h2-g4.",
-          "6": "Cgf3 sviluppa l’altro cavallo e rinforza sia e5 sia d4 prima di impegnare il centro.",
-          "8": "g3 inizia la corazza. L’alfiere guarderà il tuo re da g2 invece di combattere ora per una casa appariscente.",
-          "10": "Ag2 completa il fianchetto. L’alfiere è prima un difensore e poi una spia centrale.",
-          "12": "Arrocca prima di scegliere il colpo centrale. L’attacco KIA inizia solo quando il tuo stesso re è sicuro.",
-          "14": "c3 mantiene la tensione e prepara d4. Non rilasciare il centro solo perché il Nero lo ha sfidato.",
-          "16": "e5 è il colpo una volta che il cavallo si è impegnato in c6: guadagni spazio con tempo e congeli il bersaglio di re."
+          "0": "e4 occupa il centro, ma il KIA invita il Nero a costruire prima un bersaglio.",
+          "2": "d3 sostiene e4 senza bloccare i pezzi; e5 e d4 restano entrambi possibili.",
+          "4": "Cd2 protegge e4 e mantiene viva la rotta d’attacco f1–h2–g4.",
+          "6": "Cgf3 si sviluppa e rinforza e5 e d4 prima di impegnare il centro.",
+          "8": "g3 inizia la corazza; l’alfiere custodirà il re da g2.",
+          "10": "Ag2 completa il fianchetto: difensore prima, spia centrale poi.",
+          "12": "Arrocca prima di colpire: l’attacco KIA inizia con un re al sicuro.",
+          "14": "c3 mantiene la tensione e prepara d4. Non rilasciare ancora il centro.",
+          "16": "e5! guadagna spazio con tempo su Cf6 e congela il bersaglio sul lato di re."
         },
         "2": {
-          "0": "e4 rivendica il centro, ma il KIA non si affretta a difenderlo convenzionalmente. Stai invitando il Nero a costruire un bersaglio.",
-          "2": "d3 sostiene e4 senza bloccare i tuoi pezzi. Il centro resta flessibile: e5 e d4 sono entrambi ancora possibili.",
-          "4": "Cd2 protegge e4 e tiene il cavallo pronto per la futura rotta d’attacco f1-h2-g4.",
-          "6": "Cgf3 sviluppa l’altro cavallo e rinforza sia e5 sia d4 prima di impegnare il centro.",
-          "8": "g3 inizia la corazza. L’alfiere guarderà il tuo re da g2 invece di combattere ora per una casa appariscente.",
-          "10": "Ag2 completa il fianchetto. L’alfiere è prima un difensore e poi una spia centrale.",
-          "12": "Arrocca prima di scegliere il colpo centrale. L’attacco KIA inizia solo quando il tuo stesso re è sicuro.",
-          "14": "c3 mantiene la tensione e prepara d4. Non rilasciare il centro solo perché il Nero lo ha sfidato.",
-          "16": "e5 è il colpo una volta che il cavallo si è impegnato in c6: guadagni spazio con tempo e congeli il bersaglio di re."
+          "0": "e4 occupa il centro, ma il KIA invita il Nero a costruire prima un bersaglio.",
+          "2": "d3 sostiene e4 senza bloccare i pezzi; e5 e d4 restano entrambi possibili.",
+          "4": "Cd2 protegge e4 e mantiene viva la rotta d’attacco f1–h2–g4.",
+          "6": "Cgf3 si sviluppa e rinforza e5 e d4 prima di impegnare il centro.",
+          "8": "g3 inizia la corazza; l’alfiere custodirà il re da g2.",
+          "10": "Ag2 completa il fianchetto: difensore prima, spia centrale poi.",
+          "12": "Arrocca prima di colpire: l’attacco KIA inizia con un re al sicuro.",
+          "14": "c3 mantiene la tensione e prepara d4. Non rilasciare ancora il centro.",
+          "16": "e5! guadagna spazio con tempo su Cf6 e congela il bersaglio sul lato di re."
         },
         "3": {
-          "0": "e4 rivendica il centro, ma il KIA non si affretta a difenderlo convenzionalmente. Stai invitando il Nero a costruire un bersaglio.",
-          "2": "d3 sostiene e4 senza bloccare i tuoi pezzi. Il centro resta flessibile: e5 e d4 sono entrambi ancora possibili.",
-          "4": "Cd2 protegge e4 e tiene il cavallo pronto per la futura rotta d’attacco f1-h2-g4.",
-          "6": "Cgf3 sviluppa l’altro cavallo e rinforza sia e5 sia d4 prima di impegnare il centro.",
-          "8": "g3 inizia la corazza. L’alfiere guarderà il tuo re da g2 invece di combattere ora per una casa appariscente.",
-          "10": "Ag2 completa il fianchetto. L’alfiere è prima un difensore e poi una spia centrale.",
-          "12": "Arrocca prima di scegliere il colpo centrale. L’attacco KIA inizia solo quando il tuo stesso re è sicuro.",
-          "14": "dxe4 ricattura verso il centro dopo che i Neri liberano la tensione. Lo schema sopravvive: cavalli, alfiere e arrocco sono già a posto.",
-          "16": "e5 è il colpo quando il pedone d dei Neri ha liberato la tensione: guadagna spazio con tempo sul cavallo f6 e fissa il bersaglio di re."
+          "0": "e4 occupa il centro, ma il KIA invita il Nero a costruire prima un bersaglio.",
+          "2": "d3 sostiene e4 senza bloccare i pezzi; e5 e d4 restano entrambi possibili.",
+          "4": "Cd2 protegge e4 e mantiene viva la rotta d’attacco f1–h2–g4.",
+          "6": "Cgf3 si sviluppa e rinforza e5 e d4 prima di impegnare il centro.",
+          "8": "g3 inizia la corazza; l’alfiere custodirà il re da g2.",
+          "10": "Ag2 completa il fianchetto: difensore prima, spia centrale poi.",
+          "12": "Arrocca prima di colpire: l’attacco KIA inizia con un re al sicuro.",
+          "14": "dxe4 ricattura verso il centro; la corazza finita sopravvive intatta.",
+          "16": "e5 colpisce ora: tempo su Cf6 e bersaglio di re fissato."
         },
         "4": {
-          "0": "e4 rivendica il centro, ma il KIA non si affretta a difenderlo convenzionalmente. Stai invitando il Nero a costruire un bersaglio.",
-          "2": "d3 sostiene e4 senza bloccare i tuoi pezzi. Il centro resta flessibile: e5 e d4 sono entrambi ancora possibili.",
-          "4": "Cd2 protegge e4 e tiene il cavallo pronto per la futura rotta d’attacco f1-h2-g4.",
-          "6": "Cgf3 sviluppa l’altro cavallo e rinforza sia e5 sia d4 prima di impegnare il centro.",
-          "8": "g3 inizia la corazza. L’alfiere guarderà il tuo re da g2 invece di combattere ora per una casa appariscente.",
-          "10": "Ag2 completa il fianchetto. L’alfiere è prima un difensore e poi una spia centrale.",
-          "12": "Arrocca prima di scegliere il colpo centrale. L’attacco KIA inizia solo quando il tuo stesso re è sicuro.",
-          "14": "dxe4 ricattura verso il centro dopo che i Neri liberano la tensione. Lo schema sopravvive: cavalli, alfiere e arrocco sono già a posto.",
-          "16": "e5 è il colpo quando il pedone d dei Neri ha liberato la tensione: guadagna spazio con tempo sul cavallo f6 e fissa il bersaglio di re."
+          "0": "e4 occupa il centro, ma il KIA invita il Nero a costruire prima un bersaglio.",
+          "2": "d3 sostiene e4 senza bloccare i pezzi; e5 e d4 restano entrambi possibili.",
+          "4": "Cd2 protegge e4 e mantiene viva la rotta d’attacco f1–h2–g4.",
+          "6": "Cgf3 si sviluppa e rinforza e5 e d4 prima di impegnare il centro.",
+          "8": "g3 inizia la corazza; l’alfiere custodirà il re da g2.",
+          "10": "Ag2 completa il fianchetto: difensore prima, spia centrale poi.",
+          "12": "Arrocca prima di colpire: l’attacco KIA inizia con un re al sicuro.",
+          "14": "dxe4 ricattura verso il centro; la corazza finita sopravvive intatta.",
+          "16": "e5 colpisce ora: tempo su Cf6 e bersaglio di re fissato."
         },
         "5": {
-          "0": "e4 rivendica prima il centro.",
-          "2": "d4 rivendica subito il centro contro il fianchetto Pirc. Contro ...g6 la presa diretta è solida perché Cc3 difenderà il pedone.",
-          "4": "Cc3 difende d4 e mantiene aperta la rotta flessibile del cavallo verso e2 o il lato di re.",
-          "6": "Cf3 si sviluppa e rinforza il centro. ...d6 controlla ancora e5, quindi il colpo verrà da d5.",
-          "8": "g3 rispecchia la corazza di re del Nero. Stai costruendo pezzi, non reagendo a ombre.",
-          "10": "Ag2 completa il fianchetto. Il duello di sguardi sulla lunga diagonale è normale in questa variante.",
-          "12": "Arrocca prima di toccare il centro. L’ordine Pirc non cambia questa regola.",
-          "14": "d5 è la rottura centrale prima che i Neri si coordinino: dopo ...cxd5 le linee aperte convengono ai tuoi alfieri e cavalli, e ...e5 non viene mai giocato."
+          "0": "e4 occupa prima il centro.",
+          "2": "d4 prende il centro contro …g6; Cc3 lo difenderà.",
+          "4": "Cc3 difende d4 e mantiene il cavallo flessibile per e2 o il lato di re.",
+          "6": "Cf3 rinforza il centro; …d6 custodisce e5, quindi colpisco con d5.",
+          "8": "g3 rispecchia la corazza nera: costruisci i pezzi, non reagire alle ombre.",
+          "10": "Ag2: il duello di sguardi sulla grande diagonale è normale qui.",
+          "12": "Arrocca prima di toccare il centro — l’ordine Pirc non cambia nulla.",
+          "14": "d5! colpisce prima del coordinamento: dopo …cxd5 i tuoi pezzi possiedono le linee."
         },
         "6": {
-          "0": "e4 rivendica prima il centro.",
-          "2": "d4 rivendica subito il centro contro il fianchetto Pirc. Contro ...g6 la presa diretta è solida perché Cc3 difenderà il pedone.",
-          "4": "Cc3 difende d4 e mantiene aperta la rotta flessibile del cavallo verso e2 o il lato di re.",
-          "6": "Cf3 si sviluppa e rinforza il centro. ...d6 controlla ancora e5, quindi il colpo verrà da d5.",
-          "8": "g3 rispecchia la corazza di re del Nero. Stai costruendo pezzi, non reagendo a ombre.",
-          "10": "Ag2 completa il fianchetto. Il duello di sguardi sulla lunga diagonale è normale in questa variante.",
-          "12": "Arrocca prima di toccare il centro. L’ordine Pirc non cambia questa regola.",
-          "14": "d5 è la rottura centrale prima che i Neri si coordinino: dopo ...cxd5 le linee aperte convengono ai tuoi alfieri e cavalli, e ...e5 non viene mai giocato."
+          "0": "e4 occupa prima il centro.",
+          "2": "d4 prende il centro contro …g6; Cc3 lo difenderà.",
+          "4": "Cc3 difende d4 e mantiene il cavallo flessibile per e2 o il lato di re.",
+          "6": "Cf3 rinforza il centro; …d6 custodisce e5, quindi colpisco con d5.",
+          "8": "g3 rispecchia la corazza nera: costruisci i pezzi, non reagire alle ombre.",
+          "10": "Ag2: il duello di sguardi sulla grande diagonale è normale qui.",
+          "12": "Arrocca prima di toccare il centro — l’ordine Pirc non cambia nulla.",
+          "14": "d5! colpisce prima del coordinamento: dopo …cxd5 i tuoi pezzi possiedono le linee."
         }
       },
       "theirNotes": {
         "1": {
-          "1": "Il Nero sceglie la corazza francese e prepara ...d5, ma accetta un alfiere di case chiare leggermente passivo.",
-          "3": "Il Nero rivendica il centro e attacca e4; è esattamente il bersaglio fisso che il tuo impianto flessibile voleva.",
-          "5": "Il Nero si sviluppa e rinnova la pressione su e4, ma il cavallo diventerà un bersaglio di tempo quando e5 atterrerà.",
-          "7": "Il Nero passa a un fianchetto di re, mantenendo compatta la posizione ma spendendo un’altra mossa di pedone.",
-          "9": "Il Nero completa la lunga diagonale e sorveglia il centro; il tuo alfiere in g2 rispecchia quella corazza difensiva.",
-          "11": "Il Nero mette al sicuro il re prima del controgioco. Ora la domanda è come colpiranno il tuo centro.",
-          "13": "Il Nero attacca il tuo centro con ...c5, il contrattacco standard. Una difesa passiva regalerebbe l’iniziativa.",
-          "15": "Il Nero si sviluppa e pressa di nuovo il tuo centro, ma impegna presto il cavallo; questo dà a e5 il suo tempo."
+          "1": "Il Nero prepara …d5 contro il tuo centro ma accetta un alfiere chiaro passivo.",
+          "3": "Il Nero attacca e4 — proprio il bersaglio fisso che la tua struttura flessibile voleva.",
+          "5": "Il Nero rinnova la pressione su e4; il cavallo diventerà un bersaglio di tempo dopo e5.",
+          "7": "Il Nero fianchetta sul lato di re, compatto ma spende ancora una mossa di pedone.",
+          "9": "L’alfiere nero osserva il centro sulla grande diagonale, come il tuo in g2.",
+          "11": "Il Nero arrocca prima del controgioco. Ora: come colpiranno il tuo centro?",
+          "13": "Il Nero contrattacca con …c5; difendere passivo consegna l’iniziativa.",
+          "15": "Il Nero impegna presto il cavallo in c6 — questo dà a e5 il suo tempo."
         },
         "2": {
-          "1": "Il Nero sceglie la corazza francese e prepara ...d5, ma accetta un alfiere di case chiare leggermente passivo.",
-          "3": "Il Nero rivendica il centro e attacca e4; è esattamente il bersaglio fisso che il tuo impianto flessibile voleva.",
-          "5": "Il Nero si sviluppa e rinnova la pressione su e4, ma il cavallo diventerà un bersaglio di tempo quando e5 atterrerà.",
-          "7": "Il Nero passa a un fianchetto di re, mantenendo compatta la posizione ma spendendo un’altra mossa di pedone.",
-          "9": "Il Nero completa la lunga diagonale e sorveglia il centro; il tuo alfiere in g2 rispecchia quella corazza difensiva.",
-          "11": "Il Nero mette al sicuro il re prima del controgioco. Ora la domanda è come colpiranno il tuo centro.",
-          "13": "Il Nero attacca il tuo centro con ...c5, il contrattacco standard. Una difesa passiva regalerebbe l’iniziativa.",
-          "15": "Il Nero si sviluppa e pressa di nuovo il tuo centro, ma impegna presto il cavallo; questo dà a e5 il suo tempo."
+          "1": "Il Nero prepara …d5 contro il tuo centro ma accetta un alfiere chiaro passivo.",
+          "3": "Il Nero attacca e4 — proprio il bersaglio fisso che la tua struttura flessibile voleva.",
+          "5": "Il Nero rinnova la pressione su e4; il cavallo diventerà un bersaglio di tempo dopo e5.",
+          "7": "Il Nero fianchetta sul lato di re, compatto ma spende ancora una mossa di pedone.",
+          "9": "L’alfiere nero osserva il centro sulla grande diagonale, come il tuo in g2.",
+          "11": "Il Nero arrocca prima del controgioco. Ora: come colpiranno il tuo centro?",
+          "13": "Il Nero contrattacca con …c5; difendere passivo consegna l’iniziativa.",
+          "15": "Il Nero impegna presto il cavallo in c6 — questo dà a e5 il suo tempo."
         },
         "3": {
-          "1": "Il Nero sceglie la corazza francese e prepara ...d5, ma accetta un alfiere di case chiare leggermente passivo.",
-          "3": "Il Nero rivendica il centro e attacca e4; è esattamente il bersaglio fisso che il tuo impianto flessibile voleva.",
-          "5": "Il Nero si sviluppa e rinnova la pressione su e4, ma il cavallo diventerà un bersaglio di tempo quando e5 atterrerà.",
-          "7": "Il Nero passa a un fianchetto di re, mantenendo compatta la posizione ma spendendo un’altra mossa di pedone.",
-          "9": "Il Nero completa la lunga diagonale e sorveglia il centro; il tuo alfiere in g2 rispecchia quella corazza difensiva.",
-          "11": "Il Nero mette al sicuro il re prima del controgioco. Ora la domanda è come colpiranno il tuo centro.",
-          "13": "I Neri aspettano lo schema completo, poi cambiano in e4 per semplificare prima che si formi il tuo cuneo. Ricattura con calma; la liberazione costa ai Neri la tensione centrale.",
-          "15": "Con il centro semplificato, i Neri colpiscono con ...c5 dal fianco e mirano a d4. Ma e5 punisce la liberazione con tempo."
+          "1": "Il Nero prepara …d5 contro il tuo centro ma accetta un alfiere chiaro passivo.",
+          "3": "Il Nero attacca e4 — proprio il bersaglio fisso che la tua struttura flessibile voleva.",
+          "5": "Il Nero rinnova la pressione su e4; il cavallo diventerà un bersaglio di tempo dopo e5.",
+          "7": "Il Nero fianchetta sul lato di re, compatto ma spende ancora una mossa di pedone.",
+          "9": "L’alfiere nero osserva il centro sulla grande diagonale, come il tuo in g2.",
+          "11": "Il Nero arrocca prima del controgioco. Ora: come colpiranno il tuo centro?",
+          "13": "Il Nero ha atteso la tua corazza, poi ha rilasciato con …dxe4. Ricattura con calma.",
+          "15": "Il Nero colpisce con …c5, ma e5 punisce il rilascio con tempo."
         },
         "4": {
-          "1": "Il Nero sceglie la corazza francese e prepara ...d5, ma accetta un alfiere di case chiare leggermente passivo.",
-          "3": "Il Nero rivendica il centro e attacca e4; è esattamente il bersaglio fisso che il tuo impianto flessibile voleva.",
-          "5": "Il Nero si sviluppa e rinnova la pressione su e4, ma il cavallo diventerà un bersaglio di tempo quando e5 atterrerà.",
-          "7": "Il Nero passa a un fianchetto di re, mantenendo compatta la posizione ma spendendo un’altra mossa di pedone.",
-          "9": "Il Nero completa la lunga diagonale e sorveglia il centro; il tuo alfiere in g2 rispecchia quella corazza difensiva.",
-          "11": "Il Nero mette al sicuro il re prima del controgioco. Ora la domanda è come colpiranno il tuo centro.",
-          "13": "I Neri aspettano lo schema completo, poi cambiano in e4 per semplificare prima che si formi il tuo cuneo. Ricattura con calma; la liberazione costa ai Neri la tensione centrale.",
-          "15": "Con il centro semplificato, i Neri colpiscono con ...c5 dal fianco e mirano a d4. Ma e5 punisce la liberazione con tempo."
+          "1": "Il Nero prepara …d5 contro il tuo centro ma accetta un alfiere chiaro passivo.",
+          "3": "Il Nero attacca e4 — proprio il bersaglio fisso che la tua struttura flessibile voleva.",
+          "5": "Il Nero rinnova la pressione su e4; il cavallo diventerà un bersaglio di tempo dopo e5.",
+          "7": "Il Nero fianchetta sul lato di re, compatto ma spende ancora una mossa di pedone.",
+          "9": "L’alfiere nero osserva il centro sulla grande diagonale, come il tuo in g2.",
+          "11": "Il Nero arrocca prima del controgioco. Ora: come colpiranno il tuo centro?",
+          "13": "Il Nero ha atteso la tua corazza, poi ha rilasciato con …dxe4. Ricattura con calma.",
+          "15": "Il Nero colpisce con …c5, ma e5 punisce il rilascio con tempo."
         },
         "5": {
-          "1": "Il Nero sceglie subito la corazza Pirc, concedendo il centro per controgioco.",
-          "3": "Il Nero completa in fretta il fianchetto e guarda il tuo centro.",
-          "5": "Il Nero sostiene un futuro ...e5 e mantiene e5 sotto controllo, rendendo più dura la tua avanzata preferita.",
-          "7": "Il Nero si sviluppa e impedisce un’immediata espansione centrale; continua la corazza invece di forzare le cose.",
-          "9": "Il Nero arrocca prima di scegliere una rottura centrale. Anche il tuo re dovrebbe raggiungere la sicurezza.",
-          "11": "I Neri attaccano il centro dal fianco e preparano il gioco laterale; rispondi con calma alla rottura e completa prima l’arrocco.",
-          "13": "I Neri si sviluppano e aumentano la pressione su d4. La risposta non è e5 contro il muro, ma la rottura d5 prima che la pressione conti."
+          "1": "Il Nero sceglie la corazza Pirc, concedendo il centro per il controgioco.",
+          "3": "Il Nero fianchetta in fretta e guarda il tuo centro.",
+          "5": "Il Nero sostiene …e5 e controlla e5, frenando la tua avanzata preferita.",
+          "7": "Il Nero si sviluppa e blocca l’espansione immediata; continua la corazza.",
+          "9": "Il Nero arrocca prima di scegliere una rottura. Arrocca anche tu.",
+          "11": "Il Nero colpisce il centro dal fianco; finisci l’arrocco con calma.",
+          "13": "Il Nero preme di più su d4. Rispondi: d5 prima che la pressione morda."
         },
         "6": {
-          "1": "Il Nero sceglie subito la corazza Pirc, concedendo il centro per controgioco.",
-          "3": "Il Nero completa in fretta il fianchetto e guarda il tuo centro.",
-          "5": "Il Nero sostiene un futuro ...e5 e mantiene e5 sotto controllo, rendendo più dura la tua avanzata preferita.",
-          "7": "Il Nero si sviluppa e impedisce un’immediata espansione centrale; continua la corazza invece di forzare le cose.",
-          "9": "Il Nero arrocca prima di scegliere una rottura centrale. Anche il tuo re dovrebbe raggiungere la sicurezza.",
-          "11": "I Neri attaccano il centro dal fianco e preparano il gioco laterale; rispondi con calma alla rottura e completa prima l’arrocco.",
-          "13": "I Neri si sviluppano e aumentano la pressione su d4. La risposta non è e5 contro il muro, ma la rottura d5 prima che la pressione conti."
+          "1": "Il Nero sceglie la corazza Pirc, concedendo il centro per il controgioco.",
+          "3": "Il Nero fianchetta in fretta e guarda il tuo centro.",
+          "5": "Il Nero sostiene …e5 e controlla e5, frenando la tua avanzata preferita.",
+          "7": "Il Nero si sviluppa e blocca l’espansione immediata; continua la corazza.",
+          "9": "Il Nero arrocca prima di scegliere una rottura. Arrocca anche tu.",
+          "11": "Il Nero colpisce il centro dal fianco; finisci l’arrocco con calma.",
+          "13": "Il Nero preme di più su d4. Rispondi: d5 prima che la pressione morda."
         }
       }
     }

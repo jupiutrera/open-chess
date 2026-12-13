@@ -4,26 +4,15 @@
       "title": "Zmierz się ze Słowiańską od pierwszego ruchu",
       "intro": "Słowiańska jest solidna, bo d5 pilnuje c6, a goniec białopolowy ucieka. Twoja odpowiedź to wolna słowiańska: e3, wymiana na d5, a linia c i przełamanie e4 stają się twoją bronią. Zagraj ją najpierw ręcznie.",
       "steps": [
-        "To pozycja, do której dążysz: hetmany zniknęły, piony b czarnych są podwojone, a twój goniec na b5 wiąże skoczka. Białe mają czystą, praktyczną przewagę.",
-        "Zagraj główną linię wolnej słowiańskiej. Śledź strzałki i czytaj, dlaczego gra się każdy ruch.",
+        "To pozycja, do której dążysz, hetmany zniknęły, piony b czarnych są podwojone.",
+        "Zagraj główną linię wolnej słowiańskiej.",
         "Teraz z pamięci. Ta sama linia, bez strzałek.",
-        "Dlaczego białe wybierają tu e3 zamiast Nc3?",
-        "Czarne biją na c4. Śledź strzałki: odbij, roszuj, potem uderz w obrońców d4.",
+        "Czarne biją na c4.",
         "Odpowiedź na otwartą słowiańską z pamięci.",
-        "Czarne budują trójkąt półsłowiański. Z pamięci: Bd3, Bxc4 i przełamanie e4.",
+        "Czarne budują trójkąt półsłowiański.",
         "Czarne fianchettują przez …g6. Z pamięci: Be2, O-O, cxd5, Qb3.",
-        "Cztery ustawienia czarnych, jedna metoda białych: e3, wymiana na d5, rozwinięcie gońca na c4 lub b5 i użycie linii c oraz przełamania e4. Słowiańska jest solidna — ale też pasywna, jeśli nigdy nie zadasz jej pytania."
+        "Cztery ustawienia czarnych, jedna metoda białych, e3, wymiana na d5."
       ],
-      "why": {
-        "3": "Nc3 zaprasza …dxc4 i ostrą otwartą słowiańską. e3 mówi: odbiję na c4 gońcem, rozwinę się normalnie i zagram e4 we właściwym czasie. Ceną jest wolniejszy start — nagrodą pozycja, którą rozumiesz."
-      },
-      "options": {
-        "3": [
-          "Utrzymuje centrum solidne, unika teorii otwartej słowiańskiej i otwiera gońcowi drogę na c4",
-          "Od razu wygrywa piona d5, bo cxd5 cxd5 Hb3 atakuje jednocześnie b7 i d5",
-          "Przygotowuje długą roszadę, bo przy zamkniętym centrum król jest bezpieczniejszy na c1"
-        ]
-      },
       "notes": {
         "1": {
           "0": "d4 zajmuje centrum; każda decyzja słowiańska dotyczy d5.",
@@ -47,6 +36,18 @@
           "14": "Nc3 rozwija się i zerka na d5 i e4.",
           "16": "Bb5+ wykorzystuje piona e6: szach zdobywa czas i wiąże skoczka c6."
         },
+        "3": {
+          "0": "d4 zajmuje centrum; każda decyzja słowiańska dotyczy d5.",
+          "2": "c4 od razu rzuca wyzwanie d5.",
+          "4": "Nf3 rozwija się i wspiera pola e5 i d4.",
+          "6": "e3 to wolna słowiańska: solidna, mało teoretyczna, otwiera gońcowi drogę na c4.",
+          "8": "Bxc4 odbija gońcem, celując w f7.",
+          "10": "O-O: król bezpieczny, zanim otworzy się centrum.",
+          "12": "Qe2 wspiera e4 i łączy wieże.",
+          "14": "Rd1 stawia wieżę na linii d i wspiera d4.",
+          "16": "Bb3 utrzymuje gońca na przekątnej a2–g8 i unika …c4.",
+          "18": "Nc3 kończy rozwój i przygotowuje e4."
+        },
         "4": {
           "0": "d4 zajmuje centrum; każda decyzja słowiańska dotyczy d5.",
           "2": "c4 od razu rzuca wyzwanie d5.",
@@ -64,25 +65,13 @@
           "2": "c4 od razu rzuca wyzwanie d5.",
           "4": "Nf3 rozwija się i wspiera pola e5 i d4.",
           "6": "e3 to wolna słowiańska: solidna, mało teoretyczna, otwiera gońcowi drogę na c4.",
-          "8": "Bxc4 odbija gońcem, celując w f7.",
-          "10": "O-O: król bezpieczny, zanim otworzy się centrum.",
-          "12": "Qe2 wspiera e4 i łączy wieże.",
-          "14": "Rd1 stawia wieżę na linii d i wspiera d4.",
-          "16": "Bb3 utrzymuje gońca na przekątnej a2–g8 i unika …c4.",
-          "18": "Nc3 kończy rozwój i przygotowuje e4."
-        },
-        "6": {
-          "0": "d4 zajmuje centrum; każda decyzja słowiańska dotyczy d5.",
-          "2": "c4 od razu rzuca wyzwanie d5.",
-          "4": "Nf3 rozwija się i wspiera pola e5 i d4.",
-          "6": "e3 to wolna słowiańska: solidna, mało teoretyczna, otwiera gońcowi drogę na c4.",
           "8": "Nc3 rozwija się i wspiera e4.",
           "10": "Bd3 celuje w h7 i przygotowuje przełamanie e4.",
           "12": "Bxc4 odbija; goniec jest aktywny na przekątnej a2–g8.",
           "14": "Bd3 cofa się na przekątną — nadchodzi przełamanie e4.",
           "16": "e4! uderza w centrum, zanim czarne skończą …c5."
         },
-        "7": {
+        "6": {
           "0": "d4 zajmuje centrum; każda decyzja słowiańska dotyczy d5.",
           "2": "c4 od razu rzuca wyzwanie d5.",
           "4": "Nf3 rozwija się i wspiera pola e5 i d4.",
@@ -117,6 +106,17 @@
           "15": "…e6 otwiera gońca i przygotowuje …Nc6.",
           "17": "…Nc6 blokuje szacha i rozwija się."
         },
+        "3": {
+          "1": "Czarne pilnują d5 przez c6 — słowiański ochroniarz.",
+          "3": "…c6 wspiera d5 bez zamykania gońca białopolowego.",
+          "5": "…Nf6 rozwija się i uderza w e4.",
+          "7": "…dxc4 zabiera piona i uwalnia pozycję.",
+          "9": "…e6 otwiera gońca i przygotowuje …c5.",
+          "11": "…c5 uderza w d4 i zdobywa przestrzeń.",
+          "13": "…a6 przygotowuje …b5.",
+          "15": "…b5 zdobywa przestrzeń na skrzydle hetmańskim i przepędza gońca.",
+          "17": "…Bb7 rozwija się i zerka na długą przekątną."
+        },
         "4": {
           "1": "Czarne pilnują d5 przez c6 — słowiański ochroniarz.",
           "3": "…c6 wspiera d5 bez zamykania gońca białopolowego.",
@@ -132,24 +132,13 @@
           "1": "Czarne pilnują d5 przez c6 — słowiański ochroniarz.",
           "3": "…c6 wspiera d5 bez zamykania gońca białopolowego.",
           "5": "…Nf6 rozwija się i uderza w e4.",
-          "7": "…dxc4 zabiera piona i uwalnia pozycję.",
-          "9": "…e6 otwiera gońca i przygotowuje …c5.",
-          "11": "…c5 uderza w d4 i zdobywa przestrzeń.",
-          "13": "…a6 przygotowuje …b5.",
-          "15": "…b5 zdobywa przestrzeń na skrzydle hetmańskim i przepędza gońca.",
-          "17": "…Bb7 rozwija się i zerka na długą przekątną."
-        },
-        "6": {
-          "1": "Czarne pilnują d5 przez c6 — słowiański ochroniarz.",
-          "3": "…c6 wspiera d5 bez zamykania gońca białopolowego.",
-          "5": "…Nf6 rozwija się i uderza w e4.",
           "7": "…e6 buduje trójkąt półsłowiański.",
           "9": "…Nbd7 wspiera e5 i c5 oraz przygotowuje …dxc4.",
           "11": "…dxc4 zabiera piona.",
           "13": "…b5 zdobywa przestrzeń i utrzymuje c4.",
           "15": "…Bb7 rozwija się i naciska e4."
         },
-        "7": {
+        "6": {
           "1": "Czarne pilnują d5 przez c6 — słowiański ochroniarz.",
           "3": "…c6 wspiera d5 bez zamykania gońca białopolowego.",
           "5": "…Nf6 rozwija się i uderza w e4.",
@@ -165,138 +154,26 @@
       "title": "Słowiańska: linia c i przełamanie e4",
       "intro": "Struktura słowiańska ma dwa miękkie punkty: pion d5 to trwały cel, a pion b7 zostaje luźny, gdy tylko goniec białopolowy odejdzie. Poznaj plany, które zamieniają te punkty w przewagę.",
       "steps": [
-        "Po wymianie hetmanów piony b6 czarnych są podwojone, a pion d5 unieruchomiony. Twoja wieża należy na linię c, skoczek na c3 lub e5, a przełamanie e4 przychodzi, gdy figury czarnych są związane z d5.",
-        "Dlaczego Qxb6 to właściwy ruch, a nie Qxd5?",
-        "W otwartej słowiańskiej linia c jest już półotwarta, a twój goniec stoi na przekątnej a2–g8. Plan to Rd1, Nc3 i e4 — przełamanie, które wreszcie rzuca wyzwanie pionowi d5 czarnych.",
-        "Czarne właśnie zagrały …Nbd7. Znajdź centralne przełamanie, które karze luźny pion d5.",
-        "Dlaczego e4 działa, choć pion czarnych na b5 może pchać na b4?",
-        "Odbuduj plan otwartej słowiańskiej od pierwszego ruchu, kończąc na ustawieniu Rd1–Nc3–e4.",
-        "Czarne pchają …b4, by przepędzić twojego skoczka. Znajdź ruch, który zamienia atak skrzydłowy w centralne przełamanie."
+        "Po wymianie hetmanów piony b6 czarnych są podwojone, a pion d5 unieruchomiony.",
+        "Znajdź centralne przełamanie, które karze luźny pion d5.",
+        "Znajdź ruch, który zamienia atak skrzydłowy w centralne przełamanie.",
+        "e5! uderza w skoczka f6 i otwiera przekątną a2–g8 dla twojego gońca."
       ],
       "why": {
-        "1": "Qxd5?? traci hetmana przez …Bxc2+ lub …Nc6. Qxb6 to prawdziwa wymiana: czarne muszą odbić pionem a, a te podwojone piony b stają się celami do końca partii. Nie próbujesz tu zdobyć materiału — poprawiasz strukturę.",
-        "3": "e4! uderza w d5 i otwiera pozycję, póki król czarnych jest jeszcze w centrum. Jeśli czarne biją, Bxd5 odbiera piona z dominującym gońcem; jeśli czarne pchają …b4, e5 zdobywa jeszcze więcej przestrzeni.",
-        "4": "Atak skrzydłowy jest niebezpieczny tylko przy zamkniętym centrum. Tu e4 otwiera centrum natychmiast, a król czarnych wciąż stoi na e8. To ogólna zasada przeciw słowiańskiej: na pchnięcie skrzydłowe odpowiadaj centralnym przełamaniem, nie paniką.",
-        "6": "e5! uderza w skoczka f6 i otwiera przekątną a2–g8 dla twojego gońca. Jeśli czarne biją na e5, Bxe5 zdobywa figurę; jeśli skoczek się cofnie, d5 pada, a twoje centrum toczy się naprzód."
-      },
-      "options": {
-        "1": [
-          "Usuwa aktywnego hetmana czarnych i zostawia podwojone piony b",
-          "Wygrywa drugiego piona, bo b7 pada zaraz po wymianie",
-          "Unika Hxd5, które tylko wymienia hetmany i pozwala czarnym wyrównać"
-        ],
-        "4": [
-          "Ponieważ centrum otwiera się pierwsze, a król czarnych nie zroszował",
-          "Bo …b4 po prostu traci piona w sposób wymuszony po Sa4 i Hxb4",
-          "Bo w obronie słowiańskiej białe mogą całkiem zignorować skrzydło hetmańskie"
-        ]
-      },
-      "notes": {
-        "5": {
-          "0": "d4 zajmuje centrum; każda decyzja słowiańska dotyczy d5.",
-          "2": "c4 od razu rzuca wyzwanie d5.",
-          "4": "Nf3 rozwija się i wspiera pola e5 i d4.",
-          "6": "e3 to wolna słowiańska: solidna, mało teoretyczna, otwiera gońcowi drogę na c4.",
-          "8": "Bxc4 odbija gońcem, celując w f7.",
-          "10": "O-O: król bezpieczny, zanim otworzy się centrum.",
-          "12": "Qe2 wspiera e4 i łączy wieże.",
-          "14": "Rd1 stawia wieżę na linii d i wspiera d4.",
-          "16": "Bb3 utrzymuje gońca na przekątnej a2–g8 i unika …c4.",
-          "18": "Nc3 kończy rozwój i przygotowuje e4."
-        }
-      },
-      "theirNotes": {
-        "5": {
-          "1": "Czarne pilnują d5 przez c6 — słowiański ochroniarz.",
-          "3": "…c6 wspiera d5 bez zamykania gońca białopolowego.",
-          "5": "…Nf6 rozwija się i uderza w e4.",
-          "7": "…dxc4 zabiera piona i uwalnia pozycję.",
-          "9": "…e6 otwiera gońca i przygotowuje …c5.",
-          "11": "…c5 uderza w d4 i zdobywa przestrzeń.",
-          "13": "…a6 przygotowuje …b5.",
-          "15": "…b5 zdobywa przestrzeń na skrzydle hetmańskim i przepędza gońca.",
-          "17": "…Bb7 rozwija się i zerka na długą przekątną."
-        }
+        "1": "e4! uderza w d5 i otwiera pozycję, póki król czarnych jest jeszcze w centrum.",
+        "2": "e5! uderza w skoczka f6 i otwiera przekątną a2–g8 dla twojego gońca."
       }
     },
     "beat-slav-2": {
       "title": "Pułapki słowiańskiej: goniec na b3 i przełamanie e5",
       "intro": "Ulubiony trik gracza słowiańskiej to …b5–…c4, łapiący gońca na b3. Naucz się go dostrzegać, cofnij się przez Bc2, a potem zamień tę samą przestrzeń skrzydłową w cel przez e5.",
       "steps": [
-        "…b5 czarnych to nie tylko przestrzeń: przygotowuje …c4. Gdy tylko ten pion wyląduje, twój goniec na b3 ma tylko jedno bezpieczne pole. Zobacz pułapkę, zanim się zamknie.",
-        "Zagraj bezpieczną drogę: …b5, …c4 i spokojne Bc2. Z pamięci.",
-        "Jaki jest znak ostrzegawczy, że nadchodzi …c4?",
-        "Ostatni ruch czarnych …Nc6 zablokował szacha, ale zostawił pole bez osłony. Ukarcz to.",
-        "Dlaczego czarne nie mogą po prostu zagrać …f6, by przepędzić skoczka?",
-        "Teraz sam zagraj linię pułapki, kończąc na Ne5. Z pamięci.",
-        "Dwie pułapki słowiańskiej, dwie odpowiedzi: przeciw …b5–…c4 cofnij się przez Bc2 i zachowaj gońca; przeciw pasywnemu …Nc6 wryj skoczka na e5. Nigdy nie broń słowiańskiej ze strachem — zawsze konkretnym polem."
+        "…b5 czarnych to nie tylko przestrzeń: przygotowuje …c4.",
+        "Ukarcz to.",
+        "Dwie pułapki słowiańskiej, dwie odpowiedzi, przeciw …b5–…c4 cofnij się przez Bc2 i zachowaj gońca."
       ],
       "why": {
-        "2": "Pion …b5 to wyzwalacz. Gdy zostanie wsparty przez …c5 i pion c może ruszyć bez zbicia, goniec na b3 staje się celem. Bc2 schodzi z drogi piona i utrzymuje gońca aktywnym na przekątnej b1–h7.",
-        "3": "Ne5! skoczek jest wsparty przez d4 i nie da się przepędzić przez …f6 bez osłabienia króla. Pion e6 czarnych jest związany przez gońca na b5, więc skoczek na e5 to trwały cierń.",
-        "4": "Pion e6 jest związany na króla przez Bb5. …f6 nie usunęłoby skoczka i zostawiłoby e6 wiszące. To praktyczna wartość szacha: tworzy pole, które twój skoczek może zająć do końca partii."
-      },
-      "options": {
-        "2": [
-          "Pion b czarnych ruszył, a pion c5 jest gotowy pchać",
-          "Czarne wymieniły hetmany, więc ruchy pionami nie kosztują już czasu",
-          "Białe zroszowały krótko, więc skrzydło hetmańskie zostało bez obrony"
-        ],
-        "4": [
-          "Ponieważ …f6 osłabia e6, a skoczka na e5 nie da się zbić",
-          "Bo …f6 jest nielegalne, dopóki goniec stoi na b5 i daje szacha",
-          "Bo pion f jest potrzebny do obrony g6 przed hetmanem"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "d4 zajmuje centrum; każda decyzja słowiańska dotyczy d5.",
-          "2": "c4 od razu rzuca wyzwanie d5.",
-          "4": "Nf3 rozwija się i wspiera pola e5 i d4.",
-          "6": "e3 to wolna słowiańska: solidna, mało teoretyczna, otwiera gońcowi drogę na c4.",
-          "8": "Bxc4 odbija gońcem, celując w f7.",
-          "10": "O-O: król bezpieczny, zanim otworzy się centrum.",
-          "12": "Qe2 wspiera e4 i łączy wieże.",
-          "14": "Rd1 stawia wieżę na linii d i wspiera d4.",
-          "16": "Gb3 trzyma gońca na przekątnej a2–g8 — ale teraz …c4 może go zaatakować.",
-          "18": "Bc2! cofa się, zanim …c4 złapie gońca na b3."
-        },
-        "5": {
-          "0": "d4 zajmuje centrum; każda decyzja słowiańska dotyczy d5.",
-          "2": "c4 od razu rzuca wyzwanie d5.",
-          "4": "Nf3 rozwija się i wspiera pola e5 i d4.",
-          "6": "e3 to wolna słowiańska: solidna, mało teoretyczna, otwiera gońcowi drogę na c4.",
-          "8": "Wymień na d5, póki goniec czarnych jest na f5; odbicie otwiera linię c.",
-          "10": "Qb3 uderza w b7 i d5 i zmusza czarne do odpowiedzi.",
-          "12": "Qxb6! usuwa aktywnego hetmana czarnych i zostawia podwojone piony b.",
-          "14": "Nc3 rozwija się i zerka na d5 i e4.",
-          "16": "Bb5+ wykorzystuje piona e6: szach zdobywa czas i wiąże skoczka c6.",
-          "18": "Ne5! skoczek ląduje na polu, którego pion e6 nie może kontrolować."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Czarne pilnują d5 przez c6 — słowiański ochroniarz.",
-          "3": "…c6 wspiera d5 bez zamykania gońca białopolowego.",
-          "5": "…Nf6 rozwija się i uderza w e4.",
-          "7": "…dxc4 zabiera piona i uwalnia pozycję.",
-          "9": "…e6 otwiera gońca i przygotowuje …c5.",
-          "11": "…c5 uderza w d4 i zdobywa przestrzeń.",
-          "13": "…a6 przygotowuje …b5.",
-          "15": "…b5 zdobywa przestrzeń na skrzydle hetmańskim i przepędza gońca.",
-          "17": "…c4 przepędza gońca i próbuje unieruchomić skrzydło hetmańskie."
-        },
-        "5": {
-          "1": "Czarne pilnują d5 przez c6 — słowiański ochroniarz.",
-          "3": "…c6 wspiera d5 bez zamykania gońca białopolowego.",
-          "5": "…Nf6 rozwija się i uderza w e4.",
-          "7": "…Bf5 wyprowadza gońca przed …e6.",
-          "9": "…cxd5 odbija i utrzymuje piona na d5.",
-          "11": "…Qb6 rzuca wyzwanie hetmanowi i zerka na b2.",
-          "13": "…axb6 odbija z dala od centrum, zostawiając podwojone piony b.",
-          "15": "…e6 otwiera gońca i przygotowuje …Nc6.",
-          "17": "…Nc6 zablokowało szacha, ale zostawiło e5 bez osłony."
-        }
+        "1": "Ne5! skoczek jest wsparty przez d4 i nie da się przepędzić przez …f6 bez osłabienia króla."
       }
     }
   },

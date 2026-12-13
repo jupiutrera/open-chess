@@ -17,20 +17,12 @@ const E5_PRESSURE = after('e4 e5 Nf3 Nc6 Bb5')
 const E5_PRESSURE_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bb5')
 const CENTER_READY = after('e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O')
 const CENTER_READY_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O')
-const CLOSED_SHELL = after('e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O d4')
-const CLOSED_SHELL_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O d4')
 const MANEUVER_READY = after('e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O d4 Re8')
 const MANEUVER_READY_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O d4 Re8')
-const MANEUVER_DONE = after('e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O d4 Re8 Nbd2 Bf8 Nf1')
-const MANEUVER_DONE_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 O-O d4 Re8 Nbd2 Bf8 Nf1')
 const CENTRAL_ASK = after('e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 d4 exd4')
 const CENTRAL_ASK_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 d4 exd4')
-const CENTRAL_RECEIPT = after('e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 d4 exd4 O-O Be7 Re1')
-const CENTRAL_RECEIPT_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 d4 exd4 O-O Be7 Re1')
 const QUEENSIDE_TENSION = after('e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 Na5 Bc2 c5')
 const QUEENSIDE_TENSION_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 Re1 b5 Bb3 d6 c3 Na5 Bc2 c5')
-const EXCHANGE_GREED = after('e4 e5 Nf3 Nc6 Bb5 a6 Bxc6 dxc6 Nxe5')
-const EXCHANGE_GREED_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bb5 a6 Bxc6 dxc6 Nxe5')
 const NOAH_START = after('e4 e5 Nf3 Nc6 Bb5 a6 Ba4 d6 d4 b5 Bb3 Nxd4 Nxd4 exd4')
 const NOAH_START_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bb5 a6 Ba4 d6 d4 b5 Bb3 Nxd4 Nxd4 exd4')
 const NOAH_NET = after('e4 e5 Nf3 Nc6 Bb5 a6 Ba4 d6 d4 b5 Bb3 Nxd4 Nxd4 exd4 Qxd4 c5 Qd5 Be6 Qc6+ Bd7 Qd5 c4')
@@ -128,10 +120,6 @@ const RL_CLASSICAL_THEIR_NOTES = {
   11: l('Black checks to interrupt your development and drag a piece to c3; answer by developing, not hiding.', 'Las negras dan jaque para interrumpir tu desarrollo y arrastrar una pieza a c3; responde desarrollando, no escondiéndote.'),
   13: l('Black grabs e4 and centralizes the knight, but is badly behind in development; castle and use the open centre.', 'Las negras toman e4 y centralizan el caballo, pero van muy atrasadas en desarrollo; enroca y usa el centro abierto.'),
 }
-const RL_BISHOP_QUIZ = after('e4 e5 Nf3 Nc6')
-const RL_BISHOP_QUIZ_LAST = lastMoveOf('e4 e5 Nf3 Nc6')
-const RL_A4_QUIZ = after('e4 e5 Nf3 Nc6 Bb5 a6')
-const RL_A4_QUIZ_LAST = lastMoveOf('e4 e5 Nf3 Nc6 Bb5 a6')
 
 const RUY_LOPEZ_SETUP: Lesson = {
   id: 'ruy-lopez-setup',
@@ -149,69 +137,29 @@ const RUY_LOPEZ_SETUP: Lesson = {
       kind: 'concept',
       fen: after(RL_MAIN),
           before: lastMoveOf(RL_MAIN),
-      text: l(
-        'This is the Closed Spanish position: bishop preserved on b3, rook behind e4, king safe, and Black solid but passive. The next layer is c3 followed by d4. Now build the road yourself.',
-        'Esta es la posición de la Española Cerrada: alfil conservado en b3, torre detrás de e4, rey seguro y negras sólidas pero pasivas. La siguiente capa es c3 seguido de d4. Ahora construye tú el camino.',
-      ),
+      text: l("This is the Closed Spanish position, bishop preserved on b3, rook behind e4, king safe.", "Esta es la posición de la Española Cerrada, alfil conservado en b3."),
       arrows: [...arrows('plan', 'c2c3 d2d4'), ...arrows('route', 'b1d2 d2f1')],
       marks: [marks('key', 'e5')[0], marks('key', 'd4')[0], marks('key', 'b3')[0]],
     },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'w', mode: 'guided', line: RL_MAIN, notes: RL_MAIN_NOTES, theirNotes: RL_MAIN_THEIR_NOTES, text: l('Play the Morphy Closed Defence line against the standard setup — follow the arrows and the reasons.', 'Juega la línea Morphy de la Defensa Cerrada contra la estructura estándar: sigue las flechas y las razones.') },
+          before: START_LAST, side: 'w', mode: 'guided', line: RL_MAIN, notes: RL_MAIN_NOTES, theirNotes: RL_MAIN_THEIR_NOTES, text: l("Play the Morphy Closed Defence line against the standard setup.", "Juega la línea Morphy de la Defensa Cerrada contra la.") },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'w', mode: 'recall', line: RL_MAIN, notes: RL_MAIN_NOTES, theirNotes: RL_MAIN_THEIR_NOTES, text: l('Now rebuild the Closed Spanish from memory. Same pressure, same patience, no arrows.', 'Ahora reconstruye la Española Cerrada de memoria. Misma presión, misma paciencia, sin flechas.') },
-    {
-      kind: 'quiz',
-      fen: RL_BISHOP_QUIZ,
-          before: RL_BISHOP_QUIZ_LAST,
-      text: l('Why does the Ruy Lopez play Bb5 instead of defending e4 or occupying the centre again?', '¿Por qué la Ruy López juega Ab5 en vez de defender e4 u ocupar otra vez el centro?'),
-      options: [
-        l('It pins the knight that defends e5 and creates long-term pressure', 'Clava al caballo que defiende e5 y crea presión duradera'),
-        l('It wins the e5 pawn immediately because the knight is unable to recapture', 'Gana el peón e5 inmediatamente porque el caballo no puede recapturar'),
-        l('It mainly prepares Bxc6 so White can castle queenside faster', 'Principalmente prepara Axc6 para que las blancas enroquen largo más rápido'),
-      ],
-      answer: 0,
-      why: l(
-        'The bishop attacks the defender, not yet the pawn. Because Nc6 is tied to e5, Black must organise every central answer carefully. That slow pressure is the Spanish.',
-        'El alfil ataca al defensor, todavía no al peón. Como Cc6 está atado a e5, las negras deben organizar cada respuesta central con cuidado. Esa presión lenta es la Española.',
-      ),
-      arrows: [...arrows('key', 'f1b5'), ...arrows('threat', 'b5c6 c6e5')],
-      marks: marks('key', 'c6 e5'),
-    },
-    {
-      kind: 'quiz',
-      fen: RL_A4_QUIZ,
-          before: RL_A4_QUIZ_LAST,
-      text: l('Black has just played …a6. Why is Ba4 the normal Spanish answer?', 'Las negras acaban de jugar …a6. ¿Por qué Aa4 es la respuesta española normal?'),
-      options: [
-        l('It keeps the pin and the bishop pair without giving Black free central clarity', 'Mantiene la clavada y la pareja de alfiles sin regalar claridad central a las negras'),
-        l('It protects the a-pawn so White can push a4 without losing material', 'Protege al peón a para que las blancas jueguen a4 sin perder material'),
-        l('It prepares Bb3 permanently, because the bishop can never again pin the knight', 'Prepara Ab3 permanentemente, porque el alfil ya nunca podrá clavar al caballo'),
-      ],
-      answer: 0,
-      why: l(
-        'Ba4 is a disciplined retreat. The bishop remains useful, the pin remains annoying, and Black has spent a queenside pawn move without solving e5.',
-        'Aa4 es una retirada disciplinada. El alfil sigue útil, la clavada sigue molestando y las negras gastaron una jugada de peón lateral sin resolver e5.',
-      ),
-      arrows: [...arrows('key', 'b5a4'), ...arrows('route', 'a4b3')],
-      marks: marks('key', 'c6'),
-    },
+          before: START_LAST, side: 'w', mode: 'recall', line: RL_MAIN, notes: RL_MAIN_NOTES, theirNotes: RL_MAIN_THEIR_NOTES, text: l("Now rebuild the Closed Spanish from memory.", "Ahora reconstruye la Española Cerrada de memoria.") },
+    
+    
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'w', mode: 'guided', line: RL_D4, notes: RL_D4_NOTES, theirNotes: RL_D4_THEIR_NOTES, text: l('Black allows the early central break. Follow the guided moves and notice how development matters more than the pawn.', 'Las negras permiten la ruptura central temprana. Sigue las jugadas guiadas y observa que el desarrollo importa más que el peón.') },
+          before: START_LAST, side: 'w', mode: 'guided', line: RL_D4, notes: RL_D4_NOTES, theirNotes: RL_D4_THEIR_NOTES, text: l("Black allows the early central break.", "Las negras permiten la ruptura central temprana.") },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'w', mode: 'recall', line: RL_D4, notes: RL_D4_NOTES, theirNotes: RL_D4_THEIR_NOTES, text: l('Repeat the Marshall-flavoured central break from memory: strike, castle, then undermine with c3.', 'Repite de memoria la ruptura central de sabor Marshall: golpea, enroca y luego socava con c3.') },
+          before: START_LAST, side: 'w', mode: 'recall', line: RL_D4, notes: RL_D4_NOTES, theirNotes: RL_D4_THEIR_NOTES, text: l("Repeat the Marshall-flavoured central break from memory, strike, castle.", "Repite de memoria la ruptura central de sabor Marshall, golpea.") },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'w', mode: 'recall', line: RL_SCHLIEMANN, notes: RL_SCHLIEMANN_NOTES, theirNotes: RL_SCHLIEMANN_THEIR_NOTES, text: l('Black offers the Schliemann Gambit. From memory: develop calmly, accept the pawn, and finish your king safety.', 'Las negras ofrecen el Gambito Schliemann. De memoria: desarrolla con calma, acepta el peón y completa la seguridad del rey.') },
+          before: START_LAST, side: 'w', mode: 'recall', line: RL_SCHLIEMANN, notes: RL_SCHLIEMANN_NOTES, theirNotes: RL_SCHLIEMANN_THEIR_NOTES, text: l("Black offers the Schliemann Gambit.", "Las negras ofrecen el Gambito Schliemann.") },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'w', mode: 'recall', line: RL_CLASSICAL, notes: RL_CLASSICAL_NOTES, theirNotes: RL_CLASSICAL_THEIR_NOTES, text: l('Black chooses the Classical …Bc5. From memory: prepare c3–d4 and use the open centre before greed catches up.', 'Las negras eligen la clásica …Ac5. De memoria: prepara c3–d4 y usa el centro abierto antes de que la codicia se estabilice.') },
+          before: START_LAST, side: 'w', mode: 'recall', line: RL_CLASSICAL, notes: RL_CLASSICAL_NOTES, theirNotes: RL_CLASSICAL_THEIR_NOTES, text: l("Black chooses the Classical …Bc5.", "Las negras eligen la clásica …Ac5.") },
     {
       kind: 'concept',
       fen: after(RL_MAIN),
           before: lastMoveOf(RL_MAIN),
-      text: l(
-        'You have rebuilt the Spanish against four different replies. The constant is not a memorised trap: it is pressure on e5, preservation of the bishop, king safety, and the c3–d4 central lever.',
-        'Has reconstruido la Española contra cuatro respuestas distintas. La constante no es una trampa memorizada: es presión sobre e5, conservación del alfil, seguridad del rey y la palanca central c3–d4.',
-      ),
+      text: l("Pressure e5, preserve bishop, castle — then c3–d4.", "Presiona e5, conserva el alfil, enroca: luego c3–d4."),
       marks: [marks('key', 'e5')[0], marks('key', 'b3')[0], marks('key', 'd4')[0]],
       arrows: arrows('plan', 'c2c3 d2d4 b1d2'),
     },
@@ -236,42 +184,12 @@ export const RUY_LOPEZ: Lesson[] = [
         kind: 'concept',
         fen: E5_PRESSURE,
           before: E5_PRESSURE_LAST,
-        text: l(
-          'Bb5 is pressure with patience. The knight on c6 defends e5, so every exchange or advance around the centre must be calculated through that pin.',
-          'Ab5 es presión con paciencia. El caballo de c6 defiende e5, así que cada cambio o avance alrededor del centro debe calcularse a través de esa clavada.',
-        ),
+        text: l("Bb5 is pressure with patience — Nc6 guards e5.", "Bb5 es presión con paciencia: Cc6 protege e5."),
         arrows: [...arrows('key', 'f1b5'), ...arrows('threat', 'b5c6')],
         marks: marks('key', 'c6 e5'),
       },
-      {
-        kind: 'concept',
-        fen: CLOSED_SHELL,
-          before: CLOSED_SHELL_LAST,
-        text: l(
-          'This is the dream shell after the lever lands: king castled, rook on e1, bishop safe on b3, pawns on c3 and d4. Black must now exchange, hold e5, or concede space.',
-          'Esta es la coraza soñada después de soltar la palanca: rey enrocado, torre en e1, alfil seguro en b3 y peones en c3 y d4. Las negras deben cambiar, mantener e5 o conceder espacio.',
-        ),
-        arrows: [...arrows('key', 'c2c3'), ...arrows('plan', 'd2d4')],
-        marks: marks('key', 'd4 e4'),
-      },
-      {
-        kind: 'quiz',
-        fen: CENTER_READY,
-          before: CENTER_READY_LAST,
-        text: l('Why does White spend a tempo on c3 before pushing d4?', '¿Por qué gastan las blancas un tiempo en c3 antes de empujar d4?'),
-        options: [
-          l('It supports the centre and lets White recapture on d4 with a pawn', 'Apoya el centro y permite recapturar en d4 con un peón'),
-          l('It permanently prevents ...Na5, so the Spanish bishop can never be chased', 'Impide permanentemente ...Ca5, así que el alfil español nunca puede ser perseguido'),
-          l('It mainly prepares Qc2, connecting the rooks before any central action', 'Principalmente prepara Dc2, conectando las torres antes de cualquier acción central'),
-        ],
-        answer: 0,
-        why: l(
-          'c3 turns d4 from a one-move gesture into a structure. If Black exchanges there, cxd4 keeps a broad centre; if Black waits, the tension keeps costing time.',
-          'c3 convierte d4 en una estructura, no en un gesto de una jugada. Si las negras cambian ahí, cxd4 conserva un centro amplio; si esperan, la tensión sigue costando tiempo.',
-        ),
-        arrows: arrows('plan', 'c2c3 d2d4'),
-        marks: marks('key', 'd4'),
-      },
+      
+      
       {
         kind: 'puzzle',
         fen: CENTER_READY,
@@ -285,22 +203,12 @@ export const RUY_LOPEZ: Lesson[] = [
         arrows: [...arrows('key', 'd2d4'), ...arrows('threat', 'd4e5')],
         marks: marks('key', 'd4 e5'),
       },
-      {
-        kind: 'concept',
-        fen: MANEUVER_DONE,
-          before: MANEUVER_DONE_LAST,
-        text: l(
-          'The Spanish squeeze is slow. Nbd2–f1 is not an odd dance: the knight heads toward g3 or e3, watches f5 and d5, and frees c2 for the bishop.',
-          'La estrangulación española es lenta. Cbd2–f1 no es una danza rara: el caballo se dirige a g3 o e3, vigila f5 y d5, y libera c2 para el alfil.',
-        ),
-        arrows: [...arrows('route', 'b1d2 d2f1 f1g3'), ...arrows('route', 'b3c2')],
-        marks: marks('key', 'f1 g3 d5'),
-      },
+      
       {
         kind: 'puzzle',
         fen: MANEUVER_READY,
           before: MANEUVER_READY_LAST,
-        text: l('Black has reinforced the e-file. Improve your worst piece with the classic Spanish manoeuvre.', 'Las negras reforzaron la columna e. Mejora tu peor pieza con la maniobra clásica española.'),
+        text: l("Improve your worst piece with the classic Spanish manoeuvre.", "Mejora tu peor pieza con la maniobra clásica española."),
         moves: uci(MANEUVER_READY, 'Nbd2 Bf8 Nf1'),
         why: l(
           'Nbd2 and Nf1 reposition the knight before forcing anything. In the Ruy Lopez, the side with more patient piece improvement often owns the break when it finally lands.',
@@ -309,22 +217,12 @@ export const RUY_LOPEZ: Lesson[] = [
         arrows: [...arrows('route', 'b1d2 d2f1'), ...arrows('plan', 'f1g3')],
         marks: marks('key', 'f1 g3'),
       },
-      {
-        kind: 'concept',
-        fen: CENTRAL_RECEIPT,
-          before: CENTRAL_RECEIPT_LAST,
-        text: l(
-          'The early d4 branch is a different weapon: Black has the pawn, but you have castled, centralised the rook, and kept the bishop alive. Do not grab it back carelessly; use the lead first.',
-          'La rama del d4 temprano es un arma distinta: las negras tienen el peón, pero tú enrocaste, centralizaste la torre y conservaste el alfil. No lo recuperes descuidadamente; primero usa la ventaja de desarrollo.',
-        ),
-        arrows: [...arrows('key', 'f1e1'), ...arrows('plan', 'c2c3')],
-        marks: marks('weak', 'd4'),
-      },
+      
       {
         kind: 'puzzle',
         fen: CENTRAL_ASK,
           before: CENTRAL_ASK_LAST,
-        text: l('Black accepted the central pawn. Answer with development, not greed.', 'Las negras aceptaron el peón central. Responde con desarrollo, no con codicia.'),
+        text: l("Black accepted the central pawn. Answer with development, not greed.", "Responde con desarrollo, no con codicia."),
         moves: uci(CENTRAL_ASK, 'O-O Be7 Re1'),
         why: l(
           'O-O and Re1 put king safety and central pressure first. The pawn on d4 is not going anywhere; Black’s lack of development is the real target.',
@@ -335,33 +233,13 @@ export const RUY_LOPEZ: Lesson[] = [
       },
       {
         kind: 'concept',
-        fen: QUEENSIDE_TENSION,
+        fen: after("O-O Be7 Re1 b5 e5 Nxe5", CENTRAL_ASK),
           before: QUEENSIDE_TENSION_LAST,
-        text: l(
-          'Black often wins a “free” tempo by chasing the bishop with …Na5 and expanding with …c5. Do not answer cheaply on the queenside. Keep the bishop, keep the centre, and make the offside knight justify itself.',
-          'Las negras suelen ganar un tiempo “gratis” persiguiendo al alfil con …Ca5 y expandiéndose con …c5. No respondas con trucos baratos en el flanco de dama. Conserva el alfil, conserva el centro y haz que el caballo marginal se justifique.',
-        ),
+        text: l("King safe, rook central — development before greed.", "Rey seguro, torre central: desarrollo antes que codicia."),
         arrows: [...arrows('route', 'b3c2'), ...arrows('plan', 'd2d4')],
         marks: [marks('key', 'c2')[0], marks('weak', 'a5')[0]],
       },
-      {
-        kind: 'quiz',
-        fen: QUEENSIDE_TENSION,
-          before: QUEENSIDE_TENSION_LAST,
-        text: l('What is the disciplined Spanish response to Black’s queenside chase?', '¿Cuál es la respuesta española disciplinada a la persecución lateral negra?'),
-        options: [
-          l('Use d4 to open the centre while the a5 knight is far from it', 'Usar d4 para abrir el centro mientras el caballo de a5 está lejos'),
-          l('Chase the b5 pawn with a4 before doing anything in the centre', 'Perseguir el peón b5 con a4 antes de hacer nada en el centro'),
-          l('Trade the bishop for the a5 knight immediately, before it becomes strong', 'Cambiar de inmediato el alfil por el caballo de a5 antes de que se vuelva fuerte'),
-        ],
-        answer: 0,
-        why: l(
-          'The queenside demonstration costs Black coordination. The centre is where your pieces already point, and a knight on a5 often returns only after the important decisions are over.',
-          'La demostración lateral cuesta coordinación a las negras. El centro es donde ya apuntan tus piezas, y un caballo en a5 suele volver solo después de las decisiones importantes.',
-        ),
-        arrows: [...arrows('plan', 'd2d4'), ...arrows('threat', 'd4e5')],
-        marks: marks('weak', 'a5'),
-      },
+      
     ],
   },
   {
@@ -380,36 +258,16 @@ export const RUY_LOPEZ: Lesson[] = [
         kind: 'concept',
         fen: NOAH_NET,
           before: NOAH_NET_LAST,
-        text: l(
-          'The Noah’s Ark Trap is the warning label on the Spanish bishop. After a careless Qxd4, Black’s …c5, …Be6 and …c4 pawn roller can trap the bishop on b3 inside a queenside “ark”.',
-          'La trampa del Arca de Noé es la etiqueta de advertencia del alfil español. Tras un descuidado Dxd4, la avalancha …c5, …Ae6 y …c4 puede atrapar al alfil de b3 dentro de un “arca” lateral.',
-        ),
+        text: l("The Noah’s Ark Trap is the warning label on the Spanish bishop.", "La trampa del Arca de Noé es la etiqueta de advertencia del alfil español."),
         arrows: [...arrows('threat', 'c5c4 c4b3'), ...arrows('route', 'c8e6 e6d7')],
         marks: [marks('weak', 'b3')[0], marks('weak', 'd5')[0]],
       },
-      {
-        kind: 'quiz',
-        fen: NOAH_START,
-          before: NOAH_START_LAST,
-        text: l('Black has just given you the d4 pawn. Why is Qxd4 the wrong kind of greed?', 'Las negras acaban de ofrecerte el peón d4. ¿Por qué Dxd4 es el tipo equivocado de codicia?'),
-        options: [
-          l('It puts the queen on the pawn roller’s road and leaves b3 short of air', 'Coloca la dama en el camino de la avalancha y deja a b3 sin aire'),
-          l('It loses e4 immediately to a check on b4', 'Pierde e4 inmediatamente por un jaque en b4'),
-          l('It blocks the e-file, so White can never castle short again', 'Bloquea la columna e, así que las blancas nunca podrán volver a enrocar corto'),
-        ],
-        answer: 0,
-        why: l(
-          'The pawn is not going anywhere. Qxd4 allows …c5 with tempo, then …Be6 and …c4: suddenly both queen and bishop are fighting for the same few squares.',
-          'El peón no se escapa. Dxd4 permite …c5 con tiempo, luego …Ae6 y …c4: de repente dama y alfil pelean por las mismas pocas casillas.',
-        ),
-        arrows: [...arrows('threat', 'c7c5 c5c4'), ...arrows('key', 'd1d4')],
-        marks: marks('weak', 'b3'),
-      },
+      
       {
         kind: 'puzzle',
         fen: NOAH_START,
           before: NOAH_START_LAST,
-        text: l('Refuse the queen grab. Undermine the pawn and recapture with development.', 'Rechaza la captura de dama. Socava el peón y recaptura desarrollando.'),
+        text: l("Undermine the pawn and recapture with development.", "Socava el peón y recaptura desarrollando."),
         moves: uci(NOAH_START, 'c3 dxc3 Nxc3'),
         why: l(
           'c3! attacks the advanced pawn without exposing the queen. If Black captures, Nxc3 develops with tempo and keeps the Spanish bishop safe behind the centre.',
@@ -418,45 +276,15 @@ export const RUY_LOPEZ: Lesson[] = [
         arrows: [...arrows('key', 'c2c3'), ...arrows('route', 'b1c3')],
         marks: marks('weak', 'd4'),
       },
-      {
-        kind: 'concept',
-        fen: EXCHANGE_GREED,
-          before: EXCHANGE_GREED_LAST,
-        text: l(
-          'The exchange on c6 followed by Nxe5 looks like a clean pawn. It is only borrowed: …Qd4 hits both the knight on e5 and the pawn on e4, while Black keeps the bishop pair and open lines.',
-          'El cambio en c6 seguido de Cxe5 parece un peón limpio. Solo es prestado: …Dd4 golpea tanto al caballo de e5 como al peón de e4, mientras las negras conservan la pareja de alfiles y líneas abiertas.',
-        ),
-        arrows: [...arrows('threat', 'd8d4 d4e5 d4e4'), ...arrows('key', 'f3e5')],
-        marks: [marks('weak', 'e4')[0], marks('weak', 'e5')[0]],
-      },
-      {
-        kind: 'quiz',
-        fen: RL_A4_QUIZ,
-          before: RL_A4_QUIZ_LAST,
-        text: l('Why is the automatic Bxc6 followed by Nxe5 usually a false shortcut?', '¿Por qué el automático Axc6 seguido de Cxe5 suele ser un atajo falso?'),
-        options: [
-          l('Because Black’s queen can hit e4 and the knight together, restoring the balance with activity', 'Porque la dama negra puede golpear e4 y al caballo a la vez, restaurando el equilibrio con actividad'),
-          l('Because the a6 pawn can capture the bishop on c6 before the knight moves', 'Porque el peón a6 puede capturar al alfil en c6 antes de que el caballo se mueva'),
-          l('Because White is then forced to castle queenside and abandon the centre', 'Porque las blancas quedan obligadas a enrocar largo y abandonar el centro'),
-        ],
-        answer: 0,
-        why: l(
-          'The Spanish pin is pressure, not a coupon for a free pawn. Until Black is undeveloped or the e-file works for you, exchanging the bishop can solve Black’s defence for them.',
-          'La clavada española es presión, no un cupón de peón gratis. Hasta que las negras estén atrasadas o la columna e trabaje para ti, cambiar el alfil puede resolverles la defensa.',
-        ),
-        arrows: [...arrows('threat', 'd8d4'), ...arrows('key', 'a4c6')],
-        marks: marks('weak', 'e4 e5'),
-      },
+      
+      
       {
         kind: 'puzzle',
         fen: CLASSICAL_CROSSFIRE,
           before: CLASSICAL_CROSSFIRE_LAST,
-        text: l('Black grabbed pieces in the Classical centre. Use the pawn lever that attacks the knight and opens the crossfire.', 'Las negras tomaron piezas en el centro clásico. Usa la palanca de peón que ataca al caballo y abre el fuego cruzado.'),
+        text: l("Use the pawn lever that opens the crossfire.", "Usa el peón que abre el fuego cruzado."),
         moves: uci(CLASSICAL_CROSSFIRE, 'd5'),
-        why: l(
-          'd5! hits the knight on c6 while Black’s bishop and e4 knight are still loose. The exact continuation depends on Black, but the central lever is the move that makes greed hurt.',
-          '¡d5! golpea al caballo de c6 mientras el alfil y el caballo de e4 negros siguen sueltos. La continuación exacta depende de las negras, pero la palanca central es la jugada que hace doler la codicia.',
-        ),
+        why: l("d5! hits the knight on c6 while Black’s bishop and e4 knight are still loose.", "¡d5! golpea al caballo de c6 mientras el alfil y el caballo de e4 negros siguen sueltos."),
         arrows: [...arrows('key', 'd4d5'), ...arrows('threat', 'd5c6')],
         marks: [marks('weak', 'c6')[0], marks('weak', 'e4')[0]],
       },
@@ -464,20 +292,20 @@ export const RUY_LOPEZ: Lesson[] = [
         kind: 'puzzle',
         fen: SCHLIEMANN_PUSH,
           before: SCHLIEMANN_PUSH_LAST,
-        text: l('Black pushed the Schliemann pawn to e4 and attacked your knight. Choose the central response.', 'Las negras empujaron el peón Schliemann a e4 y atacaron tu caballo. Elige la respuesta central.'),
-        moves: uci(SCHLIEMANN_PUSH, 'Nd4'),
+        text: l("Choose the central response.", "Elige la respuesta central."),
+        moves: uci(SCHLIEMANN_PUSH, 'Nh4'),
         why: l(
-          'Nd4! centralizes instead of retreating home. The knight attacks c6, blocks Black’s central expansion, and leaves the e4 pawn exposed as a long-term target.',
-          '¡Cd4! centraliza en vez de retroceder a casa. El caballo ataca c6, bloquea la expansión central negra y deja al peón e4 expuesto como objetivo duradero.',
+          'Nh4! keeps the knight in play and eyes f5 and g6. Black cannot profit from the loose centre — the e4 pawn stays a long-term target.',
+          '¡Ch4! mantiene el caballo en juego y mira f5 y g6. Las negras no pueden aprovechar el centro suelto: el peón e4 sigue siendo objetivo duradero.',
         ),
-        arrows: [...arrows('key', 'f3d4'), ...arrows('threat', 'd4c6')],
-        marks: marks('weak', 'e4 c6'),
+        arrows: [...arrows('key', 'f3h4'), ...arrows('threat', 'h4f5')],
+        marks: marks('weak', 'e4 f5'),
       },
       {
         kind: 'puzzle',
         fen: QUEENSIDE_TENSION,
           before: QUEENSIDE_TENSION_LAST,
-        text: l('Black chased your bishop and expanded on the queenside. Punish the offside knight through the centre.', 'Las negras persiguieron tu alfil y se expandieron en el flanco de dama. Castiga al caballo marginal a través del centro.'),
+        text: l("Punish the offside knight through the centre.", "Castiga al caballo marginal a través del centro."),
         moves: uci(QUEENSIDE_TENSION, 'd4 cxd4 cxd4'),
         why: l(
           'd4! opens the position while the knight sits on a5. After cxd4 cxd4, your centre is broad and the queenside demonstration has not helped Black defend it.',
@@ -490,13 +318,23 @@ export const RUY_LOPEZ: Lesson[] = [
         kind: 'puzzle',
         fen: OPEN_SPANISH_GREED,
           before: OPEN_SPANISH_GREED_LAST,
-        text: l('Black took e4 before completing development. Use the open file, then question the knight.', 'Las negras tomaron e4 antes de completar el desarrollo. Usa la columna abierta y luego interroga al caballo.'),
-        moves: uci(OPEN_SPANISH_GREED, 'Re1 d5 d3'),
+        text: l("Use the open file, then question the knight.", "Usa la columna abierta y luego interroga al caballo."),
+        moves: uci(OPEN_SPANISH_GREED, 'Re1 d5 Bxc6+'),
         why: l(
-          'Re1! attacks the intruder immediately. When …d5 supports it, d3 asks again: the knight must move or become a target while Black’s king is still in the centre.',
-          '¡Te1! ataca al intruso de inmediato. Cuando …d5 lo apoya, d3 pregunta otra vez: el caballo debe moverse o convertirse en objetivo mientras el rey negro sigue en el centro.',
+          'Re1! attacks the intruder immediately. When …d5 supports it, Bxc6+ removes the defender and leaves Black with a shattered queenside.',
+          '¡Te1! ataca al intruso de inmediato. Cuando …d5 lo apoya, Axc6+ elimina al defensor y deja a las negras con el flanco de dama roto.',
         ),
-        arrows: [...arrows('key', 'f1e1'), ...arrows('threat', 'e1e4 d2d3')],
+        arrows: [...arrows('key', 'f1e1'), ...arrows('threat', 'e1e4 a4c6')],
+        marks: marks('weak', 'e4'),
+      },
+      {
+        kind: 'concept',
+        fen: after("Re1 d5 Bxc6+ bxc6 d3 Nf6", OPEN_SPANISH_GREED),
+        text: l(
+          "Re1! attacks the intruder immediately.",
+          "¡Te1! ataca al intruso de inmediato.",
+        ),
+        arrows: [...arrows('key', 'f1e1'), ...arrows('threat', 'e1e4 a4c6')],
         marks: marks('weak', 'e4'),
       },
     ],

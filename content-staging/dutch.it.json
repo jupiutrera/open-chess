@@ -1,160 +1,19 @@
 {
   "lessons": {
-    "dutch-1": {
-      "title": "Olandese: la sfida a e4",
-      "intro": "L’olandese inizia la lotta per e4 alla prima mossa. Impara cosa compra f5, cosa indebolisce e la differenza tra le strutture Leningrado e Stonewall.",
-      "steps": [
-        "f5 è una mossa combattiva. Prima che il bianco costruisca il centro ideale con e4 e d4, il nero mette un pedone sulla gola di e4.",
-        "Perché giocare f5 invece di una normale mossa di sviluppo?",
-        "Il prezzo appare subito: e6 è sensibile e la diagonale verso il tuo re ha perso un difensore. L’olandese è giocabile perché conosci questo prezzo e lo metti in conto.",
-        "La Leningrado è un’indiana di re con f5 già giocato: alfiere g7, arrocco, d6, cavallo f6. Il sogno è …e5, quando il nero prende vero spazio centrale.",
-        "La struttura Leningrado è completa. Scegli la mossa di donna che prepara la rottura centrale senza indebolire ancora il re.",
-        "Lo Stonewall costruisce un muro: c6, d5, e6 e f5. Controlla splendidamente e4, ma sei pedoni su case chiare possono rendere cattivo l’alfiere c8 e lasciare buchi sulle case scure.",
-        "Qual è il patto dello Stonewall?",
-        "Il bianco ha offerto il gambetto Staunton. Hai catturato una volta; ora scegli il giusto spirito di difesa.",
-        "Ricostruisci la Leningrado principale dalla prima mossa finché De8 non prepara la rottura.",
-        "Il muro Stonewall è completo. Occupa la casa attorno a cui è stata costruita tutta la struttura."
-      ],
-      "why": {
-        "1": "L’olandese usa il pedone f come arma centrale: impedisce al bianco di giocare e4 comodamente. Il prezzo è che non sviluppa pezzi e allenta il re.",
-        "4": "De8 sostiene …e5 mantenendo la donna flessibile; a volte poi si sposta verso h5. Prepari la rottura con i pezzi prima di impegnare un altro pedone.",
-        "6": "Lo Stonewall dà al nero un forte avamposto in e4 e piani d’attacco semplici. In cambio, l’alfiere campochiaro è spesso cattivo e le case scure richiedono cura costante.",
-        "7": "Cf6 sviluppa e contrattacca invece di aggrapparsi al pedone in più. Contro i gambetti, restituisci materiale per sviluppo e centro prima che l’iniziativa bianca prenda fuoco.",
-        "9": "Ce4 usa l’avamposto prima che il Bianco lo cambi o lo mini. Collega anche donna e alfiere alle idee d’attacco."
-      },
-      "options": {
-        "1": [
-          "Per lottare per e4 prima che il bianco la possieda",
-          "Per preparare un rapido attacco di pedoni sull’ala di re",
-          "Per rispondere simmetricamente a d4 e prendere lo stesso spazio"
-        ],
-        "6": [
-          "Una roccia su e4 in cambio di un alfiere cattivo e buchi",
-          "Pedoni solidi che non lasciano al Nero alcuna casa debole",
-          "Una colonna f aperta in cambio di un pedone e6 un po’ debole"
-        ]
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Il bianco occupa il centro e apre l'alfiere di donna, ma ti offre un bersaglio. Rispondi …f5 e combatti subito per e4.",
-          "2": "Il bianco prende spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …Nf6 e continui a sviluppare.",
-          "4": "Il bianco prepara una fianchetto e pressione sulla grande diagonale, ma spende un tempo per la solidità. Rispondi …g6 e contendi la diagonale.",
-          "6": "Il bianco piazza l'alfiere sulla grande diagonale, ma non può ancora attaccare il tuo lato di re scomposto. Rispondi …Bg7 e completi la corazza.",
-          "8": "Il bianco sviluppa e controlla e5, ma non impedisce il tuo schieramento Leningrado. Arruochi prima di aprire il centro.",
-          "10": "Il bianco mette al sicuro il re e attende il tuo piano centrale, ma cede l'iniziativa. Rispondi …d6 e prepari …e5.",
-          "12": "Il bianco sviluppa e lotta per il controllo centrale, ma impegna il cavallo prima che la tensione si risolva. Rispondi …Qe8, preparando …e5."
-        }
-      }
-    },
-    "dutch-2": {
-      "title": "Piani dell’olandese",
-      "intro": "Entrambe le strutture olandesi sono sistemi d’attacco, ma l’attacco va costruito. Impara quando rompere con e5, come i pezzi Stonewall si spostano sul lato di re e cosa il bianco cerca di cambiare.",
-      "steps": [
-        "Nella Leningrado lo sviluppo viene prima della rottura. De8 ha preparato …e5; se la realizzi in sicurezza, il tuo alfiere g7 diventa improvvisamente un pezzo a lungo raggio.",
-        "La donna sostiene il centro e il bianco ha speso una mossa sul lato di donna. Colpisci ora.",
-        "Dopo il cambio il centro è fluido. Non rimpiangere la struttura pedonale: il punto è l’attività dei pezzi, la pressione sulla lunga diagonale e l’uso rapido delle colonne e e f.",
-        "Perché il nero può accettare un pedone isolato o scoperto dopo …e5?",
-        "L’attacco Stonewall si costruisce prima con i pezzi: cavallo e4, cavallo d7, donna verso h6. Solo quando i difensori sono legati entrano i pedoni g e h.",
-        "Il bianco ha ritirato il cavallo e allentato la difesa di h2. Porta la donna in attacco.",
-        "Perché il bianco cerca spesso di cambiare gli alfieri camposcuro contro lo Stonewall?",
-        "Ricorda la rotta Leningrado dalla prima mossa attraverso la rottura …e5 e la ripresa.",
-        "Il centro si è aperto ed entrambi cercano attività. Sviluppa con pressione."
-      ],
-      "why": {
-        "1": "e5 è la ricompensa della Leningrado. Anche se il pedone viene cambiato, il nero guadagna influenza centrale, apre la lunga diagonale e libera i pezzi per il gioco attivo.",
-        "3": "L’olandese è un’apertura dinamica. Se i pezzi neri diventano attivi per primi, i difetti strutturali possono attendere; se sono passivi, quegli stessi difetti diventano fatali.",
-        "5": "Dh6 colpisce h2 e si collega all’alfiere in d6. Non è ancora matto, ma ogni nuovo attaccante costringerà il bianco su case passive.",
-        "6": "I pedoni Stonewall occupano case chiare, quindi l’alfiere camposcuro è il guardiano del nero. Se viene cambiato, case come e5, f4 e le vie verso il re diventano un groviera.",
-        "8": "Cc6 sviluppa verso d4 ed e5 mantenendo viva la grande diagonale. Nella Leningrado l’attività conta più dell’estetica dei pedoni."
-      },
-      "options": {
-        "3": [
-          "Attività e linee aperte sono compenso immediato",
-          "Il pedone isolato verrà presto cambiato senza alcun costo",
-          "I pezzi bianchi sono mal piazzati per attaccare i pedoni"
-        ],
-        "6": [
-          "Senza quell’alfiere, le case scure del nero diventano buchi",
-          "Il cambio degli alfieri apre la colonna c alle torri bianche",
-          "Cambiare pezzi minori favorisce sempre chi ha più spazio"
-        ]
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Il bianco occupa il centro e apre l'alfiere di donna, ma ti offre un bersaglio. Rispondi …f5 e combatti subito per e4.",
-          "2": "Il bianco sviluppa tranquillamente e controlla e5, ma non attacca direttamente f5. Rispondi …Nf6 e rinforzi e4.",
-          "4": "Il bianco prepara una fianchetto e pressione sulla grande diagonale, ma spende un tempo per la solidità. Rispondi …g6 e contendi la diagonale.",
-          "6": "Il bianco piazza l'alfiere sulla grande diagonale, ma non può ancora attaccare il tuo lato di re scomposto. Rispondi …Bg7 e completi la corazza.",
-          "8": "Il bianco mette al sicuro il re e attende il tuo piano centrale, ma cede l'iniziativa. Rispondi …d6 e prepari …e5.",
-          "10": "Il bianco guadagna spazio sul lato di donna e controlla d5, ma indebolisce d4 proprio mentre prepari …e5. Rispondi …d6.",
-          "12": "Il bianco sviluppa e lotta per il controllo centrale, ma impegna il cavallo prima che la tensione si risolva. Rispondi …Qe8, preparando …e5.",
-          "14": "Il bianco prepara b4 e l'espansione sul lato di donna, ma spende un tempo in un piano lento sull'ala. Rispondi …e5 e colpisci per primo.",
-          "16": "Il bianco rilascia la tensione e cattura il tuo pedone di sfondamento, ma apre la colonna d e libera i tuoi pezzi. Ricatturi …dxe5."
-        }
-      }
-    },
-    "dutch-3": {
-      "title": "Trappole e pericoli olandesi",
-      "intro": "Lo stesso pedone che controlla e4 espone il tuo re. Impara a sopravvivere ai gambetti, punire i centri incauti e usare la rottura pedonale dello Stonewall.",
-      "steps": [
-        "I sistemi anti-olandese attaccano la mossa f5 stessa: gambetto Staunton, idee Ag5, g4 e h4. La risposta raramente è ingordigia; è sviluppo rapido e controgicco centrale.",
-        "Il bianco offre un secondo pedone con f3. Non aggrapparti al bottino: scegli la mossa che lo restituisce per il centro.",
-        "Perché l’ingordigia è pericolosa nel gambetto Staunton?",
-        "Il bianco tenta l’attacco immediato g4 contro il tuo pedone. Rispondi accuratamente, poi resisti alla voglia di conservare il materiale.",
-        "Il bianco copia il centro ideale prima di completare lo sviluppo. Sfrutta il centro sovraccarico.",
-        "Il bianco ha creato un gancio con h3 mentre i tuoi attaccanti sono già in posizione. Spezza il muro difensivo.",
-        "Ricorda la difesa Staunton dalla prima mossa: prendi una volta, sviluppa, poi restituisci il pedone con …d5.",
-        "Il Bianco ha preso il centro ideale prima di svilupparsi. Mostra perché f5 e Cf6 sorvegliavano e4."
-      ],
-      "why": {
-        "1": "d5 restituisce materiale per un centro solido e sviluppo rapido. Le linee aperte del bianco perdono carburante, mentre il nero conserva il re più sano e la partita più facile.",
-        "2": "Un gambetto è uno scambio: materiale per velocità. Se il nero spende altre mosse a prendere pedoni, il bianco sviluppa prima e il re esposto diventa un bersaglio.",
-        "3": "Prendere una volta va bene; voler conservare tutto no. Dopo h3, d5 pianta un centro e apre linee di sviluppo invece di difendere per sempre un pedone in più scoperto.",
-        "4": "Cxe4 è la punizione diretta. e4 è attaccata da cavallo e pedone f mentre un solo cavallo la difende, quindi il nero vince la battaglia centrale e mantiene gioco attivo.",
-        "5": "g4 usa il pedone h3 come gancio. Se il bianco cattura, fxg4 apre la colonna f e trascina via difensori, esattamente ciò che vuole l’attacco Stonewall.",
-        "7": "Cavallo e pedone f attaccano e4 mentre un solo cavallo lo difende. Il Nero cambia i cavalli e vince il pedone centrale."
-      },
-      "options": {
-        "2": [
-          "Ogni cattura dà al bianco tempo e linee aperte",
-          "I pedoni in più non si possono convertire nel finale",
-          "Il Bianco recupera sempre i pedoni, quindi il Nero non guadagna nulla"
-        ]
-      },
-      "theirNotes": {
-        "6": {
-          "0": "Il bianco occupa il centro e apre l'alfiere di donna, ma ti offre un bersaglio. Rispondi …f5 e combatti subito per e4.",
-          "2": "Il bianco gambetta un pedone per aprire linee contro il tuo re, ma il materiale può essere restituito. Rispondi …fxe4 senza avidità.",
-          "4": "Il bianco sviluppa e pressiona il pedone e4, ma investe tempo nell'attacco. Rispondi …Nf6 e continui lo sviluppo.",
-          "6": "Il bianco cerca di far esplodere il centro e recuperare il pedone, ma indebolisce il re. Rispondi …d5 e restituisci materiale per la sicurezza."
-        }
-      }
-    },
     "dutch-setup": {
       "title": "Costruisci l’Olandese dalla prima mossa",
       "intro": "L’Olandese inizia prima dello sviluppo: f5 è la prima decisione. Gioca tu stesso la struttura contro la linea principale e contro ogni probabile sistema anti-Olandese.",
       "steps": [
-        "Ecco il bersaglio Leningrado: pedone f5, cavallo f6, alfiere g7, re arroccato, pedone d6 e donna e8 che prepara …e5. Cedi copertura del re in cambio di controgioco centrale.",
+        "Ecco il bersaglio Leningrado, pedone f5, cavallo f6, alfiere g7, re arroccato.",
         "Gioca la struttura principale Leningrado con le tue mani dalla prima mossa.",
         "Ora ricostruisci la linea principale Leningrado a memoria.",
-        "Perché giocare …Cf6 prima di scegliere fra …g6 ed …e6?",
         "Il Bianco prova Ag5 contro l’Olandese. Segui la calma risposta Leningrado.",
         "Ricorda la risposta ad Ag5 dalla prima mossa.",
-        "Il Bianco sceglie Cc3 e idee rapide di e4. Ricorda la ferma risposta …d5.",
+        "Il Bianco sceglie Cc3 e idee rapide di e4.",
         "Il Bianco gambitta con e4. Ricorda la difesa disciplinata dello Staunton.",
-        "Il Bianco resta tranquillo con Cf3 e Af4. Ricorda la normale corazza Leningrado.",
-        "L’ordine è concreto: prima f5, poi Cf6, quindi sviluppo Leningrado a meno che il sistema avversario non richieda …d5 o disciplina contro il gambetto. Costruisci prima; attacca solo a re sicuro."
+        "Il Bianco resta tranquillo con Cf3 e Af4.",
+        "L’ordine è concreto, prima f5, poi Cf6."
       ],
-      "why": {
-        "3": "Il cavallo è utile in ogni Olandese: rafforza e4 e sviluppa senza fissare i pedoni centrali. Scegli Leningrado o Stonewall solo dopo aver visto la struttura bianca."
-      },
-      "options": {
-        "3": [
-          "Sviluppa controllando e4 e mantiene disponibili entrambe le strutture olandesi",
-          "Impegna il Nero nella Leningrado, perché …g6 e …Ag7 devono seguire",
-          "È soprattutto una mossa difensiva che protegge h7 prima che arrivi la donna bianca"
-        ]
-      },
       "notes": {
         "1": {
           "1": "f5 attacca e4 prima che il Bianco lo occupi.",
@@ -174,6 +33,15 @@
           "11": "d6 sostiene …e5 e controlla l’avanzata bianca e5.",
           "13": "La donna sostiene …e5 e può poi spostarsi verso il lato di re."
         },
+        "3": {
+          "1": "f5 attacca e4 prima che il Bianco lo occupi.",
+          "3": "g6 sceglie la Leningrado: l’alfiere presserà il centro da g7.",
+          "5": "L’alfiere diventa un pezzo centrale a lungo raggio.",
+          "7": "d6 mantiene compatto il centro durante lo sviluppo.",
+          "9": "Chiedi all’alfiere dove intende restare prima di ogni inchiodatura.",
+          "11": "Ora il cavallo esce senza essere inchiodato sulla donna.",
+          "13": "Arrocca e mantieni intatta la corazza Leningrado."
+        },
         "4": {
           "1": "f5 attacca e4 prima che il Bianco lo occupi.",
           "3": "g6 sceglie la Leningrado: l’alfiere presserà il centro da g7.",
@@ -185,28 +53,19 @@
         },
         "5": {
           "1": "f5 attacca e4 prima che il Bianco lo occupi.",
-          "3": "g6 sceglie la Leningrado: l’alfiere presserà il centro da g7.",
-          "5": "L’alfiere diventa un pezzo centrale a lungo raggio.",
-          "7": "d6 mantiene compatto il centro durante lo sviluppo.",
-          "9": "Chiedi all’alfiere dove intende restare prima di ogni inchiodatura.",
-          "11": "Ora il cavallo esce senza essere inchiodato sulla donna.",
-          "13": "Arrocca e mantieni intatta la corazza Leningrado."
-        },
-        "6": {
-          "1": "f5 attacca e4 prima che il Bianco lo occupi.",
           "3": "Nf6 sviluppa e rafforza il controllo di e4.",
           "5": "Il Bianco prepara e4 rapidamente: pianta …d5 nel centro.",
           "7": "e6 sostiene d5 e apre l’alfiere.",
           "9": "L’alfiere copre le case scure e prepara l’arrocco.",
           "11": "Arrocca, poi scegli fra …c5 e un piano Stonewall."
         },
-        "7": {
+        "6": {
           "1": "f5 attacca e4 prima che il Bianco lo occupi.",
           "3": "Prendi una volta il pedone offerto; rifiutare regala il centro.",
           "5": "Sviluppa e contrattacca invece di aggrapparti al pedone.",
           "7": "Restituisci il materiale per un centro solido prima che le linee bianche prendano fuoco."
         },
-        "8": {
+        "7": {
           "1": "f5 attacca e4 prima che il Bianco lo occupi.",
           "3": "Nf6 sviluppa e rafforza il controllo di e4.",
           "5": "g6 sceglie la Leningrado: l’alfiere presserà il centro da g7.",
@@ -217,63 +76,117 @@
       },
       "theirNotes": {
         "1": {
-          "0": "Il bianco occupa il centro e apre l'alfiere di donna, ma ti offre un bersaglio. Rispondi …f5 e combatti subito per e4.",
+          "0": "Il bianco occupa il centro e apre l'alfiere di donna, ma ti offre un bersaglio.",
           "2": "Il bianco prende spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …Nf6 e continui a sviluppare.",
           "4": "Il bianco prepara una fianchetto e pressione sulla grande diagonale, ma spende un tempo per la solidità. Rispondi …g6 e contendi la diagonale.",
-          "6": "Il bianco piazza l'alfiere sulla grande diagonale, ma non può ancora attaccare il tuo lato di re scomposto. Rispondi …Bg7 e completi la corazza.",
+          "6": "Il bianco piazza l'alfiere sulla grande diagonale, ma non può ancora attaccare il tuo lato di re scomposto.",
           "8": "Il bianco sviluppa e controlla e5, ma non impedisce il tuo schieramento Leningrado. Arruochi prima di aprire il centro.",
           "10": "Il bianco mette al sicuro il re e attende il tuo piano centrale, ma cede l'iniziativa. Rispondi …d6 e prepari …e5.",
-          "12": "Il bianco sviluppa e lotta per il controllo centrale, ma impegna il cavallo prima che la tensione si risolva. Rispondi …Qe8, preparando …e5."
+          "12": "Il bianco sviluppa e lotta per il controllo centrale, ma impegna il cavallo prima che la tensione si risolva."
         },
         "2": {
-          "0": "Il bianco occupa il centro e apre l'alfiere di donna, ma ti offre un bersaglio. Rispondi …f5 e combatti subito per e4.",
+          "0": "Il bianco occupa il centro e apre l'alfiere di donna, ma ti offre un bersaglio.",
           "2": "Il bianco prende spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …Nf6 e continui a sviluppare.",
           "4": "Il bianco prepara una fianchetto e pressione sulla grande diagonale, ma spende un tempo per la solidità. Rispondi …g6 e contendi la diagonale.",
-          "6": "Il bianco piazza l'alfiere sulla grande diagonale, ma non può ancora attaccare il tuo lato di re scomposto. Rispondi …Bg7 e completi la corazza.",
+          "6": "Il bianco piazza l'alfiere sulla grande diagonale, ma non può ancora attaccare il tuo lato di re scomposto.",
           "8": "Il bianco sviluppa e controlla e5, ma non impedisce il tuo schieramento Leningrado. Arruochi prima di aprire il centro.",
           "10": "Il bianco mette al sicuro il re e attende il tuo piano centrale, ma cede l'iniziativa. Rispondi …d6 e prepari …e5.",
-          "12": "Il bianco sviluppa e lotta per il controllo centrale, ma impegna il cavallo prima che la tensione si risolva. Rispondi …Qe8, preparando …e5."
+          "12": "Il bianco sviluppa e lotta per il controllo centrale, ma impegna il cavallo prima che la tensione si risolva."
         },
-        "4": {
-          "0": "Il bianco occupa il centro e apre l'alfiere di donna, ma ti offre un bersaglio. Rispondi …f5 e combatti subito per e4.",
+        "3": {
+          "0": "Il bianco occupa il centro e apre l'alfiere di donna, ma ti offre un bersaglio.",
           "2": "Il bianco evita le linee principali e prepara a infastidire il tuo cavallo, ma trascura lo sviluppo centrale. Rispondi …g6 con calma.",
           "4": "Il bianco consolida d4 e prepara lo sviluppo, ma costruisce in silenzio invece di punire f5. Rispondi …Bg7 e continui la corazza.",
           "6": "Il bianco sviluppa verso il tuo lato di re esposto, ma non ha minacce immediate. Rispondi …d6, sostenendo …e5.",
-          "8": "Il bianco sviluppa e guarda e5, ma ti lascia il tempo di porre una domanda all'alfiere. Rispondi …h6 e forzi una decisione.",
+          "8": "Il bianco sviluppa e guarda e5, ma ti lascia il tempo di porre una domanda all'alfiere.",
+          "10": "Il bianco indietreggia mantenendo la pressione sul lato di re, ma perde un tempo con lo stesso pezzo. Rispondi …Nf6 e controlli e4.",
+          "12": "Il bianco arrocca e completa uno schieramento tranquillo, ma non ha punito f5. Arrochi anche tu e confrontate l'attività."
+        },
+        "4": {
+          "0": "Il bianco occupa il centro e apre l'alfiere di donna, ma ti offre un bersaglio.",
+          "2": "Il bianco evita le linee principali e prepara a infastidire il tuo cavallo, ma trascura lo sviluppo centrale. Rispondi …g6 con calma.",
+          "4": "Il bianco consolida d4 e prepara lo sviluppo, ma costruisce in silenzio invece di punire f5. Rispondi …Bg7 e continui la corazza.",
+          "6": "Il bianco sviluppa verso il tuo lato di re esposto, ma non ha minacce immediate. Rispondi …d6, sostenendo …e5.",
+          "8": "Il bianco sviluppa e guarda e5, ma ti lascia il tempo di porre una domanda all'alfiere.",
           "10": "Il bianco indietreggia mantenendo la pressione sul lato di re, ma perde un tempo con lo stesso pezzo. Rispondi …Nf6 e controlli e4.",
           "12": "Il bianco arrocca e completa uno schieramento tranquillo, ma non ha punito f5. Arrochi anche tu e confrontate l'attività."
         },
         "5": {
-          "0": "Il bianco occupa il centro e apre l'alfiere di donna, ma ti offre un bersaglio. Rispondi …f5 e combatti subito per e4.",
-          "2": "Il bianco evita le linee principali e prepara a infastidire il tuo cavallo, ma trascura lo sviluppo centrale. Rispondi …g6 con calma.",
-          "4": "Il bianco consolida d4 e prepara lo sviluppo, ma costruisce in silenzio invece di punire f5. Rispondi …Bg7 e continui la corazza.",
-          "6": "Il bianco sviluppa verso il tuo lato di re esposto, ma non ha minacce immediate. Rispondi …d6, sostenendo …e5.",
-          "8": "Il bianco sviluppa e guarda e5, ma ti lascia il tempo di porre una domanda all'alfiere. Rispondi …h6 e forzi una decisione.",
-          "10": "Il bianco indietreggia mantenendo la pressione sul lato di re, ma perde un tempo con lo stesso pezzo. Rispondi …Nf6 e controlli e4.",
-          "12": "Il bianco arrocca e completa uno schieramento tranquillo, ma non ha punito f5. Arrochi anche tu e confrontate l'attività."
-        },
-        "6": {
-          "0": "Il bianco occupa il centro e apre l'alfiere di donna, ma ti offre un bersaglio. Rispondi …f5 e combatti subito per e4.",
-          "2": "Il bianco sviluppa e prepara e4, ma blocca il pedone c e rivela presto il piano. Rispondi …Nf6 e mantieni e4 sotto controllo.",
+          "0": "Il bianco occupa il centro e apre l'alfiere di donna, ma ti offre un bersaglio.",
+          "2": "Il bianco sviluppa e prepara e4, ma blocca il pedone c e rivela presto il piano.",
           "4": "Il bianco inchioda il cavallo e può raddoppiare i tuoi pedoni, ma espone l'alfiere. Rispondi …d5 e conquisti spazio al centro.",
           "6": "Il bianco sostiene d4 e prepara lo sviluppo, ma ti lascia tempo per consolidare. Rispondi …e6 e mantieni compatta la Stonewall.",
           "8": "Il bianco sviluppa e controlla e5, ma non può sfruttare facilmente le tue case scure indebolite. Rispondi …Be7 e prepari l'arrocco.",
           "10": "Il bianco punta h7 e sviluppa attivamente, ma manca ancora di pressione centrale. Arrocchi prima che appaia qualsiasi sacrificio."
         },
-        "7": {
-          "0": "Il bianco occupa il centro e apre l'alfiere di donna, ma ti offre un bersaglio. Rispondi …f5 e combatti subito per e4.",
+        "6": {
+          "0": "Il bianco occupa il centro e apre l'alfiere di donna, ma ti offre un bersaglio.",
           "2": "Il bianco gambetta un pedone per aprire linee contro il tuo re, ma il materiale può essere restituito. Rispondi …fxe4 senza avidità.",
           "4": "Il bianco sviluppa e pressiona il pedone e4, ma investe tempo nell'attacco. Rispondi …Nf6 e continui lo sviluppo.",
-          "6": "Il bianco cerca di far esplodere il centro e recuperare il pedone, ma indebolisce il re. Rispondi …d5 e restituisci materiale per la sicurezza."
+          "6": "Il bianco cerca di far esplodere il centro e recuperare il pedone, ma indebolisce il re."
         },
-        "8": {
-          "0": "Il bianco occupa il centro e apre l'alfiere di donna, ma ti offre un bersaglio. Rispondi …f5 e combatti subito per e4.",
+        "7": {
+          "0": "Il bianco occupa il centro e apre l'alfiere di donna, ma ti offre un bersaglio.",
           "2": "Il bianco sviluppa tranquillamente e controlla e5, ma non attacca direttamente f5. Rispondi …Nf6 e rinforzi e4.",
-          "4": "Il bianco sviluppa fuori dalla catena di pedoni e punta c7 ed e5, ma ritarda la tensione centrale. Rispondi …g6 e costruisci la struttura Leningrado.",
+          "4": "Il bianco sviluppa fuori dalla catena di pedoni e punta c7 ed e5, ma ritarda la tensione centrale.",
           "6": "Il bianco consolida d4 e prepara lo sviluppo, ma costruisce in silenzio invece di punire f5. Rispondi …Bg7 e continui la corazza.",
           "8": "Il bianco sviluppa verso l'ala di re, ma non crea ancora alcuna minaccia immediata. Rispondi …d6 e prepari …e5.",
           "10": "Il bianco arrocca e completa uno schieramento tranquillo, ma non ha punito f5. Arrochi anche tu e confrontate l'attività."
         }
+      }
+    },
+    "dutch-1": {
+      "title": "Olandese: la sfida a e4",
+      "intro": "L’olandese inizia la lotta per e4 alla prima mossa. Impara cosa compra f5, cosa indebolisce e la differenza tra le strutture Leningrado e Stonewall.",
+      "steps": [
+        "f5 è una mossa combattiva.",
+        "La Leningrado è un’indiana di re con f5 già giocato, alfiere g7, arrocco, d6.",
+        "Scegli la mossa di donna che prepara la rottura centrale.",
+        "Hai catturato una volta.",
+        "Occupa la casa attorno a cui è stata costruita tutta.",
+        "Ce4 usa l’avamposto prima che il Bianco lo cambi o lo mini."
+      ],
+      "why": {
+        "2": "De8 sostiene …e5 mantenendo la donna flessibile; a volte poi si sposta verso h5. Prepari la rottura con i pezzi prima di impegnare un altro pedone.",
+        "3": "Cf6 sviluppa e contrattacca invece di aggrapparsi al pedone in più. Contro i gambetti, restituisci materiale per sviluppo e centro prima che l’iniziativa bianca prenda fuoco.",
+        "4": "Ce4 usa l’avamposto prima che il Bianco lo cambi o lo mini. Collega anche donna e alfiere alle idee d’attacco."
+      }
+    },
+    "dutch-2": {
+      "title": "Piani dell’olandese",
+      "intro": "Entrambe le strutture olandesi sono sistemi d’attacco, ma l’attacco va costruito. Impara quando rompere con e5, come i pezzi Stonewall si spostano sul lato di re e cosa il bianco cerca di cambiare.",
+      "steps": [
+        "Nella Leningrado lo sviluppo viene prima della rottura.",
+        "Colpisci ora.",
+        "L’attacco Stonewall si costruisce prima con i pezzi: cavallo e4, cavallo d7, donna verso h6.",
+        "Porta la donna in attacco.",
+        "Sviluppa con pressione.",
+        "Cc6 sviluppa verso d4 ed e5 mantenendo viva la grande diagonale."
+      ],
+      "why": {
+        "1": "e5 è la ricompensa della Leningrado. Anche se il pedone viene cambiato, il nero guadagna influenza centrale, apre la lunga diagonale e libera i pezzi per il gioco attivo.",
+        "3": "Dh6 colpisce h2 e si collega all’alfiere in d6. Non è ancora matto, ma ogni nuovo attaccante costringerà il bianco su case passive.",
+        "4": "Cc6 sviluppa verso d4 ed e5 mantenendo viva la grande diagonale. Nella Leningrado l’attività conta più dell’estetica dei pedoni."
+      }
+    },
+    "dutch-3": {
+      "title": "Trappole e pericoli olandesi",
+      "intro": "Lo stesso pedone che controlla e4 espone il tuo re. Impara a sopravvivere ai gambetti, punire i centri incauti e usare la rottura pedonale dello Stonewall.",
+      "steps": [
+        "I sistemi anti-olandese attaccano la mossa f5 stessa: gambetto Staunton, idee Ag5, g4 e h4.",
+        "Non aggrapparti al bottino.",
+        "Rispondi accuratamente, poi resisti alla voglia di conservare il materiale.",
+        "Sfrutta il centro sovraccarico.",
+        "Spezza il muro difensivo.",
+        "Mostra perché f5 e Cf6 sorvegliavano e4.",
+        "Cavallo e pedone f attaccano e4 mentre un solo cavallo lo difende."
+      ],
+      "why": {
+        "1": "d5 restituisce materiale per un centro solido e sviluppo rapido. Le linee aperte del bianco perdono carburante, mentre il nero conserva il re più sano e la partita più facile.",
+        "2": "Prendere una volta va bene; voler conservare tutto no. Dopo h3, d5 pianta un centro e apre linee di sviluppo invece di difendere per sempre un pedone in più scoperto.",
+        "3": "Cxe4 è la punizione diretta. e4 è attaccata da cavallo e pedone f mentre un solo cavallo la difende, quindi il nero vince la battaglia centrale e mantiene gioco attivo.",
+        "4": "g4 usa il pedone h3 come gancio. Se il bianco cattura, fxg4 apre la colonna f e trascina via difensori, esattamente ciò che vuole l’attacco Stonewall.",
+        "5": "Cavallo e pedone f attaccano e4 mentre un solo cavallo lo difende. Il Nero cambia i cavalli e vince il pedone centrale."
       }
     }
   },

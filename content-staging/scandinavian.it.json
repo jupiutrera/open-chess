@@ -4,33 +4,15 @@
       "title": "Costruisci la Scandinava dalla prima mossa",
       "intro": "Non imparare a memoria una mossa di donna: comprendi il patto. Scambia il pedone centrale, accetta il tempo gratuito del Bianco, e rispondi con sviluppo rapido, donna sicura e resistenza tattica.",
       "steps": [
-        "Questo è il centro scandinavo standard: donna sicura in a5, cavallo in f6, c6 che controlla d5, alfiere fuori in f5 e …e6 che chiude la corazza. Il Bianco ha spazio, ma il Nero ha un piano di sviluppo pulito. Costruiscila tu.",
-        "Gioca la Scandinava principale …Da5 contro il centro naturale del Bianco: segui le frecce e le ragioni.",
-        "Ora a memoria. Stessa ritirata di donna, stesso ordine di sviluppo, niente frecce.",
-        "Il Bianco ha sviluppato Cc3 con tempo. Perché …Da5 è la ritirata da repertorio?",
-        "Perché l’impianto standard usa …c6 prima di …e6?",
-        "Il Bianco sceglie il tranquillo ordine 3.Cf3. Segui le frecce e usa la variante di sviluppo …Ag4.",
-        "La variante 3.Cf3 a memoria: inchioda, sviluppa, ritirati solo quando attaccato.",
-        "Il Bianco afferra d4 subito. A memoria: offri …e5, inchioda con …Ab4, poi finisci lo sviluppo.",
-        "Il Bianco accetta il gambetto …e5. A memoria: scambia le dame, sviluppa con minacce, attacca e5.",
-        "Hai costruito la stessa risposta in tre modi. Contro Cc3 la donna va in a5; contro Cf3 l’alfiere usa g4; contro un d4 precoce il gambetto …e5 contrattacca. La costante è uno sviluppo disciplinato, mai avidità di pedoni."
+        "Questo è il centro scandinavo standard, donna sicura in a5, cavallo in f6.",
+        "Gioca la Scandinava principale …Da5 contro il centro naturale del.",
+        "Ora a memoria. Stessa ritirata di donna, stesso ordine di.",
+        "Il Bianco sceglie il tranquillo ordine 3.Cf3.",
+        "La variante 3.Cf3 a memoria, inchioda, sviluppa.",
+        "Il Bianco afferra d4 subito.",
+        "Il Bianco accetta il gambetto …e5.",
+        "Hai costruito la stessa risposta in tre modi."
       ],
-      "why": {
-        "3": "…Da5 è sicurezza attiva. La donna non è più al centro, non blocca gli alfieri, e può poi usare c7 o b6. Il Bianco ha vinto il tempo con Cc3, ma non può continuare a colpire gratis la donna.",
-        "4": "…c6 è una mossa di ritegno. Rinforza il centro e dà alla donna un futuro, ma non afferra nulla. L’alfiere viene ancora in f5 o g4 prima che …e6 lo chiuda dentro."
-      },
-      "options": {
-        "3": [
-          "Lascia il centro senza bloccare lo sviluppo, e la donna è difficile da attaccare di nuovo",
-          "Attacca subito il pedone a2, forzando il Bianco a difendere l’ala di donna",
-          "Prepara a nascondere la donna per sempre dietro il pedone c6"
-        ],
-        "4": [
-          "Prepara …Dxb2 mantenendo la donna difesa",
-          "Controlla d5 e apre c7 come ritirata della donna, mantenendo libero l’alfiere di c8",
-          "Impedisce Ab5 e rende automatico l’arrocco lungo"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Sfida e4 subito. Offri uno scambio centrale, non una caccia ai pedoni: il punto è uno sviluppo rapido e aperto.",
@@ -50,25 +32,25 @@
           "11": "Porta l’alfiere fuori dalla catena di pedoni prima di giocare …e6. Pezzi attivi sono il patto che hai scelto alla prima mossa.",
           "13": "Ora chiudi la struttura con …e6. Il re è più vicino all’arrocco e il tuo centro è compatto."
         },
+        "3": {
+          "1": "Sfida e4 subito. Accetti lo scambio centrale perché dà ai tuoi pezzi linee aperte.",
+          "3": "Ricattura con la donna. L’esposizione è temporanea se ogni mossa successiva sviluppa o crea pressione.",
+          "5": "Inchioda subito il cavallo.",
+          "7": "Sviluppa verso d4. Il cavallo preme il centro e mantiene la donna collegata alla lotta.",
+          "9": "Attacca e4 finendo lo sviluppo di re. Non stai ancora spendendo mosse a proteggere pedoni.",
+          "11": "Quando Cc3 finalmente attacca la donna, usa la stessa ritirata. a5 è attiva, abbastanza centralizzata, e difficile da colpire di nuovo.",
+          "13": "Solidifica con …e6 solo dopo che entrambi gli alfieri hanno spazio. Prima lo sviluppo, poi la struttura."
+        },
+        "4": {
+          "1": "Sfida e4 subito. Accetti lo scambio centrale perché dà ai tuoi pezzi linee aperte.",
+          "3": "Ricattura con la donna. L’esposizione è temporanea se ogni mossa successiva sviluppa o crea pressione.",
+          "5": "Inchioda subito il cavallo.",
+          "7": "Sviluppa verso d4. Il cavallo preme il centro e mantiene la donna collegata alla lotta.",
+          "9": "Attacca e4 finendo lo sviluppo di re. Non stai ancora spendendo mosse a proteggere pedoni.",
+          "11": "Quando Cc3 finalmente attacca la donna, usa la stessa ritirata. a5 è attiva, abbastanza centralizzata, e difficile da colpire di nuovo.",
+          "13": "Solidifica con …e6 solo dopo che entrambi gli alfieri hanno spazio. Prima lo sviluppo, poi la struttura."
+        },
         "5": {
-          "1": "Sfida e4 subito. Accetti lo scambio centrale perché dà ai tuoi pezzi linee aperte.",
-          "3": "Ricattura con la donna. L’esposizione è temporanea se ogni mossa successiva sviluppa o crea pressione.",
-          "5": "Inchioda subito il cavallo. Poiché il Bianco ha scelto Cf3 invece di Cc3, il tuo alfiere può diventare un’arma prima di essere chiuso dentro.",
-          "7": "Sviluppa verso d4. Il cavallo preme il centro e mantiene la donna collegata alla lotta.",
-          "9": "Attacca e4 finendo lo sviluppo di re. Non stai ancora spendendo mosse a proteggere pedoni.",
-          "11": "Quando Cc3 finalmente attacca la donna, usa la stessa ritirata. a5 è attiva, abbastanza centralizzata, e difficile da colpire di nuovo.",
-          "13": "Solidifica con …e6 solo dopo che entrambi gli alfieri hanno spazio. Prima lo sviluppo, poi la struttura."
-        },
-        "6": {
-          "1": "Sfida e4 subito. Accetti lo scambio centrale perché dà ai tuoi pezzi linee aperte.",
-          "3": "Ricattura con la donna. L’esposizione è temporanea se ogni mossa successiva sviluppa o crea pressione.",
-          "5": "Inchioda subito il cavallo. Poiché il Bianco ha scelto Cf3 invece di Cc3, il tuo alfiere può diventare un’arma prima di essere chiuso dentro.",
-          "7": "Sviluppa verso d4. Il cavallo preme il centro e mantiene la donna collegata alla lotta.",
-          "9": "Attacca e4 finendo lo sviluppo di re. Non stai ancora spendendo mosse a proteggere pedoni.",
-          "11": "Quando Cc3 finalmente attacca la donna, usa la stessa ritirata. a5 è attiva, abbastanza centralizzata, e difficile da colpire di nuovo.",
-          "13": "Solidifica con …e6 solo dopo che entrambi gli alfieri hanno spazio. Prima lo sviluppo, poi la struttura."
-        },
-        "7": {
           "1": "Sfida e4 subito. La Scandinava non aspetta che il Bianco scelga l’intera forma della partita.",
           "3": "Ricattura al centro. La tua donna è un bersaglio, ma anche un pezzo già in partita.",
           "5": "Replica con …e5 invece di ritirarti passivamente. Questo è il gambetto da repertorio: attività prima del materiale.",
@@ -78,7 +60,7 @@
           "13": "Scegli la rotta tranquilla del cavallo. …Cge7 sviluppa senza bloccare l’alfiere e avvicina l’arrocco.",
           "15": "Arrocca prima di rilasciare il centro. Il tuo gambetto è diventato una posizione compatta e pienamente sviluppata."
         },
-        "8": {
+        "6": {
           "1": "Sfida e4 subito. Il centro è il tuo primo campo di battaglia.",
           "3": "Ricattura con la donna. Sei pronto a scambiarla se il Bianco accetta il pedone del gambetto.",
           "5": "Offri il pedone e. Il Bianco può prenderlo, ma poi la posizione si apre prima che il re bianco sia sicuro.",
@@ -108,25 +90,25 @@
           "10": "Il Bianco punta l’alfiere su f7 e mantiene opzioni su entrambe le ali. Il tuo alfiere deve partire prima di …e6.",
           "12": "Il Bianco collega i pezzi pesanti e prepara gioco centrale o di donna. Il tuo impianto è compatto, non passivo."
         },
+        "3": {
+          "0": "Il Bianco prende il centro e aspetta la tua sfida scandinava.",
+          "2": "Il Bianco accetta lo scambio, sperando che la ricattura di donna ti costi tempo.",
+          "4": "Il Bianco si sviluppa senza attaccare la donna. È più tranquillo di Cc3, ma ti dà l’inchiodatura in g4.",
+          "6": "Il Bianco si schioda e prepara l’arrocco. I tuoi pezzi attivi devono continuare a fare domande.",
+          "8": "Il Bianco rivendica il centro una mossa dopo il solito. Rispondi con sviluppo invece che con panico.",
+          "10": "Il Bianco vince finalmente il tempo sulla donna. Ora il vantaggio di sviluppo gratuito è reale e va incontrato con esattezza.",
+          "12": "Il Bianco mette al sicuro il re e collega le torri. La tua risposta è sviluppo compatto, non avidità."
+        },
+        "4": {
+          "0": "Il Bianco prende il centro e aspetta la tua sfida scandinava.",
+          "2": "Il Bianco accetta lo scambio, sperando che la ricattura di donna ti costi tempo.",
+          "4": "Il Bianco si sviluppa senza attaccare la donna. È più tranquillo di Cc3, ma ti dà l’inchiodatura in g4.",
+          "6": "Il Bianco si schioda e prepara l’arrocco. I tuoi pezzi attivi devono continuare a fare domande.",
+          "8": "Il Bianco rivendica il centro una mossa dopo il solito. Rispondi con sviluppo invece che con panico.",
+          "10": "Il Bianco vince finalmente il tempo sulla donna. Ora il vantaggio di sviluppo gratuito è reale e va incontrato con esattezza.",
+          "12": "Il Bianco mette al sicuro il re e collega le torri. La tua risposta è sviluppo compatto, non avidità."
+        },
         "5": {
-          "0": "Il Bianco prende il centro e aspetta la tua sfida scandinava.",
-          "2": "Il Bianco accetta lo scambio, sperando che la ricattura di donna ti costi tempo.",
-          "4": "Il Bianco si sviluppa senza attaccare la donna. È più tranquillo di Cc3, ma ti dà l’inchiodatura in g4.",
-          "6": "Il Bianco si schioda e prepara l’arrocco. I tuoi pezzi attivi devono continuare a fare domande.",
-          "8": "Il Bianco rivendica il centro una mossa dopo il solito. Rispondi con sviluppo invece che con panico.",
-          "10": "Il Bianco vince finalmente il tempo sulla donna. Ora il vantaggio di sviluppo gratuito è reale e va incontrato con esattezza.",
-          "12": "Il Bianco mette al sicuro il re e collega le torri. La tua risposta è sviluppo compatto, non avidità."
-        },
-        "6": {
-          "0": "Il Bianco prende il centro e aspetta la tua sfida scandinava.",
-          "2": "Il Bianco accetta lo scambio, sperando che la ricattura di donna ti costi tempo.",
-          "4": "Il Bianco si sviluppa senza attaccare la donna. È più tranquillo di Cc3, ma ti dà l’inchiodatura in g4.",
-          "6": "Il Bianco si schioda e prepara l’arrocco. I tuoi pezzi attivi devono continuare a fare domande.",
-          "8": "Il Bianco rivendica il centro una mossa dopo il solito. Rispondi con sviluppo invece che con panico.",
-          "10": "Il Bianco vince finalmente il tempo sulla donna. Ora il vantaggio di sviluppo gratuito è reale e va incontrato con esattezza.",
-          "12": "Il Bianco mette al sicuro il re e collega le torri. La tua risposta è sviluppo compatto, non avidità."
-        },
-        "7": {
           "0": "Il Bianco prende il centro. La tua risposta deve essere immediata.",
           "2": "Il Bianco scambia in d5 e si aspetta che la donna diventi un bersaglio.",
           "4": "Il Bianco conquista spazio centrale prima di sviluppare il cavallo di donna. La risposta di gambetto è …e5.",
@@ -136,7 +118,7 @@
           "12": "Il Bianco prepara il corto arrocco. Entrambe le parti corrono a finire lo sviluppo prima che il centro si apra.",
           "14": "Il Bianco arrocca e mantiene la tensione centrale. Il tuo re deve unirsi subito alla corsa per la sicurezza."
         },
-        "8": {
+        "6": {
           "0": "Il Bianco prende il centro e aspetta la tua sfida.",
           "2": "Il Bianco accetta lo scambio centrale e si aspetta che la donna diventi un bersaglio.",
           "4": "Il Bianco afferra d4 prima di preparare lo sviluppo. La risposta di gambetto deve essere immediata.",
@@ -152,68 +134,32 @@
       "title": "Trasforma lo scambio di pedoni in attività dei pezzi",
       "intro": "Il Bianco di solito ottiene la prima mossa di sviluppo gratuita. La tua risposta non è difendere tutto: sono pezzi attivi, una donna sicura, il controgambetto …e5 quando viene offerto, e a volte il centro vichingo diretto.",
       "steps": [
-        "Il centro solido è una piattaforma di lancio, non un nascondiglio. Finisci con …Ae7, …O-O e …Cbd7, poi scegli …c5 o uno scambio di alfieri in f3. La donna in a5 si unisce alla pressione invece di afferrare pedoni.",
-        "Il centro vichingo è l’alternativa aggressiva: …Cc6, …Ag4 e spesso …O-O-O. Invece della corazza c6, il Nero usa pressione diretta di pezzi contro d4 e il cavallo inchiodato.",
-        "Il Bianco ha scelto 5.Ac4. Perché …Cc6 e …Ag4 sono giocabili invece del automatico …c6?",
-        "La donna può anche diventare attiva con …Db6. È pressione con uno scopo: guarda d4 e b2 mentre alfiere e cavallo sono già sviluppati. Il pedone stesso non è il piano.",
-        "Il Bianco ha attaccato la tua donna con Cc3. Usa l’inchiodatura che rende vano l’attacco, poi ritirati solo quando sei costretto.",
-        "Il Bianco ha accettato il gambetto …e5. Scambia le dame alle tue condizioni, poi attacca il pedone extra mentre ti sviluppi.",
-        "Questo è il patto del gambetto dopo lo scambio di dame: il Bianco ha un pedone extra in e5, ma il re è bloccato al centro e i cavalli neri attaccano già il pedone. Lo sviluppo è la compensazione.",
-        "Il pedone c2 è visibile dietro il centro del Bianco. Qual è la corretta priorità scandinava?"
+        "Il centro solido è una piattaforma di lancio, non un nascondiglio.",
+        "Usa l’inchiodatura che rende vano l’attacco.",
+        "Scambia le dame alle tue condizioni.",
+        "Questo è il patto del gambetto dopo lo scambio di dame."
       ],
       "why": {
-        "2": "La corazza c6 è solida, ma non è obbligatoria. L’idea vichinga usa la donna sicura come piattaforma per un rapido gioco di pezzi: cavallo in c6, alfiere in g4, spesso arrocco lungo. È attiva, non avida.",
-        "4": "…Ab4! inchioda il cavallo al re, quindi Cxd5 è illegale. Solo dopo che Ad2 rompe l’inchiodatura la donna passa in a5. Così la Scandinava risponde ai tempi gratuiti: con tattiche, non panico.",
-        "5": "…Dxd1+! forza il re a ricatturare e rinunciare ai diritti di arrocco. …Cc6 poi attacca e5 sviluppandosi. Il pedone era il prezzo per linee aperte e coordinamento.",
-        "7": "La Scandinava accetta uno scambio materiale all’inizio, poi gioca per la salute dei pezzi. …Axc2 sembra gratis, ma spende un pezzo in sviluppo per un pedone mentre il Bianco rompe con d5. Arrocca e finisci prima lo sviluppo."
-      },
-      "options": {
-        "2": [
-          "Perché la donna è già sicura, quindi il Nero può spendere la mossa in pressione immediata di pezzi",
-          "Perché c6 è illegale una volta che l’alfiere raggiunge c4",
-          "Perché il Nero deve vincere il pedone b2 prima che il Bianco possa arroccare"
-        ],
-        "7": [
-          "Prendilo subito, perché l’alfiere non può essere attaccato lì",
-          "Finisci prima lo sviluppo; il pedone è una trappola e il centro conta di più",
-          "Ritira la donna in d8 affinché l’alfiere possa tenere il pedone"
-        ]
+        "1": "…Ab4! blocca il cavallo al re, quindi Cxd5 è illegale. Solo dopo Ad2 che rompe il blocco la donna prende d4.",
+        "2": "…Dxd1+! forza il re a ricatturare e rinunciare ai diritti di arrocco. …Cc6 poi attacca e5 sviluppandosi. Il pedone era il prezzo per linee aperte e coordinamento."
       }
     },
     "scandinavian-traps": {
       "title": "Trappole scandinave e tattiche anti-avidità",
       "intro": "La Scandinava non è un’apertura che arraffa pedoni. Impara l’inchiodatura di donna da evitare, il pedone b2 avvelenato da non mangiare, e la punizione centrale che attende un’afferrata avventata dell’alfiere.",
       "steps": [
-        "…Dc6 sembra una naturale ritirata centrale, ma piazza la donna esattamente sulla diagonale b5–e8. L’alfiere in g4 non la salva: il Bianco può semplicemente ricatturare in f3 e mantenere l’inchiodatura.",
-        "Il Nero ha scelto …Dc6 invece della disciplinata …Da5. Gioca la mossa di inchiodatura di cui il Bianco sogna.",
-        "Qual è la nascosta ragione posizionale per cui …Da5 è più sicura di …Dc6?",
-        "La a3 del Bianco non è solo una mossa difensiva: è un’esca. Se la donna lascia b6 per b2, Ca4 la attacca mentre il pedone a, la torre, l’alfiere e la donna coprono le case di fuga.",
-        "Il Nero ha mangiato il pedone avvelenato b2. Intrappola la donna con il salto del cavallo.",
-        "Nella linea attiva …Ag4, la donna nera può ancora afferrare b2. Perché è sbagliato qui?",
-        "Il Nero ha afferrato b2 nella linea …Ag4. Fai scattare esattamente la rete di caccia alla donna.",
-        "Confronta questa donna con la donna in a5 nella linea principale. Attività significa pressione con case di ritirata e sviluppo dietro di essa. Una donna sola in a3 non è attività: è un bersaglio.",
-        "Lo stesso regola anti-avidità vale per l’alfiere. …Axc2 vince un pedone ma muove di nuovo un pezzo già sviluppato mentre il Bianco possiede ancora il centro. La punizione è immediata.",
-        "Il Nero ha afferrato c2 con l’alfiere. Punisci l’avidità attraverso il centro prima che i pezzi si riassestino."
+        "…Dc6 sembra una naturale ritirata centrale, ma piazza la donna esattamente sulla diagonale b5–e8.",
+        "Gioca la mossa di inchiodatura di cui il Bianco sogna.",
+        "Intrappola la donna con il salto del cavallo.",
+        "Fai scattare esattamente la rete di caccia alla donna.",
+        "Punisci l’avidità attraverso il centro prima che i pezzi si.",
+        "d5! apre il centro mentre l’alfiere è fuori servizio."
       ],
       "why": {
-        "1": "Ab5! inchioda la donna al re. …Axf3 fallisce contro Dxf3, e …Dxb5 fallisce contro Cxb5. Ecco perché la donna da repertorio va al bordo in a5, non su una linea di inchiodatura centrale.",
-        "2": "La sicurezza è geometrica. In c6 la donna siede davanti al re sulla lunga diagonale; in a5 è attiva ma fuori dalle linee di inchiodatura centrali. Ecco perché il bordo non è passività.",
-        "4": "Ca4! attacca la donna. Ogni apparente uscita è coperta: a3 e a2 dalla torre, b1 dalla torre, c1 e c2 dalla donna bianca, b3 e b5 dall’alfiere, b4 dal pedone a, d4 dal cavallo. L’avidità perde la donna.",
-        "5": "La caccia alla donna è una rete, non una sola cattura. Ab3 blocca la ritirata sulla colonna b; se la donna passa in a3, Cb5 la attacca e c7 insieme. Pressione attiva non significa mangiare ogni pedone.",
-        "6": "Ab3! blocca la colonna b. Quando la donna passa in a3, Cb5 la attacca e punta c7. Anche se fugge ritirandosi, il Bianco ha trasformato un pedone avido in tempi, bersagli e un’enorme iniziativa.",
-        "9": "d5! apre il centro mentre l’alfiere è fuori servizio. Dopo …cxd5, Cxd5 ricaccia la donna a casa perché sta arrivando Cc7+, e Tc1 trasforma il pedone “vinto” in un bersaglio. Sviluppo e rotture centrali battono l’avidità."
-      },
-      "options": {
-        "2": [
-          "a5 tiene la donna fuori dalla diagonale b5–e8 e lontana dal traffico centrale",
-          "a5 attacca il pedone a2, così il Bianco non ha mai tempo per Ab5",
-          "a5 permette alla donna di catturare in b2 senza bisogno di sviluppo"
-        ],
-        "5": [
-          "Ab3 taglia la strada del ritorno alla donna, e Cb5 poi la attacca guardando anche c7",
-          "Il pedone b2 è protetto direttamente dalla donna bianca",
-          "Il Nero è già matto dopo Dxb2"
-        ]
+        "1": "Ab5! inchioda la donna al re. …Axf3 fallisce contro Dxf3, e …Dxb5 fallisce contro Cxb5.",
+        "2": "Ca4! attacca la donna.",
+        "3": "…Cxg6! scaccia la torre e tiene la rete chiusa. Dopo …hxg6, Cb5 copre a3 e mira c7 — la donna in b2 non ha ritorno.",
+        "4": "d5! apre il centro mentre l'alfiere è fuori servizio. Dopo …cxd5, Cxd5 scaccia la donna perché Cc7+ minaccia, e …Cxf6+ mantiene la pressione."
       }
     }
   },

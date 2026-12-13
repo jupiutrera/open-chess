@@ -4,29 +4,11 @@
       "title": "Najpierw przestrzeń przeciw Alechinowi",
       "intro": "Alechin sprzedaje ci przynętę w kształcie piona. Twoją odpowiedzią jest 2.e5, 3.d4 i 4.Nf3: weź przestrzeń, trzymaj napięcie i nigdy nie wymieniaj się w stronę wyzwalających wymian, których chcą czarne.",
       "steps": [
-        "Oto twoje ściskanie: wielkie centrum, skoczek przepędzony i tematyczny odwrót 8.Nf3!. Zachowałeś każdy pion, odrzuciłeś wyzwalające wymiany, a dodatkowe tempo czarnych nic nie kupiło. Zbuduj je teraz sam.",
-        "Zagraj główną linię: 2.e5, 3.d4, 4.Nf3, potem 5.Nxe5. Podążaj za strzałkami i czytaj, dlaczego każdy ruch się gra.",
-        "Teraz z pamięci. To samo ściskanie, bez strzałek — skończ na 8.Nf3 i zacisku c4.",
-        "Czarne właśnie zagrały …Nd7, atakując twojego skoczka na e5. Dlaczego 8.Nf3! jest ruchem tematycznym?",
-        "Po …dxe5 dlaczego odzyskujesz przez 5.Nxe5 zamiast 5.dxe5?",
-        "Twój przepis przeciw każdej gałęzi Alechina: 2.e5, 3.d4, 4.Nf3, na …dxe5 odpowiadasz Nxe5, robisz roszadę i cofając Nf3 zamiast wymieniać. Skoczek, który „stracił” e5, często wygrywa partię z f3."
+        "Oto twoje ściskanie: wielkie centrum, skoczek przepędzony i tematyczny odwrót 8.Nf3!.",
+        "Zagraj główną linię: 2.e5, 3.d4, 4.Nf3, potem 5.Nxe5.",
+        "Teraz z pamięci. To samo ściskanie, bez strzałek — skończ.",
+        "Twój przepis przeciw każdej gałęzi Alechina, 2.e5, 3.d4, 4.Nf3, na …dxe5 odpowiadasz Nxe5."
       ],
-      "why": {
-        "3": "8.Nf3! po prostu się cofa. Odrzucasz wymiany, które wyzwoliłyby ścieśnione figury czarnych, trzymasz klin przestrzeni e5/d4 i podążasz z c4 oraz Nc3. Skoczek na e5 był silny, bo tam zostawał — cofnij go, a ściskanie zostaje.",
-        "4": "5.Nxe5 trzyma skoczka na silnym polu e5 i zostawia twój pion d4 naciskający centrum. 5.dxe5 rozluźnia to napięcie i pozwala czarnym swobodnie się rozwijać przez …Nd7 i …c5. Trzymaj napięcie pionów — najpierw przestrzeń, nigdy wymiany."
-      },
-      "options": {
-        "3": [
-          "Wymienia silnego skoczka z e5 na d7, otwierając centrum dla twoich gońców",
-          "Trzyma ściskanie nienaruszone: żadnej wyzwalającej wymiany, a c4/Nc3 podążają z twoją przewagą przestrzeni",
-          "Wygrywa skoczka na d7 w następnym ruchu za darmo, bo czarne nie mogą go obronić po …e6"
-        ],
-        "4": [
-          "Nxe5 trzyma skoczka aktywnie na e5 i zachowuje napięcie d4 przeciw czarnemu centrum",
-          "Wygrywa piona na e5 na dobre, bo czarnym nie zostaje nic użytecznego do odzyskania",
-          "Przygotowuje długą roszadę i atak matowy na długo przed tym, jak czarne zdążą bezpiecznie zrobić roszadę"
-        ]
-      },
       "notes": {
         "1": {
           "0": "e4 zajmuje centrum i zaprasza cię do przynęty Alechina.",
@@ -84,171 +66,30 @@
       "title": "Gałęzie Alechina: Kengis, Nd7, Bg4 i Emms",
       "intro": "Czarne próbują czterech ucieczek z twojego ściskania: …g6 przeciw centrum, …Nd7 prowokujące wymiany, …Bg4 przypinające oraz system Emms z …c6. Twoja odpowiedź jest zawsze ta sama — przestrzeń, żadnych wymian i właściwy centralny przełom.",
       "steps": [
-        "Cztery gałęzie, jedna metoda. Przeciw …g6 grasz Bc4 i Bb3; przeciw …Nd7 po prostu cofasz się Nf3; przeciw …Bg4 przełamujesz Be2 i na …d5 odpowiadasz klinem c5! z następującym gxf3; przeciw Emms uderzasz c4 i Ng5. Naucz się pierwszego ruchu każdej odpowiedzi, a gałąź jest twoja.",
-        "Czarne idą w …g6 Kengisa. Podążaj za strzałkami: Bc4, roszada, Re1, potem Bb3 i zacisk c4.",
-        "Czarne prowokują przez 5…Nd7?!. Pragmatyczna odpowiedź Greeta to prosty odwrót 6.Nf3! — trzymaj ściskanie, potem c4, Nc3, Be2 i krótka roszada. Efektowne 6.Nxf7!? odłożono jako niepojętnie skomplikowane, z wymuszonym remisem do dyspozycji, jeśli chcesz: żadnych wymian, żadnego dramatu, tylko przewaga przestrzeni.",
-        "Czarne przypinają przez 4…Bg4. Z pamięci: Be2, roszada, c4, Be3 — i na …d5 odpowiedz 10.c5! oraz gxf3.",
-        "System Emms z 5…c6. Z pamięci: c4 od razu, potem 7.Ng5! uderzające w f7.",
-        "Czarne właśnie przypięły przez …Bg4. Dlaczego automatyczne h3 jest złą pierwszą reakcją?",
-        "Czarne właśnie przełamały przez …c5 w gałęzi …Nd7. Znajdź centralny klin, który trzyma ściskanie.",
-        "Zauważ wzór we wszystkich czterech gałęziach: nigdy nie spieszysz się do wyzwalającej wymiany oferowanej przez czarne. Bc4–Bb3, Nf3, c5/gxf3 i Ng5 to odmowy — a każda odmowa zostawia figury czarnych bierniejsze niż twoje."
+        "Cztery gałęzie, jedna metoda.",
+        "Znajdź centralny klin, który trzyma ściskanie.",
+        "Zauważ wzór we wszystkich czterech gałęziach."
       ],
       "why": {
-        "5": "Zrywanie przypięcia przez Be2 rozwija figurę. Automatyczne h3 zużywa twojego piona h za wcześnie: trzymaj go na h2, a potem będziesz mógł zagrać h3 — wsparte ideami Qh3 przeciw zrobionemu roszadę królowi — gdy kopnięcie gońca rzeczywiście coś zyska.",
-        "6": "d5! wklinowuje się w przełom i ustala centrum: twój pion siedzi na d5, czarny przełom …c5 jest zużyty, a twoje skoczki pójdą potem na d4/e4. Przyjąłeś napięcie na swoich warunkach — dokładnie to, czego gałąź …Nd7 próbuje uniknąć."
-      },
-      "options": {
-        "5": [
-          "Zagrane h3 od razu wygrywa gońca, bo goniec na g4 nie ma w pobliżu bezpiecznego pola odwrotu",
-          "Na razie trzymaj piona na h2: późniejsze h3, wsparte ideami Qh3, kopnie gońca, gdy to ma znaczenie",
-          "Zagrane h3 na zawsze zapobiega …Bxf3, więc przypięcie na twoim skoczku nigdy więcej nie może stać się wymianą"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "e4 zajmuje centrum i zaprasza cię do przynęty Alechina.",
-          "2": "e5 przepędza skoczka i zdobywa przestrzeń.",
-          "4": "d4 buduje wielkie centrum, przeciw któremu sprzedano skoczka.",
-          "6": "Nf3 rozwija się na aktywne pole i zostawia ci opcje na e5.",
-          "8": "Nxe5 odzyskuje pion skoczkiem — trzymaj napięcie, nie wymieniaj się w stronę wolności czarnych.",
-          "10": "Bc4 rozwija się na aktywne pole i patrzy na f7 — twoja przestrzeń zyskuje cel.",
-          "12": "O-O: król bezpieczny, centrum nienaruszone.",
-          "14": "Re1 wspiera e5 i przygotowuje centralny zacisk.",
-          "16": "Bb3 cofa się z odsłoniętego pola c4 i trzyma gońca centralnie.",
-          "18": "Nf3 odrzuca wyzwalające wymiany skoczków i utrzymuje przewagę przestrzeni.",
-          "20": "c4 zdobywa przestrzeń po stronie hetmańskiej i trzyma skoczka na d5 w bierności."
-        },
-        "3": {
-          "0": "e4 zajmuje centrum i zaprasza cię do przynęty Alechina.",
-          "2": "e5 przepędza skoczka i zdobywa przestrzeń.",
-          "4": "d4 buduje wielkie centrum, przeciw któremu sprzedano skoczka.",
-          "6": "Nf3 rozwija się na aktywne pole i zostawia ci opcje na e5.",
-          "8": "Be2 spokojnie zrywa przypięcie i łączy twoje figury.",
-          "10": "O-O zabezpiecza twojego króla przed czarnym przełomem w centrum.",
-          "12": "c4 zdobywa przestrzeń i atakuje skoczka na d5.",
-          "14": "Nc3 wspiera centrum i przygotowuje Be3.",
-          "16": "Be3 zajmuje długą przekątną i przygotowuje f4.",
-          "18": "c5! ignoruje piona na d5 i wklinowuje się w obóz czarnych — podążają …Bxf3 i gxf3.",
-          "20": "gxf3 to odzyskanie, które ustala strukturę czarnych: kolumna g otwiera się dla ciebie.",
-          "22": "f4 ustala czarnego piona i pieczętuje twoją przestrzeń po stronie królewskiej."
-        },
-        "4": {
-          "0": "e4 zajmuje centrum i zaprasza cię do przynęty Alechina.",
-          "2": "e5 przepędza skoczka i zdobywa przestrzeń.",
-          "4": "d4 buduje wielkie centrum, przeciw któremu sprzedano skoczka.",
-          "6": "Nf3 rozwija się na aktywne pole i zostawia ci opcje na e5.",
-          "8": "Be2 zrywa przypięcie, zanim nadejdzie czarny przełom.",
-          "10": "c4 od razu zdobywa przestrzeń — nie pozwól najpierw na idee …dxe5.",
-          "12": "Ng5 uderza w f7 i zmusza czarne do ogłoszenia przyszłości gońca.",
-          "14": "Qxe2 odzyskuje hetmanem i trzyma wszystkie twoje figury aktywne.",
-          "16": "Nf3 wraca z tempem i utrzymuje przewagę przestrzeni.",
-          "18": "dxe5 odzyskuje w stronę centrum i otwiera linie dla twoich gońców.",
-          "20": "O-O kończy rozwój z przewagą po stronie hetmańskiej.",
-          "22": "Nc3 wspiera centrum i przygotowuje potem Be3/f4.",
-          "24": "Bf4 stawia gońca na aktywnym polu w stronę czarnego króla."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "…Nf6 prowokuje e5 i oferuje twoje własne centrum jako przynętę.",
-          "3": "…Nd5 zajmuje pole przynęty i uderza w d4 oraz f4.",
-          "5": "…d6 wyzywa e5 i przygotowuje …dxe5.",
-          "7": "…dxe5 otwiera kolumnę d i uwalnia zasoby czarnych.",
-          "9": "…g6 przygotowuje fianchetto przeciw twojemu centrum.",
-          "11": "…c6 wspiera d5 i przygotowuje przestrzeń przez …b5.",
-          "13": "…Bg7 stawia gońca na długiej przekątnej.",
-          "15": "…O-O: czarne robią roszadę, zanim twoje centrum ruszy.",
-          "17": "…Nd7 atakuje e5 i patrzy na f6.",
-          "19": "…N7f6 przegrupowuje się w stronę strony królewskiej.",
-          "21": "…Nc7 cofa skoczka z d5 na bierne pole."
-        },
-        "3": {
-          "1": "…Nf6 prowokuje e5 i oferuje twoje własne centrum jako przynętę.",
-          "3": "…Nd5 zajmuje pole przynęty i uderza w d4 oraz f4.",
-          "5": "…d6 wyzywa e5 i przygotowuje …dxe5.",
-          "7": "…Bg4 przypina twojego skoczka i patrzy na centrum — Be2 na to odpowiada.",
-          "9": "…e6 wspiera d5 i przygotowuje …Be7.",
-          "11": "…Be7 rozwija się w stronę centrum.",
-          "13": "…Nb6 cofa skoczka i patrzy na c4.",
-          "15": "…O-O: czarne robią roszadę przed centralnym przełomem.",
-          "17": "…d5?! to popularny przełom — i tu znaczny błąd.",
-          "19": "…Bxf3 wymienia gońca przed twoim odzyskaniem pionem.",
-          "21": "…Nc8 cofa skoczka z b6 w bierność."
-        },
-        "4": {
-          "1": "…Nf6 prowokuje e5 i oferuje twoje własne centrum jako przynętę.",
-          "3": "…Nd5 zajmuje pole przynęty i uderza w d4 oraz f4.",
-          "5": "…d6 wyzywa e5 i przygotowuje …dxe5.",
-          "7": "…Bg4 przypina skoczka — Be2 to spokojna odpowiedź.",
-          "9": "…c6 wspiera …Nb6 i przełom na d5.",
-          "11": "…Nb6 cofa się i patrzy na twojego piona na c4.",
-          "13": "…Bxe2 przyjmuje wymianę wymuszoną przez twoje Ng5.",
-          "15": "…h6 goni skoczka z g5.",
-          "17": "…dxe5 na chwilę uwalnia czarne centrum.",
-          "19": "…e6 wspiera d5 i uwalnia gońca.",
-          "21": "…Qd7 przegrupowuje hetmana, by krył centrum.",
-          "23": "…Qc7 wspiera …e6 i przygotowuje grę po stronie hetmańskiej."
-        }
+        "1": "d5! wklinowuje się w przełom i ustala centrum: twój pion siedzi na d5, czarny przełom …c5 jest zużyty, a twoje skoczki pójdą potem na d4/e4."
       }
     },
     "beat-alekhine-traps": {
       "title": "Pułapki Alechina: klin d5 i uderzenie Nf7",
       "intro": "Ulubione przynęty gracza Alechina to wczesne …dxe5, skorupa …c6/…g6 i chciwe wzięcia pionów na c4. Każda przynęta ma zapisane obalenie — naucz się karzącego ruchu, a pułapka stanie się twoja.",
       "steps": [
-        "Czarne …dxe5?!, …c6 i …g6?! wyglądają na solidną skorupę — aż 11.d5!! zamienia twój pion w kulę wyburzeniową, a zachłanne wzięcie …cxd5? miażdży Nb5!. Król, który wszedł w …g6, spotyka klin czołowo.",
-        "Czarne właśnie złapały piona klina przez …cxd5?. Znajdź ruch, który miażdży to wzięcie.",
-        "Cała pułapka w jednym przebiegu: 5.a4! ustala skoczka, 6.Nc3!? rozwija się z tempem, a po …dxe5?! 7.Nxe5 twój skoczek zostaje centralnie. Potem 8.Bf4! i 9.Bd3 budują ostrzał, 10.Nf3! odrzuca wymiany, a 11.d5!! to klin, który Greet nazywa kulą wyburzeniową.",
+        "Czarne …dxe5?!, …c6 i …g6?! wyglądają na solidną skorupę — aż 11.d5!!",
+        "Znajdź ruch, który miażdży to wzięcie.",
         "Czarne właśnie złapały skoczka na f7 przez …Kxf7. Kontynuuj polowanie.",
-        "Po 10.c5! czarne właśnie wymieniły …Bxf3. Dlaczego gxf3 jest poprawnym odzyskaniem?",
         "Ukarać …d5?! w sposób gxf3: pion, nie goniec.",
-        "Odtwórz linię …Bg4 aż po pułapkę gxf3, kończąc na …Nc8 i f4. Z pamięci.",
-        "Czarne właśnie weszły do centrum przez …Nc4?!. Obal to i odzyskaj piona.",
-        "Trzy przynęty, trzy zapisane odpowiedzi: d5!! przeciw skorupie …c6/…g6, Nxf7 przeciw wczesnemu …dxe5, gxf3 przeciw …d5?! i Qa4 przeciw każdemu wzięciu …Nxc4. Alechin chce cię zachłannego — bądź dokładny zamiast tego."
+        "Obal to i odzyskaj piona.",
+        "Trzy przynęty, trzy zapisane odpowiedzi: d5!!"
       ],
       "why": {
-        "1": "Nb5! — skoczek atakuje a7 i grozi Nc7+ widłami na króla i wieżę, podczas gdy czarny pion na d5 i otwarta kolumna c zostawiają króla uwięzionego w centrum. Zachłanne odzyskanie …cxd5? rozpada się na miejscu.",
-        "3": "8.Nxf7! był tym uderzeniem — ta wersja z wczesnym przełomem (oba gońce jasnopolowe zniknęły) prowadzi siłą do wygranej pozycji. Po …Kxf7 Qh5+! napędza króla dalej w otwarte centrum bez schronienia w zasięgu wzroku.",
-        "4": "gxf3! to sens całej pułapki: odzyskanie pionem otwiera kolumnę g, twoi gońce zostają przy życiu, a skoczek z b6 musi cofnąć się na c8 w bierność. Bxf3 wygląda naturalnie i pozwala czarnym odetchnąć — nigdy nie odzyskuj tu gońcem.",
-        "5": "gxf3! otwiera kolumnę g i ustala strukturę czarnych: …Nc8 jest bierne, a f4 pieczętuje stronę królewską. Popularny przełom …d5?! stał się znaczącym błędem, bo czarne najpierw wymieniły złą figurę.",
-        "7": "Bxc4! dxc4 Qa4 po prostu wygrywa piona: twój goniec z e2 odzyskuje, pion z d5 odzyskuje z powrotem, a Qa4 atakuje piona na c4 wzdłuż czwartej linii bez gotowego obrońcy. Rajdy skoczka na c4 to przynęty — bierz, bierz i inkasuj."
-      },
-      "options": {
-        "4": [
-          "Bxf3 — naturalne odzyskanie gońcem, trzymające twoją strukturę pionów w pełni nienaruszoną i schludną",
-          "gxf3 — odzyskanie pionem, które otwiera twoją kolumnę g i trzyma obu twoich gońców przy życiu",
-          "h3 — całkowicie uniknij odzyskania, trzymaj napięcie i wygraj d5 w następnym ruchu"
-        ]
-      },
-      "notes": {
-        "6": {
-          "0": "e4 zajmuje centrum i zaprasza cię do przynęty Alechina.",
-          "2": "e5 przepędza skoczka i zdobywa przestrzeń.",
-          "4": "d4 buduje wielkie centrum, przeciw któremu sprzedano skoczka.",
-          "6": "Nf3 rozwija się na aktywne pole i zostawia ci opcje na e5.",
-          "8": "Be2 spokojnie zrywa przypięcie i łączy twoje figury.",
-          "10": "O-O zabezpiecza twojego króla przed czarnym przełomem w centrum.",
-          "12": "c4 zdobywa przestrzeń i atakuje skoczka na d5.",
-          "14": "Nc3 wspiera centrum i przygotowuje Be3.",
-          "16": "Be3 zajmuje długą przekątną i przygotowuje f4.",
-          "18": "c5! ignoruje piona na d5 i wklinowuje się w obóz czarnych — podążają …Bxf3 i gxf3.",
-          "20": "gxf3 to odzyskanie, które ustala strukturę czarnych: kolumna g otwiera się dla ciebie.",
-          "22": "f4 ustala czarnego piona i pieczętuje twoją przestrzeń po stronie królewskiej."
-        }
-      },
-      "theirNotes": {
-        "6": {
-          "1": "…Nf6 prowokuje e5 i oferuje twoje własne centrum jako przynętę.",
-          "3": "…Nd5 zajmuje pole przynęty i uderza w d4 oraz f4.",
-          "5": "…d6 wyzywa e5 i przygotowuje …dxe5.",
-          "7": "…Bg4 przypina twojego skoczka i patrzy na centrum — Be2 na to odpowiada.",
-          "9": "…e6 wspiera d5 i przygotowuje …Be7.",
-          "11": "…Be7 rozwija się w stronę centrum.",
-          "13": "…Nb6 cofa skoczka i patrzy na c4.",
-          "15": "…O-O: czarne robią roszadę przed centralnym przełomem.",
-          "17": "…d5?! to popularny przełom — i tu znaczny błąd.",
-          "19": "…Bxf3 wymienia gońca przed twoim odzyskaniem pionem.",
-          "21": "…Nc8 cofa skoczka z b6 w bierność."
-        }
+        "1": "Nb5! — skoczek atakuje a7 i grozi Nc7+ widłami na króla i wieżę, podczas gdy czarny pion na d5 i otwarta kolumna c zostawiają króla uwięzionego w centrum.",
+        "2": "8.Nxf7! był tym uderzeniem — ta wersja z wczesnym przełomem (oba gońce jasnopolowe zniknęły) prowadzi siłą do wygranej pozycji. Po …Kxf7 Qh5+!",
+        "3": "gxf3! otwiera kolumnę g i ustala strukturę czarnych: …Nc8 jest bierne, a f4 pieczętuje stronę królewską. Popularny przełom …d5?! stał się znaczącym błędem, bo czarne najpierw wymieniły złą figurę.",
+        "4": "Bxc4! dxc4 Qa4 po prostu wygrywa piona: twój goniec z e2 odzyskuje, pion z d5 odzyskuje z powrotem, a Qa4 atakuje piona na c4 wzdłuż czwartej linii bez gotowego obrońcy."
       }
     }
   },

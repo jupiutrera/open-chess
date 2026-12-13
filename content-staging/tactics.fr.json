@@ -2,290 +2,130 @@
   "lessons": {
     "tactics-scan": {
       "title": "Balayer échecs, prises et menaces",
-      "intro": "Les tactiques se trouvent, elles ne s’inventent pas. Utilise le même balayage à chaque coup : d’abord les échecs, ensuite les prises, puis les menaces. Les coups forcants rendent le calcul assez petit pour aller au bout.",
+      "intro": "D’abord les coups forcants : échecs, prises, menaces.",
       "steps": [
-        "Commence par les coups que ton adversaire ne peut pas ignorer. Les échecs passent d’abord parce que le roi doit répondre. Les prises viennent ensuite parce que le matériel change immédiatement. Cherche seulement après les attaques qui créent une menace.",
-        "Pourquoi examiner les échecs avant tout le reste ?",
-        "Les Noirs jouent. Utilise des échecs jusqu’au bout et ne laisse pas un coup tranquille aux Blancs.",
-        "Pas d’échec ni de prise gagnante ? Passe au troisième niveau : crée une menace. Attaque quelque chose de précieux et mal défendu. Ici, l’humble pion g2 peut attaquer la dame noire.",
-        "Quel coup utilise correctement le troisième niveau ?",
-        "Les Blancs jouent. Piège la dame avec l’attaquant le moins cher de l’échiquier.",
-        "Aux noirs de jouer. N'examinez que les échecs : chassez le roi, puis cherchez l'échec suivant.",
-        "Aux blancs de jouer. Mettez l'échec de la dame en premier dans l'examen et terminez la variante forcée.",
-        "Aux noirs de jouer. Même un échec de pion peut le lancer ; continuez l'examen jusqu'à ce que le filet se referme."
+        "Échecs, prises, menaces : balaye dans cet ordre.",
+        "Noirs : échec, échec, mat.",
+        "Blancs : piège la dame à bon marché.",
+        "Noirs : seuls les échecs font mat.",
+        "Mat dans le coin scellé : échecs, puis fin."
       ],
       "why": {
-        "1": "Un échec peut être mauvais, mais il n’est jamais calme. Ton adversaire doit y répondre ; tu peux donc calculer des réponses concrètes au lieu de deviner parmi des dizaines de coups normaux.",
-        "2": "Rg5+ envoie le roi en h1, puis Qxf3 est mat. Examiner les échecs ne sert pas à en donner un seul ; cela sert à vérifier si le prochain échec existe encore.",
-        "4": "g4 ! attaque la dame avec un pion. Elle n’a aucune bonne retraite ; prendre le fou en g5 permet seulement à ta dame de la reprendre. Les coups calmes sont utiles en général, mais ici ils ne gagnent rien.",
-        "5": "g4 attaque la dame et ferme sa fuite. Si elle prend le fou, ta dame la capture. Les échecs et les prises ne gagnaient pas tout de suite, donc l’attaque forcée a fait le travail.",
-        "6": "Rf1+ force le roi en g2, et Rg1 est mat car la boîte est déjà scellée. L'examen garde toute la variante forcée.",
-        "7": "Qd6+ ne laisse au roi qu'une seule direction, et Qe7 est mat car le cavalier et le fou contrôlent les sorties.",
-        "8": "h5+ attire le roi en h4, puis Ng6 est mat. Le premier coup fonctionne car chaque case de fuite est déjà contrôlée."
-      },
-      "options": {
-        "1": [
-          "Les échecs gagnent souvent du matériel, car le roi ne peut pas riposter",
-          "Ils forcent une réponse, donc l’arbre de calcul reste minuscule",
-          "Un échec ne peut jamais être une gaffe, c’est donc toujours l’essai le plus sûr"
-        ],
-        "4": [
-          "g4 — attaquer la dame",
-          "Rad1 — centraliser une tour",
-          "h3 — jouer un coup de pion calme"
-        ]
+        "1": "Rg5+ Kh1 Qxf3# : les échecs forcent chaque réponse ; balaye jusqu’au bout.",
+        "2": "g4 attaque la dame ; Qxg5 la prend si elle prend le fou. Les menaces gagnent quand les échecs échouent.",
+        "3": "Rf1+ Kg2 Rg1# : la boîte scellée ne laisse aucune sortie. Balaye les échecs jusqu’au bout."
       }
     },
     "tactics-double-attacks": {
       "title": "Attaques doubles au-delà des fourchettes",
-      "intro": "La fourchette n’est qu’une sorte d’attaque double. Dames, tours, fous et même pions peuvent créer deux problèmes à la fois, surtout quand les pièces ennemies sont en l’air.",
+      "intro": "Un coup, deux menaces : les pièces lâches ne se sauvent pas toutes.",
       "steps": [
-        "Une attaque double signifie qu’un coup crée deux menaces réelles. La fourchette de cavalier est célèbre, mais la dame est la grande pièce de géométrie : elle peut échec sur une ligne et frapper une pièce en l’air sur une autre.",
-        "Pourquoi les pièces en l’air sont-elles le premier endroit où chercher des attaques doubles ?",
-        "Les Noirs jouent. Utilise la dame pour attaquer en même temps le roi blanc et le fou en l’air.",
-        "Les tours donnent des fourchettes sur les lignes et les colonnes. La tour noire peut arriver en d3 et regarder latéralement les deux cavaliers blancs. Une pièce en attaque deux ; une seule peut être sauvée.",
-        "Qu’est-ce qui fait de Rd3 une vraie attaque double et pas seulement une centralisation ?",
-        "Les Noirs jouent. Mets la tour là où elle attaque les deux cavaliers, puis encaisse l’un d’eux.",
-        "Aux blancs de jouer. Utilisez le cavalier pour faire échec et attaquer une seconde cible.",
-        "Aux blancs de jouer. Centralisez le cavalier là où un échec crée une seconde menace.",
-        "Aux blancs de jouer. Utilisez la géométrie de la dame : échec sur une ligne et attaque d'une tour sur une autre."
+        "Un coup crée deux menaces ; les pièces lâches ne fuient pas toutes.",
+        "Noirs : échec et fou lâche attaqué.",
+        "Noirs : attaque les deux cavaliers lâches.",
+        "Blancs : échec, puis tour prise.",
+        "Le cavalier a gagné la tour : deux menaces, une réponse."
       ],
       "why": {
-        "1": "Une attaque double gagne parce qu’un défenseur ne peut pas couvrir deux problèmes indépendants. Les pièces non défendues rendent la seconde menace réelle au lieu d’être seulement visuelle.",
-        "2": "Qa5+ fait échec sur une diagonale tout en attaquant b5 sur la cinquième rangée. Les Blancs doivent répondre à l’échec, donc le fou est ramassé ensuite.",
-        "4": "La tactique est concrète : les deux cavaliers sont attaqués immédiatement. Les Blancs ne peuvent répondre qu’à une partie du problème, donc du matériel est gagné par force.",
-        "5": "Rd3 frappe b3 et e3 en même temps. Re1 sauve un cavalier, mais l’autre reste en l’air. Les attaques doubles sont de l’arithmétique : deux menaces, un coup, une réponse.",
-        "6": "Nd3+ fait échec au roi tout en visant b2. Une fois le roi déplacé, le cavalier ramasse la tour en prise.",
-        "7": "Nd6+ touche le roi et la dame en f5. Comme l'échec vient d'abord, la dame ne peut être sauvée.",
-        "8": "La dame continue les échecs jusqu'à ce que sa diagonale atteigne aussi la tour en prise. Deux menaces, un défenseur, une réponse de trop peu."
-      },
-      "options": {
-        "1": [
-          "Les pièces en l’air sont généralement les plus précieuses de l’échiquier",
-          "L’adversaire ne peut pas sauver deux cibles non défendues en un coup",
-          "Les pièces défendues ne peuvent jamais être gagnées, seules celles en l’air méritent un regard"
-        ],
-        "4": [
-          "Elle attaque deux pièces en l’air à la fois",
-          "Elle rapproche la tour des Blancs",
-          "Elle prépare une future poussée de pion"
-        ]
+        "1": "Qa5+ fait échec en attaquant b5. Les Blancs répondent à l’échec, Qxb5 prend le fou.",
+        "2": "Rd3 attaque b3 et e3 ensemble. Re1 sauve l’un ; l’autre cavalier tombe.",
+        "3": "Nd3+ fait échec en visant b2. Kg5 bouge, puis Nxb2 gagne la tour."
       }
     },
     "tactics-defenders": {
       "title": "Briser le défenseur surchargé",
-      "intro": "Beaucoup de tactiques se gagnent avant la prise finale. Trouve la pièce qui bloque ton idée, puis dévie-la, élimine-la ou donne-lui plus de tâches qu’elle ne peut en remplir.",
+      "intro": "Écarte d’abord le garde ; ensuite la cible tombe.",
       "steps": [
-        "La dame noire en c7 est protégée par le roi en d7. La prise directe échoue — sauf si le roi est d’abord entraîné ailleurs. Une déviation attaque le défenseur, pas la cible.",
-        "Pourquoi jouer Re7+ avant de prendre la dame ?",
-        "Les Blancs jouent. Dévie le roi, puis prends ce qu’il défendait.",
-        "Un gardien, deux tâches. Le fou blanc attaque c5 et la tour attaque e6. La dame noire couvre les deux. Après Bxc5 Qxc5, la dame a été entraînée loin de e6 — Rxe6 est la clé.",
-        "Pourquoi capturer le cavalier en d4 avant de toucher la tour en c2 ?",
-        "Les Blancs jouent. Élimine d’abord le défenseur, puis prends la tour qu’il protégeait.",
-        "Aux blancs de jouer. Éliminez le fou qui garde e4, puis ramassez le cavalier.",
-        "Aux blancs de jouer. Capturez le défenseur même si cela coûte la dame ; comptez ce qui devient en prise.",
-        "Aux blancs de jouer. Brisez la chaîne défensive et continuez à compter les pièces laissées en prise."
+        "Cible trop gardée ? Attire d’abord son défenseur.",
+        "Blancs : dévie le roi, prends la dame.",
+        "Blancs : retire le garde, prends la tour.",
+        "Blancs : retire le fou qui garde e4.",
+        "Bxe4 a gagné une pièce ; le garde a disparu."
       ],
       "why": {
-        "1": "La tour est un appât avec un objectif. Si le roi la capture, il ne défend plus c7 et la dame tombe. Voilà la déviation : éloigner le garde de sa mission.",
-        "2": "Re7+ force le roi à quitter c7. Après Kxe7, Qxc7+ gagne la dame noire parce que son garde du corps a changé de case.",
-        "4": "Le cavalier est le garde. Rxd4 l’élimine avec tempo ; quand les Noirs reprennent, c2 n’est plus protégé et la dame blanche ramasse la tour.",
-        "5": "Rxd4 élimine le cavalier qui couvrait c2. La dame noire reprend, mais alors Qxc2 gagne la tour. Compte les défenseurs avant de prendre.",
-        "6": "Nxc6 élimine le défenseur, pas simplement une pièce. Après bxc6, le cavalier en e4 n'a plus de protection.",
-        "7": "Qxd7 élimine la dame qui gardait e7. Après que le cavalier reprend la dame des Blancs, Bxe7 capture le fou désormais non défendu.",
-        "8": "Rxe6 élimine le maillon clé. Après la reprise, Qxd5 attaque des pièces qui ne se défendent plus mutuellement."
-      },
-      "options": {
-        "1": [
-          "Le roi est éloigné de la défense de la dame",
-          "La tour a besoin d’une case plus active sur la septième rangée",
-          "L’échec doit venir d’abord pour que le roi ne puisse pas fuir ensuite"
-        ],
-        "4": [
-          "Le cavalier défend c2, donc l’éliminer rend la tour prenable",
-          "Les cavaliers doivent toujours être capturés avant les tours",
-          "Cela gagne un tempo parce que le cavalier est plus avancé"
-        ]
+        "1": "Re7+ force Kxe7, loin de c7. Puis Qxc7+ gagne la dame : le défenseur a changé de case.",
+        "2": "Rxd4 supprime le cavalier qui gardait c2. Qxd4 reprend, puis Qxc2 gagne la tour.",
+        "3": "Nxc6 supprime le défenseur, pas seulement une pièce. Après bxc6, Bxe4 gagne le cavalier lâche."
       }
     },
     "tactics-decoys": {
       "title": "Leurres : invite le roi à entrer",
-      "intro": "Un leurre, ou tactique d’attraction, attire une pièce ennemie sur une case où ton idée suivante devient possible. L’appât est souvent un sacrifice.",
+      "intro": "Offre un appât qui attire le roi sur la case fatale.",
       "steps": [
-        "Le leurre pose une question empoisonnée : « Vas-tu me prendre ? » Les Noirs peuvent mettre une tour en f1, car si le roi blanc la prend, il entre sur la première rangée — exactement là où la seconde tour le veut.",
-        "Pourquoi offrir la tour en f1 ?",
-        "Les Noirs jouent. Sacrifie une tour pour attirer le roi dans le chemin de l’autre.",
-        "On peut aussi attirer les rois. La tour en h2 peut s’offrir en h7. Si le roi accepte, il marche sur la case exacte où la diagonale finale de la dame se referme sur lui.",
-        "Qu’est-ce qui fait de Rxh7+ un leurre plutôt qu’un sacrifice gratuit ?",
-        "Les Blancs jouent. Attire le roi noir sur h7, puis termine le schéma de mat.",
-        "Aux noirs de jouer. Offrez la dame pour que le roi entre dans la colonne de la tour.",
-        "Aux noirs de jouer. Sacrifiez une tour pour que le roi marche sur l'autoroute de l'autre tour.",
-        "Aux blancs de jouer. Laissez le roi capturer le cavalier, puis utilisez un pion pour l'attirer en avant."
+        "L’appât attire le roi sur ta case de mat.",
+        "Noirs : sacrifice, mat ensuite.",
+        "Blancs : attire le roi sur h7.",
+        "Noirs : offre la dame, mat.",
+        "Le roi a pris l’appât, la tour fait mat sur la rangée."
       ],
       "why": {
-        "1": "Le sacrifice change la case du roi. Une fois en f1, la géométrie de la dernière rangée est fatale et Rd1 est mat.",
-        "2": "Rxf1+ n’est pas un sacrifice gratuit. Après Kxf1, le roi est entré dans la ligne fatale, et Rd1 mate parce qu’il ne peut pas revenir.",
-        "4": "Le sacrifice a une carte : h7 est la case où le roi doit se trouver pour que Qh5 mate. Si prendre l’appât crée la cible, l’appât est un leurre.",
-        "5": "Rxh7+ attire le roi vers l’avant. Après Kxh7, Qh5 est mat parce que le roi a été décoyé hors de son abri.",
-        "6": "Prendre la dame place le roi en f1, exactement où Re1 est mat. L'appât fonctionne car la capture est forcée.",
-        "7": "Rxh2+ attire le roi en avant. Après Kxh2, la seconde tour utilise la même colonne pour mater.",
-        "8": "Le cavalier est un appât. Une fois le roi en g5, h4+ le chasse loin de son abri et le roi blanc gagne la course."
-      },
-      "options": {
-        "1": [
-          "Pour attirer le roi dans la ligne de l’autre tour",
-          "Pour échanger la tour blanche la plus active et simplifier",
-          "Pour forcer l’échange des dames et atteindre une finale gagnée"
-        ],
-        "4": [
-          "Le prendre met le roi sur la case dont Qh5 a besoin",
-          "Elle gagne le pion h et ouvre la colonne h pour la tour",
-          "La tour était attaquée de toute façon, elle se vend donc pour un pion"
-        ]
+        "1": "Rxf1+ Kxf1 Rd1# : prendre l’appât met le roi sur la ligne de la tour. D’abord leurre, ensuite mat.",
+        "2": "Rxh7+ Kxh7 Qh5# : l’appât place le roi où la dame fait mat. Prendre crée la cible.",
+        "3": "Qxf1+ Kxf1 Re1# : le roi avance sur la colonne de la tour pour prendre l’appât."
       }
     },
     "tactics-lines": {
       "title": "Interférence et dégagement",
-      "intro": "Les lignes gagnent des parties. L’interférence coupe la ligne d’un défenseur ; le dégagement libère une case ou une ligne pour ta propre pièce. Ce sont de petits coups aux conséquences violentes.",
+      "intro": "Coupe la ligne du défenseur, ou libère une case avec tempo.",
       "steps": [
-        "La dame noire défend la tour en a5 par la diagonale c7-b6-a5. Mets quelque chose en b6 et la ligne est coupée. C’est l’interférence : s’interposer entre le défenseur et sa cible.",
-        "Pourquoi les Noirs ne peuvent-ils pas simplement gagner le fou quand il arrive en b6 ?",
-        "Les Blancs jouent. Coupe la défense de la dame sur la tour, puis ramasse la tour.",
-        "Le dégagement est le jeu de lignes inverse : ta propre pièce s’écarte avec tempo. Le cavalier en h4 occupe la case que veut la dame blanche. Il saute en g6 avec échec et libère h4.",
-        "Pourquoi le dégagement est-il plus fort qu’une simple retraite du cavalier ?",
-        "Les Blancs jouent. Libère h4 par un coup forçant, puis utilise cette case pour mater.",
-        "Aux noirs de jouer. Entrez dans les lignes défensives encombrées et gardez l'attaque forcée.",
-        "Aux noirs de jouer. Placez le fou sur la case critique et laissez la tour utiliser la ligne dégagée.",
-        "Aux blancs de jouer. Libérez la dernière rangée avec échec, puis terminez le long d'elle."
+        "Interpose-toi entre défenseur et cible ; ou libère avec échec.",
+        "Blancs : coupe la ligne de défense de la dame.",
+        "Blancs : libère h4 avec échec.",
+        "Noirs : entre dans les lignes serrées.",
+        "La tour récoltée : coin serré, dame à l’intérieur."
       ],
       "why": {
-        "1": "L’interférence est soutenue. Qxb6 perdrait la dame après Rxb6 ; les Noirs doivent donc accepter que la tour en a5 ait perdu son défenseur.",
-        "2": "Bb6 bloque la diagonale et est protégé par la tour en b1. La dame doit reculer, donc Bxa5 gagne la tour qu’elle défendait.",
-        "4": "Le dégagement fonctionne quand le coup qui libère est forçant. Ng6+ ouvre la route de la dame vers h4 et en plus arrache le pion défenseur de h7.",
-        "5": "Ng6+ libère h4 avec échec et écarte le pion h. Ensuite Qh4 mate sur la case que le cavalier a gentiment dégagée.",
-        "6": "Qb2+ exploite le trafic autour du roi blanc. Après le pas forcé, Qxa1+ récolte la tour que la défense ne pouvait garder connectée.",
-        "7": "Bb7 dégage la colonne a et crée un piège. La dame blanche ne peut tout défendre, donc l'invasion de la tour gagne du matériel.",
-        "8": "Le sacrifice de cavalier ouvre la route et force le blocus de la tour. Rd8+ et Rxf8 mat car chaque interposition est temporaire."
-      },
-      "options": {
-        "1": [
-          "La tour blanche de la colonne b le protège, donc le prendre coûte trop cher",
-          "Prendre en b6 ouvrirait la dernière rangée noire à un mat de tour blanche",
-          "Le cavalier blanc en f3 couvre aussi b6, donc le fou n’est jamais en l’air"
-        ],
-        "4": [
-          "La pièce qui bouge échec pendant que le chemin de la dame s’ouvre",
-          "Elle garde le cavalier en jeu au lieu de le renvoyer en arrière",
-          "Elle empêche les tours noires de se doubler sur la colonne d"
-        ]
+        "1": "Bb6 bloque la diagonale de la dame, la tour la protège. Qc8 recule, Bxa5 gagne la tour.",
+        "2": "Ng6+ libère h4 avec tempo ; hxg6 ouvre le coin. Qh4 fait mat sur la case libérée.",
+        "3": "Qb2+ Kd1 Qxa1+ : la dame envahit le coin serré et récolte la tour."
       }
     },
     "tactics-xray-zwischenzug": {
       "title": "Rayons X et coups intermédiaires",
-      "intro": "Certaines attaques voient à travers une pièce ; certains coups refusent la reprise évidente. Les rayons X et les zwischenzugs récompensent ceux qui regardent une couche plus profondément.",
+      "intro": "Regarde à travers les pièces ; insère un échec avant de prendre.",
       "steps": [
-        "Un rayon X est une pression à travers une pièce. La tour noire en d8 regarde déjà la colonne vers d1. Les pièces blanches entre les deux ne sont pas un mur ; elles sont une porte qui attend de s’ouvrir.",
-        "Pourquoi les Noirs peuvent-ils se permettre de mettre la dame en d1 ?",
-        "Les Noirs jouent. Utilise la dame comme bélier ; la tour derrière est le vrai rayon X.",
-        "Un zwischenzug est un coup intermédiaire. Rxa4 semble évident, mais alors Rxd8 gagne le fou noir. Les Noirs insèrent d’abord Bb6+, déplaçant le fou avec échec — ensuite la prise est sûre.",
-        "Pourquoi Rxa4 immédiat est-il une erreur ?",
-        "Les Noirs jouent. Avant de prendre le fou, insère l’échec qui sauve.",
-        "Aux noirs de jouer. Utilisez la dame comme premier bélier ; la tour derrière recharge.",
-        "Aux noirs de jouer. Insérez l'échec avant de prendre le matériel.",
-        "Aux noirs de jouer. Sacrifiez sur la case que votre tour rayonne déjà."
+        "Attaque à travers les pièces ; insère un échec avant la reprise.",
+        "Noirs : dame d’abord, la tour recharge.",
+        "Noirs : insère d’abord un échec salvateur.",
+        "Noirs : sacrifice sur la case aux rayons X.",
+        "La tour cachée recharge : la case X fait mat."
       ],
       "why": {
-        "1": "La dame n’est que le premier bélier. Quand les Blancs la capturent, le rayon X de la tour devient réel et Rxd1 est mat.",
-        "2": "Qxd1+ force la tour blanche à capturer. Ensuite Rxd1 mate parce que la seconde tour noire faisait rayon X sur la case depuis le début.",
-        "4": "La prise évidente ignore un fou en l’air dans les coulisses. Bb6+ le sauve d’abord avec tempo ; seulement alors les Noirs encaissent en a4.",
-        "5": "Bb6+ déplace le fou noir en l’air avec échec. Après Kh1, Rxa4 est sûr parce que les Blancs n’ont plus Rxd8. Ne reprends jamais en pilote automatique.",
-        "6": "Quand les blancs capturent la dame, le rayonnement de la tour devient réel. Rxe1 est mat car la dernière rangée n'était jamais vraiment défendue.",
-        "7": "Re3+ est le coup intermédiaire. Il améliore d'abord la tour attaquante avec tempo, donc Rxc4 est sûr ensuite.",
-        "8": "La dame force la tour blanche en c1. Ensuite la tour cachée derrière la ligne reprend l'attaque."
-      },
-      "options": {
-        "1": [
-          "La tour derrière recharge l’attaque quand les Blancs capturent",
-          "La tour blanche en d2 est clouée, elle ne peut donc pas prendre la dame",
-          "L’échange des dames en d1 laisse aux Noirs une finale de pions gagnante"
-        ],
-        "4": [
-          "Rxd8 gagne le fou en l’air avant que les Noirs puissent le sauver",
-          "Rxa4 est sûr parce que la tour protège encore le fou en d8",
-          "Le fou en a4 est défendu, donc les Noirs perdent la qualité"
-        ]
+        "1": "Qxd1+ Rxd1 Rxd1# : la tour derrière vise d1 depuis le début. Le premier bélier ouvre la porte.",
+        "2": "Bb6+ sauve le fou lâche avec tempo. Kh1, puis Rxa4 est sûr maintenant.",
+        "3": "Qxe1+ Rxe1 Rxe1# : la tour cachée recharge. Les rayons X deviennent un vrai mat."
       }
     },
     "tactics-backrank": {
       "title": "Dernière rangée et luft",
-      "intro": "La dernière rangée est une prison quand trois pions enferment le roi. Apprends à exploiter cette prison — et à faire luft, une petite case de fuite, avant qu’elle ne devienne ton problème.",
+      "intro": "Roi enfermé par ses pions : l’échec en dernière rangée fait mat.",
       "steps": [
-        "Le roi derrière f2, g2 et h2 semble en sécurité, mais ces pions ferment aussi les portes. Si une tour arrive sur la dernière rangée avec échec, il peut ne rester aucune case de fuite.",
-        "Pourquoi le coup de pion h3 compte-t-il tant ici ?",
-        "Les Noirs jouent. La dernière rangée blanche est surchargée. Ouvre-la et promeus avec mat.",
-        "Les questions défensives de Fischer sont pratiques : le roi peut-il s’échapper, une pièce peut-elle capturer l’attaquant de la dernière rangée, et une autre peut-elle s’interposer utilement ? Si les trois réponses sont non, c’est mat.",
-        "Pourquoi les Noirs sacrifient-ils la dame en f1 dans cette combinaison de dernière rangée ?",
-        "Les Noirs jouent. Utilise les échecs pour arracher les défenseurs blancs jusqu’à ce que la tour puisse entrer.",
-        "Aux blancs de jouer. Éliminez le dernier défenseur de la dernière rangée et laissez la tour entrer.",
-        "Aux blancs de jouer. Décollez la dernière rangée un échec à la fois.",
-        "Aux blancs de jouer. Ouvrez la porte de la prison avec des échecs, puis complétez le mat de la tour."
+        "Ses propres pions enferment le roi ; un pas de luft le libère.",
+        "Noirs : casse la dernière rangée, mat par promotion.",
+        "Noirs : épluche les défenseurs avec des échecs.",
+        "Blancs : retire le défenseur, la tour fait mat.",
+        "Pas de luft : la tour fait mat en dernière rangée."
       ],
       "why": {
-        "1": "Luft signifie air. Un pas de pion semble lent, mais il est tactique : après un échec sur la dernière rangée, le roi peut aller en h2 au lieu d’être mat dans sa cage.",
-        "2": "Rd1+ force la tour blanche à quitter c1 et à capturer. Ensuite le pion c reprend en d1, promeut avec échec, et le roi blanc enfermé est mat.",
-        "4": "La dame est le pied-de-biche. Chaque échec élimine ou entraîne un défenseur de la dernière rangée jusqu’à ce que la tour noire entre en f1 avec mat.",
-        "5": "Qf2+ pousse le roi dans le coin, Qf1+ attire la dame blanche, et Rxf1 est mat. Le schéma est systématique : supprimer toute interposition utile.",
-        "6": "Qxf8+ attire la dame noire sur la case fatale. Après l'échange, Rxf8 est mat car le roi n'a pas de trou d'air.",
-        "7": "Chaque échec élimine ou éloigne un défenseur. Quand la tour atterrit enfin en f8, aucune case d'évasion ne reste.",
-        "8": "La dame force le roi et la tour sur la même ligne. Rxd8 mate car la cage de la dernière rangée est toujours fermée."
-      },
-      "options": {
-        "1": [
-          "Il donne au roi h2 comme case de fuite avant que la dernière rangée devienne critique",
-          "Il enlève la case g4 à la tour noire avant qu’elle puisse attaquer",
-          "Il prépare g4 et g5, une avalanche de pions dirigée droit sur le roi noir"
-        ],
-        "4": [
-          "Pour enlever le dernier défenseur et permettre le mat de la tour",
-          "Pour forcer l’échange des dames et atteindre une finale de tours gagnante",
-          "Pour attirer le roi en h1 afin que la dame gagne la tour en e4"
-        ]
+        "1": "Rd1+ Rxd1 cxd1=Q# : le pion fait dame avec mat. Le roi enfermé n’a pas de luft.",
+        "2": "Qf2+ Kh1 Qf1+ Qxf1 Rxf1# : chaque échec éloigne un défenseur.",
+        "3": "Qxf8+ Qxf8 Rxf8# : la dame attire la dame sur la case fatale. Pas de luft, mat."
       }
     },
     "tactics-mating-net": {
       "title": "Filets de mat et combinaisons",
-      "intro": "Un filet de mat n’est pas un seul échec spectaculaire. C’est une cage : couvre d’abord les sorties, puis utilise des coups forçants pour la fermer. Les combinaisons enchaînent de petites idées tactiques en une fin.",
+      "intro": "Couvre d’abord toutes les sorties, puis ferme le filet avec des échecs.",
       "steps": [
-        "Avant de sacrifier, compte les sorties du roi. Le cavalier, la dame et la tour blancs couvrent déjà les cases clés autour de h7. Un filet fonctionne seulement quand chaque échappatoire a un propriétaire.",
-        "Pourquoi examiner les cases de fuite avant de sacrifier ?",
-        "Les Blancs jouent. Déchire la couverture de h7, continue les échecs et ferme le filet.",
-        "Les combinaisons enchaînent les motifs. La dame blanche veut h7, mais le cavalier en e4 bloque sa diagonale. Nf6+ est un dégagement, un sacrifice et une suppression du défenseur en un coup.",
-        "Pourquoi commencer par Nf6+ au lieu de jouer Qh7 tout de suite ?",
-        "Les Blancs jouent. Dégage la diagonale de la dame par un sacrifice forçant, puis donne mat.",
-        "Aux blancs de jouer. Comptez les sorties, puis fermez le filet avec des échecs.",
-        "Aux blancs de jouer. Éliminez d'abord la tour défensive, puis utilisez la case de la dame.",
-        "Aux noirs de jouer. Enchaînez les échecs jusqu'à ce que la tour finale atterrisse dans le filet."
+        "Couvre toutes les sorties avant tout sacrifice.",
+        "Blancs : déchire la couverture, ferme le filet.",
+        "Blancs : libère la diagonale, mat en h7.",
+        "Blancs : compte les sorties, ferme le filet.",
+        "Filet fermé : toutes les sorties couvertes, la dame fait mat."
       ],
       "why": {
-        "1": "Une seule sortie découverte réfute toute l’attaque. Calcule les échecs et les réponses du roi ; si toutes finissent dans le filet, le sacrifice est correct.",
-        "2": "Rxg7+ enlève la couverture défensive. Après la reprise forcée, Qh6+ contrôle les sorties et Qxg7 complète un filet construit par la dame, le cavalier et la tour.",
-        "4": "Le premier coup corrige deux problèmes à la fois : il libère la ligne de la dame et élimine le défenseur. Voilà ce qui en fait une combinaison, pas un truc à un seul motif.",
-        "5": "Nf6+ libère e4 avec échec et élimine le cavalier qui défendait h7. Quand gxf6 ouvre l’abri du roi, Qh7 est mat.",
-        "6": "Qg4+ force le roi dans le coin, où Qg7 est mat. Le filet fonctionne car chaque case de fuite était déjà couverte.",
-        "7": "Rf8+ élimine la tour qui bloque la ligne de mat. Qxf8 mate car le roi n'a jamais gagné de vraie sortie.",
-        "8": "Les échecs de la dame éloignent le roi et le cavalier du coin. Rxh1 est mat car la combinaison a éliminé la dernière pièce de couverture."
-      },
-      "options": {
-        "1": [
-          "Le sacrifice ne marche que si chaque fuite est couverte ou fermée par force",
-          "Un sacrifice qui vient avec échec est correct quelles que soient les fuites",
-          "Compter les fuites te dit combien de matériel tu peux te permettre de donner"
-        ],
-        "4": [
-          "Le cavalier bloque la dame et le cavalier noir garde la case de mat",
-          "Nf6+ gagne d’abord le fou en e7, et l’attaque de mat peut attendre un coup",
-          "Les cavaliers doivent mener chaque attaque à l’aile roi pour ne jamais exposer la dame"
-        ]
+        "1": "Rxg7+ Rxg7 Qh6+ Kg8 Qxg7# : chaque sortie est déjà prise. Le filet se ferme.",
+        "2": "Nf6+ libère e4, retire le garde de h7. gxf6 ouvre le roi, Qh7 fait mat.",
+        "3": "Qg4+ Kh8 Qg7# : roi en coin, toutes les fuites couvertes."
       }
     }
   }

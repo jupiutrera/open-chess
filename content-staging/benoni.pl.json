@@ -1,234 +1,216 @@
 {
- "lessons": {
-  "benoni-setup": {
-   "title": "Buduj Modern Benoniego od pierwszego ruchu",
-   "intro": "Nie ucz się na pamięć ściany teorii Benoniego. Buduj ręcznie strukturę klina, a potem powtarzaj ją przeciw centralnym kolejnościom ruchów białych i tym zwalniającym napięcie.",
-   "steps": [
-    "To jest tożsamość Benoniego: białe posiadają klin d5, czarne posiadają kontratak. Skorupa to …d6, …g6, …Gg7 i roszada; plan to …a6, …Tb8 i …b5.",
-    "Zagraj całe ustawienie Benoniego przeciw solidnej strukturze Gf4-e3 — podążaj za strzałkami i powodami.",
-    "Teraz odbuduj je z pamięci. Ten sam klin, ten sam przełom, bez strzałek.",
-    "Dlaczego czarne dobrowolnie akceptują klin pionkowy białych na d5?",
-    "Białe właśnie zagrały a5, by na zawsze zapobiec …b5. Dlaczego …b5 wciąż jest poprawne?",
-    "Białe budują szerokie centrum e4. Podążaj za strzałkami — naciskaj je, nim zaatakujesz pionkami.",
-    "Przypomnij kolejność e4 od pierwszego ruchu aż po skok …Se5.",
-    "Białe zwalniają napięcie przez dxc5. Przypomnij, jak czarne zmieniają charakter bez zmiany zasad.",
-    "Trzy wybory białych, jedna dyscyplina czarnych: jeśli białe trzymają klin, podważ go; jeśli go poszerzą, naciskaj go; jeśli go zwolnią, zajmij centrum. Benoni to system reakcji z zębami."
-   ],
-   "why": {
-    "3": "Benoni to układ. Białe otrzymują przestrzeń centralną; czarne usuwają pionka c, zachowują większość hetmańską i używają gońca z g7 plus …b5, by atakować ustaloną strukturę.",
-    "4": "Pionki powstrzymujące przełomy mogą stać się hakami. Po axb6 …Txb6 daje czarnym otwartą linię i aktywną figurę, dla której zbudowano całe przygotowanie …a6/…Tb8."
-   },
-   "options": {
-    "3": [
-     "Bo czarne wymieniają pionka c białych i otrzymują kontrgrę hetmańską",
-     "Bo pionek d6 natychmiast atakuje pionka d5",
-     "Bo czarne zamierzają skopiować białe symetrycznym centrum"
-    ],
-    "4": [
-     "Pionek a5 jest hakiem en passant, więc przełom otwiera linię b dla wieży",
-     "Pole b5 jest niebronione, więc pionka nie można zbić",
-     "Czarne już wygrywają i mogą poświęcać pionki bez planu"
-    ]
-   },
-   "notes": {
-    "1": {
-     "1": "Rozwijaj skoczka i walcz o e4, nim ujawnisz, jaką strukturę centralną chcesz.",
-     "3": "Zaoferuj transakcję Benoniego. Jeśli białe pójdą naprzód, twój pionek e wymieni się za pionka c.",
-     "5": "Wyzwij d4, nim białe zdążą zbudować za nim spokojne centrum. To jest zobowiązanie Benoniego.",
-     "7": "Bierz na d5. Akceptujesz mniej przestrzeni, ale masa pionków a7-b7-c5 staje się twoją kontrgrą.",
-     "9": "Zasadź mały klin na d6. Powstrzymuje e5 i trzyma pozycję zamkniętą, podczas gdy się organizujesz.",
-     "11": "Przygotuj fianchetto. Goniec Benoniego należy na długiej przekątnej, nie za pasywną obroną.",
-     "13": "Goniec dociera na g7. Teraz strzeże króla, a będzie naciskał centrum, gdy skoczki się ruszą.",
-     "15": "Roszuj, nim dotkniesz strony hetmańskiej. Kontrgra Benoniego nigdy nie usprawiedliwia luźnego króla.",
-     "17": "Zagraj …a6 jak załadowaną sprężynę. Przygotowujesz …b5, nie tylko bronisz pola.",
-     "19": "Rozwijaj hetmańskiego skoczka na d7. Wspiera e5 i utrzymuje przełom hetmański przy życiu.",
-     "21": "Postaw wieżę na e8. Nawet przeciw e3 centralne linie mają znaczenie, bo białe mogą później zbudować e4-e5.",
-     "23": "Przesuń wieżę za pionka b. Przełom jest przygotowywany figurami, nim zagrają go pionki.",
-     "25": "Uderz teraz przez …b5. Pionek a5 białych stworzył hak en passant, a linia b się otworzy.",
-     "27": "Odbijaj wieżą. Przełom pionkowy stał się aktywnością figur na otwartej linii b."
+  "lessons": {
+    "benoni-setup": {
+      "title": "Buduj Modern Benoniego od pierwszego ruchu",
+      "intro": "Nie ucz się na pamięć ściany teorii Benoniego. Buduj ręcznie strukturę klina, a potem powtarzaj ją przeciw centralnym kolejnościom ruchów białych i tym zwalniającym napięcie.",
+      "steps": [
+        "Tożsamość Benoniego: biały klin d5, twoja kontra. Osłona …d6/…g6, plan …b5.",
+        "Zagraj całe ustawienie Benoniego przeciw solidnej strukturze Gf4-e3 — podążaj za strzałkami i powodami.",
+        "Teraz odbuduj je z pamięci. Ten sam klin, ten sam przełom, bez strzałek.",
+        "Białe budują szerokie centrum e4. Podążaj za strzałkami — naciskaj je, nim zaatakujesz pionkami.",
+        "Przypomnij kolejność e4 od pierwszego ruchu aż po skok …Se5.",
+        "Białe zwalniają napięcie przez dxc5. Przypomnij, jak czarne zmieniają charakter bez zmiany zasad.",
+        "Trzy wybory białych, jedna dyscyplina: podcinaj, naciskaj albo zajmuj."
+      ],
+      "why": {},
+      "notes": {
+        "1": {
+          "1": "Rozwijaj skoczka i walcz o e4, nim ujawnisz, jaką strukturę centralną chcesz.",
+          "3": "Zaoferuj transakcję Benoniego. Jeśli białe pójdą naprzód, twój pionek e wymieni się za pionka c.",
+          "5": "Wyzwij d4, nim białe zdążą zbudować za nim spokojne centrum. To jest zobowiązanie Benoniego.",
+          "7": "Bierz na d5. Akceptujesz mniej przestrzeni, ale masa pionków a7-b7-c5 staje się twoją kontrgrą.",
+          "9": "Zasadź mały klin na d6. Powstrzymuje e5 i trzyma pozycję zamkniętą, podczas gdy się organizujesz.",
+          "11": "Przygotuj fianchetto. Goniec Benoniego należy na długiej przekątnej, nie za pasywną obroną.",
+          "13": "Goniec dociera na g7. Teraz strzeże króla, a będzie naciskał centrum, gdy skoczki się ruszą.",
+          "15": "Roszuj, nim dotkniesz strony hetmańskiej. Kontrgra Benoniego nigdy nie usprawiedliwia luźnego króla.",
+          "17": "Zagraj …a6 jak załadowaną sprężynę. Przygotowujesz …b5, nie tylko bronisz pola.",
+          "19": "Przypnij skoczka ruchem …Gg4. Goniec celuje w e2 i rozluźnia chwyt białych na e4.",
+          "21": "Wymień na f3. Przypięcie znika, ale para gońców białych też.",
+          "23": "Postaw wieżę na e8. Nawet przeciw e3 ważne są linie centralne, bo białe mogą potem zbudować e4-e5.",
+          "25": "Uderz teraz przez …b5. Pionek a5 białych stworzył hak en passant, a linia b się otworzy.",
+          "27": "Odbij hetmanem. Przełamanie pionowe stało się aktywnością hetmana na otwartej linii b."
+        },
+        "2": {
+          "1": "Rozwijaj skoczka i walcz o e4, nim ujawnisz, jaką strukturę centralną chcesz.",
+          "3": "Zaoferuj transakcję Benoniego. Jeśli białe pójdą naprzód, twój pionek e wymieni się za pionka c.",
+          "5": "Wyzwij d4, nim białe zdążą zbudować za nim spokojne centrum. To jest zobowiązanie Benoniego.",
+          "7": "Bierz na d5. Akceptujesz mniej przestrzeni, ale masa pionków a7-b7-c5 staje się twoją kontrgrą.",
+          "9": "Zasadź mały klin na d6. Powstrzymuje e5 i trzyma pozycję zamkniętą, podczas gdy się organizujesz.",
+          "11": "Przygotuj fianchetto. Goniec Benoniego należy na długiej przekątnej, nie za pasywną obroną.",
+          "13": "Goniec dociera na g7. Teraz strzeże króla, a będzie naciskał centrum, gdy skoczki się ruszą.",
+          "15": "Roszuj, nim dotkniesz strony hetmańskiej. Kontrgra Benoniego nigdy nie usprawiedliwia luźnego króla.",
+          "17": "Zagraj …a6 jak załadowaną sprężynę. Przygotowujesz …b5, nie tylko bronisz pola.",
+          "19": "Przypnij skoczka ruchem …Gg4. Goniec celuje w e2 i rozluźnia chwyt białych na e4.",
+          "21": "Wymień na f3. Przypięcie znika, ale para gońców białych też.",
+          "23": "Postaw wieżę na e8. Nawet przeciw e3 ważne są linie centralne, bo białe mogą potem zbudować e4-e5.",
+          "25": "Uderz teraz przez …b5. Pionek a5 białych stworzył hak en passant, a linia b się otworzy.",
+          "27": "Odbij hetmanem. Przełamanie pionowe stało się aktywnością hetmana na otwartej linii b."
+        },
+        "3": {
+          "1": "Zacznij od elastycznego skoczka. Benoni zaczyna się od walki o e4 bez angażowania centrum.",
+          "3": "Użyj …e6, by zaprosić klin. Jesteś gotów go wymienić, zamiast dusić się za nim.",
+          "5": "Uderz przez …c5. Benoni to kontratak, nie pasywna kolejka ruchów rozwojowych.",
+          "7": "Wymieniaj się na d5. Pionek c znika ze strony hetmańskiej białych, a twoja większość zaczyna mieć znaczenie.",
+          "9": "Zamknij klin przez …d6. Trzymasz e5 pod kontrolą, nim przybędzie pionek e białych.",
+          "11": "Fianchettuj mimo wszystko. Goniec jest zarówno tarczą króla, jak i przyszłą centralną figurą presji.",
+          "13": "Dokończ skorupę ciemnych pól. Białe mają e4 i d5; ty masz grę figurami wokół nich.",
+          "15": "Roszuj, nim centrum stanie się ostre. W liniach e4 wyczucie czasu to wszystko.",
+          "17": "Wieża należy na e8 przeciw e4. Najpierw presja, potem burza pionkowa.",
+          "19": "Przygotuj …b5 przez …a6. Nawet gdy białe je powstrzymują, groźba kształtuje ich figury.",
+          "21": "Rozwijaj skoczka na d7. Zmierzasz ku e5, polu zwolnionemu przez wymienionego pionka e.",
+          "23": "Załaduj linię b. …Tb8 nie jest wolne; to druga połowa sprężyny …a6.",
+          "25": "Zbij na e4! Skoczek wygrywa centralnego pionka i atakuje c3 oraz c5."
+        },
+        "4": {
+          "1": "Zacznij od elastycznego skoczka. Benoni zaczyna się od walki o e4 bez angażowania centrum.",
+          "3": "Użyj …e6, by zaprosić klin. Jesteś gotów go wymienić, zamiast dusić się za nim.",
+          "5": "Uderz przez …c5. Benoni to kontratak, nie pasywna kolejka ruchów rozwojowych.",
+          "7": "Wymieniaj się na d5. Pionek c znika ze strony hetmańskiej białych, a twoja większość zaczyna mieć znaczenie.",
+          "9": "Zamknij klin przez …d6. Trzymasz e5 pod kontrolą, nim przybędzie pionek e białych.",
+          "11": "Fianchettuj mimo wszystko. Goniec jest zarówno tarczą króla, jak i przyszłą centralną figurą presji.",
+          "13": "Dokończ skorupę ciemnych pól. Białe mają e4 i d5; ty masz grę figurami wokół nich.",
+          "15": "Roszuj, nim centrum stanie się ostre. W liniach e4 wyczucie czasu to wszystko.",
+          "17": "Wieża należy na e8 przeciw e4. Najpierw presja, potem burza pionkowa.",
+          "19": "Przygotuj …b5 przez …a6. Nawet gdy białe je powstrzymują, groźba kształtuje ich figury.",
+          "21": "Rozwijaj skoczka na d7. Zmierzasz ku e5, polu zwolnionemu przez wymienionego pionka e.",
+          "23": "Załaduj linię b. …Tb8 nie jest wolne; to druga połowa sprężyny …a6.",
+          "25": "Zbij na e4! Skoczek wygrywa centralnego pionka i atakuje c3 oraz c5."
+        },
+        "5": {
+          "1": "Najpierw rozwijaj skoczka. Nawet gdy białe omijają Benoniego, twoje otwarcie nie musi panikować.",
+          "3": "Zachowaj elastyczną strukturę …e6. Może stać się Benonim albo otwartym centrum, zależnie od białych.",
+          "5": "Wyzwij d4 przez …c5. Jeśli białe zbiją, pozycja zmienia charakter; twoje zasady nie.",
+          "7": "Odbijaj gońcem. Rozwój z aktywnością jest karą za zwolnienie napięcia.",
+          "9": "Roszuj natychmiast. Centrum może teraz się otworzyć, więc bezpieczeństwo króla staje się ważniejsze, nie mniej.",
+          "11": "Użyj …d5. Jeśli białe nie utrzymają klina, bierz swoją część centrum.",
+          "13": "Rozwijaj się z presją. Skoczek patrzy na d4 i e5 zamiast siedzieć za pionkami.",
+          "15": "Zagraj …a6 jako ubezpieczenie. Zatrzymuje Sb5 i utrzymuje dostępną ekspansję hetmańską.",
+          "17": "Trzymaj gońca elastycznie na e7. Nie cofasz się biernie; wybierasz właściwą przekątną.",
+          "19": "Odbijaj ku centrum. Izolowany pionek jest akceptowalny, gdy twoje figury są aktywne.",
+          "21": "Rozwijaj ostatniego gońca z celem. d5 jest siłą tylko dopóki twoje figury go chronią i używają."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Białe zajmują centrum i zapraszają stały cel; twoja odpowiedź skoczkiem pozostaje elastyczna.",
+          "2": "Białe zyskują przestrzeń hetmańską i kontrolują d5, ale pionek c może stać się dokładnie tym pionkiem, który wymienisz.",
+          "4": "Białe naturalnie się rozwijają i strzegą e5, ale jeszcze nie zaangażowały centralnych pionków.",
+          "6": "Białe pchają klin na d5. Ogranicza twoją przestrzeń, ale daje ci ustalony łańcuch do ataku później.",
+          "8": "Białe odbijają pionkiem c. Klin jest mocny, ale strona hetmańska nie ma już osłony pionkowej.",
+          "10": "Białe rozwijają się i wspierają centrum, ale stawiają figurę na długiej przekątnej, którą chce twój goniec.",
+          "12": "Białe aktywnie się rozwijają i obserwują d6, ale zostawiają stronę hetmańską i wybierają cel dla twoich skoczków.",
+          "14": "Białe wybierają solidną skorupę e3. Jest bezpieczna, ale nie używa pola e4, które Benoni często daje białym.",
+          "16": "Białe przygotowują roszadę i utrzymują zwartą strukturę; twoją odpowiedzią wciąż jest …a6, bo przełom liczy się bardziej niż pośpiech.",
+          "18": "Białe powstrzymują …b5 przez a4. To logiczne, ale sam pionek staje się hakiem.",
+          "20": "Białe zabezpieczają króla i łączą wieże, podczas gdy pytanie centralne pozostaje bez odpowiedzi.",
+          "22": "Białe odbijają na f3 gońcem. Przypięcie zniknęło, ale para gońców też.",
+          "24": "Białe pchają a5, by na zawsze zabić …b5. W Benonim „na zawsze” często znaczy, że przełom przychodzi z dodatkową siłą.",
+          "26": "Białe biorą w przelocie i usuwają pionka b, ale oddają pionka a i otwierają linię, której chciała twoja hetman."
+        },
+        "2": {
+          "0": "Białe zajmują centrum i zapraszają stały cel; twoja odpowiedź skoczkiem pozostaje elastyczna.",
+          "2": "Białe zyskują przestrzeń hetmańską i kontrolują d5, ale pionek c może stać się dokładnie tym pionkiem, który wymienisz.",
+          "4": "Białe naturalnie się rozwijają i strzegą e5, ale jeszcze nie zaangażowały centralnych pionków.",
+          "6": "Białe pchają klin na d5. Ogranicza twoją przestrzeń, ale daje ci ustalony łańcuch do ataku później.",
+          "8": "Białe odbijają pionkiem c. Klin jest mocny, ale strona hetmańska nie ma już osłony pionkowej.",
+          "10": "Białe rozwijają się i wspierają centrum, ale stawiają figurę na długiej przekątnej, którą chce twój goniec.",
+          "12": "Białe aktywnie się rozwijają i obserwują d6, ale zostawiają stronę hetmańską i wybierają cel dla twoich skoczków.",
+          "14": "Białe wybierają solidną skorupę e3. Jest bezpieczna, ale nie używa pola e4, które Benoni często daje białym.",
+          "16": "Białe przygotowują roszadę i utrzymują zwartą strukturę; twoją odpowiedzią wciąż jest …a6, bo przełom liczy się bardziej niż pośpiech.",
+          "18": "Białe powstrzymują …b5 przez a4. To logiczne, ale sam pionek staje się hakiem.",
+          "20": "Białe zabezpieczają króla i łączą wieże, podczas gdy pytanie centralne pozostaje bez odpowiedzi.",
+          "22": "Białe odbijają na f3 gońcem. Przypięcie zniknęło, ale para gońców też.",
+          "24": "Białe pchają a5, by na zawsze zabić …b5. W Benonim „na zawsze” często znaczy, że przełom przychodzi z dodatkową siłą.",
+          "26": "Białe biorą w przelocie i usuwają pionka b, ale oddają pionka a i otwierają linię, której chciała twoja hetman."
+        },
+        "3": {
+          "0": "Białe zajmują centrum i czekają na twoją strukturę; odpowiedź skoczkiem utrzymuje otwartą każdą opcję Benoniego.",
+          "2": "Białe zajmują przestrzeń hetmańską przez c4, ale pionek c jest dokładnie tym, co twoja wymiana …e6 może usunąć.",
+          "4": "Białe rozwijają się, nim się zaangażują. Twoje …c5 od razu zadaje pytanie centralne.",
+          "6": "Białe przyjmują wyzwanie i ustalają klin. Przestrzeń jest trwała tylko wtedy, gdy nigdy jej nie podważysz.",
+          "8": "Białe odbijają i zachowują szerokiego pionka na d5, ale nie mają już pionka c osłaniającego stronę hetmańską.",
+          "10": "Białe budują wielkie centrum e4-d5. Jest potężne, a jednocześnie parą stałych celów.",
+          "12": "Białe rozwijają się za centrum i wspierają oba pionki, ale wciąż potrzebują czasu na koordynację.",
+          "14": "Białe rozwijają królewskiego gońca, niczego nie wymuszając. Twoja skorupa fianchetta pozostaje nienaruszona.",
+          "16": "Białe roszują do klasycznej struktury. Teraz ruch wieżą …Te8 jest centralną odpowiedzią.",
+          "18": "Białe przekierowują skoczka ku c4, próbując zamienić przestrzeń w presję figur.",
+          "20": "Białe powstrzymują …b5 przez a4. Twoje przygotowanie wciąż ma znaczenie, bo ustala uwagę białych.",
+          "22": "Białe zużywają h3, by zapobiec przypięciom i skokom skoczka, ale nie posuwają planu centralnego.",
+          "24": "Białe zajmują c4 i celują w d6. Skoczek jest aktywny, ale e4 teraz pada łupem twojego skoczka."
+        },
+        "4": {
+          "0": "Białe zajmują centrum i czekają na twoją strukturę; odpowiedź skoczkiem utrzymuje otwartą każdą opcję Benoniego.",
+          "2": "Białe zajmują przestrzeń hetmańską przez c4, ale pionek c jest dokładnie tym, co twoja wymiana …e6 może usunąć.",
+          "4": "Białe rozwijają się, nim się zaangażują. Twoje …c5 od razu zadaje pytanie centralne.",
+          "6": "Białe przyjmują wyzwanie i ustalają klin. Przestrzeń jest trwała tylko wtedy, gdy nigdy jej nie podważysz.",
+          "8": "Białe odbijają i zachowują szerokiego pionka na d5, ale nie mają już pionka c osłaniającego stronę hetmańską.",
+          "10": "Białe budują wielkie centrum e4-d5. Jest potężne, a jednocześnie parą stałych celów.",
+          "12": "Białe rozwijają się za centrum i wspierają oba pionki, ale wciąż potrzebują czasu na koordynację.",
+          "14": "Białe rozwijają królewskiego gońca, niczego nie wymuszając. Twoja skorupa fianchetta pozostaje nienaruszona.",
+          "16": "Białe roszują do klasycznej struktury. Teraz ruch wieżą …Te8 jest centralną odpowiedzią.",
+          "18": "Białe przekierowują skoczka ku c4, próbując zamienić przestrzeń w presję figur.",
+          "20": "Białe powstrzymują …b5 przez a4. Twoje przygotowanie wciąż ma znaczenie, bo ustala uwagę białych.",
+          "22": "Białe zużywają h3, by zapobiec przypięciom i skokom skoczka, ale nie posuwają planu centralnego.",
+          "24": "Białe zajmują c4 i celują w d6. Skoczek jest aktywny, ale e4 teraz pada łupem twojego skoczka."
+        },
+        "5": {
+          "0": "Białe zajmują centrum i czekają na twoją odpowiedź; skoczek utrzymuje elastyczne otwarcie.",
+          "2": "Białe zajmują przestrzeń hetmańską, ale pionek c może stać się celem, jeśli centrum się otworzy.",
+          "4": "Białe rozwijają się i obserwują e5, ale wciąż muszą zdecydować, co zrobić z …c5.",
+          "6": "Białe zbijają na c5 i zwalniają napięcie Benoniego. To unika klina, ale daje ci darmowy rozwój.",
+          "8": "Białe rozwijają figurę i zajmują centralny posterunek, ale nie mogą odtworzyć klina d5.",
+          "10": "Białe wybierają spokojną skorupę e3. Twoją odpowiedzią nie jest pasywność; jest nią …d5.",
+          "12": "Białe przygotowują roszadę i utrzymują płynne centrum, ale oddają ci czas na rozwój z presją.",
+          "14": "Białe roszują, nim rozwiążą centrum. Ty używasz tempa na …a6 i ubezpieczenie hetmańskie.",
+          "16": "Białe fianchettują hetmańskiego gońca i rozluźniają długą przekątną; twój odwrót gońca utrzymuje elastyczność obu stron.",
+          "18": "Białe w końcu wymieniają się na d5. Napięcie znika, a aktywność figur staje się prawdziwą bitwą.",
+          "20": "Białe kończą hetmańskie fianchetto i patrzą na e5, ale twój rozwój jest już harmonijny."
+        }
+      }
     },
-    "2": {
-     "1": "Rozwijaj skoczka i walcz o e4, nim ujawnisz, jaką strukturę centralną chcesz.",
-     "3": "Zaoferuj transakcję Benoniego. Jeśli białe pójdą naprzód, twój pionek e wymieni się za pionka c.",
-     "5": "Wyzwij d4, nim białe zdążą zbudować za nim spokojne centrum. To jest zobowiązanie Benoniego.",
-     "7": "Bierz na d5. Akceptujesz mniej przestrzeni, ale masa pionków a7-b7-c5 staje się twoją kontrgrą.",
-     "9": "Zasadź mały klin na d6. Powstrzymuje e5 i trzyma pozycję zamkniętą, podczas gdy się organizujesz.",
-     "11": "Przygotuj fianchetto. Goniec Benoniego należy na długiej przekątnej, nie za pasywną obroną.",
-     "13": "Goniec dociera na g7. Teraz strzeże króla, a będzie naciskał centrum, gdy skoczki się ruszą.",
-     "15": "Roszuj, nim dotkniesz strony hetmańskiej. Kontrgra Benoniego nigdy nie usprawiedliwia luźnego króla.",
-     "17": "Zagraj …a6 jak załadowaną sprężynę. Przygotowujesz …b5, nie tylko bronisz pola.",
-     "19": "Rozwijaj hetmańskiego skoczka na d7. Wspiera e5 i utrzymuje przełom hetmański przy życiu.",
-     "21": "Postaw wieżę na e8. Nawet przeciw e3 centralne linie mają znaczenie, bo białe mogą później zbudować e4-e5.",
-     "23": "Przesuń wieżę za pionka b. Przełom jest przygotowywany figurami, nim zagrają go pionki.",
-     "25": "Uderz teraz przez …b5. Pionek a5 białych stworzył hak en passant, a linia b się otworzy.",
-     "27": "Odbijaj wieżą. Przełom pionkowy stał się aktywnością figur na otwartej linii b."
+    "benoni-plans": {
+      "title": "Kontrgra Benoniego: przełomy przed pięknem",
+      "intro": "Benoni nie wyrównuje, siedząc spokojnie. Naucz się, jak dźwignia …b5, przekierowania skoczków i goniec fianchetta zamieniają przestrzeń białych w cele.",
+      "steps": [
+        "Stały klin, żywa większość: twoje piony a7/b7/c5 będą zadawać pytania.",
+        "Przerzuć Sf6 ku przełamaniu b5.",
+        "Otwórz ją: …b5!",
+        "Zbij centralnego pionka: …Cxe4!",
+        "Zajmij centrum: …d5!",
+        "Centrum zajęte: …d5 kończy historię klina."
+      ],
+      "why": {
+        "1": "…Ce8, potem …b6. Pionek przygotowuje przełamanie …b5, a skoczek celuje w c4 i d5.",
+        "2": "…b5! wykorzystuje hak en passant. axb6 jest wymuszone; …Cxb6 odzyskuje skoczkiem na otwartej linii b, większość sił pozostaje.",
+        "3": "…Cxe4! wygrywa centralnego pionka i sadzi skoczka głęboko w szerokim centrum białych. Przestrzeń odpowiada presją figur.",
+        "4": "…d5! to właściwa zmiana charakteru. Gdy białe oddają klin d5, czarne używają darmowego rozwoju i przestrzeni centralnej zamiast trzymać się struktur …d6."
+      },
+      "notes": {},
+      "theirNotes": {}
     },
-    "5": {
-     "1": "Zacznij od elastycznego skoczka. Benoni zaczyna się od walki o e4 bez angażowania centrum.",
-     "3": "Użyj …e6, by zaprosić klin. Jesteś gotów go wymienić, zamiast dusić się za nim.",
-     "5": "Uderz przez …c5. Benoni to kontratak, nie pasywna kolejka ruchów rozwojowych.",
-     "7": "Wymieniaj się na d5. Pionek c znika ze strony hetmańskiej białych, a twoja większość zaczyna mieć znaczenie.",
-     "9": "Zamknij klin przez …d6. Trzymasz e5 pod kontrolą, nim przybędzie pionek e białych.",
-     "11": "Fianchettuj mimo wszystko. Goniec jest zarówno tarczą króla, jak i przyszłą centralną figurą presji.",
-     "13": "Dokończ skorupę ciemnych pól. Białe mają e4 i d5; ty masz grę figurami wokół nich.",
-     "15": "Roszuj, nim centrum stanie się ostre. W liniach e4 wyczucie czasu to wszystko.",
-     "17": "Wieża należy na e8 przeciw e4. Najpierw presja, potem burza pionkowa.",
-     "19": "Przygotuj …b5 przez …a6. Nawet gdy białe je powstrzymują, groźba kształtuje ich figury.",
-     "21": "Rozwijaj skoczka na d7. Zmierzasz ku e5, polu zwolnionemu przez wymienionego pionka e.",
-     "23": "Załaduj linię b. …Tb8 nie jest wolne; to druga połowa sprężyny …a6.",
-     "25": "Skocz na e5. Skoczek atakuje c4 i zamienia szerokie centrum białych w cel figur."
-    },
-    "6": {
-     "1": "Zacznij od elastycznego skoczka. Benoni zaczyna się od walki o e4 bez angażowania centrum.",
-     "3": "Użyj …e6, by zaprosić klin. Jesteś gotów go wymienić, zamiast dusić się za nim.",
-     "5": "Uderz przez …c5. Benoni to kontratak, nie pasywna kolejka ruchów rozwojowych.",
-     "7": "Wymieniaj się na d5. Pionek c znika ze strony hetmańskiej białych, a twoja większość zaczyna mieć znaczenie.",
-     "9": "Zamknij klin przez …d6. Trzymasz e5 pod kontrolą, nim przybędzie pionek e białych.",
-     "11": "Fianchettuj mimo wszystko. Goniec jest zarówno tarczą króla, jak i przyszłą centralną figurą presji.",
-     "13": "Dokończ skorupę ciemnych pól. Białe mają e4 i d5; ty masz grę figurami wokół nich.",
-     "15": "Roszuj, nim centrum stanie się ostre. W liniach e4 wyczucie czasu to wszystko.",
-     "17": "Wieża należy na e8 przeciw e4. Najpierw presja, potem burza pionkowa.",
-     "19": "Przygotuj …b5 przez …a6. Nawet gdy białe je powstrzymują, groźba kształtuje ich figury.",
-     "21": "Rozwijaj skoczka na d7. Zmierzasz ku e5, polu zwolnionemu przez wymienionego pionka e.",
-     "23": "Załaduj linię b. …Tb8 nie jest wolne; to druga połowa sprężyny …a6.",
-     "25": "Skocz na e5. Skoczek atakuje c4 i zamienia szerokie centrum białych w cel figur."
-    },
-    "7": {
-     "1": "Najpierw rozwijaj skoczka. Nawet gdy białe omijają Benoniego, twoje otwarcie nie musi panikować.",
-     "3": "Zachowaj elastyczną strukturę …e6. Może stać się Benonim albo otwartym centrum, zależnie od białych.",
-     "5": "Wyzwij d4 przez …c5. Jeśli białe zbiją, pozycja zmienia charakter; twoje zasady nie.",
-     "7": "Odbijaj gońcem. Rozwój z aktywnością jest karą za zwolnienie napięcia.",
-     "9": "Roszuj natychmiast. Centrum może teraz się otworzyć, więc bezpieczeństwo króla staje się ważniejsze, nie mniej.",
-     "11": "Użyj …d5. Jeśli białe nie utrzymają klina, bierz swoją część centrum.",
-     "13": "Rozwijaj się z presją. Skoczek patrzy na d4 i e5 zamiast siedzieć za pionkami.",
-     "15": "Zagraj …a6 jako ubezpieczenie. Zatrzymuje Sb5 i utrzymuje dostępną ekspansję hetmańską.",
-     "17": "Trzymaj gońca elastycznie na e7. Nie cofasz się biernie; wybierasz właściwą przekątną.",
-     "19": "Odbijaj ku centrum. Izolowany pionek jest akceptowalny, gdy twoje figury są aktywne.",
-     "21": "Rozwijaj ostatniego gońca z celem. d5 jest siłą tylko dopóki twoje figury go chronią i używają."
+    "benoni-traps": {
+      "title": "Ukórz chciwość Benoniego i autopilota",
+      "intro": "Pozycje Benoniego karzą rutynowe ruchy. Te taktyki pokazują, co się dzieje, gdy białe chwytają złego pionka, kopią złego gońca albo pchają e5, nim centrum jest gotowe.",
+      "steps": [
+        "…a6 skrycie broni b5: to, że Gd3 „widzi” pole przełamania, nic nie zmienia.",
+        "…b5! Zainkasuj chciwego gońca.",
+        "Uderz w centrum i lepiej likwiduj.",
+        "…Gb4! wcale nie obraża.",
+        "…Gb4 spokojnie: b4 niczego realnie nie atakuje."
+      ],
+      "why": {
+        "1": "…b5! to dźwignia Benoniego. Gxb5 traci gońca na …axb5, bo pionek a6 był ukrytym obrońcą; bez zbicia czarne po prostu zyskują przestrzeń hetmańską.",
+        "2": "…Sxd5! usuwa drugi centralny pion. Jeśli białe wygrają skoczka hetmanem, następuje wymiana hetmanów, a …Gxe5 zbiera porzuconego skoczka: centrum stało się pustymi polami.",
+        "3": "…Gxb4! po prostu bierze nadmiernie rozciągniętego pionka. Białe mogą ścigać gońca później, ale pionek to pionek; czarne roszują, a przedwczesny wypad hetmański stworzył tylko słabości."
+      },
+      "notes": {},
+      "theirNotes": {}
     }
-   },
-   "theirNotes": {
-    "1": {
-     "0": "Białe zajmują centrum i zapraszają stały cel; twoja odpowiedź skoczkiem pozostaje elastyczna.",
-     "2": "Białe zyskują przestrzeń hetmańską i kontrolują d5, ale pionek c może stać się dokładnie tym pionkiem, który wymienisz.",
-     "4": "Białe naturalnie się rozwijają i strzegą e5, ale jeszcze nie zaangażowały centralnych pionków.",
-     "6": "Białe pchają klin na d5. Ogranicza twoją przestrzeń, ale daje ci ustalony łańcuch do ataku później.",
-     "8": "Białe odbijają pionkiem c. Klin jest mocny, ale strona hetmańska nie ma już osłony pionkowej.",
-     "10": "Białe rozwijają się i wspierają centrum, ale stawiają figurę na długiej przekątnej, którą chce twój goniec.",
-     "12": "Białe aktywnie się rozwijają i obserwują d6, ale zostawiają stronę hetmańską i wybierają cel dla twoich skoczków.",
-     "14": "Białe wybierają solidną skorupę e3. Jest bezpieczna, ale nie używa pola e4, które Benoni często daje białym.",
-     "16": "Białe przygotowują roszadę i utrzymują zwartą strukturę; twoją odpowiedzią wciąż jest …a6, bo przełom liczy się bardziej niż pośpiech.",
-     "18": "Białe powstrzymują …b5 przez a4. To logiczne, ale sam pionek staje się hakiem.",
-     "20": "Białe zabezpieczają króla i łączą wieże, podczas gdy pytanie centralne pozostaje bez odpowiedzi.",
-     "22": "Białe przekierowują skoczka ku c4 i e4, ale zużywają czas, poruszając jedną figurę dwukrotnie.",
-     "24": "Białe pchają a5, by na zawsze zabić …b5. W Benonim „na zawsze” często znaczy, że przełom przychodzi z dodatkową siłą.",
-     "26": "Białe biorą en passant i usuwają pionka b, ale oddają pionka a i otwierają linię, której chciała twoja wieża."
-    },
-    "2": {
-     "0": "Białe zajmują centrum i zapraszają stały cel; twoja odpowiedź skoczkiem pozostaje elastyczna.",
-     "2": "Białe zyskują przestrzeń hetmańską i kontrolują d5, ale pionek c może stać się dokładnie tym pionkiem, który wymienisz.",
-     "4": "Białe naturalnie się rozwijają i strzegą e5, ale jeszcze nie zaangażowały centralnych pionków.",
-     "6": "Białe pchają klin na d5. Ogranicza twoją przestrzeń, ale daje ci ustalony łańcuch do ataku później.",
-     "8": "Białe odbijają pionkiem c. Klin jest mocny, ale strona hetmańska nie ma już osłony pionkowej.",
-     "10": "Białe rozwijają się i wspierają centrum, ale stawiają figurę na długiej przekątnej, którą chce twój goniec.",
-     "12": "Białe aktywnie się rozwijają i obserwują d6, ale zostawiają stronę hetmańską i wybierają cel dla twoich skoczków.",
-     "14": "Białe wybierają solidną skorupę e3. Jest bezpieczna, ale nie używa pola e4, które Benoni często daje białym.",
-     "16": "Białe przygotowują roszadę i utrzymują zwartą strukturę; twoją odpowiedzią wciąż jest …a6, bo przełom liczy się bardziej niż pośpiech.",
-     "18": "Białe powstrzymują …b5 przez a4. To logiczne, ale sam pionek staje się hakiem.",
-     "20": "Białe zabezpieczają króla i łączą wieże, podczas gdy pytanie centralne pozostaje bez odpowiedzi.",
-     "22": "Białe przekierowują skoczka ku c4 i e4, ale zużywają czas, poruszając jedną figurę dwukrotnie.",
-     "24": "Białe pchają a5, by na zawsze zabić …b5. W Benonim „na zawsze” często znaczy, że przełom przychodzi z dodatkową siłą.",
-     "26": "Białe biorą en passant i usuwają pionka b, ale oddają pionka a i otwierają linię, której chciała twoja wieża."
-    },
-    "5": {
-     "0": "Białe zajmują centrum i czekają na twoją strukturę; odpowiedź skoczkiem utrzymuje otwartą każdą opcję Benoniego.",
-     "2": "Białe zajmują przestrzeń hetmańską przez c4, ale pionek c jest dokładnie tym, co twoja wymiana …e6 może usunąć.",
-     "4": "Białe rozwijają się, nim się zaangażują. Twoje …c5 od razu zadaje pytanie centralne.",
-     "6": "Białe przyjmują wyzwanie i ustalają klin. Przestrzeń jest trwała tylko wtedy, gdy nigdy jej nie podważysz.",
-     "8": "Białe odbijają i zachowują szerokiego pionka na d5, ale nie mają już pionka c osłaniającego stronę hetmańską.",
-     "10": "Białe budują wielkie centrum e4-d5. Jest potężne, a jednocześnie parą stałych celów.",
-     "12": "Białe rozwijają się za centrum i wspierają oba pionki, ale wciąż potrzebują czasu na koordynację.",
-     "14": "Białe rozwijają królewskiego gońca, niczego nie wymuszając. Twoja skorupa fianchetta pozostaje nienaruszona.",
-     "16": "Białe roszują do klasycznej struktury. Teraz ruch wieżą …Te8 jest centralną odpowiedzią.",
-     "18": "Białe przekierowują skoczka ku c4, próbując zamienić przestrzeń w presję figur.",
-     "20": "Białe powstrzymują …b5 przez a4. Twoje przygotowanie wciąż ma znaczenie, bo ustala uwagę białych.",
-     "22": "Białe zużywają h3, by zapobiec przypięciom i skokom skoczka, ale nie posuwają planu centralnego.",
-     "24": "Białe zajmują c4 i patrzą na d6. Skoczek jest aktywny, ale wkroczył na pole atakowane przez twojego skoczka."
-    },
-    "6": {
-     "0": "Białe zajmują centrum i czekają na twoją strukturę; odpowiedź skoczkiem utrzymuje otwartą każdą opcję Benoniego.",
-     "2": "Białe zajmują przestrzeń hetmańską przez c4, ale pionek c jest dokładnie tym, co twoja wymiana …e6 może usunąć.",
-     "4": "Białe rozwijają się, nim się zaangażują. Twoje …c5 od razu zadaje pytanie centralne.",
-     "6": "Białe przyjmują wyzwanie i ustalają klin. Przestrzeń jest trwała tylko wtedy, gdy nigdy jej nie podważysz.",
-     "8": "Białe odbijają i zachowują szerokiego pionka na d5, ale nie mają już pionka c osłaniającego stronę hetmańską.",
-     "10": "Białe budują wielkie centrum e4-d5. Jest potężne, a jednocześnie parą stałych celów.",
-     "12": "Białe rozwijają się za centrum i wspierają oba pionki, ale wciąż potrzebują czasu na koordynację.",
-     "14": "Białe rozwijają królewskiego gońca, niczego nie wymuszając. Twoja skorupa fianchetta pozostaje nienaruszona.",
-     "16": "Białe roszują do klasycznej struktury. Teraz ruch wieżą …Te8 jest centralną odpowiedzią.",
-     "18": "Białe przekierowują skoczka ku c4, próbując zamienić przestrzeń w presję figur.",
-     "20": "Białe powstrzymują …b5 przez a4. Twoje przygotowanie wciąż ma znaczenie, bo ustala uwagę białych.",
-     "22": "Białe zużywają h3, by zapobiec przypięciom i skokom skoczka, ale nie posuwają planu centralnego.",
-     "24": "Białe zajmują c4 i patrzą na d6. Skoczek jest aktywny, ale wkroczył na pole atakowane przez twojego skoczka."
-    },
-    "7": {
-     "0": "Białe zajmują centrum i czekają na twoją odpowiedź; skoczek utrzymuje elastyczne otwarcie.",
-     "2": "Białe zajmują przestrzeń hetmańską, ale pionek c może stać się celem, jeśli centrum się otworzy.",
-     "4": "Białe rozwijają się i obserwują e5, ale wciąż muszą zdecydować, co zrobić z …c5.",
-     "6": "Białe zbijają na c5 i zwalniają napięcie Benoniego. To unika klina, ale daje ci darmowy rozwój.",
-     "8": "Białe rozwijają figurę i zajmują centralny posterunek, ale nie mogą odtworzyć klina d5.",
-     "10": "Białe wybierają spokojną skorupę e3. Twoją odpowiedzią nie jest pasywność; jest nią …d5.",
-     "12": "Białe przygotowują roszadę i utrzymują płynne centrum, ale oddają ci czas na rozwój z presją.",
-     "14": "Białe roszują, nim rozwiążą centrum. Ty używasz tempa na …a6 i ubezpieczenie hetmańskie.",
-     "16": "Białe fianchettują hetmańskiego gońca i rozluźniają długą przekątną; twój odwrót gońca utrzymuje elastyczność obu stron.",
-     "18": "Białe w końcu wymieniają się na d5. Napięcie znika, a aktywność figur staje się prawdziwą bitwą.",
-     "20": "Białe kończą hetmańskie fianchetto i patrzą na e5, ale twój rozwój jest już harmonijny."
+  },
+  "systems": {
+    "benoni": {
+      "name": "Benoni Nowoczesne",
+      "tagline": "Oddaj białym klin, a potem przełam przez …b5 i presję ciemnych pól"
     }
-   }
-  },
-  "benoni-plans": {
-   "title": "Kontrgra Benoniego: przełomy przed pięknem",
-   "intro": "Benoni nie wyrównuje, siedząc spokojnie. Naucz się, jak dźwignia …b5, przekierowania skoczków i goniec fianchetta zamieniają przestrzeń białych w cele.",
-   "steps": [
-    "Struktura pionkowa to układ, nie wada. Klin d5 białych cię ogranicza, ale jest ustalony; twoje pionki a7, b7 i c5 to większość, która zada pytania.",
-    "Skoczek f6 blokuje twojego gońca i niewiele robi dla …b5. Przekieruj go, a potem przyprowadź na pole wspierające przełom.",
-    "Teraz fianchetto jest obudzone. Goniec widzi c3 i d4, skoczek wspiera b5, a wieża już stoi za pionkiem. Tak pozornie pasywne ruchy stają się presją.",
-    "Białe popchnęły a5 i myślą, że strona hetmańska jest zamknięta. Rozbij ją i aktywuj wieżę.",
-    "Przełom nie jest końcem planu; jest otwarciem drzwi. Wieże przychodzą na b6 i b8, może nastąpić …c4, a każda biała figura hetmańska musi obserwować otwartą linię.",
-    "Skoczek białych właśnie wszedł na c4. Użyj centralnego pola zwolnionego przez wymienionego pionka e.",
-    "Przeciw e4 cała armia ma zadania: Te8 wspiera skok e5 i czeka na otwarcie linii, a6 i Tb8 utrzymują …b5 przy życiu. Nie pozwól, by wielkie centrum cię zahipnotyzowało.",
-    "Białe zwolniły napięcie Benoniego przez dxc5. Przestań grać o klin, który już nie istnieje, i zajmij centrum.",
-    "W Pół-Benonim plany się odwracają: aktywne figury, szybka roszada i centralny pionek zastępują powolną dźwignię …b5. System nie jest jedną strukturą pionkową; jest jedną postawą."
-   ],
-   "why": {
-    "1": "…Se8-c7 to klasyczny manewr Benoniego. Długa przekątna otwiera się dla gońca z g7, podczas gdy skoczek wspiera …b5 i ma oko na d5.",
-    "3": "…b5! używa haka en passant. Czarne wymieniają pionka b za pionka a białych, ale wieża ląduje na b6 z presją otwartej linii, a większość hetmańska pozostaje.",
-    "5": "…Se5! atakuje skoczka c4 i sadzi figurę wewnątrz szerokiego centrum białych. Benoni walczy z przestrzenią presją figur przed kontaktem pionków.",
-    "7": "…d5! to właściwa zmiana charakteru. Gdy białe oddają klin d5, czarne używają darmowego rozwoju i przestrzeni centralnej zamiast trzymać się struktur …d6."
-   }
-  },
-  "benoni-traps": {
-   "title": "Ukórz chciwość Benoniego i autopilota",
-   "intro": "Pozycje Benoniego karzą rutynowe ruchy. Te taktyki pokazują, co się dzieje, gdy białe chwytają złego pionka, kopią złego gońca albo pchają e5, nim centrum jest gotowe.",
-   "steps": [
-    "…a6 to nie tylko przygotowanie; to ukryty obrońca. Gdy goniec na d3 może „widzieć” b5, białe muszą pamiętać, że pionek a6 już strzeże przełomu.",
-    "Rozpocznij hetmańską burzę. Jeśli białe zachłannie wezmą pionka gońcem, zgarnij figurę.",
-    "Szczegół taktyczny służy planowi strategicznemu. Czarne wygrały figurę za pionka, ale nawet gdy białe odmówią przynęty, …b5-b4 i …c4 to kolejne fale.",
-    "Pchnięcie e5 białych wygląda na naturalny przełom Benoniego. Przed rozwojem i roszadą często jest to tylko oferta pionka: d6 może go zbić, a centralny łańcuch zaczyna padać.",
-    "Białe zachłannie odbiły na e5. Uderz w resztę centrum i zlikwiduj do lepszej pozycji.",
-    "Hetmany zniknęły, ale lekcja jest dynamiczna, a nie materialna: czarne są zroszowane, goniec jest aktywny na e5, a białe muszą zużywać ruchy, by nadrobić. Przedwczesne ciosy centralne odbijają się.",
-    "Białe próbowały kopnąć gońca Pół-Benoniego przez b4, nim się rozwiną. Pokaż, dlaczego pionek w rzeczywistości niczego nie atakuje."
-   ],
-   "why": {
-    "1": "…b5! to dźwignia Benoniego. Gxb5 traci gońca na …axb5, bo pionek a6 był ukrytym obrońcą; bez zbicia czarne po prostu zyskują przestrzeń hetmańską.",
-    "4": "…Sxd5! usuwa drugiego centralnego pionka. Jeśli białe wygrają skoczka hetmanem, następuje wymiana hetmanów, a …Gxe5 zgarnia porzuconego skoczka: szerokie centrum stało się pustymi polami.",
-    "6": "…Gxb4! po prostu bierze nadmiernie rozciągniętego pionka. Białe mogą ścigać gońca później, ale pionek to pionek; czarne roszują, a przedwczesny wypad hetmański stworzył tylko słabości."
-   }
   }
- },
- "systems": {
-  "benoni": {
-   "name": "Benoni Nowoczesne",
-   "tagline": "Oddaj białym klin, a potem przełam przez …b5 i presję ciemnych pól"
-  }
- }
 }

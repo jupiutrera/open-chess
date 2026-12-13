@@ -1,160 +1,19 @@
 {
   "lessons": {
-    "dutch-1": {
-      "title": "Holenderska: wyzwanie e4",
-      "intro": "Holenderska zaczyna walkę o e4 już w pierwszym ruchu. Poznaj zyski i osłabienia f5 oraz różnicę między Leningradem a Stonewallem.",
-      "steps": [
-        "f5 jest ruchem bojowym. Zanim białe zbudują wymarzone centrum e4 i d4, czarne przyłożą piona do gardła e4.",
-        "Dlaczego grać f5 zamiast najpierw normalnie rozwinąć figurę?",
-        "Cena ujawnia się od razu: e6 staje się wrażliwe, a przekątna w stronę króla traci obrońcę. Holenderska jest grywalna, bo znasz tę cenę i ją uwzględniasz.",
-        "Leningrad to królewskoindyjskie ustawienie z już zagranym f5: goniec g7, roszada, d6, skoczek f6. Marzeniem jest …e5, gdy czarne zdobywają realną przestrzeń centralną.",
-        "Leningradzka formacja jest gotowa. Wybierz ruch hetmanem przygotowujący centralne przełamanie bez dalszego osłabiania króla.",
-        "Stonewall buduje mur: c6, d5, e6 i f5. Pięknie kontroluje e4, ale sześć pionów na jasnych polach może czynić gońca c8 złym i zostawiać dziury na ciemnych polach.",
-        "Na czym polega układ Stonewalla?",
-        "Białe zaproponowały gambit Stauntona. Zbiłeś raz; teraz wybierz właściwego ducha obrony.",
-        "Odbuduj główną strukturę Leningrad od pierwszego ruchu aż do przygotowania przełamania przez He8.",
-        "Mur Stonewall jest ukończony. Zajmij pole, wokół którego zbudowano całą strukturę."
-      ],
-      "why": {
-        "1": "Holenderska używa piona f jako broni centralnej: utrudnia białym swobodne e4. Cena: nie rozwija figury i osłabia króla.",
-        "4": "He8 wspiera …e5, zachowując elastyczność hetmana; czasem potem przechodzi na h5. Przygotowujesz przełamanie figurami, zanim zobowiążesz kolejnego piona.",
-        "6": "Stonewall daje czarnym silny posterunek e4 i proste plany ataku. W zamian jasnopolowy goniec często jest zły, a ciemne pola wymagają stałej troski.",
-        "7": "Sf6 rozwija i kontratakuje zamiast kurczowo trzymać piona. Przeciw gambitom oddawaj materiał za rozwój i kontrolę centrum, zanim inicjatywa białych się zapali.",
-        "9": "Se4 używa posterunku, zanim białe go wymienią lub podkopie. Łączy też hetmana i gonca z ideami ataku."
-      },
-      "options": {
-        "1": [
-          "Aby walczyć o e4, zanim zajmą je białe",
-          "Aby przygotować szybki szturm pionów na skrzydle królewskim",
-          "Aby symetrycznie odpowiedzieć na d4 i zająć tyle samo przestrzeni"
-        ],
-        "6": [
-          "Skała na e4 w zamian za złego gońca i dziury",
-          "Solidne piony, które nie zostawiają czarnym żadnych słabych pól",
-          "Otwarta linia f w zamian za nieco słabego piona e6"
-        ]
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Białe zajmują centrum i otwierają gońca hetmańskiego, ale dają ci cel. Odpowiadasz …f5 i natychmiast walczysz o e4.",
-          "2": "Białe zdobywają przestrzeń na skrzydle hetmańskim i kontrolują d5, ale osłabiają d4. Odpowiadasz …Nf6 i kontynuujesz rozwój.",
-          "4": "Białe przygotowują fianchetto i presję na długiej przekątnej, ale tracą tempo na solidność. Odpowiadasz …g6 i kwestionujesz przekątną.",
-          "6": "Białe ustawiają gońca na długiej przekątnej, ale nie mogą jeszcze atakować twojego rozluźnionego skrzydła królewskiego. Odpowiadasz …Bg7 i kończysz budowę skorupy.",
-          "8": "Białe rozwijają się i kontrolują e5, ale nie przeszkadzają w twoim ustawieniu leningradzkim. Roszujesz przed otwarciem centrum.",
-          "10": "Białe zabezpieczają króla i czekają na twój plan w centrum, ale oddają inicjatywę. Odpowiadasz …d6 i przygotowujesz …e5.",
-          "12": "Białe rozwijają się i walczą o kontrolę nad centrum, ale angażują skoczka, zanim napięcie zostanie rozwiązane. Odpowiadasz …Qe8, przygotowując …e5."
-        }
-      }
-    },
-    "dutch-2": {
-      "title": "Plany holenderskiej środkowej",
-      "intro": "Obie struktury holenderskie są systemami ataku, ale atak trzeba zbudować. Poznaj moment przełamania e5, ruchy figur Stonewalla na skrzydło królewskie i to, co białe chcą wymienić.",
-      "steps": [
-        "W Leningradzie najpierw rozwój, potem przełamanie. He8 przygotowało …e5; jeśli uda ci się je bezpiecznie zagrać, goniec g7 nagle staje się figurą długiego zasięgu.",
-        "Hetman wspiera centrum, a białe straciły ruch na skrzydle hetmańskim. Uderz teraz.",
-        "Po wymianie centrum jest płynne. Nie żałuj struktury pionów: liczy się aktywność figur, presja po długiej przekątnej i szybkie użycie linii e oraz f.",
-        "Dlaczego czarne mogą zaakceptować luźnego lub izolowanego piona po …e5?",
-        "Atak Stonewalla buduje się najpierw figurami: skoczek e4, skoczek d7, hetman w stronę h6. Dopiero gdy obrońcy zostaną związani, dołączają piony g i h.",
-        "Białe wycofały skoczka i osłabily obronę h2. Wprowadź hetmana do ataku.",
-        "Dlaczego białe tak często próbują wymienić ciemnopolowe gońce przeciw Stonewallowi?",
-        "Przypomnij trasę Leningrad od pierwszego ruchu przez przełamanie …e5 i odbicie.",
-        "Centrum się otwarło i obie strony ścigają się o aktywność. Rozwiń się z presją."
-      ],
-      "why": {
-        "1": "e5 jest nagrodą Leningradu. Nawet jeśli pion zostanie wymieniony, czarne zyskują wpływ w centrum, otwierają długą przekątną i uwalniają figury do aktywnej gry.",
-        "3": "Holenderska jest dynamicznym otwarciem. Jeśli czarne figury najpierw staną się aktywne, wady struktury mogą poczekać; jeśli są pasywne, te same wady stają się fatalne.",
-        "5": "Hh6 atakuje h2 i współgra z gońcem na d6. To jeszcze nie mat, ale każdy kolejny atakujący zmusza białe do pasywnych pól.",
-        "6": "Piony Stonewalla stoją na jasnych polach, więc ciemnopolowy goniec jest strażnikiem czarnych. Po jego wymianie pola takie jak e5, f4 i drogi do króla zamieniają się w ser szwajcarski.",
-        "8": "Sc6 rozwija się w stronę d4 i e5, utrzymując długą przekątną. W Leningrad aktywność figur jest ważniejsza niż estetyka pionów."
-      },
-      "options": {
-        "3": [
-          "Aktywność i otwarte linie dają natychmiastową rekompensatę",
-          "Izolowany pion wkrótce zostanie bez kosztów wymieniony",
-          "Białe figury są źle ustawione, by atakować jakiekolwiek piony"
-        ],
-        "6": [
-          "Bez tego gońca ciemne pola czarnych stają się dziurami",
-          "Wymiana gońców otwiera linię c dla białych wież",
-          "Wymiana lekkich figur zawsze sprzyja stronie z większą przestrzenią"
-        ]
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Białe zajmują centrum i otwierają gońca hetmańskiego, ale dają ci cel. Odpowiadasz …f5 i natychmiast walczysz o e4.",
-          "2": "Białe rozwijają się spokojnie i kontrolują e5, ale nie atakują bezpośrednio f5. Odpowiadasz …Nf6 i wzmacniasz e4.",
-          "4": "Białe przygotowują fianchetto i presję na długiej przekątnej, ale tracą tempo na solidność. Odpowiadasz …g6 i kwestionujesz przekątną.",
-          "6": "Białe ustawiają gońca na długiej przekątnej, ale nie mogą jeszcze atakować twojego rozluźnionego skrzydła królewskiego. Odpowiadasz …Bg7 i kończysz budowę skorupy.",
-          "8": "Białe zabezpieczają króla i czekają na twój plan w centrum, ale oddają inicjatywę. Odpowiadasz …d6 i przygotowujesz …e5.",
-          "10": "Białe zdobywają przestrzeń na skrzydle hetmańskim i kontrolują d5, ale osłabiają d4 właśnie wtedy, gdy przygotowujesz …e5. Odpowiadasz …d6.",
-          "12": "Białe rozwijają się i walczą o kontrolę nad centrum, ale angażują skoczka, zanim napięcie zostanie rozwiązane. Odpowiadasz …Qe8, przygotowując …e5.",
-          "14": "Białe przygotowują b4 i ekspansję na skrzydle hetmańskim, ale tracą tempo na powolny plan skrzydłowy. Odpowiadasz …e5 i uderzasz jako pierwszy.",
-          "16": "Białe rozwiązują napięcie i biją twojego piona przełamującego, ale otwierają linię d i uwalniają twoje figury. Odbijasz …dxe5."
-        }
-      }
-    },
-    "dutch-3": {
-      "title": "Pułapki i niebezpieczeństwa holenderskie",
-      "intro": "Ten sam pion, który kontroluje e4, eksponuje twojego króla. Naucz się przetrwać gambity, karać nieostrożne centrum i używać przełamania pionów Stonewalla.",
-      "steps": [
-        "Systemy antyholenderskie atakują sam ruch f5: gambit Stauntona, idee Gg5, g4 i h4. Odpowiedzią rzadko jest chciwość; zwykle szybki rozwój i centralna kontrgra.",
-        "Białe oferują drugiego piona przez f3. Nie trzymaj się łupu: wybierz ruch oddający go w zamian za centrum.",
-        "Dlaczego chciwość jest niebezpieczna w gambicie Stauntona?",
-        "Białe próbują natychmiastowego ataku g4 na twojego piona. Odpowiedz dokładnie, a potem oprzyj się pokusie trzymania materiału.",
-        "Białe kopiują idealne centrum przed ukończeniem rozwoju. Wykorzystaj przeciążone centrum.",
-        "Białe stworzyły zaczep przez h3, gdy twoje figury atakujące są już na miejscu. Rozbij mur obronny.",
-        "Przypomnij obronę Stauntona od pierwszego ruchu: bij raz, rozwijaj się, potem oddaj piona przez …d5.",
-        "Białe zdobyły wymarzone centrum przed rozwojem. Pokaż, dlaczego f5 i Sf6 pilnowały e4."
-      ],
-      "why": {
-        "1": "d5 oddaje materiał za solidne centrum i szybki rozwój. Otwarte linie białych tracą paliwo, a czarne zachowują zdrowszego króla i łatwiejszą grę.",
-        "2": "Gambit to wymiana: materiał za szybkość. Jeśli czarne poświęcają kolejne ruchy na zbieranie pionów, białe rozwijają się pierwsze, a eksponowany król staje się celem.",
-        "3": "Zbicie raz jest w porządku; próba utrzymania wszystkiego już nie. Po h3 zagraj d5, budując centrum i otwierając linie rozwoju zamiast wiecznie bronić luźnego piona.",
-        "4": "Sxe4 jest bezpośrednią karą. e4 atakują skoczek i pion f, a broni tylko jeden skoczek, więc czarne wygrywają walkę o centrum i zachowują aktywną grę.",
-        "5": "g4 używa piona h3 jako zaczepu. Jeśli białe zbiją, fxg4 otwiera linię f i odciąga obrońców — dokładnie tego chce atak Stonewalla.",
-        "7": "Skoczek i pion f atakują e4, a broni go tylko jeden skoczek. Czarne wymieniają skoczki i zdobywają centralnego piona."
-      },
-      "options": {
-        "2": [
-          "Każde zbicie daje białym czas i otwarte linie",
-          "Dodatkowych pionów nie da się wykorzystać w końcówce",
-          "Białe zawsze odzyskują piony, więc czarne nic nie zyskują"
-        ]
-      },
-      "theirNotes": {
-        "6": {
-          "0": "Białe zajmują centrum i otwierają gońca hetmańskiego, ale dają ci cel. Odpowiadasz …f5 i natychmiast walczysz o e4.",
-          "2": "Białe poświęcają pionka, by otworzyć linie ataku na twojego króla, ale materiał można oddać. Odpowiadasz …fxe4 bez chciwości.",
-          "4": "Białe rozwijają figury i naciskają piona e4, ale inwestują czas w atak. Odpowiadasz …Nf6 i kontynuujesz rozwój.",
-          "6": "Białe próbują gwałtownie otworzyć centrum i odzyskać piona, ale osłabiają króla. Odpowiadasz …d5 i oddajesz materiał dla bezpieczeństwa."
-        }
-      }
-    },
     "dutch-setup": {
       "title": "Zbuduj holenderską od pierwszego ruchu",
       "intro": "Holenderska zaczyna się przed rozwojem: f5 jest pierwszą decyzją. Zagraj strukturę własnymi rękami przeciw głównej linii i każdemu prawdopodobnemu systemowi antyholenderskiemu.",
       "steps": [
-        "Oto leningradzki cel: pion f5, skoczek f6, goniec g7, zroszowany król, pion d6 i hetman e8 przygotowujący …e5. Oddajesz osłonę króla za centralny kontrgry.",
+        "Oto leningradzki cel, pion f5, skoczek f6, goniec g7, zroszowany król.",
         "Zagraj własnymi rękami główną strukturę Leningrad od pierwszego ruchu.",
         "Teraz odtwórz z pamięci główną linię Leningrad.",
-        "Dlaczego zagrać …Sf6 przed wyborem między …g6 a …e6?",
         "Białe próbują antyholenderskiego Gg5. Podążaj za spokojną leningradzką odpowiedzią.",
         "Przypomnij odpowiedź na Gg5 od pierwszego ruchu.",
-        "Białe wybierają Sc3 i szybkie idee e4. Przypomnij zdecydowaną odpowiedź …d5.",
+        "Białe wybierają Sc3 i szybkie idee e4.",
         "Białe gambitują przez e4. Przypomnij zdyscyplinowaną obronę Stauntona.",
         "Białe grają spokojnie Sf3 i Gf4. Przypomnij normalną leningradzką powłokę.",
-        "Kolejność jest konkretna: najpierw f5, potem Sf6, następnie zwykle rozwój Leningrad, chyba że system przeciwnika wymaga …d5 albo gambitowej dyscypliny. Najpierw buduj; atakuj dopiero z bezpiecznym królem."
+        "Kolejność jest konkretna, najpierw f5, potem Sf6, następnie zwykle rozwój Leningrad."
       ],
-      "why": {
-        "3": "Skoczek jest użyteczny w każdej holenderskiej: wzmacnia e4 i rozwija bez ustalania centralnych pionów. Leningrad lub Stonewall wybierasz dopiero po zobaczeniu struktury białych."
-      },
-      "options": {
-        "3": [
-          "Rozwija kontrolując e4 i zachowuje obie holenderskie struktury",
-          "Wiąże czarne z Leningradem, bo zaraz muszą nastąpić …g6 i …Gg7",
-          "To głównie ruch obronny, chroniący h7, zanim nadejdzie biały hetman"
-        ]
-      },
       "notes": {
         "1": {
           "1": "f5 atakuje e4, zanim białe je zajmą.",
@@ -174,6 +33,15 @@
           "11": "d6 wspiera …e5 i kontroluje białe posunięcie e5.",
           "13": "Hetman wspiera …e5 i może później przenieść się na skrzydło królewskie."
         },
+        "3": {
+          "1": "f5 atakuje e4, zanim białe je zajmą.",
+          "3": "g6 wybiera Leningrad: goniec z g7 będzie naciskał centrum.",
+          "5": "Goniec staje się dalekosiężną centralną figurą.",
+          "7": "d6 utrzymuje zwarte centrum podczas rozwoju.",
+          "9": "Zapytaj gonca, gdzie stanie, zanim zdecyduje o wiązaniu.",
+          "11": "Teraz skoczek wychodzi bez wiązania na hetmana.",
+          "13": "Roszuj i zachowaj leningradzką powłokę."
+        },
         "4": {
           "1": "f5 atakuje e4, zanim białe je zajmą.",
           "3": "g6 wybiera Leningrad: goniec z g7 będzie naciskał centrum.",
@@ -185,28 +53,19 @@
         },
         "5": {
           "1": "f5 atakuje e4, zanim białe je zajmą.",
-          "3": "g6 wybiera Leningrad: goniec z g7 będzie naciskał centrum.",
-          "5": "Goniec staje się dalekosiężną centralną figurą.",
-          "7": "d6 utrzymuje zwarte centrum podczas rozwoju.",
-          "9": "Zapytaj gonca, gdzie stanie, zanim zdecyduje o wiązaniu.",
-          "11": "Teraz skoczek wychodzi bez wiązania na hetmana.",
-          "13": "Roszuj i zachowaj leningradzką powłokę."
-        },
-        "6": {
-          "1": "f5 atakuje e4, zanim białe je zajmą.",
           "3": "Nf6 rozwija figurę i wzmacnia kontrolę nad e4.",
           "5": "Białe mogą szybko przygotować e4, więc ustaw …d5 w centrum.",
           "7": "e6 wspiera d5 i otwiera gonca.",
           "9": "Goniec kryje ciemne pola i przygotowuje roszadę.",
           "11": "Roszuj, potem wybierz między …c5 a planem Stonewall."
         },
-        "7": {
+        "6": {
           "1": "f5 atakuje e4, zanim białe je zajmą.",
           "3": "Bij ofiarowanego piona raz; odmowa oddaje centrum za darmo.",
           "5": "Rozwijaj się i kontratakuj zamiast kurczowo trzymać piona.",
           "7": "Oddaj materiał za solidne centrum, zanim białe linie zapłoną."
         },
-        "8": {
+        "7": {
           "1": "f5 atakuje e4, zanim białe je zajmą.",
           "3": "Nf6 rozwija figurę i wzmacnia kontrolę nad e4.",
           "5": "g6 wybiera Leningrad: goniec z g7 będzie naciskał centrum.",
@@ -220,7 +79,7 @@
           "0": "Białe zajmują centrum i otwierają gońca hetmańskiego, ale dają ci cel. Odpowiadasz …f5 i natychmiast walczysz o e4.",
           "2": "Białe zdobywają przestrzeń na skrzydle hetmańskim i kontrolują d5, ale osłabiają d4. Odpowiadasz …Nf6 i kontynuujesz rozwój.",
           "4": "Białe przygotowują fianchetto i presję na długiej przekątnej, ale tracą tempo na solidność. Odpowiadasz …g6 i kwestionujesz przekątną.",
-          "6": "Białe ustawiają gońca na długiej przekątnej, ale nie mogą jeszcze atakować twojego rozluźnionego skrzydła królewskiego. Odpowiadasz …Bg7 i kończysz budowę skorupy.",
+          "6": "Białe ustawiają gońca na długiej przekątnej, ale nie mogą jeszcze atakować twojego rozluźnionego skrzydła królewskiego.",
           "8": "Białe rozwijają się i kontrolują e5, ale nie przeszkadzają w twoim ustawieniu leningradzkim. Roszujesz przed otwarciem centrum.",
           "10": "Białe zabezpieczają króla i czekają na twój plan w centrum, ale oddają inicjatywę. Odpowiadasz …d6 i przygotowujesz …e5.",
           "12": "Białe rozwijają się i walczą o kontrolę nad centrum, ale angażują skoczka, zanim napięcie zostanie rozwiązane. Odpowiadasz …Qe8, przygotowując …e5."
@@ -229,10 +88,19 @@
           "0": "Białe zajmują centrum i otwierają gońca hetmańskiego, ale dają ci cel. Odpowiadasz …f5 i natychmiast walczysz o e4.",
           "2": "Białe zdobywają przestrzeń na skrzydle hetmańskim i kontrolują d5, ale osłabiają d4. Odpowiadasz …Nf6 i kontynuujesz rozwój.",
           "4": "Białe przygotowują fianchetto i presję na długiej przekątnej, ale tracą tempo na solidność. Odpowiadasz …g6 i kwestionujesz przekątną.",
-          "6": "Białe ustawiają gońca na długiej przekątnej, ale nie mogą jeszcze atakować twojego rozluźnionego skrzydła królewskiego. Odpowiadasz …Bg7 i kończysz budowę skorupy.",
+          "6": "Białe ustawiają gońca na długiej przekątnej, ale nie mogą jeszcze atakować twojego rozluźnionego skrzydła królewskiego.",
           "8": "Białe rozwijają się i kontrolują e5, ale nie przeszkadzają w twoim ustawieniu leningradzkim. Roszujesz przed otwarciem centrum.",
           "10": "Białe zabezpieczają króla i czekają na twój plan w centrum, ale oddają inicjatywę. Odpowiadasz …d6 i przygotowujesz …e5.",
           "12": "Białe rozwijają się i walczą o kontrolę nad centrum, ale angażują skoczka, zanim napięcie zostanie rozwiązane. Odpowiadasz …Qe8, przygotowując …e5."
+        },
+        "3": {
+          "0": "Białe zajmują centrum i otwierają gońca hetmańskiego, ale dają ci cel. Odpowiadasz …f5 i natychmiast walczysz o e4.",
+          "2": "Białe unikają głównych wariantów i przygotowują się do irytowania twojego skoczka, ale zaniedbują rozwój w centrum. Odpowiadasz spokojnie …g6.",
+          "4": "Białe umacniają d4 i przygotowują rozwój, ale budują spokojnie zamiast ukarać f5. Odpowiadasz …Bg7 i kontynuujesz skorupę.",
+          "6": "Białe rozwijają się w stronę twojego odsłoniętego skrzydła królewskiego, ale nie mają bezpośredniego zagrożenia. Odpowiadasz …d6, wspierając …e5.",
+          "8": "Białe rozwijają się i spoglądają na e5, ale dają ci czas, by zadać gońcowi pytanie. Odpowiadasz …h6 i wymuszasz decyzję.",
+          "10": "Białe cofają się, utrzymując presję na skrzydle królewskim, ale tracą tempo tą samą figurą. Odpowiadasz …Nf6 i kontrolujesz e4.",
+          "12": "Białe roszują i kończą spokojne ustawienie, ale nie ukarały f5. Ty też roszujesz i porównujesz aktywność."
         },
         "4": {
           "0": "Białe zajmują centrum i otwierają gońca hetmańskiego, ale dają ci cel. Odpowiadasz …f5 i natychmiast walczysz o e4.",
@@ -245,35 +113,80 @@
         },
         "5": {
           "0": "Białe zajmują centrum i otwierają gońca hetmańskiego, ale dają ci cel. Odpowiadasz …f5 i natychmiast walczysz o e4.",
-          "2": "Białe unikają głównych wariantów i przygotowują się do irytowania twojego skoczka, ale zaniedbują rozwój w centrum. Odpowiadasz spokojnie …g6.",
-          "4": "Białe umacniają d4 i przygotowują rozwój, ale budują spokojnie zamiast ukarać f5. Odpowiadasz …Bg7 i kontynuujesz skorupę.",
-          "6": "Białe rozwijają się w stronę twojego odsłoniętego skrzydła królewskiego, ale nie mają bezpośredniego zagrożenia. Odpowiadasz …d6, wspierając …e5.",
-          "8": "Białe rozwijają się i spoglądają na e5, ale dają ci czas, by zadać gońcowi pytanie. Odpowiadasz …h6 i wymuszasz decyzję.",
-          "10": "Białe cofają się, utrzymując presję na skrzydle królewskim, ale tracą tempo tą samą figurą. Odpowiadasz …Nf6 i kontrolujesz e4.",
-          "12": "Białe roszują i kończą spokojne ustawienie, ale nie ukarały f5. Ty też roszujesz i porównujesz aktywność."
-        },
-        "6": {
-          "0": "Białe zajmują centrum i otwierają gońca hetmańskiego, ale dają ci cel. Odpowiadasz …f5 i natychmiast walczysz o e4.",
-          "2": "Białe rozwijają się i przygotowują e4, ale blokują piona c i zbyt wcześnie ujawniają plan. Odpowiadasz …Nf6 i utrzymujesz kontrolę nad e4.",
+          "2": "Białe rozwijają się i przygotowują e4, ale blokują piona c i zbyt wcześnie ujawniają plan.",
           "4": "Białe wiążą skoczka i mogą podwoić twoje piony, ale odsłaniają gońca. Odpowiadasz …d5 i zdobywasz przestrzeń w centrum.",
           "6": "Białe wspierają d4 i przygotowują rozwój, ale dają ci czas na umocnienie pozycji. Odpowiadasz …e6 i utrzymujesz zwartą strukturę Stonewalla.",
           "8": "Białe rozwijają figury i kontrolują e5, ale nie mogą łatwo wykorzystać osłabionych ciemnych pól. Odpowiadasz …Be7 i przygotowujesz roszadę.",
           "10": "Białe patrzą na h7 i aktywnie rozwijają figury, ale nadal brakuje im presji w centrum. Rosujesz, zanim pojawi się jakakolwiek ofiara."
         },
-        "7": {
+        "6": {
           "0": "Białe zajmują centrum i otwierają gońca hetmańskiego, ale dają ci cel. Odpowiadasz …f5 i natychmiast walczysz o e4.",
           "2": "Białe poświęcają pionka, by otworzyć linie ataku na twojego króla, ale materiał można oddać. Odpowiadasz …fxe4 bez chciwości.",
           "4": "Białe rozwijają figury i naciskają piona e4, ale inwestują czas w atak. Odpowiadasz …Nf6 i kontynuujesz rozwój.",
           "6": "Białe próbują gwałtownie otworzyć centrum i odzyskać piona, ale osłabiają króla. Odpowiadasz …d5 i oddajesz materiał dla bezpieczeństwa."
         },
-        "8": {
+        "7": {
           "0": "Białe zajmują centrum i otwierają gońca hetmańskiego, ale dają ci cel. Odpowiadasz …f5 i natychmiast walczysz o e4.",
           "2": "Białe rozwijają się spokojnie i kontrolują e5, ale nie atakują bezpośrednio f5. Odpowiadasz …Nf6 i wzmacniasz e4.",
-          "4": "Białe rozwijają figury poza łańcuchem pionów i patrzą na c7 oraz e5, ale opóźniają napięcie w centrum. Odpowiadasz …g6 i budujesz leningradzką strukturę.",
+          "4": "Białe rozwijają figury poza łańcuchem pionów i patrzą na c7 oraz e5, ale opóźniają napięcie w centrum.",
           "6": "Białe umacniają d4 i przygotowują rozwój, ale budują spokojnie zamiast ukarać f5. Odpowiadasz …Bg7 i kontynuujesz skorupę.",
           "8": "Białe rozwijają figury w stronę skrzydła królewskiego, ale nadal nie tworzą bezpośredniego zagrożenia. Odpowiadasz …d6 i przygotowujesz …e5.",
           "10": "Białe roszują i kończą spokojne ustawienie, ale nie ukarały f5. Ty też roszujesz i porównujesz aktywność."
         }
+      }
+    },
+    "dutch-1": {
+      "title": "Holenderska: wyzwanie e4",
+      "intro": "Holenderska zaczyna walkę o e4 już w pierwszym ruchu. Poznaj zyski i osłabienia f5 oraz różnicę między Leningradem a Stonewallem.",
+      "steps": [
+        "f5 jest ruchem bojowym.",
+        "Leningrad to królewskoindyjskie ustawienie z już zagranym f5: goniec g7, roszada, d6, skoczek f6.",
+        "Wybierz ruch hetmanem przygotowujący centralne przełamanie bez dalszego osłabiania króla.",
+        "Zbiłeś raz; teraz wybierz właściwego ducha obrony.",
+        "Zajmij pole, wokół którego zbudowano całą strukturę.",
+        "Se4 używa posterunku, zanim białe go wymienią lub podkopie."
+      ],
+      "why": {
+        "2": "He8 wspiera …e5, zachowując elastyczność hetmana; czasem potem przechodzi na h5. Przygotowujesz przełamanie figurami, zanim zobowiążesz kolejnego piona.",
+        "3": "Sf6 rozwija i kontratakuje zamiast kurczowo trzymać piona. Przeciw gambitom oddawaj materiał za rozwój i kontrolę centrum, zanim inicjatywa białych się zapali.",
+        "4": "Se4 używa posterunku, zanim białe go wymienią lub podkopie. Łączy też hetmana i gonca z ideami ataku."
+      }
+    },
+    "dutch-2": {
+      "title": "Plany holenderskiej środkowej",
+      "intro": "Obie struktury holenderskie są systemami ataku, ale atak trzeba zbudować. Poznaj moment przełamania e5, ruchy figur Stonewalla na skrzydło królewskie i to, co białe chcą wymienić.",
+      "steps": [
+        "W Leningradzie najpierw rozwój, potem przełamanie.",
+        "Uderz teraz.",
+        "Atak Stonewalla buduje się najpierw figurami: skoczek e4, skoczek d7, hetman w stronę h6.",
+        "Wprowadź hetmana do ataku.",
+        "Rozwiń się z presją.",
+        "Sc6 rozwija się w stronę d4 i e5, utrzymując długą przekątną."
+      ],
+      "why": {
+        "1": "e5 jest nagrodą Leningradu. Nawet jeśli pion zostanie wymieniony, czarne zyskują wpływ w centrum, otwierają długą przekątną i uwalniają figury do aktywnej gry.",
+        "3": "Hh6 atakuje h2 i współgra z gońcem na d6. To jeszcze nie mat, ale każdy kolejny atakujący zmusza białe do pasywnych pól.",
+        "4": "Sc6 rozwija się w stronę d4 i e5, utrzymując długą przekątną. W Leningrad aktywność figur jest ważniejsza niż estetyka pionów."
+      }
+    },
+    "dutch-3": {
+      "title": "Pułapki i niebezpieczeństwa holenderskie",
+      "intro": "Ten sam pion, który kontroluje e4, eksponuje twojego króla. Naucz się przetrwać gambity, karać nieostrożne centrum i używać przełamania pionów Stonewalla.",
+      "steps": [
+        "Systemy antyholenderskie atakują sam ruch f5: gambit Stauntona, idee Gg5, g4 i h4.",
+        "Nie trzymaj się łupu.",
+        "Odpowiedz dokładnie, a potem oprzyj się pokusie trzymania materiału.",
+        "Białe kopiują idealne centrum przed ukończeniem rozwoju. Wykorzystaj przeciążone centrum.",
+        "Rozbij mur obronny.",
+        "Pokaż, dlaczego f5 i Sf6 pilnowały e4.",
+        "Skoczek i pion f atakują e4, a broni go tylko jeden skoczek."
+      ],
+      "why": {
+        "1": "d5 oddaje materiał za solidne centrum i szybki rozwój. Otwarte linie białych tracą paliwo, a czarne zachowują zdrowszego króla i łatwiejszą grę.",
+        "2": "Zbicie raz jest w porządku; próba utrzymania wszystkiego już nie. Po h3 zagraj d5, budując centrum i otwierając linie rozwoju zamiast wiecznie bronić luźnego piona.",
+        "3": "Sxe4 jest bezpośrednią karą. e4 atakują skoczek i pion f, a broni tylko jeden skoczek, więc czarne wygrywają walkę o centrum i zachowują aktywną grę.",
+        "4": "g4 używa piona h3 jako zaczepu. Jeśli białe zbiją, fxg4 otwiera linię f i odciąga obrońców — dokładnie tego chce atak Stonewalla.",
+        "5": "Skoczek i pion f atakują e4, a broni go tylko jeden skoczek. Czarne wymieniają skoczki i zdobywają centralnego piona."
       }
     }
   },

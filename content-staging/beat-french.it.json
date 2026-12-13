@@ -4,33 +4,15 @@
       "title": "Battere la Francese: la Tarrasch fin dalla prima mossa",
       "intro": "La Francese costruisce un muro e colpisce d4 con …c5. Tu rispondi con la Tarrasch: 3.Nd2 sostiene e4, mantiene c3 libera ed evita il pin …Bb4. Gioca le linee principali con la scacchiera, poi a memoria.",
       "steps": [
-        "Il tuo obiettivo: un cavallo su d4, un alfiere su b5 e il pedone d5 del Nero isolato su una colonna aperta. La Tarrasch scambia i pedoni c, poi mette sotto pressione d5 con ogni pezzo.",
-        "Il Nero gioca …c5 subito. Segui le frecce e leggi entrambi i piani.",
+        "Il tuo obiettivo, un cavallo su d4.",
+        "Il Nero gioca …c5 subito.",
         "La linea principale con …c5 a memoria.",
-        "Perché 3.Nd2 invece di 3.Nc3 nella Francese?",
-        "Il Nero si sviluppa con …Nf6. Il centro diventa una catena: gioca e5 e costruisci dietro di essa.",
+        "Il Nero si sviluppa con …Nf6.",
         "La catena con …Nf6 a memoria.",
-        "Il Nero cattura su e4. A memoria: ricattura, scambia su f6, sviluppa.",
-        "Il Nero scambia su d4. A memoria: ricattura, poi evita la forchetta …Qa5+.",
-        "Una regola vale per tutte e quattro le linee: sviluppa i cavalli, sostieni e4 e fai pagare al Nero …c5 o …dxe4 aprendo una colonna. Il muro della Francese è forte solo finché resta chiuso.",
-        "Nella posizione a catena, perché il Bianco attacca d4 ed e6 invece del re?"
+        "Il Nero cattura su e4.",
+        "Il Nero scambia su d4.",
+        "Una regola vale per tutte e quattro le linee, sviluppa i cavalli."
       ],
-      "why": {
-        "3": "3.Nc3 invita …Bb4 e la tempesta di pedoni della Winawer. 3.Nd2 mantiene mobile il pedone c e difeso il pedone e4, così la rottura …c5 del Nero costa una struttura di pedoni, non un pezzo.",
-        "9": "Una catena è forte solo quanto la sua base. Colpisci d4 con …c5 e tutta la struttura si allenta; poi i pedoni e6/d6 diventano bersagli per le torri e il cavallo f3."
-      },
-      "options": {
-        "3": [
-          "Sostiene e4, mantiene c3 libera per il pedone ed evita il pin …Bb4",
-          "Prepara Cb3 e c4, puntando presto il cavallo sulla casa c5",
-          "Tiene aperta la diagonale dell’alfiere c1 così può arrivare subito in g5"
-        ],
-        "9": [
-          "La base della catena è d4 e la sua testa è e5; fai pressione sulla base, poi sui pedoni arretrati",
-          "Perché il re nero è sempre al sicuro dietro il pedone e6, quindi attaccarlo è inutile",
-          "Perché solo gli alfieri potrebbero raggiungere il re, e il pedone bianco e5 li blocca"
-        ]
-      },
       "notes": {
         "1": {
           "0": "Prendi il centro; la Francese colpirà d4, quindi e4 deve essere pronta ad avanzare.",
@@ -54,7 +36,7 @@
           "14": "Arrocca prima di aprire la posizione; il re deve essere al sicuro per il mediogioco.",
           "16": "Il cavallo si sposta e punta c5/d4; l'alfiere in c5 è il bersaglio."
         },
-        "4": {
+        "3": {
           "0": "e4: il Francese inizia allo stesso modo.",
           "2": "d4 costruisce il centro prima che arrivi …c5.",
           "4": "Nd2: il cavallo Tarrasch, pronto a sostenere e4.",
@@ -67,7 +49,7 @@
           "18": "Il cavallo torna in f3, copre d4 e attacca i pedoni arretrati e6/d6.",
           "20": "Arrocca: il re lascia il centro prima che la posizione si apra."
         },
-        "5": {
+        "4": {
           "0": "e4: il Francese inizia allo stesso modo.",
           "2": "d4 costruisce il centro prima che arrivi …c5.",
           "4": "Nd2: il cavallo Tarrasch, pronto a sostenere e4.",
@@ -80,7 +62,7 @@
           "18": "Il cavallo ritorna in f3, coprendo d4 e attaccando i pedoni arretrati e6/d6.",
           "20": "Arrocco: il re lascia il centro prima che la posizione si apra."
         },
-        "6": {
+        "5": {
           "0": "e4.",
           "2": "d4 rivendica il centro.",
           "4": "Nd2 mantiene la struttura Tarrasch.",
@@ -90,7 +72,7 @@
           "12": "L'alfiere prende la diagonale b1–h7 e punta all'ala di re.",
           "14": "Arrocco e collega le torri."
         },
-        "7": {
+        "6": {
           "0": "e4.",
           "2": "d4.",
           "4": "Nd2.",
@@ -124,6 +106,19 @@
           "15": "Il Nero sviluppa il cavallo verso f5/g6, dove può bloccare o attaccare d4.",
           "17": "Il Nero riporta indietro l'alfiere, mantenendolo sulla diagonale a7–g1."
         },
+        "3": {
+          "1": "Il Nero prepara …d5.",
+          "3": "Il Nero conquista il centro.",
+          "5": "Il Nero sviluppa e attacca e4, invitandoti ad avanzare o difendere.",
+          "7": "Il Nero ritira il cavallo e prepara …c5 contro la tua catena.",
+          "9": "Il Nero colpisce la base della catena: il contro standard della Francese.",
+          "11": "Il Nero aggiunge un secondo attaccante su d4.",
+          "13": "Il Nero scambia su d4 per allentare la catena.",
+          "15": "Il Nero attacca la testa della catena con il secondo colpo della Francese.",
+          "17": "Il Nero ricattura e sfida il tuo pedone e5.",
+          "19": "Il Nero sviluppa e punta h2, preparandosi ad arroccare.",
+          "21": "Il Nero arrocca; inizia la corsa tra i due re."
+        },
         "4": {
           "1": "Il Nero prepara …d5.",
           "3": "Il Nero conquista il centro.",
@@ -140,19 +135,6 @@
         "5": {
           "1": "Il Nero prepara …d5.",
           "3": "Il Nero conquista il centro.",
-          "5": "Il Nero sviluppa e attacca e4, invitandoti ad avanzare o difendere.",
-          "7": "Il Nero ritira il cavallo e prepara …c5 contro la tua catena.",
-          "9": "Il Nero colpisce la base della catena: il contro standard della Francese.",
-          "11": "Il Nero aggiunge un secondo attaccante su d4.",
-          "13": "Il Nero scambia su d4 per allentare la catena.",
-          "15": "Il Nero attacca la testa della catena con il secondo colpo della Francese.",
-          "17": "Il Nero ricattura e sfida il tuo pedone e5.",
-          "19": "Il Nero sviluppa e punta h2, preparandosi ad arroccare.",
-          "21": "Il Nero arrocca; inizia la corsa tra i due re."
-        },
-        "6": {
-          "1": "Il Nero prepara …d5.",
-          "3": "Il Nero conquista il centro.",
           "5": "Il Nero prende il pedone e4, lo scambio centrale della Francese.",
           "7": "Il Nero sviluppa e prepara …Ngf6 per sfidare il cavallo in e4.",
           "9": "Il Nero sviluppa e attacca di nuovo e4.",
@@ -160,7 +142,7 @@
           "13": "Il Nero sviluppa e prepara l'arrocco.",
           "15": "Il Nero arrocca; la posizione è simmetrica ma il tuo alfiere è più attivo."
         },
-        "7": {
+        "6": {
           "1": "Il Nero prepara …d5.",
           "3": "Il Nero rivendica il centro.",
           "5": "Il Nero colpisce subito d4.",
@@ -175,115 +157,25 @@
       "title": "Batti la Francese: gioca contro il pedone isolato",
       "intro": "Lo scambio centrale della Francese lascia al Nero un pedone in d5 senza un pedone compagno. Quel pedone non è debole di per sé — è debole quando i tuoi pezzi controllano la casa davanti a esso.",
       "steps": [
-        "Il pedone isolato in d5. Non può essere difeso da un altro pedone, quindi ha bisogno dei pezzi. Il tuo compito è bloccare la casa d4, accumulare pressione su d5 e scambiare pezzi — il finale rende la debolezza permanente.",
-        "Il piano: Re1, Be3 o Bg5, e Nb3–d4. La torre in e1 sostiene la rottura e5; l'alfiere inchioda il cavallo in c6; il cavallo in d4 blocca la casa davanti al pedone.",
-        "Perché scambiare pezzi è buono per il Bianco qui?",
-        "Il Nero ha appena riportato l'alfiere in d6. Trova la mossa di torre che conquista la colonna e.",
-        "Contro la catena, il bersaglio cambia: la base d4 e i pedoni arretrati e6/d6. Usa la colonna c e la colonna e, e solo dopo cerca il re.",
-        "Qual è l'ordine corretto contro una catena di pedoni?",
-        "Ricostruisci a memoria l'intera linea principale e fermati sulla posizione con il pedone isolato."
+        "Il pedone isolato in d5.",
+        "Il piano: Re1, Be3 o Bg5, e Nb3–d4.",
+        "Trova la mossa di torre che conquista la colonna e.",
+        "Contro la catena, il bersaglio cambia: la base d4 e i pedoni arretrati e6/d6."
       ],
       "why": {
-        "2": "Un pedone isolato è un fastidio nel mediogioco e un peso nel finale. Scambia i pezzi che difendono d5, tieni una torre e un cavallo, e il pedone cade o resta congelato per sempre.",
-        "3": "Re1 conquista la colonna e prima che il Nero possa contestarla. Sostiene e5, protegge il pedone e4 e prepara il raddoppio con la donna — la pressione standard contro il pedone isolato.",
-        "5": "La base d4 sostiene la testa e5. Mina d4 con idee …c5 o c3, e la testa perde il suo sostegno. È la stessa logica che il Nero usa contro di te — ora la usi tu per primo."
-      },
-      "options": {
-        "2": [
-          "Ogni scambio lascia al pedone d5 del Nero meno difensori, e il finale lo espone",
-          "Perché il Bianco è indietro nello sviluppo, e ogni cambio riduce il vantaggio nero in attività",
-          "Perché l’alfiere francese è cattivo in ogni struttura, e i cambi lasciano il Nero bloccato con lui"
-        ],
-        "5": [
-          "Attacca prima la base, poi la testa — la base sostiene tutto",
-          "Attacca prima la testa: caduto il pedone avanzato, la base non regge più",
-          "Cambia subito tutti i pedoni, perché le posizioni aperte favoriscono sempre l’attaccante"
-        ]
-      },
-      "notes": {
-        "6": {
-          "0": "Occupare il centro; il Francese colpirà d4, quindi e4 deve essere pronto ad avanzare.",
-          "2": "Costruisci il grande centro prima che …c5 del Nero lo colpisca.",
-          "4": "Il cavallo Tarrasch: sostiene e4, mantiene c3 libero per il pedone ed evita l'inchiodatura …Bb4.",
-          "6": "Il secondo cavallo sostiene d4 e prepara e5 se il Nero lo permette.",
-          "8": "Scambia su d5: il pedone del Nero lascia il centro e d5 diventa il bersaglio.",
-          "10": "L'alfiere inchioda il cavallo c6 e mette pressione sul pedone d5.",
-          "12": "Prendi il pedone c5: l'alfiere del Nero deve ricatturare e d5 rimane isolato.",
-          "14": "Arrocca prima di aprire la posizione; il re deve essere al sicuro per il mediogioco.",
-          "16": "Il cavallo si sposta e mira a c5/d4; l'alfiere su c5 è il bersaglio."
-        }
-      },
-      "theirNotes": {
-        "6": {
-          "1": "Il Nero prepara …d5 e per ora tiene l'alfiere c8 dietro la catena.",
-          "3": "Il Nero rivendica il centro e sfida e4.",
-          "5": "Il Nero colpisce subito la base del tuo centro — il principale break del Francese.",
-          "7": "Il Nero si sviluppa e aggiunge un secondo attaccante a d5/d4.",
-          "9": "Il Nero ricattura con il pedone, mantenendo un pedone centrale ma lasciando d5 solo.",
-          "11": "Il Nero si sviluppa attivamente e mira a h2; l'alfiere sostiene anche le idee …c5.",
-          "13": "Il Nero ricattura verso il centro e accetta un pedone d5 isolato.",
-          "15": "Il Nero sviluppa il cavallo verso f5/g6, dove può bloccare o attaccare d4.",
-          "17": "Il Nero riporta l'alfiere indietro, tenendolo sulla diagonale a7–g1."
-        }
+        "2": "Re1 conquista la colonna e prima che il Nero possa contestarla. Sostiene e5, protegge il pedone e4 e prepara il raddoppio con la donna — la pressione standard contro il pedone isolato."
       }
     },
     "beat-french-2": {
       "title": "Batti il Francese: la forchetta di donna e la colonna e",
       "intro": "Il giocatore del Francese ha una trappola preferita — la forchetta …Qa5+ — e un incubo ricorrente — la colonna e e la diagonale h7. Impara a riconoscere la forchetta, poi scaglia l'incubo contro il Nero.",
       "steps": [
-        "La forchetta …Qa5+. La donna del Nero dà scacco in a5 e, dopo Bd2, …Qe5 colpisce entrambi i cavalli. Compare ogni volta che il Bianco gioca Bg5 troppo presto e i cavalli d4/e4 perdono la loro copertura.",
-        "Il Bianco ha appena giocato Bg5. Qual è la confutazione del Nero?",
-        "Prendi la strada sicura: ricattura su d4, scambia su f6 e mantieni i cavalli coperti.",
-        "L'ultima mossa del Nero …b6 era naturale. Trova il doppio attacco sulla colonna e.",
-        "Perché …b6 perde una torre qui?",
-        "Due lezioni francesi in una: non lasciare mai che la forchetta …Qa5+ catturi i tuoi cavalli centrali e conta sempre la diagonale a8–h1 prima che il Nero giochi …b6. La stessa geometria vince e perde partite.",
-        "Qual è il filo conduttore in entrambe le trappole francesi?"
+        "La forchetta …Qa5+. La donna del Nero dà scacco in a5 e, dopo Bd2, …Qe5.",
+        "Trova il doppio attacco sulla colonna e.",
+        "Due lezioni francesi in una."
       ],
       "why": {
-        "1": "Lo scacco guadagna un tempo e la donna arriva su e5 con un doppio attacco. La lezione non è «non giocare mai Bg5» — è «conta i difensori dei tuoi cavalli centrali prima di inchiodare».",
-        "3": "Qe4! colpisce h7 e la torre a8 contemporaneamente. L'alfiere su d3 copre h7, quindi …g6 è forzata, e Qxa8 cattura la torre. …b6 del giocatore del Francese è la mossa che apre la diagonale.",
-        "4": "L'ordine delle mosse è l'intera trappola. …b6 va bene una volta che …Bb7 è pronto; giocata una mossa troppo presto, lascia la torre a8 dietro la diagonale aperta. La forchetta di donna fa il resto.",
-        "6": "Le trappole francesi sono trappole di geometria: le diagonali a4–e8 e a8–h1. Tieni il re e la donna lontani da esse finché i tuoi pezzi non sono sviluppati, e le trappole scompaiono."
-      },
-      "options": {
-        "1": [
-          "Lo scacco in a5 forza Bd2, poi la donna arriva in e5 e colpisce entrambi i cavalli centrali",
-          "La donna va in d6 e attacca il cavallo in d4, che il Bianco non riesce a difendere in tempo",
-          "L’alfiere si sviluppa tranquillo in d7, e il Nero arrocca prima che l’inchiodatura conti"
-        ],
-        "4": [
-          "Apre la diagonale a8–h1 prima che l'alfiere c8 possa occuparla, e Qe4 colpisce sia h7 che a8",
-          "Permette subito Dxb6, perché il pedone b6 è difeso solo da un pedone inchiodato",
-          "Intrappola la donna nera dopo Cc4, e il Nero deve cedere la torre per liberarla"
-        ],
-        "6": [
-          "Uno scacco di donna o una forchetta di donna su una diagonale aperta decidono la partita prima che lo sviluppo sia completato",
-          "Prendere pedoni vince sempre contro la Francese, perché il Nero è troppo lento per punire",
-          "L’alfiere cattivo è irrilevante: entrambe le trappole funzionano solo perché il Nero arrocca troppo presto"
-        ]
-      },
-      "notes": {
-        "2": {
-          "0": "e4.",
-          "2": "d4.",
-          "4": "Nd2.",
-          "6": "Il secondo cavallo sostiene d4.",
-          "8": "Ricattura: il cavallo in d4 è una roccia, e …dxe4 non vincerà un pedone.",
-          "10": "Ricattura: il cavallo in e4 colpisce f6 e d6.",
-          "12": "Cambia prima che il Nero si districhi; la ricattura di donna blocca la diagonale d8–h4.",
-          "14": "Il cavallo punta a c7/d6 e si allontana dalle idee …Qe5."
-        }
-      },
-      "theirNotes": {
-        "2": {
-          "1": "Il Nero prepara …d5.",
-          "3": "Il Nero rivendica il centro.",
-          "5": "Il Nero colpisce subito d4.",
-          "7": "Il Nero cambia in d4 per aprire la colonna c e liberare la posizione.",
-          "9": "Il Nero prende il pedone e4, sperando che la ricattura di cavallo lasci d4 debole.",
-          "11": "Il Nero si sviluppa e attacca e4.",
-          "13": "Il Nero ricattura con la donna, mantenendo i pedoni intatti ma esponendo la donna."
-        }
+        "1": "Qe4! colpisce h7 e la torre a8 contemporaneamente. L'alfiere su d3 copre h7, quindi …g6 è forzata, e Qxa8 cattura la torre."
       }
     }
   },

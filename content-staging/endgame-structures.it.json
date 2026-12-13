@@ -4,315 +4,132 @@
       "title": "Est-Indiana: il cambio di donne con dxe5",
       "intro": "Nella Difesa indiana di re e in Battere l’Est Indiana, il Bianco può rispondere a ...e5 con dxe5 dxe5 e cambiare le donne. Sembra patta, ma la lotta è per d5 e d6, e l’alfiere nero di g7 sbatte contro il proprio pedone e5.",
       "steps": [
-        "Dopo dxe5 dxe5 Qxd8 Rxd8, Nd5 salta dentro e attacca c7. Se il Nero cattura, cxd5 dà al Bianco un pedone d protetto da e4 e più spazio sull’ala di donna. L’alfiere di g7 guarda il proprio pedone e5: un alfiere cattivo.",
-        "Stessa famiglia, altro piano: il pedone c5 toglie per sempre b6 e d6 al Nero. Senza donne, niente scaccia i cavalli bianchi da quei buchi. Portali con Nb3–a5 e Nc3–a4–b6; il re resta al sicuro in b1.",
-        "Muove il Bianco. Scegli il momento per cambiare le donne.",
-        "Muove il Bianco. Il pedone c5 è tutta la morsa. Proteggilo.",
-        "Muove il Bianco. Il cavallo nero in f4 è il suo unico pezzo attivo.",
-        "Muove il Bianco. Apri una colonna sull’ala di donna, dove i pedoni neri sono deboli.",
-        "Muove il Bianco. Il cambio in d5 alla 9ª mossa ha lasciato al Bianco un pedone d passato. Spingilo, poi vinci materiale.",
-        "Le donne non ci sono più e i pedoni sembrano simmetrici. Perché il Bianco ha comunque il gioco più facile?"
+        "Scambia le donne in una morsa duratura: c5 nega b6 e d6.",
+        "Scambia le donne ora: Dxc7.",
+        "Donne via. La morsa tiene i buchi b6 e d6."
       ],
       "why": {
-        "2": "L’alfiere di f8 attacca la tua donna. Qxc7 Nxc7 porta a un finale in cui nessun pedone nero potrà mai coprire b6 o d6; poi Na5 e Na4 vanno verso b6 mentre c5 tiene la morsa. Qd2? tiene le donne e dà al Nero il tempo di riorganizzarsi e rompere con ...b6.",
-        "3": "Il cavallo di e6 e l’alfiere di f8 mirano entrambi a c5. b4 lo protegge con un pedone, così il cavallo di b6 e la casa d6 restano del Bianco per il resto della partita. Na4?! tiene i pezzi occupati a difendere c5 invece di attaccare.",
-        "4": "Bxf4 exf4 dà l’alfiere per eliminare il miglior pezzo nero, e il cavallo di b6 ottiene subito d7: Nd7 forchetta f6 e b8. Kc2?! è naturale ma lascia il cavallo di f4 a premere su g2 e d3.",
-        "5": "a4 attacca b5, il sostegno del pedone nero c5. Dopo ...bxa4 bxa4 la colonna b si apre per le torri bianche e c5 e a6 diventano bersagli. g4?! gioca sull’ala sbagliata, dove i pedoni neri sono solidi.",
-        "6": "d6 minaccia d7, quindi il Nero deve cambiare una coppia di torri; Rxb7+ e Rxh7 portano poi l’ultima torre in settima, che mangia h7 e protegge il pedone di lato. h4?! è troppo lento: il Nero porta la torre in d7 e blocca.",
-        "7": "Il pedone e5 sta su una casa scura e chiude il proprio alfiere, e il cavallo di d5 attacca c7; scacciarlo con ...c6 cede d6 per sempre. Le torri nere possono contendere la colonna d, e senza donne non c’è attacco su h7."
-      },
-      "options": {
-        "7": [
-          "L’alfiere di g7 sbatte su e5, e d5 è un avamposto forte",
-          "Il re bianco arrocca lungo e attacca il pedone h7",
-          "Le torri nere non contendono mai la colonna d"
-        ]
+        "1": "Dxc7 Cxc7 porta a un finale senza pedone che copra b6 o d6. I cavalli ci vanno."
       }
     },
     "endgame-structures-d5-wedge": {
       "title": "Il cuneo in d5 senza donne",
       "intro": "Quando il Bianco risponde a ...c5 o ...e5 con d5, un cuneo di pedoni divide la scacchiera: la Benoni e la Benoni ceca che incontri in Battere l’Est Indiana, e le linee con d5 della Difesa indiana di re. Senza donne, il Nero perde l’attacco sull’ala di re e si tiene il pedone debole d6.",
       "steps": [
-        "Il cuneo della Benoni ceca dopo il cambio di donne. Il re bianco va in d2 al sicuro. Il piano è a3 e b4: aprire l’ala di donna, dove il Bianco ha spazio, e piazzare un cavallo in b5. La risposta nera è la leva ...f5, quindi tieni ben protetto e4.",
-        "Cosa lascia il cuneo al Nero nel finale: d6 bloccato dietro e5 e un pedone a isolato. Nc4 attacca d6 da una casa che nessun pedone può toccare, e la torre sulla colonna a aperta attacca a7. Due bersagli sfiancano un solo difensore.",
-        "Muove il Bianco. L’ala di donna nera dorme ancora. Colpisci la catena.",
-        "Muove il Bianco. Il cavallo in a4 è fuori gioco. Cambialo con qualcosa di utile.",
-        "Muove il Bianco. I cambi sulla colonna a hanno lasciato un buco. Sfruttalo.",
-        "Muove il Bianco. g5 ha fissato h7. Porta la torre libera e poi il cavallo.",
-        "Muove il Bianco. Vinci il pedone a7 offrendo il cavallo.",
-        "Le donne sono cambiate nel cuneo. Quale pedone nero è il bersaglio a lungo termine del Bianco?"
+        "Il cuneo divide la scacchiera. Colpisci la base e5 prima della coordinazione.",
+        "Colpisci la base: f4.",
+        "Base colpita. d6 resta il bersaglio del Bianco."
       ],
       "why": {
-        "2": "f4 attacca e5, la base della catena nera, prima che il cavallo di b8 e l’alfiere di c8 entrino in gioco. Dopo ...exf4 e l’arrocco, Rxf4 attacca f5 e può passare in h4 contro il cavallo di h6. Anche h4 è corretta, ma lascia intatta la catena nera.",
-        "3": "Nxb6 Qxb6 cambia il cavallo isolato con il miglior difensore nero di c4. Poi Be3 guadagna un tempo sulla donna e Nd2–c4 pianta un cavallo davanti a d6. Nb2?! tiene un cavallo passivo e lascia che il cavallo nero di b6 controlli c4.",
-        "4": "Nb5 entra nel buco creato dai cambi sull’ala di donna: attacca d6 e c7, e nessun pedone nero può scacciarlo. Rxb7+? prende un pedone, ma dopo ...Bxb7 Rxb7+ il Bianco ha dato una torre per un alfiere e un pedone.",
-        "5": "Rh1 sposta la torre inattiva sulla colonna h contro h7, e dopo ...Rf7 Nb5 attacca di nuovo d6: due fronti per un solo re nero. Bd1?! difende solo f3 e lascia la torre nera libera di girare sulla terza traversa.",
-        "6": "Na3 sfida il cavallo di b5, l’unico pezzo attivo del Nero. Dopo ...Nxa3 Rxa7+ e Rxa3 il Bianco ha un pedone pulito in più e un pedone b passato. Na5?! punta a c6 ma lascia il cavallo di b5 a difendere a7.",
-        "7": "d6 non può mai avanzare finché e5 e d5 lo bloccano, e nessun pedone nero può coprire c4 o b5. e5 è difeso da d6, quindi f4 si limita a cambiarlo. h7 diventa un bersaglio solo quando il Bianco lo fissa con g5."
-      },
-      "options": {
-        "7": [
-          "d6: bloccato dietro e5, attaccato da c4 e b5",
-          "e5: f4 lo attacca e più avanti lo vince e basta",
-          "h7: la colonna h si apre e la torre lo mangia"
-        ]
+        "1": "f4 colpisce e5, la base della catena. Segue l'arrocco; la torre colpisce f5 e gira verso h4."
       }
     },
     "endgame-structures-conceded-centre": {
       "title": "Quando il Nero cede il centro",
       "intro": "Nell’Est-Indiana con fianchetto (Difesa indiana di re, Battere l’Est Indiana) il Nero a volte cambia i suoi pedoni centrali. Il Bianco tiene il pedone e e, con il pedone f accanto, ha una maggioranza mobile: f4 ed e5 guadagnano spazio e chiudono l’alfiere di g7.",
       "steps": [
-        "Il Nero non ha più pedoni d né e. e4 e il pedone f bianchi formano l’unica maggioranza centrale: f4, poi e5, guadagna spazio e scaccia i cavalli neri. La maggioranza nera sull’ala di donna è lenta e l’alfiere di g7 sbatterà contro un muro in e5.",
-        "Con il pedone in e5, d6 è la casa d’ingresso: nessun pedone nero può coprirla. Le torri si raddoppiano sulla colonna d e un cavallo punta a d6 passando per e4. I cambi aiutano il Bianco, perché l’alfiere nero resta chiuso.",
-        "Muove il Bianco. Il cavallo in e5 è il miglior pezzo nero.",
-        "Muove il Bianco. Un cavallo è saltato in g4. Guadagna tempo su di lui.",
-        "Muove il Bianco. e4 è attaccato due volte.",
-        "Muove il Bianco. La tua torre è già in d6. Sostienila.",
-        "Muove il Bianco. Cambia verso un finale di pezzi minori, poi porta il secondo cavallo.",
-        "Il Nero non ha più pedoni centrali. Qual è la carta principale del Bianco?"
+        "Nessun pedone centrale a fermarti. f4 ed e5 avanzano.",
+        "Scaccia il cavallo: f4.",
+        "Maggioranza centrale in marcia. L'alfiere nemico è chiuso fuori."
       ],
       "why": {
-        "2": "f4 scaccia il cavallo da e5 e allinea e4 e f4 per la spinta e5. f3?! difende e4 ma lascia il cavallo sulla sua casa centrale per sempre.",
-        "3": "h3 costringe il cavallo ad andarsene subito: ...Nh6 lo mette sul bordo, così il Nero ha giocato ...c5, e dopo Bxf6 Nxf6 e5 i pedoni avanzano guadagnando tempi. e5? subito lascia il cavallo in g4, che attacca e3 e f2.",
-        "4": "e5 salva il pedone attaccando il cavallo di f6, guadagna spazio e apre la grande diagonale perché gli alfieri campochiaro si cambino. Rad1? permette al Nero di prendere in e4 gratis.",
-        "5": "Rfd1 raddoppia sulla colonna: se il Nero cambia in d6, una torre bianca riprende e la controlla ancora. Rc6?! va a prendere c5 ma consegna la colonna d al Nero.",
-        "6": "I due cambi di torri lasciano due cavalli contro cavallo e un alfiere che sbatte su e5. N2c3 va verso d5, mirando a b6 e c7. Kf2?! tiene le torri e lascia al Nero la contesa della colonna d.",
-        "7": "L’unica maggioranza bianca è al centro e sull’ala di re: f4 ed e5 guadagnano spazio, scacciano i cavalli e spengono l’alfiere di g7. Sull’ala di donna il Nero ha tre pedoni contro due, quindi non arriverà nessun pedone passato bianco, e ...Bb7 può cambiare l’alfiere."
-      },
-      "options": {
-        "7": [
-          "I pedoni e ed f: avanzano e guadagnano spazio",
-          "I pedoni a e b: presto faranno un pedone passato",
-          "L’alfiere di g2: il Nero non può mai cambiarlo"
-        ]
+        "1": "f4 scaccia il miglior cavallo e prepara e5. L'alfiere in g7 urta il muro di pedoni."
       }
     },
     "endgame-structures-benko": {
       "title": "Il finale Benko: un pedone in meno, colonne aperte",
       "intro": "Dopo 1.d4 Nf6 2.c4 c5 3.d5 b5 il Nero dà un pedone in cambio delle colonne a e b aperte: il Gambetto Benko, che nasce dalle linee con ...c5 di Battere l’Est Indiana. Il suo segreto: la pressione sopravvive al cambio di donne, quindi il Nero cambia le donne volentieri.",
       "steps": [
-        "Le donne non ci sono più e il Nero ha un pedone in meno, eppure è il Bianco a soffrire. Le torri sulle colonne a e b attaccano a3 e b2, l’alfiere di g7 spazza la grande diagonale fino a c3, e il re nero andrà in f8 a coprire il centro.",
-        "Giochi con il Nero. Metti le torri dove il pedone del gambetto ha aperto linee.",
-        "Giochi con il Nero. Offri il cambio che il Bianco preferirebbe evitare.",
-        "Giochi con il Nero. Recupera il pedone del gambetto.",
-        "Giochi con il Nero. Forza il cambio di donne alle tue condizioni.",
-        "Giochi con il Nero. Mina il pedone che sostiene d5.",
-        "Il Nero ha un pedone in meno dopo il cambio di donne. Che cosa gli dà gioco sufficiente?"
+        "Pedone in meno, colonne aperte. Le torri premono a3 e b2 per sempre.",
+        "Batteria di torri sulla colonna b.",
+        "Colonne conquistate. Pedoni di donna sotto fuoco."
       ],
       "why": {
-        "1": "...Rfb8 forma una batteria: donna e torre insieme sulla colonna b puntano a b2, e la torre di a8 sorveglia a2. ...Nb6?! mette il cavallo sulla colonna b davanti alla donna e tappa la pressione nera.",
-        "2": "...Qa6 offre le donne in a6. Dopo Qxa6 Rxa6 la torre sta comunque sulla colonna aperta, e l’ala di donna bianca resta sotto tiro senza possibilità di attacco al re. ...Qc8?! tiene le donne ma rinuncia alla pressione sulla colonna a.",
-        "3": "...Nxc3 elimina il cavallo che difendeva a2, e dopo Bxc3 la donna prende in a2: il materiale è pari e le colonne a e b restano aperte. Una mossa lenta come ...Rb7 è giocabile, ma per ora il Bianco tiene il pedone in più.",
-        "4": "...Qd4 offre il cambio su una casa centrale. Dopo Qxd4+ cxd4 il Nero ha un pedone d passato, e la colonna b attacca ancora b2. ...Nf6?! tiene le donne, il Bianco si districa con Nf3 e il pedone in più resta.",
-        "5": "...f5 attacca e4, l’unico difensore di d5. Dopo exf5 gxf5 il pedone d5 resta solo e il pedone d4 è passato: il cavallo punta b6 o c5 per vincere d5 e attaccare b3, mentre ...d3 è una minaccia costante. ...Nc5 ? invece colpisce subito b3 ma lascia intatta la catena e4–d5.",
-        "6": "Il gambetto ha comprato colonne aperte, e le colonne non hanno bisogno della donna: le torri e l’alfiere di g7 legano i pezzi bianchi ad a3 e b2. Il Nero non ha maggioranza centrale, perché d5 blocca il suo pedone d, e il re bianco arriva in tempo sull’ala di donna."
-      },
-      "options": {
-        "6": [
-          "Le torri sulle colonne a e b premono su a3 e b2",
-          "La sua maggioranza centrale: ...e6 e ...d5 avanzano",
-          "Il re bianco in g2 è troppo lontano dall’ala di donna"
-        ]
+        "1": "Rfb8 punta b2 con donna e torre; l'altra torre guarda a2. La pressione sopravvive allo scambio di donne."
       }
     },
     "endgame-structures-nimzo-light-squares": {
       "title": "Nimzo-Indiana: padroni delle case chiare",
       "intro": "Nella Difesa nimzo-indiana (e in Battere la Nimzo-Indiana, vista dall’altra parte) il Nero dà l’alfiere di b4 per il cavallo di c3. Il Bianco ottiene la coppia degli alfieri e pedoni c doppiati. Dopo ...c4 le case chiare b3, c4 ed e4 sono del Nero, e nel finale decidono.",
       "steps": [
-        "La spinta ...c4 ha fissato i pedoni bianchi su case scure: c3, d4, e3. Ora b3 è un buco che nessun pedone bianco potrà mai toccare. Il piano nero: ...b5 per aprire la colonna b, ...Na5–b3, e cambiare le donne perché la coppia degli alfieri bianca non abbia niente da attaccare.",
-        "Giochi con il Nero. Il Bianco ha preso in e4. Riprendi nel modo giusto.",
-        "Giochi con il Nero. La tua leva ...b5 è stata presa. Scegli la ripresa.",
-        "Giochi con il Nero. Salta nel buco.",
-        "Giochi con il Nero. Le donne non ci sono più. Metti l’alfiere sulla sua casa migliore.",
-        "Quale casa è l’avamposto ideale del Nero in questa struttura?"
+        "Pedoni scuri fissi lasciano buchi chiari. La catena c4-d5 possiede b3.",
+        "Ricattura tenendo la catena: Txe4.",
+        "Catena intatta. Le case chiare sono del Nero."
       ],
       "why": {
-        "1": "...Rxe4 conserva il pedone d5, così la catena c4–d5 controlla ancora b3 ed e4, e la torre è attiva sulla quarta traversa. ...dxe4?! rinuncia all’ancora in d5 e il pedone e4 diventa un bersaglio per Nd2.",
-        "2": "...Qxb5 recupera il pedone e si allinea sulla colonna b verso b2 e b3, sostenendo il pedone c4. ...Qb6? lascia il Nero con un pedone in meno senza compenso.",
-        "3": "...Nb3 attacca la torre di a1 e il cavallo di d2 dal buco. Dopo Nxb3 cxb3 il Nero ha un pedone passato in b3, e il cambio di donne che segue lascia l’alfiere campo scuro bianco senza bersagli. Una mossa tranquilla come ...Qc6 tiene, ma lascia il cavallo inattivo sul bordo.",
-        "4": "...Bc4 si piazza su una casa chiara che nessun pedone bianco può attaccare e attacca b3 guadagnando un tempo. Quando la torre va in b7, ...Rxe3 raccoglie il pedone e3, fissato su casa scura dalla struttura. ...a6?! è passiva e lascia che il Bianco si riorganizzi.",
-        "5": "Il pedone a bianco ha già superato b3 e il suo pedone c sta in c3, quindi niente può mai attaccare b3. e5 è coperta dal pedone d4 e non è affatto un avamposto, e un alfiere in f5 può essere scacciato con g4."
-      },
-      "options": {
-        "5": [
-          "b3: nessun pedone bianco può scacciare un pezzo da lì",
-          "e5: da lì un cavallo attacca c4, d3 e f3",
-          "f5: un alfiere lì domina la diagonale b1–h7"
-        ]
+        "1": "Txe4 tiene il pedone d5, la catena controlla ancora b3 ed e4. Torre attiva sulla quarta."
       }
     },
     "endgame-structures-open-centre": {
       "title": "Centro aperto: la simmetria non è patta",
       "intro": "Nel Gambetto di donna e in Battere il Gambetto di donna, ...dxc4 o dxc5 può aprire il centro; nella Difesa indiana di re e in Battere l’Est Indiana, dxc5 dxc5 crea la stessa simmetria. Quando nessun pedone centrale blocca le colonne, attività, case di ingresso e re contano più del numero dei pedoni.",
       "steps": [
-        "Le donne sono sparite e la struttura dei pedoni è simmetrica, ma il Nero ha ancora un piano: ...b5 e ...Ab7 per guadagnare spazio sull’ala di donna, ...Re7 verso il centro, poi ...Cbd7-b6 con pressione sulla colonna c. Questo “fianchetto esteso” è sviluppo attivo, non decorazione.",
-        "La struttura dxc5 dell’Est Indiana è altrettanto simmetrica, ma il Bianco muove per primo. Ae3, Cd5 o Ch4 e le torri in d1 creano la pressione iniziale. Il Nero deve contendere la colonna d e liberare i pezzi con ...Ae6, ...De7, ...Tfd8 e a volte ...e5; copiare passivamente consegna d6 e la colonna.",
-        "Tocca al Nero. Quale cambio peggiora la posizione statica del Bianco?",
-        "Tocca al Nero. Elimina il difensore e trova l’invasione successiva.",
-        "Tocca al Nero. Centralizza il cavallo e rispondi allo scacco.",
-        "Tocca al Nero. Il cavallo attacca il tuo alfiere: scegli la ritirata che mantiene elastica la difesa.",
-        "Tocca al Bianco. Il Nero è vicino alla parità: come conservi la colonna d?",
-        "In un finale simmetrico con centro aperto, che cosa decide di solito la partita?"
+        "La simmetria non è patta. Attività, colonne e re decidono.",
+        "Peggiora i pedoni statici: Axf3.",
+        "Copertura del re rotta. L'alfiere centrale domina."
       ],
       "why": {
-        "2": "Axf3 è il cambio corretto: il Bianco deve ricatturare con il pedone g, i pedoni f sono raddoppiati e il re perde copertura. L’altro alfiere si installa poi in e5, centralizzato e senza oppositore.",
-        "3": "Axb2 non è un cambio di alfieri gratuito. Dopo Cxb2 il cavallo è passivo e a3 ed e3 sono entrambi liberi: Tc3 li attacca lungo la terza traversa e, se il Bianco difende con Td3, la torre resta attiva e tornerà più tardi in c1. Tc1+ ? conquista la colonna con scacco, ma Td1 blocca e domina la torre sulla prima traversa.",
-        "4": "Il cavallo in d5 domina il centro e sostiene l’invasione della torre. Dopo Cc6+ il re avanza in f6: in questo finale è un pezzo combattivo, non un pezzo da nascondere.",
-        "5": "Ae6 mantiene l’alfiere influente e lascia d7 libera per il cavallo o la donna. Restare su una casa irrilevante o perdere tempo rende permanente il vantaggio di sviluppo del Bianco.",
-        "6": "Il Bianco offre il cambio delle donne perché il Nero non può tenere la donna sulla colonna. Dopo Dxd6 Txd6 la torre resta in d6, il cavallo h6 è lontano e il finale è più facile da giocare per il Bianco.",
-        "7": "La simmetria riguarda solo i pedoni. Chi occupa per primo la colonna aperta, centralizza il re e crea un avamposto può ancora stringere; il gioco passivo perde anche con lo stesso numero di pedoni."
-      },
-      "options": {
-        "7": [
-          "L’attività: colonne aperte, case di ingresso e re attivo",
-          "Nulla: senza donne la posizione è patta",
-          "Chi spinge per primo un pedone di ala, indipendentemente dai pezzi"
-        ]
+        "1": "Axf3 forza gxf3: pedoni f raddoppiati, re esposto. L'alfiere restante siede al centro in e5."
       }
     },
     "endgame-structures-slav-exchange": {
       "title": "Slava dei cambi: usa il tempo in più",
       "intro": "Nella Difesa slava e in Battere la Slava, cxd5 cxd5 produce una struttura di pedoni perfettamente simmetrica. Non è automaticamente morta: il Bianco può colpire per primo sulla colonna c o nel centro, mentre il Nero deve smettere di copiare e creare uno squilibrio liberatorio.",
       "steps": [
-        "Il Nero ha copiato con ...Af5 e ...Ab4, ma la simmetria non può durare: il Bianco muove per primo e quindi crea la prima minaccia concreta. La colonna c e la casa c6 sono i bersagli naturali. Il sano antidoto del Nero è ...Ad7, ...Tc8 e una struttura con ...e5 o ...c5 al momento giusto, non l’imitazione.",
-        "Dopo e4-e5 la Slava dei cambi può perfino assomigliare a una struttura di Francese: il Bianco ha spazio, il Nero poco spazio per manovrare e i cambi di pezzi alleviano il difensore. Con lo spazio, conserva pezzi quando puoi; il re bianco entra spesso da d4 e c5.",
-        "Tocca al Bianco. Impone uno squilibrio strutturale prima che il Nero completi lo sviluppo.",
-        "Tocca al Bianco. Crea la seconda debolezza con una rottura centrale.",
-        "Tocca al Bianco. Il Nero ha appena cambiato in e5: scegli la ripresa coerente con il vantaggio di spazio.",
-        "Tocca al Bianco. Migliora la morsa sull’ala di donna prima di invadere.",
-        "Tocca al Bianco. Dove va il re in questo finale?",
-        "Qual è il piano di finale più sano del Nero contro la Slava dei cambi?"
+        "Copiare la simmetria è sprekarla. Forza prima uno squilibrio.",
+        "Forza uno squilibrio: Axc6+.",
+        "Squilibrio creato. Punto di pressione fissato sulla colonna c aperta."
       ],
       "why": {
-        "2": "Axc6+ concede la coppia degli alfieri per una ragione concreta: il pedone b nero deve lasciare la colonna b, e il pedone in c6 sta sulla colonna c aperta come punto di pressione permanente, con il Bianco che vince la corsa per sfruttarlo.",
-        "3": "Il pedone passato a è già una debolezza. e5 apre l’ala di re e fissa o elimina il pedone f6, così il Nero deve difendere entrambe le ali invece di bloccare un solo pedone.",
-        "4": "dxe5 mantiene chiusa la colonna f e nega cambi di torri facili. Con più spazio, meno colonne aperte favoriscono il lato superiore; inoltre il re guadagna la via d4-c5.",
-        "5": "a5 fissa b6 e c5 come case di invasione e guadagna spazio esattamente dove il Nero non ha contropartita. Solo dopo penetrano il cavallo e il re.",
-        "6": "Il re deve stare davanti ai pezzi, in c5 e poi b6, attaccando le debolezze dell’ala di donna. Il materiale conta meno delle case di ingresso: il cavallo nero può vincere un pedone e arrivare comunque troppo tardi.",
-        "7": "Il difensore ha bisogno di uno squilibrio, non dell’imitazione. ...Ad7 e ...Tc8 contendono la colonna, mentre ...e5 al momento giusto cambia la struttura prima che il tempo extra del Bianco diventi una morsa permanente."
-      },
-      "options": {
-        "7": [
-          "Contendere la colonna c e usare una rottura centrale al momento giusto",
-          "Copiare le mosse del Bianco il più a lungo possibile; la simmetria dev’essere sicura",
-          "Cambiare tutti i pezzi subito, anche se il Bianco entra prima in c6"
-        ]
+        "1": "Axc6+ trascina il pedone b in c6 su colonna aperta: bersaglio permanente, il Bianco primo a sfruttarlo."
       }
     },
     "endgame-structures-central-majority": {
       "title": "Maggioranza centrale contro maggioranza di donna",
       "intro": "Nei finali di Gambetto di donna, Grünfeld e Catalana il Bianco ha spesso pedoni centrali contro la maggioranza nera dell’ala di donna. La massa centrale è potente finché restano pezzi, ma la maggioranza esterna è un capitale a lungo termine se il gioco si semplifica troppo.",
       "steps": [
-        "I pedoni d e e bianchi controllano il centro; i pedoni a e b neri formano la maggioranza dell’ala di donna. La maggioranza centrale sostiene il gioco dei pezzi, e4-e5 e la spinta dei pedoni sull’ala di re. Il Nero deve far avanzare la propria maggioranza prima che re e pedoni bianchi dominino il centro.",
-        "La versione Grünfeld è più tagliente: i pedoni a e b neri possono diventare una macchina di pedoni passati se i pezzi spariscono. Il Bianco deve usare prima la pressione dei pezzi e la maggioranza centrale. Vincere un pedone troppo presto può costare l’iniziativa e lasciar correre la maggioranza esterna.",
-        "Tocca al Bianco. Le donne sono appena state cambiate: come ricatturi?",
-        "Tocca al Bianco. Trova la mossa centrale di pezzo che prepara la spinta dei pedoni.",
-        "Tocca al Bianco. I pezzi neri sono legati all’ala di donna: attiva l’altra ala.",
-        "Tocca al Bianco. Puoi vincere materiale, ma la pressione vale di più: scegli il miglioramento quieto.",
-        "Tocca al Bianco. Metti in movimento la maggioranza centrale.",
-        "Con maggioranza centrale contro maggioranza di donna, qual è il piano corretto di finale?"
+        "La maggioranza centrale richiede pezzi e re vicino al centro.",
+        "Il re appartiene al centro: Rxd2.",
+        "Re centrale. La maggioranza è pronta a muoversi."
       ],
       "why": {
-        "2": "Rxd2 è esattamente la casa del re in questo finale: vicino al centro, difende c3/e3 ed è pronto per e3 o c2. Cxd2 ? mantiene l’opzione di arroccare, ma arroccare lo allontanerebbe solo dal vero campo di battaglia.",
-        "3": "Ce5 domina il centro, mira a c6 e f7 e apre la strada a f4, g4 e g5. La maggioranza diventa pericolosa quando i pezzi costringono prima il Nero a reagire.",
-        "4": "g4 e f4 usano direttamente la maggioranza centrale e di re. La spinta scaccia il cavallo, apre colonne e crea una seconda debolezza mentre il Nero difende ancora l’ala di donna.",
-        "5": "Ag3 mantiene attivi tutti i pezzi e lascia il Nero legato alle case scure deboli. Prendere materiale rilascia la pressione e dà alla maggioranza di donna il tempo di diventare contropartita.",
-        "6": "Il Bianco non può fermare per sempre la maggioranza di donna, quindi il centro deve muoversi. g4 e gxf5 aprono linee e creano pedoni passati centrali uniti prima che i pedoni esterni decidano la corsa.",
-        "7": "La maggioranza centrale è dinamica: ha bisogno di pezzi, spazio e spinte di pedoni tempestive. Se tutto sparisce, la maggioranza esterna lontana diventa spesso il fattore decisivo."
-      },
-      "options": {
-        "7": [
-          "Centralizzare, tenere i pezzi attivi e spingere i pedoni centrali a tempo",
-          "Cambiare tutto: la maggioranza centrale vince sempre il finale di pedoni",
-          "Ignorare il centro e correre con il re sulla colonna a"
-        ]
+        "1": "Rxd2 resta vicino al centro e difende c3/e3. Arroccare abbandonerebbe il vero campo di battaglia."
       }
     },
     "endgame-structures-maroczy-hedgehog": {
       "title": "Morsa di Maroczy e Riccio: quando il piccolo centro morde",
       "intro": "La Difesa siciliana, Battere la Siciliana, l’Apertura inglese e Battere l’Inglese producono strutture di Maroczy e di Riccio. La morsa bianca c4-e4 restringe ...d5 e ...b5; il piccolo centro nero è passivo solo finché una di queste rotture non arriva.",
       "steps": [
-        "I pedoni in c4 ed e4 formano la morsa: c4 controlla b5 e d5, e4 controlla d5 e f5. Il Nero deve preparare una rottura con i pezzi, non con le illusioni: pressione sulla colonna c, ...a6 e solo poi ...b5, oppure a volte ...f5. Se il Bianco cambia le donne, il vantaggio di spazio di solito sopravvive al finale.",
-        "Il Riccio aggiunge pedoni neri in a6, b6, d6 ed e6. Il Bianco attacca rapidamente il bersaglio più piccolo, d6: Td1, Cg5-e4, Ae3 e a volte Db6. Il Nero non deve muovere gli aculei senza motivo; il momento di pareggiare è una rottura concreta ...b5 o ...d5.",
-        "Tocca al Bianco. Usa la casa chiave della morsa prima che la rottura nera prenda velocità.",
-        "Tocca al Bianco. Sfida la donna nera attiva senza temere il finale.",
-        "Tocca al Bianco. Colpisci il Riccio prima che finisca di coordinarsi.",
-        "Tocca al Bianco. Invadi la casa che la struttura del Riccio non può coprire.",
-        "Tocca al Nero. I pezzi sono pronti: scegli la rottura del Riccio.",
-        "Quando il Nero deve giocare ...b5 o ...d5 in una struttura di Riccio o Maroczy?"
+        "La morsa c4-e4 sopravvive allo scambio di donne. Lo spazio resta, le sfondature restano dure.",
+        "Accogli lo scambio di donne: Cd5.",
+        "Donne via. Morsa e vantaggio di spazio restano."
       ],
       "why": {
-        "2": "Cd5 attacca la donna e accetta la posizione senza donne. La morsa c4-e4 non sparisce con le donne: il Nero ha ancora meno spazio e sia ...b5 sia ...d5 restano difficili.",
-        "3": "Df3 costringe il Nero a decidere. Dopo Dxf3+ Cxf3 il Bianco perde le donne ma conserva spazio, pezzi minori migliori e pressione contro d6; per questo il cambio è accettabile.",
-        "4": "Cg5 inizia la via rapida verso e4 e mette subito pressione sulle case scure. Il Riccio è resistente quando è sviluppato, quindi il Bianco deve creare bersagli concreti prima che ...Dc7, ...Cbd7 e ...Tfd8 siano pronti.",
-        "5": "Db6 sfrutta i buchi lasciati da ...b6 e ...b5. Anche dopo il cambio delle donne, Axb6 tiene il Nero legato a d6 e all’ala di donna invece di concedergli un riraggruppamento comodo.",
-        "6": "Ora ...b5 funziona perché il Nero pressa la colonna c e può ricatturare con un pezzo. Cxb5 attiva il cavallo, apre la posizione per le torri e trasforma il piccolo centro in contropartita anziché in bersaglio passivo.",
-        "7": "La morsa fa perdere materiale o struttura a una rottura prematura. L’idea del Riccio è restare solido finché la pressione dei pezzi giustifica tatticamente ...b5 o ...d5."
-      },
-      "options": {
-        "7": [
-          "Quando i pezzi rendono concreta la ripresa",
-          "Il prima possibile, anche se tutti i pezzi sono ancora in ultima traversa",
-          "Mai: la morsa rende entrambe le rotture impossibili per sempre"
-        ]
+        "1": "Cd5 attacca la donna e accoglie il finale: la morsa c4-e4 resta, sfondature b5/d5 dure."
       }
     },
     "endgame-structures-isolani-hanging": {
       "title": "Pedone isolato e pedoni sospesi nel finale",
       "intro": "Il Gambetto di donna, Battere il Gambetto di donna, l’Apertura inglese e Battere l’Inglese producono spesso un pedone d isolato o pedoni c e d sospesi. Nel mediogioco danno spazio; nel finale il loro proprietario vuole di solito tenere i pezzi, mentre il difensore vuole cambiarli.",
       "steps": [
-        "Il pedone isolato bianco d4 controlla c5 ed e5 e sostiene pezzi attivi. In finale queste case contano meno della mancanza di protezione da parte di un pedone. Il difensore blocca in d5 e cambia pezzi; il proprietario dell’isolato conserva pezzi, usa gli avamposti o cerca una rottura d4-d5 tempestiva.",
-        "Ora il Nero ha pedoni sospesi in c6 e d5. Sono forti quando sono mobili perché controllano il centro, ma deboli quando vengono fissati perché nessuno protegge l’altro. Attaccali, costringine uno ad avanzare e poi occupa le case di blocco davanti a loro.",
-        "Tocca al Nero. Neutralizza il pedone centrale bianco scegliendo il cambio corretto.",
-        "Tocca al Nero. Quale cambio di pezzi lascia l’isolato indifendibile in pratica?",
-        "Tocca al Bianco. Trasforma la struttura di pedoni nera in un bersaglio fisso.",
-        "Tocca al Bianco. Lega il Nero prima di portare avanti il tuo re.",
-        "Tocca al Bianco. Riduci i difensori dei pedoni sospesi e poi colpiscili sulla colonna.",
-        "Qual è la regola abituale di finale contro un pedone isolato o pedoni sospesi?"
+        "Contro l'isolato: scambia, blocca davanti, attacca il pedone.",
+        "Centralizza e scambia le donne: Dd5.",
+        "Casa di blocco occupata. L'isolato è fissato e attaccato."
       ],
       "why": {
-        "2": "Dd5 centralizza e costringe al cambio delle donne. Senza donne il Bianco ha meno modi di usare dinamicamente il pedone centrale avanzato, mentre torre e pezzi minori neri possono bloccarlo e attaccarlo.",
-        "3": "Cxe3 elimina il cavallo, il pezzo che combatteva meglio per c4, e4 e l’ala di donna. Dopo Axe3 il re nero arriva in d5, proprio davanti al pedone isolato, e il Bianco resta passivo.",
-        "4": "Cxc6 inizia la trasformazione. Dopo Tc8 Tc5, la ripresa ...bxc6 lascia al Nero pedoni sospesi in c6 e d5, fissati e pressati sulla colonna c.",
-        "5": "Ta5 attacca il pedone a6 e costringe la torre nera a una difesa passiva. Solo dopo aver fissato questa debolezza il re cammina in d4, dove blocca e attacca i pedoni sospesi.",
-        "6": "Axe5 elimina una coppia di pezzi minori. Meno pezzi ha il Nero, meno dinamici diventano i pedoni sospesi; Tfc1 mette subito il pedone c6 sotto pressione duratura.",
-        "7": "Questi pedoni sono dinamici finché i pezzi danno loro attività. La semplificazione mostra che non possono essere protetti da altri pedoni; poi decidono il blocco e la pressione diretta."
-      },
-      "options": {
-        "7": [
-          "Accettare i cambi, poi bloccare e attaccare i pedoni fissati",
-          "Tenere tutti i pezzi così quei pedoni hanno più sostegno",
-          "Lasciarli avanzare automaticamente; i pedoni avanzati sono sempre più deboli"
-        ]
+        "1": "Dd5 forza lo scambio di donne. Meno pezzi aiuta a bloccare d5 e attaccare l'isolato."
       }
     },
     "endgame-structures-two-bishops-catalan": {
       "title": "La coppia di alfieri e l’alfiere catalano",
       "intro": "I finali di Nimzo indiana, Gambetto di donna e Catalana ruotano spesso intorno alla coppia di alfieri. Nell’Apertura catalana e in Battere la Catalana, l’alfiere di g2 è il capitale a lungo termine del sistema: continua a premere sull’ala di donna anche dopo la sparizione delle donne.",
       "steps": [
-        "Le donne sono sparite, ma la coppia di alfieri del Bianco è un vero vantaggio di finale perché la posizione è aperta ed entrambe le ali contano. Il metodo è prima limitare: fissare a7, limitare l’alfiere nero, centralizzare il re e solo dopo spingere i pedoni.",
-        "L’alfiere catalano in g2 non è solo un pezzo di apertura. Senza donne guarda ancora b7 e c6 sulla grande diagonale, così ogni spinta nera sull’ala di donna crea buchi, e sostiene i salti del cavallo verso b5. Non cambiarlo alla leggera senza un guadagno concreto chiaro.",
-        "Tocca al Bianco. Scegli la transizione al finale che conviene alla coppia di alfieri.",
-        "Tocca al Bianco. Fissa la debolezza dell’ala di donna prima di continuare la manovra.",
-        "Tocca al Bianco. Dove deve andare il re in questo finale con la coppia di alfieri?",
-        "Tocca al Bianco. Trasforma il centro per dare campo agli alfieri.",
-        "Tocca al Bianco. Conserva la coppia di alfieri e poi sfrutta i buchi dell’ala di donna.",
-        "Con la coppia di alfieri nel finale, quale politica di cambi è normalmente corretta?"
+        "La coppia di alfieri cresce quando i pezzi spariscono. Diagonali aperte, bersagli stabili.",
+        "Offri lo scambio di donne: Db4.",
+        "Donne scambiate. Gli alfieri guadagnano raggio e bersagli."
       ],
       "why": {
-        "2": "Db4 invita al cambio delle donne. Con meno pezzi per attaccare o difendere dinamicamente, i difetti strutturali neri e la coppia di alfieri del Bianco pesano di più.",
-        "3": "b5 impedisce ...a6, fissa a7 come pedone arretrato e limita l’alfiere nero. Gli alfieri hanno bisogno di bersagli stabili; questa spinta ne crea uno prima che le torri contendano la colonna c.",
-        "4": "Il re è un pezzo attivo. Rb4 sostiene la massa di pedoni dell’ala di donna, attacca le case scure e libera gli alfieri per cambiare ala; nasconderlo cederebbe il centro al Nero.",
-        "5": "exd5 è più di una ripresa: crea un pedone passato d, libera la colonna e e apre lunghe diagonali. Gli alfieri diventano più forti quando il centro smette di bloccarli.",
-        "6": "Ae3 conserva entrambi gli alfieri invece di lasciare che ...g5 imponga una concessione. Quando i pezzi neri dell’ala di donna si sono mossi, Cdb5 usa l’avamposto b5 con l’alfiere catalano che osserva da g2.",
-        "7": "La coppia di alfieri cresce con diagonali aperte e meno pezzi minori avversari. Ma non è una religione: un cambio concreto di alfiere è buono se vince materiale o elimina il difensore di un bersaglio decisivo."
-      },
-      "options": {
-        "7": [
-          "Conserva i tuoi alfieri; cambia pezzi pesanti o il suo alfiere restante",
-          "Cambia automaticamente un alfiere per un cavallo; due cavalli calcolano meglio",
-          "Evita ogni cambio, anche un cambio di alfieri chiaramente vincente"
-        ]
+        "1": "Db4 invita allo scambio. Difetti strutturali e due alfieri contano di più senza donne."
       }
     }
   }

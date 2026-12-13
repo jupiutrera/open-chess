@@ -4,127 +4,62 @@
       "title": "Uderz w centrum londyńskie",
       "intro": "Londyńczyk chce spokojnej piramidy. Nie podziwiaj jej: atakuj d4 przez …c5, uderzaj w luźnego b2 przez …Qb6 i miej w gotowości centralny przełom.",
       "steps": [
-        "Odpowiedz na wypad gońca natychmiastowym …c5. Londyński goniec opuścił skrzydło hetmańskie, więc d4 nie jest już spokojną skałą: to twój pierwszy cel.",
-        "…Nc6, …Nf6 i …Qb6 tworzą krzyżowy ogień. Hetman uderza w b2, a skoczek i pion c wciąż zadają pytania o d4. Biały musi bronić, zanim dokończy piramidę.",
-        "Dlaczego …Qb6 jest tu tak uciążliwe?",
-        "Gdy pojawi się Qb3, …c4 może odpędzić hetmana i zamrozić skrzydło hetmańskie. Potem …Bf5 to cały numer — ale tylko gdy twój skoczek na f6 pilnuje d5. Timing wygrywa z przyzwyczajeniem.",
-        "Stosuj dokładną kolejność ruchów. Wyprowadź gońca, a potem zacznij polowanie na białego gońca.",
-        "Ostrzejsza kolejność odkłada …Nf6 i gra …f6. Chodzi nie o samego piona: utrzymuje …e5 przy życiu, więc czarne mogą zagarnąć centrum zamiast błagać o równowagę.",
-        "Fianketto to spokojny antidotum. Goniec g7 chroni króla i spogląda na centrum; potem …c5, …b6 i …Nc6. Nie dajesz białemu łatwego celu ataku.",
-        "Biały właśnie związał skoczka na d2. Dlaczego …Nh5 jest teraz atrakcyjne?",
-        "Zaproponuj wymianę gońców ciemnopolowych przez …Bd6, ale nie spiesz się z …Bxg3. Zbyt wczesne bicie otworzy białemu linię h. Niech biały decyduje: wycofać się, wymienić czy żyć z napięciem."
+        "Odpowiedz na Af4 ruchem …c5 od razu: d4 nie jest już bezpieczną skałą.",
+        "…Af5 działa tylko chronione. Rozwiń je, potem poluj na Af4.",
+        "…Af5, potem …Ch5: ulubiony goniec białych jest wypędzony."
       ],
       "why": {
-        "2": "Goniec na f4 nie pilnuje już b2, więc biały musi poświęcić tempo na Qb3, Rb1 albo ruch skoczkiem. Nie zgarniasz automatycznie b2; czynisz niemożliwymi „automatyczne” ruchy białego.",
-        "4": "…Bf5! działa, ponieważ na Qxd5 następuje …Nxd5. Po wycofaniu się białych …Nh5 atakuje gońca f4. Białe muszą go oddać albo znów się wycofać — Londyn traci ulubioną figurę.",
-        "7": "…Nh5 to ruch timingowy. Zbyt wcześnie Be5 bywa uciążliwe, a figury białego pozostają elastyczne. Gdy Nbd2 lub c3 są już zagrane, polowanie na gońca jest znacznie trudniejsze do zatrzymania i często usuwa najlepszą lekką figurę białego."
-      },
-      "options": {
-        "2": [
-          "Wraz ze skoczkiem c6 atakuje d4, zmuszając białe do oddania centrum przez dxc5",
-          "Atakuje pole opuszczone przez londyńskiego gońca i spowalnia ustawienie białego",
-          "Zwalnia pole d8, przygotowując …Gg4 i …e6, zanim białe zdążą zrobić roszadę"
-        ],
-        "7": [
-          "Otwiera długą przekątną dla gońca g7 i przygotowuje szybkie uderzenie …e5",
-          "Biały nie może już aktywnie użyć skoczka, więc polowanie na gońca niewiele kosztuje",
-          "Skoczek f6 i tak stał źle, więc prawdziwym celem jest przerzucenie go przez h5 na f4"
-        ]
+        "1": "…Af5! działa, bo Dxd5 spotyka …Sxd5. Po odwrocie …Ch5 poluje na Af4 — goniec spada albo ucieka."
       }
     },
     "anti-london-2": {
       "title": "Presja, napięcie, kontrgra",
       "intro": "Teraz zamień otwarcie w plany środkowej gry: kiedy grać …Qb6, kiedy wybrać …Qd7, jak działa klucz …c4 i jak odpowiadać na centralne przełomy białego.",
       "steps": [
-        "Klasyczne ustawienie: hetman bezpieczny, gońce rozwinięte, wieża na c8. Twój następny krok to …Qd8, …Bd6 i …b5. Biały ma ładną piramidę, ale żadnego darmowego ataku.",
-        "Przeciwko przyspieszonemu londyńczykowi zasada się zmienia. …Qd7 lub …Qc8 bronią b7, utrzymując piona c5 przy życiu. Przedwczesne …Qb6 może stać się celem zamiast bronią.",
-        "Dlaczego Georgiev woli tu …Qd7 zamiast kopiować …Qb6?",
-        "Klucz …c4 sam nie wygrywa. Zdobywa przestrzeń i unieruchamia b2, a potem następuje …b5-b4. Często najpierw …Bd6 jest właściwe: wymień figurę, która atakowałaby twojego króla.",
-        "Biały za wcześnie wskoczył na e5. Rozpocznij kontratak przeciwko skoczkowi i gońcowi.",
-        "Gdy biały zamyka pozycję e4-e5, twój zły goniec staje się bohaterem: …Bb7, …Qc8 i …Ba6 go wymieniają. Dopiero potem myśl o …c4 albo otwarciu linii f przez …f6.",
-        "Biały właśnie przełamał e4. Wybierz dokładną odpowiedź czarnych.",
-        "Biały opóźnił Nbd2. Uderz w nieosłonięte skrzydło hetmańskie, a potem odpędź hetmana.",
-        "W fiankettu broń c5 przez …b6 i utrzymuj napięcie. Nie wbijaj …c4 bez powodu. Jeśli biały zbacza z planu albo osłabia skrzydło królewskie, …Nd7 i …e5 mogą nagle przejąć centrum."
+        "Najpierw klasyczna skorupa: hetman bezpieczny, gońce rozwinięte, wieża c8, potem …Ad6.",
+        "Białe pospieszyły z Se5. Atakuj skoczka i gońca razem.",
+        "Żaden skoczek nie strzeże d2. Uderz b2, potem wypędź hetmana.",
+        "…Db6 w idealnym momencie — …c4 wypędza hetmana z tempem."
       ],
       "why": {
-        "2": "Hetman na d7 to obrońca i figura wyczekująca. Trzymasz …c4 w rezerwie i unikasz wariantów, gdzie Qxb6 plus Bc7 albo dxc5 zamieniają wypad hetmana w problem strukturalny.",
-        "4": "…Nh5! atakuje londyńskiego gońca, a …f6 spędza skoczka z e5. „Silny” przyczółek białego był silny tylko, gdy czarne spały. Podkop go, zanim stanie się stały.",
-        "6": "…Be7! wygląda pasywnie, ale to nowoczesne antidotum. Utrzymuje napięcie w centrum i przygotowuje …Nh5 po e5. Wczesne bicie pozwala figurom białego za darmo wlać się do centrum.",
-        "7": "…Qb6! uderza w b2 dokładnie wtedy, gdy białemu brakuje Nb1-d2. Po Qb3 następuje …c4! zdobywające przestrzeń z tempem. Ten sam ruch hetmanem jest silny tylko dzięki kolejności ruchów białego."
-      },
-      "options": {
-        "2": [
-          "Broni b7 bez zwalniania napięcia na skrzydle hetmańskim",
-          "Łączy wieże, aby czarne mogły zrobić długą roszadę",
-          "Broni gońca f5, przygotowując …e6 i szybką roszadę"
-        ],
-        "6": [
-          "Be7 — utrzymaj napięcie",
-          "dxe4 — rozładuj centrum",
-          "cxd4 — najpierw zdobądź przestrzeń"
-        ]
+        "1": "…Nh5! atakuje londyńskiego gońca, a …f6 spędza skoczka z e5. „Silny” przyczółek białego był silny tylko, gdy czarne spały. Podkop go, zanim stanie się stały.",
+        "2": "…Db6 uderza b2, gdy Sb1-d2 jest niedostępny. Po Db3 …c4 zyskuje przestrzeń z tempem."
       }
     },
     "anti-london-3": {
       "title": "Ukarz autopilota londyńczyka",
       "intro": "Gracze londyńskim systemem często powtarzają ruchy bez patrzenia na szachownicę. Te pułapki karzą chciwość na piony, przedwczesne polowanie na hetmana i lenistwo w kolejności ruchów.",
       "steps": [
-        "Idea …c4, …Bf5 ma jedną ukrytą baterię: skoczek na f6 musi już pilnować d5. Bez tego szczegółu biały po prostu bije na f5, a potem zgarnia d5.",
-        "Żaden skoczek nie pilnuje jeszcze d5. Co czarne powinny zagrać najpierw?",
-        "Biały odpędził twojego gońca ruchem f3, ale skoczek h4 nie ma dokąd się wycofać. Wykorzystaj to.",
-        "Biały zagrał c3 i Nd2 jak robot. Zajmij centrum, a potem odpal pionowy walec.",
-        "Biały zgarnął c5 i próbował to utrzymać przez b4. Ukarz przesuniętego piona.",
-        "Biały skopiował ideę z Albina przez e4. Przyjmij wyzwanie i dokończ rozwój.",
-        "Hetman białych właśnie zjadł a7, a król wciąż jest w centrum. Natychmiast ukarz ten najazd."
+        "…Af5 wymaga najpierw Sf6 strzegącego d5 — bez tego Dxf5 wygrywa.",
+        "f3 uwięziło skoczka na h4. Odwróć uwagę ruchem …Ad3!",
+        "Robotyczne c3 i Sd2? Zajmij centrum, zacznij walec.",
+        "Białe trzymają c5 ruchem b4. Ukarz luźnego piona.",
+        "Białe skopiowały Albina ruchem e4. Przyjmij i rozwiń się.",
+        "Hetman zjadł a7, król wciąż centralny. Ukarz najazd teraz.",
+        "…Ad3 w centrum: biały król utknięty, hetman wygnany."
       ],
       "why": {
-        "1": "Najpierw …Nf6! Wtedy …Bf5 jest bezpieczne, ponieważ na Qxd5 następuje …Nxd5. Natychmiastowe …Bf5 to klasyczny błąd kolejności, a …g5 tylko osłabia twojego króla, zanim taktyka będzie gotowa.",
-        "2": "…Bd3! to odciągnięcie. Po Bxd3 ruch …cxd3 osadza piona w obozie białych, a skoczek h4 jest uwięziony: f3 odebrało mu ucieczkę i nadchodzi …g5.",
-        "3": "…e5! jest chronione przez skoczka na c6, więc Bxe5 nie działa. Potem …h5 z ideami …g5 lub …h4: londyński goniec jest ścigany przez piony, podczas gdy czarne władają centrum.",
-        "4": "…Nb4! wykorzystuje dziury za b4. Skoczek patrzy na c2 i d5, a przegonienie go przez a3 może wpaść w widełki. Chciwość stworzyła ciemnopolowe dziury, zanim biały się rozwinął.",
-        "5": "…dxe4! bierze piona bez strachu. Po d5 ruch …Nf6 rozwija figurę, atakując jednocześnie dalekiego piona. Biały ma przestrzeń, ale też cel; czarne nie zostają w tyle w rozwoju.",
-        "6": "…Bd3! osadza gońca w centrum, gdy hetman białych jest daleko od domu. Król białych nie może zroszować, hetman musi tracić czas na ucieczkę, a czarne figury przejmują inicjatywę."
-      },
-      "options": {
-        "1": [
-          "Nf6 — przygotuj fortel porządnie",
-          "Bf5 — zagraj fortel mimo wszystko",
-          "g5 — natychmiast przepłoszyć gońca"
-        ]
+        "1": "…Bd3! to odciągnięcie. Po Bxd3 ruch …cxd3 osadza piona w obozie białych, a skoczek h4 jest uwięziony: f3 odebrało mu ucieczkę i nadchodzi …g5.",
+        "2": "…e5! jest chronione przez Sc6, więc Axe5 zawodzi. Potem …h5 grozi …g5 — piony polują na gońca.",
+        "3": "…Nb4! wykorzystuje dziury za b4. Skoczek patrzy na c2 i d5, a przegonienie go przez a3 może wpaść w widełki. Chciwość stworzyła ciemnopolowe dziury, zanim biały się rozwinął.",
+        "4": "…dxe4! bierze piona bez strachu. Po d5 ruch …Nf6 rozwija figurę, atakując jednocześnie dalekiego piona. Biały ma przestrzeń, ale też cel; czarne nie zostają w tyle w rozwoju.",
+        "5": "…Ad3! sadzi gońca w centrum. Król nie może roszować; hetman marnuje czas na ucieczkę."
       }
     },
     "anti-london-setup": {
       "title": "Zbuduj anty-Londyn od pierwszego ruchu",
       "intro": "Nie wystarczy rozpoznawać anty-Londyn — trzeba go zagrać. Zbuduj własnymi rękami grunfeldzki pancierz, a potem powtarzaj go przeciwko kolejnościom ruchów, które naprawdę wybierają gracze Londynu.",
       "steps": [
-        "To jest czarny pancierz anty-Londyn: skoczek na f6, pion na d5, goniec na g7, bezpieczny król i …c5 naciskające d4. Jeśli białe zagrają Nbd2 bez h3, …Nh5 poluje na gońca. Teraz zbuduj go sam.",
+        "Skorupa: …Sf6, …d5, …g6, …Ag7, roszada, …c5 uderza d4.",
         "Zagraj cały anty-Londyn przeciw standardowej strukturze — podążaj za strzałkami i czytaj powody ruchów.",
         "Teraz z pamięci. Ten sam pancierz, ten sam timing, bez strzałek.",
-        "Białe opóźniły Nbd2. Dlaczego …c5 i …Qb6 są właściwymi wczesnymi ciosami?",
-        "Dlaczego …Nh5 jest poprawne dopiero po tym, gdy białe zwiążą figury ruchem jak Nbd2?",
         "Białe stosują przyspieszoną kolejność 2.Bf4. Podążaj za strzałkami — recepta przetrwa.",
         "Przyspieszony Londyn z pamięci. Ten sam pancierz, inna kolejność.",
         "Białe wydają h3. Z pamięci: utrzymaj c5 przy życiu przez …b6 i dokończ rozwój.",
         "Białe opóźniają Nbd2. Z pamięci: użyj momentu …Qb6, a potem …c4.",
         "Pojawia się skoczek Jobavy. Z pamięci: szybko się rozwiń, zrób roszadę i skontuj przez …c5.",
-        "Odbudowałeś tę samą obronę na pięć sposobów. Struktura to …Nf6, …d5, …g6, …Bg7, roszada i …c5; timing jest lekcją: …Nh5, gdy białe się zwiążą, …Qb6, gdy d2 jest puste, …b6, gdy h3 zostało wydane."
+        "Czas decyduje: …Ch5, gdy białe się zobowiążą, …Db6, gdy d2 jest pusta."
       ],
-      "why": {
-        "3": "Kolejność ruchów ma znaczenie. …c5 atakuje centrum, a …Qb6 uderza w b2 dokładnie wtedy, gdy Nb1-d2 jest niedostępne. Gdy białe wcześniej osłonią to pole, wybierz wolniejszy pancierz z …b6.",
-        "4": "Zbyt wcześnie Be5 albo szybki centralny cios może zawstydzić skoczka. Gdy białe zagrały już Nbd2 lub c3, twoje centrum jest bezpieczne, a polowanie na londyńskiego gońca znacznie trudniej powstrzymać."
-      },
-      "options": {
-        "3": [
-          "Uderzają d4 i b2, zanim skoczek hetmański zdąży je osłonić",
-          "Przygotowują …c4, zdobywając przestrzeń i unieruchamiając białe pionki na skrzydle hetmańskim",
-          "Prowokują Hb3 i wymianę hetmanów, dając czarnym spokojną, wyrównaną końcówkę"
-        ],
-        "4": [
-          "Bo po Sbd2 goniec z f4 nie ma pól odwrotu i jest po prostu złapany",
-          "Ponieważ białe są mniej elastyczne, a polowanie na gońca nie kosztuje już centrum",
-          "Bo otwiera długą przekątną dla gońca g7 i przygotowuje szybkie …e5"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Najpierw rozwiń skoczka. Jesteś gotów zarówno na Nf3, jak i przyspieszone Bf4 bez zmiany planu.",
@@ -144,25 +79,25 @@
           "11": "Teraz uderz w d4. Londyński goniec opuścił skrzydło hetmańskie, więc centralny pion nie jest już nietknięty.",
           "13": "Białe związały skoczka na d2. Poluj na londyńskiego gońca, zanim się wycofa albo zostanie obroniony."
         },
+        "3": {
+          "1": "Ten sam pierwszy ruch. …Nf6 czeka, by zobaczyć, którą kolejność Londynu wybiorą białe.",
+          "3": "Przyspieszone Bf4 nie zmienia recepty: fianketto i utrzymuj zwartą pozycję.",
+          "5": "Goniec wchodzi na g7 przed …d5, więc twoje skrzydło królewskie jest już zorganizowane.",
+          "7": "Teraz zajmij d5. Białe spędziły dwa ruchy na Bf4 i e3, więc twoja kontra przychodzi na czas.",
+          "9": "Roszuj przed dotknięciem centrum. Najpierw bezpieczeństwo, potem presja.",
+          "11": "Ten sam cios …c5 działa również tutaj. d4 jest londyńskim pionem, który wciąż przesłuchujesz.",
+          "13": "Nbd2 jest sygnałem. Twój skoczek skacze na h5 i pyta, co białe zrobią z gońcem."
+        },
+        "4": {
+          "1": "Ten sam pierwszy ruch. …Nf6 czeka, by zobaczyć, którą kolejność Londynu wybiorą białe.",
+          "3": "Przyspieszone Bf4 nie zmienia recepty: fianketto i utrzymuj zwartą pozycję.",
+          "5": "Goniec wchodzi na g7 przed …d5, więc twoje skrzydło królewskie jest już zorganizowane.",
+          "7": "Teraz zajmij d5. Białe spędziły dwa ruchy na Bf4 i e3, więc twoja kontra przychodzi na czas.",
+          "9": "Roszuj przed dotknięciem centrum. Najpierw bezpieczeństwo, potem presja.",
+          "11": "Ten sam cios …c5 działa również tutaj. d4 jest londyńskim pionem, który wciąż przesłuchujesz.",
+          "13": "Nbd2 jest sygnałem. Twój skoczek skacze na h5 i pyta, co białe zrobią z gońcem."
+        },
         "5": {
-          "1": "Ten sam pierwszy ruch. …Nf6 czeka, by zobaczyć, którą kolejność Londynu wybiorą białe.",
-          "3": "Przyspieszone Bf4 nie zmienia recepty: fianketto i utrzymuj zwartą pozycję.",
-          "5": "Goniec wchodzi na g7 przed …d5, więc twoje skrzydło królewskie jest już zorganizowane.",
-          "7": "Teraz zajmij d5. Białe spędziły dwa ruchy na Bf4 i e3, więc twoja kontra przychodzi na czas.",
-          "9": "Roszuj przed dotknięciem centrum. Najpierw bezpieczeństwo, potem presja.",
-          "11": "Ten sam cios …c5 działa również tutaj. d4 jest londyńskim pionem, który wciąż przesłuchujesz.",
-          "13": "Nbd2 jest sygnałem. Twój skoczek skacze na h5 i pyta, co białe zrobią z gońcem."
-        },
-        "6": {
-          "1": "Ten sam pierwszy ruch. …Nf6 czeka, by zobaczyć, którą kolejność Londynu wybiorą białe.",
-          "3": "Przyspieszone Bf4 nie zmienia recepty: fianketto i utrzymuj zwartą pozycję.",
-          "5": "Goniec wchodzi na g7 przed …d5, więc twoje skrzydło królewskie jest już zorganizowane.",
-          "7": "Teraz zajmij d5. Białe spędziły dwa ruchy na Bf4 i e3, więc twoja kontra przychodzi na czas.",
-          "9": "Roszuj przed dotknięciem centrum. Najpierw bezpieczeństwo, potem presja.",
-          "11": "Ten sam cios …c5 działa również tutaj. d4 jest londyńskim pionem, który wciąż przesłuchujesz.",
-          "13": "Nbd2 jest sygnałem. Twój skoczek skacze na h5 i pyta, co białe zrobią z gońcem."
-        },
-        "7": {
           "1": "Rozwiń skoczka i zaproś białe do pokazania struktury londyńskiej.",
           "3": "Weź swoją część centrum przez …d5.",
           "5": "Wybierz grunfeldzki pancierz: fianketto walczy z Londynem bez potrzeby …e6.",
@@ -173,7 +108,7 @@
           "15": "Drugi goniec wchodzi z b7, celując w centrum zamiast siedzieć za e6.",
           "17": "Dokończ rozwój przez …Nc6. Teraz d4 podlega realnej, trwałej presji."
         },
-        "8": {
+        "6": {
           "1": "Zacznij skoczkiem. Nadal celujesz w ten sam zwarty grunfeldzki pancierz.",
           "3": "Najpierw zbuduj punkt d5. Każdy późniejszy cios zależy od tej centralnej kotwicy.",
           "5": "Fianketto utrzymuje króla w bezpieczeństwie i nie daje białym stałego celu.",
@@ -184,7 +119,7 @@
           "15": "Białe wciąż nie mają skoczka na d2. Uderz w b2 przez …Qb6, zanim obrona się zorganizuje.",
           "17": "Gdy pojawi się Qb3, …c4 odpędza hetmana i zyskuje przestrzeń z tempem."
         },
-        "9": {
+        "7": {
           "1": "Ruch skoczkiem jest elastyczny. Przeciw Nc3 nadal możesz użyć tej samej idei centralnej.",
           "3": "Odpowiedz na skoczka Jobavy przez …d5. Nie pozwól, by e4 przyszło bez oporu.",
           "5": "Mimo wszystko fiankettuj. Potrzebujesz szybkiego rozwoju, bo białe przygotowują bezpośredni atak.",
@@ -212,25 +147,25 @@
           "10": "Białe domykają piramidę i chronią d4, lecz wybierają powolne ustawienie; twoje …c5 atakuje podstawę.",
           "12": "Białe rozwijają się, wspierając e4 i f3, ale zobowiązują się, zanim zagrają h3; twoje …Nh5 poluje na gońca."
         },
+        "3": {
+          "0": "Białe przejmują przestrzeń w centrum i przygotowują londyńskiego gońca, ale dają ci stały cel; twoje …Nf6 pozostaje elastyczne.",
+          "2": "Białe przyspieszają gońca, by powstrzymać …e5, ale zaniedbują b2 jeszcze wcześniej; twoje …g6 wciąż buduje zwartą skorupę.",
+          "4": "Białe wspierają d4, lecz zawężają odwrót gońca; twoje …Bg7 domyka królewską skorupę.",
+          "6": "Białe rozwijają się i strzegą e5, ale ujawniają standardowe ustawienie; twoje …d5 zakotwicza centrum.",
+          "8": "Białe domykają piramidę i chronią d4, lecz wybierają powolne ustawienie; wykonujesz roszadę, zanim je zaatakujesz.",
+          "10": "Białe celują w h7 i kończą rozwój, ale ignorują presję na skrzydle hetmanowym; twoje …c5 podważa d4.",
+          "12": "Białe rozwijają się, wspierając e4 i f3, ale zobowiązują się, zanim zagrają h3; twoje …Nh5 poluje na gońca."
+        },
+        "4": {
+          "0": "Białe przejmują przestrzeń w centrum i przygotowują londyńskiego gońca, ale dają ci stały cel; twoje …Nf6 pozostaje elastyczne.",
+          "2": "Białe przyspieszają gońca, by powstrzymać …e5, ale zaniedbują b2 jeszcze wcześniej; twoje …g6 wciąż buduje zwartą skorupę.",
+          "4": "Białe wspierają d4, lecz zawężają odwrót gońca; twoje …Bg7 domyka królewską skorupę.",
+          "6": "Białe rozwijają się i strzegą e5, ale ujawniają standardowe ustawienie; twoje …d5 zakotwicza centrum.",
+          "8": "Białe domykają piramidę i chronią d4, lecz wybierają powolne ustawienie; wykonujesz roszadę, zanim je zaatakujesz.",
+          "10": "Białe celują w h7 i kończą rozwój, ale ignorują presję na skrzydle hetmanowym; twoje …c5 podważa d4.",
+          "12": "Białe rozwijają się, wspierając e4 i f3, ale zobowiązują się, zanim zagrają h3; twoje …Nh5 poluje na gońca."
+        },
         "5": {
-          "0": "Białe przejmują przestrzeń w centrum i przygotowują londyńskiego gońca, ale dają ci stały cel; twoje …Nf6 pozostaje elastyczne.",
-          "2": "Białe przyspieszają gońca, by powstrzymać …e5, ale zaniedbują b2 jeszcze wcześniej; twoje …g6 wciąż buduje zwartą skorupę.",
-          "4": "Białe wspierają d4, lecz zawężają odwrót gońca; twoje …Bg7 domyka królewską skorupę.",
-          "6": "Białe rozwijają się i strzegą e5, ale ujawniają standardowe ustawienie; twoje …d5 zakotwicza centrum.",
-          "8": "Białe domykają piramidę i chronią d4, lecz wybierają powolne ustawienie; wykonujesz roszadę, zanim je zaatakujesz.",
-          "10": "Białe celują w h7 i kończą rozwój, ale ignorują presję na skrzydle hetmanowym; twoje …c5 podważa d4.",
-          "12": "Białe rozwijają się, wspierając e4 i f3, ale zobowiązują się, zanim zagrają h3; twoje …Nh5 poluje na gońca."
-        },
-        "6": {
-          "0": "Białe przejmują przestrzeń w centrum i przygotowują londyńskiego gońca, ale dają ci stały cel; twoje …Nf6 pozostaje elastyczne.",
-          "2": "Białe przyspieszają gońca, by powstrzymać …e5, ale zaniedbują b2 jeszcze wcześniej; twoje …g6 wciąż buduje zwartą skorupę.",
-          "4": "Białe wspierają d4, lecz zawężają odwrót gońca; twoje …Bg7 domyka królewską skorupę.",
-          "6": "Białe rozwijają się i strzegą e5, ale ujawniają standardowe ustawienie; twoje …d5 zakotwicza centrum.",
-          "8": "Białe domykają piramidę i chronią d4, lecz wybierają powolne ustawienie; wykonujesz roszadę, zanim je zaatakujesz.",
-          "10": "Białe celują w h7 i kończą rozwój, ale ignorują presję na skrzydle hetmanowym; twoje …c5 podważa d4.",
-          "12": "Białe rozwijają się, wspierając e4 i f3, ale zobowiązują się, zanim zagrają h3; twoje …Nh5 poluje na gońca."
-        },
-        "7": {
           "0": "Białe przejmują przestrzeń w centrum i przygotowują londyńskiego gońca, ale dają ci stały cel; twoje …Nf6 pozostaje elastyczne.",
           "2": "Białe rozwijają się i kontrolują e5, ale tracą tempo przed budową piramidy; twoje …d5 wyznacza centralny cel.",
           "4": "Białe rozwijają gońca przed e3, ale porzucają b2; twoje …g6 odmawia pasywnej struktury.",
@@ -241,7 +176,7 @@
           "14": "Białe wreszcie rozwijają się w stronę e4 i c4, ale są o tempo spóźnione; twoje …Bb7 dołącza do presji w centrum.",
           "16": "Białe zabezpieczają króla i łączą wieże, ale nie rozwiązały centrum; twoje …Nc6 kończy rozwój z presją."
         },
-        "8": {
+        "6": {
           "0": "Białe przejmują przestrzeń w centrum i przygotowują londyńskiego gońca, ale dają ci stały cel; twoje …Nf6 pozostaje elastyczne.",
           "2": "Białe rozwijają się i kontrolują e5, ale tracą tempo przed budową piramidy; twoje …d5 wyznacza centralny cel.",
           "4": "Białe rozwijają gońca przed e3, ale porzucają b2; twoje …g6 odmawia pasywnej struktury.",
@@ -250,9 +185,9 @@
           "10": "Białe wykonują roszadę i kończą ustawienie, zanim obronią b2; twoje …c5 rozpoczyna pytania na skrzydle hetmanowym.",
           "12": "Białe podpierają d4, ale zostawiają skoczka hetmanowego w domu; twoje …Nc6 ponownie atakuje centrum.",
           "14": "Białe zajmują placówkę, zanim zdołasz się uwolnić, lecz zaniedbują b2; twoje …Qb6 uderza właśnie tam.",
-          "16": "Białe osłaniają b2 i proponują wymianę hetmanów, ale wystawiają hetmana na twojego piona; twoje …c4 przepędza go z tempem."
+          "16": "Białe bronią b2, oferując wymianę, lecz wystawiają hetmana; …c4 wypędza go z tempem."
         },
-        "9": {
+        "7": {
           "0": "Białe przejmują przestrzeń w centrum i przygotowują londyńskiego gońca, ale dają ci stały cel; twoje …Nf6 pozostaje elastyczne.",
           "2": "Białe wybierają skoczka z systemu Jobavy i przygotowują e4, ale blokują piona c; twoje …d5 zatrzymuje marsz centrum.",
           "4": "Białe rozwijają gońca przed e3, ale porzucają b2; twoje …g6 odmawia pasywnej struktury.",

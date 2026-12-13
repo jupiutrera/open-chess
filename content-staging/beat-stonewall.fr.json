@@ -1,264 +1,176 @@
 {
- "lessons": {
-  "beat-stonewall-setup": {
-   "title": "Neutralise le Stonewall dès le premier coup",
-   "intro": "Les Blancs construisent un mur en e3 et f4 pour lancer une attaque à l’aile roi. Ta réponse : frappe d4 avec ...c5, défie le fou attaquant avec ...Fd6, et utilise le trou en e4 que les pions blancs abandonnent.",
-   "steps": [
-    "La configuration anti-Stonewall : pions en d5 et c5, fou en d6 défiant le meilleur attaquant des Blancs, et ...b6 préparant ...Fb7. Le mur blanc contrôle e5 mais laisse e4 faible — cette case est ton avant-poste à long terme.",
-    "Joue la ligne principale anti-Stonewall. Suis les raisons : ...c5 d’abord, puis ...Fd6, puis ...b6.",
-    "La ligne principale de mémoire.",
-    "Pourquoi ...Fd6 vient-il avant le roque ?",
-    "Les Blancs jouent f4 immédiatement. Riposte avec ...c5, puis libère le fou en c8 avec ...Ff5.",
-    "La variante avec f4 précoce, de mémoire.",
-    "Les Blancs retardent Cf3. De mémoire : la même recette ...c5, ...Fd6, ...b6.",
-    "Les Blancs développent le cavalier avant c3. De mémoire : ...b6 et ...Fb7 luttent pour la longue diagonale.",
-    "Le modèle est toujours le même : ...c5 frappe d4, ...Fd6 ou ...Ff5 s’occupe du fou attaquant, et le trou en e4 demeure. Le mur des Blancs est solide mais lent — tes pièces prennent l’initiative."
-   ],
-   "why": {
-    "3": "Toute l’attaque des Blancs est construite autour du Fd3 visant h7. ...Fd6 offre l’échange ; si les Blancs prennent, ta dame reprend et l’attaque perd sa pièce principale. Le roque peut attendre un coup."
-   },
-   "options": {
-    "3": [
-     "Il défie le meilleur fou attaquant des Blancs et contrôle e5",
-     "Il prépare ...e5 immédiatement, brisant le centre avant que les Blancs ne roquent",
-     "Il gagne le pion en f4, attaqué deux fois et défendu une seule fois"
-    ]
-   },
-   "notes": {
-    "1": {
-     "1": "Prends le centre. Le Stonewall est aussi un système pour les Noirs : le même mur fonctionne avec les couleurs inversées.",
-     "3": "Développe tes pièces et surveille e4. Le mur blanc en e3/f4 laissera e4 faible — c’est ton futur avant-poste.",
-     "5": "Soutiens d5 et libère le fou en f8. Le fou en c8 est la pièce problématique, alors prépare sa route dès maintenant.",
-     "7": "Frappe d4 immédiatement. Les Blancs veulent avoir les mains libres pour l’attaque à l’aile roi ; pose la question au centre d’abord.",
-     "9": "Mets d4 sous pression et prépare ...cxd4. Chaque échange qui laisse les Blancs avec un pion isolé t’aide.",
-     "11": "Défie le fou attaquant des Blancs. Si les Blancs l’échangent, ta dame reprend et l’attaque perd sa pointe.",
-     "13": "Assure la sécurité du roi avant que le centre ne s’ouvre. Le pion blanc en f4 rend la colonne e dangereuse.",
-     "15": "Ouvre la route du fou. ...Fb7 ou ...Fa6 luttent pour la longue diagonale que contrôle le Fd3 blanc."
+  "lessons": {
+    "beat-stonewall-setup": {
+      "title": "Neutralise le Stonewall dès le premier coup",
+      "intro": "Les Blancs construisent un mur en e3 et f4 pour lancer une attaque à l’aile roi. Ta réponse : frappe d4 avec ...c5, défie le fou attaquant avec ...Fd6, et utilise le trou en e4 que les pions blancs abandonnent.",
+      "steps": [
+        "La configuration anti-Stonewall, pions en d5 et c5.",
+        "Joue la ligne principale anti-Stonewall.",
+        "La ligne principale de mémoire.",
+        "Les Blancs jouent f4 immédiatement.",
+        "La variante avec f4 précoce, de mémoire.",
+        "Les Blancs retardent Cf3.",
+        "Les Blancs développent le cavalier avant c3.",
+        "Le modèle est toujours le même, ...c5 frappe d4."
+      ],
+      "notes": {
+        "1": {
+          "1": "Prends le centre. Le Stonewall est aussi un système pour les Noirs : le même mur fonctionne avec les couleurs inversées.",
+          "3": "Développe tes pièces et surveille e4. Le mur blanc en e3/f4 laissera e4 faible — c’est ton futur avant-poste.",
+          "5": "Soutiens d5 et libère le fou en f8. Le fou en c8 est la pièce problématique, alors prépare sa route dès maintenant.",
+          "7": "Frappe d4 immédiatement. Les Blancs veulent avoir les mains libres pour l’attaque à l’aile roi ; pose la question au centre d’abord.",
+          "9": "Mets d4 sous pression et prépare ...cxd4. Chaque échange qui laisse les Blancs avec un pion isolé t’aide.",
+          "11": "Défie le fou attaquant des Blancs. Si les Blancs l’échangent, ta dame reprend et l’attaque perd sa pointe.",
+          "13": "Assure la sécurité du roi avant que le centre ne s’ouvre. Le pion blanc en f4 rend la colonne e dangereuse.",
+          "15": "Ouvre la route du fou. ...Fb7 ou ...Fa6 luttent pour la longue diagonale que contrôle le Fd3 blanc."
+        },
+        "2": {
+          "1": "Prends le centre. Le Stonewall est aussi un système pour les Noirs : le même mur fonctionne avec les couleurs inversées.",
+          "3": "Développe tes pièces et surveille e4. Le mur blanc en e3/f4 laissera e4 faible — c’est ton futur avant-poste.",
+          "5": "Soutiens d5 et libère le fou en f8. Le fou en c8 est la pièce problématique, alors prépare sa route dès maintenant.",
+          "7": "Frappe d4 immédiatement. Les Blancs veulent avoir les mains libres pour l’attaque à l’aile roi ; pose la question au centre d’abord.",
+          "9": "Mets d4 sous pression et prépare ...cxd4. Chaque échange qui laisse les Blancs avec un pion isolé t’aide.",
+          "11": "Défie le fou attaquant des Blancs. Si les Blancs l’échangent, ta dame reprend et l’attaque perd sa pointe.",
+          "13": "Assure la sécurité du roi avant que le centre ne s’ouvre. Le pion blanc en f4 rend la colonne e dangereuse.",
+          "15": "Ouvre la route du fou. ...Fb7 ou ...Fa6 luttent pour la longue diagonale que contrôle le Fd3 blanc."
+        },
+        "3": {
+          "1": "Prends le centre.",
+          "3": "Développe tes pièces et surveille e4.",
+          "5": "Frappe avant que les Blancs ne complètent le mur. Si tu attends, ...e5 devient impossible et tu es écrasé.",
+          "7": "Développe tes pièces avec pression. Les Blancs doivent décider s’ils prennent en c5 ou s’ils tiennent le centre.",
+          "9": "Échange en d4. Le pion c blanc reprend et le pion d4 devient une cible à long terme.",
+          "11": "Libère le mauvais fou avant que ...e6 ne l’enferme. C’est tout l’intérêt de retarder ...e6.",
+          "13": "Échange les fous de cases claires. Le fou attaquant des Blancs disparaît et ta dame reprend.",
+          "15": "Maintenant ...e6 est sûr : le fou est déjà hors de la chaîne de pions."
+        },
+        "4": {
+          "1": "Prends le centre.",
+          "3": "Développe tes pièces et surveille e4.",
+          "5": "Frappe avant que les Blancs ne complètent le mur. Si tu attends, ...e5 devient impossible et tu es écrasé.",
+          "7": "Développe tes pièces avec pression. Les Blancs doivent décider s’ils prennent en c5 ou s’ils tiennent le centre.",
+          "9": "Échange en d4. Le pion c blanc reprend et le pion d4 devient une cible à long terme.",
+          "11": "Libère le mauvais fou avant que ...e6 ne l’enferme. C’est tout l’intérêt de retarder ...e6.",
+          "13": "Échange les fous de cases claires. Le fou attaquant des Blancs disparaît et ta dame reprend.",
+          "15": "Maintenant ...e6 est sûr : le fou est déjà hors de la chaîne de pions."
+        },
+        "5": {
+          "1": "Prends le centre.",
+          "3": "Développe tes pièces et surveille e4.",
+          "5": "Soutiens d5 et libère le fou en f8.",
+          "7": "Frappe d4 avant que les Blancs ne terminent le mur.",
+          "9": "Mets d4 sous pression et prépare ...cxd4.",
+          "11": "Défie le fou attaquant.",
+          "13": "Garde le roi en sécurité.",
+          "15": "Commence le cheminement du fou."
+        },
+        "6": {
+          "1": "Prends le centre.",
+          "3": "Développe tes pièces et surveille e4.",
+          "5": "Soutiens d5 et libère le fou en f8.",
+          "7": "Frappe d4 avant que le mur ne soit terminé.",
+          "9": "Développe tes pièces et soutiens e5. Le pion f4 blanc est déjà joué, donc ton ...c5 arrive à temps.",
+          "11": "Fianchette le fou de dame. ...Fb7 lutte pour la longue diagonale contrôlée par le Fd3 blanc.",
+          "13": "Les Blancs solidifient d4. Ton fou en e7 soutient ...cxd4 et garde le roi en sécurité.",
+          "15": "Garde le roi en sécurité. La configuration est complète et le trou en e4 demeure."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Les Blancs choisissent le Stonewall : e3 soutient d4 et prépare Fd3.",
+          "2": "Le fou vise h7 — toute l’attaque blanche vise cette case.",
+          "4": "Le mur est complet : e3 et f4 contrôlent e5 et préparent Ce5.",
+          "6": "Les Blancs solidifient d4 et préparent Cbd2.",
+          "8": "Les Blancs se développent et soutiennent e5.",
+          "10": "Les Blancs roquent.",
+          "12": "Le cavalier se dirige vers e5 — l’avant-poste que ...Fd6 et ...c5 doivent contester.",
+          "14": "Les Blancs sont prêts pour Ce5 et la montée de la tour."
+        },
+        "2": {
+          "0": "Les Blancs choisissent le Stonewall : e3 soutient d4 et prépare Fd3.",
+          "2": "Le fou vise h7 — toute l’attaque blanche vise cette case.",
+          "4": "Le mur est complet : e3 et f4 contrôlent e5 et préparent Ce5.",
+          "6": "Les Blancs solidifient d4 et préparent Cbd2.",
+          "8": "Les Blancs se développent et soutiennent e5.",
+          "10": "Les Blancs roquent.",
+          "12": "Le cavalier se dirige vers e5 — l’avant-poste que ...Fd6 et ...c5 doivent contester.",
+          "14": "Les Blancs sont prêts pour Ce5 et la montée de la tour."
+        },
+        "3": {
+          "0": "Les Blancs choisissent le Stonewall.",
+          "2": "Les Blancs précipitent le mur — ton ...c5 doit venir immédiatement.",
+          "4": "Le mur est complet.",
+          "6": "Les Blancs solidifient d4.",
+          "8": "Les Blancs se développent.",
+          "10": "Les Blancs reprennent avec le pion c, laissant d4 isolé.",
+          "12": "Les Blancs développent le fou attaquant.",
+          "14": "Les Blancs reprennent avec la dame ; l’attaque a perdu son fou."
+        },
+        "4": {
+          "0": "Les Blancs choisissent le Stonewall.",
+          "2": "Les Blancs précipitent le mur — ton ...c5 doit venir immédiatement.",
+          "4": "Le mur est complet.",
+          "6": "Les Blancs solidifient d4.",
+          "8": "Les Blancs se développent.",
+          "10": "Les Blancs reprennent avec le pion c, laissant d4 isolé.",
+          "12": "Les Blancs développent le fou attaquant.",
+          "14": "Les Blancs reprennent avec la dame ; l’attaque a perdu son fou."
+        },
+        "5": {
+          "0": "Les Blancs choisissent le Stonewall.",
+          "2": "Les Blancs développent d’abord le fou.",
+          "4": "Les Blancs retardent Cf3 et gardent le cavalier en d2.",
+          "6": "Les Blancs solidifient d4.",
+          "8": "Les Blancs complètent le mur.",
+          "10": "Les Blancs se développent.",
+          "12": "Les Blancs roquent.",
+          "14": "Les Blancs sont prêts pour Ce5."
+        },
+        "6": {
+          "0": "Les Blancs revendiquent le centre.",
+          "2": "Les Blancs se développent avant e3.",
+          "4": "Les Blancs construisent le Stonewall.",
+          "6": "Les Blancs développent le fou attaquant.",
+          "8": "Les Blancs complètent le mur et développent le cavalier.",
+          "10": "Les Blancs solidifient d4.",
+          "12": "Les Blancs roquent.",
+          "14": "Les Blancs sont prêts pour Ce5."
+        }
+      }
     },
-    "2": {
-     "1": "Prends le centre. Le Stonewall est aussi un système pour les Noirs : le même mur fonctionne avec les couleurs inversées.",
-     "3": "Développe tes pièces et surveille e4. Le mur blanc en e3/f4 laissera e4 faible — c’est ton futur avant-poste.",
-     "5": "Soutiens d5 et libère le fou en f8. Le fou en c8 est la pièce problématique, alors prépare sa route dès maintenant.",
-     "7": "Frappe d4 immédiatement. Les Blancs veulent avoir les mains libres pour l’attaque à l’aile roi ; pose la question au centre d’abord.",
-     "9": "Mets d4 sous pression et prépare ...cxd4. Chaque échange qui laisse les Blancs avec un pion isolé t’aide.",
-     "11": "Défie le fou attaquant des Blancs. Si les Blancs l’échangent, ta dame reprend et l’attaque perd sa pointe.",
-     "13": "Assure la sécurité du roi avant que le centre ne s’ouvre. Le pion blanc en f4 rend la colonne e dangereuse.",
-     "15": "Ouvre la route du fou. ...Fb7 ou ...Fa6 luttent pour la longue diagonale que contrôle le Fd3 blanc."
+    "beat-stonewall-1": {
+      "title": "Le trou en e4 et la colonne c",
+      "intro": "Le mur des Blancs contrôle e5 mais ne peut pas couvrir e4. Tes plans : placer un cavalier là, échanger en d4 pour fixer le pion blanc, et ouvrir la colonne c aux tours.",
+      "steps": [
+        "Compte les cases. Les pions blancs en c3, d4, e3 et f4 contrôlent e5.",
+        "Place le cavalier et lance le jeu à l’aile dame.",
+        "Liste de contrôle pour ton milieu de partie, cavalier en e4."
+      ],
+      "why": {
+        "1": "Ce4 ! occupe le trou. Les Blancs ne peuvent pas le défier avec un pion, puis ...a5 suit pour fixer l’aile dame. Le cavalier en e4 vaut plus qu’un pion ici."
+      }
     },
-    "4": {
-     "1": "Prends le centre.",
-     "3": "Développe tes pièces et surveille e4.",
-     "5": "Frappe avant que les Blancs ne complètent le mur. Si tu attends, ...e5 devient impossible et tu es écrasé.",
-     "7": "Développe tes pièces avec pression. Les Blancs doivent décider s’ils prennent en c5 ou s’ils tiennent le centre.",
-     "9": "Échange en d4. Le pion c blanc reprend et le pion d4 devient une cible à long terme.",
-     "11": "Libère le mauvais fou avant que ...e6 ne l’enferme. C’est tout l’intérêt de retarder ...e6.",
-     "13": "Échange les fous de cases claires. Le fou attaquant des Blancs disparaît et ta dame reprend.",
-     "15": "Maintenant ...e6 est sûr : le fou est déjà hors de la chaîne de pions."
-    },
-    "5": {
-     "1": "Prends le centre.",
-     "3": "Développe tes pièces et surveille e4.",
-     "5": "Frappe avant que les Blancs ne complètent le mur. Si tu attends, ...e5 devient impossible et tu es écrasé.",
-     "7": "Développe tes pièces avec pression. Les Blancs doivent décider s’ils prennent en c5 ou s’ils tiennent le centre.",
-     "9": "Échange en d4. Le pion c blanc reprend et le pion d4 devient une cible à long terme.",
-     "11": "Libère le mauvais fou avant que ...e6 ne l’enferme. C’est tout l’intérêt de retarder ...e6.",
-     "13": "Échange les fous de cases claires. Le fou attaquant des Blancs disparaît et ta dame reprend.",
-     "15": "Maintenant ...e6 est sûr : le fou est déjà hors de la chaîne de pions."
-    },
-    "6": {
-     "1": "Prends le centre.",
-     "3": "Développe tes pièces et surveille e4.",
-     "5": "Soutiens d5 et libère le fou en f8.",
-     "7": "Frappe d4 avant que les Blancs ne terminent le mur.",
-     "9": "Mets d4 sous pression et prépare ...cxd4.",
-     "11": "Défie le fou attaquant.",
-     "13": "Garde le roi en sécurité.",
-     "15": "Commence le cheminement du fou."
-    },
-    "7": {
-     "1": "Prends le centre.",
-     "3": "Développe tes pièces et surveille e4.",
-     "5": "Soutiens d5 et libère le fou en f8.",
-     "7": "Frappe d4 avant que le mur ne soit terminé.",
-     "9": "Développe tes pièces et soutiens e5. Le pion f4 blanc est déjà joué, donc ton ...c5 arrive à temps.",
-     "11": "Fianchette le fou de dame. ...Fb7 lutte pour la longue diagonale contrôlée par le Fd3 blanc.",
-     "13": "Les Blancs solidifient d4. Ton fou en e7 soutient ...cxd4 et garde le roi en sécurité.",
-     "15": "Garde le roi en sécurité. La configuration est complète et le trou en e4 demeure."
+    "beat-stonewall-2": {
+      "title": "Pièges du Stonewall : le don grec et la montée du pion g4",
+      "intro": "Les joueurs de Stonewall aiment le don grec et la montée du pion g4. Tu peux anticiper ces pièges, les éviter et les transformer en contre-jeu sur le trou en e4.",
+      "steps": [
+        "Les Blancs sacrifient en h7.",
+        "Les Blancs poussent g4 pour faire sauter ton roi.",
+        "Reprends-le et réponds à la poussée au centre.",
+        "Les Blancs ont des cavaliers doublés et aucun pion ne peut toucher e4.",
+        "Installe le cavalier, puis fixe l’aile dame.",
+        "Ce4 ! ne peut pas être expulsé par un pion."
+      ],
+      "why": {
+        "2": "Cxg4 ! gagne le pion. Après De2, ...f6 tient le centre et prépare ...e5. L’attaque blanche a perdu son élan et tes pièces sont libres.",
+        "4": "Ce4 ! ne peut pas être expulsé par un pion. Après Dc2, ...a5 gagne de l’espace et prépare ...b5. Le mur blanc est devenu une cage pour les pièces blanches elles-mêmes."
+      }
     }
-   },
-   "theirNotes": {
-    "1": {
-     "0": "Les Blancs choisissent le Stonewall : e3 soutient d4 et prépare Fd3.",
-     "2": "Le fou vise h7 — toute l’attaque blanche vise cette case.",
-     "4": "Le mur est complet : e3 et f4 contrôlent e5 et préparent Ce5.",
-     "6": "Les Blancs solidifient d4 et préparent Cbd2.",
-     "8": "Les Blancs se développent et soutiennent e5.",
-     "10": "Les Blancs roquent.",
-     "12": "Le cavalier se dirige vers e5 — l’avant-poste que ...Fd6 et ...c5 doivent contester.",
-     "14": "Les Blancs sont prêts pour Ce5 et la montée de la tour."
-    },
-    "2": {
-     "0": "Les Blancs choisissent le Stonewall : e3 soutient d4 et prépare Fd3.",
-     "2": "Le fou vise h7 — toute l’attaque blanche vise cette case.",
-     "4": "Le mur est complet : e3 et f4 contrôlent e5 et préparent Ce5.",
-     "6": "Les Blancs solidifient d4 et préparent Cbd2.",
-     "8": "Les Blancs se développent et soutiennent e5.",
-     "10": "Les Blancs roquent.",
-     "12": "Le cavalier se dirige vers e5 — l’avant-poste que ...Fd6 et ...c5 doivent contester.",
-     "14": "Les Blancs sont prêts pour Ce5 et la montée de la tour."
-    },
-    "4": {
-     "0": "Les Blancs choisissent le Stonewall.",
-     "2": "Les Blancs précipitent le mur — ton ...c5 doit venir immédiatement.",
-     "4": "Le mur est complet.",
-     "6": "Les Blancs solidifient d4.",
-     "8": "Les Blancs se développent.",
-     "10": "Les Blancs reprennent avec le pion c, laissant d4 isolé.",
-     "12": "Les Blancs développent le fou attaquant.",
-     "14": "Les Blancs reprennent avec la dame ; l’attaque a perdu son fou."
-    },
-    "5": {
-     "0": "Les Blancs choisissent le Stonewall.",
-     "2": "Les Blancs précipitent le mur — ton ...c5 doit venir immédiatement.",
-     "4": "Le mur est complet.",
-     "6": "Les Blancs solidifient d4.",
-     "8": "Les Blancs se développent.",
-     "10": "Les Blancs reprennent avec le pion c, laissant d4 isolé.",
-     "12": "Les Blancs développent le fou attaquant.",
-     "14": "Les Blancs reprennent avec la dame ; l’attaque a perdu son fou."
-    },
-    "6": {
-     "0": "Les Blancs choisissent le Stonewall.",
-     "2": "Les Blancs développent d’abord le fou.",
-     "4": "Les Blancs retardent Cf3 et gardent le cavalier en d2.",
-     "6": "Les Blancs solidifient d4.",
-     "8": "Les Blancs complètent le mur.",
-     "10": "Les Blancs se développent.",
-     "12": "Les Blancs roquent.",
-     "14": "Les Blancs sont prêts pour Ce5."
-    },
-    "7": {
-     "0": "Les Blancs revendiquent le centre.",
-     "2": "Les Blancs se développent avant e3.",
-     "4": "Les Blancs construisent le Stonewall.",
-     "6": "Les Blancs développent le fou attaquant.",
-     "8": "Les Blancs complètent le mur et développent le cavalier.",
-     "10": "Les Blancs solidifient d4.",
-     "12": "Les Blancs roquent.",
-     "14": "Les Blancs sont prêts pour Ce5."
-    }
-   }
   },
-  "beat-stonewall-1": {
-   "title": "Le trou en e4 et la colonne c",
-   "intro": "Le mur des Blancs contrôle e5 mais ne peut pas couvrir e4. Tes plans : placer un cavalier là, échanger en d4 pour fixer le pion blanc, et ouvrir la colonne c aux tours.",
-   "steps": [
-    "Compte les cases. Les pions blancs en c3, d4, e3 et f4 contrôlent e5 — mais aucun ne contrôle e4. Un cavalier noir en e4 ne peut pas être chassé par un pion, et il attaque d2, f2 et c5.",
-    "Pourquoi e4 est-elle une case aussi forte pour les Noirs ?",
-    "Les Blancs ont des cavaliers doublés et aucun pion ne peut toucher e4. Place le cavalier et lance le jeu à l’aile dame.",
-    "Échanger en d4 n’est pas une simplification pour les Blancs — cela crée un pion isolé en d4. Fixe-le, bloque-le, et la colonne c devient tienne.",
-    "Pourquoi ...cxd4 est-il un bon échange pour les Noirs ?",
-    "Rappelle-toi le plan : échange en d4, libère le fou et fixe le pion isolé.",
-    "Liste de contrôle pour ton milieu de partie : cavalier en e4, tours en c8 et e8, pression sur d4. L’attaque des Blancs a besoin de pièces près du roi — tes échanges les éloignent."
-   ],
-   "why": {
-    "1": "Les pions du Stonewall en c3, d4, e3 et f4 visent tous e5. e4 est le trou derrière eux : un cavalier placé là est à l’abri des pions et attaque d2, f2 et c5.",
-    "2": "Ce4 ! occupe le trou. Les Blancs ne peuvent pas le défier avec un pion, puis ...a5 suit pour fixer l’aile dame. Le cavalier en e4 vaut plus qu’un pion ici.",
-    "4": "Après cxd4, le pion d4 blanc n’a plus de pion voisin pour le défendre. Tes pièces peuvent se rassembler dessus, et la colonne c s’ouvre pour tes tours. C’est un avantage à long terme, pas une simplification."
-   },
-   "options": {
-    "1": [
-     "Les pions blancs contrôlent e5 mais aucun ne peut attaquer e4",
-     "C’est la seule case que le cavalier noir peut atteindre",
-     "Cela gagne un pion de façon forcée"
-    ],
-    "4": [
-     "Cela laisse les Blancs avec un pion d4 isolé et ouvre la colonne c",
-     "Cela gagne un pion, car les Blancs ne peuvent pas reprendre en d4 avec un pion",
-     "Cela libère la case e4 pour le cavalier noir et ferme la colonne e"
-    ]
-   },
-   "notes": {
-    "5": {
-     "1": "Prends le centre.",
-     "3": "Développe tes pièces et surveille e4.",
-     "5": "Frappe d4 avant que le mur ne soit terminé.",
-     "7": "Développe tes pièces avec pression.",
-     "9": "Échange en d4 : le pion c des Blancs reprend et d4 devient isolé.",
-     "11": "Libère le mauvais fou.",
-     "13": "Échange les fous de cases claires.",
-     "15": "Soutiens le centre et prépare ...e5."
+  "systems": {
+    "beat-stonewall": {
+      "name": "Vaincs le Stonewall",
+      "tagline": "Frappe d4 avec ...c5, échange le fou attaquant et utilise le trou en e4"
     }
-   },
-   "theirNotes": {
-    "5": {
-     "0": "Les Blancs choisissent le Stonewall.",
-     "2": "Les Blancs précipitent le mur.",
-     "4": "Le mur est complet.",
-     "6": "Les Blancs solidifient d4.",
-     "8": "Les Blancs se développent.",
-     "10": "Les Blancs reprennent avec le pion c.",
-     "12": "Les Blancs développent le fou attaquant.",
-     "14": "Les Blancs reprennent avec la dame."
-    }
-   }
-  },
-  "beat-stonewall-2": {
-   "title": "Pièges du Stonewall : le don grec et la montée du pion g4",
-   "intro": "Les joueurs de Stonewall aiment le don grec et la montée du pion g4. Tu peux anticiper ces pièges, les éviter et les transformer en contre-jeu sur le trou en e4.",
-   "steps": [
-    "Les Blancs sacrifient en h7. Le don grec ne fonctionne que lorsque le roi doit reprendre et que les Blancs peuvent submerger l’aile roi. Ici, le cavalier en f6 défend h7 — les Noirs reprennent avec le cavalier et le fou est simplement perdu.",
-    "Pourquoi Fxh7+ échoue-t-il ici ?",
-    "Anticipe le don grec et réfute-le : ...Cxh7, puis l’attaque est terminée.",
-    "Les Blancs poussent g4 pour faire sauter ton roi. Le pion est exposé et la case e4 devient soudain disponible : reprends d’abord, puis frappe au centre.",
-    "Le pion g4 blanc n’est pas défendu. Reprends-le et réponds à la poussée au centre.",
-    "Les Blancs ont des cavaliers doublés et aucun pion ne peut toucher e4. C’est le signal : ...Ce4 installe une pièce que les Blancs ne peuvent pas attaquer et lance le jeu à l’aile dame.",
-    "Le trou en e4 est ouvert. Installe le cavalier, puis fixe l’aile dame."
-   ],
-   "why": {
-    "1": "Le don grec ne fonctionne que lorsque le roi est forcé de reprendre en h7. Ici, le cavalier en f6 reprend, et même après Cg5, ...Cxg5 tient : les Noirs ont simplement une pièce de plus. Compte les défenseurs de h7 avant de paniquer.",
-    "4": "Cxg4 ! gagne le pion. Après De2, ...f6 tient le centre et prépare ...e5. L’attaque blanche a perdu son élan et tes pièces sont libres.",
-    "6": "Ce4 ! ne peut pas être expulsé par un pion. Après Dc2, ...a5 gagne de l’espace et prépare ...b5. Le mur blanc est devenu une cage pour les pièces blanches elles-mêmes."
-   },
-   "options": {
-    "1": [
-     "Le cavalier en f6 défend h7, donc ...Cxh7 gagne le fou et le roi ne sort jamais",
-     "Le pion h7 est défendu par la tour, donc les Blancs perdent simplement une pièce pour rien",
-     "La dame blanche est sur la mauvaise couleur, donc elle ne peut jamais rejoindre l’attaque sur h7"
-    ]
-   },
-   "notes": {
-    "2": {
-     "1": "Prends le centre.",
-     "3": "Développe tes pièces et surveille e4.",
-     "5": "Soutiens d5 et libère le fou en f8.",
-     "7": "Frappe d4.",
-     "9": "Mets d4 sous pression.",
-     "11": "Défie le fou attaquant.",
-     "13": "Garde le roi en sécurité.",
-     "15": "Commence le cheminement du fou.",
-     "17": "Les Blancs sacrifient en h7. Reprends avec le cavalier : le cavalier en f6 défend h7, donc ton roi n’a jamais besoin de sortir."
-    }
-   },
-   "theirNotes": {
-    "2": {
-     "0": "Les Blancs choisissent le Stonewall.",
-     "2": "Les Blancs développent le fou.",
-     "4": "Les Blancs complètent le mur.",
-     "6": "Les Blancs solidifient d4.",
-     "8": "Les Blancs se développent.",
-     "10": "Les Blancs roquent.",
-     "12": "Les Blancs sont prêts pour Ce5.",
-     "14": "Les Blancs préparent la montée de la tour.",
-     "16": "Les Blancs tentent le don grec — mais il n’est pas possible."
-    }
-   }
   }
- },
- "systems": {
-  "beat-stonewall": {
-   "name": "Vaincs le Stonewall",
-   "tagline": "Frappe d4 avec ...c5, échange le fou attaquant et utilise le trou en e4"
-  }
- }
 }

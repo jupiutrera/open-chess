@@ -4,347 +4,200 @@
       "title": "Lo Stonewall: costruisci il muro",
       "intro": "Lo Stonewall è un muro di case nere: d4, e3, f4 e poi c3. È facile da imparare, ma ogni mossa ha un compito — specialmente il tranquillo cavallo in d2.",
       "steps": [
-        "d4 ed e3 sembrano modesti. Poi Ad3 punta al re prima che f4 chiuda il muro. Sì, e3 ingabbia per ora l’alfiere c1; è il prezzo di un centro che il Nero non può scacciare facilmente.",
-        "Il muro è completo sulle case nere: c3, d4, e3 e f4. Quei pedoni controllano e5, quindi il tuo cavallo sogna di viverci. Il muro è forte perché attacca case, non perché è bello.",
-        "Perché il cavallo di donna va in d2 prima di completare il muro?",
-        "La posizione dei sogni. I cavalli sono in d2 e f3, l’alfiere in d3 vede h7 e il Bianco ha arrocato. Poi arriva Ce5, mentre torre e donna oscillano verso il re nero.",
-        "Quando il Nero colpisce il muro con c5, rispondi c3 — niente panico e niente catture senza motivo. Lo scopo è tenere d4 in piedi. Se il cambio arriva dopo, riprendi con il pedone e quando puoi.",
-        "Il Nero è saltato in e4 troppo presto. Mostra perché il tuo muro era sorvegliato.",
-        "Qual è il maggiore costo posizionale dello Stonewall?",
-        "Il controgioco nero è logico: colpire d4 con c5, occupare e4, cambiare il tuo buon alfiere d3 o chiuderti con …f5. L’antidoto è la pazienza: guarda e4, conserva d4 e migliora lentamente prima di sacrificare.",
-        "Arrivaci da solo: costruisci la posizione ideale dello Stonewall dalla prima mossa, senza aiuto.",
-        "Il muro è completo. Occupa la casa per cui è stato costruito."
+        "Il muro di case nere domina e5. Cd2 custodisce e4, l’unico buco del muro.",
+        "Il Nero è saltato presto in e4. Puniscilo!",
+        "Occupa e5 — la ricompensa del muro.",
+        "Cavallo piantato in e5, pedoni di guardia: ora attacca h7."
       ],
       "why": {
-        "2": "e4 è il buco del tuo muro. Cd2 lo copre prima che il Nero lo usi; senza questa guardia, …Ce4 diventa un contrappeso permanente. La mossa tranquilla protegge l’equilibrio di tutto il sistema.",
-        "5": "Cxe4! inizia la sequenza corretta. Dopo …dxe4, Axe4 riconquista il pedone e il Bianco conserva un pulito pedone centrale in più. Il cavallo d2 non era passivo: sorvegliava la porta del sistema.",
-        "6": "Il muro occupa case nere, quindi l’alfiere di case chiare ha poco spazio ed e4 non ha un pedone che lo protegga. Accetti entrambi i difetti perché e5, l’attacco al re e il centro solido compensano.",
-        "9": "Ce5! è l’idea di tutta la struttura. I tuoi pedoni difendono la casa, nessun pedone può cacciare il cavallo e l’attacco inizia a girare attorno a h7."
-      },
-      "options": {
-        "2": [
-          "Lascia libera c3 per il pedone, che è il suo compito principale qui",
-          "Protegge e4, così il Nero non può piantarci un cavallo gratis",
-          "Sostiene una spinta immediata e3-e4 per aprire il centro"
-        ],
-        "6": [
-          "Il pedone f4 indebolisce la diagonale g1-a7 del re",
-          "L’alfiere c1 è cattivo ed e4 è un buco duraturo",
-          "L’alfiere in d3 è tagliato fuori dai pedoni d4 ed e3"
-        ]
-      },
-      "notes": {
-        "8": {
-          "0": "d4 prende prima il centro: il muro ha bisogno di un mattone centrale.",
-          "2": "e3 rinforza d4 e apre l’alfiere che mirerà al re nero.",
-          "4": "Ad3 viene prima del muro: l’alfiere guarda già h7.",
-          "6": "f4 è il muro. Controlla e5, la casa che il tuo cavallo vuole possedere.",
-          "8": "c3 mantiene d4 in piedi quando il Nero lo attacca con …c5.",
-          "10": "Il cavallo di re si sviluppa dietro il muro e aggiunge un’altra guardia a e5.",
-          "12": "Arrocca prima di attaccare: la torre potrà salire lungo la terza traversa.",
-          "14": "L’altro cavallo sceglie d2 perché c3 appartiene al pedone. Da d2 protegge e4."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "1": "Il Nero rivendica prima il centro; impegna presto il pedone d, e e3 rinforza in silenzio il tuo mattone centrale.",
-          "3": "Il Nero sviluppa e lotta per e4; non sfida ancora d4, così Bd3 mira al lato di re.",
-          "5": "Il Nero sostiene d5 e libera l'alfiere di f8; l'alfiere c8 resta chiuso, mentre f4 conquista il controllo di e5.",
-          "7": "Il Nero attacca la tua base d4 prima che tu finisca il muro; crea tensione centrale, e c3 tiene i mattoni uniti.",
-          "9": "Il Nero aumenta la pressione su d4 e mira a e5; spende un altro tempo, mentre Nf3 difende e completa lo sviluppo.",
-          "11": "Il Nero sviluppa in difesa e prepara l'arrocco; sceglie la passività invece del contrattacco immediato, così arrocchi con il muro intatto.",
-          "13": "Il Nero mette al sicuro il re prima di contrattaccare; dà anche al tuo alfiere un bersaglio chiaro, e Nbd2 copre e4.",
-          "15": "Il Nero rinforza c5 e sorveglia f4 da c7; la donna si impegna presto, mentre Ne5 raccoglie poi il frutto del muro."
-        }
+        "1": "Cxe4! dxe4 Axe4 vince il pedone e mantiene un centro pulito. Cd2 non era mai passivo — custodiva la porta d’ingresso.",
+        "2": "Ce5! è l’idea del muro: i pedoni lo custodiscono, nessun pedone lo scaccia, e l’attacco ruota intorno a h7."
       }
     },
     "stonewall-2": {
       "title": "Piani Stonewall: solleva e rompi",
       "intro": "Quando il muro è in piedi, la partita diventa un esercizio di tempismo. Solleva la torre, pianta il cavallo, scegli la cattura giusta e impara quando la rottura e4 batte l’attacco lento.",
       "steps": [
-        "La prima stazione d’attacco è Ce5. Attacca f7, c6 e g6, ma il suo vero valore è lo spazio: i pezzi neri devono contorcersi intorno. Non temere il cambio — la ripresa spesso trasforma il muro a tuo favore.",
-        "Perché una cattura in e5 può aiutare l’attacco bianco?",
-        "Il sollevamento della torre è la firma dello Stonewall. Poiché il pedone f è avanzato, la torre può salire in f3 e scivolare in h3. All’improvviso h7 è colpito da torre, alfiere e presto donna.",
-        "Il Nero ha indebolito il re con …g6. Rompi il centro nel momento perfetto.",
-        "Il Nero ha appena sfidato d4 con …c5. Dai al muro il mattone mancante.",
-        "Perché c3 è spesso meglio che catturare in c5?",
-        "Se il Nero non mette mai un pedone in d5, il muro non ha nulla su cui appoggiarsi. Cambia marcia: c3 sostiene il centro, poi e4 ed e5 prendono spazio. Il sistema è una struttura, non una religione.",
-        "Che cosa devi fare prima di lanciare un sacrificio Stonewall?",
-        "Arrivaci da solo: costruisci il muro, pianta il cavallo e solleva la torre dalla posizione iniziale.",
-        "Il lift della torre ha allontanato il cavallo nero. Completa il calcolo d’attacco."
+        "f4 libera f3: la torre sale Tf3–h3, tutti gli occhi su h7.",
+        "Il Nero ha rattoppato il re. Apri: e4!",
+        "…c5 colpisce la base. Chiudi il buco: c3!",
+        "Torre salita, difensore via. Incassa: Axh7+!",
+        "Torre in h8, re in fuga: Cg6 mantiene la stretta."
       ],
       "why": {
-        "1": "Dopo fxe5 il pedone non è più indietro in f4: è un cuneo nel campo nemico. Se il cavallo nero deve lasciare f6, h7 perde il suo miglior guardiano e l’attacco donna-alfiere diventa reale.",
-        "3": "e4! è il secondo piano nascosto. Quando il Nero passa tempo a riparare il re, il centro è mal difeso. Aprirlo attiva i pezzi tranquilli dietro il muro prima della riorganizzazione.",
-        "4": "c3! rinforza d4 invece di sciogliere la tensione. Lo Stonewall funziona solo finché il mattone centrale resta in piedi; poi puoi sviluppare con calma e scegliere la ripresa giusta più tardi.",
-        "5": "Il tuo pedone d4 è il cuore del muro. Cambiarlo senza bisogno permette al Nero di riprendere sviluppando un pezzo e apre la partita mentre i tuoi pezzi d’attacco sono ancora a casa.",
-        "7": "L’attacco Stonewall funziona quando i difensori spariscono, di solito il cavallo f6, e quando i tuoi pezzi pesanti possono davvero raggiungere la colonna h. Senza questi fatti, il sacrificio regala solo materiale.",
-        "9": "Axh7+! apre il re perché la torre può spostarsi con scacco. Th3+ lo costringe a tornare e Cg6 attacca la donna mentre la rete si chiude."
-      },
-      "options": {
-        "1": [
-          "Il pedone f riprende, scaccia i difensori di f6 e mantiene un cuneo in e5",
-          "Ricatturare con il pedone d lascia al Bianco la casa d4 libera per un cavallo",
-          "Cambia il miglior pezzo minore nero e semplifica verso un finale"
-        ],
-        "5": [
-          "Catturare regala sviluppo al Nero e toglie al Bianco il controllo centrale",
-          "dxc5 è cattiva soprattutto perché poi il Bianco non può tenere il pedone in più",
-          "c3 prepara b2-b4 così il Bianco può spostare il gioco sul lato di donna"
-        ],
-        "7": [
-          "Controllare che h7 abbia davvero pochi difensori e che donna o torre possano unirsi",
-          "Sviluppare prima l’alfiere c1 così ogni pezzo bianco è pienamente sviluppato",
-          "Contare il materiale: sacrificare solo se si recupera il pezzo entro due mosse"
-        ]
-      },
-      "notes": {
-        "8": {
-          "0": "d4 prende prima il centro: il muro ha bisogno di un mattone centrale.",
-          "2": "e3 rinforza d4 e apre l’alfiere che mirerà al re nero.",
-          "4": "Ad3 viene prima del muro: l’alfiere guarda già h7.",
-          "6": "f4 è il muro. Controlla e5, la casa che il tuo cavallo vuole possedere.",
-          "8": "c3 mantiene d4 in piedi quando il Nero lo attacca con …c5.",
-          "10": "Il cavallo di re si sviluppa dietro il muro e aggiunge un’altra guardia a e5.",
-          "12": "Arrocca prima di attaccare: la torre potrà salire lungo la terza traversa.",
-          "14": "L’altro cavallo sceglie d2 perché c3 appartiene al pedone. Da d2 protegge e4.",
-          "16": "Pianta il cavallo in e5. È la prima stazione d’attacco per cui esiste il muro.",
-          "18": "La torre sale in f3 perché il pedone f ha liberato la casa. Poi viene h3."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "1": "Il Nero rivendica prima il centro; impegna presto il pedone d, e e3 rinforza in silenzio il tuo mattone centrale.",
-          "3": "Il Nero sviluppa e lotta per e4; non sfida ancora d4, così Bd3 mira al lato di re.",
-          "5": "Il Nero sostiene d5 e libera l'alfiere di f8; l'alfiere c8 resta chiuso, mentre f4 conquista il controllo di e5.",
-          "7": "Il Nero attacca la tua base d4 prima che tu finisca il muro; crea tensione centrale, e c3 tiene i mattoni uniti.",
-          "9": "Il Nero aumenta la pressione su d4 e mira a e5; spende un altro tempo, mentre Nf3 difende e completa lo sviluppo.",
-          "11": "Il Nero sviluppa in difesa e prepara l'arrocco; sceglie la passività invece del contrattacco immediato, così arrocchi con il muro intatto.",
-          "13": "Il Nero mette al sicuro il re prima di contrattaccare; dà anche al tuo alfiere un bersaglio chiaro, e Nbd2 copre e4.",
-          "15": "Il Nero rinforza c5 e sorveglia f4 da c7; la donna si impegna presto, mentre Ne5 raccoglie poi il frutto del muro.",
-          "17": "Il Nero difende c6 e completa lo sviluppo; l'alfiere resta passivo, e Rf3 avvia la salita della torre preparata dal tuo muro."
-        }
+        "1": "e4! è il secondo piano del muro. Il Nero ha speso mosse in …g6; apri il centro ora, prima che si riorganizzino.",
+        "2": "c3! tiene d4 invece di cambiare. Il muro funziona solo finché il suo mattone centrale sta in piedi; sviluppa calmo dopo.",
+        "3": "Axh7+! apre il re perché Th3+ segue con scacco. Cg6 attacca poi la donna mentre la rete di matto si stringe."
       }
     },
     "stonewall-3": {
       "title": "Trappole e cacce al re dello Stonewall",
       "intro": "Le tattiche dello Stonewall puniscono sempre lo stesso errore: il Nero toglie il difensore di f6 mentre alfiere, cavallo, donna o torre guardano h7. Impara i finali.",
       "steps": [
-        "Gli allarmi suonano: il cavallo bianco è in g5, l’alfiere vede h7, il pedone f nero si è mosso e il cavallo di f6 è sparito. Il re sembra arroccato, ma il suo muro è pieno di crepe.",
-        "Apri il re. Avvia il meccanismo del regalo greco.",
-        "Finisci il calcolo. Il Nero cerca di guadagnare tempo con il pedone d.",
-        "La tua torre è già in h3 e il Nero ha preso il pedone e5. Punisci la colonna h vuota.",
-        "Il Nero ha provato a chiudere fuori la donna con …g6 e …f6. Demolisci quel muro.",
-        "Che cosa hanno in comune le tattiche vincenti dello Stonewall?",
-        "Non innamorarti del sacrificio. Se il Nero mantiene il cavallo in f6, controlla h7 o blocca l’alfiere, migliora prima il pezzo peggiore — spesso l’alfiere c1 — e aspetta il segnale.",
-        "Arrivaci da solo: raggiungi la posizione d’attacco di donna e cavallo che rende possibile Cxg6.",
-        "La torre nera è legata a f7 e l’alfiere è arretrato. Apri il centro."
+        "Il cavallo in g5 custodisce h7, difensore f6 sparito: il re è nudo.",
+        "Apri il re: Axh7+!",
+        "Finisci: ignora …d3, matto più veloce.",
+        "Torre in h3, colonna h vuota: Axh7+!",
+        "Il Nero ha rinchiuso la donna. Strappa: Cxg6!",
+        "Difensore centrale sovraccarico. Apri: f5!",
+        "Centro strappato aperto: e6 cade, il re soffoca ancora."
       ],
       "why": {
-        "1": "Axh7+! elimina l’ultimo pedone davanti al re. Il Nero non può catturarlo perché il cavallo g5 protegge h7, quindi il re deve ritirarsi nell’angolo — esattamente dove il finale lo vuole.",
-        "2": "Dh5! ignora la distrazione perché il matto è più rapido. Ag6+ trascina indietro il re e Dh7 conclude: la donna è protetta dal cavallo in g5.",
-        "3": "L’alfiere non deve sopravvivere. Axh7+ e Ag6+ liberano la strada della donna mentre la torre attende in h3. Quando l’alfiere si interpone in g5, Dh7 resta matto perché tutta la colonna h è tua.",
-        "4": "Cxg6! squarcia le case nere intorno al re. Il Nero preferisce Tf7 a catturare il cavallo, ma ora Tf3 aggiunge il peso massimo. L’attacco continua perché tutti i pezzi erano già rivolti lì.",
-        "5": "Il motivo è coordinazione più assenza di difesa. Se il cavallo protegge ancora h7 da f6, o …f5 può bloccare l’alfiere, rallenta. Se quei difensori spariscono, calcola il sacrificio.",
-        "8": "f5! attacca il difensore di e6 mentre donna e cavallo soffocano il re. Quando il centro si apre, i pezzi scoordinati non coprono entrambe le ali."
-      },
-      "options": {
-        "5": [
-          "Il difensore di f6 sparisce e diversi pezzi bianchi mirano già al re",
-          "Il Nero ha già giocato ...g6, quindi le case scure sono automaticamente perse",
-          "Il Bianco cambia prima l’alfiere cattivo c1, poi l’attacco procede quasi da solo"
-        ]
-      },
-      "notes": {
-        "7": {
-          "0": "d4 prende prima il centro: il muro ha bisogno di un mattone centrale.",
-          "2": "e3 rinforza d4 e apre l’alfiere che mirerà al re nero.",
-          "4": "Ad3 viene prima del muro: l’alfiere guarda già h7.",
-          "6": "f4 è il muro. Controlla e5, la casa che il tuo cavallo vuole possedere.",
-          "8": "c3 mantiene d4 in piedi quando il Nero lo attacca con …c5.",
-          "10": "Il cavallo di re si sviluppa dietro il muro e aggiunge un’altra guardia a e5.",
-          "12": "Arrocca prima di attaccare: la torre potrà salire lungo la terza traversa.",
-          "14": "L’altro cavallo sceglie d2 perché c3 appartiene al pedone. Da d2 protegge e4.",
-          "16": "Pianta il cavallo in e5. È la prima stazione d’attacco per cui esiste il muro.",
-          "18": "La donna entra in attacco prima della torre. Il Nero deve già preoccuparsi di h7.",
-          "20": "Entra in h6: la donna immobilizza g6 e attende il segnale tattico."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "1": "Il Nero rivendica prima il centro; impegna presto il pedone d, e e3 rinforza in silenzio il tuo mattone centrale.",
-          "3": "Il Nero sviluppa e lotta per e4; non sfida ancora d4, così Bd3 mira al lato di re.",
-          "5": "Il Nero sostiene d5 e libera l'alfiere di f8; l'alfiere c8 resta chiuso, mentre f4 conquista il controllo di e5.",
-          "7": "Il Nero attacca la tua base d4 prima che tu finisca il muro; crea tensione centrale, e c3 tiene i mattoni uniti.",
-          "9": "Il Nero aumenta la pressione su d4 e mira a e5; spende un altro tempo, mentre Nf3 difende e completa lo sviluppo.",
-          "11": "Il Nero sviluppa in difesa e prepara l'arrocco; sceglie la passività invece del contrattacco immediato, così arrocchi con il muro intatto.",
-          "13": "Il Nero mette al sicuro il re prima di contrattaccare; dà anche al tuo alfiere un bersaglio chiaro, e Nbd2 copre e4.",
-          "15": "Il Nero rinforza c5 e sorveglia f4 da c7; la donna si impegna presto, mentre Ne5 raccoglie poi il frutto del muro.",
-          "17": "Il Nero ritira il cavallo per difendere g7 e sfidare e5; abbandona f6, così Qh5 sfrutta il difensore mancante.",
-          "19": "Il Nero respinge la donna e protegge h7; indebolisce le case scure, così Qh6 fissa quella debolezza.",
-          "21": "Il Nero attacca il tuo cavallo e apre una casa di fuga; espone e6 e g6, proprio ciò che punisce la tua prossima tattica."
-        }
+        "1": "Axh7+! rimuove l’ultimo pedone-scudo. Cxh7 è impossibile — Cg5 custodisce h7 — così il re indietreggia in h8.",
+        "2": "Dh5! ignora la distrazione — il matto è più veloce. Ag6+ riporta il re indietro, Dh7 termina, custodita da Cg5.",
+        "3": "Axh7+ Th8 Ag6+ Tg8 libera la strada della donna mentre Th3 aspetta. Anche con …Ag5 a bloccare, Dh7 dà matto sulla tua colonna.",
+        "4": "Cxg6! strappa aperte le case nere. Il Nero nasconde la torre in f7 invece di catturare, ma Tf3 si aggiunge dopo.",
+        "5": "f5! colpisce il difensore e6 mentre donna e cavallo soffocano il re. Centro aperto, pezzi scoordinati non coprono entrambe le ali."
       }
     },
     "stonewall-setup": {
       "title": "Costruisci lo Stonewall dalla prima mossa",
       "intro": "Il muro è tuo solo quando le tue mani sanno costruirlo. Giocalo dalla prima mossa: prima guidato, poi a memoria, poi contro gli ordini difensivi che ne cambiano il ritmo.",
       "steps": [
-        "Questo è l’obiettivo: pedoni in c3, d4, e3 e f4, cavalli in d2 e f3, alfiere in d3 e re al sicuro. Otto mosse bianche. Ora costruiscilo tu.",
-        "Gioca tutto il muro — segui le frecce e leggi perché ogni mossa conta.",
-        "Ora a memoria. Stesso muro, senza frecce.",
-        "Perché f4 viene prima di Cf3 in questa struttura?",
-        "Il Nero sceglie …g6 senza …d5. Segui le frecce: lo Stonewall diventa una conquista di spazio centrale.",
-        "L’ordine con …g6 a memoria.",
-        "Il Nero sviluppa …Ae7 prima di …c5. A memoria — stesso muro, altro ritmo.",
-        "Il Nero usa la più attiva …Ad6. A memoria — mantieni le stesse priorità.",
-        "Il Nero fianchetta con …b6 dopo …c5. A memoria — il muro non cambia.",
-        "Lo hai costruito in cinque modi. Contro …d5 il muro è f4-e3-d4-c3; contro …g6 senza …d5 passa a e4. Poi imparerai a cosa serve il muro."
+        "Il muro: pedoni c3–d4–e3–f4, cavalli d2/f3, alfiere d3 che punta h7.",
+        "Costruisci tutto il muro dalla prima mossa, guidato.",
+        "Lo stesso muro, a memoria.",
+        "Niente …d5? Guidato: sostituisco il piano f4 con la presa e4.",
+        "L’ordine …g6, a memoria.",
+        "Tempismo …c5 ritardato, a memoria.",
+        "Ordine …Ad6 attivo, a memoria.",
+        "Ordine …b6, a memoria.",
+        "Cinque strade, un muro: f4 contro …d5, e4 senza."
       ],
-      "why": {
-        "3": "Un pedone che avanza di due case passa per f3. Quando il cavallo è lì, f2-f4 è impossibile: il muro va costruito prima dello sviluppo del cavallo."
-      },
-      "options": {
-        "3": [
-          "Un cavallo in f3 sarebbe sul cammino del pedone verso f4",
-          "f4 dà subito scacco matto al re nero",
-          "Il cavallo deve sempre svilupparsi prima di ogni pedone"
-        ]
-      },
       "notes": {
         "1": {
-          "0": "d4 prende prima il centro: il muro ha bisogno di un mattone centrale.",
-          "2": "e3 rinforza d4 e apre l’alfiere che mirerà al re nero.",
-          "4": "Ad3 viene prima del muro: l’alfiere guarda già h7.",
-          "6": "f4 è il muro. Controlla e5, la casa che il tuo cavallo vuole possedere.",
+          "0": "d4 prende il centro — al muro serve prima un mattone centrale.",
+          "2": "e3 rinforza d4 e apre l’alfiere che punta al re nero.",
+          "4": "Ad3 va prima del muro: l’alfiere già guarda h7.",
+          "6": "f4 è il muro: controlla e5, la casa dei sogni del tuo cavallo.",
           "8": "c3 mantiene d4 in piedi quando il Nero lo attacca con …c5.",
-          "10": "Il cavallo di re si sviluppa dietro il muro e aggiunge un’altra guardia a e5.",
-          "12": "Arrocca prima di attaccare: la torre potrà salire lungo la terza traversa.",
-          "14": "L’altro cavallo sceglie d2 perché c3 appartiene al pedone. Da d2 protegge e4."
+          "10": "Cf3 si sviluppa dietro il muro e aggiunge un’altra guardia a e5.",
+          "12": "Arrocca prima di attaccare: la torre salirà poi sulla terza traversa.",
+          "14": "Cbd2, perché c3 è del pedone; da d2 custodisce e4."
         },
         "2": {
-          "0": "d4 prende prima il centro: il muro ha bisogno di un mattone centrale.",
-          "2": "e3 rinforza d4 e apre l’alfiere che mirerà al re nero.",
-          "4": "Ad3 viene prima del muro: l’alfiere guarda già h7.",
-          "6": "f4 è il muro. Controlla e5, la casa che il tuo cavallo vuole possedere.",
+          "0": "d4 prende il centro — al muro serve prima un mattone centrale.",
+          "2": "e3 rinforza d4 e apre l’alfiere che punta al re nero.",
+          "4": "Ad3 va prima del muro: l’alfiere già guarda h7.",
+          "6": "f4 è il muro: controlla e5, la casa dei sogni del tuo cavallo.",
           "8": "c3 mantiene d4 in piedi quando il Nero lo attacca con …c5.",
-          "10": "Il cavallo di re si sviluppa dietro il muro e aggiunge un’altra guardia a e5.",
-          "12": "Arrocca prima di attaccare: la torre potrà salire lungo la terza traversa.",
-          "14": "L’altro cavallo sceglie d2 perché c3 appartiene al pedone. Da d2 protegge e4."
+          "10": "Cf3 si sviluppa dietro il muro e aggiunge un’altra guardia a e5.",
+          "12": "Arrocca prima di attaccare: la torre salirà poi sulla terza traversa.",
+          "14": "Cbd2, perché c3 è del pedone; da d2 custodisce e4."
+        },
+        "3": {
+          "0": "d4 prende il centro — al muro serve prima un mattone centrale.",
+          "2": "e3 rinforza d4 e apre l’alfiere che punta al re nero.",
+          "4": "Ad3 va prima del muro: l’alfiere già guarda h7.",
+          "6": "Niente f4 qui: senza …d5, c3 sostiene d4 e prepara e4.",
+          "8": "Cd2 arriva comunque, coprendo e4 e c4.",
+          "10": "Dimentica f4 senza …d5: e4 è la giusta conquista di spazio."
         },
         "4": {
-          "0": "d4 prende prima il centro: il muro ha bisogno di un mattone centrale.",
-          "2": "e3 rinforza d4 e apre l’alfiere che mirerà al re nero.",
-          "4": "Ad3 viene prima del muro: l’alfiere guarda già h7.",
-          "6": "Non f4 qui: senza …d5 il muro non ha bersaglio, quindi c3 sostiene d4 e prepara la conquista dello spazio con e4.",
-          "8": "Il cavallo arriva comunque in d2, coprendo e4 e c4.",
-          "10": "Senza pedone nero in d5, dimentica f4: e4 è la giusta conquista di spazio."
+          "0": "d4 prende il centro — al muro serve prima un mattone centrale.",
+          "2": "e3 rinforza d4 e apre l’alfiere che punta al re nero.",
+          "4": "Ad3 va prima del muro: l’alfiere già guarda h7.",
+          "6": "Niente f4 qui: senza …d5, c3 sostiene d4 e prepara e4.",
+          "8": "Cd2 arriva comunque, coprendo e4 e c4.",
+          "10": "Dimentica f4 senza …d5: e4 è la giusta conquista di spazio."
         },
         "5": {
-          "0": "d4 prende prima il centro: il muro ha bisogno di un mattone centrale.",
-          "2": "e3 rinforza d4 e apre l’alfiere che mirerà al re nero.",
-          "4": "Ad3 viene prima del muro: l’alfiere guarda già h7.",
-          "6": "Non f4 qui: senza …d5 il muro non ha bersaglio, quindi c3 sostiene d4 e prepara la conquista dello spazio con e4.",
-          "8": "Il cavallo arriva comunque in d2, coprendo e4 e c4.",
-          "10": "Senza pedone nero in d5, dimentica f4: e4 è la giusta conquista di spazio."
+          "0": "d4 prende il centro — al muro serve prima un mattone centrale.",
+          "2": "e3 rinforza d4 e apre l’alfiere che punta al re nero.",
+          "4": "Ad3 va prima del muro: l’alfiere già guarda h7.",
+          "6": "f4 è il muro: controlla e5, la casa dei sogni del tuo cavallo.",
+          "8": "Niente c3 automatico: d4 è al sicuro, Cf3 si sviluppa prima.",
+          "10": "Arrocca ora; salva c3 per quando …c5 attaccherà davvero d4.",
+          "12": "c3 mantiene d4 in piedi quando il Nero lo attacca con …c5.",
+          "14": "Cbd2, perché c3 è del pedone; da d2 custodisce e4."
         },
         "6": {
-          "0": "d4 prende prima il centro: il muro ha bisogno di un mattone centrale.",
-          "2": "e3 rinforza d4 e apre l’alfiere che mirerà al re nero.",
-          "4": "Ad3 viene prima del muro: l’alfiere guarda già h7.",
-          "6": "f4 è il muro. Controlla e5, la casa che il tuo cavallo vuole possedere.",
-          "8": "Non c3 automatico: d4 non è ancora attaccato, quindi Nf3 sviluppa per primo; c3 appare esattamente quando arriva …c5.",
-          "10": "Con d4 ancora non sfidato, fai l'arrocco ora; c3 è conservato per il momento in cui …c5 attacca davvero la tua base.",
+          "0": "d4 prende il centro — al muro serve prima un mattone centrale.",
+          "2": "e3 rinforza d4 e apre l’alfiere che punta al re nero.",
+          "4": "Ad3 va prima del muro: l’alfiere già guarda h7.",
+          "6": "f4 è il muro: controlla e5, la casa dei sogni del tuo cavallo.",
+          "8": "Niente c3 automatico: d4 è al sicuro, Cf3 si sviluppa prima.",
+          "10": "Arrocca ora; salva c3 per quando …c5 attaccherà davvero d4.",
           "12": "c3 mantiene d4 in piedi quando il Nero lo attacca con …c5.",
-          "14": "L’altro cavallo sceglie d2 perché c3 appartiene al pedone. Da d2 protegge e4."
+          "14": "Cbd2, perché c3 è del pedone; da d2 custodisce e4."
         },
         "7": {
-          "0": "d4 prende prima il centro: il muro ha bisogno di un mattone centrale.",
-          "2": "e3 rinforza d4 e apre l’alfiere che mirerà al re nero.",
-          "4": "Ad3 viene prima del muro: l’alfiere guarda già h7.",
-          "6": "f4 è il muro. Controlla e5, la casa che il tuo cavallo vuole possedere.",
-          "8": "Non c3 automatico: d4 non è ancora attaccato, quindi Nf3 sviluppa per primo; c3 appare esattamente quando arriva …c5.",
-          "10": "Con d4 ancora non sfidato, fai l'arrocco ora; c3 è conservato per il momento in cui …c5 attacca davvero la tua base.",
-          "12": "c3 mantiene d4 in piedi quando il Nero lo attacca con …c5.",
-          "14": "L’altro cavallo sceglie d2 perché c3 appartiene al pedone. Da d2 protegge e4."
-        },
-        "8": {
-          "0": "d4 prende prima il centro: il muro ha bisogno di un mattone centrale.",
-          "2": "e3 rinforza d4 e apre l’alfiere che mirerà al re nero.",
-          "4": "Ad3 viene prima del muro: l’alfiere guarda già h7.",
-          "6": "f4 è il muro. Controlla e5, la casa che il tuo cavallo vuole possedere.",
+          "0": "d4 prende il centro — al muro serve prima un mattone centrale.",
+          "2": "e3 rinforza d4 e apre l’alfiere che punta al re nero.",
+          "4": "Ad3 va prima del muro: l’alfiere già guarda h7.",
+          "6": "f4 è il muro: controlla e5, la casa dei sogni del tuo cavallo.",
           "8": "c3 mantiene d4 in piedi quando il Nero lo attacca con …c5.",
-          "10": "Il cavallo di re si sviluppa dietro il muro e aggiunge un’altra guardia a e5.",
-          "12": "Arrocca prima di attaccare: la torre potrà salire lungo la terza traversa.",
-          "14": "L’altro cavallo sceglie d2 perché c3 appartiene al pedone. Da d2 protegge e4."
+          "10": "Cf3 si sviluppa dietro il muro e aggiunge un’altra guardia a e5.",
+          "12": "Arrocca prima di attaccare: la torre salirà poi sulla terza traversa.",
+          "14": "Cbd2, perché c3 è del pedone; da d2 custodisce e4."
         }
       },
       "theirNotes": {
         "1": {
-          "1": "Il Nero rivendica prima il centro; impegna presto il pedone d, e e3 rinforza in silenzio il tuo mattone centrale.",
-          "3": "Il Nero sviluppa e lotta per e4; non sfida ancora d4, così Bd3 mira al lato di re.",
-          "5": "Il Nero sostiene d5 e libera l'alfiere di f8; l'alfiere c8 resta chiuso, mentre f4 conquista il controllo di e5.",
-          "7": "Il Nero attacca la tua base d4 prima che tu finisca il muro; crea tensione centrale, e c3 tiene i mattoni uniti.",
-          "9": "Il Nero aumenta la pressione su d4 e mira a e5; spende un altro tempo, mentre Nf3 difende e completa lo sviluppo.",
-          "11": "Il Nero sviluppa in difesa e prepara l'arrocco; sceglie la passività invece del contrattacco immediato, così arrocchi con il muro intatto.",
-          "13": "Il Nero mette al sicuro il re prima di contrattaccare; dà anche al tuo alfiere un bersaglio chiaro, e Nbd2 copre e4.",
-          "15": "Il Nero rinforza c5 e sorveglia f4 da c7; la donna si impegna presto, mentre Ne5 raccoglie poi il frutto del muro."
+          "1": "Il Nero prende presto il centro; e3 rinforza in silenzio il tuo mattone.",
+          "3": "Il Nero lotta per e4 ma non sfida ancora d4.",
+          "5": "Il Nero libera l’alfiere f8; quello in c8 si rinchiude. Gioca f4.",
+          "7": "Il Nero attacca d4 prima che il muro finisca; c3 tiene uniti i mattoni.",
+          "9": "Il Nero guarda e5 e preme ancora d4; Cf3 difende e si sviluppa.",
+          "11": "Il Nero si sviluppa passivo; arrocca con il muro intatto.",
+          "13": "Il Nero arrocca prima di contrattaccare; Cbd2 copre e4.",
+          "15": "Il Nero osserva f4 da c7, donna impegnata presto; Ce5 al prossimo turno."
         },
         "2": {
-          "1": "Il Nero rivendica prima il centro; impegna presto il pedone d, e e3 rinforza in silenzio il tuo mattone centrale.",
-          "3": "Il Nero sviluppa e lotta per e4; non sfida ancora d4, così Bd3 mira al lato di re.",
-          "5": "Il Nero sostiene d5 e libera l'alfiere di f8; l'alfiere c8 resta chiuso, mentre f4 conquista il controllo di e5.",
-          "7": "Il Nero attacca la tua base d4 prima che tu finisca il muro; crea tensione centrale, e c3 tiene i mattoni uniti.",
-          "9": "Il Nero aumenta la pressione su d4 e mira a e5; spende un altro tempo, mentre Nf3 difende e completa lo sviluppo.",
-          "11": "Il Nero sviluppa in difesa e prepara l'arrocco; sceglie la passività invece del contrattacco immediato, così arrocchi con il muro intatto.",
-          "13": "Il Nero mette al sicuro il re prima di contrattaccare; dà anche al tuo alfiere un bersaglio chiaro, e Nbd2 copre e4.",
-          "15": "Il Nero rinforza c5 e sorveglia f4 da c7; la donna si impegna presto, mentre Ne5 raccoglie poi il frutto del muro."
+          "1": "Il Nero prende presto il centro; e3 rinforza in silenzio il tuo mattone.",
+          "3": "Il Nero lotta per e4 ma non sfida ancora d4.",
+          "5": "Il Nero libera l’alfiere f8; quello in c8 si rinchiude. Gioca f4.",
+          "7": "Il Nero attacca d4 prima che il muro finisca; c3 tiene uniti i mattoni.",
+          "9": "Il Nero guarda e5 e preme ancora d4; Cf3 difende e si sviluppa.",
+          "11": "Il Nero si sviluppa passivo; arrocca con il muro intatto.",
+          "13": "Il Nero arrocca prima di contrattaccare; Cbd2 copre e4.",
+          "15": "Il Nero osserva f4 da c7, donna impegnata presto; Ce5 al prossimo turno."
+        },
+        "3": {
+          "1": "Il Nero ritarda …d5 e concede il centro; e3 costruisce il tuo.",
+          "3": "Il Nero fianchetta invece di …d5; Ad3 si sviluppa comunque con intenzione.",
+          "5": "Il Nero preme sulla grande diagonale ma ritarda lo scontro; segue c3.",
+          "7": "Il Nero arrocca senza impegnarsi; Cd2 protegge ogni opzione centrale.",
+          "9": "Il Nero sostiene …e5 restando stretto; e4 prende lo spazio libero.",
+          "11": "Il Nero finisce di svilupparsi, ancora passivo; il tuo centro già comanda."
         },
         "4": {
-          "1": "Il Nero sviluppa con flessibilità e ritarda...d5; concede spazio centrale, così e3 prepara la tua costruzione centrale.",
-          "3": "Il Nero sceglie un fianchetto invece di...d5; concede spazio centrale, così Bd3 sviluppa comunque con intento d'attacco.",
-          "5": "Il Nero preme sul centro dalla diagonale lunga; ritarda lo scontro diretto, e c3 prepara un'espansione flessibile.",
-          "7": "Il Nero arrocca prima di impegnare il centro; rivela poco, così Nd2 tiene protette tutte le opzioni centrali.",
-          "9": "Il Nero sostiene...e5 senza bloccare l'alfiere; resta compresso, e e4 prende lo spazio centrale libero.",
-          "11": "Il Nero completa lo sviluppo e sostiene...e5; resta passivo, mentre il tuo ampio centro detta già il gioco."
+          "1": "Il Nero ritarda …d5 e concede il centro; e3 costruisce il tuo.",
+          "3": "Il Nero fianchetta invece di …d5; Ad3 si sviluppa comunque con intenzione.",
+          "5": "Il Nero preme sulla grande diagonale ma ritarda lo scontro; segue c3.",
+          "7": "Il Nero arrocca senza impegnarsi; Cd2 protegge ogni opzione centrale.",
+          "9": "Il Nero sostiene …e5 restando stretto; e4 prende lo spazio libero.",
+          "11": "Il Nero finisce di svilupparsi, ancora passivo; il tuo centro già comanda."
         },
         "5": {
-          "1": "Il Nero sviluppa con flessibilità e ritarda...d5; concede spazio centrale, così e3 prepara la tua costruzione centrale.",
-          "3": "Il Nero sceglie un fianchetto invece di...d5; concede spazio centrale, così Bd3 sviluppa comunque con intento d'attacco.",
-          "5": "Il Nero preme sul centro dalla diagonale lunga; ritarda lo scontro diretto, e c3 prepara un'espansione flessibile.",
-          "7": "Il Nero arrocca prima di impegnare il centro; rivela poco, così Nd2 tiene protette tutte le opzioni centrali.",
-          "9": "Il Nero sostiene...e5 senza bloccare l'alfiere; resta compresso, e e4 prende lo spazio centrale libero.",
-          "11": "Il Nero completa lo sviluppo e sostiene...e5; resta passivo, mentre il tuo ampio centro detta già il gioco."
+          "1": "Il Nero prende presto il centro; e3 rinforza in silenzio il tuo mattone.",
+          "3": "Il Nero lotta per e4 ma non sfida ancora d4.",
+          "5": "Il Nero libera l’alfiere f8; quello in c8 si rinchiude. Gioca f4.",
+          "7": "Il Nero tiene …c5 in riserva, regalando un tempo; Cf3 continua normalmente.",
+          "9": "Il Nero arrocca prima della tensione; re sicuro ma fisso. Arrocca anche tu.",
+          "11": "Il Nero attacca d4 tardi; la tensione ritardata costa tempo. Rispondi c3.",
+          "13": "Il Nero rinforza l’attacco, lato di re passivo; Cbd2 finisce la struttura.",
+          "15": "Il Nero osserva f4 da c7, donna impegnata presto; Ce5 al prossimo turno."
         },
         "6": {
-          "1": "Il Nero rivendica prima il centro; impegna presto il pedone d, e e3 rinforza in silenzio il tuo mattone centrale.",
-          "3": "Il Nero sviluppa e lotta per e4; non sfida ancora d4, così Bd3 mira al lato di re.",
-          "5": "Il Nero sostiene d5 e libera l'alfiere di f8; l'alfiere c8 resta chiuso, mentre f4 conquista il controllo di e5.",
-          "7": "Il Nero sviluppa per primo e tiene...c5 in riserva; ti dà un tempo, così Nf3 continua il solito muro.",
-          "9": "Il Nero arrocca prima di aprire la tensione centrale; il re è al sicuro ma fisso come bersaglio, e il tuo arrocco tiene fluida la costruzione.",
-          "11": "Il Nero attacca finalmente d4 dopo l'arrocco; la tensione ritardata costa tempo, e c3 mantiene intatto il tuo centro.",
-          "13": "Il Nero rinforza l'attacco centrale; lascia passivo il lato di re, mentre Nbd2 protegge e4 e completa l'assetto.",
-          "15": "Il Nero rinforza c5 e sorveglia f4 da c7; la donna si impegna presto, mentre Ne5 raccoglie poi il frutto del muro."
+          "1": "Il Nero prende presto il centro; e3 rinforza in silenzio il tuo mattone.",
+          "3": "Il Nero lotta per e4 ma non sfida ancora d4.",
+          "5": "Il Nero libera l’alfiere f8; quello in c8 si rinchiude. Gioca f4.",
+          "7": "Il Nero sceglie l’alfiere attivo in d6; continua a sviluppare con Cf3.",
+          "9": "Il Nero arrocca prima della tensione; re sicuro ma fisso. Arrocca anche tu.",
+          "11": "Il Nero attacca d4 tardi; la tensione ritardata costa tempo. Rispondi c3.",
+          "13": "Il Nero rinforza l’attacco, lato di re passivo; Cbd2 finisce la struttura.",
+          "15": "Il Nero osserva f4 da c7, donna impegnata presto; Ce5 al prossimo turno."
         },
         "7": {
-          "1": "Il Nero rivendica prima il centro; impegna presto il pedone d, e e3 rinforza in silenzio il tuo mattone centrale.",
-          "3": "Il Nero sviluppa e lotta per e4; non sfida ancora d4, così Bd3 mira al lato di re.",
-          "5": "Il Nero sostiene d5 e libera l'alfiere di f8; l'alfiere c8 resta chiuso, mentre f4 conquista il controllo di e5.",
-          "7": "Il Nero sceglie l'alfiere attivo e punta il tuo muro; espone l'alfiere alla tensione centrale, così Nf3 prosegue semplicemente lo sviluppo.",
-          "9": "Il Nero arrocca prima di aprire la tensione centrale; il re è al sicuro ma fisso come bersaglio, e il tuo arrocco tiene fluida la costruzione.",
-          "11": "Il Nero attacca finalmente d4 dopo l'arrocco; la tensione ritardata costa tempo, e c3 mantiene intatto il tuo centro.",
-          "13": "Il Nero rinforza l'attacco centrale; lascia passivo il lato di re, mentre Nbd2 protegge e4 e completa l'assetto.",
-          "15": "Il Nero rinforza c5 e sorveglia f4 da c7; la donna si impegna presto, mentre Ne5 raccoglie poi il frutto del muro."
-        },
-        "8": {
-          "1": "Il Nero rivendica prima il centro; impegna presto il pedone d, e e3 rinforza in silenzio il tuo mattone centrale.",
-          "3": "Il Nero sviluppa e lotta per e4; non sfida ancora d4, così Bd3 mira al lato di re.",
-          "5": "Il Nero sostiene d5 e libera l'alfiere di f8; l'alfiere c8 resta chiuso, mentre f4 conquista il controllo di e5.",
-          "7": "Il Nero attacca la tua base d4 prima che tu finisca il muro; crea tensione centrale, e c3 tiene i mattoni uniti.",
-          "9": "Il Nero prepara...Bb7 per premere su e4 e sulla diagonale lunga; rallenta l'attacco a d4, così Nf3 sviluppa con calma.",
-          "11": "Il Nero punta l'alfiere su e4 e sul centro; è lento, e l'arrocco tiene intatta la tua costruzione.",
-          "13": "Il Nero completa l'alfiere difensivo mentre il centro resta teso; è passivo, e Nbd2 completa la coordinazione dei tuoi pezzi.",
-          "15": "Il Nero mette finalmente al sicuro il re; il contrattacco è arrivato tardi, mentre il tuo muro completato è pronto per Ne5."
+          "1": "Il Nero prende presto il centro; e3 rinforza in silenzio il tuo mattone.",
+          "3": "Il Nero lotta per e4 ma non sfida ancora d4.",
+          "5": "Il Nero libera l’alfiere f8; quello in c8 si rinchiude. Gioca f4.",
+          "7": "Il Nero attacca d4 prima che il muro finisca; c3 tiene uniti i mattoni.",
+          "9": "Il Nero prepara …Ab7 contro e4, lentamente; Cf3 si sviluppa calmo.",
+          "11": "Il Nero punta a e4 e al centro, lentamente; arrocca intatto.",
+          "13": "Il Nero finisce l’alfiere difensivo, centro ancora teso; Cbd2 coordina.",
+          "15": "Il Nero arrocca tardi; il tuo muro finito è pronto per Ce5."
         }
       }
     }

@@ -4,27 +4,18 @@
       "title": "Pokonaj Sycylię: Alapin od pierwszego ruchu",
       "intro": "Jeden ruch odpowiada całej Sycylii: 2.c3. Wspiera d4, na …cxd4 odpowiada cxd4 i omija teorię Otwartej Sycylii. Zagraj cztery główne odpowiedzi ręcznie, potem z pamięci.",
       "steps": [
-        "Twój cel: piony na d4 i e4 (lub e5), skoczek na c3 i hetman lub pion d czarnych pod presją. Alapin to nie trik — to centrum, które rozumiesz.",
-        "Czarne uderzają …d5. Śledź strzałki i patrz, jak hetman staje się celem.",
+        "Twój cel, piony na d4 i e4 (lub e5).",
+        "Czarne uderzają …d5. Śledź strzałki i patrz, jak hetman staje.",
         "Główna linia z …d5 z pamięci.",
-        "Dlaczego 2.c3 tak dobrze odpowiada Sycylii?",
-        "Czarne rozwijają się przez …Nf6. Skoczek na d5 staje się celem: zagraj e5 i buduj za nim.",
+        "Czarne rozwijają się przez …Nf6.",
         "Linia z …Nf6 z pamięci.",
-        "Czarne grają …e6 i budują francuski mur. Z pamięci: zdobądź przestrzeń i unieruchom łańcuch.",
-        "Czarne rozwijają się przez …Nc6. Z pamięci: pełne centrum, potem e5 i Nh4.",
-        "Cztery odpowiedzi, jedna idea: pełne centrum, figury na aktywnych polach i przełamanie d4–d5 lub klampa e5. Kontragry Sycylii przychodzi później — twoje centrum jest pierwsze.",
+        "Czarne grają …e6 i budują francuski mur.",
+        "Czarne rozwijają się przez …Nc6.",
+        "Cztery odpowiedzi, jedna idea, pełne centrum.",
         "Skoczek czarnych zabłądził na g6. Ukarcz brak obrońcy f7."
       ],
       "why": {
-        "3": "Otwarta Sycylia daje czarnym wymianę pionów i cel na d4. Alapin utrzymuje piony razem: c3 wspiera d4, a jeśli czarne biją, cxd4 odbija w stronę centrum.",
-        "9": "Qxf7 to mat: goniec na c4 kryje przekątną, a skoczka na f6 już nie ma. Pułapka błądzącego skoczka to najszybsza wygrana Alapina."
-      },
-      "options": {
-        "3": [
-          "Wspiera d4, więc na …cxd4 odpowiada cxd4 i białe utrzymują pełne centrum",
-          "Przygotowuje b4, które atakuje piona c5 i odciąga go od centrum",
-          "Przygotowuje Ha4+, wiążąc piona d7, zanim czarne się rozwiną"
-        ]
+        "8": "Qxf7 to mat: goniec na c4 kryje przekątną, a skoczka na f6 już nie ma. Pułapka błądzącego skoczka to najszybsza wygrana Alapina."
       },
       "notes": {
         "1": {
@@ -49,6 +40,17 @@
           "14": "Skoczek atakuje hetmana na d5 i wspiera przełamanie d4.",
           "16": "Roszuj: król opuszcza centrum, zanim pozycja się otworzy."
         },
+        "3": {
+          "0": "e4.",
+          "2": "c3: Alapin, gotowy wesprzeć d4.",
+          "4": "Pion przepędza skoczka f6 i odbiera czarnym f6/d6.",
+          "6": "Buduj centrum; pion e5 jest głową łańcucha.",
+          "8": "Rozwiń się i broń d4.",
+          "10": "Goniec zerka na f7 i wspiera atak.",
+          "12": "Goniec cofa się i utrzymuje przekątną a2–g8.",
+          "14": "Bij na d6: struktura czarnych jest uszkodzona, a linia e się otwiera.",
+          "16": "Roszuj i połącz wieże."
+        },
         "4": {
           "0": "e4.",
           "2": "c3: Alapin, gotowy wesprzeć d4.",
@@ -62,17 +64,6 @@
         },
         "5": {
           "0": "e4.",
-          "2": "c3: Alapin, gotowy wesprzeć d4.",
-          "4": "Pion przepędza skoczka f6 i odbiera czarnym f6/d6.",
-          "6": "Buduj centrum; pion e5 jest głową łańcucha.",
-          "8": "Rozwiń się i broń d4.",
-          "10": "Goniec zerka na f7 i wspiera atak.",
-          "12": "Goniec cofa się i utrzymuje przekątną a2–g8.",
-          "14": "Bij na d6: struktura czarnych jest uszkodzona, a linia e się otwiera.",
-          "16": "Roszuj i połącz wieże."
-        },
-        "6": {
-          "0": "e4.",
           "2": "c3: Alapin.",
           "4": "Buduj centrum; …e6 czarnych to francuski mur.",
           "6": "Zdobądź przestrzeń i unieruchom łańcuch; atak przyjdzie na skrzydle królewskim.",
@@ -80,7 +71,7 @@
           "10": "a3 odbiera b4 figurom czarnych i przygotowuje b4.",
           "12": "Skoczek wspiera centrum i przygotowuje odpowiedź na …c4."
         },
-        "7": {
+        "6": {
           "0": "e4.",
           "2": "c3.",
           "4": "Buduj centrum; …Nc6 to najczęstsza odpowiedź klubowa.",
@@ -114,6 +105,17 @@
           "15": "Hetman czarnych schodzi z linii d i zerka na pomysły a5–e1.",
           "17": "Czarne rozwijają się i rzucają wyzwanie e4."
         },
+        "3": {
+          "1": "Czarne wymieniają piona skrzydłowego na centrum.",
+          "3": "Czarne rozwijają się i atakują e4, zapraszając e5 lub obronę.",
+          "5": "Czarne centralizują skoczka, ale ten staje się celem.",
+          "7": "Czarne wymieniają na d4.",
+          "9": "Czarne rozwijają się i atakują d4.",
+          "11": "Czarne atakują gońca c4 i bronią d5.",
+          "13": "Czarne kontratakują w centrum.",
+          "15": "Czarne odbijają hetmanem, utrzymując centrum.",
+          "17": "Czarne rozwijają się i rzucają wyzwanie gońcowi b3."
+        },
         "4": {
           "1": "Czarne wymieniają piona skrzydłowego na centrum.",
           "3": "Czarne rozwijają się i atakują e4, zapraszając e5 lub obronę.",
@@ -127,24 +129,13 @@
         },
         "5": {
           "1": "Czarne wymieniają piona skrzydłowego na centrum.",
-          "3": "Czarne rozwijają się i atakują e4, zapraszając e5 lub obronę.",
-          "5": "Czarne centralizują skoczka, ale ten staje się celem.",
-          "7": "Czarne wymieniają na d4.",
-          "9": "Czarne rozwijają się i atakują d4.",
-          "11": "Czarne atakują gońca c4 i bronią d5.",
-          "13": "Czarne kontratakują w centrum.",
-          "15": "Czarne odbijają hetmanem, utrzymując centrum.",
-          "17": "Czarne rozwijają się i rzucają wyzwanie gońcowi b3."
-        },
-        "6": {
-          "1": "Czarne wymieniają piona skrzydłowego na centrum.",
           "3": "Czarne budują francuski mur i przygotowują …d5.",
           "5": "Czarne zajmują centrum.",
           "7": "Czarne atakują d4.",
           "9": "Czarne naciskają d4 i b2.",
           "11": "Czarne zdobywają przestrzeń i unieruchamiają skrzydło hetmańskie."
         },
-        "7": {
+        "6": {
           "1": "Czarne wymieniają piona skrzydłowego na centrum.",
           "3": "Czarne rozwijają się i atakują d4.",
           "5": "Czarne wymieniają na d4.",
@@ -159,112 +150,28 @@
       "title": "Pokonaj Sycylię: centrum i przełamanie d5",
       "intro": "Alapin daje ci trzy struktury: izolowany pion d, łańcuch przestrzeni z e5 i mur w stylu francuskim. Każda ma jeden plan. Naucz się rozpoznawać strukturę, zanim wykonasz ruch.",
       "steps": [
-        "Struktura pierwsza: izolowany pion d. Hetman czarnych jest aktywny, ale pion d5 nie ma partnera. Postaw skoczka na c3, gońca na e2, roszuj i graj d4–d5 lub doładowuj d5.",
-        "Struktura druga: łańcuch e5. Pion na e5 odbiera czarnym f6 i d6. Twój plan leży na skrzydle królewskim: Bc4–b3, Nbd2–f1–g3 i powolne budowanie przeciw f7.",
-        "Dlaczego Nc3 przychodzi z tempem w linii …d5?",
-        "Goniec czarnych na f5 jest luźny. Znajdź skok skoczka, który go atakuje.",
-        "Odbuduj pozycję IQP z pamięci i zatrzymaj się tam, gdzie zaczyna presja.",
-        "Struktura trzecia: francuski mur. …e6 i …d5 czarnych blokują gońca c8. Twój plan to ścisk na obu skrzydłach: a3, b4 i skoczek przez f3–h4 lub d2–b3.",
-        "Jaki jest trwały problem czarnych we francuskim murze?"
+        "Struktura pierwsza: izolowany pion d. Hetman czarnych jest aktywny, ale pion d5 nie ma partnera.",
+        "Znajdź skok skoczka, który go atakuje.",
+        "Struktura trzecia: francuski mur. …e6 i …d5 czarnych blokują gońca c8."
       ],
       "why": {
-        "2": "Hetman czarnych stoi na d5. Nc3 uderza w niego, zdobywa tempo i stawia skoczka na polu wspierającym d5. Każda figura powinna dołączyć do walki z izolowanym pionem.",
-        "3": "Nh4 uderza w gońca f5 i przygotowuje wymianę. Goniec musi się ruszyć albo być wymieniony, a twój pion e5 utrzymuje centrum unieruchomione — standardowy plan przeciw …Bf5.",
-        "6": "Goniec za własnym łańcuchem to prawie widz. Dlatego gracz Francuskiej potrzebuje …b6 i …Bb7 albo wymiany gońców. Twoja przestrzeń na skrzydle królewskim to druga strona tej samej monety."
-      },
-      "options": {
-        "2": [
-          "Skoczek atakuje hetmana na d5 i wspiera przełamanie d4–d5",
-          "Pilnuje pola e4 i nie pozwala ...He4+ wymienić hetmanów",
-          "Przygotowuje długą roszadę i szybki atak na króla"
-        ],
-        "6": [
-          "Goniec c8 jest zablokowany przez własne piony …e6 i …d5",
-          "Król jest już odsłonięty, bo f7 nie ma żadnego obrońcy",
-          "Czarne nie mają już ruchów pionami na skrzydle hetmańskim, by zacząć kontrgrę"
-        ]
-      },
-      "notes": {
-        "4": {
-          "0": "Zajmij centrum; Sycylia odpowie na skrzydle.",
-          "2": "Ruch Alapina: c3 wspiera d4, więc na …cxd4 odpowiada cxd4.",
-          "4": "Wymień na d5: hetman czarnych odbija i staje się celem dla Nc3.",
-          "6": "Zbuduj wielkie centrum; pion d4 jest podstawą wszystkiego.",
-          "8": "Rozwiń się i broń d4; skoczek przygotowuje też Nc3 z tempem.",
-          "10": "Rozwiń się i przygotuj roszadę; Be2 zdejmuje też wiązanie …Bg4.",
-          "12": "Odbij: pion d4 jest izolowany, ale silny, a linia c się otwiera.",
-          "14": "Skoczek atakuje hetmana na d5 i wspiera przełamanie d4.",
-          "16": "Roszuj: król opuszcza centrum, zanim pozycja się otworzy."
-        }
-      },
-      "theirNotes": {
-        "4": {
-          "1": "Czarne wymieniają piona skrzydłowego na centrum — transakcja Sycylii.",
-          "3": "Czarne uderzają w centrum od razu — główna odpowiedź na Alapina.",
-          "5": "Czarne odbijają hetmanem; hetman jest aktywny, ale odsłonięty.",
-          "7": "Czarne rozwijają się i atakują d4.",
-          "9": "Czarne wiążą skoczka f3 i naciskają d4.",
-          "11": "Czarne wymieniają na d4, by otworzyć linię c i uwolnić pozycję.",
-          "13": "Czarne budują solidny mur i przygotowują …Nf6.",
-          "15": "Hetman czarnych schodzi z linii d i zerka na pomysły a5–e1.",
-          "17": "Czarne rozwijają się i rzucają wyzwanie e4."
-        }
+        "1": "Nh4 uderza w gońca f5 i przygotowuje wymianę. Goniec musi się ruszyć albo być wymieniony, a twój pion e5 utrzymuje centrum unieruchomione — standardowy plan przeciw …Bf5."
       }
     },
     "beat-sicilian-2": {
       "title": "Pokonaj Sycylię: pułapki na hetmana i sieci matowe",
       "intro": "Sycylia to kraj pułapek. Czarne zastawiają pułapkę gońca …c4 i polowanie na hetmana …Qa4+; ty zastawiasz widelec Qa4+, pułapkę materiałową Bb5+ i mat błądzącego skoczka. Dostrzeż, uniknij, potem zastaw.",
       "steps": [
-        "…c4 czarnych uderza w twojego gońca d3 i unieruchamia skrzydło hetmańskie. Kuszące Qa4+ wygląda na zysk tempa, ale …b5! blokuje szacha i atakuje hetmana, a goniec na d3 pada następnie.",
-        "Dlaczego 7.Qa4+ to tu błąd?",
-        "Wybierz bezpieczną drogę: na …c4 odpowiedz Be2, nie Qa4+.",
-        "Czarne zabrały piona e4, ale przekątna a4–e8 jest otwarta. Odbierz figurę z szachem.",
-        "Czarne zabrały hetmana na d1. Zignoruj to: szach na b5 odbiera wszystko z powrotem.",
+        "…c4 czarnych uderza w twojego gońca d3 i unieruchamia skrzydło hetmańskie.",
+        "Odbierz figurę z szachem.",
+        "Zignoruj to: szach na b5 odbiera wszystko z powrotem.",
         "Błądzący skoczek opuścił f6. Zadaj mat.",
-        "Dlaczego Bb5+ działa, choć czarne mają przewagę hetmana?",
-        "Trzy sygnały: hetman na d5 z luźnym skoczkiem na c6, król na e8 za własnymi figurami i skoczek opuszczający f6. Dostrzeż sygnał, policz szache, a pułapka staje się twoja."
+        "Trzy sygnały, hetman na d5 z luźnym skoczkiem na c6."
       ],
       "why": {
-        "1": "Szach nie jest tempem, jeśli blok też cię atakuje. Be2 to cichy ruch: ratuje gońca i utrzymuje centrum. Pułapka działa, bo Qa4+ wygląda aktywnie.",
-        "3": "Qa4+ szachuje króla i atakuje skoczka na e4. Po wymuszonym bloku Qxe4 zdobywa figurę. Pułapką jest darmowy pion: skoczek na e4 i król dzielą przekątną.",
-        "4": "Bb5+ zmusza hetmana do bloku, Bxd7+ wyciąga króla, a Nxf7+ robi widelec na króla i wieżę. Hetman na d1 był przynętą; szache są warte więcej.",
-        "5": "Qxf7#: goniec na c4 kryje ucieczkę, a f7 nie ma obrońcy. W Alapinie skoczek opuszczający f6 to zaproszenie do mata.",
-        "6": "Zdobycie hetmana liczy się tylko, jeśli król przeżyje. Tu każdy ruch białych to szach, więc czarne nigdy nie dostają wolnego ruchu na konsolidację. Licz szache przed materiałem."
-      },
-      "options": {
-        "1": [
-          "…b5! blokuje szacha, atakuje hetmana, a goniec d3 jest stracony",
-          "Pozwala od razu na …Hxd4, bo hetman już nie pilnuje d4",
-          "Pozwala czarnym zrobić długą roszadę z tempem, atakując dwukrotnie piona d4"
-        ],
-        "6": [
-          "Szache są pierwsze: król zostaje wyciągnięty, a skoczek robi widelec na wieżę, więc materiał przychodzi potem",
-          "Bo czarny hetman utknął na d8 i nigdy nie zdąży na obronę skrzydła królewskiego",
-          "Bo czarne nie mogą już zroszować, a król utknięty na e8 zawsze przegrywa z dwoma gońcami"
-        ]
-      },
-      "notes": {
-        "2": {
-          "0": "e4.",
-          "2": "c3: Alapin.",
-          "4": "Wymień na d5 i zmuś hetmana do odbicia.",
-          "6": "Buduj centrum.",
-          "8": "Rozwiń się i broń d4.",
-          "10": "Goniec zajmuje przekątną b1–h7.",
-          "12": "Cichy ruch: Be2 ratuje gońca i odrzuca przynętę Qa4+.",
-          "14": "Skoczek wspiera centrum i przygotowuje odpowiedź na …c4."
-        }
-      },
-      "theirNotes": {
-        "2": {
-          "1": "Czarne wymieniają piona skrzydłowego na centrum.",
-          "3": "Czarne uderzają w centrum przez …d5.",
-          "5": "Czarne odbijają hetmanem.",
-          "7": "Czarne budują francuski mur.",
-          "9": "Czarne rozwijają się i atakują e4.",
-          "11": "Czarne zdobywają przestrzeń przez …c4 i atakują gońca d3.",
-          "13": "Czarne rozwijają się i utrzymują skrzydło hetmańskie unieruchomione."
-        }
+        "1": "Qa4+ szachuje króla i atakuje skoczka na e4. Po wymuszonym bloku Qxe4 zdobywa figurę. Pułapką jest darmowy pion: skoczek na e4 i król dzielą przekątną.",
+        "2": "Bb5+ zmusza hetmana do bloku, Bxd7+ wyciąga króla, a Nxf7+ robi widelec na króla i wieżę. Hetman na d1 był przynętą; szache są warte więcej.",
+        "3": "Qxf7#: goniec na c4 kryje ucieczkę, a f7 nie ma obrońcy. W Alapinie skoczek opuszczający f6 to zaproszenie do mata."
       }
     }
   },

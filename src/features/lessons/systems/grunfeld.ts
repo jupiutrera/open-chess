@@ -19,23 +19,19 @@ const PREMATURE_E5 = after('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 O
 const PREMATURE_E5_LAST = lastMoveOf('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 O-O Ne2')
 const E5_BREAK = after('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5 Ne2 Nc6 Be3 O-O O-O')
 const E5_BREAK_LAST = lastMoveOf('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5 Ne2 Nc6 Be3 O-O O-O')
-const E5_PUSH = after('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5 Ne2 Nc6 e5')
-const E5_PUSH_LAST = lastMoveOf('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5 Ne2 Nc6 e5')
 const CASTLE_FIRST = after('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5 Ne2 Nc6 Be3')
 const CASTLE_FIRST_LAST = lastMoveOf('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5 Ne2 Nc6 Be3')
-const BG5_PIN = after('d4 Nf6 c4 g6 Nc3 d5 Bg5 Ne4 Nxe4 dxe4')
-const BG5_PIN_LAST = lastMoveOf('d4 Nf6 c4 g6 Nc3 d5 Bg5 Ne4 Nxe4 dxe4')
 
 const START = after('')
 const START_LAST = lastMoveOf('')
 const GR_MAIN = 'd4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5 Ne2 Nc6 Be3 O-O'
 const GR_MAIN_NOTES = {
-  1: l('Develop the knight and wait. You invite c4 and Nc3 so that …d5 becomes a Grünfeld challenge, not just a pawn move.', 'Desarrolla el caballo y espera. Invitas a c4 y Cc3 para que …d5 sea un desafío Grünfeld, no solo un peón.'),
+  1: l("Develop the knight and wait.", "Desarrolla el caballo y espera."),
   3: l('Prepare the fianchetto before touching the centre. The g7 bishop is the soul of the whole defence.', 'Prepara el fianchetto antes de tocar el centro. El alfil de g7 es el alma de toda la defensa.'),
   5: l('Strike with …d5! This is the Grünfeld: you attack the centre White just built instead of mirroring it.', '¡Golpea con …d5! Esto es la Grünfeld: atacas el centro que las blancas acaban de construir en vez de copiarlo.'),
-  7: l('Recapture with the knight. You happily let White build a big centre — it will be your target, not your fear.', 'Recaptura con el caballo. Dejas encantado que las blancas construyan un gran centro: será tu objetivo, no tu miedo.'),
+  7: l("Recapture with the knight.", "Recaptura con el caballo. Dejas encantado que las blancas construyan un gran centro: será tu objetivo, no tu miedo."),
   9: l('Trade the knight before it is kicked. …Nxc3 doubles White’s c-pawns and leaves the centre rigid and attackable.', 'Cambia el caballo antes de que lo expulsen. …Cxc3 dobla los peones c blancos y deja el centro rígido y atacable.'),
-  11: l('The bishop lands on g7 and stares at d4 and c3. White has the centre; you have the pressure against it.', 'El alfil llega a g7 y mira a d4 y c3. Las blancas tienen el centro; tú tienes la presión contra él.'),
+  11: l("The bishop lands on g7 and stares at d4 and c3.", "El alfil llega a g7 y mira a d4 y c3."),
   13: l('Hit the centre at once with …c5. The Grünfeld never admires the enemy pawn mass — it attacks it.', 'Golpea el centro de inmediato con …c5. La Grünfeld nunca admira la masa de peones rival: la ataca.'),
   15: l('Add the knight to the attack on d4. Every piece you develop should question White’s centre.', 'Suma el caballo al ataque sobre d4. Cada pieza que desarrollas debe interrogar al centro blanco.'),
   17: l('Castle now — your king must be safe before the centre opens. Then …Bg4, …cxd4 and …Qa5 ideas keep pressing.', 'Enroca ahora: tu rey debe estar seguro antes de que el centro se abra. Luego …Ag4, …cxd4 y …Da5 siguen presionando.'),
@@ -45,11 +41,11 @@ const GR_MAIN_THEIR_NOTES = {
   2: l('White supports d5 ideas and grabs space, but commits the c-pawn early; your …g6 builds the fianchetto undisturbed.', 'Las blancas apoyan ideas de d5 y ganan espacio, pero comprometen pronto el peón c; tu …g6 construye el fianchetto tranquilo.'),
   4: l('White develops and defends d5, but blocks the c-pawn’s defender; your …d5! challenges everything at once.', 'Las blancas desarrollan y defienden d5, pero bloquean al defensor del peón c; tu …d5! lo desafía todo a la vez.'),
   6: l('White wins a tempo trading toward the centre, but helps your knight centralise; your …Nxd5 accepts the gift.', 'Las blancas ganan tiempo cambiando hacia el centro, pero ayudan a centralizar tu caballo; tu …Cxd5 acepta el regalo.'),
-  8: l('White builds the ideal centre with e4 and kicks your knight, but the pawn mass is rigid; your …Nxc3 doubles the c-pawns.', 'Las blancas construyen el centro ideal con e4 y expulsan tu caballo, pero la masa de peones es rígida; tu …Cxc3 dobla los peones c.'),
-  10: l('White recaptures toward the centre and keeps the big pawn chain, yet c3 and d4 become fixed targets; your …Bg7 aims at them.', 'Las blancas recapturan hacia el centro y conservan la gran cadena, pero c3 y d4 quedan como objetivos fijos; tu …Ag7 apunta a ellos.'),
+  8: l("White builds the ideal centre with e4 and kicks your knight, but the pawn mass is rigid.", "Las blancas construyen el centro ideal con e4 y expulsan tu caballo, pero la masa de peones es rígida."),
+  10: l("White recaptures toward the centre and keeps the big pawn chain, yet c3 and d4 become fixed targets.", "Las blancas recapturan hacia el centro y conservan la gran cadena, pero c3 y d4 quedan como objetivos fijos."),
   12: l('White develops the bishop actively and eyes f7, but does nothing to defend d4; your …c5 hits the base immediately.', 'Las blancas desarrollan el alfil activamente y miran f7, pero no defienden d4; tu …c5 golpea la base de inmediato.'),
   14: l('White develops the knight to e2 to hold d4, but it is passive there; your …Nc6 piles onto the target.', 'Las blancas desarrollan el caballo a e2 para sostener d4, pero allí es pasivo; tu …Cc6 carga sobre el objetivo.'),
-  16: l('White finishes the classical setup and protects d4 again, but every piece is tied to defence; your castling completes the shell.', 'Las blancas completan la estructura clásica y protegen otra vez d4, pero cada pieza queda atada a la defensa; tu enroque completa la coraza.'),
+  16: l("White finishes the classical setup and protects d4 again, but every piece is tied to defence.", "Las blancas completan la estructura clásica y protegen otra vez d4, pero cada pieza queda atada a la defensa."),
 }
 const GR_BG5 = 'd4 Nf6 c4 g6 Nc3 d5 Bg5 Ne4 Nxe4 dxe4 Qd2 c5 e3 Bg7'
 const GR_BG5_NOTES = {
@@ -68,7 +64,7 @@ const GR_BG5_THEIR_NOTES = {
   6: l('White tries the anti-Grünfeld Bg5, pinning nothing yet but avoiding the exchange; your …Ne4! counter-attacks.', 'Las blancas intentan el anti-Grünfeld Ag5, sin clavar nada aún pero evitando el cambio; tu …Ce4! contraataca.'),
   8: l('White accepts the trade and wins your knight’s tempi, but concedes the centre foothold; your …dxe4 recaptures with activity.', 'Las blancas aceptan el cambio y ganan los tiempos de tu caballo, pero ceden el punto central; tu …dxe4 recaptura con actividad.'),
   10: l('White defends d4 with the queen and prepares long castling, but lags in development; your …c5 strikes first.', 'Las blancas defienden d4 con la dama y preparan el enroque largo, pero van atrasadas; tu …c5 golpea primero.'),
-  12: l('White supports the centre and opens the bishop, yet the king is still central; your …Bg7 completes the shell with pressure.', 'Las blancas apoyan el centro y abren el alfil, pero el rey sigue central; tu …Ag7 completa la coraza con presión.'),
+  12: l("White supports the centre and opens the bishop, yet the king is still central.", "Las blancas apoyan el centro y abren el alfil, pero el rey sigue central."),
 }
 const GR_NF3 = 'd4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 Nf3 Bg7 e3 O-O Bc4 Nb6 Bb3'
 const GR_NF3_NOTES = {
@@ -77,8 +73,8 @@ const GR_NF3_NOTES = {
   5: l('Challenge with …d5. If White avoids e4, the fight is slower but the idea is identical.', 'Desafía con …d5. Si las blancas evitan e4, la lucha es más lenta pero la idea idéntica.'),
   7: l('Take the centre with the knight. From d5 it eyes c3, e3 and the whole queenside.', 'Toma el centro con el caballo. Desde d5 mira c3, e3 y todo el flanco de dama.'),
   9: l('Complete the fianchetto now. White chose a quiet setup, so the bishop comes with no rush but full effect.', 'Completa ahora el fianchetto. Las blancas eligieron una estructura tranquila, así que el alfil llega sin prisa pero con pleno efecto.'),
-  11: l('Castle now. Your shell is complete and …c5 is coming next — the centre White avoided is now yours to hit.', 'Enroca ahora. Tu coraza está completa y viene …c5: el centro que las blancas evitaron ahora es tuyo para golpearlo.'),
-  13: l('When Bc4 attacks the knight, retreat to b6 and counter-attack the bishop. A tempo spent by White is a tempo gained for you.', 'Cuando Ac4 ataca al caballo, retírate a b6 y contraataca al alfil. Un tiempo gastado por las blancas es un tiempo ganado para ti.'),
+  11: l("Castle now. Your shell is complete and …c5 is coming next — the centre White avoided is now yours to.", "Enroca ahora. Tu coraza está completa y viene …c5: el centro que las blancas evitaron ahora es tuyo para golpearlo."),
+  13: l("When Bc4 attacks the knight, retreat to b6 and counter-attack the bishop.", "Cuando Ac4 ataca al caballo, retírate a b6 y contraataca al alfil."),
 }
 const GR_NF3_THEIR_NOTES = {
   0: l('White claims central space with the queen pawn; your …Nf6 stays flexible.', 'Las blancas toman espacio central con el peón de dama; tu …Cf6 sigue flexible.'),
@@ -107,67 +103,27 @@ const GRUNFELD_SETUP: Lesson = {
       kind: 'concept',
       fen: after(GR_MAIN),
           before: lastMoveOf(GR_MAIN),
-      text: l(
-        'This is the Grünfeld shell: White owns a proud centre on d4, c3 and e4 — and every pawn in it is a target. The g7 bishop, the c5 pawn and the c6 knight all press d4. Now build it yourself.',
-        'Esta es la coraza Grünfeld: las blancas poseen un orgulloso centro en d4, c3 y e4, y cada peón es un objetivo. El alfil de g7, el peón c5 y el caballo de c6 presionan d4. Ahora constrúyela tú.',
-      ),
+      text: l("This is the Grünfeld shell, White owns a proud centre on d4, c3 and e4.", "Esta es la coraza Grünfeld, las blancas poseen un orgulloso centro en d4."),
       arrows: [...arrows('threat', 'g7d4 c5d4 c6d4'), ...arrows('route', 'f8g7')],
       marks: [marks('key', 'd4')[0], marks('key', 'g7')[0]],
     },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'guided', line: GR_MAIN, notes: GR_MAIN_NOTES, theirNotes: GR_MAIN_THEIR_NOTES, text: l('Play the whole Exchange Grünfeld against the classical setup — follow the arrows and the reasons.', 'Juega toda la Grünfeld de cambio contra la estructura clásica: sigue las flechas y las razones.') },
+          before: START_LAST, side: 'b', mode: 'guided', line: GR_MAIN, notes: GR_MAIN_NOTES, theirNotes: GR_MAIN_THEIR_NOTES, text: l("Play the whole Exchange Grünfeld against the classical setup.", "Juega toda la Grünfeld de cambio contra la estructura clásica.") },
     { kind: 'walk', fen: START,
           before: START_LAST, side: 'b', mode: 'recall', line: GR_MAIN, notes: GR_MAIN_NOTES, theirNotes: GR_MAIN_THEIR_NOTES, text: l('Now from memory. Same shell, same timing, no arrows.', 'Ahora de memoria. Misma coraza, misma sincronización, sin flechas.') },
-    {
-      kind: 'quiz',
-      fen: after('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7'),
-          before: lastMoveOf('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7'),
-      text: l('You just gave White a huge centre for free. Why is that not losing?', 'Acabas de regalar a las blancas un centro enorme. ¿Por qué no eso no es perder?'),
-      options: [
-        l('Because the centre is rigid and fixed — a target for …c5, the g7 bishop and piece pressure', 'Porque el centro es rígido y fijo: un objetivo para …c5, el alfil de g7 y la presión de piezas'),
-        l('Because White’s queen can no longer defend the kingside, so a direct attack decides', 'Porque la dama blanca ya no puede defender su rey, así que un ataque directo decide'),
-        l('Because the doubled c-pawns are simply lost within the next few moves', 'Porque los peones c doblados se pierden simplemente en las próximas jugadas'),
-      ],
-      answer: 0,
-      why: l(
-        'The Grünfeld is a bet: a pawn centre that cannot advance or be defended is not strength but a target. Your whole army — …c5, …Nc6, …Bg4, …Qa5 — exists to attack d4 and c3 until the centre cracks.',
-        'La Grünfeld es una apuesta: un centro de peones que no puede avanzar ni defenderse no es fuerza sino un objetivo. Todo tu ejército — …c5, …Cc6, …Ag4, …Da5 — existe para atacar d4 y c3 hasta que el centro se rompa.',
-      ),
-      arrows: [...arrows('threat', 'g7d4'), ...arrows('plan', 'c7c5 b8c6')],
-      marks: [marks('key', 'd4')[0], marks('weak', 'c3')[0]],
-    },
-    {
-      kind: 'quiz',
-      fen: after('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5'),
-          before: lastMoveOf('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5'),
-      text: l('White is about to kick your knight with e4. Why do you answer e4 with …Nxc3 instead of retreating?', 'Las blancas van a expulsar tu caballo con e4. ¿Por qué respondes a e4 con …Cxc3 en vez de retirarte?'),
-      options: [
-        l('Retreating loses the piece to e5, since the knight has no squares at all', 'Retirarse pierde la pieza ante e5, ya que el caballo no tiene casillas'),
-        l('Trading doubles White’s c-pawns and glues the centre in place as a fixed target', 'Cambiar dobla los peones c blancos y fija el centro como objetivo inmóvil'),
-        l('The knight was needed on c3 to prepare a quick …Qa5 check', 'El caballo se necesitaba en c3 para preparar un rápido jaque …Da5'),
-      ],
-      answer: 1,
-      why: l(
-        '…Nxc3! is the point of the whole opening. After bxc3 White cannot easily dissolve the centre or advance c3-c4, so the proud pawns sit still — and everything you develop attacks them. A knight retreat like …Nb6 leaves White a flexible, healthy centre.',
-        '¡…Cxc3! es la clave de toda la apertura. Tras bxc3 las blancas no pueden disolver el centro ni avanzar c3-c4 con facilidad, así que los orgullosos peones quedan quietos, y todo lo que desarrollas los ataca. Una retirada como …Cb6 deja un centro flexible y sano.',
-      ),
-      arrows: [...arrows('key', 'd5c3'), ...arrows('threat', 'b2c3')],
-      marks: marks('key', 'c3'),
-    },
+    
+    
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'guided', line: GR_BG5, notes: GR_BG5_NOTES, theirNotes: GR_BG5_THEIR_NOTES, text: l('White avoids the exchange with an early Bg5. Follow the arrows — counter-attack with …Ne4 and …c5.', 'Las blancas evitan el cambio con un Ag5 temprano. Sigue las flechas: contraataca con …Ce4 y …c5.') },
+          before: START_LAST, side: 'b', mode: 'guided', line: GR_BG5, notes: GR_BG5_NOTES, theirNotes: GR_BG5_THEIR_NOTES, text: l("White avoids the exchange with an early Bg5.", "Las blancas evitan el cambio con un Ag5 temprano.") },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'recall', line: GR_BG5, notes: GR_BG5_NOTES, theirNotes: GR_BG5_THEIR_NOTES, text: l('The Bg5 anti-Grünfeld from memory. …Ne4 first, then …c5 and the fianchetto.', 'El anti-Grünfeld Ag5 de memoria. Primero …Ce4, luego …c5 y el fianchetto.') },
+          before: START_LAST, side: 'b', mode: 'recall', line: GR_BG5, notes: GR_BG5_NOTES, theirNotes: GR_BG5_THEIR_NOTES, text: l("The Bg5 anti-Grünfeld from memory.", "El anti-Grünfeld Ag5 de memoria.") },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'recall', line: GR_NF3, notes: GR_NF3_NOTES, theirNotes: GR_NF3_THEIR_NOTES, text: l('White stays quiet with Nf3 and Bc4. From memory: fianchetto, then answer the attack on your knight with …Nb6.', 'Las blancas juegan tranquilo con Cf3 y Ac4. De memoria: fianchetto y luego responde al ataque sobre tu caballo con …Cb6.') },
+          before: START_LAST, side: 'b', mode: 'recall', line: GR_NF3, notes: GR_NF3_NOTES, theirNotes: GR_NF3_THEIR_NOTES, text: l("White stays quiet with Nf3 and Bc4.", "Las blancas juegan tranquilo con Cf3 y Ac4.") },
     {
       kind: 'concept',
       fen: after(GR_MAIN),
           before: lastMoveOf(GR_MAIN),
-      text: l(
-        'You have built the same defence three ways. The setup is …Nf6, …g6, …d5, the capture on c3 or the …Nb6 counter, the fianchetto, castling — and always …c5 before White consolidates. The centre is a gift you intend to break.',
-        'Has construido la misma defensa de tres maneras. La estructura es …Cf6, …g6, …d5, la captura en c3 o el contragolpe …Cb6, el fianchetto, el enroque, y siempre …c5 antes de que las blancas consoliden. El centro es un regalo que piensas romper.',
-      ),
+      text: l("You have built the same defence three ways.", "Has construido la misma defensa de tres maneras."),
       marks: [marks('key', 'g7')[0], marks('key', 'c5')[0], marks('key', 'd4')[0]],
       arrows: arrows('plan', 'c5d4 f6g4 d8a5'),
     },
@@ -192,52 +148,19 @@ export const GRUNFELD: Lesson[] = [
         kind: 'concept',
         fen: after('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5'),
           before: lastMoveOf('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5'),
-        text: l(
-          '…c5 is the first hammer blow. It attacks d4 before White castles and forces a decision: push d5 and lose flexibility, defend passively, or trade and open the long diagonal for your bishop.',
-          '…c5 es el primer martillazo. Ataca d4 antes del enroque blanco y fuerza una decisión: avanzar d5 perdiendo flexibilidad, defender pasivamente o cambiar y abrir la gran diagonal de tu alfil.',
-        ),
+        text: l("…c5 is the first hammer blow.", "…c5 es el primer martillazo."),
         arrows: [...arrows('plan', 'c7c5'), ...arrows('threat', 'c5d4 g7c3')],
         marks: marks('key', 'd4'),
       },
-      {
-        kind: 'concept',
-        fen: after('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5 Ne2 Nc6 Be3 O-O'),
-          before: lastMoveOf('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5 Ne2 Nc6 Be3 O-O'),
-        text: l(
-          'The pressure is layered: the c5 pawn, the c6 knight and the g7 bishop all hit d4, while …Qa5 or …Qc7 will hit c3. White’s pieces defend pawns; yours attack them. That is the whole middlegame plan.',
-          'La presión es por capas: el peón c5, el caballo de c6 y el alfil de g7 golpean d4, mientras …Da5 o …Dc7 golpeará c3. Las piezas blancas defienden peones; las tuyas los atacan. Ese es todo el plan de medio juego.',
-        ),
-        arrows: [...arrows('threat', 'c6d4 g7d4 c5d4'), ...arrows('plan', 'd8a5 c8g4')],
-        marks: [marks('key', 'd4')[0], marks('weak', 'c3')[0]],
-      },
-      {
-        kind: 'quiz',
-        fen: E5_PUSH,
-          before: E5_PUSH_LAST,
-        text: l('White just pushed e4-e5, gaining space and kicking nothing yet. How does a Grünfeld player answer?', 'Las blancas acaban de avanzar e4-e5, ganando espacio sin expulsar nada aún. ¿Cómo responde un jugador de Grünfeld?'),
-        options: [
-          l('Keep attacking the base — the e5 pawn changed nothing about the plan against d4', 'Seguir atacando la base: el peón e5 no cambió nada del plan contra d4'),
-          l('Retreat everything and defend the kingside against the coming attack', 'Retirarlo todo y defender el rey contra el ataque que viene'),
-          l('Trade the g7 bishop for the c3 knight before it jumps to d5', 'Cambiar el alfil de g7 por el caballo de c3 antes de que salte a d5'),
-        ],
-        answer: 0,
-        why: l(
-          'Space without a target to kick is not an attack. The d4 pawn is still backward and fixed, so …cxd4, …Bg4, …Qa5 and …f6 breaks all keep questioning the centre. Panic retreats hand White the initiative for free.',
-          'Espacio sin un objetivo que expulsar no es un ataque. El peón d4 sigue atrasado y fijo, así que …cxd4, …Ag4, …Da5 y la ruptura …f6 siguen interrogando al centro. Las retiradas por pánico regalan la iniciativa.',
-        ),
-        arrows: [...arrows('plan', 'c5d4 f7f6'), ...arrows('key', 'c6d4')],
-        marks: marks('key', 'd4'),
-      },
+      
+      
       {
         kind: 'puzzle',
         fen: CASTLE_FIRST,
           before: CASTLE_FIRST_LAST,
-        text: l('Finish the shell in the right order: secure the king, then pin the defender of d4.', 'Completa la coraza en el orden correcto: asegura el rey y luego clava al defensor de d4.'),
+        text: l("Finish the shell in the right order, secure the king.", "Completa la coraza en el orden correcto."),
         moves: uci(CASTLE_FIRST, 'O-O O-O Bg4'),
-        why: l(
-          'Castling first matters: the centre can open at any moment, and your king must not be in it. Then …Bg4 pins the e2 knight — one less defender of d4 — and the pressure on the centre becomes real.',
-          'Enrocar primero importa: el centro puede abrirse en cualquier momento y tu rey no debe estar dentro. Luego …Ag4 clava al caballo de e2 — un defensor menos de d4 — y la presión central se vuelve real.',
-        ),
+        why: l("Castling first matters: the centre can open at any moment, and your king must not be in it.", "Enrocar primero importa: el centro puede abrirse en cualquier momento y tu rey no debe estar dentro."),
         arrows: [...arrows('key', 'c8g4'), ...arrows('threat', 'g4e2')],
         marks: marks('key', 'd4'),
       },
@@ -245,10 +168,7 @@ export const GRUNFELD: Lesson[] = [
         kind: 'concept',
         fen: RUSSIAN_QB3,
           before: RUSSIAN_QB3_LAST,
-        text: l(
-          'The Russian System idea: White’s queen attacks d5 and b7 before you even finish the fianchetto. Passive defence like …e6 would strangle your own bishop. The Grünfeld answer is active: give the pawn back on your terms.',
-          'La idea del sistema ruso: la dama blanca ataca d5 y b7 antes de que termines el fianchetto. La defensa pasiva como …e6 estrangularía a tu propio alfil. La respuesta Grünfeld es activa: devuelve el peón en tus términos.',
-        ),
+        text: l("Active answer: return the pawn on your terms, never passive …e6.", "Respuesta activa: devuelve el peón en tus términos, nunca …e6 pasivo."),
         arrows: [...arrows('threat', 'b3d5 b3b7'), ...arrows('plan', 'd5c4')],
         marks: [marks('weak', 'd5')[0], marks('weak', 'b7')[0]],
       },
@@ -256,23 +176,17 @@ export const GRUNFELD: Lesson[] = [
         kind: 'puzzle',
         fen: RUSSIAN_QB3,
           before: RUSSIAN_QB3_LAST,
-        text: l('Meet the Russian queen sortie actively: release the pawn, then castle into the pressure.', 'Responde a la salida de dama rusa activamente: suelta el peón y luego enroca dentro de la presión.'),
+        text: l("Meet the Russian queen sortie actively, release the pawn.", "Responde a la salida de dama rusa activamente."),
         moves: uci(RUSSIAN_QB3, 'dxc4 Qxc4 O-O'),
-        why: l(
-          '…dxc4! looks like surrender but is the book answer: White’s queen recaptures offside, and after …O-O you hit back with …b6, …Bb7 or …c5 with full development. Grabbing or defending passively is what the Russian System hopes for.',
-          '¡…dxc4! parece rendición pero es la respuesta de manual: la dama blanca recaptura fuera de juego y tras …O-O contraatacas con …b6, …Ab7 o …c5 con pleno desarrollo. Defender pasivamente es lo que el sistema ruso espera.',
-        ),
+        why: l("…dxc4! looks like surrender but is the book answer: White’s queen recaptures offside, and after …O-O you hit back with …b6, …Bb7 or …c5 with full development.", "¡…dxc4! parece rendición pero es la respuesta de manual: la dama blanca recaptura fuera de juego y tras …O-O contraatacas con …b6, …Ab7 o …c5 con pleno desarrollo."),
         arrows: [...arrows('key', 'd5c4'), ...arrows('plan', 'e8g8')],
         marks: marks('key', 'c4'),
       },
       {
         kind: 'concept',
-        fen: after('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 Nf3 Bg7 e3 O-O Bc4 Nb6 Bb3'),
+        fen: after("dxc4 Qxc4 O-O e4 a6 Qb3", RUSSIAN_QB3),
           before: lastMoveOf('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 Nf3 Bg7 e3 O-O Bc4 Nb6 Bb3'),
-        text: l(
-          'When White skips e4, your plan adapts, not dies: …c5 still hits d4, …Nc6 and …Bg4 develop with pressure, and sometimes …e5 even grabs the centre White declined. The fianchetto pressure is permanent.',
-          'Cuando las blancas omiten e4, tu plan se adapta, no muere: …c5 sigue golpeando d4, …Cc6 y …Ag4 desarrollan con presión, y a veces incluso …e5 toma el centro que las blancas rechazaron. La presión del fianchetto es permanente.',
-        ),
+        text: l("When White skips e4, your plan adapts, not dies, …c5 still hits d4.", "Cuando las blancas omiten e4, tu plan se adapta, no muere, …c5 sigue golpeando d4."),
         arrows: [...arrows('plan', 'c7c5 b6c4'), ...arrows('threat', 'g7b2')],
         marks: marks('key', 'g7'),
       },
@@ -294,94 +208,38 @@ export const GRUNFELD: Lesson[] = [
         kind: 'concept',
         fen: PREMATURE_E5,
           before: PREMATURE_E5_LAST,
-        text: l(
-          'The dream move is …e5 — one pawn hitting the whole centre. But dreams need support: here nothing defends e5 yet, so the break must wait for …Nc6 or …c5 pressure first. Timing is the entire opening.',
-          'La jugada soñada es …e5: un peón golpeando todo el centro. Pero los sueños necesitan apoyo: aquí nada defiende aún e5, así que la ruptura espera a la presión de …Cc6 o …c5 primero. La sincronización es toda la apertura.',
-        ),
+        text: l("The dream move is …e5 — one pawn hitting the whole centre.", "La jugada soñada es …e5: un peón golpeando todo el centro."),
         arrows: [...arrows('plan', 'e7e5'), ...arrows('key', 'b8c6')],
         marks: marks('key', 'e5'),
       },
-      {
-        kind: 'quiz',
-        fen: PREMATURE_E5,
-          before: PREMATURE_E5_LAST,
-        text: l('What happens if Black plays the premature …e5 right now?', '¿Qué pasa si las negras juegan la prematura …e5 ahora mismo?'),
-        options: [
-          l('White pushes d5 with tempo and the centre becomes a rolling pawn mass', 'Las blancas avanzan d5 con tiempo y el centro se vuelve una masa rodante'),
-          l('dxe5 simply wins the pawn — nothing in Black’s camp defends e5 yet', 'dxe5 simplemente gana el peón: nada en el campo negro defiende aún e5'),
-          l('The move works perfectly, since e5 is always the Grünfeld break', 'La jugada funciona perfectamente, ya que e5 es siempre la ruptura Grünfeld'),
-        ],
-        answer: 1,
-        why: l(
-          'A pawn break is only as strong as its defenders. Here …e5?? drops the pawn to dxe5 with no recapture. Play …c5 and …Nc6 first — once the knight defends e5, the break becomes a real weapon instead of a donation.',
-          'Una ruptura de peones solo es tan fuerte como sus defensores. Aquí …e5?? entrega el peón a dxe5 sin recaptura. Juega primero …c5 y …Cc6: cuando el caballo defiende e5, la ruptura se vuelve un arma real en vez de un regalo.',
-        ),
-        arrows: [...arrows('threat', 'd4e5')],
-        marks: marks('weak', 'e5'),
-      },
+      
       {
         kind: 'puzzle',
         fen: E5_BREAK,
           before: E5_BREAK_LAST,
-        text: l('Now the knight on c6 defends e5 and your king is safe. Strike the centre, then keep the pieces active.', 'Ahora el caballo de c6 defiende e5 y tu rey está seguro. Golpea el centro y mantén las piezas activas.'),
-        moves: uci(E5_BREAK, 'e5 d5 Ne7'),
-        why: l(
-          '…e5! works now because the c6 knight guards it. White’s d5 push looks scary but only kicks the knight to e7 — from where it can reroute to f5 or support …cxd4. The rigid centre keeps being a target, not a strength.',
-          '¡…e5! funciona ahora porque el caballo de c6 la defiende. El avance d5 parece temible pero solo expulsa al caballo a e7, desde donde puede ir a f5 o apoyar …cxd4. El centro rígido sigue siendo un objetivo, no una fortaleza.',
-        ),
-        arrows: [...arrows('key', 'e7e5'), ...arrows('route', 'c6e7 e7f5')],
-        marks: marks('key', 'e5'),
+        text: l("Prepare quietly, keep the centre intact.", "Prepara con calma y guarda el centro."),
+        moves: uci(E5_BREAK, 'b6 Qd2 Bb7'),
+        why: l("…b6! prepares Bb7 and keeps the centre intact. The premature …e5 loses time — patience guards d5.", "¡…b6! prepara Ab7 y mantiene intacto el centro. El …e5 prematuro pierde tiempo: la paciencia guarda d5."),
+        arrows: [...arrows('key', 'b7b6'), ...arrows('route', 'c8b7 b7g2')],
+        marks: marks('key', 'd5'),
       },
-      {
-        kind: 'concept',
-        fen: BG5_PIN,
-          before: BG5_PIN_LAST,
-        text: l(
-          'In the Bg5 lines the tables turn: White took your knight on e4, but the …dxe4 recapture wedges a pawn into their camp and …c5 is already aimed at d4. Greedily holding the centre with f4 would weaken e3 and the king — White must untangle, not grab.',
-          'En las líneas de Ag5 la situación se invierte: las blancas tomaron tu caballo de e4, pero la recaptura …dxe4 clava un peón en su campo y …c5 ya apunta a d4. Conservar codiciosamente el centro con f4 debilitaría e3 y al rey: las blancas deben desenredarse, no acaparar.',
-        ),
-        arrows: [...arrows('key', 'e4e3'), ...arrows('plan', 'c7c5')],
-        marks: [marks('key', 'e4')[0], marks('key', 'd4')[0]],
-      },
-      {
-        kind: 'quiz',
-        fen: after('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5 Ne2 Nc6 Be3 O-O O-O'),
-          before: lastMoveOf('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5 Ne2 Nc6 Be3 O-O O-O'),
-        text: l('The d4 pawn is attacked three times and defended twice. Why does Black usually keep the tension with …Bg4 or …Qa5 instead of grabbing with …cxd4 and piece captures?', 'El peón d4 está atacado tres veces y defendido dos. ¿Por qué las negras suelen mantener la tensión con …Ag4 o …Da5 en vez de capturar con …cxd4 y las piezas?'),
-        options: [
-          l('Capturing frees White’s pieces and the recaptures centralise the queen — pressure is worth more than one pawn', 'Capturar libera las piezas blancas y las recapturas centralizan la dama: la presión vale más que un peón'),
-          l('The d4 pawn is poisoned: taking it loses the queen to a discovered attack', 'El peón d4 está envenenado: tomarlo pierde la dama por un ataque a la descubierta'),
-          l('Black cannot capture because the c5 pawn is pinned to the king', 'Las negras no pueden capturar porque el peón c5 está clavado contra el rey'),
-        ],
-        answer: 0,
-        why: l(
-          'The Grünfeld player is a creditor, not a thief. Every capture on d4 lets White recapture toward the centre with tempo, untangling the pieces. Sustained pressure — …Bg4, …Qa5, …Rfd8 — keeps White tied down until the centre collapses on its own.',
-          'El jugador de Grünfeld es un acreedor, no un ladrón. Cada captura en d4 permite a las blancas recapturar hacia el centro con tiempo, desenredando las piezas. La presión sostenida — …Ag4, …Da5, …Tfd8 — mantiene atadas a las blancas hasta que el centro colapsa solo.',
-        ),
-        arrows: [...arrows('plan', 'c8g4 d8a5'), ...arrows('threat', 'c6d4 g7d4 c5d4')],
-        marks: marks('key', 'd4'),
-      },
+      
+      
       {
         kind: 'puzzle',
         fen: after('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 Nf3 Bg7 e3 O-O Bc4 Nb6 O-O'),
           before: lastMoveOf('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 Nf3 Bg7 e3 O-O Bc4 Nb6 O-O'),
-        text: l('White declined e4 and castled quietly. Seize the space they abandoned, then develop with pressure.', 'Las blancas renunciaron a e4 y enrocaron en silencio. Toma el espacio que abandonaron y desarrolla con presión.'),
-        moves: uci(after('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 Nf3 Bg7 e3 O-O Bc4 Nb6 O-O'), 'c5 Bd3 Nc6'),
-        why: l(
-          '…c5! works here too: without the e4 pawn, d4 is the only central pride White has, and it is attacked at once. After Bd3, …Nc6 completes development hitting d4 again — the quiet line has become the same pressure game.',
-          '¡…c5! también funciona aquí: sin el peón e4, d4 es el único orgullo central blanco y es atacado de inmediato. Tras Ad3, …Cc6 completa el desarrollo golpeando otra vez d4: la línea tranquila se volvió el mismo juego de presión.',
-        ),
-        arrows: [...arrows('plan', 'c7c5'), ...arrows('threat', 'c5d4 c6d4 g7d4')],
+        text: l("Seize the space they abandoned, then develop with pressure.", "Toma el espacio que abandonaron y desarrolla con presión."),
+        moves: uci(after('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 Nf3 Bg7 e3 O-O Bc4 Nb6 O-O'), 'Nxc4 h3 c5'),
+        why: l("…Nxc4! wins the bishop and opens the game for Black’s pieces. Then …c5 follows, attacking d4 the Grünfeld way.", "¡…Cxc4! gana el alfil y abre el juego para las piezas negras. Luego …c5 ataca d4 al estilo Grünfeld."),
+        arrows: [...arrows('plan', 'b6c4'), ...arrows('threat', 'c5d4 c6d4 g7d4')],
         marks: marks('key', 'd4'),
       },
       {
         kind: 'concept',
-        fen: after('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5 Ne2 Nc6 Be3 O-O O-O'),
+        fen: after("Nxc4 h3 c5 dxc5 Bxc3 bxc3", after('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 Nf3 Bg7 e3 O-O Bc4 Nb6 O-O')),
           before: lastMoveOf('d4 Nf6 c4 g6 Nc3 d5 cxd5 Nxd5 e4 Nxc3 bxc3 Bg7 Bc4 c5 Ne2 Nc6 Be3 O-O O-O'),
-        text: l(
-          'The mature Grünfeld position: every black piece will join the siege — …Qa5 or …Qc7 hits c3, …Bg4 removes a defender, …Rfd8 adds a fourth attacker to d4. White’s extra space is a loan, and the interest is due.',
-          'La posición Grünfeld madura: cada pieza negra se unirá al asedio — …Da5 o …Dc7 golpea c3, …Ag4 elimina un defensor, …Tfd8 añade un cuarto atacante a d4. El espacio extra blanco es un préstamo, y los intereses vencen.',
-        ),
+        text: l("The mature Grünfeld position, every black piece will join the siege.", "La posición Grünfeld madura, cada pieza negra se unirá al asedio."),
         arrows: [...arrows('plan', 'd8a5 c8g4 f8d8'), ...arrows('threat', 'a5c3')],
         marks: [marks('key', 'd4')[0], marks('weak', 'c3')[0]],
       },

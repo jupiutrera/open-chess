@@ -4,163 +4,74 @@
       "title": "Nimzoindyjska: wiąż i prowokuj",
       "intro": "Jeden ruch gońcem wiąże skoczka, walczy o e4 i kusi białe do zepsucia struktury. Poznaj wymianę: para gońcy za podwojone piony i pola.",
       "steps": [
-        "Czarne najpierw zachowują elastyczność. Sf6 kontroluje e4, a e6 otwiera gońca i utrzymuje …d5 oraz …Gb4. Nie oferują dużego centrum jako celu.",
-        "Gb4 jest ruchem nimzoindyskim. Goniec wiąże skoczka, który wspierałby e4, więc czarne kontrolują centralne pole figurą zamiast zajmować je pionem.",
-        "Dlaczego związanie na c3 jest czymś więcej niż płytkim zagrożeniem?",
-        "Gdy a3 zadaje pytanie, czarne często odpowiadają Gxc3+. Białe zachowują parę gońcy, ale bxc3 tworzy podwojone, trudne do obrony piony c.",
-        "Co dokładnie czarne kupiły, oddając parę gońcy?",
-        "Białe mają ogromne centrum i parę gońcy. Rozpocznij plan otaczania prawdziwego celu.",
-        "To wojna statyki z dynamiką. Białe chcą otwartych przekątnych i ataku na króla; czarne chcą, by każda figura celowała w c4, a gońce pozostały zamknięte.",
-        "Przeciw Hc2 białe mogą odbić hetmanem i uniknąć podwojonych pionów. Wtedy czarne przechodzą na kontrolę figurami: …b6, …Gb7, …d6, …Sbd7 i często …Se4.",
-        "Odbuduj gałąź Sämischa od pierwszego ruchu aż do wejścia gonca na a6.",
-        "Goniec celuje w c4. Dodaj skoczka, który dołącza do oblężenia."
+        "Bądź elastyczny: Sf6 walczy o e4, e6 zachowuje …d5 i …Gb4.",
+        "Otocz prawdziwy cel: …Ga6.",
+        "Dołącz do oblężenia c4.",
+        "…Ga6 i …Sc6 kończą oblężenie c4."
       ],
       "why": {
-        "2": "Związany skoczek nie może swobodnie wspierać e4 ani odbijać bez konsekwencji. Czarne walczą o wpływ w centrum przed zobowiązaniem centralnych pionów.",
-        "4": "Para gońcy to dynamiczny potencjał; podwojone piony to długoterminowe statyczne słabości. Jeśli czarne zablokują pozycję, skoczki mogą przewyższać gońce.",
-        "5": "c4 jest pionem do zabicia. Ga6 od razu go naciska, a …Sc6-a5, …Wc8 i czasem …c5 zwiększają presję, aż struktura się zawali.",
-        "9": "Sc6 zmierza na a5 bez rezygnacji z centralnego wpływu. Goniec, skoczek i linia c zbiegną się na zdwojonych pionach."
+        "1": "c4 jest pionem do zabicia. Ga6 od razu go naciska, a …Sc6-a5, …Wc8 i czasem …c5 zwiększają presję, aż struktura się zawali.",
+        "2": "Sc6 zmierza na a5 bez rezygnacji z centralnego wpływu. Goniec, skoczek i linia c zbiegną się na zdwojonych pionach."
       },
-      "options": {
-        "2": [
-          "Przygotowuje …Se4, by wygrać związanego skoczka",
-          "Zmniejsza kontrolę białych nad e4",
-          "Zmusza białe do natychmiastowego wydania tempa na a3"
-        ],
-        "4": [
-          "Przewagę w rozwoju i szybki atak na skrzydle królewskim",
-          "Stałe cele i pola przyjazne skoczkom",
-          "Końcówkę z pionem więcej po wymianie hetmanów"
-        ]
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Biały zajmuje centrum i otwiera gońca hetmańskiego, ale daje ci stały cel. Odpowiadasz …Nf6 i walczysz o e4.",
-          "2": "Biały zdobywa przestrzeń na skrzydle hetmańskim i kontroluje d5, ale osłabia d4. Odpowiadasz …e6, otwierając gońca i zachowując elastyczność.",
-          "4": "Biały rozwija figurę i przygotowuje e4, ale skoczek staje się celem wiązania. Odpowiadasz …Bb4 i walczysz o e4 bez piona.",
-          "6": "Białe zmuszają gońca do ujawnienia się i zdobywają parę gońców, ale dają Ci podwojone piony jako cele. Odpowiadasz …Bxc3+.",
-          "8": "Białe akceptują podwojone piony c za parę gońców i kontrolę centrum, ale stwarzają stałe cele. Roszujesz przed atakiem na c4.",
-          "10": "Białe wzmacniają e4 i przepędzają figury z g4, ale osłabiają króla i czarne pola. Odpowiadasz …Ne8, przeprowadzając skoczka w stronę d6.",
-          "12": "Białe wreszcie budują wielkie centrum, ale opiera się ono na kruchych podwojonych pionach. Odpowiadasz …b6 i celujesz w c4 przez …Ba6.",
-          "14": "Białe rozwijają się agresywnie w stronę skrzydła królewskiego, ale nie mogą naprawić c4. Odpowiadasz …Ba6 i atakujesz słabego piona."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "nimzo-2": {
       "title": "Plany środkowej gry nimzo",
       "intro": "Otwarcie staje się środkową zagadką: czasem oblegasz c4, czasem zamykasz gońce, czasem zajmujesz e4. Wybieraj plan według struktury.",
       "steps": [
-        "To „złote ustawienie”: goniec b7, piony d6/e6, skoczki d7/f6. Jest elastyczne, ale wymarzonym polem jest e4, tuż przed centrum białych.",
-        "Złote ustawienie jest gotowe. Zajmij pole, o które walczył cały twój system.",
-        "Teraz …f5 wspiera skoczka i rozpoczyna grę na skrzydle królewskim. Najczystsza odpowiedź białych to zwykle Sd2 i f3, próbujące udowodnić, że dumny skoczek jest tylko celem.",
-        "Dlaczego czarne poświęcają ruch pionem …f5 za skoczkiem?",
-        "Białe zbiły twojego piona c i chwilowo go utrzymują. Użyj figury, która odzyska go z maksymalną aktywnością.",
-        "Gdy piony są podwojone, …c5 jest łomem. Atakuje c4 z boku, a po wymianach linia c staje się autostradą do uszkodzonej struktury białych.",
-        "W strukturze Hübnera czarne właśnie zagrały …e5. Dlaczego dobrowolnie zamykają centrum?",
-        "Przypomnij gałąź Qc2 od pierwszego ruchu aż do pełnej złotej struktury.",
-        "Twój skoczek wszedł na e4. Utrwal posterunek, zanim białe go przepędzą."
+        "Złote ustawienie: Gb7, d6/e6, Sd7/Sf6 — wymarzone pole e4.",
+        "Zajmij e4: …Se4!",
+        "Odzyskaj c4 z aktywnością.",
+        "Przyklej posterunek: …f5.",
+        "Posterunek przyklejony: …f5 wspiera skoczka."
       ],
       "why": {
         "1": "Se4 centralizuje z tempem, bo skoczek atakuje też hetmana na c3. Jeśli białe nie mogą go czysto przepędzić, …f5 przyklei go do tego pola.",
-        "3": "Skoczek jest silny tylko wtedy, gdy nie da się go przepędzić. …f5 daje posterunkowi e4 wsparcie pionem, więc białe muszą poświęcić czas i ustępstwa, by go usunąć.",
-        "4": "Sa6 odbija na c5, jednocześnie rozwijając figurę. Skoczek zdobywa centralny posterunek zamiast tracić czas gońcem, który stałby się celem.",
-        "6": "Rekompensatą białych jest dynamiczna aktywność gońcy. Zamknięcie centrum zatrzymuje je za murami, a czarne skoczki zyskują stabilne pola, podczas gdy podwojone piony pozostają celami.",
-        "8": "f5 daje skoczkowi wsparcie piona. Białe muszą teraz poświęcić czas i ustępstwa, by usunąć centralny posterunek."
+        "2": "Sa6 odbija na c5, jednocześnie rozwijając figurę. Skoczek zdobywa centralny posterunek zamiast tracić czas gońcem, który stałby się celem.",
+        "3": "f5 daje skoczkowi wsparcie piona. Białe muszą teraz poświęcić czas i ustępstwa, by usunąć centralny posterunek."
       },
-      "options": {
-        "3": [
-          "Aby utrzymać posterunek e4",
-          "By od razu otworzyć linię h",
-          "By na zawsze uniemożliwić roszadę"
-        ],
-        "6": [
-          "Zamknięte pozycje tłumią parę gońcy białych",
-          "Przygotowuje natychmiastowy szturm na skrzydle królewskim przez …f5",
-          "Od razu wygrywa piona d4 przez …exd4"
-        ]
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Biały zajmuje centrum i otwiera gońca hetmańskiego, ale daje ci stały cel. Odpowiadasz …Nf6 i walczysz o e4.",
-          "2": "Biały zdobywa przestrzeń na skrzydle hetmańskim i kontroluje d5, ale osłabia d4. Odpowiadasz …e6, otwierając gońca i zachowując elastyczność.",
-          "4": "Biały rozwija figurę i przygotowuje e4, ale skoczek staje się celem wiązania. Odpowiadasz …Bb4 i walczysz o e4 bez piona.",
-          "6": "Białe bronią c3 i przygotowują e4, ale rozwijają hetmana wcześnie. Odpowiadasz …b6 i od razu rozwiązujesz problem gońca.",
-          "8": "Białe rozwijają się i kontrolują e5, ale opóźniają kwestionowanie Twojego wiązania. Odpowiadasz …Bb7 i wzmacniasz kontrolę nad e4.",
-          "10": "Białe zmuszają gońca do ujawnienia się i zdobywają parę gońców, ale dają Ci podwojone piony jako cele. Odpowiadasz …Bxc3+.",
-          "12": "Białe odbijają bez niszczenia pionów, ale stawiają hetmana tam, gdzie może być goniony tempami. Roszujesz, zanim to wykorzystasz.",
-          "14": "Białe umacniają d4 i otwierają gońca, ale nie tworzą centralnego zagrożenia. Odpowiadasz …d6, trzymając …e5 i …c5 w gotowości.",
-          "16": "Białe rozwijają się skromnie i zachowują parę gońców, ale nie stwarzają bezpośredniego zagrożenia. Odpowiadasz …Nbd7 i kończysz rozwój.",
-          "18": "Białe wreszcie roszują i zachowują parę gońców, ale straciły czas i kontrolę nad centrum. Odpowiadasz presją …e5 lub …c5."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "nimzo-3": {
       "title": "Pułapki i taktyka nimzo",
       "intro": "Nimzo rodzi konkretną taktykę: związania, przeciążone piony c, inwazje skoczków i tempo na hetmana. Poznaj wzorce zanim zrobi to przeciwnik.",
       "steps": [
-        "Podwojone piony nie są tylko słabościami końcowymi. Tworzą taktyczną geometrię: goniec na a6, skoczek przez a5, wieża na c8 — wszystko zbiega się na c4.",
-        "Zanim zabierzesz słabego piona, jakie taktyczne pytanie zawsze musisz zadać?",
-        "Białe ignorują związanie i zdobywają całe centrum przez e4. Pokaż, dlaczego kontrola figurami ma znaczenie.",
-        "Pion c4 został unieruchomiony presją gońca i skoczka. Zainkasuj.",
-        "Hetman białych odsunął się, ale zostawił za sobą luźne figury. Znajdź skok skoczkiem, który rozcina pozycję widełkami.",
-        "Biały goniec został przepędzony na pasywne pole, a skoczek c3 jest związany. Rozpocznij wymuszającą sekwencję.",
-        "Przypomnij gałąź wiązania i przepędzania: …b6, …Gb7, potem …h6 i …g5.",
-        "Hetman i wieża białych są luźne, a twój skoczek czeka na a5. Znajdź widełki."
+        "Zdobione piony zbiegają się: Ga6, Sa5, Wc8 — wszystkie celują w c4.",
+        "Ignorować przypięcie? …Sxe4 pokazuje, dlaczego nie.",
+        "Zainkasuj na c4.",
+        "Znajdź widełki skoczka.",
+        "Rozpocznij wymuszoną sekwencję …Sxc3.",
+        "Znajdź widełki: …Sb3.",
+        "Widełki wbite: hetman i wieża wiszą."
       ],
       "why": {
-        "1": "„Słaby” pion nie jest darmowy tylko dlatego, że jest atakowany. Policz atakujących i obrońców, a potem sprawdź luźne figury i taktyczne uderzenia po każdym odbiciu.",
-        "2": "Sxe4 wygrywa centralnego piona, ponieważ skoczek c3 jest związany, a białe zbyt słabo broniły e4. Kontrolowanie pola figurami może być równie realne jak zajęcie go.",
-        "3": "Gxc4 usuwa kamień węgielny centrum białych. Presja stworzona przez …Ga6, …Sa5 i …c5 nie była dekoracyjna: gdy kończą się obrońcy, zamienia się w materiał.",
-        "4": "Sb3 atakuje jednocześnie hetmana i wieżę a1. Skoczek, który wydawał się uwięziony na bandzie, staje się maszyną do widełek, bo obóz białych pełen jest luźnych figur.",
-        "5": "Se4 atakuje związanego skoczka i centralizuje. Po tym jak Gxc3+ podwaja piony, Sxg3 zbiera osieroconego gońca: cała sekwencja używa związań, tempa i luźnych figur.",
-        "7": "Sb3 atakuje jednocześnie hetmana i wieżę. Presja na uszkodzone skrzydło hetmańskie zamienia się w materiał."
+        "1": "Sxe4 wygrywa piona — Sc3 jest przypięty, a e4 niedostatecznie bronione. Kontrolowanie pola figurami jest tak realne jak jego zajęcie.",
+        "2": "Gxc4 usuwa kamień węgielny centrum białych. Presja stworzona przez …Ga6, …Sa5 i …c5 nie była dekoracyjna: gdy kończą się obrońcy, zamienia się w materiał.",
+        "3": "Sb3 atakuje jednocześnie hetmana i wieżę a1. Skoczek, który wydawał się uwięziony na bandzie, staje się maszyną do widełek, bo obóz białych pełen jest luźnych figur.",
+        "4": "Se4 atakuje związanego skoczka i centralizuje. Po tym jak Gxc3+ podwaja piony, Sxg3 zbiera osieroconego gońca: cała sekwencja używa związań, tempa i luźnych figur.",
+        "5": "Sb3 atakuje jednocześnie hetmana i wieżę. Presja na uszkodzone skrzydło hetmańskie zamienia się w materiał."
       },
-      "options": {
-        "1": [
-          "Kto odbija i co potem zostaje luźne?",
-          "Czy pion stoi na polu, które mój goniec już kontroluje?",
-          "Czy to wolny pion, który będzie się liczył w końcówce?"
-        ]
-      },
-      "theirNotes": {
-        "6": {
-          "0": "Biały zajmuje centrum i otwiera gońca hetmańskiego, ale daje ci stały cel. Odpowiadasz …Nf6 i walczysz o e4.",
-          "2": "Biały zdobywa przestrzeń na skrzydle hetmańskim i kontroluje d5, ale osłabia d4. Odpowiadasz …e6, otwierając gońca i zachowując elastyczność.",
-          "4": "Biały rozwija figurę i przygotowuje e4, ale skoczek staje się celem wiązania. Odpowiadasz …Bb4 i walczysz o e4 bez piona.",
-          "6": "Białe bronią c3 i przygotowują e4, ale rozwijają hetmana wcześnie. Odpowiadasz …b6 i od razu rozwiązujesz problem gońca.",
-          "8": "Białe rozwijają się i kontrolują e5, ale opóźniają kwestionowanie Twojego wiązania. Odpowiadasz …Bb7 i wzmacniasz kontrolę nad e4.",
-          "10": "Białe wiążą twojego skoczka i atakują jego obronę pola e4, ale wystawiają gońca na pościg piona. Odpowiadasz …h6 i pytasz go.",
-          "12": "Białe utrzymują wiązanie i presję, ale goniec ma mało miejsca do odwrotu. Odpowiadasz …g5 i zmuszasz go do cofnięcia.",
-          "14": "Białe zachowują gońca i spoglądają na twoje rozluźnione skrzydło królewskie, ale twoje piony zyskały przestrzeń. Odpowiadasz rozwijaniem figur, a nie dalszym pościgiem."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "nimzo-setup": {
       "title": "Zbuduj Nimzo od pierwszego ruchu",
       "intro": "Nimzo to umiejętność kolejności ruchów: poczekaj na skoczka, zwiąż go, a potem wybierz plan dozwolony przez czwarty ruch białych. Zagraj każdą gałąź własnymi rękami.",
       "steps": [
-        "Oto zdrowa pozycja Nimzo: wiązanie stało się presją centralną, czarne zroszowały, a c4 i d4 są kwestionowane. Teraz sam zbuduj kolejność ruchów.",
+        "Zdrowa Nimzo: przypięcie staje się naciskiem centralnym, król roszowany, c4 i d4 pod pytaniem.",
         "Zagraj własnymi rękami główną linię Rubinsteina od pierwszego ruchu.",
         "Odtwórz z pamięci gałąź Rubinsteina.",
-        "Dlaczego czarne czekają na Nc3 przed …Gb4?",
         "Białe bronią c3 przez Qc2. Podążaj za strzałkami do struktury z b6.",
         "Przypomnij klasyczną gałąź z Qc2 od pierwszego ruchu.",
         "Białe przepędzają gonca przez a3. Przypomnij, jak go sprzedać i zaatakować c4.",
         "Białe przygotowują e4 przez f3. Przypomnij centralną odpowiedź …d5.",
         "Białe wybierają 4.Sf3 po Sc3. Przypomnij …c5 i strukturę Hübnera.",
         "Białe całkowicie unikają Nc3. Przypomnij przejście do indyjskiej hetmanowej przez …b6.",
-        "Teraz kolejność należy do ciebie: wiąż tylko gdy c3 jest zajęte; uderzaj centrum przeciw e3 i f3; fianchettuj przeciw Qc2; sprzedawaj gonca przeciw a3; przejdź do …b6, gdy białe unikają Nimzo."
+        "Kolejność twoja: przypinaj Sc3, uderzaj w e3/f3, fianchetto przeciw Dc2, …b6 bez Sc3."
       ],
-      "why": {
-        "3": "Nimzo to nie tylko „goniec na b4”. To wiązanie Nc3, które zmniejsza kontrolę białych nad e4. Bez tego skoczka wybierz inną strukturę."
-      },
-      "options": {
-        "3": [
-          "Ruch gońcem tworzy wiązanie tylko wtedy, gdy skoczek jest na c3",
-          "Bez Sc3 na …Gb4+ wystarczy Gd2 i czarne tracą tempo",
-          "Czarne chcą zachować możliwość …d5 jeszcze przez jeden ruch"
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "1": "Nf6 kontroluje e4 przed ustaleniem centralnego piona.",
@@ -182,6 +93,16 @@
           "13": "Bij c4: białe muszą stracić tempo na odzyskanie gońcem.",
           "15": "Skoczek rozwija się bez blokowania przekątnej."
         },
+        "3": {
+          "1": "Nf6 kontroluje e4 przed ustaleniem centralnego piona.",
+          "3": "e6 otwiera gonca i zachowuje elastyczność centrum.",
+          "5": "Zwiąż skoczka wspierającego e4: to broń Nimzo.",
+          "7": "Na Qc2 odpowiadasz …b6, przygotowując gonca na b7 i presję na e4.",
+          "9": "Z b7 goniec staje się twoją centralną bronią.",
+          "11": "Sprzedaj gonca: odbicie hetmanem kosztuje białe koordynację.",
+          "13": "Roszuj przed ustaleniem centrum.",
+          "15": "d6 ogranicza centrum i przygotowuje …Sbd7, potem …Se4."
+        },
         "4": {
           "1": "Nf6 kontroluje e4 przed ustaleniem centralnego piona.",
           "3": "e6 otwiera gonca i zachowuje elastyczność centrum.",
@@ -196,23 +117,13 @@
           "1": "Nf6 kontroluje e4 przed ustaleniem centralnego piona.",
           "3": "e6 otwiera gonca i zachowuje elastyczność centrum.",
           "5": "Zwiąż skoczka wspierającego e4: to broń Nimzo.",
-          "7": "Na Qc2 odpowiadasz …b6, przygotowując gonca na b7 i presję na e4.",
-          "9": "Z b7 goniec staje się twoją centralną bronią.",
-          "11": "Sprzedaj gonca: odbicie hetmanem kosztuje białe koordynację.",
-          "13": "Roszuj przed ustaleniem centrum.",
-          "15": "d6 ogranicza centrum i przygotowuje …Sbd7, potem …Se4."
-        },
-        "6": {
-          "1": "Nf6 kontroluje e4 przed ustaleniem centralnego piona.",
-          "3": "e6 otwiera gonca i zachowuje elastyczność centrum.",
-          "5": "Zwiąż skoczka wspierającego e4: to broń Nimzo.",
           "7": "Gdy a3 pyta, bij: białe dostają parę gońców, ale też zdwojone piony c.",
           "9": "Roszuj przed otwarciem linii.",
           "11": "Skoczek uchodzi z wiązań i celuje w uszkodzone skrzydło hetmańskie.",
           "13": "b6 wysyła gonca na a6, najkrótszą drogę do c4.",
           "15": "Od razu celuj w c4: zdwojony pion staje się trwałym celem."
         },
-        "7": {
+        "6": {
           "1": "Nf6 kontroluje e4 przed ustaleniem centralnego piona.",
           "3": "e6 otwiera gonca i zachowuje elastyczność centrum.",
           "5": "Zwiąż skoczka wspierającego e4: to broń Nimzo.",
@@ -220,7 +131,7 @@
           "9": "Sprzedaj gonca za uszkodzoną strukturę pionów.",
           "11": "c5 działa jak dźwignia przeciw zdwojonym pionom c."
         },
-        "8": {
+        "7": {
           "1": "Nf6 kontroluje e4 przed ustaleniem centralnego piona.",
           "3": "e6 otwiera gonca i zachowuje elastyczność centrum.",
           "5": "Wiązanie nadal walczy o e4; teraz Sf3 wzmacnia centrum przed twoim uderzeniem.",
@@ -229,7 +140,7 @@
           "11": "Oddaj gonca tylko za strukturalne szkody i stabilne pola dla skoczków.",
           "13": "d6 domyka centrum; to jest plan Hübnera."
         },
-        "9": {
+        "8": {
           "1": "Nf6 kontroluje e4 przed ustaleniem centralnego piona.",
           "3": "e6 otwiera gonca i zachowuje elastyczność centrum.",
           "5": "Bez skoczka na c3 nie ma wiązania Nimzo: przejdź do …b6.",
@@ -259,6 +170,16 @@
           "12": "Białe roszują przed rozstrzygnięciem centrum, ale c4 i d4 pozostają napięte. Odpowiadasz …dxc4 i zmuszasz gońca do ponownego ruchu.",
           "14": "Białe odbijają i rozwijają gońca, ale tracą czas tą samą figurą. Odpowiadasz …Nbd7 i kontynuujesz płynnie."
         },
+        "3": {
+          "0": "Biały zajmuje centrum i otwiera gońca hetmańskiego, ale daje ci stały cel. Odpowiadasz …Nf6 i walczysz o e4.",
+          "2": "Biały zdobywa przestrzeń na skrzydle hetmańskim i kontroluje d5, ale osłabia d4. Odpowiadasz …e6, otwierając gońca i zachowując elastyczność.",
+          "4": "Biały rozwija figurę i przygotowuje e4, ale skoczek staje się celem wiązania. Odpowiadasz …Bb4 i walczysz o e4 bez piona.",
+          "6": "Białe bronią c3 i przygotowują e4, ale rozwijają hetmana wcześnie. Odpowiadasz …b6 i od razu rozwiązujesz problem gońca.",
+          "8": "Białe rozwijają się i kontrolują e5, ale opóźniają kwestionowanie Twojego wiązania. Odpowiadasz …Bb7 i wzmacniasz kontrolę nad e4.",
+          "10": "Białe zmuszają gońca do ujawnienia się i zdobywają parę gońców, ale dają Ci podwojone piony jako cele. Odpowiadasz …Bxc3+.",
+          "12": "Białe odbijają bez niszczenia pionów, ale stawiają hetmana tam, gdzie może być goniony tempami. Roszujesz, zanim to wykorzystasz.",
+          "14": "Białe umacniają d4 i otwierają gońca, ale nie tworzą centralnego zagrożenia. Odpowiadasz …d6, trzymając …e5 i …c5 w gotowości."
+        },
         "4": {
           "0": "Biały zajmuje centrum i otwiera gońca hetmańskiego, ale daje ci stały cel. Odpowiadasz …Nf6 i walczysz o e4.",
           "2": "Biały zdobywa przestrzeń na skrzydle hetmańskim i kontroluje d5, ale osłabia d4. Odpowiadasz …e6, otwierając gońca i zachowując elastyczność.",
@@ -273,23 +194,13 @@
           "0": "Biały zajmuje centrum i otwiera gońca hetmańskiego, ale daje ci stały cel. Odpowiadasz …Nf6 i walczysz o e4.",
           "2": "Biały zdobywa przestrzeń na skrzydle hetmańskim i kontroluje d5, ale osłabia d4. Odpowiadasz …e6, otwierając gońca i zachowując elastyczność.",
           "4": "Biały rozwija figurę i przygotowuje e4, ale skoczek staje się celem wiązania. Odpowiadasz …Bb4 i walczysz o e4 bez piona.",
-          "6": "Białe bronią c3 i przygotowują e4, ale rozwijają hetmana wcześnie. Odpowiadasz …b6 i od razu rozwiązujesz problem gońca.",
-          "8": "Białe rozwijają się i kontrolują e5, ale opóźniają kwestionowanie Twojego wiązania. Odpowiadasz …Bb7 i wzmacniasz kontrolę nad e4.",
-          "10": "Białe zmuszają gońca do ujawnienia się i zdobywają parę gońców, ale dają Ci podwojone piony jako cele. Odpowiadasz …Bxc3+.",
-          "12": "Białe odbijają bez niszczenia pionów, ale stawiają hetmana tam, gdzie może być goniony tempami. Roszujesz, zanim to wykorzystasz.",
-          "14": "Białe umacniają d4 i otwierają gońca, ale nie tworzą centralnego zagrożenia. Odpowiadasz …d6, trzymając …e5 i …c5 w gotowości."
-        },
-        "6": {
-          "0": "Biały zajmuje centrum i otwiera gońca hetmańskiego, ale daje ci stały cel. Odpowiadasz …Nf6 i walczysz o e4.",
-          "2": "Biały zdobywa przestrzeń na skrzydle hetmańskim i kontroluje d5, ale osłabia d4. Odpowiadasz …e6, otwierając gońca i zachowując elastyczność.",
-          "4": "Biały rozwija figurę i przygotowuje e4, ale skoczek staje się celem wiązania. Odpowiadasz …Bb4 i walczysz o e4 bez piona.",
           "6": "Białe zmuszają gońca do ujawnienia się i zdobywają parę gońców, ale dają Ci podwojone piony jako cele. Odpowiadasz …Bxc3+.",
           "8": "Białe akceptują podwojone piony c za parę gońców i kontrolę centrum, ale stwarzają stałe cele. Roszujesz przed atakiem na c4.",
           "10": "Białe wzmacniają e4 i przepędzają figury z g4, ale osłabiają króla i czarne pola. Odpowiadasz …Ne8, przeprowadzając skoczka w stronę d6.",
           "12": "Białe wreszcie budują wielkie centrum, ale opiera się ono na kruchych podwojonych pionach. Odpowiadasz …b6 i celujesz w c4 przez …Ba6.",
           "14": "Białe rozwijają się agresywnie w stronę skrzydła królewskiego, ale nie mogą naprawić c4. Odpowiadasz …Ba6 i atakujesz słabego piona."
         },
-        "7": {
+        "6": {
           "0": "Biały zajmuje centrum i otwiera gońca hetmańskiego, ale daje ci stały cel. Odpowiadasz …Nf6 i walczysz o e4.",
           "2": "Biały zdobywa przestrzeń na skrzydle hetmańskim i kontroluje d5, ale osłabia d4. Odpowiadasz …e6, otwierając gońca i zachowując elastyczność.",
           "4": "Biały rozwija figurę i przygotowuje e4, ale skoczek staje się celem wiązania. Odpowiadasz …Bb4 i walczysz o e4 bez piona.",
@@ -297,7 +208,7 @@
           "8": "Białe zmuszają gońca do ujawnienia się i zdobywają parę gońców, ale dają Ci podwojone piony jako cele. Odpowiadasz …Bxc3+.",
           "10": "Białe akceptują podwojone piony c i zachowują parę gońców, ale c4 staje się trwałym celem. Odpowiadasz natychmiast …c5."
         },
-        "8": {
+        "7": {
           "0": "Biały zajmuje centrum i otwiera gońca hetmańskiego, ale daje ci stały cel. Odpowiadasz …Nf6 i walczysz o e4.",
           "2": "Biały zdobywa przestrzeń na skrzydle hetmańskim i kontroluje d5, ale osłabia d4. Odpowiadasz …e6, otwierając gońca i zachowując elastyczność.",
           "4": "Biały rozwija figurę i przygotowuje e4, ale skoczek staje się celem wiązania. Odpowiadasz …Bb4 i walczysz o e4 bez piona.",
@@ -306,7 +217,7 @@
           "10": "Białe rozwijają się w stronę e4, ale dają Twojemu gońcowi pożyteczną wymianę. Odpowiadasz …Bxc3+ i podwajasz piony.",
           "12": "Białe zachowują parę gońców i szerokie centrum, ale akceptują stałe cele w postaci pionów c. Odpowiadasz …d6 i budujesz solidną blokadę."
         },
-        "9": {
+        "8": {
           "0": "Biały zajmuje centrum i otwiera gońca hetmańskiego, ale daje ci stały cel. Odpowiadasz …Nf6 i walczysz o e4.",
           "2": "Biały zdobywa przestrzeń na skrzydle hetmańskim i kontroluje d5, ale osłabia d4. Odpowiadasz …e6, otwierając gońca i zachowując elastyczność.",
           "4": "Białe całkowicie unikają wiązania i rozwijają się elastycznie, ale rezygnują z najbardziej agresywnego centrum. Przechodzisz na …b6 i kontrolujesz e4.",

@@ -4,312 +4,108 @@
       "title": "Cases clés et triangulation",
       "intro": "Dans une finale de roi et pion, inutile de tout calculer. Chaque pion a des cases clés : amenez votre roi sur l’une d’elles et le pion va à dame. Quand les rois se bloquent, un triangle de trois coups refile le trait à l’adversaire.",
       "steps": [
-        "Un pion sur sa 2e, 3e ou 4e rangée a trois cases clés : deux rangées devant lui, sur sa colonne et sur les deux voisines. Pour e4 : d6, e6 et f6. Posez votre roi sur l’une d’elles et le pion va à dame, quel que soit le trait.",
-        "Une fois le pion passé au-delà du milieu, les cases une rangée devant comptent aussi : pour e5, ce sont d6, e6, f6 et d7, e7, f7. Visez donc devant le pion, jamais derrière. Pousser le pion trop tôt ne fait qu’éloigner la cible de votre roi.",
-        "La triangulation. Trait aux Blancs, les Noirs tiennent : leur roi en d7 répond au roi blanc en d5. Si les Noirs avaient le trait, ils devraient céder. Les Blancs parcourent un triangle d5–e5–d4–d5 : trois coups pour revenir. Le roi noir n’a pas de triangle, et la même position revient avec le trait aux Noirs.",
-        "Aux Blancs de jouer. Dirigez-vous vers les cases clés du pion e4.",
-        "Aux Blancs de jouer. Un seul coup gagne tout de suite. Lequel ?",
-        "Vous jouez les Noirs. Tenez le roi blanc loin des cases clés d6, e6 et f6.",
-        "Les Blancs ont joué Re5 et les Noirs …Rc6. Terminez le triangle et donnez le trait aux Noirs.",
-        "Alburt–Kasparov, 1978. Les Noirs ont joué …Rf5 et les Blancs Rg1. Vous jouez les Noirs : bouclez le triangle pour que les Blancs doivent s’écarter.",
-        "Trait aux Blancs. Les Noirs ont l’opposition. Quel est le verdict ?",
-        "Pourquoi la triangulation marche-t-elle ici pour les Blancs et pas pour les Noirs ?",
-        "À vous contre le moteur. Dans l’ordre : parcourez le triangle Re5, Rd4, Rd5 pour donner le trait aux Noirs, prenez l’opposition quand leur roi cède, marchez vers c7 ou b8 et menez le pion c à dame."
+        "Roi sur case-clé devant le pion : le pion dame.",
+        "Visez les cases-clés.",
+        "Case-clé tenue. Le pion avance derrière le roi."
       ],
       "why": {
-        "3": "Rd5 vise d6 et e6 à la fois, et le roi noir ne peut pas garder les deux. Après …Rf7, Rd6 occupe une case clé et le pion avance tout seul. Rd4 ? permet …Re6, et le roi noir se plante devant les cases clés.",
-        "4": "Rf6 se pose directement sur une case clé du pion e4, puis le pion avance derrière le roi. La tentante e5+ ? est une erreur : le pion monte, ses cases clés passent en sixième et septième rangée, et le roi noir se place devant lui.",
-        "5": "…Rf6 met les rois face à face. Le roi blanc ne peut plus avancer : e5, f5 et g5 touchent votre roi. Tout autre coup le laisse atteindre f5 ou e5, puis une case clé.",
-        "6": "Rd4 est de toute façon forcé, car c5 doit être protégé ; puis Rd5 ferme le triangle. C’est la position de départ avec le trait aux Noirs, et leur roi doit s’écarter. Re6 ? tout de suite perdrait le pion c5 sur …Rxc5.",
-        "7": "e4–f5–e5–e4 est le triangle. De retour en e4, la position est la même, mais les Blancs ont le trait et leur roi doit quitter f1 : …Rf4 et …Rg3 gagnent le pion h3. Le roi blanc n’a que f1, g1 et f2 pour bouger : il ne peut pas copier le truc.",
-        "8": "Un pion en e2 a pour cases clés d4, e4 et f4, et le roi blanc est en e4. L’opposition ne compte pas ici : les Blancs dépensent un coup de pion (e3) et le roi gagne ensuite. Les cases clés priment sur l’opposition.",
-        "9": "Le roi noir doit surveiller c6, d6 et le pion c : il ne peut qu’osciller entre deux cases. Les Blancs ont de la place autour de d5 et peuvent dépenser trois coups pour revenir pendant que les Noirs en dépensent deux. Le pion b7 ne peut pas bouger : b6 le bloque."
-      },
-      "options": {
-        "8": [
-          "Les Blancs gagnent : leur roi est déjà sur une case clé",
-          "Nulle : avec l’opposition, les Noirs bloquent le roi",
-          "Nulle : le pion e2 est trop loin pour aller à dame"
-        ],
-        "9": [
-          "Le roi noir est lié à peu de cases et n’a pas de triangle",
-          "Le roi blanc est plus central, donc il va plus vite",
-          "Le pion b7 pourrait bouger et perdre le temps à sa place"
-        ]
+        "1": "Rd5 vise d6 et e6 ensemble. Les Noirs ne peuvent garder les deux ; Rd6 atterrit."
       }
     },
     "endgame-theory-corresponding-squares": {
       "title": "Cases conjuguées et pion passé éloigné",
       "intro": "Quand les rois ne peuvent pas se croiser, chaque case d’un roi a une case partenaire pour l’autre. Et quand les pions sont dispersés, un pion passé loin de l’action vaut plus que son poids : il attire le roi adverse au loin.",
       "steps": [
-        "Lasker–Reichhelm, 1901. Le roi blanc veut aller en b5 pour gagner a5. Le roi noir peut l’en empêcher, mais seulement en répondant à chaque case blanche par sa partenaire : c1 avec b7, c2 avec b8, b1 avec a7 ou c7. Si les Noirs sont sur la partenaire avec le trait aux Blancs, ils tiennent ; s’ils y sont avec le trait, ils perdent.",
-        "Un pion passé éloigné est un pion passé loin des autres pions. Même s’il ne va jamais à dame, c’est un leurre : le roi noir doit aller le prendre, et pendant qu’il marche vers la colonne a, le roi blanc mange les pions de l’aile roi.",
-        "Aux Blancs de jouer. Un seul premier coup gagne. Trouvez-le, et le suivant aussi.",
-        "Vous jouez les Noirs dans la même structure. Le roi blanc est en c2. Posez-vous sur sa case partenaire.",
-        "Aux Blancs de jouer. Vous avez le pion passé éloigné en a4, mais les Noirs ont aussi un pion passé. Chaque chose en son temps.",
-        "Aux Blancs de jouer. Le roi noir est déjà près de votre pion a. Profitez du temps qu’il perd à le prendre.",
-        "Pourquoi 1.Rb1 gagne-t-il ici alors que 1.Rb2 ne fait que nulle ?",
-        "Le matériel est égal. Pourquoi les Blancs gagnent-ils ?",
-        "À vous contre le moteur. Dans l’ordre : centralisez votre roi, poussez le pion a pour attirer le roi noir à l’aile dame, marchez avec votre roi vers g5, prenez les pions de l’aile roi, puis allez à dame."
+        "Associez chaque case du roi à sa case jumelle. Le timing décide.",
+        "Trouvez le coup gagnant du roi.",
+        "Jumelle volée. Le roi noir doit céder."
       ],
       "why": {
-        "2": "Les Noirs sont en a7, partenaire de b1, mais ils ont le trait, et depuis a7 ils n’atteignent pas c7, l’autre partenaire. Après …Rb7, Rc1 répète le truc : b7 est la partenaire de c1 et les Noirs doivent la quitter. Rb2 ? ou Ra2 ? leur laissent une partenaire à portée : nulle.",
-        "3": "c2 va avec b8. Désormais, quoi que fassent les Blancs, les Noirs répondent par la case partenaire et le roi blanc n’atteint jamais b5 avec le trait aux Noirs. …Rb7 ? ou …Ra8 ? manquent la partenaire et les Blancs entrent.",
-        "4": "Re4 bloque le pion e ; maintenant le pion a peut courir et le roi noir doit le poursuivre. Le gourmand Rxg6 ?? perd : …e4 et le pion noir va à dame le premier, car votre roi est hors de son carré.",
-        "5": "Votre roi part tout de suite vers l’aile roi pendant que le pion a5 coûte encore un coup aux Noirs. Après …Rxa5, le roi noir est au bord, à quatre colonnes de l’action, et Re6 gagne f6, g6 et h5. a6 ? sacrifie le leurre un coup plus tôt et ne fait que nulle.",
-        "6": "b1 va avec a7 ou c7 ; les Noirs sont en a7 mais doivent jouer, et c7 est à deux pas. b2 va avec a8 ou c8, et …Ra8 en atteint une tout de suite. Aucun des deux coups n’attaque encore rien : tout tient aux cases partenaires et au trait.",
-        "7": "Le roi noir peut rattraper le pion a, mais il le paie en temps et en distance : après la prise sur la colonne a, il est très loin de f7, g6 et h5. Le roi blanc y est déjà et les mange. Voilà le pion passé éloigné : un leurre, pas un coureur."
-      },
-      "options": {
-        "6": [
-          "Après Rb1, les Noirs n’atteignent pas de partenaire en un coup",
-          "Rb1 attaque le pion a5 un coup plus tôt que Rb2",
-          "Rb2 bouche la route du roi blanc vers b5"
-        ],
-        "7": [
-          "Le pion a éloigne le roi noir de l’aile roi",
-          "Le pion a ira à dame, personne ne peut le rattraper",
-          "Les pions blancs de l’aile roi sont plus avancés"
-        ]
+        "1": "Rb1 chasse les Noirs des cases jumelles. Rc1 répète ; les Noirs doivent céder."
       }
     },
     "endgame-theory-breakthroughs": {
       "title": "Percées et courses de pions",
       "intro": "Les finales de pions se décident en comptant. Trois pions face à trois peuvent percer par un sacrifice, un roi peut poursuivre deux buts d’une seule marche en diagonale, et dans une course la première dame nouvelle peut avaler la seconde.",
       "steps": [
-        "Trois contre trois, face à face, rois au loin. Le pion du milieu part en premier : b6 ! Si …axb6, alors c6 ! et le pion a file ; si …cxb6, alors a6 ! et le pion c file. Deux pions noirs ne peuvent pas arrêter le dernier pion blanc.",
-        "Réti, 1921. Le roi blanc semble perdu : trop loin du pion h, trop loin pour aider c6. Mais un roi qui marche en diagonale avance vers deux endroits à la fois. Rg7, Rf6, Re5 se rapproche en même temps du carré du pion h et de c6.",
-        "Aux Blancs de jouer. Percez et faites une dame.",
-        "Vous jouez les Noirs. La même idée sur l’autre aile : percez jusqu’à la première rangée.",
-        "L’étude de Réti. Les Blancs jouent et font nulle. Menez le roi vers les deux buts à la fois.",
-        "Aux Blancs de jouer. Les deux pions courent. Comptez, et regardez ce que verra votre nouvelle dame.",
-        "Pourquoi la percée doit-elle commencer par le pion du milieu, b6 ?",
-        "Qu’est-ce qui rend Rg7 meilleur que Rh7 dans l’étude de Réti ?",
-        "Tenez la nulle de Réti contre le moteur. Dans l’ordre : descendez la diagonale Rg7–Rf6–Re5 ; si les Noirs prennent c6, rattrapez le pion h ; s’ils courent, soutenez votre pion et allez à dame vous aussi."
+        "Pion central d'abord. Le sacrifice ouvre une brèche ; l'aile court libre.",
+        "Percez : b6 d'abord.",
+        "Chaîne déchirée. Le dernier pion court à dame."
       ],
       "why": {
-        "2": "D’abord b6, puis le pion de l’autre côté, et le troisième a la voie libre jusqu’en a8. Commencer par a6 ? ou c6 ? échoue : les Noirs reprennent avec le pion b et leurs pions restants bloquent toujours les vôtres.",
-        "3": "D’abord …g3, le pion du milieu. Après fxg3, …h3 ! et gxh3 laisse le pion f imparable ; après hxg3, …f3 ! fait de même de l’autre côté. Le roi blanc en b1 est bien hors du carré.",
-        "4": "Chaque pas en diagonale gagne sur les deux tâches. Après …h4 Rf6, si les Noirs vont prendre c6, le roi rentre dans le carré du pion h ; s’ils courent avec …h3, Re7 soutient c7 et les deux camps vont à dame. Poursuivre le pion h par la colonne (Rh7 ?) arrive un coup trop tard.",
-        "5": "Vous allez à dame les premiers, en h8, et de là la grande diagonale vise directement a1. Quand les Noirs vont à dame, la nouvelle dame est prise aussitôt. Dans une course, comptez les coups puis regardez ce que contrôle la première dame.",
-        "6": "Les trois pions blancs sont sur la cinquième rangée : aucun n’est en avance. b6 attaque a7 et c7 à la fois ; quel que soit le pion qui prend, le pion blanc de ce côté avance et il ne reste qu’un pion noir pour en arrêter deux.",
-        "7": "Sur l’échiquier, un pas de roi en diagonale avance d’une colonne et d’une rangée à la fois : viser deux cibles ensemble ne coûte rien. Rh7 ne poursuit que le pion h, déjà hors d’atteinte, et n’aide pas c6."
-      },
-      "options": {
-        "6": [
-          "Quel que soit le preneur, un pion d’aile reste sans gardien",
-          "Le pion b est le plus avancé, il va donc à dame plus vite",
-          "Il empêche le roi noir de s’approcher de l’aile dame"
-        ],
-        "7": [
-          "Un pas en diagonale vise à la fois le pion h et c6",
-          "Rg7 prend l’opposition contre le roi noir en a6",
-          "Rg7 surveille directement la case de promotion h1"
-        ]
+        "1": "b6 attaque a7 et c7. Chaque prise libère une aile ; deux n'arrêtent pas un."
       }
     },
     "endgame-theory-rook-cutoff-activity": {
       "title": "Finales de tours : couper le roi",
       "intro": "Une tour est une barrière. Elle peut fermer toute une rangée ou colonne devant le roi adverse pendant que votre roi avance avec le pion. Et dans les finales de tours, l’activité commande : une tour passive qui ne fait que bloquer est souvent déjà perdue.",
       "steps": [
-        "Le cortege parfait. La tour en c5 ferme la cinquième rangée et le pion b4 la protège : le roi noir en d4 ne peut pas traverser vers le pion. Le roi et le pion blancs avancent derrière la barrière ; le défenseur ne peut que regarder.",
-        "L’activité avant le matériel. La tour blanche est derrière le pion passé : chaque pas du pion a lui donne plus d’espace. La tour noire en a8 est devant le pion et devra rester passive en a7. Dans les finales de tours, cette différence vaut souvent un pion.",
-        "Aux Blancs de jouer. Montez la barrière d’une rangée sans laisser passer le roi noir.",
-        "Aux Blancs de jouer. Le roi noir est coupé en h5. Montez votre roi du côté libre du pion.",
-        "La position de Capablanca. Aux Blancs de jouer : la tour noire n’est pas prête à donner des échecs frontaux. Commencez la formation gagnante.",
-        "Aux Blancs de jouer. Utilisez la tour active derrière le pion passé et commencez le plan gagnant.",
-        "Pourquoi la règle des cinq dit-elle que les Blancs gagnent ici ?",
-        "Qu’est-ce qui rend la tour noire passive en a7 ?",
-        "Convertissez contre le moteur. Dans l’ordre : poussez le pion a, laissez la tour noire passive en a7, amenez votre roi par le centre, gagnez les pions de l’aile roi et allez à dame."
+        "La barrière de tour coupe le roi. Roi et pion avancent derrière elle.",
+        "Soulevez la barrière : Tc6.",
+        "Roi coupé. Pion escorté par roi et tour."
       ],
       "why": {
-        "2": "Tc6 maintient le roi noir sous la sixième rangée et prépare b5. La tour glisse ensuite en a6, hors du chemin, et Ra4 commence à escorter le pion. Prendre de l’espace par b5 ? tout de suite détruit la barrière : le roi noir traverse et la finale devient nulle.",
-        "3": "Le pion est à la quatrième rangée et le roi noir est coupé par deux colonnes : quatre plus deux font plus de cinq, la règle gagnante des cinq. Le roi blanc utilise les colonnes b et c car la tour noire ne peut donner que des échecs frontaux. Tf8 ? abandonne la coupure et laisse revenir le roi noir.",
-        "4": "Td1 dégage la deuxième rangée et tient le roi noir en respect. Après …Th8, la tour est enfin sur une colonne d’échecs, mais il est trop tard : f4 atteint la quatrième rangée et le roi blanc utilise le pion comme abri pour avancer. Défendre passivement par Te2 ? laisse aux Noirs le temps d’organiser les échecs.",
-        "5": "a6 oblige la tour noire à occuper passivement a7. Seulement ensuite le roi blanc marche au centre ; il n’est pas besoin de défendre le pion a, car la tour derrière soutient chaque pas. Ta2 ? ou f3 ? perdent du temps et laissent le roi noir se rapprocher avant que le pion avance.",
-        "6": "Ajoutez la rangée du pion au nombre de colonnes dont le roi défenseur est coupé : 4 + 2 = 6. Quand la somme dépasse cinq, le roi attaquant a le temps d’avancer avec le pion. Les tours et le matériel n’entrent pas dans le compte.",
-        "7": "La tour est liée à la défense contre a7-a8. Elle ne peut quitter longtemps la colonne a, donc les Noirs n’ont que des coups de roi pendant que les Blancs améliorent tout. Une tour qui garde un pion passé par devant est passive ; une tour qui en soutient un par derrière est active."
-      },
-      "options": {
-        "6": [
-          "Le pion est à la quatrième rangée et le roi est coupé par deux colonnes",
-          "La tour blanche attaque la tour noire, donc les Blancs gagnent du matériel",
-          "Tout pion de plus dans une finale de tours est déjà une victoire forcée"
-        ],
-        "7": [
-          "Elle doit garder a8 pendant que le roi blanc peut envahir",
-          "Elle est attaquée par le pion a6 et doit encore bouger",
-          "Elle ne peut pas quitter la septième rangée à cause du roi"
-        ]
+        "1": "Tc6 garde le roi sous la sixième, prépare b5. La tour s'écarte ; le pion avance escorté."
       }
     },
     "endgame-theory-rook-defences": {
       "title": "Finales de tours : petit côté et Vancura",
       "intro": "Quand votre roi ne peut pas se placer devant le pion adverse, tout n’est pas perdu. Mettez-le du petit côté, gardez votre tour au loin du grand côté et donnez des échecs latéraux. Contre un pion de tour, le dispositif de Vancura ajoute un second filet de nulle.",
       "steps": [
-        "Le pion e coupe l’échiquier : a–d est le grand côté, f–h le petit. Le roi noir est au petit côté, g7, pendant que la tour attend au loin en a2. La distance compte : le roi blanc ne peut pas à la fois approcher la tour et protéger e7.",
-        "Le filet de Vancura contre un pion de tour. La tour noire attaque a6 latéralement depuis f6 et peut donner des échecs au roi blanc par le côté. Si le pion monte en a7, la tour passe derrière lui. Le roi noir reste près de h7, loin mais sans gêner.",
-        "Vous jouez les Noirs. Un seul coup sauve. Utilisez la distance d’échec de votre tour.",
-        "Vous jouez les Noirs. Le roi blanc vient d’arriver en f6. Choisissez le bon côté pour votre roi, puis gardez la tour active.",
-        "Vancura, vous jouez les Noirs. Le roi blanc est sorti en b5. Maintenez la pression latérale.",
-        "Vous jouez les Noirs. Le pion est arrivé en a7. Changez aussitôt le travail de la tour.",
-        "Pourquoi le roi noir doit-il choisir le petit côté dans cette défense ?",
-        "Quel est le double travail de la tour noire en f6 dans la position de Vancura ?",
-        "Tenez Vancura contre le moteur. Dans l’ordre : donnez des échecs latéraux, revenez en f6, gardez le contact latéral avec le pion a et passez derrière dès qu’il atteint a7."
+        "Roi côté court, tour lointaine : les échecs latéraux tiennent la nulle.",
+        "Un seul coup tient. Échec de loin.",
+        "Les échecs gardent la distance. La nulle tient."
       ],
       "why": {
-        "2": "…Ta8+ lance les échecs latéraux. La tour est à quatre colonnes du pion e : quand le roi blanc s’en approche, il s’éloigne du pion, puis la tour revient et gagne e7. …Ta1 ? semble actif mais laisse les échecs trop près et perd.",
-        "3": "…Rg8 ! va au petit côté. Après l’échec, …Rh7 quitte le filet de mate du coin, et …Ta1 ! envoie la tour au loin du grand côté pour les échecs latéraux. …Re8 ? est l’erreur du grand côté : la tour n’a plus d’espace et les Blancs atteignent Lucena.",
-        "4": "…Tf5+ ! donne échec sans lâcher l’attaque de sixième rangée contre a6. Quand le roi monte, …Tf6+ revient en f6 : la case clé qui attaque le pion latéralement et garde la distance d’échec. Prendre a6 ? est impossible tant que la tour blanche le protège depuis a8.",
-        "5": "…Ta6 ! place la tour directement derrière le pion. Puis …Ta1 attend au loin, et quand le roi blanc touche le pion, …Tb1+ commence les échecs par l’arrière. Rester sur la colonne f perd le fil : a8=D suit.",
-        "6": "Le roi ne se cache pas ; il dégage le grand côté pour sa propre tour. Avec le roi en g7, la colonne a est ouverte aux échecs. Au grand côté, le roi barrerait le chemin de sa tour et les Blancs gagneraient comme dans Lucena.",
-        "7": "Depuis f6, la tour immobilise le pion a6 sur la sixième rangée sans le toucher, et la même colonne lui laisse l’espace d’échec. Si le pion atteint a7, ce travail finit et la tour passe derrière le pion."
-      },
-      "options": {
-        "6": [
-          "Pour que la tour garde l’espace des échecs du grand côté",
-          "Parce que le petit côté est plus proche du pion blanc",
-          "Parce que le roi y est à l’abri de tous les échecs de tour"
-        ],
-        "7": [
-          "Elle attaque a6 latéralement et garde la distance d’échec",
-          "Elle protège le roi noir et bloque la tour blanche de a8",
-          "Elle attend de se sacrifier contre le pion en a6"
-        ]
+        "1": "Ta8+ donne échec du côté long. En approchant, la tour s'éloigne de e7 ; elle revient et le gagne."
       }
     },
     "endgame-theory-tarrasch-rule": {
       "title": "La règle de Tarrasch : tours derrière les pions passés",
       "intro": "La règle de Tarrasch est simple : placez votre tour derrière un pion passé — derrière le vôtre et derrière celui de l’adversaire. Derrière votre pion, elle le pousse ; derrière le sien, elle l’attaque sans être enchaînée devant.",
       "steps": [
-        "Le pion blanc a4 est passé. Ta3 ! met la tour derrière : chaque pas futur a5, a6 et a7 est déjà soutenu, et la colonne de la tour s’ouvre pendant que le pion monte. Dans cette position exacte, c’est le seul coup qui garde la victoire.",
-        "La même règle en défense. La tour noire en a2 est derrière le pion blanc a4 : elle l’attaque, peut donner des échecs par l’arrière et peut gagner le pion g2. Une tour garée devant en a5 ne ferait que bloquer et n’aurait plus de coups.",
-        "Aux Blancs de jouer. Trouvez la case de Tarrasch, puis lancez le pion.",
-        "À vous avec les Noirs dans la même position. Ne vous asseyez pas devant le pion. Passez derrière.",
-        "L’exemple de Nimzowitsch, aux Noirs de jouer. Refusez la défense passive de a5 et rendez votre tour active.",
-        "Vous jouez les Noirs. Le pion d7 est à un pas de la promotion. Placez votre tour au bon poste.",
-        "Pourquoi une tour est-elle plus forte derrière son propre pion passé que devant ?",
-        "La règle de Tarrasch est un défaut, pas une loi. Quand une tour peut-elle rester devant un pion passé adverse ?",
-        "Gagnez contre le moteur. Dans l’ordre : mettez la tour derrière le pion a, poussez-le aussi loin que possible, amenez votre roi, déviez la tour noire et allez à dame."
+        "Tour derrière un passé toujours : poussez-le ou chassez-le.",
+        "Placez-vous derrière le pion : Ta3.",
+        "Tour derrière le passé. Chaque pas soutenu."
       ],
       "why": {
-        "2": "Ta3 ! est le coup de tour agressif. Après …Ta8, les Noirs sont enchaînés devant le pion, tandis que a5 est protégé par derrière. Puis le roi blanc arrive. a5 ? d’abord permet à la tour noire de s’activer par des échecs, et toute tour passive laisse les Noirs bloquer à l’aise.",
-        "3": "…Td2+ ! utilise d’abord un échec pour atteindre la deuxième rangée, puis …Ta2 ! attaque le pion a4 par derrière. La tour peut aussi mordre g2 et donnera des échecs si le roi blanc monte. …Ta8 ? est le blocus passif contre lequel Tarrasch mettait en garde.",
-        "4": "…Tb2 ! abandonne le pion a5, pas la partie. Quand les Blancs le prennent, …Ta2 ! met la tour derrière le nouveau pion passé a4, avec pression sur g2 et échecs par l’arrière. Défendre passivement, c’est regarder les Blancs améliorer roi, pion et tour coup après coup.",
-        "5": "…Td1 ! passe derrière le pion. De là, la tour attaque d7 à chaque coup et prépare des échecs arrière ; le roi blanc ne peut pas se cacher derrière son pion. Les échecs frontaux peuvent parfois sauver, mais c’est une exception à calculer — derrière est le réflexe.",
-        "6": "Derrière le pion, la tour protège chaque case de sa marche : pousser le pion augmente à la fois sa menace et la portée de la tour. Devant, elle reste fixée sur la case de promotion et devient elle-même une bloqueuse passive.",
-        "7": "La défense frontale est une vraie méthode dans certaines positions : la tour donne échec ou s’offre parce que la finale de roi et pion est nulle. Mais c’est un calcul concret, pas le réflexe. Sans raison précise, le bon poste est derrière le pion passé."
-      },
-      "options": {
-        "6": [
-          "Chaque avance du pion soutient la suivante et ouvre la tour",
-          "Le pion protège alors la tour de tous les échecs adverses",
-          "La tour peut ensuite capturer le roi adverse plus vite"
-        ],
-        "7": [
-          "Quand des échecs frontaux ou une tactique concrète sont calculés",
-          "Quand la tour attaque aussi un pion n’importe où ailleurs",
-          "Seulement quand le roi défenseur occupe déjà le coin"
-        ]
+        "1": "Ta3 soutient chaque avance. La tour noire est chaînée devant ; a5 est protégé depuis derrière."
       }
     },
     "endgame-theory-bishop-or-knight": {
       "title": "Fou ou cavalier : décidez par la géométrie",
       "intro": "Le verdict entre fou et cavalier est écrit par les pions. S’ils sont répartis sur les deux ailes, les longues jambes du fou gagnent souvent. Si la lutte tient sur un front étroit, les sauts, les blocus et les tactiques du cavalier prennent vie.",
       "steps": [
-        "Deux pions passés sur des ailes opposées sont un cauchemar pour un cavalier. Le fou en c4 peut soutenir a4 et h4 sans bouger, tandis que le cavalier en h8 a besoin de plusieurs temps pour sortir du coin. La distance est le superpouvoir du fou.",
-        "La réponse du cavalier est le blocus. Un cavalier devant un pion passé ne devient pas passif : il garde tous ses sauts. Si la case de blocus est de la couleur que le fou adverse ne contrôle pas, ce fou ne peut même pas le chasser.",
-        "Aux Blancs de jouer. Le cavalier est mal placé en h6. Lancez le pion passé extérieur avant son retour.",
-        "Aux Blancs de jouer. Utilisez d’abord le bon pion passé et faites traverser tout l’échiquier au cavalier.",
-        "Vous jouez les Noirs. Le roi est loin : le cavalier doit lui-même arrêter le pion d.",
-        "Aux Blancs de jouer. Transformez la finale de pièces mineures en la finale gagnante la plus simple.",
-        "Quel trait favorise le plus clairement le fou ici ?",
-        "Pourquoi un cavalier est-il souvent un meilleur bloqueur qu’un fou ?",
-        "Convertissez contre le moteur. Dans l’ordre : échangez les pièces mineures au bon moment, poussez le pion extérieur a, utilisez activement votre roi et allez à dame."
+        "Des passés sur les deux ailes étirent trop le cavalier.",
+        "Lancez le passé extérieur : a6.",
+        "Cavalier en sprint retour. Le passé est déjà avancé."
       ],
       "why": {
-        "2": "a6 exploite les jambes courtes du cavalier. …Cf7 et …Cd6 arrivent à peine à temps pour voir le pion, mais a7 laisse les Noirs avec une défense parfaite à trouver pendant que le fou et le roi blancs s’améliorent. Les coups lents donnent au cavalier les temps nécessaires.",
-        "3": "a5 est l’ordre précis. Le cavalier doit quitter h8 et sprinter vers l’aile dame ; le pion h reste une seconde menace de l’autre côté. h5 d’abord permet au roi noir d’éliminer un passé avant que le cavalier doive s’engager.",
-        "4": "…Cd6+ ! est le blocus. d6 est une case noire et le fou blanc est de cases claires : il ne peut pas du tout attaquer le cavalier. L’échec gagne un temps et …Rg7 amène le roi en défense. Les coups de cavalier qui ne bloquent pas laissent rouler le pion.",
-        "5": "Cxe6 ! n’est pas seulement une capture ; c’est une transformation. Après Rxe6, les pièces mineures disparaissent et le pion a de plus décide la finale de pions. Quand vous êtes mieux dans une finale de cavalier contre fou, calculez toujours l’échange vers une finale de pions.",
-        "6": "Le fou peut influencer les deux ailes depuis un seul réseau de diagonales. Le cavalier n’a pas cette portée : chaque voyage contre un passé laisse l’autre sans surveillance. Le coin aggrave le problème noir, mais la géographie des pions décide.",
-        "7": "Un cavalier bloqueur contrôle encore des cases dans toutes les directions et peut repartir en sautant avec tempo. Un fou bloqueur devient souvent une statue. La couleur compte aussi : sur une case que le fou adverse ne contrôle pas, il ne peut même pas contester le cavalier."
-      },
-      "options": {
-        "6": [
-          "Les lignes ouvertes et les passés sur les deux ailes",
-          "Le cavalier part du coin et vaut moins",
-          "Le fou blanc est de cases claires, la meilleure couleur"
-        ],
-        "7": [
-          "Il bloque sans perdre ses sauts des deux côtés",
-          "Le roi adverse ne peut jamais le capturer",
-          "Il attaque les deux cases de promotion de tout passé"
-        ]
+        "1": "a6 exploite les courtes jambes du cavalier. Il revient trop tard ; a7 exige une défense parfaite."
       }
     },
     "endgame-theory-opposite-bishops": {
       "title": "Fous de couleurs opposées : la forteresse",
       "intro": "Quand les fous vivent sur des couleurs opposées, l’échiquier se coupe en deux : un fou ne touche jamais les cases de l’autre. C’est la meilleure arme de nulle aux échecs — à condition que le défenseur bâtisse à temps une forteresse sur sa couleur forte.",
       "steps": [
-        "Deux pions passés liés contre un fou nu — et pourtant les Noirs tiennent pour toujours. Leur roi prend a8, la case claire que leur fou ne pourra jamais couvrir, et leur fou noir garde b8, la case que les pions doivent franchir. Entre eux deux, toute route vers la dame est fermée.",
-        "La chaîne qui gagne la nulle. Le fou s’est planté en a7, juste devant son propre roi en b8 : le fou protège le roi, le roi protège le fou. Le pion blanc en b7 est bloqué, et aucune pièce blanche ne peut attaquer l’une ou l’autre case. Cette chaîne est toute la défense.",
-        "Vous jouez les Noirs. Les pions sont encore sur la cinquième rangée. Commencez la course vers la zone de nulle.",
-        "Le roi blanc est arrivé en c6 et guette les routes des deux pions. Plantez le fou sur la seule case qui compte.",
-        "Le pion a atteint b6. Construisez la chaîne invincible.",
-        "Pourquoi les Blancs ne peuvent-ils jamais briser cette forteresse, même avec deux pions passés ?",
-        "Votre roi est en d7, à un pas de la zone de nulle. Quel est le verdict ?",
-        "Tenez la forteresse contre le moteur. Dans l’ordre : bloquez b8 avec le fou, allez en a7 quand le pion arrive en b6, complétez la chaîne après b7+ …Rb8, et ne laissez jamais tomber les deux cases."
+        "Fous de couleurs opposées coupent l'échiquier. Roi et fou gardent les deux couleurs.",
+        "Courez le roi vers le coin vite.",
+        "Roi dans la zone du coin. Forteresse presque complète."
       ],
       "why": {
-        "2": "Le roi doit atteindre la zone du coin avant que les pions ne montent : …Fc8 ! file droit vers b8 et a8. Un coup plus tard, les pions seraient sur leur sixième rangée, et le roi arriverait pour trouver la chaîne déjà impossible. Attendre avec le fou tient aussi pour l’instant, mais le plan, c’est la marche du roi.",
-        "3": "…Fb8 ! bloque la case dont le pion b a besoin. Depuis b8, le fou peut encore aller en a7 et se chaîner avec le roi, donc les deux cases de promotion restent couvertes. Attendre sur la grande diagonale tient aussi pour le moment, mais le blocus doit être bâti avant que le pion n’arrive en b6.",
-        "4": "…Fa7 ! se place devant la future case du roi. Après b7+ …Rb8, la chaîne est complète : le fou protège le roi, le roi protège le fou, et le pion blanc est cloué en b7. …Fd6 ? se heurte au pion : b7 arrive avec tempo et le blocus s’écroule.",
-        "5": "Les pions font la dame en a8 (claire) et b8 (noire). Le roi noir tient la case claire, son fou la noire — et un fou ne change jamais de couleur. Toute route passe par l’une de ces deux cases, donc la forteresse tient, quoi que fassent les pions.",
-        "6": "Depuis d7, le roi arrive encore : …Fc8, …Rb8, …Ra8, et la chaîne est montée. Depuis e7, il serait déjà trop tard — les pions atteignent la sixième et le roi arrive quand les deux cases de promotion sont perdues. La zone est petite ; courez tôt."
-      },
-      "options": {
-        "5": [
-          "Roi et fou couvrent ensemble les deux couleurs de promotion",
-          "Les pions se bloquent l’un l’autre et ne peuvent jamais avancer",
-          "Le fou gagnerait un pion gratuitement à chaque avance"
-        ],
-        "6": [
-          "Nulle, mais seulement si le roi court au coin tout de suite",
-          "Perdue : un pas hors de la zone, c’est déjà trop",
-          "Nulle : le fou seul tient les deux pions pour toujours"
-        ]
+        "1": "Rc8 court vers la zone a8-b8 avant que les pions ne montent. Le roi tient la claire ; le fou la foncée."
       }
     },
     "endgame-theory-wrong-bishop": {
       "title": "Le fou de la mauvaise couleur",
       "intro": "Un pion de tour donne la dame sur une case de coin d’une seule couleur. Si votre fou ne peut jamais toucher cette couleur, le pion ne sera jamais dame tant que le roi défenseur reste dans le coin — quel que soit votre avantage matériel.",
       "steps": [
-        "Les Blancs ont roi, pion de tour et fou — et ne peuvent pas gagner. Le pion fait la dame en a8, une case claire. Le fou en f2 est de cases noires : il ne contrôlera jamais a8, quoi qu’il fasse. Toute la défense tient en une idée : garder le roi noir dans la zone du coin a8–b8–c8.",
-        "Le coin dans toute sa gloire. Le pion est arrivé en a7 et attaque b8, donc le roi se cache en a8. Regardez maintenant les coups du roi noir : b8 est couvert par le pion, b7 par le roi blanc, et a7 est le pion lui-même. Si les Noirs ont le trait, ce n’est pas un échec — c’est pat. Le meilleur ami du défenseur.",
-        "Vous jouez les Noirs. Le pion est en a5 et le roi blanc appuie déjà sa marche. Une seule case sauve la partie.",
-        "Vous jouez les Noirs. Le roi blanc est en b6 et le pion en a6. Choisissez la case du coin.",
-        "Trait aux Blancs, le pion en a7, le roi noir en a8. Pourquoi les Blancs ne peuvent-ils même pas essayer de gagner ?",
-        "Le même matériel, mais le roi noir commence en g7 au lieu de d7. Qu’est-ce qui change ?",
-        "Tenez la nulle contre le moteur. Dans l’ordre : courez avec le roi en c8 tout de suite, répondez à a6 par …Rb8, à a7+ par …Ra8, et ne quittez jamais la zone du coin."
+        "Le fou de mauvaise couleur ne garde jamais la case de promotion. Le coin tient la nulle.",
+        "Courez au coin : Rc8.",
+        "Roi au coin. Pion arrêté pour toujours."
       ],
       "why": {
-        "2": "…Fc8 ! est le seul coup. Le roi répond ensuite à a6 par …Rb8 et à a7+ par …Ra8 — la danse du coin, et les Blancs ne progressent pas. Toute autre case perd sur-le-champ : …Fd8 ou …Fe8 et le pion rentre à la maison pendant que le roi est encore en route.",
-        "3": "…Ra8 ! est la case. Après a7+ le roi est revenu à son point de départ et les Blancs n’avancent plus : tout coup de fou laisse les Noirs pat ou en balance. …Fc8 ? perd : après a7 le roi est chassé le long de la huitième rangée et la dame nouvelle le traque.",
-        "4": "Le roi noir en a8 n’a aucune case légale : b8 est frappé par le pion, b7 par le roi, et a7 est le pion lui-même. Les Blancs ne donnent pas échec, donc bouger toute pièce autre que le roi, c’est pat — la nulle. Seuls les coups de roi sont possibles, et ils ne changent rien.",
-        "5": "La zone de nulle est minuscule : a8, b8 et c8 — et d7 seulement tant que le pion est encore en a5. Depuis g7, le roi a besoin de quatre coups pour atteindre c8, et le pion de trois (a6, a7, a8=D). La couleur du fou ne change jamais, donc la distance est tout : le roi doit vivre près du coin bien avant l’arrivée du pion."
-      },
-      "options": {
-        "4": [
-          "Tout coup d’attente du roi donne pat aux Noirs aussitôt",
-          "Le fou serait capturé s’il s’approchait",
-          "Le pion est cloué et ne peut pas faire la dame"
-        ],
-        "5": [
-          "Les Blancs gagnent : le roi est trop loin du coin",
-          "Rien ne change : le roi atteint encore le coin à temps",
-          "Les Blancs gagnent, car le fou contrôle maintenant a8"
-        ]
+        "1": "Rc8 atteint la zone du coin à temps. Rb8 et Ra8 répondent à la marche du pion."
       }
     }
   }

@@ -1,207 +1,20 @@
 {
   "lessons": {
-    "sicilian-1": {
-      "title": "Sicilienne : combattre sans copier",
-      "intro": "La Sicilienne lance une lutte déséquilibrée dès le premier coup. Apprends ce que le pion c rapporte vraiment, ce que signifie la Sicilienne ouverte, et comment répondre aux anti-Siciliennes plus calmes des Blancs.",
-      "steps": [
-        "…c5 ne copie pas les Blancs. Il attaque d4 depuis l'aile et annonce une partie déséquilibrée : tu ne défends pas passivement, tu échanges la symétrie contre du contre-jeu.",
-        "Pourquoi un pion d'aile est-il une arme de combat si puissante ici ?",
-        "Les Blancs proposent l'échange central qui définit la Sicilienne ouverte. Accepte-le.",
-        "Regarde le centre après l'échange. Les Noirs gardent leurs pions d et e ; les Blancs n'ont plus que le pion e. Le prix à payer, c'est le temps : les Blancs développent plus vite et le cavalier en d4 est actif.",
-        "La récompense des Blancs, c'est l'activité des pièces. Le cavalier trône au centre et les Noirs ont du retard de développement. Ta réponse n'est pas la panique : …Nf6 attaque e4 et force les Blancs à perdre du temps à le défendre.",
-        "Qu'est-ce qui rend la colonne c semi-ouverte précieuse ?",
-        "2.c3, c'est l'Alapine : les Blancs veulent jouer d4 avec une reprise par le pion, évitant ta Sicilienne ouverte. Mais c3 ne développe aucune pièce et bloque la meilleure case du cavalier.",
-        "Pourquoi répondre à l'Alapine par un …d5 rapide ?",
-        "Choisis maintenant une saveur. …a6, c'est la Najdorf flexible, …g6, c'est le Dragon avec son fou de grande diagonale, et …Nc6, la voie Classique. Les premiers coups sont communs ; les plans ne le sont pas.",
-        "Reconstruis la Sicilienne ouverte depuis le premier coup, en t'arrêtant quand les Blancs ont développé le cavalier.",
-        "Développe avec tempo. Attaque le pion que les Blancs doivent maintenant défendre."
-      ],
-      "why": {
-        "1": "Le marché sicilien, c'est l'asymétrie. Ton pion c est moins central que le pion d des Blancs, donc quand ils s'échangent, tu conserves plus d'influence centrale et tu gagnes une colonne semi-ouverte.",
-        "2": "Voilà le marché : ton pion c disparaît, mais le pion d des Blancs aussi. Tu obtiens une colonne c semi-ouverte et tu gardes deux pions centraux contre un seul pour les Blancs.",
-        "5": "Ta tour et ta dame vivront plus tard en c8, c7 ou b6. Si les Blancs roquent long, cette même colonne devient un bélier pointé sur c3 et le roi derrière.",
-        "7": "Les anti-Siciliennes ne sont pas magiques. Si les Blancs passent du temps à arranger leurs pions au lieu de développer, tu dois utiliser ce tempo pour frapper le centre toi-même.",
-        "10": "…Nf6 ! développe une pièce et attaque e4. L'avance de développement des Blancs fond car le prochain coup sert à défendre, pas à attaquer."
-      },
-      "options": {
-        "1": [
-          "Il empêche totalement les Blancs de jouer d4, donc ils ne pourront jamais bâtir le centre classique à deux pions",
-          "S'il s'échange contre le pion d des Blancs, un pion d'aile a éliminé un pion central et ouvert la colonne c",
-          "Il gagne tout de suite de l’espace à l’aile dame, pour enchaîner …b5 et …b4 avant que les Blancs ne se développent"
-        ],
-        "5": [
-          "Elle donne à ta dame et à tes tours une route vers l'aile dame des Blancs et la case c3",
-          "Il permet au fou c8 de se développer librement, puisque le pion c ne bloque plus sa diagonale",
-          "Il permet aux Noirs d’échanger vite les tours sur la colonne c et de viser une finale simplifiée et sûre"
-        ],
-        "7": [
-          "Les Blancs ont dépensé un tempo pour c3, donc les Noirs peuvent lutter pour le centre avant que la paire de pions idéale n'apparaisse",
-          "Il mène à une structure symétrique où les Noirs peuvent simplement copier les coups blancs et égaliser sans risque",
-          "Il empêche les Blancs de jouer d4 un jour, si bien que c3 devient un coup définitivement perdu"
-        ]
-      },
-      "notes": {
-        "9": {
-          "1": "Attaque d4 latéralement au lieu de copier e4. Le contre-jeu commence immédiatement.",
-          "3": "d6 protège e5 et garde ta position compacte avant d'engager les pions centraux.",
-          "5": "Échange le pion de l'aile contre le pion central des Blancs. Ce marché, c'est la Sicilienne.",
-          "7": "Développe avec tempo : le cavalier attaque e4 et force les Blancs à le défendre."
-        }
-      },
-      "theirNotes": {
-        "9": {
-          "0": "Les blancs prennent le centre, libérant dame et fou — ton …c5 attaque le centre de biais au lieu de le copier.",
-          "2": "Les blancs développent, préparant d4 pour ouvrir le centre — ton …d6 garde e5 et garde tout compact.",
-          "4": "Les blancs ouvrent le centre avec l’avance de développement — cela coûte le pion central ; ton …cxd4 signe le marché sicilien.",
-          "6": "Les blancs reprennent, centralisant le cavalier — dominant mais chassable ; ton …Cf6 développe en attaquant le pion e4.",
-          "8": "Les blancs défendent e4 et développent — solides, sans ambition ; ton …a6 tient les pièces loin de b5 et prépare …b5."
-        }
-      }
-    },
-    "sicilian-2": {
-      "title": "Sicilienne : la poussée libératrice",
-      "intro": "Les milieux de partie siciliens sont une question de timing. Apprends ce que …a6 et …e5 font vraiment, pourquoi la colonne c devient une arme de course, et quand la poussée …d5 change tout.",
-      "steps": [
-        "Le petit …a6 de la Najdorf semble lent. Il contrôle b5, prépare …b5 et tient cavaliers et fous éloignés du pion d6 arriéré. Petit pion, énorme travail.",
-        "Quel est le vrai but de …a6 ?",
-        "…e5 chasse le cavalier fort, mais laisse derrière la case d5. Les joueurs de Sicilienne acceptent ce trou quand des pièces actives et une poussée …d5 ultérieure peuvent effacer les dégâts.",
-        "Les Blancs ont roqué long dans le Dragon. C'est une course, pas un siège : ta dame et tes tours se ruent sur la colonne c pendant que les Blancs lancent leurs pions sur ton roi. Le contre-jeu, c'est la survie.",
-        "Pourquoi la défense passive est-elle généralement perdante avec roques opposés ?",
-        "Tes pièces sont développées et le pion arriéré est prêt à disparaître. Trouve l'évasion.",
-        "Le cavalier et le pion b des Blancs sont tous deux en prise. Utilise la dame pour attaquer les deux.",
-        "Si les Blancs refusent d4 avec la Sicilienne fermée, ne joue pas mécaniquement. Il n'y a pas encore de colonne c ouverte. Étends-toi avec …a6 et …b5, ou prépare une frappe centrale …d5.",
-        "Rejoue toute la route Najdorf jusqu'à ce que la percée …d5 soit prête. Arrête-toi et regarde la position clé.",
-        "Le cavalier domine le centre. Chasse-le avant qu'il ne s'installe pour toujours."
-      ],
-      "why": {
-        "1": "…a6 est à la fois bouclier et lance. Les pièces blanches ne peuvent pas utiliser b5 facilement, tandis que …b5 peut gagner de l'espace et chasser le cavalier qui défend le centre blanc.",
-        "4": "Tu ne peux pas construire un mur éternel contre une charge de pions. Tu as besoin de tes propres menaces sur la colonne c et au centre pour que les Blancs doivent aussi passer des coups à défendre.",
-        "5": "…d5! efface le pion arriéré, ouvre tes fous et conteste e4 avant que les Blancs puissent verrouiller d5. Le timing est primordial : trop tôt, le même coup perd simplement un pion.",
-        "6": "…Qb6! attaque d4 et b2. Ce n'est pas un simple petit truc : cela force les Blancs à résoudre deux problèmes et coûte souvent le coup Nb3 ou un autre tempo.",
-        "9": "…e5 ! chasse le cavalier et donne de l'espace à tes pièces. Le trou en d5 est réel, mais le jeu actif et la future percée …d5 sont la compensation."
-      },
-      "options": {
-        "1": [
-          "Il contrôle b5 et prépare l'expansion à l'aile dame",
-          "Il prépare …a5–a4 pour gagner de l’espace et étouffer l’aile dame blanche",
-          "Il est purement défensif : il couvre b5 sans aucune suite offensive prévue"
-        ],
-        "4": [
-          "Les attaques sont des courses de pions ; le camp qui ne fait que défendre arrive trop tard",
-          "Le roi noir est plus sûr, donc les manœuvres lentes ne donnent aux Blancs aucune vraie chance d’attaque",
-          "Échanger tôt les pièces arrête l’attaque, donc les Noirs devraient simplement tout échanger"
-        ]
-      },
-      "notes": {
-        "8": {
-          "1": "Attaque d4 latéralement au lieu de copier e4. Le contre-jeu commence immédiatement.",
-          "3": "d6 protège e5 et garde ta position compacte avant d'engager les pions centraux.",
-          "5": "Échange le pion de l'aile contre le pion central des Blancs. Ce marché, c'est la Sicilienne.",
-          "7": "Développe avec tempo : le cavalier attaque e4 et force les Blancs à le défendre.",
-          "9": "a6 écarte les pièces de b5 et prépare …b5. C'est le coup de la Najdorf.",
-          "11": "Chasse le cavalier de d4 maintenant. Tu acceptes le trou en d5 parce que tes pièces deviennent actives.",
-          "13": "Développe le fou et prépare le roque ; le roi doit quitter le centre.",
-          "15": "Roque avant d'ouvrir les tactiques. Ta tour est prête pour la colonne c ou e.",
-          "17": "Développe le dernier fou et relie les tours ; chaque pièce doit participer avant la percée.",
-          "19": "Échange quand cela ouvre tes pièces ; les cases centrales comptent plus que la symétrie.",
-          "21": "Ajoute de la pression sur d4 et e5. Maintenant …d5 est une vraie menace, pas un espoir."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Les blancs prennent le centre, libérant dame et fou — ton …c5 attaque le centre de biais au lieu de le copier.",
-          "2": "Les blancs développent, préparant d4 pour ouvrir le centre — ton …d6 garde e5 et garde tout compact.",
-          "4": "Les blancs ouvrent le centre avec l’avance de développement — cela coûte le pion central ; ton …cxd4 signe le marché sicilien.",
-          "6": "Les blancs reprennent, centralisant le cavalier — dominant mais chassable ; ton …Cf6 développe en attaquant le pion e4.",
-          "8": "Les blancs défendent e4 et développent — solides, sans ambition ; ton …a6 tient les pièces loin de b5 et prépare …b5.",
-          "10": "Les blancs développent modestement, préparant le roque — pas d’agression ; ton …e5 chasse le cavalier avant qu’il ne s’installe pour toujours.",
-          "12": "Les blancs reculent le cavalier, concédant l’influence centrale — temps perdu ; ton …Fe7 développe et prépare le roque.",
-          "14": "Les blancs roquent vers un milieu équilibré — rien d’immédiat ; ton …O-O roque avant que la tactique ne commence.",
-          "16": "Les blancs s’écartent de la grande diagonale, préparant f4 — lent préparatif ; ton …Fe6 développe la dernière pièce et connecte tes tours.",
-          "18": "Les blancs lancent la tempête de pions — mais cela déchire le centre que tu contrôles ; ton …exf4 échange et ouvre tes pièces.",
-          "20": "Les blancs reprennent, fou actif — mais le centre appartient désormais à tes pièces ; ton …Cc6 presse d4 et e5, menaçant …d5.",
-          "22": "Les blancs connectent les tours et visent ton roi — trop lent ; ta rupture …d5 répétée est prête à contre-attaquer."
-        }
-      }
-    },
-    "sicilian-3": {
-      "title": "Pièges siciliens et contrecoups",
-      "intro": "La Sicilienne punit la gourmandise à toute vitesse. Ces tactiques viennent directement de ses structures : cavaliers en prise, pion e4, colonne c et roi blanc derrière c3.",
-      "steps": [
-        "La plupart des pièges siciliens punissent la gourmandise. Les Blancs avalent un pion, une dame ou une pièce avant de finir leur développement, et tes lignes ouvertes prennent soudain de l'importance. Cherche les cavaliers en prise et le roi derrière c3.",
-        "Les Blancs attaquent ta dame mais oublient le clouage. Prends d'abord le cavalier en prise.",
-        "Les Blancs viennent d'avaler le pion e5 avec le cavalier. Montre pourquoi la gourmandise perd.",
-        "Le gambit d'aile tire ton pion sur le côté. Réponds au jeu d'aile par le centre.",
-        "Le roi blanc se cache derrière le cavalier c3. Déchire le mur avec le sacrifice d'échange du Dragon.",
-        "Les Blancs peuvent prendre ton cavalier en d7. Prends d'abord le fou, puis chasse la dame gourmande.",
-        "Qu'ont ces pièges siciliens en commun ?",
-        "Reconstruis la ligne Alapin jusqu'à ce que les Blancs attaquent ta dame. C'est là que commence le piège de la pièce en l'air.",
-        "Le fou blanc en c4 est exposé. Étends-toi avec tempo avant le roque."
-      ],
-      "why": {
-        "1": "Bxf3! élimine le cavalier. Si les Blancs prennent goulûment ta dame, Bxd1 prend la leur d'abord ; les Noirs sortent avec une pièce mineure de plus. Les dames en l'air exigent de l'attention aux pièces en prise.",
-        "2": "Le fou en fianchetto surveillait déjà e5. Le cavalier blanc a capturé un pion mais n'avait aucun défenseur, donc les Noirs gagnent simplement une pièce.",
-        "3": "…d5! est la punition. Les Blancs passent des coups sur le bord de l'échiquier, donc tu ouvres le centre avant que les pions de l'aile dame ne deviennent une vraie attaque.",
-        "4": "Rxc3! donne une tour contre un cavalier, mais après bxc3 le roi blanc fait face à ta dame et tes tours sur des pions brisés. Dans le Dragon, c'est un plan, pas un sacrifice au hasard.",
-        "5": "Bxf6! est un piège à dame. Si Qxd7, Rfd8 cloue la dame sur la colonne d ; les cases de fuite sont couvertes par les pièces noires, et les Blancs doivent payer très cher pour la sauver.",
-        "6": "Le déséquilibre de la Sicilienne est du carburant. Quand les Blancs passent du temps à avaler du matériel, tes colonnes semi-ouvertes, tes fous actifs et tes poussées centrales deviennent des armes tactiques.",
-        "8": "…b5 ! gagne de l'espace et frappe le fou avant que les Blancs ne terminent leur dispositif d'attaque. Dans la Sicilienne, l'expansion à l'aile dame est souvent un coup tactique."
-      },
-      "options": {
-        "6": [
-          "Les Blancs avalent du matériel ou de l'espace avant de développer, et les Noirs répondent par les lignes ouvertes",
-          "Le roi blanc reste coincé au centre, donc l’attaque noire vise toujours un roi non roqué",
-          "Les Noirs enferment une pièce à l’aile dame après que les Blancs ont ignoré l’avance …b5–b4"
-        ]
-      },
-      "notes": {
-        "7": {
-          "1": "Attaque d4 latéralement au lieu de copier e4. Le contre-jeu commence immédiatement.",
-          "3": "Frappe le centre avant que c3 et d4 ne deviennent la paire de pions idéale des Blancs.",
-          "5": "Reprends au centre. Ta dame est exposée, mais les Blancs doivent d'abord se développer autour d'elle.",
-          "7": "Élimine le pion central des Blancs avant qu'il ne leur donne un étau spatial.",
-          "9": "Développe vers d4 et e5 ; c'est la pression, pas la passivité, qui répond à l'Alapin.",
-          "11": "Cloue le cavalier qui défend d4. Chaque pièce rejoint la lutte centrale."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Les blancs prennent le centre, libérant dame et fou — ton …c5 attaque le centre de biais au lieu de le copier.",
-          "2": "Les blancs préparent d4 pour le centre de pions idéal — cela coûte un temps et bloque le cavalier ; ton …d5 frappe avant qu’il n’existe.",
-          "4": "Les blancs échangent, attirant ta dame tôt — mais rien n’est développé pour l’attaquer ; ton …Dxd5 reprend au centre.",
-          "6": "Les blancs bâtissent enfin le centre — mais en retard de développement ; ton …cxd4 le supprime avant que l’étau n’apparaisse.",
-          "8": "Les blancs reprennent, gardant un pion central — mais d4 devient une cible ; ton …Cc6 développe en l’attaquant.",
-          "10": "Les blancs développent, forcées de défendre d4 — nécessité passive ; ton …Fg4 cloue le défenseur.",
-          "12": "Les blancs attaquent ta dame avec tempo, en développant — mais les cavaliers se gênent ; ton échange …Fxf3 déclenche le piège."
-        }
-      }
-    },
     "sicilian-setup": {
       "title": "Construis la Sicilienne dès le premier coup",
       "intro": "La Sicilienne n'est pas une seule variante à mémoriser. Tu vas jouer un répertoire cohérent à base de …d6, dans l'esprit Najdorf, construit à la main : d'abord guidé, puis de mémoire, puis contre toutes les anti-Siciliennes courantes.",
       "steps": [
-        "Voici ta maison de la Sicilienne ouverte : centre compact, cavalier en f6, fou en e7, roi en sécurité, et la colonne c semi-ouverte qui attend. Construis-la toi-même d'abord.",
-        "Joue la formation de la Sicilienne ouverte — suis les flèches et lis pourquoi les coups des Noirs fonctionnent.",
+        "Voici ta maison de la Sicilienne ouverte, centre compact, cavalier en f6, fou en e7.",
+        "Joue la formation de la Sicilienne ouverte.",
         "Maintenant la même Sicilienne ouverte, de mémoire.",
-        "Pourquoi ce répertoire choisit-il 2…d6 avant …a6 ou …g6 ?",
-        "Les Blancs choisissent l'Alapin. Suis les flèches : frappe le centre avant que c3–d4 n'apparaisse.",
+        "Les Blancs choisissent l'Alapin.",
         "La réponse à l'Alapin, de mémoire.",
-        "Les Blancs ferment la Sicilienne avec 2.Nc3. De mémoire : développe, fianchetto, reste compact.",
-        "Les Blancs jouent le Grand Prix avec f4. De mémoire : construis le mur des cases noires.",
-        "Les Blancs gambitent un pion avec le Smith-Morra. De mémoire : accepte prudemment, puis construis le mur.",
-        "Les Blancs font échec avec la Moscou. De mémoire : échange le fou, développe, reste solide.",
-        "Tu as répondu à six essais des Blancs. Le cœur ne change jamais : centre compact, développement rapide, pression sur d4, et aucune chasse aux pions gourmande avant que ton roi soit en sécurité."
+        "Les Blancs ferment la Sicilienne avec 2.Nc3.",
+        "Les Blancs jouent le Grand Prix avec f4.",
+        "Les Blancs gambitent un pion avec le Smith-Morra.",
+        "Les Blancs font échec avec la Moscou.",
+        "Tu as répondu à six essais des Blancs."
       ],
-      "why": {
-        "3": "…d6 est la colonne vertébrale flexible. Les Blancs doivent d'abord dévoiler un plan ; ensuite tu peux choisir la structure Najdorf ici sans révéler d'information supplémentaire."
-      },
-      "options": {
-        "3": [
-          "Il garde le centre compact, protège e5 et laisse toutes les variantes disponibles pour un coup de plus",
-          "Il prépare un …e5 rapide pour gagner de l’espace tout de suite, en acceptant une case d5 faible avant que les Blancs ne s’engagent",
-          "Il libère le fou c8 pour un clouage rapide par …Fg4, raison principale de retarder …a6 et …g6"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Attaque d4 latéralement au lieu de copier e4. Le contre-jeu commence immédiatement.",
@@ -223,6 +36,16 @@
           "13": "Développe le fou et prépare le roque ; le roi doit quitter le centre.",
           "15": "Roque avant d'ouvrir les tactiques. Ta tour est prête pour la colonne c ou e."
         },
+        "3": {
+          "1": "Attaque d4 latéralement au lieu de copier e4. Le contre-jeu commence immédiatement.",
+          "3": "Frappe le centre avant que c3 et d4 ne deviennent la paire de pions idéale des Blancs.",
+          "5": "Reprends au centre. Ta dame est exposée, mais les Blancs doivent d'abord se développer autour d'elle.",
+          "7": "Élimine le pion central des Blancs avant qu'il ne leur donne un étau spatial.",
+          "9": "Développe vers d4 et e5 ; c'est la pression, pas la passivité, qui répond à l'Alapin.",
+          "11": "Cloue le cavalier qui défend d4. Chaque pièce rejoint la lutte centrale.",
+          "13": "Ouvre le fou et consolide le centre ; ta structure compacte est saine.",
+          "15": "Termine le développement et ajoute un attaquant de plus sur les cases centrales."
+        },
         "4": {
           "1": "Attaque d4 latéralement au lieu de copier e4. Le contre-jeu commence immédiatement.",
           "3": "Frappe le centre avant que c3 et d4 ne deviennent la paire de pions idéale des Blancs.",
@@ -235,29 +58,19 @@
         },
         "5": {
           "1": "Attaque d4 latéralement au lieu de copier e4. Le contre-jeu commence immédiatement.",
-          "3": "Frappe le centre avant que c3 et d4 ne deviennent la paire de pions idéale des Blancs.",
-          "5": "Reprends au centre. Ta dame est exposée, mais les Blancs doivent d'abord se développer autour d'elle.",
-          "7": "Élimine le pion central des Blancs avant qu'il ne leur donne un étau spatial.",
-          "9": "Développe vers d4 et e5 ; c'est la pression, pas la passivité, qui répond à l'Alapin.",
-          "11": "Cloue le cavalier qui défend d4. Chaque pièce rejoint la lutte centrale.",
-          "13": "Ouvre le fou et consolide le centre ; ta structure compacte est saine.",
-          "15": "Termine le développement et ajoute un attaquant de plus sur les cases centrales."
-        },
-        "6": {
-          "1": "Attaque d4 latéralement au lieu de copier e4. Le contre-jeu commence immédiatement.",
           "3": "Développe naturellement. Sans colonne c ouverte pour l'instant, la pression des pièces passe d'abord.",
           "5": "Fianchetto : le fou pressurera le centre le long de la grande diagonale.",
           "7": "Termine la formation sur cases noires avant de choisir une percée de pion.",
           "9": "Garde le centre compact et prépare …e6, …Nge7 ou l'expansion à l'aile dame."
         },
-        "7": {
+        "6": {
           "1": "Attaque d4 latéralement au lieu de copier e4. Le contre-jeu commence immédiatement.",
           "3": "Développe naturellement et couvre d4 ; ne panique pas parce que f4 semble agressif.",
           "5": "Fianchetto avant que l'attaque ne commence. Le fou devient ton pilier défensif.",
           "7": "Termine le mur des cases noires. Le clouage du fou adverse ne peut pas encore nuire à ton roi.",
           "9": "Garde e5 protégé et le centre compact avant de choisir le contre-jeu."
         },
-        "8": {
+        "7": {
           "1": "Attaque d4 latéralement au lieu de copier e4. Le contre-jeu commence immédiatement.",
           "3": "Échange le pion de l'aile contre le pion central des Blancs. Ce marché, c'est la Sicilienne.",
           "5": "Prends le pion, mais souviens-toi du prix : tes prochains coups doivent être une défense disciplinée.",
@@ -267,7 +80,7 @@
           "13": "Attaque e4 et rapproche ton roi du roque d'un pas.",
           "15": "Prépare le roque. Une fois ton roi en sécurité, le pion de plus peut compter."
         },
-        "9": {
+        "8": {
           "1": "Attaque d4 latéralement au lieu de copier e4. Le contre-jeu commence immédiatement.",
           "3": "d6 protège e5 et garde ta position compacte avant d'engager les pions centraux.",
           "5": "Bloque l'échec et invite à l'échange des fous ; le développement compte plus que garder les deux fous.",
@@ -298,9 +111,19 @@
           "12": "Les blancs reculent le cavalier, concédant l’influence centrale — temps perdu ; ton …Fe7 développe et prépare le roque.",
           "14": "Les blancs roquent vers un milieu équilibré — rien d’immédiat ; ton …O-O roque avant que la tactique ne commence."
         },
+        "3": {
+          "0": "Les blancs prennent le centre, libérant dame et fou — ton …c5 attaque le centre de biais au lieu de le copier.",
+          "2": "Les blancs préparent d4 pour le centre de pions idéal, cela coûte un temps et bloque le cavalier.",
+          "4": "Les blancs échangent, attirant ta dame tôt — mais rien n’est développé pour l’attaquer ; ton …Dxd5 reprend au centre.",
+          "6": "Les blancs bâtissent enfin le centre — mais en retard de développement ; ton …cxd4 le supprime avant que l’étau n’apparaisse.",
+          "8": "Les blancs reprennent, gardant un pion central — mais d4 devient une cible ; ton …Cc6 développe en l’attaquant.",
+          "10": "Les blancs développent, forcées de défendre d4 — nécessité passive ; ton …Fg4 cloue le défenseur.",
+          "12": "Les blancs développent calmement, soignant toujours d4 — lentes ; ton …e6 ouvre le fou et solidifie ton centre compact.",
+          "14": "Les blancs roquent, développement presque égal — aucune attaque n’existe ; ton …Cf6 finit le développement avec pression centrale."
+        },
         "4": {
           "0": "Les blancs prennent le centre, libérant dame et fou — ton …c5 attaque le centre de biais au lieu de le copier.",
-          "2": "Les blancs préparent d4 pour le centre de pions idéal — cela coûte un temps et bloque le cavalier ; ton …d5 frappe avant qu’il n’existe.",
+          "2": "Les blancs préparent d4 pour le centre de pions idéal, cela coûte un temps et bloque le cavalier.",
           "4": "Les blancs échangent, attirant ta dame tôt — mais rien n’est développé pour l’attaquer ; ton …Dxd5 reprend au centre.",
           "6": "Les blancs bâtissent enfin le centre — mais en retard de développement ; ton …cxd4 le supprime avant que l’étau n’apparaisse.",
           "8": "Les blancs reprennent, gardant un pion central — mais d4 devient une cible ; ton …Cc6 développe en l’attaquant.",
@@ -310,47 +133,89 @@
         },
         "5": {
           "0": "Les blancs prennent le centre, libérant dame et fou — ton …c5 attaque le centre de biais au lieu de le copier.",
-          "2": "Les blancs préparent d4 pour le centre de pions idéal — cela coûte un temps et bloque le cavalier ; ton …d5 frappe avant qu’il n’existe.",
-          "4": "Les blancs échangent, attirant ta dame tôt — mais rien n’est développé pour l’attaquer ; ton …Dxd5 reprend au centre.",
-          "6": "Les blancs bâtissent enfin le centre — mais en retard de développement ; ton …cxd4 le supprime avant que l’étau n’apparaisse.",
-          "8": "Les blancs reprennent, gardant un pion central — mais d4 devient une cible ; ton …Cc6 développe en l’attaquant.",
-          "10": "Les blancs développent, forcées de défendre d4 — nécessité passive ; ton …Fg4 cloue le défenseur.",
-          "12": "Les blancs développent calmement, soignant toujours d4 — lentes ; ton …e6 ouvre le fou et solidifie ton centre compact.",
-          "14": "Les blancs roquent, développement presque égal — aucune attaque n’existe ; ton …Cf6 finit le développement avec pression centrale."
-        },
-        "6": {
-          "0": "Les blancs prennent le centre, libérant dame et fou — ton …c5 attaque le centre de biais au lieu de le copier.",
           "2": "Les blancs refusent le combat ouvert, gardant le centre fermé — ils concèdent l’initiative ; ton …Cc6 développe naturellement, tranquille.",
           "4": "Les blancs préparent un fianchetto lent — zéro pression centrale ; ton …g6 l’imite, pressant le centre à long terme.",
           "6": "Les blancs achèvent le fianchetto, visant la grande diagonale — toujours rien au centre ; ton …Fg7 achève la structure de cases noires.",
           "8": "Les blancs se solidifient derrière une maison de pions — passives ; ton …d6 garde le centre compact avant de choisir une rupture."
         },
-        "7": {
+        "6": {
           "0": "Les blancs prennent le centre, libérant dame et fou — ton …c5 attaque le centre de biais au lieu de le copier.",
-          "2": "Les blancs annoncent une tempête de pions au roi — mais affaiblissent leur roi et ignorent le centre ; ton …Cc6 développe calmement, couvrant d4.",
+          "2": "Les blancs annoncent une tempête de pions au roi, mais affaiblissent leur roi et ignorent le centre.",
           "4": "Les blancs développent, préparant l’attaque — rien d’immédiat ; ton …g6 bâtit le mur du fianchetto avant la tempête.",
-          "6": "Les blancs clouent le cavalier, prévoyant de ruiner ta structure — le clouage ne peut pas encore nuire ; ton …Fg7 achève le mur de cases noires.",
+          "6": "Les blancs clouent le cavalier, prévoyant de ruiner ta structure, le clouage ne peut pas encore nuire.",
           "8": "Les blancs roquent avant de lancer la tempête de pions — toujours lent ; ton …d6 garde e5 protégée et le centre compact."
         },
-        "8": {
+        "7": {
           "0": "Les blancs prennent le centre, libérant dame et fou — ton …c5 attaque le centre de biais au lieu de le copier.",
           "2": "Les blancs offrent un pion pour un développement rapide — le pari Morra ; ton …cxd4 accepte, sachant que la défense exige de la discipline.",
-          "4": "Les blancs offrent un second pion pour une énorme avance de développement — pur jeu de hasard ; ton …dxc3 le prend et accepte le devoir défensif.",
+          "4": "Les blancs offrent un second pion pour une énorme avance de développement, pur jeu de hasard.",
           "6": "Les blancs reprennent, cavaliers en vol — la compensation est réelle ; ton …Cc6 développe et couvre la case e5.",
           "8": "Les blancs développent les deux cavaliers, l’avance grandit — dangereux si tu dors ; ton …d6 bâtit le petit mur central.",
           "10": "Les blancs pointent le fou vers f7, la menace classique du gambit — ton …e6 achève le mur et bloque la diagonale.",
           "12": "Les blancs roquent, pleinement mobilisées — des menaces partout ; ton …Cf6 attaque e4 et rapproche le roi du roque.",
-          "14": "Les blancs massent les pièces pour la pression centrale — mais l’attaque s’essouffle ; ton …Fe7 prépare le roque vers la sécurité."
+          "14": "Les blancs massent les pièces pour la pression centrale, mais l’attaque s’essouffle, ton …Fe7 prépare le roque vers la sécurité."
         },
-        "9": {
+        "8": {
           "0": "Les blancs prennent le centre, libérant dame et fou — ton …c5 attaque le centre de biais au lieu de le copier.",
           "2": "Les blancs développent, préparant d4 pour ouvrir le centre — ton …d6 garde e5 et garde tout compact.",
-          "4": "Les blancs font échec, forçant une réponse — mais proposent un échange de fous au lieu d’un combat ; ton …Fd7 bloque et invite l’échange.",
+          "4": "Les blancs font échec, forçant une réponse, mais proposent un échange de fous au lieu d’un combat.",
           "6": "Les blancs échangent, abandonnant la paire de fous pour la vitesse — ton …Dxd7 reprend activement, débloquant tes pièces.",
           "8": "Les blancs roquent vite, en avance de développement — mais sans cibles ; ton …Cc6 développe vers le centre.",
           "10": "Les blancs surprotègent e4, préparant le jeu central — lentes ; ton …Cf6 attaque e4 et finit le développement côté roi.",
           "12": "Les blancs préparent d4 avec l’appui du pion — un temps dépensé calmement ; ton …e6 garde le compact, soutenant un …d5 futur."
         }
+      }
+    },
+    "sicilian-1": {
+      "title": "Sicilienne : combattre sans copier",
+      "intro": "La Sicilienne lance une lutte déséquilibrée dès le premier coup. Apprends ce que le pion c rapporte vraiment, ce que signifie la Sicilienne ouverte, et comment répondre aux anti-Siciliennes plus calmes des Blancs.",
+      "steps": [
+        "…c5 ne copie pas les Blancs.",
+        "Les Blancs proposent l'échange central qui définit la Sicilienne ouverte.",
+        "Développe avec tempo. Attaque le pion que les Blancs doivent maintenant défendre.",
+        "…Nf6 ! développe une pièce et attaque e4."
+      ],
+      "why": {
+        "1": "Voilà le marché : ton pion c disparaît, mais le pion d des Blancs aussi. Tu obtiens une colonne c semi-ouverte et tu gardes deux pions centraux contre un seul pour les Blancs.",
+        "2": "…Nf6 ! développe une pièce et attaque e4. L'avance de développement des Blancs fond car le prochain coup sert à défendre, pas à attaquer."
+      }
+    },
+    "sicilian-2": {
+      "title": "Sicilienne : la poussée libératrice",
+      "intro": "Les milieux de partie siciliens sont une question de timing. Apprends ce que …a6 et …e5 font vraiment, pourquoi la colonne c devient une arme de course, et quand la poussée …d5 change tout.",
+      "steps": [
+        "Le petit …a6 de la Najdorf semble lent.",
+        "Trouve l'évasion.",
+        "Utilise la dame pour attaquer les deux.",
+        "Chasse-le avant qu'il ne s'installe pour toujours.",
+        "…e5 ! chasse le cavalier et donne de l'espace à tes pièces."
+      ],
+      "why": {
+        "1": "…d5! efface le pion arriéré, ouvre tes fous et conteste e4 avant que les Blancs puissent verrouiller d5. Le timing est primordial : trop tôt, le même coup perd simplement un pion.",
+        "2": "…Qb6! attaque d4 et b2. Ce n'est pas un simple petit truc : cela force les Blancs à résoudre deux problèmes et coûte souvent le coup Nb3 ou un autre tempo.",
+        "3": "…e5 ! chasse le cavalier et donne de l'espace à tes pièces. Le trou en d5 est réel, mais le jeu actif et la future percée …d5 sont la compensation."
+      }
+    },
+    "sicilian-3": {
+      "title": "Pièges siciliens et contrecoups",
+      "intro": "La Sicilienne punit la gourmandise à toute vitesse. Ces tactiques viennent directement de ses structures : cavaliers en prise, pion e4, colonne c et roi blanc derrière c3.",
+      "steps": [
+        "La plupart des pièges siciliens punissent la gourmandise.",
+        "Prends d'abord le cavalier en prise.",
+        "Montre pourquoi la gourmandise perd.",
+        "Réponds au jeu d'aile par le centre.",
+        "Déchire le mur avec le sacrifice d'échange du Dragon.",
+        "Prends d'abord le fou, puis chasse la dame gourmande.",
+        "Étends-toi avec tempo avant le roque.",
+        "…b5 ! gagne de l'espace et frappe le fou avant que les Blancs ne terminent."
+      ],
+      "why": {
+        "1": "Bxf3! élimine le cavalier. Si les Blancs prennent goulûment ta dame, Bxd1 prend la leur d'abord ; les Noirs sortent avec une pièce mineure de plus. Les dames en l'air exigent de l'attention aux pièces en prise.",
+        "2": "Le fou en fianchetto surveillait déjà e5. Le cavalier blanc a capturé un pion mais n'avait aucun défenseur, donc les Noirs gagnent simplement une pièce.",
+        "3": "…d5! est la punition. Les Blancs passent des coups sur le bord de l'échiquier, donc tu ouvres le centre avant que les pions de l'aile dame ne deviennent une vraie attaque.",
+        "4": "Rxc3! donne une tour contre un cavalier, mais après bxc3 le roi blanc fait face à ta dame et tes tours sur des pions brisés. Dans le Dragon, c'est un plan, pas un sacrifice au hasard.",
+        "5": "Bxf6! est un piège à dame. Si Qxd7, Rfd8 cloue la dame sur la colonne d ; les cases de fuite sont couvertes par les pièces noires, et les Blancs doivent payer très cher pour la sauver.",
+        "6": "…b5 ! gagne de l'espace et frappe le fou avant que les Blancs ne terminent leur dispositif d'attaque. Dans la Sicilienne, l'expansion à l'aile dame est souvent un coup tactique."
       }
     }
   },

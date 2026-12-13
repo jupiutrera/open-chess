@@ -1,204 +1,19 @@
 {
   "lessons": {
-    "caro-kann-1": {
-      "title": "Caro-Kann: l’idea di c6",
-      "intro": "La Caro-Kann costruisce un pedone centrale con una guardia del corpo. Impara perché …c6 viene prima, perché l’alfiere chiaro esce prima di …e6 e come rispondere alle tre scelte del Bianco.",
-      "steps": [
-        "…c6 non è passivo. È una guardia del corpo per …d5: il tuo pedone entra in centro già protetto, attacca e4 e costringe il Bianco a decidere — spingere, catturare o difendere.",
-        "Se il Bianco cattura, riprendi con il pedone c e mantieni un pedone al centro. A differenza della Francese, il tuo alfiere di c8 resta fuori dalla gabbia: questa libertà è il grande premio della Caro.",
-        "Perché il Nero prepara …d5 con …c6 invece di sviluppare prima un pezzo?",
-        "Quando il Bianco difende e4 con un cavallo, catturalo. Non restare passivamente aggrappato a d5; cambia i centri e poi sfida il cavallo bianco con …Cf6 oppure sviluppa attivamente con …Af5.",
-        "La struttura ideale del cambio: cavalli fuori, alfiere chiaro sviluppato prima di …e6, poi …Ae7 e arrocco. Il Nero è solido, armonioso e senza pezzi passivi da riparare più tardi.",
-        "Perché l’alfiere di case chiare dovrebbe di solito uscire prima che tu giochi …e6?",
-        "La variante di Avanzata sembra spaventosa perché …Cf6 è impossibile. Non ritirarti in passività: colpisci subito la catena con …c5 prima che il Bianco la consolidi con c3.",
-        "Il Bianco ha appena spinto e5. Contrattacca subito la base della catena di pedoni.",
-        "Ricostruisci il modello dello Scambio dalla prima mossa, senza frecce.",
-        "Il Bianco ha appena sviluppato Af4. Usa l’ordine della Caro prima che la porta si chiuda."
-      ],
-      "why": {
-        "2": "La struttura pedonale è l’apertura. …c6 sostiene d5 in anticipo, così un cambio non trascina la donna o un pezzo in centro. Anche il prezzo è reale: c6 occupa la casa preferita del cavallo di b8.",
-        "5": "L’ordine delle mosse è tutto il trucco. Prima …Af5 o …Ag4, poi …e6: l’alfiere vive fuori dalla catena mentre la struttura resta solida. Inverti l’ordine e avrai creato gratis un alfiere cattivo in stile Francese.",
-        "7": "…c5! usa il pedone c una seconda volta, ma con uno scopo: attacca d4 prima che il Bianco sia pronto. Se il Bianco cambia, tutto il centro diventa instabile; altrimenti la tua pressione continua a crescere.",
-        "9": "…Af5! è tutto il senso della Caro: l’alfiere diventa attivo prima di …e6. Aspetta una mossa e la porta può chiudersi per tutta l’apertura."
-      },
-      "options": {
-        "2": [
-          "Per rispondere a exd5 con cxd5 e mantenere un pedone centrale protetto",
-          "Per aprire la diagonale d8–a5 e dare presto scacco di donna in a5",
-          "Per preparare …b5 e un attacco di pedoni sull’ala di donna prima di sviluppare"
-        ],
-        "5": [
-          "Perché …e6 lo chiude dietro la tua catena di pedoni",
-          "Perché l’alfiere deve difendere il pedone c6",
-          "Perché gli alfieri non possono muoversi dopo l’arrocco"
-        ]
-      },
-      "notes": {
-        "8": {
-          "1": "Sostieni …d5 prima che il Bianco possa attaccarlo.",
-          "3": "Occupa il centro; ora il Bianco deve decidere la struttura.",
-          "5": "Riprendi con il pedone e conserva un punto forte centrale.",
-          "7": "Sviluppa verso il centro e prepara pressione su d4.",
-          "9": "Sviluppa il cavallo prima di decidere dove mettere gli alfieri.",
-          "11": "Porta fuori l’alfiere prima che …e6 lo chiuda dentro.",
-          "13": "Ora chiudi la struttura con un alfiere sano già fuori.",
-          "15": "Completa il lato di re in modo semplice; l’arrocco è la mossa seguente."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c6 prepara …d5 per contestarlo prima che si consolidi.",
-          "2": "Il bianco costruisce il centro ideale di due pedoni — ma diventa un bersaglio; il tuo …d5 attacca e4 prima che si indurisca.",
-          "4": "Il bianco cambia, scegliendo una partita semplice e simmetrica — rinuncia a ogni vantaggio di spazio; il tuo …cxd5 mantiene un punto forte centrale.",
-          "6": "Il bianco sviluppa tranquillo, puntando e5 — nessuna pressione su di te; il tuo …Cc6 sviluppa e inizia la pressione su d4.",
-          "8": "Il bianco copia il tuo sviluppo — d4 resta un bersaglio a lungo termine; il tuo …Cf6 sviluppa prima di impegnare gli alfieri.",
-          "10": "Il bianco porta l’alfiere fuori dalla catena — attivo ma a lenta combustione; il tuo …Af5 copia l’idea prima che …e6 lo chiuda.",
-          "12": "Il bianco prepara l’arrocco, solido ma inoffensivo — il tuo …e6 chiude il muro con l’alfiere già attivo fuori.",
-          "14": "Il bianco arrocca verso un mediogioco tranquillo — niente di minacciato; il tuo …Ae7 completa lo sviluppo, pronto ad arroccare."
-        }
-      }
-    },
-    "caro-kann-2": {
-      "title": "Piani della Caro-Kann",
-      "intro": "Una volta costruita la struttura, la Caro diventa una macchina di pressione: mina la catena dell’Avanzata, usa il pedone isolato del Panov e trasforma i pedoni doppi della Classica in una fortezza.",
-      "steps": [
-        "Contro il cuneo dell’Avanzata i tuoi pezzi mirano a d4 ed e5. …Cc6 aggiunge pressione, …Ag4 elimina un difensore e solo dopo …e6 costruisce la tua casa. L’ordine mantiene vivo il tuo alfiere.",
-        "Ecco il piano dell’inchiodatura in azione: l’alfiere è uscito prima di …e6 e il cavallo in f3 non può muoversi senza abbandonare d4. Il Nero non sta ancora prendendo pedoni: prima tutti i pezzi si uniscono alla pressione.",
-        "Perché il Nero è spesso contento di cambiare l’alfiere in f3?",
-        "L’alfiere bianco è appena arrivato in d3. Costringilo a muoversi di nuovo mentre la tua struttura resta sana.",
-        "Dopo la ripresa, non ossessionarti con il pedone c4. La vera debolezza bianca a lungo termine è il pedone isolato d4. Sviluppa in fretta, espandi con …b5 quando è sicuro e metti i pezzi dove bloccano o attaccano d4.",
-        "Il Bianco ha appena catturato il tuo cavallo in f6. Perché scegliere la tranquilla ripresa …exf6?",
-        "Il Bianco sta cacciando il tuo alfiere con il pedone h. Crea la sua casa di fuga prima di continuare lo sviluppo.",
-        "Ricostruisci la strada del Panov dalla prima mossa finché il Bianco riprende in c4.",
-        "Il Bianco ha appena speso un tempo per recuperare il pedone. Sviluppa subito verso il pedone isolato."
-      ],
-      "why": {
-        "2": "L’alfiere è stato sviluppato con un compito: inchiodare e a volte catturare. Dopo …Axf3 il pedone d4 perde un difensore e il Bianco può restare con pedoni indeboliti. Il cambio serve a fare pressione sul centro, non è uno scambio casuale.",
-        "3": "…dxc4! guadagna un tempo perché Axc4 è forzata. Altrettanto importante, il pedone bianco d4 ora è isolato: dovrà essere difeso per tutto il mediogioco.",
-        "5": "I pedoni doppi in f sembrano brutti ma lavorano: coprono e5 e g5, mentre il tuo alfiere esce ancora prima dell’arrocco. …gxf6 è la scelta più tagliente e rischiosa con la colonna g aperta — non la versione fortezza.",
-        "6": "…h6! non è lenta: è sopravvivenza. Dopo h5 l’alfiere arretra in h7 e resta attivo invece di essere intrappolato dietro i pedoni avversari.",
-        "8": "…Cc6! attacca d4 prima che il Bianco consolidi. Nel Panov, ogni sviluppo deve fare una domanda al pedone isolato."
-      },
-      "options": {
-        "2": [
-          "Elimina un difensore chiave del pedone d4",
-          "Vince il cavallo gratis",
-          "Impedisce al Bianco di arroccare per sempre"
-        ],
-        "5": [
-          "Tiene il re coperto e lascia libero l’alfiere chiaro",
-          "Crea una maggioranza sana sull’ala di re che vince i finali",
-          "Cattura verso il centro e prepara l’immediata spinta …e5"
-        ]
-      },
-      "notes": {
-        "7": {
-          "1": "Sostieni …d5 prima che il Bianco possa attaccarlo.",
-          "3": "Occupa il centro; ora il Bianco deve decidere la struttura.",
-          "5": "Riprendi con il pedone e conserva un punto forte centrale.",
-          "7": "Rispondi a c4 con sviluppo e pressione centrale, non con panico.",
-          "9": "Sostieni d5 mentre apri l’alfiere di case scure.",
-          "11": "Sviluppa l’alfiere e prepara l’arrocco prima di toccare la tensione.",
-          "13": "Cattura solo quando Axc4 costa un tempo al Bianco e lascia d4 isolato.",
-          "15": "Arrocca, poi blocca e attacca il pedone isolato d4."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c6 prepara …d5 per contestarlo prima che si consolidi.",
-          "2": "Il bianco costruisce il centro ideale di due pedoni — ma diventa un bersaglio; il tuo …d5 attacca e4 prima che si indurisca.",
-          "4": "Il bianco cambia, scegliendo una partita semplice e simmetrica — rinuncia a ogni vantaggio di spazio; il tuo …cxd5 mantiene un punto forte centrale.",
-          "6": "Il bianco attacca di nuovo d5, verso un pedone donna isolato — attivo ma il pedone d4 sarà debole; il tuo …Cf6 sviluppa e pressa.",
-          "8": "Il bianco difende d4 e sviluppa — ormai impegnato con l’isolato; il tuo …e6 sostiene d5 e apre l’alfiere di case scure.",
-          "10": "Il bianco sviluppa, coprendo e5 e d4 — ancora nessuna minaccia; il tuo …Ae7 prepara l’arrocco prima di toccare la tensione.",
-          "12": "Il bianco punta h7 ma lascia c4 debole — il tuo …dxc4 fa muovere l’alfiere due volte e isola il pedone d4.",
-          "14": "Il bianco ricattura di alfiere, attivo ma legato al pedone isolato d4 — il tuo …O-O arrocca, poi blocca d4."
-        }
-      }
-    },
-    "caro-kann-3": {
-      "title": "Trappole e tattica Caro-Kann",
-      "intro": "La Caro è solida, non assonnata. Queste tattiche puniscono lo sviluppo incauto e la ricerca avida di pedoni — compreso il famoso matto soffocato di Cd6 che cattura anche giocatori esperti.",
-      "steps": [
-        "La donna bianca protegge il cavallo in e4. Quale mossa ti tiene fuori dalla rete di matto?",
-        "Il Nero è appena caduto in …Cgf6??. Tocca al Bianco: esegui lo schema che non devi mai permettere.",
-        "La variante Fantasia costruisce un grande centro con f3, ma quel pedone apre la diagonale del re. Contrattacca al centro con …e5; se il Bianco cattura incautamente, la donna può arrivare in h4 con scacco.",
-        "Il Bianco ha catturato in e5 e ha lasciato la diagonale del re spalancata. Suona l’allarme.",
-        "Il Bianco ha bloccato con g3, ma il centro è ancora in presa. Mantieni l’attacco in movimento.",
-        "Il Bianco ha bloccato lo scacco con la donna. Raccogli il materiale instabile che la diagonale ha esposto.",
-        "Qual è il difetto tattico nascosto nel precoce f3 del Bianco?",
-        "Prova la punizione della Fantasia dalla prima mossa finché cade la torre.",
-        "La donna bianca protegge il cavallo pericoloso. Scegli la mossa di cavallo che sopravvive e contrattacca."
-      ],
-      "why": {
-        "0": "…Cdf6! attacca subito il cavallo pericoloso. …Cgf6?? sembra naturale, ma ignora il pericolo e perde immediatamente contro Cd6 matto: il cavallo copre f7 mentre i tuoi stessi pezzi chiudono il re.",
-        "1": "Cd6 è scacco matto. Il cavallo dà scacco e copre f7, mentre i pezzi neri occupano d7, d8, e7 e f8. Uno scacco di contatto non può essere bloccato: non esiste difesa.",
-        "3": "…Dh4+! è il punto del contrattacco. Poiché f3 ha indebolito e1–h4, il Bianco deve rispondere allo scacco mentre il pedone e4 e la torre h1 diventano instabili.",
-        "4": "…Dxe4+! riconquista il pedone con scacco. Il re bianco non può stabilizzarsi e la torre h1 ora è esposta sulla diagonale: il vero costo della cattura avida.",
-        "5": "…Dxh1 vince la torre. La tattica ha funzionato perché il pedone f bianco ha abbandonato il re: una sola mossa indebolente ha creato lo scacco, il centro instabile e infine la torre instabile.",
-        "6": "f3 sì sostiene e4, ma apre anche la diagonale che una donna nera può usare con …Dh4+. Perciò la risposta migliore non è la paura, ma il controgioco centrale rapido con …e5.",
-        "8": "…Cdf6! sfida e4 senza entrare nel matto di Cd6. Il naturale …Cgf6 perde perché i tuoi pezzi diventano le pareti della rete di matto."
-      },
-      "options": {
-        "0": [
-          "Ndf6 — sfidare il cavallo con il cavallo corretto",
-          "Ngf6 — sviluppare il cavallo dell’ala di re e preparare l’arrocco",
-          "e6 — liberare l’alfiere f8 e mantenere la struttura solida"
-        ],
-        "6": [
-          "Indebolisce la diagonale h4–e1 verso il suo re",
-          "Toglie la casa f3 al cavallo in g1",
-          "Indebolisce la casa e3 per l’approdo di un cavallo nero"
-        ]
-      },
-      "notes": {
-        "7": {
-          "1": "Sostieni …d5 prima che il Bianco possa attaccarlo.",
-          "3": "Occupa il centro; ora il Bianco deve decidere la struttura.",
-          "5": "Prendi il pedone centrale prima che f3 lo sostenga gratis.",
-          "7": "Contrattacca al centro mentre la diagonale del re bianco è debole.",
-          "9": "Usa subito la diagonale aperta: lo scacco è tutto il punto.",
-          "11": "Riprendi il pedone con scacco e tieni il re bianco al centro.",
-          "13": "Raccogli la torre lasca esposta dalla diagonale della donna."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c6 prepara …d5 per contestarlo prima che si consolidi.",
-          "2": "Il bianco costruisce il centro ideale di due pedoni — ma diventa un bersaglio; il tuo …d5 attacca e4 prima che si indurisca.",
-          "4": "Il bianco rinforza e4 per un grande centro di pedoni — ma f3 squarcia la diagonale del re; il tuo …dxe4 lo costringe a dimostrarsi.",
-          "6": "Il bianco ricattura, due pedoni centrali affiancati — ma la diagonale del re è spalancata; il tuo …e5 colpisce mentre il re è nudo.",
-          "8": "Il bianco prende un pedone — pura avidità con il re esposto; il tuo …Dh4+ usa subito la diagonale aperta.",
-          "10": "Il bianco para lo scacco ma lascia la torre h1 in presa sulla diagonale — il tuo …Dxe4+ riguadagna il pedone con scacco.",
-          "12": "Il bianco offre il cambio delle donne per finire gli scacchi — costa la torre h1; il tuo …Dxh1 la incassa."
-        }
-      }
-    },
     "caro-kann-setup": {
       "title": "Costruisci la Caro dalla prima mossa",
       "intro": "Costruirai la Caro-Kann con le tue mani: prima guidato, poi a memoria, poi contro i cinque tentativi bianchi che incontrerai davvero.",
       "steps": [
-        "Questa è una Caro completata: centro scambiato, alfiere chiaro uscito prima di …e6 e che ha fatto il suo lavoro, e cavalli che attaccano e4 dietro un muro solidissimo. Ora costruiscila.",
-        "Contro il cavallo classico, segui le frecce e costruisci la struttura principale della Caro.",
+        "Questa è una Caro completata, centro scambiato.",
+        "Contro il cavallo classico.",
         "Ora costruisci la struttura classica a memoria.",
-        "Perché …Af5 deve venire prima di …e6 nella Caro?",
-        "Il Bianco prende spazio con l’Avanzata. Segui le frecce: attacca la catena e poi sviluppa.",
-        "La struttura contro l’Avanzata a memoria: colpisci d4, alfiere fuori e cavallo in f5.",
-        "Il Bianco sceglie lo Scambio. A memoria: prima l’alfiere fuori, poi …e6.",
-        "Il Bianco prova il Panov. A memoria: sviluppa, poi cattura quando isola d4.",
-        "Il Bianco usa i Due Cavalli. A memoria: inchioda, scambia e costruisci il muro.",
-        "Hai costruito la Caro in cinque modi. …c6 e …d5 non cambiano mai; contro Cc3 scambia e sviluppa, contro e5 colpisci d4, contro cxd5 mantieni libero l’alfiere, e contro Panov o Due Cavalli usa il tempismo."
+        "Il Bianco prende spazio con l’Avanzata.",
+        "La struttura contro l’Avanzata a memoria, colpisci d4.",
+        "Il Bianco sceglie lo Scambio.",
+        "Il Bianco prova il Panov.",
+        "Il Bianco usa i Due Cavalli.",
+        "Hai costruito la Caro in cinque modi."
       ],
-      "why": {
-        "3": "L’ordine delle mosse è il lusso della Caro: prima l’alfiere fuori, poi il muro …e6. Invertilo e costruirai volontariamente il cattivo alfiere della Francese."
-      },
-      "options": {
-        "3": [
-          "Perché …e6 chiuderebbe l’alfiere dietro la propria catena di pedoni",
-          "Perché …e6 prima inviterebbe d4-d5, soffocando tutto il centro del Nero",
-          "Perché …Af5 impedisce al Bianco di giocare Ad3 e arroccare corto"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Sostieni …d5 prima che il Bianco possa attaccarlo.",
@@ -222,6 +37,17 @@
           "15": "Solo ora chiudi la catena: l’alfiere ha già lavorato fuori.",
           "17": "Completa lo sviluppo e sfida e4; poi arriva l’arrocco."
         },
+        "3": {
+          "1": "Sostieni …d5 prima che il Bianco possa attaccarlo.",
+          "3": "Occupa il centro e fai pagare la conquista di spazio bianca.",
+          "5": "Attacca subito d4; la base conta più del fiero pedone e5.",
+          "7": "Aggiungi un secondo attaccante su d4 mentre sviluppi.",
+          "9": "Rimuovi la base prima che il Bianco completi il suo sostegno.",
+          "11": "L’alfiere esce prima di …e6 e inchioda un difensore di d4.",
+          "13": "Ora costruisci il muro solido; l’alfiere è già attivo.",
+          "15": "Il cavallo va verso f5, da dove attacca d4.",
+          "17": "Arriva in f5 e pressiona d4 con quasi tutti i pezzi."
+        },
         "4": {
           "1": "Sostieni …d5 prima che il Bianco possa attaccarlo.",
           "3": "Occupa il centro e fai pagare la conquista di spazio bianca.",
@@ -235,17 +61,6 @@
         },
         "5": {
           "1": "Sostieni …d5 prima che il Bianco possa attaccarlo.",
-          "3": "Occupa il centro e fai pagare la conquista di spazio bianca.",
-          "5": "Attacca subito d4; la base conta più del fiero pedone e5.",
-          "7": "Aggiungi un secondo attaccante su d4 mentre sviluppi.",
-          "9": "Rimuovi la base prima che il Bianco completi il suo sostegno.",
-          "11": "L’alfiere esce prima di …e6 e inchioda un difensore di d4.",
-          "13": "Ora costruisci il muro solido; l’alfiere è già attivo.",
-          "15": "Il cavallo va verso f5, da dove attacca d4.",
-          "17": "Arriva in f5 e pressiona d4 con quasi tutti i pezzi."
-        },
-        "6": {
-          "1": "Sostieni …d5 prima che il Bianco possa attaccarlo.",
           "3": "Occupa il centro; ora il Bianco deve decidere la struttura.",
           "5": "Riprendi con il pedone e conserva un punto forte centrale.",
           "7": "Sviluppa verso il centro e prepara pressione su d4.",
@@ -254,7 +69,7 @@
           "13": "Ora chiudi la struttura con un alfiere sano già fuori.",
           "15": "Completa il lato di re in modo semplice; l’arrocco è la mossa seguente."
         },
-        "7": {
+        "6": {
           "1": "Sostieni …d5 prima che il Bianco possa attaccarlo.",
           "3": "Occupa il centro; ora il Bianco deve decidere la struttura.",
           "5": "Riprendi con il pedone e conserva un punto forte centrale.",
@@ -264,7 +79,7 @@
           "13": "Cattura solo quando Axc4 costa un tempo al Bianco e lascia d4 isolato.",
           "15": "Arrocca, poi blocca e attacca il pedone isolato d4."
         },
-        "8": {
+        "7": {
           "1": "Sostieni …d5 prima che il Bianco possa attaccarlo.",
           "3": "Occupa il centro anche quando il Bianco lascia il pedone d in casa.",
           "5": "Inchioda il cavallo prima che possa saltare in e4 o e5.",
@@ -277,75 +92,127 @@
         "1": {
           "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c6 prepara …d5 per contestarlo prima che si consolidi.",
           "2": "Il bianco costruisce il centro ideale di due pedoni — ma diventa un bersaglio; il tuo …d5 attacca e4 prima che si indurisca.",
-          "4": "Il bianco difende e4 e sviluppa — ma il cavallo blocca il pedone c; il tuo …dxe4 costringe a ricatturare di pezzo e libera il tuo gioco.",
-          "6": "Il bianco ricattura con un cavallo attivo in e4 — ma entrambi i pedoni centrali sono spariti; il tuo …Af5 sviluppa fuori prima di …e6.",
+          "4": "Il bianco difende e4 e sviluppa, ma il cavallo blocca il pedone c.",
+          "6": "Il bianco ricattura con un cavallo attivo in e4, ma entrambi i pedoni centrali sono spariti.",
           "8": "Il bianco attacca il tuo alfiere e libera il pedone f — lento, però; il tuo …Ag6 arretra mantenendo la diagonale attiva.",
           "10": "Il bianco sviluppa e punta e5 — niente di forzato ancora; il tuo …Cd7 sviluppa tranquillo, pronto a sfidare il cavallo e4.",
-          "12": "Il bianco punta l’alfiere su h7, sognando l’attacco — ma costa tempo; il tuo …Axd3 lo cambia prima di ogni sacrificio.",
+          "12": "Il bianco punta l’alfiere su h7, sognando l’attacco, ma costa tempo, il tuo …Axd3 lo cambia prima di ogni sacrificio.",
           "14": "Il bianco ricattura di donna, centrale ma esposta — il tuo …e6 costruisce il muro con l’alfiere pericoloso ormai sparito.",
           "16": "Il bianco arrocca, preparando gioco centrale di pezzi — senza vera minaccia; il tuo …Cgf6 completa lo sviluppo e colpisce il cavallo e4."
         },
         "2": {
           "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c6 prepara …d5 per contestarlo prima che si consolidi.",
           "2": "Il bianco costruisce il centro ideale di due pedoni — ma diventa un bersaglio; il tuo …d5 attacca e4 prima che si indurisca.",
-          "4": "Il bianco difende e4 e sviluppa — ma il cavallo blocca il pedone c; il tuo …dxe4 costringe a ricatturare di pezzo e libera il tuo gioco.",
-          "6": "Il bianco ricattura con un cavallo attivo in e4 — ma entrambi i pedoni centrali sono spariti; il tuo …Af5 sviluppa fuori prima di …e6.",
+          "4": "Il bianco difende e4 e sviluppa, ma il cavallo blocca il pedone c.",
+          "6": "Il bianco ricattura con un cavallo attivo in e4, ma entrambi i pedoni centrali sono spariti.",
           "8": "Il bianco attacca il tuo alfiere e libera il pedone f — lento, però; il tuo …Ag6 arretra mantenendo la diagonale attiva.",
           "10": "Il bianco sviluppa e punta e5 — niente di forzato ancora; il tuo …Cd7 sviluppa tranquillo, pronto a sfidare il cavallo e4.",
-          "12": "Il bianco punta l’alfiere su h7, sognando l’attacco — ma costa tempo; il tuo …Axd3 lo cambia prima di ogni sacrificio.",
+          "12": "Il bianco punta l’alfiere su h7, sognando l’attacco, ma costa tempo, il tuo …Axd3 lo cambia prima di ogni sacrificio.",
           "14": "Il bianco ricattura di donna, centrale ma esposta — il tuo …e6 costruisce il muro con l’alfiere pericoloso ormai sparito.",
           "16": "Il bianco arrocca, preparando gioco centrale di pezzi — senza vera minaccia; il tuo …Cgf6 completa lo sviluppo e colpisce il cavallo e4."
+        },
+        "3": {
+          "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c6 prepara …d5 per contestarlo prima che si consolidi.",
+          "2": "Il bianco costruisce il centro ideale di due pedoni — ma diventa un bersaglio; il tuo …d5 attacca e4 prima che si indurisca.",
+          "4": "Il bianco prende spazio prima di sviluppare — ma la base della catena in d4 è esposta; il tuo …c5 la attacca subito.",
+          "6": "Il bianco rinforza d4 e mantiene viva la catena, ma è lento e blocca la casa migliore del cavallo.",
+          "8": "Il bianco sviluppa e difende ancora d4 — solido ma passivo; il tuo …cxd4 rimuove la base prima che sia ben sostenuta.",
+          "10": "Il bianco ricattura, mantenendo un pedone centrale — ma d4 resta debole; il tuo …Ag4 inchioda il cavallo che lo difende.",
+          "12": "Il bianco sviluppa modestamente, preparando l’arrocco — senza ambizione; il tuo …e6 costruisce il muro con l’alfiere già attivo fuori.",
+          "14": "Il bianco arrocca al sicuro prima della morsa, senza creare minacce.",
+          "16": "Il bianco riinstrada il cavallo dal bordo per puntellare d4, costa tempo."
         },
         "4": {
           "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c6 prepara …d5 per contestarlo prima che si consolidi.",
           "2": "Il bianco costruisce il centro ideale di due pedoni — ma diventa un bersaglio; il tuo …d5 attacca e4 prima che si indurisca.",
           "4": "Il bianco prende spazio prima di sviluppare — ma la base della catena in d4 è esposta; il tuo …c5 la attacca subito.",
-          "6": "Il bianco rinforza d4 e mantiene viva la catena — ma è lento e blocca la casa migliore del cavallo; il tuo …Cc6 attacca d4.",
+          "6": "Il bianco rinforza d4 e mantiene viva la catena, ma è lento e blocca la casa migliore del cavallo.",
           "8": "Il bianco sviluppa e difende ancora d4 — solido ma passivo; il tuo …cxd4 rimuove la base prima che sia ben sostenuta.",
           "10": "Il bianco ricattura, mantenendo un pedone centrale — ma d4 resta debole; il tuo …Ag4 inchioda il cavallo che lo difende.",
           "12": "Il bianco sviluppa modestamente, preparando l’arrocco — senza ambizione; il tuo …e6 costruisce il muro con l’alfiere già attivo fuori.",
-          "14": "Il bianco arrocca al sicuro prima della morsa — senza creare minacce; il tuo …Cge7 instrada il cavallo verso f5 e più pressione su d4.",
-          "16": "Il bianco riinstrada il cavallo dal bordo per puntellare d4 — costa tempo; il tuo …Cf5 atterra e si accumula su d4."
+          "14": "Il bianco arrocca al sicuro prima della morsa, senza creare minacce.",
+          "16": "Il bianco riinstrada il cavallo dal bordo per puntellare d4, costa tempo."
         },
         "5": {
-          "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c6 prepara …d5 per contestarlo prima che si consolidi.",
-          "2": "Il bianco costruisce il centro ideale di due pedoni — ma diventa un bersaglio; il tuo …d5 attacca e4 prima che si indurisca.",
-          "4": "Il bianco prende spazio prima di sviluppare — ma la base della catena in d4 è esposta; il tuo …c5 la attacca subito.",
-          "6": "Il bianco rinforza d4 e mantiene viva la catena — ma è lento e blocca la casa migliore del cavallo; il tuo …Cc6 attacca d4.",
-          "8": "Il bianco sviluppa e difende ancora d4 — solido ma passivo; il tuo …cxd4 rimuove la base prima che sia ben sostenuta.",
-          "10": "Il bianco ricattura, mantenendo un pedone centrale — ma d4 resta debole; il tuo …Ag4 inchioda il cavallo che lo difende.",
-          "12": "Il bianco sviluppa modestamente, preparando l’arrocco — senza ambizione; il tuo …e6 costruisce il muro con l’alfiere già attivo fuori.",
-          "14": "Il bianco arrocca al sicuro prima della morsa — senza creare minacce; il tuo …Cge7 instrada il cavallo verso f5 e più pressione su d4.",
-          "16": "Il bianco riinstrada il cavallo dal bordo per puntellare d4 — costa tempo; il tuo …Cf5 atterra e si accumula su d4."
-        },
-        "6": {
           "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c6 prepara …d5 per contestarlo prima che si consolidi.",
           "2": "Il bianco costruisce il centro ideale di due pedoni — ma diventa un bersaglio; il tuo …d5 attacca e4 prima che si indurisca.",
           "4": "Il bianco cambia, scegliendo una partita semplice e simmetrica — rinuncia a ogni vantaggio di spazio; il tuo …cxd5 mantiene un punto forte centrale.",
           "6": "Il bianco sviluppa tranquillo, puntando e5 — nessuna pressione su di te; il tuo …Cc6 sviluppa e inizia la pressione su d4.",
           "8": "Il bianco copia il tuo sviluppo — d4 resta un bersaglio a lungo termine; il tuo …Cf6 sviluppa prima di impegnare gli alfieri.",
-          "10": "Il bianco porta l’alfiere fuori dalla catena — attivo ma a lenta combustione; il tuo …Af5 copia l’idea prima che …e6 lo chiuda.",
+          "10": "Il bianco porta l’alfiere fuori dalla catena, attivo ma a lenta combustione.",
           "12": "Il bianco prepara l’arrocco, solido ma inoffensivo — il tuo …e6 chiude il muro con l’alfiere già attivo fuori.",
           "14": "Il bianco arrocca verso un mediogioco tranquillo — niente di minacciato; il tuo …Ae7 completa lo sviluppo, pronto ad arroccare."
         },
-        "7": {
+        "6": {
           "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c6 prepara …d5 per contestarlo prima che si consolidi.",
           "2": "Il bianco costruisce il centro ideale di due pedoni — ma diventa un bersaglio; il tuo …d5 attacca e4 prima che si indurisca.",
           "4": "Il bianco cambia, scegliendo una partita semplice e simmetrica — rinuncia a ogni vantaggio di spazio; il tuo …cxd5 mantiene un punto forte centrale.",
-          "6": "Il bianco attacca di nuovo d5, verso un pedone donna isolato — attivo ma il pedone d4 sarà debole; il tuo …Cf6 sviluppa e pressa.",
+          "6": "Il bianco attacca di nuovo d5, verso un pedone donna isolato, attivo ma il pedone d4 sarà debole.",
           "8": "Il bianco difende d4 e sviluppa — ormai impegnato con l’isolato; il tuo …e6 sostiene d5 e apre l’alfiere di case scure.",
           "10": "Il bianco sviluppa, coprendo e5 e d4 — ancora nessuna minaccia; il tuo …Ae7 prepara l’arrocco prima di toccare la tensione.",
-          "12": "Il bianco punta h7 ma lascia c4 debole — il tuo …dxc4 fa muovere l’alfiere due volte e isola il pedone d4.",
+          "12": "Il bianco punta h7 ma lascia c4 debole.",
           "14": "Il bianco ricattura di alfiere, attivo ma legato al pedone isolato d4 — il tuo …O-O arrocca, poi blocca d4."
         },
-        "8": {
+        "7": {
           "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …c6 prepara …d5 per contestarlo prima che si consolidi.",
           "2": "Il bianco difende e4 ma tiene il pedone d in casa — meno controllo centrale; il tuo …d5 prende comunque il centro.",
           "4": "Il bianco sviluppa, puntando e5 — nessuna minaccia immediata; il tuo …Ag4 inchioda il cavallo prima che salti avanti.",
           "6": "Il bianco spende un tempo per interrogare l’alfiere — tempo concesso; il tuo …Axf3 cambia e continua a sviluppare con struttura sana.",
           "8": "Il bianco ricattura di donna, attiva ma esposta presto — il tuo …e6 costruisce il muro, indifferente all’uscita della donna.",
-          "10": "Il bianco finalmente costruisce il centro — ma con la donna fuori e senza l’appoggio del pedone c; il tuo …Cf6 sviluppa e punta il pedone e4."
+          "10": "Il bianco finalmente costruisce il centro, ma con la donna fuori e senza l’appoggio del pedone c."
         }
+      }
+    },
+    "caro-kann-1": {
+      "title": "Caro-Kann: l’idea di c6",
+      "intro": "La Caro-Kann costruisce un pedone centrale con una guardia del corpo. Impara perché …c6 viene prima, perché l’alfiere chiaro esce prima di …e6 e come rispondere alle tre scelte del Bianco.",
+      "steps": [
+        "…c6 non è passivo.",
+        "La variante di Avanzata sembra spaventosa perché …Cf6 è impossibile.",
+        "Contrattacca subito la base della catena di pedoni.",
+        "Usa l’ordine della Caro prima che la porta si chiuda.",
+        "…Af5! è tutto il senso della Caro: l’alfiere diventa attivo prima di …e6."
+      ],
+      "why": {
+        "2": "…c5! usa il pedone c una seconda volta, ma con uno scopo: attacca d4 prima che il Bianco sia pronto.",
+        "3": "…Af5! è tutto il senso della Caro: l’alfiere diventa attivo prima di …e6. Aspetta una mossa e la porta può chiudersi per tutta l’apertura."
+      }
+    },
+    "caro-kann-2": {
+      "title": "Piani della Caro-Kann",
+      "intro": "Una volta costruita la struttura, la Caro diventa una macchina di pressione: mina la catena dell’Avanzata, usa il pedone isolato del Panov e trasforma i pedoni doppi della Classica in una fortezza.",
+      "steps": [
+        "Contro il cuneo dell’Avanzata i tuoi pezzi mirano a d4 ed e5.",
+        "Costringilo a muoversi di nuovo mentre la tua struttura resta.",
+        "Crea la sua casa di fuga prima di continuare.",
+        "Sviluppa subito verso il pedone isolato.",
+        "…Cc6! attacca d4 prima che il Bianco consolidi."
+      ],
+      "why": {
+        "1": "…dxc4! guadagna un tempo perché Axc4 è forzata. Altrettanto importante, il pedone bianco d4 ora è isolato: dovrà essere difeso per tutto il mediogioco.",
+        "2": "…h6! non è lenta: è sopravvivenza. Dopo h5 l’alfiere arretra in h7 e resta attivo invece di essere intrappolato dietro i pedoni avversari.",
+        "3": "…Cc6! attacca d4 prima che il Bianco consolidi. Nel Panov, ogni sviluppo deve fare una domanda al pedone isolato."
+      }
+    },
+    "caro-kann-3": {
+      "title": "Trappole e tattica Caro-Kann",
+      "intro": "La Caro è solida, non assonnata. Queste tattiche puniscono lo sviluppo incauto e la ricerca avida di pedoni — compreso il famoso matto soffocato di Cd6 che cattura anche giocatori esperti.",
+      "steps": [
+        "Il Nero è appena caduto in …Cgf6??.",
+        "Tocca al Bianco: esegui lo schema che non devi mai.",
+        "La variante Fantasia costruisce un grande centro con f3.",
+        "Suona l’allarme.",
+        "Mantieni l’attacco in movimento.",
+        "Raccogli il materiale instabile che la diagonale ha esposto.",
+        "Scegli la mossa di cavallo che sopravvive e contrattacca.",
+        "…Cdf6! sfida e4 senza entrare nel matto di Cd6."
+      ],
+      "why": {
+        "1": "Cd6 è scacco matto. Il cavallo dà scacco e copre f7, mentre i pezzi neri occupano d7, d8, e7 e f8.",
+        "3": "…Dh4+! è il punto del contrattacco. Poiché f3 ha indebolito e1–h4, il Bianco deve rispondere allo scacco mentre il pedone e4 e la torre h1 diventano instabili.",
+        "4": "…Dxe4+! riconquista il pedone con scacco. Il re bianco non può stabilizzarsi e la torre h1 ora è esposta sulla diagonale: il vero costo della cattura avida.",
+        "5": "…Dxh1 vince la torre. La tattica ha funzionato perché il pedone f bianco ha abbandonato il re: una sola mossa indebolente ha creato lo scacco, il centro instabile e infine la torre instabile.",
+        "6": "…Cdf6! sfida e4 senza entrare nel matto di Cd6. Il naturale …Cgf6 perde perché i tuoi pezzi diventano le pareti della rete di matto."
       }
     }
   },

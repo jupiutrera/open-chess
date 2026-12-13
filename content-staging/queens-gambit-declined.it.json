@@ -4,31 +4,14 @@
       "title": "Il Cambio: ingoia il centro, rispondi alla minoranza",
       "intro": "Scambi c4 per d5, poi difendi i pedoni gemelli Carlsbad con pazienza. Il tuo avversario ha il pedone centrale in più — tu hai centralizzazione, scambi e una risposta pulita all’attacco di minoranza.",
       "steps": [
-        "Questa è la tua tabiya Carlsbad: pedoni in c6/d5 contro c3/d4. Nota ciò che non hai — nella Cambio puro non esiste rottura …e5 né …c5, perché i tuoi pedoni di e e c sono spariti. Le tue armi sono centralizzazione, scambi e attesa. Le uniche vere rotture del tuo avversario sono e4 con f3 e l’attacco di minoranza b4-b5 contro c6.",
+        "Tabiya Carlsbad: c6/d5 contro c3/d4. Nessuna rottura …e5 o …c5 — centralizza, scambia, aspetta.",
         "Gioca la tabiya del Cambio con le tue mani. Prima …c6, poi centralizza e arrocca.",
         "Ora a memoria. Stessa coppia Carlsbad, stessa pazienza — senza frecce.",
-        "In questa struttura del Cambio puro, perché non hai rottura …e5 né …c5?",
         "La tabiya della Game 7 passa per Qc2 e …Nf8. Segui l’antidoto: …a5, …Bd6, poi …Bg4 con tempo.",
         "L’antidoto alla minoranza a memoria. …a5 guadagna spazio, …Bd6 centralizza, …Bg4 colpisce con tempo.",
-        "Il tuo avversario ha scelto Bf4 invece di Bg5. Cosa cambia per la tua rottura …c5?",
-        "La tua ricetta del Cambio è pazienza con una puntura: centralizza tutto, scambia quando ti viene offerto e incontra Rab1/a3/b4 con …a5, …Bd6 e …Bg4. Non sprecare mai un tempo con …f5 prima che i tuoi pezzi siano usciti — e non cercare mai …Bf5 prima di …c6. Vedrai perché nella lezione delle trappole."
+        "Ricetta: centralizza, scambia, rispondi alla minoranza con …a5, …Ad6, …Ag4."
       ],
-      "why": {
-        "3": "Dopo cxd5 exd5 i tuoi pedoni di e e di c sono spariti nello scambio. Non puoi rompere con pedoni che non hai, così centralizzi, scambi pezzi e usi buchi come g4 — la pazienza è la rottura.",
-        "6": "Una casa dell’alfiere cambia tutto. Con Bg5 l’inchiodatura vieta la rottura liberatoria; con Bf4 niente ferma …c5, dxc5 Bxc5, e il tuo alfiere atterra al centro gratis."
-      },
-      "options": {
-        "3": [
-          "Perché i tuoi pedoni di e e c sono spariti — i pedoni della rottura non esistono più",
-          "Perché …c5 è illegale finché il tuo alfiere è in e7",
-          "Perché devi arroccare lato donna prima che qualsiasi rottura di pedone sia permessa"
-        ],
-        "6": [
-          "…c5 è libero ora — niente inchioda da g5, quindi colpisci subito",
-          "…c5 resta bloccato finché il tuo avversario non ti lascia giocare prima …e5",
-          "…c5 perde un pezzo perché l’alfiere di f4 copre sia c7 sia d6"
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "1": "Prendi d5 per primo. Questo pedone è l’ancora di tutta la tua struttura Carlsbad.",
@@ -52,6 +35,21 @@
           "15": "Arrocca ora. Il tuo re è al sicuro prima che il centro si apra ulteriormente.",
           "17": "Metti la tua torre in e8. Centralizza ogni pezzo e scambia quando puoi — quella pazienza è la tua strategia qui."
         },
+        "3": {
+          "1": "Prendi d5 per primo. Questo pedone è l’ancora di tutta la tua struttura Carlsbad.",
+          "3": "Gioca …e6 per aprire il tuo alfiere di f8 e solidificare il centro che hai appena conquistato.",
+          "5": "Sviluppa …Nf6. Ti prepari a scambiare in d5 con una ricattura verso il centro al prossimo passo.",
+          "7": "Ricattura verso il centro con …exd5. I tuoi pedoni in c6 e d5 ora fronteggiano c3 e d4.",
+          "9": "Gioca …c6 prima di tutto il resto. Sostiene d5 e rimuove per ora ogni idea di …Bf5.",
+          "11": "Porta prima il cavallo dell’ala di donna in d7, puntando al centro e liberando la diagonale del tuo alfiere di c8.",
+          "13": "Sviluppa l’alfiere in e7. Sostiene il tuo centro e tiene il tuo re al sicuro.",
+          "15": "Arrocca ora, prima che i pedoni di minoranza del tuo avversario inizino ad avanzare.",
+          "17": "Metti la tua torre in e8. Centralizza ogni pezzo e scambia quando puoi.",
+          "19": "Ritira …Nf8, la mossa di tabiya della Game 7. Il tuo cavallo libera d7 per la rotta dell’alfiere di case chiare verso g4.",
+          "21": "Rispondi a Rab1 con …a5. Guadagni spazio sull’ala di donna e prepari il controgioco …b5 contro b4.",
+          "23": "Centralizza con …Bd6. Il tuo alfiere guarda il centro e sostiene il tuo controgioco sull’ala di donna.",
+          "25": "Usa il buco in g4: …Ag4! colpisce il cavallo f3 con tempo."
+        },
         "4": {
           "1": "Prendi d5 per primo. Questo pedone è l’ancora di tutta la tua struttura Carlsbad.",
           "3": "Gioca …e6 per aprire il tuo alfiere di f8 e solidificare il centro che hai appena conquistato.",
@@ -65,22 +63,7 @@
           "19": "Ritira …Nf8, la mossa di tabiya della Game 7. Il tuo cavallo libera d7 per la rotta dell’alfiere di case chiare verso g4.",
           "21": "Rispondi a Rab1 con …a5. Guadagni spazio sull’ala di donna e prepari il controgioco …b5 contro b4.",
           "23": "Centralizza con …Bd6. Il tuo alfiere guarda il centro e sostiene il tuo controgioco sull’ala di donna.",
-          "25": "Usa il buco in g4: …Bg4! Il tuo alfiere colpisce il cavallo di f3 con tempo — dopo Nd2 i tuoi pezzi sono pienamente attivi."
-        },
-        "5": {
-          "1": "Prendi d5 per primo. Questo pedone è l’ancora di tutta la tua struttura Carlsbad.",
-          "3": "Gioca …e6 per aprire il tuo alfiere di f8 e solidificare il centro che hai appena conquistato.",
-          "5": "Sviluppa …Nf6. Ti prepari a scambiare in d5 con una ricattura verso il centro al prossimo passo.",
-          "7": "Ricattura verso il centro con …exd5. I tuoi pedoni in c6 e d5 ora fronteggiano c3 e d4.",
-          "9": "Gioca …c6 prima di tutto il resto. Sostiene d5 e rimuove per ora ogni idea di …Bf5.",
-          "11": "Porta prima il cavallo dell’ala di donna in d7, puntando al centro e liberando la diagonale del tuo alfiere di c8.",
-          "13": "Sviluppa l’alfiere in e7. Sostiene il tuo centro e tiene il tuo re al sicuro.",
-          "15": "Arrocca ora, prima che i pedoni di minoranza del tuo avversario inizino ad avanzare.",
-          "17": "Metti la tua torre in e8. Centralizza ogni pezzo e scambia quando puoi.",
-          "19": "Ritira …Nf8, la mossa di tabiya della Game 7. Il tuo cavallo libera d7 per la rotta dell’alfiere di case chiare verso g4.",
-          "21": "Rispondi a Rab1 con …a5. Guadagni spazio sull’ala di donna e prepari il controgioco …b5 contro b4.",
-          "23": "Centralizza con …Bd6. Il tuo alfiere guarda il centro e sostiene il tuo controgioco sull’ala di donna.",
-          "25": "Usa il buco in g4: …Bg4! Il tuo alfiere colpisce il cavallo di f3 con tempo — dopo Nd2 i tuoi pezzi sono pienamente attivi."
+          "25": "Usa il buco in g4: …Ag4! colpisce il cavallo f3 con tempo."
         }
       },
       "theirNotes": {
@@ -106,7 +89,7 @@
           "14": "Il tuo avversario completa lo sviluppo con Nf3, conservando ancora il pedone centrale in più.",
           "16": "Il tuo avversario arrocca. Da qui le uniche vere rotture sono e4 con f3 e l’attacco di minoranza."
         },
-        "4": {
+        "3": {
           "0": "Il tuo avversario conquista d4 e offre il pedone di c4 per allontanare il tuo pedone di d5.",
           "2": "Il tuo avversario avanza c4, fissando il tuo pedone di d5 come primo bersaglio.",
           "4": "Il tuo avversario sviluppa Nc3, sostenendo d5 e puntando ai tuoi pedoni centrali.",
@@ -121,7 +104,7 @@
           "22": "Il tuo avversario gioca a3, preparando b4 senza prima appendere il pedone.",
           "24": "Il tuo avversario gioca Rfe1, tenendo viva l’idea e4 mentre b4 viene preparato."
         },
-        "5": {
+        "4": {
           "0": "Il tuo avversario conquista d4 e offre il pedone di c4 per allontanare il tuo pedone di d5.",
           "2": "Il tuo avversario avanza c4, fissando il tuo pedone di d5 come primo bersaglio.",
           "4": "Il tuo avversario sviluppa Nc3, sostenendo d5 e puntando ai tuoi pedoni centrali.",
@@ -142,27 +125,14 @@
       "title": "Libera i tuoi alfieri: cattura Vienna, rottura Semi-Tarrasch, Tartakower",
       "intro": "Tre modi per uscire dalla passività. Cattura c4 prima di …c5 nella Vienna, colpisci …c5 subito nella Semi-Tarrasch, o fianchetta prima ed espanditi …c5 dopo nella Tartakower. Il tempismo della cattura è la lezione.",
       "steps": [
-        "Questa è la Vienna del libro (linee delle Game 10–12 di Rizzitano): …Bb4 inchioda Nc3, Qa4+ viene accolto da …Nc6, e prendi …dxc4 prima di qualsiasi …c5 — quindi niente pedone isolato in d5. …Bd7 sviluppa l’alfiere di case chiare e …h6 chiede a Bg5 dove sta andando; poi arriva l’espansione …b5.",
+        "Ordine Vienna: …Ab4, …dxc4 prima di …c5, …Ad7, …h6 — niente pedone isolato in d5.",
         "Gioca la Vienna del libro con le tue mani: inchiodatura …Bb4, blocco …Nc6, …dxc4 prima di …c5, poi …Bd7 e …h6.",
         "La Vienna a memoria. Inchioda prima, cattura c4 prima di …c5, sviluppa …Bd7, chiedi con …h6.",
-        "La Vienna dal sapore Ragozin, fino a 9.Qc2 — non estenderla a memoria oltre la tabiya verificata. Hai giocato …dxc4 prima di …c5, poi …c5, e …Qa5 rompe l’inchiodatura in g5 pressando Nc3. Da qui il tuo piano in prosa è semplice: espanditi …c4 e …b5 sull’ala di donna mentre il tuo avversario finisce di arroccare.",
-        "Questa posizione è la Semi-Tarrasch: …c5 non appena compare Nf3, e il cavallo ricattura in d5. È giocabile — ma impegna il tuo centro prima che tu sappia dove stanno gli alfieri. Il tuo repertorio risponde a Nf3 con l’inchiodatura Vienna …Bb4, e tiene …c5 in riserva. Ricorda la differenza: …c5 ora è un sistema; …c5 dopo è un’arma.",
-        "Quando la rottura atterra davvero, il cavallo ricattura in d5 — mai il pedone. Il pedone isolato in d5 è il prezzo che il Nero paga nella Tarrasch vera e propria, e tutto il tuo ordine di mosse esiste per evitare di pagarlo. Poi …Bb4+ controlla la loro coordinazione prima che tu arrocci: la rottura libera prima i tuoi pezzi e fa domande dopo.",
-        "La tua tabiya Tartakower: …h6 ha fatto una domanda all’alfiere, …b6 ha aperto la diagonale, …Bb7 custodisce il centro dietro i suoi pedoni. Ora il tuo alfiere attende che …c5 o …dxc4 smantelli il centro. Se ti espandi …c5 e il tuo avversario risponde dxc5, resti a scegliere tra pedoni appesi in c5/d5 e provocare …dxc4 per arrivare invece a un pedone isolato in d5. Dai un nome alla scelta prima di spingere.",
         "Costruisci la Tartakower con le tue mani: sviluppa prima tutto, poi …h6, …b6, …Bb7.",
         "La Tartakower a memoria. …Be7 e …O-O prima di …b6 — l’ordine è tutto qui per te.",
-        "Perché catturi c4 prima di …c5 nella Vienna, ma ti espandi …c5 solo dopo il fianchetto qui?"
+        "Prima Vienna, poi Tartakower — sviluppo prima delle rotture."
       ],
-      "why": {
-        "9": "Il tempismo è tutto il sistema. Nella Vienna, dxc4 prima di …c5 impedisce il pedone isolato in d5 e compra l’espansione b5. Nella Tartakower finisci prima sviluppo e arrocco, così …c5 atterra con i tuoi alfieri pronti a sfruttare il centro aperto."
-      },
-      "options": {
-        "9": [
-          "Catturare prima evita un pedone isolato in d5; espanditi …c5 dopo …Bb7.",
-          "Entrambi gli ordini sono identici — la casa di cattura non conta mai nel Gambetto di Donna",
-          "…dxc4 per primo funziona solo quando il tuo avversario ha già arroccato lato re."
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "1": "Conquista d5. Nella Vienna lo scambierai presto — nei tuoi tempi, non nei suoi.",
@@ -184,7 +154,7 @@
           "13": "Sviluppa …Bd7, la mossa Vienna da libro. Il tuo alfiere di case chiare prepara l’espansione …b5 e custodisce il centro.",
           "15": "Chiedi all’alfiere dove vuole andare con …h6. Dopo Bd2 il tuo piano è espanderti …b5 con tempo."
         },
-        "7": {
+        "3": {
           "1": "Conquista d5. Nella Tartakower tieni questo pedone come guardiano mentre i tuoi alfieri escono.",
           "3": "Gioca …e6, liberando l’alfiere di f8. Lo sviluppo viene prima di qualsiasi fianchetto qui.",
           "5": "Sviluppa …Nf6. Tutti i tuoi pezzi di re escono prima che tu tocchi l’ala di donna.",
@@ -194,7 +164,7 @@
           "13": "Prepara il fianchetto con …b6. Il tuo alfiere di c8 ha ora la sua diagonale.",
           "15": "Fianchetta …Bb7. Il tuo alfiere resta un guardiano delle case chiare dietro i pedoni finché …c5 o …dxc4 non smantella il centro."
         },
-        "8": {
+        "4": {
           "1": "Conquista d5. Nella Tartakower tieni questo pedone come guardiano mentre i tuoi alfieri escono.",
           "3": "Gioca …e6, liberando l’alfiere di f8. Lo sviluppo viene prima di qualsiasi fianchetto qui.",
           "5": "Sviluppa …Nf6. Tutti i tuoi pezzi di re escono prima che tu tocchi l’ala di donna.",
@@ -226,7 +196,7 @@
           "12": "Il tuo avversario prende il centro con e4, lo spazio che la Vienna ti concede sull’ala di donna.",
           "14": "Il tuo avversario difende il pedone di c4 con Qc2, guardando la tua espansione sull’ala di donna."
         },
-        "7": {
+        "3": {
           "0": "Il tuo avversario conquista d4 e offre c4 per tenerti occupato al centro.",
           "2": "Il tuo avversario avanza c4, fissando d5 come il pedone che devi difendere.",
           "4": "Il tuo avversario sviluppa Nc3, pressando d5 prima che tu finisca di sviluppare.",
@@ -236,7 +206,7 @@
           "12": "Il tuo avversario ritira Bh4. L’alfiere tiene d’occhio e7 ma non inchioda più nulla.",
           "14": "Il tuo avversario sviluppa Bd3, puntando alla tua ala di re mentre completi il fianchetto."
         },
-        "8": {
+        "4": {
           "0": "Il tuo avversario conquista d4 e offre c4 per tenerti occupato al centro.",
           "2": "Il tuo avversario avanza c4, fissando d5 come il pedone che devi difendere.",
           "4": "Il tuo avversario sviluppa Nc3, pressando d5 prima che tu finisca di sviluppare.",
@@ -252,25 +222,17 @@
       "title": "Trappole in cui cadi: …Bf5 precoce e …Bb7 prematuro",
       "intro": "Questi due regali li puoi rifiutare tu. Una corsa dell’alfiere perde un pedone in b7 e d5; l’altra chiude fuori il tuo alfiere prima che il centro si apra. Impara ora le punizioni, così non le pagherai mai.",
       "steps": [
-        "Hai affrettato …Bf5 troppo presto, prima di …c6. Dopo Bxf6 il tuo avversario atterra con Qb3, colpendo b7 lungo la colonna b aperta e d5 attraverso la casa c4 svuotata — non puoi difendere entrambe. La morale è semplice: gioca …c6 prima, sempre.",
-        "Tocca a te invece del fatale …Bf5. Scegli l’antidoto sicuro e incontra Qc2 con calma.",
-        "Hai affrettato …b6 e …Bb7 prima di …Be7 e dell’arrocco, e il tuo avversario risponde e4! subito. Il centro si apre contro f7 mentre il tuo alfiere di b7 guarda la sua stessa catena di pedoni — chiuso fuori dalla diagonale a2-g8 per cui hai fianchettato. Sviluppa prima l’ala di re.",
-        "La punizione corre fino a 12...Qxe5 e la tua posizione è già andata storta: re trascinato in f8, pedoni sparsi, e il tuo alfiere di b7 che ancora non guarda nulla. La sequenza da memorizzare è l’avvertimento — e4, Ne5, Qg4, Bc4 — tutto perché hai fianchettato prima di sviluppare.",
-        "Tocca a te invece del frettoloso …Bb7. Sviluppa prima l’ala di re e arrocca dopo.",
-        "Prima di …Bf5 o …Bb7, cosa viene prima nel tuo sviluppo del Gambetto di Donna?"
+        "…Af5 prima di …c6 perde: Axf6, poi Db3 colpisce b7 e d5.",
+        "Più sicuro di …Af5: rispondi a Dc2.",
+        "Sviluppa prima: arrocca poi.",
+        "Arrocca prima: il centro tiene, l’alfiere vive."
       ],
       "why": {
-        "1": "…c6 prima! Il tuo pedone ora sostiene d5, così le idee …Bf5 possono aspettare. Dopo Qc2 — l’arma anti-…Bf5 — …Bd6 centralizza il tuo alfiere e tiene la Carlsbad solida. Rifiutare la corsa è tutta la trappola evitata.",
-        "4": "…Be7 prima! Il tuo alfiere di re si sviluppa, l’arrocco viene dopo, e solo allora …b6/…Bb7 significa qualcosa. Dopo cxd5 exd5 il tuo centro ricattura pulito e nessuna imboscata e4! può trascinare il tuo re in f8.",
-        "5": "Entrambe le trappole sono lo stesso errore con vestiti diversi: una corsa dell’alfiere prima che esista il suo sostegno. …c6 sostiene d5 prima di …Bf5; …Be7 e l’arrocco sostengono …b6/…Bb7. Sviluppa prima, non affrettare mai."
+        "1": "…c6 prima! Sostiene d5, quindi …Af5 può aspettare. Dopo Dc2, …Ad6 centralizza col centro intatto.",
+        "2": "…Ae7 prima! Sviluppa, arrocca, e solo allora …b6. Dopo cxd5 exd5 il centro riprende pulito — niente imboscata e4!"
       },
-      "options": {
-        "5": [
-          "…c6 prima nel Cambio; …Be7/O-O prima di …b6 nella Tartakower",
-          "…Bf5 subito, perché Qc2 non viene mai davvero giocata contro di te ai giorni nostri",
-          "…Bb7 subito, perché la grande diagonale si difende da sola senza supporto"
-        ]
-      }
+      "notes": {},
+      "theirNotes": {}
     }
   },
   "systems": {

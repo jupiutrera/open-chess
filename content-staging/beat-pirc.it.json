@@ -4,26 +4,15 @@
       "title": "Affronta la Pirc dalla prima mossa",
       "intro": "La Pirc ti lascia costruire un grande centro e poi lo attacca. La tua risposta è la Pirc in fianchetto: g3, Bg2, Nge2, h3 e Be3 — una morsa flessibile che tiene il centro forte e la lunga diagonale tua.",
       "steps": [
-        "Questa è la morsa in fianchetto: l'alfiere in g2 spazza la lunga diagonale, h3 ha fermato …Bg4, e Be3 prepara d5. La rottura …e5 del Nero è stata ricevuta e il centro è ancora tuo.",
-        "Gioca la linea principale in fianchetto. Segui le frecce e leggi perché si gioca ogni mossa.",
+        "Questa è la morsa in fianchetto, l'alfiere in g2 spazza la lunga diagonale.",
+        "Gioca la linea principale in fianchetto.",
         "Ora a memoria. Stessa morsa, senza frecce.",
-        "Perché il Bianco sviluppa il cavallo in e2 invece che in f3?",
-        "Il Nero gioca …c6 e …b5. Segui le frecce: arrocca, poi prepara la risposta centrale.",
+        "Il Nero gioca …c6 e …b5.",
         "La linea …c6/…b5 a memoria.",
         "Il Nero inchioda con …Bg4. A memoria: h3, Qxe2.",
-        "Il Nero tiene il pedone c libero con …Nbd7. A memoria: h3 e la morsa centrale.",
-        "Quattro schieramenti neri, un solo metodo bianco: g3, Bg2, Nge2, h3 e Be3. La Pirc in fianchetto non è un attacco di matto — è una morsa che fa costare le rotture …e5 e …b5 più di quanto guadagnano."
+        "Il Nero tiene il pedone c libero con …Nbd7.",
+        "Quattro schieramenti neri, un solo metodo bianco: g3, Bg2, Nge2, h3 e Be3."
       ],
-      "why": {
-        "3": "In f3 il cavallo è un bersaglio per i trucchi …Bg4 e …e4. In e2 sostiene d4 e c3, lascia f3 disponibile al pedone, e può reindirizzarsi verso f4 o d5 più tardi. Contro la Pirc, la flessibilità batte la convenzione."
-      },
-      "options": {
-        "3": [
-          "Lascia f3 libero per il pedone ed evita le inchiodature …Bg4",
-          "Va in c3 e poi in b5, vincendo il pedone d6 in due mosse",
-          "Prepara l’arrocco lungo liberando più in fretta la prima traversa"
-        ]
-      },
       "notes": {
         "1": {
           "0": "e4 prende il centro e avvia la Pirc in fianchetto.",
@@ -49,6 +38,15 @@
           "16": "Be3 prende la lunga diagonale e prepara la morsa d4–d5.",
           "18": "Nxd4 riprende col cavallo e mantiene il centro mobile."
         },
+        "3": {
+          "0": "e4 prende il centro e avvia la Pirc in fianchetto.",
+          "2": "d4 costruisce il grande centro che il Nero vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "g3 prepara Bg2 — l'alfiere che possederà la lunga diagonale.",
+          "8": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
+          "10": "Nge2 sviluppa senza bloccare il pedone c né l'alfiere.",
+          "12": "O-O: re al sicuro prima che il centro si apra."
+        },
         "4": {
           "0": "e4 prende il centro e avvia la Pirc in fianchetto.",
           "2": "d4 costruisce il grande centro che il Nero vuole attaccare.",
@@ -65,19 +63,10 @@
           "6": "g3 prepara Bg2 — l'alfiere che possederà la lunga diagonale.",
           "8": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
           "10": "Nge2 sviluppa senza bloccare il pedone c né l'alfiere.",
-          "12": "O-O: re al sicuro prima che il centro si apra."
-        },
-        "6": {
-          "0": "e4 prende il centro e avvia la Pirc in fianchetto.",
-          "2": "d4 costruisce il grande centro che il Nero vuole attaccare.",
-          "4": "Nc3 sostiene e4 e controlla d5.",
-          "6": "g3 prepara Bg2 — l'alfiere che possederà la lunga diagonale.",
-          "8": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
-          "10": "Nge2 sviluppa senza bloccare il pedone c né l'alfiere.",
           "12": "h3 chiede all'alfiere di dichiararsi prima che possa inchiodare il cavallo.",
           "14": "Qxe2 riprende con la donna e mantiene il centro intatto."
         },
-        "7": {
+        "6": {
           "0": "e4 prende il centro e avvia la Pirc in fianchetto.",
           "2": "d4 costruisce il grande centro che il Nero vuole attaccare.",
           "4": "Nc3 sostiene e4 e controlla d5.",
@@ -111,6 +100,15 @@
           "15": "…Re8 sostiene …e5 e prepara …Bf8.",
           "17": "…exd4 apre la colonna e e sfida il centro."
         },
+        "3": {
+          "1": "…d6 mantiene la prima mossa flessibile.",
+          "3": "…Nf6 controlla e4 e sviluppa.",
+          "5": "…g6 prepara il fianchetto.",
+          "7": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…c6 prepara …b5 e …Qc7.",
+          "13": "…b5 prende spazio sul lato di donna e prepara …b4."
+        },
         "4": {
           "1": "…d6 mantiene la prima mossa flessibile.",
           "3": "…Nf6 controlla e4 e sviluppa.",
@@ -126,19 +124,10 @@
           "5": "…g6 prepara il fianchetto.",
           "7": "…Bg7 mette l'alfiere sulla lunga diagonale.",
           "9": "…O-O: il Nero arrocca prima del colpo centrale.",
-          "11": "…c6 prepara …b5 e …Qc7.",
-          "13": "…b5 prende spazio sul lato di donna e prepara …b4."
-        },
-        "6": {
-          "1": "…d6 mantiene la prima mossa flessibile.",
-          "3": "…Nf6 controlla e4 e sviluppa.",
-          "5": "…g6 prepara il fianchetto.",
-          "7": "…Bg7 mette l'alfiere sulla lunga diagonale.",
-          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
           "11": "…Bg4 inchioda il cavallo f3 e guarda d4.",
           "13": "…Bxe2 cambia l'alfiere per il cavallo."
         },
-        "7": {
+        "6": {
           "1": "…d6 mantiene la prima mossa flessibile.",
           "3": "…Nf6 controlla e4 e sviluppa.",
           "5": "…g6 prepara il fianchetto.",
@@ -153,130 +142,28 @@
       "title": "Pirc: la morsa centrale e la lunga diagonale",
       "intro": "Il giocatore di Pirc vuole che tu estenda troppo il centro per poterlo attaccare. I tuoi piani sono l'opposto: mantieni il centro solido, chiudi con d5, e usa la lunga diagonale e il lato di donna.",
       "steps": [
-        "La rottura …e5 del Nero è stata ricevuta, e il centro è ancora tuo. Il passo successivo è d5: toglie c5 ed e5 ai cavalli e trasforma il tuo spazio in una morsa permanente.",
-        "Perché d5 è il piano giusto qui?",
-        "Il Nero ha appena giocato …Re8. Trova la mossa che blocca il centro per sempre.",
-        "Il Nero ha giocato …c6 e …b5. Qual è il pericolo?",
-        "Ricostruisci la linea principale in fianchetto dalla prima mossa, finendo sullo schieramento Be3–Nxd4.",
-        "Il Nero ha appena giocato …b5. Trova la mossa che apre il centro prima che arrivi …b4."
+        "La rottura …e5 del Nero è stata ricevuta, e il centro è ancora tuo.",
+        "Trova la mossa che blocca il centro per sempre.",
+        "Trova la mossa che apre il centro prima che arrivi.",
+        "e5! colpisce il cavallo f6 e apre il centro mentre il re nero è impegnato."
       ],
       "why": {
-        "1": "d5 è la morsa. I cavalli in c6 e f6 vogliono c5 ed e5; d5 prende entrambe. Il centro si chiude, la rottura …e5 del Nero sparisce, e il tuo alfiere in g2 ha mano libera sulla lunga diagonale.",
-        "2": "d5! toglie c5 ed e5 a entrambi i cavalli e fissa il centro. La rottura …e5 del Nero sparisce, e l'alfiere in g2 ora guarda dritto il lato di donna nero. Questa è la posizione meno preferita dal giocatore di Pirc.",
-        "3": "Il piano …b5–…b4 è il contropiede sul lato di donna del giocatore di Pirc: colpisce il cavallo che difende e4. La risposta non è aspettare — e5! apre il centro prima che arrivi …b4 e trasforma l'attacco di ala in un bersaglio.",
-        "5": "e5! colpisce il cavallo f6 e apre il centro mentre il re nero è impegnato sul lato di re. Se …b4, exf6 vince un pezzo; se il cavallo arretra, d5 cade e il tuo centro rotola avanti."
-      },
-      "options": {
-        "1": [
-          "Chiude il centro e toglie c5 ed e5 ai cavalli neri",
-          "Vince il pedone e5, perché il Nero non può più difenderlo con ...d6",
-          "Prepara l’arrocco lungo guadagnando spazio davanti al re"
-        ],
-        "3": [
-          "…b4 caccerà il cavallo c3 e colpirà e4",
-          "Il Nero minaccia matto lungo la grande diagonale",
-          "Il Bianco sta per perdere l’alfiere g2 per ...Ah3"
-        ]
-      },
-      "notes": {
-        "4": {
-          "0": "e4 prende il centro e avvia la Pirc in fianchetto.",
-          "2": "d4 costruisce il grande centro che il Nero vuole attaccare.",
-          "4": "Nc3 sostiene e4 e controlla d5.",
-          "6": "g3 prepara Bg2 — l'alfiere che possederà la lunga diagonale.",
-          "8": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
-          "10": "Nge2 sviluppa senza bloccare il pedone c né l'alfiere.",
-          "12": "O-O: re al sicuro prima che il centro si apra.",
-          "14": "h3 ferma …Bg4 e prepara Be3.",
-          "16": "Be3 prende la lunga diagonale e prepara la morsa d4–d5.",
-          "18": "Nxd4 riprende col cavallo e mantiene il centro mobile."
-        }
-      },
-      "theirNotes": {
-        "4": {
-          "1": "…d6 mantiene la prima mossa flessibile.",
-          "3": "…Nf6 controlla e4 e sviluppa.",
-          "5": "…g6 prepara il fianchetto.",
-          "7": "…Bg7 mette l'alfiere sulla lunga diagonale.",
-          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
-          "11": "…e5 è il contraccolpo della Pirc.",
-          "13": "…Nc6 aggiunge pressione su d4.",
-          "15": "…Re8 sostiene …e5 e prepara …Bf8.",
-          "17": "…exd4 apre la colonna e e sfida il centro."
-        }
+        "1": "d5! toglie c5 ed e5 a entrambi i cavalli e fissa il centro.",
+        "2": "e5! colpisce il cavallo f6 e apre il centro mentre il re nero è impegnato sul lato di re."
       }
     },
     "beat-pirc-2": {
       "title": "Trappole della Pirc: la spinta b5 e l'inchiodatura Bg4",
       "intro": "Le due esche preferite del giocatore di Pirc sono …b5–…b4 e …Bg4. Entrambe sembrano attive, ed entrambe lasciano il centro senza difesa. Impara la risposta e5 e la replica h3.",
       "steps": [
-        "Il …b5 del Nero è un attacco di ala con un costo nascosto: porta via un difensore dal centro. e5 colpisce f6, apre la posizione, e trasforma la spinta di ala in una debolezza.",
-        "Rigioca la linea …c6/…b5, osservando il momento in cui …b4 diventa una minaccia.",
-        "Qual è il segnale di avvertimento che il …b5 del Nero è prematuro?",
+        "Il …b5 del Nero è un attacco di ala con un costo nascosto.",
         "Punisci …b5 con la rottura centrale.",
-        "Il Nero inchioda con …Bg4. Perché e5 è la risposta giusta?",
-        "Il Nero ha appena giocato …Bg4. Trova la rottura centrale che punisce l'inchiodatura.",
-        "Rigioca la linea …Bg4, finendo con h3 e Qxe2. A memoria.",
-        "Due trappole di Pirc, due risposte: contro …b5–…b4, gioca e5 e apri il centro; contro …Bg4, gioca h3 e poi e5. La Pirc è un'apertura di contraccolpo — colpisci per primo e non ha nulla da contrare."
+        "Trova la rottura centrale che punisce l'inchiodatura.",
+        "Due trappole di Pirc, due risposte, contro …b5–…b4, gioca e5 e apri il centro."
       ],
       "why": {
-        "2": "Un attacco di ala è sicuro solo quando il centro è chiuso. Qui e4–e5 apre la posizione, e il cavallo f6 è sovraccarico: difende e4 e d5. Il segnale di avvertimento è un centro aperto più una spinta di ala.",
-        "3": "e5! vince un pezzo o il centro. Se …b4, exf6 vince il cavallo; se …dxe5, dxe5 colpisce la donna; se il cavallo arretra, d5 cade e il Bianco sta vincendo.",
-        "4": "…Bg4 è un'inchiodatura, non una minaccia al centro. e5 colpisce f6 e apre la posizione mentre l'alfiere nero è lontano dal lato di donna. Se il Nero prende in e2, Qxe2 mantiene il tuo centro intatto e la tua donna attiva.",
-        "5": "e5! colpisce il cavallo f6 e apre il centro. L'alfiere nero è in g4, lontano dal lato di donna, e l'inchiodatura su f3 non ferma il pedone. I pezzi del giocatore di Pirc sono improvvisamente scoordinati."
-      },
-      "options": {
-        "2": [
-          "Il centro è ancora aperto e il cavallo f6 è l'unico difensore di e4",
-          "Il Nero non ha ancora arroccato, quindi il re resterà intrappolato al centro",
-          "Il Bianco ha più pedoni sul lato di donna, quindi b5 cadrà semplicemente"
-        ],
-        "4": [
-          "L'alfiere ha lasciato il lato di donna, quindi il centro si apre a favore del Bianco",
-          "Vince l’alfiere g4, che resta tagliato fuori appena sparisce il cavallo f6",
-          "Costringe il Nero ad arroccare subito, prima che la colonna d si apra contro il re"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "e4 prende il centro e avvia la Pirc in fianchetto.",
-          "2": "d4 costruisce il grande centro che il Nero vuole attaccare.",
-          "4": "Nc3 sostiene e4 e controlla d5.",
-          "6": "g3 prepara Bg2 — l'alfiere che possederà la lunga diagonale.",
-          "8": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
-          "10": "Nge2 sviluppa senza bloccare il pedone c né l'alfiere.",
-          "12": "O-O: re al sicuro prima che il centro si apra."
-        },
-        "6": {
-          "0": "e4 prende il centro e avvia la Pirc in fianchetto.",
-          "2": "d4 costruisce il grande centro che il Nero vuole attaccare.",
-          "4": "Nc3 sostiene e4 e controlla d5.",
-          "6": "g3 prepara Bg2 — l'alfiere che possederà la lunga diagonale.",
-          "8": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
-          "10": "Nge2 sviluppa senza bloccare il pedone c né l'alfiere.",
-          "12": "h3 chiede all'alfiere di dichiararsi prima che possa inchiodare il cavallo.",
-          "14": "Qxe2 riprende con la donna e mantiene il centro intatto."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "…d6 mantiene la prima mossa flessibile.",
-          "3": "…Nf6 controlla e4 e sviluppa.",
-          "5": "…g6 prepara il fianchetto.",
-          "7": "…Bg7 mette l'alfiere sulla lunga diagonale.",
-          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
-          "11": "…c6 prepara …b5 e …Qc7.",
-          "13": "…b5 prende spazio sul lato di donna e prepara …b4."
-        },
-        "6": {
-          "1": "…d6 mantiene la prima mossa flessibile.",
-          "3": "…Nf6 controlla e4 e sviluppa.",
-          "5": "…g6 prepara il fianchetto.",
-          "7": "…Bg7 mette l'alfiere sulla lunga diagonale.",
-          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
-          "11": "…Bg4 inchioda il cavallo f3 e guarda d4.",
-          "13": "…Bxe2 cambia l'alfiere per il cavallo."
-        }
+        "1": "e5! vince un pezzo o il centro. Se …b4, exf6 vince il cavallo; se …dxe5, dxe5 colpisce la donna; se il cavallo arretra, d5 cade e il Bianco sta vincendo.",
+        "2": "e5! colpisce il cavallo f6 e apre il centro. L'alfiere nero è in g4, lontano dal lato di donna, e l'inchiodatura su f3 non ferma il pedone."
       }
     }
   },

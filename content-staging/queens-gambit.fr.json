@@ -4,203 +4,71 @@
       "title": "Gambit Dame : la vraie idée",
       "intro": "Découvre pourquoi 2.c4 est une pression plutôt qu’un vrai sacrifice, comment punir la cupidité et quelles ruptures centrales décident du Gambit Dame.",
       "steps": [
-        "Les Blancs attaquent le pion central noir avec un pion de flanc. Si les Noirs capturent, leur pion d quitte le centre ; s’ils déclinent, la pression sur d5 continue de poser une question.",
-        "Voilà pourquoi ce n’est pas un vrai gambit. e3 ouvre le fou, le pion c4 est généralement repris aussitôt, et le pion d noir a déjà quitté le centre.",
-        "La position rêvée : les pions d4 et e4 dominent le centre. Les pièces noires ont moins de cases, tandis que les Blancs peuvent choisir e5, d5 ou une pression lente.",
-        "Pourquoi le Gambit Dame n’est-il pas vraiment un gambit ?",
-        "Contre …e6, développe naturellement : Nc3, Nf3, Bg5 et e3. Remarque l’ordre : le fou de cases noires sort avant que le pion e ne ferme la diagonale.",
-        "Pourquoi Bg5 vient-il généralement avant e3 ?",
-        "L’idée libératrice des Noirs est …c5. Si cette rupture n’arrive jamais, le fou c8 reste endormi et le centre blanc continue d’étouffer. Tes pièces doivent surveiller d4 et c5.",
-        "Les Noirs ont attendu que ton fou bouge, puis ont pris en c4. Reprends-le proprement.",
-        "Quelle est la principale récompense stratégique quand les Noirs abandonnent le centre ?",
-        "Arrive-y toi-même : atteins le moment où les Noirs attendent Fd3 et gagnent un temps avec …dxc4.",
-        "Les Noirs ont pris c4 puis l’ont protégé avec …b5. Punis la cupidité avant consolidation."
+        "c4 pose la question : prends et perds le centre, ou refuse sous pression.",
+        "Récupère c4 proprement.",
+        "Punis la cupidité : a4 !",
+        "a4 ! scie le pion : …b5 tombe, …c4 revient."
       ],
       "why": {
-        "3": "Après e3, le fou reprend c4. Le défendre avec …b5 coûte des temps et crée des cibles en a6, b5 et c6 ; le « cadeau » n’est qu’un prêt temporaire.",
-        "5": "Une fois e3 joué, le fou c1 est derrière le mur. Bg5 d’abord le développe activement et cloue f6, ce qui complique les ruptures noires.",
-        "7": "Bxc4 rétablit l’égalité matérielle et maintient le développement fluide. Les Noirs ont gagné un temps parce que ton fou a bougé deux fois ; utilise ensuite tes pièces actives.",
-        "8": "Deux pions centraux limitent les Noirs et peuvent avancer au bon moment. Cet avantage est réel, mais exige encore un jeu précis ; aucun mat n’est offert.",
-        "10": "a4 ! scie le pion qui protège c4. Les Noirs doivent affaiblir l’aile dame ou rendre le pion : voilà pourquoi le pion du gambit n’est qu’un prêt."
+        "1": "Bxc4 rétablit l’égalité matérielle et maintient le développement fluide. Les Noirs ont gagné un temps parce que ton fou a bougé deux fois ; utilise ensuite tes pièces actives.",
+        "2": "a4 ! scie le pion qui protège c4. Les Noirs doivent affaiblir l’aile dame ou rendre le pion : voilà pourquoi le pion du gambit n’est qu’un prêt."
       },
-      "options": {
-        "3": [
-          "Les Noirs ne peuvent pas garder le pion de plus sans abîmer leur position",
-          "Les Blancs récupèrent aussitôt le pion grâce à un échec précoce Da4+",
-          "Les Noirs doivent rendre le pion tout de suite ou subir une attaque de mat immédiate"
-        ],
-        "5": [
-          "Il cloue un cavalier et garde le fou hors de la chaîne de pions",
-          "Il provoque ...h6 pour que les Blancs gagnent un temps plus tard avec Fh4",
-          "Il prépare Fxf6 immédiatement pour doubler les pions de l’aile roi noire"
-        ],
-        "8": [
-          "Plus d’espace, développement plus facile et ruptures centrales",
-          "Un pion de plus sain que les Noirs ne pourront jamais regagner",
-          "Une finale plus facile, car la majorité noire à l’aile dame est faible"
-        ]
-      },
-      "notes": {
-        "9": {
-          "0": "d4 prend une case centrale avant de poser la question du gambit.",
-          "2": "c4 attaque d5 depuis l’aile. C’est une pression, pas un pion destiné à être perdu.",
-          "4": "Le cavalier de dame ajoute un second attaquant contre d5 et protège e4.",
-          "6": "Le fou sort avant que e3 ne ferme sa diagonale, et il cloue le cavalier f6.",
-          "8": "e3 soutient le centre et ouvre le fou de cases claires.",
-          "10": "Cf3 développe naturellement et contrôle les deux ruptures centrales.",
-          "12": "Le fou choisit d3 : actif, centralisé et prêt à reprendre en c4 si besoin."
-        }
-      },
-      "theirNotes": {
-        "9": {
-          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; c4 utilise immédiatement ce pion comme point d'appui.",
-          "3": "Les Noirs renforcent d5 et ouvrent le fou f8; le fou c8 est enfermé, tandis que Nc3 ajoute de la pression.",
-          "5": "Les Noirs se développent, contrôlent e4 et préparent le roque; ils ne résolvent pas c8, donc Bg5 cloue le défenseur avant e3.",
-          "7": "Les Noirs libèrent le cavalier de son clouage et préparent le roque; le fou reste passif, tandis que e3 ouvre ton propre fou.",
-          "9": "Les Noirs sécurisent le roi avant de riposter; ils te donnent un tempo, et Nf3 se développe en surveillant les ruptures centrales.",
-          "11": "Les Noirs achèvent leur développement et soutiennent les ruptures centrales; ils gardent le fou c8 enfermé, tandis que Bd3 finit ta configuration active.",
-          "13": "Les Noirs attendent Bd3, puis gagnent un tempo en capturant; ils abandonnent le centre, donc ton fou reprend activement ensuite."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "queens-gambit-2": {
       "title": "Plans de Carlsbad et ruptures",
       "intro": "Le Gambit Dame devient dangereux quand tu connais la structure : attaque de minorité, ruptures centrales et compromis du pion isolé.",
       "steps": [
-        "Après cxd5 exd5, la structure de Carlsbad apparaît. Les Blancs possèdent la colonne c semi-ouverte ; les Noirs contre-jouent sur la colonne e. Cette carte de pions indique où jouer.",
-        "L’attaque de minorité semble paradoxale : deux pions en attaquent trois. Les tours vont en b1/c1, a4 fixe …a6, puis b4-b5 ramollit c6 et ouvre des lignes.",
+        "Carte Carlsbad : tu tiens la colonne c, les Noirs la colonne e. Joue là où tes pions pointent.",
         "Lance l’attaque de minorité avant que les cavaliers noirs ne s’installent.",
-        "Pourquoi deux pions peuvent-ils attaquer trois avec succès ?",
-        "La réponse noire est l’activité : un cavalier entre en e4 et les pièces glissent vers ton roi. Ne panique pas : conteste l’avant-poste et défends les menaces réelles.",
-        "Quand les Noirs échangent en d4, reprendre avec le pion e accepte un pion dame isolé. En échange : pièces actives, colonnes c et e ouvertes et rupture possible d5.",
-        "Pourquoi les Blancs accepteraient-ils volontairement un pion d isolé ?",
-        "Le roi noir est encore au centre et ton centre est prêt. Frappe le premier.",
-        "Arrive-y toi-même : atteins la structure Carlsbad depuis le premier coup et sens quand l’échange convient.",
-        "L’attaque de minorité est prête et les Noirs ont joué …a6. Fixe la cible avant b4."
+        "Ton centre est prêt : frappe avec e5 !",
+        "Fixe la cible : a4 avant b4.",
+        "Cible fixée : b4–b5 adoucit c6."
       ],
       "why": {
-        "2": "b4 commence la marche vers b5. Si les Noirs échangent là, un pion c6 arriéré ou une colonne ouverte reste comme cible à long terme.",
-        "3": "Tu n’as pas besoin de gagner la course des majorités. Après bxc6 …bxc6, c6 devient fixe, arriéré et attaquable par les tours, la dame et le cavalier.",
-        "6": "Le pion est faible dans une finale calme ; utilise donc ses avantages dynamiques maintenant : activité, pression sur les colonnes c et e, et ruptures avant la simplification.",
-        "7": "e5 chasse le cavalier f6 avant que les Noirs ne roquent ou ne frappent avec …c5. Ouvrir le centre pendant que le roi est en e8 renforce chaque pièce blanche développée.",
-        "9": "a4 ! empêche …b5 et prépare b4-b5 sous ton contrôle. L’attaque réussit parce que l’aile dame noire est fixée avant le contact."
+        "1": "b4 commence la marche vers b5. Si les Noirs échangent là, un pion c6 arriéré ou une colonne ouverte reste comme cible à long terme.",
+        "2": "e5 chasse le cavalier f6 avant que les Noirs ne roquent ou ne frappent avec …c5. Ouvrir le centre pendant que le roi est en e8 renforce chaque pièce blanche développée.",
+        "3": "a4 ! empêche …b5 et prépare b4-b5 sous ton contrôle. L’attaque réussit parce que l’aile dame noire est fixée avant le contact."
       },
-      "options": {
-        "3": [
-          "Ils provoquent des échanges qui laissent une faiblesse isolée",
-          "Ils gagnent la course car la majorité noire ne peut pas avancer",
-          "Ils créent un pion b passé que les tours blanches peuvent escorter"
-        ],
-        "6": [
-          "Il achète activité, colonnes ouvertes et espace central",
-          "Le pion d4 est le plus fort une fois les dames échangées",
-          "Il permet aux Blancs de bloquer d5 avec un cavalier pour de bon"
-        ]
-      },
-      "notes": {
-        "8": {
-          "0": "d4 prend une case centrale avant de poser la question du gambit.",
-          "2": "c4 attaque d5 depuis l’aile. C’est une pression, pas un pion destiné à être perdu.",
-          "4": "Le cavalier de dame ajoute un second attaquant contre d5 et protège e4.",
-          "6": "Le fou sort avant que e3 ne ferme sa diagonale, et il cloue le cavalier f6.",
-          "8": "Pas le développement routinier: …c6 a fixé d5, donc cxd5 crée maintenant la structure de pions Carlsbad.",
-          "10": "e3 soutient d4 et ouvre le fou avant le lent plan de minorité.",
-          "12": "Fd3 vise l’aile roi pendant que les pions de l’aile dame préparent leur marche.",
-          "14": "Cf3 contrôle e5 et rend difficile la rupture libératrice noire.",
-          "16": "Roque d’abord : l’attaque de minorité demande un roi sûr et des tours connectées."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; c4 utilise immédiatement ce pion comme point d'appui.",
-          "3": "Les Noirs renforcent d5 et ouvrent le fou f8; le fou c8 est enfermé, tandis que Nc3 ajoute de la pression.",
-          "5": "Les Noirs se développent, contrôlent e4 et préparent le roque; ils ne résolvent pas c8, donc Bg5 cloue le défenseur avant e3.",
-          "7": "Les Noirs renforcent d5 avant de se développer; ils perdent un tempo et annoncent la passivité, donc cxd5 crée ta carte Carlsbad.",
-          "9": "Les Noirs reprennent vers le centre et ouvrent c8; la majorité à l'aile dame se fige, tandis que e3 sécurise ta base.",
-          "11": "Les Noirs se développent solidement et préparent le roque; ils acceptent la passivité, donc Bd3 vise le côté roi.",
-          "13": "Les Noirs développent le dernier cavalier et soutiennent les ruptures centrales; ils restent passifs, tandis que Nf3 contrôle e5 et achève le développement.",
-          "15": "Les Noirs roquent dans une structure stable mais passive; ton roque relie les tours pour l'attaque minoritaire."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "queens-gambit-3": {
       "title": "Pièges, cupidité et punition",
       "intro": "Le Gambit Dame punit ceux qui prennent des pions ou croient aveuglément les clouages. Apprends le piège de l’Éléphant, l’avertissement de Cambridge Springs et les contres rapides des Blancs.",
       "steps": [
-        "Le clouage en f6 semble absolu, donc le pion d5 paraît gratuit. C’est un mirage : le cavalier noir peut bouger parce que la dame est prête à être « sacrifiée ».",
-        "Pourquoi les Blancs ne doivent-ils pas prendre en d5 avec le cavalier ?",
-        "Les Blancs sont tombés dans le piège de l’Éléphant. Joue une fois la punition noire pour ne jamais l’oublier.",
-        "Cambridge Springs : …Qa5 décloue le cavalier f6, cloue ton cavalier c3 et prépare …Ne4 ou …Bb4. Respecte la pression ; ne fais pas comme si rien n’avait changé.",
-        "Quelle est l’attitude la plus saine contre …Qa5 ?",
-        "Les Noirs ont enchaîné les pions de l’aile dame pour garder le butin. Brise la chaîne.",
-        "Le fou noir s’est précipité en g4 pour clouer. Zigzague vers les faiblesses qu’il a abandonnées.",
-        "Arrive-y toi-même : atteins la position du piège de l’Éléphant et rappelle-toi ce que vaut le clouage.",
-        "Les Blancs ont pris la dame « gratuite ». Joue l’échec qui fait fonctionner le piège."
+        "Le clouage en f6 peut être un mirage : Cxd5 ne gagne rien — la dame est un appât.",
+        "Aux Noirs : punis le piège de l’Éléphant.",
+        "Brise la chaîne noire côté dame.",
+        "Zigzag : Db3 frappe les deux ailes.",
+        "Noirs : l’échec qui déclenche le piège.",
+        "…Fb4+ ! le déclenche : Dd2 tombe, puis …Fxd2+."
       ],
       "why": {
-        "1": "Après …Nxd5! Bxd8, les Noirs jouent …Bb4+, gagnent la dame en d2 puis reprennent le fou en d8. Le cavalier « cloué » n’était jamais vraiment paralysé.",
-        "2": "Nxd5! offre la dame. Si Bxd8, alors …Bb4+ force Qd2, …Bxd2+ et seulement après Kxd2 les Noirs jouent …Kxd8 : ils gagnent une pièce.",
-        "4": "Des coups comme Nd2 ou Qc2 répondent à la vraie menace : la pression sur c3. Une fois le clouage neutralisé, la sortie précoce de la dame peut devenir une cible.",
-        "5": "axb5 arrache le soutien. Si les Noirs reprennent, b7 et c6 quittent la longue diagonale, et Qf3 peut transpercer la tour a8 ; la cupidité devient un désastre structurel.",
-        "6": "Qb3! frappe b7 et f7 pendant que le fou est loin de l’aile dame. Les Noirs ne peuvent pas chasser la dame et défendre les deux points sensibles à la fois.",
-        "8": "Fb4+ ! est l’idée. L’échec force une séquence où les Noirs reprennent la dame avec intérêt avant de reprendre en d8."
+        "1": "Nxd5! offre la dame. Si Bxd8, alors …Bb4+ force Qd2, …Bxd2+ et seulement après Kxd2 les Noirs jouent …Kxd8 : ils gagnent une pièce.",
+        "2": "axb5 arrache le soutien. Si les Noirs reprennent, b7 et c6 quittent la longue diagonale, et Qf3 peut transpercer la tour a8 ; la cupidité devient un désastre structurel.",
+        "3": "Qb3! frappe b7 et f7 pendant que le fou est loin de l’aile dame. Les Noirs ne peuvent pas chasser la dame et défendre les deux points sensibles à la fois.",
+        "4": "Fb4+ ! est l’idée. L’échec force une séquence où les Noirs reprennent la dame avec intérêt avant de reprendre en d8."
       },
-      "options": {
-        "1": [
-          "Le clouage est un piège : …Nxd5 expose les Blancs à une séquence perdante de dame et fou",
-          "Après ...Cxd5 les Noirs regagnent simplement le pion et égalisent confortablement",
-          "...Cxd5 élimine un défenseur clé et laisse le roi blanc bloqué au centre"
-        ],
-        "4": [
-          "Déclouer calmement, défendre c3 et continuer le développement sans paniquer",
-          "Jouer Fxf6 immédiatement pour supprimer la menace de clouage à la source",
-          "Gagner du temps en chassant la dame par les poussées b4 et a3"
-        ]
-      },
-      "notes": {
-        "7": {
-          "0": "d4 prend une case centrale avant de poser la question du gambit.",
-          "2": "c4 attaque d5 depuis l’aile. C’est une pression, pas un pion destiné à être perdu.",
-          "4": "Le cavalier de dame ajoute un second attaquant contre d5 et protège e4.",
-          "6": "Le fou sort avant que e3 ne ferme sa diagonale, et il cloue le cavalier f6.",
-          "8": "Pas d'e3 automatique : l'échange met d'abord le clouage à l'épreuve — mais souviens-toi, le clouage en f6 peut n'être qu'un mirage."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; c4 utilise immédiatement ce pion comme point d'appui.",
-          "3": "Les Noirs renforcent d5 et ouvrent le fou f8; le fou c8 est enfermé, tandis que Nc3 ajoute de la pression.",
-          "5": "Les Noirs se développent, contrôlent e4 et préparent le roque; ils ne résolvent pas c8, donc Bg5 cloue le défenseur avant e3.",
-          "7": "Les Noirs renforcent f6 tout en cachant un piège de dame; ils comptent sur ta gourmandise, mais cxd5 teste le clouage sans risque.",
-          "9": "Les Noirs reprennent et laissent le cavalier comme appât; le centre s'ouvre, mais un développement calme répond au lieu de jouer Nxd5 par gourmandise."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "queens-gambit-setup": {
       "title": "Construis le Gambit Dame dès le premier coup",
       "intro": "Le Gambit Dame est une question posée coup après coup. Construis la réponse avec tes propres mains : d’abord guidé, puis de mémoire, puis contre les principales réponses noires.",
       "steps": [
-        "Voici la structure cible : pression de c4, deux cavaliers développés, fou hors de la chaîne et roi roqué. Construis-la toi-même maintenant.",
+        "Cible : pression c4, les deux cavaliers dehors, fou hors de la chaîne, roi roqué.",
         "Joue la structure classique du Gambit Dame — chaque coup a une raison.",
         "Maintenant de mémoire. Même question, même développement, sans flèches.",
-        "Pourquoi Fg5 vient-il généralement avant e3 ?",
         "Les Noirs acceptent avec …dxc4. Suis les flèches : récupère le prêt sans perdre de temps.",
         "La ligne du Gambit Dame accepté, de mémoire.",
         "Les Noirs choisissent la slave …c6. De mémoire — utilise la structure propre de l’échange.",
         "Les Noirs frappent avec la Tarrasch …c5. De mémoire — échange, puis presse d5.",
         "Les Noirs commencent par …Cf6 et transposent plus tard. De mémoire — reconnais la même structure.",
-        "Tu as vu cinq réponses différentes. La question est toujours c4 ; la réponse change seulement si les Noirs acceptent, choisissent la slave, frappent avec …c5 ou retardent …d5. Ensuite : les cartes stratégiques."
+        "Cinq réponses noires, une réponse : pression c4, puis développer autour."
       ],
-      "why": {
-        "3": "La chaîne c4-d4-e3 est forte, mais elle enferme le fou c1. Développe d’abord ce fou, cloue f6, puis ferme la chaîne volontairement."
-      },
-      "options": {
-        "3": [
-          "Le fou doit sortir avant que e3 ne ferme sa diagonale",
-          "Fg5 force les Noirs à jouer ...h6 et à affaiblir l’aile roi",
-          "Jouer e3 d’abord permettrait ...Fb4, clouant le cavalier c3"
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "0": "d4 prend une case centrale avant de poser la question du gambit.",
@@ -222,6 +90,15 @@
           "12": "Le fou choisit d3 : actif, centralisé et prêt à reprendre en c4 si besoin.",
           "14": "Roque avant d’ouvrir quoi que ce soit. Le centre n’est fort que si ton roi est sûr."
         },
+        "3": {
+          "0": "d4 prend une case centrale avant de poser la question du gambit.",
+          "2": "c4 attaque d5 depuis l’aile. C’est une pression, pas un pion destiné à être perdu.",
+          "4": "Pas de Nc3 automatique: récupérer le pion prêté vient d'abord, donc e3 ouvre le fou pour Bxc4 immédiat.",
+          "6": "Reprends aussitôt. Ne poursuis jamais le pion en oubliant le développement.",
+          "8": "Cf3 contrôle e5 et développe avant l’expansion centrale.",
+          "10": "Le cavalier soutient e4, la rupture qui transforme l’espace en pression.",
+          "12": "Roque, puis utilise les colonnes semi-ouvertes au lieu de forcer."
+        },
         "4": {
           "0": "d4 prend une case centrale avant de poser la question du gambit.",
           "2": "c4 attaque d5 depuis l’aile. C’est une pression, pas un pion destiné à être perdu.",
@@ -234,15 +111,6 @@
         "5": {
           "0": "d4 prend une case centrale avant de poser la question du gambit.",
           "2": "c4 attaque d5 depuis l’aile. C’est une pression, pas un pion destiné à être perdu.",
-          "4": "Pas de Nc3 automatique: récupérer le pion prêté vient d'abord, donc e3 ouvre le fou pour Bxc4 immédiat.",
-          "6": "Reprends aussitôt. Ne poursuis jamais le pion en oubliant le développement.",
-          "8": "Cf3 contrôle e5 et développe avant l’expansion centrale.",
-          "10": "Le cavalier soutient e4, la rupture qui transforme l’espace en pression.",
-          "12": "Roque, puis utilise les colonnes semi-ouvertes au lieu de forcer."
-        },
-        "6": {
-          "0": "d4 prend une case centrale avant de poser la question du gambit.",
-          "2": "c4 attaque d5 depuis l’aile. C’est une pression, pas un pion destiné à être perdu.",
           "4": "Le cavalier de dame ajoute un second attaquant contre d5 et protège e4.",
           "6": "Pas de Bg5 automatique: contre …c6, l'échange est plus propre, donc cxd5 oblige Les Noirs à déclarer un centre statique.",
           "8": "Développe hors de la future chaîne e3 et vise l’aile roi.",
@@ -251,7 +119,7 @@
           "14": "Cf3 achève le développement sans bloquer la colonne c.",
           "16": "Roque, puis utilise la carte de pions Carlsbad pour choisir une aile."
         },
-        "7": {
+        "6": {
           "0": "d4 prend une case centrale avant de poser la question du gambit.",
           "2": "c4 attaque d5 depuis l’aile. C’est une pression, pas un pion destiné à être perdu.",
           "4": "Le cavalier de dame ajoute un second attaquant contre d5 et protège e4.",
@@ -261,7 +129,7 @@
           "12": "Le fou complète le système de pression contre le pion isolé.",
           "14": "Roque, puis attaque le pion d5 avec les pièces, pas avec les pions."
         },
-        "8": {
+        "7": {
           "0": "d4 prend une case centrale avant de poser la question du gambit.",
           "2": "c4 attaque d5 depuis l’aile. C’est une pression, pas un pion destiné à être perdu.",
           "4": "Pas de Nc3 automatique: sans …d5, il n'y a rien à attaquer, donc Nf3 se développe et attend la transposition.",
@@ -291,23 +159,23 @@
           "11": "Les Noirs achèvent leur développement et soutiennent les ruptures centrales; ils gardent le fou c8 enfermé, tandis que Bd3 finit ta configuration active.",
           "13": "Les Noirs renforcent le centre et attendent; ils sont passifs, donc ton roque garde ton avance de développement."
         },
+        "3": {
+          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; c4 utilise immédiatement ce pion comme point d'appui.",
+          "3": "Les Noirs prennent le pion en espérant que tu le poursuives ; e3 ouvre le fou et le reprend.",
+          "5": "Les Noirs se développent et contrôlent e4 avant que tu ne t'étendes; ils abandonnent la défense de c4, donc Bxc4 rétablit le matériel avec développement.",
+          "7": "Les Noirs solidifient et libèrent le fou f8; ils enferment c8, tandis que Nf3 garde ton avance de développement.",
+          "9": "Les Noirs préparent le roque et restent compacts; ils concèdent le centre, donc Nc3 construit vers e4.",
+          "11": "Les Noirs se mettent à l'abri avant la contre-attaque; ils permettent ta majorité centrale, et ton roque relie tes tours pour e4."
+        },
         "4": {
           "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; c4 utilise immédiatement ce pion comme point d'appui.",
-          "3": "Les Noirs prennent le pion et espèrent que tu le chasseras; le centre disparaît, donc e3 ouvre le fou et le récupère.",
+          "3": "Les Noirs prennent le pion en espérant que tu le poursuives ; e3 ouvre le fou et le reprend.",
           "5": "Les Noirs se développent et contrôlent e4 avant que tu ne t'étendes; ils abandonnent la défense de c4, donc Bxc4 rétablit le matériel avec développement.",
           "7": "Les Noirs solidifient et libèrent le fou f8; ils enferment c8, tandis que Nf3 garde ton avance de développement.",
           "9": "Les Noirs préparent le roque et restent compacts; ils concèdent le centre, donc Nc3 construit vers e4.",
           "11": "Les Noirs se mettent à l'abri avant la contre-attaque; ils permettent ta majorité centrale, et ton roque relie tes tours pour e4."
         },
         "5": {
-          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; c4 utilise immédiatement ce pion comme point d'appui.",
-          "3": "Les Noirs prennent le pion et espèrent que tu le chasseras; le centre disparaît, donc e3 ouvre le fou et le récupère.",
-          "5": "Les Noirs se développent et contrôlent e4 avant que tu ne t'étendes; ils abandonnent la défense de c4, donc Bxc4 rétablit le matériel avec développement.",
-          "7": "Les Noirs solidifient et libèrent le fou f8; ils enferment c8, tandis que Nf3 garde ton avance de développement.",
-          "9": "Les Noirs préparent le roque et restent compacts; ils concèdent le centre, donc Nc3 construit vers e4.",
-          "11": "Les Noirs se mettent à l'abri avant la contre-attaque; ils permettent ta majorité centrale, et ton roque relie tes tours pour e4."
-        },
-        "6": {
           "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; c4 utilise immédiatement ce pion comme point d'appui.",
           "3": "Les Noirs soutiennent d5 sans bloquer c8; cela coûte un tempo et cède l'initiative, donc Nc3 garde un développement simple.",
           "5": "Les Noirs se développent et contrôlent e4; ils permettent la structure d'échange, donc cxd5 oblige Les Noirs à déclarer le centre.",
@@ -317,7 +185,7 @@
           "13": "Les Noirs préparent le roque sans contre-jeu; la configuration est passive, et Nf3 achève ton développement harmonieux.",
           "15": "Les Noirs atteignent la sécurité mais acceptent une position calme; ton roque aussi relie tes tours pour le plan minoritaire de Carlsbad."
         },
-        "7": {
+        "6": {
           "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; c4 utilise immédiatement ce pion comme point d'appui.",
           "3": "Les Noirs renforcent d5 et ouvrent le fou f8; le fou c8 est enfermé, tandis que Nc3 ajoute de la pression.",
           "5": "Les Noirs défient ton centre immédiatement pour activer leurs pièces; ils acceptent un pion isolé, donc cxd5 fixe cette cible.",
@@ -327,7 +195,7 @@
           "13": "Les Noirs achèvent le développement du côté roi sans résoudre d5; roquer d'abord garde ta pression sûre et permanente.",
           "15": "Les Noirs atteignent la sécurité, mais le pion isolé reste une cible à vie; tes pièces l'encerclent déjà."
         },
-        "8": {
+        "7": {
           "1": "Les Noirs se développent de façon flexible et retardent...d5; ils concèdent un tempo central, donc c4 revendique l'espace immédiatement.",
           "3": "Les Noirs gardent un centre compact et ouvrent le fou; ils enferment c8, tandis que Nf3 se développe sans engagement.",
           "5": "Les Noirs occupent enfin le centre et transposent dans le Gambit dame; le retard coûte de la flexibilité, et Nc3 augmente la pression.",

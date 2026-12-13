@@ -107,7 +107,6 @@ const CXD4_THEIR = {
 }
 
 const MAIN_FEN = after(MAIN)
-const NF6_FEN = after(NF6)
 const FR_TRAP = after('e4 e6 d4 d5 Nd2 c5 Ngf3 cxd4 Nxd4 dxe4 Nxe4 Nf6 Bg5')
 const FR_QE4 = after('e4 e6 d4 d5 Nc3 Nf6 Bg5 dxe4 Nxe4 Nbd7 Bd3 Be7 Nxf6+ Nxf6 Nf3 O-O Qe2 b6 Bxf6 Bxf6')
 const FR_IQP = after('e4 e6 d4 d5 Nd2 c5 Ngf3 Nc6 exd5 exd5 Bb5')
@@ -127,60 +126,24 @@ const BEAT_FRENCH_SETUP: Lesson = {
     {
       kind: 'concept',
       fen: MAIN_FEN,
-      text: l(
-        'Your target: a knight on d4, a bishop on b5, and Black’s d5 pawn isolated on an open file. The Tarrasch trades the c-pawns, then pressures d5 with every piece.',
-        'Tu objetivo: un caballo en d4, un alfil en b5 y el peón negro de d5 aislado en una columna abierta. El Tarrasch cambia los peones c y luego presiona d5 con todas las piezas.',
-      ),
+      text: l("Your target, a knight on d4, a bishop on b5.", "Tu objetivo, un caballo en d4."),
       marks: marks('key', 'd4 d5'),
       arrows: arrows('key', 'b5d7 f3d4'),
     },
-    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: MAIN, notes: MAIN_NOTES, theirNotes: MAIN_THEIR, text: l('Black plays …c5 at once. Follow the arrows and read both plans.', 'Las negras juegan …c5 de inmediato. Sigue las flechas y lee ambos planes.') },
+    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: MAIN, notes: MAIN_NOTES, theirNotes: MAIN_THEIR, text: l("Black plays …c5 at once.", "Las negras juegan …c5 de inmediato.") },
     { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: MAIN, notes: MAIN_NOTES, theirNotes: MAIN_THEIR, text: l('The …c5 main line from memory.', 'La línea principal con …c5, de memoria.') },
-    {
-      kind: 'quiz',
-      fen: after('e4 e6 d4 d5'),
-      text: l('Why 3.Nd2 instead of 3.Nc3 in the French?', '¿Por qué 3.Cd2 en vez de 3.Cc3 en la Francesa?'),
-      options: [
-        l('It supports e4, keeps c3 free for the pawn, and avoids the …Bb4 pin', 'Apoya e4, deja c3 libre para el peón y evita la clavada …Ab4'),
-        l('It prepares Nb3 and c4, aiming the knight at the c5 square early on', 'Prepara Cb3 y c4, apuntando pronto el caballo a la casilla c5'),
-        l('It keeps the c1 bishop’s diagonal open so it can reach g5 at once', 'Mantiene abierta la diagonal del alfil de c1 para que llegue a g5 de inmediato'),
-      ],
-      answer: 0,
-      why: l(
-        '3.Nc3 invites …Bb4 and the Winawer pawn storm. 3.Nd2 keeps the c-pawn mobile and the e4 pawn defended, so Black’s …c5 break costs a pawn structure, not a piece.',
-        '3.Cc3 invita a …Ab4 y a la tormenta de peones Winawer. 3.Cd2 mantiene móvil el peón c y defiende e4, así que la ruptura …c5 negra cuesta estructura, no una pieza.',
-      ),
-      arrows: arrows('route', 'b1d2'),
-    },
-    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: NF6, notes: NF6_NOTES, theirNotes: NF6_THEIR, text: l('Black develops with …Nf6. The centre becomes a chain: play e5 and build behind it.', 'Las negras desarrollan con …Cf6. El centro se vuelve una cadena: juega e5 y construye detrás.') },
+    
+    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: NF6, notes: NF6_NOTES, theirNotes: NF6_THEIR, text: l("Black develops with …Nf6.", "Las negras desarrollan con …Cf6.") },
     { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: NF6, notes: NF6_NOTES, theirNotes: NF6_THEIR, text: l('The …Nf6 chain from memory.', 'La cadena con …Cf6, de memoria.') },
-    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: RUB, notes: RUB_NOTES, theirNotes: RUB_THEIR, text: l('Black takes on e4. From memory: recapture, trade on f6, develop.', 'Las negras toman en e4. De memoria: recaptura, cambia en f6 y desarrolla.') },
-    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: CXD4, notes: CXD4_NOTES, theirNotes: CXD4_THEIR, text: l('Black trades on d4. From memory: recapture, then avoid the …Qa5+ fork.', 'Las negras cambian en d4. De memoria: recaptura y evita la horquilla …Da5+.') },
+    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: RUB, notes: RUB_NOTES, theirNotes: RUB_THEIR, text: l("Black takes on e4.", "Las negras toman en e4.") },
+    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: CXD4, notes: CXD4_NOTES, theirNotes: CXD4_THEIR, text: l("Black trades on d4.", "Las negras cambian en d4.") },
     {
       kind: 'concept',
       fen: MAIN_FEN,
-      text: l(
-        'One rule covers all four lines: develop the knights, support e4, and make Black’s …c5 or …dxe4 pay by opening a file. The French wall is strong only while it stays closed.',
-        'Una regla cubre las cuatro líneas: desarrolla los caballos, apoya e4 y haz que …c5 o …dxe4 negras paguen abriendo una columna. El muro francés solo es fuerte mientras permanece cerrado.',
-      ),
+      text: l("One rule covers all four lines, develop the knights, support e4.", "Una regla cubre las cuatro líneas, desarrolla los caballos."),
       marks: marks('key', 'd4 e4'),
     },
-    {
-      kind: 'quiz',
-      fen: NF6_FEN,
-      text: l('In the chain position, why does White attack d4 and e6 rather than the king?', 'En la posición de cadena, ¿por qué las blancas atacan d4 y e6 en vez del rey?'),
-      options: [
-        l('The chain’s base is d4 and its head is e5; pressure the base, then the backward pawns', 'La base de la cadena es d4 y su cabeza e5; presiona la base y luego los peones retrasados'),
-        l('Because the black king is always safe behind the e6 pawn, so attacking it is pointless', 'Porque el rey negro siempre está a salvo detrás del peón de e6, así que atacarlo no sirve'),
-        l('Because only bishops could reach the king, and White’s own e5 pawn blocks them', 'Porque solo los alfiles podrían llegar al rey, y el propio peón blanco de e5 los bloquea'),
-      ],
-      answer: 0,
-      why: l(
-        'A chain is only as strong as its base. Hit d4 with …c5 and the whole structure loosens; then the e6/d6 pawns become targets for the rooks and the f3 knight.',
-        'Una cadena es tan fuerte como su base. Golpea d4 con …c5 y toda la estructura se afloja; luego los peones de e6/d6 se vuelven objetivos para las torres y el caballo de f3.',
-      ),
-      marks: marks('weak', 'd4 e6'),
-    },
+    
   ],
 }
 
@@ -199,87 +162,36 @@ const BEAT_FRENCH_1: Lesson = {
     {
       kind: 'concept',
       fen: FR_IQP,
-      text: l(
-        'The isolated d5 pawn. It cannot be defended by another pawn, so it needs pieces. Your job is to blockade the square d4, pile on d5, and trade pieces — the endgame makes the weakness permanent.',
-        'El peón aislado de d5. No puede ser defendido por otro peón, así que necesita piezas. Tu trabajo es bloquear la casilla d4, acumular presión sobre d5 y cambiar piezas: el final hace permanente la debilidad.',
-      ),
+      text: l("The isolated d5 pawn. It cannot be defended by another pawn, so it needs pieces.", "El peón aislado de d5."),
       marks: marks('weak', 'd5'),
       arrows: arrows('plan', 'f3d4 c1g5'),
     },
     {
       kind: 'concept',
       fen: MAIN_FEN,
-      text: l(
-        'The plan: Re1, Be3 or Bg5, and Nb3–d4. The rook on e1 supports the e5 break; the bishop pins the c6 knight; the knight on d4 blockades the square in front of the pawn.',
-        'El plan: Te1, Ae3 o Ag5, y Cb3–d4. La torre de e1 apoya la ruptura e5; el alfil clava al caballo de c6; el caballo de d4 bloquea la casilla delante del peón.',
-      ),
+      text: l("The plan: Re1, Be3 or Bg5, and Nb3–d4.", "El plan: Te1, Ae3 o Ag5, y Cb3–d4."),
       marks: marks('key', 'd4 e1'),
       arrows: arrows('plan', 'f1e1 c1e3 b3d4'),
     },
-    {
-      kind: 'quiz',
-      fen: MAIN_FEN,
-      text: l('Why is trading pieces good for White here?', '¿Por qué cambiar piezas es bueno para las blancas aquí?'),
-      options: [
-        l('Every trade leaves Black’s d5 pawn with fewer defenders, and the endgame exposes it', 'Cada cambio deja al peón negro de d5 con menos defensores, y el final lo expone'),
-        l('Because White is behind in development, and every trade cuts Black’s lead in activity', 'Porque las blancas van atrasadas en desarrollo, y cada cambio reduce la ventaja negra en actividad'),
-        l('Because the French bishop is bad in every structure, and trades leave Black stuck with it', 'Porque el alfil francés es malo en cualquier estructura, y los cambios dejan a las negras con él'),
-      ],
-      answer: 0,
-      why: l(
-        'An isolated pawn is a middlegame nuisance and an endgame liability. Trade the pieces that defend d5, keep one rook and one knight, and the pawn falls or freezes forever.',
-        'Un peón aislado es una molestia en el medio juego y una carga en el final. Cambia las piezas que defienden d5, conserva una torre y un caballo, y el peón cae o se congela para siempre.',
-      ),
-      marks: marks('weak', 'd5'),
-    },
+    
     {
       kind: 'puzzle',
       fen: MAIN_FEN,
-      text: l('Black has just dropped the bishop back to d6. Find the rook move that takes the e-file.', 'Las negras acaban de retirar el alfil a d6. Encuentra la jugada de torre que toma la columna e.'),
+      text: l("Find the rook move that takes the e-file.", "Encuentra la jugada de torre que toma la columna e."),
       moves: uci(MAIN_FEN, 'Re1'),
-      why: l(
-        'Re1 seizes the e-file before Black can contest it. It supports e5, protects the e4 pawn and prepares to double with the queen — the standard pressure against the IQP.',
-        'Te1 se apodera de la columna e antes de que las negras puedan disputarla. Apoya e5, protege el peón de e4 y prepara doblar con la dama: la presión estándar contra el peón aislado.',
-      ),
+      why: l("Re1 seizes the e-file before Black can contest it. It supports e5, protects the e4 pawn and prepares to double with the queen — the standard pressure against the IQP.", "Te1 se apodera de la columna e antes de que las negras puedan disputarla."),
       arrows: arrows('key', 'f1e1'),
       marks: marks('key', 'e1 e5'),
     },
     {
       kind: 'concept',
-      fen: NF6_FEN,
-      text: l(
-        'Against the chain, the target changes: the base d4 and the backward pawns e6/d6. Use the c-file and the e-file, and only then look for the king.',
-        'Contra la cadena, el objetivo cambia: la base d4 y los peones retrasados e6/d6. Usa la columna c y la columna e, y solo después busca al rey.',
-      ),
+      fen: after("Re1 O-O h3 Bf5", MAIN_FEN),
+      text: l("Against the chain, the target changes: the base d4 and the backward pawns e6/d6.", "Contra la cadena, el objetivo cambia: la base d4 y los peones retrasados e6/d6."),
       marks: marks('weak', 'd4 e6'),
       arrows: arrows('plan', 'f1e1 a1c1'),
     },
-    {
-      kind: 'quiz',
-      fen: NF6_FEN,
-      text: l('What is the correct order against a pawn chain?', '¿Cuál es el orden correcto contra una cadena de peones?'),
-      options: [
-        l('Attack the base first, then the head — the base supports everything', 'Ataca primero la base y luego la cabeza: la base lo sostiene todo'),
-        l('Attack the head first — once the front pawn falls, the base cannot hold on', 'Ataca primero la cabeza: cuando cae el peón delantero, la base no aguanta'),
-        l('Trade every pawn at once, because open positions always favour the attacker', 'Cambia todos los peones ya, porque las posiciones abiertas siempre favorecen al atacante'),
-      ],
-      answer: 0,
-      why: l(
-        'The base d4 holds the e5 head. Undermine d4 with …c5 or c3 ideas, and the head loses its support. This is the same logic Black uses against you — now you use it first.',
-        'La base d4 sostiene la cabeza e5. Socava d4 con ideas de …c5 o c3, y la cabeza pierde su apoyo. Es la misma lógica que usan las negras contra ti, pero ahora la usas tú primero.',
-      ),
-      marks: marks('weak', 'd4'),
-    },
-    {
-      kind: 'walk',
-      fen: START,
-      side: 'w',
-      mode: 'recall',
-      line: MAIN,
-      notes: MAIN_NOTES,
-      theirNotes: MAIN_THEIR,
-      text: l('Rebuild the whole main line from memory and stop on the IQP position.', 'Reconstruye toda la línea principal de memoria y detente en la posición del peón aislado.'),
-    },
+    
+    
   ],
 }
 
@@ -298,91 +210,29 @@ const BEAT_FRENCH_2: Lesson = {
     {
       kind: 'concept',
       fen: FR_TRAP,
-      text: l(
-        'The …Qa5+ fork. Black’s queen checks on a5, and after Bd2, …Qe5 hits both knights. It appears whenever White plays Bg5 too early and the d4/e4 knights lose their cover.',
-        'La horquilla …Da5+. La dama negra da jaque en a5 y, tras Ad2, …De5 ataca ambos caballos. Aparece cuando las blancas juegan Ag5 demasiado pronto y los caballos de d4/e4 pierden cobertura.',
-      ),
+      text: l("The …Qa5+ fork. Black’s queen checks on a5, and after Bd2, …Qe5 hits both knights.", "La horquilla …Da5+. La dama negra da jaque en a5 y, tras Ad2, …De5 ataca."),
       marks: marks('weak', 'd4 e4'),
       arrows: arrows('threat', 'd8a5 a5e5'),
     },
-    {
-      kind: 'quiz',
-      fen: FR_TRAP,
-      text: l('White has just played Bg5. What is Black’s refutation?', 'Las blancas acaban de jugar Ag5. ¿Cuál es la refutación negra?'),
-      options: [
-        l('The check on a5 forces Bd2, then the queen lands on e5 and hits both central knights', 'El jaque en a5 obliga a Ad2 y luego la dama aterriza en e5 y ataca a los dos caballos centrales'),
-        l('The queen goes to d6 and attacks the d4 knight, which White cannot defend in time', 'La dama va a d6 y ataca al caballo de d4, que las blancas no pueden defender a tiempo'),
-        l('The bishop develops quietly to d7, and Black castles before White’s pin can matter', 'El alfil se desarrolla tranquilo a d7 y las negras enrocan antes de que la clavada importe'),
-      ],
-      answer: 0,
-      why: l(
-        'The check gains a tempo and the queen lands on e5 with a double attack. The lesson is not “never play Bg5” — it is “count the defenders of your central knights before you pin”.',
-        'El jaque gana un tiempo y la dama aterriza en e5 con ataque doble. La lección no es “nunca juegues Ag5”, sino “cuenta los defensores de tus caballos centrales antes de clavar”.',
-      ),
-      arrows: arrows('key', 'd8a5 a5e5'),
-    },
-    {
-      kind: 'walk',
-      fen: START,
-      side: 'w',
-      mode: 'recall',
-      line: CXD4,
-      notes: CXD4_NOTES,
-      theirNotes: CXD4_THEIR,
-      text: l('Take the safe road: recapture on d4, trade on f6, and keep the knights covered.', 'Toma el camino seguro: recaptura en d4, cambia en f6 y mantén cubiertos los caballos.'),
-    },
+    
+    
     {
       kind: 'puzzle',
       fen: FR_QE4,
-      text: l('Black’s last move …b6 was natural. Find the double attack on the e-file.', 'La última jugada negra, …b6, fue natural. Encuentra el ataque doble en la columna e.'),
+      text: l("Find the double attack on the e-file.", "Encuentra el ataque doble en la columna e."),
       moves: uci(FR_QE4, 'Qe4 g6 Qxa8'),
-      why: l(
-        'Qe4! hits h7 and the a8 rook at once. The bishop on d3 covers h7, so …g6 is forced, and Qxa8 collects the rook. The French player’s …b6 is the move that opens the diagonal.',
-        '¡De4! golpea h7 y la torre de a8 a la vez. El alfil de d3 cubre h7, así que …g6 es forzado, y Dxa8 cobra la torre. El …b6 del jugador francés es la jugada que abre la diagonal.',
-      ),
+      why: l("Qe4! hits h7 and the a8 rook at once. The bishop on d3 covers h7, so …g6 is forced, and Qxa8 collects the rook.", "¡De4! golpea h7 y la torre de a8 a la vez. El alfil de d3 cubre h7, así que …g6 es forzado, y Dxa8 cobra la torre."),
       arrows: arrows('key', 'e2e4 e4a8 d3h7'),
       marks: marks('key', 'e4 h7 a8'),
     },
-    {
-      kind: 'quiz',
-      fen: FR_QE4,
-      text: l('Why does …b6 lose a rook here?', '¿Por qué …b6 pierde una torre aquí?'),
-      options: [
-        l('It opens the a8–h1 diagonal before the c8 bishop can occupy it, and Qe4 hits both h7 and a8', 'Abre la diagonal a8–h1 antes de que el alfil de c8 pueda ocuparla, y De4 golpea h7 y a8'),
-        l('It allows Qxb6 at once, because the b6 pawn is defended only by a pawn that is pinned', 'Permite Dxb6 de inmediato, porque el peón de b6 solo lo defiende un peón clavado'),
-        l('It traps Black’s own queen after Nc4, and Black has to give up the rook to free her', 'Atrapa a la propia dama negra tras Cc4, y las negras deben entregar la torre para liberarla'),
-      ],
-      answer: 0,
-      why: l(
-        'Move order is the whole trap. …b6 is fine once …Bb7 is ready; played one move early, it leaves the a8 rook behind the open diagonal. The queen fork does the rest.',
-        'El orden de jugadas es toda la trampa. …b6 está bien cuando …Ab7 está listo; jugado un tiempo antes, deja la torre de a8 detrás de la diagonal abierta. La horquilla de dama hace el resto.',
-      ),
-      marks: marks('weak', 'a8 h7'),
-    },
+    
     {
       kind: 'concept',
-      fen: MAIN_FEN,
-      text: l(
-        'Two French lessons in one: never let the …Qa5+ fork catch your central knights, and always count the a8–h1 diagonal before Black plays …b6. The same geometry wins and loses games.',
-        'Dos lecciones francesas en una: nunca dejes que la horquilla …Da5+ atrape a tus caballos centrales, y cuenta siempre la diagonal a8–h1 antes de que las negras jueguen …b6. La misma geometría gana y pierde partidas.',
-      ),
+      fen: after("Qe4 g6 Qxa8 c5 Qxa7 cxd4", FR_QE4),
+      text: l("Two French lessons in one, never let the …Qa5+ fork catch your central knights.", "Dos lecciones francesas en una."),
       marks: marks('key', 'd4 e4 a8 h7'),
     },
-    {
-      kind: 'quiz',
-      fen: MAIN_FEN,
-      text: l('What is the common thread in both French traps?', '¿Cuál es el hilo común de las dos trampas francesas?'),
-      options: [
-        l('A queen check or a queen fork on an open diagonal decides the game before development finishes', 'Un jaque o una horquilla de dama en una diagonal abierta decide la partida antes de terminar el desarrollo'),
-        l('Pawn grabs always win against the French, because Black is too slow to punish them', 'Comer peones siempre gana contra la Francesa, porque las negras son demasiado lentas para castigarlo'),
-        l('The bad bishop is irrelevant: both traps only work because Black castles too early', 'El alfil malo no importa: ambas trampas funcionan solo porque las negras enrocan demasiado pronto'),
-      ],
-      answer: 0,
-      why: l(
-        'French traps are geometry traps: the a4–e8 and a8–h1 diagonals. Keep your king and queen off them until your pieces are developed, and the traps disappear.',
-        'Las trampas francesas son trampas de geometría: las diagonales a4–e8 y a8–h1. Mantén tu rey y tu dama fuera de ellas hasta desarrollar las piezas, y las trampas desaparecen.',
-      ),
-    },
+    
   ],
 }
 

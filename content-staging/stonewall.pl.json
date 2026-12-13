@@ -4,347 +4,200 @@
       "title": "Stonewall: zbuduj mur",
       "intro": "Stonewall to mur na czarnych polach: d4, e3, f4, a potem c3. Łatwo się go nauczyć, ale każdy ruch ma zadanie — zwłaszcza cichy skoczek na d2.",
       "steps": [
-        "d4 i e3 wyglądają skromnie. Potem Bd3 celuje w króla, zanim f4 zamknie mur. Tak, e3 na razie zamyka gońca c1; to cena za centrum, którego czarne nie przepędzą łatwo.",
-        "Mur jest kompletny na czarnych polach: c3, d4, e3 i f4. Te piony kontrolują e5, więc twój skoczek marzy o życiu tam. Mur jest silny, bo atakuje pola, nie dlatego, że ładnie wygląda.",
-        "Dlaczego skoczek hetmański idzie na d2 przed ukończeniem muru?",
-        "Wymarzona pozycja. Skoczki stoją na d2 i f3, goniec z d3 widzi h7, a białe zroszały. Potem przychodzi Ne5, a wieża i hetman bujają się w stronę czarnego króla.",
-        "Gdy czarne uderzają w mur przez c5, odpowiedz c3 — bez paniki i bez zbijania bez powodu. Chodzi o utrzymanie d4. Jeśli wymiana nastąpi później, odbij pionem e, kiedy możesz.",
-        "Czarne skoczyły na e4 zbyt wcześnie. Pokaż, dlaczego twój mur był strzeżony.",
-        "Jaki jest największy koszt pozycyjny Stonewalla?",
-        "Kontrgra czarnych jest logiczna: uderzyć d4 przez c5, zająć e4, wymienić dobrego gońca d3 albo zamknąć cię przez …f5. Antidotum to cierpliwość: pilnuj e4, zachowaj d4 i poprawiaj powoli przed ofiarą.",
-        "Dotrzyj tam sam: zbuduj wymarzoną pozycję Stonewall od pierwszego ruchu, bez pomocy.",
-        "Mur jest gotowy. Zajmij pole, które miał kontrolować."
+        "Mur czarnych pól włada e5. Cd2 strzeże e4, jedyną dziurę muru.",
+        "Czarne wcześnie skoczyły na e4. Ukórz je!",
+        "Zajmij e5 — nagroda muru.",
+        "Skoczek zasadzony na e5, pionki strzegą: następny atak na h7."
       ],
       "why": {
-        "2": "e4 jest dziurą w murze. Nd2 osłania ją, zanim czarne jej użyją; bez tej ochrony …Ne4 staje się trwałym przeciwwagą. Cichy ruch chroni równowagę całego systemu.",
-        "5": "Nxe4! zaczyna właściwą sekwencję. Po …dxe4, Bxe4 odzyskuje piona i białe zachowują czystego dodatkowego piona centralnego. Skoczek d2 nie był bierny — pilnował drzwi systemu.",
-        "6": "Mur stoi na czarnych polach, więc goniec jasnych pól ma mało miejsca, a e4 nie ma pionowej ochrony. Akceptujesz obie wady, bo e5, atak na króla i solidne centrum rekompensują.",
-        "9": "Ne5! jest sednem całej struktury. Twoje piony strzegą pola, żaden pion nie przepędzi skoczka, a atak zaczyna krążyć wokół h7."
-      },
-      "options": {
-        "2": [
-          "Zostawia pole c3 wolne dla piona, co jest tu jego głównym zadaniem",
-          "Pilnuje e4, więc czarne nie postawią tam skoczka za darmo",
-          "Wspiera natychmiastowe pchnięcie e3-e4, by otworzyć centrum"
-        ],
-        "6": [
-          "Pion f4 osłabia przekątną g1-a7 przed królem",
-          "Goniec c1 jest zły, a e4 trwałą dziurą",
-          "Goniec d3 jest odcięty przez piony d4 i e3"
-        ]
-      },
-      "notes": {
-        "8": {
-          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
-          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
-          "4": "Bd3 przed murem: goniec już patrzy na h7.",
-          "6": "f4 jest murem. Kontroluje e5, pole które twój skoczek chce posiąść.",
-          "8": "c3 utrzymuje d4, gdy czarne atakują je przez …c5.",
-          "10": "Królewski skoczek rozwija się za murem i dodaje kolejną osłonę e5.",
-          "12": "Zrób roszadę przed atakiem: wieża może potem wejść trzecim rzędem.",
-          "14": "Drugi skoczek wybiera d2, bo c3 należy do piona. Z d2 pilnuje e4."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "1": "Czarne najpierw zajmują centrum; wcześnie angażują piona d, a e3 spokojnie wzmacnia twoją własną centralną cegłę.",
-          "3": "Czarne rozwijają się i walczą o e4; jeszcze nie atakują d4, więc Bd3 celuje w skrzydło królewskie.",
-          "5": "Czarne wspierają d5 i uwalniają gońca f8; goniec c8 zostaje zamknięty, a f4 przejmuje kontrolę nad e5.",
-          "7": "Czarne atakują twoją podstawę d4, zanim dokończysz mur; tworzą napięcie w centrum, a c3 trzyma cegły razem.",
-          "9": "Czarne zwiększają presję na d4 i patrzą na e5; tracą kolejne tempo, a Nf3 broni i kończy rozwój.",
-          "11": "Czarne rozwijają się defensywnie i przygotowują roszadę; wybierają pasywność zamiast natychmiastowej kontrgry, więc robisz roszadę z nienaruszonym murem.",
-          "13": "Czarne zabezpieczają króla, zanim zaatakują; dają też twojemu gońcowi wyraźny cel, a Nbd2 kryje e4.",
-          "15": "Czarne wzmacniają c5 i obserwują f4 z c7; hetman angażuje się wcześnie, a Ne5 zaraz zgarnia nagrodę muru."
-        }
+        "1": "Cxe4! dxe4 Axe4 odzyskuje pionka i zachowuje czyste centrum. Cd2 nigdy nie był bierny — strzegł frontowych drzwi.",
+        "2": "Ce5! jest sensem całego muru: pionki go strzegą, żaden pion go nie goni, a atak zaczyna wirować wokół h7."
       }
     },
     "stonewall-2": {
       "title": "Plany Stonewall: podnieś i przełam",
       "intro": "Gdy mur stoi, partia staje się ćwiczeniem timingu. Podnieś wieżę, osadź skoczka, wybierz właściwe bicie i poznaj moment, gdy przełamanie e4 wygrywa z wolnym atakiem.",
       "steps": [
-        "Pierwsza stacja ataku to Ne5. Atakuje f7, c6 i g6, ale jego prawdziwą wartością jest przestrzeń: czarne figury muszą się wokół niego wykręcać. Nie bój się wymiany — odbicie często przekształca mur na twoją korzyść.",
-        "Dlaczego bicie na e5 może pomóc atakowi białych?",
-        "Podniesienie wieży to podpis Stonewalla. Ponieważ pion f wyszedł naprzód, wieża może wejść na f3 i zjechać na h3. Nagle h7 jest bite przez wieżę, gońca i wkrótce hetmana.",
-        "Czarne osłabiły króla przez …g6. Przełam centrum w idealnym momencie.",
-        "Czarne właśnie rzuciły wyzwanie d4 przez …c5. Daj muru brakującą cegłę.",
-        "Dlaczego c3 jest zwykle lepsze niż bicie na c5?",
-        "Jeśli czarne nigdy nie stawiają piona na d5, mur nie ma się o co oprzeć. Zmień bieg: c3 podpiera centrum, potem e4 i e5 zdobywają przestrzeń. System jest strukturą, nie religią.",
-        "Co powinieneś zrobić przed rozpoczęciem ofiary Stonewall?",
-        "Dotrzyj tam sam: zbuduj mur, osadź skoczka i podnieś wieżę z pozycji początkowej.",
-        "Podniesienie wieży odciągnęło czarnego skoczka. Dokończ obliczenie ataku."
+        "f4 zwalnia f3: wieża wspina się Tf3–h3, wszystkie oczy na h7.",
+        "Czarne łatały króla. Otwórz: e4!",
+        "…c5 uderza w podstawę. Zamuruj dziurę: c3!",
+        "Wieża uniesiona, obrońca zniknął. Inkasuj: Axh7+!",
+        "Wieża na h8, król ucieka: Cg6 utrzymuje ucisk."
       ],
       "why": {
-        "1": "Po fxe5 pion nie jest już z tyłu na f4: to klin wbity w obóz czarnych. Jeśli skoczek musi odejść z f6, h7 traci najlepszego strażnika, a atak hetmana i gońca staje się realny.",
-        "3": "e4! jest ukrytym drugim planem. Gdy czarne tracą czas na łatanie króla, centrum jest słabo bronione. Otwarcie aktywuje ciche figury za murem, zanim czarne się zorganizują.",
-        "4": "c3! wzmacnia d4 zamiast rozładowywać napięcie. Stonewall działa tylko wtedy, gdy centralna cegła stoi; potem rozwijasz się spokojnie i wybierasz właściwe odbicie później.",
-        "5": "Twój pion d4 jest sercem muru. Wymiana bez potrzeby pozwala czarnym odbić figurą rozwijającą się i otwiera grę, gdy twoje figury atakujące wciąż są w domu.",
-        "7": "Atak Stonewall działa, gdy obrońcy znikają, zwykle skoczek f6, oraz gdy ciężkie figury naprawdę mogą dotrzeć do linii h. Bez tych faktów ofiara tylko oddaje materiał.",
-        "9": "Bxh7+! otwiera króla, bo wieża może wejść z szachem. Rh3+ zmusza go do powrotu, a Ng6 atakuje hetmana, zaciskając siatkę matową."
-      },
-      "options": {
-        "1": [
-          "Pion f odbija, przepędza obrońców z f6 i zostawia klin na e5",
-          "Bicie pionem d daje białym wolne pole d4 dla skoczka",
-          "Wymienia najlepszą lekką figurę czarnych i upraszcza grę w stronę końcówki"
-        ],
-        "5": [
-          "Bicie daje czarnym darmowy rozwój i usuwa kontrolę centrum białych",
-          "dxc5 jest złe głównie dlatego, że białe nie utrzymają potem dodatkowego piona",
-          "c3 przygotowuje b2-b4, by białe mogły przenieść grę na skrzydło hetmańskie"
-        ],
-        "7": [
-          "Sprawdzić, czy h7 naprawdę ma mało obrońców i czy hetman lub wieża mogą dołączyć",
-          "Najpierw wyprowadzić gońca c1, by wszystkie białe figury były w pełni rozwinięte",
-          "Policzyć materiał: poświęcać tylko, gdy odzyskasz figurę w ciągu dwóch ruchów"
-        ]
-      },
-      "notes": {
-        "8": {
-          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
-          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
-          "4": "Bd3 przed murem: goniec już patrzy na h7.",
-          "6": "f4 jest murem. Kontroluje e5, pole które twój skoczek chce posiąść.",
-          "8": "c3 utrzymuje d4, gdy czarne atakują je przez …c5.",
-          "10": "Królewski skoczek rozwija się za murem i dodaje kolejną osłonę e5.",
-          "12": "Zrób roszadę przed atakiem: wieża może potem wejść trzecim rzędem.",
-          "14": "Drugi skoczek wybiera d2, bo c3 należy do piona. Z d2 pilnuje e4.",
-          "16": "Osadź skoczka na e5. To pierwsza stacja ataku, dla której zbudowano mur.",
-          "18": "Wieża wchodzi na f3, ponieważ pion f zwolnił pole. Następne jest h3."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "1": "Czarne najpierw zajmują centrum; wcześnie angażują piona d, a e3 spokojnie wzmacnia twoją własną centralną cegłę.",
-          "3": "Czarne rozwijają się i walczą o e4; jeszcze nie atakują d4, więc Bd3 celuje w skrzydło królewskie.",
-          "5": "Czarne wspierają d5 i uwalniają gońca f8; goniec c8 zostaje zamknięty, a f4 przejmuje kontrolę nad e5.",
-          "7": "Czarne atakują twoją podstawę d4, zanim dokończysz mur; tworzą napięcie w centrum, a c3 trzyma cegły razem.",
-          "9": "Czarne zwiększają presję na d4 i patrzą na e5; tracą kolejne tempo, a Nf3 broni i kończy rozwój.",
-          "11": "Czarne rozwijają się defensywnie i przygotowują roszadę; wybierają pasywność zamiast natychmiastowej kontrgry, więc robisz roszadę z nienaruszonym murem.",
-          "13": "Czarne zabezpieczają króla, zanim zaatakują; dają też twojemu gońcowi wyraźny cel, a Nbd2 kryje e4.",
-          "15": "Czarne wzmacniają c5 i obserwują f4 z c7; hetman angażuje się wcześnie, a Ne5 zaraz zgarnia nagrodę muru.",
-          "17": "Czarne bronią c6 i kończą rozwój; goniec pozostaje pasywny, a Rf3 rozpoczyna podniesienie wieży, które przygotował twój mur."
-        }
+        "1": "e4! jest drugim planem muru. Czarne straciły ruchy na …g6; otwórz centrum teraz, zanim figury się zorganizują.",
+        "2": "c3! trzyma d4 zamiast wymieniać. Mur działa tylko, dopóki jego centralna cegła stoi; potem rozwijaj się spokojnie.",
+        "3": "Axh7+! otwiera króla, bo Th3+ następuje z szachem. Potem Cg6 atakuje hetmana, a sieć mata się zacieśnia."
       }
     },
     "stonewall-3": {
       "title": "Pułapki i polowania na króla Stonewall",
       "intro": "Taktyki Stonewall karzą wciąż ten sam błąd: czarne usuwają obrońcę z f6, gdy goniec, skoczek, hetman lub wieża patrzą na h7. Poznaj zakończenia.",
       "steps": [
-        "Alarmy brzmią: biały skoczek jest na g5, goniec widzi h7, czarny pion f się ruszył, a skoczek z f6 zniknął. Król wygląda na zroszowanego, ale jego mur jest pełen pęknięć.",
-        "Otwórz króla. Uruchom mechanizm greckiego daru.",
-        "Dokończ rachunek. Czarne próbują zyskać czas pionem d.",
-        "Twoja wieża już jest na h3, a czarne zabrały piona e5. Ukarcz pustą linię h.",
-        "Czarne próbowały zamknąć hetmana przez …g6 i …f6. Zburz ten mur.",
-        "Co łączy zwycięskie taktyki Stonewall?",
-        "Nie zakochuj się w ofierze. Jeśli czarne trzymają skoczka na f6, kontrolują h7 albo blokują gońca, najpierw popraw najsłabszą figurę — często gońca c1 — i czekaj na sygnał.",
-        "Dotrzyj tam sam: osiągnij pozycję ataku hetmanem i skoczkiem, która czyni Nxg6 możliwym.",
-        "Czarna wieża jest związana na f7, a goniec się cofnął. Rozerwij centrum."
+        "Skoczek na g5 strzeże h7, obrońca f6 zniknął: król jest nagi.",
+        "Otwórz króla: Axh7+!",
+        "Dokończ: zignoruj …d3, mat szybciej.",
+        "Wieża na h3, pusta linia h: Axh7+!",
+        "Czarne zamurowały hetmana. Rozerwij: Cxg6!",
+        "Centralny obrońca przeciążony. Otwórz: f5!",
+        "Centrum rozerwane: e6 pada, król wciąż się dusi."
       ],
       "why": {
-        "1": "Bxh7+! usuwa ostatniego piona przed królem. Czarne nie mogą go zbić, bo skoczek g5 broni h7, więc król musi cofnąć się do rogu — dokładnie tam, gdzie chce go zakończenie.",
-        "2": "Qh5! ignoruje dywersję, bo mat jest szybszy. Bg6+ ściąga króla z powrotem, a Qh7 kończy: hetmana osłania skoczek na g5.",
-        "3": "Goniec nie musi przeżyć. Bxh7+ i Bg6+ czyszczą drogę hetmanowi, podczas gdy wieża czeka na h3. Gdy goniec zasłania na g5, Qh7 nadal jest matem, bo cała linia h należy do ciebie.",
-        "4": "Nxg6! rozrywa czarne pola wokół króla. Czarne wolą Rf7 od zbicia skoczka, ale teraz Rf3 dodaje ciężką artylerię. Atak trwa, bo wszystkie figury już tam celowały.",
-        "5": "Wzór to koordynacja plus brak obrony. Jeśli skoczek wciąż broni h7 z f6 albo …f5 może zablokować gońca, zwolnij. Jeśli ci obrońcy znikają, policz ofiarę.",
-        "8": "f5! atakuje obrońcę e6, gdy hetman i skoczek duszą króla. Po otwarciu centrum rozproszone czarne figury nie obronią obu skrzydeł."
-      },
-      "options": {
-        "5": [
-          "Obrońca z f6 znika, a kilka białych figur już celuje w króla",
-          "Czarne zagrały już ...g6, więc ciemne pola są automatycznie stracone",
-          "Białe najpierw wymieniają złego gońca c1, a potem atak toczy się niemal sam"
-        ]
-      },
-      "notes": {
-        "7": {
-          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
-          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
-          "4": "Bd3 przed murem: goniec już patrzy na h7.",
-          "6": "f4 jest murem. Kontroluje e5, pole które twój skoczek chce posiąść.",
-          "8": "c3 utrzymuje d4, gdy czarne atakują je przez …c5.",
-          "10": "Królewski skoczek rozwija się za murem i dodaje kolejną osłonę e5.",
-          "12": "Zrób roszadę przed atakiem: wieża może potem wejść trzecim rzędem.",
-          "14": "Drugi skoczek wybiera d2, bo c3 należy do piona. Z d2 pilnuje e4.",
-          "16": "Osadź skoczka na e5. To pierwsza stacja ataku, dla której zbudowano mur.",
-          "18": "Hetman dołącza do ataku przed wieżą. Czarne już muszą martwić się o h7.",
-          "20": "Wejdź na h6: hetman unieruchamia g6 i czeka na taktyczny sygnał."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "1": "Czarne najpierw zajmują centrum; wcześnie angażują piona d, a e3 spokojnie wzmacnia twoją własną centralną cegłę.",
-          "3": "Czarne rozwijają się i walczą o e4; jeszcze nie atakują d4, więc Bd3 celuje w skrzydło królewskie.",
-          "5": "Czarne wspierają d5 i uwalniają gońca f8; goniec c8 zostaje zamknięty, a f4 przejmuje kontrolę nad e5.",
-          "7": "Czarne atakują twoją podstawę d4, zanim dokończysz mur; tworzą napięcie w centrum, a c3 trzyma cegły razem.",
-          "9": "Czarne zwiększają presję na d4 i patrzą na e5; tracą kolejne tempo, a Nf3 broni i kończy rozwój.",
-          "11": "Czarne rozwijają się defensywnie i przygotowują roszadę; wybierają pasywność zamiast natychmiastowej kontrgry, więc robisz roszadę z nienaruszonym murem.",
-          "13": "Czarne zabezpieczają króla, zanim zaatakują; dają też twojemu gońcowi wyraźny cel, a Nbd2 kryje e4.",
-          "15": "Czarne wzmacniają c5 i obserwują f4 z c7; hetman angażuje się wcześnie, a Ne5 zaraz zgarnia nagrodę muru.",
-          "17": "Czarne cofają skoczka, by bronić g7 i zakwestionować e5; porzucają f6, więc Qh5 wykorzystuje brakującego obrońcę.",
-          "19": "Czarne odpychają hetmana i zasłaniają h7; osłabiają ciemne pola, więc Qh6 obiera tę słabość na cel.",
-          "21": "Czarne atakują twojego skoczka i otwierają pole ucieczki; odsłaniają e6 i g6, dokładnie to, co karze twoja następna taktyka."
-        }
+        "1": "Axh7+! usuwa ostatniego pionka-tarczę. Kxh7 jest niemożliwe — Cg5 strzeże h7 — więc król cofa się na h8.",
+        "2": "Dh5! ignoruje dystrakcję — mat jest szybszy. Ag6+ odciąga króla z powrotem, Dh7 kończy, strzeżona przez Cg5.",
+        "3": "Axh7+ Kh8 Ag6+ Kg8 czyści drogę hetmana, gdy Wh3 czeka. Nawet blokujące …Ag5 nie pomaga: Dh7 matuje na Twojej linii.",
+        "4": "Cxg6! rozrywa czarne pola. Czarne chowają wieżę na f7 zamiast brać skoczka, lecz Tf3 dokłada się następny.",
+        "5": "f5! uderza obrońcę e6, gdy hetman i skoczek duszą króla. Otwarte centrum — nieskoordynowane figury nie pokryją obu skrzydeł."
       }
     },
     "stonewall-setup": {
       "title": "Zbuduj Stonewall od pierwszego ruchu",
       "intro": "Mur staje się twój dopiero wtedy, gdy twoje ręce potrafią go zbudować. Zagraj go od pierwszego ruchu: najpierw z prowadzeniem, potem z pamięci, a następnie przeciwko obronnym kolejnościom zmieniającym rytm.",
       "steps": [
-        "To jest cel: piony na c3, d4, e3 i f4, skoczki na d2 i f3, goniec na d3, bezpieczny król. Osiem ruchów białych. Teraz zbuduj to sam.",
-        "Zagraj cały mur — podążaj za strzałkami i czytaj, dlaczego każdy ruch ma znaczenie.",
-        "Teraz z pamięci. Ten sam mur, bez strzałek.",
-        "Dlaczego w tym ustawieniu f4 jest przed Nf3?",
-        "Czarne wybierają …g6 bez …d5. Podążaj za strzałkami: Stonewall zamienia się w zdobycz przestrzeni w centrum.",
-        "Kolejność z …g6 z pamięci.",
-        "Czarne rozwijają …Be7 przed …c5. Z pamięci — ten sam mur, inny rytm.",
-        "Czarne używają aktywniejszego …Bd6. Z pamięci — zachowaj te same priorytety.",
-        "Czarne fianchettują przez …b6 po …c5. Z pamięci — mur się nie zmienia.",
-        "Zbudowałeś go na pięć sposobów. Przeciw …d5 mur to f4-e3-d4-c3; przeciw …g6 bez …d5 przełącz się na e4. Potem poznasz zastosowanie muru."
+        "Mur: pionki c3–d4–e3–f4, skoczki d2/f3, goniec d3 celujący w h7.",
+        "Zbuduj cały mur od pierwszego ruchu, prowadzony.",
+        "Ten sam mur, z pamięci.",
+        "Bez …d5? Prowadzone: zamień plan f4 na zdobycie e4.",
+        "Porządek …g6, z pamięci.",
+        "Opóźniony timing …c5, z pamięci.",
+        "Aktywny porządek …Ad6, z pamięci.",
+        "Porządek …b6, z pamięci.",
+        "Pięć dróg, jeden mur: f4 przeciw …d5, e4 bez niego."
       ],
-      "why": {
-        "3": "Pion idący o dwa pola przechodzi przez f3. Gdy skoczek stoi tam, f2-f4 jest niemożliwe, więc mur trzeba zbudować przed rozwinięciem skoczka."
-      },
-      "options": {
-        "3": [
-          "Skoczek na f3 stałby na drodze piona do f4",
-          "f4 natychmiast matuje czarnego króla",
-          "Skoczek zawsze musi wyjść przed każdym ruchem piona"
-        ]
-      },
       "notes": {
         "1": {
-          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
-          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
-          "4": "Bd3 przed murem: goniec już patrzy na h7.",
-          "6": "f4 jest murem. Kontroluje e5, pole które twój skoczek chce posiąść.",
-          "8": "c3 utrzymuje d4, gdy czarne atakują je przez …c5.",
-          "10": "Królewski skoczek rozwija się za murem i dodaje kolejną osłonę e5.",
-          "12": "Zrób roszadę przed atakiem: wieża może potem wejść trzecim rzędem.",
-          "14": "Drugi skoczek wybiera d2, bo c3 należy do piona. Z d2 pilnuje e4."
+          "0": "d4 najpierw bierze centrum — mur potrzebuje na początek centralnej cegły.",
+          "2": "e3 wzmacnia d4 i otwiera gońca celującego w czarnego króla.",
+          "4": "Ad3 przed murem: goniec już patrzy na h7.",
+          "6": "f4 jest murem: kontroluje e5, wymarzone pole Twojego skoczka.",
+          "8": "c3 utrzymuje d4, gdy Czarne atakują je …c5.",
+          "10": "Cf3 rozwija się za murem i dokłada strażnika do e5.",
+          "12": "Rokuj przed atakiem: wieża później wspnie się na trzeciej linii.",
+          "14": "Cbd2, bo c3 należy do pionka; z d2 strzeże e4."
         },
         "2": {
-          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
-          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
-          "4": "Bd3 przed murem: goniec już patrzy na h7.",
-          "6": "f4 jest murem. Kontroluje e5, pole które twój skoczek chce posiąść.",
-          "8": "c3 utrzymuje d4, gdy czarne atakują je przez …c5.",
-          "10": "Królewski skoczek rozwija się za murem i dodaje kolejną osłonę e5.",
-          "12": "Zrób roszadę przed atakiem: wieża może potem wejść trzecim rzędem.",
-          "14": "Drugi skoczek wybiera d2, bo c3 należy do piona. Z d2 pilnuje e4."
+          "0": "d4 najpierw bierze centrum — mur potrzebuje na początek centralnej cegły.",
+          "2": "e3 wzmacnia d4 i otwiera gońca celującego w czarnego króla.",
+          "4": "Ad3 przed murem: goniec już patrzy na h7.",
+          "6": "f4 jest murem: kontroluje e5, wymarzone pole Twojego skoczka.",
+          "8": "c3 utrzymuje d4, gdy Czarne atakują je …c5.",
+          "10": "Cf3 rozwija się za murem i dokłada strażnika do e5.",
+          "12": "Rokuj przed atakiem: wieża później wspnie się na trzeciej linii.",
+          "14": "Cbd2, bo c3 należy do pionka; z d2 strzeże e4."
+        },
+        "3": {
+          "0": "d4 najpierw bierze centrum — mur potrzebuje na początek centralnej cegły.",
+          "2": "e3 wzmacnia d4 i otwiera gońca celującego w czarnego króla.",
+          "4": "Ad3 przed murem: goniec już patrzy na h7.",
+          "6": "Tu nie f4: bez …d5 c3 wspiera d4 i przygotowuje e4.",
+          "8": "Cd2 nadal przychodzi, kryjąc e4 i c4.",
+          "10": "Bez …d5 zapomnij o f4: e4 to właściwe zdobycie przestrzeni."
         },
         "4": {
-          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
-          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
-          "4": "Bd3 przed murem: goniec już patrzy na h7.",
-          "6": "Nie f4 w tym miejscu: bez …d5 mur nie ma celu, więc c3 wspiera d4 i przygotowuje zajęcie przestrzeni przez e4.",
-          "8": "Skoczek i tak idzie na d2, kryjąc e4 i c4.",
-          "10": "Bez czarnego piona na d5 zapomnij o f4: e4 jest właściwą zdobyczą przestrzeni."
+          "0": "d4 najpierw bierze centrum — mur potrzebuje na początek centralnej cegły.",
+          "2": "e3 wzmacnia d4 i otwiera gońca celującego w czarnego króla.",
+          "4": "Ad3 przed murem: goniec już patrzy na h7.",
+          "6": "Tu nie f4: bez …d5 c3 wspiera d4 i przygotowuje e4.",
+          "8": "Cd2 nadal przychodzi, kryjąc e4 i c4.",
+          "10": "Bez …d5 zapomnij o f4: e4 to właściwe zdobycie przestrzeni."
         },
         "5": {
-          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
-          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
-          "4": "Bd3 przed murem: goniec już patrzy na h7.",
-          "6": "Nie f4 w tym miejscu: bez …d5 mur nie ma celu, więc c3 wspiera d4 i przygotowuje zajęcie przestrzeni przez e4.",
-          "8": "Skoczek i tak idzie na d2, kryjąc e4 i c4.",
-          "10": "Bez czarnego piona na d5 zapomnij o f4: e4 jest właściwą zdobyczą przestrzeni."
+          "0": "d4 najpierw bierze centrum — mur potrzebuje na początek centralnej cegły.",
+          "2": "e3 wzmacnia d4 i otwiera gońca celującego w czarnego króla.",
+          "4": "Ad3 przed murem: goniec już patrzy na h7.",
+          "6": "f4 jest murem: kontroluje e5, wymarzone pole Twojego skoczka.",
+          "8": "Nie automatyczne c3: d4 jest bezpieczne, więc najpierw Cf3.",
+          "10": "Rokuj teraz; zachowaj c3 na moment, gdy …c5 naprawdę zaatakuje d4.",
+          "12": "c3 utrzymuje d4, gdy Czarne atakują je …c5.",
+          "14": "Cbd2, bo c3 należy do pionka; z d2 strzeże e4."
         },
         "6": {
-          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
-          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
-          "4": "Bd3 przed murem: goniec już patrzy na h7.",
-          "6": "f4 jest murem. Kontroluje e5, pole które twój skoczek chce posiąść.",
-          "8": "Nie automatyczne c3: d4 nie jest jeszcze atakowane, więc Nf3 rozwija się pierwszy; c3 pojawia się dokładnie wtedy, gdy nadchodzi …c5.",
-          "10": "Gdy d4 wciąż nie jest atakowane, zrób teraz roszadę; c3 zostaje zachowane na moment, gdy …c5 naprawdę zaatakuje twoją podstawę.",
-          "12": "c3 utrzymuje d4, gdy czarne atakują je przez …c5.",
-          "14": "Drugi skoczek wybiera d2, bo c3 należy do piona. Z d2 pilnuje e4."
+          "0": "d4 najpierw bierze centrum — mur potrzebuje na początek centralnej cegły.",
+          "2": "e3 wzmacnia d4 i otwiera gońca celującego w czarnego króla.",
+          "4": "Ad3 przed murem: goniec już patrzy na h7.",
+          "6": "f4 jest murem: kontroluje e5, wymarzone pole Twojego skoczka.",
+          "8": "Nie automatyczne c3: d4 jest bezpieczne, więc najpierw Cf3.",
+          "10": "Rokuj teraz; zachowaj c3 na moment, gdy …c5 naprawdę zaatakuje d4.",
+          "12": "c3 utrzymuje d4, gdy Czarne atakują je …c5.",
+          "14": "Cbd2, bo c3 należy do pionka; z d2 strzeże e4."
         },
         "7": {
-          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
-          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
-          "4": "Bd3 przed murem: goniec już patrzy na h7.",
-          "6": "f4 jest murem. Kontroluje e5, pole które twój skoczek chce posiąść.",
-          "8": "Nie automatyczne c3: d4 nie jest jeszcze atakowane, więc Nf3 rozwija się pierwszy; c3 pojawia się dokładnie wtedy, gdy nadchodzi …c5.",
-          "10": "Gdy d4 wciąż nie jest atakowane, zrób teraz roszadę; c3 zostaje zachowane na moment, gdy …c5 naprawdę zaatakuje twoją podstawę.",
-          "12": "c3 utrzymuje d4, gdy czarne atakują je przez …c5.",
-          "14": "Drugi skoczek wybiera d2, bo c3 należy do piona. Z d2 pilnuje e4."
-        },
-        "8": {
-          "0": "d4 najpierw zajmuje centrum: mur potrzebuje centralnej cegły.",
-          "2": "e3 wzmacnia d4 i otwiera gońca, który spojrzy na czarnego króla.",
-          "4": "Bd3 przed murem: goniec już patrzy na h7.",
-          "6": "f4 jest murem. Kontroluje e5, pole które twój skoczek chce posiąść.",
-          "8": "c3 utrzymuje d4, gdy czarne atakują je przez …c5.",
-          "10": "Królewski skoczek rozwija się za murem i dodaje kolejną osłonę e5.",
-          "12": "Zrób roszadę przed atakiem: wieża może potem wejść trzecim rzędem.",
-          "14": "Drugi skoczek wybiera d2, bo c3 należy do piona. Z d2 pilnuje e4."
+          "0": "d4 najpierw bierze centrum — mur potrzebuje na początek centralnej cegły.",
+          "2": "e3 wzmacnia d4 i otwiera gońca celującego w czarnego króla.",
+          "4": "Ad3 przed murem: goniec już patrzy na h7.",
+          "6": "f4 jest murem: kontroluje e5, wymarzone pole Twojego skoczka.",
+          "8": "c3 utrzymuje d4, gdy Czarne atakują je …c5.",
+          "10": "Cf3 rozwija się za murem i dokłada strażnika do e5.",
+          "12": "Rokuj przed atakiem: wieża później wspnie się na trzeciej linii.",
+          "14": "Cbd2, bo c3 należy do pionka; z d2 strzeże e4."
         }
       },
       "theirNotes": {
         "1": {
-          "1": "Czarne najpierw zajmują centrum; wcześnie angażują piona d, a e3 spokojnie wzmacnia twoją własną centralną cegłę.",
-          "3": "Czarne rozwijają się i walczą o e4; jeszcze nie atakują d4, więc Bd3 celuje w skrzydło królewskie.",
-          "5": "Czarne wspierają d5 i uwalniają gońca f8; goniec c8 zostaje zamknięty, a f4 przejmuje kontrolę nad e5.",
-          "7": "Czarne atakują twoją podstawę d4, zanim dokończysz mur; tworzą napięcie w centrum, a c3 trzyma cegły razem.",
-          "9": "Czarne zwiększają presję na d4 i patrzą na e5; tracą kolejne tempo, a Nf3 broni i kończy rozwój.",
-          "11": "Czarne rozwijają się defensywnie i przygotowują roszadę; wybierają pasywność zamiast natychmiastowej kontrgry, więc robisz roszadę z nienaruszonym murem.",
-          "13": "Czarne zabezpieczają króla, zanim zaatakują; dają też twojemu gońcowi wyraźny cel, a Nbd2 kryje e4.",
-          "15": "Czarne wzmacniają c5 i obserwują f4 z c7; hetman angażuje się wcześnie, a Ne5 zaraz zgarnia nagrodę muru."
+          "1": "Czarne wcześnie biorą centrum; e3 cicho wzmacnia Twoją cegłę.",
+          "3": "Czarne walczą o e4, ale jeszcze nie wyzywają d4.",
+          "5": "Czarne uwalniają gońca f8; goniec z c8 się zamyka. Graj f4.",
+          "7": "Czarne atakują d4, zanim mur się domknie; c3 trzyma cegły razem.",
+          "9": "Czarne patrzą na e5 i znów naciskają d4; Cf3 broni i rozwija się.",
+          "11": "Czarne rozwijają się biernie; rokuj przy nienaruszonym murze.",
+          "13": "Czarne rokują przed kontrgrą; Cbd2 kryje e4.",
+          "15": "Czarne obserwują f4 z c7, hetman wcześnie związany; następny Ce5."
         },
         "2": {
-          "1": "Czarne najpierw zajmują centrum; wcześnie angażują piona d, a e3 spokojnie wzmacnia twoją własną centralną cegłę.",
-          "3": "Czarne rozwijają się i walczą o e4; jeszcze nie atakują d4, więc Bd3 celuje w skrzydło królewskie.",
-          "5": "Czarne wspierają d5 i uwalniają gońca f8; goniec c8 zostaje zamknięty, a f4 przejmuje kontrolę nad e5.",
-          "7": "Czarne atakują twoją podstawę d4, zanim dokończysz mur; tworzą napięcie w centrum, a c3 trzyma cegły razem.",
-          "9": "Czarne zwiększają presję na d4 i patrzą na e5; tracą kolejne tempo, a Nf3 broni i kończy rozwój.",
-          "11": "Czarne rozwijają się defensywnie i przygotowują roszadę; wybierają pasywność zamiast natychmiastowej kontrgry, więc robisz roszadę z nienaruszonym murem.",
-          "13": "Czarne zabezpieczają króla, zanim zaatakują; dają też twojemu gońcowi wyraźny cel, a Nbd2 kryje e4.",
-          "15": "Czarne wzmacniają c5 i obserwują f4 z c7; hetman angażuje się wcześnie, a Ne5 zaraz zgarnia nagrodę muru."
+          "1": "Czarne wcześnie biorą centrum; e3 cicho wzmacnia Twoją cegłę.",
+          "3": "Czarne walczą o e4, ale jeszcze nie wyzywają d4.",
+          "5": "Czarne uwalniają gońca f8; goniec z c8 się zamyka. Graj f4.",
+          "7": "Czarne atakują d4, zanim mur się domknie; c3 trzyma cegły razem.",
+          "9": "Czarne patrzą na e5 i znów naciskają d4; Cf3 broni i rozwija się.",
+          "11": "Czarne rozwijają się biernie; rokuj przy nienaruszonym murze.",
+          "13": "Czarne rokują przed kontrgrą; Cbd2 kryje e4.",
+          "15": "Czarne obserwują f4 z c7, hetman wcześnie związany; następny Ce5."
+        },
+        "3": {
+          "1": "Czarne opóźniają …d5 i oddają centrum; e3 buduje Twoje.",
+          "3": "Czarne fianchettują zamiast …d5; Ad3 nadal rozwija się z zamiarem.",
+          "5": "Czarne naciskają po długiej przekątnej, lecz opóźniają konfrontację; następuje c3.",
+          "7": "Czarne rokują bez zobowiązań; Cd2 chroni każdą centralną opcję.",
+          "9": "Czarne wspierają …e5, pozostając ciasno; e4 bierze wolną przestrzeń.",
+          "11": "Czarne kończą rozwój, wciąż bierne; Twoje centrum już rządzi."
         },
         "4": {
-          "1": "Czarne rozwijają się elastycznie i opóźniają...d5; ustępują przestrzeń w centrum, więc e3 przygotowuje twoją własną centralną budowę.",
-          "3": "Czarne wybierają fianchetto zamiast...d5; ustępują przestrzeń w centrum, więc Bd3 nadal rozwija się z zamiarem ataku.",
-          "5": "Czarne naciskają centrum z długiej diagonali; opóźniają bezpośrednią konfrontację, a c3 przygotowuje elastyczną ekspansję.",
-          "7": "Czarne robią roszadę, zanim zdecydują o centrum; to niewiele zdradza, więc Nd2 chroni każdą centralną opcję.",
-          "9": "Czarne wspierają...e5, nie blokując gońca; pozostają w ciasnocie, a e4 zajmuje wolną przestrzeń w centrum.",
-          "11": "Czarne kończą rozwój i wspierają...e5; pozostają pasywne, a twoje szerokie centrum już dyktuje grę."
+          "1": "Czarne opóźniają …d5 i oddają centrum; e3 buduje Twoje.",
+          "3": "Czarne fianchettują zamiast …d5; Ad3 nadal rozwija się z zamiarem.",
+          "5": "Czarne naciskają po długiej przekątnej, lecz opóźniają konfrontację; następuje c3.",
+          "7": "Czarne rokują bez zobowiązań; Cd2 chroni każdą centralną opcję.",
+          "9": "Czarne wspierają …e5, pozostając ciasno; e4 bierze wolną przestrzeń.",
+          "11": "Czarne kończą rozwój, wciąż bierne; Twoje centrum już rządzi."
         },
         "5": {
-          "1": "Czarne rozwijają się elastycznie i opóźniają...d5; ustępują przestrzeń w centrum, więc e3 przygotowuje twoją własną centralną budowę.",
-          "3": "Czarne wybierają fianchetto zamiast...d5; ustępują przestrzeń w centrum, więc Bd3 nadal rozwija się z zamiarem ataku.",
-          "5": "Czarne naciskają centrum z długiej diagonali; opóźniają bezpośrednią konfrontację, a c3 przygotowuje elastyczną ekspansję.",
-          "7": "Czarne robią roszadę, zanim zdecydują o centrum; to niewiele zdradza, więc Nd2 chroni każdą centralną opcję.",
-          "9": "Czarne wspierają...e5, nie blokując gońca; pozostają w ciasnocie, a e4 zajmuje wolną przestrzeń w centrum.",
-          "11": "Czarne kończą rozwój i wspierają...e5; pozostają pasywne, a twoje szerokie centrum już dyktuje grę."
+          "1": "Czarne wcześnie biorą centrum; e3 cicho wzmacnia Twoją cegłę.",
+          "3": "Czarne walczą o e4, ale jeszcze nie wyzywają d4.",
+          "5": "Czarne uwalniają gońca f8; goniec z c8 się zamyka. Graj f4.",
+          "7": "Czarne trzymają …c5 w rezerwie, dając tempo; Cf3 kontynuuje normalnie.",
+          "9": "Czarne rokują przed napięciem; król bezpieczny, lecz unieruchomiony. Rokuj też.",
+          "11": "Czarne późno atakują d4; opóźnione napięcie kosztuje czas. Odpowiedz c3.",
+          "13": "Czarne wzmacniają atak, skrzydło królewskie bierne; Cbd2 kończy układ.",
+          "15": "Czarne obserwują f4 z c7, hetman wcześnie związany; następny Ce5."
         },
         "6": {
-          "1": "Czarne najpierw zajmują centrum; wcześnie angażują piona d, a e3 spokojnie wzmacnia twoją własną centralną cegłę.",
-          "3": "Czarne rozwijają się i walczą o e4; jeszcze nie atakują d4, więc Bd3 celuje w skrzydło królewskie.",
-          "5": "Czarne wspierają d5 i uwalniają gońca f8; goniec c8 zostaje zamknięty, a f4 przejmuje kontrolę nad e5.",
-          "7": "Czarne najpierw się rozwijają i trzymają...c5 w rezerwie; dają ci tempo, więc Nf3 kontynuuje normalny mur.",
-          "9": "Czarne robią roszadę, zanim otworzą napięcie w centrum; król jest bezpieczny, ale stał się celem, a twoja roszada utrzymuje budowę gładko.",
-          "11": "Czarne w końcu atakują d4 po roszadzie; opóźnione napięcie kosztuje czas, a c3 utrzymuje twoje centrum nietknięte.",
-          "13": "Czarne wzmacniają atak na centrum; zostawiają skrzydło królewskie pasywne, a Nbd2 chroni e4 i kończy ustawienie.",
-          "15": "Czarne wzmacniają c5 i obserwują f4 z c7; hetman angażuje się wcześnie, a Ne5 zaraz zgarnia nagrodę muru."
+          "1": "Czarne wcześnie biorą centrum; e3 cicho wzmacnia Twoją cegłę.",
+          "3": "Czarne walczą o e4, ale jeszcze nie wyzywają d4.",
+          "5": "Czarne uwalniają gońca f8; goniec z c8 się zamyka. Graj f4.",
+          "7": "Czarne wybierają aktywnego gońca na d6; rozwijaj dalej Cf3.",
+          "9": "Czarne rokują przed napięciem; król bezpieczny, lecz unieruchomiony. Rokuj też.",
+          "11": "Czarne późno atakują d4; opóźnione napięcie kosztuje czas. Odpowiedz c3.",
+          "13": "Czarne wzmacniają atak, skrzydło królewskie bierne; Cbd2 kończy układ.",
+          "15": "Czarne obserwują f4 z c7, hetman wcześnie związany; następny Ce5."
         },
         "7": {
-          "1": "Czarne najpierw zajmują centrum; wcześnie angażują piona d, a e3 spokojnie wzmacnia twoją własną centralną cegłę.",
-          "3": "Czarne rozwijają się i walczą o e4; jeszcze nie atakują d4, więc Bd3 celuje w skrzydło królewskie.",
-          "5": "Czarne wspierają d5 i uwalniają gońca f8; goniec c8 zostaje zamknięty, a f4 przejmuje kontrolę nad e5.",
-          "7": "Czarne wybierają aktywnego gońca i patrzą na twój mur; wystawiają gońca na centralne napięcie, więc Nf3 po prostu kontynuuje rozwój.",
-          "9": "Czarne robią roszadę, zanim otworzą napięcie w centrum; król jest bezpieczny, ale stał się celem, a twoja roszada utrzymuje budowę gładko.",
-          "11": "Czarne w końcu atakują d4 po roszadzie; opóźnione napięcie kosztuje czas, a c3 utrzymuje twoje centrum nietknięte.",
-          "13": "Czarne wzmacniają atak na centrum; zostawiają skrzydło królewskie pasywne, a Nbd2 chroni e4 i kończy ustawienie.",
-          "15": "Czarne wzmacniają c5 i obserwują f4 z c7; hetman angażuje się wcześnie, a Ne5 zaraz zgarnia nagrodę muru."
-        },
-        "8": {
-          "1": "Czarne najpierw zajmują centrum; wcześnie angażują piona d, a e3 spokojnie wzmacnia twoją własną centralną cegłę.",
-          "3": "Czarne rozwijają się i walczą o e4; jeszcze nie atakują d4, więc Bd3 celuje w skrzydło królewskie.",
-          "5": "Czarne wspierają d5 i uwalniają gońca f8; goniec c8 zostaje zamknięty, a f4 przejmuje kontrolę nad e5.",
-          "7": "Czarne atakują twoją podstawę d4, zanim dokończysz mur; tworzą napięcie w centrum, a c3 trzyma cegły razem.",
-          "9": "Czarne przygotowują...Bb7, by naciskać e4 i długą diagonalę; to spowalnia atak na d4, więc Nf3 rozwija się spokojnie.",
-          "11": "Czarne kierują gońca na e4 i centrum; to wolne, a roszada utrzymuje twoją budowę nietkniętą.",
-          "13": "Czarne kończą defensywnego gońca, gdy centrum pozostaje napięte; to pasywne, a Nbd2 dopełnia koordynację twoich figur.",
-          "15": "Czarne w końcu zabezpieczają króla; kontrgra przyszła za późno, a twój ukończony mur jest gotowy na Ne5."
+          "1": "Czarne wcześnie biorą centrum; e3 cicho wzmacnia Twoją cegłę.",
+          "3": "Czarne walczą o e4, ale jeszcze nie wyzywają d4.",
+          "5": "Czarne uwalniają gońca f8; goniec z c8 się zamyka. Graj f4.",
+          "7": "Czarne atakują d4, zanim mur się domknie; c3 trzyma cegły razem.",
+          "9": "Czarne powoli przygotowują …Ab7 przeciw e4; Cf3 rozwija się spokojnie.",
+          "11": "Czarne powoli celują w e4 i centrum; rokuj nietknięty.",
+          "13": "Czarne kończą defensywnego gońca, centrum wciąż napięte; Cbd2 koordynuje.",
+          "15": "Czarne późno rokują; Twój ukończony mur jest gotowy na Ce5."
         }
       }
     }

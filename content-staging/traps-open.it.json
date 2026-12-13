@@ -1,890 +1,304 @@
 {
-  "lessons": {
-    "traps-open-a": {
-      "title": "Trappole aperte I: Fegato Fritto, Traxler e i classici",
-      "intro": "Cinque trappole che ogni giocatore di 1.e4 e5 incontra. Per ciascuna: gioca tu la trappola, impara il segnale d’allarme, infliggi la punizione e percorri la via sicura come vittima.",
-      "steps": [
-        "Il sacrificio di cavallo del Bianco in f7 trascina fuori il tuo re, poi Df3+ infilza re e cavallo. Attento all'alfiere e al cavallo bianchi che puntano entrambi f7 prima di riprendere in d5. Prevenilo con 5…Ca5, attaccando l'alfiere prima che il sacrificio esista.",
-        "Gioca il Bianco e costruisci il Fegato Fritto a mano: guarda quanto sembra naturale ogni risposta nera.",
-        "Perché riprendere con 5…Cxd5 è così pericoloso per il Nero?",
-        "I neri hanno appena preso il pedone. Fai esplodere il Fegato Fritto.",
-        "Ora col Nero: rifiuta l’esca e prendi la via sicura — 5…Ca5, spacca il centro, caccia il cavallo.",
-        "…Axf2+ del Nero trascina fuori il tuo re, poi …Cxe4+ dà scacco e libera alla donna la strada verso h4. Attento all'alfiere nero che punta f2 e al cavallo in f6 pronto a saltare. Prevenilo giocando prima Axf7+, mai l'avido Cxf7.",
-        "Gioca il Nero. Il Traxler risponde al Fegato Fritto con un fuoco più grande: sacrifica in f2 e tira fuori il re.",
-        "Il Bianco sta per prendere in f7. Perché è il momento che il Nero vuole?",
-        "Il Bianco ha preso in f7. Ora il contrattacco: forchetta e caccia.",
-        "Ora col Bianco: non prendere in f7 col cavallo. Prima scacco con Axf7+, poi ritira: il Traxler non ha bersaglio.",
-        "Il Bianco cede la donna perché Axf7+ costringe il tuo re in e7 e Cd5 è matto. Attento alla donna che sembra gratis mentre i cavalli bianchi puntano ancora d5 e f7. Prevenilo cambiando in f3 quando h3 lo chiede.",
-        "Gioca il Bianco. Il matto di Legal è la trappola più antica degli scacchi: un sacrificio di donna travestito da errore.",
-        "Il Bianco ha appena preso in e5. Cosa deve impedire al Nero di prendere la donna?",
-        "Il Nero ha preso la donna. Dai il matto di Legal.",
-        "Ora col Nero: quando h3 pone la domanda, cambia in f3. Non ritirare in h5: è la mossa che rende sano il sacrificio di Legal.",
-        "La donna nera irrompe in g2, poi in e4, mentre il cavallo di d4 atterra in f3 per chiudere il matto. Attento al tuo cavallo che cattura e5 e f7 mentre il tuo re è ancora chiuso. Prevenilo cambiando il cavallo in d4 e arroccando invece di catturare.",
-        "Gioca il Nero. Il gambetto dello scellino offre un pedone, poi un altro: il cavallo avido è matto.",
-        "Il Bianco sta per prendere in f7. Perché quel secondo pedone è fatale?",
-        "Il Bianco ha preso il secondo pedone. Dagli matto.",
-        "Ora col Bianco: non prendere in e5. Cambia il cavallo, arrocca e lo scellino non ha attacco.",
-        "Aa3 controlla f8 così il tuo re non può arroccare, poi Ab5 e Te1+ trasformano il centro aperto in un attacco vincente. Attento al re non arroccato e ai pezzi scoperti in c3 dopo aver preso e4. Prevenilo evitando …Cxe4, cambiando in c3 e giocando …d5.",
-        "Gioca il Bianco. La trappola italiana di Greco invita …Cxe4, poi usa le linee aperte e il re non arroccato.",
-        "Il Nero sta per prendere in e4. Cosa deve allarmarlo?",
-        "Il Nero ha preso in c3. Scatena la trappola di Greco.",
-        "Ora col Nero: non prendere e4. Cambia in c3 e gioca …d5: la trappola di Greco non ha bersaglio."
-      ],
-      "why": {
-        "2": "Il cavallo in d5 non difende nulla che conti: dopo Cxf7! Rxf7 Df3+ il re nero deve marciare allo scoperto per salvare il cavallo — un re in e6 in apertura è un bersaglio, non un difensore.",
-        "3": "Il sacrificio trascina il re in f7, poi Df3+ colpisce re e cavallo. Il re nero deve passeggiare nel centro: da lì il tuo attacco si gioca da solo.",
-        "7": "Axf2+! è il punto del Traxler: Rxf2 Cxe4+ forchetta re e donna, e il re bianco è quello in pericolo. La forchetta bianca in f7 era più lenta.",
-        "8": "Cxe4+! forchetta re e donna; dopo Rg1, Dh4! rinnova l’attacco contro f2 e h2. Il controsacrificio del Traxler è più veloce della forchetta bianca.",
-        "12": "Dopo Dxd1??, Axf7+! Re7 Cd5# è forzato: il cavallo d5 copre ogni fuga e l’alfiere taglia g8. Il matto di Legal: la donna non era mai il premio.",
-        "13": "Axf7+! Re7 Cd5#: l’alfiere e il cavallo coprono ogni casa. Il sacrificio di donna era tutto il punto.",
-        "17": "Dxg2! apre la rete di matto: Tf1 Dxe4+ Ae2 Cf3#. I pedoni «gratis» hanno comprato alla donna nera un’autostrada verso il re bianco.",
-        "18": "Dxg2! Tf1 Dxe4+ Ae2 Cf3#: il cavallo f3 copre ogni fuga e la donna sigilla la scatola. Due pedoni erano un prezzo basso per il matto.",
-        "22": "O-O! ignora il cavallo: dopo …Cxc3 bxc3 Axc3, Aa3! impedisce l’arrocco e lascia il re nero sulle linee aperte. Il pedone in più non vale nulla.",
-        "23": "Aa3! chiude f8, quindi il Nero non può arroccare. Ab5 e Te1+ trasformano le linee aperte in un attacco vincente; la qualità non è mai contata."
-      },
-      "options": {
-        "2": [
-          "Il Bianco può sacrificare su f7 comunque: il cavallo sembra solo difendere",
-          "Non c’è pericolo: il cavallo si centralizza e difende tutto",
-          "Il pericolo è solo l’inchiodatura sulla colonna d"
-        ],
-        "7": [
-          "Cxf7 permette Axf2+!: il re è trascinato fuori e l’attacco è più veloce",
-          "Il cavallo in f7 resterà intrappolato dopo la cattura, quindi il Nero può semplicemente prenderlo alla mossa successiva",
-          "Il Nero deve difendere subito f7 perché il contrattacco è troppo lento una volta che il cavallo arriva"
-        ],
-        "12": [
-          "Axf7+! Re7 Cd5#: la donna era l’esca per un matto forzato",
-          "Il Nero vince la donna perché il cavallo non può sfuggire alla cattura",
-          "Il Nero può prendere; il re fugge via d8 dopo qualsiasi scacco d'alfiere"
-        ],
-        "17": [
-          "Dxg2! Tf1 Dxe4+ Ae2 Cf3#: il re è chiuso",
-          "Il Nero vince due pedoni, e la donna fugge prima che il Bianco possa coordinare il matto",
-          "Cf3 è impossibile perché il Bianco può parare lo scacco di donna e poi salvare tutto"
-        ],
-        "22": [
-          "O-O! mette il re al sicuro ed espone il cavallo e4: seguono bxc3 e Aa3",
-          "Il Nero vince un pedone perché il Bianco deve prima salvare il cavallo in e4",
-          "Aa3 attacca solo case vuote, quindi il Nero può arroccare prima che l'inchiodatura conti"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "Occupate il centro e liberate i pezzi.",
-          "2": "Il cavallo si sviluppa e attacca e5.",
-          "4": "Punta f7, la casa debole vicino al re nero.",
-          "6": "Il cavallo si unisce all’attacco su f7: questa è l’esca.",
-          "8": "Apri il centro e libera le linee: la trappola è carica."
-        },
-        "4": {
-          "9": "Colpisci prima l’alfiere: non riprendere mai in d5 col cavallo. Questo contraccolpo è la via sicura.",
-          "11": "Distruggi il centro bianco: l’attacco non parte mai.",
-          "15": "Caccia il cavallo prima che arrivi vicino al tuo re."
-        },
-        "6": {
-          "5": "Sviluppa e attacca e4: invita il Fegato Fritto.",
-          "7": "Il Traxler: ignora f7 e punta f2.",
-          "9": "Il controsacrificio: tira fuori il re prima che goda della forchetta."
-        },
-        "9": {
-          "8": "Non prendere in f7 col cavallo: scacco prima e tieni l’alfiere sicuro.",
-          "10": "Ritira l’alfiere: il contrattacco Traxler non ha bersaglio."
-        },
-        "11": {
-          "4": "Punta f7: lo schema Legal ha bisogno di quella diagonale.",
-          "6": "Sviluppa e lascia che l’alfiere si inchiodi: l’esca è posta.",
-          "8": "Poni la domanda all’alfiere: solo la ritirata in h5 rende sano il sacrificio di Legal.",
-          "10": "Il sacrificio del cavallo: ora è sano. Se il Nero prende la donna, segue matto."
-        },
-        "14": {
-          "9": "Cambia l’alfiere: non ritirare in h5 mantenendo un’inchiodatura tatticamente rotta.",
-          "11": "Sviluppa e finisci di allontanare il pericolo: il matto di Legal non è mai esistito."
-        },
-        "16": {
-          "3": "Sviluppa e guarda e5: Italiana normale.",
-          "5": "La mossa Blackburne: offri un pedone e invita Cxe5.",
-          "7": "La donna contrattacca g2: la trappola dello scellino è posta."
-        },
-        "19": {
-          "6": "Non prendere e5: cambia il cavallo e arrocca. Lo scellino non morde.",
-          "8": "Arrocca e sviluppa: i due pedoni non valgono l’attacco."
-        },
-        "21": {
-          "6": "Prepara d4: il centro italiano.",
-          "8": "Colpisci il centro e apri le linee agli alfieri.",
-          "10": "Riprendi: il centro è tuo.",
-          "12": "Sviluppa e invita …Cxe4: l’esca Greco."
-        },
-        "24": {
-          "13": "Non prendere e4: cambia l’alfiere e gioca …d5. La trappola non ha bersaglio.",
-          "15": "Colpisci il centro: la posizione è pari."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "I neri ti imitano, lottando per il centro: niente di male ancora.",
-          "3": "I neri sviluppano e difendono e5.",
-          "5": "I neri attaccano il pedone e4: la mossa più naturale possibile.",
-          "7": "I neri colpiscono l’alfiere e bloccano la vista su f7: l’istinto giusto.",
-          "9": "Riprendere sembra gratis, ma il cavallo calpesta la mina. Ca5 era l’unica via sicura."
-        },
-        "4": {
-          "6": "Il Bianco minaccia Cxf7: l’esca del Fegato Fritto è in tavola.",
-          "8": "Il Bianco apre il centro, sperando che tu riprenda avidamente col cavallo.",
-          "10": "Il Bianco disturba il tuo lato di donna: ignora e continua a spaccare il centro."
-        },
-        "6": {
-          "2": "Il Bianco sviluppa normale: il Traxler aspetta.",
-          "4": "Il Bianco punta f7: proprio l’invito.",
-          "6": "Il Bianco attacca f7 due volte: il Fegato Fritto.",
-          "8": "Il Bianco abbocca: ora arriva il contrattacco.",
-          "10": "Il re deve prendere, e cammina allo scoperto."
-        },
-        "9": {
-          "7": "Il Nero prepara il contrattacco Traxler: non prendere col cavallo.",
-          "9": "Il re sale: l’attacco c’è, ma il tuo alfiere è al sicuro."
-        },
-        "11": {
-          "1": "Il Nero prende il centro: normale.",
-          "3": "Il Nero sviluppa e difende e5: normale.",
-          "5": "Il Nero gioca il Philidor: solido ma passivo.",
-          "7": "Il Nero inchioda il cavallo: proprio l’esca Legal.",
-          "9": "Il Nero mantiene l’inchiodatura e perde il punto: h3 chiedeva se l’alfiere dovesse cambiare.",
-          "11": "Il Nero prende la donna: la mossa avida che perde la partita."
-        },
-        "14": {
-          "8": "Il Bianco pone una domanda all’alfiere: ritirarsi in h5 invita il sacrificio.",
-          "10": "Il Bianco riprende di donna, ma non c’è né un pezzo in presa né una trappola."
-        },
-        "16": {
-          "2": "Il Bianco sviluppa normale.",
-          "4": "Il Bianco punta f7: l’Italiana.",
-          "6": "Il Bianco prende il pedone: l’esca dello scellino.",
-          "8": "Il Bianco prende ancora: avidità, e segue il matto."
-        },
-        "19": {
-          "5": "Il Nero offre un pedone: non prendere in e5.",
-          "7": "Il Nero riprende: lo scellino continua."
-        },
-        "21": {
-          "1": "Il Nero prende il centro: normale.",
-          "3": "Il Nero sviluppa e guarda e5.",
-          "5": "Il Nero sviluppa attivamente: la simmetria italiana.",
-          "7": "Il Nero sviluppa e attacca e4.",
-          "9": "Il Nero prende il pedone centrale: naturale.",
-          "11": "Il Nero dà scacco: sviluppo naturale.",
-          "13": "Il Nero prende e4: la trappola Greco scatta."
-        },
-        "24": {
-          "12": "Il Bianco sviluppa e invita …Cxe4: non prendere.",
-          "14": "Il Bianco riprende: la colonna b aperta non è pericolosa qui."
-        }
-      }
-    },
-    "traps-open-b": {
-      "title": "Trappole aperte II: Ponziani, Petrov e Stafford",
-      "intro": "Altre cinque trappole 1.e4 e5: il centro Ponziani, il copione Petrov, entrambi i lati dello Stafford e il dono Hanham del Philidor.",
-      "steps": [
-        "Ab5+ fa sì che il cavallo bianco non debba mai muoversi; il pezzo interposto in d7 è inchiodato e perso. Attento ai tuoi cavalli in e4 ed e7, che bloccano la protezione del tuo re, prima di giocare …d6. Prevenilo ritirando prima …Cf6, poi scacciando il cavallo bianco.",
-        "Gioca il Bianco. Costruisci il centro Ponziani e guarda i neri cadere nella mossa perdente più naturale degli scacchi.",
-        "I neri vogliono cacciare il tuo cavallo con …d6. Perché quella mossa naturale perde?",
-        "I neri hanno appena cacciato il tuo cavallo. Ignoralo: dai lo scacco.",
-        "Ora col Nero: stessa presa del pedone, ma ritira prima di cacciare. L’ordine ti salva.",
-        "Cc6+ apre la linea della donna bianca verso il tuo re mentre il cavallo attacca anche la tua donna in d8. Attento alla donna bianca in e2 ogni volta che il tuo cavallo sta in e4. Prevenilo giocando prima …d6 e prendendo e4 solo dopo che il cavallo bianco si ritira.",
-        "Gioca il Bianco. Lascia che i neri ti copino nel Petrov: il copione perde per una precisa mossa di donna.",
-        "Il cavallo nero è attaccato. Perché ritirarlo in f6 è un disastro?",
-        "I neri hanno appena ritirato il cavallo. Scatena il doppio attacco.",
-        "Ora col Nero: il Petrov corretto: prima caccia, poi prendi. Copiare presto è ciò che perde.",
-        "…Cxe4 rompe l'inchiodatura guadagnando un tempo; se il Bianco prende la tua donna, …Axf2+ e …Ag4 danno matto. Attento all'alfiere bianco in g5 mentre f2 è scoperto ed entrambi i tuoi alfieri hanno diagonali aperte. Prevenilo col Bianco giocando il tranquillo Ae2, non Ag5.",
-        "Gioca il Nero. Lo Stafford è una trappola che tendi con mosse naturali — e la risposta più naturale del Bianco ci cade dentro.",
-        "Il Bianco sta per giocare l’naturale Ag5. Cosa deve far sorridere il Nero?",
-        "Il Bianco ha inchiodato il tuo cavallo e si sente al sicuro. Scatena lo Stafford.",
-        "Ora col Bianco: la confutazione dello Stafford è tranquilla. Copri f2 con Ae2, arrocca e lascia che i trucchi neri colpiscano l’aria.",
-        "Il Bianco prende semplicemente il cavallo con dxe4, e il re bianco può persino catturare in f2 perché non c'è alcuna rete di matto. Attento al tranquillo alfiere bianco in e2 prima di prendere e4. Prevenilo arroccando invece di giocare …Cxe4.",
-        "Gioca il Bianco. La confutazione dello Stafford non è un trucco: è precisione tranquilla che rivolta l’esca nera contro di lui.",
-        "Perché Ae2 smorza lo Stafford più del naturale Ag5?",
-        "Il Nero prende in e4 comunque. Confuta: lo scacco dell’alfiere non ha denti.",
-        "Ora col Nero: non prendere in e4. Arrocca, mantieni la posizione solida e la Stafford non ha più tattiche.",
-        "Axf7+ allontana il tuo re, poi Dxd8 cattura la donna indifesa lungo la colonna d aperta. Attento a f7 che perde la difesa del cavallo quando il centro si apre. Prevenilo con …c6 e un arrocco rapido prima di cambiare al centro.",
-        "Gioca il Bianco. Il Philidor sembra solido — finché la struttura Hanham lascia f7 da solo.",
-        "Il Nero ha ripreso col pedone e si sente al sicuro. Perché f7 è improvvisamente il bersaglio?",
-        "Il Nero ha appena ripreso in e5. Scatena la trappola Hanham.",
-        "Ora col Nero: l’Hanham va bene se giochi …c6 e arrocchi prima che il centro si apra. Copri f7, poi scambia."
-      ],
-      "why": {
-        "2": "Dopo …d6?? il cavallo ignora l’attacco perché Ab5+ è SCACCO. I neri devono coprire, poi i difensori inchiodati crollano: il Bianco vince un pezzo o più.",
-        "3": "Ab5+! significa che il cavallo non si muove mai. Dopo la copertura, Axd7+ vince il pezzo inchiodato — e i cavalli neri restano in presa. Cacciare il cavallo era la mossa perdente più naturale.",
-        "7": "Dopo …Cf6?? Cc6+! è scacco di scoperta della donna bianca, e lo stesso cavallo attacca la donna nera in d8. I neri non possono rispondere a entrambi e perdono la donna.",
-        "8": "Cc6+! Il cavallo salta con scacco di scoperta attaccando la donna in d8. I neri possono coprire lo scacco o salvare la donna, mai entrambi. Il copione paga il conto.",
-        "12": "Cxe4! rompe l’inchiodatura contrattaccando. Se il Bianco prende la donna, Axf2+! Re2 Ag4# è matto; se la salva, il Nero vince semplicemente l’alfiere.",
-        "13": "Cxe4! rompe l’inchiodatura con tempo. Dopo l’avido Axd8??, Axf2+! Re2 Ag4# chiude ogni fuga: i due alfieri e il cavallo mattono il re esposto.",
-        "17": "Lo Stafford ha bisogno di f2 indifeso. Ae2 lo copre, quindi Axf2+ non è scacco e l’attacco nero non ha prima mossa. La precisione tranquilla batte il trucco.",
-        "18": "dxe4! vince il cavallo, e Axf2+ viene neutralizzato in sicurezza da Rxf2. Se poi il Nero prende la donna, Axd1 o Txd1 lasciano il Bianco con un pezzo in più: la ripresa esatta conta poco.",
-        "22": "Il cavallo che poteva difendere f7 è sparito. Axf7+! Rxf7 Dxd8 vince la donna — e se il Nero copre con Ab4+, Dd2! Axd2+ Cxd2 lascia il Bianco molto avanti.",
-        "23": "Axf7+! Rxf7 Dxd8 vince la donna per un alfiere. Ab4+ è l’ultimo respiro: Dd2! Axd2+ Cxd2 e il Bianco mantiene tutto. Il cavallo Hanham faceva due lavori — e falliva in entrambi."
-      },
-      "options": {
-        "2": [
-          "Il cavallo non deve muoversi: Ab5+ è scacco e i pezzi neri restano fatalmente inchiodati",
-          "I pezzi neri interposti allo scacco fuggono facilmente, quindi il Bianco recupera solo il pedone",
-          "Lo scacco d'alfiere è innocuo perché il Nero può interporre un cavallo e conservare tutto"
-        ],
-        "7": [
-          "Il cavallo bianco può saltare in c6 con scacco di scoperta, attaccando la donna nera senza rifugio",
-          "La ritirata del cavallo è sicura perché la donna può spostarsi dopo qualsiasi scacco di scoperta",
-          "Il cavallo bianco deve prima difendersi, quindi il Nero può bloccare la linea della donna e fuggire"
-        ],
-        "12": [
-          "L’inchiodatura è un bluff: Cxe4! vince l’alfiere, e Axd8 perde dopo Axf2+ e Ag4#",
-          "Axd8 vince semplicemente la donna, e gli alfieri neri non possono creare un attacco di matto",
-          "Cxe4 perde il cavallo perché il Bianco può catturarlo subito col pedone d3"
-        ],
-        "17": [
-          "Mantiene f2 difeso, quindi Axf2+ non arriva mai con tempo",
-          "Attacca l'alfiere in c5 e costringe il Nero a spendere un tempo per salvarlo",
-          "Prepara un cambio di donne che lascia la Stafford senza pezzi d'attacco"
-        ],
-        "22": [
-          "Il cavallo in e5 è sparito, quindi nulla difende f7: Axf7+ tira fuori il re",
-          "Axf7+ vince solo un pedone perché il re nero può tornare in e8 al sicuro",
-          "La colonna d è chiusa dalla donna nera, quindi il sacrificio non ha seguito"
-        ]
-      },
-      "notes": {
-        "1": {
-          "4": "Il Ponziani: prepara d4 e costruisci un grande centro.",
-          "6": "Colpisci il centro: i neri devono decidere che fare con e4.",
-          "8": "Spingi! Attacca il cavallo: non riprendere in e4.",
-          "10": "Ora prendi il pedone centrale e invita la trappola."
-        },
-        "4": {
-          "5": "Ritira il cavallo ORA, prima di cacciare il loro. L’ordine è tutto: il loro cavallo deve muoversi per primo.",
-          "13": "ORA caccia il cavallo: i tuoi pezzi sono al sicuro e non c’è scacco da temere."
-        },
-        "6": {
-          "2": "Sviluppa e attacca e5: l’invito del Petrov.",
-          "4": "Prendi il pedone. I neri possono copiarti: è esattamente ciò che vuoi.",
-          "6": "Attacca il cavallo e punta al re nero: la trappola è pronta."
-        },
-        "9": {
-          "5": "Caccia il cavallo PRIMA: non copiare mai prendendo e4. L’ordine è tutta la difesa.",
-          "7": "ORA prendi il pedone: col loro cavallo a casa, non c’è più il salto in c6.",
-          "9": "Costruisci il tuo centro: sei pari e la trappola non è mai esistita."
-        },
-        "11": {
-          "3": "Il gambetto Stafford: offri il pedone e5 e invita Cxe5.",
-          "5": "Sviluppa con tempo: il cavallo colpisce il pedone e5.",
-          "7": "Riprendi verso il centro: sembra normale e apre la colonna d.",
-          "9": "Punta f2: la casa su cui si costruisce ogni trucco Stafford."
-        },
-        "14": {
-          "10": "Non inchiodare con Ag5: sviluppa tranquillo e copri f2. Questa è la confutazione.",
-          "12": "Arrocca e sfida il Nero a mostrare un trucco: non ce n’è nessuno."
-        },
-        "16": {
-          "10": "Rifiuta l’inchiodamento. f2 resta coperto e il Nero non ha bersagli."
-        },
-        "19": {
-          "11": "Non prendere in e4: arrocca e mantieni la posizione solida."
-        },
-        "21": {
-          "4": "Apri il centro prima che il Nero finisca lo sviluppo.",
-          "6": "Punta f7: la struttura Hanham lo lascia tenero.",
-          "8": "Scambia al centro e apri la colonna d."
-        },
-        "24": {
-          "7": "Gioca …c6 prima e tieni f7 coperto: non permettere il dono greco.",
-          "11": "Sviluppa e arrocca: con f7 coperto il centro può aprirsi sicuro."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "5": "I neri sviluppano e attaccano e4: la Jaenisch, la linea principale.",
-          "7": "I neri prendono il pedone: avido ma giocabile, se conoscono il seguito.",
-          "9": "Il cavallo arretra al bordo: già passivo.",
-          "11": "I neri cacciano il tuo cavallo: la mossa più naturale del mondo, e perde."
-        },
-        "4": {
-          "4": "Il Bianco vuole un grande centro con d4: innocuo se resti preciso.",
-          "8": "Il Bianco attacca il tuo cavallo e spera in una ritirata passiva.",
-          "10": "Il Bianco prende un pedone e prepara la trappola di …d6: ricorda, prima ritira."
-        },
-        "6": {
-          "3": "Il Petrov: i neri contrattaccano il tuo pedone invece di difendere: sano e solido.",
-          "5": "I neri ti copiano e riprendono il pedone: sembra simmetrico, ma la simmetria è l’esca."
-        },
-        "9": {
-          "4": "Il Bianco prende il pedone e aspetta che tu copi avidamente."
-        },
-        "11": {
-          "4": "Il Bianco prende il pedone: proprio l’invito Stafford.",
-          "6": "Il Bianco cambia i cavalli: naturale, e apre linee al Nero.",
-          "8": "Il Bianco difende e4 solidamente: nessuna debolezza ancora.",
-          "10": "Il Bianco inchioda il cavallo e attacca la tua donna: proprio l’errore che lo Stafford aspetta."
-        },
-        "14": {
-          "9": "Il Nero punta f2 e spera in Ag5."
-        },
-        "16": {
-          "9": "Il Nero prepara il bersaglio f2: l’esca è fuori.",
-          "11": "La presa avida: ora inizia la confutazione."
-        },
-        "21": {
-          "3": "Il Philidor: solido, ma la struttura Hanham è passiva.",
-          "5": "Il Nero difende e5 e prepara …Cgf6: l’Hanham.",
-          "7": "Entrambi i cavalli fuori, e5 protetto: il Nero si sente al sicuro.",
-          "9": "Il Nero riprende, ma f7 è ora il punto più tenero."
-        },
-        "24": {
-          "6": "Il Bianco guarda f7: il dono greco si carica.",
-          "8": "Il Bianco arrocca e aspetta che il centro si apra."
-        }
-      }
-    },
-    "traps-open-c": {
-      "title": "Trappole aperte III: dall’Arca di Noè a Würzburg",
-      "intro": "Cinque trappole con nome: Arca di Noè, Mortimer, Canna da Pesca, Tarrasch e Würzburg. Ognuna è una rete di mosse naturali.",
-      "steps": [
-        "…c5 attacca la donna bianca esposta e avvia il rullo di pedoni che ingabbia l'alfiere in b3. Attento al Bianco che riprende in d4 con la donna mentre i tuoi pedoni stanno in a6 e b5. Prevenilo col Bianco arroccando invece di riprendere con la donna.",
-        "Gioca il Nero. L’Arca di Noè è una rete: attira l’alfiere in b3, cedi un pedone e lascia che la donna riprenda.",
-        "La donna bianca ha appena ripreso in d4. Qual è il segnale d’allarme?",
-        "La donna bianca ha preso il pedone. Chiudi la rete.",
-        "Ora col Bianco: rifiuta la ripresa di donna. Arrocca, tieni libero l’alfiere e l’Arca non si chiude mai.",
-        "…c6 scaccia l'alfiere che difende e5, poi Da5+ forchetta re e cavallo. Attento al cavallo bianco in e5 difeso solo dall'alfiere in b5. Prevenilo col Bianco con Cc3, lasciando stare il pedone e5.",
-        "Gioca il Nero. La trappola Mortimer offre un pedone gratis e uno scacco di donna: l’alfiere non può salvare il cavallo.",
-        "Il Bianco ha appena preso in e5. Perché quel pedone è avvelenato?",
-        "Il Bianco ha preso il pedone. Intrappa l’alfiere e forchetta il re.",
-        "Ora col Bianco: lascia il pedone. Sviluppa il cavallo, tieni l’alfiere al sicuro e il Mortimer non ha bersaglio.",
-        "Prendere il cavallo apre la colonna h; torre e donna nere si riversano allora verso h2 e danno matto. Attento al pedone h nero che resta in vita dopo h3 invece della ritirata del cavallo. Prevenilo non prendendo mai il cavallo; gioca c3 e colpisci il centro.",
-        "Gioca il Nero. La Canna da Pesca offre un cavallo e aspetta che il Bianco lo prenda: la colonna h è la linea.",
-        "Il Bianco sta per prendere il cavallo in g4. Perché è la mossa perdente?",
-        "Il Bianco ha inghiottito il cavallo. Tira la lenza.",
-        "Ora col Bianco: caccia il cavallo ma non prenderlo mai. Colpisci il centro: la Canna da Pesca non prende nulla.",
-        "Cxe6 elimina l'alfiere scoperto, e se la donna riprende, Txe4 vince il cavallo dietro di essa. Attento al tuo alfiere in e6 e al cavallo in e4 quando la torre bianca controlla la colonna e. Prevenilo con …Cxe5 invece di …Dd7.",
-        "Gioca il Bianco. La trappola Tarrasch è pura geometria: l’alfiere e6 è inchiodato e la donna non deve entrare nella colonna d.",
-        "Il Nero ha appena giocato …Dd7. Perché quella mossa naturale di donna perde un pezzo?",
-        "La donna nera è entrata nella colonna d. Punta l’inchiodamento.",
-        "Ora col Nero: rispondi a Cd4 con …Cxe5, non …Dd7. Dai il cavallo, mantieni l’attacco e l’inchiodamento non morde mai.",
-        "Tg1 mette il cavallo in g3 davanti alla sua stessa donna; quando il cavallo si muove, Txg4 la vince. Attento alla tua donna e al tuo cavallo sulla stessa colonna g dopo …Cxg3. Prevenilo cambiando i cavalli con …Cxc3 invece di dare scacco con la donna.",
-        "Gioca col Bianco. Nella linea Würzburg lo scacco di donna nero funziona solo con mosse esatte. Dopo Cf3, la naturale …Dg4?? cade in un’inchiodatura sulla colonna g.",
-        "La donna nera è attaccata e vuole continuare a difendere il cavallo in g3. Perché …Dg4 è un errore?",
-        "Il Nero ha difeso il cavallo con …Dg4. Sfrutta la colonna g.",
-        "Ora col Nero: rifiuta lo scacco di donna. Cambia i cavalli, sviluppa e il gambetto viennese non morde."
-      ],
-      "why": {
-        "2": "La donna in d4 è un bersaglio e l’alfiere b3 è chiuso. …c5! respinge la donna; l’alfiere b3 non ha case senza perdere materiale. È la rete dell’Arca.",
-        "3": "…c5! è la rete che si chiude. La donna deve ritirarsi e l’alfiere b3 resta intrappolato dove ogni fuga perde materiale. L’Arca vince un pezzo senza uno scacco.",
-        "7": "Il cavallo in e5 è difeso solo dall’alfiere b5. …c6! attacca quell’alfiere e Da5+ forchetta re e cavallo. L’alfiere non può restare sulla diagonale a4–e8 e difendere e5 insieme.",
-        "8": "…c6! attacca l’alfiere che guarda e5. Dopo la ritirata, Da5+ forchetta re e cavallo, e Dxe5+ raccoglie il pezzo. Il pedone non era mai gratis.",
-        "12": "Prendere il cavallo è avidità: hxg4 apre la colonna h alla torre nera e Dh4 arriva con attacco di matto. Il cavallo era esca, non regalo.",
-        "13": "hxg4! riapre la colonna h, e dopo il forzato Ce1, Dh4! è attacco di matto. Il cavallo «gratis» era l’amo.",
-        "17": "La torre e1 inchioda l’alfiere e6 alla donna. Cxe6! lo vince; se …Dxe6, Txe4! vince il cavallo perché il pedone d5 è inchiodato. Una mossa di donna sulla colonna d e tutta la catena crolla.",
-        "18": "Cxe6! vince l’alfiere: il pedone d5 è inchiodato e non può riprendere. Dopo …Dxe6, Txe4! raccoglie il cavallo gratis. La donna in d7 era tutta la difesa — ed è stata la mossa perdente.",
-        "22": "Dopo …Dg4??, Tg1! mette il cavallo davanti alla donna. Se il cavallo si muove, Txg4 prende la donna; se resta, il cavallo cade. Solo …Dh5 mantiene giocabile lo scacco nero.",
-        "23": "Tg1! attacca il cavallo con la donna dietro. …Cxf1 prende un alfiere ma apre la colonna, e Txg4 vince la donna per una torre."
-      },
-      "options": {
-        "2": [
-          "La donna è esposta in d4: …c5! la colpisce e l’alfiere b3 non ha casa sicura",
-          "La donna si centralizza in d4 e non può essere scacciata senza perdere il pedone c",
-          "L'alfiere in b3 fugge via a4, quindi …c5 indebolisce solo il lato di donna nero"
-        ],
-        "7": [
-          "…c6! colpisce l’alfiere e Da5+ vince il cavallo: l’alfiere non può difenderlo",
-          "Il cavallo si ritira al sicuro in f3, quindi lo scacco di donna fa solo perdere tempo al Nero",
-          "Il Bianco può parare Da5+ con Cc3 e conservare sia il cavallo sia il pedone in più"
-        ],
-        "12": [
-          "Si apre la colonna h con la tua torre dietro: segue Dh4 e il re è indifeso",
-          "Il cavallo è davvero gratis perché la colonna h resta chiusa dopo la ripresa del Bianco",
-          "Dh4 è troppo lenta perché il Bianco può giocare Ce1 e tenere comodamente il lato di re"
-        ],
-        "17": [
-          "L’alfiere e6 è inchiodato: Cxe6! lo vince e il pedone d5 non può riprendere",
-          "Dd7 schioda l'alfiere e protegge e6, quindi il Bianco non ha seguito tattico",
-          "Il pedone d5 può riprendere, rendendo Txe4 solo un cambio alla pari di pezzi minori"
-        ],
-        "22": [
-          "Tg1! allinea la torre con il cavallo e la donna sulla colonna g",
-          "Dg4 tiene al sicuro entrambi i pezzi perché la torre non può lasciare h1 finché il re è al centro",
-          "La torre bianca non ha bersagli dopo che il cavallo si muove, quindi il Nero perde solo il pedone g3"
-        ]
-      },
-      "notes": {
-        "1": {
-          "5": "La difesa Morphy: chiedi all’alfiere i suoi piani.",
-          "7": "Prepara …b5 e la rete dell’Arca di Noè sul lato di donna.",
-          "9": "Caccia l’alfiere in b3: la casa dove resterà intrappolato.",
-          "11": "Prendi il pedone d4: l’esca sembra gratis."
-        },
-        "4": {
-          "14": "Non riprendere con la donna: arrocca e tieni aperta la fuga dell’alfiere."
-        },
-        "6": {
-          "5": "Sviluppa e attacca e4: la strada principale della Ruy Lopez.",
-          "7": "La mossa Mortimer: il cavallo punta g6 e prepara …c6."
-        },
-        "9": {
-          "8": "Non prendere in e5: sviluppa e tieni l’alfiere difeso.",
-          "10": "Ritira l’alfiere col cavallo al sicuro: la trappola non ha bersaglio."
-        },
-        "11": {
-          "5": "Sviluppa e colpisci e4: Ruy Lopez normale.",
-          "7": "L’amo: il cavallo guarda f2 e h2.",
-          "9": "Non ritirarti: spingi h5! e apri la colonna h."
-        },
-        "14": {
-          "8": "Caccia il cavallo, sì, ma non prenderlo mai.",
-          "10": "Ignora il cavallo e colpisci il centro: l’amo non trova nulla."
-        },
-        "16": {
-          "4": "La Ruy Lopez: pressione sul cavallo che guarda e5.",
-          "8": "Arrocca prima di aprire il centro: la linea principale della Ruy aperta.",
-          "10": "Colpisci il centro mentre il cavallo nero è lontano.",
-          "12": "Tieni l’alfiere sulla diagonale b3–g8: guarda f7.",
-          "14": "Apri la colonna d e fissa il pedone e5 come bersaglio.",
-          "16": "Sostieni d4 e prepara la strada del cavallo verso d4.",
-          "18": "La torre prende la colonna e: l’inchiodamento in e6 deciderà tutto.",
-          "20": "Il cavallo arriva in d4 e colpisce e6: la trappola è carica."
-        },
-        "19": {
-          "21": "Non giocare …Dd7: prendi in e5 e dai il cavallo per l’attacco.",
-          "23": "Tieni l’alfiere attivo: la posizione resta tagliente e pari."
-        },
-        "21": {
-          "2": "La Vienna: sviluppa e prepara f4.",
-          "4": "Il gambetto viennese: colpisci e5 prima che il Nero consolidi.",
-          "6": "Prendi il pedone: la colonna e si apre verso il re nero.",
-          "8": "Consolida e4 e invita lo scacco di donna: l’esca Würzburg.",
-          "10": "Para con il pedone: g3! offre l’angolo della torre.",
-          "12": "Attacca la donna: deve lasciare h4 e continuare a difendere il cavallo in g3."
-        },
-        "24": {
-          "9": "Non dare scacco di donna: cambia il cavallo e uccidi l’attacco.",
-          "11": "Sviluppa tranquillo: il Bianco non ha attacco né pedone in più."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "8": "Il Bianco prende il centro e ti consegna il bersaglio dell’Arca di Noè.",
-          "14": "La donna riprende avidamente: proprio ciò che l’Arca aspetta."
-        },
-        "4": {
-          "11": "Il Nero offre il pedone: l’Arca vuole la tua donna in d4.",
-          "13": "Il Nero riprende e apre la strada del pedone c."
-        },
-        "6": {
-          "6": "Il Bianco gioca la Ruy tranquilla: nessuna minaccia.",
-          "8": "Il Bianco prende il pedone: l’invito Mortimer."
-        },
-        "9": {
-          "7": "Il Nero prepara …c6 e la forchetta Da5+.",
-          "9": "La trappola inizia, ma il tuo cavallo non è in e5."
-        },
-        "11": {
-          "6": "Il Bianco arrocca: il re entra nel terreno di pesca.",
-          "8": "Il Bianco caccia il cavallo: proprio il grilletto.",
-          "10": "Il Bianco prende il cavallo: l’avidità apre la colonna h."
-        },
-        "14": {
-          "7": "Il Nero offre il cavallo e sogna la colonna h.",
-          "9": "Il Nero spinge h5: l’amo è posto. Non abboccare."
-        },
-        "16": {
-          "1": "Il Nero risponde al centro: normale.",
-          "3": "Il Nero sviluppa e guarda e5.",
-          "5": "La difesa Morphy: chiedi all’alfiere.",
-          "7": "Il Nero attacca e4 e accetta la Ruy aperta.",
-          "9": "La presa del cavallo della Ruy aperta: di principio e rischiosa.",
-          "11": "Il Nero caccia l’alfiere e guadagna spazio.",
-          "13": "Il Nero costruisce il grande centro: la catena della Ruy aperta.",
-          "15": "Il Nero difende d5 e sfida l’alfiere.",
-          "17": "Il Nero completa lo sviluppo, ma e6 è inchiodato.",
-          "21": "La donna entra nella colonna d: la mossa perdente."
-        },
-        "19": {
-          "10": "Il Bianco apre il centro e punta e6.",
-          "20": "Il Bianco carica l’inchiodamento: non mettere la donna dietro."
-        },
-        "21": {
-          "1": "Il Nero prende il centro: inizia il gambetto viennese.",
-          "3": "Il Nero sviluppa e colpisce e4.",
-          "5": "Il Nero contrattacca al centro: la difesa principale.",
-          "7": "Il Nero prende e4: naturale, e lo scacco di donna sembra forte.",
-          "9": "Lo scacco di donna sembra schiacciante: solo mosse esatte lo tengono in vita.",
-          "11": "Il Nero prende il pedone e punta la torre in h1.",
-          "13": "Dg4?? tiene difeso il cavallo e allinea la donna dietro di esso sulla colonna g."
-        },
-        "24": {
-          "4": "Il Bianco offre il pedone f per l’attacco: non abboccare.",
-          "8": "Il Bianco invita lo scacco di donna: la trappola Würzburg."
-        }
-      }
-    },
-    "traps-open-d": {
-      "title": "Trappole aperte IV: da Frankenstein a Halloween",
-      "intro": "Cinque trappole d’attacco: Frankenstein–Dracula, la rete h4 del gambetto di re, la donna danese, la Db3 dell’Evans e la presa Halloween.",
-      "steps": [
-        "Cxd6+ elimina il cavallo che blocca b3–f7, e dopo …cxd6 la donna dà matto in f7. Attento alla donna e all'alfiere bianchi che puntano entrambi f7 mentre il cavallo in b5 non è davvero in presa. Prevenilo con …g6, smorzando l'alfiere prima di scacciare il cavallo.",
-        "Gioca il Bianco. Il Frankenstein–Dracula sembra un gambetto selvaggio: la mossa più naturale del Nero lo trasforma in matto forzato.",
-        "Il Nero sta per cacciare il cavallo con …a6. Perché quella mossa naturale è fatale?",
-        "Il Nero ha cacciato il cavallo. Dagli matto.",
-        "Ora col Nero: rispondi a Cb5 con …g6, non …a6. Smorza l’alfiere, gioca …f5 e il Frankenstein non ha f7.",
-        "Cxg4 vince il pedone che proteggeva l'arrocco nero e mantiene vivo l'attacco del Bianco. Attento al cavallo in e5 che mira al pedone scoperto in g4 prima di scacciarlo con …d6. Prevenilo con …Cf6, difendendo g4 e sviluppando.",
-        "Gioca il Bianco. Nella linea …g5 h4 del gambetto di re, il naturale …d6 nero perde il pedone g4 e l’attacco.",
-        "Il Nero sta per giocare …d6. Qual è il segnale d’allarme?",
-        "Il Nero ha cacciato il cavallo. Prendi il pedone che contava.",
-        "Ora col Nero: non cacciare il cavallo. Gioca …Cf6, copri g4 e l’attacco del gambetto di re si spegne.",
-        "Axf7+ allontana il tuo re, poi Dxd8 vince la donna lungo la colonna d aperta. Attento all'alfiere bianco che punta f7 mentre il tuo re è ancora al centro. Prevenilo ritirando il cavallo in d7 invece di riprendere in e5.",
-        "Gioca il Bianco. Il gambetto danese sono due pedoni per due alfieri — e una ripresa negligente perde la donna.",
-        "Il Nero sta per riprendere in e5. Perché quella mossa naturale perde?",
-        "Il Nero ha ripreso in e5. Incassa l’assegno danese.",
-        "Ora col Nero: non riprendere in e5. Ritira il cavallo in d7, blocca il pedone e l'attacco del Gambetto Danese si spegne.",
-        "Db3 attacca subito f7, poi Ag5 guadagna un altro tempo sulla tua donna prima che il Bianco recuperi il pedone c3. Attento alla strada aperta da d1 a b3 dopo aver preso un secondo pedone. Prevenilo restituendo il pedone con …d3 e sviluppando.",
-        "Gioca il Bianco. Il gambetto Evans offre un pedone per il centro: la seconda presa avida nera apre la strada della donna.",
-        "Il Nero sta per prendere in c3. Perché quel secondo pedone è avvelenato?",
-        "Il Nero ha preso il secondo pedone. Scatena l’Evans.",
-        "Ora col Nero: non prendere in c3. Restituisci il pedone con …d3, sviluppa e l’Evans si spegne.",
-        "Il cavallo in c3 ha sempre difeso e4, quindi Cxe4 vince semplicemente il tuo cavallo. Attento ai pedoni bianchi che spingono il tuo cavallo verso e5 prima di prendere e4. Prevenilo con …Cg6, conservando il pezzo e rispettando l'assalto di pedoni.",
-        "Gioca il Bianco. Il gambetto Halloween dà un cavallo per una tempesta di pedoni: la presa avida nera perde un pezzo.",
-        "Il cavallo nero è stato cacciato in e5. Cosa deve allarmare il Nero prima di …Cxe4?",
-        "Il Nero ha preso in e4. Raccogli il pezzo.",
-        "Ora col Nero: ritira il cavallo con …Cg6. Non prendere mai e4: il cavallo c3 aspetta."
-      ],
-      "why": {
-        "2": "Il cavallo b5 non è perso: Cxd6+! cxd6 apre la diagonale b3–f7, e Dxf7# è matto. L’alfiere b3 puntava lì dall’inizio. …a6 ci è entrato.",
-        "3": "Cxd6+! cxd6 libera la diagonale b3–f7, e Dxf7# è matto: l’alfiere b3 protegge la donna e copre ogni fuga. La mossa difensiva più naturale ha perso la partita.",
-        "7": "Il cavallo e5 attacca g4 e nulla lo difende. Cxg4! vince il pedone, riapre la colonna h e mantiene l’attacco. Cacciare prima il cavallo era la mossa perdente naturale.",
-        "8": "Cxg4! vince il pedone g4, riapre la colonna h e tiene il cavallo sulla casa ideale. Il …d6 nero ha solo aiutato il Bianco.",
-        "12": "Il re nero è ancora in e8 e l’alfiere b3 fissa f7. Axf7+! Rxf7 Dxd8 vince la donna; la ripresa nera ha aperto la diagonale fatale.",
-        "13": "Axf7+! Rxf7 Dxd8 vince la donna. I due pedoni hanno comprato due alfieri e una diagonale b3–f7 aperta: la ripresa naturale nera ha consegnato la partita.",
-        "17": "Db3! colpisce f7 e b7 insieme. Dopo Df6, Ag5! guadagna un altro tempo sulla donna — e solo allora il Bianco raccoglie il pedone c3 con l’iniziativa.",
-        "18": "Db3! Df6 Ag5! Dg6 Cxc3: il Bianco recupera il pedone con tutti i pezzi attivi. Il colpo dell’alfiere è più forte di e5 perché sviluppa attaccando la donna e mantiene il centro intatto.",
-        "22": "Il cavallo c3 copre e4. Cxe4! vince il cavallo nero per niente: i pedoni Halloween erano esca e la presa avida entra nella forchetta.",
-        "23": "Cxe4! — il cavallo c3 difendeva e4 da sempre. La presa avida nera perde un pezzo; i pedoni Halloween hanno fatto il loro lavoro."
-      },
-      "options": {
-        "2": [
-          "Cxd6+! apre la diagonale f7: Dxf7 è matto",
-          "Il cavallo deve ritirarsi, e il Nero vince un pezzo gratis",
-          "Dxf7 è impossibile finché il cavallo in d6 blocca la diagonale"
-        ],
-        "7": [
-          "Il pedone g4 è debole: Cxg4! lo vince e l’attacco continua",
-          "Il cavallo deve muoversi perché d6 lo attacca guadagnando un tempo",
-          "Il Nero mantiene difeso g4, quindi Cxg4 perde solo il cavallo"
-        ],
-        "12": [
-          "La diagonale b3–f7 è aperta: Axf7+! tira fuori il re e Dxd8 vince la donna",
-          "Il Nero può riprendere perché la donna è protetta e il re non è esposto",
-          "Axf7+ vince solo un pedone, poiché il Nero può riprendere e conservare la donna"
-        ],
-        "17": [
-          "Db3! colpisce f7: dopo Df6, Ag5! attacca la donna e il pedone c3 cade",
-          "A Db3 si può rispondere con Df6, dopodiché il Bianco non ha altro sviluppo",
-          "Prendere c3 è sicuro perché la donna nera può tornare prima che Ag5 guadagni un tempo"
-        ],
-        "22": [
-          "Il cavallo c3 difende e4: Cxe4! vince semplicemente il cavallo",
-          "Il pedone e4 è gratis perché catturarlo elimina l'ultimo difensore del Bianco",
-          "Il Nero può catturare e ritirarsi prima che il cavallo in c3 possa riprendere"
-        ]
-      },
-      "notes": {
-        "1": {
-          "2": "L’ordine viennese: sviluppa e tieni f4 in riserva.",
-          "4": "Punta f7 prima che il Nero arrocchi.",
-          "6": "La sortita Frankenstein: guarda f7 ed e5.",
-          "8": "Tieni l’alfiere sulla diagonale f7: la spina dell’attacco.",
-          "10": "La seconda ondata: colpisci d6 e c7: la trappola è carica."
-        },
-        "4": {
-          "11": "Non cacciare il cavallo: gioca …g6 e smorza l’alfiere b3.",
-          "13": "Tieni il centro e il re: l’attacco non ha ingresso."
-        },
-        "6": {
-          "2": "Il gambetto di re: offri il pedone f per il centro.",
-          "6": "Colpisci subito g5: la colonna h è tutto.",
-          "8": "Il cavallo salta in e5: guarda f7 e g4."
-        },
-        "9": {
-          "9": "Sviluppa invece di cacciare: copri g4 e completa lo sviluppo."
-        },
-        "11": {
-          "2": "Il gambetto danese: offri due pedoni per due alfieri e linee aperte.",
-          "4": "Il secondo pedone: la firma del gambetto.",
-          "6": "Punta f7 mentre il Nero è ancora indietro nello sviluppo.",
-          "8": "Entrambi gli alfieri spazzano la scacchiera: il compenso è reale.",
-          "10": "Completa lo sviluppo: ogni pezzo si unisce prima del colpo."
-        },
-        "14": {
-          "13": "Non riprendere in e5: ritira il cavallo e blocca il pedone."
-        },
-        "16": {
-          "6": "Il gambetto Evans: offri un pedone per deviare l’alfiere e costruire il centro.",
-          "8": "Colpisci di nuovo l’alfiere: il centro arriva dopo.",
-          "10": "Il grande centro: ogni pezzo ha una strada.",
-          "12": "Arrocca e invita la presa avida: la trappola è posta."
-        },
-        "19": {
-          "13": "Non prendere in c3: restituisci il pedone con …d3 e completa lo sviluppo."
-        },
-        "21": {
-          "4": "Il gambetto Halloween: un cavallo per una tempesta di pedoni.",
-          "6": "Cedi il cavallo: il punto è d4–d5 e i pedoni.",
-          "8": "Inizia l’onda di pedoni: ogni tempo conta.",
-          "10": "Spingi ancora: il cavallo e5 non ha casa buona.",
-          "12": "Caccia il cavallo un’ultima volta: la trappola è carica."
-        },
-        "24": {
-          "13": "Ritira il cavallo: non prendere e4. I pedoni sono il vero nemico."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Il Nero prende il centro: normale.",
-          "3": "Il Nero sviluppa e attacca e4.",
-          "5": "Il Nero prende e4: naturale, e inizia la sortita di donna.",
-          "7": "L’unica casa buona: il cavallo blocca la strada dell’alfiere.",
-          "9": "Il Nero sviluppa e colpisce d4: la difesa principale.",
-          "11": "Il Nero caccia il cavallo: la mossa più naturale, e quella che perde."
-        },
-        "4": {
-          "6": "La sortita di donna bianca spaventa: ha bisogno di f7.",
-          "10": "Il Bianco carica Cxd6+: la mossa g6 lo disinnesca."
-        },
-        "6": {
-          "1": "Il Nero prende il centro: gambetto di re accettato.",
-          "3": "Il Nero prende il pedone: il gambetto è in corso.",
-          "5": "Il Nero difende f4 col pedone: avido ma naturale.",
-          "7": "Il Nero spinge: il pedone g4 sarà un bersaglio.",
-          "9": "Il Nero caccia il cavallo: naturale, e il pedone g4 cade."
-        },
-        "9": {
-          "6": "Il Bianco colpisce g5: la colonna h è l’autostrada dell’attacco.",
-          "8": "Il cavallo bianco arriva in e5 e guarda g4."
-        },
-        "11": {
-          "1": "Il Nero prende il centro: normale.",
-          "3": "Il Nero accetta il primo pedone.",
-          "5": "Il Nero prende il secondo pedone: il gambetto è pienamente accettato.",
-          "7": "Il Nero prende un terzo pedone: avidità.",
-          "9": "Il Nero consolida, ma lo sviluppo è molto indietro.",
-          "11": "Il Nero sviluppa: l’ultimo pezzo prima della tempesta.",
-          "13": "Il Nero riprende: naturale, e la donna cade."
-        },
-        "14": {
-          "10": "Il Bianco completa lo sviluppo: ogni pezzo punta f7."
-        },
-        "16": {
-          "1": "Il Nero prende il centro: normale.",
-          "3": "Il Nero sviluppa e guarda e5.",
-          "5": "Il Nero sviluppa attivamente: il bersaglio dell’Evans.",
-          "7": "Il Nero accetta il pedone: il gambetto è in corso.",
-          "9": "Il Nero salva l’alfiere e lo tiene sulla diagonale a5–e1.",
-          "11": "Il Nero prende il pedone centrale: naturale.",
-          "13": "Il Nero prende un secondo pedone: avidità, e la donna arriva in b3."
-        },
-        "19": {
-          "10": "Il Bianco costruisce il grande centro: il punto principale dell’Evans.",
-          "12": "Il Bianco arrocca e aspetta la presa avida."
-        },
-        "21": {
-          "1": "Il Nero prende il centro: normale.",
-          "3": "Il Nero sviluppa e guarda e5.",
-          "5": "Il Nero sviluppa e attacca e4.",
-          "11": "Il cavallo torna in e5: sta finendo le case.",
-          "13": "La presa avida: il cavallo c3 difendeva e4 dall’inizio."
-        },
-        "24": {
-          "6": "Il Bianco cede il cavallo: arriva la tempesta di pedoni.",
-          "12": "Il Bianco caccia il cavallo: non prendere il pedone e4."
-        }
-      }
-    },
-    "traps-open-e": {
-      "title": "Trappole aperte V: dal Lettone al Lolli",
-      "intro": "Cinque trappole aperte finali: lo scacco lettone, la forchetta dell’Elefante, il bluff Jerome, la sortita di donna dello Scozzese e l’attacco Lolli.",
-      "steps": [
-        "Dh5+ sfrutta la diagonale verso il tuo re, e ogni interposizione lascia i tuoi pedoni scoperti sotto tiro. Attento al cavallo bianco in c4 e al tuo pedone scoperto in e4 prima di interporre con …d5. Prevenilo con …Dg6, tenendo la donna attiva e coprendo l'arrocco.",
-        "Gioca il Bianco. Il gambetto lettone è selvaggio — e il naturale …d5 nero entra in uno scacco di donna vincente.",
-        "Il Nero sta per bloccare con …d5. Perché quella mossa naturale perde?",
-        "Il Nero ha bloccato con …d5. Dai lo scacco che vince.",
-        "Ora col Nero: non bloccare con …d5. Gioca …Dg6, tieni la donna attiva e lo scacco lettone non arriva mai.",
-        "Il cavallo in c3 attacca già d5, quindi Dxd5 perde la donna per Cxd5. Attento al cavallo bianco che arriva in c3 prima di recuperare il pedone. Prevenilo prendendo d5 prima, poi cambiando le donne quando Cc3 attacca.",
-        "Gioca il Bianco. Il gambetto dell’Elefante sembra forte — finché la presa naturale di donna nera cade nella forchetta del cavallo c3.",
-        "Il Nero sta per giocare …Dxd5. Cosa deve allarmarlo?",
-        "Il Nero ha preso il pedone d5 con la donna. Prendi la donna.",
-        "Ora col Nero: l’ordine è tutto. Prendi d5 prima che il Bianco possa attaccare la donna con Cc3, poi cambia le donne e sviluppa.",
-        "Il sacrificio Axf7+ del Bianco cerca di trascinare fuori il tuo re per Cxe5+ e Dh5+, ma l'attacco non ha una seconda ondata. Attento al sacrificio d'alfiere prima che il Bianco abbia sviluppato abbastanza pezzi. Prevenilo prendendo con calma con Rxf7 e cambiando il cavallo in e5.",
-        "Gioca il Nero. Il gambetto Jerome sembra un attacco mostruoso: la difesa calma lo confuta del tutto.",
-        "Il Bianco ha appena giocato Axf7+. Perché prendere l’alfiere è la risposta giusta?",
-        "Il Bianco ha sacrificato in f7. Confuta il Jerome.",
-        "Ora col Bianco: non giocare il Jerome. Sviluppa con d3, arrocca e non c’è bluff in cui cadere.",
-        "La donna nera prende e4 con scacco dopo g3; se interponi con De2, le donne si cambiano e il Nero conserva il pedone in più. Attento a e4 che diventa scoperto quando spendi un tempo per scacciare la donna. Prevenilo con Cc3 invece di g3.",
-        "Gioca il Nero. Nello Scozzese, il naturale g3 bianco entra in uno scacco di donna che vince materiale.",
-        "Il Bianco sta per giocare g3. Cosa deve vedere il Nero?",
-        "Il Bianco ha cacciato la tua donna. Punta il pedone e4 debole.",
-        "Ora col Bianco: non cacciare la donna. Gioca Cc3, copri e4 e la sortita di donna dello Scozzese non ha bersaglio.",
-        "Cxf7 trascina fuori il tuo re prima dell'arrocco, poi Df3+ attacca re e cavallo col centro aperto. Attento all'alfiere e al cavallo bianchi che puntano entrambi f7 dopo che d4 apre le linee. Prevenilo con …Cxd4 e l'intermedia …b5 quando c3 attacca.",
-        "Gioca il Bianco. L’attacco Lolli è il Fegato Fritto con d4 prima: il naturale …Ae7 nero lascia atterrare Cxf7.",
-        "Il Nero sta per sviluppare con …Ae7. Perché quella mossa naturale è pericolosa?",
-        "Il Nero ha sviluppato con …Ae7. Inizia il Lolli.",
-        "Ora col Nero: prendi d4 col cavallo, e quando c3 lo attacca usa l’intermedia …b5. Colpisci prima l’alfiere; le ritirate cieche perdono."
-      ],
-      "why": {
-        "2": "Dh5+! arriva con scacco su f7 e sul re. Il Nero deve coprire, e la donna continua a colpire case deboli: la presa e4 del Lettone ha lasciato il re esposto.",
-        "3": "Dh5+! è il punto: la donna colpisce f7 e il re, e il Nero non ha coperture comode. Le prese selvagge del Lettone hanno lasciato il re nudo.",
-        "7": "Il cavallo c3 guarda d5 da quando è arrivato. Dxd5?? Cxd5! vince la donna: il pedone «gratis» dell’Elefante era l’esca.",
-        "8": "Cxd5! — il cavallo c3 copriva d5 da sempre. L’offerta di pedone dell’Elefante era una trappola per la donna, non un regalo.",
-        "12": "Rxf7! accetta il regalo e mantiene tutto. L’«attacco» bianco non ha entrata di donna né seconda ondata: il Jerome è un bluff e la difesa calma vince.",
-        "13": "Rxf7! Cxe5+ Cxe5! — l’unico pezzo d’attacco del Bianco scompare e il Jerome muore. L’attacco non ha una seconda ondata.",
-        "17": "g3 attacca la donna ma indebolisce e4. Dxe4+! vince un pedone con scacco; se il Bianco blocca con De2, il Nero cambia le donne e conserva il pedone in più. L’«attacco alla donna» era la trappola.",
-        "18": "Dxe4+! vince un pedone con scacco. Dopo De2, Dxe2+! cambia le donne e lascia il Nero con il pedone in più e il finale migliore. Il g3 ha creato la debolezza che voleva sfruttare.",
-        "22": "Il re e8 è il bersaglio. Cxf7! Rxf7 Df3+ Re6 e il re è trascinato al centro: lo stesso schema del Fegato Fritto, col pedone d4 già nell’attacco.",
-        "23": "Cxf7! Rxf7 Df3+ — il re è trascinato fuori e la donna si unisce con tempo. Il pedone d4 tiene il centro aperto. Il Lolli è il Fegato Fritto con vantaggio."
-      },
-      "options": {
-        "2": [
-          "Dh5+! colpisce f7 e il re: il pedone e4 ha lasciato la donna senza difensore",
-          "d5 è sicura perché la donna in f6 copre il lato di re e ferma lo scacco",
-          "Dh5+ è innocuo perché il Nero può interporre con calma e conservare il pedone in più"
-        ],
-        "7": [
-          "Il cavallo c3 attacca d5: Cxd5! vince la donna",
-          "La donna è al sicuro perché il cavallo in c3 non può saltare all'indietro in d5",
-          "Il Bianco deve prima difendere e4, quindi la cattura di donna è gratis"
-        ],
-        "12": [
-          "Il sacrificio è un bluff: Rxf7! e il Bianco non ha seguito; l’attacco muore",
-          "Prendere espone il re agli scacchi, quindi il Nero dovrebbe invece muovere il re",
-          "Il Bianco porta un secondo pezzo all'attacco, quindi accettare l'alfiere perde"
-        ],
-        "17": [
-          "Il pedone g3 lascia e4 debole: Dxe4+! vince un pedone con scacco e porta a un finale vincente",
-          "g3 è forte perché la donna deve ritirarsi, dopodiché il Bianco difende facilmente e4",
-          "Dxe4+ è impossibile perché il cavallo in d4 blocca la strada della donna verso e4"
-        ],
-        "22": [
-          "Il re è ancora in e8: Cxf7! Rxf7 Df3+ lo trascina allo scoperto",
-          "Ae7 è sicura perché il Nero può arroccare prima che il sacrificio diventi pericoloso",
-          "Axf7+ è l'unica vera minaccia, e il sacrificio di cavallo non ottiene nulla"
-        ]
-      },
-      "notes": {
-        "1": {
-          "4": "Prendi il pedone: il Lettone lo invita e la donna deve riprendere male.",
-          "6": "Costruisci il centro: il pedone e4 è un bersaglio, non una minaccia.",
-          "8": "Il cavallo trova la casa ideale: guarda d6 ed e5.",
-          "10": "Sviluppa e colpisci d5: la trappola è carica."
-        },
-        "4": {
-          "11": "Non bloccare con …d5: gioca …Dg6 e tieni la donna attiva."
-        },
-        "6": {
-          "4": "Prendi il pedone: il gambetto dell’Elefante lo offre.",
-          "6": "Copri e4 e prepara dxe4: la confutazione del gambito.",
-          "8": "Sfida il pedone e4: il Nero deve decidere.",
-          "10": "Prendilo: il centro si apre e il cavallo trova c3.",
-          "12": "Sviluppa con tempo: d5 è ora un bersaglio."
-        },
-        "9": {
-          "9": "Prendi subito d5, prima che Cc3 la trasformi in un errore. Il tempismo è tutta la difesa.",
-          "11": "Riprendi il pedone: la tua donna è attiva, non avida.",
-          "13": "Cambia le donne: niente salto in c3 e niente trappola.",
-          "15": "Sviluppa attivamente: l’Elefante è abbastanza sano dopo il cambio delle donne."
-        },
-        "11": {
-          "3": "Sviluppa e guarda e5: la strada principale italiana.",
-          "5": "Sviluppa attivamente: f7 sembra tenero, e questa è l’esca.",
-          "7": "Accetta il sacrificio: il Jerome non ha seconda ondata.",
-          "9": "Cambia il cavallo: ogni attaccante bianco sparisce.",
-          "11": "Vai in f8: gli scacchi sono finiti."
-        },
-        "14": {
-          "6": "Non giocare il Jerome: sviluppa tranquillo e copri f7.",
-          "8": "Arrocca e lascia che il Nero mostri un trucco: non ce n’è nessuno."
-        },
-        "16": {
-          "3": "Sviluppa e guarda e5: la strada principale dello Scozzese.",
-          "7": "Sviluppa attivamente e punta le case scure prima della sortita di donna.",
-          "9": "La sortita di donna: colpisce e4 e f2 insieme."
-        },
-        "19": {
-          "8": "Non cacciare la donna: sviluppa e copri e4. Lo scacco non arriva mai."
-        },
-        "21": {
-          "6": "L’ordine del Fegato Fritto — ma questa volta il Lolli.",
-          "8": "Apri il centro: arriva la spinta d4.",
-          "10": "La spinta Lolli: apri le linee prima che il Nero arrocchi.",
-          "12": "Arrocca e carica Cxf7: il re è ancora al centro."
-        },
-        "24": {
-          "3": "Sviluppa e difendi e5: normale, non un errore.",
-          "11": "Prendi col cavallo, non col pedone: centralizza e costringi il Bianco a spendere c3.",
-          "13": "La mossa intermedia: colpisci l’alfiere prima di muovere il cavallo attaccato. Non ritirarti mai alla cieca."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Il Nero prende il centro: normale.",
-          "3": "Il gambetto lettone: il Nero attacca subito e4.",
-          "5": "La donna riprende: vuole f5 e il lato di re.",
-          "7": "Il Nero difende e5: naturale.",
-          "9": "Il Nero prende e4: la donna è tagliata fuori dal centro.",
-          "11": "Il Nero blocca il centro: naturale, e lo scacco di donna vince."
-        },
-        "4": {
-          "6": "Il Bianco costruisce il centro: i pedoni lettoni sono bersagli.",
-          "10": "Il Bianco colpisce d5: non bloccare col pedone."
-        },
-        "6": {
-          "1": "Il Nero prende il centro: normale.",
-          "3": "Il gambetto dell’Elefante: il Nero offre il pedone d5 per il centro.",
-          "7": "Il Nero sviluppa e difende e4.",
-          "9": "Il Nero sviluppa l’alfiere: naturale.",
-          "11": "Il Nero riprende in e4: il pedone sparisce e la donna è debole.",
-          "13": "La donna prende il pedone: naturale, e il cavallo c3 aspetta."
-        },
-        "9": {
-          "8": "Il Bianco attacca e4 e spera che tu perda un tempo invece di prendere d5.",
-          "10": "Il Bianco riprende, ma lascia il pedone e4 esposto alla tua donna.",
-          "12": "Il Bianco attacca la tua donna: cambiala e la trappola scompare.",
-          "14": "Il Bianco riprende verso un finale tranquillo; il tuo sviluppo va bene."
-        },
-        "11": {
-          "6": "Il Bianco sacrifica: l’unica idea del Jerome.",
-          "8": "Il Bianco prende e5 con scacco: l’ultimo tentativo.",
-          "10": "La donna dà scacco — e non ha più nulla."
-        },
-        "14": {
-          "5": "Il Nero sviluppa: appare la tentazione Jerome.",
-          "7": "Il Nero è solido: non c’è attacco da trovare."
-        },
-        "16": {
-          "4": "Il Bianco apre il centro: lo Scozzese.",
-          "6": "Il Bianco riprende: naturale.",
-          "8": "Il Bianco sostiene il cavallo ma spende un tempo: ora la donna può diventare fastidiosa.",
-          "10": "Il Bianco caccia la donna: la mossa naturale, e quella che perde."
-        },
-        "19": {
-          "7": "La sortita di donna nera punta e4 e f2."
-        },
-        "21": {
-          "1": "Il Nero prende il centro: normale.",
-          "3": "Il Nero sviluppa e guarda e5.",
-          "5": "Il Nero attacca e4: l’invito del Fegato Fritto.",
-          "7": "Il Nero blocca l’alfiere: la difesa principale.",
-          "9": "Il Nero riprende: il bersaglio del Lolli.",
-          "11": "Il Nero prende il pedone d4: naturale.",
-          "13": "Il Nero sviluppa: naturale, e Cxf7 atterra."
-        },
-        "24": {
-          "10": "Il Bianco apre linee per il Lolli: prendere col pedone dà bersagli all’attacco.",
-          "12": "Il Bianco caccia il cavallo, ma l’alfiere in c4 è improvvisamente in presa."
-        }
-      }
-    }
+ "lessons": {
+  "traps-open-a": {
+   "title": "Fegato Fritto",
+   "intro": "Cinque trappole di 1.e4 e5: Fegato Fritto, Traxler, matto di Legal e altro.",
+   "steps": [
+    "Cxf7!: trascina il re fuori; Qf3+ infilza re e cavallo.",
+    "I neri hanno appena preso il pedone. Fai esplodere il Fegato Fritto.",
+    "Il re è trascinato al centro: scoperto e debole."
+   ],
+   "why": {
+    "1": "Il sacrificio trascina il re in f7, poi Df3+ colpisce re e cavallo. Il re nero deve passeggiare nel centro: da lì il tuo attacco si gioca da solo."
+   }
+  },
+  "traps-open-a-2": {
+   "title": "Il contrattacco Traxler",
+   "intro": "Cinque trappole di 1.e4 e5: Fegato Fritto, Traxler, matto di Legal e altro.",
+   "steps": [
+    "…Cxe4+!: forchetta re e donna; …Qh4 rinnova l’attacco.",
+    "Forchetta e caccia: contrattacca.",
+    "…Qh4: f2 e h2 sono sotto fuoco. La caccia continua."
+   ],
+   "why": {
+    "1": "Cxe4+! forchetta re e donna; dopo Rg1, Dh4! rinnova l’attacco contro f2 e h2. Il controsacrificio del Traxler è più veloce della forchetta bianca."
+   }
+  },
+  "traps-open-a-3": {
+   "title": "Matto di Legal",
+   "intro": "Cinque trappole di 1.e4 e5: Fegato Fritto, Traxler, matto di Legal e altro.",
+   "steps": [
+    "Axf7+ Re7: Cd5 è matto. La donna era l’esca.",
+    "Il Nero ha preso la donna. Dai il matto di Legal.",
+    "Cd5#: matto. Alfiere e cavallo coprono tutte le case."
+   ],
+   "why": {
+    "1": "Axf7+! Re7 Cd5#: l’alfiere e il cavallo coprono ogni casa. Il sacrificio di donna era tutto il punto."
+   }
+  },
+  "traps-open-a-4": {
+   "title": "Matto dei pedoni avvelenati",
+   "intro": "Cinque trappole di 1.e4 e5: Fegato Fritto, Traxler, matto di Legal e altro.",
+   "steps": [
+    "…Qxg2!: …Qxe4+, …Cf3# chiude il re imprigionato.",
+    "Il Bianco ha preso il secondo pedone. Dagli matto.",
+    "…Cf3#: matto. Il cavallo copre tutte le uscite."
+   ],
+   "why": {
+    "1": "Dxg2! Tf1 Dxe4+ Ae2 Cf3#: il cavallo f3 copre ogni fuga e la donna sigilla la scatola. Due pedoni erano un prezzo basso per il matto."
+   }
+  },
+  "traps-open-a-5": {
+   "title": "La trappola di Greco",
+   "intro": "Cinque trappole di 1.e4 e5: Fegato Fritto, Traxler, matto di Legal e altro.",
+   "steps": [
+    "Aa3!: chiude f8; il re non arroccato non scappa mai.",
+    "Il Nero ha preso in c3. Scatena la trappola di Greco.",
+    "Te1: l’arrocco è chiuso. Decide il centro aperto."
+   ],
+   "why": {
+    "1": "Aa3! chiude f8, quindi il Nero non può arroccare. Ab5 e Te1+ trasformano le linee aperte in un attacco vincente; la qualità non è mai contata."
+   }
+  },
+  "traps-open-b": {
+   "title": "Scacco Ponziani",
+   "intro": "Ponziani, il copista Petrov, entrambi i lati dello Stafford e il regalo Hanham.",
+   "steps": [
+    "Ab5+!: il cavallo non si muove mai; il blocco in d7 è inchiodato e perso.",
+    "Ignora il calcio: scatta lo scacco.",
+    "Axd7+: il pezzo inchiodato cade. Il calcio ha perso un tempo."
+   ],
+   "why": {
+    "1": "Ab5+!: il cavallo non si muove mai. Dopo il blocco, Axd7+ vince il pezzo inchiodato: i cavalli neri pendono ancora."
+   }
+  },
+  "traps-open-b-2": {
+   "title": "Il copista Petrov",
+   "intro": "Ponziani, il copista Petrov, entrambi i lati dello Stafford e il regalo Hanham.",
+   "steps": [
+    "Cc6+!: scacco scoperto e attacco alla donna insieme. Scegline una.",
+    "I neri hanno appena ritirato il cavallo. Scatena il doppio attacco.",
+    "Il Nero deve bloccare lo scacco o salvare la donna: mai entrambe."
+   ],
+   "why": {
+    "1": "Cc6+! Il cavallo salta con scacco di scoperta attaccando la donna in d8. I neri possono coprire lo scacco o salvare la donna, mai entrambi. Il copione paga il conto."
+   }
+  },
+  "traps-open-b-3": {
+   "title": "Il Gambetto Stafford",
+   "intro": "Ponziani, il copista Petrov, entrambi i lati dello Stafford e il regalo Hanham.",
+   "steps": [
+    "…Cxe4!: rompe l’inchiodatura; Axd8 permette …Axf2+, …Ag4#.",
+    "Il Bianco ha inchiodato il tuo cavallo e si sente al sicuro. Scatena lo Stafford.",
+    "…Ag4#: matto. Gli alfieri chiudono tutte le uscite."
+   ],
+   "why": {
+    "1": "Cxe4! rompe l’inchiodatura con tempo. Dopo l’avido Axd8??, Axf2+! Re2 Ag4# chiude ogni fuga: i due alfieri e il cavallo mattono il re esposto."
+   }
+  },
+  "traps-open-b-4": {
+   "title": "Lo Stafford confutato",
+   "intro": "Ponziani, il copista Petrov, entrambi i lati dello Stafford e il regalo Hanham.",
+   "steps": [
+    "dxe4!: vince semplicemente il cavallo; Axf2 si risponde con Axf2 facilmente.",
+    "Confutalo: lo scacco non ha denti.",
+    "Axf2: lo scacco è innocuo. Il Bianco è semplicemente un pezzo in più."
+   ],
+   "why": {
+    "1": "dxe4!: vince il cavallo e Axf2 è accolto da Axf2. Dopo Qxd1, Axd1 o Txd1 lascia il Bianco un pezzo avanti."
+   }
+  },
+  "traps-open-b-5": {
+   "title": "La trappola Hanham",
+   "intro": "Ponziani, il copista Petrov, entrambi i lati dello Stafford e il regalo Hanham.",
+   "steps": [
+    "Axf7+ trascina il re via dalla donna: Qxd8 la vince.",
+    "Il Nero ha appena ripreso in e5. Scatena la trappola Hanham.",
+    "Qxd8: la donna cade per un alfiere. Il Bianco tiene tutto."
+   ],
+   "why": {
+    "1": "Axf7+ Axf7 Qxd8 vince la donna per un alfiere. Ab4+ perde contro Qd2! Axd2+ Cxd2."
+   }
+  },
+  "traps-open-c": {
+   "title": "L’Arca di Noè",
+   "intro": "Arca di Noè, Mortimer, Canna da pesca, Tarrasch, Würzburg: reti da mosse naturali.",
+   "steps": [
+    "…c5!: attacca la donna scoperta; il rullo di pedoni chiude Ab3.",
+    "La donna bianca ha preso il pedone. Chiudi la rete.",
+    "…c5: la donna indietreggia; Ab3 è chiuso. Cade un pezzo."
+   ],
+   "why": {
+    "1": "…c5!: chiude la rete. La donna deve indietreggiare e l’alfiere in b3 è intrappolato: un pezzo vinto senza scacchi."
+   }
+  },
+  "traps-open-c-2": {
+   "title": "La trappola Mortimer",
+   "intro": "Arca di Noè, Mortimer, Canna da pesca, Tarrasch, Würzburg: reti da mosse naturali.",
+   "steps": [
+    "…c6 scaccia la guardia di Ab5: …Qa5+ forchetta re e cavallo.",
+    "Intrappola l’alfiere e forchetta il re.",
+    "…Qxe5+: la forchetta raccoglie il pezzo. Il pedone non era mai gratis."
+   ],
+   "why": {
+    "1": "…c6! attacca l’alfiere che guarda e5. Dopo la ritirata, Da5+ forchetta re e cavallo, e Dxe5+ raccoglie il pezzo. Il pedone non era mai gratis."
+   }
+  },
+  "traps-open-c-3": {
+   "title": "La Canna da Pesca",
+   "intro": "Arca di Noè, Mortimer, Canna da pesca, Tarrasch, Würzburg: reti da mosse naturali.",
+   "steps": [
+    "hxg4!: riapre la colonna h; Ce1 forzata, …Qh4 è matto.",
+    "Il Bianco ha inghiottito il cavallo. Tira la lenza.",
+    "…Qh4: la colonna h si riversa verso h2. Il matto minaccia."
+   ],
+   "why": {
+    "1": "hxg4! riapre la colonna h, e dopo il forzato Ce1, Dh4! è attacco di matto. Il cavallo «gratis» era l’amo."
+   }
+  },
+  "traps-open-c-4": {
+   "title": "La trappola Tarrasch",
+   "intro": "Arca di Noè, Mortimer, Canna da pesca, Tarrasch, Würzburg: reti da mosse naturali.",
+   "steps": [
+    "Cxe6!: il pedone in d5 è inchiodato; …Qxe6 permette Txe4.",
+    "La donna nera è entrata nella colonna d. Punta l’inchiodamento.",
+    "Txe4: dopo Qxe6 il cavallo dietro l’alfiere cade gratis."
+   ],
+   "why": {
+    "1": "Cxe6!: vince l’alfiere; d5 è inchiodato e non può ricatturare. Dopo …Qxe6, Txe4 raccoglie il cavallo gratis."
+   }
+  },
+  "traps-open-c-5": {
+   "title": "La trappola Würzburg",
+   "intro": "Arca di Noè, Mortimer, Canna da pesca, Tarrasch, Würzburg: reti da mosse naturali.",
+   "steps": [
+    "Tg1!: mette il cavallo davanti alla sua donna; Txg4 la vince.",
+    "Il Nero ha difeso il cavallo con …Dg4. Sfrutta la colonna g.",
+    "Txg4: la donna cade per una torre. Decide la colonna g."
+   ],
+   "why": {
+    "1": "Tg1! attacca il cavallo con la donna dietro. …Cxf1 prende un alfiere ma apre la colonna, e Txg4 vince la donna per una torre."
+   }
+  },
+  "traps-open-d": {
+   "title": "Frankenstein-Dracula",
+   "intro": "Frankenstein-Dracula, Gambetto di Re, Danese, Evans, Halloween: cinque attacchi.",
+   "steps": [
+    "Cxd6+!: cxd6 libera b3–f7; Qxf7# è matto, alfiere a guardia.",
+    "Il Nero ha cacciato il cavallo. Dagli matto.",
+    "Qxf7#: matto. Il calcio difensivo ha aperto la diagonale."
+   ],
+   "why": {
+    "1": "Cxd6+! cxd6 libera la diagonale b3–f7, e Dxf7# è matto: l’alfiere b3 protegge la donna e copre ogni fuga. La mossa difensiva più naturale ha perso la partita."
+   }
+  },
+  "traps-open-d-2": {
+   "title": "La rete del Gambetto di Re",
+   "intro": "Frankenstein-Dracula, Gambetto di Re, Danese, Evans, Halloween: cinque attacchi.",
+   "steps": [
+    "Cxg4!: vince il pedone che guarda …d6; il calcio ha aiutato il Bianco.",
+    "Il Nero ha cacciato il cavallo. Prendi il pedone che contava.",
+    "Cxg4: il cavallo sta perfetto e si apre la colonna h."
+   ],
+   "why": {
+    "1": "Cxg4! vince il pedone g4, riapre la colonna h e tiene il cavallo sulla casa ideale. Il …d6 nero ha solo aiutato il Bianco."
+   }
+  },
+  "traps-open-d-3": {
+   "title": "Il Gambetto Danese",
+   "intro": "Frankenstein-Dracula, Gambetto di Re, Danese, Evans, Halloween: cinque attacchi.",
+   "steps": [
+    "Axf7+ Axf7: Qxd8 vince la donna lungo la colonna aperta.",
+    "Il Nero ha ripreso in e5. Incassa l’assegno danese.",
+    "Qxd8: la donna cade per un alfiere. L’assegno danese si incassa."
+   ],
+   "why": {
+    "1": "Axf7+! Rxf7 Dxd8 vince la donna. I due pedoni hanno comprato due alfieri e una diagonale b3–f7 aperta: la ripresa naturale nera ha consegnato la partita."
+   }
+  },
+  "traps-open-d-4": {
+   "title": "Il Gambetto Evans",
+   "intro": "Frankenstein-Dracula, Gambetto di Re, Danese, Evans, Halloween: cinque attacchi.",
+   "steps": [
+    "Qb3 colpisce f7: Ag5 vince un altro tempo sulla donna.",
+    "Il Nero ha preso il secondo pedone. Scatena l’Evans.",
+    "Cxc3: il pedone è regagnato, tutti i pezzi sviluppati. Centro intatto."
+   ],
+   "why": {
+    "1": "Qb3! Qf6 Ag5! Qg6 Cxc3: il Bianco reguadagna il pedone, pezzi tutti attivi. Il calcio sviluppa attaccando la donna."
+   }
+  },
+  "traps-open-d-5": {
+   "title": "Il Gambetto Halloween",
+   "intro": "Frankenstein-Dracula, Gambetto di Re, Danese, Evans, Halloween: cinque attacchi.",
+   "steps": [
+    "Cxe4!: il cavallo in c3 guardava e4 da sempre. Cade un pezzo.",
+    "Il Nero ha preso in e4. Raccogli il pezzo.",
+    "Cxe4: il cavallo nero cade. La tempesta di pedoni ha fatto il suo lavoro."
+   ],
+   "why": {
+    "1": "Cxe4! — il cavallo c3 difendeva e4 da sempre. La presa avida nera perde un pezzo; i pedoni Halloween hanno fatto il loro lavoro."
+   }
+  },
+  "traps-open-e": {
+   "title": "La trappola Lettone",
+   "intro": "Lettone, Elefante, Jerome, sortita Scotch e Lolli: le ultime trappole aperte.",
+   "steps": [
+    "Qh5+!: colpisce f7 e il re; ogni blocco lascia pedoni scoperti.",
+    "Il Nero ha bloccato con …d5. Dai lo scacco che vince.",
+    "Qh5+: nessun blocco comodo esiste. I pedoni scoperti sono sotto fuoco."
+   ],
+   "why": {
+    "1": "Dh5+! è il punto: la donna colpisce f7 e il re, e il Nero non ha coperture comode. Le prese selvagge del Lettone hanno lasciato il re nudo."
+   }
+  },
+  "traps-open-e-2": {
+   "title": "Il Gambetto Elefante",
+   "intro": "Lettone, Elefante, Jerome, sortita Scotch e Lolli: le ultime trappole aperte.",
+   "steps": [
+    "Cc3 attacca già d5: …Qxd5 perde la donna contro Cxd5.",
+    "Il cavallo copriva d5. Prendila.",
+    "Cxd5: la donna cade. d5 era coperto da sempre."
+   ],
+   "why": {
+    "1": "Cxd5! — il cavallo c3 copriva d5 da sempre. L’offerta di pedone dell’Elefante era una trappola per la donna, non un regalo."
+   }
+  },
+  "traps-open-e-3": {
+   "title": "Il Jerome confutato",
+   "intro": "Lettone, Elefante, Jerome, sortita Scotch e Lolli: le ultime trappole aperte.",
+   "steps": [
+    "Axf7!: nessuna seconda ondata esiste; …Cxe5 scambia l’attaccante.",
+    "Il Bianco ha sacrificato in f7. Confuta il Jerome.",
+    "…Cxe5: scompare l’unico attaccante bianco. Jerome è morto."
+   ],
+   "why": {
+    "1": "Rxf7! Cxe5+ Cxe5! — l’unico pezzo d’attacco del Bianco scompare e il Jerome muore. L’attacco non ha una seconda ondata."
+   }
+  },
+  "traps-open-e-4": {
+   "title": "La sortita scozzese di donna",
+   "intro": "Lettone, Elefante, Jerome, sortita Scotch e Lolli: le ultime trappole aperte.",
+   "steps": [
+    "…Qxe4+!: Qe2 permette lo scambio di donne e un pedone netto in più.",
+    "Il Bianco ha cacciato la tua donna. Punta il pedone e4 debole.",
+    "…Qxe2+: donne via. Il Nero tiene il pedone in più."
+   ],
+   "why": {
+    "1": "Qxe4+!: vince un pedone con scacco. Qe2 è accolto da Qxe2+: donne via, pedone in più tenuto."
+   }
+  },
+  "traps-open-e-5": {
+   "title": "L’attacco Lolli",
+   "intro": "Lettone, Elefante, Jerome, sortita Scotch e Lolli: le ultime trappole aperte.",
+   "steps": [
+    "Cxf7!: trascina il re prima dell’arrocco; Qf3+ si unisce.",
+    "Il Nero ha sviluppato con …Ae7. Inizia il Lolli.",
+    "Qf3+: il re è trascinato fuori con il centro aperto."
+   ],
+   "why": {
+    "1": "Cxf7! Axf7 Qf3+: il re è trascinato fuori e la donna si unisce con tempo. Il Lolli è il Fegato Fritto in anticipo."
+   }
   }
+ }
 }

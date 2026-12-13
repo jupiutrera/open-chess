@@ -1,204 +1,19 @@
 {
   "lessons": {
-    "caro-kann-1": {
-      "title": "Caro-Kann: idea c6",
-      "intro": "Caro-Kann buduje centralnego piona z ochroniarzem. Poznaj powód, dla którego …c6 jest pierwsze, dlaczego jasnopolowy goniec wychodzi przed …e6 i jak odpowiadać na trzy wybory białych.",
-      "steps": [
-        "…c6 nie jest bierne. To ochroniarz dla …d5: twój pion wchodzi do centrum już broniony, atakuje e4 i zmusza białe do decyzji — pchnąć, bić czy bronić.",
-        "Jeśli białe biją, odbij pionem c i zachowaj pion w centrum. W przeciwieństwie do obrony francuskiej twój goniec z c8 nadal jest poza klatką — ta swoboda jest wielką nagrodą Caro.",
-        "Dlaczego czarne przygotowują …d5 ruchem …c6 zamiast najpierw rozwijać figurę?",
-        "Gdy białe bronią e4 skoczkiem, zbij go. Nie trzymaj się biernie d5; wymień centrum, a potem zatakuj białego skoczka przez …Nf6 albo aktywnie rozwiń się przez …Bf5.",
-        "Wymarzona struktura wymienna: skoczki wyprowadzone, jasny goniec rozwinięty przed …e6, potem …Be7 i roszada. Czarne są solidne, harmonijne i nie mają pasywnej figury do naprawiania później.",
-        "Dlaczego jasnopolowy goniec powinien zwykle wyjść przed zagraniem …e6?",
-        "Wariant posunięcia wygląda groźnie, bo …Nf6 jest niemożliwy. Nie cofaj się do pasywności: uderz w łańcuch natychmiast przez …c5, zanim białe skleją go ruchem c3.",
-        "Białe właśnie pchnęły e5. Natychmiast skonttratakuj podstawę łańcucha pionów.",
-        "Odbuduj model wariantu wymiany od pierwszego ruchu, bez strzałek.",
-        "Białe właśnie wyprowadziły Bf4. Użyj kolejności Caro, zanim drzwi się zamkną."
-      ],
-      "why": {
-        "2": "Struktura pionów jest tym debiutem. …c6 z wyprzedzeniem wspiera d5, więc wymiana nie wciąga twojego hetmana ani figury do centrum. Cena też jest prawdziwa: c6 zajmuje ulubione pole skoczka z b8.",
-        "5": "Kolejność ruchów to cały trik. Najpierw …Bf5 albo …Bg4, potem …e6: goniec żyje poza łańcuchem, a struktura pozostaje solidna. Odwróć kolejność, a za darmo stworzysz złego gońca w stylu francuskim.",
-        "7": "…c5! używa piona c po raz drugi, ale ma cel: atakuje d4, zanim białe będą gotowe. Jeśli wymienią, całe ich centrum stanie się luźne; jeśli nie, twoja presja będzie rosnąć.",
-        "9": "…Bf5! to cały sens Caro: goniec staje się aktywny przed …e6. Poczekaj jeden ruch, a drzwi mogą zamknąć się na całą otwarcie."
-      },
-      "options": {
-        "2": [
-          "Aby na exd5 odpowiedzieć cxd5 i zachować bronionego centralnego piona",
-          "Aby otworzyć przekątną d8–a5 dla wczesnego szacha hetmanem z a5",
-          "Aby przygotować …b5 i szturm pionów na skrzydle hetmańskim przed rozwojem"
-        ],
-        "5": [
-          "Ponieważ …e6 zamyka go za twoim własnym łańcuchem pionów",
-          "Ponieważ goniec musi bronić piona c6",
-          "Ponieważ gońce nie mogą ruszać się po roszadzie"
-        ]
-      },
-      "notes": {
-        "8": {
-          "1": "Wesprzyj …d5, zanim białe zdołają je zaatakować.",
-          "3": "Zajmij centrum; białe muszą teraz zdecydować strukturę.",
-          "5": "Odbij pionem i zachowaj centralny punkt oparcia.",
-          "7": "Rozwijaj się w stronę centrum i przygotuj nacisk na d4.",
-          "9": "Rozwiń skoczka, zanim zdecydujesz, gdzie staną gońce.",
-          "11": "Wyprowadź goniec, zanim …e6 zamknie go w środku.",
-          "13": "Teraz zamknij strukturę, mając zdrowego gońca już na zewnątrz.",
-          "15": "Po prostu dokończ skrzydło królewskie; następna jest roszada."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …c6 przygotowuje …d5, by je zakwestionować, zanim się ugruntują.",
-          "2": "Białe budują idealne centrum z dwóch pionów — ale staje się ono celem; twoje …d5 atakuje e4, zanim centrum stwardnieje.",
-          "4": "Białe wymieniają, wybierając prostą symetryczną grę — rezygnują z całej przewagi przestrzeni; twoje …cxd5 utrzymuje centralny punkt oparcia.",
-          "6": "Białe spokojnie się rozwijają, celując w e5 — brak presji na ciebie; twój …Sc6 rozwija się i zaczyna nacisk na d4.",
-          "8": "Białe naśladują twój rozwój — d4 pozostaje długofalowym celem; twój …Sf6 rozwija się, zanim zobowiążesz gońce.",
-          "10": "Białe rozwijają gońca poza łańcuchem — aktywnie, lecz powoli; twój …Gf5 kopiuje ten pomysł, zanim …e6 go zamknie.",
-          "12": "Białe szykują roszadę, solidnie, lecz bezzębnie — twoje …e6 zamyka mur, a twój goniec jest już aktywny na zewnątrz.",
-          "14": "Białe roszują ku spokojnemu środku gry — nic nie zagraża; twój …Ge7 kończy rozwój, gotów do roszady."
-        }
-      }
-    },
-    "caro-kann-2": {
-      "title": "Plany w Caro-Kannie",
-      "intro": "Po zbudowaniu ustawienia Caro staje się maszyną presji: podkopuje łańcuch wariantu posunięcia, używa izolowanego piona Panowa i zamienia podwojone piony wariantu klasycznego w fortecę.",
-      "steps": [
-        "Przeciwko klinowi wariantu posunięcia twoje figury celują w d4 i e5. …Nc6 dodaje presję, …Bg4 usuwa obrońcę, a dopiero potem …e6 buduje twój dom. Kolejność utrzymuje gońca przy życiu.",
-        "Oto plan związania w akcji: goniec wyszedł przed …e6, a skoczek na f3 nie może się ruszyć bez porzucenia d4. Czarne jeszcze nie łapią pionów — najpierw wszystkie figury dołączają do presji.",
-        "Dlaczego czarne często chętnie wymieniają gońca na f3?",
-        "Biały goniec właśnie wszedł na d3. Zmuś go do kolejnego ruchu, utrzymując zdrową strukturę.",
-        "Po odbiciu nie obsesjonuj się pionem c4. Prawdziwą długoterminową słabością białych jest izolowany pion d4. Rozwiń się szybko, rozszerz przez …b5, gdy to bezpieczne, i ustaw figury tak, by blokowały albo atakowały d4.",
-        "Białe właśnie zbiły twojego skoczka na f6. Dlaczego wybrać spokojne odbicie …exf6?",
-        "Białe polują na twojego gońca pionem h. Zanim będziesz kontynuować rozwój, stwórz mu pole ucieczki.",
-        "Odbuduj drogę Panowa od pierwszego ruchu aż białe odbiją na c4.",
-        "Białe właśnie spędziły tempo na odzyskaniu piona. Natychmiast rozwijaj się w stronę izolowanego piona."
-      ],
-      "why": {
-        "2": "Goniec został rozwinięty z zadaniem: związać, a czasem zbić. Po …Bxf3 pion d4 traci obrońcę, a białe mogą zostać z osłabionymi pionami. Wymiana służy presji na centrum, nie jest przypadkowym wymienieniem.",
-        "3": "…dxc4! zdobywa tempo, ponieważ Bxc4 jest wymuszone. Równie ważne: biały pion d4 jest teraz izolowany i będzie wymagał obrony przez resztę środkowej gry.",
-        "5": "Podwojone piony f wyglądają brzydko, ale pracują: kryją e5 i g5, a twój goniec nadal ucieka przed roszadą. …gxf6 to ostrzejsza, bardziej ryzykowna gałąź z otwartą linią g — nie wersja forteczna.",
-        "6": "…h6! nie jest powolne — to przetrwanie. Po h5 goniec cofa się na h7 i pozostaje aktywny zamiast zostać uwięzionym za wrogimi pionami.",
-        "8": "…Nc6! atakuje d4, zanim białe się skonsolidują. W Panowie każdy ruch rozwojowy powinien zadawać pytanie izolowanemu pionowi."
-      },
-      "options": {
-        "2": [
-          "Usuwa kluczowego obrońcę piona d4",
-          "Wygrywa skoczka za darmo",
-          "Uniemożliwia białym roszadę na zawsze"
-        ],
-        "5": [
-          "Utrzymuje króla osłoniętego i pozwala jasnemu gońcowi swobodnie wyjść",
-          "Tworzy zdrową przewagę pionów na skrzydle królewskim, wygrywającą końcówki",
-          "Bije w stronę centrum i przygotowuje natychmiastowe uderzenie …e5"
-        ]
-      },
-      "notes": {
-        "7": {
-          "1": "Wesprzyj …d5, zanim białe zdołają je zaatakować.",
-          "3": "Zajmij centrum; białe muszą teraz zdecydować strukturę.",
-          "5": "Odbij pionem i zachowaj centralny punkt oparcia.",
-          "7": "Odpowiedz na c4 rozwojem i centralnym naciskiem, nie paniką.",
-          "9": "Wspieraj d5, otwierając jednocześnie czarnopolowego gońca.",
-          "11": "Rozwiń gońca i przygotuj roszadę, zanim dotkniesz napięcia.",
-          "13": "Bij tylko wtedy, gdy Bxc4 kosztuje białe tempo i izoluje d4.",
-          "15": "Zrób roszadę, potem blokuj i atakuj izolowanego piona d4."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …c6 przygotowuje …d5, by je zakwestionować, zanim się ugruntują.",
-          "2": "Białe budują idealne centrum z dwóch pionów — ale staje się ono celem; twoje …d5 atakuje e4, zanim centrum stwardnieje.",
-          "4": "Białe wymieniają, wybierając prostą symetryczną grę — rezygnują z całej przewagi przestrzeni; twoje …cxd5 utrzymuje centralny punkt oparcia.",
-          "6": "Białe znów atakują d5, zmierzając do izolowanego piona hetmańskiego — aktywnie, ale pion d4 będzie słaby; twój …Sf6 rozwija się i naciska.",
-          "8": "Białe bronią d4 i rozwijają się — już związani z izolakiem; twoje …e6 wspiera d5 i otwiera czarnopolowego gońca.",
-          "10": "Białe rozwijają się, pilnując e5 i d4 — jeszcze bez groźby; twój …Ge7 szykuje roszadę, zanim dotkniesz napięcia.",
-          "12": "Białe celują w h7, lecz zostawiają luźne c4 — twoje …dxc4 każe gońcowi ruszyć się dwa razy i izoluje piona d4.",
-          "14": "Białe odbijają gońcem, aktywnie, lecz z izolowanym pionem d4 — twoje …O-O roszuje, a potem blokujesz d4."
-        }
-      }
-    },
-    "caro-kann-3": {
-      "title": "Pułapki i taktyka Caro-Kann",
-      "intro": "Caro jest solidna, ale nie senna. Te taktyki karzą niedbały rozwój i chciwe zbieranie pionów — w tym słynnego mata duszonego Nd6, który łapie nawet doświadczonych graczy.",
-      "steps": [
-        "Biały hetman broni skoczka e4. Który ruch trzyma cię z dala od sieci matowej?",
-        "Czarne właśnie wpadły na …Ngf6??. Ruch białych: wykonaj wzorzec, którego nigdy nie wolno ci pozwolić.",
-        "Wariant fantasy buduje wielkie centrum przez f3, ale ten pion otwiera diagonalę w stronę króla. Kontratakuj w centrum przez …e5; jeśli białe chciwie zbiją, hetman może wpaść na h4 z szachem.",
-        "Białe właśnie zbiły na e5 i zostawiły diagonalę króla szeroko otwartą. Daj alarm.",
-        "Białe zablokowały g3, ale centrum nadal wisi. Utrzymaj atak w ruchu.",
-        "Białe zablokowały szacha hetmanem. Zbierz luźny materiał, który odkryła diagonala.",
-        "Jaka taktyczna wada kryje się we wczesnym f3 białych?",
-        "Przećwicz ukaranie Fantazji od pierwszego ruchu aż do zdobycia wieży.",
-        "Biały hetman chroni niebezpiecznego skoczka. Wybierz ruch skoczkiem, który przeżywa i kontratakuje."
-      ],
-      "why": {
-        "0": "…Ndf6! natychmiast atakuje niebezpiecznego skoczka. …Ngf6?? wygląda naturalnie, ale ignoruje niebezpieczeństwo i przegrywa od razu przez Nd6 mat: skoczek kontroluje f7, a własne figury zamykają króla.",
-        "1": "Nd6 to szach-mat. Skoczek szachuje i kontroluje f7, a własne figury czarnych zajmują d7, d8, e7 i f8. Szacha kontaktowego nie można zasłonić, więc nie ma żadnej obrony.",
-        "3": "…Qh4+! jest sednem kontrataku. Ponieważ f3 osłabiło e1–h4, białe muszą odpowiedzieć na szacha, podczas gdy pion e4 i wieża h1 stają się luźne.",
-        "4": "…Qxe4+! odzyskuje piona z szachem. Biały król nie może się ustabilizować, a wieża h1 jest teraz eksponowana na diagonali — prawdziwy koszt chciwego zbicia.",
-        "5": "…Qxh1 wygrywa wieżę. Taktyka zadziałała, ponieważ biały pion f opuścił króla: jeden ruch rozluźniający stworzył szacha, luźne centrum i wreszcie luźną wieżę.",
-        "6": "f3 wspiera e4, ale otwiera też diagonalę, którą czarny hetman może użyć po …Qh4+. Dlatego najlepszą odpowiedzią nie jest strach, lecz szybka kontrgra w centrum przez …e5.",
-        "8": "…Ndf6! atakuje e4 bez wchodzenia w mata Nd6. Naturalnie wyglądające …Ngf6 przegrywa, bo twoje własne figury stają się ścianami sieci matowej."
-      },
-      "options": {
-        "0": [
-          "Ndf6 — zaatakuj skoczka właściwym skoczkiem",
-          "Ngf6 — rozwinąć skoczka z królewskiego skrzydła i przygotować roszadę",
-          "e6 — otworzyć gońca z f8 i zachować solidną strukturę"
-        ],
-        "6": [
-          "Osłabia diagonalę h4–e1 w stronę króla",
-          "Odbiera skoczkowi z g1 pole f3",
-          "Osłabia pole e3, na którym może wylądować czarny skoczek"
-        ]
-      },
-      "notes": {
-        "7": {
-          "1": "Wesprzyj …d5, zanim białe zdołają je zaatakować.",
-          "3": "Zajmij centrum; białe muszą teraz zdecydować strukturę.",
-          "5": "Zabierz centralnego piona, zanim f3 będzie mogło go darmo wesprzeć.",
-          "7": "Kontratakuj w centrum, póki przekątna białego króla jest luźna.",
-          "9": "Natychmiast użyj otwartej przekątnej: szach jest całym sensem.",
-          "11": "Odbierz piona z szachem i trzymaj białego króla w centrum.",
-          "13": "Zbierz luźną wieżę odsłoniętą przez przekątną hetmana."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …c6 przygotowuje …d5, by je zakwestionować, zanim się ugruntują.",
-          "2": "Białe budują idealne centrum z dwóch pionów — ale staje się ono celem; twoje …d5 atakuje e4, zanim centrum stwardnieje.",
-          "4": "Białe wzmacniają e4 dla wielkiego centrum — ale f3 rozrywa przekątną króla; twoje …dxe4 zmusza je do udowodnienia wartości.",
-          "6": "Białe odbijają, dwa piony centralne obok siebie — lecz przekątna króla jest otwarta; twoje …e5 uderza, gdy król jest nagi.",
-          "8": "Białe zgarniają piona — czysta chciwość przy odsłoniętym królu; twoje …Hh4+ natychmiast używa otwartej przekątnej.",
-          "10": "Białe zasłaniają szacha, lecz zostawiają luźną wieżę h1 na przekątnej — twoje …Hxe4+ odzyskuje piona z szachem.",
-          "12": "Białe proponują wymianę hetmanów, by skończyć szachy — kosztuje to wieżę h1; twoje …Hxh1 ją zbiera."
-        }
-      }
-    },
     "caro-kann-setup": {
       "title": "Zbuduj Caro od pierwszego ruchu",
       "intro": "Zbudujesz obronę Caro-Kann własnymi rękami: najpierw z prowadzeniem, potem z pamięci, a następnie przeciw pięciu białym planom, które naprawdę spotykasz.",
       "steps": [
-        "To jest gotowa struktura Caro: centrum wymienione, jasny goniec wyszedł przed …e6 i wykonał swoją pracę, a skoczki atakują e4 zza muru twardego jak skała. Teraz ją zbuduj.",
-        "Przeciw klasycznemu skoczkowi podążaj za strzałkami i zbuduj główną strukturę Caro.",
+        "To jest gotowa struktura Caro, centrum wymienione.",
+        "Przeciw klasycznemu skoczkowi podążaj za strzałkami i zbuduj główną strukturę.",
         "Teraz zbuduj klasyczną strukturę z pamięci.",
-        "Dlaczego …Bf5 powinien pojawić się przed …e6 w Caro?",
-        "Białe zdobywają przestrzeń wariantem Advance. Podążaj za strzałkami: zaatakuj łańcuch, potem rozwijaj się.",
-        "Struktura przeciw Advance z pamięci: uderz w d4, wyprowadź goniec i skoczka na f5.",
-        "Białe wybierają wariant wymiany. Z pamięci: najpierw goniec na zewnątrz, potem …e6.",
-        "Białe próbują Panowa. Z pamięci: rozwijaj się, a bij, gdy to izoluje d4.",
-        "Białe grają wariant dwóch skoczków. Z pamięci: zwiąż, wymień i zbuduj mur.",
-        "Zbudowałeś Caro na pięć sposobów. …c6 i …d5 nigdy się nie zmieniają; przeciw Nc3 wymieniaj i rozwijaj się, przeciw e5 uderz w d4, przeciw cxd5 utrzymaj goniec wolnym, a przeciw Panowowi lub dwóm skoczkom używaj właściwego timingu."
+        "Białe zdobywają przestrzeń wariantem Advance.",
+        "Struktura przeciw Advance z pamięci, uderz w d4.",
+        "Białe wybierają wariant wymiany.",
+        "Białe próbują Panowa. Z pamięci: rozwijaj się, a bij, gdy.",
+        "Białe grają wariant dwóch skoczków.",
+        "Zbudowałeś Caro na pięć sposobów."
       ],
-      "why": {
-        "3": "Kolejność ruchów jest luksusem Caro: najpierw goniec na zewnątrz, potem mur …e6. Odwróć ją, a sam zbudujesz złego gońca jak we francuskiej."
-      },
-      "options": {
-        "3": [
-          "Bo …e6 zamknęłoby goniec za własnym łańcuchem pionów",
-          "Bo …e6 najpierw zachęciłoby do d4-d5, ścieśniając całe centrum czarnych",
-          "Bo …Gf5 na stałe uniemożliwia białym zagranie Gd3 i krótką roszadę"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Wesprzyj …d5, zanim białe zdołają je zaatakować.",
@@ -222,6 +37,17 @@
           "15": "Dopiero teraz zamknij łańcuch — goniec już pracował na zewnątrz.",
           "17": "Dokończ rozwój i zaatakuj e4; potem przyjdzie roszada."
         },
+        "3": {
+          "1": "Wesprzyj …d5, zanim białe zdołają je zaatakować.",
+          "3": "Zajmij centrum i spraw, by zdobycz przestrzeni kosztowała białe.",
+          "5": "Natychmiast atakuj d4; podstawa jest ważniejsza niż dumny pion e5.",
+          "7": "Dodaj drugiego atakującego przeciw d4, jednocześnie się rozwijając.",
+          "9": "Usuń podstawę, zanim białe zdążą ją wesprzeć.",
+          "11": "Goniec wychodzi przed …e6 i wiąże obrońcę d4.",
+          "13": "Teraz buduj solidny mur; goniec jest już aktywny.",
+          "15": "Skoczek zmierza na f5, skąd dołącza do ataku na d4.",
+          "17": "Wskocz na f5 i naciskaj d4 prawie wszystkimi figurami."
+        },
         "4": {
           "1": "Wesprzyj …d5, zanim białe zdołają je zaatakować.",
           "3": "Zajmij centrum i spraw, by zdobycz przestrzeni kosztowała białe.",
@@ -235,17 +61,6 @@
         },
         "5": {
           "1": "Wesprzyj …d5, zanim białe zdołają je zaatakować.",
-          "3": "Zajmij centrum i spraw, by zdobycz przestrzeni kosztowała białe.",
-          "5": "Natychmiast atakuj d4; podstawa jest ważniejsza niż dumny pion e5.",
-          "7": "Dodaj drugiego atakującego przeciw d4, jednocześnie się rozwijając.",
-          "9": "Usuń podstawę, zanim białe zdążą ją wesprzeć.",
-          "11": "Goniec wychodzi przed …e6 i wiąże obrońcę d4.",
-          "13": "Teraz buduj solidny mur; goniec jest już aktywny.",
-          "15": "Skoczek zmierza na f5, skąd dołącza do ataku na d4.",
-          "17": "Wskocz na f5 i naciskaj d4 prawie wszystkimi figurami."
-        },
-        "6": {
-          "1": "Wesprzyj …d5, zanim białe zdołają je zaatakować.",
           "3": "Zajmij centrum; białe muszą teraz zdecydować strukturę.",
           "5": "Odbij pionem i zachowaj centralny punkt oparcia.",
           "7": "Rozwijaj się w stronę centrum i przygotuj nacisk na d4.",
@@ -254,7 +69,7 @@
           "13": "Teraz zamknij strukturę, mając zdrowego gońca już na zewnątrz.",
           "15": "Po prostu dokończ skrzydło królewskie; następna jest roszada."
         },
-        "7": {
+        "6": {
           "1": "Wesprzyj …d5, zanim białe zdołają je zaatakować.",
           "3": "Zajmij centrum; białe muszą teraz zdecydować strukturę.",
           "5": "Odbij pionem i zachowaj centralny punkt oparcia.",
@@ -264,7 +79,7 @@
           "13": "Bij tylko wtedy, gdy Bxc4 kosztuje białe tempo i izoluje d4.",
           "15": "Zrób roszadę, potem blokuj i atakuj izolowanego piona d4."
         },
-        "8": {
+        "7": {
           "1": "Wesprzyj …d5, zanim białe zdołają je zaatakować.",
           "3": "Zajmij centrum, nawet gdy białe zostawiają piona d w domu.",
           "5": "Zwiąż skoczka, zanim będzie mógł skoczyć na e4 lub e5.",
@@ -277,24 +92,35 @@
         "1": {
           "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …c6 przygotowuje …d5, by je zakwestionować, zanim się ugruntują.",
           "2": "Białe budują idealne centrum z dwóch pionów — ale staje się ono celem; twoje …d5 atakuje e4, zanim centrum stwardnieje.",
-          "4": "Białe bronią e4 i rozwijają się — ale skoczek blokuje piona c; twoje …dxe4 wymusza odbicie figurą i uwalnia twoją grę.",
+          "4": "Białe bronią e4 i rozwijają się, ale skoczek blokuje piona c, twoje …dxe4 wymusza odbicie figurą i uwalnia twoją grę.",
           "6": "Białe odbijają aktywnym skoczkiem na e4 — ale oba piony centralne zniknęły; twoje …Gf5 rozwija gońca na zewnątrz przed …e6.",
           "8": "Białe atakują twojego gońca i uwalniają piona f — ale to wolne; twój …Gg6 cofa się, zachowując aktywną przekątną.",
           "10": "Białe rozwijają się i celują w e5 — nic jeszcze nie wymuszają; twój …Sd7 spokojnie się rozwija, gotów rzucić wyzwanie skoczkowi e4.",
-          "12": "Białe celują gońcem w h7, marząc o ataku — to kosztuje czas; twoje …Gxd3 wymienia go, zanim pojawi się jakakolwiek ofiara.",
+          "12": "Białe celują gońcem w h7, marząc o ataku, to kosztuje czas, twoje …Gxd3 wymienia go, zanim pojawi się jakakolwiek ofiara.",
           "14": "Białe odbijają hetmanem, centralnie, ale eksponowanie — twoje …e6 buduje mur, a niebezpieczny goniec już zniknął.",
           "16": "Białe roszują, planując grę figurami w centrum — bez realnej groźby; twój …Sgf6 kończy rozwój i uderza w skoczka e4."
         },
         "2": {
           "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …c6 przygotowuje …d5, by je zakwestionować, zanim się ugruntują.",
           "2": "Białe budują idealne centrum z dwóch pionów — ale staje się ono celem; twoje …d5 atakuje e4, zanim centrum stwardnieje.",
-          "4": "Białe bronią e4 i rozwijają się — ale skoczek blokuje piona c; twoje …dxe4 wymusza odbicie figurą i uwalnia twoją grę.",
+          "4": "Białe bronią e4 i rozwijają się, ale skoczek blokuje piona c, twoje …dxe4 wymusza odbicie figurą i uwalnia twoją grę.",
           "6": "Białe odbijają aktywnym skoczkiem na e4 — ale oba piony centralne zniknęły; twoje …Gf5 rozwija gońca na zewnątrz przed …e6.",
           "8": "Białe atakują twojego gońca i uwalniają piona f — ale to wolne; twój …Gg6 cofa się, zachowując aktywną przekątną.",
           "10": "Białe rozwijają się i celują w e5 — nic jeszcze nie wymuszają; twój …Sd7 spokojnie się rozwija, gotów rzucić wyzwanie skoczkowi e4.",
-          "12": "Białe celują gońcem w h7, marząc o ataku — to kosztuje czas; twoje …Gxd3 wymienia go, zanim pojawi się jakakolwiek ofiara.",
+          "12": "Białe celują gońcem w h7, marząc o ataku, to kosztuje czas, twoje …Gxd3 wymienia go, zanim pojawi się jakakolwiek ofiara.",
           "14": "Białe odbijają hetmanem, centralnie, ale eksponowanie — twoje …e6 buduje mur, a niebezpieczny goniec już zniknął.",
           "16": "Białe roszują, planując grę figurami w centrum — bez realnej groźby; twój …Sgf6 kończy rozwój i uderza w skoczka e4."
+        },
+        "3": {
+          "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …c6 przygotowuje …d5, by je zakwestionować, zanim się ugruntują.",
+          "2": "Białe budują idealne centrum z dwóch pionów — ale staje się ono celem; twoje …d5 atakuje e4, zanim centrum stwardnieje.",
+          "4": "Białe zdobywają przestrzeń przed rozwojem — ale podstawa łańcucha na d4 jest odsłonięta; twoje …c5 atakuje ją natychmiast.",
+          "6": "Białe wzmacniają d4, utrzymując łańcuch — ale to wolne i blokuje najlepsze pole skoczka; twoje …Sc6 atakuje d4.",
+          "8": "Białe rozwijają się i znów bronią d4 — solidnie, lecz pasywnie; twoje …cxd4 usuwa podstawę, zanim zostanie w pełni wsparta.",
+          "10": "Białe odbijają, zachowując centralnego piona — lecz d4 pozostaje luźne; twoje …Gg4 wiąże skoczka, który go broni.",
+          "12": "Białe skromnie się rozwijają, szykując roszadę — bez ambicji; twoje …e6 buduje mur, a goniec jest już aktywny na zewnątrz.",
+          "14": "Białe roszują bezpiecznie przed ściskiem — nie tworząc groźby; twój …Sge7 kieruje skoczka na f5 i zwiększa nacisk na d4.",
+          "16": "Białe przeprowadzają skoczka krawędzią, by podparło d4 — to kosztuje czas; twój …Sf5 ląduje i napiera na d4."
         },
         "4": {
           "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …c6 przygotowuje …d5, by je zakwestionować, zanim się ugruntują.",
@@ -310,17 +136,6 @@
         "5": {
           "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …c6 przygotowuje …d5, by je zakwestionować, zanim się ugruntują.",
           "2": "Białe budują idealne centrum z dwóch pionów — ale staje się ono celem; twoje …d5 atakuje e4, zanim centrum stwardnieje.",
-          "4": "Białe zdobywają przestrzeń przed rozwojem — ale podstawa łańcucha na d4 jest odsłonięta; twoje …c5 atakuje ją natychmiast.",
-          "6": "Białe wzmacniają d4, utrzymując łańcuch — ale to wolne i blokuje najlepsze pole skoczka; twoje …Sc6 atakuje d4.",
-          "8": "Białe rozwijają się i znów bronią d4 — solidnie, lecz pasywnie; twoje …cxd4 usuwa podstawę, zanim zostanie w pełni wsparta.",
-          "10": "Białe odbijają, zachowując centralnego piona — lecz d4 pozostaje luźne; twoje …Gg4 wiąże skoczka, który go broni.",
-          "12": "Białe skromnie się rozwijają, szykując roszadę — bez ambicji; twoje …e6 buduje mur, a goniec jest już aktywny na zewnątrz.",
-          "14": "Białe roszują bezpiecznie przed ściskiem — nie tworząc groźby; twój …Sge7 kieruje skoczka na f5 i zwiększa nacisk na d4.",
-          "16": "Białe przeprowadzają skoczka krawędzią, by podparło d4 — to kosztuje czas; twój …Sf5 ląduje i napiera na d4."
-        },
-        "6": {
-          "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …c6 przygotowuje …d5, by je zakwestionować, zanim się ugruntują.",
-          "2": "Białe budują idealne centrum z dwóch pionów — ale staje się ono celem; twoje …d5 atakuje e4, zanim centrum stwardnieje.",
           "4": "Białe wymieniają, wybierając prostą symetryczną grę — rezygnują z całej przewagi przestrzeni; twoje …cxd5 utrzymuje centralny punkt oparcia.",
           "6": "Białe spokojnie się rozwijają, celując w e5 — brak presji na ciebie; twój …Sc6 rozwija się i zaczyna nacisk na d4.",
           "8": "Białe naśladują twój rozwój — d4 pozostaje długofalowym celem; twój …Sf6 rozwija się, zanim zobowiążesz gońce.",
@@ -328,24 +143,76 @@
           "12": "Białe szykują roszadę, solidnie, lecz bezzębnie — twoje …e6 zamyka mur, a twój goniec jest już aktywny na zewnątrz.",
           "14": "Białe roszują ku spokojnemu środku gry — nic nie zagraża; twój …Ge7 kończy rozwój, gotów do roszady."
         },
-        "7": {
+        "6": {
           "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …c6 przygotowuje …d5, by je zakwestionować, zanim się ugruntują.",
           "2": "Białe budują idealne centrum z dwóch pionów — ale staje się ono celem; twoje …d5 atakuje e4, zanim centrum stwardnieje.",
           "4": "Białe wymieniają, wybierając prostą symetryczną grę — rezygnują z całej przewagi przestrzeni; twoje …cxd5 utrzymuje centralny punkt oparcia.",
-          "6": "Białe znów atakują d5, zmierzając do izolowanego piona hetmańskiego — aktywnie, ale pion d4 będzie słaby; twój …Sf6 rozwija się i naciska.",
+          "6": "Białe znów atakują d5, zmierzając do izolowanego piona hetmańskiego, aktywnie, ale pion d4 będzie słaby.",
           "8": "Białe bronią d4 i rozwijają się — już związani z izolakiem; twoje …e6 wspiera d5 i otwiera czarnopolowego gońca.",
           "10": "Białe rozwijają się, pilnując e5 i d4 — jeszcze bez groźby; twój …Ge7 szykuje roszadę, zanim dotkniesz napięcia.",
-          "12": "Białe celują w h7, lecz zostawiają luźne c4 — twoje …dxc4 każe gońcowi ruszyć się dwa razy i izoluje piona d4.",
+          "12": "Białe celują w h7, lecz zostawiają luźne c4, twoje …dxc4 każe gońcowi ruszyć się dwa razy i izoluje piona d4.",
           "14": "Białe odbijają gońcem, aktywnie, lecz z izolowanym pionem d4 — twoje …O-O roszuje, a potem blokujesz d4."
         },
-        "8": {
+        "7": {
           "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …c6 przygotowuje …d5, by je zakwestionować, zanim się ugruntują.",
           "2": "Białe bronią e4, ale zostawiają piona d w domu — mniejsza kontrola centrum; twoje …d5 i tak zagarnia centrum.",
           "4": "Białe rozwijają się, celując w e5 — bez bezpośredniej groźby; twój …Gg4 wiąże skoczka, zanim skoczy naprzód.",
           "6": "Białe tracą tempo, by zapytać gońca — oddany czas; twoje …Gxf3 wymienia i rozwija się dalej ze zdrową strukturą.",
           "8": "Białe odbijają hetmanem, aktywnym lecz wcześnie eksponowanym — twoje …e6 buduje mur, nieprzejmując się wyjściem hetmana.",
-          "10": "Białe wreszcie budują centrum — ale hetman już wyszedł, a pion c nie wspiera; twój …Sf6 rozwija się i celuje w piona e4."
+          "10": "Białe wreszcie budują centrum, ale hetman już wyszedł, a pion c nie wspiera."
         }
+      }
+    },
+    "caro-kann-1": {
+      "title": "Caro-Kann: idea c6",
+      "intro": "Caro-Kann buduje centralnego piona z ochroniarzem. Poznaj powód, dla którego …c6 jest pierwsze, dlaczego jasnopolowy goniec wychodzi przed …e6 i jak odpowiadać na trzy wybory białych.",
+      "steps": [
+        "…c6 nie jest bierne.",
+        "Wariant posunięcia wygląda groźnie, bo …Nf6 jest niemożliwy.",
+        "Białe właśnie pchnęły e5. Natychmiast skonttratakuj podstawę łańcucha pionów.",
+        "Użyj kolejności Caro, zanim drzwi się zamkną.",
+        "…Bf5! to cały sens Caro: goniec staje się aktywny przed …e6."
+      ],
+      "why": {
+        "2": "…c5! używa piona c po raz drugi, ale ma cel: atakuje d4, zanim białe będą gotowe. Jeśli wymienią, całe ich centrum stanie się luźne; jeśli nie, twoja presja będzie rosnąć.",
+        "3": "…Bf5! to cały sens Caro: goniec staje się aktywny przed …e6. Poczekaj jeden ruch, a drzwi mogą zamknąć się na całą otwarcie."
+      }
+    },
+    "caro-kann-2": {
+      "title": "Plany w Caro-Kannie",
+      "intro": "Po zbudowaniu ustawienia Caro staje się maszyną presji: podkopuje łańcuch wariantu posunięcia, używa izolowanego piona Panowa i zamienia podwojone piony wariantu klasycznego w fortecę.",
+      "steps": [
+        "Przeciwko klinowi wariantu posunięcia twoje figury celują w d4 i e5.",
+        "Zmuś go do kolejnego ruchu, utrzymując zdrową strukturę.",
+        "Zanim będziesz kontynuować rozwój, stwórz mu pole ucieczki.",
+        "Natychmiast rozwijaj się w stronę izolowanego piona.",
+        "…Nc6! atakuje d4, zanim białe się skonsolidują."
+      ],
+      "why": {
+        "1": "…dxc4! zdobywa tempo, ponieważ Bxc4 jest wymuszone. Równie ważne: biały pion d4 jest teraz izolowany i będzie wymagał obrony przez resztę środkowej gry.",
+        "2": "…h6! nie jest powolne — to przetrwanie. Po h5 goniec cofa się na h7 i pozostaje aktywny zamiast zostać uwięzionym za wrogimi pionami.",
+        "3": "…Nc6! atakuje d4, zanim białe się skonsolidują. W Panowie każdy ruch rozwojowy powinien zadawać pytanie izolowanemu pionowi."
+      }
+    },
+    "caro-kann-3": {
+      "title": "Pułapki i taktyka Caro-Kann",
+      "intro": "Caro jest solidna, ale nie senna. Te taktyki karzą niedbały rozwój i chciwe zbieranie pionów — w tym słynnego mata duszonego Nd6, który łapie nawet doświadczonych graczy.",
+      "steps": [
+        "Czarne właśnie wpadły na …Ngf6??. Ruch białych: wykonaj wzorzec, którego nigdy nie wolno ci pozwolić.",
+        "Ruch białych: wykonaj wzorzec, którego nigdy nie wolno ci pozwolić.",
+        "Wariant fantasy buduje wielkie centrum przez f3, ale ten pion otwiera diagonalę w stronę króla.",
+        "Daj alarm.",
+        "Utrzymaj atak w ruchu.",
+        "Białe zablokowały szacha hetmanem. Zbierz luźny materiał, który odkryła diagonala.",
+        "Wybierz ruch skoczkiem, który przeżywa i kontratakuje.",
+        "…Ndf6! atakuje e4 bez wchodzenia w mata Nd6."
+      ],
+      "why": {
+        "1": "Nd6 to szach-mat. Skoczek szachuje i kontroluje f7, a własne figury czarnych zajmują d7, d8, e7 i f8. Szacha kontaktowego nie można zasłonić, więc nie ma żadnej obrony.",
+        "3": "…Qh4+! jest sednem kontrataku. Ponieważ f3 osłabiło e1–h4, białe muszą odpowiedzieć na szacha, podczas gdy pion e4 i wieża h1 stają się luźne.",
+        "4": "…Qxe4+! odzyskuje piona z szachem. Biały król nie może się ustabilizować, a wieża h1 jest teraz eksponowana na diagonali — prawdziwy koszt chciwego zbicia.",
+        "5": "…Qxh1 wygrywa wieżę. Taktyka zadziałała, ponieważ biały pion f opuścił króla: jeden ruch rozluźniający stworzył szacha, luźne centrum i wreszcie luźną wieżę.",
+        "6": "…Ndf6! atakuje e4 bez wchodzenia w mata Nd6. Naturalnie wyglądające …Ngf6 przegrywa, bo twoje własne figury stają się ścianami sieci matowej."
       }
     }
   },

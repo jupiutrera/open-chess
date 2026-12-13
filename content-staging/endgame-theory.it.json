@@ -4,312 +4,108 @@
       "title": "Case chiave e triangolazione",
       "intro": "In un finale di re e pedone non serve calcolare tutto. Ogni pedone ha delle case chiave: porta il re su una di esse e il pedone promuove. Quando i re si bloccano, un triangolo di tre mosse passa la mossa all’avversario.",
       "steps": [
-        "Un pedone sulla sua 2ª, 3ª o 4ª traversa ha tre case chiave: due traverse più avanti, sulla sua colonna e sulle due vicine. Per e4 sono d6, e6 e f6. Metti il re su una di esse e il pedone promuove, chiunque abbia la mossa.",
-        "Quando il pedone supera la metà della scacchiera contano anche le case una traversa più avanti: per e5 sono d6, e6, f6 e d7, e7, f7. Porta il re davanti al pedone, mai dietro. Spingere il pedone troppo presto allontana solo il bersaglio dal tuo re.",
-        "La triangolazione. Con la mossa al Bianco, il Nero tiene: il suo re in d7 risponde a quello bianco in d5. Se toccasse al Nero, dovrebbe cedere. Il Bianco percorre un triangolo d5–e5–d4–d5: tre mosse per tornare. Il re nero non ha un triangolo suo, e la stessa posizione ritorna con la mossa al Nero.",
-        "Muove il Bianco. Dirigiti verso le case chiave del pedone e4.",
-        "Muove il Bianco. Una sola mossa vince subito. Quale?",
-        "Giochi con il Nero. Tieni il re bianco lontano dalle case chiave d6, e6 e f6.",
-        "Il Bianco ha giocato Re5 e il Nero …Rc6. Completa il triangolo e passa la mossa al Nero.",
-        "Alburt–Kasparov, 1978. Il Nero ha giocato …Rf5 e il Bianco Rg1. Giochi con il Nero: chiudi il triangolo perché il Bianco debba spostarsi.",
-        "Muove il Bianco. Il Nero ha l’opposizione. Qual è il verdetto?",
-        "Perché qui la triangolazione funziona per il Bianco e non per il Nero?",
-        "Ora contro il motore. In ordine: percorri il triangolo Re5, Rd4, Rd5 per passare la mossa al Nero, prendi l’opposizione quando il suo re cede, marcia verso c7 o b8 e promuovi il pedone c."
+        "Re su casa-chiave davanti al pedone: il pedone va a dama.",
+        "Punta alle case-chiave.",
+        "Casa-chiave tenuta. Il pedone avanza dietro il re."
       ],
       "why": {
-        "3": "Rd5 punta a d6 ed e6 insieme, e il re nero non può difenderle entrambe. Dopo …Rf7, Rd6 occupa una casa chiave e il pedone arriva da solo. Rd4? permette …Re6 e il re nero si piazza davanti alle case chiave.",
-        "4": "Rf6 entra subito in una casa chiave del pedone e4, e da lì il pedone avanza dietro al re. La tentatrice e5+? è un errore: il pedone sale, le sue case chiave passano in sesta e settima traversa e il re nero gli si mette davanti.",
-        "5": "…Rf6 mette i re faccia a faccia. Il re bianco non può più avanzare: e5, f5 e g5 sono tutte accanto al tuo re. Qualsiasi altra mossa gli lascia raggiungere f5 o e5 e poi una casa chiave.",
-        "6": "Rd4 è comunque forzata, perché c5 va protetto; poi Rd5 chiude il triangolo. È la posizione iniziale con la mossa al Nero, e il suo re deve farsi da parte. Re6? subito perderebbe il pedone c5 dopo …Rxc5.",
-        "7": "e4–f5–e5–e4 è il triangolo. Tornati in e4 la posizione è la stessa, ma ora muove il Bianco e il suo re deve lasciare f1: …Rf4 e …Rg3 vincono il pedone h3. Il re bianco ha solo f1, g1 e f2 per muoversi, quindi non può copiare il trucco.",
-        "8": "Un pedone in e2 ha come case chiave d4, e4 e f4, e il re bianco è in e4. L’opposizione qui non conta: il Bianco spende una mossa di pedone (e3) e il re prosegue fino alla vittoria. Le case chiave contano più dell’opposizione.",
-        "9": "Il re nero deve sorvegliare c6, d6 e il pedone c, quindi può solo oscillare tra due case. Il Bianco ha spazio intorno a d5 e può spendere tre mosse per tornare mentre il Nero ne spende due. Il pedone b7 non può muoversi: b6 lo blocca."
-      },
-      "options": {
-        "8": [
-          "Vince il Bianco: il suo re è già su una casa chiave",
-          "Patta: con l’opposizione il Nero ferma il re bianco",
-          "Patta: il pedone e2 è troppo indietro per promuovere"
-        ],
-        "9": [
-          "Il re nero è legato a poche case e non ha un triangolo",
-          "Il re bianco è più centrale, quindi si muove più in fretta",
-          "Il pedone b7 potrebbe muoversi e perdere lui il tempo"
-        ]
+        "1": "Rd5 punta a d6 ed e6 insieme. I Neri non coprono entrambe; Rd6 atterra."
       }
     },
     "endgame-theory-corresponding-squares": {
       "title": "Case corrispondenti e pedone passato lontano",
       "intro": "Quando i re non possono superarsi, ogni casa di un re ha una casa corrispondente per l’altro. E quando i pedoni sono sparsi, un pedone passato lontano dall’azione vale più del suo peso: trascina via il re avversario.",
       "steps": [
-        "Lasker–Reichhelm, 1901. Il re bianco vuole arrivare in b5 per vincere a5. Il re nero può impedirlo, ma solo rispondendo a ogni casa bianca con la sua corrispondente: c1 con b7, c2 con b8, b1 con a7 o c7. Se il Nero è sulla corrispondente e muove il Bianco, tiene; se ci sta e tocca a lui, perde.",
-        "Un pedone passato lontano è un passato distante dagli altri pedoni. Anche se non promuoverà mai, è un’esca: il re nero deve andare a prenderlo, e mentre cammina verso la colonna a, il re bianco si mangia i pedoni dell’ala di re.",
-        "Muove il Bianco. Una sola prima mossa vince. Trovala, e trova anche la successiva.",
-        "Giochi con il Nero nella stessa struttura. Il re bianco è in c2. Vai sulla sua casa corrispondente.",
-        "Muove il Bianco. Hai il passato lontano in a4, ma anche il Nero ha un passato. Prima le cose importanti.",
-        "Muove il Bianco. Il re nero è già vicino al tuo pedone a. Sfrutta il tempo che spende per catturarlo.",
-        "Perché qui 1.Rb1 vince mentre 1.Rb2 pareggia soltanto?",
-        "Il materiale è pari. Perché vince il Bianco?",
-        "Ora contro il motore. In ordine: centralizza il re, spingi il pedone a per trascinare il re nero sull’ala di donna, porta il tuo re in g5, cattura i pedoni dell’ala di re e promuovi."
+        "Abbina ogni casa del re alla sua gemella. Il momento decide.",
+        "Trova la mossa vincente del re.",
+        "Gemella rubata. Il re nero deve cedere."
       ],
       "why": {
-        "2": "Il Nero è in a7, corrispondente di b1, ma tocca a lui e da a7 non raggiunge c7, l’altra corrispondente. Dopo …Rb7, Rc1 ripete il trucco: b7 è la corrispondente di c1 e il Nero deve lasciarla. Rb2? o Ra2? gli lasciano una corrispondente a portata: patta.",
-        "3": "c2 corrisponde a b8. Ora, qualunque cosa faccia il Bianco, il Nero risponde con la casa corrispondente e il re bianco non arriva mai in b5 con la mossa al Nero. …Rb7? o …Ra8? mancano la corrispondente e il Bianco entra.",
-        "4": "Re4 blocca il pedone e; ora il pedone a è libero di correre e il re nero deve inseguirlo. L’avido Rxg6?? perde: …e4 e il pedone nero promuove per primo, perché il tuo re è fuori dal suo quadrato.",
-        "5": "Il tuo re va subito verso l’ala di re mentre il pedone a5 costa ancora una mossa al Nero. Dopo …Rxa5 il re nero è sul bordo, a quattro colonne dall’azione, e Re6 vince f6, g6 e h5. a6? butta via l’esca una mossa prima e pareggia soltanto.",
-        "6": "b1 corrisponde ad a7 o c7; il Nero è in a7 ma deve muovere, e c7 è a due passi. b2 corrisponde ad a8 o c8, e …Ra8 ne raggiunge una subito. Nessuna delle due mosse attacca ancora nulla: conta solo la casa corrispondente e chi ha la mossa.",
-        "7": "Il re nero può raggiungere il pedone a, ma lo paga in tempo e distanza: dopo la cattura sulla colonna a è lontanissimo da f7, g6 e h5. Il re bianco è già lì e li mangia. Ecco il passato lontano: un’esca, non un corridore."
-      },
-      "options": {
-        "6": [
-          "Dopo Rb1 il Nero non raggiunge una corrispondente in una mossa",
-          "Rb1 attacca il pedone a5 una mossa prima di Rb2",
-          "Rb2 chiude la strada del re bianco verso b5"
-        ],
-        "7": [
-          "Il pedone a allontana il re nero dall’ala di re",
-          "Il pedone a promuoverà, nessuno può raggiungerlo",
-          "I pedoni bianchi sull’ala di re sono più avanzati"
-        ]
+        "1": "Rb1 scaccia i Neri dalle case gemelle. Rc1 ripete; i Neri devono cedere."
       }
     },
     "endgame-theory-breakthroughs": {
       "title": "Sfondamenti e corse di pedoni",
       "intro": "I finali di pedoni si decidono contando. Tre pedoni contro tre possono aprire una breccia con un sacrificio, un re può inseguire due obiettivi con una sola marcia in diagonale, e in una corsa la prima donna nuova può divorare la seconda.",
       "steps": [
-        "Tre contro tre, faccia a faccia, re lontani. Parte per primo il pedone centrale: b6! Se …axb6, allora c6! e corre il pedone a; se …cxb6, allora a6! e corre il pedone c. Due pedoni neri non possono fermare l’ultimo bianco.",
-        "Réti, 1921. Il re bianco sembra perduto: troppo lontano dal pedone h e per aiutare c6. Ma un re che cammina in diagonale avanza verso due posti insieme. Rg7, Rf6, Re5 si avvicina contemporaneamente al quadrato del pedone h e a c6.",
-        "Muove il Bianco. Sfonda e fai donna.",
-        "Giochi con il Nero. La stessa idea sull’altra ala: apri la strada fino alla prima traversa.",
-        "Lo studio di Réti. Il Bianco muove e patta. Porta il re verso entrambi gli obiettivi insieme.",
-        "Muove il Bianco. Corrono entrambi i pedoni. Conta, e guarda cosa vedrà la tua nuova donna.",
-        "Perché lo sfondamento deve cominciare con il pedone centrale, b6?",
-        "Che cosa rende Rg7 migliore di Rh7 nello studio di Réti?",
-        "Tieni la patta di Réti contro il motore. In ordine: scendi lungo la diagonale Rg7–Rf6–Re5; se il Nero prende c6, raggiungi il pedone h; se corre, sostieni il tuo pedone e promuovi anche tu."
+        "Pedone centrale prima. Il sacrificio apre un varco; l'ala corre libera.",
+        "Sfonda: b6 prima.",
+        "Catena strappata. L'ultimo pedone corre a dama."
       ],
       "why": {
-        "2": "Prima b6, poi il pedone dall’altra parte, e il terzo ha via libera fino ad a8. Cominciare con a6? o c6? fallisce: il Nero riprende con il pedone b e i suoi pedoni rimasti bloccano ancora i tuoi.",
-        "3": "Prima …g3, il pedone centrale. Dopo fxg3, …h3! e gxh3 lascia inarrestabile il pedone f; dopo hxg3, …f3! fa lo stesso dall’altra parte. Il re bianco in b1 è ben fuori dal quadrato.",
-        "4": "Ogni passo in diagonale guadagna su entrambi i compiti. Dopo …h4 Rf6, se il Nero va a prendere c6 il re rientra nel quadrato del pedone h; se corre con …h3, Re7 sostiene c7 ed entrambi promuovono. Inseguire il pedone h lungo la colonna (Rh7?) arriva con una mossa di ritardo.",
-        "5": "Promuovi per primo, in h8, e da lì la grande diagonale punta dritta su a1. Quando il Nero promuove, la nuova donna viene catturata subito. In una corsa conta le mosse, poi guarda cosa controlla la prima donna.",
-        "6": "I tre pedoni bianchi sono tutti in quinta traversa: nessuno è più avanti. b6 attacca a7 e c7 insieme; qualunque pedone catturi, il pedone bianco da quel lato avanza e resta un solo pedone nero per fermarne due.",
-        "7": "Sulla scacchiera un passo diagonale del re avanza di una colonna e di una traversa insieme: puntare a due bersagli non costa nulla. Rh7 insegue solo il pedone h, già irraggiungibile, e non aiuta c6."
-      },
-      "options": {
-        "6": [
-          "Chiunque catturi, un pedone laterale resta senza difesa",
-          "Il pedone b è il più avanzato, quindi promuove prima",
-          "Impedisce al re nero di avvicinarsi all’ala di donna"
-        ],
-        "7": [
-          "Un passo diagonale va verso il pedone h e verso c6 insieme",
-          "Rg7 prende l’opposizione contro il re nero in a6",
-          "Rg7 controlla direttamente la casa di promozione h1"
-        ]
+        "1": "b6 attacca a7 e c7. Ogni presa libera un'ala; due non fermano uno."
       }
     },
     "endgame-theory-rook-cutoff-activity": {
       "title": "Finali di torre: tagliare fuori il re",
       "intro": "Una torre è una barriera. Può chiudere un’intera traversa o colonna davanti al re avversario mentre il tuo re avanza con il pedone. E nei finali di torre l’attività comanda: una torre passiva che si limita a bloccare è spesso già perduta.",
       "steps": [
-        "Il taglio perfetto. La torre in c5 chiude la quinta traversa e il pedone b4 la protegge: il re nero in d4 non può attraversare verso il pedone. Re e pedone bianchi avanzano dietro la barriera; il difensore può solo guardare.",
-        "L’attività prima del materiale. La torre bianca sta dietro il pedone passato: ogni passo del pedone a le dà più spazio. La torre nera in a8 sta davanti al pedone e dovrà restare passiva in a7. Nei finali di torre questa differenza vale spesso un pedone.",
-        "Muove il Bianco. Alza la barriera di una traversa senza lasciar passare il re nero.",
-        "Muove il Bianco. Il re nero è tagliato fuori in h5. Porta il tuo re avanti dal lato libero del pedone.",
-        "La posizione di Capablanca. Muove il Bianco: la torre nera non è pronta per gli scacchi frontali. Inizia la formazione vincente.",
-        "Muove il Bianco. Usa la torre attiva dietro il pedone passato e inizia il piano vincente.",
-        "Perché la regola del cinque dice che il Bianco vince qui?",
-        "Che cosa rende passiva la torre nera in a7?",
-        "Converti contro il motore. In ordine: spingi il pedone a, lascia la torre nera passiva in a7, porta il re attraverso il centro, conquista i pedoni dell’ala di re e promuovi."
+        "La barriera di torre taglia il re. Re e pedone avanzano dietro di essa.",
+        "Alza la barriera: Tc6.",
+        "Re tagliato. Pedone scortato da re e torre."
       ],
       "why": {
-        "2": "Tc6 tiene il re nero sotto la sesta traversa e prepara b5. Poi la torre scivola in a6, lontano dal cammino, e Ra4 comincia a scortare il pedone. Prendere spazio con b5? subito rompe la barriera: il re nero attraversa e il finale scivola verso la patta.",
-        "3": "Il pedone è in quarta traversa e il re nero è tagliato fuori di due colonne: quattro più due fa più di cinque, la regola vincente del cinque. Il re bianco usa le colonne b e c perché la torre nera può solo dare scacchi frontali. Tf8? abbandona il taglio e lascia tornare il re nero.",
-        "4": "Td1 sgombera la seconda traversa e tiene fermo il re nero. Dopo …Th8 la torre finalmente è su una colonna di scacchi, ma è troppo tardi: f4 raggiunge la quarta traversa e il re bianco usa il pedone come riparo mentre avanza. Difendere passivamente con Te2? dà al Nero il tempo di organizzare gli scacchi.",
-        "5": "a6 costringe la torre nera alla passiva casa a7. Solo dopo il re bianco cammina verso il centro; non serve difendere il pedone a perché la torre dietro sostiene ogni passo. Ta2? o f3? perdono tempo e lasciano avvicinare il re nero prima che il pedone avanzi.",
-        "6": "Somma la traversa del pedone al numero di colonne di cui il re difensore è tagliato fuori: 4 + 2 = 6. Quando la somma supera cinque, il re attaccante ha il tempo di avanzare con il pedone. Torri e materiale non contano.",
-        "7": "La torre è legata a impedire a7-a8. Non può lasciare a lungo la colonna a, quindi il Nero ha solo mosse di re mentre il Bianco migliora tutto. Una torre che controlla un pedone passato da davanti è passiva; una che lo sostiene da dietro è attiva."
-      },
-      "options": {
-        "6": [
-          "Il pedone è in quarta e il re è tagliato fuori di due colonne",
-          "La torre bianca attacca la torre nera e il Bianco vince materiale",
-          "Qualsiasi pedone in più in un finale di torri è vittoria forzata"
-        ],
-        "7": [
-          "Deve coprire a8 mentre il re bianco è libero di invadere",
-          "È attaccata dal pedone a6 e deve muoversi di nuovo",
-          "Non può lasciare la settima traversa a causa del re"
-        ]
+        "1": "Tc6 tiene il re sotto la sesta, prepara b5. La torre si sposta; il pedone avanza scortato."
       }
     },
     "endgame-theory-rook-defences": {
       "title": "Finali di torre: lato corto e Vancura",
       "intro": "Quando il tuo re non può stare davanti al pedone avversario, non tutto è perduto. Mettilo sul lato corto, tieni la torre lontana sul lato lungo e dai scacchi laterali. Contro un pedone di torre, lo schieramento di Vancura aggiunge una seconda rete di patta.",
       "steps": [
-        "Il pedone e divide la scacchiera: a–d è il lato lungo, f–h quello corto. Il re nero sta sul lato corto, g7, mentre la torre attende lontana in a2. La distanza conta: il re bianco non può avvicinarsi alla torre e insieme proteggere e7.",
-        "La rete di Vancura contro un pedone di torre. La torre nera attacca a6 lateralmente da f6 ed è pronta a dare scacchi laterali al re bianco. Se il pedone arriva in a7, la torre si infila dietro. Il re nero resta vicino a h7, lontano ma senza intralciare.",
-        "Giochi con il Nero. Una sola mossa salva. Usa la distanza di scacco della torre.",
-        "Giochi con il Nero. Il re bianco è appena arrivato in f6. Scegli il lato giusto per il tuo re, poi mantieni attiva la torre.",
-        "Vancura, giochi con il Nero. Il re bianco è uscito in b5. Mantieni viva la pressione laterale.",
-        "Giochi con il Nero. Il pedone è arrivato in a7. Cambia subito il compito della torre.",
-        "Perché il re nero deve scegliere il lato corto in questa difesa?",
-        "Qual è il doppio compito della torre nera in f6 nella posizione di Vancura?",
-        "Tieni Vancura contro il motore. In ordine: dai scacchi laterali, torna in f6, mantieni il contatto laterale con il pedone a e passa dietro appena arriva in a7."
+        "Re lato corto, torre lontana: gli scacchi laterali tengono la patta.",
+        "Solo una mossa tiene. Scacco da lontano.",
+        "Gli scacchi tengono distanza. La patta resta."
       ],
       "why": {
-        "2": "…Ta8+ avvia gli scacchi laterali. La torre è a quattro colonne dal pedone e: quando il re bianco le si avvicina, si allontana dal pedone; poi la torre torna e conquista e7. …Ta1? sembra attiva ma lascia gli scacchi troppo vicini e perde.",
-        "3": "…Rg8! va sul lato corto. Dopo lo scacco, …Rh7 esce dalla rete di matto dell’angolo, e …Ta1! manda la torre lontano sul lato lungo per gli scacchi laterali. …Re8? è l’errore del lato lungo: la torre non ha spazio e il Bianco arriva a Lucena.",
-        "4": "…Tf5+! dà scacco senza lasciare l’attacco di sesta traversa su a6. Quando il re sale, …Tf6+ torna in f6: la casa chiave che attacca il pedone lateralmente e conserva la distanza di scacco. Prendere a6? è impossibile mentre la torre bianca lo protegge da a8.",
-        "5": "…Ta6! mette la torre direttamente dietro il pedone. Poi …Ta1 aspetta da lontano, e quando il re bianco tocca il pedone, …Tb1+ inizia gli scacchi da dietro. Restare sulla colonna f perde il filo: segue a8=D.",
-        "6": "Il re non si nasconde; libera il lato lungo per la propria torre. Con il re in g7, la colonna a è aperta agli scacchi. Sul lato lungo il re ostruirebbe la torre e il Bianco vincerebbe come in Lucena.",
-        "7": "Da f6 la torre inchioda il pedone a6 sulla sesta traversa senza toccarlo, e la stessa colonna le lascia spazio per gli scacchi. Se il pedone arriva in a7, quel compito finisce e la torre passa dietro il pedone."
-      },
-      "options": {
-        "6": [
-          "Così la torre conserva spazio per gli scacchi dal lato lungo",
-          "Perché il lato corto è più vicino al pedone bianco",
-          "Perché lì il re è al sicuro da tutti gli scacchi di torre"
-        ],
-        "7": [
-          "Attacca a6 lateralmente e conserva la distanza di scacco",
-          "Protegge il re nero e blocca la torre bianca in a8",
-          "Aspetta di sacrificarsi per il pedone in a6"
-        ]
+        "1": "Ta8+ scacca dal lato lungo. Avvicinandosi, la torre si allontana da e7; torna e lo vince."
       }
     },
     "endgame-theory-tarrasch-rule": {
       "title": "La regola di Tarrasch: torri dietro i pedoni passati",
       "intro": "La regola di Tarrasch è semplice: metti la torre dietro un pedone passato — dietro il tuo e dietro quello avversario. Dietro il tuo lo spinge; dietro il suo lo attacca senza restare incatenata davanti.",
       "steps": [
-        "Il pedone bianco a4 è passato. Ta3! mette la torre dietro: ogni futuro passo a5, a6 e a7 è già sostenuto, e la colonna della torre si apre mentre il pedone sale. In questa posizione esatta è l’unica mossa che conserva la vittoria.",
-        "La stessa regola in difesa. La torre nera in a2 sta dietro il pedone bianco a4: lo attacca, può dare scacchi da dietro e può conquistare il pedone g2. Una torre parcheggiata davanti in a5 bloccherebbe soltanto e non avrebbe mosse.",
-        "Muove il Bianco. Trova la casa di Tarrasch e poi avvia il pedone.",
-        "Ora giochi con il Nero nella stessa posizione. Non sederti davanti al pedone. Passa dietro.",
-        "L’esempio di Nimzowitsch, muove il Nero. Rifiuta la difesa passiva di a5 e rendi attiva la torre.",
-        "Giochi con il Nero. Il pedone d7 è a un passo dalla promozione. Metti la torre nel posto giusto.",
-        "Perché una torre è più forte dietro il proprio pedone passato che davanti?",
-        "La regola di Tarrasch è una guida, non una legge. Quando una torre può restare davanti a un pedone passato nemico?",
-        "Vinci contro il motore. In ordine: metti la torre dietro il pedone a, spingilo finché il Nero lo consente, porta il re, devia la torre nera e promuovi."
+        "Torre dietro il passato sempre: spingilo o caccialo.",
+        "Mettiti dietro il pedone: Ta3.",
+        "Torre dietro il passato. Ogni passo sostenuto."
       ],
       "why": {
-        "2": "Ta3! è la mossa aggressiva della torre. Dopo …Ta8 il Nero è incatenato davanti al pedone, mentre a5 è protetto da dietro. Poi arriva il re bianco. a5? subito permette alla torre nera di attivarsi con scacchi, e ogni mossa passiva lascia il Nero bloccare comodamente.",
-        "3": "…Td2+! usa prima uno scacco per raggiungere la seconda traversa, poi …Ta2! attacca il pedone a4 da dietro. La torre può anche mordere g2 e darà scacchi se il re bianco avanza. …Ta8? è il blocco passivo contro cui Tarrasch metteva in guardia.",
-        "4": "…Tb2! abbandona il pedone a5, non la partita. Quando il Bianco lo cattura, …Ta2! mette la torre dietro il nuovo pedone passato a4, con pressione su g2 e scacchi da dietro. Difendere passivamente significa guardare il Bianco migliorare re, pedone e torre mossa dopo mossa.",
-        "5": "…Td1! va dietro il pedone. Da lì la torre attacca d7 a ogni mossa ed è pronta agli scacchi da dietro; il re bianco non può nascondersi dietro il proprio pedone. Gli scacchi frontali a volte salvano, ma sono l’eccezione da calcolare — dietro è la regola.",
-        "6": "Dietro il pedone la torre protegge ogni casa della sua marcia, quindi spingerlo aumenta sia la minaccia del pedone sia il raggio della torre. Davanti, la torre resta fissata sulla casa di promozione e diventa essa stessa un bloccatore passivo.",
-        "7": "La difesa frontale è un metodo reale in alcune posizioni: la torre dà scacco o si offre perché il finale di re e pedone è pari. Ma è calcolo concreto, non la scelta automatica. Senza una ragione, il posto giusto è dietro il pedone passato."
-      },
-      "options": {
-        "6": [
-          "Ogni avanzata del pedone sostiene la successiva e apre la torre",
-          "Il pedone protegge la torre da tutti gli scacchi avversari",
-          "La torre può poi catturare più in fretta il re nemico"
-        ],
-        "7": [
-          "Quando scacchi frontali o una tattica concreta sono calcolati",
-          "Quando la torre attacca anche un pedone altrove",
-          "Solo quando il re difensore occupa già l’angolo"
-        ]
+        "1": "Ta3 sostiene ogni passo. La torre nera resta incatenata davanti; a5 è protetto da dietro."
       }
     },
     "endgame-theory-bishop-or-knight": {
       "title": "Alfiere o cavallo: decidi dalla geometria",
       "intro": "Il verdetto tra alfiere e cavallo lo scrivono i pedoni. Se sono sparsi sulle due ali, le lunghe gambe dell’alfiere vincono spesso. Se la lotta è su un fronte stretto, i salti, i blocchi e i trucchi del cavallo prendono vita.",
       "steps": [
-        "Due pedoni passati su ali opposte sono un incubo per il cavallo. L’alfiere in c4 può sostenere a4 e h4 senza muoversi, mentre il cavallo in h8 impiega vari tempi solo per lasciare l’angolo. La distanza è il superpotere dell’alfiere.",
-        "La risposta del cavallo è il blocco. Un cavallo davanti a un pedone passato non diventa passivo: conserva tutti i suoi salti. Se la casa di blocco è del colore che l’alfiere nemico non controlla, quell’alfiere non può nemmeno scacciarlo.",
-        "Muove il Bianco. Il cavallo è messo male in h6. Avvia il pedone passato esterno prima che torni.",
-        "Muove il Bianco. Usa prima il passato giusto e costringi il cavallo ad attraversare tutta la scacchiera.",
-        "Giochi con il Nero. Il re è lontano: il cavallo stesso deve fermare il pedone d.",
-        "Muove il Bianco. Trasforma il finale di pezzi minori nel finale vincente più semplice.",
-        "Quale caratteristica favorisce più chiaramente l’alfiere qui?",
-        "Perché un cavallo è spesso un bloccatore migliore di un alfiere?",
-        "Converti contro il motore. In ordine: cambia i pezzi minori al momento giusto, spingi il pedone esterno a, usa attivamente il re e promuovi."
+        "Pedoni passanti su entrambe le ali tendono troppo il cavallo.",
+        "Lancia il passante esterno: a6.",
+        "Cavallo in sprint indietro. Il passante è già avanzato."
       ],
       "why": {
-        "2": "a6 sfrutta le gambe corte del cavallo. …Cf7 e …Cd6 arrivano appena in tempo per vedere il pedone, ma a7 costringe il Nero a una difesa perfetta mentre alfiere e re bianchi migliorano con calma. Le mosse lente regalano al cavallo i tempi necessari.",
-        "3": "a5 è l’ordine preciso. Il cavallo deve lasciare h8 e correre verso l’ala di donna; intanto il pedone h resta una seconda minaccia sull’altra ala. h5 prima permette al re nero di eliminare un passato prima che il cavallo debba impegnarsi.",
-        "4": "…Cd6+! è il blocco. d6 è una casa scura e l’alfiere bianco è di case chiare: non può affatto attaccare il cavallo. Lo scacco guadagna un tempo e …Rg7 porta il re in difesa. Le mosse di cavallo che non bloccano lasciano rotolare il pedone.",
-        "5": "Cxe6! non è solo una cattura; è una trasformazione. Dopo Rxe6 i pezzi minori spariscono e il pedone a in più decide il finale di pedoni. Quando sei in vantaggio in un finale di cavallo contro alfiere, calcola sempre il cambio verso un finale di pedoni.",
-        "6": "L’alfiere può influenzare entrambe le ali da una sola rete diagonale. Il cavallo non ha questa portata: ogni viaggio per fermare un passato lascia l’altro incustodito. L’angolo peggiora il problema nero, ma è la geografia dei pedoni a decidere.",
-        "7": "Un cavallo bloccante controlla ancora case in ogni direzione e può saltare via con tempo. Un alfiere bloccante diventa spesso un ornamento. Anche il colore conta: su una casa che l’alfiere nemico non controlla, questi non può nemmeno contestare il cavallo."
-      },
-      "options": {
-        "6": [
-          "Le linee aperte e i passati su ali opposte",
-          "Il cavallo parte in angolo e vale meno",
-          "L’alfiere bianco è di case chiare, il colore migliore"
-        ],
-        "7": [
-          "Blocca senza perdere i salti da entrambi i lati",
-          "Il re nemico non può mai catturarlo",
-          "Attacca entrambe le case di promozione di ogni passato"
-        ]
+        "1": "a6 sfrutta le gambe corte del cavallo. Torna troppo tardi; a7 richiede difesa perfetta."
       }
     },
     "endgame-theory-opposite-bishops": {
       "title": "Alfieri di colore opposto: la fortezza",
       "intro": "Quando gli alfieri vivono su colori opposti, la scacchiera si divide in due: un alfiere non tocca mai le case dell’altro. È l’arma di patta più forte degli scacchi — se il difensore costruisce in tempo una fortezza sul suo colore forte.",
       "steps": [
-        "Due pedoni passati collegati contro un alfiere nudo — eppure il Nero regge per sempre. Il suo re prende a8, la casa chiara che il suo alfiere non potrà mai coprire, e il suo alfiere scuro custodisce b8, la casa che i pedoni devono attraversare. Tra i due, ogni strada verso la donna è chiusa.",
-        "La catena che conquista la patta. L’alfiere è arrivato in a7, proprio davanti al proprio re in b8: l’alfiere protegge il re, il re protegge l’alfiere. Il pedone bianco in b7 è bloccato, e nessun pezzo bianco può attaccare una delle due case. Questa catena è tutta la difesa.",
-        "Giocate il Nero. I pedoni sono ancora in quinta traversa. Iniziate la corsa verso la zona di patta.",
-        "Il re bianco è arrivato in c6 e osserva le strade di entrambi i pedoni. Piantate l’alfiere sull’unica casa che conta.",
-        "Il pedone ha raggiunto b6. Costruite la catena inespugnabile.",
-        "Perché il Bianco non può mai sfondare questa fortezza, nemmeno con due pedoni passati?",
-        "Il vostro re è in d7, a un passo dalla zona di patta. Qual è il verdetto?",
-        "Reggete la fortezza contro il motore. In ordine: bloccate b8 con l’alfiere, andate in a7 quando il pedone arriva in b6, completate la catena dopo b7+ …Rb8, e non lasciate mai cadere entrambe le case."
+        "Alfieri di colore opposto dividono la scacchiera. Re e alfiere coprono entrambi i colori.",
+        "Corri col re verso l'angolo, veloce.",
+        "Re nella zona d'angolo. Fortezza quasi completa."
       ],
       "why": {
-        "2": "Il re deve raggiungere la zona d’angolo prima che i pedoni salgano: …Ac8! va dritto verso b8 e a8. Una mossa dopo i pedoni sarebbero in sesta traversa, e il re arriverebbe trovando la catena già impossibile. Aspettare con l’alfiere regge anche per ora, ma il piano è la marcia del re.",
-        "3": "…Ab8! blocca la casa di cui ha bisogno il pedone b. Da b8 l’alfiere può ancora andare in a7 e incatenarsi col re, così entrambe le case di promozione restano coperte. Aspettare sulla grande diagonale regge anche per ora, ma il blocco va costruito prima che il pedone arrivi in b6.",
-        "4": "…Aa7! si pone davanti alla futura casa del re. Dopo b7+ …Rb8 la catena è completa: l’alfiere protegge il re, il re protegge l’alfiere, e il pedone bianco è inchiodato in b7. …Ad6? va contro il pedone: b7 arriva con tempo e il blocco crolla.",
-        "5": "I pedoni danno donna in a8 (chiara) e b8 (scura). Il re nero tiene la casa chiara, il suo alfiere la scura — e un alfiere non cambia mai colore. Ogni strada passa per una di quelle due case, quindi la fortezza regge, comunque si muovano i pedoni.",
-        "6": "Da d7 il re arriva ancora: …Ac8, …Rb8, …Ra8, e la catena è su. Da e7 sarebbe già troppo tardi — i pedoni raggiungono la sesta e il re arriva quando entrambe le case di promozione sono perse. La zona è piccola; correte presto."
-      },
-      "options": {
-        "5": [
-          "Re e alfiere insieme coprono entrambi i colori di promozione",
-          "I pedoni si bloccano a vicenda e non possono mai avanzare",
-          "L’alfiere vincerebbe un pedone gratis a ogni avanzamento"
-        ],
-        "6": [
-          "Patta, ma solo se il re corre subito all’angolo",
-          "Persa: un passo fuori dalla zona è già troppo",
-          "Patta: l’alfiere da solo tiene entrambi i pedoni per sempre"
-        ]
+        "1": "Rc8 corre verso la zona a8-b8 prima che i pedoni salgano. Il re tiene la chiara; l'alfiere la scura."
       }
     },
     "endgame-theory-wrong-bishop": {
       "title": "L’alfiere del colore sbagliato",
       "intro": "Un pedone di torre dà donna su una casa d’angolo di un solo colore. Se il vostro alfiere non potrà mai toccare quel colore, il pedone non sarà mai donna finché il re difensore resta nell’angolo — per quanto vantaggio materiale abbiate.",
       "steps": [
-        "Il Bianco ha re, pedone di torre e alfiere — e non può vincere. Il pedone dà donna in a8, una casa chiara. L’alfiere in f2 è di case scure: non controllerà mai a8, per quanto si muova. Tutta la difesa è un’idea sola: tenere il re nero nella zona d’angolo a8–b8–c8.",
-        "L’angolo in tutto il suo splendore. Il pedone è arrivato in a7 e attacca b8, quindi il re si nasconde in a8. Guardate ora le mosse del re nero: b8 è coperta dal pedone, b7 dal re bianco, e a7 è il pedone stesso. Se tocca al Nero, non è scacco — è patta per stallo. Il migliore amico del difensore.",
-        "Giocate il Nero. Il pedone è in a5 e il re bianco appoggia già la sua marcia. Una sola casa salva la partita.",
-        "Giocate il Nero. Il re bianco è in b6 e il pedone in a6. Scegliete la casa dell’angolo.",
-        "Al Bianco, il pedone in a7, il re nero in a8. Perché il Bianco non può nemmeno provare a vincere?",
-        "Stesso materiale, ma il re nero parte da g7 invece che da d7. Cosa cambia?",
-        "Reggete la patta contro il motore. In ordine: correte col re in c8 subito, rispondete ad a6 con …Rb8, ad a7+ con …Ra8, e non lasciate mai la zona d’angolo."
+        "L'alfiere del colore sbagliato non copre mai la casa di promozione. L'angolo tiene la patta.",
+        "Corri all'angolo: Rc8.",
+        "Re all'angolo. Pedone fermato per sempre."
       ],
       "why": {
-        "2": "…Ac8! è l’unica mossa. Il risponde poi ad a6 con …Rb8 e ad a7+ con …Ra8 — la danza dell’angolo, e il Bianco non progredisce. Ogni altra casa perde all’istante: …Ad8 o …Ae8 e il pedone torna a casa mentre il re è ancora in cammino.",
-        "3": "…Ra8! è la casa. Dopo a7+ il re è tornato al punto di partenza e il Bianco non avanza: ogni mossa di alfiere lascia il Nero in stallo o in equilibrio. …Ac8? perde: dopo a7 il re viene cacciato lungo la ottava traversa e la nuova donna lo dà la caccia.",
-        "4": "Il re nero in a8 non ha case legali: b8 è colpita dal pedone, b7 dal re, e a7 è il pedone stesso. Il Bianco non dà scacco, quindi muovere qualsiasi pezzo che non sia il re è stallo — patta. Si possono fare solo mosse di re, e non cambiano nulla.",
-        "5": "La zona di patta è minuscola: a8, b8 e c8 — e d7 solo finché il pedone è ancora in a5. Da g7 il re ha bisogno di quattro mosse per raggiungere c8, e il pedone di tre (a6, a7, a8=D). Il colore dell’alfiere non cambia mai, quindi la distanza è tutto: il re deve vivere vicino all’angolo molto prima che arrivi il pedone."
-      },
-      "options": {
-        "4": [
-          "Ogni mossa d’attesa del re dà subito stallo al Nero",
-          "L’alfiere verrebbe catturato se si avvicinasse",
-          "Il pedone è inchiodato e non può dare donna"
-        ],
-        "5": [
-          "Vince il Bianco: il re è troppo lontano dall’angolo",
-          "Nulla cambia: il re raggiunge ancora l’angolo in tempo",
-          "Vince il Bianco, perché l’alfiere ora controlla a8"
-        ]
+        "1": "Rc8 raggiunge la zona d'angolo in tempo. Rb8 e Ra8 rispondono alla marcia del pedone."
       }
     }
   }

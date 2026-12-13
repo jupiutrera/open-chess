@@ -4,190 +4,75 @@
       "title": "La grande diagonale catalana",
       "intro": "Impara la struttura catalana, perché il pedone c4 è solo un prestito e come l’alfiere g2 trasforma una cattura in pressione duratura.",
       "steps": [
-        "La Catalana è un Gambetto di Donna con fianchetto di re. Il Bianco lascia aperta la questione centrale, sviluppa Nf3 e poi punta l’alfiere attraverso il centro.",
-        "L’alfiere in g2 è l’anima dell’apertura. Guarda attraverso d5 verso c6, b7 e a8; ogni cambio centrale rende il suo sguardo più pericoloso.",
-        "Il Nero ha preso in c4. Perché di solito è solo un prestito?",
-        "Il Nero usa il cavallo per coprire lo scacco. Avvia l’operazione di donna contro c4.",
-        "Qc2 è la sorella silenziosa di Qa4. Attacca c4 e sostiene e2-e4, l’espansione centrale che completa la macchina posizionale.",
-        "Se il Nero rifiuta il pedone, non affrettarti a cambiare in d5. Mantenere la tensione conserva la pressione; cxd5 prematuro risolve spesso i problemi neri.",
-        "Perché mantenere la tensione c4-d5 invece di cambiare subito?",
-        "Quando il Nero difende il pedone con …b5, il lato di donna smette di essere solido. I pedoni a e c diventano bersagli e la grande diagonale si sveglia.",
-        "Il Nero sta cercando di tenere il pedone. Scava sotto la catena immediatamente.",
-        "Arrivaci da solo: raggiungi il momento in cui il Nero prova a tenere il pedone catalano con …b5.",
-        "Il Nero ha rinforzato b5 con …c6. Continua a segare la base della catena."
+        "Gambetto di Donna più Ag2: c4 chiede, l’alfiere guarda attraverso il centro.",
+        "Operazione di donna: Da4 colpisce c4.",
+        "Mina la catena b5: a4!",
+        "Continua a segare la base della catena.",
+        "Catena segata: axb5 lascia c6 arretrato."
       ],
       "why": {
-        "2": "Qa4, Qc2, Na3 e Ne5 guardano tutti il pedone. Difenderlo con …b5 indebolisce il lato di donna; il Nero spesso lo restituisce e il Bianco conserva la struttura migliore.",
-        "3": "Qa4 unisce le idee: sorveglia c4, crea minacce tattiche e prepara la ripresa del pedone senza ritardare lo sviluppo.",
-        "6": "La minaccia è spesso più forte del cambio. Il Nero deve temere cxd5 e a volte …dxc4 mentre il Bianco sviluppa e sceglie il momento favorevole.",
-        "8": "a4 attacca il pedone che protegge c4. Dopo i cambi o …b4, c4 diventa debole e l’alfiere g2 guarda direttamente il lato di donna.",
-        "10": "axb5! apre il lato di donna prima che il Nero sia pronto. Ogni cambio attorno a c4 e b5 sveglia l’alfiere g2 e rende costoso il pedone preso in prestito."
+        "1": "Qa4 unisce le idee: sorveglia c4, crea minacce tattiche e prepara la ripresa del pedone senza ritardare lo sviluppo.",
+        "2": "a4 attacca il pedone che protegge c4. Dopo i cambi o …b4, c4 diventa debole e l’alfiere g2 guarda direttamente il lato di donna.",
+        "3": "axb5! apre il lato di donna prima che il Nero sia pronto. Ogni cambio attorno a c4 e b5 sveglia l’alfiere g2 e rende costoso il pedone preso in prestito."
       },
-      "options": {
-        "2": [
-          "Il Bianco attacca c4 ripetutamente guadagnando tempo e spazio",
-          "Il Nero non ha pezzi in grado di difendere c4, solo mosse di pedone come ...b5",
-          "Il pedone in più del Nero diventa debole solo dopo il cambio delle donne"
-        ],
-        "6": [
-          "Il Nero deve continuare a calcolare la cattura mentre il Bianco sviluppa liberamente",
-          "Cambiare in d5 aprirebbe subito la grande diagonale per l’Ag2",
-          "Mantenere la tensione serve soprattutto a impedire al Nero di giocare ...c5 in seguito"
-        ]
-      },
-      "notes": {
-        "9": {
-          "0": "d4 prende prima il centro; la Catalana resta un Gambetto di Donna nel cuore.",
-          "2": "c4 pone la domanda centrale prima che il Nero si sistemi.",
-          "4": "Cf3 è una mossa sicura e controlla e5 prima di impegnare l’alfiere.",
-          "6": "g3 inizia il fianchetto: l’alfiere presserà il centro da una casa sicura.",
-          "8": "Il Nero ha preso il prestito. Completa prima la cattedrale: il pedone non scappa."
-        }
-      },
-      "theirNotes": {
-        "9": {
-          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; c4 trasforma subito quel pedone in una tua leva.",
-          "3": "Il Nero rinforza d5 e libera l'alfiere di f8; l'alfiere c8 è chiuso dentro, mentre Nf3 sviluppa naturalmente.",
-          "5": "Il Nero sviluppa e controlla e4 senza decidere il centro; g3 avvia la tua pressione sulla diagonale lunga.",
-          "7": "Il Nero afferra il pedone e spera che tu lo insegua; il centro svanisce, così Bg2 completa lo sviluppo prima di recuperarlo.",
-          "9": "Il Nero si aggrappa al pedone in più e si espande; la catena è fragile, così a4 ne sega subito la base."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "catalan-2": {
       "title": "Pressione, recupero ed espansione",
       "intro": "Completata la struttura, la Catalana diventa un sistema di pressione: riprendi c4, prepara e4, occupa le colonne e attacca le case scure lasciate indietro.",
       "steps": [
-        "Questo è lo scambio ideale. Il Bianco ha ripreso il pedone, l’alfiere respira ancora sulla diagonale e il Nero deve risolvere c6, b7 e il passivo alfiere c8.",
-        "Scegli la mossa di donna che attacca c4 e prepara l’espansione centrale.",
-        "e4 è una rottura, non un capriccio. Preparala con Qc2, Nbd2 e Rd1; aprire il centro colpisce i pezzi neri prima che si riorganizzino.",
-        "Perché preparare e4 invece di spingerlo alla prima occasione?",
-        "…a6 e …b5 sembrano spazio. In realtà ogni pedone avanzato smette di difendere i pezzi dietro di sé, soprattutto il cavallo c6 e la torre a8.",
-        "Usa il cavallo per aprire la diagonale e attaccare il lato di donna indebolito.",
-        "Se il Nero si libera con …c5, i pedoni sospesi c5 e d5 diventano la tua mappa. Bloccali, cambia al momento giusto e poi colpiscili con i pezzi.",
-        "Qual è l’obiettivo a lungo termine quando il Nero difende c4 con …a6 e …b5?",
-        "Arrivaci da solo: costruisci la posizione chiusa catalana pronta per l’espansione e4.",
-        "Dc2, Cbd2 e Td1 sono pronti. Apri il centro ora."
+        "Pedone ripreso, alfiere che respira: i Neri devono risolvere c6, b7 e l’alfiere c8 sonnolento.",
+        "Dc2 attacca c4 e prepara e4.",
+        "Ce5 apre la diagonale.",
+        "Tutto pronto: e4 adesso!",
+        "e4 aperto: il centro e la diagonale respirano."
       ],
       "why": {
         "1": "Qc2 è pressione flessibile. Il pedone non può essere difeso comodamente per sempre; quando cade, spesso seguono e4, Rd1 e un centro potente.",
-        "3": "Una rottura di pedone è una porta. Se i tuoi pezzi sono dietro, aprirla libera energia; altrimenti il Nero cattura e pareggia.",
-        "5": "Ne5 libera f3 con tempo. L’alfiere ora guarda la grande diagonale mentre il cavallo punta c6 e c4, le case che …b5 ha abbandonato.",
-        "7": "I pedoni non tornano indietro. Dopo …a6 e …b5, c6, c4 e la torre a8 diventano problemi permanenti; l’alfiere catalano è fatto per questo.",
-        "9": "e4! è la rottura preparata. Con tutti i pezzi dietro, il centro si apre contro i pezzi neri invece di regalare loro un bersaglio."
+        "2": "Ne5 libera f3 con tempo. L’alfiere ora guarda la grande diagonale mentre il cavallo punta c6 e c4, le case che …b5 ha abbandonato.",
+        "3": "e4! è la rottura preparata. Con tutti i pezzi dietro, il centro si apre contro i pezzi neri invece di regalare loro un bersaglio."
       },
-      "options": {
-        "3": [
-          "Una rottura preparata apre linee quando i tuoi pezzi sono pronti",
-          "e4 si gioca soprattutto per liberare l’alfiere c1, quindi il momento conta poco",
-          "Aspettare che il Nero giochi prima ...c5 rende e4 automaticamente sicuro"
-        ],
-        "7": [
-          "Le case scure indebolite e i pezzi dietro i pedoni avanzati",
-          "Il pedone c4 stesso, che il Bianco deve semplicemente riconquistare in fretta",
-          "La casa f7, poiché i pezzi neri si sono spostati sull’ala di donna"
-        ]
-      },
-      "notes": {
-        "8": {
-          "0": "d4 prende prima il centro; la Catalana resta un Gambetto di Donna nel cuore.",
-          "2": "c4 pone la domanda centrale prima che il Nero si sistemi.",
-          "4": "Cf3 è una mossa sicura e controlla e5 prima di impegnare l’alfiere.",
-          "6": "g3 inizia il fianchetto: l’alfiere presserà il centro da una casa sicura.",
-          "8": "Ag2 è l’anima dell’apertura, guardando attraverso d5 verso il lato di donna.",
-          "10": "Arrocca prima di aprire la diagonale; la pressione funziona meglio con il re sicuro.",
-          "12": "Dc2 sostiene e4 e osserva c4 se il Nero cattura.",
-          "14": "Il cavallo usa d2 così c3 resta libera ed e4 riceve aiuto."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; c4 trasforma subito quel pedone in una tua leva.",
-          "3": "Il Nero rinforza d5 e libera l'alfiere di f8; l'alfiere c8 è chiuso dentro, mentre Nf3 sviluppa naturalmente.",
-          "5": "Il Nero sviluppa e controlla e4 senza decidere il centro; g3 avvia la tua pressione sulla diagonale lunga.",
-          "7": "Il Nero sviluppa solidamente e prepara l'arrocco; l'alfiere è passivo, mentre Bg2 prende la diagonale più pericolosa.",
-          "9": "Il Nero mette al sicuro il re prima del contrattacco; concede un tempo tranquillo, e l'arrocco tiene sicura la tua pressione.",
-          "11": "Il Nero rinforza d5 e prepara un assetto compatto; cede la tensione centrale, così Qc2 prepara e4.",
-          "13": "Il Nero risolve l'alfiere c8 con un fianchetto; allenta c6, mentre Nbd2 aggiunge un altro aiutante a e4.",
-          "15": "Il Nero attiva finalmente c8 e contesta e4; il pezzo resta dietro d5, mentre la tua rottura e4 preparata è carica."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "catalan-3": {
       "title": "Colpi tattici catalani",
       "intro": "Le tattiche catalane non sono casuali: la diagonale si apre, una catena viene scavata e all’improvviso cadono la torre a8 o il pedone c4.",
       "steps": [
-        "Ecco la geometria. Il cavallo nero è in c6, il pedone b ha lasciato b7 e il tuo cavallo f3 è l’unico schermo davanti all’alfiere g2.",
+        "Geometria: Cc6 e Cf3 schermano la tua diagonale Ag2. Sposta lo schermo.",
         "Sposta lo schermo e forza l’apertura della grande diagonale.",
-        "Il Nero ha superato il tuo pedone a. Salta nelle case che la catena ha abbandonato.",
-        "La donna ha fatto il lavoro di pressione. Riscuoti il pedone preso in prestito.",
-        "Il Nero attacca il tuo pedone avanzato ma dimentica la catena dietro. Cattura in avanti.",
-        "Perché tenere il pedone viene punito più duramente contro la Catalana?",
-        "La regola pratica: attacca subito c4, scava subito sotto …b5 e non farti prendere dal panico se il pedone sopravvive qualche mossa. La pressione è il tuo interesse.",
-        "Arrivaci da solo: raggiungi la posizione di lato di donna slegato dove la grande diagonale diventa arma.",
-        "Il cavallo c6 è l’unico schermo. Rimuovilo e usa la diagonale se il Nero riprende."
+        "Salta nelle case abbandonate.",
+        "Incassa il pedone preso in prestito.",
+        "Cattura in avanti nella catena.",
+        "Rimuovi lo schermo, poi colpisci c6.",
+        "Schermo via: la lunga diagonale paga."
       ],
       "why": {
         "1": "Ne5! attacca c6. Se il Nero prende, il cavallo lascia c6 e Bg2xa8 arriva fino all’angolo: la torre è il prezzo di …b5.",
         "2": "Ne5 colpisce c4 e c6 mentre apre l’alfiere. Più i pedoni neri avanzano, meno difendono i pezzi dietro di loro.",
         "3": "Qxc4 ripristina il conteggio dei pedoni mantenendo la donna attiva. Non era avidità: era costringere il Nero a spendere mosse per difenderlo e restituirlo.",
         "4": "bxa6! strappa il difensore e trascina pezzi su case cattive. Il lato di donna si apre prima che il Nero sia sviluppato.",
-        "5": "Tutta l’apertura è costruita intorno a quella diagonale. …b5 e …a6 difendono c4 per un momento, ma espongono c6, b7 e a8 per il resto della partita.",
-        "8": "Cxc6! elimina il difensore. Se l’alfiere riprende, Axc6+ usa la grande diagonale con scacco: il punto tattico di …b5."
+        "5": "Cxc6! elimina il difensore. Se l’alfiere riprende, Axc6+ usa la grande diagonale con scacco: il punto tattico di …b5."
       },
-      "options": {
-        "5": [
-          "I pedoni difensori lasciano buchi esattamente sulla diagonale dell’alfiere g2",
-          "Nella Catalana la donna nera resta intrappolata sull’ala di donna molto più spesso",
-          "Il fianchetto di re del Bianco rende inarrestabile un attacco diretto di matto"
-        ]
-      },
-      "notes": {
-        "7": {
-          "0": "d4 prende prima il centro; la Catalana resta un Gambetto di Donna nel cuore.",
-          "2": "c4 pone la domanda centrale prima che il Nero si sistemi.",
-          "4": "Cf3 è una mossa sicura e controlla e5 prima di impegnare l’alfiere.",
-          "6": "g3 inizia il fianchetto: l’alfiere presserà il centro da una casa sicura.",
-          "8": "Il Nero ha preso il prestito. Completa prima la cattedrale: il pedone non scappa.",
-          "10": "Arrocca e solo dopo scegli il modo più pulito di attaccare c4."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; c4 trasforma subito quel pedone in una tua leva.",
-          "3": "Il Nero rinforza d5 e libera l'alfiere di f8; l'alfiere c8 è chiuso dentro, mentre Nf3 sviluppa naturalmente.",
-          "5": "Il Nero sviluppa e controlla e4 senza decidere il centro; g3 avvia la tua pressione sulla diagonale lunga.",
-          "7": "Il Nero afferra il pedone e spera che tu lo insegua; il centro svanisce, così Bg2 completa lo sviluppo prima di recuperarlo.",
-          "9": "Il Nero sviluppa, preme su d4 e scherma la diagonale; blocca il pedone c, mentre l'arrocco ignora il bluff.",
-          "11": "Il Nero si espande per tenere c4 e attaccare la tua struttura; il lato di donna si allenta, preparando Ne5 e la diagonale lunga."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "catalan-setup": {
       "title": "Costruisci la Catalana dalla prima mossa",
       "intro": "La Catalana ha senso solo quando la struttura è automatica. Costruiscila dalla prima mossa e ripetila contro i modi in cui il Nero accetta, conserva o rifiuta il pedone.",
       "steps": [
-        "Questa è la macchina catalana: pressione di c4, cavallo f3, alfiere g2, re arroccato ed e4 preparato dietro. Costruiscila tu.",
+        "Macchina catalana: c4, Cf3, Ag2, re arroccato — e4 preparata dietro l’alfiere.",
         "Gioca la struttura chiusa catalana — segui le frecce e impara l’ordine delle mosse.",
         "Ora a memoria. Stessa cattedrale, senza frecce.",
-        "Il Nero ha preso c4. Perché Ag2 viene prima di inseguire il pedone?",
         "Il Nero accetta con …dxc4. Segui le frecce: sviluppa, pressa, poi recupera.",
         "La Catalana aperta a memoria.",
         "Il Nero cerca di conservare il pedone con …b5. A memoria — attacca subito la catena.",
         "Il Nero sceglie una corazza slava con …c6. A memoria — il fianchetto arriva comunque.",
         "Il Nero ritarda …d5 in stile Indiana di Donna. A memoria — costruisci prima lo stesso alfiere.",
-        "Hai costruito la Catalana contro cinque risposte. Se il Nero prende, attacca c4; se lo conserva, mina la catena; altrimenti tieni la diagonale e prepara e4."
+        "Cinque risposte risolte: prendi c4, mina b5, o mira e4."
       ],
-      "why": {
-        "3": "Tutta l’apertura è costruita sull’alfiere g2. Il Nero di solito non può conservare c4 senza rovinare il lato di donna, quindi sviluppare prima guadagna tempo."
-      },
-      "options": {
-        "3": [
-          "Il pedone non può essere conservato in sicurezza, quindi prima viene la grande diagonale",
-          "Ag2 serve soprattutto a proteggere il pedone d4, minacciato dai pezzi neri",
-          "Il Bianco intende sacrificare c4 per sempre in cambio di un attacco sull’ala di re"
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "0": "d4 prende prima il centro; la Catalana resta un Gambetto di Donna nel cuore.",
@@ -209,6 +94,17 @@
           "12": "Dc2 sostiene e4 e osserva c4 se il Nero cattura.",
           "14": "Il cavallo usa d2 così c3 resta libera ed e4 riceve aiuto."
         },
+        "3": {
+          "0": "d4 prende prima il centro; la Catalana resta un Gambetto di Donna nel cuore.",
+          "2": "c4 pone la domanda centrale prima che il Nero si sistemi.",
+          "4": "Cf3 è una mossa sicura e controlla e5 prima di impegnare l’alfiere.",
+          "6": "g3 inizia il fianchetto: l’alfiere presserà il centro da una casa sicura.",
+          "8": "Il Nero ha preso il prestito. Completa prima la cattedrale: il pedone non scappa.",
+          "10": "Arrocca e solo dopo scegli il modo più pulito di attaccare c4.",
+          "12": "Dc2 sostiene e4 e osserva c4 se il Nero cattura.",
+          "14": "a4 impedisce …b5 e mantiene teso il lato di donna nero.",
+          "16": "Recupera il pedone. Il premio non è avidità, ma pressione duratura."
+        },
         "4": {
           "0": "d4 prende prima il centro; la Catalana resta un Gambetto di Donna nel cuore.",
           "2": "c4 pone la domanda centrale prima che il Nero si sistemi.",
@@ -221,17 +117,6 @@
           "16": "Recupera il pedone. Il premio non è avidità, ma pressione duratura."
         },
         "5": {
-          "0": "d4 prende prima il centro; la Catalana resta un Gambetto di Donna nel cuore.",
-          "2": "c4 pone la domanda centrale prima che il Nero si sistemi.",
-          "4": "Cf3 è una mossa sicura e controlla e5 prima di impegnare l’alfiere.",
-          "6": "g3 inizia il fianchetto: l’alfiere presserà il centro da una casa sicura.",
-          "8": "Il Nero ha preso il prestito. Completa prima la cattedrale: il pedone non scappa.",
-          "10": "Arrocca e solo dopo scegli il modo più pulito di attaccare c4.",
-          "12": "Dc2 sostiene e4 e osserva c4 se il Nero cattura.",
-          "14": "a4 impedisce …b5 e mantiene teso il lato di donna nero.",
-          "16": "Recupera il pedone. Il premio non è avidità, ma pressione duratura."
-        },
-        "6": {
           "0": "d4 prende prima il centro; la Catalana resta un Gambetto di Donna nel cuore.",
           "2": "c4 pone la domanda centrale prima che il Nero si sistemi.",
           "4": "Cf3 è una mossa sicura e controlla e5 prima di impegnare l’alfiere.",
@@ -241,7 +126,7 @@
           "12": "Cattura verso il centro: allenta c6 e la grande diagonale.",
           "14": "Continua a strappare la catena mentre il Nero è indietro di sviluppo."
         },
-        "7": {
+        "6": {
           "0": "d4 prende prima il centro; la Catalana resta un Gambetto di Donna nel cuore.",
           "2": "c4 pone la domanda centrale prima che il Nero si sistemi.",
           "4": "Cf3 è una mossa sicura e controlla e5 prima di impegnare l’alfiere.",
@@ -249,7 +134,7 @@
           "8": "Ag2 è l’anima dell’apertura, guardando attraverso d5 verso il lato di donna.",
           "10": "Arrocca prima di aprire la diagonale; la pressione funziona meglio con il re sicuro."
         },
-        "8": {
+        "7": {
           "0": "d4 prende prima il centro; la Catalana resta un Gambetto di Donna nel cuore.",
           "2": "c4 pone la domanda centrale prima che il Nero si sistemi.",
           "4": "Cf3 è una mossa sicura e controlla e5 prima di impegnare l’alfiere.",
@@ -279,6 +164,16 @@
           "13": "Il Nero risolve l'alfiere c8 con un fianchetto; allenta c6, mentre Nbd2 aggiunge un altro aiutante a e4.",
           "15": "Il Nero attiva finalmente c8 e contesta e4; il pezzo resta dietro d5, mentre la tua rottura e4 preparata è carica."
         },
+        "3": {
+          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; c4 trasforma subito quel pedone in una tua leva.",
+          "3": "Il Nero rinforza d5 e libera l'alfiere di f8; l'alfiere c8 è chiuso dentro, mentre Nf3 sviluppa naturalmente.",
+          "5": "Il Nero sviluppa e controlla e4 senza decidere il centro; g3 avvia la tua pressione sulla diagonale lunga.",
+          "7": "Il Nero afferra il pedone e spera che tu lo insegua; il centro svanisce, così Bg2 completa lo sviluppo prima di recuperarlo.",
+          "9": "Il Nero sviluppa senza difendere il bottino; ammette che il pedone non si può tenere, mentre l'arrocco mantiene pulita la tua iniziativa.",
+          "11": "Il Nero raggiunge la sicurezza ma lascia c4 esposto; Qc2 lo attacca senza perdere tempo.",
+          "13": "Il Nero prepara...b5 per proteggere il pedone; indebolisce b6 e costa tempo, così a4 impedisce la catena.",
+          "15": "Il Nero sviluppa l'alfiere e difende c6; non può salvare c4, così Qxc4 recupera materiale con pressione duratura."
+        },
         "4": {
           "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; c4 trasforma subito quel pedone in una tua leva.",
           "3": "Il Nero rinforza d5 e libera l'alfiere di f8; l'alfiere c8 è chiuso dentro, mentre Nf3 sviluppa naturalmente.",
@@ -294,21 +189,11 @@
           "3": "Il Nero rinforza d5 e libera l'alfiere di f8; l'alfiere c8 è chiuso dentro, mentre Nf3 sviluppa naturalmente.",
           "5": "Il Nero sviluppa e controlla e4 senza decidere il centro; g3 avvia la tua pressione sulla diagonale lunga.",
           "7": "Il Nero afferra il pedone e spera che tu lo insegua; il centro svanisce, così Bg2 completa lo sviluppo prima di recuperarlo.",
-          "9": "Il Nero sviluppa senza difendere il bottino; ammette che il pedone non si può tenere, mentre l'arrocco mantiene pulita la tua iniziativa.",
-          "11": "Il Nero raggiunge la sicurezza ma lascia c4 esposto; Qc2 lo attacca senza perdere tempo.",
-          "13": "Il Nero prepara...b5 per proteggere il pedone; indebolisce b6 e costa tempo, così a4 impedisce la catena.",
-          "15": "Il Nero sviluppa l'alfiere e difende c6; non può salvare c4, così Qxc4 recupera materiale con pressione duratura."
-        },
-        "6": {
-          "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; c4 trasforma subito quel pedone in una tua leva.",
-          "3": "Il Nero rinforza d5 e libera l'alfiere di f8; l'alfiere c8 è chiuso dentro, mentre Nf3 sviluppa naturalmente.",
-          "5": "Il Nero sviluppa e controlla e4 senza decidere il centro; g3 avvia la tua pressione sulla diagonale lunga.",
-          "7": "Il Nero afferra il pedone e spera che tu lo insegua; il centro svanisce, così Bg2 completa lo sviluppo prima di recuperarlo.",
           "9": "Il Nero si aggrappa al pedone in più e si espande; la catena è fragile, così a4 ne sega subito la base.",
           "11": "Il Nero sviluppa l'alfiere e mantiene il materiale; ignora la tua leva, così axb5 squarcia la catena.",
-          "13": "Il Nero attacca il tuo pedone b5 per tenersi il pedone in più; apre la colonna a, e bxa6 trascina un difensore allo scoperto."
+          "13": "I Neri attaccano b5 per tenere il pedone; bxa6 trascina fuori un difensore."
         },
-        "7": {
+        "6": {
           "1": "Il Nero rivendica il centro e accetta un bersaglio su d5; c4 trasforma subito quel pedone in una tua leva.",
           "3": "Il Nero sostiene d5 senza bloccare c8; costa un tempo e cede l'iniziativa, così Nf3 sviluppa per primo.",
           "5": "Il Nero sviluppa e controlla e4 senza decidere il centro; g3 avvia la tua pressione sulla diagonale lunga.",
@@ -316,7 +201,7 @@
           "9": "Il Nero prepara l'arrocco senza sfidare il tuo piano; è passivo, e l'arrocco tiene sicura la tua costruzione.",
           "11": "Il Nero completa un guscio solido ma non ha ancora una rottura attiva; la tua diagonale lunga e il piano e4 rispondono alla passività."
         },
-        "8": {
+        "7": {
           "1": "Il Nero sviluppa con flessibilità e ritarda...d5; concede spazio centrale, così c4 lo rivendica subito.",
           "3": "Il Nero mantiene compatto il centro e apre l'alfiere di f8; rinchiude c8, mentre Nf3 sviluppa senza impegno.",
           "5": "Il Nero sceglie l'Indiana di donna e risolve c8; ritarda l'occupazione centrale, così g3 costruisce prima la diagonale più forte.",

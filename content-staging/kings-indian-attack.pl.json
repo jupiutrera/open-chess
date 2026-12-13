@@ -1,370 +1,314 @@
 {
- "lessons": {
-  "kings-indian-attack-setup": {
-   "title": "Buduj Atak Indyjski Króla",
-   "intro": "Nie ucz się na pamięć jednego tunelu ruchów. Buduj ręcznie elastyczną skorupę KIA, a potem powtarzaj ją, gdy czarne uderzą przez ...c5, wymienią się na e4 lub wybiorą kolejność Pirc.",
-   "steps": [
-    "To jest skorupa KIA przeciw ustawieniu francuskiemu: łańcuch pionków d3-e4, skoczki na d2 i f3, goniec na g2, król zroszowany. Stąd białe wybierają e5 przeciw centrum francuskiemu lub c3-d4, gdy czarne kontrolują e5. Teraz zbuduj to sam.",
-    "Zagraj całą skorupę KIA przeciw kolejności francuskiej — podążaj za strzałkami i powodami.",
-    "Teraz z pamięci. Ta sama skorupa, ta sama cierpliwość, bez strzałek.",
-    "Czarne zagrały ...c5 i ...Sc6. Dlaczego e5 jest teraz właściwym uderzeniem centralnym?",
-    "W kolejności Pirc czarne mają ...d6 i ...c5. Dlaczego utrzymujesz skorupę, zamiast wymuszać e5?",
-    "Czarne używają kontrataku …c5. Podążaj za prowadzoną linią przez c3 i uderzenie e5.",
-    "Powtórz z pamięci wariant …c5: najpierw skorupa, c3, a potem e5, gdy skoczek się zaangażuje.",
-    "Czarne zwalniają centrum przez …dxe4. Z pamięci: odbij, utrzymaj skorupę i pozostań elastyczny.",
-    "Czarne wybierają porządek Pirc. Z pamięci: zajmij centrum przez d4, zbuduj skorupę, potem przełam d5.",
-    "Odbudowałeś tę samą skorupę przez trzy różne historie. Stałą jest d3, Sd2, Sgf3, g3, Gg2 i roszada. Decyzja nadchodzi następna: e5, gdy zyskuje tempo, c3-d4, gdy czarne kontrolują e5."
-   ],
-   "why": {
-    "3": "e5 to nie przypadkowe zajęcie przestrzeni. Przybywa, gdy skoczek wciąż jest na f6, zmusza do odwrotu i zamyka centrum, by budowanie strony królewskiej mogło zacząć się bez centralnej kontrgry.",
-    "4": "KIA to drzewo decyzji, nie zaklęcie. Przeciw …e6 i …d5 często przebijasz e5; przeciw skorupie Pirc …d6 elastyczną dźwignią staje się c3, po którym następuje d4."
-   },
-   "options": {
-    "3": [
-     "Zyskuje przestrzeń z tempem na skoczku f6 i ustala cel królewski",
-     "Natychmiast wygrywa pionka, bo czarne nigdy nie mogą zbić na e5",
-     "Zapobiega …d4 na zawsze, więc czarne nie mają żadnej kontrgry centralnej"
-    ],
-    "4": [
-     "Bo czarne kontrolują e5; najpierw skończ rozwój, a potem użyj c3 i d4 jako elastycznego uderzenia",
-     "Ponieważ e5 jest nielegalne w każdej strukturze Pirc, niezależnie od położenia figur i sposobu rozwoju Czarnych",
-     "Bo KIA nigdy nie może atakować centrum, gdy czarne już fianchettują"
-    ]
-   },
-   "notes": {
-    "1": {
-     "0": "e4 zajmuje centrum, ale KIA nie spieszy się, by bronić go konwencjonalnie. Zapraszasz czarne do zbudowania celu.",
-     "2": "d3 wspiera e4, nie blokując twoich figur. Centrum pozostaje elastyczne: e5 i d4 wciąż są możliwe.",
-     "4": "Sd2 chroni e4 i utrzymuje skoczka w gotowości na późniejszą atakującą trasę f1-h2-g4.",
-     "6": "Sgf3 rozwija drugiego skoczka i wzmacnia zarówno e5, jak i d4, nim zaangażujesz centrum.",
-     "8": "g3 zaczyna skorupę. Goniec będzie strzegł twojego króla z g2, zamiast teraz walczyć o efektowne pole.",
-     "10": "Gg2 dopełnia fianchetto. Goniec jest najpierw obrońcą, a po drugie szpiegiem centralnym.",
-     "12": "Roszuj, nim wybierzesz centralne uderzenie. Atak KIA zaczyna się dopiero, gdy twój własny król jest bezpieczny."
+  "lessons": {
+    "kings-indian-attack-setup": {
+      "title": "Buduj Atak Indyjski Króla",
+      "intro": "Nie ucz się na pamięć jednego tunelu ruchów. Buduj ręcznie elastyczną skorupę KIA, a potem powtarzaj ją, gdy czarne uderzą przez ...c5, wymienią się na e4 lub wybiorą kolejność Pirc.",
+      "steps": [
+        "Skorupa KIA: łańcuch d3–e4, skoczki d2/f3, goniec g2, król zrokowany.",
+        "Zagraj francuską skorupę KIA, prowadzony ruch po ruchu.",
+        "Teraz odbuduj skorupę z pamięci.",
+        "Czarne kontratakują …c5: skorupa, c3, potem klin e5.",
+        "Gałąź …c5, z pamięci.",
+        "Puszczenie …dxe4: odbij, zachowaj skorupę, bądź elastyczny.",
+        "Porządek Pirc: zdobycie d4, skorupa, potem przełam d5 — z pamięci.",
+        "Ta sama skorupa, trzy czarne plany: klin e5 albo przełam c3–d4."
+      ],
+      "notes": {
+        "1": {
+          "0": "e4 zajmuje centrum, ale KIA zaprasza Czarne, by najpierw zbudowały cel.",
+          "2": "d3 wspiera e4 bez blokowania figur; e5 i d4 oba zostają możliwe.",
+          "4": "Cd2 chroni e4 i zachowuje żywą trasę ataku f1–h2–g4.",
+          "6": "Cgf3 rozwija się, wzmacniając e5 i d4 przed zobowiązaniem centrum.",
+          "8": "g3 zaczyna skorupę; goniec będzie strzegł króla z g2.",
+          "10": "Ag2 domyka fianchetto: obrońca najpierw, centralny szpieg potem.",
+          "12": "Rokuj przed uderzeniem: atak KIA zaczyna się od bezpiecznego króla."
+        },
+        "2": {
+          "0": "e4 zajmuje centrum, ale KIA zaprasza Czarne, by najpierw zbudowały cel.",
+          "2": "d3 wspiera e4 bez blokowania figur; e5 i d4 oba zostają możliwe.",
+          "4": "Cd2 chroni e4 i zachowuje żywą trasę ataku f1–h2–g4.",
+          "6": "Cgf3 rozwija się, wzmacniając e5 i d4 przed zobowiązaniem centrum.",
+          "8": "g3 zaczyna skorupę; goniec będzie strzegł króla z g2.",
+          "10": "Ag2 domyka fianchetto: obrońca najpierw, centralny szpieg potem.",
+          "12": "Rokuj przed uderzeniem: atak KIA zaczyna się od bezpiecznego króla."
+        },
+        "3": {
+          "0": "e4 zajmuje centrum, ale KIA zaprasza Czarne, by najpierw zbudowały cel.",
+          "2": "d3 wspiera e4 bez blokowania figur; e5 i d4 oba zostają możliwe.",
+          "4": "Cd2 chroni e4 i zachowuje żywą trasę ataku f1–h2–g4.",
+          "6": "Cgf3 rozwija się, wzmacniając e5 i d4 przed zobowiązaniem centrum.",
+          "8": "g3 zaczyna skorupę; goniec będzie strzegł króla z g2.",
+          "10": "Ag2 domyka fianchetto: obrońca najpierw, centralny szpieg potem.",
+          "12": "Rokuj przed uderzeniem: atak KIA zaczyna się od bezpiecznego króla.",
+          "14": "c3 utrzymuje napięcie i przygotowuje d4. Nie puszczaj jeszcze centrum.",
+          "16": "e5! zdobywa przestrzeń z tempem na Cf6 i zamraża cel na skrzydle króla."
+        },
+        "4": {
+          "0": "e4 zajmuje centrum, ale KIA zaprasza Czarne, by najpierw zbudowały cel.",
+          "2": "d3 wspiera e4 bez blokowania figur; e5 i d4 oba zostają możliwe.",
+          "4": "Cd2 chroni e4 i zachowuje żywą trasę ataku f1–h2–g4.",
+          "6": "Cgf3 rozwija się, wzmacniając e5 i d4 przed zobowiązaniem centrum.",
+          "8": "g3 zaczyna skorupę; goniec będzie strzegł króla z g2.",
+          "10": "Ag2 domyka fianchetto: obrońca najpierw, centralny szpieg potem.",
+          "12": "Rokuj przed uderzeniem: atak KIA zaczyna się od bezpiecznego króla.",
+          "14": "c3 utrzymuje napięcie i przygotowuje d4. Nie puszczaj jeszcze centrum.",
+          "16": "e5! zdobywa przestrzeń z tempem na Cf6 i zamraża cel na skrzydle króla."
+        },
+        "5": {
+          "0": "e4 najpierw zajmuje centrum.",
+          "2": "d3 wspiera e4, nie zamykając pozycji.",
+          "4": "Cd2 chroni e4 i blokuje wymiany dam po wymianie.",
+          "6": "dxe4 odzyskuje w centrum. Czarne puściły napięcie — rozwijaj dalej.",
+          "8": "Cgf3 rozwija się i ponownie chroni centralnego pionka; skorupa przetrwa.",
+          "10": "g3 trzyma ten sam plan: elastyczność, nie jedna sztywna struktura.",
+          "12": "Ag2 domyka fianchetto i obserwuje centralne czarne pola.",
+          "14": "Rokuj najpierw; uproszczone centrum — bezpieczeństwo i aktywność najważniejsze.",
+          "16": "c3 trzyma skoczki z dala od d4/b4, zachowując plany e5 lub Te1."
+        },
+        "6": {
+          "0": "e4 najpierw zajmuje centrum.",
+          "2": "d4 zdobywa centrum przeciw …g6; Cc3 go obroni.",
+          "4": "Cc3 broni d4 i zachowuje elastyczność skoczka na e2 lub skrzydło królewskie.",
+          "6": "Cf3 wzmacnia centrum; …d6 strzeże e5, więc uderz d5.",
+          "8": "g3 odbija skorupę Czarnych: buduj figury, nie reaguj na cienie.",
+          "10": "Ag2: pojedynek spojrzeń po długiej przekątnej jest tu normalny.",
+          "12": "Rokuj, zanim dotkniesz centrum — porządek Pirc nic nie zmienia.",
+          "14": "d5! uderza przed koordynacją: po …cxd5 Twoje figury posiadają linie."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "Czarne przygotowują …d5 przeciw Twojemu centrum, lecz akceptują biernego jasnopolowego gońca.",
+          "3": "Czarne atakują e4 — dokładnie stały cel, którego chciała Twoja elastyczna struktura.",
+          "5": "Czarne odnawiają presję na e4; skoczek stanie się celem tempa po e5.",
+          "7": "Czarne fianchettują królewskie skrzydło, zwarty, ale tracąc kolejny ruch pionka.",
+          "9": "Czarny goniec obserwuje centrum po długiej przekątnej, jak Twój na g2.",
+          "11": "Czarne rokują przed kontrgrą. Teraz: jak uderzą w Twoje centrum?"
+        },
+        "2": {
+          "1": "Czarne przygotowują …d5 przeciw Twojemu centrum, lecz akceptują biernego jasnopolowego gońca.",
+          "3": "Czarne atakują e4 — dokładnie stały cel, którego chciała Twoja elastyczna struktura.",
+          "5": "Czarne odnawiają presję na e4; skoczek stanie się celem tempa po e5.",
+          "7": "Czarne fianchettują królewskie skrzydło, zwarty, ale tracąc kolejny ruch pionka.",
+          "9": "Czarny goniec obserwuje centrum po długiej przekątnej, jak Twój na g2.",
+          "11": "Czarne rokują przed kontrgrą. Teraz: jak uderzą w Twoje centrum?"
+        },
+        "3": {
+          "1": "Czarne przygotowują …d5 przeciw Twojemu centrum, lecz akceptują biernego jasnopolowego gońca.",
+          "3": "Czarne atakują e4 — dokładnie stały cel, którego chciała Twoja elastyczna struktura.",
+          "5": "Czarne odnawiają presję na e4; skoczek stanie się celem tempa po e5.",
+          "7": "Czarne fianchettują królewskie skrzydło, zwarty, ale tracąc kolejny ruch pionka.",
+          "9": "Czarny goniec obserwuje centrum po długiej przekątnej, jak Twój na g2.",
+          "11": "Czarne rokują przed kontrgrą. Teraz: jak uderzą w Twoje centrum?",
+          "13": "Czarne kontratakują …c5; bierna obrona oddaje inicjatywę.",
+          "15": "Czarne wcześnie wiążą skoczka na c6 — to daje e5 jego tempo."
+        },
+        "4": {
+          "1": "Czarne przygotowują …d5 przeciw Twojemu centrum, lecz akceptują biernego jasnopolowego gońca.",
+          "3": "Czarne atakują e4 — dokładnie stały cel, którego chciała Twoja elastyczna struktura.",
+          "5": "Czarne odnawiają presję na e4; skoczek stanie się celem tempa po e5.",
+          "7": "Czarne fianchettują królewskie skrzydło, zwarty, ale tracąc kolejny ruch pionka.",
+          "9": "Czarny goniec obserwuje centrum po długiej przekątnej, jak Twój na g2.",
+          "11": "Czarne rokują przed kontrgrą. Teraz: jak uderzą w Twoje centrum?",
+          "13": "Czarne kontratakują …c5; bierna obrona oddaje inicjatywę.",
+          "15": "Czarne wcześnie wiążą skoczka na c6 — to daje e5 jego tempo."
+        },
+        "5": {
+          "1": "Czarne przygotowują francuskie wyzwanie centralne …e6.",
+          "3": "Czarne zajmują d5 i atakują e4, zapraszając do stałego centrum.",
+          "5": "Czarne wymieniają na e4, by zabić zacisk e5; odbij spokojnie.",
+          "7": "Czarne znów atakują e4, lecz oddały centralną przestrzeń.",
+          "9": "Czarne rozwijają się spokojnie, akceptując mniej aktywne centrum.",
+          "11": "Czarne rokują przed kontrgrą hetmańską; prowadzisz w rozwoju.",
+          "13": "Czarne uderzają …c5 na skrzydle hetmańskim, kontrolując d4: odpowiedz c3.",
+          "15": "Czarne rozwijają się centralnie. Cierpliwość: Te1, De2, potem przełam."
+        },
+        "6": {
+          "1": "Czarne wybierają skorupę Pirc, oddając centrum za kontrgrę.",
+          "3": "Czarne szybko fianchettują i patrzą na Twoje centrum.",
+          "5": "Czarne wspierają …e5 i kontrolują e5, tępiąc Twój ulubiony marsz.",
+          "7": "Czarne rozwijają się i blokują natychmiastową ekspansję; buduj skorupę dalej.",
+          "9": "Czarne rokują, zanim wybiorą przełam. Rokuj też.",
+          "11": "Czarne uderzają w centrum z flanki; spokojnie dokończ rokadę.",
+          "13": "Czarne mocniej naciskają d4. Odpowiedz: d5, zanim presja zadziała."
+        }
+      }
     },
-    "2": {
-     "0": "e4 zajmuje centrum, ale KIA nie spieszy się, by bronić go konwencjonalnie. Zapraszasz czarne do zbudowania celu.",
-     "2": "d3 wspiera e4, nie blokując twoich figur. Centrum pozostaje elastyczne: e5 i d4 wciąż są możliwe.",
-     "4": "Sd2 chroni e4 i utrzymuje skoczka w gotowości na późniejszą atakującą trasę f1-h2-g4.",
-     "6": "Sgf3 rozwija drugiego skoczka i wzmacnia zarówno e5, jak i d4, nim zaangażujesz centrum.",
-     "8": "g3 zaczyna skorupę. Goniec będzie strzegł twojego króla z g2, zamiast teraz walczyć o efektowne pole.",
-     "10": "Gg2 dopełnia fianchetto. Goniec jest najpierw obrońcą, a po drugie szpiegiem centralnym.",
-     "12": "Roszuj, nim wybierzesz centralne uderzenie. Atak KIA zaczyna się dopiero, gdy twój własny król jest bezpieczny."
+    "kings-indian-attack-1": {
+      "title": "Wybierz uderzenie KIA",
+      "intro": "Skorupa to dopiero początek. Naucz się, kiedy zamykać przez e5, kiedy uderzać przez d4 oraz jak skoczki i pionek h budują atak królewski za klinem.",
+      "steps": [
+        "Klin na e5 ustala centrum. Teraz atakuj króla, nie pionki.",
+        "Uruchom maszynę królewską: Af4!",
+        "Wyślij skoczka w obchód: Ch4–f5!",
+        "Skoczek na f5, goniec odpędzony: klin włada skrzydłem królewskim."
+      ],
+      "why": {
+        "1": "Af4! celuje w króla; po …a5 h4 zahacza zrokowanego króla. Twój atak dociera pierwszy — zignoruj wyścig hetmański.",
+        "2": "Ch4–Cf5 sadzi skoczka obok króla, patrząc na g7 i h6. Każde poświęcenie przy królu trzeba teraz policzyć."
+      }
     },
-    "5": {
-     "0": "e4 zajmuje centrum, ale KIA nie spieszy się, by bronić go konwencjonalnie. Zapraszasz czarne do zbudowania celu.",
-     "2": "d3 wspiera e4, nie blokując twoich figur. Centrum pozostaje elastyczne: e5 i d4 wciąż są możliwe.",
-     "4": "Sd2 chroni e4 i utrzymuje skoczka w gotowości na późniejszą atakującą trasę f1-h2-g4.",
-     "6": "Sgf3 rozwija drugiego skoczka i wzmacnia zarówno e5, jak i d4, nim zaangażujesz centrum.",
-     "8": "g3 zaczyna skorupę. Goniec będzie strzegł twojego króla z g2, zamiast teraz walczyć o efektowne pole.",
-     "10": "Gg2 dopełnia fianchetto. Goniec jest najpierw obrońcą, a po drugie szpiegiem centralnym.",
-     "12": "Roszuj, nim wybierzesz centralne uderzenie. Atak KIA zaczyna się dopiero, gdy twój własny król jest bezpieczny.",
-     "14": "c3 utrzymuje napięcie i przygotowuje d4. Nie zwalniaj centrum tylko dlatego, że czarne je wyzwały.",
-     "16": "e5 to uderzenie, gdy skoczek zaangażuje się na c6: zyskujesz przestrzeń z tempem i zamrażasz cel królewski."
+    "kings-indian-attack-2": {
+      "title": "Pułapki KIA: klin oddaje ugryzienie",
+      "intro": "KIA karze graczy, którzy chwytają centralne pionki albo przesypiają klin. Naucz się wideł e5, zatrutego pionka e4 i atakującego finiszu, który uczynił sławnym Fischera.",
+      "steps": [
+        "Śpiące centrum, ostry klin: e5 widełkuje gońca i skoczka naraz.",
+        "Widełkuj śpiące figury: e5!",
+        "Czarne złapały e4. Odpieraj chciwość: Ce5!",
+        "Kończ jak Fischer: Dxh7+!",
+        "Wh8#: atak klina kończy się matem."
+      ],
+      "why": {
+        "1": "e5! atakuje d6 i f6 razem. Czarne ratują tylko jedną figurę — cicha skorupa nagle zdobywa materiał.",
+        "2": "Ce5! tworzy groźby przed odwrotem. Gońce wymieniają się na b7, Df3 uderza f7 i luźnego skoczka; spada wieża a8. Trujący pionek!",
+        "3": "Dxh7+! wyciąga króla na zewnątrz. hxg6+ otwiera linię h, Wh8# matuje — każda figura KIA już celowała w króla."
+      }
     },
-    "6": {
-     "0": "e4 zajmuje centrum, ale KIA nie spieszy się, by bronić go konwencjonalnie. Zapraszasz czarne do zbudowania celu.",
-     "2": "d3 wspiera e4, nie blokując twoich figur. Centrum pozostaje elastyczne: e5 i d4 wciąż są możliwe.",
-     "4": "Sd2 chroni e4 i utrzymuje skoczka w gotowości na późniejszą atakującą trasę f1-h2-g4.",
-     "6": "Sgf3 rozwija drugiego skoczka i wzmacnia zarówno e5, jak i d4, nim zaangażujesz centrum.",
-     "8": "g3 zaczyna skorupę. Goniec będzie strzegł twojego króla z g2, zamiast teraz walczyć o efektowne pole.",
-     "10": "Gg2 dopełnia fianchetto. Goniec jest najpierw obrońcą, a po drugie szpiegiem centralnym.",
-     "12": "Roszuj, nim wybierzesz centralne uderzenie. Atak KIA zaczyna się dopiero, gdy twój własny król jest bezpieczny.",
-     "14": "c3 utrzymuje napięcie i przygotowuje d4. Nie zwalniaj centrum tylko dlatego, że czarne je wyzwały.",
-     "16": "e5 to uderzenie, gdy skoczek zaangażuje się na c6: zyskujesz przestrzeń z tempem i zamrażasz cel królewski."
-    },
-    "7": {
-     "0": "e4 najpierw zajmuje centrum.",
-     "2": "d3 wspiera e4, nie zamykając pozycji.",
-     "4": "Sd2 chroni e4 i stoi przed hetmanami, więc wymiana na e4 nie wymusza wymiany hetmanów.",
-     "6": "dxe4 odbija ku centrum. Czarne zwolniły napięcie, więc dalej się rozwijaj i wybierz następne uderzenie później.",
-     "8": "Sgf3 rozwija się i ponownie chroni centralnego pionka. Skorupa nie znika, bo pionek d się poruszył.",
-     "10": "g3 utrzymuje ten sam plan. Elastyczność jest sednem: nie jesteś żonaty z jedną strukturą pionków centralnych.",
-     "12": "Gg2 dopełnia fianchetto i obserwuje centralne ciemne pola.",
-     "14": "Najpierw roszuj. Przy uproszczonym centrum bezpieczeństwo króla i aktywność figur liczą się jeszcze bardziej.",
-     "16": "c3 trzyma skoczki czarnych z dala od d4 i b4, zachowując późniejszy plan e5 lub Te1."
-    },
-    "8": {
-     "0": "e4 najpierw zajmuje centrum.",
-     "2": "d4 od razu zajmuje centrum przeciw fianchetto Pirc. Przeciw ...g6 bezpośrednie zajęcie jest solidne, bo Cc3 obroni pion.",
-     "4": "Cc3 broni d4 i zachowuje elastyczną drogę skoczka na e2 lub stronę króla.",
-     "6": "Cf3 rozwija się i wzmacnia centrum. ...d6 nadal strzeże e5, więc uderzenie przyjdzie z d5.",
-     "8": "g3 odzwierciedla królewską skorupę czarnych. Budujesz figury, nie reagujesz na cienie.",
-     "10": "Gg2 dopełnia fianchetto. Patrzący mecz na długiej przekątnej jest normalny w tym wariancie.",
-     "12": "Roszuj, nim dotkniesz centrum. Kolejność Pirc nie zmienia tej zasady.",
-     "14": "d5 to centralne przełamanie, zanim Czarne się skoordynują: po ...cxd5 otwarte linie sprzyjają twoim gońcom i skoczkom, a ...e5 nigdy nie jest grane."
+    "kings-indian-attack-branches": {
+      "title": "Jedna skorupa, trzy odgałęzienia",
+      "intro": "Znasz już skorupę. Teraz naucz się czytać ostatni ruch Czarnych: uderzenie ...c5, późne zwolnienie ...dxe4 po skorupie oraz porządek Pirc, który prowadzi do tej samej struktury inną drogą.",
+      "steps": [
+        "Jedna skorupa, trzy odpowiedzi: czytaj centrum Czarnych, potem uderz.",
+        "Gałąź …c5 prowadzona: skorupa, c3, klin e5.",
+        "Gałąź …c5, z pamięci.",
+        "Późne …dxe4 prowadzone: odbij, potem uderz e5.",
+        "Późna gałąź …dxe4, z pamięci.",
+        "Porządek Pirc prowadzony: zdobycie d4, skorupa, przełam d5.",
+        "Porządek Pirc z pamięci: d4, skorupa, d5.",
+        "Skorupa ukończona, gałąź przeczytana: klin e5 zamyka skrzydło królewskie."
+      ],
+      "notes": {
+        "1": {
+          "0": "e4 zajmuje centrum, ale KIA zaprasza Czarne, by najpierw zbudowały cel.",
+          "2": "d3 wspiera e4 bez blokowania figur; e5 i d4 oba zostają możliwe.",
+          "4": "Cd2 chroni e4 i zachowuje żywą trasę ataku f1–h2–g4.",
+          "6": "Cgf3 rozwija się, wzmacniając e5 i d4 przed zobowiązaniem centrum.",
+          "8": "g3 zaczyna skorupę; goniec będzie strzegł króla z g2.",
+          "10": "Ag2 domyka fianchetto: obrońca najpierw, centralny szpieg potem.",
+          "12": "Rokuj przed uderzeniem: atak KIA zaczyna się od bezpiecznego króla.",
+          "14": "c3 utrzymuje napięcie i przygotowuje d4. Nie puszczaj jeszcze centrum.",
+          "16": "e5! zdobywa przestrzeń z tempem na Cf6 i zamraża cel na skrzydle króla."
+        },
+        "2": {
+          "0": "e4 zajmuje centrum, ale KIA zaprasza Czarne, by najpierw zbudowały cel.",
+          "2": "d3 wspiera e4 bez blokowania figur; e5 i d4 oba zostają możliwe.",
+          "4": "Cd2 chroni e4 i zachowuje żywą trasę ataku f1–h2–g4.",
+          "6": "Cgf3 rozwija się, wzmacniając e5 i d4 przed zobowiązaniem centrum.",
+          "8": "g3 zaczyna skorupę; goniec będzie strzegł króla z g2.",
+          "10": "Ag2 domyka fianchetto: obrońca najpierw, centralny szpieg potem.",
+          "12": "Rokuj przed uderzeniem: atak KIA zaczyna się od bezpiecznego króla.",
+          "14": "c3 utrzymuje napięcie i przygotowuje d4. Nie puszczaj jeszcze centrum.",
+          "16": "e5! zdobywa przestrzeń z tempem na Cf6 i zamraża cel na skrzydle króla."
+        },
+        "3": {
+          "0": "e4 zajmuje centrum, ale KIA zaprasza Czarne, by najpierw zbudowały cel.",
+          "2": "d3 wspiera e4 bez blokowania figur; e5 i d4 oba zostają możliwe.",
+          "4": "Cd2 chroni e4 i zachowuje żywą trasę ataku f1–h2–g4.",
+          "6": "Cgf3 rozwija się, wzmacniając e5 i d4 przed zobowiązaniem centrum.",
+          "8": "g3 zaczyna skorupę; goniec będzie strzegł króla z g2.",
+          "10": "Ag2 domyka fianchetto: obrońca najpierw, centralny szpieg potem.",
+          "12": "Rokuj przed uderzeniem: atak KIA zaczyna się od bezpiecznego króla.",
+          "14": "dxe4 odzyskuje ku centrum; ukończona skorupa przetrwa cało.",
+          "16": "e5 uderza teraz: tempo na Cf6 i cel królewski zamrożony."
+        },
+        "4": {
+          "0": "e4 zajmuje centrum, ale KIA zaprasza Czarne, by najpierw zbudowały cel.",
+          "2": "d3 wspiera e4 bez blokowania figur; e5 i d4 oba zostają możliwe.",
+          "4": "Cd2 chroni e4 i zachowuje żywą trasę ataku f1–h2–g4.",
+          "6": "Cgf3 rozwija się, wzmacniając e5 i d4 przed zobowiązaniem centrum.",
+          "8": "g3 zaczyna skorupę; goniec będzie strzegł króla z g2.",
+          "10": "Ag2 domyka fianchetto: obrońca najpierw, centralny szpieg potem.",
+          "12": "Rokuj przed uderzeniem: atak KIA zaczyna się od bezpiecznego króla.",
+          "14": "dxe4 odzyskuje ku centrum; ukończona skorupa przetrwa cało.",
+          "16": "e5 uderza teraz: tempo na Cf6 i cel królewski zamrożony."
+        },
+        "5": {
+          "0": "e4 najpierw zajmuje centrum.",
+          "2": "d4 zdobywa centrum przeciw …g6; Cc3 go obroni.",
+          "4": "Cc3 broni d4 i zachowuje elastyczność skoczka na e2 lub skrzydło królewskie.",
+          "6": "Cf3 wzmacnia centrum; …d6 strzeże e5, więc uderz d5.",
+          "8": "g3 odbija skorupę Czarnych: buduj figury, nie reaguj na cienie.",
+          "10": "Ag2: pojedynek spojrzeń po długiej przekątnej jest tu normalny.",
+          "12": "Rokuj, zanim dotkniesz centrum — porządek Pirc nic nie zmienia.",
+          "14": "d5! uderza przed koordynacją: po …cxd5 Twoje figury posiadają linie."
+        },
+        "6": {
+          "0": "e4 najpierw zajmuje centrum.",
+          "2": "d4 zdobywa centrum przeciw …g6; Cc3 go obroni.",
+          "4": "Cc3 broni d4 i zachowuje elastyczność skoczka na e2 lub skrzydło królewskie.",
+          "6": "Cf3 wzmacnia centrum; …d6 strzeże e5, więc uderz d5.",
+          "8": "g3 odbija skorupę Czarnych: buduj figury, nie reaguj na cienie.",
+          "10": "Ag2: pojedynek spojrzeń po długiej przekątnej jest tu normalny.",
+          "12": "Rokuj, zanim dotkniesz centrum — porządek Pirc nic nie zmienia.",
+          "14": "d5! uderza przed koordynacją: po …cxd5 Twoje figury posiadają linie."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "Czarne przygotowują …d5 przeciw Twojemu centrum, lecz akceptują biernego jasnopolowego gońca.",
+          "3": "Czarne atakują e4 — dokładnie stały cel, którego chciała Twoja elastyczna struktura.",
+          "5": "Czarne odnawiają presję na e4; skoczek stanie się celem tempa po e5.",
+          "7": "Czarne fianchettują królewskie skrzydło, zwarty, ale tracąc kolejny ruch pionka.",
+          "9": "Czarny goniec obserwuje centrum po długiej przekątnej, jak Twój na g2.",
+          "11": "Czarne rokują przed kontrgrą. Teraz: jak uderzą w Twoje centrum?",
+          "13": "Czarne kontratakują …c5; bierna obrona oddaje inicjatywę.",
+          "15": "Czarne wcześnie wiążą skoczka na c6 — to daje e5 jego tempo."
+        },
+        "2": {
+          "1": "Czarne przygotowują …d5 przeciw Twojemu centrum, lecz akceptują biernego jasnopolowego gońca.",
+          "3": "Czarne atakują e4 — dokładnie stały cel, którego chciała Twoja elastyczna struktura.",
+          "5": "Czarne odnawiają presję na e4; skoczek stanie się celem tempa po e5.",
+          "7": "Czarne fianchettują królewskie skrzydło, zwarty, ale tracąc kolejny ruch pionka.",
+          "9": "Czarny goniec obserwuje centrum po długiej przekątnej, jak Twój na g2.",
+          "11": "Czarne rokują przed kontrgrą. Teraz: jak uderzą w Twoje centrum?",
+          "13": "Czarne kontratakują …c5; bierna obrona oddaje inicjatywę.",
+          "15": "Czarne wcześnie wiążą skoczka na c6 — to daje e5 jego tempo."
+        },
+        "3": {
+          "1": "Czarne przygotowują …d5 przeciw Twojemu centrum, lecz akceptują biernego jasnopolowego gońca.",
+          "3": "Czarne atakują e4 — dokładnie stały cel, którego chciała Twoja elastyczna struktura.",
+          "5": "Czarne odnawiają presję na e4; skoczek stanie się celem tempa po e5.",
+          "7": "Czarne fianchettują królewskie skrzydło, zwarty, ale tracąc kolejny ruch pionka.",
+          "9": "Czarny goniec obserwuje centrum po długiej przekątnej, jak Twój na g2.",
+          "11": "Czarne rokują przed kontrgrą. Teraz: jak uderzą w Twoje centrum?",
+          "13": "Czarne zaczekały na Twoją skorupę, potem puściły …dxe4. Odbij spokojnie.",
+          "15": "Czarne uderzają …c5, lecz e5 karze puszczenie tempem."
+        },
+        "4": {
+          "1": "Czarne przygotowują …d5 przeciw Twojemu centrum, lecz akceptują biernego jasnopolowego gońca.",
+          "3": "Czarne atakują e4 — dokładnie stały cel, którego chciała Twoja elastyczna struktura.",
+          "5": "Czarne odnawiają presję na e4; skoczek stanie się celem tempa po e5.",
+          "7": "Czarne fianchettują królewskie skrzydło, zwarty, ale tracąc kolejny ruch pionka.",
+          "9": "Czarny goniec obserwuje centrum po długiej przekątnej, jak Twój na g2.",
+          "11": "Czarne rokują przed kontrgrą. Teraz: jak uderzą w Twoje centrum?",
+          "13": "Czarne zaczekały na Twoją skorupę, potem puściły …dxe4. Odbij spokojnie.",
+          "15": "Czarne uderzają …c5, lecz e5 karze puszczenie tempem."
+        },
+        "5": {
+          "1": "Czarne wybierają skorupę Pirc, oddając centrum za kontrgrę.",
+          "3": "Czarne szybko fianchettują i patrzą na Twoje centrum.",
+          "5": "Czarne wspierają …e5 i kontrolują e5, tępiąc Twój ulubiony marsz.",
+          "7": "Czarne rozwijają się i blokują natychmiastową ekspansję; buduj skorupę dalej.",
+          "9": "Czarne rokują, zanim wybiorą przełam. Rokuj też.",
+          "11": "Czarne uderzają w centrum z flanki; spokojnie dokończ rokadę.",
+          "13": "Czarne mocniej naciskają d4. Odpowiedz: d5, zanim presja zadziała."
+        },
+        "6": {
+          "1": "Czarne wybierają skorupę Pirc, oddając centrum za kontrgrę.",
+          "3": "Czarne szybko fianchettują i patrzą na Twoje centrum.",
+          "5": "Czarne wspierają …e5 i kontrolują e5, tępiąc Twój ulubiony marsz.",
+          "7": "Czarne rozwijają się i blokują natychmiastową ekspansję; buduj skorupę dalej.",
+          "9": "Czarne rokują, zanim wybiorą przełam. Rokuj też.",
+          "11": "Czarne uderzają w centrum z flanki; spokojnie dokończ rokadę.",
+          "13": "Czarne mocniej naciskają d4. Odpowiedz: d5, zanim presja zadziała."
+        }
+      }
     }
-   },
-   "theirNotes": {
-    "1": {
-     "1": "Czarne wybierają francuską skorupę i przygotowują …d5, ale akceptują lekko pasywnego jasnopolowego gońca.",
-     "3": "Czarne zajmują centrum i atakują e4; to dokładnie stały cel, którego chciało twoje elastyczne ustawienie.",
-     "5": "Czarne rozwijają się i odnawiają presję na e4, ale skoczek stanie się celem tempa, gdy e5 wyląduje.",
-     "7": "Czarne przechodzą na fianchetto królewskie, utrzymując zwartą pozycję, ale zużywając kolejny ruch pionka.",
-     "9": "Czarne kończą długą przekątną i obserwują centrum; twój goniec na g2 odzwierciedla tę obronną skorupę.",
-     "11": "Czarne zabezpieczają króla przed kontrgrą. Teraz pytanie brzmi, jak uderzą w twoje centrum."
-    },
-    "2": {
-     "1": "Czarne wybierają francuską skorupę i przygotowują …d5, ale akceptują lekko pasywnego jasnopolowego gońca.",
-     "3": "Czarne zajmują centrum i atakują e4; to dokładnie stały cel, którego chciało twoje elastyczne ustawienie.",
-     "5": "Czarne rozwijają się i odnawiają presję na e4, ale skoczek stanie się celem tempa, gdy e5 wyląduje.",
-     "7": "Czarne przechodzą na fianchetto królewskie, utrzymując zwartą pozycję, ale zużywając kolejny ruch pionka.",
-     "9": "Czarne kończą długą przekątną i obserwują centrum; twój goniec na g2 odzwierciedla tę obronną skorupę.",
-     "11": "Czarne zabezpieczają króla przed kontrgrą. Teraz pytanie brzmi, jak uderzą w twoje centrum."
-    },
-    "5": {
-     "1": "Czarne wybierają francuską skorupę i przygotowują …d5, ale akceptują lekko pasywnego jasnopolowego gońca.",
-     "3": "Czarne zajmują centrum i atakują e4; to dokładnie stały cel, którego chciało twoje elastyczne ustawienie.",
-     "5": "Czarne rozwijają się i odnawiają presję na e4, ale skoczek stanie się celem tempa, gdy e5 wyląduje.",
-     "7": "Czarne przechodzą na fianchetto królewskie, utrzymując zwartą pozycję, ale zużywając kolejny ruch pionka.",
-     "9": "Czarne kończą długą przekątną i obserwują centrum; twój goniec na g2 odzwierciedla tę obronną skorupę.",
-     "11": "Czarne zabezpieczają króla przed kontrgrą. Teraz pytanie brzmi, jak uderzą w twoje centrum.",
-     "13": "Czarne atakują twoje centrum przez …c5, standardowy kontratak. Pasywna obrona oddałaby inicjatywę.",
-     "15": "Czarne rozwijają się i ponownie naciskają twoje centrum, ale wcześnie angażują skoczka; to daje e5 jego tempo."
-    },
-    "6": {
-     "1": "Czarne wybierają francuską skorupę i przygotowują …d5, ale akceptują lekko pasywnego jasnopolowego gońca.",
-     "3": "Czarne zajmują centrum i atakują e4; to dokładnie stały cel, którego chciało twoje elastyczne ustawienie.",
-     "5": "Czarne rozwijają się i odnawiają presję na e4, ale skoczek stanie się celem tempa, gdy e5 wyląduje.",
-     "7": "Czarne przechodzą na fianchetto królewskie, utrzymując zwartą pozycję, ale zużywając kolejny ruch pionka.",
-     "9": "Czarne kończą długą przekątną i obserwują centrum; twój goniec na g2 odzwierciedla tę obronną skorupę.",
-     "11": "Czarne zabezpieczają króla przed kontrgrą. Teraz pytanie brzmi, jak uderzą w twoje centrum.",
-     "13": "Czarne atakują twoje centrum przez …c5, standardowy kontratak. Pasywna obrona oddałaby inicjatywę.",
-     "15": "Czarne rozwijają się i ponownie naciskają twoje centrum, ale wcześnie angażują skoczka; to daje e5 jego tempo."
-    },
-    "7": {
-     "1": "Czarne wybierają strukturę francuską i przygotowują wyzwanie centralne.",
-     "3": "Czarne zajmują d5 i atakują e4, zapraszając cię do stałego centrum.",
-     "5": "Czarne wymieniają się na e4, by usunąć zacisk e5, nim powstanie; odbij spokojnie i utrzymaj skorupę.",
-     "7": "Czarne rozwijają się i ponownie atakują pionka, ale oddały przewagę przestrzeni centralnej.",
-     "9": "Czarne spokojnie rozwijają gońca i przygotowują roszadę, akceptując mniej aktywną pozycję centralną.",
-     "11": "Czarne roszują przed kontrgrą hetmańską. Twoja przewaga w rozwoju jest mała, ale prawdziwa.",
-     "13": "Czarne zaczynają przestrzeń hetmańską przez …c5 i kontrolują d4, więc c3 jest zdyscyplinowaną odpowiedzią.",
-     "15": "Czarne rozwijają się ku centrum. Twój następny wybór to cierpliwość: Te1, He2 i dopiero potem przełom pionkowy."
-    },
-    "8": {
-     "1": "Czarne od razu wybierają skorupę Pirc, oddając centrum za kontrgrę.",
-     "3": "Czarne szybko kończą fianchetto i patrzą na twoje centrum.",
-     "5": "Czarne wspierają późniejsze …e5 i utrzymują e5 pod kontrolą, utrudniając twoje ulubione posunięcie.",
-     "7": "Czarne rozwijają się i uniemożliwiają natychmiastową ekspansję centralną; kontynuuj skorupę zamiast forsować sprawy.",
-     "9": "Czarne roszują, nim wybiorą centralny przełom. Twój król też powinien osiągnąć bezpieczeństwo.",
-     "11": "Czarne atakują centrum z flanku i przygotowują grę boczną; odpowiedz spokojnie na przełamanie i najpierw dokończ roszadę.",
-     "13": "Czarne rozwijają się i zwiększają presję na d4. Odpowiedzią nie jest e5 w ścianę, lecz przełamanie d5, zanim presja zacznie się liczyć."
-    }
-   }
   },
-  "kings-indian-attack-1": {
-   "title": "Wybierz uderzenie KIA",
-   "intro": "Skorupa to dopiero początek. Naucz się, kiedy zamykać przez e5, kiedy uderzać przez d4 oraz jak skoczki i pionek h budują atak królewski za klinem.",
-   "steps": [
-    "Przeciw centrum francuskiemu e5 jest naturalnym ciosem. Atakuje skoczka f6, ustala centralne pionki czarnych i mówi ci, którą stronę planszy posiadasz: królewską.",
-    "Gdy klin jest ustalony, figury poruszają się wyćwiczonym schematem: Te1 zwalnia f1, Sd2-f1-h2-g4 dołącza do ataku, Gf4 celuje w króla, a pionek h zmiękcza schronienie.",
-    "Dlaczego zamykać centrum przez e5, nim rzucisz pionka h?",
-    "Centrum jest ustalone, a czarne ścigają się po stronie hetmańskiej. Uruchom maszynę atakującą.",
-    "W strukturze Pirc …d6 już strzeże e5, więc elastycznym uderzeniem jest d4. Gdy czarne zużyją ruch na ekspansję przez …b5, uderz w centrum, nim wałek hetmański się połączy.",
-    "Czarne właśnie rozszerzyły się przez …b5. Dlaczego d4 jest tu ruchem KIA?",
-    "Druga trasa ataku jest bezpośrednia: Sf3-h4-f5. Jest najmocniejsza, gdy czarne zaangażowały …e5 lub nie mogą łatwo wypędzić skoczka. Jeden skoczek na f5 zmienia każdą kalkulację taktyczną wokół króla.",
-    "Czarne zroszowały, a centrum jest stabilne. Popraw skoczka bezpośrednią trasą ataku."
-   ],
-   "why": {
-    "2": "Ataki flankowe potrzebują stabilnego centrum. Jeśli centrum jest otwarte, …d4, …dxe4 lub wymiany figur centralnych przerywają atak; po e5 czarne muszą zamiast tego ścigać się po stronie hetmańskiej.",
-    "3": "Bf4! rozwija się z celem na stronę króla, a po ...a5 hak h4 zaczyna się przeciw roszowanemu królowi. Nie musisz zatrzymywać każdego bocznego kroku; twój atak musi dotrzeć pierwszy.",
-    "5": "Skorupa przygotowała c3 dokładnie na takie momenty. d4 kwestionuje centrum, podczas gdy czarne inwestują czas w przestrzeń hetmańską; po wymianie tam cxd4 może utrzymać szerokie, zdrowe centrum.",
-    "7": "Sh4 i Sf5 przestawiają skoczka obok czarnego króla. Z f5 patrzy na g7, h6 i e7, a nawet gdy może zostać zbity, obrońca musi starannie liczyć każde poświęcenie."
-   },
-   "options": {
-    "2": [
-     "Ustalone centrum zatrzymuje centralną kontrgrę czarnych i daje czas atakowi flankowemu",
-     "Pion h w ogóle nie może legalnie się ruszyć, dopóki pion e nadal stoi na e4",
-     "e5 trwale więzi oba czarne skoczki po stronie hetmańskiej"
-    ],
-    "5": [
-     "Używa przygotowanego wsparcia c3, by wyzwać centrum, nim czarne się skoordynują",
-     "Wygrywa pion c5 od razu na miejscu, bo Czarne nie mogą odbić na d4",
-     "Zapobiega …e5 na zawsze, zostawiając czarne bez żadnego przełomu centralnego"
-    ]
-   }
-  },
-  "kings-indian-attack-2": {
-   "title": "Pułapki KIA: klin oddaje ugryzienie",
-   "intro": "KIA karze graczy, którzy chwytają centralne pionki albo przesypiają klin. Naucz się wideł e5, zatrutego pionka e4 i atakującego finiszu, który uczynił sławnym Fischera.",
-   "steps": [
-    "Czarne właśnie cofnęły gońca na g6 po wymianie na e4. Figury wyglądają bezpiecznie, ale goniec na d6 i skoczek na f6 stoją dokładnie na dwóch polach, które atakuje pionek na e5.",
-    "Dlaczego spokojne …Gg6 czarnych jest w rzeczywistości błędem kolejności ruchów?",
-    "Użyj sennego centrum jako broni. Zwidełkuj dwie lekkie figury.",
-    "Czarne właśnie chwyciły skoczkiem pionka e4. Obal chciwość, nim pozycja się uprości.",
-    "Modelowy atak Fischera: klin e5 przetrwał każdą próbę usunięcia, goniec dotarł na f6, hetman przyszedł na g5, a pionek h jest o krok od otwarcia króla. Pionek hetmański czarnych wygląda strasznie, ale jest spóźniony.",
-    "Czarne zatrzymały natychmiastowy mat na g7, ale schronienie króla jest przeciążone. Skończ jak Fischer."
-   ],
-   "why": {
-    "1": "Centrum KIA może wyglądać senne, ale e4-e5 może stać się podwójnym atakiem w jednym ruchu. Czarne musiały respektować klin, nim bez troski zachowywały gońca.",
-    "2": "e5! atakuje d6 i f6 jednocześnie. Czarne mogą uratować tylko jedną figurę, więc spokojna skorupa KIA nagle wygrywa materiał.",
-    "3": "Se5! tworzy groźby, nim skoczek zdąży się cofnąć. Po zejściu gońców na b7 Hf3 uderza w f7 i luźnego skoczka; obrona czarnych porzuca wieżę a8. Pionek e4 był zatruty.",
-    "5": "Hxh7+! przeciąga króla na otwarte. Po hxg6+ wieża dołącza z decydującym efektem, a Th8 to mat. Poświęcenie działa, bo każda figura KIA już celowała w króla."
-   },
-   "options": {
-    "1": [
-     "Pozostawia gońca i skoczka na dwóch polach widełkowanych przez e5",
-     "Blokuje pionka g, więc czarne nigdy nie mogą roszować królewsko",
-     "Daje białym darmową wymianę hetmanów na d8 przed rozwojem"
-    ]
-   }
-  },
-  "kings-indian-attack-branches": {
-   "title": "Jedna skorupa, trzy odgałęzienia",
-   "intro": "Znasz już skorupę. Teraz naucz się czytać ostatni ruch Czarnych: uderzenie ...c5, późne zwolnienie ...dxe4 po skorupie oraz porządek Pirc, który prowadzi do tej samej struktury inną drogą.",
-   "steps": [
-    "Jedna skorupa, trzy historie Czarnych. Z tej pozycji Czarne mogą uderzyć ...c5, zwolnić ...dxe4 teraz, gdy skorupa jest kompletna, albo odpowiedzieć na porządek Pirc ruchem d4 i tą samą skorupą g3. Najpierw rozpoznaj odgałęzienie; odpowiedź przychodzi potem.",
-    "Czarne używają kontrataku …c5. Podążaj za prowadzoną linią przez c3 i uderzenie e5.",
-    "Powtórz z pamięci wariant …c5: najpierw skorupa, c3, a potem e5, gdy skoczek się zaangażuje.",
-    "Czarne czekają, aż skorupa będzie kompletna, a potem zwalniają ...dxe4. Podążaj za prowadzonym odgałęzieniem: odbij w stronę centrum, a potem uderz e5.",
-    "Powtórz z pamięci późne odgałęzienie ...dxe4: odbij dxe4, zachowaj skorupę i uderz e5 po ...c5.",
-    "Czarne wybierają porządek Pirc. Podążaj za prowadzonym odgałęzieniem: zajmij centrum przez d4, zbuduj skorupę, potem przełam d5.",
-    "Czarne wybierają porządek Pirc. Z pamięci: zajmij centrum przez d4, zbuduj skorupę, potem przełam d5.",
-    "Czarne czekały na skorupę, potem zwolniły ...dxe4 i uderzyły ...c5. Dlaczego e5 jest teraz decydującym uderzeniem?",
-    "Trzy odgałęzienia, jeden odruch. Najpierw dokończ skorupę, potem przeczytaj ostatni centralny ruch Czarnych: ...c5 zaprasza c3-e5, późne ...dxe4 prosi o spokojne odbicie i uderzenie e5, a porządek Pirc wskazuje d4 i przełamanie d5. Skorupa nigdy się nie zmienia; zmienia się tylko odpowiedź."
-   ],
-   "why": {
-    "7": "Gdy pion d Czarnych zniknął z d5, e5 nie trafia już na przygotowane kleszcze: po prostu zyskuje przestrzeń z tempem na skoczku f6. c3-d4 pozostaje wolniejszą alternatywą, ale klin jest teraz gotowy."
-   },
-   "options": {
-    "7": [
-     "e5 zyskuje przestrzeń z tempem na skoczku f6, teraz gdy pion d zniknął",
-     "c3 musi przyjść najpierw, bo e5 traci pion e po natychmiastowym odbiciu",
-     "Odbicie dxe4 było błędem, więc teraz wymień hetmany, by ukarać zwolnienie"
-    ]
-   },
-   "notes": {
-    "1": {
-     "0": "e4 zajmuje centrum, ale KIA nie spieszy się, by bronić go konwencjonalnie. Zapraszasz czarne do zbudowania celu.",
-     "2": "d3 wspiera e4, nie blokując twoich figur. Centrum pozostaje elastyczne: e5 i d4 wciąż są możliwe.",
-     "4": "Sd2 chroni e4 i utrzymuje skoczka w gotowości na późniejszą atakującą trasę f1-h2-g4.",
-     "6": "Sgf3 rozwija drugiego skoczka i wzmacnia zarówno e5, jak i d4, nim zaangażujesz centrum.",
-     "8": "g3 zaczyna skorupę. Goniec będzie strzegł twojego króla z g2, zamiast teraz walczyć o efektowne pole.",
-     "10": "Gg2 dopełnia fianchetto. Goniec jest najpierw obrońcą, a po drugie szpiegiem centralnym.",
-     "12": "Roszuj, nim wybierzesz centralne uderzenie. Atak KIA zaczyna się dopiero, gdy twój własny król jest bezpieczny.",
-     "14": "c3 utrzymuje napięcie i przygotowuje d4. Nie zwalniaj centrum tylko dlatego, że czarne je wyzwały.",
-     "16": "e5 to uderzenie, gdy skoczek zaangażuje się na c6: zyskujesz przestrzeń z tempem i zamrażasz cel królewski."
-    },
-    "2": {
-     "0": "e4 zajmuje centrum, ale KIA nie spieszy się, by bronić go konwencjonalnie. Zapraszasz czarne do zbudowania celu.",
-     "2": "d3 wspiera e4, nie blokując twoich figur. Centrum pozostaje elastyczne: e5 i d4 wciąż są możliwe.",
-     "4": "Sd2 chroni e4 i utrzymuje skoczka w gotowości na późniejszą atakującą trasę f1-h2-g4.",
-     "6": "Sgf3 rozwija drugiego skoczka i wzmacnia zarówno e5, jak i d4, nim zaangażujesz centrum.",
-     "8": "g3 zaczyna skorupę. Goniec będzie strzegł twojego króla z g2, zamiast teraz walczyć o efektowne pole.",
-     "10": "Gg2 dopełnia fianchetto. Goniec jest najpierw obrońcą, a po drugie szpiegiem centralnym.",
-     "12": "Roszuj, nim wybierzesz centralne uderzenie. Atak KIA zaczyna się dopiero, gdy twój własny król jest bezpieczny.",
-     "14": "c3 utrzymuje napięcie i przygotowuje d4. Nie zwalniaj centrum tylko dlatego, że czarne je wyzwały.",
-     "16": "e5 to uderzenie, gdy skoczek zaangażuje się na c6: zyskujesz przestrzeń z tempem i zamrażasz cel królewski."
-    },
-    "3": {
-     "0": "e4 zajmuje centrum, ale KIA nie spieszy się, by bronić go konwencjonalnie. Zapraszasz czarne do zbudowania celu.",
-     "2": "d3 wspiera e4, nie blokując twoich figur. Centrum pozostaje elastyczne: e5 i d4 wciąż są możliwe.",
-     "4": "Sd2 chroni e4 i utrzymuje skoczka w gotowości na późniejszą atakującą trasę f1-h2-g4.",
-     "6": "Sgf3 rozwija drugiego skoczka i wzmacnia zarówno e5, jak i d4, nim zaangażujesz centrum.",
-     "8": "g3 zaczyna skorupę. Goniec będzie strzegł twojego króla z g2, zamiast teraz walczyć o efektowne pole.",
-     "10": "Gg2 dopełnia fianchetto. Goniec jest najpierw obrońcą, a po drugie szpiegiem centralnym.",
-     "12": "Roszuj, nim wybierzesz centralne uderzenie. Atak KIA zaczyna się dopiero, gdy twój własny król jest bezpieczny.",
-     "14": "dxe4 odbija w stronę centrum, gdy Czarne zwalniają napięcie. Skorupa przetrwała: skoczki, goniec i roszada są już na miejscu.",
-     "16": "e5 to uderzenie, gdy pion d Czarnych zwolnił napięcie: zyskuje przestrzeń z tempem na skoczku f6 i ustala cel na stronie króla."
-    },
-    "4": {
-     "0": "e4 zajmuje centrum, ale KIA nie spieszy się, by bronić go konwencjonalnie. Zapraszasz czarne do zbudowania celu.",
-     "2": "d3 wspiera e4, nie blokując twoich figur. Centrum pozostaje elastyczne: e5 i d4 wciąż są możliwe.",
-     "4": "Sd2 chroni e4 i utrzymuje skoczka w gotowości na późniejszą atakującą trasę f1-h2-g4.",
-     "6": "Sgf3 rozwija drugiego skoczka i wzmacnia zarówno e5, jak i d4, nim zaangażujesz centrum.",
-     "8": "g3 zaczyna skorupę. Goniec będzie strzegł twojego króla z g2, zamiast teraz walczyć o efektowne pole.",
-     "10": "Gg2 dopełnia fianchetto. Goniec jest najpierw obrońcą, a po drugie szpiegiem centralnym.",
-     "12": "Roszuj, nim wybierzesz centralne uderzenie. Atak KIA zaczyna się dopiero, gdy twój własny król jest bezpieczny.",
-     "14": "dxe4 odbija w stronę centrum, gdy Czarne zwalniają napięcie. Skorupa przetrwała: skoczki, goniec i roszada są już na miejscu.",
-     "16": "e5 to uderzenie, gdy pion d Czarnych zwolnił napięcie: zyskuje przestrzeń z tempem na skoczku f6 i ustala cel na stronie króla."
-    },
-    "5": {
-     "0": "e4 najpierw zajmuje centrum.",
-     "2": "d4 od razu zajmuje centrum przeciw fianchetto Pirc. Przeciw ...g6 bezpośrednie zajęcie jest solidne, bo Cc3 obroni pion.",
-     "4": "Cc3 broni d4 i zachowuje elastyczną drogę skoczka na e2 lub stronę króla.",
-     "6": "Cf3 rozwija się i wzmacnia centrum. ...d6 nadal strzeże e5, więc uderzenie przyjdzie z d5.",
-     "8": "g3 odzwierciedla królewską skorupę czarnych. Budujesz figury, nie reagujesz na cienie.",
-     "10": "Gg2 dopełnia fianchetto. Patrzący mecz na długiej przekątnej jest normalny w tym wariancie.",
-     "12": "Roszuj, nim dotkniesz centrum. Kolejność Pirc nie zmienia tej zasady.",
-     "14": "d5 to centralne przełamanie, zanim Czarne się skoordynują: po ...cxd5 otwarte linie sprzyjają twoim gońcom i skoczkom, a ...e5 nigdy nie jest grane."
-    },
-    "6": {
-     "0": "e4 najpierw zajmuje centrum.",
-     "2": "d4 od razu zajmuje centrum przeciw fianchetto Pirc. Przeciw ...g6 bezpośrednie zajęcie jest solidne, bo Cc3 obroni pion.",
-     "4": "Cc3 broni d4 i zachowuje elastyczną drogę skoczka na e2 lub stronę króla.",
-     "6": "Cf3 rozwija się i wzmacnia centrum. ...d6 nadal strzeże e5, więc uderzenie przyjdzie z d5.",
-     "8": "g3 odzwierciedla królewską skorupę czarnych. Budujesz figury, nie reagujesz na cienie.",
-     "10": "Gg2 dopełnia fianchetto. Patrzący mecz na długiej przekątnej jest normalny w tym wariancie.",
-     "12": "Roszuj, nim dotkniesz centrum. Kolejność Pirc nie zmienia tej zasady.",
-     "14": "d5 to centralne przełamanie, zanim Czarne się skoordynują: po ...cxd5 otwarte linie sprzyjają twoim gońcom i skoczkom, a ...e5 nigdy nie jest grane."
+  "systems": {
+    "kings-indian-attack": {
+      "name": "Atak Indyjski Króla",
+      "tagline": "Buduj skorupę, wybierz e5 lub d4, atakuj króla"
     }
-   },
-   "theirNotes": {
-    "1": {
-     "1": "Czarne wybierają francuską skorupę i przygotowują …d5, ale akceptują lekko pasywnego jasnopolowego gońca.",
-     "3": "Czarne zajmują centrum i atakują e4; to dokładnie stały cel, którego chciało twoje elastyczne ustawienie.",
-     "5": "Czarne rozwijają się i odnawiają presję na e4, ale skoczek stanie się celem tempa, gdy e5 wyląduje.",
-     "7": "Czarne przechodzą na fianchetto królewskie, utrzymując zwartą pozycję, ale zużywając kolejny ruch pionka.",
-     "9": "Czarne kończą długą przekątną i obserwują centrum; twój goniec na g2 odzwierciedla tę obronną skorupę.",
-     "11": "Czarne zabezpieczają króla przed kontrgrą. Teraz pytanie brzmi, jak uderzą w twoje centrum.",
-     "13": "Czarne atakują twoje centrum przez …c5, standardowy kontratak. Pasywna obrona oddałaby inicjatywę.",
-     "15": "Czarne rozwijają się i ponownie naciskają twoje centrum, ale wcześnie angażują skoczka; to daje e5 jego tempo."
-    },
-    "2": {
-     "1": "Czarne wybierają francuską skorupę i przygotowują …d5, ale akceptują lekko pasywnego jasnopolowego gońca.",
-     "3": "Czarne zajmują centrum i atakują e4; to dokładnie stały cel, którego chciało twoje elastyczne ustawienie.",
-     "5": "Czarne rozwijają się i odnawiają presję na e4, ale skoczek stanie się celem tempa, gdy e5 wyląduje.",
-     "7": "Czarne przechodzą na fianchetto królewskie, utrzymując zwartą pozycję, ale zużywając kolejny ruch pionka.",
-     "9": "Czarne kończą długą przekątną i obserwują centrum; twój goniec na g2 odzwierciedla tę obronną skorupę.",
-     "11": "Czarne zabezpieczają króla przed kontrgrą. Teraz pytanie brzmi, jak uderzą w twoje centrum.",
-     "13": "Czarne atakują twoje centrum przez …c5, standardowy kontratak. Pasywna obrona oddałaby inicjatywę.",
-     "15": "Czarne rozwijają się i ponownie naciskają twoje centrum, ale wcześnie angażują skoczka; to daje e5 jego tempo."
-    },
-    "3": {
-     "1": "Czarne wybierają francuską skorupę i przygotowują …d5, ale akceptują lekko pasywnego jasnopolowego gońca.",
-     "3": "Czarne zajmują centrum i atakują e4; to dokładnie stały cel, którego chciało twoje elastyczne ustawienie.",
-     "5": "Czarne rozwijają się i odnawiają presję na e4, ale skoczek stanie się celem tempa, gdy e5 wyląduje.",
-     "7": "Czarne przechodzą na fianchetto królewskie, utrzymując zwartą pozycję, ale zużywając kolejny ruch pionka.",
-     "9": "Czarne kończą długą przekątną i obserwują centrum; twój goniec na g2 odzwierciedla tę obronną skorupę.",
-     "11": "Czarne zabezpieczają króla przed kontrgrą. Teraz pytanie brzmi, jak uderzą w twoje centrum.",
-     "13": "Czarne czekają na kompletną skorupę, a potem wymieniają na e4, by uprościć przed uformowaniem twojego klina. Odbij spokojnie; zwolnienie kosztuje Czarne centralne napięcie.",
-     "15": "Przy uproszczonym centrum Czarne uderzają ...c5 z flanki i celują w d4. Ale e5 karze zwolnienie tempem."
-    },
-    "4": {
-     "1": "Czarne wybierają francuską skorupę i przygotowują …d5, ale akceptują lekko pasywnego jasnopolowego gońca.",
-     "3": "Czarne zajmują centrum i atakują e4; to dokładnie stały cel, którego chciało twoje elastyczne ustawienie.",
-     "5": "Czarne rozwijają się i odnawiają presję na e4, ale skoczek stanie się celem tempa, gdy e5 wyląduje.",
-     "7": "Czarne przechodzą na fianchetto królewskie, utrzymując zwartą pozycję, ale zużywając kolejny ruch pionka.",
-     "9": "Czarne kończą długą przekątną i obserwują centrum; twój goniec na g2 odzwierciedla tę obronną skorupę.",
-     "11": "Czarne zabezpieczają króla przed kontrgrą. Teraz pytanie brzmi, jak uderzą w twoje centrum.",
-     "13": "Czarne czekają na kompletną skorupę, a potem wymieniają na e4, by uprościć przed uformowaniem twojego klina. Odbij spokojnie; zwolnienie kosztuje Czarne centralne napięcie.",
-     "15": "Przy uproszczonym centrum Czarne uderzają ...c5 z flanki i celują w d4. Ale e5 karze zwolnienie tempem."
-    },
-    "5": {
-     "1": "Czarne od razu wybierają skorupę Pirc, oddając centrum za kontrgrę.",
-     "3": "Czarne szybko kończą fianchetto i patrzą na twoje centrum.",
-     "5": "Czarne wspierają późniejsze …e5 i utrzymują e5 pod kontrolą, utrudniając twoje ulubione posunięcie.",
-     "7": "Czarne rozwijają się i uniemożliwiają natychmiastową ekspansję centralną; kontynuuj skorupę zamiast forsować sprawy.",
-     "9": "Czarne roszują, nim wybiorą centralny przełom. Twój król też powinien osiągnąć bezpieczeństwo.",
-     "11": "Czarne atakują centrum z flanku i przygotowują grę boczną; odpowiedz spokojnie na przełamanie i najpierw dokończ roszadę.",
-     "13": "Czarne rozwijają się i zwiększają presję na d4. Odpowiedzią nie jest e5 w ścianę, lecz przełamanie d5, zanim presja zacznie się liczyć."
-    },
-    "6": {
-     "1": "Czarne od razu wybierają skorupę Pirc, oddając centrum za kontrgrę.",
-     "3": "Czarne szybko kończą fianchetto i patrzą na twoje centrum.",
-     "5": "Czarne wspierają późniejsze …e5 i utrzymują e5 pod kontrolą, utrudniając twoje ulubione posunięcie.",
-     "7": "Czarne rozwijają się i uniemożliwiają natychmiastową ekspansję centralną; kontynuuj skorupę zamiast forsować sprawy.",
-     "9": "Czarne roszują, nim wybiorą centralny przełom. Twój król też powinien osiągnąć bezpieczeństwo.",
-     "11": "Czarne atakują centrum z flanku i przygotowują grę boczną; odpowiedz spokojnie na przełamanie i najpierw dokończ roszadę.",
-     "13": "Czarne rozwijają się i zwiększają presję na d4. Odpowiedzią nie jest e5 w ścianę, lecz przełamanie d5, zanim presja zacznie się liczyć."
-    }
-   }
   }
- },
- "systems": {
-  "kings-indian-attack": {
-   "name": "Atak Indyjski Króla",
-   "tagline": "Buduj skorupę, wybierz e5 lub d4, atakuj króla"
-  }
- }
 }

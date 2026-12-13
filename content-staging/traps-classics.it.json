@@ -1,904 +1,304 @@
 {
-  "lessons": {
-    "traps-classics-classic-a": {
-      "title": "I matti lampo e come fermarli",
-      "intro": "Cinque colpi bassi che ogni principiante prova o subisce: il matto dello scolaretto, il matto del folle, la donna avventata, il Parham e la difesa Damiano. Gioca ognuno con la mano, impara il segnale d'allarme, la punizione e la via sicura.",
-      "steps": [
-        "La donna e l'alfiere bianchi mirano entrambi a f7; Dxf7 è matto perché solo il re difende quella casa e l'alfiere protegge la donna. Attento a donna e alfiere che convergono su f7 prima della quarta mossa. Evitalo con …g6, che scaccia la donna dalla diagonale prima di sviluppare …Cf6.",
-        "Matto dello scolaretto: gioca il trappolatore. Porta fuori la donna presto e guarda cosa caccia davvero.",
-        "Tocca al nero. Prima di muovere, cosa dovrebbe allarmarlo di più?",
-        "I neri hanno cacciato la tua donna e dimenticato il punto. Chiudi.",
-        "Ora la sedia della vittima: segui le frecce mentre il Nero spegne il matto facile e tiene una buona partita.",
-        "Il Bianco ha spinto i pedoni f e g, e la diagonale e1–h4 è scoperta: …Dh4 è matto perché nulla può catturare la donna né sbarrarle la strada. Attento a f3 e g4 giocate insieme nelle prime mosse: quella coppia è tutto il segnale. Evitalo non muovendo mai entrambi i pedoni; un cavallo in f3 copre h4.",
-        "Matto del folle: sei il nero e punisci le due peggiori mosse di pedone degli scacchi.",
-        "I bianchi stanno per spingere g4. Perché è così pericoloso per loro?",
-        "I bianchi hanno appena spinto il pedone g. Punisci la peggior apertura degli scacchi.",
-        "La via della vittima: ti piacciono i pedoni laterali? Bene: ecco come il Bird protegge il re.",
-        "Il Bianco ha mosso la donna tre volte e sviluppato poco; …Cd4 attacca lei e il pedone c2 insieme, così l'intera incursione costa tempo o materiale. Attento a un avversario che muove sempre lo stesso pezzo: ogni mossa di donna in più è un tempo che guadagni. Evitalo, col Bianco, sviluppando i pezzi e lasciando la donna a casa.",
-        "La Donna errante continua a muoversi invece di sviluppare: sei il Nero e guadagni tempi finché l’incursione della donna non fallisce.",
-        "Il Bianco vuole fare un’altra mossa di donna, Qb3. Perché la donna dovrebbe già essere preoccupata?",
-        "Punisci l’ultimo tentativo della donna di restare attiva.",
-        "Con il Bianco, la strada sicura è imbarazzantemente semplice: sviluppa i pezzi e lascia la donna a casa.",
-        "La donna in h5 e l'alfiere in c4 si incontrano su f7; …Cf6 sembra cacciare la donna, ma non difende nulla e Dxf7 è matto prima. Attento alla coppia donna-alfiere allineata su f7 mentre il tuo cavallo è ancora in g8. Evitalo con …g6 prima: …Cf6 solo dopo aver scacciato la donna.",
-        "L'attacco Parham: i bianchi portano fuori la donna alla seconda mossa. Contro un …Cf6 distratto, la stessa debolezza di f7 ritorna.",
-        "La donna bianca è in h5 e il Nero vuole giocare …Cf6. Cosa c'è di sbagliato in questa mossa di cavallo?",
-        "La donna del Parham aspettava proprio questo. Dai il matto.",
-        "Da vittima: il nero non gioca mai …Cf6 finché f7 pende. Ecco come smussare il Parham con solidità.",
-        "Il …f6 del Nero ha aperto la diagonale h5–e8: lo scacco di donna ha forzato …g6, Dxe5+ ha forcheggiato re e torre e Dxh8 incassa. Attento a chi difende e5 col pedone f: la diagonale verso il suo re si spalanca. Evitalo difendendo e5 con …Cc6, un pezzo, mai il pedone f.",
-        "Difesa Damiano: il nero difende e5 con …f6, la mossa che apre la diagonale h5–e8. Sei il bianco: prendi il pedone e la torre dietro.",
-        "Il nero ha giocato …f6 per difendere e5. Perché è un errore classico?",
-        "Il nero ha bloccato e difeso tutto il possibile. Incassa la torre.",
-        "Ora la vittima: sei il nero e rifiuti …f6. Ecco la struttura italiana calma che tiene il re al sicuro."
-      ],
-      "why": {
-        "2": "f7 è il punto debole di ogni posizione iniziale: solo il re lo difende. Quando due pezzi nemici lo prendono di mira, devi occupartene prima di tutto.",
-        "3": "Dxf7 è matto: l'alfiere difende la donna e il re non ha case né catture. Un …Cf6?? distratto ha chiuso la partita alla quarta mossa.",
-        "7": "I pedoni f2, g2 e h2 formano lo scudo del re. Muovi presto i pedoni f e g e la diagonale verso il tuo re è nuda: una donna in h4 dà matto all'istante.",
-        "8": "…Dh4 è scacco matto alla seconda mossa: nulla copre h4, nulla può bloccare in g3 né catturare la donna. Non toccare mai f3 e g4 insieme.",
-        "12": "Il Bianco ha passato l’apertura a muovere un solo pezzo. Il calmo sviluppo del Nero significa che ogni ulteriore mossa di donna può essere contrastata guadagnando un tempo, a cominciare da Nd4.",
-        "13": "Nd4 attacca contemporaneamente la donna e il pedone c2. Il Bianco perde altro tempo — spesso anche il pedone — mentre il vantaggio di sviluppo del Nero diventa decisivo.",
-        "17": "La donna in h5 e l'alfiere in c4 mirano entrambi a f7. Un cavallo in f6 non fa nulla per quella casa: Dxf7 è matto, perché il re è l'unico difensore e l'alfiere copre le case di fuga.",
-        "18": "Dxf7#: l'alfiere c4 difende la donna e copre g8, e la donna bianca copre anche e8 e g7: il re nero non ha dove andare.",
-        "22": "Il pedone f è la guardia del corpo del re. Spingerlo presto apre un buco sulla diagonale h5–e8, e qualsiasi scacco di donna lì diventa letale. La difesa Damiano è l'esempio da manuale.",
-        "23": "Dxh8: la torre h8 non ha mai avuto difensori. Il bianco vince una torre netta e il re nero resta spifferato: …f6 era semplicemente perdente."
-      },
-      "options": {
-        "2": [
-          "Due pezzi bianchi mirano già a f7, difeso solo dal re",
-          "L'uscita precoce della donna bianca è innocua, il Nero può semplicemente continuare a sviluppare",
-          "Il pedone e5 è in presa, il Nero deve difenderlo prima di tutto"
-        ],
-        "7": [
-          "f3 e g4 tolgono ogni difensore dalla diagonale e1–h4 verso il loro re",
-          "Perde il pedone g4, ma la colonna g aperta darà gioco alla torre bianca in seguito",
-          "Costa al Bianco il diritto di arroccare, dato che lo scudo del re è sparito"
-        ],
-        "12": [
-          "La donna è esposta e Nd4 può colpire sia lei sia il pedone c2",
-          "Il Bianco sta vincendo perché la donna controlla tutta la scacchiera",
-          "Il Nero dovrebbe farsi prendere dal panico perché f7 subirà matto alla mossa successiva"
-        ],
-        "17": [
-          "Attacca la donna ma lascia f7 difeso solo dal re: Dxf7#",
-          "Niente: sviluppa guadagnando tempo e costringe la donna a ritirarsi",
-          "Il cavallo va in e7, da dove potrà poi sostenere …g6 e …d5"
-        ],
-        "22": [
-          "Apre la diagonale h5–e8 verso il re e indebolisce e6 e g6",
-          "Costa al Nero il diritto di arroccare, perché si è mosso un pedone del re",
-          "Blocca la diagonale migliore dell'alfiere f8 e lo seppellisce dietro i pedoni"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "Prendi il centro e apri donna e alfiere f1.",
-          "2": "Dh5 attacca e5 e punta già f7: rozzo, ma questa è l'esca.",
-          "4": "Ac4 si unisce alla donna: due pezzi mirano alla casa più debole, f7.",
-          "6": "I neri hanno appena commesso l'errore: il cavallo non blocca nulla. Prendi f7: matto, perché solo il re la difendeva."
-        },
-        "4": {
-          "1": "Rispondi a e4 con e5: pari quota del centro, sempre sano.",
-          "3": "…Cc6 difende e5 e sviluppa. Non farti mai prendere dal panico per un'incursione della donna: difendi ciò che attacca.",
-          "5": "…g6 scaccia la donna dalla diagonale di f7 e prepara il tuo fianchetto: calmo e forte.",
-          "7": "…Cf6 ora: sviluppa, attacca di nuovo la donna, e f7 resta difeso dalla tua donna. Sei già meglio."
-        },
-        "6": {
-          "1": "…e5 prende il centro e, soprattutto, apre la strada della donna verso h4.",
-          "3": "…Dh4 è matto: la diagonale del re è spalancata, nulla può bloccare o catturare."
-        },
-        "9": {
-          "0": "f4 è una vera apertura, ma nota: non espone mai il tuo re; i pedoni g e h restano a casa.",
-          "2": "Cf3 difende h4, la casa esatta di cui la donna del matto del folle ha bisogno, mentre sviluppi.",
-          "4": "e3 apre l'alfiere e mantiene la casa compatta: non si apre mai alcuna diagonale verso il tuo re."
-        },
-        "11": {
-          "1": "…e5 occupa il centro senza temere la donna uscita presto.",
-          "3": "…Nc6 difende e5 e guadagna un tempo mentre il Bianco continua a cacciare pedoni.",
-          "5": "…g6 scaccia la donna mantenendo solida ogni mossa del Nero.",
-          "7": "…Nf6 sviluppa con un altro attacco: il Bianco ha già speso tre mosse per la donna."
-        },
-        "14": {
-          "0": "e4 è la normale rivendicazione del centro.",
-          "2": "Nf3 sviluppa e attacca e5: non serve alcuna incursione della donna.",
-          "4": "Bc4 sviluppa un secondo pezzo e lascia la donna a casa."
-        },
-        "16": {
-          "0": "e4 come sempre: il Parham è una sortita di donna innestata su un inizio normale.",
-          "2": "Dh5 è il Parham: pressione facile su e5 e f7 prima dello sviluppo.",
-          "4": "Ac4 monta la solita mira a due pezzi su f7: la stessa rete dello scolaretto.",
-          "6": "…Cf6?? attacca la donna ma lascia f7 al solo re: Dxf7 è matto."
-        },
-        "19": {
-          "3": "…Cc6 ancora: il cavallo sviluppa e copre e5: niente panico, niente debolezze.",
-          "5": "…g6 prima di …Cf6: l'alfiere ha una casa e f7 guadagna un secondo difensore.",
-          "7": "…Cf6 ora: con l'alfiere fianchettato, f7 è difeso dalla donna e il re non è solo.",
-          "9": "…Cd4! è la mossa chiave: attacca la donna e copre f7, niente matto facile."
-        },
-        "21": {
-          "2": "Cf3 attacca subito e5: il nero deve decidere come difenderlo.",
-          "4": "Cxe5! prende l'esca: il pedone era «difeso» da un pedone che ora apre la diagonale verso il re.",
-          "6": "Dh5+! Il punto: il pedone f ha lasciato nuda h5–e8; la donna dà scacco e punta e5.",
-          "8": "Dxe5+ forchetta re-torre: la torre h8 non ha difensore né nascondiglio.",
-          "10": "Dxh8 vince la torre: la trappola ha incassato una torre intera."
-        },
-        "24": {
-          "1": "…e5: normale, nessuna debolezza creata.",
-          "3": "…Cc6 difende e5 con un pezzo: mai con il pedone f.",
-          "5": "…Ac5 sviluppa e punta il tuo f2: contrattacco invece di debolezza.",
-          "7": "…Cf6 completa lo sviluppo: il re può arroccare e il pedone f non si è mai mosso."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "I neri ti imitano e prendono la loro parte di centro: del tutto naturale.",
-          "3": "…Cc6 difende e5 e sviluppa: la risposta ovvia, e buona.",
-          "5": "…Cf6?? attacca la donna ma dimentica f7: l'errore su cui si basa tutta la trappola."
-        },
-        "4": {
-          "0": "I bianchi vogliono il centro e linee aperte per donna e alfiere.",
-          "2": "L'incursione della donna colpisce e5 e f7 insieme: sperano che tu vada nel panico o sbagli.",
-          "4": "L'alfiere si unisce: f7 è doppiamente bersagliata. Sono a un passo falso tipo …Cf6?? dal matto.",
-          "6": "La donna indietreggia ma continua a colpire f7: sognano ancora il tuo …Cf6?? al momento sbagliato."
-        },
-        "6": {
-          "0": "f3 indebolisce la diagonale e1–h4 e non sviluppa nulla: mossa inutile, ma non ancora fatale.",
-          "2": "g4?? muove un pedone laterale quando la diagonale era già debole: l'errore perdente stesso."
-        },
-        "9": {
-          "1": "I neri prendono il centro: l'avversario gioca normale, nulla da temere ancora.",
-          "3": "Il cavallo si sviluppa verso il centro: guarda cosa punta, ma la tua casa è solida."
-        },
-        "11": {
-          "0": "e4 è normale; solo la sortita della donna è sospetta.",
-          "2": "Qh5 colpisce e5 e f7 prima che il Bianco abbia sviluppato alcunché.",
-          "4": "Bc4 mantiene viva l’illusione del matto facile.",
-          "6": "Qf3 indietreggia, ma la donna è ancora esposta.",
-          "8": "Qb3 è una mossa di donna di troppo: la donna abbandona il centro e perde la casa c2."
-        },
-        "14": {
-          "1": "…e5 risponde simmetricamente in centro.",
-          "3": "…Nc6 difende e sviluppa.",
-          "5": "…Bc5 sviluppa attivamente."
-        },
-        "16": {
-          "1": "…e5 è normale e buono: il nero non ha ancora motivo di temere la donna precoce.",
-          "3": "…Cc6 sviluppa e difende e5: la risposta calma e corretta.",
-          "5": "…Cf6?? sembra sviluppo naturale ma ignora f7: l'abitudine fatale."
-        },
-        "19": {
-          "2": "La donna bianca esce alla seconda mossa: il marchio del Parham, puntando f7.",
-          "4": "Ac4 aggiunge il secondo attaccante su f7: la rete dello scolaretto si riforma.",
-          "6": "Df3 mantiene la mira su f7: i bianchi sperano ancora in un …Cf6 imprudente.",
-          "8": "Db3 abbandona il matto facile e inizia il gioco vero: proprio ciò che vuoi."
-        },
-        "21": {
-          "1": "…e5 è normale: la partita è ancora del tutto sana.",
-          "3": "…f6?? «difende» e5 ma toglie l'unico guardiano dalla diagonale h5–e8: il difetto fatale.",
-          "5": "…fxe5 cattura il cavallo: ingordigia naturale, e ora la donna arriva con scacco.",
-          "7": "…g6 blocca lo scacco ma indebolisce f6 ed e6: la donna ha più bersagli.",
-          "9": "…De7 difende e5 e propone lo scambio: il miglior tentativo, ma perde la torre."
-        },
-        "24": {
-          "0": "I bianchi aprono con e4 e vogliono una rapida iniziativa.",
-          "2": "Cf3 colpisce subito e5: devi difenderlo senza allentare il re.",
-          "4": "Ac4 punta al tuo f2: la debolezza specchio. Guarda la tua casa debole.",
-          "6": "c3 prepara d4: i bianchi costruiscono un centro e mantengono il re flessibile.",
-          "8": "d3 è una mossa tranquilla di consolidamento: posizione equilibrata, niente trucchi facili."
-        }
-      }
-    },
-    "traps-classics-classic-b": {
-      "title": "Matti nascosti in bella vista",
-      "intro": "Cinque schemi che ogni settimana intrappolano i giocatori di club: il matto del fianchetto, la traversa di fondo, la rottura del pin di Legal, il b2 avvelenato e il matto soffocato in f7. Vedi il segnale, scatta e conosci la via sicura.",
-      "steps": [
-        "Ah6 cambia l'alfiere del fianchetto; dopo …Axh6 Dxh6 la donna bianca sta accanto al tuo re e nulla difende le case scure attorno a g7. Attento ad Ae3 e Dd2 allineati verso h6 mentre arrocchi dietro il fianchetto. Evitalo con …e5 prima di arroccare, così la lotta al centro tiene occupato il Bianco.",
-        "Il fianchetto sembra sicuro finché non si scambia l'alfiere camposcuro. Gioca bianco e metti Ah6.",
-        "Il nero deve rispondere ad Ah6. Perché prendere l'alfiere con …Axh6 è un errore perdente?",
-        "Il nero ha preso l'alfiere. Punisca le case scure.",
-        "Da nero: non arroccare verso Ah6. Colpisci il centro con …e5 prima e le case scure restano coperte.",
-        "Il sacrificio di donna Dd8+ trascina via da f8 l'unica torre in difesa, e Txd8 è matto perché i pedoni f7, g7 e h7 murano il re. Attento a un re arroccato senza bocca d'aria e con una sola torre a guardia dell'ultima traversa. Evitalo con un …h6 precoce, che dà al re una casa di fuga.",
-        "Matto di traversa in apertura: entrambi arroccano, ma la traversa nera è tenuta da una sola torre. Impara lo schema prima che ti accada.",
-        "La donna e la torre bianche affrontano il re nero arroccato. Qual è il segnale d'allarme?",
-        "Dai il matto di traversa.",
-        "Da nero: arrocca, poi dai aria al re con …h6 prima che la traversa diventi un bersaglio.",
-        "Cxe5 ignora l'inchiodatura: se …Axd1, Axf7+ spinge il re in e7 e Cd5 è matto. Attento al tuo alfiere che inchioda il cavallo f3 mentre l'alfiere c4 e il cavallo c3 bianchi mirano a f7 e d5. Evitalo sviluppando con …Cc6 e …Ae7 invece dell'inchiodatura precoce …Ag4.",
-        "Lo schema di Légal: il Nero inchioda il tuo cavallo f3 con …Bg4. Tu spezzi l’inchiodatura offrendo la donna.",
-        "Il Nero ha inchiodato il cavallo f3 e ha sprecato un tempo. Perché Nxe5! è forte?",
-        "Spezza l’inchiodatura e infliggi il matto di Légal se il Nero cattura la donna.",
-        "Da nero: non inchiodare mai con …Ag4 nello schema di Legal. …Ae7 sviluppa tranquillo e tiene al sicuro la donna.",
-        "La donna nera ha preso b2 in fondo al campo bianco; Cc3 chiude le sue uscite e Tb1 segue guadagnando tempo, così la donna resta senza case. Attento a una donna che prende b2 quando un cavallo bianco può arrivare in c3 alla mossa successiva. Evitalo con …Db6 dopo lo scacco, tenendo la donna fuori dalla gabbia.",
-        "Il b2 avvelenato: la donna nera prende il pedone e Cc3 chiude la gabbia.",
-        "Il nero ha appena preso b2. Perché quel pedone è una trappola e non un pasto gratis?",
-        "Chiudi la gabbia. Quale mossa intrappola la donna nera?",
-        "Da nero: dopo …Db4+ non prendere b2. …Db6 arretra e tiene in vita la donna.",
-        "Dopo che Axf7+ ha spinto il re in e7, Cd5 è matto: i cavalli e l'alfiere coprono ogni casa di fuga e i pezzi neri bloccano il resto. Attento a una donna offerta gratis mentre i cavalli bianchi mirano a d5 e l'alfiere a f7. Evitalo non prendendo mai quella donna: sviluppa con …Ae7 invece di inchiodare.",
-        "Il matto soffocato: la stessa linea di Légal, ma ora osserva la posizione finale — il re nero sepolto sotto i propri pezzi.",
-        "Il Nero ha catturato la donna e il re è in e7. Qual è l’idea di matto?",
-        "Infliggi il matto soffocato.",
-        "Da nero: non prendere mai la donna in questo schema. Prima …Ae7, e il matto soffocato non arriva mai."
-      ],
-      "why": {
-        "2": "Il re fianchettato non ha più difensori delle case scure. Dopo …Axh6 Dxh6, il bianco minaccia Dg7# e il nero deve cedere materiale o il re: lo scambio degli alfieri è la trappola, non la cura.",
-        "3": "Dxh6! minaccia Dg7#. Il nero deve fermarlo con …Cg4 o …e5, ma le case scure sono già fatalmente deboli: l'alfiere del fianchetto era l'unico guardiano.",
-        "7": "Un re in arrocco senza luft e con una sola torre sulla traversa è un bersaglio di matto. Dd8+! Txd8 Txd8#: la torre è deviata e il re non scappa.",
-        "8": "Dd8+! costringe la torre a lasciare f8. Dopo Txd8, Txd8# è matto: il re non ha fuga e la torre controlla tutta la traversa.",
-        "12": "Un’inchiodatura sulla donna non è un’inchiodatura assoluta. Nxe5! la spezza e, se il Nero cattura la donna, Bxf7+ e Nd5# danno matto. La «donna gratis» è l’esca.",
-        "13": "Nxe5! offre la donna. Se il Nero accetta, Bxf7+ Ke7 Nd5# è matto; rifiutare lascia comunque il Bianco in posizione migliore.",
-        "17": "b2 sembra libero perché il bianco lo ha permesso. Dopo Cc3!, il cavallo copre d5 e b5, la torre colpisce b1 e la donna non ha case sicure: il pedone era esca.",
-        "18": "Cc3! è la gabbia: copre d5 e b5, prepara Tb1 e la donna non ha case sicure. Il pedone b2 non era mai gratis.",
-        "22": "Il re nero è intrappolato dalla propria donna, dall’alfiere e dai pedoni. Con Nd5# non serve coprire ulteriormente la casa del re: ogni fuga è occupata o controllata.",
-        "23": "Nd5#: il cavallo attacca il re e ogni casa di fuga è bloccata dai pezzi dello stesso Nero. Il sacrificio di donna è stato la chiave che ha aperto la gabbia."
-      },
-      "options": {
-        "2": [
-          "Segue Dxh6, che vince l'alfiere e lascia le case scure fatalmente deboli",
-          "Niente: cambiare gli alfieri alleggerisce sempre la difesa di una posizione ristretta",
-          "Apre la colonna h, così la torre bianca può spostarsi in h3 e dare matto in h7"
-        ],
-        "7": [
-          "La traversa è tenuta solo dalla torre: Dd8+! la devia e Txd8 dà matto",
-          "La donna in d5 è in presa, quindi il Nero dovrebbe cambiare le torri e rilassarsi",
-          "Il Nero ha un pedone in meno, quindi il vero pericolo è il finale perso che lo attende"
-        ],
-        "12": [
-          "L’inchiodatura riguarda solo la donna: Nxe5! funziona e dopo …Bxd1 Bxf7+ Ke7 Nd5# è matto",
-          "I cavalli non possono mai essere inchiodati, quindi Cxe5 vince semplicemente un pedone centrale gratis",
-          "L'alfiere nero in g4 è in presa, quindi Cxe5 lo attacca solo una seconda volta"
-        ],
-        "17": [
-          "Cc3! segue e la donna non ha scampo: b2 era l'esca",
-          "Il pedone era difeso dall'alfiere d2, quindi il Nero ha appena perso materiale",
-          "Il Bianco può vincere subito la donna con Db1, prima che si ritiri"
-        ],
-        "22": [
-          "Nd5# — il cavallo copre ogni fuga e il re è soffocato dai propri pezzi",
-          "Dd5 recupera subito il materiale e lascia al Bianco un sano pedone in più",
-          "Il Bianco deve prima salvare il cavallo e5, perché il Nero minaccia …dxe5"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "e4 prende il centro e apre entrambi gli alfieri.",
-          "2": "d4 costruisce il grande centro: il giocatore di Pirc fianchetterà contro di esso.",
-          "4": "Cc3 sostiene e4 e prepara d5 contro …e5.",
-          "6": "Ae3 sviluppa e sorveglia la grande diagonale: l'alfiere sarà scambiato.",
-          "8": "Dd2 collega le torri e punta a h6: la casa del matto.",
-          "10": "Ah6! offre l'alfiere: se …Axh6, Dxh6 e Dg7 è matto."
-        },
-        "4": {
-          "1": "…d6: normale sviluppo del Pirc.",
-          "3": "…Cf6 controlla e4.",
-          "5": "…g6 prepara il fianchetto.",
-          "7": "…Ag7 lo completa.",
-          "9": "…e5! è la mossa chiave: colpisci d4 prima di arroccare e Ah6 non ha bersagli."
-        },
-        "6": {
-          "0": "e4 e Cf3 prendono il centro.",
-          "4": "Ac4 punta a f7: normale sviluppo italiano.",
-          "6": "O-O mette il re al sicuro prima che il centro si apra.",
-          "8": "d3 sostiene e4 e apre l'alfiere c1: un italiano tranquillo."
-        },
-        "9": {
-          "1": "…e5: normale.",
-          "3": "…Cc6 sviluppa.",
-          "5": "…Ac5 sviluppa.",
-          "7": "…Cf6 sviluppa.",
-          "9": "…h6! è la mossa chiave: dà luft al re e uccide ogni idea di traversa."
-        },
-        "11": {
-          "0": "e4 occupa il centro.",
-          "2": "Nf3 sviluppa e attacca e5.",
-          "4": "Bc4 punta su f7 — la solita casa debole.",
-          "6": "Nc3 sviluppa e prepara discretamente il sacrificio di donna."
-        },
-        "14": {
-          "1": "…e5: normale.",
-          "3": "…Cc6 sviluppa.",
-          "5": "…Ae7! è la mossa chiave: sviluppa senza il pin …Ag4.",
-          "7": "…d6 è solido."
-        },
-        "16": {
-          "0": "d4 prende il centro: il nero proverà l'Englund.",
-          "2": "dxe5 accetta il pedone: l'esca è posata.",
-          "4": "Cf3 sviluppa e sorveglia la donna.",
-          "6": "Af4 sviluppa e tiene b2 coperto, per ora.",
-          "8": "Ad2 blocca lo scacco e lascia b2 come unico pedone in presa: la trappola.",
-          "10": "Cc3! chiude la gabbia: la donna in b2 non ha case sicure."
-        },
-        "19": {
-          "1": "…e5: il gambetto.",
-          "3": "…Cc6 sviluppa.",
-          "5": "…De7 punta e5.",
-          "7": "…Db4+ è lo scacco.",
-          "9": "…Db6! è la mossa chiave: arretra prima che Cc3 imprigioni la donna."
-        },
-        "21": {
-          "0": "e4 occupa il centro.",
-          "2": "Nf3 sviluppa e attacca e5.",
-          "4": "Bc4 punta su f7.",
-          "6": "Nc3 sviluppa.",
-          "8": "Nxe5! ignora l’inchiodatura — la donna è il prezzo.",
-          "10": "Bxf7+! costringe il re a uscire; il cavallo arriverà in d5.",
-          "12": "Nd5# — il matto soffocato: il re non ha case né catture."
-        },
-        "24": {
-          "1": "…e5: normale.",
-          "3": "…Cc6 sviluppa.",
-          "5": "…Ae7! è la mossa chiave: niente pin, niente presa di donna, niente matto.",
-          "7": "…d6 è solido."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "…d6 prepara …g6 e …Ag7: il piano ipermoderno.",
-          "3": "…Cf6 sviluppa e controlla e4: naturale, ma il re arroccherà verso le case scure.",
-          "5": "…g6 avvia il fianchetto: l'alfiere fisserà la grande diagonale.",
-          "7": "…Ag7 completa il fianchetto: il re sembra sicuro, ma g7 e h6 sono molli.",
-          "9": "…O-O arrocca verso l'Ah6 che arriva: la mossa più naturale e più pericolosa."
-        },
-        "4": {
-          "0": "Il bianco prende il centro e punta al tuo re.",
-          "2": "d4 costruisce il grande centro: il tuo fianchetto sarà messo alla prova.",
-          "4": "Cc3 sostiene e4: il centro cresce.",
-          "6": "Ae3 punta la grande diagonale: l'alfiere vuole scambiare.",
-          "8": "Dd2 punta a h6: la casa del matto. Non arroccare verso di essa."
-        },
-        "6": {
-          "1": "…e5: normale.",
-          "3": "…Cc6 sviluppa.",
-          "5": "…Ac5 sviluppa e punta f2: la debolezza specchio.",
-          "7": "…Cf6 sviluppa.",
-          "9": "…O-O arrocca, ma la traversa ora ha un solo difensore."
-        },
-        "9": {
-          "0": "Il bianco prende il centro.",
-          "4": "Ac4 punta a f7.",
-          "6": "O-O mette al sicuro il re bianco.",
-          "8": "d3 è una mossa italiana tranquilla. Il bianco è pronto a caricare la colonna d: la traversa è il tuo punto debole."
-        },
-        "11": {
-          "1": "…e5 è normale.",
-          "3": "…d6 è solido ma passivo.",
-          "5": "…Bg4 inchioda il cavallo f3 — l’esca.",
-          "7": "…h6 spende un tempo invece di sviluppare, e l’inchiodatura diventa fatale."
-        },
-        "14": {
-          "0": "Il bianco prende il centro.",
-          "4": "Ac4 punta a f7.",
-          "6": "d4 costruisce il centro: niente tattiche facili."
-        },
-        "16": {
-          "1": "…e5 è il gambetto Englund: un pedone per l'attività.",
-          "3": "…Cc6 sviluppa e punta d4.",
-          "5": "…De7 punta il pedone e5 e prepara …Db4+.",
-          "7": "…Db4+ dà scacco e colpisce b2: la presa ingorda è a un passo.",
-          "9": "…Dxb2 prende il pedone avvelenato: la donna è ora in territorio nemico."
-        },
-        "19": {
-          "0": "Il bianco prende il centro.",
-          "2": "dxe5 accetta il gambetto.",
-          "4": "Cf3 sviluppa.",
-          "6": "Af4 sviluppa e sorveglia b2.",
-          "8": "Ad2 blocca lo scacco."
-        },
-        "21": {
-          "1": "…e5 è normale.",
-          "3": "…d6 prepara …Bg4.",
-          "5": "…Bg4 inchioda e spera di guadagnare la donna.",
-          "7": "…h6 spreca il tempo che il Nero avrebbe dovuto usare per lo sviluppo.",
-          "9": "…Bxd1 cattura la donna — l’esca viene ingoiata intera.",
-          "11": "…Ke7 è forzata nella rete del cavallo."
-        },
-        "24": {
-          "0": "Il bianco prende il centro.",
-          "4": "Ac4 punta a f7.",
-          "6": "d4 costruisce il centro."
-        }
-      }
-    },
-    "traps-classics-flank": {
-      "title": "Trappole nelle aperture di fianco",
-      "intro": "La Bird, la Grob, l'Inglese, l'Attacco Est Indiana e la Larsen nascondono morsi tattici a buon mercato dietro mosse di fianco tranquille. Gioca l'esca, individua il segnale d'allarme, fai scattare la trappola, poi ripassa la via sicura.",
-      "steps": [
-        "La donna nera dà scacco in h4, l’alfiere sfonda in g3 e Qxg3 è matto perché 1.f4 ha spogliato la diagonale e1–h4. Attento a una casa h4 scoperta mentre un alfiere nero sta già in d6. Evitalo con Nf3, che copre h4 prima di qualsiasi altra mossa.",
-        "Gioca le mosse di chi prepara la trappola. Osserva come risposte dall'aspetto ordinario creano la debolezza tattica.",
-        "Il Bianco vuole la naturale Nc3. Cosa dovrebbe far suonare l'allarme?",
-        "Il Bianco ha sviluppato il cavallo sbagliato. Punisci la diagonale aperta.",
-        "Ora la strada sicura col Bianco: prima Nf3, perché coprire h4 conta più che tenere entrambi i pedoni.",
-        "L’alfiere g2 percorre la grande diagonale fino a b7 e attacca la torre a8, perché …Bxg4 ha allontanato l’alfiere c8 e …dxc4 ha tolto l’ultimo tappo. Attento al tuo alfiere c8 che lascia casa mentre un alfiere bianco fissa la grande diagonale. Evitalo con …c6, tappando la diagonale prima di prendere in c4.",
-        "Gioca le mosse di chi prepara la trappola. Osserva come risposte dall'aspetto ordinario creano la debolezza tattica.",
-        "Il Nero può vincere un secondo pedone con dxc4. Perché quella cattura è sospetta?",
-        "Il Nero ha svuotato la grande diagonale. Saccheggia il lato di donna.",
-        "Col Nero, il tappo è tutto: c6 tiene chiuso b7 e lascia al Bianco la cattiva posizione del Grob.",
-        "…Qe7 inchioda l’avido cavallo e5 al re bianco sulla colonna e aperta, e il cavallo d4 copre le sue case di fuga. Attento a un cavallo nero in d4 accanto a un pedone e5 gratis mentre il tuo re è ancora in e1. Evitalo cambiando prima con Nxd4 e lasciando stare e5.",
-        "Gioca le mosse di chi prepara la trappola. Osserva come risposte dall'aspetto ordinario creano la debolezza tattica.",
-        "Il Bianco vede un pedone e5 gratuito. Quale caratteristica nascosta lo rende velenoso?",
-        "Il Bianco ha preso e5. Inchioda il cavallo avido.",
-        "Ora difendi con il Bianco: rispondi al cavallo in d4 cambiandolo, e non prendere mai il pedone e5.",
-        "Ne5 libera f3, così l’alfiere g2 mira attraverso il cavallo e4 all’alfiere scoperto in b7; il cavallo non può muoversi senza perdere b7. Attento al tuo cavallo che atterra in e4 tra due alfieri sulla grande diagonale. Evitalo arroccando e lasciando stare il pedone e4.",
-        "Gioca le mosse di chi prepara la trappola. Osserva come risposte dall'aspetto ordinario creano la debolezza tattica.",
-        "Il Nero può prendere il pedone e4 con il cavallo. Perché questo dovrebbe preoccupare il Nero?",
-        "Il Nero ha ingoiato il pedone e4. Sfrutta l'inchiodatura sulla grande diagonale.",
-        "Col Nero, la regola dell’Attacco Est-Indiano è semplice: contro il fianchetto, arrocca prima e non prendere mai il pedone e4.",
-        "Qg4 si unisce al cavallo f5 contro g7; dopo il forzato …g6, Nh6 è matto. Attento a un cavallo bianco in f5 e a una strada libera per la donna verso g4 mentre riprendi lontano dall’ala di re. Evitalo con …Qxd5, che tiene la donna vicina al tuo re.",
-        "Gioca le mosse di chi prepara la trappola. Osserva come risposte dall'aspetto ordinario creano la debolezza tattica.",
-        "Il Nero vuole la ripresa automatica Nxd5. Qual è il segnale d'allarme tattico?",
-        "Il Nero ha ripreso in d5. Scatena il matto della Larsen.",
-        "Ora salva il Nero: Qxd5 è l'unica ripresa che rispetta la rete di matto nascosta del Bianco."
-      ],
-      "why": {
-        "2": "Dopo 1.f4 la diagonale e1–h4 è tutta la posizione. Se Nf3 non copre h4, lo scacco di donna e l'alfiere in d6 trasformano i pedoni in più in un matto forzato.",
-        "3": "Qh4+ forza g3, Bxg3+ squarcia lo scudo e Qxg3 è matto. Il Gambetto From è un attacco diretto alla mossa f4 stessa.",
-        "7": "La Grob è un'esca. Una volta che l'alfiere c8 lascia casa, b7 e a8 non hanno difensore; catturare in c4 rimuove anche l'unico pedone che blocca l'alfiere in g2.",
-        "8": "Bxb7 attacca la torre in a8 attraverso una scacchiera che il Nero ha dimenticato di proteggere. Il pedone g gratuito è costato al Nero tutto il lato di donna.",
-        "12": "Dopo Qe7 il cavallo in e5 è inchiodato sulla colonna e aperta. Non ha ritirata sicura, e una cattura avida trasforma l'idea attiva Nd5 del Bianco in un pezzo perso.",
-        "13": "Qe7 inchioda il cavallo al re lungo la colonna e. Il cavallo non può muoversi legalmente, e il Nero lo rivince con una posizione schiacciante.",
-        "17": "Dopo Nxe4 il cavallo si trova tra gli alfieri in g2 e b7. Ne5 libera la via, approfondisce l'inchiodatura, e il Nero non può salvare entrambi i pezzi.",
-        "18": "Ne5 sgombera la diagonale con tempo. Il cavallo in e4 non può muoversi senza perdere l'alfiere in b7, quindi il Nero perde materiale.",
-        "22": "Dopo Nxd5 la donna può arrivare in g4. Il Nero non può sia difendere g7 sia gestire il matto di Nh6, quindi la ripresa perde per forza.",
-        "23": "Qg4 colpisce g7, e dopo il forzato g6 il cavallo arriva in h6 dando matto. L'innocente ripresa ha rimosso l'ultimo difensore utile."
-      },
-      "options": {
-        "2": [
-          "La diagonale del re è scoperta, quindi Qh4+ forza il crollo fatale della catena di pedoni",
-          "Il Bianco è in ritardo di sviluppo, quindi il Nero dovrebbe semplicemente arroccare e aspettare",
-          "L'alfiere d6 è mal piazzato e dovrebbe tornare in e7 per stare al sicuro"
-        ],
-        "7": [
-          "Apre la strada dell'alfiere in g2 verso b7 e la torre indifesa in a8",
-          "Dà al Bianco una maggioranza di pedoni centrali in più per il mediogioco",
-          "Blocca la strada naturale della donna nera verso a5 e l'ala di donna"
-        ],
-        "12": [
-          "Il cavallo in d4 è pronto per Qe7, inchiodando il cavallo e5 contro il re",
-          "L'alfiere b4 può catturare in e5 alla mossa successiva, quindi il pedone è difeso",
-          "La donna nera attacca già c4, quindi il Bianco deve prima difendere quel pedone"
-        ],
-        "17": [
-          "L'alfiere in g2 mira attraverso e4 all'alfiere sguarnito in b7",
-          "Il Bianco può promuovere presto il pedone e appena il cavallo lascia f6",
-          "Il Nero perde il diritto di arroccare quando il cavallo arriva in e4"
-        ],
-        "22": [
-          "Il cavallo in f5 e una donna in g4 possono creare un matto inarrestabile in g7",
-          "L'alfiere bianco in b2 attacca già la torre h8 attraverso g7",
-          "La donna nera non può muoversi per il resto della partita"
-        ]
-      },
-      "notes": {
-        "1": {
-          "1": "Offri il pedone e per squarciare la diagonale del re.",
-          "3": "Offri un secondo pedone così l'alfiere arriva con tempo.",
-          "5": "Punta l'alfiere verso g3 mentre h4 è ancora scoperta."
-        },
-        "4": {
-          "6": "Copri h4 con il cavallo prima di qualsiasi altro sviluppo.",
-          "8": "Rispondi alla spinta di pedoni in modo compatto; la diagonale del re resta chiusa."
-        },
-        "6": {
-          "0": "Sacrifica il pedone g per trascinare l'alfiere lontano dal lato di donna.",
-          "2": "Fianchetta sulla diagonale che conduce a b7 e a8.",
-          "4": "Attacca d5, l'ultimo tappo della grande diagonale."
-        },
-        "9": {
-          "5": "Tappa la grande diagonale con c6 prima di catturare qualsiasi altra cosa."
-        },
-        "11": {
-          "1": "Prendi il centro e invita il Bianco a inseguirlo.",
-          "7": "Inchioda il cavallo e attira il salto in d5.",
-          "11": "Arriva in d4, dove il cavallo rende velenoso e5."
-        },
-        "14": {
-          "12": "Prendi il cavallo invece del pedone e5 avvelenato."
-        },
-        "16": {
-          "0": "Sviluppa in modo flessibile prima di rivelare il piano centrale.",
-          "2": "Fianchetta l'alfiere verso il lato di donna.",
-          "12": "Offri il pedone e come esca mentre apri la grande diagonale.",
-          "14": "Libera f3 così l'alfiere in g2 inchioda qualunque cosa arrivi in e4."
-        },
-        "19": {
-          "15": "Arrocca e lascia stare e4; il pedone è avvelenato."
-        },
-        "21": {
-          "0": "Fianchetta per primo e metti pressione al centro dal fianco.",
-          "4": "Usa il pedone c per lottare per d5 senza ancora occuparla.",
-          "8": "Centralizza il cavallo e prepara il salto verso f5.",
-          "12": "Sostieni il centro e tieni la donna libera per g4.",
-          "14": "Apri la posizione solo quando la rete di matto è pronta."
-        },
-        "24": {
-          "15": "Riprendi con la donna, tenendo un pezzo puntato sul lato di re."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "f4 prende spazio ma spoglia la diagonale e1–h4.",
-          "4": "Il Bianco prende ancora, felice di avere due pedoni in più.",
-          "6": "Nc3 sembra naturale, ma non fa nulla per h4."
-        },
-        "4": {
-          "7": "g5 caccia il cavallo, ma il tuo cavallo difende già la vitale casa h4."
-        },
-        "6": {
-          "1": "d5 prende il centro e apre la strada dell'alfiere verso g4.",
-          "3": "L'alfiere vince un pedone ma abbandona b7 e a8.",
-          "5": "dxc4 rimuove l'ultimo ostacolo dalla diagonale del tuo alfiere."
-        },
-        "9": {
-          "4": "c4 è la vera minaccia della Grob: ti chiede di stappare l'alfiere in g2."
-        },
-        "11": {
-          "8": "Nd5 attacca l'alfiere e centralizza il cavallo.",
-          "10": "cxd5 apre la grande diagonale e sembra guadagnare tempo.",
-          "12": "Nxe5 prende un pedone e non vede l'inchiodatura lungo la colonna e."
-        },
-        "14": {
-          "13": "exd4 scambia i cavalli ma lascia il Nero senza l'inchiodatura decisiva."
-        },
-        "16": {
-          "3": "b6 prepara a rispondere all'alfiere in g2 sulla grande diagonale.",
-          "5": "L'alfiere in b7 sembra al sicuro dietro il cavallo.",
-          "13": "Il Nero apre il centro e vede un pedone in e4.",
-          "15": "Nxe4 prende l'esca ed entra in un'inchiodatura nascosta."
-        },
-        "19": {
-          "14": "La ripresa lascia il pedone e4 apparentemente gratuito; è un'esca."
-        },
-        "21": {
-          "7": "Il pedone e caccia il cavallo ma lascia il lato di re scoperto.",
-          "11": "Il Nero arrocca, ma il cavallo in f5 già fissa g7.",
-          "13": "d5 cerca di liberare la posizione.",
-          "15": "Nxd5 è la ripresa naturale che rimuove il difensore della donna."
-        },
-        "24": {
-          "14": "Il Bianco apre il centro perché la ripresa di cavallo perderebbe contro Qg4."
-        }
-      }
-    },
-    "traps-classics-gambits-a": {
-      "title": "Trappole dei gambetti online I",
-      "intro": "Cinque gambetti moderni dei video: l’Orthoschnapp, il Prisoner, l’ICBM, il Vampire e il Monkey’s Bum. Sono aperture rischiose, ma le loro trappole puniscono mosse molto umane.",
-      "steps": [
-        "La donna in b3 sostiene l’alfiere c4, quindi il re non può prendere su Bxf7+ e il re nero viene trascinato allo scoperto. Attento a donna e alfiere impilati sulla diagonale a2–g8 che mirano a f7. Evitalo con …Qe7, che copre f7 prima di sviluppare qualsiasi pezzo.",
-        "Gioca le mosse di chi prepara la trappola. Osserva come risposte dall’aspetto normale creino la debolezza tattica.",
-        "Il Nero vuole sviluppare con Nc6. Perché f7 è ancora un problema?",
-        "Il Nero ha sviluppato in modo negligente. Colpisci la vulnerabile casa f7.",
-        "Con il Nero, prendi pure il pedone, ma rispondi subito alla batteria con Qe7.",
-        "Nc3 sigilla le uscite della donna in b5, d5 e a4, poi Rb1 la bracca guadagnando tempo: il pedone b2 era una gabbia. Attento alla tua donna che prende b2 in fondo al campo bianco mentre un cavallo può arrivare in c3. Evitalo con …Nf6, sviluppando invece di inseguire pedoni con la donna.",
-        "Gioca le mosse di chi prepara la trappola. Osserva come risposte dall’aspetto normale creino la debolezza tattica.",
-        "Il Nero può prendere b2. Perché la donna sta entrando in una prigione?",
-        "Il Nero ha mangiato il pedone b2. Chiudi la porta della prigione.",
-        "Con il Nero, ignora l’invitante pedone b2. Sviluppa con Nf6 e il Prisoner non si chiuderà mai.",
-        "Nxf7 attira fuori il re, Bg6+ lo attira di nuovo e Qxd8 vince la donna lungo la colonna d aperta. Attento a un alfiere bianco in d3 e a una colonna d aperta verso la tua donna prima di scacciare il cavallo g5. Evitalo con …Nc6, sviluppando invece di giocare …h6.",
-        "Gioca le mosse di chi prepara la trappola. Osserva come risposte dall’aspetto normale creino la debolezza tattica.",
-        "Il Nero vuole scacciare il cavallo con h6. Perché il cavallo non è obbligato a ritirarsi?",
-        "Il Nero ha scacciato il cavallo. Lancia il missile.",
-        "Con il Nero, sviluppa i pezzi. Nc6 fa sembrare il cavallo in g5 solo rumoroso, non davvero pericoloso.",
-        "Lo scacco in h4 sembra mortale dopo f4, ma il cavallo f3 cattura semplicemente la donna. Attento a un cavallo bianco già in f3 prima di dare scacco in h4. Evitalo sviluppando con …Be7 e dimenticando lo scacco di donna a buon mercato.",
-        "Gioca le mosse di chi prepara la trappola. Osserva come risposte dall’aspetto normale creino la debolezza tattica.",
-        "Il Nero vede la diagonale debole e vuole giocare Qh4+. Che cosa dovrebbe notare prima?",
-        "Il Nero ha dato scacco su una casa difesa. Cattura la donna.",
-        "Con il Nero, prendi pure il pedone e poi sviluppa con calma. Lo scacco di donna è la trappola, non la confutazione.",
-        "La donna in f3 e l’alfiere in c4 si incontrano su f7, quindi Qxf7 è matto mentre i pezzi neri bloccano il re. Attento a donna e alfiere allineati su f7 mentre sei occupato col fianchetto. Evitalo con …e6, che blocca la diagonale dell’alfiere prima dello sviluppo normale.",
-        "Gioca le mosse di chi prepara la trappola. Osserva come risposte dall’aspetto normale creino la debolezza tattica.",
-        "Il Nero vuole sviluppare con Nc6. Che cosa dovrebbe suggerirgli la batteria di donna e alfiere?",
-        "Il Nero ha ignorato la minaccia elementare. Concludi la miniatura.",
-        "Con il Nero, una sola mossa di pedone neutralizza tutto il sistema: prima e6, poi colpisci il centro."
-      ],
-      "why": {
-        "2": "La batteria dell’Orthoschnapp è facile da sottovalutare. Poiché la donna protegge Bxf7+, il Nero non può semplicemente catturare l’alfiere con il re.",
-        "3": "Bxf7+ è protetta dalla donna in b3, quindi il re non può catturare. Il re nero viene trascinato allo scoperto mentre il Bianco recupera materiale con l’attacco.",
-        "7": "Il Prisoner Gambit non riguarda il pedone. Quando Nc3 chiude le case di fuga, il Bianco guadagna tempi con Rb1 e la donna non ha quasi più rifugi legali.",
-        "8": "Nc3 non attacca nulla, ma controlla tutto: b5, d5 e le uscite della donna. Poi arriva Rb1 e la donna nera resta senza case.",
-        "12": "L’ICBM è un sacrificio a catena: Nxf7 trascina in avanti il re, Bg6+ sacrifica l’alfiere e la donna bianca vola in d8.",
-        "13": "Il cavallo e l’alfiere sono esche per il re. Dopo entrambe le catture, Qxd8 vince la donna nera e lascia il Bianco completamente in vantaggio.",
-        "17": "Il morso del Vampire è psicologico: f4 fa sembrare libera la diagonale, ma Nf3 è già sulla casa prevista per la donna.",
-        "18": "Nxh4 elimina semplicemente la donna. Uno scacco non è magico quando il pezzo che lo dà può essere catturato.",
-        "22": "Il Monkey’s Bum è il matto del barbiere rivolto contro la Moderna. Il Nero deve bloccare la diagonale con e6 prima che lo sviluppo normale sia sicuro.",
-        "23": "Qxf7 è matto perché l’alfiere in c4 protegge la donna e i pezzi neri bloccano le case di fuga del re."
-      },
-      "options": {
-        "2": [
-          "La donna in b3 difende segretamente f7 attraverso la diagonale dell’alfiere",
-          "Il cavallo c6 blocca il pedone c del Nero e rallenta ogni piano",
-          "Il Bianco può vincere subito il pedone b7 con la donna in b3"
-        ],
-        "7": [
-          "Nc3 copre le uscite mentre Rb1 e Bb5+ danno la caccia alla donna con tempo",
-          "Il pedone b2 è difeso dalla donna bianca dalla sua casa iniziale",
-          "La donna nera deve tornare subito in d8 per difendere il re"
-        ],
-        "12": [
-          "Nxf7 lo sacrifica perché poi Bg6+ scopre la donna nera",
-          "Il Bianco può ignorare h6 perché il pedone h è inchiodato alla torre h8",
-          "h6 impedisce al Nero di arroccare corto per il resto della partita"
-        ],
-        "17": [
-          "Il cavallo in f3 difende già h4, quindi la mossa della donna è un errore",
-          "Il pedone c4 controlla tutto il centro, quindi il Nero deve prima giocare …d5",
-          "Il Bianco ha già arroccato al sicuro, quindi lo scacco non colpisce nulla"
-        ],
-        "22": [
-          "f7 è ancora difeso solo dal re, quindi uno sviluppo lento può perdere subito",
-          "Nei sistemi col fianchetto il cavallo deve andare prima in e7, mai in c6",
-          "Il Bianco minaccia di catturare l'alfiere g7 con la donna alla prossima mossa"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "Occupare il centro prima di offrire l’insolito pedone c.",
-          "2": "Invitare il Nero a vincere il pedone c e ad allentare il centro.",
-          "4": "Cambiare affinché la donna possa entrare in b3 con forza.",
-          "6": "Costruire la batteria di donna e alfiere contro f7.",
-          "8": "Completare la batteria; ora lo sviluppo ordinario fa perdere tempi al Nero."
-        },
-        "4": {
-          "9": "Coprire f7 con Qe7 prima di sviluppare qualsiasi pezzo."
-        },
-        "6": {
-          "0": "Iniziare in modo flessibile e impedire al Nero di occupare e5.",
-          "2": "Preparare l’alfiere lasciando e4 come leva a sorpresa.",
-          "4": "Offrire il pedone e per aprire subito il centro.",
-          "6": "Centralizza il cavallo e punta su c6 e g6.",
-          "8": "Lasciare che la donna prenda b2; la porta della prigione sta per chiudersi."
-        },
-        "9": {
-          "7": "Sviluppare con Nf6 e rifiutare l’avventura della donna."
-        },
-        "11": {
-          "0": "Iniziare con il cavallo affinché il gambetto possa apparire senza preavviso.",
-          "2": "Sacrificare il pedone e per guadagnare rapidità e aprire linee.",
-          "4": "Puntare subito il cavallo su f7.",
-          "6": "Offrire un secondo pedone per accelerare l’alfiere.",
-          "8": "Sviluppare in d3 e attendere la naturale spinta di scacco al cavallo."
-        },
-        "14": {
-          "9": "Sviluppare con Nc6 invece di toccare il pedone h."
-        },
-        "16": {
-          "0": "Iniziare sull’ala e invitare il pedone centrale del Nero.",
-          "2": "Offrire il pedone f e scoprire la diagonale come esca.",
-          "4": "Coprire h4 prima ancora che la donna pensi di dare scacco."
-        },
-        "19": {
-          "5": "Sviluppare con Be7 e dimenticare lo scacco di donna a buon mercato.",
-          "7": "Mantenere un centro compatto prima di aprire altre linee."
-        },
-        "21": {
-          "0": "Occupare il centro mentre il Nero prepara la fianchette.",
-          "2": "Puntare l’alfiere su f7 prima che il Nero sia organizzato.",
-          "4": "Aggiungere la donna contro f7; questa batteria rudimentale è il Monkey’s Bum."
-        },
-        "24": {
-          "5": "Bloccare la diagonale di f7 con e6 prima di sviluppare.",
-          "7": "Colpisci il centro: prendi d4, ora che il matto facile è sparito."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "7": "Il Nero accetta il pedone e prevede uno sviluppo facile.",
-          "9": "Nc6 sviluppa in modo naturale, ma dimentica quanto f7 resti esposta."
-        },
-        "4": {
-          "6": "La donna in b3 è la prima metà della batteria contro f7.",
-          "8": "L’alfiere completa la batteria ed esige una risposta immediata."
-        },
-        "6": {
-          "5": "Il Nero vince il pedone e attacca il tuo cavallo.",
-          "7": "Qd4 attacca contemporaneamente cavallo e torre, quindi l’incursione della donna sembra irresistibile.",
-          "9": "Qxb2 prende il secondo pedone ed entra nella gabbia."
-        },
-        "9": {
-          "4": "Il Bianco offre il pedone e per attirare in avanti la tua donna.",
-          "6": "La ritirata del cavallo serve ad attirare Qd4 e poi Qxb2."
-        },
-        "11": {
-          "3": "Il Nero accetta il pedone e per ora non attacca nulla.",
-          "5": "Nf6 sviluppa e protegge il re.",
-          "7": "Prendere in d3 vince un altro pedone, ma apre l’alfiere.",
-          "9": "h6 chiede al cavallo di muoversi e trascura il sacrificio."
-        },
-        "14": {
-          "6": "Il Bianco offre un secondo pedone per accelerare l’attacco.",
-          "8": "L’alfiere è pronto per il sacrificio dell’ICBM se scacci il cavallo."
-        },
-        "16": {
-          "3": "Il Nero accetta e sogna di sfruttare il re indebolito.",
-          "5": "Qh4+ sembra la punizione ovvia, ma il cavallo mangia semplicemente la donna."
-        },
-        "19": {
-          "4": "Il pedone f del Bianco è un’esca; il cavallo sta aspettando la tua donna.",
-          "6": "Il Bianco occupa finalmente il centro dopo il tuo sviluppo tranquillo."
-        },
-        "21": {
-          "3": "La fianchette sembra solida perché difende le case scure del re.",
-          "5": "Nc6 è uno sviluppo naturale, ma dimentica il pedone f7 scoperto."
-        },
-        "24": {
-          "4": "Donna e alfiere del Bianco servono solo al colpo facile su f7.",
-          "6": "Il Bianco sacrifica spazio centrale per un rapido gioco di pezzi."
-        }
-      }
-    },
-    "traps-classics-gambits-b": {
-      "title": "Trappole di gambetto da internet II",
-      "intro": "La Rousseau, l'Ippopotamo, la scorribanda della donna nell'Englund, la Wilkes-Barre e la Max Lange: cinque aperture taglienti in cui una sola mossa automatica decide la partita.",
-      "steps": [
-        "…exd3+ apre la colonna e così la donna e7 dà scacco al tuo re, e quando la tua donna si interpone in e2 il pedone la mangia. Attento a una donna nera dietro un pedone e4 sulla colonna e quando ti offrono un cavallo. Evitalo con Nc3, sviluppando invece di colpire e4 con d3.",
-        "Gioca le mosse di chi tende la trappola. Osserva come risposte dall'aspetto ordinario creano la debolezza tattica.",
-        "Il Bianco può vincere il cavallo con Qxc2. Perché la cattura di donna è pericolosa?",
-        "Il Bianco ha preso il cavallo. Fai esplodere la scoperta della Rousseau.",
-        "Ora difendi con il Bianco: sviluppa con Nc3 e rifiuta la tentazione della spinta d3.",
-        "Bxf7+ attira fuori il re e Ng5+ lo tiene sotto tiro, perché nessun pedone in e6 protegge f7. Attento a un alfiere bianco in c4 che mira a f7 mentre l’Ippopotamo non ha ancora giocato …e6. Evitalo giocando …e6 prima di …b6.",
-        "Gioca le mosse di chi tende la trappola. Osserva come risposte dall'aspetto ordinario creano la debolezza tattica.",
-        "Il Nero vuole continuare il guscio con b6. Quale mossa difensiva essenziale ha saltato?",
-        "Il Nero ha costruito l'Ippopotamo nell'ordine sbagliato. Spezza il guscio.",
-        "Con il Nero, l'Ippopotamo è valido solo nell'ordine giusto: prima e6, poi il secondo fianchetto.",
-        "…Qc1 dà scacco lungo la prima traversa ed è matto: la tua donna in c3 non può tornare e nulla può interporsi in d1. Attento a una donna nera in b2 accanto a una casa c1 vuota mentre i tuoi pezzi vengono attirati in c3. Evitalo con Qd5, che difende e5 senza lasciar partire l’incursione della donna.",
-        "Gioca le mosse di chi tende la trappola. Osserva come risposte dall'aspetto ordinario creano la debolezza tattica.",
-        "Il Bianco può riprendere l'alfiere con Qxc3. Perché quella mossa è fatale?",
-        "Il Bianco ha ripreso l'alfiere. Assesta il matto dell'Englund.",
-        "Ora confutala con il Bianco: Qd5 difende il pedone senza permettere la scorribanda della donna.",
-        "…Qh4+ forza g3, …Nxg3 sacrifica il cavallo e …Qxh1+ vince la torre perché il tuo re in e1 taglia la difesa. Attento al tuo re che torna in e1 dopo …Bxf2+ e …Nxe4+. Evitalo con Kg1, l’unica casa che tiene coperta h1.",
-        "Gioca le mosse di chi tende la trappola. Osserva come risposte dall'aspetto ordinario creano la debolezza tattica.",
-        "Il re bianco esposto può ritirarsi in e1. Perché quella mossa apparentemente naturale è sbagliata?",
-        "Il Bianco è tornato in e1. Spoglia la prima traversa.",
-        "Col Bianco, una sola casa difensiva tiene insieme tutto: Kg1, non l’automatica Ke1.",
-        "Nxe6 elimina l’alfiere e6, Qh5+ forza …g6 e Qxc5 raccoglie l’alfiere scoperto. Attento a un alfiere indifeso in c5 mentre la tua donna prende un pedone in f6. Evitalo con …Qd5, centralizzando la donna invece di prendere f6.",
-        "Gioca le mosse di chi tende la trappola. Osserva come risposte dall'aspetto ordinario creano la debolezza tattica.",
-        "Il Nero può prendere il pedone f6 con la donna. Perché quella cattura dovrebbe far suonare l'allarme?",
-        "Il Nero ha preso il pedone f6. Smaschera l'alfiere sguarnito.",
-        "Ora difendi con il Nero: Qd5 è l'ancora di salvezza della Max Lange, mantiene lo sviluppo e rifiuta il pedone avvelenato."
-      ],
-      "why": {
-        "2": "Il cavallo è un'esca. Quando la donna lo cattura, exd3+ apre la colonna e con scacco e il pedone è libero di mangiare la donna bianca.",
-        "3": "exd3+ sfrutta la donna nera sulla colonna e. Se il Bianco para con la donna, il pedone la cattura semplicemente.",
-        "7": "L'Ippopotamo funziona solo con l'ordine di mosse esatto. Senza e6, il pedone f7 resta il classico bersaglio del sacrificio.",
-        "8": "Bxf7+ trascina fuori il re e Ng5+ lo tiene sotto tiro. Un impianto passivo crolla quando f7 resta indifesa.",
-        "12": "Ogni pezzo bianco è stato trascinato sulla casa sbagliata. Dopo Qxc3, Qc1 è matto perché la donna non può abbandonare la difesa del proprio re.",
-        "13": "Qc1 è matto: la donna bianca è inchiodata dalla necessità di coprire c1 e nessun pezzo può parare o catturare. Il pedone b2 era avvelenato.",
-        "17": "L'attacco Wilkes-Barre è una questione di tempi. Da e1 il re blocca la difesa della donna su h1, così gli scacchi del Nero raccolgono la torre.",
-        "18": "Lo scacco di donna forza g3, il cavallo si sacrifica in g3 e la donna arriva in h1 con scacco. Il Nero vince la torre e continua ad attaccare.",
-        "22": "Nella Max Lange, l'alfiere in c5 è un bersaglio a lungo termine. Qxf6 va incontro a Nxe6 seguito dallo scacco di donna che lo vince.",
-        "23": "Nxe6 distrugge il difensore, Qh5+ forza una risposta e Qxc5 raccoglie l'alfiere. Le tattiche della Max Lange riguardano sempre i pezzi sguarniti."
-      },
-      "options": {
-        "2": [
-          "exd3+ è uno scacco di scoperta, quindi il pedone può prendere la donna alla mossa successiva",
-          "Il cavallo in c2 difendeva la donna nera in e7 dall'attacco",
-          "Il Bianco è già in matto, quindi la cattura non avviene nemmeno"
-        ],
-        "7": [
-          "e6, perché altrimenti Bxf7+ trascina il re allo scoperto",
-          "h6, perché la casa g5 decide subito la partita",
-          "a6, perché la casa b5 è l'unica vera debolezza"
-        ],
-        "12": [
-          "La donna è inchiodata all'ultima traversa e Qc1 è scaccomatto",
-          "L'alfiere in c3 era immune dalla cattura",
-          "Il Nero vince semplicemente il pedone e5 ed è leggermente meglio"
-        ],
-        "17": [
-          "Qh4+ forza g3, dopo di che Nxg3 vince la torre h1 con scacco",
-          "Il cavallo in e4 non può mai essere catturato, perché qui è intoccabile",
-          "La torre nera controlla già l'intera prima traversa"
-        ],
-        "22": [
-          "Nxe6 elimina il difensore, poi Qh5+ raccoglie l'alfiere c5 sguarnito",
-          "Il pedone f6 era difeso dal re nero, quindi la donna lì è al sicuro",
-          "Il Bianco può promuovere subito il pedone f appena la donna se ne va"
-        ]
-      },
-      "notes": {
-        "1": {
-          "1": "Affronta il centro normalmente prima di scatenare il contro-gambetto.",
-          "5": "Offri il pedone f per trascinare il Bianco in tattiche sconosciute.",
-          "7": "Respingi il cavallo e prendi l'iniziativa.",
-          "9": "Sinchioda il pedone e e prepara la colonna e.",
-          "11": "Sviluppa mantenendo vivo il cuneo centrale.",
-          "13": "Salta in d4 e attacca sia la donna sia c2.",
-          "15": "Sacrifica in c2; lo scacco di scoperta è il vero punto."
-        },
-        "4": {
-          "12": "Sviluppa Nc3 invece di toccare il pericoloso pedone d."
-        },
-        "6": {
-          "0": "Prendi il centro che l'Ippopotamo ti concede volentieri.",
-          "2": "Costruisci un ampio centro di pedoni prima del contrattacco del Nero.",
-          "4": "Sviluppa naturalmente attorno al muro centrale.",
-          "6": "Sviluppa il cavallo e mantieni aperta ogni spinta centrale.",
-          "8": "Punta su f7 e aspetta che arrivi b6 prima di e6."
-        },
-        "9": {
-          "9": "Gioca e6 prima di b6, bloccando ogni sacrificio Bxf7."
-        },
-        "11": {
-          "1": "Sacrifica il pedone e per linee aperte immediate.",
-          "3": "Sviluppa tenendo d'occhio il pedone che il Bianco cerca di conservare.",
-          "5": "Prepara la scorribanda della donna lungo la diagonale e1–b4.",
-          "7": "Dai prima scacco e costringi l'alfiere a parare.",
-          "9": "Prendi b2 e attacca la torre.",
-          "11": "Inchioda l'alfiere che avrebbe dovuto salvare la torre.",
-          "13": "Cambialo e lascia la donna bianca sovraccarica."
-        },
-        "14": {
-          "6": "Centralizza la donna con Qd5 ed eludi ogni tranello su b2."
-        },
-        "16": {
-          "1": "Entra nei Due Cavalli con sviluppo normale.",
-          "7": "Ignora f7 e contrattacca il punto f2 ancora più tenero.",
-          "9": "Sacrifica l'alfiere per trascinare avanti il re bianco.",
-          "11": "Sacrifica anche il cavallo; il re deve scegliere una casa."
-        },
-        "19": {
-          "12": "Vai in g1, l'unica casa del re che mantiene la difesa coerente."
-        },
-        "21": {
-          "0": "Prendi il centro e invita a una normale partita aperta.",
-          "6": "Apri subito il centro per la massima velocità dei pezzi.",
-          "8": "Arrocca prima del materiale, nello spirito della Max Lange.",
-          "10": "Spingi via il cavallo e apri linee tattiche.",
-          "12": "Spezza i pedoni neri e attira i pezzi su case sguarnite.",
-          "14": "Inchioda tutto lungo la colonna e.",
-          "16": "Attacca f7 e sfida il Nero a prendere il pedone."
-        },
-        "24": {
-          "17": "Centralizza la donna in d5 invece di prendere f6."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "6": "Il Bianco accetta il pedone e attiva l'attacco del Nero.",
-          "8": "Qe2 inchioda il pedone ma si espone sulla pericolosa colonna e.",
-          "10": "Il cavallo torna a casa, perdendo tempo prezioso.",
-          "12": "d3 sembra un modo naturale per eliminare il cuneo.",
-          "14": "La donna indietreggia e sembra coprire tutto.",
-          "16": "Qxc2 vince il cavallo ma espone la donna al pedone."
-        },
-        "4": {
-          "13": "Nd4 attacca ancora la donna, ma senza l'esca in c2 la trappola è svanita."
-        },
-        "6": {
-          "3": "Il fianchetto è il primo muro dell'Ippopotamo.",
-          "7": "Il cavallo si nasconde in d7 invece di lottare per il centro.",
-          "9": "b6 prepara il secondo fianchetto ma dimentica l'alfiere in c4."
-        },
-        "9": {
-          "6": "Il Bianco sviluppa naturalmente aspettando un errore nell'ordine di mosse.",
-          "8": "L'alfiere è puntato su f7, il punto dolente nascosto dell'Ippopotamo."
-        },
-        "11": {
-          "2": "Il Bianco accetta il pedone e deve difenderlo con precisione.",
-          "6": "Bf4 difende e5 ma blocca le case di ritirata della donna.",
-          "8": "Bd2 è la parata corretta, ma b2 resta sguarnita.",
-          "10": "Bc3 sembra furba perché difende la torre.",
-          "12": "Il Bianco conserva il materiale e non vede la rete di matto.",
-          "14": "Qxc3 riprende e cade nell'inchiodatura finale."
-        },
-        "14": {
-          "5": "La scorribanda della donna nera inizia con Qe7; la Qd5 bianca la elude."
-        },
-        "16": {
-          "6": "Ng5 punta su f7 ma lascia f2 indifesa.",
-          "8": "Nxf7 prende materiale e accetta la sfida della Wilkes-Barre.",
-          "10": "Kxf2 è costretta allo scoperto.",
-          "12": "Ke1 sembra una ritirata a casa, ma va incontro all'attacco che vince la torre."
-        },
-        "19": {
-          "13": "Qh4 è ancora pericolosa, ma ora il Bianco ha risorse invece di perdere la torre."
-        },
-        "21": {
-          "7": "Il Nero accetta il pedone centrale.",
-          "11": "d5 contrattacca l'alfiere.",
-          "13": "Il Nero vince l'alfiere ma lascia i pezzi scoordinati.",
-          "15": "Be6 para lo scacco e sembra solida.",
-          "17": "Qxf6 vince un pedone e dimentica l'alfiere sguarnito in c5."
-        },
-        "24": {
-          "16": "Il salto del cavallo bianco è un'esca per attirare la tua donna sulla vulnerabile casa f6."
-        }
-      }
-    }
+ "lessons": {
+  "traps-classics-classic-a": {
+   "title": "Matto dello scolaro",
+   "intro": "Cinque matti facili. Individua il segnale, poi colpisci.",
+   "steps": [
+    "Donna e alfiere mirano a f7: la guarda solo il re.",
+    "I neri hanno cacciato la tua donna e dimenticato il punto. Chiudi.",
+    "Qxf7 è matto: l’alfiere protegge la donna."
+   ],
+   "why": {
+    "1": "Dxf7 è matto: l'alfiere difende la donna e il re non ha case né catture. Un …Cf6?? distratto ha chiuso la partita alla quarta mossa."
+   }
+  },
+  "traps-classics-classic-a-2": {
+   "title": "Matto del debuttante",
+   "intro": "Cinque matti facili. Individua il segnale, poi colpisci.",
+   "steps": [
+    "f3 e g4 scoprono la diagonale e1–h4: …Qh4 è matto.",
+    "Punisci la peggiore apertura degli scacchi.",
+    "…Qh4#: matto alla seconda mossa. Nulla copre h4."
+   ],
+   "why": {
+    "1": "…Dh4 è scacco matto alla seconda mossa: nulla copre h4, nulla può bloccare in g3 né catturare la donna. Non toccare mai f3 e g4 insieme."
+   }
+  },
+  "traps-classics-classic-a-3": {
+   "title": "La donna vagabonda",
+   "intro": "Cinque matti facili. Individua il segnale, poi colpisci.",
+   "steps": [
+    "Ogni mossa extra della donna perde un tempo: …Cd4 attacca donna e c2.",
+    "Punisci l’ultimo tentativo della donna di restare attiva.",
+    "La donna deve muoversi ancora: il Nero si sviluppa con tempo."
+   ],
+   "why": {
+    "1": "Nd4 attacca contemporaneamente la donna e il pedone c2. Il Bianco perde altro tempo — spesso anche il pedone — mentre il vantaggio di sviluppo del Nero diventa decisivo."
+   }
+  },
+  "traps-classics-classic-a-4": {
+   "title": "Il Parham",
+   "intro": "Cinque matti facili. Individua il segnale, poi colpisci.",
+   "steps": [
+    "Donna e alfiere si incontrano in f7: …Cf6 non guarda nulla.",
+    "La donna del Parham aspettava proprio questo. Dai il matto.",
+    "Qxf7#: l’alfiere la protegge; il re è chiuso."
+   ],
+   "why": {
+    "1": "Dxf7#: l'alfiere c4 difende la donna e copre g8, e la donna bianca copre anche e8 e g7: il re nero non ha dove andare."
+   }
+  },
+  "traps-classics-classic-a-5": {
+   "title": "La difesa Damiano",
+   "intro": "Cinque matti facili. Individua il segnale, poi colpisci.",
+   "steps": [
+    "…f6 apre la diagonale h5–e8: Qe5+ poi Qxh8 vince.",
+    "Il Nero ha difeso tutto. Prendi la torre.",
+    "Qxh8: una qualità netta in più, torre gratis."
+   ],
+   "why": {
+    "1": "Dxh8: la torre h8 non ha mai avuto difensori. Il bianco vince una torre netta e il re nero resta spifferato: …f6 era semplicemente perdente."
+   }
+  },
+  "traps-classics-classic-b": {
+   "title": "Matto sulle case nere",
+   "intro": "Cinque matti nascosti. Individua il segnale, poi scattalo.",
+   "steps": [
+    "Cambia l’alfiere fianchettato, poi Qxh6: le case nere crollano.",
+    "Il nero ha preso l'alfiere. Punisca le case scure.",
+    "Qxh6 vince l’alfiere: le case nere restano fatali."
+   ],
+   "why": {
+    "1": "Dxh6! minaccia Dg7#. Il nero deve fermarlo con …Cg4 o …e5, ma le case scure sono già fatalmente deboli: l'alfiere del fianchetto era l'unico guardiano."
+   }
+  },
+  "traps-classics-classic-b-2": {
+   "title": "Matto sulla traversa",
+   "intro": "Cinque matti nascosti. Individua il segnale, poi scattalo.",
+   "steps": [
+    "Nessuna boccata d’aria, una torre in f8: Qd8+ la devia.",
+    "Dai il matto di traversa.",
+    "Rxd8#: matto sulla traversa. Il re è murato."
+   ],
+   "why": {
+    "1": "Dd8+! costringe la torre a lasciare f8. Dopo Txd8, Txd8# è matto: il re non ha fuga e la torre controlla tutta la traversa."
+   }
+  },
+  "traps-classics-classic-b-3": {
+   "title": "Matto di Legal",
+   "intro": "Cinque matti nascosti. Individua il segnale, poi scattalo.",
+   "steps": [
+    "Ignora il inchiodatura: Nxe5 offre la donna, Bxf7+ è matto.",
+    "Rompi l’inchiodatura: matto se il Nero prende.",
+    "Cd5#: matto. Il sacrificio di donna ha trascinato il re."
+   ],
+   "why": {
+    "1": "Nxe5! offre la donna. Se il Nero accetta, Bxf7+ Ke7 Nd5# è matto; rifiutare lascia comunque il Bianco in posizione migliore."
+   }
+  },
+  "traps-classics-classic-b-4": {
+   "title": "Il b2 avvelenato",
+   "intro": "Cinque matti nascosti. Individua il segnale, poi scattalo.",
+   "steps": [
+    "Cc3 imprigiona la donna in b2: Tb1 segue con tempo.",
+    "Chiudi la gabbia. Quale mossa intrappola la donna nera?",
+    "La donna in b2 è imprigionata: ogni uscita perde materiale."
+   ],
+   "why": {
+    "1": "Cc3! è la gabbia: copre d5 e b5, prepara Tb1 e la donna non ha case sicure. Il pedone b2 non era mai gratis."
+   }
+  },
+  "traps-classics-classic-b-5": {
+   "title": "Matto soffocato",
+   "intro": "Cinque matti nascosti. Individua il segnale, poi scattalo.",
+   "steps": [
+    "Dopo Bxf7+ Re7, Cd5 è matto: i pezzi neri bloccano il re.",
+    "Infliggi il matto soffocato.",
+    "Cd5#: soffocato. Le case nere bloccano il re."
+   ],
+   "why": {
+    "1": "Nd5#: il cavallo attacca il re e ogni casa di fuga è bloccata dai pezzi dello stesso Nero. Il sacrificio di donna è stato la chiave che ha aperto la gabbia."
+   }
+  },
+  "traps-classics-flank": {
+   "title": "Il gambetto From",
+   "intro": "Le aperture di fianco nascondono morsi tattici dietro mosse tranquille.",
+   "steps": [
+    "1.f4 scopre e1–h4: …Qh4+, …Axg3+, …Qxg3 è matto.",
+    "Il Bianco ha sviluppato il cavallo sbagliato. Punisci la diagonale aperta.",
+    "Qxg3#: matto. Il pedone f ha aperto la diagonale del re."
+   ],
+   "why": {
+    "1": "Qh4+ forza g3, Bxg3+ squarcia lo scudo e Qxg3 è matto. Il Gambetto From è un attacco diretto alla mossa f4 stessa."
+   }
+  },
+  "traps-classics-flank-2": {
+   "title": "Il Grob",
+   "intro": "Le aperture di fianco nascondono morsi tattici dietro mosse tranquille.",
+   "steps": [
+    "…Axg4 e …dxc4 svuotano la lunga diagonale: Axb7 colpisce a8.",
+    "Il Nero ha svuotato la grande diagonale. Saccheggia il lato di donna.",
+    "Axb7: la torre in a8 è attaccata sulla diagonale vuota."
+   ],
+   "why": {
+    "1": "Bxb7 attacca la torre in a8 attraverso una scacchiera che il Nero ha dimenticato di proteggere. Il pedone g gratuito è costato al Nero tutto il lato di donna."
+   }
+  },
+  "traps-classics-flank-3": {
+   "title": "L’inchiodatura in e5",
+   "intro": "Le aperture di fianco nascondono morsi tattici dietro mosse tranquille.",
+   "steps": [
+    "…Qe7 inchioda il cavallo in e5 contro il re sulla colonna e.",
+    "Il Bianco ha preso e5. Inchioda il cavallo avido.",
+    "Il cavallo non può muoversi: inchiodato al re, cade."
+   ],
+   "why": {
+    "1": "Qe7 inchioda il cavallo al re lungo la colonna e. Il cavallo non può muoversi legalmente, e il Nero lo rivince con una posizione schiacciante."
+   }
+  },
+  "traps-classics-flank-4": {
+   "title": "Inchiodatura sulla lunga diagonale",
+   "intro": "Le aperture di fianco nascondono morsi tattici dietro mosse tranquille.",
+   "steps": [
+    "Ce5 libera f3: il cavallo in e4 non può muoversi senza perdere b7.",
+    "Il Nero ha ingoiato il pedone e4. Sfrutta l'inchiodatura sulla grande diagonale.",
+    "Il cavallo in e4 è inchiodato: il Nero perde materiale in b7."
+   ],
+   "why": {
+    "1": "Ne5 sgombera la diagonale con tempo. Il cavallo in e4 non può muoversi senza perdere l'alfiere in b7, quindi il Nero perde materiale."
+   }
+  },
+  "traps-classics-flank-5": {
+   "title": "Matto di Larsen",
+   "intro": "Le aperture di fianco nascondono morsi tattici dietro mosse tranquille.",
+   "steps": [
+    "Qg4 con il cavallo in f5: …g6, poi Ch6 è matto.",
+    "Il Nero ha ripreso in d5. Scatena il matto della Larsen.",
+    "Ch6#: matto. La ricattura in d5 ha tolto il difensore."
+   ],
+   "why": {
+    "1": "Qg4 colpisce g7, e dopo il forzato g6 il cavallo arriva in h6 dando matto. L'innocente ripresa ha rimosso l'ultimo difensore utile."
+   }
+  },
+  "traps-classics-gambits-a": {
+   "title": "Orthoschnapp",
+   "intro": "Cinque gambetti da video puniscono mosse molto umane.",
+   "steps": [
+    "La donna in b3 sostiene l’Ac4: Axf7+ non può essere preso.",
+    "Il Nero ha sviluppato in modo negligente. Colpisci la vulnerabile casa f7.",
+    "Axf7+: il re non può prendere; è trascinato allo scoperto."
+   ],
+   "why": {
+    "1": "Bxf7+ è protetta dalla donna in b3, quindi il re non può catturare. Il re nero viene trascinato allo scoperto mentre il Bianco recupera materiale con l’attacco."
+   }
+  },
+  "traps-classics-gambits-a-2": {
+   "title": "Il prigioniero",
+   "intro": "Cinque gambetti da video puniscono mosse molto umane.",
+   "steps": [
+    "Cc3 chiude le uscite della donna: Tb1 la caccia dopo.",
+    "Il Nero ha mangiato il pedone b2. Chiudi la porta della prigione.",
+    "La donna resta senza case: Tb1 la vince."
+   ],
+   "why": {
+    "1": "Nc3 non attacca nulla, ma controlla tutto: b5, d5 e le uscite della donna. Poi arriva Rb1 e la donna nera resta senza case."
+   }
+  },
+  "traps-classics-gambits-a-3": {
+   "title": "L’ICBM",
+   "intro": "Cinque gambetti da video puniscono mosse molto umane.",
+   "steps": [
+    "Cxf7 e Ag6+ trascinano il re: Qxd8 vince la donna.",
+    "Il Nero ha scacciato il cavallo. Lancia il missile.",
+    "Qxd8: la donna nera cade lungo la colonna d aperta."
+   ],
+   "why": {
+    "1": "Il cavallo e l’alfiere sono esche per il re. Dopo entrambe le catture, Qxd8 vince la donna nera e lascia il Bianco completamente in vantaggio."
+   }
+  },
+  "traps-classics-gambits-a-4": {
+   "title": "Il vampiro",
+   "intro": "Cinque gambetti da video puniscono mosse molto umane.",
+   "steps": [
+    "Lo scacco in h4 funziona solo se nulla guarda h4: Cxh4.",
+    "Il Nero ha dato scacco su una casa difesa. Cattura la donna.",
+    "Cxh4: la donna è semplicemente presa. Gli scacchi vogliono attaccanti."
+   ],
+   "why": {
+    "1": "Nxh4 elimina semplicemente la donna. Uno scacco non è magico quando il pezzo che lo dà può essere catturato."
+   }
+  },
+  "traps-classics-gambits-a-5": {
+   "title": "Il Monkey’s Bum",
+   "intro": "Cinque gambetti da video puniscono mosse molto umane.",
+   "steps": [
+    "Donna e alfiere convergono in f7 mentre il Nero fianchetta.",
+    "Il Nero ha ignorato la minaccia elementare. Concludi la miniatura.",
+    "Qxf7#: matto. I pezzi neri bloccano il loro re."
+   ],
+   "why": {
+    "1": "Qxf7 è matto perché l’alfiere in c4 protegge la donna e i pezzi neri bloccano le case di fuga del re."
+   }
+  },
+  "traps-classics-gambits-b": {
+   "title": "Gambetto Rousseau",
+   "intro": "Cinque aperture taglienti dove una mossa automatica decide la partita.",
+   "steps": [
+    "…exd3+ apre la colonna e: la donna dietro vince.",
+    "Il Bianco ha preso il cavallo. Fai esplodere la scoperta della Rousseau.",
+    "…dxe2: il pedone mangia la donna che blocca."
+   ],
+   "why": {
+    "1": "exd3+ sfrutta la donna nera sulla colonna e. Se il Bianco para con la donna, il pedone la cattura semplicemente."
+   }
+  },
+  "traps-classics-gambits-b-2": {
+   "title": "L’ippopotamo",
+   "intro": "Cinque aperture taglienti dove una mossa automatica decide la partita.",
+   "steps": [
+    "Senza …e6 a proteggere f7: Axf7+ e Cg5+ trascinano il re.",
+    "Rompi il guscio: all’ippopotamo manca …e6.",
+    "Cg5+: il re è sotto fuoco al centro aperto."
+   ],
+   "why": {
+    "1": "Bxf7+ trascina fuori il re e Ng5+ lo tiene sotto tiro. Un impianto passivo crolla quando f7 resta indifesa."
+   }
+  },
+  "traps-classics-gambits-b-3": {
+   "title": "Matto Englund",
+   "intro": "Cinque aperture taglienti dove una mossa automatica decide la partita.",
+   "steps": [
+    "…Qc1 è matto sulla prima traversa: nulla blocca in d1.",
+    "Il Bianco ha ripreso l'alfiere. Assesta il matto dell'Englund.",
+    "Qc1#: matto. La donna bianca non può tornare in tempo."
+   ],
+   "why": {
+    "1": "Qc1 è matto: la donna bianca è inchiodata dalla necessità di coprire c1 e nessun pezzo può parare o catturare. Il pedone b2 era avvelenato."
+   }
+  },
+  "traps-classics-gambits-b-4": {
+   "title": "Wilkes-Barre",
+   "intro": "Cinque aperture taglienti dove una mossa automatica decide la partita.",
+   "steps": [
+    "…Qh4+ forza g3, …Cxg3 apre h1 alla donna.",
+    "Il Bianco è tornato in e1. Spoglia la prima traversa.",
+    "…Qxh1+: la torre cade con scacco. Il Nero continua ad attaccare."
+   ],
+   "why": {
+    "1": "Lo scacco di donna forza g3, il cavallo si sacrifica in g3 e la donna arriva in h1 con scacco. Il Nero vince la torre e continua ad attaccare."
+   }
+  },
+  "traps-classics-gambits-b-5": {
+   "title": "Attacco Max Lange",
+   "intro": "Cinque aperture taglienti dove una mossa automatica decide la partita.",
+   "steps": [
+    "Cxe6 rimuove il difensore: Qh5+ poi Qxc5 raccoglie.",
+    "Il Nero ha preso il pedone f6. Smaschera l'alfiere sguarnito.",
+    "Qxc5: cade l’alfiere libero. I pezzi scoperti perdono."
+   ],
+   "why": {
+    "1": "Nxe6 distrugge il difensore, Qh5+ forza una risposta e Qxc5 raccoglie l'alfiere. Le tattiche della Max Lange riguardano sempre i pezzi sguarniti."
+   }
   }
+ }
 }

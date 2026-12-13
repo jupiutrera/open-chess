@@ -4,26 +4,15 @@
       "title": "Affronte l'Est-Indienne dès le premier coup",
       "intro": "L'Est-Indienne te donne le centre puis l'attaque. Ta réponse est le clamp classique : d5 ferme la position, Ne1–d3 réoriente le cavalier, et ton plan à l'aile dame commence avant que la tempête noire n'arrive.",
       "steps": [
-        "Voici le clamp classique : le centre est fermé, ton cavalier va vers d3, et le fou noir en g7 regarde un mur. Le jeu blanc est à l'aile dame — b4, a4, Rc1 — pas au centre.",
-        "Joue la ligne principale classique. Suis les flèches et lis pourquoi chaque coup est joué.",
+        "Voici le clamp classique, le centre est fermé, ton cavalier va vers d3.",
+        "Joue la ligne principale classique.",
         "Maintenant de mémoire. Même clamp, sans flèches.",
-        "Pourquoi les Blancs jouent-ils d5 ici plutôt que dxe5 ?",
-        "Les Noirs jouent …Na6 et …Ng4. Suis les flèches : Bg5, puis le calme Bc1.",
+        "Les Noirs jouent …Na6 et …Ng4.",
         "La ligne …Na6 de mémoire.",
-        "Les Noirs gardent le pion c libre avec …Nbd7. De mémoire : Be3, puis d5.",
-        "Les Noirs choisissent …c5 et une structure Benoni. De mémoire : d5, O-O, exd5.",
-        "Quatre dispositifs noirs, une seule idée blanche : ferme le centre avec d5, réoriente le cavalier vers d3, et joue à l'aile dame. L'Est-Indienne n'est dangereuse que si le centre est ouvert — garde-le fermé."
+        "Les Noirs gardent le pion c libre avec …Nbd7.",
+        "Les Noirs choisissent …c5 et une structure Benoni.",
+        "Quatre dispositifs noirs, une seule idée blanche, ferme le centre avec d5."
       ],
-      "why": {
-        "3": "dxe5 ouvre la position, et l'Est-Indienne adore les positions ouvertes : le fou en g7 et les cavaliers deviennent actifs. d5 dit : non merci. Le centre est fermé, ton espace est permanent, et les Noirs doivent trouver un plan qui ne passe pas par …e5."
-      },
-      "options": {
-        "3": [
-          "Il ferme le centre et ôte c5 et e5 aux cavaliers noirs",
-          "Il prépare c5 et gagne le pion e5 quand les Noirs manquent de défenseurs",
-          "Il prépare le grand roque, car le roi est plus sûr en c1 qu’en g1"
-        ]
-      },
       "notes": {
         "1": {
           "0": "d4 prend le centre et lance le dispositif classique.",
@@ -49,6 +38,18 @@
           "16": "Ne1 se réoriente vers d3, d'où il soutient c5 et l'aile dame.",
           "18": "Be3 prend la grande diagonale et prépare f3 et f4."
         },
+        "3": {
+          "0": "d4 prend le centre et lance le dispositif classique.",
+          "2": "c4 construit le grand centre que l'Est-Indienne veut attaquer.",
+          "4": "Nc3 soutient e4 et contrôle d5.",
+          "6": "e4 : les deux pions centraux ensemble, exactement la cible dont les Noirs rêvent.",
+          "8": "Nf3 développe et protège d4.",
+          "10": "Be2 est flexible : il évite …Bg4 et met le fou à l'abri de …Nh5.",
+          "12": "O-O : roi en sécurité avant que le centre ne se ferme.",
+          "14": "Be3 prend la grande diagonale et invite …Ng4.",
+          "16": "Bg5 ! cloue le cavalier et stoppe …f5 pour l'instant.",
+          "18": "Bc1 recule calmement ; le fou reste sur la diagonale h6–c1."
+        },
         "4": {
           "0": "d4 prend le centre et lance le dispositif classique.",
           "2": "c4 construit le grand centre que l'Est-Indienne veut attaquer.",
@@ -69,22 +70,10 @@
           "8": "Nf3 développe et protège d4.",
           "10": "Be2 est flexible : il évite …Bg4 et met le fou à l'abri de …Nh5.",
           "12": "O-O : roi en sécurité avant que le centre ne se ferme.",
-          "14": "Be3 prend la grande diagonale et invite …Ng4.",
-          "16": "Bg5 ! cloue le cavalier et stoppe …f5 pour l'instant.",
-          "18": "Bc1 recule calmement ; le fou reste sur la diagonale h6–c1."
-        },
-        "6": {
-          "0": "d4 prend le centre et lance le dispositif classique.",
-          "2": "c4 construit le grand centre que l'Est-Indienne veut attaquer.",
-          "4": "Nc3 soutient e4 et contrôle d5.",
-          "6": "e4 : les deux pions centraux ensemble, exactement la cible dont les Noirs rêvent.",
-          "8": "Nf3 développe et protège d4.",
-          "10": "Be2 est flexible : il évite …Bg4 et met le fou à l'abri de …Nh5.",
-          "12": "O-O : roi en sécurité avant que le centre ne se ferme.",
           "14": "Be3 prend la grande diagonale et surveille d4.",
           "16": "d5 ! ferme le centre avant que les Noirs ne jouent …c6 et …b5."
         },
-        "7": {
+        "6": {
           "0": "d4 prend le centre et lance le dispositif classique.",
           "2": "c4 construit le grand centre que l'Est-Indienne veut attaquer.",
           "4": "Nc3 soutient e4 et contrôle d5.",
@@ -121,6 +110,17 @@
           "17": "…Nd7 soutient la tempête …f5.",
           "19": "…f5 commence l'attaque noire à l'aile roi."
         },
+        "3": {
+          "1": "…Nf6 contrôle e4 et développe.",
+          "3": "…g6 prépare le fianchetto.",
+          "5": "…Bg7 met le fou sur la grande diagonale.",
+          "7": "…d6 retient e5 et prépare …e5.",
+          "9": "…O-O : les Noirs roquent avant la frappe centrale.",
+          "11": "…Na6 garde le pion c7 libre et prépare …c5 ou …Nc5.",
+          "13": "…e5 est le contre-punch de l'Est-Indienne.",
+          "15": "…Ng4 essaie d'échanger le fou et d'amollir l'aile roi.",
+          "17": "…f6 chasse le fou et prépare …f5."
+        },
         "4": {
           "1": "…Nf6 contrôle e4 et développe.",
           "3": "…g6 prépare le fianchetto.",
@@ -138,22 +138,11 @@
           "5": "…Bg7 met le fou sur la grande diagonale.",
           "7": "…d6 retient e5 et prépare …e5.",
           "9": "…O-O : les Noirs roquent avant la frappe centrale.",
-          "11": "…Na6 garde le pion c7 libre et prépare …c5 ou …Nc5.",
-          "13": "…e5 est le contre-punch de l'Est-Indienne.",
-          "15": "…Ng4 essaie d'échanger le fou et d'amollir l'aile roi.",
-          "17": "…f6 chasse le fou et prépare …f5."
-        },
-        "6": {
-          "1": "…Nf6 contrôle e4 et développe.",
-          "3": "…g6 prépare le fianchetto.",
-          "5": "…Bg7 met le fou sur la grande diagonale.",
-          "7": "…d6 retient e5 et prépare …e5.",
-          "9": "…O-O : les Noirs roquent avant la frappe centrale.",
           "11": "…Nbd7 garde le pion c7 libre et soutient …e5.",
           "13": "…e5 est le contre-punch de l'Est-Indienne.",
           "15": "…c6 prépare …b5 et …Qc7."
         },
-        "7": {
+        "6": {
           "1": "…Nf6 contrôle e4 et développe.",
           "3": "…g6 prépare le fianchetto.",
           "5": "…Bg7 met le fou sur la grande diagonale.",
@@ -169,139 +158,26 @@
       "title": "Est-Indienne : le plan à l'aile dame",
       "intro": "Une fois le centre fermé, la partie est une course : les Noirs prennent d'assaut l'aile roi, tu perces à l'aile dame. Apprends les coups qui rendent ton côté de la course plus rapide.",
       "steps": [
-        "Le plan noir à venir est …f5–…f4 et une avalanche à l'aile roi. Ton plan est b4, a4, et c5 ou b5. Le joueur qui ouvre une colonne le premier gagne généralement la course — et ta colonne est la colonne c.",
-        "Pourquoi …f5 ne fait-il pas encore peur ?",
-        "Les Noirs viennent de jouer …f5. Trouve le coup qui stoppe …f4 et prépare à affronter la tempête.",
-        "Quel est l'intérêt de f3 au-delà de stopper …f4 ?",
-        "Reconstruis le clamp classique depuis le premier coup, en finissant sur la configuration Be3–f3.",
-        "Les Noirs ont pris en f5 et repris avec le pion g. Trouve le coup qui gagne le cavalier en g4."
+        "Le plan noir à venir est …f5–…f4 et une avalanche à l'aile roi.",
+        "Trouve le coup qui stoppe …f4 et prépare à affronter.",
+        "Trouve le coup qui gagne le cavalier en g4.",
+        "h3 ! attaque le cavalier en g4, et le cavalier n'a aucune bonne case."
       ],
       "why": {
-        "1": "Une tempête de pions n'est rapide que si le centre est ouvert ou si le défenseur n'a pas de contre-jeu. Ici d5 a fermé le centre, et ton plan b4–c5 ouvre la colonne c directement sur la dame et la tour noires. La vitesse bat l'espace.",
-        "2": "f3 ! est le coup tranquille qui ôte …f4. Si les Noirs poussent quand même, exf5 ouvre le centre alors que le roi noir est engagé à l'aile roi. La tempête de pions a besoin de cases, et f3 lui refuse la plus importante.",
-        "3": "f3 est un coup à double sens : il stoppe …f4 et prépare exf5. Dès que le roi noir marche dans la tempête, chaque échange central t'aide. C'est le sens profond du clamp classique.",
-        "5": "h3 ! attaque le cavalier en g4, et le cavalier n'a aucune bonne case : …Nf6 marche dans e5, …Nh6 reçoit Bxh6, et …Ne5 reçoit dxe5. La tempête de pions a laissé le cavalier échoué."
-      },
-      "options": {
-        "1": [
-          "Le centre est fermé, donc la tempête de pions est lente et ton jeu d'aile dame est plus rapide",
-          "Parce que …f5 perd un pion de force après exf5, et les Noirs mettent longtemps à le récupérer",
-          "Parce que les Noirs n’ont aucune pièce à l’aile roi, donc l’assaut n’a rien derrière lui"
-        ],
-        "3": [
-          "Il prépare exf5, ouvrant le centre quand le roi noir est engagé",
-          "Il prépare g4 et h4, lançant la propre attaque blanche contre le roi noir",
-          "Il libère f2 pour le roi, afin que les Blancs l’emmènent tôt à l’aile dame"
-        ]
-      },
-      "notes": {
-        "4": {
-          "0": "d4 prend le centre et lance le dispositif classique.",
-          "2": "c4 construit le grand centre que l'Est-Indienne veut attaquer.",
-          "4": "Nc3 soutient e4 et contrôle d5.",
-          "6": "e4 : les deux pions centraux ensemble, exactement la cible dont les Noirs rêvent.",
-          "8": "Nf3 développe et protège d4.",
-          "10": "Be2 est flexible : il évite …Bg4 et met le fou à l'abri de …Nh5.",
-          "12": "O-O : roi en sécurité avant que le centre ne se ferme.",
-          "14": "d5 ! ferme le centre et ôte c5 et e5 aux cavaliers noirs.",
-          "16": "Ne1 se réoriente vers d3, d'où il soutient c5 et l'aile dame.",
-          "18": "Be3 prend la grande diagonale et prépare f3 et f4."
-        }
-      },
-      "theirNotes": {
-        "4": {
-          "1": "…Nf6 contrôle e4 et développe.",
-          "3": "…g6 prépare le fianchetto.",
-          "5": "…Bg7 met le fou sur la grande diagonale.",
-          "7": "…d6 retient e5 et prépare …e5.",
-          "9": "…O-O : les Noirs roquent avant la frappe centrale.",
-          "11": "…e5 est le contre-punch de l'Est-Indienne.",
-          "13": "…Nc6 ajoute de la pression sur d4.",
-          "15": "…Ne7 réoriente le cavalier vers f5 et g6.",
-          "17": "…Nd7 soutient la tempête …f5.",
-          "19": "…f5 commence l'attaque noire à l'aile roi."
-        }
+        "1": "f3 ! est le coup tranquille qui ôte …f4. Si les Noirs poussent quand même, exf5 ouvre le centre alors que le roi noir est engagé à l'aile roi.",
+        "2": "h3 ! attaque le cavalier en g4, et le cavalier n'a aucune bonne case : …Nf6 marche dans e5, …Nh6 reçoit Bxh6, et …Ne5 reçoit dxe5."
       }
     },
     "beat-kings-indian-2": {
       "title": "Pièges de l'Est-Indienne : la tempête f5 et le cavalier échoué",
       "intro": "Le joueur d'Est-Indienne veut te faire paniquer quand …f5 arrive. Apprends les deux réponses calmes — exf5 et h3 — et la tempête se transforme en cible.",
       "steps": [
-        "Les Noirs ont dépensé trois coups sur …Ng4, …f6 et …f5 pour briser ton aile roi. L'addition arrive : le cavalier en g4 est en l'air et le pion e5 est cloué à la défense du roi.",
-        "Rejoue la ligne …Na6, en guettant cette fois le moment où le cavalier atterrit en g4.",
-        "Quel est le signe avant-coureur que la tempête …f5 des Noirs est prématurée ?",
-        "Les Noirs poussent …f5 pour ouvrir l'aile roi. Trouve la prise calme qui retourne la tempête contre eux.",
-        "Pourquoi exf5 fonctionne-t-il alors qu'il ouvre des lignes près de ton propre roi ?",
-        "Reconstruis le clamp principal et finis sur la position Be3. De mémoire.",
-        "Deux réponses à la tempête : f3 stoppe …f4, et exf5 ou h3 punit un …f5 prématuré. L'Est-Indienne est une course — mais seulement si tu la laisses en être une. Ferme le centre, puis fais des pions noirs la cible."
+        "Les Noirs ont dépensé trois coups sur …Ng4.",
+        "Trouve la prise calme qui retourne la tempête contre eux.",
+        "Deux réponses à la tempête, f3 stoppe …f4."
       ],
       "why": {
-        "2": "Une tempête n'est saine que si les pièces derrière elle sont en sécurité. Ici …Ng4 a sauté sur une case où h3 le gagne, et …f6 a affaibli e6. Le signe avant-coureur n'est pas le pion en f5 — c'est le cavalier échoué.",
-        "3": "exf5 ! ouvre le centre alors que le roi noir est encore la cible principale. Si …gxf5, h3 gagne le cavalier en g4 ; si les Noirs reprennent avec le fou, ton centre est mobile et l'attaque noire a perdu son carburant.",
-        "4": "Ouvrir le centre est un calcul, pas une humeur. Compte les rois : celui des Noirs a les trous …f6 et …g6 autour de lui, et le cavalier g4 est en l'air. Le tien a des pions en f2, g3 et h3. Les lignes ouvertes favorisent le camp dont le roi est le plus en sécurité."
-      },
-      "options": {
-        "2": [
-          "Le cavalier en g4 n'a pas de retraite et le pion e5 est cloué",
-          "Les Noirs n’ont pas encore roqué, donc le roi reste coincé au centre",
-          "Les Blancs ont plus de pions à l’aile dame, donc la course est déjà gagnée"
-        ],
-        "4": [
-          "Parce que c'est le roi noir qui a les cases noires affaiblies et un cavalier échoué",
-          "Parce que le roi blanc est totalement sûr dès que le cavalier f3 couvre h2 et g5",
-          "Parce qu’ouvrir des lignes favorise toujours le camp qui a plus d’espace, quels que soient les rois"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "d4 prend le centre et lance le dispositif classique.",
-          "2": "c4 construit le grand centre que l'Est-Indienne veut attaquer.",
-          "4": "Nc3 soutient e4 et contrôle d5.",
-          "6": "e4 : les deux pions centraux ensemble, exactement la cible dont les Noirs rêvent.",
-          "8": "Nf3 développe et protège d4.",
-          "10": "Be2 est flexible : il évite …Bg4 et met le fou à l'abri de …Nh5.",
-          "12": "O-O : roi en sécurité avant que le centre ne se ferme.",
-          "14": "Be3 prend la grande diagonale et invite …Ng4.",
-          "16": "Bg5 ! cloue le cavalier et stoppe …f5 pour l'instant.",
-          "18": "Bc1 recule calmement ; le fou reste sur la diagonale h6–c1."
-        },
-        "5": {
-          "0": "d4 prend le centre et lance le dispositif classique.",
-          "2": "c4 construit le grand centre que l'Est-Indienne veut attaquer.",
-          "4": "Nc3 soutient e4 et contrôle d5.",
-          "6": "e4 : les deux pions centraux ensemble, exactement la cible dont les Noirs rêvent.",
-          "8": "Nf3 développe et protège d4.",
-          "10": "Be2 est flexible : il évite …Bg4 et met le fou à l'abri de …Nh5.",
-          "12": "O-O : roi en sécurité avant que le centre ne se ferme.",
-          "14": "d5 ! ferme le centre et ôte c5 et e5 aux cavaliers noirs.",
-          "16": "Ne1 se réoriente vers d3, d'où il soutient c5 et l'aile dame.",
-          "18": "Be3 prend la grande diagonale et prépare f3 et f4."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "…Nf6 contrôle e4 et développe.",
-          "3": "…g6 prépare le fianchetto.",
-          "5": "…Bg7 met le fou sur la grande diagonale.",
-          "7": "…d6 retient e5 et prépare …e5.",
-          "9": "…O-O : les Noirs roquent avant la frappe centrale.",
-          "11": "…Na6 garde le pion c7 libre et prépare …c5 ou …Nc5.",
-          "13": "…e5 est le contre-punch de l'Est-Indienne.",
-          "15": "…Ng4 essaie d'échanger le fou et d'amollir l'aile roi.",
-          "17": "…f6 chasse le fou et prépare …f5."
-        },
-        "5": {
-          "1": "…Nf6 contrôle e4 et développe.",
-          "3": "…g6 prépare le fianchetto.",
-          "5": "…Bg7 met le fou sur la grande diagonale.",
-          "7": "…d6 retient e5 et prépare …e5.",
-          "9": "…O-O : les Noirs roquent avant la frappe centrale.",
-          "11": "…e5 est le contre-punch de l'Est-Indienne.",
-          "13": "…Nc6 ajoute de la pression sur d4.",
-          "15": "…Ne7 réoriente le cavalier vers f5 et g6.",
-          "17": "…Nd7 soutient la tempête …f5.",
-          "19": "…f5 commence l'attaque noire à l'aile roi."
-        }
+        "1": "exf5 ! ouvre le centre alors que le roi noir est encore la cible principale."
       }
     }
   },

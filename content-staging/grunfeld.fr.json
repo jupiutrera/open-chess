@@ -4,81 +4,63 @@
       "title": "Construisez la Grünfeld dès le premier coup",
       "intro": "Ne vous contentez pas de reconnaître la Grünfeld : jouez-la. Offrez le centre aux Blancs avec …d5 et …Cxc3, puis démantelez-le avec …c5, le fou de g7 et la pression des pièces. Construisez-la à la main contre chaque ordre de coups.",
       "steps": [
-        "Voici la coque Grünfeld : les Blancs possèdent un fier centre en d4, c3 et e4, et chaque pion y est une cible. Le fou de g7, le pion c5 et le cavalier c6 pressent tous d4. Construisez-la maintenant vous-même.",
-        "Jouez toute la Grünfeld d’échange contre la structure classique : suivez les flèches et les raisons.",
+        "Voici la coque Grünfeld, les Blancs possèdent un fier centre en d4, c3 et e4.",
+        "Jouez toute la Grünfeld d’échange contre la structure classique.",
         "Maintenant de mémoire. Même coque, même chronométrage, sans flèches.",
-        "Vous venez de donner un énorme centre aux Blancs gratuitement. Pourquoi n’est-ce pas perdant ?",
-        "Les Blancs sont sur le point de botter votre cavalier avec e4. Pourquoi répondez-vous à e4 par …Cxc3 au lieu de reculer ?",
-        "Les Blancs évitent l’échange avec un précoce Ag5. Suivez les flèches : contre-attaquez avec …Ce4 et …c5.",
-        "L’anti-Grünfeld Ag5 de mémoire. …Ce4 d’abord, puis …c5 et le fianchetto.",
-        "Les Blancs restent tranquilles avec Cf3 et Ac4. De mémoire : fianchetto, puis répondez à l’attaque sur votre cavalier avec …Cb6.",
-        "Vous avez construit la même défense de trois façons. La structure est …Cf6, …g6, …d5, la capture en c3 ou le contre …Cb6, le fianchetto, le roque, et toujours …c5 avant que les Blancs ne consolident. Le centre est un cadeau que vous comptez briser."
+        "Les Blancs évitent l’échange avec un précoce Ag5.",
+        "L’anti-Grünfeld Ag5 de mémoire.",
+        "Les Blancs restent tranquilles avec Cf3 et Ac4.",
+        "Vous avez construit la même défense de trois façons."
       ],
-      "why": {
-        "3": "La Grünfeld est un pari : un centre de pions qui ne peut ni avancer ni être défendu n’est pas une force mais une cible. Toute votre armée — …c5, …Cc6, …Fg4, …Da5 — existe pour attaquer d4 et c3 jusqu’à ce que le centre craque.",
-        "4": "…Cxc3 ! est le point de toute l’ouverture. Après bxc3, les Blancs ne peuvent ni dissoudre facilement le centre ni avancer c3-c4, donc les fiers pions restent immobiles, et tout ce que vous développez les attaque. Une retraite de cavalier comme …Cb6 laisserait aux Blancs un centre souple et sain."
-      },
-      "options": {
-        "3": [
-          "Parce que le centre est rigide et fixe : une cible pour …c5, le fou de g7 et la pression des pièces",
-          "Parce que la dame des Blancs ne peut plus défendre le côté roi, donc une attaque directe décide",
-          "Parce que les pions c doublés sont simplement perdus dans les prochains coups"
-        ],
-        "4": [
-          "Reculer perd la pièce en e5, puisque le cavalier n’a aucune case",
-          "Échanger double les pions c des Blancs et colle le centre sur place comme cible fixe",
-          "Le cavalier était nécessaire en c3 pour préparer un rapide échec …Da5"
-        ]
-      },
       "notes": {
         "1": {
-          "1": "Développez le cavalier et attendez. Vous invitez c4 et Cc3 pour que …d5 devienne un défi Grünfeld, pas juste un coup de pion.",
+          "1": "Développez le cavalier et attendez.",
           "3": "Préparez le fianchetto avant de toucher le centre. Le fou de g7 est l’âme de toute la défense.",
           "5": "Frappez avec …d5 ! C’est la Grünfeld : vous attaquez le centre que les Blancs viennent de construire au lieu de le mirer.",
-          "7": "Recapturez avec le cavalier. Vous laissez joyeusement les Blancs construire un grand centre : ce sera votre cible, pas votre peur.",
+          "7": "Recapturez avec le cavalier.",
           "9": "Échangez le cavalier avant qu’il ne soit botté. …Cxc3 double les pions c des Blancs et laisse le centre rigide et attaquable.",
-          "11": "Le fou atterrit en g7 et fixe d4 et c3. Les Blancs ont le centre ; vous avez la pression contre lui.",
+          "11": "Le fou atterrit en g7 et fixe d4 et c3.",
           "13": "Frappez le centre immédiatement avec …c5. La Grünfeld n’admire jamais la masse de pions ennemie : elle l’attaque.",
           "15": "Ajoutez le cavalier à l’attaque sur d4. Chaque pièce que vous développez doit questionner le centre des Blancs.",
           "17": "Roquez maintenant : votre roi doit être en sécurité avant l’ouverture du centre. Puis les idées …Fg4, …cxd4 et …Da5 continuent de presser."
         },
         "2": {
-          "1": "Développez le cavalier et attendez. Vous invitez c4 et Cc3 pour que …d5 devienne un défi Grünfeld, pas juste un coup de pion.",
+          "1": "Développez le cavalier et attendez.",
           "3": "Préparez le fianchetto avant de toucher le centre. Le fou de g7 est l’âme de toute la défense.",
           "5": "Frappez avec …d5 ! C’est la Grünfeld : vous attaquez le centre que les Blancs viennent de construire au lieu de le mirer.",
-          "7": "Recapturez avec le cavalier. Vous laissez joyeusement les Blancs construire un grand centre : ce sera votre cible, pas votre peur.",
+          "7": "Recapturez avec le cavalier.",
           "9": "Échangez le cavalier avant qu’il ne soit botté. …Cxc3 double les pions c des Blancs et laisse le centre rigide et attaquable.",
-          "11": "Le fou atterrit en g7 et fixe d4 et c3. Les Blancs ont le centre ; vous avez la pression contre lui.",
+          "11": "Le fou atterrit en g7 et fixe d4 et c3.",
           "13": "Frappez le centre immédiatement avec …c5. La Grünfeld n’admire jamais la masse de pions ennemie : elle l’attaque.",
           "15": "Ajoutez le cavalier à l’attaque sur d4. Chaque pièce que vous développez doit questionner le centre des Blancs.",
           "17": "Roquez maintenant : votre roi doit être en sécurité avant l’ouverture du centre. Puis les idées …Fg4, …cxd4 et …Da5 continuent de presser."
         },
+        "3": {
+          "1": "Même premier coup. La réponse Grünfeld ne dépend pas du quatrième coup des Blancs.",
+          "3": "Préparation du fianchetto comme d’habitude. La coque est la même quoi que choisissent les Blancs.",
+          "5": "Jouez …d5 quand même. Ag5 ne cloue encore rien : le défi tient.",
+          "7": "Contre-attaquez le fou avec …Ce4 !. La Grünfeld ne défend jamais passivement : elle repose des questions.",
+          "9": "Recapturez avec le pion et gardez un pied-à-terre au centre. Le pion e doublé est actif, pas faible.",
+          "11": "Frappez le centre avec …c5 avant que les Blancs ne consolident. La recette survit à chaque ordre de coups.",
+          "13": "Terminez le fianchetto. Le fou appartient à g7 même quand il arrive tard : maintenant d4 est sous le feu."
+        },
+        "4": {
+          "1": "Même premier coup. La réponse Grünfeld ne dépend pas du quatrième coup des Blancs.",
+          "3": "Préparation du fianchetto comme d’habitude. La coque est la même quoi que choisissent les Blancs.",
+          "5": "Jouez …d5 quand même. Ag5 ne cloue encore rien : le défi tient.",
+          "7": "Contre-attaquez le fou avec …Ce4 !. La Grünfeld ne défend jamais passivement : elle repose des questions.",
+          "9": "Recapturez avec le pion et gardez un pied-à-terre au centre. Le pion e doublé est actif, pas faible.",
+          "11": "Frappez le centre avec …c5 avant que les Blancs ne consolident. La recette survit à chaque ordre de coups.",
+          "13": "Terminez le fianchetto. Le fou appartient à g7 même quand il arrive tard : maintenant d4 est sous le feu."
+        },
         "5": {
-          "1": "Même premier coup. La réponse Grünfeld ne dépend pas du quatrième coup des Blancs.",
-          "3": "Préparation du fianchetto comme d’habitude. La coque est la même quoi que choisissent les Blancs.",
-          "5": "Jouez …d5 quand même. Ag5 ne cloue encore rien : le défi tient.",
-          "7": "Contre-attaquez le fou avec …Ce4 !. La Grünfeld ne défend jamais passivement : elle repose des questions.",
-          "9": "Recapturez avec le pion et gardez un pied-à-terre au centre. Le pion e doublé est actif, pas faible.",
-          "11": "Frappez le centre avec …c5 avant que les Blancs ne consolident. La recette survit à chaque ordre de coups.",
-          "13": "Terminez le fianchetto. Le fou appartient à g7 même quand il arrive tard : maintenant d4 est sous le feu."
-        },
-        "6": {
-          "1": "Même premier coup. La réponse Grünfeld ne dépend pas du quatrième coup des Blancs.",
-          "3": "Préparation du fianchetto comme d’habitude. La coque est la même quoi que choisissent les Blancs.",
-          "5": "Jouez …d5 quand même. Ag5 ne cloue encore rien : le défi tient.",
-          "7": "Contre-attaquez le fou avec …Ce4 !. La Grünfeld ne défend jamais passivement : elle repose des questions.",
-          "9": "Recapturez avec le pion et gardez un pied-à-terre au centre. Le pion e doublé est actif, pas faible.",
-          "11": "Frappez le centre avec …c5 avant que les Blancs ne consolident. La recette survit à chaque ordre de coups.",
-          "13": "Terminez le fianchetto. Le fou appartient à g7 même quand il arrive tard : maintenant d4 est sous le feu."
-        },
-        "7": {
           "1": "Développez le cavalier d’abord, comme toujours dans cette défense.",
           "3": "La préparation du fianchetto ne change jamais. g6 vient avant le combat central.",
           "5": "Défiez avec …d5. Si les Blancs évitent e4, le combat est plus lent mais l’idée est identique.",
           "7": "Prenez le centre avec le cavalier. Depuis d5 il vise c3, e3 et toute l’aile dame.",
           "9": "Complétez le fianchetto maintenant. Les Blancs ont choisi une structure tranquille, donc le fou vient sans hâte mais avec plein d’effet.",
-          "11": "Roquez maintenant. Votre coque est complète et …c5 vient ensuite : le centre que les Blancs ont évité est maintenant à vous de frapper.",
-          "13": "Quand Ac4 attaque le cavalier, reculez en b6 et contre-attaquez le fou. Un tempo dépensé par les Blancs est un tempo gagné pour vous."
+          "11": "Roquez maintenant. Votre coque est complète et …c5 vient ensuite : le centre que les Blancs ont évité est maintenant.",
+          "13": "Quand Ac4 attaque le cavalier, reculez en b6 et contre-attaquez le fou."
         }
       },
       "theirNotes": {
@@ -87,42 +69,42 @@
           "2": "Les Blancs soutiennent les idées d5 et gagnent de l’espace, mais engagent le pion c tôt ; votre …g6 construit le fianchetto sans dérangement.",
           "4": "Les Blancs développent et défendent d5, mais bloquent le défenseur du pion c ; votre …d5 ! défie tout à la fois.",
           "6": "Les Blancs gagnent un tempo en échangeant vers le centre, mais aident votre cavalier à se centraliser ; votre …Cxd5 accepte le cadeau.",
-          "8": "Les Blancs construisent le centre idéal avec e4 et bottent votre cavalier, mais la masse de pions est rigide ; votre …Cxc3 double les pions c.",
-          "10": "Les Blancs recapturent vers le centre et gardent la grande chaîne de pions, pourtant c3 et d4 deviennent des cibles fixes ; votre …Fg7 les vise.",
+          "8": "Les Blancs construisent le centre idéal avec e4 et bottent votre cavalier, mais la masse de pions est rigide.",
+          "10": "Les Blancs recapturent vers le centre et gardent la grande chaîne de pions.",
           "12": "Les Blancs développent le fou activement et visent f7, mais ne font rien pour défendre d4 ; votre …c5 frappe la base immédiatement.",
           "14": "Les Blancs développent le cavalier en e2 pour tenir d4, mais il y est passif ; votre …Cc6 s’accumule sur la cible.",
-          "16": "Les Blancs terminent la structure classique et protègent encore d4, mais chaque pièce est liée à la défense ; votre roque complète la coque."
+          "16": "Les Blancs terminent la structure classique et protègent encore d4, mais chaque pièce est liée à la défense."
         },
         "2": {
           "0": "Les Blancs revendiquent l’espace central avec le pion de dame, invitant à une bataille classique ; votre …Cf6 reste souple.",
           "2": "Les Blancs soutiennent les idées d5 et gagnent de l’espace, mais engagent le pion c tôt ; votre …g6 construit le fianchetto sans dérangement.",
           "4": "Les Blancs développent et défendent d5, mais bloquent le défenseur du pion c ; votre …d5 ! défie tout à la fois.",
           "6": "Les Blancs gagnent un tempo en échangeant vers le centre, mais aident votre cavalier à se centraliser ; votre …Cxd5 accepte le cadeau.",
-          "8": "Les Blancs construisent le centre idéal avec e4 et bottent votre cavalier, mais la masse de pions est rigide ; votre …Cxc3 double les pions c.",
-          "10": "Les Blancs recapturent vers le centre et gardent la grande chaîne de pions, pourtant c3 et d4 deviennent des cibles fixes ; votre …Fg7 les vise.",
+          "8": "Les Blancs construisent le centre idéal avec e4 et bottent votre cavalier, mais la masse de pions est rigide.",
+          "10": "Les Blancs recapturent vers le centre et gardent la grande chaîne de pions.",
           "12": "Les Blancs développent le fou activement et visent f7, mais ne font rien pour défendre d4 ; votre …c5 frappe la base immédiatement.",
           "14": "Les Blancs développent le cavalier en e2 pour tenir d4, mais il y est passif ; votre …Cc6 s’accumule sur la cible.",
-          "16": "Les Blancs terminent la structure classique et protègent encore d4, mais chaque pièce est liée à la défense ; votre roque complète la coque."
+          "16": "Les Blancs terminent la structure classique et protègent encore d4, mais chaque pièce est liée à la défense."
+        },
+        "3": {
+          "0": "Les Blancs revendiquent l’espace central avec le pion de dame ; votre …Cf6 reste souple.",
+          "2": "Les Blancs gagnent de l’espace à la dame avec c4 ; votre …g6 construit le fianchetto sans dérangement.",
+          "4": "Les Blancs développent et défendent le centre ; votre …d5 ! le défie quand même : c’est l’esprit Grünfeld.",
+          "6": "Les Blancs essaient l’anti-Grünfeld Ag5, sans encore rien clouer mais en évitant l’échange ; votre …Ce4 ! contre-attaque.",
+          "8": "Les Blancs acceptent l’échange et gagnent les tempos de votre cavalier, mais concèdent le pied-à-terre central ; votre …dxe4 recapture avec activité.",
+          "10": "Les Blancs défendent d4 avec la dame et préparent le long roque, mais accusent un retard de développement ; votre …c5 frappe en premier.",
+          "12": "Les Blancs soutiennent le centre et ouvrent le fou, pourtant le roi est encore central."
+        },
+        "4": {
+          "0": "Les Blancs revendiquent l’espace central avec le pion de dame ; votre …Cf6 reste souple.",
+          "2": "Les Blancs gagnent de l’espace à la dame avec c4 ; votre …g6 construit le fianchetto sans dérangement.",
+          "4": "Les Blancs développent et défendent le centre ; votre …d5 ! le défie quand même : c’est l’esprit Grünfeld.",
+          "6": "Les Blancs essaient l’anti-Grünfeld Ag5, sans encore rien clouer mais en évitant l’échange ; votre …Ce4 ! contre-attaque.",
+          "8": "Les Blancs acceptent l’échange et gagnent les tempos de votre cavalier, mais concèdent le pied-à-terre central ; votre …dxe4 recapture avec activité.",
+          "10": "Les Blancs défendent d4 avec la dame et préparent le long roque, mais accusent un retard de développement ; votre …c5 frappe en premier.",
+          "12": "Les Blancs soutiennent le centre et ouvrent le fou, pourtant le roi est encore central."
         },
         "5": {
-          "0": "Les Blancs revendiquent l’espace central avec le pion de dame ; votre …Cf6 reste souple.",
-          "2": "Les Blancs gagnent de l’espace à la dame avec c4 ; votre …g6 construit le fianchetto sans dérangement.",
-          "4": "Les Blancs développent et défendent le centre ; votre …d5 ! le défie quand même : c’est l’esprit Grünfeld.",
-          "6": "Les Blancs essaient l’anti-Grünfeld Ag5, sans encore rien clouer mais en évitant l’échange ; votre …Ce4 ! contre-attaque.",
-          "8": "Les Blancs acceptent l’échange et gagnent les tempos de votre cavalier, mais concèdent le pied-à-terre central ; votre …dxe4 recapture avec activité.",
-          "10": "Les Blancs défendent d4 avec la dame et préparent le long roque, mais accusent un retard de développement ; votre …c5 frappe en premier.",
-          "12": "Les Blancs soutiennent le centre et ouvrent le fou, pourtant le roi est encore central ; votre …Fg7 complète la coque avec pression."
-        },
-        "6": {
-          "0": "Les Blancs revendiquent l’espace central avec le pion de dame ; votre …Cf6 reste souple.",
-          "2": "Les Blancs gagnent de l’espace à la dame avec c4 ; votre …g6 construit le fianchetto sans dérangement.",
-          "4": "Les Blancs développent et défendent le centre ; votre …d5 ! le défie quand même : c’est l’esprit Grünfeld.",
-          "6": "Les Blancs essaient l’anti-Grünfeld Ag5, sans encore rien clouer mais en évitant l’échange ; votre …Ce4 ! contre-attaque.",
-          "8": "Les Blancs acceptent l’échange et gagnent les tempos de votre cavalier, mais concèdent le pied-à-terre central ; votre …dxe4 recapture avec activité.",
-          "10": "Les Blancs défendent d4 avec la dame et préparent le long roque, mais accusent un retard de développement ; votre …c5 frappe en premier.",
-          "12": "Les Blancs soutiennent le centre et ouvrent le fou, pourtant le roi est encore central ; votre …Fg7 complète la coque avec pression."
-        },
-        "7": {
           "0": "Les Blancs revendiquent l’espace central avec le pion de dame ; votre …Cf6 reste souple.",
           "2": "Les Blancs gagnent de l’espace à la dame avec c4 ; votre …g6 construit le fianchetto sans dérangement.",
           "4": "Les Blancs développent et défendent le centre ; votre …d5 ! le défie quand même.",
@@ -138,56 +120,29 @@
       "title": "Démantelez le centre",
       "intro": "Les Blancs ont le centre que vous leur avez donné. Récupérez la mise : attaquez d4 avec …c5 et …Cc6, clouez avec …Fg4, et accueillez chaque poussée centrale par un contre-coup.",
       "steps": [
-        "…c5 est le premier coup de marteau. Il attaque d4 avant le roque des Blancs et force une décision : pousser d5 et perdre de la souplesse, défendre passivement, ou échanger et ouvrir la longue diagonale pour votre fou.",
-        "La pression est en couches : le pion c5, le cavalier c6 et le fou de g7 frappent tous d4, pendant que …Da5 ou …Dc7 frapperont c3. Les pièces des Blancs défendent des pions ; les vôtres les attaquent. C’est tout le plan de milieu de partie.",
-        "Les Blancs viennent de pousser e4-e5, gagnant de l’espace sans encore rien botter. Comment répond un joueur Grünfeld ?",
-        "Terminez la coque dans le bon ordre : sécurisez le roi, puis clouez le défenseur de d4.",
-        "L’idée du Système Russe : la dame des Blancs attaque d5 et b7 avant même que vous n’acheviez le fianchetto. Une défense passive comme …e6 étranglerait votre propre fou. La réponse Grünfeld est active : rendez le pion à vos conditions.",
-        "Accueillez la sortie de dame russe activement : relâchez le pion, puis roquez dans la pression.",
-        "Quand les Blancs évitent e4, votre plan s’adapte, il ne meurt pas : …c5 frappe toujours d4, …Cc6 et …Fg4 développent avec pression, et parfois …e5 saisit même le centre que les Blancs ont décliné. La pression du fianchetto est permanente."
+        "…c5 est le premier coup de marteau.",
+        "Terminez la coque dans le bon ordre, sécurisez le roi.",
+        "L’idée du Système Russe.",
+        "Accueillez la sortie de dame russe activement, relâchez le pion.",
+        "Quand les Blancs évitent e4, votre plan s’adapte, il ne meurt pas."
       ],
       "why": {
-        "2": "De l’espace sans cible à botter n’est pas une attaque. Le pion d4 est toujours arriéré et fixe, donc …cxd4, …Fg4, …Da5 et les ruptures …f6 continuent tous de questionner le centre. Les retraites paniquées offrent l’initiative aux Blancs gratuitement.",
-        "3": "Roquer d’abord compte : le centre peut s’ouvrir à tout moment, et votre roi ne doit pas y être. Puis …Fg4 cloue le cavalier e2, un défenseur de d4 en moins, et la pression sur le centre devient réelle.",
-        "5": "…dxc4 ! semble une reddition mais est la réponse de manuel : la dame des Blancs recapture hors-jeu, et après …O-O vous répliquez avec …b6, …Fb7 ou …c5 avec un plein développement. Saisir ou défendre passivement est ce que le Système Russe espère."
-      },
-      "options": {
-        "2": [
-          "Continuez d’attaquer la base : le pion e5 n’a rien changé au plan contre d4",
-          "Reculez tout et défendez le côté roi contre l’attaque à venir",
-          "Échangez le fou de g7 contre le cavalier c3 avant qu’il ne saute en d5"
-        ]
+        "1": "Roquer d’abord compte : le centre peut s’ouvrir à tout moment, et votre roi ne doit pas y être.",
+        "3": "…dxc4 ! semble une reddition mais est la réponse de manuel : la dame des Blancs recapture hors-jeu, et après …O-O vous répliquez avec …b6, …Fb7 ou …c5 avec."
       }
     },
     "grunfeld-traps": {
       "title": "Tours de chronométrage et pions cupides",
       "intro": "La Grünfeld punit des deux côtés : les ruptures mal chronométrées perdent vos pions, et les saisies cupides des Blancs perdent leur centre. Apprenez de quel côté du chronométrage vous êtes.",
       "steps": [
-        "Le coup de rêve est …e5 : un pion frappant tout le centre. Mais les rêves ont besoin de soutien : ici rien ne défend encore e5, donc la rupture doit attendre la pression …Cc6 ou …c5 d’abord. Le chronométrage est toute l’ouverture.",
-        "Que se passe-t-il si les Noirs jouent le prématuré …e5 maintenant ?",
-        "Maintenant le cavalier en c6 défend e5 et votre roi est en sécurité. Frappez le centre, puis gardez les pièces actives.",
-        "Dans les lignes Ag5, les rôles s’inversent : les Blancs ont pris votre cavalier en e4, mais la recapture …dxe4 coince un pion dans leur camp et …c5 vise déjà d4. Tenir avidement le centre avec f4 affaiblirait e3 et le roi : les Blancs doivent se démêler, pas saisir.",
-        "Le pion d4 est attaqué trois fois et défendu deux fois. Pourquoi les Noirs gardent-ils d’habitude la tension avec …Fg4 ou …Da5 au lieu de saisir avec …cxd4 et des captures de pièces ?",
-        "Les Blancs ont décliné e4 et roqué tranquillement. Saisissez l’espace qu’ils ont abandonné, puis développez avec pression.",
-        "La position Grünfeld mature : chaque pièce noire rejoindra le siège : …Da5 ou …Dc7 frappe c3, …Fg4 retire un défenseur, …Tfd8 ajoute un quatrième attaquant à d4. L’espace supplémentaire des Blancs est un prêt, et les intérêts sont dus."
+        "Le coup de rêve est …e5 : un pion frappant tout le centre.",
+        "Frappez le centre, puis gardez les pièces actives.",
+        "Saisissez l’espace qu’ils ont abandonné, puis développez avec pression.",
+        "La position Grünfeld mature, chaque pièce noire rejoindra le siège, …Da5 ou …Dc7 frappe c3."
       ],
       "why": {
-        "1": "Une rupture de pion n’est forte que par ses défenseurs. Ici …e5?? perd le pion en dxe5 sans recapture. Jouez …c5 et …Cc6 d’abord : une fois le cavalier qui défend e5 en place, la rupture devient une vraie arme au lieu d’un don.",
-        "2": "…e5 ! fonctionne maintenant parce que le cavalier c6 la garde. La poussée d5 des Blancs semble effrayante mais ne fait que botter le cavalier en e7, d’où il peut se rerouter vers f5 ou soutenir …cxd4. Le centre rigide continue d’être une cible, pas une force.",
-        "4": "Le joueur Grünfeld est un créancier, pas un voleur. Chaque capture en d4 permet aux Blancs de recapturer vers le centre avec tempo, en démêlant les pièces. Une pression soutenue — …Fg4, …Da5, …Tfd8 — garde les Blancs ligotés jusqu’à ce que le centre s’effondre de lui-même.",
-        "5": "…c5 ! fonctionne aussi ici : sans le pion e4, d4 est la seule fierté centrale des Blancs, et elle est attaquée immédiatement. Après Fd3, …Cc6 termine le développement en frappant encore d4 : la ligne tranquille est devenue le même jeu de pression."
-      },
-      "options": {
-        "1": [
-          "Les Blancs poussent d5 avec tempo et le centre devient une masse de pions roulante",
-          "dxe5 gagne simplement le pion : rien dans le camp noir ne défend encore e5",
-          "Le coup fonctionne parfaitement, puisque e5 est toujours la rupture Grünfeld"
-        ],
-        "4": [
-          "Capturer libère les pièces des Blancs et les recaptures centralisent la dame : la pression vaut plus qu’un pion",
-          "Le pion d4 est empoisonné : le prendre perd la dame sur une attaque découverte",
-          "Les Noirs ne peuvent pas capturer parce que le pion c5 est cloué au roi"
-        ]
+        "1": "…b6! prépare Fb7 et garde le centre intact. Le …e5 prématuré perd du temps — la patience garde d5.",
+        "2": "…Cxc4! gagne le fou et ouvre le jeu pour les pièces noires. Puis …c5 suit, attaquant d4 à la manière Grünfeld."
       }
     }
   },

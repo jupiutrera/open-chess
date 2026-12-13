@@ -4,26 +4,15 @@
       "title": "Affronta la Viennese dalla prima mossa",
       "intro": "Risponderai alla Viennese con le tue mani: contrasterai il gambetto con ...d5, userai la cattura Frankenstein-Dracula contro Ac4 e resterai attivo contro le versioni tranquille.",
       "steps": [
-        "Questa è la situazione anti-gambetto: il tuo cavallo è al sicuro su e4, il tuo re è al sicuro, e il Bianco deve ancora giustificare l'allentamento con f4. Costruisci la strada da solo.",
-        "Gioca la risposta principale al Gambetto Vienna, guidata una mossa alla volta.",
+        "Questa è la situazione anti-gambetto, il tuo cavallo è al sicuro su e4.",
+        "Gioca la risposta principale al Gambetto Vienna.",
         "Ripeti a memoria l'antidoto al Gambetto Vienna.",
-        "Perché ...d5 è la risposta chiave al Gambetto Vienna?",
         "Il Bianco sceglie Bc4. Percorri con attenzione la difesa Frankenstein-Dracula.",
         "Ripeti a memoria la difesa Frankenstein-Dracula.",
-        "Il Bianco gioca il Vienna tranquillo. A memoria, inchioda il cavallo importante e completa lo sviluppo.",
-        "Il Bianco fa il fianchetto. A memoria, colpisci il centro prima che l'alfiere diventi forte.",
-        "Ora possiedi quattro risposte al Vienna. La regola è semplice: a f4 rispondi con ...d5, a Bc4 con una cattura tattica, e al gioco lento con uno sviluppo attivo."
+        "Il Bianco gioca il Vienna tranquillo.",
+        "Il Bianco fa il fianchetto.",
+        "Ora possiedi quattro risposte al Vienna."
       ],
-      "why": {
-        "3": "Il gambetto vuole ...exf4, quando e5 caccia il tuo cavallo e il Bianco costruisce un centro ampio. ...d5 contrattacca subito, così il cavallo arriva poi su e4 con uno scopo."
-      },
-      "options": {
-        "3": [
-          "Sfida il centro prima che il Bianco possa cacciare il cavallo con e5",
-          "Vince subito il pedone f4, perché il Bianco non può più difenderlo",
-          "Impedisce al Bianco di sviluppare mai la donna in f3 o h5"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Prendi il centro e lascia al Bianco il pedone e4 che deve difendere.",
@@ -43,6 +32,14 @@
           "11": "Sviluppa e copri il re prima di aprire la colonna e.",
           "13": "Arrocca fuori dal centro con materiale pari e pezzi attivi."
         },
+        "3": {
+          "1": "Prendi il centro e lascia al Bianco il pedone e4 che deve difendere.",
+          "3": "Attacca e4 e invita il giocatore della Vienna a rivelare f4 prima che ti impegni.",
+          "5": "Prendi il pedone: se il Bianco lo recupera, ...d5 attacca alfiere e cavallo.",
+          "7": "Ritirati guadagnando tempo, attaccando l'alfiere in c4 e coprendo f7.",
+          "9": "Sviluppa l'alfiere e preparati ad arroccare; mosse tranquille sgonfiano Qh5.",
+          "11": "Sviluppa verso il centro e aumenta la pressione sulla posizione sciolta del Bianco."
+        },
         "4": {
           "1": "Prendi il centro e lascia al Bianco il pedone e4 che deve difendere.",
           "3": "Attacca e4 e invita il giocatore della Vienna a rivelare f4 prima che ti impegni.",
@@ -54,20 +51,12 @@
         "5": {
           "1": "Prendi il centro e lascia al Bianco il pedone e4 che deve difendere.",
           "3": "Attacca e4 e invita il giocatore della Vienna a rivelare f4 prima che ti impegni.",
-          "5": "Prendi il pedone: se il Bianco lo recupera, ...d5 attacca alfiere e cavallo.",
-          "7": "Ritirati guadagnando tempo, attaccando l'alfiere in c4 e coprendo f7.",
-          "9": "Sviluppa l'alfiere e preparati ad arroccare; mosse tranquille sgonfiano Qh5.",
-          "11": "Sviluppa verso il centro e aumenta la pressione sulla posizione sciolta del Bianco."
-        },
-        "6": {
-          "1": "Prendi il centro e lascia al Bianco il pedone e4 che deve difendere.",
-          "3": "Attacca e4 e invita il giocatore della Vienna a rivelare f4 prima che ti impegni.",
           "5": "Sviluppa simmetricamente e controlla d4; ora il Bianco deve dichiarare un piano.",
           "7": "Inchioda il cavallo che difende e4 e preparati a smontare il coordinamento del Bianco.",
           "9": "Arrocca prima che la tensione centrale apra la scacchiera.",
           "11": "Metti al sicuro e5 e apri l'alfiere camposcuro senza indebolire il re."
         },
-        "7": {
+        "6": {
           "1": "Prendi il centro e lascia al Bianco il pedone e4 che deve difendere.",
           "3": "Attacca e4 e invita il giocatore della Vienna a rivelare f4 prima che ti impegni.",
           "5": "Colpisci prima che la fianchettatura si stabilizzi; il centro conta più della simmetria.",
@@ -95,6 +84,14 @@
           "10": "Il Bianco costruisce il centro ampio che il gambetto doveva comprare.",
           "12": "Il Bianco sviluppa attorno alla donna e si prepara a recuperare in sicurezza."
         },
+        "3": {
+          "0": "Il Bianco rivendica il centro e apre linee per un gioco rapido dei pezzi.",
+          "2": "Il Bianco difende e4 mantenendo disponibili f4 e le mosse anticipate di donna.",
+          "4": "Il Bianco punta f7 e spera che la tua cattura con il cavallo sia solo ingordigia.",
+          "6": "Il Bianco attacca e5 e punta f7, cercando di trasformare la posizione in una trappola.",
+          "8": "Il Bianco tiene l'alfiere puntato su f7 per un colpo scoperto successivo.",
+          "10": "Il Bianco finalmente sviluppa e cerca Nb5 o pressione su e5."
+        },
         "4": {
           "0": "Il Bianco rivendica il centro e apre linee per un gioco rapido dei pezzi.",
           "2": "Il Bianco difende e4 mantenendo disponibili f4 e le mosse anticipate di donna.",
@@ -106,20 +103,12 @@
         "5": {
           "0": "Il Bianco rivendica il centro e apre linee per un gioco rapido dei pezzi.",
           "2": "Il Bianco difende e4 mantenendo disponibili f4 e le mosse anticipate di donna.",
-          "4": "Il Bianco punta f7 e spera che la tua cattura con il cavallo sia solo ingordigia.",
-          "6": "Il Bianco attacca e5 e punta f7, cercando di trasformare la posizione in una trappola.",
-          "8": "Il Bianco tiene l'alfiere puntato su f7 per un colpo scoperto successivo.",
-          "10": "Il Bianco finalmente sviluppa e cerca Nb5 o pressione su e5."
-        },
-        "6": {
-          "0": "Il Bianco rivendica il centro e apre linee per un gioco rapido dei pezzi.",
-          "2": "Il Bianco difende e4 mantenendo disponibili f4 e le mosse anticipate di donna.",
           "4": "Il Bianco sviluppa normalmente e può trasporre in strutture italiane più tranquille.",
           "6": "Il Bianco punta f7 ma non ha più lo stesso salto anticipato di donna.",
           "8": "Il Bianco toglie il re dal centro prima che la tensione si rompa.",
           "10": "Il Bianco mantiene il centro compatto e aspetta che il tuo alfiere decida."
         },
-        "7": {
+        "6": {
           "0": "Il Bianco rivendica il centro e apre linee per un gioco rapido dei pezzi.",
           "2": "Il Bianco difende e4 mantenendo disponibili f4 e le mosse anticipate di donna.",
           "4": "Il Bianco sceglie un fianchetto lento e spera di controllare il centro da lontano.",
@@ -133,111 +122,30 @@
       "title": "Sfrutta la fragilità della Viennese",
       "intro": "La Viennese nasconde aggressione dietro Cc3, ma f4 indebolisce il re e Df3 può bloccare il cavallo stesso del Bianco. Impara come il Nero trasforma questi costi in controgioco centrale.",
       "steps": [
-        "La posizione del gambetto è una ricevuta. Il Bianco ha aperto la colonna f e costruito d4-e5, ma il re è più esposto e la donna ha speso una mossa su f3. I tuoi pezzi sono naturali e al sicuro.",
-        "Perché prendere il pedone f4 di solito è sbagliato per il Nero?",
-        "Il Bianco ha appena spinto f4. Scegli la mossa che toglie al gambetto il suo senso.",
-        "Bc4 sembra una normale mossa di sviluppo, ma Nc3 blocca il pedone c e f2 è fragile. ...Nxe4 mette alla prova se il Bianco capisce la tattica Frankenstein-Dracula.",
-        "Sfrutta l'ordine di mosse impreciso. Prendi il pedone centrale, poi rientra con una forchetta.",
-        "Ricostruisci a memoria l'antidoto al gambetto, terminando con il cavallo al sicuro e il re arroccato.",
-        "Qf3 è veloce ma costosa. La donna blocca il cavallo di re, così il Bianco spesso ha bisogno dello sviluppo goffo Nge2. Il Nero può rinforzare e4 invece di scappare."
+        "La posizione del gambetto è una ricevuta.",
+        "Scegli la mossa che toglie al gambetto il suo senso.",
+        "Bc4 sembra una normale mossa di sviluppo.",
+        "Prendi il pedone centrale, poi rientra con una forchetta.",
+        "Qf3 è veloce ma costosa."
       ],
       "why": {
-        "1": "Dopo ...exf4 il Bianco gioca e5 e il cavallo non ha caselle in avanti. Il pedone del gambetto costa poco al Bianco perché il Nero paga con tempo, controllo del centro e sicurezza del re.",
-        "2": "...d5! contrattacca prima che e5 possa cacciare il cavallo. Il centro diventa una lotta che il Nero accoglie, non una trappola che accetta.",
-        "4": "...Nxe4! funziona perché ...d5 forchetta alfiere e cavallo dopo che il Bianco riprende. Il Nero investe temporaneamente un pezzo e lo recupera con il controllo del centro."
-      },
-      "options": {
-        "1": [
-          "Il Bianco caccia il cavallo con e5 e guadagna il centro con tempo",
-          "Il pedone f è difeso dalla donna, quindi in realtà non si può vincere",
-          "Il Nero perde subito il diritto di arroccare e il re resta bloccato"
-        ]
-      },
-      "notes": {
-        "5": {
-          "1": "Prendi il centro e lascia al Bianco il pedone e4 che deve difendere.",
-          "3": "Attacca e4 e invita il giocatore della Vienna a rivelare f4 prima che ti impegni.",
-          "5": "Contrattacca al centro; accettare f4 aiuta solo il Bianco a scacciare il tuo cavallo.",
-          "7": "Recupera il pedone e piazza il cavallo dove il Bianco deve spendere tempo per occuparsene.",
-          "9": "Nutri il cavallo invece di ritirarlo; il tuo centro ampio è l'antidoto.",
-          "11": "Sviluppa e copri il re prima di aprire la colonna e.",
-          "13": "Arrocca fuori dal centro con materiale pari e pezzi attivi."
-        }
-      },
-      "theirNotes": {
-        "5": {
-          "0": "Il Bianco rivendica il centro e apre linee per un gioco rapido dei pezzi.",
-          "2": "Il Bianco difende e4 mantenendo disponibili f4 e le mosse anticipate di donna.",
-          "4": "Il Bianco offre il pedone f, sperando che accettarlo permetta a e5 di scacciare il tuo cavallo.",
-          "6": "Il Bianco elimina il tuo pedone centrale e apre la colonna f prima di svilupparsi.",
-          "8": "Il Bianco attacca e4 rapidamente, ma la donna ora blocca il cavallo del re.",
-          "10": "Il Bianco costruisce il centro ampio che il gambetto doveva comprare.",
-          "12": "Il Bianco sviluppa attorno alla donna e si prepara a recuperare in sicurezza."
-        }
+        "1": "...d5! contrattacca prima che e5 possa cacciare il cavallo. Il centro diventa una lotta che il Nero accoglie, non una trappola che accetta.",
+        "3": "...Nxe4! funziona perché ...d5 forchetta alfiere e cavallo dopo che il Bianco riprende. Il Nero investe temporaneamente un pezzo e lo recupera con il controllo del centro."
       }
     },
     "beat-vienna-2": {
       "title": "Trappole della Viennese rivolte contro",
       "intro": "I giocatori della Viennese contano sulla velocità: l’esca del pedone f4, l’attacco Dh5 e i trucchi tattici intorno a f7. Impara cosa vogliono e rivolgi contro di loro gli stessi trucchi di ordine di mosse.",
       "steps": [
-        "La prima trappola del Vienna è l'accettazione. Il pedone f sembra gratis, ma e5 è in agguato e il tuo cavallo va indietro. Contrattaccare con ...d5 elimina la trappola prima che inizi.",
-        "Percorri a memoria la strada sicura del Gambetto Vienna e nota ogni pedone-esca.",
-        "Qual è il segnale d'allarme quando il Bianco gioca f4 così presto?",
-        "La trappola Frankenstein-Dracula inizia con Qh5. Il Bianco attacca e5 e punta f7, sperando che tu vada nel panico. Il ritiro calmo ...Nd6 attacca l'alfiere e mantiene tutto coperto.",
-        "Ripeti a memoria la strada sicura della Frankenstein-Dracula.",
-        "La donna del Bianco è saltata fuori. Trova il ritiro calmo del cavallo che disinnesca la trappola.",
-        "Il Bianco ha copiato la struttura italiana senza il giusto supporto. Punta l'ordine di mosse impreciso.",
-        "La Vienna è pericolosa solo se accetti il suo schema. Controbatti il gambetto al centro, rispondi con calma ai salti di donna e usa le linee lente per inchiodare o scambiare i difensori chiave del Bianco."
+        "La prima trappola del Vienna è l'accettazione.",
+        "La trappola Frankenstein-Dracula inizia con Qh5.",
+        "Trova il ritiro calmo del cavallo che disinnesca la trappola.",
+        "Punta l'ordine di mosse impreciso.",
+        "La Vienna è pericolosa solo se accetti il suo schema."
       ],
       "why": {
-        "2": "Un f4 precoce è un'offerta tattica, non un pedone gratis. Il punto è e5 con tempo e un centro ampio. Riconosci l'esca e rispondi al centro.",
-        "5": "...Nd6! si ritira guadagnando tempo. Attacca l'alfiere in c4, copre f7 e lascia la donna del Bianco esposta.",
-        "6": "...Nxe4! è la controtrappola. Se il Bianco ricattura, ...d5 attacca i pezzi e il Nero vince la partita al centro."
-      },
-      "options": {
-        "2": [
-          "Il Bianco usa un colpo di pedone come esca prima di sviluppare il cavallo di re",
-          "Il Bianco ha già intrappolato la donna nera, quindi il Nero deve reagire subito",
-          "Il pedone f4 non potrà mai più essere difeso, quindi si può prendere gratis"
-        ]
-      },
-      "notes": {
-        "1": {
-          "1": "Prendi il centro e lascia al Bianco il pedone e4 che deve difendere.",
-          "3": "Attacca e4 e invita il giocatore della Vienna a rivelare f4 prima che ti impegni.",
-          "5": "Contrattacca al centro; accettare f4 aiuta solo il Bianco a scacciare il tuo cavallo.",
-          "7": "Recupera il pedone e piazza il cavallo dove il Bianco deve spendere tempo per occuparsene.",
-          "9": "Nutri il cavallo invece di ritirarlo; il tuo centro ampio è l'antidoto.",
-          "11": "Sviluppa e copri il re prima di aprire la colonna e.",
-          "13": "Arrocca fuori dal centro con materiale pari e pezzi attivi."
-        },
-        "4": {
-          "1": "Prendi il centro e lascia al Bianco il pedone e4 che deve difendere.",
-          "3": "Attacca e4 e invita il giocatore della Vienna a rivelare f4 prima che ti impegni.",
-          "5": "Prendi il pedone: se il Bianco lo recupera, ...d5 attacca alfiere e cavallo.",
-          "7": "Ritirati guadagnando tempo, attaccando l'alfiere in c4 e coprendo f7.",
-          "9": "Sviluppa l'alfiere e preparati ad arroccare; mosse tranquille sgonfiano Qh5.",
-          "11": "Sviluppa verso il centro e aumenta la pressione sulla posizione sciolta del Bianco."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Il Bianco rivendica il centro e apre linee per un gioco rapido dei pezzi.",
-          "2": "Il Bianco difende e4 mantenendo disponibili f4 e le mosse anticipate di donna.",
-          "4": "Il Bianco offre il pedone f, sperando che accettarlo permetta a e5 di scacciare il tuo cavallo.",
-          "6": "Il Bianco elimina il tuo pedone centrale e apre la colonna f prima di svilupparsi.",
-          "8": "Il Bianco attacca e4 rapidamente, ma la donna ora blocca il cavallo del re.",
-          "10": "Il Bianco costruisce il centro ampio che il gambetto doveva comprare.",
-          "12": "Il Bianco sviluppa attorno alla donna e si prepara a recuperare in sicurezza."
-        },
-        "4": {
-          "0": "Il Bianco rivendica il centro e apre linee per un gioco rapido dei pezzi.",
-          "2": "Il Bianco difende e4 mantenendo disponibili f4 e le mosse anticipate di donna.",
-          "4": "Il Bianco punta f7 e spera che la tua cattura con il cavallo sia solo ingordigia.",
-          "6": "Il Bianco attacca e5 e punta f7, cercando di trasformare la posizione in una trappola.",
-          "8": "Il Bianco tiene l'alfiere puntato su f7 per un colpo scoperto successivo.",
-          "10": "Il Bianco finalmente sviluppa e cerca Nb5 o pressione su e5."
-        }
+        "2": "...Nd6! si ritira guadagnando tempo. Attacca l'alfiere in c4, copre f7 e lascia la donna del Bianco esposta.",
+        "3": "...Nxe4! è la controtrappola. Se il Bianco ricattura, ...d5 attacca i pezzi e il Nero vince la partita al centro."
       }
     }
   },

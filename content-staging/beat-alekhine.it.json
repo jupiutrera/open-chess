@@ -4,29 +4,11 @@
       "title": "Prima lo spazio contro l'Alekhine",
       "intro": "L'Alekhine ti vende un'esca a forma di pedone. La tua risposta è 2.e5, 3.d4 e 4.Nf3: prendi lo spazio, mantieni la tensione e non scambiare mai per regalare al Nero gli scambi liberatori che cerca.",
       "steps": [
-        "Ecco la tua pressione: grande centro, cavallo scacciato e la ritirata tematica 8.Nf3!. Hai conservato ogni pedone, rifiutato gli scambi liberatori e il tempo extra del Nero non ha comprato nulla. Ora costruiscila tu.",
-        "Gioca la linea principale: 2.e5, 3.d4, 4.Nf3, poi 5.Nxe5. Segui le frecce e leggi perché ogni mossa si gioca.",
-        "Ora a memoria. Stessa pressione, senza frecce — finisci con 8.Nf3 e la morsa c4.",
-        "Il Nero ha appena giocato …Nd7, attaccando il tuo cavallo in e5. Perché 8.Nf3! è la mossa tematica?",
-        "Dopo …dxe5, perché ricatturi con 5.Nxe5 invece di 5.dxe5?",
-        "La tua ricetta contro ogni ramo dell'Alekhine: 2.e5, 3.d4, 4.Nf3, rispondi a …dxe5 con Nxe5, arrocca e ritira Nf3 invece di scambiare. Il cavallo che ha «perso» e5 spesso vince la partita da f3."
+        "Ecco la tua pressione: grande centro, cavallo scacciato e la ritirata tematica 8.Nf3!.",
+        "Gioca la linea principale: 2.e5, 3.d4, 4.Nf3, poi 5.Nxe5.",
+        "Ora a memoria. Stessa pressione, senza frecce — finisci.",
+        "La tua ricetta contro ogni ramo dell'Alekhine, 2.e5, 3.d4, 4.Nf3, rispondi a …dxe5 con Nxe5."
       ],
-      "why": {
-        "3": "8.Nf3! si ritira e basta. Rifiuti gli scambi che renderebbero liberi i pezzi neri compressi, mantieni il cuneo di spazio e5/d4 e segui con c4 e Nc3. Il cavallo in e5 era forte perché restava lì — ritiralo e la pressione resta.",
-        "4": "5.Nxe5 mantiene il cavallo sulla forte casa e5 e lascia il tuo pedone d4 a premere sul centro. 5.dxe5 scioglie quella tensione e lascia che il Nero si sviluppi liberamente con …Nd7 e …c5. Mantieni la tensione di pedoni — prima lo spazio, mai gli scambi."
-      },
-      "options": {
-        "3": [
-          "Scambia il forte cavallo in e5 in d7, aprendo il centro ai tuoi alfieri",
-          "Mantiene intatta la pressione: nessuno scambio liberatorio, e c4/Nc3 seguono con il tuo vantaggio di spazio",
-          "Vince il cavallo in d7 alla mossa successiva gratis, perché il Nero non può difenderlo dopo …e6"
-        ],
-        "4": [
-          "Nxe5 mantiene il cavallo attivo in e5 e conserva la tensione d4 contro il centro nero",
-          "Vince il pedone in e5 per sempre, perché al Nero non resta nulla di utile con cui ricatturare",
-          "Prepara l'arrocco lungo e un attacco di matto molto prima che il Nero possa arroccare in sicurezza"
-        ]
-      },
       "notes": {
         "1": {
           "0": "e4 occupa il centro e ti invita all'esca dell'Alekhine.",
@@ -84,171 +66,30 @@
       "title": "Rami dell'Alekhine: Kengis, Nd7, Bg4 ed Emms",
       "intro": "Il Nero prova quattro vie di fuga dalla tua pressione: …g6 contro il centro, …Nd7 che provoca scambi, …Bg4 che inchioda e il sistema Emms con …c6. La tua risposta è sempre la stessa — spazio, niente scambi e la giusta rottura centrale.",
       "steps": [
-        "Quattro rami, un metodo. Contro …g6 giochi Bc4 e Bb3; contro …Nd7 ti ritiri semplicemente con Nf3; contro …Bg4 rompi con Be2 e rispondi a …d5 con il cuneo c5! seguito da gxf3; contro Emms colpisci con c4 e Ng5. Impara la prima mossa di ogni risposta e il ramo è tuo.",
-        "Il Nero va per il …g6 di Kengis. Segui le frecce: Bc4, arrocco, Re1, poi Bb3 e la morsa c4.",
-        "Il Nero provoca con 5…Nd7?!. La risposta pragmatica di Greet è la semplice ritirata 6.Nf3! — mantieni la pressione, poi c4, Nc3, Be2 e arrocco corto. L'eccentrica 6.Nxf7!? viene accantonata come incredibilmente complicata, con una patta forzata a tua disposizione se la vuoi: niente scambi, niente drammi, solo il vantaggio di spazio.",
-        "Il Nero inchioda con 4…Bg4. A memoria: Be2, arrocco, c4, Be3 — e rispondi a …d5 con 10.c5! e gxf3.",
-        "Il sistema Emms con 5…c6. A memoria: c4 subito, poi 7.Ng5! colpendo f7.",
-        "Il Nero ha appena inchiodato con …Bg4. Perché h3 automatico è la reazione sbagliata?",
-        "Il Nero ha appena rotto con …c5 nel ramo …Nd7. Trova il cuneo centrale che mantiene la pressione.",
-        "Nota lo schema in tutti e quattro i rami: non ti precipiti mai sullo scambio liberatorio che il Nero offre. Bc4–Bb3, Nf3, c5/gxf3 e Ng5 sono tutti rifiuti — e ogni rifiuto lascia i pezzi neri più passivi dei tuoi."
+        "Quattro rami, un metodo.",
+        "Trova il cuneo centrale che mantiene la pressione.",
+        "Nota lo schema in tutti e quattro i rami."
       ],
       "why": {
-        "5": "Rompere l'inchiodatura con Be2 sviluppa un pezzo. h3 automatico spreca il pedone h troppo presto: tienilo in h2 e potrai giocare h3 più tardi — sostenuto da idee Qh3 contro un re arroccato — quando scacciare l'alfiere guadagnerà davvero qualcosa.",
-        "6": "d5! si conficca nella rottura e fissa il centro: il tuo pedone sta in d5, la rottura …c5 nera è spesa e i tuoi cavalli andranno poi in d4/e4. Hai accettato la tensione alle tue condizioni — proprio ciò che il ramo …Nd7 cerca di evitare."
-      },
-      "options": {
-        "5": [
-          "Giocare h3 vince l'alfiere subito, perché l'alfiere in g4 non ha case di ritirata sicura nelle vicinanze",
-          "Tieni il pedone in h2 per ora: un h3 più tardi, sostenuto da idee Qh3, scaccia l'alfiere quando conta",
-          "Giocare h3 impedisce …Bxf3 per sempre, così l'inchiodatura sul tuo cavallo non potrà mai più diventare uno scambio"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "e4 occupa il centro e ti invita all'esca dell'Alekhine.",
-          "2": "e5 scaccia il cavallo e guadagna spazio.",
-          "4": "d4 costruisce il grande centro contro cui il cavallo è stato venduto.",
-          "6": "Nf3 si sviluppa sulla casa attiva e mantiene aperte le tue opzioni in e5.",
-          "8": "Nxe5 ricattura con il cavallo — mantieni la tensione, non scambiare verso la libertà del Nero.",
-          "10": "Bc4 si sviluppa sulla casa attiva e guarda f7 — il tuo spazio guadagna un bersaglio.",
-          "12": "O-O: re al sicuro, centro intatto.",
-          "14": "Re1 sostiene e5 e prepara la morsa centrale.",
-          "16": "Bb3 si ritira dalla casa esposta c4 e mantiene l'alfiere centrale.",
-          "18": "Nf3 rifiuta gli scambi liberatori di cavalli e mantiene il vantaggio di spazio.",
-          "20": "c4 guadagna spazio sul lato di donna e mantiene passivo il cavallo in d5."
-        },
-        "3": {
-          "0": "e4 occupa il centro e ti invita all'esca dell'Alekhine.",
-          "2": "e5 scaccia il cavallo e guadagna spazio.",
-          "4": "d4 costruisce il grande centro contro cui il cavallo è stato venduto.",
-          "6": "Nf3 si sviluppa sulla casa attiva e mantiene aperte le tue opzioni in e5.",
-          "8": "Be2 rompe l'inchiodatura con calma e collega i tuoi pezzi.",
-          "10": "O-O mette il tuo re al sicuro prima della rottura centrale nera.",
-          "12": "c4 guadagna spazio e attacca il cavallo in d5.",
-          "14": "Nc3 sostiene il centro e prepara Be3.",
-          "16": "Be3 occupa la grande diagonale e prepara f4.",
-          "18": "c5! ignora il pedone in d5 e si conficca nel campo nero — seguono …Bxf3 e gxf3.",
-          "20": "gxf3 è la ricattura che fissa la struttura nera: la colonna g si apre per te.",
-          "22": "f4 fissa il pedone nero e sigilla il tuo spazio sul lato re."
-        },
-        "4": {
-          "0": "e4 occupa il centro e ti invita all'esca dell'Alekhine.",
-          "2": "e5 scaccia il cavallo e guadagna spazio.",
-          "4": "d4 costruisce il grande centro contro cui il cavallo è stato venduto.",
-          "6": "Nf3 si sviluppa sulla casa attiva e mantiene aperte le tue opzioni in e5.",
-          "8": "Be2 rompe l'inchiodatura prima che arrivi la rottura nera.",
-          "10": "c4 guadagna spazio subito — non permettere prima idee con …dxe5.",
-          "12": "Ng5 colpisce f7 e costringe il Nero a dichiarare il futuro dell'alfiere.",
-          "14": "Qxe2 ricattura con la donna e mantiene attivi tutti i tuoi pezzi.",
-          "16": "Nf3 ritorna con un tempo e mantiene il vantaggio di spazio.",
-          "18": "dxe5 ricattura verso il centro e apre linee per i tuoi alfieri.",
-          "20": "O-O completa lo sviluppo con un vantaggio sul lato di donna.",
-          "22": "Nc3 sostiene il centro e prepara poi Be3/f4.",
-          "24": "Bf4 mette l'alfiere sulla casa attiva verso il re nero."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "…Nf6 provoca e5 e ti offre il tuo centro come esca.",
-          "3": "…Nd5 occupa la casa dell'esca e colpisce d4 e f4.",
-          "5": "…d6 sfida e5 e prepara …dxe5.",
-          "7": "…dxe5 apre la colonna d e libera risorse per il Nero.",
-          "9": "…g6 prepara il fianchetto contro il tuo centro.",
-          "11": "…c6 sostiene d5 e prepara lo spazio con …b5.",
-          "13": "…Bg7 mette l'alfiere sulla grande diagonale.",
-          "15": "…O-O: il Nero arrocca prima che il tuo centro avanzi.",
-          "17": "…Nd7 attacca e5 e guarda f6.",
-          "19": "…N7f6 si raggruppa verso il lato re.",
-          "21": "…Nc7 ritira il cavallo in d5 su una casa passiva."
-        },
-        "3": {
-          "1": "…Nf6 provoca e5 e ti offre il tuo centro come esca.",
-          "3": "…Nd5 occupa la casa dell'esca e colpisce d4 e f4.",
-          "5": "…d6 sfida e5 e prepara …dxe5.",
-          "7": "…Bg4 inchioda il tuo cavallo e guarda il centro — Be2 è la risposta.",
-          "9": "…e6 sostiene d5 e prepara …Be7.",
-          "11": "…Be7 si sviluppa verso il centro.",
-          "13": "…Nb6 ritira il cavallo e guarda c4.",
-          "15": "…O-O: il Nero arrocca prima della rottura centrale.",
-          "17": "…d5?! è la rottura popolare — e qui un errore importante.",
-          "19": "…Bxf3 scambia l'alfiere prima della tua ricattura con il pedone.",
-          "21": "…Nc8 ritira il cavallo in b6 verso la passività."
-        },
-        "4": {
-          "1": "…Nf6 provoca e5 e ti offre il tuo centro come esca.",
-          "3": "…Nd5 occupa la casa dell'esca e colpisce d4 e f4.",
-          "5": "…d6 sfida e5 e prepara …dxe5.",
-          "7": "…Bg4 inchioda il cavallo — Be2 è la risposta calma.",
-          "9": "…c6 sostiene …Nb6 e la rottura in d5.",
-          "11": "…Nb6 si ritira e guarda il tuo pedone in c4.",
-          "13": "…Bxe2 accetta lo scambio forzato dal tuo Ng5.",
-          "15": "…h6 insegue il cavallo da g5.",
-          "17": "…dxe5 libera il centro nero per un momento.",
-          "19": "…e6 sostiene d5 e libera l'alfiere.",
-          "21": "…Qd7 raggruppa la donna per coprire il centro.",
-          "23": "…Qc7 sostiene …e6 e prepara il gioco sul lato di donna."
-        }
+        "1": "d5! si conficca nella rottura e fissa il centro: il tuo pedone sta in d5, la rottura …c5 nera è spesa e i tuoi cavalli andranno poi in d4/e4."
       }
     },
     "beat-alekhine-traps": {
       "title": "Trappole dell'Alekhine: il cuneo d5 e il colpo in f7",
       "intro": "Le esche preferite del giocatore dell'Alekhine sono il precoce …dxe5, la corazza …c6/…g6 e le prese di pedone in c4. Ogni esca ha una refutazione scritta — impara la mossa che punisce e la trappola diventa tua.",
       "steps": [
-        "Il …dxe5?!, …c6 e …g6?! del Nero sembrano una corazza solida — finché 11.d5!! trasforma il tuo pedone in una palla da demolizione e la presa avida …cxd5? viene schiacciata da Nb5!. Il re entrato in …g6 riceve il cuneo in pieno petto.",
-        "Il Nero ha appena preso il pedone del cuneo con …cxd5?. Trova la mossa che schiaccia la presa.",
-        "Tutta la trappola in una sola passata: 5.a4! fissa il cavallo, 6.Nc3!? si sviluppa con tempo, e dopo …dxe5?! 7.Nxe5 il tuo cavallo resta centrale. Poi 8.Bf4! e 9.Bd3 costruiscono lo sbarramento, 10.Nf3! rifiuta gli scambi e 11.d5!! è il cuneo che Greet chiama palla da demolizione.",
-        "Il Nero ha appena preso il cavallo in f7 con …Kxf7. Continua la caccia.",
-        "Dopo 10.c5! il Nero ha appena scambiato …Bxf3. Perché gxf3 è la ricattura corretta?",
+        "Il …dxe5?!, …c6 e …g6?! del Nero sembrano una corazza solida — finché 11.d5!!",
+        "Trova la mossa che schiaccia la presa.",
+        "Continua la caccia.",
         "Punisci …d5?! alla maniera di gxf3: pedone, non alfiere.",
-        "Rigioca la linea …Bg4 fino alla trappola gxf3, finendo con …Nc8 e f4. A memoria.",
-        "Il Nero è appena entrato al centro con …Nc4?!. Refuta e riprendi il pedone.",
-        "Tre esche, tre risposte scritte: d5!! contro la corazza …c6/…g6, Nxf7 contro il precoce …dxe5, gxf3 contro …d5?! e Qa4 contro ogni presa …Nxc4. L'Alekhine ti vuole avido — sii esatto invece."
+        "Refuta e riprendi il pedone.",
+        "Tre esche, tre risposte scritte: d5!!"
       ],
       "why": {
-        "1": "Nb5! — il cavallo attacca a7 e minaccia Nc7+ in forchetta su re e torre, mentre il pedone nero in d5 e la colonna c aperta lasciano il re bloccato al centro. La ricattura avida …cxd5? crolla sul posto.",
-        "3": "8.Nxf7! era il colpo — questa versione con rottura precoce (entrambi gli alfieri di case chiare sono spariti) porta a una posizione vincente di forza. Dopo …Kxf7, Qh5+! spinge il re più a fondo nel centro aperto, senza riparo in vista.",
-        "4": "gxf3! è il punto di tutta la trappola: la ricattura col pedone apre la colonna g, i tuoi alfieri restano vivi e il cavallo in b6 deve ritirarsi in c8 nella passività. Bxf3 sembra naturale e lascia respirare il Nero — non ricatturare mai con l'alfiere qui.",
-        "5": "gxf3! apre la colonna g e fissa la struttura nera: …Nc8 è passivo e f4 sigilla il lato re. La popolare rottura …d5?! è diventata un errore importante perché il Nero ha scambiato prima il pezzo sbagliato.",
-        "7": "Bxc4! dxc4 Qa4 vince semplicemente un pedone: il tuo alfiere in e2 ricattura, il pedone in d5 ricattura indietro e Qa4 attacca il pedone in c4 lungo la quarta traversa senza difensori pronti. Le incursioni del cavallo in c4 sono esche — prendi, prendi e incassa."
-      },
-      "options": {
-        "4": [
-          "Bxf3 — la ricattura naturale con l'alfiere, che mantiene la tua struttura di pedoni perfettamente intatta e ordinata",
-          "gxf3 — la ricattura col pedone che apre la tua colonna g e mantiene vivi entrambi i tuoi alfieri",
-          "h3 — evita del tutto la ricattura, mantieni la tensione e vinci d5 alla mossa successiva"
-        ]
-      },
-      "notes": {
-        "6": {
-          "0": "e4 occupa il centro e ti invita all'esca dell'Alekhine.",
-          "2": "e5 scaccia il cavallo e guadagna spazio.",
-          "4": "d4 costruisce il grande centro contro cui il cavallo è stato venduto.",
-          "6": "Nf3 si sviluppa sulla casa attiva e mantiene aperte le tue opzioni in e5.",
-          "8": "Be2 rompe l'inchiodatura con calma e collega i tuoi pezzi.",
-          "10": "O-O mette il tuo re al sicuro prima della rottura centrale nera.",
-          "12": "c4 guadagna spazio e attacca il cavallo in d5.",
-          "14": "Nc3 sostiene il centro e prepara Be3.",
-          "16": "Be3 occupa la grande diagonale e prepara f4.",
-          "18": "c5! ignora il pedone in d5 e si conficca nel campo nero — seguono …Bxf3 e gxf3.",
-          "20": "gxf3 è la ricattura che fissa la struttura nera: la colonna g si apre per te.",
-          "22": "f4 fissa il pedone nero e sigilla il tuo spazio sul lato re."
-        }
-      },
-      "theirNotes": {
-        "6": {
-          "1": "…Nf6 provoca e5 e ti offre il tuo centro come esca.",
-          "3": "…Nd5 occupa la casa dell'esca e colpisce d4 e f4.",
-          "5": "…d6 sfida e5 e prepara …dxe5.",
-          "7": "…Bg4 inchioda il tuo cavallo e guarda il centro — Be2 è la risposta.",
-          "9": "…e6 sostiene d5 e prepara …Be7.",
-          "11": "…Be7 si sviluppa verso il centro.",
-          "13": "…Nb6 ritira il cavallo e guarda c4.",
-          "15": "…O-O: il Nero arrocca prima della rottura centrale.",
-          "17": "…d5?! è la rottura popolare — e qui un errore importante.",
-          "19": "…Bxf3 scambia l'alfiere prima della tua ricattura con il pedone.",
-          "21": "…Nc8 ritira il cavallo in b6 verso la passività."
-        }
+        "1": "Nb5! — il cavallo attacca a7 e minaccia Nc7+ in forchetta su re e torre, mentre il pedone nero in d5 e la colonna c aperta lasciano il re bloccato.",
+        "2": "8.Nxf7! era il colpo — questa versione con rottura precoce (entrambi gli alfieri di case chiare sono spariti) porta a una posizione vincente di forza. Dopo …Kxf7, Qh5+!",
+        "3": "gxf3! apre la colonna g e fissa la struttura nera: …Nc8 è passivo e f4 sigilla il lato re. La popolare rottura …d5?!",
+        "4": "Bxc4! dxc4 Qa4 vince semplicemente un pedone: il tuo alfiere in e2 ricattura, il pedone in d5 ricattura indietro e Qa4 attacca il pedone in c4 lungo la quarta traversa."
       }
     }
   },

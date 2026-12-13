@@ -4,26 +4,15 @@
       "title": "Affronte la Viennoise dès le premier coup",
       "intro": "Tu vas répondre à la Viennoise à la main : contrer le gambit avec ...d5, utiliser la capture Frankenstein-Dracula contre Fc4 et rester actif contre les versions calmes.",
       "steps": [
-        "Voici l'image de l'anti-gambit : votre cavalier est solide en e4, votre roi est en sécurité, et les Blancs doivent encore justifier l'affaiblissement f4. Construisez la route vous-même.",
-        "Jouez la réponse principale au gambit de Vienne, guidé coup par coup.",
+        "Voici l'image de l'anti-gambit, votre cavalier est solide en e4, votre roi est en sécurité.",
+        "Jouez la réponse principale au gambit de Vienne.",
         "Répétez de mémoire l'antidote au gambit de Vienne.",
-        "Pourquoi ...d5 est-il la réponse clé au gambit de Vienne ?",
         "Les Blancs choisissent Bc4. Parcourez soigneusement la contre-attaque Frankenstein-Dracula.",
         "Répétez de mémoire la défense Frankenstein-Dracula.",
-        "Les Blancs jouent la Vienne calme. De mémoire, clouez le cavalier important et terminez le développement.",
-        "Les Blancs fianchettent. De mémoire, frappez au centre avant que le fou ne devienne fort.",
-        "Vous maîtrisez maintenant quatre réponses à la Vienne. La règle est simple : répondez à f4 par ...d5, à Bc4 par une capture tactique, et au jeu lent par un développement actif."
+        "Les Blancs jouent la Vienne calme.",
+        "Les Blancs fianchettent. De mémoire, frappez au centre avant que.",
+        "Vous maîtrisez maintenant quatre réponses à la Vienne."
       ],
-      "why": {
-        "3": "Le gambit veut ...exf4, quand e5 chasse votre cavalier et que les Blancs bâtissent un large centre. ...d5 contre-attaque immédiatement, pour que le cavalier arrive ensuite en e4 avec un but."
-      },
-      "options": {
-        "3": [
-          "Il conteste le centre avant que les Blancs ne puissent chasser le cavalier par e5",
-          "Il gagne tout de suite le pion f4, puisque les Blancs ne peuvent plus le défendre",
-          "Il empêche les Blancs de jamais développer la dame en f3 ou h5"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Prends le centre et donne aux Blancs le pion e4 qui doit être défendu.",
@@ -43,6 +32,14 @@
           "11": "Développe et couvre le roi avant d'ouvrir la colonne e.",
           "13": "Roque hors du centre avec matériel égal et pièces actives."
         },
+        "3": {
+          "1": "Prends le centre et donne aux Blancs le pion e4 qui doit être défendu.",
+          "3": "Attaque e4 et invite le joueur de la Viennoise à révéler f4 avant que tu t'engages.",
+          "5": "Prends le pion : si les Blancs le regagnent, ...d5 fourche fou et cavalier.",
+          "7": "Reculez en gagnant du temps, en attaquant le fou c4 et en couvrant f7.",
+          "9": "Développe le fou et prépare le roque ; des coups calmes désamorcent Qh5.",
+          "11": "Développe vers le centre et augmente la pression sur la position lâche des Blancs."
+        },
         "4": {
           "1": "Prends le centre et donne aux Blancs le pion e4 qui doit être défendu.",
           "3": "Attaque e4 et invite le joueur de la Viennoise à révéler f4 avant que tu t'engages.",
@@ -54,20 +51,12 @@
         "5": {
           "1": "Prends le centre et donne aux Blancs le pion e4 qui doit être défendu.",
           "3": "Attaque e4 et invite le joueur de la Viennoise à révéler f4 avant que tu t'engages.",
-          "5": "Prends le pion : si les Blancs le regagnent, ...d5 fourche fou et cavalier.",
-          "7": "Reculez en gagnant du temps, en attaquant le fou c4 et en couvrant f7.",
-          "9": "Développe le fou et prépare le roque ; des coups calmes désamorcent Qh5.",
-          "11": "Développe vers le centre et augmente la pression sur la position lâche des Blancs."
-        },
-        "6": {
-          "1": "Prends le centre et donne aux Blancs le pion e4 qui doit être défendu.",
-          "3": "Attaque e4 et invite le joueur de la Viennoise à révéler f4 avant que tu t'engages.",
           "5": "Développe symétriquement et contrôle d4 ; maintenant les Blancs doivent déclarer un plan.",
           "7": "Cloue le cavalier qui garde e4 et prépare à défaire la coordination des Blancs.",
           "9": "Roque avant que la tension centrale n'ouvre le jeu.",
           "11": "Sécurise e5 et ouvre le fou des cases claires sans affaiblir le roi."
         },
-        "7": {
+        "6": {
           "1": "Prends le centre et donne aux Blancs le pion e4 qui doit être défendu.",
           "3": "Attaque e4 et invite le joueur de la Viennoise à révéler f4 avant que tu t'engages.",
           "5": "Frappe avant que le fianchetto ne se stabilise ; le centre compte plus que la symétrie.",
@@ -95,6 +84,14 @@
           "10": "Les Blancs construisent le large centre que le gambit était censé acheter.",
           "12": "Les Blancs se développent autour de la dame et préparent un rattrapage sûr."
         },
+        "3": {
+          "0": "Les Blancs revendiquent le centre et ouvrent les lignes pour un jeu de pièces rapide.",
+          "2": "Les Blancs défendent e4 tout en gardant f4 et les coups de dame précoces disponibles.",
+          "4": "Les Blancs visent f7 et espèrent que ta capture du cavalier n'est que de la gourmandise.",
+          "6": "Les Blancs attaquent e5 et visent f7, cherchant à transformer la position en piège.",
+          "8": "Les Blancs gardent le fou pointé sur f7 pour un futur coup à découvert.",
+          "10": "Les Blancs se développent enfin et cherchent Nb5 ou la pression sur e5."
+        },
         "4": {
           "0": "Les Blancs revendiquent le centre et ouvrent les lignes pour un jeu de pièces rapide.",
           "2": "Les Blancs défendent e4 tout en gardant f4 et les coups de dame précoces disponibles.",
@@ -106,20 +103,12 @@
         "5": {
           "0": "Les Blancs revendiquent le centre et ouvrent les lignes pour un jeu de pièces rapide.",
           "2": "Les Blancs défendent e4 tout en gardant f4 et les coups de dame précoces disponibles.",
-          "4": "Les Blancs visent f7 et espèrent que ta capture du cavalier n'est que de la gourmandise.",
-          "6": "Les Blancs attaquent e5 et visent f7, cherchant à transformer la position en piège.",
-          "8": "Les Blancs gardent le fou pointé sur f7 pour un futur coup à découvert.",
-          "10": "Les Blancs se développent enfin et cherchent Nb5 ou la pression sur e5."
-        },
-        "6": {
-          "0": "Les Blancs revendiquent le centre et ouvrent les lignes pour un jeu de pièces rapide.",
-          "2": "Les Blancs défendent e4 tout en gardant f4 et les coups de dame précoces disponibles.",
           "4": "Les Blancs se développent normalement et peuvent transposer vers des structures italiennes plus calmes.",
           "6": "Les Blancs visent f7 mais n'ont plus le même saut de dame précoce.",
           "8": "Les Blancs sortent le roi du centre avant que la tension ne se brise.",
           "10": "Les Blancs gardent le centre compact et attendent que ton fou se décide."
         },
-        "7": {
+        "6": {
           "0": "Les Blancs revendiquent le centre et ouvrent les lignes pour un jeu de pièces rapide.",
           "2": "Les Blancs défendent e4 tout en gardant f4 et les coups de dame précoces disponibles.",
           "4": "Les Blancs choisissent un fianchetto lent et espèrent contrôler le centre à distance.",
@@ -133,111 +122,30 @@
       "title": "Exploite le relâchement de la Viennoise",
       "intro": "La Viennoise cache son agression derrière Cc3, mais f4 affaiblit le roi et Df3 peut bloquer le propre cavalier blanc. Apprends comment les Noirs transforment ces coûts en contre-jeu central.",
       "steps": [
-        "La position du gambit est un reçu. Les Blancs ont ouvert la colonne f et bâti d4-e5, mais le roi est plus exposé et la dame a dépensé un coup en f3. Vos pièces sont naturelles et sûres.",
-        "Pourquoi prendre le pion f4 est-il généralement une erreur pour les Noirs ?",
-        "Les Blancs viennent de pousser f4. Choisissez le coup qui ôte au gambit son point.",
-        "Bc4 ressemble à un coup de développement normal, mais Nc3 bloque le pion c et f2 est fragile. ...Nxe4 teste si les Blancs comprennent les tactiques Frankenstein-Dracula.",
-        "Utilisez l'ordre de coups relâché. Prenez le pion central, puis revenez par une fourchette.",
-        "Reconstruisez de mémoire l'antidote au gambit, en terminant avec le cavalier solide et le roi roqué.",
-        "Qf3 est rapide mais coûteux. La dame bloque le cavalier roi, si bien que les Blancs ont souvent besoin d'un développement maladroit par Nge2. Les Noirs peuvent renforcer e4 au lieu de fuir."
+        "La position du gambit est un reçu.",
+        "Choisissez le coup qui ôte au gambit son point.",
+        "Bc4 ressemble à un coup de développement normal.",
+        "Prenez le pion central, puis revenez par une fourchette.",
+        "Qf3 est rapide mais coûteux."
       ],
       "why": {
-        "1": "Après ...exf4 les Blancs jouent e5 et le cavalier n'a plus de case vers l'avant. Le pion du gambit coûte peu aux Blancs car les Noirs paient en temps, en contrôle du centre et en sécurité du roi.",
-        "2": "...d5 ! contre-attaque avant que e5 ne puisse chasser le cavalier. Le centre devient un combat que les Noirs accueillent, non un piège qu'ils acceptent.",
-        "4": "...Nxe4 ! fonctionne car ...d5 fait fourchette sur fou et cavalier après la reprise des Blancs. Les Noirs investissent temporairement une pièce et la récupèrent avec le contrôle du centre."
-      },
-      "options": {
-        "1": [
-          "Les Blancs chassent le cavalier par e5 et gagnent le centre avec tempo",
-          "Le pion f est défendu par la dame, donc on ne peut pas vraiment le gagner",
-          "Les Noirs perdent tout de suite le droit de roquer et le roi reste coincé"
-        ]
-      },
-      "notes": {
-        "5": {
-          "1": "Prends le centre et donne aux Blancs le pion e4 qui doit être défendu.",
-          "3": "Attaque e4 et invite le joueur de la Viennoise à révéler f4 avant que tu t'engages.",
-          "5": "Contre au centre ; accepter f4 ne fait qu'aider les Blancs à chasser ton cavalier.",
-          "7": "Regagne le pion et place le cavalier là où les Blancs devront y consacrer du temps.",
-          "9": "Nourris le cavalier au lieu de le reculer ; ton large centre est l'antidote.",
-          "11": "Développe et couvre le roi avant d'ouvrir la colonne e.",
-          "13": "Roque hors du centre avec matériel égal et pièces actives."
-        }
-      },
-      "theirNotes": {
-        "5": {
-          "0": "Les Blancs revendiquent le centre et ouvrent les lignes pour un jeu de pièces rapide.",
-          "2": "Les Blancs défendent e4 tout en gardant f4 et les coups de dame précoces disponibles.",
-          "4": "Les Blancs offrent le pion f, espérant que l'acceptation permette à e5 de chasser ton cavalier.",
-          "6": "Les Blancs éliminent votre pion central et ouvrent la colonne f avant de développer.",
-          "8": "Les Blancs attaquent e4 rapidement, mais la dame bloque désormais le cavalier roi.",
-          "10": "Les Blancs construisent le large centre que le gambit était censé acheter.",
-          "12": "Les Blancs se développent autour de la dame et préparent un rattrapage sûr."
-        }
+        "1": "...d5 ! contre-attaque avant que e5 ne puisse chasser le cavalier. Le centre devient un combat que les Noirs accueillent, non un piège qu'ils acceptent.",
+        "3": "...Nxe4 ! fonctionne car ...d5 fait fourchette sur fou et cavalier après la reprise des Blancs. Les Noirs investissent temporairement une pièce et la récupèrent avec le contrôle du centre."
       }
     },
     "beat-vienna-2": {
       "title": "Les pièges de la Viennoise retournés",
       "intro": "Les joueurs de Viennoise comptent sur la vitesse : l’appât du pion f4, l’attaque Dh5 et les trucs tactiques autour de f7. Apprends ce qu’ils veulent, puis retourne les mêmes trucs d’ordre de coups contre eux.",
       "steps": [
-        "Le premier piège de la Vienne est l'acceptation. Le pion f semble libre, mais e5 attend et votre cavalier recule. Contrer par ...d5 supprime le piège avant qu'il ne commence.",
-        "Parcourez de mémoire la route sûre du gambit de Vienne et repérez chaque appât de pion.",
-        "Quel est le signe d'alerte quand les Blancs jouent f4 aussi tôt ?",
-        "Le piège Frankenstein-Dracula commence par Qh5. Les Blancs attaquent e5 et visent f7, espérant que vous paniquiez. Le calme repli ...Nd6 attaque le fou et maintient toutes les cases couvertes.",
-        "Répétez de mémoire la route sûre Frankenstein-Dracula.",
-        "La dame des Blancs s'est avancée. Trouvez le retrait calme du cavalier qui désamorce le piège.",
-        "Les Blancs ont copié la structure italienne sans le bon soutien. Punissez l'ordre de coups relâché.",
-        "La Viennoise n'est dangereuse que si vous acceptez son cadre. Contrez le gambit au centre, répondez calmement aux sorties de dame et utilisez les lignes lentes pour clouer ou échanger les défenseurs clés des Blancs."
+        "Le premier piège de la Vienne est l'acceptation.",
+        "Le piège Frankenstein-Dracula commence par Qh5.",
+        "Trouvez le retrait calme du cavalier qui désamorce le piège.",
+        "Punissez l'ordre de coups relâché.",
+        "La Viennoise n'est dangereuse que si vous acceptez son cadre."
       ],
       "why": {
-        "2": "f4 précoce est une offre tactique, pas un pion gratuit. Le point est e5 avec tempo et un large centre. Reconnaissez l'appât et répondez au centre.",
-        "5": "...Nd6 ! recule en gagnant du temps. Il attaque le fou c4, couvre f7 et laisse la dame blanche exposée.",
-        "6": "...Nxe4 ! est le contre-piège. Si les Blancs reprennent, ...d5 fourche les pièces et les Noirs gagnent le débat central."
-      },
-      "options": {
-        "2": [
-          "Les Blancs utilisent une poussée de pion comme appât avant de développer le cavalier roi",
-          "Les Blancs ont déjà piégé la dame noire, donc les Noirs doivent réagir maintenant",
-          "Le pion f4 ne pourra plus jamais être défendu, donc il est gratuit"
-        ]
-      },
-      "notes": {
-        "1": {
-          "1": "Prends le centre et donne aux Blancs le pion e4 qui doit être défendu.",
-          "3": "Attaque e4 et invite le joueur de la Viennoise à révéler f4 avant que tu t'engages.",
-          "5": "Contre au centre ; accepter f4 ne fait qu'aider les Blancs à chasser ton cavalier.",
-          "7": "Regagne le pion et place le cavalier là où les Blancs devront y consacrer du temps.",
-          "9": "Nourris le cavalier au lieu de le reculer ; ton large centre est l'antidote.",
-          "11": "Développe et couvre le roi avant d'ouvrir la colonne e.",
-          "13": "Roque hors du centre avec matériel égal et pièces actives."
-        },
-        "4": {
-          "1": "Prends le centre et donne aux Blancs le pion e4 qui doit être défendu.",
-          "3": "Attaque e4 et invite le joueur de la Viennoise à révéler f4 avant que tu t'engages.",
-          "5": "Prends le pion : si les Blancs le regagnent, ...d5 fourche fou et cavalier.",
-          "7": "Reculez en gagnant du temps, en attaquant le fou c4 et en couvrant f7.",
-          "9": "Développe le fou et prépare le roque ; des coups calmes désamorcent Qh5.",
-          "11": "Développe vers le centre et augmente la pression sur la position lâche des Blancs."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Les Blancs revendiquent le centre et ouvrent les lignes pour un jeu de pièces rapide.",
-          "2": "Les Blancs défendent e4 tout en gardant f4 et les coups de dame précoces disponibles.",
-          "4": "Les Blancs offrent le pion f, espérant que l'acceptation permette à e5 de chasser ton cavalier.",
-          "6": "Les Blancs éliminent votre pion central et ouvrent la colonne f avant de développer.",
-          "8": "Les Blancs attaquent e4 rapidement, mais la dame bloque désormais le cavalier roi.",
-          "10": "Les Blancs construisent le large centre que le gambit était censé acheter.",
-          "12": "Les Blancs se développent autour de la dame et préparent un rattrapage sûr."
-        },
-        "4": {
-          "0": "Les Blancs revendiquent le centre et ouvrent les lignes pour un jeu de pièces rapide.",
-          "2": "Les Blancs défendent e4 tout en gardant f4 et les coups de dame précoces disponibles.",
-          "4": "Les Blancs visent f7 et espèrent que ta capture du cavalier n'est que de la gourmandise.",
-          "6": "Les Blancs attaquent e5 et visent f7, cherchant à transformer la position en piège.",
-          "8": "Les Blancs gardent le fou pointé sur f7 pour un futur coup à découvert.",
-          "10": "Les Blancs se développent enfin et cherchent Nb5 ou la pression sur e5."
-        }
+        "2": "...Nd6 ! recule en gagnant du temps. Il attaque le fou c4, couvre f7 et laisse la dame blanche exposée.",
+        "3": "...Nxe4 ! est le contre-piège. Si les Blancs reprennent, ...d5 fourche les pièces et les Noirs gagnent le débat central."
       }
     }
   },

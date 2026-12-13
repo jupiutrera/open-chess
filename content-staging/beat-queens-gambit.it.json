@@ -1,295 +1,191 @@
 {
- "lessons": {
-  "beat-queens-gambit-setup": {
-   "title": "Affronta il Gambetto di Donna dalla prima mossa",
-   "intro": "Il Bianco offre il pedone in c4 per conquistare il centro. Non difenderti passivamente: prendi il pedone, restituiscilo alle tue condizioni e colpisci d4 con ...c5. Giocherai ogni antidoto sul tabellone.",
-   "steps": [
-    "Questa è la tua posizione modello del Gambetto di Donna: pedoni in d5 e c6, l'alfiere libero sulla diagonale lunga e il pedone in c4 del Bianco cambiato. Il piano è sempre lo stesso: sviluppa, arrocca, poi colpisci d4 con ...c5 o ...dxc4.",
-    "Gioca l'impostazione ortodossa principale. Segui i motivi: ogni mossa del Nero sviluppa o prepara la spinta ...c5 oppure ...dxc4.",
-    "Ora a memoria. Stesso assetto, stessa tempistica, niente frecce.",
-    "Il Bianco ha appena giocato Ad3. Perché è il momento perfetto per ...dxc4?",
-    "Il Bianco gioca h3 invece di Tc1. Usa l'idea di Lasker: cambia i pezzi nella posizione chiusa e libera il tuo gioco.",
-    "La linea Lasker a memoria.",
-    "La struttura del Cambio/Carlsbad a memoria: sta per arrivare lo stesso rimedio ...Ce4.",
-    "Il Bianco gioca e3 con calma. A memoria: sviluppa, arrocca, poi prepara ...dxc4 e ...c5.",
-    "Hai una sola regola e diverse varianti: l'Ortodossa, quando il Bianco evita ...c5; la variante di Lasker, quando il Bianco gioca h3; il Carlsbad, quando il Bianco cambia; e il tranquillo sistema con e3. Tutte contendono d4 prima che il Bianco finisca lo sviluppo."
-   ],
-   "why": {
-    "3": "L'alfiere ha impiegato due mosse per arrivare in c4. Se lo prendi ora, il Bianco dovrà spendere un'altra mossa per riprendere, mentre il tuo ...b5 segue con tempo. Prendendo prima, il Bianco riprende in una sola mossa."
-   },
-   "options": {
-    "3": [
-     "Perché l'alfiere del Bianco deve muoversi di nuovo, perdendo un tempo",
-     "Perché il pedone c4 è indifeso, quindi il Nero vince semplicemente un pedone",
-     "Perché impedisce al Bianco di arroccare finché l'alfiere non si muove di nuovo"
-    ]
-   },
-   "notes": {
-    "1": {
-     "1": "Conquista subito il centro. Il pedone in d5 è il fulcro su cui poggiano tutte le successive spinte ...c5 o ...e5.",
-     "3": "Rafforza d5 e sviluppa l'alfiere f8. Il prezzo è un alfiere c8 bloccato, quindi il piano deve liberarlo in seguito.",
-     "5": "Sviluppa e colpisci c4. Il Bianco deve decidere se difendere il pedone o lasciarti tenerlo.",
-     "7": "L'alfiere appartiene qui nell'Ortodossa: difende l'ala di re e sostiene ...dxc4 senza bloccare la donna.",
-     "9": "Il re al sicuro prima che il centro si apra. Non iniziare mai ...c5 o ...dxc4 con il re al centro.",
-     "11": "Il cavallo sostiene ...c5 e ...e5 e libera f6 per l'altro cavallo. È il raggruppamento standard.",
-     "13": "Prepara ...dxc4 e ...b5. c6 offre alla donna anche una via verso a5 o b6.",
-     "15": "Prendi subito: l'alfiere del Bianco ha già speso una mossa per raggiungere c4, quindi la ripresa costa al Bianco un tempo.",
-     "17": "Guadagna spazio e scaccia l'alfiere. La catena c6-b5 limita l'ala di donna del Bianco e prepara ...a6 e ...Ab7."
+  "lessons": {
+    "beat-queens-gambit-setup": {
+      "title": "Affronta il Gambetto di Donna dalla prima mossa",
+      "intro": "Il Bianco offre il pedone in c4 per conquistare il centro. Non difenderti passivamente: prendi il pedone, restituiscilo alle tue condizioni e colpisci d4 con ...c5. Giocherai ogni antidoto sul tabellone.",
+      "steps": [
+        "Questa è la tua posizione modello del Gambetto di Donna, pedoni in d5 e c6.",
+        "Gioca l'impostazione ortodossa principale.",
+        "Ora a memoria. Stesso assetto, stessa tempistica, niente frecce.",
+        "Il Bianco gioca h3 invece di Tc1.",
+        "La linea Lasker a memoria.",
+        "La struttura del Cambio/Carlsbad a memoria.",
+        "Il Bianco gioca e3 con calma.",
+        "Hai una sola regola e diverse varianti, l'Ortodossa, quando il Bianco evita ...c5."
+      ],
+      "notes": {
+        "1": {
+          "1": "Conquista subito il centro. Il pedone in d5 è il fulcro su cui poggiano tutte le successive spinte ...c5 o ...e5.",
+          "3": "Rafforza d5 e sviluppa l'alfiere f8. Il prezzo è un alfiere c8 bloccato, quindi il piano deve liberarlo in seguito.",
+          "5": "Sviluppa e colpisci c4. Il Bianco deve decidere se difendere il pedone o lasciarti tenerlo.",
+          "7": "L'alfiere appartiene qui nell'Ortodossa: difende l'ala di re e sostiene ...dxc4 senza bloccare la donna.",
+          "9": "Il re al sicuro prima che il centro si apra. Non iniziare mai ...c5 o ...dxc4 con il re al centro.",
+          "11": "Il cavallo sostiene ...c5 e ...e5 e libera f6 per l'altro cavallo. È il raggruppamento standard.",
+          "13": "Prepara ...dxc4 e ...b5. c6 offre alla donna anche una via verso a5 o b6.",
+          "15": "Prendi subito: l'alfiere del Bianco ha già speso una mossa per raggiungere c4, quindi la ripresa costa al Bianco un tempo.",
+          "17": "Guadagna spazio e scaccia l'alfiere. La catena c6-b5 limita l'ala di donna del Bianco e prepara ...a6 e ...Ab7."
+        },
+        "2": {
+          "1": "Conquista subito il centro. Il pedone in d5 è il fulcro su cui poggiano tutte le successive spinte ...c5 o ...e5.",
+          "3": "Rafforza d5 e sviluppa l'alfiere f8. Il prezzo è un alfiere c8 bloccato, quindi il piano deve liberarlo in seguito.",
+          "5": "Sviluppa e colpisci c4. Il Bianco deve decidere se difendere il pedone o lasciarti tenerlo.",
+          "7": "L'alfiere appartiene qui nell'Ortodossa: difende l'ala di re e sostiene ...dxc4 senza bloccare la donna.",
+          "9": "Il re al sicuro prima che il centro si apra. Non iniziare mai ...c5 o ...dxc4 con il re al centro.",
+          "11": "Il cavallo sostiene ...c5 e ...e5 e libera f6 per l'altro cavallo. È il raggruppamento standard.",
+          "13": "Prepara ...dxc4 e ...b5. c6 offre alla donna anche una via verso a5 o b6.",
+          "15": "Prendi subito: l'alfiere del Bianco ha già speso una mossa per raggiungere c4, quindi la ripresa costa al Bianco un tempo.",
+          "17": "Guadagna spazio e scaccia l'alfiere. La catena c6-b5 limita l'ala di donna del Bianco e prepara ...a6 e ...Ab7."
+        },
+        "3": {
+          "1": "Rivendica il centro",
+          "3": "Libera l'alfiere in f8 e prepara ...d5",
+          "5": "Sviluppa e colpisci c4.",
+          "7": "L'alfiere sostiene ...dxc4 e mantiene al sicuro il re.",
+          "9": "Metti alla prova l'alfiere. Se si ritira, hai guadagnato un tempo per ...Ce4.",
+          "11": "Arrocca prima che il centro si apra",
+          "13": "L'idea di Lasker: cambiare i pezzi in una posizione compressa. ...Cxe7 elimina subito l'alfiere migliore del Bianco.",
+          "15": "Riprendi verso il centro. La donna in e7 sostiene ...c5 e ...e5 ed è difficile da attaccare.",
+          "17": "Dai alla donna una via di ritirata e prepara ...dxc4. La torre del Bianco in c3 non è davvero una minaccia.",
+          "19": "Cambia il cavallo contro il contendente alla coppia di alfieri. La ripresa del Bianco con la torre lascia debole il pedone in a.",
+          "21": "Prendi subito il pedone: l'alfiere del Bianco deve muoversi di nuovo e il tuo ...b5 segue con tempo."
+        },
+        "4": {
+          "1": "Rivendica il centro",
+          "3": "Libera l'alfiere in f8 e prepara ...d5",
+          "5": "Sviluppa e colpisci c4.",
+          "7": "L'alfiere sostiene ...dxc4 e mantiene al sicuro il re.",
+          "9": "Metti alla prova l'alfiere. Se si ritira, hai guadagnato un tempo per ...Ce4.",
+          "11": "Arrocca prima che il centro si apra",
+          "13": "L'idea di Lasker: cambiare i pezzi in una posizione compressa. ...Cxe7 elimina subito l'alfiere migliore del Bianco.",
+          "15": "Riprendi verso il centro. La donna in e7 sostiene ...c5 e ...e5 ed è difficile da attaccare.",
+          "17": "Dai alla donna una via di ritirata e prepara ...dxc4. La torre del Bianco in c3 non è davvero una minaccia.",
+          "19": "Cambia il cavallo contro il contendente alla coppia di alfieri. La ripresa del Bianco con la torre lascia debole il pedone in a.",
+          "21": "Prendi subito il pedone: l'alfiere del Bianco deve muoversi di nuovo e il tuo ...b5 segue con tempo."
+        },
+        "5": {
+          "1": "Rivendica il centro",
+          "3": "Sviluppa l'alfiere f8.",
+          "5": "Riprendi verso il centro. Il pedone in d5 è il tuo vantaggio di spazio.",
+          "7": "Sviluppa e controlla e4.",
+          "9": "Prepara ...dxc4 e ...b5; il pedone c6 copre anche d5.",
+          "11": "L'alfiere sostiene ...c5 e ...dxc4.",
+          "13": "Il cavallo sostiene ...e5 e libera f6.",
+          "15": "Il re è al sicuro prima che si apra il centro.",
+          "17": "La torre occupa la colonna e e sostiene ...Ce4."
+        },
+        "6": {
+          "1": "Rivendica il centro",
+          "3": "Sviluppa l'alfiere f8.",
+          "5": "Sviluppa e controlla e4.",
+          "7": "L'alfiere sostiene ...c5 e ...dxc4.",
+          "9": "Il re è al sicuro prima che si apra il centro.",
+          "11": "Il cavallo sostiene ...e5 e ...c5.",
+          "13": "Prepara ...dxc4 e ...b5. Il sistema tranquillo del Bianco ti dà tempo per organizzarti."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Il Bianco conquista il centro. Tu rispondi con il simmetrico ...d5, non con una difesa passiva.",
+          "2": "Il Gambetto di Donna: il Bianco offre c4 per attirare lontano il tuo pedone in d. Non aggrapparti al pedone.",
+          "4": "Il Bianco sostiene c4 e punta a d5. Il tuo ...e6 mantiene solido il centro.",
+          "6": "L'inchiodatura sul tuo cavallo. Sembra aggressiva, ma il tuo ...Ae7 la spezza.",
+          "8": "Il Bianco libera l'alfiere f1 e consolida d4. Il prezzo: per ora l'alfiere c1 è bloccato.",
+          "10": "Sviluppo normale. Il Bianco non ha impegnato la donna, quindi il tuo ...Cbd7 è sicuro.",
+          "12": "Il Bianco mette la torre sulla colonna c, puntando ai tuoi pedoni in c6 e c7. Il tuo ...c6 va preparato con cura.",
+          "14": "Il Bianco sviluppa e punta a h7. Questo è il momento: ...dxc4 costringe di nuovo l'alfiere a muoversi.",
+          "16": "Il Bianco riprende e punta su f7. Il tuo ...b5 guadagna spazio e mette alla prova l'alfiere."
+        },
+        "2": {
+          "0": "Il Bianco conquista il centro. Tu rispondi con il simmetrico ...d5, non con una difesa passiva.",
+          "2": "Il Gambetto di Donna: il Bianco offre c4 per attirare lontano il tuo pedone in d. Non aggrapparti al pedone.",
+          "4": "Il Bianco sostiene c4 e punta a d5. Il tuo ...e6 mantiene solido il centro.",
+          "6": "L'inchiodatura sul tuo cavallo. Sembra aggressiva, ma il tuo ...Ae7 la spezza.",
+          "8": "Il Bianco libera l'alfiere f1 e consolida d4. Il prezzo: per ora l'alfiere c1 è bloccato.",
+          "10": "Sviluppo normale. Il Bianco non ha impegnato la donna, quindi il tuo ...Cbd7 è sicuro.",
+          "12": "Il Bianco mette la torre sulla colonna c, puntando ai tuoi pedoni in c6 e c7. Il tuo ...c6 va preparato con cura.",
+          "14": "Il Bianco sviluppa e punta a h7. Questo è il momento: ...dxc4 costringe di nuovo l'alfiere a muoversi.",
+          "16": "Il Bianco riprende e punta su f7. Il tuo ...b5 guadagna spazio e mette alla prova l'alfiere."
+        },
+        "3": {
+          "0": "Il Bianco sviluppa prima di Cc3 — flessibile.",
+          "2": "L'offerta di pedone del Gambetto di Donna.",
+          "4": "Il Bianco sviluppa e prepara Cc3.",
+          "6": "Il Bianco sostiene c4 e sviluppa.",
+          "8": "Il Bianco sviluppa e inchioda.",
+          "10": "L'alfiere indietreggia per mantenere l'inchiodatura.",
+          "12": "Il Bianco consolida d4 e libera l'alfiere f1.",
+          "14": "Il Bianco cambia per neutralizzare la tua idea ...Ce4.",
+          "16": "Il Bianco mette la torre sulla colonna c.",
+          "18": "Il Bianco sviluppa e punta a h7.",
+          "20": "Il Bianco riprende con la torre, lasciando vulnerabili i pedoni b2 e a2.",
+          "22": "Il Bianco recupera il pedone, ma il tuo ...b5 arriva con tempo."
+        },
+        "4": {
+          "0": "Il Bianco sviluppa prima di Cc3 — flessibile.",
+          "2": "L'offerta di pedone del Gambetto di Donna.",
+          "4": "Il Bianco sviluppa e prepara Cc3.",
+          "6": "Il Bianco sostiene c4 e sviluppa.",
+          "8": "Il Bianco sviluppa e inchioda.",
+          "10": "L'alfiere indietreggia per mantenere l'inchiodatura.",
+          "12": "Il Bianco consolida d4 e libera l'alfiere f1.",
+          "14": "Il Bianco cambia per neutralizzare la tua idea ...Ce4.",
+          "16": "Il Bianco mette la torre sulla colonna c.",
+          "18": "Il Bianco sviluppa e punta a h7.",
+          "20": "Il Bianco riprende con la torre, lasciando vulnerabili i pedoni b2 e a2.",
+          "22": "Il Bianco recupera il pedone, ma il tuo ...b5 arriva con tempo."
+        },
+        "5": {
+          "0": "Il Bianco prende il centro",
+          "2": "Il Gambetto di Donna.",
+          "4": "Il Bianco cambia in d5, andando verso la struttura di Carlsbad.",
+          "6": "Il Bianco sviluppa e inchioda.",
+          "8": "Il Bianco consolida d4",
+          "10": "Il Bianco sviluppa e punta a h7.",
+          "12": "Il Bianco completa lo sviluppo.",
+          "14": "Il Bianco arrocca",
+          "16": "Il Bianco deve decidere come contrastare il cavallo in e4."
+        },
+        "6": {
+          "0": "Il Bianco prende il centro",
+          "2": "Il Gambetto di Donna.",
+          "4": "Il Bianco sostiene c4 e sviluppa.",
+          "6": "Il Bianco sceglie il tranquillo sistema con e3.",
+          "8": "Il Bianco sviluppa l'alfiere",
+          "10": "Il Bianco completa lo sviluppo.",
+          "12": "Il Bianco arrocca"
+        }
+      }
     },
-    "2": {
-     "1": "Conquista subito il centro. Il pedone in d5 è il fulcro su cui poggiano tutte le successive spinte ...c5 o ...e5.",
-     "3": "Rafforza d5 e sviluppa l'alfiere f8. Il prezzo è un alfiere c8 bloccato, quindi il piano deve liberarlo in seguito.",
-     "5": "Sviluppa e colpisci c4. Il Bianco deve decidere se difendere il pedone o lasciarti tenerlo.",
-     "7": "L'alfiere appartiene qui nell'Ortodossa: difende l'ala di re e sostiene ...dxc4 senza bloccare la donna.",
-     "9": "Il re al sicuro prima che il centro si apra. Non iniziare mai ...c5 o ...dxc4 con il re al centro.",
-     "11": "Il cavallo sostiene ...c5 e ...e5 e libera f6 per l'altro cavallo. È il raggruppamento standard.",
-     "13": "Prepara ...dxc4 e ...b5. c6 offre alla donna anche una via verso a5 o b6.",
-     "15": "Prendi subito: l'alfiere del Bianco ha già speso una mossa per raggiungere c4, quindi la ripresa costa al Bianco un tempo.",
-     "17": "Guadagna spazio e scaccia l'alfiere. La catena c6-b5 limita l'ala di donna del Bianco e prepara ...a6 e ...Ab7."
+    "beat-queens-gambit-1": {
+      "title": "Colpisci d4: la spinta ...c5 e l'attacco di minoranza",
+      "intro": "Il giocatore del Gambetto di Donna vuole mano libera sull'ala di re. I tuoi piani gliela sottraggono: colpisci d4 con ...c5, cambia i pezzi giusti e rispondi all'attacco di minoranza con ...Ce4.",
+      "steps": [
+        "Il pedone c4 è stato preso e l'alfiere del Bianco ha impiegato due mosse.",
+        "Porta il cavallo nella casa debole e forza il cambio.",
+        "I tuoi piani appartengono alla stessa famiglia."
+      ],
+      "why": {
+        "1": "Ce4! occupa la casa debole e4 e forza i cambi. Dopo Dc2, ...a5 guadagna spazio e prepara ...b5. L'attacco b4-b5 del Bianco perde efficacia prima ancora di iniziare."
+      }
     },
-    "4": {
-     "1": "Rivendica il centro",
-     "3": "Libera l'alfiere in f8 e prepara ...d5",
-     "5": "Sviluppa e colpisci c4.",
-     "7": "L'alfiere sostiene ...dxc4 e mantiene al sicuro il re.",
-     "9": "Metti alla prova l'alfiere. Se si ritira, hai guadagnato un tempo per ...Ce4.",
-     "11": "Arrocca prima che il centro si apra",
-     "13": "L'idea di Lasker: cambiare i pezzi in una posizione compressa. ...Cxe7 elimina subito l'alfiere migliore del Bianco.",
-     "15": "Riprendi verso il centro. La donna in e7 sostiene ...c5 e ...e5 ed è difficile da attaccare.",
-     "17": "Dai alla donna una via di ritirata e prepara ...dxc4. La torre del Bianco in c3 non è davvero una minaccia.",
-     "19": "Cambia il cavallo contro il contendente alla coppia di alfieri. La ripresa del Bianco con la torre lascia debole il pedone in a.",
-     "21": "Prendi subito il pedone: l'alfiere del Bianco deve muoversi di nuovo e il tuo ...b5 segue con tempo."
-    },
-    "5": {
-     "1": "Rivendica il centro",
-     "3": "Libera l'alfiere in f8 e prepara ...d5",
-     "5": "Sviluppa e colpisci c4.",
-     "7": "L'alfiere sostiene ...dxc4 e mantiene al sicuro il re.",
-     "9": "Metti alla prova l'alfiere. Se si ritira, hai guadagnato un tempo per ...Ce4.",
-     "11": "Arrocca prima che il centro si apra",
-     "13": "L'idea di Lasker: cambiare i pezzi in una posizione compressa. ...Cxe7 elimina subito l'alfiere migliore del Bianco.",
-     "15": "Riprendi verso il centro. La donna in e7 sostiene ...c5 e ...e5 ed è difficile da attaccare.",
-     "17": "Dai alla donna una via di ritirata e prepara ...dxc4. La torre del Bianco in c3 non è davvero una minaccia.",
-     "19": "Cambia il cavallo contro il contendente alla coppia di alfieri. La ripresa del Bianco con la torre lascia debole il pedone in a.",
-     "21": "Prendi subito il pedone: l'alfiere del Bianco deve muoversi di nuovo e il tuo ...b5 segue con tempo."
-    },
-    "6": {
-     "1": "Rivendica il centro",
-     "3": "Sviluppa l'alfiere f8.",
-     "5": "Riprendi verso il centro. Il pedone in d5 è il tuo vantaggio di spazio.",
-     "7": "Sviluppa e controlla e4.",
-     "9": "Prepara ...dxc4 e ...b5; il pedone c6 copre anche d5.",
-     "11": "L'alfiere sostiene ...c5 e ...dxc4.",
-     "13": "Il cavallo sostiene ...e5 e libera f6.",
-     "15": "Il re è al sicuro prima che si apra il centro.",
-     "17": "La torre occupa la colonna e e sostiene ...Ce4."
-    },
-    "7": {
-     "1": "Rivendica il centro",
-     "3": "Sviluppa l'alfiere f8.",
-     "5": "Sviluppa e controlla e4.",
-     "7": "L'alfiere sostiene ...c5 e ...dxc4.",
-     "9": "Il re è al sicuro prima che si apra il centro.",
-     "11": "Il cavallo sostiene ...e5 e ...c5.",
-     "13": "Prepara ...dxc4 e ...b5. Il sistema tranquillo del Bianco ti dà tempo per organizzarti."
+    "beat-queens-gambit-2": {
+      "title": "Trappole del Gambetto di Donna: la presa in b5 e il trucco in e4",
+      "intro": "I giocatori del sistema del Bianco preparano anche loro esche: prendere il pedone b5 e prendere troppo presto il cavallo in e4. Impara a individuarle, evitarle e rivolgere le stesse idee contro il Bianco.",
+      "steps": [
+        "Il Bianco vede un pedone libero in b5.",
+        "Il Bianco ha preso subito il tuo cavallo in e4.",
+        "Prendi prima l'alfiere libero, poi riprendi con la donna.",
+        "Il Bianco avvia l'attacco di minoranza con Tab1."
+      ],
+      "why": {
+        "2": "Axg5! per primo. Dopo Cxg5, Dxg5 vince l'alfiere e lascia vulnerabili le case nere dell'ala di re del Bianco. Prendere subito in e4 permetterebbe al Bianco di riprendere con il cavallo e conservare l'alfiere."
+      }
     }
-   },
-   "theirNotes": {
-    "1": {
-     "0": "Il Bianco conquista il centro. Tu rispondi con il simmetrico ...d5, non con una difesa passiva.",
-     "2": "Il Gambetto di Donna: il Bianco offre c4 per attirare lontano il tuo pedone in d. Non aggrapparti al pedone.",
-     "4": "Il Bianco sostiene c4 e punta a d5. Il tuo ...e6 mantiene solido il centro.",
-     "6": "L'inchiodatura sul tuo cavallo. Sembra aggressiva, ma il tuo ...Ae7 la spezza.",
-     "8": "Il Bianco libera l'alfiere f1 e consolida d4. Il prezzo: per ora l'alfiere c1 è bloccato.",
-     "10": "Sviluppo normale. Il Bianco non ha impegnato la donna, quindi il tuo ...Cbd7 è sicuro.",
-     "12": "Il Bianco mette la torre sulla colonna c, puntando ai tuoi pedoni in c6 e c7. Il tuo ...c6 va preparato con cura.",
-     "14": "Il Bianco sviluppa e punta a h7. Questo è il momento: ...dxc4 costringe di nuovo l'alfiere a muoversi.",
-     "16": "Il Bianco riprende e punta su f7. Il tuo ...b5 guadagna spazio e mette alla prova l'alfiere."
-    },
-    "2": {
-     "0": "Il Bianco conquista il centro. Tu rispondi con il simmetrico ...d5, non con una difesa passiva.",
-     "2": "Il Gambetto di Donna: il Bianco offre c4 per attirare lontano il tuo pedone in d. Non aggrapparti al pedone.",
-     "4": "Il Bianco sostiene c4 e punta a d5. Il tuo ...e6 mantiene solido il centro.",
-     "6": "L'inchiodatura sul tuo cavallo. Sembra aggressiva, ma il tuo ...Ae7 la spezza.",
-     "8": "Il Bianco libera l'alfiere f1 e consolida d4. Il prezzo: per ora l'alfiere c1 è bloccato.",
-     "10": "Sviluppo normale. Il Bianco non ha impegnato la donna, quindi il tuo ...Cbd7 è sicuro.",
-     "12": "Il Bianco mette la torre sulla colonna c, puntando ai tuoi pedoni in c6 e c7. Il tuo ...c6 va preparato con cura.",
-     "14": "Il Bianco sviluppa e punta a h7. Questo è il momento: ...dxc4 costringe di nuovo l'alfiere a muoversi.",
-     "16": "Il Bianco riprende e punta su f7. Il tuo ...b5 guadagna spazio e mette alla prova l'alfiere."
-    },
-    "4": {
-     "0": "Il Bianco sviluppa prima di Cc3 — flessibile.",
-     "2": "L'offerta di pedone del Gambetto di Donna.",
-     "4": "Il Bianco sviluppa e prepara Cc3.",
-     "6": "Il Bianco sostiene c4 e sviluppa.",
-     "8": "Il Bianco sviluppa e inchioda.",
-     "10": "L'alfiere indietreggia per mantenere l'inchiodatura.",
-     "12": "Il Bianco consolida d4 e libera l'alfiere f1.",
-     "14": "Il Bianco cambia per neutralizzare la tua idea ...Ce4.",
-     "16": "Il Bianco mette la torre sulla colonna c.",
-     "18": "Il Bianco sviluppa e punta a h7.",
-     "20": "Il Bianco riprende con la torre, lasciando vulnerabili i pedoni b2 e a2.",
-     "22": "Il Bianco recupera il pedone, ma il tuo ...b5 arriva con tempo."
-    },
-    "5": {
-     "0": "Il Bianco sviluppa prima di Cc3 — flessibile.",
-     "2": "L'offerta di pedone del Gambetto di Donna.",
-     "4": "Il Bianco sviluppa e prepara Cc3.",
-     "6": "Il Bianco sostiene c4 e sviluppa.",
-     "8": "Il Bianco sviluppa e inchioda.",
-     "10": "L'alfiere indietreggia per mantenere l'inchiodatura.",
-     "12": "Il Bianco consolida d4 e libera l'alfiere f1.",
-     "14": "Il Bianco cambia per neutralizzare la tua idea ...Ce4.",
-     "16": "Il Bianco mette la torre sulla colonna c.",
-     "18": "Il Bianco sviluppa e punta a h7.",
-     "20": "Il Bianco riprende con la torre, lasciando vulnerabili i pedoni b2 e a2.",
-     "22": "Il Bianco recupera il pedone, ma il tuo ...b5 arriva con tempo."
-    },
-    "6": {
-     "0": "Il Bianco prende il centro",
-     "2": "Il Gambetto di Donna.",
-     "4": "Il Bianco cambia in d5, andando verso la struttura di Carlsbad.",
-     "6": "Il Bianco sviluppa e inchioda.",
-     "8": "Il Bianco consolida d4",
-     "10": "Il Bianco sviluppa e punta a h7.",
-     "12": "Il Bianco completa lo sviluppo.",
-     "14": "Il Bianco arrocca",
-     "16": "Il Bianco deve decidere come contrastare il cavallo in e4."
-    },
-    "7": {
-     "0": "Il Bianco prende il centro",
-     "2": "Il Gambetto di Donna.",
-     "4": "Il Bianco sostiene c4 e sviluppa.",
-     "6": "Il Bianco sceglie il tranquillo sistema con e3.",
-     "8": "Il Bianco sviluppa l'alfiere",
-     "10": "Il Bianco completa lo sviluppo.",
-     "12": "Il Bianco arrocca"
-    }
-   }
   },
-  "beat-queens-gambit-1": {
-   "title": "Colpisci d4: la spinta ...c5 e l'attacco di minoranza",
-   "intro": "Il giocatore del Gambetto di Donna vuole mano libera sull'ala di re. I tuoi piani gliela sottraggono: colpisci d4 con ...c5, cambia i pezzi giusti e rispondi all'attacco di minoranza con ...Ce4.",
-   "steps": [
-    "Il pedone c4 è stato preso e l'alfiere del Bianco ha impiegato due mosse per raggiungere c4. Il pedone in d4 è ora il bersaglio: ...c5 lo colpisce, e ogni cambio su d4 lascia al Bianco un pedone fisso ed esposto.",
-    "Perché ...c5 è il piano giusto adesso?",
-    "Il Bianco avvia l'attacco di minoranza. Porta il cavallo nella casa debole e forza il cambio.",
-    "La struttura di Carlsbad. Il piano del Bianco è l'attacco di minoranza: b4-b5, aprendo la colonna c contro il tuo pedone in c6. Il tuo rimedio è ...Ce4: il cavallo occupa la casa debole, cambia pezzi e blocca l'attacco prima che inizi.",
-    "Perché ...Ce4 è la risposta giusta all'attacco di minoranza del Bianco?",
-    "Ricorda il rimedio di Carlsbad: rispondi all'attacco di minoranza con ...Ce4 prima che inizi.",
-    "I tuoi piani appartengono alla stessa famiglia: cambia in d4 per fissare il pedone del Bianco, occupa e4 con un cavallo e metti le torri sulle colonne c ed e. Lo spazio del Bianco è reale, ma i tuoi pezzi sono quelli che hanno obiettivi."
-   ],
-   "why": {
-    "1": "...c5 sfida il centro. Se il Bianco prende, il tuo cavallo o il tuo alfiere riprende e d4 resta fissato; se il Bianco avanza, il pedone diventa un bersaglio. In ogni caso, lo spazio del Bianco smette di essere gratuito.",
-    "2": "Ce4! occupa la casa debole e4 e forza i cambi. Dopo Dc2, ...a5 guadagna spazio e prepara ...b5. L'attacco b4-b5 del Bianco perde efficacia prima ancora di iniziare.",
-    "4": "L'attacco b4-b5 del Bianco ha bisogno di pezzi che seguano i pedoni. ...Ce4 forza i cambi, occupa la casa debole e4 e ti permette di dire la tua nel mediogioco invece di difendere passivamente sull'ala di donna."
-   },
-   "options": {
-    "1": [
-     "Colpisce d4 e apre la posizione mentre i pezzi del Bianco sono ancora discoordinati",
-     "Prende l'alfiere c4, che non ha vie di ritirata una volta che ...b5 segue alla mossa successiva",
-     "Costringe il Bianco a cambiare le donne in d8, annullando tutte le possibilità d'attacco"
-    ],
-    "4": [
-     "Cambia i pezzi e piazza un cavallo nella casa debole che i pedoni del Bianco non possono contrastare",
-     "Vince subito il pedone b2, perché la donna non può più difenderlo",
-     "Prepara ...g5 e ...f5, avviando un assalto di pedoni contro il re del Bianco"
-    ]
-   },
-   "notes": {
-    "5": {
-     "1": "Rivendica il centro",
-     "3": "Sviluppa l'alfiere f8.",
-     "5": "Riprendi verso il centro. Il pedone in d5 è il tuo vantaggio di spazio.",
-     "7": "Sviluppa e controlla e4.",
-     "9": "Prepara ...dxc4 e ...b5; il pedone c6 copre anche d5.",
-     "11": "L'alfiere sostiene ...c5 e ...dxc4.",
-     "13": "Il cavallo sostiene ...e5 e libera f6.",
-     "15": "Il re è al sicuro prima che si apra il centro.",
-     "17": "La torre occupa la colonna e e sostiene ...Ce4.",
-     "19": "Il rimedio: occupa la casa debole, forza i cambi e blocca l'attacco di minoranza."
+  "systems": {
+    "beat-queens-gambit": {
+      "name": "Batti il Gambetto di Donna",
+      "tagline": "Prendi c4, colpisci d4 e rispondi all'attacco di minoranza con ...Ce4"
     }
-   },
-   "theirNotes": {
-    "5": {
-     "0": "Il Bianco prende il centro",
-     "2": "Il Gambetto di Donna.",
-     "4": "Il Bianco cambia in d5, andando verso la struttura di Carlsbad.",
-     "6": "Il Bianco sviluppa e inchioda.",
-     "8": "Il Bianco consolida d4",
-     "10": "Il Bianco sviluppa e punta a h7.",
-     "12": "Il Bianco completa lo sviluppo.",
-     "14": "Il Bianco arrocca",
-     "16": "Il Bianco prepara l'attacco di minoranza con Tab1.",
-     "18": "Il Bianco deve ora decidere come contrastare il cavallo in e4."
-    }
-   }
-  },
-  "beat-queens-gambit-2": {
-   "title": "Trappole del Gambetto di Donna: la presa in b5 e il trucco in e4",
-   "intro": "I giocatori del sistema del Bianco preparano anche loro esche: prendere il pedone b5 e prendere troppo presto il cavallo in e4. Impara a individuarle, evitarle e rivolgere le stesse idee contro il Bianco.",
-   "steps": [
-    "Il Bianco vede un pedone libero in b5. Questa è l'esca: b5 è difeso da c6 e prenderlo con l'alfiere perde un pezzo dopo ...cxb5. La catena di pedoni è una trappola, non una debolezza.",
-    "Cosa dovrebbe impedire al Bianco di prendere b5?",
-    "Punisci la presa in b5 a memoria: la catena si difende da sola e ...cxb5 vince un pezzo.",
-    "Il Bianco ha preso subito il tuo cavallo in e4. È la trappola al contrario: la cattura non è gratuita perché il tuo alfiere in g5 è in presa e l’intermezzo viene prima.",
-    "Il Bianco ha preso il cavallo. Prendi prima l'alfiere libero, poi riprendi con la donna.",
-    "Il Bianco avvia l'attacco di minoranza con Tab1. Non aspettare b4-b5: ...Ce4 adesso forza il cambio che neutralizza i pedoni.",
-    "Il Bianco è pronto per b4-b5. Qual è il tuo miglior rimedio pratico?"
-   ],
-   "why": {
-    "1": "b5 non è libero: il pedone c6 lo difende. Axb5 cxb5 vince un pezzo intero in cambio di un pedone. Il guadagno di spazio ...b5 è sicuro proprio perché la catena si sostiene da sola.",
-    "4": "Axg5! per primo. Dopo Cxg5, Dxg5 vince l'alfiere e lascia vulnerabili le case nere dell'ala di re del Bianco. Prendere subito in e4 permetterebbe al Bianco di riprendere con il cavallo e conservare l'alfiere.",
-    "6": "...Ce4! cambia una coppia di pezzi, blocca i piani sulla colonna b e offre alla tua torre in e8 un bersaglio. ...b5 indebolisce solo c5 e invita a4; ...g6 non fa nulla contro l'attacco di minoranza."
-   },
-   "options": {
-    "1": [
-     "Il pedone b5 è difeso da c6, quindi ...cxb5 vince l'alfiere",
-     "Il pedone b5 è avvelenato a causa di un matto sul fondo in e1",
-     "L'alfiere del Bianco è inchiodato alla donna, quindi non può prenderlo legalmente"
-    ],
-    "6": [
-     "...Ce4 — occupa la casa debole e forza i cambi",
-     "...b5 — conquista prima spazio sull'ala di donna",
-     "...g6 — prepara un assalto di pedoni contro il re"
-    ]
-   },
-   "notes": {
-    "2": {
-     "1": "Rivendica il centro",
-     "3": "Sviluppa l'alfiere f8.",
-     "5": "Sviluppa e colpisci c4.",
-     "7": "L'alfiere sostiene ...dxc4.",
-     "9": "Il re al sicuro",
-     "11": "Il cavallo sostiene ...c5 e libera f6.",
-     "13": "Prepara ...dxc4 e ...b5.",
-     "15": "Prendi ora: la ripresa costa al Bianco un tempo.",
-     "17": "Offri il pedone b5 come esca. Il pedone c6 lo difende.",
-     "19": "L'alfiere prende la diagonale lunga e attende.",
-     "21": "Il Bianco ha abboccato all'esca. ...cxb5 vince l'alfiere."
-    }
-   },
-   "theirNotes": {
-    "2": {
-     "0": "Il Bianco prende il centro",
-     "2": "Il Gambetto di Donna.",
-     "4": "Il Bianco arretra l'alfiere in c4.",
-     "6": "Il Bianco inchioda.",
-     "8": "Il Bianco consolida d4",
-     "10": "Il Bianco sviluppa i pezzi",
-     "12": "Il Bianco mette la torre sulla colonna c.",
-     "14": "Il Bianco sviluppa l'alfiere",
-     "16": "Il Bianco riprende in c4.",
-     "18": "Il Bianco ritira l'alfiere.",
-     "20": "Il Bianco prende b5 — l'esca."
-    }
-   }
   }
- },
- "systems": {
-  "beat-queens-gambit": {
-   "name": "Batti il Gambetto di Donna",
-   "tagline": "Prendi c4, colpisci d4 e rispondi all'attacco di minoranza con ...Ce4"
-  }
- }
 }

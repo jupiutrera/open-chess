@@ -4,41 +4,23 @@
       "title": "Costruisci l’Alekhine dalla prima mossa",
       "intro": "Non imparare a memoria il giro del cavallo: impara il patto. Lasci che il Bianco costruisca un ampio centro, poi lo mini con …d6, …c6, …Ag7 e la liberatoria rottura …c5.",
       "steps": [
-        "Questa è la corazza Kengis: il cavallo è ancora in d5, l’alfiere protegge il re da g7, …c6 sostiene il centro, e …Ae6 sfida l’alfiere del Bianco. Poi vengono …Cd7, a volte …Cxe5, e la liberatoria rottura …c5. Ora costruiscila tu.",
-        "Gioca la linea principale Kengis: segui le frecce e la ragione di ogni mossa nera.",
-        "Ora a memoria. Provoca, mina, fianchetta, e lascia il cavallo in d5.",
-        "Il Bianco ha ricatturato in e5 con il cavallo. Perché …g6 è la risposta moderna Kengis?",
-        "Il Bianco ha ricatturato in e5 con il pedone. Perché l’ordine delle mosse deve passare a …Ag4?",
-        "Il Bianco sceglie 3.Cc3 e ricattura verso il centro con bxc3. Segui le frecce: scambia, occupa, poi colpisci con …c5.",
-        "La variante bxc3 a memoria: …Cxc3, …d5 e l’immediata leva …c5.",
-        "Il Bianco ricattura con dxc3. A memoria: occupa il centro, sviluppa, poi espanditi con …b5 e …c5.",
-        "Il Bianco ricattura in e5 con il pedone. A memoria: passa a …Ag4 e mira al pedone debole.",
-        "La Variante dell’Inseguimento a memoria: lascia correre il pedone c, scambia in c3, poi colpiscilo con …b6.",
-        "Hai ricostruito l’Alekhine contro gli ordini di mosse importanti. La logica non cambia mai: provoca il pedone in e5, scambialo o attaccalo, mantieni compatto il tuo centro, e usa …c5 prima che lo spazio del Bianco diventi permanente."
+        "Questa è la corazza Kengis, il cavallo è ancora in d5.",
+        "Gioca la linea principale Kengis.",
+        "Ora a memoria. Provoca, mina, fianchetta, e lascia il cavallo.",
+        "Il Bianco sceglie 3.Cc3 e ricattura verso il centro.",
+        "La variante bxc3 a memoria, …Cxc3.",
+        "Il Bianco ricattura con dxc3.",
+        "Il Bianco ricattura in e5 con il pedone.",
+        "La Variante dell’Inseguimento a memoria, lascia correre il pedone c.",
+        "Hai ricostruito l’Alekhine contro gli ordini di mosse importanti."
       ],
-      "why": {
-        "3": "L’idea di Kengis è la pazienza. Il Nero non si affretta a sfidare il cavallo con …Cd7; invece …g6, …Ag7, …c6 e l’arrocco costruiscono una corazza compatta. Il cavallo d5 resta centrale finché il Bianco non spende una mossa per cacciarlo via.",
-        "4": "Dopo dxe5 il pedone stesso è debole e il cavallo f3 è il suo importante difensore. …Ag4! scambia quel difensore. L’automatico …g6 è meno preciso qui perché il Bianco può usare Ac4 e Cc3 prima che il tuo controgioco inizi."
-      },
-      "options": {
-        "3": [
-          "Sviluppa l’alfiere, mantiene il cavallo in d5 ed evita le violente linee di caccia al re …Cd7",
-          "Prepara …Ag4 subito dopo, inchiodando il cavallo prima che possa catturare qualcosa",
-          "Vince subito e5 perché il cavallo è inchiodato al re"
-        ],
-        "4": [
-          "Perché l’inchiodatura rimuove il cavallo che difende il pedone e5 ora sciolto",
-          "Perché …Ag4 prepara un matto forzato prima che il Bianco si sviluppi",
-          "Perché l’alfiere non aveva futuro in c8 dopo …e6 in ogni variante"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Sfida e4 subito. Inviti il pedone ad avanzare invece di difendere passivamente.",
           "3": "Centralizza il cavallo quando viene cacciato. d5 è un forte avamposto, non una ritirata vergognosa.",
           "5": "Mina subito il cuneo. Il pedone e5 è spazio oggi e bersaglio domani.",
           "7": "Scambia il pedone avanzato prima che il Bianco lo circondi di pezzi.",
-          "9": "Scegli la mossa Kengis …g6. Sviluppi l’alfiere oscuro e lasci il cavallo d5 sul posto finché il Bianco non lo fa muovere.",
+          "9": "Scegli la mossa Kengis …g6.",
           "11": "Sostieni d5 e prepara la liberatoria rottura …c5. Questa piccola mossa di pedone è la spina dorsale Kengis.",
           "13": "Completa il fianchetto. L’alfiere di g7 protegge il re e sorveglia le case scure centrali.",
           "15": "Arrocca prima di aprire il centro. Il controgioco è più forte quando il tuo re è già sicuro.",
@@ -49,33 +31,33 @@
           "3": "Centralizza il cavallo quando viene cacciato. d5 è un forte avamposto, non una ritirata vergognosa.",
           "5": "Mina subito il cuneo. Il pedone e5 è spazio oggi e bersaglio domani.",
           "7": "Scambia il pedone avanzato prima che il Bianco lo circondi di pezzi.",
-          "9": "Scegli la mossa Kengis …g6. Sviluppi l’alfiere oscuro e lasci il cavallo d5 sul posto finché il Bianco non lo fa muovere.",
+          "9": "Scegli la mossa Kengis …g6.",
           "11": "Sostieni d5 e prepara la liberatoria rottura …c5. Questa piccola mossa di pedone è la spina dorsale Kengis.",
           "13": "Completa il fianchetto. L’alfiere di g7 protegge il re e sorveglia le case scure centrali.",
           "15": "Arrocca prima di aprire il centro. Il controgioco è più forte quando il tuo re è già sicuro.",
           "17": "Sviluppa l’alfiere in e6 e sfida l’alfiere attivo del Bianco. Il cavallo in d5 aspetta ancora il momento giusto."
         },
+        "3": {
+          "1": "Sfida e4 subito; non temere l’attacco diretto del cavallo su d5.",
+          "3": "Centralizza il cavallo e fai provare al Bianco che l’attacco è utile.",
+          "5": "Scambia quando vieni sfidato. Raddoppiare i pedoni c del Bianco è un risultato strutturale, non una concessione.",
+          "7": "Occupa subito il centro con …d5. La velocità conta più del preservare il cavallo.",
+          "9": "Colpisci con …c5 prima che il Bianco sostenga l’ampio centro. Attacca sia d4 sia i pedoni c doppiati.",
+          "11": "Sviluppa con pressione su d4 invece di difendere passivamente.",
+          "13": "Inchioda il cavallo e aggiungi un’altra domanda al centro del Bianco.",
+          "15": "Metti al sicuro la posizione del re con …e6 mantenendo viva la tensione centrale."
+        },
+        "4": {
+          "1": "Sfida e4 subito; non temere l’attacco diretto del cavallo su d5.",
+          "3": "Centralizza il cavallo e fai provare al Bianco che l’attacco è utile.",
+          "5": "Scambia quando vieni sfidato. Raddoppiare i pedoni c del Bianco è un risultato strutturale, non una concessione.",
+          "7": "Occupa subito il centro con …d5. La velocità conta più del preservare il cavallo.",
+          "9": "Colpisci con …c5 prima che il Bianco sostenga l’ampio centro. Attacca sia d4 sia i pedoni c doppiati.",
+          "11": "Sviluppa con pressione su d4 invece di difendere passivamente.",
+          "13": "Inchioda il cavallo e aggiungi un’altra domanda al centro del Bianco.",
+          "15": "Metti al sicuro la posizione del re con …e6 mantenendo viva la tensione centrale."
+        },
         "5": {
-          "1": "Sfida e4 subito; non temere l’attacco diretto del cavallo su d5.",
-          "3": "Centralizza il cavallo e fai provare al Bianco che l’attacco è utile.",
-          "5": "Scambia quando vieni sfidato. Raddoppiare i pedoni c del Bianco è un risultato strutturale, non una concessione.",
-          "7": "Occupa subito il centro con …d5. La velocità conta più del preservare il cavallo.",
-          "9": "Colpisci con …c5 prima che il Bianco sostenga l’ampio centro. Attacca sia d4 sia i pedoni c doppiati.",
-          "11": "Sviluppa con pressione su d4 invece di difendere passivamente.",
-          "13": "Inchioda il cavallo e aggiungi un’altra domanda al centro del Bianco.",
-          "15": "Metti al sicuro la posizione del re con …e6 mantenendo viva la tensione centrale."
-        },
-        "6": {
-          "1": "Sfida e4 subito; non temere l’attacco diretto del cavallo su d5.",
-          "3": "Centralizza il cavallo e fai provare al Bianco che l’attacco è utile.",
-          "5": "Scambia quando vieni sfidato. Raddoppiare i pedoni c del Bianco è un risultato strutturale, non una concessione.",
-          "7": "Occupa subito il centro con …d5. La velocità conta più del preservare il cavallo.",
-          "9": "Colpisci con …c5 prima che il Bianco sostenga l’ampio centro. Attacca sia d4 sia i pedoni c doppiati.",
-          "11": "Sviluppa con pressione su d4 invece di difendere passivamente.",
-          "13": "Inchioda il cavallo e aggiungi un’altra domanda al centro del Bianco.",
-          "15": "Metti al sicuro la posizione del re con …e6 mantenendo viva la tensione centrale."
-        },
-        "7": {
           "1": "Sfida e4 subito; la variante Cc3 diretta inizia allo stesso modo.",
           "3": "Centralizza il cavallo e aspetta che il Bianco scelga la ricattura.",
           "5": "Scambia il cavallo. Guadagni tempo per il centro mentre la struttura pedonale del Bianco cambia forma.",
@@ -88,7 +70,7 @@
           "19": "Espanditi con …b5. Questa non è avidità; è l’onda di pedoni preparata in stile minoritario.",
           "21": "Aggiungi …c5 e apri linee verso il re del Bianco. L’occupazione centrale diventa un attacco di donna."
         },
-        "8": {
+        "6": {
           "1": "Sfida e4 subito; la stessa provocazione vale prima che il Bianco scelga la ricattura.",
           "3": "Centralizza il cavallo e fai sostenere al Bianco il pedone avanzato.",
           "5": "Mina e5 subito; l’intero ordine di mosse è costruito intorno a questa leva.",
@@ -97,7 +79,7 @@
           "11": "Scambia il difensore invece di ritirarti. La donna bianca deve lasciare la sua casa ideale.",
           "13": "Costruisci il compatto muro …e6 e mantieni il pedone e5 come bersaglio a lungo termine."
         },
-        "9": {
+        "7": {
           "1": "Sfida e4 e invita l’inseguimento. Ogni passo del pedone avanti è una casa lasciata indietro.",
           "3": "Centralizza il cavallo; il primo inseguimento non ti ha danneggiato.",
           "5": "Ritirati con tempo e tenta il pedone c un passo troppo oltre.",
@@ -132,27 +114,27 @@
           "14": "Il Bianco centralizza la torre e prepara a mantenere e5 difeso il più a lungo possibile.",
           "16": "Il Bianco ritira l’alfiere invece di scambiarlo, preservando la pressione sulle case chiare."
         },
+        "3": {
+          "0": "Il Bianco rivendica il centro; il tuo cavallo inizia la familiare provocazione.",
+          "2": "Il Bianco guadagna spazio e si aspetta che il tuo cavallo continui a correre.",
+          "4": "Il Bianco attacca d5 direttamente e invita lo scambio che definisce questa variante.",
+          "6": "Il Bianco ricattura verso il centro, ma accetta pedoni c doppiati e debolezze di donna.",
+          "8": "Il Bianco ricostruisce il centro con d4 e spera che la massa di pedoni ti restringa.",
+          "10": "Il Bianco si sviluppa e protegge le case centrali prima dell’arrocco.",
+          "12": "Il Bianco si sviluppa modestamente e prepara a mettre in sicurezza il re.",
+          "14": "Il Bianco arrocca, ma i pedoni c3 e d4 hanno ancora bisogno di protezione dei pezzi."
+        },
+        "4": {
+          "0": "Il Bianco rivendica il centro; il tuo cavallo inizia la familiare provocazione.",
+          "2": "Il Bianco guadagna spazio e si aspetta che il tuo cavallo continui a correre.",
+          "4": "Il Bianco attacca d5 direttamente e invita lo scambio che definisce questa variante.",
+          "6": "Il Bianco ricattura verso il centro, ma accetta pedoni c doppiati e debolezze di donna.",
+          "8": "Il Bianco ricostruisce il centro con d4 e spera che la massa di pedoni ti restringa.",
+          "10": "Il Bianco si sviluppa e protegge le case centrali prima dell’arrocco.",
+          "12": "Il Bianco si sviluppa modestamente e prepara a mettre in sicurezza il re.",
+          "14": "Il Bianco arrocca, ma i pedoni c3 e d4 hanno ancora bisogno di protezione dei pezzi."
+        },
         "5": {
-          "0": "Il Bianco rivendica il centro; il tuo cavallo inizia la familiare provocazione.",
-          "2": "Il Bianco guadagna spazio e si aspetta che il tuo cavallo continui a correre.",
-          "4": "Il Bianco attacca d5 direttamente e invita lo scambio che definisce questa variante.",
-          "6": "Il Bianco ricattura verso il centro, ma accetta pedoni c doppiati e debolezze di donna.",
-          "8": "Il Bianco ricostruisce il centro con d4 e spera che la massa di pedoni ti restringa.",
-          "10": "Il Bianco si sviluppa e protegge le case centrali prima dell’arrocco.",
-          "12": "Il Bianco si sviluppa modestamente e prepara a mettre in sicurezza il re.",
-          "14": "Il Bianco arrocca, ma i pedoni c3 e d4 hanno ancora bisogno di protezione dei pezzi."
-        },
-        "6": {
-          "0": "Il Bianco rivendica il centro; il tuo cavallo inizia la familiare provocazione.",
-          "2": "Il Bianco guadagna spazio e si aspetta che il tuo cavallo continui a correre.",
-          "4": "Il Bianco attacca d5 direttamente e invita lo scambio che definisce questa variante.",
-          "6": "Il Bianco ricattura verso il centro, ma accetta pedoni c doppiati e debolezze di donna.",
-          "8": "Il Bianco ricostruisce il centro con d4 e spera che la massa di pedoni ti restringa.",
-          "10": "Il Bianco si sviluppa e protegge le case centrali prima dell’arrocco.",
-          "12": "Il Bianco si sviluppa modestamente e prepara a mettre in sicurezza il re.",
-          "14": "Il Bianco arrocca, ma i pedoni c3 e d4 hanno ancora bisogno di protezione dei pezzi."
-        },
-        "7": {
           "0": "Il Bianco rivendica il centro; il tuo cavallo inizia la familiare provocazione.",
           "2": "Il Bianco guadagna spazio e si aspetta che il tuo cavallo si muova di nuovo.",
           "4": "Il Bianco attacca d5 direttamente, forzando lo scambio che eri già disposto a fare.",
@@ -165,7 +147,7 @@
           "18": "Il Bianco lascia la colonna c e ammette che la tua espansione di donna è pericolosa.",
           "20": "Il Bianco sviluppa l’ultimo cavallo, ma il tuo …c5 apre le linee prima che l’attacco atterri."
         },
-        "8": {
+        "6": {
           "0": "Il Bianco rivendica il centro; il tuo cavallo inizia la familiare provocazione.",
           "2": "Il Bianco guadagna spazio e si aspetta che il tuo cavallo perda tempo.",
           "4": "Il Bianco sostiene e5 con d4 e cerca di costruire un ampio centro fisso.",
@@ -174,7 +156,7 @@
           "10": "Il Bianco interroga subito l’alfiere, ma spende un tempo prima di svilupparsi.",
           "12": "Il Bianco ricattura con la donna e la centralizza presto, accettando un futuro bersaglio."
         },
-        "9": {
+        "7": {
           "0": "Il Bianco rivendica il centro; il tuo cavallo chiede subito una decisione.",
           "2": "Il Bianco spinge il cavallo e guadagna spazio, accettando il patto Alekhine.",
           "4": "Il Bianco inizia la Variante dell’Inseguimento, usando il pedone c come ariete.",
@@ -191,53 +173,32 @@
       "title": "La pazienza Kengis e la rottura c5",
       "intro": "L’Alekhine non è difesa passiva. Impara perché il cavallo può restare in d5, quando viene …Cd7, come …c5 libera la posizione, e perché la ricattura in e5 cambia il tuo ordine di mosse.",
       "steps": [
-        "Il patto d’apertura è già visibile: il Bianco possiede più spazio, ma il pedone e5 è avanzato oltre i suoi amici. Il tuo piano è far difendere ogni pedone avanzato da solo, non ritirarti per sempre.",
-        "La posizione Kengis è deliberatamente paziente. Il Nero non ha ancora mosso il cavallo d5 perché il Bianco non l’ha costretto. …Cd7 sfida e5, …Cc7 può reindirizzare il cavallo, e …c5 resta la rottura liberatoria.",
-        "Perché il Nero gioca …g6 qui invece di sfidare subito il cavallo con …Cd7?",
-        "Il Bianco ha giocato c3 tranquillamente. Inizia la manovra Kengis del cavallo che sfida e5 senza panico.",
-        "La ricattura del pedone cambia tutto. Dopo …Ag4 e …Axf3, la donna del Bianco tiene insieme la posizione mentre il pedone e5 resta debole. Il muro …e6 del Nero è compatto e il cavallo siede ancora in d5.",
-        "Contro un c4 precoce la rottura liberatoria è concreta: …c5, …Dxd1+ e …Cxe5 scambiano le dame mentre il centro del Bianco si dissolve. Il fronte ampio non è mai stato permanente.",
-        "Il Bianco ha inseguito il cavallo con c4 e si è sviluppato dietro il centro. Usa la rottura Kengis prima che la catena si assesti.",
-        "Dopo 3.Cc3 Cxc3 4.bxc3, conta l’occupazione centrale rapida: prima …d5, poi …c5. Il Nero attacca la struttura raddoppiata prima che il Bianco possa usarla come piattaforma.",
-        "Contro 4.Cc3 la sintesi coerente è …Cxc3 seguito da …dxe5. Nessuna fonte tratta 4.Cc3 come linea principale indipendente, quindi la lezione usa la stessa logica dei pedoni c doppiati invece di inventare un repertorio separato."
+        "Il patto d’apertura è già visibile, il Bianco possiede più spazio.",
+        "Inizia la manovra Kengis del cavallo che sfida e5 senza.",
+        "Usa la rottura Kengis prima che la catena si assesti.",
+        "Contro 4.Cc3 la sintesi coerente è …Cxc3 seguito da …dxe5."
       ],
       "why": {
-        "2": "Le vecchie linee …Cd7 possono portare a un caos in stile Cxf7. Il …g6! di Kengis evita quella corsa di memoria forzata, sviluppa l’alfiere e mantiene disponibile ogni decisione centrale.",
-        "3": "…Cd7! attacca il cavallo avanzato. Quando indietreggia, …Cc7 mantiene flessibile l’altro cavallo e libera le idee d5; il Nero si riorganizza, non fugge.",
-        "6": "…c5! colpisce subito d4. La liquidazione va bene per il Nero: escono le dame, l’alfiere di g7 mangia il cavallo e5 sciolto, e lo spazio del Bianco è diventato case deboli."
-      },
-      "options": {
-        "2": [
-          "Perché …Cd7 invita linee sacrificali violente, mentre …g6 sviluppa e mantiene compatta la posizione",
-          "Perché …Cd7 blocca la donna e perde subito il cavallo d5",
-          "Perché …g6 attacca il cavallo in e5 e lo costringe a ritirarsi subito"
-        ]
+        "1": "…Cd7! attacca il cavallo avanzato. Quando indietreggia, …Cc7 mantiene flessibile l’altro cavallo e libera le idee d5; il Nero si riorganizza, non fugge.",
+        "2": "…c5! colpisce subito d4. La liquidazione va bene per il Nero: escono le dame, l’alfiere di g7 mangia il cavallo e5 sciolto, e lo spazio del Bianco è diventato case deboli."
       }
     },
     "alekhine-traps": {
       "title": "Punisci le afferrate avide di pedoni",
       "intro": "Le tattiche Alekhine puniscono il prezzo dell’avidità: donne che razziano prima dello sviluppo, pedoni spinti oltre il supporto, e pezzi trascinati via dall’alfiere che proteggevano.",
       "steps": [
-        "La donna del Bianco ha mangiato b7 nella sideline Kengis più tagliente. Il naturale …Dxd4 non è la risposta da libro; la punizione è il salto di cavallo …Cc2+, trascinando il re e strappando la coordinazione del Bianco.",
-        "Perché …Cc2+ è la punizione corretta invece di riprendersi un pedone con …Dxd4?",
-        "Punisci la razzia della donna con la sequenza da libro: scacco, prendi la torre, poi sviluppa contro il re esposto del Bianco.",
-        "La trappola dell’Inseguimento inizia con pazienza: …Axc5! accetta il pedone avanzato solo quando il tempismo è giusto, e …Cxc3! trascina il pedone b del Bianco lontano dalla difesa di donna.",
-        "Il Bianco ha ricatturato con bxc3 e allentato il re. Usa inchiodatura e scacco, poi centralizza la donna.",
-        "Anche il tranquillo Kengis ha tattiche. La ritirata del cavallo bianco in d3 sembra naturale, ma l’alfiere in c4 è protetto attraverso il pedone b. …Cxc3! trascina via quel pedone.",
-        "Usa la deviazione: trascina il pedone b in c3, prendi l’alfiere esposto, poi rompi al centro."
+        "La donna del Bianco ha mangiato b7 nella sideline Kengis più tagliente.",
+        "Punisci la razzia della donna con la sequenza da libro.",
+        "La trappola dell’Inseguimento inizia con pazienza: …Axc5!",
+        "Usa inchiodatura e scacco, poi centralizza la donna.",
+        "Anche il tranquillo Kengis ha tattiche.",
+        "Usa la deviazione, trascina il pedone b in c3.",
+        "…Cxc3! non è un sacrificio casuale."
       ],
       "why": {
-        "1": "La posizione riguarda l’iniziativa, non la contabilità. …Cc2+! costringe il re a muoversi e segue …Cxa1; anche quando il Bianco ricattura in a8, il Nero sviluppa con …Ag7 e colpisce il centro con …c5.",
-        "2": "…Cc2+! è la mossa che l’avidità del Bianco ha dimenticato. Dopo …Cxa1 e Dxa8, …Ag7 completa lo sviluppo mentre il re bianco resta sfollato; …c5 è il prossimo colpo centrale.",
-        "4": "…Axc3+! è il punto della deviazione. Il re bianco è forzato in f1, e …De7! centralizza con pressione su e5 e le case scure mentre il Bianco resta scoordinato.",
-        "6": "…Cxc3! non è un sacrificio casuale. Dopo bxc3 l’alfiere c4 è sciolto, …Axc4 lo vince, e il successivo …e5 dà al Nero slancio centrale contro la struttura danneggiata del Bianco."
-      },
-      "options": {
-        "1": [
-          "Dà scacco per primo, sfolla il re e mantiene l’iniziativa invece di lasciare che il Bianco consolidi la razzia della donna",
-          "Vince subito la donna perché a1 è protetta dalla torre",
-          "È l’unico modo per impedire al Bianco di arroccare corto alla prossima mossa"
-        ]
+        "1": "…Axb7! prende la donna e si sviluppa subito. Dopo Ae2, …Axg2! vince altro materiale mentre il re bianco resta spostato.",
+        "3": "…Axc3+! è il punto della deviazione. Il re bianco è forzato in f1, e …De7! centralizza con pressione su e5 e le case scure mentre il Bianco resta scoordinato.",
+        "5": "…Cxc3! non è un sacrificio casuale. Dopo bxc3 l’alfiere c4 è sciolto, …Axc4 lo vince, e il successivo …e5 dà al Nero slancio centrale contro la struttura danneggiata del Bianco."
       }
     }
   },

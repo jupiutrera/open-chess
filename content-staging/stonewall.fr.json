@@ -4,347 +4,200 @@
       "title": "Le Stonewall : construire le mur",
       "intro": "Le Stonewall est un mur de cases noires : d4, e3, f4 puis c3. Il est simple à apprendre, mais chaque coup a une fonction — surtout le discret cavalier en d2.",
       "steps": [
-        "d4 et e3 semblent modestes. Puis Fd3 vise le roi avant que f4 ne verrouille le mur. Oui, e3 enferme le fou c1 pour l’instant ; c’est le prix d’un centre que les Noirs ne chassent pas facilement.",
-        "Le mur est complet sur les cases noires : c3, d4, e3 et f4. Ces pions contrôlent e5, donc ton cavalier rêve d’y vivre. Le mur est fort parce qu’il attaque des cases, pas parce qu’il est joli.",
-        "Pourquoi le cavalier de dame va-t-il en d2 avant que le mur soit terminé ?",
-        "La position rêvée. Les cavaliers sont en d2 et f3, le fou en d3 voit h7 et les Blancs ont roqué. Viennent ensuite Ce5, puis la tour et la dame se balancent vers le roi noir.",
-        "Quand les Noirs frappent le mur avec c5, réponds c3 — pas de panique ni de capture sans raison. Le but est de garder d4 debout. Si l’échange vient plus tard, reprends du pion e quand tu peux.",
-        "Les Noirs ont sauté en e4 trop tôt. Montre pourquoi ton mur était gardé.",
-        "Quel est le plus grand coût positionnel du Stonewall ?",
-        "Le contre-jeu noir est logique : frapper d4 avec c5, occuper e4, échanger ton bon fou d3 ou te fermer avec …f5. L’antidote est la patience : garde e4, conserve d4 et améliore-toi lentement avant de sacrifier.",
-        "Arrive-y toi-même : construis la position rêvée du Stonewall depuis le premier coup, sans aide.",
-        "Le mur est complet. Occupe la case qu’il a été construit pour contrôler."
+        "Le mur de cases noires domine e5. Cd2 garde e4, le seul trou du mur.",
+        "Les Noirs ont sauté tôt en e4. Punissez !",
+        "Occupez e5 — la récompense du mur.",
+        "Cavalier planté en e5, pions en garde : attaquez h7 ensuite."
       ],
       "why": {
-        "2": "e4 est le trou de ton mur. Cd2 le couvre avant que les Noirs ne l’utilisent ; sans cette garde, …Ce4 devient un contrepoids permanent. Ce coup discret protège l’équilibre de tout le système.",
-        "5": "Cxe4 ! commence la bonne séquence. Après …dxe4, Fxe4 regagne le pion et les Blancs gardent un propre pion central de plus. Le cavalier d2 n’était pas passif — il surveillait la porte du système.",
-        "6": "Le mur occupe les cases noires, donc le fou de cases claires a peu d’espace et e4 n’a pas de pion gardien. Tu acceptes ces deux défauts car e5, l’attaque royale et le centre solide compensent.",
-        "9": "Ce5 ! est l’idée de toute la structure. Tes pions gardent la case, aucun pion ne peut chasser le cavalier et l’attaque commence à tourner autour de h7."
-      },
-      "options": {
-        "2": [
-          "Il libère c3 pour le pion, ce qui est son rôle principal ici",
-          "Il garde e4, donc les Noirs ne peuvent pas y poser un cavalier gratuitement",
-          "Il soutient une poussée immédiate e3-e4 pour ouvrir le centre"
-        ],
-        "6": [
-          "Le pion f4 affaiblit la diagonale g1-a7 devant le roi",
-          "Le fou c1 est mauvais et e4 reste un trou durable",
-          "Le fou d3 est coupé du jeu par les pions d4 et e3"
-        ]
-      },
-      "notes": {
-        "8": {
-          "0": "d4 prend d’abord le centre : le mur a besoin d’une brique centrale.",
-          "2": "e3 renforce d4 et ouvre le fou qui visera le roi noir.",
-          "4": "Fd3 vient avant le mur : le fou regarde déjà h7.",
-          "6": "f4 est le mur. Il contrôle e5, la case que ton cavalier veut posséder.",
-          "8": "c3 maintient d4 debout quand les Noirs l’attaquent avec …c5.",
-          "10": "Le cavalier royal se développe derrière le mur et ajoute une garde à e5.",
-          "12": "Roque avant d’attaquer : la tour pourra ensuite monter par la troisième rangée.",
-          "14": "L’autre cavalier choisit d2 car c3 appartient au pion. Depuis d2, il garde e4."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "1": "Les Noirs revendiquent d'abord le centre; ils engagent tôt le pion d, et e3 renforce discrètement ta propre brique centrale.",
-          "3": "Les Noirs se développent et se battent pour e4; ils ne défient pas encore d4, donc Bd3 vise le côté roi.",
-          "5": "Les Noirs soutiennent d5 et libèrent le fou f8; le fou c8 se retrouve enfermé, tandis que f4 prend le contrôle de e5.",
-          "7": "Les Noirs attaquent ta base d4 avant que tu aies fini le mur; ils créent une tension centrale, et c3 garde les briques soudées.",
-          "9": "Les Noirs augmentent la pression sur d4 et visent e5; ils dépensent un autre tempo, tandis que Nf3 défend et achève le développement.",
-          "11": "Les Noirs se développent défensivement et préparent le roque; ils choisissent la passivité plutôt que la contre-attaque immédiate, donc tu roques avec le mur intact.",
-          "13": "Les Noirs sécurisent le roi avant de contre-attaquer; ils donnent aussi à ton fou une cible claire, et Nbd2 couvre e4.",
-          "15": "Les Noirs renforcent c5 et surveillent f4 depuis c7; la dame s'engage tôt, tandis que Ne5 revendique ensuite la récompense du mur."
-        }
+        "1": "Cxe4 ! dxe4 Fxe4 gagne le pion et garde un centre propre. Cd2 n’était jamais passif — il gardait la porte d’entrée.",
+        "2": "Ce5 ! est l’idée du mur : les pions le gardent, aucun pion ne le chasse, et l’attaque tourne autour de h7."
       }
     },
     "stonewall-2": {
       "title": "Plans Stonewall : lever et briser",
       "intro": "Quand le mur est debout, la partie devient un exercice de timing. Monte la tour, plante le cavalier, choisis la bonne capture de pion et apprends quand la rupture e4 bat l’attaque lente.",
       "steps": [
-        "La première station d’attaque est Ce5. Il attaque f7, c6 et g6, mais sa vraie valeur est l’espace : les pièces noires doivent se tordre autour. Ne crains pas l’échange — la reprise transforme souvent le mur en ta faveur.",
-        "Pourquoi une capture en e5 peut-elle aider l’attaque blanche ?",
-        "La montée de tour est la signature du Stonewall. Comme le pion f a avancé, la tour peut monter en f3 puis glisser en h3. Soudain h7 est attaqué par la tour, le fou et bientôt la dame.",
-        "Les Noirs ont affaibli le roi avec …g6. Brise le centre au moment parfait.",
-        "Les Noirs viennent de défier d4 avec …c5. Donne au mur la brique qui manque.",
-        "Pourquoi c3 vaut-il souvent mieux que prendre en c5 ?",
-        "Si les Noirs ne mettent jamais un pion en d5, le mur n’a rien sur quoi s’appuyer. Change de vitesse : c3 soutient le centre, puis e4 et e5 prennent de l’espace. Le système est une structure, pas une religion.",
-        "Que faut-il faire avant de lancer un sacrifice Stonewall ?",
-        "Arrive-y toi-même : construis le mur, plante le cavalier et monte la tour depuis la position initiale.",
-        "La montée de tour a éloigné le cavalier noir. Termine le calcul d’attaque."
+        "f4 libère f3 : la tour monte Tf3–h3, tous les yeux sur h7.",
+        "Les Noirs ont rafistolé le roi. Ouvrez : e4 !",
+        "…c5 frappe la base. Bouchez le trou : c3 !",
+        "Tour montée, défenseur parti. Encaissez : Fxh7+ !",
+        "Tour en h8, roi en fuite : Cg6 maintient la pression."
       ],
       "why": {
-        "1": "Après fxe5, le pion n’est plus en arrière en f4 : c’est un coin planté dans le camp noir. Si le cavalier noir doit quitter f6, h7 perd son meilleur garde et l’attaque dame-fou devient réelle.",
-        "3": "e4 ! est le second plan caché. Quand les Noirs passent du temps à réparer leur roi, le centre est mal défendu. L’ouvrir active les pièces calmes derrière le mur avant leur réorganisation.",
-        "4": "c3 ! renforce d4 au lieu de relâcher la tension. Le Stonewall ne fonctionne que si sa brique centrale reste debout ; ensuite tu développes calmement et choisis la bonne reprise plus tard.",
-        "5": "Ton pion d4 est le cœur du mur. L’échanger sans besoin permet aux Noirs de reprendre en développant une pièce et ouvre la partie pendant que tes pièces d’attaque sont encore à la maison.",
-        "7": "L’attaque Stonewall marche quand les défenseurs disparaissent, surtout le cavalier f6, et quand tes pièces lourdes peuvent vraiment atteindre la colonne h. Sans ces faits, le sacrifice ne fait que donner du matériel.",
-        "9": "Fxh7+ ! ouvre le roi car la tour peut pivoter avec échec. Th3+ le force à revenir et Cg6 attaque la dame pendant que le filet se resserre."
-      },
-      "options": {
-        "1": [
-          "Le pion f reprend, chasse les défenseurs de f6 et garde un coin en e5",
-          "Reprendre avec le pion d offre aux Blancs la case d4 libre pour un cavalier",
-          "Il échange la meilleure pièce mineure noire et simplifie vers une finale"
-        ],
-        "5": [
-          "Prendre donne du développement gratuit aux Noirs et retire le contrôle central blanc",
-          "dxc5 est mauvais surtout parce que les Blancs ne peuvent pas garder ensuite le pion de plus",
-          "c3 prépare b2-b4 pour que les Blancs basculent le jeu à l’aile dame"
-        ],
-        "7": [
-          "Vérifier que h7 manque vraiment de défenseurs et que ta dame ou ta tour peut rejoindre",
-          "Sortir d’abord le fou c1 pour que toutes les pièces blanches soient développées",
-          "Compter le matériel : ne sacrifier que si l’on regagne la pièce en deux coups"
-        ]
-      },
-      "notes": {
-        "8": {
-          "0": "d4 prend d’abord le centre : le mur a besoin d’une brique centrale.",
-          "2": "e3 renforce d4 et ouvre le fou qui visera le roi noir.",
-          "4": "Fd3 vient avant le mur : le fou regarde déjà h7.",
-          "6": "f4 est le mur. Il contrôle e5, la case que ton cavalier veut posséder.",
-          "8": "c3 maintient d4 debout quand les Noirs l’attaquent avec …c5.",
-          "10": "Le cavalier royal se développe derrière le mur et ajoute une garde à e5.",
-          "12": "Roque avant d’attaquer : la tour pourra ensuite monter par la troisième rangée.",
-          "14": "L’autre cavalier choisit d2 car c3 appartient au pion. Depuis d2, il garde e4.",
-          "16": "Plante le cavalier en e5. C’est la première station d’attaque pour laquelle le mur existe.",
-          "18": "La tour monte en f3 parce que le pion f a libéré la case. h3 vient ensuite."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "1": "Les Noirs revendiquent d'abord le centre; ils engagent tôt le pion d, et e3 renforce discrètement ta propre brique centrale.",
-          "3": "Les Noirs se développent et se battent pour e4; ils ne défient pas encore d4, donc Bd3 vise le côté roi.",
-          "5": "Les Noirs soutiennent d5 et libèrent le fou f8; le fou c8 se retrouve enfermé, tandis que f4 prend le contrôle de e5.",
-          "7": "Les Noirs attaquent ta base d4 avant que tu aies fini le mur; ils créent une tension centrale, et c3 garde les briques soudées.",
-          "9": "Les Noirs augmentent la pression sur d4 et visent e5; ils dépensent un autre tempo, tandis que Nf3 défend et achève le développement.",
-          "11": "Les Noirs se développent défensivement et préparent le roque; ils choisissent la passivité plutôt que la contre-attaque immédiate, donc tu roques avec le mur intact.",
-          "13": "Les Noirs sécurisent le roi avant de contre-attaquer; ils donnent aussi à ton fou une cible claire, et Nbd2 couvre e4.",
-          "15": "Les Noirs renforcent c5 et surveillent f4 depuis c7; la dame s'engage tôt, tandis que Ne5 revendique ensuite la récompense du mur.",
-          "17": "Les Noirs défendent c6 et achèvent leur développement; le fou reste passif, et Rf3 commence l'ascension de la tour préparée par ton mur."
-        }
+        "1": "e4 ! est le second plan du mur. Les Noirs ont dépensé des coups en …g6 ; ouvrez le centre maintenant, avant qu’ils se réorganisent.",
+        "2": "c3 ! tient d4 au lieu d’échanger. Le mur ne fonctionne que tant que sa brique centrale tient ; développez ensuite calmement.",
+        "3": "Fxh7+ ! ouvre le roi car Th3+ suit avec échec. Cg6 attaque alors la dame pendant que le filet de mat se resserre."
       }
     },
     "stonewall-3": {
       "title": "Pièges et chasses royales Stonewall",
       "intro": "Les tactiques Stonewall punissent sans cesse la même erreur : les Noirs retirent le défenseur de f6 pendant que fou, cavalier, dame ou tour regardent h7. Apprends les finales.",
       "steps": [
-        "Les alarmes sonnent : le cavalier blanc est en g5, le fou voit h7, le pion f noir a bougé et le cavalier de f6 a disparu. Le roi semble roqué, mais son mur est plein de fissures.",
-        "Ouvre le roi. Lance le mécanisme du sacrifice grec.",
-        "Termine le calcul. Les Noirs essaient de gagner du temps avec le pion d.",
-        "Ta tour est déjà en h3 et les Noirs ont pris le pion e5. Punis la colonne h vide.",
-        "Les Noirs ont essayé de fermer la dame avec …g6 et …f6. Démolis ce mur.",
-        "Qu’ont en commun les tactiques gagnantes du Stonewall ?",
-        "Ne tombe pas amoureux du sacrifice. Si les Noirs gardent le cavalier en f6, contrôlent h7 ou bloquent le fou, améliore d’abord la pire pièce — souvent le fou c1 — et attends le déclencheur.",
-        "Arrive-y toi-même : atteins la position d’attaque de dame et cavalier qui rend Cxg6 possible.",
-        "La tour noire est liée à f7 et le fou a reculé. Déchire le centre."
+        "Le cavalier en g5 garde h7, le défenseur f6 parti : le roi est nu.",
+        "Ouvrez le roi : Fxh7+ !",
+        "Finissez-le : ignorez …d3, matez plus vite.",
+        "Tour en h3, colonne h libre : Fxh7+ !",
+        "Les Noirs ont enfermé la dame. Déchirez : Cxg6 !",
+        "Défenseur central surchargé. Ouvrez : f5 !",
+        "Centre déchiré : e6 tombe, le roi suffoque toujours."
       ],
       "why": {
-        "1": "Fxh7+ ! retire le dernier pion devant le roi. Les Noirs ne peuvent pas le prendre car le cavalier g5 garde h7 ; le roi doit donc reculer dans le coin, exactement là où la finale le veut.",
-        "2": "Dh5 ! ignore la diversion car le mate est plus rapide. Fg6+ ramène le roi et Dh7 termine : la dame est protégée par le cavalier en g5.",
-        "3": "Le fou n’a pas besoin de vivre. Fxh7+ et Fg6+ nettoient la route de la dame pendant que la tour attend en h3. Quand le fou bloque en g5, Dh7 reste mate car toute la colonne h est à toi.",
-        "4": "Cxg6 ! déchire les cases noires autour du roi. Les Noirs préfèrent Tf7 à la capture du cavalier, mais Tf3 ajoute maintenant l’artillerie lourde. L’attaque continue car toutes les pièces visaient déjà cette zone.",
-        "5": "Le motif est coordination plus absence de défense. Si le cavalier garde encore h7 depuis f6, ou si …f5 peut bloquer le fou, ralentis. Si ces défenseurs disparaissent, calcule le sacrifice.",
-        "8": "f5 ! attaque le défenseur d’e6 pendant que dame et cavalier étouffent le roi. Quand le centre s’ouvre, les pièces désorganisées ne peuvent couvrir les deux ailes."
-      },
-      "options": {
-        "5": [
-          "Le défenseur de f6 disparaît et plusieurs pièces blanches visent déjà le roi",
-          "Les Noirs ont déjà joué ...g6, donc les cases noires sont automatiquement perdues",
-          "Les Blancs échangent d’abord le mauvais fou c1, puis l’attaque se déroule presque seule"
-        ]
-      },
-      "notes": {
-        "7": {
-          "0": "d4 prend d’abord le centre : le mur a besoin d’une brique centrale.",
-          "2": "e3 renforce d4 et ouvre le fou qui visera le roi noir.",
-          "4": "Fd3 vient avant le mur : le fou regarde déjà h7.",
-          "6": "f4 est le mur. Il contrôle e5, la case que ton cavalier veut posséder.",
-          "8": "c3 maintient d4 debout quand les Noirs l’attaquent avec …c5.",
-          "10": "Le cavalier royal se développe derrière le mur et ajoute une garde à e5.",
-          "12": "Roque avant d’attaquer : la tour pourra ensuite monter par la troisième rangée.",
-          "14": "L’autre cavalier choisit d2 car c3 appartient au pion. Depuis d2, il garde e4.",
-          "16": "Plante le cavalier en e5. C’est la première station d’attaque pour laquelle le mur existe.",
-          "18": "La dame rejoint l’attaque avant la tour. Les Noirs doivent déjà craindre pour h7.",
-          "20": "Entre en h6 : la dame immobilise g6 et attend le déclencheur tactique."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "1": "Les Noirs revendiquent d'abord le centre; ils engagent tôt le pion d, et e3 renforce discrètement ta propre brique centrale.",
-          "3": "Les Noirs se développent et se battent pour e4; ils ne défient pas encore d4, donc Bd3 vise le côté roi.",
-          "5": "Les Noirs soutiennent d5 et libèrent le fou f8; le fou c8 se retrouve enfermé, tandis que f4 prend le contrôle de e5.",
-          "7": "Les Noirs attaquent ta base d4 avant que tu aies fini le mur; ils créent une tension centrale, et c3 garde les briques soudées.",
-          "9": "Les Noirs augmentent la pression sur d4 et visent e5; ils dépensent un autre tempo, tandis que Nf3 défend et achève le développement.",
-          "11": "Les Noirs se développent défensivement et préparent le roque; ils choisissent la passivité plutôt que la contre-attaque immédiate, donc tu roques avec le mur intact.",
-          "13": "Les Noirs sécurisent le roi avant de contre-attaquer; ils donnent aussi à ton fou une cible claire, et Nbd2 couvre e4.",
-          "15": "Les Noirs renforcent c5 et surveillent f4 depuis c7; la dame s'engage tôt, tandis que Ne5 revendique ensuite la récompense du mur.",
-          "17": "Les Noirs reculent le cavalier pour défendre g7 et défier e5; ils abandonnent f6, donc Qh5 exploite le défenseur manquant.",
-          "19": "Les Noirs repoussent la dame et protègent h7; ils affaiblissent les cases noires, donc Qh6 fixe cette faiblesse.",
-          "21": "Les Noirs attaquent ton cavalier et ouvrent une case de fuite; ils exposent e6 et g6, exactement ce que ta prochaine tactique punit."
-        }
+        "1": "Fxh7+ ! retire le dernier pion-bouclier. Cxh7 est impossible — Cg5 garde h7 — alors le roi recule en h8.",
+        "2": "Dh5 ! ignore la distraction — le mat est plus rapide. Fg6+ ramène le roi, Dh7 termine, gardée par Cg5.",
+        "3": "Fxh7+ Th8 Fg6+ Tg8 dégage la route de la dame pendant que Th3 attend. Même …Fg5 bouchant, Dh7 mate sur votre colonne.",
+        "4": "Cxg6 ! déchire les cases noires. Les Noirs cachent la tour en f7 plutôt que prendre, mais Tf3 s’y ajoute ensuite.",
+        "5": "f5 ! frappe le défenseur e6 pendant que dame et cavalier étouffent le roi. Centre ouvert, des pièces désordonnées ne couvrent pas les deux ailes."
       }
     },
     "stonewall-setup": {
       "title": "Construis le Stonewall dès le premier coup",
       "intro": "Le mur ne t’appartient que lorsque tes mains savent le construire. Joue-le dès le premier coup : d’abord guidé, puis de mémoire, puis contre les ordres de coups qui changent le rythme.",
       "steps": [
-        "Voici la cible : pions en c3, d4, e3 et f4, cavaliers en d2 et f3, fou en d3, roi en sécurité. Huit coups blancs. Maintenant construis-la toi-même.",
-        "Joue tout le mur — suis les flèches et lis pourquoi chaque coup compte.",
-        "Maintenant de mémoire. Même mur, sans flèches.",
-        "Pourquoi f4 vient-il avant Cf3 dans cette structure ?",
-        "Les Noirs choisissent …g6 sans …d5. Suis les flèches : le Stonewall devient une prise d’espace centrale.",
-        "L’ordre avec …g6 de mémoire.",
-        "Les Noirs développent …Fe7 avant …c5. De mémoire — même mur, autre rythme.",
-        "Les Noirs utilisent le plus actif …Fd6. De mémoire — garde les mêmes priorités.",
-        "Les Noirs fianchettent avec …b6 après …c5. De mémoire — le mur ne change pas.",
-        "Tu l’as construit de cinq façons. Contre …d5, le mur est f4-e3-d4-c3 ; contre …g6 sans …d5, passe à e4. Ensuite tu apprendras à quoi sert le mur."
+        "Le mur : pions c3–d4–e3–f4, cavaliers d2/f3, fou d3 visant h7.",
+        "Construisez tout le mur dès le premier coup, guidé.",
+        "Le même mur, de mémoire.",
+        "Pas de …d5 ? Guidé : remplacez le plan f4 par la prise e4.",
+        "L’ordre …g6, de mémoire.",
+        "Rythme …c5 retardé, de mémoire.",
+        "Ordre …Fd6 actif, de mémoire.",
+        "Ordre …b6, de mémoire.",
+        "Cinq routes, un mur : f4 contre …d5, e4 sans lui."
       ],
-      "why": {
-        "3": "Un pion qui avance de deux cases passe par f3. Quand le cavalier s’y trouve, f2-f4 est impossible : le mur doit donc être construit avant de développer le cavalier."
-      },
-      "options": {
-        "3": [
-          "Un cavalier en f3 serait sur le chemin du pion vers f4",
-          "f4 mate immédiatement le roi noir",
-          "Le cavalier doit toujours se développer avant tout coup de pion"
-        ]
-      },
       "notes": {
         "1": {
-          "0": "d4 prend d’abord le centre : le mur a besoin d’une brique centrale.",
-          "2": "e3 renforce d4 et ouvre le fou qui visera le roi noir.",
+          "0": "d4 prend le centre — le mur a d’abord besoin d’une brique centrale.",
+          "2": "e3 renforce d4 et ouvre le fou visant le roi noir.",
           "4": "Fd3 vient avant le mur : le fou regarde déjà h7.",
-          "6": "f4 est le mur. Il contrôle e5, la case que ton cavalier veut posséder.",
-          "8": "c3 maintient d4 debout quand les Noirs l’attaquent avec …c5.",
-          "10": "Le cavalier royal se développe derrière le mur et ajoute une garde à e5.",
-          "12": "Roque avant d’attaquer : la tour pourra ensuite monter par la troisième rangée.",
-          "14": "L’autre cavalier choisit d2 car c3 appartient au pion. Depuis d2, il garde e4."
+          "6": "f4 est le mur : il contrôle e5, la case dont rêve votre cavalier.",
+          "8": "c3 garde d4 debout quand les Noirs l’attaquent avec …c5.",
+          "10": "Cf3 se développe derrière le mur et ajoute un garde à e5.",
+          "12": "Roquez avant d’attaquer : la tour montera plus tard au 3e rang.",
+          "14": "Cbd2, car c3 appartient au pion ; depuis d2 il garde e4."
         },
         "2": {
-          "0": "d4 prend d’abord le centre : le mur a besoin d’une brique centrale.",
-          "2": "e3 renforce d4 et ouvre le fou qui visera le roi noir.",
+          "0": "d4 prend le centre — le mur a d’abord besoin d’une brique centrale.",
+          "2": "e3 renforce d4 et ouvre le fou visant le roi noir.",
           "4": "Fd3 vient avant le mur : le fou regarde déjà h7.",
-          "6": "f4 est le mur. Il contrôle e5, la case que ton cavalier veut posséder.",
-          "8": "c3 maintient d4 debout quand les Noirs l’attaquent avec …c5.",
-          "10": "Le cavalier royal se développe derrière le mur et ajoute une garde à e5.",
-          "12": "Roque avant d’attaquer : la tour pourra ensuite monter par la troisième rangée.",
-          "14": "L’autre cavalier choisit d2 car c3 appartient au pion. Depuis d2, il garde e4."
+          "6": "f4 est le mur : il contrôle e5, la case dont rêve votre cavalier.",
+          "8": "c3 garde d4 debout quand les Noirs l’attaquent avec …c5.",
+          "10": "Cf3 se développe derrière le mur et ajoute un garde à e5.",
+          "12": "Roquez avant d’attaquer : la tour montera plus tard au 3e rang.",
+          "14": "Cbd2, car c3 appartient au pion ; depuis d2 il garde e4."
+        },
+        "3": {
+          "0": "d4 prend le centre — le mur a d’abord besoin d’une brique centrale.",
+          "2": "e3 renforce d4 et ouvre le fou visant le roi noir.",
+          "4": "Fd3 vient avant le mur : le fou regarde déjà h7.",
+          "6": "Pas de f4 ici : sans …d5, c3 soutient d4 et prépare e4.",
+          "8": "Cd2 arrive quand même, couvrant e4 et c4.",
+          "10": "Oubliez f4 sans …d5 : e4 est la bonne conquête d’espace."
         },
         "4": {
-          "0": "d4 prend d’abord le centre : le mur a besoin d’une brique centrale.",
-          "2": "e3 renforce d4 et ouvre le fou qui visera le roi noir.",
+          "0": "d4 prend le centre — le mur a d’abord besoin d’une brique centrale.",
+          "2": "e3 renforce d4 et ouvre le fou visant le roi noir.",
           "4": "Fd3 vient avant le mur : le fou regarde déjà h7.",
-          "6": "Pas f4 ici: sans …d5, le mur n'a pas de cible, donc c3 soutient d4 et prépare la prise d'espace e4.",
-          "8": "Le cavalier vient quand même en d2, couvrant e4 et c4.",
-          "10": "Sans pion noir en d5, oublie f4 : e4 est la bonne prise d’espace."
+          "6": "Pas de f4 ici : sans …d5, c3 soutient d4 et prépare e4.",
+          "8": "Cd2 arrive quand même, couvrant e4 et c4.",
+          "10": "Oubliez f4 sans …d5 : e4 est la bonne conquête d’espace."
         },
         "5": {
-          "0": "d4 prend d’abord le centre : le mur a besoin d’une brique centrale.",
-          "2": "e3 renforce d4 et ouvre le fou qui visera le roi noir.",
+          "0": "d4 prend le centre — le mur a d’abord besoin d’une brique centrale.",
+          "2": "e3 renforce d4 et ouvre le fou visant le roi noir.",
           "4": "Fd3 vient avant le mur : le fou regarde déjà h7.",
-          "6": "Pas f4 ici: sans …d5, le mur n'a pas de cible, donc c3 soutient d4 et prépare la prise d'espace e4.",
-          "8": "Le cavalier vient quand même en d2, couvrant e4 et c4.",
-          "10": "Sans pion noir en d5, oublie f4 : e4 est la bonne prise d’espace."
+          "6": "f4 est le mur : il contrôle e5, la case dont rêve votre cavalier.",
+          "8": "Pas de c3 automatique : d4 est sûr, Cf3 se développe d’abord.",
+          "10": "Roquez maintenant ; gardez c3 pour quand …c5 attaquera vraiment d4.",
+          "12": "c3 garde d4 debout quand les Noirs l’attaquent avec …c5.",
+          "14": "Cbd2, car c3 appartient au pion ; depuis d2 il garde e4."
         },
         "6": {
-          "0": "d4 prend d’abord le centre : le mur a besoin d’une brique centrale.",
-          "2": "e3 renforce d4 et ouvre le fou qui visera le roi noir.",
+          "0": "d4 prend le centre — le mur a d’abord besoin d’une brique centrale.",
+          "2": "e3 renforce d4 et ouvre le fou visant le roi noir.",
           "4": "Fd3 vient avant le mur : le fou regarde déjà h7.",
-          "6": "f4 est le mur. Il contrôle e5, la case que ton cavalier veut posséder.",
-          "8": "Pas de c3 automatique: d4 n'est pas encore attaqué, donc Nf3 se développe d'abord; c3 apparaît exactement quand …c5 arrive.",
-          "10": "Tant que d4 n'est pas contesté, roque maintenant; c3 est réservé au moment où …c5 attaque réellement ta base.",
-          "12": "c3 maintient d4 debout quand les Noirs l’attaquent avec …c5.",
-          "14": "L’autre cavalier choisit d2 car c3 appartient au pion. Depuis d2, il garde e4."
+          "6": "f4 est le mur : il contrôle e5, la case dont rêve votre cavalier.",
+          "8": "Pas de c3 automatique : d4 est sûr, Cf3 se développe d’abord.",
+          "10": "Roquez maintenant ; gardez c3 pour quand …c5 attaquera vraiment d4.",
+          "12": "c3 garde d4 debout quand les Noirs l’attaquent avec …c5.",
+          "14": "Cbd2, car c3 appartient au pion ; depuis d2 il garde e4."
         },
         "7": {
-          "0": "d4 prend d’abord le centre : le mur a besoin d’une brique centrale.",
-          "2": "e3 renforce d4 et ouvre le fou qui visera le roi noir.",
+          "0": "d4 prend le centre — le mur a d’abord besoin d’une brique centrale.",
+          "2": "e3 renforce d4 et ouvre le fou visant le roi noir.",
           "4": "Fd3 vient avant le mur : le fou regarde déjà h7.",
-          "6": "f4 est le mur. Il contrôle e5, la case que ton cavalier veut posséder.",
-          "8": "Pas de c3 automatique: d4 n'est pas encore attaqué, donc Nf3 se développe d'abord; c3 apparaît exactement quand …c5 arrive.",
-          "10": "Tant que d4 n'est pas contesté, roque maintenant; c3 est réservé au moment où …c5 attaque réellement ta base.",
-          "12": "c3 maintient d4 debout quand les Noirs l’attaquent avec …c5.",
-          "14": "L’autre cavalier choisit d2 car c3 appartient au pion. Depuis d2, il garde e4."
-        },
-        "8": {
-          "0": "d4 prend d’abord le centre : le mur a besoin d’une brique centrale.",
-          "2": "e3 renforce d4 et ouvre le fou qui visera le roi noir.",
-          "4": "Fd3 vient avant le mur : le fou regarde déjà h7.",
-          "6": "f4 est le mur. Il contrôle e5, la case que ton cavalier veut posséder.",
-          "8": "c3 maintient d4 debout quand les Noirs l’attaquent avec …c5.",
-          "10": "Le cavalier royal se développe derrière le mur et ajoute une garde à e5.",
-          "12": "Roque avant d’attaquer : la tour pourra ensuite monter par la troisième rangée.",
-          "14": "L’autre cavalier choisit d2 car c3 appartient au pion. Depuis d2, il garde e4."
+          "6": "f4 est le mur : il contrôle e5, la case dont rêve votre cavalier.",
+          "8": "c3 garde d4 debout quand les Noirs l’attaquent avec …c5.",
+          "10": "Cf3 se développe derrière le mur et ajoute un garde à e5.",
+          "12": "Roquez avant d’attaquer : la tour montera plus tard au 3e rang.",
+          "14": "Cbd2, car c3 appartient au pion ; depuis d2 il garde e4."
         }
       },
       "theirNotes": {
         "1": {
-          "1": "Les Noirs revendiquent d'abord le centre; ils engagent tôt le pion d, et e3 renforce discrètement ta propre brique centrale.",
-          "3": "Les Noirs se développent et se battent pour e4; ils ne défient pas encore d4, donc Bd3 vise le côté roi.",
-          "5": "Les Noirs soutiennent d5 et libèrent le fou f8; le fou c8 se retrouve enfermé, tandis que f4 prend le contrôle de e5.",
-          "7": "Les Noirs attaquent ta base d4 avant que tu aies fini le mur; ils créent une tension centrale, et c3 garde les briques soudées.",
-          "9": "Les Noirs augmentent la pression sur d4 et visent e5; ils dépensent un autre tempo, tandis que Nf3 défend et achève le développement.",
-          "11": "Les Noirs se développent défensivement et préparent le roque; ils choisissent la passivité plutôt que la contre-attaque immédiate, donc tu roques avec le mur intact.",
-          "13": "Les Noirs sécurisent le roi avant de contre-attaquer; ils donnent aussi à ton fou une cible claire, et Nbd2 couvre e4.",
-          "15": "Les Noirs renforcent c5 et surveillent f4 depuis c7; la dame s'engage tôt, tandis que Ne5 revendique ensuite la récompense du mur."
+          "1": "Les Noirs prennent tôt le centre ; e3 renforce en silence votre brique.",
+          "3": "Les Noirs luttent pour e4 mais ne défient pas encore d4.",
+          "5": "Les Noirs libèrent le fou f8 ; celui de c8 s’enferme. Jouez f4.",
+          "7": "Les Noirs attaquent d4 avant la fin du mur ; c3 garde les briques liées.",
+          "9": "Les Noirs visent e5 et pressent encore d4 ; Cf3 défend et se développe.",
+          "11": "Les Noirs se développent passivement ; roquez, le mur intact.",
+          "13": "Les Noirs roquent avant de contre-attaquer ; Cbd2 couvre e4.",
+          "15": "Les Noirs surveillent f4 depuis c7, dame engagée tôt ; Ce5 ensuite."
         },
         "2": {
-          "1": "Les Noirs revendiquent d'abord le centre; ils engagent tôt le pion d, et e3 renforce discrètement ta propre brique centrale.",
-          "3": "Les Noirs se développent et se battent pour e4; ils ne défient pas encore d4, donc Bd3 vise le côté roi.",
-          "5": "Les Noirs soutiennent d5 et libèrent le fou f8; le fou c8 se retrouve enfermé, tandis que f4 prend le contrôle de e5.",
-          "7": "Les Noirs attaquent ta base d4 avant que tu aies fini le mur; ils créent une tension centrale, et c3 garde les briques soudées.",
-          "9": "Les Noirs augmentent la pression sur d4 et visent e5; ils dépensent un autre tempo, tandis que Nf3 défend et achève le développement.",
-          "11": "Les Noirs se développent défensivement et préparent le roque; ils choisissent la passivité plutôt que la contre-attaque immédiate, donc tu roques avec le mur intact.",
-          "13": "Les Noirs sécurisent le roi avant de contre-attaquer; ils donnent aussi à ton fou une cible claire, et Nbd2 couvre e4.",
-          "15": "Les Noirs renforcent c5 et surveillent f4 depuis c7; la dame s'engage tôt, tandis que Ne5 revendique ensuite la récompense du mur."
+          "1": "Les Noirs prennent tôt le centre ; e3 renforce en silence votre brique.",
+          "3": "Les Noirs luttent pour e4 mais ne défient pas encore d4.",
+          "5": "Les Noirs libèrent le fou f8 ; celui de c8 s’enferme. Jouez f4.",
+          "7": "Les Noirs attaquent d4 avant la fin du mur ; c3 garde les briques liées.",
+          "9": "Les Noirs visent e5 et pressent encore d4 ; Cf3 défend et se développe.",
+          "11": "Les Noirs se développent passivement ; roquez, le mur intact.",
+          "13": "Les Noirs roquent avant de contre-attaquer ; Cbd2 couvre e4.",
+          "15": "Les Noirs surveillent f4 depuis c7, dame engagée tôt ; Ce5 ensuite."
+        },
+        "3": {
+          "1": "Les Noirs retardent …d5 et cèdent le centre ; e3 construit le vôtre.",
+          "3": "Les Noirs fianchettent au lieu de …d5 ; Fd3 se développe toujours avec intention.",
+          "5": "Les Noirs pressent sur la grande diagonale mais retardent l’affrontement ; c3 suit.",
+          "7": "Les Noirs roquent sans s’engager ; Cd2 protège toutes les options centrales.",
+          "9": "Les Noirs soutiennent …e5 en restant serrés ; e4 prend l’espace libre.",
+          "11": "Les Noirs finissent de se développer, toujours passifs ; votre centre commande déjà."
         },
         "4": {
-          "1": "Les Noirs se développent de façon flexible et retardent...d5; ils concèdent l'espace central, donc e3 prépare ta propre construction centrale.",
-          "3": "Les Noirs choisissent un fianchetto au lieu de...d5; ils concèdent l'espace central, donc Bd3 se développe quand même avec des intentions offensives.",
-          "5": "Les Noirs font pression sur le centre depuis la grande diagonale; ils retardent la confrontation directe, et c3 prépare une expansion flexible.",
-          "7": "Les Noirs roquent avant de fixer le centre; ils révèlent peu, donc Nd2 garde toutes les options centrales protégées.",
-          "9": "Les Noirs soutiennent...e5 sans bloquer le fou; ils restent à l'étroit, et e4 prend l'espace central libre.",
-          "11": "Les Noirs achèvent leur développement et soutiennent...e5; ils restent passifs, tandis que ton large centre dicte déjà le jeu."
+          "1": "Les Noirs retardent …d5 et cèdent le centre ; e3 construit le vôtre.",
+          "3": "Les Noirs fianchettent au lieu de …d5 ; Fd3 se développe toujours avec intention.",
+          "5": "Les Noirs pressent sur la grande diagonale mais retardent l’affrontement ; c3 suit.",
+          "7": "Les Noirs roquent sans s’engager ; Cd2 protège toutes les options centrales.",
+          "9": "Les Noirs soutiennent …e5 en restant serrés ; e4 prend l’espace libre.",
+          "11": "Les Noirs finissent de se développer, toujours passifs ; votre centre commande déjà."
         },
         "5": {
-          "1": "Les Noirs se développent de façon flexible et retardent...d5; ils concèdent l'espace central, donc e3 prépare ta propre construction centrale.",
-          "3": "Les Noirs choisissent un fianchetto au lieu de...d5; ils concèdent l'espace central, donc Bd3 se développe quand même avec des intentions offensives.",
-          "5": "Les Noirs font pression sur le centre depuis la grande diagonale; ils retardent la confrontation directe, et c3 prépare une expansion flexible.",
-          "7": "Les Noirs roquent avant de fixer le centre; ils révèlent peu, donc Nd2 garde toutes les options centrales protégées.",
-          "9": "Les Noirs soutiennent...e5 sans bloquer le fou; ils restent à l'étroit, et e4 prend l'espace central libre.",
-          "11": "Les Noirs achèvent leur développement et soutiennent...e5; ils restent passifs, tandis que ton large centre dicte déjà le jeu."
+          "1": "Les Noirs prennent tôt le centre ; e3 renforce en silence votre brique.",
+          "3": "Les Noirs luttent pour e4 mais ne défient pas encore d4.",
+          "5": "Les Noirs libèrent le fou f8 ; celui de c8 s’enferme. Jouez f4.",
+          "7": "Les Noirs gardent …c5 en réserve, offrant un tempo ; Cf3 continue normalement.",
+          "9": "Les Noirs roquent avant la tension ; roi sûr mais fixé. Roquez aussi.",
+          "11": "Les Noirs attaquent d4 tard ; la tension retardée coûte du temps. Répondez c3.",
+          "13": "Les Noirs renforcent l’attaque, côté roi passif ; Cbd2 termine la structure.",
+          "15": "Les Noirs surveillent f4 depuis c7, dame engagée tôt ; Ce5 ensuite."
         },
         "6": {
-          "1": "Les Noirs revendiquent d'abord le centre; ils engagent tôt le pion d, et e3 renforce discrètement ta propre brique centrale.",
-          "3": "Les Noirs se développent et se battent pour e4; ils ne défient pas encore d4, donc Bd3 vise le côté roi.",
-          "5": "Les Noirs soutiennent d5 et libèrent le fou f8; le fou c8 se retrouve enfermé, tandis que f4 prend le contrôle de e5.",
-          "7": "Les Noirs se développent d'abord et gardent...c5 en réserve; ils te donnent un tempo, donc Nf3 poursuit le mur habituel.",
-          "9": "Les Noirs roquent avant d'ouvrir la tension centrale; le roi est sûr mais fixé comme cible, et ton roque garde la construction fluide.",
-          "11": "Les Noirs attaquent enfin d4 après avoir roqué; la tension retardée coûte du temps, et c3 garde ton centre intact.",
-          "13": "Les Noirs renforcent l'attaque centrale; ils laissent le côté roi passif, tandis que Nbd2 protège e4 et finit la configuration.",
-          "15": "Les Noirs renforcent c5 et surveillent f4 depuis c7; la dame s'engage tôt, tandis que Ne5 revendique ensuite la récompense du mur."
+          "1": "Les Noirs prennent tôt le centre ; e3 renforce en silence votre brique.",
+          "3": "Les Noirs luttent pour e4 mais ne défient pas encore d4.",
+          "5": "Les Noirs libèrent le fou f8 ; celui de c8 s’enferme. Jouez f4.",
+          "7": "Les Noirs choisissent le fou actif en d6 ; continuez de développer avec Cf3.",
+          "9": "Les Noirs roquent avant la tension ; roi sûr mais fixé. Roquez aussi.",
+          "11": "Les Noirs attaquent d4 tard ; la tension retardée coûte du temps. Répondez c3.",
+          "13": "Les Noirs renforcent l’attaque, côté roi passif ; Cbd2 termine la structure.",
+          "15": "Les Noirs surveillent f4 depuis c7, dame engagée tôt ; Ce5 ensuite."
         },
         "7": {
-          "1": "Les Noirs revendiquent d'abord le centre; ils engagent tôt le pion d, et e3 renforce discrètement ta propre brique centrale.",
-          "3": "Les Noirs se développent et se battent pour e4; ils ne défient pas encore d4, donc Bd3 vise le côté roi.",
-          "5": "Les Noirs soutiennent d5 et libèrent le fou f8; le fou c8 se retrouve enfermé, tandis que f4 prend le contrôle de e5.",
-          "7": "Les Noirs choisissent le fou actif et visent ton mur; ils exposent le fou à la tension centrale, donc Nf3 poursuit simplement le développement.",
-          "9": "Les Noirs roquent avant d'ouvrir la tension centrale; le roi est sûr mais fixé comme cible, et ton roque garde la construction fluide.",
-          "11": "Les Noirs attaquent enfin d4 après avoir roqué; la tension retardée coûte du temps, et c3 garde ton centre intact.",
-          "13": "Les Noirs renforcent l'attaque centrale; ils laissent le côté roi passif, tandis que Nbd2 protège e4 et finit la configuration.",
-          "15": "Les Noirs renforcent c5 et surveillent f4 depuis c7; la dame s'engage tôt, tandis que Ne5 revendique ensuite la récompense du mur."
-        },
-        "8": {
-          "1": "Les Noirs revendiquent d'abord le centre; ils engagent tôt le pion d, et e3 renforce discrètement ta propre brique centrale.",
-          "3": "Les Noirs se développent et se battent pour e4; ils ne défient pas encore d4, donc Bd3 vise le côté roi.",
-          "5": "Les Noirs soutiennent d5 et libèrent le fou f8; le fou c8 se retrouve enfermé, tandis que f4 prend le contrôle de e5.",
-          "7": "Les Noirs attaquent ta base d4 avant que tu aies fini le mur; ils créent une tension centrale, et c3 garde les briques soudées.",
-          "9": "Les Noirs préparent...Bb7 pour faire pression sur e4 et la grande diagonale; ils ralentissent l'attaque sur d4, donc Nf3 se développe calmement.",
-          "11": "Les Noirs pointent le fou vers e4 et le centre; ils sont lents, et ton roque garde ta construction intacte.",
-          "13": "Les Noirs achèvent le fou défensif tandis que le centre reste tendu; ils sont passifs, et Nbd2 achève la coordination de tes pièces.",
-          "15": "Les Noirs sécurisent enfin le roi; la contre-attaque est arrivée tard, tandis que ton mur achevé est prêt pour Ne5."
+          "1": "Les Noirs prennent tôt le centre ; e3 renforce en silence votre brique.",
+          "3": "Les Noirs luttent pour e4 mais ne défient pas encore d4.",
+          "5": "Les Noirs libèrent le fou f8 ; celui de c8 s’enferme. Jouez f4.",
+          "7": "Les Noirs attaquent d4 avant la fin du mur ; c3 garde les briques liées.",
+          "9": "Les Noirs préparent …Fb7 contre e4, lentement ; Cf3 se développe calmement.",
+          "11": "Les Noirs visent e4 et le centre, lentement ; roquez intact.",
+          "13": "Les Noirs terminent le fou défensif, centre encore tendu ; Cbd2 coordonne.",
+          "15": "Les Noirs roquent tard ; votre mur fini est prêt pour Ce5."
         }
       }
     }

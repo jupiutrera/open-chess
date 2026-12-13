@@ -4,26 +4,15 @@
       "title": "Affronta la Slava dalla prima mossa",
       "intro": "La Slava è solida perché d5 è difeso da c6 e l'alfiere campochiaro esce. La tua risposta è la Slava lenta: e3, cambio su d5, e fai della colonna c e della rottura e4 le tue armi. Giocala prima a mano.",
       "steps": [
-        "Questa è la posizione che miri: le donne sono uscite, i pedoni b neri sono raddoppiati e il tuo alfiere in b5 inchioda il cavallo. Il Bianco ha un vantaggio pulito e pratico.",
-        "Gioca la linea principale della Slava lenta. Segui le frecce e leggi perché si gioca ogni mossa.",
+        "Questa è la posizione che miri, le donne sono uscite.",
+        "Gioca la linea principale della Slava lenta.",
         "Ora a memoria. Stessa linea, senza frecce.",
-        "Perché il Bianco sceglie e3 qui invece di Nc3?",
-        "Il Nero prende in c4. Segui le frecce: riprendi, arrocca, poi colpisci i difensori di d4.",
+        "Il Nero prende in c4.",
         "La risposta alla Slava aperta, a memoria.",
-        "Il Nero costruisce il triangolo semislavo. A memoria: Bd3, Bxc4 e la rottura e4.",
+        "Il Nero costruisce il triangolo semislavo.",
         "Il Nero fianchetta con …g6. A memoria: Be2, O-O, cxd5, Qb3.",
-        "Quattro schieramenti neri, un solo metodo bianco: e3, cambio su d5, sviluppa l'alfiere in c4 o b5, e usa la colonna c e la rottura e4. La Slava è solida — ma è anche passiva se non le fai mai una domanda."
+        "Quattro schieramenti neri, un solo metodo bianco, e3, cambio su d5."
       ],
-      "why": {
-        "3": "Nc3 invita …dxc4 e una Slava aperta tagliente. e3 dice: riprenderò in c4 con l'alfiere, svilupperò normalmente e giocherò e4 al momento giusto. Il prezzo è una partenza più lenta — la ricompensa è una posizione che capisci."
-      },
-      "options": {
-        "3": [
-          "Mantiene il centro solido, evita la teoria della Slava aperta e apre la strada dell'alfiere verso c4",
-          "Vince subito il pedone d5, perché cxd5 cxd5 Db3 colpisce b7 e d5 allo stesso tempo",
-          "Prepara l’arrocco lungo, perché il re è più sicuro in c1 quando il centro resta chiuso"
-        ]
-      },
       "notes": {
         "1": {
           "0": "d4 prende il centro; ogni decisione slava riguarda d5.",
@@ -47,6 +36,18 @@
           "14": "Nc3 sviluppa e guarda d5 ed e4.",
           "16": "Bb5+ sfrutta il pedone e6: lo scacco guadagna tempo e inchioda il cavallo c6."
         },
+        "3": {
+          "0": "d4 prende il centro; ogni decisione slava riguarda d5.",
+          "2": "c4 contesta subito d5.",
+          "4": "Nf3 sviluppa e sostiene le case e5 e d4.",
+          "6": "e3 è la Slava lenta: solida, poca teoria, e apre la strada dell'alfiere verso c4.",
+          "8": "Bxc4 riprende con l'alfiere, mirando a f7.",
+          "10": "O-O: re al sicuro prima che il centro si apra.",
+          "12": "Qe2 sostiene e4 e collega le torri.",
+          "14": "Rd1 mette la torre sulla colonna d e sostiene d4.",
+          "16": "Bb3 tiene l'alfiere sulla diagonale a2–g8 ed evita …c4.",
+          "18": "Nc3 completa lo sviluppo e prepara e4."
+        },
         "4": {
           "0": "d4 prende il centro; ogni decisione slava riguarda d5.",
           "2": "c4 contesta subito d5.",
@@ -64,25 +65,13 @@
           "2": "c4 contesta subito d5.",
           "4": "Nf3 sviluppa e sostiene le case e5 e d4.",
           "6": "e3 è la Slava lenta: solida, poca teoria, e apre la strada dell'alfiere verso c4.",
-          "8": "Bxc4 riprende con l'alfiere, mirando a f7.",
-          "10": "O-O: re al sicuro prima che il centro si apra.",
-          "12": "Qe2 sostiene e4 e collega le torri.",
-          "14": "Rd1 mette la torre sulla colonna d e sostiene d4.",
-          "16": "Bb3 tiene l'alfiere sulla diagonale a2–g8 ed evita …c4.",
-          "18": "Nc3 completa lo sviluppo e prepara e4."
-        },
-        "6": {
-          "0": "d4 prende il centro; ogni decisione slava riguarda d5.",
-          "2": "c4 contesta subito d5.",
-          "4": "Nf3 sviluppa e sostiene le case e5 e d4.",
-          "6": "e3 è la Slava lenta: solida, poca teoria, e apre la strada dell'alfiere verso c4.",
           "8": "Nc3 sviluppa e sostiene e4.",
           "10": "Bd3 mira a h7 e prepara la rottura e4.",
           "12": "Bxc4 riprende; l'alfiere è attivo sulla diagonale a2–g8.",
           "14": "Bd3 arretra sulla diagonale — la rottura e4 sta arrivando.",
           "16": "e4! colpisce al centro prima che il Nero finisca …c5."
         },
-        "7": {
+        "6": {
           "0": "d4 prende il centro; ogni decisione slava riguarda d5.",
           "2": "c4 contesta subito d5.",
           "4": "Nf3 sviluppa e sostiene le case e5 e d4.",
@@ -117,6 +106,17 @@
           "15": "…e6 apre l'alfiere e prepara …Nc6.",
           "17": "…Nc6 blocca lo scacco e sviluppa."
         },
+        "3": {
+          "1": "Il Nero difende d5 con c6 — la guardia del corpo slava.",
+          "3": "…c6 sostiene d5 senza chiudere l'alfiere campochiaro.",
+          "5": "…Nf6 sviluppa e colpisce e4.",
+          "7": "…dxc4 prende il pedone e libera la posizione.",
+          "9": "…e6 apre l'alfiere e prepara …c5.",
+          "11": "…c5 colpisce d4 e prende spazio.",
+          "13": "…a6 prepara …b5.",
+          "15": "…b5 guadagna spazio sul lato di donna e caccia l'alfiere.",
+          "17": "…Bb7 sviluppa e guarda la lunga diagonale."
+        },
         "4": {
           "1": "Il Nero difende d5 con c6 — la guardia del corpo slava.",
           "3": "…c6 sostiene d5 senza chiudere l'alfiere campochiaro.",
@@ -132,24 +132,13 @@
           "1": "Il Nero difende d5 con c6 — la guardia del corpo slava.",
           "3": "…c6 sostiene d5 senza chiudere l'alfiere campochiaro.",
           "5": "…Nf6 sviluppa e colpisce e4.",
-          "7": "…dxc4 prende il pedone e libera la posizione.",
-          "9": "…e6 apre l'alfiere e prepara …c5.",
-          "11": "…c5 colpisce d4 e prende spazio.",
-          "13": "…a6 prepara …b5.",
-          "15": "…b5 guadagna spazio sul lato di donna e caccia l'alfiere.",
-          "17": "…Bb7 sviluppa e guarda la lunga diagonale."
-        },
-        "6": {
-          "1": "Il Nero difende d5 con c6 — la guardia del corpo slava.",
-          "3": "…c6 sostiene d5 senza chiudere l'alfiere campochiaro.",
-          "5": "…Nf6 sviluppa e colpisce e4.",
           "7": "…e6 costruisce il triangolo semislavo.",
           "9": "…Nbd7 sostiene e5 e c5 e prepara …dxc4.",
           "11": "…dxc4 prende il pedone.",
           "13": "…b5 guadagna spazio e tiene c4.",
           "15": "…Bb7 sviluppa e pressa e4."
         },
-        "7": {
+        "6": {
           "1": "Il Nero difende d5 con c6 — la guardia del corpo slava.",
           "3": "…c6 sostiene d5 senza chiudere l'alfiere campochiaro.",
           "5": "…Nf6 sviluppa e colpisce e4.",
@@ -165,138 +154,26 @@
       "title": "Slava: la colonna c e la rottura e4",
       "intro": "La struttura slava ha due punti deboli: il pedone d5 è un bersaglio permanente, e il pedone b7 resta scoperto appena l'alfiere campochiaro se ne va. Impara i piani che trasformano quei punti in vantaggio.",
       "steps": [
-        "Dopo il cambio delle donne, i pedoni b6 neri sono raddoppiati e il pedone d5 è fissato. La tua torre va sulla colonna c, il tuo cavallo in c3 o e5, e la rottura e4 arriva quando i pezzi neri sono legati a d5.",
-        "Perché Qxb6 è la mossa giusta, e non Qxd5?",
-        "Nella Slava aperta la colonna c è già semiaperta e il tuo alfiere è sulla diagonale a2–g8. Il piano è Rd1, Nc3 ed e4 — la rottura che finalmente sfida il pedone d5 nero.",
-        "Il Nero ha appena giocato …Nbd7. Trova la rottura centrale che punisce il pedone d5 scoperto.",
-        "Perché e4 funziona anche se il pedone nero in b5 può spingere in b4?",
-        "Ricostruisci il piano della Slava aperta dalla prima mossa, finendo sullo schieramento Rd1–Nc3–e4.",
-        "Il Nero spinge …b4 per cacciare il tuo cavallo. Trova la mossa che trasforma l'attacco di ala in rottura centrale."
+        "Dopo il cambio delle donne.",
+        "Trova la rottura centrale che punisce il pedone d5 scoperto.",
+        "Trova la mossa che trasforma l'attacco di ala in rottura.",
+        "e5! colpisce il cavallo f6 e apre la diagonale a2–g8 per il tuo alfiere."
       ],
       "why": {
-        "1": "Qxd5?? perde la donna per …Bxc2+ o …Nc6. Qxb6 è un vero cambio: il Nero deve riprendere col pedone a, e quei pedoni b raddoppiati diventano bersagli per il resto della partita. Non stai cercando di vincere materiale qui — stai migliorando la struttura.",
-        "3": "e4! colpisce d5 e apre la posizione mentre il re nero è ancora al centro. Se il Nero prende, Bxd5 riconquista il pedone con un alfiere dominante; se il Nero spinge …b4, e5 guadagna ancora più spazio.",
-        "4": "Un attacco di ala è pericoloso solo quando il centro è chiuso. Qui e4 apre il centro immediatamente, e il re nero è ancora in e8. Questa è la regola generale contro la Slava: rispondi a una spinta di ala con una rottura centrale, non col panico.",
-        "6": "e5! colpisce il cavallo f6 e apre la diagonale a2–g8 per il tuo alfiere. Se il Nero prende in e5, Bxe5 vince un pezzo; se il cavallo arretra, d5 cade e il tuo centro rotola avanti."
-      },
-      "options": {
-        "1": [
-          "Rimuove la donna attiva del Nero e lascia pedoni b raddoppiati",
-          "Vince un secondo pedone, perché b7 cade subito dopo il cambio",
-          "Evita Dxd5, che cambia solo le donne e lascia pareggiare il Nero"
-        ],
-        "4": [
-          "Perché il centro si apre prima e il re nero non ha ancora arroccato",
-          "Perché …b4 perde semplicemente un pedone per forza dopo Ca4 e poi Dxb4",
-          "Perché nella Slava il Bianco può ignorare completamente il lato di donna"
-        ]
-      },
-      "notes": {
-        "5": {
-          "0": "d4 prende il centro; ogni decisione slava riguarda d5.",
-          "2": "c4 contesta subito d5.",
-          "4": "Nf3 sviluppa e sostiene le case e5 e d4.",
-          "6": "e3 è la Slava lenta: solida, poca teoria, e apre la strada dell'alfiere verso c4.",
-          "8": "Bxc4 riprende con l'alfiere, mirando a f7.",
-          "10": "O-O: re al sicuro prima che il centro si apra.",
-          "12": "Qe2 sostiene e4 e collega le torri.",
-          "14": "Rd1 mette la torre sulla colonna d e sostiene d4.",
-          "16": "Bb3 tiene l'alfiere sulla diagonale a2–g8 ed evita …c4.",
-          "18": "Nc3 completa lo sviluppo e prepara e4."
-        }
-      },
-      "theirNotes": {
-        "5": {
-          "1": "Il Nero difende d5 con c6 — la guardia del corpo slava.",
-          "3": "…c6 sostiene d5 senza chiudere l'alfiere campochiaro.",
-          "5": "…Nf6 sviluppa e colpisce e4.",
-          "7": "…dxc4 prende il pedone e libera la posizione.",
-          "9": "…e6 apre l'alfiere e prepara …c5.",
-          "11": "…c5 colpisce d4 e prende spazio.",
-          "13": "…a6 prepara …b5.",
-          "15": "…b5 guadagna spazio sul lato di donna e caccia l'alfiere.",
-          "17": "…Bb7 sviluppa e guarda la lunga diagonale."
-        }
+        "1": "e4! colpisce d5 e apre la posizione mentre il re nero è ancora al centro.",
+        "2": "e5! colpisce il cavallo f6 e apre la diagonale a2–g8 per il tuo alfiere."
       }
     },
     "beat-slav-2": {
       "title": "Trappole della Slava: l'alfiere in b3 e la rottura e5",
       "intro": "Il trucco preferito del giocatore di Slava è …b5–…c4, intrappolando l'alfiere in b3. Impara a vederlo arrivare, arretra con Bc2, e poi trasforma lo stesso spazio di ala in un bersaglio con e5.",
       "steps": [
-        "Il …b5 del Nero non è solo spazio: prepara …c4. Appena quel pedone arriva, il tuo alfiere in b3 ha una sola casa sicura. Vedi la trappola prima che si chiuda.",
-        "Gioca la via sicura: …b5, …c4 e il calmo Bc2. A memoria.",
-        "Qual è il segnale di avvertimento che …c4 sta arrivando?",
-        "L'ultima mossa del Nero …Nc6 ha bloccato lo scacco ma ha lasciato una casa scoperta. Puniscila.",
-        "Perché il Nero non può semplicemente giocare …f6 per cacciare il cavallo?",
-        "Ora gioca tu la linea della trappola, finendo con Ne5. A memoria.",
-        "Due trappole slave, due risposte: contro …b5–…c4, arretra con Bc2 e conserva l'alfiere; contro un …Nc6 passivo, pianta il cavallo in e5. Non difendere mai la Slava con paura — sempre con una casa concreta."
+        "Il …b5 del Nero non è solo spazio: prepara …c4.",
+        "L'ultima mossa del Nero …Nc6 ha bloccato lo scacco ma.",
+        "Due trappole slave, due risposte, contro …b5–…c4, arretra con Bc2 e conserva l'alfiere."
       ],
       "why": {
-        "2": "Il pedone …b5 è l'innesco. Una volta sostenuto da …c5, il pedone c può avanzare senza essere preso, e l'alfiere in b3 diventa il bersaglio. Bc2 esce dal cammino del pedone e tiene l'alfiere attivo sulla diagonale b1–h7.",
-        "3": "Ne5! il cavallo è sostenuto da d4 e non può essere cacciato da …f6 senza indebolire il re. Il pedone e6 nero è inchiodato dall'alfiere in b5, quindi il cavallo in e5 è una spina permanente.",
-        "4": "Il pedone e6 è inchiodato contro il re da Bb5. …f6 non rimuoverebbe il cavallo e lascerebbe e6 in presa. Questo è il valore pratico dello scacco: crea una casa che il tuo cavallo può occupare per il resto della partita."
-      },
-      "options": {
-        "2": [
-          "Il pedone b nero è avanzato e il pedone c5 è pronto a spingere",
-          "Il Nero ha cambiato le donne, quindi le mosse di pedone non costano più tempo",
-          "Il Bianco ha arroccato corto, quindi il lato di donna resta indifeso"
-        ],
-        "4": [
-          "Perché …f6 indebolisce e6 e il cavallo in e5 non può essere preso",
-          "Perché …f6 è illegale finché l’alfiere sta in b5 dando scacco",
-          "Perché il pedone f serve a proteggere g6 dalla donna"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "d4 prende il centro; ogni decisione slava riguarda d5.",
-          "2": "c4 contesta subito d5.",
-          "4": "Nf3 sviluppa e sostiene le case e5 e d4.",
-          "6": "e3 è la Slava lenta: solida, poca teoria, e apre la strada dell'alfiere verso c4.",
-          "8": "Bxc4 riprende con l'alfiere, mirando a f7.",
-          "10": "O-O: re al sicuro prima che il centro si apra.",
-          "12": "Qe2 sostiene e4 e collega le torri.",
-          "14": "Rd1 mette la torre sulla colonna d e sostiene d4.",
-          "16": "Ab3 tiene l’alfiere sulla diagonale a2–g8, ma ora …c4 può colpirlo.",
-          "18": "Bc2! arretra prima che …c4 intrappoli l'alfiere in b3."
-        },
-        "5": {
-          "0": "d4 prende il centro; ogni decisione slava riguarda d5.",
-          "2": "c4 contesta subito d5.",
-          "4": "Nf3 sviluppa e sostiene le case e5 e d4.",
-          "6": "e3 è la Slava lenta: solida, poca teoria, e apre la strada dell'alfiere verso c4.",
-          "8": "Cambia su d5 mentre l'alfiere nero è in f5; la ripresa apre la colonna c.",
-          "10": "Qb3 colpisce b7 e d5 e costringe il Nero a rispondere.",
-          "12": "Qxb6! rimuove la donna attiva del Nero e lascia pedoni b raddoppiati.",
-          "14": "Nc3 sviluppa e guarda d5 ed e4.",
-          "16": "Bb5+ sfrutta il pedone e6: lo scacco guadagna tempo e inchioda il cavallo c6.",
-          "18": "Ne5! il cavallo atterra sulla casa che il pedone e6 non può coprire."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Il Nero difende d5 con c6 — la guardia del corpo slava.",
-          "3": "…c6 sostiene d5 senza chiudere l'alfiere campochiaro.",
-          "5": "…Nf6 sviluppa e colpisce e4.",
-          "7": "…dxc4 prende il pedone e libera la posizione.",
-          "9": "…e6 apre l'alfiere e prepara …c5.",
-          "11": "…c5 colpisce d4 e prende spazio.",
-          "13": "…a6 prepara …b5.",
-          "15": "…b5 guadagna spazio sul lato di donna e caccia l'alfiere.",
-          "17": "…c4 caccia l'alfiere e cerca di fissare il lato di donna."
-        },
-        "5": {
-          "1": "Il Nero difende d5 con c6 — la guardia del corpo slava.",
-          "3": "…c6 sostiene d5 senza chiudere l'alfiere campochiaro.",
-          "5": "…Nf6 sviluppa e colpisce e4.",
-          "7": "…Bf5 porta l'alfiere fuori prima di …e6.",
-          "9": "…cxd5 riprende e mantiene un pedone in d5.",
-          "11": "…Qb6 sfida la donna e guarda b2.",
-          "13": "…axb6 riprende lontano dal centro, lasciando pedoni b raddoppiati.",
-          "15": "…e6 apre l'alfiere e prepara …Nc6.",
-          "17": "…Nc6 ha bloccato lo scacco ma ha lasciato e5 scoperta."
-        }
+        "1": "Ne5! il cavallo è sostenuto da d4 e non può essere cacciato da …f6 senza indebolire il re."
       }
     }
   },

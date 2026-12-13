@@ -1,264 +1,176 @@
 {
- "lessons": {
-  "beat-stonewall-setup": {
-   "title": "Spezza la Stonewall fin dalla prima mossa",
-   "intro": "Il Bianco costruisce un muro in e3 e f4 per lanciare un attacco sull'ala di re. La tua risposta: colpisci d4 con ...c5, contesta l'alfiere attaccante con ...Ad6 e usa il buco in e4 che i pedoni bianchi lasciano dietro",
-   "steps": [
-    "La disposizione anti-Stonewall: pedoni in d5 e c5, l'alfiere in d6 che contesta il miglior alfiere attaccante del Bianco e ...b6 prepara ...Ab7. Il muro del Bianco controlla e5 ma lascia e4 debole — quella casa è la tua base a lungo termine",
-    "Gioca la variante principale anti-Stonewall. Segui le idee: prima ...c5, poi ...Ad6, poi ...b6",
-    "La variante principale a memoria",
-    "Perché ...Ad6 viene prima dell'arrocco?",
-    "Il Bianco gioca subito f4. Colpisci con ...c5, poi libera l'alfiere in c8 con ...Af5",
-    "La variante con f4 anticipato a memoria",
-    "Il Bianco ritarda Cf3. A memoria: la stessa ricetta ...c5, ...Ad6, ...b6",
-    "Il Bianco sviluppa il cavallo prima di c3. A memoria: ...b6 e ...Ab7 lottano per la diagonale lunga",
-    "Il copione è sempre lo stesso: ...c5 colpisce d4, ...Ad6 o ...Af5 si occupano dell'alfiere attaccante e il buco in e4 resta. Il muro del Bianco è solido ma lento — i tuoi pezzi prendono l'iniziativa"
-   ],
-   "why": {
-    "3": "Tutto l'attacco del Bianco è costruito attorno ad Ad3 che punta su h7. ...Ad6 offre il cambio; se il Bianco prende, la tua donna riprende e l'attacco perde il pezzo principale. Arroccare può aspettare una mossa"
-   },
-   "options": {
-    "3": [
-     "Contesta il miglior alfiere attaccante del Bianco e controlla e5",
-     "Prepara subito ...e5, rompendo il centro prima che il Bianco arrocca",
-     "Conquista il pedone f4, che è attaccato due volte e difeso una sola volta"
-    ]
-   },
-   "notes": {
-    "1": {
-     "1": "Prendi il centro. La Stonewall è anche un sistema per il Nero: lo stesso muro funziona con i colori invertiti.",
-     "3": "Sviluppa e sorveglia e4. Il muro del Bianco in e3/f4 lascerà e4 debole — è il tuo futuro avamposto",
-     "5": "Sostieni d5 e libera l'alfiere in f8. L'alfiere in c8 è il pezzo difficile, quindi pianifica subito la sua via",
-     "7": "Colpisci subito d4. Il Bianco vuole mano libera per l'attacco sull'ala di re; metti subito in discussione il centro",
-     "9": "Metti d4 sotto pressione e prepara ...cxd4. Ogni cambio che lascia al Bianco un pedone isolato ti aiuta",
-     "11": "Contesta l'alfiere attaccante del Bianco. Se il Bianco cambia, la tua donna riprende e l'attacco perde la sua punta",
-     "13": "Il re al sicuro prima che il centro si apra. Il pedone in f4 del Bianco rende pericolosa la colonna e",
-     "15": "Inizia il percorso dell'alfiere. ...Ab7 o ...Aa6 lotterà per la diagonale lunga controllata dall'alfiere bianco in d3"
+  "lessons": {
+    "beat-stonewall-setup": {
+      "title": "Spezza la Stonewall fin dalla prima mossa",
+      "intro": "Il Bianco costruisce un muro in e3 e f4 per lanciare un attacco sull'ala di re. La tua risposta: colpisci d4 con ...c5, contesta l'alfiere attaccante con ...Ad6 e usa il buco in e4 che i pedoni bianchi lasciano dietro",
+      "steps": [
+        "La disposizione anti-Stonewall, pedoni in d5 e c5.",
+        "Gioca la variante principale anti-Stonewall.",
+        "La variante principale a memoria",
+        "Il Bianco gioca subito f4.",
+        "La variante con f4 anticipato a memoria",
+        "Il Bianco ritarda Cf3.",
+        "Il Bianco sviluppa il cavallo prima di c3.",
+        "Il copione è sempre lo stesso, ...c5 colpisce d4."
+      ],
+      "notes": {
+        "1": {
+          "1": "Prendi il centro. La Stonewall è anche un sistema per il Nero: lo stesso muro funziona con i colori invertiti.",
+          "3": "Sviluppa e sorveglia e4. Il muro del Bianco in e3/f4 lascerà e4 debole — è il tuo futuro avamposto",
+          "5": "Sostieni d5 e libera l'alfiere in f8. L'alfiere in c8 è il pezzo difficile, quindi pianifica subito la sua via",
+          "7": "Colpisci subito d4. Il Bianco vuole mano libera per l'attacco sull'ala di re; metti subito in discussione il centro",
+          "9": "Metti d4 sotto pressione e prepara ...cxd4. Ogni cambio che lascia al Bianco un pedone isolato ti aiuta",
+          "11": "Contesta l'alfiere attaccante del Bianco. Se il Bianco cambia, la tua donna riprende e l'attacco perde la sua punta",
+          "13": "Il re al sicuro prima che il centro si apra. Il pedone in f4 del Bianco rende pericolosa la colonna e",
+          "15": "Inizia il percorso dell'alfiere. ...Ab7 o ...Aa6 lotterà per la diagonale lunga controllata dall'alfiere bianco in d3"
+        },
+        "2": {
+          "1": "Prendi il centro. La Stonewall è anche un sistema per il Nero: lo stesso muro funziona con i colori invertiti.",
+          "3": "Sviluppa e sorveglia e4. Il muro del Bianco in e3/f4 lascerà e4 debole — è il tuo futuro avamposto",
+          "5": "Sostieni d5 e libera l'alfiere in f8. L'alfiere in c8 è il pezzo difficile, quindi pianifica subito la sua via",
+          "7": "Colpisci subito d4. Il Bianco vuole mano libera per l'attacco sull'ala di re; metti subito in discussione il centro",
+          "9": "Metti d4 sotto pressione e prepara ...cxd4. Ogni cambio che lascia al Bianco un pedone isolato ti aiuta",
+          "11": "Contesta l'alfiere attaccante del Bianco. Se il Bianco cambia, la tua donna riprende e l'attacco perde la sua punta",
+          "13": "Il re al sicuro prima che il centro si apra. Il pedone in f4 del Bianco rende pericolosa la colonna e",
+          "15": "Inizia il percorso dell'alfiere. ...Ab7 o ...Aa6 lotterà per la diagonale lunga controllata dall'alfiere bianco in d3"
+        },
+        "3": {
+          "1": "Prendi il centro",
+          "3": "Sviluppa e sorveglia e4",
+          "5": "Colpisci prima che il Bianco completi il muro. Se aspetti, ...e5 diventa impossibile e resti stretto",
+          "7": "Sviluppa con pressione. Il Bianco deve decidere se prendere in c5 o mantenere il centro",
+          "9": "Cambia in d4. Il pedone in c del Bianco riprende e il pedone in d4 diventa un obiettivo a lungo termine",
+          "11": "Libera l'alfiere cattivo prima che ...e6 lo chiuda. Questo è il motivo principale per cui ritardi ...e6",
+          "13": "Cambia gli alfieri di casa chiara. L'alfiere attaccante del Bianco scompare e la tua donna riprende",
+          "15": "Ora ...e6 è sicura: l'alfiere è già fuori dalla catena di pedoni"
+        },
+        "4": {
+          "1": "Prendi il centro",
+          "3": "Sviluppa e sorveglia e4",
+          "5": "Colpisci prima che il Bianco completi il muro. Se aspetti, ...e5 diventa impossibile e resti stretto",
+          "7": "Sviluppa con pressione. Il Bianco deve decidere se prendere in c5 o mantenere il centro",
+          "9": "Cambia in d4. Il pedone in c del Bianco riprende e il pedone in d4 diventa un obiettivo a lungo termine",
+          "11": "Libera l'alfiere cattivo prima che ...e6 lo chiuda. Questo è il motivo principale per cui ritardi ...e6",
+          "13": "Cambia gli alfieri di casa chiara. L'alfiere attaccante del Bianco scompare e la tua donna riprende",
+          "15": "Ora ...e6 è sicura: l'alfiere è già fuori dalla catena di pedoni"
+        },
+        "5": {
+          "1": "Prendi il centro",
+          "3": "Sviluppa e sorveglia e4",
+          "5": "Sostieni d5 e libera l'alfiere in f8",
+          "7": "Colpisci d4 prima che il Bianco finisca il muro",
+          "9": "Metti d4 sotto pressione e prepara ...cxd4",
+          "11": "Contesta l'alfiere attaccante",
+          "13": "Il re al sicuro",
+          "15": "Inizia il percorso dell'alfiere"
+        },
+        "6": {
+          "1": "Prendi il centro",
+          "3": "Sviluppa e sorveglia e4",
+          "5": "Sostieni d5 e libera l'alfiere in f8",
+          "7": "Colpisci d4 prima che il muro sia finito",
+          "9": "Sviluppa e sostieni e5. Il pedone in f4 del Bianco è già comparso, quindi il tuo ...c5 è tempestivo",
+          "11": "Sviluppa in fianchetto l’alfiere di donna. ...Ab7 lotta per la diagonale lunga controllata dall’alfiere bianco in d3.",
+          "13": "Il Bianco consolida d4. Il tuo alfiere in e7 sostiene ...cxd4 e mantiene il re al sicuro",
+          "15": "Il re al sicuro. La disposizione è completa e il buco in e4 resta"
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Il Bianco sceglie Stonewall: e3 sostiene d4 e prepara Ad3",
+          "2": "L'alfiere punta su h7 — tutto l'attacco del Bianco mira qui",
+          "4": "Il muro è completo: e3 e f4 controllano e5 e preparano Ce5",
+          "6": "Il Bianco consolida d4 e prepara Cbd2",
+          "8": "Il Bianco sviluppa i pezzi e sostiene e5",
+          "10": "Il Bianco arrocca",
+          "12": "Il cavallo si dirige verso e5 — l'avamposto che ...Ad6 e ...c5 devono contestare",
+          "14": "Il Bianco è pronto per Ce5 e per attivare la torre"
+        },
+        "2": {
+          "0": "Il Bianco sceglie Stonewall: e3 sostiene d4 e prepara Ad3",
+          "2": "L'alfiere punta su h7 — tutto l'attacco del Bianco mira qui",
+          "4": "Il muro è completo: e3 e f4 controllano e5 e preparano Ce5",
+          "6": "Il Bianco consolida d4 e prepara Cbd2",
+          "8": "Il Bianco sviluppa i pezzi e sostiene e5",
+          "10": "Il Bianco arrocca",
+          "12": "Il cavallo si dirige verso e5 — l'avamposto che ...Ad6 e ...c5 devono contestare",
+          "14": "Il Bianco è pronto per Ce5 e per attivare la torre"
+        },
+        "3": {
+          "0": "Il Bianco sceglie Stonewall",
+          "2": "Il Bianco costruisce frettolosamente il muro — il tuo ...c5 deve arrivare subito",
+          "4": "Il muro è completo",
+          "6": "Il Bianco consolida d4",
+          "8": "Il Bianco sviluppa i pezzi",
+          "10": "Il Bianco riprende con il pedone in c, lasciando d4 isolato",
+          "12": "Il Bianco sviluppa l'alfiere attaccante",
+          "14": "Il Bianco riprende con la donna; l'attacco ha perso il suo alfiere"
+        },
+        "4": {
+          "0": "Il Bianco sceglie Stonewall",
+          "2": "Il Bianco costruisce frettolosamente il muro — il tuo ...c5 deve arrivare subito",
+          "4": "Il muro è completo",
+          "6": "Il Bianco consolida d4",
+          "8": "Il Bianco sviluppa i pezzi",
+          "10": "Il Bianco riprende con il pedone in c, lasciando d4 isolato",
+          "12": "Il Bianco sviluppa l'alfiere attaccante",
+          "14": "Il Bianco riprende con la donna; l'attacco ha perso il suo alfiere"
+        },
+        "5": {
+          "0": "Il Bianco sceglie Stonewall",
+          "2": "Il Bianco sviluppa l'alfiere per primo",
+          "4": "Il Bianco ritarda Cf3 e mantiene il cavallo in d2",
+          "6": "Il Bianco consolida d4",
+          "8": "Il Bianco completa il muro",
+          "10": "Il Bianco sviluppa i pezzi",
+          "12": "Il Bianco arrocca",
+          "14": "Il Bianco è pronto per Ce5"
+        },
+        "6": {
+          "0": "Il Bianco prende il centro",
+          "2": "Il Bianco sviluppa i pezzi prima di e3",
+          "4": "Il Bianco costruisce Stonewall",
+          "6": "Il Bianco sviluppa l'alfiere attaccante",
+          "8": "Il Bianco completa il muro e sviluppa il cavallo",
+          "10": "Il Bianco consolida d4",
+          "12": "Il Bianco arrocca",
+          "14": "Il Bianco è pronto per Ce5"
+        }
+      }
     },
-    "2": {
-     "1": "Prendi il centro. La Stonewall è anche un sistema per il Nero: lo stesso muro funziona con i colori invertiti.",
-     "3": "Sviluppa e sorveglia e4. Il muro del Bianco in e3/f4 lascerà e4 debole — è il tuo futuro avamposto",
-     "5": "Sostieni d5 e libera l'alfiere in f8. L'alfiere in c8 è il pezzo difficile, quindi pianifica subito la sua via",
-     "7": "Colpisci subito d4. Il Bianco vuole mano libera per l'attacco sull'ala di re; metti subito in discussione il centro",
-     "9": "Metti d4 sotto pressione e prepara ...cxd4. Ogni cambio che lascia al Bianco un pedone isolato ti aiuta",
-     "11": "Contesta l'alfiere attaccante del Bianco. Se il Bianco cambia, la tua donna riprende e l'attacco perde la sua punta",
-     "13": "Il re al sicuro prima che il centro si apra. Il pedone in f4 del Bianco rende pericolosa la colonna e",
-     "15": "Inizia il percorso dell'alfiere. ...Ab7 o ...Aa6 lotterà per la diagonale lunga controllata dall'alfiere bianco in d3"
+    "beat-stonewall-1": {
+      "title": "Il buco in e4 e la colonna c",
+      "intro": "Il muro del Bianco controlla e5 ma non può coprire e4. I tuoi piani: piazzare un cavallo lì, cambiare in d4 per fissare il pedone del Bianco e aprire la colonna c alle torri",
+      "steps": [
+        "Conta le case. I pedoni del Bianco in c3, d4, e3 e f4 controllano e5.",
+        "Piazza il cavallo e avvia il gioco sull'ala di donna",
+        "La tua lista di controllo per il mediogioco, cavallo in e4."
+      ],
+      "why": {
+        "1": "Ce4! occupa il buco. Il Bianco non può contrastarlo con un pedone e segue ...a5 per fissare l'ala di donna. Qui il cavallo in e4 vale più di un pedone"
+      }
     },
-    "4": {
-     "1": "Prendi il centro",
-     "3": "Sviluppa e sorveglia e4",
-     "5": "Colpisci prima che il Bianco completi il muro. Se aspetti, ...e5 diventa impossibile e resti stretto",
-     "7": "Sviluppa con pressione. Il Bianco deve decidere se prendere in c5 o mantenere il centro",
-     "9": "Cambia in d4. Il pedone in c del Bianco riprende e il pedone in d4 diventa un obiettivo a lungo termine",
-     "11": "Libera l'alfiere cattivo prima che ...e6 lo chiuda. Questo è il motivo principale per cui ritardi ...e6",
-     "13": "Cambia gli alfieri di casa chiara. L'alfiere attaccante del Bianco scompare e la tua donna riprende",
-     "15": "Ora ...e6 è sicura: l'alfiere è già fuori dalla catena di pedoni"
-    },
-    "5": {
-     "1": "Prendi il centro",
-     "3": "Sviluppa e sorveglia e4",
-     "5": "Colpisci prima che il Bianco completi il muro. Se aspetti, ...e5 diventa impossibile e resti stretto",
-     "7": "Sviluppa con pressione. Il Bianco deve decidere se prendere in c5 o mantenere il centro",
-     "9": "Cambia in d4. Il pedone in c del Bianco riprende e il pedone in d4 diventa un obiettivo a lungo termine",
-     "11": "Libera l'alfiere cattivo prima che ...e6 lo chiuda. Questo è il motivo principale per cui ritardi ...e6",
-     "13": "Cambia gli alfieri di casa chiara. L'alfiere attaccante del Bianco scompare e la tua donna riprende",
-     "15": "Ora ...e6 è sicura: l'alfiere è già fuori dalla catena di pedoni"
-    },
-    "6": {
-     "1": "Prendi il centro",
-     "3": "Sviluppa e sorveglia e4",
-     "5": "Sostieni d5 e libera l'alfiere in f8",
-     "7": "Colpisci d4 prima che il Bianco finisca il muro",
-     "9": "Metti d4 sotto pressione e prepara ...cxd4",
-     "11": "Contesta l'alfiere attaccante",
-     "13": "Il re al sicuro",
-     "15": "Inizia il percorso dell'alfiere"
-    },
-    "7": {
-     "1": "Prendi il centro",
-     "3": "Sviluppa e sorveglia e4",
-     "5": "Sostieni d5 e libera l'alfiere in f8",
-     "7": "Colpisci d4 prima che il muro sia finito",
-     "9": "Sviluppa e sostieni e5. Il pedone in f4 del Bianco è già comparso, quindi il tuo ...c5 è tempestivo",
-     "11": "Sviluppa in fianchetto l’alfiere di donna. ...Ab7 lotta per la diagonale lunga controllata dall’alfiere bianco in d3.",
-     "13": "Il Bianco consolida d4. Il tuo alfiere in e7 sostiene ...cxd4 e mantiene il re al sicuro",
-     "15": "Il re al sicuro. La disposizione è completa e il buco in e4 resta"
+    "beat-stonewall-2": {
+      "title": "Trappole della Stonewall: il dono greco e la tempesta di pedoni con g4",
+      "intro": "Chi gioca la Stonewall ama il dono greco e la tempesta di pedoni con g4. Sono due trappole che puoi prevedere, evitare e trasformare in controgioco sul buco in e4.",
+      "steps": [
+        "Il Bianco sacrifica in h7.",
+        "Il Bianco spinge g4 per far saltare il tuo re.",
+        "Prendilo e contrasta la spinta al centro",
+        "Il Bianco ha i cavalli raddoppiati e nessun pedone può raggiungere e4.",
+        "Piazza il cavallo, poi sistema l'ala di donna",
+        "Ce4! non può essere cacciato da un pedone."
+      ],
+      "why": {
+        "2": "Cxg4! conquista il pedone. Dopo De2, ...f6 mantiene il centro e prepara ...e5. L'attacco del Bianco ha perso slancio e i tuoi pezzi sono liberi",
+        "4": "Ce4! non può essere cacciato da un pedone. Dopo Dc2, ...a5 conquista spazio e prepara ...b5. Il muro del Bianco è diventato una gabbia per i suoi stessi pezzi"
+      }
     }
-   },
-   "theirNotes": {
-    "1": {
-     "0": "Il Bianco sceglie Stonewall: e3 sostiene d4 e prepara Ad3",
-     "2": "L'alfiere punta su h7 — tutto l'attacco del Bianco mira qui",
-     "4": "Il muro è completo: e3 e f4 controllano e5 e preparano Ce5",
-     "6": "Il Bianco consolida d4 e prepara Cbd2",
-     "8": "Il Bianco sviluppa i pezzi e sostiene e5",
-     "10": "Il Bianco arrocca",
-     "12": "Il cavallo si dirige verso e5 — l'avamposto che ...Ad6 e ...c5 devono contestare",
-     "14": "Il Bianco è pronto per Ce5 e per attivare la torre"
-    },
-    "2": {
-     "0": "Il Bianco sceglie Stonewall: e3 sostiene d4 e prepara Ad3",
-     "2": "L'alfiere punta su h7 — tutto l'attacco del Bianco mira qui",
-     "4": "Il muro è completo: e3 e f4 controllano e5 e preparano Ce5",
-     "6": "Il Bianco consolida d4 e prepara Cbd2",
-     "8": "Il Bianco sviluppa i pezzi e sostiene e5",
-     "10": "Il Bianco arrocca",
-     "12": "Il cavallo si dirige verso e5 — l'avamposto che ...Ad6 e ...c5 devono contestare",
-     "14": "Il Bianco è pronto per Ce5 e per attivare la torre"
-    },
-    "4": {
-     "0": "Il Bianco sceglie Stonewall",
-     "2": "Il Bianco costruisce frettolosamente il muro — il tuo ...c5 deve arrivare subito",
-     "4": "Il muro è completo",
-     "6": "Il Bianco consolida d4",
-     "8": "Il Bianco sviluppa i pezzi",
-     "10": "Il Bianco riprende con il pedone in c, lasciando d4 isolato",
-     "12": "Il Bianco sviluppa l'alfiere attaccante",
-     "14": "Il Bianco riprende con la donna; l'attacco ha perso il suo alfiere"
-    },
-    "5": {
-     "0": "Il Bianco sceglie Stonewall",
-     "2": "Il Bianco costruisce frettolosamente il muro — il tuo ...c5 deve arrivare subito",
-     "4": "Il muro è completo",
-     "6": "Il Bianco consolida d4",
-     "8": "Il Bianco sviluppa i pezzi",
-     "10": "Il Bianco riprende con il pedone in c, lasciando d4 isolato",
-     "12": "Il Bianco sviluppa l'alfiere attaccante",
-     "14": "Il Bianco riprende con la donna; l'attacco ha perso il suo alfiere"
-    },
-    "6": {
-     "0": "Il Bianco sceglie Stonewall",
-     "2": "Il Bianco sviluppa l'alfiere per primo",
-     "4": "Il Bianco ritarda Cf3 e mantiene il cavallo in d2",
-     "6": "Il Bianco consolida d4",
-     "8": "Il Bianco completa il muro",
-     "10": "Il Bianco sviluppa i pezzi",
-     "12": "Il Bianco arrocca",
-     "14": "Il Bianco è pronto per Ce5"
-    },
-    "7": {
-     "0": "Il Bianco prende il centro",
-     "2": "Il Bianco sviluppa i pezzi prima di e3",
-     "4": "Il Bianco costruisce Stonewall",
-     "6": "Il Bianco sviluppa l'alfiere attaccante",
-     "8": "Il Bianco completa il muro e sviluppa il cavallo",
-     "10": "Il Bianco consolida d4",
-     "12": "Il Bianco arrocca",
-     "14": "Il Bianco è pronto per Ce5"
-    }
-   }
   },
-  "beat-stonewall-1": {
-   "title": "Il buco in e4 e la colonna c",
-   "intro": "Il muro del Bianco controlla e5 ma non può coprire e4. I tuoi piani: piazzare un cavallo lì, cambiare in d4 per fissare il pedone del Bianco e aprire la colonna c alle torri",
-   "steps": [
-    "Conta le case. I pedoni del Bianco in c3, d4, e3 e f4 controllano e5 — ma nessuno controlla e4. Un cavallo nero in e4 non può essere cacciato da un pedone e attacca d2, f2 e c5",
-    "Perché e4 è una casa così forte per il Nero?",
-    "Il Bianco ha i cavalli raddoppiati e nessun pedone può raggiungere e4. Piazza il cavallo e avvia il gioco sull'ala di donna",
-    "Il cambio in d4 non è una semplificazione per il Bianco — crea un pedone d4 isolato. Fissalo, bloccalo e la colonna c diventa tua",
-    "Perché ...cxd4 è un cambio vantaggioso per il Nero?",
-    "Ricorda il piano: cambia in d4, libera l'alfiere e fissa il pedone isolato",
-    "La tua lista di controllo per il mediogioco: cavallo in e4, torri in c8 e e8 e pressione su d4. L'attacco del Bianco ha bisogno di pezzi vicino al re — i tuoi cambi li allontanano"
-   ],
-   "why": {
-    "1": "I pedoni Stonewall in c3, d4, e3 e f4 puntano tutti su e5. e4 è il buco alle loro spalle: un cavallo lì è al sicuro dai pedoni e colpisce d2, f2 e c5",
-    "2": "Ce4! occupa il buco. Il Bianco non può contrastarlo con un pedone e segue ...a5 per fissare l'ala di donna. Qui il cavallo in e4 vale più di un pedone",
-    "4": "Dopo ...cxd4, il pedone d4 del Bianco non ha un pedone vicino che lo difenda. I tuoi pezzi possono accumularsi su di esso e la colonna c si apre alle tue torri. È un vantaggio a lungo termine, non una semplificazione"
-   },
-   "options": {
-    "1": [
-     "I pedoni del Bianco controllano e5, ma nessuno può attaccare e4",
-     "Il cavallo nero non può raggiungere nessuna casa migliore",
-     "Fa vincere un pedone per forza"
-    ],
-    "4": [
-     "Lascia al Bianco un pedone d4 isolato e apre la colonna c",
-     "Fa vincere un pedone, perché il Bianco non può riprendere in d4 con un pedone",
-     "Libera la casa e4 al cavallo nero e apre la colonna e"
-    ]
-   },
-   "notes": {
-    "5": {
-     "1": "Prendi il centro",
-     "3": "Sviluppa e sorveglia e4",
-     "5": "Colpisci d4 prima che il muro sia finito",
-     "7": "Sviluppa con pressione",
-     "9": "Cambia in d4: il pedone in c del Bianco riprende e d4 resta isolato",
-     "11": "Libera l'alfiere cattivo",
-     "13": "Cambia gli alfieri di casa chiara",
-     "15": "Sostieni il centro e prepara ...e5"
+  "systems": {
+    "beat-stonewall": {
+      "name": "Batti la Stonewall",
+      "tagline": "Colpisci d4 con ...c5, cambia l'alfiere attaccante e usa il buco in e4"
     }
-   },
-   "theirNotes": {
-    "5": {
-     "0": "Il Bianco sceglie Stonewall",
-     "2": "Il Bianco si affretta a costruire il muro",
-     "4": "Il muro è completo",
-     "6": "Il Bianco consolida d4",
-     "8": "Il Bianco sviluppa i pezzi",
-     "10": "Il Bianco riprende con il pedone in c",
-     "12": "Il Bianco sviluppa l'alfiere attaccante",
-     "14": "Il Bianco riprende con la donna"
-    }
-   }
-  },
-  "beat-stonewall-2": {
-   "title": "Trappole della Stonewall: il dono greco e la tempesta di pedoni con g4",
-   "intro": "Chi gioca la Stonewall ama il dono greco e la tempesta di pedoni con g4. Sono due trappole che puoi prevedere, evitare e trasformare in controgioco sul buco in e4.",
-   "steps": [
-    "Il Bianco sacrifica in h7. Il dono greco funziona solo quando il re deve prendere e il Bianco può riversare i pezzi sull'ala di re. Qui il cavallo in f6 difende h7: il Nero riprende con il cavallo e l'alfiere è semplicemente perso",
-    "Perché Axh7+ fallisce qui?",
-    "Prevedi il dono greco e confutalo: ...Cxh7, e l'attacco è finito",
-    "Il Bianco spinge g4 per far saltare il tuo re. Il pedone è indifeso e la casa e4 diventa improvvisamente disponibile: prendilo per primo, poi colpisci al centro",
-    "Il pedone g4 del Bianco è senza supporto. Prendilo e contrasta la spinta al centro",
-    "Il Bianco ha i cavalli raddoppiati e nessun pedone può raggiungere e4. È il segnale: ...Ce4 piazza un pezzo che il Bianco non può contrastare e avvia il gioco sull'ala di donna",
-    "Il buco in e4 è aperto. Piazza il cavallo, poi sistema l'ala di donna"
-   ],
-   "why": {
-    "1": "Il dono greco funziona solo quando il re deve prendere in h7. Qui il cavallo in f6 riprende e, anche dopo Cg5, ...Cxg5 regge: il Nero è semplicemente in vantaggio di un pezzo. Conta i difensori di h7 prima di preoccuparti",
-    "4": "Cxg4! conquista il pedone. Dopo De2, ...f6 mantiene il centro e prepara ...e5. L'attacco del Bianco ha perso slancio e i tuoi pezzi sono liberi",
-    "6": "Ce4! non può essere cacciato da un pedone. Dopo Dc2, ...a5 conquista spazio e prepara ...b5. Il muro del Bianco è diventato una gabbia per i suoi stessi pezzi"
-   },
-   "options": {
-    "1": [
-     "Il cavallo in f6 difende h7, quindi ...Cxh7 conquista l'alfiere e il re non si espone mai",
-     "Il pedone in h7 è difeso dalla torre, quindi il Bianco perde semplicemente un pezzo senza compenso",
-     "La donna del Bianco è sul colore sbagliato, quindi non può mai partecipare all'attacco su h7"
-    ]
-   },
-   "notes": {
-    "2": {
-     "1": "Prendi il centro",
-     "3": "Sviluppa e sorveglia e4",
-     "5": "Sostieni d5 e libera l'alfiere in f8",
-     "7": "Colpisci d4",
-     "9": "Metti d4 sotto pressione",
-     "11": "Contesta l'alfiere attaccante",
-     "13": "Il re al sicuro",
-     "15": "Inizia il percorso dell'alfiere",
-     "17": "Il Bianco sacrifica in h7. Prendi con il cavallo: f6 difende h7, quindi il tuo re non deve mai uscire"
-    }
-   },
-   "theirNotes": {
-    "2": {
-     "0": "Il Bianco sceglie Stonewall",
-     "2": "Il Bianco sviluppa l'alfiere",
-     "4": "Il Bianco completa il muro",
-     "6": "Il Bianco consolida d4",
-     "8": "Il Bianco sviluppa i pezzi",
-     "10": "Il Bianco arrocca",
-     "12": "Il Bianco è pronto per Ce5",
-     "14": "Il Bianco prepara l'attivazione della torre",
-     "16": "Il Bianco gioca il dono greco — ma non è possibile"
-    }
-   }
   }
- },
- "systems": {
-  "beat-stonewall": {
-   "name": "Batti la Stonewall",
-   "tagline": "Colpisci d4 con ...c5, cambia l'alfiere attaccante e usa il buco in e4"
-  }
- }
 }

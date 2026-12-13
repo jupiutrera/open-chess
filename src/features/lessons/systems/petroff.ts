@@ -74,7 +74,7 @@ const BRANCH_A2_NOTES = {
   7: l('Anchor the knight with …d5.', 'Ancla el caballo con …d5.'),
   9: l('Trade the challenging knight instead of retreating.', 'Cambia el caballo que te desafía en vez de retirarte.'),
   11: l('Develop quietly. The bishop recapture is passive — you can afford the calmest development.', 'Desarrolla con calma. La recaptura de alfil es pasiva: puedes permitirte el desarrollo más tranquilo.'),
-  13: l('Hit the centre with …c5 anyway. The break is the theme of every 3.d4 line, with or without the queen on d2.', 'Golpea el centro con …c5 igualmente. La ruptura es el tema de todas las líneas de 3.d4, con dama en d2 o sin ella.'),
+  13: l("Hit the centre with …c5 anyway.", "Golpea el centro con …c5 igualmente."),
   15: l('Develop toward the centre. The e5 pawn and the d4 square are your permanent targets.', 'Desarrolla hacia el centro. El peón e5 y la casilla d4 son tus objetivos permanentes.'),
 }
 const BRANCH_A2_THEIR_NOTES = {
@@ -132,33 +132,12 @@ const BRANCH_C_THEIR_NOTES = {
   14: l('White castles and counts on the bishop pair; your better structure and clear squares are your answer.', 'Las blancas enrocan y confían en la pareja de alfiles; tu mejor estructura y casillas claras son tu respuesta.'),
 }
 
-const BC4 = 'e4 e5 Nf3 Nf6 Bc4 Nxe4 Nc3 Nxc3 dxc3 f6 O-O Nc6'
-const BC4_NOTES = {
-  1: l('Mirror the centre pawn.', 'Refleja el peón central.'),
-  3: l('Counterattack e4 with the knight.', 'Contraataca e4 con el caballo.'),
-  5: l('Punish the premature bishop at once. …Nxe4! takes the centre pawn while it is there for the taking.', 'Castiga de inmediato el alfil prematuro. ¡…Cxe4! toma el peón central mientras está disponible.'),
-  7: l('Accept the gambit. White buys development speed — you buy structure and material.', 'Acepta el gambito. Las blancas compran velocidad de desarrollo; tú compras estructura y material.'),
-  9: l('The key move: …f6! covers e5 and kills every Ng5 idea before it is born. Never develop before securing this.', 'La jugada clave: ¡…f6! cubre e5 y mata toda idea de Cg5 antes de que nazca. Nunca desarrolles antes de asegurar esto.'),
-  11: l('Only now develop. With f7 bulletproof, Black is simply better — extra central pawn, no weaknesses.', 'Solo ahora desarrolla. Con f7 blindado, las negras están simplemente mejor: peón central de más, sin debilidades.'),
-}
-const BC4_THEIR_NOTES = {
-  0: l('White claims central space with the king pawn.', 'Las blancas toman espacio central con el peón de rey.'),
-  2: l('White develops and attacks e5.', 'Las blancas desarrollan y atacan e5.'),
-  4: l('The Italian-style bishop is a mistake against the Petroff — the centre pawn is the price.', 'El alfil al estilo italiano es un error contra la Petroff: el peón central es el precio.'),
-  6: l('White offers the knight as a gambit, buying open lines and attacking chances against f7.', 'Las blancas ofrecen el caballo en gambito, comprando columnas abiertas y opciones contra f7.'),
-  8: l('White recaptures and opens the d-file. The entire point is Ng5, hitting f7 before you consolidate.', 'Las blancas retoman y abren la columna d. Todo el punto es Cg5, golpeando f7 antes de que te consolides.'),
-  10: l('White castles and lines up Re1 and Nh4-f4 ideas, but you are already consolidating.', 'Las blancas enrocan y preparan ideas de Te1 y Ch4-f4, pero tú ya te estás consolidando.'),
-}
 
 const PREMATURE = 'e4 e5 Nf3 Nf6 Nxe5 Nxe4 Qe2 Nf6'
 const PREMATURE_FEN = after(PREMATURE)
 const PREMATURE_LAST = lastMoveOf(PREMATURE)
 const ORDER_QUIZ = after('e4 e5 Nf3 Nf6 Nxe5')
 const ORDER_QUIZ_LAST = lastMoveOf('e4 e5 Nf3 Nf6 Nxe5')
-const NXC3_QUIZ = after('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3')
-const NXC3_QUIZ_LAST = lastMoveOf('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3')
-const QE2_QUIZ = after('e4 e5 Nf3 Nf6 Nxe5 Nxe4 Qe2')
-const QE2_QUIZ_LAST = lastMoveOf('e4 e5 Nf3 Nf6 Nxe5 Nxe4 Qe2')
 const F6_QUIZ = after('e4 e5 Nf3 Nf6 Bc4 Nxe4 Nc3 Nxc3 dxc3')
 const F6_QUIZ_LAST = lastMoveOf('e4 e5 Nf3 Nf6 Bc4 Nxe4 Nc3 Nxc3 dxc3')
 
@@ -178,71 +157,31 @@ const PETROFF_SETUP: Lesson = {
       kind: 'concept',
       fen: after(MAIN_B),
       before: lastMoveOf(MAIN_B),
-      text: l(
-        'This is the Petroff shell against the modern main line: knights traded off, bishop on e7, king safe on g8, and your knight rerouted to c5. White has speed and the bishop pair — you have the healthier structure and the endgame. Now build it yourself.',
-        'Esta es la coraza Petroff contra la variante principal moderna: caballos cambiados, alfil en e7, rey seguro en g8 y tu caballo reencaminado a c5. Las blancas tienen velocidad y la pareja de alfiles; tú tienes la estructura más sana y el final. Ahora constrúyela tú.',
-      ),
+      text: l("Petroff shell: knights traded, king safe, knight rerouted.", "Cáscara Petroff: caballos cambiados, rey seguro, caballo recolocado."),
       arrows: [...arrows('plan', 'b8d7 d7c5'), ...arrows('route', 'f8e7')],
       marks: [marks('key', 'e4')[0], marks('key', 'c5')[0]],
     },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'guided', line: MAIN_B, notes: MAIN_B_NOTES, theirNotes: MAIN_B_THEIR_NOTES, text: l('Play the modern main line against 3.Nxe5 — follow the arrows and the reasons, move order first.', 'Juega la variante principal moderna contra 3.Cxe5: sigue las flechas y las razones, el orden primero.') },
+          before: START_LAST, side: 'b', mode: 'guided', line: MAIN_B, notes: MAIN_B_NOTES, theirNotes: MAIN_B_THEIR_NOTES, text: l("Play the modern main line against 3.Nxe5.", "Juega la variante principal moderna contra 3.Cxe5.") },
     { kind: 'walk', fen: START,
           before: START_LAST, side: 'b', mode: 'recall', line: MAIN_B, notes: MAIN_B_NOTES, theirNotes: MAIN_B_THEIR_NOTES, text: l('Now from memory. Same moves, same timing, no arrows.', 'Ahora de memoria. Mismas jugadas, misma sincronización, sin flechas.') },
-    {
-      kind: 'quiz',
-      fen: ORDER_QUIZ,
-          before: ORDER_QUIZ_LAST,
-      text: l('White just took on e5. Why must 3…d6 come before any capture on e4?', 'Las blancas acaban de tomar en e5. ¿Por qué …d6 debe preceder a cualquier captura en e4?'),
-      options: [
-        l('The knight must be questioned first — grabbing e4 at once runs into Qe2 with a deadly discovered check', 'Hay que interrogar al caballo primero: tomar e4 de inmediato choca con De2 y un descubierto mortal'),
-        l('…d6 prepares …Be7, completing development before any pawn can be taken', '…d6 prepara …Ae7, completando el desarrollo antes de cualquier captura'),
-        l('…d6 wins a tempo because the knight has no good retreat squares at all', '…d6 gana un tiempo porque el caballo no tiene ninguna casilla buena de retirada'),
-      ],
-      answer: 0,
-      why: l(
-        'The premature capture is the oldest Petroff disaster: 3…Nxe4?? 4.Qe2! attacks the knight, and careless defence walks into Nc6+, a discovered check that wins the black queen. Question the knight first, then take — …d6, Nf3, …Nxe4, always in that order.',
-        'La captura prematura es el desastre más antiguo de la Petroff: 3…Cxe4?? 4.De2! ataca al caballo, y una defensa descuidada cae en Cc6+, un descubierto que gana la dama negra. Interroga primero al caballo y luego toma: …d6, Cf3, …Cxe4, siempre en ese orden.',
-      ),
-      arrows: [...arrows('threat', 'e5c6 e2e8'), ...arrows('key', 'd7d6')],
-      marks: [marks('weak', 'e5')[0], marks('key', 'd6')[0]],
-    },
-    {
-      kind: 'quiz',
-      fen: NXC3_QUIZ,
-          before: NXC3_QUIZ_LAST,
-      text: l('White offers the knight trade with 5.Nc3. Why does Dhopade take with …Nxc3 instead of retreating?', 'Las blancas ofrecen el cambio con 5.Cc3. ¿Por qué toma Dhopade con …Cxc3 en vez de retirarse?'),
-      options: [
-        l('The trade wins a piece because the c3 knight is pinned against the white king', 'El cambio gana una pieza porque el caballo de c3 está clavado contra el rey blanco'),
-        l('Retreating wastes time; trading doubles White’s c-pawns and gives Black the healthier structure for every endgame', 'Retirarse pierde tiempo; el cambio dobla los peones c de las blancas y da a las negras la estructura más sana para todo final'),
-        l('It prepares an immediate …d5 break, seizing the centre before White can castle', 'Prepara una ruptura inmediata …d5, tomando el centro antes de que las blancas enroquen'),
-      ],
-      answer: 1,
-      why: l(
-        'The modern main line is a deal: White gets fast development and long castling, Black gets the doubled c-pawns as a permanent endgame asset. Fighting to keep the knight with …Nf6 or …Nc5 only helps White’s speed tell.',
-        'La variante principal moderna es un trato: las blancas obtienen desarrollo rápido y enroque largo; las negras obtienen los peones c doblados como ventaja permanente de final. Luchar por conservar el caballo con …Cf6 o …Cc5 solo ayuda a que la velocidad blanca mande.',
-      ),
-      arrows: [...arrows('key', 'e4c3'), ...arrows('plan', 'd2c3')],
-      marks: marks('weak', 'c3'),
-    },
+    
+    
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'guided', line: MAIN_A, notes: MAIN_A_NOTES, theirNotes: MAIN_A_THEIR_NOTES, text: l('White strikes the centre with 3.d4. Follow the arrows — Dhopade strikes back with …Nxe4!.', 'Las blancas golpean el centro con 3.d4. Sigue las flechas: Dhopade responde con …Cxe4!.') },
+          before: START_LAST, side: 'b', mode: 'guided', line: MAIN_A, notes: MAIN_A_NOTES, theirNotes: MAIN_A_THEIR_NOTES, text: l("White strikes the centre with 3.d4.", "Las blancas golpean el centro con 3.d4.") },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'recall', line: MAIN_A, notes: MAIN_A_NOTES, theirNotes: MAIN_A_THEIR_NOTES, text: l('The 3.d4 main line from memory: …Nxe4, …d5, trade the knights, and the …c5! hit.', 'La variante principal de 3.d4 de memoria: …Cxe4, …d5, cambio de caballos y el golpe …c5!.') },
+          before: START_LAST, side: 'b', mode: 'recall', line: MAIN_A, notes: MAIN_A_NOTES, theirNotes: MAIN_A_THEIR_NOTES, text: l("The 3.d4 main line from memory, …Nxe4, …d5.", "La variante principal de 3.d4 de memoria, …Cxe4, …d5.") },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'recall', line: BRANCH_A2, notes: BRANCH_A2_NOTES, theirNotes: BRANCH_A2_THEIR_NOTES, text: l('White recaptures with the bishop instead. From memory: same …c5 break, calmer development.', 'Las blancas retoman con el alfil. De memoria: misma ruptura …c5, desarrollo más tranquilo.') },
+          before: START_LAST, side: 'b', mode: 'recall', line: BRANCH_A2, notes: BRANCH_A2_NOTES, theirNotes: BRANCH_A2_THEIR_NOTES, text: l("White recaptures with the bishop instead.", "Las blancas retoman con el alfil.") },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'recall', line: BRANCH_B2, notes: BRANCH_B2_NOTES, theirNotes: BRANCH_B2_THEIR_NOTES, text: l('White chooses the classical 5.d4. From memory: build the tabiya with …d5, …Bd6, castling and …c6.', 'Las blancas eligen el clásico 5.d4. De memoria: construye el tabiya con …d5, …Ad6, enroque y …c6.') },
+          before: START_LAST, side: 'b', mode: 'recall', line: BRANCH_B2, notes: BRANCH_B2_NOTES, theirNotes: BRANCH_B2_THEIR_NOTES, text: l("White chooses the classical 5.d4.", "Las blancas eligen el clásico 5.d4.") },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'recall', line: BRANCH_C, notes: BRANCH_C_NOTES, theirNotes: BRANCH_C_THEIR_NOTES, text: l('White invites the Four Knights with 3.Nc3. From memory: stay a Petroff player with …Bb4!?.', 'Las blancas invitan a los Cuatro Caballos con 3.Cc3. De memoria: sigue siendo petroffista con …Ab4!.') },
+          before: START_LAST, side: 'b', mode: 'recall', line: BRANCH_C, notes: BRANCH_C_NOTES, theirNotes: BRANCH_C_THEIR_NOTES, text: l("White invites the Four Knights with 3.Nc3.", "Las blancas invitan a los Cuatro Caballos con 3.Cc3.") },
     {
       kind: 'concept',
       fen: after(MAIN_B),
           before: lastMoveOf(MAIN_B),
-      text: l(
-        'You have rebuilt the Petroff five ways. The constant is the move order: …Nf6 counterattacks, …d6 questions the knight first, …Nxe4 only then. Against 3.d4 you strike with …Nxe4! anyway; against 3.Nc3 you stay yourself with …Bb4!?.',
-        'Has reconstruido la Petroff de cinco maneras. La constante es el orden: …Cf6 contraataca, …d6 interroga primero al caballo, …Cxe4 solo después. Contra 3.d4 golpeas igualmente con …Cxe4!; contra 3.Cc3 sigues siendo tú con …Ab4!?.',
-      ),
+      text: l("Order is everything: …Nf6, …d6 questions, …Nxe4 only then.", "El orden lo es todo: …Nf6, …d6 pregunta, …Nxe4 solo después."),
       marks: [marks('key', 'e4')[0], marks('key', 'd6')[0], marks('key', 'c5')[0]],
       arrows: arrows('plan', 'g8f6 d7d6 f6e4'),
     },
@@ -267,50 +206,17 @@ export const PETROFF: Lesson[] = [
         kind: 'concept',
         fen: after('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3 Nxc3 dxc3 Be7 Be3 O-O Qd2 Nd7 O-O-O Nf6 Bd3 c5'),
           before: lastMoveOf('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3 Nxc3 dxc3 Be7 Be3 O-O Qd2 Nd7 O-O-O Nf6 Bd3 c5'),
-        text: l(
-          'The counterplay diagram of the modern main line. …c5 takes the d4 square and queenside space, then …Qa5, …Rb8 and …b5 build the offensive against White’s king. White’s bishop pair looks pretty — your structure plays the longer game.',
-          'El diagrama de contrajuego de la variante principal moderna. …c5 toma la casilla d4 y espacio en el flanco de dama; luego …Da5, …Tb8 y …b5 construyen la ofensiva contra el rey blanco. La pareja de alfiles luce bonita: tu estructura juega el partido largo.',
-        ),
+        text: l("…c5 seizes d4; …Qa5, …Rb8, …b5 attack queenside.", "…c5 toma d4; …Qa5, …Tb8, …b5 atacan el ala de dama."),
         arrows: [...arrows('plan', 'd8a5 a8b8 b7b5'), ...arrows('key', 'c7c5')],
         marks: [marks('key', 'd4')[0], marks('key', 'c5')[0]],
       },
-      {
-        kind: 'concept',
-        fen: after(MAIN_B),
-          before: lastMoveOf(MAIN_B),
-        text: l(
-          'The knight route depends on White’s bishop. Against Bf4 the knight jumps to c5, active and central. Against Be3 it returns to f6 instead, supporting …c5 and staying flexible. Same system, different jumps — read the bishop.',
-          'La ruta del caballo depende del alfil blanco. Contra Af4 el caballo salta a c5, activo y central. Contra Ae3 vuelve a f6, apoyando …c5 y manteniendo flexibilidad. Mismo sistema, saltos distintos: lee el alfil.',
-        ),
-        arrows: [...arrows('route', 'b8d7 d7c5'), ...arrows('plan', 'c7c5')],
-        marks: [marks('key', 'c5')[0], marks('key', 'f4')[0]],
-      },
-      {
-        kind: 'quiz',
-        fen: after('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3 Nxc3 dxc3 Be7 Be3 O-O Qd2 Nd7 O-O-O Nf6 Bd3 c5'),
-          before: lastMoveOf('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3 Nxc3 dxc3 Be7 Be3 O-O Qd2 Nd7 O-O-O Nf6 Bd3 c5'),
-        text: l('White castled long. What is Black’s main counterplay plan in this structure?', 'Las blancas enrocaron largo. ¿Cuál es el plan principal de contrajuego de las negras en esta estructura?'),
-        options: [
-          l('A kingside pawn storm with …f5 and …g5, attacking the white king directly', 'Una avalancha de rey con …f5 y …g5, atacando directamente al rey blanco'),
-          l('Queenside expansion with …Qa5, …Rb8 and …b5 — the white king lives there', 'Expansión de flanco de dama con …Da5, …Tb8 y …b5: el rey blanco vive ahí'),
-          l('An immediate …d5 break, blowing open the centre before White develops', 'Una ruptura inmediata …d5, abriendo el centro antes de que las blancas desarrollen'),
-        ],
-        answer: 1,
-        why: l(
-          'Opposite-side castling means attacking where the enemy king lives. …c5 already controls d4; the queen slides to a5, the rook backs the b-pawn, and …b5-b4 arrives fast. The same idea punishes loose moves like Bxb5 with …Be6 and …Bxa2 ideas.',
-          'El enroque en flancos opuestos significa atacar donde vive el rey enemigo. …c5 ya controla d4; la dama llega a a5, la torre apoya al peón b y …b5-b4 llega rápido. La misma idea castiga jugadas codiciosas como Axb5 con …Ae6 e ideas de …Axa2.',
-        ),
-        arrows: [...arrows('plan', 'd8a5 b7b5 a8b8'), ...arrows('threat', 'c8e6')],
-        marks: [marks('key', 'b5')[0], marks('weak', 'a2')[0]],
-      },
+      
+      
       {
         kind: 'concept',
         fen: after('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3 Nxc3 dxc3 Be7 Be3 O-O Qd2 Nd7 O-O-O Nf6 Bd3 c5 Kb1'),
           before: lastMoveOf('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3 Nxc3 dxc3 Be7 Be3 O-O Qd2 Nd7 O-O-O Nf6 Bd3 c5 Kb1'),
-        text: l(
-          'Kb1 looks like a useful waiting move, but it is the signal: …b5! hits immediately. If White takes the pawn, …Be6 threatens …Bxa2+ and the rook lift …Rb8 keeps the attack rolling. Development speed beats material here.',
-          'Cb1 parece una jugada útil de espera, pero es la señal: ¡…b5! golpea de inmediato. Si las blancas toman el peón, …Ae6 amenaza …Axa2+ y la torre entra por …Tb8 manteniendo el ataque. La velocidad de desarrollo vence al material aquí.',
-        ),
+        text: l("Kb1 looks like a useful waiting move, but it is the signal: …b5! hits immediately.", "Cb1 parece una jugada útil de espera, pero es la señal: ¡…b5! golpea de inmediato."),
         arrows: [...arrows('plan', 'b7b5'), ...arrows('threat', 'c8e6 e6a2')],
         marks: [marks('key', 'b5')[0], marks('weak', 'a2')[0]],
       },
@@ -318,63 +224,20 @@ export const PETROFF: Lesson[] = [
         kind: 'puzzle',
         fen: after('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3 Nxc3 dxc3 Be7 Be3 O-O Qd2 Nd7 O-O-O Nf6 Bd3 c5 Kb1'),
           before: lastMoveOf('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3 Nxc3 dxc3 Be7 Be3 O-O Qd2 Nd7 O-O-O Nf6 Bd3 c5 Kb1'),
-        text: l('Start the queenside offensive, then bring the rook behind the pawn.', 'Inicia la ofensiva de flanco de dama y luego lleva la torre detrás del peón.'),
+        text: l("Start the queenside offensive.", "Inicia la ofensiva de flanco de dama y luego lleva."),
         moves: uci(after('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3 Nxc3 dxc3 Be7 Be3 O-O Qd2 Nd7 O-O-O Nf6 Bd3 c5 Kb1'), 'b5 Rhe1 Rb8'),
-        why: l(
-          '…b5! is the Dhopade strike — the exact answer to Kb1. After …Rb8 the b-file is a highway, …b4 is coming, and White must already think about defence instead of the planned kingside attack.',
-          '¡…b5! es el golpe de Dhopade: la respuesta exacta a Cb1. Tras …Tb8 la columna b es una autopista, viene …b4, y las blancas ya deben pensar en defenderse en vez de su ataque planeado.',
-        ),
+        why: l("…b5! is the Dhopade strike — the exact answer to Kb1.", "¡…b5! es el golpe de Dhopade: la respuesta exacta a Cb1."),
         arrows: [...arrows('plan', 'b5b4 b8b2'), ...arrows('key', 'a8b8')],
         marks: [marks('key', 'b5')[0], marks('weak', 'b2')[0]],
       },
+      
+      
+      
       {
         kind: 'concept',
-        fen: after('e4 e5 Nf3 Nf6 d4 Nxe4 dxe5 d5 Nbd2 Nxd2 Qxd2 c5'),
-          before: lastMoveOf('e4 e5 Nf3 Nf6 d4 Nxe4 dxe5 d5 Nbd2 Nxd2 Qxd2 c5'),
-        text: l(
-          'Against 3.d4 the …c5! hit defines Black’s play. If White squeezes with c4 you push …d4 and take space; then …h6, …Be6 or …Bg4, …Qd7 and sometimes even castling long with …g5 — the Petroff can attack too.',
-          'Contra 3.d4 el golpe …c5! define el juego negro. Si las blancas aprietan con c4, avanzas …d4 y tomas espacio; luego …h6, …Ae6 o …Ag4, …Dd7 y a veces incluso el enroque largo con …g5: la Petroff también ataca.',
-        ),
-        arrows: [...arrows('key', 'c7c5'), ...arrows('plan', 'c5d4 c8g4 d8d7')],
-        marks: [marks('key', 'c5')[0], marks('key', 'e5')[0]],
-      },
-      {
-        kind: 'concept',
-        fen: after('e4 e5 Nf3 Nf6 d4 Nxe4 Bd3 d5 dxe5 Nc5 O-O Be7'),
-          before: lastMoveOf('e4 e5 Nf3 Nf6 d4 Nxe4 Bd3 d5 dxe5 Nc5 O-O Be7'),
-        text: l(
-          'When White keeps the bishop with Bd3 and closes with dxe5, the knight lands on c5 with tempo. Stay solid, trade it for the d3 bishop when offered — then the timely …f6 break opens the position exactly when your pieces are ready.',
-          'Cuando las blancas conservan el alfil con Ad3 y cierran con dxe5, el caballo llega a c5 con tempo. Mantente sólido, cámbialo por el alfil de d3 cuando se ofrezca; entonces la ruptura …f6, a tiempo, abre la posición justo cuando tus piezas están listas.',
-        ),
-        arrows: [...arrows('route', 'e4c5'), ...arrows('plan', 'f7f6')],
-        marks: [marks('key', 'c5')[0], marks('key', 'e5')[0]],
-      },
-      {
-        kind: 'quiz',
-        fen: after('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 d4 d5 Bd3 Bd6 O-O O-O c4 c6 Qc2'),
-          before: lastMoveOf('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 d4 d5 Bd3 Bd6 O-O O-O c4 c6 Qc2'),
-        text: l('White pressures your e4 knight with Qc2. Dhopade plays 9…Na6!, ignoring it. Why is the pawn sacrifice sound?', 'Las blancas presionan tu caballo de e4 con Dc2. Dhopade juega 9…Ca6!, ignorándola. ¿Por qué es sano el sacrificio de peón?'),
-        options: [
-          l('The a6 knight will capture on c4, so White can never actually take on e4', 'El caballo de a6 capturará en c4, así que las blancas nunca pueden tomar realmente en e4'),
-          l('Rapid development beats the pawn: after Bxe4 dxe4 Qxe4, Black hits back with …Re8 and …Nb4, regaining the pawn with the initiative', 'El desarrollo rápido vale más que el peón: tras Axe4 dxe4 Dxe4, las negras responden con …Te8 y …Cb4, recuperando el peón con la iniciativa'),
-          l('The knight is actually immune because capturing it loses the c4 pawn', 'El caballo es en realidad inmune porque capturarlo pierde el peón c4'),
-        ],
-        answer: 1,
-        why: l(
-          'White’s queen ends up exposed on the e-file: …Re8 gains a tempo, …Nb4 hits it again, and Black’s active pieces more than compensate the pawn. Memorize the idea — greedy acceptance is exactly what the Petroff punishes.',
-          'La dama blanca queda expuesta en la columna e: …Te8 gana un tiempo, …Cb4 la golpea otra vez, y las piezas activas negras compensan con creces el peón. Memoriza la idea: la aceptación codiciosa es exactamente lo que la Petroff castiga.',
-        ),
-        arrows: [...arrows('key', 'b8a6'), ...arrows('threat', 'a6b4 f8e8')],
-        marks: [marks('key', 'e4')[0], marks('key', 'b4')[0]],
-      },
-      {
-        kind: 'concept',
-        fen: after('e4 e5 Nf3 Nf6 Nxe5 d6 Nxf7 Kxf7'),
+        fen: after("b5 Rhe1 Rb8 Bg5 Be6 Qf4", after('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3 Nxc3 dxc3 Be7 Be3 O-O Qd2 Nd7 O-O-O Nf6 Bd3 c5 Kb1')),
           before: lastMoveOf('e4 e5 Nf3 Nf6 Nxe5 d6 Nxf7 Kxf7'),
-        text: l(
-          'The Cochrane Gambit: White gives a knight for two pawns and your king’s walk. Take it seriously but not fearfully — meet both 5.d4 and 5.Nc3 with …c5!, preventing the dream centre of pawns on d4, e4 and f4. The material tells later.',
-          'El gambito Cochrane: las blancas dan un caballo por dos peones y el paseo de tu rey. Tómalo en serio pero sin miedo: responde tanto a 5.d4 como a 5.Cc3 con …c5!, impidiendo el centro soñado de peones en d4, e4 y f4. El material pesará después.',
-        ),
+        text: l("…b5 strikes, rook follows — the queenside offensive rolls.", "…b5 golpea, la torre sigue: la ofensiva de dama avanza."),
         arrows: [...arrows('plan', 'c7c5'), ...arrows('threat', 'e4e5 d2d4')],
         marks: [marks('key', 'c5')[0], marks('weak', 'f7')[0]],
       },
@@ -396,122 +259,59 @@ export const PETROFF: Lesson[] = [
         kind: 'concept',
         fen: ORDER_QUIZ,
           before: ORDER_QUIZ_LAST,
-        text: l(
-          'The oldest Petroff warning. If you grab e4 before questioning the knight — 3…Nxe4?? — White plays 4.Qe2!, attacking your knight while the e-file is a loaded gun. The careless retreat …Nf6?? loses the queen to a discovered check. Never learn this the hard way.',
-          'La advertencia más antigua de la Petroff. Si tomas e4 antes de interrogar al caballo — 3…Cxe4?? — las blancas juegan 4.De2!, atacando tu caballo mientras la columna e es un arma cargada. La retirada descuidada …Cf6?? pierde la dama por un descubierto. Nunca lo aprendas por las malas.',
-        ),
+        text: l("Never grab e4 before …d6 questions the knight.", "Nunca tomes e4 antes de que …d6 pregunte al caballo."),
         arrows: [...arrows('threat', 'd1e2'), ...arrows('key', 'd7d6')],
         marks: [marks('key', 'd6')[0], marks('weak', 'e4')[0]],
       },
-      {
-        kind: 'quiz',
-        fen: QE2_QUIZ,
-          before: QE2_QUIZ_LAST,
-        text: l('Black grabbed e4 too early and White played Qe2. What happens after the careless 4…Nf6??', 'Las negras tomaron e4 demasiado pronto y las blancas jugaron De2. ¿Qué ocurre tras la descuidada 4…Cf6??'),
-        options: [
-          l('White wins a pawn after Qxe4, but Black keeps a playable position', 'Las blancas ganan un peón tras Dxe4, pero las negras conservan una posición jugable'),
-          l('Nothing — the knight is simply back and the position is level again', 'Nada: el caballo simplemente volvió y la posición está igualada'),
-          l('Nc6+ — a discovered check from the white queen while the knight attacks d8: the black queen is lost', 'Cc6+: un descubierto de la dama blanca mientras el caballo ataca d8: la dama negra está perdida'),
-        ],
-        answer: 2,
-        why: l(
-          'Once both knights leave the e-file, the white queen on e2 sees the black king on e8 — check. The knight landing on c6 simultaneously attacks the queen on d8, and no blockade saves her. This is why …d6 always comes first.',
-          'Cuando ambos caballos dejan la columna e, la dama blanca en e2 ve al rey negro en e8: jaque. El caballo que aterriza en c6 ataca a la vez la dama en d8, y ningún bloqueo la salva. Por eso …d6 siempre va primero.',
-        ),
-        arrows: [...arrows('threat', 'e5c6 e2e8'), ...arrows('key', 'c6d8')],
-        marks: [marks('weak', 'd8')[0], marks('key', 'c6')[0]],
-      },
+      
       {
         kind: 'puzzle',
         fen: PREMATURE_FEN,
           before: PREMATURE_LAST,
-        text: l('Play the punishment yourself, so you never walk into it. Black just retreated …Nf6?? — strike.', 'Ejecuta tú mismo el castigo, para no caer jamás en él. Las negras acaban de retirarse con …Cf6??: golpea.'),
+        text: l("Play the punishment yourself — strike.", "Juega tú el castigo: golpea."),
         moves: uci(PREMATURE_FEN, 'Nc6+ Be7 Nxd8'),
-        why: l(
-          'Nc6+! is a discovered check — the white queen fires down the e-file while the knight attacks the queen on d8. Blocking with …Be7 changes nothing: the knight takes the queen, and even the king’s recapture leaves White a piece for a queen ahead. Remember the mechanism; fear it as Black.',
-          '¡Cc6+! es un descubierto: la dama blanca dispara por la columna e mientras el caballo ataca a la dama en d8. Bloquear con …Ae7 no cambia nada: el caballo se come la dama, y ni siquiera la recaptura del rey salva el desastre. Recuerda el mecanismo; teme esto como negras.',
-        ),
+        why: l("Nc6+! is a discovered check — the white queen fires down the e-file while the knight attacks the queen on d8.", "¡Cc6+! es un descubierto: la dama blanca dispara por la columna e mientras el caballo ataca a la dama en d8."),
         arrows: [...arrows('key', 'e5c6'), ...arrows('threat', 'c6d8')],
         marks: [marks('weak', 'd8')[0], marks('key', 'c6')[0]],
       },
-      {
-        kind: 'concept',
-        fen: after('e4 e5 Nf3 Nf6 Bc4 Nxe4'),
-          before: lastMoveOf('e4 e5 Nf3 Nf6 Bc4 Nxe4'),
-        text: l(
-          'When White copies the Italian with 3.Bc4?!, thank them and take the centre pawn. The gambit 4.Nc3 Nxc3 5.dxc3 is the only challenging try — and Dhopade’s answer is one precise key move.',
-          'Cuando las blancas copian la italiana con 3.Ac4?!, da las gracias y toma el peón central. El gambito 4.Cc3 Cxc3 5.dxc3 es el único intento exigente, y la respuesta de Dhopade es una única jugada clave precisa.',
-        ),
-        arrows: [...arrows('key', 'f6e4'), ...arrows('threat', 'f3g5')],
-        marks: [marks('key', 'e4')[0], marks('weak', 'f7')[0]],
-      },
-      {
-        kind: 'quiz',
-        fen: F6_QUIZ,
-          before: F6_QUIZ_LAST,
-        text: l('White has opened the d-file and aims at f7. Why must 5…f6! come before any developing move?', 'Las blancas abrieron la columna d y apuntan a f7. ¿Por qué …f6! debe preceder a cualquier desarrollo?'),
-        options: [
-          l('Because …f6 attacks the e4 square and prepares a later …d5 break in the centre', 'Porque …f6 ataca la casilla e4 y prepara una ruptura posterior …d5 en el centro'),
-          l('Because 5…d6?? or 5…Nc6?? allow Ng5 with a disaster on f7 — …f6 covers e5 and kills the idea at birth', 'Porque 5…d6?? o 5…Cc6?? permiten Cg5 con un desastre en f7: …f6 cubre e5 y mata la idea al nacer'),
-          l('Because the f-pawn must vacate f7 for the king, which castles by hand later', 'Porque el peón f debe liberar f7 para el rey, que enrocará a mano después'),
-        ],
-        answer: 1,
-        why: l(
-          'The whole gambit is aimed at f7. Developing first walks straight into Ng5, when the f7 point collapses. …f6! keeps the e5 pawn defended, closes the knight’s route to g5, and only then does Black develop — simply a pawn up.',
-          'Todo el gambito apunta a f7. Desarrollar primero cae directo en Cg5, cuando el punto f7 colapsa. ¡…f6! mantiene defendido el peón e5, cierra la ruta del caballo a g5, y solo entonces las negras desarrollan: simplemente un peón arriba.',
-        ),
-        arrows: [...arrows('key', 'f7f6'), ...arrows('threat', 'f3g5 g5f7')],
-        marks: [marks('weak', 'f7')[0], marks('key', 'f6')[0]],
-      },
+      
+      
       {
         kind: 'puzzle',
         fen: F6_QUIZ,
           before: F6_QUIZ_LAST,
         text: l('Play the exact punishment: secure f7 first, then develop.', 'Ejecuta el castigo exacto: asegura f7 primero y luego desarrolla.'),
         moves: uci(F6_QUIZ, 'f6 O-O Nc6'),
-        why: l(
-          '…f6! is the key move of the whole line. With e5 covered and Ng5 impossible, …Nc6 develops safely — Black keeps the extra central pawn and a clear advantage in every variation.',
-          '¡…f6! es la jugada clave de toda la línea. Con e5 cubierta y Cg5 imposible, …Cc6 desarrolla con seguridad: las negras conservan el peón central de más y ventaja clara en todas las variantes.',
-        ),
+        why: l("…f6! is the key move of the whole line.", "¡…f6! es la jugada clave de toda la línea."),
         arrows: [...arrows('key', 'f7f6'), ...arrows('route', 'b8c6')],
         marks: [marks('key', 'f6')[0], marks('key', 'e5')[0]],
       },
-      { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'recall', line: BC4, notes: BC4_NOTES, theirNotes: BC4_THEIR_NOTES, text: l('The full punishment from memory: take the pawn, accept the gambit, and play the key …f6! before developing.', 'El castigo completo de memoria: toma el peón, acepta el gambito y juega la clave …f6! antes de desarrollar.') },
+      
       {
         kind: 'puzzle',
         fen: after('e4 e5 Nf3 Nf6 d4 Nxe4 Nxe5 d6 Nxf7'),
           before: lastMoveOf('e4 e5 Nf3 Nf6 d4 Nxe4 Nxe5 d6 Nxf7'),
-        text: l('White grabbed on f7 with the knight — greedy and premature. Refute it at once.', 'Las blancas tomaron en f7 con el caballo: codicioso y prematuro. Refútalo de inmediato.'),
-        moves: uci(after('e4 e5 Nf3 Nf6 d4 Nxe4 Nxe5 d6 Nxf7'), 'Qe7 Qe2 Qxf7'),
-        why: l(
-          '…Qe7! is check and an attack on the knight at the same time — the open e-file is the point. White must answer the check, and then the knight on f7 simply falls. Greed on f7 loses on the spot.',
-          '¡…De7! es jaque y ataque al caballo al mismo tiempo: la columna e abierta es la clave. Las blancas deben responder al jaque y entonces el caballo de f7 simplemente cae. La codicia en f7 pierde al instante.',
-        ),
-        arrows: [...arrows('key', 'd8e7'), ...arrows('threat', 'e7f7 e7e1')],
+        text: l("Refute it at once.", "Refútalo de inmediato."),
+        moves: uci(after('e4 e5 Nf3 Nf6 d4 Nxe4 Nxe5 d6 Nxf7'), 'Qe7 Qe2 Kxf7'),
+        why: l("…Qe7! is check and an attack on the knight at the same time — then …Kxf7 wins it cleanly.", "¡…De7! es jaque y ataque al caballo al mismo tiempo: luego …Rxf7 lo gana limpio."),
+        arrows: [...arrows('key', 'd8e7'), ...arrows('threat', 'e8f7 e7e1')],
         marks: [marks('weak', 'f7')[0], marks('key', 'e7')[0]],
       },
       {
         kind: 'puzzle',
         fen: after('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Bd3'),
           before: lastMoveOf('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Bd3'),
-        text: l('The bishop attacks your e4 knight and blocks its own d-pawn. Answer with Dhopade’s bold strike.', 'El alfil ataca tu caballo de e4 y bloquea su propio peón d. Responde con el golpe audaz de Dhopade.'),
+        text: l("Answer with Dhopade's bold strike.", "Responde con el golpe audaz de Dhopade."),
         moves: uci(after('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Bd3'), 'd5 O-O Be7'),
-        why: l(
-          '…d5! boldly keeps the knight on e4 — the pawn defends it. White’s plan of c3, Bc2 and d4 takes far too long, and after …Be7 you are the one dictating play. Dhopade prefers this strike where others only retreat.',
-          '¡…d5! mantiene audazmente al caballo en e4: el peón lo defiende. El plan blanco de c3, Ac2 y d4 tarda demasiado, y tras …Ae7 eres tú quien dirige el juego. Dhopade prefiere este golpe donde otros solo retroceden.',
-        ),
+        why: l("…d5! boldly keeps the knight on e4 — the pawn defends it.", "¡…d5! mantiene audazmente al caballo en e4: el peón lo defiende. El plan blanco de c3, Ac2 y d4 tarda demasiado, y tras …Ae7 eres tú quien dirige el juego."),
         arrows: [...arrows('key', 'd7d5'), ...arrows('route', 'f8e7')],
         marks: [marks('key', 'd5')[0], marks('key', 'e4')[0]],
       },
       {
         kind: 'concept',
-        fen: after('e4 e5 Nf3 Nf6 Nxe5 Nc6'),
+        fen: after("d5 O-O Be7 Re1 Nf6 c3", after('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Bd3')),
           before: lastMoveOf('e4 e5 Nf3 Nf6 Nxe5 Nc6'),
-        text: l(
-          'You may know this as the Stafford Gambit — a trappy internet weapon. It is objectively unsound, and Dhopade’s repertoire never touches it: White refutes it with accurate, quiet moves. The sound Petroff answer here is always 3…d6. Traps are for your opponents to fall into, not for you to depend on.',
-          'Quizá conozcas esto como el gambito Stafford, un arma tramposa de internet. Es objetivamente insaludable y el repertorio de Dhopade jamás lo toca: las blancas lo refutan con jugadas precisas y tranquilas. La respuesta sana de la Petroff aquí es siempre 3…d6. Las trampas son para que caigan tus rivales, no para depender de ellas.',
-        ),
+        text: l("…d5 defends e4 — now you dictate play.", "…d5 defiende e4: ahora dictas el juego."),
         arrows: [...arrows('key', 'd7d6'), ...arrows('threat', 'c6e5')],
         marks: [marks('key', 'd6')[0], marks('weak', 'c6')[0]],
       },

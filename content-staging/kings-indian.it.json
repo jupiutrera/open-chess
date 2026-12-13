@@ -1,165 +1,19 @@
 {
   "lessons": {
-    "kings-indian-1": {
-      "title": "Indiana di re: il contraccolpo",
-      "intro": "Il nero lascia costruire un grande centro al bianco, poi lo attacca con pezzi e spinte. Impara la struttura, il colpo e5 e la manovra del cavallo.",
-      "steps": [
-        "Cf6 controlla già e4. Poi g6 prepara l’alfiere in g7. Non ignori il centro: inviti il bianco a estenderlo troppo.",
-        "Il bianco ha spazio, per ora. Il piccolo pedone d6 è la chiave: impedisce a e5 di cacciare il cavallo e sostiene il tuo colpo centrale.",
-        "Il bianco pressa quattro case centrali. Perché il nero spende un tempo in …d6?",
-        "Ora …e5 è il contraccolpo. Sfidi d4, costringi il bianco a decidere, e ogni cambio o spinta può riaprire la lunga diagonale dell’alfiere.",
-        "Il bianco ha arroccato mantenendo la tensione centrale. Scegli la mossa flessibile del cavallo che punta a c5.",
-        "L’idea è chiara: cavallo in c5, pedone in a5. Il bianco non può giocare b4 perché cattureresti, così il “cavallo in fascia” è una roccia centrale.",
-        "Il bianco gioca a3 per preparare b4. Perché qui è spesso un errore posizionale?",
-        "Il patto: il bianco ha spazio, il nero controgicco. Se non ottieni mai …f5, i tuoi pezzi soffocano; ogni piano dell’indiana di re deve puntare a quella spinta.",
-        "Ricostruisci l’Est Indiana contro la Classica dalla prima mossa fino a …Cc6. È la posizione di lancio.",
-        "Il Bianco vuole b4 per scacciare il tuo cavallo. Metti al sicuro l’avamposto prima di continuare."
-      ],
-      "why": {
-        "2": "d6 impedisce al pedone e bianco di avanzare con tempo e dà al nero la spinta …e5 sostenuta. L’indiana di re è un contraccolpo, non una difesa passiva.",
-        "4": "Ca6 sembra strano, ma il cavallo va davvero in c5. Da lì attacca e4, e …a5 impedirà a b4 di cacciarlo.",
-        "6": "Dopo …a4, b4 può essere catturato en passant o lasciare un bersaglio fisso in b3/a3. Il bianco ha speso un tempo creando un gancio mentre il tuo cavallo resta stabile.",
-        "9": "a5 impedisce b4 alla radice. Il cavallo resta in c5, attacca e4 e mantiene pressione centrale."
-      },
-      "options": {
-        "2": [
-          "Nasconde l’alfiere di re",
-          "Contiene e5 e prepara …e5",
-          "Vince subito il pedone e4"
-        ],
-        "6": [
-          "Perché …a4 impedisce b4 per sempre",
-          "Perché a3 perde la donna",
-          "Perché b4 era già scaccomatto"
-        ]
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
-          "2": "Il Bianco aggiunge spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …g6 e prepari l'alfiere sulla grande diagonale.",
-          "4": "Il Bianco sviluppa e sostiene e4, ma il cavallo blocca il pedone c. Rispondi …Bg7 e punti al centro.",
-          "6": "Il Bianco costruisce un ampio centro e minaccia e5, ma crea una catena bersaglio. Rispondi …d6, frenando l'avanzata.",
-          "8": "Il Bianco sviluppa naturalmente e controlla e5, ma si impegna prima di conoscere la tua rottura centrale. Arrochi prima di sfidare d4.",
-          "10": "Il Bianco sviluppa tranquillamente e mantiene il centro flessibile, ma permette …e5. Colpisci subito prima che i pezzi si coordinino.",
-          "12": "Il Bianco mette il re al sicuro e attende la tua scelta centrale, ma cede l'iniziativa. Rispondi …Nc6, attaccando d4 e e5."
-        }
-      }
-    },
-    "kings-indian-2": {
-      "title": "I piani dell’indiana di re",
-      "intro": "Quando il centro si chiude, la scacchiera indica dove attaccare. Impara la tempesta f5-f4-g5, la corsa bianca sul lato di donna e quando colpire il centro.",
-      "steps": [
-        "Regola del centro chiuso: attacca dove punta la catena di pedoni. Quella bianca punta a c5 e al lato di donna; la massa nera e5-f7 punta a f5 e al re.",
-        "Il bianco rimanovra il cavallo e tiene il centro chiuso. Prepara la spinta principale senza bloccare i tuoi pezzi.",
-        "Il centro è chiuso e il tuo pedone f è avanzato. Avvia la valanga di pedoni.",
-        "Questa è la tempesta Mar del Plata. Prima …f5 guadagna spazio, poi …f4 sigilla il centro, infine …g5-g4 attacca direttamente il muro difensivo.",
-        "Perché spingere …f4 invece di cambiare in e4 e aprire il centro?",
-        "Anche il bianco corre. c5 mina d6 e apre la colonna c: il mediogioco è una corsa. Ritardi troppo la tempesta e il lato di donna crolla prima.",
-        "Contro lo schema Sämisch il bianco vuole Dd2, Ah6 e una tempesta di pedoni. Qual è la migliore risposta strategica del nero?",
-        "Ricorda tutta la rotta contro la Classica dalla prima mossa fino alla rottura …f5.",
-        "Il Bianco ha rinforzato e4 con f3. Chiudi il centro e inizia la corsa sul lato di re."
-      ],
-      "why": {
-        "1": "Cd7 libera f6 per l’avanzata del pedone f e mantiene il cavallo flessibile. Da d7 può poi sostenere …f5, …c5 o tornare in centro.",
-        "2": "g5 non è una spinta casuale. Prepara …g4 per scuotere f3 e aprire colonne mentre cavalli e donna avanzano dietro i pedoni.",
-        "4": "Se il centro resta chiuso, il bianco non può distrarre il tuo attacco con controgicco centrale. Chiudere con …f4 rende logica la tempesta di pedoni.",
-        "6": "Il re bianco è ancora al centro e lo sviluppo resta dietro i pedoni. Aprire il centro con …c5 ed …e6 trasforma la macchina d’attacco bianca in un bersaglio.",
-        "8": "f4 sigilla il centro: il Bianco non può rispondere alla tua valanga con controgioco centrale. Poi arrivano …g5-g4."
-      },
-      "options": {
-        "4": [
-          "Un centro chiuso rende sicura la corsa sul lato di re",
-          "…f4 libera l’alfiere g7 per usare la grande diagonale",
-          "Il Nero vuole tenere chiusa la colonna f per difendersi"
-        ],
-        "6": [
-          "Colpire il centro con …c5 ed …e6",
-          "Copiare il bianco e spingere il pedone h",
-          "Nascondere per sempre l’alfiere in h8"
-        ]
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
-          "2": "Il Bianco aggiunge spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …g6 e prepari l'alfiere sulla grande diagonale.",
-          "4": "Il Bianco sviluppa e sostiene e4, ma il cavallo blocca il pedone c. Rispondi …Bg7 e punti al centro.",
-          "6": "Il Bianco costruisce un ampio centro e minaccia e5, ma crea una catena bersaglio. Rispondi …d6, frenando l'avanzata.",
-          "8": "Il Bianco sviluppa naturalmente e controlla e5, ma si impegna prima di conoscere la tua rottura centrale. Arrochi prima di sfidare d4.",
-          "10": "Il Bianco sviluppa tranquillamente e mantiene il centro flessibile, ma permette …e5. Colpisci subito prima che i pezzi si coordinino.",
-          "12": "Il Bianco mette il re al sicuro e attende la tua scelta centrale, ma cede l'iniziativa. Rispondi …Nc6, attaccando d4 e e5.",
-          "14": "Il Bianco guadagna spazio e attacca il tuo cavallo, ma chiude il centro e libera la tua marcia di pedoni sul lato di re. Ritira con …Ne7.",
-          "16": "Il Bianco riorienta il cavallo per il gioco sul lato di donna, ma lascia il lato di re meno difeso. Rispondi …Nd7 e prepari …f5.",
-          "18": "Il Bianco sviluppa e sostiene l'avanzata sul lato di donna, ma non ferma la tua rottura. Rispondi …f5 e inizi la caccia al re."
-        }
-      }
-    },
-    "kings-indian-3": {
-      "title": "Trappole dell’indiana di re",
-      "intro": "Le stesse strutture creano tattiche ripetute: difensori sovraccarichi, lunga diagonale, sacrifici di cavallo in e4 e rotture contro il re.",
-      "steps": [
-        "Quando il bianco costruisce il muro Sämisch, non aspettare il matto. …c5 ed …e6 hanno aperto linee mentre il re bianco era ancora centrale e i pezzi arretrati.",
-        "Perché aprire il centro rende meno pericoloso il piano d’attacco del bianco?",
-        "Il bianco gioca Ah6 per cambiare il miglior difensore del tuo re. Punisci subito questa mossa.",
-        "Il centro dei Quattro Pedoni sembra enorme, ma ha pochi difensori. Colpisci il punto più scoperto.",
-        "Un giocatore del London ha appena catturato in e5. Entrambi gli alfieri bianchi sono improvvisamente in pericolo. Incassane uno.",
-        "La valanga sul lato di re è pronta e il bianco è ancora occupato sul lato di donna. Rompi il muro.",
-        "Ricorda la rotta anti-Sämisch dalla prima mossa: arrocco, colpo …c5, poi apertura con …e6.",
-        "I pezzi del London si sono sistemati. Colpisci il centro prima che siano comodi."
-      ],
-      "why": {
-        "1": "Un attacco iniziato prima di completare lo sviluppo taglia in due direzioni. Le linee aperte espongono il re non arroccato e rendono ogni pezzo in presa un gancio tattico.",
-        "2": "Il sacrificio di cavallo devia il difensore. Dh4+ è un attacco doppio: prima scacco, poi la donna cattura l’alfiere esposto in h6.",
-        "3": "Cfxe4 sfrutta il centro troppo esteso. Dopo la ripresa, Af5 inchioda il cavallo sulla donna e i pezzi neri prendono vita sulle linee aperte.",
-        "4": "La ripresa apre la colonna d. Il pedone attacca f4 mentre la donna vede d3: attacco doppio su entrambi gli alfieri, e il bianco non può salvare tutto.",
-        "5": "g3 cambia un pedone per lacerare il rifugio del re. Dopo fxg3, le colonne f e h e le case scure diventano vie di invasione per i pezzi neri.",
-        "7": "e5 sfida l’alfiere del London e crea possibilità tattiche contro entrambi gli alfieri. Il gioco passivo lascia indurire la piramide."
-      },
-      "options": {
-        "1": [
-          "Il re bianco e i pezzi scoperti diventano bersagli",
-          "Le linee aperte danno alle torri bianche più colonne per attaccare",
-          "La maggioranza nera sul lato di donna diventa subito decisiva"
-        ]
-      },
-      "theirNotes": {
-        "6": {
-          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
-          "2": "Il Bianco aggiunge spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …g6 e prepari l'alfiere sulla grande diagonale.",
-          "4": "Il Bianco sviluppa e sostiene e4, ma il cavallo blocca il pedone c. Rispondi …Bg7 e punti al centro.",
-          "6": "Il Bianco costruisce un ampio centro e minaccia e5, ma crea una catena bersaglio. Rispondi …d6, frenando l'avanzata.",
-          "8": "Il Bianco rinforza e4 e costruisce un muro, ma indebolisce le case scure e rallenta lo sviluppo. Arrochi prima di colpire la catena.",
-          "10": "Il Bianco sviluppa e protegge d4, ma rivela presto lo schieramento d'attacco. Rispondi …c5, attaccando la base del muro.",
-          "12": "Il Bianco chiude il centro e conquista spazio, ma crea una catena di pedoni bersaglio evidente. Rispondi …e6 e la mina immediatamente.",
-          "14": "Il Bianco collega i pezzi pesanti e punta il lato di re, ma non può mantenere tutti i pedoni centrali. Rispondi …exd5 e apri le linee.",
-          "16": "Il Bianco riprende e mantiene spazio centrale, ma apre la colonna e per il controgioco. Rispondi …Re8 con pressione immediata."
-        }
-      }
-    },
     "kings-indian-setup": {
       "title": "Costruisci l’Est Indiana dalla prima mossa",
       "intro": "Una posizione di Est Indiana non arriva per caso. Costruiscila con le tue mani dalla prima mossa: guidata, poi a memoria, poi contro cinque sistemi bianchi reali.",
       "steps": [
-        "Ecco il bersaglio: cavallo f6, alfiere g7, re al sicuro, pedoni g6 e d6, poi …e5 e …Cc6. Il Bianco ha spazio; tu hai il contrattacco.",
-        "Gioca la linea principale Classica con le tue mani. Segui le frecce e leggi il perché di ogni mossa nera.",
+        "Ecco il bersaglio, cavallo f6, alfiere g7, re al sicuro, pedoni g6 e d6.",
+        "Gioca la linea principale Classica con le tue mani.",
         "Ora ricostruisci la struttura contro la Classica a memoria, senza aiuto.",
-        "Perché il Nero arrocca prima di lanciare il contrattacco centrale?",
-        "Il Bianco sceglie il muro Sämisch con f3. Stessa corazza, risposta centrale più incisiva.",
+        "Il Bianco sceglie il muro Sämisch con f3.",
         "Ricorda la risposta alla Sämisch dalla prima mossa.",
-        "Il Bianco costruisce il centro dei Quattro Pedoni. Ricorda la rotta del cavallo e il colpo.",
+        "Il Bianco costruisce il centro dei Quattro Pedoni.",
         "Il Bianco fianchetta con calma. Ricorda la struttura flessibile con …Cc6.",
-        "Appare un giocatore del London. Ricorda come la struttura est-indiana lo colpisce.",
-        "Cinque sistemi bianchi, una sola identità nera: …Cf6, …g6, …Ag7, …d6 e prima l’arrocco. Poi colpisci: …e5 contro la Classica, …c5 contro la Sämisch, pressione di pezzi contro il resto."
+        "Appare un giocatore del London.",
+        "Cinque sistemi bianchi, una sola identità nera: …Cf6, …g6, …Ag7, …d6 e prima l’arrocco."
       ],
-      "why": {
-        "3": "L’Est Indiana invita la tensione centrale. Se la posizione si apre con il tuo re ancora al centro, il contrattacco si ritorce contro di te; arrocca prima, poi colpisci."
-      },
-      "options": {
-        "3": [
-          "Il centro può aprirsi, quindi il re deve essere prima al sicuro",
-          "Impedisce che la spinta bianca e4-e5 attacchi il cavallo in f6",
-          "La torre deve arrivare in e8 prima di poter giocare …e5"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Nf6 controlla e4 e sviluppa un pezzo.",
@@ -179,6 +33,14 @@
           "11": "Colpisci d4: il Bianco deve chiudere, cambiare o convivere con la tensione.",
           "13": "Il cavallo pressa d4 ed e5 mantenendo viva l’idea …f5."
         },
+        "3": {
+          "1": "Nf6 controlla e4 e sviluppa un pezzo.",
+          "3": "g6 prepara l’alfiere in g7.",
+          "5": "L’alfiere pressa il centro dalla grande diagonale.",
+          "7": "d6 contiene e5 e prepara il tuo contrattacco …e5.",
+          "9": "Arrocca prima di lanciare il contrattacco centrale.",
+          "11": "Colpisci il centro prima che Dd2 e Ah6 completino la macchina d’attacco."
+        },
         "4": {
           "1": "Nf6 controlla e4 e sviluppa un pezzo.",
           "3": "g6 prepara l’alfiere in g7.",
@@ -193,18 +55,10 @@
           "5": "L’alfiere pressa il centro dalla grande diagonale.",
           "7": "d6 contiene e5 e prepara il tuo contrattacco …e5.",
           "9": "Arrocca prima di lanciare il contrattacco centrale.",
-          "11": "Colpisci il centro prima che Dd2 e Ah6 completino la macchina d’attacco."
-        },
-        "6": {
-          "1": "Nf6 controlla e4 e sviluppa un pezzo.",
-          "3": "g6 prepara l’alfiere in g7.",
-          "5": "L’alfiere pressa il centro dalla grande diagonale.",
-          "7": "d6 contiene e5 e prepara il tuo contrattacco …e5.",
-          "9": "Arrocca prima di lanciare il contrattacco centrale.",
           "11": "Il cavallo va verso c5 per attaccare il pedone e4 troppo esteso.",
           "13": "Contesta il grande centro prima che lo spazio bianco diventi permanente."
         },
-        "7": {
+        "6": {
           "1": "Nf6 controlla e4 e sviluppa un pezzo.",
           "3": "g6 prepara l’alfiere in g7.",
           "5": "L’alfiere pressa il centro dalla grande diagonale.",
@@ -212,7 +66,7 @@
           "9": "d6 contiene e5 e prepara il tuo contrattacco …e5.",
           "11": "Sviluppa verso d4 ed e5; la rottura aspetterà un bersaglio reale."
         },
-        "8": {
+        "7": {
           "1": "Nf6 controlla e4 e sviluppa un pezzo.",
           "3": "g6 prepara l’alfiere in g7.",
           "5": "L’alfiere pressa il centro dalla grande diagonale.",
@@ -224,25 +78,33 @@
       },
       "theirNotes": {
         "1": {
-          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
+          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso.",
           "2": "Il Bianco aggiunge spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …g6 e prepari l'alfiere sulla grande diagonale.",
           "4": "Il Bianco sviluppa e sostiene e4, ma il cavallo blocca il pedone c. Rispondi …Bg7 e punti al centro.",
           "6": "Il Bianco costruisce un ampio centro e minaccia e5, ma crea una catena bersaglio. Rispondi …d6, frenando l'avanzata.",
           "8": "Il Bianco sviluppa naturalmente e controlla e5, ma si impegna prima di conoscere la tua rottura centrale. Arrochi prima di sfidare d4.",
           "10": "Il Bianco sviluppa tranquillamente e mantiene il centro flessibile, ma permette …e5. Colpisci subito prima che i pezzi si coordinino.",
-          "12": "Il Bianco mette il re al sicuro e attende la tua scelta centrale, ma cede l'iniziativa. Rispondi …Nc6, attaccando d4 e e5."
+          "12": "Il Bianco mette il re al sicuro e attende la tua scelta centrale, ma cede l'iniziativa."
         },
         "2": {
-          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
+          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso.",
           "2": "Il Bianco aggiunge spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …g6 e prepari l'alfiere sulla grande diagonale.",
           "4": "Il Bianco sviluppa e sostiene e4, ma il cavallo blocca il pedone c. Rispondi …Bg7 e punti al centro.",
           "6": "Il Bianco costruisce un ampio centro e minaccia e5, ma crea una catena bersaglio. Rispondi …d6, frenando l'avanzata.",
           "8": "Il Bianco sviluppa naturalmente e controlla e5, ma si impegna prima di conoscere la tua rottura centrale. Arrochi prima di sfidare d4.",
           "10": "Il Bianco sviluppa tranquillamente e mantiene il centro flessibile, ma permette …e5. Colpisci subito prima che i pezzi si coordinino.",
-          "12": "Il Bianco mette il re al sicuro e attende la tua scelta centrale, ma cede l'iniziativa. Rispondi …Nc6, attaccando d4 e e5."
+          "12": "Il Bianco mette il re al sicuro e attende la tua scelta centrale, ma cede l'iniziativa."
+        },
+        "3": {
+          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso.",
+          "2": "Il Bianco aggiunge spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …g6 e prepari l'alfiere sulla grande diagonale.",
+          "4": "Il Bianco sviluppa e sostiene e4, ma il cavallo blocca il pedone c. Rispondi …Bg7 e punti al centro.",
+          "6": "Il Bianco costruisce un ampio centro e minaccia e5, ma crea una catena bersaglio. Rispondi …d6, frenando l'avanzata.",
+          "8": "Il Bianco rinforza e4 e costruisce un muro, ma indebolisce le case scure e rallenta lo sviluppo. Arrochi prima di colpire la catena.",
+          "10": "Il Bianco sviluppa e protegge d4, ma rivela presto lo schieramento d'attacco. Rispondi …c5, attaccando la base del muro."
         },
         "4": {
-          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
+          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso.",
           "2": "Il Bianco aggiunge spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …g6 e prepari l'alfiere sulla grande diagonale.",
           "4": "Il Bianco sviluppa e sostiene e4, ma il cavallo blocca il pedone c. Rispondi …Bg7 e punti al centro.",
           "6": "Il Bianco costruisce un ampio centro e minaccia e5, ma crea una catena bersaglio. Rispondi …d6, frenando l'avanzata.",
@@ -250,39 +112,81 @@
           "10": "Il Bianco sviluppa e protegge d4, ma rivela presto lo schieramento d'attacco. Rispondi …c5, attaccando la base del muro."
         },
         "5": {
-          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
-          "2": "Il Bianco aggiunge spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …g6 e prepari l'alfiere sulla grande diagonale.",
-          "4": "Il Bianco sviluppa e sostiene e4, ma il cavallo blocca il pedone c. Rispondi …Bg7 e punti al centro.",
-          "6": "Il Bianco costruisce un ampio centro e minaccia e5, ma crea una catena bersaglio. Rispondi …d6, frenando l'avanzata.",
-          "8": "Il Bianco rinforza e4 e costruisce un muro, ma indebolisce le case scure e rallenta lo sviluppo. Arrochi prima di colpire la catena.",
-          "10": "Il Bianco sviluppa e protegge d4, ma rivela presto lo schieramento d'attacco. Rispondi …c5, attaccando la base del muro."
-        },
-        "6": {
-          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
+          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso.",
           "2": "Il Bianco aggiunge spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …g6 e prepari l'alfiere sulla grande diagonale.",
           "4": "Il Bianco sviluppa e sostiene e4, ma il cavallo blocca il pedone c. Rispondi …Bg7 e punti al centro.",
           "6": "Il Bianco costruisce un ampio centro e minaccia e5, ma crea una catena bersaglio. Rispondi …d6, frenando l'avanzata.",
           "8": "Il Bianco prende il massimo spazio e minaccia e5, ma la valanga di pedoni è fragile. Arrochi prima di attaccarne la base.",
-          "10": "Il Bianco sviluppa e sostiene e5, ma lascia l'enorme centro dipendente dai pezzi. Rispondi …Na6, puntando a c5 prima di …e5.",
+          "10": "Il Bianco sviluppa e sostiene e5, ma lascia l'enorme centro dipendente dai pezzi.",
           "12": "Il Bianco sviluppa e prepara l'arrocco, ma ti concede un tempo in più. Rispondi …e5 e sfidi l'ampio centro."
         },
-        "7": {
-          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
+        "6": {
+          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso.",
           "2": "Il Bianco aggiunge spazio sul lato di donna e controlla d5, ma indebolisce d4. Rispondi …g6 e prepari l'alfiere sulla grande diagonale.",
           "4": "Il Bianco sviluppa in modo flessibile ed evita di impegnare il centro, ma permette il tuo guscio. Rispondi …Bg7 senza temere ancora e4.",
-          "6": "Il Bianco imita il tuo fianchetto e controlla la grande diagonale, ma ti concede tempo per lo sviluppo. Arrocca prima di scegliere la rottura centrale.",
+          "6": "Il Bianco imita il tuo fianchetto e controlla la grande diagonale, ma ti concede tempo per lo sviluppo.",
           "8": "Il Bianco completa la struttura sulla grande diagonale, ma non ha ancora un centro ampio. Rispondi …d6 e tieni disponibili …e5 e …c5.",
-          "10": "Il Bianco arrocca in una posizione flessibile, ma la mancanza di tensione centrale ti dà libertà. Rispondi …Nc6 e metti pressione su d4."
+          "10": "Il Bianco arrocca in una posizione flessibile, ma la mancanza di tensione centrale ti dà libertà."
         },
-        "8": {
-          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso. Rispondi …Nf6 e lotti per e4.",
-          "2": "Il Bianco sviluppa fuori dalla catena di pedoni e punta c7, ma rinuncia alle ambizioni centrali. Rispondi …g6 e costruisci la struttura dell'Est Indiana.",
+        "7": {
+          "0": "Il Bianco conquista il centro e apre la strada all'alfiere campiere, ma ti concede un bersaglio fisso.",
+          "2": "Il Bianco sviluppa fuori dalla catena di pedoni e punta c7, ma rinuncia alle ambizioni centrali.",
           "4": "Il Bianco consolida d4 e mantiene la struttura sicura, ma gioca senza ambizione centrale. Rispondi …Bg7 e prepari …e5.",
           "6": "Il Bianco sviluppa verso il lato di re e punta h7, ma non contende e4 con forza. Rispondi …d6, preparando …e5.",
           "8": "Il Bianco rinforza d4 nella solita piramide, ma cede un tempo al tuo sviluppo. Arrocca prima di rompere con …e5.",
           "10": "Il Bianco sviluppa e difende e5, ma la struttura London resta passiva. Rispondi …Nc6 e aumenti la pressione su d4.",
           "12": "Il Bianco completa lo schieramento tranquillo, ma i cavalli non controllano abbastanza e5. Rispondi …e5, cogliendo la rottura liberatoria."
         }
+      }
+    },
+    "kings-indian-1": {
+      "title": "Indiana di re: il contraccolpo",
+      "intro": "Il nero lascia costruire un grande centro al bianco, poi lo attacca con pezzi e spinte. Impara la struttura, il colpo e5 e la manovra del cavallo.",
+      "steps": [
+        "Cf6 controlla già e4. Poi g6 prepara l’alfiere in g7.",
+        "Scegli la mossa flessibile del cavallo che punta a c5.",
+        "Metti al sicuro l’avamposto prima di continuare.",
+        "a5 impedisce b4 alla radice."
+      ],
+      "why": {
+        "1": "Ca6 sembra strano, ma il cavallo va davvero in c5. Da lì attacca e4, e …a5 impedirà a b4 di cacciarlo.",
+        "2": "a5 impedisce b4 alla radice. Il cavallo resta in c5, attacca e4 e mantiene pressione centrale."
+      }
+    },
+    "kings-indian-2": {
+      "title": "I piani dell’indiana di re",
+      "intro": "Quando il centro si chiude, la scacchiera indica dove attaccare. Impara la tempesta f5-f4-g5, la corsa bianca sul lato di donna e quando colpire il centro.",
+      "steps": [
+        "Regola del centro chiuso: attacca dove punta la catena di pedoni.",
+        "Prepara la spinta principale senza bloccare i tuoi pezzi.",
+        "Avvia la valanga di pedoni.",
+        "Chiudi il centro e inizia la corsa sul lato di.",
+        "f4 sigilla il centro: il Bianco non può rispondere alla tua valanga con controgioco centrale."
+      ],
+      "why": {
+        "1": "Cd7 libera f6 per l’avanzata del pedone f e mantiene il cavallo flessibile. Da d7 può poi sostenere …f5, …c5 o tornare in centro.",
+        "2": "g5 non è una spinta casuale. Prepara …g4 per scuotere f3 e aprire colonne mentre cavalli e donna avanzano dietro i pedoni.",
+        "3": "f4 sigilla il centro: il Bianco non può rispondere alla tua valanga con controgioco centrale. Poi arrivano …g5-g4."
+      }
+    },
+    "kings-indian-3": {
+      "title": "Trappole dell’indiana di re",
+      "intro": "Le stesse strutture creano tattiche ripetute: difensori sovraccarichi, lunga diagonale, sacrifici di cavallo in e4 e rotture contro il re.",
+      "steps": [
+        "Quando il bianco costruisce il muro Sämisch, non aspettare il matto.",
+        "Punisci subito questa mossa.",
+        "Colpisci il punto più scoperto.",
+        "Incassane uno.",
+        "Rompi il muro.",
+        "Colpisci il centro prima che siano comodi.",
+        "e5 sfida l’alfiere del London e crea possibilità tattiche contro entrambi gli alfieri."
+      ],
+      "why": {
+        "1": "Il sacrificio di cavallo devia il difensore. Dh4+ è un attacco doppio: prima scacco, poi la donna cattura l’alfiere esposto in h6.",
+        "2": "Cfxe4 sfrutta il centro troppo esteso. Dopo la ripresa, Af5 inchioda il cavallo sulla donna e i pezzi neri prendono vita sulle linee aperte.",
+        "3": "La ripresa apre la colonna d. Il pedone attacca f4 mentre la donna vede d3: attacco doppio su entrambi gli alfieri, e il bianco non può salvare tutto.",
+        "4": "g3 cambia un pedone per lacerare il rifugio del re. Dopo fxg3, le colonne f e h e le case scure diventano vie di invasione per i pezzi neri.",
+        "5": "e5 sfida l’alfiere del London e crea possibilità tattiche contro entrambi gli alfieri. Il gioco passivo lascia indurire la piramide."
       }
     }
   },

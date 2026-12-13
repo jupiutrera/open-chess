@@ -4,33 +4,16 @@
       "title": "Buduj Trompowskiego od pierwszego ruchu",
       "intro": "Nie ucz się na pamięć ruchu gońca — naucz się pytania, które zadaje. Zagraj główną linię …Se4 ręcznie, a potem powtórz strukturalne warianty po …d5 i …g6.",
       "steps": [
-        "To jest główny układ Trompowskiego. Czarne goniły twojego gońca przez …Se4, ale f3 kopnęło skoczka z powrotem, a e3 przygotowało przełom e4. Ty straciłeś czas gońcem; czarne straciły czas skoczkiem. Teraz zbuduj to sam.",
+        "Bargain Trompowsky’ego: pościg …Ce4, kopnięcie f3, przygotowane e4.",
         "Zagraj główną linię …Se4 — podążaj za strzałkami i powodami.",
         "Teraz z pamięci. To samo pytanie, ta sama walka o tempo, bez strzałek.",
-        "Czarne atakują twojego gońca przez …Se4. Dlaczego Gf4 jest właściwym odwrotem?",
-        "Czarne ignorują atak przez …d5. Dlaczego Gxf6 jest prawdziwym pomysłem Trompowskiego, a nie bezmyślną wymianą?",
         "Czarne cię ignorują przez …d5. Podążaj za strzałkami i zadaj strukturalne uszkodzenie.",
         "Strukturalny wariant …d5 z pamięci.",
         "Czarne przygotowują fianchetto przez …g6. Podążaj za strzałkami: bierz, zanim struktura ucieknie.",
         "Strukturalny wariant …g6 z pamięci.",
-        "Zbudowałeś teraz trzy podstawowe kształty: pościg i kopnięcie po …Se4, strukturalne uszkodzenie po …d5 oraz strukturalne uszkodzenie przed fianchettem po …g6. Wspólnym wątkiem nie jest „weź wszystko” — jest sprawianie, by czarne płaciły konkretną cenę za każdą odpowiedź."
+        "Trzy ceny: tempo po …Ce4, szkody po …d5/…g6."
       ],
-      "why": {
-        "3": "Gf4 oddaje grunt bez oddawania aktywności. Goniec kontroluje e5, w niektórych liniach może wrócić na g5, a co najważniejsze, f3 następnym ruchem pyta czarne, czy przygoda skoczka była warta dwóch ruchów.",
-        "4": "Para gońców to prawdziwa cena, więc zbicie potrzebuje prawdziwej nagrody. Tutaj nagrodą jest struktura: zdwojone pionki f, mniej elastyczne schronienie króla i ustalona struktura centralna, którą później uderzysz przez c4."
-      },
-      "options": {
-        "3": [
-          "Utrzymuje gońca aktywnym, obserwuje e5 i pozwala f3 odzyskać tempo",
-          "Bron bezpośrednio pionka d4, więc białe nigdy nie muszą martwić się o centrum",
-          "Przygotowuje zbicie skoczka e4, nim czarne będą mogły go wesprzeć"
-        ],
-        "4": [
-          "Skoczek był w pułapce, więc białe po prostu wygrywają figurę",
-          "Białe wymieniają gońca za skoczka tylko dlatego, że zdwojone pionki f i osłabione schronienie króla to trwałe uszkodzenie",
-          "Białe muszą handlować, nim czarne zagrają …h6 i uwięzią gońca"
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "0": "Najpierw zajmij przestrzeń centralną. d4 zwalnia też c1, więc ciemnopolowy goniec może natychmiast zadać swoje pytanie.",
@@ -46,25 +29,25 @@
           "6": "Kopnij skoczka przez f3. Nie tylko przesuwasz pionka: odzyskujesz tempo, które czarne próbowały ukraść przez …Se4, i przygotowujesz e4.",
           "8": "Wspieraj d4 i otwórz jasnopolowego gońca. Centrum wygląda skromnie, ale f3 plus e3 oznacza, że e4 jest teraz prawdziwym planem."
         },
+        "3": {
+          "0": "Zacznij od d4. Trompowski wciąż zaczyna od zajęcia centrum.",
+          "2": "Gg5 stawia pytanie, nim czarne będą na nie gotowe. …d5 ignoruje atak, więc teraz wymiana jest prawdziwa.",
+          "4": "Bierz na f6. Oddajesz parę gońców, ale zdwojone pionki f są trwałym celem, a schronienie czarnego króla jest mniej elastyczne.",
+          "6": "Trzymaj się solidnie przez e3. Uszkodzenie nie ucieknie; najpierw chroń d4, potem użyj c4, by zaatakować ustalony punkt d5."
+        },
+        "4": {
+          "0": "Zacznij od d4. Trompowski wciąż zaczyna od zajęcia centrum.",
+          "2": "Gg5 stawia pytanie, nim czarne będą na nie gotowe. …d5 ignoruje atak, więc teraz wymiana jest prawdziwa.",
+          "4": "Bierz na f6. Oddajesz parę gońców, ale zdwojone pionki f są trwałym celem, a schronienie czarnego króla jest mniej elastyczne.",
+          "6": "Trzymaj się solidnie przez e3. Uszkodzenie nie ucieknie; najpierw chroń d4, potem użyj c4, by zaatakować ustalony punkt d5."
+        },
         "5": {
-          "0": "Zacznij od d4. Trompowski wciąż zaczyna od zajęcia centrum.",
-          "2": "Gg5 stawia pytanie, nim czarne będą na nie gotowe. …d5 ignoruje atak, więc teraz wymiana jest prawdziwa.",
-          "4": "Bierz na f6. Oddajesz parę gońców, ale zdwojone pionki f są trwałym celem, a schronienie czarnego króla jest mniej elastyczne.",
-          "6": "Trzymaj się solidnie przez e3. Uszkodzenie nie ucieknie; najpierw chroń d4, potem użyj c4, by zaatakować ustalony punkt d5."
-        },
-        "6": {
-          "0": "Zacznij od d4. Trompowski wciąż zaczyna od zajęcia centrum.",
-          "2": "Gg5 stawia pytanie, nim czarne będą na nie gotowe. …d5 ignoruje atak, więc teraz wymiana jest prawdziwa.",
-          "4": "Bierz na f6. Oddajesz parę gońców, ale zdwojone pionki f są trwałym celem, a schronienie czarnego króla jest mniej elastyczne.",
-          "6": "Trzymaj się solidnie przez e3. Uszkodzenie nie ucieknie; najpierw chroń d4, potem użyj c4, by zaatakować ustalony punkt d5."
-        },
-        "7": {
           "0": "To samo roszczenie centralne. Nie zmieniaj pierwszego ruchu tylko dlatego, że czarne mogą fianchettować.",
           "2": "Gg5 wciąż jest sednem. …g6 czarnych mówi, że struktura jest mniej ważna niż ukończenie fianchetta.",
           "4": "Bierz natychmiast. Ponieważ pionek e musi odbić, czarne dostają zdwojone pionki f, nim goniec fianchetta w ogóle dotrze na g7.",
           "6": "Konsoliduj przez e3. Przeciw uszkodzonej strukturze chcesz stabilnego centrum, szybkiego rozwoju i późniejszej presji c4."
         },
-        "8": {
+        "6": {
           "0": "To samo roszczenie centralne. Nie zmieniaj pierwszego ruchu tylko dlatego, że czarne mogą fianchettować.",
           "2": "Gg5 wciąż jest sednem. …g6 czarnych mówi, że struktura jest mniej ważna niż ukończenie fianchetta.",
           "4": "Bierz natychmiast. Ponieważ pionek e musi odbić, czarne dostają zdwojone pionki f, nim goniec fianchetta w ogóle dotrze na g7.",
@@ -84,22 +67,22 @@
           "5": "Czarne zajmują d5 i dają skoczkowi pole odwrotu, ale ustalają centralny cel dla twojego przełomu e4.",
           "7": "Skoczek cofa się na f6. Czarne mają solidne centrum, ale ty zyskałeś czas na przygotowanie e4."
         },
+        "3": {
+          "1": "Czarne rozwijają się i zatrzymują e4, ale akceptują, że skoczek może stać się celem strukturalnym.",
+          "3": "Czarne zajmują centrum i ignorują twoje zagrożenie. W zamian czarne mają nadzieję, że para gońców i masa centralna będą ważniejsze niż uszkodzenie.",
+          "5": "Czarne odbijają ku centrum pionkiem g. Pionek kontroluje e5, ale struktura linii f i schronienie króla są osłabione."
+        },
+        "4": {
+          "1": "Czarne rozwijają się i zatrzymują e4, ale akceptują, że skoczek może stać się celem strukturalnym.",
+          "3": "Czarne zajmują centrum i ignorują twoje zagrożenie. W zamian czarne mają nadzieję, że para gońców i masa centralna będą ważniejsze niż uszkodzenie.",
+          "5": "Czarne odbijają ku centrum pionkiem g. Pionek kontroluje e5, ale struktura linii f i schronienie króla są osłabione."
+        },
         "5": {
-          "1": "Czarne rozwijają się i zatrzymują e4, ale akceptują, że skoczek może stać się celem strukturalnym.",
-          "3": "Czarne zajmują centrum i ignorują twoje zagrożenie. W zamian czarne mają nadzieję, że para gońców i masa centralna będą ważniejsze niż uszkodzenie.",
-          "5": "Czarne odbijają ku centrum pionkiem g. Pionek kontroluje e5, ale struktura linii f i schronienie króla są osłabione."
-        },
-        "6": {
-          "1": "Czarne rozwijają się i zatrzymują e4, ale akceptują, że skoczek może stać się celem strukturalnym.",
-          "3": "Czarne zajmują centrum i ignorują twoje zagrożenie. W zamian czarne mają nadzieję, że para gońców i masa centralna będą ważniejsze niż uszkodzenie.",
-          "5": "Czarne odbijają ku centrum pionkiem g. Pionek kontroluje e5, ale struktura linii f i schronienie króla są osłabione."
-        },
-        "7": {
           "1": "Czarne rozwijają skoczka i utrzymują elastyczną pozycję, ale jeszcze nie ujawniają, jak centrum zostanie zbudowane.",
           "3": "Czarne przygotowują fianchetto i ignorują atak na f6. Ciemne pola wokół króla zyskują strażnika, ale skoczek zostaje porzucony.",
           "5": "Pionek e odbija, bo goniec nie może. Czarne zachowują wpływ centralny, ale zdwojone pionki f są ustalone, nim zacznie się rozwój."
         },
-        "8": {
+        "6": {
           "1": "Czarne rozwijają skoczka i utrzymują elastyczną pozycję, ale jeszcze nie ujawniają, jak centrum zostanie zbudowane.",
           "3": "Czarne przygotowują fianchetto i ignorują atak na f6. Ciemne pola wokół króla zyskują strażnika, ale skoczek zostaje porzucony.",
           "5": "Pionek e odbija, bo goniec nie może. Czarne zachowują wpływ centralny, ale zdwojone pionki f są ustalone, nim zacznie się rozwój."
@@ -110,42 +93,39 @@
       "title": "Plany Trompowskiego: centrum i struktura",
       "intro": "Pytanie otwarcia to tylko początek. Naucz się, kiedy budować f3–e4, jak c4 atakuje uszkodzone struktury pionkowe, dlaczego przypięcie po …e6 ma znaczenie i dlaczego b2 jest ceną wypadnięcia gońca.",
       "steps": [
-        "f3 plus e3 to nieładny kształt, ale ma cel: e4. Pionek f wspiera przełom, podczas gdy pionek d4 utrzymuje drugi przyczółek centralny. Nie pędź z e4 w taktykę; przygotuj je i spraw, by czarne się nim martwiły.",
-        "Po Gxf6 i …gxf6 struktura jest ustalona. c4 to naturalny łom: atakuje d5, nim czarne zdążą zorganizować …c6, a każda wymiana pozostawia uszkodzone pionki f w bardziej otwartej pozycji.",
+        "f3 plus e3 przygotowuje e4: wspieraj przełom, nie forsuj go.",
         "Czarne rozwinęły gońca i zaufały uszkodzonej strukturze. Uderz teraz w ustalone centrum.",
-        "Gdy czarne zagrają …e6, pole e7 staje się puste. Teraz goniec na g5 przypina skoczka f6 do hetmana na d8. To nie jest absolutne przypięcie do króla, ale potężna taktyczna smycz.",
         "Pionek e czarnych opuścił e7, więc skoczek jest przypięty do hetmana. Bierz centrum.",
-        "Czarne mogą uniknąć zdwojonych pionków, odbijając hetmanem. To nie katastrofa dla ciebie: e4 dało przestrzeń centralną, a Sc3 rozwija się, podczas gdy czarny hetman może stać się celem po e5 lub d5.",
-        "Goniec Trompowskiego opuszcza c1, więc b2 traci naturalnego obrońcę. …c5 i …Hb6 czarnych to nie przypadkowe ataki: pytają, czy będziesz bronił pionka, czy sprzedasz go za rozwój i szerokie centrum.",
-        "Pamiętaj o koszcie f3: skoczek z g1 nie może już używać ulubionego pola. Często musi iść na e2 lub h3. Graj f3, bo wygrywa tempo i wspiera e4 — nigdy dlatego, że jest automatyczne."
+        "e4 z zabezpieczonym przypięciem: centrum wzięte bezpiecznie."
       ],
       "why": {
-        "2": "c4! jest sednem całej wymiany na f6. Nie chwytasz pionka; kwestionujesz d5, podczas gdy gońce czarnych wciąż są nieskoordynowane. Uszkodzenie strukturalne liczy się tylko, jeśli je atakujesz.",
-        "4": "e4! natychmiast wykorzystuje przypięcie. Skoczek w teorii atakuje pionka, ale zbicie go wciąga czarne w pułapkę hetman za figurę, którą zobaczysz na poziomie taktycznym."
-      }
+        "1": "c4! to sens wymiany na f6: pytaj o d5, póki gońce czarnych są nieskoordynowane. Szkody strukturalne liczą się tylko, gdy je atakujesz.",
+        "2": "e4! natychmiast wykorzystuje przypięcie. Skoczek w teorii atakuje pionka, ale zbicie go wciąga czarne w pułapkę hetman za figurę, którą zobaczysz na poziomie taktycznym."
+      },
+      "notes": {},
+      "theirNotes": {}
     },
     "trompowsky-2": {
       "title": "Pułapki Trompowskiego: chciwość i luźni królowie",
       "intro": "Taktyki Trompowskiego pojawiają się, gdy czarne chwytają materiał zbyt wcześnie, otwierają centrum przed rozwojem albo roszują za uszkodzonymi pionkami. Naucz się wyzwalaczy i dokładnych kar.",
       "steps": [
-        "…Sxc3 wygląda sprytnie, bo podwaja twoje pionki c. Patrz głębiej: bxc3 otwiera linię b, wzmacnia centrum, a czarne zużyły trzy ruchy skoczka, by wymienić jedną rozwiniętą figurę.",
+        "…Cxc3 podwaja cię, ale bxc3 otwiera linię b i centruje.",
         "Hetman czarnych chwycił c3 z szachem. Zablokuj go w sposób, który atakuje hetmana, a potem kontynuuj polowanie.",
-        "Po f3 i e3 czarne często chcą wyzwalającego przełomu …e5. Tutaj jest przedwczesny: goniec na f4 już kontroluje e5, a czarny król wciąż jest w centrum. Przełom centralny trzeba przygotować, a nie wymarzyć do istnienia.",
         "Czarne właśnie otworzyły centrum zbyt wcześnie przez …e5. Zbierz centralnego pionka.",
-        "Zdwojone pionki f to nie tylko słabości końcówkowe. Jeśli czarne roszują za nimi, schronienie króla jest już pęknięte. Twój hetman może użyć h5, nim czarne figury się zreorganizują.",
         "Czarne roszowały do uszkodzonej struktury linii f. Zacznij atak i bądź gotowy odbić na c4.",
-        "Pionek e4 jest chroniony geometrią, nie innym pionkiem. Jeśli przypięty skoczek go zbije, twój goniec może przebyć f6 i wziąć hetmana na d8. Czarne mogą odbić królem — ale wtedy i król, i skoczek e4 są celami.",
         "Czarne wzięły zatrutego pionka e4 przypiętym skoczkiem. Obnaż hetmana i atakuj uwięzionego skoczka.",
-        "Pionek b2 też może być zatruty. Hetman czarnych wygrywa materiał, ale opuszcza dom, podczas gdy twoje centrum jest szerokie, a figury gotowe. Nie panikuj: użyj zbicia jako zegara przeciw hetmanowi.",
-        "Czarne chwyciły b2. Cofnij się z zyskiem tempa, a potem zbuduj szerokie centrum, za które zapłacił wypad hetmana."
+        "Czarne chwyciły b2. Cofnij się z zyskiem tempa, a potem zbuduj szerokie centrum, za które zapłacił wypad hetmana.",
+        "Szerokie centrum kupione: rajd hetmana zapłacony tempami."
       ],
       "why": {
-        "1": "Hd2! blokuje i atakuje naraz. Jeśli hetman zachłannie zje wieżę a1, Hd1! atakuje go ponownie i czarne muszą wybrać między przegraną wymianą hetmanów a kolejną stratą czasu. Pionek c był przynętą na rozwój.",
-        "3": "Gxe5! po prostu wygrywa pionka, bo nic na e5 nie może odbić. Dlatego Gf4 był aktywnym odwrotem: goniec nie ukrył się przed …Se4; przeszedł na dokładną przekątną, która karze nieostrożne przełomy centralne.",
-        "5": "Hh5! natychmiast atakuje kruchą stronę królewską. Jeśli czarne użyją …dxc4, by szukać kontrgry, Gxc4 odbija z tempem na f7 i dopełnia atakujące ustawienie.",
-        "7": "Gxd8! wykorzystuje przypięcie. Po …Rxd8 czarny król stracił schronienie, a Sd2 atakuje wysuniętego skoczka, nim zdąży uciec. Tymczasowe chwycenie pionka przez czarne staje się katastrofą bezpieczeństwa króla i rozwoju.",
-        "9": "Gd2! rozwija się, uderzając hetmana. Po jej odwrocie f4 wspiera centrum i przygotowuje e4. Masz pionka mniej, ale jesteś do przodu w czasie, przestrzeni i celach — dokładnie układ Trompowskiego."
-      }
+        "1": "Re2! schodzi z przekątnej i zostawia hetmana na c3. Ignoruj przynętę: rozwijaj, roszuj i poluj na hetmana poza grą.",
+        "2": "Bxe5! wygrywa piona: na e5 nie ma odzyskania. Dlatego Bf4 był aktywny — dokładna przekątna karząca niedbałe przełomy.",
+        "3": "Hh5! natychmiast atakuje kruchą stronę królewską. Jeśli czarne użyją …dxc4, by szukać kontrgry, Gxc4 odbija z tempem na f7 i dopełnia atakujące ustawienie.",
+        "4": "Bxd8! wykorzystuje przypięcie. Po …Kxd8 król traci osłonę, Cd2 uderza odizolowanego skoczka. Złapanie piona staje się katastrofą bezpieczeństwa króla.",
+        "5": "Bd2! rozwija się, uderzając hetmana; po odwrocie f4 wspiera centrum ku e4. Pion mniej, ale tempo i przestrzeń w plusie."
+      },
+      "notes": {},
+      "theirNotes": {}
     }
   },
   "systems": {

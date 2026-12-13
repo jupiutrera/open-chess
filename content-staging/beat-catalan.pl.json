@@ -1,281 +1,185 @@
 {
- "lessons": {
-  "beat-catalan-setup": {
-   "title": "Spotkaj katalońską już od pierwszego posunięcia",
-   "intro": "Katalońska to system z fianchetto: białe oddają c4, by otworzyć długą przekątną. Twoja odpowiedź: weź piona, oddaj go na własnych warunkach i wymień gońca g2 ruchem ...Gc6",
-   "steps": [
-    "Modelowa pozycja katalońskiej: przyjąłeś c4, bezpiecznie się rozwijasz, a goniec na c6 walczy z gońcem g2 białych. Białe mają przestrzeń; ty masz zdrowszą strukturę i przełom ...c5",
-    "Zagraj główną linię otwartej katalońskiej. Kieruj się przesłankami: przyjmij c4, zrób roszadę, a potem walcz o długą przekątną",
-    "Otwarta katalońska z pamięci",
-    "Dlaczego czarne grają ...a6 przed ...b5?",
-    "Białe grają najpierw Sf3. Ten sam schemat działa: ...d5, ...Ge7, roszada, potem ...dxc4",
-    "Katalońska po Sf3 z pamięci",
-    "Białe grają a4, by zatrzymać ...b5. Z pamięci: uderz w centrum ruchem ...c5",
-    "Białe skaczą na e5. Z pamięci: ...Sc6, a kolumna b jest twoją kompensacją",
-    "Cztery drogi, jedna zasada: przyjmij c4, rozwijaj się i walcz o długą przekątną. Jeśli białe zatrzymają ...b5, uderz w środek ruchem ...c5. Jeśli białe skoczą na e5, wymień i wykorzystaj kolumnę b."
-   ],
-   "why": {
-    "3": "...a6 wspiera ...b5 i zostawia pionowi c4 pole odwrotu, jeśli a4 białych go zaatakuje. Bez ...a6 ruch ...b5 może zostać zablokowany przez a4, a łańcuch pionów się rozpada"
-   },
-   "options": {
-    "3": [
-     "Przygotowuje ...b5 i zostawia pionowi c4 pole odwrotu",
-     "Uwalnia a6 dla wieży, która następnie przechodzi po szóstej linii",
-     "To ruch czekający, który zmusza białe do wcześniejszego przesunięcia hetmana"
-    ]
-   },
-   "notes": {
-    "1": {
-     "1": "Rozwijaj się i utrzymuj centrum elastycznie. Przeciw katalońskiej musisz wcześnie zdecydować: wziąć c4 czy pozostać solidnym",
-     "3": "Uwolnij gońca f8 i przygotuj ...d5. Długa przekątna katalońskiej jest prawdziwym polem walki",
-     "5": "Zajmij centrum. Ustawienie g3 i Gg2 białych jest wymierzone w ten łańcuch pionów, więc nadaj mu konkretny kształt",
-     "7": "Przyjmij piona. Białe odzyskają go, ale odbicie kosztuje tempo i umożliwia twoje plany ...b5 i ...c5",
-     "9": "Solidnie i elastycznie. ...Gb4+ jest ostrzejsze, ale ...Ge7 zabezpiecza króla i wspiera ...c5",
-     "11": "Zabezpiecz króla, nim centrum się otworzy. Hetman białych zmierza na c2, więc nie zwlekaj",
-     "13": "Przygotuj ...b5 i zostaw pionowi c4 możliwość odwrotu. To standardowy plan w otwartej katalońskiej",
-     "15": "Goniec zmierza na c6, by walczyć z gońcem g2. Nie zostawiaj go biernego na c8",
-     "17": "Wymień gońca z długiej przekątnej. Główna atakująca bierka białych zniknie, a twój przełom ...c5 zyska siłę"
+  "lessons": {
+    "beat-catalan-setup": {
+      "title": "Spotkaj katalońską już od pierwszego posunięcia",
+      "intro": "Katalońska to system z fianchetto: białe oddają c4, by otworzyć długą przekątną. Twoja odpowiedź: weź piona, oddaj go na własnych warunkach i wymień gońca g2 ruchem ...Gc6",
+      "steps": [
+        "Modelowa pozycja katalońskiej, przyjąłeś c4, bezpiecznie się rozwijasz.",
+        "Zagraj główną linię otwartej katalońskiej.",
+        "Otwarta katalońska z pamięci",
+        "Białe grają najpierw Sf3.",
+        "Katalońska po Sf3 z pamięci",
+        "Białe grają a4, by zatrzymać ...b5.",
+        "Białe skaczą na e5.",
+        "Cztery drogi, jedna zasada: przyjmij c4, rozwijaj się i walcz o długą przekątną."
+      ],
+      "notes": {
+        "1": {
+          "1": "Rozwijaj się i utrzymuj centrum elastycznie. Przeciw katalońskiej musisz wcześnie zdecydować: wziąć c4 czy pozostać solidnym",
+          "3": "Uwolnij gońca f8 i przygotuj ...d5. Długa przekątna katalońskiej jest prawdziwym polem walki",
+          "5": "Zajmij centrum. Ustawienie g3 i Gg2 białych jest wymierzone w ten łańcuch pionów, więc nadaj mu konkretny kształt",
+          "7": "Przyjmij piona. Białe odzyskają go, ale odbicie kosztuje tempo i umożliwia twoje plany ...b5 i ...c5",
+          "9": "Solidnie i elastycznie. ...Gb4+ jest ostrzejsze, ale ...Ge7 zabezpiecza króla i wspiera ...c5",
+          "11": "Zabezpiecz króla, nim centrum się otworzy. Hetman białych zmierza na c2, więc nie zwlekaj",
+          "13": "Przygotuj ...b5 i zostaw pionowi c4 możliwość odwrotu. To standardowy plan w otwartej katalońskiej",
+          "15": "Goniec zmierza na c6, by walczyć z gońcem g2. Nie zostawiaj go biernego na c8",
+          "17": "Wymień gońca z długiej przekątnej. Główna atakująca bierka białych zniknie, a twój przełom ...c5 zyska siłę"
+        },
+        "2": {
+          "1": "Rozwijaj się i utrzymuj centrum elastycznie. Przeciw katalońskiej musisz wcześnie zdecydować: wziąć c4 czy pozostać solidnym",
+          "3": "Uwolnij gońca f8 i przygotuj ...d5. Długa przekątna katalońskiej jest prawdziwym polem walki",
+          "5": "Zajmij centrum. Ustawienie g3 i Gg2 białych jest wymierzone w ten łańcuch pionów, więc nadaj mu konkretny kształt",
+          "7": "Przyjmij piona. Białe odzyskają go, ale odbicie kosztuje tempo i umożliwia twoje plany ...b5 i ...c5",
+          "9": "Solidnie i elastycznie. ...Gb4+ jest ostrzejsze, ale ...Ge7 zabezpiecza króla i wspiera ...c5",
+          "11": "Zabezpiecz króla, nim centrum się otworzy. Hetman białych zmierza na c2, więc nie zwlekaj",
+          "13": "Przygotuj ...b5 i zostaw pionowi c4 możliwość odwrotu. To standardowy plan w otwartej katalońskiej",
+          "15": "Goniec zmierza na c6, by walczyć z gońcem g2. Nie zostawiaj go biernego na c8",
+          "17": "Wymień gońca z długiej przekątnej. Główna atakująca bierka białych zniknie, a twój przełom ...c5 zyska siłę"
+        },
+        "3": {
+          "1": "Rozwijaj się i utrzymuj centrum elastycznie",
+          "3": "Zajmij centrum. Białe jeszcze nie rozegrały fianchetta, więc ...d5 jest bezpieczne.",
+          "5": "Uwolnij gońca f8 i przygotuj ...c5",
+          "7": "Goniec wspiera ...c5 i zabezpiecza króla",
+          "9": "Zrób roszadę, nim centrum się otworzy",
+          "11": "Przyjmij piona teraz: goniec białych jest już skierowany na g2, więc odbicie kosztuje tempo",
+          "13": "Przygotuj ...b5 i zostaw pionowi możliwość odwrotu",
+          "15": "Goniec zmierza na c6",
+          "17": "Wymień gońca z długiej przekątnej"
+        },
+        "4": {
+          "1": "Rozwijaj się i utrzymuj centrum elastycznie",
+          "3": "Zajmij centrum. Białe jeszcze nie rozegrały fianchetta, więc ...d5 jest bezpieczne.",
+          "5": "Uwolnij gońca f8 i przygotuj ...c5",
+          "7": "Goniec wspiera ...c5 i zabezpiecza króla",
+          "9": "Zrób roszadę, nim centrum się otworzy",
+          "11": "Przyjmij piona teraz: goniec białych jest już skierowany na g2, więc odbicie kosztuje tempo",
+          "13": "Przygotuj ...b5 i zostaw pionowi możliwość odwrotu",
+          "15": "Goniec zmierza na c6",
+          "17": "Wymień gońca z długiej przekątnej"
+        },
+        "5": {
+          "1": "Rozwijaj się i utrzymuj centrum elastycznie",
+          "3": "Uwolnij gońca f8 i przygotuj ...d5",
+          "5": "Zajmij centrum",
+          "7": "Przyjmij piona",
+          "9": "Goniec wspiera ...c5",
+          "11": "Zrób roszadę, nim centrum się otworzy",
+          "13": "Białe zatrzymały ...b5 ruchem a4, więc uderz w centrum: ...c5!",
+          "15": "Odbij na c5. Twój goniec jest aktywny, a pion d4 białych jest zablokowany"
+        },
+        "6": {
+          "1": "Rozwijaj się i utrzymuj centrum elastycznie",
+          "3": "Uwolnij gońca f8 i przygotuj ...d5",
+          "5": "Zajmij centrum",
+          "7": "Przyjmij piona",
+          "9": "Goniec wspiera ...c5",
+          "11": "Zrób roszadę, nim centrum się otworzy",
+          "13": "Białe skaczą na e5. Natychmiast zbij to ruchem ...Sc6",
+          "15": "Odbij w stronę centrum. Otwarta kolumna b jest twoją kompensacją",
+          "17": "Wieża wchodzi na b8. Dodatkowy pion białych kosztuje tempo, a twoje bierki są aktywne."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Białe przejmują centrum",
+          "2": "Oferta pionowa w katalońskiej",
+          "4": "Białe rozwijają bierki przed rozegraniem fianchetta.",
+          "6": "Białe rozgrywają fianchetto — goniec będzie kontrolował długą przekątną.",
+          "8": "Białe kończą budowę długiej przekątnej",
+          "10": "Białe robią roszadę",
+          "12": "Białe przygotowują a4 i Hxc4 — pion wraca",
+          "14": "Białe zatrzymują ...b5 i utrwalają pozycję na skrzydle hetmańskim",
+          "16": "Białe odzyskują piona i patrzą na twoje skrzydło królewskie"
+        },
+        "2": {
+          "0": "Białe przejmują centrum",
+          "2": "Oferta pionowa w katalońskiej",
+          "4": "Białe rozwijają bierki przed rozegraniem fianchetta.",
+          "6": "Białe rozgrywają fianchetto — goniec będzie kontrolował długą przekątną.",
+          "8": "Białe kończą budowę długiej przekątnej",
+          "10": "Białe robią roszadę",
+          "12": "Białe przygotowują a4 i Hxc4 — pion wraca",
+          "14": "Białe zatrzymują ...b5 i utrwalają pozycję na skrzydle hetmańskim",
+          "16": "Białe odzyskują piona i patrzą na twoje skrzydło królewskie"
+        },
+        "3": {
+          "0": "Białe przejmują centrum",
+          "2": "Białe rozwijają się przed c4",
+          "4": "Białe rozgrywają fianchetto.",
+          "6": "Białe kończą budowę długiej przekątnej",
+          "8": "Białe robią roszadę",
+          "10": "Białe oferują pion w gambicie hetmanowym",
+          "12": "Białe przygotowują odzyskanie c4",
+          "14": "Białe zatrzymują ...b5",
+          "16": "Białe odzyskują piona"
+        },
+        "4": {
+          "0": "Białe przejmują centrum",
+          "2": "Białe rozwijają się przed c4",
+          "4": "Białe rozgrywają fianchetto.",
+          "6": "Białe kończą budowę długiej przekątnej",
+          "8": "Białe robią roszadę",
+          "10": "Białe oferują pion w gambicie hetmanowym",
+          "12": "Białe przygotowują odzyskanie c4",
+          "14": "Białe zatrzymują ...b5",
+          "16": "Białe odzyskują piona"
+        },
+        "5": {
+          "0": "Białe przejmują centrum",
+          "2": "Oferta pionowa w katalońskiej",
+          "4": "Białe rozwijają się",
+          "6": "Białe rozgrywają fianchetto.",
+          "8": "Białe kończą budowę długiej przekątnej",
+          "10": "Białe robią roszadę",
+          "12": "Białe zatrzymują ...b5 ruchem a4",
+          "14": "Białe biorą na c5"
+        },
+        "6": {
+          "0": "Białe przejmują centrum",
+          "2": "Oferta pionowa w katalońskiej",
+          "4": "Białe rozwijają się",
+          "6": "Białe rozgrywają fianchetto.",
+          "8": "Białe kończą budowę długiej przekątnej",
+          "10": "Białe robią roszadę",
+          "12": "Białe skaczą na e5, celując w c6 i d7.",
+          "14": "Białe wymieniają na c6.",
+          "16": "Białe odbijają na c6, zdobywając piona."
+        }
+      }
     },
-    "2": {
-     "1": "Rozwijaj się i utrzymuj centrum elastycznie. Przeciw katalońskiej musisz wcześnie zdecydować: wziąć c4 czy pozostać solidnym",
-     "3": "Uwolnij gońca f8 i przygotuj ...d5. Długa przekątna katalońskiej jest prawdziwym polem walki",
-     "5": "Zajmij centrum. Ustawienie g3 i Gg2 białych jest wymierzone w ten łańcuch pionów, więc nadaj mu konkretny kształt",
-     "7": "Przyjmij piona. Białe odzyskają go, ale odbicie kosztuje tempo i umożliwia twoje plany ...b5 i ...c5",
-     "9": "Solidnie i elastycznie. ...Gb4+ jest ostrzejsze, ale ...Ge7 zabezpiecza króla i wspiera ...c5",
-     "11": "Zabezpiecz króla, nim centrum się otworzy. Hetman białych zmierza na c2, więc nie zwlekaj",
-     "13": "Przygotuj ...b5 i zostaw pionowi c4 możliwość odwrotu. To standardowy plan w otwartej katalońskiej",
-     "15": "Goniec zmierza na c6, by walczyć z gońcem g2. Nie zostawiaj go biernego na c8",
-     "17": "Wymień gońca z długiej przekątnej. Główna atakująca bierka białych zniknie, a twój przełom ...c5 zyska siłę"
+    "beat-catalan-1": {
+      "title": "Długa przekątna i przerwa c5",
+      "intro": "Siłą wariantu katalońskiego jest goniec na g2. Twoje plany: wymień go ruchem ...Gc6, uderz w d4 ruchem ...c5 i wykorzystaj słabe pola przy pionie a4 po skrzydle hetmańskim.",
+      "steps": [
+        "Goniec białych na g2 jest duszą tego systemu.",
+        "Wymień gońca z długiej przekątnej, a potem uderz w środek.",
+        "Twoja gra środkowa w wariancie katalońskim, goniec wymieniony na c6, ...c5 uderza w d4."
+      ],
+      "why": {
+        "1": "Gxg2! usuwa gońca katalońskiego. Po Kxg2, ...c5 uderza w d4 i uwalnia twoją partię. Przestrzeń białych nic nie znaczy, gdy długa przekątna przestaje im służyć, a środek znajduje się pod atakiem."
+      }
     },
-    "4": {
-     "1": "Rozwijaj się i utrzymuj centrum elastycznie",
-     "3": "Zajmij centrum. Białe jeszcze nie rozegrały fianchetta, więc ...d5 jest bezpieczne.",
-     "5": "Uwolnij gońca f8 i przygotuj ...c5",
-     "7": "Goniec wspiera ...c5 i zabezpiecza króla",
-     "9": "Zrób roszadę, nim centrum się otworzy",
-     "11": "Przyjmij piona teraz: goniec białych jest już skierowany na g2, więc odbicie kosztuje tempo",
-     "13": "Przygotuj ...b5 i zostaw pionowi możliwość odwrotu",
-     "15": "Goniec zmierza na c6",
-     "17": "Wymień gońca z długiej przekątnej"
-    },
-    "5": {
-     "1": "Rozwijaj się i utrzymuj centrum elastycznie",
-     "3": "Zajmij centrum. Białe jeszcze nie rozegrały fianchetta, więc ...d5 jest bezpieczne.",
-     "5": "Uwolnij gońca f8 i przygotuj ...c5",
-     "7": "Goniec wspiera ...c5 i zabezpiecza króla",
-     "9": "Zrób roszadę, nim centrum się otworzy",
-     "11": "Przyjmij piona teraz: goniec białych jest już skierowany na g2, więc odbicie kosztuje tempo",
-     "13": "Przygotuj ...b5 i zostaw pionowi możliwość odwrotu",
-     "15": "Goniec zmierza na c6",
-     "17": "Wymień gońca z długiej przekątnej"
-    },
-    "6": {
-     "1": "Rozwijaj się i utrzymuj centrum elastycznie",
-     "3": "Uwolnij gońca f8 i przygotuj ...d5",
-     "5": "Zajmij centrum",
-     "7": "Przyjmij piona",
-     "9": "Goniec wspiera ...c5",
-     "11": "Zrób roszadę, nim centrum się otworzy",
-     "13": "Białe zatrzymały ...b5 ruchem a4, więc uderz w centrum: ...c5!",
-     "15": "Odbij na c5. Twój goniec jest aktywny, a pion d4 białych jest zablokowany"
-    },
-    "7": {
-     "1": "Rozwijaj się i utrzymuj centrum elastycznie",
-     "3": "Uwolnij gońca f8 i przygotuj ...d5",
-     "5": "Zajmij centrum",
-     "7": "Przyjmij piona",
-     "9": "Goniec wspiera ...c5",
-     "11": "Zrób roszadę, nim centrum się otworzy",
-     "13": "Białe skaczą na e5. Natychmiast zbij to ruchem ...Sc6",
-     "15": "Odbij w stronę centrum. Otwarta kolumna b jest twoją kompensacją",
-     "17": "Wieża wchodzi na b8. Dodatkowy pion białych kosztuje tempo, a twoje bierki są aktywne."
+    "beat-catalan-2": {
+      "title": "Pułapki katalońskie: chwyt na b5 i trik Se5",
+      "intro": "Grający katalońsko stawiają dwie pułapki: zdobycie c4 i trzymanie go ruchem ...b5 oraz poświęcenie jakości Se5/Sxc6. Spodziewaj się ich i obróć sytuację przeciw białym.",
+      "steps": [
+        "Białe odzyskują pion hetmanem i celują w b5.",
+        "Taktyka białych Se5/Sxc6 zdobywa pion.",
+        "Wprowadź wieżę do gry i spraw.",
+        "Zyskaj przestrzeń z tempem i ustaw gońca na najlepszej przekątnej.",
+        "b5! wygania hetmana i zyskuje przestrzeń. Po Hc2 ...Gb7 rozwija gońca na długiej przekątnej."
+      ],
+      "why": {
+        "2": "Wb8! uderza na b2 i aktywizuje wieżę na otwartej kolumnie. Dodatkowy pion białych jest daleko; twoje bierki są już w grze. Chciwość w postaci ...Wxb2 pozwoliłaby stracić wieżę po Gf3.",
+        "3": "b5! wygania hetmana i zyskuje przestrzeń. Po Hc2 ...Gb7 rozwija gońca na długiej przekątnej. To nie ryzykowny ruch ...b5 w celu utrzymania piona: hetman i goniec są gotowe go wspierać."
+      }
     }
-   },
-   "theirNotes": {
-    "1": {
-     "0": "Białe przejmują centrum",
-     "2": "Oferta pionowa w katalońskiej",
-     "4": "Białe rozwijają bierki przed rozegraniem fianchetta.",
-     "6": "Białe rozgrywają fianchetto — goniec będzie kontrolował długą przekątną.",
-     "8": "Białe kończą budowę długiej przekątnej",
-     "10": "Białe robią roszadę",
-     "12": "Białe przygotowują a4 i Hxc4 — pion wraca",
-     "14": "Białe zatrzymują ...b5 i utrwalają pozycję na skrzydle hetmańskim",
-     "16": "Białe odzyskują piona i patrzą na twoje skrzydło królewskie"
-    },
-    "2": {
-     "0": "Białe przejmują centrum",
-     "2": "Oferta pionowa w katalońskiej",
-     "4": "Białe rozwijają bierki przed rozegraniem fianchetta.",
-     "6": "Białe rozgrywają fianchetto — goniec będzie kontrolował długą przekątną.",
-     "8": "Białe kończą budowę długiej przekątnej",
-     "10": "Białe robią roszadę",
-     "12": "Białe przygotowują a4 i Hxc4 — pion wraca",
-     "14": "Białe zatrzymują ...b5 i utrwalają pozycję na skrzydle hetmańskim",
-     "16": "Białe odzyskują piona i patrzą na twoje skrzydło królewskie"
-    },
-    "4": {
-     "0": "Białe przejmują centrum",
-     "2": "Białe rozwijają się przed c4",
-     "4": "Białe rozgrywają fianchetto.",
-     "6": "Białe kończą budowę długiej przekątnej",
-     "8": "Białe robią roszadę",
-     "10": "Białe oferują pion w gambicie hetmanowym",
-     "12": "Białe przygotowują odzyskanie c4",
-     "14": "Białe zatrzymują ...b5",
-     "16": "Białe odzyskują piona"
-    },
-    "5": {
-     "0": "Białe przejmują centrum",
-     "2": "Białe rozwijają się przed c4",
-     "4": "Białe rozgrywają fianchetto.",
-     "6": "Białe kończą budowę długiej przekątnej",
-     "8": "Białe robią roszadę",
-     "10": "Białe oferują pion w gambicie hetmanowym",
-     "12": "Białe przygotowują odzyskanie c4",
-     "14": "Białe zatrzymują ...b5",
-     "16": "Białe odzyskują piona"
-    },
-    "6": {
-     "0": "Białe przejmują centrum",
-     "2": "Oferta pionowa w katalońskiej",
-     "4": "Białe rozwijają się",
-     "6": "Białe rozgrywają fianchetto.",
-     "8": "Białe kończą budowę długiej przekątnej",
-     "10": "Białe robią roszadę",
-     "12": "Białe zatrzymują ...b5 ruchem a4",
-     "14": "Białe biorą na c5"
-    },
-    "7": {
-     "0": "Białe przejmują centrum",
-     "2": "Oferta pionowa w katalońskiej",
-     "4": "Białe rozwijają się",
-     "6": "Białe rozgrywają fianchetto.",
-     "8": "Białe kończą budowę długiej przekątnej",
-     "10": "Białe robią roszadę",
-     "12": "Białe skaczą na e5, celując w c6 i d7.",
-     "14": "Białe wymieniają na c6.",
-     "16": "Białe odbijają na c6, zdobywając piona."
-    }
-   }
   },
-  "beat-catalan-1": {
-   "title": "Długa przekątna i przerwa c5",
-   "intro": "Siłą wariantu katalońskiego jest goniec na g2. Twoje plany: wymień go ruchem ...Gc6, uderz w d4 ruchem ...c5 i wykorzystaj słabe pola przy pionie a4 po skrzydle hetmańskim.",
-   "steps": [
-    "Goniec białych na g2 jest duszą tego systemu. ...Gc6 oferuje wymianę; jeśli białe odmówią, goniec stanie się bierny, a przerwa ...c5 zyska siłę. Jeśli białe przyjmą, długa przekątna będzie należeć do ciebie.",
-    "Dlaczego ...Gc6 jest kluczowym ruchem?",
-    "Skoczek białych jest aktywny, a goniec stoi na c6. Wymień gońca z długiej przekątnej, a potem uderz w środek.",
-    "Pion białych na a4 zatrzymuje ...b5, ale zostawia słabe pola na b4 i b3. Nie broń skrzydła hetmańskiego — odpowiedzią jest ...c5, uderzenie w d4 i otwarcie pozycji dla aktywnych bierek.",
-    "Dlaczego ...c5 jest właściwą odpowiedzią na a4?",
-    "Białe uderzają Ha4+. Z pamięci: zasłoń szacha, wymień gońca na g2 i rozwijaj się spokojnie.",
-    "Twoja gra środkowa w wariancie katalońskim: goniec wymieniony na c6, ...c5 uderza w d4, wieże stoją na c8 i d8. Przestrzeń białych jest realna, ale długa przekątna i pion d4 są celem ataku."
-   ],
-   "why": {
-    "1": "Wariant kataloński opiera się na długiej przekątnej. Wymiana tego gońca usuwa główną broń białych i ułatwia ...c5. Goniec na c8 pozostałyby bierny i musiałbyś bronić się bez końca.",
-    "2": "Gxg2! usuwa gońca katalońskiego. Po Kxg2, ...c5 uderza w d4 i uwalnia twoją partię. Przestrzeń białych nic nie znaczy, gdy długa przekątna przestaje im służyć, a środek znajduje się pod atakiem.",
-    "4": "Białe poświęciły ruch na a4, żeby zatrzymać ...b5. Wykorzystaj to tempo: ...c5 uderza w d4, otwiera kolumnę c i daje gońcowi na c5 dobrą przekątną. Nie podążaj za planem białych na skrzydle hetmańskim."
-   },
-   "options": {
-    "1": [
-     "To zabiera białym ich najsilniejszą atakującą bierkę, gońca na g2",
-     "To przygotowuje ...Gxf3, podwajając piona białych na skrzydle królewskim na dobre",
-     "Ustawia gońca naprzeciw wieży na h1, żeby po ...Se4 wygrać wymianę"
-    ],
-    "4": [
-     "Uderza w d4 i wykorzystuje otwartą pozycję dla aktywnych bierek",
-     "Podcina a4 groźbą ...c4–c3, dzieląc piony białych",
-     "Zyskuje przestrzeń i mimo to przygotowuje ...b5, bo a4 nie może tego zatrzymać"
-    ]
-   },
-   "notes": {
-    "5": {
-     "1": "Rozwijaj się i utrzymuj centrum elastycznie",
-     "3": "Uwolnij gońca f8 i przygotuj ...d5",
-     "5": "Zajmij centrum",
-     "7": "Przyjmij piona",
-     "9": "Zasłoń szacha i przygotuj ...Gc6. Goniec nie boi się hetmana.",
-     "11": "Zaproponuj wymianę: goniec na g2 jest prawdziwym celem.",
-     "13": "Goniec jest bezpieczny na d5 i celuje w g2.",
-     "15": "Rozwijaj się i wywieraj nacisk na d4.",
-     "17": "Goniec wspiera ...c5 i ...b5."
+  "systems": {
+    "beat-catalan": {
+      "name": "Pokonaj katalońską",
+      "tagline": "Przyjmij c4, wymień gońca g2 ruchem ...Gc6 i przełamaj ruchem ...c5"
     }
-   },
-   "theirNotes": {
-    "5": {
-     "0": "Białe przejmują centrum",
-     "2": "Oferta pionowa w katalońskiej",
-     "4": "Białe rozgrywają fianchetto.",
-     "6": "Białe kończą budowę długiej przekątnej",
-     "8": "Białe dają szacha, licząc na odzyskanie c4 z tempem.",
-     "10": "Białe odbijają na c4.",
-     "12": "Białe rozwijają się",
-     "14": "Białe cofają hetmana.",
-     "16": "Białe rozwijają się",
-     "18": "Białe rozwijają gońca"
-    }
-   }
-  },
-  "beat-catalan-2": {
-   "title": "Pułapki katalońskie: chwyt na b5 i trik Se5",
-   "intro": "Grający katalońsko stawiają dwie pułapki: zdobycie c4 i trzymanie go ruchem ...b5 oraz poświęcenie jakości Se5/Sxc6. Spodziewaj się ich i obróć sytuację przeciw białym.",
-   "steps": [
-    "Białe odzyskują pion hetmanem i celują w b5. Jeśli teraz będziesz trzymać pion ruchem ...b5, pion białych na a4 podetnie łańcuch, a piony na skrzydle hetmańskim staną się celem.",
-    "Jaki sygnał ostrzegawczy mówi, że ...b5 byłoby ryzykowne?",
-    "Z pamięci unikaj pułapki na b5: na a4 odpowiedz ...c5, nie ...b5.",
-    "Taktyka białych Se5/Sxc6 zdobywa pion, lecz otwarta kolumna b i aktywna wieża w pełni ją rekompensują. To pułapka tylko wtedy, gdy próbujesz trzymać pion ruchem ...Wxb2.",
-    "Białe zdobyły pion na c6. Wprowadź wieżę do gry i spraw, by dodatkowy pion stracił znaczenie.",
-    "Hetman białych zdobył c4. Zyskaj przestrzeń z tempem i ustaw gońca na najlepszej przekątnej.",
-    "Dlaczego ...Wxb2 jest błędem?"
-   ],
-   "why": {
-    "1": "Gdy hetman stoi na c4, a pion na a4 jest gotów podciąć b5, białe mogą od razu zaatakować b5. Łańcuch pionów b5-c6 stanie się celem, a nie zyskiem przestrzeni. Lepiej się rozwijać i uderzać w środek.",
-    "4": "Wb8! uderza na b2 i aktywizuje wieżę na otwartej kolumnie. Dodatkowy pion białych jest daleko; twoje bierki są już w grze. Chciwość w postaci ...Wxb2 pozwoliłaby stracić wieżę po Gf3.",
-    "5": "b5! wygania hetmana i zyskuje przestrzeń. Po Hc2 ...Gb7 rozwija gońca na długiej przekątnej. To nie ryzykowny ruch ...b5 w celu utrzymania piona: hetman i goniec są gotowe go wspierać.",
-    "6": "...Wxb2 wpada na Gf3, po którym wieża zostaje złapana przy kolumnie b. Cała idea ...Wb8 to nacisk, nie zdobywanie piona. Aktywne bierki pokonują tutaj dodatkowego piona."
-   },
-   "options": {
-    "1": [
-     "Hetman białych stoi na c4, a pion na a4 jest gotów podciąć b5",
-     "Białe jeszcze nie zrobiły roszady, więc długa przekątna pozostaje zamknięta",
-     "Goniec czarnych na c8 wciąż stoi u siebie, więc b7 nie ma żadnej obrony"
-    ],
-    "6": [
-     "Gf3 zastawia pułapkę na wieżę, więc pion nie jest tego wart",
-     "Pion na b2 jest broniony przez hetmana, więc wieża po prostu ginie",
-     "To pozwala białym zrobić długą roszadę i zaatakować wzdłuż otwartej kolumny b"
-    ]
-   },
-   "notes": {
-    "2": {
-     "1": "Rozwijaj się i utrzymuj centrum elastycznie",
-     "3": "Uwolnij gońca f8 i przygotuj ...d5",
-     "5": "Zajmij centrum",
-     "7": "Przyjmij piona",
-     "9": "Goniec wspiera ...c5",
-     "11": "Zrób roszadę, nim centrum się otworzy",
-     "13": "Białe zatrzymują ...b5. Nie forsuj go: uderz w środek ruchem ...c5.",
-     "15": "Odbij na c5 i utrzymuj gońca w aktywności."
-    }
-   },
-   "theirNotes": {
-    "2": {
-     "0": "Białe przejmują centrum",
-     "2": "Oferta pionowa w katalońskiej",
-     "4": "Białe rozwijają się",
-     "6": "Białe rozgrywają fianchetto.",
-     "8": "Białe kończą budowę długiej przekątnej",
-     "10": "Białe robią roszadę",
-     "12": "Białe zatrzymują ...b5 ruchem a4",
-     "14": "Białe biorą na c5"
-    }
-   }
   }
- },
- "systems": {
-  "beat-catalan": {
-   "name": "Pokonaj katalońską",
-   "tagline": "Przyjmij c4, wymień gońca g2 ruchem ...Gc6 i przełamaj ruchem ...c5"
-  }
- }
 }

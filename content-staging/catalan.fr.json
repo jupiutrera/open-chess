@@ -4,190 +4,75 @@
       "title": "La grande diagonale catalane",
       "intro": "Apprends la structure catalane, pourquoi le pion c4 n’est qu’un prêt et comment le fou g2 transforme une capture en pression durable.",
       "steps": [
-        "Le Catalan est un Gambit Dame avec un fianchetto côté roi. Les Blancs gardent la question centrale ouverte, développent Nf3, puis pointent le fou à travers le centre.",
-        "Le fou en g2 est l’âme de l’ouverture. Il regarde par d5 vers c6, b7 et a8 ; chaque échange central rend son regard plus dangereux.",
-        "Les Noirs ont pris en c4. Pourquoi ce n’est-il généralement qu’un prêt ?",
-        "Les Noirs utilisent le cavalier pour bloquer l’échec. Lance l’opération de dame contre c4.",
-        "Qc2 est la jumelle silencieuse de Qa4. Elle attaque c4 et soutient e2-e4, l’expansion centrale qui complète la machine positionnelle.",
-        "Si les Noirs déclinent le pion, ne te précipite pas pour échanger en d5. Garder la tension conserve ta pression ; cxd5 prématuré résout souvent les problèmes noirs.",
-        "Pourquoi garder la tension c4-d5 au lieu d’échanger aussitôt ?",
-        "Quand les Noirs défendent le pion avec …b5, l’aile dame cesse d’être solide. Les pions a et c deviennent des cibles et la grande diagonale se réveille.",
-        "Les Noirs essaient de garder le pion. Sape la chaîne immédiatement.",
-        "Arrive-y toi-même : atteins le moment où les Noirs essaient de garder le pion catalan avec …b5.",
-        "Les Noirs ont renforcé b5 avec …c6. Continue de scier la base de la chaîne."
+        "Gambit Dame plus Fg2 : c4 questionne, le fou regarde à travers le centre.",
+        "Opération de dame : Da4 frappe c4.",
+        "Mine la chaîne b5 : a4 !",
+        "Continue de scier la base de la chaîne.",
+        "Chaîne sciée : axb5 laisse c6 en retard."
       ],
       "why": {
-        "2": "Qa4, Qc2, Na3 et Ne5 visent tous le pion. Le défendre avec …b5 affaiblit l’aile dame ; les Noirs le rendent souvent et les Blancs gardent la meilleure structure.",
-        "3": "Qa4 combine les idées : elle surveille c4, crée des menaces tactiques et prépare la reprise du pion sans retarder le développement.",
-        "6": "La menace est souvent plus forte que l’échange. Les Noirs doivent craindre cxd5 et parfois …dxc4 pendant que les Blancs choisissent le moment favorable.",
-        "8": "a4 attaque le pion qui protège c4. Après les échanges ou …b4, c4 devient faible et le fou g2 vise directement l’aile dame.",
-        "10": "axb5 ! ouvre l’aile dame avant que les Noirs soient prêts. Chaque échange autour de c4 et b5 réveille le fou g2 et rend le pion emprunté coûteux."
+        "1": "Qa4 combine les idées : elle surveille c4, crée des menaces tactiques et prépare la reprise du pion sans retarder le développement.",
+        "2": "a4 attaque le pion qui protège c4. Après les échanges ou …b4, c4 devient faible et le fou g2 vise directement l’aile dame.",
+        "3": "axb5 ! ouvre l’aile dame avant que les Noirs soient prêts. Chaque échange autour de c4 et b5 réveille le fou g2 et rend le pion emprunté coûteux."
       },
-      "options": {
-        "2": [
-          "Les Blancs attaquent c4 à répétition en gagnant temps et espace",
-          "Les Noirs n’ont aucune pièce pour défendre c4, seulement des coups de pion comme ...b5",
-          "Le pion de plus des Noirs ne devient faible qu’une fois les dames échangées"
-        ],
-        "6": [
-          "Les Noirs doivent calculer la prise pendant que les Blancs développent librement",
-          "Échanger en d5 ouvrirait immédiatement la grande diagonale pour le Fg2",
-          "Maintenir la tension empêche surtout les Noirs de jouer ...c5 plus tard"
-        ]
-      },
-      "notes": {
-        "9": {
-          "0": "d4 prend d’abord le centre ; le Catalan reste un Gambit Dame dans l’âme.",
-          "2": "c4 pose la question centrale avant que les Noirs ne s’installent.",
-          "4": "Cf3 joue un coup sûr et contrôle e5 avant de engager le fou.",
-          "6": "g3 commence le fianchetto : le fou pressera le centre depuis une case sûre.",
-          "8": "Les Noirs ont pris le prêt. Termine d’abord la cathédrale — le pion ne s’enfuit pas."
-        }
-      },
-      "theirNotes": {
-        "9": {
-          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; c4 transforme immédiatement ce pion en levier pour toi.",
-          "3": "Les Noirs renforcent d5 et ouvrent le fou f8; le fou c8 est enfermé, tandis que Nf3 se développe naturellement.",
-          "5": "Les Noirs se développent et contrôlent e4 sans trancher sur le centre; g3 lance ta pression sur la grande diagonale.",
-          "7": "Les Noirs prennent le pion et espèrent que tu le chasseras; le centre s'évanouit, donc Bg2 achève le développement avant de récupérer.",
-          "9": "Les Noirs s'accrochent au pion de plus et s'étendent; la chaîne est fragile, donc a4 scie sa base immédiatement."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "catalan-2": {
       "title": "Pression, reprise et expansion",
       "intro": "Une fois la structure complète, le Catalan devient un système de pression : reprends c4, prépare e4, occupe les colonnes et attaque les cases noires laissées derrière.",
       "steps": [
-        "Voici l’échange idéal. Les Blancs ont repris le pion, le fou respire toujours sur la diagonale, et les Noirs doivent résoudre c6, b7 et leur fou c8 passif.",
-        "Choisis le coup de dame qui attaque c4 et prépare ton expansion centrale.",
-        "e4 est une rupture, pas un caprice. Prépare-la avec Qc2, Nbd2 et Rd1 ; ouvrir le centre frappe alors les pièces noires avant leur réorganisation.",
-        "Pourquoi préparer e4 au lieu de le pousser à la première occasion ?",
-        "…a6 et …b5 semblent gagner de l’espace. En réalité, chaque pion avancé cesse de défendre les pièces derrière lui, surtout le cavalier c6 et la tour a8.",
-        "Utilise le cavalier pour ouvrir la diagonale et attaquer l’aile dame affaiblie.",
-        "Si les Noirs se libèrent avec …c5, les pions suspendus c5 et d5 deviennent ta carte. Bloque-les, échange au bon moment, puis attaque-les avec les pièces.",
-        "Quel est l’objectif à long terme quand les Noirs défendent c4 avec …a6 et …b5 ?",
-        "Arrive-y toi-même : construis la position fermée du Catalan prête pour l’expansion e4.",
-        "Dc2, Cbd2 et Td1 sont en place. Ouvre le centre maintenant."
+        "Pion repris, fou qui respire : les Noirs doivent résoudre c6, b7 et le fou c8 somnolent.",
+        "Dc2 attaque c4 et prépare e4.",
+        "Ce5 ouvre la diagonale.",
+        "Tout est prêt : e4 maintenant !",
+        "e4 ouvert : le centre et la diagonale respirent."
       ],
       "why": {
         "1": "Qc2 est une pression flexible. Le pion ne peut pas être défendu confortablement pour toujours ; quand il tombe, e4, Rd1 et un centre puissant suivent souvent.",
-        "3": "Une rupture de pion est une porte. Si tes pièces sont derrière, l’ouvrir libère de l’énergie ; sinon les Noirs capturent simplement et égalisent.",
-        "5": "Ne5 quitte f3 avec tempo. Le fou regarde maintenant la grande diagonale pendant que le cavalier vise c6 et c4, cases que …b5 a abandonnées.",
-        "7": "Les pions ne reculent pas. Après …a6 et …b5, c6, c4 et la tour a8 deviennent des soucis permanents ; le fou catalan est fait pour cela.",
-        "9": "e4 ! est la rupture préparée. Avec toutes les pièces derrière, le centre s’ouvre contre les pièces noires au lieu de leur offrir une cible."
+        "2": "Ne5 quitte f3 avec tempo. Le fou regarde maintenant la grande diagonale pendant que le cavalier vise c6 et c4, cases que …b5 a abandonnées.",
+        "3": "e4 ! est la rupture préparée. Avec toutes les pièces derrière, le centre s’ouvre contre les pièces noires au lieu de leur offrir une cible."
       },
-      "options": {
-        "3": [
-          "Une rupture préparée ouvre des lignes quand tes pièces sont prêtes",
-          "e4 sert surtout à libérer le fou c1, donc le moment importe peu",
-          "Attendre que les Noirs jouent d’abord ...c5 rend e4 automatiquement sûr"
-        ],
-        "7": [
-          "Les cases noires affaiblies et les pièces derrière les pions avancés",
-          "Le pion c4 lui-même, que les Blancs doivent simplement regagner au plus vite",
-          "La case f7, car les pièces noires ont dérivé vers l’aile dame"
-        ]
-      },
-      "notes": {
-        "8": {
-          "0": "d4 prend d’abord le centre ; le Catalan reste un Gambit Dame dans l’âme.",
-          "2": "c4 pose la question centrale avant que les Noirs ne s’installent.",
-          "4": "Cf3 joue un coup sûr et contrôle e5 avant de engager le fou.",
-          "6": "g3 commence le fianchetto : le fou pressera le centre depuis une case sûre.",
-          "8": "Fg2 est l’âme de l’ouverture, regardant par d5 vers l’aile dame.",
-          "10": "Roque avant d’ouvrir la diagonale ; la pression marche mieux avec un roi sûr.",
-          "12": "Dc2 soutient e4 et surveille c4 si les Noirs capturent.",
-          "14": "Le cavalier utilise d2 pour laisser c3 libre et aider e4."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; c4 transforme immédiatement ce pion en levier pour toi.",
-          "3": "Les Noirs renforcent d5 et ouvrent le fou f8; le fou c8 est enfermé, tandis que Nf3 se développe naturellement.",
-          "5": "Les Noirs se développent et contrôlent e4 sans trancher sur le centre; g3 lance ta pression sur la grande diagonale.",
-          "7": "Les Noirs se développent solidement et préparent le roque; le fou est passif, tandis que Bg2 prend la diagonale la plus dangereuse.",
-          "9": "Les Noirs sécurisent le roi avant la contre-attaque; ils accordent un tempo calme, et ton roque garde ta pression sûre.",
-          "11": "Les Noirs renforcent d5 et préparent une configuration compacte; ils cèdent la tension centrale, donc Qc2 prépare e4.",
-          "13": "Les Noirs résolvent le fou c8 par un fianchetto; ils desserrent c6, tandis que Nbd2 ajoute un soutien à e4.",
-          "15": "Les Noirs activent enfin c8 et contestent e4; la pièce reste derrière d5, tandis que ta rupture e4 préparée est complètement chargée."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "catalan-3": {
       "title": "Coups tactiques catalans",
       "intro": "Les tactiques catalanes ne sont jamais gratuites : la diagonale s’ouvre, une chaîne est sapée, et soudain la tour a8 ou le pion c4 tombe.",
       "steps": [
-        "Voici la géométrie. Le cavalier noir est en c6, le pion b a quitté b7, et ton cavalier f3 est le seul écran devant le fou g2.",
+        "Géométrie : Cc6 et Cf3 écrantent ta diagonale Fg2. Déplace l’écran.",
         "Déplace l’écran et force l’ouverture de la grande diagonale.",
-        "Les Noirs ont dépassé ton pion a. Saute dans les cases que la chaîne a abandonnées.",
-        "La dame a fait le travail de pression. Encaisse le pion emprunté.",
-        "Les Noirs attaquent ton pion avancé mais oublient la chaîne derrière. Capture vers l’avant.",
-        "Pourquoi garder le pion est-il plus sévèrement puni contre le Catalan ?",
-        "La règle pratique : attaque c4 immédiatement, sape …b5 immédiatement, et ne panique pas si le pion survit quelques coups. La pression est ton intérêt.",
-        "Arrive-y toi-même : atteins la position d’aile dame relâchée où la grande diagonale devient une arme.",
-        "Le cavalier c6 est le seul écran. Retire-le, puis utilise la diagonale si les Noirs reprennent."
+        "Saute dans les cases abandonnées.",
+        "Encaisse le pion emprunté.",
+        "Capture en avant dans la chaîne.",
+        "Retire l’écran, puis frappe c6.",
+        "Écran parti : la longue diagonale paie."
       ],
       "why": {
         "1": "Ne5! attaque c6. Si les Noirs prennent, le cavalier quitte c6 et Bg2xa8 voit jusqu’au coin : la tour est le prix de …b5.",
         "2": "Ne5 frappe c4 et c6 tout en ouvrant le fou. Plus les pions noirs avancent, moins ils défendent les pièces derrière eux.",
         "3": "Qxc4 rétablit le compte des pions tout en gardant la dame active. Le but n’était pas la cupidité, mais de faire perdre des coups aux Noirs.",
         "4": "bxa6! arrache le défenseur et attire les pièces sur de mauvaises cases. L’aile dame s’ouvre avant que les Noirs soient développés.",
-        "5": "Toute l’ouverture est construite autour de cette diagonale. …b5 et …a6 défendent c4 un instant, mais exposent c6, b7 et a8 durablement.",
-        "8": "Cxc6 ! enlève le défenseur. Si le fou reprend, Fxc6+ utilise la grande diagonale avec échec — le point tactique de …b5."
+        "5": "Cxc6 ! enlève le défenseur. Si le fou reprend, Fxc6+ utilise la grande diagonale avec échec — le point tactique de …b5."
       },
-      "options": {
-        "5": [
-          "Les pions défenseurs laissent des trous exactement sur la diagonale du fou g2",
-          "Dans la Catalane, la dame noire se fait enfermer à l’aile dame bien plus souvent",
-          "Le fianchetto à l’aile roi des Blancs rend une attaque de mat directe imparable"
-        ]
-      },
-      "notes": {
-        "7": {
-          "0": "d4 prend d’abord le centre ; le Catalan reste un Gambit Dame dans l’âme.",
-          "2": "c4 pose la question centrale avant que les Noirs ne s’installent.",
-          "4": "Cf3 joue un coup sûr et contrôle e5 avant de engager le fou.",
-          "6": "g3 commence le fianchetto : le fou pressera le centre depuis une case sûre.",
-          "8": "Les Noirs ont pris le prêt. Termine d’abord la cathédrale — le pion ne s’enfuit pas.",
-          "10": "Roque, puis choisis la façon la plus propre d’attaquer c4."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; c4 transforme immédiatement ce pion en levier pour toi.",
-          "3": "Les Noirs renforcent d5 et ouvrent le fou f8; le fou c8 est enfermé, tandis que Nf3 se développe naturellement.",
-          "5": "Les Noirs se développent et contrôlent e4 sans trancher sur le centre; g3 lance ta pression sur la grande diagonale.",
-          "7": "Les Noirs prennent le pion et espèrent que tu le chasseras; le centre s'évanouit, donc Bg2 achève le développement avant de récupérer.",
-          "9": "Les Noirs se développent, font pression sur d4 et masquent la diagonale; ils bloquent le pion c, tandis que ton roque ignore le bluff.",
-          "11": "Les Noirs s'étendent pour garder c4 et attaquer ta structure; l'aile dame devient lâche, préparant Ne5 et la grande diagonale."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "catalan-setup": {
       "title": "Construis le Catalan dès le premier coup",
       "intro": "Le Catalan n’a de sens que lorsque la structure est automatique. Construis-la toi-même dès le premier coup, puis répète-la contre les façons noires d’accepter, garder ou décliner le pion.",
       "steps": [
-        "Voici la machine catalane : pression de c4, cavalier f3, fou g2, roi roqué et e4 préparé derrière. Construis la machine toi-même.",
+        "Machine catalane : c4, Cf3, Fg2, roi roqué — e4 préparé derrière le fou.",
         "Joue la structure fermée du Catalan — suis les flèches et apprends l’ordre des coups.",
         "Maintenant de mémoire. Même cathédrale, sans flèches.",
-        "Les Noirs ont pris c4. Pourquoi Fg2 vient-il avant de chasser le pion ?",
         "Les Noirs acceptent avec …dxc4. Suis les flèches : développe, presse, puis récupère.",
         "Le Catalan ouvert de mémoire.",
         "Les Noirs essaient de garder le pion avec …b5. De mémoire — attaque la chaîne immédiatement.",
         "Les Noirs choisissent une carapace slave avec …c6. De mémoire — le fianchetto arrive quand même.",
         "Les Noirs retardent …d5 à la manière de l’Est-Indienne. De mémoire — construis d’abord le même fou.",
-        "Tu as construit le Catalan contre cinq réponses. Si les Noirs prennent, attaque c4 ; s’ils le gardent, sape la chaîne ; sinon garde la diagonale et prépare e4."
+        "Cinq réponses traitées : prends c4, mine b5, ou vise e4."
       ],
-      "why": {
-        "3": "Toute l’ouverture repose sur le fou g2. Les Noirs ne peuvent généralement pas garder c4 sans abîmer leur aile dame, donc développer d’abord gagne du temps."
-      },
-      "options": {
-        "3": [
-          "Le pion ne peut pas être gardé sûrement, donc la grande diagonale passe d’abord",
-          "Fg2 sert surtout à protéger le pion d4, menacé par les pièces noires",
-          "Les Blancs comptent sacrifier c4 définitivement pour une attaque à l’aile roi"
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "0": "d4 prend d’abord le centre ; le Catalan reste un Gambit Dame dans l’âme.",
@@ -209,6 +94,17 @@
           "12": "Dc2 soutient e4 et surveille c4 si les Noirs capturent.",
           "14": "Le cavalier utilise d2 pour laisser c3 libre et aider e4."
         },
+        "3": {
+          "0": "d4 prend d’abord le centre ; le Catalan reste un Gambit Dame dans l’âme.",
+          "2": "c4 pose la question centrale avant que les Noirs ne s’installent.",
+          "4": "Cf3 joue un coup sûr et contrôle e5 avant de engager le fou.",
+          "6": "g3 commence le fianchetto : le fou pressera le centre depuis une case sûre.",
+          "8": "Les Noirs ont pris le prêt. Termine d’abord la cathédrale — le pion ne s’enfuit pas.",
+          "10": "Roque, puis choisis la façon la plus propre d’attaquer c4.",
+          "12": "Dc2 soutient e4 et surveille c4 si les Noirs capturent.",
+          "14": "a4 empêche …b5 et maintient l’aile dame noire étirée.",
+          "16": "Récupère le pion. La récompense n’est pas la cupidité, mais la pression durable."
+        },
         "4": {
           "0": "d4 prend d’abord le centre ; le Catalan reste un Gambit Dame dans l’âme.",
           "2": "c4 pose la question centrale avant que les Noirs ne s’installent.",
@@ -221,17 +117,6 @@
           "16": "Récupère le pion. La récompense n’est pas la cupidité, mais la pression durable."
         },
         "5": {
-          "0": "d4 prend d’abord le centre ; le Catalan reste un Gambit Dame dans l’âme.",
-          "2": "c4 pose la question centrale avant que les Noirs ne s’installent.",
-          "4": "Cf3 joue un coup sûr et contrôle e5 avant de engager le fou.",
-          "6": "g3 commence le fianchetto : le fou pressera le centre depuis une case sûre.",
-          "8": "Les Noirs ont pris le prêt. Termine d’abord la cathédrale — le pion ne s’enfuit pas.",
-          "10": "Roque, puis choisis la façon la plus propre d’attaquer c4.",
-          "12": "Dc2 soutient e4 et surveille c4 si les Noirs capturent.",
-          "14": "a4 empêche …b5 et maintient l’aile dame noire étirée.",
-          "16": "Récupère le pion. La récompense n’est pas la cupidité, mais la pression durable."
-        },
-        "6": {
           "0": "d4 prend d’abord le centre ; le Catalan reste un Gambit Dame dans l’âme.",
           "2": "c4 pose la question centrale avant que les Noirs ne s’installent.",
           "4": "Cf3 joue un coup sûr et contrôle e5 avant de engager le fou.",
@@ -241,7 +126,7 @@
           "12": "Capture vers le centre : desserre c6 et la grande diagonale.",
           "14": "Continue de déchirer la chaîne pendant que les Noirs ne sont pas développés."
         },
-        "7": {
+        "6": {
           "0": "d4 prend d’abord le centre ; le Catalan reste un Gambit Dame dans l’âme.",
           "2": "c4 pose la question centrale avant que les Noirs ne s’installent.",
           "4": "Cf3 joue un coup sûr et contrôle e5 avant de engager le fou.",
@@ -249,7 +134,7 @@
           "8": "Fg2 est l’âme de l’ouverture, regardant par d5 vers l’aile dame.",
           "10": "Roque avant d’ouvrir la diagonale ; la pression marche mieux avec un roi sûr."
         },
-        "8": {
+        "7": {
           "0": "d4 prend d’abord le centre ; le Catalan reste un Gambit Dame dans l’âme.",
           "2": "c4 pose la question centrale avant que les Noirs ne s’installent.",
           "4": "Cf3 joue un coup sûr et contrôle e5 avant de engager le fou.",
@@ -279,6 +164,16 @@
           "13": "Les Noirs résolvent le fou c8 par un fianchetto; ils desserrent c6, tandis que Nbd2 ajoute un soutien à e4.",
           "15": "Les Noirs activent enfin c8 et contestent e4; la pièce reste derrière d5, tandis que ta rupture e4 préparée est complètement chargée."
         },
+        "3": {
+          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; c4 transforme immédiatement ce pion en levier pour toi.",
+          "3": "Les Noirs renforcent d5 et ouvrent le fou f8; le fou c8 est enfermé, tandis que Nf3 se développe naturellement.",
+          "5": "Les Noirs se développent et contrôlent e4 sans trancher sur le centre; g3 lance ta pression sur la grande diagonale.",
+          "7": "Les Noirs prennent le pion et espèrent que tu le chasseras; le centre s'évanouit, donc Bg2 achève le développement avant de récupérer.",
+          "9": "Les Noirs se développent sans défendre le butin; ils admettent que le pion ne peut pas être gardé, tandis que ton roque garde ton initiative nette.",
+          "11": "Les Noirs atteignent la sécurité mais laissent c4 exposé; Qc2 l'attaque sans perdre de tempo.",
+          "13": "Les Noirs préparent...b5 pour protéger le pion; ils affaiblissent b6 et perdent du temps, donc a4 empêche la chaîne.",
+          "15": "Les Noirs développent le fou et gardent c6; ils ne peuvent pas sauver c4, donc Qxc4 rétablit le matériel avec une pression durable."
+        },
         "4": {
           "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; c4 transforme immédiatement ce pion en levier pour toi.",
           "3": "Les Noirs renforcent d5 et ouvrent le fou f8; le fou c8 est enfermé, tandis que Nf3 se développe naturellement.",
@@ -294,21 +189,11 @@
           "3": "Les Noirs renforcent d5 et ouvrent le fou f8; le fou c8 est enfermé, tandis que Nf3 se développe naturellement.",
           "5": "Les Noirs se développent et contrôlent e4 sans trancher sur le centre; g3 lance ta pression sur la grande diagonale.",
           "7": "Les Noirs prennent le pion et espèrent que tu le chasseras; le centre s'évanouit, donc Bg2 achève le développement avant de récupérer.",
-          "9": "Les Noirs se développent sans défendre le butin; ils admettent que le pion ne peut pas être gardé, tandis que ton roque garde ton initiative nette.",
-          "11": "Les Noirs atteignent la sécurité mais laissent c4 exposé; Qc2 l'attaque sans perdre de tempo.",
-          "13": "Les Noirs préparent...b5 pour protéger le pion; ils affaiblissent b6 et perdent du temps, donc a4 empêche la chaîne.",
-          "15": "Les Noirs développent le fou et gardent c6; ils ne peuvent pas sauver c4, donc Qxc4 rétablit le matériel avec une pression durable."
-        },
-        "6": {
-          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; c4 transforme immédiatement ce pion en levier pour toi.",
-          "3": "Les Noirs renforcent d5 et ouvrent le fou f8; le fou c8 est enfermé, tandis que Nf3 se développe naturellement.",
-          "5": "Les Noirs se développent et contrôlent e4 sans trancher sur le centre; g3 lance ta pression sur la grande diagonale.",
-          "7": "Les Noirs prennent le pion et espèrent que tu le chasseras; le centre s'évanouit, donc Bg2 achève le développement avant de récupérer.",
           "9": "Les Noirs s'accrochent au pion de plus et s'étendent; la chaîne est fragile, donc a4 scie sa base immédiatement.",
           "11": "Les Noirs développent le fou et gardent le matériel; ils ignorent ton levier, donc axb5 déchire la chaîne.",
-          "13": "Les Noirs attaquent ton pion b5 pour garder le pion de plus; ils ouvrent la colonne a, et bxa6 traîne un défenseur à découvert."
+          "13": "Les Noirs attaquent b5 pour garder le pion ; bxa6 entraîne un défenseur au-dehors."
         },
-        "7": {
+        "6": {
           "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; c4 transforme immédiatement ce pion en levier pour toi.",
           "3": "Les Noirs soutiennent d5 sans bloquer c8; cela coûte un tempo et cède l'initiative, donc Nf3 se développe d'abord.",
           "5": "Les Noirs se développent et contrôlent e4 sans trancher sur le centre; g3 lance ta pression sur la grande diagonale.",
@@ -316,7 +201,7 @@
           "9": "Les Noirs préparent le roque sans défier ton plan; ils sont passifs, et ton roque garde ta construction sûre.",
           "11": "Les Noirs finissent une carapace solide mais n'ont pas encore de rupture active; ta grande diagonale et ton plan e4 répondent à la passivité."
         },
-        "8": {
+        "7": {
           "1": "Les Noirs se développent de façon flexible et retardent...d5; ils concèdent l'espace central, donc c4 le revendique immédiatement.",
           "3": "Les Noirs gardent le centre compact et ouvrent le fou f8; ils enferment c8, tandis que Nf3 se développe sans engagement.",
           "5": "Les Noirs choisissent l'Indienne de la Dame et résolvent c8; ils retardent l'occupation centrale, donc g3 construit d'abord la diagonale la plus forte.",

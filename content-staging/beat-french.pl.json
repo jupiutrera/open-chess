@@ -4,33 +4,15 @@
       "title": "Pokonaj Francuską: Tarrasch od pierwszego ruchu",
       "intro": "Francuska buduje mur i uderza w d4 przez …c5. Odpowiadasz Tarraschem: 3.Nd2 wspiera e4, utrzymuje c3 wolne i omija wiązanie …Bb4. Zagraj główne linie ręcznie, potem z pamięci.",
       "steps": [
-        "Twój cel: skoczek na d4, goniec na b5 i pion d5 czarnych izolowany na otwartej linii. Tarrasch wymienia piony c, potem naciska d5 każdą figurą.",
-        "Czarne grają od razu …c5. Śledź strzałki i przeczytaj oba plany.",
+        "Twój cel, skoczek na d4.",
+        "Czarne grają od razu …c5.",
         "Główna linia z …c5 z pamięci.",
-        "Dlaczego 3.Nd2 zamiast 3.Nc3 we Francuskiej?",
-        "Czarne rozwijają się przez …Nf6. Centrum staje się łańcuchem: zagraj e5 i buduj za nim.",
+        "Czarne rozwijają się przez …Nf6.",
         "Łańcuch z …Nf6 z pamięci.",
-        "Czarne biją na e4. Z pamięci: odbij, wymień na f6, rozwijaj się.",
-        "Czarne wymieniają na d4. Z pamięci: odbij, potem unikaj widelca …Qa5+.",
-        "Jedna zasada obejmuje wszystkie cztery linie: rozwijaj skoczki, wspieraj e4 i każ czarnym płacić za …c5 lub …dxe4 przez otwarcie linii. Mur Francuskiej jest silny tylko, dopóki pozostaje zamknięty.",
-        "W pozycji łańcucha, dlaczego białe atakują d4 i e6 zamiast króla?"
+        "Czarne biją na e4.",
+        "Czarne wymieniają na d4.",
+        "Jedna zasada obejmuje wszystkie cztery linie, rozwijaj skoczki."
       ],
-      "why": {
-        "3": "3.Nc3 zaprasza …Bb4 i szturm pionów Winawera. 3.Nd2 utrzymuje piona c mobilnym i piona e4 obronionym, więc …c5 czarnych kosztuje strukturę pionów, nie figurę.",
-        "9": "Łańcuch jest tak silny jak jego podstawa. Uderz w d4 przez …c5, a cała struktura się rozluźnia; potem piony e6/d6 stają się celami dla wież i skoczka f3."
-      },
-      "options": {
-        "3": [
-          "Wspiera e4, utrzymuje c3 wolne dla piona i unika wiązania …Bb4",
-          "Przygotowuje Sb3 i c4, wcześnie kierując skoczka na pole c5",
-          "Zostawia otwartą przekątną gońca c1, by mógł od razu stanąć na g5"
-        ],
-        "9": [
-          "Podstawa łańcucha to d4, a głowa to e5; naciskaj podstawę, potem cofnięte piony",
-          "Bo czarny król zawsze jest bezpieczny za pionem e6, więc atak na niego nie ma sensu",
-          "Bo do króla mogłyby dotrzeć tylko gońce, a blokuje je własny biały pion e5"
-        ]
-      },
       "notes": {
         "1": {
           "0": "Zajmij centrum; Francuska uderzy w d4, więc e4 musi być gotowe do posunięcia.",
@@ -54,6 +36,19 @@
           "14": "Roszuj przed otwarciem pozycji; król musi być bezpieczny do środkowej gry.",
           "16": "Skoczek ustępuje i zerka na c5/d4; goniec na c5 jest celem."
         },
+        "3": {
+          "0": "e4: Francuska zaczyna się tak samo.",
+          "2": "d4 buduje centrum, zanim nadejdzie …c5.",
+          "4": "Nd2: skoczek Tarrascha, gotowy wesprzeć e4.",
+          "6": "Pion zdobywa przestrzeń i przepędza skoczka f6; łańcuch wskazuje na d6.",
+          "8": "Goniec zerka na h7 i wspiera piona e5.",
+          "10": "c3 wspiera d4 i przygotowuje odpowiedź cxd4 na …cxd4.",
+          "12": "Skoczek zmierza na f4/g3 i wspiera d4; czyści też c1 dla gońca.",
+          "14": "Odbij: d4 jest teraz podstawą łańcucha, a linia c się otwiera.",
+          "16": "Bij na f6: na …f6 czarnych odpowiada się otwarciem linii e.",
+          "18": "Skoczek wraca na f3, kryjąc d4 i atakując cofnięte piony e6/d6.",
+          "20": "Roszuj: król opuszcza centrum, zanim pozycja się otworzy."
+        },
         "4": {
           "0": "e4: Francuska zaczyna się tak samo.",
           "2": "d4 buduje centrum, zanim nadejdzie …c5.",
@@ -68,19 +63,6 @@
           "20": "Roszuj: król opuszcza centrum, zanim pozycja się otworzy."
         },
         "5": {
-          "0": "e4: Francuska zaczyna się tak samo.",
-          "2": "d4 buduje centrum, zanim nadejdzie …c5.",
-          "4": "Nd2: skoczek Tarrascha, gotowy wesprzeć e4.",
-          "6": "Pion zdobywa przestrzeń i przepędza skoczka f6; łańcuch wskazuje na d6.",
-          "8": "Goniec zerka na h7 i wspiera piona e5.",
-          "10": "c3 wspiera d4 i przygotowuje odpowiedź cxd4 na …cxd4.",
-          "12": "Skoczek zmierza na f4/g3 i wspiera d4; czyści też c1 dla gońca.",
-          "14": "Odbij: d4 jest teraz podstawą łańcucha, a linia c się otwiera.",
-          "16": "Bij na f6: na …f6 czarnych odpowiada się otwarciem linii e.",
-          "18": "Skoczek wraca na f3, kryjąc d4 i atakując cofnięte piony e6/d6.",
-          "20": "Roszuj: król opuszcza centrum, zanim pozycja się otworzy."
-        },
-        "6": {
           "0": "e4.",
           "2": "d4 zajmuje centrum.",
           "4": "Nd2 utrzymuje kształt Tarrascha.",
@@ -90,7 +72,7 @@
           "12": "Goniec zajmuje przekątną b1–h7 i zerka na skrzydło królewskie.",
           "14": "Roszuj i połącz wieże."
         },
-        "7": {
+        "6": {
           "0": "e4.",
           "2": "d4.",
           "4": "Nd2.",
@@ -124,6 +106,19 @@
           "15": "Czarne rozwijają skoczka w stronę f5/g6, skąd może blokować lub atakować d4.",
           "17": "Czarne cofają gońca, trzymając go na przekątnej a7–g1."
         },
+        "3": {
+          "1": "Czarne przygotowują …d5.",
+          "3": "Czarne zajmują centrum.",
+          "5": "Czarne rozwijają się i atakują e4, zapraszając cię do posunięcia lub obrony.",
+          "7": "Czarne cofają skoczka i przygotowują …c5 przeciw twojemu łańcuchowi.",
+          "9": "Czarne uderzają w podstawę łańcucha: standardowy kontr Francuskiej.",
+          "11": "Czarne dodają drugi atak na d4.",
+          "13": "Czarne wymieniają na d4, by rozluźnić łańcuch.",
+          "15": "Czarne atakują głowę łańcucha drugim przełamanie Francuskiej.",
+          "17": "Czarne odbijają i rzucają wyzwanie twojemu pionowi e5.",
+          "19": "Czarne rozwijają się i zerka na h2, przygotowując roszadę.",
+          "21": "Czarne roszują; zaczyna się wyścig obu królów."
+        },
         "4": {
           "1": "Czarne przygotowują …d5.",
           "3": "Czarne zajmują centrum.",
@@ -140,19 +135,6 @@
         "5": {
           "1": "Czarne przygotowują …d5.",
           "3": "Czarne zajmują centrum.",
-          "5": "Czarne rozwijają się i atakują e4, zapraszając cię do posunięcia lub obrony.",
-          "7": "Czarne cofają skoczka i przygotowują …c5 przeciw twojemu łańcuchowi.",
-          "9": "Czarne uderzają w podstawę łańcucha: standardowy kontr Francuskiej.",
-          "11": "Czarne dodają drugi atak na d4.",
-          "13": "Czarne wymieniają na d4, by rozluźnić łańcuch.",
-          "15": "Czarne atakują głowę łańcucha drugim przełamanie Francuskiej.",
-          "17": "Czarne odbijają i rzucają wyzwanie twojemu pionowi e5.",
-          "19": "Czarne rozwijają się i zerka na h2, przygotowując roszadę.",
-          "21": "Czarne roszują; zaczyna się wyścig obu królów."
-        },
-        "6": {
-          "1": "Czarne przygotowują …d5.",
-          "3": "Czarne zajmują centrum.",
           "5": "Czarne biją piona e4 — centralna wymiana Francuskiej.",
           "7": "Czarne rozwijają się i przygotowują …Ngf6, by rzucić wyzwanie skoczkowi e4.",
           "9": "Czarne rozwijają się i znowu atakują e4.",
@@ -160,7 +142,7 @@
           "13": "Czarne rozwijają się i przygotowują roszadę.",
           "15": "Czarne roszują; pozycja jest symetryczna, ale twój goniec jest aktywniejszy."
         },
-        "7": {
+        "6": {
           "1": "Czarne przygotowują …d5.",
           "3": "Czarne zajmują centrum.",
           "5": "Czarne uderzają w d4 od razu.",
@@ -175,115 +157,25 @@
       "title": "Pokonaj Francuską: gra przeciw izolowanemu pionowi",
       "intro": "Centralna wymiana Francuskiej zostawia czarnym piona na d5 bez piona-partnera. Ten pion nie jest słaby sam z siebie — jest słaby, gdy twoje figury kontrolują pole przed nim.",
       "steps": [
-        "Izolowany pion d5. Nie może być broniony przez innego piona, więc potrzebuje figur. Twoim zadaniem jest zablokować pole d4, doładować d5 i wymieniać figury — końcówka czyni słabość trwałą.",
-        "Plan: Re1, Be3 lub Bg5 i Nb3–d4. Wieża na e1 wspiera przełamanie e5; goniec wiąże skoczka c6; skoczek na d4 blokuje pole przed pionem.",
-        "Dlaczego wymiana figur jest tu dobra dla białych?",
-        "Czarne właśnie cofnęły gońca na d6. Znajdź ruch wieży, który zajmuje linię e.",
-        "Przeciw łańcuchowi cel się zmienia: podstawa d4 i cofnięte piony e6/d6. Użyj linii c i linii e, a dopiero potem szukaj króla.",
-        "Jaka jest właściwa kolejność przeciw łańcuchowi pionów?",
-        "Odbuduj całą główną linię z pamięci i zatrzymaj się na pozycji IQP."
+        "Izolowany pion d5. Nie może być broniony przez innego piona, więc potrzebuje figur.",
+        "Plan: Re1, Be3 lub Bg5 i Nb3–d4.",
+        "Znajdź ruch wieży, który zajmuje linię e.",
+        "Przeciw łańcuchowi cel się zmienia: podstawa d4 i cofnięte piony e6/d6."
       ],
       "why": {
-        "2": "Izolowany pion to utrapienie w środkowej grze i ciężar w końcówce. Wymień figury broniące d5, zatrzymaj wieżę i skoczka, a pion padnie lub zamarznie na zawsze.",
-        "3": "Re1 zajmuje linię e, zanim czarne zdołają ją zanegować. Wspiera e5, chroni piona e4 i przygotowuje podwojenie z hetmanem — standardowy nacisk przeciw IQP.",
-        "5": "Podstawa d4 utrzymuje głowę e5. Podkop d4 pomysłami …c5 lub c3, a głowa straci wsparcie. To ta sama logika, której czarne używają przeciw tobie — teraz ty używasz jej pierwszy."
-      },
-      "options": {
-        "2": [
-          "Każda wymiana zostawia pionowi d5 czarnych mniej obrońców, a końcówka go odsłania",
-          "Bo białe są opóźnione w rozwoju, a każda wymiana zmniejsza przewagę aktywności czarnych",
-          "Bo francuski goniec jest zły w każdej strukturze, a wymiany zostawiają go czarnym"
-        ],
-        "5": [
-          "Najpierw atakuj podstawę, potem głowę — podstawa wspiera wszystko",
-          "Najpierw atakuj czoło — gdy padnie przedni pion, podstawa się nie utrzyma",
-          "Wymień od razu wszystkie piony, bo otwarte pozycje zawsze sprzyjają atakującemu"
-        ]
-      },
-      "notes": {
-        "6": {
-          "0": "Zajmij centrum; Francuska uderzy w d4, więc e4 musi być gotowe do posunięcia.",
-          "2": "Zbuduj wielkie centrum, zanim uderzy w nie …c5 czarnych.",
-          "4": "Skoczek Tarrascha: wspiera e4, utrzymuje c3 wolne dla piona i uchyla się przed wiązaniem …Bb4.",
-          "6": "Drugi skoczek wspiera d4 i przygotowuje e5, jeśli czarne pozwolą.",
-          "8": "Wymień na d5: pion czarnych opuszcza centrum, a d5 staje się celem.",
-          "10": "Goniec wiąże skoczka c6 i naciska piona d5.",
-          "12": "Zabierz piona c5: goniec czarnych musi odbić, a d5 zostaje izolowane.",
-          "14": "Roszuj przed otwarciem pozycji; król musi być bezpieczny do środkowej gry.",
-          "16": "Skoczek ustępuje i zerka na c5/d4; goniec na c5 jest celem."
-        }
-      },
-      "theirNotes": {
-        "6": {
-          "1": "Czarne przygotowują …d5 i trzymają gońca c8 za łańcuchem — na razie.",
-          "3": "Czarne zajmują centrum i rzucają wyzwanie e4.",
-          "5": "Czarne od razu uderzają w podstawę twojego centrum — główne przełamanie Francuskiej.",
-          "7": "Czarne rozwijają się i dodają drugi atak na d5/d4.",
-          "9": "Czarne odbijają pionem, zachowując centralnego piona, ale zostawiając d5 samego.",
-          "11": "Czarne rozwijają się aktywnie i zerka na h2; goniec wspiera też pomysły …c5.",
-          "13": "Czarne odbijają w stronę centrum i akceptują izolowanego piona d5.",
-          "15": "Czarne rozwijają skoczka w stronę f5/g6, skąd może blokować lub atakować d4.",
-          "17": "Czarne cofają gońca, trzymając go na przekątnej a7–g1."
-        }
+        "2": "Re1 zajmuje linię e, zanim czarne zdołają ją zanegować. Wspiera e5, chroni piona e4 i przygotowuje podwojenie z hetmanem — standardowy nacisk przeciw IQP."
       }
     },
     "beat-french-2": {
       "title": "Pokonaj Francuską: widelec hetmana i linia e",
       "intro": "Gracz Francuskiej ma jedną ulubioną pułapkę — widelec …Qa5+ — i jeden powracający koszmar — linię e i przekątną h7. Naucz się dostrzegać widelec, a potem skieruj koszmar na czarne.",
       "steps": [
-        "Widelec …Qa5+. Hetman czarnych szachuje na a5, a po Bd2, …Qe5 uderza w oba skoczki. Pojawia się, ilekroć białe zagrają Bg5 za wcześnie i skoczki d4/e4 stracą osłonę.",
-        "Białe właśnie zagrały Bg5. Jaka jest odpowiedź czarnych?",
-        "Wybierz bezpieczną drogę: odbij na d4, wymień na f6 i utrzymaj skoczki osłonięte.",
-        "Ostatni ruch czarnych …b6 był naturalny. Znajdź podwójny atak na linii e.",
-        "Dlaczego …b6 traci tu wieżę?",
-        "Dwie lekcje Francuskiej w jednej: nigdy nie pozwól, by widelec …Qa5+ złapał twoje centralne skoczki, i zawsze licz przekątną a8–h1, zanim czarne zagrają …b6. Ta sama geometria wygrywa i przegrywa partie.",
-        "Co jest wspólnym wątkiem obu pułapek Francuskiej?"
+        "Widelec …Qa5+. Hetman czarnych szachuje na a5, a po Bd2, …Qe5 uderza w oba skoczki.",
+        "Znajdź podwójny atak na linii e.",
+        "Dwie lekcje Francuskiej w jednej, nigdy nie pozwól, by widelec …Qa5+ złapał twoje centralne skoczki."
       ],
       "why": {
-        "1": "Szach zdobywa tempo, a hetman ląduje na e5 z podwójnym atakiem. Lekcja brzmi nie „nigdy nie graj Bg5” — lecz „policz obrońców swoich centralnych skoczków, zanim zwiążesz”.",
-        "3": "Qe4! uderza w h7 i wieżę a8 naraz. Goniec na d3 kryje h7, więc …g6 jest wymuszone, a Qxa8 zbiera wieżę. …b6 gracza Francuskiej to ruch, który otwiera przekątną.",
-        "4": "Kolejność ruchów to cała pułapka. …b6 jest w porządku, gdy …Bb7 jest gotowe; zagrane ruch za wcześnie zostawia wieżę a8 za otwartą przekątną. Widelec hetmana robi resztę.",
-        "6": "Pułapki Francuskiej to pułapki geometrii: przekątne a4–e8 i a8–h1. Trzymaj króla i hetmana z dala od nich, dopóki twoje figury się nie rozwiną, a pułapki znikną."
-      },
-      "options": {
-        "1": [
-          "Szach na a5 wymusza Bd2, potem hetman ląduje na e5 i uderza w oba centralne skoczki",
-          "Hetman idzie na d6 i atakuje skoczka d4, którego białe nie zdążą obronić",
-          "Goniec spokojnie wychodzi na d7, a czarne roszują, zanim związanie zacznie się liczyć"
-        ],
-        "4": [
-          "Otwiera przekątną a8–h1, zanim goniec c8 zdąży ją zająć, a Qe4 uderza w h7 i a8 naraz",
-          "Pozwala od razu na Hxb6, bo piona b6 broni tylko związany pion",
-          "Po Sc4 więzi własnego hetmana czarnych, a uwolnienie go kosztuje wieżę"
-        ],
-        "6": [
-          "Szach hetmanem lub widelec hetmana na otwartej przekątnej rozstrzyga partię, zanim rozwój się skończy",
-          "Zbieranie pionów zawsze wygrywa z obroną francuską, bo czarne są za wolne, by to ukarać",
-          "Zły goniec nie ma znaczenia: obie pułapki działają tylko dlatego, że czarne roszują za wcześnie"
-        ]
-      },
-      "notes": {
-        "2": {
-          "0": "e4.",
-          "2": "d4.",
-          "4": "Nd2.",
-          "6": "Drugi skoczek wspiera d4.",
-          "8": "Odbij: skoczek na d4 jest skałą, a …dxe4 nie zdobędzie piona.",
-          "10": "Odbij: skoczek na e4 uderza w f6 i d6.",
-          "12": "Wymieniaj, zanim czarne się rozplączą; odbicie hetmanem blokuje przekątną d8–h4.",
-          "14": "Skoczek zmierza na c7/d6 i oddala się od pomysłów …Qe5."
-        }
-      },
-      "theirNotes": {
-        "2": {
-          "1": "Czarne przygotowują …d5.",
-          "3": "Czarne zajmują centrum.",
-          "5": "Czarne uderzają w d4 od razu.",
-          "7": "Czarne wymieniają na d4, by otworzyć linię c i uwolnić pozycję.",
-          "9": "Czarne biją piona e4, licząc że odbicie skoczkiem rozluźni d4.",
-          "11": "Czarne rozwijają się i atakują e4.",
-          "13": "Czarne odbijają hetmanem, utrzymując piony nienaruszone, ale odsłaniając hetmana."
-        }
+        "1": "Qe4! uderza w h7 i wieżę a8 naraz. Goniec na d3 kryje h7, więc …g6 jest wymuszone, a Qxa8 zbiera wieżę. …b6 gracza Francuskiej to ruch, który otwiera przekątną."
       }
     }
   },

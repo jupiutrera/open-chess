@@ -2,338 +2,178 @@
   "lessons": {
     "checkmate-patterns-back-rank": {
       "title": "Matti sulla traversa",
-      "intro": "Un re dietro tre pedoni mai mossi non ha aria. Una torre o una donna che arriva sull’ultima traversa chiude la partita. Impara a vederlo a tuo favore e contro di te.",
+      "intro": "Tre pedoni fermi ingabbiano il re; scacco in ultima traversa, matto.",
       "steps": [
-        "Lo schema: i pedoni neri in f7, g7 e h7 sono le sbarre della gabbia. Una torre in e8 dà scacco lungo la traversa e ogni casa di fuga è già occupata. Cercalo ogni volta che l’ultima traversa resta senza difensori.",
-        "La cura è la «luft»: un passo di pedone come …h6 dà una casa al re. Ora Ke8+ è solo uno scacco: Kh7 e l’attacco è finito. Prima di attaccare spendi un tempo per la tua luft; prima di dare matto conta chi difende la loro ultima traversa.",
-        "Muove il Bianco. Le due torri nere sono andate a caccia sull’ala di donna. Puniscile in una mossa.",
-        "Muove il Bianco: matto in 2. Quale pezzo nero è l’unico guardiano dell’ultima traversa?",
-        "Muove il Bianco: matto in 3. La tua donna e la tua torre sono già sulla colonna f.",
-        "Muove il Bianco: matto in 3. La torre nera in c5 è l’unica amica dell’ultima traversa… e anche la tua è debole.",
-        "Muove il Bianco: matto in 3. Entrambe le torri mirano a f8, ma il re può ancora nascondersi in g8. Togligli prima quella casa.",
-        "Muove il Bianco: matto in 4. La donna nera è in e3, quindi servono solo scacchi. Comincia dal sacrificio più grande.",
-        "Il tuo re è nascosto dietro f2, g2, h2 e una sola torre difende la tua ultima traversa. Prima di iniziare il tuo attacco, qual è l’abitudine migliore?"
+        "I suoi pedoni ingabbiano il re: scacco in ultima traversa, matto.",
+        "Bianchi: punisci i guardiani assenti in ultima traversa.",
+        "Bianchi: rimuovi l’unico guardiano in ultima traversa.",
+        "Bianchi: matto in tre con scacchi.",
+        "L’esca ha trascinato la torre fuori: matto in ultima traversa."
       ],
       "why": {
-        "2": "Re8#. Le torri in b6 e c4 non possono tornare sull’ottava traversa e f7, g7, h7 tolgono ogni casa di fuga. Una mossa lenta come Ke2 darebbe tempo per …h6 o …Rb8: quando l’ultima traversa è vuota, colpisci subito.",
-        "3": "Qxf8+! elimina il guardiano. Rxf8 è forzata, poi Rxf8# perché g7 e h7 bloccano il re. Rxf6? fallisce per …Qxb8: la donna nera era in presa solo finché la tua donna la attaccava.",
-        "4": "Qxf7+ Kh8, poi l’adescamento Qf8+! Rxf8 Rxf8#: la torre e8 è attirata in f8 e catturata con matto mentre g7 e h7 chiudono l’angolo. Prendere un pedone con Qxd5? permette …Be6 e la donna in e2 comincia a dare scacchi.",
-        "5": "Qc8+! Rxc8 Rxc8+ Qe8 Rxe8#. Il sacrificio di donna attira la torre in c8, dove la tua la cattura con scacco, e cade anche la donna che si interpone. Qxe5?? vince un cavallo ma finisce in …Rxc1#: controlla sempre prima la tua ultima traversa.",
-        "6": "Bc4+ Kh8 spinge il re nell’angolo. Poi Raxf8+! Rxf8 Rxf8#: la torre nera in f2 deve andarsene per ricatturare e così apre la colonna f alla tua altra torre. Rxf8+ subito? Kxf8 e il re scappa.",
-        "7": "Qxf7+! Rxf7 Rb8+ Rf8 Bxe6+ Kh8 Rxf8#. Il sacrificio attira la torre in f7, Rb8+ la costringe a tornare inchiodata sull’ottava e Bxe6+ manda il re in h8: la torre inchiodata cade con matto. Rxf7? permette …Qe4+ e partono gli scacchi neri.",
-        "8": "Una luft come h3 costa un tempo ed elimina ogni trucco sulla traversa per il resto della partita, così le tue torri restano libere di attaccare. Raddoppiare le torri lega due pezzi alla difesa, e una torre nera sola in e1 può ancora dare matto senza donne."
-      },
-      "options": {
-        "8": [
-          "Spendere un tempo per una luft tranquilla",
-          "Raddoppiare le torri a guardia della prima",
-          "Cambiare le donne così il matto sparisce"
-        ]
+        "1": "Re8#: le torri sono troppo lontane per tornare, f7 g7 h7 bloccano le fughe. Colpisci ora.",
+        "2": "Qxf8+ Rxf8 Rxf8#: il sacrificio rimuove il guardiano. g7 h7 sigillano il re.",
+        "3": "Qxf7+ Kh8 Qf8+ Rxf8 Rxf8#: l’esca trascina la torre su f8, i pedoni sigillano l’angolo."
       }
     },
     "checkmate-patterns-anastasia": {
       "title": "Matto di Anastasia",
-      "intro": "Un cavallo accanto al re e una torre o una donna sulla colonna del bordo: il re resta schiacciato contro il lato dal suo stesso pedone g. Il nome viene da un vecchio romanzo tedesco; lo schema compare di continuo nelle partite vere.",
+      "intro": "Cavallo accanto al re, torre dà scacco sulla colonna del bordo.",
       "steps": [
-        "Lo schema: il cavallo in e7 controlla g8 e g6, il pedone nero chiude g7 e la torre dà scacco lungo la colonna h. La ricetta: scacco di cavallo in e7, il re va sulla colonna h, torre o donna si spostano.",
-        "Muove il Nero. Il cavallo in e2 toglie già g1 e g3 al re bianco. Chiudi.",
-        "Muove il Bianco: matto in 2. Il tuo cavallo in e6 sorveglia già g5 e g7.",
-        "Muove il Bianco: matto in 2. Trova lo scacco di cavallo che spinge il re verso la colonna h.",
-        "Muove il Bianco: matto in 3. Prima lo scacco di cavallo, poi porta la donna sulla colonna h.",
-        "Muove il Bianco: matto in 3. Il Nero offre il cambio delle donne. Accetta: la ripresa ti apre una colonna.",
-        "Muove il Bianco: matto in 4. La donna nera e il pedone e3 sono vicini al tuo re, quindi solo scacchi. Guarda cosa fa una mossa di cavallo alla diagonale b1–h7.",
-        "Nel matto di Anastasia lo scacco lo dà la torre. Qual è esattamente il compito del cavallo?"
+        "Il cavallo copre g8 g6; la torre dà scacco sulla colonna h.",
+        "Neri: il cavallo copre già le fughe.",
+        "Bianchi: la torre dà scacco sulla colonna h.",
+        "Bianchi: lo scacco di cavallo spinge il re fuori.",
+        "Re bloccato sulla colonna h: il cavallo sigilla le fughe."
       ],
       "why": {
-        "1": "…Rh5#. La torre dà scacco sulla colonna h, il cavallo copre g1 e g3 e g2 è il pedone bianco stesso. È il matto di Anastasia visto dall’altro lato della scacchiera.",
-        "2": "Rh3+ Bh4 Rxh4#. L’alfiere può solo interporsi e, una volta catturato, il re resta chiuso: il cavallo copre g5 e g7, la colonna h è tua e g6 è il suo stesso pedone. Nxg5? cambia proprio il cavallo che costruisce la rete.",
-        "3": "Ne7+ Kh7 Rh4#. Il cavallo in e7 copre g8 e g6, g7 è chiusa dal pedone nero e la torre si sposta lungo la quarta traversa. Nh6+? gxh6 apre il riparo del re invece di chiuderlo.",
-        "4": "Ne7+ Kh7 Qh4+ Bh5 Qxh5#. L’unico scudo nero sulla colonna h è l’alfiere, e cade semplicemente. Bxf7+? Rxf7 regala un alfiere e lascia alla torre la difesa lungo la settima traversa.",
-        "5": "Qxg5 hxg5 Ne7+ Kh7 Rh1#. Ricatturando con …hxg5 sparisce il pedone h: la tua torre arriva sulla colonna h mentre e7 copre g8 e g6 e g7 è chiusa. Prima Ne7+? Qxe7 e il cavallo è perso.",
-        "6": "Ne7+ Kh8 Qxh7+! Kxh7 Rh2+ Qh5 Rxh5#. Lo scacco di cavallo apre anche la b1–h7, il sacrificio di donna strappa il pedone h e la torre d2 scivola sulla seconda traversa fino alla colonna h. Nxg7? permette …Qh1+ e il matto lo prendi tu.",
-        "7": "La torre dà scacco da lontano, quindi non ha bisogno di protezione, e il cavallo non inchioda mai. Il cavallo in e7 toglie g8 e g6 e il pedone g7 chiude l’ultima porta. Senza il cavallo il re si sposta di lato."
-      },
-      "options": {
-        "7": [
-          "Togliere g8 e g6, le case accanto alla colonna",
-          "Proteggere la torre perché il re non la prenda",
-          "Inchiodare il pedone g7 perché non si muova"
-        ]
+        "1": "Rh5#: il cavallo copre g1 g3, il suo pedone blocca g2. Matto sulla colonna del bordo.",
+        "2": "Rh3+ Bh4 Rxh4#: il alfiere blocca soltanto. Il cavallo copre g5 g7, il pedone blocca g6.",
+        "3": "Ne7+ Kh7 Rh4#: il cavallo copre g8 g6, il suo pedone blocca g7."
       }
     },
     "checkmate-patterns-boden": {
       "title": "Matto di Boden: due alfieri incrociati",
-      "intro": "Due alfieri su diagonali che si incrociano possono dare matto da soli, purché i pezzi del re chiudano le sue ultime case. Il bersaglio preferito è un re arroccato lungo.",
+      "intro": "Due alfieri incrociano le diagonali; i suoi pezzi bloccano il re.",
       "steps": [
-        "Lo schema: l’alfiere in a6 dà scacco attraverso b7, quello in f4 copre c7 e b8, e la torre e il cavallo neri in d8 e d7 chiudono il resto. Le due diagonali formano una X proprio sul re. Cercalo quando il pedone b ha lasciato b7.",
-        "Muove il Bianco. Il tuo alfiere in a6 controlla già b7 e c8. Fai entrare il secondo alfiere.",
-        "Muove il Nero. Il Bianco ha arroccato lungo e il tuo alfiere in d3 toglie già c2 e b1.",
-        "Muove il Bianco. Il Nero ha appena preso in g1 e minaccia …Rxd1+. Non riprendere: guarda c8.",
-        "Muove il Bianco. Il tuo alfiere in b6 controlla c7 e d8. Da dove dà scacco l’altro?",
-        "Muove il Bianco: matto in 2. Il Nero offre il cambio delle donne in h5. Hai di meglio: aprire la diagonale a6–c8.",
-        "Muove il Bianco: matto in 3. Il re non ha mai arroccato ed e6 protegge le case chiare davanti a lui.",
-        "Perché il matto di Boden comincia così spesso con un sacrificio in c6 o b7?"
+        "I alfieri incrociati danno scacco; i suoi pezzi bloccano le fughe.",
+        "Bianchi: porta dentro il secondo alfiere.",
+        "Neri: incrocia i alfieri, matto al re arroccato corto.",
+        "Bianchi: ignora il furto di torre, dai matto.",
+        "Alfieri incrociati, matto: i suoi pezzi murano il re."
       ],
       "why": {
-        "1": "Bxd6#. Gli alfieri si incrociano: d6 dà scacco lungo c7–b8 mentre a6 copre b7 e c8, e a7 e a8 sono neri. Bxf6? cambia solo un alfiere con un cavallo dopo gxf6, e il re si salva.",
-        "2": "…Ba3#. L’alfiere in e7 dà scacco lungo a3–c1, quello in d3 copre c2 e b1, e d1 e d2 sono la torre e il pedone bianchi. …Bxf1? cambia solo il tuo alfiere migliore.",
-        "3": "Ba6#. a6 dà scacco da b7, f4 copre c7 e b8, e il cavallo e la torre in d7 e d8 murano il re. Rxg1? permette …Nb8 che copre tutto; Bxd7+ recupera solo un pezzo.",
-        "4": "Be6#. Un alfiere dà scacco lungo e6–c8, l’altro copre c7 e d8, e la torre e il cavallo neri occupano b8 e b7. Uno scacco di scoperta come Kd3+ sembra brillante, ma …Kd7 e il re esce.",
-        "5": "Qxc6+! bxc6 Ba6#. Il sacrificio porta via il pedone b7, a6 dà scacco da b7, f4 copre b8 e c7, e d7 e d8 sono pezzi neri: lo stesso finale giocato da Boden nel 1853. Qxh5? gxh5 cambia le donne e il matto svanisce.",
-        "6": "Qxe6+! fxe6 Bh5+ g6 Bxg6#. Prendere col pedone f apre la diagonale h5–e8; l’alfiere in g5 copre e7 e d8, e d7 e f8 sono pezzi neri. Di nuovo due alfieri incrociati, stavolta sull’ala di re. Nd6+? Bxd6 perde solo il cavallo.",
-        "7": "La diagonale a6–c8 di solito è chiusa dal pedone b7 o da un pezzo in c6. Dare lì la donna la squarcia; il re resta a casa, il secondo alfiere è già al suo posto e d7 e d8 fanno il resto."
-      },
-      "options": {
-        "7": [
-          "Apre la diagonale all’alfiere che dà scacco",
-          "Trascina il re in avanti, nella scacchiera aperta",
-          "Libera una casa d’arrivo per il secondo alfiere"
-        ]
+        "1": "Bxd6#: i alfieri si incrociano, a6 copre b7 c8. a7 a8 sono suoi pezzi.",
+        "2": "Ba3#: il alfiere d3 copre c2 b1, la sua torre e il pedone bloccano d1 d2.",
+        "3": "Ba6#: scacco attraverso b7, f4 copre c7 b8. d7 d8 murano il re."
       }
     },
     "checkmate-patterns-epaulette": {
       "title": "Spalline e coda di rondine",
-      "intro": "Qui il re è soffocato dai suoi stessi pezzi, accanto o dietro di lui. Basta una donna davanti: a due case con i lati pieni, o attaccata al re con gli angoli posteriori occupati.",
+      "intro": "Re stretto dai suoi pezzi; uno scacco di donna davanti, matto.",
       "steps": [
-        "Matto a spalline: il re sta fra le sue torri in d8 e f8, come spalline. Una donna due case davanti, in e6, copre d7, e7 e f7. Non resta nulla. Le colpevoli sono di solito torri mai uscite dall’ultima traversa.",
-        "Coda di rondine: ora la donna sta proprio davanti al re, protetta dal pedone d5, e le due case in diagonale dietro al re, d8 e f8, sono la sua donna e la sua torre. In entrambi i matti i muri sono i pezzi del re stesso.",
-        "Muove il Nero. Il re bianco è finito in e2, proprio davanti alla sua donna e alla sua torre.",
-        "Muove il Bianco. Il re nero è in g7, con la sua torre in h8 e il pedone in h6.",
-        "Muove il Bianco: matto in 2. La donna nera è vicina al tuo re, quindi dai scacco subito. Guarda le torri in d8 e f8.",
-        "Muove il Bianco. Il re nero è andato in e7, proprio davanti alla sua donna e alla sua torre.",
-        "Muove il Nero: matto in 4. Spingi il re con scacchi di donna verso la sua donna e la sua torre.",
-        "Muove il Bianco: matto in 3. Donna e cavallo possono guidare il re fra la sua torre e8 e il pedone e6.",
-        "Spalline e coda di rondine sembrano diverse. Che cosa hanno in comune?"
+        "I suoi pezzi stringono il re; scacco di donna davanti, matto.",
+        "Neri: la donna atterra davanti.",
+        "Bianchi: la donna prende accanto al re.",
+        "Bianchi: spingi il re tra le torri.",
+        "Tra le sue stesse torri: lo scacco di donna dà matto."
       ],
       "why": {
-        "2": "…Qe3#. La donna atterra davanti al re, protetta dall’alfiere f4, e le case dietro, d1 e f1, sono occupate da donna e torre bianche: coda di rondine. …Qxf3+? Rxf3 regala semplicemente la donna.",
-        "3": "Qxf7#. La donna prende f7 accanto al re, l’alfiere c4 la protegge, e h8 e h6, dall’altro lato, sono la torre e il pedone neri. Qxg4? Qxg4 cambia solo le donne.",
-        "4": "Qd5+ Ke8 Qe6#. Il re è spinto fra le sue torri, le spalline, e la donna due case davanti, protetta da f5, copre d7, e7 e f7. Qe8+? Rdxe8 perde solo la donna.",
-        "5": "Qxe6#. La donna atterra davanti al re, sostenuta dalla torre h6 lungo la sesta traversa, e d8 e f8, la coda di rondine, sono la donna e la torre nere. Qxg7+? Rf7 fa respirare il re e ti resta solo un piccolo vantaggio.",
-        "6": "…Qh5+ Kg1 Qh2+ Kf1 Qh1+ Ke2 Qe1#. Ogni scacco avvicina il re di un passo; in e2 la sua donna e la sua torre occupano d3 e f3, e l’alfiere g3 protegge e1. …Qxd4? Qxd4 cambia solo le donne.",
-        "7": "Qb8+ Kd7 Nc5+ Ke7 Qc7#. La torre e8 e il pedone e6 sono le spalline, girate di lato; la donna a due case copre d6, d7, d8 e la settima, g5 toglie f6 e f8 è la torre nera. Qxg7? permette …Qg2+ e il Nero comincia a dare scacco.",
-        "8": "In entrambi i muri sono i pezzi del re: torri ai lati, o donna e torre dietro. Nelle spalline la donna non ha nemmeno bisogno di protezione e l’arrocco non cambia nulla. Quando un re è stretto dal suo stesso esercito, cerca uno scacco di donna davanti."
-      },
-      "options": {
-        "8": [
-          "I pezzi del re chiudono le sue case di fuga",
-          "La donna è sempre protetta da una torre",
-          "Il re ha già perso il diritto di arroccare"
-        ]
+        "1": "Qe3#: donna guardata dal alfiere f4, la sua donna e torre bloccano d1 f1.",
+        "2": "Qxf7#: il alfiere c4 guarda la donna, la sua torre e il pedone bloccano h8 h6.",
+        "3": "Qd5+ Ke8 Qe6#: la donna due case davanti copre d7 e7 f7."
       }
     },
     "checkmate-patterns-damiano-greco": {
       "title": "Matti di Damiano e di Greco",
-      "intro": "Due dei matti più antichi, entrambi sulla colonna h. Damiano: un pedone in g6 sostiene la donna in h7. Greco: un alfiere copre g8 mentre donna o torre danno scacco lungo la colonna h.",
+      "intro": "Il pedone guarda Qh7; il alfiere guarda g8, matti sulla colonna h.",
       "steps": [
-        "Matto di Damiano: la donna in h7 dà scacco, il pedone g6 la protegge e torre e pedone neri in f8 e f7 chiudono l’uscita. Attento quando un tuo pedone arriva in g6 contro un re arroccato: h7 diventa una pista d’atterraggio.",
-        "Matto di Greco: il re in h8 è chiuso dal suo pedone g7, l’alfiere c4 copre g8 da lontano e la donna dà scacco lungo la colonna h aperta. Spesso la colonna h si apre prima con un sacrificio in g3 o h6.",
-        "Muove il Bianco. Il tuo pedone in g6 è in profondità nel campo nero.",
-        "Muove il Bianco. Il Nero ha appena giocato …hxg5 e la colonna h è aperta. Quale pezzo copre già g8?",
-        "Muove il Bianco: matto in 2. Il pedone g6 è pronto; prima elimina la torre che guarda f8 e l’ultima traversa.",
-        "Muove il Nero: matto in 2. Il re bianco è in h1 e il tuo alfiere e3 copre già g1. Apri la colonna h.",
-        "Muove il Bianco: matto in 3. Il pedone g6 aspetta; bisogna trascinare il re nero in h8 e aprire la colonna h alla tua donna.",
-        "Muove il Nero: matto in 3. Il re bianco è in h1 e il tuo alfiere d4 copre g1.",
-        "Nel matto di Greco la donna dà scacco sulla colonna h. Perché il re non può andare in g8?"
+        "Il pedone g6 guarda Qh7; il alfiere guarda g8, la donna dà scacco sulla h.",
+        "Bianchi: il pedone g6 guarda h7.",
+        "Bianchi: il tuo alfiere copre già g8.",
+        "Bianchi: rimuovi prima il guardiano di f8.",
+        "Guardiano rimosso: il pedone g6 guarda il matto Damiano."
       ],
       "why": {
-        "2": "Qh7#. Il pedone g6 protegge h7, e f8 e f7 sono torre e pedone neri: matto di Damiano. Qxe5? vince un alfiere, ma …fxg6 elimina il pedone che rendeva possibile il matto.",
-        "3": "Qh5#. L’alfiere b3 copre g8 lungo la diagonale a2–g8, g7 è il pedone nero e la donna dà scacco lungo la colonna h: matto di Greco. Qxd7? Qxd7 cambia solo le donne.",
-        "4": "Rxf8+ Qxf8 Qh7#. La donna deve riprendere e ora chiude lei stessa f8; g6 protegge h7 e f7, quindi il re è bloccato. Qh7+? Qxh7 gxh7+ Kxh7 cambia tutto.",
-        "5": "…Ng3+! hxg3 Qh6#. Lo scacco di cavallo obbliga il pedone h a prendere, la donna si sposta lungo la sesta, g2 è il pedone bianco ed e3 copre g1: l’idea di Greco a colori invertiti. …Qxd5? exd5 perde solo la donna.",
-        "6": "Rh8+! Kxh8 Qh2+ Kg8 Qh7#. Il sacrificio di torre libera la colonna h, la donna dà scacco da h2 e quando il re torna in g8 è la figura di Damiano: g6 protegge h7, f8 è la torre nera. Qxc6? bxc6 regala la donna.",
-        "7": "…Ng3+! hxg3 Qh6+ Qh5 Qxh5#. Si dà il cavallo per aprire la colonna h, la donna bianca può solo interporsi e, presa quella, l’alfiere d4 copre ancora g1 mentre g2 è il pedone bianco. …Qxe5? permette Re1, che inchioda e vince la tua donna.",
-        "8": "La donna in h5 dà scacco solo sulla colonna h; non arriva a g8. Il pedone g7 chiude g7, non g8. È l’alfiere lontano in c4 a sigillare g8: prima di aprire la colonna h, metti un alfiere su quella diagonale."
-      },
-      "options": {
-        "8": [
-          "Un alfiere sulla diagonale a2–g8 la copre",
-          "La donna la copre lungo l’ottava traversa",
-          "Il suo pedone g7 gliela sbarra"
-        ]
+        "1": "Qh7#: g6 guarda la donna, la sua torre e il pedone bloccano f8 f7. Matto Damiano.",
+        "2": "Qh5#: il alfiere b3 copre g8, il suo pedone blocca g7. Matto Greco sulla colonna h.",
+        "3": "Rxf8+ Qxf8 Qh7#: la ripresa blocca f8 da sé. g6 guarda h7."
       }
     },
     "checkmate-patterns-hook": {
       "title": "Il matto dell’uncino",
-      "intro": "Torre, cavallo e pedone agganciati in catena: il pedone protegge il cavallo, il cavallo la torre, e la torre dà matto accanto al re.",
+      "intro": "Il pedone guarda il cavallo, il cavallo la torre: catena che dà matto accanto al re.",
       "steps": [
-        "Lo schema: la torre in c8 dà scacco, il cavallo d6 protegge la torre, il pedone e5 protegge il cavallo, e il pedone e la torre del re chiudono b6 e d7. Ogni anello protegge il successivo, quindi il re non può prendere nulla.",
-        "Muove il Bianco. Il tuo cavallo in d6 è accanto al re, protetto dal pedone e5.",
-        "Muove il Bianco. Il cavallo f6, sostenuto da e5, tocca già h7.",
-        "Muove il Bianco. Il re nero è salito in f6. Aggancialo.",
-        "Muove il Bianco: matto in 2. Prima uno scacco di pedone dall’aria innocua, poi forma la catena.",
-        "Muove il Bianco: matto in 2. Il cavallo d6 controlla già c8 e b7. Spingi il re lì.",
-        "Muove il Bianco: matto in 3. Il Nero minaccia …Qh3#, quindi servono scacchi. Il tuo cavallo g6 poggia sul pedone h5.",
-        "Nel matto dell’uncino, perché il pedone e5 è così importante?"
+        "Pedone guarda cavallo, cavallo guarda torre accanto al re.",
+        "Bianchi: la torre atterra accanto al re.",
+        "Bianchi: il cavallo f6 tocca già h7.",
+        "Bianchi: il re è andato su f6. Aggancialo.",
+        "La catena tiene: pedone guarda cavallo, cavallo guarda torre."
       ],
       "why": {
-        "1": "Rxf7#. La torre atterra accanto al re, il cavallo d6 la protegge, e5 protegge il cavallo, il cavallo b7 copre d8 ed e6 è il pedone nero. Nc8+? Rhxc8 regala solo un cavallo.",
-        "2": "Rh7#. La torre dà scacco in h7, il cavallo f6 la protegge e copre g8, e5 protegge il cavallo, g6 e f8 sono neri. Nh5+? gxh5 apre il re invece di agganciarlo.",
-        "3": "Rxf7#. La torre accanto al re è protetta dal cavallo e5, a sua volta protetto da f4; f4 toglie anche g5, e5 copre g6 ed e6 è il pedone nero. g5+? Kg7 e il re scivola indietro.",
-        "4": "g4+ Kf4 Re4#. La torre e4 è protetta dal cavallo g5, il cavallo da h4; g4 toglie f5, il cavallo copre f3 e il re in h3 protegge g3 e g4. Rf6+? Kxf6 regala la torre.",
-        "5": "Rf8+ Kc7 Rc8#. Esattamente la figura della lezione: la torre in c8, protetta da d6, protetto da e5, con b6 e d7 chiuse da pedone e torre neri. Nf7+? Ke7 lascia fuggire il re al centro.",
-        "6": "Qd8+! Nxd8 Rf8+ Kh7 Rh8#. Il sacrificio di donna allontana il cavallo e6 da f8, la torre dà scacco e in h8 è protetta dal cavallo g6, a sua volta protetto da h5; g7 e h6 sono pedoni neri. Qxg5?? permette …Qh3#.",
-        "7": "Senza e5 il re prende semplicemente il cavallo d6, e allora anche la torre c8 resta senza protezione. Il pedone è l’ancora della catena. La casa c6 la copre la torre lungo la colonna c, non il pedone."
-      },
-      "options": {
-        "7": [
-          "Protegge il cavallo che protegge la torre",
-          "Toglie al re la casa c6",
-          "Ripara il tuo re dalla torre nera"
-        ]
+        "1": "Rxf7#: il cavallo d6 guarda la torre, e5 guarda il cavallo. Il suo pedone blocca e6.",
+        "2": "Rh7#: f6 guarda la torre, e5 guarda il cavallo. g6 f8 sono suoi pezzi.",
+        "3": "Rxf7#: il cavallo e5 guarda la torre, f4 guarda il cavallo. e6 è il suo pedone."
       }
     },
     "checkmate-patterns-lolli-morphy-pillsbury": {
       "title": "Lolli, Morphy e Pillsbury",
-      "intro": "Tre matti attorno alla colonna g. Lolli: un pedone in f6 permette alla donna di atterrare in g7. Morphy e Pillsbury: torre e alfiere si dividono la colonna g e la grande diagonale; uno dà scacco, l’altro chiude.",
+      "intro": "Pedone-cuneo su f6, o torre e alfiere sulla colonna g.",
       "steps": [
-        "Matto di Lolli: il tuo pedone f6 è un cuneo nel riparo del re. La donna atterra in g7, protetta da f6, e copre f8, h8, f7 e h7. Il pedone nero g6 ha lasciato un buco in g7. Un pedone in f6 contro un re arroccato è già una minaccia di matto.",
-        "Il matto di Morphy e quello di Pillsbury condividono un’idea: la torre tiene la colonna g, l’alfiere la grande diagonale a1–h8 e il pedone h7 chiude l’angolo. Nel matto di Morphy l’alfiere dà scacco in h8 e la torre sigilla g8 e g7.",
-        "Il matto di Pillsbury scambia i ruoli: la torre dà scacco lungo la colonna g e l’alfiere b2 sigilla h8 da lontano. f8, f7 e h7 sono neri. Ricordali entrambi: quando torre e alfiere mirano insieme a g7 e h8, di solito uno dei due può dare matto.",
-        "Muove il Nero. Il re bianco ha appena preso in g1. Il tuo alfiere b7 guarda già h1.",
-        "Muove il Bianco: matto in 2. Torre sulla colonna g, alfiere sulla grande diagonale: in che ordine?",
-        "Muove il Bianco: matto in 2. Il tuo pedone f6 è il cuneo. Dove deve andare prima il re?",
-        "Muove il Bianco: matto in 3. Il tuo alfiere b2 controlla già h8. Usa la colonna g.",
-        "Muove il Nero: matto in 3. Il tuo pedone f3 è il cuneo vicino al re bianco. Libera la strada alla donna.",
-        "Muove il Bianco: matto in 3. La prima mossa, tranquilla, minaccia Qxg7#. Se il Nero prende, la colonna g si apre alla tua torre.",
-        "I matti di Morphy e di Pillsbury usano la stessa torre e lo stesso alfiere. Qual è la vera differenza?"
+        "Il pedone f6 guarda Qg7; torre e alfiere condividono la colonna g.",
+        "Neri: il tuo alfiere sigilla già h1.",
+        "Bianchi: prima scacco di torre, il alfiere dà matto.",
+        "Bianchi: il pedone f6 è il cuneo.",
+        "Il pedone-cuneo guarda la donna: Lolli dà matto su g7."
       ],
       "why": {
-        "3": "…Rg8#. Matto di Pillsbury: la torre dà scacco sulla colonna g aperta, l’alfiere b7 sigilla h1 lungo la grande diagonale, e f1, f2 e h2 sono pezzi bianchi. …Bxd4? cambia soltanto e il re ha tempo di scappare.",
-        "4": "Rg4+ Kh8 Bxf6#. Prima lo scacco di torre, che spinge il re nell’angolo; poi l’alfiere prende f6 con scacco, la torre sigilla g8 e g7, e h7 è il pedone nero: matto di Morphy. Prima Bxf6? Il Nero si difende senza problemi.",
-        "5": "Qh6+ Kg8 Qg7#. Lo scacco da h6 manda il re in g8 e la donna atterra in g7 protetta da f6: matto di Lolli. Bxg6?? sembra d’attacco ma permette …Rd2+ e il Nero dà matto per primo.",
-        "6": "Rg1+ Qg4 Rxg4+ Bg5 Rxg5#. Il Nero può solo mettere pezzi sulla colonna g e tu li prendi uno a uno con scacco; b2 sigilla h8, e f8, f7, h7 sono neri. Il matto di Pillsbury allo stato puro.",
-        "7": "…Rh1+! Kxh1 Qh3+ Kg1 Qg2#. Il sacrificio di torre trascina il re nell’angolo, la donna arriva con scacco e g2 è protetta da f3: matto di Lolli dal lato del Nero. …Qxe1? Rxe1 cambia la tua donna per una torre.",
-        "8": "Qf6!! gxf6 Rg3+ Kh8 Bxf6#. Prendere la donna apre la colonna g e lascia un pedone in f6 che l’alfiere cattura con scacco; la torre sigilla g8 e h7 chiude l’angolo: matto di Morphy. Bxg7? exf3 perde solo la donna.",
-        "9": "Stessi pezzi, stesse linee, ruoli scambiati. Nel matto di Morphy l’alfiere dà scacco sulla diagonale e la torre sigilla la colonna g; in quello di Pillsbury la torre dà scacco sulla colonna g e l’alfiere sigilla h8. In nessuno dei due serve la donna."
-      },
-      "options": {
-        "9": [
-          "Quale dei due pezzi dà scacco",
-          "Da quale lato della scacchiera è il re",
-          "Se una donna sostiene lo scacco finale"
-        ]
+        "1": "Rg8#: la torre dà scacco sulla colonna g, b7 sigilla h1. I suoi pezzi bloccano le fughe.",
+        "2": "Rg4+ Kh8 Bxf6#: la torre sigilla g8 g7, il suo pedone blocca h7. Matto Morphy.",
+        "3": "Qh6+ Kg8 Qg7#: f6 guarda la donna su g7. Matto Lolli."
       }
     },
     "checkmate-patterns-legal": {
       "title": "Matto di Légal",
-      "intro": "Un cavallo inchiodato può comunque muoversi. Se l’alfiere lascia il proprio re per prendere la tua donna, Bxf7+ e il salto del secondo cavallo danno matto al centro.",
+      "intro": "Il cavallo inchiodato può muoversi se dà matto al re.",
       "steps": [
-        "La rete finale: il cavallo in d5 dà scacco e copre f8 e f6. Il cavallo in e5 protegge l’alfiere in f7 e copre d7; l’alfiere copre e6 ed e8. I pezzi neri chiudono il resto.",
-        "Muove il Bianco: matto in 2. Il Nero ha appena preso la tua donna in d1. Non riprendere l’alfiere.",
-        "Muove il Bianco: matto in 2. Stessa idea, con più pezzi sulla scacchiera. Trova prima il pezzo che dà scacco.",
-        "Muove il Nero: matto in 2. Il Bianco ha appena preso la tua donna in d8, ma il suo re è ancora al centro.",
-        "Muove il Bianco. L’alfiere in g4 inchioda il tuo cavallo f3 contro la donna. L’inchiodatura è davvero assoluta?",
-        "Muove il Bianco: matto in 3 se il Nero prende la donna. Il cavallo c6 può riprendere in e5: gioca lo stesso il sacrificio.",
-        "Quando un cavallo inchiodato può muoversi lo stesso?"
+        "Il cavallo inchiodato si muove se costruisce la rete di matto.",
+        "Bianchi: non riprendere il alfiere.",
+        "Neri: stessa rete, colori invertiti.",
+        "Bianchi: il cavallo inchiodato salta comunque.",
+        "Il alfiere avido muore: il cavallo inchiodato dà matto."
       ],
       "why": {
-        "1": "Bxf7+ Ke7 Nd5#. L’alfiere è protetto dal cavallo e5, quindi il re non può prenderlo; poi il secondo cavallo arriva in d5 con tutta la rete di Légal. Kxd1? recupera solo un alfiere per una donna e lascia il Nero con l’unica donna.",
-        "2": "Bxf7+ Ke7 Nd5#. Lo scacco deve venire dall’alfiere: arriva in f7 protetto dal cavallo e5. Nxf7? prende lo stesso pedone ma non dà scacco, quindi il Nero conserva il materiale in più e la rete non si forma mai.",
-        "3": "Bxf2+ Ke2 Nd4#: la rete di Légal a colori invertiti. L’alfiere f2 è protetto dal cavallo e4 e il cavallo c6 arriva in d4 con matto. Nxf2? attacca la donna ma non dà scacco; il Bianco la muove semplicemente e sopravvive.",
-        "4": "Nxe5! rompe l’inchiodatura perché prendere la donna perde contro un matto forzato. Dopo la migliore difesa …dxe5, Qxg4 vince semplicemente l’alfiere; dopo …Bxd1, Bxf7+ Ke7 Nd5# è il matto appena imparato. h3? permette …Bxf3, che cambia alfiere per cavallo, e il momento passa.",
-        "5": "Nxe5! Bxd1 Bxf7+ Ke7 Nd5#. L’alfiere avido abbandona il proprio re per una mossa di troppo. Se il Nero gioca invece …Nxe5, Qxh5 vince l’alfiere e il Bianco resta con la posizione migliore. g4? spinge solo l’alfiere in g6 e consuma l’unico momento in cui la donna poteva essere offerta.",
-        "6": "Un’inchiodatura contro la donna è solo materiale, non una regola. Se il cavallo che si muove avvia un matto forzato, l’alfiere non ha tempo di prendere la donna. Questo è tutto il trucco di Légal."
-      },
-      "options": {
-        "6": [
-          "Quando la mossa crea una minaccia più grande sul suo re",
-          "Quando il cavallo è protetto da due tuoi pezzi",
-          "Quando l’alfiere avversario è già molto attivo"
-        ]
+        "1": "Bxf7+ Ke7 Nd5#: il cavallo e5 guarda il alfiere, il cavallo d5 completa la rete.",
+        "2": "Bxf2+ Ke2 Nd4#: il cavallo e4 guarda il alfiere, il cavallo c6 atterra con matto.",
+        "3": "Nxe5!: Bxd1 perde contro Bxf7+ Ke7 Nd5#. L’inchiodatura ignora la minaccia di matto."
       }
     },
     "checkmate-patterns-queen-knight": {
       "title": "Matti di donna e cavallo",
-      "intro": "La donna atterra proprio accanto al re e il cavallo la tiene al sicuro. Un pezzo dà scacco, l’altro chiude le case di fuga.",
+      "intro": "La donna atterra accanto al re; il cavallo la tiene al sicuro.",
       "steps": [
-        "La donna dà matto da g7 perché il cavallo f5 la protegge. Copre f8 e h8, mentre i pedoni neri bloccano f7 e h7. Quando un cavallo difende la casa di arrivo della donna, il re non può prenderla.",
-        "Muove il Bianco. Il tuo cavallo in h5 punta già g7. Chiudi in una mossa.",
-        "Muove il Bianco. Il tuo cavallo in e5 difende già f7. Porta lì la donna.",
-        "Muove il Nero: matto in 3. Il re bianco è appena andato in c1, sulla stessa diagonale della tua donna attraverso b2.",
-        "Muove il Bianco: matto in 2. Donna e cavallo sono entrambi sull’ultima traversa. Muovi il cavallo con effetto.",
-        "Muove il Bianco: matto in 2. Il cavallo in g6 blocca la diagonale della tua donna verso h7. Spostalo senza perdere il suo ruolo.",
-        "Muove il Bianco: matto in 4. Ogni mossa bianca può essere scacco. Comincia con l’alfiere.",
-        "Perché la donna può stare proprio accanto al re avversario?"
+        "Il cavallo guarda la donna che atterra accanto al re.",
+        "Bianchi: il tuo cavallo tocca già g7.",
+        "Bianchi: il cavallo e5 guarda f7.",
+        "Neri: il cavallo protegge l’atterraggio su a2.",
+        "Donna accanto al re, cavallo di guardia: matto."
       ],
       "why": {
-        "1": "Qxg7#. Il cavallo h5 protegge la donna, f8 è la torre nera, h7 il cavallo nero, e h8 è coperta in diagonale. Qxh4? prende un alfiere ma perde la tua donna dopo …Qxh4.",
-        "2": "Qf7#. La donna dà scacco da vicino al re e il cavallo e5 la protegge. Ng6+? è uno scacco e una forchetta allettanti, ma dopo …Kg8 il cavallo sta solo cacciando la torre h8: hai scambiato il matto con materiale.",
-        "3": "Qa3+ Kb1 Nxc3+ Ka1 Qxa2#. Il cavallo prende c3 con scacco e poi protegge a2, così la donna può atterrare accanto al re. Prima Nxc3? non è nemmeno scacco: il cavallo attacca b1, non c1, e il re scappa.",
-        "4": "Ne6+! apre la linea della donna sull’ottava traversa e controlla d8. Dopo Kd7, Qd8# arriva accanto al re protetta dal cavallo. Be4? attacca la donna nera, ma …Qxb2+ e …Qa1+ danno scacco perpetuo.",
-        "5": "Nf8+! è scacco doppio: il cavallo attacca h7 e la diagonale della donna si apre nello stesso momento. Dopo Kh8, Qh7# è protetta dal cavallo. Ne5+? apre la stessa linea ma abbandona h7, quindi …Kg8 scappa.",
-        "6": "Bh7+! Kh8 Ng6+ Kxh7 Nf8+ Kg8 Qh7#. L’alfiere spinge il re di lato, il cavallo salta e libera la diagonale, e f8 è la casa che dà scacco e protegge h7 insieme. Prima Ng6? non è scacco: …Nf6 copre h7 mentre il tuo alfiere blocca ancora c2–h7.",
-        "7": "Un re può prendere un pezzo che dà scacco se non è protetto. Qui quella cattura è illegale perché il cavallo difende la donna; il cavallo toglie anche case che la donna non copre."
-      },
-      "options": {
-        "7": [
-          "Il cavallo protegge la donna e controlla le fughe",
-          "La donna attacca in due direzioni contemporaneamente",
-          "Il re non può catturare mentre è sotto scacco"
-        ]
+        "1": "Qxg7#: il cavallo h5 guarda la donna, i suoi pezzi bloccano f8 h7.",
+        "2": "Qf7#: donna accanto al re, il cavallo e5 la guarda. Matto, non materiale.",
+        "3": "Qa3+ Kb1 Nxc3+ Ka1 Qxa2#: il cavallo guarda la donna accanto al re."
       }
     },
     "checkmate-patterns-two-rooks-opera": {
       "title": "Due torri e il matto dell’opera",
-      "intro": "Due torri possono spingere il re fino al bordo, traversa dopo traversa. Nel matto dell’opera una torre dà lo scacco finale mentre un alfiere la protegge da lontano.",
+      "intro": "Le torri tagliano le traverse; o la torre dà scacco, il alfiere guarda.",
       "steps": [
-        "Il finale della scala: la torre in a8 dà scacco sull’ottava traversa mentre la torre in b7 possiede la settima. Le torri non si affollano vicino al re; tagliano ogni casa da lontano.",
-        "Matto dell’opera: la torre in d8 dà scacco accanto al re e l’alfiere in g5 la protegge attraverso f6 ed e7. L’alfiere e il pedone neri chiudono f8 e f7. Un pezzo dà scacco; l’alfiere è la guardia del corpo.",
-        "Muove il Bianco. Una torre nera è ancora sull’ultima traversa. Eliminala.",
-        "Muove il Nero: matto in 2. Entrambe le torri sono sulla seconda traversa. Quale deve dare scacco per prima?",
-        "Muove il Bianco: matto in 2. Il Nero ha appena preso la tua donna in e8. Riprendi la torre con un’idea di matto.",
-        "Muove il Bianco: matto in 2. Il tuo re è esposto, quindi l’attacco deve finire subito.",
-        "Muove il Bianco: matto in 2. La donna nera sta mangiando i tuoi pezzi. Non difendere: forza.",
-        "Muove il Bianco: matto in 3. Il pedone h7 è il gancio. Sacrifica la donna per aprire la colonna h.",
-        "Nel matto dell’opera, perché la torre può stare accanto al re?",
-        "Ora gioca tu. Una torre dà scacco, l’altra sorveglia la traversa appena conquistata, e la scala sale finché il re raggiunge il bordo."
+        "Due torri tagliano le traverse; il alfiere guarda la torre da lontano.",
+        "Bianchi: rimuovi l’ultimo difensore in ultima traversa.",
+        "Neri: quale torre dà scacco prima?",
+        "Bianchi: la torre dà scacco, il alfiere guarda.",
+        "Il alfiere guarda la torre da lontano: matto dell’opera."
       ],
       "why": {
-        "2": "Rxf8#. La torre che dà scacco elimina l’unico difensore mentre la torre c7 possiede la settima traversa; h7 è il pedone nero. Rcc8? conserva entrambe le torri ma concede il primo scacco con …Rd1+, e il tuo re diventa il bersaglio.",
-        "3": "Ra1+! tiene la torre h2 a guardia della seconda traversa. Dopo l’interposizione Rc1, Rxc1# dà scacco sulla prima mentre h2 chiude e2, f2 e g2. Rh1+? usa la torre sbagliata e permette Qxh1.",
-        "4": "Rxe8+! Rf8 Rxf8#. La prima cattura elimina il difensore dell’ultima traversa; la seconda porta la torre in f8 protetta dall’alfiere c5 attraverso d6 ed e7. Kh1? o un’altra mossa tranquilla permette …Rxe1+ e l’attacco si rovescia.",
-        "5": "Re8+! Bf8 Rxf8#. L’alfiere nero può solo interporre in f8, dove la torre lo prende protetta dall’alfiere h6 attraverso g7. Bxf5? guadagna un pezzo ma permette …Qxe1, e le torri sono trascinate in difesa.",
-        "6": "Qxf8+! Kxf8 Rb8#. La donna elimina il cavallo f8 e trascina il re sull’ultima traversa; poi Rb8# dà scacco mentre la torre c7 controlla la settima. Qf4? conserva la donna ma perde la torre b1 dopo …Qxb1+.",
-        "7": "Qxh7+! Kxh7 Rh4+ Kg8 Rh8#. Il re è trascinato sulla colonna h, e la torre finale in h8 è protetta dall’alfiere f6 attraverso g7. Rxe6? vince solo un cavallo e riceve …Qxe6+.",
-        "8": "Il bordo non protegge i pezzi, e un re può prendere un pezzo che dà scacco se non è difeso. Nel matto dell’opera l’alfiere è la guardia del corpo: protegge la torre e copre la casa di fuga in diagonale."
-      },
-      "options": {
-        "8": [
-          "Un alfiere protegge la torre lungo una diagonale",
-          "La torre è protetta dal bordo della scacchiera",
-          "Il re non può mai prendere un pezzo di scacco"
-        ]
+        "1": "Rxf8#: la torre c7 domina la settima traversa, il suo pedone blocca h7.",
+        "2": "Ra1+ Rc1 Rxc1#: la torre h2 sigilla la seconda traversa. La torre sbagliata permette Qxh1.",
+        "3": "Rxe8+ Rf8 Rxf8#: il alfiere c5 guarda la torre attraverso e7. Matto dell’opera."
       }
     },
     "checkmate-patterns-forcing-lines": {
       "title": "Matto in due e tre: linee forzate",
-      "intro": "Quando ogni mossa è scacco, il difensore non ha mai un turno libero. Per questo una donna può essere sacrificata senza compenso materiale: il re è già in trappola.",
+      "intro": "Ogni mossa è scacco: il difensore non ha mai il turno.",
       "steps": [
-        "Il Nero è a una mossa dal promuovere in e1, ma il Bianco vince perché entrambe le sue mosse sono scacchi. Qxh7+! non è un azzardo: Kxh7 è l’unica risposta, poi la torre arriva in h3. Gli scacchi scelgono le mosse dell’avversario.",
-        "La rete finale: la torre dà scacco sulla colonna h, l’alfiere b3 chiude g8, il pedone f5 chiude g6 e il pedone g7 del Nero blocca l’ultima casa. Conta i guardiani, non i pezzi che hai ceduto.",
-        "Muove il Bianco: matto in 2. Il cavallo nero in f8 difende l’ultima traversa. Eliminalo con tempo.",
-        "Muove il Bianco: matto in 2. Il cavallo nero in e8 blocca sia la tua donna sia la tua torre.",
-        "Muove il Bianco: matto in 2. La tua donna è attaccata dalla torre f7, quindi la mossa di torre deve essere scacco.",
-        "Muove il Bianco: matto in 3. Il pedone h7 è difeso solo dal re. Sacrifica proprio lì.",
-        "Muove il Bianco: matto in 3. Il tuo alfiere in c4 difende già f7. Sacrifica lì la donna.",
-        "Muove il Bianco: matto in 3. Sei sotto scacco dall’alfiere in d4. Rispondi allo scacco con uno scacco.",
-        "Qual è il superpotere di una sequenza di scacchi?"
+        "Solo scacchi: il difensore risponde soltanto, mai contrattacca.",
+        "Bianchi: rimuovi il guardiano di f8 con scacco.",
+        "Bianchi: rimuovi il blocco e8 con scacco.",
+        "Bianchi: sacrifica la torre, continua con scacchi.",
+        "Solo scacchi hanno forzato il matto: il re non ha mai contrattaccato."
       ],
       "why": {
-        "2": "Rxf8+! Kxf8 Qd8#. Il sacrificio di torre elimina il cavallo e trascina il re in f8, esattamente dove la donna può dare scacco sull’ultima traversa. Nb3? attacca la donna nera ma non è scacco, quindi lei si sposta semplicemente.",
-        "3": "Qxe8+! Kxe8 Rd8#. La donna elimina il pezzo che blocca e trascina il re una casa a sinistra; poi la torre dà matto in d8 protetta dall’alfiere a5. Prima Rd8? è bloccata dal cavallo e non è nemmeno scacco.",
-        "4": "Rh5+! Kxh5 Qg5#. Il sacrificio di torre trascina il re un passo più in basso; la donna arriva in g5 protetta dal pedone h4. Rg3? salva la torre ma perde la tua donna dopo …Rxf6.",
-        "5": "Qxh7+! Kxh7 Rh3+ Qh4 Rxh4#. Il sacrificio di donna apre la colonna h; anche il blocco della donna in h4 viene preso con scacco mentre e6, f5 e c1 chiudono g8, g6 e h6. Rg4? è troppo lento: …Bd4+ concede al Nero il primo scacco.",
-        "6": "Qxf7+! Rxf7 Rd8+ Qe8 Rxe8#. La torre è trascinata via da f8, l’ultima traversa si apre e ogni risposta nera è solo un blocco. Anche Nf6+? è scacco, ma …Qxf6 prende semplicemente il cavallo.",
-        "7": "Qxd4+! Nxd4 Be5+ Qf6 Bxf6#. La donna elimina l’alfiere che dava scacco e dà scacco su d4–h8; quando il cavallo la prende, l’alfiere subentra sulla stessa diagonale. Kh2? risponde allo scacco ma restituisce il turno, e l’attacco nero continua.",
-        "8": "A uno scacco si può rispondere muovendo, interponendo o catturando, non sempre muovendo il re. Il loro potere è che il difensore non ha tempo per il controgioco. Tuttavia vincono solo se hai contato la posizione finale."
-      },
-      "options": {
-        "8": [
-          "Costringono le risposte, quindi controlli la sequenza",
-          "Vincono sempre materiale entro poche mosse",
-          "Costringono il re avversario a muoversi ogni volta"
-        ]
+        "1": "Rxf8+ Kxf8 Qd8#: trascina il re su f8 dove la donna dà matto.",
+        "2": "Qxe8+ Kxe8 Rd8#: il alfiere a5 guarda d8. Ogni risposta era forzata.",
+        "3": "Rh5+ Kxh5 Qg5#: il pedone h4 guarda la donna. Gli scacchi hanno scelto ogni risposta."
       }
     }
   }

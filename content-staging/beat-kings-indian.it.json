@@ -4,26 +4,15 @@
       "title": "Affronta l'Est Indiana dalla prima mossa",
       "intro": "L'Est Indiana ti concede il centro e poi lo attacca. La tua risposta è la morsa classica: d5 chiude la posizione, Ne1–d3 reindirizza il cavallo, e il tuo piano sul lato di donna parte prima che arrivi la tempesta nera.",
       "steps": [
-        "Questa è la morsa classica: il centro è chiuso, il tuo cavallo va verso d3, e l'alfiere nero in g7 fissa un muro. Il gioco del Bianco è sul lato di donna — b4, a4, Rc1 — non al centro.",
-        "Gioca la linea principale classica. Segui le frecce e leggi perché si gioca ogni mossa.",
+        "Questa è la morsa classica, il centro è chiuso, il tuo cavallo va verso d3.",
+        "Gioca la linea principale classica.",
         "Ora a memoria. Stessa morsa, senza frecce.",
-        "Perché il Bianco gioca d5 qui invece di dxe5?",
-        "Il Nero gioca …Na6 e …Ng4. Segui le frecce: Bg5, poi il calmo Bc1.",
+        "Il Nero gioca …Na6 e …Ng4.",
         "La linea …Na6 a memoria.",
-        "Il Nero tiene il pedone c libero con …Nbd7. A memoria: Be3, poi d5.",
-        "Il Nero sceglie …c5 e una struttura Benoni. A memoria: d5, O-O, exd5.",
-        "Quattro schieramenti neri, una sola idea bianca: chiudi il centro con d5, reindirizza il cavallo verso d3, e gioca sul lato di donna. L'Est Indiana è pericolosa solo quando il centro è aperto — tienilo chiuso."
+        "Il Nero tiene il pedone c libero con …Nbd7.",
+        "Il Nero sceglie …c5 e una struttura Benoni.",
+        "Quattro schieramenti neri, una sola idea bianca, chiudi il centro con d5."
       ],
-      "why": {
-        "3": "dxe5 apre la posizione, e l'Est Indiana ama le posizioni aperte: l'alfiere in g7 e i cavalli diventano attivi. d5 dice: no grazie. Il centro è chiuso, il tuo spazio è permanente, e il Nero deve trovare un piano che non passi per …e5."
-      },
-      "options": {
-        "3": [
-          "Chiude il centro e toglie c5 ed e5 ai cavalli neri",
-          "Prepara c5 e vince il pedone e5 quando il Nero resta senza difensori",
-          "Prepara l’arrocco lungo, perché il re è più sicuro in c1 che in g1"
-        ]
-      },
       "notes": {
         "1": {
           "0": "d4 prende il centro e avvia lo schieramento classico.",
@@ -49,6 +38,18 @@
           "16": "Ne1 si reindirizza verso d3, da dove sostiene c5 e il lato di donna.",
           "18": "Be3 prende la lunga diagonale e prepara f3 e f4."
         },
+        "3": {
+          "0": "d4 prende il centro e avvia lo schieramento classico.",
+          "2": "c4 costruisce il grande centro che l'Est Indiana vuole attaccare.",
+          "4": "Nc3 sostiene e4 e controlla d5.",
+          "6": "e4: entrambi i pedoni centrali insieme, esattamente il bersaglio che il Nero sogna.",
+          "8": "Nf3 sviluppa e protegge d4.",
+          "10": "Be2 è flessibile: evita …Bg4 e tiene l'alfiere al sicuro da …Nh5.",
+          "12": "O-O: re al sicuro prima che il centro si chiuda.",
+          "14": "Be3 prende la lunga diagonale e invita …Ng4.",
+          "16": "Bg5! inchioda il cavallo e ferma …f5 per ora.",
+          "18": "Bc1 arretra con calma; l'alfiere resta sulla diagonale h6–c1."
+        },
         "4": {
           "0": "d4 prende il centro e avvia lo schieramento classico.",
           "2": "c4 costruisce il grande centro che l'Est Indiana vuole attaccare.",
@@ -69,22 +70,10 @@
           "8": "Nf3 sviluppa e protegge d4.",
           "10": "Be2 è flessibile: evita …Bg4 e tiene l'alfiere al sicuro da …Nh5.",
           "12": "O-O: re al sicuro prima che il centro si chiuda.",
-          "14": "Be3 prende la lunga diagonale e invita …Ng4.",
-          "16": "Bg5! inchioda il cavallo e ferma …f5 per ora.",
-          "18": "Bc1 arretra con calma; l'alfiere resta sulla diagonale h6–c1."
-        },
-        "6": {
-          "0": "d4 prende il centro e avvia lo schieramento classico.",
-          "2": "c4 costruisce il grande centro che l'Est Indiana vuole attaccare.",
-          "4": "Nc3 sostiene e4 e controlla d5.",
-          "6": "e4: entrambi i pedoni centrali insieme, esattamente il bersaglio che il Nero sogna.",
-          "8": "Nf3 sviluppa e protegge d4.",
-          "10": "Be2 è flessibile: evita …Bg4 e tiene l'alfiere al sicuro da …Nh5.",
-          "12": "O-O: re al sicuro prima che il centro si chiuda.",
           "14": "Be3 prende la lunga diagonale e sorveglia d4.",
           "16": "d5! chiude il centro prima che il Nero possa giocare …c6 e …b5."
         },
-        "7": {
+        "6": {
           "0": "d4 prende il centro e avvia lo schieramento classico.",
           "2": "c4 costruisce il grande centro che l'Est Indiana vuole attaccare.",
           "4": "Nc3 sostiene e4 e controlla d5.",
@@ -121,6 +110,17 @@
           "17": "…Nd7 sostiene la tempesta …f5.",
           "19": "…f5 inizia l'attacco nero sul lato di re."
         },
+        "3": {
+          "1": "…Nf6 controlla e4 e sviluppa.",
+          "3": "…g6 prepara il fianchetto.",
+          "5": "…Bg7 mette l'alfiere sulla lunga diagonale.",
+          "7": "…d6 trattiene e5 e prepara …e5.",
+          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
+          "11": "…Na6 tiene il pedone c7 libero e prepara …c5 o …Nc5.",
+          "13": "…e5 è il contraccolpo dell'Est Indiana.",
+          "15": "…Ng4 cerca di cambiare l'alfiere e ammorbidire il lato di re.",
+          "17": "…f6 caccia l'alfiere e prepara …f5."
+        },
         "4": {
           "1": "…Nf6 controlla e4 e sviluppa.",
           "3": "…g6 prepara il fianchetto.",
@@ -138,22 +138,11 @@
           "5": "…Bg7 mette l'alfiere sulla lunga diagonale.",
           "7": "…d6 trattiene e5 e prepara …e5.",
           "9": "…O-O: il Nero arrocca prima del colpo centrale.",
-          "11": "…Na6 tiene il pedone c7 libero e prepara …c5 o …Nc5.",
-          "13": "…e5 è il contraccolpo dell'Est Indiana.",
-          "15": "…Ng4 cerca di cambiare l'alfiere e ammorbidire il lato di re.",
-          "17": "…f6 caccia l'alfiere e prepara …f5."
-        },
-        "6": {
-          "1": "…Nf6 controlla e4 e sviluppa.",
-          "3": "…g6 prepara il fianchetto.",
-          "5": "…Bg7 mette l'alfiere sulla lunga diagonale.",
-          "7": "…d6 trattiene e5 e prepara …e5.",
-          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
           "11": "…Nbd7 tiene il pedone c7 libero e sostiene …e5.",
           "13": "…e5 è il contraccolpo dell'Est Indiana.",
           "15": "…c6 prepara …b5 e …Qc7."
         },
-        "7": {
+        "6": {
           "1": "…Nf6 controlla e4 e sviluppa.",
           "3": "…g6 prepara il fianchetto.",
           "5": "…Bg7 mette l'alfiere sulla lunga diagonale.",
@@ -169,139 +158,26 @@
       "title": "Est Indiana: il piano sul lato di donna",
       "intro": "Una volta chiuso il centro, la partita è una corsa: il Nero assalta il lato di re, tu sfondi sul lato di donna. Impara le mosse che rendono il tuo lato della corsa più veloce.",
       "steps": [
-        "Il piano nero in arrivo è …f5–…f4 e una valanga sul lato di re. Il tuo piano è b4, a4, e c5 o b5. Chi apre una colonna per primo di solito vince la corsa — e la tua colonna è la colonna c.",
-        "Perché …f5 del Nero non fa ancora paura?",
-        "Il Nero ha appena giocato …f5. Trova la mossa che ferma …f4 e prepara ad affrontare la tempesta.",
-        "Qual è il senso di f3 oltre a fermare …f4?",
-        "Ricostruisci la morsa classica dalla prima mossa, finendo sullo schieramento Be3–f3.",
-        "Il Nero ha preso in f5 e ripreso col pedone g. Trova la mossa che vince il cavallo in g4."
+        "Il piano nero in arrivo è …f5–…f4 e una valanga sul lato di re.",
+        "Trova la mossa che ferma …f4 e prepara ad affrontare.",
+        "Trova la mossa che vince il cavallo in g4.",
+        "h3! attacca il cavallo in g4, e il cavallo non ha case buone: …Nf6 va."
       ],
       "why": {
-        "1": "Una tempesta di pedoni è veloce solo quando il centro è aperto o il difensore non ha contropiede. Qui d5 ha chiuso il centro, e il tuo piano b4–c5 apre la colonna c direttamente sulla donna e la torre nere. La velocità batte lo spazio.",
-        "2": "f3! è la mossa tranquilla che toglie …f4. Se il Nero spinge lo stesso, exf5 apre il centro mentre il re nero è impegnato sul lato di re. La tempesta di pedoni ha bisogno di case, e f3 gli nega la più importante.",
-        "3": "f3 è una mossa a doppio senso: ferma …f4 e prepara exf5. Appena il re nero entra nella tempesta, ogni cambio centrale ti aiuta. Questo è il senso profondo della morsa classica.",
-        "5": "h3! attacca il cavallo in g4, e il cavallo non ha case buone: …Nf6 va incontro a e5, …Nh6 riceve Bxh6, e …Ne5 riceve dxe5. La tempesta di pedoni ha lasciato il cavallo arenato."
-      },
-      "options": {
-        "1": [
-          "Il centro è chiuso, quindi la tempesta di pedoni è lenta e il tuo gioco sul lato di donna è più veloce",
-          "Perché …f5 perde un pedone per forza dopo exf5, e il Nero impiega molte mosse a recuperarlo",
-          "Perché il Nero non ha pezzi sull’ala di re, quindi l’assalto non ha niente dietro"
-        ],
-        "3": [
-          "Prepara exf5, aprendo il centro quando il re nero è impegnato",
-          "Prepara g4 e h4, avviando l’attacco bianco contro il re nero",
-          "Libera f2 per il re, così il Bianco può portarlo presto sul lato di donna"
-        ]
-      },
-      "notes": {
-        "4": {
-          "0": "d4 prende il centro e avvia lo schieramento classico.",
-          "2": "c4 costruisce il grande centro che l'Est Indiana vuole attaccare.",
-          "4": "Nc3 sostiene e4 e controlla d5.",
-          "6": "e4: entrambi i pedoni centrali insieme, esattamente il bersaglio che il Nero sogna.",
-          "8": "Nf3 sviluppa e protegge d4.",
-          "10": "Be2 è flessibile: evita …Bg4 e tiene l'alfiere al sicuro da …Nh5.",
-          "12": "O-O: re al sicuro prima che il centro si chiuda.",
-          "14": "d5! chiude il centro e toglie c5 ed e5 ai cavalli neri.",
-          "16": "Ne1 si reindirizza verso d3, da dove sostiene c5 e il lato di donna.",
-          "18": "Be3 prende la lunga diagonale e prepara f3 e f4."
-        }
-      },
-      "theirNotes": {
-        "4": {
-          "1": "…Nf6 controlla e4 e sviluppa.",
-          "3": "…g6 prepara il fianchetto.",
-          "5": "…Bg7 mette l'alfiere sulla lunga diagonale.",
-          "7": "…d6 trattiene e5 e prepara …e5.",
-          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
-          "11": "…e5 è il contraccolpo dell'Est Indiana.",
-          "13": "…Nc6 aggiunge pressione su d4.",
-          "15": "…Ne7 reindirizza il cavallo verso f5 e g6.",
-          "17": "…Nd7 sostiene la tempesta …f5.",
-          "19": "…f5 inizia l'attacco nero sul lato di re."
-        }
+        "1": "f3! è la mossa tranquilla che toglie …f4. Se il Nero spinge lo stesso, exf5 apre il centro mentre il re nero è impegnato sul lato di re.",
+        "2": "h3! attacca il cavallo in g4, e il cavallo non ha case buone: …Nf6 va incontro a e5, …Nh6 riceve Bxh6, e …Ne5 riceve dxe5."
       }
     },
     "beat-kings-indian-2": {
       "title": "Trappole dell'Est Indiana: la tempesta f5 e il cavallo arenato",
       "intro": "Il giocatore di Est Indiana vuole che tu vada in panico quando arriva …f5. Impara le due risposte calme — exf5 e h3 — e la tempesta diventa un bersaglio.",
       "steps": [
-        "Il Nero ha speso tre mosse su …Ng4, …f6 e …f5 per sfondare il tuo lato di re. Il conto arriva: il cavallo in g4 è scoperto e il pedone e5 è inchiodato alla difesa del re.",
-        "Rigioca la linea …Na6, questa volta osservando il momento in cui il cavallo atterra in g4.",
-        "Qual è il segnale di avvertimento che la tempesta …f5 del Nero è prematura?",
-        "Il Nero spinge …f5 per aprire il lato di re. Trova la cattura calma che rivolta la tempesta contro di lui.",
-        "Perché exf5 funziona anche se apre linee vicino al tuo stesso re?",
-        "Ricostruisci la morsa principale e finisci sulla posizione Be3. A memoria.",
-        "Due risposte alla tempesta: f3 ferma …f4, e exf5 o h3 punisce un …f5 prematuro. L'Est Indiana è una corsa — ma solo se tu glielo permetti. Chiudi il centro, poi fai dei pedoni neri il bersaglio."
+        "Il Nero ha speso tre mosse su …Ng4.",
+        "Trova la cattura calma che rivolta la tempesta contro di.",
+        "Due risposte alla tempesta: f3 ferma …f4, e exf5 o h3 punisce un …f5 prematuro."
       ],
       "why": {
-        "2": "Una tempesta è sana solo quando i pezzi dietro sono al sicuro. Qui …Ng4 è saltato su una casa dove h3 lo vince, e …f6 ha indebolito e6. Il segnale di avvertimento non è il pedone in f5 — è il cavallo arenato.",
-        "3": "exf5! apre il centro mentre il re nero è ancora il bersaglio principale. Se …gxf5, h3 vince il cavallo in g4; se il Nero riprende con l'alfiere, il tuo centro è mobile e l'attacco nero ha perso il suo carburante.",
-        "4": "Aprire il centro è un calcolo, non un umore. Conta i re: quello nero ha i buchi …f6 e …g6 intorno, e il cavallo g4 è scoperto. Il tuo ha pedoni in f2, g3 e h3. Le linee aperte favoriscono il lato il cui re è più sicuro."
-      },
-      "options": {
-        "2": [
-          "Il cavallo in g4 non ha ritirata e il pedone e5 è inchiodato",
-          "Il Nero non ha ancora arroccato, quindi il re è ancora bloccato al centro",
-          "Il Bianco ha più pedoni sul lato di donna, quindi la corsa è già vinta"
-        ],
-        "4": [
-          "Perché è il re nero ad avere le case scure indebolite e un cavallo arenato",
-          "Perché il re bianco è del tutto sicuro appena il cavallo in f3 copre h2 e g5",
-          "Perché aprire linee favorisce sempre chi ha più spazio, comunque stiano i re"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "d4 prende il centro e avvia lo schieramento classico.",
-          "2": "c4 costruisce il grande centro che l'Est Indiana vuole attaccare.",
-          "4": "Nc3 sostiene e4 e controlla d5.",
-          "6": "e4: entrambi i pedoni centrali insieme, esattamente il bersaglio che il Nero sogna.",
-          "8": "Nf3 sviluppa e protegge d4.",
-          "10": "Be2 è flessibile: evita …Bg4 e tiene l'alfiere al sicuro da …Nh5.",
-          "12": "O-O: re al sicuro prima che il centro si chiuda.",
-          "14": "Be3 prende la lunga diagonale e invita …Ng4.",
-          "16": "Bg5! inchioda il cavallo e ferma …f5 per ora.",
-          "18": "Bc1 arretra con calma; l'alfiere resta sulla diagonale h6–c1."
-        },
-        "5": {
-          "0": "d4 prende il centro e avvia lo schieramento classico.",
-          "2": "c4 costruisce il grande centro che l'Est Indiana vuole attaccare.",
-          "4": "Nc3 sostiene e4 e controlla d5.",
-          "6": "e4: entrambi i pedoni centrali insieme, esattamente il bersaglio che il Nero sogna.",
-          "8": "Nf3 sviluppa e protegge d4.",
-          "10": "Be2 è flessibile: evita …Bg4 e tiene l'alfiere al sicuro da …Nh5.",
-          "12": "O-O: re al sicuro prima che il centro si chiuda.",
-          "14": "d5! chiude il centro e toglie c5 ed e5 ai cavalli neri.",
-          "16": "Ne1 si reindirizza verso d3, da dove sostiene c5 e il lato di donna.",
-          "18": "Be3 prende la lunga diagonale e prepara f3 e f4."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "…Nf6 controlla e4 e sviluppa.",
-          "3": "…g6 prepara il fianchetto.",
-          "5": "…Bg7 mette l'alfiere sulla lunga diagonale.",
-          "7": "…d6 trattiene e5 e prepara …e5.",
-          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
-          "11": "…Na6 tiene il pedone c7 libero e prepara …c5 o …Nc5.",
-          "13": "…e5 è il contraccolpo dell'Est Indiana.",
-          "15": "…Ng4 cerca di cambiare l'alfiere e ammorbidire il lato di re.",
-          "17": "…f6 caccia l'alfiere e prepara …f5."
-        },
-        "5": {
-          "1": "…Nf6 controlla e4 e sviluppa.",
-          "3": "…g6 prepara il fianchetto.",
-          "5": "…Bg7 mette l'alfiere sulla lunga diagonale.",
-          "7": "…d6 trattiene e5 e prepara …e5.",
-          "9": "…O-O: il Nero arrocca prima del colpo centrale.",
-          "11": "…e5 è il contraccolpo dell'Est Indiana.",
-          "13": "…Nc6 aggiunge pressione su d4.",
-          "15": "…Ne7 reindirizza il cavallo verso f5 e g6.",
-          "17": "…Nd7 sostiene la tempesta …f5.",
-          "19": "…f5 inizia l'attacco nero sul lato di re."
-        }
+        "1": "exf5! apre il centro mentre il re nero è ancora il bersaglio principale."
       }
     }
   },

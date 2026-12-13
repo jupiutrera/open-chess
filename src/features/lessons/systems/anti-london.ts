@@ -14,16 +14,8 @@ export const ANTI_LONDON_INFO: SystemInfo = {
   tagline: { en: 'Hit b2 and d4, hunt the bishop, keep …e5 alive', es: 'Presiona b2 y d4, caza el alfil y guarda …e5' },
 }
 
-const QB6 = after('d4 d5 Bf4 c5 e3 Nc6 Nf3 Nf6 c3 Qb6')
-const QB6_LAST = lastMoveOf('d4 d5 Bf4 c5 e3 Nc6 Nf3 Nf6 c3 Qb6')
 const C4TRICK = after('d4 d5 Nf3 Nf6 Bf4 c5 e3 Nc6 c3 Qb6 Qb3 c4 Qc2')
 const C4TRICK_LAST = lastMoveOf('d4 d5 Nf3 Nf6 Bf4 c5 e3 Nc6 c3 Qb6 Qb3 c4 Qc2')
-const NH5_TIMING = after('d4 Nf6 Nf3 d5 Bf4 g6 e3 Bg7 Be2 O-O Nbd2')
-const NH5_TIMING_LAST = lastMoveOf('d4 Nf6 Nf3 d5 Bf4 g6 e3 Bg7 Be2 O-O Nbd2')
-const ACCEL_QD7 = after('d4 d5 Bf4 c5 e3 Nc6 c3 Nf6 Nd2 Bf5 Qb3')
-const ACCEL_QD7_LAST = lastMoveOf('d4 d5 Bf4 c5 e3 Nc6 c3 Nf6 Nd2 Bf5 Qb3')
-const E4_BREAK = after('d4 d5 Bf4 Nf6 e3 e6 Nd2 Bd6 Bg3 O-O Ngf3 c5 c3 Nc6 Bd3 b6 e4')
-const E4_BREAK_LAST = lastMoveOf('d4 d5 Bf4 Nf6 e3 e6 Nd2 Bd6 Bg3 O-O Ngf3 c5 c3 Nc6 Bd3 b6 e4')
 const BD3_TRAP = after('d4 d5 Nf3 Nf6 Bf4 c5 e3 Nc6 c3 Qb6 Qb3 c4 Qc2 Bf5 Qc1 e6 Nbd2 Be7 Nh4 Be4 f3')
 const BD3_TRAP_LAST = lastMoveOf('d4 d5 Nf3 Nf6 Bf4 c5 e3 Nc6 c3 Qb6 Qb3 c4 Qc2 Bf5 Qc1 e6 Nbd2 Be7 Nh4 Be4 f3')
 const LAZY_E5 = after('d4 d5 Bf4 c5 e3 cxd4 exd4 Nc6 c3 f6 Nd2')
@@ -119,7 +111,7 @@ const AL_QB6_THEIR_NOTES = {
   10: l('White castles and completes the setup before defending b2; your …c5 starts the queenside questions.', 'Las blancas enrocan y completan la estructura antes de defender b2; tu …c5 inicia las preguntas laterales.'),
   12: l('White props up d4 but leaves the queen knight at home; your …Nc6 attacks the centre again.', 'Las blancas apuntalan d4 pero dejan en casa al caballo de dama; tu …Cc6 ataca otra vez el centro.'),
   14: l('White seizes the outpost before you can free yourself, but neglects b2; your …Qb6 strikes there.', 'Las blancas toman el puesto antes de que te liberes, pero descuidan b2; tu …Db6 golpea ahí.'),
-  16: l('White covers b2 and offers a queen trade, but exposes the queen to your pawn; your …c4 kicks it with tempo.', 'Las blancas cubren b2 y ofrecen el cambio de damas, pero exponen la dama a tu peón; tu …c4 la expulsa con tiempo.'),
+  16: l('White covers b2, offering a trade but exposing the queen; …c4 kicks it with tempo.', 'Las blancas cubren b2 ofreciendo cambio, pero exponen a su dama; …c4 la expulsa con tiempo.'),
 }
 const AL_JOBAVA = 'd4 Nf6 Nc3 d5 Bf4 g6 e3 Bg7 Qd2 O-O O-O-O c5'
 const AL_JOBAVA_NOTES = {
@@ -138,10 +130,6 @@ const AL_JOBAVA_THEIR_NOTES = {
   8: l('White connects queen and bishop for Bh6, but commits the queen early; your castling cannot wait.', 'Las blancas conectan dama y alfil para Ah6, pero comprometen pronto la dama; tu enroque no puede esperar.'),
   10: l('White declares a kingside pawn storm and invites a race; your …c5 counterpunches before h4 starts.', 'Las blancas anuncian una avalancha contra el rey e invitan a la carrera; tu …c5 contragolpea antes de h4.'),
 }
-const AL_NH5_QUIZ = after('d4 Nf6 Nf3 d5 Bf4 g6 e3 Bg7 Bd3 O-O c3 c5 Nbd2')
-const AL_NH5_QUIZ_LAST = lastMoveOf('d4 Nf6 Nf3 d5 Bf4 g6 e3 Bg7 Bd3 O-O c3 c5 Nbd2')
-const AL_QB6_QUIZ = after('d4 Nf6 Nf3 d5 Bf4 g6 e3 Bg7 Be2 O-O O-O c5 c3 Nc6 Ne5')
-const AL_QB6_QUIZ_LAST = lastMoveOf('d4 Nf6 Nf3 d5 Bf4 g6 e3 Bg7 Be2 O-O O-O c5 c3 Nc6 Ne5')
 
 const ANTI_LONDON_SETUP: Lesson = {
   id: 'anti-london-setup',
@@ -160,69 +148,33 @@ const ANTI_LONDON_SETUP: Lesson = {
       fen: after(AL_MAIN),
           before: lastMoveOf(AL_MAIN),
       text: l(
-        'This is Black’s anti-London shell: knight on f6, pawn on d5, bishop on g7, king safe, and …c5 pressuring d4. If White commits Nbd2 without h3, …Nh5 hunts the bishop. Now build it yourself.',
-        'Esta es la coraza negra anti-Londres: caballo en f6, peón en d5, alfil en g7, rey seguro y …c5 presionando d4. Si las blancas juegan Cbd2 sin h3, …Ch5 caza al alfil. Ahora constrúyela tú.',
+        'The shell: …Nf6, …d5, …g6, …Bg7, castled, …c5 hits d4.',
+        'La coraza: …Cf6, …d5, …g6, …Ag7, enroque y …c5 golpea d4.',
       ),
       arrows: [...arrows('plan', 'c7c5 f6h5'), ...arrows('route', 'f8g7')],
       marks: [marks('key', 'd4')[0], marks('key', 'f4')[0]],
     },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'guided', line: AL_MAIN, notes: AL_MAIN_NOTES, theirNotes: AL_MAIN_THEIR_NOTES, text: l('Play the whole anti-London against the standard setup — follow the arrows and the reasons.', 'Juega todo el anti-Londres contra la estructura estándar: sigue las flechas y las razones.') },
+          before: START_LAST, side: 'b', mode: 'guided', line: AL_MAIN, notes: AL_MAIN_NOTES, theirNotes: AL_MAIN_THEIR_NOTES, text: l('Play the whole anti-London vs the standard setup.', 'Juega todo el anti-Londres contra la estructura estándar.') },
     { kind: 'walk', fen: START,
           before: START_LAST, side: 'b', mode: 'recall', line: AL_MAIN, notes: AL_MAIN_NOTES, theirNotes: AL_MAIN_THEIR_NOTES, text: l('Now from memory. Same shell, same timing, no arrows.', 'Ahora de memoria. Misma coraza, misma sincronización, sin flechas.') },
-    {
-      kind: 'quiz',
-      fen: AL_QB6_QUIZ,
-          before: AL_QB6_QUIZ_LAST,
-      text: l('White has delayed Nbd2. Why are …c5 and …Qb6 the correct early punches?', 'Las blancas han retrasado Cbd2. ¿Por qué …c5 y …Db6 son los golpes tempranos correctos?'),
-      options: [
-        l('They hit d4 and b2 before White’s queen knight can shield them', 'Golpean d4 y b2 antes de que el caballo de dama pueda protegerlos'),
-        l('They prepare …c4, gaining space and fixing White’s queenside pawns', 'Preparan …c4, ganando espacio y fijando los peones blancos del flanco de dama'),
-        l('They invite Qb3 and a queen trade, giving Black a calm, equal endgame', 'Invitan a Db3 y a un cambio de damas, dando a las negras un final tranquilo e igualado'),
-      ],
-      answer: 0,
-      why: l(
-        'Move orders matter. …c5 attacks the centre, and …Qb6 hits b2 exactly while Nb1-d2 is unavailable. When White covers the square earlier, you choose the slower …b6 shell instead.',
-        'El orden importa. …c5 ataca el centro y …Db6 golpea b2 justo cuando Cb1-d2 no está disponible. Cuando las blancas cubren antes la casilla, eliges la coraza más lenta con …b6.',
-      ),
-      arrows: [...arrows('threat', 'b6b2 c6d4'), ...arrows('route', 'd8b6')],
-      marks: [marks('weak', 'b2')[0], marks('key', 'd4')[0]],
-    },
-    {
-      kind: 'quiz',
-      fen: AL_NH5_QUIZ,
-          before: AL_NH5_QUIZ_LAST,
-      text: l('Why is …Nh5 correct only after White has committed pieces like Nbd2?', '¿Por qué …Ch5 es correcta solo después de que las blancas comprometan piezas como Cbd2?'),
-      options: [
-        l('Because after Nbd2 the f4 bishop has no retreat squares and is simply trapped', 'Porque tras Cbd2 el alfil de f4 no tiene casillas de retirada y queda atrapado'),
-        l('Because White is less flexible now, and the bishop hunt no longer costs the centre', 'Porque las blancas son menos flexibles y cazar el alfil ya no cuesta el centro'),
-        l('Because it clears the long diagonal for the g7 bishop and prepares a quick …e5', 'Porque despeja la gran diagonal para el alfil de g7 y prepara un rápido …e5'),
-      ],
-      answer: 1,
-      why: l(
-        'Too early, Be5 or a quick central hit can embarrass the knight. Once White commits Nbd2 or c3, your centre is secure and the hunt for the London bishop is much harder to stop.',
-        'Demasiado pronto, Ae5 o un golpe central rápido puede avergonzar al caballo. Cuando las blancas ya jugaron Cbd2 o c3, tu centro está seguro y la caza del alfil es mucho más difícil de frenar.',
-      ),
-      arrows: [...arrows('route', 'f6h5'), ...arrows('threat', 'h5f4')],
-      marks: marks('key', 'f4'),
-    },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'guided', line: AL_ACCEL, notes: AL_ACCEL_NOTES, theirNotes: AL_ACCEL_THEIR_NOTES, text: l('White uses the accelerated 2.Bf4 order. Follow the arrows — the recipe survives.', 'Las blancas usan el orden acelerado 2.Af4. Sigue las flechas: la receta sobrevive.') },
+          before: START_LAST, side: 'b', mode: 'guided', line: AL_ACCEL, notes: AL_ACCEL_NOTES, theirNotes: AL_ACCEL_THEIR_NOTES, text: l('White accelerates with 2.Bf4. Same recipe, follow arrows.', 'Las blancas aceleran con 2.Af4. La misma receta, sigue las flechas.') },
     { kind: 'walk', fen: START,
           before: START_LAST, side: 'b', mode: 'recall', line: AL_ACCEL, notes: AL_ACCEL_NOTES, theirNotes: AL_ACCEL_THEIR_NOTES, text: l('The accelerated London from memory. Same shell, different order.', 'El Londres acelerado de memoria. Misma coraza, orden distinto.') },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'recall', line: AL_H3, notes: AL_H3_NOTES, theirNotes: AL_H3_THEIR_NOTES, text: l('White spends h3. From memory: keep c5 alive with …b6 and finish development.', 'Las blancas gastan h3. De memoria: mantén vivo c5 con …b6 y completa el desarrollo.') },
+          before: START_LAST, side: 'b', mode: 'recall', line: AL_H3, notes: AL_H3_NOTES, theirNotes: AL_H3_THEIR_NOTES, text: l('White spends h3. Memory: keep c5 alive with …b6.', 'Las blancas gastan h3. De memoria: mantén vivo c5 con …b6.') },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'recall', line: AL_QB6, notes: AL_QB6_NOTES, theirNotes: AL_QB6_THEIR_NOTES, text: l('White delays Nbd2. From memory: use the …Qb6 timing, then …c4.', 'Las blancas retrasan Cbd2. De memoria: usa el momento de …Db6 y luego …c4.') },
+          before: START_LAST, side: 'b', mode: 'recall', line: AL_QB6, notes: AL_QB6_NOTES, theirNotes: AL_QB6_THEIR_NOTES, text: l('White delays Nbd2. Memory: …Qb6 timing, then …c4.', 'Las blancas retrasan Cbd2. De memoria: …Db6 y luego …c4.') },
     { kind: 'walk', fen: START,
-          before: START_LAST, side: 'b', mode: 'recall', line: AL_JOBAVA, notes: AL_JOBAVA_NOTES, theirNotes: AL_JOBAVA_THEIR_NOTES, text: l('The Jobava knight appears. From memory: develop fast, castle, and hit back with …c5.', 'Aparece el caballo Jobava. De memoria: desarrolla rápido, enroca y contraataca con …c5.') },
+          before: START_LAST, side: 'b', mode: 'recall', line: AL_JOBAVA, notes: AL_JOBAVA_NOTES, theirNotes: AL_JOBAVA_THEIR_NOTES, text: l('The Jobava knight. Memory: develop fast, castle, …c5.', 'El caballo Jobava. De memoria: desarrolla rápido, enroca y …c5.') },
     {
       kind: 'concept',
       fen: after(AL_MAIN),
           before: lastMoveOf(AL_MAIN),
       text: l(
-        'You have rebuilt the same defence five ways. The setup is …Nf6, …d5, …g6, …Bg7, castling and …c5; the timing is the lesson: …Nh5 when White commits, …Qb6 when d2 is empty, …b6 when h3 is spent.',
-        'Reconstruiste la misma defensa de cinco maneras. La estructura es …Cf6, …d5, …g6, …Ag7, enroque y …c5; la sincronización es la lección: …Ch5 si se comprometen, …Db6 si d2 está vacía, …b6 si gastaron h3.',
+        'Timing rules: …Nh5 when White commits, …Qb6 when d2 is empty.',
+        'La sincronización manda: …Ch5 si se comprometen, …Db6 si d2 está vacía.',
       ),
       marks: [marks('key', 'g7')[0], marks('key', 'c5')[0], marks('key', 'd5')[0]],
       arrows: arrows('plan', 'f6h5 d8b6 b7b6'),
@@ -249,114 +201,31 @@ export const ANTI_LONDON: Lesson[] = [
         fen: after('d4 d5 Bf4 c5'),
           before: lastMoveOf('d4 d5 Bf4 c5'),
         text: l(
-          'Meet the bishop sortie with …c5 at once. The London bishop has left the queenside, so d4 is no longer a quiet rock: it is your first target.',
-          'Responde a la salida del alfil con …c5 de inmediato. El alfil del Londres dejó el flanco de dama, así que d4 ya no es una roca tranquila: es tu primer objetivo.',
+          'Meet Bf4 with …c5 at once: d4 is no longer a safe rock.',
+          'Responde a Af4 con …c5 enseguida: d4 ya no es una roca segura.',
         ),
         arrows: [...arrows('plan', 'c7c5'), ...arrows('threat', 'c5d4')],
         marks: marks('key', 'd4'),
       },
       {
-        kind: 'concept',
-        fen: QB6,
-          before: QB6_LAST,
-        text: l(
-          '…Nc6, …Nf6 and …Qb6 create a crossfire. The queen hits b2, while the knight and c-pawn keep asking questions about d4. White must defend before finishing the pyramid.',
-          '…Cc6, …Cf6 y …Db6 crean un fuego cruzado. La dama ataca b2, mientras el caballo y el peón c siguen preguntando por d4. Las blancas deben defender antes de cerrar la pirámide.',
-        ),
-        arrows: [...arrows('threat', 'b6b2 b6d4 c6d4'), ...arrows('route', 'd8b6')],
-        marks: [marks('weak', 'b2')[0], marks('key', 'd4')[0]],
-      },
-      {
-        kind: 'quiz',
-        fen: QB6,
-          before: QB6_LAST,
-        text: l('Why is …Qb6 so annoying here?', '¿Por qué es tan molesta …Db6 aquí?'),
-        options: [
-          l('It piles on d4 with the c6 knight, forcing White to release the centre with dxc5', 'Presiona d4 junto al caballo de c6, obligando a las blancas a soltar el centro con dxc5'),
-          l('It attacks the square the London bishop abandoned and slows White’s setup', 'Ataca la casilla que el alfil del Londres abandonó y frena la estructura blanca'),
-          l('It frees the d8 square, preparing …Bg4 and …e6 before White can castle', 'Libera la casilla d8, preparando …Ag4 y …e6 antes de que las blancas enroquen'),
-        ],
-        answer: 1,
-        why: l(
-          'The bishop on f4 no longer guards b2, so White must spend a tempo on Qb3, Rb1 or a knight move. You are not automatically grabbing b2; you are making White’s “automatic” moves impossible.',
-          'El alfil de f4 ya no defiende b2, así que las blancas deben gastar un tiempo en Db3, Tb1 o una jugada de caballo. No vas a capturar b2 automáticamente; haces imposibles las jugadas “automáticas” blancas.',
-        ),
-        marks: marks('weak', 'b2'),
-      },
-      {
-        kind: 'concept',
-        fen: C4TRICK,
-          before: C4TRICK_LAST,
-        text: l(
-          'When Qb3 appears, …c4 can kick the queen and fix the queenside. Then …Bf5 is the trick — but only when your knight on f6 guards d5. Timing beats habit.',
-          'Cuando aparece Db3, …c4 puede expulsar a la dama y fijar el flanco de dama. Luego …Af5 es el truco, pero solo cuando tu caballo de f6 defiende d5. La sincronización vence a la costumbre.',
-        ),
-        arrows: [...arrows('plan', 'c5c4 c8f5'), ...arrows('key', 'f6d5')],
-        marks: marks('key', 'd5'),
-      },
-      {
         kind: 'puzzle',
         fen: C4TRICK,
           before: C4TRICK_LAST,
-        text: l('Use the exact move order. Develop the bishop, then start hunting White’s bishop.', 'Usa el orden exacto. Desarrolla el alfil y luego empieza a cazar el alfil blanco.'),
+        text: l('…Bf5 only works guarded. Develop it, then hunt Bf4.', '…Af5 solo funciona protegido. Desarrolla y luego caza Af4.'),
         moves: uci(C4TRICK, 'Bf5 Qc1 Nh5'),
         why: l(
-          '…Bf5! works because Qxd5 is met by …Nxd5. After White retreats, …Nh5 attacks the f4 bishop. White must either surrender it or retreat again — the London loses its favourite piece.',
-          '¡…Af5! funciona porque Dxd5 recibe …Cxd5. Tras la retirada blanca, …Ch5 ataca el alfil de f4. Las blancas deben entregarlo o retroceder otra vez: el Londres pierde su pieza favorita.',
+          '…Bf5! works because Qxd5 meets …Nxd5. After the retreat, …Nh5 hunts Bf4 — the bishop falls or flees.',
+          '¡…Af5! funciona porque Dxd5 recibe …Cxd5. Tras la retirada, …Ch5 caza Af4: el alfil cae o huye.',
         ),
         arrows: arrows('route', 'f6h5 f5e4'),
         marks: marks('key', 'f4'),
       },
       {
         kind: 'concept',
-        fen: after('d4 d5 Bf4 c5 e3 cxd4 exd4 Nc6 c3 f6'),
-          before: lastMoveOf('d4 d5 Bf4 c5 e3 cxd4 exd4 Nc6 c3 f6'),
-        text: l(
-          'A sharper move order delays …Nf6 and plays …f6. The point is not the pawn itself: it keeps …e5 alive, so Black can seize the centre instead of begging for equality.',
-          'Un orden más agudo retrasa …Cf6 y juega …f6. La clave no es el peón mismo: mantiene viva …e5, para que las negras conquisten el centro en vez de pedir tablas.',
-        ),
-        arrows: [...arrows('plan', 'f7f6 e7e5'), ...arrows('key', 'c6d4')],
-        marks: marks('key', 'e5'),
-      },
-      {
-        kind: 'concept',
-        fen: after('d4 Nf6 Nf3 d5 Bf4 g6 e3 Bg7 Be2 O-O'),
-          before: lastMoveOf('d4 Nf6 Nf3 d5 Bf4 g6 e3 Bg7 Be2 O-O'),
-        text: l(
-          'The fianchetto is the calm antidote. The g7 bishop protects the king and eyes the centre; …c5, …b6 and …Nc6 follow. You give White no easy attacking target.',
-          'El fianchetto es el antídoto tranquilo. El alfil de g7 protege al rey y mira el centro; siguen …c5, …b6 y …Cc6. No regalas a las blancas un objetivo fácil de ataque.',
-        ),
-        arrows: [...arrows('route', 'f8g7'), ...arrows('plan', 'c7c5 b7b6')],
-        marks: marks('key', 'g7'),
-      },
-      {
-        kind: 'quiz',
-        fen: NH5_TIMING,
-          before: NH5_TIMING_LAST,
-        text: l('White has just committed the knight to d2. Why is …Nh5 attractive now?', 'Las blancas acaban de comprometer el caballo en d2. ¿Por qué es atractiva …Ch5 ahora?'),
-        options: [
-          l('It clears the long diagonal for the g7 bishop and prepares a quick …e5 break', 'Despeja la gran diagonal para el alfil de g7 y prepara una rápida ruptura …e5'),
-          l('White can no longer use the knight actively, so the bishop hunt costs little time', 'Las blancas ya no pueden usar ese caballo activamente, así que cazar el alfil cuesta poco tiempo'),
-          l('The f6 knight was misplaced anyway, so rerouting it via h5 to f4 is the real aim', 'El caballo de f6 estaba mal situado, así que el verdadero objetivo es llevarlo a f4 vía h5'),
-        ],
-        answer: 1,
-        why: l(
-          '…Nh5 is a timing move. Too early, Be5 can be annoying and White’s pieces stay flexible. Once Nbd2 or c3 is committed, the knight hunt is much harder to meet and often removes White’s best minor piece.',
-          '…Ch5 es una jugada de sincronización. Demasiado pronto, Ae5 puede ser molesto y las piezas blancas siguen flexibles. Cuando Cbd2 o c3 ya están jugados, la caza es mucho más difícil de responder y suele eliminar el mejor alfil blanco.',
-        ),
-        arrows: [...arrows('route', 'f6h5'), ...arrows('threat', 'h5f4')],
+        fen: 'r3kb1r/pp2pp1p/1qn3p1/3p1b1n/2pP4/2P1PNB1/PP2BPPP/RNQ1K2R b KQkq - 1 10',
+        text: l('…Bf5, then …Nh5: White’s favourite bishop is hunted out.', '…Af5 y luego …Ch5: el alfil favorito blanco es cazado.'),
+        arrows: arrows('route', 'f6h5 f5e4'),
         marks: marks('key', 'f4'),
-      },
-      {
-        kind: 'concept',
-        fen: after('d4 d5 Bf4 Nf6 e3 e6 Nd2 Bd6 Bg3 O-O'),
-          before: lastMoveOf('d4 d5 Bf4 Nf6 e3 e6 Nd2 Bd6 Bg3 O-O'),
-        text: l(
-          'Offer the dark-bishop trade with …Bd6, but do not rush …Bxg3. Taking too early opens the h-file for White. Make White decide whether to retreat, trade, or live with the tension.',
-          'Ofrece el cambio de alfiles de casillas negras con …Ad6, pero no te apures con …Axg3. Cambiar demasiado pronto abre la columna h para las blancas. Haz que ellas decidan retirarse, cambiar o vivir con la tensión.',
-        ),
-        arrows: [...arrows('key', 'd6g3'), ...arrows('threat', 'h2h4')],
-        marks: marks('key', 'd6'),
       },
     ],
   },
@@ -377,56 +246,17 @@ export const ANTI_LONDON: Lesson[] = [
         fen: after('d4 d5 Nf3 Nf6 Bf4 c5 e3 Nc6 c3 Qb6 Qb3 c4 Qc2 Bf5 Qc1 e6 Nbd2 Be7 Be2 O-O h3 Rfc8'),
           before: lastMoveOf('d4 d5 Nf3 Nf6 Bf4 c5 e3 Nc6 c3 Qb6 Qb3 c4 Qc2 Bf5 Qc1 e6 Nbd2 Be7 Be2 O-O h3 Rfc8'),
         text: l(
-          'The classical setup: queen safe, bishops out, rook on c8. Your next layer is …Qd8, …Bd6 and …b5. White has a pretty pyramid, but no free attack.',
-          'La estructura clásica: dama segura, alfiles fuera y torre en c8. Tu siguiente capa es …Dd8, …Ad6 y …b5. Las blancas tienen una pirámide bonita, pero ningún ataque gratis.',
+          'Classical shell first: queen safe, bishops out, rook c8, then …Bd6.',
+          'Primero la coraza clásica: dama segura, alfiles fuera, torre c8 y luego …Ad6.',
         ),
         arrows: [...arrows('plan', 'b6d8 f8d6 b7b5'), ...arrows('route', 'f8c8')],
         marks: marks('key', 'c4'),
       },
       {
-        kind: 'concept',
-        fen: ACCEL_QD7,
-          before: ACCEL_QD7_LAST,
-        text: l(
-          'Against the accelerated London, the rule changes. …Qd7 or …Qc8 protects b7 while keeping the c5 pawn alive. A premature …Qb6 can become a target instead of a weapon.',
-          'Contra el Londres acelerado, la regla cambia. …Dd7 o …Dc8 protege b7 manteniendo vivo el peón c5. Una …Db6 prematura puede convertirse en objetivo en vez de arma.',
-        ),
-        arrows: [...arrows('key', 'd8d7'), ...arrows('plan', 'c5c4')],
-        marks: marks('weak', 'b7'),
-      },
-      {
-        kind: 'quiz',
-        fen: ACCEL_QD7,
-          before: ACCEL_QD7_LAST,
-        text: l('Why does Georgiev prefer …Qd7 here instead of copying …Qb6?', '¿Por qué prefiere Georgiev …Dd7 aquí en vez de copiar …Db6?'),
-        options: [
-          l('It defends b7 without releasing the queenside tension', 'Defiende b7 sin soltar la tensión del flanco de dama'),
-          l('It connects the rooks so Black can castle queenside', 'Conecta las torres para que las negras enroquen largo'),
-          l('It guards the f5 bishop, preparing …e6 and quick castling', 'Protege el alfil de f5, preparando …e6 y un enroque rápido'),
-        ],
-        answer: 0,
-        why: l(
-          'The queen is a defender and a waiting piece on d7. You keep …c4 in reserve and avoid lines where Qxb6 plus Bc7 or dxc5 turns your queen sortie into a structural problem.',
-          'La dama es defensora y pieza de espera en d7. Guardas …c4 en reserva y evitas líneas donde Dxb6 seguido de Ac7 o dxc5 convierte tu salida de dama en un problema estructural.',
-        ),
-        marks: marks('weak', 'b7'),
-      },
-      {
-        kind: 'concept',
-        fen: after('d4 d5 Bf4 c5 e3 Nc6 c3 Nf6 Nd2 Bf5 Qb3 Qd7 Ngf3 c4 Qd1 e6'),
-          before: lastMoveOf('d4 d5 Bf4 c5 e3 Nc6 c3 Nf6 Nd2 Bf5 Qb3 Qd7 Ngf3 c4 Qd1 e6'),
-        text: l(
-          'The …c4 clamp does not win by itself. It buys space and fixes b2, then …b5-b4 becomes the follow-up. Often …Bd6 first is right: trade the piece that would attack your king.',
-          'La pinza de …c4 no gana por sí sola. Compra espacio y fija b2; luego …b5-b4 es la continuación. A menudo conviene primero …Ad6: cambia la pieza que atacaría a tu rey.',
-        ),
-        arrows: [...arrows('plan', 'b7b5 b5b4'), ...arrows('route', 'f8d6')],
-        marks: [marks('key', 'c4')[0], marks('weak', 'b2')[0]],
-      },
-      {
         kind: 'puzzle',
         fen: after('d4 d5 Bf4 Nf6 e3 e6 Nd2 Bd6 Bg3 O-O Ngf3 c5 c3 Nc6 Ne5 Qc7 f4 cxd4 exd4 g6 Bd3'),
           before: lastMoveOf('d4 d5 Bf4 Nf6 e3 e6 Nd2 Bd6 Bg3 O-O Ngf3 c5 c3 Nc6 Ne5 Qc7 f4 cxd4 exd4 g6 Bd3'),
-        text: l('White jumped to e5 too early. Start the counterattack against both knight and bishop.', 'Las blancas saltaron a e5 demasiado pronto. Inicia el contraataque contra caballo y alfil.'),
+        text: l('White rushed Ne5. Attack knight and bishop together.', 'Las blancas se precipitaron con Ce5. Ataca caballo y alfil a la vez.'),
         moves: uci(after('d4 d5 Bf4 Nf6 e3 e6 Nd2 Bd6 Bg3 O-O Ngf3 c5 c3 Nc6 Ne5 Qc7 f4 cxd4 exd4 g6 Bd3'), 'Nh5 Qf3 f6'),
         why: l(
           '…Nh5! attacks the London bishop, and …f6 kicks the knight from e5. White’s “strong” outpost was only strong if Black slept. Undermine it before it becomes permanent.',
@@ -436,56 +266,24 @@ export const ANTI_LONDON: Lesson[] = [
         marks: marks('key', 'e5'),
       },
       {
-        kind: 'concept',
-        fen: after('d4 d5 Bf4 Nf6 e3 e6 Nd2 Bd6 Bg3 O-O Ngf3 c5 c3 Nc6 Bd3 b6 e4 Be7 e5 Nh5 a3 a5 Qe2 Bb7'),
-          before: lastMoveOf('d4 d5 Bf4 Nf6 e3 e6 Nd2 Bd6 Bg3 O-O Ngf3 c5 c3 Nc6 Bd3 b6 e4 Be7 e5 Nh5 a3 a5 Qe2 Bb7'),
-        text: l(
-          'When White closes with e4-e5, your bad bishop becomes a hero: …Bb7, …Qc8 and …Ba6 trade it. Only then think about …c4 or opening the f-file with …f6.',
-          'Cuando las blancas cierran con e4-e5, tu mal alfil se vuelve héroe: …Ab7, …Dc8 y …Aa6 lo cambian. Solo entonces piensa en …c4 o en abrir la columna f con …f6.',
-        ),
-        arrows: [...arrows('route', 'c8b7 d8c8 b7a6'), ...arrows('plan', 'f7f6')],
-        marks: marks('key', 'a6'),
-      },
-      {
-        kind: 'quiz',
-        fen: E4_BREAK,
-          before: E4_BREAK_LAST,
-        text: l('White has just broken with e4. Choose Black’s accurate response.', 'Las blancas acaban de romper con e4. Elige la respuesta precisa de las negras.'),
-        options: [
-          l('Be7 — keep the tension', 'Ae7 — mantener la tensión'),
-          l('dxe4 — release the centre', 'dxe4 — soltar el centro'),
-          l('cxd4 — grab space first', 'cxd4 — ganar espacio primero'),
-        ],
-        answer: 0,
-        why: l(
-          '…Be7! looks passive but is the modern antidote. It keeps the central tension and prepares …Nh5 after e5. Taking early lets White’s pieces flood into the centre for free.',
-          '¡…Ae7! parece pasiva, pero es el antídoto moderno. Mantiene la tensión central y prepara …Ch5 tras e5. Cambiar pronto permite que las piezas blancas inunden el centro gratis.',
-        ),
-        arrows: arrows('key', 'd6e7'),
-      },
-      {
         kind: 'puzzle',
         fen: after('d4 Nf6 Nf3 d5 Bf4 g6 e3 Bg7 Be2 O-O O-O c5 c3 Nc6 Ne5'),
           before: lastMoveOf('d4 Nf6 Nf3 d5 Bf4 g6 e3 Bg7 Be2 O-O O-O c5 c3 Nc6 Ne5'),
-        text: l('White delayed Nbd2. Hit the unprotected queenside, then drive the queen back.', 'Las blancas retrasaron Cbd2. Golpea el flanco de dama desprotegido y luego empuja a la dama atrás.'),
+        text: l('No knight guards d2. Hit b2, then kick the queen.', 'Ningún caballo defiende d2. Golpea b2 y expulsa a la dama.'),
         moves: uci(after('d4 Nf6 Nf3 d5 Bf4 g6 e3 Bg7 Be2 O-O O-O c5 c3 Nc6 Ne5'), 'Qb6 Qb3 c4'),
         why: l(
-          '…Qb6! hits b2 at the exact moment White lacks Nb1-d2. After Qb3, …c4! gains space with tempo. The same queen move is powerful only because White’s move order made it so.',
-          '¡…Db6! golpea b2 justo cuando las blancas carecen de Cb1-d2. Tras Db3, ¡…c4! gana espacio con tempo. La misma salida de dama es fuerte solo porque el orden blanco la permitió.',
+          '…Qb6 hits b2 while Nb1-d2 is unavailable. After Qb3, …c4 gains space with tempo.',
+          '…Db6 golpea b2 mientras Cb1-d2 no está disponible. Tras Db3, …c4 gana espacio con tempo.',
         ),
         arrows: [...arrows('threat', 'b6b2'), ...arrows('plan', 'c5c4')],
         marks: marks('weak', 'b2'),
       },
       {
         kind: 'concept',
-        fen: after('d4 Nf6 Nf3 d5 Bf4 g6 e3 Bg7 h3 O-O Be2 c5 c3 b6 Nbd2 Bb7 O-O Nc6'),
-          before: lastMoveOf('d4 Nf6 Nf3 d5 Bf4 g6 e3 Bg7 h3 O-O Be2 c5 c3 b6 Nbd2 Bb7 O-O Nc6'),
-        text: l(
-          'In the fianchetto, defend c5 with …b6 and keep the tension. Do not slam …c4 without a reason. If White drifts or weakens the kingside, …Nd7 and …e5 can suddenly take the centre.',
-          'En el fianchetto, defiende c5 con …b6 y mantén la tensión. No cierres con …c4 sin razón. Si las blancas divagan o debilitan su rey, …Cd7 y …e5 pueden tomar el centro de repente.',
-        ),
-        arrows: [...arrows('key', 'b7b6'), ...arrows('plan', 'f6d7 e7e5')],
-        marks: [marks('key', 'c5')[0], marks('key', 'e5')[0]],
+        fen: 'r1b2rk1/1p2ppbp/1pn2np1/3pN3/2pP1B2/2P1PN1P/PP1NBPPP/R4RK1 b - - 1 11',
+        text: l('…Qb6 at the perfect moment — …c4 kicks the queen with tempo.', '…Db6 en el momento perfecto: …c4 expulsa a la dama con tempo.'),
+        arrows: [...arrows('threat', 'b6b2'), ...arrows('plan', 'c5c4')],
+        marks: marks('weak', 'b2'),
       },
     ],
   },
@@ -506,34 +304,17 @@ export const ANTI_LONDON: Lesson[] = [
         fen: C4TRICK,
           before: C4TRICK_LAST,
         text: l(
-          'The …c4, …Bf5 idea has one hidden battery: the knight on f6 must already guard d5. Without that detail, White can simply take on f5 and then capture d5.',
-          'La idea …c4, …Af5 tiene una batería oculta: el caballo de f6 ya debe defender d5. Sin ese detalle, las blancas pueden tomar en f5 y luego capturar d5.',
+          '…Bf5 needs Nf6 guarding d5 first — without it, Qxf5 wins.',
+          '…Af5 necesita primero Cf6 defendiendo d5; sin eso, Dxf5 gana.',
         ),
         arrows: [...arrows('key', 'f6d5'), ...arrows('threat', 'c2f5 f5d5')],
         marks: marks('key', 'd5'),
       },
       {
-        kind: 'quiz',
-        fen: after('d4 d5 Bf4 c5 e3 Nc6 c3 Qb6 Qb3 c4 Qc2'),
-          before: lastMoveOf('d4 d5 Bf4 c5 e3 Nc6 c3 Qb6 Qb3 c4 Qc2'),
-        text: l('No knight guards d5 yet. What should Black play first?', 'Ningún caballo defiende aún d5. ¿Qué deben jugar primero las negras?'),
-        options: [
-          l('Nf6 — prepare the trick properly', 'Cf6 — preparar el truco correctamente'),
-          l('Bf5 — play the trick anyway', 'Af5 — jugar el truco igualmente'),
-          l('g5 — chase the bishop immediately', 'g5 — perseguir el alfil de inmediato'),
-        ],
-        answer: 0,
-        why: l(
-          '…Nf6! first. Then …Bf5 is safe because Qxd5 can be met by …Nxd5. Playing …Bf5 immediately is the classic move-order blunder, while …g5 only weakens your own king before the tactic is ready.',
-          '¡Primero …Cf6! Entonces …Af5 es segura porque Dxd5 recibe …Cxd5. Jugar …Af5 de inmediato es el error clásico de orden, mientras …g5 solo debilita a tu propio rey antes de que la táctica esté lista.',
-        ),
-        arrows: arrows('key', 'g8f6'),
-      },
-      {
         kind: 'puzzle',
         fen: BD3_TRAP,
           before: BD3_TRAP_LAST,
-        text: l('White kicked your bishop with f3, but the h4 knight has nowhere to retreat. Exploit it.', 'Las blancas expulsaron tu alfil con f3, pero el caballo de h4 no tiene retirada. Aprovéchalo.'),
+        text: l('f3 trapped the h4 knight. Deflect with …Bd3!', 'f3 atrapó al caballo h4. Desvía con …Ad3.'),
         moves: uci(BD3_TRAP, 'Bd3 Bxd3 cxd3'),
         why: l(
           '…Bd3! is a deflection. After Bxd3, …cxd3 buries a pawn in White’s camp while the h4 knight is trapped in a shoebox: f3 stole its retreat and …g5 is coming.',
@@ -546,11 +327,11 @@ export const ANTI_LONDON: Lesson[] = [
         kind: 'puzzle',
         fen: LAZY_E5,
           before: LAZY_E5_LAST,
-        text: l('White played c3 and Nd2 like a robot. Take the centre, then start the pawn roller.', 'Las blancas jugaron c3 y Cd2 como un robot. Toma el centro y luego arranca la avalancha.'),
+        text: l('Robot c3 and Nd2? Take the centre, start the roller.', '¿c3 y Cd2 robóticos? Toma el centro y arranca la avalancha.'),
         moves: uci(LAZY_E5, 'e5 Bg3 h5'),
         why: l(
-          '…e5! is protected by the knight on c6, so Bxe5 fails. …h5 follows with …g5 or …h4 ideas: the London bishop is being hunted by pawns while Black owns the centre.',
-          '¡…e5! está protegida por el caballo de c6, así que Axe5 falla. Luego …h5 prepara …g5 o …h4: el alfil del Londres es cazado por peones mientras las negras dominan el centro.',
+          '…e5! is guarded by Nc6, so Bxe5 fails. Then …h5 threatens …g5 — pawns hunt the bishop.',
+          '¡…e5! está protegida por Cc6, así que Axe5 falla. Luego …h5 amenaza …g5: los peones cazan al alfil.',
         ),
         arrows: [...arrows('plan', 'e7e5 h7h5 g7g5'), ...arrows('key', 'c6e5')],
         marks: marks('key', 'e5'),
@@ -559,7 +340,7 @@ export const ANTI_LONDON: Lesson[] = [
         kind: 'puzzle',
         fen: GREEDY_B4,
           before: GREEDY_B4_LAST,
-        text: l('White grabbed c5 and tried to keep it with b4. Punish the overextended pawn.', 'Las blancas tomaron c5 e intentaron conservarlo con b4. Castiga el peón sobreextendido.'),
+        text: l('White kept c5 with b4. Punish the loose pawn.', 'Las blancas guardaron c5 con b4. Castiga el peón suelto.'),
         moves: uci(GREEDY_B4, 'Nb4'),
         why: l(
           '…Nb4! exploits the holes behind b4. The knight eyes c2 and d5, and chasing it with a3 can walk into a fork. Greed created dark-square holes before White developed.',
@@ -572,7 +353,7 @@ export const ANTI_LONDON: Lesson[] = [
         kind: 'puzzle',
         fen: ALBIN_E4,
           before: ALBIN_E4_LAST,
-        text: l('White copied an Albin idea with e4. Accept the challenge and finish development.', 'Las blancas copiaron una idea Albin con e4. Acepta el desafío y completa el desarrollo.'),
+        text: l('White copied the Albin with e4. Accept and develop.', 'Las blancas copiaron el Albin con e4. Acepta y desarrolla.'),
         moves: uci(ALBIN_E4, 'dxe4 d5 Nf6'),
         why: l(
           '…dxe4! takes the pawn without fear. After d5, …Nf6 develops while attacking the advanced pawn. White has space, but also a target; Black has not fallen behind in development.',
@@ -585,12 +366,19 @@ export const ANTI_LONDON: Lesson[] = [
         kind: 'puzzle',
         fen: QUEEN_GREED,
           before: QUEEN_GREED_LAST,
-        text: l('White’s queen just ate a7 while the king is still central. Punish the raid at once.', 'La dama blanca acaba de comer a7 con el rey aún central. Castiga la incursión de inmediato.'),
+        text: l('Queen ate a7, king still central. Punish the raid now.', 'La dama comió a7 con el rey central. Castiga la incursión ya.'),
         moves: uci(QUEEN_GREED, 'Bd3'),
         why: l(
-          '…Bd3! plants the bishop in the centre while White’s queen is far from home. The white king cannot castle, the queen must spend time escaping, and Black’s pieces gain the initiative.',
-          '¡…Ad3! planta el alfil en el centro mientras la dama blanca está lejos de casa. El rey blanco no puede enrocar, la dama debe gastar tiempo en escapar y las piezas negras toman la iniciativa.',
+          '…Bd3! plants the bishop centrally. The king cannot castle; the queen must waste time escaping.',
+          '¡…Ad3! planta el alfil en el centro. El rey no puede enrocar y la dama pierde tiempo escapando.',
         ),
+        arrows: [...arrows('key', 'f5d3'), ...arrows('threat', 'd8a8 c6c8')],
+        marks: marks('weak', 'a7'),
+      },
+      {
+        kind: 'concept',
+        fen: '3qkb1r/Qp1n1ppp/b1r1p3/2ppN3/3P1B2/1NP1P3/PP3PPP/R3K2R b KQk - 4 12',
+        text: l('…Bd3 in the centre: White’s king stays stuck, queen exiled.', '…Ad3 en el centro: el rey blanco queda clavado y la dama exiliada.'),
         arrows: [...arrows('key', 'f5d3'), ...arrows('threat', 'd8a8 c6c8')],
         marks: marks('weak', 'a7'),
       },

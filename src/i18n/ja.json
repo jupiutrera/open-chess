@@ -1553,20 +1553,28 @@
       "gym-streak-15": "1 ラウンドの中で 15 回連続正解する",
       "gym-score-20": "1 ラウンドで 20 点以上取る",
       "gym-days-3": "記譜ジムで 3 日連続トレーニングする",
-      "gym-days-7": "記譜ジムで 7 日連続トレーニングする"
+      "gym-days-7": "記譜ジムで 7 日連続トレーニングする",
+      "underpromotion": "クイーンではなくナイト、ルーク、ビショップへポーンを昇級させる",
+      "queen-promotions-10": "ポーンを10回クイーンに昇級させる",
+      "queen-promotions-50": "ポーンを50回クイーンに昇級させる"
     },
     "stats": {
       "games": "対局数",
       "lessons": "完了レッスン",
       "level": "レベル",
-      "streak": "連続日数"
+      "streak": "連続日数",
+      "queens": "クイーン昇級の回数",
+      "underpromotions": "アンダープロモーションの回数"
     },
     "gym-first-round": "ジム初ラウンド",
     "gym-perfect-run": "パーフェクトラウンド",
     "gym-streak-15": "15 連続正解",
     "gym-score-20": "1 ラウンド 20 点",
     "gym-days-3": "3 日連続トレーニング",
-    "gym-days-7": "ジムの一週間"
+    "gym-days-7": "ジムの一週間",
+    "underpromotion": "アンダープロモーション！",
+    "queen-promotions-10": "クイーンメーカー ×10",
+    "queen-promotions-50": "クイーンメーカー ×50"
   },
   "notation": {
     "title": "記譜ジム",

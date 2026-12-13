@@ -1,275 +1,224 @@
 {
- "lessons": {
-  "morra-gambit-setup": {
-   "title": "Buduj Morra od pierwszego ruchu",
-   "intro": "Nie ucz się na pamięć poświęcenia pionka — naucz się całej maszyny. Zagraj ręcznie kolejności przyjętą, Chicago, odrzuconą i syberyjską.",
-   "steps": [
-    "To jest maszyna Morra: skoczek c3, skoczek f3, goniec c4, zroszowany król, hetman e2, wieża d1 i goniec e3. …e5 czarnych zatrzymało e4-e5, ale zapłaciło słabymi polami d6 i d5. Teraz zbuduj to sam.",
-    "Zagraj Klasyczną linię przyjętą — podążaj za strzałkami i powodami.",
-    "Teraz Klasyczna linia z pamięci. Bez strzałek.",
-    "Dlaczego białe grają 3.c3 zamiast po prostu odbić na d4?",
-    "Czarne właśnie zagrały konieczne …e5. Dlaczego Palkovi preferuje 10.Ge3 zamiast automatycznego przygotowania, takiego jak 10.h3?",
-    "Czarne wybierają skorupę Chicago przez …a6, …b5 i …Ta7–d7. Podążaj za strzałkami do próby kwasowej.",
-    "Chicago z pamięci. Nie dryfuj, gdy wieża dociera na d7.",
-    "Czarne odrzucają przez …d6. Z pamięci: zajmij centrum i chroń e4 przed roszadą.",
-    "Czarne kontratakują przez …d5. Z pamięci: transponuj i zyskaj czas na hetmanie.",
-    "Pojawia się Syberyjska. Z pamięci: odpowiedz na …Hc7 ruchem Sb5 przed czymkolwiek innym.",
-    "Odbudowałeś gambit w pięciu kierunkach. Przyjęta gra używa Sc3, Sf3, Gc4, roszady, He2 i Td1; Chicago wymaga Sa4; Syberyjska wymaga Sb5; odrzucenia stają się presją centralną, nie rozczarowaniem."
-   ],
-   "why": {
-    "3": "Morra to inwestycja, nie błąd. Jeśli czarne przyjmą, białe odbijają figurą i atakują wzdłuż linii c i d, nim dodatkowy pionek zdąży się skonsolidować.",
-    "4": "Przypięcie po …Gg4 to nie katastrofa. Białe mogą później użyć h3, g4 i Sh4. Zagrane najpierw h3 wygląda bezpieczniej, ale jest wolniejsze, a czarne często wyrównują po roszadzie."
-   },
-   "options": {
-    "3": [
-     "By kupić czas rozwoju i otworzyć linie pionkiem, którego czarne nie muszą przyjąć",
-     "By natychmiast odzyskać pionka c5 widłami hetmana na a4",
-     "By uniknąć każdej otwartej pozycji i dojść do wolnej końcówki"
-    ],
-    "4": [
-     "Ge3 aktywnie się rozwija i utrzymuje presję; h3 często daje czarnym czas na konsolidację",
-     "Ge3 od razu wygrywa pionka e5 przypięciem wzdłuż linii d",
-     "Ge3 przygotowuje natychmiastowe poświęcenie gońca na b6"
-    ]
-   },
-   "notes": {
-    "1": {
-     "0": "Zajmij centrum i otwórz grę. Morra zaczyna się od normalnego szkieletu Otwartej Sycylijskiej.",
-     "2": "Natychmiast wyzywaj c5. Oferujesz czarnym centralną wymianę, nim obrona zostanie zorganizowana.",
-     "4": "Ofiaruj pionka c. Jeśli zostanie wzięty, zyskujesz prowadzenie w rozwoju i użycie otwartych linii.",
-     "6": "Odbijaj skoczkiem, nie hetmanem. Jedna figura dołącza do walki, a hetman pozostaje elastyczny.",
-     "8": "Rozwijaj się naturalnie. Skoczek pokrywa e5 i przygotowuje roszadę zamiast chwytać materiał z powrotem.",
-     "10": "Skieruj gońca na f7. Ta przekątna jest trwałym źródłem taktyk Morry.",
-     "12": "Roszuj, nim rozpoczniesz atak. Twoja wieża może teraz przyjść na d1 bez wystawiania króla.",
-     "14": "Chroń e4 i połącz wieże. He2 jest przydatne, ale tylko dlatego, że czarne nie mogą go tu ukarać.",
-     "16": "Postaw wieżę naprzeciw d6. Każdy atak Morry zaczyna się od presji wzdłuż linii d.",
-     "18": "Graj Ge3 bez obawy przed przypięciem. Palkovi preferuje aktywną presję figur od wolnego przygotowania."
+  "lessons": {
+    "morra-gambit-setup": {
+      "title": "Buduj Morra od pierwszego ruchu",
+      "intro": "Nie ucz się na pamięć poświęcenia pionka — naucz się całej maszyny. Zagraj ręcznie kolejności przyjętą, Chicago, odrzuconą i syberyjską.",
+      "steps": [
+        "To jest maszyna Morra, skoczek c3, skoczek f3, goniec c4, zroszowany król, hetman e2.",
+        "Zagraj Klasyczną linię przyjętą — podążaj za strzałkami i powodami.",
+        "Teraz Klasyczna linia z pamięci. Bez strzałek.",
+        "Czarne wybierają skorupę Chicago przez …a6, …b5 i …Ta7–d7.",
+        "Chicago z pamięci. Nie dryfuj, gdy wieża dociera na d7.",
+        "Czarne odrzucają przez …d6.",
+        "Czarne kontratakują przez …d5.",
+        "Pojawia się Syberyjska. Z pamięci: odpowiedz na …Hc7 ruchem Sb5.",
+        "Odbudowałeś gambit w pięciu kierunkach."
+      ],
+      "notes": {
+        "1": {
+          "0": "Zajmij centrum i otwórz grę. Morra zaczyna się od normalnego szkieletu Otwartej Sycylijskiej.",
+          "2": "Natychmiast wyzywaj c5. Oferujesz czarnym centralną wymianę, nim obrona zostanie zorganizowana.",
+          "4": "Ofiaruj pionka c. Jeśli zostanie wzięty, zyskujesz prowadzenie w rozwoju i użycie otwartych linii.",
+          "6": "Odbijaj skoczkiem, nie hetmanem. Jedna figura dołącza do walki, a hetman pozostaje elastyczny.",
+          "8": "Rozwijaj się naturalnie. Skoczek pokrywa e5 i przygotowuje roszadę zamiast chwytać materiał z powrotem.",
+          "10": "Skieruj gońca na f7. Ta przekątna jest trwałym źródłem taktyk Morry.",
+          "12": "Roszuj, nim rozpoczniesz atak. Twoja wieża może teraz przyjść na d1 bez wystawiania króla.",
+          "14": "Chroń e4 i połącz wieże. He2 jest przydatne, ale tylko dlatego, że czarne nie mogą go tu ukarać.",
+          "16": "Postaw wieżę naprzeciw d6. Każdy atak Morry zaczyna się od presji wzdłuż linii d.",
+          "18": "Graj Ge3 bez obawy przed przypięciem. Palkovi preferuje aktywną presję figur od wolnego przygotowania."
+        },
+        "2": {
+          "0": "Zajmij centrum i otwórz grę. Morra zaczyna się od normalnego szkieletu Otwartej Sycylijskiej.",
+          "2": "Natychmiast wyzywaj c5. Oferujesz czarnym centralną wymianę, nim obrona zostanie zorganizowana.",
+          "4": "Ofiaruj pionka c. Jeśli zostanie wzięty, zyskujesz prowadzenie w rozwoju i użycie otwartych linii.",
+          "6": "Odbijaj skoczkiem, nie hetmanem. Jedna figura dołącza do walki, a hetman pozostaje elastyczny.",
+          "8": "Rozwijaj się naturalnie. Skoczek pokrywa e5 i przygotowuje roszadę zamiast chwytać materiał z powrotem.",
+          "10": "Skieruj gońca na f7. Ta przekątna jest trwałym źródłem taktyk Morry.",
+          "12": "Roszuj, nim rozpoczniesz atak. Twoja wieża może teraz przyjść na d1 bez wystawiania króla.",
+          "14": "Chroń e4 i połącz wieże. He2 jest przydatne, ale tylko dlatego, że czarne nie mogą go tu ukarać.",
+          "16": "Postaw wieżę naprzeciw d6. Każdy atak Morry zaczyna się od presji wzdłuż linii d.",
+          "18": "Graj Ge3 bez obawy przed przypięciem. Palkovi preferuje aktywną presję figur od wolnego przygotowania."
+        },
+        "3": {
+          "0": "Otwórz jak zwykle przez e4. Szczegóły kolejności ruchów zaczynają się dopiero, gdy czarne przyjmą.",
+          "2": "Oferuj wymianę Otwartej Sycylijskiej. Chcesz linii c i szybkiego prowadzenia w rozwoju.",
+          "4": "Pionek gambitu to cena czasu. Nie graj nim jak tanim trikiem; to pozycyjna inwestycja.",
+          "6": "Rozwijaj się, odbijając. Twój skoczek już patrzy na b5 i d5.",
+          "8": "Postaw gońca na c4, nim zdecydujesz, gdzie należą pozostałe figury.",
+          "10": "Rozwijaj skoczka. Przeciw Chicago musisz pozostać gotów na e5, Sa4 i Sb5.",
+          "12": "Cofnij się na b3 z zyskiem tempa. Utrzymaj gońca przy życiu na przekątnej a2–g8.",
+          "14": "Roszuj szybko. Chicago zostawia czarnego króla w centrum, więc szybkość liczy się bardziej niż rutyna.",
+          "16": "Centralizuj hetmana, ale nie stawaj się pasywny. He2 wspiera e4 i zwalnia d1 dla wieży.",
+          "18": "Użyj linii d, nim czarne ukryją wszystko za podniesieniem wieży.",
+          "20": "Rozwijaj ostatniego gońca z presją. W Chicago każde tempo jest częścią ataku.",
+          "22": "Sa4 to próba kwasowa. Atakujesz b6 i c5, wymuszasz ustępstwo i odmawiasz stereotypowego ustawienia."
+        },
+        "4": {
+          "0": "Otwórz jak zwykle przez e4. Szczegóły kolejności ruchów zaczynają się dopiero, gdy czarne przyjmą.",
+          "2": "Oferuj wymianę Otwartej Sycylijskiej. Chcesz linii c i szybkiego prowadzenia w rozwoju.",
+          "4": "Pionek gambitu to cena czasu. Nie graj nim jak tanim trikiem; to pozycyjna inwestycja.",
+          "6": "Rozwijaj się, odbijając. Twój skoczek już patrzy na b5 i d5.",
+          "8": "Postaw gońca na c4, nim zdecydujesz, gdzie należą pozostałe figury.",
+          "10": "Rozwijaj skoczka. Przeciw Chicago musisz pozostać gotów na e5, Sa4 i Sb5.",
+          "12": "Cofnij się na b3 z zyskiem tempa. Utrzymaj gońca przy życiu na przekątnej a2–g8.",
+          "14": "Roszuj szybko. Chicago zostawia czarnego króla w centrum, więc szybkość liczy się bardziej niż rutyna.",
+          "16": "Centralizuj hetmana, ale nie stawaj się pasywny. He2 wspiera e4 i zwalnia d1 dla wieży.",
+          "18": "Użyj linii d, nim czarne ukryją wszystko za podniesieniem wieży.",
+          "20": "Rozwijaj ostatniego gońca z presją. W Chicago każde tempo jest częścią ataku.",
+          "22": "Sa4 to próba kwasowa. Atakujesz b6 i c5, wymuszasz ustępstwo i odmawiasz stereotypowego ustawienia."
+        },
+        "5": {
+          "0": "Najpierw zagraj e4. Morra to atakujący wybór wewnątrz twojego normalnego repertuaru sycylijskiego.",
+          "2": "Wyzwij pionka c. Nawet gdy czarne odrzucą, wymusiłeś decyzję.",
+          "4": "Mimo to ofiaruj c3. Odrzucenie nie znaczy, że białe muszą się cofać.",
+          "6": "Odzyskaj centralnego pionka. Przeciw …d6 akceptujesz małą, stabilną przewagę przestrzeni.",
+          "8": "Rozwijaj się ku d5 i chroń e4. Gra figurami liczy się bardziej niż ściganie pionka z powrotem.",
+          "10": "Dokończ rozwój królewski, nim zaangażujesz hetmana.",
+          "12": "Mimo to użyj aktywnego gońca. Nawet bez poświęconego pionka c4 patrzy na f7 i d5.",
+          "14": "Chroń e4 przed roszadą. Jeśli zroszujesz nieostrożnie, …Sxe4 może wykorzystać przypięcie i pomysły wideł przez …d5."
+        },
+        "6": {
+          "0": "Zacznij od e4. Centralny kontratak czarnych nie obala gambitu.",
+          "2": "Najpierw uderz w c5. Czarne nie mogą ignorować napięcia na zawsze.",
+          "4": "Zaoferuj pionka ponownie. …d5 to zasadnicza odpowiedź, nie powód do paniki.",
+          "6": "Wymieniaj się na d5. Transponujesz do korzystnej struktury Alapina, zamiast bronić pionka.",
+          "8": "Odbijaj na d4. Wczesny hetman czarnych jest odsłonięty, podczas gdy ty zachowujesz centralnego pionka.",
+          "10": "Atakuj hetmana, rozwijając się. To tempo sprawia, że transpozycja sprzyja białym.",
+          "12": "Kontynuuj rozwój. Masz centrum i łatwą grę figurami."
+        },
+        "7": {
+          "0": "Zacznij od e4. Przeciw Syberyjskiej dokładne kolejności ruchów liczą się bardziej niż nawyk.",
+          "2": "Natychmiast atakuj sycylijskiego pionka.",
+          "4": "Ofiaruj pionka Morry i każ czarnym zapłacić za niego czasem rozwoju.",
+          "6": "Odbijaj skoczkiem i przygotuj standardowe atakujące ustawienie.",
+          "8": "Rozwijaj skoczka, nim zaangażujesz hetmana.",
+          "10": "Zajmij niebezpieczną przekątną. Goniec czyni z f7 taktyczne centrum gry.",
+          "12": "Roszuj, ale nie podążaj automatycznie przez He2. Następny ruch czarnych to ostrzeżenie o pułapce.",
+          "14": "Najpierw zagraj Sb5!. Ścigaj hetmana, zapobiegaj pomysłom …Sg4 i przygotuj e5 na własnych warunkach.",
+          "16": "Przełam przez e5, gdy czarny król wciąż jest w centrum.",
+          "18": "Skocz na d6 z szachem. Nawet gdy skoczek zostanie zbity, czarne tracą ciemnopolowego obrońcę.",
+          "20": "Odbijaj na d6. Wysunięty pionek skrępuje czarne i utrzyma twoją kompensację konkretną."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "1": "Czarne wybierają Sycylijską, walcząc z d4 z boku, zachowując wiele obron w zasięgu.",
+          "3": "Czarne usuwają twojego pionka d i zapraszają do gambitu. Teraz wybór brzmi: przyjąć czy nie.",
+          "5": "Czarne wygrywają pionka, ale zużywają kolejny ruch na boczne zbicie, podczas gdy twoje figury się budzą.",
+          "7": "Czarne rozwijają się i pokrywają e5. To najzdrowszy sposób zachowania dodatkowego pionka.",
+          "9": "Czarne budują pierwszy mur na d6. Jest solidny, ale staje się stałym celem na linii d.",
+          "11": "Czarne blokują twojego gońca przez e6. Kosztem jest pasywny jasnopolowy goniec.",
+          "13": "Czarne rozwijają się z tempem przeciw e4 i przygotowują roszadę.",
+          "15": "Czarne kończą mur królewski. Jeśli król dotrze do bezpieczeństwa, dodatkowy pionek zaczyna mieć znaczenie.",
+          "17": "Czarne muszą zatrzymać twój przełom e5. Zagrane …e5 się udaje, ale zostawia d6 cofniętego i d5 miękkie."
+        },
+        "2": {
+          "1": "Czarne wybierają Sycylijską, walcząc z d4 z boku, zachowując wiele obron w zasięgu.",
+          "3": "Czarne usuwają twojego pionka d i zapraszają do gambitu. Teraz wybór brzmi: przyjąć czy nie.",
+          "5": "Czarne wygrywają pionka, ale zużywają kolejny ruch na boczne zbicie, podczas gdy twoje figury się budzą.",
+          "7": "Czarne rozwijają się i pokrywają e5. To najzdrowszy sposób zachowania dodatkowego pionka.",
+          "9": "Czarne budują pierwszy mur na d6. Jest solidny, ale staje się stałym celem na linii d.",
+          "11": "Czarne blokują twojego gońca przez e6. Kosztem jest pasywny jasnopolowy goniec.",
+          "13": "Czarne rozwijają się z tempem przeciw e4 i przygotowują roszadę.",
+          "15": "Czarne kończą mur królewski. Jeśli król dotrze do bezpieczeństwa, dodatkowy pionek zaczyna mieć znaczenie.",
+          "17": "Czarne muszą zatrzymać twój przełom e5. Zagrane …e5 się udaje, ale zostawia d6 cofniętego i d5 miękkie."
+        },
+        "3": {
+          "1": "Czarne zaczynają Sycylijską i czekają, czy pojawi się twój gambit.",
+          "3": "Czarne wymieniają twojego centralnego pionka, nim zdecydują, jak spotkać c3.",
+          "5": "Czarne przyjmują pionka i wybierają elastyczną strukturę zamiast natychmiastowego rozwoju skoczka.",
+          "7": "Czarne najpierw ograniczają twojego gońca przez e6. To początek kolejności ruchów Chicago.",
+          "9": "Czarne przygotowują b5 i ekspansję hetmańską, nim dotkną strony królewskiej.",
+          "11": "Czarne atakują twojego gońca i jednocześnie osłabiają ciemne pola hetmańskie.",
+          "13": "Czarne osłaniają centrum przez d6. Ten pionek to punkt, który twoje wieże i skoczki muszą kwestionować.",
+          "15": "Czarne w końcu rozwijają hetmańskiego skoczka, chroniąc d6 i przygotowując manewr wieżą.",
+          "17": "Czarne rozwijają gońca, ale często opóźniają roszadę. To opóźnienie jest twoim sygnałem ataku.",
+          "19": "Zaczyna się podniesienie wieży. …Ta7–d7 to tarcza Chicago przeciw presji na d6.",
+          "21": "Wieża pokrywa d6, ale blokuje też gońca z c8 i tłoczy czarnego hetmana."
+        },
+        "4": {
+          "1": "Czarne zaczynają Sycylijską i czekają, czy pojawi się twój gambit.",
+          "3": "Czarne wymieniają twojego centralnego pionka, nim zdecydują, jak spotkać c3.",
+          "5": "Czarne przyjmują pionka i wybierają elastyczną strukturę zamiast natychmiastowego rozwoju skoczka.",
+          "7": "Czarne najpierw ograniczają twojego gońca przez e6. To początek kolejności ruchów Chicago.",
+          "9": "Czarne przygotowują b5 i ekspansję hetmańską, nim dotkną strony królewskiej.",
+          "11": "Czarne atakują twojego gońca i jednocześnie osłabiają ciemne pola hetmańskie.",
+          "13": "Czarne osłaniają centrum przez d6. Ten pionek to punkt, który twoje wieże i skoczki muszą kwestionować.",
+          "15": "Czarne w końcu rozwijają hetmańskiego skoczka, chroniąc d6 i przygotowując manewr wieżą.",
+          "17": "Czarne rozwijają gońca, ale często opóźniają roszadę. To opóźnienie jest twoim sygnałem ataku.",
+          "19": "Zaczyna się podniesienie wieży. …Ta7–d7 to tarcza Chicago przeciw presji na d6.",
+          "21": "Wieża pokrywa d6, ale blokuje też gońca z c8 i tłoczy czarnego hetmana."
+        },
+        "5": {
+          "1": "Czarne grają Sycylijską, ale nie muszą przyjmować każdego oferowanego przez ciebie pionka.",
+          "3": "Czarne usuwają pionka d i czekają. Twoja oferta c3 teraz wystawia na próbę cierpliwość czarnych.",
+          "5": "Czarne odrzucają przez …d6, utrzymując zwarte centrum i unikając twojej presji na otwartych liniach.",
+          "7": "Czarne atakują e4 i rozwijają się. Twoja odpowiedź musi bronić bez utraty inicjatywy.",
+          "9": "Czarne wybierają królewskie fianchetto, celując w solidną skorupę w stylu Pirc.",
+          "11": "Goniec dociera na długą przekątną i obserwuje twoje centrum.",
+          "13": "Czarne roszują jako pierwsze. Twoim następnym zadaniem jest dokończenie rozwoju bez utraty e4."
+        },
+        "6": {
+          "1": "Czarne zaczynają Sycylijską i trzymają centralny kontratak w rezerwie.",
+          "3": "Czarne zbijają na d4, nim uderzą przez …d5.",
+          "5": "Czarne natychmiast wyzywają twoje centrum. Przyjmij transpozycję zamiast trzymać się pionka gambitowego.",
+          "7": "Czarne odbijają centralnie, ale hetman wszedł na planszę wcześnie.",
+          "9": "Czarne rozwijają się ku d4, a jednak muszą teraz zużyć czas na ratowanie hetmana.",
+          "11": "Hetman się cofa, a czarne tracą kolejne tempo. Twoja przewaga w rozwoju jest prawdziwa."
+        },
+        "7": {
+          "1": "Czarne wybierają Sycylijską i akceptują walkę o centrum.",
+          "3": "Czarne usuwają twojego centralnego pionka, dając ci szansę ofiarowania Morry.",
+          "5": "Czarne biorą pionka i ufają obronnemu murowi.",
+          "7": "Czarne rozwijają się i pokrywają kluczowe pola centralne.",
+          "9": "Czarne tępią twojego gońca, przygotowując szybkie ustawienie …Sf6 i …Hc7.",
+          "11": "Czarne aktywnie się rozwijają, ale skoczek zaprasza też twój przełom e5.",
+          "13": "To jest ruch syberyjski. Czarne chcą …Sg4, a po nieostrożnej obronie — taktyki …Sd4.",
+          "15": "Hetman musi się cofnąć. Taktyczna pułapka czarnych kosztowała czas, gdy została dokładnie spotkana.",
+          "17": "Tylko …a6 poważnie wyzywa twojego skoczka. Czarne już czynią ustępstwa.",
+          "19": "Czarne usuwają intruza, ale ciemnopolowy goniec znika, a twój pionek wchodzi na jego miejsce."
+        }
+      }
     },
-    "2": {
-     "0": "Zajmij centrum i otwórz grę. Morra zaczyna się od normalnego szkieletu Otwartej Sycylijskiej.",
-     "2": "Natychmiast wyzywaj c5. Oferujesz czarnym centralną wymianę, nim obrona zostanie zorganizowana.",
-     "4": "Ofiaruj pionka c. Jeśli zostanie wzięty, zyskujesz prowadzenie w rozwoju i użycie otwartych linii.",
-     "6": "Odbijaj skoczkiem, nie hetmanem. Jedna figura dołącza do walki, a hetman pozostaje elastyczny.",
-     "8": "Rozwijaj się naturalnie. Skoczek pokrywa e5 i przygotowuje roszadę zamiast chwytać materiał z powrotem.",
-     "10": "Skieruj gońca na f7. Ta przekątna jest trwałym źródłem taktyk Morry.",
-     "12": "Roszuj, nim rozpoczniesz atak. Twoja wieża może teraz przyjść na d1 bez wystawiania króla.",
-     "14": "Chroń e4 i połącz wieże. He2 jest przydatne, ale tylko dlatego, że czarne nie mogą go tu ukarać.",
-     "16": "Postaw wieżę naprzeciw d6. Każdy atak Morry zaczyna się od presji wzdłuż linii d.",
-     "18": "Graj Ge3 bez obawy przed przypięciem. Palkovi preferuje aktywną presję figur od wolnego przygotowania."
+    "morra-gambit-plans": {
+      "title": "Zamień rozwój w presję",
+      "intro": "Pionek to tylko opłata wstępu. Twoimi prawdziwymi planami są linia d, punktualne przełomy e5, presja na d6 i skoki skoczka specyficzne dla kolejności ruchów.",
+      "steps": [
+        "W Klasycznej strukturze czarne zatrzymały e5 przez …e5.",
+        "Użyj bezpośredniego antidotum Palcoviego.",
+        "Wieża Chicago dotarła na d7.",
+        "Jeśli czarne chwyci skoczka, użyj od razu przekątnej a4–e8.",
+        "Porównaj wolniejszą gałąź 10.h3, czarne roszują i często znajdują kontrgrę przez …Ge6."
+      ],
+      "why": {
+        "1": "h3 zadaje pytanie, g4 zyskuje przestrzeń, a Sh4 wykorzystuje odsłoniętą pozycję gońca. Białe nie są pasywne: przypięcie staje się atutem atakującym po stronie królewskiej.",
+        "3": "Sa4! wymusza decyzję. Po bxa4 Gxa4 celuje w niezroszowanego króla, a struktura pionkowa b5 zniknęła. Następstwem jest Tac1 i e5, wykorzystujące wieżę na d7."
+      }
     },
-    "5": {
-     "0": "Otwórz jak zwykle przez e4. Szczegóły kolejności ruchów zaczynają się dopiero, gdy czarne przyjmą.",
-     "2": "Oferuj wymianę Otwartej Sycylijskiej. Chcesz linii c i szybkiego prowadzenia w rozwoju.",
-     "4": "Pionek gambitu to cena czasu. Nie graj nim jak tanim trikiem; to pozycyjna inwestycja.",
-     "6": "Rozwijaj się, odbijając. Twój skoczek już patrzy na b5 i d5.",
-     "8": "Postaw gońca na c4, nim zdecydujesz, gdzie należą pozostałe figury.",
-     "10": "Rozwijaj skoczka. Przeciw Chicago musisz pozostać gotów na e5, Sa4 i Sb5.",
-     "12": "Cofnij się na b3 z zyskiem tempa. Utrzymaj gońca przy życiu na przekątnej a2–g8.",
-     "14": "Roszuj szybko. Chicago zostawia czarnego króla w centrum, więc szybkość liczy się bardziej niż rutyna.",
-     "16": "Centralizuj hetmana, ale nie stawaj się pasywny. He2 wspiera e4 i zwalnia d1 dla wieży.",
-     "18": "Użyj linii d, nim czarne ukryją wszystko za podniesieniem wieży.",
-     "20": "Rozwijaj ostatniego gońca z presją. W Chicago każde tempo jest częścią ataku.",
-     "22": "Sa4 to próba kwasowa. Atakujesz b6 i c5, wymuszasz ustępstwo i odmawiasz stereotypowego ustawienia."
-    },
-    "6": {
-     "0": "Otwórz jak zwykle przez e4. Szczegóły kolejności ruchów zaczynają się dopiero, gdy czarne przyjmą.",
-     "2": "Oferuj wymianę Otwartej Sycylijskiej. Chcesz linii c i szybkiego prowadzenia w rozwoju.",
-     "4": "Pionek gambitu to cena czasu. Nie graj nim jak tanim trikiem; to pozycyjna inwestycja.",
-     "6": "Rozwijaj się, odbijając. Twój skoczek już patrzy na b5 i d5.",
-     "8": "Postaw gońca na c4, nim zdecydujesz, gdzie należą pozostałe figury.",
-     "10": "Rozwijaj skoczka. Przeciw Chicago musisz pozostać gotów na e5, Sa4 i Sb5.",
-     "12": "Cofnij się na b3 z zyskiem tempa. Utrzymaj gońca przy życiu na przekątnej a2–g8.",
-     "14": "Roszuj szybko. Chicago zostawia czarnego króla w centrum, więc szybkość liczy się bardziej niż rutyna.",
-     "16": "Centralizuj hetmana, ale nie stawaj się pasywny. He2 wspiera e4 i zwalnia d1 dla wieży.",
-     "18": "Użyj linii d, nim czarne ukryją wszystko za podniesieniem wieży.",
-     "20": "Rozwijaj ostatniego gońca z presją. W Chicago każde tempo jest częścią ataku.",
-     "22": "Sa4 to próba kwasowa. Atakujesz b6 i c5, wymuszasz ustępstwo i odmawiasz stereotypowego ustawienia."
-    },
-    "7": {
-     "0": "Najpierw zagraj e4. Morra to atakujący wybór wewnątrz twojego normalnego repertuaru sycylijskiego.",
-     "2": "Wyzwij pionka c. Nawet gdy czarne odrzucą, wymusiłeś decyzję.",
-     "4": "Mimo to ofiaruj c3. Odrzucenie nie znaczy, że białe muszą się cofać.",
-     "6": "Odzyskaj centralnego pionka. Przeciw …d6 akceptujesz małą, stabilną przewagę przestrzeni.",
-     "8": "Rozwijaj się ku d5 i chroń e4. Gra figurami liczy się bardziej niż ściganie pionka z powrotem.",
-     "10": "Dokończ rozwój królewski, nim zaangażujesz hetmana.",
-     "12": "Mimo to użyj aktywnego gońca. Nawet bez poświęconego pionka c4 patrzy na f7 i d5.",
-     "14": "Chroń e4 przed roszadą. Jeśli zroszujesz nieostrożnie, …Sxe4 może wykorzystać przypięcie i pomysły wideł przez …d5."
-    },
-    "8": {
-     "0": "Zacznij od e4. Centralny kontratak czarnych nie obala gambitu.",
-     "2": "Najpierw uderz w c5. Czarne nie mogą ignorować napięcia na zawsze.",
-     "4": "Zaoferuj pionka ponownie. …d5 to zasadnicza odpowiedź, nie powód do paniki.",
-     "6": "Wymieniaj się na d5. Transponujesz do korzystnej struktury Alapina, zamiast bronić pionka.",
-     "8": "Odbijaj na d4. Wczesny hetman czarnych jest odsłonięty, podczas gdy ty zachowujesz centralnego pionka.",
-     "10": "Atakuj hetmana, rozwijając się. To tempo sprawia, że transpozycja sprzyja białym.",
-     "12": "Kontynuuj rozwój. Masz centrum i łatwą grę figurami."
-    },
-    "9": {
-     "0": "Zacznij od e4. Przeciw Syberyjskiej dokładne kolejności ruchów liczą się bardziej niż nawyk.",
-     "2": "Natychmiast atakuj sycylijskiego pionka.",
-     "4": "Ofiaruj pionka Morry i każ czarnym zapłacić za niego czasem rozwoju.",
-     "6": "Odbijaj skoczkiem i przygotuj standardowe atakujące ustawienie.",
-     "8": "Rozwijaj skoczka, nim zaangażujesz hetmana.",
-     "10": "Zajmij niebezpieczną przekątną. Goniec czyni z f7 taktyczne centrum gry.",
-     "12": "Roszuj, ale nie podążaj automatycznie przez He2. Następny ruch czarnych to ostrzeżenie o pułapce.",
-     "14": "Najpierw zagraj Sb5!. Ścigaj hetmana, zapobiegaj pomysłom …Sg4 i przygotuj e5 na własnych warunkach.",
-     "16": "Przełam przez e5, gdy czarny król wciąż jest w centrum.",
-     "18": "Skocz na d6 z szachem. Nawet gdy skoczek zostanie zbity, czarne tracą ciemnopolowego obrońcę.",
-     "20": "Odbijaj na d6. Wysunięty pionek skrępuje czarne i utrzyma twoją kompensację konkretną."
+    "morra-gambit-traps": {
+      "title": "Ukórz chciwość Morry i autopilota",
+      "intro": "Pułapki Morry to nie tanie sztuczki: są taktycznym dowodem stojącym za rozwojem, otwartymi przekątnymi i dokładnym wyczuciem. Naucz się zarówno, jak je odpalać, jak i jak nie wpadać w pułapki czarnych.",
+      "steps": [
+        "…b5 czarnych wygląda jak darmowe tempo na gońcu, ale król wciąż stoi na e8.",
+        "Nie panikuj, gdy hetman jest otoczony na a8.",
+        "Obal syberyjską kolejność ruchów.",
+        "Ukórz błąd kolejności ruchów.",
+        "Kolejność Chicago z wieżą najpierw też można uderzyć z drugiej strony.",
+        "Użyj poświęcenia pinball Chicago. Otwórz przekątną, nim czarne zdążą roszować.",
+        "Sb5! zaprasza axb5, po czym Hxb5 ląduje z miażdżącą presją wzdłuż przekątnej ku e8."
+      ],
+      "why": {
+        "1": "Dd5! uderza jednocześnie w b5 i f7. Po …bxc4, Dxa8 wygrywa wieżę — wypad hetmana się opłaca.",
+        "2": "Sb5! zmienia scenariusz przed …Sg4. Po e5 a6, exf6 otwiera pozycję — axb5 fxg7 na dobre łamie parę gońców czarnych.",
+        "3": "e5! przybywa z tempem, bo skoczek jest już na f6. Jeśli czarne zachłannie chwyciły więcej materiału, Gxf7+ przeciąga króla naprzód, a Hxd8 zbiera hetmana — kompensacja staje się decydująca.",
+        "5": "Sb5! zaprasza axb5, po czym Hxb5 ląduje z miażdżącą presją wzdłuż przekątnej ku e8. Materiał liczy się mniej niż zamrożony rozwój czarnych i centralny król."
+      }
     }
-   },
-   "theirNotes": {
-    "1": {
-     "1": "Czarne wybierają Sycylijską, walcząc z d4 z boku, zachowując wiele obron w zasięgu.",
-     "3": "Czarne usuwają twojego pionka d i zapraszają do gambitu. Teraz wybór brzmi: przyjąć czy nie.",
-     "5": "Czarne wygrywają pionka, ale zużywają kolejny ruch na boczne zbicie, podczas gdy twoje figury się budzą.",
-     "7": "Czarne rozwijają się i pokrywają e5. To najzdrowszy sposób zachowania dodatkowego pionka.",
-     "9": "Czarne budują pierwszy mur na d6. Jest solidny, ale staje się stałym celem na linii d.",
-     "11": "Czarne blokują twojego gońca przez e6. Kosztem jest pasywny jasnopolowy goniec.",
-     "13": "Czarne rozwijają się z tempem przeciw e4 i przygotowują roszadę.",
-     "15": "Czarne kończą mur królewski. Jeśli król dotrze do bezpieczeństwa, dodatkowy pionek zaczyna mieć znaczenie.",
-     "17": "Czarne muszą zatrzymać twój przełom e5. Zagrane …e5 się udaje, ale zostawia d6 cofniętego i d5 miękkie."
-    },
-    "2": {
-     "1": "Czarne wybierają Sycylijską, walcząc z d4 z boku, zachowując wiele obron w zasięgu.",
-     "3": "Czarne usuwają twojego pionka d i zapraszają do gambitu. Teraz wybór brzmi: przyjąć czy nie.",
-     "5": "Czarne wygrywają pionka, ale zużywają kolejny ruch na boczne zbicie, podczas gdy twoje figury się budzą.",
-     "7": "Czarne rozwijają się i pokrywają e5. To najzdrowszy sposób zachowania dodatkowego pionka.",
-     "9": "Czarne budują pierwszy mur na d6. Jest solidny, ale staje się stałym celem na linii d.",
-     "11": "Czarne blokują twojego gońca przez e6. Kosztem jest pasywny jasnopolowy goniec.",
-     "13": "Czarne rozwijają się z tempem przeciw e4 i przygotowują roszadę.",
-     "15": "Czarne kończą mur królewski. Jeśli król dotrze do bezpieczeństwa, dodatkowy pionek zaczyna mieć znaczenie.",
-     "17": "Czarne muszą zatrzymać twój przełom e5. Zagrane …e5 się udaje, ale zostawia d6 cofniętego i d5 miękkie."
-    },
-    "5": {
-     "1": "Czarne zaczynają Sycylijską i czekają, czy pojawi się twój gambit.",
-     "3": "Czarne wymieniają twojego centralnego pionka, nim zdecydują, jak spotkać c3.",
-     "5": "Czarne przyjmują pionka i wybierają elastyczną strukturę zamiast natychmiastowego rozwoju skoczka.",
-     "7": "Czarne najpierw ograniczają twojego gońca przez e6. To początek kolejności ruchów Chicago.",
-     "9": "Czarne przygotowują b5 i ekspansję hetmańską, nim dotkną strony królewskiej.",
-     "11": "Czarne atakują twojego gońca i jednocześnie osłabiają ciemne pola hetmańskie.",
-     "13": "Czarne osłaniają centrum przez d6. Ten pionek to punkt, który twoje wieże i skoczki muszą kwestionować.",
-     "15": "Czarne w końcu rozwijają hetmańskiego skoczka, chroniąc d6 i przygotowując manewr wieżą.",
-     "17": "Czarne rozwijają gońca, ale często opóźniają roszadę. To opóźnienie jest twoim sygnałem ataku.",
-     "19": "Zaczyna się podniesienie wieży. …Ta7–d7 to tarcza Chicago przeciw presji na d6.",
-     "21": "Wieża pokrywa d6, ale blokuje też gońca z c8 i tłoczy czarnego hetmana."
-    },
-    "6": {
-     "1": "Czarne zaczynają Sycylijską i czekają, czy pojawi się twój gambit.",
-     "3": "Czarne wymieniają twojego centralnego pionka, nim zdecydują, jak spotkać c3.",
-     "5": "Czarne przyjmują pionka i wybierają elastyczną strukturę zamiast natychmiastowego rozwoju skoczka.",
-     "7": "Czarne najpierw ograniczają twojego gońca przez e6. To początek kolejności ruchów Chicago.",
-     "9": "Czarne przygotowują b5 i ekspansję hetmańską, nim dotkną strony królewskiej.",
-     "11": "Czarne atakują twojego gońca i jednocześnie osłabiają ciemne pola hetmańskie.",
-     "13": "Czarne osłaniają centrum przez d6. Ten pionek to punkt, który twoje wieże i skoczki muszą kwestionować.",
-     "15": "Czarne w końcu rozwijają hetmańskiego skoczka, chroniąc d6 i przygotowując manewr wieżą.",
-     "17": "Czarne rozwijają gońca, ale często opóźniają roszadę. To opóźnienie jest twoim sygnałem ataku.",
-     "19": "Zaczyna się podniesienie wieży. …Ta7–d7 to tarcza Chicago przeciw presji na d6.",
-     "21": "Wieża pokrywa d6, ale blokuje też gońca z c8 i tłoczy czarnego hetmana."
-    },
-    "7": {
-     "1": "Czarne grają Sycylijską, ale nie muszą przyjmować każdego oferowanego przez ciebie pionka.",
-     "3": "Czarne usuwają pionka d i czekają. Twoja oferta c3 teraz wystawia na próbę cierpliwość czarnych.",
-     "5": "Czarne odrzucają przez …d6, utrzymując zwarte centrum i unikając twojej presji na otwartych liniach.",
-     "7": "Czarne atakują e4 i rozwijają się. Twoja odpowiedź musi bronić bez utraty inicjatywy.",
-     "9": "Czarne wybierają królewskie fianchetto, celując w solidną skorupę w stylu Pirc.",
-     "11": "Goniec dociera na długą przekątną i obserwuje twoje centrum.",
-     "13": "Czarne roszują jako pierwsze. Twoim następnym zadaniem jest dokończenie rozwoju bez utraty e4."
-    },
-    "8": {
-     "1": "Czarne zaczynają Sycylijską i trzymają centralny kontratak w rezerwie.",
-     "3": "Czarne zbijają na d4, nim uderzą przez …d5.",
-     "5": "Czarne natychmiast wyzywają twoje centrum. Przyjmij transpozycję zamiast trzymać się pionka gambitowego.",
-     "7": "Czarne odbijają centralnie, ale hetman wszedł na planszę wcześnie.",
-     "9": "Czarne rozwijają się ku d4, a jednak muszą teraz zużyć czas na ratowanie hetmana.",
-     "11": "Hetman się cofa, a czarne tracą kolejne tempo. Twoja przewaga w rozwoju jest prawdziwa."
-    },
-    "9": {
-     "1": "Czarne wybierają Sycylijską i akceptują walkę o centrum.",
-     "3": "Czarne usuwają twojego centralnego pionka, dając ci szansę ofiarowania Morry.",
-     "5": "Czarne biorą pionka i ufają obronnemu murowi.",
-     "7": "Czarne rozwijają się i pokrywają kluczowe pola centralne.",
-     "9": "Czarne tępią twojego gońca, przygotowując szybkie ustawienie …Sf6 i …Hc7.",
-     "11": "Czarne aktywnie się rozwijają, ale skoczek zaprasza też twój przełom e5.",
-     "13": "To jest ruch syberyjski. Czarne chcą …Sg4, a po nieostrożnej obronie — taktyki …Sd4.",
-     "15": "Hetman musi się cofnąć. Taktyczna pułapka czarnych kosztowała czas, gdy została dokładnie spotkana.",
-     "17": "Tylko …a6 poważnie wyzywa twojego skoczka. Czarne już czynią ustępstwa.",
-     "19": "Czarne usuwają intruza, ale ciemnopolowy goniec znika, a twój pionek wchodzi na jego miejsce."
+  },
+  "systems": {
+    "morra-gambit": {
+      "name": "Gambit Morry",
+      "tagline": "Oddaj pionka za otwarte linie — potem atakuj, nim czarne nadgonią"
     }
-   }
-  },
-  "morra-gambit-plans": {
-   "title": "Zamień rozwój w presję",
-   "intro": "Pionek to tylko opłata wstępu. Twoimi prawdziwymi planami są linia d, punktualne przełomy e5, presja na d6 i skoki skoczka specyficzne dla kolejności ruchów.",
-   "steps": [
-    "W Klasycznej strukturze czarne zatrzymały e5 przez …e5. Zmień plan: piętrz się na d6, patrz na dziurę d5, doprowadź drugą wieżę na c1 i użyj a3–b4, gdy trzeba ścigać skoczka c6.",
-    "Czarne przygotowały się przez …a6, ale nie zagrały …Sf6. Dlaczego natychmiastowe e5 jest przedwczesne?",
-    "To ostrzegawcza pozycja po przedwczesnym e5 i …e6!. Pionek białych ma przestrzeń, ale bez celu, bez wsparcia i bez ataku. Lekcja Palcoviego to wyczucie: zagraj e5, gdy czarne zaangażują już …Sf6, albo wybierz inny plan rozwoju.",
-    "Czarne przypinają skoczka po twoim aktywnym Ge3. Użyj bezpośredniego antidotum Palcoviego.",
-    "Wieża Chicago dotarła na d7. Pasywna presja He2–Td1 jest teraz stępiona, więc białe muszą otworzyć stronę hetmańską albo centrum. Sa4 to próba kwasowa Palcoviego: atakuje b6 i c5, podczas gdy czarny król wciąż jest w domu.",
-    "Rozpocznij próbę kwasową. Jeśli czarne chwyci skoczka, użyj od razu przekątnej a4–e8.",
-    "Dlatego odrzucona linia używa He2 przed roszadą. Nieostrożna roszada pozwalała …Sxe4; po odbiciu …d5 widełkuje gońca i skoczka. Najpierw chroń centrum, potem roszuj.",
-    "Czarne odrzuciły przez …d5, a potem rozwinęły …Sc6. Dlaczego Sc3 jest właściwą kontynuacją?",
-    "Porównaj wolniejszą gałąź 10.h3: czarne roszują i często znajdują kontrgrę przez …Ge6, …He8–g6 lub terminowy zwrot pionka. Jest grywalna, ale aktywne Ge3 Palcoviego najpierw wciąż zadaje pytania."
-   ],
-   "why": {
-    "1": "Przełom e5 jest najsilniejszy, gdy zyskuje czas przeciw skoczkowi na f6. Bez tego celu …e6! po prostu zamyka pionka, a czarne mogą ukończyć rozwój z dodatkowym pionkiem w całości.",
-    "3": "h3 zadaje pytanie, g4 zyskuje przestrzeń, a Sh4 wykorzystuje odsłoniętą pozycję gońca. Białe nie są pasywne: przypięcie staje się atutem atakującym po stronie królewskiej.",
-    "5": "Sa4! wymusza decyzję. Po bxa4 Gxa4 celuje w niezroszowanego króla, a struktura pionkowa b5 zniknęła. Następstwem jest Tac1 i e5, wykorzystujące wieżę na d7.",
-    "7": "Struktura pionkowa przypomina Alapina, ale czarny hetman jest już poza. Sc3 wymusza kolejny ruch hetmana i czyni transpozycję korzystną."
-   },
-   "options": {
-    "1": [
-     "Jeszcze nie atakuje żadnego skoczka, a …e6! blokuje pionka, podczas gdy czarne zachowują zdrowe centrum",
-     "Pozostawia gońca c4 uwięzionego za własnym łańcuchem pionków",
-     "Pozwala …b5, wygrywając gońca natychmiast"
-    ],
-    "7": [
-     "Rozwija się, atakując odsłoniętego hetmana, zmieniając transpozycję w zysk tempa",
-     "Przygotowuje Sb5 i natychmiastowy szach na d6",
-     "Strzeże b2, by hetman mógł bić na a7"
-    ]
-   }
-  },
-  "morra-gambit-traps": {
-   "title": "Ukórz chciwość Morry i autopilota",
-   "intro": "Pułapki Morry to nie tanie sztuczki: są taktycznym dowodem stojącym za rozwojem, otwartymi przekątnymi i dokładnym wyczuciem. Naucz się zarówno, jak je odpalać, jak i jak nie wpadać w pułapki czarnych.",
-   "steps": [
-    "…b5 czarnych wygląda jak darmowe tempo na gońcu, ale król wciąż stoi na e8, a f7 jest miękkie. Pułapka rogu hetmana Palcoviego zaczyna się poświęceniem gońca, które przeciąga króla na zewnątrz.",
-    "Odpal pełną pułapkę rogu hetmana. Nie panikuj, gdy hetman jest otoczony na a8.",
-    "Czarne zagrały …Hc7, sygnał pułapki syberyjskiej. Co muszą zagrać białe przed rutynowym ruchem hetmana?",
-    "Obal syberyjską kolejność ruchów. Ścigaj hetmana, przełam w centrum i zaakceptuj układ ciemnych pól.",
-    "Czarne zagrały …Sf6, nim przygotowały się przez …a6 lub …e6. Ukórz błąd kolejności ruchów.",
-    "Białe właśnie dały się nabrać na przedwczesne e5. Która czarna odpowiedź obala to wyczucie?",
-    "Kolejność Chicago z wieżą najpierw też można uderzyć z drugiej strony. Przy niedorozwiniętych czarnych i luźnym łańcuchu a6–b5 Sb5 jest poświęceniem, które rozrywa przekątną a4–e8.",
-    "Użyj poświęcenia pinball Chicago. Otwórz przekątną, nim czarne zdążą roszować."
-   ],
-   "why": {
-    "1": "Gxf7+ wystawia króla, Hd5+ centralizuje się z szachem, a Hxa8 wkracza w róg. Hetman nie jest uwięziony: po …Gb7 Hxf8+ poświęca hetmana, by przeciągnąć króla dalej naprzód, a Gxd6+ utrzymuje decydujący atak.",
-    "2": "Autopilot He2 pozwala …Sg4!, gdy …Sd4 może atakować hetmana i uwolnić groźby mata na h2. Sb5! najpierw uderza hetmana, wymusza …Hb8 i przygotowuje e5, podczas gdy czarne nie roszowały.",
-    "3": "Sb5! zmienia historię, nim pojawi się …Sg4. Po e5 czarne muszą zużyć …a6 na skoczka; Sd6+ wymienia się za ciemnopolowego gońca, a twój pionek pozostaje osadzony na d6.",
-    "4": "e5! przybywa z tempem, bo skoczek jest już na f6. Jeśli czarne zachłannie chwyciły więcej materiału, Gxf7+ przeciąga króla naprzód, a Hxd8 zbiera hetmana — kompensacja staje się decydująca.",
-    "5": "Bo żaden czarny skoczek nie stoi na f6, e5 nie wygrywa tempa. …e6! blokuje go w miejscu, po czym czarne mogą się rozwijać i naciskać wysuniętego pionka. To odwrotne ostrzeżenie, które każdy gracz Morry musi pamiętać.",
-    "7": "Sb5! zaprasza axb5, po czym Hxb5 ląduje z miażdżącą presją wzdłuż przekątnej ku e8. Materiał liczy się mniej niż zamrożony rozwój czarnych i centralny król."
-   },
-   "options": {
-    "2": [
-     "Sb5 — ścigaj hetmana i zatrzymaj …Sg4, nim się zacznie",
-     "He2 — kontynuuj uniwersalne ustawienie bez martwienia się",
-     "h3 — zapobiegnij …Sg4 nawet kosztem powolnego tempa"
-    ],
-    "5": [
-     "e6 — zablokuj pionka i zostaw go bez celów ani wsparcia",
-     "dxe5 — chwyć pionka, nim białe zdążą go chronić",
-     "b5 — atakuj gońca, ignorując centrum"
-    ]
-   }
   }
- },
- "systems": {
-  "morra-gambit": {
-   "name": "Gambit Morry",
-   "tagline": "Oddaj pionka za otwarte linie — potem atakuj, nim czarne nadgonią"
-  }
- }
 }

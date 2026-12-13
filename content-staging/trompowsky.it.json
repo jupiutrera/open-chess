@@ -4,33 +4,16 @@
       "title": "Costruisci la Trompowsky dalla prima mossa",
       "intro": "Non imparare a memoria una mossa di alfiere: impara la domanda che pone. Gioca a mano la linea principale …Ce4, poi ripeti le varianti strutturali dopo …d5 e …g6.",
       "steps": [
-        "Questo è il patto principale della Trompowsky. Il Nero ha inseguito il tuo alfiere con …Ce4, ma f3 ha ributtato indietro il cavallo ed e3 ha preparato la rottura e4. Hai perso tempo con l’alfiere; il Nero l’ha perso con il cavallo. Ora costruiscila tu.",
+        "Il patto Trompowsky: inseguimento …Ce4, cacciata f3, rottura e4 preparata.",
         "Gioca la linea principale …Ce4: segui le frecce e le ragioni.",
         "Ora a memoria. Stessa domanda, stessa lotta di tempi, niente frecce.",
-        "Il Nero attacca il tuo alfiere con …Ce4. Perché Af4 è la ritirata giusta?",
-        "Il Nero ignora l’attacco con …d5. Perché Axf6 è una vera idea Trompowsky invece di uno scambio insensato?",
         "Il Nero ti ignora con …d5. Segui le frecce e infliggi il danno strutturale.",
         "La variante strutturale …d5 a memoria.",
         "Il Nero prepara un fianchetto con …g6. Segui le frecce: prendi prima che la struttura fugga.",
         "La variante strutturale …g6 a memoria.",
-        "Ora hai costruito le tre forme base: inseguimento e calcio dopo …Ce4, danno strutturale dopo …d5, e danno strutturale prima del fianchetto dopo …g6. Il filo comune non è “prendere tutto” — è far pagare al Nero un prezzo concreto per ogni risposta."
+        "Tre prezzi: tempo dopo …Ce4, danni dopo …d5/…g6."
       ],
-      "why": {
-        "3": "Af4 cede terreno senza rinunciare all’attività. L’alfiere controlla e5, in alcune linee può tornare in g5, e soprattutto f3 subito dopo chiede al Nero se l’avventura del cavallo è valsa due mosse.",
-        "4": "La coppia di alfieri è un prezzo reale, quindi la cattura ha bisogno di una ricompensa reale. Qui la ricompensa è strutturale: pedoni f doppiati, riparo del re meno flessibile, e una struttura centrale fissa che poi colpirai con c4."
-      },
-      "options": {
-        "3": [
-          "Mantiene attivo l’alfiere, sorveglia e5, e permette a f3 di riconquistare il tempo",
-          "Difende direttamente il pedone d4, così il Bianco non deve mai preoccuparsi del centro",
-          "Prepara a catturare il cavallo e4 prima che il Nero possa sostenerlo"
-        ],
-        "4": [
-          "Il cavallo era intrappolato, così il Bianco vince semplicemente un pezzo",
-          "Il Bianco scambia alfiere per cavallo solo perché i pedoni f doppiati e il riparo del re indebolito sono un danno duraturo",
-          "Il Bianco deve scambiare prima che il Nero giochi …h6 e intrappoli l’alfiere"
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "0": "Prima rivendica lo spazio centrale. d4 libera anche c1, così l’alfiere di case scure può porre subito la sua domanda.",
@@ -46,25 +29,25 @@
           "6": "Calcia il cavallo con f3. Non stai solo muovendo un pedone: riconquisti il tempo che il Nero ha cercato di rubare con …Ce4 e prepari e4.",
           "8": "Sostieni d4 e apri l’alfiere di case chiare. Il centro sembra modesto, ma f3 più e3 significa che e4 è ora un vero piano."
         },
+        "3": {
+          "0": "Inizia con d4. La Trompowsky comincia ancora rivendicando il centro.",
+          "2": "Ag5 pone la domanda prima che il Nero sia pronto. …d5 ignora l’attacco, quindi ora lo scambio è reale.",
+          "4": "Prendi in f6. Rinunci alla coppia di alfieri, ma i pedoni f doppiati sono un bersaglio permanente e il riparo del re nero è meno flessibile.",
+          "6": "Resta solido con e3. Il danno non scapperà; prima proteggi d4, poi usa c4 per attaccare il punto fisso d5."
+        },
+        "4": {
+          "0": "Inizia con d4. La Trompowsky comincia ancora rivendicando il centro.",
+          "2": "Ag5 pone la domanda prima che il Nero sia pronto. …d5 ignora l’attacco, quindi ora lo scambio è reale.",
+          "4": "Prendi in f6. Rinunci alla coppia di alfieri, ma i pedoni f doppiati sono un bersaglio permanente e il riparo del re nero è meno flessibile.",
+          "6": "Resta solido con e3. Il danno non scapperà; prima proteggi d4, poi usa c4 per attaccare il punto fisso d5."
+        },
         "5": {
-          "0": "Inizia con d4. La Trompowsky comincia ancora rivendicando il centro.",
-          "2": "Ag5 pone la domanda prima che il Nero sia pronto. …d5 ignora l’attacco, quindi ora lo scambio è reale.",
-          "4": "Prendi in f6. Rinunci alla coppia di alfieri, ma i pedoni f doppiati sono un bersaglio permanente e il riparo del re nero è meno flessibile.",
-          "6": "Resta solido con e3. Il danno non scapperà; prima proteggi d4, poi usa c4 per attaccare il punto fisso d5."
-        },
-        "6": {
-          "0": "Inizia con d4. La Trompowsky comincia ancora rivendicando il centro.",
-          "2": "Ag5 pone la domanda prima che il Nero sia pronto. …d5 ignora l’attacco, quindi ora lo scambio è reale.",
-          "4": "Prendi in f6. Rinunci alla coppia di alfieri, ma i pedoni f doppiati sono un bersaglio permanente e il riparo del re nero è meno flessibile.",
-          "6": "Resta solido con e3. Il danno non scapperà; prima proteggi d4, poi usa c4 per attaccare il punto fisso d5."
-        },
-        "7": {
           "0": "La stessa rivendicazione centrale. Non cambiare la prima mossa solo perché il Nero può fianchettare.",
           "2": "Ag5 resta il punto. Il …g6 del Nero dice che la struttura conta meno del completare il fianchetto.",
           "4": "Prendi subito. Poiché il pedone e deve ricatturare, il Nero ottiene pedoni f doppiati prima ancora che l’alfiere del fianchetto raggiunga g7.",
           "6": "Consolida con e3. Contro la struttura danneggiata vuoi un centro stabile, sviluppo rapido e poi pressione c4."
         },
-        "8": {
+        "6": {
           "0": "La stessa rivendicazione centrale. Non cambiare la prima mossa solo perché il Nero può fianchettare.",
           "2": "Ag5 resta il punto. Il …g6 del Nero dice che la struttura conta meno del completare il fianchetto.",
           "4": "Prendi subito. Poiché il pedone e deve ricatturare, il Nero ottiene pedoni f doppiati prima ancora che l’alfiere del fianchetto raggiunga g7.",
@@ -84,22 +67,22 @@
           "5": "Il Nero rivendica d5 e dà al cavallo una casa di ritirata, ma fissa un bersaglio centrale per la tua rottura e4.",
           "7": "Il cavallo indietreggia in f6. Il Nero ha un centro solido, ma tu hai guadagnato tempo per preparare e4."
         },
+        "3": {
+          "1": "Il Nero si sviluppa e ferma e4, ma accetta che il cavallo possa diventare un bersaglio strutturale.",
+          "3": "Il Nero occupa il centro e ignora la tua minaccia. In cambio spera che la coppia di alfieri e la massa centrale contino più del danno.",
+          "5": "Il Nero ricattura verso il centro con il pedone g. Il pedone controlla e5, ma la struttura della colonna f e il riparo del re sono indeboliti."
+        },
+        "4": {
+          "1": "Il Nero si sviluppa e ferma e4, ma accetta che il cavallo possa diventare un bersaglio strutturale.",
+          "3": "Il Nero occupa il centro e ignora la tua minaccia. In cambio spera che la coppia di alfieri e la massa centrale contino più del danno.",
+          "5": "Il Nero ricattura verso il centro con il pedone g. Il pedone controlla e5, ma la struttura della colonna f e il riparo del re sono indeboliti."
+        },
         "5": {
-          "1": "Il Nero si sviluppa e ferma e4, ma accetta che il cavallo possa diventare un bersaglio strutturale.",
-          "3": "Il Nero occupa il centro e ignora la tua minaccia. In cambio spera che la coppia di alfieri e la massa centrale contino più del danno.",
-          "5": "Il Nero ricattura verso il centro con il pedone g. Il pedone controlla e5, ma la struttura della colonna f e il riparo del re sono indeboliti."
-        },
-        "6": {
-          "1": "Il Nero si sviluppa e ferma e4, ma accetta che il cavallo possa diventare un bersaglio strutturale.",
-          "3": "Il Nero occupa il centro e ignora la tua minaccia. In cambio spera che la coppia di alfieri e la massa centrale contino più del danno.",
-          "5": "Il Nero ricattura verso il centro con il pedone g. Il pedone controlla e5, ma la struttura della colonna f e il riparo del re sono indeboliti."
-        },
-        "7": {
           "1": "Il Nero sviluppa il cavallo e mantiene flessibile la posizione, ma non rivela ancora come sarà costruito il centro.",
           "3": "Il Nero prepara il fianchetto e ignora l’attacco su f6. Le case scure intorno al re guadagnano un guardiano, ma il cavallo è abbandonato.",
           "5": "Il pedone e ricattura perché l’alfiere non può. Il Nero mantiene influenza centrale, ma i pedoni f doppiati sono fissati prima che lo sviluppo inizi."
         },
-        "8": {
+        "6": {
           "1": "Il Nero sviluppa il cavallo e mantiene flessibile la posizione, ma non rivela ancora come sarà costruito il centro.",
           "3": "Il Nero prepara il fianchetto e ignora l’attacco su f6. Le case scure intorno al re guadagnano un guardiano, ma il cavallo è abbandonato.",
           "5": "Il pedone e ricattura perché l’alfiere non può. Il Nero mantiene influenza centrale, ma i pedoni f doppiati sono fissati prima che lo sviluppo inizi."
@@ -110,42 +93,39 @@
       "title": "Piani Trompowsky: centro e struttura",
       "intro": "La domanda d’apertura è solo l’inizio. Impara quando costruire f3–e4, come c4 attacca strutture pedonali danneggiate, perché l’inchiodatura dopo …e6 conta, e perché b2 è il prezzo della sortita dell’alfiere.",
       "steps": [
-        "f3 più e3 non è una forma bella, ma ha uno scopo: e4. Il pedone f sostiene la rottura, mentre il pedone d4 mantiene un secondo appoggio centrale. Non affrettare e4 in una tattica; preparala e fai preoccupare il Nero per essa.",
-        "Dopo Axf6 e …gxf6, la struttura è fissata. c4 è la leva naturale: attacca d5 prima che il Nero possa organizzare …c6, e ogni scambio lascia i pedoni f danneggiati in una posizione più aperta.",
+        "f3 più e3 prepara e4: sostieni la rottura, non forzarlo.",
         "Il Nero ha sviluppato l’alfiere e si è fidato della struttura danneggiata. Colpisci ora il centro fissato.",
-        "Quando il Nero gioca …e6, la casa e7 si svuota. Ora l’alfiere in g5 inchioda il cavallo f6 alla donna in d8. Non è un’inchiodatura assoluta sul re, ma un potente guinzaglio tattico.",
         "Il pedone e del Nero ha lasciato e7, quindi il cavallo è inchiodato alla donna. Prendi il centro.",
-        "Il Nero può evitare i pedoni doppiati ricatturando con la donna. Non è un disastro per te: e4 ha dato spazio centrale, e Cc3 sviluppa mentre la donna nera può diventare un bersaglio dopo e5 o d5.",
-        "L’alfiere Trompowsky lascia c1, così b2 perde il suo naturale difensore. Gli …c5 e …Db6 del Nero non sono attacchi casuali: chiedono se difenderai il pedone o lo venderai per sviluppo e un ampio centro.",
-        "Ricorda il costo di f3: il cavallo di g1 non può più usare la sua casa favorita. Spesso deve venire in e2 o h3. Gioca f3 perché guadagna un tempo e sostiene e4, mai perché è automatico."
+        "e4 con la inchiodatura sicura: centro preso in sicurezza."
       ],
       "why": {
-        "2": "c4! è il punto di tutto lo scambio in f6. Non stai arraffando un pedone; stai interrogando d5 mentre gli alfieri neri sono ancora scoordinati. Il danno strutturale conta solo se lo attacchi.",
-        "4": "e4! sfrutta subito l’inchiodatura. Il cavallo attacca il pedone in teoria, ma catturarlo trascina il Nero nella trappola donna per pezzo che vedrai nel livello tattico."
-      }
+        "1": "c4! è il senso dello scambio in f6: interroga d5 mentre gli alfieri neri non sono coordinati. I danni strutturali contano solo se li attacchi.",
+        "2": "e4! sfrutta subito l’inchiodatura. Il cavallo attacca il pedone in teoria, ma catturarlo trascina il Nero nella trappola donna per pezzo che vedrai nel livello tattico."
+      },
+      "notes": {},
+      "theirNotes": {}
     },
     "trompowsky-2": {
       "title": "Trappole Trompowsky: avidità e re sciolti",
       "intro": "Le tattiche Trompowsky appaiono quando il Nero arraffa materiale troppo presto, apre il centro prima di svilupparsi, o arrocca dietro pedoni danneggiati. Impara i grilletti e le punizioni esatte.",
       "steps": [
-        "…Cxc3 sembra furbo perché raddoppia i tuoi pedoni c. Guarda più a fondo: bxc3 apre la colonna b, rinforza il centro, e il Nero ha speso tre mosse di cavallo per scambiare un pezzo sviluppato.",
+        "…Cxc3 ti raddoppia, ma bxc3 apre la colonna b e centra.",
         "La donna nera ha afferrato c3 con scacco. Bloccala nel modo che attacca la donna, poi continua a cacciare.",
-        "Dopo f3 ed e3, il Nero spesso vuole la liberatoria rottura …e5. Qui è prematura: l’alfiere in f4 controlla già e5, e il re nero è ancora al centro. Una rottura centrale va preparata, non desiderata all’esistenza.",
         "Il Nero ha appena aperto troppo presto il centro con …e5. Raccogli il pedone centrale.",
-        "I pedoni f doppiati non sono solo debolezze di finale. Se il Nero arrocca dietro di essi, il riparo del re è già incrinato. La tua donna può usare h5 prima che i pezzi neri si riorganizzino.",
         "Il Nero ha arroccato nella struttura danneggiata della colonna f. Inizia l’attacco e preparati a ricatturare in c4.",
-        "Il pedone e4 è protetto dalla geometria, non da un altro pedone. Se il cavallo inchiodato lo cattura, il tuo alfiere può viaggiare attraverso f6 e prendere la donna in d8. Il Nero può ricatturare con il re — ma allora re e cavallo e4 sono entrambi bersagli.",
         "Il Nero ha preso il pedone avvelenato e4 con il cavallo inchiodato. Spoglia la donna e attacca il cavallo isolato.",
-        "Anche il pedone b2 può essere avvelenato. La donna nera vince materiale, ma lascia casa mentre il tuo centro è ampio e i tuoi pezzi pronti. Non farti prendere dal panico: usa la cattura come un orologio contro la donna.",
-        "Il Nero ha afferrato b2. Ritirati guadagnando tempo, poi costruisci l’ampio centro che l’incursione della donna ha pagato."
+        "Il Nero ha afferrato b2. Ritirati guadagnando tempo, poi costruisci l’ampio centro che l’incursione della donna ha pagato.",
+        "Centro ampio acquistato: l’incursione pagata in tempi."
       ],
       "why": {
-        "1": "Dd2! blocca e attacca insieme. Se la donna mangia avidamente la torre a1, Dd1! la attacca ancora e il Nero deve scegliere tra uno scambio di donne perdente o altro tempo sprecato. Il pedone c era esca per lo sviluppo.",
-        "3": "Axe5! vince semplicemente il pedone perché nulla in e5 può riprendere. Ecco perché Af4 era la ritirata attiva: l’alfiere non si è nascosto da …Ce4; si è spostato sulla diagonale esatta che punisce le rotture centrali avventate.",
-        "5": "Dh5! attacca subito il fragile lato di re. Se il Nero usa …dxc4 per cercare controgioco, Axc4 ricattura con tempo in f7 e completa l’impianto d’attacco.",
-        "7": "Axd8! sfrutta l’inchiodatura. Dopo …Rxd8 il re nero ha perso il suo riparo, e Cd2 attacca il cavallo avanzato prima che possa fuggire. L’afferrata temporanea di pedone del Nero diventa un disastro di sicurezza del re e sviluppo.",
-        "9": "Ad2! sviluppa colpendo la donna. Dopo che indietreggia, f4 sostiene il centro e prepara e4. Sei sotto di un pedone, ma avanti in tempo, spazio e bersagli — esattamente il patto Trompowsky."
-      }
+        "1": "Re2! esce dalla diagonale e lascia la donna in c3. Ignora l’esca: sviluppa, arrocca e caccia la donna fuori gioco con calma.",
+        "2": "Bxe5! vince il pedone: niente ricattura in e5. Ecco perché Bf4 era attivo: la diagonale esatta che punisce le rotture distratte.",
+        "3": "Dh5! attacca subito il fragile lato di re. Se il Nero usa …dxc4 per cercare controgioco, Axc4 ricattura con tempo in f7 e completa l’impianto d’attacco.",
+        "4": "Bxd8! sfrutta l’inchiodatura. Dopo …Rxd8 il re perde copertura, Cd2 colpisce il cavallo isolato. Una cattura di pedone diventa un disastro per il re.",
+        "5": "Bd2! sviluppa colpendo la donna; dopo la ritirata, f4 sostiene il centro verso e4. Un pedone in meno, avanti in tempo e spazio."
+      },
+      "notes": {},
+      "theirNotes": {}
     }
   },
   "systems": {

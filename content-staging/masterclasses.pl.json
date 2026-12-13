@@ -2,41 +2,38 @@
   "lessons": {
     "masterclass-kasparov-fight": {
       "title": "Szkoła Kasparowa: niepowstrzymany pionek",
-      "intro": "Garry Kasparow grał w szachy jak wojnę totalną: każda figura skoordynowana, każdy pion taranem. Karpov, 1993 — zobacz, jak jeden pionek idzie do promocji, bo białe figury nigdy się nie zorganizowały.",
+      "intro": "Pionek promuje się z szachem — i celowo traci nową hetmanową. Zobacz, dlaczego jej wzięcie i tak przegrywa.",
       "steps": [
-        "Zobacz ostatnie ruchy. Skoczek Karpowa właśnie cofnął się na c1, a wieża na a2 jest już polowana. Kasparow nie reaguje na odwrót — ładuje przełom pionkiem.",
-        "Biały skoczek właśnie cofnął się na c1, a wieża na a2 jest już polowana. Zanim cokolwiek uderzysz, spójrz na czarnego piona z c: jego droga c3-c2-d1 stoi otworem i żadna biała figura nie zdąży na czas.",
-        "Czarne grają — Kasparow, 1993. Znajdź przełom pionkiem.",
-        "Logika: pionek nigdy nie był zagrożony zbiciem — był zagrożony spóźnieniem. c3! zmusza skoczka do stracenia tempa na a2, c2! wyprzedza blokadę hetmana na d4, a cxd1=Q+ promuje z szachem. Kasparow najpierw pyta, co robią figury wroga, a nie co mówi materiał."
+        "Poświęć pędzącego pionka: jego promocja wyciąga króla z miejsca.",
+        "Czarne grają. Prowadź pionek aż do promocji.",
+        "Promocja-przynęta: król musi bić, skoczek ląduje na c5, hetmany się wymieniają."
       ],
       "why": {
-        "2": "c3! Nxa2 c2! Qd4 cxd1=Q+ — pionek po prostu idzie i promuje się z szachem. Skoczek i wieża białych są zbyt zaplątani, by go zatrzymać, a zabranie pionka na a2 tylko traci tempo. Lekcja Kasparowa: gdy figury wroga są nieskoordynowane, pchnięcia pionkiem uderzają jak pięści."
+        "1": "c3! Nxa2 c2! Qd4 cxd1=Q+ — promocja to przynęta: Kxd1, potem Ndc5 i wymiana hetmanów."
       }
     },
     "masterclass-fischer-clarity": {
       "title": "Szkoła Fischera: najjaśniejszy ruch",
       "intro": "Geniusz Bobby’ego Fischera tkwił w jasności: jeden wyraźnie najlepszy ruch, bez dramatu — Partia Stulecia, Nowy Jork 1956, przeciw Donaldowi Byrne’owi, gdy miał trzynaście lat.",
       "steps": [
-        "Zobacz ostatnie ruchy. Byrne właśnie zapędził króla na f1 szachami, zgarniając po drodze materiał. Fischer nie odbiera. Zauważ białego hetmana na c5: jedynego obrońcę strony królewskiej.",
-        "Byrne właśnie zagrał Kf1, zgarniając materiał i grożąc gońcowi na c4. Zanim wybierzesz, zauważ dwie rzeczy: biały hetman na c5 jest jedynym obrońcą strony królewskiej, a czarny skoczek na c3 jest o jeden skok od e2.",
-        "Czarne grają — Fischer, trzynaście lat. Znajdź ruch, który komputery nadal stawiają na pierwszym miejscu.",
-        "Logika: Be6!! było odwróceniem, nie kombinacją obliczaną do końca. Hetman jest odciągnięty z c5 — miejsca, skąd strzegł c4 i strony królewskiej — a każdy kolejny ruch czarnych jest szachem. Fischer zobaczył ruch, który umożliwił wszystkie wymuszone szachy."
+        "Odciągnij jedynego obrońcę, a potem dawaj szacha co ruch.",
+        "Czarne grają. Podaruj gońca, odciągnij hetmana.",
+        "Szachy wiatrakowe: skoczek dalej zbiera, hetman zostaje odciągnięty."
       ],
       "why": {
-        "2": "Be6!! Bxb6 Bxc4+ Kg1 Ne2+ — goniec jest po prostu oddawany. Jego wzięcie odciąga białego hetmana z c5, a szach na c4 i żniwa skoczka wypychają króla na otwartą przestrzeń. Jasność, nie chaos: jedno odwrócenie, potem wymuszone szachy."
+        "1": "Be6!! Bxb6 Bxc4+ Kg1 Ne2+ — najpierw odwrócenie, potem wymuszone szachy; skoczek zbiera na d4."
       }
     },
     "masterclass-carlsen-closing": {
       "title": "Szkoła Carlsena: zamknąć partię",
       "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Ernst, Wijk aan Zee 2004: moment, gdy presja staje się finiszem.",
       "steps": [
-        "Zobacz ostatnie ruchy. Carlsen właśnie dał szacha Qxe6+ i hxg6 — osłona czarnego króla jest już rozdarta. Finisz to kwestia ruchów, nie idei.",
-        "Carlsen już wygrywa — trudniej to udowodnić. Po …h6 czarnemu królowi na h8 brakuje obrońców, a biała wieża i hetman już patrzą na kolumnę h. Zanim uderzysz, zobacz, co naprawdę trzyma pionek na h6.",
-        "Białe grają — Carlsen, 2004. Znajdź cios kończący.",
-        "Logika: Carlsen już wygrywał, więc poświęcenie nie jest hazardem — jest techniką realizacji. Bxh6! zdziera osłonę króla, Rxh6+ zmusza skoczka do zużycia się na h6, a Qxe7 odzyskuje gońca z procentem. Wygrane pozycje kończy się sekwencjami wymuszającymi, nie dryfowaniem."
+        "Już wygrywasz: zamieniaj wymuszonymi szachami, nigdy nie dryfuj.",
+        "Białe grają. Rozedrwij osłonę króla.",
+        "Pionek dociera na f7 obok hetmana — królowi nie została osłona."
       ],
       "why": {
-        "2": "Bxh6! gxh6 Rxh6+! Nxh6 Qxe7 — goniec rozrywa osłonę króla, szach wieżą zmusza skoczka do wzięcia, a Qxe7 odzyskuje gońca z procentem (potem gxf7). Lekcja Carlsena: gdy wygrywasz, nie dryfuj — przekształcaj wymuszonymi ruchami, póki przewaga jest gorąca."
+        "1": "Bxh6! gxh6 Rxh6+! Nxh6 Qxe7 — wymuszone szachy zamieniają przewagę; potem Nf7 gxf7."
       }
     }
   }

@@ -4,29 +4,11 @@
       "title": "Prenez de l'espace d'abord contre l'Alekhine",
       "intro": "L'Alekhine vous vend un appât en forme de pion. Votre réponse : 2.e5, 3.d4 et 4.Nf3 — prenez l'espace, gardez la tension et n'échangez jamais pour offrir aux Noirs les échanges libérateurs qu'ils cherchent.",
       "steps": [
-        "Voici votre pression : grand centre, cavalier chassé et le repli thématique 8.Nf3!. Vous avez gardé chaque pion, refusé les échanges libérateurs, et le tempo supplémentaire des Noirs n'a rien acheté. Construisez-la maintenant vous-même.",
-        "Jouez la ligne principale : 2.e5, 3.d4, 4.Nf3, puis 5.Nxe5. Suivez les flèches et lisez pourquoi chaque coup se joue.",
-        "Maintenant de mémoire. Même pression, sans flèches — terminez sur 8.Nf3 et le verrou c4.",
-        "Les Noirs viennent de jouer …Nd7, attaquant votre cavalier en e5. Pourquoi 8.Nf3! est-il le coup thématique ?",
-        "Après …dxe5, pourquoi reprenez-vous avec 5.Nxe5 plutôt que 5.dxe5 ?",
-        "Votre recette contre chaque branche de l'Alekhine : 2.e5, 3.d4, 4.Nf3, répondez à …dxe5 par Nxe5, roquez, et repliez Nf3 au lieu d'échanger. Le cavalier qui a « perdu » e5 gagne souvent la partie depuis f3."
+        "Voici votre pression : grand centre, cavalier chassé et le repli thématique 8.Nf3!.",
+        "Jouez la ligne principale : 2.e5, 3.d4, 4.Nf3, puis 5.Nxe5.",
+        "Maintenant de mémoire. Même pression, sans flèches — terminez sur.",
+        "Votre recette contre chaque branche de l'Alekhine, 2.e5, 3.d4, 4.Nf3, répondez à …dxe5 par Nxe5."
       ],
-      "why": {
-        "3": "8.Nf3! ne fait que reculer. Vous refusez les échanges qui libéreraient les pièces noires à l'étroit, gardez le coin d'espace e5/d4 et suivez avec c4 et Nc3. Le cavalier en e5 était fort parce qu'il restait — repliez-le et la pression demeure.",
-        "4": "5.Nxe5 garde le cavalier sur la forte case e5 et laisse votre pion d4 presser le centre. 5.dxe5 relâche cette tension et laisse les Noirs se développer librement avec …Nd7 et …c5. Gardez la tension de pions — espace d'abord, jamais d'échanges."
-      },
-      "options": {
-        "3": [
-          "Il échange le fort cavalier en e5 sur d7, ouvrant le centre à vos fous",
-          "Il garde la pression intacte : aucun échange libérateur, et c4/Nc3 suivent avec votre avantage d'espace",
-          "Il gagne le cavalier en d7 coup suivant gratuitement, car les Noirs ne peuvent pas le défendre après …e6"
-        ],
-        "4": [
-          "Nxe5 garde le cavalier actif en e5 et préserve la tension d4 contre le centre des Noirs",
-          "Il gagne le pion en e5 pour de bon, car les Noirs n'ont plus rien d'utile pour reprendre",
-          "Il prépare le long roque et une attaque de mat bien avant que les Noirs puissent roquer en sécurité"
-        ]
-      },
       "notes": {
         "1": {
           "0": "e4 prend le centre et vous invite au piège de l'Alekhine.",
@@ -84,171 +66,30 @@
       "title": "Branches de l'Alekhine : Kengis, Nd7, Bg4 et Emms",
       "intro": "Les Noirs tentent quatre échappées à votre pression : …g6 contre le centre, …Nd7 qui provoque les échanges, …Bg4 qui cloue, et le système Emms avec …c6. Votre réponse est toujours la même — espace, aucun échange, et la bonne rupture centrale.",
       "steps": [
-        "Quatre branches, une méthode. Contre …g6 vous jouez Bc4 et Bb3 ; contre …Nd7 vous repliez simplement Nf3 ; contre …Bg4 vous cassez avec Be2 et répondez à …d5 par le coin c5! suivi de gxf3 ; contre Emms vous frappez avec c4 et Ng5. Apprenez le premier coup de chaque réponse et la branche est à vous.",
-        "Les Noirs partent pour le …g6 de Kengis. Suivez les flèches : Bc4, roque, Re1, puis Bb3 et le verrou c4.",
-        "Les Noirs provoquent avec 5…Nd7?!. La réponse pragmatique de Greet est le simple repli 6.Nf3! — gardez la pression, puis c4, Nc3, Be2 et le petit roque. Le flamboyant 6.Nxf7!? est écarté comme incroyablement compliqué, avec une nulle forcée à votre disposition si vous la voulez : aucun échange, aucun drame, juste l'avantage d'espace.",
-        "Les Noirs clouent avec 4…Bg4. De mémoire : Be2, roque, c4, Be3 — et répondez à …d5 par 10.c5! et gxf3.",
-        "Le système Emms avec 5…c6. De mémoire : c4 immédiatement, puis 7.Ng5! frappant f7.",
-        "Les Noirs viennent de clouer avec …Bg4. Pourquoi h3 automatique est-il la mauvaise première réaction ?",
-        "Les Noirs viennent de rompre avec …c5 dans la branche …Nd7. Trouvez le coin central qui garde la pression.",
-        "Remarquez le schéma dans les quatre branches : vous ne vous précipitez jamais sur l'échange libérateur que les Noirs offrent. Bc4–Bb3, Nf3, c5/gxf3 et Ng5 sont tous des refus — et chaque refus laisse les pièces noires plus passives que les vôtres."
+        "Quatre branches, une méthode.",
+        "Trouvez le coin central qui garde la pression.",
+        "Remarquez le schéma dans les quatre branches."
       ],
       "why": {
-        "5": "Briser la cloche avec Be2 développe une pièce. h3 automatique dépense votre pion h trop tôt : gardez-le en h2 et vous pourrez jouer h3 plus tard — soutenu par les idées Qh3 contre un roi roqué — quand chasser le fou gagnera vraiment quelque chose.",
-        "6": "d5! s'enfonce dans la rupture et fixe le centre : votre pion est en d5, la rupture …c5 noire est dépensée, et vos cavaliers iront ensuite en d4/e4. Vous avez accepté la tension à vos conditions — exactement ce que la branche …Nd7 essaie d'éviter."
-      },
-      "options": {
-        "5": [
-          "Jouer h3 gagne le fou immédiatement, car le fou en g4 n'a pas de case de repli sûre à proximité",
-          "Gardez le pion en h2 pour l'instant : un h3 plus tard, soutenu par les idées Qh3, chassera le fou au moment qui compte",
-          "Jouer h3 empêche …Bxf3 pour toujours, donc la cloche sur votre cavalier ne pourra plus jamais devenir un échange"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "e4 prend le centre et vous invite au piège de l'Alekhine.",
-          "2": "e5 chasse le cavalier et gagne de l'espace.",
-          "4": "d4 construit le grand centre contre lequel le cavalier a été sacrifié.",
-          "6": "Nf3 se développe sur la bonne case et garde vos options en e5.",
-          "8": "Nxe5 reprend avec le cavalier — gardez la tension, n'échangez pas vers la liberté des Noirs.",
-          "10": "Bc4 se développe sur la case active et vise f7 — votre espace gagne une cible.",
-          "12": "O-O : roi en sécurité, centre intact.",
-          "14": "Re1 soutient e5 et prépare le verrou central.",
-          "16": "Bb3 recule depuis la case exposée c4 et garde le fou au centre.",
-          "18": "Nf3 refuse les échanges libérateurs de cavaliers et garde l'avantage d'espace.",
-          "20": "c4 gagne de l'espace côté dame et garde le cavalier en d5 passif."
-        },
-        "3": {
-          "0": "e4 prend le centre et vous invite au piège de l'Alekhine.",
-          "2": "e5 chasse le cavalier et gagne de l'espace.",
-          "4": "d4 construit le grand centre contre lequel le cavalier a été sacrifié.",
-          "6": "Nf3 se développe sur la bonne case et garde vos options en e5.",
-          "8": "Be2 brise la cloche calmement et relie vos pièces.",
-          "10": "O-O met votre roi en sécurité avant la rupture centrale noire.",
-          "12": "c4 gagne de l'espace et attaque le cavalier en d5.",
-          "14": "Nc3 soutient le centre et prépare Be3.",
-          "16": "Be3 prend la longue diagonale et prépare f4.",
-          "18": "c5! ignore le pion en d5 et s'enfonce dans le camp des Noirs — …Bxf3 et gxf3 suivent.",
-          "20": "gxf3 est la reprise qui fixe la structure noire : la colonne g s'ouvre pour vous.",
-          "22": "f4 fixe le pion noir et scelle votre espace côté roi."
-        },
-        "4": {
-          "0": "e4 prend le centre et vous invite au piège de l'Alekhine.",
-          "2": "e5 chasse le cavalier et gagne de l'espace.",
-          "4": "d4 construit le grand centre contre lequel le cavalier a été sacrifié.",
-          "6": "Nf3 se développe sur la bonne case et garde vos options en e5.",
-          "8": "Be2 brise la cloche avant la rupture noire.",
-          "10": "c4 gagne de l'espace immédiatement — n'autorisez pas d'abord les idées …dxe5.",
-          "12": "Ng5 frappe f7 et force les Noirs à décider du futur du fou.",
-          "14": "Qxe2 reprend avec la dame et garde toutes vos pièces actives.",
-          "16": "Nf3 revient avec un tempo et garde l'avantage d'espace.",
-          "18": "dxe5 reprend vers le centre et ouvre des lignes pour vos fous.",
-          "20": "O-O termine votre développement avec un avantage côté dame.",
-          "22": "Nc3 soutient le centre et prépare Be3/f4 ensuite.",
-          "24": "Bf4 place le fou sur la case active vers le roi noir."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "…Nf6 provoque e5 et vous offre votre propre centre comme appât.",
-          "3": "…Nd5 prend la case-piège et frappe d4 et f4.",
-          "5": "…d6 défie e5 et prépare …dxe5.",
-          "7": "…dxe5 ouvre la colonne d et libère des ressources pour les Noirs.",
-          "9": "…g6 prépare le fianchetto contre votre centre.",
-          "11": "…c6 soutient d5 et prépare l'espace avec …b5.",
-          "13": "…Bg7 place le fou sur la longue diagonale.",
-          "15": "…O-O : les Noirs roquent avant que votre centre ne roule.",
-          "17": "…Nd7 attaque e5 et vise f6.",
-          "19": "…N7f6 regroupe vers l'aile roi.",
-          "21": "…Nc7 recule le cavalier de d5 sur une case passive."
-        },
-        "3": {
-          "1": "…Nf6 provoque e5 et vous offre votre propre centre comme appât.",
-          "3": "…Nd5 prend la case-piège et frappe d4 et f4.",
-          "5": "…d6 défie e5 et prépare …dxe5.",
-          "7": "…Bg4 cloue votre cavalier et vise le centre — Be2 y répond.",
-          "9": "…e6 soutient d5 et prépare …Be7.",
-          "11": "…Be7 se développe vers le centre.",
-          "13": "…Nb6 recule le cavalier et vise c4.",
-          "15": "…O-O : les Noirs roquent avant la rupture centrale.",
-          "17": "…d5?! est la rupture populaire — et une erreur importante ici.",
-          "19": "…Bxf3 échange le fou avant votre reprise au pion.",
-          "21": "…Nc8 recule le cavalier de b6 vers la passivité."
-        },
-        "4": {
-          "1": "…Nf6 provoque e5 et vous offre votre propre centre comme appât.",
-          "3": "…Nd5 prend la case-piège et frappe d4 et f4.",
-          "5": "…d6 défie e5 et prépare …dxe5.",
-          "7": "…Bg4 cloue le cavalier — Be2 est la réponse calme.",
-          "9": "…c6 soutient …Nb6 et la rupture en d5.",
-          "11": "…Nb6 recule et vise votre pion en c4.",
-          "13": "…Bxe2 accepte l'échange que votre Ng5 a forcé.",
-          "15": "…h6 chasse le cavalier de g5.",
-          "17": "…dxe5 libère le centre noir un instant.",
-          "19": "…e6 soutient d5 et libère le fou.",
-          "21": "…Qd7 regroupe la dame pour couvrir le centre.",
-          "23": "…Qc7 soutient …e6 et prépare le jeu côté dame."
-        }
+        "1": "d5! s'enfonce dans la rupture et fixe le centre : votre pion est en d5, la rupture …c5 noire est dépensée, et vos cavaliers iront ensuite en d4/e4."
       }
     },
     "beat-alekhine-traps": {
       "title": "Pièges de l'Alekhine : le coin d5 et le coup Nf7",
       "intro": "Les appâts préférés du joueur d'Alekhine sont le précoce …dxe5, la carapace …c6/…g6 et les prises de pions en c4. Chaque appât a une réfutation écrite — apprenez le coup qui punit et le piège devient le vôtre.",
       "steps": [
-        "Le …dxe5?!, …c6 et …g6?! des Noirs ressemblent à une carapace solide — jusqu'à ce que 11.d5!! transforme votre pion en boule de démolition et que la prise gourmande …cxd5? soit écrasée par Nb5!. Le roi entré en …g6 reçoit le coin de face.",
-        "Les Noirs viennent de prendre le pion du coin avec …cxd5?. Trouvez le coup qui écrase la prise.",
-        "Tout le piège en une traversée : 5.a4! fixe le cavalier, 6.Nc3!? se développe avec tempo, et après …dxe5?! 7.Nxe5 votre cavalier reste central. Puis 8.Bf4! et 9.Bd3 construisent le barrage, 10.Nf3! refuse les échanges, et 11.d5!! est le coin que Greet appelle une boule de démolition.",
-        "Les Noirs viennent de prendre le cavalier en f7 avec …Kxf7. Continuez la chasse.",
-        "Après 10.c5! les Noirs viennent d'échanger …Bxf3. Pourquoi gxf3 est-il la bonne reprise ?",
+        "Le …dxe5?!, …c6 et …g6?!",
+        "Trouvez le coup qui écrase la prise.",
+        "Continuez la chasse.",
         "Punissez …d5?! à la manière de gxf3 : le pion, pas le fou.",
-        "Rejouez la ligne …Bg4 jusqu'au piège gxf3, en terminant par …Nc8 et f4. De mémoire.",
-        "Les Noirs viennent d'entrer au centre avec …Nc4?!. Réfutez-le et regagnez le pion.",
-        "Trois appâts, trois réponses écrites : d5!! contre la carapace …c6/…g6, Nxf7 contre le précoce …dxe5, gxf3 contre …d5?! et Qa4 contre chaque prise …Nxc4. L'Alekhine vous veut gourmand — soyez exact à la place."
+        "Réfutez-le et regagnez le pion.",
+        "Trois appâts, trois réponses écrites : d5!!"
       ],
       "why": {
-        "1": "Nb5! — le cavalier attaque a7 et menace Nc7+ en fourchette roi et tour, tandis que le pion noir en d5 et la colonne c ouverte laissent le roi bloqué au centre. La reprise gourmande …cxd5? s'effondre sur-le-champ.",
-        "3": "8.Nxf7! était le coup — cette version à rupture précoce (les deux fous de cases claires ont disparu) mène à une position gagnante de force. Après …Kxf7, Qh5+! chasse le roi plus loin dans le centre ouvert, sans abri en vue.",
-        "4": "gxf3! est le point de tout le piège : la reprise au pion ouvre la colonne g, vos fous restent en vie, et le cavalier de b6 doit reculer en c8 vers la passivité. Bxf3 semble naturel et laisse les Noirs respirer — ne reprenez jamais avec le fou ici.",
-        "5": "gxf3! ouvre la colonne g et fixe la structure noire : …Nc8 est passif, et f4 scelle l'aile roi. La rupture populaire …d5?! est devenue une erreur importante parce que les Noirs ont échangé la mauvaise pièce en premier.",
-        "7": "Bxc4! dxc4 Qa4 gagne simplement un pion : votre fou en e2 reprend, le pion en d5 reprend, et Qa4 attaque le pion en c4 le long de la quatrième rangée sans défenseur prêt. Les incursions de cavalier en c4 sont des appâts — prenez, prenez, et encaissez."
-      },
-      "options": {
-        "4": [
-          "Bxf3 — la reprise naturelle au fou, gardant votre structure de pions parfaitement intacte et rangée",
-          "gxf3 — la reprise au pion qui ouvre votre colonne g et garde vos deux fous en vie",
-          "h3 — esquivez la reprise complètement, gardez la tension et gagnez d5 au coup suivant"
-        ]
-      },
-      "notes": {
-        "6": {
-          "0": "e4 prend le centre et vous invite au piège de l'Alekhine.",
-          "2": "e5 chasse le cavalier et gagne de l'espace.",
-          "4": "d4 construit le grand centre contre lequel le cavalier a été sacrifié.",
-          "6": "Nf3 se développe sur la bonne case et garde vos options en e5.",
-          "8": "Be2 brise la cloche calmement et relie vos pièces.",
-          "10": "O-O met votre roi en sécurité avant la rupture centrale noire.",
-          "12": "c4 gagne de l'espace et attaque le cavalier en d5.",
-          "14": "Nc3 soutient le centre et prépare Be3.",
-          "16": "Be3 prend la longue diagonale et prépare f4.",
-          "18": "c5! ignore le pion en d5 et s'enfonce dans le camp des Noirs — …Bxf3 et gxf3 suivent.",
-          "20": "gxf3 est la reprise qui fixe la structure noire : la colonne g s'ouvre pour vous.",
-          "22": "f4 fixe le pion noir et scelle votre espace côté roi."
-        }
-      },
-      "theirNotes": {
-        "6": {
-          "1": "…Nf6 provoque e5 et vous offre votre propre centre comme appât.",
-          "3": "…Nd5 prend la case-piège et frappe d4 et f4.",
-          "5": "…d6 défie e5 et prépare …dxe5.",
-          "7": "…Bg4 cloue votre cavalier et vise le centre — Be2 y répond.",
-          "9": "…e6 soutient d5 et prépare …Be7.",
-          "11": "…Be7 se développe vers le centre.",
-          "13": "…Nb6 recule le cavalier et vise c4.",
-          "15": "…O-O : les Noirs roquent avant la rupture centrale.",
-          "17": "…d5?! est la rupture populaire — et une erreur importante ici.",
-          "19": "…Bxf3 échange le fou avant votre reprise au pion.",
-          "21": "…Nc8 recule le cavalier de b6 vers la passivité."
-        }
+        "1": "Nb5! — le cavalier attaque a7 et menace Nc7+ en fourchette roi et tour, tandis que le pion noir en d5 et la colonne c ouverte laissent le roi bloqué.",
+        "2": "8.Nxf7! était le coup — cette version à rupture précoce (les deux fous de cases claires ont disparu) mène à une position gagnante de force. Après …Kxf7, Qh5+!",
+        "3": "gxf3! ouvre la colonne g et fixe la structure noire : …Nc8 est passif, et f4 scelle l'aile roi. La rupture populaire …d5?!",
+        "4": "Bxc4! dxc4 Qa4 gagne simplement un pion : votre fou en e2 reprend, le pion en d5 reprend, et Qa4 attaque le pion en c4 le long de la quatrième."
       }
     }
   },

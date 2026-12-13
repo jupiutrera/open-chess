@@ -4,26 +4,15 @@
       "title": "Affronte la Pirc dès le premier coup",
       "intro": "La Pirc te laisse construire un grand centre puis l'attaque. Ta réponse est la Pirc fianchetto : g3, Bg2, Nge2, h3 et Be3 — un clamp flexible qui garde le centre fort et la grande diagonale à toi.",
       "steps": [
-        "Voici le clamp fianchetto : le fou en g2 ratisse la grande diagonale, h3 a stoppé …Bg4, et Be3 prépare d5. La perceuse …e5 des Noirs a été reçue et le centre est toujours à toi.",
-        "Joue la ligne principale fianchetto. Suis les flèches et lis pourquoi chaque coup est joué.",
+        "Voici le clamp fianchetto, le fou en g2 ratisse la grande diagonale.",
+        "Joue la ligne principale fianchetto.",
         "Maintenant de mémoire. Même clamp, sans flèches.",
-        "Pourquoi les Blancs développent-ils le cavalier en e2 plutôt qu'en f3 ?",
-        "Les Noirs jouent …c6 et …b5. Suis les flèches : roque, puis prépare la réponse centrale.",
+        "Les Noirs jouent …c6 et …b5.",
         "La ligne …c6/…b5 de mémoire.",
         "Les Noirs clouent avec …Bg4. De mémoire : h3, Qxe2.",
-        "Les Noirs gardent le pion c libre avec …Nbd7. De mémoire : h3 et le clamp central.",
-        "Quatre dispositifs noirs, une seule méthode blanche : g3, Bg2, Nge2, h3 et Be3. La Pirc fianchetto n'est pas une attaque de mat — c'est un clamp qui fait coûter aux perceuses …e5 et …b5 plus qu'elles ne rapportent."
+        "Les Noirs gardent le pion c libre avec …Nbd7.",
+        "Quatre dispositifs noirs, une seule méthode blanche : g3, Bg2, Nge2, h3 et Be3."
       ],
-      "why": {
-        "3": "En f3, le cavalier est une cible pour les trucs …Bg4 et …e4. En e2, il soutient d4 et c3, garde f3 disponible pour le pion, et peut se réorienter vers f4 ou d5 plus tard. Contre la Pirc, la flexibilité bat la convention."
-      },
-      "options": {
-        "3": [
-          "Il garde f3 libre pour le pion et évite les clouages …Bg4",
-          "Il se dirige vers c3 puis b5, pour gagner le pion d6 en deux coups",
-          "Il prépare le grand roque en dégageant plus vite la première rangée"
-        ]
-      },
       "notes": {
         "1": {
           "0": "e4 prend le centre et lance la Pirc fianchetto.",
@@ -49,6 +38,15 @@
           "16": "Be3 prend la grande diagonale et prépare le clamp d4–d5.",
           "18": "Nxd4 reprend avec le cavalier et garde le centre mobile."
         },
+        "3": {
+          "0": "e4 prend le centre et lance la Pirc fianchetto.",
+          "2": "d4 construit le grand centre que les Noirs veulent attaquer.",
+          "4": "Nc3 soutient e4 et contrôle d5.",
+          "6": "g3 prépare Bg2 — le fou qui possédera la grande diagonale.",
+          "8": "Bg2 prend la grande diagonale et vise e4 et d5.",
+          "10": "Nge2 développe sans bloquer le pion c ni le fou.",
+          "12": "O-O : roi en sécurité avant que le centre ne s'ouvre."
+        },
         "4": {
           "0": "e4 prend le centre et lance la Pirc fianchetto.",
           "2": "d4 construit le grand centre que les Noirs veulent attaquer.",
@@ -65,19 +63,10 @@
           "6": "g3 prépare Bg2 — le fou qui possédera la grande diagonale.",
           "8": "Bg2 prend la grande diagonale et vise e4 et d5.",
           "10": "Nge2 développe sans bloquer le pion c ni le fou.",
-          "12": "O-O : roi en sécurité avant que le centre ne s'ouvre."
-        },
-        "6": {
-          "0": "e4 prend le centre et lance la Pirc fianchetto.",
-          "2": "d4 construit le grand centre que les Noirs veulent attaquer.",
-          "4": "Nc3 soutient e4 et contrôle d5.",
-          "6": "g3 prépare Bg2 — le fou qui possédera la grande diagonale.",
-          "8": "Bg2 prend la grande diagonale et vise e4 et d5.",
-          "10": "Nge2 développe sans bloquer le pion c ni le fou.",
           "12": "h3 demande au fou de se déclarer avant qu'il ne puisse clouer le cavalier.",
           "14": "Qxe2 reprend avec la dame et garde le centre intact."
         },
-        "7": {
+        "6": {
           "0": "e4 prend le centre et lance la Pirc fianchetto.",
           "2": "d4 construit le grand centre que les Noirs veulent attaquer.",
           "4": "Nc3 soutient e4 et contrôle d5.",
@@ -111,6 +100,15 @@
           "15": "…Re8 soutient …e5 et prépare …Bf8.",
           "17": "…exd4 ouvre la colonne e et conteste le centre."
         },
+        "3": {
+          "1": "…d6 garde le premier coup flexible.",
+          "3": "…Nf6 contrôle e4 et développe.",
+          "5": "…g6 prépare le fianchetto.",
+          "7": "…Bg7 met le fou sur la grande diagonale.",
+          "9": "…O-O : les Noirs roquent avant la frappe centrale.",
+          "11": "…c6 prépare …b5 et …Qc7.",
+          "13": "…b5 prend de l'espace à l'aile dame et prépare …b4."
+        },
         "4": {
           "1": "…d6 garde le premier coup flexible.",
           "3": "…Nf6 contrôle e4 et développe.",
@@ -126,19 +124,10 @@
           "5": "…g6 prépare le fianchetto.",
           "7": "…Bg7 met le fou sur la grande diagonale.",
           "9": "…O-O : les Noirs roquent avant la frappe centrale.",
-          "11": "…c6 prépare …b5 et …Qc7.",
-          "13": "…b5 prend de l'espace à l'aile dame et prépare …b4."
-        },
-        "6": {
-          "1": "…d6 garde le premier coup flexible.",
-          "3": "…Nf6 contrôle e4 et développe.",
-          "5": "…g6 prépare le fianchetto.",
-          "7": "…Bg7 met le fou sur la grande diagonale.",
-          "9": "…O-O : les Noirs roquent avant la frappe centrale.",
           "11": "…Bg4 cloue le cavalier f3 et vise d4.",
           "13": "…Bxe2 échange le fou contre le cavalier."
         },
-        "7": {
+        "6": {
           "1": "…d6 garde le premier coup flexible.",
           "3": "…Nf6 contrôle e4 et développe.",
           "5": "…g6 prépare le fianchetto.",
@@ -153,130 +142,28 @@
       "title": "Pirc : le clamp central et la grande diagonale",
       "intro": "Le joueur de Pirc veut te faire sur-étendre le centre pour pouvoir l'attaquer. Tes plans sont l'opposé : garde le centre solide, clamp avec d5, et utilise la grande diagonale et l'aile dame.",
       "steps": [
-        "La perceuse …e5 des Noirs a été reçue, et le centre est toujours à toi. L'étape suivante est d5 : elle ôte c5 et e5 aux cavaliers et transforme ton espace en étreinte permanente.",
-        "Pourquoi d5 est-il le bon plan ici ?",
-        "Les Noirs viennent de jouer …Re8. Trouve le coup qui clamp le centre pour de bon.",
-        "Les Noirs ont joué …c6 et …b5. Quel est le danger ?",
-        "Reconstruis la ligne principale fianchetto depuis le premier coup, en finissant sur la configuration Be3–Nxd4.",
-        "Les Noirs viennent de jouer …b5. Trouve le coup qui ouvre le centre avant que …b4 n'arrive."
+        "La perceuse …e5 des Noirs a été reçue, et le centre est toujours à toi.",
+        "Trouve le coup qui clamp le centre pour de bon.",
+        "Trouve le coup qui ouvre le centre avant que …b4.",
+        "e5 ! frappe le cavalier f6 et ouvre le centre alors que le roi noir."
       ],
       "why": {
-        "1": "d5 est le clamp. Les cavaliers en c6 et f6 veulent c5 et e5 ; d5 prend les deux. Le centre se ferme, la perceuse …e5 des Noirs a disparu, et ton fou en g2 a les mains libres sur la grande diagonale.",
-        "2": "d5 ! ôte c5 et e5 aux deux cavaliers et fixe le centre. La perceuse …e5 des Noirs a disparu, et le fou en g2 regarde maintenant droit vers l'aile dame noire. C'est la position que le joueur de Pirc aime le moins.",
-        "3": "Le plan …b5–…b4 est le contre-jeu d'aile dame du joueur de Pirc : il frappe le cavalier qui défend e4. La réponse n'est pas d'attendre — e5 ! ouvre le centre avant que …b4 n'arrive et transforme l'attaque d'aile en cible.",
-        "5": "e5 ! frappe le cavalier f6 et ouvre le centre alors que le roi noir est engagé à l'aile roi. Si …b4, exf6 gagne une pièce ; si le cavalier recule, d5 tombe et ton centre avance."
-      },
-      "options": {
-        "1": [
-          "Il ferme le centre et ôte c5 et e5 aux cavaliers noirs",
-          "Il gagne le pion e5, puisque les Noirs ne peuvent plus le défendre par ...d6",
-          "Il prépare le grand roque en gagnant de l’espace devant le roi"
-        ],
-        "3": [
-          "…b4 chassera le cavalier c3 et frappera e4",
-          "Les Noirs menacent mat sur la grande diagonale",
-          "Les Blancs vont perdre le fou g2 sur ...Fh3"
-        ]
-      },
-      "notes": {
-        "4": {
-          "0": "e4 prend le centre et lance la Pirc fianchetto.",
-          "2": "d4 construit le grand centre que les Noirs veulent attaquer.",
-          "4": "Nc3 soutient e4 et contrôle d5.",
-          "6": "g3 prépare Bg2 — le fou qui possédera la grande diagonale.",
-          "8": "Bg2 prend la grande diagonale et vise e4 et d5.",
-          "10": "Nge2 développe sans bloquer le pion c ni le fou.",
-          "12": "O-O : roi en sécurité avant que le centre ne s'ouvre.",
-          "14": "h3 stoppe …Bg4 et prépare Be3.",
-          "16": "Be3 prend la grande diagonale et prépare le clamp d4–d5.",
-          "18": "Nxd4 reprend avec le cavalier et garde le centre mobile."
-        }
-      },
-      "theirNotes": {
-        "4": {
-          "1": "…d6 garde le premier coup flexible.",
-          "3": "…Nf6 contrôle e4 et développe.",
-          "5": "…g6 prépare le fianchetto.",
-          "7": "…Bg7 met le fou sur la grande diagonale.",
-          "9": "…O-O : les Noirs roquent avant la frappe centrale.",
-          "11": "…e5 est le contre-punch de la Pirc.",
-          "13": "…Nc6 ajoute de la pression sur d4.",
-          "15": "…Re8 soutient …e5 et prépare …Bf8.",
-          "17": "…exd4 ouvre la colonne e et conteste le centre."
-        }
+        "1": "d5 ! ôte c5 et e5 aux deux cavaliers et fixe le centre.",
+        "2": "e5 ! frappe le cavalier f6 et ouvre le centre alors que le roi noir est engagé à l'aile roi."
       }
     },
     "beat-pirc-2": {
       "title": "Pièges de la Pirc : la poussée b5 et le clouage Bg4",
       "intro": "Les deux appâts favoris du joueur de Pirc sont …b5–…b4 et …Bg4. Les deux semblent actifs, et les deux laissent le centre sans défense. Apprends la réponse e5 et la réplique h3.",
       "steps": [
-        "Le …b5 des Noirs est une attaque d'aile au coût caché : elle retire un défenseur du centre. e5 frappe f6, ouvre la position, et transforme la poussée d'aile en faiblesse.",
-        "Rejoue la ligne …c6/…b5, en guettant le moment où …b4 devient une menace.",
-        "Quel est le signe avant-coureur que le …b5 des Noirs est prématuré ?",
+        "Le …b5 des Noirs est une attaque d'aile au coût caché.",
         "Punis …b5 avec la perceuse centrale.",
-        "Les Noirs clouent avec …Bg4. Pourquoi e5 est-il la bonne réponse ?",
-        "Les Noirs viennent de jouer …Bg4. Trouve la perceuse centrale qui punit le clouage.",
-        "Rejoue la ligne …Bg4, en finissant avec h3 et Qxe2. De mémoire.",
-        "Deux pièges de Pirc, deux réponses : contre …b5–…b4, joue e5 et ouvre le centre ; contre …Bg4, joue h3 puis e5. La Pirc est une ouverture de contre-punch — frappe le premier et elle n'a rien à contrer."
+        "Trouve la perceuse centrale qui punit le clouage.",
+        "Deux pièges de Pirc, deux réponses, contre …b5–…b4, joue e5 et ouvre le centre."
       ],
       "why": {
-        "2": "Une attaque d'aile n'est sûre que si le centre est fermé. Ici e4–e5 ouvre la position, et le cavalier f6 est surchargé : il défend e4 et d5. Le signe avant-coureur est un centre ouvert plus une poussée d'aile.",
-        "3": "e5 ! gagne une pièce ou le centre. Si …b4, exf6 gagne le cavalier ; si …dxe5, dxe5 frappe la dame ; si le cavalier recule, d5 tombe et les Blancs gagnent.",
-        "4": "…Bg4 est un clouage, pas une menace pour le centre. e5 frappe f6 et ouvre la position alors que le fou noir est loin de l'aile dame. Si les Noirs prennent en e2, Qxe2 garde ton centre intact et ta dame active.",
-        "5": "e5 ! frappe le cavalier f6 et ouvre le centre. Le fou noir est en g4, loin de l'aile dame, et le clouage sur f3 n'arrête pas le pion. Les pièces du joueur de Pirc sont soudain décoordonnées."
-      },
-      "options": {
-        "2": [
-          "Le centre est encore ouvert et le cavalier f6 est le seul défenseur d'e4",
-          "Les Noirs n’ont pas encore roqué, donc le roi sera pris au centre",
-          "Les Blancs ont plus de pions à l’aile dame, donc b5 tombera tout simplement"
-        ],
-        "4": [
-          "Le fou a quitté l'aile dame, donc le centre s'ouvre en faveur des Blancs",
-          "Il gagne le fou g4, coupé de ses bases dès que le cavalier f6 disparaît",
-          "Il force les Noirs à roquer tout de suite, avant que la colonne d ne s’ouvre contre le roi"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "e4 prend le centre et lance la Pirc fianchetto.",
-          "2": "d4 construit le grand centre que les Noirs veulent attaquer.",
-          "4": "Nc3 soutient e4 et contrôle d5.",
-          "6": "g3 prépare Bg2 — le fou qui possédera la grande diagonale.",
-          "8": "Bg2 prend la grande diagonale et vise e4 et d5.",
-          "10": "Nge2 développe sans bloquer le pion c ni le fou.",
-          "12": "O-O : roi en sécurité avant que le centre ne s'ouvre."
-        },
-        "6": {
-          "0": "e4 prend le centre et lance la Pirc fianchetto.",
-          "2": "d4 construit le grand centre que les Noirs veulent attaquer.",
-          "4": "Nc3 soutient e4 et contrôle d5.",
-          "6": "g3 prépare Bg2 — le fou qui possédera la grande diagonale.",
-          "8": "Bg2 prend la grande diagonale et vise e4 et d5.",
-          "10": "Nge2 développe sans bloquer le pion c ni le fou.",
-          "12": "h3 demande au fou de se déclarer avant qu'il ne puisse clouer le cavalier.",
-          "14": "Qxe2 reprend avec la dame et garde le centre intact."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "…d6 garde le premier coup flexible.",
-          "3": "…Nf6 contrôle e4 et développe.",
-          "5": "…g6 prépare le fianchetto.",
-          "7": "…Bg7 met le fou sur la grande diagonale.",
-          "9": "…O-O : les Noirs roquent avant la frappe centrale.",
-          "11": "…c6 prépare …b5 et …Qc7.",
-          "13": "…b5 prend de l'espace à l'aile dame et prépare …b4."
-        },
-        "6": {
-          "1": "…d6 garde le premier coup flexible.",
-          "3": "…Nf6 contrôle e4 et développe.",
-          "5": "…g6 prépare le fianchetto.",
-          "7": "…Bg7 met le fou sur la grande diagonale.",
-          "9": "…O-O : les Noirs roquent avant la frappe centrale.",
-          "11": "…Bg4 cloue le cavalier f3 et vise d4.",
-          "13": "…Bxe2 échange le fou contre le cavalier."
-        }
+        "1": "e5 ! gagne une pièce ou le centre. Si …b4, exf6 gagne le cavalier ; si …dxe5, dxe5 frappe la dame ; si le cavalier recule, d5 tombe et les Blancs gagnent.",
+        "2": "e5 ! frappe le cavalier f6 et ouvre le centre. Le fou noir est en g4, loin de l'aile dame, et le clouage sur f3 n'arrête pas le pion."
       }
     }
   },

@@ -4,212 +4,72 @@
       "title": "Le final de l’attaque minoritaire",
       "intro": "Deux pions peuvent blesser trois. Dans la structure de Carlsbad, l’attaque minoritaire n’est pas un truc de milieu de partie : elle crée des faiblesses qui décident encore du final bien plus tard.",
       "steps": [
-        "Voici le squelette de Carlsbad. Les Blancs ont deux pions à l’aile dame contre trois pour les Noirs, mais le petit groupe peut quand même attaquer : a4 et b4 préparent le levier b5 contre c6.",
-        "Les pions blancs sont en a4 et b4. Pourquoi le pion a devait-il participer à l’attaque minoritaire ?",
-        "Aux Blancs de jouer. Déclenche l’attaque minoritaire et continue si les Noirs prennent le pion.",
-        "Le levier est terminé, mais pas la leçon. Les Noirs n’ont plus de pion c6 ; il reste le pion b7 arriéré et le pion a7 fixé. Gagne d’abord la position : occupe les colonnes et les cases d’entrée avant de capturer.",
-        "Aux Blancs de jouer. Utilise la colonne ouverte avant que les Noirs ne réorganisent leur défense.",
-        "Qu’est-ce que l’attaque minoritaire a vraiment gagné à ce stade ?",
-        "Aux blancs de jouer. Lancez le levier de minorité avant que les noirs aient le temps de se réorganiser.",
-        "Aux blancs de jouer. Le levier a fait son travail ; fixez la tour sur le pion figé.",
-        "Convertissez vous-même : gardez les cibles de l'aile dame fixées, activez les tours et gagnez avec le pion de plus."
+        "Deux pions attaquent trois. Échangez, fixez les arriérés, dominez la colonne.",
+        "Levier b5 maintenant.",
+        "Pions arriérés fixés. Les tours dominent leurs colonnes."
       ],
       "why": {
-        "1": "Après b5 cxb5, axb5 est la clé. Les Blancs échangent un petit pion, laissent aux Noirs des pions arriérés et ouvrent des colonnes pour les tours.",
-        "2": "b5 force une décision. Après cxb5 axb5, le pion c6 a disparu, mais b7 est arriéré et a7 fixé : des cibles permanentes pour le final.",
-        "4": "Ta5 se fixe sur a7, prépare le doublage sur la colonne a et maintient les Noirs passifs. La faiblesse ne fuira pas ; l’activité la rend impossible à défendre.",
-        "5": "C’est une attaque positionnelle. Elle ne doit pas gagner du matériel tout de suite ; elle crée des pions à surveiller et des tours plus actives que leurs défenseurs.",
-        "6": "b5 échange le petit pion attaquant dans la chaîne noire. Après cxb5 axb5, les pions de l'aile dame sont des cibles fixées au lieu d'une majorité saine.",
-        "7": "Ra5 utilise la colonne ouverte avant que les noirs ne se coordonnent. La pression en finale signifie lier les défenseurs à une faiblesse avant de la prendre."
-      },
-      "options": {
-        "1": [
-          "Il peut reprendre en b5 et garder le levier vivant",
-          "Il attaque immédiatement le pion a7",
-          "Il empêche le roi noir de traverser l’échiquier"
-        ],
-        "5": [
-          "Des cibles permanentes et une activité de tours supérieure",
-          "Un pion de plus, car b7 tombe maintenant par force",
-          "Une attaque de mat, car les tours noires sont coupées"
-        ]
+        "1": "b5 cxb5 axb5 laisse b7 arriéré et a7 fixé : cibles permanentes sur colonnes ouvertes."
       }
     },
     "endgame-knight-vs-bad-bishop": {
       "title": "Cavalier contre le mauvais fou",
       "intro": "Un mauvais fou n’est pas mauvais à cause d’une étiquette. Il l’est quand ses propres pions fixés bloquent toutes ses diagonales et que le cavalier possède les cases qu’ils ne couvrent pas.",
       "steps": [
-        "Le fou de cases claires noir est emprisonné. c6, d5 et e6 occupent des cases claires, donc le fou peut se déplacer sans jamais vraiment entrer en jeu. Le cavalier n’a besoin que des cases noires.",
-        "Pourquoi le cavalier est-il la pièce mineure supérieure dans ce final précis ?",
-        "Ne précipite pas le cavalier. Améliore d’abord ton roi, puis pose une question à la chaîne de pions fixée.",
-        "Comment les Blancs doivent-ils poursuivre l’étreinte ?",
-        "Quand le roi et les pions contrôlent les cases claires, le cavalier saute dans les trous noirs. Le fou ne peut contester aucun d’eux.",
-        "Aux Blancs de jouer. Envoie le cavalier dans les trous de cases noires.",
-        "Aux blancs de jouer. Utilisez la fourchette du cavalier pour gagner le fou qui ne peut s'échapper.",
-        "Aux blancs de jouer. Centralisez le cavalier avec échec et forcez le fou dans une fourchette fatale.",
-        "Jouez l'étouffement vous-même : améliorez le roi, utilisez les trous noirs et transformez le pion de plus en victoire."
+        "Les pions fixés emprisonnent le fou. Le cavalier règne sur les cases noires inaccessibles au fou.",
+        "Améliorez le roi, puis c4.",
+        "Chaîne attaquée. Le cavalier passe par les trous noirs."
       ],
       "why": {
-        "1": "La comparaison est concrète, pas une religion. Ici, chaque pion noir fixé sur une case claire est une porte fermée au fou et une invitation foncée pour le cavalier.",
-        "2": "Rf2 centralise le roi pendant que rien ne peut s’échapper. Puis c4 attaque la structure elle-même ; quand les pions fixés bougent, les cases noires s’ouvrent davantage.",
-        "3": "La structure de l’aile dame est le mur de la prison du fou, donc attaque-la. Les avances côté roi ne changent pas l’essentiel et donnent aux Noirs le temps de réorganiser la défense.",
-        "5": "Cd6 envahit la position et attaque f7. Le fou noir vit dans l’autre complexe de couleur : il ne peut que regarder le cavalier atterrir.",
-        "6": "Nc1+ attaque le roi et le fou à la fois. Après le déplacement du roi, le cavalier capture la pièce que les cases noires n'ont pas pu sauver.",
-        "7": "Nd4+ pousse le roi sur la même géométrie que le fou. Les pièces disparaissent, mais le roi des Blancs entre en finale de pions en premier."
-      },
-      "options": {
-        "1": [
-          "Le tablier fermé lui donne des routes sombres que le fou ne peut pas contester",
-          "Les cavaliers sont toujours plus forts que les fous une fois les dames échangées",
-          "Le pion de plus des Blancs à l’aile dame gagne la finale à lui seul"
-        ],
-        "3": [
-          "c4 — défier la chaîne de pions fixée",
-          "h4 — gagner un peu d’espace côté roi",
-          "g4 — lancer une avalanche directe"
-        ]
+        "1": "Rf2 centralise sans rien laisser fuir. c4 frappe la chaîne ; les cases noires s'ouvrent."
       }
     },
     "endgame-good-bishop": {
       "title": "Fais travailler le bon fou",
       "intro": "Un fou est bon quand il a de l’espace, des cibles et une influence sur les deux ailes. La couleur de tes pions compte, mais l’activité est le vrai verdict.",
       "steps": [
-        "Les Blancs ont même un pion de moins, pourtant les Noirs sont ligotés. La plupart de leurs pions occupent la couleur de leur fou, tandis que le fou blanc presse h5 sur la longue diagonale.",
-        "Qu’est-ce qui fait du fou blanc le bon fou ici ?",
-        "Aux Blancs de jouer. Améliore le fou sans desserrer aucune vis défensive.",
-        "Contre un cavalier, le superpouvoir du fou est la distance. Un seul fou attaque b7 et h5 sur des ailes opposées, pendant que tous les pions blancs occupent des cases noires et laissent la diagonale claire ouverte.",
-        "Aux Blancs de jouer. Le fou domine déjà les deux ailes. Utilise cette distraction pour entrer avec ton roi.",
-        "Quand faut-il envisager d’échanger ton bon fou ?",
-        "Aux blancs de jouer. Échangez le bon fou uniquement parce que la finale de pions est concrète.",
-        "Aux blancs de jouer. Améliorez d'abord le roi, puis laissez le fou à longue portée capturer le cavalier.",
-        "Convertissez vous-même la finale de bon fou : utilisez les cibles éloignées, entrez avec le roi et gagnez."
+        "Bon fou : diagonales ouvertes, cibles lointaines, deux ailes couvertes.",
+        "Améliorez le fou, gardez la pression.",
+        "Le fou surveille h5 et c4. Les Noirs progressent lentement."
       ],
       "why": {
-        "1": "« Bon » est une description de travail, pas une couleur. Ce fou attaque h5, domine la longue diagonale et occupe toutes les pièces noires en même temps.",
-        "2": "Fe2 maintient la pression sur h5 et couvre aussi c4. Le fou ne perd aucune influence pendant que les Blancs préparent à rendre le trait aux Noirs.",
-        "4": "Rd4 et Rc5 utilisent le couloir noir pendant que le cavalier dépense un coup pour donner échec. Le fou attaque encore les deux ailes, donc les Noirs ne peuvent pas libérer le cavalier sans abandonner un pion.",
-        "5": "Même une pièce dominante est un moyen, pas un trophée. Échange-la seulement si la transformation donne au roi ou aux pions quelque chose de concret.",
-        "6": "Bxf4 élimine le cavalier, mais l'essentiel est ce qui suit : Ke4 et dxe5+ transforment la masse de pions endommagée en cibles avant que les Noirs ne puissent se réorganiser.",
-        "7": "Ke4 resserre le filet avant la capture. Une fois que les Noirs perdent un coup, Bxf5+ montre pourquoi le fou dominait le cavalier à distance."
-      },
-      "options": {
-        "1": [
-          "Il a des diagonales ouvertes, de vraies cibles et du contrôle défensif",
-          "Les fous de cases blanches sont toujours le bon fou en finale",
-          "Ses propres pions sont sur des cases blanches, où ils le protègent"
-        ],
-        "5": [
-          "Seulement si l’échange gagne une entrée, une cible ou un pion passé concret",
-          "Jamais : un bon fou doit être gardé jusqu’au tout dernier pion",
-          "Dès que l’échange réduit le matériel, car simplifier aide toujours"
-        ]
+        "1": "Be2 garde la pression sur h5 et couvre c4. L'influence reste ; les Noirs doivent bouger."
       }
     },
     "endgame-rook-activity": {
       "title": "L’activité de tour décide",
       "intro": "Dans les finales de tours, le matériel compte, mais l’activité compte souvent davantage. Une entrée en septième rangée ou la bonne place derrière un pion passé peut valoir un pion.",
       "steps": [
-        "Une colonne ouverte n’est qu’une route. Il faut encore une case d’entrée. Ici, la colonne e mène directement à e7, où la tour attaque latéralement et enferme le roi noir.",
-        "Aux Blancs de jouer. Transforme la colonne ouverte en vraie activité de tour.",
-        "Qu’est-ce qui rend la septième rangée si puissante ?",
-        "Les tours se placent derrière les pions passés. La tour blanche soutient le pion a sans le bloquer ; la noire est devant, réduite à un simple obstacle.",
-        "Ta tour occupe déjà la place idéale. Utilise l’atout qu’elle protège.",
-        "Pourquoi la tour noire est-elle passive alors qu’elle bloque le pion ?",
-        "Aux blancs de jouer. Rendez la tour active d'abord ; les pions seront toujours là.",
-        "Aux blancs de jouer. Utilisez les échecs pour échanger la tour adverse et éloigner le roi du pion passé.",
-        "Convertissez vous-même la finale de tours : envahissez la septième rangée, immobilisez les noirs et utilisez le pion de plus."
+        "La colonne ouverte exige une entrée. La tour en septième frappe latéralement et cage le roi.",
+        "Placez la tour en septième.",
+        "Septième rangée prise. Roi cagé, pions visés."
       ],
       "why": {
-        "1": "Te7 attaque les pions non avancés sur la septième rangée et restreint le roi noir. Une tour en septième vaut souvent plus qu’un pion, car tout devient lâche.",
-        "2": "La plupart des pions commencent sur cette rangée. Une fois la tour arrivée, plusieurs cibles sont attaquées à la fois et le roi n’a presque plus de coups.",
-        "4": "La tour n’a pas besoin de bouger : elle est déjà active derrière le pion passé. Jouer a6 enchaîne la tour noire à a8 et rapproche la promotion.",
-        "5": "Un blocus peut aussi être une prison. La tour doit rester à regarder ; pendant ce temps, le roi blanc est libre d’attaquer l’autre aile.",
-        "6": "Rxh5+ force une réponse et garde la tour mobile latéralement à travers la masse de pions. L'activité passe avant le compte du matériel.",
-        "7": "Rf8+ et Rxf4+ éliminent le défenseur actif. Quand le roi reprend, il est trop loin, et a5 crée le pion passé extérieur décisif."
-      },
-      "options": {
-        "2": [
-          "La tour frappe les pions latéralement pendant que le roi adverse est confiné",
-          "La tour y est en sécurité, car rois et pions ne peuvent pas l’attaquer",
-          "Elle menace de mat sur la huitième rangée dans presque toutes les positions"
-        ],
-        "5": [
-          "Elle n’a presque aucun coup et ne peut créer de contre-jeu ailleurs",
-          "Une tour est toujours passive dès qu’elle se trouve sur sa propre dernière rangée",
-          "Elle attaque le pion de trop loin et devrait se tenir juste à côté"
-        ]
+        "1": "Re7 attaque les pions immobiles et confine le roi. Tout devient lâche."
       }
     },
     "endgame-two-weaknesses": {
       "title": "Deux faiblesses, sans hâte",
       "intro": "Une faiblesse peut souvent être défendue. La méthode gagnante consiste à la fixer, créer ou exposer une seconde faiblesse, puis améliorer chaque pièce avant d’encaisser.",
       "steps": [
-        "Le pion passé a5 est la première faiblesse des Noirs : non un pion faible, mais une exigence permanente pour leur roi. À lui seul, il ne suffit pas. Les Blancs ont besoin d’un second front.",
-        "Le roi noir surveille le pion passé. Comment les Blancs peuvent-ils augmenter la pression ?",
-        "Le roi noir est lié au pion a. Ouvre maintenant le second front.",
-        "Plusieurs petites faiblesses peuvent former un filet. Les Noirs doivent garder des pions et des cases d’entrée avec très peu de coups. Quand chaque réponse empire quelque chose, c’est le zugzwang.",
-        "Aux Blancs de jouer. Triangule avec le roi et rends le trait aux Noirs.",
-        "Pourquoi les joueurs forts « perdent-ils » parfois un temps dans un final gagnant ?",
-        "Aux blancs de jouer. Les noirs sont occupés à l'aile dame ; ouvrez le second front avec votre roi et vos pions.",
-        "Aux blancs de jouer. Triangulez avec le roi et forcez le défenseur à choisir quelle faiblesse meurt en premier.",
-        "Jouez la conversion vous-même : utilisez le pion a comme chaîne, attaquez la seconde faiblesse de l'aile roi et gagnez."
+        "Une faiblesse se défend. Fixez-en une, attaquez-en une seconde.",
+        "Ouvrez le second front : Rg5.",
+        "Deux fronts, un roi. La seconde faiblesse tombe."
       ],
       "why": {
-        "1": "Pas de hâte. a6 permet de bloquer ou de capturer dans de meilleures conditions, tandis que Rf4 attaque d’abord la seconde faiblesse. Le pion passé est une chaîne, pas un billet de loterie.",
-        "2": "Le roi noir ne peut pas être à deux endroits. Pendant qu’il poursuit le pion a5, le roi blanc dévore l’aile roi : la seconde faiblesse s’effondre en premier.",
-        "4": "Le roi marche c3-b2-c2 pour revenir en c3 avec le trait aux Noirs. Rien n’est encore gagné ; le défenseur manque simplement de coups acceptables.",
-        "5": "Le zugzwang est une arme. Si chaque coup défensif abandonne un pion, une case d’entrée ou le blocus, perdre un temps peut être la manière la plus précise de gagner.",
-        "6": "Kg7 fixe d'abord l'aile roi, puis f5 l'ouvre. Le passé de l'autre aile a rendu la défense trop lente pour tout couvrir.",
-        "7": "Le roi ne se précipite pas. Il transfère le trait, atteint d4 au bon moment, et les pions dispersés des noirs deviennent enfin capturables."
-      },
-      "options": {
-        "1": [
-          "Rf4 — activer le roi sans précipiter le pion passé",
-          "a6 — pousser le pion passé maintenant, tant que le roi noir est loin",
-          "g4 — échanger en h5 tout de suite et ouvrir l’aile roi"
-        ],
-        "5": [
-          "Pour rendre le trait et obliger le défenseur à entrer en zugzwang",
-          "Parce qu’ils attendent une erreur de l’adversaire",
-          "Parce qu’améliorer la position n’a plus d’importance"
-        ]
+        "1": "Le roi ne garde ni a5 ni g6. Rxg6 gagne la seconde faiblesse, le passé le chaîne."
       }
     },
     "endgame-king-majority": {
       "title": "Roi et majorités de pions",
       "intro": "Le roi devient une pièce de combat et la majorité de pions une usine à pions passés. Active d’abord le roi, puis utilise la majorité avec un objectif concret.",
       "steps": [
-        "Au milieu de partie, le roi se cache. En finale, il doit combattre. La centralisation lui donne accès aux deux ailes, lui permet d’attaquer les pions et de soutenir ceux qui deviendront passés.",
-        "Aux Blancs de jouer. Active le roi avant de toucher les pions.",
-        "Pourquoi l’activité du roi vient-elle généralement avant les avances de pions ?",
-        "Les Blancs ont une majorité de deux contre un à l’aile dame. Ce n’est pas décoratif : échanger un pion laisse un pion passé extérieur qui attire le roi adverse au loin.",
-        "Aux Blancs de jouer. Transforme la majorité en pion passé extérieur.",
-        "Pourquoi un pion passé extérieur est-il si précieux ?",
-        "Votre majorité de trois contre deux est prête. Forcez maintenant la concession sur l’aile roi.",
-        "Aux noirs de jouer. Défiez d'abord la masse de pions, puis activez votre roi par la brèche.",
-        "Aux blancs de jouer. La majorité est prête ; ouvrez-la et fabriquez le pion passé.",
-        "Jouez-le vous-même : activez le roi, créez le passé extérieur et convertissez le pion de plus."
+        "Le roi de finale combat d'abord. Centralisez avant de pousser les pions.",
+        "Centralisez le roi maintenant.",
+        "Roi central. Les deux ailes sont à portée."
       ],
       "why": {
-        "1": "Re4 centralise et garde les deux directions ouvertes. De là, le roi peut attaquer l’aile dame ou pivoter vers l’aile roi selon la réponse noire.",
-        "2": "Un avance de pion est un engagement. Place d’abord le roi où il peut attaquer, défendre et escorter ; ensuite l’avance a un soutien et un but.",
-        "4": "b5 échange le pion avant. Après axb5, le pion b blanc restant est passé et loin de l’aile roi : le roi noir doit faire un long voyage pour l’arrêter.",
-        "5": "Le pion passé est souvent d’abord une distraction, puis une dame. Quand le défenseur traverse l’échiquier pour l’arrêter, ton roi attaque tout ce qui reste derrière.",
-        "6": "h5 est le levier précis. Il attaque g6 avant que les Noirs ne se coordonnent ; qu’ils capturent ou laissent hxg6, la majorité a forcé une concession structurelle permanente.",
-        "7": "h5 force la structure à se déclarer. Quand les blancs poussent, Kf5 utilise le chemin de cases noires nouvellement ouvert dans la position.",
-        "8": "f5 est le levier. Après la capture, e6 crée un passé dont le but est d'éloigner le roi noir des autres pions."
-      },
-      "options": {
-        "2": [
-          "Le roi multiplie la force des pions et exploite les faiblesses qu’ils créent",
-          "Les pions sont plus sûrs sur leurs cases de départ jusqu’à l’échange de toutes les tours",
-          "Une avance de pion précoce donne toujours à l’adversaire son propre pion passé"
-        ],
-        "5": [
-          "Il attire le roi défenseur loin et ouvre l’autre aile",
-          "Il va toujours à dame tout seul, car aucun roi ne peut le rattraper à temps",
-          "Il ne peut jamais être bloqué, car aucune pièce ne peut se placer devant lui"
-        ]
+        "1": "Re4 garde les deux ailes ouvertes, attaque les pions et soutient les futurs passés."
       }
     }
   }

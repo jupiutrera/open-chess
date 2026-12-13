@@ -1553,20 +1553,28 @@
       "gym-streak-15": "Answer correctly 15 times in a row inside one round",
       "gym-score-20": "Score 20 or more in a single gym round",
       "gym-days-3": "Train in the notation gym 3 days in a row",
-      "gym-days-7": "Train in the notation gym 7 days in a row"
+      "gym-days-7": "Train in the notation gym 7 days in a row",
+      "underpromotion": "Promote a pawn to a knight, rook or bishop instead of a queen",
+      "queen-promotions-10": "Promote 10 pawns to queens",
+      "queen-promotions-50": "Promote 50 pawns to queens"
     },
     "stats": {
       "games": "Games played",
       "lessons": "Lessons done",
       "level": "Level",
-      "streak": "Day streak"
+      "streak": "Day streak",
+      "queens": "Queen promotions",
+      "underpromotions": "Underpromotions"
     },
     "gym-first-round": "First gym round",
     "gym-perfect-run": "Perfect gym round",
     "gym-streak-15": "15 correct in a row",
     "gym-score-20": "20 in one round",
     "gym-days-3": "Trained 3 days in a row",
-    "gym-days-7": "A week of gym"
+    "gym-days-7": "A week of gym",
+    "underpromotion": "Underpromotion!",
+    "queen-promotions-10": "Queenmaker ×10",
+    "queen-promotions-50": "Queenmaker ×50"
   },
   "notation": {
     "title": "Notation gym",

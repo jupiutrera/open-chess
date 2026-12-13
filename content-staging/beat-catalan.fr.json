@@ -1,281 +1,185 @@
 {
- "lessons": {
-  "beat-catalan-setup": {
-   "title": "Réponds à la Catalane dès le premier coup",
-   "intro": "La Catalane est un système en fianchetto : les Blancs abandonnent c4 pour ouvrir la longue diagonale. Ta réponse : prends le pion, rends-le à ton avantage et échange le fou en g2 avec ...Fc6.",
-   "steps": [
-    "La position modèle de la Catalane : tu as accepté c4, développé tes pièces en sécurité, et ton fou en c6 combat le fou blanc en g2. Les Blancs ont de l’espace ; tu as une structure plus saine et la percée ...c5.",
-    "Joue la ligne principale de la Catalane ouverte. Suis les raisons : accepte c4, roque, puis combats sur la longue diagonale.",
-    "La Catalane ouverte de mémoire.",
-    "Pourquoi les Noirs jouent-ils ...a6 avant ...b5 ?",
-    "Les Blancs jouent Cf3 en premier. La même recette fonctionne : ...d5, ...Fe7, roque, puis ...dxc4.",
-    "La Catalane avec Cf3 en premier de mémoire.",
-    "Les Blancs jouent a4 pour empêcher ...b5. De mémoire : frappe au centre avec ...c5 à la place.",
-    "Les Blancs bondissent en e5. De mémoire : ...Cc6, et la colonne b est ta compensation.",
-    "Quatre voies, une règle : prends c4, développe-toi et lutte sur la longue diagonale. Si les Blancs arrêtent ...b5, frappe au centre avec ...c5. Si les Blancs sautent en e5, échange et utilise la colonne b."
-   ],
-   "why": {
-    "3": "...a6 soutient ...b5 et donne au pion c4 une case de retraite si l’a4 blanc l’affaiblit. Sans ...a6, ...b5 peut être contré par a4 et la chaîne de pions s’effondre."
-   },
-   "options": {
-    "3": [
-     "Cela prépare ...b5 et donne au pion c4 une case de retraite",
-     "Cela libère a6 pour la tour, qui peut ensuite traverser la sixième rangée",
-     "C’est un coup d’attente qui oblige les Blancs à engager leur dame en premier"
-    ]
-   },
-   "notes": {
-    "1": {
-     "1": "Développe tes pièces et garde le centre flexible. Contre la Catalane, tu dois décider tôt : prendre c4 ou rester solide.",
-     "3": "Ouvre le fou en f8 et prépare ...d5. La longue diagonale de la Catalane est le véritable champ de bataille.",
-     "5": "Prends le centre. La configuration g3 et Fg2 des Blancs vise cette chaîne de pions, alors rends la situation concrète.",
-     "7": "Accepte le pion. Les Blancs le reprendront, mais la reprise coûtera des temps et ouvrira tes plans ...b5 et ...c5.",
-     "9": "Solide et flexible. ...Fb4+ est plus incisif, mais ...Fe7 garde le roi en sécurité et soutient ...c5.",
-     "11": "Garde le roi en sécurité avant que le centre ne s’ouvre. La dame blanche se dirige vers c2, alors ne tarde pas.",
-     "13": "Prépare ...b5 et donne au pion c4 une case de retraite. C’est le plan standard de la Catalane ouverte.",
-     "15": "Le fou se dirige vers c6 pour combattre le fou en g2. Ne le laisse pas passif en c8.",
-     "17": "Échange le fou de la longue diagonale. La principale pièce d’attaque des Blancs disparaît et la percée ...c5 devient plus forte."
+  "lessons": {
+    "beat-catalan-setup": {
+      "title": "Réponds à la Catalane dès le premier coup",
+      "intro": "La Catalane est un système en fianchetto : les Blancs abandonnent c4 pour ouvrir la longue diagonale. Ta réponse : prends le pion, rends-le à ton avantage et échange le fou en g2 avec ...Fc6.",
+      "steps": [
+        "La position modèle de la Catalane, tu as accepté c4, développé tes pièces en sécurité.",
+        "Joue la ligne principale de la Catalane ouverte.",
+        "La Catalane ouverte de mémoire.",
+        "Les Blancs jouent Cf3 en premier.",
+        "La Catalane avec Cf3 en premier de mémoire.",
+        "Les Blancs jouent a4 pour empêcher ...b5.",
+        "Les Blancs bondissent en e5.",
+        "Quatre voies, une règle : prends c4, développe-toi et lutte sur la longue diagonale."
+      ],
+      "notes": {
+        "1": {
+          "1": "Développe tes pièces et garde le centre flexible. Contre la Catalane, tu dois décider tôt : prendre c4 ou rester solide.",
+          "3": "Ouvre le fou en f8 et prépare ...d5. La longue diagonale de la Catalane est le véritable champ de bataille.",
+          "5": "Prends le centre. La configuration g3 et Fg2 des Blancs vise cette chaîne de pions, alors rends la situation concrète.",
+          "7": "Accepte le pion. Les Blancs le reprendront, mais la reprise coûtera des temps et ouvrira tes plans ...b5 et ...c5.",
+          "9": "Solide et flexible. ...Fb4+ est plus incisif, mais ...Fe7 garde le roi en sécurité et soutient ...c5.",
+          "11": "Garde le roi en sécurité avant que le centre ne s’ouvre. La dame blanche se dirige vers c2, alors ne tarde pas.",
+          "13": "Prépare ...b5 et donne au pion c4 une case de retraite. C’est le plan standard de la Catalane ouverte.",
+          "15": "Le fou se dirige vers c6 pour combattre le fou en g2. Ne le laisse pas passif en c8.",
+          "17": "Échange le fou de la longue diagonale. La principale pièce d’attaque des Blancs disparaît et la percée ...c5 devient plus forte."
+        },
+        "2": {
+          "1": "Développe tes pièces et garde le centre flexible. Contre la Catalane, tu dois décider tôt : prendre c4 ou rester solide.",
+          "3": "Ouvre le fou en f8 et prépare ...d5. La longue diagonale de la Catalane est le véritable champ de bataille.",
+          "5": "Prends le centre. La configuration g3 et Fg2 des Blancs vise cette chaîne de pions, alors rends la situation concrète.",
+          "7": "Accepte le pion. Les Blancs le reprendront, mais la reprise coûtera des temps et ouvrira tes plans ...b5 et ...c5.",
+          "9": "Solide et flexible. ...Fb4+ est plus incisif, mais ...Fe7 garde le roi en sécurité et soutient ...c5.",
+          "11": "Garde le roi en sécurité avant que le centre ne s’ouvre. La dame blanche se dirige vers c2, alors ne tarde pas.",
+          "13": "Prépare ...b5 et donne au pion c4 une case de retraite. C’est le plan standard de la Catalane ouverte.",
+          "15": "Le fou se dirige vers c6 pour combattre le fou en g2. Ne le laisse pas passif en c8.",
+          "17": "Échange le fou de la longue diagonale. La principale pièce d’attaque des Blancs disparaît et la percée ...c5 devient plus forte."
+        },
+        "3": {
+          "1": "Développe tes pièces et garde le centre flexible.",
+          "3": "Prends le centre. Les Blancs n’ont pas encore fianchetté, donc ...d5 est sûr.",
+          "5": "Ouvre le fou en f8 et prépare ...c5.",
+          "7": "Le fou soutient ...c5 et garde le roi en sécurité.",
+          "9": "Roque avant que le centre ne s’ouvre.",
+          "11": "Accepte le pion maintenant : le fou blanc est déjà engagé en g2, donc la reprise coûte un temps.",
+          "13": "Prépare ...b5 et donne au pion une case de retraite.",
+          "15": "Le fou se dirige vers c6.",
+          "17": "Échange le fou de la longue diagonale."
+        },
+        "4": {
+          "1": "Développe tes pièces et garde le centre flexible.",
+          "3": "Prends le centre. Les Blancs n’ont pas encore fianchetté, donc ...d5 est sûr.",
+          "5": "Ouvre le fou en f8 et prépare ...c5.",
+          "7": "Le fou soutient ...c5 et garde le roi en sécurité.",
+          "9": "Roque avant que le centre ne s’ouvre.",
+          "11": "Accepte le pion maintenant : le fou blanc est déjà engagé en g2, donc la reprise coûte un temps.",
+          "13": "Prépare ...b5 et donne au pion une case de retraite.",
+          "15": "Le fou se dirige vers c6.",
+          "17": "Échange le fou de la longue diagonale."
+        },
+        "5": {
+          "1": "Développe tes pièces et garde le centre flexible.",
+          "3": "Ouvre le fou en f8 et prépare ...d5.",
+          "5": "Prends le centre.",
+          "7": "Accepte le pion.",
+          "9": "Le fou soutient ...c5.",
+          "11": "Roque avant que le centre ne s’ouvre.",
+          "13": "Les Blancs ont empêché ...b5, alors frappe au centre à la place : ...c5 !",
+          "15": "Reprends en c5. Ton fou est actif et le pion d4 blanc est fixé."
+        },
+        "6": {
+          "1": "Développe tes pièces et garde le centre flexible.",
+          "3": "Ouvre le fou en f8 et prépare ...d5.",
+          "5": "Prends le centre.",
+          "7": "Accepte le pion.",
+          "9": "Le fou soutient ...c5.",
+          "11": "Roque avant que le centre ne s’ouvre.",
+          "13": "Les Blancs bondissent en e5. Mets immédiatement le cavalier sous pression avec ...Cc6.",
+          "15": "Reprends vers le centre. La colonne b ouverte est ta compensation.",
+          "17": "La tour vient en b8. Le pion supplémentaire des Blancs coûte des temps et tes pièces sont actives."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Les Blancs revendiquent le centre.",
+          "2": "L’offre de pion de la Catalane.",
+          "4": "Les Blancs développent leurs pièces avant de fianchetter.",
+          "6": "Les Blancs fianchettent — le fou contrôlera la longue diagonale.",
+          "8": "Les Blancs complètent la longue diagonale.",
+          "10": "Les Blancs roquent.",
+          "12": "Les Blancs préparent a4 et Dxc4 — le pion va revenir.",
+          "14": "Les Blancs empêchent ...b5 et fixent l’aile dame.",
+          "16": "Les Blancs reprennent le pion et visent ton aile roi."
+        },
+        "2": {
+          "0": "Les Blancs revendiquent le centre.",
+          "2": "L’offre de pion de la Catalane.",
+          "4": "Les Blancs développent leurs pièces avant de fianchetter.",
+          "6": "Les Blancs fianchettent — le fou contrôlera la longue diagonale.",
+          "8": "Les Blancs complètent la longue diagonale.",
+          "10": "Les Blancs roquent.",
+          "12": "Les Blancs préparent a4 et Dxc4 — le pion va revenir.",
+          "14": "Les Blancs empêchent ...b5 et fixent l’aile dame.",
+          "16": "Les Blancs reprennent le pion et visent ton aile roi."
+        },
+        "3": {
+          "0": "Les Blancs revendiquent le centre.",
+          "2": "Les Blancs développent leurs pièces avant c4.",
+          "4": "Les Blancs fianchettent.",
+          "6": "Les Blancs complètent la longue diagonale.",
+          "8": "Les Blancs roquent.",
+          "10": "Les Blancs offrent le pion du Gambit Dame.",
+          "12": "Les Blancs préparent à reprendre en c4.",
+          "14": "Les Blancs empêchent ...b5.",
+          "16": "Les Blancs reprennent le pion."
+        },
+        "4": {
+          "0": "Les Blancs revendiquent le centre.",
+          "2": "Les Blancs développent leurs pièces avant c4.",
+          "4": "Les Blancs fianchettent.",
+          "6": "Les Blancs complètent la longue diagonale.",
+          "8": "Les Blancs roquent.",
+          "10": "Les Blancs offrent le pion du Gambit Dame.",
+          "12": "Les Blancs préparent à reprendre en c4.",
+          "14": "Les Blancs empêchent ...b5.",
+          "16": "Les Blancs reprennent le pion."
+        },
+        "5": {
+          "0": "Les Blancs revendiquent le centre.",
+          "2": "L’offre de pion de la Catalane.",
+          "4": "Les Blancs se développent.",
+          "6": "Les Blancs fianchettent.",
+          "8": "Les Blancs complètent la longue diagonale.",
+          "10": "Les Blancs roquent.",
+          "12": "Les Blancs empêchent ...b5 avec a4.",
+          "14": "Les Blancs prennent en c5."
+        },
+        "6": {
+          "0": "Les Blancs revendiquent le centre.",
+          "2": "L’offre de pion de la Catalane.",
+          "4": "Les Blancs se développent.",
+          "6": "Les Blancs fianchettent.",
+          "8": "Les Blancs complètent la longue diagonale.",
+          "10": "Les Blancs roquent.",
+          "12": "Les Blancs sautent en e5, visant c6 et d7.",
+          "14": "Les Blancs échangent en c6.",
+          "16": "Les Blancs reprennent en c6, gagnant un pion."
+        }
+      }
     },
-    "2": {
-     "1": "Développe tes pièces et garde le centre flexible. Contre la Catalane, tu dois décider tôt : prendre c4 ou rester solide.",
-     "3": "Ouvre le fou en f8 et prépare ...d5. La longue diagonale de la Catalane est le véritable champ de bataille.",
-     "5": "Prends le centre. La configuration g3 et Fg2 des Blancs vise cette chaîne de pions, alors rends la situation concrète.",
-     "7": "Accepte le pion. Les Blancs le reprendront, mais la reprise coûtera des temps et ouvrira tes plans ...b5 et ...c5.",
-     "9": "Solide et flexible. ...Fb4+ est plus incisif, mais ...Fe7 garde le roi en sécurité et soutient ...c5.",
-     "11": "Garde le roi en sécurité avant que le centre ne s’ouvre. La dame blanche se dirige vers c2, alors ne tarde pas.",
-     "13": "Prépare ...b5 et donne au pion c4 une case de retraite. C’est le plan standard de la Catalane ouverte.",
-     "15": "Le fou se dirige vers c6 pour combattre le fou en g2. Ne le laisse pas passif en c8.",
-     "17": "Échange le fou de la longue diagonale. La principale pièce d’attaque des Blancs disparaît et la percée ...c5 devient plus forte."
+    "beat-catalan-1": {
+      "title": "La longue diagonale et la rupture c5",
+      "intro": "La force de la Catalane est le fou g2. Tes plans : l’échanger avec ...Fc6, frapper d4 avec ...c5 et exploiter les trous du pion a4 sur l’aile dame.",
+      "steps": [
+        "Le fou g2 des Blancs est l’âme du système.",
+        "Échange le fou de la longue diagonale.",
+        "Ton milieu de partie catalan, fou échangé en c6, ...c5 frappant d4."
+      ],
+      "why": {
+        "1": "Fxg2 ! élimine le fou catalan. Après Rxg2, ...c5 frappe d4 et libère ton jeu. L’espace des Blancs ne signifie rien si la longue diagonale disparaît et que le centre est sous pression."
+      }
     },
-    "4": {
-     "1": "Développe tes pièces et garde le centre flexible.",
-     "3": "Prends le centre. Les Blancs n’ont pas encore fianchetté, donc ...d5 est sûr.",
-     "5": "Ouvre le fou en f8 et prépare ...c5.",
-     "7": "Le fou soutient ...c5 et garde le roi en sécurité.",
-     "9": "Roque avant que le centre ne s’ouvre.",
-     "11": "Accepte le pion maintenant : le fou blanc est déjà engagé en g2, donc la reprise coûte un temps.",
-     "13": "Prépare ...b5 et donne au pion une case de retraite.",
-     "15": "Le fou se dirige vers c6.",
-     "17": "Échange le fou de la longue diagonale."
-    },
-    "5": {
-     "1": "Développe tes pièces et garde le centre flexible.",
-     "3": "Prends le centre. Les Blancs n’ont pas encore fianchetté, donc ...d5 est sûr.",
-     "5": "Ouvre le fou en f8 et prépare ...c5.",
-     "7": "Le fou soutient ...c5 et garde le roi en sécurité.",
-     "9": "Roque avant que le centre ne s’ouvre.",
-     "11": "Accepte le pion maintenant : le fou blanc est déjà engagé en g2, donc la reprise coûte un temps.",
-     "13": "Prépare ...b5 et donne au pion une case de retraite.",
-     "15": "Le fou se dirige vers c6.",
-     "17": "Échange le fou de la longue diagonale."
-    },
-    "6": {
-     "1": "Développe tes pièces et garde le centre flexible.",
-     "3": "Ouvre le fou en f8 et prépare ...d5.",
-     "5": "Prends le centre.",
-     "7": "Accepte le pion.",
-     "9": "Le fou soutient ...c5.",
-     "11": "Roque avant que le centre ne s’ouvre.",
-     "13": "Les Blancs ont empêché ...b5, alors frappe au centre à la place : ...c5 !",
-     "15": "Reprends en c5. Ton fou est actif et le pion d4 blanc est fixé."
-    },
-    "7": {
-     "1": "Développe tes pièces et garde le centre flexible.",
-     "3": "Ouvre le fou en f8 et prépare ...d5.",
-     "5": "Prends le centre.",
-     "7": "Accepte le pion.",
-     "9": "Le fou soutient ...c5.",
-     "11": "Roque avant que le centre ne s’ouvre.",
-     "13": "Les Blancs bondissent en e5. Mets immédiatement le cavalier sous pression avec ...Cc6.",
-     "15": "Reprends vers le centre. La colonne b ouverte est ta compensation.",
-     "17": "La tour vient en b8. Le pion supplémentaire des Blancs coûte des temps et tes pièces sont actives."
+    "beat-catalan-2": {
+      "title": "Pièges catalans : la prise en b5 et le piège Ce5",
+      "intro": "Les joueurs catalans tendent deux appâts : prendre c4 et s’y accrocher avec ...b5, ainsi que le sacrifice de qualité Ce5/Cxc6. Vois-les venir et renverse la situation.",
+      "steps": [
+        "Les Blancs reprennent le pion avec la dame et visent b5.",
+        "Le coup Ce5/Cxc6 des Blancs gagne un pion.",
+        "Fais entrer la tour en jeu et rends le pion.",
+        "Gagne de l’espace avec gain de tempo et développe.",
+        "b5 ! chasse la dame et gagne de l’espace."
+      ],
+      "why": {
+        "2": "Tb8 ! frappe b2 et active la tour sur la colonne ouverte. Le pion supplémentaire des Blancs est loin ; tes pièces sont déjà en jeu.",
+        "3": "b5 ! chasse la dame et gagne de l’espace. Après Dc2, ...Fb7 se développe sur la longue diagonale."
+      }
     }
-   },
-   "theirNotes": {
-    "1": {
-     "0": "Les Blancs revendiquent le centre.",
-     "2": "L’offre de pion de la Catalane.",
-     "4": "Les Blancs développent leurs pièces avant de fianchetter.",
-     "6": "Les Blancs fianchettent — le fou contrôlera la longue diagonale.",
-     "8": "Les Blancs complètent la longue diagonale.",
-     "10": "Les Blancs roquent.",
-     "12": "Les Blancs préparent a4 et Dxc4 — le pion va revenir.",
-     "14": "Les Blancs empêchent ...b5 et fixent l’aile dame.",
-     "16": "Les Blancs reprennent le pion et visent ton aile roi."
-    },
-    "2": {
-     "0": "Les Blancs revendiquent le centre.",
-     "2": "L’offre de pion de la Catalane.",
-     "4": "Les Blancs développent leurs pièces avant de fianchetter.",
-     "6": "Les Blancs fianchettent — le fou contrôlera la longue diagonale.",
-     "8": "Les Blancs complètent la longue diagonale.",
-     "10": "Les Blancs roquent.",
-     "12": "Les Blancs préparent a4 et Dxc4 — le pion va revenir.",
-     "14": "Les Blancs empêchent ...b5 et fixent l’aile dame.",
-     "16": "Les Blancs reprennent le pion et visent ton aile roi."
-    },
-    "4": {
-     "0": "Les Blancs revendiquent le centre.",
-     "2": "Les Blancs développent leurs pièces avant c4.",
-     "4": "Les Blancs fianchettent.",
-     "6": "Les Blancs complètent la longue diagonale.",
-     "8": "Les Blancs roquent.",
-     "10": "Les Blancs offrent le pion du Gambit Dame.",
-     "12": "Les Blancs préparent à reprendre en c4.",
-     "14": "Les Blancs empêchent ...b5.",
-     "16": "Les Blancs reprennent le pion."
-    },
-    "5": {
-     "0": "Les Blancs revendiquent le centre.",
-     "2": "Les Blancs développent leurs pièces avant c4.",
-     "4": "Les Blancs fianchettent.",
-     "6": "Les Blancs complètent la longue diagonale.",
-     "8": "Les Blancs roquent.",
-     "10": "Les Blancs offrent le pion du Gambit Dame.",
-     "12": "Les Blancs préparent à reprendre en c4.",
-     "14": "Les Blancs empêchent ...b5.",
-     "16": "Les Blancs reprennent le pion."
-    },
-    "6": {
-     "0": "Les Blancs revendiquent le centre.",
-     "2": "L’offre de pion de la Catalane.",
-     "4": "Les Blancs se développent.",
-     "6": "Les Blancs fianchettent.",
-     "8": "Les Blancs complètent la longue diagonale.",
-     "10": "Les Blancs roquent.",
-     "12": "Les Blancs empêchent ...b5 avec a4.",
-     "14": "Les Blancs prennent en c5."
-    },
-    "7": {
-     "0": "Les Blancs revendiquent le centre.",
-     "2": "L’offre de pion de la Catalane.",
-     "4": "Les Blancs se développent.",
-     "6": "Les Blancs fianchettent.",
-     "8": "Les Blancs complètent la longue diagonale.",
-     "10": "Les Blancs roquent.",
-     "12": "Les Blancs sautent en e5, visant c6 et d7.",
-     "14": "Les Blancs échangent en c6.",
-     "16": "Les Blancs reprennent en c6, gagnant un pion."
-    }
-   }
   },
-  "beat-catalan-1": {
-   "title": "La longue diagonale et la rupture c5",
-   "intro": "La force de la Catalane est le fou g2. Tes plans : l’échanger avec ...Fc6, frapper d4 avec ...c5 et exploiter les trous du pion a4 sur l’aile dame.",
-   "steps": [
-    "Le fou g2 des Blancs est l’âme du système. ...Fc6 propose l’échange ; si les Blancs refusent, le fou est passif et ta percée ...c5 prend de la force. Si les Blancs acceptent, la longue diagonale est à toi.",
-    "Pourquoi ...Fc6 est-il le coup clé ?",
-    "Le cavalier blanc est actif et le fou est en c6. Échange le fou de la longue diagonale, puis frappe au centre.",
-    "Le pion a4 des Blancs stoppe ...b5 mais laisse des trous en b4 et b3. Ta réponse n’est pas de défendre l’aile dame — c’est ...c5, qui frappe d4 et ouvre la position à tes pièces actives.",
-    "Pourquoi ...c5 est-il la bonne réponse à a4 ?",
-    "Les Blancs attaquent avec Da4+. De mémoire : bloque l’échec, échange le fou g2 et développe-toi calmement.",
-    "Ton milieu de partie catalan : fou échangé en c6, ...c5 frappant d4, tours en c8 et d8. L’espace des Blancs est réel, mais la longue diagonale et le pion d4 sont à toi à attaquer."
-   ],
-   "why": {
-    "1": "L’attaque catalane passe par la longue diagonale. Échanger ce fou retire la principale arme des Blancs et rend ...c5 plus sûr. Un fou passif en c8 te ferait défendre éternellement.",
-    "2": "Fxg2 ! élimine le fou catalan. Après Rxg2, ...c5 frappe d4 et libère ton jeu. L’espace des Blancs ne signifie rien si la longue diagonale disparaît et que le centre est sous pression.",
-    "4": "Les Blancs ont dépensé un coup avec a4 pour arrêter ...b5. Ce temps est ta chance : ...c5 frappe d4, ouvre la colonne c et donne à ton fou en c5 une belle diagonale. Ne te lance pas dans le plan des Blancs sur l’aile dame."
-   },
-   "options": {
-    "1": [
-     "Elle élimine la pièce attaquante la plus forte des Blancs, le fou g2",
-     "Il prépare ...Fxf3, doublant durablement les pions blancs de l’aile roi",
-     "Il se met en ligne contre la tour h1 pour gagner la qualité après ...Ce4"
-    ],
-    "4": [
-     "Il frappe d4 et libère la position pour tes pièces actives",
-     "Il affaiblit a4 en menaçant ...c4-c3, divisant les pions blancs",
-     "Il gagne de l’espace et prépare quand même ...b5, puisque a4 ne peut pas l’arrêter"
-    ]
-   },
-   "notes": {
-    "5": {
-     "1": "Développe tes pièces et garde le centre flexible.",
-     "3": "Ouvre le fou en f8 et prépare ...d5.",
-     "5": "Prends le centre.",
-     "7": "Accepte le pion.",
-     "9": "Bloque l’échec et prépare ...Fc6. Le fou n’a pas peur de la dame.",
-     "11": "Propose l’échange : le fou g2 est la vraie cible.",
-     "13": "Le fou est en sécurité en d5 et vise g2.",
-     "15": "Développe-toi et fais pression sur d4.",
-     "17": "Le fou soutient ...c5 et ...b5."
+  "systems": {
+    "beat-catalan": {
+      "name": "Bats la Catalane",
+      "tagline": "Accepte c4, échange le fou en g2 avec ...Fc6, puis fais la percée ...c5"
     }
-   },
-   "theirNotes": {
-    "5": {
-     "0": "Les Blancs revendiquent le centre.",
-     "2": "L’offre de pion de la Catalane.",
-     "4": "Les Blancs fianchettent.",
-     "6": "Les Blancs complètent la longue diagonale.",
-     "8": "Les Blancs donnent un échec, espérant reprendre c4 avec gain de tempo.",
-     "10": "Les Blancs reprennent en c4.",
-     "12": "Les Blancs se développent.",
-     "14": "Les Blancs reculent la dame.",
-     "16": "Les Blancs se développent.",
-     "18": "Les Blancs développent le fou."
-    }
-   }
-  },
-  "beat-catalan-2": {
-   "title": "Pièges catalans : la prise en b5 et le piège Ce5",
-   "intro": "Les joueurs catalans tendent deux appâts : prendre c4 et s’y accrocher avec ...b5, ainsi que le sacrifice de qualité Ce5/Cxc6. Vois-les venir et renverse la situation.",
-   "steps": [
-    "Les Blancs reprennent le pion avec la dame et visent b5. Si tu t’accroches maintenant au pion avec ...b5, le pion a4 des Blancs affaiblit la chaîne et tes pions de l’aile dame deviennent des cibles.",
-    "Quel signe devrait t’avertir que ...b5 serait risqué ?",
-    "Évite le piège b5 de mémoire : réponds à a4 avec ...c5, pas ...b5.",
-    "Le coup Ce5/Cxc6 des Blancs gagne un pion, mais la colonne b ouverte et ta tour active offrent une pleine compensation. Le piège n’en est un que si tu essaies de garder le pion avec ...Txb2.",
-    "Les Blancs ont pris le pion c6. Fais entrer la tour en jeu et rends le pion supplémentaire inutile.",
-    "La dame blanche a pris c4. Gagne de l’espace avec gain de tempo et développe le fou sur sa meilleure diagonale.",
-    "Pourquoi ...Txb2 est-il une erreur ?"
-   ],
-   "why": {
-    "1": "Avec la dame en c4 et a4 disponible, les Blancs peuvent attaquer b5 immédiatement. La chaîne de pions b5-c6 devient alors une cible, pas un gain d’espace. Mieux vaut se développer et frapper au centre.",
-    "4": "Tb8 ! frappe b2 et active la tour sur la colonne ouverte. Le pion supplémentaire des Blancs est loin ; tes pièces sont déjà en jeu. La cupidité avec ...Txb2 ferait perdre la tour à Ff3.",
-    "5": "b5 ! chasse la dame et gagne de l’espace. Après Dc2, ...Fb7 se développe sur la longue diagonale. Ce n’est pas la prise risquée ...b5 : ta dame et ton fou sont prêts à la soutenir.",
-    "6": "...Txb2 tombe dans Ff3, piégeant la tour contre la colonne b. L’objectif de ...Tb8 est la pression, pas la prise de pion. Les pièces actives valent mieux qu’un pion supplémentaire ici."
-   },
-   "options": {
-    "1": [
-     "La dame blanche est en c4 et le pion a est prêt à affaiblir b5",
-     "Les Blancs n’ont pas encore roqué, donc la longue diagonale est encore fermée",
-     "Le fou c8 noir est encore chez lui, donc b7 n’a aucun défenseur"
-    ],
-    "6": [
-     "Ff3 piège la tour, donc le pion ne vaut pas la peine",
-     "Le pion b2 est défendu par la dame, donc la tour est simplement perdue",
-     "Cela permet aux Blancs de faire un grand roque et d’attaquer sur la colonne b ouverte"
-    ]
-   },
-   "notes": {
-    "2": {
-     "1": "Développe tes pièces et garde le centre flexible.",
-     "3": "Ouvre le fou en f8 et prépare ...d5.",
-     "5": "Prends le centre.",
-     "7": "Accepte le pion.",
-     "9": "Le fou soutient ...c5.",
-     "11": "Roque avant que le centre ne s’ouvre.",
-     "13": "Les Blancs arrêtent ...b5. Ne force pas : frappe au centre avec ...c5.",
-     "15": "Reprends en c5 et garde le fou actif."
-    }
-   },
-   "theirNotes": {
-    "2": {
-     "0": "Les Blancs revendiquent le centre.",
-     "2": "L’offre de pion de la Catalane.",
-     "4": "Les Blancs se développent.",
-     "6": "Les Blancs fianchettent.",
-     "8": "Les Blancs complètent la longue diagonale.",
-     "10": "Les Blancs roquent.",
-     "12": "Les Blancs empêchent ...b5 avec a4.",
-     "14": "Les Blancs prennent en c5."
-    }
-   }
   }
- },
- "systems": {
-  "beat-catalan": {
-   "name": "Bats la Catalane",
-   "tagline": "Accepte c4, échange le fou en g2 avec ...Fc6, puis fais la percée ...c5"
-  }
- }
 }

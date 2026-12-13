@@ -4,29 +4,18 @@
       "title": "Affronte l’Italienne dès le premier coup",
       "intro": "Tu vas répondre à l’Italienne de tes propres mains : d’abord les Deux Cavaliers, puis les branches Giuoco et Evans, puis les essais centraux les plus incisifs des Blancs.",
       "steps": [
-        "Votre image par défaut : pièces noires développées, roi roqué, e5 solide et centre prêt à s'ouvrir. Le joueur italien charge encore c3-d4.",
-        "Jouez l'Italien tranquille avec les Noirs. Suivez les flèches et écoutez ce que les Blancs veulent.",
+        "Votre image par défaut, pièces noires développées, roi roqué.",
+        "Jouez l'Italien tranquille avec les Noirs.",
         "Répétez maintenant de mémoire la défense italienne tranquille.",
-        "Pourquoi Nf6 est-il le coup clé anti-italien ici ?",
-        "Les Blancs utilisent l'ordre de coups fou d'abord. Répondez au plan Giuoco par un jeu central actif.",
-        "Répétez de mémoire la réponse au Giuoco, surtout l'échec et la capture centrale.",
-        "Affrontez maintenant le gambit Evans. Prenez le pion, puis contre-attaquez le centre au lieu de vous cacher.",
+        "Les Blancs utilisent l'ordre de coups fou d'abord.",
+        "Répétez de mémoire la réponse au Giuoco.",
+        "Affrontez maintenant le gambit Evans.",
         "Répétez de mémoire la réponse à l'Evans.",
         "Les Blancs attaquent f7 immédiatement. Suivez l'antidote sûr des Deux Cavaliers.",
         "Répétez de mémoire l'antidote au Fegatello.",
-        "Les Blancs frappent par d4 immédiat. De mémoire, ouvrez le centre et contre-attaquez.",
-        "Vous avez maintenant cinq réponses : le développement tranquille, les contre-attaques centrales, l'antidote à l'Evans et la route sûre des Deux Cavaliers. La logique commune est l'activité avant que les Blancs terminent leur développement."
+        "Les Blancs frappent par d4 immédiat.",
+        "Vous avez maintenant cinq réponses, le développement tranquille, les contre-attaques centrales."
       ],
-      "why": {
-        "3": "Nf6 développe tout en attaquant e4. Comme vous n'avez pas encore joué Bc5, les Blancs ne peuvent pas entrer de la même façon dans l'ordre de coups habituel du Giuoco ou de l'Evans."
-      },
-      "options": {
-        "3": [
-          "Il attaque e4 et évite l'ordre de coups exact du Giuoco et de l'Evans",
-          "Il empêche Cg5 pour toute la partie, puisque le cavalier f6 surveille g4",
-          "Il gagne le fou c4 après ...Ca5, car le fou n’a pas de retraite"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
@@ -44,6 +33,15 @@
           "9": "Verrouillez e5 et ouvrez c8 pour le fou ; le roque viendra ensuite.",
           "11": "Mettez d'abord le roi à l'abri ; ensuite seulement ouvrez le centre sans crainte."
         },
+        "3": {
+          "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
+          "3": "Imitez seulement parce que les Blancs se sont engagés tôt ; le fou vise f2 et invite la discussion Evans.",
+          "5": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
+          "7": "Développez-vous avec tempo : attaquez e4 avant que le centre d4 des Blancs ne soit sûr.",
+          "9": "Ouvrez le centre pendant que le roi blanc y est encore.",
+          "11": "Échec d'abord : forcez le cavalier blanc en c3 et interrompez un développement fluide.",
+          "13": "Prenez le pion central ; l'avance blanche est la justification, pas seulement la gourmandise."
+        },
         "4": {
           "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
           "3": "Imitez seulement parce que les Blancs se sont engagés tôt ; le fou vise f2 et invite la discussion Evans.",
@@ -57,10 +55,11 @@
           "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
           "3": "Imitez seulement parce que les Blancs se sont engagés tôt ; le fou vise f2 et invite la discussion Evans.",
           "5": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
-          "7": "Développez-vous avec tempo : attaquez e4 avant que le centre d4 des Blancs ne soit sûr.",
-          "9": "Ouvrez le centre pendant que le roi blanc y est encore.",
-          "11": "Échec d'abord : forcez le cavalier blanc en c3 et interrompez un développement fluide.",
-          "13": "Prenez le pion central ; l'avance blanche est la justification, pas seulement la gourmandise."
+          "7": "Acceptez le pion et obligez les Blancs à prouver que le développement vaut le matériel.",
+          "9": "Gardez le fou actif en dehors de la chaîne de pions et laissez c6 libre pour le cavalier.",
+          "11": "Ouvrez le centre pendant que le roi blanc y est encore.",
+          "13": "Contre-attaquez immédiatement par e4 ; la défense passive est exactement ce que souhaite l'Evans.",
+          "15": "Répondez à la poussée de pion par une contre-attaque centrale, libérant votre jeu avec tempo."
         },
         "6": {
           "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
@@ -74,13 +73,12 @@
         },
         "7": {
           "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
-          "3": "Imitez seulement parce que les Blancs se sont engagés tôt ; le fou vise f2 et invite la discussion Evans.",
-          "5": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
-          "7": "Acceptez le pion et obligez les Blancs à prouver que le développement vaut le matériel.",
-          "9": "Gardez le fou actif en dehors de la chaîne de pions et laissez c6 libre pour le cavalier.",
-          "11": "Ouvrez le centre pendant que le roi blanc y est encore.",
-          "13": "Contre-attaquez immédiatement par e4 ; la défense passive est exactement ce que souhaite l'Evans.",
-          "15": "Répondez à la poussée de pion par une contre-attaque centrale, libérant votre jeu avec tempo."
+          "3": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
+          "5": "Attaquez e4 et choisissez les Deux Cavaliers, en coupant l'ordre de coups Giuoco et Evans des Blancs.",
+          "7": "Répondez à l'attaque sur f7 en frappant le centre ; ne défendez jamais passivement.",
+          "9": "Chassez le fou et acceptez un déficit de pion ; cela évite la route du Fegatello.",
+          "11": "Ouvrez les lignes et contestez d5 avant que les Blancs n'achèvent leur développement.",
+          "13": "Reprenez vers le centre ; les pions abîmés achètent l'activité et la paire de fous."
         },
         "8": {
           "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
@@ -92,15 +90,6 @@
           "13": "Reprenez vers le centre ; les pions abîmés achètent l'activité et la paire de fous."
         },
         "9": {
-          "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
-          "3": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
-          "5": "Attaquez e4 et choisissez les Deux Cavaliers, en coupant l'ordre de coups Giuoco et Evans des Blancs.",
-          "7": "Répondez à l'attaque sur f7 en frappant le centre ; ne défendez jamais passivement.",
-          "9": "Chassez le fou et acceptez un déficit de pion ; cela évite la route du Fegatello.",
-          "11": "Ouvrez les lignes et contestez d5 avant que les Blancs n'achèvent leur développement.",
-          "13": "Reprenez vers le centre ; les pions abîmés achètent l'activité et la paire de fous."
-        },
-        "10": {
           "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
           "3": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
           "5": "Attaquez e4 et choisissez les Deux Cavaliers, en coupant l'ordre de coups Giuoco et Evans des Blancs.",
@@ -126,6 +115,15 @@
           "8": "Les Blancs chargent d4 et acceptent un cavalier dame bloqué comme prix à payer.",
           "10": "Les Blancs mettent le roi à l'abri avant d'ouvrir le centre."
         },
+        "3": {
+          "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
+          "2": "Les Blancs visent f7 avant de décider si Nf3 doit venir ensuite.",
+          "4": "Les Blancs attaquent e5 et préparent l'ordre de coups italien normal.",
+          "6": "Les Blancs chargent d4 et acceptent un cavalier dame bloqué comme prix à payer.",
+          "8": "Les Blancs frappent e5 et votre fou ensemble avant que vous n'acheviez votre développement.",
+          "10": "Les Blancs reprennent vers le centre et ouvrent la colonne e pour la pression.",
+          "12": "Les Blancs offrent e4 temporairement, en pari que le développement et les colonnes ouvertes comptent plus."
+        },
         "4": {
           "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
           "2": "Les Blancs visent f7 avant de décider si Nf3 doit venir ensuite.",
@@ -139,10 +137,11 @@
           "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
           "2": "Les Blancs visent f7 avant de décider si Nf3 doit venir ensuite.",
           "4": "Les Blancs attaquent e5 et préparent l'ordre de coups italien normal.",
-          "6": "Les Blancs chargent d4 et acceptent un cavalier dame bloqué comme prix à payer.",
-          "8": "Les Blancs frappent e5 et votre fou ensemble avant que vous n'acheviez votre développement.",
-          "10": "Les Blancs reprennent vers le centre et ouvrent la colonne e pour la pression.",
-          "12": "Les Blancs offrent e4 temporairement, en pari que le développement et les colonnes ouvertes comptent plus."
+          "6": "Les Blancs offrent un pion d'aile pour dévier votre fou et obtenir c3-d4 avec tempo.",
+          "8": "Les Blancs attaquent le fou et préparent la percée centrale d4.",
+          "10": "Les Blancs frappent e5 et votre fou ensemble avant que vous n'acheviez votre développement.",
+          "12": "Les Blancs roquent dans l'attaque et laissent le pion c3 comme appât.",
+          "14": "Les Blancs chassent le cavalier et espèrent vous maintenir sur la défensive."
         },
         "6": {
           "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
@@ -156,13 +155,12 @@
         },
         "7": {
           "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
-          "2": "Les Blancs visent f7 avant de décider si Nf3 doit venir ensuite.",
-          "4": "Les Blancs attaquent e5 et préparent l'ordre de coups italien normal.",
-          "6": "Les Blancs offrent un pion d'aile pour dévier votre fou et obtenir c3-d4 avec tempo.",
-          "8": "Les Blancs attaquent le fou et préparent la percée centrale d4.",
-          "10": "Les Blancs frappent e5 et votre fou ensemble avant que vous n'acheviez votre développement.",
-          "12": "Les Blancs roquent dans l'attaque et laissent le pion c3 comme appât.",
-          "14": "Les Blancs chassent le cavalier et espèrent vous maintenir sur la défensive."
+          "2": "Les Blancs attaquent e5 et préparent Bc4 sans perdre de temps.",
+          "4": "Les Blancs visent f7 et rêvent de c3-d4 ou d'un Ng5 rapide.",
+          "6": "Les Blancs attaquent f7 et espèrent que vous reprendrez négligemment vers le Fegatello.",
+          "8": "Les Blancs ouvrent le centre et invitent Nxd5, le coup dont le Fegatello a besoin.",
+          "10": "Les Blancs utilisent l'échec pour garder l'initiative et perturber votre aile dame.",
+          "12": "Les Blancs capturent dans votre position, en comptant garder un pion de plus."
         },
         "8": {
           "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
@@ -177,15 +175,6 @@
           "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
           "2": "Les Blancs attaquent e5 et préparent Bc4 sans perdre de temps.",
           "4": "Les Blancs visent f7 et rêvent de c3-d4 ou d'un Ng5 rapide.",
-          "6": "Les Blancs attaquent f7 et espèrent que vous reprendrez négligemment vers le Fegatello.",
-          "8": "Les Blancs ouvrent le centre et invitent Nxd5, le coup dont le Fegatello a besoin.",
-          "10": "Les Blancs utilisent l'échec pour garder l'initiative et perturber votre aile dame.",
-          "12": "Les Blancs capturent dans votre position, en comptant garder un pion de plus."
-        },
-        "10": {
-          "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
-          "2": "Les Blancs attaquent e5 et préparent Bc4 sans perdre de temps.",
-          "4": "Les Blancs visent f7 et rêvent de c3-d4 ou d'un Ng5 rapide.",
           "6": "Les Blancs frappent immédiatement, en comptant sur un développement rapide plutôt que sur un lent c3.",
           "8": "Les Blancs chassent votre cavalier et tentent de figer le centre avant votre contre-attaque.",
           "10": "Les Blancs clouent c6 et veulent que vous perdiez du temps à résoudre le clouage."
@@ -196,114 +185,28 @@
       "title": "Attaque le centre de l’Italienne",
       "intro": "L’Italienne paraît classique, mais son centre coûte du temps et son fou peut devenir une cible. Apprends quand prendre e4, quand rendre le matériel et pourquoi l’activité centrale bat la défense passive.",
       "steps": [
-        "L'Italien lent a un coût caché : c3 bloque le cavalier dame et d4 demande encore préparation. Pendant que les Blancs chargent le centre, vous terminez votre développement et préparez une contre-attaque.",
-        "Pourquoi les Noirs doivent-ils se battre au centre avant que les Blancs achèvent c3-d4 ?",
-        "Les Blancs viennent d'offrir le pion e pour la vitesse. Prenez-le avec la bonne pièce.",
-        "L'Evans est un échange : les Blancs donnent un pion pour la vitesse. Votre tâche n'est pas de garder chaque pion. C'est de riposter avant que l'avance de développement ne devienne une attaque.",
-        "Les Blancs ont roqué et veulent faire avancer le centre. Lancez la contre-attaque Evans.",
-        "Reconstruisez de mémoire la lutte du Giuoco et terminez sur la capture centrale.",
-        "Rappelez-vous le schéma anti-italien : pression sur e4, ouvrez le centre tant que les Blancs ne sont pas roqués, et utilisez d5 ou Na5 pour chasser le fou. La défense passive est ce que le système veut."
+        "L'Italien lent a un coût caché.",
+        "Prenez-le avec la bonne pièce.",
+        "L'Evans est un échange : les Blancs donnent un pion pour la vitesse.",
+        "Lancez la contre-attaque Evans.",
+        "Rappelez-vous le schéma anti-italien, pression sur e4."
       ],
       "why": {
-        "1": "c3-d4 est le rêve italien. Si cela reste sans opposition, les Blancs gagnent de l'espace, des diagonales ouvertes et un développement facile. Contrez tôt et le fou en c4 devient une cible au lieu d'un héros.",
-        "2": "Nxe4 ! est la contre-attaque centrale. Les Noirs gagnent le pion parce que les Blancs ont dépensé des coups sur c3 et d4 au lieu de roquer ; l'activité, et non la gourmandise, justifie la capture.",
-        "4": "Nf6 ! attaque e4 avant que les Blancs soient prêts. Si e5 chasse le cavalier, d5 ! contre-attaque le fou et ouvre la partie alors que les Blancs sont en retard de développement."
-      },
-      "options": {
-        "1": [
-          "Le centre italien est le plus fort avant que l'un ou l'autre camp ne se développe",
-          "Une fois d4 consolidé, les Blancs gagnent de l'espace et libèrent toutes leurs pièces",
-          "Les Noirs doivent toujours attaquer f2 avant le dixième coup"
-        ]
-      },
-      "notes": {
-        "5": {
-          "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
-          "3": "Imitez seulement parce que les Blancs se sont engagés tôt ; le fou vise f2 et invite la discussion Evans.",
-          "5": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
-          "7": "Développez-vous avec tempo : attaquez e4 avant que le centre d4 des Blancs ne soit sûr.",
-          "9": "Ouvrez le centre pendant que le roi blanc y est encore.",
-          "11": "Échec d'abord : forcez le cavalier blanc en c3 et interrompez un développement fluide.",
-          "13": "Prenez le pion central ; l'avance blanche est la justification, pas seulement la gourmandise."
-        }
-      },
-      "theirNotes": {
-        "5": {
-          "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
-          "2": "Les Blancs visent f7 avant de décider si Nf3 doit venir ensuite.",
-          "4": "Les Blancs attaquent e5 et préparent l'ordre de coups italien normal.",
-          "6": "Les Blancs chargent d4 et acceptent un cavalier dame bloqué comme prix à payer.",
-          "8": "Les Blancs frappent e5 et votre fou ensemble avant que vous n'acheviez votre développement.",
-          "10": "Les Blancs reprennent vers le centre et ouvrent la colonne e pour la pression.",
-          "12": "Les Blancs offrent e4 temporairement, en pari que le développement et les colonnes ouvertes comptent plus."
-        }
+        "1": "Nxe4 ! est la contre-attaque centrale. Les Noirs gagnent le pion parce que les Blancs ont dépensé des coups sur c3 et d4 au lieu de roquer ; l'activité, et non la gourmandise, justifie la capture.",
+        "3": "Nf6 ! attaque e4 avant que les Blancs soient prêts. Si e5 chasse le cavalier, d5 ! contre-attaque le fou et ouvre la partie alors que les Blancs sont en retard de développement."
       }
     },
     "beat-italian-2": {
       "title": "Les pièges de l’Italienne retournés",
       "intro": "Les joueurs d’Italienne vivent des trucs sur f7, de la vitesse de l’Evans et de l’espoir que tu prendras le matériel au mauvais moment. Apprends les signaux, les routes sûres et le contre-punch à la Traxler.",
       "steps": [
-        "Le Fegatello commence quand les Blancs invitent Nxd5. Cette reprise marche dans Nxf7 ou la pression d4. La route sûre est Na5 : chassez le fou et acceptez un jeu de pions dynamique.",
-        "Suivez de mémoire la route sûre anti-Fegatello. Remarquez chaque piège tendu par les Blancs.",
-        "Qu'est-ce qui doit alarmer les Noirs après exd5 dans les Deux Cavaliers ?",
-        "Le jeu à la Traxler est une contre-attaque pratique : après que les Blancs prennent f7, f2 devient la vraie faiblesse. Le coup d'ouverture est un pari, mais le motif tactique est essentiel.",
-        "Les Blancs ont pris le pion f7. Retourne l'attaque contre f2.",
-        "Le piège Evans, c'est la passivité. Si tu défends le pion de plus coup après coup, l'avance de développement des Blancs devient réelle. Contre-attaque e4 et utilise d5 pour rendre le pion à tes conditions.",
-        "Répète de mémoire la voie sûre Evans, y compris la contre-attaque centrale.",
-        "Le signal d'alarme commun, c'est la vitesse. Quand les Blancs offrent du matériel pour ouvrir les lignes, demande-toi si tu peux frapper le centre, rendre le matériel ou attaquer f2. Ne réponds jamais à un gambit dynamique par une défense passive."
+        "Le Fegatello commence quand les Blancs invitent Nxd5.",
+        "Le jeu à la Traxler est une contre-attaque pratique, après que les Blancs prennent f7.",
+        "Retourne l'attaque contre f2.",
+        "Le signal d'alarme commun, c'est la vitesse."
       ],
       "why": {
-        "2": "Après exd5 la position est ouverte et f7 est faible. Une reprise routinière peut marcher dans le Fegatello. Le contre-jeu et la chasse au fou comptent plus que la restitution immédiate du matériel.",
-        "4": "Bxf2+ ! entraîne le roi vers l'avant. Après Kxf2, Nxe4+ regagne le matériel avec échec tandis que le roi blanc reste au centre. C'est le motif de contre-attaque Traxler."
-      },
-      "options": {
-        "2": [
-          "Les Blancs ont rendu f7 et la colonne e ouverte plus importants que le pion",
-          "Le cavalier f6 est attaqué par deux pions et doit reculer tout de suite",
-          "Les Blancs menacent un échange de dames immédiat qui tue tout le jeu noir"
-        ]
-      },
-      "notes": {
-        "1": {
-          "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
-          "3": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
-          "5": "Attaquez e4 et choisissez les Deux Cavaliers, en coupant l'ordre de coups Giuoco et Evans des Blancs.",
-          "7": "Répondez à l'attaque sur f7 en frappant le centre ; ne défendez jamais passivement.",
-          "9": "Chassez le fou et acceptez un déficit de pion ; cela évite la route du Fegatello.",
-          "11": "Ouvrez les lignes et contestez d5 avant que les Blancs n'achèvent leur développement.",
-          "13": "Reprenez vers le centre ; les pions abîmés achètent l'activité et la paire de fous."
-        },
-        "6": {
-          "1": "Prenez votre part du centre avant que les Blancs n'y installent un deuxième pion.",
-          "3": "Imitez seulement parce que les Blancs se sont engagés tôt ; le fou vise f2 et invite la discussion Evans.",
-          "5": "Développez-vous vers le centre et défendez e5 ; ne courez pas encore après des fantômes.",
-          "7": "Acceptez le pion et obligez les Blancs à prouver que le développement vaut le matériel.",
-          "9": "Gardez le fou actif en dehors de la chaîne de pions et laissez c6 libre pour le cavalier.",
-          "11": "Ouvrez le centre pendant que le roi blanc y est encore.",
-          "13": "Contre-attaquez immédiatement par e4 ; la défense passive est exactement ce que souhaite l'Evans.",
-          "15": "Répondez à la poussée de pion par une contre-attaque centrale, libérant votre jeu avec tempo."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
-          "2": "Les Blancs attaquent e5 et préparent Bc4 sans perdre de temps.",
-          "4": "Les Blancs visent f7 et rêvent de c3-d4 ou d'un Ng5 rapide.",
-          "6": "Les Blancs attaquent f7 et espèrent que vous reprendrez négligemment vers le Fegatello.",
-          "8": "Les Blancs ouvrent le centre et invitent Nxd5, le coup dont le Fegatello a besoin.",
-          "10": "Les Blancs utilisent l'échec pour garder l'initiative et perturber votre aile dame.",
-          "12": "Les Blancs capturent dans votre position, en comptant garder un pion de plus."
-        },
-        "6": {
-          "0": "Les Blancs revendiquent le centre et ouvrent leurs deux fous, en comptant sur un développement rapide.",
-          "2": "Les Blancs visent f7 avant de décider si Nf3 doit venir ensuite.",
-          "4": "Les Blancs attaquent e5 et préparent l'ordre de coups italien normal.",
-          "6": "Les Blancs offrent un pion d'aile pour dévier votre fou et obtenir c3-d4 avec tempo.",
-          "8": "Les Blancs attaquent le fou et préparent la percée centrale d4.",
-          "10": "Les Blancs frappent e5 et votre fou ensemble avant que vous n'acheviez votre développement.",
-          "12": "Les Blancs roquent dans l'attaque et laissent le pion c3 comme appât.",
-          "14": "Les Blancs chassent le cavalier et espèrent vous maintenir sur la défensive."
-        }
+        "2": "Bxf2+ ! entraîne le roi vers l'avant. Après Kxf2, Nxe4+ regagne le matériel avec échec tandis que le roi blanc reste au centre. C'est le motif de contre-attaque Traxler."
       }
     }
   },

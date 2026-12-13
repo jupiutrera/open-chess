@@ -4,181 +4,75 @@
       "title": "L’Inglese: controllo senza impegno",
       "intro": "L’Inglese attacca il centro dalla fascia. Scopri perché d5 conta, perché …e5 è una Siciliana rovesciata e come si combinano le strutture flessibili.",
       "steps": [
-        "c4 non occupa il centro: lo controlla. Il pedone attacca d5 mentre il Bianco aspetta di vedere quale struttura sceglie il Nero prima di impegnare i pedoni centrali.",
-        "Perché scegliere 1.c4 invece di un pedone centrale immediato?",
-        "Dopo …e5 stai giocando una Siciliana con un tempo in più: immagina che il pedone nero e5 sia il tuo “pedone c5” a colori invertiti. Quel tempo è il tuo vantaggio.",
+        "c4 controlla il centro; d5 è la casa da un milione.",
         "Il Nero sfida subito il tuo pedone di fascia nel centro. Rispondi con la cattura tematica.",
-        "L’alfiere g2 entra nella lotta per d5 senza spendere un pedone centrale. Da g2 sorveglia anche e4 e la grande diagonale.",
-        "Entrambi i cavalli aiutano: Nc3 e Nf3 attaccano d5. In altre linee il cavallo di re va in e2, conservando idee di pedone f ed evitando inchiodature.",
-        "Perché d5 è la casa milionaria dell’Inglese?",
-        "Il muro Botvinnik: pedoni c4, d3 ed e4, alfiere g2, cavallo spesso in e2. È lento, ma blocca d5 e lascia il Bianco libero di espandersi.",
-        "Il prezzo della flessibilità è …c5: il Nero può copiarti. La simmetria non fa paura, ma devi usare il tempo extra per rompere per primo.",
-        "Ricostruisci la lotta dell'Inglese per d5 dalla prima mossa fino al completamento del cambio centrale.",
-        "Il Nero ha ripreso in d5 con il cavallo. Completa lo schieramento con l'alfiere che mantiene la pressione."
+        "Il Nero ha ripreso in d5 con il cavallo. Completa lo schieramento con l'alfiere che mantiene la pressione.",
+        "La lotta per d5 vinta: Ag2 mantiene la pressione."
       ],
       "why": {
-        "1": "L’Inglese è un’arma di ordine di mosse. Il Bianco può entrare in strutture di d4, restare nella Siciliana rovesciata o scegliere Botvinnik dopo aver visto la risposta nera.",
-        "3": "cxd5 è l’Inglese al lavoro: il tuo pedone di fascia si cambia con un pedone centrale. Il Nero deve giustificare la ripresa mentre il Bianco continua a sviluppare.",
-        "6": "Tutto il sistema punta su d5. Se il Bianco la occupa o controlla, il centro nero perde libertà; se il Nero la assicura, nasce una vera lotta di Siciliana rovesciata.",
-        "10": "Bg2! completa il fianchetto e attacca immediatamente d5 dalla grande diagonale. L'Inglese funziona perché ogni pezzo partecipa alla stessa conversazione centrale."
+        "1": "cxd5 è l’Inglese al lavoro: il tuo pedone di fascia si cambia con un pedone centrale. Il Nero deve giustificare la ripresa mentre il Bianco continua a sviluppare.",
+        "2": "Bg2! completa il fianchetto e attacca immediatamente d5 dalla grande diagonale. L'Inglese funziona perché ogni pezzo partecipa alla stessa conversazione centrale."
       },
-      "options": {
-        "1": [
-          "Mantiene flessibilità di ordine e rende meno utile la preparazione nera",
-          "Scoraggia del tutto ...e5, quindi il Nero deve accettare uno schieramento passivo",
-          "Guadagna più spazio centrale di quanto farebbero 1.d4 o 1.e4 nella stessa posizione"
-        ],
-        "6": [
-          "Il primo pedone, entrambi i cavalli e l’alfiere g2 possono lottare per essa",
-          "I pezzi neri non possono raggiungere d5, quindi il Bianco può occuparla con calma",
-          "È soprattutto un avamposto per la donna bianca, per premere su f7 in seguito"
-        ]
-      },
-      "notes": {
-        "9": {
-          "0": "c4 controlla d5 dall'ala.",
-          "2": "Nc3 sviluppa e attacca d5.",
-          "4": "g3 prepara l'alfiere dell'Inglese.",
-          "6": "cxd5 cambia il pedone laterale con un pedone centrale.",
-          "8": "Bg2 mantiene la pressione sul cavallo e sulla grande diagonale."
-        }
-      },
-      "theirNotes": {
-        "9": {
-          "1": "Il Nero occupa il centro come in una Siciliana, ma ti regala il tempo in più; Nc3 attacca d5.",
-          "3": "Il Nero sviluppa mantenendo flessibilità, ma ritarda l'occupazione del centro; g3 prepara l'alfiere che metterà pressione.",
-          "5": "Il Nero occupa direttamente il centro, ma lascia che il tuo pedone laterale cambi in salita; cxd5 accetta il cambio.",
-          "7": "Il Nero riprende con un pezzo ed evita di esporre la donna, ma il cavallo diventa un bersaglio; Bg2 lo pressa."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "english-2": {
       "title": "Mediogiochi di Siciliana rovesciata",
       "intro": "Trasforma ora l’apertura flessibile in mediogioco: rotture centrali, espansione sul lato di donna, avamposto d5 e cura dell’alfiere in fianchetto.",
       "steps": [
-        "Il Nero si è sviluppato attivamente ma ha lasciato il re al centro. Nella Siciliana rovesciata, un d4 tempestivo trasforma spesso il tempo extra in linee aperte.",
+        "Siciliana invertita: il tempo in più apre le linee — colpisci d4 prima.",
         "Colpisci prima che il Nero arrocchi e completi la struttura.",
-        "Contro strutture simmetriche, il piano classico è Rb1, a3 e b4. Non attacchi il re: compri spazio e costringi il pedone c nero a dichiararsi.",
         "Usa la leva preparata prima che il Nero finisca di copiare la struttura.",
-        "L’idea …Qd7–…Bh3 vuole cambiare il tuo alfiere più forte. La risposta tranquilla è Re1: dopo …Bh3, Bh1 nasconde l’alfiere e lo mantiene vivo.",
-        "Perché Bh1 è a volte meglio che cambiare in h3?",
         "Il Nero inchioda il cavallo in c3. Usa la casa per cui tutta la tua apertura ha combattuto.",
-        "Perché preparare b4 con Rb1 e a3 invece di spingerlo alla cieca?",
-        "Gioca dalla prima mossa fino alla posizione di Siciliana rovesciata in cui d4 è la rottura chiave.",
-        "Il Nero ha finalmente giocato …Bh3 per cambiare il tuo alfiere mostruoso. Preserva l'anima dell'Inglese."
+        "Il Nero ha finalmente giocato …Bh3 per cambiare il tuo alfiere mostruoso. Preserva l'anima dell'Inglese.",
+        "Ah1 salva l’alfiere: il mostro di g2 sopravvive."
       ],
       "why": {
         "1": "d4 sfida e5 mentre il re nero è ancora in e8. Se il centro si apre, ogni pezzo bianco sviluppato guadagna spazio e gli alfieri neri diventano bersagli.",
-        "3": "b4 è il senso di Rb1 e a3. Il Nero deve cambiare, indietreggiare o permettere b5; ogni risposta concede colonna, controllo centrale o spazio.",
-        "5": "L’alfiere in fianchetto è spesso il pezzo minore più prezioso del sistema. Se il Nero spende due mosse senza riuscire a cambiarlo, il Bianco guadagna tempo.",
-        "6": "Nd5 ignora l’inchiodatura perché il cavallo stesso diventa la minaccia. Attacca b4, guarda c7 e chiede che cosa abbia ottenuto l’uscita dell’alfiere.",
-        "7": "Una leva pedonale funziona meglio quando i pezzi dietro ne beneficiano. Rb1 si attiva dopo i cambi e a3 impedisce che b4 venga cacciato o preso gratis.",
-        "9": "Bh1! sembra umile ma mantiene in vita l'alfiere della grande diagonale. Il Nero ha speso due mosse per preparare un cambio e non ottiene nulla, mentre la tua pressione rimane."
+        "2": "b4 è il senso di Rb1 e a3. Il Nero deve cambiare, indietreggiare o permettere b5; ogni risposta concede colonna, controllo centrale o spazio.",
+        "3": "Nd5 ignora l’inchiodatura perché il cavallo stesso diventa la minaccia. Attacca b4, guarda c7 e chiede che cosa abbia ottenuto l’uscita dell’alfiere.",
+        "4": "Bh1! sembra umile ma mantiene in vita l'alfiere della grande diagonale. Il Nero ha speso due mosse per preparare un cambio e non ottiene nulla, mentre la tua pressione rimane."
       },
-      "options": {
-        "5": [
-          "L’alfiere g2 controlla centro e grande diagonale, quindi conservarlo mantiene la pressione",
-          "Dopo il cambio in h3 la donna nera ricattura e avvia un rapido attacco di matto sulle case chiare",
-          "Ritirarsi in h1 libera g2 per il re, ed è questa l’idea principale per evitare il cambio"
-        ],
-        "7": [
-          "La torre usa la colonna b aperta e il pedone a protegge il pedone b avanzato",
-          "La torre in b1 esce dalla grande diagonale dell’alfiere nero in g7 prima che si apra la colonna b",
-          "a3 serve soprattutto a impedire ...Cb4, e b4 in sé è solo un’aggiunta facoltativa"
-        ]
-      },
-      "notes": {
-        "8": {
-          "0": "c4 controlla d5 dall'ala.",
-          "2": "Nc3 sviluppa e attacca d5.",
-          "4": "g3 prepara l'alfiere dell'Inglese.",
-          "6": "Bg2 contende la grande diagonale.",
-          "8": "e3 prepara la rottura centrale d4.",
-          "10": "Nge2 sviluppa senza bloccare l'alfiere."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "1": "Il Nero occupa il centro come in una Siciliana, ma ti regala il tempo in più; Nc3 attacca d5.",
-          "3": "Il Nero sviluppa mantenendo flessibilità, ma ritarda l'occupazione del centro; g3 prepara l'alfiere che metterà pressione.",
-          "5": "Il Nero sviluppa naturalmente e sostiene e5, ma lascia d5 debole; Bg2 aumenta la pressione.",
-          "7": "Il Nero sviluppa attivamente verso f2, ma impegna l'alfiere prima dell'arrocco; e3 sostiene con calma d4.",
-          "9": "Il Nero protegge e5 e apre l'alfiere in c8, ma resta compresso; Nge2 mantiene la tua posizione elastica.",
-          "11": "Il Nero sviluppa attivamente e punta c2, ma il re è ancora al centro; d4 apre linee contro di esso."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "english-3": {
       "title": "Trappole e controllo tattico inglese",
       "intro": "L’Inglese punisce il gioco automatico: riprese distratte in d5, spinte premature e copie cieche incontrano colpi tattici concreti.",
       "steps": [
-        "La geometria centrale conta. Il tuo cavallo c3 attacca già d5, quindi il Nero deve riprendere con attenzione; la donna non è automaticamente sicura lì.",
+        "Controllo prima: d5 ed e4 — la tattica segue la geometria.",
         "Il Nero ha ripreso in d5 con la donna senza guardare il cavallo. Puniscilo.",
         "Il Nero ha spinto …e4 prima dello sviluppo. Scegli il salto di cavallo che continua ad attaccarlo.",
         "Il Nero cerca di salvare il pedone troppo avanzato con …d5. Elimina il supporto.",
         "Il Nero copia l’espansione e spinge …b5. Mostra perché il tuo pedone c stava aspettando.",
-        "Perché copiare ciecamente fallisce nell’Inglese simmetrica?",
-        "La regola pratica è semplice: ogni tattica inglese nasce dal controllo. Sorveglia d5 ed e4, poi punisci solo quando la mossa automatica crea una debolezza concreta.",
-        "Ricostruisci il cambio centrale dalla prima mossa finché il Nero riprende incautamente con la donna.",
-        "Il Nero ha riconquistato il cavallo ma ci ha rimesso la donna. Sfrutta il vantaggio prima che la posizione si stabilizzi."
+        "Il Nero ha riconquistato il cavallo ma ci ha rimesso la donna. Sfrutta il vantaggio prima che la posizione si stabilizzi.",
+        "Controllo pagato: donna vinta, vantaggio in mano."
       ],
       "why": {
-        "1": "Nxd5 vince la donna nera; anche se il cavallo può riprendere, il Nero ha cambiato donna per cavallo. Ecco perché d5 è la casa inglese.",
+        "1": "Cxd5 vince la donna: ricatturare scambia solo donna per cavallo. d5 è la casa inglese: i tuoi pezzi miravano lì per primi.",
         "2": "Ng5 si sposta ma attacca e4 e mantiene minacce tattiche. Il pedone nero è troppo esteso, non forte, e d3 o la pressione di Nc3 arriva dopo.",
         "3": "cxd5 vince la battaglia centrale. Il pedone e4 resta esposto e il cavallo nero sarà cacciato su case passive dopo la ripresa.",
         "4": "cxb5 prende semplicemente il pedone: il Nero ha dimenticato l’influenza del pedone di fascia. Lo spazio “gratuito” costa spesso materiale nell’Inglese.",
-        "5": "Copiare non cancella il vantaggio del tratto. Il Bianco sceglie per primo il momento di b4, d4 o e4, e la struttura copiata diventa un bersaglio fisso.",
-        "8": "Qb3! sviluppa con un doppio attacco su d5 e b7. Dopo aver vinto la donna per un cavallo, il gioco attivo dei pezzi impedisce al Nero di organizzare una difesa."
+        "5": "Qb3! sviluppa con un doppio attacco su d5 e b7. Dopo aver vinto la donna per un cavallo, il gioco attivo dei pezzi impedisce al Nero di organizzare una difesa."
       },
-      "options": {
-        "5": [
-          "Il tempo extra permette al Bianco di rompere per primo e trasformare le copie in bersagli",
-          "La simmetria consegna l’iniziativa al Nero perché il secondo giocatore può reagire a ogni mossa",
-          "I pedoni speculari chiudono troppo la posizione, così nessuna delle due parti può creare vero gioco"
-        ]
-      },
-      "notes": {
-        "7": {
-          "0": "c4 controlla d5 dall'ala.",
-          "2": "Nc3 sviluppa e attacca d5.",
-          "4": "g3 prepara l'alfiere dell'Inglese.",
-          "6": "cxd5 mette alla prova il modo in cui il Nero riprende."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "1": "Il Nero occupa il centro come in una Siciliana, ma ti regala il tempo in più; Nc3 attacca d5.",
-          "3": "Il Nero sviluppa mantenendo flessibilità, ma ritarda l'occupazione del centro; g3 prepara l'alfiere che metterà pressione.",
-          "5": "Il Nero occupa direttamente il centro, ma lascia che il tuo pedone laterale cambi in salita; cxd5 accetta il cambio.",
-          "7": "Il Nero riprende di donna per velocità, ma dimentica che il tuo cavallo attacca già d5; Nxd5 vince tutto."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "english-setup": {
       "title": "Costruisci l'Inglese dalla prima mossa",
       "intro": "L'Inglese cambia forma a seconda della prima risposta del Nero. Costruisci ogni versione da solo: guidato, poi a memoria, poi attraverso le cinque risposte che incontri più spesso.",
       "steps": [
-        "Contro …e5 questa è la casa flessibile dell'Inglese: cavallo c3, alfiere g2, cavallo e2, re al sicuro. Imparala giocando ogni mossa da solo.",
+        "Casa inglese: Cc3, Ag2, Ce2, re al sicuro — flessibile prima di tutto.",
         "Gioca lo schieramento principale da Siciliana rovesciata contro …e5, guidato mossa per mossa.",
         "Ora ricostruisci a memoria lo schieramento contro …e5.",
-        "Perché l'Inglese inizia con il pedone laterale c4?",
         "Il Nero copia con …c5. Segui lo schieramento guidato di Botvinnik.",
         "Ripeti a memoria lo schieramento dell'Inglese simmetrica.",
         "Il Nero inizia con il flessibile …Nf6. A memoria, rispondi al piano di fianchetto.",
         "Il Nero sceglie …e6 e …d5. A memoria, cambia e occupa il centro.",
         "Il Nero gioca subito …d5. A memoria, punisci la ripresa prematura con la donna.",
-        "Hai costruito cinque forme dell'Inglese. La prima mossa non cambia mai; dopo scegli uno sviluppo flessibile contro …e5, il muro di Botvinnik contro chi copia, e i cambi centrali quando il Nero si impegna."
+        "Cinque forme: c4 sempre, poi adattati al centro nero."
       ],
-      "why": {
-        "3": "Il pedone c funziona come un pedone centrale telecomandato. Il Bianco prima scopre la struttura del Nero, poi sceglie d4, e4 o un puro attacco laterale."
-      },
-      "options": {
-        "3": [
-          "Lotta per d5 mantenendo i pedoni centrali del Bianco non impegnati",
-          "Mira a guadagnare spazio sul lato di donna con b4-b5 prima di sviluppare i pezzi",
-          "Vincola il Bianco a un gioco chiuso e posizionale ed esclude d4"
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "0": "c4 controlla d5 senza impegnare un pedone centrale.",
@@ -198,6 +92,16 @@
           "10": "Nge2 sviluppa senza bloccare l'alfiere o il pedone f.",
           "12": "Arrocca prima di aprire il centro."
         },
+        "3": {
+          "0": "c4 controlla d5 dall'ala.",
+          "2": "Nc3 sviluppa verso il centro.",
+          "4": "g3 prepara l'alfiere dell'Inglese.",
+          "6": "Bg2 controlla la grande diagonale.",
+          "8": "e4 forma la morsa di Botvinnik su d5.",
+          "10": "Nge2 mantiene liberi l'alfiere e il pedone f.",
+          "12": "d3 completa il solido muro c4–d3–e4.",
+          "14": "Arrocca, poi espanditi su una delle due ali."
+        },
         "4": {
           "0": "c4 controlla d5 dall'ala.",
           "2": "Nc3 sviluppa verso il centro.",
@@ -210,16 +114,6 @@
         },
         "5": {
           "0": "c4 controlla d5 dall'ala.",
-          "2": "Nc3 sviluppa verso il centro.",
-          "4": "g3 prepara l'alfiere dell'Inglese.",
-          "6": "Bg2 controlla la grande diagonale.",
-          "8": "e4 forma la morsa di Botvinnik su d5.",
-          "10": "Nge2 mantiene liberi l'alfiere e il pedone f.",
-          "12": "d3 completa il solido muro c4–d3–e4.",
-          "14": "Arrocca, poi espanditi su una delle due ali."
-        },
-        "6": {
-          "0": "c4 controlla d5 dall'ala.",
           "2": "Nc3 sviluppa senza rivelare il centro.",
           "4": "g3 risponde al fianchetto con il tuo alfiere.",
           "6": "Bg2 contende la grande diagonale.",
@@ -227,7 +121,7 @@
           "10": "Nge2 mantiene vive le idee di f4.",
           "12": "d3 completa il muro prima dell'espansione."
         },
-        "7": {
+        "6": {
           "0": "c4 controlla d5 dall'ala.",
           "2": "Nc3 sviluppa e sorveglia d5.",
           "4": "Quando il Nero si impegna con …d5, cambia il tuo pedone laterale con esso.",
@@ -235,7 +129,7 @@
           "8": "Bg5 sviluppa con pressione sul cavallo.",
           "10": "e3 sostiene d4 e completa la struttura solida."
         },
-        "8": {
+        "7": {
           "0": "c4 controlla d5 dall'ala.",
           "2": "cxd5 fa sì che il pedone laterale si cambi con un pedone centrale.",
           "4": "Nc3 attacca la donna esposta sviluppando.",
@@ -262,6 +156,16 @@
           "9": "Il Nero protegge e5 e apre l'alfiere in c8, ma resta compresso; Nge2 mantiene la tua posizione elastica.",
           "11": "Il Nero mette in sicurezza il re prima che la tensione centrale esploda, ma ti lascia la prima scelta; arrocca anche tu."
         },
+        "3": {
+          "1": "Il Nero copia la tua pressione sul fianco e contesta d4, ma imita senza il vantaggio del tratto; Nc3 sviluppa per primo.",
+          "3": "Il Nero sviluppa verso d4 e mantiene la simmetria, ma copia passivamente; g3 prepara la tua pressione sulla grande diagonale.",
+          "5": "Il Nero costruisce lo stesso fianchetto e ritarda lo scontro centrale; Bg2 lo affronta sulla diagonale.",
+          "7": "Il Nero completa lo specchio e controlla d4, ma continua a reagire; e4 rivendica la morsa di Botvinnik.",
+          "9": "Il Nero sostiene le idee di …e5 e apre l'alfiere, ma resta indietro in spazio; Nge2 preserva la flessibilità.",
+          "11": "Il Nero occupa spazio centrale e copia la tua morsa, ma crea un bersaglio fisso; d3 completa il tuo muro.",
+          "13": "Il Nero sviluppa copiando la rotta del tuo cavallo, ma resta reattivo; l'arrocco finisce per primo.",
+          "15": "Il Nero arrocca nella struttura simmetrica, ma non ha un piano indipendente; il tuo tempo in più sceglie la rottura."
+        },
         "4": {
           "1": "Il Nero copia la tua pressione sul fianco e contesta d4, ma imita senza il vantaggio del tratto; Nc3 sviluppa per primo.",
           "3": "Il Nero sviluppa verso d4 e mantiene la simmetria, ma copia passivamente; g3 prepara la tua pressione sulla grande diagonale.",
@@ -273,16 +177,6 @@
           "15": "Il Nero arrocca nella struttura simmetrica, ma non ha un piano indipendente; il tuo tempo in più sceglie la rottura."
         },
         "5": {
-          "1": "Il Nero copia la tua pressione sul fianco e contesta d4, ma imita senza il vantaggio del tratto; Nc3 sviluppa per primo.",
-          "3": "Il Nero sviluppa verso d4 e mantiene la simmetria, ma copia passivamente; g3 prepara la tua pressione sulla grande diagonale.",
-          "5": "Il Nero costruisce lo stesso fianchetto e ritarda lo scontro centrale; Bg2 lo affronta sulla diagonale.",
-          "7": "Il Nero completa lo specchio e controlla d4, ma continua a reagire; e4 rivendica la morsa di Botvinnik.",
-          "9": "Il Nero sostiene le idee di …e5 e apre l'alfiere, ma resta indietro in spazio; Nge2 preserva la flessibilità.",
-          "11": "Il Nero occupa spazio centrale e copia la tua morsa, ma crea un bersaglio fisso; d3 completa il tuo muro.",
-          "13": "Il Nero sviluppa copiando la rotta del tuo cavallo, ma resta reattivo; l'arrocco finisce per primo.",
-          "15": "Il Nero arrocca nella struttura simmetrica, ma non ha un piano indipendente; il tuo tempo in più sceglie la rottura."
-        },
-        "6": {
           "1": "Il Nero sviluppa in modo flessibile ma non rivendica il centro; Nc3 sviluppa senza rivelare il tuo piano.",
           "3": "Il Nero prepara il fianchetto sul lato di re, ma rinuncia alla presenza centrale immediata; g3 contesta la stessa diagonale.",
           "5": "Il Nero controlla d4 da lontano ma non ha un centro di pedoni; Bg2 contesta la grande diagonale.",
@@ -290,14 +184,14 @@
           "9": "Il Nero sostiene …e5 restando compatto, ma accetta poco spazio; Nge2 lascia f4 libera.",
           "11": "Il Nero conquista finalmente spazio centrale, ma blocca l'alfiere g7; d3 completa il tuo muro prima dell'espansione."
         },
-        "7": {
+        "6": {
           "1": "Il Nero prepara …d5 e mantiene un centro solido, ma blocca l'alfiere di c8; Nc3 controlla d5.",
           "3": "Il Nero occupa direttamente il centro, ma lascia che il tuo pedone laterale cambi in salita; cxd5 accetta il cambio.",
           "5": "Il Nero ristabilisce il materiale e mantiene un pedone centrale, ma apre linee; d4 ora occupa il centro.",
           "7": "Il Nero sviluppa e mantiene solidità, ma rivela la struttura; Bg5 inchioda prima che la posizione si stabilizzi.",
           "9": "Il Nero rompe l'inchiodatura e prepara l'arrocco, ma difende invece di contrattaccare; e3 consolida il tuo centro."
         },
-        "8": {
+        "7": {
           "1": "Il Nero risponde al pedone laterale con il centro, ma concede un cambio favorevole; cxd5 lo elimina.",
           "3": "Il Nero recupera materiale con la donna, ma la espone troppo presto; Nc3 attacca sviluppando.",
           "5": "Il Nero mantiene la donna attiva e punta c3, ma spende un'altra mossa su di essa; Nf3 sviluppa liberamente.",

@@ -1553,20 +1553,28 @@
       "gym-streak-15": "Acierta 15 veces seguidas dentro de una ronda",
       "gym-score-20": "Consigue 20 o más en una sola ronda del gimnasio",
       "gym-days-3": "Entrena en el gimnasio de notación 3 días seguidos",
-      "gym-days-7": "Entrena en el gimnasio de notación 7 días seguidos"
+      "gym-days-7": "Entrena en el gimnasio de notación 7 días seguidos",
+      "underpromotion": "Promociona un peón a caballo, torre o alfil en lugar de dama",
+      "queen-promotions-10": "Promociona 10 peones a damas",
+      "queen-promotions-50": "Promociona 50 peones a damas"
     },
     "stats": {
       "games": "Partidas jugadas",
       "lessons": "Lecciones hechas",
       "level": "Nivel",
-      "streak": "Racha de días"
+      "streak": "Racha de días",
+      "queens": "Promociones a dama",
+      "underpromotions": "Promociones menores"
     },
     "gym-first-round": "Primera ronda del gimnasio",
     "gym-perfect-run": "Ronda perfecta del gimnasio",
     "gym-streak-15": "15 aciertos seguidos",
     "gym-score-20": "20 en una ronda",
     "gym-days-3": "3 días seguidos entrenando",
-    "gym-days-7": "Una semana de gimnasio"
+    "gym-days-7": "Una semana de gimnasio",
+    "underpromotion": "¡Promoción menor!",
+    "queen-promotions-10": "Creador de damas ×10",
+    "queen-promotions-50": "Creador de damas ×50"
   },
   "notation": {
     "title": "Gimnasio de notación",

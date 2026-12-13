@@ -1,281 +1,185 @@
 {
- "lessons": {
-  "beat-catalan-setup": {
-   "title": "Contrasta la Catalana fin dalla prima mossa",
-   "intro": "La Catalana è un sistema in fianchetto: il Bianco cede c4 per aprire la diagonale lunga. La tua risposta: prendi il pedone, restituiscilo alle tue condizioni e cambia l'alfiere in g2 con ...Ac6",
-   "steps": [
-    "La tipica posizione della Catalana: hai accettato c4, sviluppato in sicurezza e il tuo alfiere in c6 combatte l'alfiere in g2 del Bianco. Il Bianco ha spazio; tu hai la struttura più sana e la spinta ...c5",
-    "Gioca la variante principale della Catalana aperta. Segui le idee: accetta c4, arrocca, poi combatte sulla diagonale lunga",
-    "La Catalana aperta a memoria",
-    "Perché il Nero gioca ...a6 prima di ...b5?",
-    "Il Bianco gioca Cf3 per primo. Funziona la stessa ricetta: ...d5, ...Ae7, arrocco, poi ...dxc4",
-    "La Catalana con Cf3 per primo a memoria",
-    "Il Bianco gioca a4 per fermare ...b5. A memoria: colpisci il centro con ...c5",
-    "Il Bianco salta in e5. A memoria: ...Cc6, e la colonna b aperta è il tuo compenso",
-    "Quattro modi, una sola regola: accetta c4, sviluppa e combatti sulla diagonale lunga. Se il Bianco ferma ...b5, colpisci il centro con ...c5. Se il Bianco salta in e5, cambia e usa la colonna b."
-   ],
-   "why": {
-    "3": "...a6 sostiene ...b5 e lascia al pedone c4 una casa di ritirata se l'a4 del Bianco lo indebolisce. Senza ...a6, ...b5 può essere contrastato da a4 e la catena di pedoni si sgretola"
-   },
-   "options": {
-    "3": [
-     "Prepara ...b5 e dà al pedone c4 una casa di ritirata",
-     "Libera a6 alla torre, che poi può spostarsi lungo la sesta traversa",
-     "È una mossa d'attesa che costringe il Bianco a muovere prima la donna"
-    ]
-   },
-   "notes": {
-    "1": {
-     "1": "Sviluppa e tieni il centro flessibile. Contro la Catalana devi decidere presto: prendere c4 o restare solido",
-     "3": "Libera l'alfiere in f8 e prepara ...d5. La diagonale lunga della Catalana è il vero campo di battaglia",
-     "5": "Rivendica il centro. La disposizione del Bianco con g3 e Ag2 mira alla catena di pedoni, quindi rendila concreta",
-     "7": "Accetta il pedone. Il Bianco lo riprenderà, ma la ripresa costa tempi e apre i tuoi piani ...b5 e ...c5",
-     "9": "Solido e flessibile. ...Ab4+ è più tagliente, ma ...Ae7 mantiene il re al sicuro e sostiene ...c5",
-     "11": "Il re al sicuro prima che il centro si apra. La donna del Bianco si dirige verso c2, quindi non tardare",
-     "13": "Prepara ...b5 e lascia al pedone c4 una casa di ritirata. Questo è il piano standard della Catalana aperta",
-     "15": "L'alfiere si dirige verso c6 per contrastare l'alfiere in g2 del Bianco. Non lasciarlo passivo in c8",
-     "17": "Cambia l'alfiere della diagonale lunga. Scompare il principale pezzo d'attacco del Bianco e la tua spinta ...c5 acquista forza"
+  "lessons": {
+    "beat-catalan-setup": {
+      "title": "Contrasta la Catalana fin dalla prima mossa",
+      "intro": "La Catalana è un sistema in fianchetto: il Bianco cede c4 per aprire la diagonale lunga. La tua risposta: prendi il pedone, restituiscilo alle tue condizioni e cambia l'alfiere in g2 con ...Ac6",
+      "steps": [
+        "La tipica posizione della Catalana, hai accettato c4.",
+        "Gioca la variante principale della Catalana aperta.",
+        "La Catalana aperta a memoria",
+        "Il Bianco gioca Cf3 per primo.",
+        "La Catalana con Cf3 per primo a memoria",
+        "Il Bianco gioca a4 per fermare ...b5.",
+        "Il Bianco salta in e5.",
+        "Quattro modi, una sola regola: accetta c4, sviluppa e combatti sulla diagonale lunga."
+      ],
+      "notes": {
+        "1": {
+          "1": "Sviluppa e tieni il centro flessibile. Contro la Catalana devi decidere presto: prendere c4 o restare solido",
+          "3": "Libera l'alfiere in f8 e prepara ...d5. La diagonale lunga della Catalana è il vero campo di battaglia",
+          "5": "Rivendica il centro. La disposizione del Bianco con g3 e Ag2 mira alla catena di pedoni, quindi rendila concreta",
+          "7": "Accetta il pedone. Il Bianco lo riprenderà, ma la ripresa costa tempi e apre i tuoi piani ...b5 e ...c5",
+          "9": "Solido e flessibile. ...Ab4+ è più tagliente, ma ...Ae7 mantiene il re al sicuro e sostiene ...c5",
+          "11": "Il re al sicuro prima che il centro si apra. La donna del Bianco si dirige verso c2, quindi non tardare",
+          "13": "Prepara ...b5 e lascia al pedone c4 una casa di ritirata. Questo è il piano standard della Catalana aperta",
+          "15": "L'alfiere si dirige verso c6 per contrastare l'alfiere in g2 del Bianco. Non lasciarlo passivo in c8",
+          "17": "Cambia l'alfiere della diagonale lunga. Scompare il principale pezzo d'attacco del Bianco e la tua spinta ...c5 acquista forza"
+        },
+        "2": {
+          "1": "Sviluppa e tieni il centro flessibile. Contro la Catalana devi decidere presto: prendere c4 o restare solido",
+          "3": "Libera l'alfiere in f8 e prepara ...d5. La diagonale lunga della Catalana è il vero campo di battaglia",
+          "5": "Rivendica il centro. La disposizione del Bianco con g3 e Ag2 mira alla catena di pedoni, quindi rendila concreta",
+          "7": "Accetta il pedone. Il Bianco lo riprenderà, ma la ripresa costa tempi e apre i tuoi piani ...b5 e ...c5",
+          "9": "Solido e flessibile. ...Ab4+ è più tagliente, ma ...Ae7 mantiene il re al sicuro e sostiene ...c5",
+          "11": "Il re al sicuro prima che il centro si apra. La donna del Bianco si dirige verso c2, quindi non tardare",
+          "13": "Prepara ...b5 e lascia al pedone c4 una casa di ritirata. Questo è il piano standard della Catalana aperta",
+          "15": "L'alfiere si dirige verso c6 per contrastare l'alfiere in g2 del Bianco. Non lasciarlo passivo in c8",
+          "17": "Cambia l'alfiere della diagonale lunga. Scompare il principale pezzo d'attacco del Bianco e la tua spinta ...c5 acquista forza"
+        },
+        "3": {
+          "1": "Sviluppa e tieni il centro flessibile",
+          "3": "Rivendica il centro. Il Bianco non ha ancora fatto il fianchetto, quindi ...d5 è sicura",
+          "5": "Libera l'alfiere in f8 e prepara ...c5",
+          "7": "L'alfiere sostiene ...c5 e mantiene il re al sicuro",
+          "9": "Arrocca prima che il centro si apra",
+          "11": "Accetta subito il pedone: l'alfiere del Bianco è già impegnato in g2, quindi la ripresa costa un tempo",
+          "13": "Prepara ...b5 e lascia al pedone una casa di ritirata",
+          "15": "L'alfiere si dirige verso c6",
+          "17": "Cambia l'alfiere della diagonale lunga"
+        },
+        "4": {
+          "1": "Sviluppa e tieni il centro flessibile",
+          "3": "Rivendica il centro. Il Bianco non ha ancora fatto il fianchetto, quindi ...d5 è sicura",
+          "5": "Libera l'alfiere in f8 e prepara ...c5",
+          "7": "L'alfiere sostiene ...c5 e mantiene il re al sicuro",
+          "9": "Arrocca prima che il centro si apra",
+          "11": "Accetta subito il pedone: l'alfiere del Bianco è già impegnato in g2, quindi la ripresa costa un tempo",
+          "13": "Prepara ...b5 e lascia al pedone una casa di ritirata",
+          "15": "L'alfiere si dirige verso c6",
+          "17": "Cambia l'alfiere della diagonale lunga"
+        },
+        "5": {
+          "1": "Sviluppa e tieni il centro flessibile",
+          "3": "Libera l'alfiere in f8 e prepara ...d5",
+          "5": "Rivendica il centro",
+          "7": "Accetta il pedone",
+          "9": "L'alfiere sostiene ...c5",
+          "11": "Arrocca prima che il centro si apra",
+          "13": "Il Bianco ha fermato ...b5, quindi colpisci il centro: ...c5!",
+          "15": "Riprendi in c5. Il tuo alfiere è attivo e il pedone d4 del Bianco è bloccato"
+        },
+        "6": {
+          "1": "Sviluppa e tieni il centro flessibile",
+          "3": "Libera l'alfiere in f8 e prepara ...d5",
+          "5": "Rivendica il centro",
+          "7": "Accetta il pedone",
+          "9": "L'alfiere sostiene ...c5",
+          "11": "Arrocca prima che il centro si apra",
+          "13": "Il Bianco salta in e5. Contrastalo subito con ...Cc6",
+          "15": "Riprendi verso il centro. La colonna b aperta è il tuo compenso",
+          "17": "La torre entra in b8. Il pedone in più del Bianco costa tempi e i tuoi pezzi sono attivi."
+        }
+      },
+      "theirNotes": {
+        "1": {
+          "0": "Il Bianco prende il centro",
+          "2": "L'offerta di pedone della Catalana",
+          "4": "Il Bianco sviluppa i pezzi prima di fare il fianchetto",
+          "6": "Il Bianco fa il fianchetto: l'alfiere controllerà la diagonale lunga",
+          "8": "Il Bianco completa la diagonale lunga",
+          "10": "Il Bianco arrocca",
+          "12": "Il Bianco prepara a4 e Dxc4 — il pedone sta per tornare al Bianco",
+          "14": "Il Bianco ferma ...b5 e consolida l'ala di donna",
+          "16": "Il Bianco riprende il pedone e punta sull'ala di re"
+        },
+        "2": {
+          "0": "Il Bianco prende il centro",
+          "2": "L'offerta di pedone della Catalana",
+          "4": "Il Bianco sviluppa i pezzi prima di fare il fianchetto",
+          "6": "Il Bianco fa il fianchetto: l'alfiere controllerà la diagonale lunga",
+          "8": "Il Bianco completa la diagonale lunga",
+          "10": "Il Bianco arrocca",
+          "12": "Il Bianco prepara a4 e Dxc4 — il pedone sta per tornare al Bianco",
+          "14": "Il Bianco ferma ...b5 e consolida l'ala di donna",
+          "16": "Il Bianco riprende il pedone e punta sull'ala di re"
+        },
+        "3": {
+          "0": "Il Bianco prende il centro",
+          "2": "Il Bianco sviluppa i pezzi prima di c4",
+          "4": "Il Bianco fa il fianchetto",
+          "6": "Il Bianco completa la diagonale lunga",
+          "8": "Il Bianco arrocca",
+          "10": "Il Bianco offre il pedone del Gambetto di Donna",
+          "12": "Il Bianco si prepara a riprendere c4",
+          "14": "Il Bianco ferma ...b5",
+          "16": "Il Bianco riprende il pedone"
+        },
+        "4": {
+          "0": "Il Bianco prende il centro",
+          "2": "Il Bianco sviluppa i pezzi prima di c4",
+          "4": "Il Bianco fa il fianchetto",
+          "6": "Il Bianco completa la diagonale lunga",
+          "8": "Il Bianco arrocca",
+          "10": "Il Bianco offre il pedone del Gambetto di Donna",
+          "12": "Il Bianco si prepara a riprendere c4",
+          "14": "Il Bianco ferma ...b5",
+          "16": "Il Bianco riprende il pedone"
+        },
+        "5": {
+          "0": "Il Bianco prende il centro",
+          "2": "L'offerta di pedone della Catalana",
+          "4": "Il Bianco sviluppa i pezzi",
+          "6": "Il Bianco fa il fianchetto",
+          "8": "Il Bianco completa la diagonale lunga",
+          "10": "Il Bianco arrocca",
+          "12": "Il Bianco ferma ...b5 con a4",
+          "14": "Il Bianco prende in c5"
+        },
+        "6": {
+          "0": "Il Bianco prende il centro",
+          "2": "L'offerta di pedone della Catalana",
+          "4": "Il Bianco sviluppa i pezzi",
+          "6": "Il Bianco fa il fianchetto",
+          "8": "Il Bianco completa la diagonale lunga",
+          "10": "Il Bianco arrocca",
+          "12": "Il Bianco salta in e5, puntando a c6 e d7.",
+          "14": "Il Bianco cambia in c6.",
+          "16": "Il Bianco riprende in c6, conquistando un pedone."
+        }
+      }
     },
-    "2": {
-     "1": "Sviluppa e tieni il centro flessibile. Contro la Catalana devi decidere presto: prendere c4 o restare solido",
-     "3": "Libera l'alfiere in f8 e prepara ...d5. La diagonale lunga della Catalana è il vero campo di battaglia",
-     "5": "Rivendica il centro. La disposizione del Bianco con g3 e Ag2 mira alla catena di pedoni, quindi rendila concreta",
-     "7": "Accetta il pedone. Il Bianco lo riprenderà, ma la ripresa costa tempi e apre i tuoi piani ...b5 e ...c5",
-     "9": "Solido e flessibile. ...Ab4+ è più tagliente, ma ...Ae7 mantiene il re al sicuro e sostiene ...c5",
-     "11": "Il re al sicuro prima che il centro si apra. La donna del Bianco si dirige verso c2, quindi non tardare",
-     "13": "Prepara ...b5 e lascia al pedone c4 una casa di ritirata. Questo è il piano standard della Catalana aperta",
-     "15": "L'alfiere si dirige verso c6 per contrastare l'alfiere in g2 del Bianco. Non lasciarlo passivo in c8",
-     "17": "Cambia l'alfiere della diagonale lunga. Scompare il principale pezzo d'attacco del Bianco e la tua spinta ...c5 acquista forza"
+    "beat-catalan-1": {
+      "title": "La diagonale lunga e la spinta c5",
+      "intro": "La forza della Catalana è l'alfiere in g2. I tuoi piani: cambiarlo con ...Ac6, colpire d4 con ...c5 e usare i punti deboli lasciati dal pedone in a4 sull'ala di donna.",
+      "steps": [
+        "L'alfiere g2 del Bianco è l'anima del sistema.",
+        "Cambia l'alfiere della diagonale lunga, poi colpisci al centro.",
+        "Il tuo mediogioco nella Catalana, alfiere cambiato in c6, ...c5 colpisce d4."
+      ],
+      "why": {
+        "1": "Axg2! elimina l'alfiere della Catalana. Dopo Rxg2, ...c5 colpisce d4 e libera il tuo gioco. Lo spazio del Bianco non conta se la diagonale lunga è cancellata e il centro è sotto pressione."
+      }
     },
-    "4": {
-     "1": "Sviluppa e tieni il centro flessibile",
-     "3": "Rivendica il centro. Il Bianco non ha ancora fatto il fianchetto, quindi ...d5 è sicura",
-     "5": "Libera l'alfiere in f8 e prepara ...c5",
-     "7": "L'alfiere sostiene ...c5 e mantiene il re al sicuro",
-     "9": "Arrocca prima che il centro si apra",
-     "11": "Accetta subito il pedone: l'alfiere del Bianco è già impegnato in g2, quindi la ripresa costa un tempo",
-     "13": "Prepara ...b5 e lascia al pedone una casa di ritirata",
-     "15": "L'alfiere si dirige verso c6",
-     "17": "Cambia l'alfiere della diagonale lunga"
-    },
-    "5": {
-     "1": "Sviluppa e tieni il centro flessibile",
-     "3": "Rivendica il centro. Il Bianco non ha ancora fatto il fianchetto, quindi ...d5 è sicura",
-     "5": "Libera l'alfiere in f8 e prepara ...c5",
-     "7": "L'alfiere sostiene ...c5 e mantiene il re al sicuro",
-     "9": "Arrocca prima che il centro si apra",
-     "11": "Accetta subito il pedone: l'alfiere del Bianco è già impegnato in g2, quindi la ripresa costa un tempo",
-     "13": "Prepara ...b5 e lascia al pedone una casa di ritirata",
-     "15": "L'alfiere si dirige verso c6",
-     "17": "Cambia l'alfiere della diagonale lunga"
-    },
-    "6": {
-     "1": "Sviluppa e tieni il centro flessibile",
-     "3": "Libera l'alfiere in f8 e prepara ...d5",
-     "5": "Rivendica il centro",
-     "7": "Accetta il pedone",
-     "9": "L'alfiere sostiene ...c5",
-     "11": "Arrocca prima che il centro si apra",
-     "13": "Il Bianco ha fermato ...b5, quindi colpisci il centro: ...c5!",
-     "15": "Riprendi in c5. Il tuo alfiere è attivo e il pedone d4 del Bianco è bloccato"
-    },
-    "7": {
-     "1": "Sviluppa e tieni il centro flessibile",
-     "3": "Libera l'alfiere in f8 e prepara ...d5",
-     "5": "Rivendica il centro",
-     "7": "Accetta il pedone",
-     "9": "L'alfiere sostiene ...c5",
-     "11": "Arrocca prima che il centro si apra",
-     "13": "Il Bianco salta in e5. Contrastalo subito con ...Cc6",
-     "15": "Riprendi verso il centro. La colonna b aperta è il tuo compenso",
-     "17": "La torre entra in b8. Il pedone in più del Bianco costa tempi e i tuoi pezzi sono attivi."
+    "beat-catalan-2": {
+      "title": "Trappole della Catalana: la presa in b5 e il trucco con Ce5",
+      "intro": "I giocatori della Catalana preparano due esche: prendere c4 e aggrapparsi al pedone con ...b5, e il sacrificio di qualità Ce5/Cxc6. Riconoscile e ribaltale.",
+      "steps": [
+        "Il Bianco riprende il pedone con la donna e punta a b5.",
+        "Il trucco Ce5/Cxc6 del Bianco vince un pedone.",
+        "Porta la torre in gioco e rendi irrilevante il pedone.",
+        "Guadagna spazio con il tempo e sviluppa l'alfiere sulla sua.",
+        "b5! scaccia la donna e guadagna spazio. Dopo Dc2, ...Ab7 si sviluppa sulla diagonale lunga."
+      ],
+      "why": {
+        "2": "Tb8! colpisce b2 e attiva la torre sulla colonna aperta. Il pedone in più del Bianco è lontano; i tuoi pezzi sono già in gioco.",
+        "3": "b5! scaccia la donna e guadagna spazio. Dopo Dc2, ...Ab7 si sviluppa sulla diagonale lunga."
+      }
     }
-   },
-   "theirNotes": {
-    "1": {
-     "0": "Il Bianco prende il centro",
-     "2": "L'offerta di pedone della Catalana",
-     "4": "Il Bianco sviluppa i pezzi prima di fare il fianchetto",
-     "6": "Il Bianco fa il fianchetto: l'alfiere controllerà la diagonale lunga",
-     "8": "Il Bianco completa la diagonale lunga",
-     "10": "Il Bianco arrocca",
-     "12": "Il Bianco prepara a4 e Dxc4 — il pedone sta per tornare al Bianco",
-     "14": "Il Bianco ferma ...b5 e consolida l'ala di donna",
-     "16": "Il Bianco riprende il pedone e punta sull'ala di re"
-    },
-    "2": {
-     "0": "Il Bianco prende il centro",
-     "2": "L'offerta di pedone della Catalana",
-     "4": "Il Bianco sviluppa i pezzi prima di fare il fianchetto",
-     "6": "Il Bianco fa il fianchetto: l'alfiere controllerà la diagonale lunga",
-     "8": "Il Bianco completa la diagonale lunga",
-     "10": "Il Bianco arrocca",
-     "12": "Il Bianco prepara a4 e Dxc4 — il pedone sta per tornare al Bianco",
-     "14": "Il Bianco ferma ...b5 e consolida l'ala di donna",
-     "16": "Il Bianco riprende il pedone e punta sull'ala di re"
-    },
-    "4": {
-     "0": "Il Bianco prende il centro",
-     "2": "Il Bianco sviluppa i pezzi prima di c4",
-     "4": "Il Bianco fa il fianchetto",
-     "6": "Il Bianco completa la diagonale lunga",
-     "8": "Il Bianco arrocca",
-     "10": "Il Bianco offre il pedone del Gambetto di Donna",
-     "12": "Il Bianco si prepara a riprendere c4",
-     "14": "Il Bianco ferma ...b5",
-     "16": "Il Bianco riprende il pedone"
-    },
-    "5": {
-     "0": "Il Bianco prende il centro",
-     "2": "Il Bianco sviluppa i pezzi prima di c4",
-     "4": "Il Bianco fa il fianchetto",
-     "6": "Il Bianco completa la diagonale lunga",
-     "8": "Il Bianco arrocca",
-     "10": "Il Bianco offre il pedone del Gambetto di Donna",
-     "12": "Il Bianco si prepara a riprendere c4",
-     "14": "Il Bianco ferma ...b5",
-     "16": "Il Bianco riprende il pedone"
-    },
-    "6": {
-     "0": "Il Bianco prende il centro",
-     "2": "L'offerta di pedone della Catalana",
-     "4": "Il Bianco sviluppa i pezzi",
-     "6": "Il Bianco fa il fianchetto",
-     "8": "Il Bianco completa la diagonale lunga",
-     "10": "Il Bianco arrocca",
-     "12": "Il Bianco ferma ...b5 con a4",
-     "14": "Il Bianco prende in c5"
-    },
-    "7": {
-     "0": "Il Bianco prende il centro",
-     "2": "L'offerta di pedone della Catalana",
-     "4": "Il Bianco sviluppa i pezzi",
-     "6": "Il Bianco fa il fianchetto",
-     "8": "Il Bianco completa la diagonale lunga",
-     "10": "Il Bianco arrocca",
-     "12": "Il Bianco salta in e5, puntando a c6 e d7.",
-     "14": "Il Bianco cambia in c6.",
-     "16": "Il Bianco riprende in c6, conquistando un pedone."
-    }
-   }
   },
-  "beat-catalan-1": {
-   "title": "La diagonale lunga e la spinta c5",
-   "intro": "La forza della Catalana è l'alfiere in g2. I tuoi piani: cambiarlo con ...Ac6, colpire d4 con ...c5 e usare i punti deboli lasciati dal pedone in a4 sull'ala di donna.",
-   "steps": [
-    "L'alfiere g2 del Bianco è l'anima del sistema. ...Ac6 offre il cambio; se il Bianco rifiuta, l'alfiere resta passivo e la tua spinta ...c5 acquista forza. Se il Bianco accetta, la diagonale lunga è tua.",
-    "Perché ...Ac6 è la mossa chiave?",
-    "Il cavallo del Bianco è attivo e l'alfiere è in c6. Cambia l'alfiere della diagonale lunga, poi colpisci al centro.",
-    "Il pedone in a4 del Bianco ferma ...b5, ma lascia punti deboli in b4 e b3. La tua risposta non è difendere sull'ala di donna: è ...c5, colpire d4 e aprire la posizione per i tuoi pezzi attivi.",
-    "Perché ...c5 è la risposta giusta ad a4?",
-    "Il Bianco attacca con Da4+. A memoria: blocca, cambia l'alfiere in g2 e sviluppa con calma.",
-    "Il tuo mediogioco nella Catalana: alfiere cambiato in c6, ...c5 colpisce d4, torri in c8 e d8. Lo spazio del Bianco è reale, ma la diagonale lunga e il pedone in d4 sono i tuoi obiettivi d'attacco."
-   ],
-   "why": {
-    "1": "L'attacco della Catalana passa attraverso la diagonale lunga. Cambiare quell'alfiere elimina l'arma principale del Bianco e rende più sicura la spinta ...c5. Un alfiere passivo in c8 ti lascerebbe costantemente in difesa.",
-    "2": "Axg2! elimina l'alfiere della Catalana. Dopo Rxg2, ...c5 colpisce d4 e libera il tuo gioco. Lo spazio del Bianco non conta se la diagonale lunga è cancellata e il centro è sotto pressione.",
-    "4": "Il Bianco ha speso una mossa su a4 per fermare ...b5. Quel tempo è la tua occasione: ...c5 colpisce d4, apre la colonna c e dà al tuo alfiere in c5 una bella diagonale. Non seguire il piano del Bianco sull'ala di donna."
-   },
-   "options": {
-    "1": [
-     "Cambia il pezzo attaccante più forte del Bianco, l'alfiere g2",
-     "Prepara ...Axf3, raddoppiando in modo duraturo i pedoni dell'ala di re del Bianco",
-     "S'allinea contro la torre in h1 per vincere la qualità dopo ...Ce4"
-    ],
-    "4": [
-     "Colpisce d4 e usa la posizione aperta per i tuoi pezzi attivi",
-     "Sminuisce a4 minacciando ...c4-c3 e divide i pedoni del Bianco",
-     "Guadagna spazio e prepara comunque ...b5, dato che a4 non può fermarlo"
-    ]
-   },
-   "notes": {
-    "5": {
-     "1": "Sviluppa e tieni il centro flessibile",
-     "3": "Libera l'alfiere in f8 e prepara ...d5",
-     "5": "Rivendica il centro",
-     "7": "Accetta il pedone",
-     "9": "Blocca lo scacco e prepara ...Ac6. L'alfiere non teme la donna.",
-     "11": "Offri il cambio: l'alfiere in g2 è il vero obiettivo.",
-     "13": "L'alfiere è al sicuro in d5 e punta a g2.",
-     "15": "Sviluppa e fai pressione su d4.",
-     "17": "L'alfiere sostiene ...c5 e ...b5."
+  "systems": {
+    "beat-catalan": {
+      "name": "Batti la Catalana",
+      "tagline": "Accetta c4, cambia l'alfiere in g2 con ...Ac6 e sfonda con ...c5"
     }
-   },
-   "theirNotes": {
-    "5": {
-     "0": "Il Bianco prende il centro",
-     "2": "L'offerta di pedone della Catalana",
-     "4": "Il Bianco fa il fianchetto",
-     "6": "Il Bianco completa la diagonale lunga",
-     "8": "Il Bianco dà scacco, sperando di riprendere c4 con il tempo.",
-     "10": "Il Bianco riprende in c4.",
-     "12": "Il Bianco sviluppa i pezzi",
-     "14": "Il Bianco ritira la donna.",
-     "16": "Il Bianco sviluppa i pezzi",
-     "18": "Il Bianco sviluppa l'alfiere"
-    }
-   }
-  },
-  "beat-catalan-2": {
-   "title": "Trappole della Catalana: la presa in b5 e il trucco con Ce5",
-   "intro": "I giocatori della Catalana preparano due esche: prendere c4 e aggrapparsi al pedone con ...b5, e il sacrificio di qualità Ce5/Cxc6. Riconoscile e ribaltale.",
-   "steps": [
-    "Il Bianco riprende il pedone con la donna e punta a b5. Se adesso ti aggrappi al pedone con ...b5, il pedone in a4 del Bianco indebolisce la catena e i pedoni dell'ala di donna diventano bersagli.",
-    "Qual è il segnale d'allarme che rende ...b5 rischioso?",
-    "A memoria, evita la trappola ...b5: rispondi ad a4 con ...c5, non ...b5.",
-    "Il trucco Ce5/Cxc6 del Bianco vince un pedone, ma la colonna b aperta e la tua torre attiva danno piena compensazione. La trappola funziona solo se cerchi di tenere il pedone con ...Txb2.",
-    "Il Bianco ha preso il pedone in c6. Porta la torre in gioco e rendi irrilevante il pedone in più.",
-    "La donna del Bianco ha preso c4. Guadagna spazio con il tempo e sviluppa l'alfiere sulla sua diagonale migliore.",
-    "Perché ...Txb2 è un errore?"
-   ],
-   "why": {
-    "1": "Con la donna in c4 e il pedone in a4 pronto ad indebolire b5, il Bianco può attaccare b5 subito. La catena b5-c6 diventa un obiettivo, non un vantaggio di spazio. Meglio svilupparsi e colpire al centro.",
-    "4": "Tb8! colpisce b2 e attiva la torre sulla colonna aperta. Il pedone in più del Bianco è lontano; i tuoi pezzi sono già in gioco. La mossa avventata ...Txb2 farebbe perdere la torre contro Af3.",
-    "5": "b5! scaccia la donna e guadagna spazio. Dopo Dc2, ...Ab7 si sviluppa sulla diagonale lunga. Non è il rischioso tentativo di conservare il pedone con ...b5: la tua donna e il tuo alfiere sono pronti a sostenerlo.",
-    "6": "...Txb2 finisce con Af3, intrappolando la torre sulla colonna b. Il punto di ...Tb8 è fare pressione, non prendere pedoni. Qui i pezzi attivi valgono più di un pedone in più."
-   },
-   "options": {
-    "1": [
-     "La donna del Bianco è in c4 e il pedone in a è pronto ad indebolire b5",
-     "Il Bianco non ha ancora arroccato, quindi la diagonale lunga è ancora chiusa",
-     "L'alfiere c8 del Nero è ancora fermo in casa, quindi b7 non ha difensori"
-    ],
-    "6": [
-     "Af3 intrappola la torre, quindi il pedone non vale la pena",
-     "Il pedone b2 è difeso dalla donna, quindi la torre è semplicemente perduta",
-     "Permette al Bianco di arroccare sull'ala di donna e attaccare lungo la colonna b aperta"
-    ]
-   },
-   "notes": {
-    "2": {
-     "1": "Sviluppa e tieni il centro flessibile",
-     "3": "Libera l'alfiere in f8 e prepara ...d5",
-     "5": "Rivendica il centro",
-     "7": "Accetta il pedone",
-     "9": "L'alfiere sostiene ...c5",
-     "11": "Arrocca prima che il centro si apra",
-     "13": "Il Bianco ferma ...b5. Non forzarlo: colpisci al centro con ...c5.",
-     "15": "Riprendi in c5 e mantieni l'alfiere attivo."
-    }
-   },
-   "theirNotes": {
-    "2": {
-     "0": "Il Bianco prende il centro",
-     "2": "L'offerta di pedone della Catalana",
-     "4": "Il Bianco sviluppa i pezzi",
-     "6": "Il Bianco fa il fianchetto",
-     "8": "Il Bianco completa la diagonale lunga",
-     "10": "Il Bianco arrocca",
-     "12": "Il Bianco ferma ...b5 con a4",
-     "14": "Il Bianco prende in c5"
-    }
-   }
   }
- },
- "systems": {
-  "beat-catalan": {
-   "name": "Batti la Catalana",
-   "tagline": "Accetta c4, cambia l'alfiere in g2 con ...Ac6 e sfonda con ...c5"
-  }
- }
 }

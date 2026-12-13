@@ -2,41 +2,38 @@
   "lessons": {
     "masterclass-kasparov-fight": {
       "title": "La scuola di Kasparov: il pedone inarrestabile",
-      "intro": "Garry Kasparov giocava una guerra totale: ogni pezzo coordinato, ogni pedone un ariete. Karpov, 1993 — guarda un unico pedone camminare fino alla promozione perché i pezzi bianchi non si sono mai organizzati.",
+      "intro": "Il pedone promuove con scacco — e perde la nuova donna apposta. Guarda perché prenderla vince lo stesso.",
       "steps": [
-        "Guarda le ultime mosse. Il cavallo di Karpov è appena tornato in c1 e la torre in a2 è già cacciata. Kasparov non reagisce alla ritirata: sta caricando la spinta del pedone.",
-        "Il cavallo bianco è appena tornato in c1 e la torre in a2 è già cacciata. Prima di colpire, guarda il pedone di c dei Neri: il suo percorso c3-c2-d1 è spalancato, e nessun pezzo bianco può arrivarci in tempo.",
-        "Giocano i Neri — Kasparov, 1993. Trova la spinta vincente del pedone.",
-        "La logica: il pedone non era mai davvero minacciato di cattura — era minacciato di arrivare troppo tardi. c3! costringe il cavallo a spendere il tempo in a2, c2! supera il blocco della donna in d4, e cxd1=D+ promuove con scacco. Kasparov prima chiede cosa fanno i pezzi nemici, non cosa dice il materiale."
+        "Sacrifica il pedone in corsa: la sua promozione trascina il re fuori posto.",
+        "Tocca ai Neri. Porta il pedone fino alla promozione.",
+        "Promozione-esca: il re deve prendere, il cavallo salta in c5, le donne si scambiano."
       ],
       "why": {
-        "2": "c3! Cxa2 c2! Dd4 cxd1=D+ — il pedone cammina semplicemente e promuove con scacco. Cavallo e torre bianchi sono troppo aggrovigliati per fermarlo, e prendere il pedone in a2 perde solo un tempo. La lezione di Kasparov: quando i pezzi nemici sono scoordinati, le spinte di pedone colpiscono come pugni."
+        "1": "c3! Cxa2 c2! Dd4 cxd1=D+ — la promozione è un’esca: il re prende, il cavallo va in c5 e le donne si scambiano."
       }
     },
     "masterclass-fischer-clarity": {
       "title": "La scuola di Fischer: la mossa più chiara",
       "intro": "Il genio di Bobby Fischer era la lucidità: una sola mossa chiaramente migliore, giocata senza dramma — la partita del secolo, New York 1956, contro Donald Byrne, a tredici anni.",
       "steps": [
-        "Guarda le ultime mosse. Byrne ha appena spinto il re in f1 con scacchi, prendendo materiale lungo la strada. Fischer non riprende. Nota la donna bianca in c5: l’unica difensore del lato di re.",
-        "Byrne ha appena giocato Rf1, prendendo materiale e minacciando l’alfiere in c4. Prima di scegliere, nota due cose: la donna bianca in c5 è l’unica difensore del lato di re, e il cavallo nero in c3 è a un salto da e2.",
-        "Giocano i Neri — Fischer, tredici anni. Trova la mossa che i computer classificano ancora prima.",
-        "La logica: Ae6!! era una deviazione, non una combinazione da calcolare fino alla fine. La donna viene trascinata via da c5 — da dove custodiva c4 e il lato di re — e ogni mossa nera successiva è uno scacco. Fischer vide la mossa che rendeva possibili tutte le mosse forzate."
+        "Trascina via l’unico difensore, poi dai scacco a ogni mossa.",
+        "Tocca ai Neri. Offri l’alfiere, trascina via la donna.",
+        "Scacchi a mulino: il cavallo raccoglie ancora, la donna resta trascinata via."
       ],
       "why": {
-        "2": "Ae6!! Axb6 Axc4+ Rg1 Ce2+ — l’alfiere viene semplicemente offerto. Prenderlo trascina la donna bianca via da c5, e lo scacco in c4 più il raccolto del cavallo spingono il re allo scoperto. Chiarezza, non caos: una deviazione, poi scacchi forzati."
+        "1": "Ae6!! Axb6 Axc4+ Rg1 Ce2+ — prima la deviazione, poi scacchi forzati; il cavallo raccoglie in d4."
       }
     },
     "masterclass-carlsen-closing": {
       "title": "La scuola di Carlsen: chiudere la partita",
       "intro": "Magnus Carlsen vince partite che altri pareggiano: non con combinazioni, ma convertendo la pressione mossa dopo mossa finché non resta nulla da difendere. Ernst, Wijk aan Zee 2004: il momento in cui la pressione diventa finale.",
       "steps": [
-        "Guarda le ultime mosse. Carlsen ha appena dato scacco con Dxe6+ e hxg6 — la copertura del re nero è già strappata. La finitura è questione di mosse, non di idee.",
-        "Carlsen sta già vincendo: la parte difficile è dimostrarlo. Il re nero in h8 ha pochi difensori dopo …h6, e torre e donna bianchi già fissano la colonna h. Prima di colpire, guarda cosa tiene davvero insieme il pedone in h6.",
-        "Giocano i Bianchi — Carlsen, 2004. Trova il colpo di conversione.",
-        "La logica: Carlsen stava già vincendo, quindi il sacrificio non è una scommessa: è tecnica di conversione. Axh6! rimuove la copertura, Txh6+ costringe il cavallo a spendersi in h6, e Dxe7 recupera l’alfiere con gli interessi. Le posizioni vinte si chiudono con sequenze forzate, non andando alla deriva."
+        "Stai già vincendo: converti con scacchi forzati, non andare alla deriva.",
+        "Tocca ai Bianchi. Strappa la copertura del re.",
+        "Il pedone arriva in f7 accanto alla donna: al re non resta copertura."
       ],
       "why": {
-        "2": "Axh6! gxh6 Txh6+! Cxh6 Dxe7 — l’alfiere strappa la copertura del re, lo scacco di torre costringe il cavallo a prendere, e Dxe7 recupera l’alfiere con gli interessi (gxf7 dopo). La lezione di Carlsen: quando stai vincendo, non andare alla deriva: converti con mosse forzate mentre il vantaggio è caldo."
+        "1": "Axh6! gxh6 Txh6+! Cxh6 Dxe7 — gli scacchi forzati convertono il vantaggio; segue Cf7 gxf7."
       }
     }
   }

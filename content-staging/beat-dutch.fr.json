@@ -4,26 +4,15 @@
       "title": "Affronte la Hollandaise dès le premier coup",
       "intro": "La Hollandaise est un système agressif : …f5 prend de l'espace et vise ton roi. Ta réponse est g3 et Bg2 — la grande diagonale — plus c4 et d5 pour fermer le centre et jouer à l'aile dame.",
       "steps": [
-        "Voici le clamp Leningrad : ton fou en g2 ratisse la grande diagonale, d5 a fermé le centre, et les cavaliers noirs ont été poussés au bord. Les Blancs jouent b3, Bb2 et e4.",
-        "Joue la ligne principale Leningrad. Suis les flèches et lis pourquoi chaque coup est joué.",
+        "Voici le clamp Leningrad, ton fou en g2 ratisse la grande diagonale.",
+        "Joue la ligne principale Leningrad.",
         "Maintenant de mémoire. Même clamp, sans flèches.",
-        "Pourquoi les Blancs fianchettent-ils le fou contre la Hollandaise ?",
-        "Les Noirs construisent le Stonewall. Suis les flèches : c4, Nc3, Qc2, et le clamp a4.",
+        "Les Noirs construisent le Stonewall.",
         "La réponse au Stonewall, de mémoire.",
-        "Les Noirs jouent la Hollandaise classique avec …Be7 et …Qe8. De mémoire : c4, Nc3, b4.",
+        "Les Noirs jouent la Hollandaise classique avec …Be7 et …Qe8.",
         "Les Noirs frappent tôt avec …e5. De mémoire : prends-le.",
-        "Quatre dispositifs hollandais, une seule méthode blanche : g3, Bg2, c4 et d5. Contre le Stonewall, clamp avec a4 ; contre la Classique, expande avec b4 ; contre un …e5 précoce, prends le pion."
+        "Quatre dispositifs hollandais, une seule méthode blanche : g3, Bg2, c4 et d5."
       ],
-      "why": {
-        "3": "…f5 affaiblit e5 et e6. Le fou en g2 vise exactement ces cases et l'aile dame noire. Il garde aussi ton roi en sécurité après O-O. C'est pourquoi g3–Bg2 est l'antidote standard à la Hollandaise."
-      },
-      "options": {
-        "3": [
-          "Il contrôle la grande diagonale et les cases e4 et e5 affaiblies",
-          "Il prépare Fh3, qui frappe à la fois le pion f5 et la case e6",
-          "Il prépare h4–h5 en couvrant d’abord la case h3 avec le fou"
-        ]
-      },
       "notes": {
         "1": {
           "0": "d4 prend le centre et lance le dispositif g3.",
@@ -47,6 +36,17 @@
           "14": "d5 ! clamp le centre et ôte c5 et e5 aux cavaliers noirs.",
           "16": "b3 prépare Bb2 et la grande diagonale."
         },
+        "3": {
+          "0": "d4 prend le centre et lance le dispositif g3.",
+          "2": "g3 prépare Bg2 — le fou qui punira les cases noires affaiblies des Noirs.",
+          "4": "Bg2 prend la grande diagonale et vise e4 et d5.",
+          "6": "Nf3 développe et contrôle e5, la case que …f5 a affaiblie.",
+          "8": "O-O : roi en sécurité avant que le centre ne s'ouvre.",
+          "10": "c4 conteste le pion d6 noir et construit l'espace d'aile dame.",
+          "12": "Nc3 soutient d5 et prépare e4.",
+          "14": "Qc2 soutient e4 et connecte les tours.",
+          "16": "a4 ! gagne de l'espace à l'aile dame et stoppe …b5."
+        },
         "4": {
           "0": "d4 prend le centre et lance le dispositif g3.",
           "2": "g3 prépare Bg2 — le fou qui punira les cases noires affaiblies des Noirs.",
@@ -66,20 +66,9 @@
           "8": "O-O : roi en sécurité avant que le centre ne s'ouvre.",
           "10": "c4 conteste le pion d6 noir et construit l'espace d'aile dame.",
           "12": "Nc3 soutient d5 et prépare e4.",
-          "14": "Qc2 soutient e4 et connecte les tours.",
-          "16": "a4 ! gagne de l'espace à l'aile dame et stoppe …b5."
-        },
-        "6": {
-          "0": "d4 prend le centre et lance le dispositif g3.",
-          "2": "g3 prépare Bg2 — le fou qui punira les cases noires affaiblies des Noirs.",
-          "4": "Bg2 prend la grande diagonale et vise e4 et d5.",
-          "6": "Nf3 développe et contrôle e5, la case que …f5 a affaiblie.",
-          "8": "O-O : roi en sécurité avant que le centre ne s'ouvre.",
-          "10": "c4 conteste le pion d6 noir et construit l'espace d'aile dame.",
-          "12": "Nc3 soutient d5 et prépare e4.",
           "14": "b4 ! prend de l'espace à l'aile dame et prépare b5."
         },
-        "7": {
+        "6": {
           "0": "d4 prend le centre et lance le dispositif g3.",
           "2": "g3 prépare Bg2 — le fou qui punira les cases noires affaiblies des Noirs.",
           "4": "Bg2 prend la grande diagonale et vise e4 et d5.",
@@ -108,6 +97,16 @@
           "13": "…Nc6 attaque d4 et prépare …e5.",
           "15": "…Na5 file vers c5, d'où il peut défier d5."
         },
+        "3": {
+          "1": "…f5 prend de l'espace mais affaiblit e5 et e6.",
+          "3": "…Nf6 contrôle e4 et développe.",
+          "5": "…e6 construit le Stonewall : pions en f5, e6 et d5.",
+          "7": "…d5 complète le Stonewall et fixe le centre.",
+          "9": "…c6 soutient d5 et garde l'aile dame flexible.",
+          "11": "…Bd6 met le fou sur la diagonale b8–h2, en visant h2.",
+          "13": "…O-O : les Noirs roquent avant que le centre ne s'ouvre.",
+          "15": "…Nbd7 soutient …e5 et …c5."
+        },
         "4": {
           "1": "…f5 prend de l'espace mais affaiblit e5 et e6.",
           "3": "…Nf6 contrôle e4 et développe.",
@@ -122,22 +121,12 @@
           "1": "…f5 prend de l'espace mais affaiblit e5 et e6.",
           "3": "…Nf6 contrôle e4 et développe.",
           "5": "…e6 construit le Stonewall : pions en f5, e6 et d5.",
-          "7": "…d5 complète le Stonewall et fixe le centre.",
-          "9": "…c6 soutient d5 et garde l'aile dame flexible.",
-          "11": "…Bd6 met le fou sur la diagonale b8–h2, en visant h2.",
-          "13": "…O-O : les Noirs roquent avant que le centre ne s'ouvre.",
-          "15": "…Nbd7 soutient …e5 et …c5."
-        },
-        "6": {
-          "1": "…f5 prend de l'espace mais affaiblit e5 et e6.",
-          "3": "…Nf6 contrôle e4 et développe.",
-          "5": "…e6 construit le Stonewall : pions en f5, e6 et d5.",
           "7": "…Be7 développe solidement et garde …d6 et …e5 disponibles.",
           "9": "…O-O : les Noirs roquent avant le choc central.",
           "11": "…d6 soutient …e5 et garde le centre flexible.",
           "13": "…Qe8 prépare …Qh5 et l'attaque à l'aile roi."
         },
-        "7": {
+        "6": {
           "1": "…f5 prend de l'espace mais affaiblit e5 et e6.",
           "3": "…Nf6 contrôle e4 et développe.",
           "5": "…d6 soutient …e5 mais laisse le centre flexible.",
@@ -149,123 +138,28 @@
       "title": "Hollandaise : la grande diagonale et le clamp d5",
       "intro": "La Hollandaise donne aux Noirs de l'espace à l'aile roi mais affaiblit les cases noires et le pion e5. Tes plans sont simples : clamp sur d5, échange les fous de cases noires, et expande à l'aile dame.",
       "steps": [
-        "Le pion …f5 des Noirs est à la fois une lance et une faiblesse : il ôte e5 au cavalier mais laisse e5 et e6 mous. Ton fou en g2 et ton pion d5 transforment ces cases molles en étreinte permanente.",
-        "Pourquoi les Blancs jouent-ils d5 ici ?",
-        "Les Noirs viennent de jouer …Nc6. Trouve le coup qui clamp le centre et enterre le cavalier.",
-        "Contre le Stonewall, pourquoi a4 est-il le bon plan ?",
-        "Reconstruis la réponse au Stonewall depuis le premier coup, en finissant sur le clamp a4.",
-        "Les Noirs ont complété le Stonewall. Trouve le coup qui lance le clamp d'aile dame."
+        "Le pion …f5 des Noirs est à la fois une lance et une faiblesse.",
+        "Trouve le coup qui clamp le centre et enterre.",
+        "Trouve le coup qui lance le clamp d'aile dame.",
+        "a4 ! stoppe …b5 et prépare b4 ou a5."
       ],
       "why": {
-        "1": "d5 est le clamp. Les cavaliers noirs veulent c5 et e5 ; d5 prend les deux. Le centre se ferme, ton espace devient permanent, et l'attaque noire à l'aile roi doit courir sans soutien central.",
-        "2": "d5 ! ôte c5 et e5 aux deux cavaliers noirs et fixe le centre. Le fou en g2 a maintenant les mains libres sur la grande diagonale, et la perceuse …e5 des Noirs a disparu pour de bon.",
-        "3": "Le Stonewall est à l'étroit à l'aile dame. a4 ôte b5 aux Noirs et prépare b4 ou a5. Sans …b5, la position noire est une coquille passive : le fou en d6 n'a pas de cible, et la perceuse e5 est bloquée.",
-        "5": "a4 ! stoppe …b5 et prépare b4 ou a5. Les Noirs n'ont pas de contre-jeu à l'aile dame, et le fou en d6 est réduit à défendre. Voilà comment on bat un Stonewall : enlever son seul pion libérateur."
-      },
-      "options": {
-        "1": [
-          "Il ferme le centre et ôte c5 et e5 aux cavaliers noirs",
-          "Il libère d4 pour le cavalier, qui saute en e6 avant que les Noirs roquent",
-          "Il prépare c4–c5, pour que les pions de l’aile dame avancent avant le roque noir"
-        ],
-        "3": [
-          "Il gagne de l'espace à l'aile dame et stoppe …b5, le pion qui libérerait les Noirs",
-          "Il prépare Ta3, pour amener la tour sur l’aile roi et attaquer le roi",
-          "Il prépare Fa3 pour échanger le fou d6, qui est la meilleure pièce noire"
-        ]
-      },
-      "notes": {
-        "4": {
-          "0": "d4 prend le centre et lance le dispositif g3.",
-          "2": "g3 prépare Bg2 — le fou qui punira les cases noires affaiblies des Noirs.",
-          "4": "Bg2 prend la grande diagonale et vise e4 et d5.",
-          "6": "Nf3 développe et contrôle e5, la case que …f5 a affaiblie.",
-          "8": "O-O : roi en sécurité avant que le centre ne s'ouvre.",
-          "10": "c4 conteste le pion d6 noir et construit l'espace d'aile dame.",
-          "12": "Nc3 soutient d5 et prépare e4.",
-          "14": "Qc2 soutient e4 et connecte les tours.",
-          "16": "a4 ! gagne de l'espace à l'aile dame et stoppe …b5."
-        }
-      },
-      "theirNotes": {
-        "4": {
-          "1": "…f5 prend de l'espace mais affaiblit e5 et e6.",
-          "3": "…Nf6 contrôle e4 et développe.",
-          "5": "…e6 construit le Stonewall : pions en f5, e6 et d5.",
-          "7": "…d5 complète le Stonewall et fixe le centre.",
-          "9": "…c6 soutient d5 et garde l'aile dame flexible.",
-          "11": "…Bd6 met le fou sur la diagonale b8–h2, en visant h2.",
-          "13": "…O-O : les Noirs roquent avant que le centre ne s'ouvre.",
-          "15": "…Nbd7 soutient …e5 et …c5."
-        }
+        "1": "d5 ! ôte c5 et e5 aux deux cavaliers noirs et fixe le centre.",
+        "2": "a4 ! stoppe …b5 et prépare b4 ou a5. Les Noirs n'ont pas de contre-jeu à l'aile dame, et le fou en d6 est réduit à défendre."
       }
     },
     "beat-dutch-2": {
       "title": "Pièges de la Hollandaise : l'attaque Qh5 et le e5 prématuré",
       "intro": "Le joueur de Hollandaise veut deux choses : une attaque à l'aile roi avec …Qh5 et …g5, et une perceuse centrale avec …e5. Apprends à répondre à la première par b5 et à la seconde par dxe5.",
       "steps": [
-        "Les Noirs ont dépensé deux coups sur …Qe8–…Qh5. La dame semble dangereuse, mais elle a laissé l'aile dame sans défense. Ton plan b4–b5 est plus rapide que l'attaque.",
-        "Rejoue la ligne classique, en guettant cette fois …Qe8–…Qh5.",
-        "Quel est le signe avant-coureur que l'attaque …Qh5 des Noirs est prématurée ?",
-        "La dame noire est allée en h5. Trouve le coup qui ouvre l'aile dame et ignore la menace vide.",
-        "Les Noirs jouent …e5 tôt. Quelle est la bonne réponse ?",
+        "Les Noirs ont dépensé deux coups sur …Qe8–…Qh5.",
+        "Trouve le coup qui ouvre l'aile dame et ignore.",
         "Les Noirs viennent de jouer …e5. Punis-le.",
-        "Rejoue la ligne du …e5 précoce, en finissant avec dxe5. De mémoire.",
-        "Deux pièges hollandais, deux réponses : contre …Qh5, joue b5 et ouvre l'aile dame ; contre …e5, prends avec dxe5. La Hollandaise est agressive, mais son agressivité laisse des cases et des pions derrière elle."
+        "Deux pièges hollandais, deux réponses, contre …Qh5, joue b5 et ouvre l'aile dame, contre …e5."
       ],
       "why": {
-        "2": "Une attaque a besoin de pièces, pas seulement d'une dame. …Qh5 seul ne mate pas, et pendant que la dame est partie, b5 frappe c6 et ouvre l'aile dame. Le signe avant-coureur est une dame qui fait tout le travail toute seule.",
-        "3": "b5 ! frappe c6 et ouvre la colonne b. Le …Qh5 des Noirs n'a pas de suite parce que les cavaliers et fous ne sont pas coordonnés. Si les Noirs essaient …Qxh2+, le roi va en h1 et l'attaque meurt.",
-        "4": "…e5 est une perceuse en deux coups : le pion n'est pas soutenu par …d6 comme d'habitude et peut être pris. dxe5 ouvre la colonne d alors que le roi noir est encore au centre. Contre la Hollandaise, punis un …e5 prématuré immédiatement.",
-        "5": "dxe5 ! gagne un pion et ouvre la colonne d. Si …dxe5, Qxd8+ gagne la dame ; si le cavalier reprend, Bxb7 touche la tour. Le …e5 précoce a laissé le roi et la dame noirs sur la même colonne."
-      },
-      "options": {
-        "2": [
-          "La dame a quitté l'aile dame, où ta perceuse b5 est déjà plus rapide",
-          "La dame en h5 va être piégée par g4, donc l’attaque doit s’arrêter",
-          "Les Blancs ont un pion de plus, donc toute attaque noire est prématurée par définition"
-        ],
-        "4": [
-          "dxe5, gagnant un pion et ouvrant la colonne d",
-          "c4, pour gagner de l’espace et laisser e5 pour plus tard",
-          "O-O, pour roquer avant que le centre ne s’ouvre"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "d4 prend le centre et lance le dispositif g3.",
-          "2": "g3 prépare Bg2 — le fou qui punira les cases noires affaiblies des Noirs.",
-          "4": "Bg2 prend la grande diagonale et vise e4 et d5.",
-          "6": "Nf3 développe et contrôle e5, la case que …f5 a affaiblie.",
-          "8": "O-O : roi en sécurité avant que le centre ne s'ouvre.",
-          "10": "c4 conteste le pion d6 noir et construit l'espace d'aile dame.",
-          "12": "Nc3 soutient d5 et prépare e4.",
-          "14": "b4 ! prend de l'espace à l'aile dame et prépare b5."
-        },
-        "6": {
-          "0": "d4 prend le centre et lance le dispositif g3.",
-          "2": "g3 prépare Bg2 — le fou qui punira les cases noires affaiblies des Noirs.",
-          "4": "Bg2 prend la grande diagonale et vise e4 et d5.",
-          "6": "Nf3 développe et contrôle e5, la case que …f5 a affaiblie.",
-          "8": "dxe5 ! gagne un pion et ouvre la colonne d alors que le roi noir n'a pas roqué."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "…f5 prend de l'espace mais affaiblit e5 et e6.",
-          "3": "…Nf6 contrôle e4 et développe.",
-          "5": "…e6 construit le Stonewall : pions en f5, e6 et d5.",
-          "7": "…Be7 développe solidement et garde …d6 et …e5 disponibles.",
-          "9": "…O-O : les Noirs roquent avant le choc central.",
-          "11": "…d6 soutient …e5 et garde le centre flexible.",
-          "13": "…Qe8 prépare …Qh5 et l'attaque à l'aile roi."
-        },
-        "6": {
-          "1": "…f5 prend de l'espace mais affaiblit e5 et e6.",
-          "3": "…Nf6 contrôle e4 et développe.",
-          "5": "…d6 soutient …e5 mais laisse le centre flexible.",
-          "7": "…e5 frappe d4, mais le pion est mal défendu."
-        }
+        "1": "b5 ! frappe c6 et ouvre la colonne b. Le …Qh5 des Noirs n'a pas de suite parce que les cavaliers et fous ne sont pas coordonnés.",
+        "2": "dxe5 ! gagne un pion et ouvre la colonne d. Si …dxe5, Qxd8+ gagne la dame ; si le cavalier reprend, Bxb7 touche la tour."
       }
     }
   },

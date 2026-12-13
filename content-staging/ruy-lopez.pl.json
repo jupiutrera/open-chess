@@ -4,33 +4,15 @@
       "title": "Buduj Ruy Lopeza od pierwszego ruchu",
       "intro": "Nie tylko rozpoznawaj Hiszpankę — graj nią. Buduj ręcznie linię główną Zamkniętą, a potem powtarzaj ją przeciw przełomowi centralnemu, Schliemannowi i Obronie Klasycznej.",
       "steps": [
-        "To jest pozycja Hiszpanki Zamkniętej: goniec zachowany na b3, wieża za e4, król bezpieczny, a czarne solidne, ale pasywne. Następna warstwa to c3, po którym następuje d4. Teraz sam zbuduj drogę.",
-        "Zagraj linię Morphy'ego Obrony Zamkniętej przeciw standardowemu ustawieniu — podążaj za strzałkami i powodami.",
-        "Teraz odbuduj Hiszpankę Zamkniętą z pamięci. Ta sama presja, ta sama cierpliwość, bez strzałek.",
-        "Dlaczego Ruy Lopez gra Gb5 zamiast bronić e4 lub ponownie zajmować centrum?",
-        "Czarne właśnie zagrały …a6. Dlaczego Ga4 jest normalną odpowiedzią hiszpańską?",
-        "Czarne pozwalają na wczesny przełom centralny. Podążaj za prowadzonymi ruchami i zauważ, jak rozwój liczy się bardziej niż pionek.",
-        "Powtórz z pamięci centralny przełom w smaku Marshalla: uderz, roszuj, a potem podważ przez c3.",
-        "Czarne oferują Gambit Schliemanna. Z pamięci: rozwijaj się spokojnie, przyjmij pionka i dokończ bezpieczeństwo swojego króla.",
-        "Czarne wybierają Klasyczne …Gc5. Z pamięci: przygotuj c3–d4 i użyj otwartego centrum, nim chciwość cię dogoni.",
-        "Odbudowałeś Hiszpankę przeciw czterem różnym odpowiedziom. Stałą nie jest wyuczona pułapka: jest nią presja na e5, zachowanie gońca, bezpieczeństwo króla i centralna dźwignia c3–d4."
+        "To jest pozycja Hiszpanki Zamkniętej, goniec zachowany na b3, wieża za e4, król bezpieczny.",
+        "Zagraj linię Morphy'ego Obrony Zamkniętej przeciw standardowemu ustawieniu.",
+        "Teraz odbuduj Hiszpankę Zamkniętą z pamięci.",
+        "Czarne pozwalają na wczesny przełom centralny.",
+        "Powtórz z pamięci centralny przełom w smaku Marshalla, uderz, roszuj.",
+        "Czarne oferują Gambit Schliemanna.",
+        "Czarne wybierają Klasyczne …Gc5.",
+        "Odbudowałeś Hiszpankę przeciw czterem różnym odpowiedziom."
       ],
-      "why": {
-        "3": "Goniec atakuje obrońcę, jeszcze nie pionka. Ponieważ Sc6 jest związane z e5, czarne muszą starannie organizować każdą centralną odpowiedź. Ta powolna presja to Hiszpanka.",
-        "4": "Ga4 to zdyscyplinowany odwrót. Goniec pozostaje użyteczny, przypięcie pozostaje irytujące, a czarne zużyły ruch pionka hetmańskiego, nie rozwiązując e5."
-      },
-      "options": {
-        "3": [
-          "Przypina skoczka broniącego e5 i tworzy długoterminową presję",
-          "Natychmiast wygrywa pionka e5, bo skoczek nie może odbić",
-          "Głównie przygotowuje Gxc6, by białe mogły szybciej roszować hetmańsko"
-        ],
-        "4": [
-          "Utrzymuje przypięcie i parę gońców, nie dając czarnym darmowej jasności centralnej",
-          "Chroni pionka a, by białe mogły pchnąć a4 bez utraty materiału",
-          "Przygotowuje Gb3 na stałe, bo goniec nigdy więcej nie będzie mógł przypiąć skoczka"
-        ]
-      },
       "notes": {
         "1": {
           "0": "e4 zajmuje centrum i otwiera linie dla gońca, który stanie się hiszpański.",
@@ -50,31 +32,31 @@
           "10": "Te1 wzmacnia e4 i czeka na linii e. Teraz c3 i d4 można przygotować bez utraty centrum.",
           "12": "Gb3 zachowuje gońca. Opuszcza przypięcie na chwilę, ale utrzymuje długą przekątną i ucisk przy życiu."
         },
+        "3": {
+          "0": "e4 najpierw zajmuje centrum.",
+          "2": "Sf3 rozwija się, atakując e5.",
+          "4": "Gb5 przypina obrońcę centralnego pionka.",
+          "6": "Ga4 utrzymuje gońca i presję.",
+          "8": "Najpierw roszuj, potem uderzaj. Kolejność Marshalla utrzymuje centralny przełom w uczciwości.",
+          "10": "d4 uderza od razu. Oferujesz centralne napięcie — a czasem pionka — za otwarte linie i szybkość.",
+          "12": "Te1 centralizuje wieżę i wzmacnia e4. Otwarta linia liczy się bardziej niż pionek na d4.",
+          "14": "Gb3 ponownie zachowuje hiszpańskiego gońca, wciąż celując w stronę królewską czarnych.",
+          "16": "c3 podważa wysuniętego pionka zamiast ścigać go hetmanem. Spraw, by czarne udowodniły dodatkowego pionka.",
+          "18": "Sxc3 odbija z rozwojem. Skoczek ląduje centralnie, podczas gdy czarne wciąż potrzebują czasu na koordynację."
+        },
+        "4": {
+          "0": "e4 najpierw zajmuje centrum.",
+          "2": "Sf3 rozwija się, atakując e5.",
+          "4": "Gb5 przypina obrońcę centralnego pionka.",
+          "6": "Ga4 utrzymuje gońca i presję.",
+          "8": "Najpierw roszuj, potem uderzaj. Kolejność Marshalla utrzymuje centralny przełom w uczciwości.",
+          "10": "d4 uderza od razu. Oferujesz centralne napięcie — a czasem pionka — za otwarte linie i szybkość.",
+          "12": "Te1 centralizuje wieżę i wzmacnia e4. Otwarta linia liczy się bardziej niż pionek na d4.",
+          "14": "Gb3 ponownie zachowuje hiszpańskiego gońca, wciąż celując w stronę królewską czarnych.",
+          "16": "c3 podważa wysuniętego pionka zamiast ścigać go hetmanem. Spraw, by czarne udowodniły dodatkowego pionka.",
+          "18": "Sxc3 odbija z rozwojem. Skoczek ląduje centralnie, podczas gdy czarne wciąż potrzebują czasu na koordynację."
+        },
         "5": {
-          "0": "e4 najpierw zajmuje centrum.",
-          "2": "Sf3 rozwija się, atakując e5.",
-          "4": "Gb5 przypina obrońcę centralnego pionka.",
-          "6": "Ga4 utrzymuje gońca i presję.",
-          "8": "Najpierw roszuj, potem uderzaj. Kolejność Marshalla utrzymuje centralny przełom w uczciwości.",
-          "10": "d4 uderza od razu. Oferujesz centralne napięcie — a czasem pionka — za otwarte linie i szybkość.",
-          "12": "Te1 centralizuje wieżę i wzmacnia e4. Otwarta linia liczy się bardziej niż pionek na d4.",
-          "14": "Gb3 ponownie zachowuje hiszpańskiego gońca, wciąż celując w stronę królewską czarnych.",
-          "16": "c3 podważa wysuniętego pionka zamiast ścigać go hetmanem. Spraw, by czarne udowodniły dodatkowego pionka.",
-          "18": "Sxc3 odbija z rozwojem. Skoczek ląduje centralnie, podczas gdy czarne wciąż potrzebują czasu na koordynację."
-        },
-        "6": {
-          "0": "e4 najpierw zajmuje centrum.",
-          "2": "Sf3 rozwija się, atakując e5.",
-          "4": "Gb5 przypina obrońcę centralnego pionka.",
-          "6": "Ga4 utrzymuje gońca i presję.",
-          "8": "Najpierw roszuj, potem uderzaj. Kolejność Marshalla utrzymuje centralny przełom w uczciwości.",
-          "10": "d4 uderza od razu. Oferujesz centralne napięcie — a czasem pionka — za otwarte linie i szybkość.",
-          "12": "Te1 centralizuje wieżę i wzmacnia e4. Otwarta linia liczy się bardziej niż pionek na d4.",
-          "14": "Gb3 ponownie zachowuje hiszpańskiego gońca, wciąż celując w stronę królewską czarnych.",
-          "16": "c3 podważa wysuniętego pionka zamiast ścigać go hetmanem. Spraw, by czarne udowodniły dodatkowego pionka.",
-          "18": "Sxc3 odbija z rozwojem. Skoczek ląduje centralnie, podczas gdy czarne wciąż potrzebują czasu na koordynację."
-        },
-        "7": {
           "0": "e4 najpierw zajmuje centrum.",
           "2": "Sf3 rozwija się, atakując e5.",
           "4": "Gb5 wciąż przypina obrońcę e5.",
@@ -84,7 +66,7 @@
           "12": "Ge2 kończy królewską skorupę. Nie ścigaj wysuniętego pionka, nim twój król będzie bezpieczny.",
           "14": "Roszuj. Czarne mają przestrzeń, ale brakujący pionek f i nadrozciągnięty pionek e są długoterminowymi wadami."
         },
-        "8": {
+        "6": {
           "0": "e4 najpierw zajmuje centrum.",
           "2": "Sf3 rozwija się, atakując e5.",
           "4": "Gb5 utrzymuje presję hiszpańską nawet, gdy czarne wybiorą Klasycznego gońca.",
@@ -114,31 +96,31 @@
           "11": "Czarne zyskują przestrzeń hetmańską i ścigają gońca, ale tworzą haki na a6 i b5; Gb3 po prostu zachowuje figurę.",
           "13": "Czarne wzmacniają e5 i kończą skorupę, ale pozostają mniej aktywne; twój następny plan to c3, po którym następuje d4."
         },
+        "3": {
+          "1": "Czarne zajmują równą przestrzeń centralną, ale e5 staje się celem; twój Sf3 atakuje je natychmiast.",
+          "3": "Czarne rozwijają się i bronią e5, ale skoczek wkracza na pole przypięcia; Gb5 używa tego od razu.",
+          "5": "Czarne zadają gońcowi pytanie i zyskują przestrzeń hetmańską; Ga4 odmawia zwolnienia presji.",
+          "7": "Czarne atakują e4 przed roszadą, więc twoje d4 musi być decyzją, a nie nawykiem.",
+          "9": "Czarne chwytają e4 skoczkiem — pionek Marshalla. Teraz d4 odpowiada w centrum.",
+          "11": "Czarne wygrywają pionka i zmniejszają centrum, ale otwierają linie, będąc w tyle z rozwojem; roszada jest twoją odpowiedzią.",
+          "13": "Czarne rozwijają się ku bezpieczeństwu i zachowują dodatkowego pionka, ale figury hetmańskie pozostają uśpione; Te1 zwiększa presję centralną.",
+          "15": "Czarne wzmacniają e5 i przygotowują roszadę, ale pozostają skrępowane; c3 atakuje pionka próbującego utrzymać centrum.",
+          "17": "Czarne na chwilę chwytają drugiego pionka, ale pozwalają twojemu skoczkowi wejść do centrum z tempem.",
+          "19": "Czarne w końcu roszują i utrzymują bliskość równowagi materiałowej, ale twój rozwój i centralne pola mówią prawdziwą historię."
+        },
+        "4": {
+          "1": "Czarne zajmują równą przestrzeń centralną, ale e5 staje się celem; twój Sf3 atakuje je natychmiast.",
+          "3": "Czarne rozwijają się i bronią e5, ale skoczek wkracza na pole przypięcia; Gb5 używa tego od razu.",
+          "5": "Czarne zadają gońcowi pytanie i zyskują przestrzeń hetmańską; Ga4 odmawia zwolnienia presji.",
+          "7": "Czarne atakują e4 przed roszadą, więc twoje d4 musi być decyzją, a nie nawykiem.",
+          "9": "Czarne chwytają e4 skoczkiem — pionek Marshalla. Teraz d4 odpowiada w centrum.",
+          "11": "Czarne wygrywają pionka i zmniejszają centrum, ale otwierają linie, będąc w tyle z rozwojem; roszada jest twoją odpowiedzią.",
+          "13": "Czarne rozwijają się ku bezpieczeństwu i zachowują dodatkowego pionka, ale figury hetmańskie pozostają uśpione; Te1 zwiększa presję centralną.",
+          "15": "Czarne wzmacniają e5 i przygotowują roszadę, ale pozostają skrępowane; c3 atakuje pionka próbującego utrzymać centrum.",
+          "17": "Czarne na chwilę chwytają drugiego pionka, ale pozwalają twojemu skoczkowi wejść do centrum z tempem.",
+          "19": "Czarne w końcu roszują i utrzymują bliskość równowagi materiałowej, ale twój rozwój i centralne pola mówią prawdziwą historię."
+        },
         "5": {
-          "1": "Czarne zajmują równą przestrzeń centralną, ale e5 staje się celem; twój Sf3 atakuje je natychmiast.",
-          "3": "Czarne rozwijają się i bronią e5, ale skoczek wkracza na pole przypięcia; Gb5 używa tego od razu.",
-          "5": "Czarne zadają gońcowi pytanie i zyskują przestrzeń hetmańską; Ga4 odmawia zwolnienia presji.",
-          "7": "Czarne atakują e4 przed roszadą, więc twoje d4 musi być decyzją, a nie nawykiem.",
-          "9": "Czarne chwytają e4 skoczkiem — pionek Marshalla. Teraz d4 odpowiada w centrum.",
-          "11": "Czarne wygrywają pionka i zmniejszają centrum, ale otwierają linie, będąc w tyle z rozwojem; roszada jest twoją odpowiedzią.",
-          "13": "Czarne rozwijają się ku bezpieczeństwu i zachowują dodatkowego pionka, ale figury hetmańskie pozostają uśpione; Te1 zwiększa presję centralną.",
-          "15": "Czarne wzmacniają e5 i przygotowują roszadę, ale pozostają skrępowane; c3 atakuje pionka próbującego utrzymać centrum.",
-          "17": "Czarne na chwilę chwytają drugiego pionka, ale pozwalają twojemu skoczkowi wejść do centrum z tempem.",
-          "19": "Czarne w końcu roszują i utrzymują bliskość równowagi materiałowej, ale twój rozwój i centralne pola mówią prawdziwą historię."
-        },
-        "6": {
-          "1": "Czarne zajmują równą przestrzeń centralną, ale e5 staje się celem; twój Sf3 atakuje je natychmiast.",
-          "3": "Czarne rozwijają się i bronią e5, ale skoczek wkracza na pole przypięcia; Gb5 używa tego od razu.",
-          "5": "Czarne zadają gońcowi pytanie i zyskują przestrzeń hetmańską; Ga4 odmawia zwolnienia presji.",
-          "7": "Czarne atakują e4 przed roszadą, więc twoje d4 musi być decyzją, a nie nawykiem.",
-          "9": "Czarne chwytają e4 skoczkiem — pionek Marshalla. Teraz d4 odpowiada w centrum.",
-          "11": "Czarne wygrywają pionka i zmniejszają centrum, ale otwierają linie, będąc w tyle z rozwojem; roszada jest twoją odpowiedzią.",
-          "13": "Czarne rozwijają się ku bezpieczeństwu i zachowują dodatkowego pionka, ale figury hetmańskie pozostają uśpione; Te1 zwiększa presję centralną.",
-          "15": "Czarne wzmacniają e5 i przygotowują roszadę, ale pozostają skrępowane; c3 atakuje pionka próbującego utrzymać centrum.",
-          "17": "Czarne na chwilę chwytają drugiego pionka, ale pozwalają twojemu skoczkowi wejść do centrum z tempem.",
-          "19": "Czarne w końcu roszują i utrzymują bliskość równowagi materiałowej, ale twój rozwój i centralne pola mówią prawdziwą historię."
-        },
-        "7": {
           "1": "Czarne zajmują równą przestrzeń centralną, ale e5 staje się celem; twój Sf3 atakuje je natychmiast.",
           "3": "Czarne rozwijają się i bronią e5, ale skoczek wkracza na pole przypięcia; Gb5 używa tego od razu.",
           "5": "Schliemann atakuje e4 i oferuje pionka za otwarte linie, ale osłabia czarnego króla; Sc3 pozostaje spokojne.",
@@ -147,7 +129,7 @@
           "11": "Czarne aktywnie rozwijają się ku f2 i centrum, a jednak zostawiają królowi mało osłony; Ge2 przygotowuje roszadę.",
           "13": "Czarne roszują z brakującym pionkiem f. Ty też możesz roszować, a potem atakować wysuniętego pionka e i otwartego króla."
         },
-        "8": {
+        "6": {
           "1": "Czarne zajmują równą przestrzeń centralną, ale e5 staje się celem; twój Sf3 atakuje je natychmiast.",
           "3": "Czarne rozwijają się i bronią e5, ale skoczek wkracza na pole przypięcia; Gb5 używa tego od razu.",
           "5": "Klasyczny goniec patrzy na f2 i aktywnie się rozwija, ale daje ci czas na c3 i d4.",
@@ -162,71 +144,36 @@
       "title": "Zagraj hiszpański ucisk",
       "intro": "Ruy Lopez to nie wyścig po tanie pionki. Naucz się, jak presja na e5, przełom c3–d4 i manewr skoczka zamieniają spokojne otwarcie w długoterminowy ucisk.",
       "steps": [
-        "Gb5 to presja z cierpliwością. Skoczek na c6 broni e5, więc każda wymiana lub posunięcie wokół centrum musi być liczona przez to przypięcie.",
-        "To jest wymarzona skorupa po wylądowaniu dźwigni: król zroszowany, wieża na e1, goniec bezpieczny na b3, pionki na c3 i d4. Czarne muszą teraz wymienić się, trzymać e5 albo oddać przestrzeń.",
-        "Dlaczego białe zużywają tempo na c3, nim popchną d4?",
+        "Gb5 to presja z cierpliwością.",
         "Skorupa jest kompletna. Zwolnij centralną dźwignię.",
-        "Hiszpański ucisk jest powolny. Sd2–f1 to nie dziwny taniec: skoczek zmierza ku g3 lub e3, obserwuje f5 i d5 oraz zwalnia c2 dla gońca.",
-        "Czarne wzmocniły linię e. Popraw swoją najgorszą figurę klasycznym manewrem hiszpańskim.",
-        "Wczesna gałąź d4 to inna broń: czarne mają pionka, ale ty zroszowałeś, scentralizowałeś wieżę i utrzymałeś gońca przy życiu. Nie chwytaj go z powrotem lekkomyślnie; najpierw użyj prowadzenia.",
+        "Popraw swoją najgorszą figurę klasycznym manewrem hiszpańskim.",
         "Czarne przyjęły centralnego pionka. Odpowiedz rozwojem, nie chciwością.",
-        "Czarne często wygrywają „darmowe” tempo, ścigając gońca przez …Sa5 i rozszerzając się przez …c5. Nie odpowiadaj tanio po stronie hetmańskiej. Zachowaj gońca, zachowaj centrum i zmusz zbłąkanego skoczka, by się uzasadnił.",
-        "Jaka jest zdyscyplinowana hiszpańska odpowiedź na pościg czarnych po stronie hetmańskiej?"
+        "Czarne często wygrywają „darmowe” tempo, ścigając gońca przez …Sa5 i rozszerzając się przez …c5."
       ],
       "why": {
-        "2": "c3 zamienia d4 z gestu jednoruchowego w strukturę. Jeśli czarne wymienią się tam, cxd4 utrzymuje szerokie centrum; jeśli czarne poczekają, napięcie wciąż kosztuje czas.",
-        "3": "d4! to ruch, który całe ustawienie przygotowało. Wyzwa e5, zyskuje przestrzeń i zmusza czarne do wyboru między napięciem, wymianą a pasywną obroną.",
-        "5": "Sd2 i Sf1 przestawiają skoczka, nim cokolwiek wymusisz. W Ruy Lopezie strona z cierpliwszym poprawianiem figur często posiada przełom, gdy wreszcie ląduje.",
-        "7": "O-O i Te1 stawiają bezpieczeństwo króla i presję centralną na pierwszym miejscu. Pionek na d4 nigdzie nie idzie; prawdziwym celem jest brak rozwoju czarnych.",
-        "9": "Demonstracja hetmańska kosztuje czarne koordynację. Centrum jest tam, gdzie twoje figury już celują, a skoczek na a5 często wraca dopiero po zakończeniu ważnych decyzji."
-      },
-      "options": {
-        "2": [
-          "Wspiera centrum i pozwala białym odbić na d4 pionkiem",
-          "Trwale zapobiega …Sa5, więc hiszpańskiego gońca nigdy nie da się ścigać",
-          "Głównie przygotowuje Hc2, łącząc wieże przed jakąkolwiek akcją centralną"
-        ],
-        "9": [
-          "Użyj d4, by otworzyć centrum, gdy skoczek a5 jest od niego daleko",
-          "Ścigaj pionka b5 przez a4, nim zrobisz cokolwiek w centrum",
-          "Wymień od razu gońca za skoczka a5, nim stanie się mocny"
-        ]
+        "1": "d4! to ruch, który całe ustawienie przygotowało. Wyzwa e5, zyskuje przestrzeń i zmusza czarne do wyboru między napięciem, wymianą a pasywną obroną.",
+        "2": "Sd2 i Sf1 przestawiają skoczka, nim cokolwiek wymusisz. W Ruy Lopezie strona z cierpliwszym poprawianiem figur często posiada przełom, gdy wreszcie ląduje.",
+        "3": "O-O i Te1 stawiają bezpieczeństwo króla i presję centralną na pierwszym miejscu. Pionek na d4 nigdzie nie idzie; prawdziwym celem jest brak rozwoju czarnych."
       }
     },
     "ruy-lopez-traps": {
       "title": "Pułapki Ruy Lopeza: chciwość ma cenę",
       "intro": "Taktyki hiszpańskie zwykle karzą pośpiech: pionek chwycony zbyt wcześnie, goniec ścigany zbyt daleko albo przełom centralny zrobiony bez rozwoju. Naucz się ostrych momentów bez porzucania ucisku.",
       "steps": [
-        "Pułapka Arki Noego to etykieta ostrzegawcza na hiszpańskim gońcu. Po nieostrożnym Hxd4 czarny walec pionkowy …c5, …Ge6 i …c4 może uwięzić gońca na b3 wewnątrz hetmańskiej „arki”.",
-        "Czarne właśnie dały ci pionka d4. Dlaczego Hxd4 jest złym rodzajem chciwości?",
+        "Pułapka Arki Noego to etykieta ostrzegawcza na hiszpańskim gońcu.",
         "Odmów chwytania hetmanem. Podważ pionka i odbij z rozwojem.",
-        "Wymiana na c6, po której następuje Sxe5, wygląda na czystego pionka. Jest tylko pożyczony: …Hd4 uderza zarówno skoczka na e5, jak i pionka na e4, podczas gdy czarne zachowują parę gońców i otwarte linie.",
-        "Dlaczego automatyczne Gxc6, po którym następuje Sxe5, jest zwykle fałszywym skrótem?",
-        "Czarne chwyciły figury w Klasycznym centrum. Użyj dźwigni pionkowej, która atakuje skoczka i otwiera ogień krzyżowy.",
-        "Czarne popchnęły pionka Schliemanna na e4 i zaatakowały twojego skoczka. Wybierz centralną odpowiedź.",
-        "Czarne ścigały twojego gońca i rozszerzyły się po stronie hetmańskiej. Ukórz zbłąkanego skoczka przez centrum.",
-        "Czarne wzięły e4, nim ukończyły rozwój. Użyj otwartej linii, a potem kwestionuj skoczka."
+        "Użyj dźwigni pionkowej, która atakuje skoczka i otwiera ogień krzyżowy.",
+        "Wybierz centralną odpowiedź.",
+        "Ukórz zbłąkanego skoczka przez centrum.",
+        "Użyj otwartej linii, a potem kwestionuj skoczka.",
+        "Te1! natychmiast atakuje intruza."
       ],
       "why": {
-        "1": "Pionek nigdzie nie idzie. Hxd4 pozwala …c5 z tempem, potem …Ge6 i …c4: nagle hetman i goniec walczą o te same kilka pól.",
-        "2": "c3! atakuje wysuniętego pionka, nie wystawiając hetmana. Jeśli czarne zbiją, Sxc3 rozwija się z tempem i utrzymuje hiszpańskiego gońca bezpiecznego za centrum.",
-        "4": "Hiszpańskie przypięcie to presja, nie kupon na darmowego pionka. Dopóki czarne nie są nierozwinięte albo linia e nie pracuje dla ciebie, wymiana gońca może rozwiązać obronę czarnych za nich.",
-        "5": "d5! uderza skoczka na c6, gdy goniec czarnych i skoczek e4 są wciąż luźni. Dokładna kontynuacja zależy od czarnych, ale centralna dźwignia to ruch, który sprawia, że chciwość boli.",
-        "6": "Sd4! centralizuje się zamiast cofać do domu. Skoczek atakuje c6, blokuje centralną ekspansję czarnych i zostawia pionka e4 odsłoniętego jako długoterminowy cel.",
-        "7": "d4! otwiera pozycję, gdy skoczek siedzi na a5. Po cxd4 cxd4 twoje centrum jest szerokie, a demonstracja hetmańska nie pomogła czarnym go bronić.",
-        "8": "Te1! natychmiast atakuje intruza. Gdy …d5 go wspiera, d3 pyta ponownie: skoczek musi się ruszyć albo stać się celem, podczas gdy czarny król wciąż jest w centrum."
-      },
-      "options": {
-        "1": [
-          "Stawia hetmana na drodze walca pionkowego i pozostawia b3 bez powietrza",
-          "Natychmiast traci e4 na szachu na b4",
-          "Blokuje linię e, więc białe nigdy więcej nie mogą krótko roszować"
-        ],
-        "4": [
-          "Bo hetman czarnych może uderzyć e4 i skoczka razem, przywracając równowagę aktywnością",
-          "Bo pionek a6 może zbić gońca na c6, nim skoczek się ruszy",
-          "Bo białe są wtedy zmuszone roszować hetmańsko i porzucić centrum"
-        ]
+        "1": "c3! atakuje wysuniętego pionka, nie wystawiając hetmana. Jeśli czarne zbiją, Sxc3 rozwija się z tempem i utrzymuje hiszpańskiego gońca bezpiecznego za centrum.",
+        "2": "d5! uderza skoczka na c6, gdy goniec czarnych i skoczek e4 są wciąż luźni. Dokładna kontynuacja zależy od czarnych, ale centralna dźwignia to ruch, który sprawia, że chciwość boli.",
+        "3": "Sh4! utrzymuje skoczka w grze i celuje w f5 i g6. Czarne nie wykorzystają luźnego centrum — pionek e4 pozostaje długoterminowym celem.",
+        "4": "d4! otwiera pozycję, gdy skoczek siedzi na a5. Po cxd4 cxd4 twoje centrum jest szerokie, a demonstracja hetmańska nie pomogła czarnym go bronić.",
+        "5": "We1! natychmiast atakuje intruza. Gdy …d5 go wspiera, Gxc6+ eliminuje obrońcę i zostawia Czarnych z rozbitym skrzydłem hetmańskim."
       }
     }
   },

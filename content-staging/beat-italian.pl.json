@@ -4,29 +4,18 @@
       "title": "Zmierz się z włoską od pierwszego ruchu",
       "intro": "Odpowiesz na włoską własnymi rękami: najpierw Dwa Skoczki, potem gałęzie Giuoco i Evansa, a następnie najostrzejsze centralne próby białych.",
       "steps": [
-        "Twój domyślny obraz: czarne figury rozwinięte, król po roszadzie, e5 bezpieczne, a centrum gotowe do otwarcia. Gracz włoski wciąż przygotowuje c3-d4.",
-        "Graj ciche włoskie jako czarne. Podążaj za strzałkami i słuchaj, czego chce biały.",
+        "Twój domyślny obraz, czarne figury rozwinięte, król po roszadzie, e5 bezpieczne.",
+        "Graj ciche włoskie jako czarne.",
         "Teraz powtórz z pamięci obronę cichego włoskiego.",
-        "Dlaczego Nf6 to kluczowy ruch antywłoski?",
-        "Biały stosuje porządek ruchów z gońcem na początku. Odpowiedz na plan Giuoco aktywną grą w centrum.",
-        "Powtórz z pamięci odpowiedź na Giuoco, zwłaszcza szach i bicie w centrum.",
-        "Teraz zmierz się z gambitem Evansa. Weź pionka, a potem kontratakuj centrum, zamiast się chować.",
+        "Biały stosuje porządek ruchów z gońcem na początku.",
+        "Powtórz z pamięci odpowiedź na Giuoco.",
+        "Teraz zmierz się z gambitem Evansa.",
         "Powtórz z pamięci odpowiedź na Evansa.",
         "Biały od razu atakuje f7. Przejdź bezpieczną antidotą dwóch skoczków.",
         "Powtórz z pamięci antidotum na Fegatello.",
         "Biały uderza natychmiastowym d4. Z pamięci otwórz centrum i kontratakuj.",
-        "Masz teraz pięć odpowiedzi: cichy rozwój, kontry w centrum, antidotum na Evansa i bezpieczną drogę dwóch skoczków. Wspólna logika to aktywność, zanim biały dokończy rozwój."
+        "Masz teraz pięć odpowiedzi, cichy rozwój, kontry w centrum."
       ],
-      "why": {
-        "3": "Nf6 rozwija figury i atakuje e4. Ponieważ nie zagrałeś jeszcze Bc5, biały nie może tak łatwo wejść w normalny porządek ruchów Giuoco lub Evansa."
-      },
-      "options": {
-        "3": [
-          "Atakuje e4 i unika dokładnego porządku ruchów Giuoco i Evansa",
-          "Uniemożliwia Sg5 do końca partii, bo skoczek f6 pilnuje g4",
-          "Po ...Sa5 wygrywa gońca c4, bo goniec nie ma odwrotu"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Zajmij swoją część centrum, zanim Białe zbudują tam drugiego piona.",
@@ -44,6 +33,15 @@
           "9": "Umocnij e5 i otwórz c8 dla gońca; następnie roszada.",
           "11": "Najpierw zabezpiecz króla; dopiero potem otwieraj centrum bez obaw."
         },
+        "3": {
+          "1": "Zajmij swoją część centrum, zanim Białe zbudują tam drugiego piona.",
+          "3": "Naśladuj tylko dlatego, że Białe zobowiązały się wcześnie; goniec patrzy na f2 i zaprasza dyskusję o Evansie.",
+          "5": "Rozwijaj się ku centrum i broń e5; nie gonisz jeszcze duchów.",
+          "7": "Rozwijaj się z tempem: atakuj e4, zanim centrum d4 Białych będzie bezpieczne.",
+          "9": "Otwórz centrum, gdy król Białych wciąż w nim jest.",
+          "11": "Najpierw szach: zmusza skoczka Białych na c3 i przerywa płynny rozwój.",
+          "13": "Weź piona centralnego; przewaga Białych jest uzasadnieniem, nie sama chciwość."
+        },
         "4": {
           "1": "Zajmij swoją część centrum, zanim Białe zbudują tam drugiego piona.",
           "3": "Naśladuj tylko dlatego, że Białe zobowiązały się wcześnie; goniec patrzy na f2 i zaprasza dyskusję o Evansie.",
@@ -57,10 +55,11 @@
           "1": "Zajmij swoją część centrum, zanim Białe zbudują tam drugiego piona.",
           "3": "Naśladuj tylko dlatego, że Białe zobowiązały się wcześnie; goniec patrzy na f2 i zaprasza dyskusję o Evansie.",
           "5": "Rozwijaj się ku centrum i broń e5; nie gonisz jeszcze duchów.",
-          "7": "Rozwijaj się z tempem: atakuj e4, zanim centrum d4 Białych będzie bezpieczne.",
-          "9": "Otwórz centrum, gdy król Białych wciąż w nim jest.",
-          "11": "Najpierw szach: zmusza skoczka Białych na c3 i przerywa płynny rozwój.",
-          "13": "Weź piona centralnego; przewaga Białych jest uzasadnieniem, nie sama chciwość."
+          "7": "Przyjmij piona i spraw, by Białe udowodniły, że rozwój jest wart materiału.",
+          "9": "Trzymaj gońca aktywnego poza łańcuchem pionów i zostaw c6 wolne dla skoczka.",
+          "11": "Otwórz centrum, gdy król Białych wciąż w nim jest.",
+          "13": "Kontratakuj natychmiast na e4; pasywna obrona to dokładnie to, czego chce Evans.",
+          "15": "Odpowiedz na kopnięcie piona kontratakiem w centrum, uwalniając grę z tempem."
         },
         "6": {
           "1": "Zajmij swoją część centrum, zanim Białe zbudują tam drugiego piona.",
@@ -74,13 +73,12 @@
         },
         "7": {
           "1": "Zajmij swoją część centrum, zanim Białe zbudują tam drugiego piona.",
-          "3": "Naśladuj tylko dlatego, że Białe zobowiązały się wcześnie; goniec patrzy na f2 i zaprasza dyskusję o Evansie.",
-          "5": "Rozwijaj się ku centrum i broń e5; nie gonisz jeszcze duchów.",
-          "7": "Przyjmij piona i spraw, by Białe udowodniły, że rozwój jest wart materiału.",
-          "9": "Trzymaj gońca aktywnego poza łańcuchem pionów i zostaw c6 wolne dla skoczka.",
-          "11": "Otwórz centrum, gdy król Białych wciąż w nim jest.",
-          "13": "Kontratakuj natychmiast na e4; pasywna obrona to dokładnie to, czego chce Evans.",
-          "15": "Odpowiedz na kopnięcie piona kontratakiem w centrum, uwalniając grę z tempem."
+          "3": "Rozwijaj się ku centrum i broń e5; nie gonisz jeszcze duchów.",
+          "5": "Atakuj e4 i wybierz Partię Dwóch Skoczków, przecinając ruch kolejność Giuoco i Evansa Białych.",
+          "7": "Przeciwstaw się atakowi na f7 uderzeniem w centrum; nigdy nie broń pasywnie.",
+          "9": "Goń skoczka i zaakceptuj deficyt piona; to omija drogę do Fegatello.",
+          "11": "Otwórz linie i zakwestionuj d5, zanim Białe dokończą rozwój.",
+          "13": "Odbij ku centrum; uszkodzone piony kupują aktywność i parę gońców."
         },
         "8": {
           "1": "Zajmij swoją część centrum, zanim Białe zbudują tam drugiego piona.",
@@ -92,15 +90,6 @@
           "13": "Odbij ku centrum; uszkodzone piony kupują aktywność i parę gońców."
         },
         "9": {
-          "1": "Zajmij swoją część centrum, zanim Białe zbudują tam drugiego piona.",
-          "3": "Rozwijaj się ku centrum i broń e5; nie gonisz jeszcze duchów.",
-          "5": "Atakuj e4 i wybierz Partię Dwóch Skoczków, przecinając ruch kolejność Giuoco i Evansa Białych.",
-          "7": "Przeciwstaw się atakowi na f7 uderzeniem w centrum; nigdy nie broń pasywnie.",
-          "9": "Goń skoczka i zaakceptuj deficyt piona; to omija drogę do Fegatello.",
-          "11": "Otwórz linie i zakwestionuj d5, zanim Białe dokończą rozwój.",
-          "13": "Odbij ku centrum; uszkodzone piony kupują aktywność i parę gońców."
-        },
-        "10": {
           "1": "Zajmij swoją część centrum, zanim Białe zbudują tam drugiego piona.",
           "3": "Rozwijaj się ku centrum i broń e5; nie gonisz jeszcze duchów.",
           "5": "Atakuj e4 i wybierz Partię Dwóch Skoczków, przecinając ruch kolejność Giuoco i Evansa Białych.",
@@ -126,6 +115,15 @@
           "8": "Białe ładują d4 i akceptują zablokowanego skoczka hetmańskiego jako cenę.",
           "10": "Białe usuwają króla, zanim otworzą centrum."
         },
+        "3": {
+          "0": "Białe zgłaszają roszczenie do centrum i otwierają obu gońców, oczekując szybkiego rozwoju.",
+          "2": "Białe celują w f7, zanim zdecydują, czy Nf3 powinno przyjść następne.",
+          "4": "Białe atakują e5 i przygotowują normalną kolejność ruchów włoskich.",
+          "6": "Białe ładują d4 i akceptują zablokowanego skoczka hetmańskiego jako cenę.",
+          "8": "Białe uderzają w e5 i twojego gońca naraz, zanim dokończysz rozwój.",
+          "10": "Białe odbijają ku centrum i otwierają linię e dla presji.",
+          "12": "Białe tymczasowo oddają e4, zakładając, że rozwój i otwarte linie znaczą więcej."
+        },
         "4": {
           "0": "Białe zgłaszają roszczenie do centrum i otwierają obu gońców, oczekując szybkiego rozwoju.",
           "2": "Białe celują w f7, zanim zdecydują, czy Nf3 powinno przyjść następne.",
@@ -139,10 +137,11 @@
           "0": "Białe zgłaszają roszczenie do centrum i otwierają obu gońców, oczekując szybkiego rozwoju.",
           "2": "Białe celują w f7, zanim zdecydują, czy Nf3 powinno przyjść następne.",
           "4": "Białe atakują e5 i przygotowują normalną kolejność ruchów włoskich.",
-          "6": "Białe ładują d4 i akceptują zablokowanego skoczka hetmańskiego jako cenę.",
-          "8": "Białe uderzają w e5 i twojego gońca naraz, zanim dokończysz rozwój.",
-          "10": "Białe odbijają ku centrum i otwierają linię e dla presji.",
-          "12": "Białe tymczasowo oddają e4, zakładając, że rozwój i otwarte linie znaczą więcej."
+          "6": "Biały oddaje pionka skrzydłowego, by odciągnąć twojego gońca i zyskać c3-d4 z tempem.",
+          "8": "Biały atakuje gońca i przygotowuje centralne uderzenie d4.",
+          "10": "Białe uderzają w e5 i twojego gońca naraz, zanim dokończysz rozwój.",
+          "12": "Biały robi roszadę w stronę ataku i zostawia pionka c3 jako przynętę.",
+          "14": "Biały odpędza skoczka i liczy, że pozostaniesz w defensywie."
         },
         "6": {
           "0": "Białe zgłaszają roszczenie do centrum i otwierają obu gońców, oczekując szybkiego rozwoju.",
@@ -156,13 +155,12 @@
         },
         "7": {
           "0": "Białe zgłaszają roszczenie do centrum i otwierają obu gońców, oczekując szybkiego rozwoju.",
-          "2": "Białe celują w f7, zanim zdecydują, czy Nf3 powinno przyjść następne.",
-          "4": "Białe atakują e5 i przygotowują normalną kolejność ruchów włoskich.",
-          "6": "Biały oddaje pionka skrzydłowego, by odciągnąć twojego gońca i zyskać c3-d4 z tempem.",
-          "8": "Biały atakuje gońca i przygotowuje centralne uderzenie d4.",
-          "10": "Białe uderzają w e5 i twojego gońca naraz, zanim dokończysz rozwój.",
-          "12": "Biały robi roszadę w stronę ataku i zostawia pionka c3 jako przynętę.",
-          "14": "Biały odpędza skoczka i liczy, że pozostaniesz w defensywie."
+          "2": "Białe atakują e5 i przygotowują Bc4 bez straty czasu.",
+          "4": "Białe celują w f7 i marzą o c3-d4 lub szybkim Ng5.",
+          "6": "Białe atakują f7 i liczą, że odbijesz niedbale w Fegatello.",
+          "8": "Białe otwierają centrum i zapraszają Nxd5, ruch potrzebny do Fegatello.",
+          "10": "Białe wykorzystują szacha, by utrzymać inicjatywę i zakłócić twoje skrzydło hetmańskie.",
+          "12": "Białe biją w twoją pozycję, oczekując utrzymania dodatkowego piona."
         },
         "8": {
           "0": "Białe zgłaszają roszczenie do centrum i otwierają obu gońców, oczekując szybkiego rozwoju.",
@@ -177,15 +175,6 @@
           "0": "Białe zgłaszają roszczenie do centrum i otwierają obu gońców, oczekując szybkiego rozwoju.",
           "2": "Białe atakują e5 i przygotowują Bc4 bez straty czasu.",
           "4": "Białe celują w f7 i marzą o c3-d4 lub szybkim Ng5.",
-          "6": "Białe atakują f7 i liczą, że odbijesz niedbale w Fegatello.",
-          "8": "Białe otwierają centrum i zapraszają Nxd5, ruch potrzebny do Fegatello.",
-          "10": "Białe wykorzystują szacha, by utrzymać inicjatywę i zakłócić twoje skrzydło hetmańskie.",
-          "12": "Białe biją w twoją pozycję, oczekując utrzymania dodatkowego piona."
-        },
-        "10": {
-          "0": "Białe zgłaszają roszczenie do centrum i otwierają obu gońców, oczekując szybkiego rozwoju.",
-          "2": "Białe atakują e5 i przygotowują Bc4 bez straty czasu.",
-          "4": "Białe celują w f7 i marzą o c3-d4 lub szybkim Ng5.",
           "6": "Białe uderzają natychmiast, opierając się na szybkim rozwoju, a nie wolnym c3.",
           "8": "Białe kopią twojego skoczka i próbują zamrozić centrum, zanim kontratakujesz.",
           "10": "Białe wiążą c6 i chcą, byś marnował czas na rozwiązywanie związania."
@@ -196,114 +185,28 @@
       "title": "Atakuj centrum włoskiej",
       "intro": "Włoska wygląda klasycznie, ale jej centrum kosztuje czas, a goniec może stać się celem. Naucz się, kiedy bić e4, kiedy oddawać materiał i dlaczego aktywność w centrum wygrywa z bierną obroną.",
       "steps": [
-        "Powolne włoskie ma ukryty koszt: c3 blokuje skoczka hetmańskiego, a d4 wciąż wymaga przygotowania. Gdy biały ładuje centrum, ty kończysz rozwój i przygotowujesz kontruderzenie.",
-        "Dlaczego czarne powinny walczyć w centrum, zanim biały dokończy c3-d4?",
-        "Biały właśnie oddał pionka e za szybkość. Weź go właściwą figurą.",
-        "Evans to wymiana: biały daje pionka za szybkość. Twoim zadaniem nie jest utrzymanie każdego pionka. Twoim zadaniem jest uderzyć, zanim przewaga rozwojowa stanie się atakiem.",
-        "Biały zrobił roszadę i chce pchnąć centrum do przodu. Zacznij kontratak Evansa.",
-        "Odtwórz z pamięci walkę w Giuoco i zakończ na biciu w centrum.",
-        "Pamiętaj wzorzec antywłoski: naciskaj e4, otwieraj centrum, gdy biały nie ma roszady, i używaj d5 lub Na5 do odpędzania gońca. Pasywna obrona to właśnie to, czego chce ten system."
+        "Powolne włoskie ma ukryty koszt: c3 blokuje skoczka hetmańskiego, a d4 wciąż wymaga przygotowania.",
+        "Weź go właściwą figurą.",
+        "Evans to wymiana: biały daje pionka za szybkość. Twoim zadaniem nie jest utrzymanie każdego pionka.",
+        "Zacznij kontratak Evansa.",
+        "Pamiętaj wzorzec antywłoski, naciskaj e4, otwieraj centrum, gdy biały nie ma roszady."
       ],
       "why": {
-        "1": "c3-d4 to marzenie włoskiego. Jeśli przejdzie bez oporu, biały zyskuje przestrzeń, otwarte diagonale i łatwy rozwój. Kontruj wcześnie, a goniec na c4 stanie się celem zamiast bohaterem.",
-        "2": "Nxe4! to kontra w centrum. Czarne wygrywają pionka, bo biały zużył ruchy na c3 i d4 zamiast na roszadę; bicie usprawiedliwia aktywność, nie chciwość.",
-        "4": "Nf6! atakuje e4, zanim biały jest gotowy. Jeśli e5 odpędza skoczka, d5! kontratakuje gońca i otwiera grę, gdy biały jest opóźniony w rozwoju."
-      },
-      "options": {
-        "1": [
-          "Włoskie centrum jest najsilniejsze, zanim którakolwiek strona się rozwinie",
-          "Gdy d4 się utrwali, biały zyskuje przestrzeń i uwalnia każdą figurę",
-          "Czarne muszą zawsze atakować f2 przed dziesiątym ruchem"
-        ]
-      },
-      "notes": {
-        "5": {
-          "1": "Zajmij swoją część centrum, zanim Białe zbudują tam drugiego piona.",
-          "3": "Naśladuj tylko dlatego, że Białe zobowiązały się wcześnie; goniec patrzy na f2 i zaprasza dyskusję o Evansie.",
-          "5": "Rozwijaj się ku centrum i broń e5; nie gonisz jeszcze duchów.",
-          "7": "Rozwijaj się z tempem: atakuj e4, zanim centrum d4 Białych będzie bezpieczne.",
-          "9": "Otwórz centrum, gdy król Białych wciąż w nim jest.",
-          "11": "Najpierw szach: zmusza skoczka Białych na c3 i przerywa płynny rozwój.",
-          "13": "Weź piona centralnego; przewaga Białych jest uzasadnieniem, nie sama chciwość."
-        }
-      },
-      "theirNotes": {
-        "5": {
-          "0": "Białe zgłaszają roszczenie do centrum i otwierają obu gońców, oczekując szybkiego rozwoju.",
-          "2": "Białe celują w f7, zanim zdecydują, czy Nf3 powinno przyjść następne.",
-          "4": "Białe atakują e5 i przygotowują normalną kolejność ruchów włoskich.",
-          "6": "Białe ładują d4 i akceptują zablokowanego skoczka hetmańskiego jako cenę.",
-          "8": "Białe uderzają w e5 i twojego gońca naraz, zanim dokończysz rozwój.",
-          "10": "Białe odbijają ku centrum i otwierają linię e dla presji.",
-          "12": "Białe tymczasowo oddają e4, zakładając, że rozwój i otwarte linie znaczą więcej."
-        }
+        "1": "Nxe4! to kontra w centrum. Czarne wygrywają pionka, bo biały zużył ruchy na c3 i d4 zamiast na roszadę; bicie usprawiedliwia aktywność, nie chciwość.",
+        "3": "Nf6! atakuje e4, zanim biały jest gotowy. Jeśli e5 odpędza skoczka, d5! kontratakuje gońca i otwiera grę, gdy biały jest opóźniony w rozwoju."
       }
     },
     "beat-italian-2": {
       "title": "Pułapki włoskiej odwrócone",
       "intro": "Gracze włoskiej żyją z trików na f7, szybkości Evansa i nadziei, że zabierzesz materiał w złym momencie. Poznaj sygnały ostrzegawcze, bezpieczne drogi i kontratak w stylu Traxlera.",
       "steps": [
-        "Fegatello zaczyna się, gdy biały zaprasza Nxd5. To bicie wpada w Nxf7 lub nacisk d4. Bezpieczna droga to Na5: odpędź gońca i zaakceptuj dynamiczną grę pionkami.",
-        "Przejdź z pamięci bezpieczną drogę przeciw Fegatello. Zauważ każdą przynętę, którą zastawia biały.",
-        "Co powinno zaalarmować czarne po exd5 w dwóch skoczkach?",
-        "Gra w stylu Traxlera to praktyczny kontratak: gdy Białe biorą f7, prawdziwą słabością staje się f2. Posunięcie otwierające to hazard, ale schemat taktyczny jest niezbędny.",
+        "Fegatello zaczyna się, gdy biały zaprasza Nxd5. To bicie wpada w Nxf7 lub nacisk d4.",
+        "Gra w stylu Traxlera to praktyczny kontratak, gdy Białe biorą f7.",
         "Białe wzięły piona f7. Odwróć atak przeciw f2.",
-        "Pułapka Evansa to pasywność. Jeśli bronisz dodatkowego piona ruch po ruchu, przewaga Białych w rozwoju staje się realna. Kontratakuj e4 i użyj d5, by oddać piona na swoich warunkach.",
-        "Powtórz z pamięci bezpieczną drogę Evansa, wraz z kontruderzeniem w centrum.",
-        "Wspólnym sygnałem ostrzegawczym jest szybkość. Gdy Białe oferują materiał za otwarte linie, zapytaj, czy możesz uderzyć w centrum, oddać materiał albo zaatakować f2. Nigdy nie odpowiadaj na dynamiczny gambit pasywną obroną."
+        "Wspólnym sygnałem ostrzegawczym jest szybkość."
       ],
       "why": {
-        "2": "Po exd5 pozycja jest otwarta, a f7 luźne. Rutynowe bicie może wpaść w Fegatello. Kontrgra i odpędzanie gońca liczą się bardziej niż natychmiastowe odzyskanie materiału.",
-        "4": "Bxf2+! przeciąga króla do przodu. Po Kxf2 Nxe4+ odzyskuje materiał z szachem, a król Białych stoi w centrum. To schemat kontrataku Traxlera."
-      },
-      "options": {
-        "2": [
-          "Biały uczynił f7 i otwartą linię e ważniejszymi niż pionek",
-          "Skoczek f6 jest atakowany przez dwa piony i musi się natychmiast cofnąć",
-          "Białe grożą natychmiastową wymianą hetmanów, która zabija całą grę czarnych"
-        ]
-      },
-      "notes": {
-        "1": {
-          "1": "Zajmij swoją część centrum, zanim Białe zbudują tam drugiego piona.",
-          "3": "Rozwijaj się ku centrum i broń e5; nie gonisz jeszcze duchów.",
-          "5": "Atakuj e4 i wybierz Partię Dwóch Skoczków, przecinając ruch kolejność Giuoco i Evansa Białych.",
-          "7": "Przeciwstaw się atakowi na f7 uderzeniem w centrum; nigdy nie broń pasywnie.",
-          "9": "Goń skoczka i zaakceptuj deficyt piona; to omija drogę do Fegatello.",
-          "11": "Otwórz linie i zakwestionuj d5, zanim Białe dokończą rozwój.",
-          "13": "Odbij ku centrum; uszkodzone piony kupują aktywność i parę gońców."
-        },
-        "6": {
-          "1": "Zajmij swoją część centrum, zanim Białe zbudują tam drugiego piona.",
-          "3": "Naśladuj tylko dlatego, że Białe zobowiązały się wcześnie; goniec patrzy na f2 i zaprasza dyskusję o Evansie.",
-          "5": "Rozwijaj się ku centrum i broń e5; nie gonisz jeszcze duchów.",
-          "7": "Przyjmij piona i spraw, by Białe udowodniły, że rozwój jest wart materiału.",
-          "9": "Trzymaj gońca aktywnego poza łańcuchem pionów i zostaw c6 wolne dla skoczka.",
-          "11": "Otwórz centrum, gdy król Białych wciąż w nim jest.",
-          "13": "Kontratakuj natychmiast na e4; pasywna obrona to dokładnie to, czego chce Evans.",
-          "15": "Odpowiedz na kopnięcie piona kontratakiem w centrum, uwalniając grę z tempem."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Białe zgłaszają roszczenie do centrum i otwierają obu gońców, oczekując szybkiego rozwoju.",
-          "2": "Białe atakują e5 i przygotowują Bc4 bez straty czasu.",
-          "4": "Białe celują w f7 i marzą o c3-d4 lub szybkim Ng5.",
-          "6": "Białe atakują f7 i liczą, że odbijesz niedbale w Fegatello.",
-          "8": "Białe otwierają centrum i zapraszają Nxd5, ruch potrzebny do Fegatello.",
-          "10": "Białe wykorzystują szacha, by utrzymać inicjatywę i zakłócić twoje skrzydło hetmańskie.",
-          "12": "Białe biją w twoją pozycję, oczekując utrzymania dodatkowego piona."
-        },
-        "6": {
-          "0": "Białe zgłaszają roszczenie do centrum i otwierają obu gońców, oczekując szybkiego rozwoju.",
-          "2": "Białe celują w f7, zanim zdecydują, czy Nf3 powinno przyjść następne.",
-          "4": "Białe atakują e5 i przygotowują normalną kolejność ruchów włoskich.",
-          "6": "Biały oddaje pionka skrzydłowego, by odciągnąć twojego gońca i zyskać c3-d4 z tempem.",
-          "8": "Biały atakuje gońca i przygotowuje centralne uderzenie d4.",
-          "10": "Białe uderzają w e5 i twojego gońca naraz, zanim dokończysz rozwój.",
-          "12": "Biały robi roszadę w stronę ataku i zostawia pionka c3 jako przynętę.",
-          "14": "Biały odpędza skoczka i liczy, że pozostaniesz w defensywie."
-        }
+        "2": "Bxf2+! przeciąga króla do przodu. Po Kxf2 Nxe4+ odzyskuje materiał z szachem, a król Białych stoi w centrum. To schemat kontrataku Traxlera."
       }
     }
   },

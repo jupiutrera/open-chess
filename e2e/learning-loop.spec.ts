@@ -117,7 +117,7 @@ function placementOf(c: Chess): string {
 }
 
 
-const step = (page: Page, n: number) => expect(page.getByText(`Step ${n} of 9`)).toBeVisible({ timeout: 10_000 })
+const step = (page: Page, n: number) => expect(page.getByText(`Step ${n} of 8`)).toBeVisible({ timeout: 10_000 })
 
 async function lessonRow(page: Page, lessonId: string) {
   return page.evaluate(async (id) => {
@@ -161,7 +161,7 @@ test('a lesson finished before closing recaps counted is repaired as complete', 
       req.onerror = () => reject(req.error)
     })
     const tx = db.transaction('lessonProgress', 'readwrite')
-    tx.objectStore('lessonProgress').put({ id: 'london-setup', lessonId: 'london-setup', stepsDone: 8, completed: false, currentStep: 8, updatedAt: Date.now() })
+    tx.objectStore('lessonProgress').put({ id: 'london-setup', lessonId: 'london-setup', stepsDone: 7, completed: false, currentStep: 7, updatedAt: Date.now() })
     await new Promise((resolve, reject) => {
       tx.oncomplete = resolve
       tx.onerror = () => reject(tx.error)
@@ -170,7 +170,7 @@ test('a lesson finished before closing recaps counted is repaired as complete', 
   })
   await page.reload()
   await expect.poll(async () => (await lessonRow(page, 'london-setup'))?.completed).toBe(true)
-  expect(await lessonRow(page, 'london-setup')).toMatchObject({ lessonId: 'london-setup', stepsDone: 9, completed: true, currentStep: 0 })
+  expect(await lessonRow(page, 'london-setup')).toMatchObject({ lessonId: 'london-setup', stepsDone: 8, completed: true, currentStep: 0 })
 })
 
 test('repeat until right, auto-advance, a shuffled practice round, and the next-day review', async ({ page }) => {
@@ -185,18 +185,11 @@ test('repeat until right, auto-advance, a shuffled practice round, and the next-
   // recall with a mistake: the line starts again from move one; only a clean run passes
   await walk(page, LINES.MAIN, 2)
   await expect(page.getByTestId('walk-again')).toBeVisible()
-  await expect(page.getByText('Step 3 of 9')).toBeVisible()
+  await expect(page.getByText('Step 3 of 8')).toBeVisible()
   await walk(page, LINES.MAIN)
   await step(page, 4)
 
-  // a wrong answer stays: it must be re-picked
-  // any wrong option: the distractors' wording is content, the order is shuffled
-  await page.getByTestId('quiz-options').getByRole('button').filter({ hasNotText: /locked behind/ }).first().click()
-  await expect(page.getByText('Wrong — pick again')).toBeVisible()
-  await expect(page.getByText('Step 4 of 9')).toBeVisible()
-  await page.getByRole('button', { name: /locked behind/ }).click()
-  await step(page, 5)
-  for (const [line, n] of [[LINES.G6, 6], [LINES.G6, 7], [LINES.C5, 8], [LINES.BF5, 9]] as const) {
+  for (const [line, n] of [[LINES.G6, 5], [LINES.G6, 6], [LINES.C5, 7], [LINES.BF5, 8]] as const) {
     await walk(page, line)
     await step(page, n)
   }
@@ -205,11 +198,11 @@ test('repeat until right, auto-advance, a shuffled practice round, and the next-
   await expect.poll(async () => (await lessonRow(page, 'london-setup'))?.completed).toBe(true)
   await page.getByRole('button', { name: /^Next/ }).click()
 
-  // the stage ends in practice: shuffled, the mistakes included, a wrong item coming back
+  // the stage ends in practice: similar positions, shuffled, each asked once
   await page.waitForURL(/practice\/lesson\/london-setup/)
   await expect(page.getByTestId('practice-left')).toBeVisible()
   await expect.poll(async () => (await lessonRow(page, 'london-setup'))?.completed).toBe(true)
-  expect(await lessonRow(page, 'london-setup')).toMatchObject({ stepsDone: 9, completed: true })
+  expect(await lessonRow(page, 'london-setup')).toMatchObject({ stepsDone: 8, completed: true })
   let missed = false
   for (let i = 0; i < 30; i++) {
     if (await page.getByTestId('practice-summary').isVisible()) break
@@ -264,7 +257,12 @@ test('repeat until right, auto-advance, a shuffled practice round, and the next-
             await clickSq(mv.to)
           } else {
             await page.waitForTimeout(400)
-            const now = await placement(page, black)
+            let now = ''
+            try {
+              now = await placement(page, black)
+            } catch {
+              break // the board unmounted: the item already advanced
+            }
             for (const cand of chess.moves({ verbose: true })) {
               const trial = new Chess(chess.fen())
               trial.move({ from: cand.from, to: cand.to, promotion: cand.promotion })
@@ -291,7 +289,7 @@ test('repeat until right, auto-advance, a shuffled practice round, and the next-
   }
   await expect(page.getByTestId('practice-summary')).toContainText('right first time')
   await expect(page.getByTestId('practice-summary')).toContainText('1-day streak')
-  expect(await lessonRow(page, 'london-setup')).toMatchObject({ stepsDone: 9, completed: true })
+  expect(await lessonRow(page, 'london-setup')).toMatchObject({ stepsDone: 8, completed: true })
 
   // tomorrow: everything practised is due again
   await page.evaluate(async () => {

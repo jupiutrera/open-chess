@@ -2,338 +2,178 @@
   "lessons": {
     "checkmate-patterns-back-rank": {
       "title": "Maty na ostatniej linii",
-      "intro": "Król za trzema nieruszonymi pionami nie ma powietrza. Jedna wieża lub hetman na ostatniej linii kończy partię. Naucz się to widzieć — na swoją korzyść i przeciwko sobie.",
+      "intro": "Trzy nieruchome pionki zamykają króla; szach na ostatniej linii matuje.",
       "steps": [
-        "Wzór: własne piony czarnych na f7, g7 i h7 to kraty klatki. Jedna wieża na e8 szachuje wzdłuż linii, a każde pole ucieczki jest już zajęte. Szukaj tego zawsze, gdy ostatnia linia nie ma obrońcy.",
-        "Lekarstwo to „luft”: jeden ruch pionem, np. …h6, daje królowi pole. Teraz Re8+ to zwykły szach — Kh7 i atak się kończy. Zanim zaatakujesz, poświęć tempo na własny luft; zanim zamatujesz, policz, kto broni ich ostatniej linii.",
-        "Ruch białych. Obie czarne wieże poszły polować na skrzydło hetmańskie. Ukarz to jednym ruchem.",
-        "Ruch białych: mat w 2. Która czarna figura jako jedyna pilnuje ostatniej linii?",
-        "Ruch białych: mat w 3. Twój hetman i wieża już stoją na linii f.",
-        "Ruch białych: mat w 3. Czarna wieża na c5 to jedyny przyjaciel ostatniej linii — a twoja ostatnia linia też jest słaba.",
-        "Ruch białych: mat w 3. Obie wieże celują w f8, ale król wciąż może schować się na g8. Najpierw zabierz mu to pole.",
-        "Ruch białych: mat w 4. Czarny hetman stoi na e3, więc liczą się tylko szachy. Zacznij od największej ofiary.",
-        "Twój król chowa się za f2, g2, h2, a ostatniej linii pilnuje tylko jedna wieża. Zanim zaczniesz własny atak, jaki nawyk jest najlepszy?"
+        "Własne pionki zamykają króla: szach na ostatniej linii matuje.",
+        "Białe grają: ukarz brakujących strażników ostatniej linii.",
+        "Białe grają: usuń jedynego strażnika ostatniej linii.",
+        "Białe grają: mat w trzech szachami.",
+        "Wabik wyciągnął wieżę: mat na ostatniej linii."
       ],
       "why": {
-        "2": "Re8#. Wieże z b6 i c4 nie zdążą wrócić na 8. linię, a f7, g7, h7 zabierają każde pole ucieczki. Powolny ruch, np. Ke2, dałby czas na …h6 albo …Rb8 — gdy ostatnia linia jest pusta, uderzaj od razu.",
-        "3": "Qxf8+! usuwa obrońcę. Rxf8 jest wymuszone, a potem Rxf8#, bo g7 i h7 blokują króla. Rxf6? przegrywa po …Qxb8: czarny hetman wisiał tylko dopóty, dopóki atakował go twój hetman.",
-        "4": "Qxf7+ Kh8, a potem przynęta Qf8+! Rxf8 Rxf8#: wieża z e8 zostaje ściągnięta na f8 i zbita z matem, a g7 i h7 zamykają róg. Zbicie piona Qxd5? pozwala na …Be6 i hetman z e2 zaczyna szachować.",
-        "5": "Qc8+! Rxc8 Rxc8+ Qe8 Rxe8#. Poświęcenie hetmana ściąga wieżę na c8, gdzie twoja bije ją z szachem, a zasłaniający hetman też pada. Qxe5?? zdobywa skoczka, ale wpada w …Rxc1#: zawsze najpierw sprawdź własną ostatnią linię.",
-        "6": "Bc4+ Kh8 wpycha króla do rogu. Potem Raxf8+! Rxf8 Rxf8#: czarna wieża z f2 musi odejść, by odbić, i otwiera linię f dla twojej drugiej wieży. Od razu Rxf8+? Kxf8 i król ucieka.",
-        "7": "Qxf7+! Rxf7 Rb8+ Rf8 Bxe6+ Kh8 Rxf8#. Ofiara ściąga wieżę na f7, Rb8+ zmusza ją do powrotu w związaniu na 8. linii, a Bxe6+ posyła króla na h8, więc związana wieża pada z matem. Rxf7? pozwala na …Qe4+ i szachują czarne.",
-        "8": "Luft, np. h3, kosztuje jedno tempo i do końca partii usuwa wszystkie sztuczki na ostatniej linii, więc twoje wieże mogą atakować. Zdublowanie wież wiąże dwie figury obroną, a samotna czarna wieża na e1 wciąż może dać mata bez hetmanów."
-      },
-      "options": {
-        "8": [
-          "Poświęcić tempo na spokojny luft",
-          "Zdublować wieże, by strzec 1. linii",
-          "Wymienić hetmany, by mata nie było"
-        ]
+        "1": "Re8#: wieże zbyt daleko, by wrócić, f7 g7 h7 blokują ucieczki. Uderz teraz.",
+        "2": "Qxf8+ Rxf8 Rxf8#: poświęcenie usuwa strażnika. g7 h7 pieczętują króla.",
+        "3": "Qxf7+ Kh8 Qf8+ Rxf8 Rxf8#: wabik wciąga wieżę na f8, pionki pieczętują róg."
       }
     },
     "checkmate-patterns-anastasia": {
       "title": "Mat Anastazji",
-      "intro": "Skoczek obok króla i wieża lub hetman na skrajnej linii: król zostaje przyciśnięty do brzegu przez własnego piona g. Nazwa pochodzi ze starej niemieckiej powieści, a wzór ciągle pojawia się w prawdziwych partiach.",
+      "intro": "Skoczek obok króla, wieża szachuje na skrajnej kolumnie.",
       "steps": [
-        "Wzór: skoczek na e7 kryje g8 i g6, własny pion czarnych blokuje g7, a wieża szachuje wzdłuż linii h. Przepis: szach skoczkiem z e7, król wchodzi na linię h, wieża lub hetman przechodzi na skrzydło.",
-        "Ruch czarnych. Skoczek na e2 już zabiera białemu królowi g1 i g3. Dokończ.",
-        "Ruch białych: mat w 2. Twój skoczek na e6 już pilnuje g5 i g7.",
-        "Ruch białych: mat w 2. Znajdź szach skoczkiem, który spycha króla w stronę linii h.",
-        "Ruch białych: mat w 3. Najpierw szach skoczkiem, potem hetman na linię h.",
-        "Ruch białych: mat w 3. Czarne proponują wymianę hetmanów. Przyjmij — odbicie otworzy ci linię.",
-        "Ruch białych: mat w 4. Czarny hetman i pion e3 są blisko twojego króla, więc tylko szachy. Zobacz, co ruch skoczka robi z przekątną b1–h7.",
-        "W macie Anastazji szachuje wieża. Jakie dokładnie jest zadanie skoczka?"
+        "Skoczek kryje g8 g6; wieża szachuje na kolumnie h.",
+        "Czarne grają: skoczek już kryje ucieczki.",
+        "Białe grają: wieża szachuje na kolumnie h.",
+        "Białe grają: szach skoczka wypycha króla.",
+        "Król utknął na kolumnie h: skoczek pieczętuje ucieczki."
       ],
       "why": {
-        "1": "…Rh5#. Wieża szachuje wzdłuż linii h, skoczek kryje g1 i g3, a g2 to własny pion białych. To mat Anastazji widziany z drugiej strony szachownicy.",
-        "2": "Rh3+ Bh4 Rxh4#. Goniec może tylko się zasłonić, a po jego zbiciu król jest zamknięty: skoczek kryje g5 i g7, linia h należy do ciebie, a g6 to własny pion czarnych. Nxg5? wymienia właśnie tego skoczka, który plecie sieć.",
-        "3": "Ne7+ Kh7 Rh4#. Skoczek na e7 kryje g8 i g6, g7 blokuje własny pion czarnych, a wieża przechodzi po 4. linii. Nh6+? gxh6 otwiera schronienie króla, zamiast go zamknąć.",
-        "4": "Ne7+ Kh7 Qh4+ Bh5 Qxh5#. Jedyną tarczą czarnych na linii h jest goniec i po prostu pada. Bxf7+? Rxf7 oddaje gońca i pozwala wieży bronić po 7. linii.",
-        "5": "Qxg5 hxg5 Ne7+ Kh7 Rh1#. Odbicie …hxg5 usuwa piona h, więc twoja wieża dochodzi na linię h, a e7 pilnuje g8 i g6 i g7 jest zablokowane. Najpierw Ne7+? Qxe7 i skoczek po prostu ginie.",
-        "6": "Ne7+ Kh8 Qxh7+! Kxh7 Rh2+ Qh5 Rxh5#. Szach skoczkiem otwiera też przekątną b1–h7, ofiara hetmana zrywa piona h, a wieża z d2 sunie po 2. linii na linię h. Nxg7? pozwala na …Qh1+ i to ciebie matują.",
-        "7": "Wieża szachuje z daleka, więc nie potrzebuje ochrony, a skoczek nigdy nie wiąże. Skoczek na e7 zabiera g8 i g6, a własny pion g7 zamyka ostatnie drzwi. Bez skoczka król po prostu odchodzi w bok."
-      },
-      "options": {
-        "7": [
-          "Zabrać g8 i g6, pola obok linii h",
-          "Chronić wieżę, by król jej nie zbił",
-          "Związać piona g7, by nie mógł ruszyć"
-        ]
+        "1": "Rh5#: skoczek kryje g1 g3, własny pionek blokuje g2. Mat na skrajnej kolumnie.",
+        "2": "Rh3+ Bh4 Rxh4#: goniec tylko blokuje. Skoczek kryje g5 g7, pionek blokuje g6.",
+        "3": "Ne7+ Kh7 Rh4#: skoczek kryje g8 g6, własny pionek blokuje g7."
       }
     },
     "checkmate-patterns-boden": {
       "title": "Mat Bodena: dwa gońce na krzyż",
-      "intro": "Dwa gońce na krzyżujących się przekątnych mogą zamatować same, jeśli własne figury króla zasłaniają mu ostatnie pola. Ulubiony cel to król po długiej roszadzie.",
+      "intro": "Dwaj gońcy krzyżują przekątne; własne figury blokują króla.",
       "steps": [
-        "Wzór: goniec z a6 szachuje przez b7, goniec z f4 kryje c7 i b8, a czarna wieża i skoczek na d8 i d7 zasłaniają resztę. Dwie przekątne tworzą X dokładnie na królu. Szukaj go, gdy pion b opuścił b7.",
-        "Ruch białych. Twój goniec na a6 już pilnuje b7 i c8. Wprowadź drugiego gońca.",
-        "Ruch czarnych. Białe zrobiły długą roszadę, a twój goniec na d3 już zabiera c2 i b1.",
-        "Ruch białych. Czarne właśnie zbiły na g1 i grożą …Rxd1+. Nie odbijaj — spójrz na c8.",
-        "Ruch białych. Twój goniec na b6 kontroluje c7 i d8. Skąd szachuje drugi?",
-        "Ruch białych: mat w 2. Czarne proponują wymianę hetmanów na h5. Masz coś lepszego: otwórz przekątną a6–c8.",
-        "Ruch białych: mat w 3. Król nigdy nie zrobił roszady, a e6 osłania jasne pola przed nim.",
-        "Dlaczego mat Bodena tak często zaczyna się od ofiary na c6 albo b7?"
+        "Krzyżujący gońcy szachują; własne figury blokują ucieczki.",
+        "Białe grają: wprowadź drugiego gońca.",
+        "Czarne grają: skrzyżuj gońców, mat królowi po krótkiej roszadzie.",
+        "Białe grają: zignoruj kradzież wieży, matuj.",
+        "Skrzyżowani gońcy matują: własne figury murują króla."
       ],
       "why": {
-        "1": "Bxd6#. Gońce się krzyżują: d6 szachuje po c7–b8, a a6 kryje b7 i c8, zaś a7 i a8 to własne bierki czarnych. Bxf6? po gxf6 to tylko wymiana gońca na skoczka i król się wymyka.",
-        "2": "…Ba3#. Goniec z e7 szachuje po a3–c1, goniec z d3 kryje c2 i b1, a d1 i d2 to własna wieża i pion białych. …Bxf1? tylko wymienia twojego najlepszego gońca.",
-        "3": "Ba6#. a6 szachuje przez b7, f4 kryje c7 i b8, a skoczek i wieża na d7 i d8 zamurowują króla. Rxg1? pozwala na …Nb8, które wszystko kryje; Bxd7+ tylko odzyskuje figurę.",
-        "4": "Be6#. Jeden goniec szachuje po e6–c8, drugi kryje c7 i d8, a czarna wieża i skoczek zajmują b8 i b7. Szach z odsłony, np. Kd3+, wygląda efektownie, ale po …Kd7 król wychodzi.",
-        "5": "Qxc6+! bxc6 Ba6#. Ofiara odciąga piona z b7, a6 szachuje przez b7, f4 kryje b8 i c7, a d7 i d8 to własne figury czarnych — ten sam finał, który zagrał sam Boden w 1853 roku. Qxh5? gxh5 wymienia hetmany i mata nie ma.",
-        "6": "Qxe6+! fxe6 Bh5+ g6 Bxg6#. Bicie pionem f otwiera przekątną h5–e8; goniec z g5 kryje e7 i d8, a d7 i f8 to własne figury czarnych. Znów dwa gońce na krzyż, tym razem na skrzydle królewskim. Nd6+? Bxd6 tylko traci skoczka.",
-        "7": "Przekątną a6–c8 zwykle zamyka pion b7 albo figura na c6. Oddanie tam hetmana rozrywa ją; król zostaje na miejscu, drugi goniec już stoi, a d7 i d8 robią resztę."
-      },
-      "options": {
-        "7": [
-          "Otwiera przekątną dla szachującego gońca",
-          "Wyciąga króla do przodu, na otwartą szachownicę",
-          "Zwalnia pole lądowania dla drugiego gońca"
-        ]
+        "1": "Bxd6#: gońcy się krzyżują, a6 kryje b7 c8. a7 a8 to własne figury.",
+        "2": "Ba3#: goniec d3 kryje c2 b1, własna wieża i pionek blokują d1 d2.",
+        "3": "Ba6#: szach przez b7, f4 kryje c7 b8. d7 d8 murują króla."
       }
     },
     "checkmate-patterns-epaulette": {
       "title": "Epolety i jaskółczy ogon",
-      "intro": "Tu król dusi się własnymi figurami obok lub za sobą. Wystarczy jeden hetman z przodu: dwa pola dalej, gdy boki są zajęte, albo tuż obok, gdy zajęte są tylne narożniki.",
+      "intro": "Król zatłoczony własnymi figurami; jeden szach hetmana z przodu matuje.",
       "steps": [
-        "Mat epoletowy: król stoi między własnymi wieżami na d8 i f8 jak między epoletami. Hetman dwa pola przed nim, na e6, kryje d7, e7 i f7. Nic nie zostaje. Winne są zwykle wieże, które nie opuściły ostatniej linii.",
-        "Jaskółczy ogon: teraz hetman stoi tuż przed królem, chroniony przez piona d5, a dwa pola po skosie za królem, d8 i f8, zajmują jego własny hetman i wieża. W obu matach ścianami są figury samego króla.",
-        "Ruch czarnych. Biały król zawędrował na e2, tuż przed własnego hetmana i wieżę.",
-        "Ruch białych. Czarny król stoi na g7, z własną wieżą na h8 i pionem na h6.",
-        "Ruch białych: mat w 2. Czarny hetman jest przy twoim królu, więc szachuj teraz. Spójrz na wieże d8 i f8.",
-        "Ruch białych. Czarny król wszedł na e7, tuż przed własnego hetmana i wieżę.",
-        "Ruch czarnych: mat w 4. Zaganiaj króla szachami hetmana w stronę jego własnego hetmana i wieży.",
-        "Ruch białych: mat w 3. Hetman i skoczek mogą zapędzić króla między jego wieżę e8 a piona e6.",
-        "Epolety i jaskółczy ogon wyglądają inaczej. Co mają wspólnego?"
+        "Własne figury tłoczą króla; szach hetmana z przodu matuje.",
+        "Czarne grają: hetman ląduje z przodu.",
+        "Białe grają: hetman bierze obok króla.",
+        "Białe grają: wepchnij króla między wieże.",
+        "Między własnymi wieżami: szach hetmana matuje."
       ],
       "why": {
-        "2": "…Qe3#. Hetman ląduje przed królem, chroniony przez gońca z f4, a pola za królem, d1 i f1, zajmują biały hetman i wieża — jaskółczy ogon. …Qxf3+? Rxf3 po prostu oddaje hetmana.",
-        "3": "Qxf7#. Hetman bije na f7 tuż obok króla, goniec z c4 go chroni, a h8 i h6 po drugiej stronie to czarna wieża i pion. Qxg4? Qxg4 to tylko wymiana hetmanów.",
-        "4": "Qd5+ Ke8 Qe6#. Król zostaje wepchnięty między własne wieże — epolety — a hetman dwa pola przed nim, chroniony przez f5, kryje d7, e7 i f7. Qe8+? Rdxe8 tylko traci hetmana.",
-        "5": "Qxe6#. Hetman ląduje przed królem, wsparty wieżą z h6 wzdłuż 6. linii, a d8 i f8 — jaskółczy ogon — to czarny hetman i wieża. Qxg7+? Rf7 daje królowi oddech i zostaje ci tylko mała przewaga.",
-        "6": "…Qh5+ Kg1 Qh2+ Kf1 Qh1+ Ke2 Qe1#. Każdy szach przybliża króla o krok; na e2 jego własny hetman i wieża zajmują d3 i f3, a goniec z g3 chroni e1. …Qxd4? Qxd4 to tylko wymiana hetmanów.",
-        "7": "Qb8+ Kd7 Nc5+ Ke7 Qc7#. Wieża e8 i pion e6 to epolety obrócone na bok; hetman dwa pola dalej kryje d6, d7, d8 i 7. linię, g5 zabiera f6, a f8 to czarna wieża. Qxg7? pozwala na …Qg2+ i szachują czarne.",
-        "8": "W obu ścianami są figury samego króla: wieże obok albo hetman i wieża z tyłu. W macie epoletowym hetman nie potrzebuje nawet ochrony, a prawo do roszady nic nie zmienia. Gdy króla ściska własna armia, szukaj szachu hetmanem od przodu."
-      },
-      "options": {
-        "8": [
-          "Własne figury króla blokują mu ucieczkę",
-          "Hetmana zawsze chroni wieża",
-          "Król stracił już prawo do roszady"
-        ]
+        "1": "Qe3#: hetman strzeżony przez gońca f4, własny hetman i wieża blokują d1 f1.",
+        "2": "Qxf7#: goniec c4 broni hetmana, własna wieża i pionek blokują h8 h6.",
+        "3": "Qd5+ Ke8 Qe6#: hetman dwa pola z przodu kryje d7 e7 f7."
       }
     },
     "checkmate-patterns-damiano-greco": {
       "title": "Maty Damiana i Greca",
-      "intro": "Dwa z najstarszych matów, oba na linii h. Damiano: pion na g6 wspiera hetmana na h7. Greco: goniec kryje g8, a hetman lub wieża szachuje wzdłuż linii h.",
+      "intro": "Pionek broni Qh7; goniec broni g8, maty na kolumnie h.",
       "steps": [
-        "Mat Damiana: hetman na h7 szachuje, pion g6 go chroni, a czarna wieża i pion na f8 i f7 blokują wyjście. Uważaj, gdy twój pion dotrze na g6 przeciw królowi po roszadzie: h7 staje się lądowiskiem.",
-        "Mat Greca: król na h8 jest zamknięty własnym pionem g7, goniec z c4 kryje g8 z daleka, a hetman szachuje po otwartej linii h. Często linię h otwiera najpierw ofiara na g3 lub h6.",
-        "Ruch białych. Twój pion na g6 siedzi głęboko w obozie czarnych.",
-        "Ruch białych. Czarne właśnie zagrały …hxg5 i linia h jest otwarta. Która figura już kryje g8?",
-        "Ruch białych: mat w 2. Pion g6 jest gotowy; najpierw usuń wieżę, która pilnuje f8 i ostatniej linii.",
-        "Ruch czarnych: mat w 2. Biały król stoi na h1, a twój goniec z e3 już kryje g1. Otwórz linię h.",
-        "Ruch białych: mat w 3. Pion g6 czeka; trzeba ściągnąć czarnego króla na h8 i otworzyć linię h dla hetmana.",
-        "Ruch czarnych: mat w 3. Biały król stoi na h1, a twój goniec z d4 kryje g1.",
-        "W macie Greca hetman szachuje po linii h. Dlaczego król nie może wejść na g8?"
+        "Pionek g6 broni Qh7; goniec broni g8, hetman szachuje na h.",
+        "Białe grają: pionek g6 broni h7.",
+        "Białe grają: twój goniec już kryje g8.",
+        "Białe grają: najpierw usuń strażnika f8.",
+        "Strażnik usunięty: pionek g6 broni mata Damiana."
       ],
       "why": {
-        "2": "Qh7#. Pion g6 chroni h7, a f8 i f7 to czarna wieża i pion: mat Damiana. Qxe5? zdobywa gońca, ale …fxg6 usuwa piona, który umożliwiał mata.",
-        "3": "Qh5#. Goniec z b3 kryje g8 po przekątnej a2–g8, g7 to własny pion czarnych, a hetman szachuje po linii h: mat Greca. Qxd7? Qxd7 to tylko wymiana hetmanów.",
-        "4": "Rxf8+ Qxf8 Qh7#. Hetman musi odbić i sam blokuje f8; g6 chroni h7 i f7, więc król utknął. Qh7+? Qxh7 gxh7+ Kxh7 wymienia wszystko.",
-        "5": "…Ng3+! hxg3 Qh6#. Szach skoczkiem zmusza piona h do bicia, hetman przechodzi po 6. linii, g2 to własny pion białych, a e3 kryje g1 — pomysł Greca z odwróconymi kolorami. …Qxd5? exd5 po prostu traci hetmana.",
-        "6": "Rh8+! Kxh8 Qh2+ Kg8 Qh7#. Ofiara wieży czyści linię h, hetman szachuje z h2, a gdy król wraca na g8, mamy obraz Damiana: g6 chroni h7, a f8 to czarna wieża. Qxc6? bxc6 oddaje hetmana.",
-        "7": "…Ng3+! hxg3 Qh6+ Qh5 Qxh5#. Skoczek zostaje oddany, by otworzyć linię h, biały hetman może się tylko zasłonić, a po jego zbiciu goniec z d4 wciąż kryje g1, zaś g2 to pion białych. …Qxe5? pozwala na Re1, które wiąże i wygrywa twojego hetmana.",
-        "8": "Hetman z h5 szachuje tylko po linii h; nie sięga g8. Pion g7 blokuje g7, nie g8. G8 zamyka daleki goniec z c4 — więc zanim otworzysz linię h, ustaw gońca na tej przekątnej."
-      },
-      "options": {
-        "8": [
-          "Kryje je goniec na przekątnej a2–g8",
-          "Hetman kryje je wzdłuż 8. linii",
-          "Własny pion g7 mu ją zasłania"
-        ]
+        "1": "Qh7#: g6 broni hetmana, własna wieża i pionek blokują f8 f7. Mat Damiana.",
+        "2": "Qh5#: goniec b3 kryje g8, własny pionek blokuje g7. Mat Greco na kolumnie h.",
+        "3": "Rxf8+ Qxf8 Qh7#: odzyskanie samo blokuje f8. g6 broni h7."
       }
     },
     "checkmate-patterns-hook": {
       "title": "Mat hakowy",
-      "intro": "Wieża, skoczek i pion spięte w łańcuch: pion chroni skoczka, skoczek wieżę, a wieża daje mata tuż obok króla.",
+      "intro": "Pionek broni skoczka, skoczek wieżę: łańcuch matuje obok króla.",
       "steps": [
-        "Wzór: wieża na c8 szachuje, skoczek z d6 chroni wieżę, pion e5 chroni skoczka, a własny pion i wieża króla blokują b6 i d7. Każde ogniwo chroni następne, więc król nic nie zbije.",
-        "Ruch białych. Twój skoczek na d6 stoi obok króla, chroniony przez piona e5.",
-        "Ruch białych. Skoczek z f6, wsparty przez e5, już sięga h7.",
-        "Ruch białych. Czarny król wyszedł na f6. Zahacz go.",
-        "Ruch białych: mat w 2. Najpierw niepozorny szach pionem, potem zbuduj łańcuch.",
-        "Ruch białych: mat w 2. Skoczek na d6 już pilnuje c8 i b7. Zapędź tam króla.",
-        "Ruch białych: mat w 3. Czarne grożą …Qh3#, więc potrzebujesz szachów. Twój skoczek z g6 opiera się na pionie h5.",
-        "Dlaczego w macie hakowym pion e5 jest tak ważny?"
+        "Pionek broni skoczka, skoczek broni wieżę obok króla.",
+        "Białe grają: wieża ląduje obok króla.",
+        "Białe grają: skoczek f6 już dotyka h7.",
+        "Białe grają: król poszedł na f6. Zaczep go.",
+        "Łańcuch haka trzyma: pionek broni skoczka, skoczek broni wieżę."
       ],
       "why": {
-        "1": "Rxf7#. Wieża ląduje obok króla, skoczek z d6 ją chroni, e5 chroni skoczka, skoczek z b7 kryje d8, a e6 to własny pion czarnych. Nc8+? Rhxc8 tylko oddaje skoczka.",
-        "2": "Rh7#. Wieża szachuje z h7, skoczek z f6 ją chroni i kryje g8, e5 chroni skoczka, a g6 i f8 to bierki czarnych. Nh5+? gxh5 otwiera króla, zamiast go zahaczyć.",
-        "3": "Rxf7#. Wieżę obok króla chroni skoczek z e5, którego chroni f4; f4 zabiera też g5, e5 kryje g6, a e6 to własny pion czarnych. g5+? Kg7 i król wymyka się do tyłu.",
-        "4": "g4+ Kf4 Re4#. Wieżę na e4 chroni skoczek z g5, a skoczka h4; g4 zabiera f5, skoczek kryje f3, a król z h3 chroni g3 i g4. Rf6+? Kxf6 oddaje wieżę.",
-        "5": "Rf8+ Kc7 Rc8#. Dokładnie obraz z lekcji: wieża na c8, chroniona przez d6, chronionego przez e5, a b6 i d7 blokują czarny pion i wieża. Nf7+? Ke7 pozwala królowi uciec do centrum.",
-        "6": "Qd8+! Nxd8 Rf8+ Kh7 Rh8#. Ofiara hetmana odciąga skoczka z e6 od f8, wieża szachuje, a na h8 chroni ją skoczek z g6, chroniony przez h5; g7 i h6 to piony czarnych. Qxg5?? pozwala na …Qh3#.",
-        "7": "Bez e5 król po prostu bije skoczka na d6 i wtedy wieża na c8 też traci ochronę. Pion jest kotwicą łańcucha. Pole c6 kryje wieża po linii c, a nie pion."
-      },
-      "options": {
-        "7": [
-          "Chroni skoczka, który chroni wieżę",
-          "Zabiera królowi pole c6",
-          "Osłania twojego króla przed czarną wieżą"
-        ]
+        "1": "Rxf7#: skoczek d6 broni wieżę, e5 broni skoczka. Własny pionek blokuje e6.",
+        "2": "Rh7#: f6 broni wieżę, e5 broni skoczka. g6 f8 to własne figury.",
+        "3": "Rxf7#: skoczek e5 broni wieżę, f4 broni skoczka. e6 to własny pionek."
       }
     },
     "checkmate-patterns-lolli-morphy-pillsbury": {
       "title": "Lolli, Morphy i Pillsbury",
-      "intro": "Trzy maty wokół linii g. Lolli: pion na f6 pozwala hetmanowi wylądować na g7. Morphy i Pillsbury: wieża i goniec dzielą linię g i długą przekątną — jedno szachuje, drugie zamyka.",
+      "intro": "Klin pionka na f6, lub wieża i goniec na kolumnie g.",
       "steps": [
-        "Mat Lollego: twój pion na f6 to klin w schronie króla. Hetman ląduje na g7, chroniony przez f6, i kryje f8, h8, f7 i h7. Czarny pion g6 zostawił dziurę na g7. Pion na f6 przeciw królowi po roszadzie to już groźba mata.",
-        "Mat Morphy’ego i mat Pillsbury’ego łączy jedna idea: wieża trzyma linię g, goniec długą przekątną a1–h8, a własny pion h7 zamyka róg. W macie Morphy’ego goniec szachuje na h8, a wieża zamyka g8 i g7.",
-        "Mat Pillsbury’ego zamienia role: wieża szachuje po linii g, a goniec z b2 zamyka h8 z daleka. f8, f7 i h7 to bierki czarnych. Zapamiętaj oba: gdy wieża i goniec razem celują w g7 i h8, zwykle jedno z nich może dać mata.",
-        "Ruch czarnych. Biały król właśnie zbił na g1. Twój goniec z b7 już patrzy na h1.",
-        "Ruch białych: mat w 2. Wieża na linię g, goniec na długą przekątną — w jakiej kolejności?",
-        "Ruch białych: mat w 2. Twój pion f6 to klin. Dokąd król musi pójść najpierw?",
-        "Ruch białych: mat w 3. Twój goniec z b2 już pilnuje h8. Użyj linii g.",
-        "Ruch czarnych: mat w 3. Twój pion f3 to klin przy białym królu. Oczyść drogę hetmanowi.",
-        "Ruch białych: mat w 3. Cichy pierwszy ruch grozi Qxg7#. Jeśli czarne zbiją, linia g otworzy się dla twojej wieży.",
-        "Maty Morphy’ego i Pillsbury’ego używają tej samej wieży i gońca. Na czym polega prawdziwa różnica?"
+        "Pionek f6 broni Qg7; wieża i goniec dzielą kolumnę g.",
+        "Czarne grają: twój goniec już pieczętuje h1.",
+        "Białe grają: najpierw szach wieżą, goniec matuje.",
+        "Białe grają: pionek f6 jest klinem.",
+        "Klin pionka broni hetmana: Lolli matuje na g7."
       ],
       "why": {
-        "3": "…Rg8#. Mat Pillsbury’ego: wieża szachuje po otwartej linii g, goniec z b7 zamyka h1 długą przekątną, a f1, f2 i h2 to bierki białych. …Bxd4? to tylko wymiana i król zyskuje czas na ucieczkę.",
-        "4": "Rg4+ Kh8 Bxf6#. Najpierw szach wieżą, który wpycha króla do rogu; potem goniec bije na f6 z szachem, wieża zamyka g8 i g7, a h7 to własny pion czarnych: mat Morphy’ego. Najpierw Bxf6? Czarne spokojnie się bronią.",
-        "5": "Qh6+ Kg8 Qg7#. Szach z h6 posyła króla na g8, a hetman ląduje na g7 chroniony przez f6: mat Lollego. Bxg6?? wygląda na atak, ale pozwala na …Rd2+ i to czarne matują pierwsze.",
-        "6": "Rg1+ Qg4 Rxg4+ Bg5 Rxg5#. Czarne mogą tylko zasłaniać się na linii g, a ty bijesz każdą zasłonę z szachem; b2 zamyka h8, a f8, f7 i h7 to bierki czarnych. Mat Pillsbury’ego w czystej postaci.",
-        "7": "…Rh1+! Kxh1 Qh3+ Kg1 Qg2#. Ofiara wieży ściąga króla do rogu, hetman przychodzi z szachem, a g2 chroni f3: mat Lollego od strony czarnych. …Qxe1? Rxe1 to wymiana twojego hetmana na wieżę.",
-        "8": "Qf6!! gxf6 Rg3+ Kh8 Bxf6#. Zbicie hetmana otwiera linię g i zostawia piona na f6, którego goniec bije z szachem; wieża zamyka g8, a h7 blokuje róg: mat Morphy’ego. Bxg7? exf3 po prostu traci hetmana.",
-        "9": "Te same figury, te same linie, zamienione role. W macie Morphy’ego goniec szachuje po przekątnej, a wieża zamyka linię g; u Pillsbury’ego wieża szachuje po linii g, a goniec zamyka h8. W żadnym nie trzeba hetmana."
-      },
-      "options": {
-        "9": [
-          "Która z dwóch figur daje szacha",
-          "Po której stronie szachownicy stoi król",
-          "Czy hetman wspiera ostatni szach"
-        ]
+        "1": "Rg8#: wieża szachuje na kolumnie g, b7 pieczętuje h1. Własne figury blokują ucieczki.",
+        "2": "Rg4+ Kh8 Bxf6#: wieża pieczętuje g8 g7, własny pionek blokuje h7. Mat Morphy’ego.",
+        "3": "Qh6+ Kg8 Qg7#: f6 broni hetmana na g7. Mat Lolli."
       }
     },
     "checkmate-patterns-legal": {
       "title": "Mat Legala",
-      "intro": "Związany skoczek mimo to może się ruszyć. Jeśli goniec zostawi króla, by zabrać hetmana, Bxf7+ i skok drugiego skoczka dają mata w centrum.",
+      "intro": "Przypięty skoczek może się ruszyć, jeśli matuje króla.",
       "steps": [
-        "Gotowa sieć: skoczek na d5 szachuje i kontroluje f8 oraz f6. Skoczek na e5 chroni gońca f7 i kontroluje d7; goniec kontroluje e6 i e8. Własne figury czarnych zamykają resztę.",
-        "Ruch białych: mat w 2. Czarne właśnie zabrały hetmana na d1. Nie odbieraj gońca.",
-        "Ruch białych: mat w 2. Ten sam pomysł, ale więcej figur na planszy. Najpierw znajdź figurę dającą szacha.",
-        "Ruch czarnych: mat w 2. Białe właśnie zabrały hetmana na d8, ale ich król wciąż jest w centrum.",
-        "Ruch białych. Goniec na g4 wiąże twojego skoczka f3 z hetmanem. Czy to wiązanie naprawdę jest absolutne?",
-        "Ruch białych: mat w 3, jeśli czarne złapią hetmana. Skoczek z c6 może odbić na e5 — mimo to zagraj ofiarę.",
-        "Kiedy związany skoczek mimo wszystko może się ruszyć?"
+        "Przypięty skoczek rusza się, jeśli buduje sieć mata.",
+        "Białe grają: nie odbijaj gońca.",
+        "Czarne grają: ta sama sieć, kolory odwrócone.",
+        "Białe grają: przypięty skoczek skacze mimo to.",
+        "Chciwy goniec ginie: przypięty skoczek matuje."
       ],
       "why": {
-        "1": "Bxf7+ Ke7 Nd5#. Goniec jest chroniony przez skoczka e5, więc król nie może go zbić; potem drugi skoczek wchodzi na d5 i sieć Legala jest kompletna. Kxd1? odzyskuje tylko gońca za hetmana i zostawia czarne z jedynym hetmanem.",
-        "2": "Bxf7+ Ke7 Nd5#. Szach musi pochodzić od gońca: wchodzi on na f7 pod ochroną skoczka e5. Nxf7? bije tego samego piona, ale wcale nie daje szacha, więc czarne zachowują przewagę materiału, a sieć nie powstaje.",
-        "3": "Bxf2+ Ke2 Nd4# — sieć Legala w odwróconych kolorach. Goniec f2 jest chroniony przez skoczka e4, a skoczek z c6 wchodzi na d4 z matem. Nxf2? atakuje hetmana, ale nie daje szacha; białe po prostu go odsuwają i przeżywają.",
-        "4": "Nxe5! przerywa wiązanie, bo zabranie hetmana przegrywa z wymuszonym matem. Po najlepszej obronie …dxe5 Qxg4 po prostu zdobywa gońca; po …Bxd1, Bxf7+ Ke7 Nd5# to właśnie poznany mat. h3? pozwala …Bxf3 wymienić gońca za skoczka i moment mija.",
-        "5": "Nxe5! Bxd1 Bxf7+ Ke7 Nd5#. Chciwy goniec zostawia króla na jeden ruch za długo. Jeśli czarne zagrają …Nxe5, Qxh5 zdobywa gońca i białe mają lepszą pozycję. g4? tylko odgania gońca na g6 i marnuje jedyny moment, gdy hetmana można było zaoferować.",
-        "6": "Wiązanie przeciw hetmanowi jest tylko materialne, nie jest regułą. Jeśli ruszający się skoczek rozpoczyna wymuszonego mata, goniec nie ma czasu zabrać hetmana. W tym tkwi cała sztuczka Legala."
-      },
-      "options": {
-        "6": [
-          "Gdy ruch tworzy większą groźbę wobec jego króla",
-          "Gdy skoczek jest broniony przez dwie twoje figury",
-          "Gdy nieprzyjacielski goniec jest już bardzo aktywny"
-        ]
+        "1": "Bxf7+ Ke7 Nd5#: skoczek e5 broni gońca, skoczek d5 domyka sieć.",
+        "2": "Bxf2+ Ke2 Nd4#: skoczek e4 broni gońca, skoczek c6 ląduje z matem.",
+        "3": "Nxe5!: Bxd1 przegrywa z Bxf7+ Ke7 Nd5#. Przypięcie ignoruje groźbę mata."
       }
     },
     "checkmate-patterns-queen-knight": {
       "title": "Maty z hetmanem i skoczkiem",
-      "intro": "Hetman ląduje tuż obok króla, a skoczek go tam chroni. Jedna figura szachuje, druga zamyka pola ucieczki.",
+      "intro": "Hetman ląduje obok króla; skoczek ją chroni.",
       "steps": [
-        "Hetman daje mata z g7, bo chroni go skoczek z f5. Kontroluje f8 i h8, a własne piony czarnych blokują f7 i h7. Gdy skoczek pilnuje pola lądowania hetmana, król nie może go zbić.",
-        "Ruch białych. Twój skoczek na h5 już celuje w g7. Zakończ jednym ruchem.",
-        "Ruch białych. Twój skoczek na e5 już broni f7. Postaw tam hetmana.",
-        "Ruch czarnych: mat w 3. Biały król właśnie wszedł na c1, na tę samą przekątną co twój hetman przez b2.",
-        "Ruch białych: mat w 2. Hetman i skoczek stoją na ostatniej linii. Rusz skoczka z efektem.",
-        "Ruch białych: mat w 2. Skoczek na g6 zasłania przekątną hetmana do h7. Odsuń go tak, by nadal był ważny.",
-        "Ruch białych: mat w 4. Każdy ruch białych może być szachem. Zacznij od gońca.",
-        "Dlaczego hetman może stanąć bezpośrednio obok wrogiego króla?"
+        "Skoczek broni hetmana lądującego obok króla.",
+        "Białe grają: twój skoczek już dotyka g7.",
+        "Białe grają: skoczek e5 broni f7.",
+        "Czarne grają: skoczek chroni lądowanie na a2.",
+        "Hetman obok króla, skoczek broni: mat."
       ],
       "why": {
-        "1": "Qxg7#. Skoczek h5 chroni hetmana, f8 to własna wieża czarnych, h7 ich skoczek, a h8 jest kontrolowane po przekątnej. Qxh4? zdobywa gońca, ale tracisz hetmana po …Qxh4.",
-        "2": "Qf7#. Hetman szachuje zza króla, a skoczek e5 go broni. Ng6+? to kuszący szach i widełka, ale po …Kg8 skoczek tylko poluje na wieżę h8: zamieniłeś mata na materiał.",
-        "3": "Qa3+ Kb1 Nxc3+ Ka1 Qxa2#. Skoczek bierze c3 z szachem, a potem broni a2, więc hetman może wylądować obok króla. Najpierw Nxc3? nie jest nawet szachem: skoczek atakuje b1, nie c1, i król ucieka.",
-        "4": "Ne6+! otwiera linię hetmana na ósmej linii i kontroluje d8. Po Kd7 hetman Qd8# ląduje obok króla pod ochroną skoczka. Be4? atakuje czarnego hetmana, lecz …Qxb2+ i …Qa1+ dają wiecznego szacha.",
-        "5": "Nf8+! to szach podwójny: skoczek atakuje h7, a przekątna hetmana otwiera się w tym samym momencie. Po Kh8 hetman Qh7# jest broniony przez skoczka. Ne5+? otwiera tę samą linię, ale porzuca h7, więc …Kg8 ucieka.",
-        "6": "Bh7+! Kh8 Ng6+ Kxh7 Nf8+ Kg8 Qh7#. Goniec odciąga króla w bok, skoczek skacze i otwiera przekątną, a f8 to pole, które jednocześnie szachuje i broni h7. Najpierw Ng6? nie jest szachem: …Nf6 broni h7, gdy twój goniec wciąż zasłania c2–h7.",
-        "7": "Król może zbić szachującą figurę, jeśli jest niechroniona. Tutaj takie zbicie jest nielegalne, bo skoczek broni hetmana; skoczek odbiera też pola, których hetman nie kontroluje."
-      },
-      "options": {
-        "7": [
-          "Skoczek broni hetmana i kontroluje ucieczki",
-          "Hetman atakuje w dwóch kierunkach naraz",
-          "Król nie może bić, gdy jest szachowany"
-        ]
+        "1": "Qxg7#: skoczek h5 broni hetmana, własne figury blokują f8 h7.",
+        "2": "Qf7#: hetman obok króla, skoczek e5 ją broni. Mat, nie materiał.",
+        "3": "Qa3+ Kb1 Nxc3+ Ka1 Qxa2#: skoczek broni hetmana obok króla."
       }
     },
     "checkmate-patterns-two-rooks-opera": {
       "title": "Dwie wieże i mat operowy",
-      "intro": "Dwie wieże potrafią zepchnąć króla aż do krawędzi, linia za linią. W macie operowym jedna wieża daje ostatniego szacha, a goniec chroni ją z daleka.",
+      "intro": "Wieże przecinają linie; lub wieża szachuje, goniec broni.",
       "steps": [
-        "Finał drabinki: wieża na a8 szachuje po ósmej linii, a wieża na b7 włada siódmą. Wieże nie tłoczą się przy królu; z daleka odcinają wszystkie pola.",
-        "Mat operowy: wieża na d8 szachuje obok króla, a goniec z g5 chroni ją przez f6 i e7. Własny goniec i pion czarnych zamykają f8 oraz f7. Jedna figura szachuje; goniec jest ochroniarzem.",
-        "Ruch białych. Jedna czarna wieża wciąż stoi na ostatniej linii. Usuń ją.",
-        "Ruch czarnych: mat w 2. Obie wieże są na drugiej linii. Która powinna zaszachować pierwsza?",
-        "Ruch białych: mat w 2. Czarne właśnie zabrały hetmana na e8. Odbierz wieżę z ideą mata.",
-        "Ruch białych: mat w 2. Twój król jest odkryty, więc atak musi skończyć się teraz.",
-        "Ruch białych: mat w 2. Czarny hetman zjada twoje figury. Nie bron się — wymuś.",
-        "Ruch białych: mat w 3. Pion h7 jest hakiem. Poświęć hetmana, by otworzyć kolumnę h.",
-        "W macie operowym, dlaczego wieża może stać obok króla?",
-        "Teraz zagraj. Jedna wieża szachuje, druga pilnuje dopiero zdobytej linii, a drabinka wspina się, aż król dojdzie do krawędzi."
+        "Dwie wieże przecinają linie; goniec broni wieżę z daleka.",
+        "Białe grają: usuń ostatniego obrońcę ostatniej linii.",
+        "Czarne grają: która wieża szachuje najpierw?",
+        "Białe grają: wieża szachuje, goniec broni.",
+        "Goniec broni wieżę z daleka: mat operowy."
       ],
       "why": {
-        "2": "Rxf8#. Szachująca wieża usuwa jedynego obrońcę, a wieża z c7 włada siódmą linią; h7 to własny pion czarnych. Rcc8? zachowuje obie wieże, ale daje czarnym pierwszego szacha po …Rd1+ i twój król staje się celem.",
-        "3": "Ra1+! zostawia wieżę h2 na straży drugiej linii. Po zasłonie Rc1, Rxc1# szachuje po pierwszej linii, a h2 zamyka e2, f2 i g2. Rh1+? używa niewłaściwej wieży i pozwala Qxh1.",
-        "4": "Rxe8+! Rf8 Rxf8#. Pierwsze zbicie usuwa obrońcę ostatniej linii; drugie stawia wieżę na f8 pod ochroną gońca c5 przez d6 i e7. Kh1? albo inny spokojny ruch pozwala …Rxe1+ i atak się odwraca.",
-        "5": "Re8+! Bf8 Rxf8#. Czarny goniec może tylko zasłonić się na f8, gdzie wieża go bierze pod ochroną gońca h6 przez g7. Bxf5? zdobywa figurę, ale pozwala …Qxe1 i wieże są ściągane do obrony.",
-        "6": "Qxf8+! Kxf8 Rb8#. Hetman usuwa skoczka f8 i wciąga króla na ostatnią linię; potem Rb8# szachuje, a wieża c7 kontroluje siódmą. Qf4? zatrzymuje hetmana, lecz traci wieżę b1 po …Qxb1+.",
-        "7": "Qxh7+! Kxh7 Rh4+ Kg8 Rh8#. Król jest wciągany na kolumnę h, a końcową wieżę na h8 chroni goniec f6 przez g7. Rxe6? zdobywa tylko skoczka i spotyka się z …Qxe6+.",
-        "8": "Krawędź nie chroni figur, a król może zbić niechronioną figurę szachującą. W macie operowym goniec jest ochroniarzem: broni wieży i kontroluje ucieczkę po przekątnej."
-      },
-      "options": {
-        "8": [
-          "Goniec chroni wieżę wzdłuż przekątnej",
-          "Wieża jest chroniona przez krawędź planszy",
-          "Król nigdy nie może bić szachującej figury"
-        ]
+        "1": "Rxf8#: wieża c7 włada siódmą linią, własny pionek blokuje h7.",
+        "2": "Ra1+ Rc1 Rxc1#: wieża h2 pieczętuje drugą linię. Zła wieża pozwala Qxh1.",
+        "3": "Rxe8+ Rf8 Rxf8#: goniec c5 broni wieżę przez e7. Mat operowy."
       }
     },
     "checkmate-patterns-forcing-lines": {
       "title": "Mat w dwa i trzy: wymuszone linie",
-      "intro": "Gdy każdy ruch jest szachem, obrońca nigdy nie dostaje wolnego posunięcia. Dlatego hetmana można poświęcić bez odszkodowania materialnego — król już jest złapany.",
+      "intro": "Każdy ruch to szach: obrońca nigdy nie ma tury.",
       "steps": [
-        "Czarne są o ruch od promocji na e1, a jednak białe wygrywają, bo oba ich ruchy są szachami. Qxh7+! nie jest zakładem: Kxh7 to jedyna odpowiedź, a potem wieża wchodzi na h3. Szachy wybierają ruchy przeciwnika.",
-        "Gotowa sieć: wieża szachuje po kolumnie h, goniec b3 zamyka g8, pion f5 zamyka g6, a własny pion g7 czarnych blokuje ostatnie pole. Licz strażników, nie figury oddane za darmo.",
-        "Ruch białych: mat w 2. Czarny skoczek na f8 broni ostatniej linii. Usuń go z tempem.",
-        "Ruch białych: mat w 2. Czarny skoczek na e8 blokuje zarówno hetmana, jak i wieżę.",
-        "Ruch białych: mat w 2. Hetmana atakuje wieża z f7, więc ruch wieży musi być szachem.",
-        "Ruch białych: mat w 3. Pion h7 broni tylko król. Poświęć właśnie tam.",
-        "Ruch białych: mat w 3. Goniec na c4 już broni f7. Poświęć tam hetmana.",
-        "Ruch białych: mat w 3. Goniec na d4 daje ci szacha. Odpowiedz szachem na szacha.",
-        "Jaka jest supermoc serii szachów?"
+        "Same szachy: obrońca tylko odpowiada, nigdy nie kontratakuje.",
+        "Białe grają: usuń strażnika f8 z szachem.",
+        "Białe grają: usuń blok e8 z szachem.",
+        "Białe grają: poświęć wieżę, szachuj dalej.",
+        "Same szachy wymusiły mata: król nigdy nie kontratakował."
       ],
       "why": {
-        "2": "Rxf8+! Kxf8 Qd8#. Ofiara wieży usuwa skoczka i wciąga króla na f8 — dokładnie tam, gdzie hetman może szachować po ostatniej linii. Nb3? atakuje hetmana czarnych, ale nie jest szachem, więc hetman po prostu odchodzi.",
-        "3": "Qxe8+! Kxe8 Rd8#. Hetman usuwa blokującą figurę i przeciąga króla o pole w lewo; potem wieża daje mata na d8 pod ochroną gońca a5. Najpierw Rd8? blokuje skoczek i nie jest nawet szachem.",
-        "4": "Rh5+! Kxh5 Qg5#. Ofiara wieży ściąga króla o krok niżej; hetman wchodzi na g5 pod ochroną piona h4. Rg3? ratuje wieżę, ale tracisz hetmana po …Rxf6.",
-        "5": "Qxh7+! Kxh7 Rh3+ Qh4 Rxh4#. Ofiara hetmana otwiera kolumnę h; nawet zasłona hetmanem na h4 zostaje zbita z szachem, podczas gdy e6, f5 i c1 zamykają g8, g6 i h6. Rg4? jest za wolne: …Bd4+ daje czarnym pierwszego szacha.",
-        "6": "Qxf7+! Rxf7 Rd8+ Qe8 Rxe8#. Wieża zostaje ściągnięta z f8, ostatnia linia się otwiera, a każda odpowiedź czarnych jest tylko zasłoną. Nf6+? też jest szachem, lecz …Qxf6 po prostu zbija skoczka.",
-        "7": "Qxd4+! Nxd4 Be5+ Qf6 Bxf6#. Hetman usuwa szachującego gońca i szachuje po d4–h8; gdy skoczek go bierze, goniec przejmuje tę samą przekątną. Kh2? odpowiada na szacha, ale oddaje ruch czarnym i ich atak trwa.",
-        "8": "Na szacha można odpowiedzieć ruchem, zasłoną albo zbiciem — nie zawsze ruchem króla. Ich siła polega na tym, że obrońca nie ma czasu na kontratak. Wygrywają jednak tylko wtedy, gdy policzono pozycję końcową."
-      },
-      "options": {
-        "8": [
-          "Wymusza odpowiedzi, więc kontrolujesz całą serię",
-          "Zawsze zdobywa materiał w ciągu kilku ruchów",
-          "Za każdym razem zmusza wrogiego króla do ruchu"
-        ]
+        "1": "Rxf8+ Kxf8 Qd8#: wciąga króla na f8, gdzie hetman matuje.",
+        "2": "Qxe8+ Kxe8 Rd8#: goniec a5 broni d8. Każda odpowiedź była wymuszona.",
+        "3": "Rh5+ Kxh5 Qg5#: pionek h4 broni hetmana. Szachy wybrały każdą odpowiedź."
       }
     }
   }

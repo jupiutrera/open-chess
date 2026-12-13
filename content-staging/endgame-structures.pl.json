@@ -4,315 +4,132 @@
       "title": "Obrona królewsko-indyjska: wymiana hetmanów po dxe5",
       "intro": "W Obronie indyjskiej królewskiej i w Pokonaj Indyjską królewską białe mogą odpowiedzieć na ...e5 przez dxe5 dxe5 i wymienić hetmany. Wygląda to remisowo, ale walka toczy się o d5 i d6, a czarny goniec z g7 gryzie własnego piona e5.",
       "steps": [
-        "Po dxe5 dxe5 Qxd8 Rxd8 skoczek wskakuje na d5 i atakuje c7. Jeśli czarne biją, cxd5 daje białym piona d chronionego przez e4 i przewagę przestrzeni na skrzydle hetmańskim. Goniec z g7 patrzy na własnego piona e5: zły goniec.",
-        "Ta sama rodzina, inny plan: pion c5 na zawsze odbiera czarnym b6 i d6. Bez hetmanów nic nie przepędzi białych skoczków z tych dziur. Prowadź je trasą Nb3–a5 i Nc3–a4–b6; król stoi bezpiecznie na b1.",
-        "Ruch białych. Wybierz moment wymiany hetmanów.",
-        "Ruch białych. Pion c5 to całe kleszcze. Zadbaj o niego.",
-        "Ruch białych. Czarny skoczek na f4 to ich jedyna aktywna figura.",
-        "Ruch białych. Otwórz linię na skrzydle hetmańskim, gdzie czarne piony są słabe.",
-        "Ruch białych. Wymiana na d5 w 9. ruchu zostawiła białym wolnego piona d. Pchnij go, a potem zdobądź materiał.",
-        "Hetmanów już nie ma, a piony wyglądają symetrycznie. Dlaczego białe i tak mają łatwiejszą grę?"
+        "Wymień damy na trwały zacisk: c5 odmawia b6 i d6.",
+        "Wymień damy teraz: Qxc7.",
+        "Damy zdjęte. Zacisk trzyma dziury b6 i d6."
       ],
       "why": {
-        "2": "Goniec z f8 atakuje twojego hetmana. Qxc7 Nxc7 prowadzi do końcówki, w której żaden czarny pion nigdy nie obroni b6 ani d6; potem Na5 i Na4 zmierzają na b6, a c5 trzyma kleszcze. Qd2? zostawia hetmany i daje czarnym czas na przegrupowanie i podważenie ...b6.",
-        "3": "Skoczek z e6 i goniec z f8 celują w c5. b4 broni go pionem, więc skoczek na b6 i pole d6 zostają przy białych do końca partii. Na4?! zajmuje figury obroną c5 zamiast atakiem.",
-        "4": "Bxf4 exf4 oddaje gońca, by usunąć najlepszą figurę czarnych, a skoczek z b6 od razu dostaje d7: Nd7 widełkuje f6 i b8. Kc2?! jest naturalne, ale pozwala skoczkowi z f4 dalej naciskać g2 i d3.",
-        "5": "a4 atakuje b5, podporę czarnego piona c5. Po ...bxa4 bxa4 linia b otwiera się dla białych wież, a c5 i a6 stają się celami. g4?! gra na złym skrzydle, gdzie czarne piony są solidne.",
-        "6": "d6 grozi d7, więc czarne muszą wymienić parę wież; Rxb7+ i Rxh7 stawiają potem ostatnią wieżę na siódmej linii, która zjada h7 i chroni piona z boku. h4?! jest za wolne: czarne przyprowadzają wieżę na d7 i blokują.",
-        "7": "Pion e5 stoi na ciemnym polu i zamyka własnego gońca, a skoczek na d5 atakuje c7; przepędzenie go przez ...c6 oddaje d6 na zawsze. Czarne wieże mogą walczyć o linię d, a bez hetmanów nie ma ataku na h7."
-      },
-      "options": {
-        "7": [
-          "Goniec z g7 wpada na e5, a d5 to silna placówka",
-          "Biały król robi długą roszadę i atakuje piona h7",
-          "Czarne wieże nigdy nie zawalczą o otwartą linię d"
-        ]
+        "1": "Qxc7 Nxc7 przechodzi do końcówki bez pionka broniącego b6 i d6. Skoczki tam idą."
       }
     },
     "endgame-structures-d5-wedge": {
       "title": "Klin na d5 bez hetmanów",
       "intro": "Gdy białe odpowiadają na ...c5 lub ...e5 przez d5, klin pionów dzieli szachownicę: Benoni i czeska Benoni, które spotkasz w Pokonaj Indyjską królewską, oraz linie z d5 w Obronie indyjskiej królewskiej. Bez hetmanów czarne tracą atak na skrzydle królewskim i zostają ze słabym pionem d6.",
       "steps": [
-        "Klin czeskiej Benoni po wymianie hetmanów. Biały król bezpiecznie idzie na d2. Plan to a3 i b4: otworzyć skrzydło hetmańskie, gdzie białe mają przestrzeń, i postawić skoczka na b5. Kontrą czarnych jest podważenie ...f5, więc dobrze pilnuj e4.",
-        "Co klin zostawia czarnym w końcówce: d6 uwięziony za e5 i samotny pion a. Nc4 atakuje d6 z pola, którego żaden pion nie dosięgnie, a wieża na otwartej linii a atakuje a7. Dwa cele rozciągają jednego obrońcę.",
-        "Ruch białych. Czarne skrzydło hetmańskie jeszcze śpi. Uderz w łańcuch.",
-        "Ruch białych. Skoczek na a4 jest poza grą. Wymień go na coś pożytecznego.",
-        "Ruch białych. Wymiany na linii a zostawiły dziurę. Wykorzystaj ją.",
-        "Ruch białych. g5 unieruchomił h7. Przyprowadź wolną wieżę, a potem skoczka.",
-        "Ruch białych. Zdobądź piona a7, oferując skoczka.",
-        "W klinie nie ma już hetmanów. Który czarny pion jest długofalowym celem białych?"
+        "Klin dzieli planszę. Uderz w podstawę e5, zanim obrońcy się zgrają.",
+        "Uderz w podstawę: f4.",
+        "Podstawa uderzona. d6 zostaje celem białych."
       ],
       "why": {
-        "2": "f4 atakuje e5, podstawę czarnego łańcucha, zanim skoczek z b8 i goniec z c8 wejdą do gry. Po ...exf4 i roszadzie Rxf4 atakuje f5 i może przejść na h4 przeciw skoczkowi z h6. h4 też jest poprawne, ale zostawia czarny łańcuch nietknięty.",
-        "3": "Nxb6 Qxb6 wymienia zabłąkanego skoczka na najlepszego obrońcę pola c4. Potem Be3 zyskuje tempo na hetmanie, a Nd2–c4 stawia skoczka przed d6. Nb2?! zostawia pasywnego skoczka i pozwala czarnemu skoczkowi z b6 kontrolować c4.",
-        "4": "Nb5 ląduje w dziurze powstałej po wymianach na skrzydle hetmańskim: atakuje d6 i c7, a żaden czarny pion go nie przepędzi. Rxb7+? zdobywa piona, ale po ...Bxb7 Rxb7+ białe oddały wieżę za gońca i piona.",
-        "5": "Rh1 przenosi bezczynną wieżę na linię h przeciw h7, a po ...Rf7 Nb5 znów atakuje d6: dwa fronty dla jednego czarnego króla. Bd1?! tylko broni f3 i pozwala czarnej wieży swobodnie krążyć po trzeciej linii.",
-        "6": "Na3 rzuca wyzwanie skoczkowi z b5, jedynej aktywnej figurze czarnych. Po ...Nxa3 Rxa7+ i Rxa3 białe mają czystego piona więcej i wolnego piona b. Na5?! celuje w c6, ale zostawia skoczka z b5 na straży a7.",
-        "7": "d6 nigdy nie ruszy naprzód, dopóki blokują go e5 i d5, a żaden czarny pion nie obroni c4 ani b5. e5 jest broniony przez d6, więc f4 tylko go wymienia. h7 staje się celem dopiero wtedy, gdy białe unieruchomią go przez g5."
-      },
-      "options": {
-        "7": [
-          "d6: uwięziony za e5, atakowany z c4 i b5",
-          "e5: f4 go atakuje i później po prostu zdobywa",
-          "h7: linia h się otwiera i wieża go zjada"
-        ]
+        "1": "f4 uderza w e5, podstawę łańcucha. Potem roszada; wieża uderza w f5 i skręca na h4."
       }
     },
     "endgame-structures-conceded-centre": {
       "title": "Gdy czarne oddają centrum",
       "intro": "W obronie królewsko-indyjskiej z fianchettem (Obrona indyjska królewska, Pokonaj Indyjską królewską) czarne czasem wymieniają swoje piony centralne. Białe zachowują piona e i razem z pionem f obok mają ruchomą przewagę: f4 i e5 zdobywają przestrzeń i zamykają gońca z g7.",
       "steps": [
-        "Czarne nie mają już piona d ani e. Białe e4 i pion f tworzą jedyną przewagę w centrum: f4, a potem e5, zdobywa przestrzeń i przepędza czarne skoczki. Przewaga czarnych na skrzydle hetmańskim jest powolna, a goniec z g7 trafi na mur na e5.",
-        "Gdy pion stoi już na e5, d6 jest polem wejścia: żaden czarny pion go nie obroni. Wieże dublują się na linii d, a skoczek zmierza na d6 przez e4. Wymiany pomagają białym, bo czarny goniec zostaje zamknięty.",
-        "Ruch białych. Skoczek na e5 to najlepsza figura czarnych.",
-        "Ruch białych. Skoczek wskoczył na g4. Zyskaj na nim tempo.",
-        "Ruch białych. e4 jest atakowany dwa razy.",
-        "Ruch białych. Twoja wieża stoi już na d6. Wesprzyj ją.",
-        "Ruch białych. Wymień do końcówki lekkich figur, a potem przyprowadź drugiego skoczka.",
-        "Czarne nie mają już pionów centralnych. Jaki jest główny atut białych?"
+        "Nie ma pionków centralnych, które cię zatrzymają. f4 i e5 toczą się naprzód.",
+        "Wypędź skoczka: f4.",
+        "Centralna większość rusza. Goniec wroga zamknięty na zewnątrz."
       ],
       "why": {
-        "2": "f4 przepędza skoczka z e5 i ustawia e4 i f4 do pchnięcia e5. f3?! broni e4, ale zostawia skoczka na jego centralnym polu na dobre.",
-        "3": "h3 zmusza skoczka do natychmiastowego odejścia: ...Nh6 stawia go na brzegu, więc czarne zagrały ...c5, a po Bxf6 Nxf6 e5 piony idą naprzód z zyskiem tempa. e5? od razu zostawia skoczka na g4, który atakuje e3 i f2.",
-        "4": "e5 ratuje piona z atakiem na skoczka z f6, zdobywa przestrzeń i otwiera długą przekątną, by wymieniły się gońce jasnopolowe. Rad1? pozwala czarnym zabrać e4 za darmo.",
-        "5": "Rfd1 dubluje wieże na linii: jeśli czarne wymienią na d6, biała wieża odbija i dalej ją kontroluje. Rc6?! sięga po c5, ale oddaje czarnym linię d.",
-        "6": "Obie wymiany wież zostawiają dwa skoczki przeciw skoczkowi i gońcowi, który wpada na e5. N2c3 zmierza na d5, celując w b6 i c7. Kf2?! zostawia wieże i pozwala czarnym walczyć o linię d.",
-        "7": "Jedyna przewaga białych jest w centrum i na skrzydle królewskim: f4 i e5 zdobywają przestrzeń, przepędzają skoczki i gaszą gońca z g7. Na skrzydle hetmańskim czarne mają trzy piony na dwa, więc biały wolny pion nie powstanie, a ...Bb7 może wymienić gońca."
-      },
-      "options": {
-        "7": [
-          "Piony e i f: idą naprzód i zdobywają przestrzeń",
-          "Piony a i b: wkrótce stworzą wolnego piona",
-          "Goniec z g2: czarne nigdy nie mogą go wymienić"
-        ]
+        "1": "f4 wypędza najlepszego skoczka i szykuje e5. Goniec na g7 uderza w mur pionków."
       }
     },
     "endgame-structures-benko": {
       "title": "Końcówka Benki: pion mniej, otwarte linie",
       "intro": "Po 1.d4 Nf6 2.c4 c5 3.d5 b5 czarne oddają piona za otwarte linie a i b: gambit Benki, który wyrasta z linii z ...c5 w Pokonaj Indyjską królewską. Jego sekret: nacisk przeżywa wymianę hetmanów, więc czarne chętnie wymieniają hetmany.",
       "steps": [
-        "Hetmanów nie ma, czarne mają piona mniej, a jednak cierpią białe. Wieże na liniach a i b atakują a3 i b2, goniec z g7 przeczesuje długą przekątną aż do c3, a czarny król pójdzie na f8, by pilnować centrum.",
-        "Grasz czarnymi. Postaw wieże tam, gdzie pion z gambitu otworzył linie.",
-        "Grasz czarnymi. Zaproponuj wymianę, której białe wolałyby uniknąć.",
-        "Grasz czarnymi. Odzyskaj piona z gambitu.",
-        "Grasz czarnymi. Wymuś wymianę hetmanów na swoich warunkach.",
-        "Grasz czarnymi. Podważ piona, który podtrzymuje d5.",
-        "Po wymianie hetmanów czarne mają piona mniej. Co daje im wystarczającą grę?"
+        "Pionek w plecy, linie otwarte. Wieże wiecznie naciskają a3 i b2.",
+        "Bateria wież na linii b.",
+        "Linie zajęte. Pionki hetmańskie pod ostrzałem."
       ],
       "why": {
-        "1": "...Rfb8 tworzy baterię: hetman i wieża razem na linii b celują w b2, a wieża z a8 pilnuje a2. ...Nb6?! stawia skoczka na linii b przed hetmanem i zatyka własny nacisk.",
-        "2": "...Qa6 proponuje wymianę hetmanów na a6. Po Qxa6 Rxa6 wieża i tak stoi na otwartej linii, a białe skrzydło hetmańskie zostaje pod ostrzałem bez szans na atak na króla. ...Qc8?! zachowuje hetmany, ale rezygnuje z nacisku na linii a.",
-        "3": "...Nxc3 usuwa skoczka, który bronił a2, a po Bxc3 hetman bije na a2: materiał jest równy, a linie a i b zostają otwarte. Powolny ruch jak ...Rb7 jest grywalny, ale na razie białe zatrzymują dodatkowego piona.",
-        "4": "...Qd4 proponuje wymianę na centralnym polu. Po Qxd4+ cxd4 czarne mają wolnego piona d, a linia b dalej atakuje b2. ...Nf6?! zostawia hetmany, białe rozplątują się przez Nf3 i dodatkowy pion zostaje.",
-        "5": "...f5 atakuje e4, jedynego obrońcę d5. Po exf5 gxf5 pion d5 zostaje sam, a pion d4 jest wolny: skoczek kieruje się na b6 lub c5, by zdobyć d5 i zaatakować b3, a ...d3 to stałe zagrożenie. ...Nc5? zamiast tego uderza od razu na b3, ale zostawia łańcuch e4–d5 nietknięty.",
-        "6": "Gambit kupił otwarte linie, a linie nie potrzebują hetmana: wieże i goniec z g7 wiążą białe figury z a3 i b2. Czarne nie mają przewagi w centrum, bo d5 blokuje ich piona d, a biały król zdąży na skrzydło hetmańskie."
-      },
-      "options": {
-        "6": [
-          "Wieże na liniach a i b naciskają na a3 i b2",
-          "Ich przewaga w centrum: ...e6 i ...d5 idą naprzód",
-          "Biały król na g2 jest za daleko od skrzydła hetmańskiego"
-        ]
+        "1": "Rfb8 celuje damą i wieżą w b2; druga wieża patrzy na a2. Presja przetrwa wymianę dam."
       }
     },
     "endgame-structures-nimzo-light-squares": {
       "title": "Obrona nimzoindyjska: panowanie na jasnych polach",
       "intro": "W Obronie nimzoindyjskiej (i w Pokonaj Nimzo-Indyjską, widzianej z drugiej strony) czarne oddają gońca z b4 za skoczka z c3. Białe dostają parę gońców i zdwojone piony c. Po ...c4 jasne pola b3, c4 i e4 należą do czarnych, a w końcówce to one decydują.",
       "steps": [
-        "Pchnięcie ...c4 unieruchomiło białe piony na ciemnych polach: c3, d4, e3. Teraz b3 to dziura, której żaden biały pion nigdy nie dosięgnie. Plan czarnych: ...b5, by otworzyć linię b, ...Na5–b3 i wymiana hetmanów, żeby para gońców białych nie miała czego atakować.",
-        "Grasz czarnymi. Białe wzięły na e4. Odbij we właściwy sposób.",
-        "Grasz czarnymi. Twoje podważenie ...b5 zostało zbite. Wybierz odbicie.",
-        "Grasz czarnymi. Wskocz w dziurę.",
-        "Grasz czarnymi. Hetmanów już nie ma. Postaw gońca na najlepszym polu.",
-        "Które pole jest wymarzoną placówką czarnych w tej strukturze?"
+        "Unieruchomione ciemne pionki zostawiają jasne dziury. Łańcuch c4-d5 włada b3.",
+        "Odbijając zachowaj łańcuch: Rxe4.",
+        "Łańcuch nienaruszony. Jasne pola należą do czarnych."
       ],
       "why": {
-        "1": "...Rxe4 zachowuje piona d5, więc łańcuch c4–d5 dalej kontroluje b3 i e4, a wieża jest aktywna na czwartej linii. ...dxe4?! oddaje kotwicę na d5, a pion e4 staje się celem dla Nd2.",
-        "2": "...Qxb5 odzyskuje piona i ustawia się na linii b w stronę b2 i b3, wspierając piona c4. ...Qb6? zostawia czarne z pionem mniej bez rekompensaty.",
-        "3": "...Nb3 atakuje z dziury wieżę na a1 i skoczka na d2. Po Nxb3 cxb3 czarne mają wolnego piona na b3, a następująca wymiana hetmanów zostawia białego gońca ciemnopolowego bez celów. Spokojny ruch jak ...Qc6 się trzyma, ale zostawia skoczka bezczynnego na brzegu.",
-        "4": "...Bc4 osiada na jasnym polu, którego żaden biały pion nie może zaatakować, i z tempem atakuje b3. Gdy wieża idzie na b7, ...Rxe3 zbiera piona e3, unieruchomionego przez strukturę na ciemnym polu. ...a6?! jest pasywne i pozwala białym się przegrupować.",
-        "5": "Biały pion a minął już b3, a pion c stoi na c3, więc nic nigdy nie zaatakuje b3. e5 jest kryte przez piona d4 i wcale nie jest placówką, a gońca na f5 można przegonić przez g4."
-      },
-      "options": {
-        "5": [
-          "b3: żaden biały pion nie przepędzi stamtąd figury",
-          "e5: stamtąd skoczek atakuje c4, d3 i f3",
-          "f5: goniec tam panuje na przekątnej b1–h7"
-        ]
+        "1": "Rxe4 zachowuje pionka d5, łańcuch nadal kontroluje b3 i e4. Wieża aktywna na czwartej."
       }
     },
     "endgame-structures-open-centre": {
       "title": "Otwarte centrum: symetria to nie remis",
       "intro": "W Gambicie hetmańskim i w Pokonaj Gambit hetmański wczesne ...dxc4 lub dxc5 może otworzyć centrum; w Obronie indyjskiej królewskiej i w Pokonaj indyjską królewską tę samą symetrię tworzy dxc5 dxc5. Gdy żaden pion centralny nie zamyka linii, aktywność figur, pola wejścia i król znaczą więcej niż liczba pionów.",
       "steps": [
-        "Hetmany zniknęły, a szkielet pionów jest symetryczny, ale czarne nadal mają plan: ...b5 i ...Bb7, by zdobyć przestrzeń na skrzydle hetmańskim, ...Ke7 w stronę centrum, potem ...Nbd7-b6 i nacisk na linii c. To „rozszerzone fianchetto” jest aktywnym rozwojem, a nie ozdobą.",
-        "Struktura dxc5 z indyjskiej królewskiej jest równie symetryczna, ale białe mają ruch. Be3, Nd5 lub Nh4 i wieże na d1 tworzą pierwszy nacisk. Czarne muszą walczyć o linię d i uwolnić figury przez ...Be6, ...Qe7, ...Rfd8, a czasem ...e5; bierne kopiowanie oddaje białym pole d6 i linię.",
-        "Ruch czarnych. Która wymiana pogarsza statyczną pozycję białych?",
-        "Ruch czarnych. Usuń obrońcę i znajdź następującą po tym inwazję.",
-        "Ruch czarnych. Scentralizuj skoczka i odpowiedz na szach.",
-        "Ruch czarnych. Skoczek atakuje twojego gońca: wybierz odwrót, który zachowuje elastyczną obronę.",
-        "Ruch białych. Czarne są blisko wyrównania: jak utrzymać linię d?",
-        "Co zwykle rozstrzyga symetryczną końcówkę z otwartym centrum?"
+        "Symetria to nie remis. Aktywność, linie i król decydują.",
+        "Pogorsz statyczne pionki: Bxf3.",
+        "Osłona króla złamana. Centralny goniec dominuje."
       ],
       "why": {
-        "2": "Bxf3 to właściwa wymiana: białe muszą bić pionem g, piony f zostają zdublowane, a król traci osłonę. Drugi goniec staje potem na e5, scentralizowany i bez przeciwnika.",
-        "3": "Bxb2 to nie przypadkowa wymiana gońców. Po Nxb2 skoczek jest bierny, a piony a3 i e3 są oba niebronione: Rc3 atakuje je wzdłuż trzeciej linii, a jeśli białe bronią się ruchem Rd3, wieża pozostaje aktywna i później wróci na c1. Rc1+? wydaje się naturalnym zdobyciem linii z szachem, ale Rd1 blokuje i dominuje wieżę na pierwszej linii.",
-        "4": "Skoczek na d5 panuje nad centrum i wspiera inwazję wieży. Po Nc6+ król idzie na f6: w tej końcówce to figura bojowa, a nie figura do chowania.",
-        "5": "Be6 zachowuje wpływ gońca i zostawia d7 wolne dla skoczka lub hetmana. Trzymanie się nieistotnego pola albo strata tempa utrwala przewagę rozwoju białych.",
-        "6": "Białe proponują wymianę hetmanów, bo czarne nie mogą utrzymać hetmana na linii d. Po Qxd6 Rxd6 wieża zostaje na d6, skoczek z h6 jest daleko, a końcówkę łatwiej prowadzić białym.",
-        "7": "Symetria dotyczy tylko pionów. Kto pierwszy zajmie otwartą linię, scentralizuje króla i stworzy placówkę, może dalej naciskać; bierna gra przegrywa nawet przy równej liczbie pionów."
-      },
-      "options": {
-        "7": [
-          "Aktywność: otwarte linie, pola wejścia i aktywny król",
-          "Nic: bez hetmanów pozycja jest remisowa",
-          "Kto pierwszy ruszy pionem skrzydłowym, bez względu na figury"
-        ]
+        "1": "Bxf3 wymusza gxf3: zdwojone pionki f, król odsłonięty. Drugi goniec siada centralnie na e5."
       }
     },
     "endgame-structures-slav-exchange": {
       "title": "Słowiańska wymienna: wykorzystaj dodatkowe tempo",
       "intro": "W Obronie słowiańskiej i w Pokonaj słowiańską cxd5 cxd5 daje idealnie symetryczną strukturę pionów. Nie jest ona automatycznie martwa: białe mogą pierwsze uderzyć na linii c lub w centrum, a czarne muszą przestać kopiować i stworzyć uwalniającą nierównowagę.",
       "steps": [
-        "Czarne skopiowały ruchy przez ...Bf5 i ...Bb4, ale symetrii nie da się utrzymać w nieskończoność: białe mają ruch, więc pierwsze stwarzają konkretną groźbę. Naturalnymi celami są linia c i pole c6. Zdrowym antidotum czarnych jest ...Bd7, ...Rc8 i we właściwej chwili struktura z ...e5 lub ...c5, a nie gra lustrzana.",
-        "Po e4-e5 słowiańska wymienna może nawet przypominać strukturę francuskiej: białe mają przestrzeń, czarne mało miejsca na manewry, a wymiany figur odciążają obrońcę. Mając przestrzeń, zachowuj figury, gdy to możliwe; biały król często wchodzi przez d4 i c5.",
-        "Ruch białych. Wymuś nierównowagę strukturalną, zanim czarne dokończą rozwój.",
-        "Ruch białych. Stwórz drugą słabość centralnym podważeniem.",
-        "Ruch białych. Czarne właśnie wymieniły na e5: wybierz bicie zgodne z przewagą przestrzeni.",
-        "Ruch białych. Wzmocnij kleszcze na skrzydle hetmańskim przed inwazją.",
-        "Ruch białych. Dokąd idzie król w tej końcówce?",
-        "Jaki jest najzdrowszy plan końcówkowy czarnych przeciw słowiańskiej wymiennej?"
+        "Kopiowanie symetrii to jej marnowanie. Najpierw wymuś nierównowagę.",
+        "Wymuś nierównowagę: Bxc6+.",
+        "Nierównowaga stworzona. Stały punkt nacisku na otwartej linii c."
       ],
       "why": {
-        "2": "Bxc6+ oddaje parę gońców z konkretnego powodu: czarny pion b musi opuścić linię b, a pion na c6 stoi na otwartej linii c jako stały punkt nacisku, a białe wygrywają wyścig o jego wykorzystanie.",
-        "3": "Wolny pion a jest już jedną słabością. e5 otwiera skrzydło królewskie i unieruchamia lub usuwa piona f6, więc czarne muszą bronić obu skrzydeł zamiast blokować jednego piona.",
-        "4": "dxe5 utrzymuje zamkniętą linię f i odbiera czarnym łatwe wymiany wież. Przy przewadze przestrzeni mniej otwartych linii sprzyja silniejszej stronie; król zyskuje przy tym drogę d4-c5.",
-        "5": "a5 utrwala b6 i c5 jako pola inwazji i zdobywa przestrzeń dokładnie tam, gdzie czarne nie mają kontrgry. Dopiero potem wchodzą skoczek i król.",
-        "6": "Król powinien iść przed figury, na c5, a potem na b6, atakując słabości skrzydła hetmańskiego. Materiał znaczy mniej niż pola wejścia: czarny skoczek może zdobyć piona i mimo to nie zdążyć.",
-        "7": "Obrońca potrzebuje nierównowagi, a nie naśladowania. ...Bd7 i ...Rc8 walczą o linię, a ...e5 we właściwym momencie zmienia strukturę, zanim dodatkowe tempo białych zamieni się w trwałe kleszcze."
-      },
-      "options": {
-        "7": [
-          "Walczyć o linię c i we właściwej chwili podważyć centrum",
-          "Kopiować ruchy białych jak najdłużej; symetria musi być bezpieczna",
-          "Wymienić od razu wszystkie figury, nawet jeśli białe pierwsze wejdą na c6"
-        ]
+        "1": "Bxc6+ wciąga pionka b na c6 na otwartej linii: trwały cel, białe pierwsze go użyją."
       }
     },
     "endgame-structures-central-majority": {
       "title": "Przewaga w centrum przeciw przewadze na skrzydle hetmańskim",
       "intro": "Końcówki z Gambitu hetmańskiego, Obrony Grünfelda i Otwarcia katalońskiego często dają białym centralne piony przeciw przewadze pionowej czarnych na skrzydle hetmańskim. Centralna masa jest silna, dopóki na szachownicy są figury, ale zewnętrzna przewaga jest atutem długofalowym, jeśli gra za bardzo się uprości.",
       "steps": [
-        "Białe piony d i e kontrolują centrum; czarne piony a i b tworzą przewagę na skrzydle hetmańskim. Przewaga centralna wspiera grę figur, e4-e5 i szturm pionów na skrzydle królewskim. Czarne muszą uruchomić swoją przewagę, zanim biały król i piony opanują centrum.",
-        "Wersja z Grünfelda jest ostrzejsza: czarne piony a i b mogą po zniknięciu figur stać się maszyną do tworzenia wolnych pionów. Białe muszą najpierw wykorzystać nacisk figur i przewagę centralną. Zbyt wczesne zdobycie piona może kosztować inicjatywę i puścić w ruch zewnętrzną przewagę.",
-        "Ruch białych. Hetmany zostały właśnie wymienione: jak odbijesz?",
-        "Ruch białych. Znajdź centralny ruch figury, który przygotowuje szturm pionów.",
-        "Ruch białych. Czarne figury są związane na skrzydle hetmańskim: uruchom drugie skrzydło.",
-        "Ruch białych. Możesz zdobyć materiał, ale nacisk jest wart więcej: wybierz spokojne wzmocnienie.",
-        "Ruch białych. Uruchom przewagę centralną.",
-        "Jaki jest właściwy plan końcówkowy przy przewadze w centrum przeciw przewadze na skrzydle hetmańskim?"
+        "Centralna większość potrzebuje figur i króla przy centrum.",
+        "Król należy do centrum: Kxd2.",
+        "Król centralny. Większość gotowa do ruchu."
       ],
       "why": {
-        "2": "Kxd2 to dokładnie miejsce króla w tej końcówce: blisko centrum, broni c3/e3 i jest gotów na e3 lub c2. Nxd2? zachowuje prawo do roszady, ale roszada tylko oddaliłaby króla od prawdziwego pola walki.",
-        "3": "Ne5 panuje nad centrum, celuje w c6 i f7 oraz otwiera drogę dla f4, g4 i g5. Przewaga pionowa staje się groźna, gdy figury najpierw zmuszają czarne do reakcji.",
-        "4": "g4 i f4 bezpośrednio wykorzystują przewagę w centrum i na skrzydle królewskim. Szturm przepędza skoczka, otwiera linie i tworzy drugą słabość, gdy czarne wciąż bronią skrzydła hetmańskiego.",
-        "5": "Bg3 utrzymuje wszystkie figury w akcji i zostawia czarne związane słabymi ciemnymi polami. Bicie materiału zwalnia nacisk i daje przewadze na skrzydle hetmańskim czas na kontrgrę.",
-        "6": "Białe nie zatrzymają wiecznie przewagi na skrzydle hetmańskim, więc centrum musi ruszyć. g4 i gxf5 otwierają linie i tworzą połączone wolne piony centralne, zanim zewnętrzne piony rozstrzygną wyścig.",
-        "7": "Przewaga centralna jest dynamiczna: potrzebuje figur, przestrzeni i ruchów pionami we właściwym czasie. Gdy wszystko zniknie, decydującym atutem często staje się odległa przewaga zewnętrzna."
-      },
-      "options": {
-        "7": [
-          "Centralizować, trzymać figury aktywne i na czas ruszać pionami centralnymi",
-          "Wymienić wszystko: przewaga centralna zawsze wygrywa końcówkę pionową",
-          "Zignorować centrum i biec królem na linię a"
-        ]
+        "1": "Kxd2 zostaje przy centrum i broni c3/e3. Roszada porzuciłaby prawdziwe pole bitwy."
       }
     },
     "endgame-structures-maroczy-hedgehog": {
       "title": "Klamra Maróczyego i Jeż: kiedy małe centrum kąsa",
       "intro": "Obrona sycylijska, Pokonaj sycylijską, Otwarcie angielskie i Pokonaj angielską prowadzą do struktur klamry Maróczyego i Jeża. Białe piony c4-e4 utrudniają ...d5 i ...b5; małe centrum czarnych jest bierne tylko do chwili, gdy jedno z tych podważeń zadziała.",
       "steps": [
-        "Piony c4 i e4 tworzą klamrę: c4 kontroluje b5 i d5, e4 kontroluje d5 i f5. Czarne muszą przygotować podważenie figurami, a nie pobożnymi życzeniami: nacisk na linii c, ...a6 i dopiero potem ...b5, a czasem ...f5. Jeśli białe wymienią hetmany, przewaga przestrzeni zwykle przetrwa w końcówce.",
-        "Jeż dokłada czarne piony na a6, b6, d6 i e6. Białe szybko atakują najmniejszy cel, d6: Rd1, Ng5-e4, Be3, a czasem Qb6. Czarne nie powinny bez powodu ruszać „kolcami”; moment wyrównania to konkretne podważenie ...b5 lub ...d5.",
-        "Ruch białych. Wykorzystaj kluczowe pole klamry, zanim podważenie czarnych nabierze rozpędu.",
-        "Ruch białych. Rzuć wyzwanie aktywnemu hetmanowi czarnych, nie bojąc się końcówki.",
-        "Ruch białych. Uderz w Jeża, zanim skończy koordynować figury.",
-        "Ruch białych. Wejdź na pole, którego struktura Jeża nie może osłonić.",
-        "Ruch czarnych. Figury są gotowe: wybierz podważenie Jeża.",
-        "Kiedy czarne powinny grać ...b5 lub ...d5 w strukturze Jeża lub klamry Maróczyego?"
+        "Zacisk c4-e4 przetrwa wymianę dam. Przestrzeń zostaje, przełomy trudne.",
+        "Powitaj wymianę dam: Nd5.",
+        "Damy zdjęte. Zacisk i przewaga przestrzeni zostają."
       ],
       "why": {
-        "2": "Nd5 atakuje hetmana i chętnie przyjmuje pozycję bez hetmanów. Klamra c4-e4 nie znika razem z hetmanami: czarne nadal mają mniej przestrzeni, a ...b5 i ...d5 pozostają trudne.",
-        "3": "Qf3 zmusza czarne do decyzji. Po Qxf3+ Nxf3 białe tracą hetmany, ale zachowują przestrzeń, lepsze lekkie figury i nacisk na d6; dlatego ta wymiana jest do przyjęcia.",
-        "4": "Ng5 rozpoczyna szybki marsz na e4 i od razu naciska na ciemne pola. Rozwinięty Jeż jest odporny, więc białe muszą stworzyć konkretne cele, zanim ...Qc7, ...Nbd7 i ...Rfd8 będą na miejscu.",
-        "5": "Qb6 wykorzystuje dziury po ...b6 i ...b5. Nawet po wymianie hetmanów Bxb6 trzyma czarne przy obronie d6 i skrzydła hetmańskiego, zamiast pozwolić im wygodnie się przegrupować.",
-        "6": "Teraz ...b5 działa, bo czarne naciskają na linii c i mogą odbić figurą. Nxb5 aktywizuje skoczka, otwiera grę wieżom i zamienia małe centrum w kontrgrę zamiast w bierny cel.",
-        "7": "Przy klamrze przedwczesne podważenie kosztuje materiał lub strukturę. Cała idea Jeża to stać solidnie, aż nacisk figur taktycznie uzasadni ...b5 lub ...d5."
-      },
-      "options": {
-        "7": [
-          "Gdy figury sprawiają, że odbicie daje konkretną grę",
-          "Jak najszybciej, nawet gdy wszystkie figury stoją na ostatniej linii",
-          "Nigdy: klamra na zawsze uniemożliwia oba podważenia"
-        ]
+        "1": "Nd5 atakuje damę i wita końcówkę: zacisk c4-e4 zostaje, przełomy b5/d5 trudne."
       }
     },
     "endgame-structures-isolani-hanging": {
       "title": "Izolowany pion i wiszące piony w końcówce",
       "intro": "Gambit hetmański, Pokonaj Gambit hetmański, Otwarcie angielskie i Pokonaj angielską często prowadzą do izolowanego piona d albo wiszących pionów c i d. W grze środkowej dają przestrzeń; w końcówce ich właściciel zwykle chce zachować figury, a obrońca chce je wymieniać.",
       "steps": [
-        "Izolowany biały pion d4 kontroluje c5 i e5 i wspiera aktywne figury. W końcówce te pola znaczą mniej niż to, że piona nie może bronić żaden inny pion. Obrońca blokuje na d5 i wymienia figury; właściciel izolowanego piona zachowuje figury, korzysta z placówek albo szuka w porę wyłamania d4-d5.",
-        "Teraz czarne mają wiszące piony na c6 i d5. Są silne, gdy mogą się ruszać, bo kontrolują centrum, ale słabe, gdy zostaną unieruchomione, bo żaden z nich nie broni drugiego. Atakuj je, zmuś jeden do marszu, a potem zajmij pola blokady przed nimi.",
-        "Ruch czarnych. Zneutralizuj centralnego piona białych właściwą wymianą.",
-        "Ruch czarnych. Która wymiana figur w praktyce zostawia izolowanego piona bez obrony?",
-        "Ruch białych. Zamień strukturę pionów czarnych w unieruchomiony cel.",
-        "Ruch białych. Zwiąż czarne, zanim ruszysz własnym królem.",
-        "Ruch białych. Zmniejsz liczbę obrońców wiszących pionów, a potem atakuj je po linii.",
-        "Jaka jest typowa zasada końcówkowa w grze przeciw izolowanemu pionowi lub wiszącym pionom?"
+        "Przeciw isolani: wymieniaj figury, blokuj z przodu, atakuj pionka.",
+        "Centralizuj i wymieniaj damy: Qd5.",
+        "Pole blokady zajęte. Isolani unieruchomione i atakowane."
       ],
       "why": {
-        "2": "Qd5 centralizuje i wymusza wymianę hetmanów. Bez hetmanów białe mają mniej sposobów na dynamiczne użycie wysuniętego piona centralnego, a czarna wieża i lekkie figury mogą go blokować i atakować.",
-        "3": "Nxe3 usuwa skoczka, figurę, która najlepiej walczyła o c4, e4 i skrzydło hetmańskie. Po Bxe3 czarny król dochodzi na d5, tuż przed izolowanym pionem, a białe zostają bierne.",
-        "4": "Nxc6 zaczyna przemianę. Po Rc8 Rc5 bicie ...bxc6 zostawia czarnym wiszące piony na c6 i d5, unieruchomione i atakowane po linii c.",
-        "5": "Ra5 atakuje piona a6 i zmusza czarną wieżę do biernej obrony. Dopiero po utrwaleniu tej słabości król idzie na d4, gdzie blokuje i atakuje wiszące piony.",
-        "6": "Bxe5 wymienia parę lekkich figur. Im mniej figur mają czarne, tym mniej dynamiczne są wiszące piony; Rfc1 od razu stawia piona c6 pod trwałym naciskiem.",
-        "7": "Te piony są dynamiczne, dopóki figury dają im aktywność. Uproszczenie odsłania fakt, że nie mogą ich bronić inne piony; wtedy decydują blokada i bezpośredni nacisk."
-      },
-      "options": {
-        "7": [
-          "Przyjmować wymiany, potem blokować i atakować unieruchomione piony",
-          "Zachować wszystkie figury, by te piony miały więcej wsparcia",
-          "Pozwolić im iść naprzód; wysunięte piony są zawsze słabsze"
-        ]
+        "1": "Qd5 wymusza wymianę dam. Mniej figur pomaga blokować d5 i atakować isolani."
       }
     },
     "endgame-structures-two-bishops-catalan": {
       "title": "Para gońców i goniec kataloński",
       "intro": "Końcówki z Obrony Nimzowitscha, Gambitu hetmańskiego i Otwarcia katalońskiego często obracają się wokół pary gońców. W Otwarciu katalońskim i w Pokonaj katalońską goniec z g2 jest długofalowym atutem systemu: naciska na skrzydło hetmańskie nawet po zniknięciu hetmanów.",
       "steps": [
-        "Hetmany zniknęły, ale para gońców białych jest prawdziwą przewagą w końcówce, bo pozycja jest otwarta i liczą się oba skrzydła. Metoda to najpierw ograniczanie: unieruchomić a7, ograniczyć czarnego gońca, scentralizować króla i dopiero potem ruszyć pionami.",
-        "Goniec kataloński na g2 to nie tylko figura z debiutu. Bez hetmanów nadal patrzy na b7 i c6 wzdłuż długiej przekątnej, więc każdy ruch czarnych pionów na skrzydle hetmańskim tworzy dziury, i wspiera skoki skoczka na b5. Nie wymieniaj go lekkomyślnie, chyba że konkretny zysk jest jasny.",
-        "Ruch białych. Wybierz przejście do końcówki, które służy parze gońców.",
-        "Ruch białych. Unieruchom słabość na skrzydle hetmańskim, zanim zaczniesz dalsze manewry.",
-        "Ruch białych. Gdzie jest miejsce króla w tej końcówce z parą gońców?",
-        "Ruch białych. Przekształć centrum, by gońce zyskały pole działania.",
-        "Ruch białych. Zachowaj parę gońców, a potem wykorzystaj dziury na skrzydle hetmańskim.",
-        "Jaka polityka wymian jest zwykle właściwa, gdy masz parę gońców w końcówce?"
+        "Para gońców rośnie, gdy figury znikają. Otwarte przekątne, stabilne cele.",
+        "Zaproponuj wymianę dam: Qb4.",
+        "Damy wymienione. Gońce zyskują zasięg i cele."
       ],
       "why": {
-        "2": "Qb4 proponuje wymianę hetmanów. Gdy zostaje mniej figur do dynamicznego ataku lub obrony, wady struktury czarnych i para gońców białych zyskują na znaczeniu.",
-        "3": "b5 zapobiega ...a6, utrwala a7 jako piona niedorozwiniętego i ogranicza czarnego gońca. Gońce potrzebują stałych celów; ten ruch tworzy jeden, zanim wieże zaczną walczyć o linię c.",
-        "4": "Król jest aktywną figurą. Kb4 wspiera masę pionów na skrzydle hetmańskim, atakuje ciemne pola i pozwala gońcom przerzucać się między skrzydłami; schowanie go oddałoby centrum czarnym.",
-        "5": "exd5 to więcej niż odbicie: tworzy wolnego piona d, czyści linię e i otwiera długie przekątne. Gońce są silniejsze, gdy centrum przestaje je blokować.",
-        "6": "Be3 zachowuje oba gońce, zamiast pozwolić, by ...g5 wymusiło ustępstwo. Gdy czarne figury ze skrzydła hetmańskiego już się ruszyły, Ndb5 zajmuje placówkę b5, a goniec kataloński czuwa z g2.",
-        "7": "Para gońców zyskuje przy otwartych przekątnych i mniejszej liczbie lekkich figur przeciwnika. Ale to nie dogmat: konkretna wymiana gońca jest dobra, jeśli zdobywa materiał lub usuwa obrońcę decydującego celu."
-      },
-      "options": {
-        "7": [
-          "Zachowaj gońce; wymieniaj ciężkie figury lub jego ostatniego gońca",
-          "Automatycznie oddaj gońca za skoczka; dwa skoczki łatwiej liczyć",
-          "Unikaj każdej wymiany, nawet wyraźnie wygrywającej wymiany gońców"
-        ]
+        "1": "Qb4 zaprasza do wymiany. Wady struktury i dwóch gońców ważą więcej bez dam."
       }
     }
   }

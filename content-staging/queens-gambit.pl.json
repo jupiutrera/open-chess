@@ -4,203 +4,71 @@
       "title": "Gambit hetmanowy: prawdziwa idea",
       "intro": "Zrozum, dlaczego 2.c4 jest presją, a nie prawdziwą ofiarą, jak karać chciwość i które centralne przełamania decydują o gambicie hetmanowym.",
       "steps": [
-        "Białe atakują centralnego piona czarnych pionem skrzydłowym. Jeśli czarne zbiją, ich pion d opuszcza centrum; jeśli odmówią, presja na d5 nadal zadaje pytanie.",
-        "Dlatego to nie jest prawdziwy gambit. e3 otwiera gońca, pion c4 jest zwykle od razu odzyskiwany, a czarny pion d już opuścił centrum.",
-        "Wymarzona pozycja: piony d4 i e4 panują nad centrum. Czarne figury mają mniej pól, a białe mogą wybrać e5, d5 albo powolną presję.",
-        "Dlaczego gambit hetmanowy nie jest naprawdę gambitem?",
-        "Przeciw …e6 rozwijaj się naturalnie: Nc3, Nf3, Bg5 i e3. Zauważ kolejność: ciemnopolowy goniec wychodzi, zanim pion e zamknie przekątną.",
-        "Dlaczego Bg5 zwykle poprzedza e3?",
-        "Wyzwalającym planem czarnych jest …c5. Jeśli to przełamanie nigdy nie nadejdzie, goniec c8 pozostaje senny, a centrum białych dalej dusi.",
-        "Czarne poczekały, aż twój goniec się ruszy, i zbiły na c4. Odzyskaj go czysto.",
-        "Jaka jest główna strategiczna nagroda białych, gdy czarne opuszczają centrum?",
-        "Dotrzyj tam sam: osiągnij moment, gdy czarne czekają na Bd3 i zyskują tempo przez …dxc4.",
-        "Czarne zabrały c4 i od razu obroniły go przez …b5. Ukarać chciwość zanim się umocni."
+        "c4 pyta: zbij i strać centrum, albo odmów pod naciskiem.",
+        "Czysto odzyskaj c4.",
+        "Ukarać chciwość: a4!",
+        "a4! piłuje pion: …b5 pada, …c4 wraca."
       ],
       "why": {
-        "3": "Po e3 goniec odbiera c4. Bronienie go przez …b5 kosztuje tempa i tworzy cele na a6, b5 i c6; „prezent” to tylko tymczasowa pożyczka.",
-        "5": "Po e3 goniec c1 zostaje za murem. Najpierw Bg5 rozwija go aktywnie i wiąże f6, utrudniając czarnym przełamania.",
-        "7": "Bxc4 przywraca równowagę materialną i utrzymuje płynny rozwój. Czarne zyskały tempo, bo twój goniec ruszył się dwa razy; teraz użyj aktywnych figur.",
-        "8": "Dwa centralne piony ograniczają czarne i mogą ruszyć w dobrym momencie. Przewaga jest realna, ale wymaga dokładnej gry; mat nie przychodzi za darmo.",
-        "10": "a4! piłuje piona broniącego c4. Czarne muszą osłabić stronę hetmańską albo oddać piona — dlatego gambitowy pion jest tylko pożyczką."
+        "1": "Bxc4 przywraca równowagę materialną i utrzymuje płynny rozwój. Czarne zyskały tempo, bo twój goniec ruszył się dwa razy; teraz użyj aktywnych figur.",
+        "2": "a4! piłuje piona broniącego c4. Czarne muszą osłabić stronę hetmańską albo oddać piona — dlatego gambitowy pion jest tylko pożyczką."
       },
-      "options": {
-        "3": [
-          "Czarne nie mogą utrzymać dodatkowego piona bez zepsucia pozycji",
-          "Białe po prostu od razu odzyskują pionka wczesnym szachem Ha4+",
-          "Czarne muszą natychmiast oddać pionka, inaczej czeka je bezpośredni atak matowy"
-        ],
-        "5": [
-          "Wiąże skoczka i trzyma gońca poza łańcuchem pionów",
-          "Prowokuje ...h6, by białe mogły później zyskać tempo przez Gh4",
-          "Przygotowuje natychmiastowe Gxf6, by zdublować pionki czarnych na skrzydle królewskim"
-        ],
-        "8": [
-          "Więcej przestrzeni, łatwiejszy rozwój i centralne przełamania",
-          "Zdrowy dodatkowy pionek, którego czarne nigdy nie odzyskają",
-          "Łatwiejsza końcówka, bo przewaga pionowa czarnych na skrzydle hetmańskim jest słaba"
-        ]
-      },
-      "notes": {
-        "9": {
-          "0": "d4 zajmuje centrum przed postawieniem gambitowego pytania.",
-          "2": "c4 atakuje d5 z boku. To presja, nie pion przeznaczony do stracenia.",
-          "4": "Skoczek hetmański dodaje drugiego atakującego na d5 i pilnuje e4.",
-          "6": "Goniec wychodzi, zanim e3 zamknie przekątną, i związuje skoczka f6.",
-          "8": "e3 wspiera centrum i otwiera gońca białych pól.",
-          "10": "Nf3 naturalnie rozwija się i kontroluje oba centralne przełamania.",
-          "12": "Goniec wybiera d3: aktywnie, centralnie i gotowo do odzyskania c4."
-        }
-      },
-      "theirNotes": {
-        "9": {
-          "1": "Czarne zajmują centrum i godzą się na cel na d5; c4 od razu używa tego piona jako punktu dźwigni.",
-          "3": "Czarne wzmacniają d5 i otwierają gońca f8; goniec c8 jest zamknięty w środku, a Nc3 dodaje więcej presji.",
-          "5": "Czarne rozwijają się, kontrolują e4 i przygotowują roszadę; nie rozwiązują c8, więc Bg5 wiąże obrońcę przed e3.",
-          "7": "Czarne odwiązują skoczka i przygotowują roszadę; goniec pozostaje pasywny, a e3 otwiera twojego gońca.",
-          "9": "Czarne zabezpieczają króla, zanim uderzą z powrotem; dają ci tempo, a Nf3 rozwija się, obserwując centralne przełamania.",
-          "11": "Czarne kończą rozwój i wspierają centralne przełamania; trzymają c8 zamknięte, a Bd3 dopełnia twoje aktywne ustawienie.",
-          "13": "Czarne czekają na Bd3, potem zyskują tempo, bijąc; oddają centrum, więc twój goniec odbija aktywnie w następnym ruchu."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "queens-gambit-2": {
       "title": "Plany Carlsbadu i przełamania",
       "intro": "Gambit hetmanowy staje się groźny, gdy znasz strukturę: atak mniejszościowy, centralne przełamania i kompromis izolowanego pionka.",
       "steps": [
-        "Po cxd5 exd5 powstaje struktura Carlsbadu. Białe mają półotwartą linię c; czarne kontrują na linii e. Mapa pionów mówi, gdzie grać.",
-        "Atak mniejszościowy brzmi dziwnie: dwa piony atakują trzy. Wieże idą na b1/c1, a4 unieruchamia …a6, potem b4-b5 osłabia c6 i otwiera linie.",
+        "Mapa Carlsbadu: masz kolumnę c, czarne kolumnę e. Graj tam, dokąd wskazują twoje piony.",
         "Rozpocznij atak mniejszościowy, zanim czarne skoczki się ustawią.",
-        "Dlaczego dwa piony mogą skutecznie atakować trzy?",
-        "Odpowiedź czarnych to aktywność: skoczek wchodzi na e4, a figury zbliżają się do twojego króla. Nie panikuj: wyzwól stanowisko i przeciwdziałaj realnym zagrożeniom.",
-        "Gdy czarne wymieniają na d4, odbicie pionem e oznacza izolowanego piona hetmańskiego. W zamian: aktywne figury, otwarte linie c i e oraz możliwe przełamanie d5.",
-        "Dlaczego białe miałyby świadomie zaakceptować izolowanego piona d?",
-        "Król czarnych wciąż jest w centrum, a twoje centrum jest gotowe. Uderz pierwszy.",
-        "Dotrzyj tam sam: osiągnij strukturę Carlsbad od pierwszego ruchu i poczuj, kiedy należy wymienić.",
-        "Atak mniejszości jest gotowy, a czarne zagrały …a6. Ustal cel przed b4."
+        "Twoje centrum gotowe: uderz e5!",
+        "Ustal cel: a4 przed b4.",
+        "Cel ustalony: b4–b5 zmiękcza c6."
       ],
       "why": {
-        "2": "b4 rozpoczyna marsz ku b5. Jeśli czarne wymienią, zostaje zacofany pion c6 albo otwarta linia jako długoterminowy cel.",
-        "3": "Nie musisz wygrywać wyścigu większości. Po bxc6 …bxc6, c6 staje się stałe, zacofane i atakowane przez wieże, hetmana i skoczka.",
-        "6": "Pion jest słaby w spokojnej końcówce, więc użyj jego dynamicznych zalet teraz: aktywności, presji na liniach c i e oraz przełamań przed uproszczeniem.",
-        "7": "e5 przegania skoczka f6, zanim czarne zroshają się albo uderzą …c5. Otwarcie centrum przy królu na e8 wzmacnia każdą rozwiniętą białą figurę.",
-        "9": "a4! zatrzymuje …b5 i przygotowuje b4-b5 pod twoją kontrolą. Atak działa, bo czarna strona hetmańska zostaje unieruchomiona przed kontaktem."
+        "1": "b4 rozpoczyna marsz ku b5. Jeśli czarne wymienią, zostaje zacofany pion c6 albo otwarta linia jako długoterminowy cel.",
+        "2": "e5 przegania skoczka f6, zanim czarne zroshają się albo uderzą …c5. Otwarcie centrum przy królu na e8 wzmacnia każdą rozwiniętą białą figurę.",
+        "3": "a4! zatrzymuje …b5 i przygotowuje b4-b5 pod twoją kontrolą. Atak działa, bo czarna strona hetmańska zostaje unieruchomiona przed kontaktem."
       },
-      "options": {
-        "3": [
-          "Wymuszają wymiany, które zostawiają izolowaną słabość",
-          "Wygrywają wyścig, bo przewaga pionowa czarnych nie może ruszyć naprzód",
-          "Tworzą wolnego pionka b, którego wieże białych mogą eskortować"
-        ],
-        "6": [
-          "Kupuje aktywność, otwarte linie i centralną przestrzeń",
-          "Pionek d4 jest najsilniejszy po wymianie hetmanów",
-          "Pozwala białym na stałe zablokować pole d5 skoczkiem"
-        ]
-      },
-      "notes": {
-        "8": {
-          "0": "d4 zajmuje centrum przed postawieniem gambitowego pytania.",
-          "2": "c4 atakuje d5 z boku. To presja, nie pion przeznaczony do stracenia.",
-          "4": "Skoczek hetmański dodaje drugiego atakującego na d5 i pilnuje e4.",
-          "6": "Goniec wychodzi, zanim e3 zamknie przekątną, i związuje skoczka f6.",
-          "8": "Nie rutynowy rozwój: …c6 utrwaliło d5, więc cxd5 teraz tworzy karlsbadzką strukturę pionów.",
-          "10": "e3 wspiera d4 i otwiera gońca przed powolnym planem mniejszości.",
-          "12": "Bd3 patrzy na stronę królewską, gdy piony hetmańskie szykują marsz.",
-          "14": "Nf3 kontroluje e5 i utrudnia czarnym przełamanie.",
-          "16": "Najpierw roszada: atak mniejszości potrzebuje bezpiecznego króla i połączonych wież."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "1": "Czarne zajmują centrum i godzą się na cel na d5; c4 od razu używa tego piona jako punktu dźwigni.",
-          "3": "Czarne wzmacniają d5 i otwierają gońca f8; goniec c8 jest zamknięty w środku, a Nc3 dodaje więcej presji.",
-          "5": "Czarne rozwijają się, kontrolują e4 i przygotowują roszadę; nie rozwiązują c8, więc Bg5 wiąże obrońcę przed e3.",
-          "7": "Czarne wzmacniają d5 przed rozwojem; tracą tempo i zapowiadają pasywność, więc cxd5 tworzy twoją karlsbadzką mapę.",
-          "9": "Czarne odbijają w stronę centrum i otwierają c8; przewaga na skrzydle hetmańskim się utrwala, a e3 zabezpiecza twoją podstawę.",
-          "11": "Czarne rozwijają się solidnie i przygotowują roszadę; godzą się na pasywność, więc Bd3 celuje w skrzydło królewskie.",
-          "13": "Czarne rozwijają ostatniego skoczka i wspierają centralne przełamania; pozostają pasywne, a Nf3 kontroluje e5 i kończy rozwój.",
-          "15": "Czarne robią roszadę do stabilnej, ale pasywnej struktury; twoja roszada łączy wieże do ataku mniejszością."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "queens-gambit-3": {
       "title": "Pułapki, chciwość i kara",
       "intro": "Gambit hetmanowy karze tych, którzy łapią piony albo ślepo wierzą w związania. Poznaj pułapkę gońca, ostrzeżenie Cambridge Springs i najszybsze kontrataki białych.",
       "steps": [
-        "Wiązanie na f6 wygląda na absolutne, więc pion d5 wydaje się darmowy. To złudzenie: czarny skoczek może się ruszyć, bo hetman jest gotów do „ofiary”.",
-        "Dlaczego białe nie mogą zbić na d5 skoczkiem?",
-        "Białe wpadły w pułapkę Słonia. Zagraj raz karę czarnych, żeby jej nigdy nie zapomnieć.",
-        "Cambridge Springs: …Qa5 zdejmuje wiązanie z f6, wiąże twojego skoczka c3 i przygotowuje …Ne4 lub …Bb4. Uszanuj presję.",
-        "Jaka jest najzdrowsza reakcja na …Qa5?",
-        "Czarne połączyły piony na skrzydle hetmańskim, aby utrzymać łup. Przerwij łańcuch.",
-        "Czarny goniec pośpieszył na g4 dla wiązania. Zygzakuj ku słabościom, które porzucił.",
-        "Dotrzyj tam sam: osiągnij pozycję pułapki Słonia i przypomnij sobie, co naprawdę znaczy związanie.",
-        "Białe zabrały „darmowego” hetmana. Zagraj szacha, który uruchamia pułapkę."
+        "Przypięcie na f6 to może miraż: Cxd5 nic nie wygrywa — hetman jest przynętą.",
+        "Ruch czarnych: ukarz Pułapkę Słonia.",
+        "Złam czarny łańcuch damowej strony.",
+        "Zygzak: Db3 uderza w oba skrzydła.",
+        "Czarne: szach uruchamiający pułapkę.",
+        "…Gb4+! ją uruchamia: Dd2 pada, potem …Gxd2+."
       ],
       "why": {
-        "1": "Po …Nxd5! Bxd8 czarne grają …Bb4+, wygrywają hetmana na d2 i dopiero potem odbierają gońca na d8. „Związany” skoczek nigdy nie był sparaliżowany.",
-        "2": "Nxd5! oferuje hetmana. Jeśli Bxd8, …Bb4+ wymusza Qd2, …Bxd2+ i dopiero po Kxd2 czarne grają …Kxd8: wygrywają figurę.",
-        "4": "Ruchy jak Nd2 albo Qc2 odpowiadają na prawdziwe zagrożenie: presję na c3. Po zneutralizowaniu wiązania wczesne wyjście hetmana może stać się celem.",
-        "5": "axb5 wyrywa podporę. Jeśli czarne odbiją, b7 i c6 opuszczą długą przekątną, a Qf3 może przebić wieżę a8; chciwość staje się strukturalną katastrofą.",
-        "6": "Qb3! uderza w b7 i f7, gdy goniec jest z dala od skrzydła hetmańskiego. Czarne nie mogą jednocześnie przepędzić hetmana i obronić obu punktów.",
-        "8": "Bb4+! jest sednem. Szach wymusza zasłonę lub sekwencję bić, w której czarne odzyskują hetmana z nawiązką przed odbiciem na d8."
+        "1": "Nxd5! oferuje hetmana. Jeśli Bxd8, …Bb4+ wymusza Qd2, …Bxd2+ i dopiero po Kxd2 czarne grają …Kxd8: wygrywają figurę.",
+        "2": "axb5 wyrywa podporę. Jeśli czarne odbiją, b7 i c6 opuszczą długą przekątną, a Qf3 może przebić wieżę a8; chciwość staje się strukturalną katastrofą.",
+        "3": "Qb3! uderza w b7 i f7, gdy goniec jest z dala od skrzydła hetmańskiego. Czarne nie mogą jednocześnie przepędzić hetmana i obronić obu punktów.",
+        "4": "Bb4+! jest sednem. Szach wymusza zasłonę lub sekwencję bić, w której czarne odzyskują hetmana z nawiązką przed odbiciem na d8."
       },
-      "options": {
-        "1": [
-          "Wiązanie jest pułapką: …Nxd5 prowadzi do przegrywającej sekwencji hetmana i gońca",
-          "Po ...Sxd5 czarne jedynie odzyskują pionka i wygodnie wyrównują",
-          "...Sxd5 czarnych usuwa kluczowego obrońcę i zostawia białego króla w centrum"
-        ],
-        "4": [
-          "Spokojnie zdjąć wiązanie, obronić c3 i rozwijać się bez paniki",
-          "Natychmiast zagrać Gxf6, by usunąć groźbę związania u źródła",
-          "Zyskać tempa, przeganiając hetmana posunięciami pionów b4 i a3"
-        ]
-      },
-      "notes": {
-        "7": {
-          "0": "d4 zajmuje centrum przed postawieniem gambitowego pytania.",
-          "2": "c4 atakuje d5 z boku. To presja, nie pion przeznaczony do stracenia.",
-          "4": "Skoczek hetmański dodaje drugiego atakującego na d5 i pilnuje e4.",
-          "6": "Goniec wychodzi, zanim e3 zamknie przekątną, i związuje skoczka f6.",
-          "8": "Nie automatyczne e3: wymiana najpierw sprawdza związanie — ale pamiętaj, związanie na f6 może być mirażem."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "1": "Czarne zajmują centrum i godzą się na cel na d5; c4 od razu używa tego piona jako punktu dźwigni.",
-          "3": "Czarne wzmacniają d5 i otwierają gońca f8; goniec c8 jest zamknięty w środku, a Nc3 dodaje więcej presji.",
-          "5": "Czarne rozwijają się, kontrolują e4 i przygotowują roszadę; nie rozwiązują c8, więc Bg5 wiąże obrońcę przed e3.",
-          "7": "Czarne wzmacniają f6, ukrywając pułapkę na hetmana; liczą na twoją chciwość, ale cxd5 bezpiecznie testuje związanie.",
-          "9": "Czarne odbijają i zostawiają skoczka jako przynętę; centrum się otwiera, ale spokojny rozwój odpowiada zamiast chciwego Nxd5."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "queens-gambit-setup": {
       "title": "Zbuduj gambit hetmanowy od pierwszego ruchu",
       "intro": "Gambit hetmanowy to pytanie zadawane ruch po ruchu. Zbuduj odpowiedź własnymi rękami: najpierw z przewodnictwem, potem z pamięci, a następnie przeciw głównym odpowiedziom czarnych.",
       "steps": [
-        "To jest docelowa struktura: presja c4, oba skoczki rozwinięte, goniec poza łańcuchem i król po roszadzie. Zbuduj ją teraz sam.",
+        "Cel: nacisk c4, oba skoczki rozwinięte, goniec poza łańcuchem, król roszowany.",
         "Zagraj klasyczną strukturę Gambitu — każdy ruch ma powód.",
         "Teraz z pamięci. To samo pytanie i rozwój, bez strzałek.",
-        "Dlaczego Bg5 zwykle jest przed e3?",
         "Czarne przyjmują przez …dxc4. Podążaj za strzałkami: odzyskaj pożyczkę bez utraty czasu.",
         "Linia przyjętego gambitu hetmanowego z pamięci.",
         "Czarne wybierają słowiańskie …c6. Z pamięci — użyj czystej struktury wymiany.",
         "Czarne uderzają Tarraschowskim …c5. Z pamięci — wymień, potem naciskaj d5.",
         "Czarne zaczynają od …Nf6 i później transponują. Z pamięci — rozpoznaj tę samą strukturę.",
-        "Poznałeś pięć różnych odpowiedzi. Pytanie to zawsze c4; odpowiedź zmienia się tylko, gdy czarne przyjmują, grają słowiańsko, uderzają …c5 albo opóźniają …d5. Następnie: strategiczne mapy pionów."
+        "Pięć odpowiedzi czarnych, jedna odpowiedź: nacisk c4 i rozwój wokół niego."
       ],
-      "why": {
-        "3": "Łańcuch c4-d4-e3 jest silny, ale zamyka gońca c1. Najpierw rozwiń tego gońca, zwiąż f6, a dopiero potem świadomie zamknij łańcuch."
-      },
-      "options": {
-        "3": [
-          "Goniec musi wyjść, zanim e3 zamknie jego przekątną",
-          "Gg5 zmusza czarne do ...h6 i osłabienia skrzydła królewskiego",
-          "Zagranie najpierw e3 pozwoliłoby na ...Gb4, wiążąc skoczka c3"
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "0": "d4 zajmuje centrum przed postawieniem gambitowego pytania.",
@@ -222,6 +90,15 @@
           "12": "Goniec wybiera d3: aktywnie, centralnie i gotowo do odzyskania c4.",
           "14": "Zrób roszadę przed otwarciem gry. Centrum jest silne tylko przy bezpiecznym królu."
         },
+        "3": {
+          "0": "d4 zajmuje centrum przed postawieniem gambitowego pytania.",
+          "2": "c4 atakuje d5 z boku. To presja, nie pion przeznaczony do stracenia.",
+          "4": "Nie automatyczne Nc3: najpierw odzyskanie pożyczki, więc e3 otwiera gońca do natychmiastowego Bxc4.",
+          "6": "Odbierz od razu. Nie goni piona, ignorując rozwój.",
+          "8": "Nf3 kontroluje e5 i rozwija się przed ekspansją centralną.",
+          "10": "Skoczek wspiera e4 — przełamanie zmieniające przestrzeń w presję.",
+          "12": "Zrób roszadę, potem używaj półotwartych linii zamiast forsować."
+        },
         "4": {
           "0": "d4 zajmuje centrum przed postawieniem gambitowego pytania.",
           "2": "c4 atakuje d5 z boku. To presja, nie pion przeznaczony do stracenia.",
@@ -234,15 +111,6 @@
         "5": {
           "0": "d4 zajmuje centrum przed postawieniem gambitowego pytania.",
           "2": "c4 atakuje d5 z boku. To presja, nie pion przeznaczony do stracenia.",
-          "4": "Nie automatyczne Nc3: najpierw odzyskanie pożyczki, więc e3 otwiera gońca do natychmiastowego Bxc4.",
-          "6": "Odbierz od razu. Nie goni piona, ignorując rozwój.",
-          "8": "Nf3 kontroluje e5 i rozwija się przed ekspansją centralną.",
-          "10": "Skoczek wspiera e4 — przełamanie zmieniające przestrzeń w presję.",
-          "12": "Zrób roszadę, potem używaj półotwartych linii zamiast forsować."
-        },
-        "6": {
-          "0": "d4 zajmuje centrum przed postawieniem gambitowego pytania.",
-          "2": "c4 atakuje d5 z boku. To presja, nie pion przeznaczony do stracenia.",
           "4": "Skoczek hetmański dodaje drugiego atakującego na d5 i pilnuje e4.",
           "6": "Nie automatyczne Bg5: przeciw …c6 wymiana jest czystsza, więc cxd5 zmusza czarne do zadeklarowania statycznego centrum.",
           "8": "Rozwiń poza przyszłym łańcuchem e3 i patrz na stronę królewską.",
@@ -251,7 +119,7 @@
           "14": "Nf3 kończy rozwój bez blokowania linii c.",
           "16": "Zrób roszadę, a potem użyj mapy Carlsbad do wyboru skrzydła."
         },
-        "7": {
+        "6": {
           "0": "d4 zajmuje centrum przed postawieniem gambitowego pytania.",
           "2": "c4 atakuje d5 z boku. To presja, nie pion przeznaczony do stracenia.",
           "4": "Skoczek hetmański dodaje drugiego atakującego na d5 i pilnuje e4.",
@@ -261,7 +129,7 @@
           "12": "Goniec kończy system nacisku na izolowanego piona.",
           "14": "Zrób roszadę, potem atakuj d5 figurami, nie pionami."
         },
-        "8": {
+        "7": {
           "0": "d4 zajmuje centrum przed postawieniem gambitowego pytania.",
           "2": "c4 atakuje d5 z boku. To presja, nie pion przeznaczony do stracenia.",
           "4": "Nie automatyczne Nc3: bez …d5 nie ma czego atakować, więc Nf3 rozwija się i czeka na transpozycję.",
@@ -291,23 +159,23 @@
           "11": "Czarne kończą rozwój i wspierają centralne przełamania; trzymają c8 zamknięte, a Bd3 dopełnia twoje aktywne ustawienie.",
           "13": "Czarne wzmacniają centrum i czekają; to pasywne, więc roszada utrzymuje twoją przewagę w rozwoju."
         },
+        "3": {
+          "1": "Czarne zajmują centrum i godzą się na cel na d5; c4 od razu używa tego piona jako punktu dźwigni.",
+          "3": "Czarne biorą pion, licząc, że będziesz go gonić; e3 otwiera gońca i odzyskuje go.",
+          "5": "Czarne rozwijają się i kontrolują e4, zanim się rozszerzysz; porzucają obronę c4, więc Bxc4 wyrównuje materiał z rozwojem.",
+          "7": "Czarne umacniają się i uwalniają gońca f8; zamykają c8, a Nf3 utrzymuje twoją przewagę w rozwoju.",
+          "9": "Czarne przygotowują roszadę i pozostają zwarte; ustępują centrum, więc Nc3 buduje w stronę e4.",
+          "11": "Czarne zabezpieczają się przed kontrgrą; pozwalają na twoją centralną przewagę, a roszada łączy twoje wieże do e4."
+        },
         "4": {
           "1": "Czarne zajmują centrum i godzą się na cel na d5; c4 od razu używa tego piona jako punktu dźwigni.",
-          "3": "Czarne łapią piona i liczą, że go pogonisz; centrum znika, więc e3 otwiera gońca i odzyskuje piona.",
+          "3": "Czarne biorą pion, licząc, że będziesz go gonić; e3 otwiera gońca i odzyskuje go.",
           "5": "Czarne rozwijają się i kontrolują e4, zanim się rozszerzysz; porzucają obronę c4, więc Bxc4 wyrównuje materiał z rozwojem.",
           "7": "Czarne umacniają się i uwalniają gońca f8; zamykają c8, a Nf3 utrzymuje twoją przewagę w rozwoju.",
           "9": "Czarne przygotowują roszadę i pozostają zwarte; ustępują centrum, więc Nc3 buduje w stronę e4.",
           "11": "Czarne zabezpieczają się przed kontrgrą; pozwalają na twoją centralną przewagę, a roszada łączy twoje wieże do e4."
         },
         "5": {
-          "1": "Czarne zajmują centrum i godzą się na cel na d5; c4 od razu używa tego piona jako punktu dźwigni.",
-          "3": "Czarne łapią piona i liczą, że go pogonisz; centrum znika, więc e3 otwiera gońca i odzyskuje piona.",
-          "5": "Czarne rozwijają się i kontrolują e4, zanim się rozszerzysz; porzucają obronę c4, więc Bxc4 wyrównuje materiał z rozwojem.",
-          "7": "Czarne umacniają się i uwalniają gońca f8; zamykają c8, a Nf3 utrzymuje twoją przewagę w rozwoju.",
-          "9": "Czarne przygotowują roszadę i pozostają zwarte; ustępują centrum, więc Nc3 buduje w stronę e4.",
-          "11": "Czarne zabezpieczają się przed kontrgrą; pozwalają na twoją centralną przewagę, a roszada łączy twoje wieże do e4."
-        },
-        "6": {
           "1": "Czarne zajmują centrum i godzą się na cel na d5; c4 od razu używa tego piona jako punktu dźwigni.",
           "3": "Czarne wspierają d5, nie blokując c8; to kosztuje tempo i oddaje inicjatywę, więc Nc3 utrzymuje prosty rozwój.",
           "5": "Czarne rozwijają się i kontrolują e4; pozwalają na strukturę wymienną, więc cxd5 zmusza czarne do określenia centrum.",
@@ -317,7 +185,7 @@
           "13": "Czarne przygotowują roszadę bez kontrgry; ustawienie jest pasywne, a Nf3 dopełnia twój harmonijny rozwój.",
           "15": "Czarne osiągają bezpieczeństwo, ale godzą się na spokojną pozycję; twoja roszada też łączy wieże do karlsbadzkiego planu mniejszości."
         },
-        "7": {
+        "6": {
           "1": "Czarne zajmują centrum i godzą się na cel na d5; c4 od razu używa tego piona jako punktu dźwigni.",
           "3": "Czarne wzmacniają d5 i otwierają gońca f8; goniec c8 jest zamknięty w środku, a Nc3 dodaje więcej presji.",
           "5": "Czarne od razu atakują twoje centrum dla aktywnej gry figurami; godzą się na izolowanego piona, więc cxd5 utrwala ten cel.",
@@ -327,7 +195,7 @@
           "13": "Czarne kończą rozwój skrzydła królewskiego, nie rozwiązując d5; najpierw roszada utrzymuje twoją presję bezpieczną i trwałą.",
           "15": "Czarne osiągają bezpieczeństwo, ale izolowany pion pozostaje celem na całe życie; twoje figury już go otaczają."
         },
-        "8": {
+        "7": {
           "1": "Czarne rozwijają się elastycznie i opóźniają...d5; ustępują tempo w centrum, więc c4 od razu zajmuje przestrzeń.",
           "3": "Czarne utrzymują zwarte centrum i otwierają gońca; zamykają c8 w środku, a Nf3 rozwija się bez zobowiązań.",
           "5": "Czarne w końcu zajmują centrum i przechodzą do Gambitu Hetmańskiego; opóźnienie kosztuje elastyczność, a Nc3 zwiększa presję.",

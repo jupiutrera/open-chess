@@ -4,32 +4,14 @@
       "title": "Buduj Grünfelda od pierwszego ruchu",
       "intro": "Nie tylko rozpoznawaj Grünfelda — graj nim. Oddaj białym centrum przez …d5 i …Sxc3, a potem rozbierz je przez …c5, gońca z g7 i presję figur. Buduj go ręcznie przeciw każdej kolejności ruchów.",
       "steps": [
-        "To jest skorupa Grünfelda: białe mają dumne centrum na d4, c3 i e4 — a każdy pionek w nim jest celem. Goniec z g7, pionek c5 i skoczek c6 wszyscy naciskają d4. Teraz zbuduj to sam.",
-        "Zagraj całego Grünfelda Wymianowego przeciw klasycznemu ustawieniu — podążaj za strzałkami i powodami.",
+        "To jest skorupa Grünfelda, białe mają dumne centrum na d4, c3 i e4.",
+        "Zagraj całego Grünfelda Wymianowego przeciw klasycznemu ustawieniu.",
         "Teraz z pamięci. Ta sama skorupa, to samo wyczucie, bez strzałek.",
-        "Właśnie oddałeś białym ogromne centrum za darmo. Dlaczego to nie jest przegrana?",
-        "Białe mają kopnąć twojego skoczka przez e4. Dlaczego odpowiadasz na e4 ruchem …Sxc3 zamiast się cofać?",
-        "Białe unikają wymiany wczesnym Gg5. Podążaj za strzałkami — kontratakuj przez …Se4 i …c5.",
+        "Białe unikają wymiany wczesnym Gg5.",
         "Anty-Grünfeld Gg5 z pamięci. Najpierw …Se4, potem …c5 i fianchetto.",
-        "Białe pozostają spokojne przez Sf3 i Gc4. Z pamięci: fianchetto, a potem odpowiedz na atak na swojego skoczka przez …Sb6.",
-        "Zbudowałeś tę samą obronę na trzy sposoby. Ustawienie to …Sf6, …g6, …d5, zbicie na c3 albo kontr …Sb6, fianchetto, roszada — i zawsze …c5, nim białe się skonsolidują. Centrum to dar, który zamierzasz złamać."
+        "Białe pozostają spokojne przez Sf3 i Gc4.",
+        "Zbudowałeś tę samą obronę na trzy sposoby."
       ],
-      "why": {
-        "3": "Grünfeld to zakład: centrum pionkowe, które nie może posunąć się naprzód ani zostać obronione, nie jest siłą, lecz celem. Cała twoja armia — …c5, …Sc6, …Gg4, …Ha5 — istnieje, by atakować d4 i c3, aż centrum pęknie.",
-        "4": "…Sxc3! jest sednem całego otwarcia. Po bxc3 białe nie mogą łatwo rozpuścić centrum ani posunąć c3-c4, więc dumne pionki siedzą w miejscu — a wszystko, co rozwijasz, je atakuje. Odwrót skoczka jak …Sb6 zostawia białym elastyczne, zdrowe centrum."
-      },
-      "options": {
-        "3": [
-          "Bo centrum jest sztywne i ustalone — celem dla …c5, gońca z g7 i presji figur",
-          "Bo hetman białych nie może już bronić strony królewskiej, więc bezpośredni atak rozstrzyga",
-          "Bo zdwojone pionki c po prostu przepadną w ciągu najbliższych ruchów"
-        ],
-        "4": [
-          "Odwrót przegrywa figurę na e5, bo skoczek nie ma żadnych pól",
-          "Wymiana podwaja pionki c białych i przyklei centrum w miejscu jako stały cel",
-          "Skoczek był potrzebny na c3, by przygotować szybki szach …Ha5"
-        ]
-      },
       "notes": {
         "1": {
           "1": "Rozwijaj skoczka i czekaj. Zapraszasz c4 i Sc3, by …d5 stało się wyzwaniem Grünfelda, a nie tylko ruchem pionka.",
@@ -53,25 +35,25 @@
           "15": "Dodaj skoczka do ataku na d4. Każda figura, którą rozwijasz, powinna kwestionować centrum białych.",
           "17": "Roszuj teraz — twój król musi być bezpieczny, nim centrum się otworzy. Potem pomysły …Gg4, …cxd4 i …Ha5 wciąż naciskają."
         },
+        "3": {
+          "1": "Ten sam pierwszy ruch. Odpowiedź Grünfelda nie zależy od czwartego ruchu białych.",
+          "3": "Przygotowanie fianchetta jak zwykle. Skorupa jest ta sama, cokolwiek wybiorą białe.",
+          "5": "Zagraj mimo to …d5. Gg5 jeszcze niczego nie przypina — wyzwanie trwa.",
+          "7": "Kontratakuj gońca przez …Se4!. Grünfeld nigdy nie broni biernie — odsyła pytania.",
+          "9": "Odbijaj pionkiem i utrzymaj przyczółek w centrum. Zdwojony pionek e jest aktywny, nie słaby.",
+          "11": "Uderz w centrum przez …c5, nim białe się skonsolidują. Recepta przetrwa każdą kolejność ruchów.",
+          "13": "Dokończ fianchetto. Goniec należy na g7, nawet gdy przybywa późno — teraz d4 jest pod ostrzałem."
+        },
+        "4": {
+          "1": "Ten sam pierwszy ruch. Odpowiedź Grünfelda nie zależy od czwartego ruchu białych.",
+          "3": "Przygotowanie fianchetta jak zwykle. Skorupa jest ta sama, cokolwiek wybiorą białe.",
+          "5": "Zagraj mimo to …d5. Gg5 jeszcze niczego nie przypina — wyzwanie trwa.",
+          "7": "Kontratakuj gońca przez …Se4!. Grünfeld nigdy nie broni biernie — odsyła pytania.",
+          "9": "Odbijaj pionkiem i utrzymaj przyczółek w centrum. Zdwojony pionek e jest aktywny, nie słaby.",
+          "11": "Uderz w centrum przez …c5, nim białe się skonsolidują. Recepta przetrwa każdą kolejność ruchów.",
+          "13": "Dokończ fianchetto. Goniec należy na g7, nawet gdy przybywa późno — teraz d4 jest pod ostrzałem."
+        },
         "5": {
-          "1": "Ten sam pierwszy ruch. Odpowiedź Grünfelda nie zależy od czwartego ruchu białych.",
-          "3": "Przygotowanie fianchetta jak zwykle. Skorupa jest ta sama, cokolwiek wybiorą białe.",
-          "5": "Zagraj mimo to …d5. Gg5 jeszcze niczego nie przypina — wyzwanie trwa.",
-          "7": "Kontratakuj gońca przez …Se4!. Grünfeld nigdy nie broni biernie — odsyła pytania.",
-          "9": "Odbijaj pionkiem i utrzymaj przyczółek w centrum. Zdwojony pionek e jest aktywny, nie słaby.",
-          "11": "Uderz w centrum przez …c5, nim białe się skonsolidują. Recepta przetrwa każdą kolejność ruchów.",
-          "13": "Dokończ fianchetto. Goniec należy na g7, nawet gdy przybywa późno — teraz d4 jest pod ostrzałem."
-        },
-        "6": {
-          "1": "Ten sam pierwszy ruch. Odpowiedź Grünfelda nie zależy od czwartego ruchu białych.",
-          "3": "Przygotowanie fianchetta jak zwykle. Skorupa jest ta sama, cokolwiek wybiorą białe.",
-          "5": "Zagraj mimo to …d5. Gg5 jeszcze niczego nie przypina — wyzwanie trwa.",
-          "7": "Kontratakuj gońca przez …Se4!. Grünfeld nigdy nie broni biernie — odsyła pytania.",
-          "9": "Odbijaj pionkiem i utrzymaj przyczółek w centrum. Zdwojony pionek e jest aktywny, nie słaby.",
-          "11": "Uderz w centrum przez …c5, nim białe się skonsolidują. Recepta przetrwa każdą kolejność ruchów.",
-          "13": "Dokończ fianchetto. Goniec należy na g7, nawet gdy przybywa późno — teraz d4 jest pod ostrzałem."
-        },
-        "7": {
           "1": "Najpierw rozwijaj skoczka, jak zawsze w tej obronie.",
           "3": "Przygotowanie fianchetta nigdy się nie zmienia. g6 następuje przed walką centralną.",
           "5": "Rzuć wyzwanie przez …d5. Jeśli białe unikają e4, walka jest wolniejsza, ale idea identyczna.",
@@ -88,7 +70,7 @@
           "4": "Białe rozwijają się i bronią d5, ale blokują obrońcę pionka c; twoje …d5! wyzywa wszystko naraz.",
           "6": "Białe zyskują tempo, handlując ku centrum, ale pomagają twojemu skoczkowi scentralizować się; twoje …Sxd5 przyjmuje dar.",
           "8": "Białe budują idealne centrum przez e4 i kopią twojego skoczka, ale masa pionków jest sztywna; twoje …Sxc3 podwaja pionki c.",
-          "10": "Białe odbijają ku centrum i zachowują duży łańcuch pionków, a jednak c3 i d4 stają się stałymi celami; twoje …Gg7 celuje w nie.",
+          "10": "Białe odbijają ku centrum i zachowują duży łańcuch pionków, a jednak c3 i d4 stają się stałymi celami.",
           "12": "Białe aktywnie rozwijają gońca i patrzą na f7, ale nic nie robią, by bronić d4; twoje …c5 natychmiast uderza w podstawę.",
           "14": "Białe rozwijają skoczka na e2, by utrzymać d4, ale jest tam pasywny; twoje …Sc6 gromadzi się na celu.",
           "16": "Białe kończą klasyczne ustawienie i ponownie chronią d4, ale każda figura jest związana obroną; twoja roszada dopełnia skorupę."
@@ -99,30 +81,30 @@
           "4": "Białe rozwijają się i bronią d5, ale blokują obrońcę pionka c; twoje …d5! wyzywa wszystko naraz.",
           "6": "Białe zyskują tempo, handlując ku centrum, ale pomagają twojemu skoczkowi scentralizować się; twoje …Sxd5 przyjmuje dar.",
           "8": "Białe budują idealne centrum przez e4 i kopią twojego skoczka, ale masa pionków jest sztywna; twoje …Sxc3 podwaja pionki c.",
-          "10": "Białe odbijają ku centrum i zachowują duży łańcuch pionków, a jednak c3 i d4 stają się stałymi celami; twoje …Gg7 celuje w nie.",
+          "10": "Białe odbijają ku centrum i zachowują duży łańcuch pionków, a jednak c3 i d4 stają się stałymi celami.",
           "12": "Białe aktywnie rozwijają gońca i patrzą na f7, ale nic nie robią, by bronić d4; twoje …c5 natychmiast uderza w podstawę.",
           "14": "Białe rozwijają skoczka na e2, by utrzymać d4, ale jest tam pasywny; twoje …Sc6 gromadzi się na celu.",
           "16": "Białe kończą klasyczne ustawienie i ponownie chronią d4, ale każda figura jest związana obroną; twoja roszada dopełnia skorupę."
         },
+        "3": {
+          "0": "Białe zajmują przestrzeń centralną pionkiem hetmańskim; twoje …Sf6 pozostaje elastyczne.",
+          "2": "Białe zajmują przestrzeń hetmańską przez c4; twoje …g6 buduje fianchetto niezaburzone.",
+          "4": "Białe rozwijają się i bronią centrum; twoje …d5! rzuca mu wyzwanie mimo to — to jest duch Grünfelda.",
+          "6": "Białe próbują anty-Grünfelda Gg5, jeszcze niczego nie przypinając, ale unikając wymiany; twoje …Se4! kontratakuje.",
+          "8": "Białe przyjmują wymianę i wygrywają tempa twojego skoczka, ale oddają przyczółek centralny; twoje …dxe4 odbija z aktywnością.",
+          "10": "Białe bronią d4 hetmanem i przygotowują długą roszadę, ale zostają w tyle w rozwoju; twoje …c5 uderza jako pierwsze.",
+          "12": "Białe wspierają centrum i otwierają gońca, a jednak król wciąż jest centralny; twoje …Gg7 dopełnia skorupę presją."
+        },
+        "4": {
+          "0": "Białe zajmują przestrzeń centralną pionkiem hetmańskim; twoje …Sf6 pozostaje elastyczne.",
+          "2": "Białe zajmują przestrzeń hetmańską przez c4; twoje …g6 buduje fianchetto niezaburzone.",
+          "4": "Białe rozwijają się i bronią centrum; twoje …d5! rzuca mu wyzwanie mimo to — to jest duch Grünfelda.",
+          "6": "Białe próbują anty-Grünfelda Gg5, jeszcze niczego nie przypinając, ale unikając wymiany; twoje …Se4! kontratakuje.",
+          "8": "Białe przyjmują wymianę i wygrywają tempa twojego skoczka, ale oddają przyczółek centralny; twoje …dxe4 odbija z aktywnością.",
+          "10": "Białe bronią d4 hetmanem i przygotowują długą roszadę, ale zostają w tyle w rozwoju; twoje …c5 uderza jako pierwsze.",
+          "12": "Białe wspierają centrum i otwierają gońca, a jednak król wciąż jest centralny; twoje …Gg7 dopełnia skorupę presją."
+        },
         "5": {
-          "0": "Białe zajmują przestrzeń centralną pionkiem hetmańskim; twoje …Sf6 pozostaje elastyczne.",
-          "2": "Białe zajmują przestrzeń hetmańską przez c4; twoje …g6 buduje fianchetto niezaburzone.",
-          "4": "Białe rozwijają się i bronią centrum; twoje …d5! rzuca mu wyzwanie mimo to — to jest duch Grünfelda.",
-          "6": "Białe próbują anty-Grünfelda Gg5, jeszcze niczego nie przypinając, ale unikając wymiany; twoje …Se4! kontratakuje.",
-          "8": "Białe przyjmują wymianę i wygrywają tempa twojego skoczka, ale oddają przyczółek centralny; twoje …dxe4 odbija z aktywnością.",
-          "10": "Białe bronią d4 hetmanem i przygotowują długą roszadę, ale zostają w tyle w rozwoju; twoje …c5 uderza jako pierwsze.",
-          "12": "Białe wspierają centrum i otwierają gońca, a jednak król wciąż jest centralny; twoje …Gg7 dopełnia skorupę presją."
-        },
-        "6": {
-          "0": "Białe zajmują przestrzeń centralną pionkiem hetmańskim; twoje …Sf6 pozostaje elastyczne.",
-          "2": "Białe zajmują przestrzeń hetmańską przez c4; twoje …g6 buduje fianchetto niezaburzone.",
-          "4": "Białe rozwijają się i bronią centrum; twoje …d5! rzuca mu wyzwanie mimo to — to jest duch Grünfelda.",
-          "6": "Białe próbują anty-Grünfelda Gg5, jeszcze niczego nie przypinając, ale unikając wymiany; twoje …Se4! kontratakuje.",
-          "8": "Białe przyjmują wymianę i wygrywają tempa twojego skoczka, ale oddają przyczółek centralny; twoje …dxe4 odbija z aktywnością.",
-          "10": "Białe bronią d4 hetmanem i przygotowują długą roszadę, ale zostają w tyle w rozwoju; twoje …c5 uderza jako pierwsze.",
-          "12": "Białe wspierają centrum i otwierają gońca, a jednak król wciąż jest centralny; twoje …Gg7 dopełnia skorupę presją."
-        },
-        "7": {
           "0": "Białe zajmują przestrzeń centralną pionkiem hetmańskim; twoje …Sf6 pozostaje elastyczne.",
           "2": "Białe zajmują przestrzeń hetmańską przez c4; twoje …g6 buduje fianchetto niezaburzone.",
           "4": "Białe rozwijają się i bronią centrum; twoje …d5! rzuca mu wyzwanie mimo to.",
@@ -138,56 +120,29 @@
       "title": "Rozbierz centrum",
       "intro": "Białe mają centrum, które im dałeś. Teraz odbierz zakład: atakuj d4 przez …c5 i …Sc6, przypnij przez …Gg4 i spotykaj każde centralne pchnięcie kontratakiem.",
       "steps": [
-        "…c5 to pierwszy cios młotem. Atakuje d4, nim białe zroszują, i zmusza do decyzji: pchnij d5 i strać elastyczność, broń biernie albo wymień się i otwórz długą przekątną dla swojego gońca.",
-        "Presja jest warstwowa: pionek c5, skoczek c6 i goniec z g7 wszyscy uderzają w d4, podczas gdy …Ha5 lub …Hc7 uderzą w c3. Figury białych bronią pionków; twoje je atakują. To cały plan gry środkowej.",
-        "Białe właśnie popchnęły e4-e5, zyskując przestrzeń i jeszcze niczego nie kopiąc. Jak odpowiada gracz Grünfelda?",
-        "Dokończ skorupę we właściwej kolejności: zabezpiecz króla, a potem przypnij obrońcę d4.",
-        "Pomysł Systemu Rosyjskiego: hetman białych atakuje d5 i b7, nim w ogóle skończysz fianchetto. Pasywna obrona jak …e6 udusiłaby twojego własnego gońca. Odpowiedź Grünfelda jest aktywna: oddaj pionka na własnych warunkach.",
-        "Spotkaj rosyjski wypad hetmana aktywnie: wypuść pionka, a potem roszuj w presję.",
-        "Gdy białe pomijają e4, twój plan się dostosowuje, nie umiera: …c5 wciąż uderza w d4, …Sc6 i …Gg4 rozwijają się z presją, a czasem …e5 nawet chwyta centrum, które białe odrzuciły. Presja fianchetta jest trwała."
+        "…c5 to pierwszy cios młotem.",
+        "Dokończ skorupę we właściwej kolejności, zabezpiecz króla.",
+        "Pomysł Systemu Rosyjskiego: hetman białych atakuje d5 i b7, nim w ogóle skończysz fianchetto.",
+        "Spotkaj rosyjski wypad hetmana aktywnie, wypuść pionka.",
+        "Gdy białe pomijają e4, twój plan się dostosowuje, nie umiera, …c5 wciąż uderza w d4."
       ],
       "why": {
-        "2": "Przestrzeń bez celu do kopnięcia nie jest atakiem. Pionek d4 wciąż jest cofnięty i ustalony, więc …cxd4, …Gg4, …Ha5 i przełomy …f6 wszystkie wciąż kwestionują centrum. Paniczne odwroty oddają białym inicjatywę za darmo.",
-        "3": "Roszada najpierw ma znaczenie: centrum może otworzyć się w każdej chwili, a twój król nie może w nim być. Potem …Gg4 przypina skoczka e2 — o jednego obrońcę d4 mniej — a presja na centrum staje się prawdziwa.",
-        "5": "…dxc4! wygląda jak poddanie, ale jest odpowiedzią książkową: hetman białych odbija na spalonym, a po …O-O odbijasz przez …b6, …Gb7 lub …c5 z pełnym rozwojem. Chwytanie lub bierna obrona to to, na co liczy System Rosyjski."
-      },
-      "options": {
-        "2": [
-          "Kontynuuj atakowanie podstawy — pionek e5 niczego nie zmienił w planie przeciw d4",
-          "Cofnij wszystko i broń strony królewskiej przed nadchodzącym atakiem",
-          "Wymień gońca z g7 za skoczka c3, nim skoczy na d5"
-        ]
+        "1": "Roszada najpierw ma znaczenie: centrum może otworzyć się w każdej chwili, a twój król nie może w nim być.",
+        "3": "…dxc4! wygląda jak poddanie, ale jest odpowiedzią książkową: hetman białych odbija na spalonym, a po …O-O odbijasz przez …b6, …Gb7 lub …c5 z pełnym rozwojem."
       }
     },
     "grunfeld-traps": {
       "title": "Sztuczki czasowe i zachłanne pionki",
       "intro": "Grünfeld karze w obie strony: źle wyczute przełomy tracą twoje pionki, a zachłanne chwyty białych tracą ich centrum. Naucz się, po której stronie wyczucia jesteś.",
       "steps": [
-        "Marzeniem jest …e5 — jeden pionek uderzający w całe centrum. Ale marzenia potrzebują wsparcia: tu nic jeszcze nie broni e5, więc przełom musi najpierw poczekać na presję …Sc6 lub …c5. Wyczucie to całe otwarcie.",
-        "Co się stanie, jeśli czarne zagrają teraz przedwczesne …e5?",
-        "Teraz skoczek na c6 broni e5, a twój król jest bezpieczny. Uderz w centrum, a potem utrzymuj figury aktywnie.",
-        "W liniach Gg5 role się odwracają: białe wzięły twojego skoczka na e4, ale odbicie …dxe4 wciska pionka w ich obóz, a …c5 już celuje w d4. Zachłanne trzymanie centrum przez f4 osłabiłoby e3 i króla — białe muszą się rozplątać, nie chwytać.",
-        "Pionek d4 jest atakowany trzykrotnie i broniony dwukrotnie. Dlaczego czarne zwykle utrzymują napięcie przez …Gg4 lub …Ha5, zamiast chwytać przez …cxd4 i zbicia figur?",
-        "Białe odrzuciły e4 i spokojnie roszowały. Zajmij przestrzeń, którą porzucili, a potem rozwijaj się z presją.",
-        "Dojrzała pozycja Grünfelda: każda czarna figura dołączy do oblężenia — …Ha5 lub …Hc7 uderza w c3, …Gg4 usuwa obrońcę, …Tfd8 dodaje czwartego napastnika na d4. Dodatkowa przestrzeń białych to pożyczka, a odsetki są należne."
+        "Marzeniem jest …e5 — jeden pionek uderzający w całe centrum.",
+        "Uderz w centrum, a potem utrzymuj figury aktywnie.",
+        "Zajmij przestrzeń, którą porzucili, a potem rozwijaj się z presją.",
+        "Dojrzała pozycja Grünfelda, każda czarna figura dołączy do oblężenia, …Ha5 lub …Hc7 uderza w c3."
       ],
       "why": {
-        "1": "Przełom pionkowy jest silny tylko dzięki swym obrońcom. Tutaj …e5?? oddaje pionka na dxe5 bez odbicia. Najpierw zagraj …c5 i …Sc6 — gdy skoczek broni e5, przełom staje się prawdziwą bronią zamiast darowizną.",
-        "2": "…e5! działa teraz, bo skoczek c6 go strzeże. Pchnięcie d5 białych wygląda groźnie, ale tylko kopie skoczka na e7 — skąd może przeorganizować się na f5 albo wesprzeć …cxd4. Sztywne centrum wciąż jest celem, nie siłą.",
-        "4": "Gracz Grünfelda jest wierzycielem, nie złodziejem. Każde zbicie na d4 pozwala białym odbić ku centrum z tempem, rozplątując figury. Utrzymująca się presja — …Gg4, …Ha5, …Tfd8 — trzyma białe związane, aż centrum samo się zawali.",
-        "5": "…c5! działa też tutaj: bez pionka e4 d4 jest jedyną centralną dumą białych i jest atakowane od razu. Po Gd3 …Sc6 dopełnia rozwój, uderzając znów w d4 — spokojna linia stała się tą samą grą presji."
-      },
-      "options": {
-        "1": [
-          "Białe pchają d5 z tempem, a centrum staje się toczącą się masą pionków",
-          "dxe5 po prostu wygrywa pionka — nic w obozie czarnych nie broni jeszcze e5",
-          "Ruch działa doskonale, bo e5 zawsze jest przełomem Grünfelda"
-        ],
-        "4": [
-          "Zbicie uwalnia figury białych, a odbicia centralizują hetmana — presja jest warta więcej niż jeden pionek",
-          "Pionek d4 jest zatruty: wzięcie go traci hetmana na odkrytym ataku",
-          "Czarne nie mogą zbić, bo pionek c5 jest przypięty do króla"
-        ]
+        "1": "…b6! przygotowuje Gb7 i utrzymuje centrum w nienaruszonym stanie. Przedwczesne …e5 traci tempo — cierpliwość strzeże d5.",
+        "2": "…Sxc4! wygrywa gońca i otwiera grę czarnym figurom. Potem następuje …c5, atakując d4 po grünfeldowsku."
       }
     }
   },

@@ -4,32 +4,15 @@
       "title": "Costruisci la Benoni Moderna dalla prima mossa",
       "intro": "Non imparare a memoria un muro di teoria Benoni. Costruisci a mano la struttura del cuneo, poi ripetila contro gli ordini di mosse centrali e di rilascio della tensione del Bianco.",
       "steps": [
-        "Questa è l’identità Benoni: il Bianco possiede il cuneo d5, il Nero possiede il contrattacco. La corazza è …d6, …g6, …Ag7 e l’arrocco; il piano è …a6, …Tb8 e …b5.",
+        "Identità Benoni: il cuneo d5 bianco, il tuo contrattacco. Guscio …d6/…g6, piano …b5.",
         "Gioca l’intero impianto Benoni contro la solida struttura Af4-e3: segui le frecce e le ragioni.",
         "Ora ricostruiscila a memoria. Stesso cuneo, stessa rottura, niente frecce.",
-        "Perché il Nero accetta volontariamente il cuneo di pedoni del Bianco in d5?",
-        "Il Bianco ha appena giocato a5 per impedire …b5 per sempre. Perché …b5 è ancora corretto?",
         "Il Bianco costruisce l’ampio centro e4. Segui le frecce: pressalo prima di attaccare con i pedoni.",
         "Ricorda l’ordine e4 dalla prima mossa al salto …Ce5.",
         "Il Bianco rilascia la tensione con dxc5. Ricorda come il Nero cambia carattere senza cambiare principi.",
-        "Tre scelte del Bianco, una disciplina nera: se il Bianco mantiene il cuneo, minalo; se lo allarga, pressalo; se lo rilascia, occupa il centro. La Benoni è un sistema di reazione con i denti."
+        "Tre scelte bianche, una disciplina: mina, pressa o occupa."
       ],
-      "why": {
-        "3": "La Benoni è un patto. Il Bianco riceve spazio centrale; il Nero rimuove il pedone c, mantiene una maggioranza di donna e usa l’alfiere di g7 più …b5 per attaccare la struttura fissa.",
-        "4": "I pedoni che trattengono le rotture possono diventare ganci. Dopo axb6, …Txb6 dà al Nero la colonna aperta e il pezzo attivo per cui è stata costruita l’intera preparazione …a6/…Tb8."
-      },
-      "options": {
-        "3": [
-          "Perché il Nero scambia il pedone c del Bianco e riceve controgioco di donna",
-          "Perché il pedone d6 attacca subito il pedone d5",
-          "Perché il Nero intende copiare il Bianco con un centro simmetrico"
-        ],
-        "4": [
-          "Il pedone a5 è un gancio en passant, quindi la rottura apre la colonna b per la torre",
-          "La casa b5 è indifesa, quindi il pedone non può essere catturato",
-          "Il Nero sta già vincendo e può sacrificare pedoni senza un piano"
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "1": "Sviluppa il cavallo e combatti per e4 prima di rivelare quale struttura centrale vuoi.",
@@ -41,11 +24,11 @@
           "13": "L’alfiere raggiunge g7. Ora protegge il re e premerà il centro quando i cavalli si muoveranno.",
           "15": "Arrocca prima di toccare l’ala di donna. Il controgioco Benoni non scusa mai un re sciolto.",
           "17": "Gioca …a6 come una molla carica. Stai preparando …b5, non semplicemente difendendo una casa.",
-          "19": "Sviluppa il cavallo di donna in d7. Sostiene e5 e mantiene viva la rottura di donna.",
-          "21": "Metti la torre in e8. Anche contro e3, le colonne centrali contano perché il Bianco può poi costruire e4-e5.",
-          "23": "Muovi la torre dietro il pedone b. La rottura è preparata dai pezzi prima di essere giocata dai pedoni.",
+          "19": "Inchioda il cavallo con …Ag4. L’alfiere punta e2 e allenta la presa del Bianco su e4.",
+          "21": "Cambia in f3. Lo inchiodamento sparisce, ma anche la coppia di alfieri del Bianco.",
+          "23": "Metti la torre in e8. Anche contro e3 le colonne centrali contano, perché il Bianco può poi costruire e4-e5.",
           "25": "Colpisci ora con …b5. Il pedone a5 del Bianco ha creato un gancio en passant e la colonna b si aprirà.",
-          "27": "Ricattura con la torre. La rottura di pedone è diventata attività di pezzi sulla colonna b aperta."
+          "27": "Ricattura con la donna. La rottura di pedoni è diventata attività della donna sulla colonna b aperta."
         },
         "2": {
           "1": "Sviluppa il cavallo e combatti per e4 prima di rivelare quale struttura centrale vuoi.",
@@ -57,43 +40,43 @@
           "13": "L’alfiere raggiunge g7. Ora protegge il re e premerà il centro quando i cavalli si muoveranno.",
           "15": "Arrocca prima di toccare l’ala di donna. Il controgioco Benoni non scusa mai un re sciolto.",
           "17": "Gioca …a6 come una molla carica. Stai preparando …b5, non semplicemente difendendo una casa.",
-          "19": "Sviluppa il cavallo di donna in d7. Sostiene e5 e mantiene viva la rottura di donna.",
-          "21": "Metti la torre in e8. Anche contro e3, le colonne centrali contano perché il Bianco può poi costruire e4-e5.",
-          "23": "Muovi la torre dietro il pedone b. La rottura è preparata dai pezzi prima di essere giocata dai pedoni.",
+          "19": "Inchioda il cavallo con …Ag4. L’alfiere punta e2 e allenta la presa del Bianco su e4.",
+          "21": "Cambia in f3. Lo inchiodamento sparisce, ma anche la coppia di alfieri del Bianco.",
+          "23": "Metti la torre in e8. Anche contro e3 le colonne centrali contano, perché il Bianco può poi costruire e4-e5.",
           "25": "Colpisci ora con …b5. Il pedone a5 del Bianco ha creato un gancio en passant e la colonna b si aprirà.",
-          "27": "Ricattura con la torre. La rottura di pedone è diventata attività di pezzi sulla colonna b aperta."
+          "27": "Ricattura con la donna. La rottura di pedoni è diventata attività della donna sulla colonna b aperta."
+        },
+        "3": {
+          "1": "Inizia con il cavallo flessibile. La Benoni inizia combattendo e4 senza impegnare il centro.",
+          "3": "Usa …e6 per invitare il cuneo. Sei pronto a scambiarlo invece di soffocare dietro di esso.",
+          "5": "Colpisci con …c5. La Benoni è un contrattacco, non una passiva coda di mosse di sviluppo.",
+          "7": "Scambia in d5. Il pedone c scompare dall’ala di donna del Bianco e la tua maggioranza inizia a contare.",
+          "9": "Chiudi il cuneo con …d6. Mantieni e5 sotto controllo prima che il pedone e del Bianco arrivi.",
+          "11": "Fianchetta comunque. L’alfiere è sia lo scudo del re sia il futuro pezzo di pressione centrale.",
+          "13": "Completa la corazza delle case scure. Il Bianco ha e4 e d5; tu hai gioco di pezzi intorno a loro.",
+          "15": "Arrocca prima che il centro diventi tagliente. Nelle linee e4, il tempismo è tutto.",
+          "17": "La torre appartiene a e8 contro e4. Prima la pressione, poi la tempesta di pedoni.",
+          "19": "Prepara …b5 con …a6. Anche quando il Bianco la trattiene, la minaccia plasma i pezzi del Bianco.",
+          "21": "Sviluppa il cavallo in d7. Si dirige verso e5, la casa che il tuo pedone e scambiato ha liberato.",
+          "23": "Carica la colonna b. …Tb8 non è lento; è la seconda metà della molla …a6.",
+          "25": "Cattura in e4! Il cavallo vince il pedone centrale e attacca c3 e c5."
+        },
+        "4": {
+          "1": "Inizia con il cavallo flessibile. La Benoni inizia combattendo e4 senza impegnare il centro.",
+          "3": "Usa …e6 per invitare il cuneo. Sei pronto a scambiarlo invece di soffocare dietro di esso.",
+          "5": "Colpisci con …c5. La Benoni è un contrattacco, non una passiva coda di mosse di sviluppo.",
+          "7": "Scambia in d5. Il pedone c scompare dall’ala di donna del Bianco e la tua maggioranza inizia a contare.",
+          "9": "Chiudi il cuneo con …d6. Mantieni e5 sotto controllo prima che il pedone e del Bianco arrivi.",
+          "11": "Fianchetta comunque. L’alfiere è sia lo scudo del re sia il futuro pezzo di pressione centrale.",
+          "13": "Completa la corazza delle case scure. Il Bianco ha e4 e d5; tu hai gioco di pezzi intorno a loro.",
+          "15": "Arrocca prima che il centro diventi tagliente. Nelle linee e4, il tempismo è tutto.",
+          "17": "La torre appartiene a e8 contro e4. Prima la pressione, poi la tempesta di pedoni.",
+          "19": "Prepara …b5 con …a6. Anche quando il Bianco la trattiene, la minaccia plasma i pezzi del Bianco.",
+          "21": "Sviluppa il cavallo in d7. Si dirige verso e5, la casa che il tuo pedone e scambiato ha liberato.",
+          "23": "Carica la colonna b. …Tb8 non è lento; è la seconda metà della molla …a6.",
+          "25": "Cattura in e4! Il cavallo vince il pedone centrale e attacca c3 e c5."
         },
         "5": {
-          "1": "Inizia con il cavallo flessibile. La Benoni inizia combattendo e4 senza impegnare il centro.",
-          "3": "Usa …e6 per invitare il cuneo. Sei pronto a scambiarlo invece di soffocare dietro di esso.",
-          "5": "Colpisci con …c5. La Benoni è un contrattacco, non una passiva coda di mosse di sviluppo.",
-          "7": "Scambia in d5. Il pedone c scompare dall’ala di donna del Bianco e la tua maggioranza inizia a contare.",
-          "9": "Chiudi il cuneo con …d6. Mantieni e5 sotto controllo prima che il pedone e del Bianco arrivi.",
-          "11": "Fianchetta comunque. L’alfiere è sia lo scudo del re sia il futuro pezzo di pressione centrale.",
-          "13": "Completa la corazza delle case scure. Il Bianco ha e4 e d5; tu hai gioco di pezzi intorno a loro.",
-          "15": "Arrocca prima che il centro diventi tagliente. Nelle linee e4, il tempismo è tutto.",
-          "17": "La torre appartiene a e8 contro e4. Prima la pressione, poi la tempesta di pedoni.",
-          "19": "Prepara …b5 con …a6. Anche quando il Bianco la trattiene, la minaccia plasma i pezzi del Bianco.",
-          "21": "Sviluppa il cavallo in d7. Si dirige verso e5, la casa che il tuo pedone e scambiato ha liberato.",
-          "23": "Carica la colonna b. …Tb8 non è lento; è la seconda metà della molla …a6.",
-          "25": "Salta in e5. Il cavallo attacca c4 e trasforma l’ampio centro del Bianco in un bersaglio di pezzi."
-        },
-        "6": {
-          "1": "Inizia con il cavallo flessibile. La Benoni inizia combattendo e4 senza impegnare il centro.",
-          "3": "Usa …e6 per invitare il cuneo. Sei pronto a scambiarlo invece di soffocare dietro di esso.",
-          "5": "Colpisci con …c5. La Benoni è un contrattacco, non una passiva coda di mosse di sviluppo.",
-          "7": "Scambia in d5. Il pedone c scompare dall’ala di donna del Bianco e la tua maggioranza inizia a contare.",
-          "9": "Chiudi il cuneo con …d6. Mantieni e5 sotto controllo prima che il pedone e del Bianco arrivi.",
-          "11": "Fianchetta comunque. L’alfiere è sia lo scudo del re sia il futuro pezzo di pressione centrale.",
-          "13": "Completa la corazza delle case scure. Il Bianco ha e4 e d5; tu hai gioco di pezzi intorno a loro.",
-          "15": "Arrocca prima che il centro diventi tagliente. Nelle linee e4, il tempismo è tutto.",
-          "17": "La torre appartiene a e8 contro e4. Prima la pressione, poi la tempesta di pedoni.",
-          "19": "Prepara …b5 con …a6. Anche quando il Bianco la trattiene, la minaccia plasma i pezzi del Bianco.",
-          "21": "Sviluppa il cavallo in d7. Si dirige verso e5, la casa che il tuo pedone e scambiato ha liberato.",
-          "23": "Carica la colonna b. …Tb8 non è lento; è la seconda metà della molla …a6.",
-          "25": "Salta in e5. Il cavallo attacca c4 e trasforma l’ampio centro del Bianco in un bersaglio di pezzi."
-        },
-        "7": {
           "1": "Sviluppa prima il cavallo. Anche quando il Bianco schiva la Benoni, la tua apertura non deve farsi prendere dal panico.",
           "3": "Mantieni flessibile la struttura …e6. Può diventare una Benoni o un centro aperto, a seconda del Bianco.",
           "5": "Sfida d4 con …c5. Se il Bianco cattura, la posizione cambia carattere; i tuoi principi no.",
@@ -120,9 +103,9 @@
           "16": "Il Bianco prepara l’arrocco e mantiene compatta la struttura; la tua risposta resta …a6, perché la rottura conta più della fretta.",
           "18": "Il Bianco trattiene …b5 con a4. È logico, ma il pedone stesso diventa un gancio.",
           "20": "Il Bianco mette al sicuro il re e collega le torri, mentre la domanda centrale resta senza risposta.",
-          "22": "Il Bianco reindirizza il cavallo verso c4 ed e4, ma spende tempo muovendo un pezzo due volte.",
+          "22": "Il Bianco ricattura in f3 con l’alfiere. Lo inchiodamento è sparito, ma anche la coppia di alfieri.",
           "24": "Il Bianco spinge a5 per uccidere …b5 per sempre. Nella Benoni, “per sempre” spesso significa che la rottura arriva con forza extra.",
-          "26": "Il Bianco prende en passant e rimuove il pedone b, ma cede il pedone a e apre la colonna che la tua torre voleva."
+          "26": "Il Bianco prende en passant e rimuove il pedone b, ma cede il pedone a e apre la colonna che voleva la tua donna."
         },
         "2": {
           "0": "Il Bianco prende il centro e invita un bersaglio fisso; la tua risposta di cavallo resta flessibile.",
@@ -136,41 +119,41 @@
           "16": "Il Bianco prepara l’arrocco e mantiene compatta la struttura; la tua risposta resta …a6, perché la rottura conta più della fretta.",
           "18": "Il Bianco trattiene …b5 con a4. È logico, ma il pedone stesso diventa un gancio.",
           "20": "Il Bianco mette al sicuro il re e collega le torri, mentre la domanda centrale resta senza risposta.",
-          "22": "Il Bianco reindirizza il cavallo verso c4 ed e4, ma spende tempo muovendo un pezzo due volte.",
+          "22": "Il Bianco ricattura in f3 con l’alfiere. Lo inchiodamento è sparito, ma anche la coppia di alfieri.",
           "24": "Il Bianco spinge a5 per uccidere …b5 per sempre. Nella Benoni, “per sempre” spesso significa che la rottura arriva con forza extra.",
-          "26": "Il Bianco prende en passant e rimuove il pedone b, ma cede il pedone a e apre la colonna che la tua torre voleva."
+          "26": "Il Bianco prende en passant e rimuove il pedone b, ma cede il pedone a e apre la colonna che voleva la tua donna."
+        },
+        "3": {
+          "0": "Il Bianco rivendica il centro e aspetta la tua struttura; la risposta di cavallo mantiene aperta ogni opzione Benoni.",
+          "2": "Il Bianco prende spazio di donna con c4, ma il pedone c è esattamente ciò che il tuo scambio …e6 può rimuovere.",
+          "4": "Il Bianco si sviluppa prima di impegnarsi. Il tuo …c5 pone subito la domanda centrale.",
+          "6": "Il Bianco accetta la sfida e fissa il cuneo. Lo spazio è permanente solo se non lo mini mai.",
+          "8": "Il Bianco ricattura e mantiene l’ampio pedone in d5, ma non ha più un pedone c a proteggere l’ala di donna.",
+          "10": "Il Bianco costruisce il grande centro e4-d5. È potente, ed è anche una coppia di bersagli fissi.",
+          "12": "Il Bianco si sviluppa dietro il centro e sostiene entrambi i pedoni, ma ha ancora bisogno di tempo per coordinarsi.",
+          "14": "Il Bianco sviluppa l’alfiere di re senza forzare nulla. La tua corazza fianchetto resta intatta.",
+          "16": "Il Bianco arrocca nell’impianto classico. Ora la mossa di torre …Te8 è la risposta centrale.",
+          "18": "Il Bianco reindirizza il cavallo verso c4, cercando di trasformare lo spazio in pressione di pezzi.",
+          "20": "Il Bianco trattiene …b5 con a4. La tua preparazione conta ancora perché fissa l’attenzione del Bianco.",
+          "22": "Il Bianco spende h3 per impedire inchiodature e salti di cavallo, ma non avanza il piano centrale.",
+          "24": "Il Bianco occupa c4 e punta d6. Il cavallo è attivo, ma e4 ora cade sotto il tuo cavallo."
+        },
+        "4": {
+          "0": "Il Bianco rivendica il centro e aspetta la tua struttura; la risposta di cavallo mantiene aperta ogni opzione Benoni.",
+          "2": "Il Bianco prende spazio di donna con c4, ma il pedone c è esattamente ciò che il tuo scambio …e6 può rimuovere.",
+          "4": "Il Bianco si sviluppa prima di impegnarsi. Il tuo …c5 pone subito la domanda centrale.",
+          "6": "Il Bianco accetta la sfida e fissa il cuneo. Lo spazio è permanente solo se non lo mini mai.",
+          "8": "Il Bianco ricattura e mantiene l’ampio pedone in d5, ma non ha più un pedone c a proteggere l’ala di donna.",
+          "10": "Il Bianco costruisce il grande centro e4-d5. È potente, ed è anche una coppia di bersagli fissi.",
+          "12": "Il Bianco si sviluppa dietro il centro e sostiene entrambi i pedoni, ma ha ancora bisogno di tempo per coordinarsi.",
+          "14": "Il Bianco sviluppa l’alfiere di re senza forzare nulla. La tua corazza fianchetto resta intatta.",
+          "16": "Il Bianco arrocca nell’impianto classico. Ora la mossa di torre …Te8 è la risposta centrale.",
+          "18": "Il Bianco reindirizza il cavallo verso c4, cercando di trasformare lo spazio in pressione di pezzi.",
+          "20": "Il Bianco trattiene …b5 con a4. La tua preparazione conta ancora perché fissa l’attenzione del Bianco.",
+          "22": "Il Bianco spende h3 per impedire inchiodature e salti di cavallo, ma non avanza il piano centrale.",
+          "24": "Il Bianco occupa c4 e punta d6. Il cavallo è attivo, ma e4 ora cade sotto il tuo cavallo."
         },
         "5": {
-          "0": "Il Bianco rivendica il centro e aspetta la tua struttura; la risposta di cavallo mantiene aperta ogni opzione Benoni.",
-          "2": "Il Bianco prende spazio di donna con c4, ma il pedone c è esattamente ciò che il tuo scambio …e6 può rimuovere.",
-          "4": "Il Bianco si sviluppa prima di impegnarsi. Il tuo …c5 pone subito la domanda centrale.",
-          "6": "Il Bianco accetta la sfida e fissa il cuneo. Lo spazio è permanente solo se non lo mini mai.",
-          "8": "Il Bianco ricattura e mantiene l’ampio pedone in d5, ma non ha più un pedone c a proteggere l’ala di donna.",
-          "10": "Il Bianco costruisce il grande centro e4-d5. È potente, ed è anche una coppia di bersagli fissi.",
-          "12": "Il Bianco si sviluppa dietro il centro e sostiene entrambi i pedoni, ma ha ancora bisogno di tempo per coordinarsi.",
-          "14": "Il Bianco sviluppa l’alfiere di re senza forzare nulla. La tua corazza fianchetto resta intatta.",
-          "16": "Il Bianco arrocca nell’impianto classico. Ora la mossa di torre …Te8 è la risposta centrale.",
-          "18": "Il Bianco reindirizza il cavallo verso c4, cercando di trasformare lo spazio in pressione di pezzi.",
-          "20": "Il Bianco trattiene …b5 con a4. La tua preparazione conta ancora perché fissa l’attenzione del Bianco.",
-          "22": "Il Bianco spende h3 per impedire inchiodature e salti di cavallo, ma non avanza il piano centrale.",
-          "24": "Il Bianco occupa c4 e guarda d6. Il cavallo è attivo, ma è salito su una casa che il tuo cavallo attacca."
-        },
-        "6": {
-          "0": "Il Bianco rivendica il centro e aspetta la tua struttura; la risposta di cavallo mantiene aperta ogni opzione Benoni.",
-          "2": "Il Bianco prende spazio di donna con c4, ma il pedone c è esattamente ciò che il tuo scambio …e6 può rimuovere.",
-          "4": "Il Bianco si sviluppa prima di impegnarsi. Il tuo …c5 pone subito la domanda centrale.",
-          "6": "Il Bianco accetta la sfida e fissa il cuneo. Lo spazio è permanente solo se non lo mini mai.",
-          "8": "Il Bianco ricattura e mantiene l’ampio pedone in d5, ma non ha più un pedone c a proteggere l’ala di donna.",
-          "10": "Il Bianco costruisce il grande centro e4-d5. È potente, ed è anche una coppia di bersagli fissi.",
-          "12": "Il Bianco si sviluppa dietro il centro e sostiene entrambi i pedoni, ma ha ancora bisogno di tempo per coordinarsi.",
-          "14": "Il Bianco sviluppa l’alfiere di re senza forzare nulla. La tua corazza fianchetto resta intatta.",
-          "16": "Il Bianco arrocca nell’impianto classico. Ora la mossa di torre …Te8 è la risposta centrale.",
-          "18": "Il Bianco reindirizza il cavallo verso c4, cercando di trasformare lo spazio in pressione di pezzi.",
-          "20": "Il Bianco trattiene …b5 con a4. La tua preparazione conta ancora perché fissa l’attenzione del Bianco.",
-          "22": "Il Bianco spende h3 per impedire inchiodature e salti di cavallo, ma non avanza il piano centrale.",
-          "24": "Il Bianco occupa c4 e guarda d6. Il cavallo è attivo, ma è salito su una casa che il tuo cavallo attacca."
-        },
-        "7": {
           "0": "Il Bianco prende il centro e aspetta la tua risposta; il cavallo mantiene flessibile l’apertura.",
           "2": "Il Bianco rivendica spazio di donna, ma il pedone c può diventare un bersaglio se il centro si apre.",
           "4": "Il Bianco si sviluppa e sorveglia e5, ma deve ancora decidere cosa fare contro …c5.",
@@ -189,40 +172,39 @@
       "title": "Controgioco Benoni: rotture prima della bellezza",
       "intro": "La Benoni non pareggia stando ferma. Impara come la leva …b5, i reindirizzamenti del cavallo e l’alfiere del fianchetto trasformano lo spazio del Bianco in bersagli.",
       "steps": [
-        "La struttura di pedoni è un patto, non un difetto. Il cuneo d5 del Bianco ti limita, ma è fisso; i tuoi pedoni a7, b7 e c5 sono la maggioranza che porrà le domande.",
-        "Il cavallo f6 blocca il tuo alfiere e fa poco per …b5. Reindirizzalo, poi portalo sulla casa che sostiene la rottura.",
-        "Ora il fianchetto è sveglio. L’alfiere vede c3 e d4, il cavallo sostiene b5, e la torre è già dietro il pedone. Così mosse dall’aspetto passivo diventano pressione.",
-        "Il Bianco ha spinto a5 e pensa che l’ala di donna sia chiusa. Áprila e attiva la torre.",
-        "La rottura non è la fine del piano; è la porta che si apre. Le torri vengono in b6 e b8, può seguire …c4, e ogni pezzo bianco di donna deve sorvegliare la colonna aperta.",
-        "Il cavallo del Bianco è appena salito in c4. Usa la casa centrale che il tuo pedone e scambiato ha liberato.",
-        "Contro e4, l’intero esercito ha compiti: Te8 sostiene il salto e5 e aspetta che la colonna si apra, a6 e Tb8 mantengono vivo …b5. Non lasciare che il grande centro ti ipnotizzi.",
-        "Il Bianco ha rilasciato la tensione Benoni con dxc5. Smetti di giocare per un cuneo che non esiste più e rivendica il centro.",
-        "Nella Semi-Benoni i piani si invertono: pezzi attivi, rapido arrocco e un pedone centrale sostituiscono la lenta leva …b5. Il sistema non è una sola struttura di pedoni; è un atteggiamento."
+        "Cuneo fisso, maggioranza viva: i tuoi pedoni a7/b7/c5 faranno le domande.",
+        "Reindirizza Cf6 verso la rottura b5.",
+        "Aprila: …b5!",
+        "Prendi il pedone centrale: …Cxe4!",
+        "Occupa il centro: …d5!",
+        "Centro occupato: …d5 chiude la storia del cuneo."
       ],
       "why": {
-        "1": "…Ce8-c7 è una classica manovra Benoni. La lunga diagonale si apre per l’alfiere di g7, mentre il cavallo sostiene …b5 e tiene d’occhio d5.",
-        "3": "…b5! usa il gancio en passant. Il Nero scambia il pedone b con il pedone a del Bianco, ma la torre atterra in b6 con pressione sulla colonna aperta e la maggioranza di donna resta.",
-        "5": "…Ce5! attacca il cavallo c4 e pianta un pezzo dentro l’ampio centro del Bianco. La Benoni combatte lo spazio con pressione di pezzi prima del contatto di pedoni.",
-        "7": "…d5! è il corretto cambio di carattere. Quando il Bianco cede il cuneo d5, il Nero usa lo sviluppo gratuito e lo spazio centrale invece di aggrapparsi a strutture …d6."
-      }
+        "1": "…Ce8 poi …b6. Il pedone prepara la rottura …b5 mentre il cavallo punta c4 e d5.",
+        "2": "…b5! usa il gancio en passant. axb6 è forzato; …Cxb6 ricattura con il cavallo sulla colonna b aperta, maggioranza intatta.",
+        "3": "…Cxe4! vince il pedone centrale e pianta il cavallo nel cuore del centro bianco. Lo spazio risponde con la pressione delle pedine.",
+        "4": "…d5! è il corretto cambio di carattere. Quando il Bianco cede il cuneo d5, il Nero usa lo sviluppo gratuito e lo spazio centrale invece di aggrapparsi a strutture …d6."
+      },
+      "notes": {},
+      "theirNotes": {}
     },
     "benoni-traps": {
       "title": "Punisci l’avidità Benoni e il pilota automatico",
       "intro": "Le posizioni Benoni puniscono le mosse di routine. Queste tattiche mostrano cosa succede quando il Bianco afferra il pedone sbagliato, caccia l’alfiere sbagliato o spinge e5 prima che il centro sia pronto.",
       "steps": [
-        "…a6 non è solo preparazione; è un difensore nascosto. Quando l’alfiere in d3 può “vedere” b5, il Bianco deve ricordare che il pedone a6 sta già proteggendo la rottura.",
-        "Inizia la tempesta di donna. Se il Bianco afferra avidamente il pedone con l’alfiere, raccogli il pezzo.",
-        "Il dettaglio tattico serve il piano strategico. Il Nero ha vinto un pezzo per un pedone, ma anche quando il Bianco rifiuta l’esca, …b5-b4 e …c4 sono le onde successive.",
-        "La spinta e5 del Bianco sembra la naturale rottura Benoni. Prima dello sviluppo e dell’arrocco, è spesso solo un’offerta di pedone: d6 può catturarlo, e la catena centrale inizia a cadere.",
-        "Il Bianco ha ricatturato avidamente in e5. Colpisci il resto del centro e liquida nella posizione migliore.",
-        "Le dame se ne sono andate, ma la lezione è dinamica più che materiale: il Nero è arroccato, l’alfiere è attivo in e5, e il Bianco deve spendere mosse per recuperare. I pugni centrali prematuri rimbalzano.",
-        "Il Bianco ha cercato di cacciare l’alfiere Semi-Benoni con b4 prima di svilupparsi. Mostra perché il pedone non sta davvero attaccando nulla."
+        "…a6 difende b5 di nascosto: che Ad3 «veda» la casa della rottura non cambia nulla.",
+        "…b5! Incassa l’alfiere avido.",
+        "Colpisci il centro, liquidazione migliore.",
+        "…Ab4! non è affatto un’offesa.",
+        "…Ab4 tranquillo: b4 non attacca niente di reale."
       ],
       "why": {
         "1": "…b5! è la leva Benoni. Axb5 perde l’alfiere con …axb5 perché il pedone a6 era il difensore nascosto; senza la cattura, il Nero guadagna semplicemente spazio di donna.",
-        "4": "…Cxd5! rimuove il secondo pedone centrale. Se il Bianco vince il cavallo con la donna, segue lo scambio di dame e …Axe5 raccoglie il cavallo isolato: l’ampio centro è diventato case vuote.",
-        "6": "…Axb4! prende semplicemente il pedone sovraesteso. Il Bianco può inseguire l’alfiere dopo, ma un pedone è un pedone; il Nero arrocca e l’affondo prematuro di donna ha creato solo debolezze."
-      }
+        "2": "…Cxd5! rimuove l’altro pedone centrale. Se i Bianchi vincono il cavallo con la donna, segue lo scambio di donne e …Axe5 incassa il cavallo abbandonato: il centro è diventato case vuote.",
+        "3": "…Axb4! prende semplicemente il pedone sovraesteso. Il Bianco può inseguire l’alfiere dopo, ma un pedone è un pedone; il Nero arrocca e l’affondo prematuro di donna ha creato solo debolezze."
+      },
+      "notes": {},
+      "theirNotes": {}
     }
   },
   "systems": {

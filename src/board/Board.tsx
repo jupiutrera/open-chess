@@ -18,6 +18,7 @@ import { cornerPercent, squareCell, toSide, type BoardSide } from './geometry'
 import { useBoardPrefs } from './useBoardPrefs'
 import { addPremove, plyOf, premoveLegal, virtualPlacement, type Premove } from './premoves'
 import { PromotionPicker } from './PromotionPicker'
+import { recordPromotion } from '../features/achievements/achievements'
 
 export interface BoardProps {
   fen: string
@@ -62,6 +63,11 @@ function BoardView({
   const api = useRef<Api | null>(null)
   const onMoveRef = useRef(onMove)
   onMoveRef.current = onMove
+  /** every move the learner plays — promotions are tallied for the collection counters */
+  const reportMove = (from: string, to: string, promotion?: string) => {
+    if (promotion) void recordPromotion(promotion)
+    onMoveRef.current?.(from, to, promotion)
+  }
   const fenRef = useRef(fen)
   fenRef.current = fen
   const settings = useBoardPrefs()
@@ -133,9 +139,9 @@ function BoardView({
           after: (orig, dest) => {
             const c = new Chess(fenRef.current)
             if (isPromotion(c, orig, dest)) {
-              if (useSettings.getState().autoQueen) onMoveRef.current?.(orig, dest, 'q')
+              if (useSettings.getState().autoQueen) reportMove(orig, dest, 'q')
               else setPromo({ from: orig, to: dest })
-            } else onMoveRef.current?.(orig, dest)
+            } else reportMove(orig, dest)
           },
         },
       },
@@ -182,7 +188,7 @@ function BoardView({
     const [next, ...rest] = queue
     const legal = premoveLegal(fen, next)
     setQueue(legal ? rest : [])
-    if (legal) onMoveRef.current?.(next.from, next.to, next.promotion)
+    if (legal) reportMove(next.from, next.to, next.promotion)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [fen, myTurn, queueOn, queue.length])
 
@@ -229,7 +235,7 @@ function BoardView({
           onPick={(p) => {
             const m = promo
             setPromo(null)
-            if (p) onMoveRef.current?.(m.from, m.to, p)
+            if (p) reportMove(m.from, m.to, p)
             else api.current?.set(config)
           }}
         />

@@ -4,26 +4,15 @@
       "title": "Affronta la Nimzo-Indiana dalla prima mossa",
       "intro": "La Nimzo-Indiana inchioda il tuo cavallo c3 e offre uno scambio: la coppia di alfieri contro pedoni raddoppiati. La tua risposta è 4.Qc2 e a3: mantieni i pedoni sani, vinci la coppia di alfieri, e gioca sulla colonna c e al centro.",
       "steps": [
-        "Questa è la posizione che vuoi: i pedoni del lato di donna sono sani, la coppia di alfieri è tua, e le rotture …c5 e …e5 del Nero sono entrambe sotto controllo. Il gioco del Bianco è calmo e a lungo termine.",
-        "Gioca la linea principale classica 4.Qc2. Segui le frecce e leggi perché si gioca ogni mossa.",
+        "Questa è la posizione che vuoi, i pedoni del lato di donna sono sani.",
+        "Gioca la linea principale classica 4.Qc2.",
         "Ora a memoria. Stessa linea, senza frecce.",
-        "Perché il Bianco riprende con Qxc3 invece di bxc3?",
-        "Il Nero colpisce con …c5. Segui le frecce: dxc5, a3, e la trappola b4.",
+        "Il Nero colpisce con …c5.",
         "La linea …c5 a memoria.",
         "Il Nero gioca …d5. A memoria: cxd5, Bg5, Bh4, e3.",
-        "Il Nero pianta …Ne4 e spinge …f5. A memoria: Qc2, e3, Nh3, Be2.",
-        "Quattro tentativi neri, un solo metodo bianco: Qc2, a3, Qxc3, poi sviluppa e gioca b4 o e4. La Nimzo è uno scambio — il tuo compito è assicurarti di averne la metà migliore."
+        "Il Nero pianta …Ne4 e spinge …f5.",
+        "Quattro tentativi neri, un solo metodo bianco, Qc2, a3, Qxc3."
       ],
-      "why": {
-        "3": "bxc3 ti dà pedoni c raddoppiati e un lato di donna danneggiato — esattamente ciò che il giocatore di Nimzo vuole. Qxc3 mantiene la struttura pulita, e la donna in c3 sostiene c4 e controlla la colonna c. La coppia di alfieri è il compenso; non buttarla via con una ripresa negligente."
-      },
-      "options": {
-        "3": [
-          "Mantiene i pedoni sani e la donna attiva in c3",
-          "Vince un pedone, perché la colonna c si apre contro il pedone c7",
-          "Evita la coppia degli alfieri, che comunque è debole nelle posizioni chiuse"
-        ]
-      },
       "notes": {
         "1": {
           "0": "d4 rivendica il centro.",
@@ -49,6 +38,16 @@
           "16": "Be2 mette l'alfiere al sicuro dai trucchi …Ne4.",
           "18": "O-O: re al sicuro; la coppia di alfieri è l'asso a lungo termine."
         },
+        "3": {
+          "0": "d4 rivendica il centro.",
+          "2": "c4 costruisce lo spazio sul lato di donna che la Nimzo vuole mettere in discussione.",
+          "4": "Nc3 è il cavallo che l'alfiere della Nimzo vuole inchiodare.",
+          "6": "Qc2 è il classico: la donna difende c3 e prepara a3.",
+          "8": "dxc5 vince un pedone e apre la colonna d per la donna.",
+          "10": "a3 pone subito la domanda all'alfiere.",
+          "12": "Qxc3 riprende con la donna, mantenendo i pedoni sani.",
+          "14": "b4! intrappola il cavallo a6 e mantiene il pedone in più."
+        },
         "4": {
           "0": "d4 rivendica il centro.",
           "2": "c4 costruisce lo spazio sul lato di donna che la Nimzo vuole mettere in discussione.",
@@ -64,22 +63,12 @@
           "2": "c4 costruisce lo spazio sul lato di donna che la Nimzo vuole mettere in discussione.",
           "4": "Nc3 è il cavallo che l'alfiere della Nimzo vuole inchiodare.",
           "6": "Qc2 è il classico: la donna difende c3 e prepara a3.",
-          "8": "dxc5 vince un pedone e apre la colonna d per la donna.",
-          "10": "a3 pone subito la domanda all'alfiere.",
-          "12": "Qxc3 riprende con la donna, mantenendo i pedoni sani.",
-          "14": "b4! intrappola il cavallo a6 e mantiene il pedone in più."
-        },
-        "6": {
-          "0": "d4 rivendica il centro.",
-          "2": "c4 costruisce lo spazio sul lato di donna che la Nimzo vuole mettere in discussione.",
-          "4": "Nc3 è il cavallo che l'alfiere della Nimzo vuole inchiodare.",
-          "6": "Qc2 è il classico: la donna difende c3 e prepara a3.",
           "8": "cxd5 apre il centro e fissa il pedone d5 nero.",
           "10": "Bg5 inchioda il cavallo f6 e lotta per e4.",
           "12": "Bh4 mantiene l'inchiodatura dopo …h6.",
           "14": "e3 apre l'alfiere e prepara Be2."
         },
-        "7": {
+        "6": {
           "0": "d4 rivendica il centro.",
           "2": "c4 costruisce lo spazio sul lato di donna che la Nimzo vuole mettere in discussione.",
           "4": "Nc3 è il cavallo che l'alfiere della Nimzo vuole inchiodare.",
@@ -115,6 +104,15 @@
           "15": "…d6 trattiene e4 e prepara …Nbd7.",
           "17": "…Nbd7 sostiene …c5 e …e5."
         },
+        "3": {
+          "1": "…Nf6 controlla e4.",
+          "3": "…e6 apre l'alfiere e mantiene …d5 e …Bb4 disponibili.",
+          "5": "…Bb4 inchioda il cavallo e lotta per e4.",
+          "7": "…c5 contesta d4 e apre la posizione per la coppia di alfieri.",
+          "9": "…O-O: il Nero arrocca prima che il centro si apra.",
+          "11": "…Bxc3+ vende l'alfiere in cambio di danni strutturali.",
+          "13": "…Na6 attacca il pedone c5 e prepara …Nxc5."
+        },
         "4": {
           "1": "…Nf6 controlla e4.",
           "3": "…e6 apre l'alfiere e mantiene …d5 e …Bb4 disponibili.",
@@ -128,21 +126,12 @@
           "1": "…Nf6 controlla e4.",
           "3": "…e6 apre l'alfiere e mantiene …d5 e …Bb4 disponibili.",
           "5": "…Bb4 inchioda il cavallo e lotta per e4.",
-          "7": "…c5 contesta d4 e apre la posizione per la coppia di alfieri.",
-          "9": "…O-O: il Nero arrocca prima che il centro si apra.",
-          "11": "…Bxc3+ vende l'alfiere in cambio di danni strutturali.",
-          "13": "…Na6 attacca il pedone c5 e prepara …Nxc5."
-        },
-        "6": {
-          "1": "…Nf6 controlla e4.",
-          "3": "…e6 apre l'alfiere e mantiene …d5 e …Bb4 disponibili.",
-          "5": "…Bb4 inchioda il cavallo e lotta per e4.",
           "7": "…d5 prende il centro e contesta c4.",
           "9": "…exd5 riprende e mantiene un pedone in d5.",
           "11": "…h6 caccia l'alfiere e gli chiede di dichiararsi.",
           "13": "…O-O: il Nero arrocca prima che il centro si apra."
         },
-        "7": {
+        "6": {
           "1": "…Nf6 controlla e4.",
           "3": "…e6 apre l'alfiere e mantiene …d5 e …Bb4 disponibili.",
           "5": "…Bb4 inchioda il cavallo e lotta per e4.",
@@ -159,134 +148,26 @@
       "title": "Nimzo-Indiana: la coppia di alfieri e la rottura b4",
       "intro": "Il giocatore di Nimzo cede la coppia di alfieri per danneggiare i tuoi pedoni. Se mantieni i pedoni sani, i due alfieri diventano un'arma a lungo termine — e i pedoni del lato di donna neri diventano bersagli.",
       "steps": [
-        "La tua coppia di alfieri non ha tattiche immediate; la sua forza è la minaccia di un buon finale. La rottura …c5 del Nero è il principale equalizzatore. Rispondile con dxc5 e b4, non con difesa passiva.",
-        "Perché b4 riconquista il pedone c5?",
-        "L'altro piano nero è …Ne4 e …f5. Il cavallo in e4 è fastidioso, ma è anche un bersaglio. e3 gli toglie g3, e Nh3–f4 lo sfida direttamente.",
-        "Il Nero sostiene il cavallo e4 con …f5. Trova la mossa tranquilla che toglie al cavallo la sua casa migliore.",
-        "Perché e3 è meglio di f3 qui?",
-        "Ricostruisci la linea principale classica dalla prima mossa, finendo sulla posizione O-O.",
-        "Il Nero ha giocato …b6 per sviluppare l'alfiere. Trova la mossa di cavallo che punta a f4 e sfida il cavallo e4."
+        "La tua coppia di alfieri non ha tattiche immediate.",
+        "Trova la mossa tranquilla che toglie al cavallo la sua.",
+        "Trova la mossa di cavallo che punta a f4.",
+        "Nh3! reindirizza il cavallo verso f4, da dove attacca il cavallo e4 e sostiene d5."
       ],
       "why": {
-        "1": "b4! attacca il cavallo a6 e difende c5 con l'alfiere c1. Il cavallo non ha case buone — …Nxb4 riceve cxb4 — e il Nero deve perdere tempo a districarsi. Ecco come un sacrificio di pedone posizionale diventa una vittoria strutturale.",
-        "3": "e3! ferma …Nxg3 e prepara Be2 e Nh3–f4. Il cavallo in e4 non ha ritirata sicura, e ogni cambio aiuta il lato con la coppia di alfieri. Le mosse tranquille vincono le battaglie posizionali.",
-        "4": "f3 spinge un pedone davanti al tuo re e lascia comunque g3 disponibile al cavallo. e3 è la mossa professionale: copre g3, apre l'alfiere e mantiene intatto il riparo del re. Contro la Nimzo, le piccole debolezze sono permanenti.",
-        "6": "Nh3! reindirizza il cavallo verso f4, da dove attacca il cavallo e4 e sostiene d5. Il cavallo e4 non ha una casa comoda, e la coppia di alfieri si rafforza a ogni cambio."
-      },
-      "options": {
-        "1": [
-          "Attacca il cavallo in a6 e protegge il pedone c5 con l'alfiere",
-          "Intrappola la donna nera in a5, quindi il Nero deve restituire il pedone",
-          "Forza un cambio di donne, dopo il quale il pedone c5 non si può difendere"
-        ],
-        "4": [
-          "Copre g3 e tiene il re al sicuro — f3 indebolirebbe il re e permetterebbe comunque …Cxg3",
-          "Vince subito il cavallo in e4, perché dopo e3 il cavallo non ha più case sicure",
-          "f3 manda solo il cavallo su una casa migliore, mentre e3 libera la donna verso c2"
-        ]
-      },
-      "notes": {
-        "5": {
-          "0": "d4 rivendica il centro.",
-          "2": "c4 costruisce lo spazio sul lato di donna che la Nimzo vuole mettere in discussione.",
-          "4": "Nc3 è il cavallo che l'alfiere della Nimzo vuole inchiodare.",
-          "6": "Qc2 è il classico: la donna difende c3 e prepara a3.",
-          "8": "a3 pone subito la domanda all'alfiere.",
-          "10": "Qxc3 riprende con la donna, mantenendo i pedoni sani.",
-          "12": "Nf3 sviluppa e controlla e5.",
-          "14": "e3 apre l'alfiere e prepara Be2.",
-          "16": "Be2 mette l'alfiere al sicuro dai trucchi …Ne4.",
-          "18": "O-O: re al sicuro; la coppia di alfieri è l'asso a lungo termine."
-        }
-      },
-      "theirNotes": {
-        "5": {
-          "1": "…Nf6 controlla e4.",
-          "3": "…e6 apre l'alfiere e mantiene …d5 e …Bb4 disponibili.",
-          "5": "…Bb4 inchioda il cavallo e lotta per e4.",
-          "7": "…O-O: il Nero arrocca prima che il centro si apra.",
-          "9": "…Bxc3+ cede la coppia di alfieri per danneggiare la struttura bianca.",
-          "11": "…b6 prepara …Bb7 e la lunga diagonale.",
-          "13": "…Bb7 guarda e4 e la lunga diagonale.",
-          "15": "…d6 trattiene e4 e prepara …Nbd7.",
-          "17": "…Nbd7 sostiene …c5 e …e5."
-        }
+        "1": "e3! ferma …Nxg3 e prepara Be2 e Nh3–f4. Il cavallo in e4 non ha ritirata sicura, e ogni cambio aiuta il lato con la coppia di alfieri.",
+        "2": "Nh3! reindirizza il cavallo verso f4, da dove attacca il cavallo e4 e sostiene d5."
       }
     },
     "beat-nimzo-2": {
       "title": "Trappole della Nimzo: la rete b4 e l'antidoto e3",
       "intro": "Il giocatore di Nimzo ha due esche preferite: …c5–…Na6 per vincere il pedone c5, e …Ne4–…f5 per soffocare il tuo alfiere. Impara la rete b4 e l'antidoto e3, ed entrambe le esche diventano le tue occasioni.",
       "steps": [
-        "Il …Na6 del Nero sembra naturale: attacca c5 e prepara …Nxc5. Ma il cavallo è lontano da casa, e b4 rovescia la caccia. Questa è la trappola che il Bianco tende, non quella che evita.",
-        "Rigioca la linea …c5, finendo con la rete b4. A memoria.",
-        "Qual è il segnale di avvertimento che il …Na6 del Nero è andato troppo oltre?",
-        "Fai scattare la rete: trova la mossa di pedone che intrappola il cavallo a6 e mantiene il pedone in più.",
-        "Il …Ne4–…f5 del Nero sembra aggressivo. Qual è il pericolo per il Bianco?",
-        "Rigioca la linea …Ne4, questa volta finendo sullo schieramento Be2–Nh3. A memoria.",
-        "La Nimzo è un'apertura posizionale, e le sue trappole sono posizionali: un cavallo in fascia, un cavallo in e4, un pedone in c5. Rispondi con b4, e3 e Nh3, e la coppia di alfieri fa il resto."
+        "Il …Na6 del Nero sembra naturale: attacca c5 e prepara …Nxc5.",
+        "Fai scattare la rete.",
+        "La Nimzo è un'apertura posizionale, e le sue trappole sono posizionali, un cavallo in fascia."
       ],
       "why": {
-        "2": "Un cavallo in a6 è buono solo se può saltare in c5 o b4 con supporto. Qui b4 gli toglie entrambe le case e l'alfiere in c1 difende c5. Il segnale di avvertimento è un cavallo senza case in avanti — è allora che lo attacchi.",
-        "3": "b4! attacca il cavallo e difende c5. Se …Nxb4, cxb4 vince un pezzo; se il cavallo arretra, il Bianco è un pedone in più, pulito, con la coppia di alfieri. La trappola è sana perché ogni tentativo nero perde materiale.",
-        "4": "Il cavallo in e4 guarda g3 e f2. Se atterra in g3, colpisce l'alfiere in e2 e la torre h1 — la tattica classica della Nimzo. L'antidoto non è il panico: e3 toglie g3, e Nh3–f4 sfida il cavallo."
-      },
-      "options": {
-        "2": [
-          "Il cavallo è in fascia e il pedone c5 è difeso dall'alfiere",
-          "Il Nero non ha arroccato, quindi il re è ancora esposto sulla colonna e",
-          "Il Bianco ha più spazio, quindi ogni mossa di cavallo nero è una perdita di tempo"
-        ],
-        "4": [
-          "Il cavallo e4 può saltare in g3 e cambiare l'alfiere che difende il re",
-          "Il Nero minaccia matto in h2 con la donna e il cavallo in e4 insieme",
-          "Il Bianco sta per perdere la donna per un attacco di scoperta sulla diagonale a5–e1"
-        ]
-      },
-      "notes": {
-        "1": {
-          "0": "d4 rivendica il centro.",
-          "2": "c4 costruisce lo spazio sul lato di donna che la Nimzo vuole mettere in discussione.",
-          "4": "Nc3 è il cavallo che l'alfiere della Nimzo vuole inchiodare.",
-          "6": "Qc2 è il classico: la donna difende c3 e prepara a3.",
-          "8": "dxc5 vince un pedone e apre la colonna d per la donna.",
-          "10": "a3 pone subito la domanda all'alfiere.",
-          "12": "Qxc3 riprende con la donna, mantenendo i pedoni sani.",
-          "14": "b4! intrappola il cavallo a6 e mantiene il pedone in più."
-        },
-        "5": {
-          "0": "d4 rivendica il centro.",
-          "2": "c4 costruisce lo spazio sul lato di donna che la Nimzo vuole mettere in discussione.",
-          "4": "Nc3 è il cavallo che l'alfiere della Nimzo vuole inchiodare.",
-          "6": "Qc2 è il classico: la donna difende c3 e prepara a3.",
-          "8": "a3 pone subito la domanda all'alfiere.",
-          "10": "Qxc3 riprende con la donna, mantenendo i pedoni sani.",
-          "12": "Qc2 arretra e mantiene la donna attiva.",
-          "14": "e3! ferma …Nxg3 e prepara Be2 senza indebolire il re.",
-          "16": "Nh3 reindirizza il cavallo verso f4, da dove sfida il cavallo e4.",
-          "18": "Be2 sviluppa e prepara Nf4."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "…Nf6 controlla e4.",
-          "3": "…e6 apre l'alfiere e mantiene …d5 e …Bb4 disponibili.",
-          "5": "…Bb4 inchioda il cavallo e lotta per e4.",
-          "7": "…c5 contesta d4 e apre la posizione per la coppia di alfieri.",
-          "9": "…O-O: il Nero arrocca prima che il centro si apra.",
-          "11": "…Bxc3+ vende l'alfiere in cambio di danni strutturali.",
-          "13": "…Na6 attacca il pedone c5 e prepara …Nxc5."
-        },
-        "5": {
-          "1": "…Nf6 controlla e4.",
-          "3": "…e6 apre l'alfiere e mantiene …d5 e …Bb4 disponibili.",
-          "5": "…Bb4 inchioda il cavallo e lotta per e4.",
-          "7": "…O-O: il Nero arrocca prima che il centro si apra.",
-          "9": "…Bxc3+ cede la coppia di alfieri per danneggiare la struttura bianca.",
-          "11": "…Ne4 pianta il cavallo al centro e guarda g3.",
-          "13": "…f5 sostiene il cavallo e inizia un ammasso sul lato di re.",
-          "15": "…b6 prepara …Bb7 e mantiene il centro flessibile.",
-          "17": "…Bb7 sviluppa e pressa e4."
-        }
+        "1": "b4! attacca il cavallo e difende c5. Se …Nxb4, cxb4 vince un pezzo; se il cavallo arretra, il Bianco è un pedone in più, pulito, con la coppia di alfieri."
       }
     }
   },

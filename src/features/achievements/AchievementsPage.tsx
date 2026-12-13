@@ -1,8 +1,8 @@
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { Trophy, Lightbulb, ArrowUUpLeft, Star, Crosshair, Crown, LockSimple, Medal, Fire, Brain, Book, Shield, Sword, GraduationCap, Rocket, MagnifyingGlass, PawPrint } from '@phosphor-icons/react'
+import { Trophy, Lightbulb, ArrowUUpLeft, Star, Crosshair, Crown, LockSimple, Medal, Fire, Brain, Book, Shield, Sword, GraduationCap, Rocket, MagnifyingGlass, PawPrint, Horse } from '@phosphor-icons/react'
 import { PageHeader, Panel } from '../../ui/kit'
-import { ACHIEVEMENTS, unlockedAchievements, type AchievementId } from './achievements'
+import { ACHIEVEMENTS, promotionCounts, unlockedAchievements, type AchievementId } from './achievements'
 import { db } from '../../db/db'
 import { xpTotal, levelOf } from '../xp'
 import { goalProgress } from '../goals/progress'
@@ -24,6 +24,7 @@ const ICONS = {
   graduation: GraduationCap,
   rocket: Rocket,
   search: MagnifyingGlass,
+  knight: Horse,
 } as const
 
 /**
@@ -59,7 +60,7 @@ export function AchievementsGrid({ unlocked }: { unlocked: Partial<Record<Achiev
 export default function Achievements() {
   const { t } = useTranslation()
   const state = useLiveQuery(async () => {
-    const [unlocked, games, lessons, xp, attempts, drillRows, allGames] = await Promise.all([
+    const [unlocked, games, lessons, xp, attempts, drillRows, allGames, promos] = await Promise.all([
       unlockedAchievements(),
       db.games.filter((g) => !g.deleted).count(),
       db.lessonProgress.filter((l) => !l.deleted && l.completed).count(),
@@ -67,8 +68,9 @@ export default function Achievements() {
       db.puzzleAttempts.toArray(),
       db.drillAttempts.toArray(),
       db.games.toArray(),
+      promotionCounts(),
     ])
-    return { unlocked, games, lessons, level: levelOf(xp), streak: goalProgress(attempts, allGames, drillRows).streak }
+    return { unlocked, games, lessons, level: levelOf(xp), streak: goalProgress(attempts, allGames, drillRows).streak, promos }
   }, [])
   const ids = Object.keys(ACHIEVEMENTS) as AchievementId[]
   const earned = state ? ids.filter((id) => state.unlocked[id]).length : 0
@@ -87,6 +89,10 @@ export default function Achievements() {
             <span className="text-right font-bold">{state.level}</span>
             <span className="text-fg-3">{t('achievements.stats.streak')}</span>
             <span className="text-right font-bold">{state.streak}</span>
+            <span className="text-fg-3">{t('achievements.stats.queens')}</span>
+            <span className="text-right font-bold">{state.promos.queen}</span>
+            <span className="text-fg-3">{t('achievements.stats.underpromotions')}</span>
+            <span className="text-right font-bold">{state.promos.knight + state.promos.rook + state.promos.bishop}</span>
           </Panel>
         )}
         <AchievementsGrid unlocked={state?.unlocked} />

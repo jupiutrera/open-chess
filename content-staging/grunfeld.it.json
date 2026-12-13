@@ -4,81 +4,63 @@
       "title": "Costruisci la Grünfeld dalla prima mossa",
       "intro": "Non limitarti a riconoscere la Grünfeld: giocala. Regala il centro al Bianco con …d5 e …Cxc3, poi demoliscilo con …c5, l’alfiere di g7 e la pressione dei pezzi. Costruiscila a mano contro ogni ordine di mosse.",
       "steps": [
-        "Questa è la corazza Grünfeld: il Bianco possiede un orgoglioso centro in d4, c3 ed e4 — e ogni pedone in esso è un bersaglio. L’alfiere di g7, il pedone c5 e il cavallo c6 premono tutti su d4. Ora costruiscila tu.",
-        "Gioca tutta la Grünfeld di Cambio contro l’impianto classico: segui le frecce e le ragioni.",
+        "Questa è la corazza Grünfeld, il Bianco possiede un orgoglioso centro in d4.",
+        "Gioca tutta la Grünfeld di Cambio contro l’impianto classico.",
         "Ora a memoria. Stessa corazza, stesso tempismo, niente frecce.",
-        "Hai appena regalato un enorme centro al Bianco gratis. Perché non è perdente?",
-        "Il Bianco sta per cacciare il tuo cavallo con e4. Perché rispondi a e4 con …Cxc3 invece di ritirarti?",
-        "Il Bianco evita lo scambio con un precoce Ag5. Segui le frecce: contraattacca con …Ce4 e …c5.",
-        "L’anti-Grünfeld Ag5 a memoria. Prima …Ce4, poi …c5 e il fianchetto.",
-        "Il Bianco resta tranquillo con Cf3 e Ac4. A memoria: fianchetto, poi rispondi all’attacco sul tuo cavallo con …Cb6.",
-        "Hai costruito la stessa difesa in tre modi. L’impianto è …Cf6, …g6, …d5, la cattura in c3 o il contrattacco …Cb6, il fianchetto, l’arrocco — e sempre …c5 prima che il Bianco consolidi. Il centro è un regalo che intendi rompere."
+        "Il Bianco evita lo scambio con un precoce Ag5.",
+        "L’anti-Grünfeld Ag5 a memoria.",
+        "Il Bianco resta tranquillo con Cf3 e Ac4.",
+        "Hai costruito la stessa difesa in tre modi."
       ],
-      "why": {
-        "3": "La Grünfeld è una scommessa: un centro di pedoni che non può avanzare né essere difeso non è forza ma un bersaglio. Tutto il tuo esercito — …c5, …Cc6, …Ag4, …Da5 — esiste per attaccare d4 e c3 finché il centro non si incrina.",
-        "4": "…Cxc3! è il punto di tutta l’apertura. Dopo bxc3 il Bianco non può facilmente dissolvere il centro né avanzare c3-c4, quindi gli orgogliosi pedoni restano fermi — e tutto ciò che sviluppi li attacca. Una ritirata di cavallo come …Cb6 lascia al Bianco un centro flessibile e sano."
-      },
-      "options": {
-        "3": [
-          "Perché il centro è rigido e fisso: un bersaglio per …c5, l’alfiere di g7 e la pressione dei pezzi",
-          "Perché la donna bianca non può più difendere il lato di re, quindi un attacco diretto decide",
-          "Perché i pedoni c doppiati sono semplicemente persi nelle prossime mosse"
-        ],
-        "4": [
-          "Ritirarsi perde il pezzo in e5, poiché il cavallo non ha case",
-          "Scambiare raddoppia i pedoni c bianchi e incolla il centro sul posto come bersaglio fisso",
-          "Il cavallo serviva in c3 per preparare un rapido scacco …Da5"
-        ]
-      },
       "notes": {
         "1": {
-          "1": "Sviluppa il cavallo e aspetta. Inviti c4 e Cc3 affinché …d5 diventi una sfida Grünfeld, non solo una mossa di pedone.",
+          "1": "Sviluppa il cavallo e aspetta.",
           "3": "Prepara il fianchetto prima di toccare il centro. L’alfiere di g7 è l’anima di tutta la difesa.",
           "5": "Colpisci con …d5! Questa è la Grünfeld: attacchi il centro che il Bianco ha appena costruito invece di copiarlo.",
-          "7": "Ricattura con il cavallo. Lasci volentieri che il Bianco costruisca un grande centro: sarà il tuo bersaglio, non la tua paura.",
+          "7": "Ricattura con il cavallo.",
           "9": "Scambia il cavallo prima che venga cacciato. …Cxc3 raddoppia i pedoni c bianchi e lascia il centro rigido e attaccabile.",
-          "11": "L’alfiere atterra in g7 e fissa d4 e c3. Il Bianco ha il centro; tu hai la pressione contro di esso.",
+          "11": "L’alfiere atterra in g7 e fissa d4 e c3.",
           "13": "Colpisci subito il centro con …c5. La Grünfeld non ammira mai la massa di pedoni nemica: la attacca.",
           "15": "Aggiungi il cavallo all’attacco su d4. Ogni pezzo che sviluppi deve interrogare il centro del Bianco.",
           "17": "Arrocca ora: il tuo re deve essere sicuro prima che il centro si apra. Poi le idee …Ag4, …cxd4 e …Da5 continuano a premere."
         },
         "2": {
-          "1": "Sviluppa il cavallo e aspetta. Inviti c4 e Cc3 affinché …d5 diventi una sfida Grünfeld, non solo una mossa di pedone.",
+          "1": "Sviluppa il cavallo e aspetta.",
           "3": "Prepara il fianchetto prima di toccare il centro. L’alfiere di g7 è l’anima di tutta la difesa.",
           "5": "Colpisci con …d5! Questa è la Grünfeld: attacchi il centro che il Bianco ha appena costruito invece di copiarlo.",
-          "7": "Ricattura con il cavallo. Lasci volentieri che il Bianco costruisca un grande centro: sarà il tuo bersaglio, non la tua paura.",
+          "7": "Ricattura con il cavallo.",
           "9": "Scambia il cavallo prima che venga cacciato. …Cxc3 raddoppia i pedoni c bianchi e lascia il centro rigido e attaccabile.",
-          "11": "L’alfiere atterra in g7 e fissa d4 e c3. Il Bianco ha il centro; tu hai la pressione contro di esso.",
+          "11": "L’alfiere atterra in g7 e fissa d4 e c3.",
           "13": "Colpisci subito il centro con …c5. La Grünfeld non ammira mai la massa di pedoni nemica: la attacca.",
           "15": "Aggiungi il cavallo all’attacco su d4. Ogni pezzo che sviluppi deve interrogare il centro del Bianco.",
           "17": "Arrocca ora: il tuo re deve essere sicuro prima che il centro si apra. Poi le idee …Ag4, …cxd4 e …Da5 continuano a premere."
         },
+        "3": {
+          "1": "Stessa prima mossa. La risposta Grünfeld non dipende dalla quarta mossa del Bianco.",
+          "3": "Preparazione del fianchetto come sempre. La corazza è la stessa qualunque cosa scelga il Bianco.",
+          "5": "Gioca comunque …d5. Ag5 non inchioda ancora nulla: la sfida resta in piedi.",
+          "7": "Contraattacca l’alfiere con …Ce4!. La Grünfeld non difende mai passivamente: restituisce le domande.",
+          "9": "Ricattura con il pedone e mantieni un appoggio al centro. Il pedone e doppiato è attivo, non debole.",
+          "11": "Colpisci il centro con …c5 prima che il Bianco consolidi. La ricetta sopravvive a ogni ordine di mosse.",
+          "13": "Finisci il fianchetto. L’alfiere appartiene a g7 anche quando arriva tardi: ora d4 è sotto fuoco."
+        },
+        "4": {
+          "1": "Stessa prima mossa. La risposta Grünfeld non dipende dalla quarta mossa del Bianco.",
+          "3": "Preparazione del fianchetto come sempre. La corazza è la stessa qualunque cosa scelga il Bianco.",
+          "5": "Gioca comunque …d5. Ag5 non inchioda ancora nulla: la sfida resta in piedi.",
+          "7": "Contraattacca l’alfiere con …Ce4!. La Grünfeld non difende mai passivamente: restituisce le domande.",
+          "9": "Ricattura con il pedone e mantieni un appoggio al centro. Il pedone e doppiato è attivo, non debole.",
+          "11": "Colpisci il centro con …c5 prima che il Bianco consolidi. La ricetta sopravvive a ogni ordine di mosse.",
+          "13": "Finisci il fianchetto. L’alfiere appartiene a g7 anche quando arriva tardi: ora d4 è sotto fuoco."
+        },
         "5": {
-          "1": "Stessa prima mossa. La risposta Grünfeld non dipende dalla quarta mossa del Bianco.",
-          "3": "Preparazione del fianchetto come sempre. La corazza è la stessa qualunque cosa scelga il Bianco.",
-          "5": "Gioca comunque …d5. Ag5 non inchioda ancora nulla: la sfida resta in piedi.",
-          "7": "Contraattacca l’alfiere con …Ce4!. La Grünfeld non difende mai passivamente: restituisce le domande.",
-          "9": "Ricattura con il pedone e mantieni un appoggio al centro. Il pedone e doppiato è attivo, non debole.",
-          "11": "Colpisci il centro con …c5 prima che il Bianco consolidi. La ricetta sopravvive a ogni ordine di mosse.",
-          "13": "Finisci il fianchetto. L’alfiere appartiene a g7 anche quando arriva tardi: ora d4 è sotto fuoco."
-        },
-        "6": {
-          "1": "Stessa prima mossa. La risposta Grünfeld non dipende dalla quarta mossa del Bianco.",
-          "3": "Preparazione del fianchetto come sempre. La corazza è la stessa qualunque cosa scelga il Bianco.",
-          "5": "Gioca comunque …d5. Ag5 non inchioda ancora nulla: la sfida resta in piedi.",
-          "7": "Contraattacca l’alfiere con …Ce4!. La Grünfeld non difende mai passivamente: restituisce le domande.",
-          "9": "Ricattura con il pedone e mantieni un appoggio al centro. Il pedone e doppiato è attivo, non debole.",
-          "11": "Colpisci il centro con …c5 prima che il Bianco consolidi. La ricetta sopravvive a ogni ordine di mosse.",
-          "13": "Finisci il fianchetto. L’alfiere appartiene a g7 anche quando arriva tardi: ora d4 è sotto fuoco."
-        },
-        "7": {
           "1": "Sviluppa prima il cavallo, come sempre in questa difesa.",
           "3": "La preparazione del fianchetto non cambia mai. g6 viene prima della lotta centrale.",
           "5": "Sfida con …d5. Se il Bianco evita e4, la lotta è più lenta ma l’idea è identica.",
           "7": "Prendi il centro con il cavallo. Da d5 guarda c3, e3 e tutta l’ala di donna.",
           "9": "Completa ora il fianchetto. Il Bianco ha scelto un impianto tranquillo, quindi l’alfiere viene senza fretta ma con pieno effetto.",
-          "11": "Arrocca ora. La tua corazza è completa e …c5 sta arrivando: il centro che il Bianco ha evitato è ora tuo da colpire.",
-          "13": "Quando Ac4 attacca il cavallo, ritirati in b6 e contraattacca l’alfiere. Un tempo speso dal Bianco è un tempo guadagnato per te."
+          "11": "Arrocca ora. La tua corazza è completa e …c5 sta arrivando: il centro che il Bianco ha evitato è ora.",
+          "13": "Quando Ac4 attacca il cavallo, ritirati in b6 e contraattacca l’alfiere."
         }
       },
       "theirNotes": {
@@ -87,42 +69,42 @@
           "2": "Il Bianco sostiene idee d5 e conquista spazio, ma impegna presto il pedone c; il tuo …g6 costruisce il fianchetto indisturbato.",
           "4": "Il Bianco si sviluppa e difende d5, ma blocca il difensore del pedone c; il tuo …d5! sfida tutto insieme.",
           "6": "Il Bianco guadagna un tempo scambiando verso il centro, ma aiuta il tuo cavallo a centralizzarsi; il tuo …Cxd5 accetta il regalo.",
-          "8": "Il Bianco costruisce il centro ideale con e4 e caccia il tuo cavallo, ma la massa di pedoni è rigida; il tuo …Cxc3 raddoppia i pedoni c.",
-          "10": "Il Bianco ricattura verso il centro e mantiene la grande catena di pedoni, eppure c3 e d4 diventano bersagli fissi; il tuo …Ag7 li mira.",
+          "8": "Il Bianco costruisce il centro ideale con e4 e caccia il tuo cavallo, ma la massa di pedoni è rigida.",
+          "10": "Il Bianco ricattura verso il centro e mantiene la grande catena di pedoni, eppure c3 e d4 diventano bersagli fissi.",
           "12": "Il Bianco sviluppa attivamente l’alfiere e guarda f7, ma non fa nulla per difendere d4; il tuo …c5 colpisce subito la base.",
           "14": "Il Bianco sviluppa il cavallo in e2 per tenere d4, ma lì è passivo; il tuo …Cc6 si accumula sul bersaglio.",
-          "16": "Il Bianco finisce l’impianto classico e protegge di nuovo d4, ma ogni pezzo è legato alla difesa; il tuo arrocco completa la corazza."
+          "16": "Il Bianco finisce l’impianto classico e protegge di nuovo d4, ma ogni pezzo è legato alla difesa."
         },
         "2": {
           "0": "Il Bianco rivendica lo spazio centrale con il pedone di donna, invitando a una battaglia classica; il tuo …Cf6 resta flessibile.",
           "2": "Il Bianco sostiene idee d5 e conquista spazio, ma impegna presto il pedone c; il tuo …g6 costruisce il fianchetto indisturbato.",
           "4": "Il Bianco si sviluppa e difende d5, ma blocca il difensore del pedone c; il tuo …d5! sfida tutto insieme.",
           "6": "Il Bianco guadagna un tempo scambiando verso il centro, ma aiuta il tuo cavallo a centralizzarsi; il tuo …Cxd5 accetta il regalo.",
-          "8": "Il Bianco costruisce il centro ideale con e4 e caccia il tuo cavallo, ma la massa di pedoni è rigida; il tuo …Cxc3 raddoppia i pedoni c.",
-          "10": "Il Bianco ricattura verso il centro e mantiene la grande catena di pedoni, eppure c3 e d4 diventano bersagli fissi; il tuo …Ag7 li mira.",
+          "8": "Il Bianco costruisce il centro ideale con e4 e caccia il tuo cavallo, ma la massa di pedoni è rigida.",
+          "10": "Il Bianco ricattura verso il centro e mantiene la grande catena di pedoni, eppure c3 e d4 diventano bersagli fissi.",
           "12": "Il Bianco sviluppa attivamente l’alfiere e guarda f7, ma non fa nulla per difendere d4; il tuo …c5 colpisce subito la base.",
           "14": "Il Bianco sviluppa il cavallo in e2 per tenere d4, ma lì è passivo; il tuo …Cc6 si accumula sul bersaglio.",
-          "16": "Il Bianco finisce l’impianto classico e protegge di nuovo d4, ma ogni pezzo è legato alla difesa; il tuo arrocco completa la corazza."
+          "16": "Il Bianco finisce l’impianto classico e protegge di nuovo d4, ma ogni pezzo è legato alla difesa."
+        },
+        "3": {
+          "0": "Il Bianco rivendica lo spazio centrale con il pedone di donna; il tuo …Cf6 resta flessibile.",
+          "2": "Il Bianco conquista spazio di donna con c4; il tuo …g6 costruisce il fianchetto indisturbato.",
+          "4": "Il Bianco si sviluppa e difende il centro; il tuo …d5! lo sfida comunque: questo è lo spirito Grünfeld.",
+          "6": "Il Bianco prova l’anti-Grünfeld Ag5, senza ancora inchiodare nulla ma evitando lo scambio; il tuo …Ce4! contraattacca.",
+          "8": "Il Bianco accetta lo scambio e vince i tempi del tuo cavallo, ma concede l’appoggio centrale; il tuo …dxe4 ricattura con attività.",
+          "10": "Il Bianco difende d4 con la donna e prepara il lungo arrocco, ma è indietro nello sviluppo; il tuo …c5 colpisce per primo.",
+          "12": "Il Bianco sostiene il centro e apre l’alfiere, eppure il re è ancora centrale."
+        },
+        "4": {
+          "0": "Il Bianco rivendica lo spazio centrale con il pedone di donna; il tuo …Cf6 resta flessibile.",
+          "2": "Il Bianco conquista spazio di donna con c4; il tuo …g6 costruisce il fianchetto indisturbato.",
+          "4": "Il Bianco si sviluppa e difende il centro; il tuo …d5! lo sfida comunque: questo è lo spirito Grünfeld.",
+          "6": "Il Bianco prova l’anti-Grünfeld Ag5, senza ancora inchiodare nulla ma evitando lo scambio; il tuo …Ce4! contraattacca.",
+          "8": "Il Bianco accetta lo scambio e vince i tempi del tuo cavallo, ma concede l’appoggio centrale; il tuo …dxe4 ricattura con attività.",
+          "10": "Il Bianco difende d4 con la donna e prepara il lungo arrocco, ma è indietro nello sviluppo; il tuo …c5 colpisce per primo.",
+          "12": "Il Bianco sostiene il centro e apre l’alfiere, eppure il re è ancora centrale."
         },
         "5": {
-          "0": "Il Bianco rivendica lo spazio centrale con il pedone di donna; il tuo …Cf6 resta flessibile.",
-          "2": "Il Bianco conquista spazio di donna con c4; il tuo …g6 costruisce il fianchetto indisturbato.",
-          "4": "Il Bianco si sviluppa e difende il centro; il tuo …d5! lo sfida comunque: questo è lo spirito Grünfeld.",
-          "6": "Il Bianco prova l’anti-Grünfeld Ag5, senza ancora inchiodare nulla ma evitando lo scambio; il tuo …Ce4! contraattacca.",
-          "8": "Il Bianco accetta lo scambio e vince i tempi del tuo cavallo, ma concede l’appoggio centrale; il tuo …dxe4 ricattura con attività.",
-          "10": "Il Bianco difende d4 con la donna e prepara il lungo arrocco, ma è indietro nello sviluppo; il tuo …c5 colpisce per primo.",
-          "12": "Il Bianco sostiene il centro e apre l’alfiere, eppure il re è ancora centrale; il tuo …Ag7 completa la corazza con pressione."
-        },
-        "6": {
-          "0": "Il Bianco rivendica lo spazio centrale con il pedone di donna; il tuo …Cf6 resta flessibile.",
-          "2": "Il Bianco conquista spazio di donna con c4; il tuo …g6 costruisce il fianchetto indisturbato.",
-          "4": "Il Bianco si sviluppa e difende il centro; il tuo …d5! lo sfida comunque: questo è lo spirito Grünfeld.",
-          "6": "Il Bianco prova l’anti-Grünfeld Ag5, senza ancora inchiodare nulla ma evitando lo scambio; il tuo …Ce4! contraattacca.",
-          "8": "Il Bianco accetta lo scambio e vince i tempi del tuo cavallo, ma concede l’appoggio centrale; il tuo …dxe4 ricattura con attività.",
-          "10": "Il Bianco difende d4 con la donna e prepara il lungo arrocco, ma è indietro nello sviluppo; il tuo …c5 colpisce per primo.",
-          "12": "Il Bianco sostiene il centro e apre l’alfiere, eppure il re è ancora centrale; il tuo …Ag7 completa la corazza con pressione."
-        },
-        "7": {
           "0": "Il Bianco rivendica lo spazio centrale con il pedone di donna; il tuo …Cf6 resta flessibile.",
           "2": "Il Bianco conquista spazio di donna con c4; il tuo …g6 costruisce il fianchetto indisturbato.",
           "4": "Il Bianco si sviluppa e difende il centro; il tuo …d5! lo sfida comunque.",
@@ -138,56 +120,29 @@
       "title": "Demolisci il centro",
       "intro": "Il Bianco ha il centro che gli hai dato. Ora riscuoti la scommessa: attacca d4 con …c5 e …Cc6, inchioda con …Ag4, e accogli ogni spinta centrale con un contrattacco.",
       "steps": [
-        "…c5 è il primo colpo di martello. Attacca d4 prima che il Bianco arrocci e forza una decisione: spingi d5 e perdi flessibilità, difendi passivamente, o scambia e apri la lunga diagonale per il tuo alfiere.",
-        "La pressione è a strati: il pedone c5, il cavallo c6 e l’alfiere di g7 colpiscono tutti d4, mentre …Da5 o …Dc7 colpireanno c3. I pezzi del Bianco difendono pedoni; i tuoi li attaccano. Questo è l’intero piano di mediogioco.",
-        "Il Bianco ha appena spinto e4-e5, guadagnando spazio e senza ancora cacciare nulla. Come risponde un giocatore Grünfeld?",
-        "Finisci la corazza nel giusto ordine: metti al sicuro il re, poi inchioda il difensore di d4.",
-        "L’idea del Sistema Russo: la donna del Bianco attacca d5 e b7 prima ancora che tu finisca il fianchetto. Una difesa passiva come …e6 strozzerebbe il tuo stesso alfiere. La risposta Grünfeld è attiva: restituisci il pedone alle tue condizioni.",
-        "Accogli attivamente la sortita di donna russa: rilascia il pedone, poi arrocca nella pressione.",
-        "Quando il Bianco salta e4, il tuo piano si adatta, non muore: …c5 colpisce ancora d4, …Cc6 e …Ag4 si sviluppano con pressione, e a volte …e5 afferra persino il centro che il Bianco ha declinato. La pressione del fianchetto è permanente."
+        "…c5 è il primo colpo di martello.",
+        "Finisci la corazza nel giusto ordine.",
+        "L’idea del Sistema Russo.",
+        "Accogli attivamente la sortita di donna russa, rilascia il pedone.",
+        "Quando il Bianco salta e4, il tuo piano si adatta, non muore."
       ],
       "why": {
-        "2": "Spazio senza un bersaglio da cacciare non è un attacco. Il pedone d4 è ancora arretrato e fisso, quindi …cxd4, …Ag4, …Da5 e le rotture …f6 continuano tutti a interrogare il centro. Le ritirate di panico regalano l’iniziativa al Bianco gratis.",
-        "3": "Arroccare prima conta: il centro può aprirsi in qualsiasi momento, e il tuo re non deve esserci dentro. Poi …Ag4 inchioda il cavallo e2 — un difensore di d4 in meno — e la pressione sul centro diventa reale.",
-        "5": "…dxc4! sembra una resa ma è la risposta da libro: la donna del Bianco ricattura fuori posto, e dopo …O-O replichi con …b6, …Ab7 o …c5 con pieno sviluppo. Afferrare o difendere passivamente è ciò che il Sistema Russo spera."
-      },
-      "options": {
-        "2": [
-          "Continua ad attaccare la base: il pedone e5 non ha cambiato nulla del piano contro d4",
-          "Ritira tutto e difendi il lato di re contro l’attacco imminente",
-          "Scambia l’alfiere di g7 per il cavallo c3 prima che salti in d5"
-        ]
+        "1": "Arroccare prima conta: il centro può aprirsi in qualsiasi momento, e il tuo re non deve esserci dentro.",
+        "3": "…dxc4! sembra una resa ma è la risposta da libro: la donna del Bianco ricattura fuori posto, e dopo …O-O replichi con …b6, …Ab7 o …c5 con pieno sviluppo."
       }
     },
     "grunfeld-traps": {
       "title": "Trucchi di tempismo e pedoni avidi",
       "intro": "La Grünfeld punisce in entrambi i sensi: rotture fuori tempo perdono i tuoi pedoni, e le afferrate avide del Bianco perdono il loro centro. Impara da che lato del tempismo sei.",
       "steps": [
-        "La mossa da sogno è …e5: un pedone che colpisce l’intero centro. Ma i sogni hanno bisogno di sostegno: qui nulla difende ancora e5, quindi la rottura deve aspettare prima la pressione …Cc6 o …c5. Il tempismo è tutta l’apertura.",
-        "Cosa succede se il Nero gioca subito il prematuro …e5?",
-        "Ora il cavallo in c6 difende e5 e il tuo re è sicuro. Colpisci il centro, poi mantieni attivi i pezzi.",
-        "Nelle linee Ag5 le parti si invertono: il Bianco ha preso il tuo cavallo in e4, ma la ricattura …dxe4 incunei un pedone nel loro accampamento e …c5 è già puntato su d4. Tenere avidamente il centro con f4 indebolirebbe e3 e il re: il Bianco deve districarsi, non afferrare.",
-        "Il pedone d4 è attaccato tre volte e difeso due. Perché il Nero di solito mantiene la tensione con …Ag4 o …Da5 invece di afferrare con …cxd4 e catture di pezzi?",
-        "Il Bianco ha declinato e4 e ha arroccato tranquillamente. Afferra lo spazio che hanno abbandonato, poi sviluppati con pressione.",
-        "La posizione Grünfeld matura: ogni pezzo nero si unirà all’assedio — …Da5 o …Dc7 colpisce c3, …Ag4 rimuove un difensore, …Tfd8 aggiunge un quarto attaccante a d4. Lo spazio extra del Bianco è un prestito, e gli interessi sono dovuti."
+        "La mossa da sogno è …e5: un pedone che colpisce l’intero centro.",
+        "Colpisci il centro, poi mantieni attivi i pezzi.",
+        "Afferra lo spazio che hanno abbandonato, poi sviluppati con pressione.",
+        "La posizione Grünfeld matura, ogni pezzo nero si unirà all’assedio, …Da5 o …Dc7 colpisce c3."
       ],
       "why": {
-        "1": "Una rottura di pedone è forte quanto i suoi difensori. Qui …e5?? perde il pedone in dxe5 senza ricattura. Gioca prima …c5 e …Cc6: una volta che il cavallo difende e5, la rottura diventa un’arma reale invece di una donazione.",
-        "2": "…e5! funziona ora perché il cavallo c6 lo protegge. La spinta d5 del Bianco sembra spaventosa ma caccia solo il cavallo in e7, da dove può reindirizzarsi in f5 o sostenere …cxd4. Il centro rigido continua a essere un bersaglio, non una forza.",
-        "4": "Il giocatore Grünfeld è un creditore, non un ladro. Ogni cattura in d4 permette al Bianco di ricatturare verso il centro con tempo, districando i pezzi. Una pressione sostenuta — …Ag4, …Da5, …Tfd8 — tiene il Bianco legato finché il centro non collassa da solo.",
-        "5": "…c5! funziona anche qui: senza il pedone e4, d4 è l’unica fierezza centrale del Bianco, ed è attaccata subito. Dopo Ad3, …Cc6 completa lo sviluppo colpendo di nuovo d4: la linea tranquilla è diventata lo stesso gioco di pressione."
-      },
-      "options": {
-        "1": [
-          "Il Bianco spinge d5 con tempo e il centro diventa una massa rotolante di pedoni",
-          "dxe5 vince semplicemente il pedone: nulla nel campo nero difende ancora e5",
-          "La mossa funziona perfettamente, poiché e5 è sempre la rottura Grünfeld"
-        ],
-        "4": [
-          "Catturare libera i pezzi del Bianco e le ricatture centralizzano la donna: la pressione vale più di un pedone",
-          "Il pedone d4 è avvelenato: prenderlo perde la donna con un attacco scoperto",
-          "Il Nero non può catturare perché il pedone c5 è inchiodato al re"
-        ]
+        "1": "…b6! prepara Ab7 e mantiene intatto il centro. Il prematuro …e5 perde tempo — la pazienza custodisce d5.",
+        "2": "…Cxc4! vince l'alfiere e apre il gioco per i pezzi neri. Poi …c5 segue, attaccando d4 alla maniera Grünfeld."
       }
     }
   },

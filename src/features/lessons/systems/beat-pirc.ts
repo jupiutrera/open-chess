@@ -25,7 +25,6 @@ const BG4_LINE = 'e4 d6 d4 Nf6 Nc3 g6 g3 Bg7 Bg2 O-O Nge2 Bg4 h3 Bxe2 Qxe2'
 const NBD7_LINE = 'e4 d6 d4 Nf6 Nc3 g6 g3 Bg7 Bg2 O-O Nge2 e5 O-O Nbd7 h3'
 const MAIN = after(MAIN_LINE)
 const C6B5 = after(C6B5_LINE)
-const BG4 = after(BG4_LINE)
 const D5_PUZZLE = after('e4 d6 d4 Nf6 Nc3 g6 g3 Bg7 Bg2 O-O Nge2 e5 O-O Nc6 h3 Re8')
 const E5_B5_PUZZLE = after('e4 d6 d4 Nf6 Nc3 g6 g3 Bg7 Bg2 O-O Nge2 c6 O-O b5')
 const E5_BG4_PUZZLE = after('e4 d6 d4 Nf6 Nc3 g6 g3 Bg7 Bg2 O-O Nge2 Bg4')
@@ -125,42 +124,21 @@ const BEAT_PIRC_SETUP: Lesson = {
     {
       kind: 'concept',
       fen: MAIN,
-      text: l(
-        'This is the Fianchetto clamp: the bishop on g2 rakes the long diagonal, h3 has stopped …Bg4, and Be3 prepares d5. Black’s …e5 break has been met and the centre is still yours.',
-        'Este es el candado fianchetto: el alfil de g2 barre la gran diagonal, h3 ha detenido …Ag4 y Ae3 prepara d5. La ruptura …e5 negra ha sido enfrentada y el centro sigue siendo tuyo.',
-      ),
+      text: l("This is the Fianchetto clamp, the bishop on g2 rakes the long diagonal.", "Este es el candado fianchetto, el alfil de g2 barre la gran diagonal."),
       arrows: [...arrows('key', 'g2a8'), ...arrows('plan', 'd4d5')],
       marks: [...marks('key', 'd5'), ...marks('weak', 'e5')],
     },
-    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: MAIN_LINE, notes: MAIN_NOTES, theirNotes: MAIN_THEIR, text: l('Play the Fianchetto main line. Follow the arrows and read why each move is played.', 'Juega la línea principal fianchetto. Sigue las flechas y lee por qué se juega cada jugada.') },
+    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: MAIN_LINE, notes: MAIN_NOTES, theirNotes: MAIN_THEIR, text: l("Play the Fianchetto main line.", "Juega la línea principal fianchetto.") },
     { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: MAIN_LINE, notes: MAIN_NOTES, theirNotes: MAIN_THEIR, text: l('Now from memory. Same clamp, no arrows.', 'Ahora de memoria. El mismo candado, sin flechas.') },
-    {
-      kind: 'quiz',
-      fen: after('e4 d6 d4 Nf6 Nc3 g6 g3 Bg7 Bg2 O-O Nge2'),
-      text: l('Why does White develop the knight to e2 instead of f3?', '¿Por qué desarrollan las blancas el caballo a e2 en vez de f3?'),
-      options: [
-        l('It keeps f3 free for the pawn and avoids …Bg4 pins', 'Mantiene f3 libre para el peón y evita las clavadas …Ag4'),
-        l('It heads for c3 and then b5, winning the d6 pawn within two moves', 'Se dirige a c3 y luego a b5, ganando el peón de d6 en dos jugadas'),
-        l('It prepares queenside castling by clearing the back rank faster', 'Prepara el enroque largo despejando más rápido la primera fila'),
-      ],
-      answer: 0,
-      why: l(
-        'On f3 the knight is a target for …Bg4 and …e4 tricks. On e2 it supports d4 and c3, keeps f3 available for the pawn, and can reroute to f4 or d5 later. Against the Pirc, flexibility beats convention.',
-        'En f3 el caballo es blanco de …Ag4 y de los trucos …e4. En e2 apoya d4 y c3, mantiene f3 disponible para el peón y puede reubicarse en f4 o d5 después. Contra la Pirc, la flexibilidad vence a la convención.',
-      ),
-      arrows: [...arrows('route', 'g1e2'), ...arrows('threat', 'c8g4')],
-    },
-    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: C6B5_LINE, notes: C6B5_NOTES, theirNotes: C6B5_THEIR, text: l('Black plays …c6 and …b5. Follow the arrows: castle, then prepare the central reply.', 'Las negras juegan …c6 y …b5. Sigue las flechas: enroca y luego prepara la respuesta central.') },
+    
+    { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: C6B5_LINE, notes: C6B5_NOTES, theirNotes: C6B5_THEIR, text: l("Black plays …c6 and …b5.", "Las negras juegan …c6 y …b5.") },
     { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: C6B5_LINE, notes: C6B5_NOTES, theirNotes: C6B5_THEIR, text: l('The …c6/…b5 line from memory.', 'La línea con …c6/…b5, de memoria.') },
     { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: BG4_LINE, notes: BG4_NOTES, theirNotes: BG4_THEIR, text: l('Black pins with …Bg4. From memory: h3, Qxe2.', 'Las negras clavan con …Ag4. De memoria: h3, Dxe2.') },
-    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: NBD7_LINE, notes: NBD7_NOTES, theirNotes: NBD7_THEIR, text: l('Black keeps the c-pawn free with …Nbd7. From memory: h3 and the central clamp.', 'Las negras mantienen libre el peón c con …Cbd7. De memoria: h3 y el candado central.') },
+    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: NBD7_LINE, notes: NBD7_NOTES, theirNotes: NBD7_THEIR, text: l("Black keeps the c-pawn free with …Nbd7.", "Las negras mantienen libre el peón c con …Cbd7.") },
     {
       kind: 'concept',
       fen: MAIN,
-      text: l(
-        'Four Black set-ups, one White method: g3, Bg2, Nge2, h3 and Be3. The Fianchetto Pirc is not a mating attack — it is a clamp that makes Black’s …e5 and …b5 breaks cost more than they gain.',
-        'Cuatro estructuras negras, un método blanco: g3, Ag2, Cge2, h3 y Ae3. La Pirc fianchetto no es un ataque de mate: es un candado que hace que las rupturas …e5 y …b5 negras cuesten más de lo que ganan.',
-      ),
+      text: l("Four Black set-ups, one White method: g3, Bg2, Nge2, h3 and Be3.", "Cuatro estructuras negras, un método blanco: g3, Ag2, Cge2, h3 y Ae3."),
       marks: [...marks('key', 'd5'), ...marks('key', 'g2')],
     },
   ],
@@ -183,66 +161,36 @@ export const BEAT_PIRC: Lesson[] = [
       {
         kind: 'concept',
         fen: MAIN,
-        text: l(
-          'Black’s …e5 break has been met, and the centre is still yours. The next step is d5: it takes c5 and e5 away from the knights and turns your space into a permanent bind.',
-          'La ruptura …e5 negra ha sido enfrentada y el centro sigue siendo tuyo. El siguiente paso es d5: les quita c5 y e5 a los caballos y convierte tu espacio en un candado permanente.',
-        ),
+        text: l("Black’s …e5 break has been met, and the centre is still yours.", "La ruptura …e5 negra ha sido enfrentada y el centro sigue siendo tuyo."),
         arrows: [...arrows('plan', 'd4d5'), ...arrows('key', 'g2a8')],
         marks: [...marks('key', 'd5'), ...marks('weak', 'c6')],
       },
-      {
-        kind: 'quiz',
-        fen: after('e4 d6 d4 Nf6 Nc3 g6 g3 Bg7 Bg2 O-O Nge2 e5 O-O Nc6 h3 Re8'),
-        text: l('Why is d5 the right plan here?', '¿Por qué d5 es el plan correcto aquí?'),
-        options: [
-          l('It closes the centre and takes c5 and e5 away from Black’s knights', 'Cierra el centro y les quita c5 y e5 a los caballos negros'),
-          l('It wins the e5 pawn, since Black can no longer defend it with ...d6', 'Gana el peón de e5, porque las negras ya no pueden defenderlo con ...d6'),
-          l('It prepares queenside castling by gaining space in front of the king', 'Prepara el enroque largo ganando espacio delante del rey'),
-        ],
-        answer: 0,
-        why: l(
-          'd5 is the clamp. The knights on c6 and f6 want c5 and e5; d5 takes both. The centre closes, Black’s …e5 break is gone, and your bishop on g2 gets a free hand on the long diagonal.',
-          'd5 es el candado. Los caballos de c6 y f6 quieren c5 y e5; d5 les quita ambas. El centro se cierra, la ruptura …e5 negra desaparece y tu alfil de g2 tiene vía libre en la gran diagonal.',
-        ),
-        arrows: arrows('plan', 'd4d5'),
-      },
+      
       {
         kind: 'puzzle',
         fen: D5_PUZZLE,
-        text: l('Black has just played …Re8. Find the move that clamps the centre for good.', 'Las negras acaban de jugar …Te8. Encuentra la jugada que fija el centro para siempre.'),
+        text: l("Find the move that clamps the centre for good.", "Encuentra la jugada que fija el centro para siempre."),
         moves: uci(D5_PUZZLE, 'd5'),
-        why: l(
-          'd5! takes c5 and e5 away from both knights and fixes the centre. Black’s …e5 break is gone, and the bishop on g2 now looks straight at Black’s queenside. This is the Pirc player’s least favourite position.',
-          '¡d5! les quita c5 y e5 a ambos caballos y fija el centro. La ruptura …e5 negra desaparece, y el alfil de g2 ahora mira directo al flanco de dama negro. Es la posición menos favorita del jugador de la Pirc.',
-        ),
+        why: l("d5! takes c5 and e5 away from both knights and fixes the centre. Black’s …e5 break is gone, and the bishop on g2 now looks straight at Black’s queenside.", "¡d5! les quita c5 y e5 a ambos caballos y fija el centro."),
         arrows: arrows('plan', 'd4d5'),
         marks: marks('key', 'd5'),
       },
-      {
-        kind: 'quiz',
-        fen: C6B5,
-        text: l('Black has played …c6 and …b5. What is the danger?', 'Las negras han jugado …c6 y …b5. ¿Cuál es el peligro?'),
-        options: [
-          l('…b4 will kick the c3 knight and hit e4', '…b4 expulsará al caballo de c3 y golpeará e4'),
-          l('Black threatens mate along the long diagonal', 'Las negras amenazan mate por la gran diagonal'),
-          l('White is about to lose the g2 bishop to ...Bh3', 'Las blancas van a perder el alfil de g2 por ...Ah3'),
-        ],
-        answer: 0,
-        why: l(
-          'The …b5–…b4 plan is the Pirc player’s queenside counterplay: it hits the knight that defends e4. The answer is not to wait — e5! opens the centre before …b4 arrives and turns the wing attack into a target.',
-          'El plan …b5–…b4 es el contrajuego de dama del jugador de la Pirc: golpea al caballo que defiende e4. La respuesta no es esperar: ¡e5! abre el centro antes de que llegue …b4 y convierte el ataque de flanco en un objetivo.',
-        ),
-        arrows: [...arrows('threat', 'b5b4'), ...arrows('plan', 'e4e5')],
-      },
-      { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: MAIN_LINE, notes: MAIN_NOTES, theirNotes: MAIN_THEIR, text: l('Rebuild the Fianchetto main line from move one, ending on the Be3–Nxd4 set-up.', 'Reconstruye la línea principal fianchetto desde la primera jugada, terminando en la estructura Ae3–Cxd4.') },
+      
+      
       {
         kind: 'puzzle',
         fen: E5_B5_PUZZLE,
-        text: l('Black has just played …b5. Find the move that opens the centre before …b4 arrives.', 'Las negras acaban de jugar …b5. Encuentra la jugada que abre el centro antes de que llegue …b4.'),
+        text: l("Find the move that opens the centre before …b4 arrives.", "Encuentra la jugada que abre el centro ante …b4."),
         moves: uci(E5_B5_PUZZLE, 'e5'),
-        why: l(
-          'e5! hits the f6 knight and opens the centre while Black’s king is committed to the kingside. If …b4, exf6 wins a piece; if the knight retreats, d5 falls and your centre rolls forward.',
-          '¡e5! golpea al caballo de f6 y abre el centro mientras el rey negro está comprometido en el flanco de rey. Si …b4, exf6 gana una pieza; si el caballo retrocede, d5 cae y tu centro avanza.',
+        why: l("e5! hits the f6 knight and opens the centre while Black’s king is committed to the kingside.", "¡e5! golpea al caballo de f6 y abre el centro mientras el rey negro está comprometido en el flanco de rey."),
+        arrows: [...arrows('plan', 'e4e5'), ...arrows('threat', 'e5f6')],
+      },
+      {
+        kind: 'concept',
+        fen: after("e5 Nfd7 exd6 exd6", E5_B5_PUZZLE),
+        text: l(
+          "e5 hits f6 and opens the centre.",
+          "e5 golpea f6 y abre el centro.",
         ),
         arrows: [...arrows('plan', 'e4e5'), ...arrows('threat', 'e5f6')],
       },
@@ -263,30 +211,12 @@ export const BEAT_PIRC: Lesson[] = [
       {
         kind: 'concept',
         fen: C6B5,
-        text: l(
-          'Black’s …b5 is a wing attack with a hidden cost: it takes a defender away from the centre. e5 hits f6, opens the position, and turns the queenside push into a weakness.',
-          'El …b5 negro es un ataque de flanco con un coste oculto: aleja un defensor del centro. e5 golpea f6, abre la posición y convierte el empuje de dama en una debilidad.',
-        ),
+        text: l("Black’s …b5 is a wing attack with a hidden cost.", "El …b5 negro es un ataque de flanco con un coste oculto."),
         arrows: [...arrows('threat', 'b5b4'), ...arrows('plan', 'e4e5')],
         marks: [...marks('key', 'f6'), ...marks('weak', 'b5')],
       },
-      { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: C6B5_LINE, notes: C6B5_NOTES, theirNotes: C6B5_THEIR, text: l('Play the …c6/…b5 line again, watching for the moment …b4 becomes a threat.', 'Juega otra vez la línea con …c6/…b5, atento al momento en que …b4 se vuelve una amenaza.') },
-      {
-        kind: 'quiz',
-        fen: C6B5,
-        text: l('What is the warning sign that Black’s …b5 is premature?', '¿Cuál es la señal de que el …b5 negro es prematuro?'),
-        options: [
-          l('The centre is still open and the f6 knight is the only defender of e4', 'El centro sigue abierto y el caballo de f6 es el único defensor de e4'),
-          l('Black has not castled yet, so the king will be caught in the centre', 'Las negras aún no han enrocado, así que el rey quedará atrapado en el centro'),
-          l('White has more pawns on the queenside, so b5 will simply be won', 'Las blancas tienen más peones en el flanco de dama, así que b5 simplemente caerá'),
-        ],
-        answer: 0,
-        why: l(
-          'A wing attack is only safe when the centre is closed. Here e4–e5 opens the position, and the f6 knight is overloaded: it defends e4 and d5. The warning sign is an open centre plus a wing push.',
-          'Un ataque de flanco solo es seguro cuando el centro está cerrado. Aquí e4–e5 abre la posición, y el caballo de f6 está sobrecargado: defiende e4 y d5. La señal es un centro abierto más un empuje de flanco.',
-        ),
-        arrows: arrows('plan', 'e4e5'),
-      },
+      
+      
       {
         kind: 'puzzle',
         fen: E5_B5_PUZZLE,
@@ -298,41 +228,20 @@ export const BEAT_PIRC: Lesson[] = [
         ),
         arrows: [...arrows('plan', 'e4e5'), ...arrows('threat', 'e5f6')],
       },
-      {
-        kind: 'quiz',
-        fen: BG4,
-        text: l('Black pins with …Bg4. Why is e5 the right reply?', 'Las negras clavan con …Ag4. ¿Por qué e5 es la respuesta correcta?'),
-        options: [
-          l('The bishop has left the queenside, so the centre opens in White’s favour', 'El alfil ha dejado el flanco de dama, así que el centro se abre a favor de las blancas'),
-          l('It wins the bishop on g4, which is cut off once the f6 knight is gone', 'Gana el alfil de g4, que queda aislado en cuanto desaparece el caballo de f6'),
-          l('It forces Black to castle at once, before the d-file opens against the king', 'Obliga a las negras a enrocar ya, antes de que la columna d se abra contra el rey'),
-        ],
-        answer: 0,
-        why: l(
-          '…Bg4 is a pin, not a threat to the centre. e5 hits f6 and opens the position while Black’s bishop is away from the queenside. If Black takes on e2, Qxe2 keeps your centre intact and your queen active.',
-          '…Ag4 es una clavada, no una amenaza al centro. e5 golpea f6 y abre la posición mientras el alfil negro está lejos del flanco de dama. Si las negras toman en e2, Dxe2 mantiene intacto tu centro y activa a tu dama.',
-        ),
-        arrows: [...arrows('plan', 'e4e5'), ...arrows('threat', 'e5f6')],
-      },
+      
       {
         kind: 'puzzle',
         fen: E5_BG4_PUZZLE,
-        text: l('Black has just played …Bg4. Find the central break that punishes the pin.', 'Las negras acaban de jugar …Ag4. Encuentra la ruptura central que castiga la clavada.'),
+        text: l("Find the central break that punishes the pin.", "Encuentra la ruptura central que castiga la clavada."),
         moves: uci(E5_BG4_PUZZLE, 'e5'),
-        why: l(
-          'e5! hits the f6 knight and opens the centre. Black’s bishop is on g4, far from the queenside, and the pin on f3 does not stop the pawn. The Pirc player’s pieces are suddenly uncoordinated.',
-          '¡e5! golpea al caballo de f6 y abre el centro. El alfil negro está en g4, lejos del flanco de dama, y la clavada en f3 no detiene al peón. Las piezas del jugador de la Pirc quedan de pronto descoordinadas.',
-        ),
+        why: l("e5! hits the f6 knight and opens the centre. Black’s bishop is on g4, far from the queenside, and the pin on f3 does not stop the pawn.", "¡e5! golpea al caballo de f6 y abre el centro. El alfil negro está en g4, lejos del flanco de dama, y la clavada en f3 no detiene al peón."),
         arrows: [...arrows('plan', 'e4e5'), ...arrows('threat', 'e5f6')],
       },
-      { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: BG4_LINE, notes: BG4_NOTES, theirNotes: BG4_THEIR, text: l('Play the …Bg4 line again, finishing with h3 and Qxe2. From memory.', 'Juega otra vez la línea con …Ag4, terminando con h3 y Dxe2. De memoria.') },
+      
       {
         kind: 'concept',
-        fen: MAIN,
-        text: l(
-          'Two Pirc traps, two answers: against …b5–…b4, play e5 and open the centre; against …Bg4, play h3 and then e5. The Pirc is a counterpunching opening — punch first and it has nothing to counter.',
-          'Dos trampas de la Pirc, dos respuestas: contra …b5–…b4, juega e5 y abre el centro; contra …Ag4, juega h3 y luego e5. La Pirc es una apertura de contragolpe: golpea primero y no tendrá nada que contragolpear.',
-        ),
+        fen: after("e5 Ne8 Bxb7 Nd7", E5_BG4_PUZZLE),
+        text: l("e5 opens the centre — Black's pieces are uncoordinated.", "e5 abre el centro: las piezas negras están descoordinadas."),
         marks: [...marks('key', 'e5'), ...marks('key', 'd5')],
       },
     ],

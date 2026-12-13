@@ -4,298 +4,120 @@
       "title": "Una routine per ogni mossa",
       "intro": "La maggior parte delle partite sotto il livello di maestro si decide per una minaccia non vista o una svista in una mossa. Una routine fissa, ripetuta a ogni mossa, cattura entrambe: la sua mossa, le tue mosse forzanti, poi il controllo delle sviste.",
       "steps": [
-        "Primo passo: che cosa ha cambiato la sua mossa? Ng5 sembra un salto isolato, ma si unisce all’alfiere contro f7: due attaccanti su una casa difesa solo dal re. Se lo ignori, Nxf7 attacca donna e torre.",
-        "Secondo passo: i tuoi scacchi, catture e attacchi. Nxe5 vince un pedone. Terzo passo, il controllo: nella posizione dopo la tua mossa, quali sono i SUOI scacchi, catture e attacchi? …Qg5 colpisce il cavallo e g2 insieme.",
-        "Perché il controllo delle sviste scarta 4.Nxe5 qui?",
-        "Il Nero ha appena preso la tua torre e ha cavalli ovunque. Prima di riprendere, applica il secondo passo: prima gli scacchi.",
-        "Il Bianco ha appena preso la tua donna in d8. Riprendere è naturale, ma prima controlla i tuoi scacchi.",
-        "Il Nero minaccia …Qg2 matto. Non rifugiarti nella difesa per panico: nella routine gli scacchi vengono prima.",
-        "Il Bianco ha appena raddoppiato le torri sulla colonna e. Applica la routine alla SUA ultima traversa: che cosa ha lasciato indietro quella mossa?",
-        "Quale ordine fa funzionare la routine quando il tempo stringe?"
+        "La loro mossa, i tuoi scacchi, controllo errori.",
+        "Scacco prima: forchetta re e donna.",
+        "Donna vinta con scacco — ricattura dopo."
       ],
       "why": {
-        "2": "Dopo Nxe5 la donna salta in g5 e attacca due bersagli scoperti: il cavallo e il pedone g2 che protegge il tuo re. Chiederti per dieci secondi «che cosa può fare adesso?» salva l’intera partita.",
-        "3": "Ne6+ attacca re e donna, quindi il Nero deve muovere il re e la donna cade. La tentazione Nxf1 recupera la torre ma ti lascia con due pezzi in meno. Uno scacco che vince la donna viene prima di ogni ripresa.",
-        "4": "Il tuo cavallo in d2 è attaccato. Nxf3+ lo salva guadagnando un tempo, e solo dopo Rxd8 riprende la donna: un pezzo in più. Riprendere subito permette Kxd2 e perdi il cavallo. Prima lo scacco, poi la ripresa.",
-        "5": "Qxb8+ allontana il cavallo dalla difesa di e8, poi Re8 è matto: il re è chiuso dai suoi pedoni e dalla torre in h8. Una difesa tranquilla darebbe al Nero il tempo di darti matto per primo.",
-        "6": "Il re in g1 non ha case di fuga e la tua torre in e8 guarda attraverso la torre bianca in e6. Qxe1+ Rxe1 libera e6 e Rxe1 è matto. Il Bianco ha saltato il controllo: un’ultima traversa senza via di fuga è sempre un bersaglio.",
-        "7": "La sua mossa può rendere inutile il tuo piano, quindi viene prima. Seguono le mosse forzanti, perché limitano le risposte da calcolare. Il controllo delle sviste è l’ultimo perché verifica la mossa che hai davvero scelto."
-      },
-      "options": {
-        "2": [
-          "Il Nero risponde …Qg5, che colpisce e5 e g2 insieme",
-          "Il Nero risponde …Nxc2+, forchetta tra re e torre",
-          "Il Nero risponde …Bc5 e intrappola il cavallo in e5"
-        ],
-        "7": [
-          "La sua minaccia, le mie mosse forzanti, poi il controllo",
-          "Prima il mio piano, poi la sua minaccia se avanza tempo",
-          "Le mie mosse forzanti, poi il mio piano, e salto il resto"
-        ]
+        "1": "Ne6+ attacca re e donna; Kf7 forzato, Nxd4 vince la donna. Scacchi prima delle ricatture."
       }
     },
     "middlegame-practical-plan": {
       "title": "Piano: più mosse di fila",
       "intro": "Non hai un piano? Chiediti: «Se potessi giocare tre mosse di fila, come darei matto?». La risposta indica il bersaglio. Poi chiediti che cosa lo impedisce, e attacca prima quel pezzo.",
       "steps": [
-        "Prima sogna. Con tre mosse libere il Bianco giocherebbe e4, e5 e Qc2: il pedone scaccia il cavallo f6, e donna più alfiere danno Qxh7 matto. Ora conosci il bersaglio, h7, e il piano: e4–e5 e la batteria b1–h7.",
-        "Poi svegliati: anche l’avversario muove. Il cavallo f6 è l’unico pezzo che regge h7, quindi le tue mosse vere puntano a lui: e4 per scacciarlo o un cambio che lo elimini. Sperare che non veda la minaccia smette di funzionare quando sali di livello.",
-        "La tua donna è in h6. Se avessi una mossa libera, dove darebbe matto? Trova il pezzo che lo rende reale.",
-        "L’alfiere nero dei campi scuri ha lasciato l’ala di re. Immagina tre mosse di fila contro g7, poi gioca la prima.",
-        "La tua donna punta la torre e1, ma la donna bianca la difende. Chiediti che cosa ferma la tua idea, ed eliminalo.",
-        "La casa dei sogni del tuo cavallo è f6, con Qg7 dopo. Il pedone g6 e la donna d8 fanno la guardia. Apri la strada.",
-        "Perché chiedersi «come darei matto con più mosse di fila»?",
-        "Il tuo piano ha una difesa evidente. Qual è la scelta pratica?"
+        "Sogna il matto prima; rimuovi il suo difensore.",
+        "Sogna Qg7 matto: aggiungi un secondo attaccante.",
+        "Difensore sovraccarico — cavallo atterrato in f6."
       ],
       "why": {
-        "2": "Qg7 sarebbe matto, ma g7 ha un solo attaccante. Nh5 aggiunge il secondo, e l’unica parata, …Qf6, finisce in Nxf6+. Nf5 sembra simile, ma exf5 lo cattura: il cavallo deve andare dove nessun pedone può prenderlo.",
-        "3": "Il sogno è Qh6, Bg5–f6 e Qg7 matto. Qh6 lo avvia; dopo Bg5 l’alfiere è a un passo da f6. …f6 è l’unico blocco, ma smette di difendere e6, e Bxe6+ vince un pezzo con scacco. Bxf7+ invece regala solo l’alfiere.",
-        "4": "Solo la donna in e4 regge e1. Bxf3 impone una scelta: Qxf3 abbandona la torre a Qxe1+, e gxf3 apre il re. Prendere subito in e1 fallisce per Qxe1: prima bisogna deviare il difensore.",
-        "5": "Nh5 minaccia Qg7 matto. Prenderlo con gxh5 apre la colonna g ma libera f6 per l’altro cavallo: Nf6+ attacca re e donna. Nf6+ subito fallisce per Qxf6, perché la donna non è ancora sovraccarica.",
-        "6": "Il sogno non è una linea che otterrai. È una mappa: indica la casa debole (h7, g7) e il pezzo che la difende, così ogni mossa reale serve il piano: scacciare, cambiare o deviare quel difensore.",
-        "7": "Una minaccia facile da parare spreca un tempo. Preparala, scaccia un difensore, aggiungi un attaccante, così la sua unica difesa indebolisce qualcos’altro. È così che …Qf6 e …f6 hanno perso materiale negli esercizi sopra."
-      },
-      "options": {
-        "6": [
-          "Mostra il bersaglio e quale difensore eliminare",
-          "Trova un matto forzato che l’avversario non può fermare",
-          "Ti dice di muovere solo la donna fino al matto"
-        ],
-        "7": [
-          "Prepararlo perché la difesa gli costi qualcosa",
-          "Giocarlo subito sperando che non veda la difesa",
-          "Lasciar perdere e cambiare pezzi fino alla parità"
-        ]
+        "1": "Nh5 aggiunge un secondo attaccante in g7; unica parata Qf6 entra in Nxf6+. Nf5 fallisce con exf5."
       }
     },
     "middlegame-practical-castled-king": {
       "title": "Attaccare il re arroccato",
       "intro": "Un re arroccato è al sicuro, non intoccabile. Prepara la leva, conta gli attaccanti e solo dopo sacrifica. Lo stesso attacco spesso vince materiale anche quando il matto viene difeso.",
       "steps": [
-        "Entrambi i re sono sul lato di re, quindi h4–h5 non è gratis: ogni passo del pedone indebolisce anche il tuo riparo. Diventa un piano solo con centro stabile e pezzi dietro. Il …g6 nero è il gancio che il tuo pedone h può attaccare.",
-        "Prima di sacrificare, conta chi può unirsi dopo il primo colpo. L’alfiere colpisce subito h7; la donna può entrare da d3 e il cavallo f3 saltare in g5. Se solo il re copre la barriera, due attaccanti in più contano.",
-        "Il Nero ha appena arroccato. Apri il riparo del re con il classico sacrificio dell’alfiere.",
-        "La tua donna è in h6, ma h7 è ancora coperta. Aggiungi l’attaccante mancante senza affrettare il sacrificio.",
-        "La torre è già in terza traversa. Usala per spogliare il re, anche se il Nero può frapporsi una volta.",
-        "Un attacco vincente non deve per forza dare matto. Elimina l’alfiere, poi usa h7 per allontanare il re dalla donna.",
-        "Perché una spinta di pedoni sullo stesso lato è un impegno e non la scelta automatica?",
-        "Gioca l’attacco: prima solleva la torre, poi apri h7 e usa la colonna h. Non sacrificare prima che la torre sia pronta."
+        "Conta gli attaccanti in h7 prima del sacrificio.",
+        "Sacrificio in h7: conta gli attaccanti prima.",
+        "Re trascinato fuori — l'attacco continua."
       ],
       "why": {
-        "2": "Bxh7+ funziona perché …Rxh7 trascina fuori il re: Ng5+ e Qd3+ aggiungono due attaccanti con scacco, e Qg3 lo lascia esposto. Arroccare prima sembra sicuro, ma concede …f6 e la finestra si chiude.",
-        "3": "Rf3 prepara Rh3. Dopo …Bf8, Qxh7+! trascina il re sulla colonna h e la torre conclude. Qxh7+ subito fallisce: il re cattura e nessuna torre è pronta a unirsi.",
-        "4": "Rxh3+ è un vero sacrificio: …Nh7 frappone, ma Rxh7+ elimina quel difensore e Qh5 è matto. Se prima Qh5, arriva …Nxh5; l’ordine degli scacchi decide tutto.",
-        "5": "Rxd5 invita …Qxd5, dopo di che Bxh7+ devia il re e Qxd5 vince la donna. Bxh7+ subito perde solo l’alfiere: bisognava eliminare il difensore di d5 prima del sacrificio.",
-        "6": "Con entrambi i re su un lato, i tuoi pedoni d’attacco e il tuo scudo difensivo sono gli stessi. Spingili solo quando il centro è stabile o i suoi pezzi non possono contrattaccare."
-      },
-      "options": {
-        "6": [
-          "Muove gli stessi pedoni che riparano il tuo re",
-          "È lenta perché i pedoni non possono catturare pezzi",
-          "Blocca tutte le torri e gli alfieri dietro di loro"
-        ]
+        "1": "Bxh7+ trascina il re fuori; Ng5+ e Qd3+ aggiungono attaccanti con scacco, Qg3 lo tiene esposto."
       }
     },
     "middlegame-practical-opposite-castling": {
       "title": "Corse con arrocchi opposti",
       "intro": "Quando i re arroccano su ali opposte, le spinte di pedoni costano poco e il tempo diventa la moneta. Vince di solito chi apre per primo una linea verso il re, non chi spinge più avanti un pedone.",
       "steps": [
-        "L’arrocco opposto cambia il prezzo di una spinta: i pedoni che lanci avanti non riparano il tuo re. Il Bianco corre con h4–h5 contro g6; il Nero risponde con …b5 e pressione verso c2 e b2.",
-        "Quando i pedoni si toccano, la scelta normale è cambiare, non oltrepassare. hxg6 apre la colonna h per la torre; chiudere la colonna dà al re tempo di riorganizzarsi. Le linee aperte sono il vero traguardo.",
-        "Donna e torre nere sono già vicine, ma g3 è ancora solida. Avvia la leva di pedone che la fa crollare.",
-        "Il pedone bianco è già in b5 e il re nero in c8. Usa il pedone come un ariete, non come decorazione.",
-        "La torre bianca è in terza traversa e il re nero ha solo pedoni intorno. Scegli il primo scacco corretto.",
-        "La donna nera è dentro la posizione bianca ed entrambe le torri possono usare la colonna h. Rompi l’ultimo pedone davanti al re.",
-        "Il re bianco è lontano in a1, quindi l’attacco può investire materiale. Rimuovi il pedone g6 che tiene fuori la donna.",
-        "Qual è il primo obiettivo di una spinta con arrocchi opposti?",
-        "Conduci l’attacco nero: usa il pedone h come leva, apri il riparo e porta dentro la donna solo quando non può essere catturata."
+        "Le tempeste di pedoni aprono colonne, non corse alla promozione.",
+        "Leva prima: apri g3 prima che entri la donna.",
+        "Colonna aperta — la donna entra sicura."
       ],
       "why": {
-        "2": "Prima …h4 è essenziale: dopo …hxg3+ il Bianco deve riprendere con il pedone f, e solo allora Qxg3+ è sicuro. Catturare subito in g3 perde la donna dopo fxg3.",
-        "3": "b6 attacca la donna e la caccia dalla colonna c. Allora Qxc5+ è sicuro perché non difende più c5. Giocare Qxc5 prima scambia solo le donne e spreca il momento dell’attacco.",
-        "4": "Qxh7+ viene prima, così …Kxh7 mette il re sulla colonna h prima di Rh3+. L’ordine inverso fallisce: dopo Rh3 il Nero gioca …h6 e tiene chiusa la colonna.",
-        "5": "Rxh2+ trascina il re sulla colonna h; dopo Kxh2 la seconda torre entra in h8 con scacco. Qxe2 invece scambia l’attaccante che ha reso possibile l’invasione e l’attacco scompare.",
-        "6": "Rxg6+ devia il pedone h; dopo hxg6 la donna entra con scacco e vince la torre f7. Qxg6+ subito è impossibile in pratica perché hxg6 la cattura semplicemente.",
-        "7": "Il pedone è un apriscatole: il suo compito è creare contatto e aprire linee per donna e torri. La promozione è un bonus lontano, e spazio senza linea aperta spesso dà tempo al re."
-      },
-      "options": {
-        "7": [
-          "Aprire una colonna o strappare i pedoni intorno al re",
-          "Spingere un pedone il più possibile verso la promozione",
-          "Vincere abbastanza spazio da immobilizzare tutti i suoi pezzi"
-        ]
+        "1": "h4 prima forza la ricattura fxg3; solo allora Qxg3+ è sicura. hxg3 immediato perde la donna con fxg3."
       }
     },
     "middlegame-practical-uncastled-king": {
       "title": "Il re bloccato al centro",
       "intro": "Un re non arroccato è un bersaglio temporaneo. Apri il centro, usa gli scacchi per guadagnare tempo e colpisci prima che una mossa tranquilla lasci fuggire il re.",
       "steps": [
-        "Un re al centro non perde da solo. Il pericolo è il tempo: ogni scacco costa una mossa al difensore e può tenere il re esattamente dove le linee si apriranno. Qui il Nero è vicino all’arrocco: bisogna usarlo subito.",
-        "La colonna e è la strada naturale verso un re non arroccato. Mettici una torre, elimina i pezzi che la bloccano e apri il centro prima di contare il materiale. Se ogni risposta è forzata, il re non ottiene il tempo necessario.",
-        "Il cavallo bianco attacca entrambe le torri nere. Invece di salvarle passivamente, punisci il re ancora in e1.",
-        "Il re nero è ancora in e8. Costringilo a muoversi prima di lanciare il cavallo nella posizione.",
-        "Il Nero è quasi al sicuro, ma l’alfiere in d4 è esposto. Usa la posizione del re per raggiungerlo con tempo.",
-        "Il cavallo nero in d3 blocca i tuoi pezzi. Scegli l’ordine che lo elimina e apre la strada verso il re.",
-        "Perché l’attaccante deve affrettarsi contro un re non arroccato?",
-        "Gioca con il Nero: apri il re non arroccato con il sacrificio di torre, continua prima con gli scacchi e solo dopo raccogli il materiale."
+        "Re al centro: colpisci prima dell'arrocco.",
+        "Sacrificio di torre: distrugge il riparo, scacco prima.",
+        "Riparo distrutto — donna vinta con scacchi."
       ],
       "why": {
-        "2": "Rxe4+ sacrifica una torre per rompere il riparo: dopo dxe4 la donna dà scacco e il pedone d finalmente cattura la donna bianca. …Rc8 salva una torre ma perde l’altra e lascia il Bianco consolidare.",
-        "3": "Qh5+ spinge prima il re in d8, così Nf7+ arriva con scacco e attacca la torre. Nf7 subito non è una forchetta con tempo: il Nero risponde semplicemente Qxf7.",
-        "4": "Bb5+ costringe …Bd7 e Bxd7+ elimina il difensore mantenendo l’iniziativa. Solo allora la donna ha strada libera verso d4. Bxf5 vince solo un pedone e dà al Nero tempo di riorganizzarsi.",
-        "5": "Bxd3 elimina prima il cavallo. Quando l’alfiere riprende, e2 è vuota e Re1+ usa finalmente la colonna e. Re1 subito fallisce perché il cavallo può catturare in e1.",
-        "6": "Il bersaglio è temporaneo. Se il re arrocca o il centro si chiude, gli stessi scacchi possono diventare innocui. Colpisci mentre ogni risposta è forzata; non spendere il tempo chiave per catturare materiale esposto."
-      },
-      "options": {
-        "6": [
-          "Una mossa difensiva tranquilla può chiudere la finestra tattica",
-          "I re centrali diventano più forti dopo ogni scacco",
-          "Le colonne aperte perdono valore se le donne restano in gioco"
-        ]
+        "1": "Rxe4+ distrugge il riparo; dxe4 Qxe4+ Qe3 dxe3 vince la donna. Salvare le torri le perde entrambe lentamente."
       }
     },
     "middlegame-practical-defence": {
       "title": "Difendere attivamente sotto attacco",
       "intro": "La difesa passiva raramente regge a lungo. Sfida i pezzi attaccanti, cambia gli attaccanti giusti e conserva attività sufficiente per creare controgioco.",
       "steps": [
-        "La prima domanda difensiva non è “dove fugge il mio re?”, ma “quale pezzo attaccante posso sfidare?”. Donna e alfiere neri cooperano su g2. Un difensore che attacca la donna può cambiare tutto il calcolo.",
-        "Con materiale in meno, il cattivo riflesso è liquidare i tuoi pezzi attivi e sperare. Conserva il controgioco, ma cambia i pezzi che ti attaccano. Qui il Bianco attiva prima la torre e solo dopo recupera il cavallo.",
-        "L’alfiere è arrivato in h3 e g2 è inchiodata. Rispondi all’invasione con un difensore che contrattacca.",
-        "Il Nero ha sacrificato l’alfiere vicino al tuo re. Limita il danno e costruisci l’ultimo scudo difensivo.",
-        "Donna e alfiere sono dentro il tuo lato di re. Forza il cambio che elimina l’attacco invece di muovere il re.",
-        "Il Bianco ha meno materiale e il cavallo nero attacca. Usa l’attività per rendere sicura la cattura prima di prendere.",
-        "Quando difendi una posizione peggiore, quale cambio è di solito corretto?"
+        "Difendi attaccando la loro donna attaccante.",
+        "Attacca la donna prima, poi cattura l'alfiere.",
+        "Donna scacciata — alfiere catturato in sicurezza."
       ],
       "why": {
-        "2": "Nh4 attacca prima la donna, quindi deve lasciare la linea g6–g2; solo dopo la torre può catturare in sicurezza l’alfiere. Il passivo Kh1 non è difesa: Qxg2 è matto in una.",
-        "3": "gxh3 elimina il pezzo invasore anche se la donna riprende il pedone. Nh2 copre poi g4 e le case chiare chiave intorno al re. Kh1 lascia intatta la cooperazione di donna e cavallo e perde l’iniziativa.",
-        "4": "Nh4 inizia ancora attaccando la donna. Quando va in g4, Qxh3 elimina l’alfiere e le donne vengono cambiate. Kh1 fallisce subito per Qxg2 matto perché il pedone g è inchiodato.",
-        "5": "Rg3 colpisce la donna e la spinge fuori dalla colonna h; poi Nxh4 vince davvero il cavallo perché Qxh4 non è più possibile. Prendere prima con Nxh4 restituisce subito il cavallo alla donna.",
-        "6": "La semplificazione aiuta solo quando elimina la loro potenza d’attacco. Se liquidi anche i tuoi pezzi attivi, il difensore resta passivo e ancora in svantaggio. Il controgioco è ciò che costringe l’avversario a rallentare."
-      },
-      "options": {
-        "6": [
-          "Cambia i loro attaccanti attivi e conserva i pezzi di controgioco",
-          "Cambia il tuo pezzo più attivo prima che diventi esposto",
-          "Cambia più pezzi possibile, senza guardare la loro attività"
-        ]
+        "1": "Nh4 attacca la donna, costringendola a lasciare la linea g6-g2; solo allora Rxh3 rimuove l'alfiere in sicurezza."
       }
     },
     "middlegame-practical-conversion": {
       "title": "Convertire un vantaggio in vittoria",
       "intro": "Un vantaggio non è un punto sul tabellone. Convertilo in qualcosa di permanente: materiale, finale vincente, pedone passato o matto diretto.",
       "steps": [
-        "Prima di convertire, nomina il tuo vero vantaggio. Qui non è “essere meglio” in astratto: è il pedone a molto avanzato. La conversione corretta elimina prima il controgioco della donna, poi lascia decidere il pedone.",
-        "Anche il dominio deve essere incassato. A volte la conversione vincente non è la semplificazione immediata: prima aumenta l’attacco, poi accetta il cambio esattamente quando porta a materiale o a un finale pulito.",
-        "La donna nera attacca la tua ed è difesa solo dall’alfiere. Trasforma quella protezione fragile in una vittoria permanente di pezzo.",
-        "Il Nero ha pressione dinamica, ma evaporerà se non diventa materiale. Forza il cambio delle donne esattamente al momento giusto.",
-        "I pezzi bianchi dominano il lato di re, ma il dominio è temporaneo. Incassalo con l’attacco e poi semplifica alle tue condizioni.",
-        "Il pedone a è il vantaggio, ma la donna nera può creare controgioco. Scegli la sequenza di conversione che rende decisivo il pedone passato.",
-        "Quando stai vincendo, che cosa rende corretta la semplificazione?",
-        "Gioca con il Bianco: neutralizza il controgioco della donna prima di avanzare il pedone passato, poi converti con cura il materiale in più."
+        "Scambia il controgioco, tieni il tuo vantaggio.",
+        "Scambio forzato vince l'alfiere: converti ora.",
+        "Donne via, alfiere tenuto — conversione fatta."
       ],
       "why": {
-        "2": "Qxb4 costringe Bxb4 e Rxb4 riprende l’alfiere con interesse: le donne spariscono e il Bianco conserva il pezzo in più. Indietreggiare con Qa2 lascia il Nero attivo e ancora con un pedone in più.",
-        "3": "Qd4+ è prima di tutto scacco, quindi il Bianco non ha tempo di salvare la torre g1. Dopo il cambio delle donne il re è trascinato in e3 e Rxg1 la vince. Prendere subito la torre permette a Kxg1 di riprendere e lascia il Nero senza nulla di concreto.",
-        "4": "Rxh6 inizia smontando il riparo. Quando il Nero offre le donne con Qe5, accettare è corretto perché dxe5 espone l’alfiere h5 e Rxh5 lo vince. Se il Bianco gioca Qe5 prima, il Nero cattura semplicemente la donna con Qxe5.",
-        "5": "Qxc5+ elimina prima la donna e costringe il re a riprendere; solo allora a7 diventa schiacciante. Avanzare subito a7 fallisce per Qxg1+ e un contrattacco devastante prima della promozione.",
-        "6": "Le posizioni vincenti non si semplificano per abitudine. Cambia i pezzi che danno controgioco all’avversario conservando il pedone, il pezzo o l’attacco che ti fa vincere. Altrimenti semplificare può essere l’errore che perde."
-      },
-      "options": {
-        "6": [
-          "Elimina il controgioco e conserva il tuo vantaggio decisivo",
-          "È sempre corretta appena hai un pedone in più",
-          "Riduce il calcolo, anche se consegna il tuo vantaggio principale"
-        ]
+        "1": "Qxb4 forza Bxb4, Rxb4 ricattura: donne via, alfiere in più tenuto. Arretrare lascia i Neri con un pedone in più."
       }
     },
     "middlegame-practical-opening-plans": {
       "title": "Piani di mediogioco per famiglia di apertura",
       "intro": "Non memorizzare solo le mosse. Impara la struttura pedonale creata dalla tua apertura: cosa protegge, quale pezzo è difficile da sviluppare e quale leva pedonale cambia la posizione.",
       "steps": [
-        "Le famiglie di aperture sono famiglie di strutture. Il triangolo del London serve a mantenere solido d4, usare e5 come avamposto e preparare e4 più tardi. Quando il Nero attacca la base con …c5, la prima domanda è come sopravvive la struttura.",
-        "Le difese classiche ruotano attorno alle rotture liberatrici. Nella Caro-Kann di spinta, il Nero colpisce presto d4 con …c5. Nelle strutture del Gambito di Donna, il pezzo problema è spesso l’alfiere c8: …b6 lo risolve tenendo …c5 in riserva.",
-        "Il Nero ha appena attaccato la base d4 del triangolo London. Scegli la mossa che permette alla struttura di continuare il suo lavoro.",
-        "Il Nero ha preso il pedone viennese in f4. Prima di pensare a recuperarlo, usa il vantaggio centrale che il Bianco già possiede.",
-        "Il Bianco ha costruito il centro ideale c3+d4 dell’Alapin. Sfidalo prima che i pedoni comincino ad avanzare.",
-        "La donna scandinava è attiva in a5 ma esposta. Costruisci la ritirata e la struttura invece di inseguire trucchi immediati.",
-        "Il Bianco ha appena spinto e5 creando una catena pedonale. Trova la leva della Caro-Kann contro la sua base.",
-        "Il Nero ha quasi completato lo sviluppo, ma l’alfiere c8 non ha futuro. Scegli il piano strutturale.",
-        "Quale domanda identifica meglio il piano di mediogioco di una famiglia di apertura?"
+        "Famiglie di strutture: base solida prima.",
+        "Base attaccata: rinforza d4 prima.",
+        "Base rinforzata — la struttura resta solida."
       ],
       "why": {
-        "2": "c3 rinforza d4 e mantiene intatta la piramide; il Bianco può ancora svilupparsi e poi puntare a e4. Prendere con dxc5 abbandona il forte punto centrale e regala al Nero facile sviluppo dopo Bxc5.",
-        "3": "e5 usa il pedone avanzato per cacciare il cavallo f6 prima che si stabilisca. Il tentatore Bc4 sviluppa un pezzo, ma lascia stabile il cavallo e dà al Nero tempo per …c6 e …d5 nel centro.",
-        "4": "…d5 contesta subito il centro e impedisce al Bianco di mantenere entrambi i pedoni senza opposizione. …Nf6 sembra naturale, ma d5 ed e5 possono cacciarlo con tempo mentre il centro cresce.",
-        "5": "…c6 controlla d5 e dà alla donna una tranquilla ritirata in c7, così il Nero si sviluppa con …Bf5, …e6 e …Nbd7. L’ambizioso …e5 rilascia la tensione e perde semplicemente la battaglia centrale dopo dxe5.",
-        "6": "…c5 attacca subito d4, prima che il Bianco protegga comodamente la catena con c3 e Nf3. …e6 è solido, ma chiude dentro l’alfiere c8 e per ora lascia la catena senza pressione.",
-        "7": "…b6 prepara …Bb7, dà all’alfiere una vera diagonale e mantiene …c5 come rottura centrale liberatrice. …Qe8 è solo un movimento passivo: non sviluppa l’alfiere né sfida il centro bianco.",
-        "8": "La struttura dell’apertura ti dice dove si trova la leva. Le mosse di sviluppo sono necessarie, ma il piano inizia quando sai quale rottura libera i tuoi pezzi o danneggia la loro catena pedonale."
-      },
-      "options": {
-        "8": [
-          "Quale leva pedonale libera i miei pezzi o attacca la loro base?",
-          "Quale pezzo posso muovere due volte prima di finire lo sviluppo?",
-          "Quanto velocemente posso copiare l’ultima mossa dell’avversario?"
-        ]
+        "1": "c3 rinforza d4, piramide intatta, e4 ancora possibile dopo. dxc5 libera il centro per uno sviluppo facile."
       }
     },
     "middlegame-practical-amateur-errors": {
       "title": "Punire gli errori tipici dei dilettanti",
       "intro": "Le partite di circolo ripetono gli stessi errori: prendere pedoni con la donna, uscite premature di donna, ultima traversa senza aria e prese di materiale con il re esposto. Impara la punizione standard di ciascuno.",
       "steps": [
-        "La maggior parte degli errori dei dilettanti ha una radice comune: una mossa che vince qualcosa ma ignora ciò che l’avversario può fare dopo. Quando l’avversario cattura, applica la routine al suo posto: quali scacchi, catture e minacce ha permesso quella presa?",
-        "Il Bianco ha appena preso il pedone e5 con il cavallo. Punisci l’avidità con un attacco doppio.",
-        "La donna bianca è uscita presto e punta di nuovo f7. Niente panico: rispondi alla donna prematura con lo sviluppo.",
-        "La donna nera ha preso il pedone b2 ed è dentro la tua posizione. Tagliale la ritirata.",
-        "Il re nero non ha case di fuga e f7 è difesa solo dal re. Sfrutta l’ultima traversa.",
-        "Il cavallo bianco ha appena forcato le tue torri. Ignora il materiale e guarda prima il re bianco.",
-        "Qual è la lezione comune dietro queste punizioni?",
-        "Gioca con il Bianco dopo che la donna ha preso b2: intrappolala, raccogli il materiale e converti il vantaggio di donna senza concedere scacchi."
+        "L'ingordigia permette risposte forzate: puniscile.",
+        "Punisci l'ingordigia: doppio attacco ora.",
+        "Doppio attacco riuscito — ingordigia punita."
       ],
       "why": {
-        "1": "Qg5 attacca contemporaneamente il cavallo in e5 e il pedone g2. Il Bianco non può tenere tutto e il Nero recupera materiale con pezzi attivi. …d5 è meno chiaro: il Bianco mantiene il pedone in più dopo Bxd5.",
-        "2": "Nf6 sviluppa, blocca la colonna f davanti a f7 e prepara un rapido arrocco. L’uscita di donna non ha ottenuto nulla e il Bianco deve spendere altro tempo per riposizionarla. Mosse passive di pedone restituirebbero il tempo che la donna è costata.",
-        "3": "Na4 attacca la donna e le chiude le uscite. Può solo prendere la torre a1, e Qxa1 vince la donna per torre e pedone. È il prezzo classico del pedone avvelenato b2.",
-        "4": "Qxf7+ porta il re in h8, poi Qf8+ sacrifica la donna per deviare la torre e8: Rxf8 è matto perché nessuna mossa di pedone ha mai dato aria al re. Un tranquillo …h6 prima avrebbe evitato tutto.",
-        "5": "Nc2+ costringe Kf1, perché d2 e d1 sono coperte dalla torre d8. Poi Rd1 è matto. Spostare una torre attaccata lascerebbe il materiale al Bianco; gli scacchi vengono prima di salvare i pezzi.",
-        "6": "Gli errori sembrano diversi, ma ogni giocatore si è fermato a “vinco qualcosa”. La punizione arriva da scacchi, catture e minacce permessi da quella presa. Applicare la routine evita sia di commettere sia di non vedere questi errori."
-      },
-      "options": {
-        "6": [
-          "Ogni presa o incursione va controllata contro le risposte forzate dell’avversario",
-          "Il materiale va sempre accettato quando l’avversario lo offre",
-          "Le donne devono lasciare presto la scacchiera per evitare pericoli"
-        ]
+        "1": "Qg5 attacca il cavallo e5 e il pedone g2 insieme; il Bianco non può salvarli entrambi. L'ingordigia ha finanziato il tuo attacco."
       }
     },
     "middlegame-practical-decisions": {
       "title": "Decisioni pratiche alla scacchiera",
       "intro": "I giocatori pratici forti non calcolano tutto. Individuano il momento critico, confrontano le minacce dei due lati e scelgono la mossa che mantiene più pressione con meno rischio.",
       "steps": [
-        "Spendi il tempo dove conta. Una posizione con scacchi, inchiodate, pezzi mal difesi o una corsa di minacce è critica; una manovra tranquilla no. Qui il cavallo in e3 è inchiodato al re dalla donna in b6: è un segnale per fermarsi e guardare.",
-        "Quando entrambi attaccano, conta le mosse, non i pezzi. Chiediti: «se ignoro la sua minaccia, la mia è più veloce o più forzata?». Una minaccia di matto o uno scacco può valere più del materiale e ribaltare una posizione peggiore.",
-        "Il cavallo in e3 è inchiodato e non può muoversi. Scegli la mossa tranquilla che aggiunge pressione invece di precipitarti.",
-        "Il cavallo in d4 attacca la tua torre in f3. Prima di salvare materiale, confrontalo con la minaccia più grande che puoi creare.",
-        "Hai meno materiale e Nero minaccia il tuo re. Trova la mossa d’attacco più veloce dell’attacco di Nero.",
-        "Nero ha appena avanzato il pedone f e ha indebolito la grande diagonale. Crea una minaccia che forza un’altra concessione.",
-        "Il re bianco è in f1 e la maggior parte dei suoi pezzi non è sviluppata. Porta nell’attacco il tuo ultimo pezzo inattivo.",
-        "La tua torre è attaccata. Qual è la prima domanda pratica?"
+        "Posizione critica: aggiungi attaccanti, pensa lì.",
+        "Inchiodali: aggiungi un terzo attaccante in silenzio.",
+        "Terzo attaccante aggiunto — il pezzo inchiodato cade."
       ],
       "why": {
-        "2": "Rae8 aggiunge un terzo attaccante al cavallo inchiodato. Bianco non può aggiungere abbastanza difensori, quindi Nero lo vince alla mossa successiva. Catturare subito è prematuro: …Rxe3 Rxe3 lascia Nero senza una continuazione vincente.",
-        "3": "Rh3 salva la torre con una minaccia di matto su h7. Nero deve bloccare con …Bh4, e Rxh4 vince la donna dopo …Qxh4 Qxh4. Ritirate ordinarie come Rg3 o Rd3 perdono tempo e lasciano Nero in una partita comoda.",
-        "4": "Qh2 minaccia Qh7 matto. L’attacco di Nero arriva una mossa troppo tardi, quindi …Qxc2+ forza solo un cambio, e dopo Kxc2 Bianco ha la qualità in più. Mosse difensive come Kb1 lasciano Nero continuare l’attacco.",
-        "5": "Qc3 forma una batteria con l’alfiere in b2 e minaccia Qg7 matto. Dopo …f6, c5 attacca l’alfiere in d6, e Nero non può tenere sia l’alfiere sia il pedone c6. Un tranquillo f4 lascerebbe Nero riorganizzarsi.",
-        "6": "Rae8 raddoppia le torri prima che Bianco possa districarsi. Dopo Nf3, …Re2 invade la seconda traversa, e d4 è risposto con …Bxd4. Prendere g4 con …Rxg4 è allettante ma più lento e lascia Bianco svilupparsi.",
-        "7": "Le minacce di materiale contano, ma una contro-minaccia più forte può renderle irrilevanti. Confronta prima le idee più forzate; se nessuna funziona, scegli la casa più sicura senza sprecare l’orologio."
-      },
-      "options": {
-        "7": [
-          "Ho una minaccia più forte del salvataggio della torre?",
-          "Quale casa è più sicura per la torre a lungo termine?",
-          "Posso dedicare più tempo a questa mossa per essere sicuro?"
-        ]
+        "1": "Rae8 aggiunge un terzo attaccante sul cavallo inchiodato e3; il Bianco non può aggiungere difensori, Rxe3 lo vince."
       }
     }
   }

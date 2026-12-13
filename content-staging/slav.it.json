@@ -4,180 +4,73 @@
       "title": "Slava: tieni il centro",
       "intro": "La Slava è la sorella della Caro-Kann contro 1.d4: …c6 sostiene …d5 senza chiudere l’alfiere chiaro. Impara la struttura, la sua libertà e il suo unico pedone debole.",
       "steps": [
-        "Il c4 bianco attacca il tuo pedone d5. …c6 risponde con una guardia del corpo: se arriva cxd5, riprendi con un pedone e conservi un punto forte centrale invece di indietreggiare.",
-        "Perché …c6 è di solito la scelta slava invece di …e6?",
-        "Il bivio principale. Il Nero può tenere con …e6, prendere con …dxc4, preparare …b5 con …a6 o giocare in fianchetto con …g6. Questo percorso si concentra sulle due idee più sistematiche: alfiere attivo e cattura ben calcolata.",
-        "Quando il Bianco sceglie la tranquilla e3, usa il tempo libero per …Af5. Poi l’alfiere vive fuori dalla catena, quindi …e6 diventa sviluppo solido e non una condanna a vita.",
+        "…c6 è la guardia del corpo: cxd5 riceve una ricattura di pedone, non deriva.",
         "Il Bianco ha appena giocato la tranquilla e3. Fai uscire l’alfiere prima di chiudere la catena.",
-        "La libertà dell’alfiere ha un prezzo: non difende più b7. La donna bianca in b3 colpisce quel pedone mentre c4 preme d5. Questo è il campanello d’allarme del giocatore slavo, non un motivo di panico.",
-        "Il Bianco pone una doppia domanda con Db3. Qual è la risposta più pulita?",
-        "Se il Bianco cambia presto, non chiamarla noiosa e non addormentarti. La simmetria nasconde una corsa: cavalli attivi, alfieri fuori dalle catene e pressione su b2 e b7 decidono chi prende l’iniziativa.",
-        "Ricostruisci la Slava tranquilla finché la donna bianca arriva in b3.",
-        "La donna bianca attacca b7 e la tensione centrale resta. Gioca la difesa attiva con la tua mano."
+        "La donna bianca attacca b7 e la tensione centrale resta. Gioca la difesa attiva con la tua mano.",
+        "…Db6 risponde a Db3: difendi attivamente."
       ],
       "why": {
-        "1": "…c6 e …e6 difendono d5, ma …e6 mura l’alfiere chiaro. Tutto il lusso della Slava è sviluppare prima quell’alfiere con attività. Il costo: …c6 occupa la casa naturale del cavallo di b8 e non sviluppa un pezzo.",
-        "4": "…Af5! è la mossa slava nella forma più pura. Poiché …e6 non è ancora stata giocata, l’alfiere raggiunge un posto attivo; solo dopo chiudi la struttura con …e6.",
-        "6": "…Db6! difende b7, affronta la donna bianca e mantiene la tensione centrale. Le mosse passive di sviluppo possono perdere b7 o cedere l’iniziativa. A volte la migliore difesa è sfidare l’attaccante di fronte.",
-        "9": "…Db6! difende b7, sfida la donna bianca e mantiene solido d5. La Slava risponde alla pressione con contropressione, non con passività."
+        "1": "…Af5! è la mossa slava nella forma più pura. Poiché …e6 non è ancora stata giocata, l’alfiere raggiunge un posto attivo; solo dopo chiudi la struttura con …e6.",
+        "2": "…Db6! difende b7, sfida la donna bianca e mantiene solido d5. La Slava risponde alla pressione con contropressione, non con passività."
       },
-      "options": {
-        "1": [
-          "Difende d5 mantenendo l’alfiere di c8 fuori dalla catena",
-          "Prepara un immediato …dxc4 e il mantenimento del pedone con …b5",
-          "Impedisce le inchiodature con Ab5 e tiene chiusa la colonna e per sicurezza"
-        ],
-        "6": [
-          "Qb6 — affrontare la donna e difendere b7",
-          "Nbd7 — sviluppare lasciando b7 instabile",
-          "e6 — chiudere la posizione e ignorare la donna"
-        ]
-      },
-      "notes": {
-        "8": {
-          "1": "Prendi prima il centro; ogni decisione della Slava inizia qui.",
-          "3": "Difendi d5 senza bloccare il tuo alfiere chiaro.",
-          "5": "Sviluppa il cavallo e mantieni flessibile la tensione centrale.",
-          "7": "Usa la mossa tranquilla del Bianco per portare fuori prima l’alfiere."
-        }
-      },
-      "theirNotes": {
-        "8": {
-          "0": "Il bianco prende il centro e apre l’alfiere di case scure — solido ma lento ad attaccare; il tuo …d5 gli fa fronte.",
-          "2": "Il bianco attacca d5 con il gambetto di donna — ma lo stesso pedone c diventa un bersaglio; il tuo …c6 difende d5 senza bloccare l’alfiere.",
-          "4": "Il bianco sviluppa e controlla e5 — quieto, niente di minacciato; il tuo …Cf6 sviluppa e mantiene flessibile la tensione centrale.",
-          "6": "Il bianco sceglie un muro tranquillo invece della pressione su d5 — lento; il tuo …Af5 porta fuori l’alfiere per primo.",
-          "8": "Il bianco attacca b7 con un’uscita precoce di donna — sviluppo trascurato; la tua risposta contrattacca con contropressione, mai difesa passiva."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "slav-2": {
       "title": "Piani di rottura slava",
       "intro": "La Slava aperta non è avidità: …dxc4 è una liberazione calcolata della tensione. Impara quando …b5 è una vera risorsa, perché a4 è la risposta bianca e come svilupparti senza perdere il filo.",
       "steps": [
-        "…dxc4 non «vince» ancora un pedone. Libera la tensione centrale, costringe il Bianco a spendere tempo per recuperarlo e dà al Nero una maggioranza di pedoni sull’ala di donna da usare dopo aver completato lo sviluppo.",
-        "La spinta di Geller e4 è il sogno bianco: ampio centro e facile recupero del pedone c4. L’antidoto è la resistenza immediata sull’ala di donna — il Nero non deve ammirare quel centro nemmeno per una mossa.",
+        "…dxc4 non vince ancora un pedone: libera la tensione e compra una maggioranza.",
         "Il Bianco ha appena preso il centro con e4. Usa il pedone c4 come scudo del tuo ariete.",
-        "Il Bianco risponde a …dxc4 con a4. Cosa vuole impedire questa mossa?",
-        "Il copione corretto contro a4: prima esce l’alfiere, poi …e6, e quando il Bianco riprende non hai perso nulla. Sviluppa …Ab4 o …Cbd7, arrocca e usa poi le colonne semiaperte dell’ala di donna.",
-        "Nella Slava aperta, qual è il vero risultato di …dxc4?",
         "Il Bianco attacca il tuo pedone b5 con a4. Spingi la catena in avanti e scaccia il cavallo.",
-        "Ricostruisci la Slava Aperta finché appare il centro di Geller.",
-        "Il Bianco ha appena costruito il centro dei sogni. Rispondi con lo scudo di pedoni che hai provato."
+        "Il Bianco ha appena costruito il centro dei sogni. Rispondi con lo scudo di pedoni che hai provato.",
+        "Scudo di pedoni alzato: …b5 contro e4."
       ],
       "why": {
-        "2": "…b5! sostiene c4 e costringe il Bianco a calcolare ogni avanzata. e5 può essere incontrata da …Cd5, quando la massa di donna nera e il cavallo centrale compensano lo spazio bianco.",
-        "3": "a4 controlla b5 e prepara ad attaccarlo. Il Nero può ancora svilupparsi normalmente, ma dovrebbe di solito trattare c4 come temporaneo: costringere il Bianco a perdere tempo è già un successo.",
-        "5": "Conservare il pedone per avidità regala al Bianco un centro schiacciante. La Slava forte usa …dxc4 come arma di tempistica: il Bianco perde tempi, il Nero fa uscire l’alfiere, arrocca e torna a lottare per il centro.",
-        "6": "…b4! è la risorsa che trasforma la difesa in controgioco. Il cavallo bianco deve indietreggiare, il Nero guadagna spazio sull’ala di donna e …Aa6 può poi proteggere il pedone c4 da lontano.",
-        "8": "…b5! protegge c4 e chiede al Bianco di dimostrare il centro. Non stai accumulando materiale; compri tempo e spazio sul lato di donna."
+        "1": "…b5! sostiene c4 e costringe il Bianco a calcolare ogni avanzata. e5 può essere incontrata da …Cd5, quando la massa di donna nera e il cavallo centrale compensano lo spazio bianco.",
+        "2": "…b4! è la risorsa che trasforma la difesa in controgioco. Il cavallo bianco deve indietreggiare, il Nero guadagna spazio sull’ala di donna e …Aa6 può poi proteggere il pedone c4 da lontano.",
+        "3": "…b5! protegge c4 e chiede al Bianco di dimostrare il centro. Non stai accumulando materiale; compri tempo e spazio sul lato di donna."
       },
-      "options": {
-        "3": [
-          "…b5, la spinta che proteggerebbe c4",
-          "…Bf5, perché l’alfiere non ha più un cammino",
-          "L’arrocco, controllando l’ottava traversa"
-        ],
-        "5": [
-          "Far perdere tempo al Bianco per recuperare il pedone mentre il Nero si sviluppa attivamente",
-          "Tenere il pedone in più in c4 con …b5 così che il Bianco non recuperi mai il materiale",
-          "Aprire la colonna d perché la donna nera inizi subito a premere su d4"
-        ]
-      },
-      "notes": {
-        "7": {
-          "1": "Prendi prima il centro; ogni decisione della Slava inizia qui.",
-          "3": "Difendi d5 senza bloccare il tuo alfiere chiaro.",
-          "5": "Sviluppa il cavallo e mantieni flessibile la tensione centrale.",
-          "7": "Sciogli la tensione quando recuperare il pedone costa tempo al Bianco."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Il bianco prende il centro e apre l’alfiere di case scure — solido ma lento ad attaccare; il tuo …d5 gli fa fronte.",
-          "2": "Il bianco attacca d5 con il gambetto di donna — ma lo stesso pedone c diventa un bersaglio; il tuo …c6 difende d5 senza bloccare l’alfiere.",
-          "4": "Il bianco sviluppa e controlla e5 — quieto, niente di minacciato; il tuo …Cf6 sviluppa e mantiene flessibile la tensione centrale.",
-          "6": "Il bianco aggiunge pressione su d5 sviluppando — invita alla cattura; il tuo …dxc4 vince un pedone che costa tempo per recuperare.",
-          "8": "Il bianco prende tutto il centro in un colpo — il sogno Geller, ma sovraesteso; il tuo scudo …b5 gli chiede di dimostrarsi."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "slav-3": {
       "title": "Trappole e tattica slava",
       "intro": "La tattica slava nasce da ali di donna instabili e centri troppo estesi. Impara il salto di cavallo che caccia la donna bianca, la discreta risorsa dell’alfiere e il sacrificio centrale che squarcia e4.",
       "steps": [
-        "Nella Slava di cambio, Db3 sembra fastidiosa perché b7 è tenero. Ma la donna è entrata nel territorio di caccia del cavallo di c6. Rispondi attivamente alle uscite precoci di donna; non difendere passivamente per sempre.",
+        "Slava di scambio: rispondi a Db3 attivamente; Ca5 salta sulla donna.",
         "La donna bianca guarda b7. Saltale addosso prima che la pressione inizi.",
-        "Il Bianco ha riportato il cavallo fino a casa, ma c4 sembra ancora condannato perché l’alfiere di f1 può prenderlo. La risorsa nascosta è la protezione a distanza: un alfiere può difendere il pedone senza toccarlo.",
         "Proteggi il tuo pedone avanzato con una mossa tranquilla di alfiere.",
         "Il Bianco ha comunque preso c4. Mostra perché la tua guardia a distanza contava.",
         "Il Bianco ha costruito un ampio centro con e4 mentre il suo re è ancora al centro. Usa la sequenza tattica che lo squarcia.",
-        "Quale lezione tattica collega Db3, a4 e le catture bianche con e4?",
-        "Ricostruisci la Slava dello Scambio finché arriva Db3, poi ricorda il contraccolpo.",
-        "La donna è appena tornata in b3. Esercita il salto del cavallo finché diventa automatico."
+        "La donna è appena tornata in b3. Esercita il salto del cavallo finché diventa automatico.",
+        "…Ca5 automatico: le incursioni della donna muoiono giovani."
       ],
       "why": {
         "1": "…Ca5! attacca la donna e mira a c4. Il Bianco deve spendere una mossa per salvare la donna, e la pressione su b7 scompare prima di diventare reale.",
-        "3": "…Aa6! difende c4 sulla grande diagonale. Ora Axc4 perde semplicemente l’alfiere dopo …Axc4, quindi il Bianco deve spendere ancora più tempo a districarsi.",
-        "4": "…Axc4 vince l’alfiere. Il pedone non era mai davvero indifeso: era un’esca su una lunga diagonale. Così la Slava aperta punisce chi cattura prima e calcola dopo.",
-        "5": "Il sacrificio è temporaneo. …Axe4, …Cxe4 e …Dxd4 smantellano il centro; se il Bianco riprende incautamente il cavallo, …Dxe4+ lo recupera con scacco. Il punto è distruzione e attività, non un pezzo gratis.",
-        "6": "La Slava è una difesa di contrattacco. Quando il Bianco spende mosse su Db3, a4 o un ampio centro pedonale, chiedi cosa è diventato instabile: b2, il cavallo di c3, la casa c4 o il re al centro.",
-        "8": "…Ca5! è la risposta attiva: colpisci la donna prima che b7 diventi un vero problema. Contrattaccare presto è il modo in cui la Slava punisce le sortite di donna."
+        "2": "…Aa6! difende c4 sulla grande diagonale. Ora Axc4 perde semplicemente l’alfiere dopo …Axc4, quindi il Bianco deve spendere ancora più tempo a districarsi.",
+        "3": "…Bxc4 vince l’alfiere. Il pedone era esca su una lunga diagonale. È così che la Slava Aperta punisce chi cattura prima e calcola dopo.",
+        "4": "Il sacrificio è temporaneo: …Bxe4, …Cxe4 e …Dxd4 smantellano il centro e4; una ricattura distratta riceve …Dxe4+. Distruzione e attività, non un pezzo gratuito.",
+        "5": "…Ca5! è la risposta attiva: colpisci la donna prima che b7 diventi un vero problema. Contrattaccare presto è il modo in cui la Slava punisce le sortite di donna."
       },
-      "options": {
-        "6": [
-          "Ogni conquista di spazio o materiale costa tempo e lascia una casa instabile",
-          "Db3 e a4 mirano soprattutto a b7, quindi il Nero deve difenderlo passivamente",
-          "Lo spazio in più del Bianco compensa sempre i tempi spesi per ottenerlo"
-        ]
-      },
-      "notes": {
-        "7": {
-          "1": "Prendi prima il centro; ogni decisione della Slava inizia qui.",
-          "3": "Difendi d5 senza bloccare il tuo alfiere chiaro.",
-          "5": "Riprendi con il pedone e conserva un appoggio centrale.",
-          "7": "Sviluppa verso il centro; la simmetria non significa passività.",
-          "9": "Aggiungi pressione su d4 mentre completi lo sviluppo del lato di donna.",
-          "11": "L’alfiere esce comunque prima di …e6."
-        }
-      },
-      "theirNotes": {
-        "7": {
-          "0": "Il bianco prende il centro e apre l’alfiere di case scure — solido ma lento ad attaccare; il tuo …d5 gli fa fronte.",
-          "2": "Il bianco attacca d5 con il gambetto di donna — ma lo stesso pedone c diventa un bersaglio; il tuo …c6 difende d5 senza bloccare l’alfiere.",
-          "4": "Il bianco cambia, mirando a una morsa simmetrica tranquilla — rilascia tutta la tensione centrale; il tuo …cxd5 mantiene un punto d’appoggio.",
-          "6": "Il bianco sviluppa, pressando leggermente d5 — la simmetria richiede attività, non copia; il tuo …Cf6 sviluppa verso il centro.",
-          "8": "Il bianco piazza l’alfiere attivamente fuori dalla catena — pressione lenta; il tuo …Cc6 si accumula su d4 e completa lo sviluppo del lato di donna.",
-          "10": "Il bianco si solidifica in calma — senza mordente; il tuo …Af5 scappa ancora prima che …e6 lo chiuda dentro.",
-          "12": "Il bianco attacca il debole b7, entrando nel terreno di caccia del cavallo c6 — il tuo …Ca5 salta sulla donna prima che la pressione inizi."
-        }
-      }
+      "notes": {},
+      "theirNotes": {}
     },
     "slav-setup": {
       "title": "Costruisci la Slava dalla prima mossa",
       "intro": "Costruirai la difesa Slava con le tue mani: prima guidato, poi a memoria, poi contro le cinque configurazioni bianche che incontrerai davvero.",
       "steps": [
-        "Questa è la struttura Slava: d5 protetto da c6, alfiere chiaro fuori, cattura in c4 al momento giusto, pezzi sviluppati e re al sicuro. Ora costruiscila tu.",
+        "Struttura slava: d5 guardato da c6, alfiere fuori, re al sicuro.",
         "Contro la linea principale con Cc3, segui le frecce e costruisci la Slava Aperta.",
         "Ora ricostruisci la Slava Aperta principale a memoria.",
-        "Perché …Af5 viene prima di …e6 nella Slava?",
         "Il Bianco sceglie la tranquilla e3. Segui le frecce: alfiere fuori, muro, sviluppo attivo.",
         "La struttura contro la tranquilla e3, a memoria.",
         "Il Bianco scambia presto. A memoria: simmetria, ma mai passività.",
         "Il Bianco prova Dc2. A memoria: fai perdere tempo alla donna, poi sviluppa attivamente.",
         "Il Bianco rimanda c4. A memoria: libera l’alfiere, poi rispondi a c4 con …c6.",
-        "Hai costruito la Slava in cinque modi. Le costanti sono …d5, la guardia c6 e l’alfiere fuori prima di …e6; l’abilità è scegliere quando …dxc4 è un’arma di tempismo e non avidità."
+        "Costanti: …d5, guardia del corpo …c6, alfiere fuori prima di …e6."
       ],
-      "why": {
-        "3": "Questo ordine è la ricompensa della Slava. Prima sviluppa l’alfiere attivo, poi gioca …e6; invertilo e il tuo miglior pezzo minore diventa spettatore."
-      },
-      "options": {
-        "3": [
-          "Perché …e6 intrappolerebbe l’alfiere dietro i propri pedoni",
-          "Perché …Af5 prima serve a fermare l’idea Db3 del Bianco",
-          "Perché …Af5 controlla e4, e questo da solo risolve il centro"
-        ]
-      },
+      "why": {},
       "notes": {
         "1": {
           "1": "Prendi prima il centro; ogni decisione della Slava inizia qui.",
@@ -199,6 +92,15 @@
           "13": "Inchioda il cavallo e completa lo sviluppo con pressione, senza avidità.",
           "15": "Arrocca: il re è al sicuro e la maggioranza sul lato di donna sarà un piano futuro."
         },
+        "3": {
+          "1": "Prendi prima il centro; ogni decisione della Slava inizia qui.",
+          "3": "Difendi d5 senza bloccare il tuo alfiere chiaro.",
+          "5": "Sviluppa il cavallo e mantieni flessibile la tensione centrale.",
+          "7": "Usa la mossa tranquilla del Bianco per portare fuori prima l’alfiere.",
+          "9": "Ora chiudi il muro; l’alfiere è già fuori.",
+          "11": "Sviluppa l’alfiere attivamente, verso il centro invece di nasconderlo in e7.",
+          "13": "Arrocca, poi scegli …Cbd7 e una rottura centrale."
+        },
         "4": {
           "1": "Prendi prima il centro; ogni decisione della Slava inizia qui.",
           "3": "Difendi d5 senza bloccare il tuo alfiere chiaro.",
@@ -211,22 +113,13 @@
         "5": {
           "1": "Prendi prima il centro; ogni decisione della Slava inizia qui.",
           "3": "Difendi d5 senza bloccare il tuo alfiere chiaro.",
-          "5": "Sviluppa il cavallo e mantieni flessibile la tensione centrale.",
-          "7": "Usa la mossa tranquilla del Bianco per portare fuori prima l’alfiere.",
-          "9": "Ora chiudi il muro; l’alfiere è già fuori.",
-          "11": "Sviluppa l’alfiere attivamente, verso il centro invece di nasconderlo in e7.",
-          "13": "Arrocca, poi scegli …Cbd7 e una rottura centrale."
-        },
-        "6": {
-          "1": "Prendi prima il centro; ogni decisione della Slava inizia qui.",
-          "3": "Difendi d5 senza bloccare il tuo alfiere chiaro.",
           "5": "Riprendi con il pedone e conserva un appoggio centrale.",
           "7": "Sviluppa verso il centro; la simmetria non significa passività.",
           "9": "Aggiungi pressione su d4 mentre completi lo sviluppo del lato di donna.",
           "11": "L’alfiere esce comunque prima di …e6.",
           "13": "Solo ora chiudi il muro e prepara …Ad6 o …Db6."
         },
-        "7": {
+        "6": {
           "1": "Prendi prima il centro; ogni decisione della Slava inizia qui.",
           "3": "Difendi d5 senza bloccare il tuo alfiere chiaro.",
           "5": "Sviluppa il cavallo e mantieni flessibile la tensione centrale.",
@@ -236,7 +129,7 @@
           "13": "Scegli la sicurezza: la donna in c4 rende …Ab4 meno utile.",
           "15": "Arrocca e usa poi la colonna c per il controgioco."
         },
-        "8": {
+        "7": {
           "1": "Prendi prima il centro; ogni decisione della Slava inizia qui.",
           "3": "Sviluppa il cavallo quando il Bianco rimanda c4.",
           "5": "La tranquilla e3 ti dà di nuovo tempo per liberare l’alfiere.",
@@ -267,6 +160,15 @@
           "12": "Il bianco recupera il pedone con l’alfiere sviluppato — ma b4 e la colonna c invitano al contropiede; il tuo …Ab4 inchioda con pressione.",
           "14": "Il bianco arrocca, compatto e sicuro — nessuna minaccia concreta; il tuo …O-O lo pareggia, la maggioranza sul lato di donna come piano futuro."
         },
+        "3": {
+          "0": "Il bianco prende il centro e apre l’alfiere di case scure — solido ma lento ad attaccare; il tuo …d5 gli fa fronte.",
+          "2": "Il bianco attacca d5 con il gambetto di donna — ma lo stesso pedone c diventa un bersaglio; il tuo …c6 difende d5 senza bloccare l’alfiere.",
+          "4": "Il bianco sviluppa e controlla e5 — quieto, niente di minacciato; il tuo …Cf6 sviluppa e mantiene flessibile la tensione centrale.",
+          "6": "Il bianco sceglie un muro tranquillo invece della pressione su d5 — lento; il tuo …Af5 porta fuori l’alfiere per primo.",
+          "8": "Il bianco sviluppa verso il centro — ancora nessuna minaccia su d5; il tuo …e6 chiude il muro con l’alfiere già fuori.",
+          "10": "Il bianco sviluppa modestamente, preparando l’arrocco — passivo; il tuo …Ad6 piazza l’alfiere attivamente, verso il centro.",
+          "12": "Il bianco arrocca verso una partita lenta di manovre — niente di forzato; il tuo …O-O arrocca a sua volta, poi …Cbd7 e una rottura centrale."
+        },
         "4": {
           "0": "Il bianco prende il centro e apre l’alfiere di case scure — solido ma lento ad attaccare; il tuo …d5 gli fa fronte.",
           "2": "Il bianco attacca d5 con il gambetto di donna — ma lo stesso pedone c diventa un bersaglio; il tuo …c6 difende d5 senza bloccare l’alfiere.",
@@ -279,22 +181,13 @@
         "5": {
           "0": "Il bianco prende il centro e apre l’alfiere di case scure — solido ma lento ad attaccare; il tuo …d5 gli fa fronte.",
           "2": "Il bianco attacca d5 con il gambetto di donna — ma lo stesso pedone c diventa un bersaglio; il tuo …c6 difende d5 senza bloccare l’alfiere.",
-          "4": "Il bianco sviluppa e controlla e5 — quieto, niente di minacciato; il tuo …Cf6 sviluppa e mantiene flessibile la tensione centrale.",
-          "6": "Il bianco sceglie un muro tranquillo invece della pressione su d5 — lento; il tuo …Af5 porta fuori l’alfiere per primo.",
-          "8": "Il bianco sviluppa verso il centro — ancora nessuna minaccia su d5; il tuo …e6 chiude il muro con l’alfiere già fuori.",
-          "10": "Il bianco sviluppa modestamente, preparando l’arrocco — passivo; il tuo …Ad6 piazza l’alfiere attivamente, verso il centro.",
-          "12": "Il bianco arrocca verso una partita lenta di manovre — niente di forzato; il tuo …O-O arrocca a sua volta, poi …Cbd7 e una rottura centrale."
-        },
-        "6": {
-          "0": "Il bianco prende il centro e apre l’alfiere di case scure — solido ma lento ad attaccare; il tuo …d5 gli fa fronte.",
-          "2": "Il bianco attacca d5 con il gambetto di donna — ma lo stesso pedone c diventa un bersaglio; il tuo …c6 difende d5 senza bloccare l’alfiere.",
           "4": "Il bianco cambia, mirando a una morsa simmetrica tranquilla — rilascia tutta la tensione centrale; il tuo …cxd5 mantiene un punto d’appoggio.",
           "6": "Il bianco sviluppa, pressando leggermente d5 — la simmetria richiede attività, non copia; il tuo …Cf6 sviluppa verso il centro.",
           "8": "Il bianco piazza l’alfiere attivamente fuori dalla catena — pressione lenta; il tuo …Cc6 si accumula su d4 e completa lo sviluppo del lato di donna.",
           "10": "Il bianco si solidifica in calma — senza mordente; il tuo …Af5 scappa ancora prima che …e6 lo chiuda dentro.",
           "12": "Il bianco sviluppa l’ultimo cavallo, controllando e5 — ancora nessuna minaccia; il tuo …e6 chiude il muro e prepara …Ad6 o …Db6."
         },
-        "7": {
+        "6": {
           "0": "Il bianco prende il centro e apre l’alfiere di case scure — solido ma lento ad attaccare; il tuo …d5 gli fa fronte.",
           "2": "Il bianco attacca d5 con il gambetto di donna — ma lo stesso pedone c diventa un bersaglio; il tuo …c6 difende d5 senza bloccare l’alfiere.",
           "4": "Il bianco sviluppa e controlla e5 — quieto, niente di minacciato; il tuo …Cf6 sviluppa e mantiene flessibile la tensione centrale.",
@@ -304,7 +197,7 @@
           "12": "Il bianco finalmente sviluppa e pressa d5 — nessuna vera minaccia; il tuo …Ae7 sceglie la sicurezza, perché la donna rende inutile …Ab4.",
           "14": "Il bianco completa lo sviluppo in calma — niente di forzato; il tuo …O-O arrocca e punta la colonna c per il contropiede."
         },
-        "8": {
+        "7": {
           "0": "Il bianco prende il centro e apre l’alfiere di case scure — solido ma lento ad attaccare; il tuo …d5 gli fa fronte.",
           "2": "Il bianco sviluppa flessibilmente, rimandando c4 — meno pressione immediata; il tuo …Cf6 sviluppa e aspetta che il bianco si impegni.",
           "4": "Il bianco sceglie un muro tranquillo invece della pressione su d5 — lento; il tuo …Af5 porta fuori l’alfiere per primo.",
