@@ -1,12 +1,12 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { ArrowCounterClockwise } from '@phosphor-icons/react'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel, Skeleton } from '../../ui/kit'
 import { dailyPuzzle, getPuzzleRating, nextPuzzle, noPuzzleReason, recordAttempt, themeList, triedIn, type NoPuzzleReason, type Puzzle } from './puzzlesData'
 import { usePuzzle } from './usePuzzle'
-import { PuzzleStatus } from './TrainerStatus'
+import { StatusBlock } from './TrainerStatus'
+import { NoPuzzles } from './NoPuzzles'
 import { AnalyzeButton, PuzzleActions, PuzzleBoard } from './PuzzleBoard'
 
 export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
@@ -27,8 +27,11 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
   // the attempt guard: one result per puzzle shown (a puzzle served twice in a row is a new attempt)
   const recorded = useRef<string | null>(null)
   const shownId = useRef<string | null>(null)
+  /** bumped per puzzle shown or retried: a rating change that arrives late belongs to none of them */
+  const attempt = useRef(0)
 
   const load = useCallback(async () => {
+    attempt.current++
     setDelta(null)
     const r = await getPuzzleRating()
     setRating(r.rating)
@@ -51,6 +54,9 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
   }, [load])
 
   const retry = () => {
+    // the rating change belongs to the first try; a retry is practice and records nothing
+    attempt.current++
+    setDelta(null)
     setPuzzle((p) => (p ? { ...p } : p))
     setKey((k) => k + 1)
   }
@@ -59,41 +65,28 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
     onDone: async (solved) => {
       if (!puzzle || recorded.current === puzzle.id) return
       recorded.current = puzzle.id
+      const mine = attempt.current
       // the daily puzzle counts once: coming back to it later is practice
       if (daily && (await triedIn(puzzle.id, 'daily'))) return
       const before = rating ?? 0
       const after = await recordAttempt(puzzle, solved, daily ? 'daily' : theme ? 'theme' : 'rated', !daily, daily ? undefined : theme)
       if (after !== undefined) {
-        setDelta(after - before)
         setRating(after)
+        if (mine === attempt.current) setDelta(after - before)
       }
     },
   })
 
   const done = pz.status === 'solved' || pz.status === 'failed'
 
+  const title = daily ? t('puzzles.daily') : theme ? t(`themes.${theme}`, theme) : t('puzzles.rated')
+
   if (empty)
     return (
       <div className="mx-auto max-w-md p-6">
-        <Panel className="space-y-4 p-5">
-          <p className="text-fg-2">
-            {empty === 'offline' ? t('puzzles.offline') : empty === 'missing' ? t('puzzles.noData') : empty === 'none' ? t('puzzles.themeEmpty') : theme ? t('puzzles.themeExhausted') : t('puzzles.exhausted')}
-          </p>
-          <div className="flex flex-wrap gap-2">
-            {empty === 'exhausted' && !daily && (
-              <button className="btn btn-primary" onClick={setIncludeSeen}>
-                {t('puzzles.includePlayed')}
-              </button>
-            )}
-            {empty === 'offline' && (
-              <button className="btn btn-primary" onClick={() => void load()}>
-                <ArrowCounterClockwise size={20} weight="bold" /> {t('common.retry')}
-              </button>
-            )}
-            <button className="btn" onClick={() => nav('/puzzles')}>
-              {t('common.back')}
-            </button>
-          </div>
+        <Panel>
+          <h1 className="px-5 pt-5 text-lg font-extrabold">{title}</h1>
+          <NoPuzzles reason={empty} theme={theme} onRetry={() => void load()} onIncludePlayed={daily ? undefined : setIncludeSeen} />
         </Panel>
       </div>
     )
@@ -105,16 +98,14 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
         <Panel className="flex flex-col overflow-hidden">
           <div className="border-b border-line p-4">
             <div className="flex items-center gap-2">
-              <h1 className="text-lg font-extrabold">
-                {daily ? t('puzzles.daily') : theme ? t(`themes.${theme}`, theme) : t('puzzles.rated')}
-              </h1>
+              <h1 className="text-lg font-extrabold">{title}</h1>
               {rating !== null && !daily && (
                 <span className="tabular ml-auto rounded-md bg-panel-2 px-2.5 py-1 font-bold">
                   {rating}
                   {delta !== null && (
-                    <span className={`ml-1.5 ${delta >= 0 ? 'text-accent' : 'text-danger'}`}>
-                      {delta >= 0 ? '+' : ''}
-                      {delta}
+                    <span className={`ml-1.5 ${delta >= 0 ? 'text-win-text' : 'text-loss-text'}`}>
+                      {delta >= 0 ? '+' : '−'}
+                      {Math.abs(delta)}
                     </span>
                   )}
                 </span>
@@ -122,9 +113,7 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
             </div>
           </div>
 
-          <div className="flex min-h-[132px] items-center gap-3 p-4">
-            <PuzzleStatus status={pz.status} color={pz.solverColor} />
-          </div>
+          <StatusBlock status={pz.status} color={pz.solverColor} />
 
           {puzzle && done && (
             <p className="tabular px-4 pb-3 text-sm text-fg-3">
@@ -134,7 +123,12 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
             </p>
           )}
 
-          <PuzzleActions pz={pz} onNext={daily ? undefined : () => void load()} onRetry={retry}>
+          <PuzzleActions
+            pz={pz}
+            onNext={daily ? () => nav('/puzzles/rated') : () => void load()}
+            nextLabel={daily ? t('puzzles.more') : undefined}
+            onRetry={retry}
+          >
             <AnalyzeButton puzzle={puzzle} />
           </PuzzleActions>
         </Panel>

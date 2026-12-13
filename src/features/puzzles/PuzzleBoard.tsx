@@ -52,10 +52,10 @@ export function SolutionButton({ pz }: { pz: PuzzleState }) {
   )
 }
 
-export function RetryButton({ onClick, children }: { onClick: () => void; children?: ReactNode }) {
+export function RetryButton({ onClick, children, className = '' }: { onClick: () => void; children?: ReactNode; className?: string }) {
   const { t } = useTranslation()
   return (
-    <button className="btn" onClick={onClick}>
+    <button className={`btn ${className}`} onClick={onClick}>
       <ArrowCounterClockwise size={20} weight="bold" /> {children ?? t('puzzles.retry')}
     </button>
   )
@@ -76,14 +76,27 @@ export function AnalyzeButton({ puzzle }: { puzzle: Puzzle | null }) {
  * Hint and Solution while the puzzle runs; Next (when there is one), Retry and the screen's own
  * follow-up (`children`) once it is over.
  */
-export function PuzzleActions({ pz, onNext, onRetry, children }: { pz: PuzzleState; onNext?: () => void; onRetry: () => void; children: ReactNode }) {
+export function PuzzleActions({
+  pz,
+  onNext,
+  nextLabel,
+  onRetry,
+  children,
+}: {
+  pz: PuzzleState
+  onNext?: () => void
+  /** what Next does when it is not "next puzzle" (the last of a run leads on to more puzzles) */
+  nextLabel?: ReactNode
+  onRetry: () => void
+  children: ReactNode
+}) {
   const { t } = useTranslation()
   const done = pz.status === 'solved' || pz.status === 'failed'
   return (
     <ActionGrid>
       {done ? (
         <>
-          {onNext && <NextButton onClick={onNext}>{t('puzzles.next')}</NextButton>}
+          {onNext && <NextButton onClick={onNext}>{nextLabel ?? t('puzzles.next')}</NextButton>}
           <RetryButton onClick={onRetry} />
           {children}
         </>

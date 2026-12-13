@@ -5,11 +5,12 @@ import { X, Lightning, Fire, Trophy, CaretLeft, CaretRight, SkipForward } from '
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel, Skeleton } from '../../ui/kit'
-import { getPuzzleRating, runPuzzle, rushPuzzle, recordAttempt, themeList, type Puzzle } from './puzzlesData'
+import { getPuzzleRating, noPuzzleReason, runPuzzle, rushPuzzle, recordAttempt, themeList, type NoPuzzleReason, type Puzzle } from './puzzlesData'
 import { streakTarget } from './streak'
 import { usePuzzle } from './usePuzzle'
-import { PuzzleStatus } from './TrainerStatus'
-import { ActionGrid, AnalyzeButton, PuzzleBoard, RetryButton, SolutionButton } from './PuzzleBoard'
+import { PuzzleStatus, StatusBlock } from './TrainerStatus'
+import { NoPuzzles } from './NoPuzzles'
+import { ActionGrid, AnalyzeButton, HintButton, PuzzleBoard, RetryButton, SolutionButton } from './PuzzleBoard'
 import { formatClock } from '../../board/PlayerBar'
 import { kvGet, kvSet } from '../../db/db'
 import { play } from '../../chess/sounds'
@@ -38,6 +39,8 @@ function RushRun({ mode }: { mode: string }) {
   const maxStrikes = streak ? 1 : 3
   const [phase, setPhase] = useState<'ready' | 'running' | 'over'>('ready')
   const [puzzle, setPuzzle] = useState<Puzzle | null>(null)
+  /** why the first puzzle could not be picked: the run stays on its ready screen */
+  const [empty, setEmpty] = useState<NoPuzzleReason | null>(null)
   const [score, setScore] = useState(0)
   const [played, setPlayed] = useState<Played[]>([])
   const [left, setLeft] = useState(seconds * 1000)
@@ -76,14 +79,22 @@ function RushRun({ mode }: { mode: string }) {
   )
 
   const advance = useCallback(
-    async (n: number, currentScore: number) => {
+    async (n: number, currentScore: number, first = false) => {
       const p = streak ? await runPuzzle(streakTarget(streakBase.current, n), seen.current) : await rushPuzzle(n, seen.current)
       if (over.current) return
+      if (!p && first) {
+        // no connection or no cached puzzles: say why instead of ending a run that never began
+        over.current = true
+        setEmpty(await noPuzzleReason())
+        setPhase('ready')
+        return
+      }
       if (!p) {
         // nothing left to play (e.g. offline with no cached puzzles): end the run, keeping its score
         void end(currentScore)
         return
       }
+      if (first) play('start')
       seen.current.add(p.id)
       setPuzzle(p)
     },
@@ -100,10 +111,10 @@ function RushRun({ mode }: { mode: string }) {
     setRecord(false)
     setSkipped(false)
     setPuzzle(null)
+    setEmpty(null)
     setPhase('running')
-    play('start')
     if (streak) streakBase.current = (await getPuzzleRating()).rating
-    void advance(0, 0)
+    void advance(0, 0, true)
   }
 
   const skip = () => {
@@ -175,7 +186,7 @@ function RushRun({ mode }: { mode: string }) {
       side={
         <Panel className="overflow-hidden">
           <div className="flex items-center gap-2 border-b border-line p-4">
-            {streak ? <Fire size={22} weight="fill" className="text-warn" /> : <Lightning size={22} weight="fill" className="text-[#e3742f]" />}
+            {streak ? <Fire size={22} weight="fill" className="text-warn" /> : <Lightning size={22} weight="fill" className="text-warn" />}
             <h1 className="text-lg font-extrabold">
               {streak
                 ? t('puzzles.streakMode')
@@ -183,7 +194,9 @@ function RushRun({ mode }: { mode: string }) {
             </h1>
           </div>
 
-          {phase === 'ready' && (
+          {phase === 'ready' && empty && <NoPuzzles reason={empty} onRetry={() => void start()} />}
+
+          {phase === 'ready' && !empty && (
             <div className="p-5">
               <p className="mb-4 text-fg-2">{streak ? t('puzzles.streakSub') : t('puzzles.rushSub')}</p>
               <p className="tabular mb-4 text-fg-3">
@@ -240,19 +253,21 @@ function RushRun({ mode }: { mode: string }) {
 
           {phase === 'over' && reviewing && (
             <div>
-              <div className="flex min-h-[100px] items-center gap-3 p-4">
-                <PuzzleStatus status={rv.status} color={rv.solverColor} />
-              </div>
-              <p className="tabular px-4 pb-3 text-sm text-fg-3">
-                {t('puzzles.puzzleRating', { rating: reviewing.rating })}
-                {' · '}
-                {themeList(reviewing.themes, t)}
-              </p>
+              <StatusBlock status={rv.status} color={rv.solverColor} />
+              {/* what the puzzle is gives it away, so it waits until the puzzle is over */}
+              {(rv.status === 'solved' || rv.status === 'failed') && (
+                <p className="tabular px-4 pb-3 text-sm text-fg-3">
+                  {t('puzzles.puzzleRating', { rating: reviewing.rating })}
+                  {' · '}
+                  {themeList(reviewing.themes, t, 4)}
+                </p>
+              )}
               <ActionGrid>
+                <HintButton onClick={rv.hint} disabled={rv.status !== 'playing'} />
                 <SolutionButton pz={rv} />
                 <RetryButton onClick={() => openReview(reviewing)} />
                 <AnalyzeButton puzzle={reviewing} />
-                <button className="btn" onClick={() => setReviewing(null)}>
+                <button className="btn col-span-2" onClick={() => setReviewing(null)}>
                   <CaretLeft size={20} weight="bold" /> {t('puzzles.results')}
                 </button>
               </ActionGrid>
@@ -262,7 +277,7 @@ function RushRun({ mode }: { mode: string }) {
           {phase === 'over' && !reviewing && (
             <>
               <div className="pop p-5 text-center">
-                <Trophy size={40} weight="fill" className="mx-auto text-[#e3742f]" />
+                <Trophy size={40} weight="fill" className="mx-auto text-warn" />
                 <div className="mt-2 text-base font-bold text-fg-2">{streak ? t('puzzles.streakOver') : t('puzzles.rushOver')}</div>
                 <div className="tabular text-display font-extrabold leading-tight">{score}</div>
                 {record ? (

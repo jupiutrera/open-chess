@@ -19,7 +19,7 @@ describe('mistakesFromGame', () => {
     } as unknown as GameRow
     const [p, ...rest] = mistakesFromGame(game)
     expect(rest).toHaveLength(0)
-    expect(p).toMatchObject({ id: 'm:g1:6', moves: ['f1c4', 'g8f6'], opponent: 'Bot', quality: 'mistake' })
+    expect(p).toMatchObject({ id: 'm:g1:6', ply: 6, moves: ['f1c4', 'g8f6'], opponent: 'Bot', quality: 'mistake' })
     expect(p.fen.split(' ')[1]).toBe('w')
   })
   it('ignores games without a review or a known side', () => {
