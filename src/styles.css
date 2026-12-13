@@ -286,9 +286,36 @@ h1[tabindex='-1']:focus,
 /* The one scroll container of every route. The bottom bar covers its last 56px on phones:
    the padding keeps content above it and scroll-padding keeps focused controls out from under it. */
 .app-main {
+  position: relative;
+  isolation: isolate;
   scrollbar-gutter: stable;
   padding-bottom: calc(var(--bottom-nav) + var(--inset-bottom));
   scroll-padding-bottom: calc(var(--bottom-nav) + var(--inset-bottom) + 8px);
+}
+.app-main::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background: radial-gradient(
+    360px circle at var(--pointer-x, -100vw) var(--pointer-y, -100vh),
+    color-mix(in srgb, var(--accent) 8%, transparent),
+    transparent 74%
+  );
+  content: '';
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 180ms ease-out;
+}
+.app-main[data-pointer-glow]::before {
+  opacity: 1;
+}
+[data-pointer-tilt] {
+  transform-style: preserve-3d;
+  transition: transform 140ms var(--ease-out);
+}
+[data-pointer-tilt][data-pointer-active] {
+  transform: perspective(900px) rotateX(var(--tilt-y)) rotateY(var(--tilt-x));
+  will-change: transform;
 }
 .app-main:focus {
   outline: none;
