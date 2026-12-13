@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.15.1](https://github.com/jupiutrera/open-chess/compare/v0.15.0...v0.15.1) (2026-12-13)
+
+
+### Bug fixes
+
+* A board set up with any number of pieces can be saved and played against a bot ([#103](https://github.com/jupiutrera/open-chess/issues/103)) ([aa5f8ec](https://github.com/jupiutrera/open-chess/commit/aa5f8ec452fac6a0d916486058e6076664546f3e))
+
 ## [0.15.0](https://github.com/jupiutrera/open-chess/compare/v0.14.0...v0.15.0) (2026-12-13)
 
 
