@@ -121,7 +121,8 @@ test('a league game is rated, without help, and lands in the history', async ({ 
   await expect(page.getByTestId('rating-change')).toContainText('1400 →')
 
   await page.goto('/#/league')
-  await expect(page.getByText('Loss', { exact: true })).toBeVisible()
+  // a loss reads in the result colour with its glyph, as everywhere else
+  await expect(page.getByText('Loss', { exact: true })).toHaveClass(/text-loss-text/)
   await expect(page.getByRole('button', { name: 'Rematch' })).toBeVisible()
 })
 
@@ -139,11 +140,11 @@ const PAGES: [string, RegExp | null][] = [
   ['/puzzles/rated', /Rated puzzles/],
   ['/puzzles/mistakes', /^Your mistakes$/],
   ['/openings', /Openings/],
-  ['/lessons', /^Lessons$/],
+  ['/lessons', /^Learn$/],
   ['/lessons/forks', /./],
-  ['/analysis', /Analysis board/],
-  ['/games', /Your games/],
-  ['/import', /Import games/],
+  ['/analysis', /^Analysis$/],
+  ['/games', /^Games$/],
+  ['/import', /^Import$/],
   ['/profile', /^Profile$/],
   ['/settings', /^Settings$/],
 ]

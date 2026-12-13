@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db, put, softDelete, type GameRow } from '../../db/db'
-import { EmptyState, PageHeader, Panel, Segmented, SkeletonRows, focusPageHeading, toast } from '../../ui/kit'
+import { EmptyState, PageHeader, Panel, Segmented, ShowMore, SkeletonRows, focusPageHeading, toast } from '../../ui/kit'
 import { useUrlRecord } from '../../ui/useUrlState'
 import { DownloadSimple, MagnifyingGlass } from '@phosphor-icons/react'
 import { GameRowItem } from './GameRowItem'
@@ -81,7 +81,7 @@ export default function Games() {
   return (
     <div className="mx-auto max-w-4xl pb-8">
       <PageHeader
-        title={t('games.title')}
+        title={t('nav.games')}
         right={
           games?.length ? (
             <button className="btn" aria-label={total !== undefined ? t('games.exportCount', { count: total }) : t('review.exportPgn')} onClick={() => void exportPgn()}>
@@ -183,13 +183,7 @@ export default function Games() {
           <div className="divide-y divide-line">
             {games ? games.map((g) => <GameRowItem key={g.id} game={g} onDelete={() => void remove(g)} />) : <SkeletonRows count={6} />}
           </div>
-          {more && (
-            <div className="border-t border-line p-3 text-center">
-              <button className="btn" onClick={() => setLimit((n) => n + PAGE)}>
-                {t('games.loadMore')}
-              </button>
-            </div>
-          )}
+          {more && <ShowMore onClick={() => setLimit((n) => n + PAGE)}>{t('games.loadMore')}</ShowMore>}
         </Panel>
       </div>
     </div>

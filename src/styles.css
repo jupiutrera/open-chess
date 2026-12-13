@@ -240,6 +240,12 @@ body {
   outline-offset: 2px;
 }
 
+/* a link that fills a row of a list inside an overflow-hidden panel: its ring is drawn inside, so the panel cannot clip it.
+   Unlayered like the rule above, because a utility class (layered) would lose to it */
+.row-link:focus-visible {
+  outline-offset: -2px;
+}
+
 /* headings and dialogs take focus programmatically (navigation, focus trap); they aren't controls, so no ring */
 h1[tabindex='-1']:focus,
 [role='dialog']:focus {

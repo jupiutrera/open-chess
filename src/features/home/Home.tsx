@@ -1,11 +1,11 @@
-import { useEffect, useState, type ReactNode } from 'react'
+import { useCallback, useEffect, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { CaretRight, DownloadSimple, GithubLogo } from '@phosphor-icons/react'
+import { DownloadSimple, GithubLogo } from '@phosphor-icons/react'
 import { PieceIcon } from '../../board/PieceIcon'
 import { Board } from '../../board/Board'
-import { EmptyState, LinkCard, LinkRow, Panel, Skeleton, SkeletonRows, SkeletonText, useNow } from '../../ui/kit'
+import { EmptyState, ErrorNotice, LinkCard, LinkRow, Panel, RowChevron, SectionTitle, Skeleton, SkeletonRows, SkeletonText, useNow } from '../../ui/kit'
 import { Logo } from '../../ui/Logo'
 import { db, kvGet } from '../../db/db'
 import { gamesSince, useRecentGames } from '../../db/games'
@@ -42,7 +42,7 @@ export function Home() {
   const [daily, setDaily] = useState<{ p: Puzzle; fen: string; color: Side } | null>(null)
   const [dailyFailed, setDailyFailed] = useState(false)
 
-  useEffect(() => {
+  const loadDaily = useCallback(() => {
     void dailyPuzzle()
       .then((p) => {
         if (!p) return setDailyFailed(true)
@@ -51,6 +51,7 @@ export function Home() {
       // offline before the puzzles were ever cached
       .catch(() => setDailyFailed(true))
   }, [])
+  useEffect(loadDaily, [loadDaily])
 
   const last = games?.[0]
   // undefined while loading: the tile waits rather than flashing the call to start
@@ -110,13 +111,13 @@ export function Home() {
 
           <Panel className="overflow-hidden">
             <div className="flex items-center justify-between border-b border-line px-4 py-3">
-              <h2 className="font-extrabold">{t('home.recent')}</h2>
+              <SectionTitle>{t('home.recent')}</SectionTitle>
               <Link to="/games" className="text-ui font-semibold text-fg-3 hover:text-fg">
                 {t('nav.games')}
               </Link>
             </div>
             {games && games.length === 0 ? (
-              <EmptyState text={t('home.noGames')} className="p-4">
+              <EmptyState text={t('home.noGames')}>
                 <Link to="/play" className="btn btn-primary">
                   {t('nav.play')}
                 </Link>
@@ -131,23 +132,29 @@ export function Home() {
         </div>
 
         <div className="grid content-start gap-3">
-          <div className={CARD_ITEM}>
-            <LinkCard to="/puzzles/daily" className="overflow-hidden">
-              <div className="flex items-center justify-between gap-2 px-4 py-3">
-                <h2 className="font-extrabold">{t('home.dailyPuzzle')}</h2>
-                {daily && <span className="tabular text-sm text-fg-3">{t('home.ratingValue', { rating: daily.p.rating })}</span>}
-              </div>
-              <div className="px-3 pb-3">
-                {daily ? (
-                  <Board fen={daily.fen} orientation={daily.color} />
-                ) : dailyFailed ? (
-                  <div className="grid aspect-square w-full place-items-center rounded bg-panel-2 p-4 text-center text-ui text-fg-3">{t('common.offline')}</div>
-                ) : (
-                  <Skeleton className="aspect-square w-full rounded" />
-                )}
-              </div>
-            </LinkCard>
-          </div>
+          {dailyFailed ? (
+            // not a link: Retry is a button, and a button cannot sit inside a link
+            <Panel className="p-4">
+              <SectionTitle className="mb-3">{t('home.dailyPuzzle')}</SectionTitle>
+              <ErrorNotice
+                text={t('puzzles.offline')}
+                onRetry={() => {
+                  setDailyFailed(false)
+                  loadDaily()
+                }}
+              />
+            </Panel>
+          ) : (
+            <div className={CARD_ITEM}>
+              <LinkCard to="/puzzles/daily" className="overflow-hidden">
+                <div className="flex items-center justify-between gap-2 px-4 py-3">
+                  <SectionTitle>{t('home.dailyPuzzle')}</SectionTitle>
+                  {daily && <span className="tabular text-sm text-fg-3">{t('home.ratingValue', { rating: daily.p.rating })}</span>}
+                </div>
+                <div className="px-3 pb-3">{daily ? <Board fen={daily.fen} orientation={daily.color} /> : <Skeleton className="aspect-square w-full rounded" />}</div>
+              </LinkCard>
+            </div>
+          )}
           <p className="px-1 text-sm text-fg-3">
             {t('home.openSource')}{' '}
             <a href={REPO_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 font-semibold text-fg-2 underline underline-offset-2 hover:text-fg">
@@ -188,12 +195,12 @@ function Tile({ to, title, sub }: { to: string; title: string; sub?: string }) {
 function Row({ to, title, sub, truncate = false }: { to: string; title: string; sub: ReactNode; truncate?: boolean }) {
   return (
     <li>
-      <Link to={to} className="flex items-center gap-3 px-4 py-3 hover:bg-raise focus-visible:-outline-offset-2!">
+      <Link to={to} className="row-link flex items-center gap-3 px-4 py-3 hover:bg-raise">
         <span className="min-w-0 flex-1">
           <span className="block text-ui font-semibold">{title}</span>
           <span className={`block text-sm text-fg-3 ${truncate ? 'truncate' : 'text-pretty'}`}>{sub}</span>
         </span>
-        <CaretRight size={20} className="shrink-0 text-fg-3" aria-hidden />
+        <RowChevron />
       </Link>
     </li>
   )

@@ -4,7 +4,6 @@ import { Trans, useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import {
   ArrowsClockwise,
-  CaretRight,
   CircleNotch,
   DownloadSimple,
   EnvelopeSimple,
@@ -15,7 +14,7 @@ import {
   UploadSimple,
   WarningCircle,
 } from '@phosphor-icons/react'
-import { EmptyState, LinkRow, PageHeader, Panel, Skeleton, SkeletonText, TimeAgo, toast, timeAgo } from '../../ui/kit'
+import { EmptyState, LinkRow, PageHeader, Panel, RowChevron, SectionTitle, Skeleton, SkeletonText, TimeAgo, toast, timeAgo } from '../../ui/kit'
 import { db, kvGet } from '../../db/db'
 import { botGames } from '../../db/games'
 import { getPuzzleRating } from '../puzzles/puzzlesData'
@@ -205,7 +204,7 @@ export default function Profile() {
         />
 
         <Panel className="p-4">
-          <h2 className="mb-3 font-extrabold">{t('profile.puzzleRatingHistory')}</h2>
+          <SectionTitle className="mb-3">{t('profile.puzzleRatingHistory')}</SectionTitle>
           {!data ? (
             <Skeleton className="h-40 rounded-ui" />
           ) : data.history.length > 1 ? (
@@ -231,7 +230,7 @@ export default function Profile() {
 
         {data && hasResults && (
           <Panel className="overflow-hidden">
-            <h2 className="border-b border-line px-4 py-3 font-extrabold">{t('profile.results')}</h2>
+            <SectionTitle className="border-b border-line px-4 py-3">{t('profile.results')}</SectionTitle>
             <table className="w-full text-ui">
               <thead>
                 <tr className="text-left text-xs font-bold text-fg-3">
@@ -257,7 +256,7 @@ export default function Profile() {
 
         {data && data.vsBots.length > 0 && (
           <Panel className="overflow-hidden">
-            <h2 className="border-b border-line px-4 py-3 font-extrabold">{t('profile.vsBots')}</h2>
+            <SectionTitle className="border-b border-line px-4 py-3">{t('profile.vsBots')}</SectionTitle>
             <table className="w-full text-ui">
               <thead>
                 <tr className="text-left text-xs font-bold text-fg-3">
@@ -287,7 +286,7 @@ export default function Profile() {
 
         {data && data.openings.length > 0 && (
           <Panel className="overflow-hidden">
-            <h2 className="border-b border-line px-4 py-3 font-extrabold">{t('profile.byOpening')}</h2>
+            <SectionTitle className="border-b border-line px-4 py-3">{t('profile.byOpening')}</SectionTitle>
             <table className="w-full text-ui">
               <thead>
                 <tr className="text-left text-xs font-bold text-fg-3">
@@ -327,10 +326,10 @@ export default function Profile() {
 /** One of the two ratings: the big number, its name, and the screen where it moves. */
 function RatingBlock({ to, label, value, sub }: { to: string; label: string; value: string | undefined; sub?: string }) {
   return (
-    <Link to={to} className="group relative block p-4 hover:bg-raise">
+    <Link to={to} className="row-link group relative block p-4 hover:bg-raise">
       <span className="flex items-center justify-between gap-2 text-sm font-bold text-fg-3">
         {label}
-        <CaretRight size={18} className="shrink-0" aria-hidden />
+        <RowChevron />
       </span>
       <span className="tabular mt-1 block text-display leading-none font-extrabold">{value ?? <SkeletonText width="3ch" />}</span>
       {sub && <span className="mt-2 block text-sm text-fg-2 text-pretty">{sub}</span>}
@@ -442,7 +441,7 @@ function SyncPanel({ lang }: { lang: string }) {
 
   return (
     <Panel className="p-4">
-      <h2 className="mb-2 font-extrabold">{t('profile.sync')}</h2>
+      <SectionTitle className="mb-2">{t('profile.sync')}</SectionTitle>
       {user ? (
         <div className="grid gap-3">
           <p className="text-ui text-fg-2 [overflow-wrap:anywhere]">{t('profile.signedAs', { email: user.email })}</p>
@@ -550,9 +549,9 @@ function BackupPanel() {
   return (
     <Panel className="p-4">
       <div id="backup" className="scroll-mt-4">
-        <h2 className="mb-3 font-extrabold outline-none" tabIndex={-1}>
+        <SectionTitle className="mb-3 outline-none" tabIndex={-1}>
           {t('profile.backup')}
-        </h2>
+        </SectionTitle>
         <div className="flex flex-wrap gap-2">
           <button className="btn" onClick={() => void download()}>
             <DownloadSimple size={18} weight="bold" /> {t('profile.export')}

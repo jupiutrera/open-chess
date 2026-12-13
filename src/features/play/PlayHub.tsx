@@ -17,7 +17,7 @@ import { TimeControlPicker } from './TimeControlPicker'
 import { timeControl } from './timeControl'
 import { BotAvatar } from './BotAvatar'
 import { PLAY_TABS, readPlaySetup, rememberPlaySetup, type PlayTab } from './playSetup'
-import { PageHeader, Panel, Segmented, Sheet } from '../../ui/kit'
+import { EmptyState, PageHeader, Panel, Segmented, Sheet } from '../../ui/kit'
 import { useUrlState } from '../../ui/useUrlState'
 import { AssistToggles } from './AssistToggles'
 import { Board } from '../../board/Board'
@@ -239,7 +239,13 @@ export default function PlayHub() {
           <BotGrid selected={selected} onSelect={select} />
         ) : tab === 'clones' ? (
           <div className="space-y-1">
-            {cloneBots.length === 0 && cloneRows && <p className="p-1 text-ui text-fg-2">{t('clone.emptyHub')}</p>}
+            {cloneBots.length === 0 && cloneRows && (
+              <EmptyState icon={<UsersThree size={28} weight="bold" />} text={t('clone.emptyHub')}>
+                <Link to="/clones" className="btn btn-primary">
+                  <UsersThree size={20} weight="bold" /> {t('clone.create')}
+                </Link>
+              </EmptyState>
+            )}
             {cloneBots.map((b) => (
               <BotRow
                 key={b.id}
@@ -255,9 +261,11 @@ export default function PlayHub() {
                 tabularDetail
               />
             ))}
-            <Link to="/clones" className="btn mt-2 w-full">
-              <UsersThree size={20} weight="bold" /> {t(cloneBots.length ? 'clone.manage' : 'clone.create')}
-            </Link>
+            {cloneBots.length > 0 && (
+              <Link to="/clones" className="btn mt-2 w-full">
+                <UsersThree size={20} weight="bold" /> {t('clone.manage')}
+              </Link>
+            )}
           </div>
         ) : (
           // challenge names are long and the rule is the point: a list, never truncated

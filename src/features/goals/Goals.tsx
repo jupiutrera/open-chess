@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { CaretRight, CheckCircle, Fire, Medal } from '@phosphor-icons/react'
-import { PageHeader, Panel, ProgressBar, SkeletonText, useNow } from '../../ui/kit'
+import { CheckCircle, Fire, Medal } from '@phosphor-icons/react'
+import { PageHeader, Panel, ProgressBar, RowChevron, SectionTitle, SkeletonText, useNow } from '../../ui/kit'
 import { db } from '../../db/db'
 import { botGames } from '../../db/games'
 import { useSettings } from '../../settings'
@@ -39,8 +39,8 @@ export default function Goals() {
           <>
             <section>
               <div className="mb-2 flex items-center justify-between gap-2">
-                <h2 className="text-lg font-extrabold">{t('goals.today')}</h2>
-                <span className={`flex items-center gap-1.5 text-ui font-bold ${progress.streak ? 'text-[var(--accent-mark,var(--win-text))]' : 'text-fg-3'}`}>
+                <SectionTitle>{t('goals.today')}</SectionTitle>
+                <span className={`flex items-center gap-1.5 text-ui font-bold ${progress.streak ? 'text-accent-mark' : 'text-fg-3'}`}>
                   <Fire size={20} weight="fill" aria-hidden="true" />
                   {t('goals.streak', { count: progress.streak })}
                 </span>
@@ -49,17 +49,17 @@ export default function Goals() {
                 {GOAL_IDS.map((id) => {
                   const have = Math.min(progress.today.counts[id], GOALS[id])
                   return (
-                    <Link key={id} to={WHERE[id]} className="block px-4 py-3 transition-colors duration-150 hover:bg-raise">
+                    <Link key={id} to={WHERE[id]} className="row-link block px-4 py-3 hover:bg-raise">
                       <div className="flex items-center gap-3">
                         <span className="min-w-0 flex-1 font-bold">{t(`goals.goal.${id}`, { n: GOALS[id] })}</span>
                         {have >= GOALS[id] ? (
-                          <CheckCircle size={22} weight="fill" className="shrink-0 text-[var(--accent-mark,var(--win-text))]" aria-label={t('training.dayDone')} />
+                          <CheckCircle size={22} weight="fill" className="shrink-0 text-accent-mark" role="img" aria-label={t('training.dayDone')} />
                         ) : (
                           <span className="tabular shrink-0 text-sm text-fg-3">
                             {have} / {GOALS[id]}
                           </span>
                         )}
-                        <CaretRight size={18} className="shrink-0 text-fg-3" />
+                        <RowChevron />
                       </div>
                       <ProgressBar value={have} max={GOALS[id]} className="mt-2" />
                     </Link>
@@ -70,7 +70,7 @@ export default function Goals() {
             </section>
 
             <section>
-              <h2 className="mb-2 text-lg font-extrabold">{t('goals.week')}</h2>
+              <SectionTitle className="mb-2">{t('goals.week')}</SectionTitle>
               <Panel className="p-3">
                 <ol className="grid grid-cols-7 gap-1.5">
                   {progress.week.map((d) => (
@@ -81,7 +81,7 @@ export default function Goals() {
                       </span>
                       <span aria-hidden="true" className="flex gap-1">
                         {GOAL_IDS.map((id, i) => (
-                          <span key={id} className={`h-2 w-2 rounded-full ${i < d.met ? 'bg-[var(--accent-mark,var(--win-text))]' : 'border border-line-strong'}`} />
+                          <span key={id} className={`h-2 w-2 rounded-full ${i < d.met ? 'bg-accent-mark' : 'border border-line-strong'}`} />
                         ))}
                       </span>
                     </li>
@@ -91,12 +91,12 @@ export default function Goals() {
             </section>
 
             <section>
-              <h2 className="mb-2 text-lg font-extrabold">{t('goals.badges')}</h2>
+              <SectionTitle className="mb-2">{t('goals.badges')}</SectionTitle>
               <ul className="grid gap-3 sm:grid-cols-2">
                 {progress.badges.map((b) => (
                   <li key={b.id}>
                     <Panel className="flex h-full items-center gap-3 p-4">
-                      <Medal size={32} weight={b.earned ? 'fill' : 'regular'} className={`shrink-0 ${b.earned ? 'text-[var(--accent-mark,var(--win-text))]' : 'text-fg-3'}`} aria-hidden="true" />
+                      <Medal size={32} weight={b.earned ? 'fill' : 'regular'} className={`shrink-0 ${b.earned ? 'text-accent-mark' : 'text-fg-3'}`} aria-hidden="true" />
                       <span className="min-w-0 flex-1">
                         <span className={`block font-bold ${b.earned ? '' : 'text-fg-2'}`}>{t(`goals.badge.${b.id}`)}</span>
                         <span className="tabular block text-sm text-fg-3">{b.earned ? t('goals.earned') : `${b.have} / ${b.need}`}</span>

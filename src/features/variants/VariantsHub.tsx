@@ -1,7 +1,7 @@
 import { useMemo } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { PageHeader } from '../../ui/kit'
+import { PageHeader, SectionTitle } from '../../ui/kit'
 import { FAMILIES, VARIANTS, type Variant } from './catalog'
 import { parsePosition } from './fen'
 import { VariantBoard } from './VariantBoard'
@@ -12,16 +12,14 @@ export default function VariantsHub() {
   const { live, discard, sheet } = useVariantLive()
   return (
     <div className="mx-auto max-w-5xl pb-8">
-      <PageHeader title={t('variants.title')} back="/play" />
+      <PageHeader title={t('variants.title')} />
       <div className="grid gap-6 px-4 lg:px-6">
         <p className="-mt-1 max-w-[65ch] text-fg-2 text-pretty">{t('variants.intro')}</p>
         {live && <VariantResumeCard live={live} onDiscard={discard} />}
         {sheet}
         {FAMILIES.map((family) => (
           <section key={family} aria-labelledby={`family-${family}`}>
-            <h2 id={`family-${family}`} className="text-lg font-extrabold text-balance">
-              {t(`variants.family.${family}.name`)}
-            </h2>
+            <SectionTitle id={`family-${family}`}>{t(`variants.family.${family}.name`)}</SectionTitle>
             <p className="mb-3 text-ui text-fg-3 text-pretty">{t(`variants.family.${family}.hint`)}</p>
             {/* two columns: a family of five ends with a card as wide as the row instead of a lone one */}
             <ul role="list" className="grid gap-3 sm:grid-cols-2 sm:[&>li:last-child:nth-child(odd)]:col-span-2">
