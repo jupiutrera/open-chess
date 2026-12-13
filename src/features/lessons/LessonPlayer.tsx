@@ -7,7 +7,7 @@ import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel, toast } from '../../ui/kit'
 import { NotFound } from '../../ui/NotFound'
-import { LESSONS, type LessonStep } from './lessonData'
+import { LESSONS, nextLessonAfter, type LessonStep } from './lessonData'
 import { useSettings } from '../../settings'
 import { fenTurn, parseUci, playUci } from '../../chess/util'
 import { play, playMoveSound } from '../../chess/sounds'
@@ -174,8 +174,19 @@ export default function LessonPlayer() {
   const [lastMove, setLastMove] = useState<[string, string] | null>(null)
   const [practiceState, setState] = useState<State>('playing')
   const [highlights, setHighlights] = useState<Map<string, string> | undefined>()
+  /** continuation after a solved puzzle, encoded as fen + '|||' + last move uci, '' = none */
+  const [cont, setCont] = useState('')
 
   const solver = step ? fenTurn(step.fen) : 'w'
+  // the learner's side for this lesson, fixed across its explanation steps: the board must not
+  // flip just because the last teaching move handed the turn to the other side
+  let lessonView = lesson?.side ?? solver
+  if (!lesson?.side && lesson) {
+    for (const s of lesson.steps) {
+      if (s.kind === 'walk') { lessonView = s.side; break }
+      if (s.kind === 'puzzle' || s.kind === 'practice') { lessonView = fenTurn(s.fen); break }
+    }
+  }
 
   // scoring: mistakes and hints cost stars, undo never does — taking a move back is how learning works
   const errors = useRef({ mistakes: 0, hints: 0 })
@@ -202,6 +213,7 @@ export default function LessonPlayer() {
     setFen(step.fen)
     setLastMove(null)
     setHighlights(undefined)
+    setCont('')
     // a concept is read, not solved: it opens finished, with Next waiting
     setState(step.kind === 'concept' ? 'stepDone' : 'playing')
     setQuizPicks([])
@@ -269,6 +281,35 @@ export default function LessonPlayer() {
     } else if (pz.status !== 'wrong') wrongSeen.current = false
     // eslint-disable-next-line react-hooks/exhaustive-deps -- penalty is stable scoring logic
   }, [pz.status, line])
+  // after the teaching move lands, play the next few moves out so the explanation ends on a
+  // position that makes sense — a promotion nobody can simply take, the forced reply, the point proved.
+  // From a real game these are the moves that were played (`cont`); otherwise the engine's best.
+  useEffect(() => {
+    if (!line || pz.status !== 'solved') return
+    let live = true
+    const mine = round.current
+    void (async () => {
+      const c = new Chess(pz.fen)
+      for (let ply = 0; ply !== 3; ply++) {
+        if (c.isGameOver()) break
+        let u: string | undefined = line.cont?.[ply]
+        if (!u) {
+          const r = await sharedEngine().search(c.fen(), { movetime: 500 })
+          if (!live || mine !== round.current) return
+          u = r.bestmove ?? r.lines[0]?.pv[0]
+        }
+        if (!u) break
+        const m = c.move({ from: u.slice(0, 2), to: u.slice(2, 4), ...(u[4] ? { promotion: u[4] } : {}) })
+        if (!m) break
+        setCont(c.fen() + '|||' + m.from + m.to)
+        await new Promise((res) => setTimeout(res, 650))
+        if (!live || mine !== round.current) return
+      }
+    })()
+    return () => {
+      live = false
+    }
+  }, [line, pz.status, pz.fen])
   const walkStep = step?.kind === 'walk' ? step : null
   const wk = useWalk(walkStep, attempt, {
     onMiss: (m) => {
@@ -298,7 +339,9 @@ export default function LessonPlayer() {
   const variationCoach = useVariationCoach(walkStep && lesson.system ? lesson.system : null, walkFens, { passive: true })
 
   const board = line
-    ? pz
+    ? cont && state === 'stepDone'
+      ? { fen: cont.split('|||')[0], lastMove: cont.split('|||')[1] ? ([cont.split('|||')[1].slice(0, 2), cont.split('|||')[1].slice(2, 4)] as [string, string]) : pz.lastMove, highlights: pz.highlights }
+      : pz
     : walkStep
       ? { fen: wk.fen, lastMove: wk.lastMove, highlights: wk.highlights }
       : { fen, lastMove: step && (step.kind === 'concept' || step.kind === 'quiz') && step.before ? step.before : lastMove, highlights }
@@ -626,10 +669,7 @@ export default function LessonPlayer() {
     else setFinished(true)
   }
   nextRef.current = next
-  const teacherOf = (id: string) =>
-    id.startsWith('tal-school') ? 'tal' : (/^masterclass-(tal|kasparov|fischer|carlsen|hikaru|sindarov)-/.exec(id)?.[1] ?? null)
-  const myTeacher = teacherOf(lesson.id)
-  const nextLesson = myTeacher ? LESSONS.find((l, j) => j > idx && teacherOf(l.id) === myTeacher) : LESSONS[idx + 1]
+  const nextLesson = nextLessonAfter(lesson)
   /** jump to any step, forward or back — no gate: progress lives on one device, so knowing it is enough */
   const goTo = (i: number) => {
     setFinished(false)
@@ -662,7 +702,7 @@ export default function LessonPlayer() {
           <Board
             key={`${stepIdx}-${attempt}`}
             fen={board.fen}
-            orientation={step.kind === 'walk' ? step.side : step.kind === 'concept' || step.kind === 'quiz' ? (lesson.side ?? solver) : solver}
+            orientation={step.kind === 'walk' ? step.side : step.kind === 'concept' || step.kind === 'quiz' ? lessonView : solver}
             lastMove={board.lastMove}
             highlights={boardHighlights}
             shapes={shapes}
@@ -760,17 +800,17 @@ export default function LessonPlayer() {
                   ))}
                 </div>
                 <div className="mt-4 grid gap-2">
+                  {lessonItems(lesson).length > 0 && (
+                    <button className="btn btn-primary btn-lg" onClick={() => nav(`/practice/lesson/${lesson.id}`)} data-testid="finished-drills">
+                      {t('lessons.drillsNow')} <ArrowRight size={20} weight="bold" />
+                    </button>
+                  )}
                   <button className="btn btn-lg" onClick={() => goTo(lesson.steps.length - 1)} data-testid="review-last">
                     <ArrowUUpLeft size={20} weight="bold" /> {t('lessons.reviewLast')}
                   </button>
-                  {mistakes.length > 0 && (
-                    <button className="btn btn-lg border-2 border-danger/50 bg-danger/10 font-bold" onClick={() => nav(`/practice/lesson/${lesson.id}`)} data-testid="fix-again">
-                      {t('lessons.fix.waiting', { count: mistakes.length })} · {t('lessons.fix.start')}
-                    </button>
-                  )}
                   {nextLesson && (
                     <button
-                      className="btn btn-primary btn-lg"
+                      className="btn btn-lg"
                       onClick={() => {
                         setStepIdx(0)
                         setFinished(false)
@@ -782,7 +822,7 @@ export default function LessonPlayer() {
                   )}
                   {lesson.system && hasDrill(lesson.system) && (
                     <button
-                      className="btn btn-primary btn-lg"
+                      className="btn btn-lg"
                       onClick={() => {
                         // the setup and the first ideas drill the opening moves; the plans level the rest; traps the whole line
                         const lv = lesson.level ?? 1

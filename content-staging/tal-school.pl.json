@@ -2,24 +2,14 @@
   "lessons": {
     "tal-school-sacrifice": {
       "title": "Szkoła Tala: poświęcenie skoczka",
-      "intro": "Michaił Tal nie kalkulował jak maszyna. Tworzył komplikacje, których przeciwnik nie przetrwał — a jego poświęcenia trzymały się, bo geometria była właściwa. To jego mecz o mistrzostwo świata z Botwinnikiem, 1961.",
+      "intro": "Zasada Tala: król bez pól ucieczki jest wart więcej niż figura. Zobacz klatkę, potem ją otwórz.",
       "steps": [
-        "Zobacz, jak tu dotarliśmy. Botwinnik właśnie wziął pionka na e5 ruchem …Bxe5. Przed uderzeniem policz pola ucieczki czarnego króla — i to, kto kontroluje d7.",
-        "Król Botwinnika na b8 jest zamknięty przez własnego piona na b7 i wieżę na c8. Czarne właśnie wzięły piona na e5 ruchem …Bxe5. Ruch białych — najpierw policz pola ucieczki czarnego króla i to, kto kontroluje d7.",
-        "Ruch białych — Tal gra, 1961. Znajdź poświęcenie. Najpierw licz pola króla, potem materiał.",
-        "Logika: skoczek nigdy nie był celem — celem była droga pionka. Nxe5 odciąga wieżę na d4, Nd7+ wciąga gońca z e8 na d7, a cxd7! odzyskuje w pionka przechodniego na siódmej linii. Czarny król, nadal zamknięty przez piona na b7, nie może go zatrzymać. Poświęcenie jest zdrowe, gdy każda odpowiedź wroga traci coś poza oddaną figurą.",
-        "Co Tal tu zrozumiał, czego liczniki materiału nie widzą?"
+        "Czarny król jest zamknięty własnym pionkiem i wieżą. Policz jego pola ucieczki: prawie żadne.",
+        "Twój ruch. Poświęć skoczka — otwórz klatkę.",
+        "Pionek przeszły na siódmej linii. Król wciąż nie może wyjść. Na tym polega cała sztuczka."
       ],
       "why": {
-        "2": "Nxe5! Rxd4 Nd7+! Bxd7 cxd7! Wieża bierze na d4, szach skoczkiem odciąga gońca, a cxd7 zostawia pionka przechodniego na siódmej linii, podczas gdy czarny król wciąż jest zamknięty przez własne piony. Tal był figurę w plecy i wygrywał na odległość — królem, nie materiałem, płaci się w tej grze.",
-        "4": "Tal liczył pola ucieczki, nie punkty: gdy pion z c odzyskuje na d7, czarny król pozostaje zablokowany przez własnego piona na b7, a pion przechodni idzie naprzód. Poświęcenie, które łamie klatkę, samo się opłaca."
-      },
-      "options": {
-        "4": [
-          "Uwięziony król jest wart więcej niż figura — poświęć, by otworzyć jego klatkę",
-          "Poświęcenia działają tylko, gdy mate następuje natychmiast",
-          "Zawsze wymieniaj do równego materiału przed atakiem"
-        ]
+        "1": "Cxe5 odciąga wieżę. Cd7+ odciąga gońca. cxd7 — pionek biegnie do hetmana, gdy król wciąż jest w klatce."
       }
     }
   }

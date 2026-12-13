@@ -7,19 +7,10 @@
         "Regardez les derniers coups. Le cavalier de Karpov vient de reculer en c1 et la tour en a2 est déjà chassée. Kasparov ne réagit pas au recul — il charge la percée du pion.",
         "Le cavalier blanc vient de reculer en c1 et la tour en a2 est déjà chassée. Avant de frapper, regardez le pion de c des Noirs : son chemin c3-c2-d1 est grand ouvert, et aucune pièce blanche ne peut y arriver à temps.",
         "Les Noirs jouent — Kasparov, 1993. Trouve la percée du pion.",
-        "La logique : le pion n’était jamais vraiment menacé de capture — il était menacé d’arriver trop tard. c3 ! force le cavalier à dépenser son temps en a2, c2 ! devance le blocage de la dame en d4, et cxd1=D+ fait dame avec échec. Kasparov demande d’abord ce que font les pièces ennemies, pas ce que dit le matériel.",
-        "Qu’est-ce qui rendait le pion inarrêtable ?"
+        "La logique : le pion n’était jamais vraiment menacé de capture — il était menacé d’arriver trop tard. c3 ! force le cavalier à dépenser son temps en a2, c2 ! devance le blocage de la dame en d4, et cxd1=D+ fait dame avec échec. Kasparov demande d’abord ce que font les pièces ennemies, pas ce que dit le matériel."
       ],
       "why": {
-        "2": "c3 ! Cxa2 c2 ! Dd4 cxd1=D+ — le pion marche simplement et fait dame avec échec. Le cavalier et la tour blancs sont trop emmêlés pour l’arrêter, et prendre le pion en a2 ne fait que perdre un temps. La leçon de Kasparov : quand les pièces ennemies sont désorganisées, les poussées de pions frappent comme des coups de poing.",
-        "4": "Cc1 et Ta2 ont l’air actifs mais ne défendent rien : le chemin du pion c3-c2-d1=D n’a aucune pièce blanche capable d’y arriver à temps. La coordination bat l’activité."
-      },
-      "options": {
-        "4": [
-          "Ses pièces étaient emmêlées — personne n’atteignait c2",
-          "Le pion était gardé par la tour en a2 depuis le début",
-          "Le mat suivait dès le coup suivant de toute façon"
-        ]
+        "2": "c3 ! Cxa2 c2 ! Dd4 cxd1=D+ — le pion marche simplement et fait dame avec échec. Le cavalier et la tour blancs sont trop emmêlés pour l’arrêter, et prendre le pion en a2 ne fait que perdre un temps. La leçon de Kasparov : quand les pièces ennemies sont désorganisées, les poussées de pions frappent comme des coups de poing."
       }
     },
     "masterclass-fischer-clarity": {
@@ -29,19 +20,10 @@
         "Regardez les derniers coups. Byrne vient de pousser le roi en f1 avec des échecs, prenant du matériel en route. Fischer ne reprend pas. Remarquez la dame blanche en c5 : seule défenseure du côté roi.",
         "Byrne vient de jouer Rf1, prenant du matériel et menaçant le fou en c4. Avant de choisir, remarquez deux choses : la dame blanche en c5 est la seule défenseure du côté roi, et le cavalier noir en c3 est à un saut de e2.",
         "Les Noirs jouent — Fischer, treize ans. Trouve le coup que les ordinateurs classent toujours premier.",
-        "La logique : Fe6 !! était une déviation, pas une combinaison à calculer jusqu’au bout. La dame est attirée loin de c5 — d’où elle gardait c4 et le côté roi — et chaque coup noir ensuite est un échec. Fischer a vu le coup unique qui rendait tous les coups forcés possibles.",
-        "Pourquoi Fe6 !! fonctionne-t-il ?"
+        "La logique : Fe6 !! était une déviation, pas une combinaison à calculer jusqu’au bout. La dame est attirée loin de c5 — d’où elle gardait c4 et le côté roi — et chaque coup noir ensuite est un échec. Fischer a vu le coup unique qui rendait tous les coups forcés possibles."
       ],
       "why": {
-        "2": "Fe6 !! Axb6 Axc4+ Rg1 Ce2+ — le fou est simplement offert. Le prendre attire la dame blanche loin de c5, et l’échec en c4 plus la récolte du cavalier poussent le roi au grand air. La clarté, pas le chaos : une déviation, puis des échecs forcés.",
-        "4": "Fe6 détourne la dame de c5, la défenseure du côté roi. Après Axb6 l’échec Axc4+ gagne un temps et Ce2+ commence la récolte — chaque réponse blanche marche dans l’échec suivant."
-      },
-      "options": {
-        "4": [
-          "Il attire la dame et fait sortir le roi",
-          "Il gagne la dame de force au coup suivant",
-          "C’est un désespéré sans aucune suite"
-        ]
+        "2": "Fe6 !! Axb6 Axc4+ Rg1 Ce2+ — le fou est simplement offert. Le prendre attire la dame blanche loin de c5, et l’échec en c4 plus la récolte du cavalier poussent le roi au grand air. La clarté, pas le chaos : une déviation, puis des échecs forcés."
       }
     },
     "masterclass-carlsen-closing": {
@@ -51,19 +33,10 @@
         "Regardez les derniers coups. Carlsen vient de donner échec avec Dxe6+ et hxg6 — la couverture du roi noir est déjà déchirée. La finition est une affaire de coups, pas d’idées.",
         "Carlsen gagne déjà — le plus dur est de le prouver. Le roi noir en h8 manque de défenseurs après …h6, et la tour et la dame blanches regardent déjà la colonne h. Avant de frapper, voyez ce que le pion en h6 tient vraiment ensemble.",
         "Les Blancs jouent — Carlsen, 2004. Trouve le coup de conversion.",
-        "La logique : Carlsen gagnait déjà, donc le sacrifice n’est pas un pari : c’est une technique de conversion. Fxh6 ! retire la couverture, Txh6+ force le cavalier à se dépenser en h6, et Dxe7 récupère le fou avec les intérêts. Les positions gagnées se terminent par des séquences forcées, pas en dérivant.",
-        "Que fait Carlsen ici ?"
+        "La logique : Carlsen gagnait déjà, donc le sacrifice n’est pas un pari : c’est une technique de conversion. Fxh6 ! retire la couverture, Txh6+ force le cavalier à se dépenser en h6, et Dxe7 récupère le fou avec les intérêts. Les positions gagnées se terminent par des séquences forcées, pas en dérivant."
       ],
       "why": {
-        "2": "Fxh6 ! gxh6 Txh6+ ! Cxh6 Dxe7 — le fou déchire la couverture du roi, l’échec de tour force le cavalier à prendre, et Dxe7 récupère le fou avec les intérêts (gxf7 ensuite). La leçon de Carlsen : quand vous gagnez, ne dérivez pas — convertissez avec des coups forcés pendant que l’avantage est chaud.",
-        "4": "Carlsen gagne objectivement à plate couture. Le principe : le jeu forcé empêche le contre-jeu — Fxh6 ! ouvre le roi avant que les Noirs puissent organiser une défense."
-      },
-      "options": {
-        "4": [
-          "Convertir la victoire avec des coups forcés",
-          "Espérer que les Noirs fautent sous pression",
-          "Tenter un miracle depuis une position perdue"
-        ]
+        "2": "Fxh6 ! gxh6 Txh6+ ! Cxh6 Dxe7 — le fou déchire la couverture du roi, l’échec de tour force le cavalier à prendre, et Dxe7 récupère le fou avec les intérêts (gxf7 ensuite). La leçon de Carlsen : quand vous gagnez, ne dérivez pas — convertissez avec des coups forcés pendant que l’avantage est chaud."
       }
     }
   }

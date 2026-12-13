@@ -30,6 +30,8 @@ export type LessonStep =
       moves: string[]
       /** other last moves that are just as good (endgames often have several), accepted too */
       also?: string[]
+      /** the moves that actually followed in the game (UCI), played out after the teaching line lands */
+      cont?: string[]
       /** the reason behind the move, shown once it is found — the point is never just the move */
       why?: L10n
       /** drawn once the move is found, to show the idea it serves */
@@ -113,3 +115,15 @@ export const LESSONS: Lesson[] = [...CORE_LESSONS, ...TRACK_LESSONS, ...SYSTEM_L
 
 /** the flat categories listed lesson by lesson; systems get their own section, a path of levels per system */
 export const CATEGORIES: Lesson['category'][] = ['basics', 'checkmates', 'tactics', 'traps', 'strategy', 'endgames']
+
+/** The masterclass teacher a lesson belongs to, if any: Tal's school and each masterclass series are single-teacher paths. */
+export const teacherOfLesson = (id: string) =>
+  id.startsWith('tal-school') ? 'tal' : (/^masterclass-(tal|kasparov|fischer|carlsen|hikaru|sindarov)-/.exec(id)?.[1] ?? null)
+
+/** The lesson after this one on its own path: a masterclass lesson stays with its teacher (Tal's lessons continue with Tal, never the next teacher in the flat list). */
+export function nextLessonAfter(lesson: Lesson): Lesson | undefined {
+  const idx = LESSONS.indexOf(lesson)
+  if (idx === -1) return undefined
+  const teacher = teacherOfLesson(lesson.id)
+  return teacher ? LESSONS.find((l, j) => j > idx && teacherOfLesson(l.id) === teacher) : LESSONS[idx + 1]
+}

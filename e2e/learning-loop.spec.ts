@@ -49,35 +49,73 @@ async function walk(page: Page, line: string, missAt = -1) {
     mine++
   }
 }
-
-const placement = (page: Page) =>
-  page.evaluate(() => {
-    const board = document.querySelector('cg-board')!
-    const w = board.getBoundingClientRect().width / 8
-    const rows: (string | null)[][] = Array.from({ length: 8 }, () => Array(8).fill(null))
-    for (const el of board.querySelectorAll<HTMLElement>('piece')) {
-      if (el.classList.contains('ghost')) continue
-      const m = el.style.transform.match(/translate\(([\d.]+)px, ([\d.]+)px\)/)
-      if (!m) continue
-      const [color, type] = el.className.split(' ')
-      const letter = { king: 'k', queen: 'q', rook: 'r', bishop: 'b', knight: 'n', pawn: 'p' }[type]!
-      rows[Math.round(+m[2] / w)][Math.round(+m[1] / w)] = color === 'white' ? letter.toUpperCase() : letter
-    }
-    return rows
-      .map((r) => {
-        let s = ''
+const placement = (page: Page, flip = false) =>
+  page
+    .evaluate(() => {
+      const board = document.querySelector('cg-board')!
+      const w = board.getBoundingClientRect().width / 8
+      const rows: (string | null)[][] = Array.from({ length: 8 }, () => Array(8).fill(null))
+      for (const node of board.querySelectorAll('piece')) {
+        const el = node as HTMLElement
+        if (el.classList.contains('ghost')) continue
+        const m = el.style.transform.match(/translate\(([\d.]+)px, ([\d.]+)px\)/)
+        if (!m) continue
+        const parts = el.className.split(' ')
+        const letter = { king: 'k', queen: 'q', rook: 'r', bishop: 'b', knight: 'n', pawn: 'p' }[parts[1]]!
+        rows[Math.round(+m[2] / w)][Math.round(+m[1] / w)] = parts[0] === 'white' ? letter.toUpperCase() : letter
+      }
+      return rows
+        .map((r) => {
+          let s = ''
+          let n = 0
+          for (const c of r) {
+            if (c) {
+              if (n) s += n
+              n = 0
+              s += c
+            } else n++
+          }
+          return s + (n ? n : '')
+        })
+        .join('/')
+    })
+    .then((s) => {
+      if (!flip) return s
+      const expand = (r: string) => [...r].flatMap((ch) => (ch >= '0' && ch !== '9' ? Array(Number(ch)).fill('.') : [ch]))
+      const compress = (cells: string[]) => {
+        let out = ''
         let n = 0
-        for (const c of r) {
-          if (c) {
-            if (n) s += n
-            n = 0
-            s += c
-          } else n++
+        for (const ch of cells) {
+          if (ch === '.') n++
+          else {
+            if (n) { out += n; n = 0 }
+            out += ch
+          }
         }
-        return s + (n || '')
-      })
-      .join('/')
-  })
+        return out + (n ? n : '')
+      }
+      return s.split('/').reverse().map((r) => compress([...expand(r)].reverse())).join('/')
+    })
+
+/** The placement string placement() reads off the DOM, computed from a Chess position instead. */
+function placementOf(c: Chess): string {
+  return c
+    .board()
+    .map((row) => {
+      let s = ''
+      let n = 0
+      for (const cell of row) {
+        if (cell) {
+          if (n) s += n
+          n = 0
+          s += cell.color === 'w' ? cell.type.toUpperCase() : cell.type
+        } else n++
+      }
+      return s + (n ? n : '')
+    })
+    .join('/')
+}
+
 
 const step = (page: Page, n: number) => expect(page.getByText(`Step ${n} of 9`)).toBeVisible({ timeout: 10_000 })
 
@@ -179,10 +217,21 @@ test('repeat until right, auto-advance, a shuffled practice round, and the next-
     if (await page.getByTestId('quiz-options').isVisible()) {
       await page.getByRole('button', { name: /locked behind/ }).click()
     } else {
-      const mv = answer.get(await placement(page))!
+      // a similar-position drill: its position rides in the item key; ask for the move, then play it
+      const fen = before?.split('|drill|')[1]?.split('#')[0] ?? ''
+      const black = false // the board never rotates inside a lesson round; london-setup is viewed from White
+      const clickSq = async (sq: string) => {
+        const box = (await page.locator('cg-board').boundingBox())!
+        const s = box.width / 8
+        const file = 'abcdefgh'.indexOf(sq[0])
+        const rank = Number(sq[1])
+        await page.mouse.click(box.x + (black ? 7 - file : file) * s + s / 2, box.y + (black ? rank - 1 : 8 - rank) * s + s / 2)
+        await page.waitForTimeout(200)
+      }
+      let justMissed = false
       if (!missed) {
-        await click(page, 'a2')
-        await click(page, 'a3')
+        await clickSq('a2')
+        await clickSq('a3')
         await page.waitForTimeout(600)
         // a puzzle item freezes on the mistake until the learner takes it back
         const undo = page.getByTestId('frozen-undo')
@@ -191,9 +240,42 @@ test('repeat until right, auto-advance, a shuffled practice round, and the next-
           await undo.click()
         }
         missed = true
+        justMissed = true
       }
-      await click(page, mv.slice(0, 2))
-      await click(page, mv.slice(2, 4))
+      const leftNow = page.getByTestId('practice-left')
+      const advanced =
+        justMissed &&
+        ((await leftNow.count()) === 0 || ((await leftNow.getAttribute('data-item')) ?? '').split('#')[0] !== (before ?? '').split('#')[0])
+      if (!advanced) {
+        // play the whole drill line: ask for each solver move, adopt the scripted reply from the board
+        let chess = new Chess(fen)
+        const solver = chess.turn()
+        for (let ply = 0; ply !== 40; ply++) {
+          const left = page.getByTestId('practice-left')
+          if ((await left.count()) === 0) break
+          if (((await left.getAttribute('data-item')) ?? '').split('#')[0] !== (before ?? '').split('#')[0]) break
+          if (chess.turn() === solver) {
+            const showBtn = page.getByTestId('show-me')
+            if (await showBtn.isVisible()) await showBtn.click()
+            const shown = await page.getByTestId('shown-move').innerText()
+            const san = shown.split('\n')[0].split(':').pop()!.trim().replace(/[+#?!]+$/, '')
+            const mv = chess.move(san)
+            await clickSq(mv.from)
+            await clickSq(mv.to)
+          } else {
+            await page.waitForTimeout(400)
+            const now = await placement(page, black)
+            for (const cand of chess.moves({ verbose: true })) {
+              const trial = new Chess(chess.fen())
+              trial.move({ from: cand.from, to: cand.to, promotion: cand.promotion })
+              if (placementOf(trial) === now) {
+                chess = trial
+                break
+              }
+            }
+          }
+        }
+      }
     }
     // no Next to press: the item changes by itself (a requeued wrong one keeps the count, not the item)
     await expect

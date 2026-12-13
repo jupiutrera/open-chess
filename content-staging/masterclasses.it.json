@@ -7,19 +7,10 @@
         "Guarda le ultime mosse. Il cavallo di Karpov è appena tornato in c1 e la torre in a2 è già cacciata. Kasparov non reagisce alla ritirata: sta caricando la spinta del pedone.",
         "Il cavallo bianco è appena tornato in c1 e la torre in a2 è già cacciata. Prima di colpire, guarda il pedone di c dei Neri: il suo percorso c3-c2-d1 è spalancato, e nessun pezzo bianco può arrivarci in tempo.",
         "Giocano i Neri — Kasparov, 1993. Trova la spinta vincente del pedone.",
-        "La logica: il pedone non era mai davvero minacciato di cattura — era minacciato di arrivare troppo tardi. c3! costringe il cavallo a spendere il tempo in a2, c2! supera il blocco della donna in d4, e cxd1=D+ promuove con scacco. Kasparov prima chiede cosa fanno i pezzi nemici, non cosa dice il materiale.",
-        "Cosa rendeva il pedone inarrestabile?"
+        "La logica: il pedone non era mai davvero minacciato di cattura — era minacciato di arrivare troppo tardi. c3! costringe il cavallo a spendere il tempo in a2, c2! supera il blocco della donna in d4, e cxd1=D+ promuove con scacco. Kasparov prima chiede cosa fanno i pezzi nemici, non cosa dice il materiale."
       ],
       "why": {
-        "2": "c3! Cxa2 c2! Dd4 cxd1=D+ — il pedone cammina semplicemente e promuove con scacco. Cavallo e torre bianchi sono troppo aggrovigliati per fermarlo, e prendere il pedone in a2 perde solo un tempo. La lezione di Kasparov: quando i pezzi nemici sono scoordinati, le spinte di pedone colpiscono come pugni.",
-        "4": "Cc1 e Ta2 sembrano attivi ma non difendono nulla: il percorso del pedone c3-c2-d1=D non ha nessun pezzo bianco in grado di arrivare in tempo. Il coordinamento batte l’attività."
-      },
-      "options": {
-        "4": [
-          "I suoi pezzi erano aggrovigliati: nessuno arrivava in c2",
-          "Il pedone era custodito dalla torre in a2 da sempre",
-          "Il matto seguiva comunque alla mossa successiva"
-        ]
+        "2": "c3! Cxa2 c2! Dd4 cxd1=D+ — il pedone cammina semplicemente e promuove con scacco. Cavallo e torre bianchi sono troppo aggrovigliati per fermarlo, e prendere il pedone in a2 perde solo un tempo. La lezione di Kasparov: quando i pezzi nemici sono scoordinati, le spinte di pedone colpiscono come pugni."
       }
     },
     "masterclass-fischer-clarity": {
@@ -29,19 +20,10 @@
         "Guarda le ultime mosse. Byrne ha appena spinto il re in f1 con scacchi, prendendo materiale lungo la strada. Fischer non riprende. Nota la donna bianca in c5: l’unica difensore del lato di re.",
         "Byrne ha appena giocato Rf1, prendendo materiale e minacciando l’alfiere in c4. Prima di scegliere, nota due cose: la donna bianca in c5 è l’unica difensore del lato di re, e il cavallo nero in c3 è a un salto da e2.",
         "Giocano i Neri — Fischer, tredici anni. Trova la mossa che i computer classificano ancora prima.",
-        "La logica: Ae6!! era una deviazione, non una combinazione da calcolare fino alla fine. La donna viene trascinata via da c5 — da dove custodiva c4 e il lato di re — e ogni mossa nera successiva è uno scacco. Fischer vide la mossa che rendeva possibili tutte le mosse forzate.",
-        "Perché Ae6!! funziona?"
+        "La logica: Ae6!! era una deviazione, non una combinazione da calcolare fino alla fine. La donna viene trascinata via da c5 — da dove custodiva c4 e il lato di re — e ogni mossa nera successiva è uno scacco. Fischer vide la mossa che rendeva possibili tutte le mosse forzate."
       ],
       "why": {
-        "2": "Ae6!! Axb6 Axc4+ Rg1 Ce2+ — l’alfiere viene semplicemente offerto. Prenderlo trascina la donna bianca via da c5, e lo scacco in c4 più il raccolto del cavallo spingono il re allo scoperto. Chiarezza, non caos: una deviazione, poi scacchi forzati.",
-        "4": "Ae6 devia la donna da c5, la difensore del lato di re. Dopo Axb6 lo scacco Axc4+ guadagna un tempo e Ce2+ inizia il raccolto: ogni risposta bianca cammina nello scacco successivo."
-      },
-      "options": {
-        "4": [
-          "Attira la donna e fa uscire il re",
-          "Vince la donna con la forza alla mossa successiva",
-          "È un disperato senza alcun seguito"
-        ]
+        "2": "Ae6!! Axb6 Axc4+ Rg1 Ce2+ — l’alfiere viene semplicemente offerto. Prenderlo trascina la donna bianca via da c5, e lo scacco in c4 più il raccolto del cavallo spingono il re allo scoperto. Chiarezza, non caos: una deviazione, poi scacchi forzati."
       }
     },
     "masterclass-carlsen-closing": {
@@ -51,19 +33,10 @@
         "Guarda le ultime mosse. Carlsen ha appena dato scacco con Dxe6+ e hxg6 — la copertura del re nero è già strappata. La finitura è questione di mosse, non di idee.",
         "Carlsen sta già vincendo: la parte difficile è dimostrarlo. Il re nero in h8 ha pochi difensori dopo …h6, e torre e donna bianchi già fissano la colonna h. Prima di colpire, guarda cosa tiene davvero insieme il pedone in h6.",
         "Giocano i Bianchi — Carlsen, 2004. Trova il colpo di conversione.",
-        "La logica: Carlsen stava già vincendo, quindi il sacrificio non è una scommessa: è tecnica di conversione. Axh6! rimuove la copertura, Txh6+ costringe il cavallo a spendersi in h6, e Dxe7 recupera l’alfiere con gli interessi. Le posizioni vinte si chiudono con sequenze forzate, non andando alla deriva.",
-        "Cosa sta facendo Carlsen, qui?"
+        "La logica: Carlsen stava già vincendo, quindi il sacrificio non è una scommessa: è tecnica di conversione. Axh6! rimuove la copertura, Txh6+ costringe il cavallo a spendersi in h6, e Dxe7 recupera l’alfiere con gli interessi. Le posizioni vinte si chiudono con sequenze forzate, non andando alla deriva."
       ],
       "why": {
-        "2": "Axh6! gxh6 Txh6+! Cxh6 Dxe7 — l’alfiere strappa la copertura del re, lo scacco di torre costringe il cavallo a prendere, e Dxe7 recupera l’alfiere con gli interessi (gxf7 dopo). La lezione di Carlsen: quando stai vincendo, non andare alla deriva: converti con mosse forzate mentre il vantaggio è caldo.",
-        "4": "Carlsen vince oggettivamente a valanga. Il principio: il gioco forzato impedisce il controgioco; Axh6! apre il re prima che i Neri possano organizzare una difesa."
-      },
-      "options": {
-        "4": [
-          "Convertire la vittoria con mosse forzate",
-          "Sperare che i Neri sbaglino sotto pressione",
-          "Cercare un miracolo da una posizione persa"
-        ]
+        "2": "Axh6! gxh6 Txh6+! Cxh6 Dxe7 — l’alfiere strappa la copertura del re, lo scacco di torre costringe il cavallo a prendere, e Dxe7 recupera l’alfiere con gli interessi (gxf7 dopo). La lezione di Carlsen: quando stai vincendo, non andare alla deriva: converti con mosse forzate mentre il vantaggio è caldo."
       }
     }
   }

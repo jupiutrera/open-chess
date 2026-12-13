@@ -20,7 +20,7 @@ import { MethodCard, ShowMe } from './ShowMe'
 import { useWalk } from './useWalk'
 import { AutoAdvanceBar, readDelay, useAutoAdvance } from './AutoAdvance'
 import { uciArrow } from '../../board/shapes'
-import { LESSONS } from './lessonData'
+import { nextLessonAfter, type Lesson } from './lessonData'
 import { SYSTEMS } from './systems'
 import { hasDrill } from './systems/drill'
 import { useUndoRedoInput } from '../../ui/useUndoRedoInput'
@@ -36,7 +36,6 @@ import {
   itemKey,
   itemStep,
   loadMemory,
-  requeueAt,
   touchStreak,
   EXAM_PASS,
   type PracticeItem,
@@ -45,16 +44,26 @@ import {
 export type PracticeKind = 'lesson' | 'exam' | 'review'
 const examKey = (system: string) => `examBest:${system}`
 
+
+/** The side a lesson is viewed from, fixed across its steps and drills: the board never rotates mid-lesson or mid-round. */
+function lessonViewOf(l: Lesson | undefined, fallback: 'w' | 'b'): 'w' | 'b' {
+  if (!l) return fallback
+  if (l.side) return l.side
+  for (const s of l.steps) {
+    if (s.kind === 'walk') return s.side
+    if (s.kind === 'puzzle' || s.kind === 'practice') return fenTurn(s.fen)
+  }
+  return fallback
+}
 interface Outcome {
   item: PracticeItem
   rightFirstTime: boolean
 }
 
 /**
- * Practice rounds, final exams and the daily review — one runner. Items come shuffled; a wrong
- * answer is repeated until it is right (practice and review put it back later in the queue, so it
- * is recalled rather than reflexed); the first answer to each item feeds its spaced-repetition
- * schedule. An exam asks everything once and scores it.
+ * Practice rounds, final exams and the daily review — one runner. Items come shuffled and are
+ * asked once (a miss is put right on the spot to move on; the spaced schedule brings it back
+ * another day); the first answer to each item feeds that schedule. An exam also scores it.
  */
 export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
   const { id = '' } = useParams()
@@ -159,8 +168,8 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
       void gradeItem(item, !wrong)
     }
     const rest = queue.slice(1)
-    // practice and review: wrong goes back in, later — until right. An exam asks once.
-    if (wrong && kind !== 'exam') rest.splice(requeueAt(rest.length), 0, item)
+    // each item is asked once: a miss still has to be put right on the board to move on, and the
+    // spaced schedule brings it back tomorrow — never again in this same round
     if (!rest.length) {
       setQueue([])
       void finish(outcomes.current)
@@ -172,10 +181,17 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
 
   // every answered item moves on by itself — no Next to press; a reason gets time to be read
   // right first time moves straight on; the reason is held up to read only after a miss
+  const whyPath = item?.drill
+    ? item.drill.ply === undefined
+      ? `lessons.${item.drill.origin}.why.${item.drill.src}`
+      : `lessons.${item.drill.origin}.notes.${item.drill.src}.${item.drill.ply}`
+    : item?.fen
+      ? `lessons.${item.lessonId}.notes.${item.src}.${item.ply}`
+      : item
+        ? `lessons.${item.lessonId}.why.${item.src}`
+        : ''
   const autoWhyText =
-    wrong && step && item && (step.kind === 'puzzle' || step.kind === 'quiz') && step.why
-      ? localize(step.why, lang, item.fen ? `lessons.${item.lessonId}.notes.${item.src}.${item.ply}` : `lessons.${item.lessonId}.why.${item.src}`)
-      : null
+    wrong && step && item && (step.kind === 'puzzle' || step.kind === 'quiz') && step.why ? localize(step.why, lang, whyPath) : null
   const autoMs = readDelay(autoWhyText) + (wrong ? 600 : 0)
   useAutoAdvance(done && !summary, autoMs, () => nextRef.current(), `${item ? itemKey(item) : ''}-${attempt}`)
   const nextRef = useRef(next)
@@ -189,7 +205,7 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
         : t('practice.review')
 
   const board = step?.kind === 'walk' ? { fen: wk.fen, lastMove: wk.lastMove, highlights: wk.highlights } : step?.kind === 'puzzle' ? pz : { fen: step?.fen ?? '', lastMove: null, highlights: undefined }
-  const orientation = step?.kind === 'walk' ? step.side : step?.kind === 'quiz' ? (itemLesson?.side ?? fenTurn(step.fen)) : step ? fenTurn(step.fen) : 'w'
+  const orientation = step?.kind === 'walk' ? step.side : step ? lessonViewOf(itemLesson, fenTurn(step.fen)) : 'w'
   const movable = done ? 'none' : step?.kind === 'walk' ? (wk.phase === 'user' ? step.side : 'none') : step?.kind === 'puzzle' && pz.status === 'playing' ? fenTurn(step.fen) : 'none'
   const shapes: DrawShape[] | undefined = step?.kind === 'walk' ? wk.shapes : step?.kind === 'puzzle' && pz.frozen ? [uciArrow(pz.frozen.wrong, 'red')] : step?.kind === 'puzzle' && pz.shown ? [uciArrow(pz.shown.from + pz.shown.to, 'green')] : undefined
   const onMove = (from: string, to: string, promotion?: string) => (step?.kind === 'walk' ? wk.onMove(from, to, promotion) : pz.onMove(from, to, promotion))
@@ -224,17 +240,17 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
   const textKey = item ? `lessons.${item.lessonId}` : ''
   const prompt = !step || !item
     ? ''
-    : item.fen
-      ? t('practice.findMove')
-      : item.whole
-        ? t('practice.playLine')
-        : localize(step.text, lang, `${textKey}.steps.${item.src}`)
+    : item.drill
+      ? t('practice.similar')
+      : item.fen
+        ? t('practice.findMove')
+        : item.whole
+          ? t('practice.playLine')
+          : localize(step.text, lang, `${textKey}.steps.${item.src}`)
   const why =
-    step && item && (step.kind === 'puzzle' || step.kind === 'quiz') && step.why
-      ? localize(step.why, lang, item.fen ? `${textKey}.notes.${item.src}.${item.ply}` : `${textKey}.why.${item.src}`)
-      : null
+    step && item && (step.kind === 'puzzle' || step.kind === 'quiz') && step.why ? localize(step.why, lang, whyPath) : null
 
-  const nextLesson = lesson ? LESSONS[LESSONS.indexOf(lesson) + 1] : undefined
+  const nextLesson = lesson ? nextLessonAfter(lesson) : undefined
   // a walk position: the opponent's move that led here, and their idea — the line from both chairs
   const walkSrc = item?.fen ? LESSON_BY_ID.get(item.lessonId)?.steps[item.src] : undefined
   const itemSide = walkSrc?.kind === 'walk' ? walkSrc.side : 'w'

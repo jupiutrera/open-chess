@@ -64,23 +64,6 @@ export const MASTERCLASSES: Lesson[] = [
         arrows('key', 'c2d1'),
         [marks('weak', 'c1')[0], marks('key', 'd1')[0]],
       ),
-      {
-        kind: 'quiz',
-        fen: '2bq1rk1/3n1p1p/6p1/4P3/1pp1nP1P/1P6/r5P1/1NNRKBQR b K - 1 22',
-        text: l('What made the pawn unstoppable?', '¿Qué hizo imparable al peón?'),
-        options: [
-          l('His pieces were tangled — nobody reached c2', 'Sus piezas estaban enredadas: nadie llegó a c2'),
-          l('The pawn was guarded by the a2-rook all along', 'El peón estaba guardado por la torre de a2'),
-          l('Mate followed on the very next move anyway', 'El mate llegó en la jugada siguiente de todos modos'),
-        ],
-        answer: 0,
-        why: l(
-          'Nc1 and Ra2 look active but defend nothing: the c-pawn’s path c3-c2-d1=Q has no white piece able to arrive in time. Coordination beats activity.',
-          'Cc1 y Ta2 parecen activos pero no defienden nada: el camino del peón c3-c2-d1=D no tiene ninguna pieza blanca capaz de llegar a tiempo. La coordinación vence a la actividad.',
-        ),
-        arrows: arrows('key', 'c4c3'),
-        marks: [marks('key', 'c2')[0]],
-      },
     ],
   },
   {
@@ -123,23 +106,6 @@ export const MASTERCLASSES: Lesson[] = [
         arrows('key', 'e6c4'),
         [marks('weak', 'f1')[0], marks('key', 'e2')[0]],
       ),
-      {
-        kind: 'quiz',
-        fen: 'r3r1k1/pp3pbp/1qp3p1/2B5/2BP2b1/Q1n2N2/P4PPP/3R1K1R b - - 3 17',
-        text: l('Why does Be6!! work?', '¿Por qué funciona Ae6!!?'),
-        options: [
-          l('It pulls the queen away and the king out', 'Atrae a la dama y saca al rey al descubierto'),
-          l('It wins the queen by force on the next move', 'Gana la dama por la fuerza en la siguiente'),
-          l('It is a desperado with no follow-up at all', 'Es un desesperado sin continuación alguna'),
-        ],
-        answer: 0,
-        why: l(
-          'Be6 deflects the queen from c5, the defender of the kingside. After Bxb6 the check Bxc4+ wins a tempo and Ne2+ starts the harvest — every white reply walks into the next check.',
-          'Ae6 desvía a la dama desde c5, la defensora del flanco de rey. Tras Axb6 el jaque Axc4+ gana un tiempo y Ce2+ inicia la cosecha: cada respuesta blanca tropieza con el siguiente jaque.',
-        ),
-        arrows: arrows('key', 'g4e6'),
-        marks: [marks('key', 'c4')[0]],
-      },
     ],
   },
   {
@@ -182,23 +148,6 @@ export const MASTERCLASSES: Lesson[] = [
         arrows('key', 'h1h6'),
         [marks('weak', 'h8')[0], marks('key', 'e7')[0]],
       ),
-      {
-        kind: 'quiz',
-        fen: '3r1rnk/pp2b1p1/4Q1Pp/q1p5/3P1B2/8/PPP2PP1/1K1R3R w - - 1 21',
-        text: l('What is Carlsen doing here?', '¿Qué está haciendo Carlsen aquí?'),
-        options: [
-          l('Converting the win with forcing moves', 'Convirtiendo la ventaja con jugadas forzadas'),
-          l('Hoping Black will blunder under pressure', 'Esperando que las negras fallen bajo presión'),
-          l('Swindling from a clearly lost position', 'Buscando un milagro desde una posición perdida'),
-        ],
-        answer: 0,
-        why: l(
-          'Carlsen is objectively winning by a landslide. The principle: forcing play prevents counterplay — Bxh6! opens the king before Black can organize a defense.',
-          'Carlsen gana objetivamente por goleada. El principio: el juego forzado evita el contrajuego; ¡Axh6! abre al rey antes de que las negras puedan organizar una defensa.',
-        ),
-        arrows: arrows('key', 'f4h6'),
-        marks: [marks('key', 'h6')[0]],
-      },
     ],
   },
 ]

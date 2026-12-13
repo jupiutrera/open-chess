@@ -2,24 +2,14 @@
   "lessons": {
     "tal-school-sacrifice": {
       "title": "L’école de Tal : le sacrifice de cavalier",
-      "intro": "Mikhaïl Tal ne calculait pas comme une machine. Il créait des complications auxquelles l’adversaire ne survivait pas — et ses sacrifices tenaient parce que la géométrie était juste. Voici son match de championnat du monde contre Botvinnik, 1961.",
+      "intro": "La règle de Tal : un roi sans cases de fuite vaut plus qu’une pièce. Regardez la cage, puis ouvrez-la.",
       "steps": [
-        "Regardez comment nous en sommes arrivés là. Botvinnik vient de prendre un pion en e5 avec …Fxe5. Avant le coup, remarquez les cases de fuite du roi noir — et qui contrôle d7.",
-        "Le roi de Botvinnik en b8 est enfermé par son propre pion en b7 et sa tour en c8. Les Noirs viennent de prendre un pion en e5 avec …Fxe5. Aux Blancs de jouer : avant tout, comptez les cases de fuite du roi noir — et qui contrôle d7.",
-        "Les Blancs jouent — Tal joue, 1961. Trouve le sacrifice. Compte les cases du roi avant de compter le matériel.",
-        "La logique : le cavalier n’était jamais la cible — le chemin du pion l’était. Cxe5 dévie la tour en d4, Cd7+ attire le fou de e8 en d7, et cxd7 ! recapture en un pion passé en septième. Le roi noir, toujours enfermé par le pion en b7, ne peut pas l’arrêter. Un sacrifice est sain quand chaque réponse ennemie perd autre chose que la pièce offerte.",
-        "Qu’est-ce que Tal a compris ici que les compteurs de matériel ratent ?"
+        "Le roi noir est enfermé par son propre pion et sa tour. Comptez ses cases de fuite : presque aucune.",
+        "À vous de jouer. Sacrifiez le cavalier — ouvrez la cage.",
+        "Pion passé en septième. Le roi ne peut toujours pas sortir. Voilà tout le truc."
       ],
       "why": {
-        "2": "Cxe5 ! Rxd4 Cd7+ ! Axd7 cxd7 ! La tour prend en d4, le cavalier en échec attire le fou, et cxd7 laisse un pion passé en septième rangée pendant que le roi noir reste enfermé par ses propres pions. Tal avait une pièce de moins et gagnait largement — le roi, pas le matériel, est la vraie monnaie.",
-        "4": "Tal comptait les cases de fuite, pas les points : une fois le pion de c repris en d7, le roi noir reste bloqué par son pion en b7 pendant que le pion passé avance. Un sacrifice qui brise la cage se rembourse lui-même."
-      },
-      "options": {
-        "4": [
-          "Un roi piégé vaut plus qu’une pièce — sacrifie pour ouvrir sa cage",
-          "Les sacrifices ne marchent que si le mat suit immédiatement",
-          "Échange toujours à matériel égal avant d’attaquer"
-        ]
+        "1": "Cxe5 attire la tour hors de d7. Cd7+ attire le fou. cxd7 : le pion court à la dame pendant que le roi reste enfermé."
       }
     }
   }

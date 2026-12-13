@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { Chess } from 'chess.js'
-import { LESSONS } from './lessonData'
+import { LESSONS, nextLessonAfter } from './lessonData'
 import { SYSTEMS } from './systems'
 import { materialCount, playUci } from '../../chess/util'
 
@@ -152,5 +152,19 @@ describe('walks and drills agree', () => {
         }
       }
     }
+  })
+})
+
+describe('next lesson after', () => {
+  const byId = (id: string) => LESSONS.find((l) => l.id === id)!
+  it('a masterclass lesson stays with its teacher, skipping the other teachers in between', () => {
+    expect(nextLessonAfter(byId('tal-school-sacrifice'))?.id).toBe('masterclass-tal-2')
+    expect(nextLessonAfter(byId('masterclass-tal-2'))?.id).toBe('masterclass-tal-3')
+    expect(nextLessonAfter(byId('masterclass-kasparov-fight'))?.id).toBe('masterclass-kasparov-2')
+    expect(nextLessonAfter(byId('masterclass-tal-10'))).toBeUndefined()
+  })
+  it('a lesson with no teacher takes the next lesson in the flat list', () => {
+    const plain = byId('hanging-pieces')
+    expect(nextLessonAfter(plain)?.id).toBe(LESSONS[LESSONS.findIndex((l) => l.id === plain.id) + 1]?.id)
   })
 })

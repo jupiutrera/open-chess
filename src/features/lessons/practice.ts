@@ -1,7 +1,7 @@
 import { Chess } from 'chess.js'
 import { kvGet, kvSet } from '../../db/db'
 import { uciOf } from '../../chess/util'
-import { LESSONS, type Lesson, type LessonStep } from './lessonData'
+import { LESSONS, teacherOfLesson, type Lesson, type LessonStep, type L10n } from './lessonData'
 
 /**
  * The memory layer behind every lesson: what to practise, in what order, and when to see it again.
@@ -23,6 +23,17 @@ export interface PracticeItem {
   ply?: number
   /** exams: replay the whole walk from move one instead of one position */
   whole?: boolean
+  /** a similar-position drill: its own position and line, modelled on step `src` of lesson `origin` (the lesson being drilled when it differs) */
+  drill?: {
+    fen: string
+    moves: string[]
+    also?: string[]
+    origin: string
+    src: number
+    ply?: number
+    why?: L10n
+    text: L10n
+  }
 }
 
 export interface Memory {
@@ -49,7 +60,7 @@ export const LESSON_BY_ID = new Map(LESSONS.map((l) => [l.id, l]))
  * thing to remember.
  */
 export const itemKey = (it: PracticeItem) =>
-  it.fen ? `${it.lessonId}|pos|${it.fen}` : `${it.lessonId}|${it.src}${it.whole ? '|whole' : ''}`
+  it.drill ? `${it.lessonId}|drill|${it.drill.fen}` : it.fen ? `${it.lessonId}|pos|${it.fen}` : `${it.lessonId}|${it.src}${it.whole ? '|whole' : ''}`
 
 /** Every recallable item of a lesson: its puzzles, its quizzes, and each learner move of its walks. */
 export function lessonItems(lesson: Lesson): PracticeItem[] {
@@ -83,8 +94,187 @@ export function wholeWalks(lesson: Lesson): PracticeItem[] {
   return out
 }
 
-/** The step an item plays: a walk move becomes a one-move puzzle; a whole walk is asked from memory. */
+/**
+ * Similar-position drills for a lesson: 5-10 positions that ask for the same kind of move as the
+ * lesson's own puzzles, so the round after the lesson is calculation practice on the taught idea —
+ * not the lesson replayed (its walk lead-ins and quiz asked for nothing like the main position).
+ *
+ * Sources, in order: mirrors of the lesson's own puzzles (file mirror, rank flip with colours
+ * swapped, or both — a symmetry of the game, so the same tactic with new squares; every line is
+ * re-checked legal below), then real puzzles from peer lessons (same masterclass teacher, same
+ * opening system, else same category), then mirrors of the lesson's own walk moves and of peer
+ * puzzles if a lesson's pool is still short. Deterministic, so a drill's key is stable for the
+ * spaced-repetition memory; cached per lesson.
+ */
+type Symmetry = 1 | 2 | 3
+const SYMMETRIES: Symmetry[] = [1, 2, 3]
+export const SIMILAR_MIN = 5
+export const SIMILAR_MAX = 10
+const similarCache = new Map()
+
+function mirrorSquare(sq: string, mode: Symmetry): string {
+  const file = sq.charCodeAt(0) - 97
+  const rank = sq.charCodeAt(1) - 49
+  const nf = mode === 2 ? file : 7 - file
+  const nr = mode === 1 ? rank : 7 - rank
+  return String.fromCharCode(97 + nf) + (nr + 1)
+}
+
+function mirrorCastle(ch: string, mode: Symmetry): string {
+  if (mode === 1) return ch === 'K' ? 'Q' : ch === 'Q' ? 'K' : ch === 'k' ? 'q' : ch === 'q' ? 'k' : ch
+  if (mode === 2) return ch === 'K' ? 'k' : ch === 'Q' ? 'q' : ch === 'k' ? 'K' : ch === 'q' ? 'Q' : ch
+  return ch === 'K' ? 'q' : ch === 'Q' ? 'k' : ch === 'k' ? 'Q' : ch === 'q' ? 'K' : ch
+}
+
+/** The same position under a board symmetry: pieces, turn, castling and en passant all mapped, so the solution maps with it. */
+function mirrorFen(fen: string, mode: Symmetry): string {
+  const c = new Chess(fen)
+  const parts = fen.split(' ')
+  const swap = mode !== 1
+  const grid = Array.from({ length: 8 }, () => Array.from({ length: 8 }, () => '.'))
+  for (const row of c.board()) {
+    for (const cell of row) {
+      if (!cell) continue
+      const sq = mirrorSquare(cell.square, mode)
+      const upper = (cell.color === 'w') !== swap
+      grid[7 - (sq.charCodeAt(1) - 49)][sq.charCodeAt(0) - 97] = upper ? cell.type.toUpperCase() : cell.type.toLowerCase()
+    }
+  }
+  const rows: string[] = []
+  for (const cells of grid) {
+    let row = ''
+    let empty = 0
+    for (const ch of cells) {
+      if (ch === '.') empty++
+      else {
+        if (empty) { row += empty; empty = 0 }
+        row += ch
+      }
+    }
+    if (empty) row += empty
+    rows.push(row)
+  }
+  const turn = mode === 1 ? parts[1] : parts[1] === 'w' ? 'b' : 'w'
+  let castling = '-'
+  if (parts[2] !== '-') {
+    const mapped = [...parts[2]].map((ch) => mirrorCastle(ch, mode))
+    const ordered = 'KQkq'.split('').filter((ch) => mapped.includes(ch))
+    castling = ordered.length ? ordered.join('') : '-'
+  }
+  const ep = parts[3] === '-' ? '-' : mirrorSquare(parts[3], mode)
+  return `${rows.join('/')} ${turn} ${castling} ${ep} ${parts[4]} ${parts[5]}`
+}
+
+function mirrorUci(uci: string, mode: Symmetry): string {
+  return mirrorSquare(uci.slice(0, 2), mode) + mirrorSquare(uci.slice(2, 4), mode) + uci.slice(4)
+}
+
+/** Every move of a drill line must be legal in its (possibly mirrored) position; a symmetry the move list cannot survive (a mirrored castling move, say) drops the variant. */
+function lineLegal(fen: string, moves: string[]): boolean {
+  try {
+    const c = new Chess(fen)
+    for (const u of moves) {
+      const m = c.move({ from: u.slice(0, 2), to: u.slice(2, 4), ...(u[4] ? { promotion: u[4] } : {}) })
+      if (!m) return false
+    }
+    return true
+  } catch {
+    return false
+  }
+}
+
+type PuzzleSource = { fen: string; moves: string[]; also?: string[]; src: number; why?: L10n; text: L10n }
+
+function puzzleSources(l: Lesson): PuzzleSource[] {
+  const out: PuzzleSource[] = []
+  l.steps.forEach((st, src) => {
+    if (st.kind === 'puzzle') out.push({ fen: st.fen, moves: st.moves, also: st.also, src, why: st.why, text: st.text })
+  })
+  return out
+}
+
+/** Lessons whose puzzles teach the same kind of move: same masterclass teacher, else same opening system, else same category. */
+function peerLessons(lesson: Lesson): Lesson[] {
+  const teacher = teacherOfLesson(lesson.id)
+  if (teacher) return LESSONS.filter((l) => teacherOfLesson(l.id) === teacher && l.id !== lesson.id)
+  if (lesson.system) return LESSONS.filter((l) => l.system === lesson.system && l.id !== lesson.id)
+  return LESSONS.filter((l) => l.category === lesson.category && l.id !== lesson.id)
+}
+
+/** 5-10 similar positions for a lesson's drill round. Deterministic pool; buildRound shuffles it. */
+export function similarItems(lesson: Lesson): PracticeItem[] {
+  const hit = similarCache.get(lesson.id) as PracticeItem[] | undefined
+  if (hit) return hit
+  const out: PracticeItem[] = []
+  const seen = new Set(lesson.steps.map((s) => s.fen))
+  const addDrill = (fen: string, moves: string[], also: string[] | undefined, origin: string, src: number, ply: number | undefined, why: L10n | undefined, text: L10n): boolean => {
+    if (out.length >= SIMILAR_MAX || seen.has(fen)) return false
+    seen.add(fen)
+    out.push({ lessonId: lesson.id, src, drill: { fen, moves, also, origin, src, ply, why, text } })
+    return true
+  }
+  const addMirror = (p: PuzzleSource, mode: Symmetry, origin: string): boolean => {
+    const fen = mirrorFen(p.fen, mode)
+    const moves = p.moves.map((u) => mirrorUci(u, mode))
+    if (!lineLegal(fen, moves)) return false
+    const also = p.also?.map((u) => mirrorUci(u, mode)).filter((u) => lineLegal(fen, [...moves.slice(0, -1), u]))
+    return addDrill(fen, moves, also, origin, p.src, undefined, p.why, p.text)
+  }
+  const ownPuzzles = puzzleSources(lesson)
+  // one file-mirror per own puzzle (same colour to move, so the board never flips): the same
+  // tactic on new squares, asked once — the rest of the round is fresh positions, not repeats
+  let ownCount = 0
+  for (const p of ownPuzzles) {
+    if (ownCount >= 5) break
+    if (addMirror(p, 1, lesson.id)) ownCount++
+  }
+  // real puzzles from peer lessons: same teacher, system or category — same type of move, new game.
+  // rotated by this lesson's place in the list, so a teacher's lessons do not all drill the same
+  // first peers over and over: each lesson's round draws a different slice of the pool
+  const peers = peerLessons(lesson)
+  const start = peers.length ? LESSONS.indexOf(lesson) % peers.length : 0
+  for (const peer of [...peers.slice(start), ...peers.slice(0, start)]) {
+    for (const p of puzzleSources(peer)) addDrill(p.fen, p.moves, p.also, peer.id, p.src, undefined, p.why, p.text)
+  }
+  // mirrors of the lesson's own walk moves, for lessons whose teaching is the walk itself
+  if (SIMILAR_MIN > out.length) {
+    lesson.steps.forEach((st, src) => {
+      if (st.kind !== 'walk') return
+      const c = new Chess(st.fen)
+      st.line.split(/\s+/).filter(Boolean).forEach((san, ply) => {
+        const fen = c.fen()
+        const m = c.move(san)
+        if (m.color !== st.side) return
+        const uci = m.from + m.to + (m.promotion ?? '')
+        for (const mode of SYMMETRIES) {
+          const mfen = mirrorFen(fen, mode)
+          const moves = [mirrorUci(uci, mode)]
+          if (lineLegal(mfen, moves)) addDrill(mfen, moves, undefined, lesson.id, src, ply, st.notes?.[ply], st.text)
+        }
+      })
+    })
+  }
+  // last resorts to reach the minimum: mirrors of peer puzzles, then the remaining own mirrors
+  if (SIMILAR_MIN > out.length) {
+    for (const peer of peerLessons(lesson)) {
+      for (const p of puzzleSources(peer)) {
+        for (const mode of SYMMETRIES) addMirror(p, mode, peer.id)
+      }
+      if (out.length >= SIMILAR_MIN) break
+    }
+  }
+  if (SIMILAR_MIN > out.length) {
+    for (const mode of SYMMETRIES) {
+      for (const p of ownPuzzles) addMirror(p, mode, lesson.id)
+    }
+  }
+  similarCache.set(lesson.id, out)
+  return out
+}
+
+/** The step an item plays: a walk move becomes a one-move puzzle; a whole walk is asked from memory; a drill carries its own position and line. */
 export function itemStep(it: PracticeItem): LessonStep | undefined {
+  if (it.drill) return { kind: 'puzzle', fen: it.drill.fen, text: it.drill.text, moves: it.drill.moves, also: it.drill.also, why: it.drill.why }
   const base = LESSON_BY_ID.get(it.lessonId)?.steps[it.src]
   if (!base) return undefined
   if (it.fen && it.uci && base.kind === 'walk') return { kind: 'puzzle', fen: it.fen, text: base.text, moves: [it.uci], why: base.notes?.[it.ply ?? -1] }
@@ -102,32 +292,16 @@ export function shuffle<T>(xs: T[], rand = Math.random): T[] {
 }
 
 /**
- * A practice round for one lesson: every item you got wrong (the ones you keep getting wrong
- * twice), filled up with the rest of the lesson to `size`, shuffled so it is never in lesson
- * order. Repeats are spread apart, never back to back.
+ * A practice round for one lesson: 5-10 similar positions (see similarItems), every drill you
+ * got wrong before first, filled up with the rest, shuffled so it is never in lesson order.
+ * Each position is asked once — spaced repetition brings it back tomorrow, not again in this round.
  */
-export function buildRound(lesson: Lesson, memory: Map<string, Memory>, wrongNow: Set<string>, size = 10, rand = Math.random): PracticeItem[] {
-  const all = lessonItems(lesson)
+export function buildRound(lesson: Lesson, memory: { get(k: string): Memory | undefined }, wrongNow: { has(k: string): boolean }, size = 10, rand = Math.random): PracticeItem[] {
+  const all = similarItems(lesson)
   const weak = all.filter((it) => wrongNow.has(itemKey(it)) || (memory.get(itemKey(it))?.lapses ?? 0) > 0)
   const rest = shuffle(all.filter((it) => !weak.includes(it)), rand)
   const picked = [...weak, ...rest.slice(0, Math.max(0, size - weak.length))]
-  const round = shuffle([...picked], rand)
-  // repeat offenders come back a second time, at least three items later
-  for (const it of weak) {
-    if ((memory.get(itemKey(it))?.lapses ?? 0) + (wrongNow.has(itemKey(it)) ? 1 : 0) < 2) continue
-    // take it out and place both copies: the first anywhere that leaves room, the second 3+ later
-    round.splice(round.indexOf(it), 1)
-    const n = round.length
-    if (n < 2) {
-      round.push(it)
-      continue
-    }
-    const first = Math.floor(rand() * (n - 1))
-    round.splice(first, 0, it)
-    const second = first + 3 + Math.floor(rand() * (n + 1 - (first + 3) + 1))
-    round.splice(Math.min(second, round.length), 0, it)
-  }
-  return round
+  return shuffle([...picked], rand)
 }
 
 /** The final exam of a system: a mix from every level plus whole variations from move one. */
@@ -138,11 +312,6 @@ export function buildExam(system: string, rand = Math.random, size = 16, walks =
   return shuffle([...singles, ...lines], rand)
 }
 
-/** Where a wrong item goes back in: later in the round, never next — so it is recalled, not reflexed. */
-export function requeueAt(queueLength: number, rand = Math.random): number {
-  if (queueLength <= 1) return queueLength
-  return Math.min(queueLength, 2 + Math.floor(rand() * (queueLength - 1)))
-}
 
 // --- spaced repetition ---------------------------------------------------------------------
 
@@ -192,6 +361,8 @@ export function resolveMemoryItem(key: string): PracticeItem | null {
   if (!lesson) return null
   // a walk position: recover its move (and its step, for the note) from the lesson's walks
   if (second === 'pos') return lessonItems(lesson).find((x) => x.fen === rest) ?? null
+  // a similar-position drill: regenerate this lesson's deterministic pool and find it by key
+  if (second === 'drill') return similarItems(lesson).find((x) => itemKey(x) === key) ?? null
   const it: PracticeItem = { lessonId, src: Number(second), whole: rest === 'whole' || undefined }
   return itemStep(it) ? it : null
 }

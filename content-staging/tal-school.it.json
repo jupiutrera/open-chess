@@ -2,24 +2,14 @@
   "lessons": {
     "tal-school-sacrifice": {
       "title": "La scuola di Tal: il sacrificio di cavallo",
-      "intro": "Mikhail Tal non calcolava come una macchina. Creava complicazioni a cui l’avversario non sopravviveva — e i suoi sacrifici reggevano perché la geometria era giusta. Questa è la sua partita del Campionato del Mondo contro Botvinnik, 1961.",
+      "intro": "La regola di Tal: un re senza case di fuga vale più di un pezzo. Guarda la gabbia, poi aprila.",
       "steps": [
-        "Guarda come ci siamo arrivati. Botvinnik ha appena preso un pedone in e5 con …Axe5. Prima del colpo, nota le case di fuga del re nero — e chi controlla d7.",
-        "Il re di Botvinnik in b8 è rinchiuso dal suo stesso pedone in b7 e dalla torre in c8. I Neri hanno appena preso un pedone in e5 con …Axe5. Tocca ai Bianchi: prima di tutto, conta le case di fuga del re nero — e chi controlla d7.",
-        "Giocano i Bianchi — Tal tocca, 1961. Trova il sacrificio. Conta le case del re prima del materiale.",
-        "La logica: il cavallo non era mai l’obiettivo — lo era il percorso del pedone. Cxe5 devia la torre in d4, Cd7+ trascina l’alfiere da e8 in d7, e cxd7! ricattura in un pedone passato in settima. Il re nero, ancora rinchiuso dal pedone in b7, non può fermarlo. Un sacrificio è sano quando ogni risposta nemica perde qualcosa oltre al pezzo offerto.",
-        "Cosa ha capito Tal, qui, che i contatori di materiale perdono?"
+        "Il re nero è chiuso dal suo stesso pedone e dalla sua torre. Conta le sue case di fuga: quasi nessuna.",
+        "A te. Sacrifica il cavallo: apri la gabbia.",
+        "Pedone passato in settima. Il re non può ancora uscire. Ecco tutto il trucco."
       ],
       "why": {
-        "2": "Cxe5! Rxd4 Cd7+! Axd7 cxd7! La torre prende in d4, lo scacco di cavallo trascina l’alfiere, e cxd7 lascia un pedone passato in settima mentre il re nero resta rinchiuso dai suoi stessi pedoni. Tal era sotto un pezzo e vinceva a valanga: il re, non il materiale, è la vera valuta.",
-        "4": "Tal contava le case di fuga, non i punti: quando il pedone di c riprende in d7, il re nero resta bloccato dal suo pedone in b7 mentre il pedone passato avanza. Un sacrificio che rompe la gabbia si ripaga da sé."
-      },
-      "options": {
-        "4": [
-          "Un re intrappolato vale più di un pezzo: sacrifica per aprire la sua gabbia",
-          "I sacrifici funzionano solo se il matto segue subito",
-          "Scambia sempre a materiale pari prima di attaccare"
-        ]
+        "1": "Cxe5 trascina via la torre. Cd7+ trascina via l’alfiere. cxd7: il pedone corre a dama mentre il re resta in gabbia."
       }
     }
   }

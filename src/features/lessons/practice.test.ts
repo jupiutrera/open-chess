@@ -1,6 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest'
+import { Chess } from 'chess.js'
 import { LESSONS } from './lessonData'
-import { buildExam, buildRound, dueCount, dueItems, gradeItem, itemKey, itemStep, lessonItems, liveStreak, pruneMemory, requeueAt, schedule, type Memory } from './practice'
+import { buildExam, buildRound, dueCount, dueItems, gradeItem, itemKey, itemStep, lessonItems, liveStreak, pruneMemory, schedule, similarItems, SIMILAR_MAX, SIMILAR_MIN, type Memory } from './practice'
 
 // gradeItem persists through kvSet: back the store with a Map so tests stay deterministic
 const store = vi.hoisted(() => new Map<string, unknown>())
@@ -82,18 +83,15 @@ describe('practice rounds', () => {
     }
   })
 
-  it('every mistake is in the round, repeat offenders twice and never back to back', () => {
-    const all = lessonItems(setup)
+  it('every mistake is in the round exactly once — no question is asked twice', () => {
+    const all = similarItems(setup)
     const missed = [all[3], all[9]]
-    const memory = new Map<string, Memory>([[itemKey(all[9]), { ease: 2.3, interval: 1, due: NOW, reps: 0, lapses: 2 }]])
-    for (let seed = 1; seed < 40; seed++) {
+    const memory = new Map([[itemKey(all[9]), { ease: 2.3, interval: 1, due: NOW, reps: 0, lapses: 2 }]])
+    for (let seed = 1; seed !== 40; seed++) {
       const round = buildRound(setup, memory, new Set(missed.map(itemKey)), 10, seeded(seed))
       const keys = round.map(itemKey)
       for (const m of missed) expect(keys).toContain(itemKey(m))
-      // all[9] has lapsed before and was missed again: it comes twice, at least three apart
-      const at = keys.flatMap((k, i) => (k === itemKey(all[9]) ? [i] : []))
-      expect(at.length).toBe(2)
-      expect(at[1] - at[0]).toBeGreaterThanOrEqual(3)
+      expect(new Set(keys).size).toBe(keys.length)
     }
   })
 
@@ -103,10 +101,10 @@ describe('practice rounds', () => {
     const guided = lessonItems(setup).find((it) => it.fen && it.src === 1)!
     const missedInRecall = { ...guided, src: 2 }
     expect(itemKey(missedInRecall)).toBe(itemKey(guided))
-    const round = buildRound(setup, new Map(), new Set([itemKey(missedInRecall)]), 10, seeded(5))
-    expect(round.map(itemKey)).toContain(itemKey(guided))
-    const memory = new Map<string, Memory>([[itemKey(missedInRecall), { ease: 2.3, interval: 1, due: NOW - DAY, reps: 0, lapses: 1 }]])
-    expect(dueItems(memory, NOW).map(itemKey)).toEqual([itemKey(guided)])
+    const drill = similarItems(setup)[0]
+    expect(buildRound(setup, new Map(), new Set([itemKey(drill)]), 10, seeded(5)).map(itemKey)).toContain(itemKey(drill))
+    const memory = new Map([[itemKey(drill), { ease: 2.3, interval: 1, due: NOW - DAY, reps: 0, lapses: 1 }]])
+    expect(dueItems(memory, NOW).map(itemKey)).toEqual([itemKey(drill)])
   })
 
   it('rounds are shuffled — not the lesson order every time', () => {
@@ -115,13 +113,24 @@ describe('practice rounds', () => {
     expect(orders.size).toBeGreaterThan(1)
   })
 
-  it('a wrong item goes back later in the queue, never straight next', () => {
-    for (let n = 2; n < 12; n++) for (let seed = 1; seed < 20; seed++) {
-      const at = requeueAt(n, seeded(seed))
-      expect(at).toBeGreaterThanOrEqual(Math.min(2, n))
-      expect(at).toBeLessThanOrEqual(n)
+  it('every lesson has 5-10 similar-position drills: legal puzzle lines, none of them the lesson itself', () => {
+    for (const l of LESSONS) {
+      const items = similarItems(l)
+      expect(items.length, l.id).toBeGreaterThanOrEqual(SIMILAR_MIN)
+      expect(items.length, l.id).toBeLessThanOrEqual(SIMILAR_MAX)
+      expect(new Set(items.map(itemKey)).size, l.id).toBe(items.length)
+      const ownFens = new Set(l.steps.map((s) => s.fen))
+      for (const it of items) {
+        const st = itemStep(it)
+        expect(st?.kind, `${l.id} ${itemKey(it)}`).toBe('puzzle')
+        if (st?.kind !== 'puzzle') continue
+        expect(ownFens.has(st.fen), `${l.id} drill repeats a lesson position: ${st.fen}`).toBe(false)
+        const c = new Chess(st.fen)
+        for (const u of st.moves) expect(c.move({ from: u.slice(0, 2), to: u.slice(2, 4), promotion: u[4] }), `${l.id} ${u}`).toBeTruthy()
+      }
     }
-  })
+  }, 60000)
+
 
   it('a final exam mixes every level and includes whole variations from move one', () => {
     const exam = buildExam('london', seeded(3))
