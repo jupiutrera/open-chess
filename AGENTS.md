@@ -23,6 +23,8 @@ npm run android      # build + cap sync android
 
 Before calling something done: `lint`, `test` and `typecheck` pass, and `e2e` too if the change affects screens.
 
+**Live site = chess.massiveorganic.com.au** (own Apache host `massiveorganic.com.au`, docroot `/var/www/chess.massiveorganic.com.au`): publish = `npm run build` + `rsync -az --delete dist/ massiveorganic.com.au:/var/www/chess.massiveorganic.com.au/` per [docs/manual-deploy.md](docs/manual-deploy.md). GitHub is the git remote/fork PR queue only — do not rely on GitHub Pages/Actions for the live site.
+
 The `data:*` scripts (openings, puzzles, avatars, sounds) regenerate data in `public/data` and `src/assets` by downloading whole databases. Run them only when that is the task.
 
 ## Project rules
