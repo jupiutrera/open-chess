@@ -174,7 +174,7 @@ Your data lives in IndexedDB. Every row carries `updatedAt` and a soft delete, s
 
 ## 🚀 Getting started
 
-You need Node 22 or later.
+You need Node 24 or later.
 
 ```bash
 git clone https://github.com/jupiutrera/open-chess.git
@@ -198,7 +198,7 @@ npm run dev          # http://localhost:5173
 <details>
 <summary><b>📱 Android APK</b></summary>
 
-You also need JDK 21 and the Android SDK.
+You also need JDK 21 and the Android SDK. The APK runs on Android 8.0 or later.
 
 ```bash
 npm run android                      # web build + sync into the Android project
