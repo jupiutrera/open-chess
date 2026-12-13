@@ -55,7 +55,7 @@ export interface AppRoute {
   /** the navigation item this screen marks as current, when it has none of its own */
   section?: string | ((params: Params) => string)
   /** placeholder while the screen's code loads */
-  skeleton: 'board' | 'hub'
+  skeleton: 'board' | 'hub' | 'setup'
   /** navigation entries appear in the order of this table */
   nav?: NavPlace
 }
@@ -65,7 +65,7 @@ const page = (C: ComponentType) => () => createElement(C)
 /** Every screen of the app: App builds the routes, Layout the navigation and placeholders, useRouteChange the tab titles. */
 export const APP_ROUTES: AppRoute[] = [
   { path: '', element: page(Home), skeleton: 'hub', nav: { label: 'nav.home', icon: 'home', rail: 'top', mobile: 'bar' } },
-  { path: 'play', element: page(PlayHub), title: 'nav.play', skeleton: 'hub', nav: { label: 'nav.play', icon: 'play', rail: 'top', mobile: 'bar' } },
+  { path: 'play', element: page(PlayHub), title: 'nav.play', skeleton: 'setup', nav: { label: 'nav.play', icon: 'play', rail: 'top', mobile: 'bar' } },
   { path: 'league', element: page(League), title: 'league.title', skeleton: 'hub', nav: { label: 'league.title', icon: 'league', rail: 'top', mobile: 'more' } },
   { path: 'variants', element: page(VariantsHub), title: 'variants.title', skeleton: 'hub', nav: { label: 'variants.title', icon: 'variants', rail: 'top', mobile: 'more' } },
   { path: 'puzzles', element: page(PuzzlesHub), title: 'nav.puzzles', skeleton: 'hub', nav: { label: 'nav.puzzles', icon: 'puzzles', rail: 'top', mobile: 'bar' } },
@@ -85,8 +85,9 @@ export const APP_ROUTES: AppRoute[] = [
     section: (p) => (p.botId?.startsWith('league-') ? '/league' : '/play'),
     skeleton: 'board',
   },
-  { path: 'play/local', element: page(PlayLocal), title: 'play.local', section: '/play', skeleton: 'board' },
-  { path: 'variants/:id', element: page(VariantSetup), title: (p) => `variants.v.${p.id}.name`, section: '/variants', skeleton: 'hub' },
+  // Two players opens on its setup, laid out as Play's
+  { path: 'play/local', element: page(PlayLocal), title: 'play.local', section: '/play', skeleton: 'setup' },
+  { path: 'variants/:id', element: page(VariantSetup), title: (p) => `variants.v.${p.id}.name`, section: '/variants', skeleton: 'setup' },
   { path: 'variants/:id/play', element: page(VariantPlay), title: (p) => `variants.v.${p.id}.name`, section: '/variants', skeleton: 'board' },
   { path: 'review/:id', element: page(Review), title: 'review.title', section: '/games', skeleton: 'board' },
   { path: 'training', element: page(Training), title: 'training.title', section: '/', skeleton: 'hub' },

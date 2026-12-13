@@ -190,6 +190,8 @@
     "reasonUndo": "Ancora nessuna mossa da annullare",
     "reasonDraw": "Puoi proporre patta quando entrambi i colori hanno mosso",
     "reasonWait": "Aspetta {{name}}",
+    "discardTitle": "Scartare la partita?",
+    "discardSaved": "La partita non finita contro {{name}} verrà eliminata. Non si potrà recuperare.",
     "discardSavedLocal": "La partita a due giocatori non finita verrà eliminata. Non si potrà recuperare."
   },
   "bots": {
@@ -865,8 +867,6 @@
     },
     "vsYou": "Contro di te: {{w}}-{{d}}-{{l}}",
     "firstMeet": "Prima partita contro questo avversario",
-    "time": "Cadenza",
-    "play": "Gioca",
     "another": "Un altro avversario",
     "continue": "Partita di lega in corso contro {{name}}",
     "recent": "Avversari recenti",
@@ -880,6 +880,7 @@
     "abandonedTag": "Abbandonata",
     "ratingChange": "Rating {{before}} → {{after}}",
     "replaceSaved": "Hai una partita di lega non finita contro {{name}}. Iniziarne un’altra la conta come sconfitta.",
+    "discardSaved": "La partita di lega non finita contro {{name}} verrà eliminata e conterà come sconfitta.",
     "ratedRules": "Partita valida per il rating: senza aiuti, e lasciarla a metà conta come sconfitta.",
     "clockInc": "{{min}} min + {{inc}} s a mossa",
     "clockNoInc": "{{min}} min, senza incremento",
@@ -994,6 +995,7 @@
     "inProgress": "Partita a {{variant}} in corso contro {{name}}",
     "inProgressLocal": "Partita a {{variant}} in corso, due giocatori",
     "replaceSaved": "Hai una partita a {{variant}} non finita. Iniziarne un'altra la scarterà.",
+    "discardSaved": "La partita a {{variant}} non finita verrà eliminata. Non si potrà recuperare.",
     "saved": "Partita salvata. Puoi riprenderla da Varianti.",
     "checksGiven": "Scacchi: {{n}}/3",
     "loadFailed": "Impossibile caricare le regole delle varianti. Ricarica l’app e riprova."

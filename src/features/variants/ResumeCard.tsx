@@ -1,28 +1,36 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { Users } from '@phosphor-icons/react'
-import { Panel } from '../../ui/kit'
 import { useSettings } from '../../settings'
 import { botName } from '../play/bots'
 import { BotAvatar } from '../play/BotAvatar'
 import { clearLiveGame, loadLiveGame, type LiveGame } from '../play/liveGame'
+import { useDiscardSaved } from '../play/ReplaceSaved'
+import { PeopleAvatar, SavedGameCard } from '../play/SavedGameCard'
 import { variantById } from './catalog'
 import { variantResumeUrl } from './links'
 import { rivalById } from './rival'
 
-/** The variant game in progress, if any, and a way to drop it. */
+/**
+ * The variant game in progress, if any, and a way to drop it. Dropping asks first: the screen renders `sheet`
+ * beside the card, so the question outlives the card it was asked from.
+ */
 export function useVariantLive() {
+  const { t } = useTranslation()
   const [live, setLive] = useState(() => {
     const g = loadLiveGame('variant')
     // a variant that left the catalog can't be continued
     return g && variantById(g.variantId) ? g : null
   })
+  const { confirmDiscard, sheet } = useDiscardSaved()
   const discard = () => {
-    clearLiveGame('variant')
-    setLive(null)
+    if (!live) return
+    confirmDiscard(t('variants.discardSaved', { variant: t(`variants.v.${live.variantId}.name`) }), () => {
+      clearLiveGame('variant')
+      setLive(null)
+    })
   }
-  return { live, discard }
+  return { live, discard, sheet }
 }
 
 /** "Gardner in progress against Lola": continue the saved variant game or discard it, as on Play. */
@@ -33,24 +41,13 @@ export function VariantResumeCard({ live, onDiscard }: { live: LiveGame; onDisca
   const variant = t(`variants.v.${live.variantId}.name`)
   const bot = live.twoPlayers ? null : rivalById(live.botId)
   return (
-    <Panel className="flex flex-wrap items-center gap-3 p-3">
-      {bot ? (
-        <BotAvatar bot={bot} size={40} />
-      ) : (
-        <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-raise text-fg-2" aria-hidden>
-          <Users size={22} weight="bold" />
-        </span>
-      )}
-      <div className="min-w-0 flex-1">
-        <div className="font-bold">{bot ? t('variants.inProgress', { variant, name: botName(bot, lang) }) : t('variants.inProgressLocal', { variant })}</div>
-        <div className="tabular text-sm text-fg-3">{t('play.movesPlayed', { count: Math.ceil((live.moves?.length ?? 0) / 2) })}</div>
-      </div>
-      <button className="btn" onClick={onDiscard}>
-        {t('play.discard')}
-      </button>
-      <button className="btn btn-primary" onClick={() => nav(variantResumeUrl(live))}>
-        {t('play.continue')}
-      </button>
-    </Panel>
+    <SavedGameCard
+      avatar={bot ? <BotAvatar bot={bot} size={40} /> : <PeopleAvatar />}
+      title={bot ? t('variants.inProgress', { variant, name: botName(bot, lang) }) : t('variants.inProgressLocal', { variant })}
+      plies={live.moves?.length ?? 0}
+      tc={live.tc}
+      onContinue={() => nav(variantResumeUrl(live))}
+      onDiscard={onDiscard}
+    />
   )
 }

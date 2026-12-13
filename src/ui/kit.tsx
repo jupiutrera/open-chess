@@ -688,6 +688,53 @@ export function HubSkeleton() {
   )
 }
 
+/** Setup screen placeholder (Play, a variant, two players): the start position beside the bot panel, as SetupLayout lays them out. */
+export function SetupSkeleton() {
+  return (
+    <div className="mx-auto flex h-full max-w-6xl flex-col" aria-busy>
+      <div className="flex shrink-0 items-center px-4 pb-3 pt-4 lg:px-6 lg:pt-6">
+        <Skeleton className="h-8 w-40" />
+      </div>
+      <div className="grid min-h-0 flex-1 grid-rows-[minmax(0,1fr)] gap-5 px-4 pb-4 lg:grid-cols-[minmax(0,1fr)_380px] lg:px-6 lg:pb-6">
+        <div className="hidden lg:block">
+          <div className="mx-auto max-w-[min(100%,calc(100dvh-160px))]">
+            <div className="mb-2 flex h-12 items-center gap-2.5">
+              <Skeleton className="h-10 w-10" />
+              <Skeleton className="h-4 w-28" />
+            </div>
+            <Skeleton className="aspect-square w-full rounded" />
+          </div>
+        </div>
+        <div className="flex min-h-0 flex-col overflow-hidden rounded-ui-lg bg-panel">
+          <div className="flex shrink-0 items-center gap-3 border-b border-line p-3 lg:gap-4 lg:p-4">
+            <Skeleton className="h-14 w-14 shrink-0" />
+            <div className="min-w-0 flex-1 space-y-2">
+              <Skeleton className="h-5 w-40 max-w-full" />
+              <Skeleton className="h-4 w-full" />
+            </div>
+          </div>
+          <div className="shrink-0 border-b border-line p-2 lg:p-3">
+            <Skeleton className="h-11 w-full" />
+          </div>
+          <div className="min-h-[132px] flex-1 space-y-2 overflow-hidden p-3">
+            {Array.from({ length: 5 }, (_, i) => (
+              <Skeleton key={i} className="h-12 w-full" />
+            ))}
+          </div>
+          <div className="shrink-0 space-y-3 border-t border-line p-3 lg:p-4">
+            <Skeleton className="h-11 w-full" />
+            <div className="grid grid-cols-2 gap-2">
+              <Skeleton className="h-11" />
+              <Skeleton className="h-11" />
+            </div>
+            <Skeleton className="h-14 w-full rounded-xl" />
+          </div>
+        </div>
+      </div>
+    </div>
+  )
+}
+
 export function useOnline() {
   const [online, setOnline] = useState(navigator.onLine)
   useEffect(() => {

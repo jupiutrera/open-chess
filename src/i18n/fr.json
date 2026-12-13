@@ -190,6 +190,8 @@
     "reasonUndo": "Aucun coup à reprendre pour l'instant",
     "reasonDraw": "Vous pourrez proposer nulle quand les deux camps auront joué",
     "reasonWait": "Attendez {{name}}",
+    "discardTitle": "Abandonner la partie ?",
+    "discardSaved": "La partie non terminée contre {{name}} sera supprimée. Elle ne pourra pas être récupérée.",
     "discardSavedLocal": "La partie à deux joueurs non terminée sera supprimée. Elle ne pourra pas être récupérée."
   },
   "bots": {
@@ -865,8 +867,6 @@
     },
     "vsYou": "Contre toi : {{w}}-{{d}}-{{l}}",
     "firstMeet": "Première partie contre cet adversaire",
-    "time": "Cadence",
-    "play": "Jouer",
     "another": "Un autre adversaire",
     "continue": "Partie de ligue en cours contre {{name}}",
     "recent": "Adversaires récents",
@@ -880,6 +880,7 @@
     "abandonedTag": "Abandonnée",
     "ratingChange": "Classement {{before}} → {{after}}",
     "replaceSaved": "Tu as une partie de ligue inachevée contre {{name}}. En commencer une autre la compte comme une défaite.",
+    "discardSaved": "La partie de ligue inachevée contre {{name}} sera supprimée et comptera comme une défaite.",
     "ratedRules": "Partie classée : sans aide, et la laisser inachevée compte comme une défaite.",
     "clockInc": "{{min}} min + {{inc}} s par coup",
     "clockNoInc": "{{min}} min, sans incrément",
@@ -994,6 +995,7 @@
     "inProgress": "Partie de {{variant}} en cours contre {{name}}",
     "inProgressLocal": "Partie de {{variant}} en cours, à deux joueurs",
     "replaceSaved": "Vous avez une partie de {{variant}} non terminée. En commencer une autre l'abandonnera.",
+    "discardSaved": "La partie de {{variant}} non terminée sera supprimée. Elle ne pourra pas être récupérée.",
     "saved": "Partie enregistrée. Reprenez-la depuis Variantes.",
     "checksGiven": "Échecs : {{n}}/3",
     "loadFailed": "Impossible de charger les règles des variantes. Rechargez l’application et réessayez."

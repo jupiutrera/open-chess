@@ -72,3 +72,29 @@ export function useReplaceSaved() {
   )
   return { guard, sheet }
 }
+
+/**
+ * The question before a saved game is deleted from its card: the game can't be brought back, so it is always
+ * asked first, in the same words wherever the card is. `body` says what is lost (a league game counts as a loss).
+ */
+export function useDiscardSaved() {
+  const { t } = useTranslation()
+  // the request stays after the answer so the sheet keeps its text while it closes
+  const [ask, setAsk] = useState<{ body: string; go: () => void; open: boolean } | null>(null)
+  const close = () => setAsk((a) => a && { ...a, open: false })
+  const sheet = (
+    <ConfirmSheet
+      open={!!ask?.open}
+      title={t('play.discardTitle')}
+      body={ask?.body ?? ''}
+      confirmLabel={t('play.discard')}
+      onConfirm={() => {
+        const go = ask?.go
+        close()
+        go?.()
+      }}
+      onCancel={close}
+    />
+  )
+  return { confirmDiscard: (body: string, go: () => void) => setAsk({ body, go, open: true }), sheet }
+}

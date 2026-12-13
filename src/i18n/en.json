@@ -190,6 +190,8 @@
     "reasonUndo": "No moves to take back yet",
     "reasonDraw": "You can offer a draw once both sides have moved",
     "reasonWait": "Wait for {{name}}",
+    "discardTitle": "Discard the game?",
+    "discardSaved": "The unfinished game against {{name}} will be deleted. You can't get it back.",
     "discardSavedLocal": "The unfinished two-player game will be deleted. You can't get it back."
   },
   "bots": {
@@ -865,8 +867,6 @@
     },
     "vsYou": "Against you: {{w}}-{{d}}-{{l}}",
     "firstMeet": "First game against this rival",
-    "time": "Time control",
-    "play": "Play",
     "another": "Another rival",
     "continue": "League game in progress against {{name}}",
     "recent": "Recent rivals",
@@ -880,6 +880,7 @@
     "abandonedTag": "Abandoned",
     "ratingChange": "Rating {{before}} → {{after}}",
     "replaceSaved": "You have an unfinished league game against {{name}}. Starting another one counts it as a loss.",
+    "discardSaved": "The unfinished league game against {{name}} will be deleted and counts as a loss.",
     "ratedRules": "Rated game: no help, and leaving it unfinished counts as a loss.",
     "clockInc": "{{min}} min + {{inc}} s per move",
     "clockNoInc": "{{min}} min, no increment",
@@ -994,6 +995,7 @@
     "inProgress": "{{variant}} in progress against {{name}}",
     "inProgressLocal": "{{variant}} in progress, two players",
     "replaceSaved": "You have an unfinished game of {{variant}}. Starting a new one will discard it.",
+    "discardSaved": "The unfinished game of {{variant}} will be deleted. You can't get it back.",
     "saved": "Game saved. You can continue it from Variants.",
     "checksGiven": "Checks: {{n}}/3",
     "loadFailed": "Couldn't load the variants' rules. Reload the app and try again."

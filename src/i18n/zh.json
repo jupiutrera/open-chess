@@ -190,6 +190,8 @@
     "reasonUndo": "还没有可以悔的棋",
     "reasonDraw": "双方都走棋后才能提和",
     "reasonWait": "请等待 {{name}}",
+    "discardTitle": "放弃这局对局？",
+    "discardSaved": "与 {{name}} 的未完成对局将被删除，且无法恢复。",
     "discardSavedLocal": "未完成的双人对局将被删除，且无法恢复。"
   },
   "bots": {
@@ -865,8 +867,6 @@
     },
     "vsYou": "对你：{{w}}-{{d}}-{{l}}",
     "firstMeet": "第一次与这位对手对局",
-    "time": "用时",
-    "play": "开始",
     "another": "换一个对手",
     "continue": "与 {{name}} 的联赛对局进行中",
     "recent": "最近的对手",
@@ -880,6 +880,7 @@
     "abandonedTag": "已放弃",
     "ratingChange": "等级分 {{before}} → {{after}}",
     "replaceSaved": "你与 {{name}} 有一局未完成的联赛对局。开始新对局会将其算作负局。",
+    "discardSaved": "与 {{name}} 的未完成联赛对局将被删除，并算作负局。",
     "ratedRules": "计分对局：不提供任何辅助，中途离开算作负局。",
     "clockInc": "{{min}} 分钟 + 每步 {{inc}} 秒",
     "clockNoInc": "{{min}} 分钟，无加秒",
@@ -994,6 +995,7 @@
     "inProgress": "与 {{name}} 的{{variant}}对局进行中",
     "inProgressLocal": "{{variant}}双人对局进行中",
     "replaceSaved": "你有一局{{variant}}尚未结束。开始新对局将放弃它。",
+    "discardSaved": "未完成的{{variant}}对局将被删除，且无法恢复。",
     "saved": "对局已保存，可在“变体”中继续。",
     "checksGiven": "将军：{{n}}/3",
     "loadFailed": "无法加载变体规则。请重新加载应用后重试。"

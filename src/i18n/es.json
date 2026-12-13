@@ -190,6 +190,8 @@
     "reasonUndo": "Aún no hay jugadas que deshacer",
     "reasonDraw": "Puedes ofrecer tablas cuando hayan movido los dos bandos",
     "reasonWait": "Espera a {{name}}",
+    "discardTitle": "¿Descartar la partida?",
+    "discardSaved": "Se borrará la partida sin terminar contra {{name}}. No se puede recuperar.",
     "discardSavedLocal": "Se borrará la partida de dos jugadores sin terminar. No se puede recuperar."
   },
   "bots": {
@@ -865,8 +867,6 @@
     },
     "vsYou": "Contra ti: {{w}}-{{d}}-{{l}}",
     "firstMeet": "Primera partida contra este rival",
-    "time": "Ritmo",
-    "play": "Jugar",
     "another": "Otro rival",
     "continue": "Partida de liga en curso contra {{name}}",
     "recent": "Rivales recientes",
@@ -880,6 +880,7 @@
     "abandonedTag": "Abandonada",
     "ratingChange": "Rating {{before}} → {{after}}",
     "replaceSaved": "Tienes una partida de liga sin terminar contra {{name}}. Si empiezas otra, contará como derrota.",
+    "discardSaved": "Se borrará la partida de liga sin terminar contra {{name}} y contará como derrota.",
     "ratedRules": "Partida puntuada: sin ayudas, y abandonarla cuenta como derrota.",
     "clockInc": "{{min}} min + {{inc}} s por jugada",
     "clockNoInc": "{{min}} min, sin incremento",
@@ -994,6 +995,7 @@
     "inProgress": "Partida de {{variant}} en curso contra {{name}}",
     "inProgressLocal": "Partida de {{variant}} en curso, dos jugadores",
     "replaceSaved": "Tienes una partida de {{variant}} sin terminar. Si empiezas otra, se descartará.",
+    "discardSaved": "Se borrará la partida de {{variant}} sin terminar. No se puede recuperar.",
     "saved": "Partida guardada. Puedes continuarla desde Variantes.",
     "checksGiven": "Jaques: {{n}}/3",
     "loadFailed": "No se pudieron cargar las reglas de las variantes. Recarga la app e inténtalo de nuevo."
