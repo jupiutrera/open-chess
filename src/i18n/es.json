@@ -156,6 +156,7 @@
     "customStart": "Partida desde una posición personalizada",
     "standardStart": "Posición inicial",
     "invalidStart": "Esa posición no se puede jugar; la partida empezará desde la posición inicial.",
+    "challengeStart": "Este reto empieza desde esta posición",
     "typeMove": "Escribe una jugada (e4, Nf3, O-O)",
     "typeMoveButton": "Escribir jugada",
     "illegalMove": "«{{move}}» no es una jugada legal aquí",

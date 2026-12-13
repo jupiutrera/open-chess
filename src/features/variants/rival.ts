@@ -1,6 +1,7 @@
 import type { Bot } from '../play/bots'
 import type { ColorChoice } from '../play/BotGrid'
 import { DEFAULT_BOT, STANDARD_BOTS } from '../play/standardBots'
+import { timeControl } from '../play/timeControl'
 import type { Variant } from './catalog'
 
 const RIVAL_KEY = 'oc-variant-rival'
@@ -42,7 +43,8 @@ export function parseSetup(raw: string | null): SetupMemory {
     if (!s || typeof s !== 'object') return { colors: {}, tc: 'none', autoFlip: false }
     return {
       colors: s.colors && typeof s.colors === 'object' ? s.colors : {},
-      tc: typeof s.tc === 'string' ? s.tc : 'none',
+      // a clock nobody can read means no clock, as the game itself would take it
+      tc: timeControl(typeof s.tc === 'string' ? s.tc : null).id,
       autoFlip: s.autoFlip === true,
     }
   } catch {

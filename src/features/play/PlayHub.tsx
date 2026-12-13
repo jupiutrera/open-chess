@@ -26,6 +26,7 @@ import { useSettings } from '../../settings'
 import { localize } from '../../i18n/content'
 import { START_FEN } from '../../chess/util'
 import { customStartFen } from './startPosition'
+import { useWide } from './game/useWide'
 import { cloneBot } from '../clone/clone'
 import { rivalBot } from '../league/league'
 import { addOutcome, emptyWdl, gameOutcome, wdlGames } from '../profile/gameFilter'
@@ -118,6 +119,8 @@ export default function PlayHub() {
   // the start position: a challenge's own, a custom one from the URL or the usual one
   const startPosition = rules?.startFen ?? startFen ?? START_FEN
   const preview = <Board fen={startPosition} orientation={side === 'b' ? 'b' : 'w'} />
+  // the thumbnail is the phone's stand-in for the big board: one board on the page, not a hidden second one
+  const wide = useWide()
   // a challenge that needs a clock gets one when none was picked
   const clockTc = challengeClock(selected.challenge, tc) ?? tc
   const timeLabel = clockTc === 'none' ? t('play.noTime') : timeControl(clockTc).label
@@ -170,7 +173,7 @@ export default function PlayHub() {
             <div className="shrink-0 px-4 pb-3 lg:px-6">
               <Panel className="flex flex-wrap items-center gap-3 p-3">
                 {/* phones have no room for the big board: a start position that isn't the usual one shows small, as in the variants */}
-                {startPosition !== START_FEN && <Thumbnail>{preview}</Thumbnail>}
+                {!wide && startPosition !== START_FEN && <Thumbnail>{preview}</Thumbnail>}
                 <PuzzlePiece size={22} weight="bold" className="shrink-0 text-fg-3" />
                 <div className="min-w-0 flex-1 text-ui font-semibold">{startFen ? t('play.customStart') : t('play.invalidStart')}</div>
                 {startFen && (
@@ -192,11 +195,12 @@ export default function PlayHub() {
               </Panel>
             </div>
           )}
-          {!fenParam && rules?.startFen && startPosition !== START_FEN && (
+          {!wide && !fenParam && rules?.startFen && startPosition !== START_FEN && (
             <div className="shrink-0 px-4 pb-3 lg:hidden">
               <Panel className="flex items-center gap-3 p-3">
                 <Thumbnail>{preview}</Thumbnail>
-                <p className="min-w-0 flex-1 text-sm leading-snug text-fg-2">{localize(selected.bio, lang, `bots.${selected.id}.bio`)}</p>
+                {/* the rule itself is the detail of the row below: here only what the picture is */}
+                <p className="min-w-0 flex-1 text-ui font-semibold">{t('play.challengeStart')}</p>
               </Panel>
             </div>
           )}

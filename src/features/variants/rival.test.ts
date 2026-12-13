@@ -19,5 +19,6 @@ describe('parseSetup', () => {
     expect(parseSetup('not json')).toEqual({ colors: {}, tc: 'none', autoFlip: false })
     expect(parseSetup('null')).toEqual({ colors: {}, tc: 'none', autoFlip: false })
     expect(parseSetup(JSON.stringify({ colors: 3, tc: 9, autoFlip: 'yes' }))).toEqual({ colors: {}, tc: 'none', autoFlip: false })
+    expect(parseSetup(JSON.stringify({ tc: 'nonsense' })).tc).toBe('none')
   })
 })

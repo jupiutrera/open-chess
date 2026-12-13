@@ -7,6 +7,7 @@ import { useSettings } from '../../settings'
 import { botName, resolveBot } from './bots'
 import { loadLiveGame, type LiveGame } from './liveGame'
 import { rivalBot } from '../league/league'
+import { refocusIfLost } from './game/useGameEnd'
 
 /** The "you have an unfinished game" question, shared by every way of starting a bot game. */
 export function ReplaceSavedSheet({
@@ -92,6 +93,8 @@ export function useDiscardSaved() {
         const go = ask?.go
         close()
         go?.()
+        // the card and the button that asked are gone: focus lands on the page heading unless the screen put it elsewhere
+        refocusIfLost()
       }}
       onCancel={close}
     />
