@@ -16,10 +16,11 @@ test('a board filled with white pawns is saved, analysed and played against a bo
   await page.getByRole('button', { name: 'Editor' }).click()
   const editor = page.getByRole('dialog', { name: 'Board editor' })
   const done = editor.getByRole('button', { name: 'Done' })
-  const problem = editor.getByRole('alert')
+  // the one that says something: the toasts keep their own alert region, empty here, inside the open sheet
+  const problem = editor.getByRole('alert').filter({ hasText: /\S/ })
   const square = (name: string) => editor.getByRole('button', { name, exact: true })
 
-  // what is wrong is said beside the button, inside the sheet: a toast would come up underneath it
+  // what is wrong is said beside the button for as long as it is wrong: a toast would go away
   await editor.getByRole('button', { name: 'Clear board' }).click()
   await expect(problem).toContainText('Each side needs exactly one king')
   await expect(done).toBeDisabled()

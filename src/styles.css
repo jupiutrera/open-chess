@@ -720,6 +720,10 @@ cg-board square.right {
     transform: translateY(6px);
   }
 }
+/* toasts whose layer moves into a dialog, or out of it, are already on screen: they don't enter twice */
+[data-moving] .enter {
+  transition: none;
+}
 .pop {
   transition:
     opacity 180ms var(--ease-out),
