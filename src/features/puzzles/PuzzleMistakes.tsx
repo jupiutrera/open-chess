@@ -25,6 +25,8 @@ export default function PuzzleMistakes() {
   const [key, setKey] = useState(0)
   /** puzzles of this run already recorded: only the first finish counts, a Retry never records again */
   const recorded = useRef(new Set<string>())
+  /** an attempt is being stored: the counts on screen are still the ones from before it */
+  const [settling, setSettling] = useState(false)
 
   useEffect(() => {
     void mistakePuzzles().then((items) => {
@@ -46,9 +48,11 @@ export default function PuzzleMistakes() {
       if (!puzzle || recorded.current.has(puzzle.id)) return
       recorded.current.add(puzzle.id)
       // the run in progress keeps its order; only the counts follow the new attempt
+      setSettling(true)
       void recordAttempt(puzzle, solved, 'mistakes', false)
         .then(() => mistakePuzzles())
         .then(setAll)
+        .finally(() => setSettling(false))
     },
   })
   const done = pz.status === 'solved' || pz.status === 'failed'
@@ -112,7 +116,7 @@ export default function PuzzleMistakes() {
                     )}
               </div>
               <p className="pb-1.5 text-fg-3">
-                {everything ? t(pending ? 'puzzles.memoryAllOn' : 'puzzles.memoryAhead') : done && last ? (pending ? t('puzzles.memoryLeft', { count: pending }) : t('puzzles.memoryDone')) : t('puzzles.memoryHow')}
+                {everything ? t(pending ? 'puzzles.memoryAllOn' : 'puzzles.memoryAhead') : done && last && !settling ? (pending ? t('puzzles.memoryLeft', { count: pending }) : t('puzzles.memoryDone')) : t('puzzles.memoryHow')}
               </p>
             </div>
           )}

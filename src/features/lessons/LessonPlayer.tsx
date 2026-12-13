@@ -89,7 +89,9 @@ export default function LessonPlayer() {
   // a fresh line per try: Retry restarts it
   // eslint-disable-next-line react-hooks/exhaustive-deps -- `attempt` is the retry counter
   const line = useMemo(() => (step?.kind === 'puzzle' ? { ...step } : null), [step, attempt])
-  // usePuzzle plays the success sound itself, and only for a step solved without a miss, a hint or the solution
+  // usePuzzle plays the success sound itself, and only for a step solved without a miss, a hint or the solution.
+  // Progress is how far the lesson was read, not a score: a step seen through its solution counts too,
+  // as one finished after hints and any number of tries always did.
   const pz = usePuzzle(line, { setupMove: false, onDone: saveStep })
   const state: State = line ? puzzleState(pz.status) : practiceState
   const board = line ? pz : { fen, lastMove, highlights }

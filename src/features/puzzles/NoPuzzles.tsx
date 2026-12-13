@@ -6,7 +6,8 @@ import type { NoPuzzleReason } from './puzzlesData'
 
 /**
  * Why a puzzle screen has nothing to play, with the way out: Retry when the connection is to blame,
- * playing the tried ones again when they ran out, and always Back. Rated and the run modes share it.
+ * playing the tried ones again when they ran out (Retry where that cannot be asked), and always Back.
+ * Rated and the run modes share it.
  */
 export function NoPuzzles({
   reason,
@@ -31,7 +32,7 @@ export function NoPuzzles({
           {t('puzzles.includePlayed')}
         </button>
       )}
-      {reason === 'offline' && (
+      {(reason === 'offline' || (reason === 'exhausted' && !onIncludePlayed)) && (
         <button className="btn btn-primary" onClick={onRetry}>
           <ArrowCounterClockwise size={20} weight="bold" /> {t('common.retry')}
         </button>

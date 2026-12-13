@@ -16,6 +16,11 @@ import { TrainerStatus } from '../puzzles/TrainerStatus'
 export default function OpeningTrainer() {
   const { color = 'w' } = useParams()
   const side = color === 'b' ? 'b' : 'w'
+  // a trainer per side: nothing of the other side's session shows while this one loads
+  return <Trainer key={side} side={side} />
+}
+
+function Trainer({ side }: { side: 'w' | 'b' }) {
   const { t } = useTranslation()
   const nav = useNavigate()
   const [queue, setQueue] = useState<RepertoireRow[] | null>(null)

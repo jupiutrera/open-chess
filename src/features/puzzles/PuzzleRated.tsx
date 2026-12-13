@@ -27,8 +27,11 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
   // the attempt guard: one result per puzzle shown (a puzzle served twice in a row is a new attempt)
   const recorded = useRef<string | null>(null)
   const shownId = useRef<string | null>(null)
+  /** bumped per puzzle shown or retried: a rating change that arrives late belongs to none of them */
+  const attempt = useRef(0)
 
   const load = useCallback(async () => {
+    attempt.current++
     setDelta(null)
     const r = await getPuzzleRating()
     setRating(r.rating)
@@ -52,6 +55,7 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
 
   const retry = () => {
     // the rating change belongs to the first try; a retry is practice and records nothing
+    attempt.current++
     setDelta(null)
     setPuzzle((p) => (p ? { ...p } : p))
     setKey((k) => k + 1)
@@ -61,13 +65,14 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
     onDone: async (solved) => {
       if (!puzzle || recorded.current === puzzle.id) return
       recorded.current = puzzle.id
+      const mine = attempt.current
       // the daily puzzle counts once: coming back to it later is practice
       if (daily && (await triedIn(puzzle.id, 'daily'))) return
       const before = rating ?? 0
       const after = await recordAttempt(puzzle, solved, daily ? 'daily' : theme ? 'theme' : 'rated', !daily, daily ? undefined : theme)
       if (after !== undefined) {
-        setDelta(after - before)
         setRating(after)
+        if (mine === attempt.current) setDelta(after - before)
       }
     },
   })
