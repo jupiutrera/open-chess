@@ -12,7 +12,12 @@ const afterE4 = 'rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1'
 const found = (score: Score, depth = 12) => ({ depth, lines: [{ score }] })
 /** A puzzle whose review scored the position `score`, with d4 as the best move and a3 played in the game. */
 const puzzle = (score: Score) =>
-  ({ reviewed: { fen: start, score, lines: [{ multipv: 1, depth: 14, score, pv: ['d2d4'] }] }, playedUci: 'a2a3' }) as MistakePuzzle
+  ({
+    ply: 1,
+    playedUci: 'a2a3',
+    reviewed: { fen: start, score, lines: [{ multipv: 1, depth: 14, score, pv: ['d2d4'] }] },
+    game: { startFen: start, fens: [start], moves: [], headers: {} },
+  }) as unknown as MistakePuzzle
 
 describe('another answer to a mistake puzzle', () => {
   beforeEach(() => search.mockReset())
@@ -34,6 +39,8 @@ describe('another answer to a mistake puzzle', () => {
   it('is accepted when it keeps what the best move had', async () => {
     search.mockResolvedValueOnce(found({ cp: 850 }))
     expect(await isGoodAlternative(puzzle({ cp: 900 }), 'e2e4')).toBe(true)
+    // searched as a move of its game, like a retry in the review
+    expect(search).toHaveBeenCalledWith(afterE4, expect.objectContaining({ history: { startFen: start, moves: ['e2e4'] } }))
   })
 
   it('is refused when it throws most of the advantage away', async () => {

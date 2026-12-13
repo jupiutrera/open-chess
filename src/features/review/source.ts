@@ -1,9 +1,8 @@
 import { sharedEngine, type Score } from '../../engine/engine'
-import { chessRetryScore } from './retry'
+import { gameRetryScore } from './retry'
 import type { Variant } from '../variants/catalog'
 import type { Rules } from '../variants/rules'
 import { chessAnalyst, parseGame, type Analyst, type ParsedGame } from './analyze'
-import { repetitionDraws, terminalScore } from './classify'
 import { CHESS_REVIEW, type ReviewRules } from './rules'
 
 /**
@@ -36,12 +35,7 @@ export function chessSource(pgn: string): ReviewSource {
     parsed,
     rules: CHESS_REVIEW,
     analyst: (depth) => chessAnalyst(parsed, depth),
-    retryScore: async (ply, uci, fenAfter) => {
-      // a third repetition is a draw the position alone does not show
-      if (!terminalScore(fenAfter) && repetitionDraws([...parsed.fens.slice(0, ply), fenAfter])[ply]) return { cp: 0 }
-      const moves = [...parsed.moves.slice(0, ply - 1).map((m) => m.uci), uci]
-      return chessRetryScore(fenAfter, { startFen: parsed.startFen, moves })
-    },
+    retryScore: (ply, uci, fenAfter) => gameRetryScore(parsed, ply, uci, fenAfter),
     stop: () => sharedEngine().stop(),
     dispose: () => {},
   }

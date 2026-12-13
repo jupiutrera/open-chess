@@ -87,21 +87,21 @@ test('a retried move is marked like a puzzle answer, and Best move and Retry sta
 
   await retry.click()
   await expect(retry).toHaveAttribute('aria-pressed', 'true')
-  await expect(page.getByText('Find a better move')).toBeVisible()
+  await expect(page.getByText('Find a better move', { exact: true })).toBeVisible()
   // the way out stays on screen through the retry
   await expect(best).toBeVisible()
 
   // the move of the game is the mistake itself: red, then back to the position to try again
   await move(page, 'e1', 'e2')
   await expect(page.locator('cg-board square.wrong')).toBeVisible()
-  await expect(page.locator('main').getByText('Not that one. Try again')).toBeVisible()
+  await expect(page.getByText('Not that one. Try again', { exact: true })).toBeVisible()
   await expect(page.locator('cg-board square.wrong')).toHaveCount(0)
-  await expect(page.getByText('Find a better move')).toBeVisible()
+  await expect(page.getByText('Find a better move', { exact: true })).toBeVisible()
   await expect(best).toBeVisible()
 
   await move(page, 'g1', 'f3')
   await expect(page.locator('cg-board square.right')).toBeVisible()
-  await expect(page.locator('main').getByText('Nf3 is the best move.')).toBeVisible()
+  await expect(page.getByText('Nf3 is the best move.', { exact: true })).toBeVisible()
 
   // pressing Retry again leaves the retry: the game's own move is back, with its mark
   await retry.click()

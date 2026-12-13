@@ -21,6 +21,8 @@ describe('pgnVariant', () => {
   it('takes a game with no Variant tag, or a name of standard chess, as standard', () => {
     expect(pgnVariant('1. e4 e5 *')).toBe('standard')
     for (const name of ['Standard', 'Chess', 'From Position', 'Chess960']) expect(pgnVariant(tagged(name))).toBe('standard')
+    // tools name standard chess in ways no list can hold: a name nobody knows is left to chess.js
+    for (const name of ['Standard chess', 'Classical', 'Chess 960 (Fischer Random)', 'Some Tool 3.1']) expect(pgnVariant(tagged(name))).toBe('standard')
   })
   it('finds the catalog variant under the names sites and engines give it', () => {
     expect(pgnVariant(tagged('Three-check'))).toBe(variantById('threecheck'))

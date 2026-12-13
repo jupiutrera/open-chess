@@ -3,7 +3,8 @@ import { beforeEach, describe, expect, it, vi } from 'vitest'
 const search = vi.hoisted(() => vi.fn())
 vi.mock('../../engine/engine', () => ({ sharedEngine: () => ({ search }) }))
 import type { StoredReview } from './explain'
-import { RETRY_DEPTH, chessRetryScore, evalBefore } from './retry'
+import { parseGame } from './analyze'
+import { RETRY_DEPTH, chessRetryScore, evalBefore, gameRetryScore } from './retry'
 
 const start = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1'
 const afterE4 = 'rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1'
@@ -45,5 +46,24 @@ describe('chessRetryScore', () => {
   it('takes a forced mate found before the depth', async () => {
     search.mockResolvedValueOnce({ depth: 5, lines: [{ score: { mate: -2 } }] })
     expect(await chessRetryScore(afterE4)).toEqual({ mate: -2 })
+  })
+})
+
+describe('gameRetryScore', () => {
+  beforeEach(() => search.mockReset())
+  // the knights go out and back twice; Black's fourth move was 4... d5
+  const game = parseGame('1. Nf3 Nf6 2. Ng1 Ng8 3. Nf3 Nf6 4. Ng1 d5 *')
+
+  it('scores a retry that repeats the position a third time as the draw it is', async () => {
+    // 4... Ng8 instead: the start position for the third time
+    expect(await gameRetryScore(game, 8, 'f6g8', game.fens[0])).toEqual({ cp: 0 })
+    expect(search).not.toHaveBeenCalled()
+  })
+  it('hands the engine the game up to the retried move', async () => {
+    search.mockResolvedValueOnce({ depth: RETRY_DEPTH, lines: [{ score: { cp: -20 } }] })
+    const fenAfter = 'rnbqkb1r/pppp1ppp/5n2/4p3/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 5'
+    expect(await gameRetryScore(game, 8, 'e7e5', fenAfter)).toEqual({ cp: -20 })
+    const moves = ['g1f3', 'g8f6', 'f3g1', 'f6g8', 'g1f3', 'g8f6', 'f3g1', 'e7e5']
+    expect(search).toHaveBeenCalledWith(fenAfter, { depth: RETRY_DEPTH, history: { startFen: game.startFen, moves } })
   })
 })

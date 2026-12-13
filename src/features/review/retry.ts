@@ -1,5 +1,6 @@
 import { sharedEngine, type Score } from '../../engine/engine'
-import { terminalScore, type PositionEval } from './classify'
+import type { ParsedGame } from './analyze'
+import { repetitionDraws, terminalScore, type PositionEval } from './classify'
 import { positionScore, type StoredReview } from './explain'
 
 /** How deep a retried move is looked at: enough to tell a good move from the one played. */
@@ -32,4 +33,15 @@ export async function chessRetryScore(fenAfter: string, history?: { startFen: st
   // a search cut short by another one is no verdict (a forced mate may be all found well before the depth)
   if (!line || (r.depth < RETRY_DEPTH - 4 && line.score.mate === undefined)) throw new Error('retry: no verdict')
   return line.score
+}
+
+/**
+ * The score, from White's side, after `uci` is played instead of move `ply` of a standard game (`fenAfter`
+ * is where it leads): the game so far counts, so a third repetition is the draw it would be on the board.
+ */
+export function gameRetryScore(game: Pick<ParsedGame, 'startFen' | 'fens' | 'moves'>, ply: number, uci: string, fenAfter: string): Promise<Score> {
+  // a repetition is a draw the position alone does not show
+  if (!terminalScore(fenAfter) && repetitionDraws([...game.fens.slice(0, ply), fenAfter])[ply]) return Promise.resolve({ cp: 0 })
+  const moves = [...game.moves.slice(0, ply - 1).map((m) => m.uci), uci]
+  return chessRetryScore(fenAfter, { startFen: game.startFen, moves })
 }

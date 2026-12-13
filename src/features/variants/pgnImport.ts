@@ -3,23 +3,42 @@ import { parsePosition } from './fen'
 import { pgnHeader } from './pgn'
 import type { Rules } from './rules'
 
-/** Variant headers that are standard chess under another name; Chess960 keeps going through chess.js as before. */
-const STANDARD = new Set(['standard', 'chess', 'normal', 'fromposition', 'chess960', 'fischerandom', 'fischerrandom'])
+/**
+ * Variants other sites and tools export that are not standard chess and that the app does not have. Only
+ * these are refused by name: tools tag standard games in many ways ("Standard chess", "Classical"…), so any
+ * other name the catalog does not know is left to chess.js, as before.
+ */
+const FOREIGN = new Set([
+  'crazyhouse',
+  'bughouse',
+  'giveaway',
+  'suicide',
+  'losers',
+  'duck',
+  'duckchess',
+  'fogofwar',
+  'seirawan',
+  'schess',
+  'xiangqi',
+  'shogi',
+  'janggi',
+  'makruk',
+  'shatranj',
+])
 
 /** "Three-check", "3check" and "threecheck" are one name. */
 const plain = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '')
 
 /**
- * What a PGN's Variant header names: standard chess (also without the header), a variant of the catalog
- * (by its id or by the name Fairy-Stockfish gives it, which is what our own PGNs carry), or one the app
- * does not have. A variant game read as standard chess would be reviewed with the wrong rules.
+ * What a PGN's Variant header names: a variant of the catalog (by its id or by the name Fairy-Stockfish
+ * gives it, which is what our own PGNs carry), one the app does not have, or standard chess (also without
+ * the header). A variant game read as standard chess would be reviewed with the wrong rules.
  */
 export function pgnVariant(pgn: string): Variant | 'standard' | 'unknown' {
   const header = pgnHeader(pgn, 'Variant')
   if (!header) return 'standard'
   const name = plain(header)
-  if (!name || STANDARD.has(name)) return 'standard'
-  return VARIANTS.find((v) => plain(v.id) === name || plain(v.engine) === name) ?? 'unknown'
+  return VARIANTS.find((v) => plain(v.id) === name || plain(v.engine) === name) ?? (FOREIGN.has(name) ? 'unknown' : 'standard')
 }
 
 /** A start position on the variant's own board: the rules library is not handed one it could choke on. */

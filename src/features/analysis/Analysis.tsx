@@ -88,8 +88,14 @@ export default function Analysis() {
     const side = params.get('orientation')
     const sent = side === 'white' || side === 'black' ? side : null
     try {
-      if (pgn) game.loadPgn(pgn)
-      else if (fen || line) {
+      if (pgn) {
+        // this board is Stockfish's: a variant game played through as standard chess would be another game
+        if (pgnVariant(pgn) !== 'standard') {
+          toast(t('analysis.variantPgn'), 'error')
+          return
+        }
+        game.loadPgn(pgn)
+      } else if (fen || line) {
         const problem = fen ? positionProblem(fen) : null
         if (problem) {
           toast(t(`analysis.illegal.${problem}`), 'error')

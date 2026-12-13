@@ -1,7 +1,7 @@
 import { db, type GameRow, type PuzzleAttemptRow } from '../../db/db'
 import { retryAccepted, type PositionEval, type Quality } from '../review/classify'
-import { parseGame } from '../review/analyze'
-import { chessRetryScore, evalBefore } from '../review/retry'
+import { parseGame, type ParsedGame } from '../review/analyze'
+import { evalBefore, gameRetryScore } from '../review/retry'
 import type { Puzzle } from './puzzlesData'
 import { Chess } from 'chess.js'
 import { playUci } from '../../chess/util'
@@ -17,6 +17,8 @@ export interface MistakePuzzle extends Puzzle {
   playedUci: string
   /** what the game's review knew of the position to solve: another answer is graded against it */
   reviewed: PositionEval
+  /** the game it comes from (one object for all its puzzles): another answer is scored with its history */
+  game: ParsedGame
   quality: Quality
   opponent: string
 }
@@ -56,6 +58,7 @@ export function mistakesFromGame(game: GameRow): MistakePuzzle[] {
       san: m.san,
       playedUci: m.uci,
       reviewed: evalBefore(review, parsed.fens, m.ply),
+      game: parsed,
       quality: m.quality,
       opponent: game.userColor === 'w' ? game.black : game.white,
     })
@@ -87,14 +90,14 @@ export async function mistakePuzzles(now = Date.now()): Promise<ScheduledMistake
 
 /**
  * Whether an answer that isn't the stored best move still solves a mistake puzzle. It is the verdict the game's
- * review gives a retried move (the same evaluation before, the same search after, the same bar), so a move
- * passes here exactly when it passes there. Rejects when the engine gave no verdict.
+ * review gives a retried move (the same evaluation before, the same search after with the game so far, the
+ * same bar), so a move passes here exactly when it passes there. Rejects when the engine gave no verdict.
  */
 export async function isGoodAlternative(p: MistakePuzzle, uci: string): Promise<boolean> {
   // the game's own move is the mistake being practised
   if (uci === p.playedUci) return false
   const c = new Chess(p.reviewed.fen)
   if (!playUci(c, uci)) return false
-  const after = await chessRetryScore(c.fen())
+  const after = await gameRetryScore(p.game, p.ply, uci, c.fen())
   return retryAccepted(p.reviewed, { fen: c.fen(), lines: [], score: after }, uci, p.playedUci)
 }
