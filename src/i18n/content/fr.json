@@ -9471,7 +9471,7 @@
    "intro": "Le pion fait dame avec échec — et perd la nouvelle dame exprès. Voyez pourquoi la prendre gagne quand même.",
    "steps": [
     "Sacrifie le pion en course : sa promotion attire le roi hors de sa place.",
-    "Aux Noirs de jouer. Pousse le pion jusqu’à la dame.",
+    "Aux Noirs. Laissez courir le pion — sa promotion attire le roi blanc hors de position.",
     "Regardez la suite de la partie : le leurrage fonctionne."
    ],
    "why": {
@@ -9497,7 +9497,7 @@
    "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame — la partie du siècle, New York 1956, contre Donald Byrne, à treize ans.",
    "steps": [
     "Attire l’unique défenseur, puis donne échec à chaque coup.",
-    "Aux Noirs de jouer. Offre le fou, attire la dame.",
+    "Aux Noirs. Une seule pièce garde la case où tout passe — trouvez l'offre qui l'en arrache.",
     "Regardez la suite : l'échec de déviation chasse le roi."
    ],
    "why": {
@@ -9778,7 +9778,7 @@
    "intro": "Le roi noir en c7 n'a qu'une seule fuite, capturer la tour en d6, tandis que le cavalier c5 garde le pion b7. Txd5 déplace cette tour en gagnant le cavalier, attire le pion e6 et prépare une fourchette sur la tour b8.",
    "steps": [
     "Seule fuite du roi c7 : capturer la tour d6 ; le cavalier d5 n'est défendu que par le pion e6, aussi attaqué par le cavalier c5.",
-    "À vous. Prenez le cavalier d5 avec votre tour.",
+    "À vous. Le cavalier n'a qu'un défenseur, et le capturer l'arrache de sa case — trouvez la capture.",
     "Suivez le roi blanc : il mange le pion d5 pendant que les pions noirs arrivent trop tard."
    ],
    "why": {
@@ -9803,8 +9803,8 @@
    "title": "L’école de Kasparov : le coup de cavalier contre Roos",
    "intro": "Le roi blanc en h2 garde des fuites vers g3, h1 et g1, mais ses gardiens sont exposés : le fou g2 et le pion h3 se trouvent là où un cavalier atterrit en f4. Cf4 offre ce cavalier au fou e3 et au cavalier e2, le pion e5 et le fou g5 attendant derrière.",
    "steps": [
-    "Cf4 est attaqué par le fou e3 et le cavalier e2, soutenu par le pion e5 et le fou g5 ; il frappe le fou g2 et le pion h3 près du roi h2.",
-    "Aux Noirs. Offrez le cavalier en f4.",
+    "La case avancée est attaquée par le fou et le cavalier, soutenue par le pion et le fou. De là, elle frappe le fou et le pion près du roi blanc.",
+    "Aux Noirs. Offrez le cavalier là où deux pièces blanches l'attaquent, mais où un pion et un fou soutiennent les vôtres — trouvez la case.",
     "Les Noirs serrent toujours le roi h2 : dame en f6, tour en e8, la dame vise le pion g4."
    ],
    "why": {
@@ -9829,8 +9829,8 @@
    "title": "L’école de Kasparov : le coup de cavalier contre Dunne",
    "intro": "Le roi blanc en g1 ne peut que glisser vers h1 — les pions f2, g2, h2 et la tour f1 l'enferment. Cc5 offre le cavalier au seul fou e3, la dame c7 attendant derrière la case.",
    "steps": [
-    "Seule fuite du roi g1 : h1, derrière les pions f2, g2, h2 ; Cc5 n'est attaqué que par le fou e3, dame c7 et pion d6 derrière.",
-    "Aux Noirs. Plantez le cavalier en c5.",
+    "Une case centrale n'est attaquée que par un seul fou, avec dame et pion derrière. Le roi blanc est enfermé par ses propres pions.",
+    "Aux Noirs. Occupez la case qu'un seul fou attaque — trouvez le coup de cavalier.",
     "Le matériel reste égal pendant que les pions noirs martèlent l'aile dame : b5, la tour prend, le fou se développe."
    ],
    "why": {
@@ -9855,8 +9855,8 @@
    "title": "L’école de Kasparov : le coup de cavalier contre Rogers",
    "intro": "Le roi noir en g8 n'a que la fuite h8 derrière les pions f7, g7 et h7. Cd5 plante le cavalier là où seul le fou e6 le conteste, tandis que le pion e4, le fou b3 et le cavalier e3 gardent tous la case.",
    "steps": [
-    "Cd5 n'est défendu que par le fou e6, tenu par le pion e4, le fou b3 et le cavalier e3 ; seule fuite du roi g8 : h8 derrière ses pions.",
-    "À vous. Amenez le cavalier c3 en d5.",
+    "La case centrale avancée n'est contestée que par un fou, tenue par un pion, un fou et un cavalier. La seule fuite du roi noir est derrière ses pions.",
+    "À vous. Occupez la case avancée que son seul rival ne peut pas prendre avec profit — trouvez le coup de cavalier.",
     "Regardez la tour venir en d1 et le cavalier raider en c7 pendant que la dame noire ne frappe rien."
    ],
    "why": {
@@ -9881,8 +9881,8 @@
    "title": "L’école de Kasparov : le coup de cavalier contre Rogers",
    "intro": "Le pion d6 n'a aucun défenseur, et depuis d6 le cavalier qui le capture couvre f7 près des fuites du roi h8. Cxd6 empoche simplement ce pion — le vrai combat commence un coup plus tard, pour la tour c8.",
    "steps": [
-    "Le pion d6 n'a aucun défenseur, donc le cavalier c4 le capture gratuitement ; le cavalier d6 attaque f7, couvrant la fuite g8 du roi h8.",
-    "À vous. Capturez le pion d6 sans défense.",
+    "Un pion est sans aucun défenseur. Le capturer gratuitement attaque aussi f7 et couvre la case de fuite du roi.",
+    "À vous. Prenez ce que personne ne défend — la capture couvre elle-même la case de fuite du roi.",
     "Deux cavaliers harcèlent les fous égarés : Cxf5 d'abord, puis l'autre cavalier se poste en e7."
    ],
    "why": {
@@ -9907,8 +9907,8 @@
    "title": "L’école de Kasparov : la percée de pion contre Sendur",
    "intro": "Le cavalier noir en c7 siège près de la tour a8 soutenant le pion e6, tandis que le roi g8 se cache derrière les pions f7, g7 et h7 avec h8, g7 et f8 comme fuites. f5 attaque le pion g6 gardant ce roi, le fou g4 derrière la percée.",
    "steps": [
-    "f5 n'est frappé que par le pion g6, gardé par le fou g4 ; fxg6 déchire la couverture du roi g8, fuites h8, g7, f8 derrière son mur de pions.",
-    "À vous. Percée avec le pion f en f5.",
+    "La case de rupture n'est frappée que par un pion et soutenue par un fou. Rompre arrache la couverture du roi derrière son bouclier de pions.",
+    "À vous. Rompez là où un seul pion attaque et où votre fou soutient le pion — trouvez la poussée.",
     "Les Blancs font rouler le pion h contre la couverture g6 déchirée pendant que la tour d7 sonde le septième rang."
    ],
    "why": {
@@ -9933,8 +9933,8 @@
    "title": "L'école de Kasparov : l'offre d'échange de tours contre Sendur",
    "intro": "De la même partie, le fou h6 couvre f8 et g7, ne laissant au roi g8 que la fuite h8. Td1 offre maintenant un échange de tours en d1, où seule la tour d8 défend — la tour f1 attend derrière l'offre.",
    "steps": [
-    "Le fou h6 couvre f8 et g7, ne laissant au roi g8 que h8 ; Td1 offert là où la tour d8 seule garde d1, tour f1 derrière.",
-    "À vous. Offrez l'échange de tours en d1.",
+    "Un fou couvre deux fuites du roi et n'en laisse qu'une. L'échange de tours est offert sur l'unique case gardée par une seule tour, une seconde derrière.",
+    "À vous. Offrez l'échange de tours là où une seule tour garde — le fou a déjà pris les fuites.",
     "Le coin e6 arrache les fous au roi g8 : Axe6, échec, et la tour en f7 ensuite."
    ],
    "why": {
@@ -9959,8 +9959,8 @@
    "title": "L’école de Kasparov : le coup de fou contre Panchenko",
    "intro": "Le roi noir en e8 peut encore roquer ou aller en f8 ou d8, donc Ae4 n'est pas un schéma de mat. Il offre l'échange des fous en e4 là où le fou c6 seul attaque, le cavalier c3 reprenant derrière — l'échange laisse la colonne d et le centre aux Blancs.",
    "steps": [
-    "Le roi e8 peut encore fuir en f8, d8 ou roquer ; Ae4 n'est attaqué que par le fou c6, le cavalier c3 reprenant derrière.",
-    "À vous. Offrez l'échange des fous en e4.",
+    "Le roi peut encore fuir de trois façons. Une case n'est attaquée que par un seul fou, un cavalier derrière prêt à reprendre.",
+    "À vous. Offrez l'échange sur la case qu'un seul fou attaque.",
     "L'égalité continue : le roi va en f8, les pions commencent à rouler, la tour rejoint en f1."
    ],
    "why": {
@@ -9985,8 +9985,8 @@
    "title": "L’école de Kasparov : le coup de roi contre Panchenko",
    "intro": "Le roi blanc en d2 est en échec par la dame a5, et ce même roi masque la colonne de la tour d1. Le roi noir en h8 n'a aucun coup — tour g8, tour h7 et cavalier f7 l'enferment, la dame f6 couvrant le cavalier g7. Te2 quitte les deux lignes à la fois.",
    "steps": [
-    "Le roi blanc d2 se trouve sur la diagonale de la dame a5 et bloque la tour d1 ; Te2 quitte les deux, démasquant Td7 contre le roi h8 sans fuite.",
-    "À vous. Déplacez le roi en e2 et libérez la tour.",
+    "Le roi blanc est sur la diagonale d'une dame et bloque sa propre tour. Un pas libère la tour contre un roi sans fuite.",
+    "À vous. Un pas du roi libère la tour et quitte la diagonale — trouvez-le.",
     "Nettoyage : la tour donne échec depuis g2, le roi glisse en f1, et h6 pousse le pion passé."
    ],
    "why": {
@@ -10011,8 +10011,8 @@
    "title": "Fischer contre Sharp : la dame trouve a3",
    "intro": "Contre Sharp, la dame de Fischer était profonde en d6 et la tour noire venait d'arriver en d8. Il la retire en a3, vise le pion a6 et prépare Td6.",
    "steps": [
-    "Dame en d6 sur la colonne ouverte de Td1 ; Da3 la sauve, attaque le pion a6 par la colonne a et garde l'invasion Td6 armée.",
-    "Traits aux blancs. Da3 — la dame quitte d6 pour la colonne a ouverte.",
+    "Sa dame est sur la colonne ouverte de la tour et y a fini son travail. Partir gagne un tempo contre un pion sans couverture.",
+    "Aux Blancs. La dame est attaquée là où elle est — partez avec une menace, pas en retraite.",
     "Regardez Td6 revenir — cette fois il prend en f6."
    ],
    "why": {
@@ -10037,8 +10037,8 @@
    "title": "Fischer contre Sharp : Fb3 vise f7",
    "intro": "Trois coups plus tard dans la même partie contre Sharp, le fou de Fischer se tapit toujours en c2 derrière son pion e4. Fb3 le place sur la longue diagonale vers f7, où Rg8 monte seul la garde.",
    "steps": [
-    "Fou en c2 bouché par le pion e4 ; Fb3 (défendu par Da3 et le pion a2) ouvre la diagonale b3-f7, où f7 n'est gardée que par Rg8.",
-    "Traits aux blancs. Fb3 — le fou prend la diagonale vers f7.",
+    "Le fou est bouché par son propre pion. Une diagonale vise f7, où le roi est le seul gardien.",
+    "Aux Blancs. Débouchez le fou vers la diagonale où le roi garde f7 seul.",
     "Regardez les tours s'échanger en d8 — la dame blanche prend le relais."
    ],
    "why": {
@@ -10063,8 +10063,8 @@
    "title": "Fischer contre Walz : Dd7 frappe Td3",
    "intro": "Contre Walz, Fischer avec les noirs fait face au coin blanc en f6 et à la tour exposée en d3. Dd7 attaque cette tour le long de la colonne d ouverte et couvre le cavalier e7 en un coup.",
    "steps": [
-    "Dd7 attaque Td3 le long de la colonne d vide (d4-d6 libres) et couvre Ce7, le cavalier attaqué par le pion blanc f6 ; le pion f7 et Fg7 ne gardent pas e7.",
-    "Traits aux noirs. Dd7 — la dame frappe la tour d3 et couvre e7.",
+    "La colonne d est vide et une tour y est. Le cavalier près du roi est sans garde — un coup attaque la tour et couvre le cavalier.",
+    "Aux Noirs. Un coup de dame frappe la tour le long de la colonne et garde le cavalier attaqué — trouvez-le.",
     "Regardez c4 verrouiller d3 — puis la tour échange en e1."
    ],
    "why": {
@@ -10089,8 +10089,8 @@
    "title": "Fischer contre Sharp : Fc2 échappe à Ca5",
    "intro": "Dans une partie antérieure contre Sharp, le cavalier noir en a5 vise le fou de Fischer en b3. Fc2 esquive le cavalier, et le pion d blanc est prêt à frapper e5 ensuite.",
    "steps": [
-    "Ca5 attaque Fb3 (le cavalier frappe b3, c4, c6) ; Fc2 sauve le fou, le réoriente derrière le pion e4 vers h7 et libère le pion d4 pour frapper e5.",
-    "Traits aux blancs. Fc2 — le fou sort de la portée de Ca5.",
+    "Un cavalier attaque le fou et ne frappe rien d'autre qui compte. La diagonale du fou s'éveille dès que le pion central avance.",
+    "Aux Blancs. Sortez de la portée du cavalier et réorientez le fou derrière votre centre.",
     "Regardez Dd6 harceler b8 — le pion c5 reste disparu."
    ],
    "why": {
@@ -10115,8 +10115,8 @@
    "title": "Fischer contre Sharp : dxe5 ouvre d6",
    "intro": "Plus tard dans cette même partie contre Sharp, la poussée c5 noire revendique le centre. dxe5 échange les pions en e5 et libère la case d6 pour l'invasion de la dame blanche.",
    "steps": [
-    "dxe5 échange les pions centraux (e5 gardé par le pion d6 et De8) ; la reprise dxe5 libère d6, invitant Dd6 contre le pion c5 et la diagonale de Tb8.",
-    "Traits aux blancs. dxe5 — échanger les pions, ouvrir la route de la dame vers d6.",
+    "Échanger les pions centraux libère une case que la dame convoite. La reprise ouvre sa route et laisse un pion frappé deux fois.",
+    "Aux Blancs. Échangez les pions au centre pour ouvrir la route de la dame — trouvez l'échange.",
     "Regardez la dame glisser d3-f3 — f7 reste sous le feu."
    ],
    "why": {
@@ -10141,8 +10141,8 @@
    "title": "Fischer contre Walz : Dxe7 saisit le coin",
    "intro": "Un coup plus tard contre Walz, le pion blanc f6 prend en e7 mais atterrit sans défense. Dxe7 récolte le pion-coin — et l'invasion noire sur la colonne d fait le reste.",
    "steps": [
-    "Pion e7 (depuis f6) gardé par personne — Ce4, Fg3, Te1 (bloquée par Ce4) manquent tous e7 ; Dxe7 le gagne et réattaque Td3 par d7.",
-    "Traits aux noirs. Dxe7 — prenez le pion-coin sans défense.",
+    "Un pion est devant le roi sans aucun gardien. La dame peut le prendre et se tourner contre la tour derrière lui.",
+    "Aux Noirs. Prenez le pion que personne ne garde, et tournez contre la tour dans le même coup.",
     "Regardez Td1 échanger les tours — puis Dd5 se centralise."
    ],
    "why": {
@@ -10168,7 +10168,7 @@
    "intro": "Contre Fant, le cavalier blanc vise le fou de e6, gardé seulement par la dame de d7. Cxe6+ gagne ce fou avec échec et attire la dame en e6, où la tour de e1 surveille déjà.",
    "steps": [
     "Roi en f8, fou en e6 tenu seulement par la dame en d7 ; l’échec de cavalier fait de e6 la case à défendre deux fois.",
-    "Aux Blancs : le cavalier prend le fou de e6 avec échec.",
+    "Aux Blancs. Faites échec avec une capture de cavalier sur la case que la dame doit défendre deux fois — trouvez-la.",
     "Regardez la tour de e1 donner échec sur la colonne e, dame de e2 à l’appui."
    ],
    "why": {
@@ -10193,8 +10193,8 @@
    "title": "Carlsen contre Fant : Texe6 encaisse la dame en e6",
    "intro": "Deux coups plus tard dans la même partie contre Fant, la dame de e6 n’est gardée que par le roi de f7 après Ah6+ Rf7. Texe6 encaisse cette dame, le roi reprend au centre et la colonne e s’ouvre derrière lui.",
    "steps": [
-    "Le roi en f7 garde seul la dame en e6 ; prenez-la, le roi reprend au centre et l’échec sur la colonne e ne laisse que f7 et d7.",
-    "La tour de e1 prend la dame de e6 : le roi de f7 est sa seul garde.",
+    "La dame n'est gardée que par le roi seul. Prenez-la et le roi doit reprendre au centre, où un échec de tour ne laisse que deux fuites.",
+    "À vous. Le seul gardien de la dame est son roi — trouvez la capture qui la gagne.",
     "Regardez De6+ chasser le roi, puis ramasser le pion de f6."
    ],
    "why": {
@@ -10219,8 +10219,8 @@
    "title": "Carlsen contre Johansen : Fxf7 attire la dame en f7",
    "intro": "Contre Johansen, le cavalier de f7 est tenu par la dame de c7 et le roi de g7, et le fou de c4 peut l’atteindre. Fxf7 échange fou contre cavalier et tire la dame noire en f7, devant son propre roi.",
    "steps": [
-    "Cavalier en f7 gardé par la dame en c7 et le roi en g7 ; la prise du fou attire la dame en f7 et relâche la couverture de pions du roi.",
-    "Le fou de c4 prend le cavalier de f7, gardé par dame et roi.",
+    "Le cavalier est gardé par la dame et le roi ensemble. Éloigner la dame desserre la couverture autour du roi.",
+    "À vous. Échangez contre le cavalier dont vous pouvez éloigner les gardiens — trouvez la capture.",
     "Regardez l'avantage se convertir lentement : les tours se centralisent, les Noirs restent passifs."
    ],
    "why": {
@@ -10245,8 +10245,8 @@
    "title": "Carlsen contre Johansen : Df2, la dame de a2 n’a nulle part où aller",
    "intro": "La dame noire en a2 vient de prendre un pion près de la tour de b1, avec le fou de c5 surveillant ses retraites. Df2 défend d’abord ce fou, puis Td5 fait perdre la dame à chaque prise de dame.",
    "steps": [
-    "Dame en a2 piégée près de la tour de b1 et du fou de c5 ; défendez c5 depuis f2, la tour en d5 fait perdre la dame à la prise de dame.",
-    "La dame de a2 est enfermée. Améliorez d’abord la dame en f2.",
+    "La dame est enfermée près de sa tour. Défendez d'abord le fou menacé, et une tour pourra le défendre une seconde fois.",
+    "À vous. La dame est piégée — améliorez-la vers une case qui défend le fou avant tout.",
     "Regardez la dame reculer en f2, le pion-pointe atteindre f6."
    ],
    "why": {
@@ -10271,8 +10271,8 @@
    "title": "Carlsen contre Johansen : Cxe5 gagne le pion, les échecs traquent le roi",
    "intro": "Le pion de e5 n’a aucun défenseur noir contre le roi de Johansen en e8, et le cavalier de f3 l’attaque tout en frappant la dame de d7. Cxe5 gagne le pion, puis Ah5+ et Cf7+ chassent le roi vers l’ouest en d7.",
    "steps": [
-    "Roi en e8, le pion de e5 n’a aucun défenseur noir ; le cavalier le prend et attaque la dame de d7, l’échec du fou chasse le roi vers l’ouest.",
-    "Le cavalier de f3 prend le pion de e5, sans défenseur noir.",
+    "Un pion est sans défenseur noir, et une capture de cavalier frappe la dame derrière lui. Le centre du roi est exposé à un échec de fou.",
+    "À vous. Prenez le pion que personne ne défend — la capture attaque la dame derrière lui.",
     "Regardez bxc6+ ouvrir la colonne c, le cavalier donner échec depuis e5."
    ],
    "why": {
@@ -10297,8 +10297,8 @@
    "title": "Carlsen contre Johansen : Txa4 gagne le pion, les dames s’échangent",
    "intro": "La dame de b3 a envahi trop loin contre Johansen, le pion de a4 est libre, et la tour de a1 l’atteint sur la colonne a. Txa4 gagne le pion et couvre les fuites de la dame de b3 en a3/b4, forçant l’échange des dames en d1.",
    "steps": [
-    "Dame en b3 et pion en a4 pendent tous deux près de la tour de a1 ; la tour prend le pion, les fuites de la dame en a3 et b4 couvertes par cette tour.",
-    "La tour de a1 prend le pion de a4 avant que la dame de b3 ne s’échappe.",
+    "Dame et pion pendent tous deux près de la tour. Gagner le pion couvre d'un coup les cases de fuite de la dame.",
+    "À vous. Frappez avant que la dame ne s'échappe — la capture gagne un pion et couvre ses fuites.",
     "Regardez le pion reprendre en f5, le cavalier passer de d2 en f3."
    ],
    "why": {
@@ -10323,8 +10323,8 @@
    "title": "Carlsen contre Flaata : Cxf7 gagne l’échange",
    "intro": "La tour de f7 est gardée par la dame de f5 et le roi de g8 contre Flaata, mais le cavalier de g5 l’atteint. Cxf7 gagne l’échange parce que la reprise du roi entre dans les tours de la colonne d et le coin du pion de d5.",
    "steps": [
-    "Tour en f7 gardée par la dame en f5 et le roi en g8 ; la prise du cavalier gagne l’échange, la reprise du roi entre dans les tours de la colonne d.",
-    "Le cavalier de g5 prend la tour de f7, tenue par dame et roi.",
+    "La tour est gardée par la dame et le roi ensemble. Comptez ce qu'une capture coûte à chaque gardien — une reprise marche dans vos tours.",
+    "À vous. Comptez les gardiens de la tour avant de la prendre — l'un d'eux reprend dans vos tours.",
     "Regardez les tours se doubler sur la colonne d, la dame prendre le pion de e5."
    ],
    "why": {
@@ -10350,7 +10350,7 @@
    "intro": "La dame de e4 trouve la diagonale vide d5-g8 contre le roi de Flaata en g8, le pion de d6 tenu seulement par la dame de d7. Dd5+ chasse le roi en h8, Dxd6 gagne ce pion et Db8+ utilise le premier rang.",
    "steps": [
     "Le roi en g8 est sur la diagonale d5-g8, f7 vide ; l’échec parque le roi en h8, le pion de d6 tenu seulement par la dame de d7.",
-    "La dame de e4 trouve échec en d5, diagonale vers le roi de g8.",
+    "Aux Blancs. Une diagonale vers le roi est ouverte — trouvez l'échec de dame qui le rabat.",
     "Regardez la tour de e1 prendre e5, les tours s’échanger, la dame donner échec en d5."
    ],
    "why": {
@@ -10376,7 +10376,7 @@
    "intro": "Tard contre Scheffknecht, la dame de f2 regarde le roi de g7 sur la diagonale f6 pendant que la tour de h5 est libre. Df6+ chasse le roi en g8, puis g4 frappe cette tour et le coin en d6 frappe la dame de c7.",
    "steps": [
     "Roi en g7 sur la ligne d’échec de la dame en f6, la tour de h5 garde la fuite h6 ; le pion en g4 frappe la tour, le coin en d6 frappe la dame de c7.",
-    "La dame de f2 donne échec en f6 contre le roi de g7.",
+    "Aux Blancs. Faites échec le long de la diagonale vers le roi — la tour qui garde sa case de fuite fait tenir l'échec.",
     "Regardez la tour de h3 s’offrir, le roi la prendre, la dame atteindre e7."
    ],
    "why": {
@@ -10401,8 +10401,8 @@
    "title": "Fischer contre Reshevsky : Fxe4+ attire le cavalier",
    "intro": "Contre Reshevsky, Fischer avec les noirs repère le fou blanc en e4, gardé seulement par Cg5. Fxe4+ fait échec à Rg2 et attire ce cavalier hors de son poste en un coup.",
    "steps": [
-    "Fxe4+ fait échec à Rg2 le long de e4-f3-g2 ; le seul défenseur du fou e4 est Cg5, et la reprise Cxe4 ouvre Cxd4xb5 contre Cb5 (pion a6 seul).",
-    "Traits aux noirs. Fxe4+ — échec, et attirez Cg5 hors de sa garde.",
+    "Un échec le long de la diagonale est gardé par un seul cavalier. Reprendre avec ce cavalier abandonne le pion qu'il protège.",
+    "Aux Noirs. Faites échec, et retirez le cavalier gardien du pion qu'il protège.",
     "Regardez Cd6 atterrir — puis Tc7+ chasse Kf6."
    ],
    "why": {
@@ -10427,8 +10427,8 @@
    "title": "Fischer contre Reshevsky : Cxb5 gagne la tour",
    "intro": "Reshevsky fait ensuite face à la même paire de cavaliers de l'autre côté : Cd4 vise Cb5, gardé seulement par le pion a6. Cxb5 gagne le cavalier — et Cf6+ gagne la tour derrière.",
    "steps": [
-    "Cb5 n'est gardé que par le pion a6 ; Cxb5 le gagne, et Ce4-f6+ (le cavalier frappe Rg8) force Kf7 pour que Cxe8 prenne Te8 — axb5 ne peut pas arrêter les deux.",
-    "Traits aux noirs. Cxb5 — prenez le cavalier que le pion a6 garde seul.",
+    "Le cavalier n'est gardé que par un pion. Le prendre force ce pion à reprendre dans un échec de cavalier.",
+    "Aux Noirs. Prenez le cavalier que son pion garde seul, et utilisez la reprise pour faire échec.",
     "Regardez Tc7+ encore — roi en f6, puis Ce4 revient."
    ],
    "why": {
@@ -10453,8 +10453,8 @@
    "title": "L'école de Nakamura : cxd6! et le leurre de tour contre Eryomenko",
    "intro": "Contre Eryomenko, le pion c5 peut simplement prendre le fou d6, gardé par le seul pion c7. La tour f3 est un appât : le fou e4 la prendra, et le prix se paie en d6 et a7.",
    "steps": [
-    "Le fou d6 n'est gardé que par le pion c7 ; le fou e4 vise la tour f3. Prenez d6 d'abord : la tour f3 attire le fou e4 loin.",
-    "Aux Blancs. Le pion c5 prend le fou d6.",
+    "Un fou n'est gardé que par un seul pion, et un autre fou vise votre tour. L'ordre compte : réglez d'abord le fou gardé.",
+    "Aux Blancs. Prenez sur la case gardée par un seul pion — avant le leurre d'en bas.",
     "a5 entre dans le fou d2 ; la dame b4-d2 couvre le butin en a5."
    ],
    "why": {
@@ -10479,8 +10479,8 @@
    "title": "L'école de Nakamura : b3! attaque la tour c4 contre Eryomenko",
    "intro": "Plus tard dans la même partie contre Eryomenko, le pion b2-b3 frappe la tour installée en c4, au cœur du camp blanc. La fuite la plus active de la tour est un échec en c1 — et la dame blanche marche ensuite vers c7.",
    "steps": [
-    "La tour c4, gardée par le pion d5, est attaquée par b3 ; sa fuite la plus tranchante est Rxc1+, qui échange contre une invasion de dame en c7.",
-    "Aux Blancs. Jouez b3, frappant la tour c4.",
+    "Une tour est gardée par un pion, elle ne peut donc pas bouger librement. Sa fuite la plus vive échange vers une invasion de dame.",
+    "Aux Blancs. Frappez la tour que son pion gardien tient — trouvez le petit coup de pion qui l'attaque.",
     "Après Rd8, le fou prend d6 ; le raid de dame noire sur a2 achète un pion, rien de plus."
    ],
    "why": {
@@ -10505,8 +10505,8 @@
    "title": "L'école de Nakamura : e4! ouvre la longue diagonale contre Lepan",
    "intro": "Dans cette partie rapide contre Lepan, un pas de pion e5-e4 fait double travail : il frappe le cavalier en f3 et dégage la ligne du fou blanc vers g7.",
    "steps": [
-    "e4 attaque le cavalier f3 et dégage e5 sur la diagonale du fou b2 vers g7. Le roi g8 garde g7, le fou doit donc prendre — exposant la tour f8.",
-    "Aux Noirs. Jouez e5-e4, frappant le cavalier f3.",
+    "La poussée de pion attaque le cavalier et dégage la diagonale d'un fou vers g7, où le roi est le seul gardien.",
+    "Aux Noirs. Poussez le pion pour frapper le cavalier et ouvrir la diagonale — trouvez la poussée.",
     "Regardez b6-Bb7 viser g2 : la pression est réelle, le verdict reste à peu près égal."
    ],
    "why": {
@@ -10531,8 +10531,8 @@
    "title": "L'école de Nakamura : exf3! gagne la tour f8 contre Lepan",
    "intro": "Un coup plus tard dans la partie contre Lepan, le fou blanc est coincé en g7, fixant la tour f8. La prise du pion en f3 décide quelle pièce est sauvée en premier.",
    "steps": [
-    "Le fou g7 menace la tour f8, gardée par le roi g8 et la dame d8. Prenez d'abord le cavalier f3 — le fou g7 doit prendre la tour avant de reprendre.",
-    "Aux Noirs. Le pion prend le cavalier f3 : exf3.",
+    "Le fou menace la tour, gardée par le roi et la dame. Capturez d'abord — le fou doit prendre la tour avant de pouvoir reprendre.",
+    "Aux Noirs. Capturez avant tout — la menace du fou n'attend pas.",
     "Nc6 frappe la dame d4, Qe3 répond — activité oui, avantage non : à peu près égal."
    ],
    "why": {
@@ -10557,8 +10557,8 @@
    "title": "L'école de Nakamura : Nd5! chasse le roi de c5 contre Krush",
    "intro": "46e coup contre Krush, le cavalier blanc en f6 peut atterrir en d5 à côté du roi noir en c5. L'offre semble suicidaire jusqu'à compter la tour d3 comme second gardien.",
    "steps": [
-    "Nd5 : la tour d3 et les pions c4/e4 le gardent ; le fou c6 et le roi c5 le frappent. Offrez-le — Rxd5+ reprend avec échec.",
-    "Aux Blancs. Cavalier f6-d5 — offrez-le à côté du roi.",
+    "La case avancée est gardée par tour et pions, attaquée par fou et roi. Offrez-la — la reprise avec échec est garantie.",
+    "Aux Blancs. Offrez le cavalier sur la case que votre tour et vos pions garantissent de reprendre.",
     "Après c5 et Rxc5+, le fou reste en b5 : compensation réelle, évaluation à peu près égale."
    ],
    "why": {
@@ -10583,8 +10583,8 @@
    "title": "L'école de Nakamura : Bf3! vise la tour a8 contre Zemanian",
    "intro": "Contre Zemanian, le fou blanc en e2 peut se réactiver en f3, fixant la tour a8 sur la longue diagonale — si le cavalier d4 et le pion e4 cessent de la bloquer.",
    "steps": [
-    "Bf3 vise f3-a8 contre la tour a8, bouchée par le pion e4 et le cavalier c6. Échangez le cavalier d4, reprenez, avancez e5 — la diagonale s'ouvre.",
-    "Aux Blancs. Fou e2-f3, visant la tour a8 derrière le cavalier c6.",
+    "La diagonale d'un fou vers la tour du coin est bouchée par un pion propre et un cavalier. Échangez le cavalier, reprenez, avancez — la diagonale s'ouvre.",
+    "Aux Blancs. Visez le fou le long de la diagonale que pion et cavalier bouchent — trouvez où il va.",
     "La dame prend a8, les Blancs roquent — le gain tour contre fou reste, environ +1,5."
    ],
    "why": {
@@ -10609,8 +10609,8 @@
    "title": "L'école de Nakamura : Bf2! attire le fou h4 contre Zemanian",
    "intro": "15e coup contre Zemanian, le fou blanc en a8 — le gagnant de la tour au 14e — est coincé par la dame noire en c8. Bf2 paie son prix de fuite avec un échange de fous.",
    "steps": [
-    "Le fou a8 est piégé : la dame c8 frappe a8 et couvre b7 et b8. Le fou d4-f2 bloque la ligne d'échec du fou h4 et s'offre à la place.",
-    "Aux Blancs. Fou d4-f2, bloquant le fou h4 et offrant l'échange.",
+    "Le fou du coin est piégé par la dame. Interposez plutôt sur la diagonale du fou qui fait échec et offrez l'échange.",
+    "Aux Blancs. Bloquez celui qui fait échec et offrez-vous — le piège se complète tout seul.",
     "Échec de la dame en h4, g3 bloque — puis les tours blanches et le pion h prennent le dessus."
    ],
    "why": {
@@ -10635,8 +10635,8 @@
    "title": "L'école de Nakamura : Qe3! échange les dames vers les cavaliers profonds contre Sedgwick",
    "intro": "Contre Sedgwick, la dame noire en b6 peut s'offrir en e3 à la dame blanche en h3 — le cavalier f5 garantit la reprise qui garde le cavalier c2 vivant en profondeur.",
    "steps": [
-    "Qe3 frappe Qh3 sur la troisième rangée ; Qh3 garde e3, le cavalier f5 le garde aussi. Échangez les dames : Nf5xe3 garde le cavalier c2 profond.",
-    "Aux Noirs. Dame b6-e3 — offrez l'échange sur la troisième rangée.",
+    "Un échange de dames est offert sur une case que votre cavalier garde. Après l'échange, le cavalier profond reste intact.",
+    "Aux Noirs. Offrez l'échange de dames là où votre cavalier reprend — trouvez la case.",
     "Rb4 frappe le cavalier b5, Kd7 couvre e6 — les cavaliers profonds restent, verdict à peu près égal."
    ],
    "why": {
@@ -10661,8 +10661,8 @@
    "title": "L'école de Nakamura : Nd5! offre le cavalier en d5 contre Rajlich",
    "intro": "Contre Rajlich, le cavalier c3 peut sauter en d5 devant le fou e6 et le cavalier f6. La dame d2 et le pion e4 soutiennent l'offre, si bien que la prise n'aide que les Blancs.",
    "steps": [
-    "Nd5 est gardé par Qd2 et le pion e4 ; le fou e6 et le cavalier f6 le frappent. Offrez-le — exd5 ouvre le fou e3 vers b6.",
-    "Aux Blancs. Cavalier c3-d5, juste devant le fou e6.",
+    "La case avancée est gardée par dame et pion, frappée par fou et cavalier. Offrez-la — la reprise ouvre un fou.",
+    "Aux Blancs. Offrez le cavalier là où dame et pion garantissent la reprise.",
     "Les cavaliers grouillent sur d5 et b6, le fou e3 raid b6, puis Bxa6 empoche un pion."
    ],
    "why": {
@@ -10688,7 +10688,7 @@
    "intro": "Contre Firouzja, les Noirs empochent d'abord le pion indéfendu en a2. Les cavaliers centraux se liquident ensuite en d4, la tour en a2 couvre …a5, et le roi noir marche en e7.",
    "steps": [
     "Le pion en a2 n'a aucun défenseur blanc, et le cavalier en d4 n'est gardé que par le pion en c5 contre Cf5 et Td3.",
-    "Les Noirs jouent. Tour prend en a2.",
+    "Aux Noirs. Un pion pend sans défenseur — prenez-le, puis lisez le centre.",
     "Regardez : Td5-a5 défend le fou en a4, le fou noir fait le tour e3-b6."
    ],
    "why": {
@@ -10713,8 +10713,8 @@
    "title": "L'école de Sindarov : ouvrir la diagonale a4-d7 contre Nepomniachtchi",
    "intro": "Contre Nepomniachtchi, Sindarov écarte le cavalier de c6 avec …Cb4, débloquant le fou blanc de a4 vers d7. Les fous sortent, puis …c5 défie le pion en d4.",
    "steps": [
-    "Le cavalier en c6 bloque la diagonale a4-d7 du fou de a4 ; en libérant c6 avec Cb4, on invite Fxd7, et le cavalier guette a2 et c2.",
-    "Les Noirs jouent. Cavalier en b4, ouvrant la diagonale.",
+    "Un cavalier bloque la diagonale de son propre fou. Libérer la case invite un échange, et le cavalier vise deux pions faibles.",
+    "Aux Noirs. Bougez le cavalier qui bouche la diagonale — l'échange qui suit vous favorise.",
     "Regardez : le pion d5 libère d4, le cavalier s'y plante, la tour atteint e8."
    ],
    "why": {
@@ -10739,8 +10739,8 @@
    "title": "L'école de Sindarov : l'offre de cavalier en d4 contre Nepomniachtchi",
    "intro": "Quelques coups plus tard contre le même adversaire, Sindarov plante le cavalier en d4. Dame et cavalier attaquent tous deux cette case, mais le pion c5 est son seul gardien — la suite est une pression de tour, pas une pièce gratuite.",
    "steps": [
-    "Cd4 est attaqué par Cf3 et Dd1 mais gardé par c5 seul ; la tour e8 garde ensuite e6 pendant que la dame b5 pèse sur d5.",
-    "Les Noirs jouent. Plante le cavalier en d4.",
+    "La case centrale est attaquée par cavalier et dame, mais gardée par un seul pion. S'y planter invite une reprise de pion.",
+    "Aux Noirs. Plantez le cavalier là où seul le pion le garde — trouvez la case.",
     "Regardez : les dames s'échangent en b5, le pion reprend, le cavalier prend d5 puis recule."
    ],
    "why": {
@@ -10765,8 +10765,8 @@
    "title": "L'école de Sindarov : échange de fous et raid de cavalier en c2 contre Vachier-Lagrave",
    "intro": "Contre Vachier-Lagrave, l'échange de fous en b7 ouvre un contre-raid : le cavalier noir atterrit en c2. Les Blancs répondent Ac6, frappant la tour d7, et le cavalier doit s'échapper par e1.",
    "steps": [
-    "Le fou b7 n'est gardé que par la tour d7, mais après Fxb7 les Noirs contre-attaquent avec Cxc2 ; Ac6 frappe ensuite la tour d7, dame e7 seule à la garder.",
-    "Les Blancs jouent. Fou prend en b7.",
+    "Le fou n'est gardé que par une tour seule. Capturez, et le contre-raid compte plus que la reprise.",
+    "Aux Blancs. Prenez le fou gardé par une seule tour — puis répondez au contre-raid.",
     "Regardez : le fou prend la tour d7, la dame regagne le pion a5, les pions du centre s'échangent."
    ],
    "why": {
@@ -10791,8 +10791,8 @@
    "title": "L'école de Sindarov : la fourchette des deux tours en c6 contre Vachier-Lagrave",
    "intro": "Un tempo plus tard dans le même combat, Ac6 fourche les tours d7 et e8 sur une seule diagonale. Le cavalier bloqué en c2 gagne un coup en prenant en e1 ; après Da4, …Td8 sauve une tour et l'autre tombe.",
    "steps": [
-    "Ac6 fourche les tours d7 et e8, pendant que le cavalier c2 — frappé par la tour c1 et la dame b3 — ne peut s'échapper que par Cxe1.",
-    "Les Blancs jouent. Fou en c6, fourchant les tours.",
+    "Un coup de fou fait fourchette aux deux tours. Le cavalier piégé ne s'échappe qu'en se livrant.",
+    "Aux Blancs. Faites fourchette aux tours — le cavalier piégé ne s'échappe qu'à un prix.",
     "Regardez : la tour reprend en e8, la dame gagne a5, les pions s'échangent en e4."
    ],
    "why": {
@@ -10818,7 +10818,7 @@
    "intro": "Contre Anand, …cxb4 empoche simplement un pion que personne ne défend. Les Blancs échangent fou contre cavalier en f6, traînant le pion g en f6, et le cavalier noir de a5 capture ensuite le cavalier qui atterrit en c4.",
    "steps": [
     "Le pion b4 est sans défenseur, et Fxf6 gxf6 traîne le pion g7 hors du bouclier du roi g8 ; Cc4 s'offre ensuite au cavalier a5.",
-    "Les Noirs jouent. Pion prend en b4.",
+    "Aux Noirs. Prenez le pion que personne n'attaque — puis arrachez le bouclier du roi.",
     "Regardez : les tours se centralisent derrière la colonne d, le pion a5 garde b4, le fou prend d4."
    ],
    "why": {
@@ -10843,8 +10843,8 @@
    "title": "L'école de Sindarov : attirer le fou de g7 contre Firouzja",
    "intro": "Contre Firouzja, Ce5 invite le fou de g7 à capturer. Db5+ chasse ensuite le roi de e8, Dxe5 encaisse ce fou, et …f6 chasse la dame jusqu'en f4, visant le fou de g4.",
    "steps": [
-    "Ce5, gardé par le seul fou de g7, attire ce fou en e5 ; Db5+ chasse ensuite le roi de e8 pour que Dxe5 encaisse le fou.",
-    "Les Blancs jouent. Cavalier en e5, s'offrant au fou.",
+    "La case avancée du cavalier n'est contestée que par un fou. Éloignez ce fou par un leurre, puis faites échec et prenez-le.",
+    "Aux Blancs. Offrez le cavalier au seul fou qui le garde — la dame prend ensuite.",
     "Regardez : le fou gagne b7 sur la grande diagonale, le pion a6 le frappe en retour, h5 pousse contre g6."
    ],
    "why": {
@@ -10870,7 +10870,7 @@
    "intro": "Contre Vachier-Lagrave, …axb5 empoche un pion sans défenseur et dégage la colonne a du même coup. Les tours s'échangent en a8, et le cavalier noir de b8 fait la tournée vers c6 puis b4.",
    "steps": [
     "Le pion b5 est sans défenseur et la colonne a ouverte atteint la tour a8, gardée par le seul fou b7 ; après Fxa8, ce fou couvre le cavalier c6.",
-    "Les Noirs jouent. Pion prend en b5, ouvrant la colonne a.",
+    "Aux Noirs. Prenez le pion que personne ne défend et ouvrez la colonne vers la tour du coin.",
     "Regardez : la dame esquive Cb4, le cavalier d5 la chasse en arrière, le pion c3 mange le cavalier d2."
    ],
    "why": {
@@ -10895,8 +10895,8 @@
    "title": "L'école de Sindarov : Fd2 défie le fou de b4 contre Vachier-Lagrave",
    "intro": "Échecs d'ouverture contre Vachier-Lagrave : Fd2 développe le fou de c1 sur la diagonale du fou de b4. Les Noirs répondent …a5, ajoutant un second gardien à ce fou, de sorte que le défi gagne du développement plutôt qu'une pièce.",
    "steps": [
-    "Le fou b4 est gardé par le pion c5 ; Fd2 le défie et s'interpose sur la diagonale b4-e1 visant le roi e1.",
-    "Les Blancs jouent. Développe le fou en d2, défiant b4.",
+    "Un fou est gardé par un pion. Défiez-le en vous développant sur sa diagonale, en vous interposant vers votre roi.",
+    "Aux Blancs. Développez en défiant — le fou doit échanger ou reculer.",
     "Regardez : Fd2 échange en b4, les pions enchaînent c4-d5-c6, le cavalier reprend en c6."
    ],
    "why": {
@@ -10921,8 +10921,8 @@
    "title": "L'école de Sindarov : le roi encaisse le fou contre Carlsen",
    "intro": "Finale contre Carlsen : Cxc4 retire le pion c4, dont le seul gardien est le fou b5. Le cavalier atterrissant en c4 frappe aussi le fou d6, donc le fou b5 reprend et le roi l'encaisse ; …gxf4 contre-attaque.",
    "steps": [
-    "Le pion c4 n'est gardé que par le fou b5 ; Cxc4 frappe le fou d6, et la reprise Fxc4 laisse le roi c3 encaisser ce fou ensuite.",
-    "Les Blancs jouent. Cavalier prend en c4.",
+    "Le pion n'est gardé que par un fou. Prenez-le, frappez le fou suivant, et le roi prend les deux.",
+    "Aux Blancs. Prenez le pion gardé par un seul fou — le roi prend ensuite.",
     "Regardez : les rois chassent les pions f4 et g4, le cavalier s'échange contre le fou, le roi blanc atteint c6."
    ],
    "why": {
@@ -10947,8 +10947,8 @@
    "title": "L'école de Sindarov : h3 stoppe la clavette, échange de fous contre Nepomniachtchi",
    "intro": "Contre Nepomniachtchi, h3 refuse …Fg4, la clavette du cavalier f3 contre la dame d1. Le cavalier h5 prend le fou f4, le pion e reprend en ouvrant la colonne e, et Fd3 vise h7.",
    "steps": [
-    "Le pion h3 attaque g4, la case que le fou c8 doit atteindre pour clouer Cf3 contre Dd1, et h3 lui-même est gardé par la tour h1 et le pion g2.",
-    "Les Blancs jouent. Pion en h3, refusant la clavette.",
+    "Une case est celle où un fou ennemi veut clouer votre cavalier à votre dame. Refusez-la avec un pion gardé par tour et pion.",
+    "Aux Blancs. Refusez la case de clouage avec un pion que votre tour et votre pion gardent déjà.",
     "Regardez : le roi marche e1-f1-g2 derrière les pions, le cavalier b5 frappe le pion d4."
    ],
    "why": {

@@ -240,7 +240,7 @@
    "intro": "Czarny król na c7 ma tylko jedno pole ucieczki — zbicie wieży na d6 — podczas gdy skoczek z c5 pilnuje pionka b7. Rxd5 przesuwa tę wieżę z zyskiem skoczka, odciąga pionka z e6 i przygotowuje widełki na wieżę z b8.",
    "steps": [
     "Jedyna ucieczka króla z c7 to zbicie wieży d6; skoczka d5 broni wyłącznie pionek e6, atakowany też przez skoczka c5.",
-    "Twój ruch. Zbij skoczka z d5 swoją wieżą.",
+    "Twój ruch. Skoczek ma tylko jednego obrońcę, a jego złapanie odciąga obrońcę z pola — znajdź bicie.",
     "Śledź białego króla: zjada pionka d5, podczas gdy czarne pionki przychodzą za późno."
    ],
    "why": {
@@ -265,8 +265,8 @@
    "title": "Szkoła Kasparowa: uderzenie skoczkiem przeciw Roos",
    "intro": "Biały król na h2 zachowuje ucieczki na g3, h1 i g1, lecz jego strażnicy są odsłonięci: goniec z g2 i pionek z h3 stoją dokładnie tam, gdzie ląduje skoczek na f4. Nf4 oferuje tego skoczka gońcowi e3 i skoczkowi e2, z pionkiem e5 i gońcem g5 czekającymi z tyłu.",
    "steps": [
-    "Nf4 atakują goniec e3 i skoczek e2, przy wsparciu pionka e5 i gońca g5; uderza w gońca g2 i pionka h3 przy królu h2.",
-    "Czarne grają. Ofiaruj skoczka na f4.",
+    "Pole wysunięte jest atakowane przez gońca i skoczka, wspierane przez piona i gońca. Stamtąd uderza w gońca i piona obok białego króla.",
+    "Ruch czarnych. Oferuj skoczka tam, gdzie atakują go dwie białe figury, lecz wspierają go twój pion i goniec — znajdź to pole.",
     "Czarne nadal ściskają króla h2: damka na f6, wieża na e8, damka celuje w pionka g4."
    ],
    "why": {
@@ -291,8 +291,8 @@
    "title": "Szkoła Kasparowa: uderzenie skoczkiem przeciw Dunne",
    "intro": "Biały król na g1 może jedynie wsunąć się na h1 — pionki f2, g2 i h2 oraz wieża f1 go zamykają. Nc5 oferuje skoczka jedynemu gońcowi e3, z damką c7 czekającą za polem.",
    "steps": [
-    "Jedyna ucieczka króla g1 to h1 za pionkami f2, g2, h2; Nc5 atakuje wyłącznie goniec e3, za nim damka c7 i pionek d6.",
-    "Czarne grają. Wsadź skoczka na c5.",
+    "Jedno centralne pole atakuje tylko jeden goniec, a za nim stoją hetman i pion. Biały król jest zamknięty własnymi pionami.",
+    "Ruch czarnych. Zajmij pole atakowane tylko przez jednego gońca — znajdź ruch skoczkiem.",
     "Materiał zostaje równy, podczas gdy czarne pionki młócą stronę damki: b5, wieża zbija, goniec się rozwija."
    ],
    "why": {
@@ -317,8 +317,8 @@
    "title": "Szkoła Kasparowa: uderzenie skoczkiem przeciw Rogers",
    "intro": "Czarny król na g8 ma tylko ucieczkę na h8 za pionkami f7, g7 i h7. Ncd5 sadzi skoczka tam, gdzie jedynie goniec e6 go wyzywa, podczas gdy pionek e4, goniec b3 i skoczek e3 wszystkie strzegą pola.",
    "steps": [
-    "Nd5 broni wyłącznie goniec e6, trzymają go pionek e4, goniec b3 i skoczek e3; jedyna ucieczka króla g8 to h8 za jego pionkami.",
-    "Twój ruch. Przenieś skoczka z c3 na d5.",
+    "Centralne pole wysunięte_rzuca wyzwanie tylko jeden goniec; trzymają je pion, goniec i skoczek. Jedyna ucieczka czarnego króla wiedzie za własne piony.",
+    "Twój ruch. Zajmij pole wysunięte, którego jedyny rywal nie może z zyskiem wziąć — znajdź ruch skoczkiem.",
     "Zobacz, jak wieża przychodzi na d1, a skoczek rajduje c7, podczas gdy czarna damka nic nie trafia."
    ],
    "why": {
@@ -343,8 +343,8 @@
    "title": "Szkoła Kasparowa: uderzenie skoczkiem przeciw Rogers",
    "intro": "Pionek d6 nie ma żadnego obrońcy, a z d6 zbijający go skoczek pokrywa f7 obok ucieczek króla h8. Nxd6 po prostu zgarnia tego pionka — prawdziwa walka zaczyna się ruch później, o wieżę c8.",
    "steps": [
-    "Pionek d6 nie ma obrońcy, więc skoczek c4 zbija go za darmo; skoczek d6 atakuje f7, pokrywając ucieczkę króla h8 na g8.",
-    "Twój ruch. Zbij niebronionego pionka d6.",
+    "Pion stoi zupełnie bez obrońcy. Złapanie go za darmo atakuje też f7 i kryje pole ucieczki króla.",
+    "Twój ruch. Weź to, czego nikt nie broni — sam ruch bicia kryje pole ucieczki króla.",
     "Dwa skoczki nękają zagubione gońce: najpierw Nxf5, potem drugi skoczek stawia się na e7."
    ],
    "why": {
@@ -369,8 +369,8 @@
    "title": "Szkoła Kasparowa: przełom pionkiem przeciw Sendur",
    "intro": "Czarny skoczek na c7 siedzi przy wieży a8, wspierając pionka e6, podczas gdy król g8 kryje się za pionkami f7, g7 i h7 z ucieczkami na h8, g7 i f8. f5 atakuje pionka g6 strzegącego tego króla, goniec g4 za przełomem.",
    "steps": [
-    "f5 uderza wyłącznie pionek g6, strzeżony przez gońca g4; fxg6 zrywa pokrycie króla g8, ucieczki h8, g7, f8 za jego murem pionków.",
-    "Twój ruch. Przełam pionkiem f na f5.",
+    "Pole przełamania atakuje tylko jeden pion, a wspiera je goniec. Przełamanie zrywa osłonę króla za tarczą pionów.",
+    "Twój ruch. Przełam tam, gdzie atakuje tylko jeden pion, a twój goniec go wspiera — znajdź pchnięcie.",
     "Białe toczą pionka h przeciw rozbitemu pokryciu g6, podczas gdy wieża d7 sonduje siódmą linię."
    ],
    "why": {
@@ -395,8 +395,8 @@
    "title": "Szkoła Kasparowa: oferta wymiany wież przeciw Sendurowi",
    "intro": "Z tej samej partii goniec h6 pokrywa f8 i g7, zostawiając królowi g8 jedynie ucieczkę na h8. Rad1 oferuje teraz wymianę wież na d1, gdzie broni wyłącznie wieża d8 — wieża f1 czeka za ofertą.",
    "steps": [
-    "Goniec h6 pokrywa f8 i g7, zostawiając królowi g8 jedynie h8; Rad1 oferowane tam, gdzie d1 strzeże wyłącznie wieża d8, wieża f1 za nią.",
-    "Twój ruch. Ofiaruj wymianę wież na d1.",
+    "Jeden goniec kryje dwie ucieczki króla, zostawiając jedną. Wymiana wież jest oferowana na jedynym polu bronionym przez jedną wieżę, z drugą za nią.",
+    "Twój ruch. Oferuj wymianę wież tam, gdzie broni tylko jedna wieża — goniec już zajął ucieczki.",
     "Klin e6 zrywa gońce z króla g8: Bcxe6, szach i wieża na f7 dalej."
    ],
    "why": {
@@ -421,8 +421,8 @@
    "title": "Szkoła Kasparowa: uderzenie gońcem przeciw Panchenko",
    "intro": "Czarny król na e8 może jeszcze roszować lub przejść na f8 czy d8, więc Be4 nie jest schematem mata. Oferuje wymianę gońców na e4, gdzie atakuje wyłącznie goniec c6, skoczek c3 odbijający zza — wymiana zostawia kolumnę d i centrum Białym.",
    "steps": [
-    "Król e8 może jeszcze uciec na f8, d8 lub roszować; Be4 atakuje wyłącznie goniec c6, skoczek c3 odbijający zza.",
-    "Twój ruch. Ofiaruj wymianę gońców na e4.",
+    "Król może jeszcze uciec na trzy sposoby. Jedno pole atakuje tylko jeden goniec, a za nim skoczek gotów odbić.",
+    "Twój ruch. Oferuj wymianę na polu atakowanym tylko przez jednego gońca.",
     "Równa gra trwa: król idzie na f8, pionki zaczynają się toczyć, wieża dołącza na f1."
    ],
    "why": {
@@ -447,8 +447,8 @@
    "title": "Szkoła Kasparowa: ruch królem przeciw Panchenko",
    "intro": "Biały król na d2 jest w szachu od damki a5, a ten sam król zasłania kolumnę wieży d1. Czarny król na h8 nie ma żadnego ruchu — wieża g8, wieża h7 i skoczek f7 go zamykają, a damka f6 pokrywa skoczka g7. Ke2 schodzi z obu linii naraz.",
    "steps": [
-    "Biały król d2 stoi na przekątnej damki a5 i blokuje wieżę d1; Ke2 schodzi z obu, odsłaniając Rd7 przeciw królowi h8 bez ucieczki.",
-    "Twój ruch. Przesuń króla na e2 i uwolnij wieżę.",
+    "Biały król stoi na przekątnej hetmana i blokuje własną wieżę. Jeden krok uwalnia wieżę przeciw królowi bez ucieczki.",
+    "Twój ruch. Jeden krok króla uwalnia wieżę i schodzi z przekątnej — znajdź go.",
     "Sprzątanie: wieża szachuje z g2, król ślizga się na f1, a h6 pcha wolnego pionka."
    ],
    "why": {
@@ -473,8 +473,8 @@
    "title": "Fischer kontra Sharp: hetman znajduje a3",
    "intro": "Przeciw Sharpowi hetman Fischera stał głęboko na d6, a czarna wieża właśnie wylądowała na d8. Cofnął hetmana na a3, celuje w pionka a6 i szykuje Rd6.",
    "steps": [
-    "Hetman na d6 stoi na otwartej linii Rd1; Qa3 go ratuje, atakuje pionka a6 wzdłuż linii a i utrzymuje gotowość inwazji Rd6.",
-    "Ruch białych. Qa3 — hetman opuszcza d6 na otwartą linię a.",
+    "Jej hetman stoi na otwartej linii wieży i tam skończył swoją pracę. Odebranie linii zyskuje tempo przeciw pionkowi bez osłony.",
+    "Ruch białych. Hetman jest atakowany tam, gdzie stoi — odejdź z groźbą, nie odwrotem.",
     "Patrz, jak Rd6 wraca — tym razem bierze na f6."
    ],
    "why": {
@@ -499,8 +499,8 @@
    "title": "Fischer kontra Sharp: Bb3 celuje w f7",
    "intro": "Trzy ruchy później w tej samej partii przeciw Sharpowi goniec Fischera wciąż kuli się na c2 za własnym pionkiem e4. Bb3 stawia go na długiej przekątnej do f7, gdzie sam Kg8 stoi na straży.",
    "steps": [
-    "Goniec na c2 jest zakorkowany przez pionka e4; Bb3 (broniony przez Qa3 i pionka a2) otwiera przekątną b3-f7, gdzie f7 strzeże tylko Kg8.",
-    "Ruch białych. Bb3 — goniec zajmuje przekątną do f7.",
+    "Goniec jest zatkany własnym pionem. Jedna przekątna celuje w f7, gdzie jedynym obrońcą jest król.",
+    "Ruch białych. Odblokuj gońca na przekątną, gdzie król sam broni f7.",
     "Patrz, jak wieże wymieniają się na d8 — hetman białych przejmuje dowodzenie."
    ],
    "why": {
@@ -525,8 +525,8 @@
    "title": "Fischer kontra Walz: Qd7 uderza w Rd3",
    "intro": "Przeciw Walzowi Fischer czarnymi staje wobec białego klina f6 i odsłoniętej wieży na d3. Qd7 atakuje tę wieżę wzdłuż otwartej linii d i w jednym ruchu kryje skoczka e7.",
    "steps": [
-    "Qd7 atakuje Rd3 wzdłuż pustej linii d (d4-d6 czyste) i kryje Ne7, skoczka atakowanego przez biały pionek f6; pionek f7 i Bg7 nie strzegą e7.",
-    "Ruch czarnych. Qd7 — hetman uderza w wieżę d3 i kryje e7.",
+    "Linia d jest pusta, a na niej stoi wieża. Skoczek obok króla nie ma obrońcy — jeden ruch atakuje wieżę i kryje skoczka.",
+    "Ruch czarnych. Jeden ruch hetmana uderza w wieżę wzdłuż linii i kryje atakowanego skoczka — znajdź go.",
     "Patrz, jak c4 zamyka d3 — potem wieża wymienia się na e1."
    ],
    "why": {
@@ -551,8 +551,8 @@
    "title": "Fischer kontra Sharp: Bc2 wymyka się Na5",
    "intro": "We wcześniejszej partii przeciw Sharpowi czarny skoczek na a5 celuje w gońca Fischera na b3. Bc2 omija skoczka, a biały pionek d jest gotów uderzyć w e5.",
    "steps": [
-    "Na5 atakuje Bb3 (skoczek uderza w b3, c4, c6); Bc2 ratuje gońca, przekierowuje go za pionkiem e4 ku h7 i uwalnia pionka d4 do uderzenia w e5.",
-    "Ruch białych. Bc2 — goniec wychodzi spod zasięgu Na5.",
+    "Skoczek atakuje gońca i nie uderza w nic więcej, co się liczy. Przekątna gońca budzi się, gdy centralny pion posunie się naprzód.",
+    "Ruch białych. Wyjdź z zasięgu skoczka i skieruj gońca za swoje centrum.",
     "Patrz, jak Qd6 dalej nęka b8 — pionek c5 zostaje zniknięty."
    ],
    "why": {
@@ -577,8 +577,8 @@
    "title": "Fischer kontra Sharp: dxe5 otwiera d6",
    "intro": "Później w tej samej partii przeciw Sharpowi czarne pchnięcie c5 rości sobie centrum. dxe5 wymienia pionki na e5 i zwalnia pole d6 inwazji białego hetmana.",
    "steps": [
-    "dxe5 wymienia środkowe pionki (e5 strzeże pionek d6 i Qe8); odbicie dxe5 zwalnia d6, zapraszając Qd6 przeciw pionkowi c5 i przekątnej Rb8.",
-    "Ruch białych. dxe5 — wymień pionki, otwórz hetmanowi drogę na d6.",
+    "Wymiana centralnych pionów zwalnia pole, którego chce hetman. Odbicie otwiera jej drogę i zostawia piona uderzonego dwa razy.",
+    "Ruch białych. Wymień piony w centrum, by otworzyć drogę hetmana — znajdź wymianę.",
     "Patrz, jak hetman ślizga się d3-f3 — f7 pozostaje pod ostrzałem."
    ],
    "why": {
@@ -603,8 +603,8 @@
    "title": "Fischer kontra Walz: Qxe7 porywa klin",
    "intro": "Ruch później przeciw Walzowi biały pionek f6 bierze na e7, lecz ląduje bez obrońcy. Qxe7 zbiera pionka-klina — a inwazja czarnych linią d robi resztę.",
    "steps": [
-    "Pionek e7 (z f6) nie jest strzeżony przez nikogo — Ne4, Bg3, Re1 (zablokowana przez Ne4) wszystkie chybiają e7; Qxe7 go wygrywa i ponownie atakuje Rd3 przez d7.",
-    "Ruch czarnych. Qxe7 — weź niebronionego pionka-klina.",
+    "Przed królem stoi pion, którego nikt nie broni. Hetman może go wziąć i zwrócić się przeciw wieży za nim.",
+    "Ruch czarnych. Weź piona, którego nikt nie broni, i w tym samym ruchu zwróć się przeciw wieży.",
     "Patrz, jak Rd1 wymienia wieże — potem Qd5 centralizuje się."
    ],
    "why": {
@@ -629,8 +629,8 @@
    "title": "Fischer kontra Reshevsky: Bxe4+ wlecze skoczka",
    "intro": "Przeciw Reshevskiemu Fischer czarnymi dostrzega białego gońca na e4, strzeżonego jedynie przez Ng5. Bxe4+ szachuje Kg2 i w jednym ruchu wlecze tego skoczka z posterunku.",
    "steps": [
-    "Bxe4+ szachuje Kg2 przez e4-f3-g2; jedynym obrońcą gońca e4 jest Ng5, a odbicie Nxe4 otwiera Nd4xb5 przeciw Nb5 (sam pionek a6).",
-    "Ruch czarnych. Bxe4+ — szach i wlecz Ng5 spod straży.",
+    "Szach po przekątnej broni tylko jeden skoczek. Odbicie tym skoczkiem porzuca piona, którego chronił.",
+    "Ruch czarnych. Daj szacha i odciągnij broniącego skoczka od piona, którego chroni.",
     "Patrz, jak ląduje Nd6 — potem Rc7+ wypędza Kf6."
    ],
    "why": {
@@ -655,8 +655,8 @@
    "title": "Fischer kontra Reshevsky: Nxb5 wygrywa wieżę",
    "intro": "Reshevsky staje potem przed tą samą parą skoczków z drugiej strony: Nd4 celuje w Nb5, strzeżonego jedynie przez pionka a6. Nxb5 wygrywa skoczka — a Nf6+ wygrywa wieżę za nim.",
    "steps": [
-    "Nb5 strzeże jedynie pionek a6; Nxb5 go wygrywa, a Ne4-f6+ (skoczek uderza w Kg8) zmusza Kf7, więc Nxe8 bierze Re8 — axb5 nie może powstrzymać obu.",
-    "Ruch czarnych. Nxb5 — weź skoczka, którego sam pionek a6 strzeże.",
+    "Skoczka broni tylko jeden pion. Złapanie go zmusza tego piona do odbicia w szach skoczkiem.",
+    "Ruch czarnych. Weź skoczka, którego broni sam jego pion, i wykorzystaj odbicie do szacha.",
     "Patrz znów na Rc7+ — król na f6, potem wraca Ne4."
    ],
    "why": {
@@ -682,7 +682,7 @@
    "intro": "Przeciw Fant biały skoczek celuje w gońca na e6, bronionego tylko przez hetmana z d7. Nxe6+ wygrywa tego gońca z szachem i wabi hetmana na e6, gdzie wieża z e1 już czuwa.",
    "steps": [
     "Król na f8, goniec na e6 trzymany tylko przez hetmana z d7; szach skoczkiem czyni z e6 pole do obrony dwukrotnie.",
-    "Białe na ruch: skoczek bierze gońca na e6 z szachem.",
+    "Ruch białych. Daj szacha biciem skoczka na pole, którego hetman musi bronić dwa razy — znajdź je.",
     "Patrz, jak wieża z e1 szachuje na linii e, wsparta hetmanem z e2."
    ],
    "why": {
@@ -707,8 +707,8 @@
    "title": "Carlsen przeciw Fant: Rxe6 kasuje hetmana na e6",
    "intro": "Dwa ruchy później w tej samej partii przeciw Fant, hetman na e6 jest broniony tylko przez króla z f7 po Ah6+ Rf7. Rxe6 kasuje tego hetmana, król odbija w centrum, a linia e otwiera się za jego plecami.",
    "steps": [
-    "Król na f7 sam broni hetmana na e6; weź go, król odbije w centrum, a szach na linii e zostawi tylko f7 i d7.",
-    "Wieża z e1 bierze hetmana na e6 — król z f7 jest jego jedynym strażnikiem.",
+    "Hetmana broni sam król. Weź go, a król musi odbić do centrum, gdzie szach wieżą zostawia tylko dwie ucieczki.",
+    "Twój ruch. Jedynym obrońcą hetmana jest jego król — znajdź bicie, które go wygrywa.",
     "Patrz, jak Qe6+ pędzi króla, a potem zgarnia pionka z f6."
    ],
    "why": {
@@ -733,8 +733,8 @@
    "title": "Carlsen przeciw Johansen: Bxf7 wciąga hetmana na f7",
    "intro": "Przeciw Johansen skoczek na f7 jest trzymany przez hetmana z c7 i króla z g7, a goniec z c4 może go dosięgnąć. Bxf7 wymienia gońca za skoczka i wciąga czarnego hetmana na f7, przed własnego króla.",
    "steps": [
-    "Skoczek na f7 broniony przez hetmana z c7 i króla z g7; wzięcie gońcem wciąga hetmana na f7, rozluźniając osłonę pionową króla.",
-    "Goniec z c4 bierze skoczka na f7, bronionego przez hetmana i króla.",
+    "Skoczka bronią razem hetman i król. Odciągnięcie hetmana rozluźnia osłonę wokół króla.",
+    "Twój ruch. Wymień się za skoczka, którego obrońców możesz wyciągnąć z pozycji — znajdź bicie.",
     "Patrz, jak przewaga zamienia się powoli: wieże się centralizują, czarne pozostają pasywne."
    ],
    "why": {
@@ -759,8 +759,8 @@
    "title": "Carlsen przeciw Johansen: Qf2, hetman na a2 nie ma dobrego wyjścia",
    "intro": "Czarny hetman na a2 właśnie wziął pionka przy wieży z b1, a goniec na c5 pilnuje jego odwrót. Qf2 najpierw broni tego gońca, a potem Rd5 sprawia, że każde wzięcie hetmanem traci hetmana.",
    "steps": [
-    "Hetman na a2 uwięziony przy wieży z b1 i gońcu z c5; broń c5 z f2, wieża na d5 sprawia, że wzięcie hetmanem traci hetmana.",
-    "Hetman na a2 jest zamknięty. Najpierw popraw hetmana na f2.",
+    "Hetman jest zamknięty obok swojej wieży. Najpierw broń zagrożonego gońca, a wieża będzie mogła bronić go po raz drugi.",
+    "Twój ruch. Hetman jest uwięziony — popraw go na pole, które broni gońca, przede wszystkim.",
     "Patrz, jak hetman cofa się na f2, a pionek-klin dociera na f6."
    ],
    "why": {
@@ -785,8 +785,8 @@
    "title": "Carlsen przeciw Johansen: Nxe5 wygrywa pionka, szachy gonią króla",
    "intro": "Pionek na e5 nie ma czarnego obrońcy przeciw królowi Johansena na e8, a skoczek z f3 atakuje go, uderzając też hetmana z d7. Nxe5 wygrywa pionka, potem Bh5+ i Nf7+ gonią króla na zachód, na d7.",
    "steps": [
-    "Król na e8, pionek na e5 bez czarnego obrońcy; skoczek go bierze i atakuje hetmana z d7, szach gońcem pędzi króla na zachód.",
-    "Skoczek z f3 bierze pionka na e5, bez czarnego obrońcy.",
+    "Pion nie ma czarnego obrońcy, a bicie skoczkiem uderza w hetmana za nim. Centrum króla jest wystawione na szach gońcem.",
+    "Twój ruch. Weź piona, którego nikt nie broni — bicie atakuje hetmana za nim.",
     "Patrz, jak bxc6+ otwiera linię c, skoczek szachuje z e5."
    ],
    "why": {
@@ -811,8 +811,8 @@
    "title": "Carlsen przeciw Johansen: Rxa4 wygrywa pionka, wymiana hetmanów",
    "intro": "Hetman na b3 wtargnął za daleko przeciw Johansenowi, pionek na a4 jest luźny, a wieża z a1 dosięga go po linii a. Rxa4 wygrywa pionka i przykrywa ucieczki hetmana z b3 na a3/b4, wymuszając wymianę hetmanów na d1.",
    "steps": [
-    "Hetman na b3 i pionek na a4 wiszą przy wieży z a1; wieża bierze pionka, ucieczki hetmana na a3 i b4 przykryte przez tę wieżę.",
-    "Wieża z a1 bierze pionka na a4, zanim hetman z b3 ucieknie.",
+    "Hetman i pion wiszą obok wieży. Zdobycie piona od razu kryje pola ucieczki hetmana.",
+    "Twój ruch. Uderz, zanim hetman ucieknie — bicie wygrywa piona i kryje jego ucieczki.",
     "Patrz, jak pionek odzyskuje na f5, skoczek wędruje z d2 na f3."
    ],
    "why": {
@@ -837,8 +837,8 @@
    "title": "Carlsen przeciw Flaata: Nxf7 wygrywa wymianę",
    "intro": "Wieża na f7 jest broniona przez hetmana z f5 i króla z g8 przeciw Flaacie, ale skoczek z g5 ją dosięga. Nxf7 wygrywa wymianę, bo odbicie królem wchodzi w wieże na linii d i klin pionka na d5.",
    "steps": [
-    "Wieża na f7 broniona przez hetmana z f5 i króla z g8; wzięcie skoczkiem wygrywa wymianę, odbicie królem wchodzi w wieże na linii d.",
-    "Skoczek z g5 bierze wieżę na f7, trzymaną przez hetmana i króla.",
+    "Wieżę bronią razem hetman i król. Policz, ile bicie kosztuje każdego obrońcę — jedno odbicie wchodzi w twoje wieże.",
+    "Twój ruch. Policz obrońców wieży, zanim ją weźmiesz — jeden z nich odbija w twoje wieże.",
     "Patrz, jak wieże dublują na linii d, hetman bierze pionka na e5."
    ],
    "why": {
@@ -864,7 +864,7 @@
    "intro": "Hetman z e4 znajduje pustą przekątną d5-g8 przeciw królowi Flaaty na g8, pionek na d6 trzymany tylko przez hetmana z d7. Qd5+ pędzi króla na h8, Qxd6 wygrywa tego pionka, a Qb8+ używa ostatniej linii.",
    "steps": [
     "Król na g8 siedzi na przekątnej d5-g8, f7 puste; szach zagania króla na h8, pionek na d6 trzymany tylko przez hetmana z d7.",
-    "Hetman z e4 znajduje szach na d5, przekątna ku królowi na g8.",
+    "Ruch białych. Przekątna do króla jest otwarta — znajdź szach hetmanem, który go zagania.",
     "Patrz, jak wieża z e1 bierze e5, wieże się wymieniają, hetman szachuje na d5."
    ],
    "why": {
@@ -890,7 +890,7 @@
    "intro": "Późno przeciw Scheffknechtowi hetman z f2 patrzy na króla z g7 po przekątnej f6, a wieża na h5 jest luźna. Qf6+ goni króla na g8, potem g4 uderza tę wieżę, a klin na d6 uderza hetmana na c7.",
    "steps": [
     "Król na g7 na linii szacha hetmana z f6, wieża na h5 broni ucieczki na h6; pionek na g4 uderza wieżę, klin na d6 uderza hetmana na c7.",
-    "Hetman z f2 szachuje na f6 przeciw królowi na g7.",
+    "Ruch białych. Daj szacha po przekątnej do króla — wieża broniąca jego pola ucieczki sprawia, że szach trzyma.",
     "Patrz, jak wieża na h3 się oferuje, król ją bierze, hetman dociera na e7."
    ],
    "why": {
@@ -915,8 +915,8 @@
    "title": "Szkoła Nakamury: cxd6! i przynęta wieżą przeciw Eryomence",
    "intro": "Przeciw Eryomence pion c5 może po prostu zbić gońca d6, strzeżonego tylko przez pion c7. Wieża f3 jest przynętą: goniec e4 ją weźmie, a cenę zapłacą pola d6 i a7.",
    "steps": [
-    "Goniec d6 jest strzeżony tylko przez pion c7; goniec e4 patrzy na wieżę f3. Najpierw bij na d6: wieża f3 odciąga gońca e4.",
-    "Ruch białych. Pion c5 bije gońca d6.",
+    "Jeden goniec jest broniony tylko przez jednego piona, a drugi goniec celuje w twoją wieżę. Kolejność ma znaczenie: najpierw uporać się z bronionym gońcem.",
+    "Ruch białych. Weź na polu bronionym tylko przez jednego piona — przed wabieniem poniżej.",
     "a5 wchodzi w gońca d2; hetman b4-d2 osłania łup na a5."
    ],
    "why": {
@@ -941,8 +941,8 @@
    "title": "Szkoła Nakamury: b3! atakuje wieżę na c4 przeciw Eryomence",
    "intro": "Później w tej samej partii z Eryomenką pion b2-b3 uderza w wieżę usadowioną na c4, głęboko w obozie białych. Najaktywniejszą ucieczką wieży jest szach na c1 — a potem biały hetman maszeruje na c7.",
    "steps": [
-    "Wieża c4, strzeżona przez pion d5, jest atakowana przez b3; jej najostrzejszą ucieczką jest Rxc1+, wymieniające w inwazję hetmana na c7.",
-    "Ruch białych. Zagraj b3, uderzając w wieżę c4.",
+    "Wieża jest broniona przez piona, więc nie może swobodnie się poruszać. Jej najostrzejsza ucieczka wymienia w inwazję hetmana.",
+    "Ruch białych. Uderz w wieżę związaną przez jej pionowego obrońcę — znajdź mały ruch pionem, który ją atakuje.",
     "Po Rd8 goniec bije na d6; rajd czarnego hetmana na a2 kupuje tylko pion, nic więcej."
    ],
    "why": {
@@ -967,8 +967,8 @@
    "title": "Szkoła Nakamury: e4! otwiera długą przekątną przeciw Lepanowi",
    "intro": "W tej partii błyskawicznej przeciw Lepanowi jeden ruch pionka e5-e4 wykonuje podwójną robotę: uderza w skoczka f3 i odsłania linię białego gońca ku g7.",
    "steps": [
-    "e4 atakuje skoczka f3 i opróżnia e5 na przekątnej gońca b2 ku g7. Król g8 strzeże g7, więc goniec musi bić — odsłaniając wieżę f8.",
-    "Ruch czarnych. Zagraj e5-e4, uderzając w skoczka f3.",
+    "Pchnięcie piona atakuje skoczka i otwiera przekątną gońca do g7, gdzie jedynym obrońcą jest król.",
+    "Ruch czarnych. Popchnij piona, by uderzyć w skoczka i otworzyć przekątną — znajdź pchnięcie.",
     "Patrz, jak b6-Bb7 celuje w g2: presja jest prawdziwa, werdykt pozostaje mniej więcej równy."
    ],
    "why": {
@@ -993,8 +993,8 @@
    "title": "Szkoła Nakamury: exf3! wygrywa wieżę f8 przeciw Lepanowi",
    "intro": "Jeden ruch później w partii z Lepanem biały goniec siedzi wbity na g7, wpatrzony w wieżę f8. Zbijanie pionkiem na f3 rozstrzyga, która figura zostanie uratowana jako pierwsza.",
    "steps": [
-    "Goniec g7 grozi wieży f8, strzeżonej przez króla g8 i hetmana d8. Najpierw weź skoczka f3 — goniec g7 musi wziąć wieżę przed odbiciem.",
-    "Ruch czarnych. Pion bije skoczka f3: exf3.",
+    "Goniec grozi wieży, bronionej przez króla i hetmana. Najpierw chwyć: goniec musi wziąć wieżę, zanim odbije.",
+    "Ruch czarnych. Chwyć przede wszystkim — pogróżka gońca nie poczeka.",
     "Nc6 uderza w hetmana d4, Qe3 odpowiada — aktywność tak, przewaga nie: mniej więcej równo."
    ],
    "why": {
@@ -1019,8 +1019,8 @@
    "title": "Szkoła Nakamury: Nd5! wypędza króla z c5 przeciw Krush",
    "intro": "Ruch 46 przeciw Krush biały skoczek f6 może wylądować na d5 obok czarnego króla c5. Ofiara wygląda na samobójczą, dopóki nie doliczymy wieży d3 jako drugiego strażnika.",
    "steps": [
-    "Nd5: wieża d3 oraz piony c4/e4 go strzegą; goniec c6 i król c5 go uderzają. Zaoferuj go — Rxd5+ odbija z szachem.",
-    "Ruch białych. Skoczek f6-d5 — ofiaruj go obok króla.",
+    "Pole wysunięte bronią wieża i piony, atakują je goniec i król. Oferuj je — odbicie z szachem jest gwarantowane.",
+    "Ruch białych. Oferuj skoczka na polu, którego twoja wieża i piony gwarantują odbić.",
     "Po c5 i Rxc5+ goniec zostaje na b5: rekompensata prawdziwa, ocena mniej więcej równa."
    ],
    "why": {
@@ -1045,8 +1045,8 @@
    "title": "Szkoła Nakamury: Bf3! celuje w wieżę a8 przeciw Zemanianowi",
    "intro": "Przeciw Zemanianowi biały goniec e2 może się reaktywować na f3, wpatrzony wzdłuż długiej przekątnej w wieżę a8 — jeśli skoczek d4 i pion e4 przestaną ją blokować.",
    "steps": [
-    "Bf3 celuje f3-a8 w wieżę a8, zatkaną przez pion e4 i skoczka c6. Wymień skoczka d4, odbij, posuń e5 — przekątna się otwiera.",
-    "Ruch białych. Goniec e2-f3, celujący poza skoczek c6 w wieżę a8.",
+    "Przekątna gońca do wieży w rogu jest zatkana własnym pionem i skoczkiem. Wymień skoczka, odbij, posuń się naprzód — przekątna się otworzy.",
+    "Ruch białych. Skieruj gońca wzdłuż przekątnej zatkanej pionem i skoczkiem — znajdź, gdzie jego miejsce.",
     "Hetman bije na a8, Białe robią roszadę — zysk wieży za gońca zostaje, mniej więcej +1,5."
    ],
    "why": {
@@ -1071,8 +1071,8 @@
    "title": "Szkoła Nakamury: Bf2! zwabia gońca h4 przeciw Zemanianowi",
    "intro": "Ruch 15 przeciw Zemanianowi biały goniec a8 — zdobywca wieży z ruchu 14 — jest przyduszony przez czarnego hetmana c8. Bf2 płaci jego cenę ucieczki wymianą gońców.",
    "steps": [
-    "Goniec a8 jest uwięziony: hetman c8 uderza a8 i osłania b7 i b8. Goniec d4-f2 blokuje linię szachową gońca h4, oferując się w zamian.",
-    "Ruch białych. Goniec d4-f2, blokujący gońca h4 i oferujący wymianę.",
+    "Goniec w rogu jest uwięziony przez hetmana. Wstaw się za to na przekątną gońca dającego szacha i oferuj wymianę.",
+    "Ruch białych. Zablokuj szachującego i zaoferuj siebie — pułapka dokończy się sama.",
     "Szach hetmana na h4, g3 blokuje — potem białe wieże i pion h przejmują stery."
    ],
    "why": {
@@ -1097,8 +1097,8 @@
    "title": "Szkoła Nakamury: Qe3! wymienia hetmany w głębokie skoczki przeciw Sedgwickowi",
    "intro": "Przeciw Sedgwickowi czarny hetman b6 może ofiarować się na e3 białemu hetmanowi h3 — skoczek f5 gwarantuje odbicie, które utrzymuje skoczka c2 przy życiu głęboko.",
    "steps": [
-    "Qe3 uderza Qh3 wzdłuż trzeciej linii; Qh3 strzeże e3, skoczek f5 też go strzeże. Wymień hetmany: Nf5xe3 utrzymuje skoczka c2 głęboko.",
-    "Ruch czarnych. Hetman b6-e3 — zaoferuj wymianę na trzeciej linii.",
+    "Wymiana hetmanów jest oferowana na polu bronionym przez twojego skoczka. Po wymianie głęboki skoczek zostaje nietknięty.",
+    "Ruch czarnych. Oferuj wymianę hetmanów tam, gdzie twój skoczek odbija — znajdź to pole.",
     "Rb4 uderza w skoczka b5, Kd7 osłania e6 — głębokie skoczki zostają, werdykt mniej więcej równy."
    ],
    "why": {
@@ -1123,8 +1123,8 @@
    "title": "Szkoła Nakamury: Nd5! ofiarowuje skoczka na d5 przeciw Rajlichowi",
    "intro": "Przeciw Rajlichowi skoczek c3 może skoczyć na d5 przed gońca e6 i skoczka f6. Hetman d2 i pion e4 wspierają ofiarę, więc zbicie pomaga tylko Białym.",
    "steps": [
-    "Nd5 strzegą Qd2 i pion e4; goniec e6 i skoczek f6 go uderzają. Oferuj go — exd5 otwiera gońca e3 ku b6.",
-    "Ruch białych. Skoczek c3-d5, tuż przed gońcem e6.",
+    "Pole wysunięte bronią hetman i pion, uderzają je goniec i skoczek. Oferuj je — odbicie otwiera gońca.",
+    "Ruch białych. Oferuj skoczka tam, gdzie hetman i pion gwarantują odbicie.",
     "Skoczki roją się na d5 i b6, goniec e3 rajdkuje b6, potem Bxa6 zgarnia piona."
    ],
    "why": {
@@ -1150,7 +1150,7 @@
    "intro": "Przeciw Firouzi Czarne najpierw zgarniają niebronionego piona na a2. Centralne skoczki likwidują się potem na d4, wieża z a2 osłania …a5, a czarny król idzie na e7.",
    "steps": [
     "Pion na a2 nie ma białego obrońcy, a skoczka na d4 strzeże tylko pion z c5 przeciw Sf5 i Wd3.",
-    "Ruch Czarnych. Wieża bije na a2.",
+    "Ruch czarnych. Pion wisi bez obrońcy — weź go, potem czytaj centrum.",
     "Patrz: Wd5-a5 broni gońca na a4, czarny goniec wędruje e3-b6."
    ],
    "why": {
@@ -1175,8 +1175,8 @@
    "title": "Szkoła Sindarowa: otwarcie przekątnej a4-d7 przeciw Nepomniachtchi",
    "intro": "Przeciw Nepomniachtchi Sindarow odsuwa skoczka z c6 ruchem …Sb4, odblokowując białego gońca z a4 w stronę d7. Gońce schodzą z planszy, potem …c5 atakuje piona z d4.",
    "steps": [
-    "Skoczek z c6 blokuje przekątną a4-d7 gońca z a4; opróżnienie c6 ruchem Sb4 zaprasza Gxd7, a skoczek zerka na a2 i c2.",
-    "Ruch Czarnych. Skoczek na b4, otwierając przekątną.",
+    "Skoczek blokuje przekątną własnego gońca. Zwolnienie pola zaprasza wymianę, a skoczek celuje w dwa słabe piony.",
+    "Ruch czarnych. Rusz skoczkiem, który blokuje przekątną — następująca wymiana ci sprzyja.",
     "Patrz: pion z d5 opróżnia d4, skoczek się tam stawia, wieża sięga e8."
    ],
    "why": {
@@ -1201,8 +1201,8 @@
    "title": "Szkoła Sindarowa: oferta skoczka na d4 przeciw Nepomniachtchi",
    "intro": "Kilka ruchów później przeciwko temu samemu rywalowi Sindarow stawia skoczka na d4. Hetman i skoczek atakują oba to pole, lecz jedynym strażnikiem jest pion z c5 — kontynuacją jest presja wieży, nie darmowa figura.",
    "steps": [
-    "Sd4 jest atakowany przez Sf3 i Hd1, strzeże go tylko c5; wieża e8 pilnuje potem e6, a hetman b5 naciska na d5.",
-    "Ruch Czarnych. Postaw skoczka na d4.",
+    "Centralne pole atakują skoczek i hetman, broni je tylko jeden pion. Posadzenie tam skoczka zaprasza odbicie pionem.",
+    "Ruch czarnych. Posadź skoczka tam, gdzie broni go tylko pion — znajdź to pole.",
     "Patrz: hetmany wymieniają się na b5, pion odzyskuje, skoczek zabiera d5 i cofa się."
    ],
    "why": {
@@ -1227,8 +1227,8 @@
    "title": "Szkoła Sindarowa: wymiana gońców i rajd skoczka na c2 przeciw Vachier-Lagrave",
    "intro": "Przeciw Vachier-Lagrave wymiana gońców na b7 otwiera kontr-rajd: czarny skoczek ląduje na c2. Białe odpowiadają Gc6, uderzając wieżę z d7, a skoczek musi uciekać przez e1.",
    "steps": [
-    "Gońca na b7 strzeże tylko wieża z d7, ale po Gxb7 Czarne kontr-rajdują Sxc2; Gc6 uderza potem w wieżę z d7, strzeżoną wyłącznie przez hetmana z e7.",
-    "Ruch Białych. Goniec bije na b7.",
+    "Gońca broni sama wieża. Chwyć go, a kontratak liczy się bardziej niż odbicie.",
+    "Ruch białych. Weź gońca bronionego przez jedną wieżę — potem odpowiedz na kontratak.",
     "Patrz: goniec zabiera wieżę z d7, hetman odzyskuje piona z a5, pionki w centrum wymieniają się."
    ],
    "why": {
@@ -1253,8 +1253,8 @@
    "title": "Szkoła Sindarowa: widełki gońca na c6 na obie wieże przeciw Vachier-Lagrave",
    "intro": "Jedno tempo później w tej samej walce Gc6 widełkuje wieże z d7 i e8 na jednej przekątnej. Uwięziony na c2 skoczek zyskuje ruch, biorąc na e1; po Ha4 …Wd8 ratuje jedną wieżę, a druga pada.",
    "steps": [
-    "Gc6 widełkuje wieże z d7 i e8, a skoczek na c2 — bity przez wieżę z c1 i hetmana z b3 — może uciec tylko przez Sxe1.",
-    "Ruch Białych. Goniec na c6, widełkując wieże.",
+    "Jeden ruch gońca widełkuje dwie wieże. Uwięziony skoczek ucieka tylko oddając siebie.",
+    "Ruch białych. Widełkuj wieże — uwięziony skoczek ucieka tylko za cenę.",
     "Patrz: wieża odzyskuje na e8, hetman wygrywa a5, pionki wymieniają się na e4."
    ],
    "why": {
@@ -1280,7 +1280,7 @@
    "intro": "Przeciw Anandowi …cxb4 po prostu zgarnia piona, którego nikt nie broni. Białe wymieniają gońca na skoczka na f6, wciągając pion z g na f6, a czarny skoczek z a5 zabiera potem skoczka lądującego na c4.",
    "steps": [
     "Pion na b4 jest niebroniony, a Gxf6 gxf6 odrywa piona z g7 od tarczy króla g8; Sc4 oferuje się potem skoczkowi z a5.",
-    "Ruch Czarnych. Pion bije na b4.",
+    "Ruch czarnych. Weź piona, którego nikt nie atakuje — potem zerwij tarczę z króla.",
     "Patrz: wieże centralizują się za kolumną d, pion z a5 strzeże b4, goniec zabiera d4."
    ],
    "why": {
@@ -1305,8 +1305,8 @@
    "title": "Szkoła Sindarowa: zwabienie gońca z g7 przeciw Firouzi",
    "intro": "Przeciw Firouzi Se5 zaprasza gońca z g7 do zbicia. Hb5+ wygania potem króla z e8, Hxe5 zgarnia tego gońca, a …f6 goni hetmana na f4, celując w gońca z g4.",
    "steps": [
-    "Se5, strzeżony tylko przez gońca z g7, zwabia tego gońca na e5; Hb5+ wygania potem króla z e8, by Hxe5 zgarnął gońca.",
-    "Ruch Białych. Skoczek na e5, oferując się gońcowi.",
+    "Pole wysunięte skoczka jest bronione tylko przez jednego gońca. Odciągnij tego gońca wabieniem, potem daj szacha i weź go.",
+    "Ruch białych. Oferuj skoczka jedynemu gońcowi, który go broni — hetman weźmie potem.",
     "Patrz: goniec wygrywa b7 po długiej przekątnej, pion z a6 uderza w niego z powrotem, h5 klinuje się przeciw g6."
    ],
    "why": {
@@ -1332,7 +1332,7 @@
    "intro": "Przeciw Vachier-Lagrave …axb5 zgarnia niebronionego piona i tym samym ruchem otwiera kolumnę a. Wieże wymieniają się na a8, a czarny skoczek z b8 wędruje do c6 i b4.",
    "steps": [
     "Pion na b5 jest niebroniony, a otwarta kolumna a sięga wieży z a8, bronionej tylko przez gońca z b7; po Gxa8 ten goniec osłania skoczka na c6.",
-    "Ruch Czarnych. Pion bije na b5, otwierając kolumnę a.",
+    "Ruch czarnych. Weź piona, którego nikt nie broni, i otwórz linię do wieży w rogu.",
     "Patrz: hetman unika Sb4, skoczek z d5 spycha hetmana z powrotem, pion z c3 zjada skoczka z d2."
    ],
    "why": {
@@ -1357,8 +1357,8 @@
    "title": "Szkoła Sindarowa: Gd2 wyzywa gońca na b4 przeciw Vachier-Lagrave",
    "intro": "Szachy debiutowe przeciw Vachier-Lagrave: Gd2 rozwija gońca z c1 na przekątną gońca z b4. Czarne odpowiadają …a5, dodając drugiemu strażnika temu gońcowi, więc wyzwanie zyskuje rozwój, nie figurę.",
    "steps": [
-    "Gońca na b4 strzeże pion z c5; Gd2 wyzywa go i wstawia się na przekątnej b4-e1 wymierzonej w króla na e1.",
-    "Ruch Białych. Rozwiń gońca na d2, wyzywając b4.",
+    "Gońca broni pion. Wyzwij go rozwijając się na jego przekątną, wstawiając się ku swojemu królowi.",
+    "Ruch białych. Rozwiń się z wyzwaniem — goniec musi wymienić się lub się wycofać.",
     "Patrz: Gd2 wymienia na b4, pionki łańcuchują c4-d5-c6, skoczek odzyskuje na c6."
    ],
    "why": {
@@ -1383,8 +1383,8 @@
    "title": "Szkoła Sindarowa: król zgarnia gońca przeciw Carlsenowi",
    "intro": "Końcówka przeciw Carlsenowi: Sxc4 usuwa piona z c4, którego jedynym strażnikiem jest goniec z b5. Skoczek lądujący na c4 uderza też w gońca z d6, więc goniec z b5 odzyskuje, a król go zgarnia; …gxf4 kontratakuje.",
    "steps": [
-    "Piona na c4 strzeże tylko goniec z b5; Sxc4 uderza w gońca z d6, a odzyskanie Gxc4 pozwala królowi z c3 zgarnąć tego gońca potem.",
-    "Ruch Białych. Skoczek bije na c4.",
+    "Piona broni tylko jeden goniec. Weź go, uderz następnego gońca, a król zbierze obu.",
+    "Ruch białych. Weź piona bronionego tylko przez jednego gońca — król zbierze potem.",
     "Patrz: królowie polują na pionki z f4 i g4, skoczek wymienia się za gońca, biały król sięga c6."
    ],
    "why": {
@@ -1409,8 +1409,8 @@
    "title": "Szkoła Sindarowa: h3 zatrzymuje przypięcie, wymiana gońców przeciw Nepomniachtchi",
    "intro": "Przeciw Nepomniachtchi h3 odmawia …Gg4, przypięcia skoczka z f3 do hetmana z d1. Skoczek z h5 zabiera gońca z f4, pion z e odzyskuje otwierając kolumnę e, a Gd3 celuje w h7.",
    "steps": [
-    "Pion na h3 atakuje g4, pole potrzebne gońcowi z c8, by przypiąć Sf3 do Hd1, a samo h3 strzeżą wieża z h1 i pion z g2.",
-    "Ruch Białych. Pion na h3, odmawiając przypięcia.",
+    "Jedno pole to miejsce, gdzie wrogi goniec chce przypiąć twojego skoczka do hetmana. Odmów go pionem bronionym przez wieżę i piona.",
+    "Ruch białych. Odmów pola przypięcia pionem, którego twoja wieża i pion już bronią.",
     "Patrz: król idzie e1-f1-g2 za pionami, skoczek z b5 uderza w piona z d4."
    ],
    "why": {

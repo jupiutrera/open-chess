@@ -48,7 +48,7 @@ export const MASTERCLASSES: Lesson[] = [
         '2bq1rk1/3n1p1p/6p1/4P3/1pp1nP1P/1P6/r5P1/1NNRKBQR b K - 1 22',
         ['e2', 'c1'],
         'c3 Nxa2 c2 Qd4 cxd1=Q+',
-        l('Black to move. Sprint the pawn to queen.', 'Juegan las negras. Lleva el peón a dama.'),
+        l('Black to move. Let the pawn run — its promotion drags the white king out of position.', 'Negras. Deja correr al peón: su coronación arrastra al rey blanco fuera de posición.'),
         l(
           'c3! Nxa2 c2! Qd4 cxd1=Q+ — the promotion is a decoy: Kxd1, then Ndc5 and queens trade.',
           '¡c3! Cxa2 ¡c2! Dd4 cxd1=D+: la coronación es un señuelo; Rxd1, Cdc5 y cambio de damas.',
@@ -91,7 +91,7 @@ export const MASTERCLASSES: Lesson[] = [
         'r3r1k1/pp3pbp/1qp3p1/2B5/2BP2b1/Q1n2N2/P4PPP/3R1K1R b - - 3 17',
         ['e1', 'f1'],
         'Be6 Bxb6 Bxc4+ Kg1 Ne2+',
-        l('Black to move. Offer the bishop, drag the queen.', 'Turno negro. Ofrece el alfil, arrastra la dama.'),
+        l('Black to move. One piece guards the square everything runs through — find the offer that drags it away.', 'Negras. Una sola pieza defiende la casilla clave de toda la táctica: encuentra la oferta que la arrastre lejos.'),
         l(
           'Be6!! deflects the bishop that guards c4. Bxb6 (the game) accepts — and it was the mistake: best defence Qxc3 resists longer, but Bxc4+ charges in, Kg1 Ne2+ forks queen and rook, and the knight harvests on d4. The deflection idea wins either way; the capture loses more.',
           '¡Ae6! desvía al alfil que guarda c4. Axb6 (la jugada de la partida) acepta, y fue el error: la mejor defensa Cxc3 resiste más, pero Axc4+ entra con fuerza, Rg1 Ce2+ horquilla dama y torre, y el caballo cosecha en d4. La idea del desvío gana en ambos casos; la captura pierde más.',

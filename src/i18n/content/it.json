@@ -9471,7 +9471,7 @@
    "intro": "Il pedone promuove con scacco — e perde la nuova donna apposta. Guarda perché prenderla vince lo stesso.",
    "steps": [
     "Sacrifica il pedone in corsa: la sua promozione trascina il re fuori posto.",
-    "Tocca ai Neri. Porta il pedone fino alla promozione.",
+    "Tocca al Nero. Lascia correre il pedone — la sua promozione trascina il re bianco fuori posizione.",
     "Guarda il seguito della partita: l'esca funziona."
    ],
    "why": {
@@ -9497,7 +9497,7 @@
    "intro": "Il genio di Bobby Fischer era la lucidità: una sola mossa chiaramente migliore, giocata senza dramma — la partita del secolo, New York 1956, contro Donald Byrne, a tredici anni.",
    "steps": [
     "Trascina via l’unico difensore, poi dai scacco a ogni mossa.",
-    "Tocca ai Neri. Offri l’alfiere, trascina via la donna.",
+    "Tocca al Nero. Un solo pezzo difende la casa chiave di tutta la tattica: trova l'offerta che lo trascini via.",
     "Guarda il seguito: lo scacco di deviazione scaccia il re."
    ],
    "why": {
@@ -9778,7 +9778,7 @@
    "intro": "Il re nero in c7 ha una sola fuga, catturare la torre in d6, mentre il cavallo in c5 protegge il pedone b7. Txd5 sposta quella torre guadagnando il cavallo, trascina via il pedone e6 e prepara una forchetta sulla torre b8.",
    "steps": [
     "Unica fuga del re in c7: catturare la torre d6; il cavallo d5 è difeso solo dal pedone e6, attaccato anche dal cavallo c5.",
-    "Tocca a te. Prendi il cavallo d5 con la tua torre.",
+    "Tocca a te. Il cavallo ha un solo difensore, e catturarlo lo trascina via dalla sua casa: trova la cattura.",
     "Segui il re bianco: mangia il pedone d5 mentre i pedoni neri arrivano tardi."
    ],
    "why": {
@@ -9803,8 +9803,8 @@
    "title": "La scuola di Kasparov: il colpo di cavallo contro Roos",
    "intro": "Il re bianco in h2 conserva fughe verso g3, h1 e g1, ma i suoi guardiani sono esposti: il alfiere in g2 e il pedone in h3 stanno proprio dove atterra un cavallo in f4. Cf4 offre quel cavallo al alfiere e3 e al cavallo e2, con pedone e5 e alfiere g5 in attesa dietro.",
    "steps": [
-    "Cf4 è attaccato dal alfiere e3 e dal cavallo e2, sostenuto da pedone e5 e alfiere g5; colpisce alfiere g2 e pedone h3 vicino al re h2.",
-    "Tocca al Nero. Offri il cavallo in f4.",
+    "La casa avanzata è attaccata da alfiere e cavallo, sostenuta da pedone e alfiere. Da lì colpisce l'alfiere e il pedone accanto al re bianco.",
+    "Tocca al Nero. Offri il cavallo dove lo attaccano due pezzi bianchi, ma il tuo pedone e il tuo alfiere lo sostengono: trova la casa.",
     "Il Nero continua a stringere il re h2: donna in f6, torre in e8, la donna mira il pedone g4."
    ],
    "why": {
@@ -9829,8 +9829,8 @@
    "title": "La scuola di Kasparov: il colpo di cavallo contro Dunne",
    "intro": "Il re bianco in g1 può solo scivolare verso h1 — pedoni f2, g2, h2 e torre f1 lo rinchiudono. Cc5 offre il cavallo al solo alfiere e3, con la donna c7 in attesa dietro la casa.",
    "steps": [
-    "Unica fuga del re g1: h1 dietro i pedoni f2, g2, h2; Cc5 attaccato solo dal alfiere e3, donna c7 e pedone d6 dietro.",
-    "Tocca al Nero. Pianta il cavallo in c5.",
+    "Una casa centrale è attaccata da un solo alfiere, con donna e pedone dietro. Il re bianco è rinchiuso dai propri pedoni.",
+    "Tocca al Nero. Occupa la casa attaccata da un solo alfiere: trova la mossa di cavallo.",
     "Il materiale resta pari mentre i pedoni neri martellano il lato di donna: b5, la torre prende, il alfiere si sviluppa."
    ],
    "why": {
@@ -9855,8 +9855,8 @@
    "title": "La scuola di Kasparov: il colpo di cavallo contro Rogers",
    "intro": "Il re nero in g8 ha solo la fuga h8 dietro i pedoni f7, g7 e h7. Cd5 pianta il cavallo dove solo il alfiere e6 lo contesta, mentre pedone e4, alfiere b3 e cavallo e3 proteggono tutti la casa.",
    "steps": [
-    "Cd5 difeso solo dal alfiere e6, tenuto da pedone e4, alfiere b3 e cavallo e3; unica fuga del re g8: h8 dietro i suoi pedoni.",
-    "Tocca a te. Porta il cavallo c3 in d5.",
+    "La casa centrale avanzata è contestata da un solo alfiere, tenuta da pedone, alfiere e cavallo. L'unica fuga del re nero è dietro i propri pedoni.",
+    "Tocca a te. Occupa la casa avanzata che il suo unico rivale non può prendere con profitto: trova la mossa di cavallo.",
     "Guarda la torre venire in d1 e il cavallo irrompere in c7 mentre la donna nera non colpisce nulla."
    ],
    "why": {
@@ -9881,8 +9881,8 @@
    "title": "La scuola di Kasparov: il colpo di cavallo contro Rogers",
    "intro": "Il pedone d6 non ha alcun difensore, e da d6 il cavallo che lo cattura copre f7 accanto alle fughe del re h8. Cxd6 intasca semplicemente quel pedone — la vera lotta inizia una mossa dopo, per la torre c8.",
    "steps": [
-    "Il pedone d6 non ha difensori, quindi il cavallo c4 lo cattura gratis; il cavallo d6 attacca f7, coprendo la fuga g8 del re h8.",
-    "Tocca a te. Cattura il pedone d6 indifeso.",
+    "Un pedone è senza alcun difensore. Catturarlo gratis attacca anche f7 e copre la casa di fuga del re.",
+    "Tocca a te. Prendi ciò che nessuno difende — la cattura stessa copre la casa di fuga del re.",
     "Due cavalli molestano i alfieri smarriti: prima Cxf5, poi l'altro cavallo si posta in e7."
    ],
    "why": {
@@ -9907,8 +9907,8 @@
    "title": "La scuola di Kasparov: la penetrazione di pedone contro Sendur",
    "intro": "Il cavallo nero in c7 siede accanto alla torre a8 sostenendo il pedone e6, mentre il re g8 si nasconde dietro i pedoni f7, g7 e h7 con h8, g7 e f8 come fughe. f5 attacca il pedone g6 che protegge quel re, con il alfiere g4 dietro la spaccata.",
    "steps": [
-    "f5 colpito solo dal pedone g6, protetto dal alfiere g4; fxg6 strappa la copertura al re g8, fughe h8, g7, f8 dietro il suo muro di pedoni.",
-    "Tocca a te. Sfonda con il pedone f in f5.",
+    "La casa di rottura è colpita da un solo pedone e sostenuta da un alfiere. Rompere strappa la copertura al re dietro lo scudo di pedoni.",
+    "Tocca a te. Rompi dove attacca un solo pedone e il tuo alfiere sostiene il pedone: trova la spinta.",
     "Il Bianco fa rotolare il pedone h contro la copertura g6 distrutta mentre la torre d7 sonda la settima traversa."
    ],
    "why": {
@@ -9933,8 +9933,8 @@
    "title": "La scuola di Kasparov: l'offerta di scambio di torre contro Sendur",
    "intro": "Dalla stessa partita, il alfiere h6 copre f8 e g7, lasciando al re g8 solo la fuga h8. Td1 offre ora uno scambio di torri in d1, dove difende solo la torre d8 — la torre f1 attende dietro l'offerta.",
    "steps": [
-    "Il alfiere h6 copre f8 e g7, lasciando al re g8 solo h8; Td1 offerto dove la torre d8 sola presidia d1, torre f1 dietro.",
-    "Tocca a te. Offri lo scambio di torre in d1.",
+    "Un alfiere copre due fughe del re e ne lascia una. Lo scambio di torri è offerto sull'unica casa guardata da una sola torre, con una seconda dietro.",
+    "Tocca a te. Offri lo scambio di torri dove guarda una sola torre — l'alfiere ha già preso le fughe.",
     "Il cuneo e6 strappa i alfieri al re g8: Axe6, scacco, e torre in f7 dopo."
    ],
    "why": {
@@ -9959,8 +9959,8 @@
    "title": "La scuola di Kasparov: il colpo di alfiere contro Panchenko",
    "intro": "Il re nero in e8 può ancora arroccare o andare in f8 o d8, quindi Ae4 non è uno schema di matto. Offre lo scambio dei alfieri in e4 dove solo il alfiere c6 attacca, con il cavallo c3 che ricattura dietro — lo scambio lascia al Bianco la colonna d e il centro.",
    "steps": [
-    "Il re e8 può ancora fuggire in f8, d8 o arroccare; Ae4 attaccato solo dal alfiere c6, cavallo c3 che ricattura dietro.",
-    "Tocca a te. Offri lo scambio dei alfieri in e4.",
+    "Il re può ancora fuggire in tre modi. Una casa è attaccata da un solo alfiere, con un cavallo dietro pronto a ricatturare.",
+    "Tocca a te. Offri lo scambio sulla casa attaccata da un solo alfiere.",
     "La partita pari continua: il re va in f8, i pedoni iniziano a rotolare, la torre si unisce in f1."
    ],
    "why": {
@@ -9985,8 +9985,8 @@
    "title": "La scuola di Kasparov: la mossa di re contro Panchenko",
    "intro": "Il re bianco in d2 è in scacco dalla donna a5, e quel stesso re maschera la colonna della torre d1. Il re nero in h8 non ha alcuna mossa — torre g8, torre h7 e cavallo f7 lo rinchiudono, con la donna f6 che copre il cavallo g7. Te2 esce da entrambe le linee insieme.",
    "steps": [
-    "Il re bianco d2 sta sulla diagonale della donna a5 e blocca la torre d1; Te2 esce da entrambe, scoprendo Td7 contro il re h8 senza fuga.",
-    "Tocca a te. Porta il re in e2 e libera la torre.",
+    "Il re bianco è sulla diagonale di una donna e blocca la propria torre. Un passo libera la torre contro un re senza fuga.",
+    "Tocca a te. Un passo del re libera la torre e lascia la diagonale: trovalo.",
     "Pulizia finale: la torre dà scacco da g2, il re scivola in f1, e h6 spinge il pedone passato."
    ],
    "why": {
@@ -10011,8 +10011,8 @@
    "title": "Fischer contro Sharp: la donna trova a3",
    "intro": "Contro Sharp, la donna di Fischer era profonda in d6 e la torre nera era appena arrivata in d8. La ritira in a3, mira il pedone a6 e prepara Td6.",
    "steps": [
-    "Donna in d6 sulla colonna aperta di Td1; Da3 la salva, attacca il pedone a6 lungo la colonna a e tiene armata l'invasione Td6.",
-    "Tocca al bianco. Da3 — la donna lascia d6 per la colonna a aperta.",
+    "La sua donna è sulla colonna aperta della torre e lì ha finito il suo lavoro. Andarsene guadagna un tempo contro un pedone senza copertura.",
+    "Tocca al Bianco. La donna è attaccata dove si trova: vattene con una minaccia, non in ritirata.",
     "Guarda Td6 tornare — stavolta prende in f6."
    ],
    "why": {
@@ -10037,8 +10037,8 @@
    "title": "Fischer contro Sharp: Ab3 mira f7",
    "intro": "Tre mosse dopo nella stessa partita contro Sharp, l'alfiere di Fischer resta accovacciato in c2 dietro il proprio pedone e4. Ab3 lo mette sulla lunga diagonale verso f7, dove Rg8 fa la guardia da solo.",
    "steps": [
-    "Alfiere in c2 tappato dal pedone e4; Ab3 (difeso da Da3 e dal pedone a2) apre la diagonale b3-f7, dove f7 è custodita solo da Rg8.",
-    "Tocca al bianco. Ab3 — l'alfiere prende la diagonale verso f7.",
+    "L'alfiere è tappato dal proprio pedone. Una diagonale mira a f7, dove il re è l'unico guardiano.",
+    "Tocca al Bianco. Stappa l'alfiere verso la diagonale dove il re guarda f7 da solo.",
     "Guarda le torri scambiarsi in d8 — la donna bianca prende il comando."
    ],
    "why": {
@@ -10063,8 +10063,8 @@
    "title": "Fischer contro Walz: Dd7 colpisce Td3",
    "intro": "Contro Walz, Fischer con il nero fronteggia il cuneo bianco in f6 e la torre esposta in d3. Dd7 attacca quella torre lungo la colonna d aperta e copre il cavallo e7 in una mossa.",
    "steps": [
-    "Dd7 attacca Td3 lungo la colonna d vuota (d4-d6 libere) e copre Ce7, il cavallo attaccato dal pedone bianco f6; il pedone f7 e Ag7 non custodiscono e7.",
-    "Tocca al nero. Dd7 — la donna colpisce la torre d3 e copre e7.",
+    "La colonna d è vuota e una torre vi si trova. Il cavallo accanto al re è senza guardia — una mossa attacca la torre e copre il cavallo.",
+    "Tocca al Nero. Una mossa di donna colpisce la torre lungo la colonna e guarda il cavallo attaccato: trovala.",
     "Guarda c4 chiudere d3 — poi la torre cambia in e1."
    ],
    "why": {
@@ -10089,8 +10089,8 @@
    "title": "Fischer contro Sharp: Ac2 sfugge a Ca5",
    "intro": "In una partita precedente contro Sharp, il cavallo nero in a5 mira l'alfiere di Fischer in b3. Ac2 schiva il cavallo, e il pedone d bianco è pronto a colpire e5.",
    "steps": [
-    "Ca5 attacca Ab3 (il cavallo colpisce b3, c4, c6); Ac2 salva l'alfiere, lo riorienta dietro il pedone e4 verso h7 e libera il pedone d4 per colpire e5.",
-    "Tocca al bianco. Ac2 — l'alfiere esce dalla portata di Ca5.",
+    "Un cavallo attacca l'alfiere e non colpisce altro che conti. La diagonale dell'alfiere si sveglia quando avanza il pedone centrale.",
+    "Tocca al Bianco. Esci dalla portata del cavallo e ri-orienta l'alfiere dietro il tuo centro.",
     "Guarda Dd6 continuare a infastidire b8 — il pedone c5 resta sparito."
    ],
    "why": {
@@ -10115,8 +10115,8 @@
    "title": "Fischer contro Sharp: dxe5 apre d6",
    "intro": "Più tardi nella stessa partita contro Sharp, la spinta c5 nera rivendica il centro. dxe5 scambia i pedoni in e5 e libera la casa d6 per l'invasione della donna bianca.",
    "steps": [
-    "dxe5 scambia pedoni centrali (e5 custodito dal pedone d6 e De8); la ricattura dxe5 libera d6, invitando Dd6 contro il pedone c5 e la diagonale di Tb8.",
-    "Tocca al bianco. dxe5 — scambia i pedoni, apre la strada della donna verso d6.",
+    "Scambiare i pedoni centrali libera una casa che la donna vuole. La ricattura apre la sua strada e lascia un pedone colpito due volte.",
+    "Tocca al Bianco. Scambia i pedoni al centro per aprire la strada alla donna: trova lo scambio.",
     "Guarda la donna scivolare d3-f3 — f7 resta sotto tiro."
    ],
    "why": {
@@ -10141,8 +10141,8 @@
    "title": "Fischer contro Walz: Dxe7 afferra il cuneo",
    "intro": "Una mossa dopo contro Walz, il pedone bianco f6 prende in e7 ma atterra indifeso. Dxe7 raccoglie il pedone-cuneo — e l'invasione nera sulla colonna d fa il resto.",
    "steps": [
-    "Pedone e7 (da f6) custodito da nessuno — Ce4, Ag3, Te1 (bloccata da Ce4) mancano tutti e7; Dxe7 lo vince e riattacca Td3 via d7.",
-    "Tocca al nero. Dxe7 — prendi il pedone-cuneo indifeso.",
+    "Un pedone sta davanti al re senza alcun guardiano. La donna può prenderlo e girarsi sulla torre dietro di lui.",
+    "Tocca al Nero. Prendi il pedone che nessuno guarda, e girati sulla torre nella stessa mossa.",
     "Guarda Td1 scambiare le torri — poi Dd5 si centralizza."
    ],
    "why": {
@@ -10168,7 +10168,7 @@
    "intro": "Contro Fant il cavallo bianco punta l’alfiere di e6, difeso solo dalla donna di d7. Cxe6+ vince quell’alfiere con scacco e adescata la donna in e6, dove la torre di e1 già sorveglia.",
    "steps": [
     "Re in f8, alfiere in e6 tenuto solo dalla donna in d7; lo scacco di cavallo rende e6 la casa da difendere due volte.",
-    "Tocca al Bianco: il cavallo prende l’alfiere di e6 con scacco.",
+    "Tocca al Bianco. Dai scacco con una cattura di cavallo sulla casa che la donna deve difendere due volte: trovala.",
     "Guardate la torre di e1 dare scacco sulla colonna e, donna di e2 a sostegno."
    ],
    "why": {
@@ -10193,8 +10193,8 @@
    "title": "Carlsen contro Fant: Txe6 incassa la donna in e6",
    "intro": "Due mosse dopo nella stessa partita contro Fant, la donna di e6 è difesa solo dal re di f7 dopo Ah6+ Rf7. Txe6 incassa quella donna, il re ricattura al centro e la colonna e si apre alle sue spalle.",
    "steps": [
-    "Il re in f7 difende solo la donna in e6; prendetela, il re ricattura al centro e lo scacco sulla colonna e lascia solo f7 e d7.",
-    "La torre di e1 prende la donna di e6: il re di f7 è la sua sola guardia.",
+    "La donna è guardata dal solo re. Prendila e il re deve ricatturare al centro, dove uno scacco di torre lascia solo due fughe.",
+    "Tocca a te. L'unico guardiano della donna è il suo re: trova la cattura che la vince.",
     "Guardate De6+ scacciare il re, poi raccogliere il pedone di f6."
    ],
    "why": {
@@ -10219,8 +10219,8 @@
    "title": "Carlsen contro Johansen: Axf7 trascina la donna in f7",
    "intro": "Contro Johansen, il cavallo di f7 è tenuto da donna di c7 e re di g7, e l’alfiere di c4 può raggiungerlo. Axf7 scambia alfiere per cavallo e trascina la donna nera in f7, davanti al suo stesso re.",
    "steps": [
-    "Cavallo in f7 difeso da donna in c7 e re in g7; la cattura dell’alfiere trascina la donna in f7 e allenta la copertura di pedoni del re.",
-    "L’alfiere di c4 prende il cavallo di f7, difeso da donna e re.",
+    "Il cavallo è guardato da donna e re insieme. Allontanare la donna allenta la copertura intorno al re.",
+    "Tocca a te. Scambia per il cavallo i cui guardiani puoi trascinare fuori posizione: trova la cattura.",
     "Guarda il vantaggio convertirsi lentamente: le torri si centralizzano, il Nero resta passivo."
    ],
    "why": {
@@ -10245,8 +10245,8 @@
    "title": "Carlsen contro Johansen: Df2, la donna di a2 non ha una buona uscita",
    "intro": "La donna nera in a2 ha appena preso un pedone vicino alla torre di b1, con l’alfiere di c5 a sorvegliare le sue ritirate. Df2 prima difende quell’alfiere, poi Td5 fa perdere la donna a ogni cattura di donna.",
    "steps": [
-    "Donna in a2 intrappolata vicino alla torre di b1 e all’alfiere di c5; difendete c5 da f2, la torre in d5 fa perdere la donna alla cattura di donna.",
-    "La donna in a2 è rinchiusa. Prima migliorate la donna in f2.",
+    "La donna è rinchiusa accanto alla sua torre. Difendi prima l'alfiere minacciato, e una torre potrà difenderlo una seconda volta.",
+    "Tocca a te. La donna è intrappolata: migliorala verso una casa che difende l'alfiere prima di tutto.",
     "Guardate la donna ritirarsi in f2, il pedone-cuneo raggiungere f6."
    ],
    "why": {
@@ -10271,8 +10271,8 @@
    "title": "Carlsen contro Johansen: Cxe5 vince il pedone, gli scacchi inseguono il re",
    "intro": "Il pedone di e5 non ha difensori neri contro il re di Johansen in e8, e il cavallo di f3 lo attacca colpendo anche la donna di d7. Cxe5 vince il pedone, poi Ah5+ e Cf7+ inseguono il re a ovest in d7.",
    "steps": [
-    "Re in e8, il pedone di e5 non ha difensori neri; il cavallo lo prende e attacca la donna di d7, lo scacco dell’alfiere spinge il re a ovest.",
-    "Il cavallo di f3 prende il pedone di e5, senza difensori neri.",
+    "Un pedone è senza difensore nero, e una cattura di cavallo colpisce la donna dietro di lui. Il centro del re è esposto a uno scacco di alfiere.",
+    "Tocca a te. Prendi il pedone che nessuno difende — la cattura attacca la donna dietro di lui.",
     "Guardate bxc6+ aprire la colonna c, il cavallo dare scacco da e5."
    ],
    "why": {
@@ -10297,8 +10297,8 @@
    "title": "Carlsen contro Johansen: Txa4 vince il pedone, le donne si scambiano",
    "intro": "La donna di b3 ha invaso troppo contro Johansen, il pedone di a4 è sciolto e la torre di a1 lo raggiunge sulla colonna a. Txa4 vince il pedone e copre le fughe della donna di b3 in a3/b4, forzando lo scambio delle donne in d1.",
    "steps": [
-    "Donna in b3 e pedone in a4 pendono entrambi vicino alla torre di a1; la torre prende il pedone, le fughe della donna in a3 e b4 coperte da quella torre.",
-    "La torre di a1 prende il pedone di a4 prima che la donna di b3 fugga.",
+    "Donna e pedone pendono entrambi accanto alla torre. Vincere il pedone copre subito le case di fuga della donna.",
+    "Tocca a te. Colpisci prima che la donna scappi — la cattura vince un pedone e copre le sue fughe.",
     "Guardate il pedone ricatturare in f5, il cavallo andare da d2 a f3."
    ],
    "why": {
@@ -10323,8 +10323,8 @@
    "title": "Carlsen contro Flaata: Cxf7 vince lo scambio",
    "intro": "La torre di f7 è difesa da donna di f5 e re di g8 contro Flaata, ma il cavallo di g5 la raggiunge. Cxf7 vince lo scambio perché la ricattura del re entra nelle torri sulla colonna d e nel cuneo del pedone di d5.",
    "steps": [
-    "Torre in f7 difesa da donna in f5 e re in g8; la cattura del cavallo vince lo scambio, la ricattura del re entra nelle torri sulla colonna d.",
-    "Il cavallo di g5 prende la torre di f7, tenuta da donna e re.",
+    "La torre è guardata da donna e re insieme. Conta quanto costa la cattura a ciascun guardiano — una ricattura entra nelle tue torri.",
+    "Tocca a te. Conta i guardiani della torre prima di prenderla — uno di loro ricattura nelle tue torri.",
     "Guardate le torri raddoppiarsi sulla colonna d, la donna prendere il pedone di e5."
    ],
    "why": {
@@ -10350,7 +10350,7 @@
    "intro": "La donna di e4 trova la diagonale vuota d5-g8 contro il re di Flaata in g8, pedone di d6 tenuto solo dalla donna di d7. Dd5+ spinge il re in h8, Dxd6 vince quel pedone e Db8+ usa l’ottava traversa.",
    "steps": [
     "Il re in g8 sta sulla diagonale d5-g8, f7 vuota; lo scacco spinge il re in h8, pedone di d6 tenuto solo dalla donna di d7.",
-    "La donna di e4 trova scacco in d5, diagonale verso il re in g8.",
+    "Tocca al Bianco. Una diagonale verso il re è aperta: trova lo scacco di donna che lo raduna.",
     "Guardate la torre di e1 prendere e5, le torri scambiarsi, la donna dare scacco in d5."
    ],
    "why": {
@@ -10376,7 +10376,7 @@
    "intro": "Tardi contro Scheffknecht, la donna di f2 guarda il re di g7 sulla diagonale f6 mentre la torre di h5 è sciolta. Df6+ scaccia il re in g8, poi g4 colpisce quella torre e il cuneo in d6 colpisce la donna di c7.",
    "steps": [
     "Re in g7 sulla linea di scacco della donna in f6, la torre di h5 difende la fuga h6; il pedone in g4 colpisce la torre, il cuneo in d6 colpisce la donna di c7.",
-    "La donna di f2 dà scacco in f6 contro il re in g7.",
+    "Tocca al Bianco. Dai scacco lungo la diagonale verso il re — la torre che guarda la sua casa di fuga fa tenere lo scacco.",
     "Guardate la torre di h3 offrirsi, il re prenderla, la donna raggiungere e7."
    ],
    "why": {
@@ -10401,8 +10401,8 @@
    "title": "Fischer contro Reshevsky: Axe4+ trascina il cavallo",
    "intro": "Contro Reshevsky, Fischer con il nero individua l'alfiere bianco in e4, custodito solo da Cg5. Axe4+ dà scacco a Rg2 e trascina quel cavallo dal suo posto in una mossa.",
    "steps": [
-    "Axe4+ dà scacco a Rg2 lungo e4-f3-g2; l'unico difensore dell'alfiere e4 è Cg5, e la ricattura Cxe4 apre Cxd4xb5 contro Cb5 (pedone a6 solo).",
-    "Tocca al nero. Axe4+ — scacco, e trascina Cg5 fuori dalla sua guardia.",
+    "Uno scacco lungo la diagonale è guardato da un solo cavallo. Ricatturare con quel cavallo abbandona il pedone che protegge.",
+    "Tocca al Nero. Dai scacco e trascina via il cavallo guardiano dal pedone che protegge.",
     "Guarda Cd6 atterrare — poi Tc7+ spinge Kf6 fuori."
    ],
    "why": {
@@ -10427,8 +10427,8 @@
    "title": "Fischer contro Reshevsky: Cxb5 vince la torre",
    "intro": "Reshevsky affronta poi la stessa coppia di cavalli dall'altro lato: Cd4 mira Cb5, custodito solo dal pedone a6. Cxb5 vince il cavallo — e Cf6+ vince la torre dietro.",
    "steps": [
-    "Cb5 è custodito solo dal pedone a6; Cxb5 lo vince, e Ce4-f6+ (il cavallo colpisce Rg8) forza Kf7 così Cxe8 prende Te8 — axb5 non può fermare entrambe le cose.",
-    "Tocca al nero. Cxb5 — prendi il cavallo che il pedone a6 custodisce da solo.",
+    "Il cavallo è guardato da un solo pedone. Prenderlo costringe quel pedone a ricatturare in uno scacco di cavallo.",
+    "Tocca al Nero. Prendi il cavallo che il suo pedone guarda da solo, e usa la ricattura per dare scacco.",
     "Guarda di nuovo Tc7+ — re in f6, poi Ce4 ritorna."
    ],
    "why": {
@@ -10453,8 +10453,8 @@
    "title": "La scuola di Nakamura: cxd6! e l'esca di torre contro Eryomenko",
    "intro": "Contro Eryomenko, il pedone c5 può semplicemente catturare l'alfiere d6, guardato dal solo pedone c7. La torre f3 è un'esca: l'alfiere e4 la prenderà, e il prezzo si paga su d6 e a7.",
    "steps": [
-    "L'alfiere d6 è guardato solo dal pedone c7; l'alfiere e4 punta la torre f3. Prima prendi d6: la torre f3 attira lontano l'alfiere e4.",
-    "Tocca al Bianco. Il pedone c5 cattura l'alfiere d6.",
+    "Un alfiere è guardato da un solo pedone, e un altro alfiere mira alla tua torre. L'ordine conta: sistema prima l'alfiere guardato.",
+    "Tocca al Bianco. Prendi sulla casa guardata da un solo pedone — prima del richiamo sotto.",
     "a5 entra nell'alfiere d2; la donna b4-d2 copre il bottino su a5."
    ],
    "why": {
@@ -10479,8 +10479,8 @@
    "title": "La scuola di Nakamura: b3! attacca la torre su c4 contro Eryomenko",
    "intro": "Più tardi nella stessa partita contro Eryomenko, il pedone b2-b3 colpisce la torre installata su c4, nel cuore del campo bianco. La fuga più attiva della torre è uno scacco su c1 — e poi la donna bianca cammina verso c7.",
    "steps": [
-    "La torre c4, guardata dal pedone d5, è attaccata da b3; la sua fuga più tagliente è Rxc1+, che scambia in un'invasione di donna su c7.",
-    "Tocca al Bianco. Gioca b3, colpendo la torre c4.",
+    "Una torre è guardata da un pedone, quindi non può muoversi liberamente. La sua fuga più vivace scambia in un'invasione di donna.",
+    "Tocca al Bianco. Colpisci la torre che il suo pedone guardiano tiene legata: trova la piccola mossa di pedone che la attacca.",
     "Dopo Rd8, l'alfiere prende d6; l'incursione della donna nera su a2 compra un pedone, nient'altro."
    ],
    "why": {
@@ -10505,8 +10505,8 @@
    "title": "La scuola di Nakamura: e4! apre la lunga diagonale contro Lepan",
    "intro": "In questa partita veloce contro Lepán, un passo di pedone e5-e4 fa doppio lavoro: colpisce il cavallo su f3 e scopre la linea dell'alfiere bianco verso g7.",
    "steps": [
-    "e4 attacca il cavallo f3 e libera e5 sulla diagonale dell'alfiere b2 verso g7. Il re g8 guarda g7, quindi l'alfiere deve prendere — esponendo la torre f8.",
-    "Tocca al Nero. Gioca e5-e4, colpendo il cavallo f3.",
+    "La spinta del pedone attacca il cavallo e libera la diagonale di un alfiere verso g7, dove il re è l'unico guardiano.",
+    "Tocca al Nero. Spingi il pedone per colpire il cavallo e aprire la diagonale: trova la spinta.",
     "Guarda b6-Bb7 puntare su g2: la pressione è reale, il verdetto resta circa pari."
    ],
    "why": {
@@ -10531,8 +10531,8 @@
    "title": "La scuola di Nakamura: exf3! vince la torre su f8 contro Lepan",
    "intro": "Una mossa dopo nella partita contro Lepán, l'alfiere bianco è incastrato su g7 e fissa la torre f8. La cattura del pedone su f3 decide quale pezzo salvare per primo.",
    "steps": [
-    "L'alfiere g7 minaccia la torre f8, guardata dal re g8 e dalla donna d8. Prima prendi il cavallo f3 — l'alfiere g7 deve catturare la torre prima di ricatturare.",
-    "Tocca al Nero. Il pedone cattura il cavallo f3: exf3.",
+    "L'alfiere minaccia la torre, guardata da re e donna. Cattura prima: l'alfiere deve prendere la torre prima di poter ricatturare.",
+    "Tocca al Nero. Cattura prima di tutto: la minaccia dell'alfiere non aspetta.",
     "Nc6 colpisce la donna d4, Qe3 risponde — attività sì, vantaggio no: circa pari."
    ],
    "why": {
@@ -10557,8 +10557,8 @@
    "title": "La scuola di Nakamura: Nd5! scaccia il re da c5 contro Krush",
    "intro": "Mossa 46 contro Krush, il cavallo bianco su f6 può atterrare su d5 accanto al re nero su c5. L'offerta sembra suicida finché non conti la torre d3 come secondo guardiano.",
    "steps": [
-    "Nd5: la torre d3 e i pedoni c4/e4 lo guardano; l'alfiere c6 e il re c5 lo colpiscono. Offrilo — Rxd5+ ricattura con scacco.",
-    "Tocca al Bianco. Cavallo f6-d5 — offrilo accanto al re.",
+    "La casa avanzata è guardata da torre e pedoni, attaccata da alfiere e re. Offrila: la ricattura con scacco è garantita.",
+    "Tocca al Bianco. Offri il cavallo sulla casa che la tua torre e i tuoi pedoni garantiscono di ricatturare.",
     "Dopo c5 e Rxc5+, l'alfiere resta su b5: compenso reale, valutazione circa pari."
    ],
    "why": {
@@ -10583,8 +10583,8 @@
    "title": "La scuola di Nakamura: Bf3! punta alla torre a8 contro Zemanian",
    "intro": "Contro Zemanian, l'alfiere bianco su e2 può riattivarsi su f3, fissando la torre a8 sulla lunga diagonale — se il cavallo d4 e il pedone e4 smettono di bloccarla.",
    "steps": [
-    "Bf3 punta f3-a8 contro la torre a8, tappata dal pedone e4 e dal cavallo c6. Scambia il cavallo d4, ricattura, avanza e5 — la diagonale si apre.",
-    "Tocca al Bianco. Alfiere e2-f3, mirando oltre il cavallo c6 alla torre a8.",
+    "La diagonale di un alfiere verso la torre d'angolo è tappata da pedone proprio e cavallo. Scambia il cavallo, ricattura, avanza: la diagonale si apre.",
+    "Tocca al Bianco. Punta l'alfiere lungo la diagonale che pedone e cavallo tappano: trova dove appartiene.",
     "La donna prende a8, il Bianco arrocca — il guadagno torre per alfiere resta, circa +1,5."
    ],
    "why": {
@@ -10609,8 +10609,8 @@
    "title": "La scuola di Nakamura: Bf2! attira l'alfiere h4 contro Zemanian",
    "intro": "Mossa 15 contro Zemanian, l'alfiere bianco su a8 — il vincitore della torre alla 14 — è incastrato dalla donna nera su c8. Bf2 paga il prezzo della fuga con uno scambio di alfieri.",
    "steps": [
-    "L'alfiere a8 è intrappolato: la donna c8 colpisce a8 e copre b7 e b8. L'alfiere d4-f2 blocca la linea di scacco dell'alfiere h4 e si offre al suo posto.",
-    "Tocca al Bianco. Alfiere d4-f2, bloccando l'alfiere h4 e offrendo lo scambio.",
+    "L'alfiere d'angolo è intrappolato dalla donna. Interponiti invece sulla diagonale dell'alfiere che dà scacco e offri lo scambio.",
+    "Tocca al Bianco. Blocca chi dà scacco e offriti: la trappola si completa da sé.",
     "Scacco di donna su h4, g3 blocca — poi le torri bianche e il pedone h prendono il sopravvento."
    ],
    "why": {
@@ -10635,8 +10635,8 @@
    "title": "La scuola di Nakamura: Qe3! scambia le donne verso i cavalli profondi contro Sedgwick",
    "intro": "Contro Sedgwick, la donna nera su b6 può offrirsi su e3 alla donna bianca su h3 — il cavallo f5 garantisce la ricattura che mantiene vivo il cavallo c2 in profondità.",
    "steps": [
-    "Qe3 colpisce Qh3 sulla terza traversa; Qh3 guarda e3, il cavallo f5 lo guarda anch'esso. Scambiate le donne: Nf5xe3 mantiene il cavallo c2 in profondità.",
-    "Tocca al Nero. Donna b6-e3 — offrite lo scambio sulla terza traversa.",
+    "Uno scambio di donne è offerto su una casa che il tuo cavallo guarda. Dopo lo scambio il cavallo profondo resta intatto.",
+    "Tocca al Nero. Offri lo scambio di donne dove il tuo cavallo ricattura: trova la casa.",
     "Rb4 colpisce il cavallo b5, Kd7 copre e6 — i cavalli profondi restano, verdetto circa pari."
    ],
    "why": {
@@ -10661,8 +10661,8 @@
    "title": "La scuola di Nakamura: Nd5! offre il cavallo su d5 contro Rajlich",
    "intro": "Contro Rajlich, il cavallo c3 può saltare su d5 davanti all'alfiere e6 e al cavallo f6. La donna d2 e il pedone e4 sostengono l'offerta, quindi la cattura aiuta solo il Bianco.",
    "steps": [
-    "Nd5 è guardato da Qd2 e dal pedone e4; l'alfiere e6 e il cavallo f6 lo colpiscono. Offrilo — exd5 apre l'alfiere e3 verso b6.",
-    "Tocca al Bianco. Cavallo c3-d5, proprio davanti all'alfiere e6.",
+    "La casa avanzata è guardata da donna e pedone, colpita da alfiere e cavallo. Offrila: la ricattura apre un alfiere.",
+    "Tocca al Bianco. Offri il cavallo dove donna e pedone garantiscono la ricattura.",
     "I cavalli sciamano su d5 e b6, l'alfiere e3 raid b6, poi Bxa6 intasca un pedone."
    ],
    "why": {
@@ -10688,7 +10688,7 @@
    "intro": "Contro Firouzja, i Neri intascano prima il pedone indifeso in a2. I cavalli centrali si liquidano poi in d4, la torre in a2 copre …a5 e il re nero cammina verso e7.",
    "steps": [
     "Il pedone in a2 non ha difensori bianchi, e il cavallo in d4 è custodito solo dal pedone in c5 contro Cf5 e Td3.",
-    "Tocca ai Neri. Torre prende in a2.",
+    "Tocca al Nero. Un pedone pende senza difensore: prendilo, poi leggi il centro.",
     "Osservate: Td5-a5 difende l'alfiere in a4, l'alfiere nero percorre e3-b6."
    ],
    "why": {
@@ -10713,8 +10713,8 @@
    "title": "La scuola di Sindarov: aprire la diagonale a4-d7 contro Nepomniachtchi",
    "intro": "Contro Nepomniachtchi, Sindarov sposta il cavallo da c6 con …Cb4, sbloccando l'alfiere bianco in a4 verso d7. Gli alfieri escono, poi …c5 sfida il pedone in d4.",
    "steps": [
-    "Il cavallo in c6 blocca la diagonale a4-d7 dell'alfiere in a4; liberando c6 con Cb4 si invita Axd7, mentre il cavallo punta a2 e c2.",
-    "Tocca ai Neri. Cavallo in b4, aprendo la diagonale.",
+    "Un cavallo blocca la diagonale del proprio alfiere. Liberare la casa invita uno scambio, e il cavallo mira a due pedoni deboli.",
+    "Tocca al Nero. Muovi il cavallo che blocca la diagonale: lo scambio che segue ti favorisce.",
     "Osservate: il pedone in d5 libera d4, il cavallo vi si pianta, la torre raggiunge e8."
    ],
    "why": {
@@ -10739,8 +10739,8 @@
    "title": "La scuola di Sindarov: l'offerta di cavallo in d4 contro Nepomniachtchi",
    "intro": "Qualche mossa dopo contro lo stesso avversario, Sindarov pianta il cavallo in d4. Donna e cavallo attaccano entrambi quella casa, ma il pedone c5 è il suo unico custode — il seguito è pressione di torre, non un pezzo gratis.",
    "steps": [
-    "Cd4 è attaccato da Cf3 e Dd1 ma custodito dal solo c5; la torre e8 custodisce poi e6 mentre la donna b5 preme su d5.",
-    "Tocca ai Neri. Pianta il cavallo in d4.",
+    "La casa centrale è attaccata da cavallo e donna, ma guardata da un solo pedone. Piantartici invita una ricattura di pedone.",
+    "Tocca al Nero. Pianta il cavallo dove lo guarda solo il pedone: trova la casa.",
     "Osservate: le donne si scambiano in b5, il pedone riprende, il cavallo prende d5 e poi arretra."
    ],
    "why": {
@@ -10765,8 +10765,8 @@
    "title": "La scuola di Sindarov: scambio di alfieri e incursione di cavallo in c2 contro Vachier-Lagrave",
    "intro": "Contro Vachier-Lagrave, lo scambio di alfieri in b7 apre un contrattacco: il cavallo nero atterra in c2. I Bianchi rispondono Ac6, colpendo la torre d7, e il cavallo deve fuggire via e1.",
    "steps": [
-    "L'alfiere b7 è custodito dalla sola torre d7, ma dopo Axb7 i Neri contrattaccano con Cxc2; Ac6 colpisce poi la torre d7, con la donna e7 sua unica custode.",
-    "Tocca ai Bianchi. Alfiere prende in b7.",
+    "L'alfiere è guardato da una sola torre. Cattura, e la contro-incursione conta più della ricattura.",
+    "Tocca al Bianco. Prendi l'alfiere guardato da una sola torre, poi rispondi alla contro-incursione.",
     "Osservate: l'alfiere prende la torre d7, la donna riconquista il pedone a5, i pedoni centrali si scambiano."
    ],
    "why": {
@@ -10791,8 +10791,8 @@
    "title": "La scuola di Sindarov: l'inforchettata delle due torri in c6 contro Vachier-Lagrave",
    "intro": "Un tempo dopo nello stesso combattimento, Ac6 inforchetta le torri d7 ed e8 su un'unica diagonale. Il cavallo bloccato in c2 guadagna una mossa prendendo in e1; dopo Da4, …Td8 salva una torre e l'altra cade.",
    "steps": [
-    "Ac6 inforchetta le torri d7 ed e8, mentre il cavallo c2 — colpito dalla torre c1 e dalla donna b3 — può fuggire solo con Cxe1.",
-    "Tocca ai Bianchi. Alfiere in c6, inforchettando le torri.",
+    "Una mossa di alfiere fa forchetta a due torri. Il cavallo intrappolato scappa solo consegnandosi.",
+    "Tocca al Bianco. Fa forchetta alle torri: il cavallo intrappolato scappa solo a un prezzo.",
     "Osservate: la torre riprende in e8, la donna vince a5, i pedoni si scambiano in e4."
    ],
    "why": {
@@ -10818,7 +10818,7 @@
    "intro": "Contro Anand, …cxb4 intasca semplicemente un pedone che nessuno difende. I Bianchi scambiano alfiere per cavallo in f6, trascinando il pedone g in f6, e il cavallo nero a5 cattura poi il cavallo che atterra in c4.",
    "steps": [
     "Il pedone b4 è indifeso, e Axf6 gxf6 trascina il pedone g7 fuori dallo scudo del re g8; Cc4 si offre poi al cavallo a5.",
-    "Tocca ai Neri. Pedone prende in b4.",
+    "Tocca al Nero. Prendi il pedone che nessuno attacca, poi strappa lo scudo al re.",
     "Osservate: le torri si centralizzano dietro la colonna d, il pedone a5 custodisce b4, l'alfiere prende d4."
    ],
    "why": {
@@ -10843,8 +10843,8 @@
    "title": "La scuola di Sindarov: attirare l'alfiere g7 contro Firouzja",
    "intro": "Contro Firouzja, Ce5 invita l'alfiere g7 alla cattura. Db5+ scaccia poi il re da e8, Dxe5 incassa quell'alfiere e …f6 scaccia la donna fino in f4, mirando all'alfiere g4.",
    "steps": [
-    "Ce5, custodito dal solo alfiere g7, attira quell'alfiere in e5; Db5+ scaccia poi il re da e8 così che Dxe5 incassi l'alfiere.",
-    "Tocca ai Bianchi. Cavallo in e5, offrendosi all'alfiere.",
+    "La casa avanzata del cavallo è contestata da un solo alfiere. Allontana quell'alfiere con un richiamo, poi dai scacco e prendilo.",
+    "Tocca al Bianco. Offri il cavallo all'unico alfiere che lo guarda: la donna prende dopo.",
     "Osservate: l'alfiere vince b7 sulla lunga diagonale, il pedone a6 lo colpisce a sua volta, h5 fa cuneo contro g6."
    ],
    "why": {
@@ -10870,7 +10870,7 @@
    "intro": "Contro Vachier-Lagrave, …axb5 intasca un pedone indifeso e libera la colonna a con la stessa mossa. Le torri si scambiano in a8, e il cavallo nero b8 fa il giro verso c6 e b4.",
    "steps": [
     "Il pedone b5 è indifeso e la colonna a aperta raggiunge la torre a8, difesa dal solo alfiere b7; dopo Axa8 quell'alfiere copre il cavallo c6.",
-    "Tocca ai Neri. Pedone prende in b5, aprendo la colonna a.",
+    "Tocca al Nero. Prendi il pedone che nessuno difende e apri la colonna verso la torre d'angolo.",
     "Osservate: la donna schiva Cb4, il cavallo d5 la spinge indietro, il pedone c3 mangia il cavallo d2."
    ],
    "why": {
@@ -10895,8 +10895,8 @@
    "title": "La scuola di Sindarov: Ad2 sfida l'alfiere in b4 contro Vachier-Lagrave",
    "intro": "Scacchi d'apertura contro Vachier-Lagrave: Ad2 sviluppa l'alfiere c1 sulla diagonale dell'alfiere b4. I Neri rispondono …a5, aggiungendo un secondo custode a quell'alfiere, così la sfida guadagna sviluppo invece di un pezzo.",
    "steps": [
-    "L'alfiere b4 è custodito dal pedone c5; Ad2 lo sfida e si interpone sulla diagonale b4-e1 mirata al re e1.",
-    "Tocca ai Bianchi. Sviluppa l'alfiere in d2, sfidando b4.",
+    "Un alfiere è guardato da un pedone. Sfitalo sviluppandoti sulla sua diagonale, interponendoti verso il tuo re.",
+    "Tocca al Bianco. Sviluppa sfidando: l'alfiere deve scambiare o ritirarsi.",
     "Osservate: Ad2 scambia in b4, i pedoni incatenano c4-d5-c6, il cavallo riprende in c6."
    ],
    "why": {
@@ -10921,8 +10921,8 @@
    "title": "La scuola di Sindarov: il re incassa l'alfiere contro Carlsen",
    "intro": "Finale contro Carlsen: Cxc4 rimuove il pedone c4, il cui unico custode è l'alfiere b5. Il cavallo che atterra in c4 colpisce anche l'alfiere d6, quindi l'alfiere b5 riprende e il re lo incassa; …gxf4 contrattacca.",
    "steps": [
-    "Il pedone c4 è custodito dal solo alfiere b5; Cxc4 colpisce l'alfiere d6, e la ripresa Axc4 lascia al re c3 il compito di incassare poi quell'alfiere.",
-    "Tocca ai Bianchi. Cavallo prende in c4.",
+    "Il pedone è guardato da un solo alfiere. Prendilo, colpisci l'alfiere successivo, e il re prende entrambi.",
+    "Tocca al Bianco. Prendi il pedone guardato da un solo alfiere: il re prende dopo.",
     "Osservate: i re danno la caccia ai pedoni f4 e g4, il cavallo si scambia per l'alfiere, il re bianco raggiunge c6."
    ],
    "why": {
@@ -10947,8 +10947,8 @@
    "title": "La scuola di Sindarov: h3 ferma l'inchiodatura, scambio di alfieri contro Nepomniachtchi",
    "intro": "Contro Nepomniachtchi, h3 nega …Ag4, l'inchiodatura del cavallo f3 contro la donna d1. Il cavallo h5 cattura l'alfiere f4, il pedone e riprende aprendo la colonna e e Ad3 mira h7.",
    "steps": [
-    "Il pedone h3 attacca g4, la casa che l'alfiere c8 deve raggiungere per inchiodare Cf3 contro Dd1, e h3 stesso è custodito dalla torre h1 e dal pedone g2.",
-    "Tocca ai Bianchi. Pedone in h3, negando l'inchiodatura.",
+    "Una casa è quella dove un alfiere nemico vuole inchiodare il tuo cavallo alla tua donna. Negala con un pedone guardato da torre e pedone.",
+    "Tocca al Bianco. Nega la casa dell'inchiodatura con un pedone che la tua torre e il tuo pedone già guardano.",
     "Osservate: il re cammina e1-f1-g2 dietro i pedoni, il cavallo b5 colpisce il pedone d4."
    ],
    "why": {
