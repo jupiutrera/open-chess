@@ -27,7 +27,6 @@ const moment = (fen: string, before: [string, string], line: string, text: L10n,
 const pattern = (fen: string, text: L10n, ar: Arrow[] = [], mk: Mark[] = []): LessonStep => ({ kind: 'concept', fen, text, arrows: ar, marks: mk })
 
 const ROOT = '1kr1b3/1p3p1p/2P1p2p/1P1pb3/3N2r1/5N2/2R2PPP/R5K1 w - - 0 28'
-const AFTER = '1kr5/1p1P1p1p/4p2p/1P1p4/3r4/8/2R2PPP/R5K1 b - - 0 30'
 
 export const TAL_SCHOOL: Lesson[] = [
   {
@@ -60,15 +59,16 @@ export const TAL_SCHOOL: Lesson[] = [
         arrows('key', 'f3e5 e5d7 c6d7'),
         [marks('weak', 'b8')[0], marks('key', 'd7')[0]],
       ),
-      pattern(
-        AFTER,
-        l(
-          'Passed pawn on the seventh. The king still can’t get out. That’s the whole trick.',
-          'Peón pasado en séptima. El rey sigue sin poder salir. Ese es todo el truco.',
-        ),
-        arrows('key', 'd7d8'),
-        [marks('weak', 'b8')[0], marks('key', 'd7')[0]],
-      ),
+      {
+        kind: 'walk',
+        fen: "1kr5/1p1P1p1p/4p2p/1P1p4/3r4/8/2R2PPP/R5K1 b - - 0 30",
+        text: l("Watch the rest: Black's rook checks die, the pawn race is already lost.", "Mira el resto: los jaques de torre mueren, la carrera del peón ya está perdida."),
+        line: "Rd1+ Rxd1 Rd8 b6 Rxd7 Ra1",
+        side: 'w',
+        mode: 'watch',
+        notes: { 1: l("Rook takes the checking rook — the passed pawn did the real work.", "La torre toma a la torre de jaque: el peón pasado hizo el trabajo real."), 3: l("b6 blocks the rook's road to the pawn — the cage holds anyway.", "b6 bloquea el camino de la torre al peón: la jaula aguanta igual."), 5: l("Rook a1 keeps watch while the c-pawn prepares to run.", "La torre en a1 vigila mientras el peón de c se prepara para correr.") },
+        theirNotes: { 0: l("Black checks with the rook — a desperado throw.", "Las negras dan jaque con la torre: una jugada desesperada."), 2: l("Rook d8 covers the pawn's square.", "La torre en d8 cubre la casilla del peón."), 4: l("Rook takes the pawn — but White's rook and c-pawn win the race.", "La torre toma el peón, pero la torre y el peón de c blancos ganan la carrera.") },
+      },
     ],
   },
 ]

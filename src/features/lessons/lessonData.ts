@@ -88,7 +88,7 @@ export type LessonStep =
       /** the whole line in SAN from fen, both sides' moves */
       line: string
       side: 'w' | 'b'
-      mode: 'guided' | 'recall'
+      mode: 'guided' | 'recall' | 'watch'
       /** why each of the learner's moves is played, keyed by its ply index in the line */
       notes?: Record<number, L10n>
       /** what the opponent is after with each of their moves — the line seen from their chair —

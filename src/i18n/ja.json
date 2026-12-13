@@ -963,7 +963,8 @@
       "progress": "{{done}}/{{total}} 手",
       "again": "ミスあり——1手目からやり直し、今度はノーミスで（{{run}} 回目）",
       "theirIdeaBlack": "黒の狙い",
-      "theirIdeaWhite": "白の狙い"
+      "theirIdeaWhite": "白の狙い",
+      "watch": "観る"
     },
     "fix": {
       "waiting_one": "直すミスが {{count}} 個",

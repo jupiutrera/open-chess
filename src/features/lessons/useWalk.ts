@@ -94,6 +94,26 @@ export function useWalk(
           return
         }
         if (mine(i)) {
+          // watch: both sides play themselves, note by note — the rest of the game, seen through
+          if (step?.mode === 'watch') {
+            setPhase('reply')
+            timers.current.push(
+              window.setTimeout(() => {
+                const m = chess.current.move(sans[i])
+                setLastPlayed(i)
+                setLastPly(i)
+                setPly(i + 1)
+                playMoveSound(m)
+                setLastMove([m.from, m.to])
+                setFen(chess.current.fen())
+                setHighlights(new Map([[m.to, 'right']]))
+                timers.current.push(window.setTimeout(() => setHighlights(undefined), 500))
+                i += 1
+                next()
+              }, REPLY_DELAY),
+            )
+            return
+          }
           setPly(i)
           setPhase('user')
           return

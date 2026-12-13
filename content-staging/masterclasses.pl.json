@@ -6,10 +6,24 @@
       "steps": [
         "Poświęć pędzącego pionka: jego promocja wyciąga króla z miejsca.",
         "Czarne grają. Prowadź pionek aż do promocji.",
-        "Promocja-przynęta: król musi bić, skoczek ląduje na c5, hetmany się wymieniają."
+        "Zobacz resztę partii: wabik działa."
       ],
       "why": {
         "1": "c3! Nxa2 c2! Qd4 cxd1=Q+ — promocja to przynęta: Kxd1, potem Ndc5 i wymiana hetmanów."
+      },
+      "notes": {
+        "2": {
+          "1": "Skoczek ląduje na c5 z tempem — to był sens promocji.",
+          "3": "Wieża odbija na d8 z szachem — czarne wygrywają końcówkę.",
+          "5": "Skoczek na f2 widelcuje króla i wieżę — partia kończy się 0-1."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Król bierze nowego hetmana — dokładnie jak zaplanowano.",
+          "2": "Hetman bierze na d8 — czarne odbijają z szachem.",
+          "4": "Król c2 — potem nadchodzi widelec."
+        }
       }
     },
     "masterclass-fischer-clarity": {
@@ -18,10 +32,21 @@
       "steps": [
         "Odciągnij jedynego obrońcę, a potem dawaj szacha co ruch.",
         "Czarne grają. Podaruj gońca, odciągnij hetmana.",
-        "Szachy wiatrakowe: skoczek dalej zbiera, hetman zostaje odciągnięty."
+        "Zobacz ciąg dalszy: szach odchylający wypędza króla."
       ],
       "why": {
         "1": "Be6!! Bxb6 Bxc4+ Kg1 Ne2+ — najpierw odwrócenie, potem wymuszone szachy; skoczek zbiera na d4."
+      },
+      "notes": {
+        "2": {
+          "1": "Skoczek bierze na d4 z szachem — odchylenie skończone, król nie ma spokoju."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Król na f1 wchodzi na drogę szacha.",
+          "2": "Król na g1 się cofa — atak czarnych wygrał materiał."
+        }
       }
     },
     "masterclass-carlsen-closing": {
@@ -30,10 +55,21 @@
       "steps": [
         "Już wygrywasz: zamieniaj wymuszonymi szachami, nigdy nie dryfuj.",
         "Białe grają. Rozedrwij osłonę króla.",
-        "Pionek dociera na f7 obok hetmana — królowi nie została osłona."
+        "Zobacz ciąg dalszy: skoczek odchodzi, plik g się otwiera."
       ],
       "why": {
         "1": "Bxh6! gxh6 Rxh6+! Nxh6 Qxe7 — wymuszone szachy zamieniają przewagę; potem Nf7 gxf7."
+      },
+      "notes": {
+        "2": {
+          "1": "Pionek bierze skoczka — plik g i atak się otwierają."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Czarny skoczek blokuje na f7 — białe po prostu go biorą.",
+          "2": "Król na g7 wychodzi — atak białych trwa dalej."
+        }
       }
     }
   }

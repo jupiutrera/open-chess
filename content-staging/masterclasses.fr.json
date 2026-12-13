@@ -6,10 +6,24 @@
       "steps": [
         "Sacrifie le pion en course : sa promotion attire le roi hors de sa place.",
         "Aux Noirs de jouer. Pousse le pion jusqu’à la dame.",
-        "Promotion-leurre : le roi doit prendre, le cavalier saute en c5, les dames s’échangent."
+        "Regardez la suite de la partie : le leurrage fonctionne."
       ],
       "why": {
         "1": "c3 ! Cxa2 c2 ! Dd4 cxd1=D+ — promotion-leurre : le roi prend, le cavalier saute en c5, les dames s’échangent."
+      },
+      "notes": {
+        "2": {
+          "1": "Le cavalier atterrit en c5 avec tempo — c'était le point de la promotion.",
+          "3": "La tour reprend en d8 avec échec — les Noirs gagnent la finale.",
+          "5": "Cavalier en f2 fourche roi et tour — la partie finit en 0-1."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Le roi prend la nouvelle dame — exactement comme prévu.",
+          "2": "La dame prend en d8 — les Noirs reprennent avec échec.",
+          "4": "Roi en c2 — puis vient la fourche."
+        }
       }
     },
     "masterclass-fischer-clarity": {
@@ -18,10 +32,21 @@
       "steps": [
         "Attire l’unique défenseur, puis donne échec à chaque coup.",
         "Aux Noirs de jouer. Offre le fou, attire la dame.",
-        "Échecs en moulin : le cavalier moissonne toujours, la dame reste attirée loin."
+        "Regardez la suite : l'échec de déviation chasse le roi."
       ],
       "why": {
         "1": "Fe6 !! Fxb6 Fxc4+ Rg1 Ce2+ — d’abord la déviation, puis des échecs forcés ; le cavalier moissonne en d4."
+      },
+      "notes": {
+        "2": {
+          "1": "Le cavalier prend en d4 avec échec — la déviation est finie, le roi n'a plus la paix."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Roi en f1 entre sur le chemin de l'échec.",
+          "2": "Roi en g1 recule — l'attaque des Noirs a gagné du matériel."
+        }
       }
     },
     "masterclass-carlsen-closing": {
@@ -30,10 +55,21 @@
       "steps": [
         "Déjà gagnant : convertis par des échecs forcés, ne dérive jamais.",
         "Aux Blancs de jouer. Déchire la couverture du roi.",
-        "Le pion atteint f7 près de la dame — plus de couverture pour le roi."
+        "Regardez la suite : le cavalier part, la colonne g s'ouvre."
       ],
       "why": {
         "1": "Fxh6 ! gxh6 Txh6+ ! Cxh6 Dxe7 — les échecs forcés convertissent l’avantage ; Cf7 gxf7 suit."
+      },
+      "notes": {
+        "2": {
+          "1": "Le pion prend le cavalier — la colonne g et l'attaque s'ouvrent."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Le cavalier noir bloque en f7 — les Blancs le prennent simplement.",
+          "2": "Roi en g7 sort — l'attaque des Blancs continue."
+        }
       }
     }
   }

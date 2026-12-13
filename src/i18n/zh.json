@@ -963,7 +963,8 @@
       "progress": "{{done}}/{{total}} 步",
       "again": "有错误——从第一步重来，这次不能出错（第 {{run}} 遍）",
       "theirIdeaBlack": "黑方的意图",
-      "theirIdeaWhite": "白方的意图"
+      "theirIdeaWhite": "白方的意图",
+      "watch": "观看"
     },
     "fix": {
       "waiting_one": "有 {{count}} 个错误待纠正",

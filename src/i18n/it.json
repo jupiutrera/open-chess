@@ -963,7 +963,8 @@
       "progress": "{{done}}/{{total}} mosse",
       "again": "Un errore — di nuovo dalla prima mossa, senza errori stavolta (giro {{run}})",
       "theirIdeaBlack": "L’idea del Nero",
-      "theirIdeaWhite": "L’idea del Bianco"
+      "theirIdeaWhite": "L’idea del Bianco",
+      "watch": "Guarda"
     },
     "fix": {
       "waiting_one": "{{count}} errore da correggere",

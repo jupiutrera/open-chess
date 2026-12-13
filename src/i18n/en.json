@@ -963,7 +963,8 @@
       "progress": "{{done}}/{{total}} moves",
       "again": "A mistake — again from move one, clean this time (run {{run}})",
       "theirIdeaBlack": "Black's idea",
-      "theirIdeaWhite": "White's idea"
+      "theirIdeaWhite": "White's idea",
+      "watch": "Watch"
     },
     "fix": {
       "waiting_one": "{{count}} mistake to fix",

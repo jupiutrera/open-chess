@@ -9449,10 +9449,24 @@
       "steps": [
         "Le roi noir est enfermé par son propre pion et sa tour. Comptez ses cases de fuite : presque aucune.",
         "À vous de jouer. Sacrifiez le cavalier — ouvrez la cage.",
-        "Pion passé en septième. Le roi ne peut toujours pas sortir. Voilà tout le truc."
+        "Regardez la suite : les échecs de tour des Noirs meurent, la course du pion est déjà perdue."
       ],
       "why": {
         "1": "Cxe5 attire la tour hors de d7. Cd7+ attire le fou. cxd7 : le pion court à la dame pendant que le roi reste enfermé."
+      },
+      "notes": {
+        "2": {
+          "1": "La tour prend la tour d'échec — le pion passé a fait le vrai travail.",
+          "3": "b6 bloque la route de la tour vers le pion — la cage tient quand même.",
+          "5": "Tour en a1 aux aguets pendant que le pion c se prépare à courir."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Les Noirs donnent échec avec la tour — un coup désespéré.",
+          "2": "Tour en d8 couvre la case du pion.",
+          "4": "La tour prend le pion — mais la tour et le pion c blancs gagnent la course."
+        }
       }
     },
     "masterclass-kasparov-fight": {
@@ -9461,10 +9475,24 @@
       "steps": [
         "Sacrifie le pion en course : sa promotion attire le roi hors de sa place.",
         "Aux Noirs de jouer. Pousse le pion jusqu’à la dame.",
-        "Promotion-leurre : le roi doit prendre, le cavalier saute en c5, les dames s’échangent."
+        "Regardez la suite de la partie : le leurrage fonctionne."
       ],
       "why": {
         "1": "c3 ! Cxa2 c2 ! Dd4 cxd1=D+ — promotion-leurre : le roi prend, le cavalier saute en c5, les dames s’échangent."
+      },
+      "notes": {
+        "2": {
+          "1": "Le cavalier atterrit en c5 avec tempo — c'était le point de la promotion.",
+          "3": "La tour reprend en d8 avec échec — les Noirs gagnent la finale.",
+          "5": "Cavalier en f2 fourche roi et tour — la partie finit en 0-1."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Le roi prend la nouvelle dame — exactement comme prévu.",
+          "2": "La dame prend en d8 — les Noirs reprennent avec échec.",
+          "4": "Roi en c2 — puis vient la fourche."
+        }
       }
     },
     "masterclass-fischer-clarity": {
@@ -9473,10 +9501,21 @@
       "steps": [
         "Attire l’unique défenseur, puis donne échec à chaque coup.",
         "Aux Noirs de jouer. Offre le fou, attire la dame.",
-        "Échecs en moulin : le cavalier moissonne toujours, la dame reste attirée loin."
+        "Regardez la suite : l'échec de déviation chasse le roi."
       ],
       "why": {
         "1": "Fe6 !! Fxb6 Fxc4+ Rg1 Ce2+ — d’abord la déviation, puis des échecs forcés ; le cavalier moissonne en d4."
+      },
+      "notes": {
+        "2": {
+          "1": "Le cavalier prend en d4 avec échec — la déviation est finie, le roi n'a plus la paix."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Roi en f1 entre sur le chemin de l'échec.",
+          "2": "Roi en g1 recule — l'attaque des Noirs a gagné du matériel."
+        }
       }
     },
     "masterclass-carlsen-closing": {
@@ -9485,118 +9524,255 @@
       "steps": [
         "Déjà gagnant : convertis par des échecs forcés, ne dérive jamais.",
         "Aux Blancs de jouer. Déchire la couverture du roi.",
-        "Le pion atteint f7 près de la dame — plus de couverture pour le roi."
+        "Regardez la suite : le cavalier part, la colonne g s'ouvre."
       ],
       "why": {
         "1": "Fxh6 ! gxh6 Txh6+ ! Cxh6 Dxe7 — les échecs forcés convertissent l’avantage ; Cf7 gxf7 suit."
+      },
+      "notes": {
+        "2": {
+          "1": "Le pion prend le cavalier — la colonne g et l'attaque s'ouvrent."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Le cavalier noir bloque en f7 — les Blancs le prennent simplement.",
+          "2": "Roi en g7 sort — l'attaque des Blancs continue."
+        }
       }
     },
     "masterclass-tal-2": {
       "title": "L’école de Tal : sacrifice contre Klasup",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "Qxg4 frappe en g4 : le roi en e5 n’a presque aucune case de fuite.",
-        "Trouve le sacrifice. Compte d’abord les cases du roi.",
-        "Un défenseur détourné, une ligne ouverte : compte les cases perdues, pas le matériel donné."
+        "Le roi en e5 est entouré par ses propres pièces. Attirez son dernier défenseur, puis mettez-le en échec.",
+        "À vous de jouer. Prenez en g4 avec la dame.",
+        "Regardez la suite : la tour qui a pris la dame doit aussi se sacrifier."
       ],
       "why": {
-        "1": "Qxg4 ! Qxg4 entraîne un défenseur : le roi en e5 n’a aucune case de fuite, et chaque réponse perd plus que la pièce donnée."
+        "1": "Dg4 ! offre la dame. Le fou doit prendre — refuser perd aussi la tour en g4. Txg4 reprend, Td2 ! menace Tg5+, le roi n'a aucune case de fuite, Rf4 est forcé, et Txc5 gagne simplement la tour."
+      },
+      "notes": {
+        "2": {
+          "1": "D'abord échec : la tour chasse le roi avant tout le reste.",
+          "3": "Le pion a se met en marche pendant que les Noirs sont occupés ailleurs.",
+          "5": "Roi en g3 — les Blancs ont une tour de plus et convertissent simplement."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Les Noirs prennent le pion en c2 — l'échec suit aussitôt.",
+          "2": "Le roi doit sortir en f5.",
+          "4": "Les Noirs poussent le pion a — trop tard, trop lent."
+        }
       }
     },
     "masterclass-tal-3": {
       "title": "L’école de Tal : sacrifice contre Segal",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "Rxd7 frappe en d7 : le roi en g7 n’a presque aucune case de fuite.",
-        "Trouve le sacrifice. Compte d’abord les cases du roi.",
-        "Un défenseur détourné, une ligne ouverte : compte les cases perdues, pas le matériel donné."
+        "Les deux tours gardent d7, mais celle qui reprend entre dans l'échec de cavalier.",
+        "À vous de jouer. Prenez en d7 avec la tour.",
+        "Regardez la suite : le roi sort, les pions avancent."
       ],
       "why": {
-        "1": "Rxd7 ! Rxd7 entraîne un défenseur : le roi en g7 n’a aucune case de fuite, et chaque réponse perd plus que la pièce donnée."
+        "1": "Dxd7 ! Quelle que soit la tour qui reprend, Ce6+ chasse le roi — Rf7 est forcé. Puis Cxc7 : la tour doit reprendre, et le fou avec les pions assiègent le roi nu avec une attaque gagnante."
+      },
+      "notes": {
+        "2": {
+          "1": "Maintenant le cavalier prend en c7 — la dame est piégée parmi ses propres pièces.",
+          "3": "g4 lance la tempête de pions contre le roi nu.",
+          "5": "f4 ouvre le fou et prépare g5 — l'attaque se joue toute seule."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Le roi doit aller en f7, au grand air.",
+          "2": "La tour reprend — mais le fou et les pions blancs assiègent le roi.",
+          "4": "Les Noirs essaient ...h6 pour ralentir la tempête."
+        }
       }
     },
     "masterclass-tal-4": {
       "title": "L’école de Tal : sacrifice contre Lozov",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "Nxf7 frappe en f7 : le roi en g8 n’a presque aucune case de fuite.",
-        "Trouve le sacrifice. Compte d’abord les cases du roi.",
-        "Un défenseur détourné, une ligne ouverte : compte les cases perdues, pas le matériel donné."
+        "Le cavalier prend en f7 : attirez le roi au grand air, où chaque échec gagne un tempo.",
+        "À vous de jouer. Le cavalier prend en f7.",
+        "Regardez la suite : échec, échec, échec — le roi ne rentre jamais."
       ],
       "why": {
-        "1": "Nxf7 ! Kxf7 entraîne un défenseur : le roi en g8 n’a aucune case de fuite, et chaque réponse perd plus que la pièce donnée."
+        "1": "Cxf7 ! Rxf7 est forcé — le roi marche au grand air. Fxe6+ le chasse plus loin, e5 ! ouvre les lignes pendant qu'il est sans abri, Ff8 bloque, et Dh7 prend simplement un pion, l'attaque battant son plein."
+      },
+      "notes": {
+        "2": {
+          "1": "Encore échec : la dame revient avec tempo, le roi est toujours sans abri.",
+          "3": "Encore un échec, encore un tempo — les pièces noires ne finissent jamais de se développer.",
+          "5": "Le fou prend en e7 — la garde de la dame a disparu et les Blancs écrasent."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Les Noirs prennent le pion e5 avec la tour — les échecs continuent.",
+          "2": "Le roi recule en d8, toujours exposé.",
+          "4": "La dame bloque en e7 — le fou la prend simplement."
+        }
       }
     },
     "masterclass-tal-5": {
       "title": "L’école de Tal : sacrifice contre Klevitzki",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "Ng4 frappe en g4 : le roi en g1 n’a presque aucune case de fuite.",
-        "Trouve le sacrifice. Compte d’abord les cases du roi.",
-        "Un défenseur détourné, une ligne ouverte : compte les cases perdues, pas le matériel donné."
+        "Sacrifiez le cavalier pour l'attaque : ouvrez les lignes contre le roi et faites durer le matériel.",
+        "Les Noirs jouent. Le cavalier prend en g4.",
+        "Regardez la suite : matériel égal, pression durable."
       ],
       "why": {
-        "1": "Ng4 ! Nxg4 entraîne un défenseur : le roi en g1 n’a aucune case de fuite, et chaque réponse perd plus que la pièce donnée."
+        "1": "Cg4 ! Cxg4 est accepté pour l'attaque. Fxg5 ouvre la diagonale sur la couverture du roi, Ce3 envahit, et b5 ! ouvre le côté dame. Verdict honnête : la compensation est réelle mais presque égale — une activité durable, pas une pièce gratuite."
+      },
+      "notes": {
+        "2": {
+          "1": "Tour prend tour en a8 — le côté dame s'ouvre à la pression des Noirs.",
+          "3": "Le fou atterrit en f4, face au roi — une compensation visible.",
+          "5": "h5 maintient l'étau ; matériel égal, la pression est aux Noirs."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Les Blancs prennent d'abord la tour en a8.",
+          "2": "Les Blancs développent le cavalier — la pression des Noirs persiste.",
+          "4": "h4 essaie de fermer les lignes — trop lent."
+        }
       }
     },
     "masterclass-tal-6": {
       "title": "L’école de Tal : sacrifice contre Klevitzki",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "Nxd4 frappe en d4 : le roi en f2 n’a presque aucune case de fuite.",
-        "Trouve le sacrifice. Compte d’abord les cases du roi.",
-        "Un défenseur détourné, une ligne ouverte : compte les cases perdues, pas le matériel donné."
+        "Le cavalier prend en d4 : détournez le pion c, ouvrez la diagonale, assiégez le roi en f2.",
+        "Les Noirs jouent. Le cavalier prend en d4.",
+        "Regardez la suite : l'attaque se transforme en butin côté dame."
       ],
       "why": {
-        "1": "Nxd4 ! cxd4 entraîne un défenseur : le roi en f2 n’a aucune case de fuite, et chaque réponse perd plus que la pièce donnée."
+        "1": "Cxd4 ! cxd4 attire le pion c hors de la colonne c. Fxd4 reprend avec intérêt, Te1 chasse le roi, Rg1 sort, et Db4 garde la prise. Verdict honnête : compensation complète, presque égal."
+      },
+      "notes": {
+        "2": {
+          "1": "La dame prend le pion en b2 — matériel gratuit côté dame.",
+          "3": "Tour en e7 se centralise vers le roi.",
+          "5": "L'autre tour rejoint en e8 — l'attaque se soutient toute seule."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La dame blanche défend — elle ne peut pas tout tenir.",
+          "2": "Cavalier en f1 ne bloque rien — les Noirs continuent.",
+          "4": "Roi en h2 sort de la ligne — la pression reste."
+        }
       }
     },
     "masterclass-tal-7": {
       "title": "L’école de Tal : sacrifice contre Zaid",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "a4 frappe en a4 : le roi en e8 n’a presque aucune case de fuite.",
-        "Trouve le sacrifice. Compte d’abord les cases du roi.",
-        "Un défenseur détourné, une ligne ouverte : compte les cases perdues, pas le matériel donné."
+        "Leurrage de pion : a4 ! bxa4 ouvre la colonne a et la longue diagonale pour l'échec de dame.",
+        "À vous de jouer. Pion en a4.",
+        "Regardez la suite : les dames s'échangent, les Blancs roquent, le pion tombe."
       ],
       "why": {
-        "1": "a4 ! bxa4 entraîne un défenseur : le roi en e8 n’a aucune case de fuite, et chaque réponse perd plus que la pièce donnée."
+        "1": "a4 ! bxa4 ouvre le côté dame. Qa4+ est le point du leurrage — Fd7 bloque, Cb5 attaque la dame et menace la tour, Rf8 sort, et Fxd7 gagne la paire de fous avec une attaque durable."
+      },
+      "notes": {
+        "2": {
+          "1": "Le cavalier se développe avec tempo pendant que les Noirs sont emmêlés.",
+          "3": "Roque enfin en sécurité — les Blancs convertissent calmement.",
+          "5": "La dame ramasse le pion a6 — les Blancs sont simplement mieux."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La dame prend le fou — le pion de leurrage a fait son travail.",
+          "2": "Cavalier en f6 se développe — il ne démêle pas le côté dame.",
+          "4": "Tour en d8 défend — le pion de plus des Blancs décide."
+        }
       }
     },
     "masterclass-tal-8": {
       "title": "L’école de Tal : sacrifice contre Zaid",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "Rxc6 frappe en c6 : le roi en g8 n’a presque aucune case de fuite.",
-        "Trouve le sacrifice. Compte d’abord les cases du roi.",
-        "Un défenseur détourné, une ligne ouverte : compte les cases perdues, pas le matériel donné."
+        "La tour prend en c6 : celle qui reprend perd d6, puis le second sacrifice gagne l'échange.",
+        "À vous de jouer. La tour prend en c6.",
+        "Regardez la suite : la seconde déviation paie côté dame."
       ],
       "why": {
-        "1": "Rxc6 ! Rxb7 entraîne un défenseur : le roi en g8 n’a aucune case de fuite, et chaque réponse perd plus que la pièce donnée."
+        "1": "Txc6 ! Txb7 est forcé — Txd6 gagne le pion, et f6 entre dans Tc6 ! encore : Txc6 dxc6, le pion qui reprend fixe le côté dame noir pendant que les Blancs gardent l'attaque et la meilleure structure."
+      },
+      "notes": {
+        "2": {
+          "1": "Le cavalier rejoint l'attaque à loisir.",
+          "3": "Cavalier en c4 — le côté dame est aux Blancs à piller.",
+          "5": "Le pion prend en f5 — le centre s'ouvre aux pièces blanches."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La tour noire prend en c7 — les Blancs gardent l'initiative.",
+          "2": "La tour prend en c6 — la seconde déviation a marché.",
+          "4": "Les Noirs frappent au centre — trop tard."
+        }
       }
     },
     "masterclass-tal-9": {
       "title": "L’école de Tal : sacrifice contre Gradus",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "Ne6 frappe en e6 : le roi en g1 n’a presque aucune case de fuite.",
-        "Trouve le sacrifice. Compte d’abord les cases du roi.",
-        "Un défenseur détourné, une ligne ouverte : compte les cases perdues, pas le matériel donné."
+        "Le cavalier prend en e6 : échangez vers la paire de fous et un coin de pion en e5.",
+        "Les Noirs jouent. Le cavalier prend en e6.",
+        "Regardez la suite : le coin tient, les fous veillent."
       ],
       "why": {
-        "1": "Ne6 ! Nxe6 entraîne un défenseur : le roi en g1 n’a aucune case de fuite, et chaque réponse perd plus que la pièce donnée."
+        "1": "Ce6 ! Cxe6 est accepté — Fxe6 garde la paire de fous, Fxd6 et Fxc4 gagnent des pions côté dame, et e5 fixe le coin central. Verdict du moteur : presque égal, mais la compensation des Noirs est positionnelle et durable."
+      },
+      "notes": {
+        "2": {
+          "1": "Fou en e6 garde la paire et surveille le centre.",
+          "3": "Cavalier en b6 vise les pions côté dame.",
+          "5": "Cavalier en d5 siège au centre — une compensation visible."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La tour blanche monte en e4 — elle ne peut pas briser le coin.",
+          "2": "Dame en e2 couvre — les Noirs jouent quand même.",
+          "4": "Tour en d1 défend le centre — le coin tient."
+        }
       }
     },
     "masterclass-tal-10": {
       "title": "L’école de Tal : sacrifice contre Erepov",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "Nxf7 frappe en f7 : le roi en a6 n’a presque aucune case de fuite.",
-        "Trouve le sacrifice. Compte d’abord les cases du roi.",
-        "Un défenseur détourné, une ligne ouverte : compte les cases perdues, pas le matériel donné."
+        "Le cavalier prend en f7 : attirez le fou loin du roi, puis promenez le cavalier dans les ruines.",
+        "À vous de jouer. Le cavalier prend en f7.",
+        "Regardez la suite : la promenade du cavalier se termine, les fous tranchent."
       ],
       "why": {
-        "1": "Nxf7 ! Bxg4 entraîne un défenseur : le roi en a6 n’a aucune case de fuite, et chaque réponse perd plus que la pièce donnée."
+        "1": "Cxf7 ! Fxg4 accepte le fou-leurre. Txg4 reprend — Ce6 et Cg5 promènent dans les ruines du roi noir, Tc6 ! détourne, et Cxe6 gagne le fou : les Blancs sortent nettement devant."
+      },
+      "notes": {
+        "2": {
+          "1": "Le pion en f4 ouvre la diagonale du fou.",
+          "3": "f5 pénètre dans le camp noir — le roi n'a aucun abri.",
+          "5": "Fou en g5 scelle tout — les Blancs gagnent simplement."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La tour reprend le cavalier — les Blancs gardent l'attaque.",
+          "2": "Tour en e8 défend — trop passive pour sauver la position.",
+          "4": "Cavalier en c2 raidit — les Noirs sont perdus sur les deux ailes."
+        }
       }
     },
     "masterclass-kasparov-2": {

@@ -9449,10 +9449,24 @@
       "steps": [
         "Il re nero è chiuso dal suo stesso pedone e dalla sua torre. Conta le sue case di fuga: quasi nessuna.",
         "A te. Sacrifica il cavallo: apri la gabbia.",
-        "Pedone passato in settima. Il re non può ancora uscire. Ecco tutto il trucco."
+        "Guarda il seguito: gli scacchi di torre del Nero muoiono, la corsa del pedone è già persa."
       ],
       "why": {
         "1": "Cxe5 trascina via la torre. Cd7+ trascina via l’alfiere. cxd7: il pedone corre a dama mentre il re resta in gabbia."
+      },
+      "notes": {
+        "2": {
+          "1": "La torre prende la torre di scacco — il pedone passato ha fatto il vero lavoro.",
+          "3": "b6 blocca la strada della torre verso il pedone — la gabbia regge comunque.",
+          "5": "Torre in a1 in attesa mentre il pedone c si prepara a correre."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Il Nero dà scacco con la torre — una mossa disperata.",
+          "2": "La torre in d8 copre la casa del pedone.",
+          "4": "La torre prende il pedone — ma la torre e il pedone c bianchi vincono la corsa."
+        }
       }
     },
     "masterclass-kasparov-fight": {
@@ -9461,10 +9475,24 @@
       "steps": [
         "Sacrifica il pedone in corsa: la sua promozione trascina il re fuori posto.",
         "Tocca ai Neri. Porta il pedone fino alla promozione.",
-        "Promozione-esca: il re deve prendere, il cavallo salta in c5, le donne si scambiano."
+        "Guarda il seguito della partita: l'esca funziona."
       ],
       "why": {
         "1": "c3! Cxa2 c2! Dd4 cxd1=D+ — la promozione è un’esca: il re prende, il cavallo va in c5 e le donne si scambiano."
+      },
+      "notes": {
+        "2": {
+          "1": "Il cavallo atterra in c5 con tempo — era il punto della promozione.",
+          "3": "La torre riprende in d8 con scacco — il Nero vince il finale.",
+          "5": "Il cavallo in f2 infilza re e torre — la partita finisce 0-1."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Il re prende la nuova donna — esattamente come previsto.",
+          "2": "La donna prende in d8 — il Nero riprende con scacco.",
+          "4": "Re in c2 — poi arriva l'infilata."
+        }
       }
     },
     "masterclass-fischer-clarity": {
@@ -9473,10 +9501,21 @@
       "steps": [
         "Trascina via l’unico difensore, poi dai scacco a ogni mossa.",
         "Tocca ai Neri. Offri l’alfiere, trascina via la donna.",
-        "Scacchi a mulino: il cavallo raccoglie ancora, la donna resta trascinata via."
+        "Guarda il seguito: lo scacco di deviazione scaccia il re."
       ],
       "why": {
         "1": "Ae6!! Axb6 Axc4+ Rg1 Ce2+ — prima la deviazione, poi scacchi forzati; il cavallo raccoglie in d4."
+      },
+      "notes": {
+        "2": {
+          "1": "Il cavallo prende in d4 con scacco — la deviazione è finita, il re non ha pace."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Il re in f1 entra sulla strada dello scacco.",
+          "2": "Il re in g1 si ritira — l'attacco del Nero ha vinto materiale."
+        }
       }
     },
     "masterclass-carlsen-closing": {
@@ -9485,118 +9524,255 @@
       "steps": [
         "Stai già vincendo: converti con scacchi forzati, non andare alla deriva.",
         "Tocca ai Bianchi. Strappa la copertura del re.",
-        "Il pedone arriva in f7 accanto alla donna: al re non resta copertura."
+        "Guarda il seguito: il cavallo se ne va, la colonna g si apre."
       ],
       "why": {
         "1": "Axh6! gxh6 Txh6+! Cxh6 Dxe7 — gli scacchi forzati convertono il vantaggio; segue Cf7 gxf7."
+      },
+      "notes": {
+        "2": {
+          "1": "Il pedone prende il cavallo — la colonna g e l'attacco si aprono."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Il cavallo nero blocca in f7 — il Bianco lo prende semplicemente.",
+          "2": "Il re in g7 esce — l'attacco del Bianco continua."
+        }
       }
     },
     "masterclass-tal-2": {
       "title": "La scuola di Tal: sacrificio contro Klasup",
       "intro": "Mikhail Tal sacrificava materiale per tutta la vita — e il motore, decenni dopo, continua a dargli ragione. Ogni lezione: un sacrificio reale di Tal, la logica che lo rendeva sano e il principio da rubare.",
       "steps": [
-        "Qxg4 colpisce in g4: il re in e5 non ha quasi case di fuga.",
-        "Trova il sacrificio. Conta prima le case del re.",
-        "Un difensore deviato, una linea aperta: conta le case perse, non il materiale dato."
+        "Il re in e5 è circondato dai suoi stessi pezzi. Trascina via il suo ultimo difensore, poi dagli scacco.",
+        "A te. Prendi in g4 con la donna.",
+        "Guarda il seguito: la torre che ha preso la donna deve sacrificarsi anche lei."
       ],
       "why": {
-        "1": "Qxg4! Qxg4 trascina via un difensore: il re in e5 non ha case di fuga, e ogni risposta perde più del pezzo dato."
+        "1": "Dg4! offre la donna. L'alfiere deve prendere — rifiutare perde anche la torre in g4. Txg4 riprende, Td2! minaccia Tg5+, il re non ha case di fuga, Rf4 è forzato e Txc5 vince semplicemente la torre."
+      },
+      "notes": {
+        "2": {
+          "1": "Prima lo scacco: la torre scaccia il re prima di ogni altra cosa.",
+          "3": "Il pedone a comincia a correre mentre il Nero è impegnato altrove.",
+          "5": "Re in g3 — il Bianco ha una torre in più e converte semplicemente."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Il Nero prende il pedone in c2 — lo scacco arriva subito.",
+          "2": "Il re deve uscire in f5.",
+          "4": "Il Nero spinge il pedone a — troppo tardi, troppo lentamente."
+        }
       }
     },
     "masterclass-tal-3": {
       "title": "La scuola di Tal: sacrificio contro Segal",
       "intro": "Mikhail Tal sacrificava materiale per tutta la vita — e il motore, decenni dopo, continua a dargli ragione. Ogni lezione: un sacrificio reale di Tal, la logica che lo rendeva sano e il principio da rubare.",
       "steps": [
-        "Rxd7 colpisce in d7: il re in g7 non ha quasi case di fuga.",
-        "Trova il sacrificio. Conta prima le case del re.",
-        "Un difensore deviato, una linea aperta: conta le case perse, non il materiale dato."
+        "Entrambe le torri difendono d7, ma quella che riprende entra nello scacco di cavallo.",
+        "A te. Prendi in d7 con la torre.",
+        "Guarda il seguito: il re esce, i pedoni avanzano."
       ],
       "why": {
-        "1": "Rxd7! Rxd7 trascina via un difensore: il re in g7 non ha case di fuga, e ogni risposta perde più del pezzo dato."
+        "1": "Txd7! Qualunque torre riprenda, Ce6+ scaccia il re — Tf7 è forzato. Poi Cxc7: la torre deve prendere, e l'alfiere con i pedoni assedia il re nudo con un attacco vincente."
+      },
+      "notes": {
+        "2": {
+          "1": "Ora il cavallo prende in c7 — la donna è intrappolata tra i suoi stessi pezzi.",
+          "3": "g4 lancia la tempesta di pedoni contro il re nudo.",
+          "5": "f4 apre l'alfiere e prepara g5 — l'attacco si gioca da solo."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Il re deve andare in f7, allo scoperto.",
+          "2": "La torre riprende — ma l'alfiere e i pedoni bianchi assediano il re.",
+          "4": "Il Nero prova ...h6 per rallentare la tempesta."
+        }
       }
     },
     "masterclass-tal-4": {
       "title": "La scuola di Tal: sacrificio contro Lozov",
       "intro": "Mikhail Tal sacrificava materiale per tutta la vita — e il motore, decenni dopo, continua a dargli ragione. Ogni lezione: un sacrificio reale di Tal, la logica che lo rendeva sano e il principio da rubare.",
       "steps": [
-        "Nxf7 colpisce in f7: il re in g8 non ha quasi case di fuga.",
-        "Trova il sacrificio. Conta prima le case del re.",
-        "Un difensore deviato, una linea aperta: conta le case perse, non il materiale dato."
+        "Il cavallo prende in f7: trascina il re allo scoperto, dove ogni scacco guadagna un tempo.",
+        "A te. Il cavallo prende in f7.",
+        "Guarda il seguito: scacco, scacco, scacco — il re non torna mai a casa."
       ],
       "why": {
-        "1": "Nxf7! Kxf7 trascina via un difensore: il re in g8 non ha case di fuga, e ogni risposta perde più del pezzo dato."
+        "1": "Cxf7! Kxf7 è forzato — il re cammina allo scoperto. Axe6+ lo scaccia più lontano, e5! apre le linee mentre è senza casa, Af8 blocca e Dh7 si prende semplicemente un pedone, con l'attacco in piena furia."
+      },
+      "notes": {
+        "2": {
+          "1": "Di nuovo scacco: la donna torna con tempo, il re è ancora senza casa.",
+          "3": "Un altro scacco, un altro tempo — i pezzi neri non finiscono mai di svilupparsi.",
+          "5": "L'alfiere prende in e7 — la guardia della donna è sparita e il Bianco schiaccia."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Il Nero prende il pedone e5 con la torre — gli scacchi continuano.",
+          "2": "Il re si ritira in d8, ancora scoperto.",
+          "4": "La donna blocca in e7 — l'alfiere la prende semplicemente."
+        }
       }
     },
     "masterclass-tal-5": {
       "title": "La scuola di Tal: sacrificio contro Klevitzki",
       "intro": "Mikhail Tal sacrificava materiale per tutta la vita — e il motore, decenni dopo, continua a dargli ragione. Ogni lezione: un sacrificio reale di Tal, la logica che lo rendeva sano e il principio da rubare.",
       "steps": [
-        "Ng4 colpisce in g4: il re in g1 non ha quasi case di fuga.",
-        "Trova il sacrificio. Conta prima le case del re.",
-        "Un difensore deviato, una linea aperta: conta le case perse, non il materiale dato."
+        "Sacrifica il cavallo per l'attacco: apri le linee contro il re e fai durare il materiale.",
+        "Giocano i Neri. Il cavallo prende in g4.",
+        "Guarda il seguito: materiale uguale, pressione duratura."
       ],
       "why": {
-        "1": "Ng4! Nxg4 trascina via un difensore: il re in g1 non ha case di fuga, e ogni risposta perde più del pezzo dato."
+        "1": "Cg4! Cxg4 è accettato per l'attacco. Axg5 apre la diagonale sulla copertura del re, Ce3 invade e b5! apre il lato di donna. Verdetto onesto: il compenso è reale ma quasi uguale — attività duratura, non un pezzo gratis."
+      },
+      "notes": {
+        "2": {
+          "1": "Torre prende torre in a8 — il lato di donna si apre alla pressione del Nero.",
+          "3": "L'alfiere atterra in f4, fissando il re — un compenso visibile.",
+          "5": "h5 mantiene la morsa; materiale uguale, la pressione è del Nero."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Il Bianco prende prima la torre in a8.",
+          "2": "Il Bianco sviluppa il cavallo — la pressione del Nero persiste.",
+          "4": "h4 cerca di chiudere le linee — troppo lentamente."
+        }
       }
     },
     "masterclass-tal-6": {
       "title": "La scuola di Tal: sacrificio contro Klevitzki",
       "intro": "Mikhail Tal sacrificava materiale per tutta la vita — e il motore, decenni dopo, continua a dargli ragione. Ogni lezione: un sacrificio reale di Tal, la logica che lo rendeva sano e il principio da rubare.",
       "steps": [
-        "Nxd4 colpisce in d4: il re in f2 non ha quasi case di fuga.",
-        "Trova il sacrificio. Conta prima le case del re.",
-        "Un difensore deviato, una linea aperta: conta le case perse, non il materiale dato."
+        "Il cavallo prende in d4: devia il pedone c, apri la diagonale, assedia il re in f2.",
+        "Giocano i Neri. Il cavallo prende in d4.",
+        "Guarda il seguito: l'attacco si converte in bottino sul lato di donna."
       ],
       "why": {
-        "1": "Nxd4! cxd4 trascina via un difensore: il re in f2 non ha case di fuga, e ogni risposta perde più del pezzo dato."
+        "1": "Cxd4! cxd4 trascina il pedone c fuori dalla colonna c. Axd4 riprende con interesse, Te1 scaccia il re, Rg1 esce e Db4 mantiene la presa. Verdetto onesto: compenso completo, quasi uguale."
+      },
+      "notes": {
+        "2": {
+          "1": "La donna prende il pedone in b2 — materiale gratis sul lato di donna.",
+          "3": "La torre in e7 si centralizza verso il re.",
+          "5": "L'altra torre si unisce in e8 — l'attacco si sostiene da solo."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La donna bianca difende — non può tenere tutto.",
+          "2": "Il cavallo in f1 non blocca nulla — il Nero continua.",
+          "4": "Il re in h2 esce dalla linea — la pressione resta."
+        }
       }
     },
     "masterclass-tal-7": {
       "title": "La scuola di Tal: sacrificio contro Zaid",
       "intro": "Mikhail Tal sacrificava materiale per tutta la vita — e il motore, decenni dopo, continua a dargli ragione. Ogni lezione: un sacrificio reale di Tal, la logica che lo rendeva sano e il principio da rubare.",
       "steps": [
-        "a4 colpisce in a4: il re in e8 non ha quasi case di fuga.",
-        "Trova il sacrificio. Conta prima le case del re.",
-        "Un difensore deviato, una linea aperta: conta le case perse, non il materiale dato."
+        "Esca di pedone: a4! bxa4 apre la colonna a e la lunga diagonale per lo scacco di donna.",
+        "A te. Pedone in a4.",
+        "Guarda il seguito: le donne si scambiano, il Bianco arrocca, il pedone cade."
       ],
       "why": {
-        "1": "a4! bxa4 trascina via un difensore: il re in e8 non ha case di fuga, e ogni risposta perde più del pezzo dato."
+        "1": "a4! bxa4 apre il lato di donna. Qa4+ è il punto dell'esca — Ad7 blocca, Cb5 attacca la donna e minaccia la torre, Kf8 esce e Axd7 vince la coppia di alfieri con un attacco duraturo."
+      },
+      "notes": {
+        "2": {
+          "1": "Il cavallo si sviluppa con tempo mentre il Nero è ingarbugliato.",
+          "3": "Arrocca finalmente al sicuro — il Bianco converte con calma.",
+          "5": "La donna raccoglie il pedone in a6 — il Bianco è semplicemente meglio."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La donna prende l'alfiere — il pedone esca ha fatto il suo lavoro.",
+          "2": "Il cavallo in f6 si sviluppa — non scioglie il lato di donna.",
+          "4": "La torre in d8 difende — il pedone in più del Bianco decide."
+        }
       }
     },
     "masterclass-tal-8": {
       "title": "La scuola di Tal: sacrificio contro Zaid",
       "intro": "Mikhail Tal sacrificava materiale per tutta la vita — e il motore, decenni dopo, continua a dargli ragione. Ogni lezione: un sacrificio reale di Tal, la logica che lo rendeva sano e il principio da rubare.",
       "steps": [
-        "Rxc6 colpisce in c6: il re in g8 non ha quasi case di fuga.",
-        "Trova il sacrificio. Conta prima le case del re.",
-        "Un difensore deviato, una linea aperta: conta le case perse, non il materiale dato."
+        "La torre prende in c6: quella che riprende perde d6, poi il secondo sacrificio vince lo scambio.",
+        "A te. La torre prende in c6.",
+        "Guarda il seguito: la seconda deviazione paga sul lato di donna."
       ],
       "why": {
-        "1": "Rxc6! Rxb7 trascina via un difensore: il re in g8 non ha case di fuga, e ogni risposta perde più del pezzo dato."
+        "1": "Txc6! Txb7 è forzato — Txd6 vince il pedone, e f6 entra di nuovo in Tc6!: Txc6 dxc6, il pedone che riprende fissa il lato di donna del Nero mentre il Bianco conserva attacco e migliore struttura pedonale."
+      },
+      "notes": {
+        "2": {
+          "1": "Il cavallo si unisce all'attacco con calma.",
+          "3": "Il cavallo atterra in c4 — il lato di donna è del Bianco da saccheggiare.",
+          "5": "Il pedone prende in f5 — il centro si apre ai pezzi bianchi."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La torre nera prende in c7 — il Bianco conserva l'iniziativa.",
+          "2": "La torre prende in c6 — la seconda deviazione ha funzionato.",
+          "4": "Il Nero colpisce al centro — troppo tardi."
+        }
       }
     },
     "masterclass-tal-9": {
       "title": "La scuola di Tal: sacrificio contro Gradus",
       "intro": "Mikhail Tal sacrificava materiale per tutta la vita — e il motore, decenni dopo, continua a dargli ragione. Ogni lezione: un sacrificio reale di Tal, la logica che lo rendeva sano e il principio da rubare.",
       "steps": [
-        "Ne6 colpisce in e6: il re in g1 non ha quasi case di fuga.",
-        "Trova il sacrificio. Conta prima le case del re.",
-        "Un difensore deviato, una linea aperta: conta le case perse, non il materiale dato."
+        "Il cavallo prende in e6: scambia verso la coppia di alfieri e un cuneo di pedone in e5.",
+        "Giocano i Neri. Il cavallo prende in e6.",
+        "Guarda il seguito: il cuneo regge, gli alfieri vigilano."
       ],
       "why": {
-        "1": "Ne6! Nxe6 trascina via un difensore: il re in g1 non ha case di fuga, e ogni risposta perde più del pezzo dato."
+        "1": "Ce6! Ce6 è accettato — Axe6 conserva la coppia di alfieri, Axd6 e Axc4 vincono pedoni sul lato di donna ed e5 fissa il cuneo centrale. Verdetto del motore: quasi uguale, ma il compenso del Nero è posizionale e duraturo."
+      },
+      "notes": {
+        "2": {
+          "1": "L'alfiere in e6 conserva la coppia e vigila il centro.",
+          "3": "Il cavallo in b6 adocchia i pedoni sul lato di donna.",
+          "5": "Il cavallo in d5 siede al centro — un compenso visibile."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La torre bianca sale in e4 — non può spezzare il cuneo.",
+          "2": "La donna in e2 copre — il Nero gioca lo stesso.",
+          "4": "La torre in d1 difende il centro — il cuneo regge."
+        }
       }
     },
     "masterclass-tal-10": {
       "title": "La scuola di Tal: sacrificio contro Erepov",
       "intro": "Mikhail Tal sacrificava materiale per tutta la vita — e il motore, decenni dopo, continua a dargli ragione. Ogni lezione: un sacrificio reale di Tal, la logica che lo rendeva sano e il principio da rubare.",
       "steps": [
-        "Nxf7 colpisce in f7: il re in a6 non ha quasi case di fuga.",
-        "Trova il sacrificio. Conta prima le case del re.",
-        "Un difensore deviato, una linea aperta: conta le case perse, non il materiale dato."
+        "Il cavallo prende in f7: trascina l'alfiere lontano dal re, poi fai girare il cavallo tra le rovine.",
+        "A te. Il cavallo prende in f7.",
+        "Guarda il seguito: il giro del cavallo finisce, gli alfieri sentenziano."
       ],
       "why": {
-        "1": "Nxf7! Bxg4 trascina via un difensore: il re in a6 non ha case di fuga, e ogni risposta perde più del pezzo dato."
+        "1": "Cxf7! Axg4 accetta l'alfiere-esca. Txg4 riprende — Ce6 e Cg5 girano tra le rovine del re nero, Tc6! devia e Cxe6 vince l'alfiere: il Bianco esce nettamente avanti."
+      },
+      "notes": {
+        "2": {
+          "1": "Il pedone in f4 apre la diagonale dell'alfiere.",
+          "3": "f5 penetra nel campo nero — il re non ha riparo.",
+          "5": "L'alfiere in g5 suggella tutto — il Bianco vince semplicemente."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La torre riprende il cavallo — il Bianco conserva l'attacco.",
+          "2": "La torre in e8 difende — troppo passiva per salvare la posizione.",
+          "4": "Il cavallo in c2 fa un'incursione — il Nero è perduto su entrambe le ali."
+        }
       }
     },
     "masterclass-kasparov-2": {

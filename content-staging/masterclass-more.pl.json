@@ -4,108 +4,234 @@
       "title": "Szkoła Tala: poświęcenie przeciw Klasup",
       "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
       "steps": [
-        "Qxg4 uderza w g4: król na e5 ma niemal żadnego pola ucieczki.",
-        "Znajdź poświęcenie. Najpierw licz pola króla.",
-        "Obrońca odsunięty, linia otwarta: licz utracone pola ucieczki, nie oddany materiał."
+        "Król na e5 jest otoczony własnymi figurami. Odciągnij jego ostatniego obrońcę, potem daj szacha.",
+        "Twój ruch. Weź na g4 hetmanem.",
+        "Zobacz ciąg dalszy: wieża, która wzięła hetmana, też musi się poświęcić."
       ],
       "why": {
-        "1": "Qxg4! Qxg4 odciąga obrońcę: król na e5 nie ma pól ucieczki, więc każda odpowiedź traci więcej niż oddana figura."
+        "1": "Dg4! oddaje hetmana. Goniec musi wziąć — odmowa też traci wieżę na g4. Txg4 odbija, Td2! grozi Tg5+, król nie ma pól ucieczki, Kf4 jest wymuszone, a Txc5 po prostu wygrywa wieżę."
+      },
+      "notes": {
+        "2": {
+          "1": "Najpierw szach: wieża wypędza króla przed wszystkim innym.",
+          "3": "Pionek a rusza, gdy czarne są zajęte gdzie indziej.",
+          "5": "Król g3 — białe mają wieżę więcej i po prostu realizują przewagę."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Czarne biorą pionka na c2 — szach następuje od razu.",
+          "2": "Król musi wyjść na f5.",
+          "4": "Czarne pchają pionka a — za późno, za wolno."
+        }
       }
     },
     "masterclass-tal-3": {
       "title": "Szkoła Tala: poświęcenie przeciw Segal",
       "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
       "steps": [
-        "Rxd7 uderza w d7: król na g7 ma niemal żadnego pola ucieczki.",
-        "Znajdź poświęcenie. Najpierw licz pola króla.",
-        "Obrońca odsunięty, linia otwarta: licz utracone pola ucieczki, nie oddany materiał."
+        "Obie wieże bronią d7, ale ta, która odbije, wchodzi w szacha skoczkiem.",
+        "Twój ruch. Weź na d7 wieżą.",
+        "Zobacz ciąg dalszy: król wychodzi, pionki idą do przodu."
       ],
       "why": {
-        "1": "Rxd7! Rxd7 odciąga obrońcę: król na g7 nie ma pól ucieczki, więc każda odpowiedź traci więcej niż oddana figura."
+        "1": "Txd7! Która wieża by nie odbiła, Ne6+ wypędza króla — Kf7 jest wymuszone. Potem Nxc7: wieża musi odbić, a goniec z pionkami oblegają nagiego króla wygrywającym atakiem."
+      },
+      "notes": {
+        "2": {
+          "1": "Teraz skoczek bierze na c7 — hetman jest uwięziony wśród własnych figur.",
+          "3": "g4 rozpoczyna burzę pionków przeciw nagiemu królowi.",
+          "5": "f4 otwiera gońca i przygotowuje g5 — atak gra się sam."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Król musi iść na f7, w otwarte pole.",
+          "2": "Wieża odbija — ale goniec i pionki białych oblegają króla.",
+          "4": "Czarne próbują …h6, by spowolnić burzę."
+        }
       }
     },
     "masterclass-tal-4": {
       "title": "Szkoła Tala: poświęcenie przeciw Lozov",
       "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
       "steps": [
-        "Nxf7 uderza w f7: król na g8 ma niemal żadnego pola ucieczki.",
-        "Znajdź poświęcenie. Najpierw licz pola króla.",
-        "Obrońca odsunięty, linia otwarta: licz utracone pola ucieczki, nie oddany materiał."
+        "Skoczek bierze na f7: przeciągnij króla w otwarte pole, gdzie każdy szach zyskuje tempo.",
+        "Twój ruch. Skoczek bierze na f7.",
+        "Zobacz ciąg dalszy: szach, szach, szach — król nigdy nie wraca do domu."
       ],
       "why": {
-        "1": "Nxf7! Kxf7 odciąga obrońcę: król na g8 nie ma pól ucieczki, więc każda odpowiedź traci więcej niż oddana figura."
+        "1": "Nxf7! Kxf7 jest wymuszone — król wchodzi w otwarte pole. Bxe6+ wypędza go dalej, e5! otwiera linie, gdy jest bezdomny, Bf8 blokuje, a Qxh7 po prostu bierze pionka, atak w pełni szaleje."
+      },
+      "notes": {
+        "2": {
+          "1": "Znów szach: hetman wraca z tempem, król wciąż bezdomny.",
+          "3": "Kolejny szach, kolejne tempo — czarne figury nigdy nie kończą rozwoju.",
+          "5": "Goniec bierze na e7 — strażnik hetmana znikł, białe miażdżą."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Czarne biorą pionka e5 wieżą — szachy trwają dalej.",
+          "2": "Król cofa się na d8, wciąż odsłonięty.",
+          "4": "Hetman blokuje na e7 — goniec po prostu go bierze."
+        }
       }
     },
     "masterclass-tal-5": {
       "title": "Szkoła Tala: poświęcenie przeciw Klevitzki",
       "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
       "steps": [
-        "Ng4 uderza w g4: król na g1 ma niemal żadnego pola ucieczki.",
-        "Znajdź poświęcenie. Najpierw licz pola króla.",
-        "Obrońca odsunięty, linia otwarta: licz utracone pola ucieczki, nie oddany materiał."
+        "Poświęć skoczka za atak: otwórz linie przeciw królowi i spraw, by materiał się bronił.",
+        "Czarne grają. Skoczek bierze na g4.",
+        "Zobacz ciąg dalszy: materiał równy, nacisk trwały."
       ],
       "why": {
-        "1": "Ng4! Nxg4 odciąga obrońcę: król na g1 nie ma pól ucieczki, więc każda odpowiedź traci więcej niż oddana figura."
+        "1": "Ng4! Cxg4 jest przyjęte dla ataku. Bxg5 otwiera diagonalę na osłonę króla, Ne3 inwazjuje, a b5! otwiera stronę hetmana. Uczciwy werdykt: rekompensata jest prawdziwa, mniej więcej równa — trwała aktywność, nie darmowa figura."
+      },
+      "notes": {
+        "2": {
+          "1": "Wieża bierze wieżę na a8 — strona hetmana otwiera się naciskowi czarnych.",
+          "3": "Goniec ląduje na f4, patrząc na króla — widoczna rekompensata.",
+          "5": "h5 utrzymuje ucisk; materiał równy, nacisk czarnych."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Białe najpierw biorą wieżę na a8.",
+          "2": "Białe rozwijają skoczka — nacisk czarnych trwa.",
+          "4": "h4 próbuje zamknąć linie — za wolno."
+        }
       }
     },
     "masterclass-tal-6": {
       "title": "Szkoła Tala: poświęcenie przeciw Klevitzki",
       "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
       "steps": [
-        "Nxd4 uderza w d4: król na f2 ma niemal żadnego pola ucieczki.",
-        "Znajdź poświęcenie. Najpierw licz pola króla.",
-        "Obrońca odsunięty, linia otwarta: licz utracone pola ucieczki, nie oddany materiał."
+        "Skoczek bierze na d4: odciągnij pionka c, otwórz diagonalę, oblęż króla na f2.",
+        "Czarne grają. Skoczek bierze na d4.",
+        "Zobacz ciąg dalszy: atak zamienia się w łup na stronie hetmana."
       ],
       "why": {
-        "1": "Nxd4! cxd4 odciąga obrońcę: król na f2 nie ma pól ucieczki, więc każda odpowiedź traci więcej niż oddana figura."
+        "1": "Nxd4! cxd4 odciąga pionka c z pliku c. Bxd4 odzyskuje z odsetkami, Te1 wypędza króla, Kg1 wychodzi, a Qb4 utrzymuje chwyt. Uczciwy werdykt: pełna rekompensata, mniej więcej równa."
+      },
+      "notes": {
+        "2": {
+          "1": "Hetman bierze pionka na b2 — darmowy materiał na stronie hetmana.",
+          "3": "Wieża na e7 centralizuje się ku królowi.",
+          "5": "Druga wieża dołącza na e8 — atak sam się podtrzymuje."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Hetman białych broni — nie może utrzymać wszystkiego.",
+          "2": "Skoczek na f1 nic nie blokuje — czarne grają dalej.",
+          "4": "Król h2 schodzi z linii — nacisk trwa."
+        }
       }
     },
     "masterclass-tal-7": {
       "title": "Szkoła Tala: poświęcenie przeciw Zaid",
       "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
       "steps": [
-        "a4 uderza w a4: król na e8 ma niemal żadnego pola ucieczki.",
-        "Znajdź poświęcenie. Najpierw licz pola króla.",
-        "Obrońca odsunięty, linia otwarta: licz utracone pola ucieczki, nie oddany materiał."
+        "Wabik pionkiem: a4! bxa4 otwiera plik a i długą diagonalę na szacha hetmanem.",
+        "Twój ruch. Pionek na a4.",
+        "Zobacz ciąg dalszy: hetmany się wymieniają, białe roszują, pionek spada."
       ],
       "why": {
-        "1": "a4! bxa4 odciąga obrońcę: król na e8 nie ma pól ucieczki, więc każda odpowiedź traci więcej niż oddana figura."
+        "1": "a4! bxa4 otwiera stronę hetmana. Qa4+ to sens wabika — Bd7 blokuje, Nb5 atakuje hetmana i grozi wieży, Kf8 wychodzi, a Bxd7 wygrywa parę gońców z trwałym atakiem."
+      },
+      "notes": {
+        "2": {
+          "1": "Skoczek rozwija się z tempem, gdy czarne są zaplątane.",
+          "3": "Nareszcie bezpieczna roszada — białe realizują spokojnie.",
+          "5": "Hetman zbiera pionka na a6 — białe są po prostu lepsze."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Hetman bierze gońca — pionek-wabik zrobił swoją robotę.",
+          "2": "Skoczek na f6 się rozwija — nie rozplątuje strony hetmana.",
+          "4": "Wieża na d8 broni — pionek więcej białych decyduje."
+        }
       }
     },
     "masterclass-tal-8": {
       "title": "Szkoła Tala: poświęcenie przeciw Zaid",
       "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
       "steps": [
-        "Rxc6 uderza w c6: król na g8 ma niemal żadnego pola ucieczki.",
-        "Znajdź poświęcenie. Najpierw licz pola króla.",
-        "Obrońca odsunięty, linia otwarta: licz utracone pola ucieczki, nie oddany materiał."
+        "Wieża bierze na c6: która wieża odbije, traci d6, potem drugie poświęcenie wygrywa wymianę.",
+        "Twój ruch. Wieża bierze na c6.",
+        "Zobacz ciąg dalszy: drugie odchylenie płaci na stronie hetmana."
       ],
       "why": {
-        "1": "Rxc6! Rxb7 odciąga obrońcę: król na g8 nie ma pól ucieczki, więc każda odpowiedź traci więcej niż oddana figura."
+        "1": "Rxc6! Txb7 jest wymuszone — Txd6 wygrywa pionka, a f6 wchodzi w Tc6! ponownie: Rxc6 dxc6, odbijający pionek ustala stronę hetmana czarnych, podczas gdy białe zachowują atak i lepszą strukturę pionków."
+      },
+      "notes": {
+        "2": {
+          "1": "Skoczek dołącza do ataku na spokojnie.",
+          "3": "Skoczek ląduje na c4 — strona hetmana jest białych do splądrowania.",
+          "5": "Pionek bierze na f5 — centrum otwiera się białym figurom."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Czarna wieża bierze na c7 — białe zachowują inicjatywę.",
+          "2": "Wieża bierze na c6 — drugie odchylenie zadziałało.",
+          "4": "Czarne uderzają w centrum — za późno."
+        }
       }
     },
     "masterclass-tal-9": {
       "title": "Szkoła Tala: poświęcenie przeciw Gradus",
       "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
       "steps": [
-        "Ne6 uderza w e6: król na g1 ma niemal żadnego pola ucieczki.",
-        "Znajdź poświęcenie. Najpierw licz pola króla.",
-        "Obrońca odsunięty, linia otwarta: licz utracone pola ucieczki, nie oddany materiał."
+        "Skoczek bierze na e6: wymień na parę gońców i klin pionka na e5.",
+        "Czarne grają. Skoczek bierze na e6.",
+        "Zobacz ciąg dalszy: klin trzyma, gońce czuwają."
       ],
       "why": {
-        "1": "Ne6! Nxe6 odciąga obrońcę: król na g1 nie ma pól ucieczki, więc każda odpowiedź traci więcej niż oddana figura."
+        "1": "Ne6! Nxe6 jest przyjęte — Bxe6 zachowuje parę gońców, Bxd6 i Bxc4 wygrywają pionki na stronie hetmana, a e5 ustala klin w centrum. Werdykt silnika: mniej więcej równa, ale rekompensata czarnych jest pozycyjna i trwała."
+      },
+      "notes": {
+        "2": {
+          "1": "Goniec na e6 zachowuje parę i pilnuje centrum.",
+          "3": "Skoczek na b6 czyha na pionki strony hetmana.",
+          "5": "Skoczek na d5 siedzi w centrum — widoczna rekompensata."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Wieża białych podnosi się na e4 — nie może złamać klina.",
+          "2": "Hetman na e2 kryje — czarne grają mimo to.",
+          "4": "Wieża na d1 broni centrum — klin trzyma."
+        }
       }
     },
     "masterclass-tal-10": {
       "title": "Szkoła Tala: poświęcenie przeciw Erepov",
       "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
       "steps": [
-        "Nxf7 uderza w f7: król na a6 ma niemal żadnego pola ucieczki.",
-        "Znajdź poświęcenie. Najpierw licz pola króla.",
-        "Obrońca odsunięty, linia otwarta: licz utracone pola ucieczki, nie oddany materiał."
+        "Skoczek bierze na f7: odciągnij gońca od króla, potem toursuj skoczkiem po ruinach.",
+        "Twój ruch. Skoczek bierze na f7.",
+        "Zobacz ciąg dalszy: wędrówka skoczka się kończy, gońce orzekają."
       ],
       "why": {
-        "1": "Nxf7! Bxg4 odciąga obrońcę: król na a6 nie ma pól ucieczki, więc każda odpowiedź traci więcej niż oddana figura."
+        "1": "Nxf7! Bxg4 przyjmuje gońca-wabika. Rxg4 odbija — Ne6 i Ng5 wędrują po ruinach czarnego króla, Rc6! odchyla, a Nxe6 wygrywa gońca: białe wychodzą wyraźnie do przodu."
+      },
+      "notes": {
+        "2": {
+          "1": "Pionek na f4 otwiera diagonalę gońca.",
+          "3": "f5 wdziera się do obozu czarnych — król nie ma schronienia.",
+          "5": "Goniec na g5 przypieczętowuje — białe po prostu wygrywają."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Wieża odbija skoczka — białe zachowują atak.",
+          "2": "Wieża na e8 broni — zbyt pasywna, by uratować pozycję.",
+          "4": "Skoczek na c2 rajd — czarne przegrywają na obu skrzydłach."
+        }
       }
     },
     "masterclass-kasparov-2": {

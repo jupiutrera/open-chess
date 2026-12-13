@@ -963,7 +963,8 @@
       "progress": "{{done}}/{{total}} coups",
       "again": "Une erreur — on recommence au premier coup, sans faute cette fois (tour {{run}})",
       "theirIdeaBlack": "L’idée des Noirs",
-      "theirIdeaWhite": "L’idée des Blancs"
+      "theirIdeaWhite": "L’idée des Blancs",
+      "watch": "Regardez"
     },
     "fix": {
       "waiting_one": "{{count}} erreur à corriger",

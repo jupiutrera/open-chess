@@ -6,10 +6,24 @@
       "steps": [
         "Czarny król jest zamknięty własnym pionkiem i wieżą. Policz jego pola ucieczki: prawie żadne.",
         "Twój ruch. Poświęć skoczka — otwórz klatkę.",
-        "Pionek przeszły na siódmej linii. Król wciąż nie może wyjść. Na tym polega cała sztuczka."
+        "Zobacz ciąg dalszy: szachy wieżą czarnych umierają, wyścig pionka już przegrany."
       ],
       "why": {
         "1": "Cxe5 odciąga wieżę. Cd7+ odciąga gońca. cxd7 — pionek biegnie do hetmana, gdy król wciąż jest w klatce."
+      },
+      "notes": {
+        "2": {
+          "1": "Wieża bierze wieżę szachującą — prawdziwą robotę zrobił pionek przeszły.",
+          "3": "b6 blokuje drogę wieży do pionka — klatka i tak wytrzymuje.",
+          "5": "Wieża na a1 czuwa, gdy pionek c przygotowuje się do biegu."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Czarne dają szacha wieżą — desperacki ruch.",
+          "2": "Wieża na d8 kryje pole pionka.",
+          "4": "Wieża bierze pionka — ale wieża i pionek c białych wygrywają wyścig."
+        }
       }
     }
   }

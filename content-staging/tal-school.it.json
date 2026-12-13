@@ -6,10 +6,24 @@
       "steps": [
         "Il re nero è chiuso dal suo stesso pedone e dalla sua torre. Conta le sue case di fuga: quasi nessuna.",
         "A te. Sacrifica il cavallo: apri la gabbia.",
-        "Pedone passato in settima. Il re non può ancora uscire. Ecco tutto il trucco."
+        "Guarda il seguito: gli scacchi di torre del Nero muoiono, la corsa del pedone è già persa."
       ],
       "why": {
         "1": "Cxe5 trascina via la torre. Cd7+ trascina via l’alfiere. cxd7: il pedone corre a dama mentre il re resta in gabbia."
+      },
+      "notes": {
+        "2": {
+          "1": "La torre prende la torre di scacco — il pedone passato ha fatto il vero lavoro.",
+          "3": "b6 blocca la strada della torre verso il pedone — la gabbia regge comunque.",
+          "5": "Torre in a1 in attesa mentre il pedone c si prepara a correre."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Il Nero dà scacco con la torre — una mossa disperata.",
+          "2": "La torre in d8 copre la casa del pedone.",
+          "4": "La torre prende il pedone — ma la torre e il pedone c bianchi vincono la corsa."
+        }
       }
     }
   }

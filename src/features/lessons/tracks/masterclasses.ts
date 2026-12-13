@@ -57,15 +57,16 @@ export const MASTERCLASSES: Lesson[] = [
         [marks('weak', 'c1')[0], marks('key', 'c2')[0]],
         ['e1d1', 'd7c5', 'd4d8'],
       ),
-      pattern(
-        '2bQ1rk1/5p1p/6p1/2n1P3/1p2nP1P/1P6/N5P1/1N1K1B1R b - - 0 26',
-        l(
-          'Decoy promotion: the king must take, the knight lands on c5, queens trade.',
-          'Coronación señuelo: el rey debe tomar, el caballo salta a c5 y cambian damas.',
-        ),
-        arrows('key', 'f8d8'),
-        [marks('weak', 'd1')[0], marks('key', 'c5')[0]],
-      ),
+      {
+        kind: 'walk',
+        fen: "2bq1rk1/3n1p1p/6p1/4P3/1p1QnP1P/1P6/N5P1/1N1qKB1R w K - 0 25",
+        text: l("Watch the rest of the game: the decoy works.", "Mira el resto de la partida: el señuelo funciona."),
+        line: "Kxd1 Ndc5 Qxd8 Rxd8+ Kc2 Nf2",
+        side: 'b',
+        mode: 'watch',
+        notes: { 1: l("Knight lands on c5 with tempo — that was the point of the promotion.", "El caballo aterriza en c5 con tempo: ese era el punto de la promoción."), 3: l("Rook recaptures on d8 with check — Black is winning the ending.", "La torre recaptura en d8 con jaque: las negras ganan el final."), 5: l("Knight f2 forks king and rook — the game ends 0-1.", "El caballo en f2 horquilla rey y torre: la partida termina 0-1.") },
+        theirNotes: { 0: l("King takes the new queen — exactly as planned.", "El rey toma la dama nueva: exactamente como estaba planeado."), 2: l("Queen takes on d8 — Black recaptures with check.", "La dama toma en d8: las negras recapturan con jaque."), 4: l("King c2 — then the fork comes.", "Rey en c2: entonces llega la horquilla.") },
+      },
     ],
   },
   {
@@ -99,15 +100,16 @@ export const MASTERCLASSES: Lesson[] = [
         [marks('weak', 'f1')[0], marks('key', 'c4')[0]],
         ['g1f1', 'e2d4', 'f1g1'],
       ),
-      pattern(
-        'r3r1k1/pp3pbp/1Bp3p1/8/2bn4/Q4N2/P4PPP/3R2KR b - - 1 21',
-        l(
-          'Windmill checks: the knight keeps harvesting, the queen stays dragged away.',
-          'Jaque de molino: el caballo cosecha y la dama sigue arrastrada lejos.',
-        ),
-        arrows('key', 'd4e2'),
-        [marks('weak', 'g1')[0], marks('key', 'd4')[0]],
-      ),
+      {
+        kind: 'walk',
+        fen: "r3r1k1/pp3pbp/1Bp3p1/8/2bP4/Q4N2/P3nPPP/3R2KR w - - 2 20",
+        text: l("Watch the rest: the deflection check drives the king off.", "Mira el resto: el jaque de desviación expulsa al rey."),
+        line: "Kf1 Nxd4+ Kg1",
+        side: 'b',
+        mode: 'watch',
+        notes: { 1: l("Knight takes d4 with check — the deflection finished, the king has no peace.", "El caballo toma en d4 con jaque: la desviación terminó, el rey no tiene paz.") },
+        theirNotes: { 0: l("King f1 steps into the check's path.", "El rey en f1 entra en el camino del jaque."), 2: l("King g1 retreats — Black's attack has won material.", "El rey en g1 retrocede: el ataque negro ha ganado material.") },
+      },
     ],
   },
   {
@@ -141,15 +143,16 @@ export const MASTERCLASSES: Lesson[] = [
         [marks('weak', 'h8')[0], marks('key', 'h6')[0]],
         ['h6f7', 'g6f7', 'h8g7'],
       ),
-      pattern(
-        '3r1r2/pp2QPk1/8/q1p5/3P4/8/PPP2PP1/1K1R4 w - - 1 25',
-        l(
-          'The pawn reaches f7 beside the queen — the king has no cover left.',
-          'El peón llega a f7 junto a la dama: al rey no le queda cobertura.',
-        ),
-        arrows('key', 'e7f7'),
-        [marks('weak', 'g7')[0], marks('key', 'f7')[0]],
-      ),
+      {
+        kind: 'walk',
+        fen: "3r1r1k/pp2Q3/6Pn/q1p5/3P4/8/PPP2PP1/1K1R4 b - - 0 23",
+        text: l("Watch the rest: the knight goes, the g-file opens.", "Mira el resto: el caballo se va y la columna g se abre."),
+        line: "Nf7 gxf7 Kg7",
+        side: 'w',
+        mode: 'watch',
+        notes: { 1: l("Pawn takes the knight — the g-file and the attack open.", "El peón toma el caballo: la columna g y el ataque se abren.") },
+        theirNotes: { 0: l("Black's knight blocks on f7 — White simply takes it.", "El caballo negro bloquea en f7: las blancas simplemente lo toman."), 2: l("King g7 steps out — White's attack continues.", "El rey en g7 sale: el ataque blanco continúa.") },
+      },
     ],
   },
 ]

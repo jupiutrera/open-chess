@@ -963,7 +963,8 @@
       "progress": "{{done}}/{{total}} jugadas",
       "again": "Un error — otra vez desde la primera jugada, limpio esta vez (vuelta {{run}})",
       "theirIdeaBlack": "La idea de las negras",
-      "theirIdeaWhite": "La idea de las blancas"
+      "theirIdeaWhite": "La idea de las blancas",
+      "watch": "Mira"
     },
     "fix": {
       "waiting_one": "{{count}} error por corregir",
