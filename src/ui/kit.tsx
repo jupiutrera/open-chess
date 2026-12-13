@@ -649,9 +649,10 @@ function createToastLayer() {
   return layer
 }
 
+/** Every dialog of the app is opened with showModal(), so `open` stands for modal (older WebViews do not know :modal). */
 function topModal() {
   let top: HTMLElement | null = null
-  for (const d of document.querySelectorAll<HTMLElement>('dialog:modal')) {
+  for (const d of document.querySelectorAll<HTMLElement>('dialog[open]')) {
     if (!top || (modalOrder.get(d) ?? 0) >= (modalOrder.get(top) ?? 0)) top = d
   }
   return top
@@ -682,7 +683,7 @@ function watchModals() {
   const observer = new MutationObserver((records) => {
     let opened = false
     for (const { target } of records) {
-      if (!(target instanceof HTMLDialogElement) || !target.matches(':modal')) continue
+      if (!(target instanceof HTMLDialogElement) || !target.open) continue
       modalOrder.set(target, ++modalsOpened)
       opened = true
     }

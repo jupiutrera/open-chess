@@ -146,7 +146,8 @@ The route table `src/ui/routes.ts` is the only place a section is declared; App,
 
 - Bottom centre above the bottom bar, never over the primary button of the screen (it sits above the panel's action row on game screens).
 - Information: 4s. Errors and anything with an action: 8s, `role="alert"`, with a close button. The timer pauses on hover, on focus and while the tab is hidden. Exit animation 150ms fade.
-- Always seen: the toasts are a manual popover (top layer) that sits inside the open sheet, or any other modal dialog, for as long as it is open. Outside it they would be under the backdrop, inert and silent for screen readers. A toast on screen follows the sheet in and out without entering again, so a sheet needs no notice of its own for what a toast already says.
+- Always seen: the toasts are a manual popover (top layer) that sits inside the open sheet, or any other modal dialog, for as long as it is open. Outside it they would be under the backdrop, inert and silent for screen readers.
+- A toast keeps its place on the screen when a sheet opens or closes under it, and does not enter again. In a bottom sheet that place is just above a single last row of buttons.
 
 ### List row and link card
 
