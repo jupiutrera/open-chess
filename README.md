@@ -87,7 +87,7 @@ Open Chess puts those pieces together in one app with a clean, familiar interfac
 
 **📖 Openings.** An explorer with 3,865 named openings, masters and Lichess stats, and a **repertoire trainer** with spaced repetition (SM-2).
 
-**🧠 Analysis.** Live Stockfish with up to three lines, move-by-move ratings, a position editor, and FEN and PGN import and export.
+**🧠 Analysis.** Live Stockfish with up to three lines, move-by-move ratings, a position editor, and FEN and PGN import and export. The editor takes any amount of material, a board filled with pawns or nine queens a side, and the position can be played against a bot.
 
 **🎓 16 lessons.** Tactics, basic mates and endgames (the opposition, the rule of the square, Lucena and Philidor) that you practise against the engine until they stick.
 
@@ -128,7 +128,7 @@ flowchart LR
 <details>
 <summary><b>The engine</b></summary>
 
-Stockfish 19 (the single-threaded 1.8 MB *lite* build) runs in a Web Worker, so the UI never blocks. It works the same in the browser and inside the Android WebView, with no server. A small UCI client (`src/engine/engine.ts`) queues searches, cancels stale ones and converts scores to White's point of view. In-game helps use their own worker with a per-position cache, so they never slow the bot down.
+Stockfish 19 (the single-threaded 1.8 MB *lite* build) runs in a Web Worker, so the UI never blocks. It works the same in the browser and inside the Android WebView, with no server. A small UCI client (`src/engine/engine.ts`) queues searches, cancels stale ones and converts scores to White's point of view. In-game helps use their own worker with a per-position cache, so they never slow the bot down. Stockfish only takes material a real game can reach (eight pawns a side, 32 pieces): a board set up by hand with more goes to Fairy-Stockfish, the engine of the variants, through the same client (`src/engine/crowded.ts`), so the bots, the evaluation and the review work there too.
 
 </details>
 

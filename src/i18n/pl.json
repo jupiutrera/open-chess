@@ -541,11 +541,11 @@
     "castling": "Roszada",
     "editorShort": "Edytor",
     "playFromHere": "Zagraj z botem z tej pozycji",
+    "playOver": "W tej pozycji partia jest już zakończona",
     "illegal": {
       "invalid": "Ten FEN jest nieprawidłowy. Sprawdź go i spróbuj ponownie.",
       "kings": "Każda strona musi mieć dokładnie jednego króla",
       "pawns": "Piony nie mogą stać na pierwszej ani ostatniej linii",
-      "count": "Zbyt wiele figur jednej strony",
       "check": "Strona, która nie jest na ruchu, nie może być szachowana"
     },
     "tb": {

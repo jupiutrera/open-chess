@@ -541,11 +541,11 @@
     "castling": "Enroques",
     "editorShort": "Editor",
     "playFromHere": "Jugar contra un bot desde aquí",
+    "playOver": "En esta posición la partida ya ha terminado",
     "illegal": {
       "invalid": "Este FEN no es válido. Revísalo e inténtalo de nuevo.",
       "kings": "Cada bando necesita exactamente un rey",
       "pawns": "No puede haber peones en la primera ni en la última fila",
-      "count": "Demasiadas piezas para un bando",
       "check": "El bando que no mueve no puede estar en jaque"
     },
     "tb": {

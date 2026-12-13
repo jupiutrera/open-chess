@@ -541,11 +541,11 @@
     "castling": "Castling",
     "editorShort": "Editor",
     "playFromHere": "Play a bot from here",
+    "playOver": "The game is already over in this position",
     "illegal": {
       "invalid": "This FEN isn't valid. Check it and try again.",
       "kings": "Each side needs exactly one king",
       "pawns": "Pawns can't stand on the first or last rank",
-      "count": "Too many pieces for one side",
       "check": "The side not to move can't be in check"
     },
     "tb": {

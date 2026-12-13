@@ -29,10 +29,33 @@ describe('positionProblem', () => {
   it('rejects the side not to move in check', () => {
     expect(positionProblem('4k3/8/8/8/8/8/4R3/4K3 w - - 0 1')).toBe('check')
   })
-  it('rejects pawns on the back ranks and missing kings', () => {
-    expect(positionProblem('P3k3/8/8/8/8/8/8/4K3 w - - 0 1')).not.toBeNull()
-    expect(positionProblem('8/8/8/8/8/8/8/4K3 w - - 0 1')).not.toBeNull()
+  it('says which rule a board breaks', () => {
+    expect(positionProblem('P3k3/8/8/8/8/8/8/4K3 w - - 0 1')).toBe('pawns')
+    expect(positionProblem('4k3/8/8/8/8/8/8/p3K3 w - - 0 1')).toBe('pawns')
+    expect(positionProblem('8/8/8/8/8/8/8/4K3 w - - 0 1')).toBe('kings')
+    expect(positionProblem('8/8/8/8/8/8/8/8 w - - 0 1')).toBe('kings')
+    expect(positionProblem('4k3/8/8/8/8/8/8/K3K3 w - - 0 1')).toBe('kings')
+    // the kings come first: a board being filled has none yet
+    expect(positionProblem('PPPPPPPP/8/8/8/8/8/8/8 w - - 0 1')).toBe('kings')
+  })
+  it('rejects what is not a position at all', () => {
     expect(positionProblem('garbage')).toBe('invalid')
+    expect(positionProblem('4k3/8/8/8/8/8/8/4K3 x - - 0 1')).toBe('invalid')
+    expect(positionProblem('4k3/9/8/8/8/8/8/4K3 w - - 0 1')).toBe('invalid')
+  })
+  it('accepts any amount of material', () => {
+    const pawns = 'PPPPPPPP'
+    // every square a pawn may stand on, and the kings where no pawn attacks them
+    const full = `8/${pawns}/${pawns}/${pawns}/${pawns}/${pawns}/${pawns}/K6k`
+    expect(positionProblem(`${full} w - - 0 1`)).toBeNull()
+    expect(positionProblem(`${full} b - - 0 1`)).toBeNull()
+    expect(positionProblem('4k3/8/8/8/8/8/PPPPPPPP/QQQQKQQQ w - - 0 1')).toBeNull()
+    expect(positionProblem('qqqqkqqq/qqqqqqqq/8/8/8/8/QQQQQQQQ/QQQQKQQQ w - - 0 1')).toBeNull()
+  })
+  it('still rejects a king left in check on a crowded board', () => {
+    const pawns = 'PPPPPPPP'
+    // the pawns on the seventh rank attack the king behind them
+    expect(positionProblem(`4k3/${pawns}/${pawns}/${pawns}/${pawns}/${pawns}/${pawns}/4K3 w - - 0 1`)).toBe('check')
   })
 })
 

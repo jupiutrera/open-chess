@@ -21,7 +21,7 @@ import { EvalBar, EvalStrip } from '../../board/EvalBar'
 import { uciArrow } from '../../board/shapes'
 import { useGame } from '../../chess/useGame'
 import { fenTurn, gameResultText, moveNumbering, normalizeFen, parseUci, positionProblem, uciLineToSan } from '../../chess/util'
-import type { Score } from '../../engine/engine'
+import { engineName, type Score } from '../../engine/engine'
 import { useAnalysis } from './useAnalysis'
 import { OpeningRow, useOpeningAt } from '../openings/OpeningRow'
 import { Panel, Segmented, Sheet, Toggle, toast } from '../../ui/kit'
@@ -218,7 +218,7 @@ export default function Analysis() {
               </button>
             </div>
             <div className="border-b border-line px-4">
-              <Toggle checked={engineOn} onChange={setEngineOn} label={`Stockfish${engineOn && depth ? ` · ${t('review.depth', { d: depth })}` : ''}`} />
+              <Toggle checked={engineOn} onChange={setEngineOn} label={`${engineName(game.fen)}${engineOn && depth ? ` · ${t('review.depth', { d: depth })}` : ''}`} />
             </div>
             <div className="border-b border-line px-4">
               <Toggle checked={rateMoves} onChange={setRateMoves} label={t('play.assistOpt.feedback')} />
@@ -283,11 +283,19 @@ export default function Analysis() {
               <button
                 className="btn w-full"
                 disabled={!!outcome}
+                title={outcome ? t('analysis.playOver') : undefined}
+                aria-describedby={outcome ? 'play-over' : undefined}
                 // the usual start position is just a normal game
                 onClick={() => navigate(customStartFen(game.fen) ? `/play?fen=${encodeURIComponent(game.fen)}` : '/play')}
               >
                 <Robot size={20} weight="bold" /> {t('analysis.playFromHere')}
               </button>
+              {/* a board set up already mated or stalemated: say why there is nothing to play */}
+              {outcome && (
+                <p id="play-over" className="mt-1.5 text-center text-sm text-fg-3">
+                  {t('analysis.playOver')}
+                </p>
+              )}
             </div>
           </Panel>
         }
