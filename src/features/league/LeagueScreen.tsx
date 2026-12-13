@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { ArrowsClockwise, CaretRight, Info, ShieldCheck } from '@phosphor-icons/react'
-import { PageHeader, Panel, Segmented, Skeleton, SkeletonRows, toast } from '../../ui/kit'
+import { ArrowsClockwise, Handshake, Info, ShieldCheck, Trophy, XCircle } from '@phosphor-icons/react'
+import { EmptyState, PageHeader, Panel, RowChevron, SectionTitle, Segmented, ShowMore, Skeleton, SkeletonRows, toast } from '../../ui/kit'
 import { RatingChart } from '../profile/RatingChart'
 import { BotAvatar } from '../play/BotAvatar'
 import { clearLiveGame, loadLiveGame, type LiveGame } from '../play/liveGame'
@@ -51,7 +51,7 @@ export default function League() {
 
   return (
     <div className="mx-auto max-w-4xl pb-8">
-      <PageHeader title={t('league.title')} back="/play" />
+      <PageHeader title={t('league.title')} />
       {/* minmax(0) lets a narrow screen shrink the cards instead of clipping them */}
       <div className="grid grid-cols-[minmax(0,1fr)] gap-4 px-4 lg:px-6">
         {league === undefined ? (
@@ -74,7 +74,7 @@ function StartPicker() {
   const { t } = useTranslation()
   return (
     <Panel className="flex flex-col gap-3 p-4">
-      <h2 className="text-xl font-extrabold">{t('league.startTitle')}</h2>
+      <SectionTitle>{t('league.startTitle')}</SectionTitle>
       <p className="text-fg-2">{t('league.startHint')}</p>
       <div className="grid gap-2 sm:grid-cols-2">
         {START_LEVELS.map((l) => (
@@ -238,7 +238,7 @@ function RivalCard({
   return (
     <Panel className="flex min-w-0 flex-col gap-4 p-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <h2 className="text-lg font-extrabold">{t('league.findTitle')}</h2>
+        <SectionTitle>{t('league.findTitle')}</SectionTitle>
         <button className="btn" onClick={onAnother}>
           <ArrowsClockwise size={18} weight="bold" /> {t('league.another')}
         </button>
@@ -296,7 +296,7 @@ function RecentRivals({ games, rating, onRematch }: { games: LeagueGame[]; ratin
   if (!rivals.length) return null
   return (
     <section>
-      <h2 className="mb-2 text-lg font-extrabold">{t('league.recent')}</h2>
+      <SectionTitle className="mb-2">{t('league.recent')}</SectionTitle>
       <Panel className="divide-y divide-line overflow-hidden">
         {rivals.map((r) => {
           const again = meetAgain(r, rating)
@@ -326,6 +326,13 @@ function RecentRivals({ games, rating, onRematch }: { games: LeagueGame[]; ratin
 
 const HISTORY_SHOWN = 15
 
+/* The result's mark: a word and a glyph with the same colours as everywhere else, never colour alone. */
+const RESULT_MARK = {
+  win: { tone: 'text-win-text', Glyph: Trophy },
+  draw: { tone: 'text-fg-2', Glyph: Handshake },
+  loss: { tone: 'text-loss-text', Glyph: XCircle },
+} as const
+
 function History({ games }: { games: LeagueGame[] }) {
   const { t } = useTranslation()
   const [all, setAll] = useState(false)
@@ -337,54 +344,59 @@ function History({ games }: { games: LeagueGame[] }) {
   }, [all])
   return (
     <section>
-      <h2 className="mb-2 text-lg font-extrabold">{t('league.history')}</h2>
+      <SectionTitle className="mb-2">{t('league.history')}</SectionTitle>
       {!last.length ? (
-        <Panel className="p-4 text-fg-2">{t('league.empty')}</Panel>
-      ) : (
-        <Panel className="divide-y divide-line overflow-hidden">
-          {last.map((g, i) => {
-            const delta = g.after - g.before
-            const shownDelta = `${delta >= 0 ? '+' : '−'}${Math.abs(delta)}`
-            const label = g.abandoned ? t('league.abandonedTag') : t(g.score === 1 ? 'league.won' : g.score === 0.5 ? 'league.drew' : 'league.lost')
-            const row = (
-              <>
-                <span className={`w-20 shrink-0 text-sm font-semibold ${g.score === 1 ? 'text-accent' : 'text-fg-3'}`}>{label}</span>
-                <span className="min-w-0 flex-1 truncate">
-                  {g.handle} <span className="tabular text-fg-3">{g.elo}</span>
-                </span>
-                <span className="tabular shrink-0 text-ui font-semibold">{shownDelta}</span>
-              </>
-            )
-            return g.gameId ? (
-              <Link
-                key={`${g.at}-${i}`}
-                ref={i === HISTORY_SHOWN ? (el) => void (revealed.current = el) : undefined}
-                to={`/review/${g.gameId}`}
-                aria-label={t('league.reviewGame', { name: g.handle, result: label, delta: shownDelta })}
-                className="flex min-h-11 items-center gap-3 px-4 py-2 hover:bg-raise focus-visible:-outline-offset-2"
-              >
-                {row}
-                <CaretRight size={16} weight="bold" className="shrink-0 text-fg-3" aria-hidden />
-              </Link>
-            ) : (
-              // the spacer keeps the figures in line with the rows that carry a chevron
-              <div
-                key={`${g.at}-${i}`}
-                ref={i === HISTORY_SHOWN ? (el) => void (revealed.current = el) : undefined}
-                tabIndex={i === HISTORY_SHOWN ? -1 : undefined}
-                className="flex min-h-11 items-center gap-3 px-4 py-2"
-              >
-                {row}
-                <span className="w-4 shrink-0" />
-              </div>
-            )
-          })}
+        <Panel>
+          <EmptyState text={t('league.empty')} />
         </Panel>
-      )}
-      {!all && games.length > HISTORY_SHOWN && (
-        <button className="btn mt-2 w-full" onClick={() => setAll(true)}>
-          {t('league.showAll', { count: games.length })}
-        </button>
+      ) : (
+        <Panel className="overflow-hidden">
+          <div className="divide-y divide-line">
+            {last.map((g, i) => {
+              const delta = g.after - g.before
+              const shownDelta = `${delta >= 0 ? '+' : '−'}${Math.abs(delta)}`
+              const label = g.abandoned ? t('league.abandonedTag') : t(g.score === 1 ? 'league.won' : g.score === 0.5 ? 'league.drew' : 'league.lost')
+              const { tone, Glyph } = RESULT_MARK[g.abandoned || g.score === 0 ? 'loss' : g.score === 1 ? 'win' : 'draw']
+              const row = (
+                <>
+                  {/* at least as wide as the short labels, so the names line up; a longer word widens its own row instead of wrapping */}
+                  <span className={`flex min-w-24 shrink-0 items-center gap-1 whitespace-nowrap text-sm font-semibold ${tone}`}>
+                    <Glyph size={14} weight="bold" aria-hidden />
+                    {label}
+                  </span>
+                  <span className="min-w-0 flex-1 truncate">
+                    {g.handle} <span className="tabular text-fg-3">{g.elo}</span>
+                  </span>
+                  <span className="tabular shrink-0 text-ui font-semibold">{shownDelta}</span>
+                </>
+              )
+              return g.gameId ? (
+                <Link
+                  key={`${g.at}-${i}`}
+                  ref={i === HISTORY_SHOWN ? (el) => void (revealed.current = el) : undefined}
+                  to={`/review/${g.gameId}`}
+                  aria-label={t('league.reviewGame', { name: g.handle, result: label, delta: shownDelta })}
+                  className="row-link flex min-h-11 items-center gap-3 px-4 py-2 hover:bg-raise"
+                >
+                  {row}
+                  <RowChevron />
+                </Link>
+              ) : (
+                // the spacer keeps the figures in line with the rows that carry a chevron
+                <div
+                  key={`${g.at}-${i}`}
+                  ref={i === HISTORY_SHOWN ? (el) => void (revealed.current = el) : undefined}
+                  tabIndex={i === HISTORY_SHOWN ? -1 : undefined}
+                  className="flex min-h-11 items-center gap-3 px-4 py-2"
+                >
+                  {row}
+                  <span className="w-5 shrink-0" />
+                </div>
+              )
+            })}
+          </div>
+          {!all && games.length > HISTORY_SHOWN && <ShowMore onClick={() => setAll(true)}>{t('league.showAll', { count: games.length })}</ShowMore>}
+        </Panel>
       )}
     </section>
   )

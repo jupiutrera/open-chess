@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { MagnifyingGlass, DownloadSimple, CheckCircle, FileArrowUp, WarningCircle } from '@phosphor-icons/react'
-import { EmptyState, PageHeader, Panel, Segmented, Skeleton, toast, useOnline } from '../../ui/kit'
+import { MagnifyingGlass, DownloadSimple, CheckCircle, FileArrowUp } from '@phosphor-icons/react'
+import { EmptyState, ErrorNotice, PageHeader, Panel, Segmented, ShowMore, Skeleton, toast, useOnline } from '../../ui/kit'
+import { useUrlState } from '../../ui/useUrlState'
 import {
   chesscomArchives,
   chesscomMonth,
@@ -22,6 +23,7 @@ import { Players, ResultChip } from '../profile/GameRowItem'
 import { userOutcome } from '../play/game/result'
 
 type Source = 'chesscom' | 'lichess' | 'pgn'
+const SOURCES: readonly Source[] = ['chesscom', 'lichess', 'pgn']
 
 // a pasted PGN has no account behind it
 const remembered = (source: Source) => (source === 'pgn' ? '' : rememberedUser(source))
@@ -33,8 +35,9 @@ export default function Import() {
   const nav = useNavigate()
   const lang = useSettings((s) => s.lang)
   const online = useOnline()
-  const [source, setSource] = useState<Source>('chesscom')
-  const [user, setUser] = useState(remembered('chesscom'))
+  // the chosen source lives in the URL, so a reload opens the same tab (as in Play and Games)
+  const [source, setSource] = useUrlState<Source>('tab', 'chesscom', SOURCES)
+  const [user, setUser] = useState(() => remembered(source))
   /** the username the list was fetched for: editing the field afterwards must not change whose games these are */
   const [fetchedUser, setFetchedUser] = useState('')
   const [archives, setArchives] = useState<string[]>([])
@@ -54,7 +57,7 @@ export default function Import() {
     setPgn(shared)
     setFromShare(true)
     useSharedPgn.setState({ text: null })
-  }, [shared])
+  }, [shared, setSource])
   /** `until` cursor for the next page of Lichess games */
   const [lichessNext, setLichessNext] = useState<number | undefined>(undefined)
   const [loadingMore, setLoadingMore] = useState(false)
@@ -262,7 +265,7 @@ export default function Import() {
 
   return (
     <div className="mx-auto max-w-3xl pb-8">
-      <PageHeader title={t('import.title')} />
+      <PageHeader title={t('nav.import')} />
       <div className="px-4 lg:px-6">
         <Segmented
           className="mb-3"
@@ -309,19 +312,7 @@ export default function Import() {
                   <MagnifyingGlass size={20} weight="bold" /> {t('import.fetch')}
                 </button>
               </form>
-              {error && (
-                <div id="imp-user-error" role="alert" className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-2">
-                  <p className="flex items-start gap-1.5 text-ui font-semibold text-danger wrap-anywhere">
-                    <WarningCircle size={18} weight="bold" className="mt-0.5 shrink-0" aria-hidden />
-                    {error.text}
-                  </p>
-                  {error.retry && (
-                    <button type="button" className="btn min-h-9 px-3 text-ui" onClick={error.retry}>
-                      {t('common.retry')}
-                    </button>
-                  )}
-                </div>
-              )}
+              {error && <ErrorNotice id="imp-user-error" className="mt-2" text={error.text} onRetry={error.retry} />}
               {archives.length > 0 && (
                 <div className="mt-3 flex items-center gap-2">
                   <label htmlFor="imp-month" className="text-sm font-bold text-fg-3">
@@ -383,7 +374,7 @@ export default function Import() {
                         </div>
                         <ResultChip result={g.result} outcome={outcome} />
                         <button className="btn min-h-10 px-3 text-ui" disabled={!!busy} onClick={() => void review(g)}>
-                          {have.has(g.externalId) && <CheckCircle size={18} weight="fill" className="text-accent" />}
+                          {have.has(g.externalId) && <CheckCircle size={18} weight="fill" className="text-accent-mark" aria-hidden />}
                           {t('games.review')}
                         </button>
                       </li>
@@ -391,11 +382,9 @@ export default function Import() {
                   })}
                 </ul>
                 {source === 'lichess' && lichessNext && (
-                  <div className="border-t border-line p-3 text-center">
-                    <button className="btn" disabled={loadingMore} onClick={() => void loadMoreLichess()}>
-                      {t('import.loadMore')}
-                    </button>
-                  </div>
+                  <ShowMore disabled={loadingMore} onClick={() => void loadMoreLichess()}>
+                    {t('import.loadMore')}
+                  </ShowMore>
                 )}
               </Panel>
             )}

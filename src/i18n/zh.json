@@ -491,7 +491,6 @@
     "searchExample": "Sicilian, Italian, B20…"
   },
   "lessons": {
-    "title": "课程",
     "endgames": "残局",
     "start": "开始",
     "continue": "继续",
@@ -521,7 +520,7 @@
     }
   },
   "analysis": {
-    "title": "分析棋盘",
+    "title": "分析",
     "lines": "变化",
     "editor": "局面编辑器",
     "loadFen": "载入 FEN",
@@ -566,7 +565,6 @@
     "showThreat": "显示威胁"
   },
   "games": {
-    "title": "你的棋局",
     "empty": "还没有保存的棋局。",
     "review": "复盘",
     "vs": "对",
@@ -612,7 +610,6 @@
     "exportCount_other": "导出 PGN，{{count}} 局"
   },
   "import": {
-    "title": "导入棋局",
     "chesscom": "chess.com",
     "lichess": "Lichess",
     "pgn": "PGN",

@@ -236,7 +236,7 @@ export default function LessonPlayer() {
           <div className="p-4">
             {finished ? (
               <div className="pop text-center">
-                <CheckCircle size={44} weight="fill" className="mx-auto text-accent" />
+                <CheckCircle size={44} weight="fill" className="mx-auto text-accent-mark" />
                 <p className="mt-2 text-xl font-extrabold">{t('lessons.finished')}</p>
                 <div className="mt-4 grid gap-2">
                   {nextLesson && (
@@ -252,7 +252,7 @@ export default function LessonPlayer() {
                     </button>
                   )}
                   <button className="btn" onClick={() => nav('/lessons')}>
-                    {t('lessons.title')}
+                    {t('nav.learn')}
                   </button>
                 </div>
               </div>

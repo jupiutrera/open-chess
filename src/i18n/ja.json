@@ -491,7 +491,6 @@
     "searchExample": "Sicilian, Italian, B20…"
   },
   "lessons": {
-    "title": "レッスン",
     "endgames": "エンドゲーム",
     "start": "開始",
     "continue": "続ける",
@@ -521,7 +520,7 @@
     }
   },
   "analysis": {
-    "title": "解析ボード",
+    "title": "解析",
     "lines": "読み筋",
     "editor": "局面エディター",
     "loadFen": "FEN を読み込む",
@@ -566,7 +565,6 @@
     "showThreat": "脅威を表示"
   },
   "games": {
-    "title": "棋譜一覧",
     "empty": "保存された対局はまだありません。",
     "review": "振り返る",
     "vs": "対",
@@ -612,7 +610,6 @@
     "exportCount_other": "PGNを書き出す、{{count}} 局"
   },
   "import": {
-    "title": "対局をインポート",
     "chesscom": "chess.com",
     "lichess": "Lichess",
     "pgn": "PGN",

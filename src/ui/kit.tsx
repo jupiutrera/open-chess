@@ -14,7 +14,7 @@ import {
 import { create } from 'zustand'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { ArrowLeft, CaretRight, X } from '@phosphor-icons/react'
+import { ArrowLeft, CaretRight, WarningCircle, X } from '@phosphor-icons/react'
 import { BoardLayout } from '../board/BoardLayout'
 import { usePageVisible } from './usePageVisible'
 
@@ -105,6 +105,52 @@ export function Panel({ children, className = '', as: Tag = 'section' }: { child
   return <Tag className={`rounded-ui-lg bg-panel ${className}`}>{children}</Tag>
 }
 
+/** The title of a section or panel (an h2): one size and weight on every page. Spacing comes from `className`. */
+export function SectionTitle({ children, className = '', id, tabIndex }: { children: ReactNode; className?: string; id?: string; tabIndex?: number }) {
+  return (
+    <h2 id={id} tabIndex={tabIndex} className={`text-lg font-bold ${className}`}>
+      {children}
+    </h2>
+  )
+}
+
+/** The chevron that ends a row which opens something: one size for every list. */
+export function RowChevron() {
+  return <CaretRight size={20} className="shrink-0 text-fg-3" aria-hidden />
+}
+
+/**
+ * The one "show more" control of a list: a button in a strip at the bottom of the list's panel.
+ * `expanded` is for a button that also folds the list back ("Show less").
+ */
+export function ShowMore({ children, onClick, disabled, expanded }: { children: ReactNode; onClick: () => void; disabled?: boolean; expanded?: boolean }) {
+  return (
+    <div className="border-t border-line p-3 text-center">
+      <button className="btn" aria-expanded={expanded} disabled={disabled} onClick={onClick}>
+        {children}
+      </button>
+    </div>
+  )
+}
+
+/** What failed, with an icon and, when repeating it can help, Retry. Announced as an alert. */
+export function ErrorNotice({ text, onRetry, id, className = '' }: { text: string; onRetry?: () => void; id?: string; className?: string }) {
+  const { t } = useTranslation()
+  return (
+    <div id={id} role="alert" className={`flex flex-wrap items-center gap-x-3 gap-y-2 ${className}`}>
+      <p className="flex items-start gap-1.5 text-ui font-semibold text-danger wrap-anywhere">
+        <WarningCircle size={18} weight="bold" className="mt-0.5 shrink-0" aria-hidden />
+        {text}
+      </p>
+      {onRetry && (
+        <button type="button" className="btn min-h-9 px-3 text-ui" onClick={onRetry}>
+          {t('common.retry')}
+        </button>
+      )}
+    </div>
+  )
+}
+
 /** A whole card that is a link: the panel lightens on hover. */
 export function LinkCard({ to, className = '', children }: { to: string; className?: string; children: ReactNode }) {
   return (
@@ -126,7 +172,7 @@ const LINK_ROW = {
   },
   row: {
     card: 'gap-4 p-4',
-    box: 'grid h-12 w-12 shrink-0 place-items-center rounded-lg bg-raise text-accent',
+    box: 'grid h-12 w-12 shrink-0 place-items-center rounded-lg bg-raise text-accent-mark',
     title: 'text-lg font-extrabold',
     sub: 'text-ui text-fg-2',
     caret: 22,
@@ -212,6 +258,7 @@ export function Segmented<T extends string | number>({
         // 36px buttons in a 4px well; the ::before reaches the well's edges so the hit area is 44px
         <button
           key={String(o.value)}
+          type="button"
           role="radio"
           aria-checked={o.value === value}
           tabIndex={o.value === value ? 0 : -1}
@@ -369,9 +416,7 @@ export function Sheet({
         <>
           {title && (
             <div className="mb-3 flex items-center">
-              <h2 id={titleId} className="text-lg font-extrabold">
-                {title}
-              </h2>
+              <SectionTitle id={titleId}>{title}</SectionTitle>
               <button className="btn btn-ghost btn-icon ml-auto -mr-2" onClick={requestClose} aria-label={t('common.close')} title={t('common.close')}>
                 <X size={20} weight="bold" />
               </button>
@@ -776,7 +821,7 @@ export function TimeAgo({ ts, lang, className }: { ts: number; lang: string; cla
 /** What is missing in one line, and the action that fills it. */
 export function EmptyState({ icon, text, children, className = '' }: { icon?: ReactNode; text: ReactNode; children?: ReactNode; className?: string }) {
   return (
-    <div className={`flex flex-col items-start gap-3 p-5 ${className}`}>
+    <div className={`flex flex-col items-start gap-3 p-4 ${className}`}>
       {icon && (
         <span className="text-fg-3" aria-hidden>
           {icon}

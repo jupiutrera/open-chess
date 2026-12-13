@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { CheckCircle, CaretRight } from '@phosphor-icons/react'
-import { PageHeader, Panel } from '../../ui/kit'
+import { CheckCircle } from '@phosphor-icons/react'
+import { LinkCard, PageHeader, Panel, RowChevron, SectionTitle } from '../../ui/kit'
 import { CATEGORIES, LESSONS } from './lessonData'
 import { db } from '../../db/db'
 import { useSettings } from '../../settings'
@@ -21,11 +21,11 @@ export default function Lessons() {
 
   return (
     <div className="mx-auto max-w-5xl pb-8">
-      <PageHeader title={t('lessons.title')} right={<span className="tabular text-ui font-semibold text-fg-3">{completed}/{total}</span>} />
+      <PageHeader title={t('nav.learn')} right={<span className="tabular text-ui font-semibold text-fg-3">{completed}/{total}</span>} />
       <div className="px-4 lg:px-6">
         {next && (
-          <Link to={`/lessons/${next.id}`} className="group mb-5 block">
-            <Panel className="grid items-center gap-4 overflow-hidden p-4 transition-colors duration-150 group-hover:bg-raise sm:grid-cols-[180px_1fr]">
+          <div className="mb-5">
+            <LinkCard to={`/lessons/${next.id}`} className="grid items-center gap-4 overflow-hidden p-4 sm:grid-cols-[180px_1fr]">
               <div className="pointer-events-none hidden sm:block">
                 <Board fen={next.steps[0].fen} orientation={fenTurn(next.steps[0].fen)} />
               </div>
@@ -35,17 +35,17 @@ export default function Lessons() {
                 <p className="mt-1 max-w-[60ch] text-fg-2">{localize(next.intro, lang, `lessons.${next.id}.intro`)}</p>
                 <span className="btn btn-primary mt-3">{completed ? t('lessons.continue') : t('lessons.start')}</span>
               </div>
-            </Panel>
-          </Link>
+            </LinkCard>
+          </div>
         )}
         {CATEGORIES.map((cat) => (
           <section key={cat} className="mb-5">
-            <h2 className="mb-2 text-base font-extrabold">{t(`lessons.category.${cat}`)}</h2>
+            <SectionTitle className="mb-2">{t(`lessons.category.${cat}`)}</SectionTitle>
             <Panel className="divide-y divide-line overflow-hidden">
               {LESSONS.filter((l) => l.category === cat).map((l) => (
-                <Link key={l.id} to={`/lessons/${l.id}`} className="flex items-center gap-3 px-4 py-3.5 transition-colors duration-150 hover:bg-raise">
+                <Link key={l.id} to={`/lessons/${l.id}`} className="row-link flex items-center gap-3 px-4 py-3.5 hover:bg-raise">
                   {done.has(l.id) ? (
-                    <CheckCircle size={24} weight="fill" className="shrink-0 text-accent" />
+                    <CheckCircle size={24} weight="fill" className="shrink-0 text-accent-mark" role="img" aria-label={t('lessons.completed')} />
                   ) : (
                     <span className="h-6 w-6 shrink-0 rounded-full border-2 border-raise-2" />
                   )}
@@ -54,7 +54,7 @@ export default function Lessons() {
                     <div className="truncate text-sm text-fg-3">{localize(l.intro, lang, `lessons.${l.id}.intro`)}</div>
                   </div>
                   <span className="tabular text-xs text-fg-3">{l.steps.length}</span>
-                  <CaretRight size={18} className="text-fg-3" />
+                  <RowChevron />
                 </Link>
               ))}
             </Panel>

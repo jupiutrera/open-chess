@@ -491,7 +491,6 @@
     "searchExample": "Sicilian, Italian, B20…"
   },
   "lessons": {
-    "title": "Leçons",
     "endgames": "Finales",
     "start": "Commencer",
     "continue": "Continuer",
@@ -521,7 +520,7 @@
     }
   },
   "analysis": {
-    "title": "Échiquier d’analyse",
+    "title": "Analyse",
     "lines": "Lignes",
     "editor": "Éditeur de position",
     "loadFen": "Charger un FEN",
@@ -566,7 +565,6 @@
     "showThreat": "Montrer la menace"
   },
   "games": {
-    "title": "Vos parties",
     "empty": "Aucune partie enregistrée.",
     "review": "Analyser",
     "vs": "contre",
@@ -612,7 +610,6 @@
     "exportCount_other": "Exporter le PGN, {{count}} parties"
   },
   "import": {
-    "title": "Importer des parties",
     "chesscom": "chess.com",
     "lichess": "Lichess",
     "pgn": "PGN",

@@ -491,7 +491,6 @@
     "searchExample": "Sicilian, Italian, B20…"
   },
   "lessons": {
-    "title": "Dersler",
     "endgames": "Oyun Sonları",
     "start": "Başla",
     "continue": "Devam et",
@@ -521,7 +520,7 @@
     }
   },
   "analysis": {
-    "title": "Analiz tahtası",
+    "title": "Analiz",
     "lines": "Varyantlar",
     "editor": "Tahta editörü",
     "loadFen": "FEN Yükle",
@@ -566,7 +565,6 @@
     "showThreat": "Tehdidi göster"
   },
   "games": {
-    "title": "Oyunların",
     "empty": "Henüz kayıtlı oyun yok.",
     "review": "İncele",
     "vs": "vs",
@@ -612,7 +610,6 @@
     "exportCount_other": "PGN'yi dışa aktar, {{count}} oyun"
   },
   "import": {
-    "title": "Oyunları içe aktar",
     "chesscom": "chess.com",
     "lichess": "Lichess",
     "pgn": "PGN",

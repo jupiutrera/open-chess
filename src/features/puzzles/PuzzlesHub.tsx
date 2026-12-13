@@ -2,9 +2,9 @@ import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { Timer, Infinity as InfinityIcon, CaretRight, CheckCircle, XCircle, Fire, Target } from '@phosphor-icons/react'
+import { Timer, Infinity as InfinityIcon, CheckCircle, XCircle, Fire, Target } from '@phosphor-icons/react'
 import { AppIcon } from '../../ui/AppIcon'
-import { LinkCard, PageHeader, Panel, SkeletonText } from '../../ui/kit'
+import { LinkCard, PageHeader, Panel, RowChevron, SectionTitle, ShowMore, SkeletonText } from '../../ui/kit'
 import { db, kvGet, type PuzzleAttemptRow } from '../../db/db'
 import { getPuzzleRating, solvedRun, THEME_GROUPS } from './puzzlesData'
 import { forToday, mistakePuzzles } from './mistakes'
@@ -28,7 +28,7 @@ function ModeRow({ to, icon, title, sub, aside }: { to: string; icon: ReactNode;
         <span className="block text-sm text-fg-2">{sub}</span>
       </span>
       {aside}
-      <CaretRight size={20} className="shrink-0 text-fg-3" />
+      <RowChevron />
     </LinkCard>
   )
 }
@@ -116,7 +116,7 @@ export default function PuzzlesHub() {
         />
 
         <Panel className="p-4">
-          <h2 className="mb-3 text-lg font-bold">{t('puzzles.modes')}</h2>
+          <SectionTitle className="mb-3">{t('puzzles.modes')}</SectionTitle>
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
             {modes.map((m) => (
               <Link key={m.mode} to={`/puzzles/rush/${m.mode}`} className="btn h-auto flex-col gap-1 px-2 py-3 text-center">
@@ -151,7 +151,7 @@ export default function PuzzlesHub() {
           aside={
             dailyToday === undefined ? undefined : dailyToday ? (
               <span className="flex shrink-0 items-center gap-1 text-sm font-semibold text-fg">
-                <CheckCircle size={18} weight="fill" className="text-accent" aria-hidden /> {t('puzzles.dailyDone')}
+                <CheckCircle size={18} weight="fill" className="text-accent-mark" aria-hidden /> {t('puzzles.dailyDone')}
               </span>
             ) : (
               <span className="shrink-0 text-sm font-semibold text-fg-2">{t('puzzles.dailyTodo')}</span>
@@ -160,15 +160,15 @@ export default function PuzzlesHub() {
         />
 
         {rows.length > 0 && (
-          <Panel className="p-5">
-            <h2 className="mb-2 text-lg font-bold">{t('puzzles.history')}</h2>
-            <ul className="divide-y divide-line">
+          <Panel className="overflow-hidden">
+            <SectionTitle className="px-4 pt-4 pb-2">{t('puzzles.history')}</SectionTitle>
+            <ul className="divide-y divide-line px-4">
               {rows.map((a, i) => {
                 const delta = change(i)
                 return (
                   <li key={a.id} className="flex items-center gap-3 py-2.5">
                     {a.solved ? (
-                      <CheckCircle size={20} weight="fill" className="shrink-0 text-accent" role="img" aria-label={t('puzzles.solved')} />
+                      <CheckCircle size={20} weight="fill" className="shrink-0 text-accent-mark" role="img" aria-label={t('puzzles.solved')} />
                     ) : (
                       <XCircle size={20} weight="fill" className="shrink-0 text-danger" role="img" aria-label={t('puzzles.failed')} />
                     )}
@@ -198,15 +198,15 @@ export default function PuzzlesHub() {
               })}
             </ul>
             {(recent?.length ?? 0) > HISTORY_SHORT && (
-              <button className="btn btn-ghost mt-2" aria-expanded={more} onClick={() => setMore((m) => !m)}>
+              <ShowMore expanded={more} onClick={() => setMore((m) => !m)}>
                 {more ? t('puzzles.historyLess') : t('puzzles.historyMore')}
-              </button>
+              </ShowMore>
             )}
           </Panel>
         )}
 
-        <Panel className="p-5">
-          <h2 className="mb-4 text-lg font-bold">{t('puzzles.themes')}</h2>
+        <Panel className="p-4">
+          <SectionTitle className="mb-4">{t('puzzles.themes')}</SectionTitle>
           <div className="grid gap-5">
             {THEME_GROUPS.map((g) => (
               <div key={g.id}>

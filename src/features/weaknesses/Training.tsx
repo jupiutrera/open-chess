@@ -2,8 +2,8 @@ import { useEffect, useMemo } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { ArrowsClockwise, CaretRight, CheckCircle, Target, TrendDown, TrendUp } from '@phosphor-icons/react'
-import { PageHeader, Panel, ProgressBar, SkeletonText } from '../../ui/kit'
+import { ArrowsClockwise, CheckCircle, Target, TrendDown, TrendUp } from '@phosphor-icons/react'
+import { EmptyState, PageHeader, Panel, ProgressBar, RowChevron, SectionTitle, SkeletonText } from '../../ui/kit'
 import { db, kvGet, kvSet } from '../../db/db'
 import { reviewedUserGames } from '../../db/games'
 import { dayFromKey, fmtDecimal, localDay } from '../../i18n/format'
@@ -41,17 +41,15 @@ export default function Training() {
             <SkeletonText width="80%" />
           </Panel>
         ) : !ready ? (
-          <Panel className="flex flex-col items-start gap-3 p-5">
-            <Target size={36} weight="duotone" className="text-accent" />
-            <p className="text-fg-2">{t('training.empty', { count: MIN_GAMES })}</p>
-            <div className="flex flex-wrap gap-2">
+          <Panel>
+            <EmptyState icon={<Target size={28} weight="bold" />} text={t('training.empty', { count: MIN_GAMES })}>
               <Link to="/games" className="btn btn-primary">
                 {t('training.toGames')}
               </Link>
               <Link to="/import" className="btn">
                 {t('training.toImport')}
               </Link>
-            </div>
+            </EmptyState>
           </Panel>
         ) : (
           <>
@@ -76,9 +74,11 @@ function Weaknesses({ profile }: { profile: Profile }) {
   const date = new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'short' })
   return (
     <section>
-      <h2 className="mb-2 text-lg font-extrabold">{t('training.weakTitle')}</h2>
+      <SectionTitle className="mb-2">{t('training.weakTitle')}</SectionTitle>
       {profile.weaknesses.length === 0 ? (
-        <Panel className="p-4 text-fg-2">{t('training.noThemes')}</Panel>
+        <Panel>
+          <EmptyState text={t('training.noThemes')} />
+        </Panel>
       ) : (
         <div className="grid gap-3 sm:grid-cols-3">
           {profile.weaknesses.map((w, i) => (
@@ -115,7 +115,7 @@ function Trend({ recent, before }: NonNullable<Profile['trend']>) {
   const better = recent.per100 < before.per100
   const Icon = better ? TrendDown : TrendUp
   return (
-    <p className={`mt-3 flex items-center gap-2 text-ui ${better ? 'text-accent' : 'text-danger'}`}>
+    <p className={`mt-3 flex items-center gap-2 text-ui ${better ? 'text-win-text' : 'text-loss-text'}`}>
       <Icon size={20} weight="bold" className="shrink-0" />
       {t(better ? 'training.trendBetter' : 'training.trendWorse', { games: TREND_GAMES, recent: fmtDecimal(recent.per100), before: fmtDecimal(before.per100) })}
     </p>
@@ -130,7 +130,7 @@ function RecentForm({ form }: { form: Form }) {
   const Icon = change !== null && change > 0 ? TrendUp : TrendDown
   return (
     <section>
-      <h2 className="mb-2 text-lg font-extrabold">{t('training.formTitle')}</h2>
+      <SectionTitle className="mb-2">{t('training.formTitle')}</SectionTitle>
       <Panel className="p-4">
         <div className="flex items-baseline gap-3">
           <span className="tabular text-2xl font-extrabold leading-none">{figure(form.recent)}</span>
@@ -143,7 +143,7 @@ function RecentForm({ form }: { form: Form }) {
         ) : change === 0 ? (
           <p className="mt-3 text-ui text-fg-2">{t('training.formSame')}</p>
         ) : (
-          <p className={`mt-3 flex items-center gap-2 text-ui ${change < 0 ? 'text-accent' : 'text-danger'}`}>
+          <p className={`mt-3 flex items-center gap-2 text-ui ${change < 0 ? 'text-win-text' : 'text-loss-text'}`}>
             <Icon size={20} weight="bold" className="shrink-0" />
             {t(change < 0 ? 'training.formBetter' : 'training.formWorse', { diff: fmtDecimal(Math.abs(change)) })}
           </p>
@@ -176,7 +176,7 @@ function Plan({ plan, onRedo }: { plan: WeeklyPlan; onRedo: () => void }) {
   return (
     <section>
       <div className="mb-2 flex items-center justify-between gap-2">
-        <h2 className="text-lg font-extrabold">{t('training.planTitle')}</h2>
+        <SectionTitle>{t('training.planTitle')}</SectionTitle>
         <button className="btn btn-ghost min-h-9 px-2 text-ui" onClick={onRedo}>
           <ArrowsClockwise size={18} weight="bold" /> {t('training.regenerate')}
         </button>
@@ -189,7 +189,7 @@ function Plan({ plan, onRedo }: { plan: WeeklyPlan; onRedo: () => void }) {
             <Link
               key={d.day}
               to={d.theme === 'mistakes' ? '/puzzles/mistakes' : `/puzzles/rated?theme=${d.theme}`}
-              className={`flex items-center gap-3 px-4 py-3 transition-colors duration-150 hover:bg-raise ${isToday ? 'bg-raise' : ''}`}
+              className={`row-link flex items-center gap-3 px-4 py-3 hover:bg-raise ${isToday ? 'bg-raise' : ''}`}
               aria-current={isToday ? 'date' : undefined}
             >
               <span className="w-24 shrink-0 text-sm font-semibold capitalize text-fg-3">
@@ -197,11 +197,11 @@ function Plan({ plan, onRedo }: { plan: WeeklyPlan; onRedo: () => void }) {
               </span>
               <span className="min-w-0 flex-1 truncate font-bold">{label(d)}</span>
               {done >= d.count ? (
-                <CheckCircle size={22} weight="fill" className="shrink-0 text-accent" aria-label={t('training.dayDone')} />
+                <CheckCircle size={22} weight="fill" className="shrink-0 text-accent-mark" role="img" aria-label={t('training.dayDone')} />
               ) : (
                 <span className="tabular shrink-0 text-sm text-fg-3">{t('training.progress', { done, count: d.count })}</span>
               )}
-              <CaretRight size={18} className="shrink-0 text-fg-3" />
+              <RowChevron />
             </Link>
           )
         })}
@@ -215,7 +215,7 @@ function Phases({ profile }: { profile: Profile }) {
   const max = Math.max(1, ...PHASES.map((p) => profile.byPhase[p].per100))
   return (
     <Panel className="p-4">
-      <h2 className="mb-1 font-extrabold">{t('training.phaseTitle')}</h2>
+      <SectionTitle className="mb-1">{t('training.phaseTitle')}</SectionTitle>
       <p className="mb-3 text-sm text-fg-3">{t('training.per100')}</p>
       <div className="space-y-2.5">
         {PHASES.map((p) => {
@@ -239,7 +239,7 @@ function Openings({ profile }: { profile: Profile }) {
   const { t } = useTranslation()
   return (
     <Panel className="p-4">
-      <h2 className="mb-1 font-extrabold">{t('training.openingTitle')}</h2>
+      <SectionTitle className="mb-1">{t('training.openingTitle')}</SectionTitle>
       <p className="mb-3 text-sm text-fg-3">{t('training.per100')}</p>
       {profile.byOpening.length === 0 ? (
         <p className="text-ui text-fg-2">{t('training.noOpenings')}</p>
