@@ -81,6 +81,8 @@ export interface VariantBoardProps {
   checked?: string[]
   /** squares the variant's goal is about */
   marks?: string[]
+  /** squares tinted by name, as on the standard board: 'right', 'wrong' */
+  highlights?: Map<string, string>
   /** the move the user has made, with its promotion already chosen */
   onMove?: (move: VariantMove) => void
   /** finished game: marks both royal pieces with the outcome */
@@ -156,6 +158,7 @@ export const VariantBoard = memo(function VariantBoard({
   slide: slideIn = false,
   checked,
   marks,
+  highlights,
   onMove,
   outcome,
   premoves,
@@ -415,6 +418,7 @@ export const VariantBoard = memo(function VariantBoard({
         selected === sq ? 'sel' : '',
         checked?.includes(sq) ? 'check' : '',
         marks?.includes(sq) ? 'mark' : '',
+        highlights?.get(sq) ?? '',
         queued.has(sq) ? 'premove' : '',
       ]
       const sliding = slide && slideFrom && sq === slide[1]

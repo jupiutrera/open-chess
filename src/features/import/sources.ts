@@ -1,6 +1,10 @@
 import { Chess } from 'chess.js'
 import { db, put, type GameRow } from '../../db/db'
 import { openingName } from '../../db/games'
+import { pgnHeaders } from '../variants/pgn'
+import { pgnVariant, readVariantPgn, type VariantPgn } from '../variants/pgnImport'
+import type { Variant } from '../variants/catalog'
+import { loadRules, type Rules } from '../variants/rules'
 
 export interface RemoteGame {
   externalId: string
@@ -345,7 +349,9 @@ const PGN_CHUNK = 50
 /**
  * Stores every valid game of a PGN file, keeping its text as written (variations,
  * comments, NAGs). Games already imported are returned but not stored again
- * (`existing` counts them); `failed` counts unreadable ones.
+ * (`existing` counts them); `failed` counts unreadable ones. A game whose Variant tag names
+ * one of the app's variants is read with that variant's rules and stored as such; one of a
+ * variant the app does not have is unreadable, not standard chess.
  */
 export async function importPgnText(text: string, opts: PgnImportOptions = {}): Promise<{ rows: GameRow[]; existing: number; failed: number }> {
   const out: GameRow[] = []
@@ -365,6 +371,12 @@ export async function importPgnText(text: string, opts: PgnImportOptions = {}): 
     }
     pending.clear()
   }
+  /** the variants' rules, loaded when the first variant game turns up; null when they did not load */
+  let rules: Promise<Rules | null> | undefined
+  const readVariant = async (pgn: string, variant: Variant): Promise<VariantPgn | null> => {
+    const loaded = await (rules ??= loadRules().catch(() => null))
+    return loaded && readVariantPgn(pgn, variant, loaded)
+  }
   for (let i = 0; i < texts.length; i++) {
     if (i && i % PGN_CHUNK === 0) {
       await flush()
@@ -372,19 +384,35 @@ export async function importPgnText(text: string, opts: PgnImportOptions = {}): 
       await new Promise((r) => setTimeout(r, 0))
     }
     const pgn = texts[i]
-    const c = new Chess()
-    try {
-      c.loadPgn(pgn)
-    } catch {
+    const kind = pgnVariant(pgn)
+    let h: Record<string, string | undefined>
+    let moves: string[]
+    let chess: Chess | undefined
+    let variant: Pick<GameRow, 'variant' | 'moves' | 'startFen'> | undefined
+    if (kind === 'standard') {
+      chess = new Chess()
+      try {
+        chess.loadPgn(pgn)
+      } catch {
+        failed++
+        continue
+      }
+      h = chess.getHeaders()
+      moves = chess.history()
+    } else {
+      const read = kind === 'unknown' ? null : await readVariant(pgn, kind)
+      if (!read || kind === 'unknown') {
+        failed++
+        continue
+      }
+      h = Object.fromEntries(pgnHeaders(pgn))
+      moves = read.sans
+      variant = { variant: kind.id, moves: read.moves, startFen: read.startFen }
+    }
+    if (!moves.length) {
       failed++
       continue
     }
-    if (!c.history().length) {
-      failed++
-      continue
-    }
-    const h = c.getHeaders()
-    const moves = c.history()
     const identity = pgnIdentity(h, moves)
     const externalId = `pgn:${hash64(identity)}`
     if (added.has(externalId)) continue
@@ -410,7 +438,9 @@ export async function importPgnText(text: string, opts: PgnImportOptions = {}): 
       timeControl: tc && tc !== '-' && tc !== '?' ? chesscomTimeControl(tc) : undefined,
       // no usable date at all: the import time keeps it sortable among recent games
       date: pgnDate(h) ?? Date.now(),
-      opening: await openingName(c),
+      // the openings book is standard chess
+      opening: chess && (await openingName(chess)),
+      ...variant,
       updatedAt: 0, // stamped in flush()
     }
     pending.set(externalId, row)

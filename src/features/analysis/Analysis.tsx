@@ -8,7 +8,7 @@ import {
   PencilSimple,
   Copy,
   UploadSimple,
-  Cpu,
+  MagnifyingGlass,
   Robot,
   WarningCircle,
 } from '@phosphor-icons/react'
@@ -23,11 +23,12 @@ import { useGame } from '../../chess/useGame'
 import { fenTurn, gameResultText, moveNumbering, normalizeFen, parseUci, positionProblem, uciLineToSan } from '../../chess/util'
 import type { Score } from '../../engine/engine'
 import { useAnalysis } from './useAnalysis'
-import { latestOpening, type Opening } from '../openings/openingsData'
+import { OpeningRow, useOpeningAt } from '../openings/OpeningRow'
 import { Panel, Segmented, Sheet, Toggle, toast } from '../../ui/kit'
 import { BoardEditor } from './BoardEditor'
 import { TablebasePanel } from './TablebasePanel'
-import { EngineLine } from './EngineLine'
+import { EngineLine, LINE_MOVES } from './EngineLine'
+import { pgnVariant } from '../variants/pgnImport'
 import { MoveNav } from './MoveNav'
 import { useAssist } from '../play/useAssist'
 import { customStartFen } from '../play/startPosition'
@@ -71,7 +72,6 @@ export default function Analysis() {
   const [multipv, setMultipv] = useState(3)
   const [editing, setEditing] = useState(false)
   const [loader, setLoader] = useState(false)
-  const [opening, setOpening] = useState<Opening | undefined>()
   const [rateMoves, setRateMoves] = useState(true)
   const [showThreat, setShowThreat] = useState(false)
   // read once, before the save effect below overwrites it
@@ -82,16 +82,25 @@ export default function Analysis() {
     const raw = params.get('fen')
     const fen = raw && normalizeFen(raw)
     const pgn = params.get('pgn')
+    // a game handed over whole (from its review): its moves in SAN from `fen` or the usual start, and the move being looked at
+    const line = params.get('moves')
+    // the board as the sender had it; without it, the side to move sits at the bottom
+    const side = params.get('orientation')
+    const sent = side === 'white' || side === 'black' ? side : null
     try {
       if (pgn) game.loadPgn(pgn)
-      else if (fen) {
-        const problem = positionProblem(fen)
+      else if (fen || line) {
+        const problem = fen ? positionProblem(fen) : null
         if (problem) {
           toast(t(`analysis.illegal.${problem}`), 'error')
           return
         }
-        game.reset(fen)
-        if (fenTurn(fen) === 'b') setOrientation('black')
+        if (line) {
+          game.replay(line.split(' ').filter(Boolean), fen || undefined)
+          const at = Number(params.get('ply'))
+          if (params.has('ply') && Number.isInteger(at)) game.goto(at)
+        } else if (fen) game.reset(fen)
+        setOrientation(sent ?? (!line && fen && fenTurn(fen) === 'b' ? 'black' : 'white'))
       } else if (saved && params === mountParams.current) {
         // only on arrival: a later bare /analysis link keeps the line on screen
         game.replay(saved.moves, saved.startFen)
@@ -114,14 +123,7 @@ export default function Analysis() {
     }
   }, [game.startFen, game.sans, game.ply, orientation])
 
-  // the latest named position up to the viewed ply; stale lookups are dropped
-  useEffect(() => {
-    let alive = true
-    void latestOpening(game.fens.slice(0, game.ply + 1)).then((o) => alive && setOpening(o))
-    return () => {
-      alive = false
-    }
-  }, [game.fens, game.ply])
+  const opening = useOpeningAt(game.fens, game.ply)
 
   const { lines, depth, done } = useAnalysis(game.fen, engineOn, multipv)
   // the rating reuses these lines for the viewed position instead of searching it a second time
@@ -202,8 +204,12 @@ export default function Analysis() {
         side={
           <Panel className="flex flex-col overflow-hidden lg:h-full">
             <div className="flex items-center gap-2 border-b border-line px-4 py-3">
-              <Cpu size={20} weight="bold" className="text-fg-2" />
+              <MagnifyingGlass size={20} weight="bold" className="text-fg-2" />
               <h1 className="text-lg font-extrabold">{t('analysis.title')}</h1>
+              {/* where the review has it: the top corner of the panel */}
+              <button className="btn btn-ghost btn-icon -mr-2 ml-auto" onClick={flip} aria-label={t('common.flip')} title={t('common.flip')}>
+                <ArrowsDownUp size={20} weight="bold" />
+              </button>
             </div>
             <div className="border-b border-line px-4">
               <Toggle checked={engineOn} onChange={setEngineOn} label={`Stockfish${engineOn && depth ? ` · ${t('review.depth', { d: depth })}` : ''}`} />
@@ -222,7 +228,7 @@ export default function Analysis() {
                     <EngineLine
                       key={i}
                       score={l?.score}
-                      sans={l ? uciLineToSan(game.fen, l.pv, 10) : []}
+                      sans={l ? uciLineToSan(game.fen, l.pv, LINE_MOVES) : []}
                       disabled={!l}
                       onClick={() => {
                         if (!l?.pv[0]) return
@@ -251,11 +257,7 @@ export default function Analysis() {
                 game.move(from, to, promotion, true, true)
               }}
             />
-            {opening && (
-              <div className="truncate border-b border-line px-4 py-2 text-sm text-fg-2">
-                <span className="tabular font-bold text-fg-3">{opening.eco}</span> {opening.name}
-              </div>
-            )}
+            <OpeningRow opening={opening} />
             <MoveList
               sans={game.sans}
               ply={game.ply}
@@ -265,9 +267,8 @@ export default function Analysis() {
               startNumber={startNumber}
               className="min-h-[120px] flex-1 py-1"
             />
-            <MoveNav ply={game.ply} total={game.moves.length} goto={game.goto} iconSize={20} />
-            <div className="grid grid-cols-4 gap-2 border-t border-line p-2.5">
-              <ActionButton icon={<ArrowsDownUp size={20} weight="bold" />} label={t('common.flip')} onClick={flip} />
+            <MoveNav ply={game.ply} total={game.moves.length} goto={game.goto} />
+            <div className="grid grid-cols-3 gap-2 border-t border-line p-2.5">
               <ActionButton icon={<PencilSimple size={20} weight="bold" />} label={t('analysis.editorShort')} onClick={() => setEditing(true)} />
               <ActionButton icon={<UploadSimple size={20} weight="bold" />} label={t('analysis.loadPgn')} onClick={() => setLoader(true)} />
               <ActionButton icon={<Copy size={20} weight="bold" />} label={t('analysis.copyPgn')} onClick={() => void copy(game.moves.length ? game.chess.pgn() : game.fen)} />
@@ -399,6 +400,12 @@ function Loader({
         className="btn btn-primary mt-3 w-full"
         onClick={() => {
           try {
+            // this board is Stockfish's: a variant game played through as standard chess would be another game
+            if (pgnVariant(pgnText) !== 'standard') {
+              setPgnError(t('analysis.variantPgn'))
+              document.getElementById('pgn-in')?.focus()
+              return
+            }
             new Chess().loadPgn(pgnText)
             onPgn(pgnText)
           } catch {

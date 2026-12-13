@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import type { TFunction } from 'i18next'
-import { Trophy, Handshake, SmileySad, MagnifyingGlass } from '@phosphor-icons/react'
+import { Trophy, Handshake, SmileySad, ChartLineUp } from '@phosphor-icons/react'
 import { Sheet } from '../../ui/kit'
 import type { GameEnd } from '../../chess/types'
 import { formatResult } from '../../chess/util'
@@ -84,7 +84,8 @@ export function GameOverDialog({
       <div className="mt-4 grid gap-2">
         {onReview && (
           <button className="btn btn-primary btn-lg w-full" onClick={onReview} disabled={!reviewReady}>
-            <MagnifyingGlass size={22} weight="bold" /> {t('play.gameReview')}
+            {/* the review's own icon: the magnifying glass is the analysis board */}
+            <ChartLineUp size={22} weight="bold" /> {t('play.gameReview')}
           </button>
         )}
         <div className="grid grid-cols-2 gap-2">

@@ -534,6 +534,7 @@
     "done": "Listo",
     "invalidFen": "Ese FEN no es una posición válida. Revísalo y pégalo de nuevo.",
     "invalidPgn": "No se pudo leer ese PGN. Comprueba que has pegado la partida entera e inténtalo de nuevo.",
+    "variantPgn": "Esa partida es de una variante y el tablero de análisis es de ajedrez estándar. Añádela desde Importar para revisarla con sus reglas.",
     "editHelp": "Elige una pieza y toca una casilla. Toca una pieza del tablero con la goma para quitarla.",
     "eraser": "Goma",
     "castling": "Enroques",

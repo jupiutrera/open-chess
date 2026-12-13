@@ -534,6 +534,7 @@
     "done": "Done",
     "invalidFen": "That FEN isn't a valid position. Check it and paste it again.",
     "invalidPgn": "Couldn't read that PGN. Check that you pasted the whole game and try again.",
+    "variantPgn": "That game is a variant, and the analysis board is for standard chess. Add it from Import to review it with its own rules.",
     "editHelp": "Pick a piece and tap a square. Tap a piece with the eraser to remove it.",
     "eraser": "Eraser",
     "castling": "Castling",

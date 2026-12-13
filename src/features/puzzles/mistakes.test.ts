@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { cpFor, goodEnough, mistakesFromGame } from './mistakes'
+import { mistakesFromGame } from './mistakes'
 import type { GameRow } from '../../db/db'
 import type { MoveReview } from '../review/classify'
 
@@ -21,28 +21,11 @@ describe('mistakesFromGame', () => {
     expect(rest).toHaveLength(0)
     expect(p).toMatchObject({ id: 'm:g1:6', ply: 6, moves: ['f1c4', 'g8f6'], opponent: 'Bot', quality: 'mistake' })
     expect(p.fen.split(' ')[1]).toBe('w')
+    // what the review knew of the position to solve travels with the puzzle, to grade another answer as the review would
+    expect(p.reviewed.fen.split(' ')[1]).toBe('b')
+    expect(p.reviewed).toMatchObject({ score: { cp: 0 }, lines: [{ pv: ['g8f6'] }] })
   })
   it('ignores games without a review or a known side', () => {
     expect(mistakesFromGame({ pgn: '1. e4 *' } as GameRow)).toEqual([])
-  })
-})
-
-describe('alternative answers', () => {
-  it('reads scores from the solver’s side, mates above any material', () => {
-    expect(cpFor({ cp: 120 }, 'w')).toBe(120)
-    expect(cpFor({ cp: 120 }, 'b')).toBe(-120)
-    expect(cpFor({ mate: 3 }, 'w')).toBeGreaterThan(cpFor({ mate: 5 }, 'w'))
-    expect(cpFor({ mate: -2 }, 'b')).toBeGreaterThan(10_000)
-    expect(cpFor({ mate: -2 }, 'w')).toBeLessThan(-10_000)
-  })
-  it('accepts moves close to the best or still clearly winning', () => {
-    expect(goodEnough(80, 40)).toBe(true)
-    expect(goodEnough(80, 20)).toBe(false)
-    expect(goodEnough(900, 450)).toBe(true)
-    expect(goodEnough(600, 150)).toBe(false)
-  })
-  it('does not take a winning move for a forced mate', () => {
-    expect(goodEnough(99_997, 450)).toBe(false)
-    expect(goodEnough(99_997, 99_995)).toBe(true)
   })
 })

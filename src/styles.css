@@ -935,6 +935,17 @@ cg-board square.right {
 .vsq.check::before {
   background: radial-gradient(ellipse at center, var(--sq-check) 0%, rgba(231, 0, 0, 0.55) 30%, rgba(169, 0, 0, 0) 85%);
 }
+/* an answer marked right or wrong, in the colours of the standard board */
+.vsq.right::before,
+.vsq.wrong::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(129, 182, 76, 0.6);
+}
+.vsq.wrong::before {
+  background: rgba(250, 65, 45, 0.55);
+}
 /* the squares a variant's goal is about (the hill) */
 .vsq.mark::after {
   content: '';
