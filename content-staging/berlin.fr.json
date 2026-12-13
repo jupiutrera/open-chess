@@ -1,176 +1,176 @@
 {
-  "lessons": {
-    "berlin-setup": {
-      "title": "Construisez le Mur de Berlin",
-      "intro": "Jouez la Berlin à la main : contre-attaquez e4, acceptez le final sans dames, et apprenez les deux branches anti-final importantes que les Blancs utilisent pour l’éviter.",
-      "steps": [
-        "Voici le final du Mur de Berlin, pas de dames, pions c doublés.",
-        "Jouez le Mur de Berlin contre la ligne principale 5.d4.",
-        "Maintenant de mémoire. Même contre-attaque, même final sans dames, sans flèches.",
-        "Les Blancs choisissent 5.Te1 pour éviter le final.",
-        "La Berlin Ouverte de mémoire, reculez, bloquez la colonne, échangez.",
-        "Les Blancs jouent 4.d4 immédiatement.",
-        "Vous avez construit la Berlin de trois façons."
-      ],
-      "notes": {
-        "1": {
-          "1": "Rencontrez e4 au centre. La Berlin commence avec une symétrie classique, pas avec une défense passive.",
-          "3": "Développez et défendez e5. Le cavalier donne aussi aux Blancs la cible Ruy Lopez en c6.",
-          "5": "Contre-attaquez e4 immédiatement. C’est la Berlin : vous questionnez le centre des Blancs au lieu de dépenser un coup en …a6.",
-          "7": "Prenez le pion. Les Blancs ont roqué, donc le clouage de la colonne e est gérable et le centre doit faire ses preuves.",
-          "9": "Reculez en d6 avec tempo sur le fou.",
-          "11": "Recapturez vers le centre. Vous acceptez les pions c doublés et gardez la paire de fous comme compensation à long terme.",
-          "13": "Centralisez le cavalier en f5. Il contrôle des cases clés et garde le pion e5 des Blancs sous observation.",
-          "15": "Recapturez avec le roi. Perdre le roque est sûr ici parce que les dames viennent de quitter l’échiquier.",
-          "17": "Développez le fou et préparez la route du roi. Le final est un concours de manœuvres, pas une course au mat."
-        },
-        "2": {
-          "1": "Rencontrez e4 au centre. La Berlin commence avec une symétrie classique, pas avec une défense passive.",
-          "3": "Développez et défendez e5. Le cavalier donne aussi aux Blancs la cible Ruy Lopez en c6.",
-          "5": "Contre-attaquez e4 immédiatement. C’est la Berlin : vous questionnez le centre des Blancs au lieu de dépenser un coup en …a6.",
-          "7": "Prenez le pion. Les Blancs ont roqué, donc le clouage de la colonne e est gérable et le centre doit faire ses preuves.",
-          "9": "Reculez en d6 avec tempo sur le fou.",
-          "11": "Recapturez vers le centre. Vous acceptez les pions c doublés et gardez la paire de fous comme compensation à long terme.",
-          "13": "Centralisez le cavalier en f5. Il contrôle des cases clés et garde le pion e5 des Blancs sous observation.",
-          "15": "Recapturez avec le roi. Perdre le roque est sûr ici parce que les dames viennent de quitter l’échiquier.",
-          "17": "Développez le fou et préparez la route du roi. Le final est un concours de manœuvres, pas une course au mat."
-        },
-        "3": {
-          "1": "Prenez le centre d’abord. La Berlin commence toujours par un développement classique.",
-          "3": "Défendez e5 tout en développant le cavalier de dame.",
-          "5": "Attaquez e4 avant que les Blancs ne puissent le protéger confortablement.",
-          "7": "Acceptez le pion. La Berlin Ouverte demande aux Blancs de prouver que la colonne e compte plus que le centre.",
-          "9": "Reculez le cavalier exposé. Il attaque le fou et garde votre roi hors des clouages durables.",
-          "11": "Bloquez la colonne e et terminez la coque côté roi. La sécurité vient avant de récupérer du matériel.",
-          "13": "Capturez le cavalier quand il est offert. Vous simplifiez pendant que la tour des Blancs occupe la colonne ouverte.",
-          "15": "Roquez hors du clouage. Le roi quitte la colonne avant que les Blancs ne puissent y construire de la pression.",
-          "17": "Attaquez la tour avec …Ff6. Les Noirs sont entièrement développés et n’ont plus à défendre passivement."
-        },
-        "4": {
-          "1": "Prenez le centre d’abord. La Berlin commence toujours par un développement classique.",
-          "3": "Défendez e5 tout en développant le cavalier de dame.",
-          "5": "Attaquez e4 avant que les Blancs ne puissent le protéger confortablement.",
-          "7": "Acceptez le pion. La Berlin Ouverte demande aux Blancs de prouver que la colonne e compte plus que le centre.",
-          "9": "Reculez le cavalier exposé. Il attaque le fou et garde votre roi hors des clouages durables.",
-          "11": "Bloquez la colonne e et terminez la coque côté roi. La sécurité vient avant de récupérer du matériel.",
-          "13": "Capturez le cavalier quand il est offert. Vous simplifiez pendant que la tour des Blancs occupe la colonne ouverte.",
-          "15": "Roquez hors du clouage. Le roi quitte la colonne avant que les Blancs ne puissent y construire de la pression.",
-          "17": "Attaquez la tour avec …Ff6. Les Noirs sont entièrement développés et n’ont plus à défendre passivement."
-        },
-        "5": {
-          "1": "Rencontrez e4 symétriquement. La branche d4 immédiate commence toujours par le centre classique.",
-          "3": "Développez et défendez e5 avant que les Blancs n’accélèrent le combat central.",
-          "5": "Attaquez e4. Même quand les Blancs choisissent un d4 immédiat, le cavalier berlinois est votre contre-coup.",
-          "7": "Capturez le pion d4 avec le cavalier. Cette contre-attaque tactique est la réponse recommandée par Roiz.",
-          "9": "Jouez …c6 avant de recapturer. Le fou est attaqué d’abord, donc les Blancs ne peuvent pas simplement garder la pièce supplémentaire.",
-          "11": "Maintenant recapturez en d4. Le matériel est égal et votre masse de pions centrale devient la nouvelle question.",
-          "13": "Répliquez avec …d5. Le pion attaque le fou et empêche les Blancs de consolider le centre.",
-          "15": "Recapturez avec le pion c et gardez deux pions centraux connectés.",
-          "17": "Développez le fou pour que le roi puisse enfin quitter le centre.",
-          "19": "Roquez. Vos pions centraux sont larges, mais le roi doit être en sécurité avant qu’ils n’avancent davantage."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Les Blancs revendiquent le centre et ouvrent des lignes pour la dame et le fou ; votre réponse doit partager le centre immédiatement.",
-          "2": "Les Blancs développent et attaquent e5, donc votre cavalier défend le pion tout en se développant.",
-          "4": "Le fou Ruy Lopez met la pression sur c6 et indirectement e5 ; la Berlin ignore la menace et contre-attaque e4.",
-          "6": "Les Blancs roquent et laissent e4 en prise, invitant la Berlin Ouverte plutôt que de défendre passivement.",
-          "8": "Les Blancs défient le cavalier et ouvrent le centre ; …Cd6 garde la pièce en sécurité sans tomber dans le clouage de la colonne e.",
-          "10": "Les Blancs échangent fou contre cavalier pour endommager votre structure à la dame ; en retour vous recevez la paire de fous.",
-          "12": "Les Blancs récupèrent le pion central et fixent un coin conquérant d’espace en e5.",
-          "14": "Les Blancs forcent l’échange des dames. L’enjeu est structurel : votre roi perd le roque, pas sa vie.",
-          "16": "Les Blancs développent vers le centre et préparent une pression de tour ; votre fou quitte enfin sa case d’origine."
-        },
-        "2": {
-          "0": "Les Blancs revendiquent le centre et ouvrent des lignes pour la dame et le fou ; votre réponse doit partager le centre immédiatement.",
-          "2": "Les Blancs développent et attaquent e5, donc votre cavalier défend le pion tout en se développant.",
-          "4": "Le fou Ruy Lopez met la pression sur c6 et indirectement e5 ; la Berlin ignore la menace et contre-attaque e4.",
-          "6": "Les Blancs roquent et laissent e4 en prise, invitant la Berlin Ouverte plutôt que de défendre passivement.",
-          "8": "Les Blancs défient le cavalier et ouvrent le centre ; …Cd6 garde la pièce en sécurité sans tomber dans le clouage de la colonne e.",
-          "10": "Les Blancs échangent fou contre cavalier pour endommager votre structure à la dame ; en retour vous recevez la paire de fous.",
-          "12": "Les Blancs récupèrent le pion central et fixent un coin conquérant d’espace en e5.",
-          "14": "Les Blancs forcent l’échange des dames. L’enjeu est structurel : votre roi perd le roque, pas sa vie.",
-          "16": "Les Blancs développent vers le centre et préparent une pression de tour ; votre fou quitte enfin sa case d’origine."
-        },
-        "3": {
-          "0": "Les Blancs prennent l’espace central ; votre réponse doit le défier immédiatement.",
-          "2": "Les Blancs attaquent e5 et développent le cavalier du roi.",
-          "4": "Les Blancs utilisent le clouage Ruy Lopez, mais votre cavalier attaque toujours e4.",
-          "6": "Les Blancs roquent et invitent la capture en e4.",
-          "8": "Les Blancs choisissent Te1 pour éviter le final et mettre une pression immédiate sur le cavalier exposé.",
-          "10": "Les Blancs gagnent le pion e5 et ouvrent la colonne contre votre roi ; …Fe7 bloque la tactique.",
-          "12": "Les Blancs préservent le fou en le ramenant à la maison, concédant du temps pour garder la pièce.",
-          "14": "Les Blancs recapturent avec la tour et la centralisent, mais la tour peut devenir une cible.",
-          "16": "Les Blancs revendiquent le centre avec d4 ; votre fou utilise immédiatement la nouvelle cible en e5."
-        },
-        "4": {
-          "0": "Les Blancs prennent l’espace central ; votre réponse doit le défier immédiatement.",
-          "2": "Les Blancs attaquent e5 et développent le cavalier du roi.",
-          "4": "Les Blancs utilisent le clouage Ruy Lopez, mais votre cavalier attaque toujours e4.",
-          "6": "Les Blancs roquent et invitent la capture en e4.",
-          "8": "Les Blancs choisissent Te1 pour éviter le final et mettre une pression immédiate sur le cavalier exposé.",
-          "10": "Les Blancs gagnent le pion e5 et ouvrent la colonne contre votre roi ; …Fe7 bloque la tactique.",
-          "12": "Les Blancs préservent le fou en le ramenant à la maison, concédant du temps pour garder la pièce.",
-          "14": "Les Blancs recapturent avec la tour et la centralisent, mais la tour peut devenir une cible.",
-          "16": "Les Blancs revendiquent le centre avec d4 ; votre fou utilise immédiatement la nouvelle cible en e5."
-        },
-        "5": {
-          "0": "Les Blancs prennent le centre et demandent comment vous répondrez.",
-          "2": "Les Blancs développent tout en attaquant e5.",
-          "4": "Les Blancs clouent le défenseur de e5 avec le fou Ruy Lopez.",
-          "6": "Les Blancs jouent d4 immédiatement, espérant que l’ouverture devienne un exercice de saisie de pions.",
-          "8": "Les Blancs capturent votre cavalier et espèrent rester une pièce devant ; …c6 attaque le fou avant qu’il ne s’échappe.",
-          "10": "Les Blancs sauvent le fou activement, mais doivent surveiller le cavalier en d4 et la tension centrale.",
-          "12": "Les Blancs roquent avant de résoudre le centre ; votre contre-attaque …d5 arrive immédiatement.",
-          "14": "Les Blancs échangent en d5 pour réduire la masse centrale.",
-          "16": "Les Blancs reculent le fou et le préservent, vous concédant un large centre.",
-          "18": "Les Blancs utilisent la colonne e avant votre roque ; terminez le développement sans paniquer."
-        }
-      }
+ "lessons": {
+  "berlin-setup": {
+   "title": "Construisez le Mur de Berlin",
+   "intro": "Jouez la Berlin à la main : contre-attaquez e4, acceptez le final sans dames, et apprenez les deux branches anti-final importantes que les Blancs utilisent pour l’éviter.",
+   "steps": [
+    "Voici le final du Mur de Berlin, pas de dames, pions c doublés.",
+    "Jouez le Mur de Berlin contre la ligne principale 5.d4.",
+    "Maintenant de mémoire. Même contre-attaque, même final sans dames, sans flèches.",
+    "Les Blancs choisissent 5.Te1 pour éviter le final.",
+    "La Berlin Ouverte de mémoire, reculez, bloquez la colonne, échangez.",
+    "Les Blancs jouent 4.d4 immédiatement.",
+    "Vous avez construit la Berlin de trois façons."
+   ],
+   "notes": {
+    "1": {
+     "1": "Rencontrez e4 au centre. La Berlin commence avec une symétrie classique, pas avec une défense passive.",
+     "3": "Développez et défendez e5. Le cavalier donne aussi aux Blancs la cible Ruy Lopez en c6.",
+     "5": "Contre-attaquez e4 immédiatement. C’est la Berlin : vous questionnez le centre des Blancs au lieu de dépenser un coup en …a6.",
+     "7": "Prenez le pion. Les Blancs ont roqué, donc le clouage de la colonne e est gérable et le centre doit faire ses preuves.",
+     "9": "Reculez en d6 avec tempo sur le fou.",
+     "11": "Recapturez vers le centre. Vous acceptez les pions c doublés et gardez la paire de fous comme compensation à long terme.",
+     "13": "Centralisez le cavalier en f5. Il contrôle des cases clés et garde le pion e5 des Blancs sous observation.",
+     "15": "Recapturez avec le roi. Perdre le roque est sûr ici parce que les dames viennent de quitter l’échiquier.",
+     "17": "Développez le fou et préparez la route du roi. Le final est un concours de manœuvres, pas une course au mat."
     },
-    "berlin-1": {
-      "title": "Tenez le final berlinois",
-      "intro": "Le Mur n’est pas un tour. C’est une structure de final : comprenez la paire de fous, les routes du roi, la retenue côté roi et la rupture libératrice …c5.",
-      "steps": [
-        "Les atouts des Blancs sont visibles, le coin e5.",
-        "Choisissez le calme coup de roi.",
-        "Retenez maintenant la majorité côté roi.",
-        "Les pions c doublés ne sont pas du bois mort.",
-        "Utilisez la rupture cachée dans les pions doublés.",
-        "…c5 ! est la raison pour laquelle le pion c6 compte."
-      ],
-      "why": {
-        "1": "…Re8 ! est le point de la branche : le roi s’écarte sans céder le centre. Les coups de panique ou une défense passive aident seulement les Blancs à relier la pression de la tour avec Cc3 et Af4.",
-        "2": "…h5 ! est un coup structurel, pas un réflexe affaiblissant. Il rend g4 plus dur, fixe le contrôle des cases sombres et donne aux Noirs le temps de coordonner les fous avant que la tempête de pions n’existe.",
-        "4": "…c5 ! est la raison pour laquelle le pion c6 compte."
-      }
+    "2": {
+     "1": "Rencontrez e4 au centre. La Berlin commence avec une symétrie classique, pas avec une défense passive.",
+     "3": "Développez et défendez e5. Le cavalier donne aussi aux Blancs la cible Ruy Lopez en c6.",
+     "5": "Contre-attaquez e4 immédiatement. C’est la Berlin : vous questionnez le centre des Blancs au lieu de dépenser un coup en …a6.",
+     "7": "Prenez le pion. Les Blancs ont roqué, donc le clouage de la colonne e est gérable et le centre doit faire ses preuves.",
+     "9": "Reculez en d6 avec tempo sur le fou.",
+     "11": "Recapturez vers le centre. Vous acceptez les pions c doublés et gardez la paire de fous comme compensation à long terme.",
+     "13": "Centralisez le cavalier en f5. Il contrôle des cases clés et garde le pion e5 des Blancs sous observation.",
+     "15": "Recapturez avec le roi. Perdre le roque est sûr ici parce que les dames viennent de quitter l’échiquier.",
+     "17": "Développez le fou et préparez la route du roi. Le final est un concours de manœuvres, pas une course au mat."
     },
-    "berlin-2": {
-      "title": "Pièges berlinois et réfutations tactiques",
-      "intro": "La Berlin est solide, pas édentée. Ces motifs Roiz punissent la cupidité d’ordre de coups des Blancs : le dxe5 prématuré, la sortie de dame De2, et une tour qui grimpe trop loin côté dame.",
-      "steps": [
-        "Après 6.dxe5 Cxb5 7.a4 d6 8.Te1 ?",
-        "Exploitez le Te1 prématuré. Gagnez le pion e5 proprement.",
-        "Le 5.De2 des Blancs attaque le cavalier tout en défendant e4.",
-        "Reculez le cavalier, puis frappez la dame blanche après Cxe5.",
-        "Trouvez la case qui ignore la menace et envahit.",
-        "La tour des Blancs a atteint a7 dans le final du Mur.",
-        "Acculez la tour a7.",
-        "…Rd7 ! améliore d’abord le roi et couvre le septième rang."
-      ],
-      "why": {
-        "1": "…Cbd4! attaque le cavalier en f3. Si les Blancs échangent, …dxe5 élimine le pion avancé avec le pion d.",
-        "3": "…Cg5 !? garde la pièce active. Après Cxe5, …Cd4 ! attaque la dame et force les Blancs à dépenser un autre tempo ; les Noirs récupèrent le pion avec développement et influence centrale.",
-        "4": "…Cc2 ! est le point tactique.",
-        "6": "…Rd7! améliore d'abord le roi et couvre la septième rangée. Après un coup neutre comme Cc3, …Rc8 scelle le coin."
-      }
+    "3": {
+     "1": "Prenez le centre d’abord. La Berlin commence toujours par un développement classique.",
+     "3": "Défendez e5 tout en développant le cavalier de dame.",
+     "5": "Attaquez e4 avant que les Blancs ne puissent le protéger confortablement.",
+     "7": "Acceptez le pion. La Berlin Ouverte demande aux Blancs de prouver que la colonne e compte plus que le centre.",
+     "9": "Reculez le cavalier exposé. Il attaque le fou et garde votre roi hors des clouages durables.",
+     "11": "Bloquez la colonne e et terminez la coque côté roi. La sécurité vient avant de récupérer du matériel.",
+     "13": "Capturez le cavalier quand il est offert. Vous simplifiez pendant que la tour des Blancs occupe la colonne ouverte.",
+     "15": "Roquez hors du clouage. Le roi quitte la colonne avant que les Blancs ne puissent y construire de la pression.",
+     "17": "Attaquez la tour avec …Ff6. Les Noirs sont entièrement développés et n’ont plus à défendre passivement."
+    },
+    "4": {
+     "1": "Prenez le centre d’abord. La Berlin commence toujours par un développement classique.",
+     "3": "Défendez e5 tout en développant le cavalier de dame.",
+     "5": "Attaquez e4 avant que les Blancs ne puissent le protéger confortablement.",
+     "7": "Acceptez le pion. La Berlin Ouverte demande aux Blancs de prouver que la colonne e compte plus que le centre.",
+     "9": "Reculez le cavalier exposé. Il attaque le fou et garde votre roi hors des clouages durables.",
+     "11": "Bloquez la colonne e et terminez la coque côté roi. La sécurité vient avant de récupérer du matériel.",
+     "13": "Capturez le cavalier quand il est offert. Vous simplifiez pendant que la tour des Blancs occupe la colonne ouverte.",
+     "15": "Roquez hors du clouage. Le roi quitte la colonne avant que les Blancs ne puissent y construire de la pression.",
+     "17": "Attaquez la tour avec …Ff6. Les Noirs sont entièrement développés et n’ont plus à défendre passivement."
+    },
+    "5": {
+     "1": "Rencontrez e4 symétriquement. La branche d4 immédiate commence toujours par le centre classique.",
+     "3": "Développez et défendez e5 avant que les Blancs n’accélèrent le combat central.",
+     "5": "Attaquez e4. Même quand les Blancs choisissent un d4 immédiat, le cavalier berlinois est votre contre-coup.",
+     "7": "Capturez le pion d4 avec le cavalier. Cette contre-attaque tactique est la réponse recommandée par Roiz.",
+     "9": "Jouez …c6 avant de recapturer. Le fou est attaqué d’abord, donc les Blancs ne peuvent pas simplement garder la pièce supplémentaire.",
+     "11": "Maintenant recapturez en d4. Le matériel est égal et votre masse de pions centrale devient la nouvelle question.",
+     "13": "b5 gagne de l'espace côté dame avant le grand roque blanc.",
+     "15": "d5 ! frappe le pion central — la paire avance.",
+     "17": "Dxd5 reprend — les dames sortent et la reprise par le roi suit.",
+     "19": "Cxd5 gagne la dame — le marché berlinois paie : sans dames, solide et sûr."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "0": "Les Blancs revendiquent le centre et ouvrent des lignes pour la dame et le fou ; votre réponse doit partager le centre immédiatement.",
+     "2": "Les Blancs développent et attaquent e5, donc votre cavalier défend le pion tout en se développant.",
+     "4": "Le fou Ruy Lopez met la pression sur c6 et indirectement e5 ; la Berlin ignore la menace et contre-attaque e4.",
+     "6": "Les Blancs roquent et laissent e4 en prise, invitant la Berlin Ouverte plutôt que de défendre passivement.",
+     "8": "Les Blancs défient le cavalier et ouvrent le centre ; …Cd6 garde la pièce en sécurité sans tomber dans le clouage de la colonne e.",
+     "10": "Les Blancs échangent fou contre cavalier pour endommager votre structure à la dame ; en retour vous recevez la paire de fous.",
+     "12": "Les Blancs récupèrent le pion central et fixent un coin conquérant d’espace en e5.",
+     "14": "Les Blancs forcent l’échange des dames. L’enjeu est structurel : votre roi perd le roque, pas sa vie.",
+     "16": "Les Blancs développent vers le centre et préparent une pression de tour ; votre fou quitte enfin sa case d’origine."
+    },
+    "2": {
+     "0": "Les Blancs revendiquent le centre et ouvrent des lignes pour la dame et le fou ; votre réponse doit partager le centre immédiatement.",
+     "2": "Les Blancs développent et attaquent e5, donc votre cavalier défend le pion tout en se développant.",
+     "4": "Le fou Ruy Lopez met la pression sur c6 et indirectement e5 ; la Berlin ignore la menace et contre-attaque e4.",
+     "6": "Les Blancs roquent et laissent e4 en prise, invitant la Berlin Ouverte plutôt que de défendre passivement.",
+     "8": "Les Blancs défient le cavalier et ouvrent le centre ; …Cd6 garde la pièce en sécurité sans tomber dans le clouage de la colonne e.",
+     "10": "Les Blancs échangent fou contre cavalier pour endommager votre structure à la dame ; en retour vous recevez la paire de fous.",
+     "12": "Les Blancs récupèrent le pion central et fixent un coin conquérant d’espace en e5.",
+     "14": "Les Blancs forcent l’échange des dames. L’enjeu est structurel : votre roi perd le roque, pas sa vie.",
+     "16": "Les Blancs développent vers le centre et préparent une pression de tour ; votre fou quitte enfin sa case d’origine."
+    },
+    "3": {
+     "0": "Les Blancs prennent l’espace central ; votre réponse doit le défier immédiatement.",
+     "2": "Les Blancs attaquent e5 et développent le cavalier du roi.",
+     "4": "Les Blancs utilisent le clouage Ruy Lopez, mais votre cavalier attaque toujours e4.",
+     "6": "Les Blancs roquent et invitent la capture en e4.",
+     "8": "Les Blancs choisissent Te1 pour éviter le final et mettre une pression immédiate sur le cavalier exposé.",
+     "10": "Les Blancs gagnent le pion e5 et ouvrent la colonne contre votre roi ; …Fe7 bloque la tactique.",
+     "12": "Les Blancs préservent le fou en le ramenant à la maison, concédant du temps pour garder la pièce.",
+     "14": "Les Blancs recapturent avec la tour et la centralisent, mais la tour peut devenir une cible.",
+     "16": "Les Blancs revendiquent le centre avec d4 ; votre fou utilise immédiatement la nouvelle cible en e5."
+    },
+    "4": {
+     "0": "Les Blancs prennent l’espace central ; votre réponse doit le défier immédiatement.",
+     "2": "Les Blancs attaquent e5 et développent le cavalier du roi.",
+     "4": "Les Blancs utilisent le clouage Ruy Lopez, mais votre cavalier attaque toujours e4.",
+     "6": "Les Blancs roquent et invitent la capture en e4.",
+     "8": "Les Blancs choisissent Te1 pour éviter le final et mettre une pression immédiate sur le cavalier exposé.",
+     "10": "Les Blancs gagnent le pion e5 et ouvrent la colonne contre votre roi ; …Fe7 bloque la tactique.",
+     "12": "Les Blancs préservent le fou en le ramenant à la maison, concédant du temps pour garder la pièce.",
+     "14": "Les Blancs recapturent avec la tour et la centralisent, mais la tour peut devenir une cible.",
+     "16": "Les Blancs revendiquent le centre avec d4 ; votre fou utilise immédiatement la nouvelle cible en e5."
+    },
+    "5": {
+     "0": "Les Blancs prennent le centre et demandent comment vous répondrez.",
+     "2": "Les Blancs développent tout en attaquant e5.",
+     "4": "Les Blancs clouent le défenseur de e5 avec le fou Ruy Lopez.",
+     "6": "Les Blancs jouent d4 immédiatement, espérant que l’ouverture devienne un exercice de saisie de pions.",
+     "8": "Les Blancs capturent votre cavalier et espèrent rester une pièce devant ; …c6 attaque le fou avant qu’il ne s’échappe.",
+     "10": "Les Blancs sauvent le fou activement, mais doivent surveiller le cavalier en d4 et la tension centrale.",
+     "12": "Dd4 prend le pion — la dame blanche fait une incursion avant de roquer.",
+     "14": "Fd3 se développe vers h7 — le centre reste tendu.",
+     "16": "exd5 ouvre le centre — votre reprise …Dxd5 suit.",
+     "18": "Dxd5 prend votre dame — Cxd5 scelle le marché."
+    }
+   }
   },
-  "systems": {
-    "berlin": {
-      "name": "Défense Berlin",
-      "tagline": "Abandonnez le roque, gardez les fous, tenez le mur"
-    }
+  "berlin-1": {
+   "title": "Tenez le final berlinois",
+   "intro": "Le Mur n’est pas un tour. C’est une structure de final : comprenez la paire de fous, les routes du roi, la retenue côté roi et la rupture libératrice …c5.",
+   "steps": [
+    "Les atouts des Blancs sont visibles, le coin e5.",
+    "Choisissez le calme coup de roi.",
+    "Retenez maintenant la majorité côté roi.",
+    "Les pions c doublés ne sont pas du bois mort.",
+    "Utilisez la rupture cachée dans les pions doublés.",
+    "…c5 ! est la raison pour laquelle le pion c6 compte."
+   ],
+   "why": {
+    "1": "…Re8 ! est le point de la branche : le roi s’écarte sans céder le centre. Les coups de panique ou une défense passive aident seulement les Blancs à relier la pression de la tour avec Cc3 et Af4.",
+    "2": "…h5 ! est un coup structurel, pas un réflexe affaiblissant. Il rend g4 plus dur, fixe le contrôle des cases sombres et donne aux Noirs le temps de coordonner les fous avant que la tempête de pions n’existe.",
+    "4": "…c5 ! est la raison pour laquelle le pion c6 compte."
+   }
+  },
+  "berlin-2": {
+   "title": "Pièges berlinois et réfutations tactiques",
+   "intro": "La Berlin est solide, pas édentée. Ces motifs Roiz punissent la cupidité d’ordre de coups des Blancs : le dxe5 prématuré, la sortie de dame De2, et une tour qui grimpe trop loin côté dame.",
+   "steps": [
+    "Après 6.dxe5 Cxb5 7.a4 d6 8.Te1 ?",
+    "Exploitez le Te1 prématuré. Gagnez le pion e5 proprement.",
+    "Le 5.De2 des Blancs attaque le cavalier tout en défendant e4.",
+    "Reculez le cavalier, puis frappez la dame blanche après Cxe5.",
+    "Trouvez la case qui ignore la menace et envahit.",
+    "La tour des Blancs a atteint a7 dans le final du Mur.",
+    "Acculez la tour a7.",
+    "…Rd7 ! améliore d’abord le roi et couvre le septième rang."
+   ],
+   "why": {
+    "1": "…Cbd4! attaque le cavalier en f3. Si les Blancs échangent, …dxe5 élimine le pion avancé avec le pion d.",
+    "3": "…Cg5 !? garde la pièce active. Après Cxe5, …Cd4 ! attaque la dame et force les Blancs à dépenser un autre tempo ; les Noirs récupèrent le pion avec développement et influence centrale.",
+    "4": "…Cc2 ! est le point tactique.",
+    "6": "…Rd7! améliore d'abord le roi et couvre la septième rangée. Après un coup neutre comme Cc3, …Rc8 scelle le coin."
+   }
   }
+ },
+ "systems": {
+  "berlin": {
+   "name": "Défense Berlin",
+   "tagline": "Abandonnez le roque, gardez les fous, tenez le mur"
+  }
+ }
 }

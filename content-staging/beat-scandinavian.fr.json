@@ -1,275 +1,275 @@
 {
-  "lessons": {
-    "beat-scandinavian-setup": {
-      "title": "Rencontrez la Scandinave avec Nf3",
-      "intro": "Vous échangez en d5, puis vous développez tranquillement avec 3.Nf3!? au lieu du traditionnel 3.Nc3. Suivez la ligne principale de Greet avec le grand roque : Be2, d4, Be3, c4, Bd2, le coin d5, Nc3 — un poison tranquille, puis de l’espace.",
-      "steps": [
-        "Voici votre position modèle, vous avez le coin d5.",
-        "Pourquoi Nf3 et pas Nc3 ?",
-        "Jouez la ligne principale avec le grand roque.",
-        "Maintenant de mémoire. Même poison tranquille, même coin d5.",
-        "Si votre adversaire tente la sortie précoce 3...e5?!, punissez-la, Nc3!",
-        "La sortie précoce …e5?! de mémoire : Nc3!, puis Bb5+.",
-        "Votre carte de route en une ligne, exd5, Nf3, Be2 et d4."
-      ],
-      "notes": {
-        "2": {
-          "0": "Vous prenez le centre et invitez 1...d5.",
-          "2": "Vous échangez en d5 et gardez une structure simple, sans centre de pions à défendre.",
-          "4": "Vous développez tranquillement avec Nf3!?, le choix simple de Greet plutôt que Nc3.",
-          "6": "Vous développez Be2 vers le roque et gardez f3 au cas où …Bg4 arriverait.",
-          "8": "Vous construisez d4 maintenant que la colonne d est prête ; d4 prépare Be3 et un coin d5 plus tard.",
-          "10": "Vous développez Be3 et invitez …e5, en prévoyant de répondre à la rupture par d5 et de gagner de l’espace.",
-          "12": "Vous gagnez de l’espace avec c4, frappez la dame en a5 et soutenez votre futur coin d5.",
-          "14": "Vous bloquez l’échec Qa5+ avec Bd2 et développez vers l’aile dame.",
-          "16": "Vous répondez à …e5 par le coin d5 — l’espace d’abord, jamais les prises de pions. Votre pion gêne Nc6 et prend le centre.",
-          "18": "Vous reprenez Bxf3 avec le fou et gardez intacte votre majorité à l’aile dame.",
-          "20": "Vous amenez Nc3 maintenant, votre meilleure case, et préparez a3 suivi de b4 à l’aile dame.",
-          "22": "Vous replacez le fou de f3 en e2, en soutenant votre expansion à l’aile dame.",
-          "24": "Vous roquez côté roi, le centre réglé et votre plan à l’aile dame prêt."
-        },
-        "3": {
-          "0": "Vous prenez le centre et invitez 1...d5.",
-          "2": "Vous échangez en d5 et gardez une structure simple, sans centre de pions à défendre.",
-          "4": "Vous développez tranquillement avec Nf3!?, le choix simple de Greet plutôt que Nc3.",
-          "6": "Vous développez Be2 vers le roque et gardez f3 au cas où …Bg4 arriverait.",
-          "8": "Vous construisez d4 maintenant que la colonne d est prête ; d4 prépare Be3 et un coin d5 plus tard.",
-          "10": "Vous développez Be3 et invitez …e5, en prévoyant de répondre à la rupture par d5 et de gagner de l’espace.",
-          "12": "Vous gagnez de l’espace avec c4, frappez la dame en a5 et soutenez votre futur coin d5.",
-          "14": "Vous bloquez l’échec Qa5+ avec Bd2 et développez vers l’aile dame.",
-          "16": "Vous répondez à …e5 par le coin d5 — l’espace d’abord, jamais les prises de pions. Votre pion gêne Nc6 et prend le centre.",
-          "18": "Vous reprenez Bxf3 avec le fou et gardez intacte votre majorité à l’aile dame.",
-          "20": "Vous amenez Nc3 maintenant, votre meilleure case, et préparez a3 suivi de b4 à l’aile dame.",
-          "22": "Vous replacez le fou de f3 en e2, en soutenant votre expansion à l’aile dame.",
-          "24": "Vous roquez côté roi, le centre réglé et votre plan à l’aile dame prêt."
-        },
-        "4": {
-          "0": "Vous prenez le centre et invitez 1...d5.",
-          "2": "Vous échangez en d5 et gardez une structure simple, sans centre de pions à défendre.",
-          "4": "Vous développez tranquillement avec Nf3!?, le choix simple de Greet plutôt que Nc3.",
-          "6": "Vous frappez la dame avec Nc3! avant qu’elle ne retraite ; …e5?! a dépensé un tempo.",
-          "8": "Vous jouez Bb5+!? avec échec, gâchant la sortie précoce ; votre développement coule ensuite naturellement."
-        },
-        "5": {
-          "0": "Vous prenez le centre et invitez 1...d5.",
-          "2": "Vous échangez en d5 et gardez une structure simple, sans centre de pions à défendre.",
-          "4": "Vous développez tranquillement avec Nf3!?, le choix simple de Greet plutôt que Nc3.",
-          "6": "Vous frappez la dame avec Nc3! avant qu’elle ne retraite ; …e5?! a dépensé un tempo.",
-          "8": "Vous jouez Bb5+!? avec échec, gâchant la sortie précoce ; votre développement coule ensuite naturellement."
-        }
-      },
-      "theirNotes": {
-        "2": {
-          "1": "…d5 défie immédiatement votre pion e4.",
-          "3": "…Qxd5 reprend et fait sortir la dame au grand air, avant vos coups avec tempo contre elle.",
-          "5": "…Bg4 cloue votre Nf3 et vous demande comment vous allez répondre.",
-          "7": "…Nc6 se développe et couvre d4 et e5 depuis l’aile dame.",
-          "9": "…O-O-O éloigne le roi de votre centre et libère la tour de d8 pour la colonne e plus tard.",
-          "11": "…e5 est le contre-coup central que vous avez invité avec Be3.",
-          "13": "…Qa5+ donne échec sur la diagonale et gagne du temps avant que votre centre n’avance.",
-          "15": "…Bb4 se développe avec des idées contre c3 et d2 après votre blocage.",
-          "17": "…Bxf3 supprime votre cavalier depuis g4 ; vous reprenez avec le fou, sans ouvrir la colonne g.",
-          "19": "…Nd4 pose le cavalier au centre de votre camp et vise c2, e2 et f3.",
-          "21": "…Qc5 maintient la pression sur c4 ; …Qa6 est l’autre retraite populaire.",
-          "23": "…Nf6 se développe avec souplesse et couvre d5 et e4.",
-          "25": "…Re8 soutient les idées de …e5 depuis la tour qui a roqué côté dame."
-        },
-        "3": {
-          "1": "…d5 défie immédiatement votre pion e4.",
-          "3": "…Qxd5 reprend et fait sortir la dame au grand air, avant vos coups avec tempo contre elle.",
-          "5": "…Bg4 cloue votre Nf3 et vous demande comment vous allez répondre.",
-          "7": "…Nc6 se développe et couvre d4 et e5 depuis l’aile dame.",
-          "9": "…O-O-O éloigne le roi de votre centre et libère la tour de d8 pour la colonne e plus tard.",
-          "11": "…e5 est le contre-coup central que vous avez invité avec Be3.",
-          "13": "…Qa5+ donne échec sur la diagonale et gagne du temps avant que votre centre n’avance.",
-          "15": "…Bb4 se développe avec des idées contre c3 et d2 après votre blocage.",
-          "17": "…Bxf3 supprime votre cavalier depuis g4 ; vous reprenez avec le fou, sans ouvrir la colonne g.",
-          "19": "…Nd4 pose le cavalier au centre de votre camp et vise c2, e2 et f3.",
-          "21": "…Qc5 maintient la pression sur c4 ; …Qa6 est l’autre retraite populaire.",
-          "23": "…Nf6 se développe avec souplesse et couvre d5 et e4.",
-          "25": "…Re8 soutient les idées de …e5 depuis la tour qui a roqué côté dame."
-        },
-        "4": {
-          "1": "…d5 défie immédiatement votre pion e4.",
-          "3": "…Qxd5 reprend et fait sortir la dame au grand air, avant vos coups avec tempo contre elle.",
-          "5": "…e5?! est la sortie précoce ; vous la punissez avec Nc3!, en frappant la dame.",
-          "7": "…Qe6 retraite ; votre échec Bb5+ suit immédiatement."
-        },
-        "5": {
-          "1": "…d5 défie immédiatement votre pion e4.",
-          "3": "…Qxd5 reprend et fait sortir la dame au grand air, avant vos coups avec tempo contre elle.",
-          "5": "…e5?! est la sortie précoce ; vous la punissez avec Nc3!, en frappant la dame.",
-          "7": "…Qe6 retraite ; votre échec Bb5+ suit immédiatement."
-        }
-      }
+ "lessons": {
+  "beat-scandinavian-setup": {
+   "title": "Rencontrez la Scandinave avec Nf3",
+   "intro": "Vous échangez en d5, puis vous développez tranquillement avec 3.Nf3!? au lieu du traditionnel 3.Nc3. Suivez la ligne principale de Greet avec le grand roque : Be2, d4, Be3, c4, Bd2, le coin d5, Nc3 — un poison tranquille, puis de l’espace.",
+   "steps": [
+    "Voici votre position modèle, vous avez le coin d5.",
+    "Pourquoi Nf3 et pas Nc3 ?",
+    "Jouez la ligne principale avec le grand roque.",
+    "Maintenant de mémoire. Même poison tranquille, même coin d5.",
+    "Si votre adversaire tente la sortie précoce 3...e5?!, punissez-la, Nc3!",
+    "La sortie précoce …e5?! de mémoire : Nc3!, puis Bb5+.",
+    "Votre carte de route en une ligne, exd5, Nf3, Be2 et d4."
+   ],
+   "notes": {
+    "2": {
+     "0": "Vous prenez le centre et invitez 1...d5.",
+     "2": "Vous échangez en d5 et gardez une structure simple, sans centre de pions à défendre.",
+     "4": "Vous développez tranquillement avec Nf3!?, le choix simple de Greet plutôt que Nc3.",
+     "6": "Vous développez Be2 vers le roque et gardez f3 au cas où …Bg4 arriverait.",
+     "8": "Vous construisez d4 maintenant que la colonne d est prête ; d4 prépare Be3 et un coin d5 plus tard.",
+     "10": "Vous développez Be3 et invitez …e5, en prévoyant de répondre à la rupture par d5 et de gagner de l’espace.",
+     "12": "Vous gagnez de l’espace avec c4, frappez la dame en a5 et soutenez votre futur coin d5.",
+     "14": "Vous bloquez l’échec Qa5+ avec Bd2 et développez vers l’aile dame.",
+     "16": "Vous répondez à …e5 par le coin d5 — l’espace d’abord, jamais les prises de pions. Votre pion gêne Nc6 et prend le centre.",
+     "18": "Vous reprenez Bxf3 avec le fou et gardez intacte votre majorité à l’aile dame.",
+     "20": "Vous amenez Nc3 maintenant, votre meilleure case, et préparez a3 suivi de b4 à l’aile dame.",
+     "22": "Vous replacez le fou de f3 en e2, en soutenant votre expansion à l’aile dame.",
+     "24": "Vous roquez côté roi, le centre réglé et votre plan à l’aile dame prêt."
     },
-    "beat-scandinavian-plans": {
-      "title": "Espace à l’aile dame : a3, b4 et le coin d5",
-      "intro": "Vos plans sont à l’aile dame : a3 et b4 contre …Qc5 ou …Qa6, le coin d5 contre …e5, et les deux schémas d’espace contre 2...Nf6 et le petit roque. Apprenez l’expansion, pas seulement les coups.",
-      "steps": [
-        "Votre coin est déjà en place, pion en d5, gênant Nc6 et prenant le centre.",
-        "Reconstruisez la ligne principale depuis le premier coup.",
-        "Contre 2...Nf6, votre jeu d’espace est c4, c5 et Bc4.",
-        "Jouez la branche 2...Nf6 : c4! chasse le cavalier, c5!",
-        "La branche 2...Nf6 de mémoire : c4, c5, Bc4.",
-        "Contre le petit roque, votre schéma habituel est achevé, Be2, O-O, c4, Nc3, Be3, Qd2.",
-        "Jouez le schéma de petit roque : Be2, O-O, c4, Nc3, Bce3, Qd2.",
-        "Le schéma de petit roque de mémoire."
-      ],
-      "notes": {
-        "1": {
-          "0": "Vous prenez le centre et invitez 1...d5.",
-          "2": "Vous échangez en d5 et gardez une structure simple, sans centre de pions à défendre.",
-          "4": "Vous développez tranquillement avec Nf3!?, le choix simple de Greet plutôt que Nc3.",
-          "6": "Vous développez Be2 vers le roque et gardez f3 au cas où …Bg4 arriverait.",
-          "8": "Vous construisez d4 maintenant que la colonne d est prête ; d4 prépare Be3 et un coin d5 plus tard.",
-          "10": "Vous développez Be3 et invitez …e5, en prévoyant de répondre à la rupture par d5 et de gagner de l’espace.",
-          "12": "Vous gagnez de l’espace avec c4, frappez la dame en a5 et soutenez votre futur coin d5.",
-          "14": "Vous bloquez l’échec Qa5+ avec Bd2 et développez vers l’aile dame.",
-          "16": "Vous répondez à …e5 par le coin d5 — l’espace d’abord, jamais les prises de pions. Votre pion gêne Nc6 et prend le centre.",
-          "18": "Vous reprenez Bxf3 avec le fou et gardez intacte votre majorité à l’aile dame.",
-          "20": "Vous amenez Nc3 maintenant, votre meilleure case, et préparez a3 suivi de b4 à l’aile dame.",
-          "22": "Vous replacez le fou de f3 en e2, en soutenant votre expansion à l’aile dame.",
-          "24": "Vous roquez côté roi, le centre réglé et votre plan à l’aile dame prêt."
-        },
-        "3": {
-          "0": "Vous prenez le centre et invitez 1...d5.",
-          "2": "Vous échangez en d5 et gardez une structure simple, sans centre de pions à défendre.",
-          "4": "Vous développez Nf3 encore une fois ; contre 2...Nf6, vous chassez la reprise du cavalier avec c4 avant de placer vos fous.",
-          "6": "Vous construisez d4 tant que la grande diagonale est encore ouverte ; votre poussée c4 vient ensuite.",
-          "8": "Vous jouez c4! tout de suite, chassant Nb6 avant de développer vos pièces du côté roi.",
-          "10": "Vous ajoutez Nc3, en soutenant d5 et c4 et en préparant c5 qui gagne de l’espace.",
-          "12": "Vous gagnez encore de l’espace à l’aile dame avec c5! ; votre coin de pion gêne le cavalier de b6.",
-          "14": "Vous développez Bc4 sur la case active plutôt que Be2, la préférence de Greet ; votre fou vise f7 et d5.",
-          "16": "Vous reprenez bxc3 et gardez votre majorité à l’aile dame ; vos pions c5 et d4 sont votre atout.",
-          "18": "Vous roquez côté roi, la partie d’espace assurée."
-        },
-        "4": {
-          "0": "Vous prenez le centre et invitez 1...d5.",
-          "2": "Vous échangez en d5 et gardez une structure simple, sans centre de pions à défendre.",
-          "4": "Vous développez Nf3 encore une fois ; contre 2...Nf6, vous chassez la reprise du cavalier avec c4 avant de placer vos fous.",
-          "6": "Vous construisez d4 tant que la grande diagonale est encore ouverte ; votre poussée c4 vient ensuite.",
-          "8": "Vous jouez c4! tout de suite, chassant Nb6 avant de développer vos pièces du côté roi.",
-          "10": "Vous ajoutez Nc3, en soutenant d5 et c4 et en préparant c5 qui gagne de l’espace.",
-          "12": "Vous gagnez encore de l’espace à l’aile dame avec c5! ; votre coin de pion gêne le cavalier de b6.",
-          "14": "Vous développez Bc4 sur la case active plutôt que Be2, la préférence de Greet ; votre fou vise f7 et d5.",
-          "16": "Vous reprenez bxc3 et gardez votre majorité à l’aile dame ; vos pions c5 et d4 sont votre atout.",
-          "18": "Vous roquez côté roi, la partie d’espace assurée."
-        },
-        "6": {
-          "0": "Vous prenez le centre et invitez 1...d5.",
-          "2": "Vous échangez en d5 et gardez une structure simple, sans centre de pions à défendre.",
-          "4": "Vous choisissez encore Nf3!? ; ici …Nf6 vient avant …Bg4.",
-          "6": "Vous construisez d4 et préparez c4 contre l’essai solide …c6.",
-          "8": "Vous développez Be2 vers le petit roque ; votre schéma est Be2, O-O, c4 — dans cet ordre.",
-          "10": "Vous roquez tôt côté roi ; la structure …c6 vous laisse le temps.",
-          "12": "Vous gagnez de l’espace à l’aile dame avec c4 et préparez Nc3 et Be3.",
-          "14": "Vous amenez Nc3 et préparez Bce3 ensuite ; le pion c6 est fixé.",
-          "16": "Vous développez Bce3 avec le fou de c1, achevant votre schéma ; Qd2 suit.",
-          "18": "Vous jouez Qd2 derrière le fou, reliant vos tours vers d1 et e1, comme l’entend le schéma de Greet.",
-          "20": "Vous reprenez Bxf3 avec le fou de e2 et gardez votre autre fou en e3."
-        },
-        "7": {
-          "0": "Vous prenez le centre et invitez 1...d5.",
-          "2": "Vous échangez en d5 et gardez une structure simple, sans centre de pions à défendre.",
-          "4": "Vous choisissez encore Nf3!? ; ici …Nf6 vient avant …Bg4.",
-          "6": "Vous construisez d4 et préparez c4 contre l’essai solide …c6.",
-          "8": "Vous développez Be2 vers le petit roque ; votre schéma est Be2, O-O, c4 — dans cet ordre.",
-          "10": "Vous roquez tôt côté roi ; la structure …c6 vous laisse le temps.",
-          "12": "Vous gagnez de l’espace à l’aile dame avec c4 et préparez Nc3 et Be3.",
-          "14": "Vous amenez Nc3 et préparez Bce3 ensuite ; le pion c6 est fixé.",
-          "16": "Vous développez Bce3 avec le fou de c1, achevant votre schéma ; Qd2 suit.",
-          "18": "Vous jouez Qd2 derrière le fou, reliant vos tours vers d1 et e1, comme l’entend le schéma de Greet.",
-          "20": "Vous reprenez Bxf3 avec le fou de e2 et gardez votre autre fou en e3."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "…d5 défie immédiatement votre pion e4.",
-          "3": "…Qxd5 reprend et fait sortir la dame au grand air, avant vos coups avec tempo contre elle.",
-          "5": "…Bg4 cloue votre Nf3 et vous demande comment vous allez répondre.",
-          "7": "…Nc6 se développe et couvre d4 et e5 depuis l’aile dame.",
-          "9": "…O-O-O éloigne le roi de votre centre et libère la tour de d8 pour la colonne e plus tard.",
-          "11": "…e5 est le contre-coup central que vous avez invité avec Be3.",
-          "13": "…Qa5+ donne échec sur la diagonale et gagne du temps avant que votre centre n’avance.",
-          "15": "…Bb4 se développe avec des idées contre c3 et d2 après votre blocage.",
-          "17": "…Bxf3 supprime votre cavalier depuis g4 ; vous reprenez avec le fou, sans ouvrir la colonne g.",
-          "19": "…Nd4 pose le cavalier au centre de votre camp et vise c2, e2 et f3.",
-          "21": "…Qc5 maintient la pression sur c4 ; …Qa6 est l’autre retraite populaire.",
-          "23": "…Nf6 se développe avec souplesse et couvre d5 et e4.",
-          "25": "…Re8 soutient les idées de …e5 depuis la tour qui a roqué côté dame."
-        },
-        "3": {
-          "1": "…d5 défie immédiatement votre pion e4.",
-          "3": "…Nf6 reprend ensuite en d5 au lieu de faire sortir la dame.",
-          "5": "…Nxd5 prend le pion ; votre chasse c4 commence tout de suite.",
-          "7": "…g6 fait le fianchetto et garde ouverte la grande diagonale pour votre tempo c4.",
-          "9": "Votre c4 pousse le cavalier en b6, passif mais couvrant encore d5.",
-          "11": "…Bg7 achève le fianchetto.",
-          "13": "…Nd5 revient au centre, mais votre coin c5 a déjà gagné de l’espace.",
-          "15": "…Nxc3 échange les cavaliers et ouvre votre colonne b.",
-          "17": "…O-O roque côté roi ; les deux rois sont en sécurité et l’espace est à vous."
-        },
-        "4": {
-          "1": "…d5 défie immédiatement votre pion e4.",
-          "3": "…Nf6 reprend ensuite en d5 au lieu de faire sortir la dame.",
-          "5": "…Nxd5 prend le pion ; votre chasse c4 commence tout de suite.",
-          "7": "…g6 fait le fianchetto et garde ouverte la grande diagonale pour votre tempo c4.",
-          "9": "Votre c4 pousse le cavalier en b6, passif mais couvrant encore d5.",
-          "11": "…Bg7 achève le fianchetto.",
-          "13": "…Nd5 revient au centre, mais votre coin c5 a déjà gagné de l’espace.",
-          "15": "…Nxc3 échange les cavaliers et ouvre votre colonne b.",
-          "17": "…O-O roque côté roi ; les deux rois sont en sécurité et l’espace est à vous."
-        },
-        "6": {
-          "1": "…d5 défie immédiatement votre pion e4.",
-          "3": "…Qxd5 reprend et fait sortir la dame au grand air, avant vos coups avec tempo contre elle.",
-          "5": "…Nf6 se développe au lieu de …Bg4 et prépare …Bg4 ensuite.",
-          "7": "…c6 est l’essai le plus solide, en soutenant d5.",
-          "9": "…Bg4 cloue votre Nf3 et vous demande comment vous allez répondre.",
-          "11": "…e6 soutient solidement d5 et libère l’idée de roque avec Be7.",
-          "13": "…Qd6 garde la dame active et vise h2 et d4.",
-          "15": "…Be7 prépare le petit roque.",
-          "17": "…O-O roque côté roi ; votre schéma Be3/Qd2 est achevé en premier.",
-          "19": "…Bxf3 échange le fou de g4 contre votre cavalier ; vous reprenez avec Be2xf3.",
-          "21": "…Nd5 occupe le centre et frappe Nc3 et Be3, mais votre plan Rfd1 et a3 suit."
-        },
-        "7": {
-          "1": "…d5 défie immédiatement votre pion e4.",
-          "3": "…Qxd5 reprend et fait sortir la dame au grand air, avant vos coups avec tempo contre elle.",
-          "5": "…Nf6 se développe au lieu de …Bg4 et prépare …Bg4 ensuite.",
-          "7": "…c6 est l’essai le plus solide, en soutenant d5.",
-          "9": "…Bg4 cloue votre Nf3 et vous demande comment vous allez répondre.",
-          "11": "…e6 soutient solidement d5 et libère l’idée de roque avec Be7.",
-          "13": "…Qd6 garde la dame active et vise h2 et d4.",
-          "15": "…Be7 prépare le petit roque.",
-          "17": "…O-O roque côté roi ; votre schéma Be3/Qd2 est achevé en premier.",
-          "19": "…Bxf3 échange le fou de g4 contre votre cavalier ; vous reprenez avec Be2xf3.",
-          "21": "…Nd5 occupe le centre et frappe Nc3 et Be3, mais votre plan Rfd1 et a3 suit."
-        }
-      }
+    "3": {
+     "0": "Vous prenez le centre et invitez 1...d5.",
+     "2": "Vous échangez en d5 et gardez une structure simple, sans centre de pions à défendre.",
+     "4": "Vous développez tranquillement avec Nf3!?, le choix simple de Greet plutôt que Nc3.",
+     "6": "Vous développez Be2 vers le roque et gardez f3 au cas où …Bg4 arriverait.",
+     "8": "Vous construisez d4 maintenant que la colonne d est prête ; d4 prépare Be3 et un coin d5 plus tard.",
+     "10": "Vous développez Be3 et invitez …e5, en prévoyant de répondre à la rupture par d5 et de gagner de l’espace.",
+     "12": "Vous gagnez de l’espace avec c4, frappez la dame en a5 et soutenez votre futur coin d5.",
+     "14": "Vous bloquez l’échec Qa5+ avec Bd2 et développez vers l’aile dame.",
+     "16": "Vous répondez à …e5 par le coin d5 — l’espace d’abord, jamais les prises de pions. Votre pion gêne Nc6 et prend le centre.",
+     "18": "Vous reprenez Bxf3 avec le fou et gardez intacte votre majorité à l’aile dame.",
+     "20": "Vous amenez Nc3 maintenant, votre meilleure case, et préparez a3 suivi de b4 à l’aile dame.",
+     "22": "Vous replacez le fou de f3 en e2, en soutenant votre expansion à l’aile dame.",
+     "24": "Vous roquez côté roi, le centre réglé et votre plan à l’aile dame prêt."
     },
-    "beat-scandinavian-traps": {
-      "title": "Pièges scandinaves : ne prenez jamais, formez toujours le coin",
-      "intro": "Trois appâts décident ces parties : prendre e5 perd de force, un …g5 trop étendu marche dans Bg3! de Topalov, et …b6?? fait tomber Ne5 sur le fou de g4. Apprenez les réponses en coin et votre propre avertissement contre la gourmandise.",
-      "steps": [
-        "Répondez à …e5 par d5, jamais par une prise.",
-        "Trouvez le coup qui forme le coin au centre.",
-        "Trouvez le coup de fou qui punit l’extension excessive.",
-        "Trouvez le coup de cavalier qui gagne une pièce.",
-        "Trois appâts, trois réponses : contre …e5 jouez d5 (jamais Nxe5??), contre …g5? jouez Bg3!"
-      ],
-      "why": {
-        "1": "d5! gagne de l’espace et gêne Nc6. La tentante 9.Nxe5?? perd de force face à …Bxe2, 10.Nxc6 …Re8+! (la tour de d8, après …O-O-O) : la ligne de perte fatale de Greet. Votre coin d’abord, toujours.",
-        "2": "Bg3! s’échappe et offre un pion pour une puissante initiative : …g4 12.Ne5! libère vos pièces, et …Qxd4 rencontre 13.c5!? (la ligne principale de partie de Greet, Topalov–Kamsky 2006). …g5?",
-        "3": "Ne5! attaque Bg4 et menace Qb5 contre l’aile dame relâchée. Retraiter le fou perd du matériel ; ignorer la menace le perd avec l’incursion de la dame. …b6??"
-      }
+    "4": {
+     "0": "Vous prenez le centre et invitez 1...d5.",
+     "2": "Vous échangez en d5 et gardez une structure simple, sans centre de pions à défendre.",
+     "4": "Vous développez tranquillement avec Nf3!?, le choix simple de Greet plutôt que Nc3.",
+     "6": "Vous frappez la dame avec Nc3! avant qu’elle ne retraite ; …e5?! a dépensé un tempo.",
+     "8": "Vous jouez Bb5+!? avec échec, gâchant la sortie précoce ; votre développement coule ensuite naturellement."
+    },
+    "5": {
+     "0": "Vous prenez le centre et invitez 1...d5.",
+     "2": "Vous échangez en d5 et gardez une structure simple, sans centre de pions à défendre.",
+     "4": "Vous développez tranquillement avec Nf3!?, le choix simple de Greet plutôt que Nc3.",
+     "6": "Vous frappez la dame avec Nc3! avant qu’elle ne retraite ; …e5?! a dépensé un tempo.",
+     "8": "Vous jouez Bb5+!? avec échec, gâchant la sortie précoce ; votre développement coule ensuite naturellement."
     }
+   },
+   "theirNotes": {
+    "2": {
+     "1": "…d5 défie immédiatement votre pion e4.",
+     "3": "…Qxd5 reprend et fait sortir la dame au grand air, avant vos coups avec tempo contre elle.",
+     "5": "…Bg4 cloue votre Nf3 et vous demande comment vous allez répondre.",
+     "7": "…Nc6 se développe et couvre d4 et e5 depuis l’aile dame.",
+     "9": "…O-O-O éloigne le roi de votre centre et libère la tour de d8 pour la colonne e plus tard.",
+     "11": "…e5 est le contre-coup central que vous avez invité avec Be3.",
+     "13": "…Qa5+ donne échec sur la diagonale et gagne du temps avant que votre centre n’avance.",
+     "15": "…Bb4 se développe avec des idées contre c3 et d2 après votre blocage.",
+     "17": "…Bxf3 supprime votre cavalier depuis g4 ; vous reprenez avec le fou, sans ouvrir la colonne g.",
+     "19": "…Nd4 pose le cavalier au centre de votre camp et vise c2, e2 et f3.",
+     "21": "…Qc5 maintient la pression sur c4 ; …Qa6 est l’autre retraite populaire.",
+     "23": "…Nf6 se développe avec souplesse et couvre d5 et e4.",
+     "25": "…c6 renforce d5 — les Noirs restent solides face à votre coin."
+    },
+    "3": {
+     "1": "…d5 défie immédiatement votre pion e4.",
+     "3": "…Qxd5 reprend et fait sortir la dame au grand air, avant vos coups avec tempo contre elle.",
+     "5": "…Bg4 cloue votre Nf3 et vous demande comment vous allez répondre.",
+     "7": "…Nc6 se développe et couvre d4 et e5 depuis l’aile dame.",
+     "9": "…O-O-O éloigne le roi de votre centre et libère la tour de d8 pour la colonne e plus tard.",
+     "11": "…e5 est le contre-coup central que vous avez invité avec Be3.",
+     "13": "…Qa5+ donne échec sur la diagonale et gagne du temps avant que votre centre n’avance.",
+     "15": "…Bb4 se développe avec des idées contre c3 et d2 après votre blocage.",
+     "17": "…Bxf3 supprime votre cavalier depuis g4 ; vous reprenez avec le fou, sans ouvrir la colonne g.",
+     "19": "…Nd4 pose le cavalier au centre de votre camp et vise c2, e2 et f3.",
+     "21": "…Qc5 maintient la pression sur c4 ; …Qa6 est l’autre retraite populaire.",
+     "23": "…Nf6 se développe avec souplesse et couvre d5 et e4.",
+     "25": "…c6 renforce d5 — les Noirs restent solides face à votre coin."
+    },
+    "4": {
+     "1": "…d5 défie immédiatement votre pion e4.",
+     "3": "…Qxd5 reprend et fait sortir la dame au grand air, avant vos coups avec tempo contre elle.",
+     "5": "…e5?! est la sortie précoce ; vous la punissez avec Nc3!, en frappant la dame.",
+     "7": "…Qe6 retraite ; votre échec Bb5+ suit immédiatement."
+    },
+    "5": {
+     "1": "…d5 défie immédiatement votre pion e4.",
+     "3": "…Qxd5 reprend et fait sortir la dame au grand air, avant vos coups avec tempo contre elle.",
+     "5": "…e5?! est la sortie précoce ; vous la punissez avec Nc3!, en frappant la dame.",
+     "7": "…Qe6 retraite ; votre échec Bb5+ suit immédiatement."
+    }
+   }
   },
-  "systems": {
-    "beat-scandinavian": {
-      "name": "Battre la Scandinave",
-      "tagline": "3.Nf3, poison tranquille — de l’espace, puis le coin d5"
+  "beat-scandinavian-plans": {
+   "title": "Espace à l’aile dame : a3, b4 et le coin d5",
+   "intro": "Vos plans sont à l’aile dame : a3 et b4 contre …Qc5 ou …Qa6, le coin d5 contre …e5, et les deux schémas d’espace contre 2...Nf6 et le petit roque. Apprenez l’expansion, pas seulement les coups.",
+   "steps": [
+    "Votre coin est déjà en place, pion en d5, gênant Nc6 et prenant le centre.",
+    "Reconstruisez la ligne principale depuis le premier coup.",
+    "Contre 2...Nf6, votre jeu d’espace est c4, c5 et Bc4.",
+    "Jouez la branche 2...Nf6 : c4! chasse le cavalier, c5!",
+    "La branche 2...Nf6 de mémoire : c4, c5, Bc4.",
+    "Contre le petit roque, votre schéma habituel est achevé, Be2, O-O, c4, Nc3, Be3, Qd2.",
+    "Jouez le schéma de petit roque : Be2, O-O, c4, Nc3, Bce3, Qd2.",
+    "Le schéma de petit roque de mémoire."
+   ],
+   "notes": {
+    "1": {
+     "0": "Vous prenez le centre et invitez 1...d5.",
+     "2": "Vous échangez en d5 et gardez une structure simple, sans centre de pions à défendre.",
+     "4": "Vous développez tranquillement avec Nf3!?, le choix simple de Greet plutôt que Nc3.",
+     "6": "Vous développez Be2 vers le roque et gardez f3 au cas où …Bg4 arriverait.",
+     "8": "Vous construisez d4 maintenant que la colonne d est prête ; d4 prépare Be3 et un coin d5 plus tard.",
+     "10": "Vous développez Be3 et invitez …e5, en prévoyant de répondre à la rupture par d5 et de gagner de l’espace.",
+     "12": "Vous gagnez de l’espace avec c4, frappez la dame en a5 et soutenez votre futur coin d5.",
+     "14": "Vous bloquez l’échec Qa5+ avec Bd2 et développez vers l’aile dame.",
+     "16": "Vous répondez à …e5 par le coin d5 — l’espace d’abord, jamais les prises de pions. Votre pion gêne Nc6 et prend le centre.",
+     "18": "Vous reprenez Bxf3 avec le fou et gardez intacte votre majorité à l’aile dame.",
+     "20": "Vous amenez Nc3 maintenant, votre meilleure case, et préparez a3 suivi de b4 à l’aile dame.",
+     "22": "Vous replacez le fou de f3 en e2, en soutenant votre expansion à l’aile dame.",
+     "24": "Vous roquez côté roi, le centre réglé et votre plan à l’aile dame prêt."
+    },
+    "3": {
+     "0": "Vous prenez le centre et invitez 1...d5.",
+     "2": "Vous échangez en d5 et gardez une structure simple, sans centre de pions à défendre.",
+     "4": "Vous développez Nf3 encore une fois ; contre 2...Nf6, vous chassez la reprise du cavalier avec c4 avant de placer vos fous.",
+     "6": "Vous construisez d4 tant que la grande diagonale est encore ouverte ; votre poussée c4 vient ensuite.",
+     "8": "Vous jouez c4! tout de suite, chassant Nb6 avant de développer vos pièces du côté roi.",
+     "10": "Vous ajoutez Nc3, en soutenant d5 et c4 et en préparant c5 qui gagne de l’espace.",
+     "12": "Vous gagnez encore de l’espace à l’aile dame avec c5! ; votre coin de pion gêne le cavalier de b6.",
+     "14": "Vous développez Bc4 sur la case active plutôt que Be2, la préférence de Greet ; votre fou vise f7 et d5.",
+     "16": "Vous reprenez bxc3 et gardez votre majorité à l’aile dame ; vos pions c5 et d4 sont votre atout.",
+     "18": "Vous roquez côté roi, la partie d’espace assurée."
+    },
+    "4": {
+     "0": "Vous prenez le centre et invitez 1...d5.",
+     "2": "Vous échangez en d5 et gardez une structure simple, sans centre de pions à défendre.",
+     "4": "Vous développez Nf3 encore une fois ; contre 2...Nf6, vous chassez la reprise du cavalier avec c4 avant de placer vos fous.",
+     "6": "Vous construisez d4 tant que la grande diagonale est encore ouverte ; votre poussée c4 vient ensuite.",
+     "8": "Vous jouez c4! tout de suite, chassant Nb6 avant de développer vos pièces du côté roi.",
+     "10": "Vous ajoutez Nc3, en soutenant d5 et c4 et en préparant c5 qui gagne de l’espace.",
+     "12": "Vous gagnez encore de l’espace à l’aile dame avec c5! ; votre coin de pion gêne le cavalier de b6.",
+     "14": "Vous développez Bc4 sur la case active plutôt que Be2, la préférence de Greet ; votre fou vise f7 et d5.",
+     "16": "Vous reprenez bxc3 et gardez votre majorité à l’aile dame ; vos pions c5 et d4 sont votre atout.",
+     "18": "Vous roquez côté roi, la partie d’espace assurée."
+    },
+    "6": {
+     "0": "Vous prenez le centre et invitez 1...d5.",
+     "2": "Vous échangez en d5 et gardez une structure simple, sans centre de pions à défendre.",
+     "4": "Vous choisissez encore Nf3!? ; ici …Nf6 vient avant …Bg4.",
+     "6": "Vous construisez d4 et préparez c4 contre l’essai solide …c6.",
+     "8": "Vous développez Be2 vers le petit roque ; votre schéma est Be2, O-O, c4 — dans cet ordre.",
+     "10": "Vous roquez tôt côté roi ; la structure …c6 vous laisse le temps.",
+     "12": "Vous gagnez de l’espace à l’aile dame avec c4 et préparez Nc3 et Be3.",
+     "14": "Vous amenez Nc3 et préparez Bce3 ensuite ; le pion c6 est fixé.",
+     "16": "Vous développez Bce3 avec le fou de c1, achevant votre schéma ; Qd2 suit.",
+     "18": "Vous jouez Qd2 derrière le fou, reliant vos tours vers d1 et e1, comme l’entend le schéma de Greet.",
+     "20": "Vous reprenez Bxf3 avec le fou de e2 et gardez votre autre fou en e3."
+    },
+    "7": {
+     "0": "Vous prenez le centre et invitez 1...d5.",
+     "2": "Vous échangez en d5 et gardez une structure simple, sans centre de pions à défendre.",
+     "4": "Vous choisissez encore Nf3!? ; ici …Nf6 vient avant …Bg4.",
+     "6": "Vous construisez d4 et préparez c4 contre l’essai solide …c6.",
+     "8": "Vous développez Be2 vers le petit roque ; votre schéma est Be2, O-O, c4 — dans cet ordre.",
+     "10": "Vous roquez tôt côté roi ; la structure …c6 vous laisse le temps.",
+     "12": "Vous gagnez de l’espace à l’aile dame avec c4 et préparez Nc3 et Be3.",
+     "14": "Vous amenez Nc3 et préparez Bce3 ensuite ; le pion c6 est fixé.",
+     "16": "Vous développez Bce3 avec le fou de c1, achevant votre schéma ; Qd2 suit.",
+     "18": "Vous jouez Qd2 derrière le fou, reliant vos tours vers d1 et e1, comme l’entend le schéma de Greet.",
+     "20": "Vous reprenez Bxf3 avec le fou de e2 et gardez votre autre fou en e3."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "1": "…d5 défie immédiatement votre pion e4.",
+     "3": "…Qxd5 reprend et fait sortir la dame au grand air, avant vos coups avec tempo contre elle.",
+     "5": "…Bg4 cloue votre Nf3 et vous demande comment vous allez répondre.",
+     "7": "…Nc6 se développe et couvre d4 et e5 depuis l’aile dame.",
+     "9": "…O-O-O éloigne le roi de votre centre et libère la tour de d8 pour la colonne e plus tard.",
+     "11": "…e5 est le contre-coup central que vous avez invité avec Be3.",
+     "13": "…Qa5+ donne échec sur la diagonale et gagne du temps avant que votre centre n’avance.",
+     "15": "…Bb4 se développe avec des idées contre c3 et d2 après votre blocage.",
+     "17": "…Bxf3 supprime votre cavalier depuis g4 ; vous reprenez avec le fou, sans ouvrir la colonne g.",
+     "19": "…Nd4 pose le cavalier au centre de votre camp et vise c2, e2 et f3.",
+     "21": "…Qc5 maintient la pression sur c4 ; …Qa6 est l’autre retraite populaire.",
+     "23": "…Nf6 se développe avec souplesse et couvre d5 et e4.",
+     "25": "…Re8 soutient les idées de …e5 depuis la tour qui a roqué côté dame."
+    },
+    "3": {
+     "1": "…d5 défie immédiatement votre pion e4.",
+     "3": "…Nf6 reprend ensuite en d5 au lieu de faire sortir la dame.",
+     "5": "…Nxd5 prend le pion ; votre chasse c4 commence tout de suite.",
+     "7": "…g6 fait le fianchetto et garde ouverte la grande diagonale pour votre tempo c4.",
+     "9": "Votre c4 pousse le cavalier en b6, passif mais couvrant encore d5.",
+     "11": "…Bg7 achève le fianchetto.",
+     "13": "…Nd5 revient au centre, mais votre coin c5 a déjà gagné de l’espace.",
+     "15": "…Nxc3 échange les cavaliers et ouvre votre colonne b.",
+     "17": "…O-O roque côté roi ; les deux rois sont en sécurité et l’espace est à vous."
+    },
+    "4": {
+     "1": "…d5 défie immédiatement votre pion e4.",
+     "3": "…Nf6 reprend ensuite en d5 au lieu de faire sortir la dame.",
+     "5": "…Nxd5 prend le pion ; votre chasse c4 commence tout de suite.",
+     "7": "…g6 fait le fianchetto et garde ouverte la grande diagonale pour votre tempo c4.",
+     "9": "Votre c4 pousse le cavalier en b6, passif mais couvrant encore d5.",
+     "11": "…Bg7 achève le fianchetto.",
+     "13": "…Nd5 revient au centre, mais votre coin c5 a déjà gagné de l’espace.",
+     "15": "…Nxc3 échange les cavaliers et ouvre votre colonne b.",
+     "17": "…O-O roque côté roi ; les deux rois sont en sécurité et l’espace est à vous."
+    },
+    "6": {
+     "1": "…d5 défie immédiatement votre pion e4.",
+     "3": "…Qxd5 reprend et fait sortir la dame au grand air, avant vos coups avec tempo contre elle.",
+     "5": "…Nf6 se développe au lieu de …Bg4 et prépare …Bg4 ensuite.",
+     "7": "…c6 est l’essai le plus solide, en soutenant d5.",
+     "9": "…Bg4 cloue votre Nf3 et vous demande comment vous allez répondre.",
+     "11": "…e6 soutient solidement d5 et libère l’idée de roque avec Be7.",
+     "13": "…Qd6 garde la dame active et vise h2 et d4.",
+     "15": "…Be7 prépare le petit roque.",
+     "17": "…O-O roque côté roi ; votre schéma Be3/Qd2 est achevé en premier.",
+     "19": "…Bxf3 échange le fou de g4 contre votre cavalier ; vous reprenez avec Be2xf3.",
+     "21": "…Cd7 couvre d5 depuis le flanc — votre plan a3 suit."
+    },
+    "7": {
+     "1": "…d5 défie immédiatement votre pion e4.",
+     "3": "…Qxd5 reprend et fait sortir la dame au grand air, avant vos coups avec tempo contre elle.",
+     "5": "…Nf6 se développe au lieu de …Bg4 et prépare …Bg4 ensuite.",
+     "7": "…c6 est l’essai le plus solide, en soutenant d5.",
+     "9": "…Bg4 cloue votre Nf3 et vous demande comment vous allez répondre.",
+     "11": "…e6 soutient solidement d5 et libère l’idée de roque avec Be7.",
+     "13": "…Qd6 garde la dame active et vise h2 et d4.",
+     "15": "…Be7 prépare le petit roque.",
+     "17": "…O-O roque côté roi ; votre schéma Be3/Qd2 est achevé en premier.",
+     "19": "…Bxf3 échange le fou de g4 contre votre cavalier ; vous reprenez avec Be2xf3.",
+     "21": "…Cd7 couvre d5 depuis le flanc — votre plan a3 suit."
+    }
+   }
+  },
+  "beat-scandinavian-traps": {
+   "title": "Pièges scandinaves : ne prenez jamais, formez toujours le coin",
+   "intro": "Trois appâts décident ces parties : prendre e5 perd de force, un …g5 trop étendu marche dans Bg3! de Topalov, et …b6?? fait tomber Ne5 sur le fou de g4. Apprenez les réponses en coin et votre propre avertissement contre la gourmandise.",
+   "steps": [
+    "Répondez à …e5 par d5, jamais par une prise.",
+    "Trouvez le coup qui forme le coin au centre.",
+    "Trouvez le coup de fou qui punit l’extension excessive.",
+    "Trouvez le coup de cavalier qui gagne une pièce.",
+    "Trois appâts, trois réponses : contre …e5 jouez d5 (jamais Nxe5??), contre …g5? jouez Bg3!"
+   ],
+   "why": {
+    "1": "d5! gagne de l’espace et gêne Nc6. La tentante 9.Nxe5?? perd de force face à …Bxe2, 10.Nxc6 …Re8+! (la tour de d8, après …O-O-O) : la ligne de perte fatale de Greet. Votre coin d’abord, toujours.",
+    "2": "Bg3! s’échappe et offre un pion pour une puissante initiative : …g4 12.Ne5! libère vos pièces, et …Qxd4 rencontre 13.c5!? (la ligne principale de partie de Greet, Topalov–Kamsky 2006). …g5?",
+    "3": "Ne5! attaque Bg4 et menace Qb5 contre l’aile dame relâchée. Retraiter le fou perd du matériel ; ignorer la menace le perd avec l’incursion de la dame. …b6??"
+   }
   }
+ },
+ "systems": {
+  "beat-scandinavian": {
+   "name": "Battre la Scandinave",
+   "tagline": "3.Nf3, poison tranquille — de l’espace, puis le coin d5"
+  }
+ }
 }

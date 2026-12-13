@@ -884,7 +884,7 @@
    ],
    "why": {
     "1": "Nxd4 ! fonctionne parce que …Bd7 empêche le tour de passe-passe Bb5+. Si les Blancs reprennent, Qxd4 laisse les Noirs avec un pion net de plus — la récompense d'avoir d'abord pressé la base.",
-    "2": "Qa5+ force le fou à battre en retraite, puis Qe5 ! attaque les deux cavaliers. Le centre blanc semblait grand, mais il était fait de pièces sans assez de défenseurs.",
+    "2": "Da5+ force le fou à reculer — Dd2 bloque la route de la dame, De5 frappe les deux cavaliers, et f3 ne peut pas tenir le centre : la pression des Noirs est réelle, à peu près égale.",
     "3": "Nxd4 ! gagne le pion et amène le cavalier en c2 avec échec. Pendant que la dame blanche mange g7, Qd3 est mat parce que le roi n'a jamais quitté le centre.",
     "4": "Bb4 est mat. Les Blancs ont gobé des pions et des pièces avec les cavaliers pendant que le roi restait non développé ; l'échec du fou ne peut être ni bloqué ni paré.",
     "6": "…f5 ! bloque la route du fou vers h7 et attaque e5. Même après la prise en passant, les Noirs ouvrent des lignes pour leurs pièces étriquées et gardent assez de couverture autour du roi.",
@@ -2015,7 +2015,7 @@
      "8": "Nd5 attaque la dame et la sensible case c7.",
      "10": "Kd1 sort de l'échec sans paniquer.",
      "12": "Nh3 attaque la dame et couvre f2.",
-     "14": "d3 referme le filet autour de la dame errante."
+     "14": "Dg5 centralise la chasse à la dame — les Noirs sont perdus."
     },
     "4": {
      "0": "e4 revendique d'abord le centre.",
@@ -2025,7 +2025,7 @@
      "8": "Nd5 attaque la dame et la sensible case c7.",
      "10": "Kd1 sort de l'échec sans paniquer.",
      "12": "Nh3 attaque la dame et couvre f2.",
-     "14": "d3 referme le filet autour de la dame errante."
+     "14": "Dg5 centralise la chasse à la dame — les Noirs sont perdus."
     },
     "5": {
      "0": "e4 revendique d'abord le centre.",
@@ -2074,7 +2074,7 @@
      "7": "Les Noirs défendent g7 tout en attaquant f2, mais placent la dame trop tôt ; Nd5 frappe la dame et c7 en même temps.",
      "9": "Les Noirs prennent un pion avec échec et s’attendent à la panique, mais laissent la dame en rade ; Kd1 ferme calmement les issues.",
      "11": "Les Noirs déclouent et protègent g7 au prix du droit de roquer ; Nh3 commence la chasse finale à la dame.",
-     "13": "Les Noirs centralisent la dame piégée et menacent les pièces, mais n’ont aucune case de fuite ; d3 achève le filet."
+     "13": "h5 chasse la dame de g4 — elle n'a aucune bonne sortie."
     },
     "4": {
      "1": "Les Noirs prennent de l'espace au centre et ouvrent les fous ; e5 devient aussi votre cible f4 tandis que Nc3 garde les options ouvertes.",
@@ -2083,7 +2083,7 @@
      "7": "Les Noirs défendent g7 tout en attaquant f2, mais placent la dame trop tôt ; Nd5 frappe la dame et c7 en même temps.",
      "9": "Les Noirs prennent un pion avec échec et s’attendent à la panique, mais laissent la dame en rade ; Kd1 ferme calmement les issues.",
      "11": "Les Noirs déclouent et protègent g7 au prix du droit de roquer ; Nh3 commence la chasse finale à la dame.",
-     "13": "Les Noirs centralisent la dame piégée et menacent les pièces, mais n’ont aucune case de fuite ; d3 achève le filet."
+     "13": "h5 chasse la dame de g4 — elle n'a aucune bonne sortie."
     },
     "5": {
      "1": "Les Noirs prennent de l'espace au centre et ouvrent les fous ; e5 devient aussi votre cible f4 tandis que Nc3 garde les options ouvertes.",
@@ -3383,7 +3383,7 @@
      "9": "La dame rejoint la pression sur d4 et vise aussi b2.",
      "11": "Échange la base quand cela relâche le centre blanc.",
      "13": "Le bord n’est qu’un escalier : le cavalier va vers f5.",
-     "15": "Installe-toi en f5 et ajoute encore plus de pression sur d4."
+     "15": "Dxb2 empoche le pion — l'incursion côté dame garde les Blancs honnêtes."
     },
     "6": {
      "1": "Prépare d’abord …d5 ; le pion e est ton garde du corps central.",
@@ -3452,7 +3452,7 @@
      "8": "Les blancs développent, défendant encore d4 — solides mais passives ; ton …Db6 s’empile sur d4 et vise b2.",
      "10": "Les blancs développent modestement, vers le roque — rien d’agressif ; ton …cxd4 relâche le centre pendant qu’elles sont lentes.",
      "12": "Les blancs reprennent, gardant un pion central, mais d4 est maintenant isolé et faible.",
-     "14": "Les blancs roquent en sécurité — sans créer de menaces ; ton …Cf5 atterrit avec une pression maximale sur d4."
+     "14": "Fxh6 gagne de l'espace vers votre roi — …Dxb2 gagne le pion et garde la pression."
     },
     "6": {
      "0": "Les blancs prennent le centre, libérant dame et fou — ton …e6 prépare …d5 pour le contester aussitôt.",
@@ -4779,7 +4779,7 @@
      "9": "Les Noirs échangent le cavalier pour émousser votre attaque et ouvrir la colonne e.",
      "11": "Les Noirs se développent et préparent …Nf6, mais la colonne e est dangereuse.",
      "13": "Les Noirs contestent la colonne e et lorgnent …Bg4.",
-     "15": "Les Noirs clouent le cavalier f3 et préparent …Be6.",
+     "15": "Ff5 développe le fou hors de la chaîne de pions — l'orgueil de la Caro.",
      "17": "Les Noirs bloquent la colonne e et contestent le cavalier e5."
     },
     "4": {
@@ -4790,7 +4790,7 @@
      "9": "Les Noirs échangent le cavalier pour émousser votre attaque et ouvrir la colonne e.",
      "11": "Les Noirs se développent et préparent …Nf6, mais la colonne e est dangereuse.",
      "13": "Les Noirs contestent la colonne e et lorgnent …Bg4.",
-     "15": "Les Noirs clouent le cavalier f3 et préparent …Be6.",
+     "15": "Ff5 développe le fou hors de la chaîne de pions — l'orgueil de la Caro.",
      "17": "Les Noirs bloquent la colonne e et contestent le cavalier e5."
     },
     "5": {
@@ -4800,8 +4800,8 @@
      "7": "Les Noirs soutiennent d4 et préparent …Nc6 pour faire pression sur le pion.",
      "9": "Les Noirs défendent d4 et se développent, vous invitant à prendre.",
      "11": "Les Noirs échangent sur d4, laissant le pion isolé mais actif.",
-     "13": "Les Noirs défendent d4 avec la dame et lorgnent b2.",
-     "15": "Les Noirs ouvrent le fou et préparent le roque."
+     "13": "Fd7 se développe et garde indirectement le pion d4.",
+     "15": "a6 gagne de l'espace et vise b5."
     },
     "6": {
      "1": "Les Noirs préparent …d5 avec le pion c.",
@@ -4810,8 +4810,8 @@
      "7": "Les Noirs développent le fou hors de la chaîne — la fierté de la Caro.",
      "9": "Les Noirs reculent et gardent le fou sur la diagonale h7–g6.",
      "11": "Les Noirs empêchent h5 et donnent une case de fuite au fou.",
-     "13": "Les Noirs mettent le fou à l'abri, mais il est maintenant une cible.",
-     "15": "Les Noirs attaquent la dame et affaiblissent f7 et h6."
+     "13": "Fd7 se développe et garde indirectement le pion d4.",
+     "15": "a6 gagne de l'espace et vise b5."
     }
    }
   },
@@ -4851,7 +4851,7 @@
     "Les Noirs construisent le Stonewall.",
     "La réponse au Stonewall, de mémoire.",
     "Les Noirs jouent la Hollandaise classique avec …Be7 et …Qe8.",
-    "Les Noirs frappent tôt avec …e5. De mémoire : prends-le.",
+    "Les Noirs construisent la coque du fianchetto. De mémoire : fixez avec c4.",
     "Quatre dispositifs hollandais, une seule méthode blanche : g3, Bg2, c4 et d5."
    ],
    "notes": {
@@ -4914,7 +4914,7 @@
      "2": "g3 prépare Bg2 — le fou qui punira les cases noires affaiblies des Noirs.",
      "4": "Bg2 prend la grande diagonale et vise e4 et d5.",
      "6": "Nf3 développe et contrôle e5, la case que …f5 a affaiblie.",
-     "8": "dxe5 ! gagne un pion et ouvre la colonne d alors que le roi noir n'a pas roqué."
+     "8": "c4 défie le centre et construit de l'espace côté dame avant le roque noir."
     }
    },
    "theirNotes": {
@@ -4971,7 +4971,7 @@
      "1": "…f5 prend de l'espace mais affaiblit e5 et e6.",
      "3": "…Nf6 contrôle e4 et développe.",
      "5": "…d6 soutient …e5 mais laisse le centre flexible.",
-     "7": "…e5 frappe d4, mais le pion est mal défendu."
+     "7": "…g6 prépare le fianchetto et garde le centre flexible."
     }
    }
   },
@@ -7153,10 +7153,10 @@
      "7": "Capturez le pion d4 avec le cavalier. Cette contre-attaque tactique est la réponse recommandée par Roiz.",
      "9": "Jouez …c6 avant de recapturer. Le fou est attaqué d’abord, donc les Blancs ne peuvent pas simplement garder la pièce supplémentaire.",
      "11": "Maintenant recapturez en d4. Le matériel est égal et votre masse de pions centrale devient la nouvelle question.",
-     "13": "Répliquez avec …d5. Le pion attaque le fou et empêche les Blancs de consolider le centre.",
-     "15": "Recapturez avec le pion c et gardez deux pions centraux connectés.",
-     "17": "Développez le fou pour que le roi puisse enfin quitter le centre.",
-     "19": "Roquez. Vos pions centraux sont larges, mais le roi doit être en sécurité avant qu’ils n’avancent davantage."
+     "13": "b5 gagne de l'espace côté dame avant le grand roque blanc.",
+     "15": "d5 ! frappe le pion central — la paire avance.",
+     "17": "Dxd5 reprend — les dames sortent et la reprise par le roi suit.",
+     "19": "Cxd5 gagne la dame — le marché berlinois paie : sans dames, solide et sûr."
     }
    },
    "theirNotes": {
@@ -7211,10 +7211,10 @@
      "6": "Les Blancs jouent d4 immédiatement, espérant que l’ouverture devienne un exercice de saisie de pions.",
      "8": "Les Blancs capturent votre cavalier et espèrent rester une pièce devant ; …c6 attaque le fou avant qu’il ne s’échappe.",
      "10": "Les Blancs sauvent le fou activement, mais doivent surveiller le cavalier en d4 et la tension centrale.",
-     "12": "Les Blancs roquent avant de résoudre le centre ; votre contre-attaque …d5 arrive immédiatement.",
-     "14": "Les Blancs échangent en d5 pour réduire la masse centrale.",
-     "16": "Les Blancs reculent le fou et le préservent, vous concédant un large centre.",
-     "18": "Les Blancs utilisent la colonne e avant votre roque ; terminez le développement sans paniquer."
+     "12": "Dd4 prend le pion — la dame blanche fait une incursion avant de roquer.",
+     "14": "Fd3 se développe vers h7 — le centre reste tendu.",
+     "16": "exd5 ouvre le centre — votre reprise …Dxd5 suit.",
+     "18": "Dxd5 prend votre dame — Cxd5 scelle le marché."
     }
    }
   },
@@ -7619,10 +7619,9 @@
      "3": "Recapturez au centre. Votre dame est une cible, mais aussi une pièce déjà en jeu.",
      "5": "Répliquez avec …e5 au lieu de reculer passivement. C’est le gambit du répertoire : l’activité avant le matériel.",
      "7": "Clouez le cavalier avec …Fb4. Il ne peut pas prendre votre dame parce que cela exposerait le roi blanc en e1.",
-     "9": "Seulement maintenant reculez en a5. Les Blancs ont brisé le clouage avec Fd2, donc la dame choisit la même case active et sûre.",
-     "11": "Développez vers le centre. …Cc6 attaque d4 et garde la tension centrale vivante.",
-     "13": "Choisissez la route tranquille du cavalier. …Cge7 développe sans bloquer le fou et rapproche le roque.",
-     "15": "Roquez avant de relâcher le centre. Votre gambit est devenu une position compacte et entièrement développée."
+     "9": "Échangez les dames à vos conditions — Dxd4 stoppe le rouleau central blanc.",
+     "11": "Cc6 se développe et attaque d4 — la tension reste vive.",
+     "13": "Dd6 garde la dame active et vise h2."
     },
     "6": {
      "1": "Défiez e4 immédiatement. Le centre est votre premier champ de bataille.",
@@ -7678,9 +7677,9 @@
      "4": "Les Blancs saisissent l’espace central avant de développer le cavalier de dame. La réponse gambit est …e5.",
      "6": "Les Blancs attaquent la dame avec Cc3, mais atterrissent exactement sur la diagonale que votre fou peut clouer.",
      "8": "Les Blancs brisent le clouage et renouvellent la menace sur votre dame. Maintenant elle doit partir.",
-     "10": "Les Blancs développent et attaquent e5. Votre pion central fait partie du combat, pas une relique à défendre pour toujours.",
-     "12": "Les Blancs préparent le petit roque. Les deux camps font la course pour terminer le développement avant l’ouverture du centre.",
-     "14": "Les Blancs roquent et gardent la tension centrale. Votre roi doit rejoindre immédiatement la course à la sécurité."
+     "10": "Fd3 se développe vers h7 — le centre reste tendu.",
+     "12": "Cf3 se développe et attaque e5 — répondez par …Dd6 en gardant la pression.",
+     "14": "Les Blancs roquent — continuez à développer avec des menaces, sans saisir de pions."
     },
     "6": {
      "0": "Les Blancs prennent le centre et attendent votre défi.",
@@ -7766,9 +7765,9 @@
      "8": "Roquez d’abord, puis frappez. L’ordre Marshall garde la rupture centrale honnête.",
      "10": "d4 frappe immédiatement. Vous offrez une tension centrale, et parfois un pion, pour des lignes ouvertes et de la vitesse.",
      "12": "Te1 centralise la tour et renforce e4. La colonne ouverte compte plus que le pion en d4.",
-     "14": "Fb3 préserve encore le fou espagnol, visant toujours le côté roi des Noirs.",
-     "16": "c3 mine le pion avancé au lieu de le chasser avec la dame. Obligez les Noirs à prouver le pion supplémentaire.",
-     "18": "Cxc3 recapture avec développement. Le cavalier atterrit au centre pendant que les Noirs ont encore besoin de temps pour se coordonner."
+     "14": "Cxd4 accepte la rupture centrale — l'échange de pions favorise le camp développé.",
+     "16": "Cxc6 gagne la course à la paire de fous par le développement — structure ensuite, tempi d'abord.",
+     "18": "Rh1 sort de l'échec — le pion Marshall achète l'activité, pas une réfutation ; les Blancs sont bien."
     },
     "4": {
      "0": "e4 revendique le centre en premier.",
@@ -7778,9 +7777,9 @@
      "8": "Roquez d’abord, puis frappez. L’ordre Marshall garde la rupture centrale honnête.",
      "10": "d4 frappe immédiatement. Vous offrez une tension centrale, et parfois un pion, pour des lignes ouvertes et de la vitesse.",
      "12": "Te1 centralise la tour et renforce e4. La colonne ouverte compte plus que le pion en d4.",
-     "14": "Fb3 préserve encore le fou espagnol, visant toujours le côté roi des Noirs.",
-     "16": "c3 mine le pion avancé au lieu de le chasser avec la dame. Obligez les Noirs à prouver le pion supplémentaire.",
-     "18": "Cxc3 recapture avec développement. Le cavalier atterrit au centre pendant que les Noirs ont encore besoin de temps pour se coordonner."
+     "14": "Cxd4 accepte la rupture centrale — l'échange de pions favorise le camp développé.",
+     "16": "Cxc6 gagne la course à la paire de fous par le développement — structure ensuite, tempi d'abord.",
+     "18": "Rh1 sort de l'échec — le pion Marshall achète l'activité, pas une réfutation ; les Blancs sont bien."
     },
     "5": {
      "0": "e4 revendique le centre en premier.",
@@ -7788,8 +7787,8 @@
      "4": "Fb5 cloue toujours le défenseur de e5.",
      "6": "Cc3 accueille le Schliemann calmement. Développez, gardez e4, et obligez les Noirs à prouver le sacrifice de pion.",
      "8": "exf5 accepte le défi. L’abri du roi noir est maintenant définitivement relâché.",
-     "10": "Cd4 centralise le cavalier attaqué. Il frappe aussi c6 et empêche les pions centraux noirs de rouler librement.",
-     "12": "Fe2 termine la coque côté roi. Ne poursuivez pas le pion avancé avant que votre roi ne soit en sécurité.",
+     "10": "Ch4 retraite le cavalier attaqué avec des idées : f5 et g6 ensuite.",
+     "12": "d3 offre calmement un abri au pion e — les Noirs doivent prouver le sacrifice.",
      "14": "Roquez. Les Noirs ont de l’espace, mais le pion f manquant et le pion e surétendu sont des défauts à long terme."
     },
     "6": {
@@ -7829,9 +7828,9 @@
      "7": "Les Noirs attaquent e4 avant le roque, donc votre d4 doit être une décision plutôt qu’une habitude.",
      "9": "Les Noirs saisissent e4 avec le cavalier : le pion Marshall. Maintenant d4 riposte au centre.",
      "11": "Les Noirs gagnent un pion et réduisent le centre, mais ouvrent des lignes avec un retard de développement ; le roque est votre réponse.",
-     "13": "Les Noirs développent vers la sécurité et gardent le pion supplémentaire, mais les pièces à la dame restent endormies ; Te1 augmente la pression centrale.",
-     "15": "Les Noirs renforcent e5 et préparent le roque, mais restent à l’étroit ; c3 attaque le pion qui essaie de tenir le centre.",
-     "17": "Les Noirs saisissent un second pion pour un moment, mais permettent à votre cavalier d’entrer au centre avec tempo.",
+     "13": "d5 ! frappe le centre avant que les Blancs se consolident — le point Marshall.",
+     "15": "Fd6 se développe avec la paire de pions intacte — les Noirs gardent la tension.",
+     "17": "Fxh2+ attire le roi dehors — l'activité avant le matériel.",
      "19": "Les Noirs roquent enfin et gardent le matériel proche de l’équilibre, mais votre développement et vos cases centrales racontent la vraie histoire."
     },
     "4": {
@@ -7841,9 +7840,9 @@
      "7": "Les Noirs attaquent e4 avant le roque, donc votre d4 doit être une décision plutôt qu’une habitude.",
      "9": "Les Noirs saisissent e4 avec le cavalier : le pion Marshall. Maintenant d4 riposte au centre.",
      "11": "Les Noirs gagnent un pion et réduisent le centre, mais ouvrent des lignes avec un retard de développement ; le roque est votre réponse.",
-     "13": "Les Noirs développent vers la sécurité et gardent le pion supplémentaire, mais les pièces à la dame restent endormies ; Te1 augmente la pression centrale.",
-     "15": "Les Noirs renforcent e5 et préparent le roque, mais restent à l’étroit ; c3 attaque le pion qui essaie de tenir le centre.",
-     "17": "Les Noirs saisissent un second pion pour un moment, mais permettent à votre cavalier d’entrer au centre avec tempo.",
+     "13": "d5 ! frappe le centre avant que les Blancs se consolident — le point Marshall.",
+     "15": "Fd6 se développe avec la paire de pions intacte — les Noirs gardent la tension.",
+     "17": "Fxh2+ attire le roi dehors — l'activité avant le matériel.",
      "19": "Les Noirs roquent enfin et gardent le matériel proche de l’équilibre, mais votre développement et vos cases centrales racontent la vraie histoire."
     },
     "5": {
@@ -7852,8 +7851,8 @@
      "5": "Le Schliemann attaque e4 et offre un pion pour des lignes ouvertes, mais affaiblit le roi noir ; Cc3 reste calme.",
      "7": "Les Noirs développent et contre-attaquent e4 au lieu de défendre f5 ; exf5 accepte le dégât structurel.",
      "9": "Les Noirs chassent votre cavalier et gagnent de l’espace, mais le pion e peut devenir surétendu ; Cd4 choisit la case centrale.",
-     "11": "Les Noirs développent activement vers f2 et le centre, pourtant laissent le roi manquer de couverture ; Fe2 prépare le roque.",
-     "13": "Les Noirs roquent avec un pion f manquant. Vous pouvez roquer aussi, puis attaquer le pion e avancé et le roi ouvert."
+     "11": "d5 frappe avant que les Blancs ne roquent — le point du Schliemann.",
+     "13": "exd3 ouvre la colonne vers votre roi — le roque y répond."
     },
     "6": {
      "1": "Les Noirs revendiquent un espace central égal, mais e5 devient une cible ; votre Cf3 l’attaque immédiatement.",
@@ -8388,7 +8387,7 @@
      "6": "Échangez en d5. Vous transposez vers une structure Alapin favorable plutôt que de défendre un pion.",
      "8": "Recapturez en d4. La dame noire précoce est exposée pendant que vous gardez le pion central.",
      "10": "Attaquez la dame tout en développant. Ce tempo est pourquoi la transposition favorise les Blancs.",
-     "12": "Continuez à développer. Vous avez le centre et un jeu de pièces facile."
+     "12": "Dc2 ! garde la dame active et vise la colonne c."
     },
     "7": {
      "0": "Commencez par e4. Contre la Sibérienne, des ordres de coups précis comptent plus que l’habitude.",
@@ -8468,7 +8467,7 @@
      "5": "Les Noirs défient votre centre immédiatement. Acceptez la transposition au lieu de vous accrocher au pion du gambit.",
      "7": "Les Noirs recapturent au centre, mais la dame est entrée tôt sur l’échiquier.",
      "9": "Les Noirs développent vers d4, mais doivent maintenant dépenser du temps à sauver la dame.",
-     "11": "La dame recule et les Noirs perdent un autre tempo. Votre avantage de développement est réel."
+     "11": "Dxd4 prend le pion — les pions centraux blancs ne laissent pas de répit à la dame noire."
     },
     "7": {
      "1": "Les Noirs choisissent la Sicilienne et acceptent un combat pour le centre.",
@@ -8514,7 +8513,7 @@
    "why": {
     "1": "Dd5! frappe b5 et f7 à la fois. Après …bxc4, Dxa8 gagne la tour — la rafle de la dame paie.",
     "2": "Cb5! change l'histoire avant …Cg4. Après e5 a6, exf6 ouvre la position — axb5 fxg7 brise définitivement la paire de fous noirs.",
-    "3": "e5 ! arrive avec tempo parce que le cavalier est déjà en f6.",
+    "3": "e5 ! arrive avec tempo parce que le cavalier est déjà en f6. …Cxe5 fxe5 dxe5 entre dans Fxf7+ : le centre s'ouvre sur le roi noir, et Dxd8 gagne la tour.",
     "5": "Cb5 ! invite axb5, après quoi Dxb5 atterrit avec une pression écrasante le long de la diagonale vers e8. Le matériel compte moins que le développement gelé des Noirs et leur roi central."
    }
   },
@@ -9018,7 +9017,7 @@
      "19": "…Nd4 pose le cavalier au centre de votre camp et vise c2, e2 et f3.",
      "21": "…Qc5 maintient la pression sur c4 ; …Qa6 est l’autre retraite populaire.",
      "23": "…Nf6 se développe avec souplesse et couvre d5 et e4.",
-     "25": "…Re8 soutient les idées de …e5 depuis la tour qui a roqué côté dame."
+     "25": "…c6 renforce d5 — les Noirs restent solides face à votre coin."
     },
     "3": {
      "1": "…d5 défie immédiatement votre pion e4.",
@@ -9033,7 +9032,7 @@
      "19": "…Nd4 pose le cavalier au centre de votre camp et vise c2, e2 et f3.",
      "21": "…Qc5 maintient la pression sur c4 ; …Qa6 est l’autre retraite populaire.",
      "23": "…Nf6 se développe avec souplesse et couvre d5 et e4.",
-     "25": "…Re8 soutient les idées de …e5 depuis la tour qui a roqué côté dame."
+     "25": "…c6 renforce d5 — les Noirs restent solides face à votre coin."
     },
     "4": {
      "1": "…d5 défie immédiatement votre pion e4.",
@@ -9178,7 +9177,7 @@
      "15": "…Be7 prépare le petit roque.",
      "17": "…O-O roque côté roi ; votre schéma Be3/Qd2 est achevé en premier.",
      "19": "…Bxf3 échange le fou de g4 contre votre cavalier ; vous reprenez avec Be2xf3.",
-     "21": "…Nd5 occupe le centre et frappe Nc3 et Be3, mais votre plan Rfd1 et a3 suit."
+     "21": "…Cd7 couvre d5 depuis le flanc — votre plan a3 suit."
     },
     "7": {
      "1": "…d5 défie immédiatement votre pion e4.",
@@ -9191,7 +9190,7 @@
      "15": "…Be7 prépare le petit roque.",
      "17": "…O-O roque côté roi ; votre schéma Be3/Qd2 est achevé en premier.",
      "19": "…Bxf3 échange le fou de g4 contre votre cavalier ; vous reprenez avec Be2xf3.",
-     "21": "…Nd5 occupe le centre et frappe Nc3 et Be3, mais votre plan Rfd1 et a3 suit."
+     "21": "…Cd7 couvre d5 depuis le flanc — votre plan a3 suit."
     }
    }
   },

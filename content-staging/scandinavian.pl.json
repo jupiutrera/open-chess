@@ -1,172 +1,171 @@
 {
-  "lessons": {
-    "scandinavian-setup": {
-      "title": "Build the Scandinavian from move one",
-      "intro": "Do not memorise a queen move — understand the bargain. Trade the centre pawn, accept White’s free tempo, and answer it with fast development, a safe queen and tactical resistance.",
-      "steps": [
-        "This is the standard Scandinavian centre, queen safe on a5, knight on f6.",
-        "Play the main …Qa5 Scandinavian against White’s natural centre.",
-        "Now from memory. Same queen retreat, same development order, no.",
-        "White chooses the quiet 3.Nf3 order.",
-        "The 3.Nf3 branch from memory, pin, develop.",
-        "White grabs d4 immediately.",
-        "White accepts the …e5 gambit.",
-        "You have built the same answer three ways."
-      ],
-      "notes": {
-        "1": {
-          "1": "Challenge e4 immediately. You offer a central trade, not a pawn hunt: the point is fast, open development.",
-          "3": "Recapture centrally. The queen comes out early, but only White’s next few tempi can tell whether that is a real.",
-          "5": "Retreat to a5, not home. The queen leaves the centre, stays active, and no longer blocks your minor pieces.",
-          "7": "Develop the knight and attack e4. The answer to White’s lead is more development, not fearful defence.",
-          "9": "Play c6 before e6. It controls d5 and opens the a5–c7 diagonal, so the queen always has a retreat.",
-          "11": "Bring the bishop outside the pawn chain before playing …e6. Active pieces are the bargain you chose on move one.",
-          "13": "Now close the structure with …e6. The king is closer to castling and your centre is compact."
-        },
-        "2": {
-          "1": "Challenge e4 immediately. You offer a central trade, not a pawn hunt: the point is fast, open development.",
-          "3": "Recapture centrally. The queen comes out early, but only White’s next few tempi can tell whether that is a real.",
-          "5": "Retreat to a5, not home. The queen leaves the centre, stays active, and no longer blocks your minor pieces.",
-          "7": "Develop the knight and attack e4. The answer to White’s lead is more development, not fearful defence.",
-          "9": "Play c6 before e6. It controls d5 and opens the a5–c7 diagonal, so the queen always has a retreat.",
-          "11": "Bring the bishop outside the pawn chain before playing …e6. Active pieces are the bargain you chose on move one.",
-          "13": "Now close the structure with …e6. The king is closer to castling and your centre is compact."
-        },
-        "3": {
-          "1": "Challenge e4 immediately. You accept the central trade because it gives your pieces open lines.",
-          "3": "Recapture with the queen. The exposure is temporary if every next move develops or creates pressure.",
-          "5": "Pin the knight at once.",
-          "7": "Develop toward d4. The knight pressures the centre and keeps the queen connected to the fight.",
-          "9": "Attack e4 while finishing kingside development. You are still not spending moves guarding pawns.",
-          "11": "When Nc3 finally attacks the queen, use the same retreat. a5 is active, centralised enough, and difficult to hit again.",
-          "13": "Solidify with …e6 only after both bishops have room. Development first, structure second."
-        },
-        "4": {
-          "1": "Challenge e4 immediately. You accept the central trade because it gives your pieces open lines.",
-          "3": "Recapture with the queen. The exposure is temporary if every next move develops or creates pressure.",
-          "5": "Pin the knight at once.",
-          "7": "Develop toward d4. The knight pressures the centre and keeps the queen connected to the fight.",
-          "9": "Attack e4 while finishing kingside development. You are still not spending moves guarding pawns.",
-          "11": "When Nc3 finally attacks the queen, use the same retreat. a5 is active, centralised enough, and difficult to hit again.",
-          "13": "Solidify with …e6 only after both bishops have room. Development first, structure second."
-        },
-        "5": {
-          "1": "Challenge e4 immediately. The Scandinavian does not wait for White to choose the whole shape of the game.",
-          "3": "Recapture centrally. Your queen is a target, but also a piece already in the game.",
-          "5": "Strike back with …e5 instead of retreating passively. This is the repertoire gambit: activity before material.",
-          "7": "Pin the knight with …Bb4. It cannot take your queen because that would expose the white king on e1.",
-          "9": "Only now retreat to a5. White broke the pin with Bd2, so the queen chooses the same safe active square.",
-          "11": "Develop toward the centre. …Nc6 attacks d4 and keeps the central tension alive.",
-          "13": "Choose the quiet knight route. …Nge7 develops without blocking the bishop and brings castling closer.",
-          "15": "Castle before releasing the centre. Your gambit has become a compact, fully developed position."
-        },
-        "6": {
-          "1": "Challenge e4 immediately. The centre is your first battlefield.",
-          "3": "Recapture with the queen. You are ready to trade her if White accepts the gambit pawn.",
-          "5": "Offer the e-pawn. White can take it, but then the position opens before the white king is safe.",
-          "7": "Trade queens with check. The point is not greed: White’s king must capture and loses castling rights.",
-          "9": "Develop with a threat. …Nc6 attacks the e5 pawn and continues the lead in mobilisation.",
-          "11": "Bring the second knight out. It heads toward g6 or f5, adding more pressure to e5.",
-          "13": "Jump to g6. The knight hits e5 and asks the f4 bishop where it belongs.",
-          "15": "Develop the bishop actively. You are still a pawn down, but every piece is playing."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "White takes the centre and invites you to prove that …d5 is more than a pawn offer.",
-          "2": "White accepts the trade and forces your queen to recapture before your knights are out.",
-          "4": "White develops with tempo. Nc3 attacks the queen, the free move White gets for the opening bargain.",
-          "6": "White plants a pawn on d4 and tries to turn the extra development into permanent central space.",
-          "8": "White develops, guards d4 and prepares castling. Every natural move increases the pressure to be accurate.",
-          "10": "White points the bishop at f7 and keeps options on both wings. Your bishop must leave before …e6.",
-          "12": "White connects the heavy pieces and prepares central or queenside play. Your setup is compact, not passive."
-        },
-        "2": {
-          "0": "White takes the centre and invites you to prove that …d5 is more than a pawn offer.",
-          "2": "White accepts the trade and forces your queen to recapture before your knights are out.",
-          "4": "White develops with tempo. Nc3 attacks the queen, the free move White gets for the opening bargain.",
-          "6": "White plants a pawn on d4 and tries to turn the extra development into permanent central space.",
-          "8": "White develops, guards d4 and prepares castling. Every natural move increases the pressure to be accurate.",
-          "10": "White points the bishop at f7 and keeps options on both wings. Your bishop must leave before …e6.",
-          "12": "White connects the heavy pieces and prepares central or queenside play. Your setup is compact, not passive."
-        },
-        "3": {
-          "0": "White takes the centre and waits for your Scandinavian challenge.",
-          "2": "White accepts the trade, expecting the queen recapture to cost you time.",
-          "4": "White develops without attacking the queen. That is quieter than Nc3, but it gives you the g4 pin.",
-          "6": "White unpins and prepares to castle. Your active pieces must keep asking questions.",
-          "8": "White claims the centre a move later than usual. You answer with development rather than panic.",
-          "10": "White finally wins the queen tempo. Now the free development lead is real and must be met exactly.",
-          "12": "White puts the king safe and connects the rooks. Your reply is compact development, not greed."
-        },
-        "4": {
-          "0": "White takes the centre and waits for your Scandinavian challenge.",
-          "2": "White accepts the trade, expecting the queen recapture to cost you time.",
-          "4": "White develops without attacking the queen. That is quieter than Nc3, but it gives you the g4 pin.",
-          "6": "White unpins and prepares to castle. Your active pieces must keep asking questions.",
-          "8": "White claims the centre a move later than usual. You answer with development rather than panic.",
-          "10": "White finally wins the queen tempo. Now the free development lead is real and must be met exactly.",
-          "12": "White puts the king safe and connects the rooks. Your reply is compact development, not greed."
-        },
-        "5": {
-          "0": "White takes the centre. Your answer must be immediate.",
-          "2": "White trades on d5 and expects the queen to become a target.",
-          "4": "White grabs central space before developing the queen knight. The gambit answer is …e5.",
-          "6": "White attacks the queen with Nc3, but lands exactly on the diagonal your bishop can pin.",
-          "8": "White breaks the pin and renews the threat to your queen. Now she must leave.",
-          "10": "White develops and attacks e5. Your central pawn is part of the fight, not a relic to defend forever.",
-          "12": "White prepares short castling. Both sides are racing to finish development before the centre opens.",
-          "14": "White castles and keeps central tension. Your king must join the safety race immediately."
-        },
-        "6": {
-          "0": "White takes the centre and waits for your challenge.",
-          "2": "White accepts the central trade and expects the queen to become a target.",
-          "4": "White grabs d4 before preparing development. The gambit reply must be instant.",
-          "6": "White accepts the pawn. In return, the queens come off and the white king is dragged into the open.",
-          "8": "White captures the queen with the king. The extra pawn now costs castling rights and coordination.",
-          "10": "White develops while defending e5. Your lead is in pieces, not material.",
-          "12": "White brings the queen knight out and stabilises the extra pawn. You must keep developing with threats.",
-          "14": "White preserves the bishop and protects e5 again. The position is exactly the gambit bargain: pawn against activity."
-        }
-      }
+ "lessons": {
+  "scandinavian-setup": {
+   "title": "Build the Scandinavian from move one",
+   "intro": "Do not memorise a queen move — understand the bargain. Trade the centre pawn, accept White’s free tempo, and answer it with fast development, a safe queen and tactical resistance.",
+   "steps": [
+    "This is the standard Scandinavian centre, queen safe on a5, knight on f6.",
+    "Play the main …Qa5 Scandinavian against White’s natural centre.",
+    "Now from memory. Same queen retreat, same development order, no.",
+    "White chooses the quiet 3.Nf3 order.",
+    "The 3.Nf3 branch from memory, pin, develop.",
+    "White grabs d4 immediately.",
+    "White accepts the …e5 gambit.",
+    "You have built the same answer three ways."
+   ],
+   "notes": {
+    "1": {
+     "1": "Challenge e4 immediately. You offer a central trade, not a pawn hunt: the point is fast, open development.",
+     "3": "Recapture centrally. The queen comes out early, but only White’s next few tempi can tell whether that is a real.",
+     "5": "Retreat to a5, not home. The queen leaves the centre, stays active, and no longer blocks your minor pieces.",
+     "7": "Develop the knight and attack e4. The answer to White’s lead is more development, not fearful defence.",
+     "9": "Play c6 before e6. It controls d5 and opens the a5–c7 diagonal, so the queen always has a retreat.",
+     "11": "Bring the bishop outside the pawn chain before playing …e6. Active pieces are the bargain you chose on move one.",
+     "13": "Now close the structure with …e6. The king is closer to castling and your centre is compact."
     },
-    "scandinavian-plans": {
-      "title": "Turn the pawn trade into piece activity",
-      "intro": "White usually gets the first free developing move. Your answer is not to defend everything: it is active pieces, a safe queen, the …e5 counter-gambit when offered, and sometimes the direct Viking centre.",
-      "steps": [
-        "The solid centre is a launching pad, not a hiding place.",
-        "Use the pin that makes the attack meaningless.",
-        "Trade queens on your terms.",
-        "This is the gambit bargain after the queen trade."
-      ],
-      "why": {
-        "1": "…Gb4! przypina skoczka do króla, więc Sxd5 jest nielegalne. Dopiero po Gd2 hetman zbija na d4.",
-        "2": "…Qxd1+! forces the king to recapture and surrender castling rights. …Nc6 then attacks e5 while developing. The pawn was a price for open lines and coordination."
-      }
+    "2": {
+     "1": "Challenge e4 immediately. You offer a central trade, not a pawn hunt: the point is fast, open development.",
+     "3": "Recapture centrally. The queen comes out early, but only White’s next few tempi can tell whether that is a real.",
+     "5": "Retreat to a5, not home. The queen leaves the centre, stays active, and no longer blocks your minor pieces.",
+     "7": "Develop the knight and attack e4. The answer to White’s lead is more development, not fearful defence.",
+     "9": "Play c6 before e6. It controls d5 and opens the a5–c7 diagonal, so the queen always has a retreat.",
+     "11": "Bring the bishop outside the pawn chain before playing …e6. Active pieces are the bargain you chose on move one.",
+     "13": "Now close the structure with …e6. The king is closer to castling and your centre is compact."
     },
-    "scandinavian-traps": {
-      "title": "Scandinavian traps and anti-greed tactics",
-      "intro": "The Scandinavian is not a pawn-grabbing opening. Learn the queen pin you must avoid, the poisoned b2 pawn you must not eat, and the central punishment waiting for a careless bishop grab.",
-      "steps": [
-        "…Qc6 looks like a natural central retreat.",
-        "Play the pinning move White is dreaming of.",
-        "Trap the queen with the knight jump.",
-        "Spring the queen-hunt net exactly.",
-        "Punish the greed through the centre before the pieces resettle.",
-        "d5! opens the centre while the bishop is off duty."
-      ],
-      "why": {
-        "1": "Bb5! pins the queen to the king. …Bxf3 fails to Qxf3, and …Qxb5 fails to Nxb5.",
-        "2": "Na4! attacks the queen.",
-        "3": "…Sxg6! wypędza wieżę i utrzymuje sieć zamkniętą. Po …hxg6, Sb5 pokrywa a3 i celuje w c7 — hetman na b2 nie ma powrotu.",
-        "4": "d5! otwiera centrum, gdy goniec jest poza służbą. Po …cxd5, Sxd5 odsyła hetmana, bo grozi Sc7+, a …Sxf6+ utrzymuje presję."
-      }
+    "3": {
+     "1": "Challenge e4 immediately. You accept the central trade because it gives your pieces open lines.",
+     "3": "Recapture with the queen. The exposure is temporary if every next move develops or creates pressure.",
+     "5": "Pin the knight at once.",
+     "7": "Develop toward d4. The knight pressures the centre and keeps the queen connected to the fight.",
+     "9": "Attack e4 while finishing kingside development. You are still not spending moves guarding pawns.",
+     "11": "When Nc3 finally attacks the queen, use the same retreat. a5 is active, centralised enough, and difficult to hit again.",
+     "13": "Solidify with …e6 only after both bishops have room. Development first, structure second."
+    },
+    "4": {
+     "1": "Challenge e4 immediately. You accept the central trade because it gives your pieces open lines.",
+     "3": "Recapture with the queen. The exposure is temporary if every next move develops or creates pressure.",
+     "5": "Pin the knight at once.",
+     "7": "Develop toward d4. The knight pressures the centre and keeps the queen connected to the fight.",
+     "9": "Attack e4 while finishing kingside development. You are still not spending moves guarding pawns.",
+     "11": "When Nc3 finally attacks the queen, use the same retreat. a5 is active, centralised enough, and difficult to hit again.",
+     "13": "Solidify with …e6 only after both bishops have room. Development first, structure second."
+    },
+    "5": {
+     "1": "Challenge e4 immediately. The Scandinavian does not wait for White to choose the whole shape of the game.",
+     "3": "Recapture centrally. Your queen is a target, but also a piece already in the game.",
+     "5": "Strike back with …e5 instead of retreating passively. This is the repertoire gambit: activity before material.",
+     "7": "Pin the knight with …Bb4. It cannot take your queen because that would expose the white king on e1.",
+     "9": "Wymień hetmany na swoich warunkach — Qxd4 zatrzymuje centralny walec białych.",
+     "11": "Nc6 rozwija się i atakuje d4 — napięcie pozostaje żywe.",
+     "13": "Qd6 trzyma hetmana aktywną i celuje w h2."
+    },
+    "6": {
+     "1": "Challenge e4 immediately. The centre is your first battlefield.",
+     "3": "Recapture with the queen. You are ready to trade her if White accepts the gambit pawn.",
+     "5": "Offer the e-pawn. White can take it, but then the position opens before the white king is safe.",
+     "7": "Trade queens with check. The point is not greed: White’s king must capture and loses castling rights.",
+     "9": "Develop with a threat. …Nc6 attacks the e5 pawn and continues the lead in mobilisation.",
+     "11": "Bring the second knight out. It heads toward g6 or f5, adding more pressure to e5.",
+     "13": "Jump to g6. The knight hits e5 and asks the f4 bishop where it belongs.",
+     "15": "Develop the bishop actively. You are still a pawn down, but every piece is playing."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "0": "White takes the centre and invites you to prove that …d5 is more than a pawn offer.",
+     "2": "White accepts the trade and forces your queen to recapture before your knights are out.",
+     "4": "White develops with tempo. Nc3 attacks the queen, the free move White gets for the opening bargain.",
+     "6": "White plants a pawn on d4 and tries to turn the extra development into permanent central space.",
+     "8": "White develops, guards d4 and prepares castling. Every natural move increases the pressure to be accurate.",
+     "10": "White points the bishop at f7 and keeps options on both wings. Your bishop must leave before …e6.",
+     "12": "White connects the heavy pieces and prepares central or queenside play. Your setup is compact, not passive."
+    },
+    "2": {
+     "0": "White takes the centre and invites you to prove that …d5 is more than a pawn offer.",
+     "2": "White accepts the trade and forces your queen to recapture before your knights are out.",
+     "4": "White develops with tempo. Nc3 attacks the queen, the free move White gets for the opening bargain.",
+     "6": "White plants a pawn on d4 and tries to turn the extra development into permanent central space.",
+     "8": "White develops, guards d4 and prepares castling. Every natural move increases the pressure to be accurate.",
+     "10": "White points the bishop at f7 and keeps options on both wings. Your bishop must leave before …e6.",
+     "12": "White connects the heavy pieces and prepares central or queenside play. Your setup is compact, not passive."
+    },
+    "3": {
+     "0": "White takes the centre and waits for your Scandinavian challenge.",
+     "2": "White accepts the trade, expecting the queen recapture to cost you time.",
+     "4": "White develops without attacking the queen. That is quieter than Nc3, but it gives you the g4 pin.",
+     "6": "White unpins and prepares to castle. Your active pieces must keep asking questions.",
+     "8": "White claims the centre a move later than usual. You answer with development rather than panic.",
+     "10": "White finally wins the queen tempo. Now the free development lead is real and must be met exactly.",
+     "12": "White puts the king safe and connects the rooks. Your reply is compact development, not greed."
+    },
+    "4": {
+     "0": "White takes the centre and waits for your Scandinavian challenge.",
+     "2": "White accepts the trade, expecting the queen recapture to cost you time.",
+     "4": "White develops without attacking the queen. That is quieter than Nc3, but it gives you the g4 pin.",
+     "6": "White unpins and prepares to castle. Your active pieces must keep asking questions.",
+     "8": "White claims the centre a move later than usual. You answer with development rather than panic.",
+     "10": "White finally wins the queen tempo. Now the free development lead is real and must be met exactly.",
+     "12": "White puts the king safe and connects the rooks. Your reply is compact development, not greed."
+    },
+    "5": {
+     "0": "White takes the centre. Your answer must be immediate.",
+     "2": "White trades on d5 and expects the queen to become a target.",
+     "4": "White grabs central space before developing the queen knight. The gambit answer is …e5.",
+     "6": "White attacks the queen with Nc3, but lands exactly on the diagonal your bishop can pin.",
+     "8": "White breaks the pin and renews the threat to your queen. Now she must leave.",
+     "10": "Bd3 rozwija się ku h7 — centrum pozostaje napięte.",
+     "12": "Nf3 rozwija się i atakuje e5 — odpowiedz …Qd6, utrzymując presję.",
+     "14": "Białe robią roszadę — kontynuuj rozwój z groźbami, bez łapania pionków."
+    },
+    "6": {
+     "0": "White takes the centre and waits for your challenge.",
+     "2": "White accepts the central trade and expects the queen to become a target.",
+     "4": "White grabs d4 before preparing development. The gambit reply must be instant.",
+     "6": "White accepts the pawn. In return, the queens come off and the white king is dragged into the open.",
+     "8": "White captures the queen with the king. The extra pawn now costs castling rights and coordination.",
+     "10": "White develops while defending e5. Your lead is in pieces, not material.",
+     "12": "White brings the queen knight out and stabilises the extra pawn. You must keep developing with threats.",
+     "14": "White preserves the bishop and protects e5 again. The position is exactly the gambit bargain: pawn against activity."
+    }
+   }
   },
-  "systems": {
-    "scandinavian": {
-      "name": "The Scandinavian",
-      "tagline": "Accept the central trade, develop fast — never grab greedily"
-    }
+  "scandinavian-plans": {
+   "title": "Turn the pawn trade into piece activity",
+   "intro": "White usually gets the first free developing move. Your answer is not to defend everything: it is active pieces, a safe queen, the …e5 counter-gambit when offered, and sometimes the direct Viking centre.",
+   "steps": [
+    "The solid centre is a launching pad, not a hiding place.",
+    "Use the pin that makes the attack meaningless.",
+    "Trade queens on your terms.",
+    "This is the gambit bargain after the queen trade."
+   ],
+   "why": {
+    "1": "…Gb4! przypina skoczka do króla, więc Sxd5 jest nielegalne. Dopiero po Gd2 hetman zbija na d4.",
+    "2": "…Qxd1+! forces the king to recapture and surrender castling rights. …Nc6 then attacks e5 while developing. The pawn was a price for open lines and coordination."
+   }
+  },
+  "scandinavian-traps": {
+   "title": "Scandinavian traps and anti-greed tactics",
+   "intro": "The Scandinavian is not a pawn-grabbing opening. Learn the queen pin you must avoid, the poisoned b2 pawn you must not eat, and the central punishment waiting for a careless bishop grab.",
+   "steps": [
+    "…Qc6 looks like a natural central retreat.",
+    "Play the pinning move White is dreaming of.",
+    "Trap the queen with the knight jump.",
+    "Spring the queen-hunt net exactly.",
+    "Punish the greed through the centre before the pieces resettle.",
+    "d5! opens the centre while the bishop is off duty."
+   ],
+   "why": {
+    "1": "Bb5! pins the queen to the king. …Bxf3 fails to Qxf3, and …Qxb5 fails to Nxb5.",
+    "2": "Na4! attacks the queen.",
+    "3": "…Sxg6! wypędza wieżę i utrzymuje sieć zamkniętą. Po …hxg6, Sb5 pokrywa a3 i celuje w c7 — hetman na b2 nie ma powrotu.",
+    "4": "d5! otwiera centrum, gdy goniec jest poza służbą. Po …cxd5, Sxd5 odsyła hetmana, bo grozi Sc7+, a …Sxf6+ utrzymuje presję."
+   }
   }
+ },
+ "systems": {
+  "scandinavian": {
+   "name": "The Scandinavian",
+   "tagline": "Accept the central trade, develop fast — never grab greedily"
+  }
+ }
 }

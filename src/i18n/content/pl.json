@@ -884,7 +884,7 @@
    ],
    "why": {
     "1": "Nxd4! działa, bo …Bd7 zapobiega sztuczce Bb5+. Jeśli białe zbiją z powrotem, Qxd4 zostawia czarne z czystym pionem więcej — nagroda za najpierw presję na podstawę.",
-    "2": "Qa5+ zmusza gońca do odwrotu, potem Qe5! atakuje oba skoczki. Centrum białych wyglądało na wielkie, ale składało się z figur bez wystarczającej liczby obrońców.",
+    "2": "Qa5+ zmusza gońca do odwrotu — Qd2 blokuje drogę hetmana, Qe5 uderza w oba skoczki, a f3 nie może utrzymać centrum: presja czarnych jest prawdziwa, mniej więcej równa.",
     "3": "Nxd4! wygrywa piona, a skoczek ląduje na c2 z szachem. Gdy hetman białych pożera g7, Qd3 to mat, bo król nigdy nie uciekł z centrum.",
     "4": "Bb4 to mat. Białe zgarniały piony i figury skoczkami, podczas gdy król pozostał nierozwinięty; szacha gońcem nie da się zasłonić ani odpowiedzieć.",
     "6": "…f5! blokuje drogę gońca na h7 i atakuje e5. Nawet po en passant czarne otwierają linie dla ciasnych figur i zachowują wystarczającą osłonę wokół króla.",
@@ -2015,7 +2015,7 @@
      "8": "Nd5 atakuje hetmana i wrażliwe pole c7.",
      "10": "Kd1 wychodzi z szacha bez paniki.",
      "12": "Nh3 atakuje hetmana i osłania f2.",
-     "14": "d3 zamyka sieć wokół wędrującego hetmana."
+     "14": "Qg5 centralizuje polowanie na hetmana — czarne są stracone."
     },
     "4": {
      "0": "e4 najpierw zajmuje centrum.",
@@ -2025,7 +2025,7 @@
      "8": "Nd5 atakuje hetmana i wrażliwe pole c7.",
      "10": "Kd1 wychodzi z szacha bez paniki.",
      "12": "Nh3 atakuje hetmana i osłania f2.",
-     "14": "d3 zamyka sieć wokół wędrującego hetmana."
+     "14": "Qg5 centralizuje polowanie na hetmana — czarne są stracone."
     },
     "5": {
      "0": "e4 najpierw zajmuje centrum.",
@@ -2074,7 +2074,7 @@
      "7": "Czarny broni g7, atakując f2, ale zbyt wcześnie wyprowadza hetmana; Nd5 uderza jednocześnie w hetmana i c7.",
      "9": "Czarny zgarnia piona z szachem i liczy na panikę, ale izoluje hetmana; Kd1 spokojnie zamyka drogi ucieczki.",
      "11": "Czarny odpina się i broni g7 kosztem prawa do roszady; Nh3 rozpoczyna ostateczne polowanie na hetmana.",
-     "13": "Czarny centralizuje uwięzionego hetmana i grozi figurami, ale nie ma pól ucieczki; d3 domyka siatkę."
+     "13": "h5 wypędza hetmana z g4 — nie ma dobrego wyjścia."
     },
     "4": {
      "1": "Czarne przejmują przestrzeń w centrum i otwierają gońce; e5 staje się też celem twojego f4, a Nc3 zachowuje wolne opcje.",
@@ -2083,7 +2083,7 @@
      "7": "Czarny broni g7, atakując f2, ale zbyt wcześnie wyprowadza hetmana; Nd5 uderza jednocześnie w hetmana i c7.",
      "9": "Czarny zgarnia piona z szachem i liczy na panikę, ale izoluje hetmana; Kd1 spokojnie zamyka drogi ucieczki.",
      "11": "Czarny odpina się i broni g7 kosztem prawa do roszady; Nh3 rozpoczyna ostateczne polowanie na hetmana.",
-     "13": "Czarny centralizuje uwięzionego hetmana i grozi figurami, ale nie ma pól ucieczki; d3 domyka siatkę."
+     "13": "h5 wypędza hetmana z g4 — nie ma dobrego wyjścia."
     },
     "5": {
      "1": "Czarne przejmują przestrzeń w centrum i otwierają gońce; e5 staje się też celem twojego f4, a Nc3 zachowuje wolne opcje.",
@@ -3383,7 +3383,7 @@
      "9": "Hetman dołącza do nacisku na d4 i patrzy też na b2.",
      "11": "Wymień podstawę, gdy to rozluźnia centrum białych.",
      "13": "Rząd brzegowy to tylko schody: skoczek zmierza na f5.",
-     "15": "Wskocz na f5 i dodaj jeszcze większy nacisk na d4."
+     "15": "Qxb2 zgarnia pionka — wypad hetmana na skrzydło hetmańskie trzyma białe w ryzach."
     },
     "6": {
      "1": "Najpierw przygotuj …d5; pion e jest twoim centralnym ochroniarzem.",
@@ -3452,7 +3452,7 @@
      "8": "Białe rozwijają się, znów broniąc d4 — solidnie, lecz pasywnie; twoje …Hb6 napiera na d4 i celuje w b2.",
      "10": "Białe skromnie się rozwijają, zmierzając do roszady — nic agresywnego; twoje …cxd4 rozluźnia centrum, gdy białe są wolne.",
      "12": "Białe odbijają, zachowując centralnego piona — ale d4 jest teraz izolowane i luźne; twój …Sh6 kieruje się na f5 krawędzią.",
-     "14": "Białe roszują bezpiecznie — nie tworząc zagrożeń; twój …Sf5 ląduje z maksymalną presją na d4."
+     "14": "Bxh6 zyskuje przestrzeń ku twojemu królowi — …Qxb2 wygrywa pionka i utrzymuje presję."
     },
     "6": {
      "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …e6 przygotowuje …d5, by od razu je zakwestionować.",
@@ -4779,7 +4779,7 @@
      "9": "Czarne wymieniają skoczka, by stępić twój atak i otworzyć linię e.",
      "11": "Czarne rozwijają się i przygotowują …Nf6, ale linia e jest niebezpieczna.",
      "13": "Czarne rzucają wyzwanie linii e i zerka na …Bg4.",
-     "15": "Czarne wiążą skoczka f3 i przygotowują …Be6.",
+     "15": "Bf5 rozwija gońca poza łańcuchem pionów — duma Caro.",
      "17": "Czarne blokują linię e i rzucają wyzwanie skoczkowi e5."
     },
     "4": {
@@ -4790,7 +4790,7 @@
      "9": "Czarne wymieniają skoczka, by stępić twój atak i otworzyć linię e.",
      "11": "Czarne rozwijają się i przygotowują …Nf6, ale linia e jest niebezpieczna.",
      "13": "Czarne rzucają wyzwanie linii e i zerka na …Bg4.",
-     "15": "Czarne wiążą skoczka f3 i przygotowują …Be6.",
+     "15": "Bf5 rozwija gońca poza łańcuchem pionów — duma Caro.",
      "17": "Czarne blokują linię e i rzucają wyzwanie skoczkowi e5."
     },
     "5": {
@@ -4800,8 +4800,8 @@
      "7": "Czarne wspierają d4 i przygotowują …Nc6, by doładować piona.",
      "9": "Czarne bronią d4 i rozwijają się, zapraszając cię do bicia.",
      "11": "Czarne wymieniają na d4, zostawiając piona izolowanym, ale aktywnym.",
-     "13": "Czarne bronią d4 hetmanem i zerka na b2.",
-     "15": "Czarne otwierają gońca i przygotowują roszadę."
+     "13": "Bd7 rozwija się i pośrednio strzeże pionka d4.",
+     "15": "a6 zyskuje przestrzeń i celuje w b5."
     },
     "6": {
      "1": "Czarne przygotowują …d5 pionem c.",
@@ -4810,8 +4810,8 @@
      "7": "Czarne rozwijają gońca poza łańcuchem — duma Caro.",
      "9": "Czarne cofają się i trzymają gońca na przekątnej h7–g6.",
      "11": "Czarne zatrzymują h5 i dają gońcowi pole ucieczki.",
-     "13": "Czarne chowają gońca, ale teraz jest on celem.",
-     "15": "Czarne atakują hetmana i osłabiają f7 oraz h6."
+     "13": "Bd7 rozwija się i pośrednio strzeże pionka d4.",
+     "15": "a6 zyskuje przestrzeń i celuje w b5."
     }
    }
   },
@@ -4851,7 +4851,7 @@
     "Czarne budują Kamienny Mur.",
     "Odpowiedź na Kamienny Mur z pamięci.",
     "Czarne grają Holenderską klasyczną przez …Be7 i …Qe8.",
-    "Czarne uderzają wcześnie przez …e5. Z pamięci: zabierz go.",
+    "Czarne budują skorupę fianchetta. Z pamięci: zakleszcz przez c4.",
     "Cztery ustawienia holenderskie, jedna metoda białych: g3, Bg2, c4 i d5."
    ],
    "notes": {
@@ -4914,7 +4914,7 @@
      "2": "g3 przygotowuje Bg2 — gońca, który ukarze osłabione ciemne pola czarnych.",
      "4": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
      "6": "Nf3 rozwija się i kontroluje e5 — pole, które osłabiło …f5.",
-     "8": "dxe5! zdobywa piona i otwiera linię d, póki król czarnych nie zroszował."
+     "8": "c4 wyzywa centrum i buduje przestrzeń na skrzydle hetmańskim, zanim czarne zrobią roszadę."
     }
    },
    "theirNotes": {
@@ -4971,7 +4971,7 @@
      "1": "…f5 zdobywa przestrzeń, ale osłabia e5 i e6.",
      "3": "…Nf6 kontroluje e4 i rozwija się.",
      "5": "…d6 wspiera …e5, ale zostawia centrum elastyczne.",
-     "7": "…e5 uderza w d4, ale pion jest niedostatecznie broniony."
+     "7": "…g6 przygotowuje fianchetta i trzyma centrum elastyczne."
     }
    }
   },
@@ -7153,10 +7153,10 @@
      "7": "Zbij skoczkiem pionka d4. Ten taktyczny kontratak to zalecana przez Roiza odpowiedź.",
      "9": "Zagraj …c6 przed odbiciem. Goniec zostaje zaatakowany jako pierwszy, więc białe nie mogą po prostu zachować dodatkowej figury.",
      "11": "Teraz odbij na d4. Materiał jest równy, a twoja centralna masa pionków staje się nowym pytaniem.",
-     "13": "Odpowiedz przez …d5. Pionek atakuje gońca i nie pozwala białym skonsolidować centrum.",
-     "15": "Odbij pionkiem c i zachowaj dwa połączone pionki centralne.",
-     "17": "Rozwijaj gońca, by król mógł wreszcie opuścić centrum.",
-     "19": "Roszuj. Twoje centralne pionki są szerokie, ale król musi być bezpieczny, nim pójdą dalej."
+     "13": "b5 zyskuje przestrzeń na skrzydle hetmańskim, zanim białe zrobią długą roszadę.",
+     "15": "d5! uderza w centralnego pionka — para rusza naprzód.",
+     "17": "Qxd5 odbija — hetmany schodzą, a odbicie królem następuje.",
+     "19": "Nxd5 wygrywa hetmana — berliński układ się opłaca: bez hetmanów, solidnie i bezpiecznie."
     }
    },
    "theirNotes": {
@@ -7211,10 +7211,10 @@
      "6": "Białe grają d4 natychmiast, mając nadzieję, że otwarcie stanie się ćwiczeniem w chwytaniu pionków.",
      "8": "Białe zbijają twojego skoczka i spodziewają się zostać figurę do przodu; …c6 atakuje gońca, nim ucieknie.",
      "10": "Białe ratują gońca aktywnie, ale muszą uważać na skoczka na d4 i napięcie centralne.",
-     "12": "Białe roszują, nim rozwiążą centrum; twój kontratak …d5 przybywa natychmiast.",
-     "14": "Białe wymieniają się na d5, by zmniejszyć masę centralną.",
-     "16": "Białe cofają gońca i zachowują go, oddając ci szerokie centrum.",
-     "18": "Białe używają linii e, nim zroszujesz; dokończ rozwój bez paniki."
+     "12": "Qxd4 bierze pionka — hetman białych wypada przed roszadą.",
+     "14": "Bd3 rozwija się ku h7 — centrum pozostaje napięte.",
+     "16": "exd5 otwiera centrum — następuje twoje odbicie …Qxd5.",
+     "18": "Qxd5 bierze twojego hetmana — Nxd5 przypieczętowuje układ."
     }
    }
   },
@@ -7619,10 +7619,9 @@
      "3": "Recapture centrally. Your queen is a target, but also a piece already in the game.",
      "5": "Strike back with …e5 instead of retreating passively. This is the repertoire gambit: activity before material.",
      "7": "Pin the knight with …Bb4. It cannot take your queen because that would expose the white king on e1.",
-     "9": "Only now retreat to a5. White broke the pin with Bd2, so the queen chooses the same safe active square.",
-     "11": "Develop toward the centre. …Nc6 attacks d4 and keeps the central tension alive.",
-     "13": "Choose the quiet knight route. …Nge7 develops without blocking the bishop and brings castling closer.",
-     "15": "Castle before releasing the centre. Your gambit has become a compact, fully developed position."
+     "9": "Wymień hetmany na swoich warunkach — Qxd4 zatrzymuje centralny walec białych.",
+     "11": "Nc6 rozwija się i atakuje d4 — napięcie pozostaje żywe.",
+     "13": "Qd6 trzyma hetmana aktywną i celuje w h2."
     },
     "6": {
      "1": "Challenge e4 immediately. The centre is your first battlefield.",
@@ -7678,9 +7677,9 @@
      "4": "White grabs central space before developing the queen knight. The gambit answer is …e5.",
      "6": "White attacks the queen with Nc3, but lands exactly on the diagonal your bishop can pin.",
      "8": "White breaks the pin and renews the threat to your queen. Now she must leave.",
-     "10": "White develops and attacks e5. Your central pawn is part of the fight, not a relic to defend forever.",
-     "12": "White prepares short castling. Both sides are racing to finish development before the centre opens.",
-     "14": "White castles and keeps central tension. Your king must join the safety race immediately."
+     "10": "Bd3 rozwija się ku h7 — centrum pozostaje napięte.",
+     "12": "Nf3 rozwija się i atakuje e5 — odpowiedz …Qd6, utrzymując presję.",
+     "14": "Białe robią roszadę — kontynuuj rozwój z groźbami, bez łapania pionków."
     },
     "6": {
      "0": "White takes the centre and waits for your challenge.",
@@ -7766,9 +7765,9 @@
      "8": "Najpierw roszuj, potem uderzaj. Kolejność Marshalla utrzymuje centralny przełom w uczciwości.",
      "10": "d4 uderza od razu. Oferujesz centralne napięcie — a czasem pionka — za otwarte linie i szybkość.",
      "12": "Te1 centralizuje wieżę i wzmacnia e4. Otwarta linia liczy się bardziej niż pionek na d4.",
-     "14": "Gb3 ponownie zachowuje hiszpańskiego gońca, wciąż celując w stronę królewską czarnych.",
-     "16": "c3 podważa wysuniętego pionka zamiast ścigać go hetmanem. Spraw, by czarne udowodniły dodatkowego pionka.",
-     "18": "Sxc3 odbija z rozwojem. Skoczek ląduje centralnie, podczas gdy czarne wciąż potrzebują czasu na koordynację."
+     "14": "Nxd4 przyjmuje przełamanie centrum — wymiana pionów faworyzuje stronę rozwiniętą.",
+     "16": "Nxc6 wygrywa wyścig do pary gońców rozwojem — struktura potem, tempa najpierw.",
+     "18": "Kh1 wychodzi z szacha — pionek Marshalla kupuje aktywność, nie refutację; białe stoją dobrze."
     },
     "4": {
      "0": "e4 najpierw zajmuje centrum.",
@@ -7778,9 +7777,9 @@
      "8": "Najpierw roszuj, potem uderzaj. Kolejność Marshalla utrzymuje centralny przełom w uczciwości.",
      "10": "d4 uderza od razu. Oferujesz centralne napięcie — a czasem pionka — za otwarte linie i szybkość.",
      "12": "Te1 centralizuje wieżę i wzmacnia e4. Otwarta linia liczy się bardziej niż pionek na d4.",
-     "14": "Gb3 ponownie zachowuje hiszpańskiego gońca, wciąż celując w stronę królewską czarnych.",
-     "16": "c3 podważa wysuniętego pionka zamiast ścigać go hetmanem. Spraw, by czarne udowodniły dodatkowego pionka.",
-     "18": "Sxc3 odbija z rozwojem. Skoczek ląduje centralnie, podczas gdy czarne wciąż potrzebują czasu na koordynację."
+     "14": "Nxd4 przyjmuje przełamanie centrum — wymiana pionów faworyzuje stronę rozwiniętą.",
+     "16": "Nxc6 wygrywa wyścig do pary gońców rozwojem — struktura potem, tempa najpierw.",
+     "18": "Kh1 wychodzi z szacha — pionek Marshalla kupuje aktywność, nie refutację; białe stoją dobrze."
     },
     "5": {
      "0": "e4 najpierw zajmuje centrum.",
@@ -7788,8 +7787,8 @@
      "4": "Gb5 wciąż przypina obrońcę e5.",
      "6": "Sc3 spokojnie spotyka Schliemanna. Rozwijaj się, strzeż e4 i spraw, by czarne udowodniły poświęcenie pionka.",
      "8": "exf5 przyjmuje wyzwanie. Schronienie czarnego króla jest teraz trwale poluzowane.",
-     "10": "Sd4 centralizuje atakowanego skoczka. Uderza też w c6 i zatrzymuje centralne pionki czarnych przed swobodnym toczeniem się.",
-     "12": "Ge2 kończy królewską skorupę. Nie ścigaj wysuniętego pionka, nim twój król będzie bezpieczny.",
+     "10": "Nh4 cofa atakowanego skoczka z planami: potem f5 i g6.",
+     "12": "d3 spokojnie oferuje e-pionkowi schronienie — czarne muszą udowodnić poświęcenie.",
      "14": "Roszuj. Czarne mają przestrzeń, ale brakujący pionek f i nadrozciągnięty pionek e są długoterminowymi wadami."
     },
     "6": {
@@ -7829,9 +7828,9 @@
      "7": "Czarne atakują e4 przed roszadą, więc twoje d4 musi być decyzją, a nie nawykiem.",
      "9": "Czarne chwytają e4 skoczkiem — pionek Marshalla. Teraz d4 odpowiada w centrum.",
      "11": "Czarne wygrywają pionka i zmniejszają centrum, ale otwierają linie, będąc w tyle z rozwojem; roszada jest twoją odpowiedzią.",
-     "13": "Czarne rozwijają się ku bezpieczeństwu i zachowują dodatkowego pionka, ale figury hetmańskie pozostają uśpione; Te1 zwiększa presję centralną.",
-     "15": "Czarne wzmacniają e5 i przygotowują roszadę, ale pozostają skrępowane; c3 atakuje pionka próbującego utrzymać centrum.",
-     "17": "Czarne na chwilę chwytają drugiego pionka, ale pozwalają twojemu skoczkowi wejść do centrum z tempem.",
+     "13": "d5! uderza w centrum, zanim białe się skonsolidują — idea Marshalla.",
+     "15": "Bd6 rozwija się przy nienaruszonej parze pionków — czarne trzymają napięcie.",
+     "17": "Bxh2+ wyciąga króla — aktywność ponad materiał.",
      "19": "Czarne w końcu roszują i utrzymują bliskość równowagi materiałowej, ale twój rozwój i centralne pola mówią prawdziwą historię."
     },
     "4": {
@@ -7841,9 +7840,9 @@
      "7": "Czarne atakują e4 przed roszadą, więc twoje d4 musi być decyzją, a nie nawykiem.",
      "9": "Czarne chwytają e4 skoczkiem — pionek Marshalla. Teraz d4 odpowiada w centrum.",
      "11": "Czarne wygrywają pionka i zmniejszają centrum, ale otwierają linie, będąc w tyle z rozwojem; roszada jest twoją odpowiedzią.",
-     "13": "Czarne rozwijają się ku bezpieczeństwu i zachowują dodatkowego pionka, ale figury hetmańskie pozostają uśpione; Te1 zwiększa presję centralną.",
-     "15": "Czarne wzmacniają e5 i przygotowują roszadę, ale pozostają skrępowane; c3 atakuje pionka próbującego utrzymać centrum.",
-     "17": "Czarne na chwilę chwytają drugiego pionka, ale pozwalają twojemu skoczkowi wejść do centrum z tempem.",
+     "13": "d5! uderza w centrum, zanim białe się skonsolidują — idea Marshalla.",
+     "15": "Bd6 rozwija się przy nienaruszonej parze pionków — czarne trzymają napięcie.",
+     "17": "Bxh2+ wyciąga króla — aktywność ponad materiał.",
      "19": "Czarne w końcu roszują i utrzymują bliskość równowagi materiałowej, ale twój rozwój i centralne pola mówią prawdziwą historię."
     },
     "5": {
@@ -7852,8 +7851,8 @@
      "5": "Schliemann atakuje e4 i oferuje pionka za otwarte linie, ale osłabia czarnego króla; Sc3 pozostaje spokojne.",
      "7": "Czarne rozwijają się i kontratakują e4 zamiast bronić f5; exf5 akceptuje strukturalne uszkodzenie.",
      "9": "Czarne przepędzają twojego skoczka i zyskują przestrzeń, ale pionek e może się nadmiernie rozciągnąć; Sd4 wybiera centralne pole.",
-     "11": "Czarne aktywnie rozwijają się ku f2 i centrum, a jednak zostawiają królowi mało osłony; Ge2 przygotowuje roszadę.",
-     "13": "Czarne roszują z brakującym pionkiem f. Ty też możesz roszować, a potem atakować wysuniętego pionka e i otwartego króla."
+     "11": "d5 uderza, zanim białe zbudują zamek — idea Schliemanna.",
+     "13": "exd3 otwiera linię ku twojemu królowi — roszada jest odpowiedzią."
     },
     "6": {
      "1": "Czarne zajmują równą przestrzeń centralną, ale e5 staje się celem; twój Sf3 atakuje je natychmiast.",
@@ -8388,7 +8387,7 @@
      "6": "Wymieniaj się na d5. Transponujesz do korzystnej struktury Alapina, zamiast bronić pionka.",
      "8": "Odbijaj na d4. Wczesny hetman czarnych jest odsłonięty, podczas gdy ty zachowujesz centralnego pionka.",
      "10": "Atakuj hetmana, rozwijając się. To tempo sprawia, że transpozycja sprzyja białym.",
-     "12": "Kontynuuj rozwój. Masz centrum i łatwą grę figurami."
+     "12": "Qc2! trzyma hetmana aktywną i celuje w linię c."
     },
     "7": {
      "0": "Zacznij od e4. Przeciw Syberyjskiej dokładne kolejności ruchów liczą się bardziej niż nawyk.",
@@ -8468,7 +8467,7 @@
      "5": "Czarne natychmiast wyzywają twoje centrum. Przyjmij transpozycję zamiast trzymać się pionka gambitowego.",
      "7": "Czarne odbijają centralnie, ale hetman wszedł na planszę wcześnie.",
      "9": "Czarne rozwijają się ku d4, a jednak muszą teraz zużyć czas na ratowanie hetmana.",
-     "11": "Hetman się cofa, a czarne tracą kolejne tempo. Twoja przewaga w rozwoju jest prawdziwa."
+     "11": "Qxd4 bierze pionka — centralne pionki białych nie dają chwili wytchnienia czarnemu hetmanowi."
     },
     "7": {
      "1": "Czarne wybierają Sycylijską i akceptują walkę o centrum.",
@@ -8514,7 +8513,7 @@
    "why": {
     "1": "Dd5! uderza jednocześnie w b5 i f7. Po …bxc4, Dxa8 wygrywa wieżę — wypad hetmana się opłaca.",
     "2": "Sb5! zmienia scenariusz przed …Sg4. Po e5 a6, exf6 otwiera pozycję — axb5 fxg7 na dobre łamie parę gońców czarnych.",
-    "3": "e5! przybywa z tempem, bo skoczek jest już na f6. Jeśli czarne zachłannie chwyciły więcej materiału, Gxf7+ przeciąga króla naprzód, a Hxd8 zbiera hetmana — kompensacja staje się decydująca.",
+    "3": "e5! przychodzi z tempem, bo skoczek już stoi na f6. …Nxe5 fxe5 dxe5 wchodzi w Bxf7+: centrum otwiera się na czarnego króla, a Qxd8 wygrywa wieżę.",
     "5": "Sb5! zaprasza axb5, po czym Hxb5 ląduje z miażdżącą presją wzdłuż przekątnej ku e8. Materiał liczy się mniej niż zamrożony rozwój czarnych i centralny król."
    }
   },
@@ -9018,7 +9017,7 @@
      "19": "…Nd4 ląduje skoczkiem w twoim centrum i patrzy na c2, e2 i f3.",
      "21": "…Qc5 utrzymuje nacisk na c4; …Qa6 to inny popularny odwrót.",
      "23": "…Nf6 rozwija się elastycznie i pokrywa d5 oraz e4.",
-     "25": "…Re8 wspiera idee …e5 z wieży, która rosowała długo."
+     "25": "…c6 wzmacnia d5 — czarne pozostają solidne przeciw twojemu klinowi."
     },
     "3": {
      "1": "…d5 od razu rzuca wyzwanie twojemu pionowi e4.",
@@ -9033,7 +9032,7 @@
      "19": "…Nd4 ląduje skoczkiem w twoim centrum i patrzy na c2, e2 i f3.",
      "21": "…Qc5 utrzymuje nacisk na c4; …Qa6 to inny popularny odwrót.",
      "23": "…Nf6 rozwija się elastycznie i pokrywa d5 oraz e4.",
-     "25": "…Re8 wspiera idee …e5 z wieży, która rosowała długo."
+     "25": "…c6 wzmacnia d5 — czarne pozostają solidne przeciw twojemu klinowi."
     },
     "4": {
      "1": "…d5 od razu rzuca wyzwanie twojemu pionowi e4.",
@@ -9178,7 +9177,7 @@
      "15": "…Be7 przygotowuje krótką roszadę.",
      "17": "…O-O roszuje od strony króla; twój schemat Be3/Qd2 jest pierwszy kompletny.",
      "19": "…Bxf3 wymienia gońca z g4 za twojego skoczka; ty odbijasz Be2xf3.",
-     "21": "…Nd5 zajmuje centrum i uderza w Nc3 oraz Be3, ale następuje twój plan Rfd1 i a3."
+     "21": "…Nbd7 kryje d5 z flanki — następuje twój plan a3."
     },
     "7": {
      "1": "…d5 od razu rzuca wyzwanie twojemu pionowi e4.",
@@ -9191,7 +9190,7 @@
      "15": "…Be7 przygotowuje krótką roszadę.",
      "17": "…O-O roszuje od strony króla; twój schemat Be3/Qd2 jest pierwszy kompletny.",
      "19": "…Bxf3 wymienia gońca z g4 za twojego skoczka; ty odbijasz Be2xf3.",
-     "21": "…Nd5 zajmuje centrum i uderza w Nc3 oraz Be3, ale następuje twój plan Rfd1 i a3."
+     "21": "…Nbd7 kryje d5 z flanki — następuje twój plan a3."
     }
    }
   },

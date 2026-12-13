@@ -1,195 +1,195 @@
 {
-  "lessons": {
-    "vienna-setup": {
-      "title": "Costruisci la Vienna dalla prima mossa",
-      "intro": "La Vienna è un sistema basato sull'ordine delle mosse, quindi la costruirai passo dopo passo: prima guidato, poi a memoria, poi contro le risposte che i giocatori di circolo usano davvero.",
-      "steps": [
-        "Questa è la ricetta della Vienna, il pedone e5 avanzato.",
-        "Gioca il Gambetto Vienna principale contro …Nf6.",
-        "Ora ripeti a memoria la linea principale contro …Nf6.",
-        "Il Nero imita con …Nc6 e …Bc5.",
-        "Ripeti a memoria la punizione dell'imitazione.",
-        "Il Nero sviluppa …Bc5 senza imitare il cavallo.",
-        "Il Nero gioca la solida variante secondaria …d6.",
-        "Il Nero prova la lenta variante secondaria …c6.",
-        "Cinque risposte, un'unica abilità."
-      ],
-      "notes": {
-        "1": {
-          "0": "e4 conquista il centro prima che inizi l'attesa della Vienna.",
-          "2": "Nc3 difende e4 lasciando libero il pedone f.",
-          "4": "Contro …Nf6, f4 è il Gambetto Vienna.",
-          "6": "fxe5 riconquista il pedone e apre il gioco centrale.",
-          "8": "Qf3 attacca subito il cavallo avanzato.",
-          "10": "bxc3 accetta i pedoni doppiati per sostenere d4."
-        },
-        "2": {
-          "0": "e4 conquista il centro prima che inizi l'attesa della Vienna.",
-          "2": "Nc3 difende e4 lasciando libero il pedone f.",
-          "4": "Contro …Nf6, f4 è il Gambetto Vienna.",
-          "6": "fxe5 riconquista il pedone e apre il gioco centrale.",
-          "8": "Qf3 attacca subito il cavallo avanzato.",
-          "10": "bxc3 accetta i pedoni doppiati per sostenere d4."
-        },
-        "3": {
-          "0": "e4 conquista il centro per primo.",
-          "2": "Nc3 difende e4 e mantiene la donna flessibile.",
-          "4": "Bc4 sviluppa verso f7 prima che il Nero completi l'imitazione.",
-          "6": "Poiché Nf3 è ritardato, Qg4 può attaccare g7 presto.",
-          "8": "Nd5 attacca la donna e la delicata casa c7.",
-          "10": "Kd1 esce dallo scacco senza farsi prendere dal panico.",
-          "12": "Nh3 attacca la donna e copre f2.",
-          "14": "d3 chiude la rete intorno alla donna vagante."
-        },
-        "4": {
-          "0": "e4 conquista il centro per primo.",
-          "2": "Nc3 difende e4 e mantiene la donna flessibile.",
-          "4": "Bc4 sviluppa verso f7 prima che il Nero completi l'imitazione.",
-          "6": "Poiché Nf3 è ritardato, Qg4 può attaccare g7 presto.",
-          "8": "Nd5 attacca la donna e la delicata casa c7.",
-          "10": "Kd1 esce dallo scacco senza farsi prendere dal panico.",
-          "12": "Nh3 attacca la donna e copre f2.",
-          "14": "d3 chiude la rete intorno alla donna vagante."
-        },
-        "5": {
-          "0": "e4 conquista il centro per primo.",
-          "2": "Nc3 difende e4 e mantiene aperte le opzioni.",
-          "4": "Bc4 risponde all'imitazione dell'alfiere con sviluppo.",
-          "6": "d3 mantiene il centro compatto e flessibile.",
-          "8": "Nf3 sviluppa e difende e5 prima dell'arrocco.",
-          "10": "Arrocca per primo; la pressione della Vienna può aspettare."
-        },
-        "6": {
-          "0": "e4 conquista il centro per primo.",
-          "2": "Nc3 difende e4 restando flessibile.",
-          "4": "Contro la lenta …d6, sviluppa Nf3 prima di impegnarti.",
-          "6": "Bc4 sviluppa verso la debole casa f7.",
-          "8": "d3 mantiene solido il tuo centro.",
-          "10": "Arrocca prima di scegliere un piano successivo con f4."
-        },
-        "7": {
-          "0": "e4 conquista il centro per primo.",
-          "2": "Nc3 difende e4 restando flessibile.",
-          "4": "d4 punisce subito il lento …c6 dei Neri.",
-          "6": "Qxd4 centralizza la donna prima che i Neri possano cacciarla.",
-          "8": "Bf4 sviluppa con pressione sul pedone arretrato d6.",
-          "10": "Arrocca lungo e collega le torri con vantaggio di sviluppo."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Il Nero conquista spazio al centro e apre gli alfieri; e5 diventa anche il tuo obiettivo di f4 mentre Nc3 mantiene libere le opzioni.",
-          "3": "Il Nero sviluppa e attacca e4, ma invita il Gambetto di Vienna; f4 mette subito in discussione e5.",
-          "5": "Il Nero contrattacca prima di perdere il centro, restituendo il pedone in cambio di attività; fxe5 accetta la battaglia centrale.",
-          "7": "Il Nero centralizza il cavallo e recupera materiale, ma entra troppo presto nel tuo campo; Qf3 lo attacca subito.",
-          "9": "Il Nero cambia il cavallo avanzato prima che resti intrappolato, ma migliora il tuo centro; bxc3 prepara d4."
-        },
-        "2": {
-          "1": "Il Nero conquista spazio al centro e apre gli alfieri; e5 diventa anche il tuo obiettivo di f4 mentre Nc3 mantiene libere le opzioni.",
-          "3": "Il Nero sviluppa e attacca e4, ma invita il Gambetto di Vienna; f4 mette subito in discussione e5.",
-          "5": "Il Nero contrattacca prima di perdere il centro, restituendo il pedone in cambio di attività; fxe5 accetta la battaglia centrale.",
-          "7": "Il Nero centralizza il cavallo e recupera materiale, ma entra troppo presto nel tuo campo; Qf3 lo attacca subito.",
-          "9": "Il Nero cambia il cavallo avanzato prima che resti intrappolato, ma migliora il tuo centro; bxc3 prepara d4."
-        },
-        "3": {
-          "1": "Il Nero conquista spazio al centro e apre gli alfieri; e5 diventa anche il tuo obiettivo di f4 mentre Nc3 mantiene libere le opzioni.",
-          "3": "Il Nero copia il tuo sviluppo e difende e5, ma ignora la trappola dell'ordine delle mosse; Bc4 inizia la prova dello specchio.",
-          "5": "Il Nero imita l'alfiere e punta f2, ma completa la copia alla cieca; Qg4 è la mossa che la copia ha dimenticato.",
-          "7": "Il Nero difende g7 attaccando f2, ma schiera la donna troppo presto; Nd5 colpisce donna e c7 insieme.",
-          "9": "Il Nero prende un pedone con scacco e si aspetta il panico, ma lascia la donna isolata; Kd1 chiude tranquillamente le uscite.",
-          "11": "Il Nero si libera dell'inchiodatura e protegge g7 al costo dei diritti d'arrocco; Nh3 inizia la caccia finale alla donna.",
-          "13": "Il Nero centralizza la donna intrappolata e minaccia i pezzi, ma non ha case di fuga; d3 completa la rete."
-        },
-        "4": {
-          "1": "Il Nero conquista spazio al centro e apre gli alfieri; e5 diventa anche il tuo obiettivo di f4 mentre Nc3 mantiene libere le opzioni.",
-          "3": "Il Nero copia il tuo sviluppo e difende e5, ma ignora la trappola dell'ordine delle mosse; Bc4 inizia la prova dello specchio.",
-          "5": "Il Nero imita l'alfiere e punta f2, ma completa la copia alla cieca; Qg4 è la mossa che la copia ha dimenticato.",
-          "7": "Il Nero difende g7 attaccando f2, ma schiera la donna troppo presto; Nd5 colpisce donna e c7 insieme.",
-          "9": "Il Nero prende un pedone con scacco e si aspetta il panico, ma lascia la donna isolata; Kd1 chiude tranquillamente le uscite.",
-          "11": "Il Nero si libera dell'inchiodatura e protegge g7 al costo dei diritti d'arrocco; Nh3 inizia la caccia finale alla donna.",
-          "13": "Il Nero centralizza la donna intrappolata e minaccia i pezzi, ma non ha case di fuga; d3 completa la rete."
-        },
-        "5": {
-          "1": "Il Nero conquista spazio al centro e apre gli alfieri; e5 diventa anche il tuo obiettivo di f4 mentre Nc3 mantiene libere le opzioni.",
-          "3": "Il Nero sviluppa attivamente e punta f2 prima di impegnare il cavallo; Bc4 pareggia lo sviluppo senza concedere f7.",
-          "5": "Il Nero consolida e5 ed evita le linee di gambetto, ma accetta un centro passivo; d3 mantiene flessibile la tua struttura.",
-          "7": "Il Nero sviluppa e attacca e4, ma rivela l'impianto principale; Nf3 difende con calma.",
-          "9": "Il Nero completa lo sviluppo naturale e protegge e5, ma non conquista centro; arroccare ti dà il re più sicuro."
-        },
-        "6": {
-          "1": "Il Nero conquista spazio al centro e apre gli alfieri; e5 diventa anche il tuo obiettivo di f4 mentre Nc3 mantiene libere le opzioni.",
-          "3": "Il Nero rinforza e5 ed evita la teoria tagliente, ma concede spazio; Nf3 sviluppa senza pagarne il prezzo.",
-          "5": "Il Nero attacca e4 e sviluppa, ma resta compresso; Bc4 punta f7 prima di impegnare il tuo centro.",
-          "7": "Il Nero sceglie la sicurezza invece del controgioco, ma non pone domande; d3 mantiene solido il tuo impianto.",
-          "9": "Il Nero mette al sicuro il re per primo, ma ti lascia libero di scegliere; arrocca prima di decidere su f4."
-        },
-        "7": {
-          "1": "Il Nero conquista spazio al centro e apre gli alfieri; e5 diventa anche il tuo obiettivo di f4 mentre Nc3 mantiene libere le opzioni.",
-          "3": "Il Nero prepara …d5 ed evita la teoria, ma spreca una mossa senza sviluppare; d4 conquista subito il centro.",
-          "5": "Il Nero cambia per impedire un ampio centro di pedoni, ma apre linee per i tuoi pezzi; Qxd4 centralizza con tempo.",
-          "7": "Il Nero mantiene un centro compatto e sviluppa lentamente, ma resta passivo; Bf4 punta al pedone arretrato.",
-          "9": "Il Nero finalmente sviluppa l'ala di re, mentre l'ala di donna dorme; l'arrocco lungo sfrutta il tuo vantaggio di sviluppo."
-        }
-      }
+ "lessons": {
+  "vienna-setup": {
+   "title": "Costruisci la Vienna dalla prima mossa",
+   "intro": "La Vienna è un sistema basato sull'ordine delle mosse, quindi la costruirai passo dopo passo: prima guidato, poi a memoria, poi contro le risposte che i giocatori di circolo usano davvero.",
+   "steps": [
+    "Questa è la ricetta della Vienna, il pedone e5 avanzato.",
+    "Gioca il Gambetto Vienna principale contro …Nf6.",
+    "Ora ripeti a memoria la linea principale contro …Nf6.",
+    "Il Nero imita con …Nc6 e …Bc5.",
+    "Ripeti a memoria la punizione dell'imitazione.",
+    "Il Nero sviluppa …Bc5 senza imitare il cavallo.",
+    "Il Nero gioca la solida variante secondaria …d6.",
+    "Il Nero prova la lenta variante secondaria …c6.",
+    "Cinque risposte, un'unica abilità."
+   ],
+   "notes": {
+    "1": {
+     "0": "e4 conquista il centro prima che inizi l'attesa della Vienna.",
+     "2": "Nc3 difende e4 lasciando libero il pedone f.",
+     "4": "Contro …Nf6, f4 è il Gambetto Vienna.",
+     "6": "fxe5 riconquista il pedone e apre il gioco centrale.",
+     "8": "Qf3 attacca subito il cavallo avanzato.",
+     "10": "bxc3 accetta i pedoni doppiati per sostenere d4."
     },
-    "vienna-1": {
-      "title": "La viennese: ritardare e colpire",
-      "intro": "La viennese nasconde un pugno dietro una seconda mossa tranquilla. Impara perché il Bianco ritarda Nf3, quando f4 diventa un gambetto e perché accettarlo è così pericoloso.",
-      "steps": [
-        "Nc3 sembra modesta, ma è un’arma di ordine delle mosse.",
-        "Mostra perché il pedone non era mai davvero gratuito.",
-        "Costruisci il centro che il gambetto era destinato a comprare.",
-        "d4! completa il centro ampio."
-      ],
-      "why": {
-        "1": "Prima e5!: il cavallo non ha case in avanti e deve tornare indietro. Poi Nf3 impedisce …Qh4+, sviluppa e lascia il Bianco dominante al centro nonostante il pedone in meno.",
-        "2": "d4! completa il centro ampio. Il Nero ha ancora f4, ma ogni pezzo bianco si svilupperà guadagnando tempo contro il pedone esposto e i cavalli sacrificati."
-      }
+    "2": {
+     "0": "e4 conquista il centro prima che inizi l'attesa della Vienna.",
+     "2": "Nc3 difende e4 lasciando libero il pedone f.",
+     "4": "Contro …Nf6, f4 è il Gambetto Vienna.",
+     "6": "fxe5 riconquista il pedone e apre il gioco centrale.",
+     "8": "Qf3 attacca subito il cavallo avanzato.",
+     "10": "bxc3 accetta i pedoni doppiati per sostenere d4."
     },
-    "vienna-2": {
-      "title": "Piani viennesi: prima il centro",
-      "intro": "La viennese non è un solo trucco. Contro la linea principale ricostruisci una catena di pedoni; contro le difese lente sviluppi e apri la colonna f; contro gli errori insegui i cavalli.",
-      "steps": [
-        "Dopo …Nxc3, riprendere con il pedone b è spesso la scelta pratica.",
-        "…c5 attacca la tua catena prima che tu la completi.",
-        "Scegli la mossa che cambia obiettivo.",
-        "…Nc6 sembra un rifiuto calmo, ma non combatte il gambetto.",
-        "Cattura con tempo, poi costruisci il centro.",
-        "Usa l'inchiodatura che sviluppa mentre il tuo centro è ancora.",
-        "Bb5+! sviluppa dando scacco e inchioda il cavallo prima che i Neri possano sfidare comodamente."
-      ],
-      "why": {
-        "2": "Qg3! impedisce lo sviluppo facile perché g7 è debole. Il Nero deve prima risolvere il lato di re, mentre il tuo centro sopravvive e Nf3, Bb5 o d4 possono arrivare al momento giusto.",
-        "4": "fxe5! costringe il cavallo in e5, poi d4 lo attacca di nuovo occupando il centro. Il Bianco guadagna tempo, spazio e un netto vantaggio di sviluppo senza pagare nulla.",
-        "5": "Bb5+! sviluppa dando scacco e inchioda il cavallo prima che i Neri possano sfidare comodamente il tuo centro. Migliora prima i pezzi, poi decidi quando d4 sarà pronto."
-      }
+    "3": {
+     "0": "e4 conquista il centro per primo.",
+     "2": "Nc3 difende e4 e mantiene la donna flessibile.",
+     "4": "Bc4 sviluppa verso f7 prima che il Nero completi l'imitazione.",
+     "6": "Poiché Nf3 è ritardato, Qg4 può attaccare g7 presto.",
+     "8": "Nd5 attacca la donna e la delicata casa c7.",
+     "10": "Kd1 esce dallo scacco senza farsi prendere dal panico.",
+     "12": "Nh3 attacca la donna e copre f2.",
+     "14": "Dg5 centralizza la caccia alla donna — il Nero è spacciato."
     },
-    "vienna-3": {
-      "title": "Trappole viennesi: la rete della donna",
-      "intro": "Le trappole della viennese sono istruttive perché puniscono errori veri: copiare alla cieca, prendere pedoni avvelenati e catturare e4 senza conoscere la linea Frankenstein-Dracula.",
-      "steps": [
-        "Il Nero ha copiato il tuo schieramento.",
-        "Usa la mossa possibile solo perché Nf3 è stata ritardata.",
-        "…Qf6 difende g7 e attacca f2, quindi il Nero si sente furbo.",
-        "Inizia la caccia alla donna con un salto di cavallo.",
-        "Chiudi la rete.",
-        "Trova la mossa di pressione.",
-        "Inizia la stretta finale della rete.",
-        "Nh3! attacca la donna coprendo al contempo f2."
-      ],
-      "why": {
-        "1": "Qg4! attacca g7 prima che il Nero sia organizzato. La posizione copiata sembra simmetrica, ma la tua donna è già fuori mentre i pezzi neri bloccano le proprie difese.",
-        "3": "Nd5! attacca donna e c7 contemporaneamente. Se il Nero prende comunque f2, la donna lascia il centro ed entra in una rete: Kd1, Nh3, d3 e c3 chiudono le uscite.",
-        "4": "d3! toglie alla donna l’ultimo respiro e prepara c3. Vincere una donna restringendo le case, non inseguendola follemente, è la vera lezione della trappola.",
-        "5": "Nb5! attacca c7 prima che il Nero possa coordinarsi. Il senso della linea non è un matto immediato; è pressione implacabile contro un lato che ha mosso pezzi all’indietro per difendersi.",
-        "6": "Nh3! attacca la donna coprendo al contempo f2. Quando si ritira in d4, d3 toglie l'ultimo respiro e prepara c3 — la restrizione batte l'inseguimento selvaggio."
-      }
+    "4": {
+     "0": "e4 conquista il centro per primo.",
+     "2": "Nc3 difende e4 e mantiene la donna flessibile.",
+     "4": "Bc4 sviluppa verso f7 prima che il Nero completi l'imitazione.",
+     "6": "Poiché Nf3 è ritardato, Qg4 può attaccare g7 presto.",
+     "8": "Nd5 attacca la donna e la delicata casa c7.",
+     "10": "Kd1 esce dallo scacco senza farsi prendere dal panico.",
+     "12": "Nh3 attacca la donna e copre f2.",
+     "14": "Dg5 centralizza la caccia alla donna — il Nero è spacciato."
+    },
+    "5": {
+     "0": "e4 conquista il centro per primo.",
+     "2": "Nc3 difende e4 e mantiene aperte le opzioni.",
+     "4": "Bc4 risponde all'imitazione dell'alfiere con sviluppo.",
+     "6": "d3 mantiene il centro compatto e flessibile.",
+     "8": "Nf3 sviluppa e difende e5 prima dell'arrocco.",
+     "10": "Arrocca per primo; la pressione della Vienna può aspettare."
+    },
+    "6": {
+     "0": "e4 conquista il centro per primo.",
+     "2": "Nc3 difende e4 restando flessibile.",
+     "4": "Contro la lenta …d6, sviluppa Nf3 prima di impegnarti.",
+     "6": "Bc4 sviluppa verso la debole casa f7.",
+     "8": "d3 mantiene solido il tuo centro.",
+     "10": "Arrocca prima di scegliere un piano successivo con f4."
+    },
+    "7": {
+     "0": "e4 conquista il centro per primo.",
+     "2": "Nc3 difende e4 restando flessibile.",
+     "4": "d4 punisce subito il lento …c6 dei Neri.",
+     "6": "Qxd4 centralizza la donna prima che i Neri possano cacciarla.",
+     "8": "Bf4 sviluppa con pressione sul pedone arretrato d6.",
+     "10": "Arrocca lungo e collega le torri con vantaggio di sviluppo."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "1": "Il Nero conquista spazio al centro e apre gli alfieri; e5 diventa anche il tuo obiettivo di f4 mentre Nc3 mantiene libere le opzioni.",
+     "3": "Il Nero sviluppa e attacca e4, ma invita il Gambetto di Vienna; f4 mette subito in discussione e5.",
+     "5": "Il Nero contrattacca prima di perdere il centro, restituendo il pedone in cambio di attività; fxe5 accetta la battaglia centrale.",
+     "7": "Il Nero centralizza il cavallo e recupera materiale, ma entra troppo presto nel tuo campo; Qf3 lo attacca subito.",
+     "9": "Il Nero cambia il cavallo avanzato prima che resti intrappolato, ma migliora il tuo centro; bxc3 prepara d4."
+    },
+    "2": {
+     "1": "Il Nero conquista spazio al centro e apre gli alfieri; e5 diventa anche il tuo obiettivo di f4 mentre Nc3 mantiene libere le opzioni.",
+     "3": "Il Nero sviluppa e attacca e4, ma invita il Gambetto di Vienna; f4 mette subito in discussione e5.",
+     "5": "Il Nero contrattacca prima di perdere il centro, restituendo il pedone in cambio di attività; fxe5 accetta la battaglia centrale.",
+     "7": "Il Nero centralizza il cavallo e recupera materiale, ma entra troppo presto nel tuo campo; Qf3 lo attacca subito.",
+     "9": "Il Nero cambia il cavallo avanzato prima che resti intrappolato, ma migliora il tuo centro; bxc3 prepara d4."
+    },
+    "3": {
+     "1": "Il Nero conquista spazio al centro e apre gli alfieri; e5 diventa anche il tuo obiettivo di f4 mentre Nc3 mantiene libere le opzioni.",
+     "3": "Il Nero copia il tuo sviluppo e difende e5, ma ignora la trappola dell'ordine delle mosse; Bc4 inizia la prova dello specchio.",
+     "5": "Il Nero imita l'alfiere e punta f2, ma completa la copia alla cieca; Qg4 è la mossa che la copia ha dimenticato.",
+     "7": "Il Nero difende g7 attaccando f2, ma schiera la donna troppo presto; Nd5 colpisce donna e c7 insieme.",
+     "9": "Il Nero prende un pedone con scacco e si aspetta il panico, ma lascia la donna isolata; Kd1 chiude tranquillamente le uscite.",
+     "11": "Il Nero si libera dell'inchiodatura e protegge g7 al costo dei diritti d'arrocco; Nh3 inizia la caccia finale alla donna.",
+     "13": "h5 scaccia la donna da g4 — non ha buone uscite."
+    },
+    "4": {
+     "1": "Il Nero conquista spazio al centro e apre gli alfieri; e5 diventa anche il tuo obiettivo di f4 mentre Nc3 mantiene libere le opzioni.",
+     "3": "Il Nero copia il tuo sviluppo e difende e5, ma ignora la trappola dell'ordine delle mosse; Bc4 inizia la prova dello specchio.",
+     "5": "Il Nero imita l'alfiere e punta f2, ma completa la copia alla cieca; Qg4 è la mossa che la copia ha dimenticato.",
+     "7": "Il Nero difende g7 attaccando f2, ma schiera la donna troppo presto; Nd5 colpisce donna e c7 insieme.",
+     "9": "Il Nero prende un pedone con scacco e si aspetta il panico, ma lascia la donna isolata; Kd1 chiude tranquillamente le uscite.",
+     "11": "Il Nero si libera dell'inchiodatura e protegge g7 al costo dei diritti d'arrocco; Nh3 inizia la caccia finale alla donna.",
+     "13": "h5 scaccia la donna da g4 — non ha buone uscite."
+    },
+    "5": {
+     "1": "Il Nero conquista spazio al centro e apre gli alfieri; e5 diventa anche il tuo obiettivo di f4 mentre Nc3 mantiene libere le opzioni.",
+     "3": "Il Nero sviluppa attivamente e punta f2 prima di impegnare il cavallo; Bc4 pareggia lo sviluppo senza concedere f7.",
+     "5": "Il Nero consolida e5 ed evita le linee di gambetto, ma accetta un centro passivo; d3 mantiene flessibile la tua struttura.",
+     "7": "Il Nero sviluppa e attacca e4, ma rivela l'impianto principale; Nf3 difende con calma.",
+     "9": "Il Nero completa lo sviluppo naturale e protegge e5, ma non conquista centro; arroccare ti dà il re più sicuro."
+    },
+    "6": {
+     "1": "Il Nero conquista spazio al centro e apre gli alfieri; e5 diventa anche il tuo obiettivo di f4 mentre Nc3 mantiene libere le opzioni.",
+     "3": "Il Nero rinforza e5 ed evita la teoria tagliente, ma concede spazio; Nf3 sviluppa senza pagarne il prezzo.",
+     "5": "Il Nero attacca e4 e sviluppa, ma resta compresso; Bc4 punta f7 prima di impegnare il tuo centro.",
+     "7": "Il Nero sceglie la sicurezza invece del controgioco, ma non pone domande; d3 mantiene solido il tuo impianto.",
+     "9": "Il Nero mette al sicuro il re per primo, ma ti lascia libero di scegliere; arrocca prima di decidere su f4."
+    },
+    "7": {
+     "1": "Il Nero conquista spazio al centro e apre gli alfieri; e5 diventa anche il tuo obiettivo di f4 mentre Nc3 mantiene libere le opzioni.",
+     "3": "Il Nero prepara …d5 ed evita la teoria, ma spreca una mossa senza sviluppare; d4 conquista subito il centro.",
+     "5": "Il Nero cambia per impedire un ampio centro di pedoni, ma apre linee per i tuoi pezzi; Qxd4 centralizza con tempo.",
+     "7": "Il Nero mantiene un centro compatto e sviluppa lentamente, ma resta passivo; Bf4 punta al pedone arretrato.",
+     "9": "Il Nero finalmente sviluppa l'ala di re, mentre l'ala di donna dorme; l'arrocco lungo sfrutta il tuo vantaggio di sviluppo."
+    }
+   }
   },
-  "systems": {
-    "vienna": {
-      "name": "Partita viennese",
-      "tagline": "Ritarda Nf3, colpisci con f4 — e intrappola gli imitatori avidi"
-    }
+  "vienna-1": {
+   "title": "La viennese: ritardare e colpire",
+   "intro": "La viennese nasconde un pugno dietro una seconda mossa tranquilla. Impara perché il Bianco ritarda Nf3, quando f4 diventa un gambetto e perché accettarlo è così pericoloso.",
+   "steps": [
+    "Nc3 sembra modesta, ma è un’arma di ordine delle mosse.",
+    "Mostra perché il pedone non era mai davvero gratuito.",
+    "Costruisci il centro che il gambetto era destinato a comprare.",
+    "d4! completa il centro ampio."
+   ],
+   "why": {
+    "1": "Prima e5!: il cavallo non ha case in avanti e deve tornare indietro. Poi Nf3 impedisce …Qh4+, sviluppa e lascia il Bianco dominante al centro nonostante il pedone in meno.",
+    "2": "d4! completa il centro ampio. Il Nero ha ancora f4, ma ogni pezzo bianco si svilupperà guadagnando tempo contro il pedone esposto e i cavalli sacrificati."
+   }
+  },
+  "vienna-2": {
+   "title": "Piani viennesi: prima il centro",
+   "intro": "La viennese non è un solo trucco. Contro la linea principale ricostruisci una catena di pedoni; contro le difese lente sviluppi e apri la colonna f; contro gli errori insegui i cavalli.",
+   "steps": [
+    "Dopo …Nxc3, riprendere con il pedone b è spesso la scelta pratica.",
+    "…c5 attacca la tua catena prima che tu la completi.",
+    "Scegli la mossa che cambia obiettivo.",
+    "…Nc6 sembra un rifiuto calmo, ma non combatte il gambetto.",
+    "Cattura con tempo, poi costruisci il centro.",
+    "Usa l'inchiodatura che sviluppa mentre il tuo centro è ancora.",
+    "Bb5+! sviluppa dando scacco e inchioda il cavallo prima che i Neri possano sfidare comodamente."
+   ],
+   "why": {
+    "2": "Qg3! impedisce lo sviluppo facile perché g7 è debole. Il Nero deve prima risolvere il lato di re, mentre il tuo centro sopravvive e Nf3, Bb5 o d4 possono arrivare al momento giusto.",
+    "4": "fxe5! costringe il cavallo in e5, poi d4 lo attacca di nuovo occupando il centro. Il Bianco guadagna tempo, spazio e un netto vantaggio di sviluppo senza pagare nulla.",
+    "5": "Bb5+! sviluppa dando scacco e inchioda il cavallo prima che i Neri possano sfidare comodamente il tuo centro. Migliora prima i pezzi, poi decidi quando d4 sarà pronto."
+   }
+  },
+  "vienna-3": {
+   "title": "Trappole viennesi: la rete della donna",
+   "intro": "Le trappole della viennese sono istruttive perché puniscono errori veri: copiare alla cieca, prendere pedoni avvelenati e catturare e4 senza conoscere la linea Frankenstein-Dracula.",
+   "steps": [
+    "Il Nero ha copiato il tuo schieramento.",
+    "Usa la mossa possibile solo perché Nf3 è stata ritardata.",
+    "…Qf6 difende g7 e attacca f2, quindi il Nero si sente furbo.",
+    "Inizia la caccia alla donna con un salto di cavallo.",
+    "Chiudi la rete.",
+    "Trova la mossa di pressione.",
+    "Inizia la stretta finale della rete.",
+    "Nh3! attacca la donna coprendo al contempo f2."
+   ],
+   "why": {
+    "1": "Qg4! attacca g7 prima che il Nero sia organizzato. La posizione copiata sembra simmetrica, ma la tua donna è già fuori mentre i pezzi neri bloccano le proprie difese.",
+    "3": "Nd5! attacca donna e c7 contemporaneamente. Se il Nero prende comunque f2, la donna lascia il centro ed entra in una rete: Kd1, Nh3, d3 e c3 chiudono le uscite.",
+    "4": "d3! toglie alla donna l’ultimo respiro e prepara c3. Vincere una donna restringendo le case, non inseguendola follemente, è la vera lezione della trappola.",
+    "5": "Nb5! attacca c7 prima che il Nero possa coordinarsi. Il senso della linea non è un matto immediato; è pressione implacabile contro un lato che ha mosso pezzi all’indietro per difendersi.",
+    "6": "Nh3! attacca la donna coprendo al contempo f2. Quando si ritira in d4, d3 toglie l'ultimo respiro e prepara c3 — la restrizione batte l'inseguimento selvaggio."
+   }
   }
+ },
+ "systems": {
+  "vienna": {
+   "name": "Partita viennese",
+   "tagline": "Ritarda Nf3, colpisci con f4 — e intrappola gli imitatori avidi"
+  }
+ }
 }

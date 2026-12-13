@@ -60,16 +60,15 @@ const SC_NF3_THEIR_NOTES = {
   12: l('White puts the king safe and connects the rooks. Your reply is compact development, not greed.', 'Las blancas ponen al rey a salvo y conectan torres. Tu respuesta es desarrollo compacto, no avaricia.'),
 }
 
-const SC_D4_NC3 = 'e4 d5 exd5 Qxd5 d4 e5 Nc3 Bb4 Bd2 Qa5 Nf3 Nc6 Be2 Nge7 O-O O-O'
+const SC_D4_NC3 = 'e4 d5 exd5 Qxd5 d4 e5 Nc3 Bb4 Bd2 Qxd4 Bd3 Nc6 Nf3 Qd6 O-O'
 const SC_D4_NC3_NOTES = {
   1: l('Challenge e4 immediately. The Scandinavian does not wait for White to choose the whole shape of the game.', 'Desafía e4 de inmediato. La Escandinava no espera a que las blancas decidan toda la forma de la partida.'),
   3: l('Recapture centrally. Your queen is a target, but also a piece already in the game.', 'Recaptura en el centro. Tu dama es un objetivo, pero también una pieza que ya está en juego.'),
   5: l('Strike back with …e5 instead of retreating passively. This is the repertoire gambit: activity before material.', 'Contraataca con …e5 en vez de retirarte pasivamente. Este es el gambito del repertorio: actividad antes que material.'),
   7: l('Pin the knight with …Bb4. It cannot take your queen because that would expose the white king on e1.', 'Clava el caballo con …Ab4. No puede capturar tu dama porque expondría al rey blanco de e1.'),
-  9: l('Only now retreat to a5. White broke the pin with Bd2, so the queen chooses the same safe active square.', 'Solo ahora retira la dama a a5. Las blancas rompieron la clavada con Ad2, así que la dama elige la misma casilla segura y activa.'),
-  11: l('Develop toward the centre. …Nc6 attacks d4 and keeps the central tension alive.', 'Desarrolla hacia el centro. …Cc6 ataca d4 y mantiene viva la tensión central.'),
-  13: l('Choose the quiet knight route. …Nge7 develops without blocking the bishop and brings castling closer.', 'Elige la ruta tranquila del caballo. …Cge7 desarrolla sin bloquear al alfil y acerca el enroque.'),
-  15: l('Castle before releasing the centre. Your gambit has become a compact, fully developed position.', 'Enroca antes de soltar el centro. Tu gambito se ha convertido en una posición compacta y completamente desarrollada.'),
+  9: l('Trade queens on your terms — Qxd4 stops White’s centre roller.', 'Cambia damas en tus términos: Dxd4 frena el rodillo central blanco.'),
+  11: l('Nc6 develops and attacks d4 — the tension stays alive.', 'Cc6 desarrolla y ataca d4: la tensión sigue viva.'),
+  13: l('Qd6 keeps the queen active and eyes h2.', 'Dd6 mantiene activa a la dama y mira h2.'),
 }
 const SC_D4_NC3_THEIR_NOTES = {
   0: l('White takes the centre. Your answer must be immediate.', 'Las blancas toman el centro. Tu respuesta debe ser inmediata.'),
@@ -77,9 +76,9 @@ const SC_D4_NC3_THEIR_NOTES = {
   4: l('White grabs central space before developing the queen knight. The gambit answer is …e5.', 'Las blancas ganan espacio central antes de desarrollar el caballo de dama. La respuesta de gambito es …e5.'),
   6: l('White attacks the queen with Nc3, but lands exactly on the diagonal your bishop can pin.', 'Las blancas atacan a la dama con Cc3, pero caen justo en la diagonal que tu alfil puede clavar.'),
   8: l('White breaks the pin and renews the threat to your queen. Now she must leave.', 'Las blancas rompen la clavada y renuevan la amenaza sobre tu dama. Ahora debe irse.'),
-  10: l('White develops and attacks e5. Your central pawn is part of the fight, not a relic to defend forever.', 'Las blancas desarrollan y atacan e5. Tu peón central forma parte de la lucha, no una reliquia que defender eternamente.'),
-  12: l('White prepares short castling. Both sides are racing to finish development before the centre opens.', 'Las blancas preparan el enroque corto. Ambos bandos corren por terminar el desarrollo antes de que se abra el centro.'),
-  14: l('White castles and keeps central tension. Your king must join the safety race immediately.', 'Las blancas enrocan y mantienen la tensión central. Tu rey debe unirse de inmediato a la carrera por la seguridad.'),
+  10: l('Bd3 develops toward h7 — the centre stays tense.', 'Ad3 desarrolla hacia h7: el centro sigue tenso.'),
+  12: l('Nf3 develops and attacks e5 — answer with …Qd6 keeping the pressure.', 'Cf3 desarrolla y ataca e5: responde con …Dd6 manteniendo la presión.'),
+  14: l('White castles — keep developing with threats, not pawn-grabbing.', 'Las blancas enrocan: sigue desarrollando con amenazas, sin agarrar peones.'),
 }
 
 const SC_D4_TAKE = 'e4 d5 exd5 Qxd5 d4 e5 dxe5 Qxd1+ Kxd1 Nc6 Bf4 Nge7 Nc3 Ng6 Bg3 Be6'

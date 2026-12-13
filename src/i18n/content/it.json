@@ -884,7 +884,7 @@
    ],
    "why": {
     "1": "Nxd4! funziona perché …Bd7 impedisce il trucco Bb5+. Se il Bianco ricattura, Qxd4 lascia il Nero con un pedone pulito in più — la ricompensa per aver prima messo pressione sulla base.",
-    "2": "Qa5+ costringe l'alfiere a ritirarsi, poi Qe5! attacca entrambi i cavalli. Il centro del Bianco sembrava grande, ma era fatto di pezzi senza abbastanza difensori.",
+    "2": "Da5+ costringe l'alfiere a retrocedere — Dd2 blocca la strada della donna, De5 colpisce entrambi i cavalli e f3 non può tenere il centro: la pressione del Nero è reale, circa pari.",
     "3": "Nxd4! vince il pedone e porta il cavallo in c2 con scacco. Mentre la donna del Bianco mangia g7, Qd3 è matto perché il re non è mai fuggito dal centro.",
     "4": "Bb4 è matto. Il Bianco ha afferrato pedoni e pezzi con i cavalli mentre il re restava non sviluppato; lo scacco dell'alfiere non può essere parato né respinto.",
     "6": "…f5! blocca la strada dell'alfiere verso h7 e attacca e5. Anche dopo l'en passant, il Nero apre linee per i pezzi soffocati e mantiene copertura sufficiente intorno al re.",
@@ -2015,7 +2015,7 @@
      "8": "Nd5 attacca la donna e la delicata casa c7.",
      "10": "Kd1 esce dallo scacco senza farsi prendere dal panico.",
      "12": "Nh3 attacca la donna e copre f2.",
-     "14": "d3 chiude la rete intorno alla donna vagante."
+     "14": "Dg5 centralizza la caccia alla donna — il Nero è spacciato."
     },
     "4": {
      "0": "e4 conquista il centro per primo.",
@@ -2025,7 +2025,7 @@
      "8": "Nd5 attacca la donna e la delicata casa c7.",
      "10": "Kd1 esce dallo scacco senza farsi prendere dal panico.",
      "12": "Nh3 attacca la donna e copre f2.",
-     "14": "d3 chiude la rete intorno alla donna vagante."
+     "14": "Dg5 centralizza la caccia alla donna — il Nero è spacciato."
     },
     "5": {
      "0": "e4 conquista il centro per primo.",
@@ -2074,7 +2074,7 @@
      "7": "Il Nero difende g7 attaccando f2, ma schiera la donna troppo presto; Nd5 colpisce donna e c7 insieme.",
      "9": "Il Nero prende un pedone con scacco e si aspetta il panico, ma lascia la donna isolata; Kd1 chiude tranquillamente le uscite.",
      "11": "Il Nero si libera dell'inchiodatura e protegge g7 al costo dei diritti d'arrocco; Nh3 inizia la caccia finale alla donna.",
-     "13": "Il Nero centralizza la donna intrappolata e minaccia i pezzi, ma non ha case di fuga; d3 completa la rete."
+     "13": "h5 scaccia la donna da g4 — non ha buone uscite."
     },
     "4": {
      "1": "Il Nero conquista spazio al centro e apre gli alfieri; e5 diventa anche il tuo obiettivo di f4 mentre Nc3 mantiene libere le opzioni.",
@@ -2083,7 +2083,7 @@
      "7": "Il Nero difende g7 attaccando f2, ma schiera la donna troppo presto; Nd5 colpisce donna e c7 insieme.",
      "9": "Il Nero prende un pedone con scacco e si aspetta il panico, ma lascia la donna isolata; Kd1 chiude tranquillamente le uscite.",
      "11": "Il Nero si libera dell'inchiodatura e protegge g7 al costo dei diritti d'arrocco; Nh3 inizia la caccia finale alla donna.",
-     "13": "Il Nero centralizza la donna intrappolata e minaccia i pezzi, ma non ha case di fuga; d3 completa la rete."
+     "13": "h5 scaccia la donna da g4 — non ha buone uscite."
     },
     "5": {
      "1": "Il Nero conquista spazio al centro e apre gli alfieri; e5 diventa anche il tuo obiettivo di f4 mentre Nc3 mantiene libere le opzioni.",
@@ -3383,7 +3383,7 @@
      "9": "La donna si unisce alla pressione su d4 e guarda anche b2.",
      "11": "Scambia la base quando questo allenta il centro bianco.",
      "13": "Il bordo è solo una scala: il cavallo va verso f5.",
-     "15": "Arriva in f5 e aggiungi ancora più pressione su d4."
+     "15": "Dxb2 intasca il pedone — l'incursione sul lato di donna tiene onesto il Bianco."
     },
     "6": {
      "1": "Prepara prima …d5; il pedone e è la tua guardia centrale.",
@@ -3452,7 +3452,7 @@
      "8": "Il bianco sviluppa, difendendo ancora d4 — solido ma passivo; il tuo …Db6 si accumula su d4 e punta b2.",
      "10": "Il bianco sviluppa modestamente, verso l’arrocco — niente di aggressivo; il tuo …cxd4 allenta il centro mentre è lento.",
      "12": "Il bianco ricattura, mantenendo un pedone centrale, ma d4 ora è isolato e debole.",
-     "14": "Il bianco arrocca al sicuro — senza creare minacce; il tuo …Cf5 atterra con pressione massima su d4."
+     "14": "Axh6 guadagna spazio verso il tuo re — …Dxb2 vince il pedone e mantiene la pressione."
     },
     "6": {
      "0": "Il bianco prende il centro, liberando donna e alfiere — il tuo …e6 prepara …d5 per contestarlo subito.",
@@ -4779,7 +4779,7 @@
      "9": "Il Nero scambia il cavallo per smorzare il tuo attacco e aprire la colonna e.",
      "11": "Il Nero si sviluppa e prepara …Nf6, ma la colonna e è pericolosa.",
      "13": "Il Nero contesta la colonna e e punta a …Bg4.",
-     "15": "Il Nero inchioda il cavallo in f3 e prepara …Be6.",
+     "15": "Af5 sviluppa l'alfiere fuori dalla catena di pedoni — l'orgoglio della Caro.",
      "17": "Il Nero blocca la colonna e e sfida il cavallo in e5."
     },
     "4": {
@@ -4790,7 +4790,7 @@
      "9": "Il Nero scambia il cavallo per smorzare il tuo attacco e aprire la colonna e.",
      "11": "Il Nero si sviluppa e prepara …Nf6, ma la colonna e è pericolosa.",
      "13": "Il Nero contesta la colonna e e punta a …Bg4.",
-     "15": "Il Nero inchioda il cavallo in f3 e prepara …Be6.",
+     "15": "Af5 sviluppa l'alfiere fuori dalla catena di pedoni — l'orgoglio della Caro.",
      "17": "Il Nero blocca la colonna e e sfida il cavallo in e5."
     },
     "5": {
@@ -4800,8 +4800,8 @@
      "7": "Il Nero sostiene d4 e prepara …Nc6 per accumulare pressione sul pedone.",
      "9": "Il Nero difende d4 e si sviluppa, invitandoti a catturare.",
      "11": "Il Nero scambia in d4, lasciando il pedone isolato ma attivo.",
-     "13": "Il Nero difende d4 con la donna e punta a b2.",
-     "15": "Il Nero apre l'alfiere e prepara l'arrocco."
+     "13": "Ad7 si sviluppa e guarda indirettamente il pedone d4.",
+     "15": "a6 guadagna spazio e mira b5."
     },
     "6": {
      "1": "Il Nero prepara …d5 con il pedone c.",
@@ -4810,8 +4810,8 @@
      "7": "Il Nero sviluppa l'alfiere fuori dalla catena — l'orgoglio della Caro.",
      "9": "Il Nero arretra e mantiene l'alfiere sulla diagonale h7–g6.",
      "11": "Il Nero ferma h5 e dà all'alfiere una casa di fuga.",
-     "13": "Il Nero mette al sicuro l'alfiere, ma ora è un bersaglio.",
-     "15": "Il Nero attacca la donna e indebolisce f7 e h6."
+     "13": "Ad7 si sviluppa e guarda indirettamente il pedone d4.",
+     "15": "a6 guadagna spazio e mira b5."
     }
    }
   },
@@ -4851,7 +4851,7 @@
     "Il Nero costruisce lo Stonewall.",
     "La risposta allo Stonewall, a memoria.",
     "Il Nero gioca l'Olandese classica con …Be7 e …Qe8.",
-    "Il Nero colpisce presto con …e5. A memoria: prendilo.",
+    "Il Nero costruisce la corazza del fianchetto. A memoria: fissa con c4.",
     "Quattro schieramenti olandesi, un solo metodo bianco: g3, Bg2, c4 e d5."
    ],
    "notes": {
@@ -4914,7 +4914,7 @@
      "2": "g3 prepara Bg2 — l'alfiere che punirà le case scure indebolite del Nero.",
      "4": "Bg2 prende la lunga diagonale e guarda e4 e d5.",
      "6": "Nf3 sviluppa e controlla e5, la casa che …f5 ha indebolito.",
-     "8": "dxe5! vince un pedone e apre la colonna d mentre il re nero non ha arroccato."
+     "8": "c4 sfida il centro e costruisce spazio sul lato di donna prima dell'arrocco nero."
     }
    },
    "theirNotes": {
@@ -4971,7 +4971,7 @@
      "1": "…f5 prende spazio ma indebolisce e5 ed e6.",
      "3": "…Nf6 controlla e4 e sviluppa.",
      "5": "…d6 sostiene …e5 ma lascia il centro flessibile.",
-     "7": "…e5 colpisce d4, ma il pedone è mal difeso."
+     "7": "…g6 prepara il fianchetto e mantiene flessibile il centro."
     }
    }
   },
@@ -7153,10 +7153,10 @@
      "7": "Cattura il pedone d4 con il cavallo. Questo contrattacco tattico è la risposta raccomandata da Roiz.",
      "9": "Gioca …c6 prima di ricatturare. L’alfiere viene attaccato per primo, così il Bianco non può semplicemente tenere il pezzo extra.",
      "11": "Ora ricattura in d4. Il materiale è pari e la tua massa centrale di pedoni diventa la nuova domanda.",
-     "13": "Replica con …d5. Il pedone attacca l’alfiere e impedisce al Bianco di consolidare il centro.",
-     "15": "Ricattura con il pedone c e mantieni due pedoni centrali connessi.",
-     "17": "Sviluppa l’alfiere così il re può finalmente lasciare il centro.",
-     "19": "Arrocca. I tuoi pedoni centrali sono ampi, ma il re deve essere sicuro prima che avanzino oltre."
+     "13": "b5 guadagna spazio sul lato di donna prima del lungo arrocco bianco.",
+     "15": "d5! colpisce il pedone centrale — la coppia avanza.",
+     "17": "Dxd5 riprende — le donne escono e la ripresa di re segue.",
+     "19": "Cxd5 vince la donna — il patto berlinese paga: senza donne, solido e sicuro."
     }
    },
    "theirNotes": {
@@ -7211,10 +7211,10 @@
      "6": "Il Bianco gioca d4 subito, sperando che l’apertura diventi un esercizio di arraffamento di pedoni.",
      "8": "Il Bianco cattura il tuo cavallo e si aspetta di restare un pezzo avanti; …c6 attacca l’alfiere prima che fugga.",
      "10": "Il Bianco salva l’alfiere attivamente, ma deve sorvegliare il cavallo in d4 e la tensione centrale.",
-     "12": "Il Bianco arrocca prima di risolvere il centro; il tuo contrattacco …d5 arriva subito.",
-     "14": "Il Bianco scambia in d5 per ridurre la massa centrale.",
-     "16": "Il Bianco ritira l’alfiere e lo preserva, concedendoti un ampio centro.",
-     "18": "Il Bianco usa la colonna e prima che tu arrocci; finisci lo sviluppo senza farti prendere dal panico."
+     "12": "Dd4 prende il pedone — la donna bianca fa un'incursione prima di arroccare.",
+     "14": "Ad3 si sviluppa verso h7 — il centro resta teso.",
+     "16": "exd5 apre il centro — segue la tua ripresa …Dxd5.",
+     "18": "Dxd5 prende la tua donna — Cxd5 sigilla il patto."
     }
    }
   },
@@ -7619,10 +7619,9 @@
      "3": "Ricattura al centro. La tua donna è un bersaglio, ma anche un pezzo già in partita.",
      "5": "Replica con …e5 invece di ritirarti passivamente. Questo è il gambetto da repertorio: attività prima del materiale.",
      "7": "Inchioda il cavallo con …Ab4. Non può prendere la tua donna perché esporrebbe il re bianco in e1.",
-     "9": "Solo ora ritirati in a5. Il Bianco ha rotto l’inchiodatura con Ad2, quindi la donna sceglie la stessa casa attiva e sicura.",
-     "11": "Sviluppa verso il centro. …Cc6 attacca d4 e mantiene viva la tensione centrale.",
-     "13": "Scegli la rotta tranquilla del cavallo. …Cge7 sviluppa senza bloccare l’alfiere e avvicina l’arrocco.",
-     "15": "Arrocca prima di rilasciare il centro. Il tuo gambetto è diventato una posizione compatta e pienamente sviluppata."
+     "9": "Scambia le donne alle tue condizioni — Dxd4 ferma il rullo centrale bianco.",
+     "11": "Cc6 si sviluppa e attacca d4 — la tensione resta viva.",
+     "13": "Dd6 mantiene la donna attiva e mira h2."
     },
     "6": {
      "1": "Sfida e4 subito. Il centro è il tuo primo campo di battaglia.",
@@ -7678,9 +7677,9 @@
      "4": "Il Bianco conquista spazio centrale prima di sviluppare il cavallo di donna. La risposta di gambetto è …e5.",
      "6": "Il Bianco attacca la donna con Cc3, ma atterra esattamente sulla diagonale che il tuo alfiere può inchiodare.",
      "8": "Il Bianco rompe l’inchiodatura e rinnova la minaccia alla tua donna. Ora deve andarsene.",
-     "10": "Il Bianco si sviluppa e attacca e5. Il tuo pedone centrale fa parte della lotta, non è una reliquia da difendere per sempre.",
-     "12": "Il Bianco prepara il corto arrocco. Entrambe le parti corrono a finire lo sviluppo prima che il centro si apra.",
-     "14": "Il Bianco arrocca e mantiene la tensione centrale. Il tuo re deve unirsi subito alla corsa per la sicurezza."
+     "10": "Ad3 si sviluppa verso h7 — il centro resta teso.",
+     "12": "Cf3 si sviluppa e attacca e5 — rispondi con …Dd6 mantenendo la pressione.",
+     "14": "Il Bianco arrocca — continua a sviluppare con minacce, senza afferrare pedoni."
     },
     "6": {
      "0": "Il Bianco prende il centro e aspetta la tua sfida.",
@@ -7766,9 +7765,9 @@
      "8": "Arrocca prima, poi colpisi. L’ordine Marshall mantiene onesta la rottura centrale.",
      "10": "d4 colpisce subito. Offri tensione centrale — e a volte un pedone — per linee aperte e velocità.",
      "12": "Te1 centralizza la torre e rinforza e4. La colonna aperta conta più del pedone in d4.",
-     "14": "Ab3 preserva di nuovo l’alfiere spagnolo, mirando ancora al lato di re del Nero.",
-     "16": "c3 mina il pedone avanzato invece di inseguirlo con la donna. Costringi il Nero a provare il pedone extra.",
-     "18": "Cxc3 ricattura con sviluppo. Il cavallo atterra centralmente mentre il Nero ha ancora bisogno di tempo per coordinarsi."
+     "14": "Cxd4 accetta la rottura centrale — lo scambio di pedoni favorisce la parte sviluppata.",
+     "16": "Cxc6 vince la corsa alla coppia di alfieri con lo sviluppo — struttura dopo, tempi prima.",
+     "18": "Rh1 esce dallo scacco — il pedone Marshall compra attività, non una confutazione; il Bianco sta bene."
     },
     "4": {
      "0": "e4 rivendica prima il centro.",
@@ -7778,9 +7777,9 @@
      "8": "Arrocca prima, poi colpisi. L’ordine Marshall mantiene onesta la rottura centrale.",
      "10": "d4 colpisce subito. Offri tensione centrale — e a volte un pedone — per linee aperte e velocità.",
      "12": "Te1 centralizza la torre e rinforza e4. La colonna aperta conta più del pedone in d4.",
-     "14": "Ab3 preserva di nuovo l’alfiere spagnolo, mirando ancora al lato di re del Nero.",
-     "16": "c3 mina il pedone avanzato invece di inseguirlo con la donna. Costringi il Nero a provare il pedone extra.",
-     "18": "Cxc3 ricattura con sviluppo. Il cavallo atterra centralmente mentre il Nero ha ancora bisogno di tempo per coordinarsi."
+     "14": "Cxd4 accetta la rottura centrale — lo scambio di pedoni favorisce la parte sviluppata.",
+     "16": "Cxc6 vince la corsa alla coppia di alfieri con lo sviluppo — struttura dopo, tempi prima.",
+     "18": "Rh1 esce dallo scacco — il pedone Marshall compra attività, non una confutazione; il Bianco sta bene."
     },
     "5": {
      "0": "e4 rivendica prima il centro.",
@@ -7788,8 +7787,8 @@
      "4": "Ab5 inchioda ancora il difensore di e5.",
      "6": "Cc3 accoglie lo Schliemann con calma. Sviluppa, proteggi e4, e fai provare al Nero il sacrificio del pedone.",
      "8": "exf5 accetta la sfida. Il riparo del re nero è ora permanentemente allentato.",
-     "10": "Cd4 centralizza il cavallo attaccato. Colpisce anche c6 e impedisce ai pedoni centrali neri di rotolare liberamente.",
-     "12": "Ae2 finisce la corazza di re. Non inseguire il pedone avanzato prima che il tuo re sia sicuro.",
+     "10": "Ch4 retrocede il cavallo attaccato con idee: f5 e g6 dopo.",
+     "12": "d3 offre con calma un rifugio al pedone e — il Nero deve dimostrare il sacrificio.",
      "14": "Arrocca. Il Nero ha spazio, ma il pedone f mancante e il pedone e sovraesteso sono difetti a lungo termine."
     },
     "6": {
@@ -7829,9 +7828,9 @@
      "7": "Il Nero attacca e4 prima dell’arrocco, quindi la tua d4 deve essere una decisione invece di un’abitudine.",
      "9": "Il Nero afferra e4 con il cavallo: il pedone Marshall. Ora d4 replica al centro.",
      "11": "Il Nero vince un pedone e riduce il centro, ma apre le linee essendo indietro nello sviluppo; l’arrocco è la tua risposta.",
-     "13": "Il Nero si sviluppa verso la sicurezza e mantiene il pedone extra, ma i pezzi di donna restano addormentati; Te1 aumenta la pressione centrale.",
-     "15": "Il Nero rinforza e5 e prepara l’arrocco, ma resta stretto; c3 attacca il pedone che cerca di tenere il centro.",
-     "17": "Il Nero afferra un secondo pedone per un momento, ma permette al tuo cavallo di entrare al centro con tempo.",
+     "13": "d5! colpisce il centro prima che il Bianco si consolidi — l'idea Marshall.",
+     "15": "Ad6 si sviluppa con la coppia di pedoni intatta — il Nero mantiene la tensione.",
+     "17": "Axh2+ trascina il re fuori — attività sopra materiale.",
      "19": "Il Nero finalmente arrocca e mantiene l’equilibrio materiale vicino, ma il tuo sviluppo e le case centrali raccontano la vera storia."
     },
     "4": {
@@ -7841,9 +7840,9 @@
      "7": "Il Nero attacca e4 prima dell’arrocco, quindi la tua d4 deve essere una decisione invece di un’abitudine.",
      "9": "Il Nero afferra e4 con il cavallo: il pedone Marshall. Ora d4 replica al centro.",
      "11": "Il Nero vince un pedone e riduce il centro, ma apre le linee essendo indietro nello sviluppo; l’arrocco è la tua risposta.",
-     "13": "Il Nero si sviluppa verso la sicurezza e mantiene il pedone extra, ma i pezzi di donna restano addormentati; Te1 aumenta la pressione centrale.",
-     "15": "Il Nero rinforza e5 e prepara l’arrocco, ma resta stretto; c3 attacca il pedone che cerca di tenere il centro.",
-     "17": "Il Nero afferra un secondo pedone per un momento, ma permette al tuo cavallo di entrare al centro con tempo.",
+     "13": "d5! colpisce il centro prima che il Bianco si consolidi — l'idea Marshall.",
+     "15": "Ad6 si sviluppa con la coppia di pedoni intatta — il Nero mantiene la tensione.",
+     "17": "Axh2+ trascina il re fuori — attività sopra materiale.",
      "19": "Il Nero finalmente arrocca e mantiene l’equilibrio materiale vicino, ma il tuo sviluppo e le case centrali raccontano la vera storia."
     },
     "5": {
@@ -7852,8 +7851,8 @@
      "5": "Lo Schliemann attacca e4 e offre un pedone per linee aperte, ma indebolisce il re nero; Cc3 resta calmo.",
      "7": "Il Nero si sviluppa e contraattacca e4 invece di difendere f5; exf5 accetta il danno strutturale.",
      "9": "Il Nero caccia il tuo cavallo e guadagna spazio, ma il pedone e può sovraestendersi; Cd4 sceglie la casa centrale.",
-     "11": "Il Nero si sviluppa attivamente verso f2 e il centro, eppure lascia il re scoperto; Ae2 prepara l’arrocco.",
-     "13": "Il Nero arrocca con un pedone f mancante. Puoi arroccare anche tu, poi attaccare il pedone e avanzato e il re aperto."
+     "11": "d5 colpisce prima che il Bianco arrochi — l'idea dello Schliemann.",
+     "13": "exd3 apre la colonna verso il tuo re — l'arrocco risponde."
     },
     "6": {
      "1": "Il Nero rivendica pari spazio centrale, ma e5 diventa un bersaglio; il tuo Cf3 lo attacca subito.",
@@ -8388,7 +8387,7 @@
      "6": "Scambia in d5. Trasponi in una favorevole struttura Alapin invece di difendere un pedone.",
      "8": "Ricattura in d4. La donna nera precoce è esposta mentre tu mantieni il pedone centrale.",
      "10": "Attacca la donna sviluppandoti. Questo tempo è il motivo per cui la trasposizione favorisce il Bianco.",
-     "12": "Continua a svilupparti. Hai il centro e un facile gioco di pezzi."
+     "12": "Dc2! mantiene la donna attiva e mira la colonna c."
     },
     "7": {
      "0": "Inizia con e4. Contro la Siberiana, ordini di mosse precisi contano più dell’abitudine.",
@@ -8468,7 +8467,7 @@
      "5": "Il Nero sfida subito il tuo centro. Accetta la trasposizione invece di aggrapparte al pedone del gambetto.",
      "7": "Il Nero ricattura centralmente, ma la donna è entrata presto sulla scacchiera.",
      "9": "Il Nero si sviluppa verso d4, eppure deve ora spendere tempo a salvare la donna.",
-     "11": "La donna indietreggia e il Nero perde un altro tempo. Il tuo vantaggio di sviluppo è reale."
+     "11": "Dxd4 prende il pedone — i pedoni centrali bianchi non danno tregua alla donna nera."
     },
     "7": {
      "1": "Il Nero sceglie la Siciliana e accetta una lotta per il centro.",
@@ -8514,7 +8513,7 @@
    "why": {
     "1": "Dd5! colpisce b5 e f7 insieme. Dopo …bxc4, Dxa8 vince la torre — l'incursione della donna paga.",
     "2": "Cb5! cambia la storia prima di …Cg4. Dopo e5 a6, exf6 apre la posizione — axb5 fxg7 spezza per sempre la coppia di alfieri neri.",
-    "3": "e5! arriva con tempo perché il cavallo è già in f6.",
+    "3": "e5! arriva con tempo perché il cavallo è già in f6. …Cxe5 fxe5 dxe5 entra in Axf7+: il centro si apre sul re nero e Dxd8 vince la torre.",
     "5": "Cb5! invita axb5, dopo di che Dxb5 atterra con pressione schiacciante lungo la diagonale verso e8. Il materiale conta meno dello sviluppo congelato del Nero e del re centrale."
    }
   },
@@ -9018,7 +9017,7 @@
      "19": "…Nd4 piomba con il cavallo nel tuo centro e guarda c2, e2 e f3.",
      "21": "…Qc5 mantiene la pressione su c4; …Qa6 è l’altra ritirata popolare.",
      "23": "…Nf6 sviluppa con flessibilità e copre d5 ed e4.",
-     "25": "…Re8 sostiene le idee di …e5 dalla torre che ha arrocato lungo."
+     "25": "…c6 rafforza d5 — il Nero resta solido contro il tuo cuneo."
     },
     "3": {
      "1": "…d5 sfida subito il tuo pedone e4.",
@@ -9033,7 +9032,7 @@
      "19": "…Nd4 piomba con il cavallo nel tuo centro e guarda c2, e2 e f3.",
      "21": "…Qc5 mantiene la pressione su c4; …Qa6 è l’altra ritirata popolare.",
      "23": "…Nf6 sviluppa con flessibilità e copre d5 ed e4.",
-     "25": "…Re8 sostiene le idee di …e5 dalla torre che ha arrocato lungo."
+     "25": "…c6 rafforza d5 — il Nero resta solido contro il tuo cuneo."
     },
     "4": {
      "1": "…d5 sfida subito il tuo pedone e4.",
@@ -9178,7 +9177,7 @@
      "15": "…Be7 prepara l’arrocco corto.",
      "17": "…O-O arrocca dal lato di re; il tuo schema Be3/Qd2 è completo prima.",
      "19": "…Bxf3 scambia l’alfiere di g4 per il tuo cavallo; tu riprendi con Be2xf3.",
-     "21": "…Nd5 occupa il centro e colpisce Nc3 e Be3, ma segue il tuo piano Rfd1 e a3."
+     "21": "…Cd7 copre d5 dal fianco — segue il tuo piano a3."
     },
     "7": {
      "1": "…d5 sfida subito il tuo pedone e4.",
@@ -9191,7 +9190,7 @@
      "15": "…Be7 prepara l’arrocco corto.",
      "17": "…O-O arrocca dal lato di re; il tuo schema Be3/Qd2 è completo prima.",
      "19": "…Bxf3 scambia l’alfiere di g4 per il tuo cavallo; tu riprendi con Be2xf3.",
-     "21": "…Nd5 occupa il centro e colpisce Nc3 e Be3, ma segue il tuo piano Rfd1 e a3."
+     "21": "…Cd7 copre d5 dal fianco — segue il tuo piano a3."
     }
    }
   },

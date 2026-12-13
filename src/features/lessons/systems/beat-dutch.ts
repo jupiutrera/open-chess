@@ -22,7 +22,7 @@ const START = after('')
 const MAIN_LINE = 'd4 f5 g3 Nf6 Bg2 g6 Nf3 Bg7 O-O O-O c4 d6 Nc3 Nc6 d5 Na5 b3'
 const STONEWALL_LINE = 'd4 f5 g3 Nf6 Bg2 e6 Nf3 d5 O-O c6 c4 Bd6 Nc3 O-O Qc2 Nbd7 a4'
 const CLASSICAL_LINE = 'd4 f5 g3 Nf6 Bg2 e6 Nf3 Be7 O-O O-O c4 d6 Nc3 Qe8 b4'
-const EARLY_LINE = 'd4 f5 g3 Nf6 Bg2 d6 Nf3 e5 dxe5'
+const EARLY_LINE = 'd4 f5 g3 Nf6 Bg2 d6 Nf3 g6 c4'
 const MAIN = after(MAIN_LINE)
 const D5_PUZZLE = after('d4 f5 g3 Nf6 Bg2 g6 Nf3 Bg7 O-O O-O c4 d6 Nc3 Nc6')
 const A4_PUZZLE = after('d4 f5 g3 Nf6 Bg2 e6 Nf3 d5 O-O c6 c4 Bd6 Nc3 O-O Qc2 Nbd7')
@@ -95,13 +95,13 @@ const EARLY_NOTES = {
   2: MAIN_NOTES[2],
   4: MAIN_NOTES[4],
   6: MAIN_NOTES[6],
-  8: l('dxe5! wins a pawn and opens the d-file while Black’s king is uncastled.', '¡dxe5! gana un peón y abre la columna d mientras el rey negro sigue sin enrocar.'),
+  8: l('c4 challenges the centre and builds queenside space before Black castles.', 'c4 desafía el centro y construye espacio de dama antes de que las negras enroquen.'),
 }
 const EARLY_THEIR = {
   1: MAIN_THEIR[1],
   3: MAIN_THEIR[3],
   5: l('…d6 supports …e5 but leaves the centre flexible.', '…d6 apoya …e5 pero deja flexible el centro.'),
-  7: l('…e5 strikes at d4, but the pawn is underdefended.', '…e5 golpea d4, pero el peón está poco defendido.'),
+  7: l('…g6 prepares the fianchetto and keeps the centre flexible.', '…g6 prepara el fianchetto y mantiene flexible el centro.'),
 }
 
 const BEAT_DUTCH_SETUP: Lesson = {
@@ -129,7 +129,7 @@ const BEAT_DUTCH_SETUP: Lesson = {
     { kind: 'walk', fen: START, side: 'w', mode: 'guided', line: STONEWALL_LINE, notes: STONEWALL_NOTES, theirNotes: STONEWALL_THEIR, text: l("Black builds the Stonewall.", "Las negras construyen la Stonewall.") },
     { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: STONEWALL_LINE, notes: STONEWALL_NOTES, theirNotes: STONEWALL_THEIR, text: l('The Stonewall answer from memory.', 'La respuesta contra la Stonewall, de memoria.') },
     { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: CLASSICAL_LINE, notes: CLASSICAL_NOTES, theirNotes: CLASSICAL_THEIR, text: l("Black plays the Classical Dutch with …Be7 and …Qe8.", "Las negras juegan la Holandesa Clásica con …Ae7 y …De8.") },
-    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: EARLY_LINE, notes: EARLY_NOTES, theirNotes: EARLY_THEIR, text: l('Black strikes early with …e5. From memory: take it.', 'Las negras golpean pronto con …e5. De memoria: tómalo.') },
+    { kind: 'walk', fen: START, side: 'w', mode: 'recall', line: EARLY_LINE, notes: EARLY_NOTES, theirNotes: EARLY_THEIR, text: l('Black builds the fianchetto shell. From memory: clamp with c4.', 'Las negras construyen la coraza del fianchetto. De memoria: fija con c4.') },
     {
       kind: 'concept',
       fen: MAIN,

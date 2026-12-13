@@ -1,275 +1,275 @@
 {
-  "lessons": {
-    "beat-scandinavian-setup": {
-      "title": "Affronta la Scandinava con Nf3",
-      "intro": "Scambi in d5, poi sviluppi in silenzio con 3.Nf3!? invece del tradizionale 3.Nc3. Segui la linea principale di Greet con l’arrocco lungo: Be2, d4, Be3, c4, Bd2, il cuneo in d5, Nc3 — veleno tranquillo, poi spazio.",
-      "steps": [
-        "Ecco la tua posizione modello, hai il cuneo in d5.",
-        "Perché Nf3 e non Nc3?",
-        "Gioca la linea principale con l’arrocco lungo.",
-        "Ora a memoria. Stesso veleno tranquillo, stesso cuneo in d5.",
-        "Se il tuo avversario prova la sortita precoce 3...e5?!, puniscila.",
-        "La sortita precoce …e5?! a memoria: Nc3!, poi Bb5+.",
-        "La tua mappa in una riga, exd5, Nf3, Be2 e d4."
-      ],
-      "notes": {
-        "2": {
-          "0": "Prendi il centro e invita la mossa 1...d5.",
-          "2": "Scambi in d5 e mantieni la struttura semplice, senza un centro di pedoni da difendere.",
-          "4": "Sviluppi in silenzio con Nf3!?, la scelta a basso mantenimento di Greet invece di Nc3.",
-          "6": "Sviluppi Be2 verso l’arrocco e proteggi f3 nel caso arrivi …Bg4.",
-          "8": "Costruisci d4 ora che la colonna d è pronta; d4 prepara Be3 e un cuneo in d5 più tardi.",
-          "10": "Sviluppi Be3 e inviti …e5, con l’idea di rispondere alla rottura con d5 e guadagnare spazio.",
-          "12": "Guadagni spazio con c4, colpisci la donna in a5 e sostieni il tuo prossimo cuneo in d5.",
-          "14": "Blocchi lo scacco Qa5+ con Bd2 e sviluppi verso l’ala di donna.",
-          "16": "Rispondi a …e5 con il cuneo in d5: prima lo spazio, mai afferrare pedoni. Il tuo pedone ostacola Nc6 e prende il centro.",
-          "18": "Riprendi Bxf3 con l’alfiere e mantieni intatta la tua maggioranza sull’ala di donna.",
-          "20": "Porti Nc3 adesso, la tua casa più promettente, e prepari a3 seguito da b4 sull’ala di donna.",
-          "22": "Riposi l’alfiere da f3 in e2, sostenendo la tua espansione sull’ala di donna.",
-          "24": "Arrocchi corto, con il centro sistemato e il tuo piano sull’ala di donna pronto."
-        },
-        "3": {
-          "0": "Prendi il centro e invita la mossa 1...d5.",
-          "2": "Scambi in d5 e mantieni la struttura semplice, senza un centro di pedoni da difendere.",
-          "4": "Sviluppi in silenzio con Nf3!?, la scelta a basso mantenimento di Greet invece di Nc3.",
-          "6": "Sviluppi Be2 verso l’arrocco e proteggi f3 nel caso arrivi …Bg4.",
-          "8": "Costruisci d4 ora che la colonna d è pronta; d4 prepara Be3 e un cuneo in d5 più tardi.",
-          "10": "Sviluppi Be3 e inviti …e5, con l’idea di rispondere alla rottura con d5 e guadagnare spazio.",
-          "12": "Guadagni spazio con c4, colpisci la donna in a5 e sostieni il tuo prossimo cuneo in d5.",
-          "14": "Blocchi lo scacco Qa5+ con Bd2 e sviluppi verso l’ala di donna.",
-          "16": "Rispondi a …e5 con il cuneo in d5: prima lo spazio, mai afferrare pedoni. Il tuo pedone ostacola Nc6 e prende il centro.",
-          "18": "Riprendi Bxf3 con l’alfiere e mantieni intatta la tua maggioranza sull’ala di donna.",
-          "20": "Porti Nc3 adesso, la tua casa più promettente, e prepari a3 seguito da b4 sull’ala di donna.",
-          "22": "Riposi l’alfiere da f3 in e2, sostenendo la tua espansione sull’ala di donna.",
-          "24": "Arrocchi corto, con il centro sistemato e il tuo piano sull’ala di donna pronto."
-        },
-        "4": {
-          "0": "Prendi il centro e invita la mossa 1...d5.",
-          "2": "Scambi in d5 e mantieni la struttura semplice, senza un centro di pedoni da difendere.",
-          "4": "Sviluppi in silenzio con Nf3!?, la scelta a basso mantenimento di Greet invece di Nc3.",
-          "6": "Colpisci la donna con Nc3! prima che si ritiri; …e5?! ha speso un tempo.",
-          "8": "Giochi Bb5+!? con scacco, rovinando la sortita precoce; dopo, il tuo sviluppo procede naturalmente."
-        },
-        "5": {
-          "0": "Prendi il centro e invita la mossa 1...d5.",
-          "2": "Scambi in d5 e mantieni la struttura semplice, senza un centro di pedoni da difendere.",
-          "4": "Sviluppi in silenzio con Nf3!?, la scelta a basso mantenimento di Greet invece di Nc3.",
-          "6": "Colpisci la donna con Nc3! prima che si ritiri; …e5?! ha speso un tempo.",
-          "8": "Giochi Bb5+!? con scacco, rovinando la sortita precoce; dopo, il tuo sviluppo procede naturalmente."
-        }
-      },
-      "theirNotes": {
-        "2": {
-          "1": "…d5 sfida subito il tuo pedone e4.",
-          "3": "…Qxd5 riprende e porta la donna allo scoperto, prima che tu possa colpirla guadagnando tempi.",
-          "5": "…Bg4 inchioda il tuo Nf3 e ti chiede come risponderai.",
-          "7": "…Nc6 sviluppa e copre d4 ed e5 dall’ala di donna.",
-          "9": "…O-O-O allontana il re dal tuo centro e libera la torre di d8 per la colonna e più tardi.",
-          "11": "…e5 è il contrattacco centrale che hai invitato con Be3.",
-          "13": "…Qa5+ dà scacco sulla diagonale e compra tempo prima che il tuo centro avanzi.",
-          "15": "…Bb4 sviluppa con idee contro c3 e d2 dopo il tuo blocco.",
-          "17": "…Bxf3 rimuove il tuo cavallo da g4; tu riprendi con l’alfiere, senza aprire la colonna g.",
-          "19": "…Nd4 piomba con il cavallo nel tuo centro e guarda c2, e2 e f3.",
-          "21": "…Qc5 mantiene la pressione su c4; …Qa6 è l’altra ritirata popolare.",
-          "23": "…Nf6 sviluppa con flessibilità e copre d5 ed e4.",
-          "25": "…Re8 sostiene le idee di …e5 dalla torre che ha arrocato lungo."
-        },
-        "3": {
-          "1": "…d5 sfida subito il tuo pedone e4.",
-          "3": "…Qxd5 riprende e porta la donna allo scoperto, prima che tu possa colpirla guadagnando tempi.",
-          "5": "…Bg4 inchioda il tuo Nf3 e ti chiede come risponderai.",
-          "7": "…Nc6 sviluppa e copre d4 ed e5 dall’ala di donna.",
-          "9": "…O-O-O allontana il re dal tuo centro e libera la torre di d8 per la colonna e più tardi.",
-          "11": "…e5 è il contrattacco centrale che hai invitato con Be3.",
-          "13": "…Qa5+ dà scacco sulla diagonale e compra tempo prima che il tuo centro avanzi.",
-          "15": "…Bb4 sviluppa con idee contro c3 e d2 dopo il tuo blocco.",
-          "17": "…Bxf3 rimuove il tuo cavallo da g4; tu riprendi con l’alfiere, senza aprire la colonna g.",
-          "19": "…Nd4 piomba con il cavallo nel tuo centro e guarda c2, e2 e f3.",
-          "21": "…Qc5 mantiene la pressione su c4; …Qa6 è l’altra ritirata popolare.",
-          "23": "…Nf6 sviluppa con flessibilità e copre d5 ed e4.",
-          "25": "…Re8 sostiene le idee di …e5 dalla torre che ha arrocato lungo."
-        },
-        "4": {
-          "1": "…d5 sfida subito il tuo pedone e4.",
-          "3": "…Qxd5 riprende e porta la donna allo scoperto, prima che tu possa colpirla guadagnando tempi.",
-          "5": "…e5?! è la sortita precoce; tu la punisci con Nc3!, colpendo la donna.",
-          "7": "…Qe6 si ritira; il tuo scacco Bb5+ segue subito."
-        },
-        "5": {
-          "1": "…d5 sfida subito il tuo pedone e4.",
-          "3": "…Qxd5 riprende e porta la donna allo scoperto, prima che tu possa colpirla guadagnando tempi.",
-          "5": "…e5?! è la sortita precoce; tu la punisci con Nc3!, colpendo la donna.",
-          "7": "…Qe6 si ritira; il tuo scacco Bb5+ segue subito."
-        }
-      }
+ "lessons": {
+  "beat-scandinavian-setup": {
+   "title": "Affronta la Scandinava con Nf3",
+   "intro": "Scambi in d5, poi sviluppi in silenzio con 3.Nf3!? invece del tradizionale 3.Nc3. Segui la linea principale di Greet con l’arrocco lungo: Be2, d4, Be3, c4, Bd2, il cuneo in d5, Nc3 — veleno tranquillo, poi spazio.",
+   "steps": [
+    "Ecco la tua posizione modello, hai il cuneo in d5.",
+    "Perché Nf3 e non Nc3?",
+    "Gioca la linea principale con l’arrocco lungo.",
+    "Ora a memoria. Stesso veleno tranquillo, stesso cuneo in d5.",
+    "Se il tuo avversario prova la sortita precoce 3...e5?!, puniscila.",
+    "La sortita precoce …e5?! a memoria: Nc3!, poi Bb5+.",
+    "La tua mappa in una riga, exd5, Nf3, Be2 e d4."
+   ],
+   "notes": {
+    "2": {
+     "0": "Prendi il centro e invita la mossa 1...d5.",
+     "2": "Scambi in d5 e mantieni la struttura semplice, senza un centro di pedoni da difendere.",
+     "4": "Sviluppi in silenzio con Nf3!?, la scelta a basso mantenimento di Greet invece di Nc3.",
+     "6": "Sviluppi Be2 verso l’arrocco e proteggi f3 nel caso arrivi …Bg4.",
+     "8": "Costruisci d4 ora che la colonna d è pronta; d4 prepara Be3 e un cuneo in d5 più tardi.",
+     "10": "Sviluppi Be3 e inviti …e5, con l’idea di rispondere alla rottura con d5 e guadagnare spazio.",
+     "12": "Guadagni spazio con c4, colpisci la donna in a5 e sostieni il tuo prossimo cuneo in d5.",
+     "14": "Blocchi lo scacco Qa5+ con Bd2 e sviluppi verso l’ala di donna.",
+     "16": "Rispondi a …e5 con il cuneo in d5: prima lo spazio, mai afferrare pedoni. Il tuo pedone ostacola Nc6 e prende il centro.",
+     "18": "Riprendi Bxf3 con l’alfiere e mantieni intatta la tua maggioranza sull’ala di donna.",
+     "20": "Porti Nc3 adesso, la tua casa più promettente, e prepari a3 seguito da b4 sull’ala di donna.",
+     "22": "Riposi l’alfiere da f3 in e2, sostenendo la tua espansione sull’ala di donna.",
+     "24": "Arrocchi corto, con il centro sistemato e il tuo piano sull’ala di donna pronto."
     },
-    "beat-scandinavian-plans": {
-      "title": "Spazio sull’ala di donna: a3, b4 e il cuneo in d5",
-      "intro": "I tuoi piani sono sull’ala di donna: a3 e b4 contro …Qc5 o …Qa6, il cuneo in d5 contro …e5, e i due schemi di spazio contro 2...Nf6 e l’arrocco corto. Impara l’espansione, non solo le mosse.",
-      "steps": [
-        "Il tuo cuneo è già dentro, pedone in d5.",
-        "Ricostruisci la linea principale dalla prima mossa.",
-        "Contro 2...Nf6 il tuo gioco di spazio è c4, c5 e Bc4.",
-        "Gioca il ramo 2...Nf6: c4! insegue il cavallo, c5!",
-        "Il ramo 2...Nf6 a memoria: c4, c5, Bc4.",
-        "Contro l’arrocco corto il tuo schema tipico è completo: Be2, O-O, c4, Nc3, Be3, Qd2.",
-        "Gioca lo schema di arrocco corto: Be2, O-O, c4, Nc3, Bce3, Qd2.",
-        "Lo schema di arrocco corto a memoria."
-      ],
-      "notes": {
-        "1": {
-          "0": "Prendi il centro e invita la mossa 1...d5.",
-          "2": "Scambi in d5 e mantieni la struttura semplice, senza un centro di pedoni da difendere.",
-          "4": "Sviluppi in silenzio con Nf3!?, la scelta a basso mantenimento di Greet invece di Nc3.",
-          "6": "Sviluppi Be2 verso l’arrocco e proteggi f3 nel caso arrivi …Bg4.",
-          "8": "Costruisci d4 ora che la colonna d è pronta; d4 prepara Be3 e un cuneo in d5 più tardi.",
-          "10": "Sviluppi Be3 e inviti …e5, con l’idea di rispondere alla rottura con d5 e guadagnare spazio.",
-          "12": "Guadagni spazio con c4, colpisci la donna in a5 e sostieni il tuo prossimo cuneo in d5.",
-          "14": "Blocchi lo scacco Qa5+ con Bd2 e sviluppi verso l’ala di donna.",
-          "16": "Rispondi a …e5 con il cuneo in d5: prima lo spazio, mai afferrare pedoni. Il tuo pedone ostacola Nc6 e prende il centro.",
-          "18": "Riprendi Bxf3 con l’alfiere e mantieni intatta la tua maggioranza sull’ala di donna.",
-          "20": "Porti Nc3 adesso, la tua casa più promettente, e prepari a3 seguito da b4 sull’ala di donna.",
-          "22": "Riposi l’alfiere da f3 in e2, sostenendo la tua espansione sull’ala di donna.",
-          "24": "Arrocchi corto, con il centro sistemato e il tuo piano sull’ala di donna pronto."
-        },
-        "3": {
-          "0": "Prendi il centro e invita la mossa 1...d5.",
-          "2": "Scambi in d5 e mantieni la struttura semplice, senza un centro di pedoni da difendere.",
-          "4": "Sviluppi di nuovo Nf3; contro 2...Nf6 insegui la ripresa del cavallo con c4 prima di impegnare i tuoi alfieri.",
-          "6": "Costruisci d4 mentre la diagonale lunga è ancora aperta; la tua spinta c4 arriva dopo.",
-          "8": "Giochi c4! subito, inseguendo Nb6 prima di sviluppare i tuoi pezzi del lato di re.",
-          "10": "Aggiungi Nc3, sostenendo d5 e c4 e preparando la spinta c5 che guadagna spazio.",
-          "12": "Guadagni altro spazio sull’ala di donna con c5!; il tuo cuneo di pedone ostacola il cavallo di b6.",
-          "14": "Sviluppi Bc4 nella casa attiva invece di Be2, la preferenza di Greet; il tuo alfiere guarda f7 e d5.",
-          "16": "Riprendi bxc3 e mantieni la tua maggioranza sull’ala di donna; i tuoi pedoni c5 e d4 sono il tuo vantaggio.",
-          "18": "Arrocchi corto, con la partita di spazio assicurata."
-        },
-        "4": {
-          "0": "Prendi il centro e invita la mossa 1...d5.",
-          "2": "Scambi in d5 e mantieni la struttura semplice, senza un centro di pedoni da difendere.",
-          "4": "Sviluppi di nuovo Nf3; contro 2...Nf6 insegui la ripresa del cavallo con c4 prima di impegnare i tuoi alfieri.",
-          "6": "Costruisci d4 mentre la diagonale lunga è ancora aperta; la tua spinta c4 arriva dopo.",
-          "8": "Giochi c4! subito, inseguendo Nb6 prima di sviluppare i tuoi pezzi del lato di re.",
-          "10": "Aggiungi Nc3, sostenendo d5 e c4 e preparando la spinta c5 che guadagna spazio.",
-          "12": "Guadagni altro spazio sull’ala di donna con c5!; il tuo cuneo di pedone ostacola il cavallo di b6.",
-          "14": "Sviluppi Bc4 nella casa attiva invece di Be2, la preferenza di Greet; il tuo alfiere guarda f7 e d5.",
-          "16": "Riprendi bxc3 e mantieni la tua maggioranza sull’ala di donna; i tuoi pedoni c5 e d4 sono il tuo vantaggio.",
-          "18": "Arrocchi corto, con la partita di spazio assicurata."
-        },
-        "6": {
-          "0": "Prendi il centro e invita la mossa 1...d5.",
-          "2": "Scambi in d5 e mantieni la struttura semplice, senza un centro di pedoni da difendere.",
-          "4": "Scegli di nuovo Nf3!?; qui …Nf6 arriva prima di …Bg4.",
-          "6": "Costruisci d4 e prepari c4 contro il tentativo solido …c6.",
-          "8": "Sviluppi Be2 verso l’arrocco corto; il tuo schema è Be2, O-O, c4 — in quest’ordine.",
-          "10": "Arrocchi corto presto; la struttura …c6 ti dà tempo.",
-          "12": "Guadagni spazio sull’ala di donna con c4 e prepari Nc3 e Be3.",
-          "14": "Porti Nc3 e prepari Bce3 dopo; il pedone c6 è fissato.",
-          "16": "Sviluppi Bce3 con l’alfiere di c1, completando il tuo schema; segue Qd2.",
-          "18": "Giochi Qd2 dietro l’alfiere, collegando le tue torri verso d1 ed e1 come intende lo schema di Greet.",
-          "20": "Riprendi Bxf3 con l’alfiere di e2 e mantieni l’altro tuo alfiere in e3."
-        },
-        "7": {
-          "0": "Prendi il centro e invita la mossa 1...d5.",
-          "2": "Scambi in d5 e mantieni la struttura semplice, senza un centro di pedoni da difendere.",
-          "4": "Scegli di nuovo Nf3!?; qui …Nf6 arriva prima di …Bg4.",
-          "6": "Costruisci d4 e prepari c4 contro il tentativo solido …c6.",
-          "8": "Sviluppi Be2 verso l’arrocco corto; il tuo schema è Be2, O-O, c4 — in quest’ordine.",
-          "10": "Arrocchi corto presto; la struttura …c6 ti dà tempo.",
-          "12": "Guadagni spazio sull’ala di donna con c4 e prepari Nc3 e Be3.",
-          "14": "Porti Nc3 e prepari Bce3 dopo; il pedone c6 è fissato.",
-          "16": "Sviluppi Bce3 con l’alfiere di c1, completando il tuo schema; segue Qd2.",
-          "18": "Giochi Qd2 dietro l’alfiere, collegando le tue torri verso d1 ed e1 come intende lo schema di Greet.",
-          "20": "Riprendi Bxf3 con l’alfiere di e2 e mantieni l’altro tuo alfiere in e3."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "…d5 sfida subito il tuo pedone e4.",
-          "3": "…Qxd5 riprende e porta la donna allo scoperto, prima che tu possa colpirla guadagnando tempi.",
-          "5": "…Bg4 inchioda il tuo Nf3 e ti chiede come risponderai.",
-          "7": "…Nc6 sviluppa e copre d4 ed e5 dall’ala di donna.",
-          "9": "…O-O-O allontana il re dal tuo centro e libera la torre di d8 per la colonna e più tardi.",
-          "11": "…e5 è il contrattacco centrale che hai invitato con Be3.",
-          "13": "…Qa5+ dà scacco sulla diagonale e compra tempo prima che il tuo centro avanzi.",
-          "15": "…Bb4 sviluppa con idee contro c3 e d2 dopo il tuo blocco.",
-          "17": "…Bxf3 rimuove il tuo cavallo da g4; tu riprendi con l’alfiere, senza aprire la colonna g.",
-          "19": "…Nd4 piomba con il cavallo nel tuo centro e guarda c2, e2 e f3.",
-          "21": "…Qc5 mantiene la pressione su c4; …Qa6 è l’altra ritirata popolare.",
-          "23": "…Nf6 sviluppa con flessibilità e copre d5 ed e4.",
-          "25": "…Re8 sostiene le idee di …e5 dalla torre che ha arrocato lungo."
-        },
-        "3": {
-          "1": "…d5 sfida subito il tuo pedone e4.",
-          "3": "…Nf6 riprende poi in d5 invece di far uscire la donna.",
-          "5": "…Nxd5 afferra il pedone; il tuo inseguimento con c4 comincia subito.",
-          "7": "…g6 fianchetta e mantiene aperta la diagonale lunga per il tuo tempo con c4.",
-          "9": "Il tuo c4 spinge il cavallo in b6, passivo ma coprendo ancora d5.",
-          "11": "…Bg7 completa il fianchetto.",
-          "13": "…Nd5 torna al centro, ma il tuo cuneo c5 ha già guadagnato spazio.",
-          "15": "…Nxc3 scambia i cavalli e apre la tua colonna b.",
-          "17": "…O-O arrocca corto; entrambi i re sono al sicuro e lo spazio è tuo."
-        },
-        "4": {
-          "1": "…d5 sfida subito il tuo pedone e4.",
-          "3": "…Nf6 riprende poi in d5 invece di far uscire la donna.",
-          "5": "…Nxd5 afferra il pedone; il tuo inseguimento con c4 comincia subito.",
-          "7": "…g6 fianchetta e mantiene aperta la diagonale lunga per il tuo tempo con c4.",
-          "9": "Il tuo c4 spinge il cavallo in b6, passivo ma coprendo ancora d5.",
-          "11": "…Bg7 completa il fianchetto.",
-          "13": "…Nd5 torna al centro, ma il tuo cuneo c5 ha già guadagnato spazio.",
-          "15": "…Nxc3 scambia i cavalli e apre la tua colonna b.",
-          "17": "…O-O arrocca corto; entrambi i re sono al sicuro e lo spazio è tuo."
-        },
-        "6": {
-          "1": "…d5 sfida subito il tuo pedone e4.",
-          "3": "…Qxd5 riprende e porta la donna allo scoperto, prima che tu possa colpirla guadagnando tempi.",
-          "5": "…Nf6 sviluppa invece di …Bg4 e prepara …Bg4 dopo.",
-          "7": "…c6 è il tentativo più solido, sostenendo d5.",
-          "9": "…Bg4 inchioda il tuo Nf3 e ti chiede come risponderai.",
-          "11": "…e6 sostiene solidamente d5 e libera l’idea dell’arrocco con Be7.",
-          "13": "…Qd6 mantiene attiva la donna e guarda h2 e d4.",
-          "15": "…Be7 prepara l’arrocco corto.",
-          "17": "…O-O arrocca dal lato di re; il tuo schema Be3/Qd2 è completo prima.",
-          "19": "…Bxf3 scambia l’alfiere di g4 per il tuo cavallo; tu riprendi con Be2xf3.",
-          "21": "…Nd5 occupa il centro e colpisce Nc3 e Be3, ma segue il tuo piano Rfd1 e a3."
-        },
-        "7": {
-          "1": "…d5 sfida subito il tuo pedone e4.",
-          "3": "…Qxd5 riprende e porta la donna allo scoperto, prima che tu possa colpirla guadagnando tempi.",
-          "5": "…Nf6 sviluppa invece di …Bg4 e prepara …Bg4 dopo.",
-          "7": "…c6 è il tentativo più solido, sostenendo d5.",
-          "9": "…Bg4 inchioda il tuo Nf3 e ti chiede come risponderai.",
-          "11": "…e6 sostiene solidamente d5 e libera l’idea dell’arrocco con Be7.",
-          "13": "…Qd6 mantiene attiva la donna e guarda h2 e d4.",
-          "15": "…Be7 prepara l’arrocco corto.",
-          "17": "…O-O arrocca dal lato di re; il tuo schema Be3/Qd2 è completo prima.",
-          "19": "…Bxf3 scambia l’alfiere di g4 per il tuo cavallo; tu riprendi con Be2xf3.",
-          "21": "…Nd5 occupa il centro e colpisce Nc3 e Be3, ma segue il tuo piano Rfd1 e a3."
-        }
-      }
+    "3": {
+     "0": "Prendi il centro e invita la mossa 1...d5.",
+     "2": "Scambi in d5 e mantieni la struttura semplice, senza un centro di pedoni da difendere.",
+     "4": "Sviluppi in silenzio con Nf3!?, la scelta a basso mantenimento di Greet invece di Nc3.",
+     "6": "Sviluppi Be2 verso l’arrocco e proteggi f3 nel caso arrivi …Bg4.",
+     "8": "Costruisci d4 ora che la colonna d è pronta; d4 prepara Be3 e un cuneo in d5 più tardi.",
+     "10": "Sviluppi Be3 e inviti …e5, con l’idea di rispondere alla rottura con d5 e guadagnare spazio.",
+     "12": "Guadagni spazio con c4, colpisci la donna in a5 e sostieni il tuo prossimo cuneo in d5.",
+     "14": "Blocchi lo scacco Qa5+ con Bd2 e sviluppi verso l’ala di donna.",
+     "16": "Rispondi a …e5 con il cuneo in d5: prima lo spazio, mai afferrare pedoni. Il tuo pedone ostacola Nc6 e prende il centro.",
+     "18": "Riprendi Bxf3 con l’alfiere e mantieni intatta la tua maggioranza sull’ala di donna.",
+     "20": "Porti Nc3 adesso, la tua casa più promettente, e prepari a3 seguito da b4 sull’ala di donna.",
+     "22": "Riposi l’alfiere da f3 in e2, sostenendo la tua espansione sull’ala di donna.",
+     "24": "Arrocchi corto, con il centro sistemato e il tuo piano sull’ala di donna pronto."
     },
-    "beat-scandinavian-traps": {
-      "title": "Trabocchetti scandinavi: mai afferrare, sempre il cuneo",
-      "intro": "Tre esche decidono queste partite: afferrare e5 perde per forza, un …g5 troppo esteso entra in Bg3! di Topalov, e …b6?? fa cadere Ne5 sull’alfiere di g4. Impara le risposte col cuneo e il tuo stesso avviso contro l’ingordigia.",
-      "steps": [
-        "Rispondi a …e5 con d5, mai con una presa.",
-        "Trova la mossa che forma il cuneo al centro.",
-        "Trova la mossa di alfiere che punisce l’estensione eccessiva.",
-        "Trova la mossa di cavallo che vince un pezzo.",
-        "Tre esche, tre risposte: contro …e5 gioca d5 (mai Nxe5??), contro …g5? gioca Bg3!"
-      ],
-      "why": {
-        "1": "d5! guadagna spazio e ostacola Nc6. La tentante 9.Nxe5?? perde per forza contro …Bxe2, 10.Nxc6 …Re8+! (la torre da d8, dopo …O-O-O): la linea di perdita fatale di Greet. Prima il tuo cuneo, sempre.",
-        "2": "Bg3! sguscia via e offre un pedone per una potente iniziativa: …g4 12.Ne5! libera i tuoi pezzi, e …Qxd4 incontra 13.c5!? (la linea principale di Greet, Topalov–Kamsky 2006). …g5?",
-        "3": "Ne5! attacca Bg4 e minaccia Qb5 contro l’ala di donna allentata. Ritirare l’alfiere perde materiale; ignorare la minaccia lo perde con l’incursione della donna. …b6??"
-      }
+    "4": {
+     "0": "Prendi il centro e invita la mossa 1...d5.",
+     "2": "Scambi in d5 e mantieni la struttura semplice, senza un centro di pedoni da difendere.",
+     "4": "Sviluppi in silenzio con Nf3!?, la scelta a basso mantenimento di Greet invece di Nc3.",
+     "6": "Colpisci la donna con Nc3! prima che si ritiri; …e5?! ha speso un tempo.",
+     "8": "Giochi Bb5+!? con scacco, rovinando la sortita precoce; dopo, il tuo sviluppo procede naturalmente."
+    },
+    "5": {
+     "0": "Prendi il centro e invita la mossa 1...d5.",
+     "2": "Scambi in d5 e mantieni la struttura semplice, senza un centro di pedoni da difendere.",
+     "4": "Sviluppi in silenzio con Nf3!?, la scelta a basso mantenimento di Greet invece di Nc3.",
+     "6": "Colpisci la donna con Nc3! prima che si ritiri; …e5?! ha speso un tempo.",
+     "8": "Giochi Bb5+!? con scacco, rovinando la sortita precoce; dopo, il tuo sviluppo procede naturalmente."
     }
+   },
+   "theirNotes": {
+    "2": {
+     "1": "…d5 sfida subito il tuo pedone e4.",
+     "3": "…Qxd5 riprende e porta la donna allo scoperto, prima che tu possa colpirla guadagnando tempi.",
+     "5": "…Bg4 inchioda il tuo Nf3 e ti chiede come risponderai.",
+     "7": "…Nc6 sviluppa e copre d4 ed e5 dall’ala di donna.",
+     "9": "…O-O-O allontana il re dal tuo centro e libera la torre di d8 per la colonna e più tardi.",
+     "11": "…e5 è il contrattacco centrale che hai invitato con Be3.",
+     "13": "…Qa5+ dà scacco sulla diagonale e compra tempo prima che il tuo centro avanzi.",
+     "15": "…Bb4 sviluppa con idee contro c3 e d2 dopo il tuo blocco.",
+     "17": "…Bxf3 rimuove il tuo cavallo da g4; tu riprendi con l’alfiere, senza aprire la colonna g.",
+     "19": "…Nd4 piomba con il cavallo nel tuo centro e guarda c2, e2 e f3.",
+     "21": "…Qc5 mantiene la pressione su c4; …Qa6 è l’altra ritirata popolare.",
+     "23": "…Nf6 sviluppa con flessibilità e copre d5 ed e4.",
+     "25": "…c6 rafforza d5 — il Nero resta solido contro il tuo cuneo."
+    },
+    "3": {
+     "1": "…d5 sfida subito il tuo pedone e4.",
+     "3": "…Qxd5 riprende e porta la donna allo scoperto, prima che tu possa colpirla guadagnando tempi.",
+     "5": "…Bg4 inchioda il tuo Nf3 e ti chiede come risponderai.",
+     "7": "…Nc6 sviluppa e copre d4 ed e5 dall’ala di donna.",
+     "9": "…O-O-O allontana il re dal tuo centro e libera la torre di d8 per la colonna e più tardi.",
+     "11": "…e5 è il contrattacco centrale che hai invitato con Be3.",
+     "13": "…Qa5+ dà scacco sulla diagonale e compra tempo prima che il tuo centro avanzi.",
+     "15": "…Bb4 sviluppa con idee contro c3 e d2 dopo il tuo blocco.",
+     "17": "…Bxf3 rimuove il tuo cavallo da g4; tu riprendi con l’alfiere, senza aprire la colonna g.",
+     "19": "…Nd4 piomba con il cavallo nel tuo centro e guarda c2, e2 e f3.",
+     "21": "…Qc5 mantiene la pressione su c4; …Qa6 è l’altra ritirata popolare.",
+     "23": "…Nf6 sviluppa con flessibilità e copre d5 ed e4.",
+     "25": "…c6 rafforza d5 — il Nero resta solido contro il tuo cuneo."
+    },
+    "4": {
+     "1": "…d5 sfida subito il tuo pedone e4.",
+     "3": "…Qxd5 riprende e porta la donna allo scoperto, prima che tu possa colpirla guadagnando tempi.",
+     "5": "…e5?! è la sortita precoce; tu la punisci con Nc3!, colpendo la donna.",
+     "7": "…Qe6 si ritira; il tuo scacco Bb5+ segue subito."
+    },
+    "5": {
+     "1": "…d5 sfida subito il tuo pedone e4.",
+     "3": "…Qxd5 riprende e porta la donna allo scoperto, prima che tu possa colpirla guadagnando tempi.",
+     "5": "…e5?! è la sortita precoce; tu la punisci con Nc3!, colpendo la donna.",
+     "7": "…Qe6 si ritira; il tuo scacco Bb5+ segue subito."
+    }
+   }
   },
-  "systems": {
-    "beat-scandinavian": {
-      "name": "Battere la Scandinava",
-      "tagline": "3.Nf3, veleno tranquillo — spazio, poi il cuneo in d5"
+  "beat-scandinavian-plans": {
+   "title": "Spazio sull’ala di donna: a3, b4 e il cuneo in d5",
+   "intro": "I tuoi piani sono sull’ala di donna: a3 e b4 contro …Qc5 o …Qa6, il cuneo in d5 contro …e5, e i due schemi di spazio contro 2...Nf6 e l’arrocco corto. Impara l’espansione, non solo le mosse.",
+   "steps": [
+    "Il tuo cuneo è già dentro, pedone in d5.",
+    "Ricostruisci la linea principale dalla prima mossa.",
+    "Contro 2...Nf6 il tuo gioco di spazio è c4, c5 e Bc4.",
+    "Gioca il ramo 2...Nf6: c4! insegue il cavallo, c5!",
+    "Il ramo 2...Nf6 a memoria: c4, c5, Bc4.",
+    "Contro l’arrocco corto il tuo schema tipico è completo: Be2, O-O, c4, Nc3, Be3, Qd2.",
+    "Gioca lo schema di arrocco corto: Be2, O-O, c4, Nc3, Bce3, Qd2.",
+    "Lo schema di arrocco corto a memoria."
+   ],
+   "notes": {
+    "1": {
+     "0": "Prendi il centro e invita la mossa 1...d5.",
+     "2": "Scambi in d5 e mantieni la struttura semplice, senza un centro di pedoni da difendere.",
+     "4": "Sviluppi in silenzio con Nf3!?, la scelta a basso mantenimento di Greet invece di Nc3.",
+     "6": "Sviluppi Be2 verso l’arrocco e proteggi f3 nel caso arrivi …Bg4.",
+     "8": "Costruisci d4 ora che la colonna d è pronta; d4 prepara Be3 e un cuneo in d5 più tardi.",
+     "10": "Sviluppi Be3 e inviti …e5, con l’idea di rispondere alla rottura con d5 e guadagnare spazio.",
+     "12": "Guadagni spazio con c4, colpisci la donna in a5 e sostieni il tuo prossimo cuneo in d5.",
+     "14": "Blocchi lo scacco Qa5+ con Bd2 e sviluppi verso l’ala di donna.",
+     "16": "Rispondi a …e5 con il cuneo in d5: prima lo spazio, mai afferrare pedoni. Il tuo pedone ostacola Nc6 e prende il centro.",
+     "18": "Riprendi Bxf3 con l’alfiere e mantieni intatta la tua maggioranza sull’ala di donna.",
+     "20": "Porti Nc3 adesso, la tua casa più promettente, e prepari a3 seguito da b4 sull’ala di donna.",
+     "22": "Riposi l’alfiere da f3 in e2, sostenendo la tua espansione sull’ala di donna.",
+     "24": "Arrocchi corto, con il centro sistemato e il tuo piano sull’ala di donna pronto."
+    },
+    "3": {
+     "0": "Prendi il centro e invita la mossa 1...d5.",
+     "2": "Scambi in d5 e mantieni la struttura semplice, senza un centro di pedoni da difendere.",
+     "4": "Sviluppi di nuovo Nf3; contro 2...Nf6 insegui la ripresa del cavallo con c4 prima di impegnare i tuoi alfieri.",
+     "6": "Costruisci d4 mentre la diagonale lunga è ancora aperta; la tua spinta c4 arriva dopo.",
+     "8": "Giochi c4! subito, inseguendo Nb6 prima di sviluppare i tuoi pezzi del lato di re.",
+     "10": "Aggiungi Nc3, sostenendo d5 e c4 e preparando la spinta c5 che guadagna spazio.",
+     "12": "Guadagni altro spazio sull’ala di donna con c5!; il tuo cuneo di pedone ostacola il cavallo di b6.",
+     "14": "Sviluppi Bc4 nella casa attiva invece di Be2, la preferenza di Greet; il tuo alfiere guarda f7 e d5.",
+     "16": "Riprendi bxc3 e mantieni la tua maggioranza sull’ala di donna; i tuoi pedoni c5 e d4 sono il tuo vantaggio.",
+     "18": "Arrocchi corto, con la partita di spazio assicurata."
+    },
+    "4": {
+     "0": "Prendi il centro e invita la mossa 1...d5.",
+     "2": "Scambi in d5 e mantieni la struttura semplice, senza un centro di pedoni da difendere.",
+     "4": "Sviluppi di nuovo Nf3; contro 2...Nf6 insegui la ripresa del cavallo con c4 prima di impegnare i tuoi alfieri.",
+     "6": "Costruisci d4 mentre la diagonale lunga è ancora aperta; la tua spinta c4 arriva dopo.",
+     "8": "Giochi c4! subito, inseguendo Nb6 prima di sviluppare i tuoi pezzi del lato di re.",
+     "10": "Aggiungi Nc3, sostenendo d5 e c4 e preparando la spinta c5 che guadagna spazio.",
+     "12": "Guadagni altro spazio sull’ala di donna con c5!; il tuo cuneo di pedone ostacola il cavallo di b6.",
+     "14": "Sviluppi Bc4 nella casa attiva invece di Be2, la preferenza di Greet; il tuo alfiere guarda f7 e d5.",
+     "16": "Riprendi bxc3 e mantieni la tua maggioranza sull’ala di donna; i tuoi pedoni c5 e d4 sono il tuo vantaggio.",
+     "18": "Arrocchi corto, con la partita di spazio assicurata."
+    },
+    "6": {
+     "0": "Prendi il centro e invita la mossa 1...d5.",
+     "2": "Scambi in d5 e mantieni la struttura semplice, senza un centro di pedoni da difendere.",
+     "4": "Scegli di nuovo Nf3!?; qui …Nf6 arriva prima di …Bg4.",
+     "6": "Costruisci d4 e prepari c4 contro il tentativo solido …c6.",
+     "8": "Sviluppi Be2 verso l’arrocco corto; il tuo schema è Be2, O-O, c4 — in quest’ordine.",
+     "10": "Arrocchi corto presto; la struttura …c6 ti dà tempo.",
+     "12": "Guadagni spazio sull’ala di donna con c4 e prepari Nc3 e Be3.",
+     "14": "Porti Nc3 e prepari Bce3 dopo; il pedone c6 è fissato.",
+     "16": "Sviluppi Bce3 con l’alfiere di c1, completando il tuo schema; segue Qd2.",
+     "18": "Giochi Qd2 dietro l’alfiere, collegando le tue torri verso d1 ed e1 come intende lo schema di Greet.",
+     "20": "Riprendi Bxf3 con l’alfiere di e2 e mantieni l’altro tuo alfiere in e3."
+    },
+    "7": {
+     "0": "Prendi il centro e invita la mossa 1...d5.",
+     "2": "Scambi in d5 e mantieni la struttura semplice, senza un centro di pedoni da difendere.",
+     "4": "Scegli di nuovo Nf3!?; qui …Nf6 arriva prima di …Bg4.",
+     "6": "Costruisci d4 e prepari c4 contro il tentativo solido …c6.",
+     "8": "Sviluppi Be2 verso l’arrocco corto; il tuo schema è Be2, O-O, c4 — in quest’ordine.",
+     "10": "Arrocchi corto presto; la struttura …c6 ti dà tempo.",
+     "12": "Guadagni spazio sull’ala di donna con c4 e prepari Nc3 e Be3.",
+     "14": "Porti Nc3 e prepari Bce3 dopo; il pedone c6 è fissato.",
+     "16": "Sviluppi Bce3 con l’alfiere di c1, completando il tuo schema; segue Qd2.",
+     "18": "Giochi Qd2 dietro l’alfiere, collegando le tue torri verso d1 ed e1 come intende lo schema di Greet.",
+     "20": "Riprendi Bxf3 con l’alfiere di e2 e mantieni l’altro tuo alfiere in e3."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "1": "…d5 sfida subito il tuo pedone e4.",
+     "3": "…Qxd5 riprende e porta la donna allo scoperto, prima che tu possa colpirla guadagnando tempi.",
+     "5": "…Bg4 inchioda il tuo Nf3 e ti chiede come risponderai.",
+     "7": "…Nc6 sviluppa e copre d4 ed e5 dall’ala di donna.",
+     "9": "…O-O-O allontana il re dal tuo centro e libera la torre di d8 per la colonna e più tardi.",
+     "11": "…e5 è il contrattacco centrale che hai invitato con Be3.",
+     "13": "…Qa5+ dà scacco sulla diagonale e compra tempo prima che il tuo centro avanzi.",
+     "15": "…Bb4 sviluppa con idee contro c3 e d2 dopo il tuo blocco.",
+     "17": "…Bxf3 rimuove il tuo cavallo da g4; tu riprendi con l’alfiere, senza aprire la colonna g.",
+     "19": "…Nd4 piomba con il cavallo nel tuo centro e guarda c2, e2 e f3.",
+     "21": "…Qc5 mantiene la pressione su c4; …Qa6 è l’altra ritirata popolare.",
+     "23": "…Nf6 sviluppa con flessibilità e copre d5 ed e4.",
+     "25": "…Re8 sostiene le idee di …e5 dalla torre che ha arrocato lungo."
+    },
+    "3": {
+     "1": "…d5 sfida subito il tuo pedone e4.",
+     "3": "…Nf6 riprende poi in d5 invece di far uscire la donna.",
+     "5": "…Nxd5 afferra il pedone; il tuo inseguimento con c4 comincia subito.",
+     "7": "…g6 fianchetta e mantiene aperta la diagonale lunga per il tuo tempo con c4.",
+     "9": "Il tuo c4 spinge il cavallo in b6, passivo ma coprendo ancora d5.",
+     "11": "…Bg7 completa il fianchetto.",
+     "13": "…Nd5 torna al centro, ma il tuo cuneo c5 ha già guadagnato spazio.",
+     "15": "…Nxc3 scambia i cavalli e apre la tua colonna b.",
+     "17": "…O-O arrocca corto; entrambi i re sono al sicuro e lo spazio è tuo."
+    },
+    "4": {
+     "1": "…d5 sfida subito il tuo pedone e4.",
+     "3": "…Nf6 riprende poi in d5 invece di far uscire la donna.",
+     "5": "…Nxd5 afferra il pedone; il tuo inseguimento con c4 comincia subito.",
+     "7": "…g6 fianchetta e mantiene aperta la diagonale lunga per il tuo tempo con c4.",
+     "9": "Il tuo c4 spinge il cavallo in b6, passivo ma coprendo ancora d5.",
+     "11": "…Bg7 completa il fianchetto.",
+     "13": "…Nd5 torna al centro, ma il tuo cuneo c5 ha già guadagnato spazio.",
+     "15": "…Nxc3 scambia i cavalli e apre la tua colonna b.",
+     "17": "…O-O arrocca corto; entrambi i re sono al sicuro e lo spazio è tuo."
+    },
+    "6": {
+     "1": "…d5 sfida subito il tuo pedone e4.",
+     "3": "…Qxd5 riprende e porta la donna allo scoperto, prima che tu possa colpirla guadagnando tempi.",
+     "5": "…Nf6 sviluppa invece di …Bg4 e prepara …Bg4 dopo.",
+     "7": "…c6 è il tentativo più solido, sostenendo d5.",
+     "9": "…Bg4 inchioda il tuo Nf3 e ti chiede come risponderai.",
+     "11": "…e6 sostiene solidamente d5 e libera l’idea dell’arrocco con Be7.",
+     "13": "…Qd6 mantiene attiva la donna e guarda h2 e d4.",
+     "15": "…Be7 prepara l’arrocco corto.",
+     "17": "…O-O arrocca dal lato di re; il tuo schema Be3/Qd2 è completo prima.",
+     "19": "…Bxf3 scambia l’alfiere di g4 per il tuo cavallo; tu riprendi con Be2xf3.",
+     "21": "…Cd7 copre d5 dal fianco — segue il tuo piano a3."
+    },
+    "7": {
+     "1": "…d5 sfida subito il tuo pedone e4.",
+     "3": "…Qxd5 riprende e porta la donna allo scoperto, prima che tu possa colpirla guadagnando tempi.",
+     "5": "…Nf6 sviluppa invece di …Bg4 e prepara …Bg4 dopo.",
+     "7": "…c6 è il tentativo più solido, sostenendo d5.",
+     "9": "…Bg4 inchioda il tuo Nf3 e ti chiede come risponderai.",
+     "11": "…e6 sostiene solidamente d5 e libera l’idea dell’arrocco con Be7.",
+     "13": "…Qd6 mantiene attiva la donna e guarda h2 e d4.",
+     "15": "…Be7 prepara l’arrocco corto.",
+     "17": "…O-O arrocca dal lato di re; il tuo schema Be3/Qd2 è completo prima.",
+     "19": "…Bxf3 scambia l’alfiere di g4 per il tuo cavallo; tu riprendi con Be2xf3.",
+     "21": "…Cd7 copre d5 dal fianco — segue il tuo piano a3."
+    }
+   }
+  },
+  "beat-scandinavian-traps": {
+   "title": "Trabocchetti scandinavi: mai afferrare, sempre il cuneo",
+   "intro": "Tre esche decidono queste partite: afferrare e5 perde per forza, un …g5 troppo esteso entra in Bg3! di Topalov, e …b6?? fa cadere Ne5 sull’alfiere di g4. Impara le risposte col cuneo e il tuo stesso avviso contro l’ingordigia.",
+   "steps": [
+    "Rispondi a …e5 con d5, mai con una presa.",
+    "Trova la mossa che forma il cuneo al centro.",
+    "Trova la mossa di alfiere che punisce l’estensione eccessiva.",
+    "Trova la mossa di cavallo che vince un pezzo.",
+    "Tre esche, tre risposte: contro …e5 gioca d5 (mai Nxe5??), contro …g5? gioca Bg3!"
+   ],
+   "why": {
+    "1": "d5! guadagna spazio e ostacola Nc6. La tentante 9.Nxe5?? perde per forza contro …Bxe2, 10.Nxc6 …Re8+! (la torre da d8, dopo …O-O-O): la linea di perdita fatale di Greet. Prima il tuo cuneo, sempre.",
+    "2": "Bg3! sguscia via e offre un pedone per una potente iniziativa: …g4 12.Ne5! libera i tuoi pezzi, e …Qxd4 incontra 13.c5!? (la linea principale di Greet, Topalov–Kamsky 2006). …g5?",
+    "3": "Ne5! attacca Bg4 e minaccia Qb5 contro l’ala di donna allentata. Ritirare l’alfiere perde materiale; ignorare la minaccia lo perde con l’incursione della donna. …b6??"
+   }
   }
+ },
+ "systems": {
+  "beat-scandinavian": {
+   "name": "Battere la Scandinava",
+   "tagline": "3.Nf3, veleno tranquillo — spazio, poi il cuneo in d5"
+  }
+ }
 }

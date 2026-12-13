@@ -1,217 +1,217 @@
 {
-  "lessons": {
-    "french-setup": {
-      "title": "Zbuduj francuską od pierwszego ruchu",
-      "intro": "Zbudujesz obronę francuską własnymi rękami: najpierw z prowadzeniem, potem z pamięci, a następnie przeciw pięciu białym próbom, które naprawdę spotykasz.",
-      "steps": [
-        "To jest walka francuska: …e6 i …d5 tworzą mur, potem …c5 atakuje jego podstawę.",
-        "Przeciw głównej linii z Nc3 podążaj za strzałkami do układu.",
-        "Teraz odbuduj strukturę Winawera z pamięci.",
-        "Białe wybierają Tarrascha. Podążaj za strzałkami: broń, odbij, aktywne figury.",
-        "Struktura przeciw Tarraschowi z pamięci.",
-        "Białe zdobywają przestrzeń wariantem Advance.",
-        "Białe wymieniają. Z pamięci: symetria nie oznacza pasywności.",
-        "Białe próbują Winawera z Ne2.",
-        "Zbudowałeś francuską na pięć sposobów. …e6 i …d5 są murem; …c5 jest dźwignią."
-      ],
-      "notes": {
-        "1": {
-          "1": "Najpierw przygotuj …d5; pion e jest twoim centralnym ochroniarzem.",
-          "3": "Zajmij centrum, gdy e6 je chroni.",
-          "5": "Zwiąż skoczka i zwiększ nacisk na e4.",
-          "7": "Uderz w podstawę łańcucha, zanim białe skonsolidują zdobycz przestrzeni.",
-          "9": "Podwój piony c i usuń centralnego obrońcę; goniec wykonał swoją pracę.",
-          "11": "Rozwiń skoczka bez blokowania nacisku na skrzydle hetmańskim.",
-          "13": "Zrób roszadę w ramach układu Winawera: g7 jest ceną kontrgry."
-        },
-        "2": {
-          "1": "Najpierw przygotuj …d5; pion e jest twoim centralnym ochroniarzem.",
-          "3": "Zajmij centrum, gdy e6 je chroni.",
-          "5": "Zwiąż skoczka i zwiększ nacisk na e4.",
-          "7": "Uderz w podstawę łańcucha, zanim białe skonsolidują zdobycz przestrzeni.",
-          "9": "Podwój piony c i usuń centralnego obrońcę; goniec wykonał swoją pracę.",
-          "11": "Rozwiń skoczka bez blokowania nacisku na skrzydle hetmańskim.",
-          "13": "Zrób roszadę w ramach układu Winawera: g7 jest ceną kontrgry."
-        },
-        "3": {
-          "1": "Najpierw przygotuj …d5; pion e jest twoim centralnym ochroniarzem.",
-          "3": "Zajmij centrum, gdy e6 je chroni.",
-          "5": "Od razu broń centrum; skoczek Tarrascha nie broni e4.",
-          "7": "Rozwijaj się z naciskiem na d4 zamiast pasywnej obrony.",
-          "9": "Odbij pionem i zachowaj zdrową obecność w centrum.",
-          "11": "Rozwiń goniec aktywnie i utrzymaj c5 elastycznie.",
-          "13": "Odbij w stronę centrum; twoje figury stają się aktywne, nie chciwe.",
-          "15": "Użyj elastycznej trasy skoczka; f5 i g6 są użyteczne.",
-          "17": "Cofnij się, gdy jesteś atakowany, i trzymaj goniec skierowany na centrum."
-        },
-        "4": {
-          "1": "Najpierw przygotuj …d5; pion e jest twoim centralnym ochroniarzem.",
-          "3": "Zajmij centrum, gdy e6 je chroni.",
-          "5": "Od razu broń centrum; skoczek Tarrascha nie broni e4.",
-          "7": "Rozwijaj się z naciskiem na d4 zamiast pasywnej obrony.",
-          "9": "Odbij pionem i zachowaj zdrową obecność w centrum.",
-          "11": "Rozwiń goniec aktywnie i utrzymaj c5 elastycznie.",
-          "13": "Odbij w stronę centrum; twoje figury stają się aktywne, nie chciwe.",
-          "15": "Użyj elastycznej trasy skoczka; f5 i g6 są użyteczne.",
-          "17": "Cofnij się, gdy jesteś atakowany, i trzymaj goniec skierowany na centrum."
-        },
-        "5": {
-          "1": "Najpierw przygotuj …d5; pion e jest twoim centralnym ochroniarzem.",
-          "3": "Zajmij centrum, gdy e6 je chroni.",
-          "5": "Natychmiast atakuj d4 — podstawę białego łańcucha.",
-          "7": "Dodaj drugiego atakującego przeciw d4, jednocześnie się rozwijając.",
-          "9": "Hetman dołącza do nacisku na d4 i patrzy też na b2.",
-          "11": "Wymień podstawę, gdy to rozluźnia centrum białych.",
-          "13": "Rząd brzegowy to tylko schody: skoczek zmierza na f5.",
-          "15": "Wskocz na f5 i dodaj jeszcze większy nacisk na d4."
-        },
-        "6": {
-          "1": "Najpierw przygotuj …d5; pion e jest twoim centralnym ochroniarzem.",
-          "3": "Zajmij centrum, gdy e6 je chroni.",
-          "5": "Odbij pionem i zachowaj symetrię bez pasywności.",
-          "7": "Rozwijaj się w stronę centrum; nie kopiuj wiecznie.",
-          "9": "Wybierz aktywne pole gońca, nie automatyczne e7.",
-          "11": "Użyj elastycznej trasy skoczka i zachowaj pomysły f5.",
-          "13": "Zrób roszadę, potem przełam symetrię naciskiem figur."
-        },
-        "7": {
-          "1": "Najpierw przygotuj …d5; pion e jest twoim centralnym ochroniarzem.",
-          "3": "Zajmij centrum, nawet gdy białe odkładają d4.",
-          "5": "Odbij pionem i zachowaj solidną obecność centralną.",
-          "7": "Związany skoczek nie broni dobrze e4; zbij tam, zanim białe się rozplączą.",
-          "9": "Gdy jesteś prowokowany, podwój piony c i usuń centralnego obrońcę.",
-          "11": "Rozwijaj się w stronę centrum; zyski strukturalne są ważniejsze niż oddany goniec."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …e6 przygotowuje …d5, by od razu je zakwestionować.",
-          "2": "Białe budują idealne centrum z dwóch pionów — a cała Francuska istnieje, by je atakować; twoje …d5 uderza w e4 natychmiast.",
-          "4": "Białe bronią e4 skoczkiem — ale można go związać; twoje …Gb4 wiąże go i zwielokrotnia presję na e4.",
-          "6": "Białe zdobywają przestrzeń i duszą — ale podstawa łańcucha na d4 jest odsłonięta; twoje …c5 uderza w nią natychmiast.",
-          "8": "Białe tracą tempo, by zapytać gońca — ale zyskują parę gońców przy wymianie; twoje …Gxc3+ celowo dublowa piony c.",
-          "10": "Białe odbijają ku centrum, akceptując dublowane piony za parę gońców — twój …Se7 rozwija się, niczego nie blokując.",
-          "12": "Białe atakują g7 i zaczynają bezpośredni szturm — eksponowany, odbity hetman; twoje …O-O broni g7 królem i wyzywa białe."
-        },
-        "2": {
-          "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …e6 przygotowuje …d5, by od razu je zakwestionować.",
-          "2": "Białe budują idealne centrum z dwóch pionów — a cała Francuska istnieje, by je atakować; twoje …d5 uderza w e4 natychmiast.",
-          "4": "Białe bronią e4 skoczkiem — ale można go związać; twoje …Gb4 wiąże go i zwielokrotnia presję na e4.",
-          "6": "Białe zdobywają przestrzeń i duszą — ale podstawa łańcucha na d4 jest odsłonięta; twoje …c5 uderza w nią natychmiast.",
-          "8": "Białe tracą tempo, by zapytać gońca — ale zyskują parę gońców przy wymianie; twoje …Gxc3+ celowo dublowa piony c.",
-          "10": "Białe odbijają ku centrum, akceptując dublowane piony za parę gońców — twój …Se7 rozwija się, niczego nie blokując.",
-          "12": "Białe atakują g7 i zaczynają bezpośredni szturm — eksponowany, odbity hetman; twoje …O-O broni g7 królem i wyzywa białe."
-        },
-        "3": {
-          "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …e6 przygotowuje …d5, by od razu je zakwestionować.",
-          "2": "Białe budują idealne centrum z dwóch pionów — a cała Francuska istnieje, by je atakować; twoje …d5 uderza w e4 natychmiast.",
-          "4": "Białe bronią e4, nie blokując piona c — ale skoczek na d2 jest pasywny; twoje …c5 natychmiast kwestionuje centrum.",
-          "6": "Białe rozwijają się i wzmacniają idee e5 — wciąż bez presji na ciebie; twój …Sc6 rozwija się z presją na d4.",
-          "8": "Białe wymieniają, licząc na aktywność figur — ale to uwalnia też twoją grę; twoje …exd5 odbija ze zdrowym centrum.",
-          "10": "Białe wiążą skoczka i naciskają centrum — tempo stracone na związanie, które możesz zignorować; twój …Gd6 rozwija się aktywnie.",
-          "12": "Białe zwalniają piony centralne, otwierając linie — rezygnują z wpływu piona d; twoje …Gxc5 rozwija się z tempem.",
-          "14": "Białe roszują, ufając aktywności — bez konkretnej groźby; twój …Sge7 idzie elastyczną drogą ku f5 i g6.",
-          "16": "Białe przeganiają gońca i celują w słabe pola, czas stracony na niewiele, twój …Gd6 cofa się, wciąż celując w centrum."
-        },
-        "4": {
-          "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …e6 przygotowuje …d5, by od razu je zakwestionować.",
-          "2": "Białe budują idealne centrum z dwóch pionów — a cała Francuska istnieje, by je atakować; twoje …d5 uderza w e4 natychmiast.",
-          "4": "Białe bronią e4, nie blokując piona c — ale skoczek na d2 jest pasywny; twoje …c5 natychmiast kwestionuje centrum.",
-          "6": "Białe rozwijają się i wzmacniają idee e5 — wciąż bez presji na ciebie; twój …Sc6 rozwija się z presją na d4.",
-          "8": "Białe wymieniają, licząc na aktywność figur — ale to uwalnia też twoją grę; twoje …exd5 odbija ze zdrowym centrum.",
-          "10": "Białe wiążą skoczka i naciskają centrum — tempo stracone na związanie, które możesz zignorować; twój …Gd6 rozwija się aktywnie.",
-          "12": "Białe zwalniają piony centralne, otwierając linie — rezygnują z wpływu piona d; twoje …Gxc5 rozwija się z tempem.",
-          "14": "Białe roszują, ufając aktywności — bez konkretnej groźby; twój …Sge7 idzie elastyczną drogą ku f5 i g6.",
-          "16": "Białe przeganiają gońca i celują w słabe pola, czas stracony na niewiele, twój …Gd6 cofa się, wciąż celując w centrum."
-        },
-        "5": {
-          "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …e6 przygotowuje …d5, by od razu je zakwestionować.",
-          "2": "Białe budują idealne centrum z dwóch pionów — a cała Francuska istnieje, by je atakować; twoje …d5 uderza w e4 natychmiast.",
-          "4": "Białe zdobywają przestrzeń i duszą — ale podstawa łańcucha na d4 jest odsłonięta; twoje …c5 uderza w nią natychmiast.",
-          "6": "Białe wzmacniają d4 — ale to wolne i odbiera skoczkowi najlepsze pole; twój …Sc6 rozwija się prosto na d4.",
-          "8": "Białe rozwijają się, znów broniąc d4 — solidnie, lecz pasywnie; twoje …Hb6 napiera na d4 i celuje w b2.",
-          "10": "Białe skromnie się rozwijają, zmierzając do roszady — nic agresywnego; twoje …cxd4 rozluźnia centrum, gdy białe są wolne.",
-          "12": "Białe odbijają, zachowując centralnego piona — ale d4 jest teraz izolowane i luźne; twój …Sh6 kieruje się na f5 krawędzią.",
-          "14": "Białe roszują bezpiecznie — nie tworząc zagrożeń; twój …Sf5 ląduje z maksymalną presją na d4."
-        },
-        "6": {
-          "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …e6 przygotowuje …d5, by od razu je zakwestionować.",
-          "2": "Białe budują idealne centrum z dwóch pionów — a cała Francuska istnieje, by je atakować; twoje …d5 uderza w e4 natychmiast.",
-          "4": "Białe wymieniają całe centrum dla spokojnej gry, to na zawsze uwalnia twojego białopolowego gońca, twoje …exd5 utrzymuje symetrię bez pasywności.",
-          "6": "Białe spokojnie się rozwijają — zero presji; twój …Sc6 rozwija się ku centrum, odmawiając wiecznego naśladowania.",
-          "8": "Białe stawiają gońca ku h7 — powolne ambicje; twój …Gd6 odpowiada aktywnie, kwestionując tę samą przekątną.",
-          "10": "Białe roszują, nic nie wymuszają w symetrii — twój …Sge7 zachowuje elastyczną drogę i idee f5.",
-          "12": "Białe umacniają d4 na spokojne środki — bez ambicji; twoje …O-O roszuje, a potem presją figur łamiesz symetrię."
-        },
-        "7": {
-          "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …e6 przygotowuje …d5, by od razu je zakwestionować.",
-          "2": "Białe budują idealne centrum z dwóch pionów — a cała Francuska istnieje, by je atakować; twoje …d5 uderza w e4 natychmiast.",
-          "4": "Białe bronią e4 skoczkiem — ale można go związać; twoje …Gb4 wiąże go i zwielokrotnia presję na e4.",
-          "6": "Białe unikają związania, zachowując piony, ale e4 nie jest już dobrze bronione, twoje …dxe4 usuwa je, zanim się białe rozplączą.",
-          "8": "Białe tracą tempo, by zapytać gońca — ale piony c się zdublują; twoje …Gxc3+ usuwa centralnego obrońcę.",
-          "10": "Białe odbijają aktywnie, skoczek wraca do gry — ale struktura jest na zawsze naznaczona; twój …Sc6 rozwija się, struktura ponad gońce."
-        }
-      }
+ "lessons": {
+  "french-setup": {
+   "title": "Zbuduj francuską od pierwszego ruchu",
+   "intro": "Zbudujesz obronę francuską własnymi rękami: najpierw z prowadzeniem, potem z pamięci, a następnie przeciw pięciu białym próbom, które naprawdę spotykasz.",
+   "steps": [
+    "To jest walka francuska: …e6 i …d5 tworzą mur, potem …c5 atakuje jego podstawę.",
+    "Przeciw głównej linii z Nc3 podążaj za strzałkami do układu.",
+    "Teraz odbuduj strukturę Winawera z pamięci.",
+    "Białe wybierają Tarrascha. Podążaj za strzałkami: broń, odbij, aktywne figury.",
+    "Struktura przeciw Tarraschowi z pamięci.",
+    "Białe zdobywają przestrzeń wariantem Advance.",
+    "Białe wymieniają. Z pamięci: symetria nie oznacza pasywności.",
+    "Białe próbują Winawera z Ne2.",
+    "Zbudowałeś francuską na pięć sposobów. …e6 i …d5 są murem; …c5 jest dźwignią."
+   ],
+   "notes": {
+    "1": {
+     "1": "Najpierw przygotuj …d5; pion e jest twoim centralnym ochroniarzem.",
+     "3": "Zajmij centrum, gdy e6 je chroni.",
+     "5": "Zwiąż skoczka i zwiększ nacisk na e4.",
+     "7": "Uderz w podstawę łańcucha, zanim białe skonsolidują zdobycz przestrzeni.",
+     "9": "Podwój piony c i usuń centralnego obrońcę; goniec wykonał swoją pracę.",
+     "11": "Rozwiń skoczka bez blokowania nacisku na skrzydle hetmańskim.",
+     "13": "Zrób roszadę w ramach układu Winawera: g7 jest ceną kontrgry."
     },
-    "french-1": {
-      "title": "Francuska: solidna, lecz ciasna",
-      "intro": "Francuska buduje twardy mur w centrum, a potem atakuje podstawę białego łańcucha. Poznaj mur, przełamania i cenę, jaką płacą czarne: słynnego złego gońca.",
-      "steps": [
-        "…e6 wygląda spokojnie, ale to cegiełka konstrukcyjna, pion e pilnuje d5.",
-        "Wariant z wysunięciem piona.",
-        "Białe zgarnęły przestrzeń. Uderz natychmiast w podstawę łańcucha.",
-        "Dodaj hetmana do presji, zanim rozwiniesz się dalej.",
-        "…Qb6! atakuje d4 i b2 jednocześnie. Hetman nie spaceruje: dołącza do konkretnego oblężenia podstawy łańcucha."
-      ],
-      "why": {
-        "2": "…c5! atakuje d4, piona żywiącego e5. Jeśli podstawa zniknie albo osłabnie, przewaga przestrzenna białych zamienia się w cel ataku.",
-        "3": "…Qb6! atakuje d4 i b2 jednocześnie. Hetman nie spaceruje: dołącza do konkretnego oblężenia podstawy łańcucha."
-      }
+    "2": {
+     "1": "Najpierw przygotuj …d5; pion e jest twoim centralnym ochroniarzem.",
+     "3": "Zajmij centrum, gdy e6 je chroni.",
+     "5": "Zwiąż skoczka i zwiększ nacisk na e4.",
+     "7": "Uderz w podstawę łańcucha, zanim białe skonsolidują zdobycz przestrzeni.",
+     "9": "Podwój piony c i usuń centralnego obrońcę; goniec wykonał swoją pracę.",
+     "11": "Rozwiń skoczka bez blokowania nacisku na skrzydle hetmańskim.",
+     "13": "Zrób roszadę w ramach układu Winawera: g7 jest ceną kontrgry."
     },
-    "french-2": {
-      "title": "Francuska: presja i naprawa",
-      "intro": "Francuska to nie bierna obrona. Poznaj trasę skoczka dusiciela d4, drugie przełamanie …f6 oraz to, jak struktury Winawera i wariantu wymiany zmieniają walkę.",
-      "steps": [
-        "Skoczek na h6 nie ginie na skraju planszy.",
-        "Wyślij skrajnego skoczka do jego prawdziwego miejsca pracy.",
-        "Podstawa jest pod presją. Teraz podważ czoło łańcucha.",
-        "Wyślij brzegowego skoczka na pole, z którego dusi d4.",
-        "…Nf5! jest celem całej trasy."
-      ],
-      "why": {
-        "1": "…Nf5! dodaje trzeciego atakującego na d4 i celuje w e3 oraz h4. Skoczek nie zdobił h6 — korzystał ze schodów.",
-        "2": "…f6! atakuje e5 bezpośrednio. Nawet jeśli białe zbiją, ciasne figury czarnych zyskują powietrze, linia f się otwiera, a duma z przewagi przestrzeni zaczyna parować.",
-        "3": "…Nf5! jest celem całej trasy. Z f5 skoczek atakuje d4, współpracuje z …Qb6 i zamienia przestrzeń w presję."
-      }
+    "3": {
+     "1": "Najpierw przygotuj …d5; pion e jest twoim centralnym ochroniarzem.",
+     "3": "Zajmij centrum, gdy e6 je chroni.",
+     "5": "Od razu broń centrum; skoczek Tarrascha nie broni e4.",
+     "7": "Rozwijaj się z naciskiem na d4 zamiast pasywnej obrony.",
+     "9": "Odbij pionem i zachowaj zdrową obecność w centrum.",
+     "11": "Rozwiń goniec aktywnie i utrzymaj c5 elastycznie.",
+     "13": "Odbij w stronę centrum; twoje figury stają się aktywne, nie chciwe.",
+     "15": "Użyj elastycznej trasy skoczka; f5 i g6 są użyteczne.",
+     "17": "Cofnij się, gdy jesteś atakowany, i trzymaj goniec skierowany na centrum."
     },
-    "french-3": {
-      "title": "Francuskie pułapki i taktyka",
-      "intro": "Taktyka francuskiej karze tych, którzy łakomią się na piony, atakują króla zbyt wcześnie albo zostawiają luźne figury w napięciu łańcucha. Najpierw licz; potem solidny mur odgryzie się sam.",
-      "steps": [
-        "Pułapki francuskiej zwykle wyrastają z tego samego napięcia, które sam tworzysz.",
-        "Wygraj piona centrum.",
-        "Użyj hetmana z tempem, a potem uderz w oba.",
-        "Ukarcz chciwość.",
-        "Zadaj mata, którego stworzyła szpilka.",
-        "To niebezpieczeństwo greckiego daru.",
-        "Zbuduj firewall, zanim ruszy atak białych na skrzydle królewskim.",
-        "Zbuduj zaporę ogniową, a potem aktywnie odbij.",
-        "…f5! blokuje h7 i atakuje e5."
-      ],
-      "why": {
-        "1": "Nxd4! działa, bo …Bd7 zapobiega sztuczce Bb5+. Jeśli białe zbiją z powrotem, Qxd4 zostawia czarne z czystym pionem więcej — nagroda za najpierw presję na podstawę.",
-        "2": "Qa5+ zmusza gońca do odwrotu, potem Qe5! atakuje oba skoczki. Centrum białych wyglądało na wielkie, ale składało się z figur bez wystarczającej liczby obrońców.",
-        "3": "Nxd4! wygrywa piona, a skoczek ląduje na c2 z szachem. Gdy hetman białych pożera g7, Qd3 to mat, bo król nigdy nie uciekł z centrum.",
-        "4": "Bb4 to mat. Białe zgarniały piony i figury skoczkami, podczas gdy król pozostał nierozwinięty; szacha gońcem nie da się zasłonić ani odpowiedzieć.",
-        "6": "…f5! blokuje drogę gońca na h7 i atakuje e5. Nawet po en passant czarne otwierają linie dla ciasnych figur i zachowują wystarczającą osłonę wokół króla.",
-        "7": "…f5! blokuje h7 i atakuje e5. Po exf6, …Rxf6 aktywizuje wieżę i utrzymuje króla osłoniętego — kompletna praktyczna obrona, nie tylko pierwszy ruch."
-      }
+    "4": {
+     "1": "Najpierw przygotuj …d5; pion e jest twoim centralnym ochroniarzem.",
+     "3": "Zajmij centrum, gdy e6 je chroni.",
+     "5": "Od razu broń centrum; skoczek Tarrascha nie broni e4.",
+     "7": "Rozwijaj się z naciskiem na d4 zamiast pasywnej obrony.",
+     "9": "Odbij pionem i zachowaj zdrową obecność w centrum.",
+     "11": "Rozwiń goniec aktywnie i utrzymaj c5 elastycznie.",
+     "13": "Odbij w stronę centrum; twoje figury stają się aktywne, nie chciwe.",
+     "15": "Użyj elastycznej trasy skoczka; f5 i g6 są użyteczne.",
+     "17": "Cofnij się, gdy jesteś atakowany, i trzymaj goniec skierowany na centrum."
+    },
+    "5": {
+     "1": "Najpierw przygotuj …d5; pion e jest twoim centralnym ochroniarzem.",
+     "3": "Zajmij centrum, gdy e6 je chroni.",
+     "5": "Natychmiast atakuj d4 — podstawę białego łańcucha.",
+     "7": "Dodaj drugiego atakującego przeciw d4, jednocześnie się rozwijając.",
+     "9": "Hetman dołącza do nacisku na d4 i patrzy też na b2.",
+     "11": "Wymień podstawę, gdy to rozluźnia centrum białych.",
+     "13": "Rząd brzegowy to tylko schody: skoczek zmierza na f5.",
+     "15": "Qxb2 zgarnia pionka — wypad hetmana na skrzydło hetmańskie trzyma białe w ryzach."
+    },
+    "6": {
+     "1": "Najpierw przygotuj …d5; pion e jest twoim centralnym ochroniarzem.",
+     "3": "Zajmij centrum, gdy e6 je chroni.",
+     "5": "Odbij pionem i zachowaj symetrię bez pasywności.",
+     "7": "Rozwijaj się w stronę centrum; nie kopiuj wiecznie.",
+     "9": "Wybierz aktywne pole gońca, nie automatyczne e7.",
+     "11": "Użyj elastycznej trasy skoczka i zachowaj pomysły f5.",
+     "13": "Zrób roszadę, potem przełam symetrię naciskiem figur."
+    },
+    "7": {
+     "1": "Najpierw przygotuj …d5; pion e jest twoim centralnym ochroniarzem.",
+     "3": "Zajmij centrum, nawet gdy białe odkładają d4.",
+     "5": "Odbij pionem i zachowaj solidną obecność centralną.",
+     "7": "Związany skoczek nie broni dobrze e4; zbij tam, zanim białe się rozplączą.",
+     "9": "Gdy jesteś prowokowany, podwój piony c i usuń centralnego obrońcę.",
+     "11": "Rozwijaj się w stronę centrum; zyski strukturalne są ważniejsze niż oddany goniec."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …e6 przygotowuje …d5, by od razu je zakwestionować.",
+     "2": "Białe budują idealne centrum z dwóch pionów — a cała Francuska istnieje, by je atakować; twoje …d5 uderza w e4 natychmiast.",
+     "4": "Białe bronią e4 skoczkiem — ale można go związać; twoje …Gb4 wiąże go i zwielokrotnia presję na e4.",
+     "6": "Białe zdobywają przestrzeń i duszą — ale podstawa łańcucha na d4 jest odsłonięta; twoje …c5 uderza w nią natychmiast.",
+     "8": "Białe tracą tempo, by zapytać gońca — ale zyskują parę gońców przy wymianie; twoje …Gxc3+ celowo dublowa piony c.",
+     "10": "Białe odbijają ku centrum, akceptując dublowane piony za parę gońców — twój …Se7 rozwija się, niczego nie blokując.",
+     "12": "Białe atakują g7 i zaczynają bezpośredni szturm — eksponowany, odbity hetman; twoje …O-O broni g7 królem i wyzywa białe."
+    },
+    "2": {
+     "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …e6 przygotowuje …d5, by od razu je zakwestionować.",
+     "2": "Białe budują idealne centrum z dwóch pionów — a cała Francuska istnieje, by je atakować; twoje …d5 uderza w e4 natychmiast.",
+     "4": "Białe bronią e4 skoczkiem — ale można go związać; twoje …Gb4 wiąże go i zwielokrotnia presję na e4.",
+     "6": "Białe zdobywają przestrzeń i duszą — ale podstawa łańcucha na d4 jest odsłonięta; twoje …c5 uderza w nią natychmiast.",
+     "8": "Białe tracą tempo, by zapytać gońca — ale zyskują parę gońców przy wymianie; twoje …Gxc3+ celowo dublowa piony c.",
+     "10": "Białe odbijają ku centrum, akceptując dublowane piony za parę gońców — twój …Se7 rozwija się, niczego nie blokując.",
+     "12": "Białe atakują g7 i zaczynają bezpośredni szturm — eksponowany, odbity hetman; twoje …O-O broni g7 królem i wyzywa białe."
+    },
+    "3": {
+     "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …e6 przygotowuje …d5, by od razu je zakwestionować.",
+     "2": "Białe budują idealne centrum z dwóch pionów — a cała Francuska istnieje, by je atakować; twoje …d5 uderza w e4 natychmiast.",
+     "4": "Białe bronią e4, nie blokując piona c — ale skoczek na d2 jest pasywny; twoje …c5 natychmiast kwestionuje centrum.",
+     "6": "Białe rozwijają się i wzmacniają idee e5 — wciąż bez presji na ciebie; twój …Sc6 rozwija się z presją na d4.",
+     "8": "Białe wymieniają, licząc na aktywność figur — ale to uwalnia też twoją grę; twoje …exd5 odbija ze zdrowym centrum.",
+     "10": "Białe wiążą skoczka i naciskają centrum — tempo stracone na związanie, które możesz zignorować; twój …Gd6 rozwija się aktywnie.",
+     "12": "Białe zwalniają piony centralne, otwierając linie — rezygnują z wpływu piona d; twoje …Gxc5 rozwija się z tempem.",
+     "14": "Białe roszują, ufając aktywności — bez konkretnej groźby; twój …Sge7 idzie elastyczną drogą ku f5 i g6.",
+     "16": "Białe przeganiają gońca i celują w słabe pola, czas stracony na niewiele, twój …Gd6 cofa się, wciąż celując w centrum."
+    },
+    "4": {
+     "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …e6 przygotowuje …d5, by od razu je zakwestionować.",
+     "2": "Białe budują idealne centrum z dwóch pionów — a cała Francuska istnieje, by je atakować; twoje …d5 uderza w e4 natychmiast.",
+     "4": "Białe bronią e4, nie blokując piona c — ale skoczek na d2 jest pasywny; twoje …c5 natychmiast kwestionuje centrum.",
+     "6": "Białe rozwijają się i wzmacniają idee e5 — wciąż bez presji na ciebie; twój …Sc6 rozwija się z presją na d4.",
+     "8": "Białe wymieniają, licząc na aktywność figur — ale to uwalnia też twoją grę; twoje …exd5 odbija ze zdrowym centrum.",
+     "10": "Białe wiążą skoczka i naciskają centrum — tempo stracone na związanie, które możesz zignorować; twój …Gd6 rozwija się aktywnie.",
+     "12": "Białe zwalniają piony centralne, otwierając linie — rezygnują z wpływu piona d; twoje …Gxc5 rozwija się z tempem.",
+     "14": "Białe roszują, ufając aktywności — bez konkretnej groźby; twój …Sge7 idzie elastyczną drogą ku f5 i g6.",
+     "16": "Białe przeganiają gońca i celują w słabe pola, czas stracony na niewiele, twój …Gd6 cofa się, wciąż celując w centrum."
+    },
+    "5": {
+     "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …e6 przygotowuje …d5, by od razu je zakwestionować.",
+     "2": "Białe budują idealne centrum z dwóch pionów — a cała Francuska istnieje, by je atakować; twoje …d5 uderza w e4 natychmiast.",
+     "4": "Białe zdobywają przestrzeń i duszą — ale podstawa łańcucha na d4 jest odsłonięta; twoje …c5 uderza w nią natychmiast.",
+     "6": "Białe wzmacniają d4 — ale to wolne i odbiera skoczkowi najlepsze pole; twój …Sc6 rozwija się prosto na d4.",
+     "8": "Białe rozwijają się, znów broniąc d4 — solidnie, lecz pasywnie; twoje …Hb6 napiera na d4 i celuje w b2.",
+     "10": "Białe skromnie się rozwijają, zmierzając do roszady — nic agresywnego; twoje …cxd4 rozluźnia centrum, gdy białe są wolne.",
+     "12": "Białe odbijają, zachowując centralnego piona — ale d4 jest teraz izolowane i luźne; twój …Sh6 kieruje się na f5 krawędzią.",
+     "14": "Bxh6 zyskuje przestrzeń ku twojemu królowi — …Qxb2 wygrywa pionka i utrzymuje presję."
+    },
+    "6": {
+     "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …e6 przygotowuje …d5, by od razu je zakwestionować.",
+     "2": "Białe budują idealne centrum z dwóch pionów — a cała Francuska istnieje, by je atakować; twoje …d5 uderza w e4 natychmiast.",
+     "4": "Białe wymieniają całe centrum dla spokojnej gry, to na zawsze uwalnia twojego białopolowego gońca, twoje …exd5 utrzymuje symetrię bez pasywności.",
+     "6": "Białe spokojnie się rozwijają — zero presji; twój …Sc6 rozwija się ku centrum, odmawiając wiecznego naśladowania.",
+     "8": "Białe stawiają gońca ku h7 — powolne ambicje; twój …Gd6 odpowiada aktywnie, kwestionując tę samą przekątną.",
+     "10": "Białe roszują, nic nie wymuszają w symetrii — twój …Sge7 zachowuje elastyczną drogę i idee f5.",
+     "12": "Białe umacniają d4 na spokojne środki — bez ambicji; twoje …O-O roszuje, a potem presją figur łamiesz symetrię."
+    },
+    "7": {
+     "0": "Białe zajmują centrum, uwalniając hetmana i gońca — twoje …e6 przygotowuje …d5, by od razu je zakwestionować.",
+     "2": "Białe budują idealne centrum z dwóch pionów — a cała Francuska istnieje, by je atakować; twoje …d5 uderza w e4 natychmiast.",
+     "4": "Białe bronią e4 skoczkiem — ale można go związać; twoje …Gb4 wiąże go i zwielokrotnia presję na e4.",
+     "6": "Białe unikają związania, zachowując piony, ale e4 nie jest już dobrze bronione, twoje …dxe4 usuwa je, zanim się białe rozplączą.",
+     "8": "Białe tracą tempo, by zapytać gońca — ale piony c się zdublują; twoje …Gxc3+ usuwa centralnego obrońcę.",
+     "10": "Białe odbijają aktywnie, skoczek wraca do gry — ale struktura jest na zawsze naznaczona; twój …Sc6 rozwija się, struktura ponad gońce."
+    }
+   }
   },
-  "systems": {
-    "french": {
-      "name": "Obrona francuska",
-      "tagline": "Solidny łańcuch, zły goniec — i dwa wyzwalające przełamania"
-    }
+  "french-1": {
+   "title": "Francuska: solidna, lecz ciasna",
+   "intro": "Francuska buduje twardy mur w centrum, a potem atakuje podstawę białego łańcucha. Poznaj mur, przełamania i cenę, jaką płacą czarne: słynnego złego gońca.",
+   "steps": [
+    "…e6 wygląda spokojnie, ale to cegiełka konstrukcyjna, pion e pilnuje d5.",
+    "Wariant z wysunięciem piona.",
+    "Białe zgarnęły przestrzeń. Uderz natychmiast w podstawę łańcucha.",
+    "Dodaj hetmana do presji, zanim rozwiniesz się dalej.",
+    "…Qb6! atakuje d4 i b2 jednocześnie. Hetman nie spaceruje: dołącza do konkretnego oblężenia podstawy łańcucha."
+   ],
+   "why": {
+    "2": "…c5! atakuje d4, piona żywiącego e5. Jeśli podstawa zniknie albo osłabnie, przewaga przestrzenna białych zamienia się w cel ataku.",
+    "3": "…Qb6! atakuje d4 i b2 jednocześnie. Hetman nie spaceruje: dołącza do konkretnego oblężenia podstawy łańcucha."
+   }
+  },
+  "french-2": {
+   "title": "Francuska: presja i naprawa",
+   "intro": "Francuska to nie bierna obrona. Poznaj trasę skoczka dusiciela d4, drugie przełamanie …f6 oraz to, jak struktury Winawera i wariantu wymiany zmieniają walkę.",
+   "steps": [
+    "Skoczek na h6 nie ginie na skraju planszy.",
+    "Wyślij skrajnego skoczka do jego prawdziwego miejsca pracy.",
+    "Podstawa jest pod presją. Teraz podważ czoło łańcucha.",
+    "Wyślij brzegowego skoczka na pole, z którego dusi d4.",
+    "…Nf5! jest celem całej trasy."
+   ],
+   "why": {
+    "1": "…Nf5! dodaje trzeciego atakującego na d4 i celuje w e3 oraz h4. Skoczek nie zdobił h6 — korzystał ze schodów.",
+    "2": "…f6! atakuje e5 bezpośrednio. Nawet jeśli białe zbiją, ciasne figury czarnych zyskują powietrze, linia f się otwiera, a duma z przewagi przestrzeni zaczyna parować.",
+    "3": "…Nf5! jest celem całej trasy. Z f5 skoczek atakuje d4, współpracuje z …Qb6 i zamienia przestrzeń w presję."
+   }
+  },
+  "french-3": {
+   "title": "Francuskie pułapki i taktyka",
+   "intro": "Taktyka francuskiej karze tych, którzy łakomią się na piony, atakują króla zbyt wcześnie albo zostawiają luźne figury w napięciu łańcucha. Najpierw licz; potem solidny mur odgryzie się sam.",
+   "steps": [
+    "Pułapki francuskiej zwykle wyrastają z tego samego napięcia, które sam tworzysz.",
+    "Wygraj piona centrum.",
+    "Użyj hetmana z tempem, a potem uderz w oba.",
+    "Ukarcz chciwość.",
+    "Zadaj mata, którego stworzyła szpilka.",
+    "To niebezpieczeństwo greckiego daru.",
+    "Zbuduj firewall, zanim ruszy atak białych na skrzydle królewskim.",
+    "Zbuduj zaporę ogniową, a potem aktywnie odbij.",
+    "…f5! blokuje h7 i atakuje e5."
+   ],
+   "why": {
+    "1": "Nxd4! działa, bo …Bd7 zapobiega sztuczce Bb5+. Jeśli białe zbiją z powrotem, Qxd4 zostawia czarne z czystym pionem więcej — nagroda za najpierw presję na podstawę.",
+    "2": "Qa5+ zmusza gońca do odwrotu — Qd2 blokuje drogę hetmana, Qe5 uderza w oba skoczki, a f3 nie może utrzymać centrum: presja czarnych jest prawdziwa, mniej więcej równa.",
+    "3": "Nxd4! wygrywa piona, a skoczek ląduje na c2 z szachem. Gdy hetman białych pożera g7, Qd3 to mat, bo król nigdy nie uciekł z centrum.",
+    "4": "Bb4 to mat. Białe zgarniały piony i figury skoczkami, podczas gdy król pozostał nierozwinięty; szacha gońcem nie da się zasłonić ani odpowiedzieć.",
+    "6": "…f5! blokuje drogę gońca na h7 i atakuje e5. Nawet po en passant czarne otwierają linie dla ciasnych figur i zachowują wystarczającą osłonę wokół króla.",
+    "7": "…f5! blokuje h7 i atakuje e5. Po exf6, …Rxf6 aktywizuje wieżę i utrzymuje króla osłoniętego — kompletna praktyczna obrona, nie tylko pierwszy ruch."
+   }
   }
+ },
+ "systems": {
+  "french": {
+   "name": "Obrona francuska",
+   "tagline": "Solidny łańcuch, zły goniec — i dwa wyzwalające przełamania"
+  }
+ }
 }

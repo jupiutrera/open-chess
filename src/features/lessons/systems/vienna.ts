@@ -48,7 +48,7 @@ const SETUP_MAIN_THEIR_NOTES = {
   7: l('Black centralises the knight and regains material, but steps into your camp early; Qf3 attacks it immediately.', 'Las negras centralizan el caballo y recuperan material, pero entran pronto en tu campo; Df3 lo ataca de inmediato.'),
   9: l('Black trades the advanced knight before it gets trapped, yet improves your centre; bxc3 prepares d4.', 'Las negras cambian el caballo avanzado antes de que caiga, pero mejoran tu centro; bxc3 prepara d4.'),
 }
-const SETUP_COPY = 'e4 e5 Nc3 Nc6 Bc4 Bc5 Qg4 Qf6 Nd5 Qxf2+ Kd1 Kf8 Nh3 Qd4 d3'
+const SETUP_COPY = 'e4 e5 Nc3 Nc6 Bc4 Bc5 Qg4 Qf6 Nd5 Qxf2+ Kd1 Kf8 Nh3 h5 Qg5'
 const SETUP_COPY_NOTES = {
   0: l('e4 claims the centre first.', 'e4 ocupa primero el centro.'),
   2: l('Nc3 defends e4 and keeps the queen flexible.', 'Cc3 defiende e4 y mantiene flexible a la dama.'),
@@ -57,7 +57,7 @@ const SETUP_COPY_NOTES = {
   8: l('Nd5 attacks the queen and the tender c7 square.', 'Cd5 ataca la dama y la tierna casilla c7.'),
   10: l('Kd1 steps out of check without panicking.', 'Rd1 sale del jaque sin entrar en pánico.'),
   12: l('Nh3 attacks the queen and covers f2.', 'Ch3 ataca la dama y cubre f2.'),
-  14: l('d3 closes the net around the wandering queen.', 'd3 cierra la red alrededor de la dama errante.'),
+  14: l('Qg5 centralizes the queen hunt — Black is busted.', 'Dg5 centraliza la caza de la dama: las negras están perdidas.'),
 }
 const SETUP_COPY_THEIR_NOTES = {
   1: l('Black claims centre space and opens the bishops; e5 also becomes your f4 target while Nc3 keeps options free.', 'Las negras toman espacio central y abren los alfiles; e5 también se vuelve objetivo de tu f4 mientras Cc3 conserva opciones.'),
@@ -66,7 +66,7 @@ const SETUP_COPY_THEIR_NOTES = {
   7: l('Black defends g7 while attacking f2, but parks the queen early; Nd5 hits queen and c7 together.', 'Las negras defienden g7 atacando f2, pero sacan pronto la dama; Cd5 golpea dama y c7 a la vez.'),
   9: l('Black grabs a pawn with check and expects panic, but strands the queen; Kd1 calmly closes the exits.', 'Las negras toman un peón con jaque y esperan pánico, pero abandonan la dama; Rd1 cierra las salidas con calma.'),
   11: l('Black unpins and protects g7 at the cost of castling rights; Nh3 begins the final queen hunt.', 'Las negras se desclavan y protegen g7 a costa del enroque; Ch3 empieza la caza final de dama.'),
-  13: l('Black centralises the trapped queen and threatens pieces, but has no escape squares; d3 finishes the net.', 'Las negras centralizan la dama atrapada y amenazan piezas, pero no tienen escapes; d3 completa la red.'),
+  13: l('h5 drives the queen from g4 — she has nowhere good to go.', 'h5 expulsa a la dama de g4: no tiene buena salida.'),
 }
 const SETUP_BC5 = 'e4 e5 Nc3 Bc5 Bc4 d6 d3 Nf6 Nf3 Nc6 O-O'
 const SETUP_BC5_NOTES = {

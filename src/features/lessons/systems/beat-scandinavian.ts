@@ -23,10 +23,10 @@ export const BEAT_SCANDINAVIAN_INFO: SystemInfo = {
 const START = after('')
 const START_LAST = lastMoveOf('')
 const MAIN_LINE =
-  'e4 d5 exd5 Qxd5 Nf3 Bg4 Be2 Nc6 d4 O-O-O Be3 e5 c4 Qa5+ Bd2 Bb4 d5 Bxf3 Bxf3 Nd4 Nc3 Qc5 Be2 Nf6 O-O Rde8'
+  'e4 d5 exd5 Qxd5 Nf3 Bg4 Be2 Nc6 d4 O-O-O Be3 e5 c4 Qa5+ Bd2 Bb4 d5 Bxf3 Bxf3 Nd4 Nc3 Qc5 Be2 Nf6 O-O c6'
 const B1_LINE = 'e4 d5 exd5 Nf6 Nf3 Nxd5 d4 g6 c4 Nb6 Nc3 Bg7 c5 Nd5 Bc4 Nxc3 bxc3 O-O O-O'
 const B2_LINE =
-  'e4 d5 exd5 Qxd5 Nf3 Nf6 d4 c6 Be2 Bg4 O-O e6 c4 Qd6 Nc3 Be7 Bce3 O-O Qd2 Bxf3 Bxf3 Nd5'
+  'e4 d5 exd5 Qxd5 Nf3 Nf6 d4 c6 Be2 Bg4 O-O e6 c4 Qd6 Nc3 Be7 Bce3 O-O Qd2 Bxf3 Bxf3 Nbd7'
 const B3_LINE = 'e4 d5 exd5 Qxd5 Nf3 e5 Nc3 Qe6 Bb5+'
 const MAIN = after(MAIN_LINE)
 const MAIN_LAST = lastMoveOf(MAIN_LINE)
@@ -77,7 +77,7 @@ const MAIN_THEIR = {
   19: l('…Nd4 lands the knight in your centre and eyes c2, e2 and f3.', '…Cd4 planta el caballo en tu centro y mira c2, e2 y f3.'),
   21: l('…Qc5 keeps the pressure on c4; …Qa6 is the other popular retreat.', '…Dc5 mantiene la presión sobre c4; …Da6 es la otra retirada popular.'),
   23: l('…Nf6 develops flexibly and covers the d5 and e4 squares.', '…Cf6 desarrolla con flexibilidad y cubre d5 y e4.'),
-  25: l('…Rde8 supports …e5 ideas from the rook that castled long.', '…Tde8 apoya las ideas de …e5 desde la torre que enrocó largo.'),
+  25: l('…c6 reinforces d5 — Black stays solid against your wedge.', '…c6 refuerza d5: las negras siguen sólidas contra tu cuña.'),
 }
 const B1_NOTES = {
   0: MAIN_NOTES[0],
@@ -126,7 +126,7 @@ const B2_THEIR = {
   15: l('…Be7 prepares short castling.', '…Ae7 prepara el enroque corto.'),
   17: l('…O-O castles kingside; your Be3/Qd2 scheme is complete first.', '…O-O enroca de rey; tu esquema Ae3/Dd2 se completa primero.'),
   19: l('…Bxf3 trades the g4-bishop for your knight; you recapture with Be2xf3.', '…Axf3 cambia el alfil de g4 por tu caballo; recapturas con Ae2xf3.'),
-  21: l('…Nd5 occupies the centre and hits Nc3 and Be3, but your Rfd1 and a3 plan follows.', '…Cd5 ocupa el centro y golpea Cc3 y Ae3, pero sigue tu plan Tfd1 y a3.'),
+  21: l('…Nbd7 covers d5 from the flank — your a3 plan follows.', '…Cd7 cubre d5 desde el flanco: sigue tu plan a3.'),
 }
 const B3_NOTES = {
   0: MAIN_NOTES[0],

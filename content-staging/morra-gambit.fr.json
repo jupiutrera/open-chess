@@ -1,224 +1,224 @@
 {
-  "lessons": {
-    "morra-gambit-setup": {
-      "title": "Construisez le Morra dès le premier coup",
-      "intro": "Ne mémorisez pas un sacrifice de pion : apprenez toute la machine. Jouez à la main les ordres accepté, Chicago, décliné et sibérien.",
-      "steps": [
-        "Voici la machine Morra, cavalier c3, cavalier f3, fou c4, roi roqué, dame e2.",
-        "Jouez la ligne Classique acceptée.",
-        "Maintenant la ligne Classique de mémoire. Sans flèches.",
-        "Les Noirs choisissent la coque Chicago avec …a6.",
-        "La Chicago de mémoire.",
-        "Les Noirs déclinent avec …d6.",
-        "Les Noirs contre-attaquent avec …d5.",
-        "La Sibérienne apparaît. De mémoire : répondez à …Dc7 par.",
-        "Vous avez reconstruit le gambit dans cinq directions."
-      ],
-      "notes": {
-        "1": {
-          "0": "Prenez le centre et ouvrez la partie. Le Morra commence depuis un cadre normal de Sicilienne Ouverte.",
-          "2": "Défiez c5 immédiatement. Vous offrez aux Noirs un échange central avant que la défense ne soit organisée.",
-          "4": "Offrez le pion c. S’il est pris, vous gagnez une avance de développement et l’usage des colonnes ouvertes.",
-          "6": "Recapturez avec le cavalier, pas la dame. Une pièce rejoint le combat et la dame reste souple.",
-          "8": "Développez naturellement. Le cavalier couvre e5 et prépare le roque au lieu de reprendre du matériel.",
-          "10": "Pointez le fou vers f7. Cette diagonale est la source permanente de tactiques du Morra.",
-          "12": "Roquez avant de lancer l’attaque. Votre tour peut maintenant venir en d1 sans exposer le roi.",
-          "14": "Protégez e4 et connectez les tours. De2 est utile, mais seulement parce que les Noirs ne peuvent pas le punir ici.",
-          "16": "Placez la tour en face de d6. Chaque attaque Morra commence par une pression le long de la colonne d.",
-          "18": "Jouez Fe3 sans craindre le clouage. Palkovi préfère une pression active des pièces à une lente préparation."
-        },
-        "2": {
-          "0": "Prenez le centre et ouvrez la partie. Le Morra commence depuis un cadre normal de Sicilienne Ouverte.",
-          "2": "Défiez c5 immédiatement. Vous offrez aux Noirs un échange central avant que la défense ne soit organisée.",
-          "4": "Offrez le pion c. S’il est pris, vous gagnez une avance de développement et l’usage des colonnes ouvertes.",
-          "6": "Recapturez avec le cavalier, pas la dame. Une pièce rejoint le combat et la dame reste souple.",
-          "8": "Développez naturellement. Le cavalier couvre e5 et prépare le roque au lieu de reprendre du matériel.",
-          "10": "Pointez le fou vers f7. Cette diagonale est la source permanente de tactiques du Morra.",
-          "12": "Roquez avant de lancer l’attaque. Votre tour peut maintenant venir en d1 sans exposer le roi.",
-          "14": "Protégez e4 et connectez les tours. De2 est utile, mais seulement parce que les Noirs ne peuvent pas le punir ici.",
-          "16": "Placez la tour en face de d6. Chaque attaque Morra commence par une pression le long de la colonne d.",
-          "18": "Jouez Fe3 sans craindre le clouage. Palkovi préfère une pression active des pièces à une lente préparation."
-        },
-        "3": {
-          "0": "Ouvrez avec e4 comme d’habitude. Les détails d’ordre de coups commencent seulement après l’acceptation des Noirs.",
-          "2": "Offrez l’échange de la Sicilienne Ouverte. Vous voulez la colonne c et une avance rapide de développement.",
-          "4": "Le pion du gambit est le prix du temps.",
-          "6": "Développez tout en recapturant. Votre cavalier vise déjà b5 et d5.",
-          "8": "Placez le fou en c4 avant de décider où appartiennent les autres pièces.",
-          "10": "Développez le cavalier. Contre la Chicago, vous devez rester prêt pour e5, Ca4 et Cb5.",
-          "12": "Reculez en b3 en gagnant du temps. Gardez le fou en vie sur la diagonale a2–g8.",
-          "14": "Roquez vite. La Chicago laisse le roi noir au centre, donc la vitesse compte plus que la routine.",
-          "16": "Centralisez la dame mais ne devenez pas passif. De2 soutient e4 et dégage d1 pour la tour.",
-          "18": "Utilisez la colonne d avant que les Noirs ne cachent tout derrière la montée de la tour.",
-          "20": "Développez le dernier fou avec pression. Dans la Chicago, chaque tempo fait partie de l’attaque.",
-          "22": "Ca4 est le test décisif. Vous attaquez b6 et c5, forcez une concession et refusez une structure stéréotypée."
-        },
-        "4": {
-          "0": "Ouvrez avec e4 comme d’habitude. Les détails d’ordre de coups commencent seulement après l’acceptation des Noirs.",
-          "2": "Offrez l’échange de la Sicilienne Ouverte. Vous voulez la colonne c et une avance rapide de développement.",
-          "4": "Le pion du gambit est le prix du temps.",
-          "6": "Développez tout en recapturant. Votre cavalier vise déjà b5 et d5.",
-          "8": "Placez le fou en c4 avant de décider où appartiennent les autres pièces.",
-          "10": "Développez le cavalier. Contre la Chicago, vous devez rester prêt pour e5, Ca4 et Cb5.",
-          "12": "Reculez en b3 en gagnant du temps. Gardez le fou en vie sur la diagonale a2–g8.",
-          "14": "Roquez vite. La Chicago laisse le roi noir au centre, donc la vitesse compte plus que la routine.",
-          "16": "Centralisez la dame mais ne devenez pas passif. De2 soutient e4 et dégage d1 pour la tour.",
-          "18": "Utilisez la colonne d avant que les Noirs ne cachent tout derrière la montée de la tour.",
-          "20": "Développez le dernier fou avec pression. Dans la Chicago, chaque tempo fait partie de l’attaque.",
-          "22": "Ca4 est le test décisif. Vous attaquez b6 et c5, forcez une concession et refusez une structure stéréotypée."
-        },
-        "5": {
-          "0": "Jouez e4 en premier. Le Morra est un choix offensif dans votre répertoire sicilien normal.",
-          "2": "Défiez le pion c. Même quand les Noirs déclinent, vous avez forcé une décision.",
-          "4": "Offrez c3 quand même. Un refus ne signifie pas que les Blancs doivent reculer.",
-          "6": "Reprenez le pion central. Contre …d6, vous acceptez un petit avantage d’espace stable.",
-          "8": "Développez vers d5 et protégez e4. Le jeu des pièces compte plus que de poursuivre le pion.",
-          "10": "Terminez le développement côté roi avant d’engager la dame.",
-          "12": "Utilisez quand même le fou actif. Même sans pion sacrifié, Ac4 vise f7 et d5.",
-          "14": "Protégez e4 avant de roquer. Si vous roquez négligemment, …Cxe4 peut exploiter le clouage et les idées de fourchette avec …d5."
-        },
-        "6": {
-          "0": "Commencez par e4. Le contre central des Noirs ne réfute pas le gambit.",
-          "2": "Frappez c5 en premier. Les Noirs ne peuvent pas ignorer la tension pour toujours.",
-          "4": "Offrez le pion à nouveau. …d5 est une réponse de principe, pas une raison de paniquer.",
-          "6": "Échangez en d5. Vous transposez vers une structure Alapin favorable plutôt que de défendre un pion.",
-          "8": "Recapturez en d4. La dame noire précoce est exposée pendant que vous gardez le pion central.",
-          "10": "Attaquez la dame tout en développant. Ce tempo est pourquoi la transposition favorise les Blancs.",
-          "12": "Continuez à développer. Vous avez le centre et un jeu de pièces facile."
-        },
-        "7": {
-          "0": "Commencez par e4. Contre la Sibérienne, des ordres de coups précis comptent plus que l’habitude.",
-          "2": "Attaquez immédiatement le pion sicilien.",
-          "4": "Offrez le pion Morra et demandez aux Noirs de le payer en temps de développement.",
-          "6": "Recapturez avec le cavalier et préparez la structure d’attaque standard.",
-          "8": "Développez le cavalier avant d’engager la dame.",
-          "10": "Occupez la diagonale dangereuse. Le fou fait de f7 le centre tactique de la partie.",
-          "12": "Roquez, mais ne suivez pas automatiquement avec De2. Le prochain coup des Noirs est un avertissement de piège.",
-          "14": "Jouez Cb5 ! en premier. Chassez la dame, empêchez les idées …Cg4 et préparez e5 à vos conditions.",
-          "16": "Percer avec e5 pendant que le roi noir est encore au centre.",
-          "18": "Sautez en d6 avec échec. Même quand le cavalier est capturé, les Noirs perdent le défenseur des cases sombres.",
-          "20": "Recapturez en d6. Le pion avancé entrave les Noirs et garde votre compensation concrète."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Les Noirs choisissent la Sicilienne, combattant d4 de côté tout en gardant de nombreuses défenses disponibles.",
-          "3": "Les Noirs retirent votre pion d et invitent le gambit. Maintenant, le choix est d’accepter ou non.",
-          "5": "Les Noirs gagnent un pion mais dépensent un autre coup sur une capture de flanc pendant que vos pièces s’éveillent.",
-          "7": "Les Noirs développent et couvrent e5. C’est la façon la plus saine de garder le pion supplémentaire.",
-          "9": "Les Noirs construisent le premier mur en d6. Il est solide, mais devient une cible fixe sur la colonne d.",
-          "11": "Les Noirs bloquent votre fou avec e6. Le coût est un fou de cases claires passif.",
-          "13": "Les Noirs développent avec tempo contre e4 et préparent le roque.",
-          "15": "Les Noirs terminent le mur côté roi. Si le roi atteint la sécurité, le pion supplémentaire commence à compter.",
-          "17": "Les Noirs doivent arrêter votre rupture e5. Jouer …e5 réussit, mais laisse d6 arriéré et d5 mou."
-        },
-        "2": {
-          "1": "Les Noirs choisissent la Sicilienne, combattant d4 de côté tout en gardant de nombreuses défenses disponibles.",
-          "3": "Les Noirs retirent votre pion d et invitent le gambit. Maintenant, le choix est d’accepter ou non.",
-          "5": "Les Noirs gagnent un pion mais dépensent un autre coup sur une capture de flanc pendant que vos pièces s’éveillent.",
-          "7": "Les Noirs développent et couvrent e5. C’est la façon la plus saine de garder le pion supplémentaire.",
-          "9": "Les Noirs construisent le premier mur en d6. Il est solide, mais devient une cible fixe sur la colonne d.",
-          "11": "Les Noirs bloquent votre fou avec e6. Le coût est un fou de cases claires passif.",
-          "13": "Les Noirs développent avec tempo contre e4 et préparent le roque.",
-          "15": "Les Noirs terminent le mur côté roi. Si le roi atteint la sécurité, le pion supplémentaire commence à compter.",
-          "17": "Les Noirs doivent arrêter votre rupture e5. Jouer …e5 réussit, mais laisse d6 arriéré et d5 mou."
-        },
-        "3": {
-          "1": "Les Noirs commencent la Sicilienne et attendent de voir si votre gambit apparaît.",
-          "3": "Les Noirs échangent votre pion central avant de décider comment accueillir c3.",
-          "5": "Les Noirs acceptent le pion et choisissent une structure souple au lieu d’un développement immédiat du cavalier.",
-          "7": "Les Noirs restreignent d’abord votre fou avec e6. C’est le début de l’ordre de coups Chicago.",
-          "9": "Les Noirs préparent b5 et l’expansion à la dame avant de toucher le côté roi.",
-          "11": "Les Noirs attaquent votre fou et affaiblissent en même temps les cases sombres à la dame.",
-          "13": "Les Noirs bouclent le centre avec d6. Ce pion est le point que vos tours et cavaliers doivent questionner.",
-          "15": "Les Noirs développent enfin le cavalier de dame, protégeant d6 et préparant la manœuvre de la tour.",
-          "17": "Les Noirs développent le fou mais retardent souvent le roque. Ce retard est votre signal d’attaque.",
-          "19": "La montée de la tour commence. …Ta7–d7 est le bouclier Chicago contre la pression sur d6.",
-          "21": "La tour couvre d6, mais bloque aussi le fou de c8 et encombre la dame noire."
-        },
-        "4": {
-          "1": "Les Noirs commencent la Sicilienne et attendent de voir si votre gambit apparaît.",
-          "3": "Les Noirs échangent votre pion central avant de décider comment accueillir c3.",
-          "5": "Les Noirs acceptent le pion et choisissent une structure souple au lieu d’un développement immédiat du cavalier.",
-          "7": "Les Noirs restreignent d’abord votre fou avec e6. C’est le début de l’ordre de coups Chicago.",
-          "9": "Les Noirs préparent b5 et l’expansion à la dame avant de toucher le côté roi.",
-          "11": "Les Noirs attaquent votre fou et affaiblissent en même temps les cases sombres à la dame.",
-          "13": "Les Noirs bouclent le centre avec d6. Ce pion est le point que vos tours et cavaliers doivent questionner.",
-          "15": "Les Noirs développent enfin le cavalier de dame, protégeant d6 et préparant la manœuvre de la tour.",
-          "17": "Les Noirs développent le fou mais retardent souvent le roque. Ce retard est votre signal d’attaque.",
-          "19": "La montée de la tour commence. …Ta7–d7 est le bouclier Chicago contre la pression sur d6.",
-          "21": "La tour couvre d6, mais bloque aussi le fou de c8 et encombre la dame noire."
-        },
-        "5": {
-          "1": "Les Noirs jouent la Sicilienne mais n’ont pas à accepter chaque pion que vous offrez.",
-          "3": "Les Noirs retirent le pion d et attendent. Votre offre c3 teste maintenant la patience des Noirs.",
-          "5": "Les Noirs déclinent avec …d6, gardant un centre compact et évitant votre pression sur les colonnes ouvertes.",
-          "7": "Les Noirs attaquent e4 et développent. Votre réponse doit défendre sans perdre l’initiative.",
-          "9": "Les Noirs choisissent un fianchetto côté roi, visant une coque solide de type Pirc.",
-          "11": "Le fou atteint la longue diagonale et surveille votre centre.",
-          "13": "Les Noirs roquent en premier. Votre prochaine tâche est de terminer le développement sans lâcher e4."
-        },
-        "6": {
-          "1": "Les Noirs commencent la Sicilienne et gardent le contre central en réserve.",
-          "3": "Les Noirs capturent en d4 avant de frapper avec …d5.",
-          "5": "Les Noirs défient votre centre immédiatement. Acceptez la transposition au lieu de vous accrocher au pion du gambit.",
-          "7": "Les Noirs recapturent au centre, mais la dame est entrée tôt sur l’échiquier.",
-          "9": "Les Noirs développent vers d4, mais doivent maintenant dépenser du temps à sauver la dame.",
-          "11": "La dame recule et les Noirs perdent un autre tempo. Votre avantage de développement est réel."
-        },
-        "7": {
-          "1": "Les Noirs choisissent la Sicilienne et acceptent un combat pour le centre.",
-          "3": "Les Noirs retirent votre pion central, vous donnant la chance d’offrir le Morra.",
-          "5": "Les Noirs prennent le pion et font confiance au mur défensif.",
-          "7": "Les Noirs développent et couvrent les cases centrales clés.",
-          "9": "Les Noirs émoussèrent votre fou tout en préparant une structure rapide …Cf6 et …Dc7.",
-          "11": "Les Noirs développent activement, mais le cavalier invite aussi votre rupture e5.",
-          "13": "C’est le coup sibérien. Les Noirs veulent …Cg4 et, après une défense négligente, la tactique …Cd4.",
-          "15": "La dame doit reculer. Le piège tactique des Noirs a coûté du temps quand il est accueilli avec précision.",
-          "17": "Seul …a6 défie sérieusement votre cavalier. Les Noirs font déjà des concessions.",
-          "19": "Les Noirs retirent l’intrus, mais le fou sombre disparaît et votre pion entre à sa place."
-        }
-      }
+ "lessons": {
+  "morra-gambit-setup": {
+   "title": "Construisez le Morra dès le premier coup",
+   "intro": "Ne mémorisez pas un sacrifice de pion : apprenez toute la machine. Jouez à la main les ordres accepté, Chicago, décliné et sibérien.",
+   "steps": [
+    "Voici la machine Morra, cavalier c3, cavalier f3, fou c4, roi roqué, dame e2.",
+    "Jouez la ligne Classique acceptée.",
+    "Maintenant la ligne Classique de mémoire. Sans flèches.",
+    "Les Noirs choisissent la coque Chicago avec …a6.",
+    "La Chicago de mémoire.",
+    "Les Noirs déclinent avec …d6.",
+    "Les Noirs contre-attaquent avec …d5.",
+    "La Sibérienne apparaît. De mémoire : répondez à …Dc7 par.",
+    "Vous avez reconstruit le gambit dans cinq directions."
+   ],
+   "notes": {
+    "1": {
+     "0": "Prenez le centre et ouvrez la partie. Le Morra commence depuis un cadre normal de Sicilienne Ouverte.",
+     "2": "Défiez c5 immédiatement. Vous offrez aux Noirs un échange central avant que la défense ne soit organisée.",
+     "4": "Offrez le pion c. S’il est pris, vous gagnez une avance de développement et l’usage des colonnes ouvertes.",
+     "6": "Recapturez avec le cavalier, pas la dame. Une pièce rejoint le combat et la dame reste souple.",
+     "8": "Développez naturellement. Le cavalier couvre e5 et prépare le roque au lieu de reprendre du matériel.",
+     "10": "Pointez le fou vers f7. Cette diagonale est la source permanente de tactiques du Morra.",
+     "12": "Roquez avant de lancer l’attaque. Votre tour peut maintenant venir en d1 sans exposer le roi.",
+     "14": "Protégez e4 et connectez les tours. De2 est utile, mais seulement parce que les Noirs ne peuvent pas le punir ici.",
+     "16": "Placez la tour en face de d6. Chaque attaque Morra commence par une pression le long de la colonne d.",
+     "18": "Jouez Fe3 sans craindre le clouage. Palkovi préfère une pression active des pièces à une lente préparation."
     },
-    "morra-gambit-plans": {
-      "title": "Transformez le développement en pression",
-      "intro": "Le pion n’est que le droit d’entrée. Vos vrais plans sont la colonne d, des ruptures e5 opportunistes, une pression sur d6 et des sauts de cavalier spécifiques à l’ordre de coups.",
-      "steps": [
-        "Dans la structure Classique, les Noirs ont arrêté e5 avec …e5.",
-        "Utilisez l’antidote direct de Palkovi.",
-        "La tour Chicago a atteint d7.",
-        "Si les Noirs saisissent le cavalier.",
-        "Comparez la branche plus lente 10.h3."
-      ],
-      "why": {
-        "1": "h3 pose la question, g4 gagne de l’espace, et Ch4 exploite la position exposée du fou. Les Blancs ne sont pas passifs : le clouage devient un atout d’attaque côté roi.",
-        "3": "Ca4 ! force une décision. Après bxa4, Fxa4 pointe le roi non roqué et la structure de pion b5 a disparu. La suite est Tac1 et e5, exploitant la tour en d7."
-      }
+    "2": {
+     "0": "Prenez le centre et ouvrez la partie. Le Morra commence depuis un cadre normal de Sicilienne Ouverte.",
+     "2": "Défiez c5 immédiatement. Vous offrez aux Noirs un échange central avant que la défense ne soit organisée.",
+     "4": "Offrez le pion c. S’il est pris, vous gagnez une avance de développement et l’usage des colonnes ouvertes.",
+     "6": "Recapturez avec le cavalier, pas la dame. Une pièce rejoint le combat et la dame reste souple.",
+     "8": "Développez naturellement. Le cavalier couvre e5 et prépare le roque au lieu de reprendre du matériel.",
+     "10": "Pointez le fou vers f7. Cette diagonale est la source permanente de tactiques du Morra.",
+     "12": "Roquez avant de lancer l’attaque. Votre tour peut maintenant venir en d1 sans exposer le roi.",
+     "14": "Protégez e4 et connectez les tours. De2 est utile, mais seulement parce que les Noirs ne peuvent pas le punir ici.",
+     "16": "Placez la tour en face de d6. Chaque attaque Morra commence par une pression le long de la colonne d.",
+     "18": "Jouez Fe3 sans craindre le clouage. Palkovi préfère une pression active des pièces à une lente préparation."
     },
-    "morra-gambit-traps": {
-      "title": "Punissez la cupidité Morra et le pilote automatique",
-      "intro": "Les pièges du Morra ne sont pas des tours bon marché : ce sont la preuve tactique derrière le développement, les diagonales ouvertes et le chronométrage exact. Apprenez à la fois comment les déclencher et comment ne pas tomber dans ceux des Noirs.",
-      "steps": [
-        "Le …b5 des Noirs ressemble à un tempo gratuit sur le fou.",
-        "Ne paniquez pas quand la dame est entourée en a8.",
-        "Réfutez l’ordre de coups sibérien.",
-        "Punissez l’erreur d’ordre de coups.",
-        "L’ordre Chicago tour en premier peut aussi être frappé dans l’autre sens.",
-        "Ouvrez la diagonale avant que les Noirs ne puissent roquer.",
-        "Cb5 ! invite axb5, après quoi Dxb5 atterrit avec une pression écrasante le long."
-      ],
-      "why": {
-        "1": "Dd5! frappe b5 et f7 à la fois. Après …bxc4, Dxa8 gagne la tour — la rafle de la dame paie.",
-        "2": "Cb5! change l'histoire avant …Cg4. Après e5 a6, exf6 ouvre la position — axb5 fxg7 brise définitivement la paire de fous noirs.",
-        "3": "e5 ! arrive avec tempo parce que le cavalier est déjà en f6.",
-        "5": "Cb5 ! invite axb5, après quoi Dxb5 atterrit avec une pression écrasante le long de la diagonale vers e8. Le matériel compte moins que le développement gelé des Noirs et leur roi central."
-      }
+    "3": {
+     "0": "Ouvrez avec e4 comme d’habitude. Les détails d’ordre de coups commencent seulement après l’acceptation des Noirs.",
+     "2": "Offrez l’échange de la Sicilienne Ouverte. Vous voulez la colonne c et une avance rapide de développement.",
+     "4": "Le pion du gambit est le prix du temps.",
+     "6": "Développez tout en recapturant. Votre cavalier vise déjà b5 et d5.",
+     "8": "Placez le fou en c4 avant de décider où appartiennent les autres pièces.",
+     "10": "Développez le cavalier. Contre la Chicago, vous devez rester prêt pour e5, Ca4 et Cb5.",
+     "12": "Reculez en b3 en gagnant du temps. Gardez le fou en vie sur la diagonale a2–g8.",
+     "14": "Roquez vite. La Chicago laisse le roi noir au centre, donc la vitesse compte plus que la routine.",
+     "16": "Centralisez la dame mais ne devenez pas passif. De2 soutient e4 et dégage d1 pour la tour.",
+     "18": "Utilisez la colonne d avant que les Noirs ne cachent tout derrière la montée de la tour.",
+     "20": "Développez le dernier fou avec pression. Dans la Chicago, chaque tempo fait partie de l’attaque.",
+     "22": "Ca4 est le test décisif. Vous attaquez b6 et c5, forcez une concession et refusez une structure stéréotypée."
+    },
+    "4": {
+     "0": "Ouvrez avec e4 comme d’habitude. Les détails d’ordre de coups commencent seulement après l’acceptation des Noirs.",
+     "2": "Offrez l’échange de la Sicilienne Ouverte. Vous voulez la colonne c et une avance rapide de développement.",
+     "4": "Le pion du gambit est le prix du temps.",
+     "6": "Développez tout en recapturant. Votre cavalier vise déjà b5 et d5.",
+     "8": "Placez le fou en c4 avant de décider où appartiennent les autres pièces.",
+     "10": "Développez le cavalier. Contre la Chicago, vous devez rester prêt pour e5, Ca4 et Cb5.",
+     "12": "Reculez en b3 en gagnant du temps. Gardez le fou en vie sur la diagonale a2–g8.",
+     "14": "Roquez vite. La Chicago laisse le roi noir au centre, donc la vitesse compte plus que la routine.",
+     "16": "Centralisez la dame mais ne devenez pas passif. De2 soutient e4 et dégage d1 pour la tour.",
+     "18": "Utilisez la colonne d avant que les Noirs ne cachent tout derrière la montée de la tour.",
+     "20": "Développez le dernier fou avec pression. Dans la Chicago, chaque tempo fait partie de l’attaque.",
+     "22": "Ca4 est le test décisif. Vous attaquez b6 et c5, forcez une concession et refusez une structure stéréotypée."
+    },
+    "5": {
+     "0": "Jouez e4 en premier. Le Morra est un choix offensif dans votre répertoire sicilien normal.",
+     "2": "Défiez le pion c. Même quand les Noirs déclinent, vous avez forcé une décision.",
+     "4": "Offrez c3 quand même. Un refus ne signifie pas que les Blancs doivent reculer.",
+     "6": "Reprenez le pion central. Contre …d6, vous acceptez un petit avantage d’espace stable.",
+     "8": "Développez vers d5 et protégez e4. Le jeu des pièces compte plus que de poursuivre le pion.",
+     "10": "Terminez le développement côté roi avant d’engager la dame.",
+     "12": "Utilisez quand même le fou actif. Même sans pion sacrifié, Ac4 vise f7 et d5.",
+     "14": "Protégez e4 avant de roquer. Si vous roquez négligemment, …Cxe4 peut exploiter le clouage et les idées de fourchette avec …d5."
+    },
+    "6": {
+     "0": "Commencez par e4. Le contre central des Noirs ne réfute pas le gambit.",
+     "2": "Frappez c5 en premier. Les Noirs ne peuvent pas ignorer la tension pour toujours.",
+     "4": "Offrez le pion à nouveau. …d5 est une réponse de principe, pas une raison de paniquer.",
+     "6": "Échangez en d5. Vous transposez vers une structure Alapin favorable plutôt que de défendre un pion.",
+     "8": "Recapturez en d4. La dame noire précoce est exposée pendant que vous gardez le pion central.",
+     "10": "Attaquez la dame tout en développant. Ce tempo est pourquoi la transposition favorise les Blancs.",
+     "12": "Dc2 ! garde la dame active et vise la colonne c."
+    },
+    "7": {
+     "0": "Commencez par e4. Contre la Sibérienne, des ordres de coups précis comptent plus que l’habitude.",
+     "2": "Attaquez immédiatement le pion sicilien.",
+     "4": "Offrez le pion Morra et demandez aux Noirs de le payer en temps de développement.",
+     "6": "Recapturez avec le cavalier et préparez la structure d’attaque standard.",
+     "8": "Développez le cavalier avant d’engager la dame.",
+     "10": "Occupez la diagonale dangereuse. Le fou fait de f7 le centre tactique de la partie.",
+     "12": "Roquez, mais ne suivez pas automatiquement avec De2. Le prochain coup des Noirs est un avertissement de piège.",
+     "14": "Jouez Cb5 ! en premier. Chassez la dame, empêchez les idées …Cg4 et préparez e5 à vos conditions.",
+     "16": "Percer avec e5 pendant que le roi noir est encore au centre.",
+     "18": "Sautez en d6 avec échec. Même quand le cavalier est capturé, les Noirs perdent le défenseur des cases sombres.",
+     "20": "Recapturez en d6. Le pion avancé entrave les Noirs et garde votre compensation concrète."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "1": "Les Noirs choisissent la Sicilienne, combattant d4 de côté tout en gardant de nombreuses défenses disponibles.",
+     "3": "Les Noirs retirent votre pion d et invitent le gambit. Maintenant, le choix est d’accepter ou non.",
+     "5": "Les Noirs gagnent un pion mais dépensent un autre coup sur une capture de flanc pendant que vos pièces s’éveillent.",
+     "7": "Les Noirs développent et couvrent e5. C’est la façon la plus saine de garder le pion supplémentaire.",
+     "9": "Les Noirs construisent le premier mur en d6. Il est solide, mais devient une cible fixe sur la colonne d.",
+     "11": "Les Noirs bloquent votre fou avec e6. Le coût est un fou de cases claires passif.",
+     "13": "Les Noirs développent avec tempo contre e4 et préparent le roque.",
+     "15": "Les Noirs terminent le mur côté roi. Si le roi atteint la sécurité, le pion supplémentaire commence à compter.",
+     "17": "Les Noirs doivent arrêter votre rupture e5. Jouer …e5 réussit, mais laisse d6 arriéré et d5 mou."
+    },
+    "2": {
+     "1": "Les Noirs choisissent la Sicilienne, combattant d4 de côté tout en gardant de nombreuses défenses disponibles.",
+     "3": "Les Noirs retirent votre pion d et invitent le gambit. Maintenant, le choix est d’accepter ou non.",
+     "5": "Les Noirs gagnent un pion mais dépensent un autre coup sur une capture de flanc pendant que vos pièces s’éveillent.",
+     "7": "Les Noirs développent et couvrent e5. C’est la façon la plus saine de garder le pion supplémentaire.",
+     "9": "Les Noirs construisent le premier mur en d6. Il est solide, mais devient une cible fixe sur la colonne d.",
+     "11": "Les Noirs bloquent votre fou avec e6. Le coût est un fou de cases claires passif.",
+     "13": "Les Noirs développent avec tempo contre e4 et préparent le roque.",
+     "15": "Les Noirs terminent le mur côté roi. Si le roi atteint la sécurité, le pion supplémentaire commence à compter.",
+     "17": "Les Noirs doivent arrêter votre rupture e5. Jouer …e5 réussit, mais laisse d6 arriéré et d5 mou."
+    },
+    "3": {
+     "1": "Les Noirs commencent la Sicilienne et attendent de voir si votre gambit apparaît.",
+     "3": "Les Noirs échangent votre pion central avant de décider comment accueillir c3.",
+     "5": "Les Noirs acceptent le pion et choisissent une structure souple au lieu d’un développement immédiat du cavalier.",
+     "7": "Les Noirs restreignent d’abord votre fou avec e6. C’est le début de l’ordre de coups Chicago.",
+     "9": "Les Noirs préparent b5 et l’expansion à la dame avant de toucher le côté roi.",
+     "11": "Les Noirs attaquent votre fou et affaiblissent en même temps les cases sombres à la dame.",
+     "13": "Les Noirs bouclent le centre avec d6. Ce pion est le point que vos tours et cavaliers doivent questionner.",
+     "15": "Les Noirs développent enfin le cavalier de dame, protégeant d6 et préparant la manœuvre de la tour.",
+     "17": "Les Noirs développent le fou mais retardent souvent le roque. Ce retard est votre signal d’attaque.",
+     "19": "La montée de la tour commence. …Ta7–d7 est le bouclier Chicago contre la pression sur d6.",
+     "21": "La tour couvre d6, mais bloque aussi le fou de c8 et encombre la dame noire."
+    },
+    "4": {
+     "1": "Les Noirs commencent la Sicilienne et attendent de voir si votre gambit apparaît.",
+     "3": "Les Noirs échangent votre pion central avant de décider comment accueillir c3.",
+     "5": "Les Noirs acceptent le pion et choisissent une structure souple au lieu d’un développement immédiat du cavalier.",
+     "7": "Les Noirs restreignent d’abord votre fou avec e6. C’est le début de l’ordre de coups Chicago.",
+     "9": "Les Noirs préparent b5 et l’expansion à la dame avant de toucher le côté roi.",
+     "11": "Les Noirs attaquent votre fou et affaiblissent en même temps les cases sombres à la dame.",
+     "13": "Les Noirs bouclent le centre avec d6. Ce pion est le point que vos tours et cavaliers doivent questionner.",
+     "15": "Les Noirs développent enfin le cavalier de dame, protégeant d6 et préparant la manœuvre de la tour.",
+     "17": "Les Noirs développent le fou mais retardent souvent le roque. Ce retard est votre signal d’attaque.",
+     "19": "La montée de la tour commence. …Ta7–d7 est le bouclier Chicago contre la pression sur d6.",
+     "21": "La tour couvre d6, mais bloque aussi le fou de c8 et encombre la dame noire."
+    },
+    "5": {
+     "1": "Les Noirs jouent la Sicilienne mais n’ont pas à accepter chaque pion que vous offrez.",
+     "3": "Les Noirs retirent le pion d et attendent. Votre offre c3 teste maintenant la patience des Noirs.",
+     "5": "Les Noirs déclinent avec …d6, gardant un centre compact et évitant votre pression sur les colonnes ouvertes.",
+     "7": "Les Noirs attaquent e4 et développent. Votre réponse doit défendre sans perdre l’initiative.",
+     "9": "Les Noirs choisissent un fianchetto côté roi, visant une coque solide de type Pirc.",
+     "11": "Le fou atteint la longue diagonale et surveille votre centre.",
+     "13": "Les Noirs roquent en premier. Votre prochaine tâche est de terminer le développement sans lâcher e4."
+    },
+    "6": {
+     "1": "Les Noirs commencent la Sicilienne et gardent le contre central en réserve.",
+     "3": "Les Noirs capturent en d4 avant de frapper avec …d5.",
+     "5": "Les Noirs défient votre centre immédiatement. Acceptez la transposition au lieu de vous accrocher au pion du gambit.",
+     "7": "Les Noirs recapturent au centre, mais la dame est entrée tôt sur l’échiquier.",
+     "9": "Les Noirs développent vers d4, mais doivent maintenant dépenser du temps à sauver la dame.",
+     "11": "Dxd4 prend le pion — les pions centraux blancs ne laissent pas de répit à la dame noire."
+    },
+    "7": {
+     "1": "Les Noirs choisissent la Sicilienne et acceptent un combat pour le centre.",
+     "3": "Les Noirs retirent votre pion central, vous donnant la chance d’offrir le Morra.",
+     "5": "Les Noirs prennent le pion et font confiance au mur défensif.",
+     "7": "Les Noirs développent et couvrent les cases centrales clés.",
+     "9": "Les Noirs émoussèrent votre fou tout en préparant une structure rapide …Cf6 et …Dc7.",
+     "11": "Les Noirs développent activement, mais le cavalier invite aussi votre rupture e5.",
+     "13": "C’est le coup sibérien. Les Noirs veulent …Cg4 et, après une défense négligente, la tactique …Cd4.",
+     "15": "La dame doit reculer. Le piège tactique des Noirs a coûté du temps quand il est accueilli avec précision.",
+     "17": "Seul …a6 défie sérieusement votre cavalier. Les Noirs font déjà des concessions.",
+     "19": "Les Noirs retirent l’intrus, mais le fou sombre disparaît et votre pion entre à sa place."
+    }
+   }
   },
-  "systems": {
-    "morra-gambit": {
-      "name": "Gambit Morra",
-      "tagline": "Donnez un pion pour des lignes ouvertes, puis attaquez avant que les Noirs ne rattrapent"
-    }
+  "morra-gambit-plans": {
+   "title": "Transformez le développement en pression",
+   "intro": "Le pion n’est que le droit d’entrée. Vos vrais plans sont la colonne d, des ruptures e5 opportunistes, une pression sur d6 et des sauts de cavalier spécifiques à l’ordre de coups.",
+   "steps": [
+    "Dans la structure Classique, les Noirs ont arrêté e5 avec …e5.",
+    "Utilisez l’antidote direct de Palkovi.",
+    "La tour Chicago a atteint d7.",
+    "Si les Noirs saisissent le cavalier.",
+    "Comparez la branche plus lente 10.h3."
+   ],
+   "why": {
+    "1": "h3 pose la question, g4 gagne de l’espace, et Ch4 exploite la position exposée du fou. Les Blancs ne sont pas passifs : le clouage devient un atout d’attaque côté roi.",
+    "3": "Ca4 ! force une décision. Après bxa4, Fxa4 pointe le roi non roqué et la structure de pion b5 a disparu. La suite est Tac1 et e5, exploitant la tour en d7."
+   }
+  },
+  "morra-gambit-traps": {
+   "title": "Punissez la cupidité Morra et le pilote automatique",
+   "intro": "Les pièges du Morra ne sont pas des tours bon marché : ce sont la preuve tactique derrière le développement, les diagonales ouvertes et le chronométrage exact. Apprenez à la fois comment les déclencher et comment ne pas tomber dans ceux des Noirs.",
+   "steps": [
+    "Le …b5 des Noirs ressemble à un tempo gratuit sur le fou.",
+    "Ne paniquez pas quand la dame est entourée en a8.",
+    "Réfutez l’ordre de coups sibérien.",
+    "Punissez l’erreur d’ordre de coups.",
+    "L’ordre Chicago tour en premier peut aussi être frappé dans l’autre sens.",
+    "Ouvrez la diagonale avant que les Noirs ne puissent roquer.",
+    "Cb5 ! invite axb5, après quoi Dxb5 atterrit avec une pression écrasante le long."
+   ],
+   "why": {
+    "1": "Dd5! frappe b5 et f7 à la fois. Après …bxc4, Dxa8 gagne la tour — la rafle de la dame paie.",
+    "2": "Cb5! change l'histoire avant …Cg4. Après e5 a6, exf6 ouvre la position — axb5 fxg7 brise définitivement la paire de fous noirs.",
+    "3": "e5 ! arrive avec tempo parce que le cavalier est déjà en f6. …Cxe5 fxe5 dxe5 entre dans Fxf7+ : le centre s'ouvre sur le roi noir, et Dxd8 gagne la tour.",
+    "5": "Cb5 ! invite axb5, après quoi Dxb5 atterrit avec une pression écrasante le long de la diagonale vers e8. Le matériel compte moins que le développement gelé des Noirs et leur roi central."
+   }
   }
+ },
+ "systems": {
+  "morra-gambit": {
+   "name": "Gambit Morra",
+   "tagline": "Donnez un pion pour des lignes ouvertes, puis attaquez avant que les Noirs ne rattrapent"
+  }
+ }
 }

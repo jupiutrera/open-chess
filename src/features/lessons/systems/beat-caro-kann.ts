@@ -33,7 +33,7 @@ const MAIN_THEIR = {
   15: l('Black finishes development and prepares to castle; the e5 pawn is still a thorn.', 'Las negras terminan el desarrollo y preparan el enroque; el peón de e5 sigue siendo una espina.'),
 }
 
-const TAKE = 'e4 c6 Nf3 d5 Nc3 dxe4 Nxe4 Nf6 Qe2 Nxe4 Qxe4 Nd7 Bc4 Nf6 Qe2 Bg4 Ne5 Be6'
+const TAKE = 'e4 c6 Nf3 d5 Nc3 dxe4 Nxe4 Nf6 Qe2 Nxe4 Qxe4 Nd7 Bc4 Nf6 Qe2 Bf5 O-O e6'
 const TAKE_NOTES = {
   0: l('Same first move: e4.', 'La misma primera jugada: e4.'),
   2: l('The knight supports e5 and the coming d4.', 'El caballo apoya e5 y el próximo d4.'),
@@ -53,11 +53,11 @@ const TAKE_THEIR = {
   9: l('Black trades the knight to blunt your attack and open the e-file.', 'Las negras cambian el caballo para embotar tu ataque y abrir la columna e.'),
   11: l('Black develops and prepares …Nf6, but the e-file is dangerous.', 'Las negras desarrollan y preparan …Cf6, pero la columna e es peligrosa.'),
   13: l('Black challenges the e-file and eyes …Bg4.', 'Las negras desafían la columna e y miran …Ag4.'),
-  15: l('Black pins the f3 knight and prepares …Be6.', 'Las negras clavan el caballo de f3 y preparan …Ae6.'),
+  15: l('Bf5 develops the bishop outside the pawn chain — the Caro pride.', 'Af5 desarrolla el alfil fuera de la cadena de peones: el orgullo de la Caro.'),
   17: l('Black blocks the e-file and challenges the e5 knight.', 'Las negras bloquean la columna e y desafían al caballo de e5.'),
 }
 
-const D4 = 'e4 c6 Nf3 d5 Nc3 d4 Ne2 c5 c3 Nc6 cxd4 cxd4 Qa4 Qd6 Nexd4 e6'
+const D4 = 'e4 c6 Nf3 d5 Nc3 d4 Ne2 c5 c3 Nc6 cxd4 cxd4 Qa4 Bd7 Nexd4 a6'
 const D4_NOTES = {
   0: l('e4: the start never changes.', 'e4: el inicio nunca cambia.'),
   2: l('Develop the knight and keep the centre flexible.', 'Desarrolla el caballo y mantén el centro flexible.'),
@@ -75,8 +75,8 @@ const D4_THEIR = {
   7: l('Black supports d4 and prepares …Nc6 to pile up on the pawn.', 'Las negras apoyan d4 y preparan …Cc6 para acumular presión sobre el peón.'),
   9: l('Black defends d4 and develops, inviting you to take.', 'Las negras defienden d4 y desarrollan, invitándote a tomar.'),
   11: l('Black trades on d4, leaving the pawn isolated but active.', 'Las negras cambian en d4 y dejan el peón aislado pero activo.'),
-  13: l('Black defends d4 with the queen and eyes b2.', 'Las negras defienden d4 con la dama y miran b2.'),
-  15: l('Black opens the bishop and prepares to castle.', 'Las negras abren el alfil y preparan el enroque.'),
+  13: l('Bd7 develops and guards the d4 pawn indirectly.', 'Ad7 desarrolla y guarda indirectamente el peón de d4.'),
+  15: l('a6 gains space and eyes b5.', 'a6 gana espacio y mira b5.'),
 }
 
 const BF5 = 'e4 c6 Nf3 d5 Nc3 dxe4 Nxe4 Bf5 Ng3 Bg6 h4 h6 Ne5 Bh7 Qh5 g6'

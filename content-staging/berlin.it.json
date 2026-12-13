@@ -1,176 +1,176 @@
 {
-  "lessons": {
-    "berlin-setup": {
-      "title": "Costruisci il Muro di Berlino",
-      "intro": "Gioca la Berlino a mano: contraattacca e4, accetta il finale senza dame, e impara le due importanti varianti anti-finale che il Bianco usa per evitarlo.",
-      "steps": [
-        "Questo è il finale del Muro di Berlino, niente dame, pedoni c doppiati.",
-        "Gioca il Muro di Berlino contro la linea principale 5.d4.",
-        "Ora a memoria. Stesso contrattacco, stesso finale senza dame, niente frecce.",
-        "Il Bianco sceglie 5.Te1 per evitare il finale.",
-        "La Berlino Aperta a memoria, indietreggia, blocca la colonna, scambia.",
-        "Il Bianco gioca 4.d4 subito.",
-        "Hai costruito la Berlino in tre modi."
-      ],
-      "notes": {
-        "1": {
-          "1": "Incontra e4 al centro. La Berlino inizia con simmetria classica, non con difesa passiva.",
-          "3": "Sviluppa e difendi e5. Il cavallo dà anche al Bianco il bersaglio Ruy Lopez in c6.",
-          "5": "Contraattacca e4 subito. Questa è la Berlino: interroghi il centro del Bianco invece di spendere una mossa in …a6.",
-          "7": "Prendi il pedone. Il Bianco ha arroccato, quindi l’inchiodatura sulla colonna e è gestibile e il centro deve provarsi.",
-          "9": "Indietreggia in d6 con tempo sull’alfiere. Non catturare in d4 e inchiodare il tuo stesso cavallo contro il re.",
-          "11": "Ricattura verso il centro. Accetti pedoni c doppiati e mantieni la coppia di alfieri come compensazione a lungo termine.",
-          "13": "Centralizza il cavallo in f5. Controlla case chiave e mantiene il pedone e5 del Bianco sotto osservazione.",
-          "15": "Ricattura con il re. Perdere l’arrocco è sicuro qui perché le dame hanno appena lasciato la scacchiera.",
-          "17": "Sviluppa l’alfiere e prepara la rotta del re. Il finale è un concorso di manovre, non una corsa al matto."
-        },
-        "2": {
-          "1": "Incontra e4 al centro. La Berlino inizia con simmetria classica, non con difesa passiva.",
-          "3": "Sviluppa e difendi e5. Il cavallo dà anche al Bianco il bersaglio Ruy Lopez in c6.",
-          "5": "Contraattacca e4 subito. Questa è la Berlino: interroghi il centro del Bianco invece di spendere una mossa in …a6.",
-          "7": "Prendi il pedone. Il Bianco ha arroccato, quindi l’inchiodatura sulla colonna e è gestibile e il centro deve provarsi.",
-          "9": "Indietreggia in d6 con tempo sull’alfiere. Non catturare in d4 e inchiodare il tuo stesso cavallo contro il re.",
-          "11": "Ricattura verso il centro. Accetti pedoni c doppiati e mantieni la coppia di alfieri come compensazione a lungo termine.",
-          "13": "Centralizza il cavallo in f5. Controlla case chiave e mantiene il pedone e5 del Bianco sotto osservazione.",
-          "15": "Ricattura con il re. Perdere l’arrocco è sicuro qui perché le dame hanno appena lasciato la scacchiera.",
-          "17": "Sviluppa l’alfiere e prepara la rotta del re. Il finale è un concorso di manovre, non una corsa al matto."
-        },
-        "3": {
-          "1": "Prendi prima il centro. La Berlino inizia ancora con sviluppo classico.",
-          "3": "Difendi e5 mentre sviluppi il cavallo di donna.",
-          "5": "Attacca e4 prima che il Bianco possa proteggerlo comodamente.",
-          "7": "Accetta il pedone. La Berlino Aperta chiede al Bianco di provare che la colonna e conta più del centro.",
-          "9": "Ritira il cavallo esposto. Attacca l’alfiere e tiene il tuo re fuori da inchiodature durature.",
-          "11": "Blocca la colonna e e finisci la corazza di re. La sicurezza viene prima del recuperare materiale.",
-          "13": "Cattura il cavallo quando viene offerto. Semplifichi mentre la torre bianca occupa la colonna aperta.",
-          "15": "Arrocca fuori dall’inchiodatura. Il re lascia la colonna prima che il Bianco possa costruirvi pressione.",
-          "17": "Attacca la torre con …Af6. Il Nero è pienamente sviluppato e non deve più difendere passivamente."
-        },
-        "4": {
-          "1": "Prendi prima il centro. La Berlino inizia ancora con sviluppo classico.",
-          "3": "Difendi e5 mentre sviluppi il cavallo di donna.",
-          "5": "Attacca e4 prima che il Bianco possa proteggerlo comodamente.",
-          "7": "Accetta il pedone. La Berlino Aperta chiede al Bianco di provare che la colonna e conta più del centro.",
-          "9": "Ritira il cavallo esposto. Attacca l’alfiere e tiene il tuo re fuori da inchiodature durature.",
-          "11": "Blocca la colonna e e finisci la corazza di re. La sicurezza viene prima del recuperare materiale.",
-          "13": "Cattura il cavallo quando viene offerto. Semplifichi mentre la torre bianca occupa la colonna aperta.",
-          "15": "Arrocca fuori dall’inchiodatura. Il re lascia la colonna prima che il Bianco possa costruirvi pressione.",
-          "17": "Attacca la torre con …Af6. Il Nero è pienamente sviluppato e non deve più difendere passivamente."
-        },
-        "5": {
-          "1": "Incontra e4 simmetricamente. La variante d4 immediata inizia ancora con il centro classico.",
-          "3": "Sviluppa e difendi e5 prima che il Bianco acceleri la lotta centrale.",
-          "5": "Attacca e4. Anche quando il Bianco sceglie un d4 immediato, il cavallo berlinese è il tuo contrattacco.",
-          "7": "Cattura il pedone d4 con il cavallo. Questo contrattacco tattico è la risposta raccomandata da Roiz.",
-          "9": "Gioca …c6 prima di ricatturare. L’alfiere viene attaccato per primo, così il Bianco non può semplicemente tenere il pezzo extra.",
-          "11": "Ora ricattura in d4. Il materiale è pari e la tua massa centrale di pedoni diventa la nuova domanda.",
-          "13": "Replica con …d5. Il pedone attacca l’alfiere e impedisce al Bianco di consolidare il centro.",
-          "15": "Ricattura con il pedone c e mantieni due pedoni centrali connessi.",
-          "17": "Sviluppa l’alfiere così il re può finalmente lasciare il centro.",
-          "19": "Arrocca. I tuoi pedoni centrali sono ampi, ma il re deve essere sicuro prima che avanzino oltre."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Il Bianco rivendica il centro e apre le linee per donna e alfiere; la tua risposta deve condividere subito il centro.",
-          "2": "Il Bianco si sviluppa e attacca e5, così il tuo cavallo difende il pedone mentre si sviluppa.",
-          "4": "L’alfiere Ruy Lopez pressa c6 e indirettamente e5; la Berlino ignora la minaccia e contraattacca e4.",
-          "6": "Il Bianco arrocca e lascia e4 en prise, invitando la Berlino Aperta invece di difendere passivamente.",
-          "8": "Il Bianco sfida il cavallo e apre il centro; …Cd6 tiene il pezzo al sicuro senza cadere nell’inchiodatura sulla colonna e.",
-          "10": "Il Bianco scambia alfiere per cavallo per danneggiare la tua struttura di donna; in cambio ricevi la coppia di alfieri.",
-          "12": "Il Bianco riconquista il pedone centrale e fissa un cuneo che conquista spazio in e5.",
-          "14": "Il Bianco forza lo scambio di dame. Il punto è strutturale: il tuo re perde l’arrocco, non la vita.",
-          "16": "Il Bianco si sviluppa verso il centro e prepara pressione di torre; il tuo alfiere lascia finalmente la sua casa originale."
-        },
-        "2": {
-          "0": "Il Bianco rivendica il centro e apre le linee per donna e alfiere; la tua risposta deve condividere subito il centro.",
-          "2": "Il Bianco si sviluppa e attacca e5, così il tuo cavallo difende il pedone mentre si sviluppa.",
-          "4": "L’alfiere Ruy Lopez pressa c6 e indirettamente e5; la Berlino ignora la minaccia e contraattacca e4.",
-          "6": "Il Bianco arrocca e lascia e4 en prise, invitando la Berlino Aperta invece di difendere passivamente.",
-          "8": "Il Bianco sfida il cavallo e apre il centro; …Cd6 tiene il pezzo al sicuro senza cadere nell’inchiodatura sulla colonna e.",
-          "10": "Il Bianco scambia alfiere per cavallo per danneggiare la tua struttura di donna; in cambio ricevi la coppia di alfieri.",
-          "12": "Il Bianco riconquista il pedone centrale e fissa un cuneo che conquista spazio in e5.",
-          "14": "Il Bianco forza lo scambio di dame. Il punto è strutturale: il tuo re perde l’arrocco, non la vita.",
-          "16": "Il Bianco si sviluppa verso il centro e prepara pressione di torre; il tuo alfiere lascia finalmente la sua casa originale."
-        },
-        "3": {
-          "0": "Il Bianco prende spazio centrale; la tua risposta deve sfidarlo immediatamente.",
-          "2": "Il Bianco attacca e5 e sviluppa il cavallo di re.",
-          "4": "Il Bianco usa l’inchiodatura Ruy Lopez, ma il tuo cavallo attacca ancora e4.",
-          "6": "Il Bianco arrocca e invita la cattura su e4.",
-          "8": "Il Bianco sceglie Te1 per evitare il finale e mettere pressione immediata sul cavallo esposto.",
-          "10": "Il Bianco vince il pedone e5 e apre la colonna contro il tuo re; …Ae7 blocca la tattica.",
-          "12": "Il Bianco preserva l’alfiere ritirandolo a casa, concedendo tempo per tenere il pezzo.",
-          "14": "Il Bianco ricattura con la torre e la centralizza, ma la torre può diventare un bersaglio.",
-          "16": "Il Bianco rivendica il centro con d4; il tuo alfiere usa subito il nuovo bersaglio in e5."
-        },
-        "4": {
-          "0": "Il Bianco prende spazio centrale; la tua risposta deve sfidarlo immediatamente.",
-          "2": "Il Bianco attacca e5 e sviluppa il cavallo di re.",
-          "4": "Il Bianco usa l’inchiodatura Ruy Lopez, ma il tuo cavallo attacca ancora e4.",
-          "6": "Il Bianco arrocca e invita la cattura su e4.",
-          "8": "Il Bianco sceglie Te1 per evitare il finale e mettere pressione immediata sul cavallo esposto.",
-          "10": "Il Bianco vince il pedone e5 e apre la colonna contro il tuo re; …Ae7 blocca la tattica.",
-          "12": "Il Bianco preserva l’alfiere ritirandolo a casa, concedendo tempo per tenere il pezzo.",
-          "14": "Il Bianco ricattura con la torre e la centralizza, ma la torre può diventare un bersaglio.",
-          "16": "Il Bianco rivendica il centro con d4; il tuo alfiere usa subito il nuovo bersaglio in e5."
-        },
-        "5": {
-          "0": "Il Bianco prende il centro e chiede come risponderai.",
-          "2": "Il Bianco si sviluppa attaccando e5.",
-          "4": "Il Bianco inchioda il difensore di e5 con l’alfiere Ruy Lopez.",
-          "6": "Il Bianco gioca d4 subito, sperando che l’apertura diventi un esercizio di arraffamento di pedoni.",
-          "8": "Il Bianco cattura il tuo cavallo e si aspetta di restare un pezzo avanti; …c6 attacca l’alfiere prima che fugga.",
-          "10": "Il Bianco salva l’alfiere attivamente, ma deve sorvegliare il cavallo in d4 e la tensione centrale.",
-          "12": "Il Bianco arrocca prima di risolvere il centro; il tuo contrattacco …d5 arriva subito.",
-          "14": "Il Bianco scambia in d5 per ridurre la massa centrale.",
-          "16": "Il Bianco ritira l’alfiere e lo preserva, concedendoti un ampio centro.",
-          "18": "Il Bianco usa la colonna e prima che tu arrocci; finisci lo sviluppo senza farti prendere dal panico."
-        }
-      }
+ "lessons": {
+  "berlin-setup": {
+   "title": "Costruisci il Muro di Berlino",
+   "intro": "Gioca la Berlino a mano: contraattacca e4, accetta il finale senza dame, e impara le due importanti varianti anti-finale che il Bianco usa per evitarlo.",
+   "steps": [
+    "Questo è il finale del Muro di Berlino, niente dame, pedoni c doppiati.",
+    "Gioca il Muro di Berlino contro la linea principale 5.d4.",
+    "Ora a memoria. Stesso contrattacco, stesso finale senza dame, niente frecce.",
+    "Il Bianco sceglie 5.Te1 per evitare il finale.",
+    "La Berlino Aperta a memoria, indietreggia, blocca la colonna, scambia.",
+    "Il Bianco gioca 4.d4 subito.",
+    "Hai costruito la Berlino in tre modi."
+   ],
+   "notes": {
+    "1": {
+     "1": "Incontra e4 al centro. La Berlino inizia con simmetria classica, non con difesa passiva.",
+     "3": "Sviluppa e difendi e5. Il cavallo dà anche al Bianco il bersaglio Ruy Lopez in c6.",
+     "5": "Contraattacca e4 subito. Questa è la Berlino: interroghi il centro del Bianco invece di spendere una mossa in …a6.",
+     "7": "Prendi il pedone. Il Bianco ha arroccato, quindi l’inchiodatura sulla colonna e è gestibile e il centro deve provarsi.",
+     "9": "Indietreggia in d6 con tempo sull’alfiere. Non catturare in d4 e inchiodare il tuo stesso cavallo contro il re.",
+     "11": "Ricattura verso il centro. Accetti pedoni c doppiati e mantieni la coppia di alfieri come compensazione a lungo termine.",
+     "13": "Centralizza il cavallo in f5. Controlla case chiave e mantiene il pedone e5 del Bianco sotto osservazione.",
+     "15": "Ricattura con il re. Perdere l’arrocco è sicuro qui perché le dame hanno appena lasciato la scacchiera.",
+     "17": "Sviluppa l’alfiere e prepara la rotta del re. Il finale è un concorso di manovre, non una corsa al matto."
     },
-    "berlin-1": {
-      "title": "Tieni il finale berlinese",
-      "intro": "Il Muro non è un trucco. È una struttura di finale: comprendi la coppia di alfieri, le rotte del re, la ritegnatezza di re e la liberatoria rottura …c5.",
-      "steps": [
-        "Gli atout del Bianco sono visibili, il cuneo e5.",
-        "Scegli la calma mossa di re.",
-        "Trattieni ora la maggioranza di re.",
-        "I pedoni c doppiati non sono legno morto.",
-        "Usa la rottura nascosta nei pedoni doppiati.",
-        "…c5! è il motivo per cui il pedone c6 conta."
-      ],
-      "why": {
-        "1": "…Re8! è il punto della variante: il re si sposta senza concedere il centro. Mosse di panico o difesa passiva aiutano solo il Bianco a collegare la pressione di torre con Cc3 e Af4.",
-        "2": "…h5! è una mossa strutturale, non un riflesso indebolente. Rende g4 più difficile, fissa il controllo delle case scure e dà al Nero tempo di coordinare gli alfieri prima che la tempesta di pedoni esista.",
-        "4": "…c5! è il motivo per cui il pedone c6 conta."
-      }
+    "2": {
+     "1": "Incontra e4 al centro. La Berlino inizia con simmetria classica, non con difesa passiva.",
+     "3": "Sviluppa e difendi e5. Il cavallo dà anche al Bianco il bersaglio Ruy Lopez in c6.",
+     "5": "Contraattacca e4 subito. Questa è la Berlino: interroghi il centro del Bianco invece di spendere una mossa in …a6.",
+     "7": "Prendi il pedone. Il Bianco ha arroccato, quindi l’inchiodatura sulla colonna e è gestibile e il centro deve provarsi.",
+     "9": "Indietreggia in d6 con tempo sull’alfiere. Non catturare in d4 e inchiodare il tuo stesso cavallo contro il re.",
+     "11": "Ricattura verso il centro. Accetti pedoni c doppiati e mantieni la coppia di alfieri come compensazione a lungo termine.",
+     "13": "Centralizza il cavallo in f5. Controlla case chiave e mantiene il pedone e5 del Bianco sotto osservazione.",
+     "15": "Ricattura con il re. Perdere l’arrocco è sicuro qui perché le dame hanno appena lasciato la scacchiera.",
+     "17": "Sviluppa l’alfiere e prepara la rotta del re. Il finale è un concorso di manovre, non una corsa al matto."
     },
-    "berlin-2": {
-      "title": "Trappole berlinesi e confutazioni tattiche",
-      "intro": "La Berlino è solida, non sdentata. Questi motivi Roiz puniscono l’avidità di ordine di mosse del Bianco: il prematuro dxe5, la sortita di donna De2, e una torre che sale troppo in profondità di donna.",
-      "steps": [
-        "Dopo 6.dxe5 Cxb5 7.a4 d6 8.Te1?",
-        "Sfrutta il prematuro Te1. Vinci pulitamente il pedone e5.",
-        "La 5.De2 del Bianco attacca il cavallo difendendo e4.",
-        "Ritira il cavallo, poi colpisci la donna bianca dopo Cxe5.",
-        "Trova la casa che ignora la minaccia e invade l’accampamento.",
-        "La torre bianca ha raggiunto a7 nel finale del Muro, ma attività non è sicurezza.",
-        "Metti all’angolo la torre a7.",
-        "…Rd7! prima migliora il re e copre la settima traversa."
-      ],
-      "why": {
-        "1": "…Cbd4! attacca il cavallo in f3. Se il Bianco cambia, …dxe5 elimina il pedone avanzato con il pedone d.",
-        "3": "…Cg5!? mantiene attivo il pezzo. Dopo Cxe5, …Cd4! attacca la donna e costringe il Bianco a spendere un altro tempo; il Nero recupera il pedone con sviluppo e influenza centrale.",
-        "4": "…Cc2! è il punto tattico. Il cavallo non può essere cacciato dal pedone che ha appena scavalcato, attacca la torre a1, e lascia donna e alfiere bianchi male coordinati.",
-        "6": "…Rd7! prima migliora il re e copre la settima traversa. Dopo una mossa neutra come Cc3, …Rc8 chiude l'angolo."
-      }
+    "3": {
+     "1": "Prendi prima il centro. La Berlino inizia ancora con sviluppo classico.",
+     "3": "Difendi e5 mentre sviluppi il cavallo di donna.",
+     "5": "Attacca e4 prima che il Bianco possa proteggerlo comodamente.",
+     "7": "Accetta il pedone. La Berlino Aperta chiede al Bianco di provare che la colonna e conta più del centro.",
+     "9": "Ritira il cavallo esposto. Attacca l’alfiere e tiene il tuo re fuori da inchiodature durature.",
+     "11": "Blocca la colonna e e finisci la corazza di re. La sicurezza viene prima del recuperare materiale.",
+     "13": "Cattura il cavallo quando viene offerto. Semplifichi mentre la torre bianca occupa la colonna aperta.",
+     "15": "Arrocca fuori dall’inchiodatura. Il re lascia la colonna prima che il Bianco possa costruirvi pressione.",
+     "17": "Attacca la torre con …Af6. Il Nero è pienamente sviluppato e non deve più difendere passivamente."
+    },
+    "4": {
+     "1": "Prendi prima il centro. La Berlino inizia ancora con sviluppo classico.",
+     "3": "Difendi e5 mentre sviluppi il cavallo di donna.",
+     "5": "Attacca e4 prima che il Bianco possa proteggerlo comodamente.",
+     "7": "Accetta il pedone. La Berlino Aperta chiede al Bianco di provare che la colonna e conta più del centro.",
+     "9": "Ritira il cavallo esposto. Attacca l’alfiere e tiene il tuo re fuori da inchiodature durature.",
+     "11": "Blocca la colonna e e finisci la corazza di re. La sicurezza viene prima del recuperare materiale.",
+     "13": "Cattura il cavallo quando viene offerto. Semplifichi mentre la torre bianca occupa la colonna aperta.",
+     "15": "Arrocca fuori dall’inchiodatura. Il re lascia la colonna prima che il Bianco possa costruirvi pressione.",
+     "17": "Attacca la torre con …Af6. Il Nero è pienamente sviluppato e non deve più difendere passivamente."
+    },
+    "5": {
+     "1": "Incontra e4 simmetricamente. La variante d4 immediata inizia ancora con il centro classico.",
+     "3": "Sviluppa e difendi e5 prima che il Bianco acceleri la lotta centrale.",
+     "5": "Attacca e4. Anche quando il Bianco sceglie un d4 immediato, il cavallo berlinese è il tuo contrattacco.",
+     "7": "Cattura il pedone d4 con il cavallo. Questo contrattacco tattico è la risposta raccomandata da Roiz.",
+     "9": "Gioca …c6 prima di ricatturare. L’alfiere viene attaccato per primo, così il Bianco non può semplicemente tenere il pezzo extra.",
+     "11": "Ora ricattura in d4. Il materiale è pari e la tua massa centrale di pedoni diventa la nuova domanda.",
+     "13": "b5 guadagna spazio sul lato di donna prima del lungo arrocco bianco.",
+     "15": "d5! colpisce il pedone centrale — la coppia avanza.",
+     "17": "Dxd5 riprende — le donne escono e la ripresa di re segue.",
+     "19": "Cxd5 vince la donna — il patto berlinese paga: senza donne, solido e sicuro."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "0": "Il Bianco rivendica il centro e apre le linee per donna e alfiere; la tua risposta deve condividere subito il centro.",
+     "2": "Il Bianco si sviluppa e attacca e5, così il tuo cavallo difende il pedone mentre si sviluppa.",
+     "4": "L’alfiere Ruy Lopez pressa c6 e indirettamente e5; la Berlino ignora la minaccia e contraattacca e4.",
+     "6": "Il Bianco arrocca e lascia e4 en prise, invitando la Berlino Aperta invece di difendere passivamente.",
+     "8": "Il Bianco sfida il cavallo e apre il centro; …Cd6 tiene il pezzo al sicuro senza cadere nell’inchiodatura sulla colonna e.",
+     "10": "Il Bianco scambia alfiere per cavallo per danneggiare la tua struttura di donna; in cambio ricevi la coppia di alfieri.",
+     "12": "Il Bianco riconquista il pedone centrale e fissa un cuneo che conquista spazio in e5.",
+     "14": "Il Bianco forza lo scambio di dame. Il punto è strutturale: il tuo re perde l’arrocco, non la vita.",
+     "16": "Il Bianco si sviluppa verso il centro e prepara pressione di torre; il tuo alfiere lascia finalmente la sua casa originale."
+    },
+    "2": {
+     "0": "Il Bianco rivendica il centro e apre le linee per donna e alfiere; la tua risposta deve condividere subito il centro.",
+     "2": "Il Bianco si sviluppa e attacca e5, così il tuo cavallo difende il pedone mentre si sviluppa.",
+     "4": "L’alfiere Ruy Lopez pressa c6 e indirettamente e5; la Berlino ignora la minaccia e contraattacca e4.",
+     "6": "Il Bianco arrocca e lascia e4 en prise, invitando la Berlino Aperta invece di difendere passivamente.",
+     "8": "Il Bianco sfida il cavallo e apre il centro; …Cd6 tiene il pezzo al sicuro senza cadere nell’inchiodatura sulla colonna e.",
+     "10": "Il Bianco scambia alfiere per cavallo per danneggiare la tua struttura di donna; in cambio ricevi la coppia di alfieri.",
+     "12": "Il Bianco riconquista il pedone centrale e fissa un cuneo che conquista spazio in e5.",
+     "14": "Il Bianco forza lo scambio di dame. Il punto è strutturale: il tuo re perde l’arrocco, non la vita.",
+     "16": "Il Bianco si sviluppa verso il centro e prepara pressione di torre; il tuo alfiere lascia finalmente la sua casa originale."
+    },
+    "3": {
+     "0": "Il Bianco prende spazio centrale; la tua risposta deve sfidarlo immediatamente.",
+     "2": "Il Bianco attacca e5 e sviluppa il cavallo di re.",
+     "4": "Il Bianco usa l’inchiodatura Ruy Lopez, ma il tuo cavallo attacca ancora e4.",
+     "6": "Il Bianco arrocca e invita la cattura su e4.",
+     "8": "Il Bianco sceglie Te1 per evitare il finale e mettere pressione immediata sul cavallo esposto.",
+     "10": "Il Bianco vince il pedone e5 e apre la colonna contro il tuo re; …Ae7 blocca la tattica.",
+     "12": "Il Bianco preserva l’alfiere ritirandolo a casa, concedendo tempo per tenere il pezzo.",
+     "14": "Il Bianco ricattura con la torre e la centralizza, ma la torre può diventare un bersaglio.",
+     "16": "Il Bianco rivendica il centro con d4; il tuo alfiere usa subito il nuovo bersaglio in e5."
+    },
+    "4": {
+     "0": "Il Bianco prende spazio centrale; la tua risposta deve sfidarlo immediatamente.",
+     "2": "Il Bianco attacca e5 e sviluppa il cavallo di re.",
+     "4": "Il Bianco usa l’inchiodatura Ruy Lopez, ma il tuo cavallo attacca ancora e4.",
+     "6": "Il Bianco arrocca e invita la cattura su e4.",
+     "8": "Il Bianco sceglie Te1 per evitare il finale e mettere pressione immediata sul cavallo esposto.",
+     "10": "Il Bianco vince il pedone e5 e apre la colonna contro il tuo re; …Ae7 blocca la tattica.",
+     "12": "Il Bianco preserva l’alfiere ritirandolo a casa, concedendo tempo per tenere il pezzo.",
+     "14": "Il Bianco ricattura con la torre e la centralizza, ma la torre può diventare un bersaglio.",
+     "16": "Il Bianco rivendica il centro con d4; il tuo alfiere usa subito il nuovo bersaglio in e5."
+    },
+    "5": {
+     "0": "Il Bianco prende il centro e chiede come risponderai.",
+     "2": "Il Bianco si sviluppa attaccando e5.",
+     "4": "Il Bianco inchioda il difensore di e5 con l’alfiere Ruy Lopez.",
+     "6": "Il Bianco gioca d4 subito, sperando che l’apertura diventi un esercizio di arraffamento di pedoni.",
+     "8": "Il Bianco cattura il tuo cavallo e si aspetta di restare un pezzo avanti; …c6 attacca l’alfiere prima che fugga.",
+     "10": "Il Bianco salva l’alfiere attivamente, ma deve sorvegliare il cavallo in d4 e la tensione centrale.",
+     "12": "Dd4 prende il pedone — la donna bianca fa un'incursione prima di arroccare.",
+     "14": "Ad3 si sviluppa verso h7 — il centro resta teso.",
+     "16": "exd5 apre il centro — segue la tua ripresa …Dxd5.",
+     "18": "Dxd5 prende la tua donna — Cxd5 sigilla il patto."
+    }
+   }
   },
-  "systems": {
-    "berlin": {
-      "name": "Difesa Berlin",
-      "tagline": "Rinuncia all’arrocco, tieni gli alfieri, tieni il muro"
-    }
+  "berlin-1": {
+   "title": "Tieni il finale berlinese",
+   "intro": "Il Muro non è un trucco. È una struttura di finale: comprendi la coppia di alfieri, le rotte del re, la ritegnatezza di re e la liberatoria rottura …c5.",
+   "steps": [
+    "Gli atout del Bianco sono visibili, il cuneo e5.",
+    "Scegli la calma mossa di re.",
+    "Trattieni ora la maggioranza di re.",
+    "I pedoni c doppiati non sono legno morto.",
+    "Usa la rottura nascosta nei pedoni doppiati.",
+    "…c5! è il motivo per cui il pedone c6 conta."
+   ],
+   "why": {
+    "1": "…Re8! è il punto della variante: il re si sposta senza concedere il centro. Mosse di panico o difesa passiva aiutano solo il Bianco a collegare la pressione di torre con Cc3 e Af4.",
+    "2": "…h5! è una mossa strutturale, non un riflesso indebolente. Rende g4 più difficile, fissa il controllo delle case scure e dà al Nero tempo di coordinare gli alfieri prima che la tempesta di pedoni esista.",
+    "4": "…c5! è il motivo per cui il pedone c6 conta."
+   }
+  },
+  "berlin-2": {
+   "title": "Trappole berlinesi e confutazioni tattiche",
+   "intro": "La Berlino è solida, non sdentata. Questi motivi Roiz puniscono l’avidità di ordine di mosse del Bianco: il prematuro dxe5, la sortita di donna De2, e una torre che sale troppo in profondità di donna.",
+   "steps": [
+    "Dopo 6.dxe5 Cxb5 7.a4 d6 8.Te1?",
+    "Sfrutta il prematuro Te1. Vinci pulitamente il pedone e5.",
+    "La 5.De2 del Bianco attacca il cavallo difendendo e4.",
+    "Ritira il cavallo, poi colpisci la donna bianca dopo Cxe5.",
+    "Trova la casa che ignora la minaccia e invade l’accampamento.",
+    "La torre bianca ha raggiunto a7 nel finale del Muro, ma attività non è sicurezza.",
+    "Metti all’angolo la torre a7.",
+    "…Rd7! prima migliora il re e copre la settima traversa."
+   ],
+   "why": {
+    "1": "…Cbd4! attacca il cavallo in f3. Se il Bianco cambia, …dxe5 elimina il pedone avanzato con il pedone d.",
+    "3": "…Cg5!? mantiene attivo il pezzo. Dopo Cxe5, …Cd4! attacca la donna e costringe il Bianco a spendere un altro tempo; il Nero recupera il pedone con sviluppo e influenza centrale.",
+    "4": "…Cc2! è il punto tattico. Il cavallo non può essere cacciato dal pedone che ha appena scavalcato, attacca la torre a1, e lascia donna e alfiere bianchi male coordinati.",
+    "6": "…Rd7! prima migliora il re e copre la settima traversa. Dopo una mossa neutra come Cc3, …Rc8 chiude l'angolo."
+   }
   }
+ },
+ "systems": {
+  "berlin": {
+   "name": "Difesa Berlin",
+   "tagline": "Rinuncia all’arrocco, tieni gli alfieri, tieni il muro"
+  }
+ }
 }

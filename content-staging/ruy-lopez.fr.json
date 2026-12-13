@@ -1,186 +1,186 @@
 {
-  "lessons": {
-    "ruy-lopez-setup": {
-      "title": "Construisez la Ruy Lopez dès le premier coup",
-      "intro": "Ne vous contentez pas de reconnaître l’Espagnole : jouez-la. Construisez la ligne principale fermée à la main, puis répétez-la contre la rupture centrale, le Schliemann et la Défense Classique.",
-      "steps": [
-        "Voici la position Espagnole Fermée, fou préservé en b3, tour derrière e4, roi en sécurité.",
-        "Jouez la ligne Morphy de la Défense Fermée contre.",
-        "Maintenant reconstruisez l’Espagnole Fermée de mémoire.",
-        "Les Noirs permettent la rupture centrale précoce.",
-        "Répétez de mémoire la rupture centrale aux couleurs de Marshall.",
-        "Les Noirs offrent le Gambit Schliemann.",
-        "Les Noirs choisissent la Classique …Fc5.",
-        "Vous avez reconstruit l’Espagnole contre quatre réponses différentes."
-      ],
-      "notes": {
-        "1": {
-          "0": "e4 revendique le centre et ouvre des lignes pour le fou qui deviendra espagnol.",
-          "2": "Cf3 développe et attaque e5 immédiatement. La Ruy Lopez commence par questionner le centre des Noirs.",
-          "4": "Fb5 cloue le défenseur de e5. Vous ne gagnez pas encore un pion ; vous accumulez de la pression.",
-          "6": "Fa4 garde le clouage en vie. N’échangez pas le fou juste parce que les Noirs lui ont posé une question.",
-          "8": "Roquez avant d’ouvrir le centre. L’étranglement espagnol fonctionne parce que votre roi est d’abord en sécurité.",
-          "10": "Te1 renforce e4 et attend sur la colonne e. Maintenant c3 et d4 peuvent être préparés sans perdre le centre.",
-          "12": "Fb3 préserve le fou. Il quitte le clouage un instant, mais garde la longue diagonale et l’étranglement en vie."
-        },
-        "2": {
-          "0": "e4 revendique le centre et ouvre des lignes pour le fou qui deviendra espagnol.",
-          "2": "Cf3 développe et attaque e5 immédiatement. La Ruy Lopez commence par questionner le centre des Noirs.",
-          "4": "Fb5 cloue le défenseur de e5. Vous ne gagnez pas encore un pion ; vous accumulez de la pression.",
-          "6": "Fa4 garde le clouage en vie. N’échangez pas le fou juste parce que les Noirs lui ont posé une question.",
-          "8": "Roquez avant d’ouvrir le centre. L’étranglement espagnol fonctionne parce que votre roi est d’abord en sécurité.",
-          "10": "Te1 renforce e4 et attend sur la colonne e. Maintenant c3 et d4 peuvent être préparés sans perdre le centre.",
-          "12": "Fb3 préserve le fou. Il quitte le clouage un instant, mais garde la longue diagonale et l’étranglement en vie."
-        },
-        "3": {
-          "0": "e4 revendique le centre en premier.",
-          "2": "Cf3 développe tout en attaquant e5.",
-          "4": "Fb5 cloue le défenseur du pion central.",
-          "6": "Fa4 garde le fou et la pression.",
-          "8": "Roquez d’abord, puis frappez. L’ordre Marshall garde la rupture centrale honnête.",
-          "10": "d4 frappe immédiatement. Vous offrez une tension centrale, et parfois un pion, pour des lignes ouvertes et de la vitesse.",
-          "12": "Te1 centralise la tour et renforce e4. La colonne ouverte compte plus que le pion en d4.",
-          "14": "Fb3 préserve encore le fou espagnol, visant toujours le côté roi des Noirs.",
-          "16": "c3 mine le pion avancé au lieu de le chasser avec la dame. Obligez les Noirs à prouver le pion supplémentaire.",
-          "18": "Cxc3 recapture avec développement. Le cavalier atterrit au centre pendant que les Noirs ont encore besoin de temps pour se coordonner."
-        },
-        "4": {
-          "0": "e4 revendique le centre en premier.",
-          "2": "Cf3 développe tout en attaquant e5.",
-          "4": "Fb5 cloue le défenseur du pion central.",
-          "6": "Fa4 garde le fou et la pression.",
-          "8": "Roquez d’abord, puis frappez. L’ordre Marshall garde la rupture centrale honnête.",
-          "10": "d4 frappe immédiatement. Vous offrez une tension centrale, et parfois un pion, pour des lignes ouvertes et de la vitesse.",
-          "12": "Te1 centralise la tour et renforce e4. La colonne ouverte compte plus que le pion en d4.",
-          "14": "Fb3 préserve encore le fou espagnol, visant toujours le côté roi des Noirs.",
-          "16": "c3 mine le pion avancé au lieu de le chasser avec la dame. Obligez les Noirs à prouver le pion supplémentaire.",
-          "18": "Cxc3 recapture avec développement. Le cavalier atterrit au centre pendant que les Noirs ont encore besoin de temps pour se coordonner."
-        },
-        "5": {
-          "0": "e4 revendique le centre en premier.",
-          "2": "Cf3 développe tout en attaquant e5.",
-          "4": "Fb5 cloue toujours le défenseur de e5.",
-          "6": "Cc3 accueille le Schliemann calmement. Développez, gardez e4, et obligez les Noirs à prouver le sacrifice de pion.",
-          "8": "exf5 accepte le défi. L’abri du roi noir est maintenant définitivement relâché.",
-          "10": "Cd4 centralise le cavalier attaqué. Il frappe aussi c6 et empêche les pions centraux noirs de rouler librement.",
-          "12": "Fe2 termine la coque côté roi. Ne poursuivez pas le pion avancé avant que votre roi ne soit en sécurité.",
-          "14": "Roquez. Les Noirs ont de l’espace, mais le pion f manquant et le pion e surétendu sont des défauts à long terme."
-        },
-        "6": {
-          "0": "e4 revendique le centre en premier.",
-          "2": "Cf3 développe tout en attaquant e5.",
-          "4": "Fb5 garde la pression espagnole même quand les Noirs choisissent le fou Classique.",
-          "6": "c3 prépare d4. Contre un fou actif, prenez le centre avant qu’il ne devienne gênant.",
-          "8": "d4 est le but de la structure : gagnez de l’espace avec tempo pendant que les Noirs développent encore.",
-          "10": "cxd4 recapture vers le centre et garde intacte la large masse de pions.",
-          "12": "Cc3 bloque l’échec avec du développement. Ne paniquez pas à propos de e4 ; l’activité est la compensation.",
-          "14": "Roquez immédiatement. Le centre ouvert punit la cupidité des Noirs plus vite que toute chasse à la dame."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Les Noirs revendiquent un espace central égal, mais e5 devient une cible ; votre Cf3 l’attaque immédiatement.",
-          "3": "Les Noirs développent et défendent e5, mais le cavalier monte sur la case de clouage ; Fb5 l’utilise tout de suite.",
-          "5": "Les Noirs dépensent un tempo à demander au fou de décider, gagnant de l’espace mais affaiblissant légèrement l’aile dame ; Fa4 garde la tension.",
-          "7": "Les Noirs développent et attaquent e4, vous forçant à choisir un centre ; roquer d’abord garde toutes les options ouvertes.",
-          "9": "Les Noirs choisissent la solide Défense Fermée et préparent le roque, mais acceptent un fou légèrement passif ; Te1 renforce tranquillement e4.",
-          "11": "Les Noirs gagnent de l’espace à la dame et chassent le fou, mais créent des crochets en a6 et b5 ; Fb3 préserve simplement la pièce.",
-          "13": "Les Noirs renforcent e5 et complètent la coque, mais restent moins actifs ; votre prochain plan est c3 suivi de d4."
-        },
-        "2": {
-          "1": "Les Noirs revendiquent un espace central égal, mais e5 devient une cible ; votre Cf3 l’attaque immédiatement.",
-          "3": "Les Noirs développent et défendent e5, mais le cavalier monte sur la case de clouage ; Fb5 l’utilise tout de suite.",
-          "5": "Les Noirs dépensent un tempo à demander au fou de décider, gagnant de l’espace mais affaiblissant légèrement l’aile dame ; Fa4 garde la tension.",
-          "7": "Les Noirs développent et attaquent e4, vous forçant à choisir un centre ; roquer d’abord garde toutes les options ouvertes.",
-          "9": "Les Noirs choisissent la solide Défense Fermée et préparent le roque, mais acceptent un fou légèrement passif ; Te1 renforce tranquillement e4.",
-          "11": "Les Noirs gagnent de l’espace à la dame et chassent le fou, mais créent des crochets en a6 et b5 ; Fb3 préserve simplement la pièce.",
-          "13": "Les Noirs renforcent e5 et complètent la coque, mais restent moins actifs ; votre prochain plan est c3 suivi de d4."
-        },
-        "3": {
-          "1": "Les Noirs revendiquent un espace central égal, mais e5 devient une cible ; votre Cf3 l’attaque immédiatement.",
-          "3": "Les Noirs développent et défendent e5, mais le cavalier monte sur la case de clouage ; Fb5 l’utilise tout de suite.",
-          "5": "Les Noirs posent une question au fou et gagnent de l’espace à la dame ; Fa4 refuse de relâcher la pression.",
-          "7": "Les Noirs attaquent e4 avant le roque, donc votre d4 doit être une décision plutôt qu’une habitude.",
-          "9": "Les Noirs saisissent e4 avec le cavalier : le pion Marshall. Maintenant d4 riposte au centre.",
-          "11": "Les Noirs gagnent un pion et réduisent le centre, mais ouvrent des lignes avec un retard de développement ; le roque est votre réponse.",
-          "13": "Les Noirs développent vers la sécurité et gardent le pion supplémentaire, mais les pièces à la dame restent endormies ; Te1 augmente la pression centrale.",
-          "15": "Les Noirs renforcent e5 et préparent le roque, mais restent à l’étroit ; c3 attaque le pion qui essaie de tenir le centre.",
-          "17": "Les Noirs saisissent un second pion pour un moment, mais permettent à votre cavalier d’entrer au centre avec tempo.",
-          "19": "Les Noirs roquent enfin et gardent le matériel proche de l’équilibre, mais votre développement et vos cases centrales racontent la vraie histoire."
-        },
-        "4": {
-          "1": "Les Noirs revendiquent un espace central égal, mais e5 devient une cible ; votre Cf3 l’attaque immédiatement.",
-          "3": "Les Noirs développent et défendent e5, mais le cavalier monte sur la case de clouage ; Fb5 l’utilise tout de suite.",
-          "5": "Les Noirs posent une question au fou et gagnent de l’espace à la dame ; Fa4 refuse de relâcher la pression.",
-          "7": "Les Noirs attaquent e4 avant le roque, donc votre d4 doit être une décision plutôt qu’une habitude.",
-          "9": "Les Noirs saisissent e4 avec le cavalier : le pion Marshall. Maintenant d4 riposte au centre.",
-          "11": "Les Noirs gagnent un pion et réduisent le centre, mais ouvrent des lignes avec un retard de développement ; le roque est votre réponse.",
-          "13": "Les Noirs développent vers la sécurité et gardent le pion supplémentaire, mais les pièces à la dame restent endormies ; Te1 augmente la pression centrale.",
-          "15": "Les Noirs renforcent e5 et préparent le roque, mais restent à l’étroit ; c3 attaque le pion qui essaie de tenir le centre.",
-          "17": "Les Noirs saisissent un second pion pour un moment, mais permettent à votre cavalier d’entrer au centre avec tempo.",
-          "19": "Les Noirs roquent enfin et gardent le matériel proche de l’équilibre, mais votre développement et vos cases centrales racontent la vraie histoire."
-        },
-        "5": {
-          "1": "Les Noirs revendiquent un espace central égal, mais e5 devient une cible ; votre Cf3 l’attaque immédiatement.",
-          "3": "Les Noirs développent et défendent e5, mais le cavalier monte sur la case de clouage ; Fb5 l’utilise tout de suite.",
-          "5": "Le Schliemann attaque e4 et offre un pion pour des lignes ouvertes, mais affaiblit le roi noir ; Cc3 reste calme.",
-          "7": "Les Noirs développent et contre-attaquent e4 au lieu de défendre f5 ; exf5 accepte le dégât structurel.",
-          "9": "Les Noirs chassent votre cavalier et gagnent de l’espace, mais le pion e peut devenir surétendu ; Cd4 choisit la case centrale.",
-          "11": "Les Noirs développent activement vers f2 et le centre, pourtant laissent le roi manquer de couverture ; Fe2 prépare le roque.",
-          "13": "Les Noirs roquent avec un pion f manquant. Vous pouvez roquer aussi, puis attaquer le pion e avancé et le roi ouvert."
-        },
-        "6": {
-          "1": "Les Noirs revendiquent un espace central égal, mais e5 devient une cible ; votre Cf3 l’attaque immédiatement.",
-          "3": "Les Noirs développent et défendent e5, mais le cavalier monte sur la case de clouage ; Fb5 l’utilise tout de suite.",
-          "5": "Le fou Classique vise f2 et se développe activement, mais vous donne du temps pour c3 et d4.",
-          "7": "Les Noirs contre-attaquent e4 et développent, donc une défense passive donnerait l’initiative ; d4 riposte.",
-          "9": "Les Noirs relâchent la tension avant d’être étranglés, mais ouvrent la route à votre pion c ; recapturez au centre.",
-          "11": "Les Noirs donnent échec pour interrompre votre développement et traîner une pièce en c3 ; répondez en développant, pas en vous cachant.",
-          "13": "Les Noirs saisissent e4 et centralisent le cavalier, mais sont très en retard de développement ; roquez et utilisez le centre ouvert."
-        }
-      }
+ "lessons": {
+  "ruy-lopez-setup": {
+   "title": "Construisez la Ruy Lopez dès le premier coup",
+   "intro": "Ne vous contentez pas de reconnaître l’Espagnole : jouez-la. Construisez la ligne principale fermée à la main, puis répétez-la contre la rupture centrale, le Schliemann et la Défense Classique.",
+   "steps": [
+    "Voici la position Espagnole Fermée, fou préservé en b3, tour derrière e4, roi en sécurité.",
+    "Jouez la ligne Morphy de la Défense Fermée contre.",
+    "Maintenant reconstruisez l’Espagnole Fermée de mémoire.",
+    "Les Noirs permettent la rupture centrale précoce.",
+    "Répétez de mémoire la rupture centrale aux couleurs de Marshall.",
+    "Les Noirs offrent le Gambit Schliemann.",
+    "Les Noirs choisissent la Classique …Fc5.",
+    "Vous avez reconstruit l’Espagnole contre quatre réponses différentes."
+   ],
+   "notes": {
+    "1": {
+     "0": "e4 revendique le centre et ouvre des lignes pour le fou qui deviendra espagnol.",
+     "2": "Cf3 développe et attaque e5 immédiatement. La Ruy Lopez commence par questionner le centre des Noirs.",
+     "4": "Fb5 cloue le défenseur de e5. Vous ne gagnez pas encore un pion ; vous accumulez de la pression.",
+     "6": "Fa4 garde le clouage en vie. N’échangez pas le fou juste parce que les Noirs lui ont posé une question.",
+     "8": "Roquez avant d’ouvrir le centre. L’étranglement espagnol fonctionne parce que votre roi est d’abord en sécurité.",
+     "10": "Te1 renforce e4 et attend sur la colonne e. Maintenant c3 et d4 peuvent être préparés sans perdre le centre.",
+     "12": "Fb3 préserve le fou. Il quitte le clouage un instant, mais garde la longue diagonale et l’étranglement en vie."
     },
-    "ruy-lopez-plans": {
-      "title": "Jouez l’étranglement espagnol",
-      "intro": "La Ruy Lopez n’est pas une course aux pions bon marché. Apprenez comment la pression sur e5, la rupture c3–d4 et la manœuvre du cavalier transforment une ouverture tranquille en un étranglement à long terme.",
-      "steps": [
-        "Fb5 est une pression patiente.",
-        "La coque est complète. Libérez le levier central.",
-        "Améliorez votre pire pièce avec la manœuvre espagnole classique.",
-        "Les Noirs ont accepté le pion central. Répondez avec du développement, pas de la cupidité.",
-        "Les Noirs gagnent souvent un tempo « gratuit » en chassant le fou avec …Ca5."
-      ],
-      "why": {
-        "1": "d4 ! est le coup que toute la structure a préparé. Il défie e5, gagne de l’espace, et force les Noirs à choisir entre tension, échange ou défense passive.",
-        "2": "Cd2 et Cf1 repositionnent le cavalier avant de forcer quoi que ce soit. Dans la Ruy Lopez, le camp avec plus d’amélioration patiente des pièces possède souvent la rupture quand elle atterrit enfin.",
-        "3": "O-O et Te1 mettent la sécurité du roi et la pression centrale en premier. Le pion en d4 ne va nulle part ; le manque de développement des Noirs est la vraie cible."
-      }
+    "2": {
+     "0": "e4 revendique le centre et ouvre des lignes pour le fou qui deviendra espagnol.",
+     "2": "Cf3 développe et attaque e5 immédiatement. La Ruy Lopez commence par questionner le centre des Noirs.",
+     "4": "Fb5 cloue le défenseur de e5. Vous ne gagnez pas encore un pion ; vous accumulez de la pression.",
+     "6": "Fa4 garde le clouage en vie. N’échangez pas le fou juste parce que les Noirs lui ont posé une question.",
+     "8": "Roquez avant d’ouvrir le centre. L’étranglement espagnol fonctionne parce que votre roi est d’abord en sécurité.",
+     "10": "Te1 renforce e4 et attend sur la colonne e. Maintenant c3 et d4 peuvent être préparés sans perdre le centre.",
+     "12": "Fb3 préserve le fou. Il quitte le clouage un instant, mais garde la longue diagonale et l’étranglement en vie."
     },
-    "ruy-lopez-traps": {
-      "title": "Pièges Ruy Lopez : la cupidité a un prix",
-      "intro": "Les tactiques espagnoles punissent d’habitude la précipitation : un pion saisi trop tôt, un fou chassé trop loin, ou une rupture centrale faite sans développement. Apprenez les moments tranchants sans abandonner l’étranglement.",
-      "steps": [
-        "Le Piège de l’Arche de Noé est l’étiquette d’avertissement sur le fou espagnol.",
-        "Minez le pion et recapturez avec développement.",
-        "Utilisez le levier de pion qui attaque le cavalier et.",
-        "Choisissez la réponse centrale.",
-        "Punissez le cavalier hors-jeu à travers le centre.",
-        "Utilisez la colonne ouverte, puis questionnez le cavalier.",
-        "Te1 ! attaque immédiatement l’intrus."
-      ],
-      "why": {
-        "1": "c3 ! attaque le pion avancé sans exposer la dame. Si les Noirs capturent, Cxc3 développe avec tempo et garde le fou espagnol en sécurité derrière le centre.",
-        "2": "d5 ! frappe le cavalier en c6 pendant que le fou noir et le cavalier e4 sont encore lâches.",
-        "3": "Ch4! garde le cavalier en jeu et vise f5 et g6. Les Noirs ne profitent pas du centre lâche — le pion e4 reste une cible durable.",
-        "4": "d4 ! ouvre la position pendant que le cavalier siège en a5. Après cxd4 cxd4, votre centre est large et la démonstration à la dame n’a pas aidé les Noirs à le défendre.",
-        "5": "Te1! attaque l'intrus immédiatement. Quand …d5 le soutient, Fxc6+ élimine le défenseur et laisse les Noirs avec un flanc dame brisé."
-      }
+    "3": {
+     "0": "e4 revendique le centre en premier.",
+     "2": "Cf3 développe tout en attaquant e5.",
+     "4": "Fb5 cloue le défenseur du pion central.",
+     "6": "Fa4 garde le fou et la pression.",
+     "8": "Roquez d’abord, puis frappez. L’ordre Marshall garde la rupture centrale honnête.",
+     "10": "d4 frappe immédiatement. Vous offrez une tension centrale, et parfois un pion, pour des lignes ouvertes et de la vitesse.",
+     "12": "Te1 centralise la tour et renforce e4. La colonne ouverte compte plus que le pion en d4.",
+     "14": "Cxd4 accepte la rupture centrale — l'échange de pions favorise le camp développé.",
+     "16": "Cxc6 gagne la course à la paire de fous par le développement — structure ensuite, tempi d'abord.",
+     "18": "Rh1 sort de l'échec — le pion Marshall achète l'activité, pas une réfutation ; les Blancs sont bien."
+    },
+    "4": {
+     "0": "e4 revendique le centre en premier.",
+     "2": "Cf3 développe tout en attaquant e5.",
+     "4": "Fb5 cloue le défenseur du pion central.",
+     "6": "Fa4 garde le fou et la pression.",
+     "8": "Roquez d’abord, puis frappez. L’ordre Marshall garde la rupture centrale honnête.",
+     "10": "d4 frappe immédiatement. Vous offrez une tension centrale, et parfois un pion, pour des lignes ouvertes et de la vitesse.",
+     "12": "Te1 centralise la tour et renforce e4. La colonne ouverte compte plus que le pion en d4.",
+     "14": "Cxd4 accepte la rupture centrale — l'échange de pions favorise le camp développé.",
+     "16": "Cxc6 gagne la course à la paire de fous par le développement — structure ensuite, tempi d'abord.",
+     "18": "Rh1 sort de l'échec — le pion Marshall achète l'activité, pas une réfutation ; les Blancs sont bien."
+    },
+    "5": {
+     "0": "e4 revendique le centre en premier.",
+     "2": "Cf3 développe tout en attaquant e5.",
+     "4": "Fb5 cloue toujours le défenseur de e5.",
+     "6": "Cc3 accueille le Schliemann calmement. Développez, gardez e4, et obligez les Noirs à prouver le sacrifice de pion.",
+     "8": "exf5 accepte le défi. L’abri du roi noir est maintenant définitivement relâché.",
+     "10": "Ch4 retraite le cavalier attaqué avec des idées : f5 et g6 ensuite.",
+     "12": "d3 offre calmement un abri au pion e — les Noirs doivent prouver le sacrifice.",
+     "14": "Roquez. Les Noirs ont de l’espace, mais le pion f manquant et le pion e surétendu sont des défauts à long terme."
+    },
+    "6": {
+     "0": "e4 revendique le centre en premier.",
+     "2": "Cf3 développe tout en attaquant e5.",
+     "4": "Fb5 garde la pression espagnole même quand les Noirs choisissent le fou Classique.",
+     "6": "c3 prépare d4. Contre un fou actif, prenez le centre avant qu’il ne devienne gênant.",
+     "8": "d4 est le but de la structure : gagnez de l’espace avec tempo pendant que les Noirs développent encore.",
+     "10": "cxd4 recapture vers le centre et garde intacte la large masse de pions.",
+     "12": "Cc3 bloque l’échec avec du développement. Ne paniquez pas à propos de e4 ; l’activité est la compensation.",
+     "14": "Roquez immédiatement. Le centre ouvert punit la cupidité des Noirs plus vite que toute chasse à la dame."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "1": "Les Noirs revendiquent un espace central égal, mais e5 devient une cible ; votre Cf3 l’attaque immédiatement.",
+     "3": "Les Noirs développent et défendent e5, mais le cavalier monte sur la case de clouage ; Fb5 l’utilise tout de suite.",
+     "5": "Les Noirs dépensent un tempo à demander au fou de décider, gagnant de l’espace mais affaiblissant légèrement l’aile dame ; Fa4 garde la tension.",
+     "7": "Les Noirs développent et attaquent e4, vous forçant à choisir un centre ; roquer d’abord garde toutes les options ouvertes.",
+     "9": "Les Noirs choisissent la solide Défense Fermée et préparent le roque, mais acceptent un fou légèrement passif ; Te1 renforce tranquillement e4.",
+     "11": "Les Noirs gagnent de l’espace à la dame et chassent le fou, mais créent des crochets en a6 et b5 ; Fb3 préserve simplement la pièce.",
+     "13": "Les Noirs renforcent e5 et complètent la coque, mais restent moins actifs ; votre prochain plan est c3 suivi de d4."
+    },
+    "2": {
+     "1": "Les Noirs revendiquent un espace central égal, mais e5 devient une cible ; votre Cf3 l’attaque immédiatement.",
+     "3": "Les Noirs développent et défendent e5, mais le cavalier monte sur la case de clouage ; Fb5 l’utilise tout de suite.",
+     "5": "Les Noirs dépensent un tempo à demander au fou de décider, gagnant de l’espace mais affaiblissant légèrement l’aile dame ; Fa4 garde la tension.",
+     "7": "Les Noirs développent et attaquent e4, vous forçant à choisir un centre ; roquer d’abord garde toutes les options ouvertes.",
+     "9": "Les Noirs choisissent la solide Défense Fermée et préparent le roque, mais acceptent un fou légèrement passif ; Te1 renforce tranquillement e4.",
+     "11": "Les Noirs gagnent de l’espace à la dame et chassent le fou, mais créent des crochets en a6 et b5 ; Fb3 préserve simplement la pièce.",
+     "13": "Les Noirs renforcent e5 et complètent la coque, mais restent moins actifs ; votre prochain plan est c3 suivi de d4."
+    },
+    "3": {
+     "1": "Les Noirs revendiquent un espace central égal, mais e5 devient une cible ; votre Cf3 l’attaque immédiatement.",
+     "3": "Les Noirs développent et défendent e5, mais le cavalier monte sur la case de clouage ; Fb5 l’utilise tout de suite.",
+     "5": "Les Noirs posent une question au fou et gagnent de l’espace à la dame ; Fa4 refuse de relâcher la pression.",
+     "7": "Les Noirs attaquent e4 avant le roque, donc votre d4 doit être une décision plutôt qu’une habitude.",
+     "9": "Les Noirs saisissent e4 avec le cavalier : le pion Marshall. Maintenant d4 riposte au centre.",
+     "11": "Les Noirs gagnent un pion et réduisent le centre, mais ouvrent des lignes avec un retard de développement ; le roque est votre réponse.",
+     "13": "d5 ! frappe le centre avant que les Blancs se consolident — le point Marshall.",
+     "15": "Fd6 se développe avec la paire de pions intacte — les Noirs gardent la tension.",
+     "17": "Fxh2+ attire le roi dehors — l'activité avant le matériel.",
+     "19": "Les Noirs roquent enfin et gardent le matériel proche de l’équilibre, mais votre développement et vos cases centrales racontent la vraie histoire."
+    },
+    "4": {
+     "1": "Les Noirs revendiquent un espace central égal, mais e5 devient une cible ; votre Cf3 l’attaque immédiatement.",
+     "3": "Les Noirs développent et défendent e5, mais le cavalier monte sur la case de clouage ; Fb5 l’utilise tout de suite.",
+     "5": "Les Noirs posent une question au fou et gagnent de l’espace à la dame ; Fa4 refuse de relâcher la pression.",
+     "7": "Les Noirs attaquent e4 avant le roque, donc votre d4 doit être une décision plutôt qu’une habitude.",
+     "9": "Les Noirs saisissent e4 avec le cavalier : le pion Marshall. Maintenant d4 riposte au centre.",
+     "11": "Les Noirs gagnent un pion et réduisent le centre, mais ouvrent des lignes avec un retard de développement ; le roque est votre réponse.",
+     "13": "d5 ! frappe le centre avant que les Blancs se consolident — le point Marshall.",
+     "15": "Fd6 se développe avec la paire de pions intacte — les Noirs gardent la tension.",
+     "17": "Fxh2+ attire le roi dehors — l'activité avant le matériel.",
+     "19": "Les Noirs roquent enfin et gardent le matériel proche de l’équilibre, mais votre développement et vos cases centrales racontent la vraie histoire."
+    },
+    "5": {
+     "1": "Les Noirs revendiquent un espace central égal, mais e5 devient une cible ; votre Cf3 l’attaque immédiatement.",
+     "3": "Les Noirs développent et défendent e5, mais le cavalier monte sur la case de clouage ; Fb5 l’utilise tout de suite.",
+     "5": "Le Schliemann attaque e4 et offre un pion pour des lignes ouvertes, mais affaiblit le roi noir ; Cc3 reste calme.",
+     "7": "Les Noirs développent et contre-attaquent e4 au lieu de défendre f5 ; exf5 accepte le dégât structurel.",
+     "9": "Les Noirs chassent votre cavalier et gagnent de l’espace, mais le pion e peut devenir surétendu ; Cd4 choisit la case centrale.",
+     "11": "d5 frappe avant que les Blancs ne roquent — le point du Schliemann.",
+     "13": "exd3 ouvre la colonne vers votre roi — le roque y répond."
+    },
+    "6": {
+     "1": "Les Noirs revendiquent un espace central égal, mais e5 devient une cible ; votre Cf3 l’attaque immédiatement.",
+     "3": "Les Noirs développent et défendent e5, mais le cavalier monte sur la case de clouage ; Fb5 l’utilise tout de suite.",
+     "5": "Le fou Classique vise f2 et se développe activement, mais vous donne du temps pour c3 et d4.",
+     "7": "Les Noirs contre-attaquent e4 et développent, donc une défense passive donnerait l’initiative ; d4 riposte.",
+     "9": "Les Noirs relâchent la tension avant d’être étranglés, mais ouvrent la route à votre pion c ; recapturez au centre.",
+     "11": "Les Noirs donnent échec pour interrompre votre développement et traîner une pièce en c3 ; répondez en développant, pas en vous cachant.",
+     "13": "Les Noirs saisissent e4 et centralisent le cavalier, mais sont très en retard de développement ; roquez et utilisez le centre ouvert."
+    }
+   }
   },
-  "systems": {
-    "ruy-lopez": {
-      "name": "Ruy Lopez",
-      "tagline": "Clouez le défenseur, construisez c3–d4, étranglez lentement"
-    }
+  "ruy-lopez-plans": {
+   "title": "Jouez l’étranglement espagnol",
+   "intro": "La Ruy Lopez n’est pas une course aux pions bon marché. Apprenez comment la pression sur e5, la rupture c3–d4 et la manœuvre du cavalier transforment une ouverture tranquille en un étranglement à long terme.",
+   "steps": [
+    "Fb5 est une pression patiente.",
+    "La coque est complète. Libérez le levier central.",
+    "Améliorez votre pire pièce avec la manœuvre espagnole classique.",
+    "Les Noirs ont accepté le pion central. Répondez avec du développement, pas de la cupidité.",
+    "Les Noirs gagnent souvent un tempo « gratuit » en chassant le fou avec …Ca5."
+   ],
+   "why": {
+    "1": "d4 ! est le coup que toute la structure a préparé. Il défie e5, gagne de l’espace, et force les Noirs à choisir entre tension, échange ou défense passive.",
+    "2": "Cd2 et Cf1 repositionnent le cavalier avant de forcer quoi que ce soit. Dans la Ruy Lopez, le camp avec plus d’amélioration patiente des pièces possède souvent la rupture quand elle atterrit enfin.",
+    "3": "O-O et Te1 mettent la sécurité du roi et la pression centrale en premier. Le pion en d4 ne va nulle part ; le manque de développement des Noirs est la vraie cible."
+   }
+  },
+  "ruy-lopez-traps": {
+   "title": "Pièges Ruy Lopez : la cupidité a un prix",
+   "intro": "Les tactiques espagnoles punissent d’habitude la précipitation : un pion saisi trop tôt, un fou chassé trop loin, ou une rupture centrale faite sans développement. Apprenez les moments tranchants sans abandonner l’étranglement.",
+   "steps": [
+    "Le Piège de l’Arche de Noé est l’étiquette d’avertissement sur le fou espagnol.",
+    "Minez le pion et recapturez avec développement.",
+    "Utilisez le levier de pion qui attaque le cavalier et.",
+    "Choisissez la réponse centrale.",
+    "Punissez le cavalier hors-jeu à travers le centre.",
+    "Utilisez la colonne ouverte, puis questionnez le cavalier.",
+    "Te1 ! attaque immédiatement l’intrus."
+   ],
+   "why": {
+    "1": "c3 ! attaque le pion avancé sans exposer la dame. Si les Noirs capturent, Cxc3 développe avec tempo et garde le fou espagnol en sécurité derrière le centre.",
+    "2": "d5 ! frappe le cavalier en c6 pendant que le fou noir et le cavalier e4 sont encore lâches.",
+    "3": "Ch4! garde le cavalier en jeu et vise f5 et g6. Les Noirs ne profitent pas du centre lâche — le pion e4 reste une cible durable.",
+    "4": "d4 ! ouvre la position pendant que le cavalier siège en a5. Après cxd4 cxd4, votre centre est large et la démonstration à la dame n’a pas aidé les Noirs à le défendre.",
+    "5": "Te1! attaque l'intrus immédiatement. Quand …d5 le soutient, Fxc6+ élimine le défenseur et laisse les Noirs avec un flanc dame brisé."
+   }
   }
+ },
+ "systems": {
+  "ruy-lopez": {
+   "name": "Ruy Lopez",
+   "tagline": "Clouez le défenseur, construisez c3–d4, étranglez lentement"
+  }
+ }
 }

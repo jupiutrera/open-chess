@@ -94,7 +94,7 @@ const MG_DECLINED_THEIR_NOTES = {
   13: l('Black castles first. Your next task is to finish development without dropping e4.', 'Las negras enrocan primero. Tu siguiente tarea es completar el desarrollo sin perder e4.'),
 }
 
-const MG_ALAPIN = 'e4 c5 d4 cxd4 c3 d5 exd5 Qxd5 cxd4 Nc6 Nc3 Qd8 Nf3'
+const MG_ALAPIN = 'e4 c5 d4 cxd4 c3 d5 exd5 Qxd5 cxd4 Nc6 Nc3 Qxd4 Qc2'
 const MG_ALAPIN_NOTES = {
   0: l('Start with e4. Black’s central counter does not refute the gambit.', 'Empieza con e4. El contragolpe central negro no refuta el gambito.'),
   2: l('Strike c5 first. Black cannot ignore the tension forever.', 'Golpea primero c5. Las negras no pueden ignorar la tensión eternamente.'),
@@ -102,7 +102,7 @@ const MG_ALAPIN_NOTES = {
   6: l('Exchange on d5. You transpose into a favourable Alapin structure rather than defending a pawn.', 'Cambia en d5. Transpones a una estructura Alapin favorable en vez de defender un peón.'),
   8: l('Recapture on d4. Black’s early queen is exposed while you keep the central pawn.', 'Recaptura en d4. La dama negra quedó expuesta mientras conservas el peón central.'),
   10: l('Attack the queen while developing. This tempo is why the transposition favours White.', 'Ataca la dama mientras desarrollas. Este tiempo explica por qué la transposición favorece a las blancas.'),
-  12: l('Continue developing. You have the centre and easy piece play.', 'Sigue desarrollando. Tienes el centro y un juego de piezas fácil.'),
+  12: l('Qc2! keeps the queen active and eyes the c-file.', '¡Dc2! mantiene activa a la dama y mira la columna c.'),
 }
 const MG_ALAPIN_THEIR_NOTES = {
   1: l('Black starts the Sicilian and keeps the central counter in reserve.', 'Las negras inician la Siciliana y guardan el contragolpe central.'),
@@ -110,7 +110,7 @@ const MG_ALAPIN_THEIR_NOTES = {
   5: l('Black challenges your centre immediately. Accept the transposition instead of clinging to the gambit pawn.', 'Las negras desafían tu centro de inmediato. Acepta la transposición en vez de aferrarte al peón de gambito.'),
   7: l('Black recaptures centrally, but the queen has entered the board early.', 'Las negras recapturan en el centro, pero la dama entró demasiado pronto.'),
   9: l('Black develops toward d4, yet must now spend time rescuing the queen.', 'Las negras desarrollan hacia d4, pero ahora deben gastar tiempo en salvar la dama.'),
-  11: l('The queen retreats and Black loses another tempo. Your development advantage is real.', 'La dama retrocede y las negras pierden otro tiempo. Tu ventaja de desarrollo es real.'),
+  11: l('Qxd4 grabs the pawn — White’s central pawns give the queen no rest.', 'Dxd4 toma el peón: tus peones centrales no dan respiro a la dama negra.'),
 }
 
 const MG_SIBERIAN = 'e4 c5 d4 cxd4 c3 dxc3 Nxc3 Nc6 Nf3 e6 Bc4 Nf6 O-O Qc7 Nb5 Qb8 e5 a6 Nd6+ Bxd6 exd6'
@@ -318,7 +318,7 @@ export const MORRA_GAMBIT: Lesson[] = [
         before: EARLY_NF6_LAST,
         text: l("Punish the move-order mistake.", "Castiga el error de orden."),
         moves: uci(EARLY_NF6, 'e5 Nxe5 Nxe5 dxe5 Bxf7+ Kxf7 Qxd8'),
-        why: l("e5! arrives with tempo because the knight is already on f6.", "¡e5! llega con tempo porque el caballo ya está en f6."),
+        why: l("e5! arrives with tempo because the knight is already on f6. …Nxe5 fxe5 dxe5 walks into Bxf7+: the centre opens on Black’s king, and Qxd8 wins the rook.", "¡e5! llega con tempo porque el caballo ya está en f6. …Cxe5 fxe5 dxe5 entra en Axf7+: el centro se abre sobre el rey negro y Dxd8 gana la torre."),
         arrows: [...arrows('key', 'e4e5 c4f7 d1d8'), ...arrows('threat', 'f7e8')],
         marks: [marks('weak', 'f7')[0], marks('key', 'd8')[0]],
       },

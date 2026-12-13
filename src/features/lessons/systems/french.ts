@@ -41,7 +41,7 @@ const FRENCH_WINAWER_NOTES = {
   11: l('Develop the knight without blocking the pressure on the queenside.', 'Desarrolla el caballo sin bloquear la presión del ala de dama.'),
   13: l('Castle into the Winawer bargain: g7 is the price for counterplay.', 'Enroca dentro del trueque Winawer: g7 es el precio del contrajuego.'),
 }
-const FRENCH_ADVANCE_LINE = 'e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Be2 cxd4 cxd4 Nh6 O-O Nf5'
+const FRENCH_ADVANCE_LINE = 'e4 e6 d4 d5 e5 c5 c3 Nc6 Nf3 Qb6 Be2 cxd4 cxd4 Nh6 Bxh6 Qxb2'
 const FRENCH_ADVANCE_NOTES = {
   1: l('Prepare …d5 first; the e-pawn is your central bodyguard.', 'Prepara primero …d5; el peón e es tu guardaespaldas central.'),
   3: l('Claim the centre while e6 keeps it protected.', 'Ocupa el centro mientras e6 lo mantiene protegido.'),
@@ -50,7 +50,7 @@ const FRENCH_ADVANCE_NOTES = {
   9: l('The queen joins the pressure on d4 and also eyes b2.', 'La dama se suma a la presión sobre d4 y también mira b2.'),
   11: l('Exchange the base when it makes White’s centre loosen.', 'Cambia la base cuando eso afloja el centro blanco.'),
   13: l('The edge is only a staircase: the knight is heading for f5.', 'El borde es solo una escalera: el caballo viaja a f5.'),
-  15: l('Land on f5 and pile even more pressure on d4.', 'Instálate en f5 y acumula aún más presión sobre d4.'),
+  15: l('Qxb2 pockets the pawn — the queenside raid keeps White honest.', 'Dxb2 se embolsa el peón: la incursión de dama mantiene honestas a las blancas.'),
 }
 const FRENCH_TARRASCH_LINE = 'e4 e6 d4 d5 Nd2 c5 Ngf3 Nc6 exd5 exd5 Bb5 Bd6 dxc5 Bxc5 O-O Nge7 Nb3 Bd6'
 const FRENCH_TARRASCH_NOTES = {
@@ -103,7 +103,7 @@ const FRENCH_ADVANCE_THEIR_NOTES = {
   8: l('White develops, defending d4 once more — solid but passive; your …Qb6 piles onto d4 and eyes b2.', 'Las blancas desarrollan, defendiendo d4 otra vez; sólidas pero pasivas: tu …Db6 se amontona sobre d4 y mira b2.'),
   10: l('White develops modestly, heading for the castle — nothing aggressive; your …cxd4 loosens the centre while White is slow.', 'Las blancas desarrollan modestamente, camino del enroque; nada agresivo: tu …cxd4 afloja el centro mientras son lentas.'),
   12: l("White recaptures, keeping a central pawn, but d4 is now isolated and loose.", "Las blancas recapturan y conservan un peón central, pero d4 ahora está aislado y flojo."),
-  14: l('White castles to safety — no threats created; your …Nf5 lands with maximum pressure on d4.', 'Las blancas enrocan a salvo; sin crear amenazas: tu …Cf5 aterriza con máxima presión sobre d4.'),
+  14: l('Bxh6 grabs space toward your king — …Qxb2 wins the pawn and keeps the pressure.', 'Axh6 gana espacio hacia tu rey: …Dxb2 gana el peón y mantiene la presión.'),
 }
 
 const FRENCH_TARRASCH_THEIR_NOTES = {
@@ -382,10 +382,10 @@ export const FRENCH: Lesson[] = [
         fen: TARRASCH_TRAP,
           before: TARRASCH_TRAP_LAST,
         text: l("Use your queen with tempo, then hit both.", "Usa tu dama con tiempo y luego golpea ambos."),
-        moves: uci(TARRASCH_TRAP, 'Qa5+ Bd2 Qe5'),
+        moves: uci(TARRASCH_TRAP, 'Qa5+ Qd2 Qe5 f3'),
         why: l(
-          'Qa5+ forces the bishop to retreat, then Qe5! attacks both knights. White’s centre looked big, but it was made of pieces without enough defenders.',
-          '¡Da5+! obliga al alfil a retroceder y luego ¡De5! ataca ambos caballos. El centro blanco parecía grande, pero estaba hecho de piezas sin suficientes defensores.',
+          'Qa5+ forces the bishop back — Qd2 blocks the queen’s road, Qe5 hits both knights, and f3 cannot hold the centre: Black’s pressure is real, about level.',
+          'Da5+ obliga al alfil a retroceder: Dd2 bloquea el camino de la dama, De5 golpea ambos caballos y f3 no puede sostener el centro: la presión negra es real, casi igual.',
         ),
         arrows: arrows('key', 'd8a5 a5e5'),
         marks: marks('weak', 'd4 e4'),

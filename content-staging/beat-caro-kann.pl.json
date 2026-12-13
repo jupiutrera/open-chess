@@ -1,182 +1,182 @@
 {
-  "lessons": {
-    "beat-caro-kann-setup": {
-      "title": "Pokonaj Caro: dwa skoczki od pierwszego ruchu",
-      "intro": "Caro-Kann chce jednego: piona na d5, piona na c6 i spokojnej gry. Odmawiasz dwoma skoczkami, pionem na d4 i walką o e5. Zagraj każdą linię ręcznie, potem z pamięci.",
-      "steps": [
-        "Twoje docelowe ustawienie, skoczki na f3 i c3.",
-        "Czarne od razu wiążą.",
-        "Ta sama linia z …Bg4 z pamięci.",
-        "Czarne biją na e4.",
-        "Linia …dxe4 z pamięci.",
-        "Czarne pchają …d4. Z pamięci: ustąp, potem uderz w piona.",
-        "Czarne grają …Bf5. Z pamięci: gon gońca i buduj atak.",
-        "Czarne właśnie zablokowały linię e przez …Ngf6. Ukarcz to.",
-        "Zagrałeś to na cztery sposoby."
-      ],
-      "why": {
-        "7": "Nd6 to mat: skoczek szachuje króla na e8, a każde pole ucieczki zajmują własne figury czarnych. Pion e7 jest związany przez hetmana na e2, więc nie może bić."
-      },
-      "notes": {
-        "1": {
-          "0": "Zajmij centrum i otwórz oba gońce, zanim mur c6–d5 się zbuduje.",
-          "2": "Najpierw skoczek: wspiera e5 i utrzymuje d4 elastyczne.",
-          "4": "Drugi skoczek atakuje d5 i jest gotowy odbić na e4.",
-          "6": "Odpowiedz na wiązanie bez osłabiania: Be2 trzyma h3 w zapasie i pozwala skoczkowi odbić.",
-          "8": "Teraz dołącza pion: d4 wspiera e5 i rzuca wyzwanie centrum czarnych.",
-          "10": "Przepędź skoczka f6: pion e5 odbiera czarnym f6 i d6.",
-          "12": "Skoczek zmierza na e6/f7; czarne muszą najpierw odpowiedzieć na wymianę gońców.",
-          "14": "Odbij skoczkiem: linia e zostaje zamknięta, a skoczek może iść na f4 lub g3."
-        },
-        "2": {
-          "0": "Zajmij centrum i otwórz oba gońce, zanim mur c6–d5 się zbuduje.",
-          "2": "Najpierw skoczek: wspiera e5 i utrzymuje d4 elastyczne.",
-          "4": "Drugi skoczek atakuje d5 i jest gotowy odbić na e4.",
-          "6": "Odpowiedz na wiązanie bez osłabiania: Be2 trzyma h3 w zapasie i pozwala skoczkowi odbić.",
-          "8": "Teraz dołącza pion: d4 wspiera e5 i rzuca wyzwanie centrum czarnych.",
-          "10": "Przepędź skoczka f6: pion e5 odbiera czarnym f6 i d6.",
-          "12": "Skoczek zmierza na e6/f7; czarne muszą najpierw odpowiedzieć na wymianę gońców.",
-          "14": "Odbij skoczkiem: linia e zostaje zamknięta, a skoczek może iść na f4 lub g3."
-        },
-        "3": {
-          "0": "Ten sam pierwszy ruch: e4.",
-          "2": "Skoczek wspiera e5 i nadchodzące d4.",
-          "4": "Skoczek oferuje piona e4: jeśli czarne zbiją, odbija z tempem.",
-          "6": "Odbij centralnie: skoczek na e4 uderza w c5, d6 i f6.",
-          "8": "Hetman wspiera skoczka na linii e i przygotowuje mat Nd6.",
-          "10": "Odbij hetmanem: linia e się otwiera, a czarny …Nd7 musi pilnować Ne5.",
-          "12": "Goniec zajmuje przekątną a2–g8 i zerka na f7.",
-          "14": "Hetman cofa się na e2, utrzymując linię e i kryjąc d3.",
-          "16": "Skoczek ląduje na e5, uderzając w f7 i d7; czarne muszą wymienić lub się wycofać."
-        },
-        "4": {
-          "0": "Ten sam pierwszy ruch: e4.",
-          "2": "Skoczek wspiera e5 i nadchodzące d4.",
-          "4": "Skoczek oferuje piona e4: jeśli czarne zbiją, odbija z tempem.",
-          "6": "Odbij centralnie: skoczek na e4 uderza w c5, d6 i f6.",
-          "8": "Hetman wspiera skoczka na linii e i przygotowuje mat Nd6.",
-          "10": "Odbij hetmanem: linia e się otwiera, a czarny …Nd7 musi pilnować Ne5.",
-          "12": "Goniec zajmuje przekątną a2–g8 i zerka na f7.",
-          "14": "Hetman cofa się na e2, utrzymując linię e i kryjąc d3.",
-          "16": "Skoczek ląduje na e5, uderzając w f7 i d7; czarne muszą wymienić lub się wycofać."
-        },
-        "5": {
-          "0": "e4: początek nigdy się nie zmienia.",
-          "2": "Rozwiń skoczka i utrzymaj centrum elastyczne.",
-          "4": "Skoczek atakuje d5; …d4 czarnych to alternatywa.",
-          "6": "Ustąp i przygotuj blokadę d4 przez c3.",
-          "8": "c3 od razu uderza w piona d4 i otwiera hetmanowi drogę na a4.",
-          "10": "Odbij: pion d4 jest teraz izolowany i zablokowany przez skoczka.",
-          "12": "Hetman wiąże skoczka c6 i zerka na e5 — pole, którego d4 nie kontroluje.",
-          "14": "Skoczek bierze d4: pion pada, a skoczek c6 wciąż jest związany."
-        },
-        "6": {
-          "0": "e4.",
-          "2": "Najpierw skoczek, jak zawsze.",
-          "4": "Skoczek oferuje piona e4.",
-          "6": "Odbij; goniec na f5 jest celem.",
-          "8": "Skoczek atakuje gońca f5 i czyści e4.",
-          "10": "Zdobądź przestrzeń i zagroź h5, łapiąc gońca.",
-          "12": "Skoczek bierze e5 i uderza w f7; goniec na h7 jest prawie złapany.",
-          "14": "Hetman dołącza do ataku na f7 i h7."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Czarne przygotowują …d5 pionem c, by pion mógł odbić w centrum.",
-          "3": "Czarne zajmują centrum i zapraszają do wymiany lub pchnięcia — cały sens Caro.",
-          "5": "Czarne wiążą skoczka c3 i zerka na …Bxf3, licząc na uszkodzenie twoich pionów.",
-          "7": "Czarne budują solidny mur i trzymają gońca c8 za nim — na razie.",
-          "9": "Czarne rozwijają się i uderzają w e4, próbując zmusić cię do obrony lub wymiany.",
-          "11": "Czarne cofają skoczka i przygotowują …c5 przeciw twojemu pionowi d4.",
-          "13": "Czarne wymieniają gońca, zostawiając ci skoczka na e2 i brak pary gońców.",
-          "15": "Czarne kończą rozwój i przygotowują roszadę; pion e5 wciąż jest cierniem."
-        },
-        "2": {
-          "1": "Czarne przygotowują …d5 pionem c, by pion mógł odbić w centrum.",
-          "3": "Czarne zajmują centrum i zapraszają do wymiany lub pchnięcia — cały sens Caro.",
-          "5": "Czarne wiążą skoczka c3 i zerka na …Bxf3, licząc na uszkodzenie twoich pionów.",
-          "7": "Czarne budują solidny mur i trzymają gońca c8 za nim — na razie.",
-          "9": "Czarne rozwijają się i uderzają w e4, próbując zmusić cię do obrony lub wymiany.",
-          "11": "Czarne cofają skoczka i przygotowują …c5 przeciw twojemu pionowi d4.",
-          "13": "Czarne wymieniają gońca, zostawiając ci skoczka na e2 i brak pary gońców.",
-          "15": "Czarne kończą rozwój i przygotowują roszadę; pion e5 wciąż jest cierniem."
-        },
-        "3": {
-          "1": "Czarne przygotowują …d5 pionem c.",
-          "3": "Czarne zajmują centrum i zapraszają do wymiany.",
-          "5": "Czarne biją piona e4 — ruch, na którym zbudowane jest całe Caro.",
-          "7": "Czarne rozwijają się i atakują skoczka e4, licząc na jego wymianę.",
-          "9": "Czarne wymieniają skoczka, by stępić twój atak i otworzyć linię e.",
-          "11": "Czarne rozwijają się i przygotowują …Nf6, ale linia e jest niebezpieczna.",
-          "13": "Czarne rzucają wyzwanie linii e i zerka na …Bg4.",
-          "15": "Czarne wiążą skoczka f3 i przygotowują …Be6.",
-          "17": "Czarne blokują linię e i rzucają wyzwanie skoczkowi e5."
-        },
-        "4": {
-          "1": "Czarne przygotowują …d5 pionem c.",
-          "3": "Czarne zajmują centrum i zapraszają do wymiany.",
-          "5": "Czarne biją piona e4 — ruch, na którym zbudowane jest całe Caro.",
-          "7": "Czarne rozwijają się i atakują skoczka e4, licząc na jego wymianę.",
-          "9": "Czarne wymieniają skoczka, by stępić twój atak i otworzyć linię e.",
-          "11": "Czarne rozwijają się i przygotowują …Nf6, ale linia e jest niebezpieczna.",
-          "13": "Czarne rzucają wyzwanie linii e i zerka na …Bg4.",
-          "15": "Czarne wiążą skoczka f3 i przygotowują …Be6.",
-          "17": "Czarne blokują linię e i rzucają wyzwanie skoczkowi e5."
-        },
-        "5": {
-          "1": "Czarne przygotowują …d5 pionem c.",
-          "3": "Czarne zajmują centrum.",
-          "5": "Czarne przepychają się obok twojego skoczka, zdobywając przestrzeń i uderzając w c3.",
-          "7": "Czarne wspierają d4 i przygotowują …Nc6, by doładować piona.",
-          "9": "Czarne bronią d4 i rozwijają się, zapraszając cię do bicia.",
-          "11": "Czarne wymieniają na d4, zostawiając piona izolowanym, ale aktywnym.",
-          "13": "Czarne bronią d4 hetmanem i zerka na b2.",
-          "15": "Czarne otwierają gońca i przygotowują roszadę."
-        },
-        "6": {
-          "1": "Czarne przygotowują …d5 pionem c.",
-          "3": "Czarne zajmują centrum.",
-          "5": "Czarne biją piona e4.",
-          "7": "Czarne rozwijają gońca poza łańcuchem — duma Caro.",
-          "9": "Czarne cofają się i trzymają gońca na przekątnej h7–g6.",
-          "11": "Czarne zatrzymują h5 i dają gońcowi pole ucieczki.",
-          "13": "Czarne chowają gońca, ale teraz jest on celem.",
-          "15": "Czarne atakują hetmana i osłabiają f7 oraz h6."
-        }
-      }
+ "lessons": {
+  "beat-caro-kann-setup": {
+   "title": "Pokonaj Caro: dwa skoczki od pierwszego ruchu",
+   "intro": "Caro-Kann chce jednego: piona na d5, piona na c6 i spokojnej gry. Odmawiasz dwoma skoczkami, pionem na d4 i walką o e5. Zagraj każdą linię ręcznie, potem z pamięci.",
+   "steps": [
+    "Twoje docelowe ustawienie, skoczki na f3 i c3.",
+    "Czarne od razu wiążą.",
+    "Ta sama linia z …Bg4 z pamięci.",
+    "Czarne biją na e4.",
+    "Linia …dxe4 z pamięci.",
+    "Czarne pchają …d4. Z pamięci: ustąp, potem uderz w piona.",
+    "Czarne grają …Bf5. Z pamięci: gon gońca i buduj atak.",
+    "Czarne właśnie zablokowały linię e przez …Ngf6. Ukarcz to.",
+    "Zagrałeś to na cztery sposoby."
+   ],
+   "why": {
+    "7": "Nd6 to mat: skoczek szachuje króla na e8, a każde pole ucieczki zajmują własne figury czarnych. Pion e7 jest związany przez hetmana na e2, więc nie może bić."
+   },
+   "notes": {
+    "1": {
+     "0": "Zajmij centrum i otwórz oba gońce, zanim mur c6–d5 się zbuduje.",
+     "2": "Najpierw skoczek: wspiera e5 i utrzymuje d4 elastyczne.",
+     "4": "Drugi skoczek atakuje d5 i jest gotowy odbić na e4.",
+     "6": "Odpowiedz na wiązanie bez osłabiania: Be2 trzyma h3 w zapasie i pozwala skoczkowi odbić.",
+     "8": "Teraz dołącza pion: d4 wspiera e5 i rzuca wyzwanie centrum czarnych.",
+     "10": "Przepędź skoczka f6: pion e5 odbiera czarnym f6 i d6.",
+     "12": "Skoczek zmierza na e6/f7; czarne muszą najpierw odpowiedzieć na wymianę gońców.",
+     "14": "Odbij skoczkiem: linia e zostaje zamknięta, a skoczek może iść na f4 lub g3."
     },
-    "beat-caro-kann-1": {
-      "title": "Pokonaj Caro: ściśnij piona d4",
-      "intro": "Mur Caro ma dwa nośne punkty: pion c6 i pole d4. Dowiedz się, dlaczego …d4 zmienia silnego piona w cel i jak skoczek c6 staje się ciężarem.",
-      "steps": [
-        "Gdy czarne pchają …d4, pion zostawia skoczka c6 w tyle i ląduje na polu.",
-        "Zabierz darmowego piona.",
-        "Dwa cele, dwa narzędzia, c3 plus Ne2 przeciw pionowi d4."
-      ],
-      "why": {
-        "1": "Skoczek c6 nie może odbić: jego ruch odsłania króla na Qa4+. Nxe5 zdobywa piona, a pion d4 wciąż jest atakowany przez skoczka e2 i piona c3."
-      }
+    "2": {
+     "0": "Zajmij centrum i otwórz oba gońce, zanim mur c6–d5 się zbuduje.",
+     "2": "Najpierw skoczek: wspiera e5 i utrzymuje d4 elastyczne.",
+     "4": "Drugi skoczek atakuje d5 i jest gotowy odbić na e4.",
+     "6": "Odpowiedz na wiązanie bez osłabiania: Be2 trzyma h3 w zapasie i pozwala skoczkowi odbić.",
+     "8": "Teraz dołącza pion: d4 wspiera e5 i rzuca wyzwanie centrum czarnych.",
+     "10": "Przepędź skoczka f6: pion e5 odbiera czarnym f6 i d6.",
+     "12": "Skoczek zmierza na e6/f7; czarne muszą najpierw odpowiedzieć na wymianę gońców.",
+     "14": "Odbij skoczkiem: linia e zostaje zamknięta, a skoczek może iść na f4 lub g3."
     },
-    "beat-caro-kann-2": {
-      "title": "Pokonaj Caro: maty i wiązania",
-      "intro": "Caro rodzi dwa rodzaje pułapek: ścisk wiązanie-plus-wymiana czarnych oraz sieci matowe, które białe dostają, gdy otwiera się linia e. Naucz się dostrzegać obie, a potem obróć je przeciw czarnym.",
-      "steps": [
-        "Systemowa pułapka czarnych to wiązanie.",
-        "Zadaj mat zaduszony.",
-        "Przebij się.",
-        "Zapamiętaj sygnały, związany skoczek c6, król na e8 za własnymi figurami."
-      ],
-      "why": {
-        "1": "Nd6#: król jest zaduszony przez własną armię. To najgorszy koszmar gracza Caro i powód, dla którego 5.Qe2 to prawdziwa broń, a nie cichy ruch.",
-        "2": "Nxf7! usuwa osłonę króla. Po Kxf7, Qxe6+ to podwójny atak na króla i gońca h7, a Qf7# zamyka sieć. Goniec na c4 patrzy na f7 od dziewiątego ruchu."
-      }
+    "3": {
+     "0": "Ten sam pierwszy ruch: e4.",
+     "2": "Skoczek wspiera e5 i nadchodzące d4.",
+     "4": "Skoczek oferuje piona e4: jeśli czarne zbiją, odbija z tempem.",
+     "6": "Odbij centralnie: skoczek na e4 uderza w c5, d6 i f6.",
+     "8": "Hetman wspiera skoczka na linii e i przygotowuje mat Nd6.",
+     "10": "Odbij hetmanem: linia e się otwiera, a czarny …Nd7 musi pilnować Ne5.",
+     "12": "Goniec zajmuje przekątną a2–g8 i zerka na f7.",
+     "14": "Hetman cofa się na e2, utrzymując linię e i kryjąc d3.",
+     "16": "Skoczek ląduje na e5, uderzając w f7 i d7; czarne muszą wymienić lub się wycofać."
+    },
+    "4": {
+     "0": "Ten sam pierwszy ruch: e4.",
+     "2": "Skoczek wspiera e5 i nadchodzące d4.",
+     "4": "Skoczek oferuje piona e4: jeśli czarne zbiją, odbija z tempem.",
+     "6": "Odbij centralnie: skoczek na e4 uderza w c5, d6 i f6.",
+     "8": "Hetman wspiera skoczka na linii e i przygotowuje mat Nd6.",
+     "10": "Odbij hetmanem: linia e się otwiera, a czarny …Nd7 musi pilnować Ne5.",
+     "12": "Goniec zajmuje przekątną a2–g8 i zerka na f7.",
+     "14": "Hetman cofa się na e2, utrzymując linię e i kryjąc d3.",
+     "16": "Skoczek ląduje na e5, uderzając w f7 i d7; czarne muszą wymienić lub się wycofać."
+    },
+    "5": {
+     "0": "e4: początek nigdy się nie zmienia.",
+     "2": "Rozwiń skoczka i utrzymaj centrum elastyczne.",
+     "4": "Skoczek atakuje d5; …d4 czarnych to alternatywa.",
+     "6": "Ustąp i przygotuj blokadę d4 przez c3.",
+     "8": "c3 od razu uderza w piona d4 i otwiera hetmanowi drogę na a4.",
+     "10": "Odbij: pion d4 jest teraz izolowany i zablokowany przez skoczka.",
+     "12": "Hetman wiąże skoczka c6 i zerka na e5 — pole, którego d4 nie kontroluje.",
+     "14": "Skoczek bierze d4: pion pada, a skoczek c6 wciąż jest związany."
+    },
+    "6": {
+     "0": "e4.",
+     "2": "Najpierw skoczek, jak zawsze.",
+     "4": "Skoczek oferuje piona e4.",
+     "6": "Odbij; goniec na f5 jest celem.",
+     "8": "Skoczek atakuje gońca f5 i czyści e4.",
+     "10": "Zdobądź przestrzeń i zagroź h5, łapiąc gońca.",
+     "12": "Skoczek bierze e5 i uderza w f7; goniec na h7 jest prawie złapany.",
+     "14": "Hetman dołącza do ataku na f7 i h7."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "1": "Czarne przygotowują …d5 pionem c, by pion mógł odbić w centrum.",
+     "3": "Czarne zajmują centrum i zapraszają do wymiany lub pchnięcia — cały sens Caro.",
+     "5": "Czarne wiążą skoczka c3 i zerka na …Bxf3, licząc na uszkodzenie twoich pionów.",
+     "7": "Czarne budują solidny mur i trzymają gońca c8 za nim — na razie.",
+     "9": "Czarne rozwijają się i uderzają w e4, próbując zmusić cię do obrony lub wymiany.",
+     "11": "Czarne cofają skoczka i przygotowują …c5 przeciw twojemu pionowi d4.",
+     "13": "Czarne wymieniają gońca, zostawiając ci skoczka na e2 i brak pary gońców.",
+     "15": "Czarne kończą rozwój i przygotowują roszadę; pion e5 wciąż jest cierniem."
+    },
+    "2": {
+     "1": "Czarne przygotowują …d5 pionem c, by pion mógł odbić w centrum.",
+     "3": "Czarne zajmują centrum i zapraszają do wymiany lub pchnięcia — cały sens Caro.",
+     "5": "Czarne wiążą skoczka c3 i zerka na …Bxf3, licząc na uszkodzenie twoich pionów.",
+     "7": "Czarne budują solidny mur i trzymają gońca c8 za nim — na razie.",
+     "9": "Czarne rozwijają się i uderzają w e4, próbując zmusić cię do obrony lub wymiany.",
+     "11": "Czarne cofają skoczka i przygotowują …c5 przeciw twojemu pionowi d4.",
+     "13": "Czarne wymieniają gońca, zostawiając ci skoczka na e2 i brak pary gońców.",
+     "15": "Czarne kończą rozwój i przygotowują roszadę; pion e5 wciąż jest cierniem."
+    },
+    "3": {
+     "1": "Czarne przygotowują …d5 pionem c.",
+     "3": "Czarne zajmują centrum i zapraszają do wymiany.",
+     "5": "Czarne biją piona e4 — ruch, na którym zbudowane jest całe Caro.",
+     "7": "Czarne rozwijają się i atakują skoczka e4, licząc na jego wymianę.",
+     "9": "Czarne wymieniają skoczka, by stępić twój atak i otworzyć linię e.",
+     "11": "Czarne rozwijają się i przygotowują …Nf6, ale linia e jest niebezpieczna.",
+     "13": "Czarne rzucają wyzwanie linii e i zerka na …Bg4.",
+     "15": "Bf5 rozwija gońca poza łańcuchem pionów — duma Caro.",
+     "17": "Czarne blokują linię e i rzucają wyzwanie skoczkowi e5."
+    },
+    "4": {
+     "1": "Czarne przygotowują …d5 pionem c.",
+     "3": "Czarne zajmują centrum i zapraszają do wymiany.",
+     "5": "Czarne biją piona e4 — ruch, na którym zbudowane jest całe Caro.",
+     "7": "Czarne rozwijają się i atakują skoczka e4, licząc na jego wymianę.",
+     "9": "Czarne wymieniają skoczka, by stępić twój atak i otworzyć linię e.",
+     "11": "Czarne rozwijają się i przygotowują …Nf6, ale linia e jest niebezpieczna.",
+     "13": "Czarne rzucają wyzwanie linii e i zerka na …Bg4.",
+     "15": "Bf5 rozwija gońca poza łańcuchem pionów — duma Caro.",
+     "17": "Czarne blokują linię e i rzucają wyzwanie skoczkowi e5."
+    },
+    "5": {
+     "1": "Czarne przygotowują …d5 pionem c.",
+     "3": "Czarne zajmują centrum.",
+     "5": "Czarne przepychają się obok twojego skoczka, zdobywając przestrzeń i uderzając w c3.",
+     "7": "Czarne wspierają d4 i przygotowują …Nc6, by doładować piona.",
+     "9": "Czarne bronią d4 i rozwijają się, zapraszając cię do bicia.",
+     "11": "Czarne wymieniają na d4, zostawiając piona izolowanym, ale aktywnym.",
+     "13": "Bd7 rozwija się i pośrednio strzeże pionka d4.",
+     "15": "a6 zyskuje przestrzeń i celuje w b5."
+    },
+    "6": {
+     "1": "Czarne przygotowują …d5 pionem c.",
+     "3": "Czarne zajmują centrum.",
+     "5": "Czarne biją piona e4.",
+     "7": "Czarne rozwijają gońca poza łańcuchem — duma Caro.",
+     "9": "Czarne cofają się i trzymają gońca na przekątnej h7–g6.",
+     "11": "Czarne zatrzymują h5 i dają gońcowi pole ucieczki.",
+     "13": "Bd7 rozwija się i pośrednio strzeże pionka d4.",
+     "15": "a6 zyskuje przestrzeń i celuje w b5."
+    }
+   }
   },
-  "systems": {
-    "beat-caro-kann": {
-      "name": "Pokonaj Caro-Kann",
-      "tagline": "Dwa skoczki, zdobycz przestrzeni i placówka e5 — Caro nie może oddychać"
-    }
+  "beat-caro-kann-1": {
+   "title": "Pokonaj Caro: ściśnij piona d4",
+   "intro": "Mur Caro ma dwa nośne punkty: pion c6 i pole d4. Dowiedz się, dlaczego …d4 zmienia silnego piona w cel i jak skoczek c6 staje się ciężarem.",
+   "steps": [
+    "Gdy czarne pchają …d4, pion zostawia skoczka c6 w tyle i ląduje na polu.",
+    "Zabierz darmowego piona.",
+    "Dwa cele, dwa narzędzia, c3 plus Ne2 przeciw pionowi d4."
+   ],
+   "why": {
+    "1": "Skoczek c6 nie może odbić: jego ruch odsłania króla na Qa4+. Nxe5 zdobywa piona, a pion d4 wciąż jest atakowany przez skoczka e2 i piona c3."
+   }
+  },
+  "beat-caro-kann-2": {
+   "title": "Pokonaj Caro: maty i wiązania",
+   "intro": "Caro rodzi dwa rodzaje pułapek: ścisk wiązanie-plus-wymiana czarnych oraz sieci matowe, które białe dostają, gdy otwiera się linia e. Naucz się dostrzegać obie, a potem obróć je przeciw czarnym.",
+   "steps": [
+    "Systemowa pułapka czarnych to wiązanie.",
+    "Zadaj mat zaduszony.",
+    "Przebij się.",
+    "Zapamiętaj sygnały, związany skoczek c6, król na e8 za własnymi figurami."
+   ],
+   "why": {
+    "1": "Nd6#: król jest zaduszony przez własną armię. To najgorszy koszmar gracza Caro i powód, dla którego 5.Qe2 to prawdziwa broń, a nie cichy ruch.",
+    "2": "Nxf7! usuwa osłonę króla. Po Kxf7, Qxe6+ to podwójny atak na króla i gońca h7, a Qf7# zamyka sieć. Goniec na c4 patrzy na f7 od dziewiątego ruchu."
+   }
   }
+ },
+ "systems": {
+  "beat-caro-kann": {
+   "name": "Pokonaj Caro-Kann",
+   "tagline": "Dwa skoczki, zdobycz przestrzeni i placówka e5 — Caro nie może oddychać"
+  }
+ }
 }

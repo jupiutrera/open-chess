@@ -1,195 +1,195 @@
 {
-  "lessons": {
-    "vienna-setup": {
-      "title": "Zbuduj system wiedeński od pierwszego ruchu",
-      "intro": "Wiedeń to system oparty na kolejności ruchów, więc zbudujesz go samodzielnie: najpierw z prowadzeniem, potem z pamięci, a na końcu przeciwko odpowiedziom, których naprawdę używają gracze klubowi.",
-      "steps": [
-        "To jest przepis na Wiedeń, e5 wysunięte, skoczek wymieniony na c3, a pion b odbity.",
-        "Zagraj główny gambit wiedeński przeciwko …Nf6.",
-        "Teraz powtórz z pamięci główny wariant z …Nf6.",
-        "Czarne naśladują ruchy przez …Nc6 i …Bc5.",
-        "Powtórz z pamięci ukaranie naśladowcy.",
-        "Czarne rozwijają …Bc5 bez naśladowania skoczka.",
-        "Czarne grają solidny wariant poboczny …d6.",
-        "Czarne próbują powolnego wariantu pobocznego …c6.",
-        "Pięć odpowiedzi, jedna umiejętność: wybieraj gałąź Wiednia według tego, co ujawniają czarne."
-      ],
-      "notes": {
-        "1": {
-          "0": "e4 zajmuje centrum, zanim rozpocznie się wiedeńska zwłoka.",
-          "2": "Nc3 broni e4, zostawiając pionowi f swobodę.",
-          "4": "Przeciwko …Nf6 ruch f4 to gambit wiedeński.",
-          "6": "fxe5 odzyskuje piona i otwiera grę w centrum.",
-          "8": "Qf3 natychmiast atakuje wysuniętego skoczka.",
-          "10": "bxc3 akceptuje zdwojone piony, aby wspierać d4."
-        },
-        "2": {
-          "0": "e4 zajmuje centrum, zanim rozpocznie się wiedeńska zwłoka.",
-          "2": "Nc3 broni e4, zostawiając pionowi f swobodę.",
-          "4": "Przeciwko …Nf6 ruch f4 to gambit wiedeński.",
-          "6": "fxe5 odzyskuje piona i otwiera grę w centrum.",
-          "8": "Qf3 natychmiast atakuje wysuniętego skoczka.",
-          "10": "bxc3 akceptuje zdwojone piony, aby wspierać d4."
-        },
-        "3": {
-          "0": "e4 najpierw zajmuje centrum.",
-          "2": "Nc3 broni e4 i zachowuje elastyczność hetmana.",
-          "4": "Bc4 rozwija się w stronę f7, zanim czarne całkowicie skopiują ustawienie.",
-          "6": "Ponieważ Nf3 jest opóźnione, Qg4 może wcześnie zaatakować g7.",
-          "8": "Nd5 atakuje hetmana i wrażliwe pole c7.",
-          "10": "Kd1 wychodzi z szacha bez paniki.",
-          "12": "Nh3 atakuje hetmana i osłania f2.",
-          "14": "d3 zamyka sieć wokół wędrującego hetmana."
-        },
-        "4": {
-          "0": "e4 najpierw zajmuje centrum.",
-          "2": "Nc3 broni e4 i zachowuje elastyczność hetmana.",
-          "4": "Bc4 rozwija się w stronę f7, zanim czarne całkowicie skopiują ustawienie.",
-          "6": "Ponieważ Nf3 jest opóźnione, Qg4 może wcześnie zaatakować g7.",
-          "8": "Nd5 atakuje hetmana i wrażliwe pole c7.",
-          "10": "Kd1 wychodzi z szacha bez paniki.",
-          "12": "Nh3 atakuje hetmana i osłania f2.",
-          "14": "d3 zamyka sieć wokół wędrującego hetmana."
-        },
-        "5": {
-          "0": "e4 najpierw zajmuje centrum.",
-          "2": "Nc3 broni e4 i pozostawia otwarte opcje.",
-          "4": "Bc4 odpowiada na skopiowanie gońca rozwinięciem figury.",
-          "6": "d3 utrzymuje centrum zwarte i elastyczne.",
-          "8": "Nf3 rozwija figurę i strzeże e5 przed roszadą.",
-          "10": "Najpierw zrochuj; presja w Wiedniu może poczekać."
-        },
-        "6": {
-          "0": "e4 najpierw zajmuje centrum.",
-          "2": "Nc3 broni e4, pozostając elastycznym.",
-          "4": "Przeciwko powolnemu …d6 rozwiń Nf3, zanim się zwiążesz.",
-          "6": "Bc4 rozwija się w stronę miękkiego pola f7.",
-          "8": "d3 utrzymuje twoje centrum solidne.",
-          "10": "Zrochuj, zanim wybierzesz późniejszy plan z f4."
-        },
-        "7": {
-          "0": "e4 najpierw zajmuje centrum.",
-          "2": "Nc3 broni e4, pozostając elastycznym.",
-          "4": "d4 natychmiast karze powolne …c6 czarnych.",
-          "6": "Qxd4 centralizuje hetmana, zanim czarne zdążą go przepędzić.",
-          "8": "Bf4 rozwija figury i naciska na cofniętego pionka d6.",
-          "10": "Zrób długą roszadę i połącz wieże z przewagą w rozwoju."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Czarne przejmują przestrzeń w centrum i otwierają gońce; e5 staje się też celem twojego f4, a Nc3 zachowuje wolne opcje.",
-          "3": "Czarne rozwijają się i atakują e4, ale zapraszają gambit wiedeński; f4 natychmiast kwestionuje e5.",
-          "5": "Czarny kontratakuje, zanim straci centrum, oddając piona za aktywność; fxe5 przyjmuje walkę w centrum.",
-          "7": "Czarny centralizuje skoczka i odzyskuje materiał, ale wcześnie wchodzi do twojego obozu; Qf3 atakuje go natychmiast.",
-          "9": "Czarny wymienia wysuniętego skoczka, zanim ten zostanie uwięziony, ale poprawia twoje centrum; bxc3 przygotowuje d4."
-        },
-        "2": {
-          "1": "Czarne przejmują przestrzeń w centrum i otwierają gońce; e5 staje się też celem twojego f4, a Nc3 zachowuje wolne opcje.",
-          "3": "Czarne rozwijają się i atakują e4, ale zapraszają gambit wiedeński; f4 natychmiast kwestionuje e5.",
-          "5": "Czarny kontratakuje, zanim straci centrum, oddając piona za aktywność; fxe5 przyjmuje walkę w centrum.",
-          "7": "Czarny centralizuje skoczka i odzyskuje materiał, ale wcześnie wchodzi do twojego obozu; Qf3 atakuje go natychmiast.",
-          "9": "Czarny wymienia wysuniętego skoczka, zanim ten zostanie uwięziony, ale poprawia twoje centrum; bxc3 przygotowuje d4."
-        },
-        "3": {
-          "1": "Czarne przejmują przestrzeń w centrum i otwierają gońce; e5 staje się też celem twojego f4, a Nc3 zachowuje wolne opcje.",
-          "3": "Czarny kopiuje twój rozwój i broni e5, ale ignoruje pułapkę w kolejności ruchów; Bc4 rozpoczyna test lustrzany.",
-          "5": "Czarny lustrzanie rozwija gońca i patrzy na f2, lecz ślepo kończy kopiowanie; Qg4 to ruch, o którym kopia zapomniała.",
-          "7": "Czarny broni g7, atakując f2, ale zbyt wcześnie wyprowadza hetmana; Nd5 uderza jednocześnie w hetmana i c7.",
-          "9": "Czarny zgarnia piona z szachem i liczy na panikę, ale izoluje hetmana; Kd1 spokojnie zamyka drogi ucieczki.",
-          "11": "Czarny odpina się i broni g7 kosztem prawa do roszady; Nh3 rozpoczyna ostateczne polowanie na hetmana.",
-          "13": "Czarny centralizuje uwięzionego hetmana i grozi figurami, ale nie ma pól ucieczki; d3 domyka siatkę."
-        },
-        "4": {
-          "1": "Czarne przejmują przestrzeń w centrum i otwierają gońce; e5 staje się też celem twojego f4, a Nc3 zachowuje wolne opcje.",
-          "3": "Czarny kopiuje twój rozwój i broni e5, ale ignoruje pułapkę w kolejności ruchów; Bc4 rozpoczyna test lustrzany.",
-          "5": "Czarny lustrzanie rozwija gońca i patrzy na f2, lecz ślepo kończy kopiowanie; Qg4 to ruch, o którym kopia zapomniała.",
-          "7": "Czarny broni g7, atakując f2, ale zbyt wcześnie wyprowadza hetmana; Nd5 uderza jednocześnie w hetmana i c7.",
-          "9": "Czarny zgarnia piona z szachem i liczy na panikę, ale izoluje hetmana; Kd1 spokojnie zamyka drogi ucieczki.",
-          "11": "Czarny odpina się i broni g7 kosztem prawa do roszady; Nh3 rozpoczyna ostateczne polowanie na hetmana.",
-          "13": "Czarny centralizuje uwięzionego hetmana i grozi figurami, ale nie ma pól ucieczki; d3 domyka siatkę."
-        },
-        "5": {
-          "1": "Czarne przejmują przestrzeń w centrum i otwierają gońce; e5 staje się też celem twojego f4, a Nc3 zachowuje wolne opcje.",
-          "3": "Czarny rozwija się aktywnie i patrzy na f2, zanim zdecyduje się na skoczka; Bc4 odpowiada rozwojem bez rezygnacji z f7.",
-          "5": "Czarny umacnia e5 i unika gambitowych wariantów, ale akceptuje pasywne centrum; d3 utrzymuje elastyczną strukturę.",
-          "7": "Czarny rozwija figurę i atakuje e4, ale zdradza główny plan; Nf3 broni spokojnie.",
-          "9": "Czarny kończy naturalny rozwój i broni e5, lecz nie zdobywa centrum; roszada daje ci bezpieczniejszego króla."
-        },
-        "6": {
-          "1": "Czarne przejmują przestrzeń w centrum i otwierają gońce; e5 staje się też celem twojego f4, a Nc3 zachowuje wolne opcje.",
-          "3": "Czarny wzmacnia e5 i unika ostrej teorii, ale oddaje przestrzeń; Nf3 rozwija się bez żadnych kosztów.",
-          "5": "Czarny atakuje e4 i rozwija figurę, lecz pozostaje stłoczony; Bc4 celuje w f7 przed zobowiązaniem w centrum.",
-          "7": "Czarny wybiera bezpieczeństwo zamiast kontry, ale nie zadaje żadnych pytań; d3 utrzymuje twoje ustawienie solidne.",
-          "9": "Czarny najpierw zabezpiecza króla, ale pozostawia ci wolność wyboru; zrób roszadę, zanim zdecydujesz o f4."
-        },
-        "7": {
-          "1": "Czarne przejmują przestrzeń w centrum i otwierają gońce; e5 staje się też celem twojego f4, a Nc3 zachowuje wolne opcje.",
-          "3": "Czarny przygotowuje …d5 i unika teorii, ale traci tempo nierozwijając figury; d4 natychmiast zajmuje centrum.",
-          "5": "Czarny wymienia, by zatrzymać szerokie centrum pionowe, ale otwiera linie twoim figurom; Qxd4 centralizuje z tempem.",
-          "7": "Czarne trzymają zwarte centrum i rozwijają się powoli, lecz pozostają bierne; Bf4 celuje w zacofanego piona.",
-          "9": "Czarne wreszcie rozwijają skrzydło królewskie, a skrzydło hetmańskie śpi; długa roszada wykorzystuje twoje wyprzedzenie."
-        }
-      }
+ "lessons": {
+  "vienna-setup": {
+   "title": "Zbuduj system wiedeński od pierwszego ruchu",
+   "intro": "Wiedeń to system oparty na kolejności ruchów, więc zbudujesz go samodzielnie: najpierw z prowadzeniem, potem z pamięci, a na końcu przeciwko odpowiedziom, których naprawdę używają gracze klubowi.",
+   "steps": [
+    "To jest przepis na Wiedeń, e5 wysunięte, skoczek wymieniony na c3, a pion b odbity.",
+    "Zagraj główny gambit wiedeński przeciwko …Nf6.",
+    "Teraz powtórz z pamięci główny wariant z …Nf6.",
+    "Czarne naśladują ruchy przez …Nc6 i …Bc5.",
+    "Powtórz z pamięci ukaranie naśladowcy.",
+    "Czarne rozwijają …Bc5 bez naśladowania skoczka.",
+    "Czarne grają solidny wariant poboczny …d6.",
+    "Czarne próbują powolnego wariantu pobocznego …c6.",
+    "Pięć odpowiedzi, jedna umiejętność: wybieraj gałąź Wiednia według tego, co ujawniają czarne."
+   ],
+   "notes": {
+    "1": {
+     "0": "e4 zajmuje centrum, zanim rozpocznie się wiedeńska zwłoka.",
+     "2": "Nc3 broni e4, zostawiając pionowi f swobodę.",
+     "4": "Przeciwko …Nf6 ruch f4 to gambit wiedeński.",
+     "6": "fxe5 odzyskuje piona i otwiera grę w centrum.",
+     "8": "Qf3 natychmiast atakuje wysuniętego skoczka.",
+     "10": "bxc3 akceptuje zdwojone piony, aby wspierać d4."
     },
-    "vienna-1": {
-      "title": "Wiedeńska: najpierw zwłoka, potem cios",
-      "intro": "Wiedeńska ukrywa cios za spokojnym drugim ruchem. Naucz się, dlaczego białe opóźniają Nf3, kiedy f4 staje się gambitem i dlaczego przyjęcie go jest tak niebezpieczne.",
-      "steps": [
-        "Nc3 wygląda skromnie, ale jest bronią kolejności ruchów.",
-        "Pokaż, że pion nigdy nie był naprawdę darmowy.",
-        "Zbuduj centrum, które gambit miał kupić.",
-        "d4! uzupełnia szerokie centrum."
-      ],
-      "why": {
-        "1": "Najpierw e5!: skoczek nie ma pola do przodu i musi wracać. Potem Nf3 zatrzymuje …Qh4+, rozwija figurę i pozostawia białe panujące w centrum mimo piona mniej.",
-        "2": "d4! uzupełnia szerokie centrum. Czarne nadal mają f4, ale każda biała figura rozwinie się z zyskiem tempa przeciwko odsłoniętemu pionowi i ściśniętym skoczkom."
-      }
+    "2": {
+     "0": "e4 zajmuje centrum, zanim rozpocznie się wiedeńska zwłoka.",
+     "2": "Nc3 broni e4, zostawiając pionowi f swobodę.",
+     "4": "Przeciwko …Nf6 ruch f4 to gambit wiedeński.",
+     "6": "fxe5 odzyskuje piona i otwiera grę w centrum.",
+     "8": "Qf3 natychmiast atakuje wysuniętego skoczka.",
+     "10": "bxc3 akceptuje zdwojone piony, aby wspierać d4."
     },
-    "vienna-2": {
-      "title": "Plany wiedeńskiej: centrum najpierw",
-      "intro": "Wiedeńska nie jest jednym trikiem. Przeciwko linii głównej odbudowujesz łańcuch pionów, przeciwko powolnym obronom rozwijasz się i otwierasz linię f, a przeciwko błędom gonisz skoczki.",
-      "steps": [
-        "Po …Nxc3 odbicie pionem b jest często praktycznym wyborem.",
-        "…c5 atakuje twój łańcuch, zanim go dokończysz.",
-        "Wybierz ruch, który zmienia cel.",
-        "…Nc6 wygląda na spokojną odmowę, ale nie walczy z gambitem.",
-        "Ukarz bierną odmowę. Bij z tempem, potem zbuduj centrum.",
-        "Użyj wiązania, które rozwija figurę.",
-        "Bb5+! rozwija figurę z szachem i wiąże skoczka, zanim czarne wygodnie zakwestionują twoje centrum."
-      ],
-      "why": {
-        "2": "Qg3! zatrzymuje łatwy rozwój, ponieważ g7 jest słabe. Czarne muszą najpierw rozwiązać skrzydło królewskie, podczas gdy twoje centrum przetrwa, a Nf3, Bb5 albo d4 przyjdą we właściwym momencie.",
-        "4": "fxe5! zmusza skoczka do wejścia na e5, potem d4 znowu go atakuje, zajmując środek. Białe zyskują czas, przestrzeń i wyraźną przewagę rozwoju za darmo.",
-        "5": "Bb5+! rozwija figurę z szachem i wiąże skoczka, zanim czarne wygodnie zakwestionują twoje centrum. Najpierw popraw figury, potem zdecyduj, kiedy d4 będzie gotowe."
-      }
+    "3": {
+     "0": "e4 najpierw zajmuje centrum.",
+     "2": "Nc3 broni e4 i zachowuje elastyczność hetmana.",
+     "4": "Bc4 rozwija się w stronę f7, zanim czarne całkowicie skopiują ustawienie.",
+     "6": "Ponieważ Nf3 jest opóźnione, Qg4 może wcześnie zaatakować g7.",
+     "8": "Nd5 atakuje hetmana i wrażliwe pole c7.",
+     "10": "Kd1 wychodzi z szacha bez paniki.",
+     "12": "Nh3 atakuje hetmana i osłania f2.",
+     "14": "Qg5 centralizuje polowanie na hetmana — czarne są stracone."
     },
-    "vienna-3": {
-      "title": "Pułapki wiedeńskiej: sieć na hetmana",
-      "intro": "Pułapki wiedeńskiej są pouczające, bo karzą prawdziwe błędy: ślepe kopiowanie, zabieranie zatrutych pionów i bicie e4 bez znajomości linii Frankenstein-Dracula.",
-      "steps": [
-        "Czarne skopiowały twoje ustawienie. Użyj ruchu możliwego tylko dlatego, że Nf3 został opóźniony.",
-        "Użyj ruchu możliwego tylko dlatego, że Nf3 został opóźniony.",
-        "…Qf6 broni g7 i atakuje f2, więc czarne czują się sprytne.",
-        "Rozpocznij polowanie na hetmana jednym skokiem skoczka.",
-        "Zamknij sieć.",
-        "Znajdź ruch presji.",
-        "Rozpocznij ostatnie zacieśnianie sieci.",
-        "Nh3! atakuje hetmana, jednocześnie osłaniając f2."
-      ],
-      "why": {
-        "1": "Qg4! atakuje g7, zanim czarne się zorganizują. Skopiowana pozycja wygląda symetrycznie, lecz twój hetman już jest aktywny, podczas gdy czarne figury blokują własne obrony.",
-        "3": "Nd5! atakuje jednocześnie hetmana i c7. Jeśli czarne mimo to zabiorą f2, hetman opuszcza centrum i wchodzi w sieć: Kd1, Nh3, d3 i c3 zamykają wyjścia.",
-        "4": "d3! odbiera hetmanowi ostatnie pole oddechu i przygotowuje c3. Zdobycie hetmana przez ograniczanie pól, a nie szalone gonienie, jest prawdziwą lekcją tej pułapki.",
-        "5": "Nb5! atakuje c7, zanim czarne zdążą się skoordynować. Sens linii nie jest natychmiastowy mat; to bezlitosna presja na stronę, która cofnęła figury, by się bronić.",
-        "6": "Nh3! atakuje hetmana, jednocześnie osłaniając f2. Gdy hetman wycofa się na d4, ruch d3 odbiera ostatnie powietrze i przygotowuje c3 — ograniczanie jest lepsze niż szalony pościg."
-      }
+    "4": {
+     "0": "e4 najpierw zajmuje centrum.",
+     "2": "Nc3 broni e4 i zachowuje elastyczność hetmana.",
+     "4": "Bc4 rozwija się w stronę f7, zanim czarne całkowicie skopiują ustawienie.",
+     "6": "Ponieważ Nf3 jest opóźnione, Qg4 może wcześnie zaatakować g7.",
+     "8": "Nd5 atakuje hetmana i wrażliwe pole c7.",
+     "10": "Kd1 wychodzi z szacha bez paniki.",
+     "12": "Nh3 atakuje hetmana i osłania f2.",
+     "14": "Qg5 centralizuje polowanie na hetmana — czarne są stracone."
+    },
+    "5": {
+     "0": "e4 najpierw zajmuje centrum.",
+     "2": "Nc3 broni e4 i pozostawia otwarte opcje.",
+     "4": "Bc4 odpowiada na skopiowanie gońca rozwinięciem figury.",
+     "6": "d3 utrzymuje centrum zwarte i elastyczne.",
+     "8": "Nf3 rozwija figurę i strzeże e5 przed roszadą.",
+     "10": "Najpierw zrochuj; presja w Wiedniu może poczekać."
+    },
+    "6": {
+     "0": "e4 najpierw zajmuje centrum.",
+     "2": "Nc3 broni e4, pozostając elastycznym.",
+     "4": "Przeciwko powolnemu …d6 rozwiń Nf3, zanim się zwiążesz.",
+     "6": "Bc4 rozwija się w stronę miękkiego pola f7.",
+     "8": "d3 utrzymuje twoje centrum solidne.",
+     "10": "Zrochuj, zanim wybierzesz późniejszy plan z f4."
+    },
+    "7": {
+     "0": "e4 najpierw zajmuje centrum.",
+     "2": "Nc3 broni e4, pozostając elastycznym.",
+     "4": "d4 natychmiast karze powolne …c6 czarnych.",
+     "6": "Qxd4 centralizuje hetmana, zanim czarne zdążą go przepędzić.",
+     "8": "Bf4 rozwija figury i naciska na cofniętego pionka d6.",
+     "10": "Zrób długą roszadę i połącz wieże z przewagą w rozwoju."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "1": "Czarne przejmują przestrzeń w centrum i otwierają gońce; e5 staje się też celem twojego f4, a Nc3 zachowuje wolne opcje.",
+     "3": "Czarne rozwijają się i atakują e4, ale zapraszają gambit wiedeński; f4 natychmiast kwestionuje e5.",
+     "5": "Czarny kontratakuje, zanim straci centrum, oddając piona za aktywność; fxe5 przyjmuje walkę w centrum.",
+     "7": "Czarny centralizuje skoczka i odzyskuje materiał, ale wcześnie wchodzi do twojego obozu; Qf3 atakuje go natychmiast.",
+     "9": "Czarny wymienia wysuniętego skoczka, zanim ten zostanie uwięziony, ale poprawia twoje centrum; bxc3 przygotowuje d4."
+    },
+    "2": {
+     "1": "Czarne przejmują przestrzeń w centrum i otwierają gońce; e5 staje się też celem twojego f4, a Nc3 zachowuje wolne opcje.",
+     "3": "Czarne rozwijają się i atakują e4, ale zapraszają gambit wiedeński; f4 natychmiast kwestionuje e5.",
+     "5": "Czarny kontratakuje, zanim straci centrum, oddając piona za aktywność; fxe5 przyjmuje walkę w centrum.",
+     "7": "Czarny centralizuje skoczka i odzyskuje materiał, ale wcześnie wchodzi do twojego obozu; Qf3 atakuje go natychmiast.",
+     "9": "Czarny wymienia wysuniętego skoczka, zanim ten zostanie uwięziony, ale poprawia twoje centrum; bxc3 przygotowuje d4."
+    },
+    "3": {
+     "1": "Czarne przejmują przestrzeń w centrum i otwierają gońce; e5 staje się też celem twojego f4, a Nc3 zachowuje wolne opcje.",
+     "3": "Czarny kopiuje twój rozwój i broni e5, ale ignoruje pułapkę w kolejności ruchów; Bc4 rozpoczyna test lustrzany.",
+     "5": "Czarny lustrzanie rozwija gońca i patrzy na f2, lecz ślepo kończy kopiowanie; Qg4 to ruch, o którym kopia zapomniała.",
+     "7": "Czarny broni g7, atakując f2, ale zbyt wcześnie wyprowadza hetmana; Nd5 uderza jednocześnie w hetmana i c7.",
+     "9": "Czarny zgarnia piona z szachem i liczy na panikę, ale izoluje hetmana; Kd1 spokojnie zamyka drogi ucieczki.",
+     "11": "Czarny odpina się i broni g7 kosztem prawa do roszady; Nh3 rozpoczyna ostateczne polowanie na hetmana.",
+     "13": "h5 wypędza hetmana z g4 — nie ma dobrego wyjścia."
+    },
+    "4": {
+     "1": "Czarne przejmują przestrzeń w centrum i otwierają gońce; e5 staje się też celem twojego f4, a Nc3 zachowuje wolne opcje.",
+     "3": "Czarny kopiuje twój rozwój i broni e5, ale ignoruje pułapkę w kolejności ruchów; Bc4 rozpoczyna test lustrzany.",
+     "5": "Czarny lustrzanie rozwija gońca i patrzy na f2, lecz ślepo kończy kopiowanie; Qg4 to ruch, o którym kopia zapomniała.",
+     "7": "Czarny broni g7, atakując f2, ale zbyt wcześnie wyprowadza hetmana; Nd5 uderza jednocześnie w hetmana i c7.",
+     "9": "Czarny zgarnia piona z szachem i liczy na panikę, ale izoluje hetmana; Kd1 spokojnie zamyka drogi ucieczki.",
+     "11": "Czarny odpina się i broni g7 kosztem prawa do roszady; Nh3 rozpoczyna ostateczne polowanie na hetmana.",
+     "13": "h5 wypędza hetmana z g4 — nie ma dobrego wyjścia."
+    },
+    "5": {
+     "1": "Czarne przejmują przestrzeń w centrum i otwierają gońce; e5 staje się też celem twojego f4, a Nc3 zachowuje wolne opcje.",
+     "3": "Czarny rozwija się aktywnie i patrzy na f2, zanim zdecyduje się na skoczka; Bc4 odpowiada rozwojem bez rezygnacji z f7.",
+     "5": "Czarny umacnia e5 i unika gambitowych wariantów, ale akceptuje pasywne centrum; d3 utrzymuje elastyczną strukturę.",
+     "7": "Czarny rozwija figurę i atakuje e4, ale zdradza główny plan; Nf3 broni spokojnie.",
+     "9": "Czarny kończy naturalny rozwój i broni e5, lecz nie zdobywa centrum; roszada daje ci bezpieczniejszego króla."
+    },
+    "6": {
+     "1": "Czarne przejmują przestrzeń w centrum i otwierają gońce; e5 staje się też celem twojego f4, a Nc3 zachowuje wolne opcje.",
+     "3": "Czarny wzmacnia e5 i unika ostrej teorii, ale oddaje przestrzeń; Nf3 rozwija się bez żadnych kosztów.",
+     "5": "Czarny atakuje e4 i rozwija figurę, lecz pozostaje stłoczony; Bc4 celuje w f7 przed zobowiązaniem w centrum.",
+     "7": "Czarny wybiera bezpieczeństwo zamiast kontry, ale nie zadaje żadnych pytań; d3 utrzymuje twoje ustawienie solidne.",
+     "9": "Czarny najpierw zabezpiecza króla, ale pozostawia ci wolność wyboru; zrób roszadę, zanim zdecydujesz o f4."
+    },
+    "7": {
+     "1": "Czarne przejmują przestrzeń w centrum i otwierają gońce; e5 staje się też celem twojego f4, a Nc3 zachowuje wolne opcje.",
+     "3": "Czarny przygotowuje …d5 i unika teorii, ale traci tempo nierozwijając figury; d4 natychmiast zajmuje centrum.",
+     "5": "Czarny wymienia, by zatrzymać szerokie centrum pionowe, ale otwiera linie twoim figurom; Qxd4 centralizuje z tempem.",
+     "7": "Czarne trzymają zwarte centrum i rozwijają się powoli, lecz pozostają bierne; Bf4 celuje w zacofanego piona.",
+     "9": "Czarne wreszcie rozwijają skrzydło królewskie, a skrzydło hetmańskie śpi; długa roszada wykorzystuje twoje wyprzedzenie."
+    }
+   }
   },
-  "systems": {
-    "vienna": {
-      "name": "Partia wiedeńska",
-      "tagline": "Opóźnij Nf3, uderz przez f4 — i złap chciwych naśladowców w sieć"
-    }
+  "vienna-1": {
+   "title": "Wiedeńska: najpierw zwłoka, potem cios",
+   "intro": "Wiedeńska ukrywa cios za spokojnym drugim ruchem. Naucz się, dlaczego białe opóźniają Nf3, kiedy f4 staje się gambitem i dlaczego przyjęcie go jest tak niebezpieczne.",
+   "steps": [
+    "Nc3 wygląda skromnie, ale jest bronią kolejności ruchów.",
+    "Pokaż, że pion nigdy nie był naprawdę darmowy.",
+    "Zbuduj centrum, które gambit miał kupić.",
+    "d4! uzupełnia szerokie centrum."
+   ],
+   "why": {
+    "1": "Najpierw e5!: skoczek nie ma pola do przodu i musi wracać. Potem Nf3 zatrzymuje …Qh4+, rozwija figurę i pozostawia białe panujące w centrum mimo piona mniej.",
+    "2": "d4! uzupełnia szerokie centrum. Czarne nadal mają f4, ale każda biała figura rozwinie się z zyskiem tempa przeciwko odsłoniętemu pionowi i ściśniętym skoczkom."
+   }
+  },
+  "vienna-2": {
+   "title": "Plany wiedeńskiej: centrum najpierw",
+   "intro": "Wiedeńska nie jest jednym trikiem. Przeciwko linii głównej odbudowujesz łańcuch pionów, przeciwko powolnym obronom rozwijasz się i otwierasz linię f, a przeciwko błędom gonisz skoczki.",
+   "steps": [
+    "Po …Nxc3 odbicie pionem b jest często praktycznym wyborem.",
+    "…c5 atakuje twój łańcuch, zanim go dokończysz.",
+    "Wybierz ruch, który zmienia cel.",
+    "…Nc6 wygląda na spokojną odmowę, ale nie walczy z gambitem.",
+    "Ukarz bierną odmowę. Bij z tempem, potem zbuduj centrum.",
+    "Użyj wiązania, które rozwija figurę.",
+    "Bb5+! rozwija figurę z szachem i wiąże skoczka, zanim czarne wygodnie zakwestionują twoje centrum."
+   ],
+   "why": {
+    "2": "Qg3! zatrzymuje łatwy rozwój, ponieważ g7 jest słabe. Czarne muszą najpierw rozwiązać skrzydło królewskie, podczas gdy twoje centrum przetrwa, a Nf3, Bb5 albo d4 przyjdą we właściwym momencie.",
+    "4": "fxe5! zmusza skoczka do wejścia na e5, potem d4 znowu go atakuje, zajmując środek. Białe zyskują czas, przestrzeń i wyraźną przewagę rozwoju za darmo.",
+    "5": "Bb5+! rozwija figurę z szachem i wiąże skoczka, zanim czarne wygodnie zakwestionują twoje centrum. Najpierw popraw figury, potem zdecyduj, kiedy d4 będzie gotowe."
+   }
+  },
+  "vienna-3": {
+   "title": "Pułapki wiedeńskiej: sieć na hetmana",
+   "intro": "Pułapki wiedeńskiej są pouczające, bo karzą prawdziwe błędy: ślepe kopiowanie, zabieranie zatrutych pionów i bicie e4 bez znajomości linii Frankenstein-Dracula.",
+   "steps": [
+    "Czarne skopiowały twoje ustawienie. Użyj ruchu możliwego tylko dlatego, że Nf3 został opóźniony.",
+    "Użyj ruchu możliwego tylko dlatego, że Nf3 został opóźniony.",
+    "…Qf6 broni g7 i atakuje f2, więc czarne czują się sprytne.",
+    "Rozpocznij polowanie na hetmana jednym skokiem skoczka.",
+    "Zamknij sieć.",
+    "Znajdź ruch presji.",
+    "Rozpocznij ostatnie zacieśnianie sieci.",
+    "Nh3! atakuje hetmana, jednocześnie osłaniając f2."
+   ],
+   "why": {
+    "1": "Qg4! atakuje g7, zanim czarne się zorganizują. Skopiowana pozycja wygląda symetrycznie, lecz twój hetman już jest aktywny, podczas gdy czarne figury blokują własne obrony.",
+    "3": "Nd5! atakuje jednocześnie hetmana i c7. Jeśli czarne mimo to zabiorą f2, hetman opuszcza centrum i wchodzi w sieć: Kd1, Nh3, d3 i c3 zamykają wyjścia.",
+    "4": "d3! odbiera hetmanowi ostatnie pole oddechu i przygotowuje c3. Zdobycie hetmana przez ograniczanie pól, a nie szalone gonienie, jest prawdziwą lekcją tej pułapki.",
+    "5": "Nb5! atakuje c7, zanim czarne zdążą się skoordynować. Sens linii nie jest natychmiastowy mat; to bezlitosna presja na stronę, która cofnęła figury, by się bronić.",
+    "6": "Nh3! atakuje hetmana, jednocześnie osłaniając f2. Gdy hetman wycofa się na d4, ruch d3 odbiera ostatnie powietrze i przygotowuje c3 — ograniczanie jest lepsze niż szalony pościg."
+   }
   }
+ },
+ "systems": {
+  "vienna": {
+   "name": "Partia wiedeńska",
+   "tagline": "Opóźnij Nf3, uderz przez f4 — i złap chciwych naśladowców w sieć"
+  }
+ }
 }

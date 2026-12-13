@@ -1,182 +1,182 @@
 {
-  "lessons": {
-    "beat-caro-kann-setup": {
-      "title": "Battre la Caro : deux cavaliers dès le premier coup",
-      "intro": "La Caro-Kann ne veut qu'une chose : un pion en d5, un pion en c6 et une partie tranquille. Vous refusez avec deux cavaliers, un pion en d4 et un combat pour e5. Jouez chaque ligne à la main, puis de mémoire.",
-      "steps": [
-        "Votre dispositif cible, cavaliers en f3 et c3, un pion en e5.",
-        "Les Noirs clouent immédiatement.",
-        "La même ligne …Bg4, de mémoire.",
-        "Les Noirs prennent en e4.",
-        "La ligne …dxe4, de mémoire.",
-        "Les Noirs poussent …d4.",
-        "Les Noirs jouent …Bf5.",
-        "Les Noirs viennent de bloquer la colonne e avec …Ngf6. Punissez-le.",
-        "Vous l'avez jouée de quatre façons."
-      ],
-      "why": {
-        "7": "Nd6 est mat : le cavalier donne échec au roi en e8, et toutes les cases de fuite sont occupées par les propres pièces des Noirs."
-      },
-      "notes": {
-        "1": {
-          "0": "Prenez le centre et ouvrez les deux fous avant que le mur c6–d5 soit complet.",
-          "2": "Cavalier d'abord : il soutient e5 et garde d4 flexible.",
-          "4": "Le second cavalier attaque d5 et est prêt à reprendre en e4.",
-          "6": "Répondez au clouage sans vous affaiblir : Be2 garde h3 en réserve et permet au cavalier de reprendre.",
-          "8": "Maintenant le pion entre en jeu : d4 soutient e5 et défie le centre noir.",
-          "10": "Chassez le cavalier f6 : le pion e5 lui retire f6 et d6.",
-          "12": "Le cavalier se dirige vers e6/f7 ; les Noirs doivent d'abord répondre à l'échange de fous.",
-          "14": "Reprenez avec le cavalier : la colonne e reste fermée et le cavalier peut aller en f4 ou g3."
-        },
-        "2": {
-          "0": "Prenez le centre et ouvrez les deux fous avant que le mur c6–d5 ne soit complet.",
-          "2": "Le cavalier d'abord : il soutient e5 et garde d4 flexible.",
-          "4": "Le second cavalier attaque d5 et est prêt à reprendre en e4.",
-          "6": "Parez le clouage sans vous affaiblir : Be2 garde h3 en réserve et permet au cavalier de reprendre.",
-          "8": "Maintenant le pion entre en jeu : d4 soutient e5 et conteste le centre des Noirs.",
-          "10": "Chassez le cavalier de f6 : le pion e5 prive les Noirs de f6 et d6.",
-          "12": "Le cavalier se dirige vers e6/f7 ; les Noirs doivent d'abord répondre à l'échange de fous.",
-          "14": "Reprenez avec le cavalier : la colonne e reste fermée et le cavalier peut aller en f4 ou g3."
-        },
-        "3": {
-          "0": "Même premier coup : e4.",
-          "2": "Le cavalier soutient e5 et le d4 à venir.",
-          "4": "Le cavalier offre le pion e4 : si les Noirs le prennent, il reprend avec tempo.",
-          "6": "Reprenez au centre : le cavalier en e4 frappe c5, d6 et f6.",
-          "8": "La dame soutient le cavalier sur la colonne e et prépare le mat par Nd6.",
-          "10": "Reprenez avec la dame : la colonne e s'ouvre et le …Nd7 des Noirs doit surveiller Ne5.",
-          "12": "Le fou prend la diagonale a2–g8 et vise f7.",
-          "14": "La dame recule en e2, en gardant la colonne e et en couvrant d3.",
-          "16": "Le cavalier atterrit en e5, frappant f7 et d7 ; les Noirs doivent échanger ou reculer."
-        },
-        "4": {
-          "0": "Même premier coup : e4.",
-          "2": "Le cavalier soutient e5 et le d4 à venir.",
-          "4": "Le cavalier offre le pion e4 : si les Noirs le prennent, il reprend avec tempo.",
-          "6": "Reprenez au centre : le cavalier en e4 frappe c5, d6 et f6.",
-          "8": "La dame soutient le cavalier sur la colonne e et prépare le mat par Nd6.",
-          "10": "Reprenez avec la dame : la colonne e s'ouvre et le …Nd7 des Noirs doit surveiller Ne5.",
-          "12": "Le fou prend la diagonale a2–g8 et vise f7.",
-          "14": "La dame recule en e2, en gardant la colonne e et en couvrant d3.",
-          "16": "Le cavalier atterrit en e5, frappant f7 et d7 ; les Noirs doivent échanger ou reculer."
-        },
-        "5": {
-          "0": "e4 : le début ne change jamais.",
-          "2": "Développez le cavalier et gardez le centre flexible.",
-          "4": "Le cavalier attaque d5 ; …d4 est l’alternative pour les Noirs.",
-          "6": "Écartez-vous et préparez-vous à bloquer d4 avec c3.",
-          "8": "c3 frappe immédiatement le pion d4 et ouvre la route de la dame vers a4.",
-          "10": "Reprenez : le pion d4 est maintenant isolé et bloqué par le cavalier.",
-          "12": "La dame cloue le cavalier c6 et vise e5, la case que d4 ne peut pas couvrir.",
-          "14": "Le cavalier prend d4 : le pion tombe et le cavalier c6 reste cloué."
-        },
-        "6": {
-          "0": "e4.",
-          "2": "Le cavalier d’abord, comme toujours.",
-          "4": "Le cavalier offre le pion e4.",
-          "6": "Reprenez ; le fou en f5 est la cible.",
-          "8": "Le cavalier attaque le fou f5 et libère e4.",
-          "10": "Gagnez de l’espace et menacez h5, en piégeant le fou.",
-          "12": "Le cavalier prend e5 et frappe f7 ; le fou en h7 est presque piégé.",
-          "14": "La dame rejoint l’attaque sur f7 et h7."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Les Noirs préparent …d5 avec le pion c, afin qu’un pion puisse reprendre au centre.",
-          "3": "Les Noirs revendiquent le centre et vous invitent à échanger ou à avancer — tout l’intérêt de la Caro.",
-          "5": "Les Noirs clouent le cavalier c3 et visent …Bxf3, espérant abîmer vos pions.",
-          "7": "Les Noirs construisent le mur solide et gardent le fou c8 derrière pour l’instant.",
-          "9": "Les Noirs se développent et frappent e4, en cherchant à vous forcer à défendre ou à échanger.",
-          "11": "Les Noirs reculent le cavalier et préparent …c5 contre votre pion d4.",
-          "13": "Les Noirs échangent le fou pour vous laisser avec un cavalier en e2 et sans paire de fous.",
-          "15": "Les Noirs terminent leur développement et se préparent à roquer ; le pion e5 reste une épine."
-        },
-        "2": {
-          "1": "Les Noirs préparent …d5 avec le pion c, afin qu’un pion puisse reprendre au centre.",
-          "3": "Les Noirs revendiquent le centre et vous invitent à échanger ou à avancer — tout l’intérêt de la Caro.",
-          "5": "Les Noirs clouent le cavalier c3 et visent …Bxf3, espérant abîmer vos pions.",
-          "7": "Les Noirs construisent le mur solide et gardent le fou c8 derrière pour l’instant.",
-          "9": "Les Noirs se développent et frappent e4, en cherchant à vous forcer à défendre ou à échanger.",
-          "11": "Les Noirs reculent le cavalier et préparent …c5 contre votre pion d4.",
-          "13": "Les Noirs échangent le fou pour vous laisser avec un cavalier en e2 et sans paire de fous.",
-          "15": "Les Noirs terminent leur développement et se préparent à roquer ; le pion e5 reste une épine."
-        },
-        "3": {
-          "1": "Les Noirs préparent …d5 avec le pion c.",
-          "3": "Les Noirs revendiquent le centre et invitent à l'échange.",
-          "5": "Les Noirs prennent le pion e4 — le coup sur lequel toute la Caro est bâtie.",
-          "7": "Les Noirs se développent et attaquent le cavalier e4, espérant l'échanger.",
-          "9": "Les Noirs échangent le cavalier pour émousser votre attaque et ouvrir la colonne e.",
-          "11": "Les Noirs se développent et préparent …Nf6, mais la colonne e est dangereuse.",
-          "13": "Les Noirs contestent la colonne e et lorgnent …Bg4.",
-          "15": "Les Noirs clouent le cavalier f3 et préparent …Be6.",
-          "17": "Les Noirs bloquent la colonne e et contestent le cavalier e5."
-        },
-        "4": {
-          "1": "Les Noirs préparent …d5 avec le pion c.",
-          "3": "Les Noirs revendiquent le centre et invitent à l'échange.",
-          "5": "Les Noirs prennent le pion e4 — le coup sur lequel toute la Caro est bâtie.",
-          "7": "Les Noirs se développent et attaquent le cavalier e4, espérant l'échanger.",
-          "9": "Les Noirs échangent le cavalier pour émousser votre attaque et ouvrir la colonne e.",
-          "11": "Les Noirs se développent et préparent …Nf6, mais la colonne e est dangereuse.",
-          "13": "Les Noirs contestent la colonne e et lorgnent …Bg4.",
-          "15": "Les Noirs clouent le cavalier f3 et préparent …Be6.",
-          "17": "Les Noirs bloquent la colonne e et contestent le cavalier e5."
-        },
-        "5": {
-          "1": "Les Noirs préparent …d5 avec le pion c.",
-          "3": "Les Noirs revendiquent le centre.",
-          "5": "Les Noirs poussent au-delà de votre cavalier, gagnant de l'espace et frappant c3.",
-          "7": "Les Noirs soutiennent d4 et préparent …Nc6 pour faire pression sur le pion.",
-          "9": "Les Noirs défendent d4 et se développent, vous invitant à prendre.",
-          "11": "Les Noirs échangent sur d4, laissant le pion isolé mais actif.",
-          "13": "Les Noirs défendent d4 avec la dame et lorgnent b2.",
-          "15": "Les Noirs ouvrent le fou et préparent le roque."
-        },
-        "6": {
-          "1": "Les Noirs préparent …d5 avec le pion c.",
-          "3": "Les Noirs revendiquent le centre.",
-          "5": "Les Noirs prennent le pion e4.",
-          "7": "Les Noirs développent le fou hors de la chaîne — la fierté de la Caro.",
-          "9": "Les Noirs reculent et gardent le fou sur la diagonale h7–g6.",
-          "11": "Les Noirs empêchent h5 et donnent une case de fuite au fou.",
-          "13": "Les Noirs mettent le fou à l'abri, mais il est maintenant une cible.",
-          "15": "Les Noirs attaquent la dame et affaiblissent f7 et h6."
-        }
-      }
+ "lessons": {
+  "beat-caro-kann-setup": {
+   "title": "Battre la Caro : deux cavaliers dès le premier coup",
+   "intro": "La Caro-Kann ne veut qu'une chose : un pion en d5, un pion en c6 et une partie tranquille. Vous refusez avec deux cavaliers, un pion en d4 et un combat pour e5. Jouez chaque ligne à la main, puis de mémoire.",
+   "steps": [
+    "Votre dispositif cible, cavaliers en f3 et c3, un pion en e5.",
+    "Les Noirs clouent immédiatement.",
+    "La même ligne …Bg4, de mémoire.",
+    "Les Noirs prennent en e4.",
+    "La ligne …dxe4, de mémoire.",
+    "Les Noirs poussent …d4.",
+    "Les Noirs jouent …Bf5.",
+    "Les Noirs viennent de bloquer la colonne e avec …Ngf6. Punissez-le.",
+    "Vous l'avez jouée de quatre façons."
+   ],
+   "why": {
+    "7": "Nd6 est mat : le cavalier donne échec au roi en e8, et toutes les cases de fuite sont occupées par les propres pièces des Noirs."
+   },
+   "notes": {
+    "1": {
+     "0": "Prenez le centre et ouvrez les deux fous avant que le mur c6–d5 soit complet.",
+     "2": "Cavalier d'abord : il soutient e5 et garde d4 flexible.",
+     "4": "Le second cavalier attaque d5 et est prêt à reprendre en e4.",
+     "6": "Répondez au clouage sans vous affaiblir : Be2 garde h3 en réserve et permet au cavalier de reprendre.",
+     "8": "Maintenant le pion entre en jeu : d4 soutient e5 et défie le centre noir.",
+     "10": "Chassez le cavalier f6 : le pion e5 lui retire f6 et d6.",
+     "12": "Le cavalier se dirige vers e6/f7 ; les Noirs doivent d'abord répondre à l'échange de fous.",
+     "14": "Reprenez avec le cavalier : la colonne e reste fermée et le cavalier peut aller en f4 ou g3."
     },
-    "beat-caro-kann-1": {
-      "title": "Battez la Caro : étouffez le pion d4",
-      "intro": "Le mur de la Caro a deux points porteurs : le pion c6 et la case d4. Découvrez pourquoi …d4 transforme un pion fort en cible, et comment le cavalier c6 devient une faiblesse.",
-      "steps": [
-        "Quand les Noirs poussent …d4.",
-        "Prenez le pion gratuit.",
-        "Deux cibles, deux outils, c3 plus Ne2 contre le pion d4."
-      ],
-      "why": {
-        "1": "Le cavalier c6 ne peut pas reprendre : le déplacer expose le roi à Qa4+."
-      }
+    "2": {
+     "0": "Prenez le centre et ouvrez les deux fous avant que le mur c6–d5 ne soit complet.",
+     "2": "Le cavalier d'abord : il soutient e5 et garde d4 flexible.",
+     "4": "Le second cavalier attaque d5 et est prêt à reprendre en e4.",
+     "6": "Parez le clouage sans vous affaiblir : Be2 garde h3 en réserve et permet au cavalier de reprendre.",
+     "8": "Maintenant le pion entre en jeu : d4 soutient e5 et conteste le centre des Noirs.",
+     "10": "Chassez le cavalier de f6 : le pion e5 prive les Noirs de f6 et d6.",
+     "12": "Le cavalier se dirige vers e6/f7 ; les Noirs doivent d'abord répondre à l'échange de fous.",
+     "14": "Reprenez avec le cavalier : la colonne e reste fermée et le cavalier peut aller en f4 ou g3."
     },
-    "beat-caro-kann-2": {
-      "title": "Battez la Caro : mats et clouages",
-      "intro": "La Caro engendre deux types de pièges : l'étau de clouage et d'échange des Noirs, et les filets de mat que les Blancs obtiennent quand la colonne e s'ouvre. Apprenez à repérer les deux, puis retournez-les contre les Noirs.",
-      "steps": [
-        "Le piège systémique des Noirs est le clouage.",
-        "Infligez le mat étouffé.",
-        "Faites une percée.",
-        "Rappelez-vous les déclencheurs, un cavalier c6 cloué, un roi en e8 derrière ses propres pièces."
-      ],
-      "why": {
-        "1": "Nd6# : le roi est étouffé par sa propre armée. C'est le pire cauchemar du joueur de la Caro et la raison pour laquelle 5.Qe2 est une vraie arme, pas un coup tranquille.",
-        "2": "Nxf7! retire la couverture du roi. Après Kxf7, Qxe6+ est une double attaque sur le roi et le fou h7, et Qf7# referme le filet."
-      }
+    "3": {
+     "0": "Même premier coup : e4.",
+     "2": "Le cavalier soutient e5 et le d4 à venir.",
+     "4": "Le cavalier offre le pion e4 : si les Noirs le prennent, il reprend avec tempo.",
+     "6": "Reprenez au centre : le cavalier en e4 frappe c5, d6 et f6.",
+     "8": "La dame soutient le cavalier sur la colonne e et prépare le mat par Nd6.",
+     "10": "Reprenez avec la dame : la colonne e s'ouvre et le …Nd7 des Noirs doit surveiller Ne5.",
+     "12": "Le fou prend la diagonale a2–g8 et vise f7.",
+     "14": "La dame recule en e2, en gardant la colonne e et en couvrant d3.",
+     "16": "Le cavalier atterrit en e5, frappant f7 et d7 ; les Noirs doivent échanger ou reculer."
+    },
+    "4": {
+     "0": "Même premier coup : e4.",
+     "2": "Le cavalier soutient e5 et le d4 à venir.",
+     "4": "Le cavalier offre le pion e4 : si les Noirs le prennent, il reprend avec tempo.",
+     "6": "Reprenez au centre : le cavalier en e4 frappe c5, d6 et f6.",
+     "8": "La dame soutient le cavalier sur la colonne e et prépare le mat par Nd6.",
+     "10": "Reprenez avec la dame : la colonne e s'ouvre et le …Nd7 des Noirs doit surveiller Ne5.",
+     "12": "Le fou prend la diagonale a2–g8 et vise f7.",
+     "14": "La dame recule en e2, en gardant la colonne e et en couvrant d3.",
+     "16": "Le cavalier atterrit en e5, frappant f7 et d7 ; les Noirs doivent échanger ou reculer."
+    },
+    "5": {
+     "0": "e4 : le début ne change jamais.",
+     "2": "Développez le cavalier et gardez le centre flexible.",
+     "4": "Le cavalier attaque d5 ; …d4 est l’alternative pour les Noirs.",
+     "6": "Écartez-vous et préparez-vous à bloquer d4 avec c3.",
+     "8": "c3 frappe immédiatement le pion d4 et ouvre la route de la dame vers a4.",
+     "10": "Reprenez : le pion d4 est maintenant isolé et bloqué par le cavalier.",
+     "12": "La dame cloue le cavalier c6 et vise e5, la case que d4 ne peut pas couvrir.",
+     "14": "Le cavalier prend d4 : le pion tombe et le cavalier c6 reste cloué."
+    },
+    "6": {
+     "0": "e4.",
+     "2": "Le cavalier d’abord, comme toujours.",
+     "4": "Le cavalier offre le pion e4.",
+     "6": "Reprenez ; le fou en f5 est la cible.",
+     "8": "Le cavalier attaque le fou f5 et libère e4.",
+     "10": "Gagnez de l’espace et menacez h5, en piégeant le fou.",
+     "12": "Le cavalier prend e5 et frappe f7 ; le fou en h7 est presque piégé.",
+     "14": "La dame rejoint l’attaque sur f7 et h7."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "1": "Les Noirs préparent …d5 avec le pion c, afin qu’un pion puisse reprendre au centre.",
+     "3": "Les Noirs revendiquent le centre et vous invitent à échanger ou à avancer — tout l’intérêt de la Caro.",
+     "5": "Les Noirs clouent le cavalier c3 et visent …Bxf3, espérant abîmer vos pions.",
+     "7": "Les Noirs construisent le mur solide et gardent le fou c8 derrière pour l’instant.",
+     "9": "Les Noirs se développent et frappent e4, en cherchant à vous forcer à défendre ou à échanger.",
+     "11": "Les Noirs reculent le cavalier et préparent …c5 contre votre pion d4.",
+     "13": "Les Noirs échangent le fou pour vous laisser avec un cavalier en e2 et sans paire de fous.",
+     "15": "Les Noirs terminent leur développement et se préparent à roquer ; le pion e5 reste une épine."
+    },
+    "2": {
+     "1": "Les Noirs préparent …d5 avec le pion c, afin qu’un pion puisse reprendre au centre.",
+     "3": "Les Noirs revendiquent le centre et vous invitent à échanger ou à avancer — tout l’intérêt de la Caro.",
+     "5": "Les Noirs clouent le cavalier c3 et visent …Bxf3, espérant abîmer vos pions.",
+     "7": "Les Noirs construisent le mur solide et gardent le fou c8 derrière pour l’instant.",
+     "9": "Les Noirs se développent et frappent e4, en cherchant à vous forcer à défendre ou à échanger.",
+     "11": "Les Noirs reculent le cavalier et préparent …c5 contre votre pion d4.",
+     "13": "Les Noirs échangent le fou pour vous laisser avec un cavalier en e2 et sans paire de fous.",
+     "15": "Les Noirs terminent leur développement et se préparent à roquer ; le pion e5 reste une épine."
+    },
+    "3": {
+     "1": "Les Noirs préparent …d5 avec le pion c.",
+     "3": "Les Noirs revendiquent le centre et invitent à l'échange.",
+     "5": "Les Noirs prennent le pion e4 — le coup sur lequel toute la Caro est bâtie.",
+     "7": "Les Noirs se développent et attaquent le cavalier e4, espérant l'échanger.",
+     "9": "Les Noirs échangent le cavalier pour émousser votre attaque et ouvrir la colonne e.",
+     "11": "Les Noirs se développent et préparent …Nf6, mais la colonne e est dangereuse.",
+     "13": "Les Noirs contestent la colonne e et lorgnent …Bg4.",
+     "15": "Ff5 développe le fou hors de la chaîne de pions — l'orgueil de la Caro.",
+     "17": "Les Noirs bloquent la colonne e et contestent le cavalier e5."
+    },
+    "4": {
+     "1": "Les Noirs préparent …d5 avec le pion c.",
+     "3": "Les Noirs revendiquent le centre et invitent à l'échange.",
+     "5": "Les Noirs prennent le pion e4 — le coup sur lequel toute la Caro est bâtie.",
+     "7": "Les Noirs se développent et attaquent le cavalier e4, espérant l'échanger.",
+     "9": "Les Noirs échangent le cavalier pour émousser votre attaque et ouvrir la colonne e.",
+     "11": "Les Noirs se développent et préparent …Nf6, mais la colonne e est dangereuse.",
+     "13": "Les Noirs contestent la colonne e et lorgnent …Bg4.",
+     "15": "Ff5 développe le fou hors de la chaîne de pions — l'orgueil de la Caro.",
+     "17": "Les Noirs bloquent la colonne e et contestent le cavalier e5."
+    },
+    "5": {
+     "1": "Les Noirs préparent …d5 avec le pion c.",
+     "3": "Les Noirs revendiquent le centre.",
+     "5": "Les Noirs poussent au-delà de votre cavalier, gagnant de l'espace et frappant c3.",
+     "7": "Les Noirs soutiennent d4 et préparent …Nc6 pour faire pression sur le pion.",
+     "9": "Les Noirs défendent d4 et se développent, vous invitant à prendre.",
+     "11": "Les Noirs échangent sur d4, laissant le pion isolé mais actif.",
+     "13": "Fd7 se développe et garde indirectement le pion d4.",
+     "15": "a6 gagne de l'espace et vise b5."
+    },
+    "6": {
+     "1": "Les Noirs préparent …d5 avec le pion c.",
+     "3": "Les Noirs revendiquent le centre.",
+     "5": "Les Noirs prennent le pion e4.",
+     "7": "Les Noirs développent le fou hors de la chaîne — la fierté de la Caro.",
+     "9": "Les Noirs reculent et gardent le fou sur la diagonale h7–g6.",
+     "11": "Les Noirs empêchent h5 et donnent une case de fuite au fou.",
+     "13": "Fd7 se développe et garde indirectement le pion d4.",
+     "15": "a6 gagne de l'espace et vise b5."
+    }
+   }
   },
-  "systems": {
-    "beat-caro-kann": {
-      "name": "Battre la Caro-Kann",
-      "tagline": "Deux cavaliers, une prise d'espace et l'avant-poste e5 — la Caro ne peut plus respirer"
-    }
+  "beat-caro-kann-1": {
+   "title": "Battez la Caro : étouffez le pion d4",
+   "intro": "Le mur de la Caro a deux points porteurs : le pion c6 et la case d4. Découvrez pourquoi …d4 transforme un pion fort en cible, et comment le cavalier c6 devient une faiblesse.",
+   "steps": [
+    "Quand les Noirs poussent …d4.",
+    "Prenez le pion gratuit.",
+    "Deux cibles, deux outils, c3 plus Ne2 contre le pion d4."
+   ],
+   "why": {
+    "1": "Le cavalier c6 ne peut pas reprendre : le déplacer expose le roi à Qa4+."
+   }
+  },
+  "beat-caro-kann-2": {
+   "title": "Battez la Caro : mats et clouages",
+   "intro": "La Caro engendre deux types de pièges : l'étau de clouage et d'échange des Noirs, et les filets de mat que les Blancs obtiennent quand la colonne e s'ouvre. Apprenez à repérer les deux, puis retournez-les contre les Noirs.",
+   "steps": [
+    "Le piège systémique des Noirs est le clouage.",
+    "Infligez le mat étouffé.",
+    "Faites une percée.",
+    "Rappelez-vous les déclencheurs, un cavalier c6 cloué, un roi en e8 derrière ses propres pièces."
+   ],
+   "why": {
+    "1": "Nd6# : le roi est étouffé par sa propre armée. C'est le pire cauchemar du joueur de la Caro et la raison pour laquelle 5.Qe2 est une vraie arme, pas un coup tranquille.",
+    "2": "Nxf7! retire la couverture du roi. Après Kxf7, Qxe6+ est une double attaque sur le roi et le fou h7, et Qf7# referme le filet."
+   }
   }
+ },
+ "systems": {
+  "beat-caro-kann": {
+   "name": "Battre la Caro-Kann",
+   "tagline": "Deux cavaliers, une prise d'espace et l'avant-poste e5 — la Caro ne peut plus respirer"
+  }
+ }
 }

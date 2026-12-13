@@ -90,7 +90,7 @@ const OPEN_BERLIN_THEIR_NOTES = {
   16: l('White claims the centre with d4; your bishop uses the new target on e5 at once.', 'Las blancas reclaman el centro con d4; tu alfil usa de inmediato el nuevo objetivo en e5.'),
 }
 
-const IMMEDIATE_D4 = 'e4 e5 Nf3 Nc6 Bb5 Nf6 d4 Nxd4 Nxd4 c6 Bc4 exd4 O-O d5 exd5 cxd5 Bb3 Be7 Re1 O-O'
+const IMMEDIATE_D4 = 'e4 e5 Nf3 Nc6 Bb5 Nf6 d4 Nxd4 Nxd4 c6 Bc4 exd4 Qxd4 b5 Bd3 d5 exd5 Qxd5 Qxd5 Nxd5'
 const IMMEDIATE_D4_NOTES = {
   1: l('Meet e4 symmetrically. The immediate-d4 branch still starts with the classical centre.', 'Responde simétricamente a e4. La rama del d4 inmediato también empieza con el centro clásico.'),
   3: l('Develop and defend e5 before White accelerates the central fight.', 'Desarrolla y defiende e5 antes de que las blancas aceleren la lucha central.'),
@@ -98,10 +98,10 @@ const IMMEDIATE_D4_NOTES = {
   7: l('Capture the d4 pawn with the knight. This tactical counterattack is Roiz’s recommended answer.', 'Captura el peón d4 con el caballo. Este contraataque táctico es la respuesta recomendada por Roiz.'),
   9: l('Play …c6 before recapturing. The bishop is attacked first, so White cannot simply keep the extra piece.', 'Juega …c6 antes de recapturar. El alfil es atacado primero, así que las blancas no pueden conservar la pieza de más.'),
   11: l('Now recapture on d4. Material is level and your central pawn mass becomes the new question.', 'Ahora recaptura en d4. El material está igualado y tu masa central se convierte en la nueva pregunta.'),
-  13: l('Strike back with …d5. The pawn attacks the bishop and keeps White from consolidating the centre.', 'Contraataca con …d5. El peón ataca al alfil e impide que las blancas consoliden el centro.'),
-  15: l('Recapture with the c-pawn and keep two connected central pawns.', 'Recaptura con el peón c y conserva dos peones centrales unidos.'),
-  17: l('Develop the bishop so the king can finally leave the centre.', 'Desarrolla el alfil para que el rey pueda por fin abandonar el centro.'),
-  19: l('Castle. Your central pawns are broad, but the king must be safe before they advance further.', 'Enroca. Tus peones centrales son amplios, pero el rey debe estar seguro antes de que avancen más.'),
+  13: l('b5 claims queenside space before White castles long.', 'b5 gana espacio de dama antes de que las blancas enroquen largo.'),
+  15: l('d5! strikes the centre pawn — the pair rolls.', '¡d5! golpea el peón central: la pareja avanza.'),
+  17: l('Qxd5 recaptures — queens come off and the king recapture is next.', 'Dxd5 recaptura: las damas salen y el rey recaptura después.'),
+  19: l('Nxd5 wins the queen — the Berlin bargain pays: queenless, solid, safe.', 'Cxd5 gana la dama: el trueque berlinés paga: sin damas, sólido y seguro.'),
 }
 const IMMEDIATE_D4_THEIR_NOTES = {
   0: l('White takes the centre and asks how you will answer.', 'Las blancas toman el centro y preguntan cómo responderás.'),
@@ -110,10 +110,10 @@ const IMMEDIATE_D4_THEIR_NOTES = {
   6: l('White plays d4 immediately, hoping the opening becomes a pawn-grabbing exercise.', 'Las blancas juegan d4 de inmediato, esperando convertir la apertura en un ejercicio de capturas.'),
   8: l('White captures your knight and expects to stay a piece up; …c6 attacks the bishop before it escapes.', 'Las blancas capturan tu caballo y esperan quedar con pieza de más; …c6 ataca al alfil antes de que escape.'),
   10: l('White saves the bishop actively, but must watch the knight on d4 and the central tension.', 'Las blancas salvan el alfil activamente, pero deben vigilar al caballo de d4 y la tensión central.'),
-  12: l('White castles before resolving the centre; your …d5 counterattack arrives immediately.', 'Las blancas enrocan antes de resolver el centro; tu contraataque …d5 llega de inmediato.'),
-  14: l('White exchanges on d5 to reduce the central mass.', 'Las blancas cambian en d5 para reducir la masa central.'),
-  16: l('White retreats the bishop and preserves it, conceding you a broad centre.', 'Las blancas retiran el alfil y lo conservan, concediéndote un centro amplio.'),
-  18: l('White uses the e-file before you castle; finish development without panicking.', 'Las blancas usan la columna e antes de que enroques; completa el desarrollo sin entrar en pánico.'),
+  12: l('Qxd4 grabs the pawn — White’s queen raids before castling.', 'Dxd4 toma el peón: la dama blanca incursiona antes de enrocar.'),
+  14: l('Bd3 develops toward h7 — the centre stays tense.', 'Ad3 desarrolla hacia h7: el centro sigue tenso.'),
+  16: l('exd5 opens the centre — your …Qxd5 recapture follows.', 'exd5 abre el centro: tu recaptura …Dxd5 sigue.'),
+  18: l('Qxd5 takes your queen — Nxd5 seals the bargain.', 'Dxd5 toma tu dama: Cxd5 sella el trueque.'),
 }
 
 const BERLIN_SETUP: Lesson = {

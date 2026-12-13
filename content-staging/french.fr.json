@@ -1,217 +1,217 @@
 {
-  "lessons": {
-    "french-setup": {
-      "title": "Construis la Française dès le premier coup",
-      "intro": "Tu vas construire la défense Française de tes propres mains : d’abord guidé, puis de mémoire, puis contre les cinq essais blancs que tu rencontres vraiment.",
-      "steps": [
-        "Voici le combat français, …e6 et …d5 forment le mur, puis …c5 attaque sa base.",
-        "Contre la ligne principale avec Cc3.",
-        "Maintenant reconstruis la structure Winawer de mémoire.",
-        "Les Blancs choisissent la Tarrasch.",
-        "La structure contre la Tarrasch, de mémoire.",
-        "Les Blancs prennent de l’espace avec l’Avance.",
-        "Les Blancs échangent. De mémoire : la symétrie ne signifie pas passivité.",
-        "Les Blancs essaient la Winawer avec Ce2.",
-        "Tu as construit la Française de cinq façons."
-      ],
-      "notes": {
-        "1": {
-          "1": "Prépare d’abord …d5 ; le pion e est ton garde du corps central.",
-          "3": "Occupe le centre pendant qu’e6 le protège.",
-          "5": "Cloue le cavalier et augmente la pression sur e4.",
-          "7": "Frappe la base de la chaîne avant que les Blancs ne consolident leur prise d’espace.",
-          "9": "Double les pions c et enlève un défenseur central ; le fou a fait son travail.",
-          "11": "Développe le cavalier sans bloquer la pression de l’aile dame.",
-          "13": "Roque dans le marchandage Winawer : g7 est le prix du contre-jeu."
-        },
-        "2": {
-          "1": "Prépare d’abord …d5 ; le pion e est ton garde du corps central.",
-          "3": "Occupe le centre pendant qu’e6 le protège.",
-          "5": "Cloue le cavalier et augmente la pression sur e4.",
-          "7": "Frappe la base de la chaîne avant que les Blancs ne consolident leur prise d’espace.",
-          "9": "Double les pions c et enlève un défenseur central ; le fou a fait son travail.",
-          "11": "Développe le cavalier sans bloquer la pression de l’aile dame.",
-          "13": "Roque dans le marchandage Winawer : g7 est le prix du contre-jeu."
-        },
-        "3": {
-          "1": "Prépare d’abord …d5 ; le pion e est ton garde du corps central.",
-          "3": "Occupe le centre pendant qu’e6 le protège.",
-          "5": "Défie le centre aussitôt ; le cavalier Tarrasch ne défend pas e4.",
-          "7": "Développe avec pression sur d4 au lieu d’une défense passive.",
-          "9": "Reprends avec le pion et garde une présence centrale saine.",
-          "11": "Développe le fou activement et garde c5 flexible.",
-          "13": "Reprends vers le centre ; tes pièces deviennent actives, pas avides.",
-          "15": "Utilise la route flexible du cavalier ; f5 et g6 sont des cases utiles.",
-          "17": "Recule quand tu es attaqué et garde le fou pointé vers le centre."
-        },
-        "4": {
-          "1": "Prépare d’abord …d5 ; le pion e est ton garde du corps central.",
-          "3": "Occupe le centre pendant qu’e6 le protège.",
-          "5": "Défie le centre aussitôt ; le cavalier Tarrasch ne défend pas e4.",
-          "7": "Développe avec pression sur d4 au lieu d’une défense passive.",
-          "9": "Reprends avec le pion et garde une présence centrale saine.",
-          "11": "Développe le fou activement et garde c5 flexible.",
-          "13": "Reprends vers le centre ; tes pièces deviennent actives, pas avides.",
-          "15": "Utilise la route flexible du cavalier ; f5 et g6 sont des cases utiles.",
-          "17": "Recule quand tu es attaqué et garde le fou pointé vers le centre."
-        },
-        "5": {
-          "1": "Prépare d’abord …d5 ; le pion e est ton garde du corps central.",
-          "3": "Occupe le centre pendant qu’e6 le protège.",
-          "5": "Attaque d4 immédiatement — la base de la chaîne blanche.",
-          "7": "Ajoute un deuxième attaquant contre d4 tout en développant.",
-          "9": "La dame rejoint la pression sur d4 et vise aussi b2.",
-          "11": "Échange la base quand cela relâche le centre blanc.",
-          "13": "Le bord n’est qu’un escalier : le cavalier va vers f5.",
-          "15": "Installe-toi en f5 et ajoute encore plus de pression sur d4."
-        },
-        "6": {
-          "1": "Prépare d’abord …d5 ; le pion e est ton garde du corps central.",
-          "3": "Occupe le centre pendant qu’e6 le protège.",
-          "5": "Reprends avec le pion et garde la symétrie sans passivité.",
-          "7": "Développe vers le centre ; ne copie pas indéfiniment.",
-          "9": "Choisis le poste actif du fou, pas le développement automatique en e7.",
-          "11": "Utilise la route flexible du cavalier et garde les idées de f5 vivantes.",
-          "13": "Roque, puis brise la symétrie par la pression des pièces."
-        },
-        "7": {
-          "1": "Prépare d’abord …d5 ; le pion e est ton garde du corps central.",
-          "3": "Occupe le centre même quand les Blancs retardent d4.",
-          "5": "Reprends avec le pion et garde une présence centrale solide.",
-          "7": "Le cavalier cloué ne protège pas bien e4 ; échange-le avant que les Blancs ne se démêlent.",
-          "9": "Quand on te défie, double les pions c et enlève un défenseur central.",
-          "11": "Développe vers le centre ; les gains structurels comptent plus que le fou cédé."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Les blancs prennent le centre, libérant dame et fou — ton …e6 prépare …d5 pour le contester aussitôt.",
-          "2": "Les blancs bâtissent le centre idéal à deux pions — et toute la Française existe pour l’attaquer ; ton …d5 frappe e4 aussitôt.",
-          "4": "Les blancs défendent e4 avec le cavalier, mais il peut être cloué.",
-          "6": "Les blancs prennent de l’espace et étouffent — mais la base de la chaîne en d4 est exposée ; ton …c5 frappe cette base aussitôt.",
-          "8": "Les blancs dépensent un temps pour questionner le fou, mais gagnent la paire de fous si tu échanges.",
-          "10": "Les blancs reprennent vers le centre, acceptant les pions doublés contre la paire de fous — ton …Ce7 développe sans rien bloquer.",
-          "12": "Les blancs attaquent g7 et lancent l’assaut direct, une dame exposée et excentrée."
-        },
-        "2": {
-          "0": "Les blancs prennent le centre, libérant dame et fou — ton …e6 prépare …d5 pour le contester aussitôt.",
-          "2": "Les blancs bâtissent le centre idéal à deux pions — et toute la Française existe pour l’attaquer ; ton …d5 frappe e4 aussitôt.",
-          "4": "Les blancs défendent e4 avec le cavalier, mais il peut être cloué.",
-          "6": "Les blancs prennent de l’espace et étouffent — mais la base de la chaîne en d4 est exposée ; ton …c5 frappe cette base aussitôt.",
-          "8": "Les blancs dépensent un temps pour questionner le fou, mais gagnent la paire de fous si tu échanges.",
-          "10": "Les blancs reprennent vers le centre, acceptant les pions doublés contre la paire de fous — ton …Ce7 développe sans rien bloquer.",
-          "12": "Les blancs attaquent g7 et lancent l’assaut direct, une dame exposée et excentrée."
-        },
-        "3": {
-          "0": "Les blancs prennent le centre, libérant dame et fou — ton …e6 prépare …d5 pour le contester aussitôt.",
-          "2": "Les blancs bâtissent le centre idéal à deux pions — et toute la Française existe pour l’attaquer ; ton …d5 frappe e4 aussitôt.",
-          "4": "Les blancs défendent e4 sans bloquer le pion c, mais le cavalier est passif en d2.",
-          "6": "Les blancs développent et renforcent les idées de e5 — toujours pas de pression sur toi ; ton …Cc6 développe avec pression sur d4.",
-          "8": "Les blancs échangent, misant sur l’activité des pièces — mais cela libère aussi ton jeu ; ton …exd5 reprend avec un centre sain.",
-          "10": "Les blancs clouent le cavalier et pressent le centre, un temps dépensé sur un clouage que tu peux ignorer.",
-          "12": "Les blancs relâchent les pions centraux, ouvrant des lignes — ils abandonnent l’influence du pion d ; ton …Fxc5 développe avec tempo.",
-          "14": "Les blancs roquent, confiants dans l’activité — pas de menace concrète ; ton …Cge7 emprunte la route flexible vers f5 et g6.",
-          "16": "Les blancs chassent le fou et visent les cases faibles, du temps pour peu, ton …Fd6 recule."
-        },
-        "4": {
-          "0": "Les blancs prennent le centre, libérant dame et fou — ton …e6 prépare …d5 pour le contester aussitôt.",
-          "2": "Les blancs bâtissent le centre idéal à deux pions — et toute la Française existe pour l’attaquer ; ton …d5 frappe e4 aussitôt.",
-          "4": "Les blancs défendent e4 sans bloquer le pion c, mais le cavalier est passif en d2.",
-          "6": "Les blancs développent et renforcent les idées de e5 — toujours pas de pression sur toi ; ton …Cc6 développe avec pression sur d4.",
-          "8": "Les blancs échangent, misant sur l’activité des pièces — mais cela libère aussi ton jeu ; ton …exd5 reprend avec un centre sain.",
-          "10": "Les blancs clouent le cavalier et pressent le centre, un temps dépensé sur un clouage que tu peux ignorer.",
-          "12": "Les blancs relâchent les pions centraux, ouvrant des lignes — ils abandonnent l’influence du pion d ; ton …Fxc5 développe avec tempo.",
-          "14": "Les blancs roquent, confiants dans l’activité — pas de menace concrète ; ton …Cge7 emprunte la route flexible vers f5 et g6.",
-          "16": "Les blancs chassent le fou et visent les cases faibles, du temps pour peu, ton …Fd6 recule."
-        },
-        "5": {
-          "0": "Les blancs prennent le centre, libérant dame et fou — ton …e6 prépare …d5 pour le contester aussitôt.",
-          "2": "Les blancs bâtissent le centre idéal à deux pions — et toute la Française existe pour l’attaquer ; ton …d5 frappe e4 aussitôt.",
-          "4": "Les blancs prennent de l’espace et étouffent — mais la base de la chaîne en d4 est exposée ; ton …c5 frappe cette base aussitôt.",
-          "6": "Les blancs renforcent d4 — mais c’est lent et vole la meilleure case du cavalier ; ton …Cc6 développe directement sur d4.",
-          "8": "Les blancs développent, défendant encore d4 — solides mais passives ; ton …Db6 s’empile sur d4 et vise b2.",
-          "10": "Les blancs développent modestement, vers le roque — rien d’agressif ; ton …cxd4 relâche le centre pendant qu’elles sont lentes.",
-          "12": "Les blancs reprennent, gardant un pion central, mais d4 est maintenant isolé et faible.",
-          "14": "Les blancs roquent en sécurité — sans créer de menaces ; ton …Cf5 atterrit avec une pression maximale sur d4."
-        },
-        "6": {
-          "0": "Les blancs prennent le centre, libérant dame et fou — ton …e6 prépare …d5 pour le contester aussitôt.",
-          "2": "Les blancs bâtissent le centre idéal à deux pions — et toute la Française existe pour l’attaquer ; ton …d5 frappe e4 aussitôt.",
-          "4": "Les blancs échangent tout le centre pour une partie tranquille, cela libère ton fou de cases claires pour toujours.",
-          "6": "Les blancs développent calmement — aucune pression ; ton …Cc6 développe vers le centre, refusant de copier indéfiniment.",
-          "8": "Les blancs placent le fou vers h7 — ambition lente ; ton …Fd6 répond activement, défiant la même diagonale.",
-          "10": "Les blancs roquent, rien de forcé dans la symétrie — ton …Cge7 garde la route flexible et les idées de f5 vivantes.",
-          "12": "Les blancs solidifient d4 pour un milieu tranquille — sans ambition ; ton …O-O roque, puis brise la symétrie par la pression des pièces."
-        },
-        "7": {
-          "0": "Les blancs prennent le centre, libérant dame et fou — ton …e6 prépare …d5 pour le contester aussitôt.",
-          "2": "Les blancs bâtissent le centre idéal à deux pions — et toute la Française existe pour l’attaquer ; ton …d5 frappe e4 aussitôt.",
-          "4": "Les blancs défendent e4 avec le cavalier, mais il peut être cloué.",
-          "6": "Les blancs esquivent le clouage, gardant les pions intacts, mais e4 n’est plus bien défendu.",
-          "8": "Les blancs dépensent un temps pour questionner le fou — mais les pions c vont doubler ; ton …Fxc3+ supprime un défenseur central.",
-          "10": "Les blancs reprennent activement, cavalier de retour — mais la structure est marquée à jamais ; ton …Cc6 développe, la structure avant les fous."
-        }
-      }
+ "lessons": {
+  "french-setup": {
+   "title": "Construis la Française dès le premier coup",
+   "intro": "Tu vas construire la défense Française de tes propres mains : d’abord guidé, puis de mémoire, puis contre les cinq essais blancs que tu rencontres vraiment.",
+   "steps": [
+    "Voici le combat français, …e6 et …d5 forment le mur, puis …c5 attaque sa base.",
+    "Contre la ligne principale avec Cc3.",
+    "Maintenant reconstruis la structure Winawer de mémoire.",
+    "Les Blancs choisissent la Tarrasch.",
+    "La structure contre la Tarrasch, de mémoire.",
+    "Les Blancs prennent de l’espace avec l’Avance.",
+    "Les Blancs échangent. De mémoire : la symétrie ne signifie pas passivité.",
+    "Les Blancs essaient la Winawer avec Ce2.",
+    "Tu as construit la Française de cinq façons."
+   ],
+   "notes": {
+    "1": {
+     "1": "Prépare d’abord …d5 ; le pion e est ton garde du corps central.",
+     "3": "Occupe le centre pendant qu’e6 le protège.",
+     "5": "Cloue le cavalier et augmente la pression sur e4.",
+     "7": "Frappe la base de la chaîne avant que les Blancs ne consolident leur prise d’espace.",
+     "9": "Double les pions c et enlève un défenseur central ; le fou a fait son travail.",
+     "11": "Développe le cavalier sans bloquer la pression de l’aile dame.",
+     "13": "Roque dans le marchandage Winawer : g7 est le prix du contre-jeu."
     },
-    "french-1": {
-      "title": "Française : solide mais étriquée",
-      "intro": "La Française construit un mur central solide, puis attaque la base de la chaîne des Blancs. Apprends le mur, les ruptures et le prix que paient les Noirs : le fameux mauvais fou.",
-      "steps": [
-        "…e6 semble tranquille, mais c'est une pierre de construction.",
-        "La variante d'avance. Le pion e5 des Blancs est une lance dans ta position, mais.",
-        "Frappe la base de la chaîne immédiatement.",
-        "Ajoute la dame à la pression avant de continuer.",
-        "…Db6 ! attaque d4 et b2 à la fois."
-      ],
-      "why": {
-        "2": "…c5 ! attaque d4, le pion qui nourrit e5. Si la base disparaît ou s'affaiblit, l'avantage d'espace des Blancs se transforme en cible.",
-        "3": "…Db6 ! attaque d4 et b2 à la fois. La dame ne se promène pas : elle rejoint un siège concret de la base de la chaîne."
-      }
+    "2": {
+     "1": "Prépare d’abord …d5 ; le pion e est ton garde du corps central.",
+     "3": "Occupe le centre pendant qu’e6 le protège.",
+     "5": "Cloue le cavalier et augmente la pression sur e4.",
+     "7": "Frappe la base de la chaîne avant que les Blancs ne consolident leur prise d’espace.",
+     "9": "Double les pions c et enlève un défenseur central ; le fou a fait son travail.",
+     "11": "Développe le cavalier sans bloquer la pression de l’aile dame.",
+     "13": "Roque dans le marchandage Winawer : g7 est le prix du contre-jeu."
     },
-    "french-2": {
-      "title": "Française : pression et réparation",
-      "intro": "La Française n'est pas une défense passive. Apprends la route du cavalier qui étrangle d4, la deuxième rupture …f6, et comment les structures Winawer et Échange transforment le combat.",
-      "steps": [
-        "Le cavalier en h6 n'est pas perdu au bord.",
-        "Envoie le cavalier de bord à son vrai poste de travail.",
-        "Maintenant, arrache la pointe de la chaîne.",
-        "Envoie le cavalier du bord sur la case où.",
-        "…Cf5 ! est la destination de toute la route."
-      ],
-      "why": {
-        "1": "…Nf5 ! ajoute un troisième attaquant sur d4 et vise e3 et h4. Le cavalier ne décorait pas h6 — il utilisait un escalier.",
-        "2": "…f6 ! attaque e5 directement. Même si les Blancs capturent, les pièces étriquées des Noirs gagnent de l'air, la colonne f s'ouvre, et le fier avantage d'espace commence à s'évaporer.",
-        "3": "…Cf5 ! est la destination de toute la route. Depuis f5, le cavalier attaque d4, se coordonne avec …Db6 et transforme l’espace en pression."
-      }
+    "3": {
+     "1": "Prépare d’abord …d5 ; le pion e est ton garde du corps central.",
+     "3": "Occupe le centre pendant qu’e6 le protège.",
+     "5": "Défie le centre aussitôt ; le cavalier Tarrasch ne défend pas e4.",
+     "7": "Développe avec pression sur d4 au lieu d’une défense passive.",
+     "9": "Reprends avec le pion et garde une présence centrale saine.",
+     "11": "Développe le fou activement et garde c5 flexible.",
+     "13": "Reprends vers le centre ; tes pièces deviennent actives, pas avides.",
+     "15": "Utilise la route flexible du cavalier ; f5 et g6 sont des cases utiles.",
+     "17": "Recule quand tu es attaqué et garde le fou pointé vers le centre."
     },
-    "french-3": {
-      "title": "Pièges et tactiques de la Française",
-      "intro": "Les tactiques de la Française punissent ceux qui gobent des pions, attaquent le roi trop tôt ou laissent des pièces en l'air dans la tension de la chaîne. Calcule d'abord ; ensuite le mur solide mord en retour.",
-      "steps": [
-        "Les pièges de la Française viennent généralement de la tension que tu crées.",
-        "Gagne le pion central.",
-        "Utilise ta dame avec tempo, puis frappe les deux.",
-        "Punis la gourmandise.",
-        "Inflige le mat que le clouage a créé.",
-        "C'est le danger du sacrifice grec.",
-        "Construis le pare-feu avant que l'attaque de l'aile roi des Blancs ne commence.",
-        "Construis le pare-feu, puis reprends activement si les Blancs acceptent.",
-        "…f5 ! bloque h7 et défie e5."
-      ],
-      "why": {
-        "1": "Nxd4 ! fonctionne parce que …Bd7 empêche le tour de passe-passe Bb5+. Si les Blancs reprennent, Qxd4 laisse les Noirs avec un pion net de plus — la récompense d'avoir d'abord pressé la base.",
-        "2": "Qa5+ force le fou à battre en retraite, puis Qe5 ! attaque les deux cavaliers. Le centre blanc semblait grand, mais il était fait de pièces sans assez de défenseurs.",
-        "3": "Nxd4 ! gagne le pion et amène le cavalier en c2 avec échec. Pendant que la dame blanche mange g7, Qd3 est mat parce que le roi n'a jamais quitté le centre.",
-        "4": "Bb4 est mat. Les Blancs ont gobé des pions et des pièces avec les cavaliers pendant que le roi restait non développé ; l'échec du fou ne peut être ni bloqué ni paré.",
-        "6": "…f5 ! bloque la route du fou vers h7 et attaque e5. Même après la prise en passant, les Noirs ouvrent des lignes pour leurs pièces étriquées et gardent assez de couverture autour du roi.",
-        "7": "…f5 ! bloque h7 et défie e5. Après exf6, …Txf6 active la tour et garde le roi couvert — la défense pratique complète, pas seulement le premier coup."
-      }
+    "4": {
+     "1": "Prépare d’abord …d5 ; le pion e est ton garde du corps central.",
+     "3": "Occupe le centre pendant qu’e6 le protège.",
+     "5": "Défie le centre aussitôt ; le cavalier Tarrasch ne défend pas e4.",
+     "7": "Développe avec pression sur d4 au lieu d’une défense passive.",
+     "9": "Reprends avec le pion et garde une présence centrale saine.",
+     "11": "Développe le fou activement et garde c5 flexible.",
+     "13": "Reprends vers le centre ; tes pièces deviennent actives, pas avides.",
+     "15": "Utilise la route flexible du cavalier ; f5 et g6 sont des cases utiles.",
+     "17": "Recule quand tu es attaqué et garde le fou pointé vers le centre."
+    },
+    "5": {
+     "1": "Prépare d’abord …d5 ; le pion e est ton garde du corps central.",
+     "3": "Occupe le centre pendant qu’e6 le protège.",
+     "5": "Attaque d4 immédiatement — la base de la chaîne blanche.",
+     "7": "Ajoute un deuxième attaquant contre d4 tout en développant.",
+     "9": "La dame rejoint la pression sur d4 et vise aussi b2.",
+     "11": "Échange la base quand cela relâche le centre blanc.",
+     "13": "Le bord n’est qu’un escalier : le cavalier va vers f5.",
+     "15": "Dxb2 empoche le pion — l'incursion côté dame garde les Blancs honnêtes."
+    },
+    "6": {
+     "1": "Prépare d’abord …d5 ; le pion e est ton garde du corps central.",
+     "3": "Occupe le centre pendant qu’e6 le protège.",
+     "5": "Reprends avec le pion et garde la symétrie sans passivité.",
+     "7": "Développe vers le centre ; ne copie pas indéfiniment.",
+     "9": "Choisis le poste actif du fou, pas le développement automatique en e7.",
+     "11": "Utilise la route flexible du cavalier et garde les idées de f5 vivantes.",
+     "13": "Roque, puis brise la symétrie par la pression des pièces."
+    },
+    "7": {
+     "1": "Prépare d’abord …d5 ; le pion e est ton garde du corps central.",
+     "3": "Occupe le centre même quand les Blancs retardent d4.",
+     "5": "Reprends avec le pion et garde une présence centrale solide.",
+     "7": "Le cavalier cloué ne protège pas bien e4 ; échange-le avant que les Blancs ne se démêlent.",
+     "9": "Quand on te défie, double les pions c et enlève un défenseur central.",
+     "11": "Développe vers le centre ; les gains structurels comptent plus que le fou cédé."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "0": "Les blancs prennent le centre, libérant dame et fou — ton …e6 prépare …d5 pour le contester aussitôt.",
+     "2": "Les blancs bâtissent le centre idéal à deux pions — et toute la Française existe pour l’attaquer ; ton …d5 frappe e4 aussitôt.",
+     "4": "Les blancs défendent e4 avec le cavalier, mais il peut être cloué.",
+     "6": "Les blancs prennent de l’espace et étouffent — mais la base de la chaîne en d4 est exposée ; ton …c5 frappe cette base aussitôt.",
+     "8": "Les blancs dépensent un temps pour questionner le fou, mais gagnent la paire de fous si tu échanges.",
+     "10": "Les blancs reprennent vers le centre, acceptant les pions doublés contre la paire de fous — ton …Ce7 développe sans rien bloquer.",
+     "12": "Les blancs attaquent g7 et lancent l’assaut direct, une dame exposée et excentrée."
+    },
+    "2": {
+     "0": "Les blancs prennent le centre, libérant dame et fou — ton …e6 prépare …d5 pour le contester aussitôt.",
+     "2": "Les blancs bâtissent le centre idéal à deux pions — et toute la Française existe pour l’attaquer ; ton …d5 frappe e4 aussitôt.",
+     "4": "Les blancs défendent e4 avec le cavalier, mais il peut être cloué.",
+     "6": "Les blancs prennent de l’espace et étouffent — mais la base de la chaîne en d4 est exposée ; ton …c5 frappe cette base aussitôt.",
+     "8": "Les blancs dépensent un temps pour questionner le fou, mais gagnent la paire de fous si tu échanges.",
+     "10": "Les blancs reprennent vers le centre, acceptant les pions doublés contre la paire de fous — ton …Ce7 développe sans rien bloquer.",
+     "12": "Les blancs attaquent g7 et lancent l’assaut direct, une dame exposée et excentrée."
+    },
+    "3": {
+     "0": "Les blancs prennent le centre, libérant dame et fou — ton …e6 prépare …d5 pour le contester aussitôt.",
+     "2": "Les blancs bâtissent le centre idéal à deux pions — et toute la Française existe pour l’attaquer ; ton …d5 frappe e4 aussitôt.",
+     "4": "Les blancs défendent e4 sans bloquer le pion c, mais le cavalier est passif en d2.",
+     "6": "Les blancs développent et renforcent les idées de e5 — toujours pas de pression sur toi ; ton …Cc6 développe avec pression sur d4.",
+     "8": "Les blancs échangent, misant sur l’activité des pièces — mais cela libère aussi ton jeu ; ton …exd5 reprend avec un centre sain.",
+     "10": "Les blancs clouent le cavalier et pressent le centre, un temps dépensé sur un clouage que tu peux ignorer.",
+     "12": "Les blancs relâchent les pions centraux, ouvrant des lignes — ils abandonnent l’influence du pion d ; ton …Fxc5 développe avec tempo.",
+     "14": "Les blancs roquent, confiants dans l’activité — pas de menace concrète ; ton …Cge7 emprunte la route flexible vers f5 et g6.",
+     "16": "Les blancs chassent le fou et visent les cases faibles, du temps pour peu, ton …Fd6 recule."
+    },
+    "4": {
+     "0": "Les blancs prennent le centre, libérant dame et fou — ton …e6 prépare …d5 pour le contester aussitôt.",
+     "2": "Les blancs bâtissent le centre idéal à deux pions — et toute la Française existe pour l’attaquer ; ton …d5 frappe e4 aussitôt.",
+     "4": "Les blancs défendent e4 sans bloquer le pion c, mais le cavalier est passif en d2.",
+     "6": "Les blancs développent et renforcent les idées de e5 — toujours pas de pression sur toi ; ton …Cc6 développe avec pression sur d4.",
+     "8": "Les blancs échangent, misant sur l’activité des pièces — mais cela libère aussi ton jeu ; ton …exd5 reprend avec un centre sain.",
+     "10": "Les blancs clouent le cavalier et pressent le centre, un temps dépensé sur un clouage que tu peux ignorer.",
+     "12": "Les blancs relâchent les pions centraux, ouvrant des lignes — ils abandonnent l’influence du pion d ; ton …Fxc5 développe avec tempo.",
+     "14": "Les blancs roquent, confiants dans l’activité — pas de menace concrète ; ton …Cge7 emprunte la route flexible vers f5 et g6.",
+     "16": "Les blancs chassent le fou et visent les cases faibles, du temps pour peu, ton …Fd6 recule."
+    },
+    "5": {
+     "0": "Les blancs prennent le centre, libérant dame et fou — ton …e6 prépare …d5 pour le contester aussitôt.",
+     "2": "Les blancs bâtissent le centre idéal à deux pions — et toute la Française existe pour l’attaquer ; ton …d5 frappe e4 aussitôt.",
+     "4": "Les blancs prennent de l’espace et étouffent — mais la base de la chaîne en d4 est exposée ; ton …c5 frappe cette base aussitôt.",
+     "6": "Les blancs renforcent d4 — mais c’est lent et vole la meilleure case du cavalier ; ton …Cc6 développe directement sur d4.",
+     "8": "Les blancs développent, défendant encore d4 — solides mais passives ; ton …Db6 s’empile sur d4 et vise b2.",
+     "10": "Les blancs développent modestement, vers le roque — rien d’agressif ; ton …cxd4 relâche le centre pendant qu’elles sont lentes.",
+     "12": "Les blancs reprennent, gardant un pion central, mais d4 est maintenant isolé et faible.",
+     "14": "Fxh6 gagne de l'espace vers votre roi — …Dxb2 gagne le pion et garde la pression."
+    },
+    "6": {
+     "0": "Les blancs prennent le centre, libérant dame et fou — ton …e6 prépare …d5 pour le contester aussitôt.",
+     "2": "Les blancs bâtissent le centre idéal à deux pions — et toute la Française existe pour l’attaquer ; ton …d5 frappe e4 aussitôt.",
+     "4": "Les blancs échangent tout le centre pour une partie tranquille, cela libère ton fou de cases claires pour toujours.",
+     "6": "Les blancs développent calmement — aucune pression ; ton …Cc6 développe vers le centre, refusant de copier indéfiniment.",
+     "8": "Les blancs placent le fou vers h7 — ambition lente ; ton …Fd6 répond activement, défiant la même diagonale.",
+     "10": "Les blancs roquent, rien de forcé dans la symétrie — ton …Cge7 garde la route flexible et les idées de f5 vivantes.",
+     "12": "Les blancs solidifient d4 pour un milieu tranquille — sans ambition ; ton …O-O roque, puis brise la symétrie par la pression des pièces."
+    },
+    "7": {
+     "0": "Les blancs prennent le centre, libérant dame et fou — ton …e6 prépare …d5 pour le contester aussitôt.",
+     "2": "Les blancs bâtissent le centre idéal à deux pions — et toute la Française existe pour l’attaquer ; ton …d5 frappe e4 aussitôt.",
+     "4": "Les blancs défendent e4 avec le cavalier, mais il peut être cloué.",
+     "6": "Les blancs esquivent le clouage, gardant les pions intacts, mais e4 n’est plus bien défendu.",
+     "8": "Les blancs dépensent un temps pour questionner le fou — mais les pions c vont doubler ; ton …Fxc3+ supprime un défenseur central.",
+     "10": "Les blancs reprennent activement, cavalier de retour — mais la structure est marquée à jamais ; ton …Cc6 développe, la structure avant les fous."
+    }
+   }
   },
-  "systems": {
-    "french": {
-      "name": "Défense française",
-      "tagline": "Une chaîne solide, un mauvais fou — et deux ruptures libératrices"
-    }
+  "french-1": {
+   "title": "Française : solide mais étriquée",
+   "intro": "La Française construit un mur central solide, puis attaque la base de la chaîne des Blancs. Apprends le mur, les ruptures et le prix que paient les Noirs : le fameux mauvais fou.",
+   "steps": [
+    "…e6 semble tranquille, mais c'est une pierre de construction.",
+    "La variante d'avance. Le pion e5 des Blancs est une lance dans ta position, mais.",
+    "Frappe la base de la chaîne immédiatement.",
+    "Ajoute la dame à la pression avant de continuer.",
+    "…Db6 ! attaque d4 et b2 à la fois."
+   ],
+   "why": {
+    "2": "…c5 ! attaque d4, le pion qui nourrit e5. Si la base disparaît ou s'affaiblit, l'avantage d'espace des Blancs se transforme en cible.",
+    "3": "…Db6 ! attaque d4 et b2 à la fois. La dame ne se promène pas : elle rejoint un siège concret de la base de la chaîne."
+   }
+  },
+  "french-2": {
+   "title": "Française : pression et réparation",
+   "intro": "La Française n'est pas une défense passive. Apprends la route du cavalier qui étrangle d4, la deuxième rupture …f6, et comment les structures Winawer et Échange transforment le combat.",
+   "steps": [
+    "Le cavalier en h6 n'est pas perdu au bord.",
+    "Envoie le cavalier de bord à son vrai poste de travail.",
+    "Maintenant, arrache la pointe de la chaîne.",
+    "Envoie le cavalier du bord sur la case où.",
+    "…Cf5 ! est la destination de toute la route."
+   ],
+   "why": {
+    "1": "…Nf5 ! ajoute un troisième attaquant sur d4 et vise e3 et h4. Le cavalier ne décorait pas h6 — il utilisait un escalier.",
+    "2": "…f6 ! attaque e5 directement. Même si les Blancs capturent, les pièces étriquées des Noirs gagnent de l'air, la colonne f s'ouvre, et le fier avantage d'espace commence à s'évaporer.",
+    "3": "…Cf5 ! est la destination de toute la route. Depuis f5, le cavalier attaque d4, se coordonne avec …Db6 et transforme l’espace en pression."
+   }
+  },
+  "french-3": {
+   "title": "Pièges et tactiques de la Française",
+   "intro": "Les tactiques de la Française punissent ceux qui gobent des pions, attaquent le roi trop tôt ou laissent des pièces en l'air dans la tension de la chaîne. Calcule d'abord ; ensuite le mur solide mord en retour.",
+   "steps": [
+    "Les pièges de la Française viennent généralement de la tension que tu crées.",
+    "Gagne le pion central.",
+    "Utilise ta dame avec tempo, puis frappe les deux.",
+    "Punis la gourmandise.",
+    "Inflige le mat que le clouage a créé.",
+    "C'est le danger du sacrifice grec.",
+    "Construis le pare-feu avant que l'attaque de l'aile roi des Blancs ne commence.",
+    "Construis le pare-feu, puis reprends activement si les Blancs acceptent.",
+    "…f5 ! bloque h7 et défie e5."
+   ],
+   "why": {
+    "1": "Nxd4 ! fonctionne parce que …Bd7 empêche le tour de passe-passe Bb5+. Si les Blancs reprennent, Qxd4 laisse les Noirs avec un pion net de plus — la récompense d'avoir d'abord pressé la base.",
+    "2": "Da5+ force le fou à reculer — Dd2 bloque la route de la dame, De5 frappe les deux cavaliers, et f3 ne peut pas tenir le centre : la pression des Noirs est réelle, à peu près égale.",
+    "3": "Nxd4 ! gagne le pion et amène le cavalier en c2 avec échec. Pendant que la dame blanche mange g7, Qd3 est mat parce que le roi n'a jamais quitté le centre.",
+    "4": "Bb4 est mat. Les Blancs ont gobé des pions et des pièces avec les cavaliers pendant que le roi restait non développé ; l'échec du fou ne peut être ni bloqué ni paré.",
+    "6": "…f5 ! bloque la route du fou vers h7 et attaque e5. Même après la prise en passant, les Noirs ouvrent des lignes pour leurs pièces étriquées et gardent assez de couverture autour du roi.",
+    "7": "…f5 ! bloque h7 et défie e5. Après exf6, …Txf6 active la tour et garde le roi couvert — la défense pratique complète, pas seulement le premier coup."
+   }
   }
+ },
+ "systems": {
+  "french": {
+   "name": "Défense française",
+   "tagline": "Une chaîne solide, un mauvais fou — et deux ruptures libératrices"
+  }
+ }
 }

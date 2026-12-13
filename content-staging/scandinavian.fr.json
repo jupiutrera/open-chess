@@ -1,172 +1,171 @@
 {
-  "lessons": {
-    "scandinavian-setup": {
-      "title": "Construisez la Scandinave dès le premier coup",
-      "intro": "Ne mémorisez pas un coup de dame : comprenez le marché. Échangez le pion central, acceptez le tempo gratuit des Blancs, et répondez avec un développement rapide, une dame en sécurité et une résistance tactique.",
-      "steps": [
-        "Voici le centre scandinave standard, dame en sécurité en a5, cavalier en f6.",
-        "Jouez la Scandinave principale …Da5 contre le centre naturel.",
-        "Maintenant de mémoire. Même retraite de dame, même ordre.",
-        "Les Blancs choisissent l’ordre tranquille 3.Cf3.",
-        "La branche 3.Cf3 de mémoire, clouez, développez.",
-        "Les Blancs saisissent d4 immédiatement.",
-        "Les Blancs acceptent le gambit …e5.",
-        "Vous avez construit la même réponse de trois façons."
-      ],
-      "notes": {
-        "1": {
-          "1": "Défiez e4 immédiatement. Vous offrez un échange central, pas une chasse aux pions : l’enjeu est un développement rapide et ouvert.",
-          "3": "Recapturez au centre. La dame sort tôt, mais seuls les prochains tempos des Blancs diront si c’est un vrai problème.",
-          "5": "Reculez en a5, pas à la maison. La dame quitte le centre, reste active, et ne bloque plus vos pièces mineures.",
-          "7": "Développez le cavalier et attaquez e4. La réponse à l’avance des Blancs est plus de développement, pas une défense craintive.",
-          "9": "Jouez c6 avant e6. Il contrôle d5 et ouvre la diagonale a5–c7, donc la dame a toujours une retraite.",
-          "11": "Amenez le fou hors de la chaîne de pions avant de jouer …e6. Des pièces actives sont le marché que vous avez choisi au premier coup.",
-          "13": "Maintenant fermez la structure avec …e6. Le roi est plus proche du roque et votre centre est compact."
-        },
-        "2": {
-          "1": "Défiez e4 immédiatement. Vous offrez un échange central, pas une chasse aux pions : l’enjeu est un développement rapide et ouvert.",
-          "3": "Recapturez au centre. La dame sort tôt, mais seuls les prochains tempos des Blancs diront si c’est un vrai problème.",
-          "5": "Reculez en a5, pas à la maison. La dame quitte le centre, reste active, et ne bloque plus vos pièces mineures.",
-          "7": "Développez le cavalier et attaquez e4. La réponse à l’avance des Blancs est plus de développement, pas une défense craintive.",
-          "9": "Jouez c6 avant e6. Il contrôle d5 et ouvre la diagonale a5–c7, donc la dame a toujours une retraite.",
-          "11": "Amenez le fou hors de la chaîne de pions avant de jouer …e6. Des pièces actives sont le marché que vous avez choisi au premier coup.",
-          "13": "Maintenant fermez la structure avec …e6. Le roi est plus proche du roque et votre centre est compact."
-        },
-        "3": {
-          "1": "Défiez e4 immédiatement. Vous acceptez l’échange central parce qu’il donne à vos pièces des lignes ouvertes.",
-          "3": "Recapturez avec la dame. L’exposition est temporaire si chaque coup suivant développe ou crée de la pression.",
-          "5": "Clouez le cavalier immédiatement.",
-          "7": "Développez vers d4. Le cavalier presse le centre et garde la dame connectée au combat.",
-          "9": "Attaquez e4 tout en terminant le développement côté roi. Vous ne dépensez toujours pas de coups à garder des pions.",
-          "11": "Quand Cc3 attaque enfin la dame, utilisez la même retraite. a5 est active, assez centralisée, et difficile à frapper à nouveau.",
-          "13": "Solidifiez avec …e6 seulement après que les deux fous aient de la place. D’abord le développement, ensuite la structure."
-        },
-        "4": {
-          "1": "Défiez e4 immédiatement. Vous acceptez l’échange central parce qu’il donne à vos pièces des lignes ouvertes.",
-          "3": "Recapturez avec la dame. L’exposition est temporaire si chaque coup suivant développe ou crée de la pression.",
-          "5": "Clouez le cavalier immédiatement.",
-          "7": "Développez vers d4. Le cavalier presse le centre et garde la dame connectée au combat.",
-          "9": "Attaquez e4 tout en terminant le développement côté roi. Vous ne dépensez toujours pas de coups à garder des pions.",
-          "11": "Quand Cc3 attaque enfin la dame, utilisez la même retraite. a5 est active, assez centralisée, et difficile à frapper à nouveau.",
-          "13": "Solidifiez avec …e6 seulement après que les deux fous aient de la place. D’abord le développement, ensuite la structure."
-        },
-        "5": {
-          "1": "Défiez e4 immédiatement. La Scandinave n’attend pas que les Blancs choisissent toute la forme de la partie.",
-          "3": "Recapturez au centre. Votre dame est une cible, mais aussi une pièce déjà en jeu.",
-          "5": "Répliquez avec …e5 au lieu de reculer passivement. C’est le gambit du répertoire : l’activité avant le matériel.",
-          "7": "Clouez le cavalier avec …Fb4. Il ne peut pas prendre votre dame parce que cela exposerait le roi blanc en e1.",
-          "9": "Seulement maintenant reculez en a5. Les Blancs ont brisé le clouage avec Fd2, donc la dame choisit la même case active et sûre.",
-          "11": "Développez vers le centre. …Cc6 attaque d4 et garde la tension centrale vivante.",
-          "13": "Choisissez la route tranquille du cavalier. …Cge7 développe sans bloquer le fou et rapproche le roque.",
-          "15": "Roquez avant de relâcher le centre. Votre gambit est devenu une position compacte et entièrement développée."
-        },
-        "6": {
-          "1": "Défiez e4 immédiatement. Le centre est votre premier champ de bataille.",
-          "3": "Recapturez avec la dame. Vous êtes prêt à l’échanger si les Blancs acceptent le pion du gambit.",
-          "5": "Offrez le pion e. Les Blancs peuvent le prendre, mais alors la position s’ouvre avant que le roi blanc ne soit en sécurité.",
-          "7": "Échangez les dames avec échec. L’enjeu n’est pas la cupidité : le roi blanc doit capturer et perd le roque.",
-          "9": "Développez avec une menace. …Cc6 attaque le pion e5 et continue l’avance en mobilisation.",
-          "11": "Sortez le second cavalier. Il se dirige vers g6 ou f5, ajoutant plus de pression sur e5.",
-          "13": "Sautez en g6. Le cavalier frappe e5 et demande au fou f4 où est sa place.",
-          "15": "Développez le fou activement. Vous avez toujours un pion de moins, mais chaque pièce joue."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Les Blancs prennent le centre et vous invitent à prouver que …d5 est plus qu’une offre de pion.",
-          "2": "Les Blancs acceptent l’échange et forcent votre dame à recapturer avant que vos cavaliers ne soient sortis.",
-          "4": "Les Blancs développent avec tempo. Cc3 attaque la dame, le coup gratuit que les Blancs obtiennent pour le marché d’ouverture.",
-          "6": "Les Blancs plantent un pion en d4 et essaient de transformer le développement supplémentaire en espace central permanent.",
-          "8": "Les Blancs développent, gardent d4 et préparent le roque. Chaque coup naturel augmente la pression d’être précis.",
-          "10": "Les Blancs pointent le fou vers f7 et gardent des options sur les deux ailes. Votre fou doit partir avant …e6.",
-          "12": "Les Blancs connectent les pièces lourdes et préparent un jeu central ou à la dame. Votre structure est compacte, pas passive."
-        },
-        "2": {
-          "0": "Les Blancs prennent le centre et vous invitent à prouver que …d5 est plus qu’une offre de pion.",
-          "2": "Les Blancs acceptent l’échange et forcent votre dame à recapturer avant que vos cavaliers ne soient sortis.",
-          "4": "Les Blancs développent avec tempo. Cc3 attaque la dame, le coup gratuit que les Blancs obtiennent pour le marché d’ouverture.",
-          "6": "Les Blancs plantent un pion en d4 et essaient de transformer le développement supplémentaire en espace central permanent.",
-          "8": "Les Blancs développent, gardent d4 et préparent le roque. Chaque coup naturel augmente la pression d’être précis.",
-          "10": "Les Blancs pointent le fou vers f7 et gardent des options sur les deux ailes. Votre fou doit partir avant …e6.",
-          "12": "Les Blancs connectent les pièces lourdes et préparent un jeu central ou à la dame. Votre structure est compacte, pas passive."
-        },
-        "3": {
-          "0": "Les Blancs prennent le centre et attendent votre défi scandinave.",
-          "2": "Les Blancs acceptent l’échange, espérant que la recapture de dame vous coûte du temps.",
-          "4": "Les Blancs développent sans attaquer la dame. C’est plus tranquille que Cc3, mais cela vous donne le clouage g4.",
-          "6": "Les Blancs déclouent et préparent le roque. Vos pièces actives doivent continuer à poser des questions.",
-          "8": "Les Blancs revendiquent le centre un coup plus tard que d’habitude. Vous répondez avec du développement plutôt qu’avec de la panique.",
-          "10": "Les Blancs gagnent enfin le tempo sur la dame. Maintenant l’avance de développement gratuit est réelle et doit être contrée exactement.",
-          "12": "Les Blancs mettent le roi en sécurité et connectent les tours. Votre réponse est un développement compact, pas de la cupidité."
-        },
-        "4": {
-          "0": "Les Blancs prennent le centre et attendent votre défi scandinave.",
-          "2": "Les Blancs acceptent l’échange, espérant que la recapture de dame vous coûte du temps.",
-          "4": "Les Blancs développent sans attaquer la dame. C’est plus tranquille que Cc3, mais cela vous donne le clouage g4.",
-          "6": "Les Blancs déclouent et préparent le roque. Vos pièces actives doivent continuer à poser des questions.",
-          "8": "Les Blancs revendiquent le centre un coup plus tard que d’habitude. Vous répondez avec du développement plutôt qu’avec de la panique.",
-          "10": "Les Blancs gagnent enfin le tempo sur la dame. Maintenant l’avance de développement gratuit est réelle et doit être contrée exactement.",
-          "12": "Les Blancs mettent le roi en sécurité et connectent les tours. Votre réponse est un développement compact, pas de la cupidité."
-        },
-        "5": {
-          "0": "Les Blancs prennent le centre. Votre réponse doit être immédiate.",
-          "2": "Les Blancs échangent en d5 et s’attendent à ce que la dame devienne une cible.",
-          "4": "Les Blancs saisissent l’espace central avant de développer le cavalier de dame. La réponse gambit est …e5.",
-          "6": "Les Blancs attaquent la dame avec Cc3, mais atterrissent exactement sur la diagonale que votre fou peut clouer.",
-          "8": "Les Blancs brisent le clouage et renouvellent la menace sur votre dame. Maintenant elle doit partir.",
-          "10": "Les Blancs développent et attaquent e5. Votre pion central fait partie du combat, pas une relique à défendre pour toujours.",
-          "12": "Les Blancs préparent le petit roque. Les deux camps font la course pour terminer le développement avant l’ouverture du centre.",
-          "14": "Les Blancs roquent et gardent la tension centrale. Votre roi doit rejoindre immédiatement la course à la sécurité."
-        },
-        "6": {
-          "0": "Les Blancs prennent le centre et attendent votre défi.",
-          "2": "Les Blancs acceptent l’échange central et s’attendent à ce que la dame devienne une cible.",
-          "4": "Les Blancs saisissent d4 avant de préparer le développement. La réponse gambit doit être immédiate.",
-          "6": "Les Blancs acceptent le pion. En échange, les dames sortent et le roi blanc est traîné au grand air.",
-          "8": "Les Blancs capturent la dame avec le roi. Le pion supplémentaire coûte maintenant le roque et la coordination.",
-          "10": "Les Blancs développent tout en défendant e5. Votre avance est en pièces, pas en matériel.",
-          "12": "Les Blancs sortent le cavalier de dame et stabilisent le pion supplémentaire. Vous devez continuer à développer avec des menaces.",
-          "14": "Les Blancs préservent le fou et protègent encore e5. La position est exactement le marché du gambit : pion contre activité."
-        }
-      }
+ "lessons": {
+  "scandinavian-setup": {
+   "title": "Construisez la Scandinave dès le premier coup",
+   "intro": "Ne mémorisez pas un coup de dame : comprenez le marché. Échangez le pion central, acceptez le tempo gratuit des Blancs, et répondez avec un développement rapide, une dame en sécurité et une résistance tactique.",
+   "steps": [
+    "Voici le centre scandinave standard, dame en sécurité en a5, cavalier en f6.",
+    "Jouez la Scandinave principale …Da5 contre le centre naturel.",
+    "Maintenant de mémoire. Même retraite de dame, même ordre.",
+    "Les Blancs choisissent l’ordre tranquille 3.Cf3.",
+    "La branche 3.Cf3 de mémoire, clouez, développez.",
+    "Les Blancs saisissent d4 immédiatement.",
+    "Les Blancs acceptent le gambit …e5.",
+    "Vous avez construit la même réponse de trois façons."
+   ],
+   "notes": {
+    "1": {
+     "1": "Défiez e4 immédiatement. Vous offrez un échange central, pas une chasse aux pions : l’enjeu est un développement rapide et ouvert.",
+     "3": "Recapturez au centre. La dame sort tôt, mais seuls les prochains tempos des Blancs diront si c’est un vrai problème.",
+     "5": "Reculez en a5, pas à la maison. La dame quitte le centre, reste active, et ne bloque plus vos pièces mineures.",
+     "7": "Développez le cavalier et attaquez e4. La réponse à l’avance des Blancs est plus de développement, pas une défense craintive.",
+     "9": "Jouez c6 avant e6. Il contrôle d5 et ouvre la diagonale a5–c7, donc la dame a toujours une retraite.",
+     "11": "Amenez le fou hors de la chaîne de pions avant de jouer …e6. Des pièces actives sont le marché que vous avez choisi au premier coup.",
+     "13": "Maintenant fermez la structure avec …e6. Le roi est plus proche du roque et votre centre est compact."
     },
-    "scandinavian-plans": {
-      "title": "Transformez l’échange de pions en activité de pièces",
-      "intro": "Les Blancs obtiennent d’habitude le premier coup de développement gratuit. Votre réponse n’est pas de tout défendre : ce sont des pièces actives, une dame en sécurité, le contre-gambit …e5 quand il est offert, et parfois le centre Viking direct.",
-      "steps": [
-        "Le centre solide est une rampe de lancement, pas une cachette.",
-        "Utilisez le clouage qui rend l’attaque insignifiante.",
-        "Échangez les dames à vos conditions.",
-        "Voici le marché du gambit après l’échange des dames."
-      ],
-      "why": {
-        "1": "…Fb4! cloue le cavalier au roi, donc Cxd5 est illégal. Seulement après Fd2 qui brise le clouage, la dame prend d4.",
-        "2": "…Dxd1+ ! force le roi à recapturer et à abandonner le roque. …Cc6 attaque ensuite e5 tout en se développant. Le pion était le prix pour des lignes ouvertes et une coordination."
-      }
+    "2": {
+     "1": "Défiez e4 immédiatement. Vous offrez un échange central, pas une chasse aux pions : l’enjeu est un développement rapide et ouvert.",
+     "3": "Recapturez au centre. La dame sort tôt, mais seuls les prochains tempos des Blancs diront si c’est un vrai problème.",
+     "5": "Reculez en a5, pas à la maison. La dame quitte le centre, reste active, et ne bloque plus vos pièces mineures.",
+     "7": "Développez le cavalier et attaquez e4. La réponse à l’avance des Blancs est plus de développement, pas une défense craintive.",
+     "9": "Jouez c6 avant e6. Il contrôle d5 et ouvre la diagonale a5–c7, donc la dame a toujours une retraite.",
+     "11": "Amenez le fou hors de la chaîne de pions avant de jouer …e6. Des pièces actives sont le marché que vous avez choisi au premier coup.",
+     "13": "Maintenant fermez la structure avec …e6. Le roi est plus proche du roque et votre centre est compact."
     },
-    "scandinavian-traps": {
-      "title": "Pièges scandinaves et tactiques anti-cupides",
-      "intro": "La Scandinave n’est pas une ouverture de saisie de pions. Apprenez le clouage de dame que vous devez éviter, le pion b2 empoisonné que vous ne devez pas manger, et la punition centrale qui attend une saisie négligente du fou.",
-      "steps": [
-        "…Dc6 semble une retraite centrale naturelle, mais place la dame exactement sur la diagonale b5–e8.",
-        "Jouez le coup de clouage dont les Blancs rêvent.",
-        "Piégez la dame avec le saut de cavalier.",
-        "Déclenchez exactement le filet de chasse à la dame.",
-        "Punissez la cupidité à travers le centre avant que.",
-        "d5 ! ouvre le centre pendant que le fou est en permission."
-      ],
-      "why": {
-        "1": "Fb5 ! cloue la dame au roi. …Fxf3 échoue contre Dxf3, et …Dxb5 échoue contre Cxb5.",
-        "2": "Ca4 ! attaque la dame.",
-        "3": "…Cxg6! chasse la tour et garde le filet fermé. Après …hxg6, Cb5 couvre a3 et vise c7 — la dame en b2 n'a pas de retour.",
-        "4": "d5! ouvre le centre pendant que le fou est hors service. Après …cxd5, Cxd5 renvoie la dame car Cc7+ menace, et …Cxf6+ maintient la pression."
-      }
+    "3": {
+     "1": "Défiez e4 immédiatement. Vous acceptez l’échange central parce qu’il donne à vos pièces des lignes ouvertes.",
+     "3": "Recapturez avec la dame. L’exposition est temporaire si chaque coup suivant développe ou crée de la pression.",
+     "5": "Clouez le cavalier immédiatement.",
+     "7": "Développez vers d4. Le cavalier presse le centre et garde la dame connectée au combat.",
+     "9": "Attaquez e4 tout en terminant le développement côté roi. Vous ne dépensez toujours pas de coups à garder des pions.",
+     "11": "Quand Cc3 attaque enfin la dame, utilisez la même retraite. a5 est active, assez centralisée, et difficile à frapper à nouveau.",
+     "13": "Solidifiez avec …e6 seulement après que les deux fous aient de la place. D’abord le développement, ensuite la structure."
+    },
+    "4": {
+     "1": "Défiez e4 immédiatement. Vous acceptez l’échange central parce qu’il donne à vos pièces des lignes ouvertes.",
+     "3": "Recapturez avec la dame. L’exposition est temporaire si chaque coup suivant développe ou crée de la pression.",
+     "5": "Clouez le cavalier immédiatement.",
+     "7": "Développez vers d4. Le cavalier presse le centre et garde la dame connectée au combat.",
+     "9": "Attaquez e4 tout en terminant le développement côté roi. Vous ne dépensez toujours pas de coups à garder des pions.",
+     "11": "Quand Cc3 attaque enfin la dame, utilisez la même retraite. a5 est active, assez centralisée, et difficile à frapper à nouveau.",
+     "13": "Solidifiez avec …e6 seulement après que les deux fous aient de la place. D’abord le développement, ensuite la structure."
+    },
+    "5": {
+     "1": "Défiez e4 immédiatement. La Scandinave n’attend pas que les Blancs choisissent toute la forme de la partie.",
+     "3": "Recapturez au centre. Votre dame est une cible, mais aussi une pièce déjà en jeu.",
+     "5": "Répliquez avec …e5 au lieu de reculer passivement. C’est le gambit du répertoire : l’activité avant le matériel.",
+     "7": "Clouez le cavalier avec …Fb4. Il ne peut pas prendre votre dame parce que cela exposerait le roi blanc en e1.",
+     "9": "Échangez les dames à vos conditions — Dxd4 stoppe le rouleau central blanc.",
+     "11": "Cc6 se développe et attaque d4 — la tension reste vive.",
+     "13": "Dd6 garde la dame active et vise h2."
+    },
+    "6": {
+     "1": "Défiez e4 immédiatement. Le centre est votre premier champ de bataille.",
+     "3": "Recapturez avec la dame. Vous êtes prêt à l’échanger si les Blancs acceptent le pion du gambit.",
+     "5": "Offrez le pion e. Les Blancs peuvent le prendre, mais alors la position s’ouvre avant que le roi blanc ne soit en sécurité.",
+     "7": "Échangez les dames avec échec. L’enjeu n’est pas la cupidité : le roi blanc doit capturer et perd le roque.",
+     "9": "Développez avec une menace. …Cc6 attaque le pion e5 et continue l’avance en mobilisation.",
+     "11": "Sortez le second cavalier. Il se dirige vers g6 ou f5, ajoutant plus de pression sur e5.",
+     "13": "Sautez en g6. Le cavalier frappe e5 et demande au fou f4 où est sa place.",
+     "15": "Développez le fou activement. Vous avez toujours un pion de moins, mais chaque pièce joue."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "0": "Les Blancs prennent le centre et vous invitent à prouver que …d5 est plus qu’une offre de pion.",
+     "2": "Les Blancs acceptent l’échange et forcent votre dame à recapturer avant que vos cavaliers ne soient sortis.",
+     "4": "Les Blancs développent avec tempo. Cc3 attaque la dame, le coup gratuit que les Blancs obtiennent pour le marché d’ouverture.",
+     "6": "Les Blancs plantent un pion en d4 et essaient de transformer le développement supplémentaire en espace central permanent.",
+     "8": "Les Blancs développent, gardent d4 et préparent le roque. Chaque coup naturel augmente la pression d’être précis.",
+     "10": "Les Blancs pointent le fou vers f7 et gardent des options sur les deux ailes. Votre fou doit partir avant …e6.",
+     "12": "Les Blancs connectent les pièces lourdes et préparent un jeu central ou à la dame. Votre structure est compacte, pas passive."
+    },
+    "2": {
+     "0": "Les Blancs prennent le centre et vous invitent à prouver que …d5 est plus qu’une offre de pion.",
+     "2": "Les Blancs acceptent l’échange et forcent votre dame à recapturer avant que vos cavaliers ne soient sortis.",
+     "4": "Les Blancs développent avec tempo. Cc3 attaque la dame, le coup gratuit que les Blancs obtiennent pour le marché d’ouverture.",
+     "6": "Les Blancs plantent un pion en d4 et essaient de transformer le développement supplémentaire en espace central permanent.",
+     "8": "Les Blancs développent, gardent d4 et préparent le roque. Chaque coup naturel augmente la pression d’être précis.",
+     "10": "Les Blancs pointent le fou vers f7 et gardent des options sur les deux ailes. Votre fou doit partir avant …e6.",
+     "12": "Les Blancs connectent les pièces lourdes et préparent un jeu central ou à la dame. Votre structure est compacte, pas passive."
+    },
+    "3": {
+     "0": "Les Blancs prennent le centre et attendent votre défi scandinave.",
+     "2": "Les Blancs acceptent l’échange, espérant que la recapture de dame vous coûte du temps.",
+     "4": "Les Blancs développent sans attaquer la dame. C’est plus tranquille que Cc3, mais cela vous donne le clouage g4.",
+     "6": "Les Blancs déclouent et préparent le roque. Vos pièces actives doivent continuer à poser des questions.",
+     "8": "Les Blancs revendiquent le centre un coup plus tard que d’habitude. Vous répondez avec du développement plutôt qu’avec de la panique.",
+     "10": "Les Blancs gagnent enfin le tempo sur la dame. Maintenant l’avance de développement gratuit est réelle et doit être contrée exactement.",
+     "12": "Les Blancs mettent le roi en sécurité et connectent les tours. Votre réponse est un développement compact, pas de la cupidité."
+    },
+    "4": {
+     "0": "Les Blancs prennent le centre et attendent votre défi scandinave.",
+     "2": "Les Blancs acceptent l’échange, espérant que la recapture de dame vous coûte du temps.",
+     "4": "Les Blancs développent sans attaquer la dame. C’est plus tranquille que Cc3, mais cela vous donne le clouage g4.",
+     "6": "Les Blancs déclouent et préparent le roque. Vos pièces actives doivent continuer à poser des questions.",
+     "8": "Les Blancs revendiquent le centre un coup plus tard que d’habitude. Vous répondez avec du développement plutôt qu’avec de la panique.",
+     "10": "Les Blancs gagnent enfin le tempo sur la dame. Maintenant l’avance de développement gratuit est réelle et doit être contrée exactement.",
+     "12": "Les Blancs mettent le roi en sécurité et connectent les tours. Votre réponse est un développement compact, pas de la cupidité."
+    },
+    "5": {
+     "0": "Les Blancs prennent le centre. Votre réponse doit être immédiate.",
+     "2": "Les Blancs échangent en d5 et s’attendent à ce que la dame devienne une cible.",
+     "4": "Les Blancs saisissent l’espace central avant de développer le cavalier de dame. La réponse gambit est …e5.",
+     "6": "Les Blancs attaquent la dame avec Cc3, mais atterrissent exactement sur la diagonale que votre fou peut clouer.",
+     "8": "Les Blancs brisent le clouage et renouvellent la menace sur votre dame. Maintenant elle doit partir.",
+     "10": "Fd3 se développe vers h7 — le centre reste tendu.",
+     "12": "Cf3 se développe et attaque e5 — répondez par …Dd6 en gardant la pression.",
+     "14": "Les Blancs roquent — continuez à développer avec des menaces, sans saisir de pions."
+    },
+    "6": {
+     "0": "Les Blancs prennent le centre et attendent votre défi.",
+     "2": "Les Blancs acceptent l’échange central et s’attendent à ce que la dame devienne une cible.",
+     "4": "Les Blancs saisissent d4 avant de préparer le développement. La réponse gambit doit être immédiate.",
+     "6": "Les Blancs acceptent le pion. En échange, les dames sortent et le roi blanc est traîné au grand air.",
+     "8": "Les Blancs capturent la dame avec le roi. Le pion supplémentaire coûte maintenant le roque et la coordination.",
+     "10": "Les Blancs développent tout en défendant e5. Votre avance est en pièces, pas en matériel.",
+     "12": "Les Blancs sortent le cavalier de dame et stabilisent le pion supplémentaire. Vous devez continuer à développer avec des menaces.",
+     "14": "Les Blancs préservent le fou et protègent encore e5. La position est exactement le marché du gambit : pion contre activité."
+    }
+   }
   },
-  "systems": {
-    "scandinavian": {
-      "name": "La Scandinave",
-      "tagline": "Acceptez l’échange central, développez vite, ne saisissez jamais avidement"
-    }
+  "scandinavian-plans": {
+   "title": "Transformez l’échange de pions en activité de pièces",
+   "intro": "Les Blancs obtiennent d’habitude le premier coup de développement gratuit. Votre réponse n’est pas de tout défendre : ce sont des pièces actives, une dame en sécurité, le contre-gambit …e5 quand il est offert, et parfois le centre Viking direct.",
+   "steps": [
+    "Le centre solide est une rampe de lancement, pas une cachette.",
+    "Utilisez le clouage qui rend l’attaque insignifiante.",
+    "Échangez les dames à vos conditions.",
+    "Voici le marché du gambit après l’échange des dames."
+   ],
+   "why": {
+    "1": "…Fb4! cloue le cavalier au roi, donc Cxd5 est illégal. Seulement après Fd2 qui brise le clouage, la dame prend d4.",
+    "2": "…Dxd1+ ! force le roi à recapturer et à abandonner le roque. …Cc6 attaque ensuite e5 tout en se développant. Le pion était le prix pour des lignes ouvertes et une coordination."
+   }
+  },
+  "scandinavian-traps": {
+   "title": "Pièges scandinaves et tactiques anti-cupides",
+   "intro": "La Scandinave n’est pas une ouverture de saisie de pions. Apprenez le clouage de dame que vous devez éviter, le pion b2 empoisonné que vous ne devez pas manger, et la punition centrale qui attend une saisie négligente du fou.",
+   "steps": [
+    "…Dc6 semble une retraite centrale naturelle, mais place la dame exactement sur la diagonale b5–e8.",
+    "Jouez le coup de clouage dont les Blancs rêvent.",
+    "Piégez la dame avec le saut de cavalier.",
+    "Déclenchez exactement le filet de chasse à la dame.",
+    "Punissez la cupidité à travers le centre avant que.",
+    "d5 ! ouvre le centre pendant que le fou est en permission."
+   ],
+   "why": {
+    "1": "Fb5 ! cloue la dame au roi. …Fxf3 échoue contre Dxf3, et …Dxb5 échoue contre Cxb5.",
+    "2": "Ca4 ! attaque la dame.",
+    "3": "…Cxg6! chasse la tour et garde le filet fermé. Après …hxg6, Cb5 couvre a3 et vise c7 — la dame en b2 n'a pas de retour.",
+    "4": "d5! ouvre le centre pendant que le fou est hors service. Après …cxd5, Cxd5 renvoie la dame car Cc7+ menace, et …Cxf6+ maintient la pression."
+   }
   }
+ },
+ "systems": {
+  "scandinavian": {
+   "name": "La Scandinave",
+   "tagline": "Acceptez l’échange central, développez vite, ne saisissez jamais avidement"
+  }
+ }
 }

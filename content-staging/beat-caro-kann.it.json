@@ -1,182 +1,182 @@
 {
-  "lessons": {
-    "beat-caro-kann-setup": {
-      "title": "Battere la Caro: due cavalli fin dalla prima mossa",
-      "intro": "La Caro-Kann vuole una cosa sola: un pedone in d5, un pedone in c6 e una partita tranquilla. Tu rifiuti con due cavalli, un pedone in d4 e una lotta per e5. Gioca ogni linea a mano, poi a memoria.",
-      "steps": [
-        "La tua struttura obiettivo, cavalli in f3 e c3.",
-        "Il Nero inchioda subito.",
-        "La stessa linea …Bg4 a memoria.",
-        "Il Nero cattura in e4.",
-        "La linea …dxe4 a memoria.",
-        "Il Nero spinge …d4.",
-        "Il Nero gioca …Bf5.",
-        "Il Nero ha appena bloccato la colonna e con …Ngf6. Puniscilo.",
-        "L'hai giocata in quattro modi."
-      ],
-      "why": {
-        "7": "Nd6 è matto: il cavallo dà scacco al re in e8 e ogni casa di fuga è occupata dai pezzi stessi del Nero."
-      },
-      "notes": {
-        "1": {
-          "0": "Prendi il centro e apri entrambi gli alfieri prima che il muro c6–d5 sia completo.",
-          "2": "Prima il cavallo: sostiene e5 e mantiene d4 flessibile.",
-          "4": "Il secondo cavallo attacca d5 ed è pronto a ricatturare in e4.",
-          "6": "Affronta l'inchiodatura senza indebolirti: Be2 tiene h3 in riserva e permette al cavallo di ricatturare.",
-          "8": "Ora entra il pedone: d4 sostiene e5 e sfida il centro del Nero.",
-          "10": "Caccia il cavallo f6: il pedone e5 gli toglie f6 e d6.",
-          "12": "Il cavallo punta verso e6/f7; il Nero deve prima rispondere allo scambio degli alfieri.",
-          "14": "Riprendi con il cavallo: la colonna e resta chiusa e il cavallo può andare in f4 o g3."
-        },
-        "2": {
-          "0": "Prendi il centro e apri entrambi gli alfieri prima che il muro c6–d5 sia completo.",
-          "2": "Prima il cavallo: sostiene e5 e mantiene d4 flessibile.",
-          "4": "Il secondo cavallo attacca d5 ed è pronto a riprendere in e4.",
-          "6": "Affronta l'inchiodatura senza indebolirti: Be2 tiene h3 in riserva e permette al cavallo di riprendere.",
-          "8": "Ora entra il pedone: d4 sostiene e5 e sfida il centro del Nero.",
-          "10": "Caccia il cavallo in f6: il pedone e5 toglie f6 e d6 al Nero.",
-          "12": "Il cavallo punta verso e6/f7; il Nero deve prima rispondere allo scambio degli alfieri.",
-          "14": "Riprendi con il cavallo: la colonna e resta chiusa e il cavallo può andare in f4 o g3."
-        },
-        "3": {
-          "0": "Stessa prima mossa: e4.",
-          "2": "Il cavallo sostiene e5 e il prossimo d4.",
-          "4": "Il cavallo offre il pedone e4: se il Nero lo prende, riprende con tempo.",
-          "6": "Riprendi al centro: il cavallo in e4 colpisce c5, d6 e f6.",
-          "8": "La donna sostiene il cavallo sulla colonna e e prepara il matto con Nd6.",
-          "10": "Riprendi con la donna: si apre la colonna e e il …Nd7 del Nero deve guardarsi da Ne5.",
-          "12": "L'alfiere prende la diagonale a2–g8 e mira a f7.",
-          "14": "La donna torna in e2, mantenendo la colonna e e coprendo d3.",
-          "16": "Il cavallo arriva in e5, colpendo f7 e d7; il Nero deve scambiare o ritirarsi."
-        },
-        "4": {
-          "0": "Stessa prima mossa: e4.",
-          "2": "Il cavallo sostiene e5 e il prossimo d4.",
-          "4": "Il cavallo offre il pedone e4: se il Nero lo prende, riprende con tempo.",
-          "6": "Riprendi al centro: il cavallo in e4 colpisce c5, d6 e f6.",
-          "8": "La donna sostiene il cavallo sulla colonna e e prepara il matto con Nd6.",
-          "10": "Riprendi con la donna: si apre la colonna e e il …Nd7 del Nero deve guardarsi da Ne5.",
-          "12": "L'alfiere prende la diagonale a2–g8 e mira a f7.",
-          "14": "La donna torna in e2, mantenendo la colonna e e coprendo d3.",
-          "16": "Il cavallo arriva in e5, colpendo f7 e d7; il Nero deve scambiare o ritirarsi."
-        },
-        "5": {
-          "0": "e4: l'inizio non cambia mai.",
-          "2": "Sviluppa il cavallo e mantieni il centro flessibile.",
-          "4": "Il cavallo attacca d5; …d4 è l'alternativa per il Nero.",
-          "6": "Spostati e preparati a bloccare d4 con c3.",
-          "8": "c3 colpisce subito il pedone in d4 e apre al donna la strada verso a4.",
-          "10": "Riprendi: il pedone in d4 è ora isolato e bloccato dal cavallo.",
-          "12": "La donna inchioda il cavallo in c6 e mira a e5, la casa che d4 non può coprire.",
-          "14": "Il cavallo prende in d4: il pedone cade e il cavallo in c6 resta inchiodato."
-        },
-        "6": {
-          "0": "e4.",
-          "2": "Prima il cavallo, come sempre.",
-          "4": "Il cavallo offre il pedone in e4.",
-          "6": "Riprendi; l'alfiere in f5 è il bersaglio.",
-          "8": "Il cavallo attacca l'alfiere in f5 e libera e4.",
-          "10": "Guadagna spazio e minaccia h5, intrappolando l'alfiere.",
-          "12": "Il cavallo prende in e5 e colpisce f7; l'alfiere in h7 è quasi intrappolato.",
-          "14": "La donna si unisce all'attacco su f7 e h7."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Il Nero prepara …d5 con il pedone c, così un pedone può riprendere al centro.",
-          "3": "Il Nero rivendica il centro e ti invita a cambiare o spingere — è tutto il senso della Caro.",
-          "5": "Il Nero inchioda il cavallo in c3 e mira a …Bxf3, sperando di rovinare i tuoi pedoni.",
-          "7": "Il Nero costruisce il muro solido e per ora tiene l'alfiere in c8 dietro di esso.",
-          "9": "Il Nero sviluppa e colpisce e4, cercando di costringerti a difendere o cambiare.",
-          "11": "Il Nero ritira il cavallo e prepara …c5 contro il tuo pedone in d4.",
-          "13": "Il Nero cambia l'alfiere per lasciarti con un cavallo in e2 e senza la coppia degli alfieri.",
-          "15": "Il Nero completa lo sviluppo e prepara l'arrocco; il pedone in e5 è ancora una spina."
-        },
-        "2": {
-          "1": "Il Nero prepara …d5 con il pedone c, così un pedone può riprendere al centro.",
-          "3": "Il Nero rivendica il centro e ti invita a cambiare o spingere — è tutto il senso della Caro.",
-          "5": "Il Nero inchioda il cavallo in c3 e mira a …Bxf3, sperando di rovinare i tuoi pedoni.",
-          "7": "Il Nero costruisce il muro solido e per ora tiene l'alfiere in c8 dietro di esso.",
-          "9": "Il Nero sviluppa e colpisce e4, cercando di costringerti a difendere o cambiare.",
-          "11": "Il Nero ritira il cavallo e prepara …c5 contro il tuo pedone in d4.",
-          "13": "Il Nero cambia l'alfiere per lasciarti con un cavallo in e2 e senza la coppia degli alfieri.",
-          "15": "Il Nero completa lo sviluppo e prepara l'arrocco; il pedone in e5 è ancora una spina."
-        },
-        "3": {
-          "1": "Il Nero prepara …d5 con il pedone c.",
-          "3": "Il Nero rivendica il centro e invita allo scambio.",
-          "5": "Il Nero cattura il pedone e4 — la mossa su cui si fonda tutta la Caro.",
-          "7": "Il Nero si sviluppa e attacca il cavallo in e4, sperando di scambiarlo.",
-          "9": "Il Nero scambia il cavallo per smorzare il tuo attacco e aprire la colonna e.",
-          "11": "Il Nero si sviluppa e prepara …Nf6, ma la colonna e è pericolosa.",
-          "13": "Il Nero contesta la colonna e e punta a …Bg4.",
-          "15": "Il Nero inchioda il cavallo in f3 e prepara …Be6.",
-          "17": "Il Nero blocca la colonna e e sfida il cavallo in e5."
-        },
-        "4": {
-          "1": "Il Nero prepara …d5 con il pedone c.",
-          "3": "Il Nero rivendica il centro e invita allo scambio.",
-          "5": "Il Nero cattura il pedone e4 — la mossa su cui si fonda tutta la Caro.",
-          "7": "Il Nero si sviluppa e attacca il cavallo in e4, sperando di scambiarlo.",
-          "9": "Il Nero scambia il cavallo per smorzare il tuo attacco e aprire la colonna e.",
-          "11": "Il Nero si sviluppa e prepara …Nf6, ma la colonna e è pericolosa.",
-          "13": "Il Nero contesta la colonna e e punta a …Bg4.",
-          "15": "Il Nero inchioda il cavallo in f3 e prepara …Be6.",
-          "17": "Il Nero blocca la colonna e e sfida il cavallo in e5."
-        },
-        "5": {
-          "1": "Il Nero prepara …d5 con il pedone c.",
-          "3": "Il Nero rivendica il centro.",
-          "5": "Il Nero avanza oltre il tuo cavallo, guadagnando spazio e colpendo c3.",
-          "7": "Il Nero sostiene d4 e prepara …Nc6 per accumulare pressione sul pedone.",
-          "9": "Il Nero difende d4 e si sviluppa, invitandoti a catturare.",
-          "11": "Il Nero scambia in d4, lasciando il pedone isolato ma attivo.",
-          "13": "Il Nero difende d4 con la donna e punta a b2.",
-          "15": "Il Nero apre l'alfiere e prepara l'arrocco."
-        },
-        "6": {
-          "1": "Il Nero prepara …d5 con il pedone c.",
-          "3": "Il Nero rivendica il centro.",
-          "5": "Il Nero cattura il pedone e4.",
-          "7": "Il Nero sviluppa l'alfiere fuori dalla catena — l'orgoglio della Caro.",
-          "9": "Il Nero arretra e mantiene l'alfiere sulla diagonale h7–g6.",
-          "11": "Il Nero ferma h5 e dà all'alfiere una casa di fuga.",
-          "13": "Il Nero mette al sicuro l'alfiere, ma ora è un bersaglio.",
-          "15": "Il Nero attacca la donna e indebolisce f7 e h6."
-        }
-      }
+ "lessons": {
+  "beat-caro-kann-setup": {
+   "title": "Battere la Caro: due cavalli fin dalla prima mossa",
+   "intro": "La Caro-Kann vuole una cosa sola: un pedone in d5, un pedone in c6 e una partita tranquilla. Tu rifiuti con due cavalli, un pedone in d4 e una lotta per e5. Gioca ogni linea a mano, poi a memoria.",
+   "steps": [
+    "La tua struttura obiettivo, cavalli in f3 e c3.",
+    "Il Nero inchioda subito.",
+    "La stessa linea …Bg4 a memoria.",
+    "Il Nero cattura in e4.",
+    "La linea …dxe4 a memoria.",
+    "Il Nero spinge …d4.",
+    "Il Nero gioca …Bf5.",
+    "Il Nero ha appena bloccato la colonna e con …Ngf6. Puniscilo.",
+    "L'hai giocata in quattro modi."
+   ],
+   "why": {
+    "7": "Nd6 è matto: il cavallo dà scacco al re in e8 e ogni casa di fuga è occupata dai pezzi stessi del Nero."
+   },
+   "notes": {
+    "1": {
+     "0": "Prendi il centro e apri entrambi gli alfieri prima che il muro c6–d5 sia completo.",
+     "2": "Prima il cavallo: sostiene e5 e mantiene d4 flessibile.",
+     "4": "Il secondo cavallo attacca d5 ed è pronto a ricatturare in e4.",
+     "6": "Affronta l'inchiodatura senza indebolirti: Be2 tiene h3 in riserva e permette al cavallo di ricatturare.",
+     "8": "Ora entra il pedone: d4 sostiene e5 e sfida il centro del Nero.",
+     "10": "Caccia il cavallo f6: il pedone e5 gli toglie f6 e d6.",
+     "12": "Il cavallo punta verso e6/f7; il Nero deve prima rispondere allo scambio degli alfieri.",
+     "14": "Riprendi con il cavallo: la colonna e resta chiusa e il cavallo può andare in f4 o g3."
     },
-    "beat-caro-kann-1": {
-      "title": "Batti la Caro: stringi il pedone d4",
-      "intro": "Il muro della Caro ha due punti portanti: il pedone c6 e la casa d4. Scopri perché …d4 trasforma un pedone forte in un bersaglio e come il cavallo in c6 diventa un peso.",
-      "steps": [
-        "Quando il Nero spinge …d4.",
-        "Prendi il pedone gratis.",
-        "Due bersagli, due strumenti, c3 più Ne2 contro il pedone d4."
-      ],
-      "why": {
-        "1": "Il cavallo in c6 non può ricatturare: spostarlo espone il re a Qa4+."
-      }
+    "2": {
+     "0": "Prendi il centro e apri entrambi gli alfieri prima che il muro c6–d5 sia completo.",
+     "2": "Prima il cavallo: sostiene e5 e mantiene d4 flessibile.",
+     "4": "Il secondo cavallo attacca d5 ed è pronto a riprendere in e4.",
+     "6": "Affronta l'inchiodatura senza indebolirti: Be2 tiene h3 in riserva e permette al cavallo di riprendere.",
+     "8": "Ora entra il pedone: d4 sostiene e5 e sfida il centro del Nero.",
+     "10": "Caccia il cavallo in f6: il pedone e5 toglie f6 e d6 al Nero.",
+     "12": "Il cavallo punta verso e6/f7; il Nero deve prima rispondere allo scambio degli alfieri.",
+     "14": "Riprendi con il cavallo: la colonna e resta chiusa e il cavallo può andare in f4 o g3."
     },
-    "beat-caro-kann-2": {
-      "title": "Batti la Caro: matti e inchiodature",
-      "intro": "La Caro genera due tipi di trappole: la morsa di inchiodatura e scambio del Nero, e le reti di matto che il Bianco ottiene quando si apre la colonna e. Impara a riconoscere entrambe, poi rivolgile contro il Nero.",
-      "steps": [
-        "La trappola di sistema del Nero è l'inchiodatura.",
-        "Infliggi il matto soffocato.",
-        "Il Nero ha completato lo sviluppo con …Bg7 e ha.",
-        "Ricorda i segnali, un cavallo c6 inchiodato, un re su e8 dietro i propri pezzi."
-      ],
-      "why": {
-        "1": "Nd6#: il re è soffocato dal suo stesso esercito. Questo è il peggior incubo del giocatore di Caro e il motivo per cui 5.Qe2 è una vera arma, non una mossa tranquilla.",
-        "2": "Nxf7! elimina la copertura del re. Dopo Kxf7, Qxe6+ è un attacco doppio al re e all'alfiere h7, e Qf7# chiude la rete."
-      }
+    "3": {
+     "0": "Stessa prima mossa: e4.",
+     "2": "Il cavallo sostiene e5 e il prossimo d4.",
+     "4": "Il cavallo offre il pedone e4: se il Nero lo prende, riprende con tempo.",
+     "6": "Riprendi al centro: il cavallo in e4 colpisce c5, d6 e f6.",
+     "8": "La donna sostiene il cavallo sulla colonna e e prepara il matto con Nd6.",
+     "10": "Riprendi con la donna: si apre la colonna e e il …Nd7 del Nero deve guardarsi da Ne5.",
+     "12": "L'alfiere prende la diagonale a2–g8 e mira a f7.",
+     "14": "La donna torna in e2, mantenendo la colonna e e coprendo d3.",
+     "16": "Il cavallo arriva in e5, colpendo f7 e d7; il Nero deve scambiare o ritirarsi."
+    },
+    "4": {
+     "0": "Stessa prima mossa: e4.",
+     "2": "Il cavallo sostiene e5 e il prossimo d4.",
+     "4": "Il cavallo offre il pedone e4: se il Nero lo prende, riprende con tempo.",
+     "6": "Riprendi al centro: il cavallo in e4 colpisce c5, d6 e f6.",
+     "8": "La donna sostiene il cavallo sulla colonna e e prepara il matto con Nd6.",
+     "10": "Riprendi con la donna: si apre la colonna e e il …Nd7 del Nero deve guardarsi da Ne5.",
+     "12": "L'alfiere prende la diagonale a2–g8 e mira a f7.",
+     "14": "La donna torna in e2, mantenendo la colonna e e coprendo d3.",
+     "16": "Il cavallo arriva in e5, colpendo f7 e d7; il Nero deve scambiare o ritirarsi."
+    },
+    "5": {
+     "0": "e4: l'inizio non cambia mai.",
+     "2": "Sviluppa il cavallo e mantieni il centro flessibile.",
+     "4": "Il cavallo attacca d5; …d4 è l'alternativa per il Nero.",
+     "6": "Spostati e preparati a bloccare d4 con c3.",
+     "8": "c3 colpisce subito il pedone in d4 e apre al donna la strada verso a4.",
+     "10": "Riprendi: il pedone in d4 è ora isolato e bloccato dal cavallo.",
+     "12": "La donna inchioda il cavallo in c6 e mira a e5, la casa che d4 non può coprire.",
+     "14": "Il cavallo prende in d4: il pedone cade e il cavallo in c6 resta inchiodato."
+    },
+    "6": {
+     "0": "e4.",
+     "2": "Prima il cavallo, come sempre.",
+     "4": "Il cavallo offre il pedone in e4.",
+     "6": "Riprendi; l'alfiere in f5 è il bersaglio.",
+     "8": "Il cavallo attacca l'alfiere in f5 e libera e4.",
+     "10": "Guadagna spazio e minaccia h5, intrappolando l'alfiere.",
+     "12": "Il cavallo prende in e5 e colpisce f7; l'alfiere in h7 è quasi intrappolato.",
+     "14": "La donna si unisce all'attacco su f7 e h7."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "1": "Il Nero prepara …d5 con il pedone c, così un pedone può riprendere al centro.",
+     "3": "Il Nero rivendica il centro e ti invita a cambiare o spingere — è tutto il senso della Caro.",
+     "5": "Il Nero inchioda il cavallo in c3 e mira a …Bxf3, sperando di rovinare i tuoi pedoni.",
+     "7": "Il Nero costruisce il muro solido e per ora tiene l'alfiere in c8 dietro di esso.",
+     "9": "Il Nero sviluppa e colpisce e4, cercando di costringerti a difendere o cambiare.",
+     "11": "Il Nero ritira il cavallo e prepara …c5 contro il tuo pedone in d4.",
+     "13": "Il Nero cambia l'alfiere per lasciarti con un cavallo in e2 e senza la coppia degli alfieri.",
+     "15": "Il Nero completa lo sviluppo e prepara l'arrocco; il pedone in e5 è ancora una spina."
+    },
+    "2": {
+     "1": "Il Nero prepara …d5 con il pedone c, così un pedone può riprendere al centro.",
+     "3": "Il Nero rivendica il centro e ti invita a cambiare o spingere — è tutto il senso della Caro.",
+     "5": "Il Nero inchioda il cavallo in c3 e mira a …Bxf3, sperando di rovinare i tuoi pedoni.",
+     "7": "Il Nero costruisce il muro solido e per ora tiene l'alfiere in c8 dietro di esso.",
+     "9": "Il Nero sviluppa e colpisce e4, cercando di costringerti a difendere o cambiare.",
+     "11": "Il Nero ritira il cavallo e prepara …c5 contro il tuo pedone in d4.",
+     "13": "Il Nero cambia l'alfiere per lasciarti con un cavallo in e2 e senza la coppia degli alfieri.",
+     "15": "Il Nero completa lo sviluppo e prepara l'arrocco; il pedone in e5 è ancora una spina."
+    },
+    "3": {
+     "1": "Il Nero prepara …d5 con il pedone c.",
+     "3": "Il Nero rivendica il centro e invita allo scambio.",
+     "5": "Il Nero cattura il pedone e4 — la mossa su cui si fonda tutta la Caro.",
+     "7": "Il Nero si sviluppa e attacca il cavallo in e4, sperando di scambiarlo.",
+     "9": "Il Nero scambia il cavallo per smorzare il tuo attacco e aprire la colonna e.",
+     "11": "Il Nero si sviluppa e prepara …Nf6, ma la colonna e è pericolosa.",
+     "13": "Il Nero contesta la colonna e e punta a …Bg4.",
+     "15": "Af5 sviluppa l'alfiere fuori dalla catena di pedoni — l'orgoglio della Caro.",
+     "17": "Il Nero blocca la colonna e e sfida il cavallo in e5."
+    },
+    "4": {
+     "1": "Il Nero prepara …d5 con il pedone c.",
+     "3": "Il Nero rivendica il centro e invita allo scambio.",
+     "5": "Il Nero cattura il pedone e4 — la mossa su cui si fonda tutta la Caro.",
+     "7": "Il Nero si sviluppa e attacca il cavallo in e4, sperando di scambiarlo.",
+     "9": "Il Nero scambia il cavallo per smorzare il tuo attacco e aprire la colonna e.",
+     "11": "Il Nero si sviluppa e prepara …Nf6, ma la colonna e è pericolosa.",
+     "13": "Il Nero contesta la colonna e e punta a …Bg4.",
+     "15": "Af5 sviluppa l'alfiere fuori dalla catena di pedoni — l'orgoglio della Caro.",
+     "17": "Il Nero blocca la colonna e e sfida il cavallo in e5."
+    },
+    "5": {
+     "1": "Il Nero prepara …d5 con il pedone c.",
+     "3": "Il Nero rivendica il centro.",
+     "5": "Il Nero avanza oltre il tuo cavallo, guadagnando spazio e colpendo c3.",
+     "7": "Il Nero sostiene d4 e prepara …Nc6 per accumulare pressione sul pedone.",
+     "9": "Il Nero difende d4 e si sviluppa, invitandoti a catturare.",
+     "11": "Il Nero scambia in d4, lasciando il pedone isolato ma attivo.",
+     "13": "Ad7 si sviluppa e guarda indirettamente il pedone d4.",
+     "15": "a6 guadagna spazio e mira b5."
+    },
+    "6": {
+     "1": "Il Nero prepara …d5 con il pedone c.",
+     "3": "Il Nero rivendica il centro.",
+     "5": "Il Nero cattura il pedone e4.",
+     "7": "Il Nero sviluppa l'alfiere fuori dalla catena — l'orgoglio della Caro.",
+     "9": "Il Nero arretra e mantiene l'alfiere sulla diagonale h7–g6.",
+     "11": "Il Nero ferma h5 e dà all'alfiere una casa di fuga.",
+     "13": "Ad7 si sviluppa e guarda indirettamente il pedone d4.",
+     "15": "a6 guadagna spazio e mira b5."
+    }
+   }
   },
-  "systems": {
-    "beat-caro-kann": {
-      "name": "Battere la Caro-Kann",
-      "tagline": "Due cavalli, una conquista di spazio e l'avamposto e5 — la Caro non respira"
-    }
+  "beat-caro-kann-1": {
+   "title": "Batti la Caro: stringi il pedone d4",
+   "intro": "Il muro della Caro ha due punti portanti: il pedone c6 e la casa d4. Scopri perché …d4 trasforma un pedone forte in un bersaglio e come il cavallo in c6 diventa un peso.",
+   "steps": [
+    "Quando il Nero spinge …d4.",
+    "Prendi il pedone gratis.",
+    "Due bersagli, due strumenti, c3 più Ne2 contro il pedone d4."
+   ],
+   "why": {
+    "1": "Il cavallo in c6 non può ricatturare: spostarlo espone il re a Qa4+."
+   }
+  },
+  "beat-caro-kann-2": {
+   "title": "Batti la Caro: matti e inchiodature",
+   "intro": "La Caro genera due tipi di trappole: la morsa di inchiodatura e scambio del Nero, e le reti di matto che il Bianco ottiene quando si apre la colonna e. Impara a riconoscere entrambe, poi rivolgile contro il Nero.",
+   "steps": [
+    "La trappola di sistema del Nero è l'inchiodatura.",
+    "Infliggi il matto soffocato.",
+    "Il Nero ha completato lo sviluppo con …Bg7 e ha.",
+    "Ricorda i segnali, un cavallo c6 inchiodato, un re su e8 dietro i propri pezzi."
+   ],
+   "why": {
+    "1": "Nd6#: il re è soffocato dal suo stesso esercito. Questo è il peggior incubo del giocatore di Caro e il motivo per cui 5.Qe2 è una vera arma, non una mossa tranquilla.",
+    "2": "Nxf7! elimina la copertura del re. Dopo Kxf7, Qxe6+ è un attacco doppio al re e all'alfiere h7, e Qf7# chiude la rete."
+   }
   }
+ },
+ "systems": {
+  "beat-caro-kann": {
+   "name": "Battere la Caro-Kann",
+   "tagline": "Due cavalli, una conquista di spazio e l'avamposto e5 — la Caro non respira"
+  }
+ }
 }

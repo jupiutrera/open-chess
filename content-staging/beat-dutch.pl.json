@@ -1,172 +1,172 @@
 {
-  "lessons": {
-    "beat-dutch-setup": {
-      "title": "Zmierz się z Holenderską od pierwszego ruchu",
-      "intro": "Holenderska to agresywny system: …f5 zdobywa przestrzeń i celuje w twojego króla. Twoja odpowiedź to g3 i Bg2 — długa przekątna — plus c4 i d5, by zacisnąć centrum i grać na skrzydle hetmańskim.",
-      "steps": [
-        "To jest klampa Leningradu, twój goniec na g2 przeczesuje długą przekątną, d5 zamknęło centrum.",
-        "Zagraj główną linię Leningradu.",
-        "Teraz z pamięci. Ta sama klampa, bez strzałek.",
-        "Czarne budują Kamienny Mur.",
-        "Odpowiedź na Kamienny Mur z pamięci.",
-        "Czarne grają Holenderską klasyczną przez …Be7 i …Qe8.",
-        "Czarne uderzają wcześnie przez …e5. Z pamięci: zabierz go.",
-        "Cztery ustawienia holenderskie, jedna metoda białych: g3, Bg2, c4 i d5."
-      ],
-      "notes": {
-        "1": {
-          "0": "d4 zajmuje centrum i rozpoczyna ustawienie g3.",
-          "2": "g3 przygotowuje Bg2 — gońca, który ukarze osłabione ciemne pola czarnych.",
-          "4": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
-          "6": "Nf3 rozwija się i kontroluje e5 — pole, które osłabiło …f5.",
-          "8": "O-O: król bezpieczny, zanim centrum się otworzy.",
-          "10": "c4 rzuca wyzwanie pionowi d6 czarnych i buduje przestrzeń skrzydła hetmańskiego.",
-          "12": "Nc3 wspiera d5 i przygotowuje e4.",
-          "14": "d5! zaciska centrum i odbiera c5 oraz e5 skoczkom czarnych.",
-          "16": "b3 przygotowuje Bb2 i długą przekątną."
-        },
-        "2": {
-          "0": "d4 zajmuje centrum i rozpoczyna ustawienie g3.",
-          "2": "g3 przygotowuje Bg2 — gońca, który ukarze osłabione ciemne pola czarnych.",
-          "4": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
-          "6": "Nf3 rozwija się i kontroluje e5 — pole, które osłabiło …f5.",
-          "8": "O-O: król bezpieczny, zanim centrum się otworzy.",
-          "10": "c4 rzuca wyzwanie pionowi d6 czarnych i buduje przestrzeń skrzydła hetmańskiego.",
-          "12": "Nc3 wspiera d5 i przygotowuje e4.",
-          "14": "d5! zaciska centrum i odbiera c5 oraz e5 skoczkom czarnych.",
-          "16": "b3 przygotowuje Bb2 i długą przekątną."
-        },
-        "3": {
-          "0": "d4 zajmuje centrum i rozpoczyna ustawienie g3.",
-          "2": "g3 przygotowuje Bg2 — gońca, który ukarze osłabione ciemne pola czarnych.",
-          "4": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
-          "6": "Nf3 rozwija się i kontroluje e5 — pole, które osłabiło …f5.",
-          "8": "O-O: król bezpieczny, zanim centrum się otworzy.",
-          "10": "c4 rzuca wyzwanie pionowi d6 czarnych i buduje przestrzeń skrzydła hetmańskiego.",
-          "12": "Nc3 wspiera d5 i przygotowuje e4.",
-          "14": "Qc2 wspiera e4 i łączy wieże.",
-          "16": "a4! zdobywa przestrzeń skrzydła hetmańskiego i zatrzymuje …b5."
-        },
-        "4": {
-          "0": "d4 zajmuje centrum i rozpoczyna ustawienie g3.",
-          "2": "g3 przygotowuje Bg2 — gońca, który ukarze osłabione ciemne pola czarnych.",
-          "4": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
-          "6": "Nf3 rozwija się i kontroluje e5 — pole, które osłabiło …f5.",
-          "8": "O-O: król bezpieczny, zanim centrum się otworzy.",
-          "10": "c4 rzuca wyzwanie pionowi d6 czarnych i buduje przestrzeń skrzydła hetmańskiego.",
-          "12": "Nc3 wspiera d5 i przygotowuje e4.",
-          "14": "Qc2 wspiera e4 i łączy wieże.",
-          "16": "a4! zdobywa przestrzeń skrzydła hetmańskiego i zatrzymuje …b5."
-        },
-        "5": {
-          "0": "d4 zajmuje centrum i rozpoczyna ustawienie g3.",
-          "2": "g3 przygotowuje Bg2 — gońca, który ukarze osłabione ciemne pola czarnych.",
-          "4": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
-          "6": "Nf3 rozwija się i kontroluje e5 — pole, które osłabiło …f5.",
-          "8": "O-O: król bezpieczny, zanim centrum się otworzy.",
-          "10": "c4 rzuca wyzwanie pionowi d6 czarnych i buduje przestrzeń skrzydła hetmańskiego.",
-          "12": "Nc3 wspiera d5 i przygotowuje e4.",
-          "14": "b4! zdobywa przestrzeń skrzydła hetmańskiego i przygotowuje b5."
-        },
-        "6": {
-          "0": "d4 zajmuje centrum i rozpoczyna ustawienie g3.",
-          "2": "g3 przygotowuje Bg2 — gońca, który ukarze osłabione ciemne pola czarnych.",
-          "4": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
-          "6": "Nf3 rozwija się i kontroluje e5 — pole, które osłabiło …f5.",
-          "8": "dxe5! zdobywa piona i otwiera linię d, póki król czarnych nie zroszował."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "…f5 zdobywa przestrzeń, ale osłabia e5 i e6.",
-          "3": "…Nf6 kontroluje e4 i rozwija się.",
-          "5": "…g6 przygotowuje fianchetto.",
-          "7": "…Bg7 stawia gońca na długiej przekątnej.",
-          "9": "…O-O: czarne roszują przed centralnym starciem.",
-          "11": "…d6 wspiera …e5 i utrzymuje centrum elastyczne.",
-          "13": "…Nc6 atakuje d4 i przygotowuje …e5.",
-          "15": "…Na5 zmierza na c5, skąd może rzucić wyzwanie d5."
-        },
-        "2": {
-          "1": "…f5 zdobywa przestrzeń, ale osłabia e5 i e6.",
-          "3": "…Nf6 kontroluje e4 i rozwija się.",
-          "5": "…g6 przygotowuje fianchetto.",
-          "7": "…Bg7 stawia gońca na długiej przekątnej.",
-          "9": "…O-O: czarne roszują przed centralnym starciem.",
-          "11": "…d6 wspiera …e5 i utrzymuje centrum elastyczne.",
-          "13": "…Nc6 atakuje d4 i przygotowuje …e5.",
-          "15": "…Na5 zmierza na c5, skąd może rzucić wyzwanie d5."
-        },
-        "3": {
-          "1": "…f5 zdobywa przestrzeń, ale osłabia e5 i e6.",
-          "3": "…Nf6 kontroluje e4 i rozwija się.",
-          "5": "…e6 buduje Kamienny Mur: piony na f5, e6 i d5.",
-          "7": "…d5 kończy Kamienny Mur i unieruchamia centrum.",
-          "9": "…c6 wspiera d5 i utrzymuje skrzydło hetmańskie elastyczne.",
-          "11": "…Bd6 stawia gońca na przekątnej b8–h2, celując w h2.",
-          "13": "…O-O: czarne roszują, zanim centrum się otworzy.",
-          "15": "…Nbd7 wspiera …e5 i …c5."
-        },
-        "4": {
-          "1": "…f5 zdobywa przestrzeń, ale osłabia e5 i e6.",
-          "3": "…Nf6 kontroluje e4 i rozwija się.",
-          "5": "…e6 buduje Kamienny Mur: piony na f5, e6 i d5.",
-          "7": "…d5 kończy Kamienny Mur i unieruchamia centrum.",
-          "9": "…c6 wspiera d5 i utrzymuje skrzydło hetmańskie elastyczne.",
-          "11": "…Bd6 stawia gońca na przekątnej b8–h2, celując w h2.",
-          "13": "…O-O: czarne roszują, zanim centrum się otworzy.",
-          "15": "…Nbd7 wspiera …e5 i …c5."
-        },
-        "5": {
-          "1": "…f5 zdobywa przestrzeń, ale osłabia e5 i e6.",
-          "3": "…Nf6 kontroluje e4 i rozwija się.",
-          "5": "…e6 buduje Kamienny Mur: piony na f5, e6 i d5.",
-          "7": "…Be7 rozwija się solidnie i zachowuje …d6 oraz …e5 dostępne.",
-          "9": "…O-O: czarne roszują przed centralnym starciem.",
-          "11": "…d6 wspiera …e5 i utrzymuje centrum elastyczne.",
-          "13": "…Qe8 przygotowuje …Qh5 i atak na skrzydle królewskim."
-        },
-        "6": {
-          "1": "…f5 zdobywa przestrzeń, ale osłabia e5 i e6.",
-          "3": "…Nf6 kontroluje e4 i rozwija się.",
-          "5": "…d6 wspiera …e5, ale zostawia centrum elastyczne.",
-          "7": "…e5 uderza w d4, ale pion jest niedostatecznie broniony."
-        }
-      }
+ "lessons": {
+  "beat-dutch-setup": {
+   "title": "Zmierz się z Holenderską od pierwszego ruchu",
+   "intro": "Holenderska to agresywny system: …f5 zdobywa przestrzeń i celuje w twojego króla. Twoja odpowiedź to g3 i Bg2 — długa przekątna — plus c4 i d5, by zacisnąć centrum i grać na skrzydle hetmańskim.",
+   "steps": [
+    "To jest klampa Leningradu, twój goniec na g2 przeczesuje długą przekątną, d5 zamknęło centrum.",
+    "Zagraj główną linię Leningradu.",
+    "Teraz z pamięci. Ta sama klampa, bez strzałek.",
+    "Czarne budują Kamienny Mur.",
+    "Odpowiedź na Kamienny Mur z pamięci.",
+    "Czarne grają Holenderską klasyczną przez …Be7 i …Qe8.",
+    "Czarne budują skorupę fianchetta. Z pamięci: zakleszcz przez c4.",
+    "Cztery ustawienia holenderskie, jedna metoda białych: g3, Bg2, c4 i d5."
+   ],
+   "notes": {
+    "1": {
+     "0": "d4 zajmuje centrum i rozpoczyna ustawienie g3.",
+     "2": "g3 przygotowuje Bg2 — gońca, który ukarze osłabione ciemne pola czarnych.",
+     "4": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
+     "6": "Nf3 rozwija się i kontroluje e5 — pole, które osłabiło …f5.",
+     "8": "O-O: król bezpieczny, zanim centrum się otworzy.",
+     "10": "c4 rzuca wyzwanie pionowi d6 czarnych i buduje przestrzeń skrzydła hetmańskiego.",
+     "12": "Nc3 wspiera d5 i przygotowuje e4.",
+     "14": "d5! zaciska centrum i odbiera c5 oraz e5 skoczkom czarnych.",
+     "16": "b3 przygotowuje Bb2 i długą przekątną."
     },
-    "beat-dutch-1": {
-      "title": "Holenderska: długa przekątna i klampa d5",
-      "intro": "Holenderska daje czarnym przestrzeń na skrzydle królewskim, ale osłabia ciemne pola i piona e5. Twoje plany są proste: zaciśnij d5, wymień gońce czarnopolowe i rozszerz się na skrzydle hetmańskim.",
-      "steps": [
-        "Pion …f5 czarnych jest zarówno włócznią, jak i słabością, odbiera e5 skoczkowi.",
-        "Znajdź ruch, który zaciska centrum i grzebie skoczka.",
-        "Znajdź ruch, który rozpoczyna klampę skrzydła hetmańskiego.",
-        "a4! zatrzymuje …b5 i przygotowuje b4 lub a5."
-      ],
-      "why": {
-        "1": "d5! odbiera c5 i e5 obu czarnym skoczkom i unieruchamia centrum. Goniec na g2 ma teraz wolną rękę na długiej przekątnej, a przełamanie …e5 czarnych zniknęło na dobre.",
-        "2": "a4! zatrzymuje …b5 i przygotowuje b4 lub a5. Czarne nie mają kontrgry na skrzydle hetmańskim, a goniec na d6 zostaje zredukowany do obrony."
-      }
+    "2": {
+     "0": "d4 zajmuje centrum i rozpoczyna ustawienie g3.",
+     "2": "g3 przygotowuje Bg2 — gońca, który ukarze osłabione ciemne pola czarnych.",
+     "4": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
+     "6": "Nf3 rozwija się i kontroluje e5 — pole, które osłabiło …f5.",
+     "8": "O-O: król bezpieczny, zanim centrum się otworzy.",
+     "10": "c4 rzuca wyzwanie pionowi d6 czarnych i buduje przestrzeń skrzydła hetmańskiego.",
+     "12": "Nc3 wspiera d5 i przygotowuje e4.",
+     "14": "d5! zaciska centrum i odbiera c5 oraz e5 skoczkom czarnych.",
+     "16": "b3 przygotowuje Bb2 i długą przekątną."
     },
-    "beat-dutch-2": {
-      "title": "Pułapki Holenderskiej: atak Qh5 i przedwczesne e5",
-      "intro": "Gracz Holenderskiej chce dwóch rzeczy: ataku na skrzydle królewskim przez …Qh5 i …g5 oraz centralnego przełamania przez …e5. Naucz się odpowiadać na pierwszy przez b5, a na drugi przez dxe5.",
-      "steps": [
-        "Czarne wydały dwa ruchy na …Qe8–…Qh5. Hetman wygląda groźnie, ale zostawił skrzydło hetmańskie bez obrony.",
-        "Znajdź ruch, który otwiera skrzydło hetmańskie i ignoruje pustą groźbę.",
-        "Czarne właśnie zagrały …e5. Ukarcz to.",
-        "Dwie pułapki holenderskie, dwie odpowiedzi, przeciw …Qh5 graj b5 i otwieraj skrzydło hetmańskie."
-      ],
-      "why": {
-        "1": "b5! uderza w c6 i otwiera linię b. …Qh5 czarnych nie ma kontynuacji, bo skoczki i gońce nie są skoordynowane.",
-        "2": "dxe5! zdobywa piona i otwiera linię d. Jeśli …dxe5, Qxd8+ zdobywa hetmana; jeśli skoczek odbije, Bxb7 uderza w wieżę. Wczesne …e5 zostawiło króla i hetmana czarnych na tej samej linii."
-      }
+    "3": {
+     "0": "d4 zajmuje centrum i rozpoczyna ustawienie g3.",
+     "2": "g3 przygotowuje Bg2 — gońca, który ukarze osłabione ciemne pola czarnych.",
+     "4": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
+     "6": "Nf3 rozwija się i kontroluje e5 — pole, które osłabiło …f5.",
+     "8": "O-O: król bezpieczny, zanim centrum się otworzy.",
+     "10": "c4 rzuca wyzwanie pionowi d6 czarnych i buduje przestrzeń skrzydła hetmańskiego.",
+     "12": "Nc3 wspiera d5 i przygotowuje e4.",
+     "14": "Qc2 wspiera e4 i łączy wieże.",
+     "16": "a4! zdobywa przestrzeń skrzydła hetmańskiego i zatrzymuje …b5."
+    },
+    "4": {
+     "0": "d4 zajmuje centrum i rozpoczyna ustawienie g3.",
+     "2": "g3 przygotowuje Bg2 — gońca, który ukarze osłabione ciemne pola czarnych.",
+     "4": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
+     "6": "Nf3 rozwija się i kontroluje e5 — pole, które osłabiło …f5.",
+     "8": "O-O: król bezpieczny, zanim centrum się otworzy.",
+     "10": "c4 rzuca wyzwanie pionowi d6 czarnych i buduje przestrzeń skrzydła hetmańskiego.",
+     "12": "Nc3 wspiera d5 i przygotowuje e4.",
+     "14": "Qc2 wspiera e4 i łączy wieże.",
+     "16": "a4! zdobywa przestrzeń skrzydła hetmańskiego i zatrzymuje …b5."
+    },
+    "5": {
+     "0": "d4 zajmuje centrum i rozpoczyna ustawienie g3.",
+     "2": "g3 przygotowuje Bg2 — gońca, który ukarze osłabione ciemne pola czarnych.",
+     "4": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
+     "6": "Nf3 rozwija się i kontroluje e5 — pole, które osłabiło …f5.",
+     "8": "O-O: król bezpieczny, zanim centrum się otworzy.",
+     "10": "c4 rzuca wyzwanie pionowi d6 czarnych i buduje przestrzeń skrzydła hetmańskiego.",
+     "12": "Nc3 wspiera d5 i przygotowuje e4.",
+     "14": "b4! zdobywa przestrzeń skrzydła hetmańskiego i przygotowuje b5."
+    },
+    "6": {
+     "0": "d4 zajmuje centrum i rozpoczyna ustawienie g3.",
+     "2": "g3 przygotowuje Bg2 — gońca, który ukarze osłabione ciemne pola czarnych.",
+     "4": "Bg2 zajmuje długą przekątną i zerka na e4 i d5.",
+     "6": "Nf3 rozwija się i kontroluje e5 — pole, które osłabiło …f5.",
+     "8": "c4 wyzywa centrum i buduje przestrzeń na skrzydle hetmańskim, zanim czarne zrobią roszadę."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "1": "…f5 zdobywa przestrzeń, ale osłabia e5 i e6.",
+     "3": "…Nf6 kontroluje e4 i rozwija się.",
+     "5": "…g6 przygotowuje fianchetto.",
+     "7": "…Bg7 stawia gońca na długiej przekątnej.",
+     "9": "…O-O: czarne roszują przed centralnym starciem.",
+     "11": "…d6 wspiera …e5 i utrzymuje centrum elastyczne.",
+     "13": "…Nc6 atakuje d4 i przygotowuje …e5.",
+     "15": "…Na5 zmierza na c5, skąd może rzucić wyzwanie d5."
+    },
+    "2": {
+     "1": "…f5 zdobywa przestrzeń, ale osłabia e5 i e6.",
+     "3": "…Nf6 kontroluje e4 i rozwija się.",
+     "5": "…g6 przygotowuje fianchetto.",
+     "7": "…Bg7 stawia gońca na długiej przekątnej.",
+     "9": "…O-O: czarne roszują przed centralnym starciem.",
+     "11": "…d6 wspiera …e5 i utrzymuje centrum elastyczne.",
+     "13": "…Nc6 atakuje d4 i przygotowuje …e5.",
+     "15": "…Na5 zmierza na c5, skąd może rzucić wyzwanie d5."
+    },
+    "3": {
+     "1": "…f5 zdobywa przestrzeń, ale osłabia e5 i e6.",
+     "3": "…Nf6 kontroluje e4 i rozwija się.",
+     "5": "…e6 buduje Kamienny Mur: piony na f5, e6 i d5.",
+     "7": "…d5 kończy Kamienny Mur i unieruchamia centrum.",
+     "9": "…c6 wspiera d5 i utrzymuje skrzydło hetmańskie elastyczne.",
+     "11": "…Bd6 stawia gońca na przekątnej b8–h2, celując w h2.",
+     "13": "…O-O: czarne roszują, zanim centrum się otworzy.",
+     "15": "…Nbd7 wspiera …e5 i …c5."
+    },
+    "4": {
+     "1": "…f5 zdobywa przestrzeń, ale osłabia e5 i e6.",
+     "3": "…Nf6 kontroluje e4 i rozwija się.",
+     "5": "…e6 buduje Kamienny Mur: piony na f5, e6 i d5.",
+     "7": "…d5 kończy Kamienny Mur i unieruchamia centrum.",
+     "9": "…c6 wspiera d5 i utrzymuje skrzydło hetmańskie elastyczne.",
+     "11": "…Bd6 stawia gońca na przekątnej b8–h2, celując w h2.",
+     "13": "…O-O: czarne roszują, zanim centrum się otworzy.",
+     "15": "…Nbd7 wspiera …e5 i …c5."
+    },
+    "5": {
+     "1": "…f5 zdobywa przestrzeń, ale osłabia e5 i e6.",
+     "3": "…Nf6 kontroluje e4 i rozwija się.",
+     "5": "…e6 buduje Kamienny Mur: piony na f5, e6 i d5.",
+     "7": "…Be7 rozwija się solidnie i zachowuje …d6 oraz …e5 dostępne.",
+     "9": "…O-O: czarne roszują przed centralnym starciem.",
+     "11": "…d6 wspiera …e5 i utrzymuje centrum elastyczne.",
+     "13": "…Qe8 przygotowuje …Qh5 i atak na skrzydle królewskim."
+    },
+    "6": {
+     "1": "…f5 zdobywa przestrzeń, ale osłabia e5 i e6.",
+     "3": "…Nf6 kontroluje e4 i rozwija się.",
+     "5": "…d6 wspiera …e5, ale zostawia centrum elastyczne.",
+     "7": "…g6 przygotowuje fianchetta i trzyma centrum elastyczne."
+    }
+   }
   },
-  "systems": {
-    "beat-dutch": {
-      "name": "Pokonaj Holenderską",
-      "tagline": "g3 i Bg2: uderz w osłabione pole e5, zaciśnij d5 i graj na skrzydle hetmańskim"
-    }
+  "beat-dutch-1": {
+   "title": "Holenderska: długa przekątna i klampa d5",
+   "intro": "Holenderska daje czarnym przestrzeń na skrzydle królewskim, ale osłabia ciemne pola i piona e5. Twoje plany są proste: zaciśnij d5, wymień gońce czarnopolowe i rozszerz się na skrzydle hetmańskim.",
+   "steps": [
+    "Pion …f5 czarnych jest zarówno włócznią, jak i słabością, odbiera e5 skoczkowi.",
+    "Znajdź ruch, który zaciska centrum i grzebie skoczka.",
+    "Znajdź ruch, który rozpoczyna klampę skrzydła hetmańskiego.",
+    "a4! zatrzymuje …b5 i przygotowuje b4 lub a5."
+   ],
+   "why": {
+    "1": "d5! odbiera c5 i e5 obu czarnym skoczkom i unieruchamia centrum. Goniec na g2 ma teraz wolną rękę na długiej przekątnej, a przełamanie …e5 czarnych zniknęło na dobre.",
+    "2": "a4! zatrzymuje …b5 i przygotowuje b4 lub a5. Czarne nie mają kontrgry na skrzydle hetmańskim, a goniec na d6 zostaje zredukowany do obrony."
+   }
+  },
+  "beat-dutch-2": {
+   "title": "Pułapki Holenderskiej: atak Qh5 i przedwczesne e5",
+   "intro": "Gracz Holenderskiej chce dwóch rzeczy: ataku na skrzydle królewskim przez …Qh5 i …g5 oraz centralnego przełamania przez …e5. Naucz się odpowiadać na pierwszy przez b5, a na drugi przez dxe5.",
+   "steps": [
+    "Czarne wydały dwa ruchy na …Qe8–…Qh5. Hetman wygląda groźnie, ale zostawił skrzydło hetmańskie bez obrony.",
+    "Znajdź ruch, który otwiera skrzydło hetmańskie i ignoruje pustą groźbę.",
+    "Czarne właśnie zagrały …e5. Ukarcz to.",
+    "Dwie pułapki holenderskie, dwie odpowiedzi, przeciw …Qh5 graj b5 i otwieraj skrzydło hetmańskie."
+   ],
+   "why": {
+    "1": "b5! uderza w c6 i otwiera linię b. …Qh5 czarnych nie ma kontynuacji, bo skoczki i gońce nie są skoordynowane.",
+    "2": "dxe5! zdobywa piona i otwiera linię d. Jeśli …dxe5, Qxd8+ zdobywa hetmana; jeśli skoczek odbije, Bxb7 uderza w wieżę. Wczesne …e5 zostawiło króla i hetmana czarnych na tej samej linii."
+   }
   }
+ },
+ "systems": {
+  "beat-dutch": {
+   "name": "Pokonaj Holenderską",
+   "tagline": "g3 i Bg2: uderz w osłabione pole e5, zaciśnij d5 i graj na skrzydle hetmańskim"
+  }
+ }
 }

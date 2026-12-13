@@ -1,186 +1,186 @@
 {
-  "lessons": {
-    "ruy-lopez-setup": {
-      "title": "Costruisci la Ruy Lopez dalla prima mossa",
-      "intro": "Non limitarti a riconoscere la Spagnola: giocala. Costruisci a mano la linea principale Chiusa, poi ripetila contro la rottura centrale, lo Schliemann e la Difesa Classica.",
-      "steps": [
-        "Questa è la posizione Spagnola Chiusa, alfiere preservato in b3, torre dietro e4, re sicuro.",
-        "Gioca la linea Morphy della Difesa Chiusa contro l’impianto standard.",
-        "Ora ricostruisci la Spagnola Chiusa a memoria.",
-        "Il Nero permette la precoce rottura centrale.",
-        "Ripeti a memoria la rottura centrale dal sapore Marshall, colpisci.",
-        "Il Nero offre il Gambetto Schliemann.",
-        "Il Nero sceglie la Classica …Ac5.",
-        "Hai ricostruito la Spagnola contro quattro risposte diverse."
-      ],
-      "notes": {
-        "1": {
-          "0": "e4 rivendica il centro e apre le linee per l’alfiere che diventerà spagnolo.",
-          "2": "Cf3 si sviluppa e attacca e5 subito. La Ruy Lopez inizia interrogando il centro del Nero.",
-          "4": "Ab5 inchioda il difensore di e5. Non stai ancora vincendo un pedone; stai accumulando pressione.",
-          "6": "Aa4 mantiene viva l’inchiodatura. Non scambiare l’alfiere solo perché il Nero gli ha fatto una domanda.",
-          "8": "Arrocca prima di aprire il centro. La stretta spagnola funziona perché il tuo re è prima sicuro.",
-          "10": "Te1 rinforza e4 e aspetta sulla colonna e. Ora c3 e d4 possono essere preparati senza perdere il centro.",
-          "12": "Ab3 preserva l’alfiere. Lascia l’inchiodatura per un momento, ma mantiene viva la lunga diagonale e la stretta."
-        },
-        "2": {
-          "0": "e4 rivendica il centro e apre le linee per l’alfiere che diventerà spagnolo.",
-          "2": "Cf3 si sviluppa e attacca e5 subito. La Ruy Lopez inizia interrogando il centro del Nero.",
-          "4": "Ab5 inchioda il difensore di e5. Non stai ancora vincendo un pedone; stai accumulando pressione.",
-          "6": "Aa4 mantiene viva l’inchiodatura. Non scambiare l’alfiere solo perché il Nero gli ha fatto una domanda.",
-          "8": "Arrocca prima di aprire il centro. La stretta spagnola funziona perché il tuo re è prima sicuro.",
-          "10": "Te1 rinforza e4 e aspetta sulla colonna e. Ora c3 e d4 possono essere preparati senza perdere il centro.",
-          "12": "Ab3 preserva l’alfiere. Lascia l’inchiodatura per un momento, ma mantiene viva la lunga diagonale e la stretta."
-        },
-        "3": {
-          "0": "e4 rivendica prima il centro.",
-          "2": "Cf3 si sviluppa attaccando e5.",
-          "4": "Ab5 inchioda il difensore del pedone centrale.",
-          "6": "Aa4 mantiene l’alfiere e la pressione.",
-          "8": "Arrocca prima, poi colpisi. L’ordine Marshall mantiene onesta la rottura centrale.",
-          "10": "d4 colpisce subito. Offri tensione centrale — e a volte un pedone — per linee aperte e velocità.",
-          "12": "Te1 centralizza la torre e rinforza e4. La colonna aperta conta più del pedone in d4.",
-          "14": "Ab3 preserva di nuovo l’alfiere spagnolo, mirando ancora al lato di re del Nero.",
-          "16": "c3 mina il pedone avanzato invece di inseguirlo con la donna. Costringi il Nero a provare il pedone extra.",
-          "18": "Cxc3 ricattura con sviluppo. Il cavallo atterra centralmente mentre il Nero ha ancora bisogno di tempo per coordinarsi."
-        },
-        "4": {
-          "0": "e4 rivendica prima il centro.",
-          "2": "Cf3 si sviluppa attaccando e5.",
-          "4": "Ab5 inchioda il difensore del pedone centrale.",
-          "6": "Aa4 mantiene l’alfiere e la pressione.",
-          "8": "Arrocca prima, poi colpisi. L’ordine Marshall mantiene onesta la rottura centrale.",
-          "10": "d4 colpisce subito. Offri tensione centrale — e a volte un pedone — per linee aperte e velocità.",
-          "12": "Te1 centralizza la torre e rinforza e4. La colonna aperta conta più del pedone in d4.",
-          "14": "Ab3 preserva di nuovo l’alfiere spagnolo, mirando ancora al lato di re del Nero.",
-          "16": "c3 mina il pedone avanzato invece di inseguirlo con la donna. Costringi il Nero a provare il pedone extra.",
-          "18": "Cxc3 ricattura con sviluppo. Il cavallo atterra centralmente mentre il Nero ha ancora bisogno di tempo per coordinarsi."
-        },
-        "5": {
-          "0": "e4 rivendica prima il centro.",
-          "2": "Cf3 si sviluppa attaccando e5.",
-          "4": "Ab5 inchioda ancora il difensore di e5.",
-          "6": "Cc3 accoglie lo Schliemann con calma. Sviluppa, proteggi e4, e fai provare al Nero il sacrificio del pedone.",
-          "8": "exf5 accetta la sfida. Il riparo del re nero è ora permanentemente allentato.",
-          "10": "Cd4 centralizza il cavallo attaccato. Colpisce anche c6 e impedisce ai pedoni centrali neri di rotolare liberamente.",
-          "12": "Ae2 finisce la corazza di re. Non inseguire il pedone avanzato prima che il tuo re sia sicuro.",
-          "14": "Arrocca. Il Nero ha spazio, ma il pedone f mancante e il pedone e sovraesteso sono difetti a lungo termine."
-        },
-        "6": {
-          "0": "e4 rivendica prima il centro.",
-          "2": "Cf3 si sviluppa attaccando e5.",
-          "4": "Ab5 mantiene la pressione spagnola anche quando il Nero sceglie l’alfiere Classico.",
-          "6": "c3 prepara d4. Contro un alfiere attivo, prendi il centro prima che diventi fastidioso.",
-          "8": "d4 è il punto dell’impianto: guadagna spazio con tempo mentre il Nero si sta ancora sviluppando.",
-          "10": "cxd4 ricattura verso il centro e mantiene intatta l’ampia massa di pedoni.",
-          "12": "Cc3 blocca lo scacco con sviluppo. Non farti prendere dal panico per e4; l’attività è la compensazione.",
-          "14": "Arrocca subito. Il centro aperto punisce l’avidità del Nero più in fretta di qualsiasi inseguimento di donna."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Il Nero rivendica pari spazio centrale, ma e5 diventa un bersaglio; il tuo Cf3 lo attacca subito.",
-          "3": "Il Nero si sviluppa e difende e5, ma il cavallo sale sulla casa di inchiodatura; Ab5 la usa subito.",
-          "5": "Il Nero spende un tempo per chiedere all’alfiere di decidere, guadagnando spazio ma indebolendo leggermente l’ala di donna; Aa4 mantiene la tensione.",
-          "7": "Il Nero si sviluppa e attacca e4, costringendoti a scegliere un centro; arroccare prima mantiene aperte tutte le opzioni.",
-          "9": "Il Nero sceglie la solida Difesa Chiusa e prepara l’arrocco, ma accetta un alfiere leggermente passivo; Te1 rinforza tranquillamente e4.",
-          "11": "Il Nero guadagna spazio di donna e insegue l’alfiere, ma crea ganci in a6 e b5; Ab3 preserva semplicemente il pezzo.",
-          "13": "Il Nero rinforza e5 e completa la corazza, ma resta meno attivo; il tuo prossimo piano è c3 seguito da d4."
-        },
-        "2": {
-          "1": "Il Nero rivendica pari spazio centrale, ma e5 diventa un bersaglio; il tuo Cf3 lo attacca subito.",
-          "3": "Il Nero si sviluppa e difende e5, ma il cavallo sale sulla casa di inchiodatura; Ab5 la usa subito.",
-          "5": "Il Nero spende un tempo per chiedere all’alfiere di decidere, guadagnando spazio ma indebolendo leggermente l’ala di donna; Aa4 mantiene la tensione.",
-          "7": "Il Nero si sviluppa e attacca e4, costringendoti a scegliere un centro; arroccare prima mantiene aperte tutte le opzioni.",
-          "9": "Il Nero sceglie la solida Difesa Chiusa e prepara l’arrocco, ma accetta un alfiere leggermente passivo; Te1 rinforza tranquillamente e4.",
-          "11": "Il Nero guadagna spazio di donna e insegue l’alfiere, ma crea ganci in a6 e b5; Ab3 preserva semplicemente il pezzo.",
-          "13": "Il Nero rinforza e5 e completa la corazza, ma resta meno attivo; il tuo prossimo piano è c3 seguito da d4."
-        },
-        "3": {
-          "1": "Il Nero rivendica pari spazio centrale, ma e5 diventa un bersaglio; il tuo Cf3 lo attacca subito.",
-          "3": "Il Nero si sviluppa e difende e5, ma il cavallo sale sulla casa di inchiodatura; Ab5 la usa subito.",
-          "5": "Il Nero pone una domanda all’alfiere e guadagna spazio di donna; Aa4 si rifiuta di rilasciare la pressione.",
-          "7": "Il Nero attacca e4 prima dell’arrocco, quindi la tua d4 deve essere una decisione invece di un’abitudine.",
-          "9": "Il Nero afferra e4 con il cavallo: il pedone Marshall. Ora d4 replica al centro.",
-          "11": "Il Nero vince un pedone e riduce il centro, ma apre le linee essendo indietro nello sviluppo; l’arrocco è la tua risposta.",
-          "13": "Il Nero si sviluppa verso la sicurezza e mantiene il pedone extra, ma i pezzi di donna restano addormentati; Te1 aumenta la pressione centrale.",
-          "15": "Il Nero rinforza e5 e prepara l’arrocco, ma resta stretto; c3 attacca il pedone che cerca di tenere il centro.",
-          "17": "Il Nero afferra un secondo pedone per un momento, ma permette al tuo cavallo di entrare al centro con tempo.",
-          "19": "Il Nero finalmente arrocca e mantiene l’equilibrio materiale vicino, ma il tuo sviluppo e le case centrali raccontano la vera storia."
-        },
-        "4": {
-          "1": "Il Nero rivendica pari spazio centrale, ma e5 diventa un bersaglio; il tuo Cf3 lo attacca subito.",
-          "3": "Il Nero si sviluppa e difende e5, ma il cavallo sale sulla casa di inchiodatura; Ab5 la usa subito.",
-          "5": "Il Nero pone una domanda all’alfiere e guadagna spazio di donna; Aa4 si rifiuta di rilasciare la pressione.",
-          "7": "Il Nero attacca e4 prima dell’arrocco, quindi la tua d4 deve essere una decisione invece di un’abitudine.",
-          "9": "Il Nero afferra e4 con il cavallo: il pedone Marshall. Ora d4 replica al centro.",
-          "11": "Il Nero vince un pedone e riduce il centro, ma apre le linee essendo indietro nello sviluppo; l’arrocco è la tua risposta.",
-          "13": "Il Nero si sviluppa verso la sicurezza e mantiene il pedone extra, ma i pezzi di donna restano addormentati; Te1 aumenta la pressione centrale.",
-          "15": "Il Nero rinforza e5 e prepara l’arrocco, ma resta stretto; c3 attacca il pedone che cerca di tenere il centro.",
-          "17": "Il Nero afferra un secondo pedone per un momento, ma permette al tuo cavallo di entrare al centro con tempo.",
-          "19": "Il Nero finalmente arrocca e mantiene l’equilibrio materiale vicino, ma il tuo sviluppo e le case centrali raccontano la vera storia."
-        },
-        "5": {
-          "1": "Il Nero rivendica pari spazio centrale, ma e5 diventa un bersaglio; il tuo Cf3 lo attacca subito.",
-          "3": "Il Nero si sviluppa e difende e5, ma il cavallo sale sulla casa di inchiodatura; Ab5 la usa subito.",
-          "5": "Lo Schliemann attacca e4 e offre un pedone per linee aperte, ma indebolisce il re nero; Cc3 resta calmo.",
-          "7": "Il Nero si sviluppa e contraattacca e4 invece di difendere f5; exf5 accetta il danno strutturale.",
-          "9": "Il Nero caccia il tuo cavallo e guadagna spazio, ma il pedone e può sovraestendersi; Cd4 sceglie la casa centrale.",
-          "11": "Il Nero si sviluppa attivamente verso f2 e il centro, eppure lascia il re scoperto; Ae2 prepara l’arrocco.",
-          "13": "Il Nero arrocca con un pedone f mancante. Puoi arroccare anche tu, poi attaccare il pedone e avanzato e il re aperto."
-        },
-        "6": {
-          "1": "Il Nero rivendica pari spazio centrale, ma e5 diventa un bersaglio; il tuo Cf3 lo attacca subito.",
-          "3": "Il Nero si sviluppa e difende e5, ma il cavallo sale sulla casa di inchiodatura; Ab5 la usa subito.",
-          "5": "L’alfiere Classico guarda f2 e si sviluppa attivamente, ma ti dà tempo per c3 e d4.",
-          "7": "Il Nero contraattacca e4 e si sviluppa, quindi una difesa passiva regalerebbe l’iniziativa; d4 contrattacca.",
-          "9": "Il Nero rilascia la tensione prima di essere stretto, ma apre la strada al tuo pedone c; ricattura centralmente.",
-          "11": "Il Nero dà scacco per interrompere il tuo sviluppo e trascinare un pezzo in c3; rispondi sviluppandoti, non nascondendoti.",
-          "13": "Il Nero afferra e4 e centralizza il cavallo, ma è molto indietro nello sviluppo; arrocca e usa il centro aperto."
-        }
-      }
+ "lessons": {
+  "ruy-lopez-setup": {
+   "title": "Costruisci la Ruy Lopez dalla prima mossa",
+   "intro": "Non limitarti a riconoscere la Spagnola: giocala. Costruisci a mano la linea principale Chiusa, poi ripetila contro la rottura centrale, lo Schliemann e la Difesa Classica.",
+   "steps": [
+    "Questa è la posizione Spagnola Chiusa, alfiere preservato in b3, torre dietro e4, re sicuro.",
+    "Gioca la linea Morphy della Difesa Chiusa contro l’impianto standard.",
+    "Ora ricostruisci la Spagnola Chiusa a memoria.",
+    "Il Nero permette la precoce rottura centrale.",
+    "Ripeti a memoria la rottura centrale dal sapore Marshall, colpisci.",
+    "Il Nero offre il Gambetto Schliemann.",
+    "Il Nero sceglie la Classica …Ac5.",
+    "Hai ricostruito la Spagnola contro quattro risposte diverse."
+   ],
+   "notes": {
+    "1": {
+     "0": "e4 rivendica il centro e apre le linee per l’alfiere che diventerà spagnolo.",
+     "2": "Cf3 si sviluppa e attacca e5 subito. La Ruy Lopez inizia interrogando il centro del Nero.",
+     "4": "Ab5 inchioda il difensore di e5. Non stai ancora vincendo un pedone; stai accumulando pressione.",
+     "6": "Aa4 mantiene viva l’inchiodatura. Non scambiare l’alfiere solo perché il Nero gli ha fatto una domanda.",
+     "8": "Arrocca prima di aprire il centro. La stretta spagnola funziona perché il tuo re è prima sicuro.",
+     "10": "Te1 rinforza e4 e aspetta sulla colonna e. Ora c3 e d4 possono essere preparati senza perdere il centro.",
+     "12": "Ab3 preserva l’alfiere. Lascia l’inchiodatura per un momento, ma mantiene viva la lunga diagonale e la stretta."
     },
-    "ruy-lopez-plans": {
-      "title": "Gioca la stretta spagnola",
-      "intro": "La Ruy Lopez non è una corsa a pedoni a buon mercato. Impara come la pressione su e5, la rottura c3–d4 e la manovra del cavallo trasformano un’apertura tranquilla in una stretta a lungo termine.",
-      "steps": [
-        "Ab5 è pressione con pazienza.",
-        "La corazza è completa. Rilascia la leva centrale.",
-        "Migliora il tuo pezzo peggiore con la classica manovra spagnola.",
-        "Il Nero ha accettato il pedone centrale. Rispondi con sviluppo, non avidità.",
-        "Il Nero spesso vince un tempo “gratuito” inseguendo l’alfiere con …Ca5 ed espandendosi con …c5."
-      ],
-      "why": {
-        "1": "d4! è la mossa che l’intero impianto ha preparato. Sfida e5, guadagna spazio, e costringe il Nero a scegliere tra tensione, scambio o difesa passiva.",
-        "2": "Cd2 e Cf1 riposizionano il cavallo prima di forzare qualsiasi cosa. Nella Ruy Lopez, la parte con più pazienza nel migliorare i pezzi possiede spesso la rottura quando finalmente atterra.",
-        "3": "O-O e Te1 mettono prima sicurezza del re e pressione centrale. Il pedone in d4 non va da nessuna parte; la mancanza di sviluppo del Nero è il vero bersaglio."
-      }
+    "2": {
+     "0": "e4 rivendica il centro e apre le linee per l’alfiere che diventerà spagnolo.",
+     "2": "Cf3 si sviluppa e attacca e5 subito. La Ruy Lopez inizia interrogando il centro del Nero.",
+     "4": "Ab5 inchioda il difensore di e5. Non stai ancora vincendo un pedone; stai accumulando pressione.",
+     "6": "Aa4 mantiene viva l’inchiodatura. Non scambiare l’alfiere solo perché il Nero gli ha fatto una domanda.",
+     "8": "Arrocca prima di aprire il centro. La stretta spagnola funziona perché il tuo re è prima sicuro.",
+     "10": "Te1 rinforza e4 e aspetta sulla colonna e. Ora c3 e d4 possono essere preparati senza perdere il centro.",
+     "12": "Ab3 preserva l’alfiere. Lascia l’inchiodatura per un momento, ma mantiene viva la lunga diagonale e la stretta."
     },
-    "ruy-lopez-traps": {
-      "title": "Trappole Ruy Lopez: l’avidità ha un prezzo",
-      "intro": "Le tattiche spagnole di solito puniscono la fretta: un pedone afferrato troppo presto, un alfiere inseguito troppo lontano, o una rottura centrale fatta senza sviluppo. Impara i momenti taglienti senza abbandonare la stretta.",
-      "steps": [
-        "La Trappola dell’Arca di Noè è l’etichetta di avvertimento sull’alfiere spagnolo.",
-        "Mina il pedone e ricattura con sviluppo.",
-        "Usa la leva pedonale che attacca il cavallo e apre.",
-        "Scegli la risposta centrale.",
-        "Punisci il cavallo fuori posto attraverso il centro.",
-        "Usa la colonna aperta, poi interroga il cavallo.",
-        "Te1! attacca subito l’intruso."
-      ],
-      "why": {
-        "1": "c3! attacca il pedone avanzato senza esporre la donna. Se il Nero cattura, Cxc3 sviluppa con tempo e mantiene l’alfiere spagnolo sicuro dietro il centro.",
-        "2": "d5! colpisce il cavallo in c6 mentre l’alfiere nero e il cavallo e4 sono ancora sciolti.",
-        "3": "Ch4! mantiene il cavallo in gioco e guarda f5 e g6. Il Nero non sfrutta il centro sciolto — il pedone e4 resta un obiettivo duraturo.",
-        "4": "d4! apre la posizione mentre il cavallo siede in a5. Dopo cxd4 cxd4, il tuo centro è ampio e la dimostrazione di donna non ha aiutato il Nero a difenderlo.",
-        "5": "Te1! attacca subito l'intruso. Quando …d5 lo sostiene, Axc6+ elimina il difensore e lascia il Nero con il lato di donna frantumato."
-      }
+    "3": {
+     "0": "e4 rivendica prima il centro.",
+     "2": "Cf3 si sviluppa attaccando e5.",
+     "4": "Ab5 inchioda il difensore del pedone centrale.",
+     "6": "Aa4 mantiene l’alfiere e la pressione.",
+     "8": "Arrocca prima, poi colpisi. L’ordine Marshall mantiene onesta la rottura centrale.",
+     "10": "d4 colpisce subito. Offri tensione centrale — e a volte un pedone — per linee aperte e velocità.",
+     "12": "Te1 centralizza la torre e rinforza e4. La colonna aperta conta più del pedone in d4.",
+     "14": "Cxd4 accetta la rottura centrale — lo scambio di pedoni favorisce la parte sviluppata.",
+     "16": "Cxc6 vince la corsa alla coppia di alfieri con lo sviluppo — struttura dopo, tempi prima.",
+     "18": "Rh1 esce dallo scacco — il pedone Marshall compra attività, non una confutazione; il Bianco sta bene."
+    },
+    "4": {
+     "0": "e4 rivendica prima il centro.",
+     "2": "Cf3 si sviluppa attaccando e5.",
+     "4": "Ab5 inchioda il difensore del pedone centrale.",
+     "6": "Aa4 mantiene l’alfiere e la pressione.",
+     "8": "Arrocca prima, poi colpisi. L’ordine Marshall mantiene onesta la rottura centrale.",
+     "10": "d4 colpisce subito. Offri tensione centrale — e a volte un pedone — per linee aperte e velocità.",
+     "12": "Te1 centralizza la torre e rinforza e4. La colonna aperta conta più del pedone in d4.",
+     "14": "Cxd4 accetta la rottura centrale — lo scambio di pedoni favorisce la parte sviluppata.",
+     "16": "Cxc6 vince la corsa alla coppia di alfieri con lo sviluppo — struttura dopo, tempi prima.",
+     "18": "Rh1 esce dallo scacco — il pedone Marshall compra attività, non una confutazione; il Bianco sta bene."
+    },
+    "5": {
+     "0": "e4 rivendica prima il centro.",
+     "2": "Cf3 si sviluppa attaccando e5.",
+     "4": "Ab5 inchioda ancora il difensore di e5.",
+     "6": "Cc3 accoglie lo Schliemann con calma. Sviluppa, proteggi e4, e fai provare al Nero il sacrificio del pedone.",
+     "8": "exf5 accetta la sfida. Il riparo del re nero è ora permanentemente allentato.",
+     "10": "Ch4 retrocede il cavallo attaccato con idee: f5 e g6 dopo.",
+     "12": "d3 offre con calma un rifugio al pedone e — il Nero deve dimostrare il sacrificio.",
+     "14": "Arrocca. Il Nero ha spazio, ma il pedone f mancante e il pedone e sovraesteso sono difetti a lungo termine."
+    },
+    "6": {
+     "0": "e4 rivendica prima il centro.",
+     "2": "Cf3 si sviluppa attaccando e5.",
+     "4": "Ab5 mantiene la pressione spagnola anche quando il Nero sceglie l’alfiere Classico.",
+     "6": "c3 prepara d4. Contro un alfiere attivo, prendi il centro prima che diventi fastidioso.",
+     "8": "d4 è il punto dell’impianto: guadagna spazio con tempo mentre il Nero si sta ancora sviluppando.",
+     "10": "cxd4 ricattura verso il centro e mantiene intatta l’ampia massa di pedoni.",
+     "12": "Cc3 blocca lo scacco con sviluppo. Non farti prendere dal panico per e4; l’attività è la compensazione.",
+     "14": "Arrocca subito. Il centro aperto punisce l’avidità del Nero più in fretta di qualsiasi inseguimento di donna."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "1": "Il Nero rivendica pari spazio centrale, ma e5 diventa un bersaglio; il tuo Cf3 lo attacca subito.",
+     "3": "Il Nero si sviluppa e difende e5, ma il cavallo sale sulla casa di inchiodatura; Ab5 la usa subito.",
+     "5": "Il Nero spende un tempo per chiedere all’alfiere di decidere, guadagnando spazio ma indebolendo leggermente l’ala di donna; Aa4 mantiene la tensione.",
+     "7": "Il Nero si sviluppa e attacca e4, costringendoti a scegliere un centro; arroccare prima mantiene aperte tutte le opzioni.",
+     "9": "Il Nero sceglie la solida Difesa Chiusa e prepara l’arrocco, ma accetta un alfiere leggermente passivo; Te1 rinforza tranquillamente e4.",
+     "11": "Il Nero guadagna spazio di donna e insegue l’alfiere, ma crea ganci in a6 e b5; Ab3 preserva semplicemente il pezzo.",
+     "13": "Il Nero rinforza e5 e completa la corazza, ma resta meno attivo; il tuo prossimo piano è c3 seguito da d4."
+    },
+    "2": {
+     "1": "Il Nero rivendica pari spazio centrale, ma e5 diventa un bersaglio; il tuo Cf3 lo attacca subito.",
+     "3": "Il Nero si sviluppa e difende e5, ma il cavallo sale sulla casa di inchiodatura; Ab5 la usa subito.",
+     "5": "Il Nero spende un tempo per chiedere all’alfiere di decidere, guadagnando spazio ma indebolendo leggermente l’ala di donna; Aa4 mantiene la tensione.",
+     "7": "Il Nero si sviluppa e attacca e4, costringendoti a scegliere un centro; arroccare prima mantiene aperte tutte le opzioni.",
+     "9": "Il Nero sceglie la solida Difesa Chiusa e prepara l’arrocco, ma accetta un alfiere leggermente passivo; Te1 rinforza tranquillamente e4.",
+     "11": "Il Nero guadagna spazio di donna e insegue l’alfiere, ma crea ganci in a6 e b5; Ab3 preserva semplicemente il pezzo.",
+     "13": "Il Nero rinforza e5 e completa la corazza, ma resta meno attivo; il tuo prossimo piano è c3 seguito da d4."
+    },
+    "3": {
+     "1": "Il Nero rivendica pari spazio centrale, ma e5 diventa un bersaglio; il tuo Cf3 lo attacca subito.",
+     "3": "Il Nero si sviluppa e difende e5, ma il cavallo sale sulla casa di inchiodatura; Ab5 la usa subito.",
+     "5": "Il Nero pone una domanda all’alfiere e guadagna spazio di donna; Aa4 si rifiuta di rilasciare la pressione.",
+     "7": "Il Nero attacca e4 prima dell’arrocco, quindi la tua d4 deve essere una decisione invece di un’abitudine.",
+     "9": "Il Nero afferra e4 con il cavallo: il pedone Marshall. Ora d4 replica al centro.",
+     "11": "Il Nero vince un pedone e riduce il centro, ma apre le linee essendo indietro nello sviluppo; l’arrocco è la tua risposta.",
+     "13": "d5! colpisce il centro prima che il Bianco si consolidi — l'idea Marshall.",
+     "15": "Ad6 si sviluppa con la coppia di pedoni intatta — il Nero mantiene la tensione.",
+     "17": "Axh2+ trascina il re fuori — attività sopra materiale.",
+     "19": "Il Nero finalmente arrocca e mantiene l’equilibrio materiale vicino, ma il tuo sviluppo e le case centrali raccontano la vera storia."
+    },
+    "4": {
+     "1": "Il Nero rivendica pari spazio centrale, ma e5 diventa un bersaglio; il tuo Cf3 lo attacca subito.",
+     "3": "Il Nero si sviluppa e difende e5, ma il cavallo sale sulla casa di inchiodatura; Ab5 la usa subito.",
+     "5": "Il Nero pone una domanda all’alfiere e guadagna spazio di donna; Aa4 si rifiuta di rilasciare la pressione.",
+     "7": "Il Nero attacca e4 prima dell’arrocco, quindi la tua d4 deve essere una decisione invece di un’abitudine.",
+     "9": "Il Nero afferra e4 con il cavallo: il pedone Marshall. Ora d4 replica al centro.",
+     "11": "Il Nero vince un pedone e riduce il centro, ma apre le linee essendo indietro nello sviluppo; l’arrocco è la tua risposta.",
+     "13": "d5! colpisce il centro prima che il Bianco si consolidi — l'idea Marshall.",
+     "15": "Ad6 si sviluppa con la coppia di pedoni intatta — il Nero mantiene la tensione.",
+     "17": "Axh2+ trascina il re fuori — attività sopra materiale.",
+     "19": "Il Nero finalmente arrocca e mantiene l’equilibrio materiale vicino, ma il tuo sviluppo e le case centrali raccontano la vera storia."
+    },
+    "5": {
+     "1": "Il Nero rivendica pari spazio centrale, ma e5 diventa un bersaglio; il tuo Cf3 lo attacca subito.",
+     "3": "Il Nero si sviluppa e difende e5, ma il cavallo sale sulla casa di inchiodatura; Ab5 la usa subito.",
+     "5": "Lo Schliemann attacca e4 e offre un pedone per linee aperte, ma indebolisce il re nero; Cc3 resta calmo.",
+     "7": "Il Nero si sviluppa e contraattacca e4 invece di difendere f5; exf5 accetta il danno strutturale.",
+     "9": "Il Nero caccia il tuo cavallo e guadagna spazio, ma il pedone e può sovraestendersi; Cd4 sceglie la casa centrale.",
+     "11": "d5 colpisce prima che il Bianco arrochi — l'idea dello Schliemann.",
+     "13": "exd3 apre la colonna verso il tuo re — l'arrocco risponde."
+    },
+    "6": {
+     "1": "Il Nero rivendica pari spazio centrale, ma e5 diventa un bersaglio; il tuo Cf3 lo attacca subito.",
+     "3": "Il Nero si sviluppa e difende e5, ma il cavallo sale sulla casa di inchiodatura; Ab5 la usa subito.",
+     "5": "L’alfiere Classico guarda f2 e si sviluppa attivamente, ma ti dà tempo per c3 e d4.",
+     "7": "Il Nero contraattacca e4 e si sviluppa, quindi una difesa passiva regalerebbe l’iniziativa; d4 contrattacca.",
+     "9": "Il Nero rilascia la tensione prima di essere stretto, ma apre la strada al tuo pedone c; ricattura centralmente.",
+     "11": "Il Nero dà scacco per interrompere il tuo sviluppo e trascinare un pezzo in c3; rispondi sviluppandoti, non nascondendoti.",
+     "13": "Il Nero afferra e4 e centralizza il cavallo, ma è molto indietro nello sviluppo; arrocca e usa il centro aperto."
+    }
+   }
   },
-  "systems": {
-    "ruy-lopez": {
-      "name": "Ruy Lopez",
-      "tagline": "Inchioda il difensore, costruisci c3–d4, stringi lentamente"
-    }
+  "ruy-lopez-plans": {
+   "title": "Gioca la stretta spagnola",
+   "intro": "La Ruy Lopez non è una corsa a pedoni a buon mercato. Impara come la pressione su e5, la rottura c3–d4 e la manovra del cavallo trasformano un’apertura tranquilla in una stretta a lungo termine.",
+   "steps": [
+    "Ab5 è pressione con pazienza.",
+    "La corazza è completa. Rilascia la leva centrale.",
+    "Migliora il tuo pezzo peggiore con la classica manovra spagnola.",
+    "Il Nero ha accettato il pedone centrale. Rispondi con sviluppo, non avidità.",
+    "Il Nero spesso vince un tempo “gratuito” inseguendo l’alfiere con …Ca5 ed espandendosi con …c5."
+   ],
+   "why": {
+    "1": "d4! è la mossa che l’intero impianto ha preparato. Sfida e5, guadagna spazio, e costringe il Nero a scegliere tra tensione, scambio o difesa passiva.",
+    "2": "Cd2 e Cf1 riposizionano il cavallo prima di forzare qualsiasi cosa. Nella Ruy Lopez, la parte con più pazienza nel migliorare i pezzi possiede spesso la rottura quando finalmente atterra.",
+    "3": "O-O e Te1 mettono prima sicurezza del re e pressione centrale. Il pedone in d4 non va da nessuna parte; la mancanza di sviluppo del Nero è il vero bersaglio."
+   }
+  },
+  "ruy-lopez-traps": {
+   "title": "Trappole Ruy Lopez: l’avidità ha un prezzo",
+   "intro": "Le tattiche spagnole di solito puniscono la fretta: un pedone afferrato troppo presto, un alfiere inseguito troppo lontano, o una rottura centrale fatta senza sviluppo. Impara i momenti taglienti senza abbandonare la stretta.",
+   "steps": [
+    "La Trappola dell’Arca di Noè è l’etichetta di avvertimento sull’alfiere spagnolo.",
+    "Mina il pedone e ricattura con sviluppo.",
+    "Usa la leva pedonale che attacca il cavallo e apre.",
+    "Scegli la risposta centrale.",
+    "Punisci il cavallo fuori posto attraverso il centro.",
+    "Usa la colonna aperta, poi interroga il cavallo.",
+    "Te1! attacca subito l’intruso."
+   ],
+   "why": {
+    "1": "c3! attacca il pedone avanzato senza esporre la donna. Se il Nero cattura, Cxc3 sviluppa con tempo e mantiene l’alfiere spagnolo sicuro dietro il centro.",
+    "2": "d5! colpisce il cavallo in c6 mentre l’alfiere nero e il cavallo e4 sono ancora sciolti.",
+    "3": "Ch4! mantiene il cavallo in gioco e guarda f5 e g6. Il Nero non sfrutta il centro sciolto — il pedone e4 resta un obiettivo duraturo.",
+    "4": "d4! apre la posizione mentre il cavallo siede in a5. Dopo cxd4 cxd4, il tuo centro è ampio e la dimostrazione di donna non ha aiutato il Nero a difenderlo.",
+    "5": "Te1! attacca subito l'intruso. Quando …d5 lo sostiene, Axc6+ elimina il difensore e lascia il Nero con il lato di donna frantumato."
+   }
   }
+ },
+ "systems": {
+  "ruy-lopez": {
+   "name": "Ruy Lopez",
+   "tagline": "Inchioda il difensore, costruisci c3–d4, stringi lentamente"
+  }
+ }
 }

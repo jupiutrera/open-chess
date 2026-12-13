@@ -55,7 +55,7 @@ const RL_MAIN_THEIR_NOTES = {
   11: l('Black gains queenside space and chases the bishop, but creates hooks on a6 and b5; Bb3 simply preserves the piece.', 'Las negras ganan espacio lateral y persiguen al alfil, pero crean ganchos en a6 y b5; Ab3 simplemente conserva la pieza.'),
   13: l('Black reinforces e5 and completes the shell, but remains less active; your next plan is c3 followed by d4.', 'Las negras refuerzan e5 y completan la coraza, pero siguen menos activas; tu próximo plan es c3 seguido de d4.'),
 }
-const RL_D4 = 'e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Nxe4 d4 exd4 Re1 Be7 Bb3 d6 c3 dxc3 Nxc3 O-O'
+const RL_D4 = 'e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Nxe4 d4 exd4 Re1 d5 Nxd4 Bd6 Nxc6 Bxh2+ Kh1'
 const RL_D4_NOTES = {
   0: l('e4 claims the centre first.', 'e4 ocupa primero el centro.'),
   2: l('Nf3 develops while attacking e5.', 'Cf3 desarrolla mientras ataca e5.'),
@@ -64,9 +64,9 @@ const RL_D4_NOTES = {
   8: l('Castle first, then strike. The Marshall move order keeps the central break honest.', 'Enroca primero y luego golpea. El orden Marshall mantiene honesta la ruptura central.'),
   10: l('d4 strikes at once. You offer central tension — and sometimes a pawn — for open lines and speed.', 'd4 golpea de inmediato. Ofreces tensión central, y a veces un peón, por líneas abiertas y velocidad.'),
   12: l('Re1 centralizes the rook and reinforces e4. The open file matters more than the pawn on d4.', 'Te1 centraliza la torre y refuerza e4. La columna abierta importa más que el peón de d4.'),
-  14: l('Bb3 preserves the Spanish bishop again, still aiming into Black’s kingside.', 'Ab3 conserva otra vez al alfil español, apuntando aún hacia el rey negro.'),
-  16: l('c3 undermines the advanced pawn instead of chasing it with the queen. Make Black prove the extra pawn.', 'c3 socava el peón avanzado en vez de perseguirlo con la dama. Haz que las negras demuestren su peón extra.'),
-  18: l('Nxc3 recaptures with development. The knight lands centrally while Black still needs time to coordinate.', 'Cxc3 recaptura desarrollando. El caballo cae centralizado mientras las negras aún necesitan tiempo para coordinarse.'),
+  14: l('Nxd4 accepts the centre break — the pawn swap favours the developed side.', 'Cxd4 acepta la ruptura central: el cambio de peones favorece al bando desarrollado.'),
+  16: l('Nxc6 wins the bishop-pair race by development — structure second, tempi first.', 'Cxc6 gana la carrera por la pareja de alfiles con desarrollo: estructura después, tiempos primero.'),
+  18: l('Kh1 steps out of the check — the Marshall pawn buys activity, not a refutation; White stands fine.', 'Rh1 sale del jaque: el peón Marshall compra actividad, no una refutación; las blancas están bien.'),
 }
 const RL_D4_THEIR_NOTES = {
   1: l('Black claims equal central space, but e5 becomes a target; your Nf3 attacks it immediately.', 'Las negras toman espacio central igualado, pero e5 se vuelve objetivo; tu Cf3 lo ataca de inmediato.'),
@@ -75,20 +75,19 @@ const RL_D4_THEIR_NOTES = {
   7: l('Black attacks e4 before castling, so your d4 must be a decision rather than a habit.', 'Las negras atacan e4 antes de enrocar, así que tu d4 debe ser una decisión y no una costumbre.'),
   9: l('Black grabs e4 with the knight — the Marshall pawn. Now d4 strikes back in the centre.', 'Las negras toman e4 con el caballo: el peón Marshall. Ahora d4 golpea en el centro.'),
   11: l('Black wins a pawn and reduces the centre, but opens lines while behind in development; castling is your answer.', 'Las negras ganan un peón y reducen el centro, pero abren líneas estando atrasadas en desarrollo; enrocar es tu respuesta.'),
-  13: l('Black develops toward safety and keeps the extra pawn, but the queenside pieces remain asleep; Re1 increases the central pressure.', 'Las negras desarrollan hacia la seguridad y conservan el peón, pero el flanco de dama sigue dormido; Te1 aumenta la presión central.'),
-  15: l('Black reinforces e5 and prepares castling, but remains cramped; c3 attacks the pawn that is trying to hold the centre.', 'Las negras refuerzan e5 y preparan el enroque, pero siguen apretadas; c3 ataca el peón que intenta mantener el centro.'),
-  17: l('Black grabs a second pawn for a moment, but allows your knight into the centre with tempo.', 'Las negras toman un segundo peón por un momento, pero permiten que tu caballo entre al centro con tiempo.'),
-  19: l('Black finally castles and keeps material balance near, but your development and central squares tell the real story.', 'Las negras por fin enrocan y se acercan al equilibrio material, pero tu desarrollo y tus casillas centrales cuentan la verdadera historia.'),
+  13: l('d5! strikes the centre before White consolidates — the Marshall point.', '¡d5! golpea el centro antes de que las blancas se consoliden: la idea Marshall.'),
+  15: l('Bd6 develops with the pawn pair intact — Black keeps the tension.', 'Ad6 desarrolla con la pareja de peones intacta: las negras conservan la tensión.'),
+  17: l('Bxh2+ drags the king out — activity over material.', 'Axh2+ arrastra al rey fuera: actividad sobre material.'),
 }
-const RL_SCHLIEMANN = 'e4 e5 Nf3 Nc6 Bb5 f5 Nc3 Nf6 exf5 e4 Nd4 Bc5 Be2 O-O O-O'
+const RL_SCHLIEMANN = 'e4 e5 Nf3 Nc6 Bb5 f5 Nc3 Nf6 exf5 e4 Nh4 d5 d3 exd3 O-O'
 const RL_SCHLIEMANN_NOTES = {
   0: l('e4 claims the centre first.', 'e4 ocupa primero el centro.'),
   2: l('Nf3 develops while attacking e5.', 'Cf3 desarrolla mientras ataca e5.'),
   4: l('Bb5 still pins the defender of e5.', 'Ab5 sigue clavando al defensor de e5.'),
   6: l('Nc3 meets the Schliemann calmly. Develop, guard e4, and make Black prove the pawn sacrifice.', 'Cc3 responde al Schliemann con calma. Desarrolla, defiende e4 y haz que las negras demuestren el sacrificio.'),
   8: l('exf5 accepts the challenge. Black’s king shelter is now permanently loosened.', 'exf5 acepta el desafío. La protección del rey negro queda aflojada para siempre.'),
-  10: l('Nd4 centralizes the attacked knight. It also hits c6 and stops Black’s central pawns from rolling freely.', 'Cd4 centraliza el caballo atacado. También golpea c6 e impide que los peones centrales negros rueden libres.'),
-  12: l('Be2 finishes the kingside shell. Do not chase the advanced pawn before your king is safe.', 'Ae2 completa la coraza de rey. No persigas el peón avanzado antes de que tu rey esté seguro.'),
+  10: l('Nh4 retreats the attacked knight with ideas: f5 and g6 next.', 'Ch4 retrocede el caballo atacado con ideas: f5 y g6 a continuación.'),
+  12: l('d3 calmly offers the e-pawn a shelter — Black must prove the sacrifice.', 'd3 ofrece con calma un refugio al peón e: las negras deben demostrar el sacrificio.'),
   14: l('Castle. Black has space, but the missing f-pawn and overextended e-pawn are long-term defects.', 'Enroca. Las negras tienen espacio, pero el peón f ausente y el peón e sobreextendido son defectos duraderos.'),
 }
 const RL_SCHLIEMANN_THEIR_NOTES = {
@@ -97,8 +96,8 @@ const RL_SCHLIEMANN_THEIR_NOTES = {
   5: l('The Schliemann attacks e4 and offers a pawn for open lines, but weakens the black king; Nc3 stays calm.', 'El Schliemann ataca e4 y ofrece un peón por líneas abiertas, pero debilita al rey negro; Cc3 se mantiene calmado.'),
   7: l('Black develops and counterattacks e4 instead of defending f5; exf5 accepts the structural damage.', 'Las negras desarrollan y contraatacan e4 en vez de defender f5; exf5 acepta el daño estructural.'),
   9: l('Black drives your knight away and gains space, but the e-pawn may become overextended; Nd4 chooses the central square.', 'Las negras expulsan a tu caballo y ganan espacio, pero el peón e puede sobreextenderse; Cd4 elige la casilla central.'),
-  11: l('Black develops actively toward f2 and the centre, yet leaves the king short of cover; Be2 prepares castling.', 'Las negras desarrollan activamente hacia f2 y el centro, pero dejan al rey con poca cobertura; Ae2 prepara el enroque.'),
-  13: l('Black castles into a missing f-pawn. You can castle too, then attack the advanced e-pawn and the open king.', 'Las negras enrocan sin su peón f. Tú también puedes enrocar y luego atacar el peón e avanzado y al rey abierto.'),
+  11: l('d5 strikes before White castles — the Schliemann point.', 'd5 golpea antes de que las blancas enroquen: la idea del Schliemann.'),
+  13: l('exd3 opens the file toward your king — castling answers it.', 'exd3 abre la columna hacia tu rey: enrocar es la respuesta.'),
 }
 const RL_CLASSICAL = 'e4 e5 Nf3 Nc6 Bb5 Bc5 c3 Nf6 d4 exd4 cxd4 Bb4+ Nc3 Nxe4 O-O'
 const RL_CLASSICAL_NOTES = {

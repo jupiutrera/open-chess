@@ -1,195 +1,195 @@
 {
-  "lessons": {
-    "vienna-setup": {
-      "title": "Construisez la Viennoise dès le premier coup",
-      "intro": "La Viennoise est un système d'ordre de coups, vous allez donc la construire à la main : d'abord guidé, puis de mémoire, puis contre les réponses que les joueurs de club utilisent réellement.",
-      "steps": [
-        "Voici la recette de la Viennoise, e5 avancé, le cavalier échangé en c3.",
-        "Jouez le Gambit Viennois principal contre …Nf6.",
-        "Répétez maintenant la ligne principale contre …Nf6 de mémoire.",
-        "Les Noirs imitent avec …Nc6 et …Bc5.",
-        "Répétez la punition de l'imitation de mémoire.",
-        "Les Noirs développent …Bc5 sans imiter le cavalier.",
-        "Les Noirs jouent la solide variante secondaire …d6.",
-        "Les Noirs tentent la lente variante secondaire …c6.",
-        "Cinq réponses, une compétence."
-      ],
-      "notes": {
-        "1": {
-          "0": "e4 revendique le centre avant que le délai viennois ne commence.",
-          "2": "Nc3 défend e4 tout en gardant le pion f libre.",
-          "4": "Contre …Nf6, f4 est le Gambit Viennois.",
-          "6": "fxe5 regagne le pion et ouvre le jeu central.",
-          "8": "Qf3 attaque immédiatement le cavalier avancé.",
-          "10": "bxc3 accepte les pions doublés pour soutenir d4."
-        },
-        "2": {
-          "0": "e4 revendique le centre avant que le délai viennois ne commence.",
-          "2": "Nc3 défend e4 tout en gardant le pion f libre.",
-          "4": "Contre …Nf6, f4 est le Gambit Viennois.",
-          "6": "fxe5 regagne le pion et ouvre le jeu central.",
-          "8": "Qf3 attaque immédiatement le cavalier avancé.",
-          "10": "bxc3 accepte les pions doublés pour soutenir d4."
-        },
-        "3": {
-          "0": "e4 revendique d'abord le centre.",
-          "2": "Nc3 défend e4 et garde la dame flexible.",
-          "4": "Bc4 se développe vers f7 avant que les Noirs n'imitent complètement.",
-          "6": "Parce que Nf3 est retardé, Qg4 peut attaquer g7 tôt.",
-          "8": "Nd5 attaque la dame et la sensible case c7.",
-          "10": "Kd1 sort de l'échec sans paniquer.",
-          "12": "Nh3 attaque la dame et couvre f2.",
-          "14": "d3 referme le filet autour de la dame errante."
-        },
-        "4": {
-          "0": "e4 revendique d'abord le centre.",
-          "2": "Nc3 défend e4 et garde la dame flexible.",
-          "4": "Bc4 se développe vers f7 avant que les Noirs n'imitent complètement.",
-          "6": "Parce que Nf3 est retardé, Qg4 peut attaquer g7 tôt.",
-          "8": "Nd5 attaque la dame et la sensible case c7.",
-          "10": "Kd1 sort de l'échec sans paniquer.",
-          "12": "Nh3 attaque la dame et couvre f2.",
-          "14": "d3 referme le filet autour de la dame errante."
-        },
-        "5": {
-          "0": "e4 revendique d'abord le centre.",
-          "2": "Nc3 défend e4 et garde les options ouvertes.",
-          "4": "Bc4 répond à l'imitation du fou par le développement.",
-          "6": "d3 garde le centre compact et flexible.",
-          "8": "Nf3 se développe et protège e5 avant de roquer.",
-          "10": "Roquez d'abord ; la pression viennoise peut attendre."
-        },
-        "6": {
-          "0": "e4 revendique d'abord le centre.",
-          "2": "Nc3 défend e4 tout en restant flexible.",
-          "4": "Contre le lent …d6, développez Nf3 avant de vous engager.",
-          "6": "Bc4 se développe vers la faible case f7.",
-          "8": "d3 garde votre centre solide.",
-          "10": "Roquez avant de choisir un plan f4 ultérieur."
-        },
-        "7": {
-          "0": "e4 revendique d'abord le centre.",
-          "2": "Nc3 défend e4 tout en restant flexible.",
-          "4": "d4 punit immédiatement le lent …c6 des Noirs.",
-          "6": "Qxd4 centralise la dame avant que les Noirs puissent la chasser.",
-          "8": "Bf4 développe en pressant le pion arriéré d6.",
-          "10": "Roque long et connecte les tours avec une avance de développement."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Les Noirs prennent de l'espace au centre et ouvrent les fous ; e5 devient aussi votre cible f4 tandis que Nc3 garde les options ouvertes.",
-          "3": "Les Noirs développent et attaquent e4, mais invitent le Gambit viennois ; f4 remet immédiatement e5 en question.",
-          "5": "Les Noirs contre-attaquent avant de perdre le centre, rendant le pion pour l’activité ; fxe5 accepte le combat central.",
-          "7": "Les Noirs centralisent le cavalier et regagnent le matériel, mais entrent trop tôt dans votre camp ; Qf3 l’attaque immédiatement.",
-          "9": "Les Noirs échangent le cavalier avancé avant qu’il ne soit piégé, mais améliorent votre centre ; bxc3 prépare d4."
-        },
-        "2": {
-          "1": "Les Noirs prennent de l'espace au centre et ouvrent les fous ; e5 devient aussi votre cible f4 tandis que Nc3 garde les options ouvertes.",
-          "3": "Les Noirs développent et attaquent e4, mais invitent le Gambit viennois ; f4 remet immédiatement e5 en question.",
-          "5": "Les Noirs contre-attaquent avant de perdre le centre, rendant le pion pour l’activité ; fxe5 accepte le combat central.",
-          "7": "Les Noirs centralisent le cavalier et regagnent le matériel, mais entrent trop tôt dans votre camp ; Qf3 l’attaque immédiatement.",
-          "9": "Les Noirs échangent le cavalier avancé avant qu’il ne soit piégé, mais améliorent votre centre ; bxc3 prépare d4."
-        },
-        "3": {
-          "1": "Les Noirs prennent de l'espace au centre et ouvrent les fous ; e5 devient aussi votre cible f4 tandis que Nc3 garde les options ouvertes.",
-          "3": "Les Noirs copient votre développement et protègent e5, mais ignorent le piège de l’ordre des coups ; Bc4 lance le test du miroir.",
-          "5": "Les Noirs copient le fou en miroir et visent f2, mais complètent la copie aveuglément ; Qg4 est le coup que la copie a oublié.",
-          "7": "Les Noirs défendent g7 tout en attaquant f2, mais placent la dame trop tôt ; Nd5 frappe la dame et c7 en même temps.",
-          "9": "Les Noirs prennent un pion avec échec et s’attendent à la panique, mais laissent la dame en rade ; Kd1 ferme calmement les issues.",
-          "11": "Les Noirs déclouent et protègent g7 au prix du droit de roquer ; Nh3 commence la chasse finale à la dame.",
-          "13": "Les Noirs centralisent la dame piégée et menacent les pièces, mais n’ont aucune case de fuite ; d3 achève le filet."
-        },
-        "4": {
-          "1": "Les Noirs prennent de l'espace au centre et ouvrent les fous ; e5 devient aussi votre cible f4 tandis que Nc3 garde les options ouvertes.",
-          "3": "Les Noirs copient votre développement et protègent e5, mais ignorent le piège de l’ordre des coups ; Bc4 lance le test du miroir.",
-          "5": "Les Noirs copient le fou en miroir et visent f2, mais complètent la copie aveuglément ; Qg4 est le coup que la copie a oublié.",
-          "7": "Les Noirs défendent g7 tout en attaquant f2, mais placent la dame trop tôt ; Nd5 frappe la dame et c7 en même temps.",
-          "9": "Les Noirs prennent un pion avec échec et s’attendent à la panique, mais laissent la dame en rade ; Kd1 ferme calmement les issues.",
-          "11": "Les Noirs déclouent et protègent g7 au prix du droit de roquer ; Nh3 commence la chasse finale à la dame.",
-          "13": "Les Noirs centralisent la dame piégée et menacent les pièces, mais n’ont aucune case de fuite ; d3 achève le filet."
-        },
-        "5": {
-          "1": "Les Noirs prennent de l'espace au centre et ouvrent les fous ; e5 devient aussi votre cible f4 tandis que Nc3 garde les options ouvertes.",
-          "3": "Les Noirs développent activement et visent f2 avant d’engager le cavalier ; Bc4 égale le développement sans concéder f7.",
-          "5": "Les Noirs consolident e5 et évitent les lignes de gambit, mais acceptent un centre passif ; d3 garde votre structure flexible.",
-          "7": "Les Noirs développent et attaquent e4, mais révèlent leur plan principal ; Nf3 défend calmement.",
-          "9": "Les Noirs complètent un développement naturel et protègent e5, mais ne prennent pas le centre ; le roque vous donne le roi le plus sûr."
-        },
-        "6": {
-          "1": "Les Noirs prennent de l'espace au centre et ouvrent les fous ; e5 devient aussi votre cible f4 tandis que Nc3 garde les options ouvertes.",
-          "3": "Les Noirs renforcent e5 et évitent la théorie tranchante, mais concèdent de l’espace ; Nf3 développe sans en payer le prix.",
-          "5": "Les Noirs attaquent e4 et développent, mais restent à l’étroit ; Bc4 pointe sur f7 avant d’engager votre centre.",
-          "7": "Les Noirs choisissent la sécurité plutôt que le contre-jeu, mais ne posent aucune question ; d3 garde votre dispositif solide.",
-          "9": "Les Noirs mettent le roi en sécurité d’abord, mais vous laissent libre de choisir ; roquez avant de décider de f4."
-        },
-        "7": {
-          "1": "Les Noirs prennent de l'espace au centre et ouvrent les fous ; e5 devient aussi votre cible f4 tandis que Nc3 garde les options ouvertes.",
-          "3": "Les Noirs préparent …d5 et évitent la théorie, mais dépensent un coup sans développer ; d4 s’empare immédiatement du centre.",
-          "5": "Les Noirs échangent pour empêcher un large centre de pions, mais ouvrent des lignes à vos pièces ; Qxd4 centralise avec un tempo.",
-          "7": "Les Noirs gardent un centre compact et se développent lentement, mais restent passifs ; Bf4 vise le pion en retard.",
-          "9": "Les Noirs développent enfin l'aile-roi, tandis que l'aile-dame sommeille ; le grand roque exploite votre avance."
-        }
-      }
+ "lessons": {
+  "vienna-setup": {
+   "title": "Construisez la Viennoise dès le premier coup",
+   "intro": "La Viennoise est un système d'ordre de coups, vous allez donc la construire à la main : d'abord guidé, puis de mémoire, puis contre les réponses que les joueurs de club utilisent réellement.",
+   "steps": [
+    "Voici la recette de la Viennoise, e5 avancé, le cavalier échangé en c3.",
+    "Jouez le Gambit Viennois principal contre …Nf6.",
+    "Répétez maintenant la ligne principale contre …Nf6 de mémoire.",
+    "Les Noirs imitent avec …Nc6 et …Bc5.",
+    "Répétez la punition de l'imitation de mémoire.",
+    "Les Noirs développent …Bc5 sans imiter le cavalier.",
+    "Les Noirs jouent la solide variante secondaire …d6.",
+    "Les Noirs tentent la lente variante secondaire …c6.",
+    "Cinq réponses, une compétence."
+   ],
+   "notes": {
+    "1": {
+     "0": "e4 revendique le centre avant que le délai viennois ne commence.",
+     "2": "Nc3 défend e4 tout en gardant le pion f libre.",
+     "4": "Contre …Nf6, f4 est le Gambit Viennois.",
+     "6": "fxe5 regagne le pion et ouvre le jeu central.",
+     "8": "Qf3 attaque immédiatement le cavalier avancé.",
+     "10": "bxc3 accepte les pions doublés pour soutenir d4."
     },
-    "vienna-1": {
-      "title": "La viennoise : retarder puis frapper",
-      "intro": "La viennoise cache un coup de poing derrière un deuxième coup calme. Apprenez pourquoi les Blancs retardent Nf3, quand f4 devient un gambit et pourquoi l’accepter est si dangereux.",
-      "steps": [
-        "Nc3 semble modeste, mais c’est une arme d’ordre des coups.",
-        "Montrez pourquoi le pion n’était jamais gratuit.",
-        "Construisez le centre que le gambit était censé acheter.",
-        "d4 ! complète le large centre."
-      ],
-      "why": {
-        "1": "e5 ! d’abord : le cavalier n’a aucune case vers l’avant et doit rentrer. Puis Nf3 empêche …Qh4+, développe et laisse les Blancs dominer le centre malgré le pion de moins.",
-        "2": "d4 ! complète le large centre. Les Noirs ont toujours f4, mais chaque pièce blanche se développera avec gain de temps contre le pion exposé et les cavaliers à l'étroit."
-      }
+    "2": {
+     "0": "e4 revendique le centre avant que le délai viennois ne commence.",
+     "2": "Nc3 défend e4 tout en gardant le pion f libre.",
+     "4": "Contre …Nf6, f4 est le Gambit Viennois.",
+     "6": "fxe5 regagne le pion et ouvre le jeu central.",
+     "8": "Qf3 attaque immédiatement le cavalier avancé.",
+     "10": "bxc3 accepte les pions doublés pour soutenir d4."
     },
-    "vienna-2": {
-      "title": "Plans viennois : le centre d’abord",
-      "intro": "La viennoise n’est pas un seul truc. Contre la ligne principale, vous reconstruisez une chaîne de pions ; contre les défenses lentes, vous développez et ouvrez la colonne f ; contre les erreurs, vous chassez les cavaliers.",
-      "steps": [
-        "Après …Nxc3, reprendre du pion b est souvent le choix pratique.",
-        "…c5 attaque votre chaîne avant que vous la complétiez.",
-        "Choisissez le coup qui change la cible.",
-        "…Nc6 semble une déclinaison calme, mais ne combat pas le gambit.",
-        "Prenez avec tempo, puis construisez le centre.",
-        "Utilisez le clouage qui développe pendant que votre centre est.",
-        "Bb5+ ! développe en donnant échec et cloue le cavalier avant que les Noirs ne."
-      ],
-      "why": {
-        "2": "Qg3 ! empêche le développement facile parce que g7 est faible. Les Noirs doivent d’abord régler leur flanc roi, pendant que votre centre survit et que Nf3, Bb5 ou d4 viendront au bon moment.",
-        "4": "fxe5 ! force le cavalier vers e5, puis d4 l’attaque encore en occupant le centre. Les Blancs gagnent du temps, de l’espace et une nette avance de développement gratuitement.",
-        "5": "Bb5+ ! développe en donnant échec et cloue le cavalier avant que les Noirs ne défient confortablement votre centre. Améliorez d’abord les pièces, puis décidez quand d4 sera prêt."
-      }
+    "3": {
+     "0": "e4 revendique d'abord le centre.",
+     "2": "Nc3 défend e4 et garde la dame flexible.",
+     "4": "Bc4 se développe vers f7 avant que les Noirs n'imitent complètement.",
+     "6": "Parce que Nf3 est retardé, Qg4 peut attaquer g7 tôt.",
+     "8": "Nd5 attaque la dame et la sensible case c7.",
+     "10": "Kd1 sort de l'échec sans paniquer.",
+     "12": "Nh3 attaque la dame et couvre f2.",
+     "14": "Dg5 centralise la chasse à la dame — les Noirs sont perdus."
     },
-    "vienna-3": {
-      "title": "Pièges viennois : le filet de dame",
-      "intro": "Les pièges de la viennoise sont instructifs parce qu’ils punissent de vraies erreurs : copier aveuglément, prendre des pions empoisonnés et capturer e4 sans connaître la ligne Frankenstein-Dracula.",
-      "steps": [
-        "Les Noirs ont copié votre installation.",
-        "Utilisez le coup rendu possible uniquement parce que Nf3.",
-        "…Qf6 défend g7 et attaque f2, donc les Noirs se croient malins.",
-        "Lancez la chasse à la dame avec un saut.",
-        "Fermez le filet.",
-        "Trouvez le coup de pression.",
-        "Commencez le resserrement final du filet.",
-        "Nh3 ! attaque la dame tout en couvrant f2."
-      ],
-      "why": {
-        "1": "Qg4 ! attaque g7 avant que les Noirs soient organisés. La position copiée semble symétrique, mais votre dame est déjà dehors tandis que les pièces noires bloquent leurs propres défenses.",
-        "3": "Nd5 ! attaque la dame et c7 en même temps.",
-        "4": "d3 ! enlève le dernier air de la dame et prépare c3. Gagner une dame en restreignant ses cases, et non en la poursuivant follement, est la vraie leçon du piège.",
-        "5": "Nb5 ! attaque c7 avant que les Noirs puissent se coordonner. L’idée de la ligne n’est pas un mat immédiat ; c’est une pression implacable contre un camp qui recule pour défendre.",
-        "6": "Nh3 ! attaque la dame tout en couvrant f2. Quand elle se retire en d4, d3 supprime le dernier air et prépare c3 — la restriction vaut mieux qu'une poursuite effrénée."
-      }
+    "4": {
+     "0": "e4 revendique d'abord le centre.",
+     "2": "Nc3 défend e4 et garde la dame flexible.",
+     "4": "Bc4 se développe vers f7 avant que les Noirs n'imitent complètement.",
+     "6": "Parce que Nf3 est retardé, Qg4 peut attaquer g7 tôt.",
+     "8": "Nd5 attaque la dame et la sensible case c7.",
+     "10": "Kd1 sort de l'échec sans paniquer.",
+     "12": "Nh3 attaque la dame et couvre f2.",
+     "14": "Dg5 centralise la chasse à la dame — les Noirs sont perdus."
+    },
+    "5": {
+     "0": "e4 revendique d'abord le centre.",
+     "2": "Nc3 défend e4 et garde les options ouvertes.",
+     "4": "Bc4 répond à l'imitation du fou par le développement.",
+     "6": "d3 garde le centre compact et flexible.",
+     "8": "Nf3 se développe et protège e5 avant de roquer.",
+     "10": "Roquez d'abord ; la pression viennoise peut attendre."
+    },
+    "6": {
+     "0": "e4 revendique d'abord le centre.",
+     "2": "Nc3 défend e4 tout en restant flexible.",
+     "4": "Contre le lent …d6, développez Nf3 avant de vous engager.",
+     "6": "Bc4 se développe vers la faible case f7.",
+     "8": "d3 garde votre centre solide.",
+     "10": "Roquez avant de choisir un plan f4 ultérieur."
+    },
+    "7": {
+     "0": "e4 revendique d'abord le centre.",
+     "2": "Nc3 défend e4 tout en restant flexible.",
+     "4": "d4 punit immédiatement le lent …c6 des Noirs.",
+     "6": "Qxd4 centralise la dame avant que les Noirs puissent la chasser.",
+     "8": "Bf4 développe en pressant le pion arriéré d6.",
+     "10": "Roque long et connecte les tours avec une avance de développement."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "1": "Les Noirs prennent de l'espace au centre et ouvrent les fous ; e5 devient aussi votre cible f4 tandis que Nc3 garde les options ouvertes.",
+     "3": "Les Noirs développent et attaquent e4, mais invitent le Gambit viennois ; f4 remet immédiatement e5 en question.",
+     "5": "Les Noirs contre-attaquent avant de perdre le centre, rendant le pion pour l’activité ; fxe5 accepte le combat central.",
+     "7": "Les Noirs centralisent le cavalier et regagnent le matériel, mais entrent trop tôt dans votre camp ; Qf3 l’attaque immédiatement.",
+     "9": "Les Noirs échangent le cavalier avancé avant qu’il ne soit piégé, mais améliorent votre centre ; bxc3 prépare d4."
+    },
+    "2": {
+     "1": "Les Noirs prennent de l'espace au centre et ouvrent les fous ; e5 devient aussi votre cible f4 tandis que Nc3 garde les options ouvertes.",
+     "3": "Les Noirs développent et attaquent e4, mais invitent le Gambit viennois ; f4 remet immédiatement e5 en question.",
+     "5": "Les Noirs contre-attaquent avant de perdre le centre, rendant le pion pour l’activité ; fxe5 accepte le combat central.",
+     "7": "Les Noirs centralisent le cavalier et regagnent le matériel, mais entrent trop tôt dans votre camp ; Qf3 l’attaque immédiatement.",
+     "9": "Les Noirs échangent le cavalier avancé avant qu’il ne soit piégé, mais améliorent votre centre ; bxc3 prépare d4."
+    },
+    "3": {
+     "1": "Les Noirs prennent de l'espace au centre et ouvrent les fous ; e5 devient aussi votre cible f4 tandis que Nc3 garde les options ouvertes.",
+     "3": "Les Noirs copient votre développement et protègent e5, mais ignorent le piège de l’ordre des coups ; Bc4 lance le test du miroir.",
+     "5": "Les Noirs copient le fou en miroir et visent f2, mais complètent la copie aveuglément ; Qg4 est le coup que la copie a oublié.",
+     "7": "Les Noirs défendent g7 tout en attaquant f2, mais placent la dame trop tôt ; Nd5 frappe la dame et c7 en même temps.",
+     "9": "Les Noirs prennent un pion avec échec et s’attendent à la panique, mais laissent la dame en rade ; Kd1 ferme calmement les issues.",
+     "11": "Les Noirs déclouent et protègent g7 au prix du droit de roquer ; Nh3 commence la chasse finale à la dame.",
+     "13": "h5 chasse la dame de g4 — elle n'a aucune bonne sortie."
+    },
+    "4": {
+     "1": "Les Noirs prennent de l'espace au centre et ouvrent les fous ; e5 devient aussi votre cible f4 tandis que Nc3 garde les options ouvertes.",
+     "3": "Les Noirs copient votre développement et protègent e5, mais ignorent le piège de l’ordre des coups ; Bc4 lance le test du miroir.",
+     "5": "Les Noirs copient le fou en miroir et visent f2, mais complètent la copie aveuglément ; Qg4 est le coup que la copie a oublié.",
+     "7": "Les Noirs défendent g7 tout en attaquant f2, mais placent la dame trop tôt ; Nd5 frappe la dame et c7 en même temps.",
+     "9": "Les Noirs prennent un pion avec échec et s’attendent à la panique, mais laissent la dame en rade ; Kd1 ferme calmement les issues.",
+     "11": "Les Noirs déclouent et protègent g7 au prix du droit de roquer ; Nh3 commence la chasse finale à la dame.",
+     "13": "h5 chasse la dame de g4 — elle n'a aucune bonne sortie."
+    },
+    "5": {
+     "1": "Les Noirs prennent de l'espace au centre et ouvrent les fous ; e5 devient aussi votre cible f4 tandis que Nc3 garde les options ouvertes.",
+     "3": "Les Noirs développent activement et visent f2 avant d’engager le cavalier ; Bc4 égale le développement sans concéder f7.",
+     "5": "Les Noirs consolident e5 et évitent les lignes de gambit, mais acceptent un centre passif ; d3 garde votre structure flexible.",
+     "7": "Les Noirs développent et attaquent e4, mais révèlent leur plan principal ; Nf3 défend calmement.",
+     "9": "Les Noirs complètent un développement naturel et protègent e5, mais ne prennent pas le centre ; le roque vous donne le roi le plus sûr."
+    },
+    "6": {
+     "1": "Les Noirs prennent de l'espace au centre et ouvrent les fous ; e5 devient aussi votre cible f4 tandis que Nc3 garde les options ouvertes.",
+     "3": "Les Noirs renforcent e5 et évitent la théorie tranchante, mais concèdent de l’espace ; Nf3 développe sans en payer le prix.",
+     "5": "Les Noirs attaquent e4 et développent, mais restent à l’étroit ; Bc4 pointe sur f7 avant d’engager votre centre.",
+     "7": "Les Noirs choisissent la sécurité plutôt que le contre-jeu, mais ne posent aucune question ; d3 garde votre dispositif solide.",
+     "9": "Les Noirs mettent le roi en sécurité d’abord, mais vous laissent libre de choisir ; roquez avant de décider de f4."
+    },
+    "7": {
+     "1": "Les Noirs prennent de l'espace au centre et ouvrent les fous ; e5 devient aussi votre cible f4 tandis que Nc3 garde les options ouvertes.",
+     "3": "Les Noirs préparent …d5 et évitent la théorie, mais dépensent un coup sans développer ; d4 s’empare immédiatement du centre.",
+     "5": "Les Noirs échangent pour empêcher un large centre de pions, mais ouvrent des lignes à vos pièces ; Qxd4 centralise avec un tempo.",
+     "7": "Les Noirs gardent un centre compact et se développent lentement, mais restent passifs ; Bf4 vise le pion en retard.",
+     "9": "Les Noirs développent enfin l'aile-roi, tandis que l'aile-dame sommeille ; le grand roque exploite votre avance."
+    }
+   }
   },
-  "systems": {
-    "vienna": {
-      "name": "Partie viennoise",
-      "tagline": "Retardez Nf3, frappez avec f4 — et piégez les imitateurs avides"
-    }
+  "vienna-1": {
+   "title": "La viennoise : retarder puis frapper",
+   "intro": "La viennoise cache un coup de poing derrière un deuxième coup calme. Apprenez pourquoi les Blancs retardent Nf3, quand f4 devient un gambit et pourquoi l’accepter est si dangereux.",
+   "steps": [
+    "Nc3 semble modeste, mais c’est une arme d’ordre des coups.",
+    "Montrez pourquoi le pion n’était jamais gratuit.",
+    "Construisez le centre que le gambit était censé acheter.",
+    "d4 ! complète le large centre."
+   ],
+   "why": {
+    "1": "e5 ! d’abord : le cavalier n’a aucune case vers l’avant et doit rentrer. Puis Nf3 empêche …Qh4+, développe et laisse les Blancs dominer le centre malgré le pion de moins.",
+    "2": "d4 ! complète le large centre. Les Noirs ont toujours f4, mais chaque pièce blanche se développera avec gain de temps contre le pion exposé et les cavaliers à l'étroit."
+   }
+  },
+  "vienna-2": {
+   "title": "Plans viennois : le centre d’abord",
+   "intro": "La viennoise n’est pas un seul truc. Contre la ligne principale, vous reconstruisez une chaîne de pions ; contre les défenses lentes, vous développez et ouvrez la colonne f ; contre les erreurs, vous chassez les cavaliers.",
+   "steps": [
+    "Après …Nxc3, reprendre du pion b est souvent le choix pratique.",
+    "…c5 attaque votre chaîne avant que vous la complétiez.",
+    "Choisissez le coup qui change la cible.",
+    "…Nc6 semble une déclinaison calme, mais ne combat pas le gambit.",
+    "Prenez avec tempo, puis construisez le centre.",
+    "Utilisez le clouage qui développe pendant que votre centre est.",
+    "Bb5+ ! développe en donnant échec et cloue le cavalier avant que les Noirs ne."
+   ],
+   "why": {
+    "2": "Qg3 ! empêche le développement facile parce que g7 est faible. Les Noirs doivent d’abord régler leur flanc roi, pendant que votre centre survit et que Nf3, Bb5 ou d4 viendront au bon moment.",
+    "4": "fxe5 ! force le cavalier vers e5, puis d4 l’attaque encore en occupant le centre. Les Blancs gagnent du temps, de l’espace et une nette avance de développement gratuitement.",
+    "5": "Bb5+ ! développe en donnant échec et cloue le cavalier avant que les Noirs ne défient confortablement votre centre. Améliorez d’abord les pièces, puis décidez quand d4 sera prêt."
+   }
+  },
+  "vienna-3": {
+   "title": "Pièges viennois : le filet de dame",
+   "intro": "Les pièges de la viennoise sont instructifs parce qu’ils punissent de vraies erreurs : copier aveuglément, prendre des pions empoisonnés et capturer e4 sans connaître la ligne Frankenstein-Dracula.",
+   "steps": [
+    "Les Noirs ont copié votre installation.",
+    "Utilisez le coup rendu possible uniquement parce que Nf3.",
+    "…Qf6 défend g7 et attaque f2, donc les Noirs se croient malins.",
+    "Lancez la chasse à la dame avec un saut.",
+    "Fermez le filet.",
+    "Trouvez le coup de pression.",
+    "Commencez le resserrement final du filet.",
+    "Nh3 ! attaque la dame tout en couvrant f2."
+   ],
+   "why": {
+    "1": "Qg4 ! attaque g7 avant que les Noirs soient organisés. La position copiée semble symétrique, mais votre dame est déjà dehors tandis que les pièces noires bloquent leurs propres défenses.",
+    "3": "Nd5 ! attaque la dame et c7 en même temps.",
+    "4": "d3 ! enlève le dernier air de la dame et prépare c3. Gagner une dame en restreignant ses cases, et non en la poursuivant follement, est la vraie leçon du piège.",
+    "5": "Nb5 ! attaque c7 avant que les Noirs puissent se coordonner. L’idée de la ligne n’est pas un mat immédiat ; c’est une pression implacable contre un camp qui recule pour défendre.",
+    "6": "Nh3 ! attaque la dame tout en couvrant f2. Quand elle se retire en d4, d3 supprime le dernier air et prépare c3 — la restriction vaut mieux qu'une poursuite effrénée."
+   }
   }
+ },
+ "systems": {
+  "vienna": {
+   "name": "Partie viennoise",
+   "tagline": "Retardez Nf3, frappez avec f4 — et piégez les imitateurs avides"
+  }
+ }
 }
