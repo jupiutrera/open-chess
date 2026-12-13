@@ -108,12 +108,12 @@
       "title": "L’école de Tal : sacrifice contre Klevitzki",
       "intro": "Mikhaïl Tal sacrifiait du matériel toute sa vie — et le moteur, des décennies plus tard, lui donne toujours raison. Chaque leçon : un sacrifice réel de Tal, la logique qui le rendait sain, et le principe à voler.",
       "steps": [
-        "Le cavalier prend en d4 : détournez le pion c, ouvrez la diagonale, assiégez le roi en f2.",
-        "Les Noirs jouent. Le cavalier prend en d4.",
+        "Le cavalier va en d4 : il attaque la dame, et après l'échange de cavaliers le fou se pose en d4 en visant le roi en f2.",
+        "Les Noirs jouent. Le cavalier va en d4.",
         "Regardez la suite : l'attaque se transforme en butin côté dame."
       ],
       "why": {
-        "1": "Cxd4 ! cxd4 attire le pion c hors de la colonne c. Fxd4 reprend avec intérêt, Te1 chasse le roi, Rg1 sort, et Db4 garde la prise. Verdict honnête : compensation complète, presque égal."
+        "1": "Cd4 ! attaque la dame et propose l'échange : Cxd4 Fxd4 installe le fou en d4 visant le roi en f2, Te1 chasse le roi, Rg1 sort, et Db4 garde la prise. Verdict honnête : compensation complète, presque égal."
       },
       "notes": {
         "2": {
@@ -236,554 +236,1198 @@
     },
     "masterclass-kasparov-2": {
       "title": "L’école de Kasparov : le coup de tour contre Galle",
-      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Ici un coup de tour — Rxd5 — frappe des défenseurs désorganisés.",
+      "intro": "Le roi noir en c7 n'a qu'une seule fuite, capturer la tour en d6, tandis que le cavalier c5 garde le pion b7. Txd5 déplace cette tour en gagnant le cavalier, attire le pion e6 et prépare une fourchette sur la tour b8.",
       "steps": [
-        "Rxd5 en d5 : un coup de tour contre des défenseurs désorganisés près de c7.",
-        "Trouve le coup de tour.",
-        "Chaque défenseur a reçu le coup seul : frappe la coordination avant qu’elle se forme."
+        "Seule fuite du roi c7 : capturer la tour d6 ; le cavalier d5 n'est défendu que par le pion e6, aussi attaqué par le cavalier c5.",
+        "À vous. Prenez le cavalier d5 avec votre tour.",
+        "Suivez le roi blanc : il mange le pion d5 pendant que les pions noirs arrivent trop tard."
       ],
       "why": {
-        "1": "Rxd5 ! exd5 : chaque défenseur près de c7 reçoit le coup seul. Frappe la coordination avant qu’elle n’existe."
+        "1": "Txd5 ! gagne le cavalier — le pion e6 est son seul défenseur, et refuser laisse un cavalier gratuit aux Blancs. exd5 attire ce pion hors de e6, donc Ca6+ fait fourchette entre le roi c7 et la tour b8 : où que le roi aille, Cxb8 gagne la tour, et Kxb7, joué ici, ne fait qu'empocher d'abord le pion b7. Kxb8 reprend le cavalier, puis Te3 marche vers le pion isolé d5 pendant que le roi noir reste lié à la colonne b : les Blancs gagnent cette finale."
+      },
+      "notes": {
+        "2": {
+          "1": "Kd4 avance vers le pion d5 — le roi devient une pièce combattante.",
+          "3": "Kxd5 ramasse le pion qui a coûté la tour aux Noirs.",
+          "5": "fxg4 capture la poussée du pion et laisse les pions passés blancs avancer."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Les Noirs jouent g5, cherchant une case de fuite et du contre-jeu — trop lent face au roi actif.",
+          "2": "h5 soutient le pion g5 par-derrière — toujours trop lent.",
+          "4": "g4 pénètre dans le camp blanc, mais le pion est simplement capturé ensuite."
+        }
       }
     },
     "masterclass-kasparov-3": {
       "title": "L’école de Kasparov : le coup de cavalier contre Roos",
-      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Ici un coup de cavalier — Nf4 — frappe des défenseurs désorganisés.",
+      "intro": "Le roi blanc en h2 garde des fuites vers g3, h1 et g1, mais ses gardiens sont exposés : le fou g2 et le pion h3 se trouvent là où un cavalier atterrit en f4. Cf4 offre ce cavalier au fou e3 et au cavalier e2, le pion e5 et le fou g5 attendant derrière.",
       "steps": [
-        "Nf4 en f4 : un coup de cavalier contre des défenseurs désorganisés près de h2.",
-        "Trouve le coup de cavalier.",
-        "Chaque défenseur a reçu le coup seul : frappe la coordination avant qu’elle se forme."
+        "Cf4 est attaqué par le fou e3 et le cavalier e2, soutenu par le pion e5 et le fou g5 ; il frappe le fou g2 et le pion h3 près du roi h2.",
+        "Aux Noirs. Offrez le cavalier en f4.",
+        "Les Noirs serrent toujours le roi h2 : dame en f6, tour en e8, la dame vise le pion g4."
       ],
       "why": {
-        "1": "Nf4 ! Bxf4 : chaque défenseur près de h2 reçoit le coup seul. Frappe la coordination avant qu’elle n’existe."
+        "1": "Cf4 ! atterrit en frappant le fou g2 et le pion h3 près du roi h2. La meilleure défense Cxf4 laisse les Noirs seulement environ quatre-vingts centièmes mieux — un avantage léger, pas un gain, donc une compensation modeste. Axf4, comme joué ici, entre dans Axf4+ !, et Cxf4 est la meilleure reprise selon le moteur contre l'échec. exf4 regagne alors le cavalier avec le pion e, en coin près du pion blanc g3 ; Ae4 tente d'échanger la pression, et g6 consolide pour le bond de la dame vers f6."
+      },
+      "notes": {
+        "2": {
+          "1": "Df6 vise le pion f4 et le flanc exposé du roi blanc.",
+          "3": "Rfe8 amène la tour f8 : toutes les pièces noires pointent maintenant vers le camp h2.",
+          "5": "Dg5 attaque le pion g4 qui tient le flanc du roi blanc."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Le fou blanc recule en g2, sans encore aider son roi.",
+          "2": "Dd2 défend le pion f4 pour un instant — la pression de la dame l'emporte.",
+          "4": "Dc3 déplace la dame, mais le pion g4 est le prochain sous attaque."
+        }
       }
     },
     "masterclass-kasparov-4": {
       "title": "L’école de Kasparov : le coup de cavalier contre Dunne",
-      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Ici un coup de cavalier — Nc5 — frappe des défenseurs désorganisés.",
+      "intro": "Le roi blanc en g1 ne peut que glisser vers h1 — les pions f2, g2, h2 et la tour f1 l'enferment. Cc5 offre le cavalier au seul fou e3, la dame c7 attendant derrière la case.",
       "steps": [
-        "Nc5 en c5 : un coup de cavalier contre des défenseurs désorganisés près de g1.",
-        "Trouve le coup de cavalier.",
-        "Chaque défenseur a reçu le coup seul : frappe la coordination avant qu’elle se forme."
+        "Seule fuite du roi g1 : h1, derrière les pions f2, g2, h2 ; Cc5 n'est attaqué que par le fou e3, dame c7 et pion d6 derrière.",
+        "Aux Noirs. Plantez le cavalier en c5.",
+        "Le matériel reste égal pendant que les pions noirs martèlent l'aile dame : b5, la tour prend, le fou se développe."
       ],
       "why": {
-        "1": "Nc5 ! Bxc5 : chaque défenseur près de g1 reçoit le coup seul. Frappe la coordination avant qu’elle n’existe."
+        "1": "Cc5 ! offre le cavalier au fou e3, son seul attaquant. Axc5 — meilleure défense du moteur, laissant les Noirs encore vingt centièmes en retard — permet Dxc5, saisissant le centre avec la dame. Le Cd5 blanc plante un cavalier central, mais Cxd5 supprime l'intrus et la reprise Axd5 donne aux Blancs un fou central que les Noirs peuvent supporter. Tb8 développe alors vers la colonne b : verdict honnête, pression égale à matériel égal, pas un gain noir."
+      },
+      "notes": {
+        "2": {
+          "1": "b5 frappe les pions blancs a4 et c4 pendant que la dame reste centrale.",
+          "3": "Txb5 gagne le pion provoqué : la tour atterrit en visant b2.",
+          "5": "Ae6 développe le fou sombre vers le centre."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Td2 défend passivement depuis d1 — il ne bloque rien d'important.",
+          "2": "axb5 accepte le défi de pions — et perd le pion face à la tour.",
+          "4": "b3 avance le pion blanc de l'aile dame en espérant que la pression se dissolve — ce n'est pas le cas."
+        }
       }
     },
     "masterclass-kasparov-5": {
       "title": "L’école de Kasparov : le coup de cavalier contre Rogers",
-      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Ici un coup de cavalier — Ncd5 — frappe des défenseurs désorganisés.",
+      "intro": "Le roi noir en g8 n'a que la fuite h8 derrière les pions f7, g7 et h7. Cd5 plante le cavalier là où seul le fou e6 le conteste, tandis que le pion e4, le fou b3 et le cavalier e3 gardent tous la case.",
       "steps": [
-        "Ncd5 en d5 : un coup de cavalier contre des défenseurs désorganisés près de g8.",
-        "Trouve le coup de cavalier.",
-        "Chaque défenseur a reçu le coup seul : frappe la coordination avant qu’elle se forme."
+        "Cd5 n'est défendu que par le fou e6, tenu par le pion e4, le fou b3 et le cavalier e3 ; seule fuite du roi g8 : h8 derrière ses pions.",
+        "À vous. Amenez le cavalier c3 en d5.",
+        "Regardez la tour venir en d1 et le cavalier raider en c7 pendant que la dame noire ne frappe rien."
       ],
       "why": {
-        "1": "Ncd5 ! Nxb3 : chaque défenseur près de g8 reçoit le coup seul. Frappe la coordination avant qu’elle n’existe."
+        "1": "Cd5 ! occupe l'avant-poste : le fou e6 est son seul contestataire, et Axe6 Axe6 échange vers un fort fou central en e6 pour les Blancs. Refuser par g6 est la meilleure défense du moteur et laisse les Blancs à peine dix centièmes mieux — en pratique, égalité. Cxb3, comme joué ici, prend le fou, mais axb3 reprend et ouvre la colonne a derrière le nouveau pion b3. Après g6, Th1 met le roi à l'abri, et Dd3 soutient le cavalier d5 le long de la colonne en surveillant a6 : pression gagnée gratuitement, sans prétention matérielle."
+      },
+      "notes": {
+        "2": {
+          "1": "Td1 centralise la tour a1 derrière le cavalier d5.",
+          "3": "Kg1 ramène le roi à l'abri — h1 n'était qu'une case d'attente.",
+          "5": "Cc7 raidit la tour a8, le pion a6 et la case e8 : le cavalier d'avant-poste encaisse sa tournée."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Kh8 emmène le roi dans le coin — aucune fuite gagnée, juste de la sûreté.",
+          "2": "Dh4 frappe le pion e4 de loin — Kg1 l'ignore.",
+          "4": "Td8 couvre enfin les raids du cavalier — Cc7 arrive quand même."
+        }
       }
     },
     "masterclass-kasparov-6": {
       "title": "L’école de Kasparov : le coup de cavalier contre Rogers",
-      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Ici un coup de cavalier — Nxd6 — frappe des défenseurs désorganisés.",
+      "intro": "Le pion d6 n'a aucun défenseur, et depuis d6 le cavalier qui le capture couvre f7 près des fuites du roi h8. Cxd6 empoche simplement ce pion — le vrai combat commence un coup plus tard, pour la tour c8.",
       "steps": [
-        "Nxd6 en d6 : un coup de cavalier contre des défenseurs désorganisés près de h8.",
-        "Trouve le coup de cavalier.",
-        "Chaque défenseur a reçu le coup seul : frappe la coordination avant qu’elle se forme."
+        "Le pion d6 n'a aucun défenseur, donc le cavalier c4 le capture gratuitement ; le cavalier d6 attaque f7, couvrant la fuite g8 du roi h8.",
+        "À vous. Capturez le pion d6 sans défense.",
+        "Deux cavaliers harcèlent les fous égarés : Cxf5 d'abord, puis l'autre cavalier se poste en e7."
       ],
       "why": {
-        "1": "Nxd6 ! Bxd1 : chaque défenseur près de h8 reçoit le coup seul. Frappe la coordination avant qu’elle n’existe."
+        "1": "Cxd6 ! gagne le pion pour rien — aucune pièce noire ne défend d6. La meilleure défense Tc6 bloque le cavalier et laisse les Blancs à environ vingt-cinq centièmes, égalité parfaite ; Axd1, comme joué ici, prend la tour d1 mais laisse Cxc8 gagner la tour c8 en retour. Ah5 retraite le fou au lieu de reprendre, Ce7 poste le cavalier attaquant f5 et g8, f3 pousse contre le roi blanc, et gxf3 reprend avec le pion g : les Blancs ressortent avec le pion plein du début de la séquence, plus un second en f4."
+      },
+      "notes": {
+        "2": {
+          "1": "Cxf5 attaque le fou h6 et la dame h4 à la fois.",
+          "3": "Ce7 renforce f5 et vise g8, où le roi noir ne peut toujours pas s'installer.",
+          "5": "Kg1 sort de la portée de la dame sur la colonne h avant que les cavaliers finissent."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Ag7 tente de s'abriter derrière le roi — le cavalier prend simplement en f5.",
+          "2": "Dh3 se lance contre le roi blanc — elle ne gagne aucun pion et perd du temps.",
+          "4": "Af6 se développe vers les cavaliers e7 et f5 — les deux restent défendus et postés."
+        }
       }
     },
     "masterclass-kasparov-7": {
       "title": "L’école de Kasparov : la percée de pion contre Sendur",
-      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Ici une percée de pion — f5 — frappe des défenseurs désorganisés.",
+      "intro": "Le cavalier noir en c7 siège près de la tour a8 soutenant le pion e6, tandis que le roi g8 se cache derrière les pions f7, g7 et h7 avec h8, g7 et f8 comme fuites. f5 attaque le pion g6 gardant ce roi, le fou g4 derrière la percée.",
       "steps": [
-        "f5 en f5 : une percée de pion contre des défenseurs désorganisés près de g8.",
-        "Trouve la percée de pion.",
-        "Chaque défenseur a reçu le coup seul : frappe la coordination avant qu’elle se forme."
+        "f5 n'est frappé que par le pion g6, gardé par le fou g4 ; fxg6 déchire la couverture du roi g8, fuites h8, g7, f8 derrière son mur de pions.",
+        "À vous. Percée avec le pion f en f5.",
+        "Les Blancs font rouler le pion h contre la couverture g6 déchirée pendant que la tour d7 sonde le septième rang."
       ],
       "why": {
-        "1": "f5 ! Bxc7 : chaque défenseur près de g8 reçoit le coup seul. Frappe la coordination avant qu’elle n’existe."
+        "1": "f5 ! menace fxg6, arrachant le pion g6 de la couverture du roi g8. Axc7 — meilleure défense noire, laissant les Blancs encore environ cent cinquante-cinq centièmes mieux — prend le cavalier en contre-jeu. fxg6 ouvre néanmoins la diagonale du fou c1, la reprise fxg6 avec le pion f entre dans Ah6 visant f8 et g7, Ae5 bloque vers le flanc du roi, et Td1 centralise sur la colonne d : les Blancs ont échangé le cavalier contre un flanc roi détruit et un net avantage."
+      },
+      "notes": {
+        "2": {
+          "1": "Td7 monte au septième, attaquant b7 et la case f7 que le roi ne garde plus.",
+          "3": "h4 prépare h5 contre g6 — l'orage de pions reprend, la tour déjà dedans.",
+          "5": "h5 frappe le pion g6 : le pion de couverture doit bouger ou tomber."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Te8 défend la dernière rangée passivement — Td7 arrive quand même.",
+          "2": "Ad6 bloque près du pion e6 et vise h2 — h4 l'ignore.",
+          "4": "a5 est un geste à l'aile dame pendant que l'attaque se construit sur l'autre aile."
+        }
       }
     },
     "masterclass-kasparov-8": {
-      "title": "L’école de Kasparov : le coup de tour contre Sendur",
-      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Ici un coup de tour — Rad1 — frappe des défenseurs désorganisés.",
+      "title": "L'école de Kasparov : l'offre d'échange de tours contre Sendur",
+      "intro": "De la même partie, le fou h6 couvre f8 et g7, ne laissant au roi g8 que la fuite h8. Td1 offre maintenant un échange de tours en d1, où seule la tour d8 défend — la tour f1 attend derrière l'offre.",
       "steps": [
-        "Rad1 en d1 : un coup de tour contre des défenseurs désorganisés près de g8.",
-        "Trouve le coup de tour.",
-        "Chaque défenseur a reçu le coup seul : frappe la coordination avant qu’elle se forme."
+        "Le fou h6 couvre f8 et g7, ne laissant au roi g8 que h8 ; Td1 offert là où la tour d8 seule garde d1, tour f1 derrière.",
+        "À vous. Offrez l'échange de tours en d1.",
+        "Le coin e6 arrache les fous au roi g8 : Axe6, échec, et la tour en f7 ensuite."
       ],
       "why": {
-        "1": "Rad1 ! Rxd1 : chaque défenseur près de g8 reçoit le coup seul. Frappe la coordination avant qu’elle n’existe."
+        "1": "Td1 ! offre l'échange sur la seule case que la tour d8 garde. Refuser par Te8 est la meilleure défense noire et laisse les Blancs encore environ deux cent cinquante centièmes mieux, quand Td7 atterrit au septième. Txd1, comme joué ici, permet Txd1, échangeant les tours mais laissant le fou h6 et le coin e6 face au roi g8. Ad6 se place près de ce coin, et Tf1 ramène la tour sur la colonne f visant f7 : la ligne de refus est meilleure pour les Blancs, la capture jouée bien pire — environ sept cents centièmes à la fin."
+      },
+      "notes": {
+        "2": {
+          "1": "Axe6+ supprime le fou intrus avec échec — le roi g8 est poussé en h8.",
+          "3": "c3 libère d2 et prépare b4 contre l'aile dame noire.",
+          "5": "g4 s'étend devant le roi et prépare g5."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Axe6 prend le pion coin — les Blancs reprennent avec échec.",
+          "2": "Kh8 se cache dans le coin pendant que Tf1 vise ensuite f7.",
+          "4": "Te8 se déplace passivement derrière le roi — l'expansion blanche continue quand même."
+        }
       }
     },
     "masterclass-kasparov-9": {
       "title": "L’école de Kasparov : le coup de fou contre Panchenko",
-      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Ici un coup de fou — Be4 — frappe des défenseurs désorganisés.",
+      "intro": "Le roi noir en e8 peut encore roquer ou aller en f8 ou d8, donc Ae4 n'est pas un schéma de mat. Il offre l'échange des fous en e4 là où le fou c6 seul attaque, le cavalier c3 reprenant derrière — l'échange laisse la colonne d et le centre aux Blancs.",
       "steps": [
-        "Be4 en e4 : un coup de fou contre des défenseurs désorganisés près de e8.",
-        "Trouve le coup de fou.",
-        "Chaque défenseur a reçu le coup seul : frappe la coordination avant qu’elle se forme."
+        "Le roi e8 peut encore fuir en f8, d8 ou roquer ; Ae4 n'est attaqué que par le fou c6, le cavalier c3 reprenant derrière.",
+        "À vous. Offrez l'échange des fous en e4.",
+        "L'égalité continue : le roi va en f8, les pions commencent à rouler, la tour rejoint en f1."
       ],
       "why": {
-        "1": "Be4 ! Bxe4 : chaque défenseur près de e8 reçoit le coup seul. Frappe la coordination avant qu’elle n’existe."
+        "1": "Ae4 ! offre l'échange là où le fou c6 seul attaque. Refuser par Cxe5 est la meilleure défense du moteur et s'évalue à égalité parfaite, donc les Blancs ne gagnent que la colonne d ouverte. Axe4, comme joué ici, permet Cxe4 reprenant au centre, et Cxe5 prend le pion e5 avant que Dd4 frappe ce cavalier et le centre. f6 défend le cavalier, puis Cd6+ plante le cavalier avec échec en frappant f7, b7 et c8 : un pion en moins, les Blancs ont une compensation complète — égalité parfaite, pas davantage."
+      },
+      "notes": {
+        "2": {
+          "1": "g4 prépare g5 contre f6 et h7, commençant le travail de pions des Blancs.",
+          "3": "Thf1 centralise la tour h1 vers f6, le pion qui défendait le voisinage du cavalier e5.",
+          "5": "h4 prépare h5, gardant la partie égale en vie sur l'aile roi."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Kf8 sort de l'échec du cavalier — le roque est mort avec le mouvement du roi.",
+          "2": "h6 arrête g5 pour l'instant et crée une case de fuite.",
+          "4": "Kg8 retourne vers l'abri pendant que les pions blancs continuent d'avancer."
+        }
       }
     },
     "masterclass-kasparov-10": {
       "title": "L’école de Kasparov : le coup de roi contre Panchenko",
-      "intro": "Garry Kasparov jouait aux échecs comme une guerre totale : chaque pièce coordonnée, chaque pion un bélier. Ici le roi lui-même avance — Ke2 — pendant que les défenseurs restent désorganisés.",
+      "intro": "Le roi blanc en d2 est en échec par la dame a5, et ce même roi masque la colonne de la tour d1. Le roi noir en h8 n'a aucun coup — tour g8, tour h7 et cavalier f7 l'enferment, la dame f6 couvrant le cavalier g7. Te2 quitte les deux lignes à la fois.",
       "steps": [
-        "Ke2 en e2 : le roi se centralise — les défenseurs près de h8 restent désorganisés.",
-        "Trouve le coup de roi.",
-        "Chaque défenseur a reçu le coup seul : frappe la coordination avant qu’elle se forme."
+        "Le roi blanc d2 se trouve sur la diagonale de la dame a5 et bloque la tour d1 ; Te2 quitte les deux, démasquant Td7 contre le roi h8 sans fuite.",
+        "À vous. Déplacez le roi en e2 et libérez la tour.",
+        "Nettoyage : la tour donne échec depuis g2, le roi glisse en f1, et h6 pousse le pion passé."
       ],
       "why": {
-        "1": "Ke2 ! Rgxg7 : chaque défenseur près de h8 reçoit le coup seul. Frappe la coordination avant qu’elle n’existe."
+        "1": "Te2 ! quitte la diagonale de la dame a5 et la colonne de la tour d1 en un seul coup. Txg7 prend le cavalier comme joué ici — toute défense perd quand même la dame, le meilleur refus du moteur Da2 laissant les Blancs environ mille quatre cent quatre-vingts centièmes mieux. Td7 atterrit maintenant en attaquant le cavalier f7 au septième, Db6 contre-attaque en vain, et Dxb6 gagne simplement la dame : Txg1 en désespoir prend la tour g1, Dxg1 reprend, et les Blancs gardent dame contre tour et cavalier face à un roi sans issue."
+      },
+      "notes": {
+        "2": {
+          "1": "Db6 attaque le pion b5 et garde le filet de mat serré pendant que la tour donne échec.",
+          "3": "Tf1 sort de l'échec de la tour et attaque cette tour en g2.",
+          "5": "h6 pousse le pion passé h, désormais soutenu par la dame b6."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Tg7 défend vers g1 — la dame s'écarte simplement en b6.",
+          "2": "Tg2+ donne échec par le côté, poussant le roi en f1.",
+          "4": "Tg7 retraite — le pion h blanc roule ensuite quand même."
+        }
       }
     },
     "masterclass-fischer-2": {
-      "title": "L’école de Fischer : le coup clair contre Sharp",
-      "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame. Chaque leçon : le coup que les ordinateurs classent toujours premier, et pourquoi rien d’autre n’était proche.",
+      "title": "Fischer contre Sharp : la dame trouve a3",
+      "intro": "Contre Sharp, la dame de Fischer était profonde en d6 et la tour noire venait d'arriver en d8. Il la retire en a3, vise le pion a6 et prépare Td6.",
       "steps": [
-        "Qa3 en a3 : améliore la pire pièce, sans rien perdre ni s’engager.",
-        "Trouve le coup le plus clair.",
-        "Le coup le plus clair a tout gardé : avantage intact, options ouvertes, rien perdu."
+        "Dame en d6 sur la colonne ouverte de Td1 ; Da3 la sauve, attaque le pion a6 par la colonne a et garde l'invasion Td6 armée.",
+        "Traits aux blancs. Da3 — la dame quitte d6 pour la colonne a ouverte.",
+        "Regardez Td6 revenir — cette fois il prend en f6."
       ],
       "why": {
-        "1": "Qa3 ! h6 : aucune tactique ne gagne encore — améliore la pire pièce en a3, sans rien perdre, toutes options ouvertes."
+        "1": "Da3 ! quitte la colonne de Td1 et vise a6 (a4 et a5 sont vides), refusant de défendre une dame qui avait fait son travail. h6 est la meilleure réplique noire, à égalité avec a5 ; Td6 envahit alors, visant Cc6 et Ad7. Ce8 attaque cette tour, Td2 recule en ordre et Ted1 double derrière. Verdict du moteur : les blancs sont déjà mieux d'environ 2,4 pions — la défense parfaite conserve cet avantage, sans mat forcé annoncé."
+      },
+      "notes": {
+        "2": {
+          "1": "Td6 revient sur la case que Ce8 a quittée, maintenant à hauteur de Cf6 au rang 6.",
+          "3": "La tour prend le cavalier — le pion g7 doit reprendre et desserrer la couverture du roi.",
+          "5": "Ch5 saute à côté du pion g7-f6, visant f6 et la colonne g affaiblie."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Te8 déplace la tour en e8 — une garde lointaine pour Cf6.",
+          "2": "a5 avance en couvrant b4 : Da3 ne peut plus s'échapper en diagonale.",
+          "4": "gxf6 reprend, mais le pion g laisse l'abri du roi ouvert."
+        }
       }
     },
     "masterclass-fischer-3": {
-      "title": "L’école de Fischer : le coup clair contre Sharp",
-      "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame. Chaque leçon : le coup que les ordinateurs classent toujours premier, et pourquoi rien d’autre n’était proche.",
+      "title": "Fischer contre Sharp : Fb3 vise f7",
+      "intro": "Trois coups plus tard dans la même partie contre Sharp, le fou de Fischer se tapit toujours en c2 derrière son pion e4. Fb3 le place sur la longue diagonale vers f7, où Rg8 monte seul la garde.",
       "steps": [
-        "Bb3 en b3 : améliore la pire pièce, sans rien perdre ni s’engager.",
-        "Trouve le coup le plus clair.",
-        "Le coup le plus clair a tout gardé : avantage intact, options ouvertes, rien perdu."
+        "Fou en c2 bouché par le pion e4 ; Fb3 (défendu par Da3 et le pion a2) ouvre la diagonale b3-f7, où f7 n'est gardée que par Rg8.",
+        "Traits aux blancs. Fb3 — le fou prend la diagonale vers f7.",
+        "Regardez tomber le pion f7 — puis le cavalier découvre Fb3."
       ],
       "why": {
-        "1": "Bb3 ! Rc5 : aucune tactique ne gagne encore — améliore la pire pièce en b3, sans rien perdre, toutes options ouvertes."
+        "1": "Fb3 ! vise f7 par c4-d5-e6, cases que les noirs ne peuvent pas bloquer, et le fou est en sécurité — Da3 et le pion a2 couvrent b3, tandis que Cb4 frappe c2, la case qu'il vient de quitter. Tc5 vagabonde ; Ted1 double les tours d'à la place, Dc7 se déplace et Cg5 rejoint le siège de f7 depuis g5. Cc2 sacrifie le cavalier pour détourner Td2 — Txc2 le mange simplement. Le refus du moteur, Cc6, laisse encore les blancs mieux d'environ quatre pions ; la ligne jouée ne fait qu'accroître cet avantage."
+      },
+      "notes": {
+        "2": {
+          "1": "Cxf7 récolte le pion gardé par Fb3 — et protège Rg8 de ce fou pour un coup.",
+          "3": "Ce5 quitte f7 et découvre la diagonale Fb3-g8 : échec par découverte.",
+          "5": "Cf7+ fait échec encore depuis l'ancienne case du pion, le cavalier tournant avec tempo."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Tc8 (depuis d8) range la tour — elle ne peut pas défendre f7.",
+          "2": "Txc2 arrache la tour en c2 — Fb3 la garde, la perte est temporaire.",
+          "4": "Rh8 fuit la diagonale de Fb3 — le même cavalier fera échec depuis f7."
+        }
       }
     },
     "masterclass-fischer-4": {
-      "title": "L’école de Fischer : le coup clair contre Walz",
-      "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame. Chaque leçon : le coup que les ordinateurs classent toujours premier, et pourquoi rien d’autre n’était proche.",
+      "title": "Fischer contre Walz : Dd7 frappe Td3",
+      "intro": "Contre Walz, Fischer avec les noirs fait face au coin blanc en f6 et à la tour exposée en d3. Dd7 attaque cette tour le long de la colonne d ouverte et couvre le cavalier e7 en un coup.",
       "steps": [
-        "Qd7 en d7 : améliore la pire pièce, sans rien perdre ni s’engager.",
-        "Trouve le coup le plus clair.",
-        "Le coup le plus clair a tout gardé : avantage intact, options ouvertes, rien perdu."
+        "Dd7 attaque Td3 le long de la colonne d vide (d4-d6 libres) et couvre Ce7, le cavalier attaqué par le pion blanc f6 ; le pion f7 et Fg7 ne gardent pas e7.",
+        "Traits aux noirs. Dd7 — la dame frappe la tour d3 et couvre e7.",
+        "Regardez c4 verrouiller d3 — puis la tour échange en e1."
       ],
       "why": {
-        "1": "Qd7 ! fxe7 : aucune tactique ne gagne encore — améliore la pire pièce en d7, sans rien perdre, toutes options ouvertes."
+        "1": "Dd7 ! lie Td3 à la colonne d et donne à Ce7 sa seule vraie garde. La meilleure défense, Fe2, laisse les blancs mieux d'environ quatre pions — les noirs sont simplement perdants et doivent sauver la partie. Le joué fxe7 saisit le cavalier ; Dxe7 reprend le pion, le négligent Fg2 débloque alors l'attaque de Td3 sur Fg3 (Ff3 gênait le rang 3), Dd7 renouvelle l'attaque, g5 ne peut pas sauver la tour et Td1 envahit vers une égalité proche. Arc honnête : une position perdue remontée jusqu'à l'égalité grâce aux erreurs blanches, pas une réfutation."
+      },
+      "notes": {
+        "2": {
+          "1": "c4 plante le pion au seuil de d3, refusant à Td1 une case de retour.",
+          "3": "Txe1+ échange les tours avec échec — Kxe1 attire le roi en e1.",
+          "5": "Db5 atterrit, visant le pion b2 le long de la colonne b, position égale."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Kf2 esquive l'invasion de Td1 au rang 1, laissant Te1 à échanger.",
+          "2": "De2 tente de garder e1 — Td1 prend la tour quand même.",
+          "4": "Kxe1 reprend l'envahisseur — échanges faits, matériel égal."
+        }
       }
     },
     "masterclass-fischer-5": {
-      "title": "L’école de Fischer : le coup clair contre Sharp",
-      "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame. Chaque leçon : le coup que les ordinateurs classent toujours premier, et pourquoi rien d’autre n’était proche.",
+      "title": "Fischer contre Sharp : Fc2 échappe à Ca5",
+      "intro": "Dans une partie antérieure contre Sharp, le cavalier noir en a5 vise le fou de Fischer en b3. Fc2 esquive le cavalier, et le pion d blanc est prêt à frapper e5 ensuite.",
       "steps": [
-        "Bc2 en c2 : améliore la pire pièce, sans rien perdre ni s’engager.",
-        "Trouve le coup le plus clair.",
-        "Le coup le plus clair a tout gardé : avantage intact, options ouvertes, rien perdu."
+        "Ca5 attaque Fb3 (le cavalier frappe b3, c4, c6) ; Fc2 sauve le fou, le réoriente derrière le pion e4 vers h7 et libère le pion d4 pour frapper e5.",
+        "Traits aux blancs. Fc2 — le fou sort de la portée de Ca5.",
+        "Regardez Dd6 harceler b8 — le pion c5 reste disparu."
       ],
       "why": {
-        "1": "Bc2 ! c5 : aucune tactique ne gagne encore — améliore la pire pièce en c2, sans rien perdre, toutes options ouvertes."
+        "1": "Fc2 ! échappe à Ca5, dont les autres coups (c4, c6) ne chassent que du vent, et la diagonale du fou vers h7 s'éveille dès que e4 avance. c5 — joué ; h6 est tout aussi bon, les deux laissent les blancs mieux d'environ 1,8 pions — ose dxe5 ; dxe5 reprend, Dd6 envahit en frappant Tb8 par c7 et le pion c5, Cc6 ne peut pas garder c5 et Dxc5 le récolte. Verdict honnête : un pion propre et un avantage stable, sans mat promis."
+      },
+      "notes": {
+        "2": {
+          "1": "Dd6 revient, fixant toujours Tb8 par c7 — le raid du pion n'est pas terminé.",
+          "3": "Dd3 descend en d3, s'alignant sur h7 dès que le pion e4 s'écarte.",
+          "5": "Ch4 saute, visant f5 et maintenant chaque pièce noire clouée à la défense."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "h6 garde g5 — une petite concession pendant que la dame blanche menace.",
+          "2": "Fe7 défend Cf6 et débloque De8 — deux tâches, aucune n'arrête Dd3.",
+          "4": "Dc8 garde enfin Tb8 — les blancs possèdent déjà le pion supplémentaire et le centre."
+        }
       }
     },
     "masterclass-fischer-6": {
-      "title": "L’école de Fischer : le coup clair contre Sharp",
-      "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame. Chaque leçon : le coup que les ordinateurs classent toujours premier, et pourquoi rien d’autre n’était proche.",
+      "title": "Fischer contre Sharp : dxe5 ouvre d6",
+      "intro": "Plus tard dans cette même partie contre Sharp, la poussée c5 noire revendique le centre. dxe5 échange les pions en e5 et libère la case d6 pour l'invasion de la dame blanche.",
       "steps": [
-        "dxe5 en e5 : améliore la pire pièce, sans rien perdre ni s’engager.",
-        "Trouve le coup le plus clair.",
-        "Le coup le plus clair a tout gardé : avantage intact, options ouvertes, rien perdu."
+        "dxe5 échange les pions centraux (e5 gardé par le pion d6 et De8) ; la reprise dxe5 libère d6, invitant Dd6 contre le pion c5 et la diagonale de Tb8.",
+        "Traits aux blancs. dxe5 — échanger les pions, ouvrir la route de la dame vers d6.",
+        "Regardez la dame glisser d3-f3 — f7 reste sous le feu."
       ],
       "why": {
-        "1": "dxe5 ! dxe5 : aucune tactique ne gagne encore — améliore la pire pièce en e5, sans rien perdre, toutes options ouvertes."
+        "1": "dxe5 ! accepte l'échange de pions — dxc5 vaut pareil au moteur (environ 200cp contre 188), aucune magie n'est donc revendiquée pour le choix lui-même. La reprise dxe5 libère d6 : Dd6 atterrit en frappant c5 et Tb8 par c7, Cc6 couvre e5 et non c5, Dxc5 empoche le pion, h6 sonde en vain et Dd6 répète simplement la pression. Le moteur maintient les blancs mieux d'environ deux pions du début à la fin — solidité construite pion par pion, pas une tactique."
+      },
+      "notes": {
+        "2": {
+          "1": "Dd3 change d'angle, visant maintenant h7 par d3-h7 dès que e4 bouge.",
+          "3": "Ch4 vise f5 pendant que l'absence du pion c5 desserre le centre noir.",
+          "5": "Df3 rejoint la batterie de la colonne f derrière Cf3, fixant la couverture de f7."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Fe7 couvre Cf6 depuis d7 — le fou recule pour tenir l'aile roi ensemble.",
+          "2": "Dc8 garde Tb8 et centralise — le pion supplémentaire blanc reste.",
+          "4": "Td8 met la tour b8 en sécurité — le centre est aux blancs pour s'y étendre."
+        }
       }
     },
     "masterclass-fischer-7": {
-      "title": "L’école de Fischer : le coup clair contre Walz",
-      "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame. Chaque leçon : le coup que les ordinateurs classent toujours premier, et pourquoi rien d’autre n’était proche.",
+      "title": "Fischer contre Walz : Dxe7 saisit le coin",
+      "intro": "Un coup plus tard contre Walz, le pion blanc f6 prend en e7 mais atterrit sans défense. Dxe7 récolte le pion-coin — et l'invasion noire sur la colonne d fait le reste.",
       "steps": [
-        "Qxe7 en e7 : améliore la pire pièce, sans rien perdre ni s’engager.",
-        "Trouve le coup le plus clair.",
-        "Le coup le plus clair a tout gardé : avantage intact, options ouvertes, rien perdu."
+        "Pion e7 (depuis f6) gardé par personne — Ce4, Fg3, Te1 (bloquée par Ce4) manquent tous e7 ; Dxe7 le gagne et réattaque Td3 par d7.",
+        "Traits aux noirs. Dxe7 — prenez le pion-coin sans défense.",
+        "Regardez Td1 échanger les tours — puis Dd5 se centralise."
       ],
       "why": {
-        "1": "Qxe7 ! Bg2 : aucune tactique ne gagne encore — améliore la pire pièce en e7, sans rien perdre, toutes options ouvertes."
+        "1": "Dxe7 ! empoche le pion que personne ne garde. La meilleure défense, Fe2, laisse les blancs mieux d'environ trois pions — les noirs sont encore perdants, le sauvetage inachevé. Le joué Fg2 débloque inexplicablement l'attaque de Td3 sur Fg3 (Ff3 bloquait le rang 3) et abandonne e2 ; Dd7 renouvelle l'attaque, g5 ne peut pas sauver la tour, Td1 envahit en frappant Te1, Kf1 s'écarte et Kf8 consolide. Verdict final du moteur : presque égal — le pion a racheté la liberté de la tour, rien de plus."
+      },
+      "notes": {
+        "2": {
+          "1": "Txe1+ encaisse l'invasion en d1 avec échec — le roi doit reprendre.",
+          "3": "Dd5 se centralise, visant Ce4 et la colonne d que les blancs viennent de quitter.",
+          "5": "Ke7 marche au centre, roi actif et position égale."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Ff3 retire le fou en f3 — il ne garde plus rien en e1.",
+          "2": "Kxe1 reprend l'envahisseur — échanges faits, matériel égal.",
+          "4": "Dd2 garde les abords de e1 — trop tard pour garder les tours appariées."
+        }
       }
     },
     "masterclass-fischer-8": {
-      "title": "L’école de Fischer : le coup clair contre Reshevsky",
-      "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame. Chaque leçon : le coup que les ordinateurs classent toujours premier, et pourquoi rien d’autre n’était proche.",
+      "title": "Fischer contre Reshevsky : Fxe4+ attire le cavalier",
+      "intro": "Contre Reshevsky, Fischer avec les noirs repère le fou blanc en e4, gardé seulement par Cg5. Fxe4+ fait échec à Rg2 et attire ce cavalier hors de son poste en un coup.",
       "steps": [
-        "Bxe4+ en e4 : améliore la pire pièce, sans rien perdre ni s’engager.",
-        "Trouve le coup le plus clair.",
-        "Le coup le plus clair a tout gardé : avantage intact, options ouvertes, rien perdu."
+        "Fxe4+ fait échec à Rg2 le long de e4-f3-g2 ; le seul défenseur du fou e4 est Cg5, et la reprise Cxe4 ouvre Cxd4xb5 contre Cb5 (pion a6 seul).",
+        "Traits aux noirs. Fxe4+ — échec, et attirez Cg5 hors de sa garde.",
+        "Regardez Cd6 atterrir — puis Tc7+ chasse Kf6."
       ],
       "why": {
-        "1": "Bxe4+ ! Nxe4 : aucune tactique ne gagne encore — améliore la pire pièce en e4, sans rien perdre, toutes options ouvertes."
+        "1": "Fxe4+ ! est une logique forcée, pas un espoir : les coups de roi (Rh2, Rh3) perdent environ sept pions face à Cxb5 de toute façon. Cxe4 reprend le fou, Cxb5 récolte le cavalier que le pion a6 ne pourra pas sauver longtemps — même axb5 perd la même tour après Cf6+ — Cf6+ fait échec à Rg8 (le cavalier en f6 frappe g8 et h7) forçant Kf7 au grand air, Cxe8 gagne la tour et Txe8 reprend le cavalier. Verdict du moteur : les noirs sont mieux d'environ 1,6 pions du début à la fin — une récolte tactique propre, honnêtement évaluée, sans mat annoncé."
+      },
+      "notes": {
+        "2": {
+          "1": "Cd6 plante le cavalier survivant au centre, frappant b7, f7 et e8.",
+          "3": "Kf6 sort du rang de Tc7 — le roi rejoint le combat au centre.",
+          "5": "a5 avance, fixant b4 et empêchant tout raid de cavalier de revenir."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "a4 sonde — les tours blanches ne peuvent pas arrêter la tournée du cavalier.",
+          "2": "Tc7+ fait échec le long du rang 7 — un tempo qui ne fait que retarder Kf6.",
+          "4": "Tec1 consolide une tour — le cavalier et les pions noirs restent plus sains."
+        }
       }
     },
     "masterclass-fischer-9": {
-      "title": "L’école de Fischer : le coup clair contre Reshevsky",
-      "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame. Chaque leçon : le coup que les ordinateurs classent toujours premier, et pourquoi rien d’autre n’était proche.",
+      "title": "Fischer contre Reshevsky : Cxb5 gagne la tour",
+      "intro": "Reshevsky fait ensuite face à la même paire de cavaliers de l'autre côté : Cd4 vise Cb5, gardé seulement par le pion a6. Cxb5 gagne le cavalier — et Cf6+ gagne la tour derrière.",
       "steps": [
-        "Nxb5 en b5 : améliore la pire pièce, sans rien perdre ni s’engager.",
-        "Trouve le coup le plus clair.",
-        "Le coup le plus clair a tout gardé : avantage intact, options ouvertes, rien perdu."
+        "Cb5 n'est gardé que par le pion a6 ; Cxb5 le gagne, et Ce4-f6+ (le cavalier frappe Rg8) force Kf7 pour que Cxe8 prenne Te8 — axb5 ne peut pas arrêter les deux.",
+        "Traits aux noirs. Cxb5 — prenez le cavalier que le pion a6 garde seul.",
+        "Regardez Tc7+ encore — roi en f6, puis Ce4 revient."
       ],
       "why": {
-        "1": "Nxb5 ! Nf6+ : aucune tactique ne gagne encore — améliore la pire pièce en b5, sans rien perdre, toutes options ouvertes."
+        "1": "Cxb5 ! encaisse le prix de Cd4 : la reprise axb5 ne fait que libérer Ce4 pour faire échec. Cf6+ frappe Rg8 depuis f6, Kf7 avance sur le chemin de Cxe8, Cxe8 récolte Te8, Txe8 reprend le cavalier, a4 ne peut pas rouvrir la plaie et Cd6 plante le survivant au centre. Verdict du moteur : les noirs mieux d'environ 1,7 pions du début à la fin — réel, stable, sans mat forcé annoncé."
+      },
+      "notes": {
+        "2": {
+          "1": "Kf6 répond à Tc7+ en marchant en avant — l'échec de tour ne gagne rien de durable aux blancs.",
+          "3": "a5 avance en couvrant b4 pour que le cavalier d6 garde ses cases de retraite.",
+          "5": "Ce4 revient sur son ancien trône e4, frappant c3, g3 et f2 autour de Rg2."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Tc7+ fait échec le long de la septième — le roi marche simplement en f6.",
+          "2": "Tec1 double les tours sur la colonne c — l'avant-poste du cavalier noir compte davantage.",
+          "4": "T1c6 lève la tour — Ce4 atterrit quand même avec tempo au coup suivant."
+        }
       }
     },
     "masterclass-carlsen-2": {
-      "title": "L’école de Carlsen : fermer contre Fant",
-      "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Chaque leçon : le moment où la pression devient achèvement.",
+      "title": "Carlsen contre Fant : Cxe6+ place la dame en e6",
+      "intro": "Contre Fant, le cavalier blanc vise le fou de e6, gardé seulement par la dame de d7. Cxe6+ gagne ce fou avec échec et attire la dame en e6, où la tour de e1 surveille déjà.",
       "steps": [
-        "Nxe6+ en e6 convertit : dépense l’avantage à chaud par des coups forcés.",
-        "Trouve le coup de conversion.",
-        "D’abord les coups forcés, ensuite les calmes : l’avantage à chaud est dépensé, la résistance est finie."
+        "Roi en f8, fou en e6 tenu seulement par la dame en d7 ; l’échec de cavalier fait de e6 la case à défendre deux fois.",
+        "Aux Blancs : le cavalier prend le fou de e6 avec échec.",
+        "Regardez la tour de e1 donner échec sur la colonne e, dame de e2 à l’appui."
       ],
       "why": {
-        "1": "Nxe6+ ! Qxe6 : coups forcés tant que l’avantage est chaud — échecs et captures d’abord, coups calmes ensuite, la résistance tombe."
+        "1": "Cxe6+ ! Dxe6 prend le cavalier, mais Ah6+ ! est l’idée : l’échec depuis h6 chasse le roi en f7, la case qui garde la dame en e6. Rg8, Re8, Rxh6 et la tour g4-g7 laissent tous Texe6 gagner la dame, et Re7 permet Texe6+ avec tempo d’échec. Texe6 Rxe6 est alors forcé, et Af4 retire le fou de la tour de h8, protégé par la dame de f3 et le pion de g3, regardant e5 autour du roi abandonné. Refuser la prise par le roi en f7 ne perd que le fou proprement, le cavalier recule en f4 ; la prise jouée perd la dame contre la tour."
+      },
+      "notes": {
+        "2": {
+          "1": "Te1+ donne échec sur la colonne e ouverte ; le roi en e6 doit reculer en f7.",
+          "3": "De2 soutient la tour de e1 et couvre e5, la case d’invasion du cavalier.",
+          "5": "dxe5 prend le cavalier envahisseur ; le pion de e5 est gardé par la dame de e2 et le fou de f4."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Td8 amène la tour de h8 en d8, sans rien garder en e6.",
+          "2": "Rf7 recule : l’échec sur la colonne e interdit de rester en e6.",
+          "4": "Ce5 envahit et frappe à la fois la dame de e2, la tour de g4 et le fou de f4."
+        }
       }
     },
     "masterclass-carlsen-3": {
-      "title": "L’école de Carlsen : fermer contre Fant",
-      "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Chaque leçon : le moment où la pression devient achèvement.",
+      "title": "Carlsen contre Fant : Texe6 encaisse la dame en e6",
+      "intro": "Deux coups plus tard dans la même partie contre Fant, la dame de e6 n’est gardée que par le roi de f7 après Ah6+ Rf7. Texe6 encaisse cette dame, le roi reprend au centre et la colonne e s’ouvre derrière lui.",
       "steps": [
-        "Rxe6 en e6 convertit : dépense l’avantage à chaud par des coups forcés.",
-        "Trouve le coup de conversion.",
-        "D’abord les coups forcés, ensuite les calmes : l’avantage à chaud est dépensé, la résistance est finie."
+        "Le roi en f7 garde seul la dame en e6 ; prenez-la, le roi reprend au centre et l’échec sur la colonne e ne laisse que f7 et d7.",
+        "La tour de e1 prend la dame de e6 : le roi de f7 est sa seul garde.",
+        "Regardez De6+ chasser le roi, puis ramasser le pion de f6."
       ],
       "why": {
-        "1": "Rxe6 ! Kxe6 : coups forcés tant que l’avantage est chaud — échecs et captures d’abord, coups calmes ensuite, la résistance tombe."
+        "1": "Texe6 ! gagne la dame : le roi de f7 est le seul défenseur de e6, donc Rxe6 est forcé ou la tour s’échappe avec la dame gagnée. Af4 retire ensuite le fou de h6, où la tour de h8 le frappe, en f4 protégé par la dame de f3 et le pion de g3 ; le fou de f4 regarde e5 et d6 autour du roi en e6. Ce7 ne bloque rien : Te1+ donne échec sur la colonne e désormais ouverte et ne laisse au roi que f7 ou d7, et Rd7 marche vers l’ouest dans la partie. De3 achève le filet : la dame de f3 en e3 soutient la tour de e1 et le fou de f4, donc Tg4xf4 perd contre Dxe7+, et la dame en e3 regarde e6 derrière le roi."
+      },
+      "notes": {
+        "2": {
+          "1": "De6+ donne échec au roi en d7, dame défendue par la tour de e1 sur la colonne e.",
+          "3": "Dxf6 prend le pion derrière lequel le roi se cachait ; la dame en f6 frappe aussi la tour de g7.",
+          "5": "Dd6+ donne échec encore, dame gardée par le fou de f4 sur la diagonale."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Tg7 raid avec la tour de g4, vise le pion de g3 et perd quand même le pion de f6.",
+          "2": "Rd8 recule hors de la diagonale de la dame de e6 : les échecs continuent.",
+          "4": "Thh7 amène la tour de h8 en h7, doublant les tours au septième rang trop tard."
+        }
       }
     },
     "masterclass-carlsen-4": {
-      "title": "L’école de Carlsen : fermer contre Johansen",
-      "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Chaque leçon : le moment où la pression devient achèvement.",
+      "title": "Carlsen contre Johansen : Fxf7 attire la dame en f7",
+      "intro": "Contre Johansen, le cavalier de f7 est tenu par la dame de c7 et le roi de g7, et le fou de c4 peut l’atteindre. Fxf7 échange fou contre cavalier et tire la dame noire en f7, devant son propre roi.",
       "steps": [
-        "Bxf7 en f7 convertit : dépense l’avantage à chaud par des coups forcés.",
-        "Trouve le coup de conversion.",
-        "D’abord les coups forcés, ensuite les calmes : l’avantage à chaud est dépensé, la résistance est finie."
+        "Cavalier en f7 gardé par la dame en c7 et le roi en g7 ; la prise du fou attire la dame en f7 et relâche la couverture de pions du roi.",
+        "Le fou de c4 prend le cavalier de f7, gardé par dame et roi.",
+        "Regardez la tour de f1 rejoindre la dame en f6, le pion prend le fou de f5."
       ],
       "why": {
-        "1": "Bxf7 ! Qxf7 : coups forcés tant que l’avantage est chaud — échecs et captures d’abord, coups calmes ensuite, la résistance tombe."
+        "1": "Fxf7 ! Dxf7 est la meilleure reprise selon le moteur — Rxf7 marche au grand air — et le score honnête n’est que d’environ +2,0 pour les Blancs : fou contre cavalier, la compensation est la dame déplacée en f7 et la couverture f6/g7 relâchée, pas encore un gain forcé. fxe5 prend le pion de e5, le cavalier de f3 garde ce pion, et la reprise f6xe5 libère f6 devant le roi en g7. Cg5 ! frappe alors la dame de f7 depuis g5 ; la dame en fuite Dxa2 prend le pion de a2 par la diagonale libérée par le fou de c4, mais la tour de b1 et le fou de c5 couvrent les sorties a3/b3/b4. Df2 consolide la dame derrière le fou de c5 sur la diagonale f2-c5 et le roi en g1, préparant la tour de d1 en f1 derrière elle — après ...fxe5 la chasse à la dame transforme le +2 en déroute."
+      },
+      "notes": {
+        "2": {
+          "1": "Tf1 centralise la tour de d1 derrière la dame de f2, tour de f1 gardée par dame et roi.",
+          "3": "Df6 attaque le pion de g7 et la case f7, dame défendue par la tour de f1 sur la colonne f.",
+          "5": "exf5 prend le fou de f5 ; le pion de f5 est gardé ensemble par la dame de f6 et la tour de f1."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Cd8 recule le cavalier de c6 en d8, couvrant b7 et f7.",
+          "2": "Rg8 passe le roi de g7 en g8, hors de la pression diagonale de la dame de f6 sur g7.",
+          "4": "Ff5 développe le fou de c8 en f5, le pion de g6 le garde, le pion de e4 l’attaque."
+        }
       }
     },
     "masterclass-carlsen-5": {
-      "title": "L’école de Carlsen : fermer contre Johansen",
-      "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Chaque leçon : le moment où la pression devient achèvement.",
+      "title": "Carlsen contre Johansen : Df2, la dame de a2 n’a nulle part où aller",
+      "intro": "La dame noire en a2 vient de prendre un pion près de la tour de b1, avec le fou de c5 surveillant ses retraites. Df2 défend d’abord ce fou, puis Td5 fait perdre la dame à chaque prise de dame.",
       "steps": [
-        "Qf2 en f2 convertit : dépense l’avantage à chaud par des coups forcés.",
-        "Trouve le coup de conversion.",
-        "D’abord les coups forcés, ensuite les calmes : l’avantage à chaud est dépensé, la résistance est finie."
+        "Dame en a2 piégée près de la tour de b1 et du fou de c5 ; défendez c5 depuis f2, la tour en d5 fait perdre la dame à la prise de dame.",
+        "La dame de a2 est enfermée. Améliorez d’abord la dame en f2.",
+        "Regardez la dame reculer en f2, le pion-pointe atteindre f6."
       ],
       "why": {
-        "1": "Qf2 ! Qc4 : coups forcés tant que l’avantage est chaud — échecs et captures d’abord, coups calmes ensuite, la résistance tombe."
+        "1": "Df2 ! défend le fou de c5 sur la diagonale f2-c5 et couvre le pion de c2 au deuxième rang, de sorte que la dame de a2 utilise la diagonale a2-c4 vers Dc4, attaquant ce fou. Td5 ! défend le fou de c5 une seconde fois depuis d5, couvre les fuites de dame en d4 et d3, et frappe le pion de e5 ; Dxc5 prend le fou sur une case gardée deux fois, Dxc5 reprend la dame noire, et la tour de d5 couvre aussi c5. Tb8 ne défend rien sur c5. Tf1 passe alors la tour de b1 en f1 derrière la dame de f2, gardée par dame et roi en g1, tour de f1 regardant la colonne f vers f7 pendant que la dame gagnée en c5 reste. Depuis +8,6 au départ, pas de compensation à évoquer : la dame noire est simplement perdue contre le fou."
+      },
+      "notes": {
+        "2": {
+          "1": "Df2 recule la dame de c5 en f2, gardée par la tour de f1 et le roi de g1, la dame regardant f7.",
+          "3": "exf5 prend le fou de f5, le pion de f5 gardé par la dame de f2 sur la colonne f.",
+          "5": "f6 enfonce le pion de f5-f6 devant le roi en g8, le pion attaque g7, la dame de f2 garde f6."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Rg8 passe le roi de g7 en g8, laissant le pion de g7 exposé devant lui.",
+          "2": "Ff5 développe le fou de c8 en f5, case frappée par la dame de f2 et le pion de e4 tous deux.",
+          "4": "Tf8 amène la tour de e8 en f8, la tour attaque le pion de f5 sur la colonne f."
+        }
       }
     },
     "masterclass-carlsen-6": {
-      "title": "L’école de Carlsen : fermer contre Johansen",
-      "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Chaque leçon : le moment où la pression devient achèvement.",
+      "title": "Carlsen contre Johansen : Cxe5 gagne le pion, les échecs traquent le roi",
+      "intro": "Le pion de e5 n’a aucun défenseur noir contre le roi de Johansen en e8, et le cavalier de f3 l’attaque tout en frappant la dame de d7. Cxe5 gagne le pion, puis Ah5+ et Cf7+ chassent le roi vers l’ouest en d7.",
       "steps": [
-        "Nxe5 en e5 convertit : dépense l’avantage à chaud par des coups forcés.",
-        "Trouve le coup de conversion.",
-        "D’abord les coups forcés, ensuite les calmes : l’avantage à chaud est dépensé, la résistance est finie."
+        "Roi en e8, le pion de e5 n’a aucun défenseur noir ; le cavalier le prend et attaque la dame de d7, l’échec du fou chasse le roi vers l’ouest.",
+        "Le cavalier de f3 prend le pion de e5, sans défenseur noir.",
+        "Regardez bxc6+ ouvrir la colonne c, le cavalier donner échec depuis e5."
       ],
       "why": {
-        "1": "Nxe5 ! Qc8 : coups forcés tant que l’avantage est chaud — échecs et captures d’abord, coups calmes ensuite, la résistance tombe."
+        "1": "Cxe5 ! gagne proprement le pion de e5 — aucune pièce noire n’attaque e5, le pion de f4 garde le cavalier — et le cavalier en e5 frappe la dame de d7, donc Dc8 recule la dame sur la colonne c. Ah5+ ! donne échec sur h5-e8 ; Rd8 marche vers l’ouest (Rf8 entre dans Cg6+ Fxg6 Fxg6, la reprise du fou échange cavalier contre fou de f5), et Cf7+ donne échec de cavalier pendant que le cavalier en f7 attaque la tour de h8. Rd7 est joué plutôt que Re8, où Cxh8+ est échec découvert du fou — mais Rd7 ne sauve pas l’humeur de la tour : le cavalier en f7 domine h8, ses propres cases de fuite f7 et g6 couvertes par le fou de h5, la dame de c8 couvrant h8 sur le huitième rang si le cavalier prend un jour. c5 ! enfonce donc le pion de c4 en c5, frappe le pion de b6 et allèche ...c6 bxc6+ ouvrant la tour de c1 vers la dame de c8 — la tour de h8 peut attendre, piégée en pleine vue."
+      },
+      "notes": {
+        "2": {
+          "1": "Cg4 amène le cavalier de f2 en g4, frappant e5 et f6, gardé par le pion de h3 et le fou de h5.",
+          "3": "bxc6+ le pion prend en c6 avec échec, le pion de c6 frappe le roi de d7 et ouvre la tour de c1 vers la dame de c8.",
+          "5": "Cge5+ le cavalier de g4 en e5 donne échec au roi de d7, cavalier gardé par le pion de f4 et le cavalier de f7."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "c6 bloque le coin, le pion de c7 en c6 frappe le pion de b5, gardé par le cavalier de a5 et la dame de c8.",
+          "2": "Ff6 développe le fou de e7 en f6, le fou frappe le cavalier de g4, le pion de g7 garde le fou.",
+          "4": "bxc6 le pion de b7 reprend, le pion en c6 frappe maintenant b5 et d5."
+        }
       }
     },
     "masterclass-carlsen-7": {
-      "title": "L’école de Carlsen : fermer contre Johansen",
-      "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Chaque leçon : le moment où la pression devient achèvement.",
+      "title": "Carlsen contre Johansen : Txa4 gagne le pion, les dames s’échangent",
+      "intro": "La dame de b3 a envahi trop loin contre Johansen, le pion de a4 est libre, et la tour de a1 l’atteint sur la colonne a. Txa4 gagne le pion et couvre les fuites de la dame de b3 en a3/b4, forçant l’échange des dames en d1.",
       "steps": [
-        "Rxa4 en a4 convertit : dépense l’avantage à chaud par des coups forcés.",
-        "Trouve le coup de conversion.",
-        "D’abord les coups forcés, ensuite les calmes : l’avantage à chaud est dépensé, la résistance est finie."
+        "Dame en b3 et pion en a4 pendent tous deux près de la tour de a1 ; la tour prend le pion, les fuites de la dame en a3 et b4 couvertes par cette tour.",
+        "La tour de a1 prend le pion de a4 avant que la dame de b3 ne s’échappe.",
+        "Regardez le pion reprendre en f5, le cavalier passer de d2 en f3."
       ],
       "why": {
-        "1": "Rxa4 ! Qxd1 : coups forcés tant que l’avantage est chaud — échecs et captures d’abord, coups calmes ensuite, la résistance tombe."
+        "1": "Txa4 ! gagne le pion de a4, dont le seul défenseur est la dame de b3, et la tour de a4 couvre aussitôt les fuites de la dame en a3 sur la colonne a et en b4 sur le quatrième rang. Dxd1 est le meilleur essai noir, la dame prend la dame de d1 défendue par la tour de f1 sur le premier rang et le fou de h5 sur la diagonale h5-d1 ; Fxd1 reprend la dame avec le fou, les dames sortent et les Blancs gardent la tour du pion en a4 regardant le cavalier de a5. b6 défend ce cavalier avec le pion de b7 en b6, donc Fg4 ! repositionne le fou de d1 en g4 frappant le fou de f5 sur la diagonale g4-f5. Tf8 défend le fou de f5 sur la colonne f, et Fxf5 échange les fous dans une structure gagnée avec un pion de plus : le pion e6xf5 ouvre ensuite e6 pour la tournée du cavalier à venir, dames parties, tour de a4 et pion de c4 décidant."
+      },
+      "notes": {
+        "2": {
+          "1": "Cd2 recule le cavalier de e4 en d2, le cavalier frappant f3, b3 et f1.",
+          "3": "Cf3 développe le cavalier de d2 en f3, cavalier gardé par la tour de f1 et le pion de g2.",
+          "5": "Rh1 passe le roi de g1 dans le coin h1, hors de la ligne g de la tour de g8."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "exf5 le pion de e6 prend le fou en retour, le pion de f5 gardé par la tour de f8 sur la colonne f.",
+          "2": "Rd7 centralise le roi de c8 en d7, le roi frappant e6 et e7.",
+          "4": "Tg8 amène la tour de f8 en g8, la tour regardant le pion de g2 sur la colonne g."
+        }
       }
     },
     "masterclass-carlsen-8": {
-      "title": "L’école de Carlsen : fermer contre Flaata",
-      "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Chaque leçon : le moment où la pression devient achèvement.",
+      "title": "Carlsen contre Flaata : Cxf7 gagne l’échange",
+      "intro": "La tour de f7 est gardée par la dame de f5 et le roi de g8 contre Flaata, mais le cavalier de g5 l’atteint. Cxf7 gagne l’échange parce que la reprise du roi entre dans les tours de la colonne d et le coin du pion de d5.",
       "steps": [
-        "Nxf7 en f7 convertit : dépense l’avantage à chaud par des coups forcés.",
-        "Trouve le coup de conversion.",
-        "D’abord les coups forcés, ensuite les calmes : l’avantage à chaud est dépensé, la résistance est finie."
+        "Tour en f7 gardée par la dame en f5 et le roi en g8 ; la prise du cavalier gagne l’échange, la reprise du roi entre dans les tours de la colonne d.",
+        "Le cavalier de g5 prend la tour de f7, tenue par dame et roi.",
+        "Regardez les tours se doubler sur la colonne d, la dame prendre le pion de e5."
       ],
       "why": {
-        "1": "Nxf7 ! Qxf7 : coups forcés tant que l’avantage est chaud — échecs et captures d’abord, coups calmes ensuite, la résistance tombe."
+        "1": "Cxf7 ! Dxf7 est la meilleure reprise — Rxf7 perd encore plus sur la colonne d, le coin d5-d6 frappant c7 — cavalier contre tour, les Blancs un échange net devant avec la dame attirée en f7. Td1 ! centralise la tour de a1 en d1 derrière le pion de d5, la tour de d1 se préparant à doubler sur la colonne d ; Df6 recule la dame de f7 en f6 gardant le pion de g7. Td2 ! double les tours en d2, la tour de d2 soutenant le pion de d5 sur la colonne, et Dd6 bloque cette colonne en d6 tout en frappant le pion de d5. De4 ! la dame de e2 en e4 se centralise, frappant le pion de e5 sur la colonne e et le cavalier de g6 sur la diagonale e4-h7, la dame gardée par le pion de f3 — échange, coin d5 et pression de la dame en e4 sur e5/g6 demeurent."
+      },
+      "notes": {
+        "2": {
+          "1": "Ted1 double la tour de e1 en d1 derrière la tour de d2, les deux tours désormais sur la colonne d.",
+          "3": "Te2 la tour de d2 en e2 soutient la dame de e4, la tour de e2 gardant la case de la dame sur la colonne e.",
+          "5": "Dxe5 la dame prend le pion de e5, gardée par la tour de e2, la dame frappant la dame de d6 en diagonale."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "c6 le pion de c7 en c6 frappe le pion de d5, gardé par la dame de d6 et le pion de b7.",
+          "2": "c5 avance le pion de c6 en c5, le pion frappe d4, la dame de d6 garde le pion de c5.",
+          "4": "Cf8 recule le cavalier de g6 en f8, cavalier gardé par la dame de d6 et le roi de g8."
+        }
       }
     },
     "masterclass-carlsen-9": {
-      "title": "L’école de Carlsen : fermer contre Flaata",
-      "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Chaque leçon : le moment où la pression devient achèvement.",
+      "title": "Carlsen contre Flaata : Dd5+ parque le roi en h8",
+      "intro": "La dame de e4 trouve la diagonale vide d5-g8 contre le roi de Flaata en g8, le pion de d6 tenu seulement par la dame de d7. Dd5+ chasse le roi en h8, Dxd6 gagne ce pion et Db8+ utilise le premier rang.",
       "steps": [
-        "Qd5+ en d5 convertit : dépense l’avantage à chaud par des coups forcés.",
-        "Trouve le coup de conversion.",
-        "D’abord les coups forcés, ensuite les calmes : l’avantage à chaud est dépensé, la résistance est finie."
+        "Le roi en g8 est sur la diagonale d5-g8, f7 vide ; l’échec parque le roi en h8, le pion de d6 tenu seulement par la dame de d7.",
+        "La dame de e4 trouve échec en d5, diagonale vers le roi de g8.",
+        "Regardez la tour de e1 prendre e5, les tours s’échanger, la dame donner échec en d5."
       ],
       "why": {
-        "1": "Qd5+ ! Kh8 : coups forcés tant que l’avantage est chaud — échecs et captures d’abord, coups calmes ensuite, la résistance tombe."
+        "1": "Dd5+ ! donne échec au roi de g8 sur la diagonale vide f7 ; Rh8 est la fuite de la partie (Df7 bloque, De6 attaque la dame de d5, Rf8 marche vers les idées de Td8). Dxd6 ! prend le pion de d6, tenu seulement par la dame de d7, et la dame en d6 attaque désormais la dame de d7 sur la colonne, donc Df7 recule la dame de d7 en f7 défendant f8 et g7. Db8+ ! donne ensuite échec sur le huitième rang au roi en h8, le roi sans fuite — les pions de g7 et h7 le scellent — les blocages Dg8/Df8/De8/Cf8 s’interposent, Cf8 bloque dans la partie avec le cavalier de g6 en f8. Td8 ! la tour de d1 en d8 frappe le cavalier de f8 sur le huitième rang, la tour gardée par la dame de b8 sur ce même rang, le cavalier de f8 piégé : les fuites du cavalier d7/e6/g6/h7 sont toutes couvertes ou prises ensuite par Txf8+, l’échange de tour gagne le cavalier de g6 pendant que la dame de f7 doit surveiller f8."
+      },
+      "notes": {
+        "2": {
+          "1": "Txe5 la tour de e1 prend le pion de e5, la tour gardée par la dame de b8 sur la diagonale.",
+          "3": "Dxe5 la dame de b8 reprend la tour, la dame en e5 frappant maintenant les diagonales vers la dame de f7 et le pion de a2.",
+          "5": "Dd5+ la dame de e5 en d5 donne échec au roi de g8 sur la diagonale, la dame gardée par la tour de d8 sur la colonne d."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Rg8 échappe au coin h8 vers g8, le roi gardé par la case d’arrivée de la dame de f7.",
+          "2": "Txe5 la tour de h5 reprend la tour sur le cinquième rang, la tour en e5 frappée par la dame de b8.",
+          "4": "Dxa2 la dame de f7 prend le pion de a2 sur la longue diagonale, fuyant la dame de e5."
+        }
       }
     },
     "masterclass-carlsen-10": {
-      "title": "L’école de Carlsen : fermer contre Scheffknecht",
-      "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Chaque leçon : le moment où la pression devient achèvement.",
+      "title": "Carlsen contre Scheffknecht : Df6+ chasse le roi, g4 frappe la tour",
+      "intro": "Tard contre Scheffknecht, la dame de f2 regarde le roi de g7 sur la diagonale f6 pendant que la tour de h5 est libre. Df6+ chasse le roi en g8, puis g4 frappe cette tour et le coin en d6 frappe la dame de c7.",
       "steps": [
-        "Qf6+ en f6 convertit : dépense l’avantage à chaud par des coups forcés.",
-        "Trouve le coup de conversion.",
-        "D’abord les coups forcés, ensuite les calmes : l’avantage à chaud est dépensé, la résistance est finie."
+        "Roi en g7 sur la ligne d’échec de la dame en f6, la tour de h5 garde la fuite h6 ; le pion en g4 frappe la tour, le coin en d6 frappe la dame de c7.",
+        "La dame de f2 donne échec en f6 contre le roi de g7.",
+        "Regardez la tour de h3 s’offrir, le roi la prendre, la dame atteindre e7."
       ],
       "why": {
-        "1": "Qf6+ ! Kg8 : coups forcés tant que l’avantage est chaud — échecs et captures d’abord, coups calmes ensuite, la résistance tombe."
+        "1": "Df6+ ! donne échec au roi de g7 sur la diagonale f6-g7 ; Rg8 est la fuite de la partie (Rf8 entre dans le coin d6 brisant la couverture du fou de e8, Rh6 entre dans les idées de Dg5+ frappant la tour de h5). g4 ! le pion de g3 en g4 frappe la tour de h5 — le pion attaque h5 et f5 — Th6 la tour de h5 en h6 bloque la dame de f6 en h6 sur le sixième rang, le pion de g6 protégeant l’arrivée de la tour face à la dame de f6. d6 ! le pion de d5 en d6 s’enfonce devant le roi de g8, le pion frappe la dame de c7 et la case du fou de e7, le pion gardé par la dame de f6 sur le sixième rang, donc Dc8 recule la dame de c7 en c8 hors de l’attaque du pion. Dg5 ! la dame de f6 en g5 frappe alors la tour de h6 sur la diagonale g5-h6 et le pion de g6 sur la colonne ; la fuite de la tour en h6 vers h5 est couverte par le pion de g4, g6 est son propre pion, h7 est son propre pion — tour piégée par la dame et la structure de pions, le pion blanc de d6 et le fou de d3 décident."
+      },
+      "notes": {
+        "2": {
+          "1": "Rxh3 le roi de g2 prend la tour en retour, la tour de h3 était sans défense, le roi de g2 la frappait.",
+          "3": "Ae2 le fou de d3 recule en e2, le fou regarde la diagonale a6, en sécurité en e2.",
+          "5": "De7 la dame de g5 en e7 frappe le fou de d7 et la case e8, la dame gardée par le pion de d6."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Rxh3 la tour de h6 prend le pion de h3 en désespoir, rien ne défend la tour, le roi de g2 frappe h3.",
+          "2": "Ad7 le fou de e8 en d7 attaque le pion de d6, le fou gardé par la dame de c8 sur le huitième rang.",
+          "4": "a4 le pion de a5 en a4 avance, le pion frappe b3, le fou de d7 garde l’arrivée du pion en a4."
+        }
       }
     },
     "masterclass-hikaru-2": {
-      "title": "L’école de Nakamura : échecs rapides contre Eryomenko",
-      "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
+      "title": "L'école de Nakamura : cxd6! et le leurre de tour contre Eryomenko",
+      "intro": "Contre Eryomenko, le pion c5 peut simplement prendre le fou d6, gardé par le seul pion c7. La tour f3 est un appât : le fou e4 la prendra, et le prix se paie en d6 et a7.",
       "steps": [
-        "cxd6 en d6 : le coup forcé contre le roi mal couvert en g8.",
-        "Trouve le coup le plus rapide.",
-        "D’abord les séquences forcées : échecs et captures laissent le roi sans air."
+        "Le fou d6 n'est gardé que par le pion c7 ; le fou e4 vise la tour f3. Prenez d6 d'abord : la tour f3 attire le fou e4 loin.",
+        "Aux Blancs. Le pion c5 prend le fou d6.",
+        "a5 entre dans le fou d2 ; la dame b4-d2 couvre le butin en a5."
       ],
       "why": {
-        "1": "cxd6 ! Bxf3 : en blitz, repère la séquence forcée (échecs, captures, menaces) avant tout autre calcul."
+        "1": "cxd6! gagne le fou d6 — le pion c7 est son seul gardien, et sa reprise plus tard coûte un tempo sur c7. Bxf3 est la meilleure réponse noire, mais le moteur laisse encore +4,2 aux Blancs sur la ligne de refus : le fou e4 prend la tour f3, mais Nxf3 reprend, cxd6 élimine le pion c7 du plateau, et Qb3! attaque le pion b7 pendant que Qa3! menace Qxa7 (la tour a8 garde a7, mais le pion a5 tombera sous le fou d2). Les Blancs sont nettement mieux, sans mat : les deux fous noirs ont disparu et la dame h5 est hors jeu."
+      },
+      "notes": {
+        "2": {
+          "1": "Le fou d2xa5 gagne le pion a5, la dame a3 le couvrant sur la colonne a.",
+          "3": "La dame a3-b4 attaque le pion b7 et maintient la pression côté dame.",
+          "5": "La dame b4-d2 couvre le fou a5 sur la diagonale et revient au centre."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Le pion a7-a5 pousse la cible en avant — droit sous le fou d2.",
+          "2": "La tour d8-c8 traverse pour garder le pion c6 et le premier rang.",
+          "4": "Le pion e6-e5 attaque le pion d4, cherchant du contre-jeu avant la consolidation blanche."
+        }
       }
     },
     "masterclass-hikaru-3": {
-      "title": "L’école de Nakamura : échecs rapides contre Eryomenko",
-      "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
+      "title": "L'école de Nakamura : b3! attaque la tour c4 contre Eryomenko",
+      "intro": "Plus tard dans la même partie contre Eryomenko, le pion b2-b3 frappe la tour installée en c4, au cœur du camp blanc. La fuite la plus active de la tour est un échec en c1 — et la dame blanche marche ensuite vers c7.",
       "steps": [
-        "b3 en b3 : le coup forcé contre le roi mal couvert en g8.",
-        "Trouve le coup le plus rapide.",
-        "D’abord les séquences forcées : échecs et captures laissent le roi sans air."
+        "La tour c4, gardée par le pion d5, est attaquée par b3 ; sa fuite la plus tranchante est Rxc1+, qui échange contre une invasion de dame en c7.",
+        "Aux Blancs. Jouez b3, frappant la tour c4.",
+        "Après Rd8, le fou prend d6 ; le raid de dame noire sur a2 achète un pion, rien de plus."
       ],
       "why": {
-        "1": "b3 ! Rxc1+ : en blitz, repère la séquence forcée (échecs, captures, menaces) avant tout autre calcul."
+        "1": "b3! frappe la tour c4, que le pion d5 garde sans pouvoir la garder active. Rxc1+ est le meilleur refus noir — le moteur donne encore +4,2 aux Blancs — car les retraites permettent Qc7 frappant le pion a7 et la tour d8 à la fois. Qxc1 reprend la tour d'échec, Qc7 envahit (Ra8 doit garder a7), et Qc6! prépare Qxa8 sur la diagonale b7 vide et Qxd6 ensuite. Les Blancs sont nettement mieux : l'échec de dame en b1 ne peut au mieux gagner le pion a2, et la case c7 reste aux Blancs."
+      },
+      "notes": {
+        "2": {
+          "1": "Le fou f4xd6 gagne le pion d6, la dame c6 couvrant la case de prise.",
+          "3": "Le roi g1-h2 quitte le premier rang ; l'échec noir en b1 s'est épuisé.",
+          "5": "La dame c6-c7 renouvelle l'attaque sur la tour d8 et le pion a7 — l'invasion se répète."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La tour a8-d8 revient abriter le pion d6 derrière son propre écran.",
+          "2": "La dame f5-b1 donne échec sur le premier rang — un raid, pas un sauvetage.",
+          "4": "La dame b1xa2 empoche le pion a2 pendant que la dame blanche se recharge en c7."
+        }
       }
     },
     "masterclass-hikaru-4": {
-      "title": "L’école de Nakamura : échecs rapides contre Lepan",
-      "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
+      "title": "L'école de Nakamura : e4! ouvre la longue diagonale contre Lepan",
+      "intro": "Dans cette partie rapide contre Lepan, un pas de pion e5-e4 fait double travail : il frappe le cavalier en f3 et dégage la ligne du fou blanc vers g7.",
       "steps": [
-        "e4 en e4 : le coup forcé contre le roi mal couvert en g1.",
-        "Trouve le coup le plus rapide.",
-        "D’abord les séquences forcées : échecs et captures laissent le roi sans air."
+        "e4 attaque le cavalier f3 et dégage e5 sur la diagonale du fou b2 vers g7. Le roi g8 garde g7, le fou doit donc prendre — exposant la tour f8.",
+        "Aux Noirs. Jouez e5-e4, frappant le cavalier f3.",
+        "Regardez b6-Bb7 viser g2 : la pression est réelle, le verdict reste à peu près égal."
       ],
       "why": {
-        "1": "e4 ! Bxg7 : en blitz, repère la séquence forcée (échecs, captures, menaces) avant tout autre calcul."
+        "1": "e4! frappe le cavalier f3 et vide e5, ouvrant la route du fou b2 vers g7. Bxg7 est la meilleure réponse blanche — Stockfish ne voit que +0,9 pour les Noirs, compensation réelle, pas de gain — car Kxg7 laisse exf3 gagner le cavalier quand même. exf3! prend ce cavalier, Bxf8! le fou blanc prend la tour f8, fxg2! prend le fou g2 sur place, Kxg2 est forcé, et Qxf8 reprend le fou. Le matériel finit égal ; le prix noir est le roi blanc dépouillé en g2, ses deux fous disparus — à peu près égal selon le moteur."
+      },
+      "notes": {
+        "2": {
+          "1": "Le pion b7-b6 libère le fou c8 vers b7, visant le roi g2 sur la longue diagonale.",
+          "3": "Le fou c8-b7 vise le roi g2 sur la diagonale, le pion e4 étant encore au milieu.",
+          "5": "Le pion a7-a5 réclame de l'espace côté dame pendant que la dame blanche sonde le centre."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Le cavalier b1-c3 se développe, surveillant e4 et d5 depuis son poste de garde.",
+          "2": "Le pion f2-f3 frappe le pion e4 — et se place devant le roi g2.",
+          "4": "La dame d1-d4 se centralise, frappant le pion e4 tout proche."
+        }
       }
     },
     "masterclass-hikaru-5": {
-      "title": "L’école de Nakamura : échecs rapides contre Lepan",
-      "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
+      "title": "L'école de Nakamura : exf3! gagne la tour f8 contre Lepan",
+      "intro": "Un coup plus tard dans la partie contre Lepan, le fou blanc est coincé en g7, fixant la tour f8. La prise du pion en f3 décide quelle pièce est sauvée en premier.",
       "steps": [
-        "exf3 en f3 : le coup forcé contre le roi mal couvert en g1.",
-        "Trouve le coup le plus rapide.",
-        "D’abord les séquences forcées : échecs et captures laissent le roi sans air."
+        "Le fou g7 menace la tour f8, gardée par le roi g8 et la dame d8. Prenez d'abord le cavalier f3 — le fou g7 doit prendre la tour avant de reprendre.",
+        "Aux Noirs. Le pion prend le cavalier f3 : exf3.",
+        "Nc6 frappe la dame d4, Qe3 répond — activité oui, avantage non : à peu près égal."
       ],
       "why": {
-        "1": "exf3 ! Bxf8 : en blitz, repère la séquence forcée (échecs, captures, menaces) avant tout autre calcul."
+        "1": "exf3! saisit le cavalier f3 avant tout le reste. Le fou g2 ou le pion e2 pourraient reprendre le pion, mais le fou g7 empoche aussitôt la tour f8, détournant entièrement la réponse blanche de f3. Pourtant, Bxf8 — la défense la plus ferme des Blancs — laisse les Noirs à +0,8 selon le moteur : le pion avance, fxg2! éliminant le fou g2 et menaçant la tour f1, le roi doit répondre en g2, et la dame f8 moissonne le fou isolé. Nf6 libère ensuite le cavalier d7 vers le centre, le monarque blanc exposé en g2. Deux fous contre tour et cavalier : compensation authentique, mais le verdict reste à peu près égal."
+      },
+      "notes": {
+        "2": {
+          "1": "Le cavalier f6-e8 recule pour garder d6, c7 et le devant du roi g8.",
+          "3": "Le cavalier d7-c6 frappe la dame d4 — déplacez la dame ou perdez du temps.",
+          "5": "Le cavalier e8-d8 revient renforcer c6 et surveiller e6 au centre."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La dame d1-d4 prend le centre et frappe le pion e4 tout proche.",
+          "2": "Le pion f2-f3 frappe le pion e4 et libère f2 comme case de fuite du roi g2.",
+          "4": "La dame d4-e3 défend le pion f3 et frappe le pion e4 derrière lui."
+        }
       }
     },
     "masterclass-hikaru-6": {
-      "title": "L’école de Nakamura : échecs rapides contre Krush",
-      "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
+      "title": "L'école de Nakamura : Nd5! chasse le roi de c5 contre Krush",
+      "intro": "46e coup contre Krush, le cavalier blanc en f6 peut atterrir en d5 à côté du roi noir en c5. L'offre semble suicidaire jusqu'à compter la tour d3 comme second gardien.",
       "steps": [
-        "Nd5 en d5 : le coup forcé contre le roi mal couvert en c5.",
-        "Trouve le coup le plus rapide.",
-        "D’abord les séquences forcées : échecs et captures laissent le roi sans air."
+        "Nd5 : la tour d3 et les pions c4/e4 le gardent ; le fou c6 et le roi c5 le frappent. Offrez-le — Rxd5+ reprend avec échec.",
+        "Aux Blancs. Cavalier f6-d5 — offrez-le à côté du roi.",
+        "Après c5 et Rxc5+, le fou reste en b5 : compensation réelle, évaluation à peu près égale."
       ],
       "why": {
-        "1": "Nd5 ! Bxd5 : en blitz, repère la séquence forcée (échecs, captures, menaces) avant tout autre calcul."
+        "1": "Nd5! plante le cavalier là où le fou c6 et le roi c5 peuvent le prendre, la tour d3 et les pions c4/e4 garantissant la reprise. Les refus avec échec comme Ra1+ tiennent l'équilibre — le moteur évalue le meilleur refus parfaitement égal (0,00), compensation, pas un gain. La ligne jouée Bxd5 permet Rxd5+!, chassant le roi c5 vers c6 (deux seuls coups de roi légaux). Bh5! menace Be8+, f6 tente de fermer la diagonale e8-c6 en vidant f7, et Be8+ échoue quand même le long de celle-ci."
+      },
+      "notes": {
+        "2": {
+          "1": "Le pion c4-c5 se coince à côté du roi c6, frappant le pion d6.",
+          "3": "La tour d5xc5 échec mange le pion qui a ouvert la colonne c, avec tempo.",
+          "5": "Le fou e8-b5 vise le pion a4 et le pion a6 de l'autre côté de l'échiquier."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Le roi c6-c7 échappe au rang de la tour c5, toujours encadré par les pions c5 et e5.",
+          "2": "Le pion d6xc5 élimine le coin — et offre à la tour d5 une prise avec échec.",
+          "4": "Le roi c7-d8 recule derrière les pions, la tour c5 raide toujours le cinquième rang."
+        }
       }
     },
     "masterclass-hikaru-7": {
-      "title": "L’école de Nakamura : échecs rapides contre Zemanian",
-      "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
+      "title": "L'école de Nakamura : Bf3! vise la tour a8 contre Zemanian",
+      "intro": "Contre Zemanian, le fou blanc en e2 peut se réactiver en f3, fixant la tour a8 sur la longue diagonale — si le cavalier d4 et le pion e4 cessent de la bloquer.",
       "steps": [
-        "Bf3 en f3 : le coup forcé contre le roi mal couvert en e8.",
-        "Trouve le coup le plus rapide.",
-        "D’abord les séquences forcées : échecs et captures laissent le roi sans air."
+        "Bf3 vise f3-a8 contre la tour a8, bouchée par le pion e4 et le cavalier c6. Échangez le cavalier d4, reprenez, avancez e5 — la diagonale s'ouvre.",
+        "Aux Blancs. Fou e2-f3, visant la tour a8 derrière le cavalier c6.",
+        "La dame prend a8, les Blancs roquent — le gain tour contre fou reste, environ +1,5."
       ],
       "why": {
-        "1": "Bf3 ! Nxd4 : en blitz, repère la séquence forcée (échecs, captures, menaces) avant tout autre calcul."
+        "1": "Bf3! pointe le fou e2 contre la tour a8 sur f3-a8, bouchée aujourd'hui par le pion propre e4 et le cavalier c6. Refuser par b4 est la meilleure défense noire, mais le moteur donne encore +1,5 aux Blancs. La ligne jouée Nxd4 Bxd4 échange le bouchon de cavalier c6 contre le cavalier blanc d4 ; après O-O, e5! vide e4, ouvrant complètement f3-a8 (b7 est vide, c6 évacué). Ne8 ne peut couvrir a8 — le cavalier e8 frappe c7 et d6, pas a8 — donc Bxa8 gagne la tour, et Qxa8 ensuite laisse les Blancs avec une pièce de qualité d'avance, environ +1,5, pas un mat forcé."
+      },
+      "notes": {
+        "2": {
+          "1": "Le roque e1-g1 abrite le roi derrière les pions f2/g2 et libère la tour f1.",
+          "3": "Le cavalier c3-e2 recule devant le pion b4, visant f4 et d4.",
+          "5": "Le fou d4-e3 se place devant le roi g1, couvrant f2 et le centre."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La dame c8xa8 reprend le fou — tour contre fou, les Blancs gardent l'avantage.",
+          "2": "Le pion b5-b4 frappe le cavalier c3, gagnant du temps côté dame sans coût.",
+          "4": "Le fou e7-b5 presse le pion a4 et la case c4."
+        }
       }
     },
     "masterclass-hikaru-8": {
-      "title": "L’école de Nakamura : échecs rapides contre Zemanian",
-      "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
+      "title": "L'école de Nakamura : Bf2! attire le fou h4 contre Zemanian",
+      "intro": "15e coup contre Zemanian, le fou blanc en a8 — le gagnant de la tour au 14e — est coincé par la dame noire en c8. Bf2 paie son prix de fuite avec un échange de fous.",
       "steps": [
-        "Bf2 en f2 : le coup forcé contre le roi mal couvert en g8.",
-        "Trouve le coup le plus rapide.",
-        "D’abord les séquences forcées : échecs et captures laissent le roi sans air."
+        "Le fou a8 est piégé : la dame c8 frappe a8 et couvre b7 et b8. Le fou d4-f2 bloque la ligne d'échec du fou h4 et s'offre à la place.",
+        "Aux Blancs. Fou d4-f2, bloquant le fou h4 et offrant l'échange.",
+        "Échec de la dame en h4, g3 bloque — puis les tours blanches et le pion h prennent le dessus."
       ],
       "why": {
-        "1": "Bf2 ! Bxf2+ : en blitz, repère la séquence forcée (échecs, captures, menaces) avant tout autre calcul."
+        "1": "Bf2! interpose le fou d4 en f2, bloquant la diagonale du fou h4 et offrant un échange que les Noirs doivent accepter : Bxf2+ (le meilleur refus du moteur laisse encore +3,6 aux Blancs) attire le roi, Kxf2 reprend avec tempo, et Qxa8 empoche le fou a8 piégé, le gagnant de la tour. Nd5! plante ensuite le cavalier c3 en d5, frappant le pion c7 et la case e7 pendant que la dame a8 doit reculer en d8 pour garder le fou d7. Qd4 centralise la dame, visant le pion a7 et la case h4 vidée. Les Blancs restent nettement mieux — tour gagnée contre fou, roi centralisé en f2."
+      },
+      "notes": {
+        "2": {
+          "1": "Le pion g2-g3 bloque l'échec de la dame h4 et frappe sa case h4.",
+          "3": "La tour a1-d1 rejoint la colonne d derrière le cavalier d5, prête à doubler.",
+          "5": "Le pion h3-h4 réclame de l'espace côté roi et fixe le pion h5 sur place."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La dame d8-h4 donne échec sur la diagonale dégagée — le roi blanc doit répondre.",
+          "2": "La dame h4-d8 recule, gardant le fou d7 et le pion c7 contre le cavalier d5.",
+          "4": "Le pion h6-h5 réclame de l'espace côté roi, visant g4 pour le fou."
+        }
       }
     },
     "masterclass-hikaru-9": {
-      "title": "L’école de Nakamura : échecs rapides contre Sedgwick",
-      "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
+      "title": "L'école de Nakamura : Qe3! échange les dames vers les cavaliers profonds contre Sedgwick",
+      "intro": "Contre Sedgwick, la dame noire en b6 peut s'offrir en e3 à la dame blanche en h3 — le cavalier f5 garantit la reprise qui garde le cavalier c2 vivant en profondeur.",
       "steps": [
-        "Qe3 en e3 : le coup forcé contre le roi mal couvert en h1.",
-        "Trouve le coup le plus rapide.",
-        "D’abord les séquences forcées : échecs et captures laissent le roi sans air."
+        "Qe3 frappe Qh3 sur la troisième rangée ; Qh3 garde e3, le cavalier f5 le garde aussi. Échangez les dames : Nf5xe3 garde le cavalier c2 profond.",
+        "Aux Noirs. Dame b6-e3 — offrez l'échange sur la troisième rangée.",
+        "Rb4 frappe le cavalier b5, Kd7 couvre e6 — les cavaliers profonds restent, verdict à peu près égal."
       ],
       "why": {
-        "1": "Qe3 ! Qxe3 : en blitz, repère la séquence forcée (échecs, captures, menaces) avant tout autre calcul."
+        "1": "Qe3! offre les dames en e3 : Qh3 garde la case, mais Nf5xe3 reprend, et le cavalier c2 survit intact au fond du camp blanc. Qxe3 est la meilleure réponse blanche — le moteur évalue ce refus à seulement +0,2 pour les Noirs, compensation réelle mais à peu près égal. Rf3 frappe le cavalier e3, donc Rd2! amène la tour d8-d2 frapper le pion f2 et soutenir le centre ; après Nge4 (cavalier g5-e4 fourchant tour f3 et cavalier c3), Rd4! la tour attaque ce cavalier aussitôt, forçant Ng5 dans la suite. Les Noirs finissent avec un pion d'avance au plus — activité, pas un gain."
+      },
+      "notes": {
+        "2": {
+          "1": "Le pion h7-h6 chasse le cavalier g5 et ouvre au roi e8 le chemin vers d7.",
+          "3": "La tour d4-b4 frappe le cavalier b5 sur la colonne et vise le pion b2 en dessous.",
+          "5": "Le roi e8-d7 confronte le cavalier e6 et libère l'ancienne case d8 pour la tour."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Le cavalier e4-g5 recule devant le coup de la tour d4, visant f7 et h7.",
+          "2": "Le cavalier c3-b5 fourche le pion a7 et la tour d4 — Rb4 répond en frappant le cavalier.",
+          "4": "Le cavalier g5-e6 atterrit profondément, visant c7 et d8."
+        }
       }
     },
     "masterclass-hikaru-10": {
-      "title": "L’école de Nakamura : échecs rapides contre Rajlich",
-      "intro": "Hikaru Nakamura est l’esprit échiquéen le plus rapide du monde — bullet et blitz à vitesse inhumaine avec une précision quasi moteur. Chaque leçon : un vrai moment d’échecs rapides et le schéma forcé qui l’a gagné.",
+      "title": "L'école de Nakamura : Nd5! offre le cavalier en d5 contre Rajlich",
+      "intro": "Contre Rajlich, le cavalier c3 peut sauter en d5 devant le fou e6 et le cavalier f6. La dame d2 et le pion e4 soutiennent l'offre, si bien que la prise n'aide que les Blancs.",
       "steps": [
-        "Nd5 en d5 : le coup forcé contre le roi mal couvert en e8.",
-        "Trouve le coup le plus rapide.",
-        "D’abord les séquences forcées : échecs et captures laissent le roi sans air."
+        "Nd5 est gardé par Qd2 et le pion e4 ; le fou e6 et le cavalier f6 le frappent. Offrez-le — exd5 ouvre le fou e3 vers b6.",
+        "Aux Blancs. Cavalier c3-d5, juste devant le fou e6.",
+        "Les cavaliers grouillent sur d5 et b6, le fou e3 raid b6, puis Bxa6 empoche un pion."
       ],
       "why": {
-        "1": "Nd5 ! Bxd5 : en blitz, repère la séquence forcée (échecs, captures, menaces) avant tout autre calcul."
+        "1": "Nd5! offre le cavalier c3 sur une case frappée par le fou e6 et le cavalier f6 mais gardée par la dame d2 et le pion e4. Bxd5 est le meilleur refus noir (moteur : +1,7 aux Blancs), et exd5 reprend — le pion e4-d5 attaque maintenant c6 et, en vidant e4, ouvre la diagonale du fou e3 vers b6. Les cavaliers noirs doivent dépenser des tempi à reprendre autour de d5 et b6 pendant que la dame blanche prend le pion b4 : un pion net, nettement mieux, sans mat promis."
+      },
+      "notes": {
+        "2": {
+          "1": "La dame d2xb4 gagne le pion b4, la case vidée par le cavalier c3 ouvrant la diagonale.",
+          "3": "Le fou e3xb6 prend le cavalier b6 sur la diagonale ouverte par exd5.",
+          "5": "Le fou f1-a6 empoche le pion a6, le second fou raidant pendant que les cavaliers reprennent."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Le cavalier d7-b6 frappe le pion d5 depuis le flanc, le cavalier b3 veillant.",
+          "2": "Le cavalier f6xd5 mange le pion — le fou e3xb6 suit aussitôt.",
+          "4": "Le cavalier d5xb6 reprend le fou — le fou f1-a6 est le suivant en ligne."
+        }
       }
     },
     "masterclass-sindarov-2": {
-      "title": "L’école de Sindarov : l’attaque sans peur contre Firouzja",
-      "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
+      "title": "L'école de Sindarov : le pion gratuit en a2 et la liquidation en d4 contre Firouzja",
+      "intro": "Contre Firouzja, les Noirs empochent d'abord le pion indéfendu en a2. Les cavaliers centraux se liquident ensuite en d4, la tour en a2 couvre …a5, et le roi noir marche en e7.",
       "steps": [
-        "Rxa2 en a2 vise le roi en f1, à court de défenseurs.",
-        "Vise l’abri : trouve le coup.",
-        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
+        "Le pion en a2 n'a aucun défenseur blanc, et le cavalier en d4 n'est gardé que par le pion en c5 contre Cf5 et Td3.",
+        "Les Noirs jouent. Tour prend en a2.",
+        "Regardez : Td5-a5 défend le fou en a4, le fou noir fait le tour e3-b6."
       ],
       "why": {
-        "1": "Rxa2 ! Nxd4 : vise l’abri du roi en f1, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
+        "1": "Txa2! gagne le pion que personne ne défend. Cxd4 prend le cavalier, donc cxd4 reprend avec le pion c ; Txd4 prend ce pion et annule le gain de a2 en matériel. a5! avance ensuite, gardé sur la colonne a par la tour en a2, Fd1 défend la tour arrivée en d4, et Re7 centralise le roi vers le pion d6. Verdict du moteur : à peu près égal — les Noirs ont échangé le pion c contre a2 et gagné de l'activité, pas un pion durable."
+      },
+      "notes": {
+        "2": {
+          "1": "Le pion a5-a4 bloque la garde de a5 par la tour a2 et s'offre en a4.",
+          "3": "Fe3 quitte f4 pour la diagonale e3-b6 visant la tour a5.",
+          "5": "Fb6 attaque la tour a5, sans défenseur — les Noirs chassent la tour après avoir payé le pion a4."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Td5 centralise la tour en regardant le pion a5 sur le cinquième rang.",
+          "2": "Ta5 occupe la case libérée, gardant maintenant la capture en a4 du fou d1.",
+          "4": "Fxa4 prend le pion, la tour a5 gardant le fou."
+        }
       }
     },
     "masterclass-sindarov-3": {
-      "title": "L’école de Sindarov : l’attaque sans peur contre Nepomniachtchi",
-      "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
+      "title": "L'école de Sindarov : ouvrir la diagonale a4-d7 contre Nepomniachtchi",
+      "intro": "Contre Nepomniachtchi, Sindarov écarte le cavalier de c6 avec …Cb4, débloquant le fou blanc de a4 vers d7. Les fous sortent, puis …c5 défie le pion en d4.",
       "steps": [
-        "Nb4 en b4 vise le roi en g1, à court de défenseurs.",
-        "Vise l’abri : trouve le coup.",
-        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
+        "Le cavalier en c6 bloque la diagonale a4-d7 du fou de a4 ; en libérant c6 avec Cb4, on invite Fxd7, et le cavalier guette a2 et c2.",
+        "Les Noirs jouent. Cavalier en b4, ouvrant la diagonale.",
+        "Regardez : le pion d5 libère d4, le cavalier s'y plante, la tour atteint e8."
       ],
       "why": {
-        "1": "Nb4 ! Bxd7 : vise l’abri du roi en g1, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
+        "1": "Cb4! libère c6, débloquant enfin le fou a4 vers Fd7, et guette les pions a2 et c2. Fxd7 échange les fous ; Dxd7 reprend en d7 derrière le pion d6. Cf1 libère d2 pour le fou blanc de c1, donc c5! frappe le pion d4 — dxc5 dxc5 ouvrirait la colonne d pour la dame — a3 chasse le cavalier, et Cc6 revient sur une case tenue par le pion b7 et la dame d7. Rien n'a changé matériellement : un échange de fous converti en tension côté dame, égalité selon le moteur."
+      },
+      "notes": {
+        "2": {
+          "1": "Le cavalier de c6 tombe en d4, case que le pion d5 vient de libérer, invitant Cf3 à capturer.",
+          "3": "cxd4 reprend le cavalier avec le pion c5, pion central en d4.",
+          "5": "La tour f8-e8 se centralise derrière le pion e6, le gardant sur la colonne e."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "d5 avance le pion d4-d5 face au cavalier c6, libérant la case avancée d4.",
+          "2": "Le cavalier f3 prend en d4, acceptant l'offre.",
+          "4": "b3 avance le pion b2-b3 pour soutenir une future poussée c4, pion a2 gardant b3."
+        }
       }
     },
     "masterclass-sindarov-4": {
-      "title": "L’école de Sindarov : l’attaque sans peur contre Nepomniachtchi",
-      "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
+      "title": "L'école de Sindarov : l'offre de cavalier en d4 contre Nepomniachtchi",
+      "intro": "Quelques coups plus tard contre le même adversaire, Sindarov plante le cavalier en d4. Dame et cavalier attaquent tous deux cette case, mais le pion c5 est son seul gardien — la suite est une pression de tour, pas une pièce gratuite.",
       "steps": [
-        "Nd4 en d4 vise le roi en g1, à court de défenseurs.",
-        "Vise l’abri : trouve le coup.",
-        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
+        "Cd4 est attaqué par Cf3 et Dd1 mais gardé par c5 seul ; la tour e8 garde ensuite e6 pendant que la dame b5 pèse sur d5.",
+        "Les Noirs jouent. Plante le cavalier en d4.",
+        "Regardez : les dames s'échangent en b5, le pion reprend, le cavalier prend d5 puis recule."
       ],
       "why": {
-        "1": "Nd4 ! Nxd4 : vise l’abri du roi en g1, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
+        "1": "Cd4! offre le cavalier sur une case que Cf3 et Dd1 attaquent toutes deux, le pion c5 le gardant. Cxd4 accepte, cxd4 reprend au centre, et Dxd4 regagne ce pion — les Noirs sortent un pion en moins des échanges. Te8 centralise la tour derrière le pion e6 sur la colonne e, gardant ce pion, Dd3 recule en gardant toujours e4 et d5, et Db5 attaque ensemble la dame et le pion qu'elle protège en d5. Verdict honnête : un pion en moins sur le papier, de l'activité en retour ; le moteur dit à peu près égal, les Noirs un cran en dessous."
+      },
+      "notes": {
+        "2": {
+          "1": "Le pion a6 reprend la dame en b5, ouvrant la colonne a derrière la tour a8.",
+          "3": "Le cavalier f6 prend le pion d5, pion e6 gardant la nouvelle case du cavalier.",
+          "5": "Le cavalier d5 recule hors de l'attaque du pion e4 vers e7, tour e8 gardant cette case."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La dame d3 prend la dame b5 en passant par c4.",
+          "2": "Le pion f2-f3 libère la case de fuite f2 du roi g1 et couvre g4 contre le cavalier f6.",
+          "4": "La tour e1-d1 s'aligne contre le pion d4 sur la colonne d."
+        }
       }
     },
     "masterclass-sindarov-5": {
-      "title": "L’école de Sindarov : l’attaque sans peur contre Vachier Lagrave",
-      "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
+      "title": "L'école de Sindarov : échange de fous et raid de cavalier en c2 contre Vachier-Lagrave",
+      "intro": "Contre Vachier-Lagrave, l'échange de fous en b7 ouvre un contre-raid : le cavalier noir atterrit en c2. Les Blancs répondent Ac6, frappant la tour d7, et le cavalier doit s'échapper par e1.",
       "steps": [
-        "Bxb7 en b7 vise le roi en h7, à court de défenseurs.",
-        "Vise l’abri : trouve le coup.",
-        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
+        "Le fou b7 n'est gardé que par la tour d7, mais après Fxb7 les Noirs contre-attaquent avec Cxc2 ; Ac6 frappe ensuite la tour d7, dame e7 seule à la garder.",
+        "Les Blancs jouent. Fou prend en b7.",
+        "Regardez : le fou prend la tour d7, la dame regagne le pion a5, les pions du centre s'échangent."
       ],
       "why": {
-        "1": "Bxb7 ! Nxc2 : vise l’abri du roi en h7, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
+        "1": "Fxb7! échange les fous sur une case que la tour d7 garde seule. Cxc2 contre-attaque la tour c2 au lieu de reprendre ; tour c1 et dame b3 couvrent toutes deux c2, donc Ac6! frappe la tour d7 sur la diagonale, dame e7 seule gardant cette tour, tour e8 derrière elle. Cxe1 est la seule issue du cavalier, prenant le fou e1, et Txe1 le reprend. …bxa5 empoche le pion a5, mais Da4 attaque ce pion tout droit sur la colonne a. Les points sur le papier favorisent les Noirs après ces raids, mais fou c6 frappant la tour d7 et dame a4 frappant le pion a5 les redressent ; verdict du moteur : égalité."
+      },
+      "notes": {
+        "2": {
+          "1": "Le fou c6 prend la tour d7, dame e7 gardant cette case.",
+          "3": "La dame a4 prend le pion a5, regagnant le pion pris par …bxa5.",
+          "5": "Le pion d3 prend le pion e4, chaîne centrale restaurée."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La tour e8-d8 défend la tour d7, celle que le fou c6 attaque.",
+          "2": "La tour d8 reprend le fou en d7.",
+          "4": "Le pion e5-e4 avance sous l'attaque du pion d3."
+        }
       }
     },
     "masterclass-sindarov-6": {
-      "title": "L’école de Sindarov : l’attaque sans peur contre Vachier Lagrave",
-      "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
+      "title": "L'école de Sindarov : la fourchette des deux tours en c6 contre Vachier-Lagrave",
+      "intro": "Un tempo plus tard dans le même combat, Ac6 fourche les tours d7 et e8 sur une seule diagonale. Le cavalier bloqué en c2 gagne un coup en prenant en e1 ; après Da4, …Td8 sauve une tour et l'autre tombe.",
       "steps": [
-        "Bc6 en c6 vise le roi en h7, à court de défenseurs.",
-        "Vise l’abri : trouve le coup.",
-        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
+        "Ac6 fourche les tours d7 et e8, pendant que le cavalier c2 — frappé par la tour c1 et la dame b3 — ne peut s'échapper que par Cxe1.",
+        "Les Blancs jouent. Fou en c6, fourchant les tours.",
+        "Regardez : la tour reprend en e8, la dame gagne a5, les pions s'échangent en e4."
       ],
       "why": {
-        "1": "Bc6 ! Nxe1 : vise l’abri du roi en h7, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
+        "1": "Ac6! attaque la tour d7 de face, tour e8 derrière elle sur la même diagonale. Le cavalier en c2, frappé par la tour c1 et la dame b3, doit prendre le fou e1 pour s'échapper ; Te1 le reprend. …bxa5 prend le pion a5, Da4 attaque ce pion et s'aligne avec le fou c6 sur la diagonale a4-e8, …Td8 sauve la tour d7, et Axe8 prend simplement l'autre tour — dame e7 ou tour d8 reprenant le fou laisse toujours aux Blancs l'échange pour le déficit précédent. Verdict du moteur depuis la fin du puzzle : égalité — la tour fraîchement gagnée est équilibrée par le fou que les Noirs reprennent, dame ou tour."
+      },
+      "notes": {
+        "2": {
+          "1": "La dame a4 prend le pion a5 gagné plus tôt par …bxa5.",
+          "3": "Le pion d3 prend le pion e4.",
+          "5": "Le pion e2-e3 renforce le centre, pion f2 gardant e3, pion noir d4 le frappant."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La tour d8 reprend le fou e8, échange réglé.",
+          "2": "Le pion e5-e4 avance sous l'attaque du pion d3.",
+          "4": "Le pion f5 prend le pion e4, pion désormais en e4 frappant d3."
+        }
       }
     },
     "masterclass-sindarov-7": {
-      "title": "L’école de Sindarov : l’attaque sans peur contre Anand",
-      "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
+      "title": "L'école de Sindarov : le pion gratuit en b4 et le pion traîné en f6 contre Anand",
+      "intro": "Contre Anand, …cxb4 empoche simplement un pion que personne ne défend. Les Blancs échangent fou contre cavalier en f6, traînant le pion g en f6, et le cavalier noir de a5 capture ensuite le cavalier qui atterrit en c4.",
       "steps": [
-        "cxb4 en b4 vise le roi en g1, à court de défenseurs.",
-        "Vise l’abri : trouve le coup.",
-        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
+        "Le pion b4 est sans défenseur, et Fxf6 gxf6 traîne le pion g7 hors du bouclier du roi g8 ; Cc4 s'offre ensuite au cavalier a5.",
+        "Les Noirs jouent. Pion prend en b4.",
+        "Regardez : les tours se centralisent derrière la colonne d, le pion a5 garde b4, le fou prend d4."
       ],
       "why": {
-        "1": "cxb4 ! Bxf6 : vise l’abri du roi en g1, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
+        "1": "cxb4! gagne un pion qu'aucune pièce blanche n'attaque. Fxf6 échange fou contre le cavalier f6, gxf6 reprend et le pion g7 quitte le bouclier côté roi, atterrissant en f6. Cc4 offre le cavalier e5 en c4, case que le fou a2 frappe mais que le cavalier a5 garde pour les Noirs ; Cxc4 le prend, Fxc4 reprend avec le fou, et Rh8 place le roi derrière le pion h7, hors de la diagonale du fou c4 vers f7. Matériel final égal en points : le pion b4 est le profit noir, le pion f6 et le fou central le contrepoids blanc. Si les Blancs avaient refusé l'échange en f6, le moteur le tient à peu près égal ; dans la ligne jouée, les Noirs gardent un petit avantage."
+      },
+      "notes": {
+        "2": {
+          "1": "La tour a8-d8 se centralise, gardant la dame d6 sur la colonne d.",
+          "3": "Le pion a6-a5 défend le pion b4, second gardien aux côtés de la dame d6.",
+          "5": "Le fou a7 prend le pion d4, dame d6 gardant la case du fou."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La tour f1-c1 défend le fou c4 sur la colonne c.",
+          "2": "La dame d1-d2 défend le cavalier e3 et frappe le pion b4 en diagonale.",
+          "4": "Le pion g2-g3 avance vers le centre, pion h2 gardant g3."
+        }
       }
     },
     "masterclass-sindarov-8": {
-      "title": "L’école de Sindarov : l’attaque sans peur contre Firouzja",
-      "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
+      "title": "L'école de Sindarov : attirer le fou de g7 contre Firouzja",
+      "intro": "Contre Firouzja, Ce5 invite le fou de g7 à capturer. Db5+ chasse ensuite le roi de e8, Dxe5 encaisse ce fou, et …f6 chasse la dame jusqu'en f4, visant le fou de g4.",
       "steps": [
-        "Ne5 en e5 vise le roi en e8, à court de défenseurs.",
-        "Vise l’abri : trouve le coup.",
-        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
+        "Ce5, gardé par le seul fou de g7, attire ce fou en e5 ; Db5+ chasse ensuite le roi de e8 pour que Dxe5 encaisse le fou.",
+        "Les Blancs jouent. Cavalier en e5, s'offrant au fou.",
+        "Regardez : le fou gagne b7 sur la grande diagonale, le pion a6 le frappe en retour, h5 pousse contre g6."
       ],
       "why": {
-        "1": "Ne5 ! Bxe5 : vise l’abri du roi en e8, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
+        "1": "Ce5! plante le cavalier là où seul le fou de g7 l'attaque. Fxe5 accepte l'appât ; Db5+ donne échec sur la diagonale b5-e8 et Rf8 retire le roi de e8. Dxe5 gagne maintenant le fou net — la case e5 n'a plus de défenseur noir, le pion f7 frappant e6 et g6. …f6 attaque la dame, et Df4 recule en f4, case que le pion g3 défend, tout en attaquant le fou de g4, qu'aucune pièce noire ne couvre. Verdict du moteur : les Blancs sont nettement mieux, environ trois pions même contre la meilleure défense — l'appât a gagné un fou contre un cavalier, laissé le roi en f8 et mis le fou de g4 sous le feu de la dame."
+      },
+      "notes": {
+        "2": {
+          "1": "Le fou g2 ramasse le pion b7 sur la grande diagonale, tour b1 gardant le fou, tour b8 en mire.",
+          "3": "Le pion a5-a6 avance, frappant le fou b7.",
+          "5": "Le pion h4-h5 avance en coin contre le pion g6 devant le roi g7."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Le fou g4 recule hors du feu de la dame f4, pion g6 gardant f5.",
+          "2": "Le roi f8-g7 se blottit derrière les pions g6 et h7.",
+          "4": "La tour h8-e8 se centralise, tour gardant la dame d8 sur le huitième rang."
+        }
       }
     },
     "masterclass-sindarov-9": {
-      "title": "L’école de Sindarov : l’attaque sans peur contre Vachier Lagrave",
-      "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
+      "title": "L'école de Sindarov : l'échange de tours sur la colonne a contre Vachier-Lagrave",
+      "intro": "Contre Vachier-Lagrave, …axb5 empoche un pion sans défenseur et dégage la colonne a du même coup. Les tours s'échangent en a8, et le cavalier noir de b8 fait la tournée vers c6 puis b4.",
       "steps": [
-        "axb5 en b5 vise le roi en g1, à court de défenseurs.",
-        "Vise l’abri : trouve le coup.",
-        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
+        "Le pion b5 est sans défenseur et la colonne a ouverte atteint la tour a8, gardée par le seul fou b7 ; après Fxa8, ce fou couvre le cavalier c6.",
+        "Les Noirs jouent. Pion prend en b5, ouvrant la colonne a.",
+        "Regardez : la dame esquive Cb4, le cavalier d5 la chasse en arrière, le pion c3 mange le cavalier d2."
       ],
       "why": {
-        "1": "axb5 ! Rxa8 : vise l’abri du roi en g1, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
+        "1": "axb5! gagne le pion que personne ne défend et libère a6 pour la colonne a. Txa8 lance la tour a1 sur cette colonne ouverte pour prendre la tour a8 ; Fxa8 reprend avec le fou b7 — tour contre tour, le fou désormais posté en a8. Cbd2 développe un cavalier blanc, Cc6 développe celui des Noirs et s'abrite sur la diagonale du fou a8, a8-b7-c6. b3 sonde le pion c4 ; Cb4 pose le cavalier frappant le pion a2 et la dame c2, gardé par le fou e7 sur e7-d6-c5-b4. Dans la ligne jouée, la double attaque de Cb4 sur a2 et la dame c2 vaut de l'argent réel en fin de puzzle ; contre le meilleur refus blanc face à axb5, le moteur tient les Noirs à peu près à égalité — l'activité, pas un gain forcé, est le verdict honnête."
+      },
+      "notes": {
+        "2": {
+          "1": "Le cavalier b4-d5 échappe au coup de la dame et contre-attaque la dame c3, pion e6 et cavalier f6 gardant d5.",
+          "3": "Le pion c4-c3 avance en frappant le cavalier d2, cavalier d5 gardant la nouvelle case du pion.",
+          "5": "Le pion prend le cavalier d2 — dame, cavalier f3 et fou g5 ne peuvent que reprendre le pion, cavalier contre pion en profit."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La dame c2-c3 défile l'attaque du cavalier b4 et contre-frappe le cavalier b4.",
+          "2": "La dame c3-c2 recule hors de l'attaque du cavalier d5, retour en c2.",
+          "4": "Le pion e2-e4 contre-attaque le cavalier d5, cavalier d2 gardant e4."
+        }
       }
     },
     "masterclass-sindarov-10": {
-      "title": "L’école de Sindarov : l’attaque sans peur contre Vachier Lagrave",
-      "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
+      "title": "L'école de Sindarov : Fd2 défie le fou de b4 contre Vachier-Lagrave",
+      "intro": "Échecs d'ouverture contre Vachier-Lagrave : Fd2 développe le fou de c1 sur la diagonale du fou de b4. Les Noirs répondent …a5, ajoutant un second gardien à ce fou, de sorte que le défi gagne du développement plutôt qu'une pièce.",
       "steps": [
-        "Bd2 en d2 vise le roi en e8, à court de défenseurs.",
-        "Vise l’abri : trouve le coup.",
-        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
+        "Le fou b4 est gardé par le pion c5 ; Fd2 le défie et s'interpose sur la diagonale b4-e1 visant le roi e1.",
+        "Les Blancs jouent. Développe le fou en d2, défiant b4.",
+        "Regardez : Fd2 échange en b4, les pions enchaînent c4-d5-c6, le cavalier reprend en c6."
       ],
       "why": {
-        "1": "Bd2 ! a5 : vise l’abri du roi en e8, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
+        "1": "Fd2! développe le fou sur une case que le fou b4 attaque, mais cavalier b3, dame d1 et roi e1 défendent tous d2. De là, le fou défie Fb4 sur d2-c3-b4 et bloque la diagonale de ce fou vers le roi e1. …a5 défend le fou une seconde fois — le pion a7 frappe maintenant b4, rejoignant le pion c5 — donc Fxb4 axb4 ou cxb4 perdrait simplement le fou blanc. Les Noirs avaient même …Fxd2+ échangeant les fous sur-le-champ, Dxd2 reprenant — aussi égal. Verdict : un défi de développement, rien de plus ; l'ouverture reste égale."
+      },
+      "notes": {
+        "2": {
+          "0": "Le fou d2 prend le fou b4, pions a5 et c5 le gardant tous deux — échange, pas vol.",
+          "2": "Le pion c4 prend le pion d5, atterrissant en d5 et frappant le pion c6.",
+          "4": "Le pion d5 prend le pion c6, deuxième pion de la chaîne, frappant le pion b7."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "1": "Le pion a5 reprend le fou, ouvrant la colonne a pour la tour a8.",
+          "3": "Le pion e4 prend le pion d3, coin entre les pions c2 et e2.",
+          "5": "Le cavalier b8 reprend le pion, centralisant le cavalier en c6."
+        }
       }
     },
     "masterclass-sindarov-11": {
-      "title": "L’école de Sindarov : l’attaque sans peur contre Carlsen",
-      "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
+      "title": "L'école de Sindarov : le roi encaisse le fou contre Carlsen",
+      "intro": "Finale contre Carlsen : Cxc4 retire le pion c4, dont le seul gardien est le fou b5. Le cavalier atterrissant en c4 frappe aussi le fou d6, donc le fou b5 reprend et le roi l'encaisse ; …gxf4 contre-attaque.",
       "steps": [
-        "Nxc4 en c4 vise le roi en h7, à court de défenseurs.",
-        "Vise l’abri : trouve le coup.",
-        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
+        "Le pion c4 n'est gardé que par le fou b5 ; Cxc4 frappe le fou d6, et la reprise Fxc4 laisse le roi c3 encaisser ce fou ensuite.",
+        "Les Blancs jouent. Cavalier prend en c4.",
+        "Regardez : les rois chassent les pions f4 et g4, le cavalier s'échange contre le fou, le roi blanc atteint c6."
       ],
       "why": {
-        "1": "Nxc4 ! Bxc4 : vise l’abri du roi en h7, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
+        "1": "Cxc4! le cavalier e5 prend le pion gardé par le seul fou b5. Depuis c4, le cavalier frappe le fou d6, donc Fxc4 élimine l'assaillant dans la ligne jouée et Rxc4 encaisse le fou b5 — la case c4 n'a plus de défenseur noir quand le fou y atterrit. La meilleure alternative noire était Fxf4!, déplaçant le fou menacé de d6 pour prendre le pion f4, aussi égale selon le moteur. Dans la ligne jouée, …gxf4 gagne le pion f4 à la place, puisque Cxf4 Fxf4 laisse le fou d6 reprendre le cavalier. Rd3 retire le roi de c4 vers le centre, Rh6 s'approche, et Re4 plante le roi attaquant le pion f4 — gardé par le fou d6 sur d6-e5-f4 — et soutenant le cavalier d5 à côté. Verdict honnête : fou contre cavalier, les pions c4 et f4 ayant tous deux disparu ; finale de roi actif contre fou, exactement égale."
+      },
+      "notes": {
+        "2": {
+          "1": "Le cavalier d5 prend le pion f4, fou d6 gardant ce pion.",
+          "3": "Le roi e4-d5 marche sur la case libérée par le cavalier, cap vers les pions côté dame.",
+          "5": "Le roi d5-c6 attaque le fou c7 à côté de lui, le fou doit fuir ensuite."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Le roi h6-g5 attaque le pion g4, roi blanc e4 trop loin pour le défendre.",
+          "2": "Le fou d6 reprend le cavalier, roi g5 gardant le fou en f4.",
+          "4": "Le fou f4 recule sur la diagonale, roi blanc e4 provoquant le coup."
+        }
       }
     },
     "masterclass-sindarov-12": {
-      "title": "L’école de Sindarov : l’attaque sans peur contre Nepomniachtchi",
-      "intro": "Javokhir Sindarov joue aux échecs d’attaque modernes à plein régime — sacrifices d’abord, questions ensuite, et le moteur continue de lui donner raison. Chaque leçon : un vrai coup de Sindarov et la géométrie qui le rendait sain.",
+      "title": "L'école de Sindarov : h3 stoppe la clavette, échange de fous contre Nepomniachtchi",
+      "intro": "Contre Nepomniachtchi, h3 refuse …Fg4, la clavette du cavalier f3 contre la dame d1. Le cavalier h5 prend le fou f4, le pion e reprend en ouvrant la colonne e, et Fd3 vise h7.",
       "steps": [
-        "h3 en h3 vise le roi en e8, à court de défenseurs.",
-        "Vise l’abri : trouve le coup.",
-        "Vise l’abri, pas le matériel : chaque réponse a perdu plus que la pièce donnée."
+        "Le pion h3 attaque g4, la case que le fou c8 doit atteindre pour clouer Cf3 contre Dd1, et h3 lui-même est gardé par la tour h1 et le pion g2.",
+        "Les Blancs jouent. Pion en h3, refusant la clavette.",
+        "Regardez : le roi marche e1-f1-g2 derrière les pions, le cavalier b5 frappe le pion d4."
       ],
       "why": {
-        "1": "h3 ! Nxf4 : vise l’abri du roi en e8, pas le matériel — les défenseurs sont détournés, les lignes s’ouvrent."
+        "1": "h3! attaque g4, donc …Fg4 ne cloue plus le cavalier f3 à la dame d1 sur g4-f3-e2-d1 ; la case est tenue par la tour h1 et le pion g2. Cxf4 — le cavalier h5 prend le fou f4, défendu par le seul pion e3 — exf4 reprend le cavalier et libère e3, ouvrant la colonne e pour la tour e1. …O-O roque les Noirs, Fd3 se développe visant d3-e4-f5-g6-h7 le pion h7, …Cd7 se développe, et g3 affermit le centre, le pion gardant maintenant f4. Fou contre cavalier, matériel égal : un coup prophylactique de pion converti en échange d'ouverture égal, égalité selon le moteur."
+      },
+      "notes": {
+        "2": {
+          "1": "Le roi e1-f1 commence la marche vers g2, f1 libérée par le fou se développant en d3.",
+          "3": "Le roi f1-g2 achève la marche derrière les pions f2-g3-h3.",
+          "5": "Le cavalier c3-b5 attaque le pion d4 fraîchement gagné et le pion a7, tour a8 gardant a7."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Le cavalier d7-f6 se développe vers le centre, pion e7 gardant f6.",
+          "2": "Le pion c6-c5 frappe le pion d4, cavalier f3 gardant d4.",
+          "4": "Le pion c5 prend le pion d4, atterrissant en d4 et frappant le cavalier c3."
+        }
       }
     }
   }

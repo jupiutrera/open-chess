@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest'
-import { Chess } from 'chess.js'
+import { Chess, type Square } from 'chess.js'
 import { LESSONS } from './lessonData'
 import { buildExam, buildRound, dueCount, dueItems, gradeItem, itemKey, itemStep, lessonItems, liveStreak, pruneMemory, schedule, similarItems, SIMILAR_MAX, SIMILAR_MIN, type Memory } from './practice'
 
@@ -120,12 +120,21 @@ describe('practice rounds', () => {
       expect(items.length, l.id).toBeLessThanOrEqual(SIMILAR_MAX)
       expect(new Set(items.map(itemKey)).size, l.id).toBe(items.length)
       const ownFens = new Set(l.steps.map((s) => s.fen))
+      const ownTypes = new Set(
+        l.steps.filter((s) => s.kind === 'puzzle').map((s) => (s.kind === 'puzzle' ? (new Chess(s.fen).get(s.moves[0].slice(0, 2) as Square)?.type ?? '') : '')).filter(Boolean),
+      )
       for (const it of items) {
         const st = itemStep(it)
         expect(st?.kind, `${l.id} ${itemKey(it)}`).toBe('puzzle')
         if (st?.kind !== 'puzzle') continue
         expect(ownFens.has(st.fen), `${l.id} drill repeats a lesson position: ${st.fen}`).toBe(false)
         const c = new Chess(st.fen)
+        // every drill asks for the same type of move the lesson taught (the screenshot bug:
+        // a knight-sacrifice lesson drilling pawn pushes and rook lifts marked sound play wrong)
+        if (ownTypes.size) {
+          const piece = c.get(st.moves[0].slice(0, 2) as Square)?.type
+          expect(ownTypes.has(piece ?? ''), `${l.id} drill moves ${piece} but the lesson taught ${[...ownTypes].join('/')}: ${st.fen}`).toBe(true)
+        }
         for (const u of st.moves) expect(c.move({ from: u.slice(0, 2), to: u.slice(2, 4), promotion: u[4] }), `${l.id} ${u}`).toBeTruthy()
       }
     }

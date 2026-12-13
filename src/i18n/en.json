@@ -964,7 +964,9 @@
       "again": "A mistake — again from move one, clean this time (run {{run}})",
       "theirIdeaBlack": "Black's idea",
       "theirIdeaWhite": "White's idea",
-      "watch": "Watch"
+      "watch": "Watch",
+      "back": "Back a move",
+      "forward": "Next move"
     },
     "fix": {
       "waiting_one": "{{count}} mistake to fix",
@@ -1714,7 +1716,7 @@
     "similar": "Same idea, new position — find the move",
     "playLine": "Play the whole line from move one.",
     "again": "Wrong — try again",
-    "comesAgain": "Right now — it comes back later in this round",
+    "comesAgain": "Right now — it comes back in tomorrow's review",
     "done": "Round complete!",
     "examDone": "Exam complete",
     "firstTry": "{{right}} of {{asked}} right first time",

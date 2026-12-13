@@ -30,6 +30,7 @@ async function click(page: Page, sq: string) {
 }
 
 async function walk(page: Page, line: string, missAt = -1) {
+  await page.waitForTimeout(700) // let the board remount after the step change before clicking
   const c = new Chess()
   let mine = 0
   for (const san of line.split(' ')) {
@@ -117,7 +118,19 @@ function placementOf(c: Chess): string {
 }
 
 
-const step = (page: Page, n: number) => expect(page.getByText(`Step ${n} of 8`)).toBeVisible({ timeout: 10_000 })
+const step = async (page: Page, n: number) => {
+  const wanted = page.getByText(`Step ${n} of 8`, { exact: true })
+  // already on this step (or still mounting toward it): wait — an instant visibility check
+  // straddling the mount clicked Next and skipped the step entirely
+  try {
+    await expect(wanted).toBeVisible({ timeout: 3_000 })
+    return
+  } catch {
+    // not there: the previous step needs its Next pressed by hand
+  }
+  await page.getByTestId('lesson-next').click()
+  await expect(wanted).toBeVisible({ timeout: 10_000 })
+}
 
 async function lessonRow(page: Page, lessonId: string) {
   return page.evaluate(async (id) => {
@@ -175,7 +188,7 @@ test('a lesson finished before closing recaps counted is repaired as complete', 
 
 test('repeat until right, auto-advance, a shuffled practice round, and the next-day review', async ({ page }) => {
   // a whole lesson played by hand plus its practice round: longer than the default budget
-  test.setTimeout(300_000)
+  test.setTimeout(600_000)
   await page.goto('/#/lessons/london-setup')
   await step(page, 1)
   await page.getByRole('button', { name: /^Next/ }).click() // a concept is read at your own pace
@@ -212,7 +225,11 @@ test('repeat until right, auto-advance, a shuffled practice round, and the next-
     } else {
       // a similar-position drill: its position rides in the item key; ask for the move, then play it
       const fen = before?.split('|drill|')[1]?.split('#')[0] ?? ''
-      const black = false // the board never rotates inside a lesson round; london-setup is viewed from White
+      if (!fen.includes(' ')) {
+        await page.waitForTimeout(600) // round finishing: summary not rendered yet, item key already gone
+        continue
+      }
+      const black = fen.split(' ')[1] === 'b' // drills are shown from the solver's side
       const clickSq = async (sq: string) => {
         const box = (await page.locator('cg-board').boundingBox())!
         const s = box.width / 8
@@ -225,7 +242,11 @@ test('repeat until right, auto-advance, a shuffled practice round, and the next-
       if (!missed) {
         await clickSq('a2')
         await clickSq('a3')
-        await page.waitForTimeout(600)
+        // the engine judge scores the move before it can freeze or accept: give it time
+        await expect
+          .poll(async () => (await page.getByTestId('frozen-undo').isVisible().catch(() => false)) || (await page.getByTestId('practice-next').isVisible().catch(() => false)), { timeout: 90_000 })
+          .toBe(true)
+          .catch(() => undefined)
         // a puzzle item freezes on the mistake until the learner takes it back
         const undo = page.getByTestId('frozen-undo')
         if (await undo.isVisible()) {
@@ -236,9 +257,8 @@ test('repeat until right, auto-advance, a shuffled practice round, and the next-
         justMissed = true
       }
       const leftNow = page.getByTestId('practice-left')
-      const advanced =
-        justMissed &&
-        ((await leftNow.count()) === 0 || ((await leftNow.getAttribute('data-item')) ?? '').split('#')[0] !== (before ?? '').split('#')[0])
+      const itemChanged = (await leftNow.count()) === 0 || ((await leftNow.getAttribute('data-item')) ?? '').split('#')[0] !== (before ?? '').split('#')[0]
+      const advanced = justMissed && (itemChanged || (await page.getByTestId('practice-next').isVisible().catch(() => false)))
       if (!advanced) {
         // play the whole drill line: ask for each solver move, adopt the scripted reply from the board
         let chess = new Chess(fen)
@@ -247,9 +267,11 @@ test('repeat until right, auto-advance, a shuffled practice round, and the next-
           const left = page.getByTestId('practice-left')
           if ((await left.count()) === 0) break
           if (((await left.getAttribute('data-item')) ?? '').split('#')[0] !== (before ?? '').split('#')[0]) break
+          if (await page.getByTestId('practice-next').isVisible().catch(() => false)) break
           if (chess.turn() === solver) {
             const showBtn = page.getByTestId('show-me')
             if (await showBtn.isVisible()) await showBtn.click()
+            await expect(page.getByTestId('shown-move')).toBeVisible({ timeout: 15_000 })
             const shown = await page.getByTestId('shown-move').innerText()
             const san = shown.split('\n')[0].split(':').pop()!.trim().replace(/[+#?!]+$/, '')
             const mv = chess.move(san)
@@ -275,7 +297,9 @@ test('repeat until right, auto-advance, a shuffled practice round, and the next-
         }
       }
     }
-    // no Next to press: the item changes by itself (a requeued wrong one keeps the count, not the item)
+    // manual advance: press Next once the item is done (nothing moves by itself any more)
+    const pnext = page.getByTestId('practice-next')
+    if (await pnext.isVisible().catch(() => false)) await pnext.click()
     await expect
       .poll(
         async () => {

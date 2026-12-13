@@ -17,6 +17,7 @@ test('a finished principle lesson persists as completed and lands in drills', as
   await expect(page.getByText(/Step 2 of 3/)).toBeVisible({ timeout: 10_000 })
   await clickSquare(page, 'd1')
   await clickSquare(page, 'd5') // the one teaching move: Qxd5 wins the free piece
+  await page.getByTestId('lesson-next').click()
   await expect(page.getByText(/Step 3 of 3/)).toBeVisible({ timeout: 10_000 })
   await page.getByRole('button', { name: /^Next/ }).click() // land concept -> immediate drills
   await page.waitForURL(/practice\/lesson\/hanging-pieces/, { timeout: 10_000 })

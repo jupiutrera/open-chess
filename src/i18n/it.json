@@ -964,7 +964,9 @@
       "again": "Un errore — di nuovo dalla prima mossa, senza errori stavolta (giro {{run}})",
       "theirIdeaBlack": "L’idea del Nero",
       "theirIdeaWhite": "L’idea del Bianco",
-      "watch": "Guarda"
+      "watch": "Guarda",
+      "back": "Indietro",
+      "forward": "Avanti"
     },
     "fix": {
       "waiting_one": "{{count}} errore da correggere",
@@ -1714,7 +1716,7 @@
     "similar": "Stessa idea, posizione nuova — trova la mossa",
     "playLine": "Gioca tutta la linea dalla prima mossa.",
     "again": "Sbagliato — riprova",
-    "comesAgain": "Giusto ora — tornerà più avanti in questo giro",
+    "comesAgain": "Adesso — torna nella revisione di domani",
     "done": "Giro completato!",
     "examDone": "Esame completato",
     "firstTry": "{{right}} su {{asked}} giuste al primo colpo",

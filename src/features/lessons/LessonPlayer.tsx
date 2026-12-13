@@ -31,7 +31,6 @@ import { useVariationCoach, VariationCoach } from './VariationCoach'
 import { kvGet, kvSet } from '../../db/db'
 import { lessonItems, markMissed } from './practice'
 import { completionStepCount } from './completion'
-import { AutoAdvanceBar, readDelay, useAutoAdvance } from './AutoAdvance'
 import { BoardNote } from '../../board/BoardNote'
 import { BoardNotesSwitch } from '../../board/BoardNotesSwitch'
 import { LogicTrain, moveLabel, type LogicStep } from '../../board/LogicTrain'
@@ -174,8 +173,6 @@ export default function LessonPlayer() {
   const [lastMove, setLastMove] = useState<[string, string] | null>(null)
   const [practiceState, setState] = useState<State>('playing')
   const [highlights, setHighlights] = useState<Map<string, string> | undefined>()
-  /** continuation after a solved puzzle, encoded as fen + '|||' + last move uci, '' = none */
-  const [cont, setCont] = useState('')
 
   const solver = step ? fenTurn(step.fen) : 'w'
   // the learner's side for this lesson, fixed across its explanation steps: the board must not
@@ -213,7 +210,6 @@ export default function LessonPlayer() {
     setFen(step.fen)
     setLastMove(null)
     setHighlights(undefined)
-    setCont('')
     // a concept is read, not solved: it opens finished, with Next waiting
     setState(step.kind === 'concept' ? 'stepDone' : 'playing')
     setQuizPicks([])
@@ -281,35 +277,6 @@ export default function LessonPlayer() {
     } else if (pz.status !== 'wrong') wrongSeen.current = false
     // eslint-disable-next-line react-hooks/exhaustive-deps -- penalty is stable scoring logic
   }, [pz.status, line])
-  // after the teaching move lands, play the next few moves out so the explanation ends on a
-  // position that makes sense — a promotion nobody can simply take, the forced reply, the point proved.
-  // From a real game these are the moves that were played (`cont`); otherwise the engine's best.
-  useEffect(() => {
-    if (!line || pz.status !== 'solved') return
-    let live = true
-    const mine = round.current
-    void (async () => {
-      const c = new Chess(pz.fen)
-      for (let ply = 0; ply !== 3; ply++) {
-        if (c.isGameOver()) break
-        let u: string | undefined = line.cont?.[ply]
-        if (!u) {
-          const r = await sharedEngine().search(c.fen(), { movetime: 500 })
-          if (!live || mine !== round.current) return
-          u = r.bestmove ?? r.lines[0]?.pv[0]
-        }
-        if (!u) break
-        const m = c.move({ from: u.slice(0, 2), to: u.slice(2, 4), ...(u[4] ? { promotion: u[4] } : {}) })
-        if (!m) break
-        setCont(c.fen() + '|||' + m.from + m.to)
-        await new Promise((res) => setTimeout(res, 650))
-        if (!live || mine !== round.current) return
-      }
-    })()
-    return () => {
-      live = false
-    }
-  }, [line, pz.status, pz.fen])
   const walkStep = step?.kind === 'walk' ? step : null
   const wk = useWalk(walkStep, attempt, {
     onMiss: (m) => {
@@ -339,9 +306,7 @@ export default function LessonPlayer() {
   const variationCoach = useVariationCoach(walkStep && lesson.system ? lesson.system : null, walkFens, { passive: true })
 
   const board = line
-    ? cont && state === 'stepDone'
-      ? { fen: cont.split('|||')[0], lastMove: cont.split('|||')[1] ? ([cont.split('|||')[1].slice(0, 2), cont.split('|||')[1].slice(2, 4)] as [string, string]) : pz.lastMove, highlights: pz.highlights }
-      : pz
+    ? pz
     : walkStep
       ? { fen: wk.fen, lastMove: wk.lastMove, highlights: wk.highlights }
       : { fen, lastMove: step && (step.kind === 'concept' || step.kind === 'quiz') && step.before ? step.before : lastMove, highlights }
@@ -637,13 +602,6 @@ export default function LessonPlayer() {
     }
     return out
   }, [step, lesson, walkPlayed, lang, stepIdx])
-  const nextRef = useRef<() => void>(() => {})
-  // right first time moves straight on; the reason is held up to read only after a miss
-  const missed = quizMissed || (step?.kind === 'puzzle' && pz.failed)
-  const autoWhy = missed && step && lesson && (step.kind === 'puzzle' || step.kind === 'quiz') && step.why ? localize(step.why, lang, `lessons.${lesson.id}.why.${stepIdx}`) : null
-  const autoOn = !!step && !finished && state === 'stepDone' && step.kind !== 'concept'
-  const autoMs = readDelay(autoWhy)
-  useAutoAdvance(autoOn, autoMs, () => nextRef.current(), `${stepIdx}-${attempt}`)
 
   if (lesson && !resumed) return null
 
@@ -668,7 +626,6 @@ export default function LessonPlayer() {
     else if (lessonItems(lesson).length) nav(`/practice/lesson/${lesson.id}`)
     else setFinished(true)
   }
-  nextRef.current = next
   const nextLesson = nextLessonAfter(lesson)
   /** jump to any step, forward or back — no gate: progress lives on one device, so knowing it is enough */
   const goTo = (i: number) => {
@@ -783,12 +740,6 @@ export default function LessonPlayer() {
               </button>
             ))}
           </div>
-          {/* the countdown only when there is a reason to read; otherwise it simply moves on */}
-          {autoOn && autoWhy && (
-            <div className="px-4">
-              <AutoAdvanceBar ms={autoMs} runKey={`${stepIdx}-${attempt}`} />
-            </div>
-          )}
           <div className="p-4">
             {finished ? (
               <div className="pop text-center">
@@ -917,6 +868,16 @@ export default function LessonPlayer() {
                     <div className="flex flex-wrap items-center gap-2 text-xs font-bold">
                       <span className="rounded-full bg-accent/15 px-2.5 py-1 uppercase tracking-wide text-accent">{t(`lessons.walk.${step.mode}`)}</span>
                       <span className="tabular text-fg-3">{t('lessons.walk.progress', { done: wk.progress.done, total: wk.progress.total })}</span>
+                      {step.mode === 'watch' && (
+                        <span className="ml-2 inline-flex gap-1">
+                          <button type="button" className="btn btn-ghost min-h-10 px-2" onClick={() => wk.stepBack?.()} disabled={wk.lastPly === null} aria-label={t('lessons.walk.back')} data-testid="walk-watch-back">
+                            <CaretLeft size={18} weight="bold" />
+                          </button>
+                          <button type="button" className="btn btn-ghost min-h-10 px-2" onClick={() => wk.stepForward?.()} disabled={wk.phase === 'done'} aria-label={t('lessons.walk.forward')} data-testid="walk-watch-next">
+                            <CaretRight size={18} weight="bold" />
+                          </button>
+                        </span>
+                      )}
                       <span className="ml-auto">
                         <BoardNotesSwitch />
                       </span>

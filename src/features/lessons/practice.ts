@@ -102,9 +102,12 @@ export function wholeWalks(lesson: Lesson): PracticeItem[] {
  * Sources, in order: mirrors of the lesson's own puzzles (file mirror, rank flip with colours
  * swapped, or both — a symmetry of the game, so the same tactic with new squares; every line is
  * re-checked legal below), then real puzzles from peer lessons (same masterclass teacher, same
- * opening system, else same category), then mirrors of the lesson's own walk moves and of peer
- * puzzles if a lesson's pool is still short. Deterministic, so a drill's key is stable for the
- * spaced-repetition memory; cached per lesson.
+ * opening system, else same category) whose first move moves the same piece as the lesson's own
+ * puzzles, then the lesson's own mirrors from the other sides, then same-type mirrors and
+ * same-type puzzles from the wider corpus, then mirrors of the lesson's own walk moves
+ * (filtered to moves of the taught piece when the lesson has puzzles). Puzzles moving a different piece than the lesson
+ * taught are used only to reach the minimum, never to fill the round. Deterministic, so a
+ * drill's key is stable for the spaced-repetition memory; cached per lesson.
  */
 type Symmetry = 1 | 2 | 3
 const SYMMETRIES: Symmetry[] = [1, 2, 3]
@@ -244,27 +247,55 @@ export function similarItems(lesson: Lesson): PracticeItem[] {
   const peers = peerLessons(lesson)
   const start = peers.length ? LESSONS.indexOf(lesson) % peers.length : 0
   const rotatedPeers = [...peers.slice(start), ...peers.slice(0, start)]
-  const ownTypes = new Set(ownPuzzles.map((p) => firstMovePiece(p.fen, p.moves[0] ?? '')))
-  const addPeerPuzzles = (sameTypeOnly: boolean) => {
+  const ownTypes = new Set(ownPuzzles.map((p) => firstMovePiece(p.fen, p.moves[0] ?? '')).filter(Boolean))
+  const addPeerPuzzles = (sameTypeOnly: boolean, cap = SIMILAR_MAX) => {
     for (const peer of rotatedPeers) {
       for (const p of puzzleSources(peer)) {
-        if (sameTypeOnly && !ownTypes.has(firstMovePiece(p.fen, p.moves[0] ?? ''))) continue
+        if (out.length >= cap) return
+        const piece = firstMovePiece(p.fen, p.moves[0] ?? '')
+        if (sameTypeOnly && (!piece || !ownTypes.has(piece))) continue
         addDrill(p.fen, p.moves, p.also, peer.id, p.src, undefined, p.why, p.text)
       }
     }
   }
-  addPeerPuzzles(true)
-  // still short of same-type positions: own tactic from the other side (colour-swapped mirrors)
-  // beats unrelated peer puzzles — for each mode, one mirror per own puzzle, until the minimum
-  for (const mode of SYMMETRIES.slice(1)) {
-    for (const p of ownPuzzles) {
-      if (out.length >= SIMILAR_MIN) break
-      addMirror(p, mode, lesson.id)
+  /** Same-type puzzles from the whole corpus, for lessons whose peer pool is too narrow (a
+   * two-lesson system, a teacher with a single queen puzzle): the same piece to move beats a
+   * different piece from next door. */
+  const addGlobalSameType = (mirrorsOnly: boolean) => {
+    if (!ownTypes.size) return
+    const startAt = LESSONS.indexOf(lesson)
+    const rotated = [...LESSONS.slice(startAt), ...LESSONS.slice(0, startAt)]
+    for (const peer of rotated) {
+      if (peer.id === lesson.id) continue
+      for (const p of puzzleSources(peer)) {
+        if (!ownTypes.has(firstMovePiece(p.fen, p.moves[0] ?? ''))) continue
+        if (mirrorsOnly) {
+          for (const mode of SYMMETRIES) addMirror(p, mode, peer.id)
+        } else {
+          addDrill(p.fen, p.moves, p.also, peer.id, p.src, undefined, p.why, p.text)
+        }
+        if (out.length >= SIMILAR_MIN) return
+      }
     }
-    if (out.length >= SIMILAR_MIN) break
   }
-  addPeerPuzzles(false)
-  // mirrors of the lesson's own walk moves, for lessons whose teaching is the walk itself
+  addPeerPuzzles(true)
+  // own tactic from the other sides next: colour-swapped and fully mirrored copies are the same
+  // taught move on new squares, so they outrank unrelated puzzles moving a different piece
+  for (const mode of SYMMETRIES.slice(1)) {
+    for (const p of ownPuzzles) addMirror(p, mode, lesson.id)
+  }
+  // mirrors of same-type peer puzzles, then of the lesson's own walk moves (the teaching of
+  // walk-only lessons): both keep the taught idea, so both outrank different-type peers
+  if (SIMILAR_MIN > out.length) {
+    for (const peer of rotatedPeers) {
+      for (const p of puzzleSources(peer)) {
+        if (!ownTypes.has(firstMovePiece(p.fen, p.moves[0] ?? ''))) continue
+        for (const mode of SYMMETRIES) addMirror(p, mode, peer.id)
+      }
+      if (out.length >= SIMILAR_MIN) break
+    }
+  }
+  if (SIMILAR_MIN > out.length) addGlobalSameType(false)
   if (SIMILAR_MIN > out.length) {
     lesson.steps.forEach((st, src) => {
       if (st.kind !== 'walk') return
@@ -274,6 +305,7 @@ export function similarItems(lesson: Lesson): PracticeItem[] {
         const m = c.move(san)
         if (m.color !== st.side) return
         const uci = m.from + m.to + (m.promotion ?? '')
+        if (ownTypes.size && !ownTypes.has(firstMovePiece(fen, uci))) return
         for (const mode of SYMMETRIES) {
           const mfen = mirrorFen(fen, mode)
           const moves = [mirrorUci(uci, mode)]
@@ -282,6 +314,10 @@ export function similarItems(lesson: Lesson): PracticeItem[] {
       })
     })
   }
+  if (SIMILAR_MIN > out.length) addGlobalSameType(true)
+  // unrelated peer puzzles only to reach the minimum — never to fill towards the maximum with
+  // moves of a different type than the lesson taught
+  addPeerPuzzles(false, SIMILAR_MIN)
   // last resorts to reach the minimum: mirrors of peer puzzles, then the remaining own mirrors
   if (SIMILAR_MIN > out.length) {
     for (const peer of peerLessons(lesson)) {

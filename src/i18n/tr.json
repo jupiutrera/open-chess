@@ -964,7 +964,9 @@
       "again": "Bir hata — ilk hamleden yeniden, bu kez hatasız ({{run}}. tur)",
       "theirIdeaBlack": "Siyahın fikri",
       "theirIdeaWhite": "Beyazın fikri",
-      "watch": "İzle"
+      "watch": "İzle",
+      "back": "Geri",
+      "forward": "İleri"
     },
     "fix": {
       "waiting_one": "Düzeltilecek {{count}} hata",
@@ -1714,7 +1716,7 @@
     "similar": "Aynı fikir, yeni konum — hamleyi bul",
     "playLine": "Tüm varyantı ilk hamleden oyna.",
     "again": "Yanlış — tekrar dene",
-    "comesAgain": "Şimdi doğru — bu turda daha sonra yine gelecek",
+    "comesAgain": "Hemen düzeltildi — yarının tekrarında geri gelecek",
     "done": "Tur tamamlandı!",
     "examDone": "Sınav tamamlandı",
     "firstTry": "{{asked}} sorudan {{right}} tanesi ilk seferde doğru",

@@ -964,7 +964,9 @@
       "again": "有错误——从第一步重来，这次不能出错（第 {{run}} 遍）",
       "theirIdeaBlack": "黑方的意图",
       "theirIdeaWhite": "白方的意图",
-      "watch": "观看"
+      "watch": "观看",
+      "back": "上一步",
+      "forward": "下一步"
     },
     "fix": {
       "waiting_one": "有 {{count}} 个错误待纠正",
@@ -1714,7 +1716,7 @@
     "similar": "同样的想法，新的局面 — 找出着法",
     "playLine": "从第一步起下完整条线路。",
     "again": "错误——再试一次",
-    "comesAgain": "现在对了——本轮稍后还会再出现",
+    "comesAgain": "现在纠正——明天复习时再见",
     "done": "本轮完成！",
     "examDone": "考试完成",
     "firstTry": "{{asked}} 题中 {{right}} 题一次答对",

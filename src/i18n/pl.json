@@ -964,7 +964,9 @@
       "again": "Błąd — znowu od pierwszego ruchu, tym razem bez błędu (podejście {{run}})",
       "theirIdeaBlack": "Zamysł czarnych",
       "theirIdeaWhite": "Zamysł białych",
-      "watch": "Oglądaj"
+      "watch": "Oglądaj",
+      "back": "Wstecz",
+      "forward": "Dalej"
     },
     "fix": {
       "waiting_one": "{{count}} błąd do poprawy",
@@ -1714,7 +1716,7 @@
     "similar": "Ten sam pomysł, nowa pozycja — znajdź ruch",
     "playLine": "Zagraj cały wariant od pierwszego ruchu.",
     "again": "Źle — spróbuj jeszcze raz",
-    "comesAgain": "Teraz dobrze — wróci później w tej rundzie",
+    "comesAgain": "Od razu — wraca w jutrzejszym powtórzeniu",
     "done": "Runda ukończona!",
     "examDone": "Egzamin ukończony",
     "firstTry": "{{right}} z {{asked}} dobrze za pierwszym razem",

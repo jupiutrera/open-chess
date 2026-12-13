@@ -108,12 +108,12 @@
       "title": "La scuola di Tal: sacrificio contro Klevitzki",
       "intro": "Mikhail Tal sacrificava materiale per tutta la vita — e il motore, decenni dopo, continua a dargli ragione. Ogni lezione: un sacrificio reale di Tal, la logica che lo rendeva sano e il principio da rubare.",
       "steps": [
-        "Il cavallo prende in d4: devia il pedone c, apri la diagonale, assedia il re in f2.",
-        "Giocano i Neri. Il cavallo prende in d4.",
+        "Il cavallo va in d4: attacca la donna e, dopo lo scambio di cavalli, l'alfiere atterra in d4 mirando al re in f2.",
+        "Giocano i Neri. Il cavallo va in d4.",
         "Guarda il seguito: l'attacco si converte in bottino sul lato di donna."
       ],
       "why": {
-        "1": "Cxd4! cxd4 trascina il pedone c fuori dalla colonna c. Axd4 riprende con interesse, Te1 scaccia il re, Rg1 esce e Db4 mantiene la presa. Verdetto onesto: compenso completo, quasi uguale."
+        "1": "Cd4! attacca la donna e offre lo scambio: Cxd4 Axd4 pianta l'alfiere in d4 mirando al re in f2, Te1 scaccia il re, Rg1 esce e Db4 mantiene la presa. Verdetto onesto: compenso completo, quasi uguale."
       },
       "notes": {
         "2": {
@@ -236,554 +236,1198 @@
     },
     "masterclass-kasparov-2": {
       "title": "La scuola di Kasparov: il colpo di torre contro Galle",
-      "intro": "Garry Kasparov giocava a scacchi come una guerra totale: ogni pezzo coordinato, ogni pedone un ariete. Qui un colpo di torre — Rxd5 — colpisce difensori scoordinati.",
+      "intro": "Il re nero in c7 ha una sola fuga, catturare la torre in d6, mentre il cavallo in c5 protegge il pedone b7. Txd5 sposta quella torre guadagnando il cavallo, trascina via il pedone e6 e prepara una forchetta sulla torre b8.",
       "steps": [
-        "Rxd5 in d5: un colpo di torre contro difensori scoordinati vicino a c7.",
-        "Trova il colpo di torre.",
-        "Ogni difensore ha ricevuto il colpo da solo: colpisci il coordinamento prima che si formi."
+        "Unica fuga del re in c7: catturare la torre d6; il cavallo d5 è difeso solo dal pedone e6, attaccato anche dal cavallo c5.",
+        "Tocca a te. Prendi il cavallo d5 con la tua torre.",
+        "Segui il re bianco: mangia il pedone d5 mentre i pedoni neri arrivano tardi."
       ],
       "why": {
-        "1": "Rxd5! exd5: ogni difensore vicino a c7 riceve il colpo da solo. Colpisci il coordinamento prima che esista."
+        "1": "Txd5! vince il cavallo — il pedone e6 è il suo unico difensore, e rifiutare lascia un cavallo gratis al Bianco. exd5 trascina quel pedone fuori da e6, così Ca6+ infilza re c7 e torre b8: ovunque vada il re, Cxb8 vince la torre, e Kxb7, come giocata, si limita a intascare prima il pedone b7. Kxb8 ricattura il cavallo, poi Te3 marcia verso il pedone isolato d5 mentre il re nero resta legato alla colonna b: il Bianco vince questo finale."
+      },
+      "notes": {
+        "2": {
+          "1": "Kd4 avanza verso il pedone d5 — il re diventa un pezzo combattente.",
+          "3": "Kxd5 raccoglie il pedone costato la torre al Nero.",
+          "5": "fxg4 cattura l'avanzata del pedone e lascia partire i pedoni passati bianchi."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Il Nero gioca g5, cercando una casa di fuga e controgioco — troppo lento contro il re attivo.",
+          "2": "h5 sostiene il pedone g5 da dietro — ancora troppo lento.",
+          "4": "g4 penetra nel campo bianco, ma il pedone viene semplicemente catturato dopo."
+        }
       }
     },
     "masterclass-kasparov-3": {
       "title": "La scuola di Kasparov: il colpo di cavallo contro Roos",
-      "intro": "Garry Kasparov giocava a scacchi come una guerra totale: ogni pezzo coordinato, ogni pedone un ariete. Qui un colpo di cavallo — Nf4 — colpisce difensori scoordinati.",
+      "intro": "Il re bianco in h2 conserva fughe verso g3, h1 e g1, ma i suoi guardiani sono esposti: il alfiere in g2 e il pedone in h3 stanno proprio dove atterra un cavallo in f4. Cf4 offre quel cavallo al alfiere e3 e al cavallo e2, con pedone e5 e alfiere g5 in attesa dietro.",
       "steps": [
-        "Nf4 in f4: un colpo di cavallo contro difensori scoordinati vicino a h2.",
-        "Trova il colpo di cavallo.",
-        "Ogni difensore ha ricevuto il colpo da solo: colpisci il coordinamento prima che si formi."
+        "Cf4 è attaccato dal alfiere e3 e dal cavallo e2, sostenuto da pedone e5 e alfiere g5; colpisce alfiere g2 e pedone h3 vicino al re h2.",
+        "Tocca al Nero. Offri il cavallo in f4.",
+        "Il Nero continua a stringere il re h2: donna in f6, torre in e8, la donna mira il pedone g4."
       ],
       "why": {
-        "1": "Nf4! Bxf4: ogni difensore vicino a h2 riceve il colpo da solo. Colpisci il coordinamento prima che esista."
+        "1": "Cf4! atterra colpendo alfiere g2 e pedone h3 accanto al re h2. La miglior difesa Cxf4 lascia il Nero solo di circa ottanta centesimi meglio — un leggero vantaggio, non una vittoria, quindi un compenso modesto. Axf4, come giocata, entra in Axf4+!, e Cxf4 è la miglior ricattura secondo il motore contro lo scacco. exf4 riconquista allora il cavallo con il pedone e, incuneato accanto al pedone bianco g3; Ae4 prova a scambiare via la pressione, e g6 consolida per il salto della donna verso f6."
+      },
+      "notes": {
+        "2": {
+          "1": "Df6 mira il pedone f4 e il fianco esposto del re bianco.",
+          "3": "Rfe8 porta la torre f8: ogni pezzo nero ora punta al campo h2.",
+          "5": "Dg5 attacca il pedone g4 che tiene insieme il fianco del re bianco."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Il alfiere bianco indietreggia in g2, senza ancora aiutare il suo re.",
+          "2": "Dd2 difende il pedone f4 per un momento — la pressione della donna lo travolge.",
+          "4": "Dc3 sposta la donna, ma il pedone g4 è il prossimo sotto attacco."
+        }
       }
     },
     "masterclass-kasparov-4": {
       "title": "La scuola di Kasparov: il colpo di cavallo contro Dunne",
-      "intro": "Garry Kasparov giocava a scacchi come una guerra totale: ogni pezzo coordinato, ogni pedone un ariete. Qui un colpo di cavallo — Nc5 — colpisce difensori scoordinati.",
+      "intro": "Il re bianco in g1 può solo scivolare verso h1 — pedoni f2, g2, h2 e torre f1 lo rinchiudono. Cc5 offre il cavallo al solo alfiere e3, con la donna c7 in attesa dietro la casa.",
       "steps": [
-        "Nc5 in c5: un colpo di cavallo contro difensori scoordinati vicino a g1.",
-        "Trova il colpo di cavallo.",
-        "Ogni difensore ha ricevuto il colpo da solo: colpisci il coordinamento prima che si formi."
+        "Unica fuga del re g1: h1 dietro i pedoni f2, g2, h2; Cc5 attaccato solo dal alfiere e3, donna c7 e pedone d6 dietro.",
+        "Tocca al Nero. Pianta il cavallo in c5.",
+        "Il materiale resta pari mentre i pedoni neri martellano il lato di donna: b5, la torre prende, il alfiere si sviluppa."
       ],
       "why": {
-        "1": "Nc5! Bxc5: ogni difensore vicino a g1 riceve il colpo da solo. Colpisci il coordinamento prima che esista."
+        "1": "Cc5! offre il cavallo al alfiere e3, suo unico attaccante. Axc5 — miglior difesa secondo il motore, che lascia comunque il Nero venti centesimi indietro — consente Dxc5, occupando il centro con la donna. Il Cd5 bianco pianta un cavallo centrale, ma Cxd5 rimuove l'intruso e la ricattura Axd5 consegna al Bianco un alfiere centrale che il Nero può sopportare. Tb8 sviluppa allora verso la colonna b: verdetto onesto, pressione pari a materiale pari, non una vittoria del Nero."
+      },
+      "notes": {
+        "2": {
+          "1": "b5 colpisce i pedoni bianchi a4 e c4 mentre la donna resta centrale.",
+          "3": "Txb5 vince il pedone provocato: la torre atterra mirando b2.",
+          "5": "Ae6 sviluppa il alfiere scuro verso il centro."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Td2 difende passivamente da d1 — non blocca nulla di importante.",
+          "2": "axb5 accetta la sfida di pedoni — e perde il pedone contro la torre.",
+          "4": "b3 avanza il pedone bianco di lato donna sperando che la pressione si dissolva — non accade."
+        }
       }
     },
     "masterclass-kasparov-5": {
       "title": "La scuola di Kasparov: il colpo di cavallo contro Rogers",
-      "intro": "Garry Kasparov giocava a scacchi come una guerra totale: ogni pezzo coordinato, ogni pedone un ariete. Qui un colpo di cavallo — Ncd5 — colpisce difensori scoordinati.",
+      "intro": "Il re nero in g8 ha solo la fuga h8 dietro i pedoni f7, g7 e h7. Cd5 pianta il cavallo dove solo il alfiere e6 lo contesta, mentre pedone e4, alfiere b3 e cavallo e3 proteggono tutti la casa.",
       "steps": [
-        "Ncd5 in d5: un colpo di cavallo contro difensori scoordinati vicino a g8.",
-        "Trova il colpo di cavallo.",
-        "Ogni difensore ha ricevuto il colpo da solo: colpisci il coordinamento prima che si formi."
+        "Cd5 difeso solo dal alfiere e6, tenuto da pedone e4, alfiere b3 e cavallo e3; unica fuga del re g8: h8 dietro i suoi pedoni.",
+        "Tocca a te. Porta il cavallo c3 in d5.",
+        "Guarda la torre venire in d1 e il cavallo irrompere in c7 mentre la donna nera non colpisce nulla."
       ],
       "why": {
-        "1": "Ncd5! Nxb3: ogni difensore vicino a g8 riceve il colpo da solo. Colpisci il coordinamento prima che esista."
+        "1": "Cd5! occupa l'avamposto: il alfiere e6 è il suo unico contestatore, e Axe6 Axe6 scambia verso un forte alfiere centrale in e6 per il Bianco. Rifiutare con g6 è la miglior difesa secondo il motore e lascia il Bianco di appena dieci centesimi meglio — in pratica, pari. Cxb3, come giocata, afferra il alfiere, ma axb3 ricattura e apre la colonna a dietro il nuovo pedone b3. Dopo g6, Th1 mette il re al sicuro, e Dd3 sostiene il cavallo d5 lungo la colonna mentre sorveglia a6: pressione guadagnata gratis, senza pretesa materiale."
+      },
+      "notes": {
+        "2": {
+          "1": "Td1 centralizza la torre a1 dietro il cavallo d5.",
+          "3": "Kg1 riporta il re al riparo — h1 era solo una casa d'attesa.",
+          "5": "Cc7 irrompe su torre a8, pedone a6 e casa e8: il cavallo d'avamposto incassa il suo giro."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Kh8 porta il re nell'angolo — nessuna fuga guadagnata, solo sicurezza.",
+          "2": "Dh4 colpisce il pedone e4 da lontano — Kg1 lo ignora.",
+          "4": "Td8 copre finalmente le irruzioni del cavallo — Cc7 arriva comunque."
+        }
       }
     },
     "masterclass-kasparov-6": {
       "title": "La scuola di Kasparov: il colpo di cavallo contro Rogers",
-      "intro": "Garry Kasparov giocava a scacchi come una guerra totale: ogni pezzo coordinato, ogni pedone un ariete. Qui un colpo di cavallo — Nxd6 — colpisce difensori scoordinati.",
+      "intro": "Il pedone d6 non ha alcun difensore, e da d6 il cavallo che lo cattura copre f7 accanto alle fughe del re h8. Cxd6 intasca semplicemente quel pedone — la vera lotta inizia una mossa dopo, per la torre c8.",
       "steps": [
-        "Nxd6 in d6: un colpo di cavallo contro difensori scoordinati vicino a h8.",
-        "Trova il colpo di cavallo.",
-        "Ogni difensore ha ricevuto il colpo da solo: colpisci il coordinamento prima che si formi."
+        "Il pedone d6 non ha difensori, quindi il cavallo c4 lo cattura gratis; il cavallo d6 attacca f7, coprendo la fuga g8 del re h8.",
+        "Tocca a te. Cattura il pedone d6 indifeso.",
+        "Due cavalli molestano i alfieri smarriti: prima Cxf5, poi l'altro cavallo si posta in e7."
       ],
       "why": {
-        "1": "Nxd6! Bxd1: ogni difensore vicino a h8 riceve il colpo da solo. Colpisci il coordinamento prima che esista."
+        "1": "Cxd6! vince il pedone gratis — nessun pezzo nero difende d6. La miglior difesa Tc6 blocca il cavallo e tiene il Bianco a circa venticinque centesimi, pari assoluto; Axd1, come giocata, afferra la torre d1 ma lascia che Cxc8 vinca la torre c8 in cambio. Ah5 ritira il alfiere invece di ricatturare, Ce7 posta il cavallo attaccando f5 e g8, f3 spinge contro il re bianco, e gxf3 ricattura con il pedone g: il Bianco emerge con il pedone pieno con cui iniziava la sequenza, più un secondo da f4."
+      },
+      "notes": {
+        "2": {
+          "1": "Cxf5 attacca alfiere h6 e donna h4 insieme.",
+          "3": "Ce7 rinforza f5 e mira g8, dove il re nero non può ancora stabilirsi.",
+          "5": "Kg1 esce dalla gittata della donna sulla colonna h prima che i cavalli finiscano."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Ag7 prova a ripararsi dietro il re — il cavallo prende semplicemente in f5.",
+          "2": "Dh3 si lancia contro il re bianco — non vince pedoni e perde tempo.",
+          "4": "Af6 si sviluppa verso i cavalli e7 e f5 — entrambi restano difesi e piazzati."
+        }
       }
     },
     "masterclass-kasparov-7": {
       "title": "La scuola di Kasparov: la penetrazione di pedone contro Sendur",
-      "intro": "Garry Kasparov giocava a scacchi come una guerra totale: ogni pezzo coordinato, ogni pedone un ariete. Qui una penetrazione di pedone — f5 — colpisce difensori scoordinati.",
+      "intro": "Il cavallo nero in c7 siede accanto alla torre a8 sostenendo il pedone e6, mentre il re g8 si nasconde dietro i pedoni f7, g7 e h7 con h8, g7 e f8 come fughe. f5 attacca il pedone g6 che protegge quel re, con il alfiere g4 dietro la spaccata.",
       "steps": [
-        "f5 in f5: una penetrazione di pedone contro difensori scoordinati vicino a g8.",
-        "Trova la penetrazione di pedone.",
-        "Ogni difensore ha ricevuto il colpo da solo: colpisci il coordinamento prima che si formi."
+        "f5 colpito solo dal pedone g6, protetto dal alfiere g4; fxg6 strappa la copertura al re g8, fughe h8, g7, f8 dietro il suo muro di pedoni.",
+        "Tocca a te. Sfonda con il pedone f in f5.",
+        "Il Bianco fa rotolare il pedone h contro la copertura g6 distrutta mentre la torre d7 sonda la settima traversa."
       ],
       "why": {
-        "1": "f5! Bxc7: ogni difensore vicino a g8 riceve il colpo da solo. Colpisci il coordinamento prima che esista."
+        "1": "f5! minaccia fxg6, strappando il pedone g6 dalla copertura del re g8. Axc7 — miglior difesa nera, che lascia il Bianco comunque di circa centocinquantacinque centesimi meglio — afferra il cavallo come controgioco. fxg6 apre nondimeno la diagonale per il alfiere c1, la ricattura fxg6 con il pedone f entra in Ah6 mirando f8 e g7, Ae5 blocca verso il lato del re, e Td1 centralizza sulla colonna d: il Bianco ha scambiato il cavallo per un lato del re distrutto e un chiaro vantaggio."
+      },
+      "notes": {
+        "2": {
+          "1": "Td7 sale alla settima, attaccando b7 e la casa f7 che il re non protegge più.",
+          "3": "h4 prepara h5 contro g6 — la tempesta di pedoni riprende con la torre già dentro.",
+          "5": "h5 colpisce il pedone g6: il pedone di copertura deve muoversi o cadere."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Te8 difende l'ultima traversa in passività — Td7 arriva comunque.",
+          "2": "Ad6 blocca accanto al pedone e6 e mira h2 — h4 lo ignora.",
+          "4": "a5 è un gesto sul lato di donna mentre l'attacco si costruisce sull'altra ala."
+        }
       }
     },
     "masterclass-kasparov-8": {
-      "title": "La scuola di Kasparov: il colpo di torre contro Sendur",
-      "intro": "Garry Kasparov giocava a scacchi come una guerra totale: ogni pezzo coordinato, ogni pedone un ariete. Qui un colpo di torre — Rad1 — colpisce difensori scoordinati.",
+      "title": "La scuola di Kasparov: l'offerta di scambio di torre contro Sendur",
+      "intro": "Dalla stessa partita, il alfiere h6 copre f8 e g7, lasciando al re g8 solo la fuga h8. Td1 offre ora uno scambio di torri in d1, dove difende solo la torre d8 — la torre f1 attende dietro l'offerta.",
       "steps": [
-        "Rad1 in d1: un colpo di torre contro difensori scoordinati vicino a g8.",
-        "Trova il colpo di torre.",
-        "Ogni difensore ha ricevuto il colpo da solo: colpisci il coordinamento prima che si formi."
+        "Il alfiere h6 copre f8 e g7, lasciando al re g8 solo h8; Td1 offerto dove la torre d8 sola presidia d1, torre f1 dietro.",
+        "Tocca a te. Offri lo scambio di torre in d1.",
+        "Il cuneo e6 strappa i alfieri al re g8: Axe6, scacco, e torre in f7 dopo."
       ],
       "why": {
-        "1": "Rad1! Rxd1: ogni difensore vicino a g8 riceve il colpo da solo. Colpisci il coordinamento prima che esista."
+        "1": "Td1! offre lo scambio sulla sola casa presidiata dalla torre d8. Rifiutare con Te8 è la miglior difesa nera e lascia il Bianco comunque di circa duecentocinquanta centesimi meglio, quando Td7 atterra sulla settima. Txd1, come giocata, consente Txd1, scambiando le torri ma lasciando alfiere h6 e cuneo e6 a fissare il re g8. Ad6 si piazza accanto a quel cuneo, e Tf1 riporta la torre sulla colonna f mirando f7: la linea del rifiuto è migliore per il Bianco, la cattura giocata molto peggiore — circa settecento centesimi alla fine."
+      },
+      "notes": {
+        "2": {
+          "1": "Axe6+ rimuove il alfiere intruso con scacco — il re g8 è spinto in h8.",
+          "3": "c3 libera d2 e prepara b4 contro il lato di donna nero.",
+          "5": "g4 si espande davanti al re e prepara g5."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Axe6 cattura il pedone cuneo — il Bianco ricattura con scacco.",
+          "2": "Kh8 si nasconde nell'angolo mentre Tf1 poi mira f7.",
+          "4": "Te8 si muove passivamente dietro il re — l'espansione bianca continua comunque."
+        }
       }
     },
     "masterclass-kasparov-9": {
       "title": "La scuola di Kasparov: il colpo di alfiere contro Panchenko",
-      "intro": "Garry Kasparov giocava a scacchi come una guerra totale: ogni pezzo coordinato, ogni pedone un ariete. Qui un colpo di alfiere — Be4 — colpisce difensori scoordinati.",
+      "intro": "Il re nero in e8 può ancora arroccare o andare in f8 o d8, quindi Ae4 non è uno schema di matto. Offre lo scambio dei alfieri in e4 dove solo il alfiere c6 attacca, con il cavallo c3 che ricattura dietro — lo scambio lascia al Bianco la colonna d e il centro.",
       "steps": [
-        "Be4 in e4: un colpo di alfiere contro difensori scoordinati vicino a e8.",
-        "Trova il colpo di alfiere.",
-        "Ogni difensore ha ricevuto il colpo da solo: colpisci il coordinamento prima che si formi."
+        "Il re e8 può ancora fuggire in f8, d8 o arroccare; Ae4 attaccato solo dal alfiere c6, cavallo c3 che ricattura dietro.",
+        "Tocca a te. Offri lo scambio dei alfieri in e4.",
+        "La partita pari continua: il re va in f8, i pedoni iniziano a rotolare, la torre si unisce in f1."
       ],
       "why": {
-        "1": "Be4! Bxe4: ogni difensore vicino a e8 riceve il colpo da solo. Colpisci il coordinamento prima che esista."
+        "1": "Ae4! offre lo scambio dove solo il alfiere c6 attacca. Rifiutare con Cxe5 è la miglior difesa secondo il motore e valuta pari assoluto, quindi il Bianco guadagna solo la colonna d aperta. Axe4, come giocata, consente Cxe4 ricatturando al centro, e Cxe5 afferra il pedone e5 prima che Dd4 colpisca quel cavallo e il centro. f6 difende il cavallo, poi Cd6+ pianta il cavallo dando scacco e colpendo f7, b7 e c8: un pedone sotto, il Bianco ha compenso pieno — pari assoluto, non di più."
+      },
+      "notes": {
+        "2": {
+          "1": "g4 prepara g5 contro f6 e h7, iniziando il lavoro di pedoni del Bianco.",
+          "3": "Thf1 centralizza la torre h1 verso f6, il pedone che difendeva il vicinato del cavallo e5.",
+          "5": "h4 prepara h5, mantenendo viva la partita pari sul lato del re."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Kf8 esce dallo scacco del cavallo — l'arrocco è morto con la mossa del re.",
+          "2": "h6 ferma g5 per ora e crea una casa di fuga.",
+          "4": "Kg8 torna verso il riparo mentre i pedoni bianchi continuano ad avanzare."
+        }
       }
     },
     "masterclass-kasparov-10": {
       "title": "La scuola di Kasparov: la mossa di re contro Panchenko",
-      "intro": "Garry Kasparov giocava a scacchi come una guerra totale: ogni pezzo coordinato, ogni pedone un ariete. Qui avanza il re stesso — Ke2 — mentre i difensori restano scoordinati.",
+      "intro": "Il re bianco in d2 è in scacco dalla donna a5, e quel stesso re maschera la colonna della torre d1. Il re nero in h8 non ha alcuna mossa — torre g8, torre h7 e cavallo f7 lo rinchiudono, con la donna f6 che copre il cavallo g7. Te2 esce da entrambe le linee insieme.",
       "steps": [
-        "Ke2 in e2: il re si centralizza — i difensori vicino a h8 restano scoordinati.",
-        "Trova la mossa di re.",
-        "Ogni difensore ha ricevuto il colpo da solo: colpisci il coordinamento prima che si formi."
+        "Il re bianco d2 sta sulla diagonale della donna a5 e blocca la torre d1; Te2 esce da entrambe, scoprendo Td7 contro il re h8 senza fuga.",
+        "Tocca a te. Porta il re in e2 e libera la torre.",
+        "Pulizia finale: la torre dà scacco da g2, il re scivola in f1, e h6 spinge il pedone passato."
       ],
       "why": {
-        "1": "Ke2! Rgxg7: ogni difensore vicino a h8 riceve il colpo da solo. Colpisci il coordinamento prima che esista."
+        "1": "Te2! esce dalla diagonale della donna a5 e dalla colonna della torre d1 in una sola mossa. Txg7 afferra il cavallo come giocata — qualsiasi difesa perde comunque la donna, con il miglior rifiuto del motore Da2 che lascia il Bianco di circa millequattrocentoottanta centesimi meglio. Td7 atterra ora attaccando il cavallo f7 sulla settima, Db6 contrattacca invano, e Dxb6 vince semplicemente la donna: Txg1 disperato afferra la torre g1, Dxg1 ricattura, e il Bianco tiene donna per torre e cavallo contro un re senza uscita."
+      },
+      "notes": {
+        "2": {
+          "1": "Db6 attacca il pedone b5 e tiene stretta la rete di matto mentre la torre dà scacco.",
+          "3": "Tf1 esce dallo scacco della torre e attacca quella torre in g2.",
+          "5": "h6 spinge il pedone passato h, ora sostenuto dalla donna b6."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Tg7 difende verso g1 — la donna semplicemente si sposta in b6.",
+          "2": "Tg2+ dà scacco dal lato, spingendo il re in f1.",
+          "4": "Tg7 indietreggia — il pedone h bianco rotola comunque dopo."
+        }
       }
     },
     "masterclass-fischer-2": {
-      "title": "La scuola di Fischer: la mossa chiara contro Sharp",
-      "intro": "Il genio di Bobby Fischer era la lucidità: una sola mossa chiaramente migliore, giocata senza dramma. Ogni lezione: la mossa che i computer classificano ancora prima, e perché nient’altro si avvicinava.",
+      "title": "Fischer contro Sharp: la donna trova a3",
+      "intro": "Contro Sharp, la donna di Fischer era profonda in d6 e la torre nera era appena arrivata in d8. La ritira in a3, mira il pedone a6 e prepara Td6.",
       "steps": [
-        "Qa3 in a3: migliora il pezzo peggiore, senza perdere nulla né impegnarsi.",
-        "Trova la mossa più chiara.",
-        "La mossa più chiara ha conservato tutto: vantaggio intatto, opzioni aperte, nulla perso."
+        "Donna in d6 sulla colonna aperta di Td1; Da3 la salva, attacca il pedone a6 lungo la colonna a e tiene armata l'invasione Td6.",
+        "Tocca al bianco. Da3 — la donna lascia d6 per la colonna a aperta.",
+        "Guarda Td6 tornare — stavolta prende in f6."
       ],
       "why": {
-        "1": "Qa3! h6: nessuna tattica vince ancora — migliora il pezzo peggiore in a3, senza perdere nulla, con tutte le opzioni aperte."
+        "1": "Da3! lascia la colonna di Td1 e mira a6 (a4 e a5 sono vuote), rifiutando di difendere una donna che aveva già fatto il suo lavoro. h6 è la miglior risposta nera alla pari con a5; Td6 invade allora, mirando Cc6 e Ad7. Ce8 attacca quella torre, Td2 retrocede in ordine e Ted1 raddoppia dietro. Verdetto del motore: il bianco è già meglio di circa 2,4 pedoni — la difesa perfetta conserva quel vantaggio, senza matto forzato."
+      },
+      "notes": {
+        "2": {
+          "1": "Td6 torna sulla casa lasciata libera da Ce8, ora alla pari con Cf6 sulla traversa 6.",
+          "3": "La torre prende il cavallo — il pedone g7 deve ricatturare e allenta la copertura del re.",
+          "5": "Ch5 salta accanto al pedone g7-f6, mirando f6 e la colonna g indebolita."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Te8 sposta la torre in e8 — una guardia lontana per Cf6.",
+          "2": "a5 avanza coprendo b4: Da3 non può più scappare in diagonale.",
+          "4": "gxf6 ricattura, ma il pedone g lascia aperto il rifugio del re."
+        }
       }
     },
     "masterclass-fischer-3": {
-      "title": "La scuola di Fischer: la mossa chiara contro Sharp",
-      "intro": "Il genio di Bobby Fischer era la lucidità: una sola mossa chiaramente migliore, giocata senza dramma. Ogni lezione: la mossa che i computer classificano ancora prima, e perché nient’altro si avvicinava.",
+      "title": "Fischer contro Sharp: Ab3 mira f7",
+      "intro": "Tre mosse dopo nella stessa partita contro Sharp, l'alfiere di Fischer resta accovacciato in c2 dietro il proprio pedone e4. Ab3 lo mette sulla lunga diagonale verso f7, dove Rg8 fa la guardia da solo.",
       "steps": [
-        "Bb3 in b3: migliora il pezzo peggiore, senza perdere nulla né impegnarsi.",
-        "Trova la mossa più chiara.",
-        "La mossa più chiara ha conservato tutto: vantaggio intatto, opzioni aperte, nulla perso."
+        "Alfiere in c2 tappato dal pedone e4; Ab3 (difeso da Da3 e dal pedone a2) apre la diagonale b3-f7, dove f7 è custodita solo da Rg8.",
+        "Tocca al bianco. Ab3 — l'alfiere prende la diagonale verso f7.",
+        "Guarda cadere il pedone f7 — poi il cavallo scopre Ab3."
       ],
       "why": {
-        "1": "Bb3! Rc5: nessuna tattica vince ancora — migliora il pezzo peggiore in b3, senza perdere nulla, con tutte le opzioni aperte."
+        "1": "Ab3! mira f7 lungo c4-d5-e6, case che il nero non può bloccare, e l'alfiere è al sicuro — Da3 e il pedone a2 coprono b3, mentre Cb4 colpisce c2, la casa appena lasciata. Tc5 vaga; Ted1 raddoppia invece le torri d, Dc7 si sposta e Cg5 si unisce all'assedio di f7 da g5. Cc2 sacrifica il cavallo per deviare Td2 — Txc2 semplicemente lo mangia. Il rifiuto del motore, Cc6, lascia comunque il bianco meglio di circa quattro pedoni; la linea giocata gonfia soltanto quel vantaggio."
+      },
+      "notes": {
+        "2": {
+          "1": "Cxf7 raccoglie il pedone custodito da Ab3 — e scherma Rg8 da quell'alfiere per una mossa.",
+          "3": "Ce5 lascia f7 e scopre la diagonale Ab3-g8: scacco di scoperta.",
+          "5": "Cf7+ dà di nuovo scacco dalla vecchia casa del pedone, il cavallo gira con tempo."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Tc8 (da d8) mette via la torre — non può difendere f7.",
+          "2": "Txc2 strappa la torre in c2 — Ab3 la custodisce, la perdita è temporanea.",
+          "4": "Rh8 fugge dalla diagonale di Ab3 — lo stesso cavallo darà scacco da f7."
+        }
       }
     },
     "masterclass-fischer-4": {
-      "title": "La scuola di Fischer: la mossa chiara contro Walz",
-      "intro": "Il genio di Bobby Fischer era la lucidità: una sola mossa chiaramente migliore, giocata senza dramma. Ogni lezione: la mossa che i computer classificano ancora prima, e perché nient’altro si avvicinava.",
+      "title": "Fischer contro Walz: Dd7 colpisce Td3",
+      "intro": "Contro Walz, Fischer con il nero fronteggia il cuneo bianco in f6 e la torre esposta in d3. Dd7 attacca quella torre lungo la colonna d aperta e copre il cavallo e7 in una mossa.",
       "steps": [
-        "Qd7 in d7: migliora il pezzo peggiore, senza perdere nulla né impegnarsi.",
-        "Trova la mossa più chiara.",
-        "La mossa più chiara ha conservato tutto: vantaggio intatto, opzioni aperte, nulla perso."
+        "Dd7 attacca Td3 lungo la colonna d vuota (d4-d6 libere) e copre Ce7, il cavallo attaccato dal pedone bianco f6; il pedone f7 e Ag7 non custodiscono e7.",
+        "Tocca al nero. Dd7 — la donna colpisce la torre d3 e copre e7.",
+        "Guarda c4 chiudere d3 — poi la torre cambia in e1."
       ],
       "why": {
-        "1": "Qd7! fxe7: nessuna tattica vince ancora — migliora il pezzo peggiore in d7, senza perdere nulla, con tutte le opzioni aperte."
+        "1": "Dd7! lega Td3 alla colonna d e dà a Ce7 la sua unica vera guardia. La miglior difesa, Ae2, lascia il bianco meglio di circa quattro pedoni — il nero è semplicemente peggio e deve salvarsi. Il giocato fxe7 afferra il cavallo; Dxe7 ricattura il pedone, il negligente Ag2 sblocca allora il colpo di Td3 su Ag3 (Af3 ostruiva la traversa 3), Dd7 rinnova l'attacco, g5 non può salvare la torre e Td1 invade verso una quasi parità. Arco onesto: una posizione perdente risalita fino alla parità grazie agli errori del bianco, non una confutazione."
+      },
+      "notes": {
+        "2": {
+          "1": "c4 pianta il pedone sulla soglia di d3, negando a Td1 una casa di ritorno.",
+          "3": "Txe1+ cambia le torri con scacco — Kxe1 trascina il re in e1.",
+          "5": "Db5 atterra, mirando il pedone b2 lungo la colonna b con la posizione pari."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Kf2 schiva l'invasione di Td1 sulla traversa 1, lasciando Te1 da cambiare.",
+          "2": "De2 cerca di custodire e1 — Td1 prende la torre comunque.",
+          "4": "Kxe1 ricattura l'invasore — cambi fatti, materiale pari."
+        }
       }
     },
     "masterclass-fischer-5": {
-      "title": "La scuola di Fischer: la mossa chiara contro Sharp",
-      "intro": "Il genio di Bobby Fischer era la lucidità: una sola mossa chiaramente migliore, giocata senza dramma. Ogni lezione: la mossa che i computer classificano ancora prima, e perché nient’altro si avvicinava.",
+      "title": "Fischer contro Sharp: Ac2 sfugge a Ca5",
+      "intro": "In una partita precedente contro Sharp, il cavallo nero in a5 mira l'alfiere di Fischer in b3. Ac2 schiva il cavallo, e il pedone d bianco è pronto a colpire e5.",
       "steps": [
-        "Bc2 in c2: migliora il pezzo peggiore, senza perdere nulla né impegnarsi.",
-        "Trova la mossa più chiara.",
-        "La mossa più chiara ha conservato tutto: vantaggio intatto, opzioni aperte, nulla perso."
+        "Ca5 attacca Ab3 (il cavallo colpisce b3, c4, c6); Ac2 salva l'alfiere, lo riorienta dietro il pedone e4 verso h7 e libera il pedone d4 per colpire e5.",
+        "Tocca al bianco. Ac2 — l'alfiere esce dalla portata di Ca5.",
+        "Guarda Dd6 continuare a infastidire b8 — il pedone c5 resta sparito."
       ],
       "why": {
-        "1": "Bc2! c5: nessuna tattica vince ancora — migliora il pezzo peggiore in c2, senza perdere nulla, con tutte le opzioni aperte."
+        "1": "Ac2! sfugge a Ca5, i cui altri colpi (c4, c6) inseguono solo aria, e la diagonale dell'alfiere verso h7 si risveglia quando e4 avanza. c5 — giocata; h6 è altrettanto buona, entrambe lasciano il bianco meglio di circa 1,8 pedoni — osa dxe5; dxe5 ricattura, Dd6 invade colpendo Tb8 via c7 e il pedone c5, Cc6 non può custodire c5 e Dxc5 lo raccoglie. Verdetto onesto: un pedone pulito e un vantaggio stabile, senza matto promesso."
+      },
+      "notes": {
+        "2": {
+          "1": "Dd6 torna, ancora fissando Tb8 via c7 — il raid del pedone non è finito.",
+          "3": "Dd3 scende in d3, allineandosi su h7 quando il pedone e4 si scosta.",
+          "5": "Ch4 salta, mirando f5 e tenendo ogni pezzo nero inchiodato a difendere."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "h6 custodisce g5 — una piccola concessione mentre la donna bianca incombe.",
+          "2": "Ae7 difende Cf6 e sblocca De8 — due compiti, nessuno ferma Dd3.",
+          "4": "Dc8 custodisce finalmente Tb8 — il bianco possiede già il pedone extra e il centro."
+        }
       }
     },
     "masterclass-fischer-6": {
-      "title": "La scuola di Fischer: la mossa chiara contro Sharp",
-      "intro": "Il genio di Bobby Fischer era la lucidità: una sola mossa chiaramente migliore, giocata senza dramma. Ogni lezione: la mossa che i computer classificano ancora prima, e perché nient’altro si avvicinava.",
+      "title": "Fischer contro Sharp: dxe5 apre d6",
+      "intro": "Più tardi nella stessa partita contro Sharp, la spinta c5 nera rivendica il centro. dxe5 scambia i pedoni in e5 e libera la casa d6 per l'invasione della donna bianca.",
       "steps": [
-        "dxe5 in e5: migliora il pezzo peggiore, senza perdere nulla né impegnarsi.",
-        "Trova la mossa più chiara.",
-        "La mossa più chiara ha conservato tutto: vantaggio intatto, opzioni aperte, nulla perso."
+        "dxe5 scambia pedoni centrali (e5 custodito dal pedone d6 e De8); la ricattura dxe5 libera d6, invitando Dd6 contro il pedone c5 e la diagonale di Tb8.",
+        "Tocca al bianco. dxe5 — scambia i pedoni, apre la strada della donna verso d6.",
+        "Guarda la donna scivolare d3-f3 — f7 resta sotto tiro."
       ],
       "why": {
-        "1": "dxe5! dxe5: nessuna tattica vince ancora — migliora il pezzo peggiore in e5, senza perdere nulla, con tutte le opzioni aperte."
+        "1": "dxe5! accetta lo scambio di pedoni — dxc5 vale lo stesso per il motore (circa 200cp contro 188), quindi nessuna magia è rivendicata per la scelta in sé. La ricattura dxe5 libera d6: Dd6 atterra colpendo c5 e Tb8 via c7, Cc6 copre e5 non c5, Dxc5 intasca il pedone, h6 sonda invano e Dd6 ripete semplicemente la pressione. Il motore mantiene il bianco meglio di circa due pedoni per tutto il percorso — solidità costruita pedone dopo pedone, non una tattica."
+      },
+      "notes": {
+        "2": {
+          "1": "Dd3 cambia angolo, ora mirando h7 lungo d3-h7 quando e4 si muove.",
+          "3": "Ch4 mira f5 mentre l'assenza del pedone c5 allenta il centro nero.",
+          "5": "Df3 si unisce alla batteria della colonna f dietro Cf3, fissando la copertura di f7."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Ae7 copre Cf6 da d7 — l'alfiere retrocede per tenere insieme il lato re.",
+          "2": "Dc8 custodisce Tb8 e centralizza — il pedone extra del bianco resta.",
+          "4": "Td8 sposta la torre b8 al sicuro — il centro è del bianco per espandersi."
+        }
       }
     },
     "masterclass-fischer-7": {
-      "title": "La scuola di Fischer: la mossa chiara contro Walz",
-      "intro": "Il genio di Bobby Fischer era la lucidità: una sola mossa chiaramente migliore, giocata senza dramma. Ogni lezione: la mossa che i computer classificano ancora prima, e perché nient’altro si avvicinava.",
+      "title": "Fischer contro Walz: Dxe7 afferra il cuneo",
+      "intro": "Una mossa dopo contro Walz, il pedone bianco f6 prende in e7 ma atterra indifeso. Dxe7 raccoglie il pedone-cuneo — e l'invasione nera sulla colonna d fa il resto.",
       "steps": [
-        "Qxe7 in e7: migliora il pezzo peggiore, senza perdere nulla né impegnarsi.",
-        "Trova la mossa più chiara.",
-        "La mossa più chiara ha conservato tutto: vantaggio intatto, opzioni aperte, nulla perso."
+        "Pedone e7 (da f6) custodito da nessuno — Ce4, Ag3, Te1 (bloccata da Ce4) mancano tutti e7; Dxe7 lo vince e riattacca Td3 via d7.",
+        "Tocca al nero. Dxe7 — prendi il pedone-cuneo indifeso.",
+        "Guarda Td1 scambiare le torri — poi Dd5 si centralizza."
       ],
       "why": {
-        "1": "Qxe7! Bg2: nessuna tattica vince ancora — migliora il pezzo peggiore in e7, senza perdere nulla, con tutte le opzioni aperte."
+        "1": "Dxe7! intasca il pedone che nessuno custodisce. La miglior difesa, Ae2, lascia il bianco meglio di circa tre pedoni — il nero è ancora peggio, il salvataggio incompiuto. Il giocato Ag2 sblocca inspiegabilmente il colpo di Td3 su Ag3 (Af3 ostruiva la traversa 3) e abbandona e2; Dd7 rinnova l'attacco, g5 non può salvare la torre, Td1 invade colpendo Te1, Kf1 si sposta e Kf8 consolida. Verdetto finale del motore: quasi pari — il pedone ha ricomprato la libertà della torre, nient'altro."
+      },
+      "notes": {
+        "2": {
+          "1": "Txe1+ incassa l'invasione in d1 con scacco — il re deve ricatturare.",
+          "3": "Dd5 si centralizza, mirando Ce4 e la colonna d appena lasciata dal bianco.",
+          "5": "Ke7 cammina verso il centro, re attivo e posizione pari."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Af3 ritira l'alfiere in f3 — non custodisce più nulla in e1.",
+          "2": "Kxe1 ricattura l'invasore — cambi fatti, materiale pari.",
+          "4": "Dd2 custodisce i dintorni di e1 — troppo tardi per tenere le torri appaiate."
+        }
       }
     },
     "masterclass-fischer-8": {
-      "title": "La scuola di Fischer: la mossa chiara contro Reshevsky",
-      "intro": "Il genio di Bobby Fischer era la lucidità: una sola mossa chiaramente migliore, giocata senza dramma. Ogni lezione: la mossa che i computer classificano ancora prima, e perché nient’altro si avvicinava.",
+      "title": "Fischer contro Reshevsky: Axe4+ trascina il cavallo",
+      "intro": "Contro Reshevsky, Fischer con il nero individua l'alfiere bianco in e4, custodito solo da Cg5. Axe4+ dà scacco a Rg2 e trascina quel cavallo dal suo posto in una mossa.",
       "steps": [
-        "Bxe4+ in e4: migliora il pezzo peggiore, senza perdere nulla né impegnarsi.",
-        "Trova la mossa più chiara.",
-        "La mossa più chiara ha conservato tutto: vantaggio intatto, opzioni aperte, nulla perso."
+        "Axe4+ dà scacco a Rg2 lungo e4-f3-g2; l'unico difensore dell'alfiere e4 è Cg5, e la ricattura Cxe4 apre Cxd4xb5 contro Cb5 (pedone a6 solo).",
+        "Tocca al nero. Axe4+ — scacco, e trascina Cg5 fuori dalla sua guardia.",
+        "Guarda Cd6 atterrare — poi Tc7+ spinge Kf6 fuori."
       ],
       "why": {
-        "1": "Bxe4+! Nxe4: nessuna tattica vince ancora — migliora il pezzo peggiore in e4, senza perdere nulla, con tutte le opzioni aperte."
+        "1": "Axe4+! è logica forzata, non speranza: le mosse di re (Rh2, Rh3) perdono comunque circa sette pedoni contro Cxb5. Cxe4 ricattura l'alfiere, Cxb5 raccoglie il cavallo che il pedone a6 non potrà salvare a lungo — persino axb5 perde la stessa torre dopo Cf6+ — Cf6+ dà scacco a Rg8 (il cavallo in f6 colpisce g8 e h7) forzando Kf7 allo scoperto, Cxe8 vince la torre e Txe8 ricattura il cavallo. Verdetto del motore: il nero è meglio di circa 1,6 pedoni per tutta la linea — un raccolto tattico pulito, valutato onestamente, senza matto annunciato."
+      },
+      "notes": {
+        "2": {
+          "1": "Cd6 pianta il cavallo superstite al centro, colpisce b7, f7 ed e8.",
+          "3": "Kf6 esce dalla traversa di Tc7 — il re si unisce alla lotta al centro.",
+          "5": "a5 avanza, fissando b4 e impedendo qualsiasi raid di cavallo di tornare."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "a4 sonda — le torri bianche non possono fermare il giro del cavallo.",
+          "2": "Tc7+ dà scacco lungo la traversa 7 — un tempo che ritarda soltanto Kf6.",
+          "4": "Tec1 consolida una torre — cavallo e pedoni neri restano più sani."
+        }
       }
     },
     "masterclass-fischer-9": {
-      "title": "La scuola di Fischer: la mossa chiara contro Reshevsky",
-      "intro": "Il genio di Bobby Fischer era la lucidità: una sola mossa chiaramente migliore, giocata senza dramma. Ogni lezione: la mossa che i computer classificano ancora prima, e perché nient’altro si avvicinava.",
+      "title": "Fischer contro Reshevsky: Cxb5 vince la torre",
+      "intro": "Reshevsky affronta poi la stessa coppia di cavalli dall'altro lato: Cd4 mira Cb5, custodito solo dal pedone a6. Cxb5 vince il cavallo — e Cf6+ vince la torre dietro.",
       "steps": [
-        "Nxb5 in b5: migliora il pezzo peggiore, senza perdere nulla né impegnarsi.",
-        "Trova la mossa più chiara.",
-        "La mossa più chiara ha conservato tutto: vantaggio intatto, opzioni aperte, nulla perso."
+        "Cb5 è custodito solo dal pedone a6; Cxb5 lo vince, e Ce4-f6+ (il cavallo colpisce Rg8) forza Kf7 così Cxe8 prende Te8 — axb5 non può fermare entrambe le cose.",
+        "Tocca al nero. Cxb5 — prendi il cavallo che il pedone a6 custodisce da solo.",
+        "Guarda di nuovo Tc7+ — re in f6, poi Ce4 ritorna."
       ],
       "why": {
-        "1": "Nxb5! Nf6+: nessuna tattica vince ancora — migliora il pezzo peggiore in b5, senza perdere nulla, con tutte le opzioni aperte."
+        "1": "Cxb5! incassa il premio di Cd4: la ricattura axb5 libera soltanto Ce4 per dare scacco. Cf6+ colpisce Rg8 da f6, Kf7 avanza sul percorso di Cxe8, Cxe8 raccoglie Te8, Txe8 ricattura il cavallo, a4 non può riaprire la ferita e Cd6 pianta il superstite al centro. Verdetto del motore: il nero meglio di circa 1,7 pedoni dall'inizio alla fine — reale, stabile, senza matto forzato."
+      },
+      "notes": {
+        "2": {
+          "1": "Kf6 risponde a Tc7+ marciando in avanti — lo scacco di torre non guadagna nulla di duraturo al bianco.",
+          "3": "a5 avanza coprendo b4 così il cavallo d6 mantiene le sue case di ritirata.",
+          "5": "Ce4 ritorna al vecchio trono e4, colpisce c3, g3 e f2 attorno a Rg2."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Tc7+ dà scacco lungo la settima — il re cammina semplicemente in f6.",
+          "2": "Tec1 raddoppia le torri sulla colonna c — l'avamposto del cavallo nero conta di più.",
+          "4": "T1c6 solleva la torre — Ce4 atterra comunque con tempo alla mossa successiva."
+        }
       }
     },
     "masterclass-carlsen-2": {
-      "title": "La scuola di Carlsen: chiudere contro Fant",
-      "intro": "Magnus Carlsen vince partite che altri pareggiano: non con combinazioni, ma convertendo la pressione mossa dopo mossa finché non resta nulla da difendere. Ogni lezione: il momento in cui la pressione diventa finale.",
+      "title": "Carlsen contro Fant: Cxe6+ porta la donna in e6",
+      "intro": "Contro Fant il cavallo bianco punta l’alfiere di e6, difeso solo dalla donna di d7. Cxe6+ vince quell’alfiere con scacco e adescata la donna in e6, dove la torre di e1 già sorveglia.",
       "steps": [
-        "Nxe6+ in e6 converte: spendi il vantaggio caldo con mosse forzate.",
-        "Trova il colpo di conversione.",
-        "Prima le mosse forzate, poi quelle tranquille: il vantaggio caldo è speso, la resistenza è finita."
+        "Re in f8, alfiere in e6 tenuto solo dalla donna in d7; lo scacco di cavallo rende e6 la casa da difendere due volte.",
+        "Tocca al Bianco: il cavallo prende l’alfiere di e6 con scacco.",
+        "Guardate la torre di e1 dare scacco sulla colonna e, donna di e2 a sostegno."
       ],
       "why": {
-        "1": "Nxe6+! Qxe6: mosse forzate finché il vantaggio è caldo — scacchi e catture prima, mosse tranquille dopo, la resistenza finisce."
+        "1": "Cxe6+! Dxe6 cattura il cavallo, ma Ah6+! è l’idea: lo scacco da h6 spinge il re in f7, la casa che difende la donna in e6. Rg8, Re8, Rxh6 e la torre g4-g7 lasciano tutti Txe6 vincere la donna, e Re7 permette Txe6+ con tempo di scacco. Txe6 Rxe6 è allora forzato, e Af4 ritira l’alfiere dalla torre di h8, protetto dalla donna di f3 e dal pedone di g3, guardando e5 attorno al re abbandonato. Rifiutare la cattura con il re in f7 perde solo l’alfiere pulito, il cavallo retrocede in f4; la cattura giocata perde la donna per la torre."
+      },
+      "notes": {
+        "2": {
+          "1": "Te1+ dà scacco sulla colonna e aperta; il re in e6 deve retrocedere in f7.",
+          "3": "De2 sostiene la torre di e1 e copre e5, la casa di invasione del cavallo.",
+          "5": "dxe5 cattura il cavallo invasore; il pedone di e5 è difeso dalla donna di e2 e dall’alfiere di f4."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Td8 porta la torre di h8 in d8, senza difendere nulla in e6.",
+          "2": "Rf7 retrocede: lo scacco sulla colonna e non permette di restare in e6.",
+          "4": "Ce5 invade e colpisce allo stesso tempo donna di e2, torre di g4 e alfiere di f4."
+        }
       }
     },
     "masterclass-carlsen-3": {
-      "title": "La scuola di Carlsen: chiudere contro Fant",
-      "intro": "Magnus Carlsen vince partite che altri pareggiano: non con combinazioni, ma convertendo la pressione mossa dopo mossa finché non resta nulla da difendere. Ogni lezione: il momento in cui la pressione diventa finale.",
+      "title": "Carlsen contro Fant: Txe6 incassa la donna in e6",
+      "intro": "Due mosse dopo nella stessa partita contro Fant, la donna di e6 è difesa solo dal re di f7 dopo Ah6+ Rf7. Txe6 incassa quella donna, il re ricattura al centro e la colonna e si apre alle sue spalle.",
       "steps": [
-        "Rxe6 in e6 converte: spendi il vantaggio caldo con mosse forzate.",
-        "Trova il colpo di conversione.",
-        "Prima le mosse forzate, poi quelle tranquille: il vantaggio caldo è speso, la resistenza è finita."
+        "Il re in f7 difende solo la donna in e6; prendetela, il re ricattura al centro e lo scacco sulla colonna e lascia solo f7 e d7.",
+        "La torre di e1 prende la donna di e6: il re di f7 è la sua sola guardia.",
+        "Guardate De6+ scacciare il re, poi raccogliere il pedone di f6."
       ],
       "why": {
-        "1": "Rxe6! Kxe6: mosse forzate finché il vantaggio è caldo — scacchi e catture prima, mosse tranquille dopo, la resistenza finisce."
+        "1": "Txe6! vince la donna: il re di f7 è il solo difensore di e6, quindi Rxe6 è forzato oppure la torre fugge con la donna vinta. Af4 ritira poi l’alfiere da h6, dove la torre di h8 lo colpisce, in f4 protetto dalla donna di f3 e dal pedone di g3; l’alfiere di f4 guarda e5 e d6 attorno al re in e6. Ce7 non blocca nulla: Te1+ dà scacco sulla colonna e ora aperta e lascia al re solo f7 o d7, e Rd7 cammina a ovest nella partita. De3 chiude la rete: la donna di f3 in e3 sostiene torre di e1 e alfiere di f4, così Tg4xf4 perde contro Dxe7+, e la donna in e3 guarda e6 dietro il re."
+      },
+      "notes": {
+        "2": {
+          "1": "De6+ dà scacco al re in d7, donna difesa dalla torre di e1 sulla colonna e.",
+          "3": "Dxf6 prende il pedone dietro cui il re si nascondeva; la donna in f6 colpisce anche la torre di g7.",
+          "5": "Dd6+ dà di nuovo scacco, donna difesa dall’alfiere di f4 sulla diagonale."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Tg7 razzia con la torre di g4, guarda il pedone di g3 e perde comunque il pedone di f6.",
+          "2": "Rd8 retrocede fuori dalla diagonale della donna di e6: gli scacchi continuano.",
+          "4": "Thh7 porta la torre di h8 in h7, raddoppiando le torri sulla settima traversa troppo tardi."
+        }
       }
     },
     "masterclass-carlsen-4": {
-      "title": "La scuola di Carlsen: chiudere contro Johansen",
-      "intro": "Magnus Carlsen vince partite che altri pareggiano: non con combinazioni, ma convertendo la pressione mossa dopo mossa finché non resta nulla da difendere. Ogni lezione: il momento in cui la pressione diventa finale.",
+      "title": "Carlsen contro Johansen: Axf7 trascina la donna in f7",
+      "intro": "Contro Johansen, il cavallo di f7 è tenuto da donna di c7 e re di g7, e l’alfiere di c4 può raggiungerlo. Axf7 scambia alfiere per cavallo e trascina la donna nera in f7, davanti al suo stesso re.",
       "steps": [
-        "Bxf7 in f7 converte: spendi il vantaggio caldo con mosse forzate.",
-        "Trova il colpo di conversione.",
-        "Prima le mosse forzate, poi quelle tranquille: il vantaggio caldo è speso, la resistenza è finita."
+        "Cavallo in f7 difeso da donna in c7 e re in g7; la cattura dell’alfiere trascina la donna in f7 e allenta la copertura di pedoni del re.",
+        "L’alfiere di c4 prende il cavallo di f7, difeso da donna e re.",
+        "Guardate la torre di f1 unirsi alla donna in f6, il pedone prende l’alfiere di f5."
       ],
       "why": {
-        "1": "Bxf7! Qxf7: mosse forzate finché il vantaggio è caldo — scacchi e catture prima, mosse tranquille dopo, la resistenza finisce."
+        "1": "Axf7! Dxf7 è la migliore ricattura secondo il motore — Rxf7 cammina allo scoperto — e il punteggio onesto è solo circa +2,0 per il Bianco: alfiere per cavallo, il compenso è la donnain f7 spostata e la copertura f6/g7 allentata, non ancora una vittoria forzata. fxe5 prende il pedone di e5, il cavallo di f3 difende quel pedone, e la ricattura f6xe5 libera f6 davanti al re in g7. Cg5! colpisce allora la donna di f7 da g5; la donna in fuga Dxa2 prende il pedone di a2 attraverso la diagonale liberata dall’alfiere di c4, ma torre di b1 e alfiere di c5 coprono le uscite a3/b3/b4. Df2 consolida la donna dietro l’alfiere di c5 sulla diagonale f2-c5 e il re in g1, preparando la torre di d1 in f1 dietro di essa — dopo ...fxe5 la caccia alla donna trasforma il +2 in una disfatta."
+      },
+      "notes": {
+        "2": {
+          "1": "Tf1 centralizza la torre di d1 dietro la donna di f2, torre di f1 difesa da donna e re.",
+          "3": "Df6 attacca il pedone di g7 e la casa f7, donna difesa dalla torre di f1 sulla colonna f.",
+          "5": "exf5 cattura l’alfiere di f5; il pedone di f5 è difeso insieme da donna di f6 e torre di f1."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Cd8 ritira il cavallo di c6 in d8, coprendo b7 e f7.",
+          "2": "Rg8 sposta il re da g7 a g8, fuori dalla pressione diagonale della donna di f6 su g7.",
+          "4": "Af5 sviluppa l’alfiere di c8 in f5, il pedone di g6 lo difende, il pedone di e4 lo attacca."
+        }
       }
     },
     "masterclass-carlsen-5": {
-      "title": "La scuola di Carlsen: chiudere contro Johansen",
-      "intro": "Magnus Carlsen vince partite che altri pareggiano: non con combinazioni, ma convertendo la pressione mossa dopo mossa finché non resta nulla da difendere. Ogni lezione: il momento in cui la pressione diventa finale.",
+      "title": "Carlsen contro Johansen: Df2, la donna di a2 non ha una buona uscita",
+      "intro": "La donna nera in a2 ha appena preso un pedone vicino alla torre di b1, con l’alfiere di c5 a sorvegliare le sue ritirate. Df2 prima difende quell’alfiere, poi Td5 fa perdere la donna a ogni cattura di donna.",
       "steps": [
-        "Qf2 in f2 converte: spendi il vantaggio caldo con mosse forzate.",
-        "Trova il colpo di conversione.",
-        "Prima le mosse forzate, poi quelle tranquille: il vantaggio caldo è speso, la resistenza è finita."
+        "Donna in a2 intrappolata vicino alla torre di b1 e all’alfiere di c5; difendete c5 da f2, la torre in d5 fa perdere la donna alla cattura di donna.",
+        "La donna in a2 è rinchiusa. Prima migliorate la donna in f2.",
+        "Guardate la donna ritirarsi in f2, il pedone-cuneo raggiungere f6."
       ],
       "why": {
-        "1": "Qf2! Qc4: mosse forzate finché il vantaggio è caldo — scacchi e catture prima, mosse tranquille dopo, la resistenza finisce."
+        "1": "Df2! difende l’alfiere di c5 sulla diagonale f2-c5 e copre il pedone di c2 sulla seconda traversa, così la donna di a2 usa la diagonale a2-c4 verso Dc4, attaccando quell’alfiere. Td5! difende l’alfiere di c5 una seconda volta da d5, copre le fughe di donna in d4 e d3, e colpisce il pedone di e5; Dxc5 cattura l’alfiere in una casa difesa due volte, Dxc5 ricattura la donna nera, e la torre in d5 copre anche c5. Tb8 non difende nulla in c5. Tf1 sposta allora la torre di b1 in f1 dietro la donna di f2, difesa da donna e re in g1, torre di f1 che guarda la colonna f verso f7 mentre la donna vinta in c5 resta. Da un +8,6 iniziale non è discorso di compenso: la donna nera è semplicemente persa per l’alfiere."
+      },
+      "notes": {
+        "2": {
+          "1": "Df2 ritira la donna da c5 in f2, difesa dalla torre di f1 e dal re in g1, donna che guarda f7.",
+          "3": "exf5 cattura l’alfiere di f5, pedone di f5 difeso dalla donna di f2 sulla colonna f.",
+          "5": "f6 conficca il pedone da f5 a f6 davanti al re in g8, il pedone attacca g7, la donna di f2 difende f6."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Rg8 sposta il re da g7 in g8, lasciando il pedone di g7 esposto davanti a esso.",
+          "2": "Af5 sviluppa l’alfiere di c8 in f5, casa colpita sia dalla donna di f2 sia dal pedone di e4.",
+          "4": "Tf8 porta la torre di e8 in f8, la torre attacca il pedone di f5 sulla colonna f."
+        }
       }
     },
     "masterclass-carlsen-6": {
-      "title": "La scuola di Carlsen: chiudere contro Johansen",
-      "intro": "Magnus Carlsen vince partite che altri pareggiano: non con combinazioni, ma convertendo la pressione mossa dopo mossa finché non resta nulla da difendere. Ogni lezione: il momento in cui la pressione diventa finale.",
+      "title": "Carlsen contro Johansen: Cxe5 vince il pedone, gli scacchi inseguono il re",
+      "intro": "Il pedone di e5 non ha difensori neri contro il re di Johansen in e8, e il cavallo di f3 lo attacca colpendo anche la donna di d7. Cxe5 vince il pedone, poi Ah5+ e Cf7+ inseguono il re a ovest in d7.",
       "steps": [
-        "Nxe5 in e5 converte: spendi il vantaggio caldo con mosse forzate.",
-        "Trova il colpo di conversione.",
-        "Prima le mosse forzate, poi quelle tranquille: il vantaggio caldo è speso, la resistenza è finita."
+        "Re in e8, il pedone di e5 non ha difensori neri; il cavallo lo prende e attacca la donna di d7, lo scacco dell’alfiere spinge il re a ovest.",
+        "Il cavallo di f3 prende il pedone di e5, senza difensori neri.",
+        "Guardate bxc6+ aprire la colonna c, il cavallo dare scacco da e5."
       ],
       "why": {
-        "1": "Nxe5! Qc8: mosse forzate finché il vantaggio è caldo — scacchi e catture prima, mosse tranquille dopo, la resistenza finisce."
+        "1": "Cxe5! vince pulito il pedone di e5 — nessun pezzo nero attacca e5, il pedone di f4 difende il cavallo — e il cavallo in e5 colpisce la donna di d7, così Dc8 ritira la donna sulla colonna c. Ah5+! dà scacco su h5-e8; Rd8 cammina a ovest (Rf8 entra in Cg6+ Axg6 Axg6, la ricattura dell’alfiere scambia cavallo per alfiere di f5), e Cf7+ dà scacco di cavallo mentre il cavallo in f7 attacca la torre di h8. Rd7 è giocato invece di Re8, dove Cxh8+ è scacco scoperto dell’alfiere — ma Rd7 non salva l’umore della torre: il cavallo in f7 domina h8, le sue stesse case di fuga f7 e g6 coperte dall’alfiere di h5, la donna in c8 che copre h8 sulla ottava traversa se il cavallo prende mai. c5! conficca dunque il pedone da c4 in c5, colpisce il pedone di b6 e adescata ...c6 bxc6+ aprendo la torre di c1 verso la donna di c8: la torre di h8 può aspettare, intrappolata in piena vista."
+      },
+      "notes": {
+        "2": {
+          "1": "Cg4 porta il cavallo da f2 in g4, colpendo e5 e f6, difeso dal pedone di h3 e dall’alfiere di h5.",
+          "3": "bxc6+ il pedone prende in c6 con scacco, il pedone in c6 colpisce il re in d7 e apre la torre di c1 verso la donna di c8.",
+          "5": "Cge5+ il cavallo da g4 in e5 dà scacco al re in d7, cavallo difeso dal pedone di f4 e dal cavallo di f7."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "c6 blocca il cuneo, il pedone da c7 in c6 colpisce il pedone di b5, difeso dal cavallo di a5 e dalla donna di c8.",
+          "2": "Af6 sviluppa l’alfiere da e7 in f6, l’alfiere colpisce il cavallo di g4, il pedone di g7 difende l’alfiere.",
+          "4": "bxc6 il pedone da b7 ricattura, il pedone in c6 colpisce ora b5 e d5."
+        }
       }
     },
     "masterclass-carlsen-7": {
-      "title": "La scuola di Carlsen: chiudere contro Johansen",
-      "intro": "Magnus Carlsen vince partite che altri pareggiano: non con combinazioni, ma convertendo la pressione mossa dopo mossa finché non resta nulla da difendere. Ogni lezione: il momento in cui la pressione diventa finale.",
+      "title": "Carlsen contro Johansen: Txa4 vince il pedone, le donne si scambiano",
+      "intro": "La donna di b3 ha invaso troppo contro Johansen, il pedone di a4 è sciolto e la torre di a1 lo raggiunge sulla colonna a. Txa4 vince il pedone e copre le fughe della donna di b3 in a3/b4, forzando lo scambio delle donne in d1.",
       "steps": [
-        "Rxa4 in a4 converte: spendi il vantaggio caldo con mosse forzate.",
-        "Trova il colpo di conversione.",
-        "Prima le mosse forzate, poi quelle tranquille: il vantaggio caldo è speso, la resistenza è finita."
+        "Donna in b3 e pedone in a4 pendono entrambi vicino alla torre di a1; la torre prende il pedone, le fughe della donna in a3 e b4 coperte da quella torre.",
+        "La torre di a1 prende il pedone di a4 prima che la donna di b3 fugga.",
+        "Guardate il pedone ricatturare in f5, il cavallo andare da d2 a f3."
       ],
       "why": {
-        "1": "Rxa4! Qxd1: mosse forzate finché il vantaggio è caldo — scacchi e catture prima, mosse tranquille dopo, la resistenza finisce."
+        "1": "Txa4! vince il pedone di a4, il cui solo difensore è la donna di b3, e la torre in a4 copre subito le fughe della donna in a3 sulla colonna a e in b4 sulla quarta traversa. Dxd1 è il miglior tentativo nero, la donna prende la donna di d1 difesa dalla torre di f1 sulla prima traversa e dall’alfiere di h5 sulla diagonale h5-d1; Axd1 ricattura la donna con l’alfiere, le donne escono e il Bianco conserva la torre del pedone in a4 che guarda il cavallo di a5. b6 difende quel cavallo con il pedone da b7 in b6, così Ag4! riposiziona l’alfiere da d1 in g4 colpendo l’alfiere di f5 sulla diagonale g4-f5. Tf8 difende l’alfiere di f5 sulla colonna f, e Axf5 scambia gli alfieri in una struttura vinta con un pedone in più: il pedone e6xf5 apre poi e6 per il prossimo giro del cavallo, donne via, torre in a4 e pedone in c4 decidono."
+      },
+      "notes": {
+        "2": {
+          "1": "Cd2 ritira il cavallo da e4 in d2, il cavallo colpisce f3, b3 e f1.",
+          "3": "Cf3 sviluppa il cavallo da d2 in f3, cavallo difeso dalla torre di f1 e dal pedone di g2.",
+          "5": "Rh1 sposta il re da g1 nell’angolo h1, fuori dalla linea g della torre di g8."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "exf5 il pedone da e6 ricattura l’alfiere, pedone in f5 difeso dalla torre di f8 sulla colonna f.",
+          "2": "Rd7 centralizza il re da c8 in d7, il re colpisce e6 ed e7.",
+          "4": "Tg8 porta la torre da f8 in g8, la torre guarda il pedone di g2 sulla colonna g."
+        }
       }
     },
     "masterclass-carlsen-8": {
-      "title": "La scuola di Carlsen: chiudere contro Flaata",
-      "intro": "Magnus Carlsen vince partite che altri pareggiano: non con combinazioni, ma convertendo la pressione mossa dopo mossa finché non resta nulla da difendere. Ogni lezione: il momento in cui la pressione diventa finale.",
+      "title": "Carlsen contro Flaata: Cxf7 vince lo scambio",
+      "intro": "La torre di f7 è difesa da donna di f5 e re di g8 contro Flaata, ma il cavallo di g5 la raggiunge. Cxf7 vince lo scambio perché la ricattura del re entra nelle torri sulla colonna d e nel cuneo del pedone di d5.",
       "steps": [
-        "Nxf7 in f7 converte: spendi il vantaggio caldo con mosse forzate.",
-        "Trova il colpo di conversione.",
-        "Prima le mosse forzate, poi quelle tranquille: il vantaggio caldo è speso, la resistenza è finita."
+        "Torre in f7 difesa da donna in f5 e re in g8; la cattura del cavallo vince lo scambio, la ricattura del re entra nelle torri sulla colonna d.",
+        "Il cavallo di g5 prende la torre di f7, tenuta da donna e re.",
+        "Guardate le torri raddoppiarsi sulla colonna d, la donna prendere il pedone di e5."
       ],
       "why": {
-        "1": "Nxf7! Qxf7: mosse forzate finché il vantaggio è caldo — scacchi e catture prima, mosse tranquille dopo, la resistenza finisce."
+        "1": "Cxf7! Dxf7 è la migliore ricattura — Rxf7 perde ancora di più sulla colonna d, il cuneo d5-d6 colpisce c7 — cavallo per torre, Bianco con un netto scambio in più e donna trascinata in f7. Td1! centralizza la torre da a1 in d1 dietro il pedone di d5, la torre di d1 che si prepara a raddoppiare sulla colonna d; Df6 ritira la donna da f7 in f6 difendendo il pedone di g7. Td2! raddoppia le torri in d2, la torre di d2 sostiene il pedone di d5 sulla colonna, e Dd6 blocca quella colonna in d6 colpendo allo stesso tempo il pedone di d5. De4! la donna da e2 in e4 si centralizza, colpendo il pedone di e5 sulla colonna e e il cavallo di g6 sulla diagonale e4-h7, donna difesa dal pedone di f3 — scambio, cuneo d5 e pressione della donna in e4 su e5/g6 restano."
+      },
+      "notes": {
+        "2": {
+          "1": "Ted1 raddoppia la torre da e1 in d1 dietro la torre di d2, entrambe le torri ora sulla colonna d.",
+          "3": "Te2 la torre da d2 in e2 sostiene la donna di e4, la torre in e2 difende la casa della donna sulla colonna e.",
+          "5": "Dxe5 la donna cattura il pedone di e5, difesa dalla torre di e2, la donna colpisce la donna di d6 in diagonale."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "c6 il pedone da c7 in c6 colpisce il pedone di d5, difeso da donna di d6 e pedone di b7.",
+          "2": "c5 avanza il pedone da c6 in c5, il pedone colpisce d4, la donna di d6 difende il pedone di c5.",
+          "4": "Cf8 ritira il cavallo da g6 in f8, cavallo difeso da donna di d6 e re di g8."
+        }
       }
     },
     "masterclass-carlsen-9": {
-      "title": "La scuola di Carlsen: chiudere contro Flaata",
-      "intro": "Magnus Carlsen vince partite che altri pareggiano: non con combinazioni, ma convertendo la pressione mossa dopo mossa finché non resta nulla da difendere. Ogni lezione: il momento in cui la pressione diventa finale.",
+      "title": "Carlsen contro Flaata: Dd5+ spinge il re in h8",
+      "intro": "La donna di e4 trova la diagonale vuota d5-g8 contro il re di Flaata in g8, pedone di d6 tenuto solo dalla donna di d7. Dd5+ spinge il re in h8, Dxd6 vince quel pedone e Db8+ usa l’ottava traversa.",
       "steps": [
-        "Qd5+ in d5 converte: spendi il vantaggio caldo con mosse forzate.",
-        "Trova il colpo di conversione.",
-        "Prima le mosse forzate, poi quelle tranquille: il vantaggio caldo è speso, la resistenza è finita."
+        "Il re in g8 sta sulla diagonale d5-g8, f7 vuota; lo scacco spinge il re in h8, pedone di d6 tenuto solo dalla donna di d7.",
+        "La donna di e4 trova scacco in d5, diagonale verso il re in g8.",
+        "Guardate la torre di e1 prendere e5, le torri scambiarsi, la donna dare scacco in d5."
       ],
       "why": {
-        "1": "Qd5+! Kh8: mosse forzate finché il vantaggio è caldo — scacchi e catture prima, mosse tranquille dopo, la resistenza finisce."
+        "1": "Dd5+! dà scacco al re in g8 sulla diagonale vuota f7; Rh8 è la fuga di partita (Df7 blocca, De6 attacca la donna di d5, Rf8 cammina verso idee di Td8). Dxd6! prende il pedone di d6, tenuto solo dalla donna di d7, e la donna in d6 attacca ora la donna di d7 sulla colonna, così Df7 ritira la donna da d7 in f7 difendendo f8 e g7. Db8+! dà poi scacco sull’ottava traversa al re in h8, il re senza fuga — pedoni di g7 e h7 lo sigillano — i blocchi Dg8/Df8/De8/Cf8 si interpongono, Cf8 blocca nella partita con il cavallo da g6 in f8. Td8! la torre da d1 in d8 colpisce il cavallo di f8 sull’ottava traversa, torre difesa dalla donna di b8 su quella stessa traversa, cavallo in f8 intrappolato: le fughe del cavallo d7/e6/g6/h7 sono coperte o catturate poi da Txf8+, lo scambio di torre vince il cavallo di g6 mentre la donna di f7 deve sorvegliare f8."
+      },
+      "notes": {
+        "2": {
+          "1": "Txe5 la torre da e1 prende il pedone di e5, torre difesa dalla donna di b8 sulla diagonale.",
+          "3": "Dxe5 la donna da b8 ricattura la torre, la donna in e5 colpisce ora le diagonali verso la donna di f7 e il pedone di a2.",
+          "5": "Dd5+ la donna da e5 in d5 dà scacco al re in g8 sulla diagonale, donna difesa dalla torre di d8 sulla colonna d."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Rg8 fugge dall’angolo h8 in g8, il re difeso dalla casa di arrivo della donna di f7.",
+          "2": "Txe5 la torre da h5 ricattura la torre sulla quinta traversa, la torre in e5 colpita dalla donna di b8.",
+          "4": "Dxa2 la donna da f7 cattura il pedone di a2 sulla lunga diagonale, fuggendo dalla donna di e5."
+        }
       }
     },
     "masterclass-carlsen-10": {
-      "title": "La scuola di Carlsen: chiudere contro Scheffknecht",
-      "intro": "Magnus Carlsen vince partite che altri pareggiano: non con combinazioni, ma convertendo la pressione mossa dopo mossa finché non resta nulla da difendere. Ogni lezione: il momento in cui la pressione diventa finale.",
+      "title": "Carlsen contro Scheffknecht: Df6+ scaccia il re, g4 colpisce la torre",
+      "intro": "Tardi contro Scheffknecht, la donna di f2 guarda il re di g7 sulla diagonale f6 mentre la torre di h5 è sciolta. Df6+ scaccia il re in g8, poi g4 colpisce quella torre e il cuneo in d6 colpisce la donna di c7.",
       "steps": [
-        "Qf6+ in f6 converte: spendi il vantaggio caldo con mosse forzate.",
-        "Trova il colpo di conversione.",
-        "Prima le mosse forzate, poi quelle tranquille: il vantaggio caldo è speso, la resistenza è finita."
+        "Re in g7 sulla linea di scacco della donna in f6, la torre di h5 difende la fuga h6; il pedone in g4 colpisce la torre, il cuneo in d6 colpisce la donna di c7.",
+        "La donna di f2 dà scacco in f6 contro il re in g7.",
+        "Guardate la torre di h3 offrirsi, il re prenderla, la donna raggiungere e7."
       ],
       "why": {
-        "1": "Qf6+! Kg8: mosse forzate finché il vantaggio è caldo — scacchi e catture prima, mosse tranquille dopo, la resistenza finisce."
+        "1": "Df6+! dà scacco al re in g7 sulla diagonale f6-g7; Rg8 è la fuga di partita (Rf8 entra nel cuneo d6 rompendo la copertura dell’alfiere di e8, Rh6 entra in idee di Dg5+ colpendo la torre di h5). g4! il pedone da g3 in g4 colpisce la torre di h5 — il pedone attacca h5 e f5 — Th6 la torre da h5 in h6 blocca la donna di f6 in h6 sulla sesta traversa, il pedone di g6 che protegge l’arrivo della torre contro la donna di f6. d6! il pedone da d5 in d6 si conficca davanti al re in g8, il pedone colpisce la donna di c7 e la casa dell’alfiere in e7, il pedone difeso dalla donna di f6 sulla sesta traversa, così Dc8 ritira la donna da c7 in c8 fuori dall’attacco del pedone. Dg5! la donna da f6 in g5 colpisce allora la torre di h6 sulla diagonale g5-h6 e il pedone di g6 sulla colonna; la fuga della torre in h6 in h5 è coperta dal pedone di g4, g6 è il suo stesso pedone, h7 è il suo stesso pedone — torre intrappolata da donna e struttura di pedoni, il pedone bianco in d6 e l’alfiere in d3 decidono."
+      },
+      "notes": {
+        "2": {
+          "1": "Rxh3 il re da g2 ricattura la torre, la torre in h3 era indifesa, il re in g2 la colpiva.",
+          "3": "Ae2 l’alfiere da d3 in e2 retrocede, l’alfiere guarda la diagonale a6, al sicuro in e2.",
+          "5": "De7 la donna da g5 in e7 colpisce l’alfiere di d7 e la casa e8, donna difesa dal pedone di d6."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Rxh3 la torre da h6 cattura il pedone di h3 in disperazione, nulla difende la torre, il re in g2 colpisce h3.",
+          "2": "Ad7 l’alfiere da e8 in d7 attacca il pedone di d6, alfiere difeso dalla donna di c8 sull’ottava traversa.",
+          "4": "a4 il pedone da a5 in a4 avanza, il pedone colpisce b3, l’alfiere di d7 difende l’arrivo del pedone in a4."
+        }
       }
     },
     "masterclass-hikaru-2": {
-      "title": "La scuola di Nakamura: scacchi veloci contro Eryomenko",
-      "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
+      "title": "La scuola di Nakamura: cxd6! e l'esca di torre contro Eryomenko",
+      "intro": "Contro Eryomenko, il pedone c5 può semplicemente catturare l'alfiere d6, guardato dal solo pedone c7. La torre f3 è un'esca: l'alfiere e4 la prenderà, e il prezzo si paga su d6 e a7.",
       "steps": [
-        "cxd6 in d6: il colpo forzato contro il re mal coperto in g8.",
-        "Trova il colpo più veloce.",
-        "Prima le sequenze forzate: scacchi e catture tolgono l’aria al re."
+        "L'alfiere d6 è guardato solo dal pedone c7; l'alfiere e4 punta la torre f3. Prima prendi d6: la torre f3 attira lontano l'alfiere e4.",
+        "Tocca al Bianco. Il pedone c5 cattura l'alfiere d6.",
+        "a5 entra nell'alfiere d2; la donna b4-d2 copre il bottino su a5."
       ],
       "why": {
-        "1": "cxd6! Bxf3: negli scacchi veloci, individua la sequenza forzata (scacchi, catture, minacce) prima di qualsiasi altro calcolo."
+        "1": "cxd6! vince l'alfiere d6 — il pedone c7 ne è l'unico guardiano, e ricatturare dopo costa un tempo su c7. Bxf3 è la miglior risposta nera, ma il motore lascia ancora +4,2 al Bianco sulla linea di rifiuto: l'alfiere e4 cattura la torre f3, ma Nxf3 ricattura, cxd6 rimuove il pedone c7 dalla scacchiera, e Qb3! attacca il pedone b7 mentre Qa3! minaccia Qxa7 (la torre a8 guarda a7, ma il pedone a5 cadrà sotto l'alfiere d2). Il Bianco è nettamente meglio, senza matto: entrambi gli alfieri neri spariscono e la donna h5 resta fuori gioco."
+      },
+      "notes": {
+        "2": {
+          "1": "L'alfiere d2xa5 vince il pedone a5, con la donna a3 a coprirlo sulla colonna a.",
+          "3": "La donna a3-b4 attacca il pedone b7 e mantiene la pressione sul lato di donna nero.",
+          "5": "La donna b4-d2 copre l'alfiere a5 sulla diagonale e torna al centro."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Il pedone a7-a5 spinge avanti l'obiettivo — diretto sotto l'alfiere d2.",
+          "2": "La torre d8-c8 attraversa per guardare il pedone c6 e l'ultima traversa.",
+          "4": "Il pedone e6-e5 attacca il pedone d4, cercando controgioco prima del consolidamento bianco."
+        }
       }
     },
     "masterclass-hikaru-3": {
-      "title": "La scuola di Nakamura: scacchi veloci contro Eryomenko",
-      "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
+      "title": "La scuola di Nakamura: b3! attacca la torre su c4 contro Eryomenko",
+      "intro": "Più tardi nella stessa partita contro Eryomenko, il pedone b2-b3 colpisce la torre installata su c4, nel cuore del campo bianco. La fuga più attiva della torre è uno scacco su c1 — e poi la donna bianca cammina verso c7.",
       "steps": [
-        "b3 in b3: il colpo forzato contro il re mal coperto in g8.",
-        "Trova il colpo più veloce.",
-        "Prima le sequenze forzate: scacchi e catture tolgono l’aria al re."
+        "La torre c4, guardata dal pedone d5, è attaccata da b3; la sua fuga più tagliente è Rxc1+, che scambia in un'invasione di donna su c7.",
+        "Tocca al Bianco. Gioca b3, colpendo la torre c4.",
+        "Dopo Rd8, l'alfiere prende d6; l'incursione della donna nera su a2 compra un pedone, nient'altro."
       ],
       "why": {
-        "1": "b3! Rxc1+: negli scacchi veloci, individua la sequenza forzata (scacchi, catture, minacce) prima di qualsiasi altro calcolo."
+        "1": "b3! colpisce la torre c4, che il pedone d5 guarda senza poterla tenere attiva. Rxc1+ è il miglior rifiuto nero — il motore dà ancora +4,2 al Bianco — perché le ritirate permettono Qc7 colpendo il pedone a7 e la torre d8 insieme. Qxc1 ricattura la torre di scacco, Qc7 invade (Ra8 deve guardare a7), e Qc6! prepara Qxa8 sulla diagonale b7 vuota e poi Qxd6. Il Bianco è nettamente meglio: lo scacco di donna su b1 può al massimo guadagnare il pedone a2, e la casa c7 resta al Bianco."
+      },
+      "notes": {
+        "2": {
+          "1": "L'alfiere f4xd6 vince il pedone d6, con la donna c6 a coprire la casa di cattura.",
+          "3": "Il re g1-h2 lascia la prima traversa; lo scacco nero su b1 si è esaurito.",
+          "5": "La donna c6-c7 rinnova l'attacco alla torre d8 e al pedone a7 — l'invasione si ripete."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La torre a8-d8 torna a schermare il pedone d6 dietro il proprio schermo.",
+          "2": "La donna f5-b1 dà scacco sulla prima traversa — un'incursione, non un salvataggio.",
+          "4": "La donna b1xa2 intasca il pedone a2 mentre la donna bianca si ricarica su c7."
+        }
       }
     },
     "masterclass-hikaru-4": {
-      "title": "La scuola di Nakamura: scacchi veloci contro Lepan",
-      "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
+      "title": "La scuola di Nakamura: e4! apre la lunga diagonale contro Lepan",
+      "intro": "In questa partita veloce contro Lepán, un passo di pedone e5-e4 fa doppio lavoro: colpisce il cavallo su f3 e scopre la linea dell'alfiere bianco verso g7.",
       "steps": [
-        "e4 in e4: il colpo forzato contro il re mal coperto in g1.",
-        "Trova il colpo più veloce.",
-        "Prima le sequenze forzate: scacchi e catture tolgono l’aria al re."
+        "e4 attacca il cavallo f3 e libera e5 sulla diagonale dell'alfiere b2 verso g7. Il re g8 guarda g7, quindi l'alfiere deve prendere — esponendo la torre f8.",
+        "Tocca al Nero. Gioca e5-e4, colpendo il cavallo f3.",
+        "Guarda b6-Bb7 puntare su g2: la pressione è reale, il verdetto resta circa pari."
       ],
       "why": {
-        "1": "e4! Bxg7: negli scacchi veloci, individua la sequenza forzata (scacchi, catture, minacce) prima di qualsiasi altro calcolo."
+        "1": "e4! colpisce il cavallo f3 e svuota e5, aprendo la strada dell'alfiere b2 verso g7. Bxg7 è la miglior risposta bianca — Stockfish vede solo +0,9 per il Nero, compenso reale, nessuna vittoria — perché Kxg7 lascia comunque exf3 vincere il cavallo. exf3! cattura quel cavallo, Bxf8! l'alfiere bianco prende la torre f8, fxg2! cattura l'alfiere g2 sul posto, Kxg2 è forzato, e Qxf8 ricattura l'alfiere. Il materiale finisce pari; il premio nero è il re bianco spogliato su g2, entrambi gli alfieri bianchi spariti — circa pari secondo il motore."
+      },
+      "notes": {
+        "2": {
+          "1": "Il pedone b7-b6 libera l'alfiere c8 verso b7, puntando al re g2 sulla lunga diagonale.",
+          "3": "L'alfiere c8-b7 mira al re g2 sulla diagonale, con il pedone e4 ancora in mezzo.",
+          "5": "Il pedone a7-a5 rivendica spazio sul lato di donna mentre la donna bianca sonda il centro."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Il cavallo b1-c3 si sviluppa, tenendo d'occhio e4 e d5 dal suo posto di guardia.",
+          "2": "Il pedone f2-f3 attacca il pedone e4 — e si piazza davanti al re g2.",
+          "4": "La donna d1-d4 si centralizza, colpendo il pedone e4 lì vicino."
+        }
       }
     },
     "masterclass-hikaru-5": {
-      "title": "La scuola di Nakamura: scacchi veloci contro Lepan",
-      "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
+      "title": "La scuola di Nakamura: exf3! vince la torre su f8 contro Lepan",
+      "intro": "Una mossa dopo nella partita contro Lepán, l'alfiere bianco è incastrato su g7 e fissa la torre f8. La cattura del pedone su f3 decide quale pezzo salvare per primo.",
       "steps": [
-        "exf3 in f3: il colpo forzato contro il re mal coperto in g1.",
-        "Trova il colpo più veloce.",
-        "Prima le sequenze forzate: scacchi e catture tolgono l’aria al re."
+        "L'alfiere g7 minaccia la torre f8, guardata dal re g8 e dalla donna d8. Prima prendi il cavallo f3 — l'alfiere g7 deve catturare la torre prima di ricatturare.",
+        "Tocca al Nero. Il pedone cattura il cavallo f3: exf3.",
+        "Nc6 colpisce la donna d4, Qe3 risponde — attività sì, vantaggio no: circa pari."
       ],
       "why": {
-        "1": "exf3! Bxf8: negli scacchi veloci, individua la sequenza forzata (scacchi, catture, minacce) prima di qualsiasi altro calcolo."
+        "1": "exf3! afferra il cavallo f3 prima di tutto il resto. L'alfiere g2 o il pedone e2 potrebbero riprendersi il pedone, ma l'alfiere g7 intasca subito la torre f8, distogliendo del tutto la risposta bianca da f3. Ciononostante, Bxf8 — la difesa bianca più salda — lascia il Nero a +0,8 secondo il motore: il pedone avanza, fxg2! eliminando l'alfiere g2 e minacciando la torre f1, il re deve rispondere su g2, e la donna f8 raccoglie l'alfiere isolato. Nf6 libera poi il cavallo d7 verso il centro, con il monarca bianco esposto su g2. Due alfieri contro torre e cavallo: compenso genuino, ma il verdetto resta circa pari."
+      },
+      "notes": {
+        "2": {
+          "1": "Il cavallo f6-e8 arretra per guardare d6, c7 e il fronte del re g8.",
+          "3": "Il cavallo d7-c6 colpisce la donna d4 — muovete la donna o perdete tempo.",
+          "5": "Il cavallo e8-d8 torna a rinforzare c6 e vigilare e6 al centro."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La donna d1-d4 occupa il centro e colpisce il pedone e4 lì vicino.",
+          "2": "Il pedone f2-f3 attacca il pedone e4 e libera f2 come casa di fuga del re g2.",
+          "4": "La donna d4-e3 difende il pedone f3 e colpisce il pedone e4 dietro di esso."
+        }
       }
     },
     "masterclass-hikaru-6": {
-      "title": "La scuola di Nakamura: scacchi veloci contro Krush",
-      "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
+      "title": "La scuola di Nakamura: Nd5! scaccia il re da c5 contro Krush",
+      "intro": "Mossa 46 contro Krush, il cavallo bianco su f6 può atterrare su d5 accanto al re nero su c5. L'offerta sembra suicida finché non conti la torre d3 come secondo guardiano.",
       "steps": [
-        "Nd5 in d5: il colpo forzato contro il re mal coperto in c5.",
-        "Trova il colpo più veloce.",
-        "Prima le sequenze forzate: scacchi e catture tolgono l’aria al re."
+        "Nd5: la torre d3 e i pedoni c4/e4 lo guardano; l'alfiere c6 e il re c5 lo colpiscono. Offrilo — Rxd5+ ricattura con scacco.",
+        "Tocca al Bianco. Cavallo f6-d5 — offrilo accanto al re.",
+        "Dopo c5 e Rxc5+, l'alfiere resta su b5: compenso reale, valutazione circa pari."
       ],
       "why": {
-        "1": "Nd5! Bxd5: negli scacchi veloci, individua la sequenza forzata (scacchi, catture, minacce) prima di qualsiasi altro calcolo."
+        "1": "Nd5! pianta il cavallo dove l'alfiere c6 e il re c5 possono entrambi prenderlo, con torre d3 e pedoni c4/e4 a garantire la ricattura. I rifiuti con scacco come Ra1+ tengono la bilancia — il motore valuta il miglior rifiuto perfettamente pari (0,00), compenso, non una vittoria. La linea giocata Bxd5 permette Rxd5+!, scacciando il re c5 su c6 (solo due mosse di re legali). Bh5! minaccia Be8+, f6 cerca di chiudere la diagonale e8-c6 svuotando f7, e Be8+ dà scacco lungo di essa comunque."
+      },
+      "notes": {
+        "2": {
+          "1": "Il pedone c4-c5 si incunea accanto al re c6, colpendo il pedone d6.",
+          "3": "La torre d5xc5 scacco mangia il pedone che ha aperto la colonna c, con tempo.",
+          "5": "L'alfiere e8-b5 mira al pedone a4 e al pedone a6 dall'altra parte della scacchiera."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Il re c6-c7 sfugge alla traversa della torre c5, ancora inquadrato dai pedoni c5 ed e5.",
+          "2": "Il pedone d6xc5 rimuove il cuneo — e consegna alla torre d5 una cattura con scacco.",
+          "4": "Il re c7-d8 arretra dietro i pedoni, la torre c5 saccheggia ancora la quinta traversa."
+        }
       }
     },
     "masterclass-hikaru-7": {
-      "title": "La scuola di Nakamura: scacchi veloci contro Zemanian",
-      "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
+      "title": "La scuola di Nakamura: Bf3! punta alla torre a8 contro Zemanian",
+      "intro": "Contro Zemanian, l'alfiere bianco su e2 può riattivarsi su f3, fissando la torre a8 sulla lunga diagonale — se il cavallo d4 e il pedone e4 smettono di bloccarla.",
       "steps": [
-        "Bf3 in f3: il colpo forzato contro il re mal coperto in e8.",
-        "Trova il colpo più veloce.",
-        "Prima le sequenze forzate: scacchi e catture tolgono l’aria al re."
+        "Bf3 punta f3-a8 contro la torre a8, tappata dal pedone e4 e dal cavallo c6. Scambia il cavallo d4, ricattura, avanza e5 — la diagonale si apre.",
+        "Tocca al Bianco. Alfiere e2-f3, mirando oltre il cavallo c6 alla torre a8.",
+        "La donna prende a8, il Bianco arrocca — il guadagno torre per alfiere resta, circa +1,5."
       ],
       "why": {
-        "1": "Bf3! Nxd4: negli scacchi veloci, individua la sequenza forzata (scacchi, catture, minacce) prima di qualsiasi altro calcolo."
+        "1": "Bf3! punta l'alfiere e2 contro la torre a8 su f3-a8, oggi tappata dal proprio pedone e4 e dal cavallo c6. Rifiutare con b4 è la miglior difesa nera, ma il motore dà ancora +1,5 al Bianco. La linea giocata Nxd4 Bxd4 scambia il tappo del cavallo c6 con il cavallo bianco d4; dopo O-O, e5! svuota e4, aprendo completamente f3-a8 (b7 è vuota, c6 evacuata). Ne8 non può coprire a8 — il cavallo e8 colpisce c7 e d6, non a8 — quindi Bxa8 vince la torre, e Qxa8 poi lascia il Bianco con un pezzo di qualità avanti, circa +1,5, non un matto forzato."
+      },
+      "notes": {
+        "2": {
+          "1": "L'arrocco e1-g1 nasconde il re dietro i pedoni f2/g2 e libera la torre f1.",
+          "3": "Il cavallo c3-e2 arretra davanti al pedone b4, mirando f4 e d4.",
+          "5": "L'alfiere d4-e3 si piazza davanti al re g1, coprendo f2 e il centro."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La donna c8xa8 ricattura l'alfiere — torre per alfiere, il Bianco mantiene il vantaggio.",
+          "2": "Il pedone b5-b4 colpisce il cavallo c3, guadagnando tempo sul lato di donna senza costo.",
+          "4": "L'alfiere e7-b5 pressa il pedone a4 e la casa c4."
+        }
       }
     },
     "masterclass-hikaru-8": {
-      "title": "La scuola di Nakamura: scacchi veloci contro Zemanian",
-      "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
+      "title": "La scuola di Nakamura: Bf2! attira l'alfiere h4 contro Zemanian",
+      "intro": "Mossa 15 contro Zemanian, l'alfiere bianco su a8 — il vincitore della torre alla 14 — è incastrato dalla donna nera su c8. Bf2 paga il prezzo della fuga con uno scambio di alfieri.",
       "steps": [
-        "Bf2 in f2: il colpo forzato contro il re mal coperto in g8.",
-        "Trova il colpo più veloce.",
-        "Prima le sequenze forzate: scacchi e catture tolgono l’aria al re."
+        "L'alfiere a8 è intrappolato: la donna c8 colpisce a8 e copre b7 e b8. L'alfiere d4-f2 blocca la linea di scacco dell'alfiere h4 e si offre al suo posto.",
+        "Tocca al Bianco. Alfiere d4-f2, bloccando l'alfiere h4 e offrendo lo scambio.",
+        "Scacco di donna su h4, g3 blocca — poi le torri bianche e il pedone h prendono il sopravvento."
       ],
       "why": {
-        "1": "Bf2! Bxf2+: negli scacchi veloci, individua la sequenza forzata (scacchi, catture, minacce) prima di qualsiasi altro calcolo."
+        "1": "Bf2! interpone l'alfiere d4 su f2, bloccando la diagonale dell'alfiere h4 e offrendo uno scambio che il Nero deve accettare: Bxf2+ (il miglior rifiuto del motore lascia ancora +3,6 al Bianco) attira il re, Kxf2 ricattura con tempo, e Qxa8 intasca l'alfiere intrappolato a8, il vincitore della torre. Nd5! pianta poi il cavallo c3 su d5, colpendo il pedone c7 e la casa e7 mentre la donna a8 deve arretrare su d8 per guardare l'alfiere d7. Qd4 centralizza la donna, mirando al pedone a7 e alla casa h4 svuotata. Il Bianco resta nettamente meglio — torre vinta per alfiere, re centralizzato su f2."
+      },
+      "notes": {
+        "2": {
+          "1": "Il pedone g2-g3 blocca lo scacco della donna h4 e colpisce la sua casa h4.",
+          "3": "La torre a1-d1 si unisce alla colonna d dietro il cavallo d5, pronta a raddoppiare.",
+          "5": "Il pedone h3-h4 rivendica spazio sul lato di re e fissa il pedone h5 sul posto."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La donna d8-h4 dà scacco sulla diagonale libera — il re bianco deve rispondere.",
+          "2": "La donna h4-d8 arretra, guardando l'alfiere d7 e il pedone c7 dal cavallo d5.",
+          "4": "Il pedone h6-h5 rivendica spazio sul lato di re, mirando g4 per l'alfiere."
+        }
       }
     },
     "masterclass-hikaru-9": {
-      "title": "La scuola di Nakamura: scacchi veloci contro Sedgwick",
-      "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
+      "title": "La scuola di Nakamura: Qe3! scambia le donne verso i cavalli profondi contro Sedgwick",
+      "intro": "Contro Sedgwick, la donna nera su b6 può offrirsi su e3 alla donna bianca su h3 — il cavallo f5 garantisce la ricattura che mantiene vivo il cavallo c2 in profondità.",
       "steps": [
-        "Qe3 in e3: il colpo forzato contro il re mal coperto in h1.",
-        "Trova il colpo più veloce.",
-        "Prima le sequenze forzate: scacchi e catture tolgono l’aria al re."
+        "Qe3 colpisce Qh3 sulla terza traversa; Qh3 guarda e3, il cavallo f5 lo guarda anch'esso. Scambiate le donne: Nf5xe3 mantiene il cavallo c2 in profondità.",
+        "Tocca al Nero. Donna b6-e3 — offrite lo scambio sulla terza traversa.",
+        "Rb4 colpisce il cavallo b5, Kd7 copre e6 — i cavalli profondi restano, verdetto circa pari."
       ],
       "why": {
-        "1": "Qe3! Qxe3: negli scacchi veloci, individua la sequenza forzata (scacchi, catture, minacce) prima di qualsiasi altro calcolo."
+        "1": "Qe3! offre le donne su e3: Qh3 guarda la casa, ma Nf5xe3 ricattura, e il cavallo c2 sopravvive intatto in profondità nel campo bianco. Qxe3 è la miglior risposta bianca — il motore valuta questo rifiuto solo +0,2 per il Nero, compenso reale ma circa pari. Rf3 colpisce il cavallo e3, quindi Rd2! porta la torre d8-d2 a colpire il pedone f2 e sostenere il centro; dopo Nge4 (cavallo g5-e4 che biforca torre f3 e cavallo c3), Rd4! la torre attacca quel cavallo subito, forzando Ng5 nella continuazione. Il Nero finisce al massimo un pedone avanti — attività, non una vittoria."
+      },
+      "notes": {
+        "2": {
+          "1": "Il pedone h7-h6 scaccia il cavallo g5 e apre al re e8 la strada verso d7.",
+          "3": "La torre d4-b4 colpisce il cavallo b5 sulla colonna e mira al pedone b2 sotto di esso.",
+          "5": "Il re e8-d7 affronta il cavallo e6 e libera la vecchia casa d8 per la torre."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Il cavallo e4-g5 arretra davanti al colpo della torre d4, mirando f7 e h7.",
+          "2": "Il cavallo c3-b5 biforca il pedone a7 e la torre d4 — Rb4 risponde colpendo il cavallo.",
+          "4": "Il cavallo g5-e6 atterra in profondità, mirando c7 e d8."
+        }
       }
     },
     "masterclass-hikaru-10": {
-      "title": "La scuola di Nakamura: scacchi veloci contro Rajlich",
-      "intro": "Hikaru Nakamura è la mente scacchistica più veloce del mondo: bullet e blitz a velocità disumana con precisione quasi da motore. Ogni lezione: un vero momento di scacchi veloci e lo schema forzato che lo ha vinto.",
+      "title": "La scuola di Nakamura: Nd5! offre il cavallo su d5 contro Rajlich",
+      "intro": "Contro Rajlich, il cavallo c3 può saltare su d5 davanti all'alfiere e6 e al cavallo f6. La donna d2 e il pedone e4 sostengono l'offerta, quindi la cattura aiuta solo il Bianco.",
       "steps": [
-        "Nd5 in d5: il colpo forzato contro il re mal coperto in e8.",
-        "Trova il colpo più veloce.",
-        "Prima le sequenze forzate: scacchi e catture tolgono l’aria al re."
+        "Nd5 è guardato da Qd2 e dal pedone e4; l'alfiere e6 e il cavallo f6 lo colpiscono. Offrilo — exd5 apre l'alfiere e3 verso b6.",
+        "Tocca al Bianco. Cavallo c3-d5, proprio davanti all'alfiere e6.",
+        "I cavalli sciamano su d5 e b6, l'alfiere e3 raid b6, poi Bxa6 intasca un pedone."
       ],
       "why": {
-        "1": "Nd5! Bxd5: negli scacchi veloci, individua la sequenza forzata (scacchi, catture, minacce) prima di qualsiasi altro calcolo."
+        "1": "Nd5! offre il cavallo c3 su una casa colpita dall'alfiere e6 e dal cavallo f6 ma guardata dalla donna d2 e dal pedone e4. Bxd5 è il miglior rifiuto nero (motore: +1,7 al Bianco), ed exd5 ricattura — il pedone e4-d5 ora attacca c6 e, svuotando e4, apre la diagonale dell'alfiere e3 verso b6. I cavalli neri devono spendere tempi ricatturando intorno a d5 e b6 mentre la donna bianca si prende il pedone b4: un pedone netto, nettamente meglio, senza matto promesso."
+      },
+      "notes": {
+        "2": {
+          "1": "La donna d2xb4 vince il pedone b4, la casa liberata dal cavallo c3 aprendo la diagonale.",
+          "3": "L'alfiere e3xb6 cattura il cavallo b6 sulla diagonale aperta da exd5.",
+          "5": "L'alfiere f1-a6 intasca il pedone a6, il secondo alfiere raidando mentre i cavalli ricatturano."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Il cavallo d7-b6 colpisce il pedone d5 dal fianco, con il cavallo b3 in guardia.",
+          "2": "Il cavallo f6xd5 mangia il pedone — l'alfiere e3xb6 segue subito.",
+          "4": "Il cavallo d5xb6 ricattura l'alfiere — l'alfiere f1-a6 è il successivo in fila."
+        }
       }
     },
     "masterclass-sindarov-2": {
-      "title": "La scuola di Sindarov: l’attacco senza paura contro Firouzja",
-      "intro": "Javokhir Sindarov gioca a scacchi d’attacco moderni a tutto gas: sacrifici prima, domande dopo, e il motore continua a dargli ragione. Ogni lezione: un vero colpo di Sindarov e la geometria che lo rendeva sano.",
+      "title": "La scuola di Sindarov: il pedone gratuito in a2 e la liquidazione in d4 contro Firouzja",
+      "intro": "Contro Firouzja, i Neri intascano prima il pedone indifeso in a2. I cavalli centrali si liquidano poi in d4, la torre in a2 copre …a5 e il re nero cammina verso e7.",
       "steps": [
-        "Rxa2 in a2 mira al re in f1, a corto di difensori.",
-        "Mira al rifugio: trova il colpo.",
-        "Mira al rifugio, non al materiale: ogni risposta ha perso più del pezzo dato."
+        "Il pedone in a2 non ha difensori bianchi, e il cavallo in d4 è custodito solo dal pedone in c5 contro Cf5 e Td3.",
+        "Tocca ai Neri. Torre prende in a2.",
+        "Osservate: Td5-a5 difende l'alfiere in a4, l'alfiere nero percorre e3-b6."
       ],
       "why": {
-        "1": "Rxa2! Nxd4: mira al rifugio del re in f1, non al materiale — i difensori vengono deviati, le linee si aprono."
+        "1": "Txa2! vince il pedone che nessuno difende. Cxd4 prende il cavallo, quindi cxd4 riprende con il pedone c; Txd4 prende quel pedone e cancella in materiale il guadagno di a2. a5! avanza poi, custodito sulla colonna a dalla torre in a2, Ad1 difende la torre ora in d4 e Re7 centralizza il re verso il pedone in d6. Verdetto del motore: quasi pari — i Neri hanno scambiato il pedone c con a2 e guadagnato attività, non un pedone duraturo."
+      },
+      "notes": {
+        "2": {
+          "1": "Il pedone a5-a4 blocca la custodia di a5 da parte della torre in a2 e si offre in a4.",
+          "3": "Ae3 lascia f4 per la diagonale e3-b6 mirata alla torre in a5.",
+          "5": "Ab6 attacca la torre in a5, senza difensore — i Neri inseguono la torre dopo aver pagato il pedone a4."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Td5 centralizza la torre, guardando il pedone a5 sulla quinta traversa.",
+          "2": "Ta5 occupa la casa liberata, ora custodendo la presa in a4 dell'alfiere in d1.",
+          "4": "Axa4 prende il pedone, con la torre in a5 che custodisce l'alfiere."
+        }
       }
     },
     "masterclass-sindarov-3": {
-      "title": "La scuola di Sindarov: l’attacco senza paura contro Nepomniachtchi",
-      "intro": "Javokhir Sindarov gioca a scacchi d’attacco moderni a tutto gas: sacrifici prima, domande dopo, e il motore continua a dargli ragione. Ogni lezione: un vero colpo di Sindarov e la geometria che lo rendeva sano.",
+      "title": "La scuola di Sindarov: aprire la diagonale a4-d7 contro Nepomniachtchi",
+      "intro": "Contro Nepomniachtchi, Sindarov sposta il cavallo da c6 con …Cb4, sbloccando l'alfiere bianco in a4 verso d7. Gli alfieri escono, poi …c5 sfida il pedone in d4.",
       "steps": [
-        "Nb4 in b4 mira al re in g1, a corto di difensori.",
-        "Mira al rifugio: trova il colpo.",
-        "Mira al rifugio, non al materiale: ogni risposta ha perso più del pezzo dato."
+        "Il cavallo in c6 blocca la diagonale a4-d7 dell'alfiere in a4; liberando c6 con Cb4 si invita Axd7, mentre il cavallo punta a2 e c2.",
+        "Tocca ai Neri. Cavallo in b4, aprendo la diagonale.",
+        "Osservate: il pedone in d5 libera d4, il cavallo vi si pianta, la torre raggiunge e8."
       ],
       "why": {
-        "1": "Nb4! Bxd7: mira al rifugio del re in g1, non al materiale — i difensori vengono deviati, le linee si aprono."
+        "1": "Cb4! libera c6, sbloccando finalmente l'alfiere a4 verso Ad7, e punta i pedoni a2 e c2. Axd7 scambia gli alfieri; Dxd7 riprende in d7 dietro il pedone in d6. Cf1 libera d2 per l'alfiere bianco in c1, quindi c5! colpisce il pedone in d4 — dxc5 dxc5 aprirebbe la colonna d per la donna — a3 scaccia il cavallo e Cc6 ritorna su una casa tenuta dal pedone b7 e dalla donna in d7. Niente è cambiato materialmente: uno scambio di alfieri convertito in tensione sul lato di donna, pari secondo il motore."
+      },
+      "notes": {
+        "2": {
+          "1": "Il cavallo da c6 cade in d4, casa appena liberata dal pedone in d5, invitando Cf3 alla cattura.",
+          "3": "Il pedone c5 riprende il cavallo in d4, pedone centrale in d4.",
+          "5": "La torre da f8 a e8 si centralizza dietro il pedone e6, custodandolo sulla colonna e."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "d5 avanza il pedone da d4 a d5 di fronte al cavallo in c6, liberando la casa avanzata d4.",
+          "2": "Il cavallo f3 prende in d4, accettando l'offerta.",
+          "4": "b3 avanza il pedone da b2 a b3 a sostegno di una futura spinta c4, con il pedone a2 a custodia."
+        }
       }
     },
     "masterclass-sindarov-4": {
-      "title": "La scuola di Sindarov: l’attacco senza paura contro Nepomniachtchi",
-      "intro": "Javokhir Sindarov gioca a scacchi d’attacco moderni a tutto gas: sacrifici prima, domande dopo, e il motore continua a dargli ragione. Ogni lezione: un vero colpo di Sindarov e la geometria che lo rendeva sano.",
+      "title": "La scuola di Sindarov: l'offerta di cavallo in d4 contro Nepomniachtchi",
+      "intro": "Qualche mossa dopo contro lo stesso avversario, Sindarov pianta il cavallo in d4. Donna e cavallo attaccano entrambi quella casa, ma il pedone c5 è il suo unico custode — il seguito è pressione di torre, non un pezzo gratis.",
       "steps": [
-        "Nd4 in d4 mira al re in g1, a corto di difensori.",
-        "Mira al rifugio: trova il colpo.",
-        "Mira al rifugio, non al materiale: ogni risposta ha perso più del pezzo dato."
+        "Cd4 è attaccato da Cf3 e Dd1 ma custodito dal solo c5; la torre e8 custodisce poi e6 mentre la donna b5 preme su d5.",
+        "Tocca ai Neri. Pianta il cavallo in d4.",
+        "Osservate: le donne si scambiano in b5, il pedone riprende, il cavallo prende d5 e poi arretra."
       ],
       "why": {
-        "1": "Nd4! Nxd4: mira al rifugio del re in g1, non al materiale — i difensori vengono deviati, le linee si aprono."
+        "1": "Cd4! offre il cavallo su una casa che Cf3 e Dd1 attaccano entrambi, con il pedone c5 a custodia. Cxd4 accetta, cxd4 riprende al centro e Dxd4 riconquista quel pedone — i Neri escono un pedone sotto dagli scambi. Te8 centralizza la torre dietro il pedone e6 sulla colonna e, custodendo quel pedone, Dd3 arretra custodendo ancora e4 e d5, e Db5 attacca insieme la donna e il pedone che protegge in d5. Verdetto onesto: un pedone sotto sulla carta, attività in cambio; il motore lo dà quasi pari, i Neri appena peggio."
+      },
+      "notes": {
+        "2": {
+          "1": "Il pedone a6 riprende la donna in b5, aprendo la colonna a dietro la torre a8.",
+          "3": "Il cavallo f6 cattura il pedone d5, con il pedone e6 a custodia della nuova casa del cavallo.",
+          "5": "Il cavallo d5 arretra fuori dall'attacco del pedone e4 verso e7, con la torre e8 a custodia di quella casa."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La donna d3 cattura la donna b5 passando per c4.",
+          "2": "Il pedone f2-f3 libera la casa di fuga f2 del re g1 e copre g4 contro il cavallo f6.",
+          "4": "La torre e1-d1 si allinea contro il pedone d4 sulla colonna d."
+        }
       }
     },
     "masterclass-sindarov-5": {
-      "title": "La scuola di Sindarov: l’attacco senza paura contro Vachier Lagrave",
-      "intro": "Javokhir Sindarov gioca a scacchi d’attacco moderni a tutto gas: sacrifici prima, domande dopo, e il motore continua a dargli ragione. Ogni lezione: un vero colpo di Sindarov e la geometria che lo rendeva sano.",
+      "title": "La scuola di Sindarov: scambio di alfieri e incursione di cavallo in c2 contro Vachier-Lagrave",
+      "intro": "Contro Vachier-Lagrave, lo scambio di alfieri in b7 apre un contrattacco: il cavallo nero atterra in c2. I Bianchi rispondono Ac6, colpendo la torre d7, e il cavallo deve fuggire via e1.",
       "steps": [
-        "Bxb7 in b7 mira al re in h7, a corto di difensori.",
-        "Mira al rifugio: trova il colpo.",
-        "Mira al rifugio, non al materiale: ogni risposta ha perso più del pezzo dato."
+        "L'alfiere b7 è custodito dalla sola torre d7, ma dopo Axb7 i Neri contrattaccano con Cxc2; Ac6 colpisce poi la torre d7, con la donna e7 sua unica custode.",
+        "Tocca ai Bianchi. Alfiere prende in b7.",
+        "Osservate: l'alfiere prende la torre d7, la donna riconquista il pedone a5, i pedoni centrali si scambiano."
       ],
       "why": {
-        "1": "Bxb7! Nxc2: mira al rifugio del re in h7, non al materiale — i difensori vengono deviati, le linee si aprono."
+        "1": "Axb7! scambia gli alfieri su una casa custodita dalla sola torre d7. Cxc2 contrattacca la torre c2 invece di riprendere; torre c1 e donna b3 coprono entrambe c2, quindi Ac6! colpisce la torre d7 sulla diagonale, con la donna e7 sua unica custode e la torre e8 dietro di essa. Cxe1 è l'unica via di fuga del cavallo, prendendo l'alfiere e1, e Txe1 lo riprende. …bxa5 intasca il pedone a5, ma Da4 attacca quel pedone dritto sulla colonna a. I punti sulla carta favoriscono i Neri dopo le incursioni, ma l'alfiere c6 che colpisce la torre d7 e la donna a4 che colpisce il pedone a5 li riequilibrano; verdetto del motore: pari."
+      },
+      "notes": {
+        "2": {
+          "1": "L'alfiere c6 cattura la torre d7, con la donna e7 a custodia di quella casa.",
+          "3": "La donna a4 cattura il pedone a5, riconquistando il pedone preso da …bxa5.",
+          "5": "Il pedone d3 cattura il pedone e4, catena centrale ripristinata."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La torre e8-d8 difende la torre d7, quella attaccata dall'alfiere c6.",
+          "2": "La torre d8 riprende l'alfiere in d7.",
+          "4": "Il pedone e5-e4 avanza, sotto l'attacco del pedone d3."
+        }
       }
     },
     "masterclass-sindarov-6": {
-      "title": "La scuola di Sindarov: l’attacco senza paura contro Vachier Lagrave",
-      "intro": "Javokhir Sindarov gioca a scacchi d’attacco moderni a tutto gas: sacrifici prima, domande dopo, e il motore continua a dargli ragione. Ogni lezione: un vero colpo di Sindarov e la geometria che lo rendeva sano.",
+      "title": "La scuola di Sindarov: l'inforchettata delle due torri in c6 contro Vachier-Lagrave",
+      "intro": "Un tempo dopo nello stesso combattimento, Ac6 inforchetta le torri d7 ed e8 su un'unica diagonale. Il cavallo bloccato in c2 guadagna una mossa prendendo in e1; dopo Da4, …Td8 salva una torre e l'altra cade.",
       "steps": [
-        "Bc6 in c6 mira al re in h7, a corto di difensori.",
-        "Mira al rifugio: trova il colpo.",
-        "Mira al rifugio, non al materiale: ogni risposta ha perso più del pezzo dato."
+        "Ac6 inforchetta le torri d7 ed e8, mentre il cavallo c2 — colpito dalla torre c1 e dalla donna b3 — può fuggire solo con Cxe1.",
+        "Tocca ai Bianchi. Alfiere in c6, inforchettando le torri.",
+        "Osservate: la torre riprende in e8, la donna vince a5, i pedoni si scambiano in e4."
       ],
       "why": {
-        "1": "Bc6! Nxe1: mira al rifugio del re in h7, non al materiale — i difensori vengono deviati, le linee si aprono."
+        "1": "Ac6! attacca la torre d7 di fronte, con la torre e8 dietro di essa sulla stessa diagonale. Il cavallo in c2, colpito dalla torre c1 e dalla donna b3, deve prendere l'alfiere e1 per fuggire; Te1 lo riprende. …bxa5 prende il pedone a5, Da4 attacca quel pedone e si allinea con l'alfiere c6 sulla diagonale a4-e8, …Td8 salva la torre d7 e Axe8 prende semplicemente l'altra torre — donna e7 o torre d8 riprendendo l'alfiere lasciano comunque ai Bianchi lo scambio per il deficit precedente. Verdetto del motore dalla fine del puzzle: pari — la torre appena vinta è bilanciata dall'alfiere che i Neri riprendono, con donna o con torre."
+      },
+      "notes": {
+        "2": {
+          "1": "La donna a4 prende il pedone a5 vinto prima da …bxa5.",
+          "3": "Il pedone d3 cattura il pedone e4.",
+          "5": "Il pedone e2-e3 rinforza il centro, pedone f2 a custodia di e3, pedone nero d4 che lo colpisce."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La torre d8 riprende l'alfiere e8, scambio sistemato.",
+          "2": "Il pedone e5-e4 avanza sotto l'attacco del pedone d3.",
+          "4": "Il pedone f5 cattura il pedone e4, pedone ora in e4 che colpisce d3."
+        }
       }
     },
     "masterclass-sindarov-7": {
-      "title": "La scuola di Sindarov: l’attacco senza paura contro Anand",
-      "intro": "Javokhir Sindarov gioca a scacchi d’attacco moderni a tutto gas: sacrifici prima, domande dopo, e il motore continua a dargli ragione. Ogni lezione: un vero colpo di Sindarov e la geometria che lo rendeva sano.",
+      "title": "La scuola di Sindarov: il pedone gratuito in b4 e il pedone trascinato in f6 contro Anand",
+      "intro": "Contro Anand, …cxb4 intasca semplicemente un pedone che nessuno difende. I Bianchi scambiano alfiere per cavallo in f6, trascinando il pedone g in f6, e il cavallo nero a5 cattura poi il cavallo che atterra in c4.",
       "steps": [
-        "cxb4 in b4 mira al re in g1, a corto di difensori.",
-        "Mira al rifugio: trova il colpo.",
-        "Mira al rifugio, non al materiale: ogni risposta ha perso più del pezzo dato."
+        "Il pedone b4 è indifeso, e Axf6 gxf6 trascina il pedone g7 fuori dallo scudo del re g8; Cc4 si offre poi al cavallo a5.",
+        "Tocca ai Neri. Pedone prende in b4.",
+        "Osservate: le torri si centralizzano dietro la colonna d, il pedone a5 custodisce b4, l'alfiere prende d4."
       ],
       "why": {
-        "1": "cxb4! Bxf6: mira al rifugio del re in g1, non al materiale — i difensori vengono deviati, le linee si aprono."
+        "1": "cxb4! vince un pedone che nessun pezzo bianco attacca. Axf6 scambia alfiere per il cavallo f6, gxf6 riprende e il pedone g7 lascia lo scudo sul lato di re, atterrando in f6. Cc4 offre il cavallo e5 in c4, casa che l'alfiere a2 colpisce ma che il cavallo a5 custodisce per i Neri; Cxc4 lo prende, Axc4 riprende con l'alfiere e Rh8 porta il re dietro il pedone h7, fuori dalla diagonale dell'alfiere c4 verso f7. Materiale finale pari in punti: il pedone b4 è il profitto nero, il pedone f6 e l'alfiere centrale il contrappeso bianco. Se i Bianchi avessero rifiutato lo scambio in f6, il motore lo tiene quasi pari; nella linea giocata i Neri conservano un piccolo vantaggio."
+      },
+      "notes": {
+        "2": {
+          "1": "La torre a8-d8 si centralizza, custodendo la donna d6 sulla colonna d.",
+          "3": "Il pedone a6-a5 difende il pedone b4, secondo custode accanto alla donna d6.",
+          "5": "L'alfiere a7 cattura il pedone d4, con la donna d6 a custodia della casa dell'alfiere."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La torre f1-c1 difende l'alfiere c4 sulla colonna c.",
+          "2": "La donna d1-d2 difende il cavallo e3 e colpisce il pedone b4 in diagonale.",
+          "4": "Il pedone g2-g3 avanza verso il centro, con il pedone h2 a custodia di g3."
+        }
       }
     },
     "masterclass-sindarov-8": {
-      "title": "La scuola di Sindarov: l’attacco senza paura contro Firouzja",
-      "intro": "Javokhir Sindarov gioca a scacchi d’attacco moderni a tutto gas: sacrifici prima, domande dopo, e il motore continua a dargli ragione. Ogni lezione: un vero colpo di Sindarov e la geometria che lo rendeva sano.",
+      "title": "La scuola di Sindarov: attirare l'alfiere g7 contro Firouzja",
+      "intro": "Contro Firouzja, Ce5 invita l'alfiere g7 alla cattura. Db5+ scaccia poi il re da e8, Dxe5 incassa quell'alfiere e …f6 scaccia la donna fino in f4, mirando all'alfiere g4.",
       "steps": [
-        "Ne5 in e5 mira al re in e8, a corto di difensori.",
-        "Mira al rifugio: trova il colpo.",
-        "Mira al rifugio, non al materiale: ogni risposta ha perso più del pezzo dato."
+        "Ce5, custodito dal solo alfiere g7, attira quell'alfiere in e5; Db5+ scaccia poi il re da e8 così che Dxe5 incassi l'alfiere.",
+        "Tocca ai Bianchi. Cavallo in e5, offrendosi all'alfiere.",
+        "Osservate: l'alfiere vince b7 sulla lunga diagonale, il pedone a6 lo colpisce a sua volta, h5 fa cuneo contro g6."
       ],
       "why": {
-        "1": "Ne5! Bxe5: mira al rifugio del re in e8, non al materiale — i difensori vengono deviati, le linee si aprono."
+        "1": "Ce5! pianta il cavallo dove lo attacca solo l'alfiere g7. Axe5 accetta l'esca; Db5+ scaccia il re lungo la diagonale b5-e8 e Rf8 ritira il re da e8. Dxe5 ora vince l'alfiere netto — la casa e5 non ha più difensori neri, il pedone f7 colpendo e6 e g6. …f6 attacca la donna e Df4 arretra in f4, casa difesa dal pedone g3, attaccando al contempo l'alfiere g4, che nessun pezzo nero copre. Verdetto del motore: i Bianchi sono chiaramente meglio, circa tre pedoni anche contro la miglior difesa — l'esca ha guadagnato un alfiere per un cavallo, lasciato il re in f8 e messo l'alfiere g4 sotto il fuoco della donna."
+      },
+      "notes": {
+        "2": {
+          "1": "L'alfiere g2 raccoglie il pedone b7 sulla lunga diagonale, torre b1 a custodia dell'alfiere, torre b8 nel mirino.",
+          "3": "Il pedone a5-a6 avanza, colpendo l'alfiere b7.",
+          "5": "Il pedone h4-h5 avanza facendo cuneo contro il pedone g6 davanti al re g7."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "L'alfiere g4 arretra fuori dal fuoco della donna f4, pedone g6 a custodia di f5.",
+          "2": "Il re f8-g7 si rannicchia dietro i pedoni g6 e h7.",
+          "4": "La torre h8-e8 si centralizza, torre a custodia della donna d8 sull'ottava traversa."
+        }
       }
     },
     "masterclass-sindarov-9": {
-      "title": "La scuola di Sindarov: l’attacco senza paura contro Vachier Lagrave",
-      "intro": "Javokhir Sindarov gioca a scacchi d’attacco moderni a tutto gas: sacrifici prima, domande dopo, e il motore continua a dargli ragione. Ogni lezione: un vero colpo di Sindarov e la geometria che lo rendeva sano.",
+      "title": "La scuola di Sindarov: lo scambio di torri sulla colonna a contro Vachier-Lagrave",
+      "intro": "Contro Vachier-Lagrave, …axb5 intasca un pedone indifeso e libera la colonna a con la stessa mossa. Le torri si scambiano in a8, e il cavallo nero b8 fa il giro verso c6 e b4.",
       "steps": [
-        "axb5 in b5 mira al re in g1, a corto di difensori.",
-        "Mira al rifugio: trova il colpo.",
-        "Mira al rifugio, non al materiale: ogni risposta ha perso più del pezzo dato."
+        "Il pedone b5 è indifeso e la colonna a aperta raggiunge la torre a8, difesa dal solo alfiere b7; dopo Axa8 quell'alfiere copre il cavallo c6.",
+        "Tocca ai Neri. Pedone prende in b5, aprendo la colonna a.",
+        "Osservate: la donna schiva Cb4, il cavallo d5 la spinge indietro, il pedone c3 mangia il cavallo d2."
       ],
       "why": {
-        "1": "axb5! Rxa8: mira al rifugio del re in g1, non al materiale — i difensori vengono deviati, le linee si aprono."
+        "1": "axb5! vince il pedone che nessuno difende e libera a6 per la colonna a. Txa8 lancia la torre a1 su quella colonna aperta a prendere la torre a8; Axa8 riprende con l'alfiere b7 — torre per torre, l'alfiere ora postato in a8. Cbd2 sviluppa un cavallo bianco, Cc6 sviluppa quello nero e si ripara sulla diagonale dell'alfiere a8, a8-b7-c6. b3 sonda il pedone c4; Cb4 pianta il cavallo colpendo il pedone a2 e la donna c2, custodito dall'alfiere e7 su e7-d6-c5-b4. Nella linea giocata, il doppio attacco di Cb4 su a2 e sulla donna c2 vale denaro reale alla fine del puzzle; contro il miglior rifiuto bianco ad axb5, il motore tiene i Neri circa pari — attività, non una vittoria forzata, è il verdetto onesto."
+      },
+      "notes": {
+        "2": {
+          "1": "Il cavallo b4-d5 sfugge al colpo di donna e contrattacca la donna c3, con pedone e6 e cavallo f6 a custodia di d5.",
+          "3": "Il pedone c4-c3 avanza colpendo il cavallo d2, con il cavallo d5 a custodia della nuova casa del pedone.",
+          "5": "Il pedone prende il cavallo d2 — donna, cavallo f3 e alfiere g5 possono solo riprendere il pedone, cavallo per pedone in profitto."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "La donna c2-c3 sfugge all'attacco del cavallo b4 e contrattacca il cavallo b4.",
+          "2": "La donna c3-c2 arretra fuori dall'attacco del cavallo d5, di nuovo in c2.",
+          "4": "Il pedone e2-e4 contrattacca il cavallo d5, con il cavallo d2 a custodia di e4."
+        }
       }
     },
     "masterclass-sindarov-10": {
-      "title": "La scuola di Sindarov: l’attacco senza paura contro Vachier Lagrave",
-      "intro": "Javokhir Sindarov gioca a scacchi d’attacco moderni a tutto gas: sacrifici prima, domande dopo, e il motore continua a dargli ragione. Ogni lezione: un vero colpo di Sindarov e la geometria che lo rendeva sano.",
+      "title": "La scuola di Sindarov: Ad2 sfida l'alfiere in b4 contro Vachier-Lagrave",
+      "intro": "Scacchi d'apertura contro Vachier-Lagrave: Ad2 sviluppa l'alfiere c1 sulla diagonale dell'alfiere b4. I Neri rispondono …a5, aggiungendo un secondo custode a quell'alfiere, così la sfida guadagna sviluppo invece di un pezzo.",
       "steps": [
-        "Bd2 in d2 mira al re in e8, a corto di difensori.",
-        "Mira al rifugio: trova il colpo.",
-        "Mira al rifugio, non al materiale: ogni risposta ha perso più del pezzo dato."
+        "L'alfiere b4 è custodito dal pedone c5; Ad2 lo sfida e si interpone sulla diagonale b4-e1 mirata al re e1.",
+        "Tocca ai Bianchi. Sviluppa l'alfiere in d2, sfidando b4.",
+        "Osservate: Ad2 scambia in b4, i pedoni incatenano c4-d5-c6, il cavallo riprende in c6."
       ],
       "why": {
-        "1": "Bd2! a5: mira al rifugio del re in e8, non al materiale — i difensori vengono deviati, le linee si aprono."
+        "1": "Ad2! sviluppa l'alfiere su una casa attaccata dall'alfiere b4, ma cavallo b3, donna d1 e re e1 difendono tutti d2. Da lì l'alfiere sfida Ab4 su d2-c3-b4 e blocca la diagonale di quell'alfiere verso il re e1. …a5 difende l'alfiere una seconda volta — il pedone a7 colpisce ora b4, unendosi al pedone c5 — quindi Axb4 axb4 o cxb4 perderebbe semplicemente l'alfiere bianco. I Neri avevano anche …Axd2+ scambiando subito gli alfieri, con Dxd2 che riprende — anche pari. Verdetto: una sfida di sviluppo, niente di più; l'apertura resta pari."
+      },
+      "notes": {
+        "2": {
+          "0": "L'alfiere d2 prende l'alfiere b4, con i pedoni a5 e c5 entrambi a custodia — scambio, non furto.",
+          "2": "Il pedone c4 prende il pedone d5, atterrando in d5 e colpendo il pedone c6.",
+          "4": "Il pedone d5 prende il pedone c6, secondo pedone della catena, colpendo il pedone b7."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "1": "Il pedone a5 riprende l'alfiere, aprendo la colonna a alla torre a8.",
+          "3": "Il pedone e4 cattura il pedone d3, cuneo tra i pedoni c2 ed e2.",
+          "5": "Il cavallo b8 riprende il pedone, centralizzando il cavallo in c6."
+        }
       }
     },
     "masterclass-sindarov-11": {
-      "title": "La scuola di Sindarov: l’attacco senza paura contro Carlsen",
-      "intro": "Javokhir Sindarov gioca a scacchi d’attacco moderni a tutto gas: sacrifici prima, domande dopo, e il motore continua a dargli ragione. Ogni lezione: un vero colpo di Sindarov e la geometria che lo rendeva sano.",
+      "title": "La scuola di Sindarov: il re incassa l'alfiere contro Carlsen",
+      "intro": "Finale contro Carlsen: Cxc4 rimuove il pedone c4, il cui unico custode è l'alfiere b5. Il cavallo che atterra in c4 colpisce anche l'alfiere d6, quindi l'alfiere b5 riprende e il re lo incassa; …gxf4 contrattacca.",
       "steps": [
-        "Nxc4 in c4 mira al re in h7, a corto di difensori.",
-        "Mira al rifugio: trova il colpo.",
-        "Mira al rifugio, non al materiale: ogni risposta ha perso più del pezzo dato."
+        "Il pedone c4 è custodito dal solo alfiere b5; Cxc4 colpisce l'alfiere d6, e la ripresa Axc4 lascia al re c3 il compito di incassare poi quell'alfiere.",
+        "Tocca ai Bianchi. Cavallo prende in c4.",
+        "Osservate: i re danno la caccia ai pedoni f4 e g4, il cavallo si scambia per l'alfiere, il re bianco raggiunge c6."
       ],
       "why": {
-        "1": "Nxc4! Bxc4: mira al rifugio del re in h7, non al materiale — i difensori vengono deviati, le linee si aprono."
+        "1": "Cxc4! il cavallo e5 prende il pedone custodito dal solo alfiere b5. Da c4 il cavallo colpisce l'alfiere d6, quindi Axc4 rimuove l'attaccante nella linea giocata e Rxc4 incassa l'alfiere b5 — la casa c4 non ha più difensori neri quando l'alfiere vi atterra. La miglior alternativa nera era Axf4!, spostando l'alfiere minacciato d6 a catturare il pedone f4, anche pari secondo il motore. Nella linea giocata …gxf4 vince invece il pedone f4, poiché Cxf4 Axf4 lascia all'alfiere d6 di riprendere il cavallo. Rd3 ritira il re da c4 verso il centro, Rh6 si avvicina e Re4 pianta il re attaccando il pedone f4 — custodito dall'alfiere d6 su d6-e5-f4 — e sostenendo il cavallo d5 accanto. Verdetto onesto: alfiere per cavallo, con i pedoni c4 e f4 entrambi spariti; finale di re attivo contro alfiere, esattamente pari."
+      },
+      "notes": {
+        "2": {
+          "1": "Il cavallo d5 cattura il pedone f4, con l'alfiere d6 a custodia di quel pedone.",
+          "3": "Il re e4-d5 calpesta la casa appena liberata dal cavallo, diretto ai pedoni del lato di donna.",
+          "5": "Il re d5-c6 attacca l'alfiere c7 accanto a sé, l'alfiere deve fuggire poi."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Il re h6-g5 attacca il pedone g4, con il re bianco e4 troppo lontano per difenderlo.",
+          "2": "L'alfiere d6 riprende il cavallo, con il re g5 a custodia dell'alfiere in f4.",
+          "4": "L'alfiere f4 arretra sulla diagonale, con il re bianco e4 a provocare la mossa."
+        }
       }
     },
     "masterclass-sindarov-12": {
-      "title": "La scuola di Sindarov: l’attacco senza paura contro Nepomniachtchi",
-      "intro": "Javokhir Sindarov gioca a scacchi d’attacco moderni a tutto gas: sacrifici prima, domande dopo, e il motore continua a dargli ragione. Ogni lezione: un vero colpo di Sindarov e la geometria che lo rendeva sano.",
+      "title": "La scuola di Sindarov: h3 ferma l'inchiodatura, scambio di alfieri contro Nepomniachtchi",
+      "intro": "Contro Nepomniachtchi, h3 nega …Ag4, l'inchiodatura del cavallo f3 contro la donna d1. Il cavallo h5 cattura l'alfiere f4, il pedone e riprende aprendo la colonna e e Ad3 mira h7.",
       "steps": [
-        "h3 in h3 mira al re in e8, a corto di difensori.",
-        "Mira al rifugio: trova il colpo.",
-        "Mira al rifugio, non al materiale: ogni risposta ha perso più del pezzo dato."
+        "Il pedone h3 attacca g4, la casa che l'alfiere c8 deve raggiungere per inchiodare Cf3 contro Dd1, e h3 stesso è custodito dalla torre h1 e dal pedone g2.",
+        "Tocca ai Bianchi. Pedone in h3, negando l'inchiodatura.",
+        "Osservate: il re cammina e1-f1-g2 dietro i pedoni, il cavallo b5 colpisce il pedone d4."
       ],
       "why": {
-        "1": "h3! Nxf4: mira al rifugio del re in e8, non al materiale — i difensori vengono deviati, le linee si aprono."
+        "1": "h3! attacca g4, quindi …Ag4 non inchioda più il cavallo f3 alla donna d1 su g4-f3-e2-d1; la casa è tenuta dalla torre h1 e dal pedone g2. Cxf4 — il cavallo h5 prende l'alfiere f4, difeso dal solo pedone e3 — exf4 riprende il cavallo e libera e3, aprendo la colonna e alla torre e1. …O-O arrocca i Neri, Ad3 si sviluppa mirando su d3-e4-f5-g6-h7 il pedone h7, …Cd7 si sviluppa e g3 rinsalda il centro, con il pedone ora a custodia di f4. Alfiere per cavallo, materiale pari: una mossa profilattica di pedone convertita in uno scambio d'apertura pari, pari secondo il motore."
+      },
+      "notes": {
+        "2": {
+          "1": "Il re e1-f1 inizia il cammino verso g2, f1 liberata dallo sviluppo dell'alfiere in d3.",
+          "3": "Il re f1-g2 completa il cammino dietro i pedoni f2-g3-h3.",
+          "5": "Il cavallo c3-b5 attacca il pedone d4 appena vinto e il pedone a7, con la torre a8 a custodia di a7."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Il cavallo d7-f6 si sviluppa verso il centro, con il pedone e7 a custodia di f6.",
+          "2": "Il pedone c6-c5 colpisce il pedone d4, con il cavallo f3 a custodia di d4.",
+          "4": "Il pedone c5 cattura il pedone d4, atterrando in d4 e colpendo il cavallo c3."
+        }
       }
     }
   }

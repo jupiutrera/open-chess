@@ -964,7 +964,9 @@
       "again": "Un error — otra vez desde la primera jugada, limpio esta vez (vuelta {{run}})",
       "theirIdeaBlack": "La idea de las negras",
       "theirIdeaWhite": "La idea de las blancas",
-      "watch": "Mira"
+      "watch": "Mira",
+      "back": "Atrás",
+      "forward": "Siguiente"
     },
     "fix": {
       "waiting_one": "{{count}} error por corregir",
@@ -1714,7 +1716,7 @@
     "similar": "La misma idea, posición nueva — encuentra la jugada",
     "playLine": "Juega toda la línea desde la primera jugada.",
     "again": "Incorrecto — inténtalo de nuevo",
-    "comesAgain": "Bien ahora — volverá más adelante en esta ronda",
+    "comesAgain": "Ahora mismo — vuelve en la revisión de mañana",
     "done": "¡Ronda completada!",
     "examDone": "Examen completado",
     "firstTry": "{{right}} de {{asked}} bien a la primera",

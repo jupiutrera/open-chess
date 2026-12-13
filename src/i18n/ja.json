@@ -964,7 +964,9 @@
       "again": "ミスあり——1手目からやり直し、今度はノーミスで（{{run}} 回目）",
       "theirIdeaBlack": "黒の狙い",
       "theirIdeaWhite": "白の狙い",
-      "watch": "観る"
+      "watch": "観る",
+      "back": "戻る",
+      "forward": "次へ"
     },
     "fix": {
       "waiting_one": "直すミスが {{count}} 個",
@@ -1714,7 +1716,7 @@
     "similar": "同じ考え、新しい局面 — 指し手を見つけよう",
     "playLine": "1手目からライン全体を指してください。",
     "again": "不正解——もう一度",
-    "comesAgain": "今は正解——このラウンドの後半でもう一度出ます",
+    "comesAgain": "今すぐ直しました — 明日の復習に戻ってきます",
     "done": "ラウンド完了！",
     "examDone": "試験終了",
     "firstTry": "{{asked}} 問中 {{right}} 問を一発正解",

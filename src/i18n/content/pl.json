@@ -9649,12 +9649,12 @@
       "title": "Szkoła Tala: poświęcenie przeciw Klevitzki",
       "intro": "Michaił Tal poświęcał materiał przez całe życie — a silnik, dziesięciolecia później, wciąż przyznaje mu rację. Każda lekcja: prawdziwe poświęcenie Tala, logika, która je usprawiedliwiała, i zasada do kradzieży.",
       "steps": [
-        "Skoczek bierze na d4: odciągnij pionka c, otwórz diagonalę, oblęż króla na f2.",
-        "Czarne grają. Skoczek bierze na d4.",
+        "Skoczek na d4: atakuje hetmana, a po wymianie skoczków goniec ląduje na d4, celując w króla na f2.",
+        "Ruch czarnych. Skoczek na d4.",
         "Zobacz ciąg dalszy: atak zamienia się w łup na stronie hetmana."
       ],
       "why": {
-        "1": "Nxd4! cxd4 odciąga pionka c z pliku c. Bxd4 odzyskuje z odsetkami, Te1 wypędza króla, Kg1 wychodzi, a Qb4 utrzymuje chwyt. Uczciwy werdykt: pełna rekompensata, mniej więcej równa."
+        "1": "Cd4! atakuje hetmana i oferuje wymianę: Cxd4 Bxd4 sadzi gońca na d4 z celem w króla na f2, Re1 odgania króla, Kg1 wychodzi, a Qb4 utrzymuje chwyt. Uczciwy werdykt: pełna rekompensata, mniej więcej równa."
       },
       "notes": {
         "2": {
@@ -9777,554 +9777,1198 @@
     },
     "masterclass-kasparov-2": {
       "title": "Szkoła Kasparowa: uderzenie wieżą przeciw Galle",
-      "intro": "Garry Kasparow grał w szachy jak w wojnę totalną: każda figura skoordynowana, każdy pion jak taran. Tu uderzenie wieżą — Rxd5 — trafia nieskoordynowanych obrońców.",
+      "intro": "Czarny król na c7 ma tylko jedno pole ucieczki — zbicie wieży na d6 — podczas gdy skoczek z c5 pilnuje pionka b7. Rxd5 przesuwa tę wieżę z zyskiem skoczka, odciąga pionka z e6 i przygotowuje widełki na wieżę z b8.",
       "steps": [
-        "Rxd5 na d5: uderzenie wieżą w nieskoordynowanych obrońców przy c7.",
-        "Znajdź uderzenie wieżą.",
-        "Każdy obrońca przyjął uderzenie sam: uderz w koordynację, zanim powstanie."
+        "Jedyna ucieczka króla z c7 to zbicie wieży d6; skoczka d5 broni wyłącznie pionek e6, atakowany też przez skoczka c5.",
+        "Twój ruch. Zbij skoczka z d5 swoją wieżą.",
+        "Śledź białego króla: zjada pionka d5, podczas gdy czarne pionki przychodzą za późno."
       ],
       "why": {
-        "1": "Rxd5! exd5: każdy obrońca przy c7 przyjmuje uderzenie sam. Uderz w koordynację, zanim powstanie."
+        "1": "Rxd5! wygrywa skoczka — pionek e6 jest jego jedynym obrońcą, a odmowa zostawia Białym darmowego skoczka. exd5 odciąga ten pionek z e6, więc Na6+ widelcuje króla c7 z wieżą b8: dokądkolwiek pójdzie król, Nxb8 wygrywa wieżę, a Kxb7 z partii jedynie najpierw zgarnia pionka b7. Kxb8 odbija skoczka, potem Ke3 maszeruje ku odizolowanemu pionkowi d5, podczas gdy czarny król zostaje przywiązany do kolumny b — Białe wygrywają tę końcówkę."
+      },
+      "notes": {
+        "2": {
+          "1": "Kd4 kroczy ku pionkowi d5 — król staje się walczącą figurą.",
+          "3": "Kxd5 zgarnia pionka, który kosztował Czarne wieżę.",
+          "5": "fxg4 zbija wysuniętego pionka i puszcza wolne pionki Białych."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Czarne grają g5, szukając pola ucieczki i kontrgry — za wolno przeciw aktywnemu królowi.",
+          "2": "h5 wspiera pionka g5 od tyłu — nadal za wolno.",
+          "4": "g4 wchodzi do obozu Białych, ale pionek zostaje po prostu zbity w następnym ruchu."
+        }
       }
     },
     "masterclass-kasparov-3": {
       "title": "Szkoła Kasparowa: uderzenie skoczkiem przeciw Roos",
-      "intro": "Garry Kasparow grał w szachy jak w wojnę totalną: każda figura skoordynowana, każdy pion jak taran. Tu uderzenie skoczkiem — Nf4 — trafia nieskoordynowanych obrońców.",
+      "intro": "Biały król na h2 zachowuje ucieczki na g3, h1 i g1, lecz jego strażnicy są odsłonięci: goniec z g2 i pionek z h3 stoją dokładnie tam, gdzie ląduje skoczek na f4. Nf4 oferuje tego skoczka gońcowi e3 i skoczkowi e2, z pionkiem e5 i gońcem g5 czekającymi z tyłu.",
       "steps": [
-        "Nf4 na f4: uderzenie skoczkiem w nieskoordynowanych obrońców przy h2.",
-        "Znajdź uderzenie skoczkiem.",
-        "Każdy obrońca przyjął uderzenie sam: uderz w koordynację, zanim powstanie."
+        "Nf4 atakują goniec e3 i skoczek e2, przy wsparciu pionka e5 i gońca g5; uderza w gońca g2 i pionka h3 przy królu h2.",
+        "Czarne grają. Ofiaruj skoczka na f4.",
+        "Czarne nadal ściskają króla h2: damka na f6, wieża na e8, damka celuje w pionka g4."
       ],
       "why": {
-        "1": "Nf4! Bxf4: każdy obrońca przy h2 przyjmuje uderzenie sam. Uderz w koordynację, zanim powstanie."
+        "1": "Nf4! ląduje, uderzając gońca g2 i pionka h3 przy królu h2. Najlepsza obrona Nxf4 zostawia Czarne tylko o około osiemdziesiąt centypionków lepiej — lekka przewaga, nie wygrana, więc rekompensata jest skromna. Bxf4 z partii wchodzi w Bxf4+!, a Nxf4 jest najlepszym odbiciem według silnika przeciw szachowi. exf4 odzyskuje wówczas skoczka pionkiem e, zaklinowanym przy pionku g3 Białych; Be4 próbuje wymienić presję, a g6 umacnia pozycję przed skokiem damki na f6."
+      },
+      "notes": {
+        "2": {
+          "1": "Qf6 celuje w pionka f4 i odsłoniętą stronę białego króla.",
+          "3": "Rfe8 sprowadza wieżę f8: każda czarna figura wskazuje teraz obóz h2.",
+          "5": "Qg5 atakuje pionka g4, który spaja stronę króla Białych."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Biały goniec cofa się na g2, nadal nie pomagając swemu królowi.",
+          "2": "Qd2 broni pionka f4 tylko przez chwilę — presja damki go przytłacza.",
+          "4": "Qc3 przesuwa damkę, ale pionek g4 jest następny pod ostrzałem."
+        }
       }
     },
     "masterclass-kasparov-4": {
       "title": "Szkoła Kasparowa: uderzenie skoczkiem przeciw Dunne",
-      "intro": "Garry Kasparow grał w szachy jak w wojnę totalną: każda figura skoordynowana, każdy pion jak taran. Tu uderzenie skoczkiem — Nc5 — trafia nieskoordynowanych obrońców.",
+      "intro": "Biały król na g1 może jedynie wsunąć się na h1 — pionki f2, g2 i h2 oraz wieża f1 go zamykają. Nc5 oferuje skoczka jedynemu gońcowi e3, z damką c7 czekającą za polem.",
       "steps": [
-        "Nc5 na c5: uderzenie skoczkiem w nieskoordynowanych obrońców przy g1.",
-        "Znajdź uderzenie skoczkiem.",
-        "Każdy obrońca przyjął uderzenie sam: uderz w koordynację, zanim powstanie."
+        "Jedyna ucieczka króla g1 to h1 za pionkami f2, g2, h2; Nc5 atakuje wyłącznie goniec e3, za nim damka c7 i pionek d6.",
+        "Czarne grają. Wsadź skoczka na c5.",
+        "Materiał zostaje równy, podczas gdy czarne pionki młócą stronę damki: b5, wieża zbija, goniec się rozwija."
       ],
       "why": {
-        "1": "Nc5! Bxc5: każdy obrońca przy g1 przyjmuje uderzenie sam. Uderz w koordynację, zanim powstanie."
+        "1": "Nc5! oferuje skoczka gońcowi e3, jego jedynemu atakującemu. Bxc5 — najlepsza obrona silnika, nadal zostawiająca Czarne o dwadzieścia centypionków z tyłu — pozwala Qxc5 zająć centrum damką. Nd5 Białych sadzi centralnego skoczka, lecz Nxd5 usuwa intruza, a odbicie Bxd5 oddaje Białym centralnego gońca, którego Czarne mogą wytrzymać. Rb8 rozwija się następnie ku kolumnie b: uczciwy werdykt to równa presja przy równym materiale, nie wygrana Czarnych."
+      },
+      "notes": {
+        "2": {
+          "1": "b5 uderza w białe pionki a4 i c4, podczas gdy damka zostaje centralna.",
+          "3": "Rxb5 wygrywa sprowokowanego pionka: wieża ląduje, celując w b2.",
+          "5": "Be6 rozwija ciemnego gońca ku centrum."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Rd2 broni pasywnie z d1 — nie blokuje nic ważnego.",
+          "2": "axb5 przyjmuje wyzwanie pionków — i traci pionka na rzecz wieży.",
+          "4": "b3 posuwa biały pionek strony damki, mając nadzieję, że presja zniknie — nie znika."
+        }
       }
     },
     "masterclass-kasparov-5": {
       "title": "Szkoła Kasparowa: uderzenie skoczkiem przeciw Rogers",
-      "intro": "Garry Kasparow grał w szachy jak w wojnę totalną: każda figura skoordynowana, każdy pion jak taran. Tu uderzenie skoczkiem — Ncd5 — trafia nieskoordynowanych obrońców.",
+      "intro": "Czarny król na g8 ma tylko ucieczkę na h8 za pionkami f7, g7 i h7. Ncd5 sadzi skoczka tam, gdzie jedynie goniec e6 go wyzywa, podczas gdy pionek e4, goniec b3 i skoczek e3 wszystkie strzegą pola.",
       "steps": [
-        "Ncd5 na d5: uderzenie skoczkiem w nieskoordynowanych obrońców przy g8.",
-        "Znajdź uderzenie skoczkiem.",
-        "Każdy obrońca przyjął uderzenie sam: uderz w koordynację, zanim powstanie."
+        "Nd5 broni wyłącznie goniec e6, trzymają go pionek e4, goniec b3 i skoczek e3; jedyna ucieczka króla g8 to h8 za jego pionkami.",
+        "Twój ruch. Przenieś skoczka z c3 na d5.",
+        "Zobacz, jak wieża przychodzi na d1, a skoczek rajduje c7, podczas gdy czarna damka nic nie trafia."
       ],
       "why": {
-        "1": "Ncd5! Nxb3: każdy obrońca przy g8 przyjmuje uderzenie sam. Uderz w koordynację, zanim powstanie."
+        "1": "Ncd5! zajmuje posterunek: goniec e6 jest jego jedynym rywalem, a Bxe6 Bxe6 wymienia się na silnego centralnego gońca e6 Białych. Odmowa przez g6 jest najlepszą obroną silnika i zostawia Białe zaledwie o dziesięć centypionków lepiej — faktycznie remis. Nxb3 z partii chwyta gońca, lecz axb3 odbija i otwiera kolumnę a za nowym pionkiem b3. Po g6 Kh1 chowa króla, a Qd3 wspiera skoczka d5 wzdłuż kolumny, obserwując a6: presja za darmo, bez roszczeń materialnych."
+      },
+      "notes": {
+        "2": {
+          "1": "Rad1 centralizuje wieżę a1 za skoczkiem d5.",
+          "3": "Kg1 wraca króla do schronienia — h1 było tylko polem oczekiwania.",
+          "5": "Nc7 rajduje wieżę a8, pionka a6 i pole e8: skoczek posterunkowy inkasuje swoją turę."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Kh8 prowadzi króla do rogu — żaden nowy uciek, tylko bezpieczeństwo.",
+          "2": "Qh4 uderza w pionka e4 z daleka — Kg1 go ignoruje.",
+          "4": "Rcd8 w końcu pokrywa rajdy skoczka — Nc7 i tak przybywa."
+        }
       }
     },
     "masterclass-kasparov-6": {
       "title": "Szkoła Kasparowa: uderzenie skoczkiem przeciw Rogers",
-      "intro": "Garry Kasparow grał w szachy jak w wojnę totalną: każda figura skoordynowana, każdy pion jak taran. Tu uderzenie skoczkiem — Nxd6 — trafia nieskoordynowanych obrońców.",
+      "intro": "Pionek d6 nie ma żadnego obrońcy, a z d6 zbijający go skoczek pokrywa f7 obok ucieczek króla h8. Nxd6 po prostu zgarnia tego pionka — prawdziwa walka zaczyna się ruch później, o wieżę c8.",
       "steps": [
-        "Nxd6 na d6: uderzenie skoczkiem w nieskoordynowanych obrońców przy h8.",
-        "Znajdź uderzenie skoczkiem.",
-        "Każdy obrońca przyjął uderzenie sam: uderz w koordynację, zanim powstanie."
+        "Pionek d6 nie ma obrońcy, więc skoczek c4 zbija go za darmo; skoczek d6 atakuje f7, pokrywając ucieczkę króla h8 na g8.",
+        "Twój ruch. Zbij niebronionego pionka d6.",
+        "Dwa skoczki nękają zagubione gońce: najpierw Nxf5, potem drugi skoczek stawia się na e7."
       ],
       "why": {
-        "1": "Nxd6! Bxd1: każdy obrońca przy h8 przyjmuje uderzenie sam. Uderz w koordynację, zanim powstanie."
+        "1": "Nxd6! wygrywa pionka za nic — żadna czarna figura nie broni d6. Najlepsza obrona Rc6 blokuje skoczka i trzyma Białe na około dwudziestu pięciu centypionkach, zupełny remis; Bxd1 z partii chwyta wieżę d1, lecz pozwala Nxc8 wygrać wieżę c8 w zamian. Bh5 cofa gońca zamiast odbić, Nce7 stawia skoczka atakującego f5 i g8, f3 pcha przeciw białemu królowi, a gxf3 odbija pionkiem g: Białe wychodzą z pełnym pionkiem, od którego zaczynała się sekwencja, plus drugim z f4."
+      },
+      "notes": {
+        "2": {
+          "1": "Nxf5 atakuje naraz gońca h6 i damkę h4.",
+          "3": "Nde7 wzmacnia f5 i patrzy na g8, gdzie czarny król wciąż nie może się zadomowić.",
+          "5": "Kg1 wychodzi z zasięgu damki na kolumnie h, zanim skoczki skończą."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Bg7 próbuje schronić się za królem — skoczek po prostu zbija na f5.",
+          "2": "Qh3 rzuca się na białego króla — nie wygrywa pionka i traci czas.",
+          "4": "Bf6 rozwija się ku skoczkom e7 i f5 — obaj zostają bronieni i na posterunku."
+        }
       }
     },
     "masterclass-kasparov-7": {
       "title": "Szkoła Kasparowa: przełom pionkiem przeciw Sendur",
-      "intro": "Garry Kasparow grał w szachy jak w wojnę totalną: każda figura skoordynowana, każdy pion jak taran. Tu przełom pionkiem — f5 — trafia nieskoordynowanych obrońców.",
+      "intro": "Czarny skoczek na c7 siedzi przy wieży a8, wspierając pionka e6, podczas gdy król g8 kryje się za pionkami f7, g7 i h7 z ucieczkami na h8, g7 i f8. f5 atakuje pionka g6 strzegącego tego króla, goniec g4 za przełomem.",
       "steps": [
-        "f5 na f5: przełom pionkiem przeciw nieskoordynowanym obrońcom przy g8.",
-        "Znajdź przełom pionkiem.",
-        "Każdy obrońca przyjął uderzenie sam: uderz w koordynację, zanim powstanie."
+        "f5 uderza wyłącznie pionek g6, strzeżony przez gońca g4; fxg6 zrywa pokrycie króla g8, ucieczki h8, g7, f8 za jego murem pionków.",
+        "Twój ruch. Przełam pionkiem f na f5.",
+        "Białe toczą pionka h przeciw rozbitemu pokryciu g6, podczas gdy wieża d7 sonduje siódmą linię."
       ],
       "why": {
-        "1": "f5! Bxc7: każdy obrońca przy g8 przyjmuje uderzenie sam. Uderz w koordynację, zanim powstanie."
+        "1": "f5! grozi fxg6, zrywając pionka g6 z pokrycia króla g8. Bxc7 — najlepsza obrona Czarnych, nadal zostawiająca Białe o około sto pięćdziesiąt pięć centypionków lepiej — chwyta skoczka jako kontrgrę. fxg6 mimo to otwiera przekątną gońca c1, odbicie fxg6 pionkiem f wchodzi w Bh6 celującego w f8 i g7, Be5 blokuje ku stronie króla, a Rad1 centralizuje na kolumnie d: Białe wymieniły skoczka na rozbitą stronę króla i wyraźny plus."
+      },
+      "notes": {
+        "2": {
+          "1": "Rd7 wspina się na siódmą, atakując b7 i pole f7, którego król już nie broni.",
+          "3": "h4 przygotowuje h5 przeciw g6 — burza pionków wznawia się z wieżą już w środku.",
+          "5": "h5 uderza w pionka g6: pionek pokrycia musi się ruszyć albo upaść."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Re8 broni ostatniej linii pasywnie — Rd7 i tak przychodzi.",
+          "2": "Bd6 blokuje obok pionka e6 i patrzy na h2 — h4 go ignoruje.",
+          "4": "a5 jest gestem na stronie damki, podczas gdy atak buduje się na drugim skrzydle."
+        }
       }
     },
     "masterclass-kasparov-8": {
-      "title": "Szkoła Kasparowa: uderzenie wieżą przeciw Sendur",
-      "intro": "Garry Kasparow grał w szachy jak w wojnę totalną: każda figura skoordynowana, każdy pion jak taran. Tu uderzenie wieżą — Rad1 — trafia nieskoordynowanych obrońców.",
+      "title": "Szkoła Kasparowa: oferta wymiany wież przeciw Sendurowi",
+      "intro": "Z tej samej partii goniec h6 pokrywa f8 i g7, zostawiając królowi g8 jedynie ucieczkę na h8. Rad1 oferuje teraz wymianę wież na d1, gdzie broni wyłącznie wieża d8 — wieża f1 czeka za ofertą.",
       "steps": [
-        "Rad1 na d1: uderzenie wieżą w nieskoordynowanych obrońców przy g8.",
-        "Znajdź uderzenie wieżą.",
-        "Każdy obrońca przyjął uderzenie sam: uderz w koordynację, zanim powstanie."
+        "Goniec h6 pokrywa f8 i g7, zostawiając królowi g8 jedynie h8; Rad1 oferowane tam, gdzie d1 strzeże wyłącznie wieża d8, wieża f1 za nią.",
+        "Twój ruch. Ofiaruj wymianę wież na d1.",
+        "Klin e6 zrywa gońce z króla g8: Bcxe6, szach i wieża na f7 dalej."
       ],
       "why": {
-        "1": "Rad1! Rxd1: każdy obrońca przy g8 przyjmuje uderzenie sam. Uderz w koordynację, zanim powstanie."
+        "1": "Rad1! oferuje wymianę na jedynym polu strzeżonym przez wieżę d8. Odmowa przez Re8 jest najlepszą obroną Czarnych i nadal zostawia Białe o około dwieście pięćdziesiąt centypionków lepiej, gdy Rd7 ląduje na siódmej linii. Rxd1 z partii pozwala Rxd1, wymieniając wieże, lecz zostawiając gońca h6 i klin e6 patrzące na króla g8. Bd6 staje obok tego klina, a Rf1 wraca wieżę na kolumnę f, celując w f7: linia odmowy jest lepsza dla Białych, zbicie z partii znacznie gorsze — około siedemset centypionków na końcu."
+      },
+      "notes": {
+        "2": {
+          "1": "Bxe6+ usuwa intruzyjnego gońca z szachem — król g8 zostaje zepchnięty na h8.",
+          "3": "c3 zwalnia d2 i przygotowuje b4 przeciw czarnej stronie damki.",
+          "5": "g4 rozszerza się przed królem i przygotowuje g5."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Bcxe6 zbija pionka-klina — Białe odbijają z szachem.",
+          "2": "Kh8 chowa się w rogu, podczas gdy Rf1 następnie celuje w f7.",
+          "4": "Re8 porusza się pasywnie za królem — ekspansja Białych trwa mimo to."
+        }
       }
     },
     "masterclass-kasparov-9": {
       "title": "Szkoła Kasparowa: uderzenie gońcem przeciw Panchenko",
-      "intro": "Garry Kasparow grał w szachy jak w wojnę totalną: każda figura skoordynowana, każdy pion jak taran. Tu uderzenie gońcem — Be4 — trafia nieskoordynowanych obrońców.",
+      "intro": "Czarny król na e8 może jeszcze roszować lub przejść na f8 czy d8, więc Be4 nie jest schematem mata. Oferuje wymianę gońców na e4, gdzie atakuje wyłącznie goniec c6, skoczek c3 odbijający zza — wymiana zostawia kolumnę d i centrum Białym.",
       "steps": [
-        "Be4 na e4: uderzenie gońcem w nieskoordynowanych obrońców przy e8.",
-        "Znajdź uderzenie gońcem.",
-        "Każdy obrońca przyjął uderzenie sam: uderz w koordynację, zanim powstanie."
+        "Król e8 może jeszcze uciec na f8, d8 lub roszować; Be4 atakuje wyłącznie goniec c6, skoczek c3 odbijający zza.",
+        "Twój ruch. Ofiaruj wymianę gońców na e4.",
+        "Równa gra trwa: król idzie na f8, pionki zaczynają się toczyć, wieża dołącza na f1."
       ],
       "why": {
-        "1": "Be4! Bxe4: każdy obrońca przy e8 przyjmuje uderzenie sam. Uderz w koordynację, zanim powstanie."
+        "1": "Be4! oferuje wymianę tam, gdzie atakuje wyłącznie goniec c6. Odmowa przez Nxe5 jest najlepszą obroną silnika i ocenia się na zupełny remis, więc Białe zyskują jedynie otwartą kolumnę d. Bxe4 z partii pozwala Nxe4 odbić centralnie, a Nxe5 chwyta pionka e5, zanim Qd4 uderzy tego skoczka i centrum. f6 broni skoczka, potem Nd6+ sadzi skoczka z szachem, atakując f7, b7 i c8: pionek w plecy, Białe mają pełną rekompensatę — zupełny remis, nic więcej."
+      },
+      "notes": {
+        "2": {
+          "1": "g4 przygotowuje g5 przeciw f6 i h7, zaczynając pracę pionków Białych.",
+          "3": "Rhf1 centralizuje wieżę h1 ku f6, pionkowi, który bronił sąsiedztwa skoczka e5.",
+          "5": "h4 przygotowuje h5, utrzymując równą grę przy życiu na stronie króla."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Kf8 wychodzi z szacha skoczka — roszada umarła wraz z ruchem króla.",
+          "2": "h6 na razie zatrzymuje g5 i tworzy pole ucieczki.",
+          "4": "Kg8 wraca ku schronieniu, podczas gdy białe pionki idą dalej."
+        }
       }
     },
     "masterclass-kasparov-10": {
       "title": "Szkoła Kasparowa: ruch królem przeciw Panchenko",
-      "intro": "Garry Kasparow grał w szachy jak w wojnę totalną: każda figura skoordynowana, każdy pion jak taran. Tu sam król maszeruje — Ke2 — a obrońcy wciąż nieskoordynowani.",
+      "intro": "Biały król na d2 jest w szachu od damki a5, a ten sam król zasłania kolumnę wieży d1. Czarny król na h8 nie ma żadnego ruchu — wieża g8, wieża h7 i skoczek f7 go zamykają, a damka f6 pokrywa skoczka g7. Ke2 schodzi z obu linii naraz.",
       "steps": [
-        "Ke2 na e2: król centralizuje się — obrońcy przy h8 zostają nieskoordynowani.",
-        "Znajdź ruch królem.",
-        "Każdy obrońca przyjął uderzenie sam: uderz w koordynację, zanim powstanie."
+        "Biały król d2 stoi na przekątnej damki a5 i blokuje wieżę d1; Ke2 schodzi z obu, odsłaniając Rd7 przeciw królowi h8 bez ucieczki.",
+        "Twój ruch. Przesuń króla na e2 i uwolnij wieżę.",
+        "Sprzątanie: wieża szachuje z g2, król ślizga się na f1, a h6 pcha wolnego pionka."
       ],
       "why": {
-        "1": "Ke2! Rgxg7: każdy obrońca przy h8 przyjmuje uderzenie sam. Uderz w koordynację, zanim powstanie."
+        "1": "Ke2! schodzi z przekątnej damki a5 i z kolumny wieży d1 jednym ruchem. Rgxg7 chwyta skoczka jak z partii — każda obrona nadal traci damkę, najlepsza odmowa silnika Qa2 zostawiająca Białe o około tysiąc czterysta osiemdziesiąt centypionków lepiej. Rd7 ląduje teraz atakując skoczka f7 na siódmej linii, Qb6 kontruderza na próżno, a Qxb6 po prostu wygrywa damkę: Rxg1 w desperacji chwyta wieżę g1, Qxg1 odbija, a Białe trzymają damkę za wieżę i skoczka przeciw królowi bez wyjścia."
+      },
+      "notes": {
+        "2": {
+          "1": "Qb6 atakuje pionka b5 i trzyma sieć mata napiętą, podczas gdy wieża szachuje.",
+          "3": "Kf1 wychodzi spod szacha wieży i atakuje tę wieżę na g2.",
+          "5": "h6 pcha wolnego pionka h, teraz wspieranego przez damkę b6."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Rg7 broni ku g1 — damka po prostu odchodzi na b6.",
+          "2": "Rg2+ szachuje z boku, spycha króla na f1.",
+          "4": "Rg7 się cofa — biały pionek h i tak toczy się dalej."
+        }
       }
     },
     "masterclass-fischer-2": {
-      "title": "Szkoła Fischera: najjaśniejszy ruch przeciw Sharp",
-      "intro": "Geniusz Bobby’ego Fischera tkwił w jasności: jeden wyraźnie najlepszy ruch, bez dramatu. Każda lekcja: ruch, który komputery nadal stawiają na pierwszym miejscu, i dlaczego nic innego nie było blisko.",
+      "title": "Fischer kontra Sharp: hetman znajduje a3",
+      "intro": "Przeciw Sharpowi hetman Fischera stał głęboko na d6, a czarna wieża właśnie wylądowała na d8. Cofnął hetmana na a3, celuje w pionka a6 i szykuje Rd6.",
       "steps": [
-        "Qa3 na a3: popraw najgorszą figurę — nic nie tracisz, niczego nie przesądzasz.",
-        "Znajdź najjaśniejsze posunięcie.",
-        "Najjaśniejsze posunięcie zachowało wszystko: przewaga nienaruszona, opcje otwarte, nic nie stracone."
+        "Hetman na d6 stoi na otwartej linii Rd1; Qa3 go ratuje, atakuje pionka a6 wzdłuż linii a i utrzymuje gotowość inwazji Rd6.",
+        "Ruch białych. Qa3 — hetman opuszcza d6 na otwartą linię a.",
+        "Patrz, jak Rd6 wraca — tym razem bierze na f6."
       ],
       "why": {
-        "1": "Qa3! h6: jeszcze żadna taktyka nie wygrywa — popraw najgorszą figurę na a3, niczego nie tracąc, zachowując wszystkie opcje."
+        "1": "Qa3! schodzi z linii Rd1 i mierzy w a6 (a4 i a5 są puste), odmawiając bronienia hetmana, który już wykonał swoje zadanie. h6 to najlepsza odpowiedź czarnych, ramię w ramię z a5; potem Rd6 inwazuje, celując w Nc6 i Bd7. Ne8 atakuje tę wieżę, więc Rd2 cofnie się w porządku, a Red1 podwaja za nią. Werdykt silnika: białe są już lepsze o około 2,4 pionka — doskonała obrona utrzymuje tę przewagę, bez wymuszonego mata."
+      },
+      "notes": {
+        "2": {
+          "1": "Rd6 wraca na pole zwolnione przez Ne8, teraz na równi z Nf6 na szóstej linii.",
+          "3": "Wieża bierze skoczka — pionek g7 musi odbić i rozluźnia osłonę króla.",
+          "5": "Nh5 przeskakuje obok pionka g7-f6, celując w f6 i osłabioną linię g."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Re8 przesuwa wieżę na e8 — daleki strażnik dla Nf6.",
+          "2": "a5 posuwa naprzód, kryjąc b4, więc Qa3 nie ucieknie po przekątnej.",
+          "4": "gxf6 odbija, ale pionek g pozostawia schronienie króla otwarte."
+        }
       }
     },
     "masterclass-fischer-3": {
-      "title": "Szkoła Fischera: najjaśniejszy ruch przeciw Sharp",
-      "intro": "Geniusz Bobby’ego Fischera tkwił w jasności: jeden wyraźnie najlepszy ruch, bez dramatu. Każda lekcja: ruch, który komputery nadal stawiają na pierwszym miejscu, i dlaczego nic innego nie było blisko.",
+      "title": "Fischer kontra Sharp: Bb3 celuje w f7",
+      "intro": "Trzy ruchy później w tej samej partii przeciw Sharpowi goniec Fischera wciąż kuli się na c2 za własnym pionkiem e4. Bb3 stawia go na długiej przekątnej do f7, gdzie sam Kg8 stoi na straży.",
       "steps": [
-        "Bb3 na b3: popraw najgorszą figurę — nic nie tracisz, niczego nie przesądzasz.",
-        "Znajdź najjaśniejsze posunięcie.",
-        "Najjaśniejsze posunięcie zachowało wszystko: przewaga nienaruszona, opcje otwarte, nic nie stracone."
+        "Goniec na c2 jest zakorkowany przez pionka e4; Bb3 (broniony przez Qa3 i pionka a2) otwiera przekątną b3-f7, gdzie f7 strzeże tylko Kg8.",
+        "Ruch białych. Bb3 — goniec zajmuje przekątną do f7.",
+        "Patrz, jak pada pionek f7 — potem skoczek odkrywa Bb3."
       ],
       "why": {
-        "1": "Bb3! Rc5: jeszcze żadna taktyka nie wygrywa — popraw najgorszą figurę na b3, niczego nie tracąc, zachowując wszystkie opcje."
+        "1": "Bb3! celuje w f7 przez c4-d5-e6, pól których czarne nie mogą zablokować, a goniec jest bezpieczny — Qa3 i pionek a2 kryją b3, podczas gdy Nb4 uderza w c2, pole właśnie opuszczone. Rc5 błądzi; zamiast tego Red1 podwaja wieże d, Qc7 przestawia się, a Ng5 dołącza do oblężenia f7 z g5. Nc2 poświęca skoczka, próbując odciągnąć Rd2 — Rxc2 po prostu go zjada. Odmowa silnika Nc6 wciąż zostawia białe lepsze o około cztery pionki; rozegrana linia tylko tę przewagę nadyma."
+      },
+      "notes": {
+        "2": {
+          "1": "Nxf7 zbiera pionka strzeżonego przez Bb3 — i na jedną wymianę zasłania Kg8 przed tym gońcem.",
+          "3": "Nxe5 schodzi z f7, odsłaniając przekątną Bb3 b3-g8: szach przez odkrycie.",
+          "5": "Nf7+ szachuje ponownie ze starego pola pionka, skoczek krąży z tempem."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Rc8 (z d8) chowa wieżę — nie może bronić f7.",
+          "2": "Rxc2 porywa wieżę na c2 — Bb3 ją strzeże, więc strata jest chwilowa.",
+          "4": "Kh8 ucieka z przekątnej Bb3 — ten sam skoczek następnym razem szachuje z f7."
+        }
       }
     },
     "masterclass-fischer-4": {
-      "title": "Szkoła Fischera: najjaśniejszy ruch przeciw Walz",
-      "intro": "Geniusz Bobby’ego Fischera tkwił w jasności: jeden wyraźnie najlepszy ruch, bez dramatu. Każda lekcja: ruch, który komputery nadal stawiają na pierwszym miejscu, i dlaczego nic innego nie było blisko.",
+      "title": "Fischer kontra Walz: Qd7 uderza w Rd3",
+      "intro": "Przeciw Walzowi Fischer czarnymi staje wobec białego klina f6 i odsłoniętej wieży na d3. Qd7 atakuje tę wieżę wzdłuż otwartej linii d i w jednym ruchu kryje skoczka e7.",
       "steps": [
-        "Qd7 na d7: popraw najgorszą figurę — nic nie tracisz, niczego nie przesądzasz.",
-        "Znajdź najjaśniejsze posunięcie.",
-        "Najjaśniejsze posunięcie zachowało wszystko: przewaga nienaruszona, opcje otwarte, nic nie stracone."
+        "Qd7 atakuje Rd3 wzdłuż pustej linii d (d4-d6 czyste) i kryje Ne7, skoczka atakowanego przez biały pionek f6; pionek f7 i Bg7 nie strzegą e7.",
+        "Ruch czarnych. Qd7 — hetman uderza w wieżę d3 i kryje e7.",
+        "Patrz, jak c4 zamyka d3 — potem wieża wymienia się na e1."
       ],
       "why": {
-        "1": "Qd7! fxe7: jeszcze żadna taktyka nie wygrywa — popraw najgorszą figurę na d7, niczego nie tracąc, zachowując wszystkie opcje."
+        "1": "Qd7! przywiązuje Rd3 do linii d i daje Ne7 jedynego prawdziwego strażnika. Najlepsza obrona Be2 zostawia białe lepsze o około cztery pionki — czarne są po prostu gorsze i muszą się ratować. Zagrane fxe7 chwyta skoczka; Qxe7 odbija pionka, lekkomyślne Bg2 odblokowuje wtedy uderzenie Rd3 na Bg3 (Bf3 stał na drodze trzeciej linii), Qd7 odnawia atak, g5 nie może uratować wieży, a Rd1 inwazuje ku niemal równości. Uczciwy łuk: przegrana pozycja odrobiona do remisu dzięki błędom białych, a nie obalenie."
+      },
+      "notes": {
+        "2": {
+          "1": "c4 sadzi pionka u progu d3, odmawiając Rd1 pola powrotu.",
+          "3": "Rxe1+ wymienia wieże z szachem — Kxe1 wciąga króla na e1.",
+          "5": "Qb5 ląduje, celując w pionka b2 wzdłuż linii b przy wyrównanej pozycji."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Kf2 wymija inwazję Rd1 na pierwszej linii, zostawiając Re1 do wymiany.",
+          "2": "Qe2 próbuje strzec e1 — Rd1 i tak bierze wieżę.",
+          "4": "Kxe1 odbija najeźdźcę — wymiany dokonane, materiał równy."
+        }
       }
     },
     "masterclass-fischer-5": {
-      "title": "Szkoła Fischera: najjaśniejszy ruch przeciw Sharp",
-      "intro": "Geniusz Bobby’ego Fischera tkwił w jasności: jeden wyraźnie najlepszy ruch, bez dramatu. Każda lekcja: ruch, który komputery nadal stawiają na pierwszym miejscu, i dlaczego nic innego nie było blisko.",
+      "title": "Fischer kontra Sharp: Bc2 wymyka się Na5",
+      "intro": "We wcześniejszej partii przeciw Sharpowi czarny skoczek na a5 celuje w gońca Fischera na b3. Bc2 omija skoczka, a biały pionek d jest gotów uderzyć w e5.",
       "steps": [
-        "Bc2 na c2: popraw najgorszą figurę — nic nie tracisz, niczego nie przesądzasz.",
-        "Znajdź najjaśniejsze posunięcie.",
-        "Najjaśniejsze posunięcie zachowało wszystko: przewaga nienaruszona, opcje otwarte, nic nie stracone."
+        "Na5 atakuje Bb3 (skoczek uderza w b3, c4, c6); Bc2 ratuje gońca, przekierowuje go za pionkiem e4 ku h7 i uwalnia pionka d4 do uderzenia w e5.",
+        "Ruch białych. Bc2 — goniec wychodzi spod zasięgu Na5.",
+        "Patrz, jak Qd6 dalej nęka b8 — pionek c5 zostaje zniknięty."
       ],
       "why": {
-        "1": "Bc2! c5: jeszcze żadna taktyka nie wygrywa — popraw najgorszą figurę na c2, niczego nie tracąc, zachowując wszystkie opcje."
+        "1": "Bc2! ucieka przed Na5, którego pozostałe uderzenia (c4, c6) gonią tylko powietrze, a przekątna gońca ku h7 budzi się, gdy e4 posunie. c5 — zagrane; h6 jest równie dobre, oba zostawiają białe lepsze o około 1,8 pionka — prowokują dxe5; dxe5 odbija, Qd6 inwazuje, uderzając w Rb8 przez c7 i pionka c5, Nc6 nie może strzec c5, a Qxc5 go zbiera. Uczciwy werdykt: jeden czysty pionek i stała przewaga, bez obiecanego mata."
+      },
+      "notes": {
+        "2": {
+          "1": "Qd6 wraca, wciąż gapiąc się przez c7 na Rb8 — rajd pionka jeszcze nie skończony.",
+          "3": "Qd3 opada na d3, ustawiając się na h7, gdy pionek e4 ustąpi.",
+          "5": "Nh4 przeskakuje, celując w f5 i trzymając każdy czarny element przytwierdzony do obrony."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "h6 strzeże g5 — mały ustępstwo, gdy biały hetman wisi nad planszą.",
+          "2": "Be7 broni Nf6 i odblokowuje Qe8 — dwa zadania, żadne nie zatrzymuje Qd3.",
+          "4": "Qc8 w końcu strzeże Rb8 — białe mają już nadmiarowego pionka i centrum."
+        }
       }
     },
     "masterclass-fischer-6": {
-      "title": "Szkoła Fischera: najjaśniejszy ruch przeciw Sharp",
-      "intro": "Geniusz Bobby’ego Fischera tkwił w jasności: jeden wyraźnie najlepszy ruch, bez dramatu. Każda lekcja: ruch, który komputery nadal stawiają na pierwszym miejscu, i dlaczego nic innego nie było blisko.",
+      "title": "Fischer kontra Sharp: dxe5 otwiera d6",
+      "intro": "Później w tej samej partii przeciw Sharpowi czarne pchnięcie c5 rości sobie centrum. dxe5 wymienia pionki na e5 i zwalnia pole d6 inwazji białego hetmana.",
       "steps": [
-        "dxe5 na e5: popraw najgorszą figurę — nic nie tracisz, niczego nie przesądzasz.",
-        "Znajdź najjaśniejsze posunięcie.",
-        "Najjaśniejsze posunięcie zachowało wszystko: przewaga nienaruszona, opcje otwarte, nic nie stracone."
+        "dxe5 wymienia środkowe pionki (e5 strzeże pionek d6 i Qe8); odbicie dxe5 zwalnia d6, zapraszając Qd6 przeciw pionkowi c5 i przekątnej Rb8.",
+        "Ruch białych. dxe5 — wymień pionki, otwórz hetmanowi drogę na d6.",
+        "Patrz, jak hetman ślizga się d3-f3 — f7 pozostaje pod ostrzałem."
       ],
       "why": {
-        "1": "dxe5! dxe5: jeszcze żadna taktyka nie wygrywa — popraw najgorszą figurę na e5, niczego nie tracąc, zachowując wszystkie opcje."
+        "1": "dxe5! przyjmuje wymianę pionków — dxc5 jest według silnika równie dobre (około 200cp przeciw 188), więc dla samego wyboru nie rościmy żadnej magii. Odbicie dxe5 uwalnia d6: Qd6 ląduje, uderzając w c5 i Rb8 przez c7, Nc6 kryje e5, nie c5, Qxc5 inkasuje pionka, h6 sonduje na próżno, a Qd6 po prostu powtarza nacisk. Silnik utrzymuje białe lepsze o około dwa pionki przez cały czas — solidność budowana pionek po pionku, nie taktyka."
+      },
+      "notes": {
+        "2": {
+          "1": "Qd3 zmienia kąt, teraz celując w h7 wzdłuż d3-h7, gdy e4 się ruszy.",
+          "3": "Nh4 celuje w f5, a brak pionka c5 rozluźnia czarne centrum.",
+          "5": "Qf3 dołącza do baterii linii f za Nf3, gapiając się w osłonę pionka f7."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Be7 kryje Nf6 z d7 — goniec cofa się, by trzymać stronę króla w całości.",
+          "2": "Qc8 strzeże Rb8 i centralizuje się — nadmiarowy pionek białych zostaje.",
+          "4": "Rd8 przesuwa wieżę b8 w bezpieczne miejsce — centrum należy do białych, by się w nim rozszerzać."
+        }
       }
     },
     "masterclass-fischer-7": {
-      "title": "Szkoła Fischera: najjaśniejszy ruch przeciw Walz",
-      "intro": "Geniusz Bobby’ego Fischera tkwił w jasności: jeden wyraźnie najlepszy ruch, bez dramatu. Każda lekcja: ruch, który komputery nadal stawiają na pierwszym miejscu, i dlaczego nic innego nie było blisko.",
+      "title": "Fischer kontra Walz: Qxe7 porywa klin",
+      "intro": "Ruch później przeciw Walzowi biały pionek f6 bierze na e7, lecz ląduje bez obrońcy. Qxe7 zbiera pionka-klina — a inwazja czarnych linią d robi resztę.",
       "steps": [
-        "Qxe7 na e7: popraw najgorszą figurę — nic nie tracisz, niczego nie przesądzasz.",
-        "Znajdź najjaśniejsze posunięcie.",
-        "Najjaśniejsze posunięcie zachowało wszystko: przewaga nienaruszona, opcje otwarte, nic nie stracone."
+        "Pionek e7 (z f6) nie jest strzeżony przez nikogo — Ne4, Bg3, Re1 (zablokowana przez Ne4) wszystkie chybiają e7; Qxe7 go wygrywa i ponownie atakuje Rd3 przez d7.",
+        "Ruch czarnych. Qxe7 — weź niebronionego pionka-klina.",
+        "Patrz, jak Rd1 wymienia wieże — potem Qd5 centralizuje się."
       ],
       "why": {
-        "1": "Qxe7! Bg2: jeszcze żadna taktyka nie wygrywa — popraw najgorszą figurę na e7, niczego nie tracąc, zachowując wszystkie opcje."
+        "1": "Qxe7! inkasuje pionka, którego nikt nie strzeże. Najlepsza obrona Be2 zostawia białe lepsze o około trzy pionki — czarne wciąż są gorsze, ratowanie niedokończone. Zagrane Bg2 niewytłumaczalnie odblokowuje uderzenie Rd3 na Bg3 (Bf3 blokował trzecią linię) i porzuca e2; Qd7 odnawia atak, g5 nie może uratować wieży, Rd1 inwazuje, uderzając w Re1, Kf1 odsuwa się, a Kf8 konsoliduje. Końcowy werdykt silnika: prawie równość — pionek odkupił swobodę wieży, nic więcej."
+      },
+      "notes": {
+        "2": {
+          "1": "Rxe1+ inkasuje inwazję na d1 z szachem — król musi odbić.",
+          "3": "Qd5 centralizuje się, celując w Ne4 i linię d właśnie opuszczoną przez białe.",
+          "5": "Ke7 maszeruje ku centrum, król aktywny i pozycja równa."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Bf3 cofa gońca na f3 — nic już nie strzeże na e1.",
+          "2": "Kxe1 odbija najeźdźcę — wymiany dokonane, materiał równy.",
+          "4": "Qd2 strzeże okolic e1 — za późno, by trzymać wieże w parze."
+        }
       }
     },
     "masterclass-carlsen-2": {
-      "title": "Szkoła Carlsena: zamykanie przeciw Fant",
-      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Każda lekcja: moment, gdy presja staje się finiszem.",
+      "title": "Carlsen przeciw Fant: Nxe6+ wabia hetmana na e6",
+      "intro": "Przeciw Fant biały skoczek celuje w gońca na e6, bronionego tylko przez hetmana z d7. Nxe6+ wygrywa tego gońca z szachem i wabi hetmana na e6, gdzie wieża z e1 już czuwa.",
       "steps": [
-        "Nxe6+ na e6 zamienia: wydaj gorącą przewagę wymuszającymi posunięciami.",
-        "Znajdź uderzenie zamieniające przewagę.",
-        "Najpierw wymuszające, potem spokojne: gorąca przewaga wydana, opór zakończony."
+        "Król na f8, goniec na e6 trzymany tylko przez hetmana z d7; szach skoczkiem czyni z e6 pole do obrony dwukrotnie.",
+        "Białe na ruch: skoczek bierze gońca na e6 z szachem.",
+        "Patrz, jak wieża z e1 szachuje na linii e, wsparta hetmanem z e2."
       ],
       "why": {
-        "1": "Nxe6+! Qxe6: wymuszające posunięcia, póki przewaga gorąca — najpierw szachy i bicia, potem spokojne ruchy; opór się kończy."
+        "1": "Nxe6+! Qxe6 bierze skoczka, ale Ah6+! jest punktem: szach z h6 spycha króla na f7, pole broniące hetmana na e6. Kg8, Ke8, Rxh6 i wieża g4-g7 wszystkie zostawiają Rxe6 wygrywające hetmana, a Ke7 pozwala na Rxe6+ z tempem szacha. Rxe6 Kxe6 jest wtedy wymuszone, a Bf4 wycofuje gońca spod wieży z h8, chronionego przez hetmana z f3 i pionka z g3, patrząc na e5 wokół osamotnionego króla. Odmowa wzięcia przez króla na f7 traci tylko gońca czysto, skoczek wraca na f4; zagrane wzięcie traci hetmana za wieżę."
+      },
+      "notes": {
+        "2": {
+          "1": "Re1+ szachuje po otwartej linii e; król z e6 musi cofnąć się na f7.",
+          "3": "Qe2 wspiera wieżę z e1 i pokrywa e5, pole wtargnięcia skoczka.",
+          "5": "dxe5 bierze wtargującego skoczka; pionek z e5 jest broniony przez hetmana z e2 i gońca z f4."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Rd8 sprowadza wieżę z h8 na d8, nadal niczego nie broniąc na e6.",
+          "2": "Kf7 się cofa: szach na linii e nie pozwala zostać na e6.",
+          "4": "Ne5 wtarguje, uderzając naraz hetmana z e2, wieżę z g4 i gońca z f4."
+        }
       }
     },
     "masterclass-carlsen-3": {
-      "title": "Szkoła Carlsena: zamykanie przeciw Fant",
-      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Każda lekcja: moment, gdy presja staje się finiszem.",
+      "title": "Carlsen przeciw Fant: Rxe6 kasuje hetmana na e6",
+      "intro": "Dwa ruchy później w tej samej partii przeciw Fant, hetman na e6 jest broniony tylko przez króla z f7 po Ah6+ Rf7. Rxe6 kasuje tego hetmana, król odbija w centrum, a linia e otwiera się za jego plecami.",
       "steps": [
-        "Rxe6 na e6 zamienia: wydaj gorącą przewagę wymuszającymi posunięciami.",
-        "Znajdź uderzenie zamieniające przewagę.",
-        "Najpierw wymuszające, potem spokojne: gorąca przewaga wydana, opór zakończony."
+        "Król na f7 sam broni hetmana na e6; weź go, król odbije w centrum, a szach na linii e zostawi tylko f7 i d7.",
+        "Wieża z e1 bierze hetmana na e6 — król z f7 jest jego jedynym strażnikiem.",
+        "Patrz, jak Qe6+ pędzi króla, a potem zgarnia pionka z f6."
       ],
       "why": {
-        "1": "Rxe6! Kxe6: wymuszające posunięcia, póki przewaga gorąca — najpierw szachy i bicia, potem spokojne ruchy; opór się kończy."
+        "1": "Rxe6! wygrywa hetmana: król z f7 jest jedynym obrońcą e6, więc Kxe6 jest wymuszone, inaczej wieża ucieka z wygranym hetmanem. Bf4 wycofuje następnie gońca z h6, gdzie uderza go wieża z h8, na f4 chronionego przez hetmana z f3 i pionka z g3; goniec z f4 patrzy na e5 i d6 wokół króla na e6. Ne7 niczego nie blokuje — Re1+ szachuje po teraz otwartej linii e, zostawiając królowi tylko f7 lub d7, a Kd7 odchodzi na zachód w partii. Qe3 zamyka sieć: hetman z f3 na e3 wspiera wieżę z e1 i gońca z f4, więc Rg4xf4 przegrywa z Qxe7+, a hetman na e3 patrzy na e6 za plecami króla."
+      },
+      "notes": {
+        "2": {
+          "1": "Qe6+ szachuje króla na d7, hetman broniony przez wieżę z e1 na linii e.",
+          "3": "Qxf6 bierze pionka, za którym chował się król; hetman na f6 uderza też wieżę z g7.",
+          "5": "Qd6+ szachuje ponownie, hetman chroniony przez gońca z f4 po przekątnej."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Rg7 wpada wieżą z g4, celuje w pionka z g3 i i tak traci pionka z f6.",
+          "2": "Kd8 cofa się z przekątnej hetmana z e6 — szachy trwają.",
+          "4": "Rhh7 sprowadza wieżę z h8 na h7, dubel wież na siódmej linii za późno."
+        }
       }
     },
     "masterclass-carlsen-4": {
-      "title": "Szkoła Carlsena: zamykanie przeciw Johansen",
-      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Każda lekcja: moment, gdy presja staje się finiszem.",
+      "title": "Carlsen przeciw Johansen: Bxf7 wciąga hetmana na f7",
+      "intro": "Przeciw Johansen skoczek na f7 jest trzymany przez hetmana z c7 i króla z g7, a goniec z c4 może go dosięgnąć. Bxf7 wymienia gońca za skoczka i wciąga czarnego hetmana na f7, przed własnego króla.",
       "steps": [
-        "Bxf7 na f7 zamienia: wydaj gorącą przewagę wymuszającymi posunięciami.",
-        "Znajdź uderzenie zamieniające przewagę.",
-        "Najpierw wymuszające, potem spokojne: gorąca przewaga wydana, opór zakończony."
+        "Skoczek na f7 broniony przez hetmana z c7 i króla z g7; wzięcie gońcem wciąga hetmana na f7, rozluźniając osłonę pionową króla.",
+        "Goniec z c4 bierze skoczka na f7, bronionego przez hetmana i króla.",
+        "Patrz, jak wieża z f1 dołącza do hetmana na f6, pionek bierze gońca na f5."
       ],
       "why": {
-        "1": "Bxf7! Qxf7: wymuszające posunięcia, póki przewaga gorąca — najpierw szachy i bicia, potem spokojne ruchy; opór się kończy."
+        "1": "Bxf7! Qxf7 jest najlepszym odbiciem według silnika — Kxf7 wchodzi na otwartą przestrzeń — a uczciwy wynik to tylko około +2,0 dla Białych: goniec za skoczka, kompensacją jest przesunięty hetman na f7 i rozluźniona osłona f6/g7, jeszcze nie przymusowa wygrana. fxe5 bierze pionka z e5, skoczek z f3 broni tego pionka, a odbicie f6xe5 opróżnia f6 przed królem na g7. Ng5! uderza następnie hetmana z f7 z g5; uciekający Qxa2 bierze pionka z a2 po przekątnej zwolnionej przez gońca z c4, ale wieża z b1 i goniec z c5 przykrywają wyjścia a3/b3/b4. Qf2 konsoliduje hetmana za gońcem z c5 na przekątnej f2-c5 i królem na g1, przygotowując wieżę z d1 na f1 za nią — po ...fxe5 polowanie na hetmana zamienia +2 w pogrom."
+      },
+      "notes": {
+        "2": {
+          "1": "Rf1 centralizuje wieżę z d1 za hetmana z f2, wieża na f1 broniona przez hetmana i króla.",
+          "3": "Qf6 atakuje pionka na g7 i pole f7, hetman broniony przez wieżę z f1 na linii f.",
+          "5": "exf5 bierze gońca na f5; pionek na f5 jest broniony razem przez hetmana z f6 i wieżę z f1."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Nd8 cofa skoczka z c6 na d8, pokrywając b7 i f7.",
+          "2": "Kg8 przesuwa króla z g7 na g8, poza diagonalną presją hetmana z f6 na g7.",
+          "4": "Bf5 rozwija gońca z c8 na f5, pionek z g6 go broni, pionek z e4 go atakuje."
+        }
       }
     },
     "masterclass-carlsen-5": {
-      "title": "Szkoła Carlsena: zamykanie przeciw Johansen",
-      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Każda lekcja: moment, gdy presja staje się finiszem.",
+      "title": "Carlsen przeciw Johansen: Qf2, hetman na a2 nie ma dobrego wyjścia",
+      "intro": "Czarny hetman na a2 właśnie wziął pionka przy wieży z b1, a goniec na c5 pilnuje jego odwrót. Qf2 najpierw broni tego gońca, a potem Rd5 sprawia, że każde wzięcie hetmanem traci hetmana.",
       "steps": [
-        "Qf2 na f2 zamienia: wydaj gorącą przewagę wymuszającymi posunięciami.",
-        "Znajdź uderzenie zamieniające przewagę.",
-        "Najpierw wymuszające, potem spokojne: gorąca przewaga wydana, opór zakończony."
+        "Hetman na a2 uwięziony przy wieży z b1 i gońcu z c5; broń c5 z f2, wieża na d5 sprawia, że wzięcie hetmanem traci hetmana.",
+        "Hetman na a2 jest zamknięty. Najpierw popraw hetmana na f2.",
+        "Patrz, jak hetman cofa się na f2, a pionek-klin dociera na f6."
       ],
       "why": {
-        "1": "Qf2! Qc4: wymuszające posunięcia, póki przewaga gorąca — najpierw szachy i bicia, potem spokojne ruchy; opór się kończy."
+        "1": "Qf2! broni gońca na c5 po przekątnej f2-c5 i pokrywa pionka na c2 na drugiej linii, więc hetman z a2 używa przekątnej a2-c4 do Qc4, atakując tego gońca. Rd5! broni gońca na c5 po raz drugi z d5, przykrywa ucieczki hetmana na d4 i d3 oraz uderza pionka z e5; Qxc5 bierze gońca na pole bronione dwukrotnie, Qxc5 odzyskuje czarnego hetmana, a wieża z d5 również pokrywa c5. Rb8 niczego nie broni na c5. Rf1 przesuwa następnie wieżę z b1 na f1 za hetmana z f2, bronioną przez hetmana i króla na g1, wieża na f1 patrzy na linię f ku f7, podczas gdy wygrany hetman na c5 zostaje. Od +8,6 na starcie to nie rozmowa o kompensacji — czarny hetman jest po prostu tracony za gońca."
+      },
+      "notes": {
+        "2": {
+          "1": "Qf2 cofa hetmana z c5 na f2, bronionego przez wieżę z f1 i króla na g1, hetman patrzy na f7.",
+          "3": "exf5 bierze gońca na f5, pionek na f5 broniony przez hetmana z f2 na linii f.",
+          "5": "f6 wbija pionka z f5 na f6 przed królem na g8, pionek atakuje g7, hetman z f2 broni f6."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Kg8 przesuwa króla z g7 na g8, zostawiając pionka na g7 odsłoniętego przed nim.",
+          "2": "Bf5 rozwija gońca z c8 na f5, pole uderzane zarówno przez hetmana z f2, jak i pionka z e4.",
+          "4": "Rf8 sprowadza wieżę z e8 na f8, wieża atakuje pionka na f5 po linii f."
+        }
       }
     },
     "masterclass-carlsen-6": {
-      "title": "Szkoła Carlsena: zamykanie przeciw Johansen",
-      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Każda lekcja: moment, gdy presja staje się finiszem.",
+      "title": "Carlsen przeciw Johansen: Nxe5 wygrywa pionka, szachy gonią króla",
+      "intro": "Pionek na e5 nie ma czarnego obrońcy przeciw królowi Johansena na e8, a skoczek z f3 atakuje go, uderzając też hetmana z d7. Nxe5 wygrywa pionka, potem Bh5+ i Nf7+ gonią króla na zachód, na d7.",
       "steps": [
-        "Nxe5 na e5 zamienia: wydaj gorącą przewagę wymuszającymi posunięciami.",
-        "Znajdź uderzenie zamieniające przewagę.",
-        "Najpierw wymuszające, potem spokojne: gorąca przewaga wydana, opór zakończony."
+        "Król na e8, pionek na e5 bez czarnego obrońcy; skoczek go bierze i atakuje hetmana z d7, szach gońcem pędzi króla na zachód.",
+        "Skoczek z f3 bierze pionka na e5, bez czarnego obrońcy.",
+        "Patrz, jak bxc6+ otwiera linię c, skoczek szachuje z e5."
       ],
       "why": {
-        "1": "Nxe5! Qc8: wymuszające posunięcia, póki przewaga gorąca — najpierw szachy i bicia, potem spokojne ruchy; opór się kończy."
+        "1": "Nxe5! wygrywa pionka na e5 czysto — żaden czarny bierze nie atakuje e5, pionek z f4 broni skoczka — a skoczek na e5 uderza hetmana z d7, więc Qc8 cofa hetmana na linię c. Bh5+! szachuje po h5-e8; Kd8 odchodzi na zachód (Kf8 wchodzi na Ng6+ Bxg6 Bxg6, odbicie gońcem wymienia skoczka za gońca na f5), a Nf7+ daje szach skoczkiem, podczas gdy skoczek na f7 atakuje wieżę na h8. Kd7 jest grane zamiast Ke8, gdzie Nxh8+ jest odkrytym szachem gońca — ale Kd7 nie ratuje nastroju wieży: skoczek na f7 dominuje h8, jego własne pola ucieczki f7 i g6 przykryte przez gońca na h5, hetman na c8 przykrywa h8 po ósmej linii, gdyby skoczek kiedykolwiek wziął. c5! wbija więc pionka z c4 na c5, uderza pionka z b6 i kusi ...c6 bxc6+ otwierając wieżę z c1 ku hetmanowi na c8 — wieża na h8 może poczekać, uwięziona na widoku."
+      },
+      "notes": {
+        "2": {
+          "1": "Ng4 sprowadza skoczka z f2 na g4, uderzając e5 i f6, bronionego przez pionka z h3 i gońca z h5.",
+          "3": "bxc6+ pionek bierze na c6 z szachem, pionek na c6 uderza króla na d7 i otwiera wieżę z c1 ku hetmanowi na c8.",
+          "5": "Nge5+ skoczek z g4 na e5 szachuje króla na d7, skoczek broniony przez pionka z f4 i skoczka z f7."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "c6 blokuje klin, pionek z c7 na c6 uderza pionka z b5, broniony przez skoczka z a5 i hetmana z c8.",
+          "2": "Bf6 rozwija gońca z e7 na f6, goniec uderza skoczka na g4, pionek z g7 broni gońca.",
+          "4": "bxc6 pionek z b7 odbija, pionek na c6 uderza teraz b5 i d5."
+        }
       }
     },
     "masterclass-carlsen-7": {
-      "title": "Szkoła Carlsena: zamykanie przeciw Johansen",
-      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Każda lekcja: moment, gdy presja staje się finiszem.",
+      "title": "Carlsen przeciw Johansen: Rxa4 wygrywa pionka, wymiana hetmanów",
+      "intro": "Hetman na b3 wtargnął za daleko przeciw Johansenowi, pionek na a4 jest luźny, a wieża z a1 dosięga go po linii a. Rxa4 wygrywa pionka i przykrywa ucieczki hetmana z b3 na a3/b4, wymuszając wymianę hetmanów na d1.",
       "steps": [
-        "Rxa4 na a4 zamienia: wydaj gorącą przewagę wymuszającymi posunięciami.",
-        "Znajdź uderzenie zamieniające przewagę.",
-        "Najpierw wymuszające, potem spokojne: gorąca przewaga wydana, opór zakończony."
+        "Hetman na b3 i pionek na a4 wiszą przy wieży z a1; wieża bierze pionka, ucieczki hetmana na a3 i b4 przykryte przez tę wieżę.",
+        "Wieża z a1 bierze pionka na a4, zanim hetman z b3 ucieknie.",
+        "Patrz, jak pionek odzyskuje na f5, skoczek wędruje z d2 na f3."
       ],
       "why": {
-        "1": "Rxa4! Qxd1: wymuszające posunięcia, póki przewaga gorąca — najpierw szachy i bicia, potem spokojne ruchy; opór się kończy."
+        "1": "Rxa4! wygrywa pionka na a4, którego jedynym obrońcą jest hetman na b3, a wieża na a4 natychmiast przykrywa ucieczki hetmana na a3 po linii a i na b4 po czwartej linii. Qxd1 jest najlepszą próbą Czarnych, hetman bierze hetmana na d1 bronionego przez wieżę z f1 po pierwszej linii i gońca z h5 po przekątnej h5-d1; Bxd1 odzyskuje hetmana gońcem, hetmany schodzą, a Białe zachowują wieżę pionka na a4 patrzącą na skoczka na a5. b6 broni tego skoczka pionkiem z b7 na b6, więc Bg4! przestawia gońca z d1 na g4 uderzając gońca na f5 po przekątnej g4-f5. Rf8 broni gońca na f5 po linii f, a Bxf5 wymienia gońce w wygrywającej strukturze z pionkiem więcej: pionek e6xf5 otwiera następnie e6 pod nadchodzącą wędrówkę skoczka, bez hetmanów, wieża na a4 i pionek na c4 decydują."
+      },
+      "notes": {
+        "2": {
+          "1": "Nd2 cofa skoczka z e4 na d2, skoczek uderza f3, b3 i f1.",
+          "3": "Nf3 rozwija skoczka z d2 na f3, skoczek broniony przez wieżę z f1 i pionka z g2.",
+          "5": "Kh1 przesuwa króla z g1 do rogu h1, poza linię g wieży z g8."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "exf5 pionek z e6 odzyskuje gońca, pionek na f5 broniony przez wieżę z f8 po linii f.",
+          "2": "Kd7 centralizuje króla z c8 na d7, król uderza e6 i e7.",
+          "4": "Rg8 sprowadza wieżę z f8 na g8, wieża patrzy na pionka na g2 po linii g."
+        }
       }
     },
     "masterclass-carlsen-8": {
-      "title": "Szkoła Carlsena: zamykanie przeciw Flaata",
-      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Każda lekcja: moment, gdy presja staje się finiszem.",
+      "title": "Carlsen przeciw Flaata: Nxf7 wygrywa wymianę",
+      "intro": "Wieża na f7 jest broniona przez hetmana z f5 i króla z g8 przeciw Flaacie, ale skoczek z g5 ją dosięga. Nxf7 wygrywa wymianę, bo odbicie królem wchodzi w wieże na linii d i klin pionka na d5.",
       "steps": [
-        "Nxf7 na f7 zamienia: wydaj gorącą przewagę wymuszającymi posunięciami.",
-        "Znajdź uderzenie zamieniające przewagę.",
-        "Najpierw wymuszające, potem spokojne: gorąca przewaga wydana, opór zakończony."
+        "Wieża na f7 broniona przez hetmana z f5 i króla z g8; wzięcie skoczkiem wygrywa wymianę, odbicie królem wchodzi w wieże na linii d.",
+        "Skoczek z g5 bierze wieżę na f7, trzymaną przez hetmana i króla.",
+        "Patrz, jak wieże dublują na linii d, hetman bierze pionka na e5."
       ],
       "why": {
-        "1": "Nxf7! Qxf7: wymuszające posunięcia, póki przewaga gorąca — najpierw szachy i bicia, potem spokojne ruchy; opór się kończy."
+        "1": "Nxf7! Qxf7 jest najlepszym odbiciem — Kxf7 przegrywa jeszcze więcej na linii d, klin d5-d6 uderza c7 — skoczek za wieżę, Białe wyraźnie z wymianą więcej, hetman wciągnięty na f7. Rad1! centralizuje wieżę z a1 na d1 za pionkiem na d5, wieża na d1 przygotowując dubel na linii d; Qf6 cofa hetmana z f7 na f6 broniąc pionka na g7. Rd2! dubeluje wieże na d2, wieża na d2 wspiera pionka na d5 po linii, a Qd6 blokuje tę linię na d6, uderzając jednocześnie pionka na d5. Qe4! hetman z e2 na e4 centralizuje się, uderzając pionka na e5 po linii e i skoczka na g6 po przekątnej e4-h7, hetman broniony przez pionka z f3 — wymiana, klin d5 i presja hetmana na e4 na e5/g6 pozostają."
+      },
+      "notes": {
+        "2": {
+          "1": "Red1 dubluje wieżę z e1 na d1 za wieżą z d2, obie wieże teraz na linii d.",
+          "3": "Re2 wieża z d2 na e2 wspiera hetmana na e4, wieża na e2 broni pole hetmana po linii e.",
+          "5": "Qxe5 hetman bierze pionka na e5, broniony przez wieżę z e2, hetman uderza hetmana na d6 po przekątnej."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "c6 pionek z c7 na c6 uderza pionka na d5, broniony przez hetmana z d6 i pionka z b7.",
+          "2": "c5 posuwa pionka z c6 na c5, pionek uderza d4, hetman z d6 broni pionka na c5.",
+          "4": "Nf8 cofa skoczka z g6 na f8, skoczek broniony przez hetmana z d6 i króla na g8."
+        }
       }
     },
     "masterclass-carlsen-9": {
-      "title": "Szkoła Carlsena: zamykanie przeciw Flaata",
-      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Każda lekcja: moment, gdy presja staje się finiszem.",
+      "title": "Carlsen przeciw Flaata: Qd5+ zagania króla na h8",
+      "intro": "Hetman z e4 znajduje pustą przekątną d5-g8 przeciw królowi Flaaty na g8, pionek na d6 trzymany tylko przez hetmana z d7. Qd5+ pędzi króla na h8, Qxd6 wygrywa tego pionka, a Qb8+ używa ostatniej linii.",
       "steps": [
-        "Qd5+ na d5 zamienia: wydaj gorącą przewagę wymuszającymi posunięciami.",
-        "Znajdź uderzenie zamieniające przewagę.",
-        "Najpierw wymuszające, potem spokojne: gorąca przewaga wydana, opór zakończony."
+        "Król na g8 siedzi na przekątnej d5-g8, f7 puste; szach zagania króla na h8, pionek na d6 trzymany tylko przez hetmana z d7.",
+        "Hetman z e4 znajduje szach na d5, przekątna ku królowi na g8.",
+        "Patrz, jak wieża z e1 bierze e5, wieże się wymieniają, hetman szachuje na d5."
       ],
       "why": {
-        "1": "Qd5+! Kh8: wymuszające posunięcia, póki przewaga gorąca — najpierw szachy i bicia, potem spokojne ruchy; opór się kończy."
+        "1": "Qd5+! szachuje króla na g8 po pustej przekątnej f7; Kh8 jest ucieczką z partii (Qf7 blokuje, Qe6 atakuje hetmana na d5, Kf8 wchodzi ku pomysłom Rd8). Qxd6! bierze pionka na d6, trzymanego tylko przez hetmana z d7, a hetman na d6 atakuje teraz hetmana z d7 po linii, więc Qf7 cofa hetmana z d7 na f7 broniąc f8 i g7. Qb8+! szachuje następnie po ósmej linii króla na h8, król bez ucieczki — pionki na g7 i h7 go pieczętują — blokady Qg8/Qf8/Qe8/Nf8 stają na drodze, Nf8 blokuje w partii skoczkiem z g6 na f8. Rd8! wieża z d1 na d8 uderza skoczka na f8 po ósmej linii, wieża broniona przez hetmana na b8 po tej samej linii, skoczek na f8 uwięziony: ucieczki skoczka d7/e6/g6/h7 są wszystkie przykryte albo następnie brane przez Rxf8+, wymiana wieży wygrywa skoczka na g6, podczas gdy hetman na f7 musi pilnować f8."
+      },
+      "notes": {
+        "2": {
+          "1": "Rxe5 wieża z e1 bierze pionka na e5, wieża broniona przez hetmana na b8 po przekątnej.",
+          "3": "Qxe5 hetman z b8 odzyskuje wieżę, hetman na e5 uderza teraz przekątne ku hetmanowi na f7 i pionkowi na a2.",
+          "5": "Qd5+ hetman z e5 na d5 szachuje króla na g8 po przekątnej, hetman broniony przez wieżę na d8 po linii d."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Kg8 ucieka z rogu h8 na g8, króla broni pole przybycia hetmana z f7.",
+          "2": "Rxe5 wieża z h5 odzyskuje wieżę po piątej linii, wieża na e5 uderzana przez hetmana na b8.",
+          "4": "Qxa2 hetman z f7 bierze pionka na a2 po długiej przekątnej, uciekając hetmanowi na e5."
+        }
       }
     },
     "masterclass-carlsen-10": {
-      "title": "Szkoła Carlsena: zamykanie przeciw Scheffknecht",
-      "intro": "Magnus Carlsen wygrywa partie, które inni remisują — nie kombinacjami, lecz przekształcając presję ruch po ruchu, aż nie ma czego bronić. Każda lekcja: moment, gdy presja staje się finiszem.",
+      "title": "Carlsen przeciw Scheffknecht: Qf6+ pędzi króla, g4 uderza wieżę",
+      "intro": "Późno przeciw Scheffknechtowi hetman z f2 patrzy na króla z g7 po przekątnej f6, a wieża na h5 jest luźna. Qf6+ goni króla na g8, potem g4 uderza tę wieżę, a klin na d6 uderza hetmana na c7.",
       "steps": [
-        "Qf6+ na f6 zamienia: wydaj gorącą przewagę wymuszającymi posunięciami.",
-        "Znajdź uderzenie zamieniające przewagę.",
-        "Najpierw wymuszające, potem spokojne: gorąca przewaga wydana, opór zakończony."
+        "Król na g7 na linii szacha hetmana z f6, wieża na h5 broni ucieczki na h6; pionek na g4 uderza wieżę, klin na d6 uderza hetmana na c7.",
+        "Hetman z f2 szachuje na f6 przeciw królowi na g7.",
+        "Patrz, jak wieża na h3 się oferuje, król ją bierze, hetman dociera na e7."
       ],
       "why": {
-        "1": "Qf6+! Kg8: wymuszające posunięcia, póki przewaga gorąca — najpierw szachy i bicia, potem spokojne ruchy; opór się kończy."
+        "1": "Qf6+! szachuje króla na g7 po przekątnej f6-g7; Kg8 jest ucieczką z partii (Kf8 wchodzi na klin d6 łamiąc osłonę gońca na e8, Kh6 wchodzi w pomysły Qg5+ uderzające wieżę na h5). g4! pionek z g3 na g4 uderza wieżę na h5 — pionek atakuje h5 i f5 — Rh6 wieża z h5 na h6 blokuje hetmana z f6 na h6 po szóstej linii, pionek na g6 chroniąc przybycie wieży przed hetmanem z f6. d6! pionek z d5 na d6 wbija się przed królem na g8, pionek uderza hetmana na c7 i pole gońca na e7, pionek broniony przez hetmana z f6 po szóstej linii, więc Qc8 cofa hetmana z c7 na c8 poza atak pionka. Qg5! hetman z f6 na g5 uderza następnie wieżę na h6 po przekątnej g5-h6 i pionka na g6 po linii; ucieczka wieży na h6 na h5 jest przykryta przez pionka na g4, g6 jest jej własnym pionkiem, h7 jest jej własnym pionkiem — wieża uwięziona przez hetmana i strukturę pionów, biały pionek na d6 i goniec na d3 decydują."
+      },
+      "notes": {
+        "2": {
+          "1": "Kxh3 król z g2 odzyskuje wieżę, wieża na h3 była bez obrony, król na g2 ją uderzał.",
+          "3": "Be2 goniec z d3 cofa się na e2, goniec patrzy na przekątną a6, bezpieczny na e2.",
+          "5": "Qe7 hetman z g5 na e7 uderza gońca na d7 i pole e8, hetman broniony przez pionka na d6."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Rxh3 wieża z h6 bierze pionka na h3 w desperacji, wieży nic nie broni, król na g2 uderza h3.",
+          "2": "Bd7 goniec z e8 na d7 atakuje pionka na d6, goniec broniony przez hetmana na c8 po ósmej linii.",
+          "4": "a4 pionek z a5 na a4 posuwa się, pionek uderza b3, goniec na d7 broni przybycia pionka na a4."
+        }
       }
     },
     "masterclass-fischer-8": {
-      "title": "Szkoła Fischera: najjaśniejszy ruch przeciw Reshevsky",
-      "intro": "Geniusz Bobby’ego Fischera tkwił w jasności: jeden wyraźnie najlepszy ruch, bez dramatu. Każda lekcja: ruch, który komputery nadal stawiają na pierwszym miejscu, i dlaczego nic innego nie było blisko.",
+      "title": "Fischer kontra Reshevsky: Bxe4+ wlecze skoczka",
+      "intro": "Przeciw Reshevskiemu Fischer czarnymi dostrzega białego gońca na e4, strzeżonego jedynie przez Ng5. Bxe4+ szachuje Kg2 i w jednym ruchu wlecze tego skoczka z posterunku.",
       "steps": [
-        "Bxe4+ na e4: popraw najgorszą figurę — nic nie tracisz, niczego nie przesądzasz.",
-        "Znajdź najjaśniejsze posunięcie.",
-        "Najjaśniejsze posunięcie zachowało wszystko: przewaga nienaruszona, opcje otwarte, nic nie stracone."
+        "Bxe4+ szachuje Kg2 przez e4-f3-g2; jedynym obrońcą gońca e4 jest Ng5, a odbicie Nxe4 otwiera Nd4xb5 przeciw Nb5 (sam pionek a6).",
+        "Ruch czarnych. Bxe4+ — szach i wlecz Ng5 spod straży.",
+        "Patrz, jak ląduje Nd6 — potem Rc7+ wypędza Kf6."
       ],
       "why": {
-        "1": "Bxe4+! Nxe4: jeszcze żadna taktyka nie wygrywa — popraw najgorszą figurę na e4, niczego nie tracąc, zachowując wszystkie opcje."
+        "1": "Bxe4+! to wymuszona logika, nie nadzieja: ruchy królem (Kh2, Kh3) i tak tracą około siedmiu pionków na Nxb5. Nxe4 odbija gońca, Nxb5 zbiera skoczka, którego pionek a6 długo nie uratuje — nawet axb5 traci tę samą wieżę po Nf6+ — Nf6+ szachuje Kg8 (skoczek na f6 uderza w g8 i h7), zmuszając Kf7 na otwartą przestrzeń, Nxe8 wygrywa wieżę, a Rxe8 odbija skoczka. Werdykt silnika: czarne są lepsze o około 1,6 pionka przez całą linię — czysty zbiór taktyczny, uczciwie oceniony, bez zapowiedzi mata."
+      },
+      "notes": {
+        "2": {
+          "1": "Nd6 sadzi ocalałego skoczka w centrum, uderzając w b7, f7 i e8.",
+          "3": "Kf6 wychodzi z linii Rc7 — król centralnie dołącza do walki.",
+          "5": "a5 posuwa naprzód, unieruchamiając b4 i powstrzymując powrót rajdu skoczka."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "a4 sonduje — białe wieże nie mogą zatrzymać wędrówki skoczka.",
+          "2": "Rc7+ szachuje wzdłuż siódmej linii — tempo, które tylko opóźnia Kf6.",
+          "4": "Tec1 konsoliduje wieżę — czarny skoczek i pionki pozostają zdrowsze."
+        }
       }
     },
     "masterclass-fischer-9": {
-      "title": "Szkoła Fischera: najjaśniejszy ruch przeciw Reshevsky",
-      "intro": "Geniusz Bobby’ego Fischera tkwił w jasności: jeden wyraźnie najlepszy ruch, bez dramatu. Każda lekcja: ruch, który komputery nadal stawiają na pierwszym miejscu, i dlaczego nic innego nie było blisko.",
+      "title": "Fischer kontra Reshevsky: Nxb5 wygrywa wieżę",
+      "intro": "Reshevsky staje potem przed tą samą parą skoczków z drugiej strony: Nd4 celuje w Nb5, strzeżonego jedynie przez pionka a6. Nxb5 wygrywa skoczka — a Nf6+ wygrywa wieżę za nim.",
       "steps": [
-        "Nxb5 na b5: popraw najgorszą figurę — nic nie tracisz, niczego nie przesądzasz.",
-        "Znajdź najjaśniejsze posunięcie.",
-        "Najjaśniejsze posunięcie zachowało wszystko: przewaga nienaruszona, opcje otwarte, nic nie stracone."
+        "Nb5 strzeże jedynie pionek a6; Nxb5 go wygrywa, a Ne4-f6+ (skoczek uderza w Kg8) zmusza Kf7, więc Nxe8 bierze Re8 — axb5 nie może powstrzymać obu.",
+        "Ruch czarnych. Nxb5 — weź skoczka, którego sam pionek a6 strzeże.",
+        "Patrz znów na Rc7+ — król na f6, potem wraca Ne4."
       ],
       "why": {
-        "1": "Nxb5! Nf6+: jeszcze żadna taktyka nie wygrywa — popraw najgorszą figurę na b5, niczego nie tracąc, zachowując wszystkie opcje."
+        "1": "Nxb5! inkasuje nagrodę Nd4: odbicie axb5 tylko uwalnia Ne4 do szachu. Nf6+ uderza w Kg8 z f6, Kf7 wchodzi na drogę Nxe8, Nxe8 zbiera Re8, Rxe8 odbija skoczka, a4 nie może znów otworzyć rany, a Nd6 sadzi ocalałego centralnie. Werdykt silnika: czarne lepsze o około 1,7 pionka od początku do końca — prawdziwie, stabilnie, bez wymuszonego mata."
+      },
+      "notes": {
+        "2": {
+          "1": "Kf6 odpowiada na Rc7+, maszerując naprzód — szach wieży nie daje białym nic trwałego.",
+          "3": "a5 posuwa naprzód, kryjąc b4, by skoczek d6 zachował pola odwrotu.",
+          "5": "Ne4 wraca na swój dawny tron e4, uderzając w c3, g3 i f2 wokół Kg2."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Rc7+ szachuje wzdłuż siódmej linii — król po prostu przechodzi na f6.",
+          "2": "Tec1 podwaja wieże na linii c — posterunek czarnego skoczka znaczy więcej.",
+          "4": "T1c6 podnosi wieżę — Ne4 i tak ląduje z tempem następnym ruchem."
+        }
       }
     },
     "masterclass-hikaru-2": {
-      "title": "Szkoła Nakamury: szachy szybkie przeciw Eryomenko",
-      "intro": "Hikaru Nakamura to najszybszy umysł szachowy świata — bullet i blitz z nieludzką prędkością i niemal silnikową dokładnością. Każda lekcja: prawdziwy moment szachów szybkich i wymuszony wzorzec, który go wygrał.",
+      "title": "Szkoła Nakamury: cxd6! i przynęta wieżą przeciw Eryomence",
+      "intro": "Przeciw Eryomence pion c5 może po prostu zbić gońca d6, strzeżonego tylko przez pion c7. Wieża f3 jest przynętą: goniec e4 ją weźmie, a cenę zapłacą pola d6 i a7.",
       "steps": [
-        "cxd6 na d6: wymuszające uderzenie w cienko krytego króla na g8.",
-        "Znajdź najszybsze uderzenie.",
-        "Najpierw sekwencje wymuszające: szachy i bicia odbierają królowi powietrze."
+        "Goniec d6 jest strzeżony tylko przez pion c7; goniec e4 patrzy na wieżę f3. Najpierw bij na d6: wieża f3 odciąga gońca e4.",
+        "Ruch białych. Pion c5 bije gońca d6.",
+        "a5 wchodzi w gońca d2; hetman b4-d2 osłania łup na a5."
       ],
       "why": {
-        "1": "cxd6! Bxf3: w szachach szybkich najpierw dostrzeż wymuszającą sekwencję (szachy, bicia, groźby), a dopiero potem licz resztę."
+        "1": "cxd6! wygrywa gońca d6 — pion c7 jest jego jedynym strażnikiem, a późniejsze odbicie kosztuje tempo na c7. Bxf3 to najlepsza odpowiedź czarnych, lecz silnik wciąż daje Białym +4,2 w linii odmowy: goniec e4 bierze wieżę f3, lecz Nxf3 odbija, cxd6 usuwa pion c7 z planszy, a Qb3! atakuje pion b7, gdy Qa3! grozi Qxa7 (wieża a8 strzeże a7, ale pion a5 padnie łupem gońca d2). Białe są wyraźnie lepsze, bez mata: oba czarne gońce znikają, a hetman h5 zostaje bez gry."
+      },
+      "notes": {
+        "2": {
+          "1": "Goniec d2xa5 wygrywa pion a5, hetman a3 osłaniając go wzdłuż kolumny a.",
+          "3": "Hetman a3-b4 atakuje pion b7 i utrzymuje presję na skrzydle hetmańskim czarnych.",
+          "5": "Hetman b4-d2 osłania gońca a5 po przekątnej i wraca do centrum."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Pion a7-a5 pcha cel do przodu — prosto pod gońca d2.",
+          "2": "Wieża d8-c8 przechodzi, by strzec piona c6 i ostatniej linii.",
+          "4": "Pion e6-e5 atakuje pion d4, szukając kontrgry przed konsolidacją białych."
+        }
       }
     },
     "masterclass-hikaru-3": {
-      "title": "Szkoła Nakamury: szachy szybkie przeciw Eryomenko",
-      "intro": "Hikaru Nakamura to najszybszy umysł szachowy świata — bullet i blitz z nieludzką prędkością i niemal silnikową dokładnością. Każda lekcja: prawdziwy moment szachów szybkich i wymuszony wzorzec, który go wygrał.",
+      "title": "Szkoła Nakamury: b3! atakuje wieżę na c4 przeciw Eryomence",
+      "intro": "Później w tej samej partii z Eryomenką pion b2-b3 uderza w wieżę usadowioną na c4, głęboko w obozie białych. Najaktywniejszą ucieczką wieży jest szach na c1 — a potem biały hetman maszeruje na c7.",
       "steps": [
-        "b3 na b3: wymuszające uderzenie w cienko krytego króla na g8.",
-        "Znajdź najszybsze uderzenie.",
-        "Najpierw sekwencje wymuszające: szachy i bicia odbierają królowi powietrze."
+        "Wieża c4, strzeżona przez pion d5, jest atakowana przez b3; jej najostrzejszą ucieczką jest Rxc1+, wymieniające w inwazję hetmana na c7.",
+        "Ruch białych. Zagraj b3, uderzając w wieżę c4.",
+        "Po Rd8 goniec bije na d6; rajd czarnego hetmana na a2 kupuje tylko pion, nic więcej."
       ],
       "why": {
-        "1": "b3! Rxc1+: w szachach szybkich najpierw dostrzeż wymuszającą sekwencję (szachy, bicia, groźby), a dopiero potem licz resztę."
+        "1": "b3! uderza w wieżę c4, której pion d5 strzeże, lecz nie potrafi utrzymać jej w aktywności. Rxc1+ to najlepsza odmowa czarnych — silnik wciąż daje Białym +4,2 — bo odwroty pozwalają Qc7 uderzyć jednocześnie w pion a7 i wieżę d8. Qxc1 odbija szachującą wieżę, Qc7 wkracza (Ra8 musi strzec a7), a Qc6! przygotowuje Qxa8 po pustej przekątnej b7 i następnie Qxd6. Białe są wyraźnie lepsze: szach hetmana na b1 co najwyżej odbierze pion a2, a pole c7 pozostaje w rękach białych."
+      },
+      "notes": {
+        "2": {
+          "1": "Goniec f4xd6 wygrywa pion d6, hetman c6 osłaniając pole zbicia.",
+          "3": "Król g1-h2 opuszcza pierwszą linię; czarny szach na b1 się wyczerpał.",
+          "5": "Hetman c6-c7 odnawia atak na wieżę d8 i pion a7 — inwazja się powtarza."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Wieża a8-d8 wraca osłonić pion d6 za własnym parawanem.",
+          "2": "Hetman f5-b1 szachuje wzdłuż pierwszej linii — rajd, nie ratunek.",
+          "4": "Hetman b1xa2 zgarnia pion a2, gdy biały hetman przeładowuje się na c7."
+        }
       }
     },
     "masterclass-hikaru-4": {
-      "title": "Szkoła Nakamury: szachy szybkie przeciw Lepan",
-      "intro": "Hikaru Nakamura to najszybszy umysł szachowy świata — bullet i blitz z nieludzką prędkością i niemal silnikową dokładnością. Każda lekcja: prawdziwy moment szachów szybkich i wymuszony wzorzec, który go wygrał.",
+      "title": "Szkoła Nakamury: e4! otwiera długą przekątną przeciw Lepanowi",
+      "intro": "W tej partii błyskawicznej przeciw Lepanowi jeden ruch pionka e5-e4 wykonuje podwójną robotę: uderza w skoczka f3 i odsłania linię białego gońca ku g7.",
       "steps": [
-        "e4 na e4: wymuszające uderzenie w cienko krytego króla na g1.",
-        "Znajdź najszybsze uderzenie.",
-        "Najpierw sekwencje wymuszające: szachy i bicia odbierają królowi powietrze."
+        "e4 atakuje skoczka f3 i opróżnia e5 na przekątnej gońca b2 ku g7. Król g8 strzeże g7, więc goniec musi bić — odsłaniając wieżę f8.",
+        "Ruch czarnych. Zagraj e5-e4, uderzając w skoczka f3.",
+        "Patrz, jak b6-Bb7 celuje w g2: presja jest prawdziwa, werdykt pozostaje mniej więcej równy."
       ],
       "why": {
-        "1": "e4! Bxg7: w szachach szybkich najpierw dostrzeż wymuszającą sekwencję (szachy, bicia, groźby), a dopiero potem licz resztę."
+        "1": "e4! uderza w skoczka f3 i opróżnia e5, otwierając gońcowi b2 drogę ku g7. Bxg7 to najlepsza odpowiedź białych — Stockfish widzi tylko +0,9 dla czarnych, prawdziwa rekompensata, nie wygrana — bo Kxg7 i tak pozwala exf3 wygrać skoczka. exf3! zabiera tego skoczka, Bxf8! biały goniec bierze wieżę f8, fxg2! zabiera gońca g2 na miejscu, Kxg2 jest wymuszone, a Qxf8 odbija gońca. Materiał kończy się równo; nagrodą czarnych jest rozebrany król na g2 i oba zniknięte białe gońce — według silnika mniej więcej równo."
+      },
+      "notes": {
+        "2": {
+          "1": "Pion b7-b6 uwalnia gońca c8 ku b7, celując po długiej przekątnej w króla g2.",
+          "3": "Goniec c8-b7 patrzy na króla g2 po przekątnej, pion e4 wciąż stoi w drodze.",
+          "5": "Pion a7-a5 zajmuje przestrzeń na skrzydle hetmańskim, gdy biały hetman sonduje centrum."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Skoczek b1-c3 rozwija się, obserwując e4 i d5 ze strażniczej pozycji.",
+          "2": "Pion f2-f3 atakuje pion e4 — i staje przed królem g2.",
+          "4": "Hetman d1-d4 centralizuje się, uderzając w sąsiedni pion e4."
+        }
       }
     },
     "masterclass-hikaru-5": {
-      "title": "Szkoła Nakamury: szachy szybkie przeciw Lepan",
-      "intro": "Hikaru Nakamura to najszybszy umysł szachowy świata — bullet i blitz z nieludzką prędkością i niemal silnikową dokładnością. Każda lekcja: prawdziwy moment szachów szybkich i wymuszony wzorzec, który go wygrał.",
+      "title": "Szkoła Nakamury: exf3! wygrywa wieżę f8 przeciw Lepanowi",
+      "intro": "Jeden ruch później w partii z Lepanem biały goniec siedzi wbity na g7, wpatrzony w wieżę f8. Zbijanie pionkiem na f3 rozstrzyga, która figura zostanie uratowana jako pierwsza.",
       "steps": [
-        "exf3 na f3: wymuszające uderzenie w cienko krytego króla na g1.",
-        "Znajdź najszybsze uderzenie.",
-        "Najpierw sekwencje wymuszające: szachy i bicia odbierają królowi powietrze."
+        "Goniec g7 grozi wieży f8, strzeżonej przez króla g8 i hetmana d8. Najpierw weź skoczka f3 — goniec g7 musi wziąć wieżę przed odbiciem.",
+        "Ruch czarnych. Pion bije skoczka f3: exf3.",
+        "Nc6 uderza w hetmana d4, Qe3 odpowiada — aktywność tak, przewaga nie: mniej więcej równo."
       ],
       "why": {
-        "1": "exf3! Bxf8: w szachach szybkich najpierw dostrzeż wymuszającą sekwencję (szachy, bicia, groźby), a dopiero potem licz resztę."
+        "1": "exf3! zabiera skoczka f3 przed wszystkim innym. Goniec g2 lub pion e2 mógłby odzyskać pion, lecz goniec g7 natychmiast zgarnia wieżę f8, całkowicie odciągając odpowiedź białych od f3. Mimo to Bxf8 — najtwardsza obrona białych — zostawia Czarne na +0,8 według silnika: pionek rusza naprzód, fxg2! usuwa gońca g2 i grozi wieży f1, król musi odpowiedzieć na g2, a hetman f8 zbiera osamotnionego gońca. Nf6 uwalnia potem skoczka d7 ku środkowi, przy odsłoniętym królu białych na g2. Dwa gońce przeciw wieży i skoczkowi: prawdziwa rekompensata, lecz werdykt pozostaje mniej więcej równy."
+      },
+      "notes": {
+        "2": {
+          "1": "Skoczek f6-e8 cofa się, by strzec d6, c7 i front króla g8.",
+          "3": "Skoczek d7-c6 uderza w hetmana d4 — przesuń hetmana albo strać tempo.",
+          "5": "Skoczek e8-d8 wraca wzmocnić c6 i obserwować e6 w centrum."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Hetman d1-d4 zajmuje centrum i uderza w sąsiedni pion e4.",
+          "2": "Pion f2-f3 atakuje pion e4 i zwalnia f2 jako pole ucieczki króla g2.",
+          "4": "Hetman d4-e3 broni piona f3 i uderza w pion e4 zza niego."
+        }
       }
     },
     "masterclass-hikaru-6": {
-      "title": "Szkoła Nakamury: szachy szybkie przeciw Krush",
-      "intro": "Hikaru Nakamura to najszybszy umysł szachowy świata — bullet i blitz z nieludzką prędkością i niemal silnikową dokładnością. Każda lekcja: prawdziwy moment szachów szybkich i wymuszony wzorzec, który go wygrał.",
+      "title": "Szkoła Nakamury: Nd5! wypędza króla z c5 przeciw Krush",
+      "intro": "Ruch 46 przeciw Krush biały skoczek f6 może wylądować na d5 obok czarnego króla c5. Ofiara wygląda na samobójczą, dopóki nie doliczymy wieży d3 jako drugiego strażnika.",
       "steps": [
-        "Nd5 na d5: wymuszające uderzenie w cienko krytego króla na c5.",
-        "Znajdź najszybsze uderzenie.",
-        "Najpierw sekwencje wymuszające: szachy i bicia odbierają królowi powietrze."
+        "Nd5: wieża d3 oraz piony c4/e4 go strzegą; goniec c6 i król c5 go uderzają. Zaoferuj go — Rxd5+ odbija z szachem.",
+        "Ruch białych. Skoczek f6-d5 — ofiaruj go obok króla.",
+        "Po c5 i Rxc5+ goniec zostaje na b5: rekompensata prawdziwa, ocena mniej więcej równa."
       ],
       "why": {
-        "1": "Nd5! Bxd5: w szachach szybkich najpierw dostrzeż wymuszającą sekwencję (szachy, bicia, groźby), a dopiero potem licz resztę."
+        "1": "Nd5! sadzi skoczka tam, gdzie goniec c6 i król c5 mogą go wziąć, a wieża d3 i piony c4/e4 gwarantują odbicie. Odmowy z szachem, jak Ra1+, utrzymują równowagę — silnik ocenia najlepszą odmowę na całkowicie równą (0,00), rekompensatę, nie wygraną. Zagrane Bxd5 pozwala Rxd5+!, wypędzając króla c5 na c6 (tylko dwa legalne ruchy królem). Bh5! grozi Be8+, f6 próbuje zamknąć przekątną e8-c6 opróżniając f7, a Be8+ wciąż szachuje wzdłuż niej."
+      },
+      "notes": {
+        "2": {
+          "1": "Pion c4-c5 wbija się klinem obok króla c6, atakując pion d6.",
+          "3": "Wieża d5xc5 z szachem zjada pion, który otworzył kolumnę c, z tempem.",
+          "5": "Goniec e8-b5 patrzy na pion a4 i pion a6 z drugiej strony planszy."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Król c6-c7 ucieka z linii wieży c5, wciąż zamknięty pionami c5 i e5.",
+          "2": "Pion d6xc5 usuwa klin — i oddaje wieży d5 bicie z szachem.",
+          "4": "Król c7-d8 cofa się za piony, wieża c5 wciąż łupi piątą linię."
+        }
       }
     },
     "masterclass-hikaru-7": {
-      "title": "Szkoła Nakamury: szachy szybkie przeciw Zemanian",
-      "intro": "Hikaru Nakamura to najszybszy umysł szachowy świata — bullet i blitz z nieludzką prędkością i niemal silnikową dokładnością. Każda lekcja: prawdziwy moment szachów szybkich i wymuszony wzorzec, który go wygrał.",
+      "title": "Szkoła Nakamury: Bf3! celuje w wieżę a8 przeciw Zemanianowi",
+      "intro": "Przeciw Zemanianowi biały goniec e2 może się reaktywować na f3, wpatrzony wzdłuż długiej przekątnej w wieżę a8 — jeśli skoczek d4 i pion e4 przestaną ją blokować.",
       "steps": [
-        "Bf3 na f3: wymuszające uderzenie w cienko krytego króla na e8.",
-        "Znajdź najszybsze uderzenie.",
-        "Najpierw sekwencje wymuszające: szachy i bicia odbierają królowi powietrze."
+        "Bf3 celuje f3-a8 w wieżę a8, zatkaną przez pion e4 i skoczka c6. Wymień skoczka d4, odbij, posuń e5 — przekątna się otwiera.",
+        "Ruch białych. Goniec e2-f3, celujący poza skoczek c6 w wieżę a8.",
+        "Hetman bije na a8, Białe robią roszadę — zysk wieży za gońca zostaje, mniej więcej +1,5."
       ],
       "why": {
-        "1": "Bf3! Nxd4: w szachach szybkich najpierw dostrzeż wymuszającą sekwencję (szachy, bicia, groźby), a dopiero potem licz resztę."
+        "1": "Bf3! kieruje gońca e2 przeciw wieży a8 wzdłuż f3-a8, dziś zatkaną przez własny pion e4 i skoczka c6. Odmowa b4 jest najlepszą obroną czarnych, lecz silnik wciąż daje Białym +1,5. Zagrane Nxd4 Bxd4 wymienia korek skoczka c6 na białego skoczka d4; po O-O, e5! opróżnia e4, całkowicie otwierając f3-a8 (b7 jest puste, c6 opróżnione). Ne8 nie może osłaniać a8 — skoczek e8 uderza c7 i d6, nie a8 — więc Bxa8 wygrywa wieżę, a Qxa8 potem zostawia Białych z jakością do przodu, około +1,5, nie wymuszony mat."
+      },
+      "notes": {
+        "2": {
+          "1": "Roszada e1-g1 chowa króla za pionami f2/g2 i uwalnia wieżę f1.",
+          "3": "Skoczek c3-e2 cofa się przed uderzeniem piona b4, patrząc na f4 i d4.",
+          "5": "Goniec d4-e3 staje przed królem g1, osłaniając f2 i centrum."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Hetman c8xa8 odbija gońca — wieża za gońca, Białe trzymają przewagę.",
+          "2": "Pion b5-b4 uderza w skoczka c3, zyskując czas na skrzydle hetmańskim bez kosztu.",
+          "4": "Goniec e7-b5 naciska na pion a4 i pole c4."
+        }
       }
     },
     "masterclass-hikaru-8": {
-      "title": "Szkoła Nakamury: szachy szybkie przeciw Zemanian",
-      "intro": "Hikaru Nakamura to najszybszy umysł szachowy świata — bullet i blitz z nieludzką prędkością i niemal silnikową dokładnością. Każda lekcja: prawdziwy moment szachów szybkich i wymuszony wzorzec, który go wygrał.",
+      "title": "Szkoła Nakamury: Bf2! zwabia gońca h4 przeciw Zemanianowi",
+      "intro": "Ruch 15 przeciw Zemanianowi biały goniec a8 — zdobywca wieży z ruchu 14 — jest przyduszony przez czarnego hetmana c8. Bf2 płaci jego cenę ucieczki wymianą gońców.",
       "steps": [
-        "Bf2 na f2: wymuszające uderzenie w cienko krytego króla na g8.",
-        "Znajdź najszybsze uderzenie.",
-        "Najpierw sekwencje wymuszające: szachy i bicia odbierają królowi powietrze."
+        "Goniec a8 jest uwięziony: hetman c8 uderza a8 i osłania b7 i b8. Goniec d4-f2 blokuje linię szachową gońca h4, oferując się w zamian.",
+        "Ruch białych. Goniec d4-f2, blokujący gońca h4 i oferujący wymianę.",
+        "Szach hetmana na h4, g3 blokuje — potem białe wieże i pion h przejmują stery."
       ],
       "why": {
-        "1": "Bf2! Bxf2+: w szachach szybkich najpierw dostrzeż wymuszającą sekwencję (szachy, bicia, groźby), a dopiero potem licz resztę."
+        "1": "Bf2! wstawia gońca d4 na f2, blokując przekątną gońca h4 i oferując wymianę, którą Czarne muszą przyjąć: Bxf2+ (najlepsza odmowa silnika wciąż zostawia Białym +3,6) wyciąga króla, Kxf2 odbija z tempem, a Qxa8 zgarnia uwięzionego gońca a8, zdobywcę wieży. Nd5! sadzi potem skoczka c3 na d5, uderzając w pion c7 i pole e7, gdy hetman a8 musi cofnąć się na d8, by strzec gońca d7. Qd4 centralizuje hetmana, patrząc na pion a7 i opróżnione pole h4. Białe wciąż są wyraźnie lepsze — wieża wygrana za gońca, król wyśrodkowany na f2."
+      },
+      "notes": {
+        "2": {
+          "1": "Pion g2-g3 blokuje szach hetmana h4 i uderza w jego pole h4.",
+          "3": "Wieża a1-d1 dołącza do kolumny d za skoczkiem d5, gotowa do podwojenia.",
+          "5": "Pion h3-h4 zajmuje przestrzeń po stronie króla i przypina pion h5 w miejscu."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Hetman d8-h4 szachuje po oczyszczonej przekątnej — biały król musi odpowiedzieć.",
+          "2": "Hetman h4-d8 cofa się, strzegąc gońca d7 i piona c7 przed skoczkiem d5.",
+          "4": "Pion h6-h5 zajmuje przestrzeń po stronie króla, patrząc na g4 dla gońca."
+        }
       }
     },
     "masterclass-hikaru-9": {
-      "title": "Szkoła Nakamury: szachy szybkie przeciw Sedgwick",
-      "intro": "Hikaru Nakamura to najszybszy umysł szachowy świata — bullet i blitz z nieludzką prędkością i niemal silnikową dokładnością. Każda lekcja: prawdziwy moment szachów szybkich i wymuszony wzorzec, który go wygrał.",
+      "title": "Szkoła Nakamury: Qe3! wymienia hetmany w głębokie skoczki przeciw Sedgwickowi",
+      "intro": "Przeciw Sedgwickowi czarny hetman b6 może ofiarować się na e3 białemu hetmanowi h3 — skoczek f5 gwarantuje odbicie, które utrzymuje skoczka c2 przy życiu głęboko.",
       "steps": [
-        "Qe3 na e3: wymuszające uderzenie w cienko krytego króla na h1.",
-        "Znajdź najszybsze uderzenie.",
-        "Najpierw sekwencje wymuszające: szachy i bicia odbierają królowi powietrze."
+        "Qe3 uderza Qh3 wzdłuż trzeciej linii; Qh3 strzeże e3, skoczek f5 też go strzeże. Wymień hetmany: Nf5xe3 utrzymuje skoczka c2 głęboko.",
+        "Ruch czarnych. Hetman b6-e3 — zaoferuj wymianę na trzeciej linii.",
+        "Rb4 uderza w skoczka b5, Kd7 osłania e6 — głębokie skoczki zostają, werdykt mniej więcej równy."
       ],
       "why": {
-        "1": "Qe3! Qxe3: w szachach szybkich najpierw dostrzeż wymuszającą sekwencję (szachy, bicia, groźby), a dopiero potem licz resztę."
+        "1": "Qe3! oferuje hetmany na e3: Qh3 strzeże pola, lecz Nf5xe3 odbija, a skoczek c2 przeżywa nietknięty głęboko w obozie białych. Qxe3 to najlepsza odpowiedź białych — silnik ocenia tę odmowę na tylko +0,2 dla czarnych, prawdziwą rekompensatę, lecz mniej więcej równo. Rf3 uderza w skoczka e3, więc Rd2! sprowadza wieżę d8-d2, by uderzyć w pion f2 i wesprzeć centrum; po Nge4 (skoczek g5-e4 widlący wieżę f3 i skoczka c3) Rd4! wieża natychmiast atakuje tego skoczka, wymuszając Ng5 w kontynuacji. Czarne kończą co najwyżej pionem do przodu — aktywność, nie wygrana."
+      },
+      "notes": {
+        "2": {
+          "1": "Pion h7-h6 spędza skoczka g5 i otwiera królowi e8 drogę ku d7.",
+          "3": "Wieża d4-b4 uderza w skoczka b5 w kolumnie i patrzy na pion b2 pod nim.",
+          "5": "Król e8-d7 staje przeciw skoczkowi e6 i zwalnia stare pole d8 dla wieży."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Skoczek e4-g5 cofa się przed uderzeniem wieży d4, patrząc na f7 i h7.",
+          "2": "Skoczek c3-b5 widli pion a7 i wieżę d4 — Rb4 odpowiada uderzeniem w skoczka.",
+          "4": "Skoczek g5-e6 ląduje głęboko, patrząc na c7 i d8."
+        }
       }
     },
     "masterclass-hikaru-10": {
-      "title": "Szkoła Nakamury: szachy szybkie przeciw Rajlich",
-      "intro": "Hikaru Nakamura to najszybszy umysł szachowy świata — bullet i blitz z nieludzką prędkością i niemal silnikową dokładnością. Każda lekcja: prawdziwy moment szachów szybkich i wymuszony wzorzec, który go wygrał.",
+      "title": "Szkoła Nakamury: Nd5! ofiarowuje skoczka na d5 przeciw Rajlichowi",
+      "intro": "Przeciw Rajlichowi skoczek c3 może skoczyć na d5 przed gońca e6 i skoczka f6. Hetman d2 i pion e4 wspierają ofiarę, więc zbicie pomaga tylko Białym.",
       "steps": [
-        "Nd5 na d5: wymuszające uderzenie w cienko krytego króla na e8.",
-        "Znajdź najszybsze uderzenie.",
-        "Najpierw sekwencje wymuszające: szachy i bicia odbierają królowi powietrze."
+        "Nd5 strzegą Qd2 i pion e4; goniec e6 i skoczek f6 go uderzają. Oferuj go — exd5 otwiera gońca e3 ku b6.",
+        "Ruch białych. Skoczek c3-d5, tuż przed gońcem e6.",
+        "Skoczki roją się na d5 i b6, goniec e3 rajdkuje b6, potem Bxa6 zgarnia piona."
       ],
       "why": {
-        "1": "Nd5! Bxd5: w szachach szybkich najpierw dostrzeż wymuszającą sekwencję (szachy, bicia, groźby), a dopiero potem licz resztę."
+        "1": "Nd5! ofiarowuje skoczka c3 na polu atakowanym przez gońca e6 i skoczka f6, lecz strzeżonym przez hetmana d2 i pion e4. Bxd5 to najlepsza odmowa czarnych (silnik: Białe +1,7), a exd5 odbija — pion e4-d5 atakuje teraz c6 i, opróżniając e4, otwiera przekątną gońca e3 ku b6. Czarne skoczki muszą tracić tempa na odbijaniu wokół d5 i b6, gdy biały hetman zabiera pion b4: czysty pion, wyraźnie lepiej, bez obietnicy mata."
+      },
+      "notes": {
+        "2": {
+          "1": "Hetman d2xb4 wygrywa pion b4, pole zwolnione przez skoczka c3 otwierając przekątną.",
+          "3": "Goniec e3xb6 zabiera skoczka b6 po przekątnej otwartej przez exd5.",
+          "5": "Goniec f1-a6 zgarnia pion a6 — drugi goniec robi rajd, gdy skoczki odbijają."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Skoczek d7-b6 uderza w pion d5 z boku, skoczek b3 czuwa.",
+          "2": "Skoczek f6xd5 zjada pion — goniec e3xb6 podąża natychmiast.",
+          "4": "Skoczek d5xb6 odbija gońca — goniec f1-a6 jest następny w kolejce."
+        }
       }
     },
     "masterclass-sindarov-2": {
-      "title": "Szkoła Sindarowa: nieustraszony atak przeciw Firouzja",
-      "intro": "Javokhir Sindarow gra w nowoczesne szachy atakujące na pełny gaz: poświęcenia najpierw, pytania potem, a silnik wciąż przyznaje mu rację. Każda lekcja: prawdziwy cios Sindarowa i geometria, która go usprawiedliwiała.",
+      "title": "Szkoła Sindarowa: darmowy pion na a2 i likwidacja na d4 przeciw Firouzi",
+      "intro": "Przeciw Firouzi Czarne najpierw zgarniają niebronionego piona na a2. Centralne skoczki likwidują się potem na d4, wieża z a2 osłania …a5, a czarny król idzie na e7.",
       "steps": [
-        "Rxa2 na a2 celuje w króla na f1, któremu brakuje obrońców.",
-        "Celuj w schronienie: znajdź uderzenie.",
-        "Celuj w schronienie, nie w materiał: każda odpowiedź straciła więcej niż oddana figura."
+        "Pion na a2 nie ma białego obrońcy, a skoczka na d4 strzeże tylko pion z c5 przeciw Sf5 i Wd3.",
+        "Ruch Czarnych. Wieża bije na a2.",
+        "Patrz: Wd5-a5 broni gońca na a4, czarny goniec wędruje e3-b6."
       ],
       "why": {
-        "1": "Rxa2! Nxd4: celuj w schronienie króla na f1, nie w materiał — obrońcy zostają odciągnięci, linie się otwierają."
+        "1": "Wxa2! wygrywa piona, którego nikt nie broni. Sxd4 zabiera skoczka, więc cxd4 odbija pionem z c; Wxd4 zabiera tego piona i w materiale kasuje zysk z a2. a5! maszeruje potem osłanianą przez wieżę z a2 wzdłuż kolumny a, Gd1 broni wieży na d4, a Ke7 centralizuje króla ku pionowi z d6. Werdykt silnika: mniej więcej równo — Czarne wymieniły piona z c na a2 i kupiły aktywność, nie trwałego piona."
+      },
+      "notes": {
+        "2": {
+          "1": "Pion a5-a4 blokuje osłonę a5 przez wieżę z a2 i sam wystawia się na a4.",
+          "3": "Ge3 schodzi z f4 na przekątną e3-b6 wymierzoną w wieżę z a5.",
+          "5": "Gb6 atakuje wieżę z a5, która nie ma obrońcy — Czarne gonią wieżę po zapłaceniu pionem z a4."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Wd5 centralizuje wieżę, patrząc na piona z a5 wzdłuż piątego rzędu.",
+          "2": "Wa5 zajmuje zwolnione pole, teraz osłaniając zbicie na a4 przez gońca z d1.",
+          "4": "Gxa4 zabiera piona, wieża z a5 osłania gońca."
+        }
       }
     },
     "masterclass-sindarov-3": {
-      "title": "Szkoła Sindarowa: nieustraszony atak przeciw Nepomniachtchi",
-      "intro": "Javokhir Sindarow gra w nowoczesne szachy atakujące na pełny gaz: poświęcenia najpierw, pytania potem, a silnik wciąż przyznaje mu rację. Każda lekcja: prawdziwy cios Sindarowa i geometria, która go usprawiedliwiała.",
+      "title": "Szkoła Sindarowa: otwarcie przekątnej a4-d7 przeciw Nepomniachtchi",
+      "intro": "Przeciw Nepomniachtchi Sindarow odsuwa skoczka z c6 ruchem …Sb4, odblokowując białego gońca z a4 w stronę d7. Gońce schodzą z planszy, potem …c5 atakuje piona z d4.",
       "steps": [
-        "Nb4 na b4 celuje w króla na g1, któremu brakuje obrońców.",
-        "Celuj w schronienie: znajdź uderzenie.",
-        "Celuj w schronienie, nie w materiał: każda odpowiedź straciła więcej niż oddana figura."
+        "Skoczek z c6 blokuje przekątną a4-d7 gońca z a4; opróżnienie c6 ruchem Sb4 zaprasza Gxd7, a skoczek zerka na a2 i c2.",
+        "Ruch Czarnych. Skoczek na b4, otwierając przekątną.",
+        "Patrz: pion z d5 opróżnia d4, skoczek się tam stawia, wieża sięga e8."
       ],
       "why": {
-        "1": "Nb4! Bxd7: celuj w schronienie króla na g1, nie w materiał — obrońcy zostają odciągnięci, linie się otwierają."
+        "1": "Sb4! opróżnia c6, wreszcie odblokowując Ga4 w stronę Gd7, i zerka na piony z a2 i c2. Gxd7 wymienia gońce; Hxd7 odzyskuje na d7 za pionem z d6. Sf1 zwalnia d2 dla białego gońca z c1, więc c5! uderza w piona z d4 — dxc5 dxc5 otworzyłoby kolumnę d dla hetmana — a3 goni skoczka, a Sc6 wraca na pole trzymane przez piona z b7 i Hd7. Materiałnie nic się nie zmieniło: wymiana gońców zamieniona w napięcie po stronie hetmana, silnik daje remis."
+      },
+      "notes": {
+        "2": {
+          "1": "Skoczek z c6 spada na d4, pole właśnie zwolnione przez piona z d5, zapraszając Sf3 do zbicia.",
+          "3": "Pion z c5 odzyskuje skoczka na d4, centralny pion na d4.",
+          "5": "Wieża z f8-e8 centralizuje się za pionem z e6, osłaniając go w kolumnie e."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Pion z d4-d5 idzie w twarz skoczka z c6, zwalniając pole wysunięte d4.",
+          "2": "Skoczek z f3 przyjmuje ofiarę na d4.",
+          "4": "Pion z b2-b3 wspiera przyszłe przebicie c4, pion z a2 osłania b3."
+        }
       }
     },
     "masterclass-sindarov-4": {
-      "title": "Szkoła Sindarowa: nieustraszony atak przeciw Nepomniachtchi",
-      "intro": "Javokhir Sindarow gra w nowoczesne szachy atakujące na pełny gaz: poświęcenia najpierw, pytania potem, a silnik wciąż przyznaje mu rację. Każda lekcja: prawdziwy cios Sindarowa i geometria, która go usprawiedliwiała.",
+      "title": "Szkoła Sindarowa: oferta skoczka na d4 przeciw Nepomniachtchi",
+      "intro": "Kilka ruchów później przeciwko temu samemu rywalowi Sindarow stawia skoczka na d4. Hetman i skoczek atakują oba to pole, lecz jedynym strażnikiem jest pion z c5 — kontynuacją jest presja wieży, nie darmowa figura.",
       "steps": [
-        "Nd4 na d4 celuje w króla na g1, któremu brakuje obrońców.",
-        "Celuj w schronienie: znajdź uderzenie.",
-        "Celuj w schronienie, nie w materiał: każda odpowiedź straciła więcej niż oddana figura."
+        "Sd4 jest atakowany przez Sf3 i Hd1, strzeże go tylko c5; wieża e8 pilnuje potem e6, a hetman b5 naciska na d5.",
+        "Ruch Czarnych. Postaw skoczka na d4.",
+        "Patrz: hetmany wymieniają się na b5, pion odzyskuje, skoczek zabiera d5 i cofa się."
       ],
       "why": {
-        "1": "Nd4! Nxd4: celuj w schronienie króla na g1, nie w materiał — obrońcy zostają odciągnięci, linie się otwierają."
+        "1": "Sd4! oferuje skoczka na polu atakowanym przez Sf3 i Hd1, strzeżonym przez piona z c5. Sxd4 przyjmuje, cxd4 odzyskuje w centrum, a Hxd4 wygrywa tego piona z powrotem — Czarne wychodzą z wymian o piona w plecy. Wfe8 centralizuje wieżę za pionem z e6 w kolumnie e, osłaniając tego piona, Hd3 cofa się wciąż strzegąc e4 i d5, a Hb5 atakuje razem hetmana i piona, którego broni na d5. Szczery werdykt: pion w plecy na papierze, aktywność w zamian; silnik daje mniej więcej równo, Czarne odrobinę gorzej."
+      },
+      "notes": {
+        "2": {
+          "1": "Pion z a6 odzyskuje hetmana na b5, otwierając kolumnę a za wieżą z a8.",
+          "3": "Skoczek z f6 zabiera piona z d5, pion z e6 osłaniając nowe pole skoczka.",
+          "5": "Skoczek z d5 cofa się spod ataku piona z e4 na e7, wieża z e8 osłaniając to pole."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Hetman z d3 zabiera hetmana z b5 przez c4.",
+          "2": "Pion z f2-f3 zwalnia pole ucieczki f2 króla z g1 i pokrywa g4 przeciw skoczkowi z f6.",
+          "4": "Wieża z e1-d1 ustawia się przeciw pionowi z d4 w kolumnie d."
+        }
       }
     },
     "masterclass-sindarov-5": {
-      "title": "Szkoła Sindarowa: nieustraszony atak przeciw Vachier Lagrave",
-      "intro": "Javokhir Sindarow gra w nowoczesne szachy atakujące na pełny gaz: poświęcenia najpierw, pytania potem, a silnik wciąż przyznaje mu rację. Każda lekcja: prawdziwy cios Sindarowa i geometria, która go usprawiedliwiała.",
+      "title": "Szkoła Sindarowa: wymiana gońców i rajd skoczka na c2 przeciw Vachier-Lagrave",
+      "intro": "Przeciw Vachier-Lagrave wymiana gońców na b7 otwiera kontr-rajd: czarny skoczek ląduje na c2. Białe odpowiadają Gc6, uderzając wieżę z d7, a skoczek musi uciekać przez e1.",
       "steps": [
-        "Bxb7 na b7 celuje w króla na h7, któremu brakuje obrońców.",
-        "Celuj w schronienie: znajdź uderzenie.",
-        "Celuj w schronienie, nie w materiał: każda odpowiedź straciła więcej niż oddana figura."
+        "Gońca na b7 strzeże tylko wieża z d7, ale po Gxb7 Czarne kontr-rajdują Sxc2; Gc6 uderza potem w wieżę z d7, strzeżoną wyłącznie przez hetmana z e7.",
+        "Ruch Białych. Goniec bije na b7.",
+        "Patrz: goniec zabiera wieżę z d7, hetman odzyskuje piona z a5, pionki w centrum wymieniają się."
       ],
       "why": {
-        "1": "Bxb7! Nxc2: celuj w schronienie króla na h7, nie w materiał — obrońcy zostają odciągnięci, linie się otwierają."
+        "1": "Gxb7! wymienia gońce na polu strzeżonym wyłącznie przez wieżę z d7. Sxc2 rajduje wieżę z c2 zamiast odzyskiwać; wieża z c1 i hetman z b3 pokrywają oba c2, więc Gc6! uderza w wieżę z d7 wzdłuż przekątnej, strzeżoną wyłącznie przez hetmana z e7, z wieżą z e8 za nią. Sxe1 to jedyna droga ucieczki skoczka, zabierającego gońca z e1, a Wxe1 go odzyskuje. …bxa5 zgarnia piona z a5, ale Ha4 atakuje tego piona prosto wzdłuż kolumny a. Punkty na papierze sprzyjają Czarnym po rajdach, lecz goniec z c6 uderzający w wieżę z d7 i hetman z a4 uderzający w piona z a5 wyrównują rachunek; werdykt silnika: remis."
+      },
+      "notes": {
+        "2": {
+          "1": "Goniec z c6 zabiera wieżę z d7, hetman z e7 osłaniając to pole.",
+          "3": "Hetman z a4 zabiera piona z a5, odzyskując piona wziętego przez …bxa5.",
+          "5": "Pion z d3 zabiera piona z e4, centralny łańcuch odtworzony."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Wieża z e8-d8 broni wieży z d7, tej atakowanej przez gońca z c6.",
+          "2": "Wieża z d8 odzyskuje gońca na d7.",
+          "4": "Pion z e5-e4 posuwa się pod atak piona z d3."
+        }
       }
     },
     "masterclass-sindarov-6": {
-      "title": "Szkoła Sindarowa: nieustraszony atak przeciw Vachier Lagrave",
-      "intro": "Javokhir Sindarow gra w nowoczesne szachy atakujące na pełny gaz: poświęcenia najpierw, pytania potem, a silnik wciąż przyznaje mu rację. Każda lekcja: prawdziwy cios Sindarowa i geometria, która go usprawiedliwiała.",
+      "title": "Szkoła Sindarowa: widełki gońca na c6 na obie wieże przeciw Vachier-Lagrave",
+      "intro": "Jedno tempo później w tej samej walce Gc6 widełkuje wieże z d7 i e8 na jednej przekątnej. Uwięziony na c2 skoczek zyskuje ruch, biorąc na e1; po Ha4 …Wd8 ratuje jedną wieżę, a druga pada.",
       "steps": [
-        "Bc6 na c6 celuje w króla na h7, któremu brakuje obrońców.",
-        "Celuj w schronienie: znajdź uderzenie.",
-        "Celuj w schronienie, nie w materiał: każda odpowiedź straciła więcej niż oddana figura."
+        "Gc6 widełkuje wieże z d7 i e8, a skoczek na c2 — bity przez wieżę z c1 i hetmana z b3 — może uciec tylko przez Sxe1.",
+        "Ruch Białych. Goniec na c6, widełkując wieże.",
+        "Patrz: wieża odzyskuje na e8, hetman wygrywa a5, pionki wymieniają się na e4."
       ],
       "why": {
-        "1": "Bc6! Nxe1: celuj w schronienie króla na h7, nie w materiał — obrońcy zostają odciągnięci, linie się otwierają."
+        "1": "Gc6! atakuje wieżę z d7 wprost, wieża z e8 za nią na tej samej przekątnej. Skoczek na c2, bity przez wieżę z c1 i hetmana z b3, musi wziąć gońca z e1, by uciec; Wxe1 go odzyskuje. …bxa5 zabiera piona z a5, Ha4 atakuje tego piona i ustawia się z gońcem z c6 na przekątnej a4-e8, …Wd8 ratuje wieżę z d7, a Gxe8 po prostu zabiera drugą wieżę — hetman z e7 czy wieża z d8 odzyskująca gońca i tak zostawia Białym wymianę za wcześniejszy deficyt. Werdykt silnika od końca puzla: remis — świeżo wygrana wieża równoważy ją goniec odzyskiwany przez Czarne hetmanem lub wieżą."
+      },
+      "notes": {
+        "2": {
+          "1": "Hetman z a4 zabiera piona z a5 zdobytego wcześniej przez …bxa5.",
+          "3": "Pion z d3 zabiera piona z e4.",
+          "5": "Pion z e2-e3 wzmacnia centrum, pion z f2 osłaniając e3, czarny pion z d4 go uderzając."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Wieża z d8 odzyskuje gońca na e8, wymiana rozliczona.",
+          "2": "Pion z e5-e4 posuwa się pod atak piona z d3.",
+          "4": "Pion z f5 zabiera piona z e4, pion teraz na e4 uderzając w d3."
+        }
       }
     },
     "masterclass-sindarov-7": {
-      "title": "Szkoła Sindarowa: nieustraszony atak przeciw Anand",
-      "intro": "Javokhir Sindarow gra w nowoczesne szachy atakujące na pełny gaz: poświęcenia najpierw, pytania potem, a silnik wciąż przyznaje mu rację. Każda lekcja: prawdziwy cios Sindarowa i geometria, która go usprawiedliwiała.",
+      "title": "Szkoła Sindarowa: darmowy pion na b4 i pion wciągnięty na f6 przeciw Anandowi",
+      "intro": "Przeciw Anandowi …cxb4 po prostu zgarnia piona, którego nikt nie broni. Białe wymieniają gońca na skoczka na f6, wciągając pion z g na f6, a czarny skoczek z a5 zabiera potem skoczka lądującego na c4.",
       "steps": [
-        "cxb4 na b4 celuje w króla na g1, któremu brakuje obrońców.",
-        "Celuj w schronienie: znajdź uderzenie.",
-        "Celuj w schronienie, nie w materiał: każda odpowiedź straciła więcej niż oddana figura."
+        "Pion na b4 jest niebroniony, a Gxf6 gxf6 odrywa piona z g7 od tarczy króla g8; Sc4 oferuje się potem skoczkowi z a5.",
+        "Ruch Czarnych. Pion bije na b4.",
+        "Patrz: wieże centralizują się za kolumną d, pion z a5 strzeże b4, goniec zabiera d4."
       ],
       "why": {
-        "1": "cxb4! Bxf6: celuj w schronienie króla na g1, nie w materiał — obrońcy zostają odciągnięci, linie się otwierają."
+        "1": "cxb4! wygrywa piona, którego żadna biała figura nie atakuje. Gxf6 wymienia gońca na skoczka z f6, gxf6 odzyskuje, a pion z g7 opuszcza tarczę strony królewskiej, lądując na f6. Sc4 oferuje skoczka z e5 na c4, pole bite przez gońca z a2, lecz strzeżone dla Czarnych przez skoczka z a5; Sxc4 go zabiera, Gxc4 odzyskuje gońcem, a Kh8 odsuwa króla za piona z h7, z przekątnej gońca z c4 ku f7. Materiał końcowy równy w punktach: pion z b4 to zysk Czarnych, pion z f6 i centralny goniec przeciwwagą Białych. Gdyby Białe odmówiły wymiany na f6, silnik trzyma to mniej więcej równo; w linii meczowej Czarne zachowują małą przewagę."
+      },
+      "notes": {
+        "2": {
+          "1": "Wieża z a8-d8 centralizuje się, osłaniając hetmana z d6 w kolumnie d.",
+          "3": "Pion z a6-a5 broni piona z b4, drugi strażnik obok hetmana z d6.",
+          "5": "Goniec z a7 zabiera piona z d4, hetman z d6 osłaniając pole gońca."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Wieża z f1-c1 broni gońca z c4 w kolumnie c.",
+          "2": "Hetman z d1-d2 broni skoczka z e3 i uderza w piona z b4 po przekątnej.",
+          "4": "Pion z g2-g3 idzie ku centrum, pion z h2 osłaniając g3."
+        }
       }
     },
     "masterclass-sindarov-8": {
-      "title": "Szkoła Sindarowa: nieustraszony atak przeciw Firouzja",
-      "intro": "Javokhir Sindarow gra w nowoczesne szachy atakujące na pełny gaz: poświęcenia najpierw, pytania potem, a silnik wciąż przyznaje mu rację. Każda lekcja: prawdziwy cios Sindarowa i geometria, która go usprawiedliwiała.",
+      "title": "Szkoła Sindarowa: zwabienie gońca z g7 przeciw Firouzi",
+      "intro": "Przeciw Firouzi Se5 zaprasza gońca z g7 do zbicia. Hb5+ wygania potem króla z e8, Hxe5 zgarnia tego gońca, a …f6 goni hetmana na f4, celując w gońca z g4.",
       "steps": [
-        "Ne5 na e5 celuje w króla na e8, któremu brakuje obrońców.",
-        "Celuj w schronienie: znajdź uderzenie.",
-        "Celuj w schronienie, nie w materiał: każda odpowiedź straciła więcej niż oddana figura."
+        "Se5, strzeżony tylko przez gońca z g7, zwabia tego gońca na e5; Hb5+ wygania potem króla z e8, by Hxe5 zgarnął gońca.",
+        "Ruch Białych. Skoczek na e5, oferując się gońcowi.",
+        "Patrz: goniec wygrywa b7 po długiej przekątnej, pion z a6 uderza w niego z powrotem, h5 klinuje się przeciw g6."
       ],
       "why": {
-        "1": "Ne5! Bxe5: celuj w schronienie króla na e8, nie w materiał — obrońcy zostają odciągnięci, linie się otwierają."
+        "1": "Se5! stawia skoczka na polu atakowanym tylko przez gońca z g7. Gxe5 przyjmuje wabik; Hb5+ szachuje wzdłuż przekątnej b5-e8, a Kf8 wycofuje króla z e8. Hxe5 wygrywa teraz gońca za darmo — pole e5 nie ma już czarnego obrońcy, bo pion z f7 bije e6 i g6. …f6 atakuje hetmana, a Hf4 cofa się na f4, pole bronione przez piona z g3, atakując zarazem gońca z g4, którego żadna czarna figura nie pokrywa. Werdykt silnika: Białe są wyraźnie lepsze, mniej więcej warte trzech pionów nawet przeciw najlepszej obronie — wabik zgarnął gońca za skoczka, zostawił króla na f8 i ustawił gońca z g4 pod ogniem hetmana."
+      },
+      "notes": {
+        "2": {
+          "1": "Goniec z g2 zgarnia piona z b7 po długiej przekątnej, wieża z b1 osłaniając gońca, wieża z b8 na celowniku.",
+          "3": "Pion z a5-a6 posuwa się, uderzając w gońca z b7.",
+          "5": "Pion z h4-h5 posuwa się, klinując się przeciw pionowi z g6 przed królem z g7."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Goniec z g4 wycofuje się spod ognia hetmana z f4, pion z g6 osłaniając f5.",
+          "2": "Król z f8-g7 chowa się za pionami z g6 i h7.",
+          "4": "Wieża z h8-e8 centralizuje się, wieża osłaniając hetmana z d8 na ósmym rzędzie."
+        }
       }
     },
     "masterclass-sindarov-9": {
-      "title": "Szkoła Sindarowa: nieustraszony atak przeciw Vachier Lagrave",
-      "intro": "Javokhir Sindarow gra w nowoczesne szachy atakujące na pełny gaz: poświęcenia najpierw, pytania potem, a silnik wciąż przyznaje mu rację. Każda lekcja: prawdziwy cios Sindarowa i geometria, która go usprawiedliwiała.",
+      "title": "Szkoła Sindarowa: wymiana wież na kolumnie a przeciw Vachier-Lagrave",
+      "intro": "Przeciw Vachier-Lagrave …axb5 zgarnia niebronionego piona i tym samym ruchem otwiera kolumnę a. Wieże wymieniają się na a8, a czarny skoczek z b8 wędruje do c6 i b4.",
       "steps": [
-        "axb5 na b5 celuje w króla na g1, któremu brakuje obrońców.",
-        "Celuj w schronienie: znajdź uderzenie.",
-        "Celuj w schronienie, nie w materiał: każda odpowiedź straciła więcej niż oddana figura."
+        "Pion na b5 jest niebroniony, a otwarta kolumna a sięga wieży z a8, bronionej tylko przez gońca z b7; po Gxa8 ten goniec osłania skoczka na c6.",
+        "Ruch Czarnych. Pion bije na b5, otwierając kolumnę a.",
+        "Patrz: hetman unika Sb4, skoczek z d5 spycha hetmana z powrotem, pion z c3 zjada skoczka z d2."
       ],
       "why": {
-        "1": "axb5! Rxa8: celuj w schronienie króla na g1, nie w materiał — obrońcy zostają odciągnięci, linie się otwierają."
+        "1": "axb5! wygrywa piona, którego nikt nie broni, i opróżnia a6 dla kolumny a. Wxa8 pędzi wieżą z a1 wzdłuż tej otwartej kolumny, zabierając wieżę z a8; Gxa8 odzyskuje gońcem z b7 — wieża za wieżę, goniec teraz stoi na a8. Sbd2 rozwija białego skoczka, Sc6 rozwija czarnego i chowa się na przekątnej gońca z a8, a8-b7-c6. b3 sonduje piona z c4; Sb4 stawia skoczka bijącego piona z a2 i hetmana z c2, osłanianego przez gońca z e7 wzdłuż e7-d6-c5-b4. W linii meczowej podwójny atak Sb4 na a2 i hetmana z c2 jest wart prawdziwych pieniędzy na końcu puzla; przeciw najlepszej odmowie Białych wobec axb5 silnik trzyma Czarne mniej więcej równo — aktywność, nie wymuszona wygrana, to uczciwy werdykt."
+      },
+      "notes": {
+        "2": {
+          "1": "Skoczek z b4-d5 ucieka uderzeniu hetmana i kontratakuje hetmana z c3, pion z e6 i skoczek z f6 osłaniając d5.",
+          "3": "Pion z c4-c3 posuwa się bijąc skoczka z d2, skoczek z d5 osłaniając nowe pole piona.",
+          "5": "Pion zabiera skoczka z d2 — hetman, skoczek z f3 i goniec z g5 mogą tylko odzyskać piona, zysk skoczka za piona."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Hetman z c2-c3 umyka atakowi skoczka z b4 i kontratakuje skoczka z b4.",
+          "2": "Hetman z c3-c2 cofa się spod ataku skoczka z d5, z powrotem na c2.",
+          "4": "Pion z e2-e4 kontratakuje skoczka z d5, skoczek z d2 osłaniając e4."
+        }
       }
     },
     "masterclass-sindarov-10": {
-      "title": "Szkoła Sindarowa: nieustraszony atak przeciw Vachier Lagrave",
-      "intro": "Javokhir Sindarow gra w nowoczesne szachy atakujące na pełny gaz: poświęcenia najpierw, pytania potem, a silnik wciąż przyznaje mu rację. Każda lekcja: prawdziwy cios Sindarowa i geometria, która go usprawiedliwiała.",
+      "title": "Szkoła Sindarowa: Gd2 wyzywa gońca na b4 przeciw Vachier-Lagrave",
+      "intro": "Szachy debiutowe przeciw Vachier-Lagrave: Gd2 rozwija gońca z c1 na przekątną gońca z b4. Czarne odpowiadają …a5, dodając drugiemu strażnika temu gońcowi, więc wyzwanie zyskuje rozwój, nie figurę.",
       "steps": [
-        "Bd2 na d2 celuje w króla na e8, któremu brakuje obrońców.",
-        "Celuj w schronienie: znajdź uderzenie.",
-        "Celuj w schronienie, nie w materiał: każda odpowiedź straciła więcej niż oddana figura."
+        "Gońca na b4 strzeże pion z c5; Gd2 wyzywa go i wstawia się na przekątnej b4-e1 wymierzonej w króla na e1.",
+        "Ruch Białych. Rozwiń gońca na d2, wyzywając b4.",
+        "Patrz: Gd2 wymienia na b4, pionki łańcuchują c4-d5-c6, skoczek odzyskuje na c6."
       ],
       "why": {
-        "1": "Bd2! a5: celuj w schronienie króla na e8, nie w materiał — obrońcy zostają odciągnięci, linie się otwierają."
+        "1": "Gd2! rozwija gońca na pole atakowane przez gońca z b4, lecz skoczek z b3, hetman z d1 i król z e1 bronią pola d2. Stamtąd goniec wyzywa Gb4 wzdłuż d2-c3-b4 i blokuje przekątną tego gońca ku królowi na e1. …a5 broni gońca po raz drugi — pion z a7 bije teraz b4, dołączając do piona z c5 — więc Gxb4 axb4 czy cxb4 po prostu straci białego gońca. Czarne miały nawet …Gxd2+ wymieniając gońce od razu, z Hxd2 odzyskującym — także remis. Werdykt: wyzwanie rozwojowe, nic więcej; debiut zostaje równy."
+      },
+      "notes": {
+        "2": {
+          "0": "Goniec z d2 zabiera gońca z b4, pionki z a5 i c5 oba go osłaniając — wymiana, nie kradzież.",
+          "2": "Pion z c4 zabiera piona z d5, lądując na d5 i uderzając w piona z c6.",
+          "4": "Pion z d5 zabiera piona z c6, drugi pion łańcucha, uderzając w piona z b7."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "1": "Pion z a5 odzyskuje gońca, otwierając kolumnę a wieży z a8.",
+          "3": "Pion z e4 zabiera piona z d3, klin między pionami z c2 i e2.",
+          "5": "Skoczek z b8 odzyskuje piona, centralizując skoczka na c6."
+        }
       }
     },
     "masterclass-sindarov-11": {
-      "title": "Szkoła Sindarowa: nieustraszony atak przeciw Carlsen",
-      "intro": "Javokhir Sindarow gra w nowoczesne szachy atakujące na pełny gaz: poświęcenia najpierw, pytania potem, a silnik wciąż przyznaje mu rację. Każda lekcja: prawdziwy cios Sindarowa i geometria, która go usprawiedliwiała.",
+      "title": "Szkoła Sindarowa: król zgarnia gońca przeciw Carlsenowi",
+      "intro": "Końcówka przeciw Carlsenowi: Sxc4 usuwa piona z c4, którego jedynym strażnikiem jest goniec z b5. Skoczek lądujący na c4 uderza też w gońca z d6, więc goniec z b5 odzyskuje, a król go zgarnia; …gxf4 kontratakuje.",
       "steps": [
-        "Nxc4 na c4 celuje w króla na h7, któremu brakuje obrońców.",
-        "Celuj w schronienie: znajdź uderzenie.",
-        "Celuj w schronienie, nie w materiał: każda odpowiedź straciła więcej niż oddana figura."
+        "Piona na c4 strzeże tylko goniec z b5; Sxc4 uderza w gońca z d6, a odzyskanie Gxc4 pozwala królowi z c3 zgarnąć tego gońca potem.",
+        "Ruch Białych. Skoczek bije na c4.",
+        "Patrz: królowie polują na pionki z f4 i g4, skoczek wymienia się za gońca, biały król sięga c6."
       ],
       "why": {
-        "1": "Nxc4! Bxc4: celuj w schronienie króla na h7, nie w materiał — obrońcy zostają odciągnięci, linie się otwierają."
+        "1": "Sxc4! skoczek z e5 zabiera piona strzeżonego tylko przez gońca z b5. Z c4 skoczek uderza w gońca z d6, więc Gxc4 usuwa atakującego w linii meczowej, a Kxc4 zgarnia gońca z b5 — pole c4 nie ma już czarnego obrońcy, gdy goniec na nie ląduje. Najlepszą alternatywą Czarnych było Gxf4!, przenoszące zagrożonego gońca z d6 na zbicie piona z f4, także równe według silnika. W linii meczowej …gxf4 wygrywa zamiast tego piona z f4, bo Sxf4 Gxf4 pozwala gońcowi z d6 odzyskać skoczka. Kd3 wycofuje króla z c4 ku centrum, Kh6 się zbliża, a Ke4 stawia króla atakującego piona z f4 — strzeżonego przez gońca z d6 wzdłuż d6-e5-f4 — i wspierającego skoczka z d5 obok. Szczery werdykt: goniec za skoczka, pionki z c4 i f4 zniknęły; końcówka aktywnego króla przeciw gońcowi, dokładnie równo."
+      },
+      "notes": {
+        "2": {
+          "1": "Skoczek z d5 zabiera piona z f4, goniec z d6 osłaniając tego piona.",
+          "3": "Król z e4-d5 wkracza na pole zwolnione przez skoczka, zmierzając ku pionom strony hetmana.",
+          "5": "Król z d5-c6 atakuje gońca z c7 obok siebie; goniec musi potem uciec."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Król z h6-g5 atakuje piona z g4, biały król z e4 zbyt daleko, by go bronić.",
+          "2": "Goniec z d6 odzyskuje skoczka, król z g5 osłaniając gońca na f4.",
+          "4": "Goniec z f4 cofa się wzdłuż przekątnej, biały król z e4 wywołując ruch."
+        }
       }
     },
     "masterclass-sindarov-12": {
-      "title": "Szkoła Sindarowa: nieustraszony atak przeciw Nepomniachtchi",
-      "intro": "Javokhir Sindarow gra w nowoczesne szachy atakujące na pełny gaz: poświęcenia najpierw, pytania potem, a silnik wciąż przyznaje mu rację. Każda lekcja: prawdziwy cios Sindarowa i geometria, która go usprawiedliwiała.",
+      "title": "Szkoła Sindarowa: h3 zatrzymuje przypięcie, wymiana gońców przeciw Nepomniachtchi",
+      "intro": "Przeciw Nepomniachtchi h3 odmawia …Gg4, przypięcia skoczka z f3 do hetmana z d1. Skoczek z h5 zabiera gońca z f4, pion z e odzyskuje otwierając kolumnę e, a Gd3 celuje w h7.",
       "steps": [
-        "h3 na h3 celuje w króla na e8, któremu brakuje obrońców.",
-        "Celuj w schronienie: znajdź uderzenie.",
-        "Celuj w schronienie, nie w materiał: każda odpowiedź straciła więcej niż oddana figura."
+        "Pion na h3 atakuje g4, pole potrzebne gońcowi z c8, by przypiąć Sf3 do Hd1, a samo h3 strzeżą wieża z h1 i pion z g2.",
+        "Ruch Białych. Pion na h3, odmawiając przypięcia.",
+        "Patrz: król idzie e1-f1-g2 za pionami, skoczek z b5 uderza w piona z d4."
       ],
       "why": {
-        "1": "h3! Nxf4: celuj w schronienie króla na e8, nie w materiał — obrońcy zostają odciągnięci, linie się otwierają."
+        "1": "h3! atakuje g4, więc …Gg4 nie przypina już skoczka z f3 do hetmana z d1 wzdłuż g4-f3-e2-d1; pole trzymają wieża z h1 i pion z g2. Sxf4 — skoczek z h5 zabiera gońca z f4, bronionego tylko przez piona z e3 — exf4 odzyskuje skoczka i opróżnia e3, otwierając kolumnę e wieży z e1. …O-O rokuje Czarne, Gd3 rozwija się celując wzdłuż d3-e4-f5-g6-h7 w piona z h7, …Sd7 się rozwija, a g3 umacnia centrum, pion teraz osłaniając f4. Goniec za skoczka, materiał równy: profilaktyczne posunięcie pionem zamienione w równą wymianę debiutową, silnik daje remis."
+      },
+      "notes": {
+        "2": {
+          "1": "Król z e1-f1 zaczyna marsz ku g2, f1 zwolnione przez rozwijającego się gońca na d3.",
+          "3": "Król z f1-g2 kończy marsz za pionami f2-g3-h3.",
+          "5": "Skoczek z c3-b5 atakuje świeżo zdobytego piona z d4 i piona z a7, wieża z a8 osłaniając a7."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Skoczek z d7-f6 rozwija się ku centrum, pion z e7 osłaniając f6.",
+          "2": "Pion z c6-c5 uderza w piona z d4, skoczek z f3 osłaniając d4.",
+          "4": "Pion z c5 zabiera piona z d4, lądując na d4 i uderzając w skoczka z c3."
+        }
       }
     },
     "traps-classics-classic-a-2": {

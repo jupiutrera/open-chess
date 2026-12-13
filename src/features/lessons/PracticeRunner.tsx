@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { Chess } from 'chess.js'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import type { DrawShape } from '@lichess-org/chessground/draw'
@@ -13,12 +14,12 @@ import { localize, localizeList } from '../../i18n/content'
 import { useSettings } from '../../settings'
 import { kvGet, kvSet } from '../../db/db'
 import { usePuzzle } from '../puzzles/usePuzzle'
+import { sharedEngine } from '../../engine/engine'
 import { TrainerStatus } from '../puzzles/TrainerStatus'
 import { teachingSquares } from './visualAids'
 import { shuffled } from './quizOrder'
 import { MethodCard, ShowMe } from './ShowMe'
 import { useWalk } from './useWalk'
-import { AutoAdvanceBar, readDelay, useAutoAdvance } from './AutoAdvance'
 import { uciArrow } from '../../board/shapes'
 import { nextLessonAfter, type Lesson } from './lessonData'
 import { SYSTEMS } from './systems'
@@ -111,6 +112,9 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
   const item = queue?.[0] ?? null
   const step = useMemo(() => (item ? itemStep(item) : undefined), [item])
   const itemLesson = item ? LESSON_BY_ID.get(item.lessonId) : undefined
+  // a peer drill teaches its own lesson's idea: the method card must state that idea, not the
+  // round's lesson (a cage-sacrifice rule over a knight-fork position marks sound moves wrong)
+  const methodLesson = item?.drill ? LESSON_BY_ID.get(item.drill.origin) : itemLesson
   const [attempt, setAttempt] = useState(0)
   const [wrong, setWrong] = useState(false)
   const [done, setDone] = useState(false)
@@ -126,7 +130,35 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
   // puzzles (and single walk moves): any miss marks the item; it is still solved before going on
   // eslint-disable-next-line react-hooks/exhaustive-deps -- a fresh line per item and per attempt
   const line = useMemo(() => (step?.kind === 'puzzle' ? { ...step } : null), [step, attempt])
-  const pz = usePuzzle(line, { setupMove: false, xp: kind !== 'exam', onMiss: () => setWrong(true), onDone: () => setDone(true), showAnswerOnMiss: kind !== 'exam' })
+  // drills accept any move the engine rates as good as the intended one (within 50cp of its
+  // best): following the lesson's principle with a different-but-sound move is right, not wrong
+  const judgeAlternative = useCallback(async (fen: string, uci: string) => {
+    try {
+      const toCp = (line: { score: { cp?: number; mate?: number } }) =>
+        line.score.mate !== undefined ? Math.sign(line.score.mate) * (100000 - Math.abs(line.score.mate) * 100) : (line.score.cp ?? 0)
+      const within = async <T,>(promise: Promise<T>): Promise<T> =>
+        Promise.race([promise, new Promise<never>((_, reject) => setTimeout(() => reject(new Error('engine timeout')), 20000))])
+      const engine = sharedEngine()
+      const root = await within(engine.search(fen, { depth: 14, multipv: 5 }))
+      if (!root.lines[0]) return false
+      const best = toCp(root.lines[0])
+      const mine = root.lines.find((l) => l.pv[0] === uci)
+      if (mine) return Math.abs(toCp(mine) - best) <= 50
+      // outside the top lines (a sound principle move can rank below fifth): score the move
+      // itself — the position after it, still White-to-move POV like the root search
+      const board = new Chess(fen)
+      const played = board.move({ from: uci.slice(0, 2), to: uci.slice(2, 4), ...(uci[4] ? { promotion: uci[4] } : {}) })
+      if (!played) return false
+      if (board.isCheckmate()) return true
+      if (board.isStalemate()) return Math.abs(best) <= 50
+      const after = await within(engine.search(board.fen(), { depth: 13, multipv: 1 }))
+      if (!after.lines[0]) return false
+      return Math.abs(toCp(after.lines[0]) - best) <= 50
+    } catch {
+      return false
+    }
+  }, [])
+  const pz = usePuzzle(line, { setupMove: false, xp: kind !== 'exam', onMiss: () => setWrong(true), onDone: () => setDone(true), showAnswerOnMiss: kind !== 'exam', acceptAlternative: kind === 'exam' ? undefined : judgeAlternative })
   // whole walks (exams): one run, scored — a miss draws the right move, the line goes on
   const walkStep = step?.kind === 'walk' ? step : null
   const wk = useWalk(walkStep, attempt, { onMiss: () => setWrong(true), onDone: () => setDone(true) }, false)
@@ -190,12 +222,6 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
       : item
         ? `lessons.${item.lessonId}.why.${item.src}`
         : ''
-  const autoWhyText =
-    wrong && step && item && (step.kind === 'puzzle' || step.kind === 'quiz') && step.why ? localize(step.why, lang, whyPath) : null
-  const autoMs = readDelay(autoWhyText) + (wrong ? 600 : 0)
-  useAutoAdvance(done && !summary, autoMs, () => nextRef.current(), `${item ? itemKey(item) : ''}-${attempt}`)
-  const nextRef = useRef(next)
-  nextRef.current = next
 
   const title =
     kind === 'lesson' && lesson
@@ -205,7 +231,7 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
         : t('practice.review')
 
   const board = step?.kind === 'walk' ? { fen: wk.fen, lastMove: wk.lastMove, highlights: wk.highlights } : step?.kind === 'puzzle' ? pz : { fen: step?.fen ?? '', lastMove: null, highlights: undefined }
-  const orientation = step?.kind === 'walk' ? step.side : step ? lessonViewOf(itemLesson, fenTurn(step.fen)) : 'w'
+  const orientation = step?.kind === 'walk' ? step.side : step?.kind === 'puzzle' ? fenTurn(step.fen) : step ? lessonViewOf(itemLesson, fenTurn(step.fen)) : 'w'
   const movable = done ? 'none' : step?.kind === 'walk' ? (wk.phase === 'user' ? step.side : 'none') : step?.kind === 'puzzle' && pz.status === 'playing' ? fenTurn(step.fen) : 'none'
   const shapes: DrawShape[] | undefined = step?.kind === 'walk' ? wk.shapes : step?.kind === 'puzzle' && pz.frozen ? [uciArrow(pz.frozen.wrong, 'red')] : step?.kind === 'puzzle' && pz.shown ? [uciArrow(pz.shown.from + pz.shown.to, 'green')] : undefined
   const onMove = (from: string, to: string, promotion?: string) => (step?.kind === 'walk' ? wk.onMove(from, to, promotion) : pz.onMove(from, to, promotion))
@@ -294,7 +320,6 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                 {t('practice.left', { count: left })}
               </p>
             )}
-            {done && !summary && autoWhyText && <AutoAdvanceBar ms={autoMs} runKey={`${item ? itemKey(item) : ''}-${attempt}`} />}
           </div>
 
           <div className="p-4">
@@ -382,6 +407,16 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                 <p className="text-lg font-bold">
                   <GlossaryText text={prompt} />
                 </p>
+                  {pz.frozen && step.kind === 'puzzle' && (
+                    <div className="pop mt-2 rounded-xl border-2 border-danger/60 bg-danger/10 px-3.5 py-3" data-testid="frozen-mistake">
+                      <p className="text-base font-extrabold text-danger">{t('lessons.frozen.title')}</p>
+                      {why && (
+                        <p className="mt-1 text-ui font-semibold leading-snug text-fg">
+                          <GlossaryText text={why} />
+                        </p>
+                      )}
+                    </div>
+                  )}
                 {theirIdea && (
                   <div className="mt-2 rounded-xl border border-warn/60 bg-warn/10 px-3 py-2" data-testid="practice-their-idea">
                     <p className="text-xs font-extrabold uppercase tracking-wide text-fg-3">{t(itemSide === 'w' ? 'lessons.walk.theirIdeaBlack' : 'lessons.walk.theirIdeaWhite')}</p>
@@ -390,7 +425,7 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                     </p>
                   </div>
                 )}
-                {itemLesson && kind !== 'exam' && <MethodCard text={localize(itemLesson.intro, lang, `lessons.${itemLesson.id}.intro`)} />}
+                {methodLesson && kind !== 'exam' && <MethodCard text={localize(methodLesson.intro, lang, `lessons.${methodLesson.id}.intro`)} />}
                 {step.kind === 'walk' && (
                   <p className="tabular mt-1 text-xs font-bold text-fg-3">{t('lessons.walk.progress', { done: wk.progress.done, total: wk.progress.total })}</p>
                 )}
@@ -411,16 +446,6 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                 )}
                 <div className="mt-3 min-h-10">
                   {wrong && !done && !pz.frozen && <TrainerStatus size="sm" tone="wrong" title={t('practice.again')} />}
-                  {pz.frozen && step.kind === 'puzzle' && (
-                    <div className="pop mt-2 rounded-xl border-2 border-danger/60 bg-danger/10 px-3.5 py-3" data-testid="frozen-mistake">
-                      <p className="text-base font-extrabold text-danger">{t('lessons.frozen.title')}</p>
-                      {why && (
-                        <p className="mt-1 text-ui font-semibold leading-snug text-fg">
-                          <GlossaryText text={why} />
-                        </p>
-                      )}
-                    </div>
-                  )}
                   {step.kind === 'puzzle' && !done && !pz.frozen && kind !== 'exam' && <ShowMe buttonClassName="max-lg:hidden" shown={pz.shown} logic={why} onShow={pz.status === 'playing' ? pz.show : undefined} />}
                   {done && <TrainerStatus size="sm" tone={wrong ? 'wrong' : 'right'} title={wrong ? t('practice.comesAgain') : t('lessons.quizRight')} />}
                   {done && <XpGainChip gain={pz.gain} />}

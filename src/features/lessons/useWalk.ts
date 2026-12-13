@@ -36,6 +36,9 @@ export interface WalkBoard {
   /** which run this is: a run with any miss starts over from move one, until one is clean */
   run: number
   onMove: (from: string, to: string, promotion?: string) => void
+  /** watch mode only: play the next scripted ply, or take the last one back */
+  stepForward?: () => void
+  stepBack?: () => void
 }
 
 /**
@@ -66,6 +69,8 @@ export function useWalk(
   const [theirPly, setTheirPly] = useState<number | null>(null)
   const [lastPly, setLastPly] = useState<number | null>(null)
   const missedRun = useRef(false)
+  const watchPly = useRef(0)
+  const watchDone = useRef(false)
   const restart = useRef<() => void>(() => {})
   const timers = useRef<number[]>([])
 
@@ -80,6 +85,7 @@ export function useWalk(
   /** plays scripted replies until it is the learner's turn or the line ends */
   const advance = useCallback(
     (from: number) => {
+      if (step?.mode === 'watch') return
       let i = from
       const next = () => {
         if (i >= sans.length) {
@@ -94,26 +100,6 @@ export function useWalk(
           return
         }
         if (mine(i)) {
-          // watch: both sides play themselves, note by note — the rest of the game, seen through
-          if (step?.mode === 'watch') {
-            setPhase('reply')
-            timers.current.push(
-              window.setTimeout(() => {
-                const m = chess.current.move(sans[i])
-                setLastPlayed(i)
-                setLastPly(i)
-                setPly(i + 1)
-                playMoveSound(m)
-                setLastMove([m.from, m.to])
-                setFen(chess.current.fen())
-                setHighlights(new Map([[m.to, 'right']]))
-                timers.current.push(window.setTimeout(() => setHighlights(undefined), 500))
-                i += 1
-                next()
-              }, REPLY_DELAY),
-            )
-            return
-          }
           setPly(i)
           setPhase('user')
           return
@@ -149,8 +135,57 @@ export function useWalk(
     setTheirPly(null)
     setLastPly(null)
     setPly(0)
+    watchPly.current = 0
+    watchDone.current = false
+    if (step.mode === 'watch') {
+      setPhase('reply')
+      return
+    }
     advance(0)
   }, [step, advance])
+  /** watch mode: rebuild the board at ply `target` — forward and back at the learner's pace, notes included */
+  const playWatch = useCallback(
+    (target: number) => {
+      if (!step || step.mode !== 'watch') return
+      const c = new Chess(step.fen)
+      let lastFrom = ''
+      let lastTo = ''
+      let lastMine: number | null = null
+      let lastTheirs: number | null = null
+      sans.slice(0, target).forEach((san, idx) => {
+        const m = c.move(san)
+        lastFrom = m.from
+        lastTo = m.to
+        if (mine(idx)) lastMine = idx
+        else lastTheirs = idx
+      })
+      chess.current = c
+      watchPly.current = target
+      setFen(c.fen())
+      setPly(target)
+      setLastPlayed(lastMine)
+      setTheirPly(lastTheirs)
+      setLastPly(target > 0 ? target - 1 : null)
+      setLastMove(target > 0 ? [lastFrom, lastTo] : null)
+      setHighlights(target > 0 ? new Map([[lastTo, 'right']]) : undefined)
+      if (target >= sans.length) {
+        setPhase('done')
+        if (!watchDone.current) {
+          watchDone.current = true
+          cbRef.current.onDone()
+        }
+      } else setPhase('reply')
+    },
+    [step, sans, mine],
+  )
+  const stepForward = () => playWatch(Math.min(watchPly.current + 1, sans.length))
+  const stepBack = () => {
+    if (watchPly.current > 0) {
+      watchDone.current = false
+      playWatch(watchPly.current - 1)
+    }
+  }
+
   restart.current = () => {
     setRun((r) => r + 1)
     begin()
@@ -227,5 +262,7 @@ export function useWalk(
     progress: { done, total },
     run,
     onMove,
+    stepForward: step?.mode === 'watch' ? stepForward : undefined,
+    stepBack: step?.mode === 'watch' ? stepBack : undefined,
   }
 }

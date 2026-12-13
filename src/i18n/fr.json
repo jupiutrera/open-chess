@@ -964,7 +964,9 @@
       "again": "Une erreur — on recommence au premier coup, sans faute cette fois (tour {{run}})",
       "theirIdeaBlack": "L’idée des Noirs",
       "theirIdeaWhite": "L’idée des Blancs",
-      "watch": "Regardez"
+      "watch": "Regardez",
+      "back": "Reculer",
+      "forward": "Suivant"
     },
     "fix": {
       "waiting_one": "{{count}} erreur à corriger",
@@ -1714,7 +1716,7 @@
     "similar": "Même idée, nouvelle position — trouve le coup",
     "playLine": "Joue toute la ligne depuis le premier coup.",
     "again": "Faux — essaie encore",
-    "comesAgain": "Juste maintenant — il reviendra plus tard dans cette série",
+    "comesAgain": "Tout de suite — il revient dans la révision de demain",
     "done": "Série terminée !",
     "examDone": "Examen terminé",
     "firstTry": "{{right}} sur {{asked}} justes du premier coup",

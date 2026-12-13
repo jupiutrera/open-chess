@@ -42,8 +42,10 @@ export interface PuzzleOptions {
   /** the first wrong move (or hint) of the line */
   onMiss?: () => void
   /**
-   * Asked when the final move isn't the expected one: resolves true to accept it anyway
-   * (an engine finds it as good). `fen` is the position before the move.
+   * Asked when a move isn't the expected one: resolves true to accept it anyway
+   * (an engine finds it as good) and finish the line there — the position has diverged
+   * from the scripted continuation, so no scripted reply follows. `fen` is the position
+   * before the move.
    */
   acceptAlternative?: (fen: string, uci: string) => Promise<boolean>
   /** learning mode: a wrong move reveals the right one (`shown`), which must then be played */
@@ -194,7 +196,7 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
       const uci = uciOf(m)
       const isLast = step.current === puzzle.moves.length - 1
 
-      const accept = (m: Move) => {
+      const accept = (m: Move, finishNow = false) => {
         chess.current = trial
         setShown(null)
         playMoveSound(m)
@@ -202,7 +204,7 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
         setHighlights(new Map([[m.to, 'right']]))
         sync()
         step.current++
-        if (step.current >= puzzle.moves.length) {
+        if (finishNow || step.current >= puzzle.moves.length) {
           if (!failed || optsRef.current.chimeAfterMiss !== false) play('correct')
           finish(!failed, true)
           return
@@ -261,7 +263,7 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
       const mates = optsRef.current.mateCounts !== false && trial.isCheckmate()
       if (uci === expected || (isLast && (mates || !!puzzle.also?.includes(uci)))) return accept(m)
       const alt = optsRef.current.acceptAlternative
-      if (!isLast || !alt) return reject(m)
+      if (!alt) return reject(m)
       // show the move while it is checked; the board stays locked until the answer
       const id = ++checkId.current
       setFen(trial.fen())
@@ -271,7 +273,7 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
         .catch(() => false)
         .then((good) => {
           if (id !== checkId.current) return
-          if (good) accept(m)
+          if (good) accept(m, !isLast)
           else reject(m)
         })
     },

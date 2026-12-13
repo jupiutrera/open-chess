@@ -21,8 +21,11 @@ length: if a lesson needs more, it is two lessons.
    were actually played when the lesson comes from a real game (authored `cont` on the puzzle
    step), otherwise the engine's best — so the lesson ends on a position that makes sense
    (a promotion nobody can just take: cxd1=Q+ Qxd1 Qa5+ shows why the decoy promotion wins).
-3. **Land it** (concept). The resulting position, one line naming the payoff. Board orientation
-   never flips inside a lesson; explanation steps always show the learner's side.
+3. **Land it** (watch walk). The continuation played out move by move — the moves actually
+   played when the lesson comes from a real game, otherwise the engine's best — stepped
+   manually forward and back at the learner's pace, each ply carrying its logic note. Board
+   orientation never flips inside a lesson; explanation steps always show the learner's side.
+   Nothing in a lesson auto-advances: the learner reads, absorbs, and presses Next.
 4. **Reps** (post-lesson drills, immediate): 5–10 similar positions — mirrors of the lesson's own
    puzzles (one per puzzle, same colour to move) plus real puzzles from same-teacher /
    same-system / same-category lessons. Each position asked once; misses come back tomorrow via
