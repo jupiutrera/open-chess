@@ -4,8 +4,8 @@
    "title": "Le faux clouage",
    "intro": "Cinq pièges du Gambit Dame : faux clouages, filets de dame, sous-promotion, pions empoisonnés.",
    "steps": [
-    "Le clouage est faux : …Cxd5, et Fb4+ regagne la dame.",
-    "Les Blancs viennent de prendre en d5. Punis le faux clouage.",
+    "钉子是假的——后可以吃掉再用将军赢回来。",
+    "白方刚在中路抓了子——惩罚这个假钉子。",
     "Fb4+ — l’échec regagne la dame, une pièce de plus."
    ],
    "why": {
@@ -16,7 +16,7 @@
    "title": "Cambridge Springs",
    "intro": "Cinq pièges du Gambit Dame : faux clouages, filets de dame, sous-promotion, pions empoisonnés.",
    "steps": [
-    "…dxc4 attaque Fd3 : …cxd3 entre prises gagne une pièce.",
+    "吃子的顺序就是一切——先用兵吃，再在两次吃子之间再吃。",
     "Déclenche Cambridge Springs.",
     "…cxd3 — le fou tombe entre prises. Une pièce nette gagnée."
    ],
@@ -28,7 +28,7 @@
    "title": "La sous-promotion Lasker",
    "intro": "Cinq pièges du Gambit Dame : faux clouages, filets de dame, sous-promotion, pions empoisonnés.",
    "steps": [
-    "…exf2+, puis fxg1=C+ : l’échec de cavalier traîne le roi dehors.",
+    "用将军保住兵，再将军着升变为马——马能把王引出来。",
     "Les Blancs ont pris le fou. Libérez la célèbre sous-promotion de Lasker.",
     "fxg1=C+ — sous-promotion avec échec. Le roi est traîné dehors."
    ],
@@ -40,7 +40,7 @@
    "title": "Le piège Rubinstein",
    "intro": "Cinq pièges du Gambit Dame : faux clouages, filets de dame, sous-promotion, pions empoisonnés.",
    "steps": [
-    "Cxd5 ! — après cxd5, Fc7 enferme la dame derrière ses pièces.",
+    "在中心献马——回吃会把后封在自己的棋子后面。",
     "Déclenche le piège Rubinstein.",
     "Fc7 — la dame est enfermée en d8 derrière ses pièces."
    ],
@@ -52,7 +52,7 @@
    "title": "La tour piégée",
    "intro": "Cinq pièges du Gambit Dame : faux clouages, filets de dame, sous-promotion, pions empoisonnés.",
    "steps": [
-    "…cxb5 ouvre la diagonale : Qf3 attaque la tour piégée en a8.",
+    "先打开斜线，打到困在角落的车。",
     "Frappe avant que la tour ne bouge.",
     "Qxc6+ — le cavalier tombe, et la tour aussi."
    ],
@@ -64,7 +64,7 @@
    "title": "Le c7 empoisonné",
    "intro": "Cinq autres pièges du Gambit Dame : les pions empoisonnés perdent sur-le-champ.",
    "steps": [
-    "…Fb4+ gagne la dame : elle doit bloquer en d2.",
+    "将军的斜线赢下后——她只能阻挡，逃不掉。",
     "Les Blancs ont avalé c7. Montrez pourquoi le pion était empoisonné.",
     "Fxd2+ — le fou prend la dame. c7 était empoisonné."
    ],
@@ -88,7 +88,7 @@
    "title": "La fourchette en a5",
    "intro": "Cinq autres pièges du Gambit Dame : les pions empoisonnés perdent sur-le-champ.",
    "steps": [
-    "…Qa5+ met le roi en échec et attaque le fou libre en g5.",
+    "先将军，同一手攻击松动的象——王必须回应的叉子。",
     "Déclenche la fourchette : échec et fou.",
     "Qxg5 — l’échec a forcé le repli ; le fou tombe."
    ],
@@ -112,7 +112,7 @@
    "title": "Le zwischenzug",
    "intro": "Cinq autres pièges du Gambit Dame : les pions empoisonnés perdent sur-le-champ.",
    "steps": [
-    "Fb5+ d’abord : le blocage perd un tempo, Qxd4 gagne la dame.",
+    "先将军——阻挡丢一拍，后接下来就掉。",
     "Gagne la dame avec l’échec.",
     "Qxd4 — la dame exposée tombe après le blocage forcé."
    ],
@@ -136,7 +136,7 @@
    "title": "Le piège Fajarowicz",
    "intro": "Budapest, Fajarowicz, Monticelli, Nimzo, Indienne Roi : les coups naturels y perdent.",
    "steps": [
-    "Les sacrifices sortent le roi de la colonne d : …Qxd1 gagne.",
+    "献祭把王拖出纵列——然后开着的纵列收掉后。",
     "Gagne la dame le long de la colonne d.",
     "…Qxd1 — la dame tombe. Deux pièces l’ont achetée."
    ],
@@ -148,7 +148,7 @@
    "title": "Le piège Monticelli",
    "intro": "Budapest, Fajarowicz, Monticelli, Nimzo, Indienne Roi : les coups naturels y perdent.",
    "steps": [
-    "Dame et cavalier g5 convergent en h7 : prendre permet Qxh7#.",
+    "后和马汇聚到角格——吃掉它会在那里被将死。",
     "Termine par le mat Monticelli.",
     "Qxh7# — mat. Le cavalier g5 protège la dame."
    ],
@@ -160,7 +160,7 @@
    "title": "Le sacrifice Nimzo",
    "intro": "Budapest, Fajarowicz, Monticelli, Nimzo, Indienne Roi : les coups naturels y perdent.",
    "steps": [
-    "…Fxf2+ traîne le roi dehors : …Cg4+ fourche roi et fou.",
+    "象将军把王引出来——接下来马叉王和象。",
     "Brise le clouage par un sacrifice.",
     "Qxg5 — la chasse du roi gagne le fou cloué."
    ],
@@ -172,7 +172,7 @@
    "title": "La fourchette Indienne Roi",
    "intro": "Budapest, Fajarowicz, Monticelli, Nimzo, Indienne Roi : les coups naturels y perdent.",
    "steps": [
-    "…Cg5+ met en échec, puis …Ce6 fourche roi et dame.",
+    "先将军，再用同一个马叉王和后。",
     "Les Noirs ont choisi Nd7. Fourchez le roi et la dame.",
     "Ce6+ — roi et dame fourchés. Les Noirs perdent la dame pour un cavalier."
    ],
@@ -184,7 +184,7 @@
    "title": "Le piège de dame Grünfeld",
    "intro": "Grünfeld, Benko, Slave, Catalane, Benoni : se développer peut y perdre.",
    "steps": [
-    "Tb3 enferme la dame : Fb5 couvre la dernière fuite a4.",
+    "用车升起来困住后——象封住它最后的逃格。",
     "Piège la dame avec la tour levée.",
     "Fb5 — toutes les fuites sont couvertes. La dame est piégée."
    ],
@@ -208,7 +208,7 @@
    "title": "Le piège de tour slave",
    "intro": "Grünfeld, Benko, Slave, Catalane, Benoni : se développer peut y perdre.",
    "steps": [
-    "…cxb5 ouvre la diagonale : Qf3 attaque la tour piégée en a8.",
+    "先打开斜线，打到困在角落的车。",
     "Gagne la qualité avec la dame.",
     "Qxc6+ — cavalier pris, la tour tombe quand même. Qualité gagnée."
    ],
@@ -220,7 +220,7 @@
    "title": "Échec de dame catalane",
    "intro": "Grünfeld, Benko, Slave, Catalane, Benoni : se développer peut y perdre.",
    "steps": [
-    "Qa4+ met en échec et attaque le fou libre en b4 à la fois.",
+    "同一手将军并攻击松动的象——王必须先回应。",
     "Gagne le fou libre avec l’échec.",
     "Qxb4 — l’échec a forcé le blocage ; le fou tombe."
    ],
@@ -232,7 +232,7 @@
    "title": "Gain du cavalier Benoni",
    "intro": "Grünfeld, Benko, Slave, Catalane, Benoni : se développer peut y perdre.",
    "steps": [
-    "Qa4+ met en échec en restant sur la quatrième rangée : Qxe4 gagne.",
+    "将军时留在那一横行——阻挡后松动的马就掉了。",
     "Gagne le cavalier avec l’échec de dame.",
     "Qxe4+ — le cavalier tombe après le blocage forcé."
    ],
@@ -244,7 +244,7 @@
    "title": "La fourchette Trompowsky",
    "intro": "Trompowsky, Jobava, Londres, Colle, Stonewall : le développement naturel perd du matériel.",
    "steps": [
-    "…Qa5+ met le roi en échec et attaque le fou libre en g5.",
+    "先将军，同一手攻击松动的象——王必须回应的叉子。",
     "Gagne le fou avec la fourchette.",
     "Qxg5 — répondez d’abord à l’échec ; le fou tombe ensuite."
    ],
@@ -256,7 +256,7 @@
    "title": "Le Jobava de Londres",
    "intro": "Trompowsky, Jobava, Londres, Colle, Stonewall : le développement naturel perd du matériel.",
    "steps": [
-    "Fxc7 ! retire le défenseur de d6 : Cxc7+ fourche roi et tour.",
+    "先除掉守卫者——马接着叉王和车。",
     "Gagne la qualité avec le fou Jobava.",
     "Cxc7+ — roi et tour fourchés. La qualité est gagnée."
    ],
@@ -268,7 +268,7 @@
    "title": "La chasse à la dame de Londres",
    "intro": "Trompowsky, Jobava, Londres, Colle, Stonewall : le développement naturel perd du matériel.",
    "steps": [
-    "Cd5, Tb1, Cc7+ — la dame en b2 est chassée, puis fourchée.",
+    "轮流用马和车猎后——猎杀的最后她被叉住。",
     "Les Noirs ont mangé b2. Lancez la chasse à la dame.",
     "Cc7+ fourche roi et tour — la chasse gagne la qualité."
    ],
@@ -280,7 +280,7 @@
    "title": "Le cadeau grec Colle",
    "intro": "Trompowsky, Jobava, Londres, Colle, Stonewall : le développement naturel perd du matériel.",
    "steps": [
-    "Fxh7+ — le coin en e5 contrôle f6 ; le cadeau grec ouvre le roi.",
+    "楔兵控制逃格——经典的象献祭打开王。",
     "Lancez le cadeau grec Colle.",
     "Fxh7+ — Fxh7 forcé. La chasse au mat commence, dame ensuite."
    ],
@@ -292,7 +292,7 @@
    "title": "Le cadeau grec Stonewall",
    "intro": "Trompowsky, Jobava, Londres, Colle, Stonewall : le développement naturel perd du matériel.",
    "steps": [
-    "Qh5 soutient Fxh7+ : fxe5 a affaibli la couverture de h7.",
+    "后支援献祭——吃兵削弱了角上的掩护。",
     "Percez avec le fou Stonewall.",
     "Fxh7+ — le roi est traîné dehors. L’attaque est décisive."
    ],

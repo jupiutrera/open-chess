@@ -979,7 +979,19 @@
       "undo": "取り消す"
     },
     "reviewLast": "最後のステップを見直す",
-    "lockedHint": "前の道を終えると開きます"
+    "lockedHint": "前の道を終えると開きます",
+    "analyse": {
+      "run": "Stockfishで解析",
+      "thinking": "解析中…",
+      "bestLine": "エンジン最善: {move}・{eval}",
+      "line": "本線: {line}",
+      "yours": "あなたの手 {move}: {eval}",
+      "solution": "解答手 {move}: {eval}",
+      "agrees": "エンジンも同意：この手は最善と同等だ。",
+      "slight": "エンジンは最善より{delta}劣ると評価する。",
+      "refuted": "エンジンが論破した：最善より{delta}劣る。",
+      "failed": "エンジンが現在使えない。もう一度試してほしい。"
+    }
   },
   "analysis": {
     "title": "解析ボード",

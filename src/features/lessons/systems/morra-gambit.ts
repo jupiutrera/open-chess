@@ -250,7 +250,7 @@ export const MORRA_GAMBIT: Lesson[] = [
         kind: 'puzzle',
         fen: CHICAGO_TEST,
         before: CHICAGO_TEST_LAST,
-        text: l("If Black grabs the knight, use the a4–e8 diagonal immediately.", "Inicia la prueba decisiva."),
+        text: l("If Black grabs the knight, point the bishop at the uncastled king at once.", "Si Negras toma el caballo, apunta enseguida con el alfil al rey sin enrocar."),
         moves: uci(CHICAGO_TEST, 'Na4 bxa4 Bxa4'),
         why: l(
           'Na4! forces a decision. After bxa4, Bxa4 points at the uncastled king and the b5 pawn structure has disappeared. The follow-up is Rac1 and e5, exploiting the rook on d7.',
@@ -318,7 +318,7 @@ export const MORRA_GAMBIT: Lesson[] = [
         before: EARLY_NF6_LAST,
         text: l("Punish the move-order mistake.", "Castiga el error de orden."),
         moves: uci(EARLY_NF6, 'e5 Nxe5 Nxe5 dxe5 Bxf7+ Kxf7 Qxd8'),
-        why: l("e5! arrives with tempo because the knight is already on f6. …Nxe5 fxe5 dxe5 walks into Bxf7+: the centre opens on Black’s king, and Qxd8 wins the rook.", "¡e5! llega con tempo porque el caballo ya está en f6. …Cxe5 fxe5 dxe5 entra en Axf7+: el centro se abre sobre el rey negro y Dxd8 gana la torre."),
+        why: l("e5! arrives with tempo because the knight is already on f6. Best defence …Ng4 keeps the balance — only the autopilot recaptures …Nxe5 fxe5 …dxe5 walk into Bxf7+: the centre opens on Black’s king, and Qxd8 wins the rook.", "¡e5! llega con tempo porque el caballo ya está en f6. La mejor defensa, …Cg4, mantiene el equilibrio: solo las recapturas automáticas …Cxe5 fxe5 …dxe5 entran en Axf7+: el centro se abre sobre el rey negro y Dxd8 gana la torre."),
         arrows: [...arrows('key', 'e4e5 c4f7 d1d8'), ...arrows('threat', 'f7e8')],
         marks: [marks('weak', 'f7')[0], marks('key', 'd8')[0]],
       },

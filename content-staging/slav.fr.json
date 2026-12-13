@@ -1,218 +1,218 @@
 {
-  "lessons": {
-    "slav-1": {
-      "title": "Slave : tiens le centre",
-      "intro": "La Slave est la sœur de la Caro-Kann contre 1.d4 : …c6 soutient …d5 sans enfermer le fou clair. Apprends la structure, sa liberté et son seul pion lâche.",
-      "steps": [
-        "…c6 est le garde du corps : cxd5 reçoit une recapture de pion, pas de recul.",
-        "Les Blancs viennent de jouer le calme e3. Sors le fou avant de fermer la chaîne.",
-        "La dame blanche attaque b7 et la tension centrale demeure. Joue la défense active de ta main.",
-        "…Db6 répond à Db3 : défends activement."
-      ],
-      "why": {
-        "1": "…Ff5 ! est le coup slave dans sa forme la plus pure. Comme …e6 n’a pas encore été joué, le fou atteint un poste actif ; seulement ensuite tu fermes la structure avec …e6.",
-        "2": "…Db6 ! défend b7, défie la dame blanche et garde d5 solide. La Slave répond à la pression par la contre-pression, pas par la passivité."
-      },
-      "notes": {},
-      "theirNotes": {}
-    },
-    "slav-2": {
-      "title": "Plans de rupture slave",
-      "intro": "La Slave ouverte n’est pas de la gourmandise : …dxc4 est une libération calculée de la tension. Apprends quand …b5 est une vraie ressource, pourquoi a4 est la réponse blanche et comment te développer sans perdre le fil.",
-      "steps": [
-        "…dxc4 ne gagne pas encore un pion : il libère la tension et achète une majorité.",
-        "Les Blancs viennent de s’emparer du centre avec e4. Utilise le pion c4 comme bouclier de ton bélier.",
-        "Les Blancs attaquent ton pion b5 avec a4. Pousse la chaîne vers l’avant et chasse le cavalier.",
-        "Les Blancs viennent de construire le centre rêvé. Réponds avec le bouclier de pions que tu as répété.",
-        "Bouclier de pions levé : …b5 contre e4."
-      ],
-      "why": {
-        "1": "…b5 ! soutient c4 et force les Blancs à calculer chaque avance. e5 peut être rencontré par …Cd5, quand la masse de l’aile dame et le cavalier central noirs compensent l’espace blanc.",
-        "2": "…b4 ! est la ressource qui transforme la défense en contre-jeu. Le cavalier blanc doit reculer, les Noirs gagnent de l’espace à l’aile dame et …Fa6 peut ensuite protéger le pion c4 de loin.",
-        "3": "…b5 ! protège c4 et demande aux Blancs de prouver leur centre. Tu n’accumules pas du matériel ; tu achètes du temps et de l’espace à l’aile dame."
-      },
-      "notes": {},
-      "theirNotes": {}
-    },
-    "slav-3": {
-      "title": "Pièges et tactique slave",
-      "intro": "La tactique slave naît des ailes de dame lâches et des centres surextendus. Apprends le saut de cavalier qui chasse la dame blanche, la ressource discrète du fou et le sacrifice central qui déchire e4.",
-      "steps": [
-        "Slave d’échange : réponds à Db3 activement ; Ca5 saute sur la dame.",
-        "La dame blanche vise b7. Saute sur elle avant même que la pression commence.",
-        "Protège ton pion avancé avec un coup de fou tranquille.",
-        "Les Blancs ont quand même pris c4. Montre pourquoi ta garde à distance comptait.",
-        "Les Blancs ont construit un large centre avec e4 alors que leur roi est encore au centre. Utilise la séquence tactique qui le déchire.",
-        "La dame vient encore d’arriver en b3. Répète le saut du cavalier jusqu’à ce qu’il soit automatique.",
-        "…Ca5 automatique : les raids de dame meurent jeunes."
-      ],
-      "why": {
-        "1": "…Ca5 ! attaque la dame et vise c4. Les Blancs doivent passer un coup à sauver la dame, et la pression sur b7 disparaît avant de devenir réelle.",
-        "2": "…Fa6 ! garde c4 sur la grande diagonale. Maintenant Fxc4 perd simplement le fou après …Fxc4, donc les Blancs doivent passer encore plus de temps à se démêler.",
-        "3": "…Bxc4 gagne le fou. Le pion était un appât sur une longue diagonale. Voilà comment la Slave Ouverte punit ceux qui capturent d’abord et calculent ensuite.",
-        "4": "Le sacrifice est temporaire : …Fxe4, …Cxe4 et …Dxd4 démantèlent le centre e4 ; recapturer sans soin reçoit …Dxe4+. Destruction et activité, pas une pièce gratuite.",
-        "5": "…Ca5 ! est la réponse active : frappe la dame avant que b7 ne devienne un vrai problème. Contrer tôt est la façon dont la Slave punit les sorties de dame."
-      },
-      "notes": {},
-      "theirNotes": {}
-    },
-    "slav-setup": {
-      "title": "Construis la Slave dès le premier coup",
-      "intro": "Tu vas construire la défense Slave de tes propres mains : d’abord guidé, puis de mémoire, puis contre les cinq configurations blanches que tu rencontres vraiment.",
-      "steps": [
-        "Structure slave : d5 gardé par c6, fou dehors, roi en sécurité.",
-        "Contre la ligne principale avec Cc3, suis les flèches et construis la Slave Ouverte.",
-        "Maintenant reconstruis la Slave Ouverte principale de mémoire.",
-        "Les Blancs choisissent le calme e3. Suis les flèches : fou dehors, mur, développement actif.",
-        "La structure contre le calme e3, de mémoire.",
-        "Les Blancs échangent tôt. De mémoire : symétrie, mais jamais passivité.",
-        "Les Blancs essaient Dc2. De mémoire : fais perdre du temps à la dame, puis développe activement.",
-        "Les Blancs retardent c4. De mémoire : libère le fou, puis réponds à c4 par …c6.",
-        "Constantes : …d5, garde du corps …c6, fou dehors avant …e6."
-      ],
-      "why": {},
-      "notes": {
-        "1": {
-          "1": "Prends d’abord le centre ; chaque décision de la Slave commence ici.",
-          "3": "Défends d5 sans bloquer ton fou clair.",
-          "5": "Développe le cavalier et garde la tension centrale flexible.",
-          "7": "Libère la tension quand reprendre le pion coûte du temps aux Blancs.",
-          "9": "Le fou sort avant que …e6 ne ferme la porte.",
-          "11": "Maintenant construis le mur ; le fou est déjà actif dehors.",
-          "13": "Cloue le cavalier et termine le développement avec pression, sans avidité.",
-          "15": "Roque : ton roi est sûr et la majorité de l’aile dame deviendra un plan plus tard."
-        },
-        "2": {
-          "1": "Prends d’abord le centre ; chaque décision de la Slave commence ici.",
-          "3": "Défends d5 sans bloquer ton fou clair.",
-          "5": "Développe le cavalier et garde la tension centrale flexible.",
-          "7": "Libère la tension quand reprendre le pion coûte du temps aux Blancs.",
-          "9": "Le fou sort avant que …e6 ne ferme la porte.",
-          "11": "Maintenant construis le mur ; le fou est déjà actif dehors.",
-          "13": "Cloue le cavalier et termine le développement avec pression, sans avidité.",
-          "15": "Roque : ton roi est sûr et la majorité de l’aile dame deviendra un plan plus tard."
-        },
-        "3": {
-          "1": "Prends d’abord le centre ; chaque décision de la Slave commence ici.",
-          "3": "Défends d5 sans bloquer ton fou clair.",
-          "5": "Développe le cavalier et garde la tension centrale flexible.",
-          "7": "Utilise le coup calme des Blancs pour sortir d’abord le fou.",
-          "9": "Maintenant ferme le mur ; le fou est déjà dehors.",
-          "11": "Développe le fou activement, face au centre au lieu de le cacher en e7.",
-          "13": "Roque, puis choisis …Cbd7 et une rupture centrale."
-        },
-        "4": {
-          "1": "Prends d’abord le centre ; chaque décision de la Slave commence ici.",
-          "3": "Défends d5 sans bloquer ton fou clair.",
-          "5": "Développe le cavalier et garde la tension centrale flexible.",
-          "7": "Utilise le coup calme des Blancs pour sortir d’abord le fou.",
-          "9": "Maintenant ferme le mur ; le fou est déjà dehors.",
-          "11": "Développe le fou activement, face au centre au lieu de le cacher en e7.",
-          "13": "Roque, puis choisis …Cbd7 et une rupture centrale."
-        },
-        "5": {
-          "1": "Prends d’abord le centre ; chaque décision de la Slave commence ici.",
-          "3": "Défends d5 sans bloquer ton fou clair.",
-          "5": "Reprends avec le pion et garde un appui central.",
-          "7": "Développe vers le centre ; la symétrie ne signifie pas passivité.",
-          "9": "Ajoute de la pression sur d4 tout en finissant le développement de l’aile dame.",
-          "11": "Le fou sort encore avant …e6.",
-          "13": "Seulement maintenant ferme le mur et prépare …Fd6 ou …Db6."
-        },
-        "6": {
-          "1": "Prends d’abord le centre ; chaque décision de la Slave commence ici.",
-          "3": "Défends d5 sans bloquer ton fou clair.",
-          "5": "Développe le cavalier et garde la tension centrale flexible.",
-          "7": "Contre Dc2, prends quand la dame doit passer du temps à reprendre.",
-          "9": "Développe le fou activement pendant que la dame est décentralisée.",
-          "11": "Construis le mur seulement après la sortie du fou.",
-          "13": "Choisis la sécurité : la dame en c4 rend …Fb4 moins utile.",
-          "15": "Roque et utilise ensuite la colonne c pour le contre-jeu."
-        },
-        "7": {
-          "1": "Prends d’abord le centre ; chaque décision de la Slave commence ici.",
-          "3": "Développe le cavalier quand les Blancs retardent c4.",
-          "5": "Le calme e3 te donne encore le temps de libérer le fou.",
-          "7": "Quand c4 arrive enfin, réponds avec le garde du corps slave.",
-          "9": "Ferme maintenant le mur avec le fou déjà actif.",
-          "11": "Développe le fou activement vers le centre.",
-          "13": "Roque, puis cherche seulement ensuite …Cbd7 et les ruptures centrales."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Les blancs prennent le centre et ouvrent le fou de cases noires — solide mais lent à attaquer ; ton …d5 y fait face.",
-          "2": "Les blancs attaquent d5 avec le gambit dame — mais le pion c devient lui-même une cible ; ton …c6 garde d5 sans bloquer le fou.",
-          "4": "Les blancs développent et contrôlent e5 — calme, rien de menacé ; ton …Cf6 développe et garde la tension centrale flexible.",
-          "6": "Les blancs ajoutent de la pression sur d5 en développant — cela invite la capture ; ton …dxc4 gagne un pion qui coûte du temps à récupérer.",
-          "8": "Les blancs empêchent …b5 avant même qu’il n’existe, dépensant un temps sans développer — ton …Ff5 s’échappe avant que …e6 ne ferme la porte.",
-          "10": "Les blancs préparent la reprise de c4 et se solidifient — passifs, cependant ; ton …e6 bâtit le mur, le fou déjà actif dehors.",
-          "12": "Les blancs récupèrent le pion avec le fou développé — mais b4 et la colonne c invitent le contre-jeu ; ton …Fb4 cloue avec pression.",
-          "14": "Les blancs roquent, compacts et en sécurité — pas de menace concrète ; ton …O-O les imite, la majorité à l’aile dame en plan futur."
-        },
-        "2": {
-          "0": "Les blancs prennent le centre et ouvrent le fou de cases noires — solide mais lent à attaquer ; ton …d5 y fait face.",
-          "2": "Les blancs attaquent d5 avec le gambit dame — mais le pion c devient lui-même une cible ; ton …c6 garde d5 sans bloquer le fou.",
-          "4": "Les blancs développent et contrôlent e5 — calme, rien de menacé ; ton …Cf6 développe et garde la tension centrale flexible.",
-          "6": "Les blancs ajoutent de la pression sur d5 en développant — cela invite la capture ; ton …dxc4 gagne un pion qui coûte du temps à récupérer.",
-          "8": "Les blancs empêchent …b5 avant même qu’il n’existe, dépensant un temps sans développer — ton …Ff5 s’échappe avant que …e6 ne ferme la porte.",
-          "10": "Les blancs préparent la reprise de c4 et se solidifient — passifs, cependant ; ton …e6 bâtit le mur, le fou déjà actif dehors.",
-          "12": "Les blancs récupèrent le pion avec le fou développé — mais b4 et la colonne c invitent le contre-jeu ; ton …Fb4 cloue avec pression.",
-          "14": "Les blancs roquent, compacts et en sécurité — pas de menace concrète ; ton …O-O les imite, la majorité à l’aile dame en plan futur."
-        },
-        "3": {
-          "0": "Les blancs prennent le centre et ouvrent le fou de cases noires — solide mais lent à attaquer ; ton …d5 y fait face.",
-          "2": "Les blancs attaquent d5 avec le gambit dame — mais le pion c devient lui-même une cible ; ton …c6 garde d5 sans bloquer le fou.",
-          "4": "Les blancs développent et contrôlent e5 — calme, rien de menacé ; ton …Cf6 développe et garde la tension centrale flexible.",
-          "6": "Les blancs choisissent un mur tranquille plutôt que la pression sur d5 — lent ; ton …Ff5 sort le fou d’abord.",
-          "8": "Les blancs développent vers le centre — pas encore de menace sur d5 ; ton …e6 ferme le mur, le fou déjà dehors.",
-          "10": "Les blancs développent modestement, préparant le roque — passifs ; ton …Fd6 place le fou activement, face au centre.",
-          "12": "Les blancs roquent vers une partie lente de manœuvres — rien de forcé ; ton …O-O roque aussi, puis …Cbd7 et une rupture centrale."
-        },
-        "4": {
-          "0": "Les blancs prennent le centre et ouvrent le fou de cases noires — solide mais lent à attaquer ; ton …d5 y fait face.",
-          "2": "Les blancs attaquent d5 avec le gambit dame — mais le pion c devient lui-même une cible ; ton …c6 garde d5 sans bloquer le fou.",
-          "4": "Les blancs développent et contrôlent e5 — calme, rien de menacé ; ton …Cf6 développe et garde la tension centrale flexible.",
-          "6": "Les blancs choisissent un mur tranquille plutôt que la pression sur d5 — lent ; ton …Ff5 sort le fou d’abord.",
-          "8": "Les blancs développent vers le centre — pas encore de menace sur d5 ; ton …e6 ferme le mur, le fou déjà dehors.",
-          "10": "Les blancs développent modestement, préparant le roque — passifs ; ton …Fd6 place le fou activement, face au centre.",
-          "12": "Les blancs roquent vers une partie lente de manœuvres — rien de forcé ; ton …O-O roque aussi, puis …Cbd7 et une rupture centrale."
-        },
-        "5": {
-          "0": "Les blancs prennent le centre et ouvrent le fou de cases noires — solide mais lent à attaquer ; ton …d5 y fait face.",
-          "2": "Les blancs attaquent d5 avec le gambit dame — mais le pion c devient lui-même une cible ; ton …c6 garde d5 sans bloquer le fou.",
-          "4": "Les blancs échangent, visant une pression symétrique tranquille — cela relâche toute la tension centrale ; ton …cxd5 garde un point d’appui.",
-          "6": "Les blancs développent, pressant doucement d5 — la symétrie exige de l’activité, pas de la copie ; ton …Cf6 développe vers le centre.",
-          "8": "Les blancs placent le fou activement hors de la chaîne — pression lente ; ton …Cc6 s’empile sur d4 et finit le développement aile dame.",
-          "10": "Les blancs se solidifient calmement — sans mordant ; ton …Ff5 s’échappe encore avant que …e6 ne l’enferme.",
-          "12": "Les blancs développent le dernier cavalier, contrôlant e5 — toujours pas de menace ; ton …e6 ferme le mur et prépare …Fd6 ou …Db6."
-        },
-        "6": {
-          "0": "Les blancs prennent le centre et ouvrent le fou de cases noires — solide mais lent à attaquer ; ton …d5 y fait face.",
-          "2": "Les blancs attaquent d5 avec le gambit dame — mais le pion c devient lui-même une cible ; ton …c6 garde d5 sans bloquer le fou.",
-          "4": "Les blancs développent et contrôlent e5 — calme, rien de menacé ; ton …Cf6 développe et garde la tension centrale flexible.",
-          "6": "Les blancs défendent c4 avec la dame pour reprendre activement — les sorties précoces de dame coûtent du temps ; ton …dxc4 force l’idée à prouver sa valeur.",
-          "8": "Les blancs reprennent de la dame, centralisée mais exposée — ton …Ff5 développe activement pendant que la dame est excentrée.",
-          "10": "Les blancs se solidifient et préparent les fous — passifs ; ton …e6 bâtit le mur, le fou déjà sorti.",
-          "12": "Les blancs développent enfin et pressent d5 — pas de vraie menace ; ton …Fe7 choisit la sécurité, la dame rend …Fb4 inutile.",
-          "14": "Les blancs finissent le développement calmement — rien de forcé ; ton …O-O roque et vise la colonne c pour le contre-jeu."
-        },
-        "7": {
-          "0": "Les blancs prennent le centre et ouvrent le fou de cases noires — solide mais lent à attaquer ; ton …d5 y fait face.",
-          "2": "Les blancs développent flexiblement, retardant c4 — moins de pression immédiate ; ton …Cf6 développe et attend que les blancs s’engagent.",
-          "4": "Les blancs choisissent un mur tranquille plutôt que la pression sur d5 — lent ; ton …Ff5 sort le fou d’abord.",
-          "6": "Les blancs défient enfin d5 — mais ton fou s’est déjà échappé ; ton …c6 garde d5, le garde du corps slave.",
-          "8": "Les blancs développent vers le centre — pas encore de menace sur d5 ; ton …e6 ferme le mur, le fou déjà dehors.",
-          "10": "Les blancs développent modestement, préparant le roque — passifs ; ton …Fd6 place le fou activement, face au centre.",
-          "12": "Les blancs roquent vers une partie lente de manœuvres — rien de forcé ; ton …O-O roque aussi, puis …Cbd7 et une rupture centrale."
-        }
-      }
-    }
+ "lessons": {
+  "slav-1": {
+   "title": "Slave : tiens le centre",
+   "intro": "La Slave est la sœur de la Caro-Kann contre 1.d4 : …c6 soutient …d5 sans enfermer le fou clair. Apprends la structure, sa liberté et son seul pion lâche.",
+   "steps": [
+    "…c6 est le garde du corps : cxd5 reçoit une recapture de pion, pas de recul.",
+    "先出外侧的象——在兵锁住它的斜线之前。",
+    "以反压力回应压力——同时防守并挑战。",
+    "…Db6 répond à Db3 : défends activement."
+   ],
+   "why": {
+    "1": "…Ff5 ! est le coup slave dans sa forme la plus pure. Comme …e6 n’a pas encore été joué, le fou atteint un poste actif ; seulement ensuite tu fermes la structure avec …e6.",
+    "2": "…Db6 ! défend b7, défie la dame blanche et garde d5 solide. La Slave répond à la pression par la contre-pression, pas par la passivité."
+   },
+   "notes": {},
+   "theirNotes": {}
   },
-  "systems": {
-    "slav": {
-      "name": "Défense slave",
-      "tagline": "Tiens d5, libère le fou — puis contre-attaque"
+  "slav-2": {
+   "title": "Plans de rupture slave",
+   "intro": "La Slave ouverte n’est pas de la gourmandise : …dxc4 est une libération calculée de la tension. Apprends quand …b5 est une vraie ressource, pourquoi a4 est la réponse blanche et comment te développer sans perdre le fil.",
+   "steps": [
+    "…dxc4 ne gagne pas encore un pion : il libère la tension et achète une majorité.",
+    "用后翼推进保护前探的兵。",
+    "再推一格兵链——马必须后撤。",
+    "重复盾阵——买时间与后翼空间，不买子。",
+    "Bouclier de pions levé : …b5 contre e4."
+   ],
+   "why": {
+    "1": "…b5 ! soutient c4 et force les Blancs à calculer chaque avance. e5 peut être rencontré par …Cd5, quand la masse de l’aile dame et le cavalier central noirs compensent l’espace blanc.",
+    "2": "…b4 ! est la ressource qui transforme la défense en contre-jeu. Le cavalier blanc doit reculer, les Noirs gagnent de l’espace à l’aile dame et …Fa6 peut ensuite protéger le pion c4 de loin.",
+    "3": "…b5 ! protège c4 et demande aux Blancs de prouver leur centre. Tu n’accumules pas du matériel ; tu achètes du temps et de l’espace à l’aile dame."
+   },
+   "notes": {},
+   "theirNotes": {}
+  },
+  "slav-3": {
+   "title": "Pièges et tactique slave",
+   "intro": "La tactique slave naît des ailes de dame lâches et des centres surextendus. Apprends le saut de cavalier qui chasse la dame blanche, la ressource discrète du fou et le sacrifice central qui déchire e4.",
+   "steps": [
+    "交换斯拉夫：积极回应后的出击——在压力成真前跳到她身上。",
+    "跳到后身上——她必须花一步自救。",
+    "Protège ton pion avancé avec un coup de fou tranquille.",
+    "白方还是抓了——展示远方守卫为何重要。",
+    "Les Blancs ont construit un large centre avec e4 alors que leur roi est encore au centre. Utilise la séquence tactique qui le déchire.",
+    "自动招——在压力成真前再打后。",
+    "…Ca5 automatique : les raids de dame meurent jeunes."
+   ],
+   "why": {
+    "1": "…Ca5 ! attaque la dame et vise c4. Les Blancs doivent passer un coup à sauver la dame, et la pression sur b7 disparaît avant de devenir réelle.",
+    "2": "…Fa6 ! garde c4 sur la grande diagonale. Maintenant Fxc4 perd simplement le fou après …Fxc4, donc les Blancs doivent passer encore plus de temps à se démêler.",
+    "3": "…Bxc4 gagne le fou. Le pion était un appât sur une longue diagonale. Voilà comment la Slave Ouverte punit ceux qui capturent d’abord et calculent ensuite.",
+    "4": "Le sacrifice est temporaire : …Fxe4, …Cxe4 et …Dxd4 démantèlent le centre e4 ; recapturer sans soin reçoit …Dxe4+. Destruction et activité, pas une pièce gratuite.",
+    "5": "…Ca5 ! est la réponse active : frappe la dame avant que b7 ne devienne un vrai problème. Contrer tôt est la façon dont la Slave punit les sorties de dame."
+   },
+   "notes": {},
+   "theirNotes": {}
+  },
+  "slav-setup": {
+   "title": "Construis la Slave dès le premier coup",
+   "intro": "Tu vas construire la défense Slave de tes propres mains : d’abord guidé, puis de mémoire, puis contre les cinq configurations blanches que tu rencontres vraiment.",
+   "steps": [
+    "Structure slave : d5 gardé par c6, fou dehors, roi en sécurité.",
+    "Contre la ligne principale avec Cc3, suis les flèches et construis la Slave Ouverte.",
+    "Maintenant reconstruis la Slave Ouverte principale de mémoire.",
+    "Les Blancs choisissent le calme e3. Suis les flèches : fou dehors, mur, développement actif.",
+    "La structure contre le calme e3, de mémoire.",
+    "Les Blancs échangent tôt. De mémoire : symétrie, mais jamais passivité.",
+    "Les Blancs essaient Dc2. De mémoire : fais perdre du temps à la dame, puis développe activement.",
+    "Les Blancs retardent c4. De mémoire : libère le fou, puis réponds à c4 par …c6.",
+    "Constantes : …d5, garde du corps …c6, fou dehors avant …e6."
+   ],
+   "why": {},
+   "notes": {
+    "1": {
+     "1": "Prends d’abord le centre ; chaque décision de la Slave commence ici.",
+     "3": "Défends d5 sans bloquer ton fou clair.",
+     "5": "Développe le cavalier et garde la tension centrale flexible.",
+     "7": "Libère la tension quand reprendre le pion coûte du temps aux Blancs.",
+     "9": "Le fou sort avant que …e6 ne ferme la porte.",
+     "11": "Maintenant construis le mur ; le fou est déjà actif dehors.",
+     "13": "Cloue le cavalier et termine le développement avec pression, sans avidité.",
+     "15": "Roque : ton roi est sûr et la majorité de l’aile dame deviendra un plan plus tard."
+    },
+    "2": {
+     "1": "Prends d’abord le centre ; chaque décision de la Slave commence ici.",
+     "3": "Défends d5 sans bloquer ton fou clair.",
+     "5": "Développe le cavalier et garde la tension centrale flexible.",
+     "7": "Libère la tension quand reprendre le pion coûte du temps aux Blancs.",
+     "9": "Le fou sort avant que …e6 ne ferme la porte.",
+     "11": "Maintenant construis le mur ; le fou est déjà actif dehors.",
+     "13": "Cloue le cavalier et termine le développement avec pression, sans avidité.",
+     "15": "Roque : ton roi est sûr et la majorité de l’aile dame deviendra un plan plus tard."
+    },
+    "3": {
+     "1": "Prends d’abord le centre ; chaque décision de la Slave commence ici.",
+     "3": "Défends d5 sans bloquer ton fou clair.",
+     "5": "Développe le cavalier et garde la tension centrale flexible.",
+     "7": "Utilise le coup calme des Blancs pour sortir d’abord le fou.",
+     "9": "Maintenant ferme le mur ; le fou est déjà dehors.",
+     "11": "Développe le fou activement, face au centre au lieu de le cacher en e7.",
+     "13": "Roque, puis choisis …Cbd7 et une rupture centrale."
+    },
+    "4": {
+     "1": "Prends d’abord le centre ; chaque décision de la Slave commence ici.",
+     "3": "Défends d5 sans bloquer ton fou clair.",
+     "5": "Développe le cavalier et garde la tension centrale flexible.",
+     "7": "Utilise le coup calme des Blancs pour sortir d’abord le fou.",
+     "9": "Maintenant ferme le mur ; le fou est déjà dehors.",
+     "11": "Développe le fou activement, face au centre au lieu de le cacher en e7.",
+     "13": "Roque, puis choisis …Cbd7 et une rupture centrale."
+    },
+    "5": {
+     "1": "Prends d’abord le centre ; chaque décision de la Slave commence ici.",
+     "3": "Défends d5 sans bloquer ton fou clair.",
+     "5": "Reprends avec le pion et garde un appui central.",
+     "7": "Développe vers le centre ; la symétrie ne signifie pas passivité.",
+     "9": "Ajoute de la pression sur d4 tout en finissant le développement de l’aile dame.",
+     "11": "Le fou sort encore avant …e6.",
+     "13": "Seulement maintenant ferme le mur et prépare …Fd6 ou …Db6."
+    },
+    "6": {
+     "1": "Prends d’abord le centre ; chaque décision de la Slave commence ici.",
+     "3": "Défends d5 sans bloquer ton fou clair.",
+     "5": "Développe le cavalier et garde la tension centrale flexible.",
+     "7": "Contre Dc2, prends quand la dame doit passer du temps à reprendre.",
+     "9": "Développe le fou activement pendant que la dame est décentralisée.",
+     "11": "Construis le mur seulement après la sortie du fou.",
+     "13": "Choisis la sécurité : la dame en c4 rend …Fb4 moins utile.",
+     "15": "Roque et utilise ensuite la colonne c pour le contre-jeu."
+    },
+    "7": {
+     "1": "Prends d’abord le centre ; chaque décision de la Slave commence ici.",
+     "3": "Développe le cavalier quand les Blancs retardent c4.",
+     "5": "Le calme e3 te donne encore le temps de libérer le fou.",
+     "7": "Quand c4 arrive enfin, réponds avec le garde du corps slave.",
+     "9": "Ferme maintenant le mur avec le fou déjà actif.",
+     "11": "Développe le fou activement vers le centre.",
+     "13": "Roque, puis cherche seulement ensuite …Cbd7 et les ruptures centrales."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "0": "Les blancs prennent le centre et ouvrent le fou de cases noires — solide mais lent à attaquer ; ton …d5 y fait face.",
+     "2": "Les blancs attaquent d5 avec le gambit dame — mais le pion c devient lui-même une cible ; ton …c6 garde d5 sans bloquer le fou.",
+     "4": "Les blancs développent et contrôlent e5 — calme, rien de menacé ; ton …Cf6 développe et garde la tension centrale flexible.",
+     "6": "Les blancs ajoutent de la pression sur d5 en développant — cela invite la capture ; ton …dxc4 gagne un pion qui coûte du temps à récupérer.",
+     "8": "Les blancs empêchent …b5 avant même qu’il n’existe, dépensant un temps sans développer — ton …Ff5 s’échappe avant que …e6 ne ferme la porte.",
+     "10": "Les blancs préparent la reprise de c4 et se solidifient — passifs, cependant ; ton …e6 bâtit le mur, le fou déjà actif dehors.",
+     "12": "Les blancs récupèrent le pion avec le fou développé — mais b4 et la colonne c invitent le contre-jeu ; ton …Fb4 cloue avec pression.",
+     "14": "Les blancs roquent, compacts et en sécurité — pas de menace concrète ; ton …O-O les imite, la majorité à l’aile dame en plan futur."
+    },
+    "2": {
+     "0": "Les blancs prennent le centre et ouvrent le fou de cases noires — solide mais lent à attaquer ; ton …d5 y fait face.",
+     "2": "Les blancs attaquent d5 avec le gambit dame — mais le pion c devient lui-même une cible ; ton …c6 garde d5 sans bloquer le fou.",
+     "4": "Les blancs développent et contrôlent e5 — calme, rien de menacé ; ton …Cf6 développe et garde la tension centrale flexible.",
+     "6": "Les blancs ajoutent de la pression sur d5 en développant — cela invite la capture ; ton …dxc4 gagne un pion qui coûte du temps à récupérer.",
+     "8": "Les blancs empêchent …b5 avant même qu’il n’existe, dépensant un temps sans développer — ton …Ff5 s’échappe avant que …e6 ne ferme la porte.",
+     "10": "Les blancs préparent la reprise de c4 et se solidifient — passifs, cependant ; ton …e6 bâtit le mur, le fou déjà actif dehors.",
+     "12": "Les blancs récupèrent le pion avec le fou développé — mais b4 et la colonne c invitent le contre-jeu ; ton …Fb4 cloue avec pression.",
+     "14": "Les blancs roquent, compacts et en sécurité — pas de menace concrète ; ton …O-O les imite, la majorité à l’aile dame en plan futur."
+    },
+    "3": {
+     "0": "Les blancs prennent le centre et ouvrent le fou de cases noires — solide mais lent à attaquer ; ton …d5 y fait face.",
+     "2": "Les blancs attaquent d5 avec le gambit dame — mais le pion c devient lui-même une cible ; ton …c6 garde d5 sans bloquer le fou.",
+     "4": "Les blancs développent et contrôlent e5 — calme, rien de menacé ; ton …Cf6 développe et garde la tension centrale flexible.",
+     "6": "Les blancs choisissent un mur tranquille plutôt que la pression sur d5 — lent ; ton …Ff5 sort le fou d’abord.",
+     "8": "Les blancs développent vers le centre — pas encore de menace sur d5 ; ton …e6 ferme le mur, le fou déjà dehors.",
+     "10": "Les blancs développent modestement, préparant le roque — passifs ; ton …Fd6 place le fou activement, face au centre.",
+     "12": "Les blancs roquent vers une partie lente de manœuvres — rien de forcé ; ton …O-O roque aussi, puis …Cbd7 et une rupture centrale."
+    },
+    "4": {
+     "0": "Les blancs prennent le centre et ouvrent le fou de cases noires — solide mais lent à attaquer ; ton …d5 y fait face.",
+     "2": "Les blancs attaquent d5 avec le gambit dame — mais le pion c devient lui-même une cible ; ton …c6 garde d5 sans bloquer le fou.",
+     "4": "Les blancs développent et contrôlent e5 — calme, rien de menacé ; ton …Cf6 développe et garde la tension centrale flexible.",
+     "6": "Les blancs choisissent un mur tranquille plutôt que la pression sur d5 — lent ; ton …Ff5 sort le fou d’abord.",
+     "8": "Les blancs développent vers le centre — pas encore de menace sur d5 ; ton …e6 ferme le mur, le fou déjà dehors.",
+     "10": "Les blancs développent modestement, préparant le roque — passifs ; ton …Fd6 place le fou activement, face au centre.",
+     "12": "Les blancs roquent vers une partie lente de manœuvres — rien de forcé ; ton …O-O roque aussi, puis …Cbd7 et une rupture centrale."
+    },
+    "5": {
+     "0": "Les blancs prennent le centre et ouvrent le fou de cases noires — solide mais lent à attaquer ; ton …d5 y fait face.",
+     "2": "Les blancs attaquent d5 avec le gambit dame — mais le pion c devient lui-même une cible ; ton …c6 garde d5 sans bloquer le fou.",
+     "4": "Les blancs échangent, visant une pression symétrique tranquille — cela relâche toute la tension centrale ; ton …cxd5 garde un point d’appui.",
+     "6": "Les blancs développent, pressant doucement d5 — la symétrie exige de l’activité, pas de la copie ; ton …Cf6 développe vers le centre.",
+     "8": "Les blancs placent le fou activement hors de la chaîne — pression lente ; ton …Cc6 s’empile sur d4 et finit le développement aile dame.",
+     "10": "Les blancs se solidifient calmement — sans mordant ; ton …Ff5 s’échappe encore avant que …e6 ne l’enferme.",
+     "12": "Les blancs développent le dernier cavalier, contrôlant e5 — toujours pas de menace ; ton …e6 ferme le mur et prépare …Fd6 ou …Db6."
+    },
+    "6": {
+     "0": "Les blancs prennent le centre et ouvrent le fou de cases noires — solide mais lent à attaquer ; ton …d5 y fait face.",
+     "2": "Les blancs attaquent d5 avec le gambit dame — mais le pion c devient lui-même une cible ; ton …c6 garde d5 sans bloquer le fou.",
+     "4": "Les blancs développent et contrôlent e5 — calme, rien de menacé ; ton …Cf6 développe et garde la tension centrale flexible.",
+     "6": "Les blancs défendent c4 avec la dame pour reprendre activement — les sorties précoces de dame coûtent du temps ; ton …dxc4 force l’idée à prouver sa valeur.",
+     "8": "Les blancs reprennent de la dame, centralisée mais exposée — ton …Ff5 développe activement pendant que la dame est excentrée.",
+     "10": "Les blancs se solidifient et préparent les fous — passifs ; ton …e6 bâtit le mur, le fou déjà sorti.",
+     "12": "Les blancs développent enfin et pressent d5 — pas de vraie menace ; ton …Fe7 choisit la sécurité, la dame rend …Fb4 inutile.",
+     "14": "Les blancs finissent le développement calmement — rien de forcé ; ton …O-O roque et vise la colonne c pour le contre-jeu."
+    },
+    "7": {
+     "0": "Les blancs prennent le centre et ouvrent le fou de cases noires — solide mais lent à attaquer ; ton …d5 y fait face.",
+     "2": "Les blancs développent flexiblement, retardant c4 — moins de pression immédiate ; ton …Cf6 développe et attend que les blancs s’engagent.",
+     "4": "Les blancs choisissent un mur tranquille plutôt que la pression sur d5 — lent ; ton …Ff5 sort le fou d’abord.",
+     "6": "Les blancs défient enfin d5 — mais ton fou s’est déjà échappé ; ton …c6 garde d5, le garde du corps slave.",
+     "8": "Les blancs développent vers le centre — pas encore de menace sur d5 ; ton …e6 ferme le mur, le fou déjà dehors.",
+     "10": "Les blancs développent modestement, préparant le roque — passifs ; ton …Fd6 place le fou activement, face au centre.",
+     "12": "Les blancs roquent vers une partie lente de manœuvres — rien de forcé ; ton …O-O roque aussi, puis …Cbd7 et une rupture centrale."
+    }
+   }
   }
+ },
+ "systems": {
+  "slav": {
+   "name": "Défense slave",
+   "tagline": "Tiens d5, libère le fou — puis contre-attaque"
+  }
+ }
 }

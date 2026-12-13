@@ -1,170 +1,170 @@
 {
-  "lessons": {
-    "london-1": {
-      "title": "Le Londres : la structure et son sens",
-      "intro": "Le Londres est un système, pas une ligne apprise par cœur : la même structure contre presque tout ce que jouent les Noirs. Apprends la structure, la case pour laquelle elle se bat et le seul point faible qu’elle doit surveiller.",
-      "steps": [
-        "Le fou d’abord : Af4 avant que e3 ne ferme la diagonale. C’est l’ordre du Londres.",
-        "Prends e5 en premier — la dame noire soutient la rupture.",
-        "Les Noirs ont tenté …e5 sans le préparer. Prends la pièce libre.",
-        "e5 est minée et à toi : Fxe5 prend, la pyramide ne cède jamais."
-      ],
-      "why": {
-        "1": "Ce5 prend e5 avant le pion. d4 et Fg3 le défendent ; f4 en fait un roc. …e5 perd maintenant du matériel.",
-        "2": "dxe5 ! ouvre la séquence parce que e5 est minée. Quand le cavalier reprend, Fxe5 attendait : le fou londonien en g3 défendait cette case depuis le début."
-      }
-    },
-    "london-2": {
-      "title": "Plans du Londres : étouffer puis frapper",
-      "intro": "La structure n’est que la rampe de lancement. Apprends maintenant le vrai milieu de partie : fige les Noirs avec Ce5 et f4, envoie tes pièces vers le roi, et change de plan quand ils montrent c5, …Ff5 ou …g6.",
-      "steps": [
-        "Ce5 plus f4, c’est un étau : aucun pion ne le chasse, …e5 reste impossible.",
-        "Le cavalier noir a déserté f6. Trouve le sacrifice classique.",
-        "Les Noirs gardent c4 avec …b5. Punis l’aile dame relâchée.",
-        "Les Noirs menacent …Ch5. Sauve le fou, garde l’étau.",
-        "…a6 protège le pion en plus. Coupe en b5, prends la tour.",
-        "axb5 ouvre la colonne a — Txa8 prend la tour oubliée des Noirs."
-      ],
-      "why": {
-        "1": "Fxh7+ attire le roi. Dh5 échec, Cg6 ferme le filet — le défenseur de f6 a disparu.",
-        "2": "e4 frappe le fou et prend le centre. Puis a4 scie b5 — c4 devient une faiblesse à défendre.",
-        "3": "Fh4 ! s’écarte avant que …Ch5 ne frappe. Le cavalier en e5 reste nourri par f4 et d2, tandis que ton meilleur fou d’attaque survit pour la bataille du roi.",
-        "4": "axb5 ! force la reprise, et la colonne a s’ouvre directement sur la tour non développée. Txa8 la gagne car les pièces noires ne peuvent pas reprendre en a8."
-      }
-    },
-    "london-3": {
-      "title": "Pièges et venin tactique du Londres",
-      "intro": "Les tactiques du Londres ne sont pas des coups de chance. Elles apparaissent quand les Noirs prennent b2, bloquent la défense de leur dame ou laissent le cavalier de f6 disparaître. Apprends les déclencheurs et les punitions.",
-      "steps": [
-        "b2 libre est un appât : …Dxb2 isole la dame pendant que Cd5 la chasse.",
-        "Les Noirs ont mangé le pion b2 empoisonné. Commence la chasse à la dame.",
-        "Les Noirs ont ignoré Cb5. Prends la tour du côté dame.",
-        "…Cd7 bouche la vue de la dame sur d6. Exploite la surcharge.",
-        "Colonne h ouverte, aucun défenseur en f6. Sacrifie, puis pique en silence.",
-        "…Ch5 a abandonné f6. Punis le défenseur absent.",
-        "…Ch5 a laissé f6 vide : Fxh7+ et Cxf7 finissent le côté roi."
-      ],
-      "why": {
-        "1": "Cd5 attaque c7 avec tempo. Tb1 poursuit la dame ; Cc7+ gagne ensuite la tour. Deux pions coûtent une tour.",
-        "2": "Cc7+ fourche roi et tour. Rd7 forcé, Cxa8 gagne la qualité — respecte Cb5 contre …c5.",
-        "3": "Cxc6 retire une pièce. bxc6 Fxd6 en retire une autre — Cd7 bouche la dame. Le poste devient une pièce.",
-        "4": "Fxh7+ force le roi dans le coin. La retraite Fb1 ! est la clé : Dh5 est mate, donc la dame noire bloque en h4 — et ta tour de la colonne ouverte la dévore simplement.",
-        "5": "Fxh7+ ! marche parce que f6 est vide. La dame capture le cavalier chasseur avec échec, et Cxf7 attaque la dame et la tour. La gourmandise en h5 a détruit le roi noir."
-      }
-    },
-    "london-setup": {
-      "title": "Construis le Londres dès le premier coup",
-      "intro": "Avant tout plan, la structure doit être dans tes mains. Tu vas la jouer toi-même dès le premier coup : d’abord en suivant les flèches, puis de mémoire, puis contre les réponses qui la changent.",
-      "steps": [
-        "La pyramide c3–d4–e3 : les fous sont sortis, les cavaliers en f3 et d2. Construis-la toi-même.",
-        "Joue toute la structure — suis les flèches et lis pourquoi chaque coup est joué.",
-        "Maintenant de mémoire. Même structure, sans flèches.",
-        "Les Noirs jouent …g6. Suis les flèches : le Londres devient agressif.",
-        "La ligne avec …g6 de mémoire.",
-        "Les Noirs frappent tôt avec …c5 et …Db6. De mémoire — garde la pyramide.",
-        "Les Noirs copient avec …Ff5. De mémoire — punis le b7 non défendu.",
-        "Construite de quatre façons : la pyramide, Cc3–e4 contre …g6, Db3 contre …Db6, c4 contre …Ff5."
-      ],
-      "notes": {
-        "1": {
-          "0": "d4 prend le centre et ouvre la route au fou de cases noires.",
-          "2": "Le fou sort maintenant — avant que e3 ne lui ferme la porte. Cet ordre de coups, c’est le Londres.",
-          "4": "e3 soutient d4 et ouvre la diagonale du fou de cases blanches.",
-          "6": "Le cavalier protège d4 et vise e5 — la case pour laquelle tout le système se bat.",
-          "8": "Les Noirs proposent l’échange des fous : recule en g3. S’ils prennent, hxg3 t’ouvre la colonne h.",
-          "10": "Le second fou vise h7 — droit sur le roi roqué.",
-          "12": "c3 complète la pyramide c3–d4–e3 : d4 ne pourra jamais être miné.",
-          "14": "Le cavalier va en d2, pas en c3 — c3 appartient au pion, et depuis d2 il soutient e4 et f3."
-        },
-        "2": {
-          "0": "d4 prend le centre et ouvre la route au fou de cases noires.",
-          "2": "Le fou sort maintenant — avant que e3 ne lui ferme la porte. Cet ordre de coups, c’est le Londres.",
-          "4": "e3 soutient d4 et ouvre la diagonale du fou de cases blanches.",
-          "6": "Le cavalier protège d4 et vise e5 — la case pour laquelle tout le système se bat.",
-          "8": "Les Noirs proposent l’échange des fous : recule en g3. S’ils prennent, hxg3 t’ouvre la colonne h.",
-          "10": "Le second fou vise h7 — droit sur le roi roqué.",
-          "12": "c3 complète la pyramide c3–d4–e3 : d4 ne pourra jamais être miné.",
-          "14": "Le cavalier va en d2, pas en c3 — c3 appartient au pion, et depuis d2 il soutient e4 et f3."
-        },
-        "3": {
-          "0": "Même premier coup : d4.",
-          "2": "Contre …Cf6, le fou sort quand même en premier.",
-          "4": "Pas de c3 automatique: aucun pion …d5 n'a besoin de soutien, donc Nc3 se bat pour e4 et prépare le grand centre.",
-          "6": "Pas e3 : …g6 ne dispute pas e4 — prends le centre. e4 gêne le fianchetto ; e5 chasse Cf6.",
-          "8": "Pas de Bd3 automatique: les roques opposés arrivent, donc Qd2 relie dame et fou pour l'échange en Bh6.",
-          "10": "Pas le petit roque habituel: le fianchetto des Noirs invite à une course de pions, donc ton roi part à l'aile dame et le pion h peut sprinter."
-        },
-        "4": {
-          "0": "Même premier coup : d4.",
-          "2": "Contre …Cf6, le fou sort quand même en premier.",
-          "4": "Pas de c3 automatique: aucun pion …d5 n'a besoin de soutien, donc Nc3 se bat pour e4 et prépare le grand centre.",
-          "6": "Pas e3 : …g6 ne dispute pas e4 — prends le centre. e4 gêne le fianchetto ; e5 chasse Cf6.",
-          "8": "Pas de Bd3 automatique: les roques opposés arrivent, donc Qd2 relie dame et fou pour l'échange en Bh6.",
-          "10": "Pas le petit roque habituel: le fianchetto des Noirs invite à une course de pions, donc ton roi part à l'aile dame et le pion h peut sprinter."
-        },
-        "5": {
-          "0": "d4 — le début ne change jamais.",
-          "2": "Ff4, même contre un …c5 précoce.",
-          "4": "Ne prends pas en c5 — e3 garde d4 solide et développe.",
-          "6": "c3 : encore la pyramide, ainsi …cxd4 ne gagne rien.",
-          "8": "Pas de Nf3 tranquille: …Qb6 frappe b2 maintenant, donc Qb3 couvre la case et défie la dame avant de poursuivre le développement."
-        },
-        "6": {
-          "0": "d4.",
-          "2": "Ff4 — les Noirs te copient avec …Ff5.",
-          "4": "Pas de e3 automatique: le fou a laissé b7 faible, donc c4 prépare Qb3 et affronte Les Noirs immédiatement."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; Bf4 développe ton fou en dehors de la chaîne à venir.",
-          "3": "Les Noirs se développent vers e4 et préparent le roque; ils ne contestent pas ton fou, donc e3 construit discrètement la pyramide.",
-          "5": "Les Noirs consolident d5 et libèrent le fou f8; le prix est un fou c8 enfermé, tandis que Nf3 renforce ta prise sur e5.",
-          "7": "Les Noirs proposent un échange de fous pour retirer ton meilleur attaquant; ils abandonnent la colonne h si tu prends, donc Bg3 garde la pression.",
-          "9": "Les Noirs roquent en sécurité avant de contre-attaquer; le roi devient aussi une cible, et Bd3 pointe immédiatement h7.",
-          "11": "Les Noirs frappent ta base d4 avant que tu ne t'installes; ils desserrent leur propre centre, et c3 rend la pyramide indestructible.",
-          "13": "Les Noirs augmentent la pression sur d4 et visent e5; cela coûte du temps pour le...e5 libérateur, tandis que Nbd2 finit ta configuration."
-        },
-        "2": {
-          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; Bf4 développe ton fou en dehors de la chaîne à venir.",
-          "3": "Les Noirs se développent vers e4 et préparent le roque; ils ne contestent pas ton fou, donc e3 construit discrètement la pyramide.",
-          "5": "Les Noirs consolident d5 et libèrent le fou f8; le prix est un fou c8 enfermé, tandis que Nf3 renforce ta prise sur e5.",
-          "7": "Les Noirs proposent un échange de fous pour retirer ton meilleur attaquant; ils abandonnent la colonne h si tu prends, donc Bg3 garde la pression.",
-          "9": "Les Noirs roquent en sécurité avant de contre-attaquer; le roi devient aussi une cible, et Bd3 pointe immédiatement h7.",
-          "11": "Les Noirs frappent ta base d4 avant que tu ne t'installes; ils desserrent leur propre centre, et c3 rend la pyramide indestructible.",
-          "13": "Les Noirs augmentent la pression sur d4 et visent e5; cela coûte du temps pour le...e5 libérateur, tandis que Nbd2 finit ta configuration."
-        },
-        "3": {
-          "1": "Les Noirs se développent et empêchent e4; ils retardent un engagement central, donc Bf4 revendique quand même d'abord le fou actif.",
-          "3": "Les Noirs préparent un fianchetto et un centre flexible; ils te donnent du temps, donc Nc3 bascule vers le grand centre e4.",
-          "5": "Les Noirs placent le fou sur la grande diagonale et visent d4; cela coûte un autre tempo, et e4 prend d'abord le centre.",
-          "7": "Les Noirs soutiennent...e5 et gardent le centre compact; ils restent à l'étroit, et Qd2 lance ta batterie d'attaque.",
-          "9": "Les Noirs roquent derrière le fianchetto avant la contre-attaque; le roi devient la cible, et le grand roque lance ta course de pions."
-        },
-        "4": {
-          "1": "Les Noirs se développent et empêchent e4; ils retardent un engagement central, donc Bf4 revendique quand même d'abord le fou actif.",
-          "3": "Les Noirs préparent un fianchetto et un centre flexible; ils te donnent du temps, donc Nc3 bascule vers le grand centre e4.",
-          "5": "Les Noirs placent le fou sur la grande diagonale et visent d4; cela coûte un autre tempo, et e4 prend d'abord le centre.",
-          "7": "Les Noirs soutiennent...e5 et gardent le centre compact; ils restent à l'étroit, et Qd2 lance ta batterie d'attaque.",
-          "9": "Les Noirs roquent derrière le fianchetto avant la contre-attaque; le roi devient la cible, et le grand roque lance ta course de pions."
-        },
-        "5": {
-          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; Bf4 développe ton fou en dehors de la chaîne à venir.",
-          "3": "Les Noirs attaquent d4 avant que ta pyramide existe; ils desserrent le centre, donc e3 renforce simplement au lieu de capturer.",
-          "5": "Les Noirs ajoutent un second attaquant sur d4; ils perdent du temps avant d'avoir achevé leur développement, et c3 rend ton centre intouchable.",
-          "7": "Les Noirs frappent b2 et font pression sur d4; la dame quitte tôt la maison, donc Qb3 couvre tout et la défie."
-        },
-        "6": {
-          "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; Bf4 développe ton fou en dehors de la chaîne à venir.",
-          "3": "Les Noirs copient ton fou actif et visent c2; ils abandonnent b7, donc c4 reporte l'attaque sur ce pion faible."
-        }
-      }
-    }
+ "lessons": {
+  "london-1": {
+   "title": "Le Londres : la structure et son sens",
+   "intro": "Le Londres est un système, pas une ligne apprise par cœur : la même structure contre presque tout ce que jouent les Noirs. Apprends la structure, la case pour laquelle elle se bat et le seul point faible qu’elle doit surveiller.",
+   "steps": [
+    "Le fou d’abord : Af4 avant que e3 ne ferme la diagonale. C’est l’ordre du Londres.",
+    "先占据中心格——后在后面支援突破。",
+    "黑方没准备就试中央突破——吃掉松动的子。",
+    "e5 est minée et à toi : Fxe5 prend, la pyramide ne cède jamais."
+   ],
+   "why": {
+    "1": "Ce5 prend e5 avant le pion. d4 et Fg3 le défendent ; f4 en fait un roc. …e5 perd maintenant du matériel.",
+    "2": "dxe5 ! ouvre la séquence parce que e5 est minée. Quand le cavalier reprend, Fxe5 attendait : le fou londonien en g3 défendait cette case depuis le début."
+   }
   },
-  "systems": {
-    "london": {
-      "name": "Système de Londres",
-      "tagline": "Une structure solide contre tout — et la lutte pour e5"
+  "london-2": {
+   "title": "Plans du Londres : étouffer puis frapper",
+   "intro": "La structure n’est que la rampe de lancement. Apprends maintenant le vrai milieu de partie : fige les Noirs avec Ce5 et f4, envoie tes pièces vers le roi, et change de plan quand ils montrent c5, …Ff5 ou …g6.",
+   "steps": [
+    "Ce5 plus f4, c’est un étau : aucun pion ne le chasse, …e5 reste impossible.",
+    "Le cavalier noir a déserté f6. Trouve le sacrifice classique.",
+    "Les Noirs gardent c4 avec …b5. Punis l’aile dame relâchée.",
+    "Les Noirs menacent …Ch5. Sauve le fou, garde l’étau.",
+    "多出的兵有保护——切断守卫，吃掉它后面的车。",
+    "axb5 ouvre la colonne a — Txa8 prend la tour oubliée des Noirs."
+   ],
+   "why": {
+    "1": "Fxh7+ attire le roi. Dh5 échec, Cg6 ferme le filet — le défenseur de f6 a disparu.",
+    "2": "e4 frappe le fou et prend le centre. Puis a4 scie b5 — c4 devient une faiblesse à défendre.",
+    "3": "Fh4 ! s’écarte avant que …Ch5 ne frappe. Le cavalier en e5 reste nourri par f4 et d2, tandis que ton meilleur fou d’attaque survit pour la bataille du roi.",
+    "4": "axb5 ! force la reprise, et la colonne a s’ouvre directement sur la tour non développée. Txa8 la gagne car les pièces noires ne peuvent pas reprendre en a8."
+   }
+  },
+  "london-3": {
+   "title": "Pièges et venin tactique du Londres",
+   "intro": "Les tactiques du Londres ne sont pas des coups de chance. Elles apparaissent quand les Noirs prennent b2, bloquent la défense de leur dame ou laissent le cavalier de f6 disparaître. Apprends les déclencheurs et les punitions.",
+   "steps": [
+    "b2 libre est un appât : …Dxb2 isole la dame pendant que Cd5 la chasse.",
+    "Les Noirs ont mangé le pion b2 empoisonné. Commence la chasse à la dame.",
+    "Les Noirs ont ignoré Cb5. Prends la tour du côté dame.",
+    "…Cd7 bouche la vue de la dame sur d6. Exploite la surcharge.",
+    "Colonne h ouverte, aucun défenseur en f6. Sacrifie, puis pique en silence.",
+    "…Ch5 a abandonné f6. Punis le défenseur absent.",
+    "…Ch5 a laissé f6 vide : Fxh7+ et Cxf7 finissent le côté roi."
+   ],
+   "why": {
+    "1": "Cd5 attaque c7 avec tempo. Tb1 poursuit la dame ; Cc7+ gagne ensuite la tour. Deux pions coûtent une tour.",
+    "2": "Cc7+ fourche roi et tour. Rd7 forcé, Cxa8 gagne la qualité — respecte Cb5 contre …c5.",
+    "3": "Cxc6 retire une pièce. bxc6 Fxd6 en retire une autre — Cd7 bouche la dame. Le poste devient une pièce.",
+    "4": "Fxh7+ force le roi dans le coin. La retraite Fb1 ! est la clé : Dh5 est mate, donc la dame noire bloque en h4 — et ta tour de la colonne ouverte la dévore simplement.",
+    "5": "Fxh7+ ! marche parce que f6 est vide. La dame capture le cavalier chasseur avec échec, et Cxf7 attaque la dame et la tour. La gourmandise en h5 a détruit le roi noir."
+   }
+  },
+  "london-setup": {
+   "title": "Construis le Londres dès le premier coup",
+   "intro": "Avant tout plan, la structure doit être dans tes mains. Tu vas la jouer toi-même dès le premier coup : d’abord en suivant les flèches, puis de mémoire, puis contre les réponses qui la changent.",
+   "steps": [
+    "La pyramide c3–d4–e3 : les fous sont sortis, les cavaliers en f3 et d2. Construis-la toi-même.",
+    "Joue toute la structure — suis les flèches et lis pourquoi chaque coup est joué.",
+    "Maintenant de mémoire. Même structure, sans flèches.",
+    "Les Noirs jouent …g6. Suis les flèches : le Londres devient agressif.",
+    "La ligne avec …g6 de mémoire.",
+    "Les Noirs frappent tôt avec …c5 et …Db6. De mémoire — garde la pyramide.",
+    "Les Noirs copient avec …Ff5. De mémoire — punis le b7 non défendu.",
+    "Construite de quatre façons : la pyramide, Cc3–e4 contre …g6, Db3 contre …Db6, c4 contre …Ff5."
+   ],
+   "notes": {
+    "1": {
+     "0": "d4 prend le centre et ouvre la route au fou de cases noires.",
+     "2": "Le fou sort maintenant — avant que e3 ne lui ferme la porte. Cet ordre de coups, c’est le Londres.",
+     "4": "e3 soutient d4 et ouvre la diagonale du fou de cases blanches.",
+     "6": "Le cavalier protège d4 et vise e5 — la case pour laquelle tout le système se bat.",
+     "8": "Les Noirs proposent l’échange des fous : recule en g3. S’ils prennent, hxg3 t’ouvre la colonne h.",
+     "10": "Le second fou vise h7 — droit sur le roi roqué.",
+     "12": "c3 complète la pyramide c3–d4–e3 : d4 ne pourra jamais être miné.",
+     "14": "Le cavalier va en d2, pas en c3 — c3 appartient au pion, et depuis d2 il soutient e4 et f3."
+    },
+    "2": {
+     "0": "d4 prend le centre et ouvre la route au fou de cases noires.",
+     "2": "Le fou sort maintenant — avant que e3 ne lui ferme la porte. Cet ordre de coups, c’est le Londres.",
+     "4": "e3 soutient d4 et ouvre la diagonale du fou de cases blanches.",
+     "6": "Le cavalier protège d4 et vise e5 — la case pour laquelle tout le système se bat.",
+     "8": "Les Noirs proposent l’échange des fous : recule en g3. S’ils prennent, hxg3 t’ouvre la colonne h.",
+     "10": "Le second fou vise h7 — droit sur le roi roqué.",
+     "12": "c3 complète la pyramide c3–d4–e3 : d4 ne pourra jamais être miné.",
+     "14": "Le cavalier va en d2, pas en c3 — c3 appartient au pion, et depuis d2 il soutient e4 et f3."
+    },
+    "3": {
+     "0": "Même premier coup : d4.",
+     "2": "Contre …Cf6, le fou sort quand même en premier.",
+     "4": "Pas de c3 automatique: aucun pion …d5 n'a besoin de soutien, donc Nc3 se bat pour e4 et prépare le grand centre.",
+     "6": "Pas e3 : …g6 ne dispute pas e4 — prends le centre. e4 gêne le fianchetto ; e5 chasse Cf6.",
+     "8": "Pas de Bd3 automatique: les roques opposés arrivent, donc Qd2 relie dame et fou pour l'échange en Bh6.",
+     "10": "Pas le petit roque habituel: le fianchetto des Noirs invite à une course de pions, donc ton roi part à l'aile dame et le pion h peut sprinter."
+    },
+    "4": {
+     "0": "Même premier coup : d4.",
+     "2": "Contre …Cf6, le fou sort quand même en premier.",
+     "4": "Pas de c3 automatique: aucun pion …d5 n'a besoin de soutien, donc Nc3 se bat pour e4 et prépare le grand centre.",
+     "6": "Pas e3 : …g6 ne dispute pas e4 — prends le centre. e4 gêne le fianchetto ; e5 chasse Cf6.",
+     "8": "Pas de Bd3 automatique: les roques opposés arrivent, donc Qd2 relie dame et fou pour l'échange en Bh6.",
+     "10": "Pas le petit roque habituel: le fianchetto des Noirs invite à une course de pions, donc ton roi part à l'aile dame et le pion h peut sprinter."
+    },
+    "5": {
+     "0": "d4 — le début ne change jamais.",
+     "2": "Ff4, même contre un …c5 précoce.",
+     "4": "Ne prends pas en c5 — e3 garde d4 solide et développe.",
+     "6": "c3 : encore la pyramide, ainsi …cxd4 ne gagne rien.",
+     "8": "Pas de Nf3 tranquille: …Qb6 frappe b2 maintenant, donc Qb3 couvre la case et défie la dame avant de poursuivre le développement."
+    },
+    "6": {
+     "0": "d4.",
+     "2": "Ff4 — les Noirs te copient avec …Ff5.",
+     "4": "Pas de e3 automatique: le fou a laissé b7 faible, donc c4 prépare Qb3 et affronte Les Noirs immédiatement."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; Bf4 développe ton fou en dehors de la chaîne à venir.",
+     "3": "Les Noirs se développent vers e4 et préparent le roque; ils ne contestent pas ton fou, donc e3 construit discrètement la pyramide.",
+     "5": "Les Noirs consolident d5 et libèrent le fou f8; le prix est un fou c8 enfermé, tandis que Nf3 renforce ta prise sur e5.",
+     "7": "Les Noirs proposent un échange de fous pour retirer ton meilleur attaquant; ils abandonnent la colonne h si tu prends, donc Bg3 garde la pression.",
+     "9": "Les Noirs roquent en sécurité avant de contre-attaquer; le roi devient aussi une cible, et Bd3 pointe immédiatement h7.",
+     "11": "Les Noirs frappent ta base d4 avant que tu ne t'installes; ils desserrent leur propre centre, et c3 rend la pyramide indestructible.",
+     "13": "Les Noirs augmentent la pression sur d4 et visent e5; cela coûte du temps pour le...e5 libérateur, tandis que Nbd2 finit ta configuration."
+    },
+    "2": {
+     "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; Bf4 développe ton fou en dehors de la chaîne à venir.",
+     "3": "Les Noirs se développent vers e4 et préparent le roque; ils ne contestent pas ton fou, donc e3 construit discrètement la pyramide.",
+     "5": "Les Noirs consolident d5 et libèrent le fou f8; le prix est un fou c8 enfermé, tandis que Nf3 renforce ta prise sur e5.",
+     "7": "Les Noirs proposent un échange de fous pour retirer ton meilleur attaquant; ils abandonnent la colonne h si tu prends, donc Bg3 garde la pression.",
+     "9": "Les Noirs roquent en sécurité avant de contre-attaquer; le roi devient aussi une cible, et Bd3 pointe immédiatement h7.",
+     "11": "Les Noirs frappent ta base d4 avant que tu ne t'installes; ils desserrent leur propre centre, et c3 rend la pyramide indestructible.",
+     "13": "Les Noirs augmentent la pression sur d4 et visent e5; cela coûte du temps pour le...e5 libérateur, tandis que Nbd2 finit ta configuration."
+    },
+    "3": {
+     "1": "Les Noirs se développent et empêchent e4; ils retardent un engagement central, donc Bf4 revendique quand même d'abord le fou actif.",
+     "3": "Les Noirs préparent un fianchetto et un centre flexible; ils te donnent du temps, donc Nc3 bascule vers le grand centre e4.",
+     "5": "Les Noirs placent le fou sur la grande diagonale et visent d4; cela coûte un autre tempo, et e4 prend d'abord le centre.",
+     "7": "Les Noirs soutiennent...e5 et gardent le centre compact; ils restent à l'étroit, et Qd2 lance ta batterie d'attaque.",
+     "9": "Les Noirs roquent derrière le fianchetto avant la contre-attaque; le roi devient la cible, et le grand roque lance ta course de pions."
+    },
+    "4": {
+     "1": "Les Noirs se développent et empêchent e4; ils retardent un engagement central, donc Bf4 revendique quand même d'abord le fou actif.",
+     "3": "Les Noirs préparent un fianchetto et un centre flexible; ils te donnent du temps, donc Nc3 bascule vers le grand centre e4.",
+     "5": "Les Noirs placent le fou sur la grande diagonale et visent d4; cela coûte un autre tempo, et e4 prend d'abord le centre.",
+     "7": "Les Noirs soutiennent...e5 et gardent le centre compact; ils restent à l'étroit, et Qd2 lance ta batterie d'attaque.",
+     "9": "Les Noirs roquent derrière le fianchetto avant la contre-attaque; le roi devient la cible, et le grand roque lance ta course de pions."
+    },
+    "5": {
+     "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; Bf4 développe ton fou en dehors de la chaîne à venir.",
+     "3": "Les Noirs attaquent d4 avant que ta pyramide existe; ils desserrent le centre, donc e3 renforce simplement au lieu de capturer.",
+     "5": "Les Noirs ajoutent un second attaquant sur d4; ils perdent du temps avant d'avoir achevé leur développement, et c3 rend ton centre intouchable.",
+     "7": "Les Noirs frappent b2 et font pression sur d4; la dame quitte tôt la maison, donc Qb3 couvre tout et la défie."
+    },
+    "6": {
+     "1": "Les Noirs revendiquent le centre et acceptent une cible sur d5; Bf4 développe ton fou en dehors de la chaîne à venir.",
+     "3": "Les Noirs copient ton fou actif et visent c2; ils abandonnent b7, donc c4 reporte l'attaque sur ce pion faible."
+    }
+   }
   }
+ },
+ "systems": {
+  "london": {
+   "name": "Système de Londres",
+   "tagline": "Une structure solide contre tout — et la lutte pour e5"
+  }
+ }
 }

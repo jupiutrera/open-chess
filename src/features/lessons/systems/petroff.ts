@@ -216,7 +216,7 @@ export const PETROFF: Lesson[] = [
         kind: 'concept',
         fen: after('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3 Nxc3 dxc3 Be7 Be3 O-O Qd2 Nd7 O-O-O Nf6 Bd3 c5 Kb1'),
           before: lastMoveOf('e4 e5 Nf3 Nf6 Nxe5 d6 Nf3 Nxe4 Nc3 Nxc3 dxc3 Be7 Be3 O-O Qd2 Nd7 O-O-O Nf6 Bd3 c5 Kb1'),
-        text: l("Kb1 looks like a useful waiting move, but it is the signal: …b5! hits immediately.", "Cb1 parece una jugada útil de espera, pero es la señal: ¡…b5! golpea de inmediato."),
+        text: l("The quiet king move is the signal — strike on the queenside at once.", "El tranquilo movimiento de rey es la señal: golpea enseguida en el flanco de dama."),
         arrows: [...arrows('plan', 'b7b5'), ...arrows('threat', 'c8e6 e6a2')],
         marks: [marks('key', 'b5')[0], marks('weak', 'a2')[0]],
       },

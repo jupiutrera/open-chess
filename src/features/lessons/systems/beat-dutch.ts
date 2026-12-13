@@ -224,7 +224,7 @@ export const BEAT_DUTCH: Lesson[] = [
       {
         kind: 'puzzle',
         fen: DXE5_PUZZLE,
-        text: l('Black has just played …e5. Punish it.', 'Las negras acaban de jugar …e5. Castígalo.'),
+        text: l('Black has just struck in the centre unprepared — punish it.', 'Negras acaba de golpear en el centro sin prepararlo: castígalo.'),
         moves: uci(DXE5_PUZZLE, 'dxe5'),
         why: l("dxe5! wins a pawn and opens the d-file. If …dxe5, Qxd8+ wins the queen; if the knight recaptures, Bxb7 hits the rook.", "¡dxe5! gana un peón y abre la columna d. Si …dxe5, Dxd8+ gana la dama; si el caballo recaptura, Axb7 golpea la torre."),
         arrows: [...arrows('plan', 'd4e5'), ...arrows('threat', 'e5d6')],

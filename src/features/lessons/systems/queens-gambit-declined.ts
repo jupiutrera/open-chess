@@ -320,8 +320,8 @@ const QUEENS_GAMBIT_DECLINED_TRAPS: Lesson = {
       fen: TRAP1_PUNISHED,
       before: TRAP1_PUNISHED_LAST,
       text: l(
-        '…Bf5 before …c6 loses: Bxf6, then Qb3 hits b7 and d5.',
-        '…Af5 antes de …c6 pierde: Axf6 y luego Db3 golpea b7 y d5.',
+        'The early bishop sortie loses before the pawn support arrives — support the centre first.',
+        'La temprana salida de alfil pierde antes de que llegue el apoyo de peón: apoya primero el centro.',
       ),
       arrows: [...arrows('threat', 'b3b7 b3d5'), ...arrows('route', 'g5f6')],
       marks: [...marks('weak', 'b7'), ...marks('weak', 'd5')],

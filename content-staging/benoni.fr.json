@@ -1,216 +1,216 @@
 {
-  "lessons": {
-    "benoni-setup": {
-      "title": "Construisez la Benoni Moderne dès le premier coup",
-      "intro": "Ne mémorisez pas un mur de théorie Benoni. Construisez la structure du coin à la main, puis répétez-la contre les ordres de coups centraux et de relâchement de tension des Blancs.",
-      "steps": [
-        "Identité Benoni : la pointe d5 blanche, ta contre-attaque. Carapace …d6/…g6, plan …b5.",
-        "Jouez la structure Benoni complète contre la structure solide Ff4-e3 : suivez les flèches et les raisons.",
-        "Maintenant reconstruisez-la de mémoire. Même coin, même rupture, sans flèches.",
-        "Les Blancs construisent le large centre e4. Suivez les flèches : pressez-le avant d’attaquer avec des pions.",
-        "Rappelez-vous l’ordre e4 du premier coup au saut …Ce5.",
-        "Les Blancs relâchent la tension avec dxc5. Rappelez-vous comment les Noirs changent de caractère sans changer de principes.",
-        "Trois choix blancs, une discipline : miner, presser ou occuper."
-      ],
-      "why": {},
-      "notes": {
-        "1": {
-          "1": "Développez le cavalier et combattez pour e4 avant de révéler quelle structure centrale vous voulez.",
-          "3": "Offrez la transaction Benoni. Si les Blancs avancent, votre pion e s’échangera contre le pion c.",
-          "5": "Défiez d4 avant que les Blancs ne puissent construire un centre tranquille derrière. C’est l’engagement Benoni.",
-          "7": "Prenez en d5. Vous acceptez moins d’espace, mais la masse de pions a7-b7-c5 devient votre contre-jeu.",
-          "9": "Plantez le petit coin en d6. Il retient e5 et garde la position fermée pendant que vous vous organisez.",
-          "11": "Préparez le fianchetto. Le fou Benoni appartient à la longue diagonale, pas derrière une défense passive.",
-          "13": "Le fou atteint g7. Il garde le roi maintenant et pressera le centre quand les cavaliers bougeront.",
-          "15": "Roquez avant de toucher l’aile dame. Le contre-jeu Benoni n’excuse jamais un roi lâche.",
-          "17": "Jouez …a6 comme un ressort chargé. Vous préparez …b5, vous ne défendez pas simplement une case.",
-          "19": "Clouez le cavalier avec …Fg4. Le fou vise e2 et relâche l’emprise des Blancs sur e4.",
-          "21": "Échangez en f3. Le clouage disparaît, mais la paire de fous blancs aussi.",
-          "23": "Placez la tour en e8. Même contre e3, les colonnes centrales comptent, car les Blancs peuvent ensuite construire e4-e5.",
-          "25": "Frappez avec …b5 maintenant. Le pion a5 des Blancs a créé un crochet en passant et la colonne b s’ouvrira.",
-          "27": "Reprenez avec la dame. La rupture de pions est devenue activité de dame sur la colonne b ouverte."
-        },
-        "2": {
-          "1": "Développez le cavalier et combattez pour e4 avant de révéler quelle structure centrale vous voulez.",
-          "3": "Offrez la transaction Benoni. Si les Blancs avancent, votre pion e s’échangera contre le pion c.",
-          "5": "Défiez d4 avant que les Blancs ne puissent construire un centre tranquille derrière. C’est l’engagement Benoni.",
-          "7": "Prenez en d5. Vous acceptez moins d’espace, mais la masse de pions a7-b7-c5 devient votre contre-jeu.",
-          "9": "Plantez le petit coin en d6. Il retient e5 et garde la position fermée pendant que vous vous organisez.",
-          "11": "Préparez le fianchetto. Le fou Benoni appartient à la longue diagonale, pas derrière une défense passive.",
-          "13": "Le fou atteint g7. Il garde le roi maintenant et pressera le centre quand les cavaliers bougeront.",
-          "15": "Roquez avant de toucher l’aile dame. Le contre-jeu Benoni n’excuse jamais un roi lâche.",
-          "17": "Jouez …a6 comme un ressort chargé. Vous préparez …b5, vous ne défendez pas simplement une case.",
-          "19": "Clouez le cavalier avec …Fg4. Le fou vise e2 et relâche l’emprise des Blancs sur e4.",
-          "21": "Échangez en f3. Le clouage disparaît, mais la paire de fous blancs aussi.",
-          "23": "Placez la tour en e8. Même contre e3, les colonnes centrales comptent, car les Blancs peuvent ensuite construire e4-e5.",
-          "25": "Frappez avec …b5 maintenant. Le pion a5 des Blancs a créé un crochet en passant et la colonne b s’ouvrira.",
-          "27": "Reprenez avec la dame. La rupture de pions est devenue activité de dame sur la colonne b ouverte."
-        },
-        "3": {
-          "1": "Commencez avec le cavalier souple. La Benoni commence par combattre e4 sans engager le centre.",
-          "3": "Utilisez …e6 pour inviter le coin. Vous êtes prêt à l’échanger plutôt que de suffoquer derrière.",
-          "5": "Frappez avec …c5. La Benoni est un contre-coup, pas une file passive de coups de développement.",
-          "7": "Échangez en d5. Le pion c disparaît de l’aile dame des Blancs et votre majorité commence à compter.",
-          "9": "Fermez le coin avec …d6. Vous gardez e5 sous contrôle avant l’arrivée du pion e des Blancs.",
-          "11": "Fianchettez quand même. Le fou est à la fois le bouclier du roi et la future pièce de pression centrale.",
-          "13": "Complétez la coque des cases sombres. Les Blancs ont e4 et d5 ; vous avez un jeu de pièces autour d’eux.",
-          "15": "Roquez avant que le centre ne devienne tranchant. Dans les lignes e4, le chronométrage est tout.",
-          "17": "La tour appartient à e8 contre e4. D’abord la pression, ensuite la tempête de pions.",
-          "19": "Préparez …b5 avec …a6. Même quand les Blancs la retiennent, la menace façonne leurs pièces.",
-          "21": "Développez le cavalier en d7. Il se dirige vers e5, la case que votre pion e échangé a libérée.",
-          "23": "Chargez la colonne b. …Tb8 n’est pas lent ; c’est la seconde moitié du ressort …a6.",
-          "25": "Prenez en e4 ! Le cavalier gagne le pion central et attaque c3 et c5."
-        },
-        "4": {
-          "1": "Commencez avec le cavalier souple. La Benoni commence par combattre e4 sans engager le centre.",
-          "3": "Utilisez …e6 pour inviter le coin. Vous êtes prêt à l’échanger plutôt que de suffoquer derrière.",
-          "5": "Frappez avec …c5. La Benoni est un contre-coup, pas une file passive de coups de développement.",
-          "7": "Échangez en d5. Le pion c disparaît de l’aile dame des Blancs et votre majorité commence à compter.",
-          "9": "Fermez le coin avec …d6. Vous gardez e5 sous contrôle avant l’arrivée du pion e des Blancs.",
-          "11": "Fianchettez quand même. Le fou est à la fois le bouclier du roi et la future pièce de pression centrale.",
-          "13": "Complétez la coque des cases sombres. Les Blancs ont e4 et d5 ; vous avez un jeu de pièces autour d’eux.",
-          "15": "Roquez avant que le centre ne devienne tranchant. Dans les lignes e4, le chronométrage est tout.",
-          "17": "La tour appartient à e8 contre e4. D’abord la pression, ensuite la tempête de pions.",
-          "19": "Préparez …b5 avec …a6. Même quand les Blancs la retiennent, la menace façonne leurs pièces.",
-          "21": "Développez le cavalier en d7. Il se dirige vers e5, la case que votre pion e échangé a libérée.",
-          "23": "Chargez la colonne b. …Tb8 n’est pas lent ; c’est la seconde moitié du ressort …a6.",
-          "25": "Prenez en e4 ! Le cavalier gagne le pion central et attaque c3 et c5."
-        },
-        "5": {
-          "1": "Développez le cavalier d’abord. Même quand les Blancs esquivent la Benoni, votre ouverture n’a pas besoin de paniquer.",
-          "3": "Gardez la structure souple …e6. Elle peut devenir une Benoni ou un centre ouvert, selon les Blancs.",
-          "5": "Défiez d4 avec …c5. Si les Blancs capturent, la position change de caractère ; vos principes non.",
-          "7": "Recapturez avec le fou. Le développement avec activité est la punition pour avoir relâché la tension.",
-          "9": "Roquez immédiatement. Le centre peut s’ouvrir maintenant, donc la sécurité du roi devient plus importante, pas moins.",
-          "11": "Utilisez …d5. Si les Blancs ne veulent pas garder un coin, prenez votre part du centre.",
-          "13": "Développez avec pression. Le cavalier vise d4 et e5 au lieu de rester derrière les pions.",
-          "15": "Jouez …a6 comme assurance. Il arrête Cb5 et garde l’expansion à la dame disponible.",
-          "17": "Gardez le fou souple en e7. Vous ne reculez pas passivement ; vous choisissez la bonne diagonale.",
-          "19": "Recapturez vers le centre. Un pion isolé est acceptable quand vos pièces sont actives.",
-          "21": "Développez le dernier fou avec un but. d5 n’est une force que tant que vos pièces le protègent et l’utilisent."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Les Blancs prennent le centre et invitent une cible fixe ; votre réponse de cavalier reste souple.",
-          "2": "Les Blancs gagnent de l’espace à la dame et contrôlent d5, mais le pion c peut devenir le pion même que vous échangerez.",
-          "4": "Les Blancs développent naturellement et gardent e5, mais n’ont pas encore engagé les pions centraux.",
-          "6": "Les Blancs poussent le coin en d5. Il entrave votre espace, mais vous donne une chaîne fixe à attaquer plus tard.",
-          "8": "Les Blancs recapturent avec le pion c. Le coin est fort, mais l’aile dame n’a plus de bouclier de pions.",
-          "10": "Les Blancs développent et soutiennent le centre, mais placent une pièce sur la longue diagonale que votre fou convoite.",
-          "12": "Les Blancs développent activement et surveillent d6, mais laissent l’aile dame et choisissent une cible pour vos cavaliers.",
-          "14": "Les Blancs choisissent une coque solide e3. Elle est sûre, mais n’utilise pas la case e4 que la Benoni donne souvent aux Blancs.",
-          "16": "Les Blancs préparent le roque et gardent la structure compacte ; votre réponse est toujours …a6, parce que la rupture compte plus que la hâte.",
-          "18": "Les Blancs retiennent …b5 avec a4. C’est logique, mais le pion lui-même devient un crochet.",
-          "20": "Les Blancs sécurisent le roi et connectent les tours, pendant que la question centrale reste sans réponse.",
-          "22": "Les Blancs reprennent en f3 avec le fou. Le clouage a disparu, mais la paire de fous aussi.",
-          "24": "Les Blancs poussent a5 pour tuer …b5 pour toujours. Dans la Benoni, « pour toujours » signifie souvent que la rupture arrive avec une force supplémentaire.",
-          "26": "Les Blancs prennent en passant et retirent le pion b, mais abandonnent le pion a et ouvrent la colonne que voulait votre dame."
-        },
-        "2": {
-          "0": "Les Blancs prennent le centre et invitent une cible fixe ; votre réponse de cavalier reste souple.",
-          "2": "Les Blancs gagnent de l’espace à la dame et contrôlent d5, mais le pion c peut devenir le pion même que vous échangerez.",
-          "4": "Les Blancs développent naturellement et gardent e5, mais n’ont pas encore engagé les pions centraux.",
-          "6": "Les Blancs poussent le coin en d5. Il entrave votre espace, mais vous donne une chaîne fixe à attaquer plus tard.",
-          "8": "Les Blancs recapturent avec le pion c. Le coin est fort, mais l’aile dame n’a plus de bouclier de pions.",
-          "10": "Les Blancs développent et soutiennent le centre, mais placent une pièce sur la longue diagonale que votre fou convoite.",
-          "12": "Les Blancs développent activement et surveillent d6, mais laissent l’aile dame et choisissent une cible pour vos cavaliers.",
-          "14": "Les Blancs choisissent une coque solide e3. Elle est sûre, mais n’utilise pas la case e4 que la Benoni donne souvent aux Blancs.",
-          "16": "Les Blancs préparent le roque et gardent la structure compacte ; votre réponse est toujours …a6, parce que la rupture compte plus que la hâte.",
-          "18": "Les Blancs retiennent …b5 avec a4. C’est logique, mais le pion lui-même devient un crochet.",
-          "20": "Les Blancs sécurisent le roi et connectent les tours, pendant que la question centrale reste sans réponse.",
-          "22": "Les Blancs reprennent en f3 avec le fou. Le clouage a disparu, mais la paire de fous aussi.",
-          "24": "Les Blancs poussent a5 pour tuer …b5 pour toujours. Dans la Benoni, « pour toujours » signifie souvent que la rupture arrive avec une force supplémentaire.",
-          "26": "Les Blancs prennent en passant et retirent le pion b, mais abandonnent le pion a et ouvrent la colonne que voulait votre dame."
-        },
-        "3": {
-          "0": "Les Blancs revendiquent le centre et attendent votre structure ; la réponse du cavalier garde chaque option Benoni ouverte.",
-          "2": "Les Blancs prennent l’espace à la dame avec c4, mais le pion c est exactement ce que votre échange …e6 peut retirer.",
-          "4": "Les Blancs développent avant de s’engager. Votre …c5 pose la question centrale immédiatement.",
-          "6": "Les Blancs acceptent le défi et fixent le coin. L’espace n’est permanent que si vous ne le minez jamais.",
-          "8": "Les Blancs recapturent et gardent le large pion en d5, mais n’ont plus de pion c pour boucler l’aile dame.",
-          "10": "Les Blancs construisent le grand centre e4-d5. Il est puissant, et aussi une paire de cibles fixes.",
-          "12": "Les Blancs développent derrière le centre et soutiennent les deux pions, mais ont encore besoin de temps pour se coordonner.",
-          "14": "Les Blancs développent le fou roi sans rien forcer. Votre coque fianchetto reste intacte.",
-          "16": "Les Blancs roquent dans la structure classique. Maintenant le coup de tour …Te8 est la réponse centrale.",
-          "18": "Les Blancs redirigent le cavalier vers c4, essayant de transformer l’espace en pression de pièces.",
-          "20": "Les Blancs retiennent …b5 avec a4. Votre préparation compte toujours parce qu’elle fixe l’attention des Blancs.",
-          "22": "Les Blancs dépensent h3 à empêcher les clouages et les sauts de cavalier, mais n’avancent pas le plan central.",
-          "24": "Les Blancs occupent c4 et visent d6. Le cavalier est actif, mais e4 tombe maintenant sous votre cavalier."
-        },
-        "4": {
-          "0": "Les Blancs revendiquent le centre et attendent votre structure ; la réponse du cavalier garde chaque option Benoni ouverte.",
-          "2": "Les Blancs prennent l’espace à la dame avec c4, mais le pion c est exactement ce que votre échange …e6 peut retirer.",
-          "4": "Les Blancs développent avant de s’engager. Votre …c5 pose la question centrale immédiatement.",
-          "6": "Les Blancs acceptent le défi et fixent le coin. L’espace n’est permanent que si vous ne le minez jamais.",
-          "8": "Les Blancs recapturent et gardent le large pion en d5, mais n’ont plus de pion c pour boucler l’aile dame.",
-          "10": "Les Blancs construisent le grand centre e4-d5. Il est puissant, et aussi une paire de cibles fixes.",
-          "12": "Les Blancs développent derrière le centre et soutiennent les deux pions, mais ont encore besoin de temps pour se coordonner.",
-          "14": "Les Blancs développent le fou roi sans rien forcer. Votre coque fianchetto reste intacte.",
-          "16": "Les Blancs roquent dans la structure classique. Maintenant le coup de tour …Te8 est la réponse centrale.",
-          "18": "Les Blancs redirigent le cavalier vers c4, essayant de transformer l’espace en pression de pièces.",
-          "20": "Les Blancs retiennent …b5 avec a4. Votre préparation compte toujours parce qu’elle fixe l’attention des Blancs.",
-          "22": "Les Blancs dépensent h3 à empêcher les clouages et les sauts de cavalier, mais n’avancent pas le plan central.",
-          "24": "Les Blancs occupent c4 et visent d6. Le cavalier est actif, mais e4 tombe maintenant sous votre cavalier."
-        },
-        "5": {
-          "0": "Les Blancs prennent le centre et attendent votre réponse ; le cavalier garde l’ouverture souple.",
-          "2": "Les Blancs revendiquent l’espace à la dame, mais le pion c peut devenir une cible si le centre s’ouvre.",
-          "4": "Les Blancs développent et surveillent e5, mais doivent encore décider quoi faire contre …c5.",
-          "6": "Les Blancs capturent en c5 et relâchent la tension Benoni. Cela évite le coin, mais vous donne un développement gratuit.",
-          "8": "Les Blancs développent une pièce et occupent un avant-poste central, mais ne peuvent pas recréer le coin d5.",
-          "10": "Les Blancs choisissent une coque calme e3. Votre réponse n’est pas la passivité ; c’est …d5.",
-          "12": "Les Blancs préparent le roque et gardent le centre fluide, mais vous concèdent du temps pour développer avec pression.",
-          "14": "Les Blancs roquent avant de résoudre le centre. Vous utilisez le tempo pour …a6 et une assurance à la dame.",
-          "16": "Les Blancs fianchettent le fou de dame et relâchent la longue diagonale ; votre retraite de fou garde les deux camps souples.",
-          "18": "Les Blancs échangent enfin en d5. La tension disparaît et l’activité des pièces devient la vraie bataille.",
-          "20": "Les Blancs terminent le fianchetto à la dame et visent e5, mais votre développement est déjà harmonieux."
-        }
-      }
+ "lessons": {
+  "benoni-setup": {
+   "title": "Construisez la Benoni Moderne dès le premier coup",
+   "intro": "Ne mémorisez pas un mur de théorie Benoni. Construisez la structure du coin à la main, puis répétez-la contre les ordres de coups centraux et de relâchement de tension des Blancs.",
+   "steps": [
+    "Identité Benoni : la pointe d5 blanche, ta contre-attaque. Carapace …d6/…g6, plan …b5.",
+    "Jouez la structure Benoni complète contre la structure solide Ff4-e3 : suivez les flèches et les raisons.",
+    "Maintenant reconstruisez-la de mémoire. Même coin, même rupture, sans flèches.",
+    "Les Blancs construisent le large centre e4. Suivez les flèches : pressez-le avant d’attaquer avec des pions.",
+    "Rappelez-vous l’ordre e4 du premier coup au saut …Ce5.",
+    "Les Blancs relâchent la tension avec dxc5. Rappelez-vous comment les Noirs changent de caractère sans changer de principes.",
+    "Trois choix blancs, une discipline : miner, presser ou occuper."
+   ],
+   "why": {},
+   "notes": {
+    "1": {
+     "1": "Développez le cavalier et combattez pour e4 avant de révéler quelle structure centrale vous voulez.",
+     "3": "Offrez la transaction Benoni. Si les Blancs avancent, votre pion e s’échangera contre le pion c.",
+     "5": "Défiez d4 avant que les Blancs ne puissent construire un centre tranquille derrière. C’est l’engagement Benoni.",
+     "7": "Prenez en d5. Vous acceptez moins d’espace, mais la masse de pions a7-b7-c5 devient votre contre-jeu.",
+     "9": "Plantez le petit coin en d6. Il retient e5 et garde la position fermée pendant que vous vous organisez.",
+     "11": "Préparez le fianchetto. Le fou Benoni appartient à la longue diagonale, pas derrière une défense passive.",
+     "13": "Le fou atteint g7. Il garde le roi maintenant et pressera le centre quand les cavaliers bougeront.",
+     "15": "Roquez avant de toucher l’aile dame. Le contre-jeu Benoni n’excuse jamais un roi lâche.",
+     "17": "Jouez …a6 comme un ressort chargé. Vous préparez …b5, vous ne défendez pas simplement une case.",
+     "19": "Clouez le cavalier avec …Fg4. Le fou vise e2 et relâche l’emprise des Blancs sur e4.",
+     "21": "Échangez en f3. Le clouage disparaît, mais la paire de fous blancs aussi.",
+     "23": "Placez la tour en e8. Même contre e3, les colonnes centrales comptent, car les Blancs peuvent ensuite construire e4-e5.",
+     "25": "Frappez avec …b5 maintenant. Le pion a5 des Blancs a créé un crochet en passant et la colonne b s’ouvrira.",
+     "27": "Reprenez avec la dame. La rupture de pions est devenue activité de dame sur la colonne b ouverte."
     },
-    "benoni-plans": {
-      "title": "Contre-jeu Benoni : les ruptures avant la beauté",
-      "intro": "La Benoni n’égalise pas en restant assise. Apprenez comment le levier …b5, les redirections du cavalier et le fou du fianchetto transforment l’espace des Blancs en cibles.",
-      "steps": [
-        "Pointe fixe, majorité vivante : tes pions a7/b7/c5 poseront les questions.",
-        "Redirige Cf6 vers la rupture b5.",
-        "Ouvre grand : …b5 !",
-        "Prenez le pion central : …Cxe4 !",
-        "Prends le centre : …d5 !",
-        "Centre pris : …d5 termine l’histoire de la pointe."
-      ],
-      "why": {
-        "1": "…Ce8 puis …b6. Le pion prépare la rupture …b5 pendant que le cavalier vise c4 et d5.",
-        "2": "…b5 ! utilise le crochet en passant. axb6 est forcé ; …Cxb6 reprend avec le cavalier sur la colonne b ouverte, majorité intacte.",
-        "3": "…Cxe4 ! gagne le pion central et plante le cavalier au cœur du large centre blanc. L’espace riposte par la pression des pièces.",
-        "4": "…d5 ! est le bon changement de caractère. Quand les Blancs abandonnent le coin d5, les Noirs utilisent le développement gratuit et l’espace central au lieu de s’accrocher aux structures …d6."
-      },
-      "notes": {},
-      "theirNotes": {}
+    "2": {
+     "1": "Développez le cavalier et combattez pour e4 avant de révéler quelle structure centrale vous voulez.",
+     "3": "Offrez la transaction Benoni. Si les Blancs avancent, votre pion e s’échangera contre le pion c.",
+     "5": "Défiez d4 avant que les Blancs ne puissent construire un centre tranquille derrière. C’est l’engagement Benoni.",
+     "7": "Prenez en d5. Vous acceptez moins d’espace, mais la masse de pions a7-b7-c5 devient votre contre-jeu.",
+     "9": "Plantez le petit coin en d6. Il retient e5 et garde la position fermée pendant que vous vous organisez.",
+     "11": "Préparez le fianchetto. Le fou Benoni appartient à la longue diagonale, pas derrière une défense passive.",
+     "13": "Le fou atteint g7. Il garde le roi maintenant et pressera le centre quand les cavaliers bougeront.",
+     "15": "Roquez avant de toucher l’aile dame. Le contre-jeu Benoni n’excuse jamais un roi lâche.",
+     "17": "Jouez …a6 comme un ressort chargé. Vous préparez …b5, vous ne défendez pas simplement une case.",
+     "19": "Clouez le cavalier avec …Fg4. Le fou vise e2 et relâche l’emprise des Blancs sur e4.",
+     "21": "Échangez en f3. Le clouage disparaît, mais la paire de fous blancs aussi.",
+     "23": "Placez la tour en e8. Même contre e3, les colonnes centrales comptent, car les Blancs peuvent ensuite construire e4-e5.",
+     "25": "Frappez avec …b5 maintenant. Le pion a5 des Blancs a créé un crochet en passant et la colonne b s’ouvrira.",
+     "27": "Reprenez avec la dame. La rupture de pions est devenue activité de dame sur la colonne b ouverte."
     },
-    "benoni-traps": {
-      "title": "Punissez la cupidité Benoni et le pilote automatique",
-      "intro": "Les positions Benoni punissent les coups routiniers. Ces tactiques montrent ce qui arrive quand les Blancs saisissent le mauvais pion, bottent le mauvais fou ou poussent e5 avant que le centre ne soit prêt.",
-      "steps": [
-        "…a6 garde b5 en secret : que Fd3 « voie » la case de rupture ne change rien.",
-        "…b5 ! Encaisse le fou cupide.",
-        "Frappe le centre, liquide mieux.",
-        "…Fb4 ! n’est aucune offense.",
-        "…Fb4 tranquille : b4 n’attaque rien de réel."
-      ],
-      "why": {
-        "1": "…b5 ! est le levier Benoni. Fxb5 perd le fou sur …axb5 parce que le pion a6 était le défenseur caché ; sans la capture, les Noirs gagnent simplement de l’espace à la dame.",
-        "2": "…Cxd5 ! enlève l’autre pion central. Si les Blancs gagnent le cavalier avec la dame, l’échange de dames suit et …Fxe5 encaisse le cavalier abandonné : le centre est devenu des cases vides.",
-        "3": "…Fxb4 ! prend simplement le pion surétendu. Les Blancs peuvent chasser le fou plus tard, mais un pion est un pion ; les Noirs roquent et l’incursion prématurée à la dame n’a créé que des faiblesses."
-      },
-      "notes": {},
-      "theirNotes": {}
+    "3": {
+     "1": "Commencez avec le cavalier souple. La Benoni commence par combattre e4 sans engager le centre.",
+     "3": "Utilisez …e6 pour inviter le coin. Vous êtes prêt à l’échanger plutôt que de suffoquer derrière.",
+     "5": "Frappez avec …c5. La Benoni est un contre-coup, pas une file passive de coups de développement.",
+     "7": "Échangez en d5. Le pion c disparaît de l’aile dame des Blancs et votre majorité commence à compter.",
+     "9": "Fermez le coin avec …d6. Vous gardez e5 sous contrôle avant l’arrivée du pion e des Blancs.",
+     "11": "Fianchettez quand même. Le fou est à la fois le bouclier du roi et la future pièce de pression centrale.",
+     "13": "Complétez la coque des cases sombres. Les Blancs ont e4 et d5 ; vous avez un jeu de pièces autour d’eux.",
+     "15": "Roquez avant que le centre ne devienne tranchant. Dans les lignes e4, le chronométrage est tout.",
+     "17": "La tour appartient à e8 contre e4. D’abord la pression, ensuite la tempête de pions.",
+     "19": "Préparez …b5 avec …a6. Même quand les Blancs la retiennent, la menace façonne leurs pièces.",
+     "21": "Développez le cavalier en d7. Il se dirige vers e5, la case que votre pion e échangé a libérée.",
+     "23": "Chargez la colonne b. …Tb8 n’est pas lent ; c’est la seconde moitié du ressort …a6.",
+     "25": "Prenez en e4 ! Le cavalier gagne le pion central et attaque c3 et c5."
+    },
+    "4": {
+     "1": "Commencez avec le cavalier souple. La Benoni commence par combattre e4 sans engager le centre.",
+     "3": "Utilisez …e6 pour inviter le coin. Vous êtes prêt à l’échanger plutôt que de suffoquer derrière.",
+     "5": "Frappez avec …c5. La Benoni est un contre-coup, pas une file passive de coups de développement.",
+     "7": "Échangez en d5. Le pion c disparaît de l’aile dame des Blancs et votre majorité commence à compter.",
+     "9": "Fermez le coin avec …d6. Vous gardez e5 sous contrôle avant l’arrivée du pion e des Blancs.",
+     "11": "Fianchettez quand même. Le fou est à la fois le bouclier du roi et la future pièce de pression centrale.",
+     "13": "Complétez la coque des cases sombres. Les Blancs ont e4 et d5 ; vous avez un jeu de pièces autour d’eux.",
+     "15": "Roquez avant que le centre ne devienne tranchant. Dans les lignes e4, le chronométrage est tout.",
+     "17": "La tour appartient à e8 contre e4. D’abord la pression, ensuite la tempête de pions.",
+     "19": "Préparez …b5 avec …a6. Même quand les Blancs la retiennent, la menace façonne leurs pièces.",
+     "21": "Développez le cavalier en d7. Il se dirige vers e5, la case que votre pion e échangé a libérée.",
+     "23": "Chargez la colonne b. …Tb8 n’est pas lent ; c’est la seconde moitié du ressort …a6.",
+     "25": "Prenez en e4 ! Le cavalier gagne le pion central et attaque c3 et c5."
+    },
+    "5": {
+     "1": "Développez le cavalier d’abord. Même quand les Blancs esquivent la Benoni, votre ouverture n’a pas besoin de paniquer.",
+     "3": "Gardez la structure souple …e6. Elle peut devenir une Benoni ou un centre ouvert, selon les Blancs.",
+     "5": "Défiez d4 avec …c5. Si les Blancs capturent, la position change de caractère ; vos principes non.",
+     "7": "Recapturez avec le fou. Le développement avec activité est la punition pour avoir relâché la tension.",
+     "9": "Roquez immédiatement. Le centre peut s’ouvrir maintenant, donc la sécurité du roi devient plus importante, pas moins.",
+     "11": "Utilisez …d5. Si les Blancs ne veulent pas garder un coin, prenez votre part du centre.",
+     "13": "Développez avec pression. Le cavalier vise d4 et e5 au lieu de rester derrière les pions.",
+     "15": "Jouez …a6 comme assurance. Il arrête Cb5 et garde l’expansion à la dame disponible.",
+     "17": "Gardez le fou souple en e7. Vous ne reculez pas passivement ; vous choisissez la bonne diagonale.",
+     "19": "Recapturez vers le centre. Un pion isolé est acceptable quand vos pièces sont actives.",
+     "21": "Développez le dernier fou avec un but. d5 n’est une force que tant que vos pièces le protègent et l’utilisent."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "0": "Les Blancs prennent le centre et invitent une cible fixe ; votre réponse de cavalier reste souple.",
+     "2": "Les Blancs gagnent de l’espace à la dame et contrôlent d5, mais le pion c peut devenir le pion même que vous échangerez.",
+     "4": "Les Blancs développent naturellement et gardent e5, mais n’ont pas encore engagé les pions centraux.",
+     "6": "Les Blancs poussent le coin en d5. Il entrave votre espace, mais vous donne une chaîne fixe à attaquer plus tard.",
+     "8": "Les Blancs recapturent avec le pion c. Le coin est fort, mais l’aile dame n’a plus de bouclier de pions.",
+     "10": "Les Blancs développent et soutiennent le centre, mais placent une pièce sur la longue diagonale que votre fou convoite.",
+     "12": "Les Blancs développent activement et surveillent d6, mais laissent l’aile dame et choisissent une cible pour vos cavaliers.",
+     "14": "Les Blancs choisissent une coque solide e3. Elle est sûre, mais n’utilise pas la case e4 que la Benoni donne souvent aux Blancs.",
+     "16": "Les Blancs préparent le roque et gardent la structure compacte ; votre réponse est toujours …a6, parce que la rupture compte plus que la hâte.",
+     "18": "Les Blancs retiennent …b5 avec a4. C’est logique, mais le pion lui-même devient un crochet.",
+     "20": "Les Blancs sécurisent le roi et connectent les tours, pendant que la question centrale reste sans réponse.",
+     "22": "Les Blancs reprennent en f3 avec le fou. Le clouage a disparu, mais la paire de fous aussi.",
+     "24": "Les Blancs poussent a5 pour tuer …b5 pour toujours. Dans la Benoni, « pour toujours » signifie souvent que la rupture arrive avec une force supplémentaire.",
+     "26": "Les Blancs prennent en passant et retirent le pion b, mais abandonnent le pion a et ouvrent la colonne que voulait votre dame."
+    },
+    "2": {
+     "0": "Les Blancs prennent le centre et invitent une cible fixe ; votre réponse de cavalier reste souple.",
+     "2": "Les Blancs gagnent de l’espace à la dame et contrôlent d5, mais le pion c peut devenir le pion même que vous échangerez.",
+     "4": "Les Blancs développent naturellement et gardent e5, mais n’ont pas encore engagé les pions centraux.",
+     "6": "Les Blancs poussent le coin en d5. Il entrave votre espace, mais vous donne une chaîne fixe à attaquer plus tard.",
+     "8": "Les Blancs recapturent avec le pion c. Le coin est fort, mais l’aile dame n’a plus de bouclier de pions.",
+     "10": "Les Blancs développent et soutiennent le centre, mais placent une pièce sur la longue diagonale que votre fou convoite.",
+     "12": "Les Blancs développent activement et surveillent d6, mais laissent l’aile dame et choisissent une cible pour vos cavaliers.",
+     "14": "Les Blancs choisissent une coque solide e3. Elle est sûre, mais n’utilise pas la case e4 que la Benoni donne souvent aux Blancs.",
+     "16": "Les Blancs préparent le roque et gardent la structure compacte ; votre réponse est toujours …a6, parce que la rupture compte plus que la hâte.",
+     "18": "Les Blancs retiennent …b5 avec a4. C’est logique, mais le pion lui-même devient un crochet.",
+     "20": "Les Blancs sécurisent le roi et connectent les tours, pendant que la question centrale reste sans réponse.",
+     "22": "Les Blancs reprennent en f3 avec le fou. Le clouage a disparu, mais la paire de fous aussi.",
+     "24": "Les Blancs poussent a5 pour tuer …b5 pour toujours. Dans la Benoni, « pour toujours » signifie souvent que la rupture arrive avec une force supplémentaire.",
+     "26": "Les Blancs prennent en passant et retirent le pion b, mais abandonnent le pion a et ouvrent la colonne que voulait votre dame."
+    },
+    "3": {
+     "0": "Les Blancs revendiquent le centre et attendent votre structure ; la réponse du cavalier garde chaque option Benoni ouverte.",
+     "2": "Les Blancs prennent l’espace à la dame avec c4, mais le pion c est exactement ce que votre échange …e6 peut retirer.",
+     "4": "Les Blancs développent avant de s’engager. Votre …c5 pose la question centrale immédiatement.",
+     "6": "Les Blancs acceptent le défi et fixent le coin. L’espace n’est permanent que si vous ne le minez jamais.",
+     "8": "Les Blancs recapturent et gardent le large pion en d5, mais n’ont plus de pion c pour boucler l’aile dame.",
+     "10": "Les Blancs construisent le grand centre e4-d5. Il est puissant, et aussi une paire de cibles fixes.",
+     "12": "Les Blancs développent derrière le centre et soutiennent les deux pions, mais ont encore besoin de temps pour se coordonner.",
+     "14": "Les Blancs développent le fou roi sans rien forcer. Votre coque fianchetto reste intacte.",
+     "16": "Les Blancs roquent dans la structure classique. Maintenant le coup de tour …Te8 est la réponse centrale.",
+     "18": "Les Blancs redirigent le cavalier vers c4, essayant de transformer l’espace en pression de pièces.",
+     "20": "Les Blancs retiennent …b5 avec a4. Votre préparation compte toujours parce qu’elle fixe l’attention des Blancs.",
+     "22": "Les Blancs dépensent h3 à empêcher les clouages et les sauts de cavalier, mais n’avancent pas le plan central.",
+     "24": "Les Blancs occupent c4 et visent d6. Le cavalier est actif, mais e4 tombe maintenant sous votre cavalier."
+    },
+    "4": {
+     "0": "Les Blancs revendiquent le centre et attendent votre structure ; la réponse du cavalier garde chaque option Benoni ouverte.",
+     "2": "Les Blancs prennent l’espace à la dame avec c4, mais le pion c est exactement ce que votre échange …e6 peut retirer.",
+     "4": "Les Blancs développent avant de s’engager. Votre …c5 pose la question centrale immédiatement.",
+     "6": "Les Blancs acceptent le défi et fixent le coin. L’espace n’est permanent que si vous ne le minez jamais.",
+     "8": "Les Blancs recapturent et gardent le large pion en d5, mais n’ont plus de pion c pour boucler l’aile dame.",
+     "10": "Les Blancs construisent le grand centre e4-d5. Il est puissant, et aussi une paire de cibles fixes.",
+     "12": "Les Blancs développent derrière le centre et soutiennent les deux pions, mais ont encore besoin de temps pour se coordonner.",
+     "14": "Les Blancs développent le fou roi sans rien forcer. Votre coque fianchetto reste intacte.",
+     "16": "Les Blancs roquent dans la structure classique. Maintenant le coup de tour …Te8 est la réponse centrale.",
+     "18": "Les Blancs redirigent le cavalier vers c4, essayant de transformer l’espace en pression de pièces.",
+     "20": "Les Blancs retiennent …b5 avec a4. Votre préparation compte toujours parce qu’elle fixe l’attention des Blancs.",
+     "22": "Les Blancs dépensent h3 à empêcher les clouages et les sauts de cavalier, mais n’avancent pas le plan central.",
+     "24": "Les Blancs occupent c4 et visent d6. Le cavalier est actif, mais e4 tombe maintenant sous votre cavalier."
+    },
+    "5": {
+     "0": "Les Blancs prennent le centre et attendent votre réponse ; le cavalier garde l’ouverture souple.",
+     "2": "Les Blancs revendiquent l’espace à la dame, mais le pion c peut devenir une cible si le centre s’ouvre.",
+     "4": "Les Blancs développent et surveillent e5, mais doivent encore décider quoi faire contre …c5.",
+     "6": "Les Blancs capturent en c5 et relâchent la tension Benoni. Cela évite le coin, mais vous donne un développement gratuit.",
+     "8": "Les Blancs développent une pièce et occupent un avant-poste central, mais ne peuvent pas recréer le coin d5.",
+     "10": "Les Blancs choisissent une coque calme e3. Votre réponse n’est pas la passivité ; c’est …d5.",
+     "12": "Les Blancs préparent le roque et gardent le centre fluide, mais vous concèdent du temps pour développer avec pression.",
+     "14": "Les Blancs roquent avant de résoudre le centre. Vous utilisez le tempo pour …a6 et une assurance à la dame.",
+     "16": "Les Blancs fianchettent le fou de dame et relâchent la longue diagonale ; votre retraite de fou garde les deux camps souples.",
+     "18": "Les Blancs échangent enfin en d5. La tension disparaît et l’activité des pièces devient la vraie bataille.",
+     "20": "Les Blancs terminent le fianchetto à la dame et visent e5, mais votre développement est déjà harmonieux."
+    }
+   }
   },
-  "systems": {
-    "benoni": {
-      "name": "Benoni Moderne",
-      "tagline": "Donnez le coin aux Blancs, puis rompez avec …b5 et la pression des cases sombres"
-    }
+  "benoni-plans": {
+   "title": "Contre-jeu Benoni : les ruptures avant la beauté",
+   "intro": "La Benoni n’égalise pas en restant assise. Apprenez comment le levier …b5, les redirections du cavalier et le fou du fianchetto transforment l’espace des Blancs en cibles.",
+   "steps": [
+    "Pointe fixe, majorité vivante : tes pions a7/b7/c5 poseront les questions.",
+    "Redirige Cf6 vers la rupture b5.",
+    "用杠杆撬开——吃过路兵的钩子迫使吃子。",
+    "吃掉中路兵，把马深种进去。",
+    "主张中路，别死守旧结构。",
+    "Centre pris : …d5 termine l’histoire de la pointe."
+   ],
+   "why": {
+    "1": "…Ce8 puis …b6. Le pion prépare la rupture …b5 pendant que le cavalier vise c4 et d5.",
+    "2": "…b5 ! utilise le crochet en passant. axb6 est forcé ; …Cxb6 reprend avec le cavalier sur la colonne b ouverte, majorité intacte.",
+    "3": "…Cxe4 ! gagne le pion central et plante le cavalier au cœur du large centre blanc. L’espace riposte par la pression des pièces.",
+    "4": "…d5 ! est le bon changement de caractère. Quand les Blancs abandonnent le coin d5, les Noirs utilisent le développement gratuit et l’espace central au lieu de s’accrocher aux structures …d6."
+   },
+   "notes": {},
+   "theirNotes": {}
+  },
+  "benoni-traps": {
+   "title": "Punissez la cupidité Benoni et le pilote automatique",
+   "intro": "Les positions Benoni punissent les coups routiniers. Ces tactiques montrent ce qui arrive quand les Blancs saisissent le mauvais pion, bottent le mauvais fou ou poussent e5 avant que le centre ne soit prêt.",
+   "steps": [
+    "安静的兵在暗中守着突破格——看见它并不改变什么。",
+    "用杠杆突破——吃掉贪嘴的那个象。",
+    "Frappe le centre, liquide mieux.",
+    "没什么冒犯——直接吃掉伸过头的兵。",
+    "…Fb4 tranquille : b4 n’attaque rien de réel."
+   ],
+   "why": {
+    "1": "…b5 ! est le levier Benoni. Fxb5 perd le fou sur …axb5 parce que le pion a6 était le défenseur caché ; sans la capture, les Noirs gagnent simplement de l’espace à la dame.",
+    "2": "…Cxd5 ! enlève l’autre pion central. Si les Blancs gagnent le cavalier avec la dame, l’échange de dames suit et …Fxe5 encaisse le cavalier abandonné : le centre est devenu des cases vides.",
+    "3": "…Fxb4 ! prend simplement le pion surétendu. Les Blancs peuvent chasser le fou plus tard, mais un pion est un pion ; les Noirs roquent et l’incursion prématurée à la dame n’a créé que des faiblesses."
+   },
+   "notes": {},
+   "theirNotes": {}
   }
+ },
+ "systems": {
+  "benoni": {
+   "name": "Benoni Moderne",
+   "tagline": "Donnez le coin aux Blancs, puis rompez avec …b5 et la pression des cases sombres"
+  }
+ }
 }

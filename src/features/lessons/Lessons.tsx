@@ -11,7 +11,7 @@ import { EXAM_PASS, dueCount, liveStreak, loadMemory, type Streak } from './prac
 import { levelOf, xpTotal } from '../xp'
 import { ROAD, STAGE_GLYPHS, evolutionOf, placementFloor, type PawnStyle } from '../evolution/evolution'
 import { repairLessonCompletions } from './completion'
-import { LESSON_MISTAKES_PREFIX, MISS_PREFIX, hasDrill, partAvailable } from './systems/drill'
+import { DRILL_DONE_PREFIX, LESSON_MISTAKES_PREFIX, MISS_PREFIX, hasDrill, partAvailable, repairDrillCompletions } from './systems/drill'
 
 const FAMILIES: SystemInfo['family'][] = ['white-d4', 'white-e4', 'white-flank', 'vs-e4', 'vs-d4', 'beat']
 import { db, kvGet, kvSet } from '../../db/db'
@@ -25,7 +25,7 @@ export default function Lessons() {
   // rows written before closing recaps stopped being a completion gate are repaired here, where
   // the lesson data is already loaded; liveQuery repaints the check marks as the repair lands
   useEffect(() => {
-    void repairLessonCompletions()
+    void Promise.all([repairLessonCompletions(), repairDrillCompletions()])
   }, [])
   const lang = useSettings((s) => s.lang)
   const progress = useLiveQuery(() => db.lessonProgress.filter((p) => !p.deleted).toArray(), [])
@@ -39,13 +39,14 @@ export default function Lessons() {
   const drillMisses = (system: string) => waiting?.get(MISS_PREFIX + system) ?? 0
   // the memory layer: reviews due today, the learning streak, each system's best exam score
   const memo = useLiveQuery(async () => {
-    const [memory, streak, exams] = await Promise.all([
+    const [memory, streak, exams, drillDoneRows] = await Promise.all([
       loadMemory(),
       db.kv.get('learnStreak'),
       db.kv.filter((r) => r.id.startsWith('examBest:')).toArray(),
+      db.kv.filter((r) => r.id.startsWith(DRILL_DONE_PREFIX) && !r.deleted).toArray(),
     ])
     const due = dueCount(memory)
-    return { due, streak: liveStreak((streak?.value as Streak | undefined) ?? { last: '', count: 0, best: 0 }), exams: new Map(exams.map((r) => [r.id.slice('examBest:'.length), r.value as number])) }
+    return { due, streak: liveStreak((streak?.value as Streak | undefined) ?? { last: '', count: 0, best: 0 }), exams: new Map(exams.map((r) => [r.id.slice('examBest:'.length), r.value as number])), drillDone: new Set(drillDoneRows.map((r) => r.id.slice(DRILL_DONE_PREFIX.length))) }
   }, [])
   const pawnStyle = useLiveQuery(() => kvGet<PawnStyle>('pawnStyle', {}), [])
   const [roadOpen, setRoadOpen] = useState(false)
@@ -229,15 +230,25 @@ export default function Lessons() {
                                     <span className="text-xs font-bold text-fg-3">{t('lessons.drill.title')}</span>
                                     {(['1', '2', 'full'] as const)
                                       .filter((part) => partAvailable(sys.id, part))
-                                      .map((part) => (
-                                        <Link
-                                          key={part}
-                                          to={`/openings/trainer/${sys.side}?system=${sys.id}&part=${part}`}
-                                          className="flex min-h-9 items-center rounded-ui border border-line px-2.5 text-xs font-bold text-fg-2 transition-colors duration-150 hover:bg-raise"
-                                        >
-                                          {t(`lessons.drill.chip.${part}`)}
-                                        </Link>
-                                      ))}
+                                      .map((part) => {
+                                        const donePart =
+                                          part === 'full'
+                                            ? memo?.drillDone.has(`${sys.id}:full`) || (memo?.drillDone.has(`${sys.id}:1`) && memo?.drillDone.has(`${sys.id}:2`))
+                                            : memo?.drillDone.has(`${sys.id}:${part}`)
+                                        return (
+                                          <Link
+                                            key={part}
+                                            to={`/openings/trainer/${sys.side}?system=${sys.id}&part=${part}`}
+                                            className={donePart ? 'flex min-h-9 items-center gap-1 rounded-ui border border-success-strong bg-success-strong/15 px-2.5 text-xs font-bold text-fg transition-colors duration-150 hover:bg-raise' : 'flex min-h-9 items-center rounded-ui border border-line px-2.5 text-xs font-bold text-fg-2 transition-colors duration-150 hover:bg-raise'}
+                                            title={donePart ? t('lessons.completed') : undefined}
+                                            aria-label={donePart ? `${t(`lessons.drill.chip.${part}`)} — ${t('lessons.completed')}` : undefined}
+                                            data-testid={`drill-${sys.id}-${part}`}
+                                          >
+                                            {donePart && <CheckCircle size={14} weight="fill" className="shrink-0 text-accent" />}
+                                            {t(`lessons.drill.chip.${part}`)}
+                                          </Link>
+                                        )
+                                      })}
                                     {drillMisses(sys.id) > 0 && (
                                       <Link
                                         to={`/openings/trainer/${sys.side}?system=${sys.id}&part=mistakes`}

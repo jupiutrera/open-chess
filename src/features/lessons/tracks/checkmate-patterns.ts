@@ -228,7 +228,7 @@ export const CHECKMATE_PATTERNS: Lesson[] = [
         'rnbq1rk1/2p2pp1/p5P1/1p1pb2Q/3P4/4B3/PPP2P1P/R3K2R w KQ - 0 15', // Lichess 1DBUk
         ['d6', 'e5'],
         'Qh7#',
-        l('White to move: g6-pawn guards h7.', 'Blancas: el peón de g6 guarda h7.'),
+        l('White to move. A pawn already guards the mating square beside the king — land the queen on it.', 'Blancas. Un peón ya guarda la casilla de mate junto al rey: aterriza la dama en ella.'),
         l('Qh7#: g6 guards queen, own rook pawn block f8 f7. Damiano mate.', 'Dh7#: g6 guarda a la dama y torre y peón propios bloquean f8 y f7. Mate Damiano.'),
         [...arrows('key', 'h5h7'), ...arrows('plan', 'g6h7')],
         marks('weak', 'f8 f7'),
@@ -246,7 +246,7 @@ export const CHECKMATE_PATTERNS: Lesson[] = [
         '5rk1/p5q1/1p4P1/3p4/2pP3Q/2P5/PPr4P/5RK1 w - - 0 27', // Lichess 0m6qa
         ['e8', 'f8'],
         'Rxf8+ Qxf8 Qh7#',
-        l('White to move: remove f8 guard first.', 'Blancas: quita primero al guardián de f8.'),
+        l('White to move. Remove the back-rank guard with check first.', 'Blancas. Primero elimina con jaque al guardián de la última fila.'),
         l('Rxf8+ Qxf8 Qh7#: recapture blocks f8 herself. g6 guards h7.', 'Txf8+ Dxf8 Dh7#: la recaptura bloquea f8. g6 guarda h7.'),
         [...arrows('key', 'f1f8 h4h7'), ...arrows('plan', 'g6h7')],
         marks('weak', 'f8'),
@@ -284,7 +284,7 @@ export const CHECKMATE_PATTERNS: Lesson[] = [
         '3q1r2/6k1/p1r2Np1/1pp1P3/7R/1PP5/P2P2PP/1b5K w - - 0 35', // Lichess 4CSAV
         ['f7', 'g6'],
         'Rh7#',
-        l('White to move: f6-knight already touches h7.', 'Blancas: el caballo de f6 ya toca h7.'),
+        l('White to move. Your knight already guards the mating square — bring the rook to it.', 'Blancas. Tu caballo ya guarda la casilla de mate: trae la torre hasta ella.'),
         l('Rh7#: f6 guards rook, e5 guards knight. g6 f8 are own pieces.', 'Th7#: f6 guarda la torre y e5 al caballo. g6 y f8 son sus piezas.'),
         [...arrows('key', 'h4h7'), ...arrows('plan', 'f6h7 e5f6')],
         marks('weak', 'g6 f8'),
@@ -416,7 +416,7 @@ export const CHECKMATE_PATTERNS: Lesson[] = [
         'r1bq1rk1/p4ppn/2n4p/1pp1pP1N/3pP1Qb/P1PP4/BP4P1/RNB2RK1 w - - 0 15', // Lichess 15Z82
         ['g5', 'h4'],
         'Qxg7#',
-        l('White to move: knight already touches g7.', 'Blancas: tu caballo ya toca g7.'),
+        l('White to move. Your knight already guards the square beside the king — land the queen there.', 'Blancas. Tu caballo ya guarda la casilla junto al rey: aterriza la dama allí.'),
         l('Qxg7#: h5-knight guards queen, own pieces block f8 h7.', 'Dxg7#: el caballo de h5 guarda a la dama y sus piezas bloquean f8 y h7.'),
         [...arrows('key', 'g4g7'), ...arrows('plan', 'h5g7')],
         marks('weak', 'f8 h7'),
@@ -425,7 +425,7 @@ export const CHECKMATE_PATTERNS: Lesson[] = [
         'rnbq1k1r/pp4pp/3bpp2/2ppN2Q/3P1P2/2P5/PP1N1PPP/R3KB1R w KQ - 2 10', // Lichess 2rL0m
         ['e8', 'f8'],
         'Qf7#',
-        l('White to move: e5-knight guards f7.', 'Blancas: el caballo de e5 guarda f7.'),
+        l('White to move. Your knight already guards the square beside the king — mate with the queen there.', 'Blancas. Tu caballo ya guarda la casilla junto al rey: da mate con la dama allí.'),
         l('Qf7#: queen beside king, e5-knight guards her. Mate, not material.', 'Df7#: dama junto al rey y el caballo de e5 la guarda. Mate, no material.'),
         [...arrows('key', 'h5f7'), ...arrows('plan', 'e5f7')],
         marks('key', 'f7'),
@@ -510,7 +510,7 @@ export const CHECKMATE_PATTERNS: Lesson[] = [
         '2R2nk1/5ppp/4p3/1p1pP1Q1/3q4/r6P/3N1PP1/6K1 w - - 0 25', // Lichess 0c15W
         ['b4', 'd4'],
         'Rxf8+ Kxf8 Qd8#',
-        l('White to move: remove f8 guard with check.', 'Blancas: quita al guardián de f8 con jaque.'),
+        l('White to move. Remove the back-rank guard with check.', 'Blancas. Elimina con jaque al guardián de la última fila.'),
         l('Rxf8+ Kxf8 Qd8#: drags king to f8 where queen mates.', 'Txf8+ Txf8 Dd8#: arrastra al rey a f8 donde la dama da mate.'),
         [...arrows('key', 'c8f8 g5d8'), ...arrows('plan', 'd8f8')],
         marks('weak', 'f7 g7'),
@@ -519,7 +519,7 @@ export const CHECKMATE_PATTERNS: Lesson[] = [
         'Q3nk1r/p3ppbp/6p1/B4b2/8/8/q1r1NPPP/3RKB1R w K - 0 19', // Lichess 0X4ES
         ['e6', 'a2'],
         'Qxe8+ Kxe8 Rd8#',
-        l('White to move: remove blocker e8 with check.', 'Blancas: quita el bloqueo en e8 con jaque.'),
+        l('White to move. Remove the blocker on the back rank with check.', 'Blancas. Elimina con jaque al bloqueador de la última fila.'),
         l('Qxe8+ Kxe8 Rd8#: a5-bishop guards d8. Every reply was forced.', 'Dxe8+ Txe8 Td8#: el alfil de a5 guarda d8. Cada respuesta fue forzada.'),
         [...arrows('key', 'a8e8 d1d8'), ...arrows('plan', 'a5d8')],
         marks('key', 'e8'),

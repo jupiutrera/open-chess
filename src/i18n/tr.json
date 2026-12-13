@@ -979,7 +979,19 @@
       "undo": "Geri al"
     },
     "reviewLast": "Son adımı gözden geçir",
-    "lockedHint": "Açmak için önceki yolu bitir"
+    "lockedHint": "Açmak için önceki yolu bitir",
+    "analyse": {
+      "run": "Stockfish ile analiz et",
+      "thinking": "Analiz ediliyor…",
+      "bestLine": "Motorun en iyisi: {move} · {eval}",
+      "line": "Ana hat: {line}",
+      "yours": "Sizin hamleniz {move}: {eval}",
+      "solution": "Çözüm hamlesi {move}: {eval}",
+      "agrees": "Motor onaylıyor: bu hamle en iyisi kadar iyi.",
+      "slight": "Motor bunu en iyi hamleden {delta} daha kötü değerlendiriyor.",
+      "refuted": "Motor bunu çürütüyor: en iyi hamleden {delta} daha kötü.",
+      "failed": "Motor şu anda kullanılamıyor — tekrar deneyin."
+    }
   },
   "analysis": {
     "title": "Analiz tahtası",

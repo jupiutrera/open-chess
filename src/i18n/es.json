@@ -979,7 +979,19 @@
       "undo": "Retírala"
     },
     "reviewLast": "Repasar el último paso",
-    "lockedHint": "Completa el camino anterior para abrirlo"
+    "lockedHint": "Completa el camino anterior para abrirlo",
+    "analyse": {
+      "run": "Analizar con Stockfish",
+      "thinking": "Analizando…",
+      "bestLine": "Mejor del motor: {move} · {eval}",
+      "line": "Línea principal: {line}",
+      "yours": "Tu jugada {move}: {eval}",
+      "solution": "Jugada de la solución {move}: {eval}",
+      "agrees": "El motor coincide: esta jugada es tan buena como la mejor.",
+      "slight": "El motor la valora {delta} peor que la mejor jugada.",
+      "refuted": "El motor la refuta: {delta} peor que la mejor jugada.",
+      "failed": "Motor no disponible ahora; inténtalo de nuevo."
+    }
   },
   "analysis": {
     "title": "Tablero de análisis",

@@ -142,8 +142,8 @@ export const TROMPOWSKY: Lesson[] = [
         fen: after(T_MAIN),
           before: lastMoveOf(T_MAIN),
         text: l(
-          'f3 plus e3 prepares e4: support the break, do not rush it.',
-          'f3 más e3 prepara e4: apoya la ruptura, no la fuerces.',
+          'The small pawn moves prepare the break: support it, do not rush it.',
+          'Los pequeños avances preparan la ruptura: apóyala, no la apresures.',
         ),
         arrows: [...arrows('plan', 'e3e4'), ...arrows('key', 'f3e4')],
         marks: [marks('key', 'e4')[0], marks('key', 'd4')[0]],
@@ -152,7 +152,7 @@ export const TROMPOWSKY: Lesson[] = [
         kind: 'puzzle',
         fen: C4_STRIKE,
           before: C4_STRIKE_LAST,
-        text: l('Strike the fixed centre: c4!', '¡Golpea el centro fijo: c4!'),
+        text: l('Strike the fixed centre — question it while the bishops are uncoordinated.', 'Golpea el centro fijo: cuestionarlo mientras los alfiles están descoordinados.'),
         moves: uci(C4_STRIKE, 'c4'),
         why: l(
           'c4! is the point of the f6 exchange: question d5 while Black’s bishops are uncoordinated. Structural damage only matters if you attack it.',
@@ -165,7 +165,7 @@ export const TROMPOWSKY: Lesson[] = [
         kind: 'puzzle',
         fen: E6_PIN,
           before: E6_PIN_LAST,
-        text: l('Pinned knight: take the centre, e4!', '¡Caballo clavado: toma el centro, e4!'),
+        text: l('Pinned knight — take the centre while the pin lasts.', 'Caballo clavado: toma el centro mientras dura la clavada.'),
         moves: uci(E6_PIN, 'e4'),
         why: l(
           'e4! exploits the pin immediately. The knight attacks the pawn in theory, but capturing it drags Black into the queen-for-piece trap you will see in the tactics level.',
@@ -213,7 +213,7 @@ export const TROMPOWSKY: Lesson[] = [
         kind: 'puzzle',
         fen: QUEEN_GREED,
           before: QUEEN_GREED_LAST,
-        text: l('Step out of check: Ke2!', '¡Sal del jaque: Re2!'),
+        text: l('Step out of check — ignore the bait queen and develop at leisure.', 'Sal del jaque: ignora a la dama cebo y desarróllate con calma.'),
         moves: uci(QUEEN_GREED, 'Ke2'),
         why: l(
           'Ke2! leaves the diagonal and lets the queen sit on c3. Ignore the bait: develop, castle, and hunt the offside queen at leisure.',
@@ -226,7 +226,7 @@ export const TROMPOWSKY: Lesson[] = [
         kind: 'puzzle',
         fen: E5_BLUNDER,
           before: E5_BLUNDER_LAST,
-        text: l('Collect the central pawn: Bxe5!', '¡Recoge el peón central: Axe5!'),
+        text: l('Collect the central pawn — nothing recaptures there.', 'Cobra el peón central: nada recaptura allí.'),
         moves: uci(E5_BLUNDER, 'Bxe5'),
         why: l(
           'Bxe5! wins the pawn: nothing recaptures on e5. That is why Bf4 was active — the exact diagonal punishing careless breaks.',
@@ -239,7 +239,7 @@ export const TROMPOWSKY: Lesson[] = [
         kind: 'puzzle',
         fen: CASTLE_INTO_IT,
           before: CASTLE_INTO_IT_LAST,
-        text: l('Attack the cracked shelter: Qh5!', '¡Ataca la cobertura agrietada: Dh5!'),
+        text: l('Attack the cracked shelter at once.', 'Ataca enseguida el refugio agrietado.'),
         moves: uci(CASTLE_INTO_IT, 'Qh5 dxc4 Bxc4'),
         why: l(
           'Qh5! immediately attacks the fragile kingside. If Black uses …dxc4 to seek counterplay, Bxc4 recaptures with tempo on f7 and completes the attacking setup.',
@@ -252,7 +252,7 @@ export const TROMPOWSKY: Lesson[] = [
         kind: 'puzzle',
         fen: PIN_GREED,
           before: PIN_GREED_LAST,
-        text: l('Strip the queen: Bxd8!', '¡Desnuda a la dama: Axd8!'),
+        text: l('Strip the queen — exploit the pin and leave the king unsheltered.', 'Despoja a la dama: explota la clavada y deja al rey sin refugio.'),
         moves: uci(PIN_GREED, 'Bxd8 Kxd8 Nd2'),
         why: l(
           'Bxd8! exploits the pin. After …Kxd8 the king loses shelter, Nd2 hits the stranded knight. A pawn grab becomes a king-safety disaster.',
@@ -265,7 +265,7 @@ export const TROMPOWSKY: Lesson[] = [
         kind: 'puzzle',
         fen: POISONED_B2,
           before: POISONED_B2_LAST,
-        text: l('Retreat with tempo: Bd2!', '¡Retira con tiempo: Ad2!'),
+        text: l('Retreat with tempo — develop while hitting the queen.', 'Retrocede con tempo: desarróllate golpeando a la dama.'),
         moves: uci(POISONED_B2, 'Bd2 Qb6 f4'),
         why: l(
           'Bd2! develops while hitting the queen; after she retreats, f4 supports the centre toward e4. Down a pawn, ahead in time and space.',

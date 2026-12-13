@@ -1,76 +1,76 @@
 {
-  "lessons": {
-    "endgame-minority-attack": {
-      "title": "Le final de l’attaque minoritaire",
-      "intro": "Deux pions peuvent blesser trois. Dans la structure de Carlsbad, l’attaque minoritaire n’est pas un truc de milieu de partie : elle crée des faiblesses qui décident encore du final bien plus tard.",
-      "steps": [
-        "Deux pions attaquent trois. Échangez, fixez les arriérés, dominez la colonne.",
-        "Levier b5 maintenant.",
-        "Pions arriérés fixés. Les tours dominent leurs colonnes."
-      ],
-      "why": {
-        "1": "b5 cxb5 axb5 laisse b7 arriéré et a7 fixé : cibles permanentes sur colonnes ouvertes."
-      }
-    },
-    "endgame-knight-vs-bad-bishop": {
-      "title": "Cavalier contre le mauvais fou",
-      "intro": "Un mauvais fou n’est pas mauvais à cause d’une étiquette. Il l’est quand ses propres pions fixés bloquent toutes ses diagonales et que le cavalier possède les cases qu’ils ne couvrent pas.",
-      "steps": [
-        "Les pions fixés emprisonnent le fou. Le cavalier règne sur les cases noires inaccessibles au fou.",
-        "Améliorez le roi, puis c4.",
-        "Chaîne attaquée. Le cavalier passe par les trous noirs."
-      ],
-      "why": {
-        "1": "Rf2 centralise sans rien laisser fuir. c4 frappe la chaîne ; les cases noires s'ouvrent."
-      }
-    },
-    "endgame-good-bishop": {
-      "title": "Fais travailler le bon fou",
-      "intro": "Un fou est bon quand il a de l’espace, des cibles et une influence sur les deux ailes. La couleur de tes pions compte, mais l’activité est le vrai verdict.",
-      "steps": [
-        "Bon fou : diagonales ouvertes, cibles lointaines, deux ailes couvertes.",
-        "Améliorez le fou, gardez la pression.",
-        "Le fou surveille h5 et c4. Les Noirs progressent lentement."
-      ],
-      "why": {
-        "1": "Be2 garde la pression sur h5 et couvre c4. L'influence reste ; les Noirs doivent bouger."
-      }
-    },
-    "endgame-rook-activity": {
-      "title": "L’activité de tour décide",
-      "intro": "Dans les finales de tours, le matériel compte, mais l’activité compte souvent davantage. Une entrée en septième rangée ou la bonne place derrière un pion passé peut valoir un pion.",
-      "steps": [
-        "La colonne ouverte exige une entrée. La tour en septième frappe latéralement et cage le roi.",
-        "Placez la tour en septième.",
-        "Septième rangée prise. Roi cagé, pions visés."
-      ],
-      "why": {
-        "1": "Re7 attaque les pions immobiles et confine le roi. Tout devient lâche."
-      }
-    },
-    "endgame-two-weaknesses": {
-      "title": "Deux faiblesses, sans hâte",
-      "intro": "Une faiblesse peut souvent être défendue. La méthode gagnante consiste à la fixer, créer ou exposer une seconde faiblesse, puis améliorer chaque pièce avant d’encaisser.",
-      "steps": [
-        "Une faiblesse se défend. Fixez-en une, attaquez-en une seconde.",
-        "Ouvrez le second front : Rg5.",
-        "Deux fronts, un roi. La seconde faiblesse tombe."
-      ],
-      "why": {
-        "1": "Le roi ne garde ni a5 ni g6. Rxg6 gagne la seconde faiblesse, le passé le chaîne."
-      }
-    },
-    "endgame-king-majority": {
-      "title": "Roi et majorités de pions",
-      "intro": "Le roi devient une pièce de combat et la majorité de pions une usine à pions passés. Active d’abord le roi, puis utilise la majorité avec un objectif concret.",
-      "steps": [
-        "Le roi de finale combat d'abord. Centralisez avant de pousser les pions.",
-        "Centralisez le roi maintenant.",
-        "Roi central. Les deux ailes sont à portée."
-      ],
-      "why": {
-        "1": "Re4 garde les deux ailes ouvertes, attaque les pions et soutient les futurs passés."
-      }
-    }
+ "lessons": {
+  "endgame-minority-attack": {
+   "title": "Le final de l’attaque minoritaire",
+   "intro": "Deux pions peuvent blesser trois. Dans la structure de Carlsbad, l’attaque minoritaire n’est pas un truc de milieu de partie : elle crée des faiblesses qui décident encore du final bien plus tard.",
+   "steps": [
+    "Deux pions attaquent trois. Échangez, fixez les arriérés, dominez la colonne.",
+    "用兵的多数撬动对方的三个——现在就开始突破。",
+    "Pions arriérés fixés. Les tours dominent leurs colonnes."
+   ],
+   "why": {
+    "1": "b5 cxb5 axb5 laisse b7 arriéré et a7 fixé : cibles permanentes sur colonnes ouvertes."
+   }
+  },
+  "endgame-knight-vs-bad-bishop": {
+   "title": "Cavalier contre le mauvais fou",
+   "intro": "Un mauvais fou n’est pas mauvais à cause d’une étiquette. Il l’est quand ses propres pions fixés bloquent toutes ses diagonales et que le cavalier possède les cases qu’ils ne couvrent pas.",
+   "steps": [
+    "Les pions fixés emprisonnent le fou. Le cavalier règne sur les cases noires inaccessibles au fou.",
+    "Améliorez le roi, puis c4.",
+    "Chaîne attaquée. Le cavalier passe par les trous noirs."
+   ],
+   "why": {
+    "1": "Rf2 centralise sans rien laisser fuir. c4 frappe la chaîne ; les cases noires s'ouvrent."
+   }
+  },
+  "endgame-good-bishop": {
+   "title": "Fais travailler le bon fou",
+   "intro": "Un fou est bon quand il a de l’espace, des cibles et une influence sur les deux ailes. La couleur de tes pions compte, mais l’activité est le vrai verdict.",
+   "steps": [
+    "Bon fou : diagonales ouvertes, cibles lointaines, deux ailes couvertes.",
+    "Améliorez le fou, gardez la pression.",
+    "Le fou surveille h5 et c4. Les Noirs progressent lentement."
+   ],
+   "why": {
+    "1": "Be2 garde la pression sur h5 et couvre c4. L'influence reste ; les Noirs doivent bouger."
+   }
+  },
+  "endgame-rook-activity": {
+   "title": "L’activité de tour décide",
+   "intro": "Dans les finales de tours, le matériel compte, mais l’activité compte souvent davantage. Une entrée en septième rangée ou la bonne place derrière un pion passé peut valoir un pion.",
+   "steps": [
+    "La colonne ouverte exige une entrée. La tour en septième frappe latéralement et cage le roi.",
+    "Placez la tour en septième.",
+    "Septième rangée prise. Roi cagé, pions visés."
+   ],
+   "why": {
+    "1": "Re7 attaque les pions immobiles et confine le roi. Tout devient lâche."
+   }
+  },
+  "endgame-two-weaknesses": {
+   "title": "Deux faiblesses, sans hâte",
+   "intro": "Une faiblesse peut souvent être défendue. La méthode gagnante consiste à la fixer, créer ou exposer une seconde faiblesse, puis améliorer chaque pièce avant d’encaisser.",
+   "steps": [
+    "Une faiblesse se défend. Fixez-en une, attaquez-en une seconde.",
+    "你的王该靠近第二个弱点——往那里走。",
+    "Deux fronts, un roi. La seconde faiblesse tombe."
+   ],
+   "why": {
+    "1": "Le roi ne garde ni a5 ni g6. Rxg6 gagne la seconde faiblesse, le passé le chaîne."
+   }
+  },
+  "endgame-king-majority": {
+   "title": "Roi et majorités de pions",
+   "intro": "Le roi devient une pièce de combat et la majorité de pions une usine à pions passés. Active d’abord le roi, puis utilise la majorité avec un objectif concret.",
+   "steps": [
+    "Le roi de finale combat d'abord. Centralisez avant de pousser les pions.",
+    "Centralisez le roi maintenant.",
+    "Roi central. Les deux ailes sont à portée."
+   ],
+   "why": {
+    "1": "Re4 garde les deux ailes ouvertes, attaque les pions et soutient les futurs passés."
+   }
   }
+ }
 }

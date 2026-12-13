@@ -979,7 +979,19 @@
       "undo": "Reprends-la"
     },
     "reviewLast": "Revoir la dernière étape",
-    "lockedHint": "Terminez le chemin précédent pour l'ouvrir"
+    "lockedHint": "Terminez le chemin précédent pour l'ouvrir",
+    "analyse": {
+      "run": "Analyser avec Stockfish",
+      "thinking": "Analyse…",
+      "bestLine": "Meilleur du moteur : {move} · {eval}",
+      "line": "Ligne principale : {line}",
+      "yours": "Votre coup {move} : {eval}",
+      "solution": "Coup de la solution {move} : {eval}",
+      "agrees": "Le moteur confirme : ce coup vaut son meilleur.",
+      "slight": "Le moteur le juge {delta} moins bon que le meilleur coup.",
+      "refuted": "Le moteur le réfute : {delta} de moins que le meilleur coup.",
+      "failed": "Moteur indisponible pour le moment — réessayez."
+    }
   },
   "analysis": {
     "title": "Échiquier d’analyse",

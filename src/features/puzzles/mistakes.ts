@@ -12,6 +12,8 @@ export interface MistakePuzzle extends Puzzle {
   gameId: string
   /** the move that was played instead */
   san: string
+  /** the played move as UCI, so the label can be re-verified before the puzzle is offered */
+  playedUci: string
   quality: Quality
   opponent: string
 }
@@ -48,6 +50,7 @@ export function mistakesFromGame(game: GameRow): MistakePuzzle[] {
       themes: [],
       gameId: game.id,
       san: m.san,
+      playedUci: parsed.moves[m.ply - 1].uci,
       quality: m.quality,
       opponent: game.userColor === 'w' ? game.black : game.white,
     })
@@ -99,7 +102,7 @@ export function goodEnough(best: number, alt: number): boolean {
   return alt >= best - ALT_MARGIN || alt >= ALT_WINNING
 }
 
-const DEPTH = 12
+const DEPTH = 14
 
 /** Score (for `color`, who plays `uci`) of the position after it, or null when the engine gave none. */
 async function scoreAfter(fen: string, uci: string, color: 'w' | 'b'): Promise<number | null> {
@@ -125,4 +128,21 @@ export async function isGoodAlternative(fen: string, uci: string, bestUci: strin
   // the best move is scored even for a winning answer: it may be a forced mate
   const best = await scoreAfter(fen, bestUci, color)
   return best !== null && goodEnough(best, alt)
+}
+
+/**
+ * Drops blunder-labelled puzzles whose played move checks out at search depth after all:
+ * a review cut short can brand a winning move a blunder and store a weaker "best" move,
+ * so the strongest claim is re-verified before it is offered as a lesson.
+ */
+export async function verifyMistakePuzzles(list: ScheduledMistake[]): Promise<ScheduledMistake[]> {
+  const out: ScheduledMistake[] = []
+  for (const p of list) {
+    if (p.quality !== 'blunder' || !p.playedUci) {
+      out.push(p)
+      continue
+    }
+    if (!(await isGoodAlternative(p.fen, p.playedUci, p.moves[1]))) out.push(p)
+  }
+  return out
 }

@@ -211,7 +211,7 @@ export const ANTI_LONDON: Lesson[] = [
         kind: 'puzzle',
         fen: C4TRICK,
           before: C4TRICK_LAST,
-        text: l('…Bf5 only works guarded. Develop it, then hunt Bf4.', '…Af5 solo funciona protegido. Desarrolla y luego caza Af4.'),
+        text: l('The bishop only works guarded — develop it, then hunt theirs.', 'El alfil solo funciona guardado: desarróllalo y luego caza el suyo.'),
         moves: uci(C4TRICK, 'Bf5 Qc1 Nh5'),
         why: l(
           '…Bf5! works because Qxd5 meets …Nxd5. After the retreat, …Nh5 hunts Bf4 — the bishop falls or flees.',
@@ -314,7 +314,7 @@ export const ANTI_LONDON: Lesson[] = [
         kind: 'puzzle',
         fen: BD3_TRAP,
           before: BD3_TRAP_LAST,
-        text: l('f3 trapped the h4 knight. Deflect with …Bd3!', 'f3 atrapó al caballo h4. Desvía con …Ad3.'),
+        text: l('The knight is trapped near the corner — deflect its guard with the bishop.', 'El caballo está atrapado junto a la esquina: desvía a su guardián con el alfil.'),
         moves: uci(BD3_TRAP, 'Bd3 Bxd3 cxd3'),
         why: l(
           '…Bd3! is a deflection. After Bxd3, …cxd3 buries a pawn in White’s camp while the h4 knight is trapped in a shoebox: f3 stole its retreat and …g5 is coming.',
@@ -340,7 +340,7 @@ export const ANTI_LONDON: Lesson[] = [
         kind: 'puzzle',
         fen: GREEDY_B4,
           before: GREEDY_B4_LAST,
-        text: l('White kept c5 with b4. Punish the loose pawn.', 'Las blancas guardaron c5 con b4. Castiga el peón suelto.'),
+        text: l('White overextended on the queenside — punish the loose pawn.', 'Las blancas se extendieron de más en la dama: castiga al peón suelto.'),
         moves: uci(GREEDY_B4, 'Nb4'),
         why: l(
           '…Nb4! exploits the holes behind b4. The knight eyes c2 and d5, and chasing it with a3 can walk into a fork. Greed created dark-square holes before White developed.',
@@ -353,7 +353,7 @@ export const ANTI_LONDON: Lesson[] = [
         kind: 'puzzle',
         fen: ALBIN_E4,
           before: ALBIN_E4_LAST,
-        text: l('White copied the Albin with e4. Accept and develop.', 'Las blancas copiaron el Albin con e4. Acepta y desarrolla.'),
+        text: l('White copied the counter-gambit in the centre — accept and develop.', 'Las blancas copiaron el contra-gambito en el centro: acepta y desarróllate.'),
         moves: uci(ALBIN_E4, 'dxe4 d5 Nf6'),
         why: l(
           '…dxe4! takes the pawn without fear. After d5, …Nf6 develops while attacking the advanced pawn. White has space, but also a target; Black has not fallen behind in development.',

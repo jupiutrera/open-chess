@@ -309,7 +309,7 @@ export const NIMZO: Lesson[] = [
       {
         kind: 'puzzle',
         fen: after("d4 Nf6 c4 e6 Nc3 Bb4 a3 Bxc3+ bxc3 O-O f3 Ne8 e4 b6 Bd3"),
-        text: l("Surround the real target: …Ba6.", "Rodea el objetivo real: …Aa6."),
+        text: l("Surround the real target — hit the pawn the whole setup is built to kill.", "Rodea el objetivo real: golpea al peón que toda la disposición quiere matar."),
         moves: uci(after("d4 Nf6 c4 e6 Nc3 Bb4 a3 Bxc3+ bxc3 O-O f3 Ne8 e4 b6 Bd3"), "Ba6"),
         why: l(
           "c4 is the pawn to kill. Ba6 hits it immediately, while …Nc6-a5, …Rc8 and sometimes …c5 add more pressure until the structure collapses.",
@@ -365,7 +365,7 @@ export const NIMZO: Lesson[] = [
       {
         kind: 'puzzle',
         fen: after("d4 Nf6 c4 e6 Nc3 Bb4 Qc2 b6 Nf3 Bb7 a3 Bxc3+ Qxc3 O-O e3 d6 Be2 Nbd7 O-O"),
-        text: l("Occupy e4: …Ne4!", "Ocupa e4: ¡…Ce4!"),
+        text: l("Occupy the dream square with tempo — the knight attacks the queen too.", "Ocupa la casilla soñada con tempo: el caballo también ataca a la dama."),
         moves: uci(after("d4 Nf6 c4 e6 Nc3 Bb4 Qc2 b6 Nf3 Bb7 a3 Bxc3+ Qxc3 O-O e3 d6 Be2 Nbd7 O-O"), "Ne4"),
         why: l(
           "Ne4 centralizes with tempo because the knight also attacks White’s queen on c3. If White cannot expel it cleanly, …f5 will glue it in place.",
@@ -390,7 +390,7 @@ export const NIMZO: Lesson[] = [
         kind: 'puzzle',
         fen: after('d4 Nf6 c4 e6 Nc3 Bb4 Qc2 b6 Nf3 Bb7 a3 Bxc3+ Qxc3 O-O e3 d6 Be2 Nbd7 O-O Ne4 Qc2'),
           before: lastMoveOf('d4 Nf6 c4 e6 Nc3 Bb4 Qc2 b6 Nf3 Bb7 a3 Bxc3+ Qxc3 O-O e3 d6 Be2 Nbd7 O-O Ne4 Qc2'),
-        text: l('Glue the outpost: …f5.', 'Fija el puesto: …f5.'),
+        text: l('Glue the outpost in place with pawn support.', 'Fija la avanzada con apoyo de peón.'),
         moves: uci(after('d4 Nf6 c4 e6 Nc3 Bb4 Qc2 b6 Nf3 Bb7 a3 Bxc3+ Qxc3 O-O e3 d6 Be2 Nbd7 O-O Ne4 Qc2'), 'f5'),
         why: l(
           'f5 gives the knight pawn support. White must now spend time and concessions to remove an outpost that already controls the centre.',
@@ -433,7 +433,7 @@ export const NIMZO: Lesson[] = [
       {
         kind: 'puzzle',
         fen: after("d4 Nf6 c4 e6 Nc3 Bb4 e4"),
-        text: l("Ignore the pin? …Nxe4 shows why not.", "¿Ignorar la clavada? …Cxe4 muestra por qué no."),
+        text: l("Ignore the pin? The capture shows why not — the pawn is underdefended.", "¿Ignorar la clavada? La captura muestra por qué no: el peón está indefenso."),
         moves: uci(after("d4 Nf6 c4 e6 Nc3 Bb4 e4"), "Nxe4"),
         why: l(
           "Nxe4 wins the pawn — Nc3 is pinned and e4 is underdefended. Controlling a square with pieces is as real as occupying it.",
@@ -445,7 +445,7 @@ export const NIMZO: Lesson[] = [
       {
         kind: 'puzzle',
         fen: after("d4 Nf6 c4 e6 Nc3 Bb4 a3 Bxc3+ bxc3 b6 f3 Ba6 e4 Nc6 Be3 Na5 Qc2 O-O Nh3 c5 d5"),
-        text: l("Cash in on c4.", "Cóbralo en c4."),
+        text: l("Cash in the pressure on the cornerstone pawn.", "Cobra la presión sobre el peón angular."),
         moves: uci(after("d4 Nf6 c4 e6 Nc3 Bb4 a3 Bxc3+ bxc3 b6 f3 Ba6 e4 Nc6 Be3 Na5 Qc2 O-O Nh3 c5 d5"), "Bxc4"),
         why: l(
           "Bxc4 removes the cornerstone of White’s centre. The pressure built by …Ba6, …Na5 and …c5 was not decorative: it turns into material when the defenders run out.",
@@ -482,7 +482,7 @@ export const NIMZO: Lesson[] = [
         kind: 'puzzle',
         fen: after('d4 Nf6 c4 e6 Nc3 Bb4 a3 Bxc3+ bxc3 b6 f3 Ba6 e4 Nc6 Be3 Na5 Qd2 O-O Nh3 c5 d5 Rc8 Bd3'),
           before: lastMoveOf('d4 Nf6 c4 e6 Nc3 Bb4 a3 Bxc3+ bxc3 b6 f3 Ba6 e4 Nc6 Be3 Na5 Qd2 O-O Nh3 c5 d5 Rc8 Bd3'),
-        text: l('Find the fork: …Nb3.', 'Encuentra la horquilla: …Cb3.'),
+        text: l('Find the fork — queen and rook at once, against the damaged queenside.', 'Encuentra la horquilla: dama y torre a la vez, contra el flanco de dama dañado.'),
         moves: uci(after('d4 Nf6 c4 e6 Nc3 Bb4 a3 Bxc3+ bxc3 b6 f3 Ba6 e4 Nc6 Be3 Na5 Qd2 O-O Nh3 c5 d5 Rc8 Bd3'), 'Nb3'),
         why: l(
           'Nb3 attacks queen and rook at once. The pressure against White’s damaged queenside turns into material because the pieces cannot coordinate.',

@@ -979,7 +979,19 @@
       "undo": "Riprendila"
     },
     "reviewLast": "Rivedi l’ultimo passo",
-    "lockedHint": "Completa il percorso precedente per aprirlo"
+    "lockedHint": "Completa il percorso precedente per aprirlo",
+    "analyse": {
+      "run": "Analizza con Stockfish",
+      "thinking": "Analisi…",
+      "bestLine": "Migliore del motore: {move} · {eval}",
+      "line": "Linea principale: {line}",
+      "yours": "La tua mossa {move}: {eval}",
+      "solution": "Mossa della soluzione {move}: {eval}",
+      "agrees": "Il motore concorda: questa mossa vale quanto la migliore.",
+      "slight": "Il motore la valuta {delta} peggio della mossa migliore.",
+      "refuted": "Il motore la confuta: {delta} peggio della mossa migliore.",
+      "failed": "Motore non disponibile ora: riprova."
+    }
   },
   "analysis": {
     "title": "Scacchiera di analisi",

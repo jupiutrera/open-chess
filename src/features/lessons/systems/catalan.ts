@@ -226,7 +226,7 @@ export const CATALAN: Lesson[] = [
         kind: 'puzzle',
         fen: OPEN_NC6,
           before: OPEN_NC6_LAST,
-        text: l('Queen operation: Qa4 hits c4.', 'Operación de dama: Da4 golpea c4.'),
+        text: l('Bring the queen to the pawn — watch it while keeping Black busy.', 'Lleva la dama al peón: míralo manteniendo a Negras ocupado.'),
         moves: uci(OPEN_NC6, 'Qa4'),
         why: l(
           'Qa4 pins ideas together: it watches c4, keeps Black busy with tactical threats and prepares to recover the pawn without breaking your development.',
@@ -238,7 +238,7 @@ export const CATALAN: Lesson[] = [
         kind: 'puzzle',
         fen: HOLD,
           before: HOLD_LAST,
-        text: l('Undermine the b5 chain: a4!', 'Socava la cadena b5: ¡a4!'),
+        text: l('Undermine the pawn chain that protects the gambit pawn.', 'Socava la cadena de peones que protege al peón de gambito.'),
         moves: uci(HOLD, 'a4'),
         why: l(
           'a4 attacks the pawn that protects c4. After exchanges or ...b4, c4 becomes loose and the bishop on g2 begins to stare directly at the queenside.',
@@ -299,7 +299,7 @@ export const CATALAN: Lesson[] = [
         kind: 'puzzle',
         fen: OPEN_BE7,
           before: OPEN_BE7_LAST,
-        text: l('Qc2 attacks c4 and arms e4.', 'Dc2 ataca c4 y prepara e4.'),
+        text: l('Flexible pressure from the queen — the pawn cannot be defended forever.', 'Presión flexible de la dama: el peón no puede defenderse para siempre.'),
         moves: uci(OPEN_BE7, 'Qc2'),
         why: l(
           'Qc2 is flexible pressure. The pawn cannot be comfortably defended forever, and when it falls White often follows with e4, Rd1 and a powerful centre.',
@@ -311,7 +311,7 @@ export const CATALAN: Lesson[] = [
         kind: 'puzzle',
         fen: HOLD_A6,
           before: HOLD_A6_LAST,
-        text: l('Ne5 opens the diagonal.', 'Ce5 abre la diagonal.'),
+        text: l('Vacate the square with tempo — the long diagonal opens behind you.', 'Despeja la casilla con tempo: la diagonal larga se abre tras de ti.'),
         moves: uci(HOLD_A6, 'Ne5'),
         why: l(
           'Ne5 vacates f3 with tempo. The bishop now looks down the long diagonal, while the knight eyes c6 and c4 — exactly the squares ...b5 abandoned.',
@@ -324,7 +324,7 @@ export const CATALAN: Lesson[] = [
         kind: 'puzzle',
         fen: CAT_E4_READY,
           before: CAT_E4_READY_LAST,
-        text: l('All prepared: e4 now!', 'Todo preparado: ¡e4 ahora!'),
+        text: l('Every piece stands behind the break — open the centre now.', 'Todas las piezas apoyan la ruptura: abre el centro ahora.'),
         moves: uci(CAT_E4_READY, 'e4'),
         why: l(
           'e4! is the prepared break. With every piece behind it, the centre opens against Black’s cramped pieces instead of simply giving Black a target.',
@@ -423,7 +423,7 @@ export const CATALAN: Lesson[] = [
         kind: 'puzzle',
         fen: CAT_DIAG_TACTIC,
           before: CAT_DIAG_TACTIC_LAST,
-        text: l('Remove the screen, then strike c6.', 'Retira la pantalla y golpea c6.'),
+        text: l('Remove the screen first — the long diagonal does the rest.', 'Elimina primero la pantalla: la diagonal larga hace el resto.'),
         moves: uci(CAT_DIAG_TACTIC, 'Nxc6 Bxc6 Bxc6+'),
         why: l(
           'Nxc6! removes the defender. If the bishop recaptures, Bxc6+ uses the long diagonal with check — the tactical point of weakening …b5.',

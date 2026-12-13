@@ -1,136 +1,136 @@
 {
-  "lessons": {
-    "endgame-structures-kid-dxe5": {
-      "title": "Est-Indienne : l’échange des dames avec dxe5",
-      "intro": "Dans la Défense est-indienne et dans Battre l’Est-Indienne, les Blancs peuvent répondre à ...e5 par dxe5 dxe5 et échanger les dames. Cela semble nul, mais la lutte porte sur d5 et d6, et le fou noir de g7 bute sur son propre pion e5.",
-      "steps": [
-        "Échangez les dames dans une pince durable : c5 interdit b6 et d6.",
-        "Échangez les dames : Dxc7.",
-        "Dames parties. La pince tient les trous b6 et d6."
-      ],
-      "why": {
-        "1": "Dxc7 Cxc7 mène à une finale sans pion couvrant b6 ni d6. Les cavaliers y vont."
-      }
-    },
-    "endgame-structures-d5-wedge": {
-      "title": "Le coin en d5 sans les dames",
-      "intro": "Quand les Blancs répondent à ...c5 ou ...e5 par d5, un coin de pions coupe l’échiquier : la Benoni et la Benoni tchèque que tu rencontres dans Battre l’Est-Indienne, et les lignes avec d5 de la Défense est-indienne. Sans dames, les Noirs perdent leur attaque à l’aile roi et gardent le pion faible d6.",
-      "steps": [
-        "Le coin fend l'échiquier. Frappez la base e5 avant la coordination adverse.",
-        "Frappez la base : f4.",
-        "Base frappée. d6 reste la cible des Blancs."
-      ],
-      "why": {
-        "1": "f4 frappe e5, la base de la chaîne. Le roque suit ; la tour frappe f5 et bifurque vers h4."
-      }
-    },
-    "endgame-structures-conceded-centre": {
-      "title": "Quand les Noirs cèdent le centre",
-      "intro": "Dans l’Est-Indienne avec fianchetto (Défense est-indienne, Battre l’Est-Indienne), les Noirs échangent parfois leurs pions centraux. Les Blancs gardent le pion e et, avec le pion f à côté, obtiennent une majorité mobile : f4 et e5 gagnent de l’espace et enferment le fou de g7.",
-      "steps": [
-        "Plus de pions centraux pour vous arrêter. f4 et e5 roulent en avant.",
-        "Chassez le cavalier : f4.",
-        "Majorité centrale en marche. Le fou adverse est enfermé dehors."
-      ],
-      "why": {
-        "1": "f4 chasse le meilleur cavalier et prépare e5. Le fou en g7 se heurte au mur de pions."
-      }
-    },
-    "endgame-structures-benko": {
-      "title": "La finale Benko : un pion de moins, des colonnes ouvertes",
-      "intro": "Après 1.d4 Nf6 2.c4 c5 3.d5 b5, les Noirs donnent un pion contre les colonnes a et b ouvertes : le Gambit Benko, qui surgit des lignes avec ...c5 de Battre l’Est-Indienne. Son secret : la pression survit à l’échange des dames, donc les Noirs échangent les dames volontiers.",
-      "steps": [
-        "Pion de moins, colonnes ouvertes. Les tours pressent a3 et b2 pour toujours.",
-        "Batterie de tours sur la colonne b.",
-        "Colonnes conquises. Les pions de dame sous le feu."
-      ],
-      "why": {
-        "1": "Tfb8 vise b2 avec dame et tour ; l'autre tour guette a2. La pression survit à l'échange de dames."
-      }
-    },
-    "endgame-structures-nimzo-light-squares": {
-      "title": "Nimzo-Indienne : maître des cases blanches",
-      "intro": "Dans la Défense nimzo-indienne (et dans Battre la Nimzo-Indienne, vue de l’autre côté), les Noirs donnent le fou de b4 contre le cavalier de c3. Les Blancs obtiennent la paire de fous et des pions c doublés. Après ...c4, les cases blanches b3, c4 et e4 appartiennent aux Noirs, et en finale elles décident.",
-      "steps": [
-        "Les pions foncés fixés laissent des trous clairs. La chaîne c4-d5 possède b3.",
-        "Recapturez en gardant la chaîne : Txe4.",
-        "Chaîne intacte. Les cases claires appartiennent aux Noirs."
-      ],
-      "why": {
-        "1": "Txe4 garde le pion d5, la chaîne contrôle encore b3 et e4. Tour active sur la quatrième."
-      }
-    },
-    "endgame-structures-open-centre": {
-      "title": "Centre ouvert : la symétrie n’est pas nulle",
-      "intro": "Dans le Gambit Dame et dans Battre le Gambit Dame, ...dxc4 ou dxc5 peut ouvrir le centre ; dans la Défense est-indienne et dans Battre l’Est-Indienne, dxc5 dxc5 crée la même symétrie. Quand aucun pion central ne bloque les colonnes, l’activité, les cases d’entrée et le roi comptent plus que le nombre de pions.",
-      "steps": [
-        "La symétrie n'est pas nulle. L'activité, les colonnes et le roi décident.",
-        "Agravez les pions statiques : Fxf3.",
-        "Couverture du roi brisée. Le fou central domine."
-      ],
-      "why": {
-        "1": "Fxf3 force gxf3 : pions f doublés, roi exposé. Le fou restant siège au centre en e5."
-      }
-    },
-    "endgame-structures-slav-exchange": {
-      "title": "Slave d’échange : utilise le tempo supplémentaire",
-      "intro": "Dans la Défense slave et dans Battre la Slave, cxd5 cxd5 donne une structure de pions parfaitement symétrique. Elle n’est pas automatiquement morte : les Blancs peuvent frapper les premiers sur la colonne c ou au centre, et les Noirs doivent cesser de copier pour créer un déséquilibre libérateur.",
-      "steps": [
-        "Copier la symétrie, c'est la gâcher. Forcez d'abord un déséquilibre.",
-        "Forcez un déséquilibre : Fxc6+.",
-        "Déséquilibre créé. Point de pression fixé sur la colonne c ouverte."
-      ],
-      "why": {
-        "1": "Fxc6+ traîne le pion b en c6 sur colonne ouverte : cible permanente, les Blancs les premiers à l'exploiter."
-      }
-    },
-    "endgame-structures-central-majority": {
-      "title": "Majorité centrale contre majorité de l’aile dame",
-      "intro": "Les finales du Gambit Dame, de la Grünfeld et de la Catalane laissent souvent aux Blancs des pions centraux contre une majorité noire de l’aile dame. La masse centrale est puissante tant qu’il reste des pièces, mais la majorité extérieure est un atout à long terme si le jeu se simplifie trop.",
-      "steps": [
-        "La majorité centrale exige des pièces et un roi près du centre.",
-        "Le roi appartient au centre : Rxd2.",
-        "Roi central. La majorité est prête à bouger."
-      ],
-      "why": {
-        "1": "Rxd2 reste près du centre et défend c3/e3. Roquer abandonnerait le vrai champ de bataille."
-      }
-    },
-    "endgame-structures-maroczy-hedgehog": {
-      "title": "Étau de Maroczy et Hérisson : quand le petit centre mord",
-      "intro": "La Défense sicilienne, Battre la Sicilienne, l’Ouverture anglaise et Battre l’Anglaise produisent des structures de Maroczy et de Hérisson. L’étau blanc c4-e4 restreint ...d5 et ...b5 ; le petit centre noir n’est passif que jusqu’à ce qu’une de ces ruptures aboutisse.",
-      "steps": [
-        "La pince c4-e4 survit à l'échange de dames. L'espace reste, les bris restent durs.",
-        "Accueillez l'échange de dames : Cd5.",
-        "Dames parties. Pince et avantage d'espace restent."
-      ],
-      "why": {
-        "1": "Cd5 attaque la dame et accepte la finale : la pince c4-e4 reste, les bris b5/d5 sont durs."
-      }
-    },
-    "endgame-structures-isolani-hanging": {
-      "title": "Pion isolé et pions suspendus au final",
-      "intro": "Le Gambit Dame, Battre le Gambit Dame, l’Ouverture anglaise et Battre l’Anglaise produisent souvent un pion d isolé ou des pions c et d suspendus. Au milieu de partie, ils donnent de l’espace ; au final, leur propriétaire veut généralement garder des pièces, tandis que le défenseur veut les échanger.",
-      "steps": [
-        "Contre l'isolani : échangez, bloquez devant, attaquez le pion.",
-        "Centralisez et échangez les dames : Dd5.",
-        "Case de blocage conquise. L'isolani est fixé et attaqué."
-      ],
-      "why": {
-        "1": "Dd5 force l'échange de dames. Moins de pièces aident à bloquer d5 et à attaquer l'isolani."
-      }
-    },
-    "endgame-structures-two-bishops-catalan": {
-      "title": "La paire de fous et le fou catalan",
-      "intro": "Les finales de la Nimzo-indienne, du Gambit Dame et de la Catalane tournent souvent autour de la paire de fous. Dans l’Ouverture catalane et dans Battre la Catalane, le fou de g2 est l’atout à long terme du système : il continue à presser l’aile dame même après la disparition des dames.",
-      "steps": [
-        "La paire de fous grandit quand les pièces disparaissent. Diagonales ouvertes, cibles stables.",
-        "Offrez l'échange de dames : Db4.",
-        "Dames échangées. Les fous gagnent portée et cibles."
-      ],
-      "why": {
-        "1": "Db4 invite à l'échange. Les défauts de structure et les deux fous comptent davantage sans dames."
-      }
-    }
+ "lessons": {
+  "endgame-structures-kid-dxe5": {
+   "title": "Est-Indienne : l’échange des dames avec dxe5",
+   "intro": "Dans la Défense est-indienne et dans Battre l’Est-Indienne, les Blancs peuvent répondre à ...e5 par dxe5 dxe5 et échanger les dames. Cela semble nul, mais la lutte porte sur d5 et d6, et le fou noir de g7 bute sur son propre pion e5.",
+   "steps": [
+    "Échangez les dames dans une pince durable : c5 interdit b6 et d6.",
+    "把后换进持久的钳制——残局能保住中局保不住的东西。",
+    "Dames parties. La pince tient les trous b6 et d6."
+   ],
+   "why": {
+    "1": "Dxc7 Cxc7 mène à une finale sans pion couvrant b6 ni d6. Les cavaliers y vont."
+   }
+  },
+  "endgame-structures-d5-wedge": {
+   "title": "Le coin en d5 sans les dames",
+   "intro": "Quand les Blancs répondent à ...c5 ou ...e5 par d5, un coin de pions coupe l’échiquier : la Benoni et la Benoni tchèque que tu rencontres dans Battre l’Est-Indienne, et les lignes avec d5 de la Défense est-indienne. Sans dames, les Noirs perdent leur attaque à l’aile roi et gardent le pion faible d6.",
+   "steps": [
+    "Le coin fend l'échiquier. Frappez la base e5 avant la coordination adverse.",
+    "在守卫者配合之前先打链条的根基。",
+    "Base frappée. d6 reste la cible des Blancs."
+   ],
+   "why": {
+    "1": "f4 frappe e5, la base de la chaîne. Le roque suit ; la tour frappe f5 et bifurque vers h4."
+   }
+  },
+  "endgame-structures-conceded-centre": {
+   "title": "Quand les Noirs cèdent le centre",
+   "intro": "Dans l’Est-Indienne avec fianchetto (Défense est-indienne, Battre l’Est-Indienne), les Noirs échangent parfois leurs pions centraux. Les Blancs gardent le pion e et, avec le pion f à côté, obtiennent une majorité mobile : f4 et e5 gagnent de l’espace et enferment le fou de g7.",
+   "steps": [
+    "没有中央兵能拦住你了。两个兵杠杆一起推进。",
+    "用杠杆把马从它的格子赶走。",
+    "Majorité centrale en marche. Le fou adverse est enfermé dehors."
+   ],
+   "why": {
+    "1": "f4 chasse le meilleur cavalier et prépare e5. Le fou en g7 se heurte au mur de pions."
+   }
+  },
+  "endgame-structures-benko": {
+   "title": "La finale Benko : un pion de moins, des colonnes ouvertes",
+   "intro": "Après 1.d4 Nf6 2.c4 c5 3.d5 b5, les Noirs donnent un pion contre les colonnes a et b ouvertes : le Gambit Benko, qui surgit des lignes avec ...c5 de Battre l’Est-Indienne. Son secret : la pression survit à l’échange des dames, donc les Noirs échangent les dames volontiers.",
+   "steps": [
+    "Pion de moins, colonnes ouvertes. Les tours pressent a3 et b2 pour toujours.",
+    "Batterie de tours sur la colonne b.",
+    "Colonnes conquises. Les pions de dame sous le feu."
+   ],
+   "why": {
+    "1": "Tfb8 vise b2 avec dame et tour ; l'autre tour guette a2. La pression survit à l'échange de dames."
+   }
+  },
+  "endgame-structures-nimzo-light-squares": {
+   "title": "Nimzo-Indienne : maître des cases blanches",
+   "intro": "Dans la Défense nimzo-indienne (et dans Battre la Nimzo-Indienne, vue de l’autre côté), les Noirs donnent le fou de b4 contre le cavalier de c3. Les Blancs obtiennent la paire de fous et des pions c doublés. Après ...c4, les cases blanches b3, c4 et e4 appartiennent aux Noirs, et en finale elles décident.",
+   "steps": [
+    "Les pions foncés fixés laissent des trous clairs. La chaîne c4-d5 possède b3.",
+    "用保持兵链完整的方式回吃。",
+    "Chaîne intacte. Les cases claires appartiennent aux Noirs."
+   ],
+   "why": {
+    "1": "Txe4 garde le pion d5, la chaîne contrôle encore b3 et e4. Tour active sur la quatrième."
+   }
+  },
+  "endgame-structures-open-centre": {
+   "title": "Centre ouvert : la symétrie n’est pas nulle",
+   "intro": "Dans le Gambit Dame et dans Battre le Gambit Dame, ...dxc4 ou dxc5 peut ouvrir le centre ; dans la Défense est-indienne et dans Battre l’Est-Indienne, dxc5 dxc5 crée la même symétrie. Quand aucun pion central ne bloque les colonnes, l’activité, les cases d’entrée et le roi comptent plus que le nombre de pions.",
+   "steps": [
+    "La symétrie n'est pas nulle. L'activité, les colonnes et le roi décident.",
+    "用迫使回吃的吃子加重他们静态兵的负担。",
+    "Couverture du roi brisée. Le fou central domine."
+   ],
+   "why": {
+    "1": "Fxf3 force gxf3 : pions f doublés, roi exposé. Le fou restant siège au centre en e5."
+   }
+  },
+  "endgame-structures-slav-exchange": {
+   "title": "Slave d’échange : utilise le tempo supplémentaire",
+   "intro": "Dans la Défense slave et dans Battre la Slave, cxd5 cxd5 donne une structure de pions parfaitement symétrique. Elle n’est pas automatiquement morte : les Blancs peuvent frapper les premiers sur la colonne c ou au centre, et les Noirs doivent cesser de copier pour créer un déséquilibre libérateur.",
+   "steps": [
+    "Copier la symétrie, c'est la gâcher. Forcez d'abord un déséquilibre.",
+    "制造失衡——做那个创造永久目标的交换。",
+    "Déséquilibre créé. Point de pression fixé sur la colonne c ouverte."
+   ],
+   "why": {
+    "1": "Fxc6+ traîne le pion b en c6 sur colonne ouverte : cible permanente, les Blancs les premiers à l'exploiter."
+   }
+  },
+  "endgame-structures-central-majority": {
+   "title": "Majorité centrale contre majorité de l’aile dame",
+   "intro": "Les finales du Gambit Dame, de la Grünfeld et de la Catalane laissent souvent aux Blancs des pions centraux contre une majorité noire de l’aile dame. La masse centrale est puissante tant qu’il reste des pièces, mais la majorité extérieure est un atout à long terme si le jeu se simplifie trop.",
+   "steps": [
+    "La majorité centrale exige des pièces et un roi près du centre.",
+    "你的王该在中路、多数旁边，而不是远远地王车易位。",
+    "Roi central. La majorité est prête à bouger."
+   ],
+   "why": {
+    "1": "Rxd2 reste près du centre et défend c3/e3. Roquer abandonnerait le vrai champ de bataille."
+   }
+  },
+  "endgame-structures-maroczy-hedgehog": {
+   "title": "Étau de Maroczy et Hérisson : quand le petit centre mord",
+   "intro": "La Défense sicilienne, Battre la Sicilienne, l’Ouverture anglaise et Battre l’Anglaise produisent des structures de Maroczy et de Hérisson. L’étau blanc c4-e4 restreint ...d5 et ...b5 ; le petit centre noir n’est passif que jusqu’à ce qu’une de ces ruptures aboutisse.",
+   "steps": [
+    "La pince c4-e4 survit à l'échange de dames. L'espace reste, les bris restent durs.",
+    "用保持钳制的一步欢迎后交换。",
+    "Dames parties. Pince et avantage d'espace restent."
+   ],
+   "why": {
+    "1": "Cd5 attaque la dame et accepte la finale : la pince c4-e4 reste, les bris b5/d5 sont durs."
+   }
+  },
+  "endgame-structures-isolani-hanging": {
+   "title": "Pion isolé et pions suspendus au final",
+   "intro": "Le Gambit Dame, Battre le Gambit Dame, l’Ouverture anglaise et Battre l’Anglaise produisent souvent un pion d isolé ou des pions c et d suspendus. Au milieu de partie, ils donnent de l’espace ; au final, leur propriétaire veut généralement garder des pièces, tandis que le défenseur veut les échanger.",
+   "steps": [
+    "Contre l'isolani : échangez, bloquez devant, attaquez le pion.",
+    "把后置于中央，强迫有助于封锁的交换。",
+    "Case de blocage conquise. L'isolani est fixé et attaqué."
+   ],
+   "why": {
+    "1": "Dd5 force l'échange de dames. Moins de pièces aident à bloquer d5 et à attaquer l'isolani."
+   }
+  },
+  "endgame-structures-two-bishops-catalan": {
+   "title": "La paire de fous et le fou catalan",
+   "intro": "Les finales de la Nimzo-indienne, du Gambit Dame et de la Catalane tournent souvent autour de la paire de fous. Dans l’Ouverture catalane et dans Battre la Catalane, le fou de g2 est l’atout à long terme du système : il continue à presser l’aile dame même après la disparition des dames.",
+   "steps": [
+    "La paire de fous grandit quand les pièces disparaissent. Diagonales ouvertes, cibles stables.",
+    "献出后交换——没有后时双象更重要。",
+    "Dames échangées. Les fous gagnent portée et cibles."
+   ],
+   "why": {
+    "1": "Db4 invite à l'échange. Les défauts de structure et les deux fous comptent davantage sans dames."
+   }
   }
+ }
 }

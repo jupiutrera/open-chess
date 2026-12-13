@@ -169,7 +169,7 @@ const BEAT_FRENCH_1: Lesson = {
     {
       kind: 'concept',
       fen: MAIN_FEN,
-      text: l("The plan: Re1, Be3 or Bg5, and Nb3–d4.", "El plan: Te1, Ae3 o Ag5, y Cb3–d4."),
+      text: l("The plan: seize the open file, develop the bishop, and bring the knight to the outpost.", "El plan: ocupa la columna abierta, desarrolla el alfil y lleva el caballo a la avanzada."),
       marks: marks('key', 'd4 e1'),
       arrows: arrows('plan', 'f1e1 c1e3 b3d4'),
     },

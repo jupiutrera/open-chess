@@ -94,7 +94,7 @@ export const MIDDLEGAME_PRACTICAL: Lesson[] = [
         kind: 'puzzle',
         fen: "r1bq1rk1/pp1n1ppp/2n1p3/2bpP3/5B2/2NB1N2/PPP2PPP/R2QK2R w KQ - 2 9",
         before: ["e8", "g8"],
-        text: l("Sacrifice on h7: count attackers first.", "Sacrificio en h7: cuenta atacantes primero."),
+        text: l("Count the attackers at the king's corner before sacrificing — then strike.", "Cuenta los atacantes en la esquina del rey antes de sacrificarte, y luego golpea."),
         moves: ["d3h7", "g8h7", "f3g5", "h7g6", "d1d3", "f7f5", "d3g3"],
         why: l("Bxh7+ drags king out; Ng5+ and Qd3+ add attackers with check, Qg3 keeps him exposed.", "Axh7+ arrastra al rey fuera; Cg5+ y Dd3+ añaden atacantes con jaque, Dg3 lo mantiene expuesto."),
         arrows: [{ uci: "d3h7", tone: "key" }, { uci: "f3g5", tone: "route" }, { uci: "d1d3", tone: "route" }],

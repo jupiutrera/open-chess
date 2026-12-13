@@ -214,7 +214,7 @@ export const BENONI: Lesson[] = [
         kind: 'puzzle',
         fen: B5_HOOK,
         before: B5_HOOK_LAST,
-        text: l('Break it open: …b5!', 'Ábrelo: ¡…b5!'),
+        text: l('Break it open with the lever — the en-passant hook forces the capture.', 'Ábrelo con la palanca: el gancho al paso fuerza la captura.'),
         moves: uci(B5_HOOK, 'b5 axb6 Nxb6'),
         why: l(
           '…b5! uses the en-passant hook. axb6 is forced; …Nxb6 recaptures with the knight on the open b-file, majority intact.',
@@ -227,7 +227,7 @@ export const BENONI: Lesson[] = [
         kind: 'puzzle',
         fen: E4_OUTPOST_PROMPT,
         before: E4_OUTPOST_PROMPT_LAST,
-        text: l('Take the centre pawn: …Nxe4!', 'Toma el peón central: ¡…Cxe4!'),
+        text: l('Take the centre pawn and plant the knight deep inside.', 'Toma el peón central y planta el caballo muy dentro.'),
         moves: uci(E4_OUTPOST_PROMPT, 'Nxe4'),
         why: l(
           '…Nxe4! wins the centre pawn and plants the knight deep inside White’s broad centre. Space fights back with piece pressure.',
@@ -240,7 +240,7 @@ export const BENONI: Lesson[] = [
         kind: 'puzzle',
         fen: SEMI_CENTER,
         before: SEMI_CENTER_LAST,
-        text: l('Claim the centre: …d5!', 'Toma el centro: ¡…d5!'),
+        text: l('Claim the centre instead of clinging to the old structure.', 'Reclama el centro en vez de aferrarte a la estructura vieja.'),
         moves: uci(SEMI_CENTER, 'd5'),
         why: l(
           '…d5! is the correct change of character. When White gives up the d5 wedge, Black uses the free development and central space instead of clinging to …d6 structures.',
@@ -278,8 +278,8 @@ export const BENONI: Lesson[] = [
         fen: B5_TRAP,
         before: B5_TRAP_LAST,
         text: l(
-          '…a6 secretly guards b5: Bd3 “seeing” the break square changes nothing.',
-          '…a6 protege b5 en secreto: que Ad3 “vea” la casilla de ruptura no cambia nada.',
+          'The quiet pawn secretly guards the break square — merely seeing it changes nothing.',
+          'El peón tranquilo guarda en secreto la casilla de ruptura: verla no cambia nada.',
         ),
         arrows: [...arrows('key', 'a6b5'), ...arrows('plan', 'b7b5')],
         marks: [marks('key', 'a6')[0], marks('key', 'b5')[0]],
@@ -288,7 +288,7 @@ export const BENONI: Lesson[] = [
         kind: 'puzzle',
         fen: B5_TRAP,
         before: B5_TRAP_LAST,
-        text: l('…b5! Collect the greedy bishop.', '¡…b5! Cobra el alfil codicioso.'),
+        text: l('Break with the lever — collect the greedy bishop that grabs it.', 'Rompe con la palanca: cobra al alfil codicioso que la toma.'),
         moves: uci(B5_TRAP, 'b5 Bxb5 axb5'),
         why: l(
           '…b5! is the Benoni lever. Bxb5 loses the bishop to …axb5 because the a6 pawn was the hidden defender; without the capture, Black simply gains queenside space.',
@@ -314,7 +314,7 @@ export const BENONI: Lesson[] = [
         kind: 'puzzle',
         fen: SEMI_B4,
         before: SEMI_B4_LAST,
-        text: l('…Nb4! is no offence at all.', '¡…Ab4! no es ninguna ofensa.'),
+        text: l('No offence at all — simply take the overextended pawn.', 'Ninguna ofensa: toma sin más el peón sobreextendido.'),
         moves: uci(SEMI_B4, 'Bxb4 Nbd2 O-O'),
         why: l(
           '…Bxb4! simply takes the overextended pawn. White can chase the bishop later, but a pawn is a pawn; Black castles and the premature queenside lunge has only created weaknesses.',

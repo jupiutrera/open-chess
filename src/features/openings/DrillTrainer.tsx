@@ -23,7 +23,7 @@ import { db, type RepertoireRow } from '../../db/db'
 import { uciArrow } from '../../board/shapes'
 import type { DrawShape } from '@lichess-org/chessground/draw'
 import { SYSTEMS } from '../lessons/systems'
-import { SPLIT, addMiss, clearMiss, countRep, loadMisses, systemCards, type DrillPart } from '../lessons/systems/drill'
+import { SPLIT, addMiss, clearMiss, countRep, loadMisses, markDrillDone, systemCards, type DrillPart } from '../lessons/systems/drill'
 import { systemNote, whatFollows } from '../lessons/systems/notes'
 import { BoardNote } from '../../board/BoardNote'
 import { BoardNotesSwitch } from '../../board/BoardNotesSwitch'
@@ -230,6 +230,10 @@ export default function DrillTrainer() {
     })
   }, [drill.score.xp])
   const [lifetimeAccuracy, setLifetimeAccuracy] = useState<number | null>(null)
+  // a finished system session is recorded so its Learn chip can show completed
+  useEffect(() => {
+    if (system && drill.phase === 'session-done') void markDrillDone(system, part)
+  }, [system, part, drill.phase])
   useEffect(() => {
     if (drill.phase !== 'session-done') return
     void db.drillAttempts.toArray().then((rows) => {

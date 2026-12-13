@@ -1,199 +1,199 @@
 {
-  "lessons": {
-    "dutch-setup": {
-      "title": "Construisez la hollandaise dès le premier coup",
-      "intro": "La hollandaise commence avant le développement : f5 est la première décision. Jouez vous-même la structure contre la ligne principale et chaque système anti-hollandais probable.",
-      "steps": [
-        "Voici la cible Leningrad, pion f5, cavalier f6, fou g7, roi roqué.",
-        "Jouez la structure Leningrad principale à la main depuis le premier coup.",
-        "Maintenant reconstruisez la ligne principale Leningrad de mémoire.",
-        "Les Blancs essaient Fg5 contre la hollandaise. Suivez la réponse Leningrad calme.",
-        "Rappelez-vous la réponse à Fg5 depuis le premier coup.",
-        "Les Blancs choisissent Cc3 et des idées rapides d’e4.",
-        "Les Blancs gambitent avec e4. Rappelez-vous la défense disciplinée du Staunton.",
-        "Les Blancs restent calmes avec Cf3 et Ff4.",
-        "L’ordre est concret, f5 d’abord, Cf6 ensuite."
-      ],
-      "notes": {
-        "1": {
-          "1": "f5 attaque e4 avant que les Blancs ne l’occupent.",
-          "3": "Cf6 développe et renforce le contrôle d’e4.",
-          "5": "g6 choisit la Leningrad : le fou pressera le centre depuis g7.",
-          "7": "Le fou devient une pièce centrale à longue portée.",
-          "9": "Roquez avant d’ouvrir le centre : f5 a déjà desserré votre roi.",
-          "11": "d6 soutient …e5 et contrôle l’avance blanche e5.",
-          "13": "La dame soutient …e5 et peut ensuite glisser vers l’aile roi."
-        },
-        "2": {
-          "1": "f5 attaque e4 avant que les Blancs ne l’occupent.",
-          "3": "Cf6 développe et renforce le contrôle d’e4.",
-          "5": "g6 choisit la Leningrad : le fou pressera le centre depuis g7.",
-          "7": "Le fou devient une pièce centrale à longue portée.",
-          "9": "Roquez avant d’ouvrir le centre : f5 a déjà desserré votre roi.",
-          "11": "d6 soutient …e5 et contrôle l’avance blanche e5.",
-          "13": "La dame soutient …e5 et peut ensuite glisser vers l’aile roi."
-        },
-        "3": {
-          "1": "f5 attaque e4 avant que les Blancs ne l’occupent.",
-          "3": "g6 choisit la Leningrad : le fou pressera le centre depuis g7.",
-          "5": "Le fou devient une pièce centrale à longue portée.",
-          "7": "d6 garde le centre compact pendant le développement.",
-          "9": "Demandez au fou de choisir sa case avant toute clouade.",
-          "11": "Le cavalier sort maintenant sans être cloué sur la dame.",
-          "13": "Roquez et gardez la coquille Leningrad intacte."
-        },
-        "4": {
-          "1": "f5 attaque e4 avant que les Blancs ne l’occupent.",
-          "3": "g6 choisit la Leningrad : le fou pressera le centre depuis g7.",
-          "5": "Le fou devient une pièce centrale à longue portée.",
-          "7": "d6 garde le centre compact pendant le développement.",
-          "9": "Demandez au fou de choisir sa case avant toute clouade.",
-          "11": "Le cavalier sort maintenant sans être cloué sur la dame.",
-          "13": "Roquez et gardez la coquille Leningrad intacte."
-        },
-        "5": {
-          "1": "f5 attaque e4 avant que les Blancs ne l’occupent.",
-          "3": "Cf6 développe et renforce le contrôle d’e4.",
-          "5": "Les Blancs préparent e4 vite : plantez …d5 au centre.",
-          "7": "e6 soutient d5 et ouvre le fou.",
-          "9": "Le fou couvre les cases noires et prépare le roque.",
-          "11": "Roquez, puis choisissez entre …c5 et un plan Stonewall."
-        },
-        "6": {
-          "1": "f5 attaque e4 avant que les Blancs ne l’occupent.",
-          "3": "Prenez le pion offert une fois ; refuser donne le centre gratuitement.",
-          "5": "Développez et ripostez au lieu de garder le pion à tout prix.",
-          "7": "Rendez le matériel pour un centre solide avant que les lignes blanches ne brûlent."
-        },
-        "7": {
-          "1": "f5 attaque e4 avant que les Blancs ne l’occupent.",
-          "3": "Cf6 développe et renforce le contrôle d’e4.",
-          "5": "g6 choisit la Leningrad : le fou pressera le centre depuis g7.",
-          "7": "Le fou devient une pièce centrale à longue portée.",
-          "9": "d6 soutient la future rupture …e5 et garde le centre compact.",
-          "11": "Roquez d’abord : la Leningrad marche quand votre roi n’est pas la cible."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de la dame, mais te donnent une cible.",
-          "2": "Les Blancs prennent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …Nf6 et tu continues de développer.",
-          "4": "Les Blancs préparent un fianchetto et une pression sur la grande diagonale, mais dépensent un tempo en solidité. Tu réponds …g6 et tu contestes la diagonale.",
-          "6": "Les Blancs placent le fou sur la grande diagonale, mais ne peuvent pas encore attaquer ton roque affaibli.",
-          "8": "Les Blancs développent et contrôlent e5, mais n'empêchent pas ta formation Leningrad. Tu roques avant d'ouvrir le centre.",
-          "10": "Les Blancs mettent leur roi en sécurité et attendent ton plan central, mais cèdent l'initiative. Tu réponds …d6 et tu prépares …e5.",
-          "12": "Les Blancs développent et luttent pour le contrôle central, mais engagent le cavalier avant que la tension soit résolue."
-        },
-        "2": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de la dame, mais te donnent une cible.",
-          "2": "Les Blancs prennent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …Nf6 et tu continues de développer.",
-          "4": "Les Blancs préparent un fianchetto et une pression sur la grande diagonale, mais dépensent un tempo en solidité. Tu réponds …g6 et tu contestes la diagonale.",
-          "6": "Les Blancs placent le fou sur la grande diagonale, mais ne peuvent pas encore attaquer ton roque affaibli.",
-          "8": "Les Blancs développent et contrôlent e5, mais n'empêchent pas ta formation Leningrad. Tu roques avant d'ouvrir le centre.",
-          "10": "Les Blancs mettent leur roi en sécurité et attendent ton plan central, mais cèdent l'initiative. Tu réponds …d6 et tu prépares …e5.",
-          "12": "Les Blancs développent et luttent pour le contrôle central, mais engagent le cavalier avant que la tension soit résolue."
-        },
-        "3": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de la dame, mais te donnent une cible.",
-          "2": "Les Blancs évitent les lignes principales et préparent à harceler ton cavalier, mais négligent le développement central. Tu réponds …g6 calmement.",
-          "4": "Les Blancs consolident d4 et préparent leur développement, mais construisent tranquillement au lieu de punir f5. Tu réponds …Bg7 et tu continues la carapace.",
-          "6": "Les Blancs développent vers ton roque exposé, mais n'ont aucune menace immédiate. Tu réponds …d6, soutenant …e5.",
-          "8": "Les Blancs développent et visent e5, mais te laissent le temps de poser une question au fou.",
-          "10": "Les Blancs reculent tout en gardant la pression sur le roque, mais perdent un tempo avec la même pièce. Tu réponds …Nf6 et tu contrôles e4.",
-          "12": "Les Blancs roquent et achèvent une formation calme, mais n'ont pas puni f5. Tu roques aussi et tu compares l'activité."
-        },
-        "4": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de la dame, mais te donnent une cible.",
-          "2": "Les Blancs évitent les lignes principales et préparent à harceler ton cavalier, mais négligent le développement central. Tu réponds …g6 calmement.",
-          "4": "Les Blancs consolident d4 et préparent leur développement, mais construisent tranquillement au lieu de punir f5. Tu réponds …Bg7 et tu continues la carapace.",
-          "6": "Les Blancs développent vers ton roque exposé, mais n'ont aucune menace immédiate. Tu réponds …d6, soutenant …e5.",
-          "8": "Les Blancs développent et visent e5, mais te laissent le temps de poser une question au fou.",
-          "10": "Les Blancs reculent tout en gardant la pression sur le roque, mais perdent un tempo avec la même pièce. Tu réponds …Nf6 et tu contrôles e4.",
-          "12": "Les Blancs roquent et achèvent une formation calme, mais n'ont pas puni f5. Tu roques aussi et tu compares l'activité."
-        },
-        "5": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de la dame, mais te donnent une cible.",
-          "2": "Les Blancs développent et préparent e4, mais bloquent le pion c et révèlent leur plan tôt.",
-          "4": "Les Blancs clouent le cavalier et peuvent doubler vos pions, mais exposent le fou. Vous répondez …d5 et revendiquez l'espace au centre.",
-          "6": "Les Blancs soutiennent d4 et préparent le développement, mais vous laissent le temps de consolider. Vous répondez …e6 et gardez le Stonewall compact.",
-          "8": "Les Blancs développent et contrôlent e5, mais ne peuvent pas facilement exploiter vos cases noires affaiblies. Vous répondez …Be7 et préparez le roque.",
-          "10": "Les Blancs visent h7 et développent activement, mais manquent encore de pression centrale. Vous roquez avant tout sacrifice."
-        },
-        "6": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de la dame, mais te donnent une cible.",
-          "2": "Les Blancs gambitent un pion pour ouvrir des lignes contre votre roi, mais le matériel peut être rendu. Vous répondez …fxe4 sans avidité.",
-          "4": "Les Blancs développent et font pression sur le pion e4, mais investissent du temps dans l'attaque. Vous répondez …Nf6 et continuez à développer.",
-          "6": "Les Blancs tentent de faire éclater le centre et de récupérer le pion, mais affaiblissent leur roi."
-        },
-        "7": {
-          "0": "Les Blancs s'emparent du centre et ouvrent le fou de la dame, mais te donnent une cible.",
-          "2": "Les Blancs développent calmement et contrôlent e5, mais ne défient pas directement f5. Vous répondez …Nf6 et renforcez e4.",
-          "4": "Les Blancs développent en dehors de la chaîne de pions et visent c7 et e5, mais retardent la tension centrale.",
-          "6": "Les Blancs consolident d4 et préparent leur développement, mais construisent tranquillement au lieu de punir f5. Tu réponds …Bg7 et tu continues la carapace.",
-          "8": "Les Blancs développent vers l'aile roi, mais ne créent toujours aucune menace immédiate. Vous répondez …d6 et préparez …e5.",
-          "10": "Les Blancs roquent et achèvent une formation calme, mais n'ont pas puni f5. Tu roques aussi et tu compares l'activité."
-        }
-      }
+ "lessons": {
+  "dutch-setup": {
+   "title": "Construisez la hollandaise dès le premier coup",
+   "intro": "La hollandaise commence avant le développement : f5 est la première décision. Jouez vous-même la structure contre la ligne principale et chaque système anti-hollandais probable.",
+   "steps": [
+    "Voici la cible Leningrad, pion f5, cavalier f6, fou g7, roi roqué.",
+    "Jouez la structure Leningrad principale à la main depuis le premier coup.",
+    "Maintenant reconstruisez la ligne principale Leningrad de mémoire.",
+    "Les Blancs essaient Fg5 contre la hollandaise. Suivez la réponse Leningrad calme.",
+    "Rappelez-vous la réponse à Fg5 depuis le premier coup.",
+    "Les Blancs choisissent Cc3 et des idées rapides d’e4.",
+    "Les Blancs gambitent avec e4. Rappelez-vous la défense disciplinée du Staunton.",
+    "Les Blancs restent calmes avec Cf3 et Ff4.",
+    "L’ordre est concret, f5 d’abord, Cf6 ensuite."
+   ],
+   "notes": {
+    "1": {
+     "1": "f5 attaque e4 avant que les Blancs ne l’occupent.",
+     "3": "Cf6 développe et renforce le contrôle d’e4.",
+     "5": "g6 choisit la Leningrad : le fou pressera le centre depuis g7.",
+     "7": "Le fou devient une pièce centrale à longue portée.",
+     "9": "Roquez avant d’ouvrir le centre : f5 a déjà desserré votre roi.",
+     "11": "d6 soutient …e5 et contrôle l’avance blanche e5.",
+     "13": "La dame soutient …e5 et peut ensuite glisser vers l’aile roi."
     },
-    "dutch-1": {
-      "title": "Hollandaise : le défi à e4",
-      "intro": "La hollandaise lance la lutte pour e4 dès le premier coup. Apprenez ce que f5 achète, ce qu’il affaiblit, et la différence entre Leningrad et Stonewall.",
-      "steps": [
-        "f5 est un coup combatif.",
-        "La Leningrad est une est-indienne avec f5 déjà joué, fou g7, roque, d6, cavalier f6.",
-        "Choisissez le coup de dame qui prépare la poussée centrale.",
-        "Vous avez pris une fois.",
-        "Occupez la case autour de laquelle toute la structure fut.",
-        "Ce4 utilise l’avant-poste avant que les Blancs ne l’échangent ou le minent."
-      ],
-      "why": {
-        "2": "De8 soutient …e5 tout en gardant la dame flexible ; elle peut ensuite glisser vers h5. Vous préparez la poussée avec les pièces avant d’engager un autre pion.",
-        "3": "Cf6 développe et riposte au lieu de s’accrocher au pion de plus. Contre les gambits, rendez le matériel pour le développement et le centre avant que l’initiative blanche ne s’embrase.",
-        "4": "Ce4 utilise l’avant-poste avant que les Blancs ne l’échangent ou le minent. Il relie aussi dame et fou aux idées d’attaque."
-      }
+    "2": {
+     "1": "f5 attaque e4 avant que les Blancs ne l’occupent.",
+     "3": "Cf6 développe et renforce le contrôle d’e4.",
+     "5": "g6 choisit la Leningrad : le fou pressera le centre depuis g7.",
+     "7": "Le fou devient une pièce centrale à longue portée.",
+     "9": "Roquez avant d’ouvrir le centre : f5 a déjà desserré votre roi.",
+     "11": "d6 soutient …e5 et contrôle l’avance blanche e5.",
+     "13": "La dame soutient …e5 et peut ensuite glisser vers l’aile roi."
     },
-    "dutch-2": {
-      "title": "Plans de milieu hollandais",
-      "intro": "Les deux structures hollandaises sont des systèmes d’attaque, mais l’attaque se construit. Apprenez quand percer avec e5, comment les pièces Stonewall basculent à l’aile roi et ce que les blancs veulent échanger.",
-      "steps": [
-        "Dans la Leningrad, le développement précède la poussée.",
-        "Frappez maintenant.",
-        "L’attaque Stonewall se construit d’abord avec les pièces, cavalier e4, cavalier d7, dame vers h6.",
-        "Amenez votre dame dans l’attaque.",
-        "Développez avec pression.",
-        "Cc6 développe vers d4 et e5 tout en gardant la grande diagonale vivante."
-      ],
-      "why": {
-        "1": "e5 est la récompense de la Leningrad. Même si le pion est échangé, les noirs gagnent de l’influence centrale, ouvrent la grande diagonale et libèrent leurs pièces.",
-        "3": "Dh6 attaque h2 et se connecte au fou d6. Ce n’est pas encore mat, mais chaque nouvel attaquant forcera les blancs sur des cases passives.",
-        "4": "Cc6 développe vers d4 et e5 tout en gardant la grande diagonale vivante. Dans la Leningrad, l’activité compte plus que l’esthétique des pions."
-      }
+    "3": {
+     "1": "f5 attaque e4 avant que les Blancs ne l’occupent.",
+     "3": "g6 choisit la Leningrad : le fou pressera le centre depuis g7.",
+     "5": "Le fou devient une pièce centrale à longue portée.",
+     "7": "d6 garde le centre compact pendant le développement.",
+     "9": "Demandez au fou de choisir sa case avant toute clouade.",
+     "11": "Le cavalier sort maintenant sans être cloué sur la dame.",
+     "13": "Roquez et gardez la coquille Leningrad intacte."
     },
-    "dutch-3": {
-      "title": "Pièges et dangers hollandais",
-      "intro": "Le même pion qui contrôle e4 expose votre roi. Apprenez à survivre aux gambits, punir les centres imprudents et utiliser la poussée de pions Stonewall.",
-      "steps": [
-        "Les systèmes anti-hollandais attaquent le coup f5 lui-même, gambit Staunton, idées Fg5, g4 et h4.",
-        "Ne vous accrochez pas au butin.",
-        "Répondez précisément, puis résistez à l’envie de garder le matériel.",
-        "Exploitez le centre surchargé.",
-        "Brisez le mur défensif.",
-        "Montrez pourquoi f5 et Cf6 surveillaient e4.",
-        "Le cavalier et le pion f attaquent e4 alors qu’un seul cavalier le défend."
-      ],
-      "why": {
-        "1": "d5 rend le matériel pour un centre solide et un développement rapide. Les lignes ouvertes blanches perdent leur carburant, tandis que les noirs gardent le roi le plus sain et le jeu le plus facile.",
-        "2": "Prendre une fois est correct ; vouloir tout garder ne l’est pas. Après h3, d5 plante un centre et ouvre des lignes de développement au lieu de défendre éternellement un pion de plus en prise.",
-        "3": "Cxe4 est la punition directe. e4 est attaqué par le cavalier et le pion f alors qu’un seul cavalier le défend ; les noirs gagnent donc la bataille centrale et gardent un jeu actif.",
-        "4": "g4 utilise le pion h3 comme crochet. Si les blancs prennent, fxg4 ouvre la colonne f et attire des défenseurs, exactement ce que veut l’attaque Stonewall.",
-        "5": "Le cavalier et le pion f attaquent e4 alors qu’un seul cavalier le défend. Les Noirs échangent les cavaliers et gagnent le pion central."
-      }
+    "4": {
+     "1": "f5 attaque e4 avant que les Blancs ne l’occupent.",
+     "3": "g6 choisit la Leningrad : le fou pressera le centre depuis g7.",
+     "5": "Le fou devient une pièce centrale à longue portée.",
+     "7": "d6 garde le centre compact pendant le développement.",
+     "9": "Demandez au fou de choisir sa case avant toute clouade.",
+     "11": "Le cavalier sort maintenant sans être cloué sur la dame.",
+     "13": "Roquez et gardez la coquille Leningrad intacte."
+    },
+    "5": {
+     "1": "f5 attaque e4 avant que les Blancs ne l’occupent.",
+     "3": "Cf6 développe et renforce le contrôle d’e4.",
+     "5": "Les Blancs préparent e4 vite : plantez …d5 au centre.",
+     "7": "e6 soutient d5 et ouvre le fou.",
+     "9": "Le fou couvre les cases noires et prépare le roque.",
+     "11": "Roquez, puis choisissez entre …c5 et un plan Stonewall."
+    },
+    "6": {
+     "1": "f5 attaque e4 avant que les Blancs ne l’occupent.",
+     "3": "Prenez le pion offert une fois ; refuser donne le centre gratuitement.",
+     "5": "Développez et ripostez au lieu de garder le pion à tout prix.",
+     "7": "Rendez le matériel pour un centre solide avant que les lignes blanches ne brûlent."
+    },
+    "7": {
+     "1": "f5 attaque e4 avant que les Blancs ne l’occupent.",
+     "3": "Cf6 développe et renforce le contrôle d’e4.",
+     "5": "g6 choisit la Leningrad : le fou pressera le centre depuis g7.",
+     "7": "Le fou devient une pièce centrale à longue portée.",
+     "9": "d6 soutient la future rupture …e5 et garde le centre compact.",
+     "11": "Roquez d’abord : la Leningrad marche quand votre roi n’est pas la cible."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "0": "Les Blancs s'emparent du centre et ouvrent le fou de la dame, mais te donnent une cible.",
+     "2": "Les Blancs prennent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …Nf6 et tu continues de développer.",
+     "4": "Les Blancs préparent un fianchetto et une pression sur la grande diagonale, mais dépensent un tempo en solidité. Tu réponds …g6 et tu contestes la diagonale.",
+     "6": "Les Blancs placent le fou sur la grande diagonale, mais ne peuvent pas encore attaquer ton roque affaibli.",
+     "8": "Les Blancs développent et contrôlent e5, mais n'empêchent pas ta formation Leningrad. Tu roques avant d'ouvrir le centre.",
+     "10": "Les Blancs mettent leur roi en sécurité et attendent ton plan central, mais cèdent l'initiative. Tu réponds …d6 et tu prépares …e5.",
+     "12": "Les Blancs développent et luttent pour le contrôle central, mais engagent le cavalier avant que la tension soit résolue."
+    },
+    "2": {
+     "0": "Les Blancs s'emparent du centre et ouvrent le fou de la dame, mais te donnent une cible.",
+     "2": "Les Blancs prennent de l'espace à l'aile dame et contrôlent d5, mais affaiblissent d4. Tu réponds …Nf6 et tu continues de développer.",
+     "4": "Les Blancs préparent un fianchetto et une pression sur la grande diagonale, mais dépensent un tempo en solidité. Tu réponds …g6 et tu contestes la diagonale.",
+     "6": "Les Blancs placent le fou sur la grande diagonale, mais ne peuvent pas encore attaquer ton roque affaibli.",
+     "8": "Les Blancs développent et contrôlent e5, mais n'empêchent pas ta formation Leningrad. Tu roques avant d'ouvrir le centre.",
+     "10": "Les Blancs mettent leur roi en sécurité et attendent ton plan central, mais cèdent l'initiative. Tu réponds …d6 et tu prépares …e5.",
+     "12": "Les Blancs développent et luttent pour le contrôle central, mais engagent le cavalier avant que la tension soit résolue."
+    },
+    "3": {
+     "0": "Les Blancs s'emparent du centre et ouvrent le fou de la dame, mais te donnent une cible.",
+     "2": "Les Blancs évitent les lignes principales et préparent à harceler ton cavalier, mais négligent le développement central. Tu réponds …g6 calmement.",
+     "4": "Les Blancs consolident d4 et préparent leur développement, mais construisent tranquillement au lieu de punir f5. Tu réponds …Bg7 et tu continues la carapace.",
+     "6": "Les Blancs développent vers ton roque exposé, mais n'ont aucune menace immédiate. Tu réponds …d6, soutenant …e5.",
+     "8": "Les Blancs développent et visent e5, mais te laissent le temps de poser une question au fou.",
+     "10": "Les Blancs reculent tout en gardant la pression sur le roque, mais perdent un tempo avec la même pièce. Tu réponds …Nf6 et tu contrôles e4.",
+     "12": "Les Blancs roquent et achèvent une formation calme, mais n'ont pas puni f5. Tu roques aussi et tu compares l'activité."
+    },
+    "4": {
+     "0": "Les Blancs s'emparent du centre et ouvrent le fou de la dame, mais te donnent une cible.",
+     "2": "Les Blancs évitent les lignes principales et préparent à harceler ton cavalier, mais négligent le développement central. Tu réponds …g6 calmement.",
+     "4": "Les Blancs consolident d4 et préparent leur développement, mais construisent tranquillement au lieu de punir f5. Tu réponds …Bg7 et tu continues la carapace.",
+     "6": "Les Blancs développent vers ton roque exposé, mais n'ont aucune menace immédiate. Tu réponds …d6, soutenant …e5.",
+     "8": "Les Blancs développent et visent e5, mais te laissent le temps de poser une question au fou.",
+     "10": "Les Blancs reculent tout en gardant la pression sur le roque, mais perdent un tempo avec la même pièce. Tu réponds …Nf6 et tu contrôles e4.",
+     "12": "Les Blancs roquent et achèvent une formation calme, mais n'ont pas puni f5. Tu roques aussi et tu compares l'activité."
+    },
+    "5": {
+     "0": "Les Blancs s'emparent du centre et ouvrent le fou de la dame, mais te donnent une cible.",
+     "2": "Les Blancs développent et préparent e4, mais bloquent le pion c et révèlent leur plan tôt.",
+     "4": "Les Blancs clouent le cavalier et peuvent doubler vos pions, mais exposent le fou. Vous répondez …d5 et revendiquez l'espace au centre.",
+     "6": "Les Blancs soutiennent d4 et préparent le développement, mais vous laissent le temps de consolider. Vous répondez …e6 et gardez le Stonewall compact.",
+     "8": "Les Blancs développent et contrôlent e5, mais ne peuvent pas facilement exploiter vos cases noires affaiblies. Vous répondez …Be7 et préparez le roque.",
+     "10": "Les Blancs visent h7 et développent activement, mais manquent encore de pression centrale. Vous roquez avant tout sacrifice."
+    },
+    "6": {
+     "0": "Les Blancs s'emparent du centre et ouvrent le fou de la dame, mais te donnent une cible.",
+     "2": "Les Blancs gambitent un pion pour ouvrir des lignes contre votre roi, mais le matériel peut être rendu. Vous répondez …fxe4 sans avidité.",
+     "4": "Les Blancs développent et font pression sur le pion e4, mais investissent du temps dans l'attaque. Vous répondez …Nf6 et continuez à développer.",
+     "6": "Les Blancs tentent de faire éclater le centre et de récupérer le pion, mais affaiblissent leur roi."
+    },
+    "7": {
+     "0": "Les Blancs s'emparent du centre et ouvrent le fou de la dame, mais te donnent une cible.",
+     "2": "Les Blancs développent calmement et contrôlent e5, mais ne défient pas directement f5. Vous répondez …Nf6 et renforcez e4.",
+     "4": "Les Blancs développent en dehors de la chaîne de pions et visent c7 et e5, mais retardent la tension centrale.",
+     "6": "Les Blancs consolident d4 et préparent leur développement, mais construisent tranquillement au lieu de punir f5. Tu réponds …Bg7 et tu continues la carapace.",
+     "8": "Les Blancs développent vers l'aile roi, mais ne créent toujours aucune menace immédiate. Vous répondez …d6 et préparez …e5.",
+     "10": "Les Blancs roquent et achèvent une formation calme, mais n'ont pas puni f5. Tu roques aussi et tu compares l'activité."
+    }
+   }
   },
-  "systems": {
-    "dutch": {
-      "name": "Défense hollandaise",
-      "tagline": "Battez-vous pour e4, choisissez Leningrad ou Stonewall et respectez le prix du roi"
-    }
+  "dutch-1": {
+   "title": "Hollandaise : le défi à e4",
+   "intro": "La hollandaise lance la lutte pour e4 dès le premier coup. Apprenez ce que f5 achète, ce qu’il affaiblit, et la différence entre Leningrad et Stonewall.",
+   "steps": [
+    "f5 est un coup combatif.",
+    "La Leningrad est une est-indienne avec f5 déjà joué, fou g7, roque, d6, cavalier f6.",
+    "Choisissez le coup de dame qui prépare la poussée centrale.",
+    "Vous avez pris une fois.",
+    "Occupez la case autour de laquelle toute la structure fut.",
+    "Ce4 utilise l’avant-poste avant que les Blancs ne l’échangent ou le minent."
+   ],
+   "why": {
+    "2": "De8 soutient …e5 tout en gardant la dame flexible ; elle peut ensuite glisser vers h5. Vous préparez la poussée avec les pièces avant d’engager un autre pion.",
+    "3": "Cf6 développe et riposte au lieu de s’accrocher au pion de plus. Contre les gambits, rendez le matériel pour le développement et le centre avant que l’initiative blanche ne s’embrase.",
+    "4": "Ce4 utilise l’avant-poste avant que les Blancs ne l’échangent ou le minent. Il relie aussi dame et fou aux idées d’attaque."
+   }
+  },
+  "dutch-2": {
+   "title": "Plans de milieu hollandais",
+   "intro": "Les deux structures hollandaises sont des systèmes d’attaque, mais l’attaque se construit. Apprenez quand percer avec e5, comment les pièces Stonewall basculent à l’aile roi et ce que les blancs veulent échanger.",
+   "steps": [
+    "Dans la Leningrad, le développement précède la poussée.",
+    "Frappez maintenant.",
+    "L’attaque Stonewall se construit d’abord avec les pièces, cavalier e4, cavalier d7, dame vers h6.",
+    "Amenez votre dame dans l’attaque.",
+    "Développez avec pression.",
+    "Cc6 développe vers d4 et e5 tout en gardant la grande diagonale vivante."
+   ],
+   "why": {
+    "1": "e5 est la récompense de la Leningrad. Même si le pion est échangé, les noirs gagnent de l’influence centrale, ouvrent la grande diagonale et libèrent leurs pièces.",
+    "3": "Dh6 attaque h2 et se connecte au fou d6. Ce n’est pas encore mat, mais chaque nouvel attaquant forcera les blancs sur des cases passives.",
+    "4": "Cc6 développe vers d4 et e5 tout en gardant la grande diagonale vivante. Dans la Leningrad, l’activité compte plus que l’esthétique des pions."
+   }
+  },
+  "dutch-3": {
+   "title": "Pièges et dangers hollandais",
+   "intro": "Le même pion qui contrôle e4 expose votre roi. Apprenez à survivre aux gambits, punir les centres imprudents et utiliser la poussée de pions Stonewall.",
+   "steps": [
+    "反荷兰体系攻击推兵本身——用钩与杠杆对付它。",
+    "Ne vous accrochez pas au butin.",
+    "Répondez précisément, puis résistez à l’envie de garder le matériel.",
+    "Exploitez le centre surchargé.",
+    "Brisez le mur défensif.",
+    "展示为什么兵和马都盯着那格。",
+    "Le cavalier et le pion f attaquent e4 alors qu’un seul cavalier le défend."
+   ],
+   "why": {
+    "1": "d5 rend le matériel pour un centre solide et un développement rapide. Les lignes ouvertes blanches perdent leur carburant, tandis que les noirs gardent le roi le plus sain et le jeu le plus facile.",
+    "2": "Prendre une fois est correct ; vouloir tout garder ne l’est pas. Après h3, d5 plante un centre et ouvre des lignes de développement au lieu de défendre éternellement un pion de plus en prise.",
+    "3": "Cxe4 est la punition directe. e4 est attaqué par le cavalier et le pion f alors qu’un seul cavalier le défend ; les noirs gagnent donc la bataille centrale et gardent un jeu actif.",
+    "4": "g4 utilise le pion h3 comme crochet. Si les blancs prennent, fxg4 ouvre la colonne f et attire des défenseurs, exactement ce que veut l’attaque Stonewall.",
+    "5": "Le cavalier et le pion f attaquent e4 alors qu’un seul cavalier le défend. Les Noirs échangent les cavaliers et gagnent le pion central."
+   }
   }
+ },
+ "systems": {
+  "dutch": {
+   "name": "Défense hollandaise",
+   "tagline": "Battez-vous pour e4, choisissez Leningrad ou Stonewall et respectez le prix du roi"
+  }
+ }
 }

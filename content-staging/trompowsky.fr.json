@@ -1,137 +1,137 @@
 {
-  "lessons": {
-    "trompowsky-setup": {
-      "title": "Construisez le Trompowsky dès le premier coup",
-      "intro": "Ne mémorisez pas un coup de fou : apprenez la question qu’il pose. Jouez la ligne principale …Ce4 à la main, puis répétez les branches structurelles après …d5 et …g6.",
-      "steps": [
-        "Le marché Trompowsky : poursuite …Ce4, expulsion f3, rupture e4 préparée.",
-        "Jouez la ligne principale …Ce4 : suivez les flèches et les raisons.",
-        "Maintenant de mémoire. Même question, même lutte de tempos, sans flèches.",
-        "Les Noirs vous ignorent avec …d5. Suivez les flèches et infligez le dégât structurel.",
-        "La branche structurelle …d5 de mémoire.",
-        "Les Noirs préparent un fianchetto avec …g6. Suivez les flèches : prenez avant que la structure ne s’échappe.",
-        "La branche structurelle …g6 de mémoire.",
-        "Trois prix : le temps après …Ce4, les dégâts après …d5/…g6."
-      ],
-      "why": {},
-      "notes": {
-        "1": {
-          "0": "Revendiquez d’abord l’espace central. d4 dégage aussi c1, donc le fou de cases sombres peut poser sa question immédiatement.",
-          "2": "Attaquez le cavalier avant de développer normalement. Les Noirs doivent décider immédiatement d’autoriser les pions doublés, de reculer, ou de chasser votre fou.",
-          "4": "Glissez en f4, pas retour à la maison. Le fou reste actif, surveille e5 et garde l’option de revenir en g5 après que les Noirs auront affaibli le clouage.",
-          "6": "Bottez le cavalier avec f3. Vous ne déplacez pas juste un pion : vous regagnez le tempo que les Noirs ont essayé de voler avec …Ce4 et préparez e4.",
-          "8": "Soutenez d4 et ouvrez le fou de cases claires. Le centre semble modeste, mais f3 plus e3 signifie que e4 est désormais un vrai plan."
-        },
-        "2": {
-          "0": "Revendiquez d’abord l’espace central. d4 dégage aussi c1, donc le fou de cases sombres peut poser sa question immédiatement.",
-          "2": "Attaquez le cavalier avant de développer normalement. Les Noirs doivent décider immédiatement d’autoriser les pions doublés, de reculer, ou de chasser votre fou.",
-          "4": "Glissez en f4, pas retour à la maison. Le fou reste actif, surveille e5 et garde l’option de revenir en g5 après que les Noirs auront affaibli le clouage.",
-          "6": "Bottez le cavalier avec f3. Vous ne déplacez pas juste un pion : vous regagnez le tempo que les Noirs ont essayé de voler avec …Ce4 et préparez e4.",
-          "8": "Soutenez d4 et ouvrez le fou de cases claires. Le centre semble modeste, mais f3 plus e3 signifie que e4 est désormais un vrai plan."
-        },
-        "3": {
-          "0": "Commencez par d4. Le Trompowsky commence toujours par revendiquer le centre.",
-          "2": "Ag5 pose la question avant que les Noirs ne soient prêts. …d5 ignore l’attaque, donc l’échange est maintenant réel.",
-          "4": "Prenez en f6. Vous abandonnez la paire de fous, mais les pions f doublés sont une cible permanente et l’abri du roi noir est moins souple.",
-          "6": "Restez solide avec e3. Le dégât ne s’échappera pas ; protégez d’abord d4, puis utilisez c4 pour attaquer le point d5 fixe."
-        },
-        "4": {
-          "0": "Commencez par d4. Le Trompowsky commence toujours par revendiquer le centre.",
-          "2": "Ag5 pose la question avant que les Noirs ne soient prêts. …d5 ignore l’attaque, donc l’échange est maintenant réel.",
-          "4": "Prenez en f6. Vous abandonnez la paire de fous, mais les pions f doublés sont une cible permanente et l’abri du roi noir est moins souple.",
-          "6": "Restez solide avec e3. Le dégât ne s’échappera pas ; protégez d’abord d4, puis utilisez c4 pour attaquer le point d5 fixe."
-        },
-        "5": {
-          "0": "La même revendication centrale. Ne changez pas le premier coup simplement parce que les Noirs peuvent fianchetter.",
-          "2": "Ag5 reste le point. Le …g6 des Noirs dit que la structure compte moins que terminer le fianchetto.",
-          "4": "Prenez immédiatement. Parce que le pion e doit recapturer, les Noirs obtiennent des pions f doublés avant même que le fou du fianchetto n’atteigne g7.",
-          "6": "Consolidez avec e3. Contre la structure endommagée, vous voulez un centre stable, un développement rapide et plus tard une pression c4."
-        },
-        "6": {
-          "0": "La même revendication centrale. Ne changez pas le premier coup simplement parce que les Noirs peuvent fianchetter.",
-          "2": "Ag5 reste le point. Le …g6 des Noirs dit que la structure compte moins que terminer le fianchetto.",
-          "4": "Prenez immédiatement. Parce que le pion e doit recapturer, les Noirs obtiennent des pions f doublés avant même que le fou du fianchetto n’atteigne g7.",
-          "6": "Consolidez avec e3. Contre la structure endommagée, vous voulez un centre stable, un développement rapide et plus tard une pression c4."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Les Noirs développent vers le centre et empêchent e4, mais placent le cavalier exactement là où votre fou peut le questionner.",
-          "3": "Les Noirs attaquent votre fou et occupent e4. Le coût est de déplacer le même cavalier deux fois avant la fin du développement.",
-          "5": "Les Noirs revendiquent d5 et donnent au cavalier une case de retraite, mais fixent une cible centrale pour votre rupture e4.",
-          "7": "Le cavalier recule en f6. Les Noirs ont un centre solide, mais vous avez gagné du temps pour préparer e4."
-        },
-        "2": {
-          "1": "Les Noirs développent vers le centre et empêchent e4, mais placent le cavalier exactement là où votre fou peut le questionner.",
-          "3": "Les Noirs attaquent votre fou et occupent e4. Le coût est de déplacer le même cavalier deux fois avant la fin du développement.",
-          "5": "Les Noirs revendiquent d5 et donnent au cavalier une case de retraite, mais fixent une cible centrale pour votre rupture e4.",
-          "7": "Le cavalier recule en f6. Les Noirs ont un centre solide, mais vous avez gagné du temps pour préparer e4."
-        },
-        "3": {
-          "1": "Les Noirs développent et arrêtent e4, mais acceptent que le cavalier devienne une cible structurelle.",
-          "3": "Les Noirs occupent le centre et ignorent votre menace. En retour, ils espèrent que la paire de fous et la masse centrale compteront plus que le dégât.",
-          "5": "Les Noirs recapturent vers le centre avec le pion g. Le pion contrôle e5, mais la structure de la colonne f et l’abri du roi sont affaiblis."
-        },
-        "4": {
-          "1": "Les Noirs développent et arrêtent e4, mais acceptent que le cavalier devienne une cible structurelle.",
-          "3": "Les Noirs occupent le centre et ignorent votre menace. En retour, ils espèrent que la paire de fous et la masse centrale compteront plus que le dégât.",
-          "5": "Les Noirs recapturent vers le centre avec le pion g. Le pion contrôle e5, mais la structure de la colonne f et l’abri du roi sont affaiblis."
-        },
-        "5": {
-          "1": "Les Noirs développent le cavalier et gardent la position souple, mais ne révèlent pas encore comment le centre sera construit.",
-          "3": "Les Noirs préparent le fianchetto et ignorent l’attaque sur f6. Les cases sombres autour du roi gagnent un gardien, mais le cavalier est abandonné.",
-          "5": "Le pion e recapture parce que le fou ne le peut pas. Les Noirs gardent l’influence centrale, mais les pions f doublés sont fixés avant le début du développement."
-        },
-        "6": {
-          "1": "Les Noirs développent le cavalier et gardent la position souple, mais ne révèlent pas encore comment le centre sera construit.",
-          "3": "Les Noirs préparent le fianchetto et ignorent l’attaque sur f6. Les cases sombres autour du roi gagnent un gardien, mais le cavalier est abandonné.",
-          "5": "Le pion e recapture parce que le fou ne le peut pas. Les Noirs gardent l’influence centrale, mais les pions f doublés sont fixés avant le début du développement."
-        }
-      }
+ "lessons": {
+  "trompowsky-setup": {
+   "title": "Construisez le Trompowsky dès le premier coup",
+   "intro": "Ne mémorisez pas un coup de fou : apprenez la question qu’il pose. Jouez la ligne principale …Ce4 à la main, puis répétez les branches structurelles après …d5 et …g6.",
+   "steps": [
+    "Le marché Trompowsky : poursuite …Ce4, expulsion f3, rupture e4 préparée.",
+    "Jouez la ligne principale …Ce4 : suivez les flèches et les raisons.",
+    "Maintenant de mémoire. Même question, même lutte de tempos, sans flèches.",
+    "Les Noirs vous ignorent avec …d5. Suivez les flèches et infligez le dégât structurel.",
+    "La branche structurelle …d5 de mémoire.",
+    "Les Noirs préparent un fianchetto avec …g6. Suivez les flèches : prenez avant que la structure ne s’échappe.",
+    "La branche structurelle …g6 de mémoire.",
+    "Trois prix : le temps après …Ce4, les dégâts après …d5/…g6."
+   ],
+   "why": {},
+   "notes": {
+    "1": {
+     "0": "Revendiquez d’abord l’espace central. d4 dégage aussi c1, donc le fou de cases sombres peut poser sa question immédiatement.",
+     "2": "Attaquez le cavalier avant de développer normalement. Les Noirs doivent décider immédiatement d’autoriser les pions doublés, de reculer, ou de chasser votre fou.",
+     "4": "Glissez en f4, pas retour à la maison. Le fou reste actif, surveille e5 et garde l’option de revenir en g5 après que les Noirs auront affaibli le clouage.",
+     "6": "Bottez le cavalier avec f3. Vous ne déplacez pas juste un pion : vous regagnez le tempo que les Noirs ont essayé de voler avec …Ce4 et préparez e4.",
+     "8": "Soutenez d4 et ouvrez le fou de cases claires. Le centre semble modeste, mais f3 plus e3 signifie que e4 est désormais un vrai plan."
     },
-    "trompowsky-1": {
-      "title": "Plans Trompowsky : centre et structure",
-      "intro": "La question d’ouverture n’est que le début. Apprenez quand construire f3–e4, comment c4 attaque les structures de pions endommagées, pourquoi le clouage après …e6 compte, et pourquoi b2 est le prix de la sortie du fou.",
-      "steps": [
-        "f3 plus e3 prépare e4 : soutiens la rupture, ne la précipite pas.",
-        "Les Noirs ont développé le fou et fait confiance à la structure endommagée. Frappez le centre fixe maintenant.",
-        "Le pion e des Noirs a quitté e7, donc le cavalier est cloué à la dame. Prenez le centre.",
-        "e4 avec la clouée assurée : le centre pris en sécurité."
-      ],
-      "why": {
-        "1": "c4! est le sens de l’échange en f6 : interroge d5 pendant que les fous noirs ne sont pas coordonnés. Les dégâts structurels ne comptent que si tu les attaques.",
-        "2": "e4 ! exploite immédiatement le clouage. Le cavalier attaque le pion en théorie, mais le capturer entraîne les Noirs dans le piège dame contre pièce que vous verrez au niveau tactique."
-      },
-      "notes": {},
-      "theirNotes": {}
+    "2": {
+     "0": "Revendiquez d’abord l’espace central. d4 dégage aussi c1, donc le fou de cases sombres peut poser sa question immédiatement.",
+     "2": "Attaquez le cavalier avant de développer normalement. Les Noirs doivent décider immédiatement d’autoriser les pions doublés, de reculer, ou de chasser votre fou.",
+     "4": "Glissez en f4, pas retour à la maison. Le fou reste actif, surveille e5 et garde l’option de revenir en g5 après que les Noirs auront affaibli le clouage.",
+     "6": "Bottez le cavalier avec f3. Vous ne déplacez pas juste un pion : vous regagnez le tempo que les Noirs ont essayé de voler avec …Ce4 et préparez e4.",
+     "8": "Soutenez d4 et ouvrez le fou de cases claires. Le centre semble modeste, mais f3 plus e3 signifie que e4 est désormais un vrai plan."
     },
-    "trompowsky-2": {
-      "title": "Pièges Trompowsky : cupidité et rois lâches",
-      "intro": "Les tactiques Trompowsky apparaissent quand les Noirs saisissent du matériel trop tôt, ouvrent le centre avant de développer, ou roquent derrière des pions endommagés. Apprenez les déclencheurs et les punitions exactes.",
-      "steps": [
-        "…Cxc3 te double, mais bxc3 ouvre la colonne b et centre.",
-        "La dame noire a saisi c3 avec échec. Bloquez-la de la façon qui attaque la dame, puis continuez à chasser.",
-        "Les Noirs viennent d’ouvrir le centre trop tôt avec …e5. Récupérez le pion central.",
-        "Les Noirs ont roqué dans la structure endommagée de la colonne f. Commencez l’attaque et soyez prêt à recapturer en c4.",
-        "Les Noirs ont pris le pion empoisonné e4 avec le cavalier cloué. Dépouillez la dame et attaquez le cavalier isolé.",
-        "Les Noirs ont saisi b2. Reculez en gagnant du temps, puis construisez le large centre que le raid de la dame a payé.",
-        "Large centre acheté : le raid de dame payé en temps."
-      ],
-      "why": {
-        "1": "Re2! quitte la diagonale et laisse la dame en c3. Ignore l’appât : développe, roque, et chasse la dame hors-jeu à loisir.",
-        "2": "Axe5! gagne le pion : rien ne reprend en e5. C’est pourquoi Af4 était actif — la diagonale exacte qui punit les ruptures négligentes.",
-        "3": "Dh5 ! attaque immédiatement le fragile côté roi. Si les Noirs utilisent …dxc4 pour chercher du contre-jeu, Axc4 recapture avec tempo sur f7 et complète la structure d’attaque.",
-        "4": "Axd8! exploite la clouée. Après …Rxd8 le roi perd sa couverture, Cd2 frappe le cavalier isolé. Une prise de pion devient un désastre de sécurité du roi.",
-        "5": "Ad2! développe en frappant la dame ; après sa retraite, f4 soutient le centre vers e4. Un pion en moins, mais du temps et de l’espace en plus."
-      },
-      "notes": {},
-      "theirNotes": {}
+    "3": {
+     "0": "Commencez par d4. Le Trompowsky commence toujours par revendiquer le centre.",
+     "2": "Ag5 pose la question avant que les Noirs ne soient prêts. …d5 ignore l’attaque, donc l’échange est maintenant réel.",
+     "4": "Prenez en f6. Vous abandonnez la paire de fous, mais les pions f doublés sont une cible permanente et l’abri du roi noir est moins souple.",
+     "6": "Restez solide avec e3. Le dégât ne s’échappera pas ; protégez d’abord d4, puis utilisez c4 pour attaquer le point d5 fixe."
+    },
+    "4": {
+     "0": "Commencez par d4. Le Trompowsky commence toujours par revendiquer le centre.",
+     "2": "Ag5 pose la question avant que les Noirs ne soient prêts. …d5 ignore l’attaque, donc l’échange est maintenant réel.",
+     "4": "Prenez en f6. Vous abandonnez la paire de fous, mais les pions f doublés sont une cible permanente et l’abri du roi noir est moins souple.",
+     "6": "Restez solide avec e3. Le dégât ne s’échappera pas ; protégez d’abord d4, puis utilisez c4 pour attaquer le point d5 fixe."
+    },
+    "5": {
+     "0": "La même revendication centrale. Ne changez pas le premier coup simplement parce que les Noirs peuvent fianchetter.",
+     "2": "Ag5 reste le point. Le …g6 des Noirs dit que la structure compte moins que terminer le fianchetto.",
+     "4": "Prenez immédiatement. Parce que le pion e doit recapturer, les Noirs obtiennent des pions f doublés avant même que le fou du fianchetto n’atteigne g7.",
+     "6": "Consolidez avec e3. Contre la structure endommagée, vous voulez un centre stable, un développement rapide et plus tard une pression c4."
+    },
+    "6": {
+     "0": "La même revendication centrale. Ne changez pas le premier coup simplement parce que les Noirs peuvent fianchetter.",
+     "2": "Ag5 reste le point. Le …g6 des Noirs dit que la structure compte moins que terminer le fianchetto.",
+     "4": "Prenez immédiatement. Parce que le pion e doit recapturer, les Noirs obtiennent des pions f doublés avant même que le fou du fianchetto n’atteigne g7.",
+     "6": "Consolidez avec e3. Contre la structure endommagée, vous voulez un centre stable, un développement rapide et plus tard une pression c4."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "1": "Les Noirs développent vers le centre et empêchent e4, mais placent le cavalier exactement là où votre fou peut le questionner.",
+     "3": "Les Noirs attaquent votre fou et occupent e4. Le coût est de déplacer le même cavalier deux fois avant la fin du développement.",
+     "5": "Les Noirs revendiquent d5 et donnent au cavalier une case de retraite, mais fixent une cible centrale pour votre rupture e4.",
+     "7": "Le cavalier recule en f6. Les Noirs ont un centre solide, mais vous avez gagné du temps pour préparer e4."
+    },
+    "2": {
+     "1": "Les Noirs développent vers le centre et empêchent e4, mais placent le cavalier exactement là où votre fou peut le questionner.",
+     "3": "Les Noirs attaquent votre fou et occupent e4. Le coût est de déplacer le même cavalier deux fois avant la fin du développement.",
+     "5": "Les Noirs revendiquent d5 et donnent au cavalier une case de retraite, mais fixent une cible centrale pour votre rupture e4.",
+     "7": "Le cavalier recule en f6. Les Noirs ont un centre solide, mais vous avez gagné du temps pour préparer e4."
+    },
+    "3": {
+     "1": "Les Noirs développent et arrêtent e4, mais acceptent que le cavalier devienne une cible structurelle.",
+     "3": "Les Noirs occupent le centre et ignorent votre menace. En retour, ils espèrent que la paire de fous et la masse centrale compteront plus que le dégât.",
+     "5": "Les Noirs recapturent vers le centre avec le pion g. Le pion contrôle e5, mais la structure de la colonne f et l’abri du roi sont affaiblis."
+    },
+    "4": {
+     "1": "Les Noirs développent et arrêtent e4, mais acceptent que le cavalier devienne une cible structurelle.",
+     "3": "Les Noirs occupent le centre et ignorent votre menace. En retour, ils espèrent que la paire de fous et la masse centrale compteront plus que le dégât.",
+     "5": "Les Noirs recapturent vers le centre avec le pion g. Le pion contrôle e5, mais la structure de la colonne f et l’abri du roi sont affaiblis."
+    },
+    "5": {
+     "1": "Les Noirs développent le cavalier et gardent la position souple, mais ne révèlent pas encore comment le centre sera construit.",
+     "3": "Les Noirs préparent le fianchetto et ignorent l’attaque sur f6. Les cases sombres autour du roi gagnent un gardien, mais le cavalier est abandonné.",
+     "5": "Le pion e recapture parce que le fou ne le peut pas. Les Noirs gardent l’influence centrale, mais les pions f doublés sont fixés avant le début du développement."
+    },
+    "6": {
+     "1": "Les Noirs développent le cavalier et gardent la position souple, mais ne révèlent pas encore comment le centre sera construit.",
+     "3": "Les Noirs préparent le fianchetto et ignorent l’attaque sur f6. Les cases sombres autour du roi gagnent un gardien, mais le cavalier est abandonné.",
+     "5": "Le pion e recapture parce que le fou ne le peut pas. Les Noirs gardent l’influence centrale, mais les pions f doublés sont fixés avant le début du développement."
+    }
+   }
   },
-  "systems": {
-    "trompowsky": {
-      "name": "Attaque Trompowsky",
-      "tagline": "Questionnez f6, endommagez la structure, puis construisez avec f3 et e4"
-    }
+  "trompowsky-1": {
+   "title": "Plans Trompowsky : centre et structure",
+   "intro": "La question d’ouverture n’est que le début. Apprenez quand construire f3–e4, comment c4 attaque les structures de pions endommagées, pourquoi le clouage après …e6 compte, et pourquoi b2 est le prix de la sortie du fou.",
+   "steps": [
+    "小兵步准备突破：支持它，别催它。",
+    "打击固定的中路——趁象不协调时质问它。",
+    "马被钉——趁钉子还在时占中路。",
+    "e4 avec la clouée assurée : le centre pris en sécurité."
+   ],
+   "why": {
+    "1": "c4! est le sens de l’échange en f6 : interroge d5 pendant que les fous noirs ne sont pas coordonnés. Les dégâts structurels ne comptent que si tu les attaques.",
+    "2": "e4 ! exploite immédiatement le clouage. Le cavalier attaque le pion en théorie, mais le capturer entraîne les Noirs dans le piège dame contre pièce que vous verrez au niveau tactique."
+   },
+   "notes": {},
+   "theirNotes": {}
+  },
+  "trompowsky-2": {
+   "title": "Pièges Trompowsky : cupidité et rois lâches",
+   "intro": "Les tactiques Trompowsky apparaissent quand les Noirs saisissent du matériel trop tôt, ouvrent le centre avant de développer, ou roquent derrière des pions endommagés. Apprenez les déclencheurs et les punitions exactes.",
+   "steps": [
+    "…Cxc3 te double, mais bxc3 ouvre la colonne b et centre.",
+    "跳出将军——别管诱饵后，悠闲展开。",
+    "吃掉中路兵——那里没人能回吃。",
+    "立刻攻击出现裂缝的掩体。",
+    "剥掉后——利用钉子，让王失去掩护。",
+    "带一拍后撤——一边展开一边打后。",
+    "Large centre acheté : le raid de dame payé en temps."
+   ],
+   "why": {
+    "1": "Re2! quitte la diagonale et laisse la dame en c3. Ignore l’appât : développe, roque, et chasse la dame hors-jeu à loisir.",
+    "2": "Axe5! gagne le pion : rien ne reprend en e5. C’est pourquoi Af4 était actif — la diagonale exacte qui punit les ruptures négligentes.",
+    "3": "Dh5 ! attaque immédiatement le fragile côté roi. Si les Noirs utilisent …dxc4 pour chercher du contre-jeu, Axc4 recapture avec tempo sur f7 et complète la structure d’attaque.",
+    "4": "Axd8! exploite la clouée. Après …Rxd8 le roi perd sa couverture, Cd2 frappe le cavalier isolé. Une prise de pion devient un désastre de sécurité du roi.",
+    "5": "Ad2! développe en frappant la dame ; après sa retraite, f4 soutient le centre vers e4. Un pion en moins, mais du temps et de l’espace en plus."
+   },
+   "notes": {},
+   "theirNotes": {}
   }
+ },
+ "systems": {
+  "trompowsky": {
+   "name": "Attaque Trompowsky",
+   "tagline": "Questionnez f6, endommagez la structure, puis construisez avec f3 et e4"
+  }
+ }
 }

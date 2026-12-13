@@ -229,7 +229,7 @@ export const TACTICS_LESSONS: Lesson[] = [
       {
         kind: 'puzzle',
         fen: DECOY_KING,
-        text: l('White to move: lure king onto h7.', 'Blancas: atrae al rey a h7.'),
+        text: l('White to move. Bait a piece the king must take, dragging him onto your mating square.', 'Blancas. Ofrece una pieza que el rey debe tomar, atrayéndolo a tu casilla de mate.'),
         moves: uci(DECOY_KING, 'Rxh7+ Kxh7 Qh5#'),
         why: l('Rxh7+ Kxh7 Qh5#: bait puts king where queen mates. Taking creates target.', 'Txh7+ Rxh7 Dh5#: el cebo deja al rey donde la dama da mate. Tomar crea el objetivo.'),
         arrows: [...arrows('key', 'h2h7'), ...arrows('threat', 'g4h5')],

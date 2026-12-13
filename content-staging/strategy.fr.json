@@ -1,88 +1,88 @@
 {
-  "lessons": {
-    "strategy-scan": {
-      "title": "Lire l’échiquier avant de jouer",
-      "intro": "Les joueurs forts ne commencent pas par « qu’est-ce que j’ai envie de faire ? ». Ils demandent ce qui a changé, ce que l’adversaire menace et quels déséquilibres la position leur offre.",
-      "steps": [
-        "Échec d'abord : scanne avant de planifier.",
-        "Échec d'abord : trouve le mat.",
-        "Mat trouvé d'abord — scan terminé."
-      ],
-      "why": {
-        "1": "Dxf7 est mat : le fou c4 garde f7 et les pièces noires bloquent toute fuite."
-      }
-    },
-    "strategy-minor-pieces": {
-      "title": "Fou ou cavalier ? Demande aux pions",
-      "intro": "Trois points chacun, c’est seulement le prix de départ. La structure de pions décide si un fou devient un laser ou un spectateur, et si un cavalier domine depuis le centre.",
-      "steps": [
-        "Pions fermés ? Cavalier. Ouverts ? Fou.",
-        "Diagonale ouverte : prends la dame.",
-        "Dame contre fou — la diagonale a payé."
-      ],
-      "why": {
-        "1": "Bxf6 gagne la dame contre un fou ; gxf6 ne sauve pas les Noirs. Les diagonales ouvertes rendent les fous tactiques."
-      }
-    },
-    "strategy-outposts-files": {
-      "title": "Posséder une case, posséder une colonne",
-      "intro": "Certains avantages ne sont pas matériels : une case qu’aucun pion ne peut contester ou une colonne que seule ta tour peut utiliser. Apprends à transformer ces actifs invisibles en pression concrète.",
-      "steps": [
-        "Aucun pion ne le chasse : c'est un avant-poste.",
-        "Cavalier en avant-poste : fourche et gagne.",
-        "Le cavalier a récolté depuis son poste sûr."
-      ],
-      "why": {
-        "1": "Ne7+ attaque roi et dame ; après Kf8, Nxc8 gagne la dame. Les cases sûres permettent les tactiques."
-      }
-    },
-    "strategy-pawn-structure": {
-      "title": "Structure de pions : cibles et force",
-      "intro": "Les pions ne peuvent pas reculer, donc chaque poussée réécrit la position. Les pions isolés, arriérés et doublés peuvent être des cibles — ou de puissants pieux centraux. La position concrète décide.",
-      "steps": [
-        "Pion isolé sans défenseur : prends-le.",
-        "Prends le pion isolé sans défense.",
-        "Pion pris — la structure a fait payer les Noirs."
-      ],
-      "why": {
-        "1": "Nxd5 gagne le pion — aucun pion voisin ne reprend. Les isolés exigent des gardiens."
-      }
-    },
-    "strategy-passed-pawns": {
-      "title": "Les pions passés deviennent des dames",
-      "intro": "Un pion passé est un petit morceau du futur. Pousse-le quand il est libre, soutiens-le quand il avance, et bloque-le ou attaque-le quand tu défends.",
-      "steps": [
-        "Aucun pion devant : passé, future dame.",
-        "Pousse le passé : promeus maintenant.",
-        "Nouvelle dame, mat — le passé a décidé."
-      ],
-      "why": {
-        "1": "a8=Q est mat. Les passés avancés forcent les défenseurs à les arrêter d'abord."
-      }
-    },
-    "strategy-space-development": {
-      "title": "Espace et développement : du carburant",
-      "intro": "L’espace donne de la place à tes pièces ; le développement leur donne de la vitesse. Ce sont deux avantages dynamiques : puissants maintenant, mais capables de s’évaporer si tu ne les utilises pas.",
-      "steps": [
-        "L'avance de développement expire : frappe avant le roque.",
-        "Dépense le développement : frappe f7.",
-        "Roi attiré dehors — l'avance est devenue pression."
-      ],
-      "why": {
-        "1": "Nxf7 attire le roi dehors ; Qf3+ continue avec échec avant que les Noirs se coordonnent ou roquent."
-      }
-    },
-    "strategy-initiative-defense": {
-      "title": "Initiative et défense acharnée",
-      "intro": "Avoir l’initiative signifie que tes coups continuent de poser des questions. Défendre signifie répondre seulement à ce qui est réel, couvrir les cases critiques et obliger l’attaquant à prouver chaque affirmation.",
-      "steps": [
-        "Réponds à leur menace, crée la tienne.",
-        "Défends f7, attaque la dame : un coup.",
-        "Menace répondue — la dame doit bouger."
-      ],
-      "why": {
-        "1": "g6 bloque Qxf7 et attaque la dame h5. La défense active résout l'urgence et pose des questions."
-      }
-    }
+ "lessons": {
+  "strategy-scan": {
+   "title": "Lire l’échiquier avant de jouer",
+   "intro": "Les joueurs forts ne commencent pas par « qu’est-ce que j’ai envie de faire ? ». Ils demandent ce qui a changé, ce que l’adversaire menace et quels déséquilibres la position leur offre.",
+   "steps": [
+    "Échec d'abord : scanne avant de planifier.",
+    "Échec d'abord : trouve le mat.",
+    "Mat trouvé d'abord — scan terminé."
+   ],
+   "why": {
+    "1": "Dxf7 est mat : le fou c4 garde f7 et les pièces noires bloquent toute fuite."
+   }
+  },
+  "strategy-minor-pieces": {
+   "title": "Fou ou cavalier ? Demande aux pions",
+   "intro": "Trois points chacun, c’est seulement le prix de départ. La structure de pions décide si un fou devient un laser ou un spectateur, et si un cavalier domine depuis le centre.",
+   "steps": [
+    "Pions fermés ? Cavalier. Ouverts ? Fou.",
+    "Diagonale ouverte : prends la dame.",
+    "Dame contre fou — la diagonale a payé."
+   ],
+   "why": {
+    "1": "Bxf6 gagne la dame contre un fou ; gxf6 ne sauve pas les Noirs. Les diagonales ouvertes rendent les fous tactiques."
+   }
+  },
+  "strategy-outposts-files": {
+   "title": "Posséder une case, posséder une colonne",
+   "intro": "Certains avantages ne sont pas matériels : une case qu’aucun pion ne peut contester ou une colonne que seule ta tour peut utiliser. Apprends à transformer ces actifs invisibles en pression concrète.",
+   "steps": [
+    "Aucun pion ne le chasse : c'est un avant-poste.",
+    "Cavalier en avant-poste : fourche et gagne.",
+    "Le cavalier a récolté depuis son poste sûr."
+   ],
+   "why": {
+    "1": "Ne7+ attaque roi et dame ; après Kf8, Nxc8 gagne la dame. Les cases sûres permettent les tactiques."
+   }
+  },
+  "strategy-pawn-structure": {
+   "title": "Structure de pions : cibles et force",
+   "intro": "Les pions ne peuvent pas reculer, donc chaque poussée réécrit la position. Les pions isolés, arriérés et doublés peuvent être des cibles — ou de puissants pieux centraux. La position concrète décide.",
+   "steps": [
+    "Pion isolé sans défenseur : prends-le.",
+    "Prends le pion isolé sans défense.",
+    "Pion pris — la structure a fait payer les Noirs."
+   ],
+   "why": {
+    "1": "Nxd5 gagne le pion — aucun pion voisin ne reprend. Les isolés exigent des gardiens."
+   }
+  },
+  "strategy-passed-pawns": {
+   "title": "Les pions passés deviennent des dames",
+   "intro": "Un pion passé est un petit morceau du futur. Pousse-le quand il est libre, soutiens-le quand il avance, et bloque-le ou attaque-le quand tu défends.",
+   "steps": [
+    "Aucun pion devant : passé, future dame.",
+    "Pousse le passé : promeus maintenant.",
+    "Nouvelle dame, mat — le passé a décidé."
+   ],
+   "why": {
+    "1": "a8=Q est mat. Les passés avancés forcent les défenseurs à les arrêter d'abord."
+   }
+  },
+  "strategy-space-development": {
+   "title": "Espace et développement : du carburant",
+   "intro": "L’espace donne de la place à tes pièces ; le développement leur donne de la vitesse. Ce sont deux avantages dynamiques : puissants maintenant, mais capables de s’évaporer si tu ne les utilises pas.",
+   "steps": [
+    "L'avance de développement expire : frappe avant le roque.",
+    "现在就花掉发展优势——在王易位前出手。",
+    "Roi attiré dehors — l'avance est devenue pression."
+   ],
+   "why": {
+    "1": "Nxf7 attire le roi dehors ; Qf3+ continue avec échec avant que les Noirs se coordonnent ou roquent."
+   }
+  },
+  "strategy-initiative-defense": {
+   "title": "Initiative et défense acharnée",
+   "intro": "Avoir l’initiative signifie que tes coups continuent de poser des questions. Défendre signifie répondre seulement à ce qui est réel, couvrir les cases critiques et obliger l’attaquant à prouver chaque affirmation.",
+   "steps": [
+    "Réponds à leur menace, crée la tienne.",
+    "Défends f7, attaque la dame : un coup.",
+    "Menace répondue — la dame doit bouger."
+   ],
+   "why": {
+    "1": "g6 bloque Qxf7 et attaque la dame h5. La défense active résout l'urgence et pose des questions."
+   }
   }
+ }
 }

@@ -226,7 +226,7 @@ export const SLAV: Lesson[] = [
         kind: 'puzzle',
         fen: SLAV_QUIET,
           before: SLAV_QUIET_LAST,
-        text: l('Bishop outside first: …Bf5!', '¡Alfil fuera primero: …Af5!'),
+        text: l('Bishop outside first — before the pawn locks its diagonal.', 'Primero el alfil por fuera, antes de que el peón cierre su diagonal.'),
         moves: uci(SLAV_QUIET, 'Bf5'),
         why: l(
           '…Bf5! is the Slav move in its purest form. Because …e6 has not been played, the bishop reaches an active post; only then do you lock the structure with …e6.',
@@ -239,7 +239,7 @@ export const SLAV: Lesson[] = [
         kind: 'puzzle',
         fen: SLAV_QB3,
           before: SLAV_QB3_LAST,
-        text: l('Active defence: …Qb6!', '¡Defensa activa: …Db6!'),
+        text: l('Answer pressure with counterpressure — defend and challenge at once.', 'Responde a la presión con contrapresión: defiende y desafía a la vez.'),
         moves: uci(SLAV_QB3, 'Qb6'),
         why: l(
           '…Qb6! defends b7, challenges White’s queen and keeps d5 firm. The Slav answers pressure with counterpressure, not passivity.',
@@ -287,7 +287,7 @@ export const SLAV: Lesson[] = [
         kind: 'puzzle',
         fen: GELLER,
           before: GELLER_LAST,
-        text: l('Shield with …b5 under e4!', '¡Escuda con …b5 ante e4!'),
+        text: l('Shield the advanced pawn with the queenside push.', 'Protege al peón avanzado con el avance de dama.'),
         moves: uci(GELLER, 'b5'),
         why: l(
           '…b5! supports c4 and forces White to calculate every advance. e5 can be met by …Nd5, when Black’s queenside mass and central knight compensate for White’s space.',
@@ -300,7 +300,7 @@ export const SLAV: Lesson[] = [
         kind: 'puzzle',
         fen: B4_POSITION,
           before: B4_POSITION_LAST,
-        text: l('Push the chain: …b4!', '¡Empuja la cadena: …b4!'),
+        text: l('Push the chain one more square — the knight must retreat.', 'Avanza la cadena una casilla más: el caballo debe retroceder.'),
         moves: uci(B4_POSITION, 'b4'),
         why: l(
           '…b4! is the resource that turns defence into counterplay. White’s knight must retreat, Black gains queenside space, and …Ba6 can next protect the c4 pawn from afar.',
@@ -313,7 +313,7 @@ export const SLAV: Lesson[] = [
         kind: 'puzzle',
         fen: GELLER,
           before: GELLER_LAST,
-        text: l('Rehearse the shield: …b5!', '¡Rehecha el escudo: …b5!'),
+        text: l('Rehearse the shield — buy time and queenside space, not material.', 'Repite el escudo: compra tiempo y espacio de dama, no material.'),
         moves: uci(GELLER, 'b5'),
         why: l(
           '…b5! protects c4 and asks White to prove the centre. You are not grabbing material; you are buying time and queenside space.',
@@ -351,8 +351,8 @@ export const SLAV: Lesson[] = [
         fen: EXCHANGE_QB3,
           before: EXCHANGE_QB3_LAST,
         text: l(
-          'Exchange Slav: meet Qb3 actively — Na5 jumps at the queen.',
-          'Eslava de cambio: responde a Db3 activamente; Ca5 salta sobre la dama.',
+          'Exchange Slav: meet the queen sortie actively — jump at her before the pressure becomes real.',
+          'Eslava de cambio: responde activamente a la salida de dama: salta sobre ella antes de que la presión sea real.',
         ),
         arrows: [...arrows('threat', 'b3b7'), ...arrows('key', 'c6a5')],
         marks: marks('weak', 'b7'),
@@ -361,7 +361,7 @@ export const SLAV: Lesson[] = [
         kind: 'puzzle',
         fen: EXCHANGE_QB3,
           before: EXCHANGE_QB3_LAST,
-        text: l('Jump at the queen: …Na5!', '¡Salta sobre la dama: …Ca5!'),
+        text: l('Jump at the queen — she must spend a move rescuing herself.', 'Salta sobre la dama: debe gastar un movimiento en rescatarse.'),
         moves: uci(EXCHANGE_QB3, 'Na5'),
         why: l(
           '…Na5! attacks the queen and eyes c4. White must spend a move rescuing the queen, and the pressure on b7 disappears before it becomes real.',
@@ -387,7 +387,7 @@ export const SLAV: Lesson[] = [
         kind: 'puzzle',
         fen: GREEDY_BXC4,
           before: GREEDY_BXC4_LAST,
-        text: l('White grabbed c4 anyway. Show why your distant guard mattered.', 'Las blancas capturaron c4 de todos modos. Muestra por qué importaba tu guardia a distancia.'),
+        text: l('White grabbed anyway — show why the distant guard mattered.', 'Las blancas robaron igualmente: muestra por qué importaba el guardián lejano.'),
         moves: uci(GREEDY_BXC4, 'Bxc4'),
         why: l(
           '…Bxc4 wins the bishop. The pawn was bait on a long diagonal. This is how the Open Slav punishes opponents who grab first and calculate later.',
@@ -413,7 +413,7 @@ export const SLAV: Lesson[] = [
         kind: 'puzzle',
         fen: EXCHANGE_QB3,
           before: EXCHANGE_QB3_LAST,
-        text: l('Automatic: …Na5 again!', 'Automático: ¡…Ca5 otra vez!'),
+        text: l('Automatic — hit the queen again before the pressure becomes real.', 'Automático: golpea otra vez a la dama antes de que la presión sea real.'),
         moves: uci(EXCHANGE_QB3, 'Na5'),
         why: l(
           '…Na5! is the active answer: hit the queen before b7 becomes a real problem. Counterpunching early is how the Slav punishes queen raids.',

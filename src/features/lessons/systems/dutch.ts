@@ -387,7 +387,7 @@ export const DUTCH: Lesson[] = [
       {
         kind: 'concept',
         fen: after("d4 f5 e4 fxe4 Nc3 Nf6 f3"),
-        text: l("Anti-Dutch systems attack the move f5 itself: Staunton gambit, Bg5 ideas, g4 and h4.", "Los sistemas anti-Holandesa atacan la propia jugada f5, gambito Staunton, ideas con Ag5."),
+        text: l("Anti-Dutch systems attack the pawn thrust itself — hooks and levers against it.", "Los sistemas anti-holandeses atacan el avance del peón en sí: ganchos y palancas contra él."),
         arrows: [...arrows("threat", "f3e4 c1g5 g2g4")],
         marks: [...marks("weak", "e4"), ...marks("weak", "f5")],
       },
@@ -439,7 +439,7 @@ export const DUTCH: Lesson[] = [
         kind: 'puzzle',
         fen: after('d4 f5 c4 Nf6 Nc3 g6 e4'),
           before: lastMoveOf('d4 f5 c4 Nf6 Nc3 g6 e4'),
-        text: l("Show why f5 and Nf6 were watching e4.", "Muestra por qué f5 y Cf6 vigilaban e4."),
+        text: l("Show why the pawn and the knight were both watching that square.", "Muestra por qué el peón y el caballo miraban esa casilla."),
         moves: uci(after('d4 f5 c4 Nf6 Nc3 g6 e4'), 'Nxe4 Nxe4 fxe4'),
         why: l(
           'Both the knight and the f-pawn attack e4 while only one knight defends it. Black trades knights and wins the central pawn.',

@@ -1,112 +1,112 @@
 {
-  "lessons": {
-    "endgame-theory-key-squares": {
-      "title": "Cases clés et triangulation",
-      "intro": "Dans une finale de roi et pion, inutile de tout calculer. Chaque pion a des cases clés : amenez votre roi sur l’une d’elles et le pion va à dame. Quand les rois se bloquent, un triangle de trois coups refile le trait à l’adversaire.",
-      "steps": [
-        "Roi sur case-clé devant le pion : le pion dame.",
-        "Visez les cases-clés.",
-        "Case-clé tenue. Le pion avance derrière le roi."
-      ],
-      "why": {
-        "1": "Rd5 vise d6 et e6 ensemble. Les Noirs ne peuvent garder les deux ; Rd6 atterrit."
-      }
-    },
-    "endgame-theory-corresponding-squares": {
-      "title": "Cases conjuguées et pion passé éloigné",
-      "intro": "Quand les rois ne peuvent pas se croiser, chaque case d’un roi a une case partenaire pour l’autre. Et quand les pions sont dispersés, un pion passé loin de l’action vaut plus que son poids : il attire le roi adverse au loin.",
-      "steps": [
-        "Associez chaque case du roi à sa case jumelle. Le timing décide.",
-        "Trouvez le coup gagnant du roi.",
-        "Jumelle volée. Le roi noir doit céder."
-      ],
-      "why": {
-        "1": "Rb1 chasse les Noirs des cases jumelles. Rc1 répète ; les Noirs doivent céder."
-      }
-    },
-    "endgame-theory-breakthroughs": {
-      "title": "Percées et courses de pions",
-      "intro": "Les finales de pions se décident en comptant. Trois pions face à trois peuvent percer par un sacrifice, un roi peut poursuivre deux buts d’une seule marche en diagonale, et dans une course la première dame nouvelle peut avaler la seconde.",
-      "steps": [
-        "Pion central d'abord. Le sacrifice ouvre une brèche ; l'aile court libre.",
-        "Percez : b6 d'abord.",
-        "Chaîne déchirée. Le dernier pion court à dame."
-      ],
-      "why": {
-        "1": "b6 attaque a7 et c7. Chaque prise libère une aile ; deux n'arrêtent pas un."
-      }
-    },
-    "endgame-theory-rook-cutoff-activity": {
-      "title": "Finales de tours : couper le roi",
-      "intro": "Une tour est une barrière. Elle peut fermer toute une rangée ou colonne devant le roi adverse pendant que votre roi avance avec le pion. Et dans les finales de tours, l’activité commande : une tour passive qui ne fait que bloquer est souvent déjà perdue.",
-      "steps": [
-        "La barrière de tour coupe le roi. Roi et pion avancent derrière elle.",
-        "Soulevez la barrière : Tc6.",
-        "Roi coupé. Pion escorté par roi et tour."
-      ],
-      "why": {
-        "1": "Tc6 garde le roi sous la sixième, prépare b5. La tour s'écarte ; le pion avance escorté."
-      }
-    },
-    "endgame-theory-rook-defences": {
-      "title": "Finales de tours : petit côté et Vancura",
-      "intro": "Quand votre roi ne peut pas se placer devant le pion adverse, tout n’est pas perdu. Mettez-le du petit côté, gardez votre tour au loin du grand côté et donnez des échecs latéraux. Contre un pion de tour, le dispositif de Vancura ajoute un second filet de nulle.",
-      "steps": [
-        "Roi côté court, tour lointaine : les échecs latéraux tiennent la nulle.",
-        "Un seul coup tient. Échec de loin.",
-        "Les échecs gardent la distance. La nulle tient."
-      ],
-      "why": {
-        "1": "Ta8+ donne échec du côté long. En approchant, la tour s'éloigne de e7 ; elle revient et le gagne."
-      }
-    },
-    "endgame-theory-tarrasch-rule": {
-      "title": "La règle de Tarrasch : tours derrière les pions passés",
-      "intro": "La règle de Tarrasch est simple : placez votre tour derrière un pion passé — derrière le vôtre et derrière celui de l’adversaire. Derrière votre pion, elle le pousse ; derrière le sien, elle l’attaque sans être enchaînée devant.",
-      "steps": [
-        "Tour derrière un passé toujours : poussez-le ou chassez-le.",
-        "Placez-vous derrière le pion : Ta3.",
-        "Tour derrière le passé. Chaque pas soutenu."
-      ],
-      "why": {
-        "1": "Ta3 soutient chaque avance. La tour noire est chaînée devant ; a5 est protégé depuis derrière."
-      }
-    },
-    "endgame-theory-bishop-or-knight": {
-      "title": "Fou ou cavalier : décidez par la géométrie",
-      "intro": "Le verdict entre fou et cavalier est écrit par les pions. S’ils sont répartis sur les deux ailes, les longues jambes du fou gagnent souvent. Si la lutte tient sur un front étroit, les sauts, les blocus et les tactiques du cavalier prennent vie.",
-      "steps": [
-        "Des passés sur les deux ailes étirent trop le cavalier.",
-        "Lancez le passé extérieur : a6.",
-        "Cavalier en sprint retour. Le passé est déjà avancé."
-      ],
-      "why": {
-        "1": "a6 exploite les courtes jambes du cavalier. Il revient trop tard ; a7 exige une défense parfaite."
-      }
-    },
-    "endgame-theory-opposite-bishops": {
-      "title": "Fous de couleurs opposées : la forteresse",
-      "intro": "Quand les fous vivent sur des couleurs opposées, l’échiquier se coupe en deux : un fou ne touche jamais les cases de l’autre. C’est la meilleure arme de nulle aux échecs — à condition que le défenseur bâtisse à temps une forteresse sur sa couleur forte.",
-      "steps": [
-        "Fous de couleurs opposées coupent l'échiquier. Roi et fou gardent les deux couleurs.",
-        "Courez le roi vers le coin vite.",
-        "Roi dans la zone du coin. Forteresse presque complète."
-      ],
-      "why": {
-        "1": "Rc8 court vers la zone a8-b8 avant que les pions ne montent. Le roi tient la claire ; le fou la foncée."
-      }
-    },
-    "endgame-theory-wrong-bishop": {
-      "title": "Le fou de la mauvaise couleur",
-      "intro": "Un pion de tour donne la dame sur une case de coin d’une seule couleur. Si votre fou ne peut jamais toucher cette couleur, le pion ne sera jamais dame tant que le roi défenseur reste dans le coin — quel que soit votre avantage matériel.",
-      "steps": [
-        "Le fou de mauvaise couleur ne garde jamais la case de promotion. Le coin tient la nulle.",
-        "Courez au coin : Rc8.",
-        "Roi au coin. Pion arrêté pour toujours."
-      ],
-      "why": {
-        "1": "Rc8 atteint la zone du coin à temps. Rb8 et Ra8 répondent à la marche du pion."
-      }
-    }
+ "lessons": {
+  "endgame-theory-key-squares": {
+   "title": "Cases clés et triangulation",
+   "intro": "Dans une finale de roi et pion, inutile de tout calculer. Chaque pion a des cases clés : amenez votre roi sur l’une d’elles et le pion va à dame. Quand les rois se bloquent, un triangle de trois coups refile le trait à l’adversaire.",
+   "steps": [
+    "Roi sur case-clé devant le pion : le pion dame.",
+    "Visez les cases-clés.",
+    "Case-clé tenue. Le pion avance derrière le roi."
+   ],
+   "why": {
+    "1": "Rd5 vise d6 et e6 ensemble. Les Noirs ne peuvent garder les deux ; Rd6 atterrit."
+   }
+  },
+  "endgame-theory-corresponding-squares": {
+   "title": "Cases conjuguées et pion passé éloigné",
+   "intro": "Quand les rois ne peuvent pas se croiser, chaque case d’un roi a une case partenaire pour l’autre. Et quand les pions sont dispersés, un pion passé loin de l’action vaut plus que son poids : il attire le roi adverse au loin.",
+   "steps": [
+    "Associez chaque case du roi à sa case jumelle. Le timing décide.",
+    "Trouvez le coup gagnant du roi.",
+    "Jumelle volée. Le roi noir doit céder."
+   ],
+   "why": {
+    "1": "Rb1 chasse les Noirs des cases jumelles. Rc1 répète ; les Noirs doivent céder."
+   }
+  },
+  "endgame-theory-breakthroughs": {
+   "title": "Percées et courses de pions",
+   "intro": "Les finales de pions se décident en comptant. Trois pions face à trois peuvent percer par un sacrifice, un roi peut poursuivre deux buts d’une seule marche en diagonale, et dans une course la première dame nouvelle peut avaler la seconde.",
+   "steps": [
+    "Pion central d'abord. Le sacrifice ouvre une brèche ; l'aile court libre.",
+    "先用中路兵突破——翼兵之后会自由地跑。",
+    "Chaîne déchirée. Le dernier pion court à dame."
+   ],
+   "why": {
+    "1": "b6 attaque a7 et c7. Chaque prise libère une aile ; deux n'arrêtent pas un."
+   }
+  },
+  "endgame-theory-rook-cutoff-activity": {
+   "title": "Finales de tours : couper le roi",
+   "intro": "Une tour est une barrière. Elle peut fermer toute une rangée ou colonne devant le roi adverse pendant que votre roi avance avec le pion. Et dans les finales de tours, l’activité commande : une tour passive qui ne fait que bloquer est souvent déjà perdue.",
+   "steps": [
+    "La barrière de tour coupe le roi. Roi et pion avancent derrière elle.",
+    "抬起车的栅栏，让王和兵在它后面推进。",
+    "Roi coupé. Pion escorté par roi et tour."
+   ],
+   "why": {
+    "1": "Tc6 garde le roi sous la sixième, prépare b5. La tour s'écarte ; le pion avance escorté."
+   }
+  },
+  "endgame-theory-rook-defences": {
+   "title": "Finales de tours : petit côté et Vancura",
+   "intro": "Quand votre roi ne peut pas se placer devant le pion adverse, tout n’est pas perdu. Mettez-le du petit côté, gardez votre tour au loin du grand côté et donnez des échecs latéraux. Contre un pion de tour, le dispositif de Vancura ajoute un second filet de nulle.",
+   "steps": [
+    "Roi côté court, tour lointaine : les échecs latéraux tiennent la nulle.",
+    "Un seul coup tient. Échec de loin.",
+    "Les échecs gardent la distance. La nulle tient."
+   ],
+   "why": {
+    "1": "Ta8+ donne échec du côté long. En approchant, la tour s'éloigne de e7 ; elle revient et le gagne."
+   }
+  },
+  "endgame-theory-tarrasch-rule": {
+   "title": "La règle de Tarrasch : tours derrière les pions passés",
+   "intro": "La règle de Tarrasch est simple : placez votre tour derrière un pion passé — derrière le vôtre et derrière celui de l’adversaire. Derrière votre pion, elle le pousse ; derrière le sien, elle l’attaque sans être enchaînée devant.",
+   "steps": [
+    "Tour derrière un passé toujours : poussez-le ou chassez-le.",
+    "把车放到通路兵后面——从那里推进或猎杀它。",
+    "Tour derrière le passé. Chaque pas soutenu."
+   ],
+   "why": {
+    "1": "Ta3 soutient chaque avance. La tour noire est chaînée devant ; a5 est protégé depuis derrière."
+   }
+  },
+  "endgame-theory-bishop-or-knight": {
+   "title": "Fou ou cavalier : décidez par la géométrie",
+   "intro": "Le verdict entre fou et cavalier est écrit par les pions. S’ils sont répartis sur les deux ailes, les longues jambes du fou gagnent souvent. Si la lutte tient sur un front étroit, les sauts, les blocus et les tactiques du cavalier prennent vie.",
+   "steps": [
+    "Des passés sur les deux ailes étirent trop le cavalier.",
+    "启动外侧通路兵——马的短腿被拉得太开。",
+    "Cavalier en sprint retour. Le passé est déjà avancé."
+   ],
+   "why": {
+    "1": "a6 exploite les courtes jambes du cavalier. Il revient trop tard ; a7 exige une défense parfaite."
+   }
+  },
+  "endgame-theory-opposite-bishops": {
+   "title": "Fous de couleurs opposées : la forteresse",
+   "intro": "Quand les fous vivent sur des couleurs opposées, l’échiquier se coupe en deux : un fou ne touche jamais les cases de l’autre. C’est la meilleure arme de nulle aux échecs — à condition que le défenseur bâtisse à temps une forteresse sur sa couleur forte.",
+   "steps": [
+    "Fous de couleurs opposées coupent l'échiquier. Roi et fou gardent les deux couleurs.",
+    "Courez le roi vers le coin vite.",
+    "Roi dans la zone du coin. Forteresse presque complète."
+   ],
+   "why": {
+    "1": "Rc8 court vers la zone a8-b8 avant que les pions ne montent. Le roi tient la claire ; le fou la foncée."
+   }
+  },
+  "endgame-theory-wrong-bishop": {
+   "title": "Le fou de la mauvaise couleur",
+   "intro": "Un pion de tour donne la dame sur une case de coin d’une seule couleur. Si votre fou ne peut jamais toucher cette couleur, le pion ne sera jamais dame tant que le roi défenseur reste dans le coin — quel que soit votre avantage matériel.",
+   "steps": [
+    "Le fou de mauvaise couleur ne garde jamais la case de promotion. Le coin tient la nulle.",
+    "及时把王跑到角区——错色象永远守不住那里。",
+    "Roi au coin. Pion arrêté pour toujours."
+   ],
+   "why": {
+    "1": "Rc8 atteint la zone du coin à temps. Rb8 et Ra8 répondent à la marche du pion."
+   }
   }
+ }
 }

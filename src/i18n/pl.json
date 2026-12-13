@@ -979,7 +979,19 @@
       "undo": "Cofnij go"
     },
     "reviewLast": "Przejrzyj ostatni krok",
-    "lockedHint": "Ukończ poprzednią drogę, aby ją otworzyć"
+    "lockedHint": "Ukończ poprzednią drogę, aby ją otworzyć",
+    "analyse": {
+      "run": "Analizuj Stockfishem",
+      "thinking": "Analizuję…",
+      "bestLine": "Najlepszy silnik: {move} · {eval}",
+      "line": "Linia główna: {line}",
+      "yours": "Twój ruch {move}: {eval}",
+      "solution": "Ruch rozwiązania {move}: {eval}",
+      "agrees": "Silnik się zgadza: ten ruch jest tak dobry jak najlepszy.",
+      "slight": "Silnik ocenia go o {delta} gorzej niż najlepszy ruch.",
+      "refuted": "Silnik go obala: o {delta} gorzej niż najlepszy ruch.",
+      "failed": "Silnik chwilowo niedostępny — spróbuj ponownie."
+    }
   },
   "analysis": {
     "title": "Szachownica analityczna",

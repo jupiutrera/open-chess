@@ -1,304 +1,304 @@
 {
- "lessons": {
-  "traps-defences-sicilian-a": {
-   "title": "Pułapka syberyjska",
-   "intro": "Pięć pułapek sycylijskich: mat syberyjski, sieci Smith-Morra, widełki gambitu skrzydłowego, trucizna Najdorfa.",
-   "steps": [
-    "…Cd4! — po Cxd4 Qh2 matuje; skoczek g4 broni h2.",
-    "Białe rozegrały automatyczne h3. Uruchom syberyjską pułapkę.",
-    "Qh2# — mat. Skoczek g4 broni pola matującego."
-   ],
-   "why": {
-    "1": "Nd4! używa hetman jako przynęty i jednocześnie broni. Po Nxd4, Qh2 ma postać mat: skoczek na g4 obejmuje pole mata."
-   }
-  },
-  "traps-defences-sicilian-a-2": {
-   "title": "Pułapka Magnusa Smitha",
-   "intro": "Pięć pułapek sycylijskich: mat syberyjski, sieci Smith-Morra, widełki gambitu skrzydłowego, trucizna Najdorfa.",
-   "steps": [
-    "Bxf7+ odciąga króla — Qxd8 wygrywa hetmankę za gońca.",
-    "Black chwycił e5 pionek. Zdetonuj pułapkę Magnusa Smitha.",
-    "Qxd8 — hetmanka pada za gońca. Czysty zysk."
-   ],
-   "why": {
-    "1": "Bxf7+! jest ugięciem, a nie poświęceniem z hetman. Kxf7 traci gardę d8, więc Qxd8 wygrywa hetman za goniec."
-   }
-  },
-  "traps-defences-sicilian-a-3": {
-   "title": "Pułapka Smitha-Morry",
-   "intro": "Pięć pułapek sycylijskich: mat syberyjski, sieci Smith-Morra, widełki gambitu skrzydłowego, trucizna Najdorfa.",
-   "steps": [
-    "Po dxe5 otwiera się linia d: Bxf7+ odciąga, Qxd8 wygrywa.",
-    "Czarny złapał zatrutego e5 pionek. Przebij f7.",
-    "Qxd8 — Bxf7 wyciągnęło króla spod obrony hetmanki."
-   ],
-   "why": {
-    "1": "Goniec ma na celu usunięcie król z obrony hetman. Gdy Kxf7 zostanie wymuszone, Qxd8 jest czystym zwycięstwem."
-   }
-  },
-  "traps-defences-sicilian-a-4": {
-   "title": "Widełki gambitu skrzydłowego",
-   "intro": "Pięć pułapek sycylijskich: mat syberyjski, sieci Smith-Morra, widełki gambitu skrzydłowego, trucizna Najdorfa.",
-   "steps": [
-    "…Qe5+ szachuje króla i celuje w wieżę a1.",
-    "Białe odbite na b4. Sprężynowany widelec Wing Gambit.",
-    "…Qxa1 — najpierw odpowiedz na szach; wieża pada później."
-   ],
-   "why": {
-    "1": "Qe5+! to podwójny atak: najpierw należy zapisać król, więc następnie zbiera się wieża na a1."
-   }
-  },
-  "traps-defences-sicilian-a-5": {
-   "title": "Trucizna Najdorfa",
-   "intro": "Pięć pułapek sycylijskich: mat syberyjski, sieci Smith-Morra, widełki gambitu skrzydłowego, trucizna Najdorfa.",
-   "steps": [
-    "…Qxa1+ wygrywa wieżę — najpierw Tb1, inaczej hetmanka ucieka za darmo.",
-    "Biały wybrał nieostrożny Be2. Ukaraj otrutego - pionek chwyt.",
-    "…Qxa1+ — wieża pada z szachem. b2 było zatrute."
-   ],
-   "why": {
-    "1": "Qxa1+ wygrywa wieża czekiem. Białe musiały natychmiast zaatakować hetman Rb1, a nie rozwijać się za nim."
-   }
-  },
-  "traps-defences-sicilian-b": {
-   "title": "Pułapka gońca smoka",
-   "intro": "Triki smoka, luźni gońce, złamanie spinania Kan — pięć pułapek sycylijskich.",
-   "steps": [
-    "Gb5+ wymusza blokadę — Qxg4 wygrywa odsłoniętego skoczka.",
-    "Zastaw pułapkę gońca smoka.",
-    "Qxg4 — zmień temat szachem; skoczek pada."
-   ],
-   "why": {
-    "1": "Bb5+! zmienia temat poprzez sprawdzenie. Kiedy goniec blokuje na d7, Qxg4 wygrywa skoczek, który myślał, że atakuje."
-   }
-  },
-  "traps-defences-sicilian-b-2": {
-   "title": "Pułapka gońca Alapina",
-   "intro": "Triki smoka, luźni gońce, złamanie spinania Kan — pięć pułapek sycylijskich.",
-   "steps": [
-    "…b5 blokuje szach i broni c4 — …cxd3 wygrywa gońca.",
-    "Zastaw pułapkę gońca Alapina.",
-    "…cxd3 — uwięziony goniec pada wprost."
-   ],
-   "why": {
-    "1": "...b5! jest zarówno blokiem, jak i tarczą dla pionek. Po wycofaniu się hetman ...cxd3 od razu wygrywa goniec."
-   }
-  },
-  "traps-defences-sicilian-b-3": {
-   "title": "Pułapka gońca Grand Prix",
-   "intro": "Triki smoka, luźni gońce, złamanie spinania Kan — pięć pułapek sycylijskich.",
-   "steps": [
-    "…Qa5+ to podwójny atak — odpowiedz na szach, Qxb5 wygrywa.",
-    "Zastaw pułapkę gońca Grand Prix.",
-    "…Qxb5 — luźny goniec pada po wymuszonej odpowiedzi."
-   ],
-   "why": {
-    "1": "Qa5+! to podwójny atak. Białe muszą odpowiedzieć na czek, a następnie Qxb5 usuwa luźny goniec."
-   }
-  },
-  "traps-defences-sicilian-b-4": {
-   "title": "Pułapka przyspieszonego smoka",
-   "intro": "Triki smoka, luźni gońce, złamanie spinania Kan — pięć pułapek sycylijskich.",
-   "steps": [
-    "…Qb6 uderza w b2 i e3 — f3 z przyzwyczajenia traci materiał.",
-    "Zastaw pułapkę przyspieszonego smoka.",
-    "…Qxe3+ — najpierw pada goniec; szkody po stronie hetmańskiej potem."
-   ],
-   "why": {
-    "1": "Hb6! traci dwa punkty. Po Sxc6, Hxe3+ najpierw zdobywa gońca, a problem utraty hetmana wychodzi później."
-   }
-  },
-  "traps-defences-sicilian-b-5": {
-   "title": "Pułapka centralna Kan",
-   "intro": "Triki smoka, luźni gońce, złamanie spinania Kan — pięć pułapek sycylijskich.",
-   "steps": [
-    "Spinanie Gb4 czyni e4 bezbronnym — …d5 wygrywa piona.",
-    "Zastaw pułapkę centralną Kan.",
-    "…dxe4 — przypięty skoczek nie może odbić. Pion wygrany."
-   ],
-   "why": {
-    "1": "...d5! jest kluczową przerwą. C3 skoczek nie może się ruszyć z powodu kręgla, więc czarne wygrywają środkowy pionek."
-   }
-  },
-  "traps-defences-french-caro": {
-   "title": "Pułapka zaawansowanej francuskiej",
-   "intro": "Francuska i Caro-Kann: luźne hetmanki, grecki dar, mat uduszony i dwaj skoczkowie.",
-   "steps": [
-    "Najpierw Cxd4 — Gb5+ oddziela hetmankę od króla; Qxd4 ją wygrywa.",
-    "Zastaw pułapkę zaawansowanej francuskiej.",
-    "Qxd4 — białe mają hetmankę czarnych po sekwencji szachów."
-   ],
-   "why": {
-    "1": "Najpierw usuń skoczek, a następnie użyj Bb5+, aby wymusić sprawdzenie król. Kiedy dym się rozwieje, białe przejmują hetman czarnych."
-   }
-  },
-  "traps-defences-french-caro-2": {
-   "title": "Pułapka klasycznej francuskiej",
-   "intro": "Francuska i Caro-Kann: luźne hetmanki, grecki dar, mat uduszony i dwaj skoczkowie.",
-   "steps": [
-    "Bxf6 usuwa obrońcę — Qe4 atakuje h7 i a8 naraz.",
-    "Zastaw pułapkę klasycznej francuskiej.",
-    "Qe4 — groźba mata na h7 plus wieża a8. Na oba nie da się odpowiedzieć."
-   ],
-   "why": {
-    "1": "Bxf6 usuwa obrońcę, następnie Qe4 grozi mat na h7 i wieża na a8. Czarne nie mogą odpowiedzieć czysto na oba ataki."
-   }
-  },
-  "traps-defences-french-caro-3": {
-   "title": "Grecki dar Tarrascha",
-   "intro": "Francuska i Caro-Kann: luźne hetmanki, grecki dar, mat uduszony i dwaj skoczkowie.",
-   "steps": [
-    "Bxh7+ wyciąga króla — Cg5+ zaczyna polowanie na mata.",
-    "Czarny roszada z przyzwyczajenia. Wiosna greckiego prezentu Tarrascha.",
-    "Cg5+ — polowanie trwa; następnie Qd3."
-   ],
-   "why": {
-    "1": "Bxh7+! przeciąga król. Po Kxh7, Ng5+ rozpoczyna polowanie na krycie, a następnie Qd3, ponieważ zwykła trasa Qh5 jest zablokowana."
-   }
-  },
-  "traps-defences-french-caro-4": {
-   "title": "Mat uduszony Caro",
-   "intro": "Francuska i Caro-Kann: luźne hetmanki, grecki dar, mat uduszony i dwaj skoczkowie.",
-   "steps": [
-    "…Cgf6 blokuje ostatnią ucieczkę — Cd6 matuje, uduszony.",
-    "Czarny rozwinął zły skoczek. Dostarcz Caro-Kann zduszony mat.",
-    "Cd6# — czyste uduszenie. Własne figury czarnych zamykają króla."
-   ],
-   "why": {
-    "1": "Nd6# to czyste uduszenie: hetman, goniec, skoczki i pionki blokują król, podczas gdy Qe2 sprawia, że ​​e7 jest przypiętym obrońcą."
-   }
-  },
-  "traps-defences-french-caro-5": {
-   "title": "Ofiara dwóch skoczków",
-   "intro": "Francuska i Caro-Kann: luźne hetmanki, grecki dar, mat uduszony i dwaj skoczkowie.",
-   "steps": [
-    "Cxf7! odsłania króla — Qxe6+, Qf7 matuje.",
-    "Zastaw ofiarę dwóch skoczków.",
-    "Qf7# — mat. Goniec h7 nie pomaga."
-   ],
-   "why": {
-    "1": "Nxf7! usuwa schronienie król. Qxe6+ cofa król, a Qf7 to mat, ponieważ h7 goniec nie może pomóc."
-   }
-  },
-  "traps-defences-caro-scandi": {
-   "title": "Pułapka zaawansowanego gońca",
-   "intro": "Pułapki Caro i skandynawskie: goniec ścigany, ofiara na f7, rajdy hetmanki.",
-   "steps": [
-    "h5 usuwa ostatnie pole gońca — fxe4 go zbiera.",
-    "Czarne wybrały rutynę e6. Uruchom pułapkę Natarcia goniec.",
-    "fxe4 — goniec wygrany. Piony flankowe utkały sieć."
-   ],
-   "why": {
-    "1": "H5! usuwa ostatni kwadrat. goniec może powrócić jedynie na e4, gdzie fxe4 zbiera go i pozostawia białymi figura przed sobą."
-   }
-  },
-  "traps-defences-caro-scandi-2": {
-   "title": "Pułapka f7 Fantasy",
-   "intro": "Pułapki Caro i skandynawskie: goniec ścigany, ofiara na f7, rajdy hetmanki.",
-   "steps": [
-    "Txf5! — exf5 porzuca f7; Cxf7 widłuje hetmankę i wieżę.",
-    "Czerń rozwijała się zbyt wolno. Uruchom pułapkę Fantasy f7.",
-    "Cxf7 — na widełkach i broniony. Materiał wraca z odsetkami."
-   ],
-   "why": {
-    "1": "Rxf5! to ofiara wymiany z konkretnym punktem: exf5 otwiera drogę dla Nxf7, bronionego widelca, który odzyskuje materiał z miażdżącą pozycją."
-   }
-  },
-  "traps-defences-caro-scandi-3": {
-   "title": "Mat uduszony skandynawski",
-   "intro": "Pułapki Caro i skandynawskie: goniec ścigany, ofiara na f7, rajdy hetmanki.",
-   "steps": [
-    "Cb5! grozi Cd6# — skoczek d7 blokuje powrót hetmanki.",
-    "Czarny rozwinął się w klatkę. Wiosna Skandynawów stłumiła mat.",
-    "Cd6# — mat. Nawet Qd8 nie dociera do pola matującego."
-   ],
-   "why": {
-    "1": "Nb5! stwarza decydujące zagrożenie mat. Nawet po Qd8, skoczek na d7 blokuje hetman, więc Nd6 to mat."
-   }
-  },
-  "traps-defences-caro-scandi-4": {
-   "title": "Islandzki rajd hetmanki",
-   "intro": "Pułapki Caro i skandynawskie: goniec ścigany, ofiara na f7, rajdy hetmanki.",
-   "steps": [
-    "Gd2 blokuje obronę hetmanki — …Qxd4, potem …Qxf2 matuje.",
-    "Zastaw islandzki rajd hetmanki.",
-    "…Qxf2# — mat. Król jest zamknięty własnymi figurami."
-   ],
-   "why": {
-    "1": "Qxd4! wykorzystuje zablokowanego obrońcę. Nf3 atakuje hetman, ale Qxf2 to mat, ponieważ król nie ma trasy przez własny figury."
-   }
-  },
-  "traps-defences-caro-scandi-5": {
-   "title": "Pułapka hetmańska skandynawska",
-   "intro": "Pułapki Caro i skandynawskie: goniec ścigany, ofiara na f7, rajdy hetmanki.",
-   "steps": [
-    "hxg4! atakuje hetmankę — Qxh1 pozwala na klatkę Ce2.",
-    "Czarny wypróbował Qh5. Uruchom skandynawską pułapkę hetman.",
-    "Ce2 — klatka się zamyka. Czarne grają bez hetmanki."
-   ],
-   "why": {
-    "1": "hxg4! poświęca wieża tylko z wyglądu. Qxh1 to praktyczna próba czarnych, ale Ne2 rozpoczyna klatkę i czarne faktycznie grają bez hetman."
-   }
-  },
-  "traps-defences-misc-e4": {
-   "title": "Kontratak Czterech Pionów",
-   "intro": "Nieortodoksyjne obrony: centrum Alechina, spinanie Pirc, sieć Owena, szach Nimzowitscha, rajd Modern.",
-   "steps": [
-    "…Qh4+, …Qe4+ — pola szachowe wygrywają wieżę h1.",
-    "Zastaw kontratak Czterech Pionów.",
-    "…Qxh1 — wieża pada po podwójnym szachu. Centrum się zawala."
-   ],
-   "why": {
-    "1": "Qh4+! rozpoczyna sekwencję. Po g3 Qe4+ jest podwójnym atakiem, który wygrywa wieża i eksponuje całą nadmiernie wysuniętą pozycję."
-   }
-  },
-  "traps-defences-misc-e4-2": {
-   "title": "Pułapka austriacka",
-   "intro": "Nieortodoksyjne obrony: centrum Alechina, spinanie Pirc, sieć Owena, szach Nimzowitscha, rajd Modern.",
-   "steps": [
-    "…Cxc3! usuwa obrońcę — wymuszony Qd3, …Gxc4 zbiera.",
-    "Biały roszada do szpilki. Uruchom austriacką centralną pułapkę.",
-    "…Gxc4 — odsłonięty goniec pada. Pion czysto wygrany."
-   ],
-   "why": {
-    "1": "Nxc3! usuwa obrońcę. hetman białych musi rozwiązać atak, a Bxc4 zbiera odsłonięty figura z czystym dodatkowym pionek i pozycją."
-   }
-  },
-  "traps-defences-misc-e4-3": {
-   "title": "Finał Owena",
-   "intro": "Nieortodoksyjne obrony: centrum Alechina, spinanie Pirc, sieć Owena, szach Nimzowitscha, rajd Modern.",
-   "steps": [
-    "gxh7+! — Cxh5 blokuje ucieczki, Gg6 matuje w centrum.",
-    "Czarne zaatakowały hetman zbyt późno. Stłumione wykończenie Spring Owen.",
-    "Gg6# — mat w środku planszy."
-   ],
-   "why": {
-    "1": "gxh7+! utrzymuje inicjatywę. Nxh5 blokuje ucieczkę król, a Bg6 to mat na środku planszy."
-   }
-  },
-  "traps-defences-misc-e4-4": {
-   "title": "Zwischenzug Nimzowitscha",
-   "intro": "Nieortodoksyjne obrony: centrum Alechina, spinanie Pirc, sieć Owena, szach Nimzowitscha, rajd Modern.",
-   "steps": [
-    "Gb5+! to szach przejściowy — po c6 dxc6 rozrywa stronę hetmańską.",
-    "Black chwycił hetman. Włącz czek Nimzowitsch pomiędzy.",
-    "dxc6 — pion nigdy naprawdę nie był stracony. Strona hetmańska czarnych się otwiera."
-   ],
-   "why": {
-    "1": "Bb5+! zmienia kolejność ruchu. Po c6 dxc6 miażdży; Czarny nigdy nie ma czasu, aby cieszyć się zdobytym hetman."
-   }
-  },
-  "traps-defences-misc-e4-5": {
-   "title": "Raid Modern na f7",
-   "intro": "Nieortodoksyjne obrony: centrum Alechina, spinanie Pirc, sieć Owena, szach Nimzowitscha, rajd Modern.",
-   "steps": [
-    "Bxf7+, Cg5+, Ce6 — skoczek d7 blokuje obronę hetmanki.",
-    "Czarne zagrały pasywne Nd7. Uruchom nowoczesną pułapkę f7.",
-    "Ce6 wygrywa hetmankę — król został zagnany z powrotem na e8."
-   ],
-   "why": {
-    "1": "Bxf7+! przeciąga król. Ng5+ odbija go, następnie Ne6 wygrywa hetman, ponieważ d7 skoczek zablokował jego obronę."
-   }
+  "lessons": {
+    "traps-defences-sicilian-a": {
+      "title": "Pułapka syberyjska",
+      "intro": "Pięć pułapek sycylijskich: mat syberyjski, sieci Smith-Morra, widełki gambitu skrzydłowego, trucizna Najdorfa.",
+      "steps": [
+        "…Cd4! — po Cxd4 Qh2 matuje; skoczek g4 broni h2.",
+        "Białe rozegrały automatyczne h3. Uruchom syberyjską pułapkę.",
+        "Qh2# — mat. Skoczek g4 broni pola matującego."
+      ],
+      "why": {
+        "1": "Nd4! używa hetman jako przynęty i jednocześnie broni. Po Nxd4, Qh2 ma postać mat: skoczek na g4 obejmuje pole mata."
+      }
+    },
+    "traps-defences-sicilian-a-2": {
+      "title": "Pułapka Magnusa Smitha",
+      "intro": "Pięć pułapek sycylijskich: mat syberyjski, sieci Smith-Morra, widełki gambitu skrzydłowego, trucizna Najdorfa.",
+      "steps": [
+        "Bxf7+ odciąga króla — Qxd8 wygrywa hetmankę za gońca.",
+        "Black chwycił e5 pionek. Zdetonuj pułapkę Magnusa Smitha.",
+        "Qxd8 — hetmanka pada za gońca. Czysty zysk."
+      ],
+      "why": {
+        "1": "Bxf7+! jest ugięciem, a nie poświęceniem z hetman. Kxf7 traci gardę d8, więc Qxd8 wygrywa hetman za goniec."
+      }
+    },
+    "traps-defences-sicilian-a-3": {
+      "title": "Pułapka Smitha-Morry",
+      "intro": "Pięć pułapek sycylijskich: mat syberyjski, sieci Smith-Morra, widełki gambitu skrzydłowego, trucizna Najdorfa.",
+      "steps": [
+        "Po dxe5 otwiera się linia d: Bxf7+ odciąga, Qxd8 wygrywa.",
+        "Czarny złapał zatrutego e5 pionek. Przebij f7.",
+        "Qxd8 — Bxf7 wyciągnęło króla spod obrony hetmanki."
+      ],
+      "why": {
+        "1": "Goniec ma na celu usunięcie król z obrony hetman. Gdy Kxf7 zostanie wymuszone, Qxd8 jest czystym zwycięstwem."
+      }
+    },
+    "traps-defences-sicilian-a-4": {
+      "title": "Widełki gambitu skrzydłowego",
+      "intro": "Pięć pułapek sycylijskich: mat syberyjski, sieci Smith-Morra, widełki gambitu skrzydłowego, trucizna Najdorfa.",
+      "steps": [
+        "…Qe5+ szachuje króla i celuje w wieżę a1.",
+        "Białe odbite na b4. Sprężynowany widelec Wing Gambit.",
+        "…Qxa1 — najpierw odpowiedz na szach; wieża pada później."
+      ],
+      "why": {
+        "1": "Qe5+! to podwójny atak: najpierw należy zapisać król, więc następnie zbiera się wieża na a1."
+      }
+    },
+    "traps-defences-sicilian-a-5": {
+      "title": "Trucizna Najdorfa",
+      "intro": "Pięć pułapek sycylijskich: mat syberyjski, sieci Smith-Morra, widełki gambitu skrzydłowego, trucizna Najdorfa.",
+      "steps": [
+        "…Qxa1+ wygrywa wieżę — najpierw Tb1, inaczej hetmanka ucieka za darmo.",
+        "Biały wybrał nieostrożny Be2. Ukaraj otrutego - pionek chwyt.",
+        "…Qxa1+ — wieża pada z szachem. b2 było zatrute."
+      ],
+      "why": {
+        "1": "Qxa1+ wygrywa wieża czekiem. Białe musiały natychmiast zaatakować hetman Rb1, a nie rozwijać się za nim."
+      }
+    },
+    "traps-defences-sicilian-b": {
+      "title": "Pułapka gońca smoka",
+      "intro": "Triki smoka, luźni gońce, złamanie spinania Kan — pięć pułapek sycylijskich.",
+      "steps": [
+        "Gb5+ wymusza blokadę — Qxg4 wygrywa odsłoniętego skoczka.",
+        "Zastaw pułapkę gońca smoka.",
+        "Qxg4 — zmień temat szachem; skoczek pada."
+      ],
+      "why": {
+        "1": "Bb5+! zmienia temat poprzez sprawdzenie. Kiedy goniec blokuje na d7, Qxg4 wygrywa skoczek, który myślał, że atakuje."
+      }
+    },
+    "traps-defences-sicilian-b-2": {
+      "title": "Pułapka gońca Alapina",
+      "intro": "Triki smoka, luźni gońce, złamanie spinania Kan — pięć pułapek sycylijskich.",
+      "steps": [
+        "…b5 blokuje szach i broni c4 — …cxd3 wygrywa gońca.",
+        "Zastaw pułapkę gońca Alapina.",
+        "…cxd3 — uwięziony goniec pada wprost."
+      ],
+      "why": {
+        "1": "...b5! jest zarówno blokiem, jak i tarczą dla pionek. Po wycofaniu się hetman ...cxd3 od razu wygrywa goniec."
+      }
+    },
+    "traps-defences-sicilian-b-3": {
+      "title": "Pułapka gońca Grand Prix",
+      "intro": "Triki smoka, luźni gońce, złamanie spinania Kan — pięć pułapek sycylijskich.",
+      "steps": [
+        "…Qa5+ to podwójny atak — odpowiedz na szach, Qxb5 wygrywa.",
+        "Zastaw pułapkę gońca Grand Prix.",
+        "…Qxb5 — luźny goniec pada po wymuszonej odpowiedzi."
+      ],
+      "why": {
+        "1": "Qa5+! to podwójny atak. Białe muszą odpowiedzieć na czek, a następnie Qxb5 usuwa luźny goniec."
+      }
+    },
+    "traps-defences-sicilian-b-4": {
+      "title": "Pułapka przyspieszonego smoka",
+      "intro": "Triki smoka, luźni gońce, złamanie spinania Kan — pięć pułapek sycylijskich.",
+      "steps": [
+        "…Qb6 uderza w b2 i e3 — f3 z przyzwyczajenia traci materiał.",
+        "Zastaw pułapkę przyspieszonego smoka.",
+        "…Qxe3+ — najpierw pada goniec; szkody po stronie hetmańskiej potem."
+      ],
+      "why": {
+        "1": "Qb6! atakuje dwa luźne punkty. Najlepsza obrona Bb3 chroni b7 i utrzymuje równowagę — tylko bicie Nxc6 przegrywa: Qxe3+ najpierw wygrywa gońca, a szkody po stronie hetmana przychodzą później."
+      }
+    },
+    "traps-defences-sicilian-b-5": {
+      "title": "Pułapka centralna Kan",
+      "intro": "Triki smoka, luźni gońce, złamanie spinania Kan — pięć pułapek sycylijskich.",
+      "steps": [
+        "Spinanie Gb4 czyni e4 bezbronnym — …d5 wygrywa piona.",
+        "Zastaw pułapkę centralną Kan.",
+        "…dxe4 — przypięty skoczek nie może odbić. Pion wygrany."
+      ],
+      "why": {
+        "1": "...d5! jest kluczową przerwą. C3 skoczek nie może się ruszyć z powodu kręgla, więc czarne wygrywają środkowy pionek."
+      }
+    },
+    "traps-defences-french-caro": {
+      "title": "Pułapka zaawansowanej francuskiej",
+      "intro": "Francuska i Caro-Kann: luźne hetmanki, grecki dar, mat uduszony i dwaj skoczkowie.",
+      "steps": [
+        "Najpierw Cxd4 — Gb5+ oddziela hetmankę od króla; Qxd4 ją wygrywa.",
+        "Zastaw pułapkę zaawansowanej francuskiej.",
+        "Qxd4 — białe mają hetmankę czarnych po sekwencji szachów."
+      ],
+      "why": {
+        "1": "Najpierw usuń skoczek, a następnie użyj Bb5+, aby wymusić sprawdzenie król. Kiedy dym się rozwieje, białe przejmują hetman czarnych."
+      }
+    },
+    "traps-defences-french-caro-2": {
+      "title": "Pułapka klasycznej francuskiej",
+      "intro": "Francuska i Caro-Kann: luźne hetmanki, grecki dar, mat uduszony i dwaj skoczkowie.",
+      "steps": [
+        "Bxf6 usuwa obrońcę — Qe4 atakuje h7 i a8 naraz.",
+        "Zastaw pułapkę klasycznej francuskiej.",
+        "Qe4 — groźba mata na h7 plus wieża a8. Na oba nie da się odpowiedzieć."
+      ],
+      "why": {
+        "1": "Bxf6 usuwa obrońcę, następnie Qe4 grozi mat na h7 i wieża na a8. Czarne nie mogą odpowiedzieć czysto na oba ataki."
+      }
+    },
+    "traps-defences-french-caro-3": {
+      "title": "Grecki dar Tarrascha",
+      "intro": "Francuska i Caro-Kann: luźne hetmanki, grecki dar, mat uduszony i dwaj skoczkowie.",
+      "steps": [
+        "Bxh7+ wyciąga króla — Cg5+ zaczyna polowanie na mata.",
+        "Czarny roszada z przyzwyczajenia. Wiosna greckiego prezentu Tarrascha.",
+        "Cg5+ — polowanie trwa; następnie Qd3."
+      ],
+      "why": {
+        "1": "Bxh7+! przeciąga król. Po Kxh7, Ng5+ rozpoczyna polowanie na krycie, a następnie Qd3, ponieważ zwykła trasa Qh5 jest zablokowana."
+      }
+    },
+    "traps-defences-french-caro-4": {
+      "title": "Mat uduszony Caro",
+      "intro": "Francuska i Caro-Kann: luźne hetmanki, grecki dar, mat uduszony i dwaj skoczkowie.",
+      "steps": [
+        "…Cgf6 blokuje ostatnią ucieczkę — Cd6 matuje, uduszony.",
+        "Czarny rozwinął zły skoczek. Dostarcz Caro-Kann zduszony mat.",
+        "Cd6# — czyste uduszenie. Własne figury czarnych zamykają króla."
+      ],
+      "why": {
+        "1": "Nd6# to czyste uduszenie: hetman, goniec, skoczki i pionki blokują król, podczas gdy Qe2 sprawia, że ​​e7 jest przypiętym obrońcą."
+      }
+    },
+    "traps-defences-french-caro-5": {
+      "title": "Ofiara dwóch skoczków",
+      "intro": "Francuska i Caro-Kann: luźne hetmanki, grecki dar, mat uduszony i dwaj skoczkowie.",
+      "steps": [
+        "Cxf7! odsłania króla — Qxe6+, Qf7 matuje.",
+        "Zastaw ofiarę dwóch skoczków.",
+        "Qf7# — mat. Goniec h7 nie pomaga."
+      ],
+      "why": {
+        "1": "Nxf7! usuwa schronienie król. Qxe6+ cofa król, a Qf7 to mat, ponieważ h7 goniec nie może pomóc."
+      }
+    },
+    "traps-defences-caro-scandi": {
+      "title": "Pułapka zaawansowanego gońca",
+      "intro": "Pułapki Caro i skandynawskie: goniec ścigany, ofiara na f7, rajdy hetmanki.",
+      "steps": [
+        "h5 usuwa ostatnie pole gońca — fxe4 go zbiera.",
+        "Czarne wybrały rutynę e6. Uruchom pułapkę Natarcia goniec.",
+        "fxe4 — goniec wygrany. Piony flankowe utkały sieć."
+      ],
+      "why": {
+        "1": "H5! usuwa ostatni kwadrat. goniec może powrócić jedynie na e4, gdzie fxe4 zbiera go i pozostawia białymi figura przed sobą."
+      }
+    },
+    "traps-defences-caro-scandi-2": {
+      "title": "Pułapka f7 Fantasy",
+      "intro": "Pułapki Caro i skandynawskie: goniec ścigany, ofiara na f7, rajdy hetmanki.",
+      "steps": [
+        "Txf5! — exf5 porzuca f7; Cxf7 widłuje hetmankę i wieżę.",
+        "Czerń rozwijała się zbyt wolno. Uruchom pułapkę Fantasy f7.",
+        "Cxf7 — na widełkach i broniony. Materiał wraca z odsetkami."
+      ],
+      "why": {
+        "1": "Rxf5! to ofiara wymiany z konkretnym punktem: exf5 otwiera drogę dla Nxf7, bronionego widelca, który odzyskuje materiał z miażdżącą pozycją."
+      }
+    },
+    "traps-defences-caro-scandi-3": {
+      "title": "Mat uduszony skandynawski",
+      "intro": "Pułapki Caro i skandynawskie: goniec ścigany, ofiara na f7, rajdy hetmanki.",
+      "steps": [
+        "Cb5! grozi Cd6# — skoczek d7 blokuje powrót hetmanki.",
+        "Czarny rozwinął się w klatkę. Wiosna Skandynawów stłumiła mat.",
+        "Cd6# — mat. Nawet Qd8 nie dociera do pola matującego."
+      ],
+      "why": {
+        "1": "Nb5! stwarza decydujące zagrożenie mat. Nawet po Qd8, skoczek na d7 blokuje hetman, więc Nd6 to mat."
+      }
+    },
+    "traps-defences-caro-scandi-4": {
+      "title": "Islandzki rajd hetmanki",
+      "intro": "Pułapki Caro i skandynawskie: goniec ścigany, ofiara na f7, rajdy hetmanki.",
+      "steps": [
+        "Gd2 blokuje obronę hetmanki — …Qxd4, potem …Qxf2 matuje.",
+        "Zastaw islandzki rajd hetmanki.",
+        "…Qxf2# — mat. Król jest zamknięty własnymi figurami."
+      ],
+      "why": {
+        "1": "Qxd4! wykorzystuje zablokowanego obrońcę. Nf3 atakuje hetman, ale Qxf2 to mat, ponieważ król nie ma trasy przez własny figury."
+      }
+    },
+    "traps-defences-caro-scandi-5": {
+      "title": "Pułapka hetmańska skandynawska",
+      "intro": "Pułapki Caro i skandynawskie: goniec ścigany, ofiara na f7, rajdy hetmanki.",
+      "steps": [
+        "hxg4! atakuje hetmankę — Qxh1 pozwala na klatkę Ce2.",
+        "Czarny wypróbował Qh5. Uruchom skandynawską pułapkę hetman.",
+        "Ce2 — klatka się zamyka. Czarne grają bez hetmanki."
+      ],
+      "why": {
+        "1": "hxg4! poświęca wieża tylko z wyglądu. Qxh1 to praktyczna próba czarnych, ale Ne2 rozpoczyna klatkę i czarne faktycznie grają bez hetman."
+      }
+    },
+    "traps-defences-misc-e4": {
+      "title": "Kontratak Czterech Pionów",
+      "intro": "Nieortodoksyjne obrony: centrum Alechina, spinanie Pirc, sieć Owena, szach Nimzowitscha, rajd Modern.",
+      "steps": [
+        "…Qh4+, …Qe4+ — pola szachowe wygrywają wieżę h1.",
+        "Zastaw kontratak Czterech Pionów.",
+        "…Qxh1 — wieża pada po podwójnym szachu. Centrum się zawala."
+      ],
+      "why": {
+        "1": "Qh4+! rozpoczyna sekwencję. Po g3 Qe4+ jest podwójnym atakiem, który wygrywa wieża i eksponuje całą nadmiernie wysuniętą pozycję."
+      }
+    },
+    "traps-defences-misc-e4-2": {
+      "title": "Pułapka austriacka",
+      "intro": "Nieortodoksyjne obrony: centrum Alechina, spinanie Pirc, sieć Owena, szach Nimzowitscha, rajd Modern.",
+      "steps": [
+        "…Cxc3! usuwa obrońcę — wymuszony Qd3, …Gxc4 zbiera.",
+        "Biały roszada do szpilki. Uruchom austriacką centralną pułapkę.",
+        "…Gxc4 — odsłonięty goniec pada. Pion czysto wygrany."
+      ],
+      "why": {
+        "1": "Nxc3! usuwa obrońcę. hetman białych musi rozwiązać atak, a Bxc4 zbiera odsłonięty figura z czystym dodatkowym pionek i pozycją."
+      }
+    },
+    "traps-defences-misc-e4-3": {
+      "title": "Finał Owena",
+      "intro": "Nieortodoksyjne obrony: centrum Alechina, spinanie Pirc, sieć Owena, szach Nimzowitscha, rajd Modern.",
+      "steps": [
+        "gxh7+! — Cxh5 blokuje ucieczki, Gg6 matuje w centrum.",
+        "Czarne zaatakowały hetman zbyt późno. Stłumione wykończenie Spring Owen.",
+        "Gg6# — mat w środku planszy."
+      ],
+      "why": {
+        "1": "gxh7+! utrzymuje inicjatywę. Nxh5 blokuje ucieczkę król, a Bg6 to mat na środku planszy."
+      }
+    },
+    "traps-defences-misc-e4-4": {
+      "title": "Zwischenzug Nimzowitscha",
+      "intro": "Nieortodoksyjne obrony: centrum Alechina, spinanie Pirc, sieć Owena, szach Nimzowitscha, rajd Modern.",
+      "steps": [
+        "Gb5+! to szach przejściowy — po c6 dxc6 rozrywa stronę hetmańską.",
+        "Black chwycił hetman. Włącz czek Nimzowitsch pomiędzy.",
+        "dxc6 — pion nigdy naprawdę nie był stracony. Strona hetmańska czarnych się otwiera."
+      ],
+      "why": {
+        "1": "Bb5+! zmienia kolejność ruchu. Po c6 dxc6 miażdży; Czarny nigdy nie ma czasu, aby cieszyć się zdobytym hetman."
+      }
+    },
+    "traps-defences-misc-e4-5": {
+      "title": "Raid Modern na f7",
+      "intro": "Nieortodoksyjne obrony: centrum Alechina, spinanie Pirc, sieć Owena, szach Nimzowitscha, rajd Modern.",
+      "steps": [
+        "Bxf7+, Cg5+, Ce6 — skoczek d7 blokuje obronę hetmanki.",
+        "Czarne zagrały pasywne Nd7. Uruchom nowoczesną pułapkę f7.",
+        "Ce6 wygrywa hetmankę — król został zagnany z powrotem na e8."
+      ],
+      "why": {
+        "1": "Bxf7+! przeciąga król. Ng5+ odbija go, następnie Ne6 wygrywa hetman, ponieważ d7 skoczek zablokował jego obronę."
+      }
+    }
   }
- }
 }

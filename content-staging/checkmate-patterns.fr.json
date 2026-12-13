@@ -1,180 +1,180 @@
 {
-  "lessons": {
-    "checkmate-patterns-back-rank": {
-      "title": "Mats du couloir",
-      "intro": "Trois pions jamais bougés enferment le roi ; l’échec en dernière rangée fait mat.",
-      "steps": [
-        "Ses pions enferment le roi : échec en dernière rangée, mat.",
-        "Blancs : punis les gardes absents de la dernière rangée.",
-        "Blancs : retire le seul garde de la dernière rangée.",
-        "Blancs : mat en trois avec des échecs.",
-        "Le leurre a attiré la tour : mat en dernière rangée."
-      ],
-      "why": {
-        "1": "Re8# : les tours sont trop loin pour revenir, f7 g7 h7 bloquent les fuites. Frappe maintenant.",
-        "2": "Qxf8+ Rxf8 Rxf8# : le sacrifice retire le garde. g7 h7 scellent le roi.",
-        "3": "Qxf7+ Kh8 Qf8+ Rxf8 Rxf8# : le leurre attire la tour en f8, les pions scellent le coin."
-      }
-    },
-    "checkmate-patterns-anastasia": {
-      "title": "Mat d’Anastasia",
-      "intro": "Cavalier près du roi, tour fait échec sur la colonne du bord.",
-      "steps": [
-        "Le cavalier couvre g8 g6 ; la tour fait échec sur la colonne h.",
-        "Noirs : le cavalier couvre déjà les fuites.",
-        "Blancs : la tour fait échec sur la colonne h.",
-        "Blancs : l’échec de cavalier pousse le roi dehors.",
-        "Roi bloqué sur la colonne h : le cavalier scelle les fuites."
-      ],
-      "why": {
-        "1": "Rh5# : le cavalier couvre g1 g3, son pion bloque g2. Mat sur la colonne du bord.",
-        "2": "Rh3+ Bh4 Rxh4# : le fou bloque seulement. Le cavalier couvre g5 g7, le pion bloque g6.",
-        "3": "Ne7+ Kh7 Rh4# : le cavalier couvre g8 g6, son pion bloque g7."
-      }
-    },
-    "checkmate-patterns-boden": {
-      "title": "Mat de Boden : deux fous en croix",
-      "intro": "Deux fous croisent les diagonales ; ses pièces bloquent le roi.",
-      "steps": [
-        "Les fous croisés font échec ; ses pièces bloquent les fuites.",
-        "Blancs : amène le second fou.",
-        "Noirs : croise les fous, mat du roi petit roqué.",
-        "Blancs : ignore le vol de tour, fais mat.",
-        "Fous croisés, mat : ses pièces murent le roi."
-      ],
-      "why": {
-        "1": "Bxd6# : les fous se croisent, a6 couvre b7 c8. a7 a8 sont ses pièces.",
-        "2": "Ba3# : le fou d3 couvre c2 b1, sa tour et son pion bloquent d1 d2.",
-        "3": "Ba6# : échec par b7, f4 couvre c7 b8. d7 d8 murent le roi."
-      }
-    },
-    "checkmate-patterns-epaulette": {
-      "title": "Épaulettes et queue d’aronde",
-      "intro": "Roi serré par ses pièces ; un échec de dame devant fait mat.",
-      "steps": [
-        "Ses pièces serrent le roi ; échec de dame devant, mat.",
-        "Noirs : la dame atterrit devant.",
-        "Blancs : la dame prend près du roi.",
-        "Blancs : pousse le roi entre les tours.",
-        "Entre ses propres tours : l’échec de dame fait mat."
-      ],
-      "why": {
-        "1": "Qe3# : dame gardée par le fou f4, sa dame et sa tour bloquent d1 f1.",
-        "2": "Qxf7# : le fou c4 garde la dame, sa tour et son pion bloquent h8 h6.",
-        "3": "Qd5+ Ke8 Qe6# : la dame deux cases devant couvre d7 e7 f7."
-      }
-    },
-    "checkmate-patterns-damiano-greco": {
-      "title": "Mats de Damiano et de Greco",
-      "intro": "Le pion garde Qh7 ; le fou garde g8, mats sur la colonne h.",
-      "steps": [
-        "Le pion g6 garde Qh7 ; le fou garde g8, la dame fait échec sur h.",
-        "Blancs : le pion g6 garde h7.",
-        "Blancs : ton fou couvre déjà g8.",
-        "Blancs : retire d’abord le garde de f8.",
-        "Garde retiré : le pion g6 garde le mat Damiano."
-      ],
-      "why": {
-        "1": "Qh7# : g6 garde la dame, sa tour et son pion bloquent f8 f7. Mat Damiano.",
-        "2": "Qh5# : le fou b3 couvre g8, son pion bloque g7. Mat Greco sur la colonne h.",
-        "3": "Rxf8+ Qxf8 Qh7# : la reprise bloque f8 elle-même. g6 garde h7."
-      }
-    },
-    "checkmate-patterns-hook": {
-      "title": "Le mat du crochet",
-      "intro": "Le pion garde le cavalier, le cavalier la tour : chaîne qui fait mat près du roi.",
-      "steps": [
-        "Pion garde cavalier, cavalier garde tour près du roi.",
-        "Blancs : la tour atterrit près du roi.",
-        "Blancs : le cavalier f6 touche déjà h7.",
-        "Blancs : le roi est allé en f6. Accroche-le.",
-        "La chaîne tient : pion garde cavalier, cavalier garde tour."
-      ],
-      "why": {
-        "1": "Rxf7# : le cavalier d6 garde la tour, e5 garde le cavalier. Son pion bloque e6.",
-        "2": "Rh7# : f6 garde la tour, e5 garde le cavalier. g6 f8 sont ses pièces.",
-        "3": "Rxf7# : le cavalier e5 garde la tour, f4 garde le cavalier. e6 est son pion."
-      }
-    },
-    "checkmate-patterns-lolli-morphy-pillsbury": {
-      "title": "Lolli, Morphy et Pillsbury",
-      "intro": "Pion-coin en f6, ou tour et fou sur la colonne g.",
-      "steps": [
-        "Le pion f6 garde Qg7 ; tour et fou partagent la colonne g.",
-        "Noirs : ton fou scelle déjà h1.",
-        "Blancs : échec de tour d’abord, le fou fait mat.",
-        "Blancs : le pion f6 est le coin.",
-        "Le pion-coin garde la dame : Lolli fait mat en g7."
-      ],
-      "why": {
-        "1": "Rg8# : la tour fait échec sur la colonne g, b7 scelle h1. Ses pièces bloquent les fuites.",
-        "2": "Rg4+ Kh8 Bxf6# : la tour scelle g8 g7, son pion bloque h7. Mat Morphy.",
-        "3": "Qh6+ Kg8 Qg7# : f6 garde la dame en g7. Mat Lolli."
-      }
-    },
-    "checkmate-patterns-legal": {
-      "title": "Mat de Légal",
-      "intro": "Le cavalier cloué peut bouger s’il fait mat au roi.",
-      "steps": [
-        "Le cavalier cloué bouge s’il construit le filet de mat.",
-        "Blancs : ne reprends pas le fou.",
-        "Noirs : même filet, couleurs inversées.",
-        "Blancs : le cavalier cloué saute quand même.",
-        "Le fou glouton meurt : le cavalier cloué fait mat."
-      ],
-      "why": {
-        "1": "Bxf7+ Ke7 Nd5# : le cavalier e5 garde le fou, le cavalier d5 complète le filet.",
-        "2": "Bxf2+ Ke2 Nd4# : le cavalier e4 garde le fou, le cavalier c6 atterrit en mat.",
-        "3": "Nxe5! : Bxd1 perd contre Bxf7+ Ke7 Nd5#. Le clouage ignore la menace de mat."
-      }
-    },
-    "checkmate-patterns-queen-knight": {
-      "title": "Mats de dame et cavalier",
-      "intro": "La dame atterrit près du roi ; le cavalier la garde.",
-      "steps": [
-        "Le cavalier garde la dame qui atterrit près du roi.",
-        "Blancs : ton cavalier touche déjà g7.",
-        "Blancs : le cavalier e5 garde f7.",
-        "Noirs : le cavalier protège l’atterrissage en a2.",
-        "Dame près du roi, cavalier en garde : mat."
-      ],
-      "why": {
-        "1": "Qxg7# : le cavalier h5 garde la dame, ses pièces bloquent f8 h7.",
-        "2": "Qf7# : dame près du roi, le cavalier e5 la garde. Mat, pas du matériel.",
-        "3": "Qa3+ Kb1 Nxc3+ Ka1 Qxa2# : le cavalier garde la dame près du roi."
-      }
-    },
-    "checkmate-patterns-two-rooks-opera": {
-      "title": "Deux tours et le mat de l’opéra",
-      "intro": "Les tours coupent les rangées ; ou la tour fait échec, le fou garde.",
-      "steps": [
-        "Deux tours coupent les rangées ; le fou garde la tour de loin.",
-        "Blancs : retire le dernier défenseur de la dernière rangée.",
-        "Noirs : quelle tour fait échec d’abord ?",
-        "Blancs : la tour fait échec, le fou garde.",
-        "Le fou garde la tour de loin : mat de l’opéra."
-      ],
-      "why": {
-        "1": "Rxf8# : la tour c7 possède la septième rangée, son pion bloque h7.",
-        "2": "Ra1+ Rc1 Rxc1# : la tour h2 scelle la deuxième rangée. La mauvaise tour permet Qxh1.",
-        "3": "Rxe8+ Rf8 Rxf8# : le fou c5 garde la tour par e7. Mat de l’opéra."
-      }
-    },
-    "checkmate-patterns-forcing-lines": {
-      "title": "Mat en deux et trois : lignes forcées",
-      "intro": "Chaque coup est échec : le défenseur n’a jamais son tour.",
-      "steps": [
-        "Que des échecs : le défenseur ne répond que, jamais contre.",
-        "Blancs : retire le garde de f8 avec échec.",
-        "Blancs : retire le blocage e8 avec échec.",
-        "Blancs : sacrifie la tour, continue les échecs.",
-        "Que des échecs ont forcé le mat : le roi n’a pas contre-attaqué."
-      ],
-      "why": {
-        "1": "Rxf8+ Kxf8 Qd8# : il traîne le roi en f8 où la dame fait mat.",
-        "2": "Qxe8+ Kxe8 Rd8# : le fou a5 garde d8. Chaque réponse était forcée.",
-        "3": "Rh5+ Kxh5 Qg5# : le pion h4 garde la dame. Les échecs ont choisi chaque réponse."
-      }
-    }
+ "lessons": {
+  "checkmate-patterns-back-rank": {
+   "title": "Mats du couloir",
+   "intro": "Trois pions jamais bougés enferment le roi ; l’échec en dernière rangée fait mat.",
+   "steps": [
+    "Ses pions enferment le roi : échec en dernière rangée, mat.",
+    "Blancs : punis les gardes absents de la dernière rangée.",
+    "Blancs : retire le seul garde de la dernière rangée.",
+    "Blancs : mat en trois avec des échecs.",
+    "Le leurre a attiré la tour : mat en dernière rangée."
+   ],
+   "why": {
+    "1": "Re8# : les tours sont trop loin pour revenir, f7 g7 h7 bloquent les fuites. Frappe maintenant.",
+    "2": "Qxf8+ Rxf8 Rxf8# : le sacrifice retire le garde. g7 h7 scellent le roi.",
+    "3": "Qxf7+ Kh8 Qf8+ Rxf8 Rxf8# : le leurre attire la tour en f8, les pions scellent le coin."
+   }
+  },
+  "checkmate-patterns-anastasia": {
+   "title": "Mat d’Anastasia",
+   "intro": "Cavalier près du roi, tour fait échec sur la colonne du bord.",
+   "steps": [
+    "Le cavalier couvre g8 g6 ; la tour fait échec sur la colonne h.",
+    "Noirs : le cavalier couvre déjà les fuites.",
+    "Blancs : la tour fait échec sur la colonne h.",
+    "Blancs : l’échec de cavalier pousse le roi dehors.",
+    "Roi bloqué sur la colonne h : le cavalier scelle les fuites."
+   ],
+   "why": {
+    "1": "Rh5# : le cavalier couvre g1 g3, son pion bloque g2. Mat sur la colonne du bord.",
+    "2": "Rh3+ Bh4 Rxh4# : le fou bloque seulement. Le cavalier couvre g5 g7, le pion bloque g6.",
+    "3": "Ne7+ Kh7 Rh4# : le cavalier couvre g8 g6, son pion bloque g7."
+   }
+  },
+  "checkmate-patterns-boden": {
+   "title": "Mat de Boden : deux fous en croix",
+   "intro": "Deux fous croisent les diagonales ; ses pièces bloquent le roi.",
+   "steps": [
+    "Les fous croisés font échec ; ses pièces bloquent les fuites.",
+    "Blancs : amène le second fou.",
+    "Noirs : croise les fous, mat du roi petit roqué.",
+    "Blancs : ignore le vol de tour, fais mat.",
+    "Fous croisés, mat : ses pièces murent le roi."
+   ],
+   "why": {
+    "1": "Bxd6# : les fous se croisent, a6 couvre b7 c8. a7 a8 sont ses pièces.",
+    "2": "Ba3# : le fou d3 couvre c2 b1, sa tour et son pion bloquent d1 d2.",
+    "3": "Ba6# : échec par b7, f4 couvre c7 b8. d7 d8 murent le roi."
+   }
+  },
+  "checkmate-patterns-epaulette": {
+   "title": "Épaulettes et queue d’aronde",
+   "intro": "Roi serré par ses pièces ; un échec de dame devant fait mat.",
+   "steps": [
+    "Ses pièces serrent le roi ; échec de dame devant, mat.",
+    "Noirs : la dame atterrit devant.",
+    "Blancs : la dame prend près du roi.",
+    "Blancs : pousse le roi entre les tours.",
+    "Entre ses propres tours : l’échec de dame fait mat."
+   ],
+   "why": {
+    "1": "Qe3# : dame gardée par le fou f4, sa dame et sa tour bloquent d1 f1.",
+    "2": "Qxf7# : le fou c4 garde la dame, sa tour et son pion bloquent h8 h6.",
+    "3": "Qd5+ Ke8 Qe6# : la dame deux cases devant couvre d7 e7 f7."
+   }
+  },
+  "checkmate-patterns-damiano-greco": {
+   "title": "Mats de Damiano et de Greco",
+   "intro": "Le pion garde Qh7 ; le fou garde g8, mats sur la colonne h.",
+   "steps": [
+    "Le pion g6 garde Qh7 ; le fou garde g8, la dame fait échec sur h.",
+    "白方走棋。一个兵已经守住王旁边的将死格——把后落到那里。",
+    "Blancs : ton fou couvre déjà g8.",
+    "白方走棋。先用将军吃掉最后一横行的守卫。",
+    "Garde retiré : le pion g6 garde le mat Damiano."
+   ],
+   "why": {
+    "1": "Qh7# : g6 garde la dame, sa tour et son pion bloquent f8 f7. Mat Damiano.",
+    "2": "Qh5# : le fou b3 couvre g8, son pion bloque g7. Mat Greco sur la colonne h.",
+    "3": "Rxf8+ Qxf8 Qh7# : la reprise bloque f8 elle-même. g6 garde h7."
+   }
+  },
+  "checkmate-patterns-hook": {
+   "title": "Le mat du crochet",
+   "intro": "Le pion garde le cavalier, le cavalier la tour : chaîne qui fait mat près du roi.",
+   "steps": [
+    "Pion garde cavalier, cavalier garde tour près du roi.",
+    "Blancs : la tour atterrit près du roi.",
+    "白方走棋。你的马已经守住将死格——把车带到那里。",
+    "Blancs : le roi est allé en f6. Accroche-le.",
+    "La chaîne tient : pion garde cavalier, cavalier garde tour."
+   ],
+   "why": {
+    "1": "Rxf7# : le cavalier d6 garde la tour, e5 garde le cavalier. Son pion bloque e6.",
+    "2": "Rh7# : f6 garde la tour, e5 garde le cavalier. g6 f8 sont ses pièces.",
+    "3": "Rxf7# : le cavalier e5 garde la tour, f4 garde le cavalier. e6 est son pion."
+   }
+  },
+  "checkmate-patterns-lolli-morphy-pillsbury": {
+   "title": "Lolli, Morphy et Pillsbury",
+   "intro": "Pion-coin en f6, ou tour et fou sur la colonne g.",
+   "steps": [
+    "Le pion f6 garde Qg7 ; tour et fou partagent la colonne g.",
+    "Noirs : ton fou scelle déjà h1.",
+    "Blancs : échec de tour d’abord, le fou fait mat.",
+    "Blancs : le pion f6 est le coin.",
+    "Le pion-coin garde la dame : Lolli fait mat en g7."
+   ],
+   "why": {
+    "1": "Rg8# : la tour fait échec sur la colonne g, b7 scelle h1. Ses pièces bloquent les fuites.",
+    "2": "Rg4+ Kh8 Bxf6# : la tour scelle g8 g7, son pion bloque h7. Mat Morphy.",
+    "3": "Qh6+ Kg8 Qg7# : f6 garde la dame en g7. Mat Lolli."
+   }
+  },
+  "checkmate-patterns-legal": {
+   "title": "Mat de Légal",
+   "intro": "Le cavalier cloué peut bouger s’il fait mat au roi.",
+   "steps": [
+    "Le cavalier cloué bouge s’il construit le filet de mat.",
+    "Blancs : ne reprends pas le fou.",
+    "Noirs : même filet, couleurs inversées.",
+    "Blancs : le cavalier cloué saute quand même.",
+    "Le fou glouton meurt : le cavalier cloué fait mat."
+   ],
+   "why": {
+    "1": "Bxf7+ Ke7 Nd5# : le cavalier e5 garde le fou, le cavalier d5 complète le filet.",
+    "2": "Bxf2+ Ke2 Nd4# : le cavalier e4 garde le fou, le cavalier c6 atterrit en mat.",
+    "3": "Nxe5! : Bxd1 perd contre Bxf7+ Ke7 Nd5#. Le clouage ignore la menace de mat."
+   }
+  },
+  "checkmate-patterns-queen-knight": {
+   "title": "Mats de dame et cavalier",
+   "intro": "La dame atterrit près du roi ; le cavalier la garde.",
+   "steps": [
+    "Le cavalier garde la dame qui atterrit près du roi.",
+    "白方走棋。你的马已经守住王旁边的格子——把后放那里。",
+    "白方走棋。你的马已经守住王旁边的格子——在那里用后将死。",
+    "Noirs : le cavalier protège l’atterrissage en a2.",
+    "Dame près du roi, cavalier en garde : mat."
+   ],
+   "why": {
+    "1": "Qxg7# : le cavalier h5 garde la dame, ses pièces bloquent f8 h7.",
+    "2": "Qf7# : dame près du roi, le cavalier e5 la garde. Mat, pas du matériel.",
+    "3": "Qa3+ Kb1 Nxc3+ Ka1 Qxa2# : le cavalier garde la dame près du roi."
+   }
+  },
+  "checkmate-patterns-two-rooks-opera": {
+   "title": "Deux tours et le mat de l’opéra",
+   "intro": "Les tours coupent les rangées ; ou la tour fait échec, le fou garde.",
+   "steps": [
+    "Deux tours coupent les rangées ; le fou garde la tour de loin.",
+    "Blancs : retire le dernier défenseur de la dernière rangée.",
+    "Noirs : quelle tour fait échec d’abord ?",
+    "Blancs : la tour fait échec, le fou garde.",
+    "Le fou garde la tour de loin : mat de l’opéra."
+   ],
+   "why": {
+    "1": "Rxf8# : la tour c7 possède la septième rangée, son pion bloque h7.",
+    "2": "Ra1+ Rc1 Rxc1# : la tour h2 scelle la deuxième rangée. La mauvaise tour permet Qxh1.",
+    "3": "Rxe8+ Rf8 Rxf8# : le fou c5 garde la tour par e7. Mat de l’opéra."
+   }
+  },
+  "checkmate-patterns-forcing-lines": {
+   "title": "Mat en deux et trois : lignes forcées",
+   "intro": "Chaque coup est échec : le défenseur n’a jamais son tour.",
+   "steps": [
+    "Que des échecs : le défenseur ne répond que, jamais contre.",
+    "白方走棋。用将军吃掉最后一横行的守卫。",
+    "白方走棋。用将军吃掉最后一横行的阻挡者。",
+    "Blancs : sacrifie la tour, continue les échecs.",
+    "Que des échecs ont forcé le mat : le roi n’a pas contre-attaqué."
+   ],
+   "why": {
+    "1": "Rxf8+ Kxf8 Qd8# : il traîne le roi en f8 où la dame fait mat.",
+    "2": "Qxe8+ Kxe8 Rd8# : le fou a5 garde d8. Chaque réponse était forcée.",
+    "3": "Rh5+ Kxh5 Qg5# : le pion h4 garde la dame. Les échecs ont choisi chaque réponse."
+   }
   }
+ }
 }

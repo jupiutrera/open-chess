@@ -1,209 +1,209 @@
 {
-  "systems": {
-    "italian": {
-      "name": "Jeu italien",
-      "tagline": "Visez f7, frappez avec d4 — et faites du développement une arme"
-    }
-  },
-  "lessons": {
-    "italian-1": {
-      "title": "L’italienne : fou, centre, f7",
-      "intro": "Le jeu italien est simple à apprendre et riche à jouer : développez vite, visez f7 avec le fou, puis frappez le centre avec c3 et d4 avant que les Noirs soient prêts.",
-      "steps": [
-        "Fc4 accumule la pression sur f7 — le roi, seul défenseur.",
-        "Trait aux Blancs. Choisissez le coup calme qui donne sa colonne vertébrale à l’italienne.",
-        "Les Noirs ont échangé en d4. Choisissez la reprise qui garde le centre de l'Italienne vivant.",
-        "Centre vivant : cxd4 garde tension et pression."
-      ],
-      "why": {
-        "1": "c3 ! Vous n’attaquez pas encore : vous chargez le ressort. Ensuite d4 frappe le centre, gagne de l’espace et force les Noirs à décider avant de finir leur développement.",
-        "2": "cxd4 ! restaure le large centre et ouvre la colonne c pour exercer une pression. Reprendre vers le milieu, c'est tout l'intérêt d'avoir joué c3 d'abord."
-      },
-      "notes": {},
-      "theirNotes": {}
-    },
-    "italian-2": {
-      "title": "Plans italiens : clouages et ruptures",
-      "intro": "L’italienne tranquille n’est pas passive. Vous construisez un centre flexible, clouez des pièces qui ne peuvent pas fuir et choisissez l’instant exact où d5 transforme la position.",
-      "steps": [
-        "Tension du Giuoco : d3 garde le centre élastique, les cavaliers se repositionnent.",
-        "Les Noirs ont chassé les pièces clouées avec …h6. Punissez le clouage avant qu’il disparaisse.",
-        "Ne reprenez pas automatiquement. Les pièces noires sont enchevêtrées : frappez le centre maintenant.",
-        "Le clouage est en place et les Noirs ont joué …d6. Ajoutez un deuxième attaquant sur le cavalier cloué.",
-        "Cd5 ajouté : le cavalier cloué ne peut bouger, la frappe passe."
-      ],
-      "why": {
-        "1": "Nxf6+ ! ouvre le roi parce que le cavalier cloué devait être pris. Après …gxf6, Bxh6 gagne le pion et laisse le roi noir nu sur les cases noires.",
-        "2": "d5 ! attaque le cavalier avant que les Noirs consolident avec …d5. La colonne e ouverte, les pièces mineures en prise et votre avantage d’espace forment une seule attaque.",
-        "3": "Nd5 ! exploite immédiatement le clouage : le cavalier f6 ne peut pas bouger sans perdre la dame, donc votre cavalier atterrit au centre avec tempo."
-      },
-      "notes": {},
-      "theirNotes": {}
-    },
-    "italian-3": {
-      "title": "Pièges italiens : l’avidité punie",
-      "intro": "L’italienne produit de vraies tactiques : Fried Liver, Traxler, Blackburne Shilling et pièges du gambit Evans. Apprenez les idées sans devenir un joueur qui ne cherche que des pièges.",
-      "steps": [
-        "…Cxd5 tombe dans le Foie Frit — ne recapture jamais naturellement.",
-        "Les Noirs viennent de reprendre en d5. Traînez le roi au grand air avant qu’il puisse fuir.",
-        "Le Traxler arrive : les Noirs veulent le chaos de …Bxf2+. Choisissez la prise qui garde le contrôle.",
-        "Les Noirs ont avidement pris c3 et votre tour est attaquée. Ne la sauvez pas : punissez le roi.",
-        "Terminez avec l’arme italienne la plus audacieuse. Offrez un pion pour acheter le centre et le temps.",
-        "Les Noirs ont accepté le pion Evans. Transformez le fou dévié en rapidité et en contrôle du centre.",
-        "Temps converti : le centre c3–d4 arrive vite."
-      ],
-      "why": {
-        "1": "Cxf7! est un vrai sacrifice : Rxf7 forcé, Df3+ frappe roi et cavalier. Les Noirs ne survivent qu’en marchant au centre.",
-        "2": "Bxf7+ ! est la prise la plus propre. La prise du cavalier permet la célèbre tempête …Bxf2+ ; prendre avec le fou donne d’abord échec et garde l’exposition du roi sous votre contrôle.",
-        "3": "Ba3 ! est la clé de tout le piège. Le fou empêche le roque, Re1+ arrive ensuite, et le roi noir reste au centre pendant que vos pièces affluent.",
-        "4": "b4 ! est le gambit Evans. Si le fou prend, c3 l’attaque tout en construisant d4 ; les Noirs ont un pion de plus, mais doivent résoudre leur développement sous le feu.",
-        "5": "c3 ! attaque le fou tout en préparant d4. Après la retraite, d4 occupe le centre et les Noirs doivent défendre au lieu de profiter du pion en plus."
-      },
-      "notes": {},
-      "theirNotes": {}
-    },
-    "italian-setup": {
-      "title": "Construisez l'Italienne dès le premier coup",
-      "intro": "Vous jouerez vous-même la formation Italienne dès le premier coup : guidé une fois, puis de mémoire, puis contre les principales défenses que les Noirs choisissent réellement.",
-      "steps": [
-        "Structure italienne : F c4 vise f7, puis c3 et d4 frappent.",
-        "Jouez la formation Italienne principale contre …Bc5. Suivez chaque flèche et lisez la raison.",
-        "Maintenant, reconstruisez de mémoire la même ligne avec …Bc5.",
-        "Les Noirs choisissent la Défense des Deux Cavaliers avec …Nf6. Suivez les coups guidés à travers la ligne principale aigüe.",
-        "Répétez la ligne des Deux Cavaliers de mémoire.",
-        "Les Noirs défendent calmement avec …Be7. De mémoire, frappez le centre proprement.",
-        "Les Noirs choisissent le passif …d6. De mémoire, profitez de la liberté supplémentaire au centre.",
-        "Les Noirs fianchettent avec …g6. De mémoire, construisez le large centre.",
-        "Cinq réponses : c3–d4, Cg5, ou le jeu central direct."
-      ],
-      "why": {},
-      "notes": {
-        "1": {
-          "0": "e4 revendique le centre et ouvre des lignes pour les deux fous.",
-          "2": "Nf3 attaque e5 tout en développant le cavalier du roi.",
-          "4": "Bc4 vise f7, la case la plus fragile des Noirs.",
-          "6": "c3 prépare d4 sans bloquer votre fou.",
-          "8": "d4 frappe avant que les Noirs finissent leur développement.",
-          "10": "Reprenez vers le centre et ouvrez la colonne e.",
-          "12": "Nc3 investit un pion dans un développement rapide."
-        },
-        "2": {
-          "0": "e4 revendique le centre et ouvre des lignes pour les deux fous.",
-          "2": "Nf3 attaque e5 tout en développant le cavalier du roi.",
-          "4": "Bc4 vise f7, la case la plus fragile des Noirs.",
-          "6": "c3 prépare d4 sans bloquer votre fou.",
-          "8": "d4 frappe avant que les Noirs finissent leur développement.",
-          "10": "Reprenez vers le centre et ouvrez la colonne e.",
-          "12": "Nc3 investit un pion dans un développement rapide."
-        },
-        "3": {
-          "0": "e4 revendique immédiatement le centre.",
-          "2": "Nf3 développe tout en attaquant e5.",
-          "4": "Bc4 est la signature de l'Italienne, visant f7.",
-          "6": "Contre les Deux Cavaliers, Ng5 frappe d'abord f7.",
-          "8": "exd5 ouvre les lignes avant que les Noirs puissent roquer.",
-          "10": "Bb5+ conserve l'initiative avec échec.",
-          "12": "dxc6 déchire le flanc dame des Noirs.",
-          "14": "Be2 met le fou en sécurité et complète le développement."
-        },
-        "4": {
-          "0": "e4 revendique immédiatement le centre.",
-          "2": "Nf3 développe tout en attaquant e5.",
-          "4": "Bc4 est la signature de l'Italienne, visant f7.",
-          "6": "Contre les Deux Cavaliers, Ng5 frappe d'abord f7.",
-          "8": "exd5 ouvre les lignes avant que les Noirs puissent roquer.",
-          "10": "Bb5+ conserve l'initiative avec échec.",
-          "12": "dxc6 déchire le flanc dame des Noirs.",
-          "14": "Be2 met le fou en sécurité et complète le développement."
-        },
-        "5": {
-          "0": "e4 revendique immédiatement le centre.",
-          "2": "Nf3 développe tout en attaquant e5.",
-          "4": "Bc4 vise toujours f7.",
-          "6": "Contre le calme …Be7, frappez le centre immédiatement.",
-          "8": "Nxd4 centralise le cavalier et maintient la pression.",
-          "10": "Nc3 développe et protège le cavalier avancé.",
-          "12": "Roquez : votre roi quitte le centre ouvert."
-        },
-        "6": {
-          "0": "e4 revendique immédiatement le centre.",
-          "2": "Nf3 développe tout en attaquant e5.",
-          "4": "Bc4 vise toujours f7.",
-          "6": "Le passif …d6 permet une frappe centrale immédiate.",
-          "8": "Nxd4 centralise le cavalier avec tempo.",
-          "10": "Nc3 développe et renforce le centre.",
-          "12": "Roquez avant d'ouvrir plus de lignes."
-        },
-        "7": {
-          "0": "e4 revendique immédiatement le centre.",
-          "2": "Nf3 développe tout en attaquant e5.",
-          "4": "Bc4 vise toujours f7.",
-          "6": "Contre …g6, préparez un large centre avec c3.",
-          "8": "d4 occupe le milieu avant que les Noirs soient organisés.",
-          "10": "Reprenez vers le centre.",
-          "12": "Nc3 développe et défend votre large centre."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Les Noirs occupent le centre et ouvrent les fous ; e5 devient une cible, et votre Nf3 l'attaque immédiatement.",
-          "3": "Les Noirs défendent e5 et développent, mais bloquent le pion c ; Bc4 maintient votre fou braqué sur f7.",
-          "5": "Les Noirs reflètent votre fou actif et visent f2, mais offrent une cible sur d4 ; c3 prépare cette frappe centrale.",
-          "7": "Les Noirs développent et attaquent e4, mais laissent le centre tendu ; votre coup d4 compte plus qu’une défense passive.",
-          "9": "Les Noirs relâchent la tension pour éviter d'être étouffés, mais ouvrent la route au pion c3 ; reprenez vers le centre.",
-          "11": "Les Noirs font échec pour perturber le développement et clouer le cavalier ; Nc3 accepte le clouage car le roque le brise."
-        },
-        "2": {
-          "1": "Les Noirs occupent le centre et ouvrent les fous ; e5 devient une cible, et votre Nf3 l'attaque immédiatement.",
-          "3": "Les Noirs défendent e5 et développent, mais bloquent le pion c ; Bc4 maintient votre fou braqué sur f7.",
-          "5": "Les Noirs reflètent votre fou actif et visent f2, mais offrent une cible sur d4 ; c3 prépare cette frappe centrale.",
-          "7": "Les Noirs développent et attaquent e4, mais laissent le centre tendu ; votre coup d4 compte plus qu’une défense passive.",
-          "9": "Les Noirs relâchent la tension pour éviter d'être étouffés, mais ouvrent la route au pion c3 ; reprenez vers le centre.",
-          "11": "Les Noirs font échec pour perturber le développement et clouer le cavalier ; Nc3 accepte le clouage car le roque le brise."
-        },
-        "3": {
-          "1": "Les Noirs occupent le centre et ouvrent les fous ; e5 devient une cible, et votre Nf3 l'attaque immédiatement.",
-          "3": "Les Noirs défendent e5 et développent, mais bloquent le pion c ; Bc4 maintient votre fou braqué sur f7.",
-          "5": "Les Noirs contre-attaquent e4 au lieu de copier, mais laissent f7 vulnérable ; Ng5 en profite avant le roque.",
-          "7": "Les Noirs bloquent le fou et libèrent leurs pièces, sacrifiant un pion pour la rapidité ; exd5 continue d’ouvrir les lignes.",
-          "9": "Les Noirs préservent le cavalier et attaquent votre fou, mais aboutissent en marge du jeu ; Bb5+ exploite la confusion à l'aile dame.",
-          "11": "Les Noirs tentent de piéger votre pion avancé et de garder le matériel, mais affaiblissent d6 ; dxc6 déchire la structure.",
-          "13": "Les Noirs gardent leurs pièces actives au prix de pions brisés ; Be2 termine le développement avant qu'ils ne se dégagent."
-        },
-        "4": {
-          "1": "Les Noirs occupent le centre et ouvrent les fous ; e5 devient une cible, et votre Nf3 l'attaque immédiatement.",
-          "3": "Les Noirs défendent e5 et développent, mais bloquent le pion c ; Bc4 maintient votre fou braqué sur f7.",
-          "5": "Les Noirs contre-attaquent e4 au lieu de copier, mais laissent f7 vulnérable ; Ng5 en profite avant le roque.",
-          "7": "Les Noirs bloquent le fou et libèrent leurs pièces, sacrifiant un pion pour la rapidité ; exd5 continue d’ouvrir les lignes.",
-          "9": "Les Noirs préservent le cavalier et attaquent votre fou, mais aboutissent en marge du jeu ; Bb5+ exploite la confusion à l'aile dame.",
-          "11": "Les Noirs tentent de piéger votre pion avancé et de garder le matériel, mais affaiblissent d6 ; dxc6 déchire la structure.",
-          "13": "Les Noirs gardent leurs pièces actives au prix de pions brisés ; Be2 termine le développement avant qu'ils ne se dégagent."
-        },
-        "5": {
-          "1": "Les Noirs occupent le centre et ouvrent les fous ; e5 devient une cible, et votre Nf3 l'attaque immédiatement.",
-          "3": "Les Noirs défendent e5 et développent, mais bloquent le pion c ; Bc4 maintient votre fou braqué sur f7.",
-          "5": "Les Noirs choisissent un fou solide et évitent la théorie, mais renoncent au contre-jeu ; d4 prend le centre libre.",
-          "7": "Les Noirs échangent avant d'être submergés, mais cèdent l'influence centrale ; Nxd4 développe votre cavalier avec tempo.",
-          "9": "Les Noirs attaquent enfin e4 et développent, mais restent à l'étroit ; Nc3 protège tout sans ralentir.",
-          "11": "Les Noirs mettent leur roi en sécurité avant de contre-attaquer, mais vous concèdent le premier coup ; roquez aussi et gardez la pression."
-        },
-        "6": {
-          "1": "Les Noirs occupent le centre et ouvrent les fous ; e5 devient une cible, et votre Nf3 l'attaque immédiatement.",
-          "3": "Les Noirs défendent e5 et développent, mais bloquent le pion c ; Bc4 maintient votre fou braqué sur f7.",
-          "5": "Les Noirs renforcent e5 et restent solides, mais enferment leur fou de cases noires derrière les pions ; d4 exploite cette passivité.",
-          "7": "Les Noirs échangent avant d'être submergés, mais cèdent l'influence centrale ; Nxd4 développe votre cavalier avec tempo.",
-          "9": "Les Noirs attaquent enfin e4 et développent, mais restent à l'étroit ; Nc3 protège tout sans ralentir.",
-          "11": "Les Noirs terminent modestement leur développement, mais acceptent moins d'espace ; roquez avant d'ouvrir encore plus de lignes."
-        },
-        "7": {
-          "1": "Les Noirs occupent le centre et ouvrent les fous ; e5 devient une cible, et votre Nf3 l'attaque immédiatement.",
-          "3": "Les Noirs défendent e5 et développent, mais bloquent le pion c ; Bc4 maintient votre fou braqué sur f7.",
-          "5": "Les Noirs préparent un fianchetto et une longue diagonale, mais perdent du temps loin du centre ; c3 prépare d4.",
-          "7": "Les Noirs développent le fou vers la grande diagonale, mais restent passifs ; d4 prend le centre.",
-          "9": "Les Noirs relâchent la tension pour éviter d'être étouffés, mais ouvrent la route au pion c3 ; reprenez vers le centre.",
-          "11": "Les Noirs consolident e5 et achèvent leur développement, mais restent à l'étroit ; Nc3 protège votre vaste centre."
-        }
-      }
-    }
+ "systems": {
+  "italian": {
+   "name": "Jeu italien",
+   "tagline": "Visez f7, frappez avec d4 — et faites du développement une arme"
   }
+ },
+ "lessons": {
+  "italian-1": {
+   "title": "L’italienne : fou, centre, f7",
+   "intro": "Le jeu italien est simple à apprendre et riche à jouer : développez vite, visez f7 avec le fou, puis frappez le centre avec c3 et d4 avant que les Noirs soient prêts.",
+   "steps": [
+    "Fc4 accumule la pression sur f7 — le roi, seul défenseur.",
+    "给意大利开局脊柱——先上紧发条再进攻。",
+    "向中间回吃，保持中路活力。",
+    "Centre vivant : cxd4 garde tension et pression."
+   ],
+   "why": {
+    "1": "c3 ! Vous n’attaquez pas encore : vous chargez le ressort. Ensuite d4 frappe le centre, gagne de l’espace et force les Noirs à décider avant de finir leur développement.",
+    "2": "cxd4 ! restaure le large centre et ouvre la colonne c pour exercer une pression. Reprendre vers le milieu, c'est tout l'intérêt d'avoir joué c3 d'abord."
+   },
+   "notes": {},
+   "theirNotes": {}
+  },
+  "italian-2": {
+   "title": "Plans italiens : clouages et ruptures",
+   "intro": "L’italienne tranquille n’est pas passive. Vous construisez un centre flexible, clouez des pièces qui ne peuvent pas fuir et choisissez l’instant exact où d5 transforme la position.",
+   "steps": [
+    "Tension du Giuoco : d3 garde le centre élastique, les cavaliers se repositionnent.",
+    "惩罚钉子——被钉的马必须吃掉。",
+    "在黑方巩固前打中路——开着的纵列是你的。",
+    "给钉子再加一个攻击者——被钉的马动不了。",
+    "Cd5 ajouté : le cavalier cloué ne peut bouger, la frappe passe."
+   ],
+   "why": {
+    "1": "Nxf6+ ! ouvre le roi parce que le cavalier cloué devait être pris. Après …gxf6, Bxh6 gagne le pion et laisse le roi noir nu sur les cases noires.",
+    "2": "d5 ! attaque le cavalier avant que les Noirs consolident avec …d5. La colonne e ouverte, les pièces mineures en prise et votre avantage d’espace forment une seule attaque.",
+    "3": "Nd5 ! exploite immédiatement le clouage : le cavalier f6 ne peut pas bouger sans perdre la dame, donc votre cavalier atterrit au centre avec tempo."
+   },
+   "notes": {},
+   "theirNotes": {}
+  },
+  "italian-3": {
+   "title": "Pièges italiens : l’avidité punie",
+   "intro": "L’italienne produit de vraies tactiques : Fried Liver, Traxler, Blackburne Shilling et pièges du gambit Evans. Apprenez les idées sans devenir un joueur qui ne cherche que des pièges.",
+   "steps": [
+    "…Cxd5 tombe dans le Foie Frit — ne recapture jamais naturellement.",
+    "用马献祭把王引出来。",
+    "反击要来了——在弱格上用将军吃子。",
+    "你的车被攻击了——别管它，改为切断易位。",
+    "最大胆的武器——献兵，在火力下筑中路。",
+    "弃兵被接受了——一边准备中路突破一边攻击象。",
+    "Temps converti : le centre c3–d4 arrive vite."
+   ],
+   "why": {
+    "1": "Cxf7! est un vrai sacrifice : Rxf7 forcé, Df3+ frappe roi et cavalier. Les Noirs ne survivent qu’en marchant au centre.",
+    "2": "Bxf7+ ! est la prise la plus propre. La prise du cavalier permet la célèbre tempête …Bxf2+ ; prendre avec le fou donne d’abord échec et garde l’exposition du roi sous votre contrôle.",
+    "3": "Ba3 ! est la clé de tout le piège. Le fou empêche le roque, Re1+ arrive ensuite, et le roi noir reste au centre pendant que vos pièces affluent.",
+    "4": "b4 ! est le gambit Evans. Si le fou prend, c3 l’attaque tout en construisant d4 ; les Noirs ont un pion de plus, mais doivent résoudre leur développement sous le feu.",
+    "5": "c3 ! attaque le fou tout en préparant d4. Après la retraite, d4 occupe le centre et les Noirs doivent défendre au lieu de profiter du pion en plus."
+   },
+   "notes": {},
+   "theirNotes": {}
+  },
+  "italian-setup": {
+   "title": "Construisez l'Italienne dès le premier coup",
+   "intro": "Vous jouerez vous-même la formation Italienne dès le premier coup : guidé une fois, puis de mémoire, puis contre les principales défenses que les Noirs choisissent réellement.",
+   "steps": [
+    "Structure italienne : F c4 vise f7, puis c3 et d4 frappent.",
+    "Jouez la formation Italienne principale contre …Bc5. Suivez chaque flèche et lisez la raison.",
+    "Maintenant, reconstruisez de mémoire la même ligne avec …Bc5.",
+    "Les Noirs choisissent la Défense des Deux Cavaliers avec …Nf6. Suivez les coups guidés à travers la ligne principale aigüe.",
+    "Répétez la ligne des Deux Cavaliers de mémoire.",
+    "Les Noirs défendent calmement avec …Be7. De mémoire, frappez le centre proprement.",
+    "Les Noirs choisissent le passif …d6. De mémoire, profitez de la liberté supplémentaire au centre.",
+    "Les Noirs fianchettent avec …g6. De mémoire, construisez le large centre.",
+    "Cinq réponses : c3–d4, Cg5, ou le jeu central direct."
+   ],
+   "why": {},
+   "notes": {
+    "1": {
+     "0": "e4 revendique le centre et ouvre des lignes pour les deux fous.",
+     "2": "Nf3 attaque e5 tout en développant le cavalier du roi.",
+     "4": "Bc4 vise f7, la case la plus fragile des Noirs.",
+     "6": "c3 prépare d4 sans bloquer votre fou.",
+     "8": "d4 frappe avant que les Noirs finissent leur développement.",
+     "10": "Reprenez vers le centre et ouvrez la colonne e.",
+     "12": "Nc3 investit un pion dans un développement rapide."
+    },
+    "2": {
+     "0": "e4 revendique le centre et ouvre des lignes pour les deux fous.",
+     "2": "Nf3 attaque e5 tout en développant le cavalier du roi.",
+     "4": "Bc4 vise f7, la case la plus fragile des Noirs.",
+     "6": "c3 prépare d4 sans bloquer votre fou.",
+     "8": "d4 frappe avant que les Noirs finissent leur développement.",
+     "10": "Reprenez vers le centre et ouvrez la colonne e.",
+     "12": "Nc3 investit un pion dans un développement rapide."
+    },
+    "3": {
+     "0": "e4 revendique immédiatement le centre.",
+     "2": "Nf3 développe tout en attaquant e5.",
+     "4": "Bc4 est la signature de l'Italienne, visant f7.",
+     "6": "Contre les Deux Cavaliers, Ng5 frappe d'abord f7.",
+     "8": "exd5 ouvre les lignes avant que les Noirs puissent roquer.",
+     "10": "Bb5+ conserve l'initiative avec échec.",
+     "12": "dxc6 déchire le flanc dame des Noirs.",
+     "14": "Be2 met le fou en sécurité et complète le développement."
+    },
+    "4": {
+     "0": "e4 revendique immédiatement le centre.",
+     "2": "Nf3 développe tout en attaquant e5.",
+     "4": "Bc4 est la signature de l'Italienne, visant f7.",
+     "6": "Contre les Deux Cavaliers, Ng5 frappe d'abord f7.",
+     "8": "exd5 ouvre les lignes avant que les Noirs puissent roquer.",
+     "10": "Bb5+ conserve l'initiative avec échec.",
+     "12": "dxc6 déchire le flanc dame des Noirs.",
+     "14": "Be2 met le fou en sécurité et complète le développement."
+    },
+    "5": {
+     "0": "e4 revendique immédiatement le centre.",
+     "2": "Nf3 développe tout en attaquant e5.",
+     "4": "Bc4 vise toujours f7.",
+     "6": "Contre le calme …Be7, frappez le centre immédiatement.",
+     "8": "Nxd4 centralise le cavalier et maintient la pression.",
+     "10": "Nc3 développe et protège le cavalier avancé.",
+     "12": "Roquez : votre roi quitte le centre ouvert."
+    },
+    "6": {
+     "0": "e4 revendique immédiatement le centre.",
+     "2": "Nf3 développe tout en attaquant e5.",
+     "4": "Bc4 vise toujours f7.",
+     "6": "Le passif …d6 permet une frappe centrale immédiate.",
+     "8": "Nxd4 centralise le cavalier avec tempo.",
+     "10": "Nc3 développe et renforce le centre.",
+     "12": "Roquez avant d'ouvrir plus de lignes."
+    },
+    "7": {
+     "0": "e4 revendique immédiatement le centre.",
+     "2": "Nf3 développe tout en attaquant e5.",
+     "4": "Bc4 vise toujours f7.",
+     "6": "Contre …g6, préparez un large centre avec c3.",
+     "8": "d4 occupe le milieu avant que les Noirs soient organisés.",
+     "10": "Reprenez vers le centre.",
+     "12": "Nc3 développe et défend votre large centre."
+    }
+   },
+   "theirNotes": {
+    "1": {
+     "1": "Les Noirs occupent le centre et ouvrent les fous ; e5 devient une cible, et votre Nf3 l'attaque immédiatement.",
+     "3": "Les Noirs défendent e5 et développent, mais bloquent le pion c ; Bc4 maintient votre fou braqué sur f7.",
+     "5": "Les Noirs reflètent votre fou actif et visent f2, mais offrent une cible sur d4 ; c3 prépare cette frappe centrale.",
+     "7": "Les Noirs développent et attaquent e4, mais laissent le centre tendu ; votre coup d4 compte plus qu’une défense passive.",
+     "9": "Les Noirs relâchent la tension pour éviter d'être étouffés, mais ouvrent la route au pion c3 ; reprenez vers le centre.",
+     "11": "Les Noirs font échec pour perturber le développement et clouer le cavalier ; Nc3 accepte le clouage car le roque le brise."
+    },
+    "2": {
+     "1": "Les Noirs occupent le centre et ouvrent les fous ; e5 devient une cible, et votre Nf3 l'attaque immédiatement.",
+     "3": "Les Noirs défendent e5 et développent, mais bloquent le pion c ; Bc4 maintient votre fou braqué sur f7.",
+     "5": "Les Noirs reflètent votre fou actif et visent f2, mais offrent une cible sur d4 ; c3 prépare cette frappe centrale.",
+     "7": "Les Noirs développent et attaquent e4, mais laissent le centre tendu ; votre coup d4 compte plus qu’une défense passive.",
+     "9": "Les Noirs relâchent la tension pour éviter d'être étouffés, mais ouvrent la route au pion c3 ; reprenez vers le centre.",
+     "11": "Les Noirs font échec pour perturber le développement et clouer le cavalier ; Nc3 accepte le clouage car le roque le brise."
+    },
+    "3": {
+     "1": "Les Noirs occupent le centre et ouvrent les fous ; e5 devient une cible, et votre Nf3 l'attaque immédiatement.",
+     "3": "Les Noirs défendent e5 et développent, mais bloquent le pion c ; Bc4 maintient votre fou braqué sur f7.",
+     "5": "Les Noirs contre-attaquent e4 au lieu de copier, mais laissent f7 vulnérable ; Ng5 en profite avant le roque.",
+     "7": "Les Noirs bloquent le fou et libèrent leurs pièces, sacrifiant un pion pour la rapidité ; exd5 continue d’ouvrir les lignes.",
+     "9": "Les Noirs préservent le cavalier et attaquent votre fou, mais aboutissent en marge du jeu ; Bb5+ exploite la confusion à l'aile dame.",
+     "11": "Les Noirs tentent de piéger votre pion avancé et de garder le matériel, mais affaiblissent d6 ; dxc6 déchire la structure.",
+     "13": "Les Noirs gardent leurs pièces actives au prix de pions brisés ; Be2 termine le développement avant qu'ils ne se dégagent."
+    },
+    "4": {
+     "1": "Les Noirs occupent le centre et ouvrent les fous ; e5 devient une cible, et votre Nf3 l'attaque immédiatement.",
+     "3": "Les Noirs défendent e5 et développent, mais bloquent le pion c ; Bc4 maintient votre fou braqué sur f7.",
+     "5": "Les Noirs contre-attaquent e4 au lieu de copier, mais laissent f7 vulnérable ; Ng5 en profite avant le roque.",
+     "7": "Les Noirs bloquent le fou et libèrent leurs pièces, sacrifiant un pion pour la rapidité ; exd5 continue d’ouvrir les lignes.",
+     "9": "Les Noirs préservent le cavalier et attaquent votre fou, mais aboutissent en marge du jeu ; Bb5+ exploite la confusion à l'aile dame.",
+     "11": "Les Noirs tentent de piéger votre pion avancé et de garder le matériel, mais affaiblissent d6 ; dxc6 déchire la structure.",
+     "13": "Les Noirs gardent leurs pièces actives au prix de pions brisés ; Be2 termine le développement avant qu'ils ne se dégagent."
+    },
+    "5": {
+     "1": "Les Noirs occupent le centre et ouvrent les fous ; e5 devient une cible, et votre Nf3 l'attaque immédiatement.",
+     "3": "Les Noirs défendent e5 et développent, mais bloquent le pion c ; Bc4 maintient votre fou braqué sur f7.",
+     "5": "Les Noirs choisissent un fou solide et évitent la théorie, mais renoncent au contre-jeu ; d4 prend le centre libre.",
+     "7": "Les Noirs échangent avant d'être submergés, mais cèdent l'influence centrale ; Nxd4 développe votre cavalier avec tempo.",
+     "9": "Les Noirs attaquent enfin e4 et développent, mais restent à l'étroit ; Nc3 protège tout sans ralentir.",
+     "11": "Les Noirs mettent leur roi en sécurité avant de contre-attaquer, mais vous concèdent le premier coup ; roquez aussi et gardez la pression."
+    },
+    "6": {
+     "1": "Les Noirs occupent le centre et ouvrent les fous ; e5 devient une cible, et votre Nf3 l'attaque immédiatement.",
+     "3": "Les Noirs défendent e5 et développent, mais bloquent le pion c ; Bc4 maintient votre fou braqué sur f7.",
+     "5": "Les Noirs renforcent e5 et restent solides, mais enferment leur fou de cases noires derrière les pions ; d4 exploite cette passivité.",
+     "7": "Les Noirs échangent avant d'être submergés, mais cèdent l'influence centrale ; Nxd4 développe votre cavalier avec tempo.",
+     "9": "Les Noirs attaquent enfin e4 et développent, mais restent à l'étroit ; Nc3 protège tout sans ralentir.",
+     "11": "Les Noirs terminent modestement leur développement, mais acceptent moins d'espace ; roquez avant d'ouvrir encore plus de lignes."
+    },
+    "7": {
+     "1": "Les Noirs occupent le centre et ouvrent les fous ; e5 devient une cible, et votre Nf3 l'attaque immédiatement.",
+     "3": "Les Noirs défendent e5 et développent, mais bloquent le pion c ; Bc4 maintient votre fou braqué sur f7.",
+     "5": "Les Noirs préparent un fianchetto et une longue diagonale, mais perdent du temps loin du centre ; c3 prépare d4.",
+     "7": "Les Noirs développent le fou vers la grande diagonale, mais restent passifs ; d4 prend le centre.",
+     "9": "Les Noirs relâchent la tension pour éviter d'être étouffés, mais ouvrent la route au pion c3 ; reprenez vers le centre.",
+     "11": "Les Noirs consolident e5 et achèvent leur développement, mais restent à l'étroit ; Nc3 protège votre vaste centre."
+    }
+   }
+  }
+ }
 }

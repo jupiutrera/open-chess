@@ -979,7 +979,19 @@
       "undo": "撤销"
     },
     "reviewLast": "回顾最后一步",
-    "lockedHint": "先完成前面的关卡即可解锁"
+    "lockedHint": "先完成前面的关卡即可解锁",
+    "analyse": {
+      "run": "用 Stockfish 分析",
+      "thinking": "分析中…",
+      "bestLine": "引擎最佳：{move} · {eval}",
+      "line": "主线：{line}",
+      "yours": "你的着法 {move}：{eval}",
+      "solution": "题解着法 {move}：{eval}",
+      "agrees": "引擎同意：这步和最佳着法一样好。",
+      "slight": "引擎认为它比最佳着法差 {delta}。",
+      "refuted": "引擎驳倒了它：比最佳着法差 {delta}。",
+      "failed": "引擎现在不可用——请重试。"
+    }
   },
   "analysis": {
     "title": "分析棋盘",

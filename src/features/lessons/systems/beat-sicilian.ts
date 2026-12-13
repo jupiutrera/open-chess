@@ -142,7 +142,7 @@ const BEAT_SICILIAN_SETUP: Lesson = {
     {
       kind: 'puzzle',
       fen: AL_MATE,
-      text: l("Punish the missing f7 defender.", "Castiga la falta de defensor de f7."),
+      text: l("Punish the missing defender beside the king.", "Castiga al defensor ausente junto al rey."),
       moves: uci(AL_MATE, 'Qxf7#'),
       why: l("Qxf7 is mate: the bishop on c4 covers the diagonal and the knight on f6 is gone. The wandering knight trap is the Alapin’s fastest win.", "Dxf7 es mate: el alfil de c4 cubre la diagonal y el caballo de f6 ya no está."),
       arrows: arrows('key', 'f3f7 c4f7'),
@@ -226,7 +226,7 @@ const BEAT_SICILIAN_2: Lesson = {
     {
       kind: 'puzzle',
       fen: AL_BB5,
-      text: l("Ignore it: the b5 check wins everything back.", "Ignóralo: el jaque en b5 lo recupera todo."),
+      text: l("Ignore the queenside hit — the check wins everything back.", "Ignora el golpe de dama: el jaque lo recupera todo."),
       moves: uci(AL_BB5, 'Bb5+ Qd7 Bxd7+ Kd8 Nxf7+ Kxd7 Kxd1 Nf6 Nxh8'),
       why: l(
         'Bb5+ forces the queen to block, Bxd7+ drags the king out, and Nxf7+ forks king and rook. The queen on d1 was bait; the checks are worth more.',

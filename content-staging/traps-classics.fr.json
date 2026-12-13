@@ -28,7 +28,7 @@
    "title": "La dame aventurière",
    "intro": "Cinq mats bon marché. Repère le signal d’alarme, puis frappe.",
    "steps": [
-    "Chaque coup de dame supplémentaire perd un tempo : …Cd4 attaque dame et c2.",
+    "每多走一步后就丢一拍——把马种在同时打后和弱兵的格子上。",
     "Punissez la dernière prise de la dame en gagnant de l'activité.",
     "La dame doit encore bouger : les Noirs se développent avec tempo."
    ],
@@ -52,7 +52,7 @@
    "title": "La défense Damiano",
    "intro": "Cinq mats bon marché. Repère le signal d’alarme, puis frappe.",
    "steps": [
-    "…f6 ouvre la diagonale h5–e8 : Qe5+ puis Qxh8 gagne.",
+    "先打开斜线，角上的车就变成免费的吃子。",
     "Les Noirs ont tout défendu. Prenez la tour.",
     "Qxh8 — une qualité nette en plus, tour gratuite."
    ],
@@ -64,7 +64,7 @@
    "title": "Mat sur les cases noires",
    "intro": "Cinq mats cachés. Repère le signal, puis déclenche-le.",
    "steps": [
-    "Échange le fou fianchetto, puis Qxh6 : les cases noires s’effondrent.",
+    "交换掉软脚象，黑格就崩塌了——那个象是唯一的守卫。",
     "Les noirs ont pris le fou. Punissez les cases noires.",
     "Qxh6 gagne le fou : les cases noires restent fatales."
    ],
@@ -76,7 +76,7 @@
    "title": "Mat du couloir",
    "intro": "Cinq mats cachés. Repère le signal, puis déclenche-le.",
    "steps": [
-    "Pas d’air, une seule tour en f8 : Qd8+ la dévie.",
+    "没有透气孔，只有一个车守最后一横行——把那个车引走，杀招就跟上。",
     "Donnez le mat de dernière rangée.",
     "Rxd8# — mat du couloir. Le roi est emmuré."
    ],
@@ -88,7 +88,7 @@
    "title": "Mat de Legal",
    "intro": "Cinq mats cachés. Repère le signal, puis déclenche-le.",
    "steps": [
-    "Ignore le clouage : Nxe5 offre la dame, Bxf7+ mate.",
+    "无视钉子——献后，若被吃就从弱格将死。",
     "Brise le clouage : mat si les Noirs prennent.",
     "Cd5# — mat. Le sacrifice de dame a traîné le roi dehors."
    ],
@@ -100,7 +100,7 @@
    "title": "Le b2 empoisonné",
    "intro": "Cinq mats cachés. Repère le signal, puis déclenche-le.",
    "steps": [
-    "Cc3 enferme la dame en b2 : Tb1 suit avec tempo.",
+    "在后抓子的地方把它困住——封住出口，再用车猎杀。",
     "Fermez la cage. Quel coup piège la dame noire ?",
     "La dame en b2 est enfermée : toute sortie perd du matériel."
    ],
@@ -124,7 +124,7 @@
    "title": "Le gambit From",
    "intro": "Les ouvertures de flanc cachent des morsures tactiques derrière des coups calmes.",
    "steps": [
-    "1.f4 dénude e1–h4 : …Qh4+, …Fxg3+, …Qxg3 mate.",
+    "早推兵暴露了王的斜线——沿着这条斜线的将军最终都是杀招。",
     "Les Blancs ont développé le mauvais cavalier. Punissez la diagonale ouverte.",
     "Qxg3# — mat. Le pion f a ouvert la diagonale du roi."
    ],
@@ -136,7 +136,7 @@
    "title": "Le Grob",
    "intro": "Les ouvertures de flanc cachent des morsures tactiques derrière des coups calmes.",
    "steps": [
-    "…Fxg4 et …dxc4 vident la longue diagonale : Fxb7 attaque a8.",
+    "清空长斜线的交换让角车无人看守——守卫睡觉时拿走它。",
     "Les Noirs ont vidé la grande diagonale. Pillez l’aile dame.",
     "Fxb7 — la tour a8 est attaquée sur la diagonale vide."
    ],
@@ -148,7 +148,7 @@
    "title": "Le clouage en e5",
    "intro": "Les ouvertures de flanc cachent des morsures tactiques derrière des coups calmes.",
    "steps": [
-    "…Qe7 cloue le cavalier e5 contre le roi sur la colonne e.",
+    "把贪心的马沿着纵列钉在它的王上——它合法地动不了。",
     "Les Blancs ont pris e5. Clouez le cavalier avide.",
     "Le cavalier ne peut bouger : cloué au roi, il tombe."
    ],
@@ -160,7 +160,7 @@
    "title": "Clouage sur la longue diagonale",
    "intro": "Les ouvertures de flanc cachent des morsures tactiques derrière des coups calmes.",
    "steps": [
-    "Ce5 dégage f3 : le cavalier e4 ne peut bouger sans perdre b7.",
+    "带一拍清空斜线——长斜线上的马不动身后之子就丢子。",
     "Les Noirs ont avalé le pion e4. Exploitez le clouage de la grande diagonale.",
     "Le cavalier e4 est cloué : les Noirs perdent du matériel en b7."
    ],
@@ -172,7 +172,7 @@
    "title": "Mat de Larsen",
    "intro": "Les ouvertures de flanc cachent des morsures tactiques derrière des coups calmes.",
    "steps": [
-    "Qg4 avec le cavalier f5 : …g6, puis Ch6 mate.",
+    "后加前进马瞄准弱角——被迫的兵步会打开将死格。",
     "Les Noirs ont repris en d5. Lancez le mat de Larsen.",
     "Ch6# — mat. La reprise en d5 a retiré le défenseur."
    ],
@@ -184,8 +184,8 @@
    "title": "Orthoschnapp",
    "intro": "Cinq gambits vidéo punissent des coups très humains.",
    "steps": [
-    "La dame en b3 soutient le Fc4 : Fxf7+ ne peut être pris.",
-    "Les Noirs se sont développés négligemment. Frappez la case vulnérable f7.",
+    "后支援象的斜线——王不能在弱格上吃子。",
+    "黑方展开得很草率——打王的弱格，你的后在支持。",
     "Fxf7+ — le roi ne peut prendre ; il est traîné au grand air."
    ],
    "why": {
@@ -196,7 +196,7 @@
    "title": "Le prisonnier",
    "intro": "Cinq gambits vidéo punissent des coups très humains.",
    "steps": [
-    "Cc3 ferme les issues de la dame : Tb1 la chasse ensuite.",
+    "在后抓子的地方封住它的出口——接下来用车猎杀。",
     "Les Noirs ont pris le pion b2. Verrouillez la porte de la prison.",
     "La dame manque de cases : Tb1 la gagne."
    ],
@@ -208,7 +208,7 @@
    "title": "L’ICBM",
    "intro": "Cinq gambits vidéo punissent des coups très humains.",
    "steps": [
-    "Cxf7 et Fg6+ traînent le roi dehors : Qxd8 gagne la dame.",
+    "两个小子都是诱饵，把王引出来——他背后的后接着就掉。",
     "Les Noirs ont chassé le cavalier. Tirez le missile.",
     "Qxd8 — la dame noire tombe le long de la colonne d ouverte."
    ],
@@ -220,7 +220,7 @@
    "title": "Le vampire",
    "intro": "Cinq gambits vidéo punissent des coups très humains.",
    "steps": [
-    "L’échec en h4 ne marche que si rien ne garde h4 : Cxh4.",
+    "将军的棋子能被直接吃掉时，将军就不是魔法。",
     "Les Noirs ont donné échec sur une case défendue. Emparez-vous de la dame.",
     "Cxh4 — la dame est simplement prise. Les échecs exigent des attaquants."
    ],
@@ -244,7 +244,7 @@
    "title": "Gambit Rousseau",
    "intro": "Cinq ouvertures tranchantes où un coup automatique décide la partie.",
    "steps": [
-    "…exd3+ ouvre la colonne e : la dame derrière gagne.",
+    "引爆中路兵打开纵列——后面的后负责收割。",
     "Les Blancs ont happé le cavalier. Déclenchez la découverte du Rousseau.",
     "…dxe2 — le pion mange la dame qui bloque."
    ],
@@ -256,7 +256,7 @@
    "title": "L’hippopotame",
    "intro": "Cinq ouvertures tranchantes où un coup automatique décide la partie.",
    "steps": [
-    "Sans …e6 pour protéger f7 : Fxf7+ et Cg5+ traînent le roi.",
+    "王的弱格没有兵盾——用将军把王引出来。",
     "Brise la carapace : il manque …e6 à l’hippo.",
     "Cg5+ — le roi est sous le feu au centre ouvert."
    ],
@@ -280,7 +280,7 @@
    "title": "Wilkes-Barre",
    "intro": "Cinq ouvertures tranchantes où un coup automatique décide la partie.",
    "steps": [
-    "…Qh4+ force g3, …Cxg3 ouvre h1 à la dame.",
+    "后将军迫使兵走，再在弱格献马，就为后打开了角落。",
     "Les Blancs sont revenus en e1. Dépouillez la première rangée.",
     "…Qxh1+ — la tour tombe avec échec. Les Noirs attaquent encore."
    ],
@@ -292,7 +292,7 @@
    "title": "Attaque Max Lange",
    "intro": "Cinq ouvertures tranchantes où un coup automatique décide la partie.",
    "steps": [
-    "Cxe6 retire le défenseur : Qh5+ puis Qxc5 récolte.",
+    "先除掉守卫者——强制将军能打到他后面的松象。",
     "Les Noirs ont happé le pion f6. Exposez le fou en l'air.",
     "Qxc5 — le fou libre tombe. Les pièces libres perdent."
    ],

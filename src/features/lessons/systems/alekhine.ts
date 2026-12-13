@@ -317,7 +317,7 @@ export const ALEKHINE: Lesson[] = [
         kind: 'puzzle',
         fen: KENGIS_TACTIC,
           before: KENGIS_TACTIC_LAST,
-        text: l("Use the deflection, drag the b-pawn to c3.", "Usa la desviación, arrastra el peón b a c3."),
+        text: l("Use the deflection — drag the pawn onto the square your pieces aim at.", "Usa el desvío: arrastra al peón a la casilla que apuntan tus piezas."),
         moves: uci(KENGIS_TACTIC, 'Nxc3 bxc3 Bxc4 Re1 Bxd3 Qxd3 e5'),
         why: l("…Nxc3! is not a random sacrifice. After bxc3 the c4 bishop is loose, …Bxc4 wins it, and the later …e5 gives Black central momentum against White’s damaged structure.", "¡…Cxc3! no es un sacrificio aleatorio."),
         arrows: [...arrows('key', 'd5c3 e6c4 c4d3'), ...arrows('plan', 'e7e5')],

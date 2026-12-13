@@ -221,7 +221,7 @@ export const FRENCH: Lesson[] = [
         kind: 'concept',
         fen: ADVANCE,
           before: ADVANCE_LAST,
-        text: l("Every chain has a base — hit d4 with …c5.", "Toda cadena tiene base: golpea d4 con …c5."),
+        text: l("Every chain has a base — hit the pawn that feeds it at once.", "Toda cadena tiene una base: golpea enseguida al peón que la alimenta."),
         marks: [...marks('weak', 'd4'), ...marks('key', 'e5')],
         arrows: arrows('threat', 'c7c5'),
       },

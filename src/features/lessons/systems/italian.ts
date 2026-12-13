@@ -215,7 +215,7 @@ export const ITALIAN: Lesson[] = [
         kind: 'puzzle',
         fen: GIUOCO,
           before: GIUOCO_LAST,
-        text: l('Give the Italian its spine: c3!', '¡Dale su espina dorsal a la Italiana: c3!'),
+        text: l('Give the Italian its spine — load the spring before striking.', 'Dale a la Italiana su columna vertebral: carga el muelle antes de golpear.'),
         moves: uci(GIUOCO, 'c3'),
         why: l(
           'c3! You do not attack yet — you load the spring. Next d4 hits the centre, gains space, and forces Black to make decisions before finishing development.',
@@ -227,7 +227,7 @@ export const ITALIAN: Lesson[] = [
         kind: 'puzzle',
         fen: RECAPTURE_CENTRE,
           before: RECAPTURE_CENTRE_LAST,
-        text: l('Keep the centre alive: cxd4!', '¡Mantén vivo el centro: cxd4!'),
+        text: l('Keep the centre alive by recapturing toward the middle.', 'Mantén vivo el centro recapturando hacia el medio.'),
         moves: uci(RECAPTURE_CENTRE, 'cxd4'),
         why: l(
           'cxd4! restores the broad centre and opens the c-file for pressure. Recapturing toward the middle is the whole point of playing c3 first.',
@@ -275,7 +275,7 @@ export const ITALIAN: Lesson[] = [
         kind: 'puzzle',
         fen: PINNED,
           before: PINNED_LAST,
-        text: l('Punish the pin: Nxf6+!', '¡Castiga la clavada: Cxf6+!'),
+        text: l('Punish the pin — the pinned knight had to be taken.', 'Castiga la clavada: el caballo clavado había que tomarlo.'),
         moves: uci(PINNED, 'Nxf6+ gxf6 Bxh6'),
         why: l(
           'Nxf6+! tears the king open because the pinned knight had to be taken. After …gxf6, Bxh6 wins the pawn and leaves Black’s king naked on the dark squares.',
@@ -288,7 +288,7 @@ export const ITALIAN: Lesson[] = [
         kind: 'puzzle',
         fen: D5_POSITION,
           before: D5_POSITION_LAST,
-        text: l('Strike the centre: d5!', '¡Golpea el centro: d5!'),
+        text: l('Strike the centre before Black consolidates — the open file is yours.', 'Golpea el centro antes de que Negras se consolide: la columna abierta es tuya.'),
         moves: uci(D5_POSITION, 'd5'),
         why: l(
           'd5! attacks the knight before Black can consolidate with …d5. The open e-file, loose minor pieces, and your space advantage all become part of one attack.',
@@ -301,7 +301,7 @@ export const ITALIAN: Lesson[] = [
         kind: 'puzzle',
         fen: PIN_QUESTION,
           before: PIN_QUESTION_LAST,
-        text: l('Second attacker on the pin: Nd5!', '¡Segundo atacante sobre la clavada: Cd5!'),
+        text: l('Land a second attacker on the pin — the pinned knight cannot move.', 'Aterriza un segundo atacante sobre la clavada: el caballo clavado no puede moverse.'),
         moves: uci(PIN_QUESTION, 'Nd5'),
         why: l(
           'Nd5! exploits the pin immediately: the f6 knight cannot move without losing the queen, so your knight lands in the centre with tempo.',
@@ -349,7 +349,7 @@ export const ITALIAN: Lesson[] = [
         kind: 'puzzle',
         fen: FRIED,
           before: FRIED_LAST,
-        text: l('Drag the king out: Nxf7!', '¡Arrastra al rey fuera: Cxf7!'),
+        text: l('Drag the king out with the knight sacrifice.', 'Arrastra al rey fuera con el sacrificio de caballo.'),
         moves: uci(FRIED, 'Nxf7 Kxf7 Qf3+'),
         why: l(
           'Nxf7! is a real sacrifice: Kxf7 forced, Qf3+ hits king and knight. Black survives only walking to the centre.',
@@ -362,7 +362,7 @@ export const ITALIAN: Lesson[] = [
         kind: 'puzzle',
         fen: TRAXLER,
           before: TRAXLER_LAST,
-        text: l('Traxler coming: take f7, Bxf7!', '¡Traxler en camino: toma f7, Axf7!'),
+        text: l('The counterattack is coming — take on the weak square with check.', 'Viene el contraataque: toma en la casilla débil con jaque.'),
         moves: uci(TRAXLER, 'Bxf7+'),
         why: l(
           'Bxf7+! is the cleaner capture. The knight capture allows the famous …Bxf2+ firestorm; taking with the bishop checks first and keeps the king’s exposure under your control.',
@@ -375,7 +375,7 @@ export const ITALIAN: Lesson[] = [
         kind: 'puzzle',
         fen: ITTRAP,
           before: ITTRAP_LAST,
-        text: l('Rook attacked? Ignore it: Ba3!', '¿Torre atacada? Ignórala: Aa3!'),
+        text: l('Your rook is attacked — ignore it and cut off castling instead.', 'Tu torre está atacada: ignórala y corta el enroque en su lugar.'),
         moves: uci(ITTRAP, 'Ba3'),
         why: l(
           'Ba3! is the point of the whole trap. The bishop cuts off castling, Re1+ comes next, and Black’s king stays in the centre while your pieces flood in.',
@@ -388,7 +388,7 @@ export const ITALIAN: Lesson[] = [
         kind: 'puzzle',
         fen: GIUOCO,
           before: GIUOCO_LAST,
-        text: l('Boldest weapon: offer b4!', '¡Arma más audaz: ofrece b4!'),
+        text: l('The boldest weapon — offer the pawn and build the centre under fire.', 'El arma más audaz: ofrece el peón y construye el centro bajo fuego.'),
         moves: uci(GIUOCO, 'b4'),
         why: l(
           'b4! is the Evans Gambit. If the bishop takes, c3 attacks it while building d4; Black is a pawn up but must solve development under fire.',
@@ -401,7 +401,7 @@ export const ITALIAN: Lesson[] = [
         kind: 'puzzle',
         fen: EVANS_ACCEPTED,
           before: EVANS_ACCEPTED_LAST,
-        text: l('Evans accepted: turn deflection into speed, c3!', '¡Evans aceptado: convierte la desviación en velocidad, c3!'),
+        text: l('The gambit is accepted — attack the bishop while preparing the centre break.', 'El gambito está aceptado: ataca al alfil preparando la ruptura central.'),
         moves: uci(EVANS_ACCEPTED, 'c3 Ba5 d4'),
         why: l(
           'c3! attacks the bishop while preparing d4. After the retreat, d4 occupies the centre and Black must defend instead of enjoying the extra pawn.',

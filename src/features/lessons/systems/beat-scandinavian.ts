@@ -247,7 +247,7 @@ export const BEAT_SCANDINAVIAN: Lesson[] = [
         kind: 'concept',
         fen: T1_PREFIX,
         before: T1_PREFIX_LAST,
-        text: l("Meet …e5 with d5, never with a grab.", "Responde a …e5 con d5, nunca agarrando."),
+        text: l("Meet the central thrust with a wedge of your own, never with a grab.", "Responde al avance central con una cuña propia, nunca con un robo."),
         arrows: [...arrows('plan', 'd4d5'), ...arrows('threat', 'f3e5')],
         marks: [...marks('key', 'd5'), ...marks('weak', 'e5')],
       },

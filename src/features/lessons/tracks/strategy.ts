@@ -176,7 +176,7 @@ export const STRATEGY_LESSONS: Lesson[] = [
       {
         kind: 'puzzle',
         fen: "r1bqkb1r/ppp2ppp/2n5/3np1N1/2B5/8/PPPP1PPP/RNBQK2R w KQkq - 0 6",
-        text: l("Spend development: strike f7 now.", "Gasta desarrollo: golpea f7 ahora."),
+        text: l("Spend the development lead now — strike before the king castles.", "Gasta la ventaja de desarrollo ahora: golpea antes de que el rey enroque."),
         moves: ["g5f7", "e8f7", "d1f3"],
         why: l("Nxf7 drags king out; Qf3+ keeps checking before Black coordinates or castles.", "Cxf7 arrastra al rey; Df3+ sigue dando jaque antes de que las negras se coordinen o enroquen."),
         arrows: [{ uci: "g5f7", tone: "threat" }, { uci: "d1f3", tone: "threat" }, { uci: "c4f7", tone: "key" }],

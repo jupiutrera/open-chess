@@ -193,7 +193,7 @@ export const BEAT_ALEKHINE: Lesson[] = [
         kind: 'puzzle',
         fen: GXF3_PUZZLE,
         before: GXF3_PUZZLE_LAST,
-        text: l("Punish …d5?! the gxf3 way: pawn, not bishop.", "Castiga …d5?! a la manera de gxf3: con el peón."),
+        text: l("Punish the early central thrust the pawn way — open the file, not the bishop.", "Castiga el avance central temprano a lo peón: abre la columna, no el alfil."),
         moves: uci(GXF3_PUZZLE, 'gxf3'),
         why: l("gxf3! opens the g-file and fixes Black’s structure: …Nc8 is passive, and f4 seals the kingside. The popular …d5?!", "¡gxf3! abre la columna g y fija la estructura negra: …Cc8 es pasivo, y f4 sella el flanco de rey. La popular ruptura …d5?!"),
         arrows: [...arrows('plan', 'g2f3 f2f4'), ...arrows('key', 'g1g7')],

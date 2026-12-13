@@ -1,304 +1,304 @@
 {
- "lessons": {
-  "traps-defences-sicilian-a": {
-   "title": "La trappola siberiana",
-   "intro": "Cinque trappole siciliane: matto siberiano, reti Smith-Morra, forchetta del Gambetto Ala, veleno Najdorf.",
-   "steps": [
-    "…Cd4!: dopo Cxd4, Qh2 è matto; il cavallo in g4 copre h2.",
-    "Il bianco ha giocato l'automatica h3. Fai scattare la trappola siberiana.",
-    "Qh2#: matto. Il cavallo in g4 guarda la casa di matto."
-   ],
-   "why": {
-    "1": "Nd4! usa la donna come esca e arma allo stesso tempo. Dopo Nxd4, Qh2 è matto: il cavallo in g4 copre la casa di matto."
-   }
-  },
-  "traps-defences-sicilian-a-2": {
-   "title": "La trappola Magnus Smith",
-   "intro": "Cinque trappole siciliane: matto siberiano, reti Smith-Morra, forchetta del Gambetto Ala, veleno Najdorf.",
-   "steps": [
-    "Axf7+ devia il re: Qxd8 vince la donna per un alfiere.",
-    "Il Nero ha preso la e5 pedone. Fai esplodere la trappola di Magnus Smith.",
-    "Qxd8: la donna cade per un alfiere. Un guadagno netto."
-   ],
-   "why": {
-    "1": "Bxf7+! è una deviazione, non un sacrificio donna. Kxf7 perde la guardia d8, quindi Qxd8 vince la donna per l'alfiere."
-   }
-  },
-  "traps-defences-sicilian-a-3": {
-   "title": "La trappola Smith-Morra",
-   "intro": "Cinque trappole siciliane: matto siberiano, reti Smith-Morra, forchetta del Gambetto Ala, veleno Najdorf.",
-   "steps": [
-    "Dopo dxe5 si apre la colonna d: Axf7+ devia, Qxd8 vince.",
-    "Il Nero ha catturato l'e5 pedone avvelenato. Colpisci attraverso f7.",
-    "Qxd8: Axf7 ha trascinato il re via dalla difesa della donna."
-   ],
-   "why": {
-    "1": "L'alfiere viene dato per allontanare il re dalla difesa della donna. Una volta forzato Kxf7, Qxd8 è una vittoria netta."
-   }
-  },
-  "traps-defences-sicilian-a-4": {
-   "title": "La forchetta del Gambetto Ala",
-   "intro": "Cinque trappole siciliane: matto siberiano, reti Smith-Morra, forchetta del Gambetto Ala, veleno Najdorf.",
-   "steps": [
-    "…Qe5+ dà scacco al re e allinea la torre in a1.",
-    "Il bianco ha ripreso in b4. Fai scattare la forcella Wing Gambit.",
-    "…Qxa1: prima rispondi allo scacco; poi cade la torre."
-   ],
-   "why": {
-    "1": "Qe5+! è un attacco doppio: prima si deve parare il re, poi viene raccolto la torre su a1."
-   }
-  },
-  "traps-defences-sicilian-a-5": {
-   "title": "Il veleno Najdorf",
-   "intro": "Cinque trappole siciliane: matto siberiano, reti Smith-Morra, forchetta del Gambetto Ala, veleno Najdorf.",
-   "steps": [
-    "…Qxa1+ vince la torre: prima Tb1, o la donna scappa gratis.",
-    "Il bianco ha scelto lo sbadato Be2. Punire l'avvelenato-pedone.",
-    "…Qxa1+: la torre cade con scacco. b2 era avvelenato."
-   ],
-   "why": {
-    "1": "Qxa1+ vince la torre con scacco. Il Bianco doveva attaccare immediatamente la donna con Rb1, non svilupparsi dietro di esso."
-   }
-  },
-  "traps-defences-sicilian-b": {
-   "title": "La trappola dell’alfiere Dragone",
-   "intro": "Trucchi del Dragone, alfieri liberi e un’inchiodatura Kan: cinque trappole siciliane.",
-   "steps": [
-    "Ab5+ forza il blocco: Qxg4 vince il cavallo scoperto.",
-    "Scatta la trappola dell’alfiere Dragone.",
-    "Qxg4: cambia tema con scacco; il cavallo cade."
-   ],
-   "why": {
-    "1": "Bb5+! cambia argomento con il segno di spunta. Quando l'alfiere blocca in d7, Qxg4 vince il cavallo che credeva di attaccare."
-   }
-  },
-  "traps-defences-sicilian-b-2": {
-   "title": "La trappola dell’alfiere Alapin",
-   "intro": "Trucchi del Dragone, alfieri liberi e un’inchiodatura Kan: cinque trappole siciliane.",
-   "steps": [
-    "…b5 blocca lo scacco e protegge c4: …cxd3 vince l’alfiere.",
-    "Scatta la trappola dell’alfiere Alapin.",
-    "…cxd3: l’alfiere intrappolato cade secco."
-   ],
-   "why": {
-    "1": "...b5! è allo stesso tempo un blocco e uno scudo per il pedone. Una volta che la donna si ritira, ...cxd3 vince l'alfiere a titolo definitivo."
-   }
-  },
-  "traps-defences-sicilian-b-3": {
-   "title": "La trappola dell’alfiere Grand Prix",
-   "intro": "Trucchi del Dragone, alfieri liberi e un’inchiodatura Kan: cinque trappole siciliane.",
-   "steps": [
-    "…Qa5+ è un doppio attacco: rispondi allo scacco, Qxb5 vince.",
-    "Scatta la trappola dell’alfiere Grand Prix.",
-    "…Qxb5: l’alfiere libero cade dopo la risposta forzata."
-   ],
-   "why": {
-    "1": "Qa5+! è un doppio attacco. Il bianco deve rispondere allo scacco e Qxb5 rimuove l'alfiere sciolto."
-   }
-  },
-  "traps-defences-sicilian-b-4": {
-   "title": "La trappola del Dragone accelerato",
-   "intro": "Trucchi del Dragone, alfieri liberi e un’inchiodatura Kan: cinque trappole siciliane.",
-   "steps": [
-    "…Qb6 colpisce b2 ed e3: f3 per abitudine perde materiale.",
-    "Scatta la trappola del Dragone accelerato.",
-    "…Qxe3+: prima cade l’alfiere; seguono i danni sul queenside."
-   ],
-   "why": {
-    "1": "Qb6! colpisce due punti loose. Dopo Nxc6, Qxe3+ vince prima l'alfiere e il danno sul lato di Donna arriva dopo."
-   }
-  },
-  "traps-defences-sicilian-b-5": {
-   "title": "La trappola centrale Kan",
-   "intro": "Trucchi del Dragone, alfieri liberi e un’inchiodatura Kan: cinque trappole siciliane.",
-   "steps": [
-    "L’inchiodatura in b4 rende e4 indifendibile: …d5 vince il pedone.",
-    "Scatta la trappola centrale Kan.",
-    "…dxe4: il cavallo inchiodato non può ricatturare. Pedone vinto."
-   ],
-   "why": {
-    "1": "...d5! è la chiave di svolta. La c3 cavallo non può muoversi a causa dello spillo, quindi il Nero vince in modo netto il pedone centrale."
-   }
-  },
-  "traps-defences-french-caro": {
-   "title": "La trappola Francese avanzata",
-   "intro": "Francese e Caro-Kann: donne libere, un regalo greco, matto soffocato e i Due Cavalli.",
-   "steps": [
-    "Cxd4 prima: Ab5+ separa donna e re; Qxd4 la vince.",
-    "Scatta la trappola Francese avanzata.",
-    "Qxd4: il Bianco possiede la donna nera dopo la sequenza di scacchi."
-   ],
-   "why": {
-    "1": "Prima rimuovete il cavallo, poi usate Bb5+ per forzare il re attraverso il controllo. Quando il fumo si dirada, il Bianco possiede la donna del Nero."
-   }
-  },
-  "traps-defences-french-caro-2": {
-   "title": "La trappola Francese classica",
-   "intro": "Francese e Caro-Kann: donne libere, un regalo greco, matto soffocato e i Due Cavalli.",
-   "steps": [
-    "Axf6 rimuove il difensore: Qe4 attacca h7 e a8 insieme.",
-    "Scatta la trappola Francese classica.",
-    "Qe4: minaccia di matto in h7 più la torre in a8. Entrambe non si possono fermare."
-   ],
-   "why": {
-    "1": "Bxf6 rimuove il difensore, poi Qe4 minaccia matto in h7 e torre in a8. Il Nero non può rispondere in modo pulito ad entrambi gli attacchi."
-   }
-  },
-  "traps-defences-french-caro-3": {
-   "title": "Il regalo greco Tarrasch",
-   "intro": "Francese e Caro-Kann: donne libere, un regalo greco, matto soffocato e i Due Cavalli.",
-   "steps": [
-    "Axh7+ trascina il re: Cg5+ inizia la caccia al matto.",
-    "Nero arrocco per abitudine. Primavera il regalo greco di Tarrasch.",
-    "Cg5+: la caccia continua; poi arriva Qd3."
-   ],
-   "why": {
-    "1": "Bxh7+! trascina fuori il re. Dopo Kxh7, Ng5+ inizia la caccia all'accoppiamento, seguito da Qd3 perché il solito percorso Qh5 è bloccato."
-   }
-  },
-  "traps-defences-french-caro-4": {
-   "title": "Matto soffocato Caro",
-   "intro": "Francese e Caro-Kann: donne libere, un regalo greco, matto soffocato e i Due Cavalli.",
-   "steps": [
-    "…Cgf6 blocca l’ultima uscita: Cd6 è matto, soffocato.",
-    "Il Nero ha sviluppato il cavallo sbagliato. Consegnare il Caro-Kann soffocato matto.",
-    "Cd6#: pura soffocazione. I pezzi neri chiudono il loro re."
-   ],
-   "why": {
-    "1": "Nd6# è puro soffocamento: donna, alfiere, cavalli e pedoni bloccano tutti il ​​re, mentre Qe2 fa di e7 un difensore inchiodato."
-   }
-  },
-  "traps-defences-french-caro-5": {
-   "title": "Il sacrificio dei Due Cavalli",
-   "intro": "Francese e Caro-Kann: donne libere, un regalo greco, matto soffocato e i Due Cavalli.",
-   "steps": [
-    "Cxf7!: espone il re: Qxe6+, Qf7 è matto.",
-    "Scatta il sacrificio dei Due Cavalli.",
-    "Qf7#: matto. L’alfiere in h7 non può aiutare."
-   ],
-   "why": {
-    "1": "Nxf7! rimuove il riparo del re. Qxe6+ guida il re all'indietro e Qf7 è matto perché h7 alfiere non può aiutare."
-   }
-  },
-  "traps-defences-caro-scandi": {
-   "title": "La trappola dell’alfiere avanzato",
-   "intro": "Trappole Caro e Scandinave: un alfiere cacciato, un sacrificio in f7, incursioni di donna.",
-   "steps": [
-    "h5 toglie l’ultima casa all’alfiere: fxe4 lo raccoglie.",
-    "Il Nero ha scelto la routine e6. Fai scattare la trappola Advance alfiere.",
-    "fxe4: l’alfiere è vinto. I pedoni di fianco hanno teso la rete."
-   ],
-   "why": {
-    "1": "H5! rimuove l'ultimo quadrato. L'alfiere può solo ritornare in e4, dove fxe4 lo raccoglie e lascia al Bianco un pezzo avanti."
-   }
-  },
-  "traps-defences-caro-scandi-2": {
-   "title": "La trappola f7 della Fantasia",
-   "intro": "Trappole Caro e Scandinave: un alfiere cacciato, un sacrificio in f7, incursioni di donna.",
-   "steps": [
-    "Txf5!: exf5 abbandona f7: Cxf7 forchetta donna e torre.",
-    "Il nero si è sviluppato troppo lentamente. Lancia la trappola Fantasy f7.",
-    "Cxf7: in forchetta e difeso. Il materiale torna con gli interessi."
-   ],
-   "why": {
-    "1": "Rxf5! è un sacrificio di scambio con uno scopo concreto: exf5 apre la strada a Nxf7, una forchetta difesa che riconquista materiale con una posizione schiacciante."
-   }
-  },
-  "traps-defences-caro-scandi-3": {
-   "title": "Matto soffocato Scandinao",
-   "intro": "Trappole Caro e Scandinave: un alfiere cacciato, un sacrificio in f7, incursioni di donna.",
-   "steps": [
-    "Cb5!: minaccia Cd6#; il cavallo in d7 blocca il ritorno della donna.",
-    "Il nero si è sviluppato nella gabbia. La primavera scandinava soffoca il matto.",
-    "Cd6#: matto. Nemmeno Qd8 può raggiungere la casa del matto."
-   ],
-   "why": {
-    "1": "Nb5! crea la minaccia decisiva del matto. Anche dopo Qd8, il cavallo in d7 blocca la donna, quindi Nd6 è matto."
-   }
-  },
-  "traps-defences-caro-scandi-4": {
-   "title": "L’incursione islandese di donna",
-   "intro": "Trappole Caro e Scandinave: un alfiere cacciato, un sacrificio in f7, incursioni di donna.",
-   "steps": [
-    "Ad2 blocca la difesa della donna: …Qxd4, poi …Qxf2 è matto.",
-    "Scatta l’incursione islandese di donna.",
-    "…Qxf2#: matto. Il re è chiuso dai propri pezzi."
-   ],
-   "why": {
-    "1": "Qxd4! sfrutta il difensore bloccato. Nf3 attacca la donna, ma Qxf2 è matto perché il re non ha passaggio attraverso il proprio pezzi."
-   }
-  },
-  "traps-defences-caro-scandi-5": {
-   "title": "La trappola di donna Scandinava",
-   "intro": "Trappole Caro e Scandinave: un alfiere cacciato, un sacrificio in f7, incursioni di donna.",
-   "steps": [
-    "hxg4!: attacca la donna; Qxh1 permette la gabbia con Ce2.",
-    "Il Nero ha provato Qh5. Scatta la trappola scandinava donna.",
-    "Ce2: la gabbia si chiude. Il Nero gioca senza donna."
-   ],
-   "why": {
-    "1": "hxg4! sacrifica la torre solo in apparenza. Qxh1 è la prova pratica del Nero, ma Ne2 inizia la gabbia e il Nero sta effettivamente giocando senza donna."
-   }
-  },
-  "traps-defences-misc-e4": {
-   "title": "Il contrattacco dei Quattro Pedoni",
-   "intro": "Difese eccentriche: centro Alekhine, inchiodatura Pirc, rete Owen, scacco Nimzowitsch, incursione Modern.",
-   "steps": [
-    "…Qh4+, …Qe4+: le case di scacco vincono la torre in h1.",
-    "Scatta il contrattacco dei Quattro Pedoni.",
-    "…Qxh1: la torre cade dopo il doppio scacco. Il centro crolla."
-   ],
-   "why": {
-    "1": "Qh4+! avvia la sequenza. Dopo g3, Qe4+ è il doppio attacco che vince la torre e mette a nudo tutta la posizione sovraestesa."
-   }
-  },
-  "traps-defences-misc-e4-2": {
-   "title": "La trappola austriaca",
-   "intro": "Difese eccentriche: centro Alekhine, inchiodatura Pirc, rete Owen, scacco Nimzowitsch, incursione Modern.",
-   "steps": [
-    "…Cxc3!: rimuove il difensore; Qd3 forzata, …Axc4 raccoglie.",
-    "Bianco arrocco nel perno. Scatta la trappola del centrale austriaco.",
-    "…Axc4: l’alfiere scoperto cade. Un pedone vinto netto."
-   ],
-   "why": {
-    "1": "Nxc3! rimuove il difensore. La donna del Bianco deve risolvere l'attacco, e Bxc4 raccoglie il pezzo scoperto con un netto extra pedone e una posizione."
-   }
-  },
-  "traps-defences-misc-e4-3": {
-   "title": "Il finale Owen",
-   "intro": "Difese eccentriche: centro Alekhine, inchiodatura Pirc, rete Owen, scacco Nimzowitsch, incursione Modern.",
-   "steps": [
-    "gxh7!: Cxh5 blocca le uscite, Ag6 è matto centrale.",
-    "Il Nero ha attaccato la donna troppo tardi. Il finale soffocato di Spring Owen.",
-    "Ag6#: matto in mezzo alla scacchiera."
-   ],
-   "why": {
-    "1": "gxh7+! mantiene l'iniziativa. Nxh5 blocca la fuga del re e Bg6 è matto al centro del tabellone."
-   }
-  },
-  "traps-defences-misc-e4-4": {
-   "title": "Lo zwischenzug di Nimzowitsch",
-   "intro": "Difese eccentriche: centro Alekhine, inchiodatura Pirc, rete Owen, scacco Nimzowitsch, incursione Modern.",
-   "steps": [
-    "Ab5+!: scacco intermedio; dopo c6, dxc6 strappa il lato di donna.",
-    "Il Nero ha preso la donna. Fai scattare il controllo intermedio di Nimzowitsch.",
-    "dxc6: il pedone non era mai davvero perso. Si apre il lato di donna nero."
-   ],
-   "why": {
-    "1": "Bb5+! cambia l'ordine delle mosse. Dopo c6, dxc6 è schiacciante; Il Nero non ha mai tempo per godersi la donna catturato."
-   }
-  },
-  "traps-defences-misc-e4-5": {
-   "title": "L’incursione Modern in f7",
-   "intro": "Difese eccentriche: centro Alekhine, inchiodatura Pirc, rete Owen, scacco Nimzowitsch, incursione Modern.",
-   "steps": [
-    "Axf7+, Cg5+, Ce6: il cavallo in d7 blocca la difesa della donna.",
-    "Il Nero ha giocato la passiva Nd7. Lancia la trappola Modern f7.",
-    "Ce6 vince la donna: il re è stato respinto in e8."
-   ],
-   "why": {
-    "1": "Bxf7+! trascina fuori il re. Ng5+ respinge, poi Ne6 vince la donna perché il d7 cavallo ha bloccato la sua difesa."
-   }
+  "lessons": {
+    "traps-defences-sicilian-a": {
+      "title": "La trappola siberiana",
+      "intro": "Cinque trappole siciliane: matto siberiano, reti Smith-Morra, forchetta del Gambetto Ala, veleno Najdorf.",
+      "steps": [
+        "…Cd4!: dopo Cxd4, Qh2 è matto; il cavallo in g4 copre h2.",
+        "Il bianco ha giocato l'automatica h3. Fai scattare la trappola siberiana.",
+        "Qh2#: matto. Il cavallo in g4 guarda la casa di matto."
+      ],
+      "why": {
+        "1": "Nd4! usa la donna come esca e arma allo stesso tempo. Dopo Nxd4, Qh2 è matto: il cavallo in g4 copre la casa di matto."
+      }
+    },
+    "traps-defences-sicilian-a-2": {
+      "title": "La trappola Magnus Smith",
+      "intro": "Cinque trappole siciliane: matto siberiano, reti Smith-Morra, forchetta del Gambetto Ala, veleno Najdorf.",
+      "steps": [
+        "Axf7+ devia il re: Qxd8 vince la donna per un alfiere.",
+        "Il Nero ha preso la e5 pedone. Fai esplodere la trappola di Magnus Smith.",
+        "Qxd8: la donna cade per un alfiere. Un guadagno netto."
+      ],
+      "why": {
+        "1": "Bxf7+! è una deviazione, non un sacrificio donna. Kxf7 perde la guardia d8, quindi Qxd8 vince la donna per l'alfiere."
+      }
+    },
+    "traps-defences-sicilian-a-3": {
+      "title": "La trappola Smith-Morra",
+      "intro": "Cinque trappole siciliane: matto siberiano, reti Smith-Morra, forchetta del Gambetto Ala, veleno Najdorf.",
+      "steps": [
+        "Dopo dxe5 si apre la colonna d: Axf7+ devia, Qxd8 vince.",
+        "Il Nero ha catturato l'e5 pedone avvelenato. Colpisci attraverso f7.",
+        "Qxd8: Axf7 ha trascinato il re via dalla difesa della donna."
+      ],
+      "why": {
+        "1": "L'alfiere viene dato per allontanare il re dalla difesa della donna. Una volta forzato Kxf7, Qxd8 è una vittoria netta."
+      }
+    },
+    "traps-defences-sicilian-a-4": {
+      "title": "La forchetta del Gambetto Ala",
+      "intro": "Cinque trappole siciliane: matto siberiano, reti Smith-Morra, forchetta del Gambetto Ala, veleno Najdorf.",
+      "steps": [
+        "…Qe5+ dà scacco al re e allinea la torre in a1.",
+        "Il bianco ha ripreso in b4. Fai scattare la forcella Wing Gambit.",
+        "…Qxa1: prima rispondi allo scacco; poi cade la torre."
+      ],
+      "why": {
+        "1": "Qe5+! è un attacco doppio: prima si deve parare il re, poi viene raccolto la torre su a1."
+      }
+    },
+    "traps-defences-sicilian-a-5": {
+      "title": "Il veleno Najdorf",
+      "intro": "Cinque trappole siciliane: matto siberiano, reti Smith-Morra, forchetta del Gambetto Ala, veleno Najdorf.",
+      "steps": [
+        "…Qxa1+ vince la torre: prima Tb1, o la donna scappa gratis.",
+        "Il bianco ha scelto lo sbadato Be2. Punire l'avvelenato-pedone.",
+        "…Qxa1+: la torre cade con scacco. b2 era avvelenato."
+      ],
+      "why": {
+        "1": "Qxa1+ vince la torre con scacco. Il Bianco doveva attaccare immediatamente la donna con Rb1, non svilupparsi dietro di esso."
+      }
+    },
+    "traps-defences-sicilian-b": {
+      "title": "La trappola dell’alfiere Dragone",
+      "intro": "Trucchi del Dragone, alfieri liberi e un’inchiodatura Kan: cinque trappole siciliane.",
+      "steps": [
+        "Ab5+ forza il blocco: Qxg4 vince il cavallo scoperto.",
+        "Scatta la trappola dell’alfiere Dragone.",
+        "Qxg4: cambia tema con scacco; il cavallo cade."
+      ],
+      "why": {
+        "1": "Bb5+! cambia argomento con il segno di spunta. Quando l'alfiere blocca in d7, Qxg4 vince il cavallo che credeva di attaccare."
+      }
+    },
+    "traps-defences-sicilian-b-2": {
+      "title": "La trappola dell’alfiere Alapin",
+      "intro": "Trucchi del Dragone, alfieri liberi e un’inchiodatura Kan: cinque trappole siciliane.",
+      "steps": [
+        "…b5 blocca lo scacco e protegge c4: …cxd3 vince l’alfiere.",
+        "Scatta la trappola dell’alfiere Alapin.",
+        "…cxd3: l’alfiere intrappolato cade secco."
+      ],
+      "why": {
+        "1": "...b5! è allo stesso tempo un blocco e uno scudo per il pedone. Una volta che la donna si ritira, ...cxd3 vince l'alfiere a titolo definitivo."
+      }
+    },
+    "traps-defences-sicilian-b-3": {
+      "title": "La trappola dell’alfiere Grand Prix",
+      "intro": "Trucchi del Dragone, alfieri liberi e un’inchiodatura Kan: cinque trappole siciliane.",
+      "steps": [
+        "…Qa5+ è un doppio attacco: rispondi allo scacco, Qxb5 vince.",
+        "Scatta la trappola dell’alfiere Grand Prix.",
+        "…Qxb5: l’alfiere libero cade dopo la risposta forzata."
+      ],
+      "why": {
+        "1": "Qa5+! è un doppio attacco. Il bianco deve rispondere allo scacco e Qxb5 rimuove l'alfiere sciolto."
+      }
+    },
+    "traps-defences-sicilian-b-4": {
+      "title": "La trappola del Dragone accelerato",
+      "intro": "Trucchi del Dragone, alfieri liberi e un’inchiodatura Kan: cinque trappole siciliane.",
+      "steps": [
+        "…Qb6 colpisce b2 ed e3: f3 per abitudine perde materiale.",
+        "Scatta la trappola del Dragone accelerato.",
+        "…Qxe3+: prima cade l’alfiere; seguono i danni sul queenside."
+      ],
+      "why": {
+        "1": "Qb6! attacca due punti deboli. La migliore difesa, Bb3, protegge b7 e mantiene l'equilibrio: solo la presa Nxc6 perde, perché Qxe3+ vince l'alfiere prima e i danni sul lato di donna arrivano dopo."
+      }
+    },
+    "traps-defences-sicilian-b-5": {
+      "title": "La trappola centrale Kan",
+      "intro": "Trucchi del Dragone, alfieri liberi e un’inchiodatura Kan: cinque trappole siciliane.",
+      "steps": [
+        "L’inchiodatura in b4 rende e4 indifendibile: …d5 vince il pedone.",
+        "Scatta la trappola centrale Kan.",
+        "…dxe4: il cavallo inchiodato non può ricatturare. Pedone vinto."
+      ],
+      "why": {
+        "1": "...d5! è la chiave di svolta. La c3 cavallo non può muoversi a causa dello spillo, quindi il Nero vince in modo netto il pedone centrale."
+      }
+    },
+    "traps-defences-french-caro": {
+      "title": "La trappola Francese avanzata",
+      "intro": "Francese e Caro-Kann: donne libere, un regalo greco, matto soffocato e i Due Cavalli.",
+      "steps": [
+        "Cxd4 prima: Ab5+ separa donna e re; Qxd4 la vince.",
+        "Scatta la trappola Francese avanzata.",
+        "Qxd4: il Bianco possiede la donna nera dopo la sequenza di scacchi."
+      ],
+      "why": {
+        "1": "Prima rimuovete il cavallo, poi usate Bb5+ per forzare il re attraverso il controllo. Quando il fumo si dirada, il Bianco possiede la donna del Nero."
+      }
+    },
+    "traps-defences-french-caro-2": {
+      "title": "La trappola Francese classica",
+      "intro": "Francese e Caro-Kann: donne libere, un regalo greco, matto soffocato e i Due Cavalli.",
+      "steps": [
+        "Axf6 rimuove il difensore: Qe4 attacca h7 e a8 insieme.",
+        "Scatta la trappola Francese classica.",
+        "Qe4: minaccia di matto in h7 più la torre in a8. Entrambe non si possono fermare."
+      ],
+      "why": {
+        "1": "Bxf6 rimuove il difensore, poi Qe4 minaccia matto in h7 e torre in a8. Il Nero non può rispondere in modo pulito ad entrambi gli attacchi."
+      }
+    },
+    "traps-defences-french-caro-3": {
+      "title": "Il regalo greco Tarrasch",
+      "intro": "Francese e Caro-Kann: donne libere, un regalo greco, matto soffocato e i Due Cavalli.",
+      "steps": [
+        "Axh7+ trascina il re: Cg5+ inizia la caccia al matto.",
+        "Nero arrocco per abitudine. Primavera il regalo greco di Tarrasch.",
+        "Cg5+: la caccia continua; poi arriva Qd3."
+      ],
+      "why": {
+        "1": "Bxh7+! trascina fuori il re. Dopo Kxh7, Ng5+ inizia la caccia all'accoppiamento, seguito da Qd3 perché il solito percorso Qh5 è bloccato."
+      }
+    },
+    "traps-defences-french-caro-4": {
+      "title": "Matto soffocato Caro",
+      "intro": "Francese e Caro-Kann: donne libere, un regalo greco, matto soffocato e i Due Cavalli.",
+      "steps": [
+        "…Cgf6 blocca l’ultima uscita: Cd6 è matto, soffocato.",
+        "Il Nero ha sviluppato il cavallo sbagliato. Consegnare il Caro-Kann soffocato matto.",
+        "Cd6#: pura soffocazione. I pezzi neri chiudono il loro re."
+      ],
+      "why": {
+        "1": "Nd6# è puro soffocamento: donna, alfiere, cavalli e pedoni bloccano tutti il ​​re, mentre Qe2 fa di e7 un difensore inchiodato."
+      }
+    },
+    "traps-defences-french-caro-5": {
+      "title": "Il sacrificio dei Due Cavalli",
+      "intro": "Francese e Caro-Kann: donne libere, un regalo greco, matto soffocato e i Due Cavalli.",
+      "steps": [
+        "Cxf7!: espone il re: Qxe6+, Qf7 è matto.",
+        "Scatta il sacrificio dei Due Cavalli.",
+        "Qf7#: matto. L’alfiere in h7 non può aiutare."
+      ],
+      "why": {
+        "1": "Nxf7! rimuove il riparo del re. Qxe6+ guida il re all'indietro e Qf7 è matto perché h7 alfiere non può aiutare."
+      }
+    },
+    "traps-defences-caro-scandi": {
+      "title": "La trappola dell’alfiere avanzato",
+      "intro": "Trappole Caro e Scandinave: un alfiere cacciato, un sacrificio in f7, incursioni di donna.",
+      "steps": [
+        "h5 toglie l’ultima casa all’alfiere: fxe4 lo raccoglie.",
+        "Il Nero ha scelto la routine e6. Fai scattare la trappola Advance alfiere.",
+        "fxe4: l’alfiere è vinto. I pedoni di fianco hanno teso la rete."
+      ],
+      "why": {
+        "1": "H5! rimuove l'ultimo quadrato. L'alfiere può solo ritornare in e4, dove fxe4 lo raccoglie e lascia al Bianco un pezzo avanti."
+      }
+    },
+    "traps-defences-caro-scandi-2": {
+      "title": "La trappola f7 della Fantasia",
+      "intro": "Trappole Caro e Scandinave: un alfiere cacciato, un sacrificio in f7, incursioni di donna.",
+      "steps": [
+        "Txf5!: exf5 abbandona f7: Cxf7 forchetta donna e torre.",
+        "Il nero si è sviluppato troppo lentamente. Lancia la trappola Fantasy f7.",
+        "Cxf7: in forchetta e difeso. Il materiale torna con gli interessi."
+      ],
+      "why": {
+        "1": "Rxf5! è un sacrificio di scambio con uno scopo concreto: exf5 apre la strada a Nxf7, una forchetta difesa che riconquista materiale con una posizione schiacciante."
+      }
+    },
+    "traps-defences-caro-scandi-3": {
+      "title": "Matto soffocato Scandinao",
+      "intro": "Trappole Caro e Scandinave: un alfiere cacciato, un sacrificio in f7, incursioni di donna.",
+      "steps": [
+        "Cb5!: minaccia Cd6#; il cavallo in d7 blocca il ritorno della donna.",
+        "Il nero si è sviluppato nella gabbia. La primavera scandinava soffoca il matto.",
+        "Cd6#: matto. Nemmeno Qd8 può raggiungere la casa del matto."
+      ],
+      "why": {
+        "1": "Nb5! crea la minaccia decisiva del matto. Anche dopo Qd8, il cavallo in d7 blocca la donna, quindi Nd6 è matto."
+      }
+    },
+    "traps-defences-caro-scandi-4": {
+      "title": "L’incursione islandese di donna",
+      "intro": "Trappole Caro e Scandinave: un alfiere cacciato, un sacrificio in f7, incursioni di donna.",
+      "steps": [
+        "Ad2 blocca la difesa della donna: …Qxd4, poi …Qxf2 è matto.",
+        "Scatta l’incursione islandese di donna.",
+        "…Qxf2#: matto. Il re è chiuso dai propri pezzi."
+      ],
+      "why": {
+        "1": "Qxd4! sfrutta il difensore bloccato. Nf3 attacca la donna, ma Qxf2 è matto perché il re non ha passaggio attraverso il proprio pezzi."
+      }
+    },
+    "traps-defences-caro-scandi-5": {
+      "title": "La trappola di donna Scandinava",
+      "intro": "Trappole Caro e Scandinave: un alfiere cacciato, un sacrificio in f7, incursioni di donna.",
+      "steps": [
+        "hxg4!: attacca la donna; Qxh1 permette la gabbia con Ce2.",
+        "Il Nero ha provato Qh5. Scatta la trappola scandinava donna.",
+        "Ce2: la gabbia si chiude. Il Nero gioca senza donna."
+      ],
+      "why": {
+        "1": "hxg4! sacrifica la torre solo in apparenza. Qxh1 è la prova pratica del Nero, ma Ne2 inizia la gabbia e il Nero sta effettivamente giocando senza donna."
+      }
+    },
+    "traps-defences-misc-e4": {
+      "title": "Il contrattacco dei Quattro Pedoni",
+      "intro": "Difese eccentriche: centro Alekhine, inchiodatura Pirc, rete Owen, scacco Nimzowitsch, incursione Modern.",
+      "steps": [
+        "…Qh4+, …Qe4+: le case di scacco vincono la torre in h1.",
+        "Scatta il contrattacco dei Quattro Pedoni.",
+        "…Qxh1: la torre cade dopo il doppio scacco. Il centro crolla."
+      ],
+      "why": {
+        "1": "Qh4+! avvia la sequenza. Dopo g3, Qe4+ è il doppio attacco che vince la torre e mette a nudo tutta la posizione sovraestesa."
+      }
+    },
+    "traps-defences-misc-e4-2": {
+      "title": "La trappola austriaca",
+      "intro": "Difese eccentriche: centro Alekhine, inchiodatura Pirc, rete Owen, scacco Nimzowitsch, incursione Modern.",
+      "steps": [
+        "…Cxc3!: rimuove il difensore; Qd3 forzata, …Axc4 raccoglie.",
+        "Bianco arrocco nel perno. Scatta la trappola del centrale austriaco.",
+        "…Axc4: l’alfiere scoperto cade. Un pedone vinto netto."
+      ],
+      "why": {
+        "1": "Nxc3! rimuove il difensore. La donna del Bianco deve risolvere l'attacco, e Bxc4 raccoglie il pezzo scoperto con un netto extra pedone e una posizione."
+      }
+    },
+    "traps-defences-misc-e4-3": {
+      "title": "Il finale Owen",
+      "intro": "Difese eccentriche: centro Alekhine, inchiodatura Pirc, rete Owen, scacco Nimzowitsch, incursione Modern.",
+      "steps": [
+        "gxh7!: Cxh5 blocca le uscite, Ag6 è matto centrale.",
+        "Il Nero ha attaccato la donna troppo tardi. Il finale soffocato di Spring Owen.",
+        "Ag6#: matto in mezzo alla scacchiera."
+      ],
+      "why": {
+        "1": "gxh7+! mantiene l'iniziativa. Nxh5 blocca la fuga del re e Bg6 è matto al centro del tabellone."
+      }
+    },
+    "traps-defences-misc-e4-4": {
+      "title": "Lo zwischenzug di Nimzowitsch",
+      "intro": "Difese eccentriche: centro Alekhine, inchiodatura Pirc, rete Owen, scacco Nimzowitsch, incursione Modern.",
+      "steps": [
+        "Ab5+!: scacco intermedio; dopo c6, dxc6 strappa il lato di donna.",
+        "Il Nero ha preso la donna. Fai scattare il controllo intermedio di Nimzowitsch.",
+        "dxc6: il pedone non era mai davvero perso. Si apre il lato di donna nero."
+      ],
+      "why": {
+        "1": "Bb5+! cambia l'ordine delle mosse. Dopo c6, dxc6 è schiacciante; Il Nero non ha mai tempo per godersi la donna catturato."
+      }
+    },
+    "traps-defences-misc-e4-5": {
+      "title": "L’incursione Modern in f7",
+      "intro": "Difese eccentriche: centro Alekhine, inchiodatura Pirc, rete Owen, scacco Nimzowitsch, incursione Modern.",
+      "steps": [
+        "Axf7+, Cg5+, Ce6: il cavallo in d7 blocca la difesa della donna.",
+        "Il Nero ha giocato la passiva Nd7. Lancia la trappola Modern f7.",
+        "Ce6 vince la donna: il re è stato respinto in e8."
+      ],
+      "why": {
+        "1": "Bxf7+! trascina fuori il re. Ng5+ respinge, poi Ne6 vince la donna perché il d7 cavallo ha bloccato la sua difesa."
+      }
+    }
   }
- }
 }

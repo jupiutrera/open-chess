@@ -404,8 +404,8 @@ export const VIENNA: Lesson[] = [
         text: l("Start the final tightening of the net.", "Empieza el cierre final de la red."),
         moves: uci(NET_START, 'Nh3 Qd4 d3'),
         why: l(
-          'Nh3! attacks the queen while covering f2. When it retreats to d4, d3 removes the last air and prepares c3 — restriction beats wild chasing.',
-          '¡Ch3! ataca la dama mientras cubre f2. Cuando retrocede a d4, d3 elimina el último aire y prepara c3: restringir supera a perseguir como loco.',
+          'Nh3! attacks the queen while covering f2. Best defence …h5 limits White to about a pawn better, but the cooperative Qd4 retreat lets d3 take the last air and prepare c3 — restriction beats wild chasing.',
+          '¡Ch3! ataca la dama mientras cubre f2. La mejor defensa, …h5, limita a las blancas a aproximadamente un peón de ventaja, pero el retroceso complaciente Qd4 permite que d3 elimine el último aire y prepare c3: restringir supera a perseguir como loco.',
         ),
         arrows: [...arrows('key', 'g1h3'), ...arrows('plan', 'd2d3 c2c3')],
         marks: marks('weak', 'd4 f2'),

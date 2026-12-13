@@ -1,244 +1,244 @@
 {
-  "lessons": {
-    "queens-gambit-declined-setup": {
-      "title": "L’Échange : avalez le centre, répondez à l’attaque minoritaire",
-      "intro": "Vous échangez c4 contre d5, puis vous défendez les pions jumeaux Carlsbad avec patience. Votre adversaire a le pion central de plus — vous avez la centralisation, les échanges et une réponse nette à l’attaque minoritaire.",
-      "steps": [
-        "Tabiya Carlsbad : c6/d5 contre c3/d4. Aucune rupture …e5 ni …c5 — centraliser, échanger, attendre.",
-        "Jouez la tabiya de l’Échange à la main. …c6 d’abord, puis centralisez et roquez.",
-        "Maintenant de mémoire. Même paire Carlsbad, même patience — sans flèches.",
-        "La tabiya de la Game 7 passe par Qc2 et …Nf8. Suivez l’antidote : …a5, …Bd6, puis …Bg4 avec tempo.",
-        "L’antidote minoritaire de mémoire. …a5 gagne de l’espace, …Bd6 centralise, …Bg4 frappe avec tempo.",
-        "Recette : centraliser, échanger, répondre à la minorité par …a5, …Fd6, …Fg4."
-      ],
-      "why": {},
-      "notes": {
-        "1": {
-          "1": "Réclamez d’abord d5. Ce pion est l’ancre de toute votre structure Carlsbad.",
-          "3": "Jouez …e6 pour ouvrir votre fou de f8 et solidifier le centre que vous venez de réclamer.",
-          "5": "Développez …Nf6. Vous préparez l’échange en d5 avec une reprise vers le centre au coup suivant.",
-          "7": "Reprenez vers le centre avec …exd5. Vos pions en c6 et d5 font désormais face à c3 et d4.",
-          "9": "Jouez …c6 avant tout le reste. Il soutient d5 et supprime pour l’instant toute idée de …Bf5.",
-          "11": "Développez le fou en e7. Il soutient vos plans …c5 et garde votre roi à l’abri.",
-          "13": "Amenez le cavalier de l’aile dame en d7, en regardant le centre et en libérant la case de votre fou de c8.",
-          "15": "Roquez maintenant. Votre roi est en sécurité avant que le centre ne s’ouvre davantage.",
-          "17": "Placez votre tour en e8. Centralisez toutes vos pièces et échangez quand vous le pouvez — cette patience est votre stratégie ici."
-        },
-        "2": {
-          "1": "Réclamez d’abord d5. Ce pion est l’ancre de toute votre structure Carlsbad.",
-          "3": "Jouez …e6 pour ouvrir votre fou de f8 et solidifier le centre que vous venez de réclamer.",
-          "5": "Développez …Nf6. Vous préparez l’échange en d5 avec une reprise vers le centre au coup suivant.",
-          "7": "Reprenez vers le centre avec …exd5. Vos pions en c6 et d5 font désormais face à c3 et d4.",
-          "9": "Jouez …c6 avant tout le reste. Il soutient d5 et supprime pour l’instant toute idée de …Bf5.",
-          "11": "Développez le fou en e7. Il soutient vos plans …c5 et garde votre roi à l’abri.",
-          "13": "Amenez le cavalier de l’aile dame en d7, en regardant le centre et en libérant la case de votre fou de c8.",
-          "15": "Roquez maintenant. Votre roi est en sécurité avant que le centre ne s’ouvre davantage.",
-          "17": "Placez votre tour en e8. Centralisez toutes vos pièces et échangez quand vous le pouvez — cette patience est votre stratégie ici."
-        },
-        "3": {
-          "1": "Réclamez d’abord d5. Ce pion est l’ancre de toute votre structure Carlsbad.",
-          "3": "Jouez …e6 pour ouvrir votre fou de f8 et solidifier le centre que vous venez de réclamer.",
-          "5": "Développez …Nf6. Vous préparez l’échange en d5 avec une reprise vers le centre au coup suivant.",
-          "7": "Reprenez vers le centre avec …exd5. Vos pions en c6 et d5 font désormais face à c3 et d4.",
-          "9": "Jouez …c6 avant tout le reste. Il soutient d5 et supprime pour l’instant toute idée de …Bf5.",
-          "11": "Amenez d’abord le cavalier de l’aile dame en d7, en regardant le centre et en libérant la diagonale de votre fou de c8.",
-          "13": "Développez le fou en e7. Il soutient votre centre et garde votre roi à l’abri.",
-          "15": "Roquez maintenant, avant que les pions minoritaires de votre adversaire ne commencent à avancer.",
-          "17": "Placez votre tour en e8. Centralisez toutes vos pièces et échangez quand vous le pouvez.",
-          "19": "Reculez …Nf8, le coup de tabiya de la Game 7. Votre cavalier libère d7 pour la route du fou des cases claires vers g4.",
-          "21": "Rencontrez Rab1 avec …a5. Vous gagnez de l’espace à l’aile dame et vous préparez le contre-jeu …b5 contre b4.",
-          "23": "Centralisez avec …Bd6. Votre fou regarde le centre et soutient votre contre-jeu à l’aile dame.",
-          "25": "Utilise le trou en g4 : …Fg4 ! frappe le cavalier f3 avec tempo."
-        },
-        "4": {
-          "1": "Réclamez d’abord d5. Ce pion est l’ancre de toute votre structure Carlsbad.",
-          "3": "Jouez …e6 pour ouvrir votre fou de f8 et solidifier le centre que vous venez de réclamer.",
-          "5": "Développez …Nf6. Vous préparez l’échange en d5 avec une reprise vers le centre au coup suivant.",
-          "7": "Reprenez vers le centre avec …exd5. Vos pions en c6 et d5 font désormais face à c3 et d4.",
-          "9": "Jouez …c6 avant tout le reste. Il soutient d5 et supprime pour l’instant toute idée de …Bf5.",
-          "11": "Amenez d’abord le cavalier de l’aile dame en d7, en regardant le centre et en libérant la diagonale de votre fou de c8.",
-          "13": "Développez le fou en e7. Il soutient votre centre et garde votre roi à l’abri.",
-          "15": "Roquez maintenant, avant que les pions minoritaires de votre adversaire ne commencent à avancer.",
-          "17": "Placez votre tour en e8. Centralisez toutes vos pièces et échangez quand vous le pouvez.",
-          "19": "Reculez …Nf8, le coup de tabiya de la Game 7. Votre cavalier libère d7 pour la route du fou des cases claires vers g4.",
-          "21": "Rencontrez Rab1 avec …a5. Vous gagnez de l’espace à l’aile dame et vous préparez le contre-jeu …b5 contre b4.",
-          "23": "Centralisez avec …Bd6. Votre fou regarde le centre et soutient votre contre-jeu à l’aile dame.",
-          "25": "Utilise le trou en g4 : …Fg4 ! frappe le cavalier f3 avec tempo."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Votre adversaire réclame d4 et offre le pion c4 pour éloigner votre pion d5.",
-          "2": "Votre adversaire avance c4, en fixant votre pion d5 comme première cible.",
-          "4": "Votre adversaire développe Nc3, en soutenant d5 et en regardant vos pions centraux.",
-          "6": "Votre adversaire échange en d5, en troquant le pion c contre votre pion central.",
-          "8": "Votre adversaire cloue votre cavalier avec Bg5. Ce clouage ne brise jamais d5 à lui tout seul.",
-          "10": "Votre adversaire soutient d4 avec e3, en gardant l’idée e4 en réserve.",
-          "12": "Votre adversaire développe Bd3, en visant votre aile roi et en gardant d4.",
-          "14": "Votre adversaire termine son développement avec Nf3, en gardant toujours le pion central supplémentaire.",
-          "16": "Votre adversaire roque. À partir d’ici, vos seules vraies ruptures sont e4 avec f3 et l’attaque minoritaire."
-        },
-        "2": {
-          "0": "Votre adversaire réclame d4 et offre le pion c4 pour éloigner votre pion d5.",
-          "2": "Votre adversaire avance c4, en fixant votre pion d5 comme première cible.",
-          "4": "Votre adversaire développe Nc3, en soutenant d5 et en regardant vos pions centraux.",
-          "6": "Votre adversaire échange en d5, en troquant le pion c contre votre pion central.",
-          "8": "Votre adversaire cloue votre cavalier avec Bg5. Ce clouage ne brise jamais d5 à lui tout seul.",
-          "10": "Votre adversaire soutient d4 avec e3, en gardant l’idée e4 en réserve.",
-          "12": "Votre adversaire développe Bd3, en visant votre aile roi et en gardant d4.",
-          "14": "Votre adversaire termine son développement avec Nf3, en gardant toujours le pion central supplémentaire.",
-          "16": "Votre adversaire roque. À partir d’ici, vos seules vraies ruptures sont e4 avec f3 et l’attaque minoritaire."
-        },
-        "3": {
-          "0": "Votre adversaire réclame d4 et offre le pion c4 pour éloigner votre pion d5.",
-          "2": "Votre adversaire avance c4, en fixant votre pion d5 comme première cible.",
-          "4": "Votre adversaire développe Nc3, en soutenant d5 et en regardant vos pions centraux.",
-          "6": "Votre adversaire échange en d5, en troquant le pion c contre votre pion central.",
-          "8": "Votre adversaire cloue votre cavalier avec Bg5. Ce clouage ne brise jamais d5 à lui tout seul.",
-          "10": "Votre adversaire soutient d4 avec e3, en gardant l’idée e4 en réserve.",
-          "12": "Votre adversaire développe Bd3, en visant votre aile roi et en gardant d4.",
-          "14": "Votre adversaire joue Qc2, en arrêtant …Bf5 et en préparant discrètement la structure minoritaire.",
-          "16": "Votre adversaire termine son développement avec Nf3, en gardant toujours le pion central supplémentaire.",
-          "18": "Votre adversaire roque. À partir d’ici, seules e4 et l’attaque minoritaire sont de vraies ruptures.",
-          "20": "Votre adversaire lance l’attaque minoritaire : Rab1 protège b4 pour que les pions puissent avancer.",
-          "22": "Votre adversaire joue a3, en préparant b4 sans d’abord suspendre le pion.",
-          "24": "Votre adversaire joue Rfe1, en gardant l’idée e4 vivante pendant que b4 se prépare."
-        },
-        "4": {
-          "0": "Votre adversaire réclame d4 et offre le pion c4 pour éloigner votre pion d5.",
-          "2": "Votre adversaire avance c4, en fixant votre pion d5 comme première cible.",
-          "4": "Votre adversaire développe Nc3, en soutenant d5 et en regardant vos pions centraux.",
-          "6": "Votre adversaire échange en d5, en troquant le pion c contre votre pion central.",
-          "8": "Votre adversaire cloue votre cavalier avec Bg5. Ce clouage ne brise jamais d5 à lui tout seul.",
-          "10": "Votre adversaire soutient d4 avec e3, en gardant l’idée e4 en réserve.",
-          "12": "Votre adversaire développe Bd3, en visant votre aile roi et en gardant d4.",
-          "14": "Votre adversaire joue Qc2, en arrêtant …Bf5 et en préparant discrètement la structure minoritaire.",
-          "16": "Votre adversaire termine son développement avec Nf3, en gardant toujours le pion central supplémentaire.",
-          "18": "Votre adversaire roque. À partir d’ici, seules e4 et l’attaque minoritaire sont de vraies ruptures.",
-          "20": "Votre adversaire lance l’attaque minoritaire : Rab1 protège b4 pour que les pions puissent avancer.",
-          "22": "Votre adversaire joue a3, en préparant b4 sans d’abord suspendre le pion.",
-          "24": "Votre adversaire joue Rfe1, en gardant l’idée e4 vivante pendant que b4 se prépare."
-        }
-      }
+ "lessons": {
+  "queens-gambit-declined-setup": {
+   "title": "L’Échange : avalez le centre, répondez à l’attaque minoritaire",
+   "intro": "Vous échangez c4 contre d5, puis vous défendez les pions jumeaux Carlsbad avec patience. Votre adversaire a le pion central de plus — vous avez la centralisation, les échanges et une réponse nette à l’attaque minoritaire.",
+   "steps": [
+    "Tabiya Carlsbad : c6/d5 contre c3/d4. Aucune rupture …e5 ni …c5 — centraliser, échanger, attendre.",
+    "Jouez la tabiya de l’Échange à la main. …c6 d’abord, puis centralisez et roquez.",
+    "Maintenant de mémoire. Même paire Carlsbad, même patience — sans flèches.",
+    "La tabiya de la Game 7 passe par Qc2 et …Nf8. Suivez l’antidote : …a5, …Bd6, puis …Bg4 avec tempo.",
+    "L’antidote minoritaire de mémoire. …a5 gagne de l’espace, …Bd6 centralise, …Bg4 frappe avec tempo.",
+    "Recette : centraliser, échanger, répondre à la minorité par …a5, …Fd6, …Fg4."
+   ],
+   "why": {},
+   "notes": {
+    "1": {
+     "1": "Réclamez d’abord d5. Ce pion est l’ancre de toute votre structure Carlsbad.",
+     "3": "Jouez …e6 pour ouvrir votre fou de f8 et solidifier le centre que vous venez de réclamer.",
+     "5": "Développez …Nf6. Vous préparez l’échange en d5 avec une reprise vers le centre au coup suivant.",
+     "7": "Reprenez vers le centre avec …exd5. Vos pions en c6 et d5 font désormais face à c3 et d4.",
+     "9": "Jouez …c6 avant tout le reste. Il soutient d5 et supprime pour l’instant toute idée de …Bf5.",
+     "11": "Développez le fou en e7. Il soutient vos plans …c5 et garde votre roi à l’abri.",
+     "13": "Amenez le cavalier de l’aile dame en d7, en regardant le centre et en libérant la case de votre fou de c8.",
+     "15": "Roquez maintenant. Votre roi est en sécurité avant que le centre ne s’ouvre davantage.",
+     "17": "Placez votre tour en e8. Centralisez toutes vos pièces et échangez quand vous le pouvez — cette patience est votre stratégie ici."
     },
-    "queens-gambit-declined-plans": {
-      "title": "Libérez vos fous : prise de Vienne, rupture Semi-Tarrasch, Tartakower",
-      "intro": "Trois façons de sortir de la passivité. Prenez c4 avant …c5 dans la Vienne, frappez …c5 aussitôt dans la Semi-Tarrasch, ou fianchettez d’abord puis étendez …c5 ensuite dans la Tartakower. Le moment de la prise est la leçon.",
-      "steps": [
-        "Ordre de Vienne : …Fb4, …dxc4 avant …c5, …Fd7, …h6 — pas de pion isolé en d5.",
-        "Jouez la Vienne du livre à la main : clouage …Bb4, blocage …Nc6, …dxc4 avant …c5, puis …Bd7 et …h6.",
-        "La Vienne de mémoire. Clouez d’abord, prenez c4 avant …c5, développez …Bd7, demandez avec …h6.",
-        "Construisez la Tartakower à la main : développez tout d’abord, puis …h6, …b6, …Bb7.",
-        "La Tartakower de mémoire. …Be7 et …O-O avant …b6 — l’ordre est tout ici pour vous.",
-        "Vienne d’abord, Tartakower ensuite — le développement avant les ruptures."
-      ],
-      "why": {},
-      "notes": {
-        "1": {
-          "1": "Réclamez d5. Dans la Vienne, vous l’échangerez bientôt — mais à votre moment, pas au sien.",
-          "3": "Jouez …e6, en ouvrant pour votre fou de f8 sa route vers b4.",
-          "5": "Développez d’abord …Nf6. Vous attendez Nf3 avant de clouer avec …Bb4.",
-          "7": "Clouez le cavalier avec …Bb4 — le coup caractéristique Ragozin/Vienne. Votre fou perturbe le développement fluide des Blancs.",
-          "9": "Bloquez l’échec avec …Nc6, en développant avec tempo et en gardant vos pions centraux.",
-          "11": "Prenez en c4 maintenant, avant tout …c5. Capturer d’abord évite un pion d5 isolé après cxd5.",
-          "13": "Développez …Bd7, le coup de Vienne du livre. Votre fou des cases claires prépare l’expansion …b5 et garde le centre.",
-          "15": "Demandez au fou où il va avec …h6. Après Bd2, votre plan est de vous étendre …b5 avec tempo."
-        },
-        "2": {
-          "1": "Réclamez d5. Dans la Vienne, vous l’échangerez bientôt — mais à votre moment, pas au sien.",
-          "3": "Jouez …e6, en ouvrant pour votre fou de f8 sa route vers b4.",
-          "5": "Développez d’abord …Nf6. Vous attendez Nf3 avant de clouer avec …Bb4.",
-          "7": "Clouez le cavalier avec …Bb4 — le coup caractéristique Ragozin/Vienne. Votre fou perturbe le développement fluide des Blancs.",
-          "9": "Bloquez l’échec avec …Nc6, en développant avec tempo et en gardant vos pions centraux.",
-          "11": "Prenez en c4 maintenant, avant tout …c5. Capturer d’abord évite un pion d5 isolé après cxd5.",
-          "13": "Développez …Bd7, le coup de Vienne du livre. Votre fou des cases claires prépare l’expansion …b5 et garde le centre.",
-          "15": "Demandez au fou où il va avec …h6. Après Bd2, votre plan est de vous étendre …b5 avec tempo."
-        },
-        "3": {
-          "1": "Réclamez d5. Dans la Tartakower, vous gardez ce pion comme gardien pendant que vos fous sortent.",
-          "3": "Jouez …e6, en libérant le fou de f8. Le développement passe avant tout fianchetto ici.",
-          "5": "Développez …Nf6. Toutes vos pièces de l’aile roi sortent avant que vous touchiez à l’aile dame.",
-          "7": "Développez …Be7, en regardant h4 plus tard et en gardant prête la case de fuite de votre roi.",
-          "9": "Roquez …O-O. Votre roi est en sécurité avant que vous ne posiez des questions au centre.",
-          "11": "Posez une question au fou avec …h6. S’il recule en h4, votre …b6 gagne un autre tempo de liberté.",
-          "13": "Préparez le fianchetto avec …b6. Votre fou de c8 a maintenant sa diagonale.",
-          "15": "Fianchettez …Bb7. Votre fou reste un gardien des cases claires derrière les pions jusqu’à ce que …c5 ou …dxc4 démantèle le centre."
-        },
-        "4": {
-          "1": "Réclamez d5. Dans la Tartakower, vous gardez ce pion comme gardien pendant que vos fous sortent.",
-          "3": "Jouez …e6, en libérant le fou de f8. Le développement passe avant tout fianchetto ici.",
-          "5": "Développez …Nf6. Toutes vos pièces de l’aile roi sortent avant que vous touchiez à l’aile dame.",
-          "7": "Développez …Be7, en regardant h4 plus tard et en gardant prête la case de fuite de votre roi.",
-          "9": "Roquez …O-O. Votre roi est en sécurité avant que vous ne posiez des questions au centre.",
-          "11": "Posez une question au fou avec …h6. S’il recule en h4, votre …b6 gagne un autre tempo de liberté.",
-          "13": "Préparez le fianchetto avec …b6. Votre fou de c8 a maintenant sa diagonale.",
-          "15": "Fianchettez …Bb7. Votre fou reste un gardien des cases claires derrière les pions jusqu’à ce que …c5 ou …dxc4 démantèle le centre."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Votre adversaire réclame d4 et offre c4 pour démanteler votre centre.",
-          "2": "Votre adversaire avance c4, en invitant une prise avant …c5.",
-          "4": "Votre adversaire développe Nc3, en pressant d5 — exactement le cavalier que vous clouerez ensuite.",
-          "6": "Votre adversaire développe Nf3, le coup qui vous permet de clouer avec …Bb4.",
-          "8": "Votre adversaire fait échec avec Qa4+, en essayant de forcer …Nc6 et de ralentir votre rupture …c5.",
-          "10": "Votre adversaire cloue votre cavalier avec Bg5, en espérant que …dxc4 ne vienne jamais proprement.",
-          "12": "Votre adversaire prend le centre avec e4, l’espace que la Vienne vous concède à l’aile dame.",
-          "14": "Votre adversaire défend le pion c4 avec Qc2, en regardant votre expansion à l’aile dame."
-        },
-        "2": {
-          "0": "Votre adversaire réclame d4 et offre c4 pour démanteler votre centre.",
-          "2": "Votre adversaire avance c4, en invitant une prise avant …c5.",
-          "4": "Votre adversaire développe Nc3, en pressant d5 — exactement le cavalier que vous clouerez ensuite.",
-          "6": "Votre adversaire développe Nf3, le coup qui vous permet de clouer avec …Bb4.",
-          "8": "Votre adversaire fait échec avec Qa4+, en essayant de forcer …Nc6 et de ralentir votre rupture …c5.",
-          "10": "Votre adversaire cloue votre cavalier avec Bg5, en espérant que …dxc4 ne vienne jamais proprement.",
-          "12": "Votre adversaire prend le centre avec e4, l’espace que la Vienne vous concède à l’aile dame.",
-          "14": "Votre adversaire défend le pion c4 avec Qc2, en regardant votre expansion à l’aile dame."
-        },
-        "3": {
-          "0": "Votre adversaire réclame d4 et offre c4 pour vous garder occupé au centre.",
-          "2": "Votre adversaire avance c4, en fixant d5 comme le pion que vous devez défendre.",
-          "4": "Votre adversaire développe Nc3, en pressant d5 avant que vous ne terminiez votre développement.",
-          "6": "Votre adversaire cloue votre cavalier avec Bg5. Vous répondez en développant calmement, sans précipiter le fianchetto.",
-          "8": "Votre adversaire soutient d4 avec e3, en gardant le centre fermé pour l’instant.",
-          "10": "Votre adversaire développe Nf3. Vous pouvez maintenant demander au fou de g5 où il veut aller.",
-          "12": "Votre adversaire recule Bh4. Le fou garde un œil sur e7 mais ne cloue plus rien.",
-          "14": "Votre adversaire développe Bd3, en visant votre aile roi pendant que vous terminez le fianchetto."
-        },
-        "4": {
-          "0": "Votre adversaire réclame d4 et offre c4 pour vous garder occupé au centre.",
-          "2": "Votre adversaire avance c4, en fixant d5 comme le pion que vous devez défendre.",
-          "4": "Votre adversaire développe Nc3, en pressant d5 avant que vous ne terminiez votre développement.",
-          "6": "Votre adversaire cloue votre cavalier avec Bg5. Vous répondez en développant calmement, sans précipiter le fianchetto.",
-          "8": "Votre adversaire soutient d4 avec e3, en gardant le centre fermé pour l’instant.",
-          "10": "Votre adversaire développe Nf3. Vous pouvez maintenant demander au fou de g5 où il veut aller.",
-          "12": "Votre adversaire recule Bh4. Le fou garde un œil sur e7 mais ne cloue plus rien.",
-          "14": "Votre adversaire développe Bd3, en visant votre aile roi pendant que vous terminez le fianchetto."
-        }
-      }
+    "2": {
+     "1": "Réclamez d’abord d5. Ce pion est l’ancre de toute votre structure Carlsbad.",
+     "3": "Jouez …e6 pour ouvrir votre fou de f8 et solidifier le centre que vous venez de réclamer.",
+     "5": "Développez …Nf6. Vous préparez l’échange en d5 avec une reprise vers le centre au coup suivant.",
+     "7": "Reprenez vers le centre avec …exd5. Vos pions en c6 et d5 font désormais face à c3 et d4.",
+     "9": "Jouez …c6 avant tout le reste. Il soutient d5 et supprime pour l’instant toute idée de …Bf5.",
+     "11": "Développez le fou en e7. Il soutient vos plans …c5 et garde votre roi à l’abri.",
+     "13": "Amenez le cavalier de l’aile dame en d7, en regardant le centre et en libérant la case de votre fou de c8.",
+     "15": "Roquez maintenant. Votre roi est en sécurité avant que le centre ne s’ouvre davantage.",
+     "17": "Placez votre tour en e8. Centralisez toutes vos pièces et échangez quand vous le pouvez — cette patience est votre stratégie ici."
     },
-    "queens-gambit-declined-traps": {
-      "title": "Pièges dans lesquels vous tombez : …Bf5 précoce et …Bb7 prématuré",
-      "intro": "Ces deux cadeaux sont à vous de refuser. Une ruée de fou perd un pion en b7 et d5 ; l’autre enferme votre propre fou avant que le centre ne s’ouvre. Apprenez les punitions maintenant, pour ne jamais les payer.",
-      "steps": [
-        "…Ff5 avant …c6 perd : Fxf6, puis Db3 frappe b7 et d5.",
-        "Plus sûr que …Ff5 : réponds à Dc2.",
-        "Développe d’abord : roque ensuite.",
-        "Roque d’abord : le centre tient, le fou vit."
-      ],
-      "why": {
-        "1": "…c6 d’abord ! Il soutient d5, alors …Ff5 peut attendre. Après Dc2, …Fd6 centralise, le centre intact.",
-        "2": "…Fe7 d’abord ! Développe, roque, et seulement alors …b6. Après cxd5 exd5 le centre reprend proprement — pas d’embuscade e4 !"
-      },
-      "notes": {},
-      "theirNotes": {}
+    "3": {
+     "1": "Réclamez d’abord d5. Ce pion est l’ancre de toute votre structure Carlsbad.",
+     "3": "Jouez …e6 pour ouvrir votre fou de f8 et solidifier le centre que vous venez de réclamer.",
+     "5": "Développez …Nf6. Vous préparez l’échange en d5 avec une reprise vers le centre au coup suivant.",
+     "7": "Reprenez vers le centre avec …exd5. Vos pions en c6 et d5 font désormais face à c3 et d4.",
+     "9": "Jouez …c6 avant tout le reste. Il soutient d5 et supprime pour l’instant toute idée de …Bf5.",
+     "11": "Amenez d’abord le cavalier de l’aile dame en d7, en regardant le centre et en libérant la diagonale de votre fou de c8.",
+     "13": "Développez le fou en e7. Il soutient votre centre et garde votre roi à l’abri.",
+     "15": "Roquez maintenant, avant que les pions minoritaires de votre adversaire ne commencent à avancer.",
+     "17": "Placez votre tour en e8. Centralisez toutes vos pièces et échangez quand vous le pouvez.",
+     "19": "Reculez …Nf8, le coup de tabiya de la Game 7. Votre cavalier libère d7 pour la route du fou des cases claires vers g4.",
+     "21": "Rencontrez Rab1 avec …a5. Vous gagnez de l’espace à l’aile dame et vous préparez le contre-jeu …b5 contre b4.",
+     "23": "Centralisez avec …Bd6. Votre fou regarde le centre et soutient votre contre-jeu à l’aile dame.",
+     "25": "Utilise le trou en g4 : …Fg4 ! frappe le cavalier f3 avec tempo."
+    },
+    "4": {
+     "1": "Réclamez d’abord d5. Ce pion est l’ancre de toute votre structure Carlsbad.",
+     "3": "Jouez …e6 pour ouvrir votre fou de f8 et solidifier le centre que vous venez de réclamer.",
+     "5": "Développez …Nf6. Vous préparez l’échange en d5 avec une reprise vers le centre au coup suivant.",
+     "7": "Reprenez vers le centre avec …exd5. Vos pions en c6 et d5 font désormais face à c3 et d4.",
+     "9": "Jouez …c6 avant tout le reste. Il soutient d5 et supprime pour l’instant toute idée de …Bf5.",
+     "11": "Amenez d’abord le cavalier de l’aile dame en d7, en regardant le centre et en libérant la diagonale de votre fou de c8.",
+     "13": "Développez le fou en e7. Il soutient votre centre et garde votre roi à l’abri.",
+     "15": "Roquez maintenant, avant que les pions minoritaires de votre adversaire ne commencent à avancer.",
+     "17": "Placez votre tour en e8. Centralisez toutes vos pièces et échangez quand vous le pouvez.",
+     "19": "Reculez …Nf8, le coup de tabiya de la Game 7. Votre cavalier libère d7 pour la route du fou des cases claires vers g4.",
+     "21": "Rencontrez Rab1 avec …a5. Vous gagnez de l’espace à l’aile dame et vous préparez le contre-jeu …b5 contre b4.",
+     "23": "Centralisez avec …Bd6. Votre fou regarde le centre et soutient votre contre-jeu à l’aile dame.",
+     "25": "Utilise le trou en g4 : …Fg4 ! frappe le cavalier f3 avec tempo."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "0": "Votre adversaire réclame d4 et offre le pion c4 pour éloigner votre pion d5.",
+     "2": "Votre adversaire avance c4, en fixant votre pion d5 comme première cible.",
+     "4": "Votre adversaire développe Nc3, en soutenant d5 et en regardant vos pions centraux.",
+     "6": "Votre adversaire échange en d5, en troquant le pion c contre votre pion central.",
+     "8": "Votre adversaire cloue votre cavalier avec Bg5. Ce clouage ne brise jamais d5 à lui tout seul.",
+     "10": "Votre adversaire soutient d4 avec e3, en gardant l’idée e4 en réserve.",
+     "12": "Votre adversaire développe Bd3, en visant votre aile roi et en gardant d4.",
+     "14": "Votre adversaire termine son développement avec Nf3, en gardant toujours le pion central supplémentaire.",
+     "16": "Votre adversaire roque. À partir d’ici, vos seules vraies ruptures sont e4 avec f3 et l’attaque minoritaire."
+    },
+    "2": {
+     "0": "Votre adversaire réclame d4 et offre le pion c4 pour éloigner votre pion d5.",
+     "2": "Votre adversaire avance c4, en fixant votre pion d5 comme première cible.",
+     "4": "Votre adversaire développe Nc3, en soutenant d5 et en regardant vos pions centraux.",
+     "6": "Votre adversaire échange en d5, en troquant le pion c contre votre pion central.",
+     "8": "Votre adversaire cloue votre cavalier avec Bg5. Ce clouage ne brise jamais d5 à lui tout seul.",
+     "10": "Votre adversaire soutient d4 avec e3, en gardant l’idée e4 en réserve.",
+     "12": "Votre adversaire développe Bd3, en visant votre aile roi et en gardant d4.",
+     "14": "Votre adversaire termine son développement avec Nf3, en gardant toujours le pion central supplémentaire.",
+     "16": "Votre adversaire roque. À partir d’ici, vos seules vraies ruptures sont e4 avec f3 et l’attaque minoritaire."
+    },
+    "3": {
+     "0": "Votre adversaire réclame d4 et offre le pion c4 pour éloigner votre pion d5.",
+     "2": "Votre adversaire avance c4, en fixant votre pion d5 comme première cible.",
+     "4": "Votre adversaire développe Nc3, en soutenant d5 et en regardant vos pions centraux.",
+     "6": "Votre adversaire échange en d5, en troquant le pion c contre votre pion central.",
+     "8": "Votre adversaire cloue votre cavalier avec Bg5. Ce clouage ne brise jamais d5 à lui tout seul.",
+     "10": "Votre adversaire soutient d4 avec e3, en gardant l’idée e4 en réserve.",
+     "12": "Votre adversaire développe Bd3, en visant votre aile roi et en gardant d4.",
+     "14": "Votre adversaire joue Qc2, en arrêtant …Bf5 et en préparant discrètement la structure minoritaire.",
+     "16": "Votre adversaire termine son développement avec Nf3, en gardant toujours le pion central supplémentaire.",
+     "18": "Votre adversaire roque. À partir d’ici, seules e4 et l’attaque minoritaire sont de vraies ruptures.",
+     "20": "Votre adversaire lance l’attaque minoritaire : Rab1 protège b4 pour que les pions puissent avancer.",
+     "22": "Votre adversaire joue a3, en préparant b4 sans d’abord suspendre le pion.",
+     "24": "Votre adversaire joue Rfe1, en gardant l’idée e4 vivante pendant que b4 se prépare."
+    },
+    "4": {
+     "0": "Votre adversaire réclame d4 et offre le pion c4 pour éloigner votre pion d5.",
+     "2": "Votre adversaire avance c4, en fixant votre pion d5 comme première cible.",
+     "4": "Votre adversaire développe Nc3, en soutenant d5 et en regardant vos pions centraux.",
+     "6": "Votre adversaire échange en d5, en troquant le pion c contre votre pion central.",
+     "8": "Votre adversaire cloue votre cavalier avec Bg5. Ce clouage ne brise jamais d5 à lui tout seul.",
+     "10": "Votre adversaire soutient d4 avec e3, en gardant l’idée e4 en réserve.",
+     "12": "Votre adversaire développe Bd3, en visant votre aile roi et en gardant d4.",
+     "14": "Votre adversaire joue Qc2, en arrêtant …Bf5 et en préparant discrètement la structure minoritaire.",
+     "16": "Votre adversaire termine son développement avec Nf3, en gardant toujours le pion central supplémentaire.",
+     "18": "Votre adversaire roque. À partir d’ici, seules e4 et l’attaque minoritaire sont de vraies ruptures.",
+     "20": "Votre adversaire lance l’attaque minoritaire : Rab1 protège b4 pour que les pions puissent avancer.",
+     "22": "Votre adversaire joue a3, en préparant b4 sans d’abord suspendre le pion.",
+     "24": "Votre adversaire joue Rfe1, en gardant l’idée e4 vivante pendant que b4 se prépare."
+    }
+   }
   },
-  "systems": {
-    "queens-gambit-declined": {
-      "name": "Gambit Dame refusé — eaux profondes",
-      "tagline": "Réponses à l’attaque minoritaire, prise de Vienne, rupture …c5"
+  "queens-gambit-declined-plans": {
+   "title": "Libérez vos fous : prise de Vienne, rupture Semi-Tarrasch, Tartakower",
+   "intro": "Trois façons de sortir de la passivité. Prenez c4 avant …c5 dans la Vienne, frappez …c5 aussitôt dans la Semi-Tarrasch, ou fianchettez d’abord puis étendez …c5 ensuite dans la Tartakower. Le moment de la prise est la leçon.",
+   "steps": [
+    "Ordre de Vienne : …Fb4, …dxc4 avant …c5, …Fd7, …h6 — pas de pion isolé en d5.",
+    "Jouez la Vienne du livre à la main : clouage …Bb4, blocage …Nc6, …dxc4 avant …c5, puis …Bd7 et …h6.",
+    "La Vienne de mémoire. Clouez d’abord, prenez c4 avant …c5, développez …Bd7, demandez avec …h6.",
+    "Construisez la Tartakower à la main : développez tout d’abord, puis …h6, …b6, …Bb7.",
+    "La Tartakower de mémoire. …Be7 et …O-O avant …b6 — l’ordre est tout ici pour vous.",
+    "Vienne d’abord, Tartakower ensuite — le développement avant les ruptures."
+   ],
+   "why": {},
+   "notes": {
+    "1": {
+     "1": "Réclamez d5. Dans la Vienne, vous l’échangerez bientôt — mais à votre moment, pas au sien.",
+     "3": "Jouez …e6, en ouvrant pour votre fou de f8 sa route vers b4.",
+     "5": "Développez d’abord …Nf6. Vous attendez Nf3 avant de clouer avec …Bb4.",
+     "7": "Clouez le cavalier avec …Bb4 — le coup caractéristique Ragozin/Vienne. Votre fou perturbe le développement fluide des Blancs.",
+     "9": "Bloquez l’échec avec …Nc6, en développant avec tempo et en gardant vos pions centraux.",
+     "11": "Prenez en c4 maintenant, avant tout …c5. Capturer d’abord évite un pion d5 isolé après cxd5.",
+     "13": "Développez …Bd7, le coup de Vienne du livre. Votre fou des cases claires prépare l’expansion …b5 et garde le centre.",
+     "15": "Demandez au fou où il va avec …h6. Après Bd2, votre plan est de vous étendre …b5 avec tempo."
+    },
+    "2": {
+     "1": "Réclamez d5. Dans la Vienne, vous l’échangerez bientôt — mais à votre moment, pas au sien.",
+     "3": "Jouez …e6, en ouvrant pour votre fou de f8 sa route vers b4.",
+     "5": "Développez d’abord …Nf6. Vous attendez Nf3 avant de clouer avec …Bb4.",
+     "7": "Clouez le cavalier avec …Bb4 — le coup caractéristique Ragozin/Vienne. Votre fou perturbe le développement fluide des Blancs.",
+     "9": "Bloquez l’échec avec …Nc6, en développant avec tempo et en gardant vos pions centraux.",
+     "11": "Prenez en c4 maintenant, avant tout …c5. Capturer d’abord évite un pion d5 isolé après cxd5.",
+     "13": "Développez …Bd7, le coup de Vienne du livre. Votre fou des cases claires prépare l’expansion …b5 et garde le centre.",
+     "15": "Demandez au fou où il va avec …h6. Après Bd2, votre plan est de vous étendre …b5 avec tempo."
+    },
+    "3": {
+     "1": "Réclamez d5. Dans la Tartakower, vous gardez ce pion comme gardien pendant que vos fous sortent.",
+     "3": "Jouez …e6, en libérant le fou de f8. Le développement passe avant tout fianchetto ici.",
+     "5": "Développez …Nf6. Toutes vos pièces de l’aile roi sortent avant que vous touchiez à l’aile dame.",
+     "7": "Développez …Be7, en regardant h4 plus tard et en gardant prête la case de fuite de votre roi.",
+     "9": "Roquez …O-O. Votre roi est en sécurité avant que vous ne posiez des questions au centre.",
+     "11": "Posez une question au fou avec …h6. S’il recule en h4, votre …b6 gagne un autre tempo de liberté.",
+     "13": "Préparez le fianchetto avec …b6. Votre fou de c8 a maintenant sa diagonale.",
+     "15": "Fianchettez …Bb7. Votre fou reste un gardien des cases claires derrière les pions jusqu’à ce que …c5 ou …dxc4 démantèle le centre."
+    },
+    "4": {
+     "1": "Réclamez d5. Dans la Tartakower, vous gardez ce pion comme gardien pendant que vos fous sortent.",
+     "3": "Jouez …e6, en libérant le fou de f8. Le développement passe avant tout fianchetto ici.",
+     "5": "Développez …Nf6. Toutes vos pièces de l’aile roi sortent avant que vous touchiez à l’aile dame.",
+     "7": "Développez …Be7, en regardant h4 plus tard et en gardant prête la case de fuite de votre roi.",
+     "9": "Roquez …O-O. Votre roi est en sécurité avant que vous ne posiez des questions au centre.",
+     "11": "Posez une question au fou avec …h6. S’il recule en h4, votre …b6 gagne un autre tempo de liberté.",
+     "13": "Préparez le fianchetto avec …b6. Votre fou de c8 a maintenant sa diagonale.",
+     "15": "Fianchettez …Bb7. Votre fou reste un gardien des cases claires derrière les pions jusqu’à ce que …c5 ou …dxc4 démantèle le centre."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "0": "Votre adversaire réclame d4 et offre c4 pour démanteler votre centre.",
+     "2": "Votre adversaire avance c4, en invitant une prise avant …c5.",
+     "4": "Votre adversaire développe Nc3, en pressant d5 — exactement le cavalier que vous clouerez ensuite.",
+     "6": "Votre adversaire développe Nf3, le coup qui vous permet de clouer avec …Bb4.",
+     "8": "Votre adversaire fait échec avec Qa4+, en essayant de forcer …Nc6 et de ralentir votre rupture …c5.",
+     "10": "Votre adversaire cloue votre cavalier avec Bg5, en espérant que …dxc4 ne vienne jamais proprement.",
+     "12": "Votre adversaire prend le centre avec e4, l’espace que la Vienne vous concède à l’aile dame.",
+     "14": "Votre adversaire défend le pion c4 avec Qc2, en regardant votre expansion à l’aile dame."
+    },
+    "2": {
+     "0": "Votre adversaire réclame d4 et offre c4 pour démanteler votre centre.",
+     "2": "Votre adversaire avance c4, en invitant une prise avant …c5.",
+     "4": "Votre adversaire développe Nc3, en pressant d5 — exactement le cavalier que vous clouerez ensuite.",
+     "6": "Votre adversaire développe Nf3, le coup qui vous permet de clouer avec …Bb4.",
+     "8": "Votre adversaire fait échec avec Qa4+, en essayant de forcer …Nc6 et de ralentir votre rupture …c5.",
+     "10": "Votre adversaire cloue votre cavalier avec Bg5, en espérant que …dxc4 ne vienne jamais proprement.",
+     "12": "Votre adversaire prend le centre avec e4, l’espace que la Vienne vous concède à l’aile dame.",
+     "14": "Votre adversaire défend le pion c4 avec Qc2, en regardant votre expansion à l’aile dame."
+    },
+    "3": {
+     "0": "Votre adversaire réclame d4 et offre c4 pour vous garder occupé au centre.",
+     "2": "Votre adversaire avance c4, en fixant d5 comme le pion que vous devez défendre.",
+     "4": "Votre adversaire développe Nc3, en pressant d5 avant que vous ne terminiez votre développement.",
+     "6": "Votre adversaire cloue votre cavalier avec Bg5. Vous répondez en développant calmement, sans précipiter le fianchetto.",
+     "8": "Votre adversaire soutient d4 avec e3, en gardant le centre fermé pour l’instant.",
+     "10": "Votre adversaire développe Nf3. Vous pouvez maintenant demander au fou de g5 où il veut aller.",
+     "12": "Votre adversaire recule Bh4. Le fou garde un œil sur e7 mais ne cloue plus rien.",
+     "14": "Votre adversaire développe Bd3, en visant votre aile roi pendant que vous terminez le fianchetto."
+    },
+    "4": {
+     "0": "Votre adversaire réclame d4 et offre c4 pour vous garder occupé au centre.",
+     "2": "Votre adversaire avance c4, en fixant d5 comme le pion que vous devez défendre.",
+     "4": "Votre adversaire développe Nc3, en pressant d5 avant que vous ne terminiez votre développement.",
+     "6": "Votre adversaire cloue votre cavalier avec Bg5. Vous répondez en développant calmement, sans précipiter le fianchetto.",
+     "8": "Votre adversaire soutient d4 avec e3, en gardant le centre fermé pour l’instant.",
+     "10": "Votre adversaire développe Nf3. Vous pouvez maintenant demander au fou de g5 où il veut aller.",
+     "12": "Votre adversaire recule Bh4. Le fou garde un œil sur e7 mais ne cloue plus rien.",
+     "14": "Votre adversaire développe Bd3, en visant votre aile roi pendant que vous terminez le fianchetto."
+    }
+   }
+  },
+  "queens-gambit-declined-traps": {
+   "title": "Pièges dans lesquels vous tombez : …Bf5 précoce et …Bb7 prématuré",
+   "intro": "Ces deux cadeaux sont à vous de refuser. Une ruée de fou perd un pion en b7 et d5 ; l’autre enferme votre propre fou avant que le centre ne s’ouvre. Apprenez les punitions maintenant, pour ne jamais les payer.",
+   "steps": [
+    "象过早出击会在兵支援到达前落败——先支援中路。",
+    "Plus sûr que …Ff5 : réponds à Dc2.",
+    "Développe d’abord : roque ensuite.",
+    "Roque d’abord : le centre tient, le fou vit."
+   ],
+   "why": {
+    "1": "…c6 d’abord ! Il soutient d5, alors …Ff5 peut attendre. Après Dc2, …Fd6 centralise, le centre intact.",
+    "2": "…Fe7 d’abord ! Développe, roque, et seulement alors …b6. Après cxd5 exd5 le centre reprend proprement — pas d’embuscade e4 !"
+   },
+   "notes": {},
+   "theirNotes": {}
   }
+ },
+ "systems": {
+  "queens-gambit-declined": {
+   "name": "Gambit Dame refusé — eaux profondes",
+   "tagline": "Réponses à l’attaque minoritaire, prise de Vienne, rupture …c5"
+  }
+ }
 }

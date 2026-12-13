@@ -1,304 +1,304 @@
 {
- "lessons": {
-  "traps-defences-sicilian-a": {
-   "title": "Le piège sibérien",
-   "intro": "Cinq pièges siciliens : mat sibérien, filets Smith-Morra, fourchette du Gambit Aile, poison Najdorf.",
-   "steps": [
-    "…Cd4 ! — après Cxd4, Qh2 mate ; le cavalier g4 couvre h2.",
-    "Les blancs ont joué le h3 automatique. Lancez le piège sibérien.",
-    "Qh2# — mat. Le cavalier g4 garde la case de mat."
-   ],
-   "why": {
-    "1": "Nd4! utilise la dame comme appât et comme arme à la fois. Après Nxd4, Qh2 est le mat : le cavalier sur g4 couvre le carré d'accouplement."
-   }
-  },
-  "traps-defences-sicilian-a-2": {
-   "title": "Le piège Magnus Smith",
-   "intro": "Cinq pièges siciliens : mat sibérien, filets Smith-Morra, fourchette du Gambit Aile, poison Najdorf.",
-   "steps": [
-    "Fxf7+ dévie le roi : Qxd8 gagne la dame pour un fou.",
-    "Les noirs ont saisi le e5 pion. Faites exploser le piège Magnus Smith.",
-    "Qxd8 — la dame tombe pour un fou. Un gain net."
-   ],
-   "why": {
-    "1": "Bxf7+! est une déviation, pas un sacrifice dame. Kxf7 perd la garde de d8, donc Qxd8 remporte la dame pour le fou."
-   }
-  },
-  "traps-defences-sicilian-a-3": {
-   "title": "Le piège Smith-Morra",
-   "intro": "Cinq pièges siciliens : mat sibérien, filets Smith-Morra, fourchette du Gambit Aile, poison Najdorf.",
-   "steps": [
-    "Après dxe5 la colonne d s’ouvre : Fxf7+ dévie, Qxd8 gagne.",
-    "Les noirs ont capturé le e5 pion empoisonné. Barrez f7.",
-    "Qxd8 — Fxf7 a traîné le roi loin de la défense de la dame."
-   ],
-   "why": {
-    "1": "Le fou est donné pour éloigner le roi de la défense de la dame. Une fois Kxf7 forcé, Qxd8 est une victoire nette."
-   }
-  },
-  "traps-defences-sicilian-a-4": {
-   "title": "La fourchette du Gambit Aile",
-   "intro": "Cinq pièges siciliens : mat sibérien, filets Smith-Morra, fourchette du Gambit Aile, poison Najdorf.",
-   "steps": [
-    "…Qe5+ met le roi en échec et vise la tour a1.",
-    "Blanc repris en b4. Ressortez le fourche Wing Gambit.",
-    "…Qxa1 — répondez d’abord à l’échec ; la tour tombe ensuite."
-   ],
-   "why": {
-    "1": "Qe5+! est une double attaque : le roi doit être sauvegardé en premier, donc la tour sur a1 est récupéré ensuite."
-   }
-  },
-  "traps-defences-sicilian-a-5": {
-   "title": "Le poison Najdorf",
-   "intro": "Cinq pièges siciliens : mat sibérien, filets Smith-Morra, fourchette du Gambit Aile, poison Najdorf.",
-   "steps": [
-    "…Qxa1+ gagne la tour : Tb1 d’abord, sinon la dame s’échappe libre.",
-    "Les blancs ont choisi le Be2 imprudent. Punir la saisie empoisonnée-pion.",
-    "…Qxa1+ — la tour tombe avec échec. b2 était empoisonné."
-   ],
-   "why": {
-    "1": "Qxa1+ remporte la tour avec échec. Les blancs devaient attaquer immédiatement la dame avec Rb1, et non se développer derrière."
-   }
-  },
-  "traps-defences-sicilian-b": {
-   "title": "Le piège du fou Dragon",
-   "intro": "Astuce du Dragon, fous libres et un clouage Kan : cinq pièges siciliens.",
-   "steps": [
-    "Fb5+ force le blocage : Qxg4 gagne le cavalier exposé.",
-    "Déclenche le piège du fou Dragon.",
-    "Qxg4 — changez de sujet avec échec ; le cavalier tombe."
-   ],
-   "why": {
-    "1": "Bb5+! change de sujet avec chèque. Lorsque le fou bloque en d7, Qxg4 remporte le cavalier qui pensait attaquer."
-   }
-  },
-  "traps-defences-sicilian-b-2": {
-   "title": "Le piège du fou Alapin",
-   "intro": "Astuce du Dragon, fous libres et un clouage Kan : cinq pièges siciliens.",
-   "steps": [
-    "…b5 bloque l’échec et protège c4 : …cxd3 gagne le fou.",
-    "Déclenche le piège du fou Alapin.",
-    "…cxd3 — le fou piégé tombe tout net."
-   ],
-   "why": {
-    "1": "...b5! est à la fois un bloc et un bouclier pour le pion. Une fois la dame retiré, ...cxd3 remporte carrément le fou."
-   }
-  },
-  "traps-defences-sicilian-b-3": {
-   "title": "Le piège du fou Grand Prix",
-   "intro": "Astuce du Dragon, fous libres et un clouage Kan : cinq pièges siciliens.",
-   "steps": [
-    "…Qa5+ est une double attaque : répondez à l’échec, Qxb5 gagne.",
-    "Déclenche le piège du fou Grand Prix.",
-    "…Qxb5 — le fou libre tombe après la réponse forcée."
-   ],
-   "why": {
-    "1": "Qa5+! est une double attaque. Les blancs doivent répondre au chèque, et Qxb5 retire alors le fou lâche."
-   }
-  },
-  "traps-defences-sicilian-b-4": {
-   "title": "Le piège du Dragon accéléré",
-   "intro": "Astuce du Dragon, fous libres et un clouage Kan : cinq pièges siciliens.",
-   "steps": [
-    "…Qb6 attaque b2 et e3 : f3 par habitude perd du matériel.",
-    "Déclenche le piège du Dragon accéléré.",
-    "…Qxe3+ — le fou tombe d’abord ; les dégâts queenside suivent."
-   ],
-   "why": {
-    "1": "Qb6! touche deux points lâches. Après Nxc6, Qxe3+ remporte le fou en premier et les dégâts sur l'aile-dame surviennent plus tard."
-   }
-  },
-  "traps-defences-sicilian-b-5": {
-   "title": "Le piège central Kan",
-   "intro": "Astuce du Dragon, fous libres et un clouage Kan : cinq pièges siciliens.",
-   "steps": [
-    "Le clouage en b4 rend e4 indéfendable : …d5 gagne le pion.",
-    "Déclenche le piège central Kan.",
-    "…dxe4 — le cavalier cloué ne peut reprendre. Pion gagné."
-   ],
-   "why": {
-    "1": "...d5! est la pause clé. Le c3 cavalier ne peut pas bouger à cause de l'épingle, donc les Noirs remportent proprement le pion central."
-   }
-  },
-  "traps-defences-french-caro": {
-   "title": "Le piège de la Française avancée",
-   "intro": "Française et Caro-Kann : dames libres, un cadeau grec, mat étouffé et les Deux Cavaliers.",
-   "steps": [
-    "Cxd4 d’abord : Fb5+ sépare dame et roi ; Qxd4 la gagne.",
-    "Déclenche le piège de la Française avancée.",
-    "Qxd4 — les Blancs possèdent la dame noire après la séquence d’échecs."
-   ],
-   "why": {
-    "1": "Supprimez d'abord le cavalier, puis utilisez Bb5+ pour forcer le roi à passer la vérification. Lorsque la fumée se dissipe, les Blancs possèdent la dame des Noirs."
-   }
-  },
-  "traps-defences-french-caro-2": {
-   "title": "Le piège de la Française classique",
-   "intro": "Française et Caro-Kann : dames libres, un cadeau grec, mat étouffé et les Deux Cavaliers.",
-   "steps": [
-    "Fxf6 retire le défenseur : Qe4 attaque h7 et a8 ensemble.",
-    "Déclenche le piège de la Française classique.",
-    "Qe4 — menace de mat en h7 plus la tour a8. On ne peut répondre aux deux."
-   ],
-   "why": {
-    "1": "Bxf6 élimine le défenseur, puis Qe4 menace le mat sur h7 et la tour sur a8. Les noirs ne peuvent pas répondre proprement aux deux attaques."
-   }
-  },
-  "traps-defences-french-caro-3": {
-   "title": "Le cadeau grec Tarrasch",
-   "intro": "Française et Caro-Kann : dames libres, un cadeau grec, mat étouffé et les Deux Cavaliers.",
-   "steps": [
-    "Fxh7+ traîne le roi dehors : Cg5+ commence la chasse au mat.",
-    "Noir roque par habitude. Printemps le cadeau grec Tarrasch.",
-    "Cg5+ — la chasse continue ; Qd3 vient ensuite."
-   ],
-   "why": {
-    "1": "Bxh7+! fait glisser le roi. Après Kxh7, Ng5+ commence la chasse à l'accouplement, suivi de Qd3 car la route habituelle de Qh5 est bloquée."
-   }
-  },
-  "traps-defences-french-caro-4": {
-   "title": "Mat étouffé Caro",
-   "intro": "Française et Caro-Kann : dames libres, un cadeau grec, mat étouffé et les Deux Cavaliers.",
-   "steps": [
-    "…Cgf6 bloque la dernière fuite : Cd6 mate, étouffé.",
-    "Les noirs ont développé le mauvais cavalier. Livrez le Caro-Kann étouffé mat.",
-    "Cd6# — pure étouffement. Les pièces noires enferment leur roi."
-   ],
-   "why": {
-    "1": "Nd6# est une pure suffocation : dame, fou, cavaliers et pions bloquent tous le roi, tandis que Qe2 fait de e7 un défenseur épinglé."
-   }
-  },
-  "traps-defences-french-caro-5": {
-   "title": "Le sacrifice des Deux Cavaliers",
-   "intro": "Française et Caro-Kann : dames libres, un cadeau grec, mat étouffé et les Deux Cavaliers.",
-   "steps": [
-    "Cxf7 ! expose le roi : Qxe6+, Qf7 mate.",
-    "Déclenche le sacrifice des Deux Cavaliers.",
-    "Qf7# — mat. Le fou h7 ne peut aider."
-   ],
-   "why": {
-    "1": "Nxf7! supprime l'abri du roi. Qxe6+ fait reculer le roi, et Qf7 est le mat car le h7 fou ne peut pas aider."
-   }
-  },
-  "traps-defences-caro-scandi": {
-   "title": "Le piège du fou avancé",
-   "intro": "Pièges Caro et Scandinaves : un fou chassé, un sacrifice en f7, des raids de dame.",
-   "steps": [
-    "h5 retire la dernière case au fou : fxe4 le récolte.",
-    "Les noirs ont choisi la routine e6. Déclenchez le piège Advance fou.",
-    "fxe4 — le fou est gagné. Les pions de flanc ont tissé le filet."
-   ],
-   "why": {
-    "1": "H5 ! supprime le dernier carré. Le fou ne peut revenir qu'en e4, où fxe4 le récupère et laisse aux Blancs une pièce d'avance."
-   }
-  },
-  "traps-defences-caro-scandi-2": {
-   "title": "Le piège f7 de la Fantaisie",
-   "intro": "Pièges Caro et Scandinaves : un fou chassé, un sacrifice en f7, des raids de dame.",
-   "steps": [
-    "Txf5 ! — exf5 abandonne f7 : Cxf7 fourche dame et tour.",
-    "Le noir s'est développé trop lentement. Lancez le piège Fantasy f7.",
-    "Cxf7 — fourché et défendu. Le matériel est regagné avec intérêts."
-   ],
-   "why": {
-    "1": "Rxf5! est un sacrifice d'échange avec un point concret : exf5 ouvre la voie à Nxf7, une fourche défendue qui récupère de la matière avec une position d'écrasement."
-   }
-  },
-  "traps-defences-caro-scandi-3": {
-   "title": "Mat étouffé Scandinave",
-   "intro": "Pièges Caro et Scandinaves : un fou chassé, un sacrifice en f7, des raids de dame.",
-   "steps": [
-    "Cb5 ! menace Cd6# : le cavalier d7 bloque le retour de la dame.",
-    "Le noir s'est développé dans la cage. Printemps les Scandinaves étouffés mat.",
-    "Cd6# — mat. Même Qd8 ne peut atteindre la case de mat."
-   ],
-   "why": {
-    "1": "Nb5! crée la menace décisive mat. Même après Qd8, le cavalier sur d7 bloque la dame, donc Nd6 est le mat."
-   }
-  },
-  "traps-defences-caro-scandi-4": {
-   "title": "Le raid de dame islandais",
-   "intro": "Pièges Caro et Scandinaves : un fou chassé, un sacrifice en f7, des raids de dame.",
-   "steps": [
-    "Fd2 bloque la défense de la dame : …Qxd4, puis …Qxf2 mate.",
-    "Déclenche le raid de dame islandais.",
-    "…Qxf2# — mat. Le roi est enfermé par ses propres pièces."
-   ],
-   "why": {
-    "1": "Qxd4! exploite le défenseur bloqué. Nf3 attaque la dame, mais Qxf2 est le mat car le roi n'a pas de route via son propre pièces."
-   }
-  },
-  "traps-defences-caro-scandi-5": {
-   "title": "Le piège de dame Scandinave",
-   "intro": "Pièges Caro et Scandinaves : un fou chassé, un sacrifice en f7, des raids de dame.",
-   "steps": [
-    "hxg4 ! attaque la dame : Qxh1 permet la cage avec Ce2.",
-    "Noir a essayé Qh5. Sortez le piège scandinave dame.",
-    "Ce2 — la cage se referme. Les Noirs jouent sans dame."
-   ],
-   "why": {
-    "1": "hxg4! ne sacrifie la tour qu'en apparence. Qxh1 est un essai pratique de Noir, mais Ne2 commence la cage et Noir joue effectivement sans dame."
-   }
-  },
-  "traps-defences-misc-e4": {
-   "title": "La contre-attaque des Quatre Pions",
-   "intro": "Défenses rares : centre Alekhine, clouage Pirc, filet Owen, échec Nimzowitsch, raid Moderne.",
-   "steps": [
-    "…Qh4+, …Qe4+ — les cases d’échec gagnent la tour h1.",
-    "Déclenche la contre-attaque des Quatre Pions.",
-    "…Qxh1 — la tour tombe après le double échec. Le centre s’effondre."
-   ],
-   "why": {
-    "1": "Qh4+! démarre la séquence. Après g3, Qe4+ est la double attaque qui remporte la tour et expose toute la position trop étendue."
-   }
-  },
-  "traps-defences-misc-e4-2": {
-   "title": "Le piège autrichien",
-   "intro": "Défenses rares : centre Alekhine, clouage Pirc, filet Owen, échec Nimzowitsch, raid Moderne.",
-   "steps": [
-    "…Cxc3 ! retire le défenseur : Qd3 forcé, …Fxc4 récolte.",
-    "Blanc roque dans la goupille. Lancez le piège central autrichien.",
-    "…Fxc4 — le fou exposé tombe. Un pion net gagné."
-   ],
-   "why": {
-    "1": "Nxc3! supprime le défenseur. La dame des Blancs doit résoudre l'attaque, et Bxc4 récupère la pièce exposé avec un pion et une position supplémentaires propres."
-   }
-  },
-  "traps-defences-misc-e4-3": {
-   "title": "La fin Owen",
-   "intro": "Défenses rares : centre Alekhine, clouage Pirc, filet Owen, échec Nimzowitsch, raid Moderne.",
-   "steps": [
-    "gxh7+ ! — Cxh5 bloque les fuites, Fg6 mate au centre.",
-    "Les noirs ont attaqué la dame trop tard. Finition étouffée de Spring Owen.",
-    "Fg6# — mat au milieu de l’échiquier."
-   ],
-   "why": {
-    "1": "gxh7+! garde l'initiative. Nxh5 bloque la fuite du roi, et Bg6 est le mat au milieu du plateau."
-   }
-  },
-  "traps-defences-misc-e4-4": {
-   "title": "Le zwischenzug de Nimzowitsch",
-   "intro": "Défenses rares : centre Alekhine, clouage Pirc, filet Owen, échec Nimzowitsch, raid Moderne.",
-   "steps": [
-    "Fb5+ ! est un échec intermédiaire : après c6, dxc6 déchire l’aile dame.",
-    "Les noirs ont saisi la dame. Ressortez le chèque intermédiaire Nimzowitsch.",
-    "dxc6 — le pion n’était jamais vraiment perdu. L’aile dame noire s’ouvre."
-   ],
-   "why": {
-    "1": "Bb5+! modifie l'ordre de déplacement. Après c6, dxc6 écrase ; Les noirs n'ont jamais le temps de profiter de la dame capturé."
-   }
-  },
-  "traps-defences-misc-e4-5": {
-   "title": "Le raid Moderne en f7",
-   "intro": "Défenses rares : centre Alekhine, clouage Pirc, filet Owen, échec Nimzowitsch, raid Moderne.",
-   "steps": [
-    "Fxf7+, Cg5+, Ce6 — le cavalier d7 bloque la défense de la dame.",
-    "Les noirs ont joué le passif Nd7. Lancez le piège F7 moderne.",
-    "Ce6 gagne la dame — le roi a été repoussé en e8."
-   ],
-   "why": {
-    "1": "Bxf7+! fait glisser le roi. Ng5+ le repousse, puis Ne6 remporte la dame car le d7 cavalier a bloqué sa défense."
-   }
+  "lessons": {
+    "traps-defences-sicilian-a": {
+      "title": "Le piège sibérien",
+      "intro": "Cinq pièges siciliens : mat sibérien, filets Smith-Morra, fourchette du Gambit Aile, poison Najdorf.",
+      "steps": [
+        "同时用后作诱饵和武器——马的吃子会允许在被守格子上将死。",
+        "Les blancs ont joué le h3 automatique. Lancez le piège sibérien.",
+        "Qh2# — mat. Le cavalier g4 garde la case de mat."
+      ],
+      "why": {
+        "1": "Nd4! utilise la dame comme appât et comme arme à la fois. Après Nxd4, Qh2 est le mat : le cavalier sur g4 couvre le carré d'accouplement."
+      }
+    },
+    "traps-defences-sicilian-a-2": {
+      "title": "Le piège Magnus Smith",
+      "intro": "Cinq pièges siciliens : mat sibérien, filets Smith-Morra, fourchette du Gambit Aile, poison Najdorf.",
+      "steps": [
+        "把王从后的守卫位置引走——后以象的价格掉落。",
+        "Les noirs ont saisi le e5 pion. Faites exploser le piège Magnus Smith.",
+        "Qxd8 — la dame tombe pour un fou. Un gain net."
+      ],
+      "why": {
+        "1": "Bxf7+! est une déviation, pas un sacrifice dame. Kxf7 perd la garde de d8, donc Qxd8 remporte la dame pour le fou."
+      }
+    },
+    "traps-defences-sicilian-a-3": {
+      "title": "Le piège Smith-Morra",
+      "intro": "Cinq pièges siciliens : mat sibérien, filets Smith-Morra, fourchette du Gambit Aile, poison Najdorf.",
+      "steps": [
+        "吃子打开纵列——把王引走，后就会掉。",
+        "黑方吃了毒兵——从王的弱格进攻。",
+        "Qxd8 — Fxf7 a traîné le roi loin de la défense de la dame."
+      ],
+      "why": {
+        "1": "Le fou est donné pour éloigner le roi de la défense de la dame. Une fois Kxf7 forcé, Qxd8 est une victoire nette."
+      }
+    },
+    "traps-defences-sicilian-a-4": {
+      "title": "La fourchette du Gambit Aile",
+      "intro": "Cinq pièges siciliens : mat sibérien, filets Smith-Morra, fourchette du Gambit Aile, poison Najdorf.",
+      "steps": [
+        "先将军，同一手瞄准角车。",
+        "Blanc repris en b4. Ressortez le fourche Wing Gambit.",
+        "…Qxa1 — répondez d’abord à l’échec ; la tour tombe ensuite."
+      ],
+      "why": {
+        "1": "Qe5+! est une double attaque : le roi doit être sauvegardé en premier, donc la tour sur a1 est récupéré ensuite."
+      }
+    },
+    "traps-defences-sicilian-a-5": {
+      "title": "Le poison Najdorf",
+      "intro": "Cinq pièges siciliens : mat sibérien, filets Smith-Morra, fourchette du Gambit Aile, poison Najdorf.",
+      "steps": [
+        "用将军吃车——必须立刻攻击，否则后免费逃走。",
+        "Les blancs ont choisi le Be2 imprudent. Punir la saisie empoisonnée-pion.",
+        "…Qxa1+ — la tour tombe avec échec. b2 était empoisonné."
+      ],
+      "why": {
+        "1": "Qxa1+ remporte la tour avec échec. Les blancs devaient attaquer immédiatement la dame avec Rb1, et non se développer derrière."
+      }
+    },
+    "traps-defences-sicilian-b": {
+      "title": "Le piège du fou Dragon",
+      "intro": "Astuce du Dragon, fous libres et un clouage Kan : cinq pièges siciliens.",
+      "steps": [
+        "用将军强迫阻挡——暴露的马接着就掉。",
+        "Déclenche le piège du fou Dragon.",
+        "Qxg4 — changez de sujet avec échec ; le cavalier tombe."
+      ],
+      "why": {
+        "1": "Bb5+! change de sujet avec chèque. Lorsque le fou bloque en d7, Qxg4 remporte le cavalier qui pensait attaquer."
+      }
+    },
+    "traps-defences-sicilian-b-2": {
+      "title": "Le piège du fou Alapin",
+      "intro": "Astuce du Dragon, fous libres et un clouage Kan : cinq pièges siciliens.",
+      "steps": [
+        "用一个同时保护后面兵的兵挡住将军——松动的象就掉了。",
+        "Déclenche le piège du fou Alapin.",
+        "…cxd3 — le fou piégé tombe tout net."
+      ],
+      "why": {
+        "1": "...b5! est à la fois un bloc et un bouclier pour le pion. Une fois la dame retiré, ...cxd3 remporte carrément le fou."
+      }
+    },
+    "traps-defences-sicilian-b-3": {
+      "title": "Le piège du fou Grand Prix",
+      "intro": "Astuce du Dragon, fous libres et un clouage Kan : cinq pièges siciliens.",
+      "steps": [
+        "将军也是双重攻击——挡住将军，松动的象就掉。",
+        "Déclenche le piège du fou Grand Prix.",
+        "…Qxb5 — le fou libre tombe après la réponse forcée."
+      ],
+      "why": {
+        "1": "Qa5+! est une double attaque. Les blancs doivent répondre au chèque, et Qxb5 retire alors le fou lâche."
+      }
+    },
+    "traps-defences-sicilian-b-4": {
+      "title": "Le piège du Dragon accéléré",
+      "intro": "Astuce du Dragon, fous libres et un clouage Kan : cinq pièges siciliens.",
+      "steps": [
+        "同时打两个松动点——习惯性的兵步会丢子。",
+        "Déclenche le piège du Dragon accéléré.",
+        "…Qxe3+ — le fou tombe d’abord ; les dégâts queenside suivent."
+      ],
+      "why": {
+        "1": "Qb6 ! attaque deux points faibles. La meilleure défense, Bb3, garde b7 et maintient l'équilibre — seule la prise Nxc6 perd : Qxe3+ gagne le fou d'abord, et les dégâts côté dame viennent ensuite."
+      }
+    },
+    "traps-defences-sicilian-b-5": {
+      "title": "Le piège central Kan",
+      "intro": "Astuce du Dragon, fous libres et un clouage Kan : cinq pièges siciliens.",
+      "steps": [
+        "Le clouage en b4 rend e4 indéfendable : …d5 gagne le pion.",
+        "Déclenche le piège central Kan.",
+        "…dxe4 — le cavalier cloué ne peut reprendre. Pion gagné."
+      ],
+      "why": {
+        "1": "...d5! est la pause clé. Le c3 cavalier ne peut pas bouger à cause de l'épingle, donc les Noirs remportent proprement le pion central."
+      }
+    },
+    "traps-defences-french-caro": {
+      "title": "Le piège de la Française avancée",
+      "intro": "Française et Caro-Kann : dames libres, un cadeau grec, mat étouffé et les Deux Cavaliers.",
+      "steps": [
+        "先除掉马，再用将军把后和王分开——后就掉。",
+        "Déclenche le piège de la Française avancée.",
+        "Qxd4 — les Blancs possèdent la dame noire après la séquence d’échecs."
+      ],
+      "why": {
+        "1": "Supprimez d'abord le cavalier, puis utilisez Bb5+ pour forcer le roi à passer la vérification. Lorsque la fumée se dissipe, les Blancs possèdent la dame des Noirs."
+      }
+    },
+    "traps-defences-french-caro-2": {
+      "title": "Le piège de la Française classique",
+      "intro": "Française et Caro-Kann : dames libres, un cadeau grec, mat étouffé et les Deux Cavaliers.",
+      "steps": [
+        "先除掉守卫者——后接着同时攻击两个松动点。",
+        "Déclenche le piège de la Française classique.",
+        "Qe4 — menace de mat en h7 plus la tour a8. On ne peut répondre aux deux."
+      ],
+      "why": {
+        "1": "Bxf6 élimine le défenseur, puis Qe4 menace le mat sur h7 et la tour sur a8. Les noirs ne peuvent pas répondre proprement aux deux attaques."
+      }
+    },
+    "traps-defences-french-caro-3": {
+      "title": "Le cadeau grec Tarrasch",
+      "intro": "Française et Caro-Kann : dames libres, un cadeau grec, mat étouffé et les Deux Cavaliers.",
+      "steps": [
+        "经典象献祭把王引出来——将军开启猎杀。",
+        "Noir roque par habitude. Printemps le cadeau grec Tarrasch.",
+        "Cg5+ — la chasse continue ; Qd3 vient ensuite."
+      ],
+      "why": {
+        "1": "Bxh7+! fait glisser le roi. Après Kxh7, Ng5+ commence la chasse à l'accouplement, suivi de Qd3 car la route habituelle de Qh5 est bloquée."
+      }
+    },
+    "traps-defences-french-caro-4": {
+      "title": "Mat étouffé Caro",
+      "intro": "Française et Caro-Kann : dames libres, un cadeau grec, mat étouffé et les Deux Cavaliers.",
+      "steps": [
+        "…Cgf6 bloque la dernière fuite : Cd6 mate, étouffé.",
+        "Les noirs ont développé le mauvais cavalier. Livrez le Caro-Kann étouffé mat.",
+        "Cd6# — pure étouffement. Les pièces noires enferment leur roi."
+      ],
+      "why": {
+        "1": "Nd6# est une pure suffocation : dame, fou, cavaliers et pions bloquent tous le roi, tandis que Qe2 fait de e7 un défenseur épinglé."
+      }
+    },
+    "traps-defences-french-caro-5": {
+      "title": "Le sacrifice des Deux Cavaliers",
+      "intro": "Française et Caro-Kann : dames libres, un cadeau grec, mat étouffé et les Deux Cavaliers.",
+      "steps": [
+        "马献祭暴露王——将军把他赶回死地。",
+        "Déclenche le sacrifice des Deux Cavaliers.",
+        "Qf7# — mat. Le fou h7 ne peut aider."
+      ],
+      "why": {
+        "1": "Nxf7! supprime l'abri du roi. Qxe6+ fait reculer le roi, et Qf7 est le mat car le h7 fou ne peut pas aider."
+      }
+    },
+    "traps-defences-caro-scandi": {
+      "title": "Le piège du fou avancé",
+      "intro": "Pièges Caro et Scandinaves : un fou chassé, un sacrifice en f7, des raids de dame.",
+      "steps": [
+        "用兵拿走象最后一个格子——它只能退到一个吃子上。",
+        "Les noirs ont choisi la routine e6. Déclenchez le piège Advance fou.",
+        "fxe4 — le fou est gagné. Les pions de flanc ont tissé le filet."
+      ],
+      "why": {
+        "1": "H5 ! supprime le dernier carré. Le fou ne peut revenir qu'en e4, où fxe4 le récupère et laisse aux Blancs une pièce d'avance."
+      }
+    },
+    "traps-defences-caro-scandi-2": {
+      "title": "Le piège f7 de la Fantaisie",
+      "intro": "Pièges Caro et Scandinaves : un fou chassé, un sacrifice en f7, des raids de dame.",
+      "steps": [
+        "交换献祭放弃弱点——马叉赢回材料。",
+        "Le noir s'est développé trop lentement. Lancez le piège Fantasy f7.",
+        "Cxf7 — fourché et défendu. Le matériel est regagné avec intérêts."
+      ],
+      "why": {
+        "1": "Rxf5! est un sacrifice d'échange avec un point concret : exf5 ouvre la voie à Nxf7, une fourche défendue qui récupère de la matière avec une position d'écrasement."
+      }
+    },
+    "traps-defences-caro-scandi-3": {
+      "title": "Mat étouffé Scandinave",
+      "intro": "Pièges Caro et Scandinaves : un fou chassé, un sacrifice en f7, des raids de dame.",
+      "steps": [
+        "制造后回不来阻止的杀招威胁——她自己的马堵住了门。",
+        "Le noir s'est développé dans la cage. Printemps les Scandinaves étouffés mat.",
+        "Cd6# — mat. Même Qd8 ne peut atteindre la case de mat."
+      ],
+      "why": {
+        "1": "Nb5! crée la menace décisive mat. Même après Qd8, le cavalier sur d7 bloque la dame, donc Nd6 est le mat."
+      }
+    },
+    "traps-defences-caro-scandi-4": {
+      "title": "Le raid de dame islandais",
+      "intro": "Pièges Caro et Scandinaves : un fou chassé, un sacrifice en f7, des raids de dame.",
+      "steps": [
+        "先堵住后的防守——中路倒下，接着就是杀招。",
+        "Déclenche le raid de dame islandais.",
+        "…Qxf2# — mat. Le roi est enfermé par ses propres pièces."
+      ],
+      "why": {
+        "1": "Qxd4! exploite le défenseur bloqué. Nf3 attaque la dame, mais Qxf2 est le mat car le roi n'a pas de route via son propre pièces."
+      }
+    },
+    "traps-defences-caro-scandi-5": {
+      "title": "Le piège de dame Scandinave",
+      "intro": "Pièges Caro et Scandinaves : un fou chassé, un sacrifice en f7, des raids de dame.",
+      "steps": [
+        "用兵攻击后——吃角车只会加速囚笼。",
+        "Noir a essayé Qh5. Sortez le piège scandinave dame.",
+        "Ce2 — la cage se referme. Les Noirs jouent sans dame."
+      ],
+      "why": {
+        "1": "hxg4! ne sacrifie la tour qu'en apparence. Qxh1 est un essai pratique de Noir, mais Ne2 commence la cage et Noir joue effectivement sans dame."
+      }
+    },
+    "traps-defences-misc-e4": {
+      "title": "La contre-attaque des Quatre Pions",
+      "intro": "Défenses rares : centre Alekhine, clouage Pirc, filet Owen, échec Nimzowitsch, raid Moderne.",
+      "steps": [
+        "将军格追赶王，并赢下角车。",
+        "Déclenche la contre-attaque des Quatre Pions.",
+        "…Qxh1 — la tour tombe après le double échec. Le centre s’effondre."
+      ],
+      "why": {
+        "1": "Qh4+! démarre la séquence. Après g3, Qe4+ est la double attaque qui remporte la tour et expose toute la position trop étendue."
+      }
+    },
+    "traps-defences-misc-e4-2": {
+      "title": "Le piège autrichien",
+      "intro": "Défenses rares : centre Alekhine, clouage Pirc, filet Owen, échec Nimzowitsch, raid Moderne.",
+      "steps": [
+        "先除掉守卫者——后必须解围，后面的松子就掉。",
+        "Blanc roque dans la goupille. Lancez le piège central autrichien.",
+        "…Fxc4 — le fou exposé tombe. Un pion net gagné."
+      ],
+      "why": {
+        "1": "Nxc3! supprime le défenseur. La dame des Blancs doit résoudre l'attaque, et Bxc4 récupère la pièce exposé avec un pion et une position supplémentaires propres."
+      }
+    },
+    "traps-defences-misc-e4-3": {
+      "title": "La fin Owen",
+      "intro": "Défenses rares : centre Alekhine, clouage Pirc, filet Owen, échec Nimzowitsch, raid Moderne.",
+      "steps": [
+        "兵将军保持主动——封住逃路，中央将死。",
+        "Les noirs ont attaqué la dame trop tard. Finition étouffée de Spring Owen.",
+        "Fg6# — mat au milieu de l’échiquier."
+      ],
+      "why": {
+        "1": "gxh7+! garde l'initiative. Nxh5 bloque la fuite du roi, et Bg6 est le mat au milieu du plateau."
+      }
+    },
+    "traps-defences-misc-e4-4": {
+      "title": "Le zwischenzug de Nimzowitsch",
+      "intro": "Défenses rares : centre Alekhine, clouage Pirc, filet Owen, échec Nimzowitsch, raid Moderne.",
+      "steps": [
+        "中间将军改变次序——兵回吃撕开后翼。",
+        "Les noirs ont saisi la dame. Ressortez le chèque intermédiaire Nimzowitsch.",
+        "dxc6 — le pion n’était jamais vraiment perdu. L’aile dame noire s’ouvre."
+      ],
+      "why": {
+        "1": "Bb5+! modifie l'ordre de déplacement. Après c6, dxc6 écrase ; Les noirs n'ont jamais le temps de profiter de la dame capturé."
+      }
+    },
+    "traps-defences-misc-e4-5": {
+      "title": "Le raid Moderne en f7",
+      "intro": "Défenses rares : centre Alekhine, clouage Pirc, filet Owen, échec Nimzowitsch, raid Moderne.",
+      "steps": [
+        "用将军把王引出来——他自己的马堵住了后的防守。",
+        "黑方在王前打得很被动——在弱格设陷阱。",
+        "Ce6 gagne la dame — le roi a été repoussé en e8."
+      ],
+      "why": {
+        "1": "Bxf7+! fait glisser le roi. Ng5+ le repousse, puis Ne6 remporte la dame car le d7 cavalier a bloqué sa défense."
+      }
+    }
   }
- }
 }

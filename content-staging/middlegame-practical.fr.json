@@ -1,124 +1,124 @@
 {
-  "lessons": {
-    "middlegame-practical-routine": {
-      "title": "Une routine pour chaque coup",
-      "intro": "La plupart des parties sous le niveau maître se jouent sur une menace manquée ou une gaffe en un coup. Une routine fixe, appliquée à chaque coup, attrape les deux : son coup, tes coups forcés, puis la vérification anti-gaffe.",
-      "steps": [
-        "Leur coup, vos échecs, vérification anti-gaffe.",
-        "Échec d'abord : fourche roi et dame.",
-        "Dame gagnée par échec — recapture après."
-      ],
-      "why": {
-        "1": "Ne6+ attaque roi et dame ; Kf7 forcé, Nxd4 gagne la dame. Échecs avant recaptures."
-      }
-    },
-    "middlegame-practical-plan": {
-      "title": "Plan : plusieurs coups d’affilée",
-      "intro": "Pas de plan ? Demande-toi : « Si je pouvais jouer trois coups d’affilée, comment materais-je ? » La réponse désigne la cible. Demande ensuite ce qui l’empêche, et attaque d’abord cette pièce.",
-      "steps": [
-        "Rêve le mat d'abord ; retire son défenseur.",
-        "Rêve Qg7 mat : ajoute un deuxième attaquant.",
-        "Défenseur surchargé — cavalier atterrit en f6."
-      ],
-      "why": {
-        "1": "Nh5 ajoute un deuxième attaquant en g7 ; seule parade Qf6 entre dans Nxf6+. Nf5 échoue sur exf5."
-      }
-    },
-    "middlegame-practical-castled-king": {
-      "title": "Attaquer le roi après le roque",
-      "intro": "Un roi rocké est en sécurité, pas intouchable. Prépare le levier, compte les attaquants, et sacrifie seulement ensuite. La même attaque gagne souvent du matériel même quand le mat est défendu.",
-      "steps": [
-        "Compte les attaquants en h7 avant le sacrifice.",
-        "Sacrifice en h7 : compte les attaquants d'abord.",
-        "Roi attiré dehors — l'attaque continue."
-      ],
-      "why": {
-        "1": "Bxh7+ attire le roi dehors ; Ng5+ et Qd3+ ajoutent des attaquants avec échec, Qg3 le garde exposé."
-      }
-    },
-    "middlegame-practical-opposite-castling": {
-      "title": "Courses avec roques opposés",
-      "intro": "Quand les rois rockent sur des ailes opposées, les avalanches de pions coûtent peu et le temps devient la monnaie. Le vainqueur est rarement le pion le plus avancé, mais le camp qui ouvre le premier une ligne vers le roi.",
-      "steps": [
-        "Les tempêtes de pions ouvrent des colonnes, pas des courses.",
-        "Levier d'abord : ouvre g3 avant l'entrée de la dame.",
-        "Colonne ouverte — la dame entre en sécurité."
-      ],
-      "why": {
-        "1": "h4 d'abord force la reprise fxg3 ; alors seulement Qxg3+ est sûre. hxg3 immédiat perd la dame sur fxg3."
-      }
-    },
-    "middlegame-practical-uncastled-king": {
-      "title": "Le roi bloqué au centre",
-      "intro": "Un roi non rocké est une cible temporaire. Ouvre le centre, utilise les échecs pour gagner du temps et frappe avant qu’un coup tranquille ne laisse le roi s’échapper.",
-      "steps": [
-        "Roi au centre : frappe avant le roque.",
-        "Sacrifice de tour : brise l'abri, échec d'abord.",
-        "Abri brisé — dame gagnée par des échecs."
-      ],
-      "why": {
-        "1": "Rxe4+ brise l'abri ; dxe4 Qxe4+ Qe3 dxe3 gagne la dame. Sauver les tours les perd toutes les deux lentement."
-      }
-    },
-    "middlegame-practical-defence": {
-      "title": "Défendre activement sous l’attaque",
-      "intro": "La défense passive tient rarement longtemps. Défie les pièces attaquantes, échange les bons attaquants et conserve assez d’activité pour créer du contre-jeu.",
-      "steps": [
-        "Défends en attaquant leur dame attaquante.",
-        "Attaque la dame d'abord, puis capture le fou.",
-        "Dame chassée — fou capturé en sécurité."
-      ],
-      "why": {
-        "1": "Nh4 attaque la dame, la forçant à quitter la ligne g6-g2 ; alors seulement Rxh3 retire le fou en sécurité."
-      }
-    },
-    "middlegame-practical-conversion": {
-      "title": "Convertir un avantage en victoire",
-      "intro": "Un avantage n’est pas un point au tableau. Convertis-le en quelque chose de permanent : matériel, finale gagnante, pion passé ou mat direct.",
-      "steps": [
-        "Échange le contre-jeu, garde ton atout.",
-        "Échange forcé, fou gagné : convertis maintenant.",
-        "Dames parties, fou gardé — conversion faite."
-      ],
-      "why": {
-        "1": "Qxb4 force Bxb4, Rxb4 reprend : dames parties, fou supplémentaire gardé. Reculer laisse les Noirs avec un pion de plus."
-      }
-    },
-    "middlegame-practical-opening-plans": {
-      "title": "Plans de milieu de partie par famille d’ouverture",
-      "intro": "Ne mémorise pas seulement les coups. Apprends la structure de pions créée par ton ouverture : ce qu’elle protège, quelle pièce est difficile à développer, et quel levier de pion change la position.",
-      "steps": [
-        "Familles de structures : base solide d'abord.",
-        "Base attaquée : renforce d4 d'abord.",
-        "Base renforcée — la structure reste solide."
-      ],
-      "why": {
-        "1": "c3 renforce d4, pyramide intacte, e4 encore possible plus tard. dxc5 libère le centre pour un développement facile."
-      }
-    },
-    "middlegame-practical-amateur-errors": {
-      "title": "Punir les erreurs typiques d’amateur",
-      "intro": "Les parties de club répètent les mêmes erreurs : prendre des pions avec la dame, sorties prématurées de la dame, dernière rangée sans air, et prise de matériel avec le roi exposé. Apprends la punition standard de chacune.",
-      "steps": [
-        "La gloutonnerie autorise des réponses forcées : punis-les.",
-        "Punis la gloutonnerie : double attaque maintenant.",
-        "Double attaque réussie — gloutonnerie punie."
-      ],
-      "why": {
-        "1": "Qg5 attaque le cavalier e5 et le pion g2 ensemble ; les Blancs ne peuvent pas tout sauver. La gloutonnerie a financé votre attaque."
-      }
-    },
-    "middlegame-practical-decisions": {
-      "title": "Décisions pratiques à l’échiquier",
-      "intro": "Les joueurs pratiques forts ne calculent pas tout. Ils repèrent le moment critique, comparent les menaces des deux camps et choisissent le coup qui garde le plus de pression avec le moins de risque.",
-      "steps": [
-        "Position critique : ajoute des attaquants, réfléchis là.",
-        "Épingle-les : ajoute un troisième attaquant en silence.",
-        "Troisième attaquant ajouté — la pièce épinglée tombe."
-      ],
-      "why": {
-        "1": "Rae8 ajoute un troisième attaquant sur le cavalier épinglé e3 ; les Blancs ne peuvent pas ajouter de défenseurs, Rxe3 le gagne."
-      }
-    }
+ "lessons": {
+  "middlegame-practical-routine": {
+   "title": "Une routine pour chaque coup",
+   "intro": "La plupart des parties sous le niveau maître se jouent sur une menace manquée ou une gaffe en un coup. Une routine fixe, appliquée à chaque coup, attrape les deux : son coup, tes coups forcés, puis la vérification anti-gaffe.",
+   "steps": [
+    "Leur coup, vos échecs, vérification anti-gaffe.",
+    "Échec d'abord : fourche roi et dame.",
+    "Dame gagnée par échec — recapture après."
+   ],
+   "why": {
+    "1": "Ne6+ attaque roi et dame ; Kf7 forcé, Nxd4 gagne la dame. Échecs avant recaptures."
+   }
+  },
+  "middlegame-practical-plan": {
+   "title": "Plan : plusieurs coups d’affilée",
+   "intro": "Pas de plan ? Demande-toi : « Si je pouvais jouer trois coups d’affilée, comment materais-je ? » La réponse désigne la cible. Demande ensuite ce qui l’empêche, et attaque d’abord cette pièce.",
+   "steps": [
+    "Rêve le mat d'abord ; retire son défenseur.",
+    "Rêve Qg7 mat : ajoute un deuxième attaquant.",
+    "Défenseur surchargé — cavalier atterrit en f6."
+   ],
+   "why": {
+    "1": "Nh5 ajoute un deuxième attaquant en g7 ; seule parade Qf6 entre dans Nxf6+. Nf5 échoue sur exf5."
+   }
+  },
+  "middlegame-practical-castled-king": {
+   "title": "Attaquer le roi après le roque",
+   "intro": "Un roi rocké est en sécurité, pas intouchable. Prépare le levier, compte les attaquants, et sacrifie seulement ensuite. La même attaque gagne souvent du matériel même quand le mat est défendu.",
+   "steps": [
+    "Compte les attaquants en h7 avant le sacrifice.",
+    "献祭前先数攻击王角的子——然后出手。",
+    "Roi attiré dehors — l'attaque continue."
+   ],
+   "why": {
+    "1": "Bxh7+ attire le roi dehors ; Ng5+ et Qd3+ ajoutent des attaquants avec échec, Qg3 le garde exposé."
+   }
+  },
+  "middlegame-practical-opposite-castling": {
+   "title": "Courses avec roques opposés",
+   "intro": "Quand les rois rockent sur des ailes opposées, les avalanches de pions coûtent peu et le temps devient la monnaie. Le vainqueur est rarement le pion le plus avancé, mais le camp qui ouvre le premier une ligne vers le roi.",
+   "steps": [
+    "Les tempêtes de pions ouvrent des colonnes, pas des courses.",
+    "Levier d'abord : ouvre g3 avant l'entrée de la dame.",
+    "Colonne ouverte — la dame entre en sécurité."
+   ],
+   "why": {
+    "1": "h4 d'abord force la reprise fxg3 ; alors seulement Qxg3+ est sûre. hxg3 immédiat perd la dame sur fxg3."
+   }
+  },
+  "middlegame-practical-uncastled-king": {
+   "title": "Le roi bloqué au centre",
+   "intro": "Un roi non rocké est une cible temporaire. Ouvre le centre, utilise les échecs pour gagner du temps et frappe avant qu’un coup tranquille ne laisse le roi s’échapper.",
+   "steps": [
+    "Roi au centre : frappe avant le roque.",
+    "Sacrifice de tour : brise l'abri, échec d'abord.",
+    "Abri brisé — dame gagnée par des échecs."
+   ],
+   "why": {
+    "1": "Rxe4+ brise l'abri ; dxe4 Qxe4+ Qe3 dxe3 gagne la dame. Sauver les tours les perd toutes les deux lentement."
+   }
+  },
+  "middlegame-practical-defence": {
+   "title": "Défendre activement sous l’attaque",
+   "intro": "La défense passive tient rarement longtemps. Défie les pièces attaquantes, échange les bons attaquants et conserve assez d’activité pour créer du contre-jeu.",
+   "steps": [
+    "Défends en attaquant leur dame attaquante.",
+    "Attaque la dame d'abord, puis capture le fou.",
+    "Dame chassée — fou capturé en sécurité."
+   ],
+   "why": {
+    "1": "Nh4 attaque la dame, la forçant à quitter la ligne g6-g2 ; alors seulement Rxh3 retire le fou en sécurité."
+   }
+  },
+  "middlegame-practical-conversion": {
+   "title": "Convertir un avantage en victoire",
+   "intro": "Un avantage n’est pas un point au tableau. Convertis-le en quelque chose de permanent : matériel, finale gagnante, pion passé ou mat direct.",
+   "steps": [
+    "Échange le contre-jeu, garde ton atout.",
+    "Échange forcé, fou gagné : convertis maintenant.",
+    "Dames parties, fou gardé — conversion faite."
+   ],
+   "why": {
+    "1": "Qxb4 force Bxb4, Rxb4 reprend : dames parties, fou supplémentaire gardé. Reculer laisse les Noirs avec un pion de plus."
+   }
+  },
+  "middlegame-practical-opening-plans": {
+   "title": "Plans de milieu de partie par famille d’ouverture",
+   "intro": "Ne mémorise pas seulement les coups. Apprends la structure de pions créée par ton ouverture : ce qu’elle protège, quelle pièce est difficile à développer, et quel levier de pion change la position.",
+   "steps": [
+    "Familles de structures : base solide d'abord.",
+    "Base attaquée : renforce d4 d'abord.",
+    "Base renforcée — la structure reste solide."
+   ],
+   "why": {
+    "1": "c3 renforce d4, pyramide intacte, e4 encore possible plus tard. dxc5 libère le centre pour un développement facile."
+   }
+  },
+  "middlegame-practical-amateur-errors": {
+   "title": "Punir les erreurs typiques d’amateur",
+   "intro": "Les parties de club répètent les mêmes erreurs : prendre des pions avec la dame, sorties prématurées de la dame, dernière rangée sans air, et prise de matériel avec le roi exposé. Apprends la punition standard de chacune.",
+   "steps": [
+    "La gloutonnerie autorise des réponses forcées : punis-les.",
+    "Punis la gloutonnerie : double attaque maintenant.",
+    "Double attaque réussie — gloutonnerie punie."
+   ],
+   "why": {
+    "1": "Qg5 attaque le cavalier e5 et le pion g2 ensemble ; les Blancs ne peuvent pas tout sauver. La gloutonnerie a financé votre attaque."
+   }
+  },
+  "middlegame-practical-decisions": {
+   "title": "Décisions pratiques à l’échiquier",
+   "intro": "Les joueurs pratiques forts ne calculent pas tout. Ils repèrent le moment critique, comparent les menaces des deux camps et choisissent le coup qui garde le plus de pression avec le moins de risque.",
+   "steps": [
+    "Position critique : ajoute des attaquants, réfléchis là.",
+    "Épingle-les : ajoute un troisième attaquant en silence.",
+    "Troisième attaquant ajouté — la pièce épinglée tombe."
+   ],
+   "why": {
+    "1": "Rae8 ajoute un troisième attaquant sur le cavalier épinglé e3 ; les Blancs ne peuvent pas ajouter de défenseurs, Rxe3 le gagne."
+   }
   }
+ }
 }

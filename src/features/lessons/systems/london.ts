@@ -175,7 +175,7 @@ export const LONDON: Lesson[] = [
         kind: 'puzzle',
         fen: E5_FIGHT,
           before: E5_FIGHT_LAST,
-        text: l('Claim e5 first — Black’s queen backs the break.', 'Ocupa e5 primero: la dama negra apoya la ruptura.'),
+        text: l('Claim the central square first — the queen backs the break behind it.', 'Reclama primero la casilla central: la dama apoya la ruptura detrás.'),
         moves: uci(E5_FIGHT, 'Ne5'),
         why: l(
           'Ne5 takes e5 before the pawn can. d4 and Bg3 defend it; f4 makes it a rock. …e5 now loses material.',
@@ -188,7 +188,7 @@ export const LONDON: Lesson[] = [
         kind: 'puzzle',
         fen: L1_E5_BREAK,
           before: L1_E5_BREAK_LAST,
-        text: l('Black tried …e5 unprepared. Collect the loose piece.', 'Las negras intentaron …e5 sin preparar. Recoge la pieza suelta.'),
+        text: l('Black tried the central break unprepared — collect the loose piece.', 'Negras intentó la ruptura central sin prepararla: cobra la pieza suelta.'),
         moves: uci(L1_E5_BREAK, 'dxe5 Bxe5 Nxe5 Ncxe5 Bxe5'),
         why: l(
           'dxe5! starts the sequence because e5 is mined. When the knight recaptures, Bxe5 is waiting: the London bishop on g3 was guarding the square all along.',
@@ -272,7 +272,7 @@ export const LONDON: Lesson[] = [
         kind: 'puzzle',
         fen: L2_A_FILE,
           before: L2_A_FILE_LAST,
-        text: l('…a6 protects the extra pawn. Cut b5, collect the rook.', '…a6 protege el peón extra. Corta en b5 y recoge la torre.'),
+        text: l('The extra pawn is protected — cut the defender off and collect the rook behind it.', 'El peón extra está protegido: corta al defensor y cobra la torre detrás de él.'),
         moves: uci(L2_A_FILE, 'axb5 axb5 Rxa8'),
         why: l(
           'axb5! forces the recapture, and the a-file opens straight onto the undeveloped rook. Rxa8 wins it because Black’s pieces cannot recapture on a8.',

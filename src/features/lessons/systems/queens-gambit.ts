@@ -228,7 +228,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
         kind: 'puzzle',
         fen: WAITING,
           before: WAITING_LAST,
-        text: l('Recover c4 cleanly.', 'Recupera c4 limpiamente.'),
+        text: l('Recover the pawn cleanly and keep development flowing.', 'Recupera el peón limpiamente y mantén el desarrollo.'),
         moves: uci(WAITING, 'Bxc4'),
         why: l(
           'Bxc4 restores material equality and keeps development flowing. Black’s point was tempo: your bishop moved twice, so next you must use your active pieces rather than drift.',
@@ -240,7 +240,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
         kind: 'puzzle',
         fen: QG_GREEDY,
           before: QG_GREEDY_LAST,
-        text: l('Punish the pawn-grab: a4!', 'Castiga la codicia: ¡a4!'),
+        text: l('Punish the pawn-grab by sawing at the pawn that protects it.', 'Castiga el robo de peón serrando el peón que lo protege.'),
         moves: uci(QG_GREEDY, 'a4'),
         why: l(
           'a4! saws at the pawn that protects c4. Black must weaken the queenside or hand the pawn back, which is why the gambit pawn is only a loan.',
@@ -301,7 +301,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
         kind: 'puzzle',
         fen: E5_BREAK,
           before: E5_BREAK_LAST,
-        text: l('Your centre is ready: strike with e5!', 'Tu centro está listo: ¡golpea con e5!'),
+        text: l('Your centre is ready — strike while the king still stands in the middle.', 'Tu centro está listo: golpea mientras el rey sigue en el centro.'),
         moves: uci(E5_BREAK, 'e5'),
         why: l(
           'e5 drives the f6-knight away before Black castles or strikes with ...c5. Opening the centre while the king sits on e8 makes every developed white piece stronger.',
@@ -314,7 +314,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
         kind: 'puzzle',
         fen: QG_MINORITY_A4,
           before: QG_MINORITY_A4_LAST,
-        text: l('Fix the target: a4 before b4.', 'Fija el objetivo: a4 antes que b4.'),
+        text: l('Fix the queenside target before the pawn contact — stop the break first.', 'Fija el objetivo de dama antes del contacto de peones: detén primero la ruptura.'),
         moves: uci(QG_MINORITY_A4, 'a4'),
         why: l(
           'a4! stops …b5 and prepares b4–b5 under your control. The minority attack succeeds because Black’s queenside is fixed before the pawn contact.',
@@ -352,8 +352,8 @@ export const QUEENS_GAMBIT: Lesson[] = [
         fen: ELEPHANT_SETUP,
           before: ELEPHANT_SETUP_LAST,
         text: l(
-          'The f6 pin can be a mirage: Nxd5 wins nothing — the queen is bait.',
-          'La clavada en f6 puede ser un espejismo: Cxd5 no gana nada; la dama es cebo.',
+          'The pin can be a mirage: the queen on the long diagonal is bait, not a prize.',
+          'La clavada puede ser un espejismo: la dama de la diagonal larga es cebo, no un premio.',
         ),
         arrows: [...arrows('threat', 'c3d5'), ...arrows('key', 'g5d8')],
         marks: marks('key', 'd5'),
@@ -387,7 +387,7 @@ export const QUEENS_GAMBIT: Lesson[] = [
         kind: 'puzzle',
         fen: ZIGZAG,
           before: ZIGZAG_LAST,
-        text: l('Zigzag: Qb3 hits both wings.', 'Zigzag: Db3 golpea ambos flancos.'),
+        text: l('Zigzag the queen to hit both soft points at once.', 'Haz zigzag con la dama para golpear ambos puntos débiles a la vez.'),
         moves: uci(ZIGZAG, 'Qb3'),
         why: l(
           'Qb3! hits b7 and f7 while the bishop is away from the queenside. Black cannot chase the queen and defend both soft points at once.',

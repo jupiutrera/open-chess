@@ -979,7 +979,19 @@
       "undo": "Take it back"
     },
     "reviewLast": "Review the last step",
-    "lockedHint": "Finish the road before this one to open it"
+    "lockedHint": "Finish the road before this one to open it",
+    "analyse": {
+      "run": "Analyse with Stockfish",
+      "thinking": "Analysing…",
+      "bestLine": "Engine best: {move} · {eval}",
+      "line": "Main line: {line}",
+      "yours": "Your move {move}: {eval}",
+      "solution": "Solution move {move}: {eval}",
+      "agrees": "Engine agrees: this move is as good as its best.",
+      "slight": "Engine rates it {delta} worse than the best move.",
+      "refuted": "Engine refutes it: {delta} worse than the best move.",
+      "failed": "Engine unavailable right now — try again."
+    }
   },
   "analysis": {
     "title": "Analysis board",

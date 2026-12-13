@@ -161,7 +161,7 @@ export const BEAT_PIRC: Lesson[] = [
       {
         kind: 'concept',
         fen: MAIN,
-        text: l("Black’s …e5 break has been met, and the centre is still yours.", "La ruptura …e5 negra ha sido enfrentada y el centro sigue siendo tuyo."),
+        text: l("Black's central break has been met, and the centre is still yours.", "La ruptura central de Negras ya fue respondida, y el centro sigue siendo tuyo."),
         arrows: [...arrows('plan', 'd4d5'), ...arrows('key', 'g2a8')],
         marks: [...marks('key', 'd5'), ...marks('weak', 'c6')],
       },

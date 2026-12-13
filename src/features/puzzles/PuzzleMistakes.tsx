@@ -9,7 +9,7 @@ import { usePuzzle } from './usePuzzle'
 import { PuzzleStatus } from './TrainerStatus'
 import { CompactNext, PuzzleActions, PuzzleBoard } from './PuzzleBoard'
 import { PuzzleWhyCard } from './PuzzleWhyCard'
-import { forToday, isGoodAlternative, mistakePuzzles, type ScheduledMistake } from './mistakes'
+import { forToday, isGoodAlternative, mistakePuzzles, verifyMistakePuzzles, type ScheduledMistake } from './mistakes'
 import { unlock } from '../achievements/achievements'
 
 /**
@@ -28,7 +28,7 @@ export default function PuzzleMistakes() {
   const recorded = useRef<string | null>(null)
 
   useEffect(() => {
-    void mistakePuzzles().then((items) => {
+    void mistakePuzzles().then(verifyMistakePuzzles).then((items) => {
       const today = items.filter(forToday)
       setAll(items)
       // nothing due: practising ahead beats an empty screen

@@ -1,211 +1,211 @@
 {
-  "lessons": {
-    "alekhine-setup": {
-      "title": "Construisez l’Alekhine dès le premier coup",
-      "intro": "Ne mémorisez pas un tour de cavalier : apprenez le marché. Vous laissez les Blancs construire un large centre, puis vous le sape avec …d6, …c6, …Fg7 et la rupture libératrice …c5.",
-      "steps": [
-        "Voici la coque Kengis, le cavalier est toujours en d5.",
-        "Jouez la ligne principale Kengis.",
-        "Maintenant de mémoire. Provoquez, sapiez, fianchettez, et laissez le cavalier.",
-        "Les Blancs choisissent 3.Cc3 et recapturent vers le centre avec.",
-        "La branche bxc3 de mémoire, …Cxc3.",
-        "Les Blancs recapturent avec dxc3.",
-        "Les Blancs recapturent en e5 avec le pion.",
-        "La Variante de la Chasse de mémoire.",
-        "Vous avez reconstruit l’Alekhine contre les ordres de coups importants."
-      ],
-      "notes": {
-        "1": {
-          "1": "Défiez e4 immédiatement. Vous invitez le pion à avancer au lieu de défendre passivement.",
-          "3": "Centralisez le cavalier quand il est botté. d5 est un poste fort, pas une retraite honteuse.",
-          "5": "Minez le coin immédiatement. Le pion e5 est de l’espace aujourd’hui et une cible demain.",
-          "7": "Échangez le pion avancé avant que les Blancs ne l’entourent de pièces.",
-          "9": "Choisissez le coup Kengis …g6.",
-          "11": "Soutenez d5 et préparez la rupture libératrice …c5. Ce petit coup de pion est la colonne vertébrale Kengis.",
-          "13": "Complétez le fianchetto. Le fou de g7 protège le roi et surveille les cases sombres centrales.",
-          "15": "Roquez avant d’ouvrir le centre. Le contre-jeu est le plus fort quand votre roi est déjà en sécurité.",
-          "17": "Développez le fou en e6 et défiez le fou actif des Blancs. Le cavalier en d5 attend toujours le bon moment."
-        },
-        "2": {
-          "1": "Défiez e4 immédiatement. Vous invitez le pion à avancer au lieu de défendre passivement.",
-          "3": "Centralisez le cavalier quand il est botté. d5 est un poste fort, pas une retraite honteuse.",
-          "5": "Minez le coin immédiatement. Le pion e5 est de l’espace aujourd’hui et une cible demain.",
-          "7": "Échangez le pion avancé avant que les Blancs ne l’entourent de pièces.",
-          "9": "Choisissez le coup Kengis …g6.",
-          "11": "Soutenez d5 et préparez la rupture libératrice …c5. Ce petit coup de pion est la colonne vertébrale Kengis.",
-          "13": "Complétez le fianchetto. Le fou de g7 protège le roi et surveille les cases sombres centrales.",
-          "15": "Roquez avant d’ouvrir le centre. Le contre-jeu est le plus fort quand votre roi est déjà en sécurité.",
-          "17": "Développez le fou en e6 et défiez le fou actif des Blancs. Le cavalier en d5 attend toujours le bon moment."
-        },
-        "3": {
-          "1": "Défiez e4 immédiatement ; ne craignez pas l’attaque directe du cavalier sur d5.",
-          "3": "Centralisez le cavalier et obligez les Blancs à prouver que l’attaque est utile.",
-          "5": "Échangez quand vous êtes défié. Doubler les pions c des Blancs est une réussite structurelle, pas une concession.",
-          "7": "Occupez le centre immédiatement avec …d5. La vitesse compte plus que préserver le cavalier.",
-          "9": "Frappez avec …c5 avant que les Blancs ne soutiennent le large centre. Attaquez à la fois d4 et les pions c doublés.",
-          "11": "Développez avec pression sur d4 au lieu de défendre passivement.",
-          "13": "Clouez le cavalier et ajoutez une autre question au centre des Blancs.",
-          "15": "Sécurisez la position du roi avec …e6 tout en gardant la tension centrale vivante."
-        },
-        "4": {
-          "1": "Défiez e4 immédiatement ; ne craignez pas l’attaque directe du cavalier sur d5.",
-          "3": "Centralisez le cavalier et obligez les Blancs à prouver que l’attaque est utile.",
-          "5": "Échangez quand vous êtes défié. Doubler les pions c des Blancs est une réussite structurelle, pas une concession.",
-          "7": "Occupez le centre immédiatement avec …d5. La vitesse compte plus que préserver le cavalier.",
-          "9": "Frappez avec …c5 avant que les Blancs ne soutiennent le large centre. Attaquez à la fois d4 et les pions c doublés.",
-          "11": "Développez avec pression sur d4 au lieu de défendre passivement.",
-          "13": "Clouez le cavalier et ajoutez une autre question au centre des Blancs.",
-          "15": "Sécurisez la position du roi avec …e6 tout en gardant la tension centrale vivante."
-        },
-        "5": {
-          "1": "Défiez e4 immédiatement ; la branche Cc3 directe commence de la même façon.",
-          "3": "Centralisez le cavalier et attendez que les Blancs choisissent la recapture.",
-          "5": "Échangez le cavalier. Vous gagnez du temps pour le centre pendant que la structure de pions des Blancs change de forme.",
-          "7": "Occupez le centre avec …d5 avant que la dame et les fous des Blancs ne se_coordonnent.",
-          "9": "Soutenez le centre et gardez les cases claires fermes avant de vous étendre.",
-          "11": "Développez le fou activement hors de la chaîne de pions.",
-          "13": "Construisez le mur …e6 seulement après que le fou s’est échappé.",
-          "15": "Utilisez …h6 pour donner de l’air au fou et ralentir la tempête de pions côté roi des Blancs.",
-          "17": "Activez la dame et lancez le contre-jeu à la dame pendant que les Blancs sont engagés long.",
-          "19": "Étendez-vous avec …b5. Ce n’est pas de la cupidité ; c’est la vague de pions préparée de type minoritaire.",
-          "21": "Ajoutez …c5 et ouvrez des lignes vers le roi des Blancs. L’occupation centrale devient une attaque à la dame."
-        },
-        "6": {
-          "1": "Défiez e4 immédiatement ; la même provocation s’applique avant que les Blancs ne choisissent la recapture.",
-          "3": "Centralisez le cavalier et obligez les Blancs à soutenir le pion avancé.",
-          "5": "Minez e5 immédiatement ; tout l’ordre des coups est construit autour de ce levier.",
-          "7": "Échangez le coin tout en invitant les Blancs à choisir l’apparence du centre.",
-          "9": "Passez à …Fg4 quand le pion recapture. Clouez le cavalier quiassistantenait le pion e5 lâche.",
-          "11": "Échangez le défenseur au lieu de reculer. La dame des Blancs doit quitter sa case idéale.",
-          "13": "Construisez le mur compact …e6 et gardez le pion e5 comme cible à long terme."
-        },
-        "7": {
-          "1": "Défiez e4 et invitez la poursuite. Chaque pas de pion en avant est une case laissée derrière.",
-          "3": "Centralisez le cavalier ; la première poursuite ne vous a pas nui.",
-          "5": "Reculez avec tempo et tentez le pion c un pas trop loin.",
-          "7": "Revenez en d5. Le cavalier a perdu du temps, mais les Blancs ont payé avec une chaîne de pions surétendue.",
-          "9": "Soutenez le cavalier et ouvrez le fou sombre avant de frapper la chaîne.",
-          "11": "Échangez quand le cavalier est défié ; les pions c doublés affaiblissent l’aile dame des Blancs.",
-          "13": "Attaquez le pion c avancé avec …b6. Le pion de poursuite devient la cible.",
-          "15": "Recapturez avec le pion a et ouvrez la colonne a tout en gardant une structure saine.",
-          "17": "Développez le fou en b7 et pointez-le vers le centre que les Blancs ont essayé de construire."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "0": "Les Blancs revendiquent le centre et ouvrent des lignes pour la dame et le fou ; votre cavalier commence la provocation.",
-          "2": "Les Blancs acceptent l’invitation et gagnent de l’espace, mais le pion en e5 devient une cible fixe.",
-          "4": "Les Blancs soutiennent le coin avec d4 et essaient de rendre la conquête d’espace permanente.",
-          "6": "Les Blancs développent et défendent e5, préparant à recapturer sans perdre le centre.",
-          "8": "Les Blancs recapturent vers le centre et postent un cavalier profondément chez vous.",
-          "10": "Les Blancs développent le fou activement et visent le cavalier, f7 et les cases claires centrales.",
-          "12": "Les Blancs roquent avant de décider comment protéger le cavalier avancé et les pions centraux.",
-          "14": "Les Blancs centralisent la tour et préparent à garder e5 défendu aussi longtemps que possible.",
-          "16": "Les Blancs reculent le fou plutôt que de l’échanger, préservant la pression sur les cases claires."
-        },
-        "2": {
-          "0": "Les Blancs revendiquent le centre et ouvrent des lignes pour la dame et le fou ; votre cavalier commence la provocation.",
-          "2": "Les Blancs acceptent l’invitation et gagnent de l’espace, mais le pion en e5 devient une cible fixe.",
-          "4": "Les Blancs soutiennent le coin avec d4 et essaient de rendre la conquête d’espace permanente.",
-          "6": "Les Blancs développent et défendent e5, préparant à recapturer sans perdre le centre.",
-          "8": "Les Blancs recapturent vers le centre et postent un cavalier profondément chez vous.",
-          "10": "Les Blancs développent le fou activement et visent le cavalier, f7 et les cases claires centrales.",
-          "12": "Les Blancs roquent avant de décider comment protéger le cavalier avancé et les pions centraux.",
-          "14": "Les Blancs centralisent la tour et préparent à garder e5 défendu aussi longtemps que possible.",
-          "16": "Les Blancs reculent le fou plutôt que de l’échanger, préservant la pression sur les cases claires."
-        },
-        "3": {
-          "0": "Les Blancs revendiquent le centre ; votre cavalier commence la provocation familière.",
-          "2": "Les Blancs gagnent de l’espace et s’attendent à ce que votre cavalier continue de courir.",
-          "4": "Les Blancs attaquent d5 directement et invitent l’échange qui définit cette branche.",
-          "6": "Les Blancs recapturent vers le centre, mais acceptent des pions c doublés et des faiblesses à la dame.",
-          "8": "Les Blancs reconstruisent le centre avec d4 et espèrent que la masse de pions vous restreigne.",
-          "10": "Les Blancs développent et protègent les cases centrales avant le roque.",
-          "12": "Les Blancs développent modestement et préparent à sécuriser le roi.",
-          "14": "Les Blancs roquent, mais les pions c3 et d4 ont encore besoin de la protection des pièces."
-        },
-        "4": {
-          "0": "Les Blancs revendiquent le centre ; votre cavalier commence la provocation familière.",
-          "2": "Les Blancs gagnent de l’espace et s’attendent à ce que votre cavalier continue de courir.",
-          "4": "Les Blancs attaquent d5 directement et invitent l’échange qui définit cette branche.",
-          "6": "Les Blancs recapturent vers le centre, mais acceptent des pions c doublés et des faiblesses à la dame.",
-          "8": "Les Blancs reconstruisent le centre avec d4 et espèrent que la masse de pions vous restreigne.",
-          "10": "Les Blancs développent et protègent les cases centrales avant le roque.",
-          "12": "Les Blancs développent modestement et préparent à sécuriser le roi.",
-          "14": "Les Blancs roquent, mais les pions c3 et d4 ont encore besoin de la protection des pièces."
-        },
-        "5": {
-          "0": "Les Blancs revendiquent le centre ; votre cavalier commence la provocation familière.",
-          "2": "Les Blancs gagnent de l’espace et s’attendent à ce que votre cavalier bouge encore.",
-          "4": "Les Blancs attaquent d5 directement, forçant l’échange que vous étiez déjà prêt à faire.",
-          "6": "Les Blancs recapturent avec le pion d, évitant les pions c doublés mais ouvrant un développement rapide pour les deux camps.",
-          "8": "Les Blancs centralisent la dame tôt et préparent le long roque.",
-          "10": "Les Blancs développent le fou activement et soutiennent la structure d’attaque.",
-          "12": "Les Blancs roquent long et annoncent une course : votre jeu à la dame doit être direct.",
-          "14": "Les Blancs centralisent la dame plus sûrement et gardent disponible la tempête de pions côté roi.",
-          "16": "Les Blancs poussent h4 et essaient de rendre votre position de roi sans fianchetto inconfortable.",
-          "18": "Les Blancs quittent la colonne c et admettent que votre expansion à la dame est dangereuse.",
-          "20": "Les Blancs développent le dernier cavalier, mais votre …c5 ouvre des lignes avant que l’attaque n’atterrisse."
-        },
-        "6": {
-          "0": "Les Blancs revendiquent le centre ; votre cavalier commence la provocation familière.",
-          "2": "Les Blancs gagnent de l’espace et s’attendent à ce que votre cavalier perde du temps.",
-          "4": "Les Blancs soutiennent e5 avec d4 et essaient de construire un large centre fixe.",
-          "6": "Les Blancs développent et préparent à recapturer en e5 avec le cavalier ou le pion.",
-          "8": "Les Blancs recapturent avec le pion, gardant les pièces à la maison mais laissant e5 exposé.",
-          "10": "Les Blancs questionnent le fou immédiatement, mais dépensent un tempo avant de développer.",
-          "12": "Les Blancs recapturent avec la dame et la centralisent tôt, acceptant une cible future."
-        },
-        "7": {
-          "0": "Les Blancs revendiquent le centre ; votre cavalier demande immédiatement une décision.",
-          "2": "Les Blancs poussent le cavalier et gagnent de l’espace, acceptant le marché Alekhine.",
-          "4": "Les Blancs commencent la Variante de la Chasse, utilisant le pion c comme bélier.",
-          "6": "Les Blancs chassent encore le cavalier et gagnent de l’espace à la dame, mais laissent des trous derrière.",
-          "8": "Les Blancs attaquent le cavalier une troisième fois et essaient de forcer une concession.",
-          "10": "Les Blancs construisent le centre avec d4 et espèrent que la chaîne c5-e5 vous entrave.",
-          "12": "Les Blancs recapturent vers le centre mais acceptent des pions c doublés et une aile dame fragile.",
-          "14": "Les Blancs échangent le pion surétendu avant qu’il ne devienne une faiblesse permanente.",
-          "16": "Les Blancs développent et protègent les cases centrales après l’échange structurel."
-        }
-      }
+ "lessons": {
+  "alekhine-setup": {
+   "title": "Construisez l’Alekhine dès le premier coup",
+   "intro": "Ne mémorisez pas un tour de cavalier : apprenez le marché. Vous laissez les Blancs construire un large centre, puis vous le sape avec …d6, …c6, …Fg7 et la rupture libératrice …c5.",
+   "steps": [
+    "Voici la coque Kengis, le cavalier est toujours en d5.",
+    "Jouez la ligne principale Kengis.",
+    "Maintenant de mémoire. Provoquez, sapiez, fianchettez, et laissez le cavalier.",
+    "Les Blancs choisissent 3.Cc3 et recapturent vers le centre avec.",
+    "La branche bxc3 de mémoire, …Cxc3.",
+    "Les Blancs recapturent avec dxc3.",
+    "Les Blancs recapturent en e5 avec le pion.",
+    "La Variante de la Chasse de mémoire.",
+    "Vous avez reconstruit l’Alekhine contre les ordres de coups importants."
+   ],
+   "notes": {
+    "1": {
+     "1": "Défiez e4 immédiatement. Vous invitez le pion à avancer au lieu de défendre passivement.",
+     "3": "Centralisez le cavalier quand il est botté. d5 est un poste fort, pas une retraite honteuse.",
+     "5": "Minez le coin immédiatement. Le pion e5 est de l’espace aujourd’hui et une cible demain.",
+     "7": "Échangez le pion avancé avant que les Blancs ne l’entourent de pièces.",
+     "9": "Choisissez le coup Kengis …g6.",
+     "11": "Soutenez d5 et préparez la rupture libératrice …c5. Ce petit coup de pion est la colonne vertébrale Kengis.",
+     "13": "Complétez le fianchetto. Le fou de g7 protège le roi et surveille les cases sombres centrales.",
+     "15": "Roquez avant d’ouvrir le centre. Le contre-jeu est le plus fort quand votre roi est déjà en sécurité.",
+     "17": "Développez le fou en e6 et défiez le fou actif des Blancs. Le cavalier en d5 attend toujours le bon moment."
     },
-    "alekhine-plans": {
-      "title": "La patience Kengis et la rupture c5",
-      "intro": "L’Alekhine n’est pas une défense passive. Apprenez pourquoi le cavalier peut rester en d5, quand vient …Cd7, comment …c5 libère la position, et pourquoi la recapture en e5 change votre ordre de coups.",
-      "steps": [
-        "Le marché d’ouverture est déjà visible, les Blancs possèdent plus d’espace.",
-        "Lancez la manœuvre Kengis du cavalier qui défie e5 sans.",
-        "Utilisez la rupture Kengis avant que la chaîne ne s’établisse.",
-        "Contre 4.Cc3, la synthèse cohérente est …Cxc3 suivi de …dxe5."
-      ],
-      "why": {
-        "1": "…Cd7 ! attaque le cavalier avancé. Quand il recule, …Cc7 garde l’autre cavalier souple et dégage les idées d5 ; les Noirs se réorganisent, ils ne fuient pas.",
-        "2": "…c5 ! frappe d4 immédiatement. La liquidation est bonne pour les Noirs : les dames sortent, le fou de g7 mange le cavalier e5 lâche, et l’espace des Blancs est devenu des cases faibles."
-      }
+    "2": {
+     "1": "Défiez e4 immédiatement. Vous invitez le pion à avancer au lieu de défendre passivement.",
+     "3": "Centralisez le cavalier quand il est botté. d5 est un poste fort, pas une retraite honteuse.",
+     "5": "Minez le coin immédiatement. Le pion e5 est de l’espace aujourd’hui et une cible demain.",
+     "7": "Échangez le pion avancé avant que les Blancs ne l’entourent de pièces.",
+     "9": "Choisissez le coup Kengis …g6.",
+     "11": "Soutenez d5 et préparez la rupture libératrice …c5. Ce petit coup de pion est la colonne vertébrale Kengis.",
+     "13": "Complétez le fianchetto. Le fou de g7 protège le roi et surveille les cases sombres centrales.",
+     "15": "Roquez avant d’ouvrir le centre. Le contre-jeu est le plus fort quand votre roi est déjà en sécurité.",
+     "17": "Développez le fou en e6 et défiez le fou actif des Blancs. Le cavalier en d5 attend toujours le bon moment."
     },
-    "alekhine-traps": {
-      "title": "Punissez les saisies cupides de pions",
-      "intro": "Les tactiques Alekhine punissent le prix de la cupidité : des dames qui raident avant le développement, des pions poussés au-delà du soutien, et des pièces traînées loin du fou qu’elles protégeaient.",
-      "steps": [
-        "La dame des Blancs a mangé b7 dans la ligne Kengis la plus tranchante.",
-        "Punissez le raid de la dame avec la séquence.",
-        "Le piège de la Chasse commence par la patience : …Fxc5 !",
-        "Utilisez le clouage et l’échec, puis centralisez la dame.",
-        "Même le Kengis tranquille a des tactiques.",
-        "Utilisez la déviation, traînez le pion b en c3.",
-        "…Cxc3 ! n’est pas un sacrifice aléatoire."
-      ],
-      "why": {
-        "1": "…Fxb7! prend la dame et se développe aussitôt. Après Fe2, …Fxg2! gagne encore du matériel pendant que le roi blanc reste déplacé.",
-        "3": "…Fxc3+ ! est le point de la déviation. Le roi blanc est forcé en f1, et …De7 ! centralise avec pression sur e5 et les cases sombres pendant que les Blancs restent désorganisés.",
-        "5": "…Cxc3 ! n’est pas un sacrifice aléatoire. Après bxc3, le fou c4 est lâche, …Fxc4 le gagne, et le …e5 ultérieur donne aux Noirs un élan central contre la structure endommagée des Blancs."
-      }
+    "3": {
+     "1": "Défiez e4 immédiatement ; ne craignez pas l’attaque directe du cavalier sur d5.",
+     "3": "Centralisez le cavalier et obligez les Blancs à prouver que l’attaque est utile.",
+     "5": "Échangez quand vous êtes défié. Doubler les pions c des Blancs est une réussite structurelle, pas une concession.",
+     "7": "Occupez le centre immédiatement avec …d5. La vitesse compte plus que préserver le cavalier.",
+     "9": "Frappez avec …c5 avant que les Blancs ne soutiennent le large centre. Attaquez à la fois d4 et les pions c doublés.",
+     "11": "Développez avec pression sur d4 au lieu de défendre passivement.",
+     "13": "Clouez le cavalier et ajoutez une autre question au centre des Blancs.",
+     "15": "Sécurisez la position du roi avec …e6 tout en gardant la tension centrale vivante."
+    },
+    "4": {
+     "1": "Défiez e4 immédiatement ; ne craignez pas l’attaque directe du cavalier sur d5.",
+     "3": "Centralisez le cavalier et obligez les Blancs à prouver que l’attaque est utile.",
+     "5": "Échangez quand vous êtes défié. Doubler les pions c des Blancs est une réussite structurelle, pas une concession.",
+     "7": "Occupez le centre immédiatement avec …d5. La vitesse compte plus que préserver le cavalier.",
+     "9": "Frappez avec …c5 avant que les Blancs ne soutiennent le large centre. Attaquez à la fois d4 et les pions c doublés.",
+     "11": "Développez avec pression sur d4 au lieu de défendre passivement.",
+     "13": "Clouez le cavalier et ajoutez une autre question au centre des Blancs.",
+     "15": "Sécurisez la position du roi avec …e6 tout en gardant la tension centrale vivante."
+    },
+    "5": {
+     "1": "Défiez e4 immédiatement ; la branche Cc3 directe commence de la même façon.",
+     "3": "Centralisez le cavalier et attendez que les Blancs choisissent la recapture.",
+     "5": "Échangez le cavalier. Vous gagnez du temps pour le centre pendant que la structure de pions des Blancs change de forme.",
+     "7": "Occupez le centre avec …d5 avant que la dame et les fous des Blancs ne se_coordonnent.",
+     "9": "Soutenez le centre et gardez les cases claires fermes avant de vous étendre.",
+     "11": "Développez le fou activement hors de la chaîne de pions.",
+     "13": "Construisez le mur …e6 seulement après que le fou s’est échappé.",
+     "15": "Utilisez …h6 pour donner de l’air au fou et ralentir la tempête de pions côté roi des Blancs.",
+     "17": "Activez la dame et lancez le contre-jeu à la dame pendant que les Blancs sont engagés long.",
+     "19": "Étendez-vous avec …b5. Ce n’est pas de la cupidité ; c’est la vague de pions préparée de type minoritaire.",
+     "21": "Ajoutez …c5 et ouvrez des lignes vers le roi des Blancs. L’occupation centrale devient une attaque à la dame."
+    },
+    "6": {
+     "1": "Défiez e4 immédiatement ; la même provocation s’applique avant que les Blancs ne choisissent la recapture.",
+     "3": "Centralisez le cavalier et obligez les Blancs à soutenir le pion avancé.",
+     "5": "Minez e5 immédiatement ; tout l’ordre des coups est construit autour de ce levier.",
+     "7": "Échangez le coin tout en invitant les Blancs à choisir l’apparence du centre.",
+     "9": "Passez à …Fg4 quand le pion recapture. Clouez le cavalier quiassistantenait le pion e5 lâche.",
+     "11": "Échangez le défenseur au lieu de reculer. La dame des Blancs doit quitter sa case idéale.",
+     "13": "Construisez le mur compact …e6 et gardez le pion e5 comme cible à long terme."
+    },
+    "7": {
+     "1": "Défiez e4 et invitez la poursuite. Chaque pas de pion en avant est une case laissée derrière.",
+     "3": "Centralisez le cavalier ; la première poursuite ne vous a pas nui.",
+     "5": "Reculez avec tempo et tentez le pion c un pas trop loin.",
+     "7": "Revenez en d5. Le cavalier a perdu du temps, mais les Blancs ont payé avec une chaîne de pions surétendue.",
+     "9": "Soutenez le cavalier et ouvrez le fou sombre avant de frapper la chaîne.",
+     "11": "Échangez quand le cavalier est défié ; les pions c doublés affaiblissent l’aile dame des Blancs.",
+     "13": "Attaquez le pion c avancé avec …b6. Le pion de poursuite devient la cible.",
+     "15": "Recapturez avec le pion a et ouvrez la colonne a tout en gardant une structure saine.",
+     "17": "Développez le fou en b7 et pointez-le vers le centre que les Blancs ont essayé de construire."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "0": "Les Blancs revendiquent le centre et ouvrent des lignes pour la dame et le fou ; votre cavalier commence la provocation.",
+     "2": "Les Blancs acceptent l’invitation et gagnent de l’espace, mais le pion en e5 devient une cible fixe.",
+     "4": "Les Blancs soutiennent le coin avec d4 et essaient de rendre la conquête d’espace permanente.",
+     "6": "Les Blancs développent et défendent e5, préparant à recapturer sans perdre le centre.",
+     "8": "Les Blancs recapturent vers le centre et postent un cavalier profondément chez vous.",
+     "10": "Les Blancs développent le fou activement et visent le cavalier, f7 et les cases claires centrales.",
+     "12": "Les Blancs roquent avant de décider comment protéger le cavalier avancé et les pions centraux.",
+     "14": "Les Blancs centralisent la tour et préparent à garder e5 défendu aussi longtemps que possible.",
+     "16": "Les Blancs reculent le fou plutôt que de l’échanger, préservant la pression sur les cases claires."
+    },
+    "2": {
+     "0": "Les Blancs revendiquent le centre et ouvrent des lignes pour la dame et le fou ; votre cavalier commence la provocation.",
+     "2": "Les Blancs acceptent l’invitation et gagnent de l’espace, mais le pion en e5 devient une cible fixe.",
+     "4": "Les Blancs soutiennent le coin avec d4 et essaient de rendre la conquête d’espace permanente.",
+     "6": "Les Blancs développent et défendent e5, préparant à recapturer sans perdre le centre.",
+     "8": "Les Blancs recapturent vers le centre et postent un cavalier profondément chez vous.",
+     "10": "Les Blancs développent le fou activement et visent le cavalier, f7 et les cases claires centrales.",
+     "12": "Les Blancs roquent avant de décider comment protéger le cavalier avancé et les pions centraux.",
+     "14": "Les Blancs centralisent la tour et préparent à garder e5 défendu aussi longtemps que possible.",
+     "16": "Les Blancs reculent le fou plutôt que de l’échanger, préservant la pression sur les cases claires."
+    },
+    "3": {
+     "0": "Les Blancs revendiquent le centre ; votre cavalier commence la provocation familière.",
+     "2": "Les Blancs gagnent de l’espace et s’attendent à ce que votre cavalier continue de courir.",
+     "4": "Les Blancs attaquent d5 directement et invitent l’échange qui définit cette branche.",
+     "6": "Les Blancs recapturent vers le centre, mais acceptent des pions c doublés et des faiblesses à la dame.",
+     "8": "Les Blancs reconstruisent le centre avec d4 et espèrent que la masse de pions vous restreigne.",
+     "10": "Les Blancs développent et protègent les cases centrales avant le roque.",
+     "12": "Les Blancs développent modestement et préparent à sécuriser le roi.",
+     "14": "Les Blancs roquent, mais les pions c3 et d4 ont encore besoin de la protection des pièces."
+    },
+    "4": {
+     "0": "Les Blancs revendiquent le centre ; votre cavalier commence la provocation familière.",
+     "2": "Les Blancs gagnent de l’espace et s’attendent à ce que votre cavalier continue de courir.",
+     "4": "Les Blancs attaquent d5 directement et invitent l’échange qui définit cette branche.",
+     "6": "Les Blancs recapturent vers le centre, mais acceptent des pions c doublés et des faiblesses à la dame.",
+     "8": "Les Blancs reconstruisent le centre avec d4 et espèrent que la masse de pions vous restreigne.",
+     "10": "Les Blancs développent et protègent les cases centrales avant le roque.",
+     "12": "Les Blancs développent modestement et préparent à sécuriser le roi.",
+     "14": "Les Blancs roquent, mais les pions c3 et d4 ont encore besoin de la protection des pièces."
+    },
+    "5": {
+     "0": "Les Blancs revendiquent le centre ; votre cavalier commence la provocation familière.",
+     "2": "Les Blancs gagnent de l’espace et s’attendent à ce que votre cavalier bouge encore.",
+     "4": "Les Blancs attaquent d5 directement, forçant l’échange que vous étiez déjà prêt à faire.",
+     "6": "Les Blancs recapturent avec le pion d, évitant les pions c doublés mais ouvrant un développement rapide pour les deux camps.",
+     "8": "Les Blancs centralisent la dame tôt et préparent le long roque.",
+     "10": "Les Blancs développent le fou activement et soutiennent la structure d’attaque.",
+     "12": "Les Blancs roquent long et annoncent une course : votre jeu à la dame doit être direct.",
+     "14": "Les Blancs centralisent la dame plus sûrement et gardent disponible la tempête de pions côté roi.",
+     "16": "Les Blancs poussent h4 et essaient de rendre votre position de roi sans fianchetto inconfortable.",
+     "18": "Les Blancs quittent la colonne c et admettent que votre expansion à la dame est dangereuse.",
+     "20": "Les Blancs développent le dernier cavalier, mais votre …c5 ouvre des lignes avant que l’attaque n’atterrisse."
+    },
+    "6": {
+     "0": "Les Blancs revendiquent le centre ; votre cavalier commence la provocation familière.",
+     "2": "Les Blancs gagnent de l’espace et s’attendent à ce que votre cavalier perde du temps.",
+     "4": "Les Blancs soutiennent e5 avec d4 et essaient de construire un large centre fixe.",
+     "6": "Les Blancs développent et préparent à recapturer en e5 avec le cavalier ou le pion.",
+     "8": "Les Blancs recapturent avec le pion, gardant les pièces à la maison mais laissant e5 exposé.",
+     "10": "Les Blancs questionnent le fou immédiatement, mais dépensent un tempo avant de développer.",
+     "12": "Les Blancs recapturent avec la dame et la centralisent tôt, acceptant une cible future."
+    },
+    "7": {
+     "0": "Les Blancs revendiquent le centre ; votre cavalier demande immédiatement une décision.",
+     "2": "Les Blancs poussent le cavalier et gagnent de l’espace, acceptant le marché Alekhine.",
+     "4": "Les Blancs commencent la Variante de la Chasse, utilisant le pion c comme bélier.",
+     "6": "Les Blancs chassent encore le cavalier et gagnent de l’espace à la dame, mais laissent des trous derrière.",
+     "8": "Les Blancs attaquent le cavalier une troisième fois et essaient de forcer une concession.",
+     "10": "Les Blancs construisent le centre avec d4 et espèrent que la chaîne c5-e5 vous entrave.",
+     "12": "Les Blancs recapturent vers le centre mais acceptent des pions c doublés et une aile dame fragile.",
+     "14": "Les Blancs échangent le pion surétendu avant qu’il ne devienne une faiblesse permanente.",
+     "16": "Les Blancs développent et protègent les cases centrales après l’échange structurel."
+    }
+   }
   },
-  "systems": {
-    "alekhine": {
-      "name": "Défense Alekhine",
-      "tagline": "Provoquez le coin e5, minez-le, contre-attaquez"
-    }
+  "alekhine-plans": {
+   "title": "La patience Kengis et la rupture c5",
+   "intro": "L’Alekhine n’est pas une défense passive. Apprenez pourquoi le cavalier peut rester en d5, quand vient …Cd7, comment …c5 libère la position, et pourquoi la recapture en e5 change votre ordre de coups.",
+   "steps": [
+    "Le marché d’ouverture est déjà visible, les Blancs possèdent plus d’espace.",
+    "Lancez la manœuvre Kengis du cavalier qui défie e5 sans.",
+    "Utilisez la rupture Kengis avant que la chaîne ne s’établisse.",
+    "Contre 4.Cc3, la synthèse cohérente est …Cxc3 suivi de …dxe5."
+   ],
+   "why": {
+    "1": "…Cd7 ! attaque le cavalier avancé. Quand il recule, …Cc7 garde l’autre cavalier souple et dégage les idées d5 ; les Noirs se réorganisent, ils ne fuient pas.",
+    "2": "…c5 ! frappe d4 immédiatement. La liquidation est bonne pour les Noirs : les dames sortent, le fou de g7 mange le cavalier e5 lâche, et l’espace des Blancs est devenu des cases faibles."
+   }
+  },
+  "alekhine-traps": {
+   "title": "Punissez les saisies cupides de pions",
+   "intro": "Les tactiques Alekhine punissent le prix de la cupidité : des dames qui raident avant le développement, des pions poussés au-delà du soutien, et des pièces traînées loin du fou qu’elles protégeaient.",
+   "steps": [
+    "La dame des Blancs a mangé b7 dans la ligne Kengis la plus tranchante.",
+    "Punissez le raid de la dame avec la séquence.",
+    "Le piège de la Chasse commence par la patience : …Fxc5 !",
+    "Utilisez le clouage et l’échec, puis centralisez la dame.",
+    "Même le Kengis tranquille a des tactiques.",
+    "利用引偏——把兵拖到你的子瞄准的格子上。",
+    "…Cxc3 ! n’est pas un sacrifice aléatoire."
+   ],
+   "why": {
+    "1": "…Fxb7! prend la dame et se développe aussitôt. Après Fe2, …Fxg2! gagne encore du matériel pendant que le roi blanc reste déplacé.",
+    "3": "…Fxc3+ ! est le point de la déviation. Le roi blanc est forcé en f1, et …De7 ! centralise avec pression sur e5 et les cases sombres pendant que les Blancs restent désorganisés.",
+    "5": "…Cxc3 ! n’est pas un sacrifice aléatoire. Après bxc3, le fou c4 est lâche, …Fxc4 le gagne, et le …e5 ultérieur donne aux Noirs un élan central contre la structure endommagée des Blancs."
+   }
   }
+ },
+ "systems": {
+  "alekhine": {
+   "name": "Défense Alekhine",
+   "tagline": "Provoquez le coin e5, minez-le, contre-attaquez"
+  }
+ }
 }

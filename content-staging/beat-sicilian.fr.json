@@ -1,184 +1,184 @@
 {
-  "lessons": {
-    "beat-sicilian-setup": {
-      "title": "Battez la Sicilienne : l'Alapin dès le premier coup",
-      "intro": "Un seul coup répond à toute la Sicilienne : 2.c3. Il soutient d4, répond à …cxd4 par cxd4 et contourne la théorie de la Sicilienne ouverte. Jouez les quatre réponses principales à la main, puis de mémoire.",
-      "steps": [
-        "Votre objectif, des pions en d4 et e4 (ou e5), un cavalier en c3.",
-        "Les Noirs frappent avec …d5.",
-        "La ligne principale …d5 de mémoire.",
-        "Les Noirs développent avec …Nf6.",
-        "La ligne …Nf6 de mémoire.",
-        "Les Noirs jouent …e6 et construisent un mur français.",
-        "Les Noirs développent avec …Nc6.",
-        "Quatre réponses, une idée, un centre complet, des pièces sur des cases actives.",
-        "Punissez l'absence du défenseur f7."
-      ],
-      "why": {
-        "8": "Qxf7 est mat : le fou en c4 couvre la diagonale et le cavalier en f6 a disparu. Le piège du cavalier errant est la victoire la plus rapide de l'Alapin."
-      },
-      "notes": {
-        "1": {
-          "0": "Prenez le centre ; la Sicilienne répondra sur l'aile.",
-          "2": "Le coup de l'Alapin : c3 soutient d4, donc …cxd4 est rencontré par cxd4.",
-          "4": "Échangez en d5 : la dame noire reprend et devient une cible pour Nc3.",
-          "6": "Construisez le grand centre ; le pion d4 est la base de tout.",
-          "8": "Développez et couvrez d4 ; le cavalier prépare aussi Nc3 avec tempo.",
-          "10": "Développez et préparez le roque ; Be2 casse aussi le clouage …Bg4.",
-          "12": "Reprenez : le pion d4 est isolé mais fort, et la colonne c s'ouvre.",
-          "14": "Le cavalier attaque la dame en d5 et soutient la poussée d4.",
-          "16": "Roquez : le roi quitte le centre avant que la position ne s'ouvre."
-        },
-        "2": {
-          "0": "Prenez le centre ; la Sicilienne répondra sur l'aile.",
-          "2": "Le coup de l'Alapin : c3 soutient d4, donc …cxd4 est rencontré par cxd4.",
-          "4": "Échange sur d5 : la dame noire reprend et devient une cible pour Nc3.",
-          "6": "Construisez le grand centre ; le pion d4 est la base de tout.",
-          "8": "Développez et couvrez d4 ; le cavalier prépare aussi Nc3 avec tempo.",
-          "10": "Développez et préparez le roque ; Be2 brise aussi le clouage …Bg4.",
-          "12": "Reprenez : le pion d4 est isolé mais fort, et la colonne c s'ouvre.",
-          "14": "Le cavalier attaque la dame sur d5 et soutient la percée d4.",
-          "16": "Roquez : le roi quitte le centre avant que la position ne s'ouvre."
-        },
-        "3": {
-          "0": "e4.",
-          "2": "c3 : l'Alapin, prêt à soutenir d4.",
-          "4": "Le pion chasse le cavalier f6 et retire f6/d6 aux Noirs.",
-          "6": "Construisez le centre ; le pion e5 est la tête de la chaîne.",
-          "8": "Développez et couvrez d4.",
-          "10": "Le fou vise f7 et soutient l'attaque.",
-          "12": "Le fou recule et garde la diagonale a2–g8.",
-          "14": "Prenez sur d6 : la structure noire est endommagée et la colonne e s'ouvre.",
-          "16": "Roquez et reliez les tours."
-        },
-        "4": {
-          "0": "e4.",
-          "2": "c3 : l'Alapin, prêt à soutenir d4.",
-          "4": "Le pion chasse le cavalier f6 et retire f6/d6 aux Noirs.",
-          "6": "Construisez le centre ; le pion e5 est la tête de la chaîne.",
-          "8": "Développez et couvrez d4.",
-          "10": "Le fou vise f7 et soutient l'attaque.",
-          "12": "Le fou recule et garde la diagonale a2–g8.",
-          "14": "Prenez sur d6 : la structure noire est endommagée et la colonne e s'ouvre.",
-          "16": "Roquez et reliez les tours."
-        },
-        "5": {
-          "0": "e4.",
-          "2": "c3 : l'Alapin.",
-          "4": "Construisez le centre ; …e6 des Noirs est un mur français.",
-          "6": "Prenez de l'espace et fixez la chaîne ; l'attaque viendra sur l'aile roi.",
-          "8": "Développez et couvrez d4.",
-          "10": "a3 retire b4 aux pièces noires et prépare b4.",
-          "12": "Le cavalier soutient le centre et se prépare à répondre à …c4."
-        },
-        "6": {
-          "0": "e4.",
-          "2": "c3.",
-          "4": "Construire le centre ; …Nc6 est la réponse de club la plus courante.",
-          "6": "Reprise : le centre complet est à vous.",
-          "8": "Chasser le cavalier et fixer la chaîne.",
-          "10": "Développer et soutenir le centre.",
-          "12": "Développer et couvrir d4.",
-          "14": "Le cavalier attaque le fou f5 et se prépare à l'échanger."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Les Noirs échangent un pion de flanc contre le centre — le marché de la Sicilienne.",
-          "3": "Les Noirs frappent le centre immédiatement, la réponse principale de l'Alapin.",
-          "5": "Les Noirs reprennent de la dame ; la dame est active mais exposée.",
-          "7": "Les Noirs développent et attaquent d4.",
-          "9": "Les Noirs clouent le cavalier f3 et font pression sur d4.",
-          "11": "Les Noirs échangent sur d4 pour ouvrir la colonne c et libérer la position.",
-          "13": "Les Noirs construisent un mur solide et préparent …Nf6.",
-          "15": "La dame noire quitte la colonne d et vise les idées a5–e1.",
-          "17": "Les Noirs développent et contestent e4."
-        },
-        "2": {
-          "1": "Les Noirs échangent un pion de flanc contre le centre — le marché de la Sicilienne.",
-          "3": "Les Noirs frappent le centre immédiatement, la réponse principale de l'Alapin.",
-          "5": "Les Noirs reprennent de la dame ; la dame est active mais exposée.",
-          "7": "Les Noirs développent et attaquent d4.",
-          "9": "Les Noirs clouent le cavalier f3 et font pression sur d4.",
-          "11": "Les Noirs échangent sur d4 pour ouvrir la colonne c et libérer la position.",
-          "13": "Les Noirs construisent un mur solide et préparent …Nf6.",
-          "15": "La dame noire quitte la colonne d et vise les idées a5–e1.",
-          "17": "Les Noirs développent et contestent e4."
-        },
-        "3": {
-          "1": "Les Noirs échangent un pion de flanc contre le centre.",
-          "3": "Les Noirs développent et attaquent e4, invitant e5 ou la défense.",
-          "5": "Les Noirs centralisent le cavalier, mais il devient une cible.",
-          "7": "Les Noirs échangent sur d4.",
-          "9": "Les Noirs développent et attaquent d4.",
-          "11": "Les Noirs attaquent le fou c4 et défendent d5.",
-          "13": "Les Noirs ripostent au centre.",
-          "15": "Les Noirs reprennent de la dame, en conservant le centre.",
-          "17": "Les Noirs développent et contestent le fou b3."
-        },
-        "4": {
-          "1": "Les Noirs échangent un pion de flanc contre le centre.",
-          "3": "Les Noirs développent et attaquent e4, invitant e5 ou une défense.",
-          "5": "Les Noirs centralisent le cavalier, mais il devient une cible.",
-          "7": "Les Noirs échangent sur d4.",
-          "9": "Les Noirs développent et attaquent d4.",
-          "11": "Les Noirs attaquent le fou c4 et défendent d5.",
-          "13": "Les Noirs ripostent au centre.",
-          "15": "Les Noirs reprennent de la dame, en conservant le centre.",
-          "17": "Les Noirs développent et contestent le fou b3."
-        },
-        "5": {
-          "1": "Les Noirs échangent un pion de flanc contre le centre.",
-          "3": "Les Noirs construisent le mur français et préparent …d5.",
-          "5": "Les Noirs revendiquent le centre.",
-          "7": "Les Noirs attaquent d4.",
-          "9": "Les Noirs font pression sur d4 et b2.",
-          "11": "Les Noirs gagnent de l'espace et fixent l'aile dame."
-        },
-        "6": {
-          "1": "Les Noirs échangent un pion de flanc contre le centre.",
-          "3": "Les Noirs développent et attaquent d4.",
-          "5": "Les Noirs échangent sur d4.",
-          "7": "Les Noirs frappent au centre.",
-          "9": "Les Noirs développent le fou activement.",
-          "11": "Les Noirs construisent le mur.",
-          "13": "Les Noirs développent et préparent …Ng6 ou …Nf5."
-        }
-      }
+ "lessons": {
+  "beat-sicilian-setup": {
+   "title": "Battez la Sicilienne : l'Alapin dès le premier coup",
+   "intro": "Un seul coup répond à toute la Sicilienne : 2.c3. Il soutient d4, répond à …cxd4 par cxd4 et contourne la théorie de la Sicilienne ouverte. Jouez les quatre réponses principales à la main, puis de mémoire.",
+   "steps": [
+    "Votre objectif, des pions en d4 et e4 (ou e5), un cavalier en c3.",
+    "Les Noirs frappent avec …d5.",
+    "La ligne principale …d5 de mémoire.",
+    "Les Noirs développent avec …Nf6.",
+    "La ligne …Nf6 de mémoire.",
+    "Les Noirs jouent …e6 et construisent un mur français.",
+    "Les Noirs développent avec …Nc6.",
+    "Quatre réponses, une idée, un centre complet, des pièces sur des cases actives.",
+    "惩罚王旁边缺失的守卫。"
+   ],
+   "why": {
+    "8": "Qxf7 est mat : le fou en c4 couvre la diagonale et le cavalier en f6 a disparu. Le piège du cavalier errant est la victoire la plus rapide de l'Alapin."
+   },
+   "notes": {
+    "1": {
+     "0": "Prenez le centre ; la Sicilienne répondra sur l'aile.",
+     "2": "Le coup de l'Alapin : c3 soutient d4, donc …cxd4 est rencontré par cxd4.",
+     "4": "Échangez en d5 : la dame noire reprend et devient une cible pour Nc3.",
+     "6": "Construisez le grand centre ; le pion d4 est la base de tout.",
+     "8": "Développez et couvrez d4 ; le cavalier prépare aussi Nc3 avec tempo.",
+     "10": "Développez et préparez le roque ; Be2 casse aussi le clouage …Bg4.",
+     "12": "Reprenez : le pion d4 est isolé mais fort, et la colonne c s'ouvre.",
+     "14": "Le cavalier attaque la dame en d5 et soutient la poussée d4.",
+     "16": "Roquez : le roi quitte le centre avant que la position ne s'ouvre."
     },
-    "beat-sicilian-1": {
-      "title": "Battre la Sicilienne : le centre et la percée d5",
-      "intro": "L'Alapin vous offre trois structures : un pion d isolé, une chaîne d'espace avec e5 et un mur de type français. Chacune a un plan. Apprenez à reconnaître la structure avant de jouer.",
-      "steps": [
-        "Structure un : le pion d isolé.",
-        "Trouvez le saut de cavalier qui l'attaque.",
-        "Structure trois : le mur français. …e6 et …d5 bloquent le fou c8."
-      ],
-      "why": {
-        "1": "Nh4 frappe le fou f5 et prépare son échange. Le fou doit bouger ou être échangé, et votre pion e5 maintient le centre fixe — le plan standard contre …Bf5."
-      }
+    "2": {
+     "0": "Prenez le centre ; la Sicilienne répondra sur l'aile.",
+     "2": "Le coup de l'Alapin : c3 soutient d4, donc …cxd4 est rencontré par cxd4.",
+     "4": "Échange sur d5 : la dame noire reprend et devient une cible pour Nc3.",
+     "6": "Construisez le grand centre ; le pion d4 est la base de tout.",
+     "8": "Développez et couvrez d4 ; le cavalier prépare aussi Nc3 avec tempo.",
+     "10": "Développez et préparez le roque ; Be2 brise aussi le clouage …Bg4.",
+     "12": "Reprenez : le pion d4 est isolé mais fort, et la colonne c s'ouvre.",
+     "14": "Le cavalier attaque la dame sur d5 et soutient la percée d4.",
+     "16": "Roquez : le roi quitte le centre avant que la position ne s'ouvre."
     },
-    "beat-sicilian-2": {
-      "title": "Battez la Sicilienne : pièges de dame et filets de mat",
-      "intro": "La Sicilienne est un pays de pièges. Les Noirs tendent le piège du fou …c4 et la chasse à la dame …Qa4+ ; vous tendez la fourchette Qa4+, le piège matériel Bb5+ et le mat du cavalier errant. Repérez, évitez, puis déclenchez.",
-      "steps": [
-        "Le …c4 noir frappe votre fou d3 et fixe l'aile dame.",
-        "Récupérez la pièce avec échec.",
-        "Ignorez-la : l'échec en b5 récupère tout.",
-        "Le cavalier errant a quitté f6. Donnez le mat.",
-        "Trois déclencheurs, une dame en d5 avec un cavalier en prise en c6."
-      ],
-      "why": {
-        "1": "Qa4+ donne échec au roi et attaque le cavalier en e4. Après le blocage forcé, Qxe4 gagne la pièce.",
-        "2": "Bb5+ force la dame à bloquer, Bxd7+ attire le roi à découvert, et Nxf7+ fait une fourchette roi et tour. La dame en d1 était un appât ; les échecs valent plus.",
-        "3": "Qxf7# : le fou en c4 couvre la fuite et f7 n'a aucun défenseur. Dans l'Alapin, un cavalier qui quitte f6 est une invitation au mat."
-      }
+    "3": {
+     "0": "e4.",
+     "2": "c3 : l'Alapin, prêt à soutenir d4.",
+     "4": "Le pion chasse le cavalier f6 et retire f6/d6 aux Noirs.",
+     "6": "Construisez le centre ; le pion e5 est la tête de la chaîne.",
+     "8": "Développez et couvrez d4.",
+     "10": "Le fou vise f7 et soutient l'attaque.",
+     "12": "Le fou recule et garde la diagonale a2–g8.",
+     "14": "Prenez sur d6 : la structure noire est endommagée et la colonne e s'ouvre.",
+     "16": "Roquez et reliez les tours."
+    },
+    "4": {
+     "0": "e4.",
+     "2": "c3 : l'Alapin, prêt à soutenir d4.",
+     "4": "Le pion chasse le cavalier f6 et retire f6/d6 aux Noirs.",
+     "6": "Construisez le centre ; le pion e5 est la tête de la chaîne.",
+     "8": "Développez et couvrez d4.",
+     "10": "Le fou vise f7 et soutient l'attaque.",
+     "12": "Le fou recule et garde la diagonale a2–g8.",
+     "14": "Prenez sur d6 : la structure noire est endommagée et la colonne e s'ouvre.",
+     "16": "Roquez et reliez les tours."
+    },
+    "5": {
+     "0": "e4.",
+     "2": "c3 : l'Alapin.",
+     "4": "Construisez le centre ; …e6 des Noirs est un mur français.",
+     "6": "Prenez de l'espace et fixez la chaîne ; l'attaque viendra sur l'aile roi.",
+     "8": "Développez et couvrez d4.",
+     "10": "a3 retire b4 aux pièces noires et prépare b4.",
+     "12": "Le cavalier soutient le centre et se prépare à répondre à …c4."
+    },
+    "6": {
+     "0": "e4.",
+     "2": "c3.",
+     "4": "Construire le centre ; …Nc6 est la réponse de club la plus courante.",
+     "6": "Reprise : le centre complet est à vous.",
+     "8": "Chasser le cavalier et fixer la chaîne.",
+     "10": "Développer et soutenir le centre.",
+     "12": "Développer et couvrir d4.",
+     "14": "Le cavalier attaque le fou f5 et se prépare à l'échanger."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "1": "Les Noirs échangent un pion de flanc contre le centre — le marché de la Sicilienne.",
+     "3": "Les Noirs frappent le centre immédiatement, la réponse principale de l'Alapin.",
+     "5": "Les Noirs reprennent de la dame ; la dame est active mais exposée.",
+     "7": "Les Noirs développent et attaquent d4.",
+     "9": "Les Noirs clouent le cavalier f3 et font pression sur d4.",
+     "11": "Les Noirs échangent sur d4 pour ouvrir la colonne c et libérer la position.",
+     "13": "Les Noirs construisent un mur solide et préparent …Nf6.",
+     "15": "La dame noire quitte la colonne d et vise les idées a5–e1.",
+     "17": "Les Noirs développent et contestent e4."
+    },
+    "2": {
+     "1": "Les Noirs échangent un pion de flanc contre le centre — le marché de la Sicilienne.",
+     "3": "Les Noirs frappent le centre immédiatement, la réponse principale de l'Alapin.",
+     "5": "Les Noirs reprennent de la dame ; la dame est active mais exposée.",
+     "7": "Les Noirs développent et attaquent d4.",
+     "9": "Les Noirs clouent le cavalier f3 et font pression sur d4.",
+     "11": "Les Noirs échangent sur d4 pour ouvrir la colonne c et libérer la position.",
+     "13": "Les Noirs construisent un mur solide et préparent …Nf6.",
+     "15": "La dame noire quitte la colonne d et vise les idées a5–e1.",
+     "17": "Les Noirs développent et contestent e4."
+    },
+    "3": {
+     "1": "Les Noirs échangent un pion de flanc contre le centre.",
+     "3": "Les Noirs développent et attaquent e4, invitant e5 ou la défense.",
+     "5": "Les Noirs centralisent le cavalier, mais il devient une cible.",
+     "7": "Les Noirs échangent sur d4.",
+     "9": "Les Noirs développent et attaquent d4.",
+     "11": "Les Noirs attaquent le fou c4 et défendent d5.",
+     "13": "Les Noirs ripostent au centre.",
+     "15": "Les Noirs reprennent de la dame, en conservant le centre.",
+     "17": "Les Noirs développent et contestent le fou b3."
+    },
+    "4": {
+     "1": "Les Noirs échangent un pion de flanc contre le centre.",
+     "3": "Les Noirs développent et attaquent e4, invitant e5 ou une défense.",
+     "5": "Les Noirs centralisent le cavalier, mais il devient une cible.",
+     "7": "Les Noirs échangent sur d4.",
+     "9": "Les Noirs développent et attaquent d4.",
+     "11": "Les Noirs attaquent le fou c4 et défendent d5.",
+     "13": "Les Noirs ripostent au centre.",
+     "15": "Les Noirs reprennent de la dame, en conservant le centre.",
+     "17": "Les Noirs développent et contestent le fou b3."
+    },
+    "5": {
+     "1": "Les Noirs échangent un pion de flanc contre le centre.",
+     "3": "Les Noirs construisent le mur français et préparent …d5.",
+     "5": "Les Noirs revendiquent le centre.",
+     "7": "Les Noirs attaquent d4.",
+     "9": "Les Noirs font pression sur d4 et b2.",
+     "11": "Les Noirs gagnent de l'espace et fixent l'aile dame."
+    },
+    "6": {
+     "1": "Les Noirs échangent un pion de flanc contre le centre.",
+     "3": "Les Noirs développent et attaquent d4.",
+     "5": "Les Noirs échangent sur d4.",
+     "7": "Les Noirs frappent au centre.",
+     "9": "Les Noirs développent le fou activement.",
+     "11": "Les Noirs construisent le mur.",
+     "13": "Les Noirs développent et préparent …Ng6 ou …Nf5."
+    }
+   }
   },
-  "systems": {
-    "beat-sicilian": {
-      "name": "Battez la Sicilienne",
-      "tagline": "L'Alapin : un coup, un centre complet, et les pièges viennent à vous"
-    }
+  "beat-sicilian-1": {
+   "title": "Battre la Sicilienne : le centre et la percée d5",
+   "intro": "L'Alapin vous offre trois structures : un pion d isolé, une chaîne d'espace avec e5 et un mur de type français. Chacune a un plan. Apprenez à reconnaître la structure avant de jouer.",
+   "steps": [
+    "Structure un : le pion d isolé.",
+    "Trouvez le saut de cavalier qui l'attaque.",
+    "Structure trois : le mur français. …e6 et …d5 bloquent le fou c8."
+   ],
+   "why": {
+    "1": "Nh4 frappe le fou f5 et prépare son échange. Le fou doit bouger ou être échangé, et votre pion e5 maintient le centre fixe — le plan standard contre …Bf5."
+   }
+  },
+  "beat-sicilian-2": {
+   "title": "Battez la Sicilienne : pièges de dame et filets de mat",
+   "intro": "La Sicilienne est un pays de pièges. Les Noirs tendent le piège du fou …c4 et la chasse à la dame …Qa4+ ; vous tendez la fourchette Qa4+, le piège matériel Bb5+ et le mat du cavalier errant. Repérez, évitez, puis déclenchez.",
+   "steps": [
+    "Le …c4 noir frappe votre fou d3 et fixe l'aile dame.",
+    "Récupérez la pièce avec échec.",
+    "别管后翼那一击——将军把一切赢回来。",
+    "Le cavalier errant a quitté f6. Donnez le mat.",
+    "Trois déclencheurs, une dame en d5 avec un cavalier en prise en c6."
+   ],
+   "why": {
+    "1": "Qa4+ donne échec au roi et attaque le cavalier en e4. Après le blocage forcé, Qxe4 gagne la pièce.",
+    "2": "Bb5+ force la dame à bloquer, Bxd7+ attire le roi à découvert, et Nxf7+ fait une fourchette roi et tour. La dame en d1 était un appât ; les échecs valent plus.",
+    "3": "Qxf7# : le fou en c4 couvre la fuite et f7 n'a aucun défenseur. Dans l'Alapin, un cavalier qui quitte f6 est une invitation au mat."
+   }
   }
+ },
+ "systems": {
+  "beat-sicilian": {
+   "name": "Battez la Sicilienne",
+   "tagline": "L'Alapin : un coup, un centre complet, et les pièges viennent à vous"
+  }
+ }
 }

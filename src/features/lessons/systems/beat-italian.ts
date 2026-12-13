@@ -304,7 +304,7 @@ export const BEAT_ITALIAN: Lesson[] = [
       kind: 'puzzle',
       fen: IT_TRAXLER,
       moves: uci(IT_TRAXLER, 'Bxf2+ Kxf2 Nxe4+'),
-      text: l("Turn the attack around against f2.", "Da la vuelta al ataque contra f2."),
+      text: l("Turn the attack around — the real weakness is now the other king's pawn.", "Gira el ataque: la verdadera debilidad es ahora el peón del otro rey."),
       why: l("Bxf2+! drags the king forward. After Kxf2, Nxe4+ wins back material with check while White's king stands in the centre. This is the Traxler counterattack pattern.", "¡Bxf2+! arrastra al rey hacia delante. Tras Kxf2, Nxe4+ recupera material con jaque mientras el rey blanco queda en el centro. Este es el patrón del contraataque Traxler."),
       arrows: arrows('key','c5f2 f6e4'),
       marks: marks('weak','f2'),

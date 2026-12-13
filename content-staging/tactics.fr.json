@@ -1,132 +1,132 @@
 {
-  "lessons": {
-    "tactics-scan": {
-      "title": "Balayer échecs, prises et menaces",
-      "intro": "D’abord les coups forcants : échecs, prises, menaces.",
-      "steps": [
-        "Échecs, prises, menaces : balaye dans cet ordre.",
-        "Noirs : échec, échec, mat.",
-        "Blancs : piège la dame à bon marché.",
-        "Noirs : seuls les échecs font mat.",
-        "Mat dans le coin scellé : échecs, puis fin."
-      ],
-      "why": {
-        "1": "Rg5+ Kh1 Qxf3# : les échecs forcent chaque réponse ; balaye jusqu’au bout.",
-        "2": "g4 attaque la dame ; Qxg5 la prend si elle prend le fou. Les menaces gagnent quand les échecs échouent.",
-        "3": "Rf1+ Kg2 Rg1# : la boîte scellée ne laisse aucune sortie. Balaye les échecs jusqu’au bout."
-      }
-    },
-    "tactics-double-attacks": {
-      "title": "Attaques doubles au-delà des fourchettes",
-      "intro": "Un coup, deux menaces : les pièces lâches ne se sauvent pas toutes.",
-      "steps": [
-        "Un coup crée deux menaces ; les pièces lâches ne fuient pas toutes.",
-        "Noirs : échec et fou lâche attaqué.",
-        "Noirs : attaque les deux cavaliers lâches.",
-        "Blancs : échec, puis tour prise.",
-        "Le cavalier a gagné la tour : deux menaces, une réponse."
-      ],
-      "why": {
-        "1": "Qa5+ fait échec en attaquant b5. Les Blancs répondent à l’échec, Qxb5 prend le fou.",
-        "2": "Rd3 attaque b3 et e3 ensemble. Re1 sauve l’un ; l’autre cavalier tombe.",
-        "3": "Nd3+ fait échec en visant b2. Kg5 bouge, puis Nxb2 gagne la tour."
-      }
-    },
-    "tactics-defenders": {
-      "title": "Briser le défenseur surchargé",
-      "intro": "Écarte d’abord le garde ; ensuite la cible tombe.",
-      "steps": [
-        "Cible trop gardée ? Attire d’abord son défenseur.",
-        "Blancs : dévie le roi, prends la dame.",
-        "Blancs : retire le garde, prends la tour.",
-        "Blancs : retire le fou qui garde e4.",
-        "Bxe4 a gagné une pièce ; le garde a disparu."
-      ],
-      "why": {
-        "1": "Re7+ force Kxe7, loin de c7. Puis Qxc7+ gagne la dame : le défenseur a changé de case.",
-        "2": "Rxd4 supprime le cavalier qui gardait c2. Qxd4 reprend, puis Qxc2 gagne la tour.",
-        "3": "Nxc6 supprime le défenseur, pas seulement une pièce. Après bxc6, Bxe4 gagne le cavalier lâche."
-      }
-    },
-    "tactics-decoys": {
-      "title": "Leurres : invite le roi à entrer",
-      "intro": "Offre un appât qui attire le roi sur la case fatale.",
-      "steps": [
-        "L’appât attire le roi sur ta case de mat.",
-        "Noirs : sacrifice, mat ensuite.",
-        "Blancs : attire le roi sur h7.",
-        "Noirs : offre la dame, mat.",
-        "Le roi a pris l’appât, la tour fait mat sur la rangée."
-      ],
-      "why": {
-        "1": "Rxf1+ Kxf1 Rd1# : prendre l’appât met le roi sur la ligne de la tour. D’abord leurre, ensuite mat.",
-        "2": "Rxh7+ Kxh7 Qh5# : l’appât place le roi où la dame fait mat. Prendre crée la cible.",
-        "3": "Qxf1+ Kxf1 Re1# : le roi avance sur la colonne de la tour pour prendre l’appât."
-      }
-    },
-    "tactics-lines": {
-      "title": "Interférence et dégagement",
-      "intro": "Coupe la ligne du défenseur, ou libère une case avec tempo.",
-      "steps": [
-        "Interpose-toi entre défenseur et cible ; ou libère avec échec.",
-        "Blancs : coupe la ligne de défense de la dame.",
-        "Blancs : libère h4 avec échec.",
-        "Noirs : entre dans les lignes serrées.",
-        "La tour récoltée : coin serré, dame à l’intérieur."
-      ],
-      "why": {
-        "1": "Bb6 bloque la diagonale de la dame, la tour la protège. Qc8 recule, Bxa5 gagne la tour.",
-        "2": "Ng6+ libère h4 avec tempo ; hxg6 ouvre le coin. Qh4 fait mat sur la case libérée.",
-        "3": "Qb2+ Kd1 Qxa1+ : la dame envahit le coin serré et récolte la tour."
-      }
-    },
-    "tactics-xray-zwischenzug": {
-      "title": "Rayons X et coups intermédiaires",
-      "intro": "Regarde à travers les pièces ; insère un échec avant de prendre.",
-      "steps": [
-        "Attaque à travers les pièces ; insère un échec avant la reprise.",
-        "Noirs : dame d’abord, la tour recharge.",
-        "Noirs : insère d’abord un échec salvateur.",
-        "Noirs : sacrifice sur la case aux rayons X.",
-        "La tour cachée recharge : la case X fait mat."
-      ],
-      "why": {
-        "1": "Qxd1+ Rxd1 Rxd1# : la tour derrière vise d1 depuis le début. Le premier bélier ouvre la porte.",
-        "2": "Bb6+ sauve le fou lâche avec tempo. Kh1, puis Rxa4 est sûr maintenant.",
-        "3": "Qxe1+ Rxe1 Rxe1# : la tour cachée recharge. Les rayons X deviennent un vrai mat."
-      }
-    },
-    "tactics-backrank": {
-      "title": "Dernière rangée et luft",
-      "intro": "Roi enfermé par ses pions : l’échec en dernière rangée fait mat.",
-      "steps": [
-        "Ses propres pions enferment le roi ; un pas de luft le libère.",
-        "Noirs : casse la dernière rangée, mat par promotion.",
-        "Noirs : épluche les défenseurs avec des échecs.",
-        "Blancs : retire le défenseur, la tour fait mat.",
-        "Pas de luft : la tour fait mat en dernière rangée."
-      ],
-      "why": {
-        "1": "Rd1+ Rxd1 cxd1=Q# : le pion fait dame avec mat. Le roi enfermé n’a pas de luft.",
-        "2": "Qf2+ Kh1 Qf1+ Qxf1 Rxf1# : chaque échec éloigne un défenseur.",
-        "3": "Qxf8+ Qxf8 Rxf8# : la dame attire la dame sur la case fatale. Pas de luft, mat."
-      }
-    },
-    "tactics-mating-net": {
-      "title": "Filets de mat et combinaisons",
-      "intro": "Couvre d’abord toutes les sorties, puis ferme le filet avec des échecs.",
-      "steps": [
-        "Couvre toutes les sorties avant tout sacrifice.",
-        "Blancs : déchire la couverture, ferme le filet.",
-        "Blancs : libère la diagonale, mat en h7.",
-        "Blancs : compte les sorties, ferme le filet.",
-        "Filet fermé : toutes les sorties couvertes, la dame fait mat."
-      ],
-      "why": {
-        "1": "Rxg7+ Rxg7 Qh6+ Kg8 Qxg7# : chaque sortie est déjà prise. Le filet se ferme.",
-        "2": "Nf6+ libère e4, retire le garde de h7. gxf6 ouvre le roi, Qh7 fait mat.",
-        "3": "Qg4+ Kh8 Qg7# : roi en coin, toutes les fuites couvertes."
-      }
-    }
+ "lessons": {
+  "tactics-scan": {
+   "title": "Balayer échecs, prises et menaces",
+   "intro": "D’abord les coups forcants : échecs, prises, menaces.",
+   "steps": [
+    "Échecs, prises, menaces : balaye dans cet ordre.",
+    "Noirs : échec, échec, mat.",
+    "Blancs : piège la dame à bon marché.",
+    "Noirs : seuls les échecs font mat.",
+    "Mat dans le coin scellé : échecs, puis fin."
+   ],
+   "why": {
+    "1": "Rg5+ Kh1 Qxf3# : les échecs forcent chaque réponse ; balaye jusqu’au bout.",
+    "2": "g4 attaque la dame ; Qxg5 la prend si elle prend le fou. Les menaces gagnent quand les échecs échouent.",
+    "3": "Rf1+ Kg2 Rg1# : la boîte scellée ne laisse aucune sortie. Balaye les échecs jusqu’au bout."
+   }
+  },
+  "tactics-double-attacks": {
+   "title": "Attaques doubles au-delà des fourchettes",
+   "intro": "Un coup, deux menaces : les pièces lâches ne se sauvent pas toutes.",
+   "steps": [
+    "Un coup crée deux menaces ; les pièces lâches ne fuient pas toutes.",
+    "Noirs : échec et fou lâche attaqué.",
+    "Noirs : attaque les deux cavaliers lâches.",
+    "Blancs : échec, puis tour prise.",
+    "Le cavalier a gagné la tour : deux menaces, une réponse."
+   ],
+   "why": {
+    "1": "Qa5+ fait échec en attaquant b5. Les Blancs répondent à l’échec, Qxb5 prend le fou.",
+    "2": "Rd3 attaque b3 et e3 ensemble. Re1 sauve l’un ; l’autre cavalier tombe.",
+    "3": "Nd3+ fait échec en visant b2. Kg5 bouge, puis Nxb2 gagne la tour."
+   }
+  },
+  "tactics-defenders": {
+   "title": "Briser le défenseur surchargé",
+   "intro": "Écarte d’abord le garde ; ensuite la cible tombe.",
+   "steps": [
+    "Cible trop gardée ? Attire d’abord son défenseur.",
+    "Blancs : dévie le roi, prends la dame.",
+    "Blancs : retire le garde, prends la tour.",
+    "Blancs : retire le fou qui garde e4.",
+    "Bxe4 a gagné une pièce ; le garde a disparu."
+   ],
+   "why": {
+    "1": "Re7+ force Kxe7, loin de c7. Puis Qxc7+ gagne la dame : le défenseur a changé de case.",
+    "2": "Rxd4 supprime le cavalier qui gardait c2. Qxd4 reprend, puis Qxc2 gagne la tour.",
+    "3": "Nxc6 supprime le défenseur, pas seulement une pièce. Après bxc6, Bxe4 gagne le cavalier lâche."
+   }
+  },
+  "tactics-decoys": {
+   "title": "Leurres : invite le roi à entrer",
+   "intro": "Offre un appât qui attire le roi sur la case fatale.",
+   "steps": [
+    "L’appât attire le roi sur ta case de mat.",
+    "Noirs : sacrifice, mat ensuite.",
+    "白方走棋。献一个王必须吃的子，把他引到你的将死格上。",
+    "Noirs : offre la dame, mat.",
+    "Le roi a pris l’appât, la tour fait mat sur la rangée."
+   ],
+   "why": {
+    "1": "Rxf1+ Kxf1 Rd1# : prendre l’appât met le roi sur la ligne de la tour. D’abord leurre, ensuite mat.",
+    "2": "Rxh7+ Kxh7 Qh5# : l’appât place le roi où la dame fait mat. Prendre crée la cible.",
+    "3": "Qxf1+ Kxf1 Re1# : le roi avance sur la colonne de la tour pour prendre l’appât."
+   }
+  },
+  "tactics-lines": {
+   "title": "Interférence et dégagement",
+   "intro": "Coupe la ligne du défenseur, ou libère une case avec tempo.",
+   "steps": [
+    "Interpose-toi entre défenseur et cible ; ou libère avec échec.",
+    "Blancs : coupe la ligne de défense de la dame.",
+    "Blancs : libère h4 avec échec.",
+    "Noirs : entre dans les lignes serrées.",
+    "La tour récoltée : coin serré, dame à l’intérieur."
+   ],
+   "why": {
+    "1": "Bb6 bloque la diagonale de la dame, la tour la protège. Qc8 recule, Bxa5 gagne la tour.",
+    "2": "Ng6+ libère h4 avec tempo ; hxg6 ouvre le coin. Qh4 fait mat sur la case libérée.",
+    "3": "Qb2+ Kd1 Qxa1+ : la dame envahit le coin serré et récolte la tour."
+   }
+  },
+  "tactics-xray-zwischenzug": {
+   "title": "Rayons X et coups intermédiaires",
+   "intro": "Regarde à travers les pièces ; insère un échec avant de prendre.",
+   "steps": [
+    "Attaque à travers les pièces ; insère un échec avant la reprise.",
+    "Noirs : dame d’abord, la tour recharge.",
+    "Noirs : insère d’abord un échec salvateur.",
+    "Noirs : sacrifice sur la case aux rayons X.",
+    "La tour cachée recharge : la case X fait mat."
+   ],
+   "why": {
+    "1": "Qxd1+ Rxd1 Rxd1# : la tour derrière vise d1 depuis le début. Le premier bélier ouvre la porte.",
+    "2": "Bb6+ sauve le fou lâche avec tempo. Kh1, puis Rxa4 est sûr maintenant.",
+    "3": "Qxe1+ Rxe1 Rxe1# : la tour cachée recharge. Les rayons X deviennent un vrai mat."
+   }
+  },
+  "tactics-backrank": {
+   "title": "Dernière rangée et luft",
+   "intro": "Roi enfermé par ses pions : l’échec en dernière rangée fait mat.",
+   "steps": [
+    "Ses propres pions enferment le roi ; un pas de luft le libère.",
+    "Noirs : casse la dernière rangée, mat par promotion.",
+    "Noirs : épluche les défenseurs avec des échecs.",
+    "Blancs : retire le défenseur, la tour fait mat.",
+    "Pas de luft : la tour fait mat en dernière rangée."
+   ],
+   "why": {
+    "1": "Rd1+ Rxd1 cxd1=Q# : le pion fait dame avec mat. Le roi enfermé n’a pas de luft.",
+    "2": "Qf2+ Kh1 Qf1+ Qxf1 Rxf1# : chaque échec éloigne un défenseur.",
+    "3": "Qxf8+ Qxf8 Rxf8# : la dame attire la dame sur la case fatale. Pas de luft, mat."
+   }
+  },
+  "tactics-mating-net": {
+   "title": "Filets de mat et combinaisons",
+   "intro": "Couvre d’abord toutes les sorties, puis ferme le filet avec des échecs.",
+   "steps": [
+    "Couvre toutes les sorties avant tout sacrifice.",
+    "Blancs : déchire la couverture, ferme le filet.",
+    "Blancs : libère la diagonale, mat en h7.",
+    "Blancs : compte les sorties, ferme le filet.",
+    "Filet fermé : toutes les sorties couvertes, la dame fait mat."
+   ],
+   "why": {
+    "1": "Rxg7+ Rxg7 Qh6+ Kg8 Qxg7# : chaque sortie est déjà prise. Le filet se ferme.",
+    "2": "Nf6+ libère e4, retire le garde de h7. gxf6 ouvre le roi, Qh7 fait mat.",
+    "3": "Qg4+ Kh8 Qg7# : roi en coin, toutes les fuites couvertes."
+   }
   }
+ }
 }

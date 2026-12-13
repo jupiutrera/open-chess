@@ -1,211 +1,211 @@
 {
-  "lessons": {
-    "english-1": {
-      "title": "L’Anglaise : contrôle sans engagement",
-      "intro": "L’Anglaise attaque le centre depuis le flanc. Découvre pourquoi d5 compte, pourquoi …e5 est une Sicilienne inversée et comment les structures flexibles s’assemblent.",
-      "steps": [
-        "c4 contrôle le centre ; d5 est la case d’un million.",
-        "Les Noirs défient aussitôt ton pion de flanc au centre. Réponds par la capture thématique.",
-        "Les Noirs ont repris en d5 avec le cavalier. Terminez la formation avec le fou qui maintient la pression.",
-        "La lutte pour d5 gagnée : Fg2 garde la pression."
-      ],
-      "why": {
-        "1": "cxd5 est l’Anglaise en action : ton pion de flanc s’échange contre un pion central. Les Noirs doivent justifier leur reprise pendant que les Blancs continuent de développer.",
-        "2": "Bg2 ! achève le fianchetto et attaque immédiatement d5 depuis la grande diagonale. L'Anglaise fonctionne parce que chaque pièce participe à la même conversation centrale."
-      },
-      "notes": {},
-      "theirNotes": {}
-    },
-    "english-2": {
-      "title": "Milieux de partie en Sicilienne inversée",
-      "intro": "Transforme maintenant l’ouverture flexible en milieu de partie : ruptures centrales, expansion à l’aile dame, avant-poste d5 et soin du fou fianchetté.",
-      "steps": [
-        "Sicilienne inversée : le tempo d’avance ouvre les lignes — frappe d4 d’abord.",
-        "Frappe avant que les Noirs ne roquent et ne complètent leur structure.",
-        "Utilise ton levier préparé avant que les Noirs finissent de copier la structure.",
-        "Les Noirs clouent le cavalier en c3. Utilise la case pour laquelle toute ton ouverture s’est battue.",
-        "Les Noirs ont enfin joué …Bh3 pour échanger votre fou monstrueux. Préservez l'âme de l'Anglaise.",
-        "Fh1 sauve le fou : le monstre de g2 survit."
-      ],
-      "why": {
-        "1": "d4 conteste e5 pendant que le roi noir est encore en e8. Si le centre s’ouvre, chaque pièce blanche développée gagne de l’espace.",
-        "2": "b4 est la raison de Rb1 et a3. Les Noirs doivent échanger, reculer ou permettre b5 ; chaque réponse donne une colonne, du contrôle central ou de l’espace.",
-        "3": "Nd5 ignore le clouage parce que le cavalier lui-même devient la menace. Il attaque b4, vise c7 et demande ce que la sortie du fou a vraiment accompli.",
-        "4": "Bh1 ! semble humble mais garde le fou de la grande diagonale en vie. Les Noirs ont passé deux coups à préparer un échange et repartent sans rien tandis que votre pression demeure."
-      },
-      "notes": {},
-      "theirNotes": {}
-    },
-    "english-3": {
-      "title": "Pièges et contrôle tactique anglais",
-      "intro": "L’Anglaise punit le jeu automatique : reprises négligentes en d5, poussées prématurées et copies aveugles rencontrent des coups tactiques concrets.",
-      "steps": [
-        "Contrôle d’abord : d5 et e4 — la tactique suit la géométrie.",
-        "Les Noirs ont repris en d5 avec la dame sans regarder le cavalier. Punis-les.",
-        "Les Noirs ont poussé …e4 avant de développer. Choisis le saut de cavalier qui continue à l’attaquer.",
-        "Les Noirs tentent de sauver le pion suretendu avec …d5. Retire le soutien.",
-        "Les Noirs copient l’expansion et poussent …b5. Montre pourquoi ton pion c attendait.",
-        "Les Noirs ont regagné le cavalier mais ont payé une dame pour cela. Exploitez l'avance avant que la position ne se stabilise.",
-        "Contrôle payé : dame gagnée, avance en main."
-      ],
-      "why": {
-        "1": "Cxd5 gagne la dame : reprendre ne fait qu’échanger dame contre cavalier. d5 est la case anglaise — tes pièces y visaient d’abord.",
-        "2": "Ng5 s’écarte mais attaque e4 et garde des menaces tactiques. Le pion noir est suretendu, pas fort, et d3 ou la pression de Nc3 suit.",
-        "3": "cxd5 gagne la bataille centrale. Le pion e4 reste exposé et le cavalier noir sera chassé vers des cases passives après la reprise.",
-        "4": "cxb5 prend simplement le pion : les Noirs ont oublié l’influence du pion de flanc. L’espace « gratuit » coûte souvent du matériel dans l’Anglaise.",
-        "5": "Qb3 ! développe avec une double attaque sur d5 et b7. Après avoir gagné dame contre cavalier, le jeu actif des pièces empêche les Noirs d'organiser leur défense."
-      },
-      "notes": {},
-      "theirNotes": {}
-    },
-    "english-setup": {
-      "title": "Construisez l'Anglaise dès le premier coup",
-      "intro": "L'Anglaise change de forme selon la première réponse des Noirs. Construisez chaque version vous-même : d'abord guidé, puis de mémoire, puis face aux cinq réponses que vous rencontrez le plus souvent.",
-      "steps": [
-        "Maison anglaise : Cc3, Fg2, Ce2, roi en sécurité — flexible d’abord.",
-        "Jouez la formation principale de la Sicilienne inversée contre …e5, guidé coup par coup.",
-        "Reconstruisez maintenant la formation contre …e5 de mémoire.",
-        "Les Noirs imitent avec …c5. Suivez la formation guidée de Botvinnik.",
-        "Répétez de mémoire la formation de l'Anglaise symétrique.",
-        "Les Noirs commencent par le flexible …Nf6. De mémoire, répondez au plan de fianchetto.",
-        "Les Noirs choisissent …e6 et …d5. De mémoire, échangez et occupez le centre.",
-        "Les Noirs jouent …d5 immédiatement. De mémoire, punissez la reprise précoce par la dame.",
-        "Cinq formes : c4 toujours, puis adapte-toi au centre noir."
-      ],
-      "why": {},
-      "notes": {
-        "1": {
-          "0": "c4 contrôle d5 sans engager de pion central.",
-          "2": "Nc3 développe et ajoute un deuxième attaquant sur d5.",
-          "4": "g3 prépare le fou de la grande diagonale.",
-          "6": "Bg2 rejoint la lutte pour d5 et e4.",
-          "8": "e3 soutient un futur d4 tout en gardant le centre flexible.",
-          "10": "Nge2 développe sans bloquer le fou ni le pion f.",
-          "12": "Roquez avant d'ouvrir le centre."
-        },
-        "2": {
-          "0": "c4 contrôle d5 sans engager de pion central.",
-          "2": "Nc3 développe et ajoute un deuxième attaquant sur d5.",
-          "4": "g3 prépare le fou de la grande diagonale.",
-          "6": "Bg2 rejoint la lutte pour d5 et e4.",
-          "8": "e3 soutient un futur d4 tout en gardant le centre flexible.",
-          "10": "Nge2 développe sans bloquer le fou ni le pion f.",
-          "12": "Roquez avant d'ouvrir le centre."
-        },
-        "3": {
-          "0": "c4 contrôle d5 depuis l'aile.",
-          "2": "Nc3 développe vers le centre.",
-          "4": "g3 prépare le fou de l'Anglaise.",
-          "6": "Bg2 contrôle la grande diagonale.",
-          "8": "e4 forme l'étau de Botvinnik sur d5.",
-          "10": "Nge2 garde le fou et le pion f libres.",
-          "12": "d3 complète le solide mur c4–d3–e4.",
-          "14": "Roquez, puis étendez-vous sur l'une ou l'autre aile."
-        },
-        "4": {
-          "0": "c4 contrôle d5 depuis l'aile.",
-          "2": "Nc3 développe vers le centre.",
-          "4": "g3 prépare le fou de l'Anglaise.",
-          "6": "Bg2 contrôle la grande diagonale.",
-          "8": "e4 forme l'étau de Botvinnik sur d5.",
-          "10": "Nge2 garde le fou et le pion f libres.",
-          "12": "d3 complète le solide mur c4–d3–e4.",
-          "14": "Roquez, puis étendez-vous sur l'une ou l'autre aile."
-        },
-        "5": {
-          "0": "c4 contrôle d5 depuis l'aile.",
-          "2": "Nc3 développe sans révéler le centre.",
-          "4": "g3 répond au fianchetto avec votre propre fou.",
-          "6": "Bg2 dispute la grande diagonale.",
-          "8": "e4 construit l'étau de Botvinnik quand les Noirs restent flexibles.",
-          "10": "Nge2 garde vivantes les idées de f4.",
-          "12": "d3 complète le mur avant l'expansion."
-        },
-        "6": {
-          "0": "c4 contrôle d5 depuis l'aile.",
-          "2": "Nc3 développe et surveille d5.",
-          "4": "Quand les Noirs s'engagent avec …d5, échangez votre pion d'aile contre lui.",
-          "6": "d4 occupe maintenant le centre que vous avez provoqué à l'ouverture.",
-          "8": "Bg5 développe avec une pression sur le cavalier.",
-          "10": "e3 soutient d4 et achève la structure solide."
-        },
-        "7": {
-          "0": "c4 contrôle d5 depuis l'aile.",
-          "2": "cxd5 fait en sorte que le pion d'aile s'échange contre un pion central.",
-          "4": "Nc3 attaque la dame exposée en se développant.",
-          "6": "Nf3 développe pendant que les Noirs perdent du temps avec la dame.",
-          "8": "d4 occupe le centre pendant que la dame noire est exposée.",
-          "10": "Bd2 développe une pièce et prépare à gêner la dame ou à prendre de l’espace au centre.",
-          "12": "e4 s’empare du grand centre avant que les Noirs n’aient terminé leur développement."
-        }
-      },
-      "theirNotes": {
-        "1": {
-          "1": "Les Noirs prennent le centre comme dans une Sicilienne, mais vous offrent un tempo de plus ; Nc3 attaque d5.",
-          "3": "Les Noirs développent tout en restant flexibles, mais tardent à occuper le centre ; g3 prépare le fou qui posera des questions.",
-          "5": "Les Noirs se développent naturellement et soutiennent e5, mais laissent d5 faible ; Bg2 augmente la pression.",
-          "7": "Les Noirs se développent activement vers f2, mais engagent le fou avant de roquer ; e3 soutient calmement d4.",
-          "9": "Les Noirs protègent e5 et ouvrent le fou c8, mais restent à l'étroit ; Nge2 garde votre position élastique.",
-          "11": "Les Noirs mettent le roi en sécurité avant que la tension centrale n'éclate, mais vous laissent le premier choix ; roquez aussi."
-        },
-        "2": {
-          "1": "Les Noirs prennent le centre comme dans une Sicilienne, mais vous offrent un tempo de plus ; Nc3 attaque d5.",
-          "3": "Les Noirs développent tout en restant flexibles, mais tardent à occuper le centre ; g3 prépare le fou qui posera des questions.",
-          "5": "Les Noirs se développent naturellement et soutiennent e5, mais laissent d5 faible ; Bg2 augmente la pression.",
-          "7": "Les Noirs se développent activement vers f2, mais engagent le fou avant de roquer ; e3 soutient calmement d4.",
-          "9": "Les Noirs protègent e5 et ouvrent le fou c8, mais restent à l'étroit ; Nge2 garde votre position élastique.",
-          "11": "Les Noirs mettent le roi en sécurité avant que la tension centrale n'éclate, mais vous laissent le premier choix ; roquez aussi."
-        },
-        "3": {
-          "1": "Les Noirs copient votre pression de flanc et contestent d4, mais imitent sans l'avantage du trait ; Nc3 se développe en premier.",
-          "3": "Les Noirs se développent vers d4 et gardent la symétrie, mais copient passivement ; g3 prépare votre pression sur la longue diagonale.",
-          "5": "Les Noirs construisent le même fianchetto et retardent le conflit central ; Bg2 les attend sur la diagonale.",
-          "7": "Les Noirs complètent le miroir et contrôlent d4, mais continuent de réagir ; e4 impose l'étau Botvinnik.",
-          "9": "Les Noirs soutiennent les idées de …e5 et ouvrent le fou, mais restent en retard en espace ; Nge2 préserve la flexibilité.",
-          "11": "Les Noirs prennent de l'espace au centre et copient votre étau, mais créent une cible fixe ; d3 complète votre mur.",
-          "13": "Les Noirs se développent en copiant la route de votre cavalier, mais restent réactifs ; le roque se termine en premier.",
-          "15": "Les Noirs roquent dans la structure symétrique, mais n'ont aucun plan indépendant ; votre tempo de plus choisit la percée."
-        },
-        "4": {
-          "1": "Les Noirs copient votre pression de flanc et contestent d4, mais imitent sans l'avantage du trait ; Nc3 se développe en premier.",
-          "3": "Les Noirs se développent vers d4 et gardent la symétrie, mais copient passivement ; g3 prépare votre pression sur la longue diagonale.",
-          "5": "Les Noirs construisent le même fianchetto et retardent le conflit central ; Bg2 les attend sur la diagonale.",
-          "7": "Les Noirs complètent le miroir et contrôlent d4, mais continuent de réagir ; e4 impose l'étau Botvinnik.",
-          "9": "Les Noirs soutiennent les idées de …e5 et ouvrent le fou, mais restent en retard en espace ; Nge2 préserve la flexibilité.",
-          "11": "Les Noirs prennent de l'espace au centre et copient votre étau, mais créent une cible fixe ; d3 complète votre mur.",
-          "13": "Les Noirs se développent en copiant la route de votre cavalier, mais restent réactifs ; le roque se termine en premier.",
-          "15": "Les Noirs roquent dans la structure symétrique, mais n'ont aucun plan indépendant ; votre tempo de plus choisit la percée."
-        },
-        "5": {
-          "1": "Les Noirs développent de façon flexible mais ne revendiquent rien au centre ; Nc3 développe sans dévoiler votre plan.",
-          "3": "Les Noirs préparent le fianchetto côté roi, mais renoncent à une présence centrale immédiate ; g3 conteste la même diagonale.",
-          "5": "Les Noirs contrôlent d4 à distance, mais n’ont pas de centre de pions ; Bg2 dispute la grande diagonale.",
-          "7": "Les Noirs roquent avant de s’engager, mais doivent encore une réponse au centre ; e4 installe l’étau Botvinnik.",
-          "9": "Les Noirs soutiennent …e5 en restant compacts, mais acceptent un espace limité ; Nge2 garde f4 disponible.",
-          "11": "Les Noirs revendiquent enfin de l’espace au centre, mais bloquent le fou g7 ; d3 achève votre mur avant l’expansion."
-        },
-        "6": {
-          "1": "Les Noirs préparent …d5 et gardent un centre solide, mais bloquent le fou c8 ; Nc3 surveille d5.",
-          "3": "Les Noirs prennent le centre directement, mais laissent votre pion d’aile s’échanger utilement ; cxd5 accepte l’échange.",
-          "5": "Les Noirs rétablissent la matière et gardent un pion central, mais ouvrent des lignes ; d4 occupe maintenant le milieu.",
-          "7": "Les Noirs développent et préservent la solidité, mais révèlent la structure ; Bg5 cloue avant que la position ne se fige.",
-          "9": "Les Noirs brisent le clouage et préparent le roque, mais défendent sans contre-attaquer ; e3 consolide votre centre."
-        },
-        "7": {
-          "1": "Les Noirs répondent au pion d’aile par le centre, mais permettent un échange favorable ; cxd5 l’élimine.",
-          "3": "Les Noirs récupèrent la matière avec la dame, mais l’exposent trop tôt ; Nc3 attaque en développant.",
-          "5": "Les Noirs gardent la dame active et visent c3, mais y consacrent encore un coup ; Nf3 se développe librement.",
-          "7": "Les Noirs développent enfin pendant que la dame flotte, mais ils ont du retard ; d4 s'empare du centre immédiatement.",
-          "9": "Les Noirs soutiennent le centre et ouvrent la retraite de la dame, mais restent passifs ; Bd2 développe avec un but précis.",
-          "11": "Les Noirs développent le fou avant …e6, mais affaiblissent b7 et retardent le roque ; e4 prend le centre."
-        }
-      }
-    }
+ "lessons": {
+  "english-1": {
+   "title": "L’Anglaise : contrôle sans engagement",
+   "intro": "L’Anglaise attaque le centre depuis le flanc. Découvre pourquoi d5 compte, pourquoi …e5 est une Sicilienne inversée et comment les structures flexibles s’assemblent.",
+   "steps": [
+    "c4 contrôle le centre ; d5 est la case d’un million.",
+    "用主题式的中路吃子回应——用你的翼兵换他们的翼兵。",
+    "完成软脚——象立刻加入中路对话。",
+    "La lutte pour d5 gagnée : Fg2 garde la pression."
+   ],
+   "why": {
+    "1": "cxd5 est l’Anglaise en action : ton pion de flanc s’échange contre un pion central. Les Noirs doivent justifier leur reprise pendant que les Blancs continuent de développer.",
+    "2": "Bg2 ! achève le fianchetto et attaque immédiatement d5 depuis la grande diagonale. L'Anglaise fonctionne parce que chaque pièce participe à la même conversation centrale."
+   },
+   "notes": {},
+   "theirNotes": {}
   },
-  "systems": {
-    "english": {
-      "name": "Ouverture Anglaise",
-      "tagline": "Une Sicilienne inversée flexible construite autour de d5"
+  "english-2": {
+   "title": "Milieux de partie en Sicilienne inversée",
+   "intro": "Transforme maintenant l’ouverture flexible en milieu de partie : ruptures centrales, expansion à l’aile dame, avant-poste d5 et soin du fou fianchetté.",
+   "steps": [
+    "反转西西里：多出的一拍打开路线——先打中路。",
+    "Frappe avant que les Noirs ne roquent et ne complètent leur structure.",
+    "Utilise ton levier préparé avant que les Noirs finissent de copier la structure.",
+    "黑方钉住马——仍然夺取中心格。",
+    "保住怪物象——保持长斜线活力。",
+    "Fh1 sauve le fou : le monstre de g2 survit."
+   ],
+   "why": {
+    "1": "d4 conteste e5 pendant que le roi noir est encore en e8. Si le centre s’ouvre, chaque pièce blanche développée gagne de l’espace.",
+    "2": "b4 est la raison de Rb1 et a3. Les Noirs doivent échanger, reculer ou permettre b5 ; chaque réponse donne une colonne, du contrôle central ou de l’espace.",
+    "3": "Nd5 ignore le clouage parce que le cavalier lui-même devient la menace. Il attaque b4, vise c7 et demande ce que la sortie du fou a vraiment accompli.",
+    "4": "Bh1 ! semble humble mais garde le fou de la grande diagonale en vie. Les Noirs ont passé deux coups à préparer un échange et repartent sans rien tandis que votre pression demeure."
+   },
+   "notes": {},
+   "theirNotes": {}
+  },
+  "english-3": {
+   "title": "Pièges et contrôle tactique anglais",
+   "intro": "L’Anglaise punit le jeu automatique : reprises négligentes en d5, poussées prématurées et copies aveugles rencontrent des coups tactiques concrets.",
+   "steps": [
+    "Contrôle d’abord : d5 et e4 — la tactique suit la géométrie.",
+    "后盲目回吃——用马吃子惩罚她。",
+    "兵推过来了——跳到旁边，保持威胁。",
+    "除掉中路的支援——那个兵仍然暴露。",
+    "黑方复制了推进——直接吃掉他翼侧忘了的兵。",
+    "以马换后已赚——用双重攻击利用它。",
+    "Contrôle payé : dame gagnée, avance en main."
+   ],
+   "why": {
+    "1": "Cxd5 gagne la dame : reprendre ne fait qu’échanger dame contre cavalier. d5 est la case anglaise — tes pièces y visaient d’abord.",
+    "2": "Ng5 s’écarte mais attaque e4 et garde des menaces tactiques. Le pion noir est suretendu, pas fort, et d3 ou la pression de Nc3 suit.",
+    "3": "cxd5 gagne la bataille centrale. Le pion e4 reste exposé et le cavalier noir sera chassé vers des cases passives après la reprise.",
+    "4": "cxb5 prend simplement le pion : les Noirs ont oublié l’influence du pion de flanc. L’espace « gratuit » coûte souvent du matériel dans l’Anglaise.",
+    "5": "Qb3 ! développe avec une double attaque sur d5 et b7. Après avoir gagné dame contre cavalier, le jeu actif des pièces empêche les Noirs d'organiser leur défense."
+   },
+   "notes": {},
+   "theirNotes": {}
+  },
+  "english-setup": {
+   "title": "Construisez l'Anglaise dès le premier coup",
+   "intro": "L'Anglaise change de forme selon la première réponse des Noirs. Construisez chaque version vous-même : d'abord guidé, puis de mémoire, puis face aux cinq réponses que vous rencontrez le plus souvent.",
+   "steps": [
+    "Maison anglaise : Cc3, Fg2, Ce2, roi en sécurité — flexible d’abord.",
+    "Jouez la formation principale de la Sicilienne inversée contre …e5, guidé coup par coup.",
+    "Reconstruisez maintenant la formation contre …e5 de mémoire.",
+    "Les Noirs imitent avec …c5. Suivez la formation guidée de Botvinnik.",
+    "Répétez de mémoire la formation de l'Anglaise symétrique.",
+    "Les Noirs commencent par le flexible …Nf6. De mémoire, répondez au plan de fianchetto.",
+    "Les Noirs choisissent …e6 et …d5. De mémoire, échangez et occupez le centre.",
+    "Les Noirs jouent …d5 immédiatement. De mémoire, punissez la reprise précoce par la dame.",
+    "Cinq formes : c4 toujours, puis adapte-toi au centre noir."
+   ],
+   "why": {},
+   "notes": {
+    "1": {
+     "0": "c4 contrôle d5 sans engager de pion central.",
+     "2": "Nc3 développe et ajoute un deuxième attaquant sur d5.",
+     "4": "g3 prépare le fou de la grande diagonale.",
+     "6": "Bg2 rejoint la lutte pour d5 et e4.",
+     "8": "e3 soutient un futur d4 tout en gardant le centre flexible.",
+     "10": "Nge2 développe sans bloquer le fou ni le pion f.",
+     "12": "Roquez avant d'ouvrir le centre."
+    },
+    "2": {
+     "0": "c4 contrôle d5 sans engager de pion central.",
+     "2": "Nc3 développe et ajoute un deuxième attaquant sur d5.",
+     "4": "g3 prépare le fou de la grande diagonale.",
+     "6": "Bg2 rejoint la lutte pour d5 et e4.",
+     "8": "e3 soutient un futur d4 tout en gardant le centre flexible.",
+     "10": "Nge2 développe sans bloquer le fou ni le pion f.",
+     "12": "Roquez avant d'ouvrir le centre."
+    },
+    "3": {
+     "0": "c4 contrôle d5 depuis l'aile.",
+     "2": "Nc3 développe vers le centre.",
+     "4": "g3 prépare le fou de l'Anglaise.",
+     "6": "Bg2 contrôle la grande diagonale.",
+     "8": "e4 forme l'étau de Botvinnik sur d5.",
+     "10": "Nge2 garde le fou et le pion f libres.",
+     "12": "d3 complète le solide mur c4–d3–e4.",
+     "14": "Roquez, puis étendez-vous sur l'une ou l'autre aile."
+    },
+    "4": {
+     "0": "c4 contrôle d5 depuis l'aile.",
+     "2": "Nc3 développe vers le centre.",
+     "4": "g3 prépare le fou de l'Anglaise.",
+     "6": "Bg2 contrôle la grande diagonale.",
+     "8": "e4 forme l'étau de Botvinnik sur d5.",
+     "10": "Nge2 garde le fou et le pion f libres.",
+     "12": "d3 complète le solide mur c4–d3–e4.",
+     "14": "Roquez, puis étendez-vous sur l'une ou l'autre aile."
+    },
+    "5": {
+     "0": "c4 contrôle d5 depuis l'aile.",
+     "2": "Nc3 développe sans révéler le centre.",
+     "4": "g3 répond au fianchetto avec votre propre fou.",
+     "6": "Bg2 dispute la grande diagonale.",
+     "8": "e4 construit l'étau de Botvinnik quand les Noirs restent flexibles.",
+     "10": "Nge2 garde vivantes les idées de f4.",
+     "12": "d3 complète le mur avant l'expansion."
+    },
+    "6": {
+     "0": "c4 contrôle d5 depuis l'aile.",
+     "2": "Nc3 développe et surveille d5.",
+     "4": "Quand les Noirs s'engagent avec …d5, échangez votre pion d'aile contre lui.",
+     "6": "d4 occupe maintenant le centre que vous avez provoqué à l'ouverture.",
+     "8": "Bg5 développe avec une pression sur le cavalier.",
+     "10": "e3 soutient d4 et achève la structure solide."
+    },
+    "7": {
+     "0": "c4 contrôle d5 depuis l'aile.",
+     "2": "cxd5 fait en sorte que le pion d'aile s'échange contre un pion central.",
+     "4": "Nc3 attaque la dame exposée en se développant.",
+     "6": "Nf3 développe pendant que les Noirs perdent du temps avec la dame.",
+     "8": "d4 occupe le centre pendant que la dame noire est exposée.",
+     "10": "Bd2 développe une pièce et prépare à gêner la dame ou à prendre de l’espace au centre.",
+     "12": "e4 s’empare du grand centre avant que les Noirs n’aient terminé leur développement."
     }
+   },
+   "theirNotes": {
+    "1": {
+     "1": "Les Noirs prennent le centre comme dans une Sicilienne, mais vous offrent un tempo de plus ; Nc3 attaque d5.",
+     "3": "Les Noirs développent tout en restant flexibles, mais tardent à occuper le centre ; g3 prépare le fou qui posera des questions.",
+     "5": "Les Noirs se développent naturellement et soutiennent e5, mais laissent d5 faible ; Bg2 augmente la pression.",
+     "7": "Les Noirs se développent activement vers f2, mais engagent le fou avant de roquer ; e3 soutient calmement d4.",
+     "9": "Les Noirs protègent e5 et ouvrent le fou c8, mais restent à l'étroit ; Nge2 garde votre position élastique.",
+     "11": "Les Noirs mettent le roi en sécurité avant que la tension centrale n'éclate, mais vous laissent le premier choix ; roquez aussi."
+    },
+    "2": {
+     "1": "Les Noirs prennent le centre comme dans une Sicilienne, mais vous offrent un tempo de plus ; Nc3 attaque d5.",
+     "3": "Les Noirs développent tout en restant flexibles, mais tardent à occuper le centre ; g3 prépare le fou qui posera des questions.",
+     "5": "Les Noirs se développent naturellement et soutiennent e5, mais laissent d5 faible ; Bg2 augmente la pression.",
+     "7": "Les Noirs se développent activement vers f2, mais engagent le fou avant de roquer ; e3 soutient calmement d4.",
+     "9": "Les Noirs protègent e5 et ouvrent le fou c8, mais restent à l'étroit ; Nge2 garde votre position élastique.",
+     "11": "Les Noirs mettent le roi en sécurité avant que la tension centrale n'éclate, mais vous laissent le premier choix ; roquez aussi."
+    },
+    "3": {
+     "1": "Les Noirs copient votre pression de flanc et contestent d4, mais imitent sans l'avantage du trait ; Nc3 se développe en premier.",
+     "3": "Les Noirs se développent vers d4 et gardent la symétrie, mais copient passivement ; g3 prépare votre pression sur la longue diagonale.",
+     "5": "Les Noirs construisent le même fianchetto et retardent le conflit central ; Bg2 les attend sur la diagonale.",
+     "7": "Les Noirs complètent le miroir et contrôlent d4, mais continuent de réagir ; e4 impose l'étau Botvinnik.",
+     "9": "Les Noirs soutiennent les idées de …e5 et ouvrent le fou, mais restent en retard en espace ; Nge2 préserve la flexibilité.",
+     "11": "Les Noirs prennent de l'espace au centre et copient votre étau, mais créent une cible fixe ; d3 complète votre mur.",
+     "13": "Les Noirs se développent en copiant la route de votre cavalier, mais restent réactifs ; le roque se termine en premier.",
+     "15": "Les Noirs roquent dans la structure symétrique, mais n'ont aucun plan indépendant ; votre tempo de plus choisit la percée."
+    },
+    "4": {
+     "1": "Les Noirs copient votre pression de flanc et contestent d4, mais imitent sans l'avantage du trait ; Nc3 se développe en premier.",
+     "3": "Les Noirs se développent vers d4 et gardent la symétrie, mais copient passivement ; g3 prépare votre pression sur la longue diagonale.",
+     "5": "Les Noirs construisent le même fianchetto et retardent le conflit central ; Bg2 les attend sur la diagonale.",
+     "7": "Les Noirs complètent le miroir et contrôlent d4, mais continuent de réagir ; e4 impose l'étau Botvinnik.",
+     "9": "Les Noirs soutiennent les idées de …e5 et ouvrent le fou, mais restent en retard en espace ; Nge2 préserve la flexibilité.",
+     "11": "Les Noirs prennent de l'espace au centre et copient votre étau, mais créent une cible fixe ; d3 complète votre mur.",
+     "13": "Les Noirs se développent en copiant la route de votre cavalier, mais restent réactifs ; le roque se termine en premier.",
+     "15": "Les Noirs roquent dans la structure symétrique, mais n'ont aucun plan indépendant ; votre tempo de plus choisit la percée."
+    },
+    "5": {
+     "1": "Les Noirs développent de façon flexible mais ne revendiquent rien au centre ; Nc3 développe sans dévoiler votre plan.",
+     "3": "Les Noirs préparent le fianchetto côté roi, mais renoncent à une présence centrale immédiate ; g3 conteste la même diagonale.",
+     "5": "Les Noirs contrôlent d4 à distance, mais n’ont pas de centre de pions ; Bg2 dispute la grande diagonale.",
+     "7": "Les Noirs roquent avant de s’engager, mais doivent encore une réponse au centre ; e4 installe l’étau Botvinnik.",
+     "9": "Les Noirs soutiennent …e5 en restant compacts, mais acceptent un espace limité ; Nge2 garde f4 disponible.",
+     "11": "Les Noirs revendiquent enfin de l’espace au centre, mais bloquent le fou g7 ; d3 achève votre mur avant l’expansion."
+    },
+    "6": {
+     "1": "Les Noirs préparent …d5 et gardent un centre solide, mais bloquent le fou c8 ; Nc3 surveille d5.",
+     "3": "Les Noirs prennent le centre directement, mais laissent votre pion d’aile s’échanger utilement ; cxd5 accepte l’échange.",
+     "5": "Les Noirs rétablissent la matière et gardent un pion central, mais ouvrent des lignes ; d4 occupe maintenant le milieu.",
+     "7": "Les Noirs développent et préservent la solidité, mais révèlent la structure ; Bg5 cloue avant que la position ne se fige.",
+     "9": "Les Noirs brisent le clouage et préparent le roque, mais défendent sans contre-attaquer ; e3 consolide votre centre."
+    },
+    "7": {
+     "1": "Les Noirs répondent au pion d’aile par le centre, mais permettent un échange favorable ; cxd5 l’élimine.",
+     "3": "Les Noirs récupèrent la matière avec la dame, mais l’exposent trop tôt ; Nc3 attaque en développant.",
+     "5": "Les Noirs gardent la dame active et visent c3, mais y consacrent encore un coup ; Nf3 se développe librement.",
+     "7": "Les Noirs développent enfin pendant que la dame flotte, mais ils ont du retard ; d4 s'empare du centre immédiatement.",
+     "9": "Les Noirs soutiennent le centre et ouvrent la retraite de la dame, mais restent passifs ; Bd2 développe avec un but précis.",
+     "11": "Les Noirs développent le fou avant …e6, mais affaiblissent b7 et retardent le roque ; e4 prend le centre."
+    }
+   }
   }
+ },
+ "systems": {
+  "english": {
+   "name": "Ouverture Anglaise",
+   "tagline": "Une Sicilienne inversée flexible construite autour de d5"
+  }
+ }
 }

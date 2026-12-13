@@ -12,6 +12,7 @@ import { useSettings } from '../../settings'
 import { fenTurn, parseUci, playUci } from '../../chess/util'
 import { play, playMoveSound } from '../../chess/sounds'
 import { sharedEngine } from '../../engine/engine'
+import { AnalysePanel } from './AnalysePanel'
 import { db, put, type LessonProgressRow } from '../../db/db'
 import { localize, localizeList } from '../../i18n/content'
 import { usePuzzle, type PuzzleStatus } from '../puzzles/usePuzzle'
@@ -871,6 +872,7 @@ export default function LessonPlayer() {
                         <GlossaryText text={localize(step.why, lang, `lessons.${lesson.id}.why.${keyIdx}`)} />
                       </p>
                     ) : null}
+                                      <AnalysePanel fen={step.fen} userUci={pz.frozen?.wrong} mode="yours" />
                   </div>
                 )}
                 {state === 'stepDone' && (step.kind === 'quiz' || (step.kind === 'puzzle' && step.why)) && (
@@ -878,6 +880,7 @@ export default function LessonPlayer() {
                     <p className="text-ui font-semibold leading-snug text-fg">
                       <GlossaryText text={localize(step.why!, lang, `lessons.${lesson.id}.why.${keyIdx}`)} />
                     </p>
+                                      <AnalysePanel fen={step.kind === 'puzzle' ? step.fen : ''} userUci={step.kind === 'puzzle' ? step.moves[0] : undefined} mode="solution" />
                   </div>
                 )}
                 {step.kind === 'walk' && (

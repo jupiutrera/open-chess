@@ -218,7 +218,7 @@ export const ENGLISH: Lesson[] = [
         kind: 'puzzle',
         fen: D5_FIGHT,
           before: D5_FIGHT_LAST,
-        text: l('Answer with the thematic capture: cxd5!', '¡Responde con la captura temática: cxd5!'),
+        text: l('Answer with the thematic central capture — trade your wing pawn for theirs.', 'Responde con la captura central temática: cambia tu peón de ala por el suyo.'),
         moves: uci(D5_FIGHT, 'cxd5'),
         why: l(
           'cxd5 is the English working as intended: your wing pawn exchanges itself for a central pawn. Black must now justify the recapture while White keeps developing.',
@@ -230,7 +230,7 @@ export const ENGLISH: Lesson[] = [
         kind: 'puzzle',
         fen: RECAPTURED_D5,
           before: RECAPTURED_D5_LAST,
-        text: l('Finish with the fianchetto bishop: Bg2!', '¡Termina con el alfil fianchettado: Ag2!'),
+        text: l('Finish the fianchetto — the bishop joins the central conversation at once.', 'Completa el fianchetto: el alfil se une enseguida a la conversación central.'),
         moves: uci(RECAPTURED_D5, 'Bg2'),
         why: l(
           'Bg2! finishes the fianchetto and immediately attacks d5 from the long diagonal. The English works because every piece joins the same central conversation.',
@@ -268,8 +268,8 @@ export const ENGLISH: Lesson[] = [
         fen: CENTRAL_D4,
           before: CENTRAL_D4_LAST,
         text: l(
-          'Reversed Sicilian: extra tempo opens lines — strike d4 first.',
-          'Siciliana invertida: el tiempo extra abre líneas; golpea d4 primero.',
+          'Reversed Sicilian: the extra tempo opens lines — strike in the centre first.',
+          'Siciliana invertida: el tempo extra abre líneas: golpea primero en el centro.',
         ),
         arrows: arrows('plan', 'd2d4'),
         marks: marks('key', 'e8 d4'),
@@ -303,7 +303,7 @@ export const ENGLISH: Lesson[] = [
         kind: 'puzzle',
         fen: BB4,
           before: BB4_LAST,
-        text: l('Black pins Nc3: seize d5 anyway!', '¡Clavan Cc3: toma d5 igualmente!'),
+        text: l('Black pins the knight — seize the central square anyway.', 'Negras clava al caballo: ocupa igualmente la casilla central.'),
         moves: uci(BB4, 'Nd5'),
         why: l(
           'Nd5 ignores the pin because the knight itself becomes the threat. It attacks b4, eyes c7 and asks Black whether the bishop sortie achieved anything at all.',
@@ -316,7 +316,7 @@ export const ENGLISH: Lesson[] = [
         kind: 'puzzle',
         fen: BISHOP_HIDE,
           before: BISHOP_HIDE_LAST,
-        text: l('Preserve the monster bishop: Bh1!', '¡Conserva el alfil monstruo: Ah1!'),
+        text: l('Preserve the monster bishop — keep the long diagonal alive.', 'Conserva al alfil monstruo: mantén viva la diagonal larga.'),
         moves: uci(BISHOP_HIDE, 'Bh1'),
         why: l(
           'Bh1! looks humble but keeps the long-diagonal bishop alive. Black spent two moves preparing a trade and leaves with nothing while your pressure remains.',
@@ -364,7 +364,7 @@ export const ENGLISH: Lesson[] = [
         kind: 'puzzle',
         fen: QUEEN_TRAP,
           before: QUEEN_TRAP_LAST,
-        text: l('Queen recaptured blindly: punish with Nxd5!', '¡Dama recapturó a ciegas: castiga con Cxd5!'),
+        text: l('The queen recaptured blindly — punish her with the knight capture.', 'La dama recapturó a ciegas: castígala con la captura de caballo.'),
         moves: uci(QUEEN_TRAP, 'Nxd5'),
         why: l(
           'Nxd5 wins the queen: recapture only trades queen for knight. d5 is the English square — your pieces aimed there first.',
@@ -376,7 +376,7 @@ export const ENGLISH: Lesson[] = [
         kind: 'puzzle',
         fen: OVEREXTENDED,
           before: OVEREXTENDED_LAST,
-        text: l('…e4 push: jump with Ng5!', '¡Avance …e4: salta con Cg5!'),
+        text: l('The pawn push came — jump beside it and keep the threats alive.', 'Vino el avance de peón: salta a su lado y mantén las amenazas vivas.'),
         moves: uci(OVEREXTENDED, 'Ng5'),
         why: l(
           'Ng5 steps aside but attacks e4 and keeps tactical threats alive. Black’s pawn is overextended, not strong, and d3 or Nc3 pressure comes next.',
@@ -389,7 +389,7 @@ export const ENGLISH: Lesson[] = [
         kind: 'puzzle',
         fen: OVER_D5,
           before: OVER_D5_LAST,
-        text: l('Remove the support: cxd5!', '¡Elimina el soporte: cxd5!'),
+        text: l('Remove the support in the centre — the pawn stays exposed.', 'Elimina el apoyo en el centro: el peón queda expuesto.'),
         moves: uci(OVER_D5, 'cxd5'),
         why: l(
           'cxd5 wins the central battle. The e4 pawn remains exposed, and Black’s knight will be driven into passive squares after the recapture.',
@@ -402,7 +402,7 @@ export const ENGLISH: Lesson[] = [
         kind: 'puzzle',
         fen: B5_BLUNDER,
           before: B5_BLUNDER_LAST,
-        text: l('…b5 copy: take it, cxb5!', '¡Copia …b5: tómalo, cxb5!'),
+        text: l('Black copied the push — simply take the pawn his flank forgot.', 'Negras copió el avance: toma sin más el peón que su flanco olvidó.'),
         moves: uci(B5_BLUNDER, 'cxb5'),
         why: l(
           'cxb5 simply takes the pawn because Black forgot the flank pawn’s influence. In the English, “free” wing space often costs material or opens lines against you.',
@@ -415,7 +415,7 @@ export const ENGLISH: Lesson[] = [
         kind: 'puzzle',
         fen: QUEEN_SPOILS,
           before: QUEEN_SPOILS_LAST,
-        text: l('Queen won for knight: use it, Qb3!', '¡Dama por caballo: úsala, Db3!'),
+        text: l('Queen won for a knight — use it with a double attack.', 'Dama ganada por un caballo: úsala con un doble ataque.'),
         moves: uci(QUEEN_SPOILS, 'Qb3'),
         why: l(
           'Qb3! develops with a double attack on d5 and b7. After winning queen for knight, active piece play prevents Black from organizing a defence.',

@@ -15,6 +15,7 @@ import { useSettings } from '../../settings'
 import { kvGet, kvSet } from '../../db/db'
 import { usePuzzle } from '../puzzles/usePuzzle'
 import { sharedEngine } from '../../engine/engine'
+import { AnalysePanel } from './AnalysePanel'
 import { TrainerStatus } from '../puzzles/TrainerStatus'
 import { teachingSquares } from './visualAids'
 import { shuffled } from './quizOrder'
@@ -417,7 +418,8 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                       <p className="text-ui font-semibold leading-snug text-fg">
                         <GlossaryText text={why} />
                       </p>
-                    </div>
+                                        <AnalysePanel fen={step.kind === 'puzzle' ? step.fen : ''} userUci={step.kind === 'puzzle' ? step.moves[0] : undefined} mode="solution" />
+                  </div>
                   )}
                   {pz.frozen && step.kind === 'puzzle' && (
                     <div className="pop mt-2 rounded-xl border-2 border-danger/60 bg-danger/10 px-3.5 py-3" data-testid="frozen-mistake">
@@ -427,7 +429,8 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                           <GlossaryText text={why} />
                         </p>
                       )}
-                    </div>
+                                        <AnalysePanel fen={step.fen} userUci={pz.frozen.wrong} mode="yours" />
+                  </div>
                   )}
                 {theirIdea && (
                   <div className="mt-2 rounded-xl border border-warn/60 bg-warn/10 px-3 py-2" data-testid="practice-their-idea">
