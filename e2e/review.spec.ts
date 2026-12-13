@@ -95,7 +95,8 @@ test('a retried move is marked like a puzzle answer, and Best move and Retry sta
   await move(page, 'e1', 'e2')
   await expect(page.locator('cg-board square.wrong')).toBeVisible()
   await expect(page.getByText('Not that one. Try again', { exact: true })).toBeVisible()
-  await expect(page.locator('cg-board square.wrong')).toHaveCount(0)
+  // the board hides a mark it no longer needs and keeps its node for the next one
+  await expect(page.locator('cg-board square.wrong')).toBeHidden()
   await expect(page.getByText('Find a better move', { exact: true })).toBeVisible()
   await expect(best).toBeVisible()
 
