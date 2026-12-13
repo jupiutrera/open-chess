@@ -5,7 +5,7 @@ import { beforeAll, describe, expect, it } from 'vitest'
 import { classifyMoves, type PositionEval } from '../review/classify'
 import { variantById } from './catalog'
 import { createRules, type Ffish, type Rules } from './rules'
-import { endScore, variantGradeRules } from './useVariantAssist'
+import { endScore, variantGradeRules } from './review'
 
 let rules: Rules
 

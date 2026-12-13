@@ -4,7 +4,7 @@ import { explainMove, explanationTheme, type Explanation } from './explain'
 import { THEMES } from '../puzzles/puzzlesData'
 import { annotatedPgn } from './pgnExport'
 import { moveNumberLabel } from './moveNumber'
-import { playLine } from './line'
+import { CHESS_REVIEW, lineSans, playLine } from './rules'
 import type { MoveReview } from './classify'
 import type { GameRow } from '../../db/db'
 
@@ -130,13 +130,18 @@ describe('moveNumberLabel', () => {
 describe('playLine', () => {
   const start = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1'
   it('steps into an engine line', () => {
-    const r = playLine(start, ['e2e4', 'e7e5', 'g1f3'], 2)
+    const r = playLine(CHESS_REVIEW, start, ['e2e4', 'e7e5', 'g1f3'], 2)
     expect(r.played).toBe(2)
     expect(r.last?.san).toBe('e5')
     expect(r.fen.split(' ')[0]).toBe('rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR')
   })
   it('step 0 is the position itself, and an illegal move ends the line', () => {
-    expect(playLine(start, ['e2e4'], 0)).toEqual({ fen: start, last: null, played: 0 })
-    expect(playLine(start, ['e2e4', 'e2e4', 'g1f3'], 3).played).toBe(1)
+    expect(playLine(CHESS_REVIEW, start, ['e2e4'], 0)).toEqual({ fen: start, last: null, played: 0 })
+    expect(playLine(CHESS_REVIEW, start, ['e2e4', 'e2e4', 'g1f3'], 3).played).toBe(1)
+  })
+  it('writes a line in SAN up to the first move that is not legal', () => {
+    expect(lineSans(CHESS_REVIEW, start, ['e2e4', 'e7e5', 'g1f3'])).toEqual(['e4', 'e5', 'Nf3'])
+    expect(lineSans(CHESS_REVIEW, start, ['e2e4', 'e7e5', 'g1f3'], 2)).toEqual(['e4', 'e5'])
+    expect(lineSans(CHESS_REVIEW, start, ['e2e4', 'e2e4'])).toEqual(['e4'])
   })
 })

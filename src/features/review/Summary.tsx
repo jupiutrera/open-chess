@@ -25,12 +25,15 @@ export function Summary({
   onSelect,
   keyMoments,
   startFen,
+  variant,
   onExport,
   onReanalyze,
   onVideo,
 }: {
   keyMoments: MoveReview[]
   startFen: string
+  /** the name of the variant the game was played in; it stands where a standard game names its opening */
+  variant?: string
   onExport: () => void
   onReanalyze: () => void
   /** absent where the browser cannot record video */
@@ -130,10 +133,16 @@ export function Summary({
           </tfoot>
         )}
       </table>
-      {game.opening && (
+      {variant ? (
         <p className="mt-3 text-sm text-fg-3">
-          {t('review.opening')}: <span className="text-fg-2">{game.opening}</span>
+          {t('review.variant')}: <span className="text-fg-2">{variant}</span>
         </p>
+      ) : (
+        game.opening && (
+          <p className="mt-3 text-sm text-fg-3">
+            {t('review.opening')}: <span className="text-fg-2">{game.opening}</span>
+          </p>
+        )
       )}
       {keyMoments.length > 0 && (
         <div className="mt-4 border-t border-line pt-3">

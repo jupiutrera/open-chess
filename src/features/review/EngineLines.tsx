@@ -1,11 +1,12 @@
 import { useTranslation } from 'react-i18next'
 import { ArrowsClockwise, CaretLeft, CaretRight } from '@phosphor-icons/react'
-import { uciLineToSan } from '../../chess/util'
 import type { PvLine } from '../../engine/engine'
 import { EngineLine } from '../analysis/EngineLine'
+import { lineSans, type ReviewRules } from './rules'
 
 /** The stored engine lines for the viewed position; picking one draws its first move. */
 export function EngineLines({
+  rules,
   fen,
   lines,
   missing,
@@ -15,6 +16,8 @@ export function EngineLines({
   onStep,
   onReanalyze,
 }: {
+  /** the rules the game was played by: they write the lines' moves */
+  rules: ReviewRules
   fen: string
   lines?: PvLine[]
   /** review made before lines were stored */
@@ -44,7 +47,7 @@ export function EngineLines({
       {lines.slice(0, 2).map((l, i) => {
         const open = picked === i
         // the picked line shows all its moves, the one on the board in bold
-        const sans = uciLineToSan(fen, l.pv, open ? undefined : 6)
+        const sans = lineSans(rules, fen, l.pv, open ? undefined : 6)
         return (
           <div key={i} className={open ? 'bg-raise' : ''}>
             <EngineLine score={l.score} sans={sans} open={open} step={step} pressed={open} onClick={() => onPick(i)} />

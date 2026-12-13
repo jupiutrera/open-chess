@@ -35,8 +35,3 @@ export function variantResumeUrl(live: LiveGame): string {
     resume: true,
   })
 }
-
-/** A finished variant game, move by move on its own board: what Review is for standard games. */
-export function variantReplayUrl(game: { id: string; variant: string }): string {
-  return `/variants/${game.variant}/play?game=${encodeURIComponent(game.id)}`
-}

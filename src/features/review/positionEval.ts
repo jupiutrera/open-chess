@@ -35,19 +35,23 @@ type History = SearchOptions['history']
  * The cache key of a search: depth, FEN, and the moves since the last capture or pawn move
  * (the FEN's halfmove clock), which are all a repetition can go back over. Null for a search
  * that could have seen a repetition but was given no history: it is not the review's search.
+ * `scope` names the rules when they are not chess (a variant's engine name): the same FEN is
+ * another position under other rules.
  */
-export function evalKey(depth: number, fen: string, history: History): string | null {
-  const clock = Number(fen.split(' ')[4]) || 0
-  if (!clock) return `${depth}|${fen}|`
+export function evalKey(depth: number, fen: string, history: History, scope = ''): string | null {
+  const fields = fen.split(' ')
+  // the halfmove clock is the next to last field (three-check puts its counter before it)
+  const clock = Number(fields[fields.length - 2]) || 0
+  if (!clock) return `${scope}${depth}|${fen}|`
   if (!history) return null
-  return `${depth}|${fen}|${history.moves.slice(-clock).join(' ')}`
+  return `${scope}${depth}|${fen}|${history.moves.slice(-clock).join(' ')}`
 }
 
 // Evaluations of this session, least recently used first
 const cache = new Map<string, PositionEval>()
 
-export function getCachedEval(depth: number, fen: string, history: History): PositionEval | undefined {
-  const k = evalKey(depth, fen, history)
+export function getCachedEval(depth: number, fen: string, history: History, scope?: string): PositionEval | undefined {
+  const k = evalKey(depth, fen, history, scope)
   const hit = k === null ? undefined : cache.get(k)
   if (k !== null && hit) {
     cache.delete(k)
@@ -57,8 +61,8 @@ export function getCachedEval(depth: number, fen: string, history: History): Pos
 }
 
 /** Keeps a full search's result (never a cut one: it would stand in for a real search). */
-export function putCachedEval(depth: number, pos: PositionEval, history: History) {
-  const k = evalKey(depth, pos.fen, history)
+export function putCachedEval(depth: number, pos: PositionEval, history: History, scope?: string) {
+  const k = evalKey(depth, pos.fen, history, scope)
   if (k === null || !pos.lines.length) return
   cache.delete(k)
   cache.set(k, pos)

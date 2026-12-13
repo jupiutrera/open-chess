@@ -37,6 +37,8 @@ export interface Ffish {
 export interface Rules {
   startFen(v: Variant): string
   newGame(v: Variant): VariantGame
+  /** A game that starts at `fen`, to look at a position on its own (the review's lines and retries). Dispose it when done. */
+  gameAt(v: Variant, fen: string): VariantGame
   /** What the move grading needs to know of a position: how many legal moves it has, and how one of them is written. */
   inspect(v: Variant, fen: string, uci?: string | null): { legalCount: number; san: string | null }
 }
@@ -47,6 +49,7 @@ export function createRules(ffish: Ffish): Rules {
   return {
     startFen: (v) => ffish.startingFen(v.engine),
     newGame: (v) => new VariantGame(new ffish.Board(v.engine), v),
+    gameAt: (v, fen) => new VariantGame(new ffish.Board(v.engine, fen), v),
     inspect: (v, fen, uci) => {
       const b = new ffish.Board(v.engine, fen)
       try {

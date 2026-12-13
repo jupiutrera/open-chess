@@ -29,7 +29,7 @@ export interface GameRow extends SyncRow {
   opening?: string
   /**
    * A variant game: the catalog id (src/features/variants/catalog.ts). Its PGN carries Fairy-Stockfish's
-   * notation, which chess.js can't read: readers of `pgn` skip these rows and replay `moves` instead.
+   * notation, which chess.js can't read: readers of `pgn` skip these rows, and the review replays `moves` instead.
    */
   variant?: string
   /** variant games: the moves in UCI from `startFen` */

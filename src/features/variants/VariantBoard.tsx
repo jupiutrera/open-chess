@@ -94,6 +94,8 @@ export interface VariantBoardProps {
   premoves?: Side
   /** the engine's suggestion, drawn as an arrow over the user's own drawings */
   hint?: { from: string; to: string } | null
+  /** arrows and circles the screen draws itself (the review's best move and lines), in chessground's brushes */
+  shapes?: BoardShape[]
   /** the quality of the move shown, on its destination square */
   badge?: { square: string; quality: Quality } | null
   /** a small picture of a position: no coordinates */
@@ -125,18 +127,24 @@ function placeQueued(pieces: Map<string, BoardPiece>, queue: Queued[], height: n
   return out
 }
 
-/** A drawn arrow (orig to dest) or circle (orig alone), in one of chessground's brushes. */
-type Brush = 'green' | 'red' | 'blue' | 'yellow'
-interface Shape {
+/** An arrow (orig to dest) or a circle (orig alone) in one of chessground's brushes, as the standard board takes them. */
+export interface BoardShape {
   orig: string
   dest?: string
-  brush: Brush
+  brush?: string
 }
-const BRUSHES: Brush[] = ['green', 'red', 'blue', 'yellow']
+/** A drawn arrow or circle. */
+interface Shape extends BoardShape {
+  brush: string
+}
+/** The brushes the user draws with. */
+const BRUSHES = ['green', 'red', 'blue', 'yellow']
 // the standard board's brushes, so drawings look the same on every board
 const BRUSH = chessgroundDefaults().drawable.brushes
+const brushOf = (name: string | undefined) => BRUSH[name ?? ''] ?? BRUSH.green
+const NO_SHAPES: BoardShape[] = []
 /** chessground's modifiers: Shift or Ctrl red, Alt or Meta blue, both yellow. */
-const brushOf = (e: ReactPointerEvent) => BRUSHES[(e.shiftKey || e.ctrlKey ? 1 : 0) + (e.altKey || e.metaKey ? 2 : 0)]
+const drawnBrush = (e: ReactPointerEvent) => BRUSHES[(e.shiftKey || e.ctrlKey ? 1 : 0) + (e.altKey || e.metaKey ? 2 : 0)]
 
 /** A board of any size for the variants (chessground only draws 8x8). Tap or drag to move; every square is a button. */
 export const VariantBoard = memo(function VariantBoard({
@@ -152,6 +160,7 @@ export const VariantBoard = memo(function VariantBoard({
   outcome,
   premoves,
   hint,
+  shapes: given = NO_SHAPES,
   badge,
   preview = false,
   className = '',
@@ -307,7 +316,7 @@ export const VariantBoard = memo(function VariantBoard({
       setQueue([])
       setPicked(null)
       if (!sq) return
-      setDrawing({ orig: sq, brush: brushOf(e) })
+      setDrawing({ orig: sq, brush: drawnBrush(e) })
       root.current?.setPointerCapture(e.pointerId)
       return
     }
@@ -385,6 +394,12 @@ export const VariantBoard = memo(function VariantBoard({
     return out
   }, [outcome, pieces, fairy])
 
+  // the screen's own shapes first, the user's drawings over them
+  const drawn = useMemo<BoardShape[]>(
+    () => [...given, ...(hint ? [{ orig: hint.from, dest: hint.to, brush: 'green' }] : []), ...shapes],
+    [given, hint, shapes],
+  )
+
   const squares = []
   for (let r = 0; r < height; r++)
     for (let c = 0; c < width; c++) {
@@ -451,7 +466,7 @@ export const VariantBoard = memo(function VariantBoard({
         >
           {squares}
         </div>
-        <Drawings shapes={hint ? [{ orig: hint.from, dest: hint.to, brush: 'green' }, ...shapes] : shapes} drawing={drawing} orientation={orientation} width={width} height={height} />
+        <Drawings shapes={drawn} drawing={drawing} orientation={orientation} width={width} height={height} />
         {outcome && kings && <OutcomeMarks kings={kings} outcome={outcome} orientation={orientation} width={width} height={height} />}
         {badge && <QualityBadge key={`${badge.square}${badge.quality}`} quality={badge.quality} style={cornerPercent(badge.square, orientation, 1.5, width, height)} />}
         {asking && promoTo && (
@@ -478,16 +493,17 @@ export const VariantBoard = memo(function VariantBoard({
   )
 })
 
-// chessground's measures, in squares: line width, arrow margin and circle stroke
-const LINE = 10 / 64
+// chessground's measures, in squares: arrow margin and circle stroke (a brush has its own line width)
 const MARGIN = 10 / 64
 const CIRCLE = [3 / 64, 4 / 64]
 
 /** The drawn arrows and circles, drawn as chessground draws them (knight jumps bent into an L, as on Board). */
-function Drawings({ shapes, drawing, orientation, width, height }: { shapes: Shape[]; drawing: Shape | null; orientation: Side; width: number; height: number }) {
+function Drawings({ shapes, drawing, orientation, width, height }: { shapes: BoardShape[]; drawing: Shape | null; orientation: Side; width: number; height: number }) {
   const uid = useId().replace(/[^\w-]/g, '')
   const all = drawing ? [...shapes, drawing] : shapes
   if (!all.length) return null
+  // one arrowhead per brush in use
+  const brushes = [...new Set(all.map((s) => brushOf(s.brush)))]
   const center = (sq: string) => {
     const { col, row } = squareCell(sq, orientation, width, height)
     return [col + 0.5, row + 0.5]
@@ -496,15 +512,15 @@ function Drawings({ shapes, drawing, orientation, width, height }: { shapes: Sha
     // over the pieces and the move dots, as on the standard board
     <svg className="pointer-events-none absolute inset-0 z-4 h-full w-full opacity-60" viewBox={`0 0 ${width} ${height}`} aria-hidden>
       <defs>
-        {BRUSHES.map((b) => (
-          <marker key={b} id={`${uid}-${b}`} orient="auto" overflow="visible" markerWidth={4} markerHeight={4} refX={2.05} refY={2}>
-            <path d="M0,0 V4 L3,2 Z" fill={BRUSH[b].color} />
+        {brushes.map((b) => (
+          <marker key={b.key} id={`${uid}-${b.key}`} orient="auto" overflow="visible" markerWidth={4} markerHeight={4} refX={2.05} refY={2}>
+            <path d="M0,0 V4 L3,2 Z" fill={b.color} />
           </marker>
         ))}
       </defs>
       {all.map((s, i) => {
         const current = s === drawing
-        const brush = BRUSH[s.brush]
+        const brush = brushOf(s.brush)
         const opacity = (brush.opacity || 1) * (current ? 0.9 : 1)
         const [x1, y1] = center(s.orig)
         if (!s.dest) return <circle key={i} cx={x1} cy={y1} r={0.5 - CIRCLE[1] / 2} fill="none" stroke={brush.color} strokeWidth={CIRCLE[current ? 0 : 1]} opacity={opacity} />
@@ -532,10 +548,10 @@ function Drawings({ shapes, drawing, orientation, width, height }: { shapes: Sha
             d={d}
             fill="none"
             stroke={brush.color}
-            strokeWidth={LINE * (current ? 0.85 : 1)}
+            strokeWidth={((brush.lineWidth || 10) / 64) * (current ? 0.85 : 1)}
             strokeLinecap="round"
             strokeLinejoin="round"
-            markerEnd={`url(#${uid}-${s.brush})`}
+            markerEnd={`url(#${uid}-${brush.key})`}
             opacity={opacity}
           />
         )

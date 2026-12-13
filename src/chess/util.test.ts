@@ -84,6 +84,9 @@ describe('moveNumbering', () => {
   it('falls back to move 1 without counters', () => {
     expect(moveNumbering('4k3/8/8/8/8/8/8/R3K3 w - -')).toEqual({ startNumber: 1, blackFirst: false })
   })
+  it('reads it past a variant counter (three-check) before the clocks', () => {
+    expect(moveNumbering('rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR b KQkq - 3+2 0 12')).toEqual({ startNumber: 12, blackFirst: true })
+  })
 })
 
 describe('capturedPieces', () => {

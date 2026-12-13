@@ -7,7 +7,6 @@ import { useSettings } from '../../settings'
 import { fmtDecimal } from '../../i18n/format'
 import { formatResult, gameOutcome, gameSpeed, userAccuracy, type Outcome } from './gameFilter'
 import { playerName } from '../play/playerName'
-import { variantReplayUrl } from '../variants/links'
 
 const SOURCE_ICON = { bot: Robot, local: Users, chesscom: Globe, lichess: Globe, pgn: FileText }
 const SOURCE_NAME = { bot: 'games.srcBot', local: 'games.srcLocal', chesscom: 'games.srcChesscom', lichess: 'games.srcLichess', pgn: 'games.srcPgn' } as const
@@ -68,9 +67,8 @@ export function Players({
 export function GameRowItem({ game, onDelete }: { game: GameRow; onDelete?: () => void }) {
   const { t } = useTranslation()
   const lang = useSettings((s) => s.lang)
-  // a variant game opens on its own board; Stockfish's review is for standard chess
   const Icon = game.variant ? SquaresFour : SOURCE_ICON[game.source]
-  const to = game.variant ? variantReplayUrl({ id: game.id, variant: game.variant }) : `/review/${game.id}`
+  const to = `/review/${game.id}`
   const variantName = game.variant ? t(`variants.v.${game.variant}.name`) : null
   const sourceName = variantName ?? t(SOURCE_NAME[game.source])
   const outcome = gameOutcome(game)

@@ -1,23 +1,22 @@
 import { useCallback, useEffect, useId, useMemo, useReducer, useRef, useState } from 'react'
-import { Link, Navigate, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { Chess } from 'chess.js'
 import { CaretLeft, CaretRight, ArrowsDownUp, ChartLineUp, MagnifyingGlass, DotsThreeVertical } from '@phosphor-icons/react'
 import { VideoExport, canExportVideo } from './video/VideoExport'
 import type { DrawShape } from '@lichess-org/chessground/draw'
 import { Board } from '../../board/Board'
 import { useBoardKeys } from '../../board/useBoardKeys'
 import { BoardLayout } from '../../board/BoardLayout'
-import { PlayerBar, SIDE_HUE } from '../../board/PlayerBar'
+import { PlayerBar, SIDE_HUE, SideAvatar } from '../../board/PlayerBar'
 import { MoveList } from '../../board/MoveList'
 import { EvalBar, EvalStrip } from '../../board/EvalBar'
 import { uciArrow } from '../../board/shapes'
 import { EvalGraph } from './EvalGraph'
-import { analyzeGame, getGame, parseGame } from './analyze'
-import { BAD_QUALITIES, KEY_QUALITIES, isBestLike, repetitionDraws, retryAccepted, terminalScore, type MoveReview } from './classify'
-import { capturedPieces, moveNumbering, playUci, uciOf } from '../../chess/util'
+import { analyzeGame, getGame } from './analyze'
+import { BAD_QUALITIES, KEY_QUALITIES, isBestLike, retryAccepted, type MoveReview } from './classify'
+import { capturedPieces, moveNumbering } from '../../chess/util'
 import { playMoveSound, play } from '../../chess/sounds'
-import { sharedEngine, type PvLine, type Score } from '../../engine/engine'
+import type { PvLine, Score } from '../../engine/engine'
 import type { GameRow } from '../../db/db'
 import { useSettings } from '../../settings'
 import { BoardScreenSkeleton, Panel, ProgressBar, Sheet, focusPageHeading, previousIsInApp, toast } from '../../ui/kit'
@@ -30,7 +29,8 @@ import { put } from '../../db/db'
 import { saveTextFile } from '../../ui/files'
 import { annotatedPgn } from './pgnExport'
 import { aboutReply, bestLineAt, explainPly, positionScore, type StoredReview } from './explain'
-import { playLine } from './line'
+import { playLine } from './rules'
+import { chessSource, type ReviewSource } from './source'
 import { NO_OVERLAY, overlayReducer, overlayView, type OverlayAction } from './overlay'
 import { ReviewActions, Summary } from './Summary'
 import { Coach, coachSentence, describeWhy } from './Coach'
@@ -38,47 +38,119 @@ import { moveNumberLabel } from './moveNumber'
 import { spokenSan } from '../../board/speech'
 import { EngineLines } from './EngineLines'
 import { MoveNav, NavButton } from '../analysis/MoveNav'
-import { variantReplayUrl } from '../variants/links'
+import { variantById } from '../variants/catalog'
+import { parsePosition } from '../variants/fen'
+import { variantMaterial } from '../variants/material'
+import { variantSource } from '../variants/review'
+import { loadRules } from '../variants/rules'
+import { VariantPositionBoard } from '../variants/VariantPositionBoard'
 
 type Mode = 'summary' | 'moves'
 /** analysis progress; `eta` is the estimated time left in ms, once there is a pace to go by */
 type Progress = { done: number; total: number; eta: number | null }
 
+interface Loaded {
+  game: GameRow
+  source: ReviewSource
+}
+
+/** The stored game and what it is reviewed with: chess and Stockfish, or its variant's rules and Fairy-Stockfish. */
+async function loadReview(id: string): Promise<Loaded | null> {
+  const game = await getGame(id)
+  if (!game) return null
+  if (!game.variant) {
+    try {
+      return { game, source: chessSource(game.pgn) }
+    } catch {
+      // a PGN chess.js can't read is no game to show
+      return null
+    }
+  }
+  const variant = variantById(game.variant)
+  if (!variant || !game.moves) return null
+  // the rules library downloads on first use; a failure here can be tried again
+  return { game, source: variantSource(game, variant, await loadRules()) }
+}
+
+/** The review of a saved game, standard or variant: the same screen over whatever the game was played with. */
 export default function Review() {
   const { id = '' } = useParams()
+  const { t } = useTranslation()
+  // undefined while it loads, null when there is no such game
+  const [loaded, setLoaded] = useState<Loaded | null | undefined>(undefined)
+  const [failed, setFailed] = useState(false)
+  const [attempt, setAttempt] = useState(0)
+
+  useEffect(() => {
+    let alive = true
+    let source: ReviewSource | undefined
+    setLoaded(undefined)
+    setFailed(false)
+    loadReview(id).then(
+      (r) => {
+        if (!alive) return r?.source.dispose()
+        source = r?.source
+        setLoaded(r)
+      },
+      () => alive && setFailed(true),
+    )
+    return () => {
+      alive = false
+      source?.dispose()
+    }
+  }, [id, attempt])
+
+  if (failed)
+    return (
+      <div className="flex flex-col items-start gap-3 p-6">
+        <p className="text-fg-2">{t('variants.loadFailed')}</p>
+        <button className="btn" onClick={() => setAttempt((n) => n + 1)}>
+          {t('common.retry')}
+        </button>
+      </div>
+    )
+  if (loaded === undefined) return <BoardScreenSkeleton />
+  if (loaded === null)
+    return (
+      <NotFound
+        title={t('review.notFound')}
+        action={
+          <Link to="/games" className="btn btn-primary">
+            {t('nav.games')}
+          </Link>
+        }
+      />
+    )
+  return <ReviewScreen key={loaded.game.id} row={loaded.game} source={loaded.source} />
+}
+
+function ReviewScreen({ row, source }: { row: GameRow; source: ReviewSource }) {
   const { t, i18n } = useTranslation()
   const nav = useNavigate()
   const depth = useSettings((s) => s.reviewDepth)
-  const [game, setGame] = useState<GameRow | null | undefined>(undefined)
+  const { parsed, rules } = source
+  const variant = source.variant?.variant
+  const total = parsed.moves.length
+  const [game, setGame] = useState(row)
   const [progress, setProgress] = useState<Progress | null>(null)
   const [engineFailed, setEngineFailed] = useState(false)
   // ?ply=N is the moves view on that move (0 too); without it, the summary. Kept in the URL so a reload stays put
   const [search, setSearch] = useSearchParams()
-  const startPly = Math.max(0, Math.floor(Number(search.get('ply')) || 0))
   const [mode, setMode] = useState<Mode>(search.has('ply') ? 'moves' : 'summary')
-  const [ply, setPly] = useState(startPly)
+  // a ?ply past the end of the game lands on its last move
+  const [ply, setPly] = useState(() => Math.min(total, Math.max(0, Math.floor(Number(search.get('ply')) || 0))))
   const [moreOpen, setMoreOpen] = useState(false)
   const headerRef = useRef<HTMLDivElement>(null)
   const keyLabelId = useId()
-  const [orientation, setOrientation] = useState<'white' | 'black'>('white')
+  const [orientation, setOrientation] = useState<'white' | 'black'>(row.userColor === 'b' ? 'black' : 'white')
   // the best move, a retry or a picked engine line, shown over the viewed move
   const [overlay, dispatch] = useReducer(overlayReducer, NO_OVERLAY)
   const { variation, retry, lineArrow, lineStep } = overlayView(overlay)
   const [videoOpen, setVideoOpen] = useState(false)
   // set each render while a line is picked: the board keys step through it instead of the game
   const lineKeys = useRef<((p: number) => boolean) | null>(null)
-
-  useEffect(() => {
-    let alive = true
-    void getGame(id).then((g) => {
-      if (!alive) return
-      setGame(g ?? null)
-      if (g?.userColor === 'b') setOrientation('black')
-    })
-    return () => {
-      alive = false
-    }
-  }, [id])
+  // the position a move has just been played into: its piece slides there (the variant board is told; the standard one sees it)
+  const [played, setPlayed] = useState<string | null>(null)
 
   const retryTimer = useRef<ReturnType<typeof setTimeout>>(undefined)
   // bumped whenever the retry is abandoned, so a pending engine check or reset timer is dropped
@@ -98,9 +170,9 @@ export default function Review() {
   )
   const flip = useCallback(() => setOrientation((o) => (o === 'white' ? 'black' : 'white')), [])
 
-  // analyze when missing; Stockfish can't review a variant game (it opens in its own replay instead)
+  // analyze when missing
   useEffect(() => {
-    if (!game || game.review || game.variant) return
+    if (game.review) return
     const signal = { cancelled: false }
     setProgress({ done: 0, total: 1, eta: null })
     setEngineFailed(false)
@@ -108,47 +180,48 @@ export default function Review() {
     // time left from the pace so far; the first moves include the engine's start-up, so wait for a few
     const onProgress = (done: number, total: number) =>
       setProgress({ done, total, eta: done >= 3 && done < total ? ((performance.now() - t0) / done) * (total - done) : null })
-    analyzeGame(game, depth, onProgress, signal).then(
-      (review) => {
-        if (review && !signal.cancelled) {
-          setGame({ ...game, review })
-          setProgress(null)
-        }
-      },
-      () => !signal.cancelled && setEngineFailed(true),
-    )
+    source
+      .analyst(depth)
+      .then((analyst) => analyzeGame(game, parsed, depth, analyst, onProgress, signal))
+      .then(
+        (review) => {
+          if (review && !signal.cancelled) {
+            setGame({ ...game, review })
+            setProgress(null)
+          }
+        },
+        () => !signal.cancelled && setEngineFailed(true),
+      )
     return () => {
       signal.cancelled = true
-      sharedEngine().stop()
+      source.stop()
     }
-  }, [game, depth])
+  }, [game, depth, source, parsed])
 
-  const parsed = useMemo(() => (game && !game.variant ? parseGame(game.pgn) : null), [game])
-  const sans = useMemo(() => parsed?.moves.map((m) => m.san) ?? [], [parsed])
-  const qualities = useMemo(() => game?.review?.moves.map((m) => m.quality), [game?.review])
-  const review = game?.review
-  const total = parsed?.moves.length ?? 0
+  const sans = useMemo(() => parsed.moves.map((m) => m.san), [parsed])
+  const qualities = useMemo(() => game.review?.moves.map((m) => m.quality), [game.review])
+  const review = game.review
   // the summary shows where the game ended, with the result on the kings
   const at = mode === 'summary' && review ? total : ply
   // the turning points: great finds and errors, the user's own when we know their colour
   const keyMoments = useMemo(
     () =>
       (review?.moves ?? []).filter(
-        (m) => KEY_QUALITIES.includes(m.quality) && (!game?.userColor || m.color === game.userColor || m.quality === 'blunder'),
+        (m) => KEY_QUALITIES.includes(m.quality) && (!game.userColor || m.color === game.userColor || m.quality === 'blunder'),
       ),
-    [review, game?.userColor],
+    [review, game.userColor],
   )
 
   const exportPgn = () => {
-    if (!game) return
     const name = `${game.white}-${game.black}-${localDay(game.date)}`.replace(/[^\w-]+/g, '_')
     void saveTextFile(`${name}.pgn`, annotatedPgn(game, (q) => t(`review.q.${q}`)), 'application/x-chess-pgn').catch(() => {})
   }
 
   const reanalyze = async () => {
-    if (!game) return
     // dropping the stored review makes the analysis effect run again at the current depth
     const fresh = await put<GameRow>('games', { ...game, review: undefined })
+    // a retry still waiting for the engine is about the review that goes
+    switchOverlay({ type: 'clear' })
     setMode('summary')
     setGame(fresh)
   }
@@ -156,14 +229,11 @@ export default function Review() {
   // shows move `p`, coming from move `from`; any step from the summary opens the moves view
   const moveTo = useCallback(
     (p: number, from: number) => {
-      if (!parsed) return
       const next = Math.max(0, Math.min(total, p))
       switchOverlay({ type: 'clear' })
-      if (next === from + 1 && from < total) {
-        const c = new Chess(parsed.fens[from])
-        const m = playUci(c, parsed.moves[from].uci)
-        if (m) playMoveSound(m)
-      }
+      const forward = next === from + 1 && from < total
+      if (forward) playMoveSound(parsed.moves[from])
+      setPlayed(forward ? parsed.fens[next] : null)
       if (review) setMode('moves')
       setPly(next)
     },
@@ -180,9 +250,10 @@ export default function Review() {
 
   // why the viewed move was bad; the line after it starts with the opponent's reply
   const { why, replyLine } = useMemo(() => {
-    if (!review || !parsed || at === 0) return { why: null, replyLine: undefined }
+    // the reasons are read off the position with the rules of chess: a variant's moves get their grade alone
+    if (!review || variant || at === 0) return { why: null, replyLine: undefined }
     return { why: explainPly(review, parsed.fens, at), replyLine: bestLineAt(review, at) }
-  }, [review, parsed, at])
+  }, [review, parsed, at, variant])
 
   const keyGoto = useCallback((p: number) => lineKeys.current?.(p) || goto(p), [goto])
   useBoardKeys({ ply: at, total, goto: keyGoto, flip })
@@ -190,7 +261,7 @@ export default function Review() {
   // the view and the move go to the URL (replacing the entry), so a reload or a shared link opens the same place
   const wantPly = mode === 'moves' ? String(ply) : null
   useEffect(() => {
-    if (!parsed || ply > parsed.moves.length || search.get('ply') === wantPly) return
+    if (search.get('ply') === wantPly) return
     setSearch(
       (prev) => {
         const next = new URLSearchParams(prev)
@@ -200,7 +271,7 @@ export default function Review() {
       },
       { replace: true },
     )
-  }, [parsed, ply, wantPly, search, setSearch])
+  }, [wantPly, search, setSearch])
 
   // on phones the summary leaves the page scrolled down to the panel: bring the whole board back into view
   const prevMode = useRef(mode)
@@ -211,39 +282,17 @@ export default function Review() {
     headerRef.current?.closest('.board-layout')?.querySelector('.bl-board')?.scrollIntoView({ block: 'start' })
   }, [mode])
 
-  // a ?ply past the end of the game lands on its last move
-  useEffect(() => {
-    if (parsed && ply > parsed.moves.length) setPly(parsed.moves.length)
-  }, [parsed, ply])
-
-  if (game === undefined) return <BoardScreenSkeleton />
-  // a variant game's PGN isn't standard chess: its moves are shown on the variant's own board
-  if (game?.variant) return <Navigate to={variantReplayUrl({ id: game.id, variant: game.variant })} replace />
-  if (parsed && ply > parsed.moves.length) return <BoardScreenSkeleton />
-  if (game === null || !parsed)
-    return (
-      <NotFound
-        title={t('review.notFound')}
-        action={
-          <Link to="/games" className="btn btn-primary">
-            {t('nav.games')}
-          </Link>
-        }
-      />
-    )
-
   const current: MoveReview | undefined = review && at > 0 ? review.moves[at - 1] : undefined
   const positionLines = mode === 'moves' && !variation && !retry ? review?.lines?.[at] : undefined
   const pickedLine = lineArrow !== null ? positionLines?.[lineArrow] : undefined
-  const lineView = pickedLine && lineStep > 0 ? playLine(parsed.fens[at], pickedLine.pv, lineStep) : null
-  const lineLength = pickedLine ? playLine(parsed.fens[at], pickedLine.pv, pickedLine.pv.length).played : 0
+  const lineView = pickedLine && lineStep > 0 ? playLine(rules, parsed.fens[at], pickedLine.pv, lineStep) : null
+  const lineLength = pickedLine ? playLine(rules, parsed.fens[at], pickedLine.pv, pickedLine.pv.length).played : 0
   const stepLine = (d: number) => {
     const next = Math.max(0, Math.min(lineLength, lineStep + d))
     if (next === lineStep || !pickedLine) return
-    if (next > lineStep) {
-      const m = playLine(parsed.fens[at], pickedLine.pv, next).last
-      if (m) playMoveSound(m)
-    }
+    const m = next > lineStep ? playLine(rules, parsed.fens[at], pickedLine.pv, next).last : null
+    if (m) playMoveSound(m)
+    setPlayed(m?.fen ?? null)
     dispatch({ type: 'step', step: next })
   }
   lineKeys.current = pickedLine
@@ -291,58 +340,64 @@ export default function Review() {
 
   const h = parsed.headers
   const result = (h.Result ?? game.result) as '1-0' | '0-1' | '1/2-1/2' | '*'
-  const outcome = at === total && !variation && !retry && !lineView && result !== '*' ? { result, reason: endReason(h.Termination, fen) } : null
+  const outcome =
+    at === total && !variation && !retry && !lineView && result !== '*' ? { result, reason: endReason(h.Termination, rules.isCheckmate(fen)) } : null
 
-  const cap = capturedPieces(fen, parsed.startFen)
+  const position = variant ? parsePosition(fen) : null
+  const cap = variant ? variantMaterial(variant, position) : capturedPieces(fen, parsed.startFen)
   const bot = game.botId ? botById(game.botId) : undefined
   // chess.js fills missing headers with "?": the names stored with the game are better then
   const header = (v: string | undefined) => (v && v !== '?' ? v : undefined)
   const whiteName = playerName(header(h.White) ?? game.white, game.source, t)
   const blackName = playerName(header(h.Black) ?? game.black, game.source, t)
-  const bar = (c: 'w' | 'b') => (
-    <PlayerBar
-      name={c === 'w' ? whiteName : blackName}
-      rating={c === 'w' ? h.WhiteElo || game.whiteElo : h.BlackElo || game.blackElo}
-      color={c}
-      captured={c === 'w' ? cap.byWhite : cap.byBlack}
-      advantage={c === 'w' ? cap.diff : -cap.diff}
-      hue={bot && game.userColor && c !== game.userColor ? bot.hue : SIDE_HUE[c]}
-      avatar={bot && game.userColor && c !== game.userColor ? <BotAvatar bot={bot} size={40} /> : undefined}
-    />
-  )
+  const bar = (c: 'w' | 'b') => {
+    const elo = c === 'w' ? h.WhiteElo || game.whiteElo : h.BlackElo || game.blackElo
+    // three-check: each bar counts the checks its side has given, as during the game
+    const checks = position?.checksLeft ? t('variants.checksGiven', { n: 3 - position.checksLeft[c === 'w' ? 'b' : 'w'] }) : null
+    const isBot = !!bot && !!game.userColor && c !== game.userColor
+    return (
+      <PlayerBar
+        name={c === 'w' ? whiteName : blackName}
+        rating={checks ? [elo, checks].filter(Boolean).join(' · ') : elo}
+        color={c}
+        captured={c === 'w' ? cap.byWhite : cap.byBlack}
+        advantage={c === 'w' ? cap.diff : -cap.diff}
+        hue={isBot ? bot.hue : SIDE_HUE[c]}
+        // two players at one screen keep the avatars they had during the game
+        avatar={isBot ? <BotAvatar bot={bot} size={40} /> : game.source === 'local' ? <SideAvatar side={c} /> : undefined}
+      />
+    )
+  }
 
   const showBest = () => {
     if (!current?.bestUci) return
-    const c = new Chess(parsed.fens[at - 1])
-    const m = playUci(c, current.bestUci)
+    const m = rules.play(parsed.fens[at - 1], current.bestUci)
     if (!m) return
     playMoveSound(m)
-    switchOverlay({ type: 'best', variation: { fen: c.fen(), lastMove: [m.from, m.to], quality: 'best' } })
+    setPlayed(m.fen)
+    switchOverlay({ type: 'best', variation: { fen: m.fen, lastMove: [m.from, m.to], quality: 'best' } })
   }
 
   const startRetry = () => switchOverlay({ type: 'retry', phase: 'waiting' })
 
   const onRetryMove = async (from: string, to: string, promotion?: string) => {
-    if (!current) return
+    if (!current || !review) return
     const before = parsed.fens[at - 1]
-    const c = new Chess(before)
-    const m = playUci(c, from + to + (promotion ?? ''))
+    const uci = from + to + (promotion ?? '')
+    const m = rules.play(before, uci)
     if (!m) return
     playMoveSound(m)
+    setPlayed(m.fen)
     cancelRetry()
     const gen = retryGen.current
-    const uci = uciOf(m)
+    const lastMove: [string, string] = [m.from, m.to]
+    // the move stays on the board while the engine looks at it
+    dispatch({ type: 'retry', phase: 'waiting', variation: { fen: m.fen, lastMove } })
     let good = uci === current.bestUci && uci !== current.uci
     if (!good && uci !== current.uci) {
-      const moves = [...parsed.moves.slice(0, at - 1).map((x) => x.uci), uci]
       let after: Score
       try {
-        // a mating or stalemating retry ends the game, so the engine has no lines to score it;
-        // nor does a third repetition, which is a draw
-        after =
-          terminalScore(c.fen()) ??
-          (repetitionDraws([...parsed.fens.slice(0, at), c.fen()])[at] ? { cp: 0 } : null) ??
-          (await sharedEngine().search(c.fen(), { depth: 12, history: { startFen: parsed.startFen, moves } })).lines[0]?.score ?? { cp: 0 }
+        after = await source.retryScore(at, uci, m.fen)
       } catch {
         if (gen !== retryGen.current) return
         toast(t('review.retryFailed'), 'error')
@@ -351,15 +406,15 @@ export default function Review() {
       }
       // the user moved on (or moved again) while the engine was thinking
       if (gen !== retryGen.current) return
-      const beforePos = { fen: before, score: positionScore(review!, at - 1), lines: positionLinesFor(review!, at - 1, current.bestUci) }
-      good = retryAccepted(beforePos, { fen: c.fen(), lines: [], score: after }, uci, current.uci)
+      const beforePos = { fen: before, score: positionScore(review, at - 1), lines: positionLinesFor(review, at - 1, current.bestUci) }
+      good = retryAccepted(beforePos, { fen: m.fen, lines: [], score: after }, uci, current.uci, rules.grade)
     }
     if (good) {
       play('correct')
-      dispatch({ type: 'retry', phase: 'right', variation: { fen: c.fen(), lastMove: [m.from, m.to], quality: 'best' } })
+      dispatch({ type: 'retry', phase: 'right', variation: { fen: m.fen, lastMove, quality: 'best' } })
     } else {
       play('wrong')
-      dispatch({ type: 'retry', phase: 'wrong', variation: { fen: c.fen(), lastMove: [m.from, m.to], quality: 'mistake' } })
+      dispatch({ type: 'retry', phase: 'wrong', variation: { fen: m.fen, lastMove, quality: 'mistake' } })
       retryTimer.current = setTimeout(() => dispatch({ type: 'retry', phase: 'waiting' }), 900)
     }
   }
@@ -367,7 +422,11 @@ export default function Review() {
   const userColor = game.userColor
   const retryable = current && BAD_QUALITIES.includes(current.quality)
   const inMoves = mode === 'moves' && !!review
-  const onVideo = canExportVideo() ? () => setVideoOpen(true) : undefined
+  // the video draws a standard board
+  const onVideo = !variant && canExportVideo() ? () => setVideoOpen(true) : undefined
+  const variantName = variant ? t(`variants.v.${variant.id}.name`) : undefined
+  // a retry is one move: none while the one just tried is being looked at
+  const movable = retry === 'waiting' && !variation && !!current
   const announcement = !inMoves
     ? ''
     : current
@@ -388,16 +447,32 @@ export default function Review() {
       bottom={orientation === 'white' ? bar('w') : bar('b')}
       evalBar={review ? <EvalBar score={score} orientation={orientation} /> : undefined}
       board={
-        <Board
-          fen={fen}
-          orientation={orientation}
-          lastMove={lastMove}
-          shapes={shapes}
-          badge={badge || null}
-          outcome={outcome}
-          movable={retry === 'waiting' && current ? (current.color === 'w' ? 'white' : 'black') : 'none'}
-          onMove={onRetryMove}
-        />
+        source.variant ? (
+          <VariantPositionBoard
+            rules={source.variant.rules}
+            variant={source.variant.variant}
+            fen={fen}
+            orientation={orientation === 'white' ? 'w' : 'b'}
+            lastMove={lastMove}
+            slide={played === fen}
+            shapes={shapes}
+            badge={badge || null}
+            outcome={outcome}
+            movable={movable}
+            onMove={onRetryMove}
+          />
+        ) : (
+          <Board
+            fen={fen}
+            orientation={orientation}
+            lastMove={lastMove}
+            shapes={shapes}
+            badge={badge || null}
+            outcome={outcome}
+            movable={movable ? (current.color === 'w' ? 'white' : 'black') : 'none'}
+            onMove={onRetryMove}
+          />
+        )
       }
       side={
         <Panel className="flex flex-col overflow-hidden lg:h-full">
@@ -452,6 +527,7 @@ export default function Review() {
               onSelect={goto}
               keyMoments={keyMoments}
               startFen={parsed.startFen}
+              variant={variantName}
               onExport={exportPgn}
               onReanalyze={reanalyze}
               onVideo={onVideo}
@@ -466,9 +542,11 @@ export default function Review() {
                 onBest={showBest}
                 onRetry={retryable ? startRetry : undefined}
                 opening={game.opening}
+                variant={variantName}
               />
               {!variation && !retry && (
                 <EngineLines
+                  rules={rules}
                   fen={parsed.fens[at]}
                   lines={positionLines}
                   missing={!review.lines}
@@ -542,13 +620,16 @@ export default function Review() {
               </button>
             }
             extra={
-              <NavButton titled label={t('nav.analysis')} onClick={() => nav(`/analysis?fen=${encodeURIComponent(fen)}`)}>
-                <MagnifyingGlass size={22} weight="bold" />
-              </NavButton>
+              // the analysis board is Stockfish's: it knows standard chess only
+              variant ? undefined : (
+                <NavButton titled label={t('nav.analysis')} onClick={() => nav(`/analysis?fen=${encodeURIComponent(fen)}`)}>
+                  <MagnifyingGlass size={22} weight="bold" />
+                </NavButton>
+              )
             }
           />
           {/* a sheet: fixed on screen, so it can live in the panel */}
-          {review && (
+          {review && !variant && (
             <VideoExport
               open={videoOpen}
               onClose={() => setVideoOpen(false)}
@@ -592,10 +673,10 @@ function positionLinesFor(review: StoredReview, i: number, bestUci: string | nul
   return bestUci ? [{ multipv: 1, depth: review.depth, score: positionScore(review, i), pv: [bestUci] }] : []
 }
 
-/** Normalises our own, Lichess and chess.com termination headers. */
-function endReason(termination: string | undefined, fen: string): string {
+/** Normalises our own, Lichess and chess.com termination headers; `mate` is what the final position itself says. */
+function endReason(termination: string | undefined, mate: boolean): string {
   const t = (termination ?? '').toLowerCase()
-  if (new Chess(fen).isCheckmate() || t.includes('checkmate')) return 'checkmate'
+  if (mate || t.includes('checkmate')) return 'checkmate'
   if (t.includes('resign')) return 'resign'
   if (t.includes('time')) return 'timeout'
   return t || 'other'
