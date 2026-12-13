@@ -113,7 +113,8 @@ test('a variant game against a bot has the evaluation bar and move feedback', as
 
 test('with Black, Undo does nothing before the user has moved', async ({ page }) => {
   await page.goto('/#/variants/gardner/play?bot=lola&color=b&tc=none')
-  await expect(page.locator('.vboard .vsq')).toHaveCount(25)
+  // the first variant board of a run waits for the rules library to load
+  await expect(page.locator('.vboard .vsq')).toHaveCount(25, { timeout: 30_000 })
   // the bot opens, then the user has not moved yet: nothing of theirs to take back
   await expect(async () => expect(await page.locator('[data-sq$="2"][aria-label*="White"]').count()).toBeLessThan(5)).toPass({ timeout: 30_000 })
   await expect(page.getByRole('button', { name: 'Undo' })).toBeDisabled()

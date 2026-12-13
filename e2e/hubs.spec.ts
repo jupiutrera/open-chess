@@ -60,3 +60,37 @@ test('rows inside a panel draw their focus ring inside, where the panel cannot c
     expect(await link.evaluate((el) => getComputedStyle(el).outlineOffset), path).toBe('-2px')
   }
 })
+
+test('the tab chosen in Openings survives a reload', async ({ page }) => {
+  await page.goto('/#/openings')
+  await page.getByRole('radio', { name: 'Repertoire' }).click()
+  await expect(page).toHaveURL(/tab=repertoire/)
+  await page.reload()
+  await expect(page.getByRole('radio', { name: 'Repertoire' })).toBeChecked()
+  await expect(page.getByRole('radio', { name: 'Explorer' })).not.toBeChecked()
+})
+
+test('the opening explorer offers Retry when its stats cannot be loaded', async ({ page }) => {
+  await page.goto('/#/settings')
+  await page.getByLabel('Lichess token (optional)').fill('e2e-token')
+  await page.route(/explorer\.lichess\.ovh/, (route) => route.abort())
+  await page.goto('/#/openings')
+  await page.getByRole('radio', { name: 'Masters' }).click()
+  const alert = page.getByRole('alert').filter({ hasText: /Couldn't load Lichess stats/ })
+  await expect(alert).toBeVisible()
+  // the named continuations stay underneath as the fallback
+  await expect(page.getByRole('button', { name: /^e4/ }).first()).toBeVisible()
+
+  await page.unroute(/explorer\.lichess\.ovh/)
+  await page.route(/explorer\.lichess\.ovh/, (route) =>
+    route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      headers: { 'access-control-allow-origin': '*' },
+      body: JSON.stringify({ white: 600, draws: 300, black: 100, moves: [{ uci: 'c2c4', san: 'c4', white: 60, draws: 30, black: 10, averageRating: 2400 }] }),
+    }),
+  )
+  await alert.getByRole('button', { name: 'Retry' }).click()
+  await expect(page.getByRole('alert').filter({ hasText: /Couldn't load Lichess stats/ })).toHaveCount(0)
+  await expect(page.getByRole('button', { name: /c4/ }).first()).toBeVisible()
+})

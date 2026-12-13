@@ -129,7 +129,8 @@ function Trainer({ side }: { side: 'w' | 'b' }) {
             {queue && !card && total !== 0 && (
               <div className="pop">
                 <p className="mb-4 text-lg font-bold">{t('openings.allDone')}</p>
-                <button className="btn w-full" onClick={() => nav('/openings')}>
+                {/* back to the tab the trainer is opened from */}
+                <button className="btn w-full" onClick={() => nav('/openings?tab=repertoire')}>
                   {t('common.back')}
                 </button>
               </div>

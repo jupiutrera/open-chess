@@ -10,7 +10,8 @@ import { MoveList } from '../../board/MoveList'
 import { PieceIcon } from '../../board/PieceIcon'
 import { useGame } from '../../chess/useGame'
 import { parseUci } from '../../chess/util'
-import { Panel, Segmented, Sheet, Skeleton, focusPageHeading, toast, useOnline } from '../../ui/kit'
+import { ErrorNotice, Panel, Segmented, Sheet, Skeleton, focusPageHeading, toast, useOnline } from '../../ui/kit'
+import { useUrlState } from '../../ui/useUrlState'
 import { latestOpening, namedContinuations, searchOpenings, type Opening } from './openingsData'
 import { ExplorerError, cachedExplorer, fetchExplorer, type ExplorerDb, type ExplorerErrorKind, type ExplorerResult } from './explorerApi'
 import { addLine, removeLine } from './repertoire'
@@ -19,16 +20,20 @@ import { fmtCompact } from '../../i18n/format'
 import { MoveNav } from '../analysis/MoveNav'
 
 type Tab = 'explorer' | 'repertoire'
+const TABS: readonly Tab[] = ['explorer', 'repertoire']
 
 export default function Openings() {
   const { t } = useTranslation()
-  const [tab, setTab] = useState<Tab>('explorer')
+  // the tab lives in the URL, so a reload or coming back from the trainer opens the same one (as in Play and Import)
+  const [tab, setTab] = useUrlState<Tab>('tab', 'explorer', TABS)
   const game = useGame()
   const [orientation, setOrientation] = useState<'w' | 'b'>('w')
   const [source, setSource] = useState<ExplorerDb | 'local'>('local')
   // results and errors carry the position they belong to, so a new one never shows the last one's
   const [statsFor, setStatsFor] = useState<{ key: string; data: ExplorerResult } | null>(null)
   const [errorFor, setErrorFor] = useState<{ key: string; kind: ExplorerErrorKind } | null>(null)
+  // bumped by Retry, to ask again for the position on screen
+  const [attempt, setAttempt] = useState(0)
   const [named, setNamed] = useState<{ san: string; uci: string; opening: Opening }[]>([])
   const [opening, setOpening] = useState<Opening | undefined>()
   const [search, setSearch] = useState(false)
@@ -68,7 +73,14 @@ export default function Openings() {
       clearTimeout(timer)
       ctrl.abort()
     }
-  }, [game.fen, source, online])
+  }, [game.fen, source, online, attempt])
+
+  const retryStats = () => {
+    setErrorFor(null)
+    setAttempt((n) => n + 1)
+  }
+  // a token is fixed in Settings and a lost connection comes back alone: only these two can be repeated
+  const retryable = online && (statsError === 'rate-limited' || statsError === 'other')
 
   const flip = () => setOrientation((o) => (o === 'w' ? 'b' : 'w'))
   useBoardKeys({ ply: game.ply, total: game.sans.length, goto: game.goto, flip })
@@ -162,17 +174,20 @@ export default function Openings() {
                     </div>
                   ) : (
                     <>
-                      {source !== 'local' && (statsError || !online) && (
+                      {source !== 'local' && retryable && (
+                        <ErrorNotice
+                          className="px-4 pt-3"
+                          text={t(statsError === 'rate-limited' ? 'openings.rateLimited' : 'openings.explorerError')}
+                          onRetry={retryStats}
+                        />
+                      )}
+                      {source !== 'local' && !retryable && (statsError || !online) && (
                         <p className="px-4 pt-3 text-sm text-fg-3">
                           {!online
                             ? t('openings.offlineStats')
                             : statsError === 'no-token'
                               ? t('openings.needToken')
-                              : statsError === 'unauthorized'
-                                ? t('openings.badToken')
-                                : statsError === 'rate-limited'
-                                  ? t('openings.rateLimited')
-                                  : t('openings.explorerError')}{' '}
+                              : t('openings.badToken')}{' '}
                           {online && (statsError === 'no-token' || statsError === 'unauthorized') && (
                             <Link to="/settings" className="font-semibold text-accent underline underline-offset-2">
                               {t('nav.settings')}
