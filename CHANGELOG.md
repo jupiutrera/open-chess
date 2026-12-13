@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.13.2](https://github.com/jupiutrera/open-chess/compare/v0.13.1...v0.13.2) (2026-12-13)
+
+
+### Bug fixes
+
+* Settings are kept after reloading the app ([#91](https://github.com/jupiutrera/open-chess/issues/91)) ([aeb538b](https://github.com/jupiutrera/open-chess/commit/aeb538b590725c5a9e82669e4e4cf5ad4ef4ce59))
+* The Elo change of a challenge bot shows a proper minus sign ([#90](https://github.com/jupiutrera/open-chess/issues/90)) ([16a4b92](https://github.com/jupiutrera/open-chess/commit/16a4b923e0c7440e8d58ae3c9bf9e645b69f9655)), closes [#85](https://github.com/jupiutrera/open-chess/issues/85)
+
 ## [0.13.1](https://github.com/jupiutrera/open-chess/compare/v0.13.0...v0.13.1) (2026-12-04)
 
 
