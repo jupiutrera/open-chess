@@ -1,76 +1,76 @@
 {
-  "lessons": {
-    "masterclass-kasparov-fight": {
-      "title": "L’école de Kasparov : le pion imparable",
-      "intro": "Le pion fait dame avec échec — et perd la nouvelle dame exprès. Voyez pourquoi la prendre gagne quand même.",
-      "steps": [
-        "Sacrifie le pion en course : sa promotion attire le roi hors de sa place.",
-        "Aux Noirs de jouer. Pousse le pion jusqu’à la dame.",
-        "Regardez la suite de la partie : le leurrage fonctionne."
-      ],
-      "why": {
-        "1": "c3 ! Cxa2 c2 ! Dd4 cxd1=D+ — promotion-leurre : le roi prend, le cavalier saute en c5, les dames s’échangent."
-      },
-      "notes": {
-        "2": {
-          "1": "Le cavalier atterrit en c5 avec tempo — c'était le point de la promotion.",
-          "3": "La tour reprend en d8 avec échec — les Noirs gagnent la finale.",
-          "5": "Cavalier en f2 fourche roi et tour — la partie finit en 0-1."
-        }
-      },
-      "theirNotes": {
-        "2": {
-          "0": "Le roi prend la nouvelle dame — exactement comme prévu.",
-          "2": "La dame prend en d8 — les Noirs reprennent avec échec.",
-          "4": "Roi en c2 — puis vient la fourche."
-        }
-      }
-    },
-    "masterclass-fischer-clarity": {
-      "title": "L’école de Fischer : le coup le plus clair",
-      "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame — la partie du siècle, New York 1956, contre Donald Byrne, à treize ans.",
-      "steps": [
-        "Attire l’unique défenseur, puis donne échec à chaque coup.",
-        "Aux Noirs de jouer. Offre le fou, attire la dame.",
-        "Regardez la suite : l'échec de déviation chasse le roi."
-      ],
-      "why": {
-        "1": "Fe6 !! Fxb6 Fxc4+ Rg1 Ce2+ — d’abord la déviation, puis des échecs forcés ; le cavalier moissonne en d4."
-      },
-      "notes": {
-        "2": {
-          "1": "Le cavalier prend en d4 avec échec — la déviation est finie, le roi n'a plus la paix."
-        }
-      },
-      "theirNotes": {
-        "2": {
-          "0": "Roi en f1 entre sur le chemin de l'échec.",
-          "2": "Roi en g1 recule — l'attaque des Noirs a gagné du matériel."
-        }
-      }
-    },
-    "masterclass-carlsen-closing": {
-      "title": "L’école de Carlsen : fermer la partie",
-      "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Ernst, Wijk aan Zee 2004 : le moment où la pression devient achèvement.",
-      "steps": [
-        "Déjà gagnant : convertis par des échecs forcés, ne dérive jamais.",
-        "Aux Blancs de jouer. Déchire la couverture du roi.",
-        "Regardez la suite : le cavalier part, la colonne g s'ouvre."
-      ],
-      "why": {
-        "1": "Fxh6 ! gxh6 Txh6+ ! Cxh6 Dxe7 — les échecs forcés convertissent l’avantage ; Cf7 gxf7 suit."
-      },
-      "notes": {
-        "2": {
-          "1": "Le pion prend le cavalier — la colonne g et l'attaque s'ouvrent."
-        }
-      },
-      "theirNotes": {
-        "2": {
-          "0": "Le cavalier noir bloque en f7 — les Blancs le prennent simplement.",
-          "2": "Roi en g7 sort — l'attaque des Blancs continue."
-        }
-      }
+ "lessons": {
+  "masterclass-kasparov-fight": {
+   "title": "L’école de Kasparov : le pion imparable",
+   "intro": "Le pion fait dame avec échec — et perd la nouvelle dame exprès. Voyez pourquoi la prendre gagne quand même.",
+   "steps": [
+    "Sacrifie le pion en course : sa promotion attire le roi hors de sa place.",
+    "Aux Noirs de jouer. Pousse le pion jusqu’à la dame.",
+    "Regardez la suite de la partie : le leurrage fonctionne."
+   ],
+   "why": {
+    "1": "c3 ! Cxa2 c2 ! Dd4 cxd1=D+ — promotion-leurre : le roi prend, le cavalier saute en c5, les dames s’échangent."
+   },
+   "notes": {
+    "2": {
+     "1": "Le cavalier atterrit en c5 avec tempo — c'était le point de la promotion.",
+     "3": "La tour reprend en d8 avec échec — les Noirs gagnent la finale.",
+     "5": "Cavalier en f2 fourche roi et tour — la partie finit en 0-1."
     }
+   },
+   "theirNotes": {
+    "2": {
+     "0": "Le roi prend la nouvelle dame — exactement comme prévu.",
+     "2": "La dame prend en d8 — les Noirs reprennent avec échec.",
+     "4": "Roi en c2 — puis vient la fourche."
+    }
+   }
+  },
+  "masterclass-fischer-clarity": {
+   "title": "L’école de Fischer : le coup le plus clair",
+   "intro": "Le génie de Bobby Fischer était la lucidité : un seul coup clairement meilleur, joué sans drame — la partie du siècle, New York 1956, contre Donald Byrne, à treize ans.",
+   "steps": [
+    "Attire l’unique défenseur, puis donne échec à chaque coup.",
+    "Aux Noirs de jouer. Offre le fou, attire la dame.",
+    "Regardez la suite : l'échec de déviation chasse le roi."
+   ],
+   "why": {
+    "1": "Ae6 !! dévie le fou qui garde c4. Fxb6 (la partie) accepte — et c'était l'erreur : la meilleure défense Dc3 résiste plus longtemps, mais Fc4+ charge, Rg1 Ce2+ fourche dame et tour, et le cavalier moissonne en d4. L'idée de déviation gagne dans tous les cas ; la capture perd davantage."
+   },
+   "notes": {
+    "2": {
+     "1": "Le cavalier prend en d4 avec échec — la déviation est finie, le roi n'a plus la paix."
+    }
+   },
+   "theirNotes": {
+    "2": {
+     "0": "Roi en f1 entre sur le chemin de l'échec.",
+     "2": "Roi en g1 recule — l'attaque des Noirs a gagné du matériel."
+    }
+   }
+  },
+  "masterclass-carlsen-closing": {
+   "title": "L’école de Carlsen : fermer la partie",
+   "intro": "Magnus Carlsen gagne des parties que d’autres annulent — pas avec des combinaisons, mais en convertissant la pression coup par coup jusqu’à ce qu’il ne reste rien à défendre. Ernst, Wijk aan Zee 2004 : le moment où la pression devient achèvement.",
+   "steps": [
+    "Déjà gagnant : convertis par des échecs forcés, ne dérive jamais.",
+    "Aux Blancs de jouer. Déchire la couverture du roi.",
+    "Regardez la suite : le cavalier part, la colonne g s'ouvre."
+   ],
+   "why": {
+    "1": "Fxh6 ! gxh6 Txh6+ ! Cxh6 Dxe7 — les échecs forcés convertissent l’avantage ; Cf7 gxf7 suit."
+   },
+   "notes": {
+    "2": {
+     "1": "Le pion prend le cavalier — la colonne g et l'attaque s'ouvrent."
+    }
+   },
+   "theirNotes": {
+    "2": {
+     "0": "Le cavalier noir bloque en f7 — les Blancs le prennent simplement.",
+     "2": "Roi en g7 sort — l'attaque des Blancs continue."
+    }
+   }
   }
+ }
 }

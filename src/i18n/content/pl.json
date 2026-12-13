@@ -9504,7 +9504,7 @@
     "Zobacz ciąg dalszy: szach odchylający wypędza króla."
    ],
    "why": {
-    "1": "Be6!! Bxb6 Bxc4+ Kg1 Ne2+ — najpierw odwrócenie, potem wymuszone szachy; skoczek zbiera na d4."
+    "1": "Be6!! odwraca gońca strzegącego c4. Bxb6 (partia) przyjmuje — i to był błąd: najlepsza obrona Qc3 trzyma się dłużej, lecz Bxc4+ uderza, Kg1 Ne2+ widełkuje hetmana i wieżę, a skoczek zbiera na d4. Idea odwrócenia wygrywa w obu przypadkach; bicie przegrywa bardziej."
    },
    "notes": {
     "2": {
@@ -10042,23 +10042,23 @@
    "steps": [
     "Goniec na c2 jest zakorkowany przez pionka e4; Bb3 (broniony przez Qa3 i pionka a2) otwiera przekątną b3-f7, gdzie f7 strzeże tylko Kg8.",
     "Ruch białych. Bb3 — goniec zajmuje przekątną do f7.",
-    "Patrz, jak pada pionek f7 — potem skoczek odkrywa Bb3."
+    "Patrz, jak wieże wymieniają się na d8 — hetman białych przejmuje dowodzenie."
    ],
    "why": {
-    "1": "Bb3! celuje w f7 przez c4-d5-e6, pól których czarne nie mogą zablokować, a goniec jest bezpieczny — Qa3 i pionek a2 kryją b3, podczas gdy Nb4 uderza w c2, pole właśnie opuszczone. Rc5 błądzi; zamiast tego Red1 podwaja wieże d, Qc7 przestawia się, a Ng5 dołącza do oblężenia f7 z g5. Nc2 poświęca skoczka, próbując odciągnąć Rd2 — Rxc2 po prostu go zjada. Odmowa silnika Nc6 wciąż zostawia białe lepsze o około cztery pionki; rozegrana linia tylko tę przewagę nadyma."
+    "1": "Bb3! celuje w f7 przez c4-d5-e6, których czarne nie mogą zablokować, a goniec jest bezpieczny — Qa3 i pionek a2 kryją b3, podczas gdy Nb4 uderza w c2, pole właśnie opuszczone. Rc5 błądzi; Red1 podwaja wieże na pliku d, a najlepsza obrona czarnych h6 tylko odwleka: Ba4 utrzymuje oblężenie, Nc2 wciąż poświęca się w Bxc2, a po Rxc2 Nxe5 Rxd2 Rxd2 białe są o około pięć pionów lepsze — czysty zbiór, bez obiecywanego mata."
    },
    "notes": {
     "2": {
-     "1": "Nxf7 zbiera pionka strzeżonego przez Bb3 — i na jedną wymianę zasłania Kg8 przed tym gońcem.",
-     "3": "Nxe5 schodzi z f7, odsłaniając przekątną Bb3 b3-g8: szach przez odkrycie.",
-     "5": "Nf7+ szachuje ponownie ze starego pola pionka, skoczek krąży z tempem."
+     "1": "Wieża bierze na d8 — wymiana dochodzi do skutku, a hetman białych się poprawia.",
+     "3": "Qd3 centralizuje się z tempem na ciemnych polach.",
+     "5": "Qd4 przypieczętowuje sprawę — białe po prostu wygrywają."
     }
    },
    "theirNotes": {
     "2": {
-     "0": "Rc8 (z d8) chowa wieżę — nie może bronić f7.",
-     "2": "Rxc2 porywa wieżę na c2 — Bb3 ją strzeże, więc strata jest chwilowa.",
-     "4": "Kh8 ucieka z przekątnej Bb3 — ten sam skoczek następnym razem szachuje z f7."
+     "0": "Be8 broni — zbyt pasywnie, by uratować pozycję.",
+     "2": "Qxd8 odbija — hetman białych nadchodzi jako następny.",
+     "4": "Qb8 cofa się — atak białych gra się sam."
     }
    }
   },
@@ -10224,23 +10224,23 @@
    "steps": [
     "Skoczek na f7 broniony przez hetmana z c7 i króla z g7; wzięcie gońcem wciąga hetmana na f7, rozluźniając osłonę pionową króla.",
     "Goniec z c4 bierze skoczka na f7, bronionego przez hetmana i króla.",
-    "Patrz, jak wieża z f1 dołącza do hetmana na f6, pionek bierze gońca na f5."
+    "Patrz, jak przewaga zamienia się powoli: wieże się centralizują, czarne pozostają pasywne."
    ],
    "why": {
-    "1": "Bxf7! Qxf7 jest najlepszym odbiciem według silnika — Kxf7 wchodzi na otwartą przestrzeń — a uczciwy wynik to tylko około +2,0 dla Białych: goniec za skoczka, kompensacją jest przesunięty hetman na f7 i rozluźniona osłona f6/g7, jeszcze nie przymusowa wygrana. fxe5 bierze pionka z e5, skoczek z f3 broni tego pionka, a odbicie f6xe5 opróżnia f6 przed królem na g7. Ng5! uderza następnie hetmana z f7 z g5; uciekający Qxa2 bierze pionka z a2 po przekątnej zwolnionej przez gońca z c4, ale wieża z b1 i goniec z c5 przykrywają wyjścia a3/b3/b4. Qf2 konsoliduje hetmana za gońcem z c5 na przekątnej f2-c5 i królem na g1, przygotowując wieżę z d1 na f1 za nią — po ...fxe5 polowanie na hetmana zamienia +2 w pogrom."
+    "1": "Bxf7! Qxf7 jest najlepszym odbiciem według silnika — Kxf7 wychodzi na otwartą przestrzeń — a uczciwy wynik to tylko około +2.0 dla białych: goniec za skoczka, rekompensatą jest przesunięty hetman na f7 i poluzowana osłona, jeszcze nie wygrana wymuszona. fxe5, a Cxe5 jest najlepszym odbiciem czarnych (fxe5 przegrywa bardziej): Cxe5 Rxe5 Bd4 centralizuje gońca przy nienaruszonej większości skrzydła hetmańskiego — białe zachowują przewagę +2 i presję, nic wymuszonego."
    },
    "notes": {
     "2": {
-     "1": "Rf1 centralizuje wieżę z d1 za hetmana z f2, wieża na f1 broniona przez hetmana i króla.",
-     "3": "Qf6 atakuje pionka na g7 i pole f7, hetman broniony przez wieżę z f1 na linii f.",
-     "5": "exf5 bierze gońca na f5; pionek na f5 jest broniony razem przez hetmana z f6 i wieżę z f1."
+     "1": "Rb3 rozwija wieżę z tempem na skrzydle hetmańskim.",
+     "3": "Qf3 konsoliduje — hetman celuje w f7 i stronę królewską.",
+     "5": "Bb2 kończy rozwój — białe zachowują przewagę dwóch pionów."
     }
    },
    "theirNotes": {
     "2": {
-     "0": "Nd8 cofa skoczka z c6 na d8, pokrywając b7 i f7.",
-     "2": "Kg8 przesuwa króla z g7 na g8, poza diagonalną presją hetmana z f6 na g7.",
-     "4": "Bf5 rozwija gońca z c8 na f5, pionek z g6 go broni, pionek z e4 go atakuje."
+     "0": "Re6 trzyma centrum — przewaga białych jest prawdziwa, lecz nie decydująca.",
+     "2": "Qe7 broni pasywnie.",
+     "4": "a5 zyskuje przestrzeń — za późno, by miało to znaczenie."
     }
    }
   },

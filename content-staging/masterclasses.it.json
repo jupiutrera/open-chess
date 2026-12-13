@@ -1,76 +1,76 @@
 {
-  "lessons": {
-    "masterclass-kasparov-fight": {
-      "title": "La scuola di Kasparov: il pedone inarrestabile",
-      "intro": "Il pedone promuove con scacco — e perde la nuova donna apposta. Guarda perché prenderla vince lo stesso.",
-      "steps": [
-        "Sacrifica il pedone in corsa: la sua promozione trascina il re fuori posto.",
-        "Tocca ai Neri. Porta il pedone fino alla promozione.",
-        "Guarda il seguito della partita: l'esca funziona."
-      ],
-      "why": {
-        "1": "c3! Cxa2 c2! Dd4 cxd1=D+ — la promozione è un’esca: il re prende, il cavallo va in c5 e le donne si scambiano."
-      },
-      "notes": {
-        "2": {
-          "1": "Il cavallo atterra in c5 con tempo — era il punto della promozione.",
-          "3": "La torre riprende in d8 con scacco — il Nero vince il finale.",
-          "5": "Il cavallo in f2 infilza re e torre — la partita finisce 0-1."
-        }
-      },
-      "theirNotes": {
-        "2": {
-          "0": "Il re prende la nuova donna — esattamente come previsto.",
-          "2": "La donna prende in d8 — il Nero riprende con scacco.",
-          "4": "Re in c2 — poi arriva l'infilata."
-        }
-      }
-    },
-    "masterclass-fischer-clarity": {
-      "title": "La scuola di Fischer: la mossa più chiara",
-      "intro": "Il genio di Bobby Fischer era la lucidità: una sola mossa chiaramente migliore, giocata senza dramma — la partita del secolo, New York 1956, contro Donald Byrne, a tredici anni.",
-      "steps": [
-        "Trascina via l’unico difensore, poi dai scacco a ogni mossa.",
-        "Tocca ai Neri. Offri l’alfiere, trascina via la donna.",
-        "Guarda il seguito: lo scacco di deviazione scaccia il re."
-      ],
-      "why": {
-        "1": "Ae6!! Axb6 Axc4+ Rg1 Ce2+ — prima la deviazione, poi scacchi forzati; il cavallo raccoglie in d4."
-      },
-      "notes": {
-        "2": {
-          "1": "Il cavallo prende in d4 con scacco — la deviazione è finita, il re non ha pace."
-        }
-      },
-      "theirNotes": {
-        "2": {
-          "0": "Il re in f1 entra sulla strada dello scacco.",
-          "2": "Il re in g1 si ritira — l'attacco del Nero ha vinto materiale."
-        }
-      }
-    },
-    "masterclass-carlsen-closing": {
-      "title": "La scuola di Carlsen: chiudere la partita",
-      "intro": "Magnus Carlsen vince partite che altri pareggiano: non con combinazioni, ma convertendo la pressione mossa dopo mossa finché non resta nulla da difendere. Ernst, Wijk aan Zee 2004: il momento in cui la pressione diventa finale.",
-      "steps": [
-        "Stai già vincendo: converti con scacchi forzati, non andare alla deriva.",
-        "Tocca ai Bianchi. Strappa la copertura del re.",
-        "Guarda il seguito: il cavallo se ne va, la colonna g si apre."
-      ],
-      "why": {
-        "1": "Axh6! gxh6 Txh6+! Cxh6 Dxe7 — gli scacchi forzati convertono il vantaggio; segue Cf7 gxf7."
-      },
-      "notes": {
-        "2": {
-          "1": "Il pedone prende il cavallo — la colonna g e l'attacco si aprono."
-        }
-      },
-      "theirNotes": {
-        "2": {
-          "0": "Il cavallo nero blocca in f7 — il Bianco lo prende semplicemente.",
-          "2": "Il re in g7 esce — l'attacco del Bianco continua."
-        }
-      }
+ "lessons": {
+  "masterclass-kasparov-fight": {
+   "title": "La scuola di Kasparov: il pedone inarrestabile",
+   "intro": "Il pedone promuove con scacco — e perde la nuova donna apposta. Guarda perché prenderla vince lo stesso.",
+   "steps": [
+    "Sacrifica il pedone in corsa: la sua promozione trascina il re fuori posto.",
+    "Tocca ai Neri. Porta il pedone fino alla promozione.",
+    "Guarda il seguito della partita: l'esca funziona."
+   ],
+   "why": {
+    "1": "c3! Cxa2 c2! Dd4 cxd1=D+ — la promozione è un’esca: il re prende, il cavallo va in c5 e le donne si scambiano."
+   },
+   "notes": {
+    "2": {
+     "1": "Il cavallo atterra in c5 con tempo — era il punto della promozione.",
+     "3": "La torre riprende in d8 con scacco — il Nero vince il finale.",
+     "5": "Il cavallo in f2 infilza re e torre — la partita finisce 0-1."
     }
+   },
+   "theirNotes": {
+    "2": {
+     "0": "Il re prende la nuova donna — esattamente come previsto.",
+     "2": "La donna prende in d8 — il Nero riprende con scacco.",
+     "4": "Re in c2 — poi arriva l'infilata."
+    }
+   }
+  },
+  "masterclass-fischer-clarity": {
+   "title": "La scuola di Fischer: la mossa più chiara",
+   "intro": "Il genio di Bobby Fischer era la lucidità: una sola mossa chiaramente migliore, giocata senza dramma — la partita del secolo, New York 1956, contro Donald Byrne, a tredici anni.",
+   "steps": [
+    "Trascina via l’unico difensore, poi dai scacco a ogni mossa.",
+    "Tocca ai Neri. Offri l’alfiere, trascina via la donna.",
+    "Guarda il seguito: lo scacco di deviazione scaccia il re."
+   ],
+   "why": {
+    "1": "Ae6! devia l'alfiere che guarda c4. Axb6 (la partita) accetta — ed è stato l'errore: la miglior difesa Dc3 resiste più a lungo, ma Ac4+ carica, Rg1 Ce2+ infilza donna e torre, e il cavallo raccoglie in d4. L'idea della deviazione vince in entrambi i casi; la cattura perde di più."
+   },
+   "notes": {
+    "2": {
+     "1": "Il cavallo prende in d4 con scacco — la deviazione è finita, il re non ha pace."
+    }
+   },
+   "theirNotes": {
+    "2": {
+     "0": "Il re in f1 entra sulla strada dello scacco.",
+     "2": "Il re in g1 si ritira — l'attacco del Nero ha vinto materiale."
+    }
+   }
+  },
+  "masterclass-carlsen-closing": {
+   "title": "La scuola di Carlsen: chiudere la partita",
+   "intro": "Magnus Carlsen vince partite che altri pareggiano: non con combinazioni, ma convertendo la pressione mossa dopo mossa finché non resta nulla da difendere. Ernst, Wijk aan Zee 2004: il momento in cui la pressione diventa finale.",
+   "steps": [
+    "Stai già vincendo: converti con scacchi forzati, non andare alla deriva.",
+    "Tocca ai Bianchi. Strappa la copertura del re.",
+    "Guarda il seguito: il cavallo se ne va, la colonna g si apre."
+   ],
+   "why": {
+    "1": "Axh6! gxh6 Txh6+! Cxh6 Dxe7 — gli scacchi forzati convertono il vantaggio; segue Cf7 gxf7."
+   },
+   "notes": {
+    "2": {
+     "1": "Il pedone prende il cavallo — la colonna g e l'attacco si aprono."
+    }
+   },
+   "theirNotes": {
+    "2": {
+     "0": "Il cavallo nero blocca in f7 — il Bianco lo prende semplicemente.",
+     "2": "Il re in g7 esce — l'attacco del Bianco continua."
+    }
+   }
   }
+ }
 }

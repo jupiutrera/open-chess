@@ -218,8 +218,11 @@ test('repeat until right, auto-advance, a shuffled practice round, and the next-
   expect(await lessonRow(page, 'london-setup')).toMatchObject({ stepsDone: 8, completed: true })
   let missed = false
   for (let i = 0; i < 30; i++) {
-    if (await page.getByTestId('practice-summary').isVisible()) break
-    const before = await page.getByTestId('practice-left').getAttribute('data-item')
+    if (await page.getByTestId('practice-summary').count()) break
+    const leftEl = page.getByTestId('practice-left')
+    if (!(await leftEl.count())) break
+    const before = await leftEl.getAttribute('data-item', { timeout: 5_000 }).catch(() => null)
+    if (!before) continue
     if (await page.getByTestId('quiz-options').isVisible()) {
       await page.getByRole('button', { name: /locked behind/ }).click()
     } else {
@@ -266,12 +269,18 @@ test('repeat until right, auto-advance, a shuffled practice round, and the next-
         for (let ply = 0; ply !== 40; ply++) {
           const left = page.getByTestId('practice-left')
           if ((await left.count()) === 0) break
-          if (((await left.getAttribute('data-item')) ?? '').split('#')[0] !== (before ?? '').split('#')[0]) break
+          if (((await left.getAttribute('data-item', { timeout: 5_000 }).catch(() => null)) ?? '').split('#')[0] !== (before ?? '').split('#')[0]) break
           if (await page.getByTestId('practice-next').isVisible().catch(() => false)) break
           if (chess.turn() === solver) {
             const showBtn = page.getByTestId('show-me')
             if (await showBtn.isVisible()) await showBtn.click()
-            await expect(page.getByTestId('shown-move')).toBeVisible({ timeout: 15_000 })
+            try {
+              await expect(page.getByTestId('shown-move')).toBeVisible({ timeout: 15_000 })
+            } catch {
+              // a click landing mid-check is swallowed by the puzzle hook: ask once more
+              if (await showBtn.isVisible()) await showBtn.click()
+              await expect(page.getByTestId('shown-move')).toBeVisible({ timeout: 15_000 })
+            }
             const shown = await page.getByTestId('shown-move').innerText()
             const san = shown.split('\n')[0].split(':').pop()!.trim().replace(/[+#?!]+$/, '')
             const mv = chess.move(san)

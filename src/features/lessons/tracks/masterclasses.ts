@@ -93,8 +93,8 @@ export const MASTERCLASSES: Lesson[] = [
         'Be6 Bxb6 Bxc4+ Kg1 Ne2+',
         l('Black to move. Offer the bishop, drag the queen.', 'Turno negro. Ofrece el alfil, arrastra la dama.'),
         l(
-          'Be6!! Bxb6 Bxc4+ Kg1 Ne2+ — deflection first, then forcing checks; the knight harvests on d4.',
-          '¡Ae6!! Axb6 Axc4+ Rg1 Ce2+: primero la desviación, jaques forzados y el caballo cosecha en d4.',
+          'Be6!! deflects the bishop that guards c4. Bxb6 (the game) accepts — and it was the mistake: best defence Qxc3 resists longer, but Bxc4+ charges in, Kg1 Ne2+ forks queen and rook, and the knight harvests on d4. The deflection idea wins either way; the capture loses more.',
+          '¡Ae6! desvía al alfil que guarda c4. Axb6 (la jugada de la partida) acepta, y fue el error: la mejor defensa Cxc3 resiste más, pero Axc4+ entra con fuerza, Rg1 Ce2+ horquilla dama y torre, y el caballo cosecha en d4. La idea del desvío gana en ambos casos; la captura pierde más.',
         ),
         arrows('key', 'g4e6 e6c4 c3e2'),
         [marks('weak', 'f1')[0], marks('key', 'c4')[0]],

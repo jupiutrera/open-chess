@@ -501,23 +501,23 @@
    "steps": [
     "Alfiere in c2 tappato dal pedone e4; Ab3 (difeso da Da3 e dal pedone a2) apre la diagonale b3-f7, dove f7 è custodita solo da Rg8.",
     "Tocca al bianco. Ab3 — l'alfiere prende la diagonale verso f7.",
-    "Guarda cadere il pedone f7 — poi il cavallo scopre Ab3."
+    "Guarda le torri scambiarsi in d8 — la donna bianca prende il comando."
    ],
    "why": {
-    "1": "Ab3! mira f7 lungo c4-d5-e6, case che il nero non può bloccare, e l'alfiere è al sicuro — Da3 e il pedone a2 coprono b3, mentre Cb4 colpisce c2, la casa appena lasciata. Tc5 vaga; Ted1 raddoppia invece le torri d, Dc7 si sposta e Cg5 si unisce all'assedio di f7 da g5. Cc2 sacrifica il cavallo per deviare Td2 — Txc2 semplicemente lo mangia. Il rifiuto del motore, Cc6, lascia comunque il bianco meglio di circa quattro pedoni; la linea giocata gonfia soltanto quel vantaggio."
+    "1": "Ab3! mira f7 lungo c4-d5-e6, case che il Nero non può bloccare, e l'alfiere è al sicuro — Da3 e il pedone a2 coprono b3, mentre Cb4 colpisce c2, la casa che ha appena lasciato. Tc5 vaga; Td1 raddoppia le torri sulla colonna d, e la miglior difesa nera h6 ritarda soltanto: Aa4 mantiene l'assedio, Cc2 si sacrifica ancora in Axc2, e dopo Txc2 Ce5 Txd2 Txd2 il Bianco è avanti di circa cinque pedoni — il raccolto pulito, nessun matto promesso."
    },
    "notes": {
     "2": {
-     "1": "Cxf7 raccoglie il pedone custodito da Ab3 — e scherma Rg8 da quell'alfiere per una mossa.",
-     "3": "Ce5 lascia f7 e scopre la diagonale Ab3-g8: scacco di scoperta.",
-     "5": "Cf7+ dà di nuovo scacco dalla vecchia casa del pedone, il cavallo gira con tempo."
+     "1": "La torre prende in d8 — lo scambio avviene e la donna bianca migliora.",
+     "3": "Dd3 centralizza con tempo sulle case scure.",
+     "5": "Dd4 sigilla la partita — il Bianco vince semplicemente."
     }
    },
    "theirNotes": {
     "2": {
-     "0": "Tc8 (da d8) mette via la torre — non può difendere f7.",
-     "2": "Txc2 strappa la torre in c2 — Ab3 la custodisce, la perdita è temporanea.",
-     "4": "Rh8 fugge dalla diagonale di Ab3 — lo stesso cavallo darà scacco da f7."
+     "0": "Ae8 difende — troppo passivo per salvare la posizione.",
+     "2": "Dxd8 riprende — la donna bianca arriva subito dopo.",
+     "4": "Db8 retrocede — l'attacco del Bianco si gioca da solo."
     }
    }
   },
@@ -735,23 +735,23 @@
    "steps": [
     "Cavallo in f7 difeso da donna in c7 e re in g7; la cattura dell’alfiere trascina la donna in f7 e allenta la copertura di pedoni del re.",
     "L’alfiere di c4 prende il cavallo di f7, difeso da donna e re.",
-    "Guardate la torre di f1 unirsi alla donna in f6, il pedone prende l’alfiere di f5."
+    "Guarda il vantaggio convertirsi lentamente: le torri si centralizzano, il Nero resta passivo."
    ],
    "why": {
-    "1": "Axf7! Dxf7 è la migliore ricattura secondo il motore — Rxf7 cammina allo scoperto — e il punteggio onesto è solo circa +2,0 per il Bianco: alfiere per cavallo, il compenso è la donnain f7 spostata e la copertura f6/g7 allentata, non ancora una vittoria forzata. fxe5 prende il pedone di e5, il cavallo di f3 difende quel pedone, e la ricattura f6xe5 libera f6 davanti al re in g7. Cg5! colpisce allora la donna di f7 da g5; la donna in fuga Dxa2 prende il pedone di a2 attraverso la diagonale liberata dall’alfiere di c4, ma torre di b1 e alfiere di c5 coprono le uscite a3/b3/b4. Df2 consolida la donna dietro l’alfiere di c5 sulla diagonale f2-c5 e il re in g1, preparando la torre di d1 in f1 dietro di essa — dopo ...fxe5 la caccia alla donna trasforma il +2 in una disfatta."
+    "1": "Axf7! Dxf7 è la miglior ripresa secondo il motore — Rxf7 cammina allo scoperto — e il punteggio onesto è soltanto circa +2.0 per il Bianco: alfiere per cavallo, il compenso è la donna spostata in f7 e la copertura allentata, non ancora una vittoria forzata. fxe5, e Cxe5 è la miglior ripresa nera (fxe5 perde di più): Cxe5 Txe5 Ad4 centralizza l'alfiere con la maggioranza del lato di donna intatta — il Bianco mantiene il vantaggio di +2 e la pressione, niente di forzato."
    },
    "notes": {
     "2": {
-     "1": "Tf1 centralizza la torre di d1 dietro la donna di f2, torre di f1 difesa da donna e re.",
-     "3": "Df6 attacca il pedone di g7 e la casa f7, donna difesa dalla torre di f1 sulla colonna f.",
-     "5": "exf5 cattura l’alfiere di f5; il pedone di f5 è difeso insieme da donna di f6 e torre di f1."
+     "1": "Tb3 sviluppa la torre con tempo sul lato di donna.",
+     "3": "Df3 consolida — la donna mira f7 e il lato di re.",
+     "5": "Ab2 completa lo sviluppo — il Bianco mantiene il vantaggio di due pedoni."
     }
    },
    "theirNotes": {
     "2": {
-     "0": "Cd8 ritira il cavallo di c6 in d8, coprendo b7 e f7.",
-     "2": "Rg8 sposta il re da g7 a g8, fuori dalla pressione diagonale della donna di f6 su g7.",
-     "4": "Af5 sviluppa l’alfiere di c8 in f5, il pedone di g6 lo difende, il pedone di e4 lo attacca."
+     "0": "Te6 tiene il centro — il vantaggio del Bianco è reale ma non decisivo.",
+     "2": "De7 difende passivamente.",
+     "4": "a5 guadagna spazio — troppo tardi per contare."
     }
    }
   },

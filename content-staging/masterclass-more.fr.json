@@ -501,23 +501,23 @@
    "steps": [
     "Fou en c2 bouché par le pion e4 ; Fb3 (défendu par Da3 et le pion a2) ouvre la diagonale b3-f7, où f7 n'est gardée que par Rg8.",
     "Traits aux blancs. Fb3 — le fou prend la diagonale vers f7.",
-    "Regardez tomber le pion f7 — puis le cavalier découvre Fb3."
+    "Regardez les tours s'échanger en d8 — la dame blanche prend le relais."
    ],
    "why": {
-    "1": "Fb3 ! vise f7 par c4-d5-e6, cases que les noirs ne peuvent pas bloquer, et le fou est en sécurité — Da3 et le pion a2 couvrent b3, tandis que Cb4 frappe c2, la case qu'il vient de quitter. Tc5 vagabonde ; Ted1 double les tours d'à la place, Dc7 se déplace et Cg5 rejoint le siège de f7 depuis g5. Cc2 sacrifie le cavalier pour détourner Td2 — Txc2 le mange simplement. Le refus du moteur, Cc6, laisse encore les blancs mieux d'environ quatre pions ; la ligne jouée ne fait qu'accroître cet avantage."
+    "1": "Ab3 ! vise f7 par c4-d5-e6, des cases que les Noirs ne peuvent pas bloquer, et le fou est en sécurité — Da3 et le pion a2 couvrent b3, tandis que Cb4 frappe c2, la case qu'il vient de quitter. Tc5 erre ; Td1 double les tours sur la colonne d à la place, et la meilleure défense noire h6 ne fait que retarder : Fa4 maintient le siège, Cc2 se sacrifie encore en Fxc2, et après Txc2 Ce5 Txd2 Txd2 les Blancs ont environ cinq pions d'avance — la moisson propre, sans mat promis."
    },
    "notes": {
     "2": {
-     "1": "Cxf7 récolte le pion gardé par Fb3 — et protège Rg8 de ce fou pour un coup.",
-     "3": "Ce5 quitte f7 et découvre la diagonale Fb3-g8 : échec par découverte.",
-     "5": "Cf7+ fait échec encore depuis l'ancienne case du pion, le cavalier tournant avec tempo."
+     "1": "La tour prend en d8 — l'échange se fait et la dame blanche s'améliore.",
+     "3": "Dd3 centralise avec tempo sur les cases sombres.",
+     "5": "Dd4 scelle l'affaire — les Blancs gagnent simplement."
     }
    },
    "theirNotes": {
     "2": {
-     "0": "Tc8 (depuis d8) range la tour — elle ne peut pas défendre f7.",
-     "2": "Txc2 arrache la tour en c2 — Fb3 la garde, la perte est temporaire.",
-     "4": "Rh8 fuit la diagonale de Fb3 — le même cavalier fera échec depuis f7."
+     "0": "Ae8 défend — trop passif pour sauver la position.",
+     "2": "Dxd8 reprend — la dame blanche arrive ensuite.",
+     "4": "Db8 recule — l'attaque blanche se joue toute seule."
     }
    }
   },
@@ -735,23 +735,23 @@
    "steps": [
     "Cavalier en f7 gardé par la dame en c7 et le roi en g7 ; la prise du fou attire la dame en f7 et relâche la couverture de pions du roi.",
     "Le fou de c4 prend le cavalier de f7, gardé par dame et roi.",
-    "Regardez la tour de f1 rejoindre la dame en f6, le pion prend le fou de f5."
+    "Regardez l'avantage se convertir lentement : les tours se centralisent, les Noirs restent passifs."
    ],
    "why": {
-    "1": "Fxf7 ! Dxf7 est la meilleure reprise selon le moteur — Rxf7 marche au grand air — et le score honnête n’est que d’environ +2,0 pour les Blancs : fou contre cavalier, la compensation est la dame déplacée en f7 et la couverture f6/g7 relâchée, pas encore un gain forcé. fxe5 prend le pion de e5, le cavalier de f3 garde ce pion, et la reprise f6xe5 libère f6 devant le roi en g7. Cg5 ! frappe alors la dame de f7 depuis g5 ; la dame en fuite Dxa2 prend le pion de a2 par la diagonale libérée par le fou de c4, mais la tour de b1 et le fou de c5 couvrent les sorties a3/b3/b4. Df2 consolide la dame derrière le fou de c5 sur la diagonale f2-c5 et le roi en g1, préparant la tour de d1 en f1 derrière elle — après ...fxe5 la chasse à la dame transforme le +2 en déroute."
+    "1": "Fxf7 ! Dxf7 est la meilleure reprise selon le moteur — Rxf7 marche au grand air — et le score honnête n'est que d'environ +2.0 pour les Blancs : fou contre cavalier, la compensation est la dame déplacée en f7 et la couverture relâchée, pas encore un gain forcé. fxe5, et Cxe5 est la meilleure reprise noire (fxe5 perd davantage) : Cxe5 Txe5 Fd4 centralise le fou avec la majorité du côté dame intacte — les Blancs gardent l'avantage de +2 et la pression, rien de forcé."
    },
    "notes": {
     "2": {
-     "1": "Tf1 centralise la tour de d1 derrière la dame de f2, tour de f1 gardée par dame et roi.",
-     "3": "Df6 attaque le pion de g7 et la case f7, dame défendue par la tour de f1 sur la colonne f.",
-     "5": "exf5 prend le fou de f5 ; le pion de f5 est gardé ensemble par la dame de f6 et la tour de f1."
+     "1": "Tb3 développe la tour avec tempo côté dame.",
+     "3": "Df3 consolide — la dame vise f7 et le côté roi.",
+     "5": "Fb2 achève le développement — les Blancs gardent l'avance de deux pions."
     }
    },
    "theirNotes": {
     "2": {
-     "0": "Cd8 recule le cavalier de c6 en d8, couvrant b7 et f7.",
-     "2": "Rg8 passe le roi de g7 en g8, hors de la pression diagonale de la dame de f6 sur g7.",
-     "4": "Ff5 développe le fou de c8 en f5, le pion de g6 le garde, le pion de e4 l’attaque."
+     "0": "Te6 tient le centre — l'avance blanche est réelle mais pas décisive.",
+     "2": "De7 défend passivement.",
+     "4": "a5 gagne de l'espace — trop tard pour compter."
     }
    }
   },
