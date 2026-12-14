@@ -25,6 +25,135 @@
           "4": "La torre prende il pedone — ma è trascinata in d7, lontano dai pedoni del lato di donna, e il Bianco resta vincente."
         }
       }
+    },
+    "masterclass-tal-11": {
+      "title": "La scuola di Tal: non scambiare mai gratis",
+      "intro": "Tal–Smyslov, Candidati 1959. Regola 1 di 5: uno scambio non è mai gratis — ogni presa sviluppa qualcuno.",
+      "steps": [
+        "Non scambiare gratis: uno scambio può sviluppare l'avversario. Mantieni la tensione, invadi.",
+        "A te. Rifiuta lo scambio gratis — invadi invece.",
+        "Guarda il seguito: Ad2 ha inseguito la donna — ora invadi e offri l'alfiere."
+      ],
+      "why": {
+        "1": "Cd6! rifiuta lo scambio e invade: f7 e b7 sono entrambi attaccati. Ac4 sviluppa l'alfiere con minaccia su f7 — la tensione è tua e il Nero si sta ancora districando."
+      },
+      "notes": {
+        "2": {
+          "0": "Cf5! Contrattacco invece di ritirata: l'alfiere in e7 è colpito e il Nero deve rispondere.",
+          "2": "Dh4! La donna entra nell'attacco; l'alfiere in c4 è offerto.",
+          "4": "Dg5! L'attacco continua — il cavallo in h5 è il prossimo."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "1": "Ad8 ritira l'alfiere — sovraccarico, e la donna arriva dopo.",
+          "3": "bxc4 prende l'alfiere — ma ora tutti i tuoi pezzi attaccano.",
+          "5": "Ch5 custodisce g7 e blocca la donna — il cavallo è il pedaggio."
+        }
+      }
+    },
+    "masterclass-tal-12": {
+      "title": "La scuola di Tal: sviluppa prima tutto",
+      "intro": "Tal–Smyslov, Candidati 1959. Regola 2 di 5: completa prima lo sviluppo — i pezzi addormentati non combattono.",
+      "steps": [
+        "Sviluppa tutti i tuoi pezzi prima di attaccare — quelli addormentati perdono tempi.",
+        "A te. Sviluppa con una minaccia — completa prima lo sviluppo.",
+        "Guarda il seguito: arroccato e sviluppato — invadi mentre il Nero si districa."
+      ],
+      "why": {
+        "1": "Ag5! sviluppa l'alfiere inchiodando il cavallo alla donna. Dopo Ae7, O-O-O completa il lavoro — tutti i tuoi pezzi sono fuori; l'alfiere e la torre neri dormono ancora."
+      },
+      "notes": {
+        "2": {
+          "1": "Cd6! Comincia l'invasione: f7 e b7 sono entrambi colpiti mentre i pezzi neri dormono.",
+          "3": "Ac4! L'ultimo alfiere si sviluppa con minaccia su f7."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "O-O: il Nero arrocca — i pezzi di donna dormono ancora.",
+          "2": "Da5 minaccia il pedone in a2, ma il tuo esercito è già fuori.",
+          "4": "b5 attacca l'alfiere — troppo tardi per svegliare l'esercito."
+        }
+      }
+    },
+    "masterclass-tal-13": {
+      "title": "La scuola di Tal: contrattacca, non ritirarti",
+      "intro": "Tal–Smyslov, Candidati 1959. Regola 3 di 5: quando il tuo pezzo è attaccato, contrattacca — non ritirarti semplicemente.",
+      "steps": [
+        "Il contrattacco batte la ritirata passiva: rispondi a una minaccia con una minaccia.",
+        "A te. Rispondi all'attacco con una contro-minaccia.",
+        "Guarda il seguito: la donna resta all'attacco e prende il cavallo."
+      ],
+      "why": {
+        "1": "Cf5! Invece di ritirare ancora l'alfiere, Tal contrattacca: l'alfiere in e7 è colpito e il cavallo punta h6. Ad8 deve ritirarsi — Dh4 invade dopo."
+      },
+      "notes": {
+        "2": {
+          "0": "Dg5! La donna resta all'attacco — il cavallo in h5 è il bersaglio.",
+          "2": "Ch6+! Prima lo scacco — il re si muove, le minacce restano.",
+          "4": "Dxh5! La donna prende il cavallo — nel profondo del campo nero."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "1": "Ch5 blocca e custodisce g7 — un pedaggio disperato.",
+          "3": "Rh8 fugge dallo scacco di cavallo — nell'angolo.",
+          "5": "Dxa2 prende il pedone con contro-minacce — il Bianco deve rispondere."
+        }
+      }
+    },
+    "masterclass-tal-14": {
+      "title": "La scuola di Tal: porta la donna all'attacco",
+      "intro": "Tal–Smyslov, Candidati 1959. Regola 4 di 5: porta la donna vicino al re — lei copre le vie di fuga.",
+      "steps": [
+        "Porta la donna all'attacco — lei copre le vie di fuga.",
+        "A te. La donna appartiene all'attacco.",
+        "Guarda il seguito: prendi il cavallo, copri il pedone, colpisci il re."
+      ],
+      "why": {
+        "1": "Dh4! Tal porta la donna vicino al re e offre l'alfiere — ammise di aver improvvisato. bxc4 vince un pezzo, ma Dg5 e Ch6+ mantengono le minacce."
+      },
+      "notes": {
+        "2": {
+          "1": "Dxh5! La donna prende il cavallo — nel profondo del campo nero.",
+          "3": "Ac3! Copre b2 contro la donna — e fissa il re sulla grande diagonale."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Rh8 esce dallo scacco di cavallo.",
+          "2": "Dxa2 prende il pedone con contro-minacce — il Bianco deve rispondere."
+        }
+      }
+    },
+    "masterclass-tal-15": {
+      "title": "La scuola di Tal: invadi con le minacce",
+      "intro": "Tal–Smyslov, Candidati 1959. Regola 5 di 5: invadi con le minacce — scacchi e prese costringono il re a uscire.",
+      "steps": [
+        "Invadi con le minacce: scacchi e prese costringono il re a uscire.",
+        "A te. Pezzi appesi ovunque — conta prima gli scacchi.",
+        "Guarda il seguito: continua a invadere — anche il re entra nell'attacco."
+      ],
+      "why": {
+        "1": "Cf6 attaccava la donna, ma Ac7 era l'unica difesa che regge. Dxf7! — Da1+ rimanda solo la fine: Txa1 lascia il Bianco vincente per la qualità, e le minacce non finiscono mai."
+      },
+      "notes": {
+        "2": {
+          "1": "Ce5+! Ancora adesso Tal invade con scacco e vince il pedone in c6.",
+          "3": "Cxc6 prende il pedone e colpisce l'alfiere in d8.",
+          "5": "Re3! Il re stesso attacca il cavallo — e d8 è ancora appeso.",
+          "7": "Ad4! Copre il controgioco e minaccia Axb6 — il Nero si arrende."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Rxf7 riprende il cavallo — il Nero è già sotto per la qualità.",
+          "2": "Re6 esce allo scoperto; Rg8 perde allo stesso modo.",
+          "4": "Ce4+ è lo scacco di contrattacco nero — rimanda soltanto.",
+          "6": "Ab6+ un ultimo scacco — non salva nulla."
+        }
+      }
     }
   }
 }

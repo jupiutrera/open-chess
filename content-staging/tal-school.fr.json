@@ -25,6 +25,135 @@
           "4": "La tour prend le pion — mais elle est traînée en d7, loin des pions côté dame, et les Blancs restent gagnants."
         }
       }
+    },
+    "masterclass-tal-11": {
+      "title": "L'école de Tal : n'échangez jamais pour rien",
+      "intro": "Tal–Smyslov, Candidats 1959. Règle 1 sur 5 : un échange n'est jamais gratuit — chaque prise développe quelqu'un.",
+      "steps": [
+        "N'échangez pas pour rien : un échange peut développer votre adversaire. Gardez la tension, envahissez.",
+        "À vous de jouer. Refusez l'échange gratuit — envahissez plutôt.",
+        "Regardez la suite : Fd2 a chassé la dame — envahissez maintenant et offrez le fou."
+      ],
+      "why": {
+        "1": "Cd6 ! refuse l'échange et envahit : f7 et b7 sont tous deux touchés. Fc4 développe le fou avec une menace sur f7 — la tension est à vous, et les Noirs se débrouillent encore."
+      },
+      "notes": {
+        "2": {
+          "0": "Cf5 ! Contre-attaque au lieu de reculer : le fou en e7 est touché et les Noirs doivent répondre.",
+          "2": "Dh4 ! La dame entre dans l'attaque ; le fou en c4 est offert.",
+          "4": "Dg5 ! L'attaque continue — le cavalier en h5 est le prochain."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "1": "Fd8 recule le fou — surchargé, et la dame arrive ensuite.",
+          "3": "bxc4 prend le fou — mais toutes vos pièces attaquent maintenant.",
+          "5": "Ch5 garde g7 et bloque la dame — le cavalier est le péage."
+        }
+      }
+    },
+    "masterclass-tal-12": {
+      "title": "L'école de Tal : développez tout d'abord",
+      "intro": "Tal–Smyslov, Candidats 1959. Règle 2 sur 5 : terminez le développement d'abord — les pièces endormies ne se battent pas.",
+      "steps": [
+        "Développez toutes vos pièces avant d'attaquer — les dormeuses perdent des tempi.",
+        "À vous de jouer. Développez avec une menace — terminez d'abord le développement.",
+        "Regardez la suite : roqué et développé — envahissez pendant que les Noirs se démêlent."
+      ],
+      "why": {
+        "1": "Fg5 ! développe le fou en clouant le cavalier à la dame. Après Fe7, O-O-O termine le travail — toutes vos pièces sont sorties ; le fou et la tour noirs dorment encore."
+      },
+      "notes": {
+        "2": {
+          "1": "Cd6 ! L'invasion commence : f7 et b7 sont tous deux touchés pendant que les pièces noires dorment.",
+          "3": "Fc4 ! Le dernier fou se développe avec une menace sur f7."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "O-O : les Noirs roquent — les pièces côté dame dorment encore.",
+          "2": "Da5 menace le pion en a2, mais votre armée est déjà sortie.",
+          "4": "b5 attaque le fou — trop tard pour réveiller l'armée."
+        }
+      }
+    },
+    "masterclass-tal-13": {
+      "title": "L'école de Tal : contre-attaquez, ne reculez pas",
+      "intro": "Tal–Smyslov, Candidats 1959. Règle 3 sur 5 : quand votre pièce est attaquée, contre-attaquez — ne reculez pas simplement.",
+      "steps": [
+        "La contre-attaque bat la retraite passive : répondez à une menace par une menace.",
+        "À vous de jouer. Répondez à l'attaque par une contre-menace.",
+        "Regardez la suite : la dame reste à l'attaque et prend le cavalier."
+      ],
+      "why": {
+        "1": "Cf5 ! Au lieu de reculer le fou encore une fois, Tal contre-attaque : le fou en e7 est touché et le cavalier vise h6. Fd8 doit reculer — Dh4 envahit ensuite."
+      },
+      "notes": {
+        "2": {
+          "0": "Dg5 ! La dame reste à l'attaque — le cavalier en h5 est la cible.",
+          "2": "Ch6+ ! D'abord l'échec — le roi bouge, les menaces restent.",
+          "4": "Dxh5 ! La dame prend le cavalier — profondément dans le camp noir."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "1": "Ch5 bloque et garde g7 — un péage désespéré.",
+          "3": "Rh8 fuit l'échec du cavalier — dans le coin.",
+          "5": "Dxa2 prend le pion avec des contre-menaces — les Blancs doivent répondre."
+        }
+      }
+    },
+    "masterclass-tal-14": {
+      "title": "L'école de Tal : amenez la dame à l'attaque",
+      "intro": "Tal–Smyslov, Candidats 1959. Règle 4 sur 5 : amenez la dame près du roi — elle couvre les fuites.",
+      "steps": [
+        "Amenez la dame à l'attaque — elle couvre les cases de fuite.",
+        "À vous de jouer. La dame appartient à l'attaque.",
+        "Regardez la suite : prenez le cavalier, couvrez le pion, frappez le roi."
+      ],
+      "why": {
+        "1": "Dh4 ! Tal amène la dame près du roi et offre le fou — il a admis l'avoir improvisé. bxc4 gagne une pièce, mais Dg5 et Ch6+ entretiennent les menaces."
+      },
+      "notes": {
+        "2": {
+          "1": "Dxh5 ! La dame prend le cavalier — profondément dans le camp noir.",
+          "3": "Fc3 ! Couvre b2 contre la dame — et vise le roi sur la grande diagonale."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Rh8 sort de l'échec du cavalier.",
+          "2": "Dxa2 prend le pion avec des contre-menaces — les Blancs doivent répondre."
+        }
+      }
+    },
+    "masterclass-tal-15": {
+      "title": "L'école de Tal : envahissez avec des menaces",
+      "intro": "Tal–Smyslov, Candidats 1959. Règle 5 sur 5 : envahissez avec des menaces — échecs et prises forcent le roi à sortir.",
+      "steps": [
+        "Envahissez avec des menaces : échecs et prises forcent le roi à sortir.",
+        "À vous de jouer. Des pièces pendent partout — comptez d'abord les échecs.",
+        "Regardez la suite : continuez d'envahir — même le roi rejoint l'attaque."
+      ],
+      "why": {
+        "1": "Cf6 attaquait la dame, mais Fc7 était la seule défense qui tient. Dxf7 ! — Da1+ ne fait que retarder : Txa1 laisse les Blancs gagnants de la qualité, et les menaces ne s'arrêtent jamais."
+      },
+      "notes": {
+        "2": {
+          "1": "Ce5+ ! Même maintenant, Tal envahit avec échec et gagne le pion en c6.",
+          "3": "Cxc6 prend le pion et frappe le fou en d8.",
+          "5": "Re3 ! Le roi lui-même attaque le cavalier — et d8 pend toujours.",
+          "7": "Fd4 ! Couvre le contre-jeu et menace Fxb6 — les Noirs abandonnent."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Rxf7 reprend le cavalier — les Noirs perdent déjà la qualité.",
+          "2": "Re6 sort à découvert ; Rg8 perd de la même façon.",
+          "4": "Ce4+ est le contre-échec noir — il ne fait que retarder.",
+          "6": "Fb6+ un dernier échec — il ne sauve rien."
+        }
+      }
     }
   }
 }

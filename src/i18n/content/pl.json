@@ -11928,6 +11928,135 @@
       "why": {
         "1": "Cxf7! Bxf7 Qf3+ — król wyciągnięty, a hetmanka dołącza z tempem. Lolli to Fried Liver przed czasem."
       }
+    },
+    "masterclass-tal-11": {
+      "title": "Szkoła Tala: nigdy nie wymieniaj za darmo",
+      "intro": "Tal–Smyslov, kandydaci 1959. Zasada 1 z 5: wymiana nigdy nie jest za darmo — każde bicie rozwija kogoś.",
+      "steps": [
+        "Nie wymieniaj za darmo: wymiana może rozwinąć przeciwnika. Utrzymaj napięcie, wkrocz.",
+        "Twój ruch. Odmów darmowej wymiany — wkrocz zamiast tego.",
+        "Obejrzyj dalszy ciąg: Gd2 ścigało hetmana — teraz wkrocz i ofiaruj gońca."
+      ],
+      "why": {
+        "1": "Sd6! odmawia wymiany i wkracza: f7 i b7 są oba atakowane. Gc4 rozwija gońca z groźbą na f7 — napięcie jest twoje, a czarny wciąż się plącze."
+      },
+      "notes": {
+        "2": {
+          "0": "Sf5! Kontratak zamiast odwrotu: goniec na e7 jest atakowany i czarny musi odpowiedzieć.",
+          "2": "Hh4! Hetman wchodzi do ataku; goniec na c4 jest ofiarowany.",
+          "4": "Hg5! Atak trwa — następny jest skoczek na h5."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "1": "Gd8 cofa gońca — przeciążony, a hetman nadchodzi następny.",
+          "3": "bxc4 bierze gońca — ale wszystkie twoje figury już atakują.",
+          "5": "Sh5 strzeże g7 i blokuje hetmana — skoczek to myto."
+        }
+      }
+    },
+    "masterclass-tal-12": {
+      "title": "Szkoła Tala: najpierw rozwiń wszystko",
+      "intro": "Tal–Smyslov, kandydaci 1959. Zasada 2 z 5: najpierw dokończ rozwój — śpiące figury nie walczą.",
+      "steps": [
+        "Rozwiń wszystkie swoje figury przed atakiem — śpiochy tracą tempa.",
+        "Twój ruch. Rozwijaj z groźbą — najpierw dokończ rozwój.",
+        "Obejrzyj dalszy ciąg: po roszadzie i rozwoju — wkraczaj, podczas gdy czarny się plącze."
+      ],
+      "why": {
+        "1": "Gg5! rozwija gońca, przybijając skoczka do hetmana. Po Ge7 O-O-O kończy pracę — wszystkie twoje figury wyszły; czarny goniec i wieża wciąż śpią."
+      },
+      "notes": {
+        "2": {
+          "1": "Sd6! Zaczyna się inwazja: f7 i b7 są oba atakowane, podczas gdy czarne figury śpią.",
+          "3": "Gc4! Ostatni goniec rozwija się z groźbą na f7."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "O-O: czarny robi roszadę — figury hetmańskiej flanki wciąż śpią.",
+          "2": "Ha5 grozi pionowi na a2, ale twoja armia już wyszła.",
+          "4": "b5 atakuje gońca — za późno, by obudzić armię."
+        }
+      }
+    },
+    "masterclass-tal-13": {
+      "title": "Szkoła Tala: kontratakuj, nie cofaj się",
+      "intro": "Tal–Smyslov, kandydaci 1959. Zasada 3 z 5: gdy twoja figura jest atakowana, kontratakuj — nie cofaj się biernie.",
+      "steps": [
+        "Kontratak bije bierny odwrót: odpowiedz groźbie groźbą.",
+        "Twój ruch. Odpowiedz na atak kontrgroźbą.",
+        "Obejrzyj dalszy ciąg: hetman zostaje w ataku i bierze skoczka."
+      ],
+      "why": {
+        "1": "Sf5! Zamiast cofać gońca po raz kolejny, Tal kontratakuje: goniec na e7 jest atakowany, a skoczek celuje w h6. Gd8 musi się cofnąć — Hh4 wkracza następne."
+      },
+      "notes": {
+        "2": {
+          "0": "Hg5! Hetman zostaje w ataku — skoczek na h5 jest celem.",
+          "2": "Sh6+! Najpierw szach — król odchodzi, groźby zostają.",
+          "4": "Hxh5! Hetman bierze skoczka — głęboko w obozie czarnego."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "1": "Sh5 blokuje i strzeże g7 — desperackie myto.",
+          "3": "Rh8 ucieka przed szachem skoczka — w kąt.",
+          "5": "Hxa2 bierze piona z kontrgroźbami — biały musi odpowiedzieć."
+        }
+      }
+    },
+    "masterclass-tal-14": {
+      "title": "Szkoła Tala: wprowadź hetmana do ataku",
+      "intro": "Tal–Smyslov, kandydaci 1959. Zasada 4 z 5: przyprowadź hetmana pod króla — on przykrywa pola ucieczki.",
+      "steps": [
+        "Wprowadź hetmana do ataku — on przykrywa pola ucieczki.",
+        "Twój ruch. Hetman należy do ataku.",
+        "Obejrzyj dalszy ciąg: weź skoczka, osłoń piona i uderz króla."
+      ],
+      "why": {
+        "1": "Hh4! Tal przyprowadza hetmana pod króla i ofiaruje gońca — przyznał, że improwizował. bxc4 wygrywa figurę, ale Hg5 i Sh6+ podtrzymują groźby."
+      },
+      "notes": {
+        "2": {
+          "1": "Hxh5! Hetman bierze skoczka — głęboko w obozie czarnego.",
+          "3": "Gc3! Osłania b2 przed hetmanem — i patrzy na króla wzdłuż wielkiej diagonali."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Rh8 wychodzi z szacha skoczka.",
+          "2": "Hxa2 bierze piona z kontrgroźbami — biały musi odpowiedzieć."
+        }
+      }
+    },
+    "masterclass-tal-15": {
+      "title": "Szkoła Tala: wkraczaj z groźbami",
+      "intro": "Tal–Smyslov, kandydaci 1959. Zasada 5 z 5: wkraczaj z groźbami — szachy i bicia zmuszają króla do wyjścia.",
+      "steps": [
+        "Wkraczaj z groźbami: szachy i bicia zmuszają króla do wyjścia.",
+        "Twój ruch. Figury wiszą wszędzie — najpierw policz szachy.",
+        "Obejrzyj dalszy ciąg: wkraczaj dalej — nawet król dołącza do ataku."
+      ],
+      "why": {
+        "1": "Sf6 atakował hetmana, ale jedyną obroną, która trzymała, było Gc7. Hxf7! — Ha1+ tylko odwleka koniec: Txa1 zostawia białych z jakością powyżej, a groźby nigdy nie ustają."
+      },
+      "notes": {
+        "2": {
+          "1": "Se5+! Nawet teraz Tal wkracza z szachem i wygrywa piona na c6.",
+          "3": "Sxc6 bierze piona i uderza gońca na d8.",
+          "5": "Ke3! Sam król atakuje skoczka — a d8 nadal wisi.",
+          "7": "Gd4! Przykrywa kontrgrę i grozi Gxb6 — czarny poddaje się."
+        }
+      },
+      "theirNotes": {
+        "2": {
+          "0": "Kxf7 bierze z powrotem skoczka — czarny już traci jakość.",
+          "2": "Ke6 wychodzi na odkrytą pozycję; Kg8 przegrywa tak samo.",
+          "4": "Se4+ to czarny kontrszach — tylko odwleka.",
+          "6": "Gb6+ ostatni szach — nic nie ratuje."
+        }
+      }
     }
   },
   "bots": {

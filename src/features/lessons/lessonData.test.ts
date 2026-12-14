@@ -161,7 +161,8 @@ describe('next lesson after', () => {
     expect(nextLessonAfter(byId('tal-school-sacrifice'))?.id).toBe('masterclass-tal-2')
     expect(nextLessonAfter(byId('masterclass-tal-2'))?.id).toBe('masterclass-tal-3')
     expect(nextLessonAfter(byId('masterclass-kasparov-fight'))?.id).toBe('masterclass-kasparov-2')
-    expect(nextLessonAfter(byId('masterclass-tal-10'))).toBeUndefined()
+    expect(nextLessonAfter(byId('masterclass-tal-10'))?.id).toBe('masterclass-tal-11')
+    expect(nextLessonAfter(byId('masterclass-tal-15'))).toBeUndefined()
   })
   it('a lesson with no teacher takes the next lesson in the flat list', () => {
     const plain = byId('hanging-pieces')
