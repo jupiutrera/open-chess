@@ -43,6 +43,11 @@ describe('saved settings on load', () => {
     expect(merged.set).toBe(defaults.set)
   })
 
+  it('accepts Portuguese in saved settings and backups', () => {
+    expect(mergeSettings({ lang: 'pt' }, defaults).lang).toBe('pt')
+    expect(settingsPatch({ lang: 'pt' }, defaults)).toEqual({ lang: 'pt' })
+  })
+
   it('survives a missing or corrupt save', () => {
     expect(mergeSettings(undefined, defaults)).toEqual(defaults)
     expect(mergeSettings('garbage', defaults)).toEqual(defaults)
@@ -85,10 +90,13 @@ describe('browser language', () => {
     expect(detectLang(['es-ES'])).toBe('es')
     expect(detectLang(['de-DE', 'fr-FR'])).toBe('fr')
     expect(detectLang(['ja'])).toBe('ja')
+    expect(detectLang(['de-DE', 'pt-BR'])).toBe('pt')
+    expect(detectLang(['pt-PT', 'en-US'])).toBe('pt')
+    expect(detectLang(['fr-FR', 'pt-BR'])).toBe('fr')
   })
 
   it('falls back to English', () => {
-    expect(detectLang(['de-DE', 'pt-BR'])).toBe('en')
+    expect(detectLang(['de-DE', 'nl-NL'])).toBe('en')
     expect(detectLang([])).toBe('en')
   })
 })
