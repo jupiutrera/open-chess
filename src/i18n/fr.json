@@ -407,8 +407,10 @@
       "pin": "Un clouage ! Après {{san}}, {{pinned}} ne peut pas bouger sans exposer {{behind}}.",
       "trapped": "Un piège ! Après {{san}}, {{piece}} n’a plus aucune case sûre.",
       "backRank": "Mat du couloir — le roi est étouffé par ses propres pions.",
-      "mate": "Le but était l’échec et mat.",
-      "discovered": "Une attaque à la découverte ! {{san}} s’écarte — {{sniper}} frappe maintenant {{target}}."
+      "discovered": "Une attaque à la découverte ! {{san}} s’écarte — {{sniper}} frappe maintenant {{target}}.",
+      "mateCover": "Échec et mat ! {{san}} est mat — {{coverers}} couvrent toutes les cases de fuite.",
+      "matePlain": "Échec et mat ! {{san}} termine la partie.",
+      "smothered": "Mat étouffé ! {{san}} est mat — le roi est piégé par ses propres pièces."
     },
     "noData": "Les puzzles ne sont pas inclus dans cette version de l'application.",
     "streak": "D’affilée",

@@ -407,8 +407,10 @@
       "pin": "Un inchiodamento! Dopo {{san}}, {{pinned}} non può muoversi senza esporre {{behind}}.",
       "trapped": "In trappola! Dopo {{san}}, {{piece}} non ha più una casa sicura.",
       "backRank": "Matto del corridoio — il re è soffocato dai propri pedoni.",
-      "mate": "Il punto era lo scacco matto.",
-      "discovered": "Un attacco di scoperta! {{san}} si scansa — {{sniper}} ora colpisce {{target}}."
+      "discovered": "Un attacco di scoperta! {{san}} si scansa — {{sniper}} ora colpisce {{target}}.",
+      "mateCover": "Matto! {{san}} è matto: {{coverers}} coprono tutte le case di fuga.",
+      "matePlain": "Matto! {{san}} chiude la partita.",
+      "smothered": "Matto soffocato! {{san}} è matto: il re è intrappolato dai propri pezzi."
     },
     "noData": "I puzzle non sono inclusi in questa versione dell'app.",
     "streak": "Di fila",

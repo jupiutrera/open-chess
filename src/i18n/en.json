@@ -407,8 +407,10 @@
       "pin": "A pin! After {{san}}, {{pinned}} cannot move without exposing {{behind}}.",
       "trapped": "A trap! After {{san}}, {{piece}} has no safe square.",
       "backRank": "Back-rank mate — the king is smothered by his own pawns.",
-      "mate": "The point was checkmate.",
-      "discovered": "A discovered attack! {{san}} steps aside — {{sniper}} now hits {{target}}."
+      "discovered": "A discovered attack! {{san}} steps aside — {{sniper}} now hits {{target}}.",
+      "mateCover": "Checkmate! {{san}} is mate — {{coverers}} cover every flight square.",
+      "matePlain": "Checkmate! {{san}} ends it.",
+      "smothered": "Smothered mate! {{san}} is mate — the king is trapped by his own pieces."
     },
     "noData": "Puzzles aren't included in this version of the app.",
     "streak": "In a row",

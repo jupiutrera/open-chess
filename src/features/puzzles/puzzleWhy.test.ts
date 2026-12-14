@@ -15,7 +15,27 @@ describe('puzzleWhy', () => {
   it('names a plain mate that is not back-rank', () => {
     // queen takes the h7 pawn mating on h7 — defended by the king on g6; a mate, but not back-rank
     const w = puzzleWhy(pz('1n5k/7p/6K1/7Q/8/8/8/8 b - - 0 1', 'b8a6 h5h7'))
-    expect(w).toEqual({ key: 'mate' })
+    expect(w?.key).toBe('mate')
+    if (w?.key === 'mate') {
+      expect(w.san).toBe('Qxh7#')
+      expect(w.coverers.map((c) => c.square)).toContain('h7')
+    }
+  })
+
+  it('does not call a rook mate smothered when no pawn shield seals the king', () => {
+    // Ra8 mates on the back rank, but flight squares are covered by Rg7, not own pawns
+    const w = puzzleWhy(pz('5k2/6R1/7P/1p6/8/8/8/R3K3 b - - 0 1', 'b5b4 a1a8'))
+    expect(w?.key).toBe('mate')
+    if (w?.key === 'mate') {
+      expect(w.san).toBe('Ra8#')
+      expect(w.coverers.map((c) => c.square)).toContain('g7')
+    }
+  })
+
+  it('names a smothered mate', () => {
+    // Ng6 mates the h8 king, boxed in by his own rook and pawns; the h7 pawn is pinned by Rh1
+    const w = puzzleWhy(pz('r5rk/4N1pp/8/8/8/8/8/6KR b - - 0 1', 'a8a7 e7g6'))
+    expect(w).toEqual({ key: 'smothered', san: 'Ng6#' })
   })
 
   it('names a knight fork with its targets', () => {

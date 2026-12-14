@@ -190,7 +190,15 @@ export function backRankMate(fen: string, line: string[]): boolean {
   if (!last || !c.isCheckmate() || !['r', 'q'].includes(last.piece)) return false
   const rank = c.turn() === 'w' ? '1' : '8'
   const king = piecesOf(c, c.turn()).find((p) => p.piece === 'k')!
-  return king.square[1] === rank && last.to[1] === rank
+  if (king.square[1] !== rank || last.to[1] !== rank) return false
+  // a back-rank mate is the king smothered by his own pawns: at least two of them
+  // must stand on the rank in front of him, sealing the flight squares
+  const shieldRank = c.turn() === 'w' ? '2' : '7'
+  const kf = king.square.charCodeAt(0)
+  const shield = piecesOf(c, c.turn()).filter(
+    (p) => p.piece === 'p' && p.square[1] === shieldRank && Math.abs(p.square.charCodeAt(0) - kf) <= 1,
+  )
+  return shield.length >= 2
 }
 
 /**

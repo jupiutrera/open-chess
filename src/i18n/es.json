@@ -407,8 +407,10 @@
       "pin": "¡Una clavada! Tras {{san}}, {{pinned}} no puede moverse sin exponer a {{behind}}.",
       "trapped": "¡Atrapada! Tras {{san}}, {{piece}} no tiene ninguna casilla segura.",
       "backRank": "Mate de la última fila — el rey está ahogado por sus propios peones.",
-      "mate": "La clave era el jaque mate.",
-      "discovered": "¡Un ataque a la descubierta! {{san}} se aparta — {{sniper}} ahora ataca a {{target}}."
+      "discovered": "¡Un ataque a la descubierta! {{san}} se aparta — {{sniper}} ahora ataca a {{target}}.",
+      "mateCover": "¡Mate! {{san}} es mate: {{coverers}} cubren todas las casillas de escape.",
+      "matePlain": "¡Mate! {{san}} termina la partida.",
+      "smothered": "¡Mate asfixiado! {{san}} es mate: el rey está atrapado por sus propias piezas."
     },
     "noData": "Esta versión de la app no incluye puzzles.",
     "streak": "Seguidos",

@@ -18,8 +18,12 @@ export function whySentence(why: PuzzleWhy, t: TFunction, lang: string): string 
       return t('puzzles.why.trapped', { san: why.san, piece: on(why.piece) })
     case 'backRank':
       return t('puzzles.why.backRank')
+    case 'smothered':
+      return t('puzzles.why.smothered', { san: why.san })
     case 'mate':
-      return t('puzzles.why.mate')
+      return why.coverers.length
+        ? t('puzzles.why.mateCover', { san: why.san, coverers: new Intl.ListFormat(lang, { type: 'conjunction' }).format(why.coverers.map(on)) })
+        : t('puzzles.why.matePlain', { san: why.san })
   }
 }
 

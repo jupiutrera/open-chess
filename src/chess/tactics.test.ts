@@ -42,6 +42,8 @@ describe('backRankMate', () => {
   })
   it('is not one when the king has air', () => {
     expect(backRankMate('6k1/5pp1/7p/8/8/8/8/R5K1 w - - 0 1', ['a1a8'])).toBe(false)
+    // rook mate on the back rank without a pawn shield is not a back-rank mate
+    expect(backRankMate('5k2/6R1/7P/8/8/8/8/R3K3 w - - 0 1', ['a1a8'])).toBe(false)
   })
 })
 

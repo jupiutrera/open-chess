@@ -407,8 +407,10 @@
       "pin": "牵制！{{san}}之后，{{pinned}}一旦移动就会暴露{{behind}}。",
       "trapped": "困子！{{san}}之后，{{piece}}再也没有安全的格子。",
       "backRank": "底线杀——国王被自己的兵闷死在底线。",
-      "mate": "这道题的关键是将杀。",
-      "discovered": "闪击！{{san}}让开线路——{{sniper}}现在攻击{{target}}。"
+      "discovered": "闪击！{{san}}让开线路——{{sniper}}现在攻击{{target}}。",
+      "mateCover": "绝杀！{{san}}将死——{{coverers}}封住了所有逃跑格。",
+      "matePlain": "绝杀！{{san}}结束对局。",
+      "smothered": "闷杀！{{san}}将死——国王被自己的棋子困住了。"
     },
     "noData": "此版本的应用不包含谜题。",
     "streak": "连续答对",

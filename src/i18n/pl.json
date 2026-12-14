@@ -407,8 +407,10 @@
       "pin": "Wiązanie! Po {{san}} {{pinned}} nie może się ruszyć bez odsłonięcia {{behind}}.",
       "trapped": "Pułapka! Po {{san}} {{piece}} nie ma bezpiecznego pola.",
       "backRank": "Mat na ostatniej linii — własne piony duszą króla.",
-      "mate": "Chodziło o mata.",
-      "discovered": "Atak odkryty! {{san}} schodzi z linii — {{sniper}} uderza w {{target}}."
+      "discovered": "Atak odkryty! {{san}} schodzi z linii — {{sniper}} uderza w {{target}}.",
+      "mateCover": "Mat! {{san}} to mat — {{coverers}} pokrywają wszystkie pola ucieczki.",
+      "matePlain": "Mat! {{san}} kończy partię.",
+      "smothered": "Mat uduszony! {{san}} to mat — król jest uwięziony przez własne figury."
     },
     "noData": "Ta wersja aplikacji nie zawiera zadań.",
     "streak": "Z rzędu",

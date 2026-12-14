@@ -407,8 +407,10 @@
       "pin": "Bağlama! {{san}} hamlesinden sonra {{pinned}} kıpırdayamaz — yoksa {{behind}} tehlikeye girer.",
       "trapped": "Tuzak! {{san}} hamlesinden sonra {{piece}} için güvenli kare yok.",
       "backRank": "Son sıra matı — şahı kendi piyonları boğuyor.",
-      "mate": "Asıl amaç mattı.",
-      "discovered": "Açılmış saldırı! {{san}} yoldan çekiliyor — {{sniper}} artık {{target}} vuruyor."
+      "discovered": "Açılmış saldırı! {{san}} yoldan çekiliyor — {{sniper}} artık {{target}} vuruyor.",
+      "mateCover": "Mat! {{san}} mat ediyor — {{coverers}} tüm kaçış karelerini tutuyor.",
+      "matePlain": "Mat! {{san}} oyunu bitiriyor.",
+      "smothered": "Boğulmuş mat! {{san}} mat ediyor — kral kendi taşlarıyla sıkışmış durumda."
     },
     "noData": "Bu uygulama sürümünde bulmacalar yer almıyor.",
     "streak": "Üst üste",

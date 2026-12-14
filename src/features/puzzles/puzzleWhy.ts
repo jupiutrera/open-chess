@@ -16,7 +16,8 @@ export type PuzzleWhy =
   | { key: 'discovered'; san: string; sniper: Target; target: Target }
   | { key: 'trapped'; san: string; piece: Target }
   | { key: 'backRank' }
-  | { key: 'mate' }
+  | { key: 'smothered'; san: string }
+  | { key: 'mate'; san: string; coverers: Target[] }
 
 function sanOf(fen: string, uci: string): string | null {
   const c = new Chess(fen)
@@ -32,12 +33,54 @@ export function puzzleWhy(puzzle: Puzzle): PuzzleWhy | null {
   // mate patterns name themselves first — a fork on the way to mate is not the point
   if (line.length) {
     const c = new Chess(startFen)
+    let lastSan = ''
+    let lastPiece = ''
     let mated = false
     for (const uci of line) {
-      if (!playUci(c, uci)) break
+      const m = playUci(c, uci)
+      if (!m) break
+      lastSan = m.san
+      lastPiece = m.piece
       if (c.isCheckmate()) mated = true
     }
-    if (mated) return backRankMate(startFen, line) ? { key: 'backRank' } : { key: 'mate' }
+    if (mated) {
+      if (backRankMate(startFen, line)) return { key: 'backRank' }
+      const defender = c.turn()
+      const king = c.board().flat().find((p) => p && p.type === 'k' && p.color === defender)
+      if (king) {
+        // neighbour squares of the mated king, for smothering and for who covers the flights
+        const kf = king.square.charCodeAt(0)
+        const kr = king.square.charCodeAt(1)
+        const near: string[] = []
+        for (let df = -1; df <= 1; df++)
+          for (let dr = -1; dr <= 1; dr++) {
+            if (!df && !dr) continue
+            const f = kf + df
+            const r = kr + dr
+            if (f >= 97 && f <= 104 && r >= 49 && r <= 56) near.push(String.fromCharCode(f) + String.fromCharCode(r))
+          }
+        const own = near.filter((sq) => c.get(sq as never)?.color === defender).length
+        if (lastPiece === 'n' && own >= 3) return { key: 'smothered', san: lastSan }
+        // the solver's pieces that attack the king's flight squares — usually the mating piece
+        // plus the quiet support that makes it mate rather than a check
+        const cover = new Map<string, number>()
+        for (const sq of near) {
+          for (const from of c.attackers(sq as never, defender === 'w' ? 'b' : 'w')) {
+            const p = c.get(from)
+            if (p) cover.set(from, (cover.get(from) ?? 0) + 1)
+          }
+        }
+        const coverers = [...cover.entries()]
+          .sort((a, b) => b[1] - a[1])
+          .slice(0, 2)
+          .flatMap(([square]) => {
+            const p = c.get(square as never)
+            return p ? [{ piece: p.type, square: square as Target['square'] }] : []
+          })
+        return { key: 'mate', san: lastSan, coverers }
+      }
+      return { key: 'mate', san: lastSan, coverers: [] }
+    }
   }
 
   // walk the line; the solver moves first, then alternately — the first nameable hit is the point
