@@ -2,7 +2,7 @@
   "lessons": {
     "hanging-pieces": {
       "title": "Capture peças sem defesa",
-      "intro": "Antes de cada lance, procure peças adversárias que não estejam defendidas. Capturá-las sem perder material é a maneira mais simples de vencer.",
+      "intro": "Antes de cada lance, procure peças adversárias que não estejam defendidas. Capturá-las de graça é a maneira mais simples de vencer.",
       "steps": [
         "A dama negra está na mesma coluna que sua torre e não está defendida. Capture-a.",
         "Seu cavalo pode alcançar uma torre sem defesa."
@@ -91,7 +91,7 @@
     },
     "opposition": {
       "title": "A oposição",
-      "intro": "Quando os dois reis estão frente a frente com uma casa entre eles, o lado que não tem a vez possui a oposição: o outro precisa sair do caminho e dar passagem. Quem ataca busca as casas-chave à frente do peão; quem defende bloqueia o caminho.",
+      "intro": "Quando os dois reis estão frente a frente com uma casa entre eles, o lado que não tem a vez tem a oposição: o outro precisa sair do caminho e dar passagem. Quem ataca busca as casas-chave à frente do peão; quem defende bloqueia o caminho.",
       "steps": [
         "As casas-chave do peão de e4 são d6, e6 e f6: quando seu rei alcançar uma delas, a partida estará ganha. Chegue a uma delas agora.",
         "Posicione seu rei de frente para o rei negro, com uma casa entre eles. Assim, será a vez das negras, que terão de dar passagem.",
@@ -101,7 +101,7 @@
     },
     "rule-of-the-square": {
       "title": "A regra do quadrado",
-      "intro": "Seu rei consegue alcançar um peão isolado a tempo? Imagine um quadrado cujo lado vai do peão até sua casa de promoção. Se seu rei conseguir entrar nesse quadrado na sua vez, alcançará o peão; caso contrário, o peão será promovido a dama.",
+      "intro": "Seu rei consegue alcançar um peão sozinho a tempo? Imagine um quadrado cujo lado vai do peão até sua casa de promoção. Se seu rei conseguir entrar nesse quadrado na sua vez, alcançará o peão; caso contrário, o peão será promovido a dama.",
       "steps": [
         "Você joga com as negras. O peão de a4 precisa de quatro lances para ser promovido a dama, então seu quadrado vai de a4 a e8. Entre nele com seu rei.",
         "O rei negro está fora do quadrado. Não perca um único tempo: avance o peão e ninguém conseguirá alcançá-lo.",
@@ -231,7 +231,7 @@
       }
     },
     "vera": {
-      "bio": "Candidata a mestre. Joga posicionalmente e não dá nada de graça.",
+      "bio": "Candidata a mestre. Joga de forma posicional e não entrega nada de graça.",
       "says": {
         "greet": [
           "Uma casa fraca é tudo de que preciso."
@@ -328,7 +328,7 @@
     },
     "sf-panic": {
       "name": "Panicfish",
-      "bio": "Joga com 3200 de Elo quando o relógio está cheio e joga pior quanto menos tempo resta. Sempre com relógio: 5 minutos, a menos que você escolha outro tempo."
+      "bio": "Joga com 3200 de Elo quando tem todo o tempo disponível e joga pior à medida que o tempo acaba. Sempre com relógio: 5 minutos, a menos que você escolha outro tempo."
     },
     "sf-grudge": {
       "name": "Grudgefish",

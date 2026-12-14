@@ -64,6 +64,24 @@ describe('UI translations', () => {
     expect(Object.keys(pt.play)).not.toContain('movesPlayed_many')
   })
 
+  it('preserves the plural catalogue and resolves every Portuguese count pair', async () => {
+    const instance = createInstance()
+    await instance.init({ lng: 'pt', fallbackLng: 'en', resources: { pt: { translation: portuguesePlurals(pt) }, en: { translation: en } } })
+    const catalogue = leaves(pt)
+    for (const [key, value] of catalogue) {
+      if (!key.endsWith('_other')) continue
+      const stem = key.slice(0, -6)
+      const one = catalogue.get(`${stem}_one`)
+      expect(typeof one, stem).toBe('string')
+      const vars = { san: 'Nf3', moves: 10, name: 'Pip' }
+      for (const count of [0, 1, 2, 1000000]) {
+        const template = String(count === 1 ? one : value)
+        const expected = template.replace(/{{(\w+)}}/g, (_, key: string) => String(({ ...vars, count } as Record<string, string | number>)[key]))
+        expect(instance.t(stem, { ...vars, count }), `${stem} (${count})`).toBe(expected)
+      }
+    }
+  })
+
   it('falls back to English for missing Portuguese UI keys', async () => {
     const instance = createInstance()
     await instance.init({ lng: 'pt', fallbackLng: 'en', resources: { pt: { translation: { nav: { home: pt.nav.home } } }, en: { translation: en } } })
