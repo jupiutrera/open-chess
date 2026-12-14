@@ -9,7 +9,7 @@ import { getPuzzleRating, runPuzzle, rushPuzzle, recordAttempt, themeList, type 
 import { streakTarget } from './streak'
 import { usePuzzle } from './usePuzzle'
 import { PuzzleStatus } from './TrainerStatus'
-import { ActionGrid, AnalyzeButton, PuzzleBoard, RetryButton, SolutionButton } from './PuzzleBoard'
+import { ActionGrid, AnalyzeButton, PuzzleBoard, RetryButton, SolutionButton, VisionButton } from './PuzzleBoard'
 import { PuzzleWhyCard } from './PuzzleWhyCard'
 import { formatClock } from '../../board/PlayerBar'
 import { kvGet, kvSet } from '../../db/db'
@@ -183,6 +183,9 @@ function RushRun({ mode }: { mode: string }) {
                 ? t('puzzles.streakMode')
                 : `${t('puzzles.rush')} · ${mode === 'survival' ? t('puzzles.survival') : mode === '5' ? t('puzzles.rush5') : t('puzzles.rush3')}`}
             </h1>
+            <div className="ml-auto shrink-0">
+              <VisionButton />
+            </div>
           </div>
 
           {phase === 'ready' && (

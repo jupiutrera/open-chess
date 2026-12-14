@@ -79,7 +79,7 @@ export function loadIndex(): Promise<Index | null> {
   return indexP
 }
 
-function loadBucket(b: number): Promise<Puzzle[]> {
+export function loadBucket(b: number): Promise<Puzzle[]> {
   let p = bucketCache.get(b)
   if (!p) {
     p = fetch(`${base}r${b}.json`)

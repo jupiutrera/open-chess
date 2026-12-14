@@ -1,7 +1,7 @@
-import { useState, type ReactNode } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
-import { ArrowCounterClockwise, ArrowRight, CaretRight, Eye, GraduationCap, Lightbulb, MagnifyingGlass, Lightning } from '@phosphor-icons/react'
+import { ArrowCounterClockwise, ArrowRight, CaretRight, Eye, EyeSlash, Fire, GraduationCap, Hash, Lightbulb, MagnifyingGlass, Lightning } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { uciArrow } from '../../board/shapes'
 import { puzzleStartFen, type Puzzle } from './puzzlesData'
@@ -19,45 +19,67 @@ function readVisionMode(): VisionMode {
   }
 }
 
-/** The board of a running puzzle, from the solver's side; give it a `key` to start it afresh. */
-export function PuzzleBoard({ pz }: { pz: PuzzleState }) {
-  const side = pz.solverColor
-  const { t } = useTranslation()
+/** Shared vision-overlay level for the puzzle screens: board and toggle stay in sync. */
+export function useVisionMode(): [VisionMode, () => void] {
   const [vision, setVision] = useState<VisionMode>(readVisionMode)
-  const cycleVision = () => {
-    const next = (vision + 1) % 3 as VisionMode
-    setVision(next)
+  useEffect(() => {
+    const sync = () => setVision(readVisionMode())
+    window.addEventListener('vision-mode-change', sync)
+    window.addEventListener('storage', sync)
+    return () => {
+      window.removeEventListener('vision-mode-change', sync)
+      window.removeEventListener('storage', sync)
+    }
+  }, [])
+  const cycle = () => {
+    const next = ((vision + 1) % 3) as VisionMode
     try {
       localStorage.setItem('visionMode', String(next))
     } catch {
       // storage unavailable: the choice just lasts for this puzzle
     }
+    setVision(next)
+    window.dispatchEvent(new Event('vision-mode-change'))
   }
-  const visionKey = vision === 0 ? 'puzzles.visionOff' : vision === 1 ? 'puzzles.visionHeat' : 'puzzles.visionNumbers'
+  return [vision, cycle]
+}
+
+/** Icon-only vision toggle: slashed eye off, flame for heat, hash for heat + numbers. */
+export function VisionButton() {
+  const { t } = useTranslation()
+  const [vision, cycleVision] = useVisionMode()
+  const key = vision === 0 ? 'puzzles.visionOff' : vision === 1 ? 'puzzles.visionHeat' : 'puzzles.visionNumbers'
+  const Icon = vision === 0 ? EyeSlash : vision === 1 ? Fire : Hash
   return (
-    <>
-      <Board
-        fen={pz.fen}
-        orientation={side}
-        lastMove={pz.lastMove}
-        highlights={pz.tutorial && pz.shown ? new Map([[pz.shown.from, 'hint-from'], [pz.shown.to, 'hint-to']]) : pz.highlights}
-        shapes={pz.shown ? [uciArrow(pz.shown.from + pz.shown.to, 'green')] : undefined}
-        movable={pz.tutorial || !(pz.status === 'playing' || pz.status === 'correct') ? 'none' : side}
-        onMove={pz.onMove}
-        vision={vision}
-      />
-      <div className="flex pt-2">
-        <button
-          type="button"
-          className={`btn min-h-9 px-3 text-sm ${vision > 0 ? 'btn-primary' : ''}`}
-          onClick={cycleVision}
-          aria-pressed={vision > 0}
-          title={t(visionKey)}
-        >
-          <Eye size={16} weight="bold" /> {t(visionKey)}
-        </button>
-      </div>
-    </>
+    <button
+      type="button"
+      data-testid="vision-toggle"
+      aria-label={t(key)}
+      title={t(key)}
+      aria-pressed={vision > 0}
+      className={`btn min-h-10 w-10 shrink-0 justify-center px-0 ${vision > 0 ? 'btn-primary' : ''}`}
+      onClick={cycleVision}
+    >
+      <Icon size={20} weight="bold" />
+    </button>
+  )
+}
+
+/** The board of a running puzzle, from the solver's side; give it a `key` to start it afresh. */
+export function PuzzleBoard({ pz }: { pz: PuzzleState }) {
+  const side = pz.solverColor
+  const [vision] = useVisionMode()
+  return (
+    <Board
+      fen={pz.fen}
+      orientation={side}
+      lastMove={pz.lastMove}
+      highlights={pz.tutorial && pz.shown ? new Map([[pz.shown.from, 'hint-from'], [pz.shown.to, 'hint-to']]) : pz.highlights}
+      shapes={pz.shown ? [uciArrow(pz.shown.from + pz.shown.to, 'green')] : undefined}
+      movable={pz.tutorial || !(pz.status === 'playing' || pz.status === 'correct') ? 'none' : side}
+      onMove={pz.onMove}
+      vision={vision}
+    />
   )
 }
 

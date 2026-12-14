@@ -22,7 +22,9 @@ export interface VisionField {
  * Hot-zone field for the side to move, the board-vision training overlay.
  *
  * Opportunity (enemy piece on the square): value scaled by how many of our
- * pieces attack it, minus the value of its defenders — a piece nobody
+ * pieces attack it, minus the value of its defenders; attackers weigh more
+ * than defenders, so a square attacked twice out-heats one attacked once —
+ * a piece nobody
  * attacks is never hot, however valuable. Own piece under attack: a faint
  * danger signal (scaled down, or a hanging queen would drown every chance
  * to capture). Empty square: quiet pressure, our attackers minus defenders.
@@ -59,7 +61,7 @@ export function visionField(fen: string): VisionField | null {
       const pc = pieceAt.get(sq)
       let h = 0
       if (pc && pc.color === foe) {
-        if (mine.length) h = val(sq) * (1.2 + wsum(mine) / 5) - wsum(theirs) * 0.4
+        if (mine.length) h = val(sq) * (1.2 + wsum(mine) / 3) - wsum(theirs) * 0.25
       } else if (pc && pc.color === mover) {
         if (theirs.length) h = val(sq) * 0.15 - wsum(mine) * 0.3
       } else {
@@ -75,4 +77,22 @@ export function visionField(fen: string): VisionField | null {
   }
   const argmax = files[argmaxIdx % 8] + (8 - Math.floor(argmaxIdx / 8))
   return { heat, max, argmax }
+}
+
+/** A fair quiz field, or null: a clear hottest square at least 20% ahead of the runner-up. */
+export function quizField(fen: string): VisionField | null {
+  const f = visionField(fen)
+  if (!f || f.max < 1.8) return null
+  const sorted = [...f.heat].sort((a, b) => b - a)
+  if (sorted[1] >= f.max * 0.95) return null
+  // opportunity only: the hottest square must hold an enemy piece the mover can capture
+  let chess: Chess
+  try {
+    chess = new Chess(fen)
+  } catch {
+    return null
+  }
+  const pc = chess.get(f.argmax as Square)
+  if (!pc || pc.color === chess.turn()) return null
+  return f
 }

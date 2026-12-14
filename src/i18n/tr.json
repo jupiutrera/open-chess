@@ -534,7 +534,21 @@
     },
     "visionOff": "Görüş: kapalı",
     "visionHeat": "Görüş: ısı",
-    "visionNumbers": "Görüş: ısı ve sayılar"
+    "visionNumbers": "Görüş: ısı ve sayılar",
+    "visionTrainer": "Görüş antrenmanı",
+    "visionQuizSub": "Alan gizli. Sıra taraf için en sıcak olduğunu düşündüğün kareye tıkla. Kısa döngü, anında geri bildirim, ceza yok — sadece seriler.",
+    "visionQuizWhite": "Sıra Beyaz'da. Fırsat nerede?",
+    "visionQuizBlack": "Sıra Siyah'ta. Fırsat nerede?",
+    "visionQuizRight": "Evet — {{square}} en sıcak.",
+    "visionQuizWrong": "O değil — en çok saldıran ve en az savunan kareyi ara.",
+    "visionQuizReveal": "Alanı göster",
+    "visionQuizNew": "Yeni konum",
+    "visionQuizStreak": "Seri: {{streak}}",
+    "visionHowTitle": "Görüş antrenmanı nasıl çalışır",
+    "visionHow1": "Her puzzle tahtasında bir Görüş düğmesi vardır (üstü çizili göz, alev, diyez). Alev tahtayı ısıyla boyar: sıra tarafın yakalayabileceği kareler parlar; saldıran çok, savunan azsa daha sıcak olur. Diyez ısı sayılarını ekler.",
+    "visionHow2": "Bu antrenör alanı tamamen gizler. En sıcak olduğunu düşündüğün kareye tıkla: en çok saldıran ve en az savunanla alabildiğin bir rakip taş. Yanlış tıklamalar ücretsizdir; isabetler seriyi büyütür.",
+    "visionHow3": "Soluk kareler yalnızca zayıf tehlike ve baskı ipuçlarıdır. Cevap her zaman bir alış karesidir: fırsat, asla tehlike değil.",
+    "visionTrainerSub": "Alanı gizliyken en sıcak kareyi bul. Sadece seriler, ceza yok."
   },
   "themes": {
     "mateIn1": "1 Hamlede Mat",

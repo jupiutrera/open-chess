@@ -534,7 +534,21 @@
     },
     "visionOff": "Visión: no",
     "visionHeat": "Visión: mapa de calor",
-    "visionNumbers": "Visión: calor y números"
+    "visionNumbers": "Visión: calor y números",
+    "visionTrainer": "Entrenamiento visual",
+    "visionQuizSub": "El mapa está oculto. Haz clic en la casilla que creas más caliente para el bando que juega. Ciclo corto, feedback inmediato, sin castigo: solo rachas.",
+    "visionQuizWhite": "Juegan las blancas. ¿Dónde está la oportunidad?",
+    "visionQuizBlack": "Juegan las negras. ¿Dónde está la oportunidad?",
+    "visionQuizRight": "¡Sí! {{square}} es la más caliente.",
+    "visionQuizWrong": "Esa no: busca la casilla con más atacantes y menos defensores.",
+    "visionQuizReveal": "Mostrar mapa",
+    "visionQuizNew": "Nueva posición",
+    "visionQuizStreak": "Racha: {{streak}}",
+    "visionHowTitle": "Cómo funciona el entrenamiento visual",
+    "visionHow1": "Cada tablero de puzles tiene un botón de Visión (ojo tachado, llama, almohadilla). La llama tiñe el tablero de calor: brillan las casillas donde el bando que juega puede capturar, más calientes donde más piezas atacan y menos defienden. La almohadilla añade los números.",
+    "visionHow2": "Este entrenador oculta el mapa por completo. Haz clic en la casilla que creas más caliente: una pieza enemiga que puedes tomar con más atacantes y menos defensores. Los clics fallidos no cuestan nada; los aciertos suman racha.",
+    "visionHow3": "Las casillas pálidas son solo pistas tenues de peligro y presión. La respuesta siempre es una casilla de captura: oportunidad, nunca peligro.",
+    "visionTrainerSub": "Encuentra la casilla más caliente con el mapa oculto. Solo rachas, sin castigo."
   },
   "themes": {
     "mateIn1": "Mate en 1",

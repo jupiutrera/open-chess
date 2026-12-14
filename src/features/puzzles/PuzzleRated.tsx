@@ -10,7 +10,7 @@ import { sharedEngine } from '../../engine/engine'
 import { isGoodAlternative } from './mistakes'
 import { loadThemeProgress } from './curriculum'
 import { PuzzleStatus } from './TrainerStatus'
-import { AnalyzeButton, CompactNext, PuzzleActions, PuzzleBoard } from './PuzzleBoard'
+import { AnalyzeButton, CompactNext, PuzzleActions, PuzzleBoard, VisionButton } from './PuzzleBoard'
 import { PuzzleWhyCard } from './PuzzleWhyCard'
 
 export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
@@ -161,6 +161,9 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
 
           <div className="flex min-h-[132px] items-center gap-3 p-4">
             <PuzzleStatus status={pz.status} color={pz.solverColor} />
+            <div className="ml-auto shrink-0">
+              <VisionButton />
+            </div>
           </div>
 
           {puzzle && done && <PuzzleWhyCard puzzle={puzzle} />}

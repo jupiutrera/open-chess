@@ -7,7 +7,7 @@ import { Panel, Skeleton } from '../../ui/kit'
 import { recordAttempt } from './puzzlesData'
 import { usePuzzle } from './usePuzzle'
 import { PuzzleStatus } from './TrainerStatus'
-import { CompactNext, PuzzleActions, PuzzleBoard } from './PuzzleBoard'
+import { CompactNext, PuzzleActions, PuzzleBoard, VisionButton } from './PuzzleBoard'
 import { PuzzleWhyCard } from './PuzzleWhyCard'
 import { forToday, isGoodAlternative, mistakePuzzles, verifyMistakePuzzles, type ScheduledMistake } from './mistakes'
 import { unlock } from '../achievements/achievements'
@@ -135,6 +135,9 @@ export default function PuzzleMistakes() {
           {/* shorter on a phone: the review row above must not push the buttons under the tab bar */}
           <div className="flex min-h-[80px] items-center gap-3 p-4 lg:min-h-[132px]">
             <PuzzleStatus status={pz.status} color={pz.solverColor} />
+            <div className="ml-auto shrink-0">
+              <VisionButton />
+            </div>
           </div>
           {puzzle && done && <PuzzleWhyCard puzzle={puzzle} />}
           {puzzle && (

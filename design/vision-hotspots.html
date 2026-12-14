@@ -246,7 +246,7 @@ function heatField(board, mover) {
     const pc = board[i];
     let h = 0;
     if (pc && pc.c === foe) {
-      if (a.length) h = VAL[pc.t] * (1.2 + wsum(a) / 5) - wsum(d) * 0.4;
+      if (a.length) h = VAL[pc.t] * (1.2 + wsum(a) / 3) - wsum(d) * 0.25;
     } else if (pc && pc.c === mover) {
       if (d.length) h = VAL[pc.t] * 0.15 - wsum(a) * 0.3;
     } else {

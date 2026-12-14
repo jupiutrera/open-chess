@@ -534,7 +534,21 @@
     },
     "visionOff": "视觉：关",
     "visionHeat": "视觉：热力图",
-    "visionNumbers": "视觉：热力与数字"
+    "visionNumbers": "视觉：热力与数字",
+    "visionTrainer": "视觉训练",
+    "visionQuizSub": "热力图已隐藏。点击你认为对走棋一方最热的格子。短循环、即时反馈、无惩罚——只有连胜。",
+    "visionQuizWhite": "白棋走。机会在哪里？",
+    "visionQuizBlack": "黑棋走。机会在哪里？",
+    "visionQuizRight": "对——{{square}} 最热。",
+    "visionQuizWrong": "不对——找攻击者最多、防守者最少的格子。",
+    "visionQuizReveal": "显示热力图",
+    "visionQuizNew": "新局面",
+    "visionQuizStreak": "连胜：{{streak}}",
+    "visionHowTitle": "视觉训练如何运作",
+    "visionHow1": "每个谜题棋盘都有视觉按钮（斜眼、火焰、井号）。火焰以热力为棋盘着色：走棋一方可以吃子的格子会发亮，攻击者越多、防守者越少就越热。井号会加上热力数字。",
+    "visionHow2": "本训练器完全隐藏热力图。点击你认为最热的格子：一个可用最多攻击者、最少防守者吃掉的敌方棋子。点错不扣分；点对累积连胜。",
+    "visionHow3": "浅色格子只是微弱的危险与压力提示。答案永远是吃子格子——是机会，绝不是危险。",
+    "visionTrainerSub": "在隐藏热力图的情况下找到最热格子。只有连胜，没有惩罚。"
   },
   "themes": {
     "mateIn1": "一步杀",

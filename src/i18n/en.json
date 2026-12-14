@@ -534,7 +534,21 @@
     },
     "visionOff": "Vision off",
     "visionHeat": "Vision: heat",
-    "visionNumbers": "Vision: heat + numbers"
+    "visionNumbers": "Vision: heat + numbers",
+    "visionTrainer": "Vision training",
+    "visionQuizSub": "The field is hidden. Click the square you think is hottest for the side to move. Short loop, instant feedback, no punishment — streaks only.",
+    "visionQuizWhite": "White to move. Where is the opportunity?",
+    "visionQuizBlack": "Black to move. Where is the opportunity?",
+    "visionQuizRight": "Yes — {{square}} is hottest.",
+    "visionQuizWrong": "Not that one — look for the most attackers and fewest defenders.",
+    "visionQuizReveal": "Reveal field",
+    "visionQuizNew": "New position",
+    "visionQuizStreak": "Streak: {{streak}}",
+    "visionHowTitle": "How vision training works",
+    "visionHow1": "Every puzzle board has a Vision button (slashed eye, flame, hash). Flame washes the board in heat: squares glow where the side to move can capture — hotter where more pieces attack and fewer defend. Hash adds the heat numbers.",
+    "visionHow2": "This trainer hides the field completely. Click the square you think is hottest: an enemy piece you can take with the most attackers and the fewest defenders. Wrong clicks are free; hits grow your streak.",
+    "visionHow3": "Pale squares are only faint danger and pressure hints. The answer is always a capture square — opportunity, never danger.",
+    "visionTrainerSub": "Find the hottest square with the field hidden. Streaks only — no punishment."
   },
   "themes": {
     "mateIn1": "Mate in 1",

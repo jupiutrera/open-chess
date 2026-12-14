@@ -534,7 +534,21 @@
     },
     "visionOff": "Visione: disattivata",
     "visionHeat": "Visione: calore",
-    "visionNumbers": "Visione: calore e numeri"
+    "visionNumbers": "Visione: calore e numeri",
+    "visionTrainer": "Allenamento visivo",
+    "visionQuizSub": "Il campo è nascosto. Clicca la casa che pensi più calda per il tratto. Giro breve, feedback immediato, nessuna punizione: solo serie.",
+    "visionQuizWhite": "Tocca al Bianco. Dov'è l'opportunità?",
+    "visionQuizBlack": "Tocca al Nero. Dov'è l'opportunità?",
+    "visionQuizRight": "Sì — {{square}} è la più calda.",
+    "visionQuizWrong": "Non quella — cerca la casa con più attaccanti e meno difensori.",
+    "visionQuizReveal": "Mostra il campo",
+    "visionQuizNew": "Nuova posizione",
+    "visionQuizStreak": "Serie: {{streak}}",
+    "visionHowTitle": "Come funziona l'allenamento visivo",
+    "visionHow1": "Ogni scacchiera dei puzzle ha un pulsante Visione (occhio barrato, fiamma, cancelletto). La fiamma tinge la scacchiera di calore: brillano le case in cui il tratto può catturare, più calde dove gli attaccanti sono di più e i difensori di meno. Il cancelletto aggiunge i numeri.",
+    "visionHow2": "Questo allenatore nasconde completamente il campo. Clicca la casa che pensi più calda: un pezzo nemico che puoi prendere con più attaccanti e meno difensori. Gli errori sono gratuiti; gli azzeccati fanno crescere la serie.",
+    "visionHow3": "Le case pallide sono solo deboli segnali di pericolo e pressione. La risposta è sempre una casa di cattura: un'opportunità, mai un pericolo.",
+    "visionTrainerSub": "Trova la casa più calda con il campo nascosto. Solo serie, nessuna punizione."
   },
   "themes": {
     "mateIn1": "Matto in 1",

@@ -534,7 +534,21 @@
     },
     "visionOff": "Wizja: wyłączona",
     "visionHeat": "Wizja: ciepło",
-    "visionNumbers": "Wizja: ciepło i cyfry"
+    "visionNumbers": "Wizja: ciepło i cyfry",
+    "visionTrainer": "Trening wzroku",
+    "visionQuizSub": "Pole jest ukryte. Kliknij pole, które uważasz za najgorętsze dla strony będącej na ruchu. Krótka pętla, natychmiastowa informacja zwrotna, bez kar — tylko serie.",
+    "visionQuizWhite": "Ruch białych. Gdzie jest szansa?",
+    "visionQuizBlack": "Ruch czarnych. Gdzie jest szansa?",
+    "visionQuizRight": "Tak — {{square}} jest najgorętsze.",
+    "visionQuizWrong": "Nie to — szukaj pola z największą liczbą atakujących i najmniejszą liczbą obrońców.",
+    "visionQuizReveal": "Pokaż pole",
+    "visionQuizNew": "Nowa pozycja",
+    "visionQuizStreak": "Seria: {{streak}}",
+    "visionHowTitle": "Jak działa trening wzroku",
+    "visionHow1": "Każda plansza puzzli ma przycisk Wizja (przekreślone oko, płomień, kratka). Płomień zabarwia planszę ciepłem: świecą pola, na których strona będąca na ruchu może zbijać — gorętsze tam, gdzie atakujących jest więcej, a obrońców mniej. Kratka dodaje liczby ciepła.",
+    "visionHow2": "Ten trener całkowicie ukrywa pole. Kliknij pole, które uważasz za najgorętsze: bierkę wroga, którą możesz wziąć największą liczbą atakujących przy najmniejszej liczbie obrońców. Nietrafienia nic nie kosztują; trafienia budują serię.",
+    "visionHow3": "Blade pola to tylko słabe wskazówki niebezpieczeństwa i nacisku. Odpowiedzią zawsze jest pole zbicia: szansa, nigdy niebezpieczeństwo.",
+    "visionTrainerSub": "Znajdź najgorętsze pole przy ukrytym polu. Tylko serie, bez kar."
   },
   "themes": {
     "mateIn1": "Mat w 1 ruchu",

@@ -2,7 +2,7 @@ import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { Timer, Infinity as InfinityIcon, CaretRight, CheckCircle, XCircle, Fire, Target } from '@phosphor-icons/react'
+import { Timer, Infinity as InfinityIcon, CaretRight, CheckCircle, XCircle, Eye, Fire, Target } from '@phosphor-icons/react'
 import { AppIcon } from '../../ui/AppIcon'
 import { LinkCard, PageHeader, Panel, SkeletonText } from '../../ui/kit'
 import { db, kvGet, type PuzzleAttemptRow } from '../../db/db'
@@ -161,6 +161,13 @@ export default function PuzzlesHub() {
               <span className="shrink-0 text-sm font-semibold text-fg-2">{t('puzzles.dailyTodo')}</span>
             )
           }
+        />
+
+        <ModeRow
+          to="/puzzles/vision"
+          icon={<Eye size={22} weight="bold" />}
+          title={t('puzzles.visionTrainer')}
+          sub={t('puzzles.visionTrainerSub')}
         />
 
         {rows.length > 0 && (

@@ -534,7 +534,21 @@
     },
     "visionOff": "Vision : désactivée",
     "visionHeat": "Vision : chaleur",
-    "visionNumbers": "Vision : chaleur et nombres"
+    "visionNumbers": "Vision : chaleur et nombres",
+    "visionTrainer": "Entraînement visuel",
+    "visionQuizSub": "Le champ est caché. Cliquez sur la case que vous pensez la plus chaude pour le trait. Boucle courte, retour immédiat, aucune punition — des séries uniquement.",
+    "visionQuizWhite": "Trait aux Blancs. Où est l'opportunité ?",
+    "visionQuizBlack": "Trait aux Noirs. Où est l'opportunité ?",
+    "visionQuizRight": "Oui — {{square}} est la plus chaude.",
+    "visionQuizWrong": "Pas celle-là — cherchez la case la plus attaquée et la moins défendue.",
+    "visionQuizReveal": "Révéler le champ",
+    "visionQuizNew": "Nouvelle position",
+    "visionQuizStreak": "Série : {{streak}}",
+    "visionHowTitle": "Comment fonctionne l'entraînement visuel",
+    "visionHow1": "Chaque échiquier de puzzles a un bouton Vision (œil barré, flamme, dièse). La flamme colore l'échiquier en chaleur : les cases où le trait peut capturer brillent, d'autant plus que les attaquants sont nombreux et les défenseurs rares. Le dièse ajoute les nombres.",
+    "visionHow2": "Cet entraîneur cache complètement le champ. Cliquez sur la case que vous pensez la plus chaude : une pièce ennemie prenante avec le plus d'attaquants et le moins de défenseurs. Les mauvais clics sont gratuits ; les réussites font grandir la série.",
+    "visionHow3": "Les cases pâles ne sont que de faibles indices de danger et de pression. La réponse est toujours une case de capture : une opportunité, jamais un danger.",
+    "visionTrainerSub": "Trouvez la case la plus chaude, champ caché. Des séries uniquement, aucune punition."
   },
   "themes": {
     "mateIn1": "Mat en 1",
