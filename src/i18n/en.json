@@ -531,7 +531,10 @@
       "count": "{{count}} mistakes",
       "calculation": "Miscalculation",
       "pawnStructure": "Pawn weaknesses"
-    }
+    },
+    "visionOff": "Vision off",
+    "visionHeat": "Vision: heat",
+    "visionNumbers": "Vision: heat + numbers"
   },
   "themes": {
     "mateIn1": "Mate in 1",

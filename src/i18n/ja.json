@@ -531,7 +531,10 @@
       "count": "ミス{{count}}回",
       "calculation": "読み違い",
       "pawnStructure": "ポーンの弱さ"
-    }
+    },
+    "visionOff": "ビジョン：オフ",
+    "visionHeat": "ビジョン：ヒート",
+    "visionNumbers": "ビジョン：ヒートと数字"
   },
   "themes": {
     "mateIn1": "1手詰め",

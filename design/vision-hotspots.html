@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vision training mockups — hot-zone field for puzzles</title>
+<style>
+  :root{
+    --bg:#171412; --panel:#23201d; --panel2:#2c2824; --line:#3a352f;
+    --fg:#f2ede6; --fg2:#b8aea2; --fg3:#8a7f72;
+    --accent:#7ac74f; --danger:#ff5d4d; --warn:#ffb020; --info:#5db4ff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+  header,main{max-width:1100px;margin:0 auto;padding:20px 16px}
+  h1{font-size:28px;margin:8px 0 4px}
+  h2{font-size:20px;margin:0 0 6px}
+  h3{font-size:16px;margin:18px 0 6px}
+  p{color:var(--fg2);margin:6px 0}
+  code{background:var(--panel2);padding:1px 6px;border-radius:6px;color:var(--fg)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;min-width:0}
+  .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
+       background:var(--panel2);color:var(--accent);border-radius:999px;padding:2px 10px;margin-bottom:8px}
+  .board{position:relative;width:min(100%,380px);aspect-ratio:1;margin:10px auto;display:grid;
+         grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(8,1fr);border-radius:8px;overflow:hidden;
+         box-shadow:0 6px 24px rgba(0,0,0,.45)}
+  .sq{position:relative;display:flex;align-items:center;justify-content:center;font-size:clamp(18px,5.2vw,30px);
+      user-select:none;cursor:default}
+  .sq.l{background:#ececd2}.sq.d{background:#739552}
+  .sq .pc{position:relative;z-index:3;line-height:1;pointer-events:none}
+  .sq .pc.w{color:#fff;text-shadow:0 0 2px #000,0 1px 2px rgba(0,0,0,.7)}
+  .sq .pc.b{color:#16130f;text-shadow:0 0 2px rgba(255,255,255,.35)}
+  .heat{position:absolute;inset:0;z-index:1;pointer-events:none}
+  .num{position:absolute;right:2px;bottom:1px;z-index:4;font-size:11px;font-weight:800;color:#fff;
+       text-shadow:0 1px 2px rgba(0,0,0,.9);pointer-events:none}
+  .dotw,.dotb{position:absolute;z-index:2;width:11px;height:11px;border-radius:50%;inset:auto 3px 3px auto;pointer-events:none}
+  .dotw{background:var(--info);box-shadow:0 0 0 2px rgba(93,180,255,.35)}
+  .dotb{background:var(--danger);box-shadow:0 0 0 2px rgba(255,93,77,.35)}
+  .sq.hl{outline:3px solid var(--warn);outline-offset:-3px;z-index:5}
+  .sq.hot-pulse{animation:pulse 1.1s ease-in-out infinite}
+  @keyframes pulse{0%,100%{box-shadow:inset 0 0 0 3px rgba(255,255,255,.0)}50%{box-shadow:inset 0 0 0 4px rgba(255,255,255,.85)}}
+  .sq.quiz-ok{outline:4px solid var(--accent);outline-offset:-4px}
+  .sq.quiz-no{outline:4px solid var(--danger);outline-offset:-4px}
+  .ghostpc{position:absolute;inset:0;z-index:4;display:flex;align-items:center;justify-content:center;
+           font-size:clamp(18px,5.2vw,30px);opacity:.55;pointer-events:none}
+  .controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+  button{background:var(--panel2);color:var(--fg);border:1px solid var(--line);border-radius:999px;
+         padding:7px 14px;font-weight:700;cursor:pointer;font-size:14px}
+  button:hover{border-color:var(--fg3)}
+  button.on{background:var(--accent);color:#101408;border-color:var(--accent)}
+  input[type=range]{accent-color:var(--accent)}
+  .readout{min-height:44px;background:var(--panel2);border-radius:10px;padding:8px 12px;font-size:14px;color:var(--fg2)}
+  .readout b{color:var(--fg)}
+  .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--fg2)}
+  .sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+  ul{color:var(--fg2);margin:6px 0;padding-left:20px}
+  .delta-hot{background:rgba(255,60,40,.55)!important}
+  .delta-cold{background:rgba(60,140,255,.5)!important}
+  .small{font-size:13px;color:var(--fg3)}
+  .levelrow{display:flex;gap:10px;align-items:flex-start;margin:10px 0}
+  .leveln{flex:0 0 30px;height:30px;border-radius:50%;background:var(--accent);color:#101408;font-weight:800;
+          display:flex;align-items:center;justify-content:center}
+</style>
+</head>
+<body>
+<header>
+  <span class="tag">Design mockup · not wired into the app yet</span>
+  <h1>Vision training: the hot-zone field</h1>
+  <p>Training wheels for puzzles: the board itself shows <b>where the danger and the opportunity
+     are</b>, so your eyes learn the pattern. Hover any square in examples 1–2 to see <i>who</i>
+     attacks it, who defends it, and why it is hot. All four boards are live — the colours are
+     computed from the position by the algorithm sketched at the bottom of this page.</p>
+</header>
+<main>
+<div class="grid">
+
+  <section class="card">
+    <span class="tag">Example 1 · Always-on heat field</span>
+    <h2>See the hot squares at a glance</h2>
+    <p>Every square glows by <b>capture energy</b>: value of what can be taken there, discounted by
+       defenders. The brightest square is where the tactic lives — here, f7.</p>
+    <div class="board" id="b1"></div>
+    <div class="controls">
+      <label>Intensity <input type="range" id="intensity" min="20" max="100" value="80"></label>
+      <button id="numToggle" class="on">Numbers</button>
+      <button id="pulseToggle">Pulse hottest</button>
+    </div>
+    <div class="readout" id="r1">Hover a square…</div>
+    <p class="small">Position: the Scholar's-mate threat. f7 is worth a queen×pawn trade because
+       it is defended only by the king — the whole lesson of the position in one glance.</p>
+  </section>
+
+  <section class="card">
+    <span class="tag">Example 2 · Control rays</span>
+    <h2>Who guards what</h2>
+    <p>Blue dots = squares <b>White</b> controls, red dots = squares <b>Black</b> controls.
+       Hover (or tap) a piece to light up every square it attacks or defends.</p>
+    <div class="board" id="b2"></div>
+    <div class="controls">
+      <button id="sideW" class="on">White dots</button>
+      <button id="sideB" class="on">Black dots</button>
+    </div>
+    <div class="readout" id="r2">Hover a piece…</div>
+    <p class="small">Rays stop at the first blocker — exactly like real captures. This is the
+       “where would pieces go after they are taken?” layer: every capture lands on a dotted square.</p>
+  </section>
+
+  <section class="card">
+    <span class="tag">Example 3 · After the capture</span>
+    <h2>See the board after the move</h2>
+    <p>Tal vs Smyslov, 1959. The ghost queen shows <b>Qh5×f7</b>. Red squares get <i>hotter</i>
+       after the capture, blue squares cool down — the recapture web changes around the exchange.</p>
+    <div class="board" id="b3"></div>
+    <div class="legend">
+      <span><span class="sw" style="background:rgba(255,60,40,.7)"></span>hotter after</span>
+      <span><span class="sw" style="background:rgba(60,140,255,.65)"></span>cooler after</span>
+      <span><span class="sw" style="background:#ffb020"></span>the capture square</span>
+    </div>
+    <div class="readout" id="r3">…</div>
+  </section>
+
+  <section class="card">
+    <span class="tag">Example 4 · Find the hot square (quiz)</span>
+    <h2>Train the eye, one click at a time</h2>
+    <p>The field is hidden. Click the square you think is hottest for the side to move.
+       Short loop, instant feedback, no punishment — streaks only.</p>
+    <div class="board" id="b4"></div>
+    <div class="controls">
+      <button id="quizReveal">Reveal field</button>
+      <button id="quizReset">New position</button>
+      <span id="streak" style="font-weight:800">Streak: 0</span>
+    </div>
+    <div class="readout" id="r4">White to move. Where is the opportunity?</div>
+  </section>
+
+</div>
+
+<h3 style="font-size:22px;margin-top:36px">How the field is computed</h3>
+<ol style="color:var(--fg2)">
+  <li><b>Control map.</b> For every piece, list the squares it attacks (pseudo-legally at first:
+      pawns attack diagonally only, sliders stop at blockers). Cost is trivial — 32 pieces × ≤27 squares.</li>
+  <li><b>Energy per square.</b> <code>heat(s) = Σ attacker weights − 0.6 × Σ defender weights + capture bonus</code>,
+      with piece weights pawn 1, knight/bishop 3, rook 5, queen 9, king 4. If an enemy piece sits on
+      <code>s</code>, add its value — hanging pieces glow white-hot.</li>
+  <li><b>Normalize.</b> Divide by the hottest square and map to colour (transparent → yellow → orange → red).
+      The intensity slider is this normalisation gain; the “training-wheels dial” fades the whole layer.</li>
+  <li><b>After-capture delta.</b> Apply the candidate move, recompute, subtract. Differences render
+      red/blue. Runs in milliseconds for depth-1; depth-2 (capture + recapture) is still cheap.</li>
+  <li><b>Legal-aware refinement (later levels).</b> Exclude pinned pieces' phantom attacks and show
+      only real legal captures. Same field, sharper truth.</li>
+</ol>
+
+<h3 style="font-size:22px">Designed for an ADHD brain</h3>
+<div class="levelrow"><div class="leveln">1</div><div><b>Pre-attentive first.</b> Colour pops before
+  reading — the eye lands on the hot square without scanning 64 squares. One glance, one candidate.</div></div>
+<div class="levelrow"><div class="leveln">2</div><div><b>One question at a time.</b> The quiz asks
+  “where is it hot?” — not “find the move”. Short loops with instant feedback beat long calculation drills.</div></div>
+<div class="levelrow"><div class="leveln">3</div><div><b>Fade the wheels.</b> Opacity dial 100% → 0%
+  across sessions in the same puzzle, so the pattern transfers to the naked board instead of creating dependence.</div></div>
+<div class="levelrow"><div class="leveln">4</div><div><b>Breakdown on demand.</b> Hover says “attacked by
+  bishop c4, defended by king e8” — names anchor the gist so it survives when colours fade.</div></div>
+<div class="levelrow"><div class="leveln">5</div><div><b>No red-of-shame.</b> Wrong quiz clicks just show
+  the real hot square; streaks reward hits. Optional sound stays off by default.</div></div>
+
+<p class="small" style="margin-top:24px">Mockup for design review — positions: Scholar's-mate threat
+(white to move), Tal–Smyslov 1959 before 19.Qxf7, and a rotating quiz set. If approved, this becomes a
+per-puzzle overlay toggle in the puzzle player (“Vision training”), sharing the engine's attack data.</p>
+</main>
+<script>
+"use strict";
+const VAL = { p: 1, n: 3, b: 3, r: 5, q: 9, k: 4 };
+const GLYPH = {
+  w: { k: "♔", q: "♕", r: "♖", b: "♗", n: "♘", p: "♙" },
+  b: { k: "♚", q: "♛", r: "♜", b: "♝", n: "♞", p: "♟" },
+};
+const FILES = "abcdefgh";
+const sqName = (i) => FILES[i % 8] + (8 - Math.floor(i / 8));
+const sqIdx = (name) => (8 - (name.charCodeAt(1) - 48)) * 8 + FILES.indexOf(name[0]);
+
+function parseFen(fen) {
+  const board = new Array(64).fill(null);
+  const rows = fen.split(" ")[0].split("/");
+  rows.forEach((row, r) => {
+    let c = 0;
+    for (const ch of row) {
+      if (/\d/.test(ch)) c += +ch;
+      else { board[r * 8 + c] = { t: ch.toLowerCase(), c: ch === ch.toUpperCase() ? "w" : "b" }; c++; }
+    }
+  });
+  return board;
+}
+
+function controlsOf(board) {
+  const att = Array.from({ length: 64 }, () => ({ w: [], b: [] }));
+  const add = (from, to, by) => { if (to >= 0 && to < 64) att[to][by].push(from); };
+  board.forEach((pc, i) => {
+    if (!pc) return;
+    const r = Math.floor(i / 8), c = i % 8, by = pc.c;
+    const desc = (pc.t === "p" ? "" : pc.t.toUpperCase()) + sqName(i);
+    const ray = (dr, dc) => {
+      let rr = r + dr, cc = c + dc;
+      while (rr >= 0 && rr < 8 && cc >= 0 && cc < 8) {
+        const j = rr * 8 + cc;
+        att[j][by].push(desc);
+        if (board[j]) break;
+        rr += dr; cc += dc;
+      }
+    };
+    if (pc.t === "p") {
+      const d = by === "w" ? -1 : 1;
+      for (const dc of [-1, 1]) {
+        const rr = r + d, cc = c + dc;
+        if (rr >= 0 && rr < 8 && cc >= 0 && cc < 8) att[rr * 8 + cc][by].push(desc);
+      }
+    } else if (pc.t === "n") {
+      for (const [dr, dc] of [[-2,-1],[-2,1],[-1,-2],[-1,2],[1,-2],[1,2],[2,-1],[2,1]]) {
+        const rr = r + dr, cc = c + dc;
+        if (rr >= 0 && rr < 8 && cc >= 0 && cc < 8) att[rr * 8 + cc][by].push(desc);
+      }
+    } else if (pc.t === "k") {
+      for (let dr = -1; dr <= 1; dr++) for (let dc = -1; dc <= 1; dc++) {
+        if (!dr && !dc) continue;
+        const rr = r + dr, cc = c + dc;
+        if (rr >= 0 && rr < 8 && cc >= 0 && cc < 8) att[rr * 8 + cc][by].push(desc);
+      }
+    } else {
+      const dirs = [];
+      if (pc.t === "b" || pc.t === "q") dirs.push([-1,-1],[-1,1],[1,-1],[1,1]);
+      if (pc.t === "r" || pc.t === "q") dirs.push([-1,0],[1,0],[0,-1],[0,1]);
+      dirs.forEach(([dr, dc]) => ray(dr, dc));
+    }
+    void add;
+  });
+  return att;
+}
+
+function heatField(board, mover) {
+  const att = controlsOf(board);
+  const foe = mover === "w" ? "b" : "w";
+  const wsum = (list) => list.reduce((s, x) => s + (VAL[x[0].toLowerCase()] ?? VAL.p), 0);
+  const heat = new Array(64).fill(0);
+  const detail = [];
+  for (let i = 0; i < 64; i++) {
+    const a = att[i][mover], d = att[i][foe];
+    const pc = board[i];
+    let h = 0;
+    if (pc && pc.c === foe) {
+      if (a.length) h = VAL[pc.t] * (1.2 + wsum(a) / 5) - wsum(d) * 0.4;
+    } else if (pc && pc.c === mover) {
+      if (d.length) h = VAL[pc.t] * 0.15 - wsum(a) * 0.3;
+    } else {
+      h = Math.max(0, wsum(a) - wsum(d)) * 0.04;
+    }
+    heat[i] = Math.max(0, h);
+    detail.push({ sq: sqName(i), att: a, def: d, victim: pc && pc.c === foe ? GLYPH[foe][pc.t] : null, heat: heat[i] });
+  }
+  let max = 0, argmax = 0;
+  heat.forEach((h, i) => { if (h > max) { max = h; argmax = i; } });
+  return { att, heat, detail, max, argmax };
+}
+
+function describe(d) {
+  const bits = [];
+  bits.push("<b>" + d.sq + "</b>");
+  if (d.victim) bits.push("holds " + d.victim);
+  bits.push(d.att.length ? "attacked by " + d.att.join(", ") : "attacked by nobody");
+  bits.push(d.def.length ? "defended by " + d.def.join(", ") : "defended by nobody");
+  return bits.join(" · ");
+}
+
+function renderBoard(el, fen, opts = {}) {
+  const board = parseFen(fen);
+  el.innerHTML = "";
+  const sqEls = [];
+  const field = opts.heat ? heatField(board, opts.mover || "w") : null;
+  for (let i = 0; i < 64; i++) {
+    const r = Math.floor(i / 8), c = i % 8;
+    const sq = document.createElement("div");
+    sq.className = "sq " + ((r + c) % 2 ? "d" : "l");
+    sq.dataset.sq = sqName(i);
+    if (opts.delta) {
+      const d = opts.delta[i];
+      if (d > 1.2) sq.classList.add("delta-hot");
+      else if (d < -1.2) sq.classList.add("delta-cold");
+    }
+    if (field && !opts.delta) {
+      const t = field.max > 0 ? field.heat[i] / field.max : 0;
+      if (t > 0.02) {
+        const hd = document.createElement("div");
+        hd.className = "heat";
+        hd.style.background = `hsla(${48 - 48 * t},100%,${56 - 8 * t}%,${(0.12 + 0.8 * t).toFixed(2)})`;
+        sq.appendChild(hd);
+      }
+      if (opts.numbers && field.heat[i] >= 1) {
+        const n = document.createElement("span");
+        n.className = "num"; n.textContent = Math.round(field.heat[i]);
+        sq.appendChild(n);
+      }
+    }
+    if (opts.dots) {
+      const att = opts.att || controlsOf(board);
+      if (att[i].w.length && opts.dots.includes("w")) {
+        const d = document.createElement("span"); d.className = "dotw"; if (att[i].b.length) d.style.right = "auto", d.style.left = "3px";
+        sq.appendChild(d);
+      }
+      if (att[i].b.length && opts.dots.includes("b")) {
+        const d = document.createElement("span"); d.className = "dotb"; if (att[i].w.length) d.style.left = "auto", d.style.right = "3px";
+        sq.appendChild(d);
+      }
+    }
+    const pc = board[i];
+    if (pc) {
+      const s = document.createElement("span");
+      s.className = "pc " + pc.c; s.textContent = GLYPH[pc.c][pc.t];
+      sq.appendChild(s);
+    }
+    if (opts.ghost) {
+      const g = document.createElement("span");
+      g.className = "ghostpc"; g.style.color = "#fff"; g.style.textShadow = "0 0 3px #000";
+      g.textContent = opts.ghost.glyph;
+      if (sqName(i) === opts.ghost.sq) { sq.appendChild(g); sq.style.boxShadow = "inset 0 0 0 3px #ffb020"; }
+    }
+    el.appendChild(sq);
+    sqEls.push(sq);
+  }
+  return { board, sqEls, field };
+}
+
+/* ---- Example 1: heat field ---- */
+const SCHOLAR = "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 0 1";
+const TAL = "r1bb1r1k/p4ppp/2p2n1N/7Q/2p5/2B2N2/qPP2PPP/2KR3R w - - 2 19";
+const BACKRANK = "3r2k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1";
+
+const b1 = renderBoard(document.getElementById("b1"), SCHOLAR, { heat: true, mover: "w", numbers: true });
+const r1 = document.getElementById("r1");
+b1.sqEls.forEach((sq, i) => {
+  sq.addEventListener("mouseenter", () => {
+    const d = b1.field.detail[i];
+    r1.innerHTML = describe(d) + (i === b1.field.argmax ? " — <b>hottest square</b>" : "");
+  });
+});
+document.getElementById("intensity").addEventListener("input", (e) => {
+  const k = e.target.value / 100;
+  b1.sqEls.forEach((sq) => {
+    const hd = sq.querySelector(".heat");
+    if (!hd) return;
+    const idx = b1.sqEls.indexOf(sq);
+    const t = b1.field.max > 0 ? b1.field.heat[idx] / b1.field.max : 0;
+    hd.style.background = `hsla(${48 - 48 * t},100%,${56 - 8 * t}%,${((0.12 + 0.8 * t) * k).toFixed(2)})`;
+  });
+});
+let numbersOn = true;
+document.getElementById("numToggle").addEventListener("click", (e) => {
+  numbersOn = !numbersOn;
+  e.target.classList.toggle("on", numbersOn);
+  b1.sqEls.forEach((sq) => { const n = sq.querySelector(".num"); if (n) n.style.display = numbersOn ? "" : "none"; });
+});
+document.getElementById("pulseToggle").addEventListener("click", (e) => {
+  const on = e.target.classList.toggle("on");
+  b1.sqEls[b1.field.argmax].classList.toggle("hot-pulse", on);
+});
+
+/* ---- Example 2: control rays ---- */
+const b2board = parseFen(SCHOLAR);
+const b2att = controlsOf(b2board);
+const b2 = renderBoard(document.getElementById("b2"), SCHOLAR, { dots: "wb", att: b2att });
+const r2 = document.getElementById("r2");
+let dotsOn = { w: true, b: true };
+function refreshDots() {
+  b2.sqEls.forEach((sq, i) => {
+    sq.querySelectorAll(".dotw,.dotb").forEach((d) => d.remove());
+    if (dotsOn.w && b2att[i].w.length) {
+      const d = document.createElement("span"); d.className = "dotw";
+      if (b2att[i].b.length) { d.style.right = "auto"; d.style.left = "3px"; }
+      sq.appendChild(d);
+    }
+    if (dotsOn.b && b2att[i].b.length) {
+      const d = document.createElement("span"); d.className = "dotb";
+      if (b2att[i].w.length) { d.style.left = "auto"; d.style.right = "3px"; }
+      sq.appendChild(d);
+    }
+  });
+}
+document.getElementById("sideW").addEventListener("click", (e) => { dotsOn.w = !dotsOn.w; e.target.classList.toggle("on", dotsOn.w); refreshDots(); });
+document.getElementById("sideB").addEventListener("click", (e) => { dotsOn.b = !dotsOn.b; e.target.classList.toggle("on", dotsOn.b); refreshDots(); });
+b2.sqEls.forEach((sq, i) => {
+  const pc = b2board[i];
+  if (!pc) return;
+  const hit = [];
+  for (let j = 0; j < 64; j++) if (b2att[j][pc.c].some((d) => d.endsWith(sqName(i)))) hit.push(j);
+  sq.addEventListener("mouseenter", () => {
+    hit.forEach((j) => b2.sqEls[j].classList.add("hl"));
+    r2.innerHTML = "<b>" + GLYPH[pc.c][pc.t] + " on " + sqName(i) + "</b> controls: " + hit.map((j) => sqName(j)).join(", ");
+  });
+  sq.addEventListener("mouseleave", () => hit.forEach((j) => b2.sqEls[j].classList.remove("hl")));
+});
+
+/* ---- Example 3: after-capture delta ---- */
+(function () {
+  const before = parseFen(TAL);
+  const after = before.slice();
+  after[sqIdx("f7")] = after[sqIdx("h5")];
+  after[sqIdx("h5")] = null;
+  const hb = heatField(before, "w"), ha = heatField(after, "w");
+  const delta = before.map((_, i) => ha.heat[i] - hb.heat[i]);
+  renderBoard(document.getElementById("b3"), TAL, { delta, ghost: { sq: "f7", glyph: "♕" } });
+  const hotter = delta.map((d, i) => [d, sqName(i)]).filter(([d]) => d > 1.2).sort((a, b) => b[0] - a[0]).slice(0, 4).map(([, s]) => s).join(", ");
+  const cooler = delta.map((d, i) => [d, sqName(i)]).filter(([d]) => d < -1.2).sort((a, b) => a[0] - b[0]).slice(0, 4).map(([, s]) => s).join(", ");
+  document.getElementById("r3").innerHTML =
+    "Qh5×f7 — hotter after: <b>" + (hotter || "—") + "</b> · cooler after: <b>" + (cooler || "—") +
+    "</b>. The queen landing on f7 lights up e8/f8 checks and cools the h-file she left.";
+})();
+
+/* ---- Example 4: quiz ---- */
+const QUIZ = [
+  { fen: SCHOLAR, mover: "w" },
+  { fen: TAL, mover: "w" },
+  { fen: BACKRANK, mover: "w" },
+];
+let quizIdx = 0, streak = 0, solved = false, revealed = false;
+const r4 = document.getElementById("r4"), streakEl = document.getElementById("streak");
+function loadQuiz() {
+  const q = QUIZ[quizIdx % QUIZ.length];
+  solved = false; revealed = false;
+  const view = renderBoard(document.getElementById("b4"), q.fen, {});
+  const field = heatField(parseFen(q.fen), q.mover);
+  view.sqEls.forEach((sq, i) => {
+    sq.style.cursor = "pointer";
+    sq.addEventListener("click", () => {
+      if (solved || revealed) return;
+      if (i === field.argmax) {
+        solved = true; streak++;
+        streakEl.textContent = "Streak: " + streak;
+        sq.classList.add("quiz-ok");
+        r4.innerHTML = "Yes — <b>" + sqName(i) + "</b> is hottest. " + describe(field.detail[i]) + ".";
+      } else {
+        sq.classList.add("quiz-no");
+        setTimeout(() => sq.classList.remove("quiz-no"), 650);
+        r4.innerHTML = "Not that one — look for the square with the most attackers and fewest defenders. Try again.";
+      }
+    });
+  });
+  r4.textContent = (q.mover === "w" ? "White" : "Black") + " to move. Where is the opportunity?";
+  return { view, field };
+}
+let cur = loadQuiz();
+document.getElementById("quizReveal").addEventListener("click", () => {
+  if (revealed) return;
+  revealed = true;
+  const q = QUIZ[quizIdx % QUIZ.length];
+  const view = renderBoard(document.getElementById("b4"), q.fen, { heat: true, mover: q.mover, numbers: true });
+  view.sqEls[cur.field.argmax].classList.add("hot-pulse");
+  r4.innerHTML = "The field: hottest is <b>" + sqName(cur.field.argmax) + "</b>. " + describe(cur.field.detail[cur.field.argmax]) + ".";
+});
+document.getElementById("quizReset").addEventListener("click", () => {
+  quizIdx++; cur = loadQuiz();
+});
+</script>
+</body>
+</html>

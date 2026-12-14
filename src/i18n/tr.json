@@ -531,7 +531,10 @@
       "count": "{{count}} hata",
       "calculation": "Hesap hatası",
       "pawnStructure": "Piyon zayıflıkları"
-    }
+    },
+    "visionOff": "Görüş: kapalı",
+    "visionHeat": "Görüş: ısı",
+    "visionNumbers": "Görüş: ısı ve sayılar"
   },
   "themes": {
     "mateIn1": "1 Hamlede Mat",

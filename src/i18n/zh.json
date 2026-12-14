@@ -531,7 +531,10 @@
       "count": "{{count}}次失误",
       "calculation": "算错",
       "pawnStructure": "兵形弱点"
-    }
+    },
+    "visionOff": "视觉：关",
+    "visionHeat": "视觉：热力图",
+    "visionNumbers": "视觉：热力与数字"
   },
   "themes": {
     "mateIn1": "一步杀",

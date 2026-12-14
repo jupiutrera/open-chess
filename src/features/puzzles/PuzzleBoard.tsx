@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react'
+import { useState, type ReactNode } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { ArrowCounterClockwise, ArrowRight, CaretRight, Eye, GraduationCap, Lightbulb, MagnifyingGlass, Lightning } from '@phosphor-icons/react'
@@ -7,19 +7,57 @@ import { uciArrow } from '../../board/shapes'
 import { puzzleStartFen, type Puzzle } from './puzzlesData'
 import type { PuzzleGain, PuzzleState } from './usePuzzle'
 
+/** Vision training overlay level, remembered across puzzles: 0 off, 1 heat, 2 heat + numbers. */
+type VisionMode = 0 | 1 | 2
+
+function readVisionMode(): VisionMode {
+  try {
+    const v = Number(localStorage.getItem('visionMode'))
+    return v === 1 || v === 2 ? v : 0
+  } catch {
+    return 0
+  }
+}
+
 /** The board of a running puzzle, from the solver's side; give it a `key` to start it afresh. */
 export function PuzzleBoard({ pz }: { pz: PuzzleState }) {
   const side = pz.solverColor
+  const { t } = useTranslation()
+  const [vision, setVision] = useState<VisionMode>(readVisionMode)
+  const cycleVision = () => {
+    const next = (vision + 1) % 3 as VisionMode
+    setVision(next)
+    try {
+      localStorage.setItem('visionMode', String(next))
+    } catch {
+      // storage unavailable: the choice just lasts for this puzzle
+    }
+  }
+  const visionKey = vision === 0 ? 'puzzles.visionOff' : vision === 1 ? 'puzzles.visionHeat' : 'puzzles.visionNumbers'
   return (
-    <Board
-      fen={pz.fen}
-      orientation={side}
-      lastMove={pz.lastMove}
-      highlights={pz.tutorial && pz.shown ? new Map([[pz.shown.from, 'hint-from'], [pz.shown.to, 'hint-to']]) : pz.highlights}
-      shapes={pz.shown ? [uciArrow(pz.shown.from + pz.shown.to, 'green')] : undefined}
-      movable={pz.tutorial || !(pz.status === 'playing' || pz.status === 'correct') ? 'none' : side}
-      onMove={pz.onMove}
-    />
+    <>
+      <Board
+        fen={pz.fen}
+        orientation={side}
+        lastMove={pz.lastMove}
+        highlights={pz.tutorial && pz.shown ? new Map([[pz.shown.from, 'hint-from'], [pz.shown.to, 'hint-to']]) : pz.highlights}
+        shapes={pz.shown ? [uciArrow(pz.shown.from + pz.shown.to, 'green')] : undefined}
+        movable={pz.tutorial || !(pz.status === 'playing' || pz.status === 'correct') ? 'none' : side}
+        onMove={pz.onMove}
+        vision={vision}
+      />
+      <div className="flex pt-2">
+        <button
+          type="button"
+          className={`btn min-h-9 px-3 text-sm ${vision > 0 ? 'btn-primary' : ''}`}
+          onClick={cycleVision}
+          aria-pressed={vision > 0}
+          title={t(visionKey)}
+        >
+          <Eye size={16} weight="bold" /> {t(visionKey)}
+        </button>
+      </div>
+    </>
   )
 }
 

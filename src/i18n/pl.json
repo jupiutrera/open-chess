@@ -531,7 +531,10 @@
       "count": "{{count}} błędów",
       "calculation": "Błąd w obliczeniach",
       "pawnStructure": "Słabości pionów"
-    }
+    },
+    "visionOff": "Wizja: wyłączona",
+    "visionHeat": "Wizja: ciepło",
+    "visionNumbers": "Wizja: ciepło i cyfry"
   },
   "themes": {
     "mateIn1": "Mat w 1 ruchu",

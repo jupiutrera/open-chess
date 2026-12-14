@@ -531,7 +531,10 @@
       "count": "{{count}} erreurs",
       "calculation": "Erreur de calcul",
       "pawnStructure": "Faiblesses de pions"
-    }
+    },
+    "visionOff": "Vision : désactivée",
+    "visionHeat": "Vision : chaleur",
+    "visionNumbers": "Vision : chaleur et nombres"
   },
   "themes": {
     "mateIn1": "Mat en 1",

@@ -27,7 +27,7 @@ export default function MistakeThemes() {
               <Target size={16} weight="bold" className="shrink-0 text-accent" aria-hidden />
               <span className="font-semibold">{label}</span>
               <span className="tabular text-sm text-fg-3">{t('puzzles.mistakeThemes.count', { count })}</span>
-              <span className="ml-auto flex gap-1.5">
+              <span className="flex gap-1.5">
                 <Link to={`/puzzles/mistakes?theme=${theme}`} className="btn btn-primary min-h-9 px-3">
                   {t('puzzles.mistakeThemes.train')}
                 </Link>

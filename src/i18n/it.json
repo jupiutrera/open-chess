@@ -531,7 +531,10 @@
       "count": "{{count}} errori",
       "calculation": "Errore di calcolo",
       "pawnStructure": "Debolezze dei pedoni"
-    }
+    },
+    "visionOff": "Visione: disattivata",
+    "visionHeat": "Visione: calore",
+    "visionNumbers": "Visione: calore e numeri"
   },
   "themes": {
     "mateIn1": "Matto in 1",

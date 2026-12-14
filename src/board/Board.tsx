@@ -16,6 +16,7 @@ import { PieceSprite } from './PieceIcon'
 import { OutcomeMarks } from './OutcomeMarks'
 import { cornerPercent, squareCell, toSide, type BoardSide } from './geometry'
 import { useBoardPrefs } from './useBoardPrefs'
+import { VisionLayer } from './VisionLayer'
 import { addPremove, plyOf, premoveLegal, virtualPlacement, type Premove } from './premoves'
 import { PromotionPicker } from './PromotionPicker'
 import { recordPromotion } from '../features/achievements/achievements'
@@ -35,6 +36,8 @@ export interface BoardProps {
   /** finished game: marks both kings with the outcome (an imported game's reason may be any text) */
   outcome?: GameEnd<string> | null
   className?: string
+  /** vision training overlay: 0 off, 1 heat, 2 heat + numbers */
+  vision?: 0 | 1 | 2
 }
 
 const PROMOTIONS = ['q', 'n', 'r', 'b'] as const
@@ -56,6 +59,7 @@ function BoardView({
   highlights,
   premoves = false,
   outcome,
+  vision = 0,
   className = '',
 }: BoardProps) {
   const { t } = useTranslation()
@@ -225,6 +229,7 @@ function BoardView({
     <div className={`relative aspect-square w-full select-none ${className}`}>
       {/* chessground rounds the board down to whole pixels per square: centre it so the spare pixels split on both sides */}
       <div ref={el} style={{ position: 'absolute', inset: 0 }} className="[&_cg-container]:left-1/2 [&_cg-container]:-translate-x-1/2" />
+      {vision > 0 && <VisionLayer fen={fen} orientation={side} numbers={vision === 2} />}
       {badge && badgePos && <QualityBadge quality={badge.quality} style={badgePos} />}
       {outcome && kings && <OutcomeMarks kings={kings} outcome={outcome} orientation={side} />}
       {promo && (

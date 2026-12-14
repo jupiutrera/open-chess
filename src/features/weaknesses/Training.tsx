@@ -34,7 +34,7 @@ export default function Training() {
   return (
     <div className="mx-auto max-w-4xl pb-8">
       <PageHeader title={t('training.title')} back="/" />
-      <div className="grid gap-4 px-4 lg:px-6">
+      <div className="grid grid-cols-1 gap-4 px-4 lg:px-6">
         {!profile ? (
           <Panel className="space-y-3 p-4">
             <SkeletonText width="60%" />
@@ -80,7 +80,7 @@ function Weaknesses({ profile }: { profile: Profile }) {
       {profile.weaknesses.length === 0 ? (
         <Panel className="p-4 text-fg-2">{t('training.noThemes')}</Panel>
       ) : (
-        <div className="grid gap-3 sm:grid-cols-3">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
           {profile.weaknesses.map((w, i) => (
             <Panel key={w.theme} className="flex flex-col gap-2 p-4">
               <div className="flex items-baseline justify-between gap-2">
@@ -189,13 +189,13 @@ function Plan({ plan, onRedo }: { plan: WeeklyPlan; onRedo: () => void }) {
             <Link
               key={d.day}
               to={d.theme === 'mistakes' ? '/puzzles/mistakes' : `/puzzles/rated?theme=${d.theme}`}
-              className={`flex items-center gap-3 px-4 py-3 transition-colors duration-150 hover:bg-raise ${isToday ? 'bg-raise' : ''}`}
+              className={`grid grid-cols-[minmax(4rem,6rem)_minmax(0,1fr)_auto_auto] items-center gap-3 px-4 py-3 transition-colors duration-150 hover:bg-raise ${isToday ? 'bg-raise' : ''}`}
               aria-current={isToday ? 'date' : undefined}
             >
-              <span className="w-24 shrink-0 text-sm font-semibold capitalize text-fg-3">
+              <span className="min-w-0 text-sm font-semibold capitalize text-fg-3">
                 {isToday ? t('training.today') : weekday.format(dayFromKey(d.day))}
               </span>
-              <span className="min-w-0 flex-1 truncate font-bold">{label(d)}</span>
+              <span className="min-w-0 break-words font-bold">{label(d)}</span>
               {done >= d.count ? (
                 <CheckCircle size={22} weight="fill" className="shrink-0 text-accent" aria-label={t('training.dayDone')} />
               ) : (
@@ -246,8 +246,8 @@ function Openings({ profile }: { profile: Profile }) {
       ) : (
         <ul className="divide-y divide-line text-ui">
           {profile.byOpening.slice(0, 5).map((o) => (
-            <li key={o.name} className="flex items-baseline gap-2 py-2">
-              <span className="min-w-0 flex-1 truncate font-semibold">{o.name}</span>
+            <li key={o.name} className="grid grid-cols-[minmax(0,1fr)_auto_auto] items-baseline gap-2 py-2">
+              <span className="min-w-0 break-words font-semibold">{o.name}</span>
               <span className="tabular shrink-0 text-xs text-fg-3">{t('training.games', { count: o.games })}</span>
               <span className="tabular w-10 shrink-0 text-right text-fg-2">{fmtDecimal(o.per100)}</span>
             </li>

@@ -531,7 +531,10 @@
       "count": "{{count}} errores",
       "calculation": "Error de cálculo",
       "pawnStructure": "Debilidades de peones"
-    }
+    },
+    "visionOff": "Visión: no",
+    "visionHeat": "Visión: mapa de calor",
+    "visionNumbers": "Visión: calor y números"
   },
   "themes": {
     "mateIn1": "Mate en 1",
