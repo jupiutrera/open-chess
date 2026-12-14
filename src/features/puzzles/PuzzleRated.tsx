@@ -6,6 +6,8 @@ import { BoardLayout } from '../../board/BoardLayout'
 import { Panel, Skeleton } from '../../ui/kit'
 import { dailyPuzzle, getPuzzleRating, nextPuzzle, noPuzzleReason, recordAttempt, themeList, triedIn, type NoPuzzleReason, type Puzzle } from './puzzlesData'
 import { usePuzzle } from './usePuzzle'
+import { sharedEngine } from '../../engine/engine'
+import { isGoodAlternative } from './mistakes'
 import { loadThemeProgress } from './curriculum'
 import { PuzzleStatus } from './TrainerStatus'
 import { AnalyzeButton, CompactNext, PuzzleActions, PuzzleBoard } from './PuzzleBoard'
@@ -70,8 +72,16 @@ export default function PuzzleRated({ daily = false }: { daily?: boolean }) {
     setKey((k) => k + 1)
   }
 
+  // many puzzles have several winning moves: an engine-verified alternative counts as solved
+  const acceptAlternative = async (fen: string, uci: string) => {
+    const r = await sharedEngine().search(fen, { depth: 14, multipv: 1 })
+    const best = r.lines[0]?.pv[0]
+    return best ? isGoodAlternative(fen, uci, best) : false
+  }
+
   const pz = usePuzzle(puzzle, {
     xp: true,
+    acceptAlternative,
     onDone: async (solved, completed = solved) => {
       if (!puzzle || recorded.current === puzzle.id) return
       recorded.current = puzzle.id
