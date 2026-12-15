@@ -1,6 +1,6 @@
 import { memo, useEffect, useRef } from 'react'
 import { useTranslation } from 'react-i18next'
-import type { Quality } from '../features/review/classify'
+import type { Quality } from '../chess/quality'
 import { QualityIcon } from './QualityIcon'
 import { prefersReducedMotion } from '../settings'
 

@@ -4,7 +4,7 @@ import { legalMoveCount, type Engine, type PvLine, type Score } from '../../engi
 import { useOwnEngine } from '../../engine/useOwnEngine'
 import { uciOf } from '../../chess/util'
 import { classifyMoves, terminalScore, type PositionEval, type Quality } from '../review/classify'
-import { bookChecker } from '../openings/openingsData'
+import { bookChecker } from '../../chess/openings'
 import { useSettings, type AssistSettings } from '../../settings'
 import { getCachedEval, isCut, putCachedEval, reviewSearchOptions, toPositionEval } from '../review/positionEval'
 

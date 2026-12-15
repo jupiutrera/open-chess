@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { latestOpening, type Opening } from './openingsData'
+import { latestOpening, type Opening } from '../../chess/openings'
 
 /** The latest named position of a line up to move `ply`; stale lookups are dropped. */
 export function useOpeningAt(fens: readonly string[], ply: number): Opening | undefined {
