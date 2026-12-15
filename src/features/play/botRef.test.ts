@@ -50,9 +50,10 @@ describe('botFromRef', () => {
 
 describe('cloneRowFor', () => {
   const other = { ...clone, id: 'other' }
+  const found = (row: CloneRow | null, id = 'abc') => ({ id, row })
 
   it('plays the row the database gives for this clone', () => {
-    expect(cloneRowFor('abc', clone, null)).toBe(clone)
+    expect(cloneRowFor('abc', found(clone), null)).toBe(clone)
   })
 
   it('is still loading while the database has not answered', () => {
@@ -60,16 +61,18 @@ describe('cloneRowFor', () => {
   })
 
   it('keeps playing a clone deleted mid-game as it was loaded', () => {
-    expect(cloneRowFor('abc', null, clone)).toBe(clone)
+    expect(cloneRowFor('abc', found(null), clone)).toBe(clone)
   })
 
-  it('takes the previous clone’s row, still held by the query, as loading', () => {
-    // going from one clone's game straight to another's
-    expect(cloneRowFor('abc', other, null)).toBeUndefined()
+  it('takes an answer about the previous URL as still loading', () => {
+    // from one clone's game straight to another's
+    expect(cloneRowFor('abc', found(other, 'other'), null)).toBeUndefined()
+    // from another clone that was deleted: its "gone" is not this clone's
+    expect(cloneRowFor('abc', found(null, 'other'), other)).toBeUndefined()
   })
 
   it('takes a deleted clone as gone, not as the clone kept from the last game', () => {
-    expect(cloneRowFor('abc', null, other)).toBeNull()
-    expect(cloneRowFor('abc', null, null)).toBeNull()
+    expect(cloneRowFor('abc', found(null), other)).toBeNull()
+    expect(cloneRowFor('abc', found(null), null)).toBeNull()
   })
 })

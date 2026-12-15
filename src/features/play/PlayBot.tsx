@@ -20,7 +20,7 @@ import { play } from '../../chess/sounds'
 import { sharedEngine, type SearchResult } from '../../engine/engine'
 import { botAcceptsDraw, botById, botMove, botName, resolveBot, type Bot } from './bots'
 import { cloneMove } from '../clone/clone'
-import { botFromRef, cloneRowFor } from './botRef'
+import { botFromRef, cloneRowFor, type CloneAnswer } from './botRef'
 import { db, type CloneRow } from '../../db/db'
 import { CHALLENGES, challengeClock, challengeMove, useChallenge, validPlies, type EloChange } from './challenges'
 import { timeControl } from './timeControl'
@@ -57,7 +57,8 @@ export default function PlayBot() {
   const { botId = 'ivan' } = useParams()
   const ref = useMemo(() => resolveBot(botId), [botId])
   const cloneId = ref?.kind === 'clone' ? ref.cloneId : null
-  const live = useLiveQuery(async () => (cloneId ? ((await db.clones.get(cloneId)) ?? null) : null), [cloneId])
+  // the answer names its clone: one left over from the previous URL is not about this one
+  const live = useLiveQuery(async (): Promise<CloneAnswer | undefined> => (cloneId ? { id: cloneId, row: (await db.clones.get(cloneId)) ?? null } : undefined), [cloneId])
   // a clone deleted (or rebuilt) mid-game keeps playing as it was loaded
   const kept = useRef<CloneRow | null>(null)
   const clone = cloneId ? cloneRowFor(cloneId, live, kept.current) : null
