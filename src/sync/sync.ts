@@ -6,7 +6,7 @@ import { db, SYNC_TABLES, type SyncRow } from '../db/db'
 import { mergeRow } from './merge'
 import { readBackupClones, readBackupRows } from './backup'
 import { pushFrom } from './cursor'
-import { observeStamp, stamp } from '../db/stamp'
+import { latestStamp, observeStamp, stamp } from '../db/stamp'
 import { serialRunner } from './runner'
 import { backupSettings, settingsPatch, useSettings } from '../settings'
 import { confirmSheet, toast } from '../ui/kit'
@@ -75,8 +75,8 @@ async function doSync(stale: () => boolean) {
   useSync.setState({ syncing: true, error: null })
   try {
     const lastPush = Number(localStorage.getItem(PUSH_KEY)) || 0
-    // the clock, not a stamp: a cursor ahead of it means rows were written while it was behind
-    const from = pushFrom(lastPush, Date.now())
+    // a cursor ahead of every stamp means rows were stamped behind it (see pushFrom)
+    const from = pushFrom(lastPush, latestStamp())
     // stamps from here on are past the cursor, even if this device's stamp record was lost
     observeStamp(lastPush)
     const pushStart = stamp()

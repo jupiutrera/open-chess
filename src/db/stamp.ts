@@ -27,6 +27,15 @@ function floor(now: number): number {
   return t <= now + MAX_AHEAD_MS ? t : 0
 }
 
+/**
+ * The latest time this device has stamped or would stamp now: the clock, or the last stamp still believed
+ * when the clock is behind it. The push cursor is compared with this, not with the clock, since stamps run
+ * ahead of a clock that went back (or of a burst of writes in one millisecond).
+ */
+export function latestStamp(now = Date.now()): number {
+  return Math.max(now, floor(now))
+}
+
 /** A time for a write: the clock, or just after the last stamp when the clock is behind it. */
 export function stamp(now = Date.now()): number {
   const t = Math.max(now, floor(now) + 1)

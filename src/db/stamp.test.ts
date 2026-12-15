@@ -92,6 +92,41 @@ describe('a clock that was once set ahead', () => {
 })
 
 describe('sync after the clock went back', () => {
+  it('pushes everything only once, not on every sync while the clock catches up', async () => {
+    const { latestStamp, stamp } = await load()
+    const ten = 1_000_000_000
+    // a push at 10:00 saves its cursor; the clock goes back an hour
+    let cursor = stamp(ten)
+    const behind = ten - 3_600_000
+    // the next syncs run while the clock is still behind the cursor
+    for (let i = 1; i <= 3; i++) {
+      expect(pushFrom(cursor, latestStamp(behind + i))).toBeGreaterThan(0)
+      cursor = stamp(behind + i)
+    }
+  })
+
+  it('pushes everything once when no stamp covers the cursor, as after an update from an older version', async () => {
+    const { latestStamp, observeStamp, stamp } = await load()
+    const ten = 1_000_000_000
+    const behind = ten - 3_600_000
+    // the cursor an older version saved from its clock; this device has no stamps yet
+    expect(pushFrom(ten, latestStamp(behind))).toBe(0)
+    // as doSync does: observe the old cursor, then save a fresh stamp as the new one
+    observeStamp(ten, behind)
+    const cursor = stamp(behind)
+    expect(cursor).toBe(ten + 1)
+    // the next sync, with the clock still behind, is back to the overlap window
+    expect(pushFrom(cursor, latestStamp(behind + 60_000))).toBe(cursor - 5000)
+  })
+
+  it('takes a burst of stamps ahead of the clock as covered', async () => {
+    const { latestStamp, stamp } = await load()
+    let cursor = 0
+    for (let i = 0; i < 500; i++) cursor = stamp(5_000_000)
+    expect(cursor).toBe(5_000_499)
+    expect(pushFrom(cursor, latestStamp(5_000_010))).toBeGreaterThan(0)
+  })
+
   it('pushes an edit made while the clock was behind, and the server keeps it', async () => {
     const { observeStamp, stamp } = await load()
     // 10:00: a push sends the rating row and stores its cursor
