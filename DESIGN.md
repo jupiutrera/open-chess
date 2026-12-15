@@ -116,7 +116,7 @@ The route table `src/ui/routes.ts` is the only place a section is declared; App,
 | QualityIcon / PieceIcon | `src/board/QualityIcon.tsx`, `src/board/PieceIcon.tsx` | Phosphor glyphs or Informant marks; pieces reuse the cburnett sprites |
 | RatingChart | `src/features/profile/RatingChart.tsx` | the one rating line chart (profile and league): axis with dates, values reachable by keyboard and listed in a visually hidden table |
 | EvalGraph | `src/features/review/EvalGraph.tsx` | White's win% area, key-move dots, crosshair tooltip, click to seek |
-| kit | `src/ui/kit.tsx` | PageHeader, Panel, SectionTitle (the h2 of a page section; the small captions over a list in BotGrid, PuzzleRush and the review summary, and the title of the game-over card, keep their own size), LinkCard, RowChevron, Segmented, Toggle, Sheet, ConfirmSheet, toasts, Skeleton family, EmptyState, ErrorNotice (network errors with Retry), ShowMore (the one "show more" button), ProgressBar |
+| kit | `src/ui/kit/` | PageHeader, Panel, SectionTitle (the h2 of a page section; the small captions over a list in BotGrid, PuzzleRush and the review summary, and the title of the game-over card, keep their own size), LinkCard, RowChevron, Segmented, Toggle, Sheet, ConfirmSheet, toasts, Skeleton family, EmptyState, ErrorNotice (network errors with Retry), ShowMore (the one "show more" button), ProgressBar |
 
 ### Button
 
