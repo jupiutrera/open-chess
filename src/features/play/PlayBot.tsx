@@ -20,7 +20,7 @@ import { play } from '../../chess/sounds'
 import { sharedEngine, type SearchResult } from '../../engine/engine'
 import { botAcceptsDraw, botById, botMove, botName, resolveBot, type Bot } from './bots'
 import { cloneMove } from '../clone/clone'
-import { botFromRef } from './botRef'
+import { botFromRef, cloneRowFor } from './botRef'
 import { db, type CloneRow } from '../../db/db'
 import { CHALLENGES, challengeClock, challengeMove, useChallenge, validPlies, type EloChange } from './challenges'
 import { timeControl } from './timeControl'
@@ -60,8 +60,8 @@ export default function PlayBot() {
   const live = useLiveQuery(async () => (cloneId ? ((await db.clones.get(cloneId)) ?? null) : null), [cloneId])
   // a clone deleted (or rebuilt) mid-game keeps playing as it was loaded
   const kept = useRef<CloneRow | null>(null)
-  if (live) kept.current = live
-  const clone = live ?? (live === null ? kept.current : undefined)
+  const clone = cloneId ? cloneRowFor(cloneId, live, kept.current) : null
+  if (clone) kept.current = clone
   const rival = ref?.kind === 'rival' ? ref.rival : null
   const bio = clone ? t('clone.bio', { name: clone.name, count: clone.games }) : rival ? t(`league.bio.${rivalProfile(rival.seed).style}`) : ''
   // one Bot per clone row, so the game's effects do not restart on every render

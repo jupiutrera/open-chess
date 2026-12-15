@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { CloneRow } from '../../db/db'
 import { resolveBot } from './bots'
-import { botFromRef } from './botRef'
+import { botFromRef, cloneRowFor } from './botRef'
 
 const clone: CloneRow = {
   id: 'abc',
@@ -45,5 +45,31 @@ describe('botFromRef', () => {
     expect(resolveBot('nobody')).toBeNull()
     expect(botFromRef(resolveBot('nobody'))).toBeUndefined()
     expect(botFromRef(undefined)).toBeUndefined()
+  })
+})
+
+describe('cloneRowFor', () => {
+  const other = { ...clone, id: 'other' }
+
+  it('plays the row the database gives for this clone', () => {
+    expect(cloneRowFor('abc', clone, null)).toBe(clone)
+  })
+
+  it('is still loading while the database has not answered', () => {
+    expect(cloneRowFor('abc', undefined, clone)).toBeUndefined()
+  })
+
+  it('keeps playing a clone deleted mid-game as it was loaded', () => {
+    expect(cloneRowFor('abc', null, clone)).toBe(clone)
+  })
+
+  it('takes the previous clone’s row, still held by the query, as loading', () => {
+    // going from one clone's game straight to another's
+    expect(cloneRowFor('abc', other, null)).toBeUndefined()
+  })
+
+  it('takes a deleted clone as gone, not as the clone kept from the last game', () => {
+    expect(cloneRowFor('abc', null, other)).toBeNull()
+    expect(cloneRowFor('abc', null, null)).toBeNull()
   })
 })
