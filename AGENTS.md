@@ -23,7 +23,30 @@ npm run android      # build + cap sync android
 
 Before calling something done: `lint`, `test` and `typecheck` pass, and `e2e` too if the change affects screens.
 
+One test at a time:
+
+```bash
+npx vitest run src/features/review/classify.test.ts   # one unit file (only src/**/*.test.ts, Node environment)
+npx vitest run -t "has the same keys"                 # by test name
+npx playwright test e2e/review.spec.ts                # one e2e file; it builds first and serves dist/ on :4173
+E2E_PREBUILT=1 npx playwright test                    # reuse an existing dist/; E2E_PORT moves the port
+```
+
+The e2e tests run against the production build (CSP, service worker, copied engines), not the dev server. The `mobile` project only runs tests tagged `@mobile`.
+
 The `data:*` scripts (openings, puzzles, avatars, sounds) regenerate data in `public/data` and `src/assets` by downloading whole databases. Run them only when that is the task.
+
+## Architecture
+
+React 19 + Vite + TypeScript, Tailwind 4, no backend. Everything runs on the device.
+
+- **Routing**: `HashRouter` (it works on GitHub Pages and inside the Android WebView). Every screen is declared once in `src/ui/routes.ts` (`APP_ROUTES`). That list drives the router, the navigation and the page titles, and screens are lazy-loaded. `src/App.tsx` adds the Android parts: the back button closes the top overlay first, and games shared from other apps open in import.
+- **Code layout**: `src/features/<area>/` holds one folder per product area (play, review, puzzles, openings, lessons, analysis, variants, league, clone, weaknesses, goals, import, profile). The shared layers are `src/board/` (chessground board, move input, premoves, speech), `src/chess/` (chess.js helpers, `useGame`, clock, sounds), `src/engine/`, `src/db/`, `src/sync/` and `src/ui/` (the `kit.tsx` primitives: sheets, toasts, `confirmSheet`). The logic lives in plain `.ts` modules with a `*.test.ts` next to each; components stay thin.
+- **State**: settings are a persisted zustand store (`src/settings.ts`, localStorage, with a merge that tolerates old saved shapes). Games, reviews, puzzle progress, repertoire and similar data are in IndexedDB through Dexie (`src/db/db.ts`; a schema change means a new `this.version(n)`). Each synced row extends `SyncRow` (`id`, `updatedAt`, `deleted`).
+- **Engines**: `src/engine/engine.ts` is a serialized UCI client for Stockfish 19 lite single-threaded WASM in a Web Worker. `scripts/copy-engine.mjs` copies it into `public/stockfish/` on install and before each build. Positions that Stockfish refuses (non-standard material, see `engine/material.ts`) go to Fairy-Stockfish through `engine/crowded.ts`. Chess variants also use Fairy-Stockfish (`features/variants/fairyEngine.ts`). That engine is a custom single-threaded build: it has no `SharedArrayBuffer`, and its rules library has no `new Function` because of the CSP. The build is committed in `public/fairy/` and built from `engines/fairy-stockfish/`, and CI checks that the committed files match the build byte for byte, so don't edit them by hand. Variant games store UCI `moves` + `startFen`, because their PGN can't be read by chess.js.
+- **Sync**: `src/sync/` does last-write-wins pushes and pulls by sequence against Supabase. It is only active when `VITE_SUPABASE_URL`/`VITE_SUPABASE_ANON_KEY` are set, and the SDK is only loaded then.
+- **i18n**: UI strings are in `src/i18n/<lang>.json`. es and en are bundled and the other languages load lazily. Polish plurals are adapted in `polishPlurals.ts`. Lesson and bot texts are kept next to their data as `{ es, en }`; other languages come from overlay files in `src/i18n/content/<lang>.json` (keyed by dotted path) and fall back to English. `i18n.test.ts` checks that keys and `{{placeholders}}` match.
+- **PWA and build**: `vite.config.ts` injects the CSP (network access is limited to the lichess/chess.com APIs and Supabase) and configures Workbox. Only the default piece set (`staunty`) and the default sound set (`wood`) are precached, and the rest are cached when they are used. A new public API host has to be added to the CSP. Data in `public/data/` (opening book, puzzle buckets) is fetched at runtime.
 
 ## Project rules
 
