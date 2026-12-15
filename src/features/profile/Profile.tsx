@@ -21,7 +21,7 @@ import { getPuzzleRating } from '../puzzles/puzzlesData'
 import { BOTS, botName, resolveBot, type Bot } from '../play/bots'
 import { BotAvatar } from '../play/BotAvatar'
 import { Avatar } from '../../board/PlayerBar'
-import { cloneBot } from '../clone/clone'
+import { botFromRef } from '../play/botRef'
 import { useLeague } from '../league/store'
 import { isProvisional } from '../league/league'
 import { goalProgress } from '../goals/progress'
@@ -133,8 +133,8 @@ export default function Profile() {
       } else if (ref?.kind === 'builtin') {
         vsBots.push({ ...r, key: id, kind: 'bot', bot: ref.bot, name: ref.bot.name, rank: order.get(id) ?? BOTS.length })
       } else {
-        const c = ref?.kind === 'clone' ? clones.get(ref.cloneId) : undefined
-        vsBots.push({ ...r, key: id, kind: 'clone', bot: c ? cloneBot(c, '') : undefined, name: c?.name ?? botNames.get(id) ?? id, rank: BOTS.length })
+        const bot = botFromRef(ref, ref?.kind === 'clone' ? clones.get(ref.cloneId) : undefined)
+        vsBots.push({ ...r, key: id, kind: 'clone', bot, name: bot?.name ?? botNames.get(id) ?? id, rank: BOTS.length })
       }
     }
     vsBots.sort((a, b) => a.rank - b.rank || a.name.localeCompare(b.name))
