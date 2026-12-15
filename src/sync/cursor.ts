@@ -1,0 +1,16 @@
+/**
+ * Rows stamped this long before the last push are sent again. A row can be stamped before a push starts
+ * but committed after it read the table (or in the push's own millisecond); without the overlap it would
+ * stay behind the cursor for good. Re-sent rows cost nothing on the server: it ignores a row that isn't
+ * newer than the one it holds (migration 0003).
+ */
+export const PUSH_OVERLAP_MS = 5000
+
+/**
+ * The `updatedAt` above which local rows are pushed. A cursor ahead of the clock means the clock went back:
+ * rows written since are stamped behind the cursor, so everything is pushed once.
+ */
+export function pushFrom(lastPush: number, now: number): number {
+  if (!Number.isFinite(lastPush) || lastPush <= 0 || now < lastPush) return 0
+  return lastPush - PUSH_OVERLAP_MS
+}
