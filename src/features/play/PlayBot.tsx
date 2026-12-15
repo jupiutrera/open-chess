@@ -385,7 +385,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     let r: SearchResult | undefined
     try {
       // a search stopped early (e.g. by a hint) resolves with shallow lines: look again rather than judge on them
-      for (let i = 0; i < 3 && (!r || r.depth < depth) && game.chess.fen() === fen; i++) r = await sharedEngine().search(fen, { depth })
+      for (let i = 0; i < 3 && (!r || r.stopped) && game.chess.fen() === fen; i++) r = await sharedEngine().search(fen, { depth })
     } finally {
       setOffering(false)
     }

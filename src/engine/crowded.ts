@@ -61,12 +61,15 @@ export class CrowdedEngine {
     const w = (this.worker ??= this.start())
     const loaded = this.loaded
     const found = lineCollector(fenTurn(fen) === 'w', multipv, opts.onInfo)
-    // whether the search was ended on purpose (an object: the catch below reads what a callback wrote)
-    const state = { ended: false }
-    const abort = () => {
+    // whether the search was ended on purpose, and whether by a caller (stopped) rather than its own time
+    // running out (an object: the catch below reads what a callback wrote)
+    const state = { ended: false, stopped: false }
+    const end = (stopped: boolean) => {
       state.ended = true
+      state.stopped = stopped
       this.drop(w)
     }
+    const abort = () => end(true)
     this.abort = abort
     let timer: ReturnType<typeof setTimeout> | undefined
     try {
@@ -81,11 +84,14 @@ export class CrowdedEngine {
       // every search gets a time limit: this build has no `stop`
       const limit = Math.max(1, Math.round(opts.movetime || DEPTH_ONLY_MS))
       w.post(`go movetime ${limit}${opts.depth ? ` depth ${opts.depth}` : ''}`)
-      timer = setTimeout(abort, limit + OVERRUN_MS)
+      timer = setTimeout(() => end(false), limit + OVERRUN_MS)
       return found.result(bestmoveOf(await w.waitFor(found.take)))
     } catch (err) {
       // ending the worker rejects the wait above: a search ended on purpose still has an answer
-      if (state.ended) return found.result(found.topMove())
+      if (state.ended) {
+        const r = found.result(found.topMove())
+        return state.stopped ? { ...r, stopped: true } : r
+      }
       // a crash or a failed load: the next search starts a new worker
       this.drop(w)
       throw err
