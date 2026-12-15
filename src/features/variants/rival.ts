@@ -3,6 +3,7 @@ import type { ColorChoice } from '../play/BotGrid'
 import { DEFAULT_BOT, STANDARD_BOTS } from '../play/standardBots'
 import { timeControl } from '../play/timeControl'
 import type { Variant } from './catalog'
+import { readText, writeJson, writeText } from '../../storage'
 
 const RIVAL_KEY = 'oc-variant-rival'
 const SETUP_KEY = 'oc-variant-setup'
@@ -14,19 +15,12 @@ export function rivalById(id: string | null | undefined): Bot {
 
 /** The rival of the last variant game, so the next one starts at the same strength. */
 export function savedRival(): Bot {
-  try {
-    return rivalById(localStorage.getItem(RIVAL_KEY))
-  } catch {
-    return DEFAULT_BOT
-  }
+  return rivalById(readText(RIVAL_KEY))
 }
 
+/** Unwritable storage: the rival just isn't remembered. */
 export function rememberRival(bot: Bot) {
-  try {
-    localStorage.setItem(RIVAL_KEY, bot.id)
-  } catch {
-    // the rival just isn't remembered
-  }
+  writeText(RIVAL_KEY, bot.id)
 }
 
 /** The colour picked last time for each variant, and the clock and auto-flip of the last variant game set up. */
@@ -53,11 +47,7 @@ export function parseSetup(raw: string | null): SetupMemory {
 }
 
 function readSetup(): SetupMemory {
-  try {
-    return parseSetup(localStorage.getItem(SETUP_KEY))
-  } catch {
-    return parseSetup(null)
-  }
+  return parseSetup(readText(SETUP_KEY))
 }
 
 const isColor = (c: unknown): c is ColorChoice => c === 'w' || c === 'b' || c === 'r'
@@ -84,9 +74,6 @@ export function rememberSetup(v: Variant, choice: { color?: ColorChoice; tc?: st
   if (choice.color) s.colors[v.id] = choice.color
   if (choice.tc !== undefined) s.tc = choice.tc
   if (choice.autoFlip !== undefined) s.autoFlip = choice.autoFlip
-  try {
-    localStorage.setItem(SETUP_KEY, JSON.stringify(s))
-  } catch {
-    // the choice just isn't remembered
-  }
+  // unwritable storage: the choice just isn't remembered
+  writeJson(SETUP_KEY, s)
 }

@@ -1,4 +1,5 @@
 import { timeControl } from './timeControl'
+import { readText, writeJson } from '../../storage'
 
 /** What Two players offers on the next visit: the clock and the auto-flip switch of the last game set up. */
 export interface LocalSetup {
@@ -21,17 +22,10 @@ export function parseLocalSetup(raw: string | null): LocalSetup {
 }
 
 export function readLocalSetup(): LocalSetup {
-  try {
-    return parseLocalSetup(localStorage.getItem(KEY))
-  } catch {
-    return parseLocalSetup(null)
-  }
+  return parseLocalSetup(readText(KEY))
 }
 
+/** Unwritable storage: the choice just isn't remembered. */
 export function rememberLocalSetup(patch: Partial<LocalSetup>) {
-  try {
-    localStorage.setItem(KEY, JSON.stringify({ ...readLocalSetup(), ...patch }))
-  } catch {
-    // the choice just isn't remembered
-  }
+  writeJson(KEY, { ...readLocalSetup(), ...patch })
 }
