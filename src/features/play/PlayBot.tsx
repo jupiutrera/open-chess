@@ -19,7 +19,8 @@ import { START_FEN, capturedPieces, gameResultText, moveNumbering, parseUci, tim
 import { play } from '../../chess/sounds'
 import { sharedEngine, type SearchResult } from '../../engine/engine'
 import { botAcceptsDraw, botById, botMove, botName, resolveBot, type Bot } from './bots'
-import { cloneBot, cloneMove } from '../clone/clone'
+import { cloneMove } from '../clone/clone'
+import { botFromRef } from './botRef'
 import { db, type CloneRow } from '../../db/db'
 import { CHALLENGES, challengeClock, challengeMove, useChallenge, validPlies, type EloChange } from './challenges'
 import { timeControl } from './timeControl'
@@ -36,7 +37,7 @@ import type { DrawShape } from '@lichess-org/chessground/draw'
 import { localize } from '../../i18n/content'
 import { PLAYER } from './playerName'
 import { customStartFen } from './startPosition'
-import { rivalBot, rivalProfile } from '../league/league'
+import { rivalProfile } from '../league/league'
 import { useLeagueGame, useRatedGameInPlay } from '../league/useLeagueGame'
 import { ActionButton, ActionRow, BotCard, BotFailedAlert, BotTitle, EndActions, GameHeading, GameMoves, GameNav, GameSidePanel, HintButton } from './game/GamePanel'
 import { playHubUrl } from './game/exits'
@@ -64,10 +65,7 @@ export default function PlayBot() {
   const rival = ref?.kind === 'rival' ? ref.rival : null
   const bio = clone ? t('clone.bio', { name: clone.name, count: clone.games }) : rival ? t(`league.bio.${rivalProfile(rival.seed).style}`) : ''
   // one Bot per clone row, so the game's effects do not restart on every render
-  const bot = useMemo(
-    () => (clone ? cloneBot(clone, bio) : rival ? rivalBot(rival, bio) : ref?.kind === 'builtin' ? ref.bot : botById('ivan')!),
-    [clone, rival, bio, ref],
-  )
+  const bot = useMemo(() => botFromRef(ref, clone, bio) ?? botById('ivan')!, [clone, bio, ref])
   if (cloneId && clone === undefined) return <BoardScreenSkeleton />
   if (cloneId && !clone)
     return (

@@ -29,7 +29,7 @@ import { START_FEN } from '../../chess/util'
 import { customStartFen } from './startPosition'
 import { useWide } from './game/useWide'
 import { cloneBot } from '../clone/clone'
-import { rivalBot } from '../league/league'
+import { botFromRef } from './botRef'
 import { recordOf, wdlGames } from '../profile/gameFilter'
 
 /** The user's results against one bot. */
@@ -41,10 +41,8 @@ function useBotRecord(botId: string) {
 /** The bot a saved game is against; clones come from the list already loaded. */
 function savedBot(id: string, clones: Bot[]): Bot | undefined {
   const ref = resolveBot(id)
-  if (!ref) return undefined
-  if (ref.kind === 'builtin') return ref.bot
-  if (ref.kind === 'clone') return clones.find((b) => b.id === id)
-  return rivalBot(ref.rival)
+  // the clone from the list, not a new one: the list's objects carry their bios
+  return ref?.kind === 'clone' ? clones.find((b) => b.id === id) : botFromRef(ref)
 }
 
 /** A small picture of the start position, on phones only (wide screens show the big board beside the panel). */

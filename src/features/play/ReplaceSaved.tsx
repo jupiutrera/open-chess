@@ -6,7 +6,7 @@ import { db } from '../../db/db'
 import { useSettings } from '../../settings'
 import { botName, resolveBot } from './bots'
 import { loadLiveGame, type LiveGame } from './liveGame'
-import { rivalBot } from '../league/league'
+import { botFromRef } from './botRef'
 import { refocusIfLost } from './game/useGameEnd'
 
 /** The "you have an unfinished game" question, shared by every way of starting a bot game. */
@@ -49,7 +49,8 @@ export function useReplaceSaved() {
   const ref = live?.botId ? resolveBot(live.botId) : null
   const cloneId = ref?.kind === 'clone' ? ref.cloneId : null
   const clone = useLiveQuery(async () => (cloneId ? await db.clones.get(cloneId) : undefined), [cloneId])
-  const name = clone?.name ?? (ref?.kind === 'rival' ? rivalBot(ref.rival).name : ref?.kind === 'builtin' ? botName(ref.bot, lang) : '')
+  const bot = botFromRef(ref, clone)
+  const name = bot ? botName(bot, lang) : ''
 
   /** Runs `go` at once when nothing would be lost; otherwise asks and runs it on confirm. */
   const guard = (botId: string, go: () => void, { sameBot = false }: { sameBot?: boolean } = {}) => {
