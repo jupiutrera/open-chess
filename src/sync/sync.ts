@@ -6,6 +6,7 @@ import { db, SYNC_TABLES, type SyncRow } from '../db/db'
 import { mergeRow } from './merge'
 import { readBackupClones, readBackupRows } from './backup'
 import { pushFrom } from './cursor'
+import { observeStamp, stamp } from '../db/stamp'
 import { serialRunner } from './runner'
 import { backupSettings, settingsPatch, useSettings } from '../settings'
 import { confirmSheet, toast } from '../ui/kit'
@@ -73,8 +74,11 @@ async function doSync(stale: () => boolean) {
   const sb = await supabase()
   useSync.setState({ syncing: true, error: null })
   try {
-    const pushStart = Date.now()
-    const from = pushFrom(Number(localStorage.getItem(PUSH_KEY)) || 0, pushStart)
+    const lastPush = Number(localStorage.getItem(PUSH_KEY)) || 0
+    // stamps from here on are past the cursor, even if this device's stamp record was lost
+    observeStamp(lastPush)
+    const pushStart = stamp()
+    const from = pushFrom(lastPush, pushStart)
     for (const name of SYNC_TABLES) {
       const rows = await table(name).where('updatedAt').above(from).toArray()
       for (let i = 0; i < rows.length; i += 200) {
@@ -294,7 +298,7 @@ export async function importBackup(json: string) {
         const l = local[i]
         if (!l || l.updatedAt < row.updatedAt) return [row]
         // deleted here after the backup was made: restoring means bringing it back, so it must beat the tombstone
-        if (l.deleted && !row.deleted) return [{ ...row, updatedAt: Date.now() }]
+        if (l.deleted && !row.deleted) return [{ ...row, updatedAt: stamp() }]
         return []
       })
       await table(name).bulkPut(write)

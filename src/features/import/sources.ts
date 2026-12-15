@@ -1,6 +1,7 @@
 import { Chess } from 'chess.js'
 import { db, put, type GameRow } from '../../db/db'
 import { openingName } from '../../db/games'
+import { stamp } from '../../db/stamp'
 import { pgnHeaders } from '../../chess/pgn'
 import { pgnVariant, readVariantPgn, type VariantPgn } from '../variants/pgnImport'
 import type { Variant } from '../variants/catalog'
@@ -359,7 +360,7 @@ export async function importPgnText(text: string, opts: PgnImportOptions = {}): 
   const flush = async () => {
     if (pending.size) {
       // stamped when written, not when parsed: a sync that ran in between would otherwise never upload these
-      const now = Date.now()
+      const now = stamp()
       for (const row of pending.values()) row.updatedAt = now
       await db.games.bulkPut([...pending.values()])
     }

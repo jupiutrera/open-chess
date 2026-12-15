@@ -2,6 +2,7 @@ import Dexie, { type EntityTable } from 'dexie'
 import type { MoveReview } from '../chess/quality'
 import type { PvLine } from '../engine/engine'
 import type { GameResult } from '../chess/types'
+import { stamp } from './stamp'
 
 /** Every synced row carries these. */
 export interface SyncRow {
@@ -142,7 +143,7 @@ export type SyncTable = (typeof SYNC_TABLES)[number]
 
 /** Writes a row stamping updatedAt so the sync engine picks it up. */
 export async function put<T extends SyncRow>(table: SyncTable, row: Omit<T, 'updatedAt'> & { updatedAt?: number }) {
-  const stamped = { ...row, updatedAt: Date.now() }
+  const stamped = { ...row, updatedAt: stamp() }
   await (db[table] as unknown as EntityTable<SyncRow, 'id'>).put(stamped as SyncRow)
   return stamped as T
 }
@@ -151,7 +152,7 @@ export async function put<T extends SyncRow>(table: SyncTable, row: Omit<T, 'upd
 export async function softDelete(table: SyncTable, id: string) {
   const t = db[table] as unknown as EntityTable<SyncRow, 'id'>
   await db.transaction('rw', t, async () => {
-    if (await t.get(id)) await t.put({ id, updatedAt: Date.now(), deleted: true })
+    if (await t.get(id)) await t.put({ id, updatedAt: stamp(), deleted: true })
   })
 }
 

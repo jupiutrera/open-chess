@@ -7,8 +7,8 @@
 export const PUSH_OVERLAP_MS = 5000
 
 /**
- * The `updatedAt` above which local rows are pushed. A cursor ahead of the clock means the clock went back:
- * rows written since are stamped behind the cursor, so everything is pushed once.
+ * The `updatedAt` above which local rows are pushed; `now` is a fresh stamp (src/db/stamp.ts). Stamps never
+ * go back, so a cursor ahead of `now` means the cursor itself can't be trusted: everything is pushed once.
  */
 export function pushFrom(lastPush: number, now: number): number {
   if (!Number.isFinite(lastPush) || lastPush <= 0 || now < lastPush) return 0

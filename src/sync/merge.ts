@@ -1,4 +1,5 @@
 import type { LessonProgressRow, SyncRow } from '../db/db'
+import { stamp } from '../db/stamp'
 
 /** kv rows holding records ("best of"): merged by taking the max per key instead of last write wins. */
 const MAX_MERGED = new Set(['rushBest'])
@@ -7,7 +8,7 @@ const MAX_MERGED = new Set(['rushBest'])
  * A timestamp for a merge that must be pushed back: newer than both copies even when the other
  * device's clock runs ahead, since the server ignores rows that aren't newer than what it holds.
  */
-const pushBack = (local: SyncRow, remote: SyncRow) => Math.max(Date.now(), local.updatedAt + 1, remote.updatedAt + 1)
+const pushBack = (local: SyncRow, remote: SyncRow) => Math.max(stamp(), local.updatedAt + 1, remote.updatedAt + 1)
 
 /** The row to keep when a remote row arrives; null keeps the local one. */
 export function mergeRow(tbl: string, local: SyncRow | undefined, remote: SyncRow): SyncRow | null {

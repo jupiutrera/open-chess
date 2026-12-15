@@ -1,0 +1,91 @@
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { pushFrom } from '../sync/cursor'
+
+let data: Map<string, string>
+
+beforeEach(() => {
+  data = new Map()
+  vi.stubGlobal('localStorage', {
+    getItem: (k: string) => data.get(k) ?? null,
+    setItem: (k: string, v: string) => void data.set(k, v),
+    removeItem: (k: string) => void data.delete(k),
+  })
+  vi.resetModules()
+})
+
+afterEach(() => vi.unstubAllGlobals())
+
+/** The module as a fresh page load sees it: only what storage kept. */
+const load = () => import('./stamp')
+
+describe('stamp', () => {
+  it('follows the clock while it moves forward', async () => {
+    const { stamp } = await load()
+    expect(stamp(1000)).toBe(1000)
+    expect(stamp(5000)).toBe(5000)
+  })
+
+  it('never goes back when the clock does, nor repeats in one millisecond', async () => {
+    const { stamp } = await load()
+    expect(stamp(10_000)).toBe(10_000)
+    expect(stamp(10_000)).toBe(10_001)
+    // the clock set back an hour
+    expect(stamp(10_000 - 3_600_000)).toBe(10_002)
+  })
+
+  it('carries on after a reload, and across tabs, from storage', async () => {
+    const first = await load()
+    first.stamp(50_000)
+    vi.resetModules()
+    const second = await load()
+    expect(second.stamp(1_000)).toBe(50_001)
+  })
+
+  it('moves past a time this device already used', async () => {
+    const { observeStamp, stamp } = await load()
+    observeStamp(80_000)
+    expect(stamp(1_000)).toBe(80_001)
+    // an older time changes nothing
+    observeStamp(10)
+    expect(stamp(1_000)).toBe(80_002)
+    observeStamp(Number.NaN)
+    expect(stamp(1_000)).toBe(80_003)
+  })
+
+  it('ignores a stored value it cannot read', async () => {
+    data.set('oc-last-stamp', 'garbage')
+    const { stamp } = await load()
+    expect(stamp(1_000)).toBe(1_000)
+  })
+
+  it('stays monotonic within a page when storage is blocked', async () => {
+    vi.stubGlobal('localStorage', undefined)
+    const { stamp } = await load()
+    expect(stamp(2_000)).toBe(2_000)
+    expect(stamp(1_000)).toBe(2_001)
+  })
+})
+
+describe('sync after the clock went back', () => {
+  it('pushes an edit made while the clock was behind, and the server keeps it', async () => {
+    const { observeStamp, stamp } = await load()
+    // 10:00: a push sends the rating row and stores its cursor
+    const tenOClock = 36_000_000
+    const pushed = stamp(tenOClock)
+    const cursor = tenOClock
+    // the clock goes back to 9:00 and a puzzle is solved at 9:05
+    const edit = stamp(tenOClock - 3_600_000 + 300_000)
+    // the server takes a row only if it is newer than its copy (migration 0003)
+    expect(edit).toBeGreaterThan(pushed)
+    // the next push, even once the clock is past 10:00 again, still reaches the edit
+    observeStamp(cursor)
+    expect(edit).toBeGreaterThan(pushFrom(cursor, stamp(tenOClock + 1_800_000)))
+  })
+
+  it('stamps past the cursor even when the stamp record was lost', async () => {
+    const { observeStamp, stamp } = await load()
+    // only the stamp record is gone (the push cursor is still there): the sync observes the cursor first
+    observeStamp(36_000_000)
+    expect(stamp(30_000_000)).toBeGreaterThan(36_000_000)
+  })
+})
