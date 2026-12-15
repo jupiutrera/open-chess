@@ -1,5 +1,5 @@
-import { describe, expect, it } from 'vitest'
-import { chesscomTimeControl, hash64, parseLichessGames, pgnDate, pgnIdentity, rowIdFor, splitPgn, userColorFor } from './sources'
+import { afterEach, describe, expect, it, vi } from 'vitest'
+import { chesscomArchives, chesscomMonth, chesscomTimeControl, isChesscomArchive, hash64, parseLichessGames, pgnDate, pgnIdentity, rowIdFor, splitPgn, userColorFor } from './sources'
 
 const game = (id: string, status: string, extra: object = {}) =>
   JSON.stringify({
@@ -140,5 +140,65 @@ describe('userColorFor', () => {
   })
   it('stays unknown when both sides match', () => {
     expect(userColorFor('ana', 'ANA', ['ana'])).toBeUndefined()
+  })
+})
+
+describe('chess.com archive links', () => {
+  afterEach(() => vi.unstubAllGlobals())
+
+  it('follows chess.com’s own monthly archives', () => {
+    expect(isChesscomArchive('https://api.chess.com/pub/player/ana/games/2026/11')).toBe(true)
+  })
+
+  it('refuses any other host, scheme, port or credentials', () => {
+    for (const url of [
+      'https://evil.example/pub/player/ana/games/2026/11',
+      'https://api.chess.com.evil.example/pub/player/ana/games/2026/11',
+      'http://api.chess.com/pub/player/ana/games/2026/11',
+      'https://api.chess.com:8443/pub/player/ana/games/2026/11',
+      'https://user:pass@api.chess.com/pub/player/ana/games/2026/11',
+      'https://api.chess.com/other/path',
+      // other endpoints of the same API, and links with extras
+      'https://api.chess.com/pub/player/ana/stats',
+      'https://api.chess.com/pub/player/ana/games/archives',
+      'https://api.chess.com/pub/player/ana/games/2026/11?page=2',
+      'https://api.chess.com/pub/player/ana/games/2026/11#x',
+      'https://api.chess.com/pub/player/ana/games/2026/11/pgn',
+      'javascript:alert(1)',
+      'not a url',
+      '',
+    ]) {
+      expect(isChesscomArchive(url), url).toBe(false)
+    }
+  })
+
+  it('refuses what is not a string', () => {
+    expect(isChesscomArchive(42)).toBe(false)
+    expect(isChesscomArchive(null)).toBe(false)
+  })
+
+  it('leaves out the archive links it would not follow, newest month first', async () => {
+    const archives = [
+      'https://api.chess.com/pub/player/ana/games/2026/10',
+      'https://evil.example/pub/player/ana/games/2026/11',
+      'https://api.chess.com/pub/player/ana/games/2026/12',
+      7,
+    ]
+    vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ archives }))))
+    expect(await chesscomArchives('Ana')).toEqual(['https://api.chess.com/pub/player/ana/games/2026/12', 'https://api.chess.com/pub/player/ana/games/2026/10'])
+  })
+
+  it('never fetches an archive link outside chess.com', async () => {
+    const fetch = vi.fn()
+    vi.stubGlobal('fetch', fetch)
+    await expect(chesscomMonth('https://evil.example/pub/player/ana/games/2026/11')).rejects.toThrow('outside api.chess.com')
+    expect(fetch).not.toHaveBeenCalled()
+  })
+
+  it('fetches and reads a chess.com archive', async () => {
+    const games = [{ url: 'https://www.chess.com/game/live/1', pgn: '1. e4 e5 1-0', end_time: 1_700_000_000, time_control: '180+2', rules: 'chess', white: { username: 'ana', rating: 1500, result: 'win' }, black: { username: 'bo', rating: 1400, result: 'resigned' } }]
+    vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ games }))))
+    const [g] = await chesscomMonth('https://api.chess.com/pub/player/ana/games/2026/11')
+    expect(g).toMatchObject({ source: 'chesscom', white: 'ana', black: 'bo', result: '1-0', date: 1_700_000_000_000 })
   })
 })
