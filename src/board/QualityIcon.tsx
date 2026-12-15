@@ -1,6 +1,6 @@
 import type { CSSProperties } from 'react'
 import { Crown, Sparkle, Check, BookOpen, Crosshair, ArrowRight } from '@phosphor-icons/react'
-import { QUALITY_SYMBOL, type Quality } from '../features/review/classify'
+import { QUALITY_SYMBOL, type Quality } from '../chess/quality'
 
 export const qualityColor = (q: Quality) => `var(--q-${q})`
 

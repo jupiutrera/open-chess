@@ -1,7 +1,7 @@
 import { Chess } from 'chess.js'
 import { formatScore } from '../../engine/engine'
 import type { GameRow } from '../../db/db'
-import { pgnHeaders, variantPgn } from '../variants/pgn'
+import { pgnHeaders, variantPgn } from '../../chess/pgn'
 import type { MoveReview, Quality } from './classify'
 
 /** Standard NAGs for the qualities that have one. */

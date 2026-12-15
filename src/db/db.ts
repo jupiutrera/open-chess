@@ -1,5 +1,5 @@
 import Dexie, { type EntityTable } from 'dexie'
-import type { MoveReview } from '../features/review/classify'
+import type { MoveReview } from '../chess/quality'
 import type { PvLine } from '../engine/engine'
 import type { GameResult } from '../chess/types'
 

@@ -1,7 +1,7 @@
 import { Chess } from 'chess.js'
 import { db, put, type GameRow } from '../../db/db'
 import { openingName } from '../../db/games'
-import { pgnHeaders } from '../variants/pgn'
+import { pgnHeaders } from '../../chess/pgn'
 import { pgnVariant, readVariantPgn, type VariantPgn } from '../variants/pgnImport'
 import type { Variant } from '../variants/catalog'
 import { loadRules, type Rules } from '../variants/rules'

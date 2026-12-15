@@ -2,8 +2,8 @@ import { Chess } from 'chess.js'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db, put, type GameRow, type GameSource } from './db'
 import { uid } from '../chess/util'
-import { latestOpening } from '../features/openings/openingsData'
-import { variantPgn } from '../features/variants/pgn'
+import { latestOpening } from '../chess/openings'
+import { variantPgn } from '../chess/pgn'
 
 interface SaveGameBase {
   source: GameSource

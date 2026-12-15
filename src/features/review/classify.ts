@@ -1,53 +1,22 @@
 import { Chess, type Square } from 'chess.js'
-import type { Score, PvLine } from '../../engine/engine'
+import type { Score } from '../../engine/engine'
 import { PIECE_VALUE, epd, fenTurn, playUci } from '../../chess/util'
+import { QUALITY_ORDER, winPercent, type MoveReview, type PositionEval, type Quality } from '../../chess/quality'
 
-export type Quality =
-  | 'brilliant'
-  | 'great'
-  | 'best'
-  | 'excellent'
-  | 'good'
-  | 'book'
-  | 'inaccuracy'
-  | 'mistake'
-  | 'miss'
-  | 'blunder'
-  | 'forced'
-
-export const QUALITY_ORDER: Quality[] = [
-  'brilliant',
-  'great',
-  'best',
-  'excellent',
-  'good',
-  'book',
-  'inaccuracy',
-  'mistake',
-  'miss',
-  'blunder',
-]
-
-/** The turning points of a game: great finds and errors. The graph, the summary and the video mark these. */
-export const KEY_QUALITIES: Quality[] = ['brilliant', 'great', 'miss', 'mistake', 'blunder']
-
-/** Errors: the coach explains them and the move can be retried. */
-export const BAD_QUALITIES: Quality[] = ['inaccuracy', 'mistake', 'miss', 'blunder']
-
-/** Moves as good as the engine's (or with nothing better to show), so no better move is offered. */
-export const isBestLike = (q: Quality) => q === 'best' || q === 'book' || q === 'forced' || q === 'brilliant' || q === 'great'
-
-/** Every quality, forced moves included (they are not listed in the summary). */
-export const QUALITIES: Quality[] = [...QUALITY_ORDER, 'forced']
-
-/** Text annotation for qualities that have one; the rest render as icons. */
-export const QUALITY_SYMBOL: Partial<Record<Quality, string>> = {
-  brilliant: '!!',
-  great: '!',
-  inaccuracy: '?!',
-  mistake: '?',
-  blunder: '??',
-}
+// moved to src/chess/quality.ts so the board and the database don't import this feature
+export {
+  BAD_QUALITIES,
+  KEY_QUALITIES,
+  QUALITIES,
+  QUALITY_ORDER,
+  QUALITY_SYMBOL,
+  isBestLike,
+  scoreFromWin,
+  winPercent,
+  type MoveReview,
+  type PositionEval,
+  type Quality,
+} from '../../chess/quality'
 
 /** Score of a game-over position (no engine needed), or null when there are moves to search. */
 export function terminalScore(fen: string): Score | null {
@@ -69,19 +38,6 @@ export function repetitionDraws(fens: string[]): boolean[] {
     seen.set(k, n)
     return n >= 3
   })
-}
-
-/** Inverse of winPercent, for positions whose score was only kept as a win%. */
-export function scoreFromWin(win: number): Score {
-  const w = Math.max(0.01, Math.min(99.99, win)) / 100
-  return { cp: Math.round(-Math.log(1 / w - 1) / 0.00368208) }
-}
-
-/** Lichess win probability (0-100) from White's point of view. */
-export function winPercent(s: Score): number {
-  if (s.mate !== undefined) return s.mate > 0 || (s.mate === 0 && (s.cp ?? 0) > 0) ? 100 : 0
-  const cp = Math.max(-1000, Math.min(1000, s.cp ?? 0))
-  return 50 + 50 * (2 / (1 + Math.exp(-0.00368208 * cp)) - 1)
 }
 
 /** Lichess per-move accuracy from the mover's win% before and after. */
@@ -181,28 +137,6 @@ export function isSacrifice(fenBefore: string, uci: string): boolean {
   const cheapest = Math.min(...attackers.map((sq) => PIECE_VALUE[c.get(sq)!.type] || 100))
   const netLoss = value - gained
   return netLoss >= 2 && (defenders.length === 0 || cheapest < value)
-}
-
-export interface PositionEval {
-  fen: string
-  /** best lines from this position (multipv 2) */
-  lines: PvLine[]
-  /** final score from White's POV; for terminal positions set directly */
-  score: Score
-}
-
-export interface MoveReview {
-  ply: number
-  san: string
-  uci: string
-  color: 'w' | 'b'
-  quality: Quality
-  /** win% loss for the mover (0-100) */
-  loss: number
-  accuracy: number
-  bestUci: string | null
-  bestSan: string | null
-  scoreAfter: Score
 }
 
 /** Letting go of a forced mate this short counts as a missed win. */
