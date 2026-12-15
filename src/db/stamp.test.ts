@@ -66,6 +66,31 @@ describe('stamp', () => {
   })
 })
 
+describe('a clock that was once set ahead', () => {
+  const now = 1_000_000_000
+  const day = 24 * 3_600_000
+
+  it('does not keep stamping the future once it is fixed', async () => {
+    const { stamp } = await load()
+    // a moment in a year that hasn't come
+    stamp(now + 365 * day)
+    expect(stamp(now)).toBe(now)
+  })
+
+  it('ignores a stored stamp, or a cursor, too far ahead to be believed', async () => {
+    data.set('oc-last-stamp', String(now + 2 * day))
+    const { observeStamp, stamp } = await load()
+    observeStamp(now + 3 * day, now)
+    expect(stamp(now)).toBe(now)
+  })
+
+  it('still keeps going forward for a clock set back by less than a day', async () => {
+    const { stamp } = await load()
+    stamp(now)
+    expect(stamp(now - day + 60_000)).toBe(now + 1)
+  })
+})
+
 describe('sync after the clock went back', () => {
   it('pushes an edit made while the clock was behind, and the server keeps it', async () => {
     const { observeStamp, stamp } = await load()

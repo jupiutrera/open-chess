@@ -7,6 +7,13 @@ import { readText, writeText } from '../storage'
  * the server's copy would be ignored there. Kept in storage so reloads and other tabs carry on from it.
  */
 const KEY = 'oc-last-stamp'
+/**
+ * How far ahead of the clock a past stamp is still trusted. A clock set wrong into the future for a moment
+ * must not stamp every later write ahead for good (it would beat newer edits on other devices), so anything
+ * further ahead is taken as such a mistake and ignored. The cost: a clock set back by more than this is no
+ * longer covered, and stamps follow it as they did before stamps were kept.
+ */
+export const MAX_AHEAD_MS = 24 * 3_600_000
 let last = 0
 
 function stored(): number {
@@ -14,20 +21,23 @@ function stored(): number {
   return Number.isFinite(t) ? t : 0
 }
 
+/** The last stamp still believable at `now`, 0 when none is. */
+function floor(now: number): number {
+  const t = Math.max(last, stored())
+  return t <= now + MAX_AHEAD_MS ? t : 0
+}
+
 /** A time for a write: the clock, or just after the last stamp when the clock is behind it. */
 export function stamp(now = Date.now()): number {
-  last = Math.max(last, stored())
-  const t = Math.max(now, last + 1)
+  const t = Math.max(now, floor(now) + 1)
   last = t
   writeText(KEY, String(t))
   return t
 }
 
 /** Moves the next stamps past `t`, a time this device already used, such as its push cursor. */
-export function observeStamp(t: number) {
-  if (!Number.isFinite(t)) return
-  last = Math.max(last, stored())
-  if (t <= last) return
+export function observeStamp(t: number, now = Date.now()) {
+  if (!Number.isFinite(t) || t > now + MAX_AHEAD_MS || t <= floor(now)) return
   last = t
   writeText(KEY, String(t))
 }

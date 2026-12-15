@@ -359,10 +359,13 @@ export async function importPgnText(text: string, opts: PgnImportOptions = {}): 
   const added = new Set<string>()
   const flush = async () => {
     if (pending.size) {
-      // stamped when written, not when parsed: a sync that ran in between would otherwise never upload these
-      const now = stamp()
-      for (const row of pending.values()) row.updatedAt = now
-      await db.games.bulkPut([...pending.values()])
+      // stamped when written, not when parsed, and inside the write: a sync that reads the table later waits
+      // for it, and one that read it before has a cursor below this stamp, however long the write takes
+      await db.transaction('rw', db.games, async () => {
+        const now = stamp()
+        for (const row of pending.values()) row.updatedAt = now
+        await db.games.bulkPut([...pending.values()])
+      })
     }
     pending.clear()
   }

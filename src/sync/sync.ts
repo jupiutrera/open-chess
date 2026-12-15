@@ -75,10 +75,11 @@ async function doSync(stale: () => boolean) {
   useSync.setState({ syncing: true, error: null })
   try {
     const lastPush = Number(localStorage.getItem(PUSH_KEY)) || 0
+    // the clock, not a stamp: a cursor ahead of it means rows were written while it was behind
+    const from = pushFrom(lastPush, Date.now())
     // stamps from here on are past the cursor, even if this device's stamp record was lost
     observeStamp(lastPush)
     const pushStart = stamp()
-    const from = pushFrom(lastPush, pushStart)
     for (const name of SYNC_TABLES) {
       const rows = await table(name).where('updatedAt').above(from).toArray()
       for (let i = 0; i < rows.length; i += 200) {
