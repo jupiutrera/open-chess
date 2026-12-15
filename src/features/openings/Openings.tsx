@@ -16,6 +16,7 @@ import { latestOpening, namedContinuations, searchOpenings, type Opening } from 
 import { ExplorerError, cachedExplorer, fetchExplorer, type ExplorerDb, type ExplorerErrorKind, type ExplorerResult } from './explorerApi'
 import { addLine, removeLine } from './repertoire'
 import { db, type RepertoireRow } from '../../db/db'
+import { stamp } from '../../db/stamp'
 import { fmtCompact } from '../../i18n/format'
 import { MoveNav } from '../analysis/MoveNav'
 
@@ -394,8 +395,8 @@ async function restoreCards(before: RepertoireRow[]) {
     const now = await db.repertoire.bulkGet(before.map((r) => r.id))
     const changed = before.filter((r, i) => !now[i] || now[i]!.deleted || now[i]!.updatedAt !== r.updatedAt)
     // a newer stamp so the restored cards also win over the tombstones already synced
-    const stamp = Date.now()
-    await db.repertoire.bulkPut(changed.map((r) => ({ ...r, updatedAt: stamp })))
+    const time = stamp()
+    await db.repertoire.bulkPut(changed.map((r) => ({ ...r, updatedAt: time })))
   })
 }
 
