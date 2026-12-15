@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { chesscomMonth, chesscomTimeControl, isChesscomArchive, hash64, parseLichessGames, pgnDate, pgnIdentity, rowIdFor, splitPgn, userColorFor } from './sources'
+import { chesscomArchives, chesscomMonth, chesscomTimeControl, isChesscomArchive, hash64, parseLichessGames, pgnDate, pgnIdentity, rowIdFor, splitPgn, userColorFor } from './sources'
 
 const game = (id: string, status: string, extra: object = {}) =>
   JSON.stringify({
@@ -158,12 +158,34 @@ describe('chess.com archive links', () => {
       'https://api.chess.com:8443/pub/player/ana/games/2026/11',
       'https://user:pass@api.chess.com/pub/player/ana/games/2026/11',
       'https://api.chess.com/other/path',
+      // other endpoints of the same API, and links with extras
+      'https://api.chess.com/pub/player/ana/stats',
+      'https://api.chess.com/pub/player/ana/games/archives',
+      'https://api.chess.com/pub/player/ana/games/2026/11?page=2',
+      'https://api.chess.com/pub/player/ana/games/2026/11#x',
+      'https://api.chess.com/pub/player/ana/games/2026/11/pgn',
       'javascript:alert(1)',
       'not a url',
       '',
     ]) {
       expect(isChesscomArchive(url), url).toBe(false)
     }
+  })
+
+  it('refuses what is not a string', () => {
+    expect(isChesscomArchive(42)).toBe(false)
+    expect(isChesscomArchive(null)).toBe(false)
+  })
+
+  it('leaves out the archive links it would not follow, newest month first', async () => {
+    const archives = [
+      'https://api.chess.com/pub/player/ana/games/2026/10',
+      'https://evil.example/pub/player/ana/games/2026/11',
+      'https://api.chess.com/pub/player/ana/games/2026/12',
+      7,
+    ]
+    vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ archives }))))
+    expect(await chesscomArchives('Ana')).toEqual(['https://api.chess.com/pub/player/ana/games/2026/12', 'https://api.chess.com/pub/player/ana/games/2026/10'])
   })
 
   it('never fetches an archive link outside chess.com', async () => {
