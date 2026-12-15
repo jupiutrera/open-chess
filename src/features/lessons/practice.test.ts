@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 import { Chess, type Square } from 'chess.js'
 import { LESSONS } from './lessonData'
-import { buildExam, buildRound, dueCount, dueItems, gradeItem, itemKey, itemStep, lessonItems, liveStreak, pruneMemory, schedule, similarItems, SIMILAR_MAX, SIMILAR_MIN, type Memory } from './practice'
+import { buildExam, buildRound, dueCount, dueItems, gradeItem, itemKey, itemStep, lessonItems, liveStreak, pruneMemory, schedule, similarItems, wholeWalks, SIMILAR_MAX, SIMILAR_MIN, type Memory } from './practice'
 
 // gradeItem persists through kvSet: back the store with a Map so tests stay deterministic
 const store = vi.hoisted(() => new Map<string, unknown>())
@@ -68,6 +68,25 @@ describe('spaced repetition', () => {
     expect(dueCount(memory, NOW)).toBe(1)
     expect(pruneMemory(memory).size).toBe(2)
     expect(dueItems(memory, NOW).map(itemKey)).toEqual([itemKey(items[0])])
+  })
+
+  it('a memory entry pointing at a concept or practice step is stale, not a review item', () => {
+    // an edited lesson can leave an old src index landing on a step that asks nothing:
+    // the runner cannot play a concept (board locked, no Next), so it must never reach the review
+    const lolli = LESSONS.find((l) => l.id === 'checkmate-patterns-lolli-morphy-pillsbury')!
+    const conceptIdx = lolli.steps.findLastIndex((s) => s.kind === 'concept')
+    const practiceLesson = LESSONS.find((l) => l.steps.some((s) => s.kind === 'practice'))!
+    const practiceIdx = practiceLesson.steps.findIndex((s) => s.kind === 'practice')
+    const whole = wholeWalks(setup)[0]
+    const mem = (due: number): Memory => ({ ease: 2.5, interval: 1, due, reps: 1, lapses: 0 })
+    const memory = new Map<string, Memory>([
+      [`${lolli.id}|${conceptIdx}`, mem(NOW - DAY)],
+      [`${practiceLesson.id}|${practiceIdx}`, mem(NOW - DAY)],
+      [itemKey(whole), mem(NOW - DAY)],
+    ])
+    expect(dueCount(memory, NOW)).toBe(1)
+    expect(dueItems(memory, NOW).map(itemKey)).toEqual([itemKey(whole)])
+    expect(pruneMemory(memory).size).toBe(1)
   })
 })
 

@@ -35,6 +35,7 @@ import {
   buildRound,
   dueItems,
   gradeItem,
+  isAskableItem,
   itemKey,
   itemStep,
   loadMemory,
@@ -102,6 +103,9 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
       } else if (kind === 'exam' && system) items = buildExam(system.id)
       else if (kind === 'review') items = dueItems(memory)
       if (!live) return
+      // never show an item the runner cannot ask (a concept left over from an edited lesson):
+      // it would lock the board with no way onward
+      items = items.filter(isAskableItem)
       setQueue(items)
       setTotal(items.length)
     })()

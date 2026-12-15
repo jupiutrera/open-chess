@@ -376,6 +376,20 @@ export function itemStep(it: PracticeItem): LessonStep | undefined {
   return base
 }
 
+/**
+ * Whether the practice runner can actually ask this item: a move to find (puzzle), a question
+ * (quiz), or a whole line to play (walk). Concept and practice steps teach in the lesson player
+ * but ask nothing — a stale memory key landing on one (a lesson edit moved the src index) would
+ * brick the daily review: board locked, no options, and no Next, because done never fires.
+ * A plain walk step is askable only as a whole line; one move of a walk arrives as a puzzle.
+ */
+export function isAskableItem(it: PracticeItem): boolean {
+  const st = itemStep(it)
+  if (!st) return false
+  if (st.kind === 'puzzle' || st.kind === 'quiz') return true
+  return st.kind === 'walk' && !!it.whole
+}
+
 /** Shuffles in place (Fisher–Yates). */
 export function shuffle<T>(xs: T[], rand = Math.random): T[] {
   for (let i = xs.length - 1; i > 0; i--) {
@@ -448,7 +462,7 @@ export async function markMissed(items: PracticeItem[], now = Date.now()) {
 }
 
 /** Everything due for review, most overdue first, as items — only ones that still exist. */
-/** The item a memory key points at, or null when the lesson or step no longer exists. */
+/** The item a memory key points at, or null when the lesson or step no longer exists — or no longer asks anything. */
 export function resolveMemoryItem(key: string): PracticeItem | null {
   const [lessonId, second, rest] = key.split('|')
   const lesson = LESSON_BY_ID.get(lessonId)
@@ -458,7 +472,7 @@ export function resolveMemoryItem(key: string): PracticeItem | null {
   // a similar-position drill: regenerate this lesson's deterministic pool and find it by key
   if (second === 'drill') return similarItems(lesson).find((x) => itemKey(x) === key) ?? null
   const it: PracticeItem = { lessonId, src: Number(second), whole: rest === 'whole' || undefined }
-  return itemStep(it) ? it : null
+  return isAskableItem(it) ? it : null
 }
 
 /** How many reviews are actually waiting: due entries that still resolve to a real item. */
