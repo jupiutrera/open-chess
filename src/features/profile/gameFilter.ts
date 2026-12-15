@@ -62,6 +62,20 @@ export function addOutcome(r: Wdl, o: Outcome): Wdl {
   return r
 }
 
+/**
+ * The user's results in these games, tombstones skipped: standard chess when `variant` is left out, otherwise
+ * only that variant's games (a variant game against a bot is another game than a standard one).
+ */
+export function recordOf(games: Iterable<Pick<GameRow, 'deleted' | 'result' | 'userColor' | 'variant'>>, variant?: string): Wdl {
+  const r = emptyWdl()
+  for (const g of games) {
+    if (g.deleted || (g.variant ?? undefined) !== variant) continue
+    const outcome = gameOutcome(g)
+    if (outcome) addOutcome(r, outcome)
+  }
+  return r
+}
+
 /** The user's accuracy in a reviewed game; null without a review or without the user's side. */
 export function userAccuracy(g: { review?: GameRow['review']; userColor?: Side }): number | null {
   if (!g.review || !g.userColor) return null

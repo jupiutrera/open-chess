@@ -130,6 +130,8 @@ export class OpenChessDB extends Dexie {
       kv: 'id, updatedAt',
     })
     this.version(2).stores({ clones: 'id, createdAt' })
+    // the record against one bot reads only that bot's games, not every game with its PGN and review
+    this.version(3).stores({ games: 'id, updatedAt, date, source, externalId, [source+botId]' })
   }
 }
 
