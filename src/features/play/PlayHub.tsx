@@ -22,6 +22,7 @@ import { useUrlState } from '../../ui/useUrlState'
 import { AssistToggles } from './AssistToggles'
 import { Board } from '../../board/Board'
 import { db } from '../../db/db'
+import { gamesVsBot } from '../../db/games'
 import { useSettings } from '../../settings'
 import { localize } from '../../i18n/content'
 import { START_FEN } from '../../chess/util'
@@ -29,20 +30,12 @@ import { customStartFen } from './startPosition'
 import { useWide } from './game/useWide'
 import { cloneBot } from '../clone/clone'
 import { rivalBot } from '../league/league'
-import { addOutcome, emptyWdl, gameOutcome, wdlGames } from '../profile/gameFilter'
+import { recordOf, wdlGames } from '../profile/gameFilter'
 
 /** The user's results against one bot. */
 function useBotRecord(botId: string) {
-  return useLiveQuery(async () => {
-    const games = await db.games.where('source').equals('bot').toArray()
-    const r = emptyWdl()
-    for (const g of games) {
-      // a variant game against the same bot is another game: its results are on the variant's own setup screen
-      const outcome = g.deleted || g.variant || g.botId !== botId ? null : gameOutcome(g)
-      if (outcome) addOutcome(r, outcome)
-    }
-    return r
-  }, [botId])
+  // variant games against the same bot are left out: their results are on the variant's own setup screen
+  return useLiveQuery(async () => recordOf(await gamesVsBot(botId)), [botId])
 }
 
 /** The bot a saved game is against; clones come from the list already loaded. */

@@ -4,7 +4,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { CheckCircle, Fire, Medal } from '@phosphor-icons/react'
 import { PageHeader, Panel, ProgressBar, RowChevron, SectionTitle, SkeletonText, useNow } from '../../ui/kit'
 import { db } from '../../db/db'
-import { botGames } from '../../db/games'
+import { botGameDays } from '../../db/games'
 import { useSettings } from '../../settings'
 import { GOALS, GOAL_IDS, goalProgress, type GoalId } from './progress'
 
@@ -18,7 +18,7 @@ export default function Goals() {
   // `now` only re-runs the query: the day changes at midnight with the screen open
   const now = useNow()
   const progress = useLiveQuery(
-    async () => goalProgress(await db.puzzleAttempts.toArray(), await botGames()),
+    async () => goalProgress(await db.puzzleAttempts.toArray(), await botGameDays()),
     [now],
   )
   const weekday = new Intl.DateTimeFormat(lang, { weekday: 'short' })

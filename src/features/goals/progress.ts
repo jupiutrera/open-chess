@@ -62,7 +62,11 @@ function noon(timestamp: number, offset = 0): number {
   return new Date(d.getFullYear(), d.getMonth(), d.getDate() + offset, 12).getTime()
 }
 
-export function goalProgress(attempts: readonly PuzzleAttemptRow[], games: readonly GameRow[], now = Date.now()): GoalProgress {
+export function goalProgress(
+  attempts: readonly PuzzleAttemptRow[],
+  games: readonly Pick<GameRow, 'id' | 'date' | 'result' | 'deleted' | 'source'>[],
+  now = Date.now(),
+): GoalProgress {
   const days = new Map<string, Sets>()
   const totals = sets()
   // a date that is missing or still to come (a clock set wrong, a bad import) belongs to no day

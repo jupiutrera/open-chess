@@ -10,6 +10,11 @@ const game = (id: string, date = at(0), more: Partial<GameRow> = {}): GameRow =>
 const badge = (p: ReturnType<typeof goalProgress>, id: string) => p.badges.find((b) => b.id === id)
 
 describe('daily goals', () => {
+  it('need only the date, result and source of a game, as the database hands them over', () => {
+    const slim = [{ id: 'g', date: at(0), result: '1-0' as const, source: 'bot' as const }, { id: 'gone', date: at(0), result: '1-0' as const, source: 'bot' as const, deleted: true }]
+    expect(goalProgress([], slim, now).today.counts.games).toBe(1)
+  })
+
   it('start empty', () => {
     const p = goalProgress([], [], now)
     expect(p.today).toMatchObject({ day: '2026-03-30', counts: { puzzles: 0, mistakes: 0, games: 0 }, met: 0 })

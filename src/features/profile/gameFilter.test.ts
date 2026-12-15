@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import type { GameRow } from '../../db/db'
-import { addOutcome, emptyWdl, formatResult, gameMatcher, gameOutcome, gameSpeed, NO_FILTER, outcomeScore, UNTIMED, userAccuracy, wdlGames } from './gameFilter'
+import { addOutcome, emptyWdl, formatResult, gameMatcher, gameOutcome, gameSpeed, NO_FILTER, outcomeScore, recordOf, UNTIMED, userAccuracy, wdlGames } from './gameFilter'
 
 const g = (over: Partial<GameRow>): GameRow => ({
   id: 'x',
@@ -34,6 +34,37 @@ describe('records', () => {
     expect(r).toEqual({ w: 2, d: 0, l: 1 })
     expect(wdlGames(addOutcome(r, 'draw'))).toBe(4)
     expect([outcomeScore('win'), outcomeScore('draw'), outcomeScore('loss')]).toEqual([1, 0.5, 0])
+  })
+})
+
+describe('recordOf', () => {
+  const games = [
+    g({}),
+    g({ result: '0-1' }),
+    g({ result: '1/2-1/2', userColor: 'b' }),
+    // not counted: a tombstone, an unfinished game, a game with no side for the user
+    g({ deleted: true }),
+    g({ result: '*' }),
+    g({ userColor: undefined }),
+    // variant games against the same bot
+    g({ variant: 'crazyhouse' }),
+    g({ variant: 'crazyhouse', result: '0-1', userColor: 'b' }),
+    g({ variant: 'atomic', result: '0-1' }),
+  ]
+
+  it('counts standard games only when no variant is named', () => {
+    expect(recordOf(games)).toEqual({ w: 1, d: 1, l: 1 })
+  })
+
+  it("counts only that variant's games when one is named", () => {
+    expect(recordOf(games, 'crazyhouse')).toEqual({ w: 2, d: 0, l: 0 })
+    expect(recordOf(games, 'atomic')).toEqual({ w: 0, d: 0, l: 1 })
+    expect(recordOf(games, 'chess960')).toEqual(emptyWdl())
+  })
+
+  it('takes a stored null variant as standard chess, and no games as an empty record', () => {
+    expect(recordOf([g({ variant: null as unknown as undefined })])).toEqual({ w: 1, d: 0, l: 0 })
+    expect(recordOf([])).toEqual(emptyWdl())
   })
 })
 
