@@ -38,13 +38,20 @@ describe('chessRetryScore', () => {
     expect(search).toHaveBeenCalledWith(afterE4, { depth: RETRY_DEPTH, history })
   })
   it('has no verdict when another search cut it short or took it', async () => {
-    search.mockResolvedValueOnce({ depth: 3, lines: [{ score: { cp: 31 } }] })
+    search.mockResolvedValueOnce({ depth: 3, lines: [{ score: { cp: 31 } }], stopped: true })
     await expect(chessRetryScore(afterE4)).rejects.toThrow()
-    search.mockResolvedValueOnce({ depth: 0, lines: [] })
+    // stopped late, nearly at the depth: still no verdict
+    search.mockResolvedValueOnce({ depth: RETRY_DEPTH - 1, lines: [{ score: { cp: 31 } }], stopped: true })
+    await expect(chessRetryScore(afterE4)).rejects.toThrow()
+    search.mockResolvedValueOnce({ depth: 0, lines: [], stopped: true })
     await expect(chessRetryScore(afterE4)).rejects.toThrow()
   })
-  it('takes a forced mate found before the depth', async () => {
-    search.mockResolvedValueOnce({ depth: 5, lines: [{ score: { mate: -2 } }] })
+  it('takes a search that ended by itself below the depth', async () => {
+    search.mockResolvedValueOnce({ depth: 3, lines: [{ score: { cp: 31 } }] })
+    expect(await chessRetryScore(afterE4)).toEqual({ cp: 31 })
+  })
+  it('takes a forced mate found before the depth, even when stopped', async () => {
+    search.mockResolvedValueOnce({ depth: 5, lines: [{ score: { mate: -2 } }], stopped: true })
     expect(await chessRetryScore(afterE4)).toEqual({ mate: -2 })
   })
 })

@@ -168,16 +168,12 @@ export function useAssist({
 
   const search = (f: string, ply: number | undefined, lines: number): Promise<PositionEval> => {
     const history = historyAt(f, ply)
-    return run(async (e) => {
-      const t0 = Date.now()
-      const r = await e.search(f, { ...reviewSearchOptions(depth, history), multipv: lines })
-      return { r, ms: Date.now() - t0 }
-    }).then(({ r, ms }) => {
+    return run((e) => e.search(f, { ...reviewSearchOptions(depth, history), multipv: lines })).then((r) => {
       if (!r.lines[0]) throw new Error('search interrupted')
       if (lines > 2) return { fen: f, lines: r.lines, score: r.lines[0].score }
       const pos = toPositionEval(f, r)
       // the review takes it from here instead of searching again
-      if (!isCut(r, depth, ms)) putCachedEval(depth, pos, history)
+      if (!isCut(r)) putCachedEval(depth, pos, history)
       return pos
     })
   }

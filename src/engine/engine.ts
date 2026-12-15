@@ -23,6 +23,11 @@ export interface SearchResult {
   bestmove: string | null
   lines: PvLine[]
   depth: number
+  /**
+   * Set when another search or `stop()` ended this one (or it never ran): its lines are partial. A search
+   * that ends by itself short of its depth, because its time ran out, is not stopped.
+   */
+  stopped?: true
 }
 
 export interface SearchOptions {
@@ -51,7 +56,7 @@ import { fenTurn } from '../chess/util'
 export { parseInfo } from './info'
 
 /** A search that was superseded before it started. */
-const NOT_RUN: SearchResult = { bestmove: null, lines: [], depth: 0 }
+const NOT_RUN: SearchResult = { bestmove: null, lines: [], depth: 0, stopped: true }
 
 /** The engine that searches `fen`, by its name. */
 export function engineName(fen: string): string {
@@ -158,7 +163,11 @@ export class Engine {
     if (gen !== this.gen) return NOT_RUN
 
     const found = lineCollector(fenTurn(fen) === 'w', multipv, opts.onInfo)
-    const done = this.uci.waitFor(found.take).then((l) => found.result(bestmoveOf(l)))
+    // stop() moves the generation on: a bestmove that comes after it answers a stopped search
+    const done = this.uci.waitFor(found.take).then((l) => {
+      const r = found.result(bestmoveOf(l))
+      return gen === this.gen ? r : { ...r, stopped: true as const }
+    })
 
     const h = opts.history
     this.send(h?.moves.length ? `position fen ${h.startFen} moves ${h.moves.join(' ')}` : `position fen ${fen}`)

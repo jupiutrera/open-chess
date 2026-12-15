@@ -59,7 +59,7 @@ describe('another answer to a mistake puzzle', () => {
   })
 
   it('has no verdict when the search was cut short', async () => {
-    search.mockResolvedValueOnce(found({ cp: 450 }, 3))
+    search.mockResolvedValueOnce({ ...found({ cp: 450 }, 3), stopped: true })
     await expect(isGoodAlternative(puzzle({ cp: 80 }), 'e2e4')).rejects.toThrow()
   })
 })

@@ -30,8 +30,8 @@ export async function chessRetryScore(fenAfter: string, history?: { startFen: st
   if (over) return over
   const r = await sharedEngine().search(fenAfter, { depth: RETRY_DEPTH, history })
   const line = r.lines[0]
-  // a search cut short by another one is no verdict (a forced mate may be all found well before the depth)
-  if (!line || (r.depth < RETRY_DEPTH - 4 && line.score.mate === undefined)) throw new Error('retry: no verdict')
+  // a search cut short by another one is no verdict, unless it already found a forced mate
+  if (!line || (r.stopped && line.score.mate === undefined)) throw new Error('retry: no verdict')
   return line.score
 }
 
