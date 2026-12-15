@@ -75,7 +75,22 @@ export function chesscomTimeControl(tc: string): string {
   return daily ? `${Math.round(Number(daily[1]) / 86400)}d` : tc
 }
 
+/**
+ * Whether a monthly archive URL is chess.com's own API. The URLs come from chess.com's answer, not from the
+ * app, so only that host is followed: the content security policy would block another, but the import shouldn't
+ * rely on it.
+ */
+export function isChesscomArchive(url: string): boolean {
+  try {
+    const u = new URL(url)
+    return u.protocol === 'https:' && u.hostname === 'api.chess.com' && !u.port && !u.username && !u.password && u.pathname.startsWith('/pub/player/')
+  } catch {
+    return false
+  }
+}
+
 export async function chesscomMonth(archiveUrl: string, signal?: AbortSignal): Promise<RemoteGame[]> {
+  if (!isChesscomArchive(archiveUrl)) throw new Error('chess.com archive outside api.chess.com')
   const res = await get(archiveUrl, { signal })
   const data = (await res.json()) as { games: ChesscomGame[] }
   return data.games
