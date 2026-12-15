@@ -5,6 +5,7 @@ import { pgnHeaders } from '../../chess/pgn'
 import { pgnVariant, readVariantPgn, type VariantPgn } from '../variants/pgnImport'
 import type { Variant } from '../variants/catalog'
 import { loadRules, type Rules } from '../variants/rules'
+import { readText, writeText } from '../../storage'
 
 export interface RemoteGame {
   externalId: string
@@ -24,19 +25,12 @@ export interface RemoteGame {
 const userKey = (source: RemoteGame['source']) => `oc-user-${source}`
 
 export function rememberedUser(source: RemoteGame['source']): string {
-  try {
-    return localStorage.getItem(userKey(source)) ?? ''
-  } catch {
-    return ''
-  }
+  return readText(userKey(source)) ?? ''
 }
 
+/** Private mode: the name just isn't offered next time. */
 export function rememberUser(source: RemoteGame['source'], user: string) {
-  try {
-    localStorage.setItem(userKey(source), user)
-  } catch {
-    // private mode: the name just isn't offered next time
-  }
+  writeText(userKey(source), user)
 }
 
 export class NotFoundError extends Error {}
