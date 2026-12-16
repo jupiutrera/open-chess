@@ -6,8 +6,14 @@ import type { PositionEval } from './classify'
  * review run the same search and share its results, so a move gets the same label in both.
  */
 
-/** Depth is the target; the time cap keeps a long game on a slow phone from taking minutes. */
-export const REVIEW_MOVETIME = 1200
+/**
+ * Depth is the target; the time cap keeps a long game on a slow phone from taking minutes.
+ * Settings past 16 earn more time, up to a cap: beyond it a phone would only relabel a
+ * shallower search as a deeper one.
+ */
+export function reviewMovetime(depth: number): number {
+  return depth <= 16 ? 1200 : depth <= 20 ? 2500 : 5000
+}
 /** Two lines: the second is what tells a "great" move apart. */
 const MULTIPV = 2
 /** Short PVs are all the review keeps; they also keep the cache small. */
@@ -15,12 +21,12 @@ export const PV_KEEP = 8
 const CACHE_MAX = 3000
 
 export function reviewSearchOptions(depth: number, history?: SearchOptions['history']): SearchOptions {
-  return { depth, multipv: MULTIPV, movetime: REVIEW_MOVETIME, history }
+  return { depth, multipv: MULTIPV, movetime: reviewMovetime(depth), history }
 }
 
 /** True when a search of a non-terminal position was interrupted: no lines, or short of `depth` well before the time cap. */
 export function isCut(r: SearchResult, depth: number, ms: number): boolean {
-  return !r.lines.length || (r.depth < depth && ms < REVIEW_MOVETIME * 0.8)
+  return !r.lines.length || (r.depth < depth && ms < reviewMovetime(depth) * 0.8)
 }
 
 /** A finished search as a position evaluation, with its PVs shortened. */

@@ -159,7 +159,7 @@ Además se detectan casos especiales: **teoría** (la posición está en el libr
 <details>
 <summary><b>Los bots</b></summary>
 
-Desde 1400 de ELO se usa el `UCI_Elo` de Stockfish. Por debajo, Stockfish no baja de 1320, así que los bots débiles buscan a poca profundidad varias candidatas y eligen una con una *softmax* con temperatura y algo de azar. Así se equivocan como una persona. Cada bot tiene aperturas favoritas, un estilo de conversación y un avatar cuya expresión cambia según vaya la partida (`src/features/play/`).
+Desde 2600 de ELO se usa el `UCI_Elo` de Stockfish. Por debajo, los bots buscan todas las jugadas legales a poca profundidad y eligen una con una *softmax* con temperatura ajustada a su nivel, más algún movimiento al azar en los bots más débiles: un bot de 800 pierde unos 110 centipeones por jugada y se deja una pieza en aproximadamente una de cada doce jugadas; uno de 2000, unos 35 y casi nunca se deja nada. Así se equivocan como una persona. Cada bot tiene aperturas favoritas, un estilo de conversación y un avatar cuya expresión cambia según vaya la partida (`src/features/play/`).
 
 </details>
 

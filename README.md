@@ -159,7 +159,7 @@ Special cases are detected too: **book** (the position is in the opening book), 
 <details>
 <summary><b>The bots</b></summary>
 
-From 1400 Elo up, Stockfish's `UCI_Elo` does the work. Below that Stockfish won't go under 1320, so weaker bots search a few candidate moves at low depth and pick one with a temperature softmax and some randomness. They make human mistakes, not broken-engine ones. Each bot has favourite openings, a conversation style and a portrait whose expression follows the game (`src/features/play/`).
+From 2600 Elo up, Stockfish's `UCI_Elo` does the work. Below that, bots search every legal move at a shallow depth and pick one with a temperature softmax fitted to their rating, plus the odd random move at the bottom: an 800 bot loses about 110 centipawns a move and blunders a piece on roughly one move in twelve, a 2000 bot about 35 and almost never blunders. They make human mistakes, not broken-engine ones. Each bot has favourite openings, a conversation style and a portrait whose expression follows the game (`src/features/play/`).
 
 </details>
 

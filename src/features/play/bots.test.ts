@@ -1,8 +1,8 @@
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import { Chess } from 'chess.js'
 import type { Engine, PvLine, SearchOptions, SearchResult } from '../../engine/engine'
 import { START_FEN } from '../../chess/util'
-import { BOTS, botById, botMove, resolveBot, budgetMs, engineHistory, mateInOne, moverValue, playAtElo, rankMoves, softPick, type GameHistory } from './bots'
+import { BOTS, botById, botMove, resolveBot, budgetMs, engineHistory, mateInOne, moverValue, playAtElo, randomMoveChance, rankMoves, softPick, type GameHistory } from './bots'
 
 /** Engine stub that always answers with the same move. */
 function fakeEngine(bestmove: string) {
@@ -72,13 +72,62 @@ describe('playAtElo', () => {
     expect(calls).toHaveLength(0)
   })
 
-  it('uses the UCI_Elo limiter from 1350 and full strength from 3200', async () => {
+  it('uses the fitted weak model below the limiter, the UCI_Elo limiter from 2600 and full strength from 3200', async () => {
     const { engine, calls } = fakeEngine('e2e4')
     await playAtElo(engine, START_FEN, 1800)
+    await playAtElo(engine, START_FEN, 2700)
     await playAtElo(engine, START_FEN, 3200)
-    expect(calls[0].elo).toBe(1800)
-    expect(calls[1].elo).toBeUndefined()
+    // weak model: no limiter, and every legal move searched (20 at the start position)
+    expect(calls[0].elo).toBeUndefined()
+    expect(calls[0].multipv).toBe(20)
+    expect(calls[0].depth).toBeGreaterThan(0)
+    expect(calls[1].elo).toBe(2700)
+    expect(calls[2].elo).toBeUndefined()
   })
+
+  it('plays at its rating: weaker bots lose more and hang pieces more often', async () => {
+    // a fake engine ranking three moves of the start position: level, 200cp down, 500cp down
+    const losses: Record<string, number> = { e2e4: 0, d2d4: 200, a2a3: 500 }
+    const engine = {
+      search: async (): Promise<SearchResult> => ({
+        bestmove: 'e2e4',
+        lines: [
+          line('e2e4', { cp: 0 }),
+          line('d2d4', { cp: -200 }, 2),
+          line('a2a3', { cp: -500 }, 3),
+        ],
+        depth: 3,
+      }),
+    } as unknown as Engine
+    // seeded randomness: the comparison stays exact instead of flaking near the margins
+    let seed = 42
+    const rnd = () => {
+      seed = (seed * 1664525 + 1013904223) >>> 0
+      return seed / 4294967296
+    }
+    const spy = vi.spyOn(Math, 'random').mockImplementation(rnd)
+    try {
+      const run = async (elo: number) => {
+        let total = 0
+        let blunders = 0
+        const trials = 700
+        for (let i = 0; i < trials; i++) {
+          const uci = await playAtElo(engine, START_FEN, elo)
+          // a random move (the weakest bots' share) lands outside the ranking: count it as lost
+          total += losses[uci ?? ''] ?? 1000
+          if (uci === 'a2a3') blunders++
+        }
+        return { mean: total / trials, blunders }
+      }
+      const at800 = await run(800)
+      const at1000 = await run(1000)
+      expect(at800.mean).toBeGreaterThan(at1000.mean)
+      // a 1000 bot still blunders: the 500cp-down move gets picked sometimes
+      expect(at1000.blunders).toBeGreaterThan(0)
+    } finally {
+      spy.mockRestore()
+    }
+  }, 20000)
 })
 
 describe('softPick', () => {
@@ -141,6 +190,13 @@ describe('helpers', () => {
   it('leaves the history out when there are no moves', () => {
     expect(engineHistory(hist([]))).toBeUndefined()
   })
+  it('weakens smoothly: the random-move chance falls as the rating rises', () => {
+    expect(randomMoveChance(250)).toBeGreaterThan(randomMoveChance(400))
+    expect(randomMoveChance(400)).toBeGreaterThan(randomMoveChance(800))
+    expect(randomMoveChance(800)).toBeGreaterThan(randomMoveChance(1200))
+    expect(randomMoveChance(1600)).toBe(0)
+  })
+
   it('every challenge bot has a known rule', () => {
     for (const b of BOTS) if (b.group === 'challenge') expect(b.challenge).toBeTruthy()
   })
