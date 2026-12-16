@@ -301,8 +301,12 @@ export function resolveBot(id: string): BotRef | null {
 
 /** From this rating up the bots play at full strength, thinking this long (ms). */
 export const FULL_STRENGTH = { elo: 3200, movetime: 1200 }
-/** From this rating up Stockfish's own UCI_Elo limiter sets the strength; below it, weakParams. */
-export const LIMITER_FROM = 1350
+/**
+ * From this rating up Stockfish's own UCI_Elo limiter sets the strength; below it, weakParams.
+ * Measured against a deep reference the limiter plays far above its label (about 36cp lost per
+ * move at 1350, like a 2000), so the fitted weak model covers everything up to here.
+ */
+export const LIMITER_FROM = 2600
 
 /** Thinking time (ms) under the UCI_Elo limiter: the strongest bots get longer. */
 export function limiterMovetime(elo: number): number {
@@ -314,15 +318,47 @@ export function randomMoveChance(elo: number): number {
   return weakParams(elo).randomP
 }
 
-/** Weakness model for ratings below Stockfish's UCI_Elo floor. */
+/**
+ * Weakness model below the limiter, interpolated between anchors so neighbouring bots differ
+ * smoothly — no cliff between the 800 and the 1000. Fitted against a depth-14 reference over a
+ * dozen positions: mean loss runs ~180cp at 250, ~110 at 800, ~90 at 1000, ~35 at 2000 and
+ * ~20 at 2500, with outright blunders (>300cp) on roughly 8% of moves at 800 and 5% at 1000.
+ * The temperature does most of the work: the choice is a softmax over every legal move at a
+ * shallow depth, so weak bots play the 100-300cp inaccuracies a top-few-lines model never
+ * allowed, and a small chance of a plain random move covers the very weakest.
+ * Columns: elo, softmax temperature, search depth, random-move chance.
+ */
+const WEAK_ANCHORS: readonly (readonly [number, number, number, number])[] = [
+  [0, 800, 1, 0.5],
+  [250, 450, 2, 0.3],
+  [400, 300, 2, 0.18],
+  [600, 200, 3, 0.12],
+  [800, 160, 3, 0.07],
+  [1000, 125, 3, 0.04],
+  [1200, 100, 4, 0.02],
+  [1400, 75, 4, 0.01],
+  [1600, 55, 5, 0],
+  [1800, 40, 5, 0],
+  [2000, 30, 5, 0],
+  [2200, 22, 6, 0],
+  [2500, 15, 6, 0],
+]
+
 function weakParams(elo: number) {
-  if (elo < 150) return { depth: 1, randomP: 0.5, temp: 400, topN: 10 }
-  if (elo <= 300) return { depth: 2, randomP: 0.35, temp: 260, topN: 8 }
-  if (elo <= 450) return { depth: 3, randomP: 0.22, temp: 180, topN: 6 }
-  if (elo <= 650) return { depth: 4, randomP: 0.14, temp: 120, topN: 5 }
-  if (elo <= 850) return { depth: 5, randomP: 0.08, temp: 80, topN: 5 }
-  if (elo <= 1050) return { depth: 6, randomP: 0.05, temp: 50, topN: 4 }
-  return { depth: 8, randomP: 0.025, temp: 30, topN: 3 }
+  const a = WEAK_ANCHORS
+  const first = a[0]!
+  if (elo <= first[0]) return { temp: first[1], depth: first[2], randomP: first[3] }
+  for (let i = 1; i < a.length; i++) {
+    const hi = a[i]!
+    if (elo <= hi[0]) {
+      const lo = a[i - 1]!
+      const f = (elo - lo[0]) / (hi[0] - lo[0])
+      const lerp = (j: 1 | 2 | 3) => lo[j] + f * (hi[j] - lo[j])
+      return { temp: lerp(1), depth: Math.max(1, Math.round(lerp(2))), randomP: lerp(3) }
+    }
+  }
+  const last = a[a.length - 1]!
+  return { temp: last[1], depth: last[2], randomP: last[3] }
 }
 
 /**
@@ -469,9 +505,9 @@ export async function rankMoves(
 
 /**
  * Plays at any rating from 0 to 3200: full strength from 3200, Stockfish's own UCI_Elo limiter
- * from 1350, and below that a shallow search with a softmax over its best lines plus the odd
- * random move. Weak bots still never miss a mate in one. A `style` other than balanced picks,
- * among the moves about as good as that one, the kind it likes.
+ * from 2600, and below that a shallow search with a softmax over every legal move plus the odd
+ * random move (see weakParams). Weak bots still never miss a mate in one. A `style` other than
+ * balanced picks, among the moves about as good as that one, the kind it likes.
  */
 export async function playAtElo(
   engine: Engine,
@@ -508,10 +544,11 @@ export async function playAtElo(
   if (Math.random() < p.randomP) {
     return uciOf(legal[Math.floor(Math.random() * legal.length)])
   }
-  const r = await engine.search(fen, { depth: p.depth, multipv: p.topN, history: hist })
+  const r = await engine.search(fen, { depth: p.depth, multipv: legal.length, history: hist })
   if (!r.lines.length) return r.bestmove
-  // capped, so the style tilts its choice but can't talk it into a much worse move
-  const cap = styleMargin(elo, style) / 2
+  // Capped against the temperature too, so the style stays a tilt at every rating: at a strong
+  // bot's low temperature a fixed win% bonus would outweigh any difference in the moves' merits.
+  const cap = Math.min(styleMargin(elo, style), p.temp / 10)
   const bonus = style === 'balanced' ? undefined : (uci: string) => Math.max(-cap, Math.min(cap, styleBonus(fen, uci, style)))
   return softPick(r.lines, chess.turn() === 'w', p.temp, Math.random, bonus) ?? r.bestmove
 }

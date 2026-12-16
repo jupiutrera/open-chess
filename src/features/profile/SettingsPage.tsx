@@ -159,7 +159,7 @@ export default function SettingsPage() {
               id="depth"
               type="range"
               min={10}
-              max={20}
+              max={24}
               value={s.reviewDepth}
               onChange={(e) => s.set({ reviewDepth: Number(e.target.value) })}
               className="mt-2 w-full accent-[var(--accent)]"

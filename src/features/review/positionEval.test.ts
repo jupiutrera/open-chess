@@ -15,6 +15,9 @@ describe('positionEval', () => {
   it('is one search for live feedback and the review: two lines, the time cap and the history', () => {
     const history = { startFen: fen, moves: ['e2e4'] }
     expect(reviewSearchOptions(16, history)).toEqual({ depth: 16, multipv: 2, movetime: 1200, history })
+    // deeper settings earn more time, capped so a review cannot run away on a slow phone
+    expect(reviewSearchOptions(20, history).movetime).toBe(2500)
+    expect(reviewSearchOptions(24, history).movetime).toBe(5000)
   })
 
   it('keeps short PVs and the top line as the score', () => {

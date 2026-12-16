@@ -179,8 +179,13 @@ describe('challengeMove', () => {
 
   it('Elo challenges play at their current Elo', async () => {
     const { engine, calls } = fakeEngine([pv('e2e4', 40)])
+    // below the limiter the fitted weak model plays it: every legal move searched, no UCI_Elo
     await challengeMove('drain', engine, START_FEN, { elo: 2000 })
-    expect(calls[0].elo).toBe(2000)
+    expect(calls[0].elo).toBeUndefined()
+    expect(calls[0].multipv).toBe(20)
+    // from the limiter up, the challenge's current Elo reaches the engine as UCI_Elo
+    await challengeMove('drain', engine, START_FEN, { elo: 2700 })
+    expect(calls[1].elo).toBe(2700)
   })
 
   it('the queenless start leaves Black without a queen', () => {
