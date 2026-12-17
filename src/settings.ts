@@ -122,6 +122,40 @@ export const useSettings = create<Settings>()(
   ),
 )
 
+/**
+ * The Lichess token's own storage key, apart from the settings blob above: settings schema
+ * changes, a corrupt settings save or a backup restore rewrite the blob, and none of them may
+ * take the credential with it. The settings value stays the one the UI reads; this key is its
+ * durable copy, kept in step by the subscription below.
+ */
+const TOKEN_KEY = 'oc-lichess-token'
+
+function storedToken(): string | null {
+  try {
+    return localStorage.getItem(TOKEN_KEY)
+  } catch {
+    return null
+  }
+}
+
+function storeToken(token: string) {
+  try {
+    if (token) localStorage.setItem(TOKEN_KEY, token)
+    else localStorage.removeItem(TOKEN_KEY)
+  } catch {
+    /* storage unavailable: the token still works for this session from the settings blob */
+  }
+}
+
+// seed the token's own key from an existing settings save, then keep it in step
+if (!storedToken()) {
+  const existing = useSettings.getState().lichessToken
+  if (existing) storeToken(existing)
+}
+useSettings.subscribe((state, prev) => {
+  if (state.lichessToken !== prev.lichessToken) storeToken(state.lichessToken)
+})
+
 /** Settings that go into a backup: everything but the Lichess token, a personal credential. */
 export type BackupSettings = Omit<Settings, 'set' | 'lichessToken'>
 
@@ -157,7 +191,9 @@ export function settingsPatch(raw: unknown, current: Settings): Partial<BackupSe
  */
 export function mergeSettings(persisted: unknown, current: Settings): Settings {
   const token = (persisted as { lichessToken?: unknown } | null)?.lichessToken
-  return { ...current, ...settingsPatch(persisted, current), ...(typeof token === 'string' ? { lichessToken: token } : {}) }
+  // the token's own key wins over the settings blob: an update rewriting the blob must not lose it
+  const kept = storedToken() || (typeof token === 'string' ? token : current.lichessToken)
+  return { ...current, ...settingsPatch(persisted, current), lichessToken: kept }
 }
 
 const lightQuery = () => (typeof matchMedia === 'undefined' ? null : matchMedia('(prefers-color-scheme: light)'))

@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import { backupSettings, detectLang, mergeSettings, preferredSide, settingsPatch, useSettings } from './settings'
 
 describe('settings in backups', () => {
@@ -41,6 +41,30 @@ describe('saved settings on load', () => {
     expect(merged.lang).toBe(defaults.lang)
     expect(merged.lichessToken).toBe('lip_x')
     expect(merged.set).toBe(defaults.set)
+  })
+
+  it('keeps the token in its own key across settings saves and clears it with the setting', () => {
+    const m = new Map<string, string>()
+    vi.stubGlobal('localStorage', {
+      getItem: (k: string) => m.get(k) ?? null,
+      setItem: (k: string, v: string) => void m.set(k, v),
+      removeItem: (k: string) => void m.delete(k),
+    })
+    try {
+      const before = useSettings.getState().lichessToken
+      localStorage.setItem('oc-lichess-token', 'lip_kept')
+      // the dedicated key wins over whatever the settings blob holds
+      expect(mergeSettings({}, defaults).lichessToken).toBe('lip_kept')
+      expect(mergeSettings({ lichessToken: 'lip_blob' }, defaults).lichessToken).toBe('lip_kept')
+      // setting (or clearing) the token through the store keeps the copy in step
+      useSettings.getState().set({ lichessToken: 'lip_new' })
+      expect(localStorage.getItem('oc-lichess-token')).toBe('lip_new')
+      useSettings.getState().set({ lichessToken: '' })
+      expect(localStorage.getItem('oc-lichess-token')).toBeNull()
+      useSettings.getState().set({ lichessToken: before })
+    } finally {
+      vi.unstubAllGlobals()
+    }
   })
 
   it('survives a missing or corrupt save', () => {

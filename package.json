@@ -8,9 +8,8 @@
     "node": ">=22"
   },
   "scripts": {
-    "dev": "vite",
-    "prebuild": "node scripts/copy-engine.mjs",
-    "build": "tsc -b && vite build",
+    "dev": "node scripts/copy-engine.mjs && vite",
+    "build": "node scripts/copy-engine.mjs && tsc -b && vite build",
     "preview": "vite preview",
     "test": "vitest run",
     "typecheck": "tsc -b",
