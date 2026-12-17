@@ -8,11 +8,12 @@ import type { PositionEval } from './classify'
 
 /**
  * Depth is the target; the time cap keeps a long game on a slow phone from taking minutes.
- * Settings past 16 earn more time, up to a cap: beyond it a phone would only relabel a
- * shallower search as a deeper one.
+ * Up to depth 20 the cap is the long-standing 1200ms — raising it made during-game searches
+ * miss their cache window in fast games, so the after-game review lost its cache hits and
+ * crawled. Only the depths past 20, chosen deliberately, earn more time.
  */
 export function reviewMovetime(depth: number): number {
-  return depth <= 16 ? 1200 : depth <= 20 ? 2500 : 5000
+  return depth <= 20 ? 1200 : 4000
 }
 /** Two lines: the second is what tells a "great" move apart. */
 const MULTIPV = 2
