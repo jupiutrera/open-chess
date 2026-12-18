@@ -15,7 +15,7 @@ In the browser or as an Android app. **No ads, no subscription and no account.**
 [![Deploy](https://img.shields.io/github/actions/workflow/status/jupiutrera/open-chess/pages.yml?style=for-the-badge&label=web)](https://jupiutrera.github.io/open-chess/)
 
 ![Stockfish 19](https://img.shields.io/badge/engine-Stockfish%2019%20WASM-262421?style=flat-square)
-![6 languages](https://img.shields.io/badge/languages-6-f2b43c?style=flat-square)
+![9 languages](https://img.shields.io/badge/languages-9-f2b43c?style=flat-square)
 ![Offline PWA](https://img.shields.io/badge/PWA-works%20offline-5a0fc8?style=flat-square)
 ![Android](https://img.shields.io/badge/Android-Capacitor%208-3ddc84?style=flat-square&logo=android&logoColor=white)
 ![React 19](https://img.shields.io/badge/React%2019-TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
@@ -41,7 +41,7 @@ In the browser or as an Android app. **No ads, no subscription and no account.**
     <td align="center"><b>104,000</b><br/><sub>Lichess puzzles</sub></td>
     <td align="center"><b>3,865</b><br/><sub>named openings</sub></td>
     <td align="center"><b>16</b><br/><sub>interactive lessons</sub></td>
-    <td align="center"><b>6</b><br/><sub>languages</sub></td>
+    <td align="center"><b>9</b><br/><sub>languages</sub></td>
     <td align="center"><b>$0</b><br/><sub>forever</sub></td>
   </tr>
 </table>
@@ -95,7 +95,7 @@ Open Chess puts those pieces together in one app with a clean, familiar interfac
 
 **🎨 Your way.** 9 piece sets, 5 boards, light, dark or system theme, 5 recorded sound sets, L-shaped knight arrows and haptics on Android.
 
-**🌍 In your language.** Español, English, Français, Italiano, 中文, 日本語 and Polski, including the lessons and everything the bots say. The interface is also in Türkçe.
+**🌍 In your language.** Español, English, Français, Italiano, 中文, 日本語, Polski and Português (Brasil), including the lessons and everything the bots say. The interface is also in Türkçe.
 
 ## 📸 Screenshots
 
@@ -258,7 +258,7 @@ src/
     profile/   profile, games, settings
   db/          Dexie (IndexedDB)
   sync/        Supabase and backups
-  i18n/        6 languages + lesson and bot translations
+  i18n/        9 languages + lesson and bot translations
 android/       Capacitor project
 scripts/       data, portraits, sounds and screenshots
 ```

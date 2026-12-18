@@ -6,4 +6,4 @@
 
 - [ ] `npm run lint`, `npm test` and `npm run typecheck` pass
 - [ ] `npm run e2e` passes (if the board, bots, review or routes changed)
-- [ ] New visible text is in all six `src/i18n/*.json` files
+- [ ] New visible text is in all nine `src/i18n/*.json` files
