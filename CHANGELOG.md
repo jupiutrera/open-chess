@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.16.0](https://github.com/jupiutrera/open-chess/compare/v0.15.1...v0.16.0) (2026-12-18)
+
+
+### Features
+
+* The app is available in Brazilian Portuguese ([#107](https://github.com/jupiutrera/open-chess/issues/107)) ([7718143](https://github.com/jupiutrera/open-chess/commit/7718143af6c3b1aa1ba79fc63e62e0bdda7b3119))
+
+
+### Bug fixes
+
+* Importing from chess.com only follows chess.com's own monthly archive links ([#126](https://github.com/jupiutrera/open-chess/issues/126)) ([fcce5ca](https://github.com/jupiutrera/open-chess/commit/fcce5ca6ad9254244321a8ae65c0a7843a7af6ac)), refs [#118](https://github.com/jupiutrera/open-chess/issues/118)
+* Messages that come up while a sheet or dialog is open are shown on top of it ([#105](https://github.com/jupiutrera/open-chess/issues/105)) ([9662a7c](https://github.com/jupiutrera/open-chess/commit/9662a7cade35bd7831e96f6d3507a274e3a44038))
+* Move grades are no longer taken from searches another search interrupted ([#119](https://github.com/jupiutrera/open-chess/issues/119)) ([ed45659](https://github.com/jupiutrera/open-chess/commit/ed45659d54c1374b5657c3296938b3d1a6a26c2a)), refs [#111](https://github.com/jupiutrera/open-chess/issues/111)
+* Opening another clone's game no longer plays the previous clone ([#123](https://github.com/jupiutrera/open-chess/issues/123)) ([fe73867](https://github.com/jupiutrera/open-chess/commit/fe738674e8df7179d23de363d53200b94c48ea19)), refs [#115](https://github.com/jupiutrera/open-chess/issues/115)
+* Sync no longer loses changes made around a push or after the clock changes ([#124](https://github.com/jupiutrera/open-chess/issues/124)) ([930f608](https://github.com/jupiutrera/open-chess/commit/930f6085fdca79d8e1e2c579edd483f12d7c66d3)), refs [#116](https://github.com/jupiutrera/open-chess/issues/116)
+
+
+### Performance
+
+* The record against a bot shows up at once with a long game history ([#120](https://github.com/jupiutrera/open-chess/issues/120)) ([d63a29a](https://github.com/jupiutrera/open-chess/commit/d63a29a86d9906c3851e433ca74b1fd04a771f33)), refs [#112](https://github.com/jupiutrera/open-chess/issues/112)
+
 ## [0.15.1](https://github.com/jupiutrera/open-chess/compare/v0.15.0...v0.15.1) (2026-12-13)
 
 
