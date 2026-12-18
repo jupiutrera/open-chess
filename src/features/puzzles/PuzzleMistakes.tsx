@@ -45,6 +45,8 @@ export default function PuzzleMistakes() {
   const puzzle = useMemo(() => (list?.[i] ? { ...list[i] } : null), [list, i, key])
   const pz = usePuzzle(puzzle, {
     xp: true,
+    // learning mode: a wrong move freezes for study instead of snapping back unexplained
+    showAnswerOnMiss: true,
     // the stored answer is one engine move; another one about as strong is right too
     acceptAlternative: (fen, uci) => (puzzle ? isGoodAlternative(fen, uci, puzzle.moves[1]) : Promise.resolve(false)),
     onDone: (solved, completed = solved) => {
@@ -140,6 +142,11 @@ export default function PuzzleMistakes() {
             </div>
           </div>
           {puzzle && done && <PuzzleWhyCard puzzle={puzzle} />}
+          {puzzle && (pz.shown || done) && puzzle.bestSan && (
+            <p className="px-4 pb-1 text-ui font-semibold text-fg" aria-live="polite">
+              {t('review.bestWas', { san: pz.shown?.san ?? puzzle.bestSan })}
+            </p>
+          )}
           {puzzle && (
             <p className="px-4 pb-3 text-ui text-fg-2">
               {t('puzzles.mistakeContext', { opponent: puzzle.opponent, san: puzzle.san, quality: t(`review.q.${puzzle.quality}`).toLocaleLowerCase(i18n.language) })}
@@ -147,6 +154,7 @@ export default function PuzzleMistakes() {
           )}
           <PuzzleActions
             pz={pz}
+            solutionShows
             onRetry={() => setKey((k) => k + 1)}
           >
             <button className="btn" onClick={() => puzzle && nav(`/review/${puzzle.gameId}`)}>

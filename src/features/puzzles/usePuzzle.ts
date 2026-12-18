@@ -307,11 +307,18 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
 
   /** Learning mode's "show me": the right move drawn and named — a miss, then it must be played. */
   const show = useCallback(() => {
-    if (!puzzle || status !== 'playing') return
+    if (!puzzle || (status !== 'playing' && !frozen.current)) return
+    // from a frozen mistake the shown answer replaces the freeze (chess was never committed)
+    if (frozen.current) {
+      frozen.current = null
+      sync()
+      setLastMove(lastPlayed())
+      setStatus('playing')
+    }
     setShown(answer())
     if (!failed) miss()
     // eslint-disable-next-line react-hooks/exhaustive-deps -- answer reads refs only
-  }, [puzzle, status, failed, miss])
+  }, [puzzle, status, failed, miss, lastPlayed])
 
   /** The second hint in a row shows the whole move: first the square, then the answer. */
   const hintOrShow = useCallback(() => {

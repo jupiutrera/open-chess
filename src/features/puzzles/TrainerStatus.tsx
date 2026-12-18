@@ -90,6 +90,7 @@ export function PuzzleStatus({ status, color }: { status: Status; color: 'w' | '
   if (status === 'solved') return <TrainerStatus key="s" tone="right" strong title={t('puzzles.solved')} />
   if (status === 'failed') return <TrainerStatus key="f" tone="wrong" motion="pop" strong title={t('puzzles.failed')} />
   if (status === 'wrong') return <TrainerStatus key="w" tone="wrong" title={t('puzzles.incorrect')} />
+  if (status === 'frozen') return <TrainerStatus key="fz" tone="wrong" motion="pop" title={t('lessons.frozen.title')} />
   // a check still under 200 ms shows nothing; the panel keeps its height
   if (status === 'checking') return null
   if (status === 'correct') return <TrainerStatus key="c" tone="right" title={t('puzzles.keepGoing')} />

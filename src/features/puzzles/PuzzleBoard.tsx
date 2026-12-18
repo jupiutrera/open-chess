@@ -111,10 +111,10 @@ export function HintButton({ onClick, disabled }: { onClick: () => void; disable
   )
 }
 
-export function SolutionButton({ pz, disabled }: { pz: PuzzleState; disabled?: boolean }) {
+export function SolutionButton({ pz, disabled, onClick }: { pz: PuzzleState; disabled?: boolean; onClick?: () => void }) {
   const { t } = useTranslation()
   return (
-    <button className="btn" onClick={pz.showSolution} disabled={pz.status === 'loading' || !!disabled}>
+    <button className="btn" onClick={onClick ?? pz.showSolution} disabled={pz.status === 'loading' || !!disabled}>
       <Eye size={20} weight="bold" /> {t('puzzles.solution')}
     </button>
   )
@@ -170,7 +170,18 @@ export function XpGainChip({ gain }: { gain: PuzzleGain | null }) {
  * Hint and Solution while the puzzle runs; Retry and the screen's own follow-up (`children`) once
  * it is over. Next is a CompactNext in the panel's header, where a phone shows it without scrolling.
  */
-export function PuzzleActions({ pz, onRetry, children }: { pz: PuzzleState; onRetry: () => void; children: ReactNode }) {
+export function PuzzleActions({
+  pz,
+  onRetry,
+  children,
+  /** learning screens: the solution button draws the answer (arrow + name) and the solver still plays it, instead of autoplaying past it */
+  solutionShows = false,
+}: {
+  pz: PuzzleState
+  onRetry: () => void
+  children: ReactNode
+  solutionShows?: boolean
+}) {
   const { t } = useTranslation()
   const done = pz.status === 'solved' || pz.status === 'failed'
   const tut = pz.tutorial
@@ -201,6 +212,16 @@ export function PuzzleActions({ pz, onRetry, children }: { pz: PuzzleState; onRe
           </div>
         </div>
       )}
+      {pz.frozen && !done && !tut && (
+        <div className="pop flex items-center gap-2 border-t border-line px-3 py-3" data-testid="frozen-actions">
+          <button className="btn flex-1" onClick={pz.undoFrozen}>
+            <ArrowCounterClockwise size={18} weight="bold" /> {t('lessons.frozen.undo')}
+          </button>
+          <button className="btn btn-primary flex-1" onClick={() => pz.show()}>
+            <Eye size={18} weight="bold" /> {t('practice.showMe')}
+          </button>
+        </div>
+      )}
       <ActionGrid>
         {done ? (
           <>
@@ -214,8 +235,12 @@ export function PuzzleActions({ pz, onRetry, children }: { pz: PuzzleState; onRe
           </>
         ) : (
           <>
-            <HintButton onClick={pz.hint} disabled={pz.status !== 'playing' || !!tut} />
-            <SolutionButton pz={pz} disabled={!!tut} />
+            <HintButton onClick={pz.hintOrShow} disabled={pz.status !== 'playing' || !!tut} />
+            <SolutionButton
+              pz={pz}
+              disabled={!!tut || pz.status === 'frozen'}
+              onClick={solutionShows ? () => pz.show() : undefined}
+            />
             <button className="btn col-span-2" onClick={pz.startTutorial} disabled={pz.status !== 'playing' || !!tut} data-testid="tutorial-start">
               <GraduationCap size={18} weight="bold" /> {t('puzzles.tutorial')}
             </button>

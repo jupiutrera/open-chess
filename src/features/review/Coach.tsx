@@ -72,7 +72,9 @@ export function Coach({
             {p.label && <span className="text-fg-3">{p.label} </span>}
             <button
               className={
-                linePicked === index && lineStep === j + 1 ? 'font-bold text-fg underline' : 'text-fg-2 hover:text-fg hover:underline'
+                linePicked === index && lineStep === j + 1
+                  ? 'rounded-sm px-1 font-bold text-fg underline'
+                  : 'rounded-sm px-1 text-fg-2 hover:text-fg hover:underline'
               }
               aria-pressed={linePicked === index && lineStep === j + 1}
               onClick={() => onLinePly(index, j + 1)}

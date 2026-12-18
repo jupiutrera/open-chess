@@ -13,6 +13,8 @@ export interface MistakePuzzle extends Puzzle {
   gameId: string
   /** the move that was played instead */
   san: string
+  /** SAN of the correct move (`moves[1]`), computed from the position so the trainer can name it */
+  bestSan: string
   /** the played move as UCI, so the label can be re-verified before the puzzle is offered */
   playedUci: string
   /** the recurring-mistake theme this puzzle trains */
@@ -53,6 +55,7 @@ export function mistakesFromGame(game: GameRow): MistakePuzzle[] {
       themes: [],
       gameId: game.id,
       san: m.san,
+      bestSan: playUci(new Chess(parsed.fens[m.ply - 1]), m.bestUci)?.san ?? m.bestSan ?? '',
       playedUci: parsed.moves[m.ply - 1].uci,
       theme: themeOfPly(review, parsed.fens, m.ply),
       quality: m.quality,
