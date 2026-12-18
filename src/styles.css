@@ -902,7 +902,34 @@ cg-board square.mark-weak {
   pointer-events: none;
 }
 @media (prefers-reduced-motion: reduce) {
-  .coin-drop { display: none; }
+  .coin-drop,
+  .xp-float { display: none; }
+  .xp-land { animation: none; }
+}
+
+/* the payout heartbeat: the gain line pulses as the coin lands, and a floating copy of the
+   amount rises off it — the points visibly arriving, not just appearing */
+@keyframes xp-land {
+  0%, 72% { transform: scale(1); }
+  82% { transform: scale(1.16); }
+  100% { transform: scale(1); }
+}
+.xp-land {
+  animation: xp-land 700ms ease-out both;
+}
+@keyframes xp-rise {
+  0% { opacity: 0; transform: translate(-50%, 6px); }
+  20% { opacity: 1; }
+  100% { opacity: 0; transform: translate(-50%, -28px); }
+}
+.xp-float {
+  position: absolute;
+  left: 50%;
+  top: -4px;
+  transform: translateX(-50%);
+  font-weight: 800;
+  pointer-events: none;
+  animation: xp-rise 950ms ease-out both;
 }
 
 /* the achievement card drops in from above with an overshoot — the Dr. Wolf celebration feel */

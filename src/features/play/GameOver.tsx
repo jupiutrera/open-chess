@@ -1,9 +1,9 @@
 import { useTranslation } from 'react-i18next'
 import type { TFunction } from 'i18next'
-import { Trophy, Handshake, SmileySad, MagnifyingGlass, Lightbulb, ArrowCounterClockwise, Star, Check, Question, SealWarning } from '@phosphor-icons/react'
+import { Trophy, Handshake, SmileySad, MagnifyingGlass, Lightbulb, ArrowCounterClockwise, Star, Check, Question, SealWarning, Lightning } from '@phosphor-icons/react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db } from '../../db/db'
-import { Sheet } from '../../ui/kit'
+import { CoinDrop, Sheet } from '../../ui/kit'
 import type { GameEnd } from '../../chess/types'
 import { formatResult } from '../../chess/util'
 import { userOutcome } from './game/result'
@@ -47,6 +47,7 @@ export function GameOverDialog({
   ratingChange,
   assists,
   gameId,
+  xpGain,
 }: {
   end: GameEnd
   /** undefined for two-player games */
@@ -64,6 +65,8 @@ export function GameOverDialog({
   assists?: { hints: number; undos: number }
   /** the saved game: its review feeds the move-quality breakdown the moment analysis lands */
   gameId?: string
+  /** XP this game paid, when it paid: the payout line the coin drops on as the dialog opens */
+  xpGain?: number
 }) {
   const { t } = useTranslation()
   const draw = end.result === '1/2-1/2'
@@ -93,6 +96,18 @@ export function GameOverDialog({
         <h2 className="text-2xl font-extrabold">{title}</h2>
         <p className="text-fg-2">{t(`play.by.${end.reason}`)}</p>
         <p className="tabular mt-1 font-mono text-lg font-bold text-fg-3">{formatResult(end.result)}</p>
+        {xpGain !== undefined && xpGain > 0 && (
+          <p className="xp-land tabular mt-1 flex items-center justify-center gap-1.5 text-base font-extrabold text-accent" data-testid="xp-gain">
+            <span className="relative inline-flex">
+              <Lightning size={17} weight="fill" />
+              <CoinDrop />
+              <span className="xp-float" aria-hidden="true">
+                +{xpGain}
+              </span>
+            </span>{' '}
+            {t('play.xpGain', { xp: xpGain })}
+          </p>
+        )}
         {ratingChange && (
           <p className="tabular mt-1 text-base font-semibold" data-testid="rating-change">
             {t('league.ratingChange', { before: ratingChange.before, after: ratingChange.after })}{' '}

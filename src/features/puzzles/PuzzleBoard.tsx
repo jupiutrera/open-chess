@@ -148,10 +148,13 @@ export function XpGainChip({ gain }: { gain: PuzzleGain | null }) {
   const { t, i18n } = useTranslation()
   if (!gain) return null
   return (
-    <p className="pop flex items-center gap-1.5 text-sm font-extrabold text-accent" data-testid="xp-gain">
+    <p className="xp-land pop flex items-center gap-1.5 text-sm font-extrabold text-accent" data-testid="xp-gain">
       <span className="relative inline-flex">
         <Lightning size={16} weight="fill" />
         <CoinDrop />
+        <span className="xp-float" aria-hidden="true">
+          +{gain.amount}
+        </span>
       </span>{' '}
       {t('puzzles.xpGain', { amount: gain.amount })}
       {gain.mult > 1 && (

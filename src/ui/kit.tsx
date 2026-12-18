@@ -16,6 +16,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { ArrowLeft, CaretRight, X } from '@phosphor-icons/react'
 import { BoardLayout } from '../board/BoardLayout'
+import { play } from '../chess/sounds'
 import { usePageVisible } from './usePageVisible'
 
 /* Overlays (sheets, menus) stack so Escape and the Android back button close the top one first. */
@@ -196,10 +197,13 @@ export function ProgressBar({ value, max = 1, label, className = '' }: { value: 
 }
 
 /**
- * A gold coin that drops onto its (relative) parent and vanishes on landing. Mount it at the
- * moment XP is awarded, alongside play('coin') — the sound's clink is timed to the landing.
+ * A gold coin that drops onto its (relative) parent and vanishes on landing, playing the coin
+ * sound as it falls so the clink lands with the coin. Mount it at the moment XP is awarded.
  */
 export function CoinDrop() {
+  useEffect(() => {
+    play('coin')
+  }, [])
   return <span className="coin-drop" aria-hidden="true" />
 }
 

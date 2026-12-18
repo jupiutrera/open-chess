@@ -146,6 +146,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
   const [undosLeft, setUndosLeft] = useState(3)
   const [confirmResign, setConfirmResign] = useState(false)
   const [assistOpen, setAssistOpen] = useState(false)
+  const [xpGain, setXpGain] = useState(0)
   const botChat = useBotChat(bot, lang)
   const { chat, say } = botChat
   // aborted games aren't saved, not even as a game in progress
@@ -185,9 +186,10 @@ function PlayBotGame({ bot }: { bot: Bot }) {
       }
       const plies = game.chess.history().length
       const gained = outcome === 'win' ? XP_WIN : outcome === 'draw' ? XP_DRAW : XP_LOSS
+      setXpGain(0)
       if (plies >= 10 && !forkOf) {
-        // end of the game, end of the session: the coin lands with the XP toast
-        if (gained > 0) play('coin')
+        // shown in the dialog, where the coin drops on it as the sheet opens
+        setXpGain(gained)
         void xpAdd(gained).then((total) => {
           toast(
             levelOf(total) > levelOf(total - gained)
@@ -750,6 +752,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
           ratingChange={league.ratingChange}
           assists={{ hints: hintCount.current, undos: undoCount.current }}
           gameId={savedId ?? undefined}
+          xpGain={xpGain || undefined}
         />
       )}
       <Sheet open={assistOpen} onClose={() => setAssistOpen(false)} title={t('play.assist')}>
