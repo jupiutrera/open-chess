@@ -2,7 +2,7 @@ import { Chess } from 'chess.js'
 import { sharedEngine } from '../../engine/engine'
 import { getCachedEval, isCut, putCachedEval, reviewSearchOptions, toPositionEval } from './positionEval'
 import { classifyMoves, gameAccuracy, repetitionDraws, terminalScore, winPercent, type GradeRules, type PositionEval } from './classify'
-import { bookChecker } from '../openings/openingsData'
+import { bookChecker } from '../../chess/openings'
 import { db, put, type GameRow } from '../../db/db'
 import { clearPartial, loadPartial, savePartial } from './partial'
 import { fenTurn, uciOf } from '../../chess/util'
@@ -73,23 +73,18 @@ export async function chessAnalyst(parsed: ParsedGame, depth: number): Promise<A
       // searched already, e.g. for the feedback during the game: the same numbers give the same labels
       const cached = getCachedEval(depth, fen, history)
       if (cached) return cached
-      const run = async () => {
-        const t0 = Date.now()
-        const res = await engine.search(fen, reviewSearchOptions(depth, history))
-        return { res, ms: Date.now() - t0 }
-      }
-      let { res: r, ms } = await run()
-      // another user of the shared engine can cut this search short: redo it instead of storing junk.
-      // Hitting the time cap legitimately ends below `depth`, so only an early stop counts as cut
-      for (let retry = 0; retry < MAX_RETRIES && !signal?.cancelled && isCut(r, depth, ms); retry++) {
+      const run = () => engine.search(fen, reviewSearchOptions(depth, history))
+      let r = await run()
+      // another user of the shared engine can cut this search short: redo it instead of storing junk
+      for (let retry = 0; retry < MAX_RETRIES && !signal?.cancelled && isCut(r); retry++) {
         await new Promise((resolve) => setTimeout(resolve, RETRY_DELAY_MS))
         if (signal?.cancelled) break
-        ;({ res: r, ms } = await run())
+        r = await run()
       }
       if (signal?.cancelled) return null
       // short PVs are all the review keeps, and they keep the resume save small
       const pos = toPositionEval(fen, r)
-      if (!isCut(r, depth, ms)) putCachedEval(depth, pos, history)
+      if (!isCut(r)) putCachedEval(depth, pos, history)
       return pos
     },
   }

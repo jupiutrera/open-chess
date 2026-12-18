@@ -4,7 +4,9 @@ import type { EntityTable } from 'dexie'
 import i18n from 'i18next'
 import { db, SYNC_TABLES, type SyncRow } from '../db/db'
 import { mergeRow } from './merge'
-import { readBackupClones } from './backup'
+import { readBackupClones, readBackupRows } from './backup'
+import { pushFrom } from './cursor'
+import { latestStamp, observeStamp, stamp } from '../db/stamp'
 import { serialRunner } from './runner'
 import { backupSettings, settingsPatch, useSettings } from '../settings'
 import { confirmSheet, toast } from '../ui/kit'
@@ -73,9 +75,13 @@ async function doSync(stale: () => boolean) {
   useSync.setState({ syncing: true, error: null })
   try {
     const lastPush = Number(localStorage.getItem(PUSH_KEY)) || 0
-    const pushStart = Date.now()
+    // a cursor ahead of every stamp means rows were stamped behind it (see pushFrom)
+    const from = pushFrom(lastPush, latestStamp())
+    // stamps from here on are past the cursor, even if this device's stamp record was lost
+    observeStamp(lastPush)
+    const pushStart = stamp()
     for (const name of SYNC_TABLES) {
-      const rows = await table(name).where('updatedAt').above(lastPush).toArray()
+      const rows = await table(name).where('updatedAt').above(from).toArray()
       for (let i = 0; i < rows.length; i += 200) {
         const chunk = rows.slice(i, i + 200).map((r) => ({
           tbl: name,
@@ -281,12 +287,7 @@ export async function importBackup(json: string) {
   const parsed = JSON.parse(json) as { app?: string; tables?: Record<string, unknown>; clones?: unknown; settings?: unknown }
   if (parsed?.app !== 'open-chess' || typeof parsed.tables !== 'object' || !parsed.tables) throw new Error('not an Open Chess backup')
   const rows = new Map<string, SyncRow[]>()
-  for (const name of SYNC_TABLES) {
-    const list = parsed.tables[name] ?? []
-    if (!Array.isArray(list)) throw new Error(`bad table ${name}`)
-    for (const r of list as SyncRow[]) if (typeof r?.id !== 'string' || typeof r.updatedAt !== 'number') throw new Error(`bad row in ${name}`)
-    rows.set(name, list as SyncRow[])
-  }
+  for (const name of SYNC_TABLES) rows.set(name, readBackupRows(name, parsed.tables[name]))
   const clones = readBackupClones(parsed.clones)
   await db.transaction('rw', [...SYNC_TABLES.map(table), db.clones], async () => {
     // clones carry no updatedAt: a rebuilt (newer) local one wins over the backup's copy
@@ -298,7 +299,7 @@ export async function importBackup(json: string) {
         const l = local[i]
         if (!l || l.updatedAt < row.updatedAt) return [row]
         // deleted here after the backup was made: restoring means bringing it back, so it must beat the tombstone
-        if (l.deleted && !row.deleted) return [{ ...row, updatedAt: Date.now() }]
+        if (l.deleted && !row.deleted) return [{ ...row, updatedAt: stamp() }]
         return []
       })
       await table(name).bulkPut(write)

@@ -1,5 +1,6 @@
 import type { ColorChoice } from './BotGrid'
 import { timeControl } from './timeControl'
+import { readText, writeJson } from '../../storage'
 
 export const PLAY_TABS = ['bots', 'challenges', 'clones'] as const
 export type PlayTab = (typeof PLAY_TABS)[number]
@@ -32,17 +33,10 @@ export function parsePlaySetup(raw: string | null): PlaySetup {
 }
 
 export function readPlaySetup(): PlaySetup {
-  try {
-    return parsePlaySetup(localStorage.getItem(KEY))
-  } catch {
-    return parsePlaySetup(null)
-  }
+  return parsePlaySetup(readText(KEY))
 }
 
+/** Unwritable storage: the choice just isn't remembered. */
 export function rememberPlaySetup(patch: Partial<PlaySetup>) {
-  try {
-    localStorage.setItem(KEY, JSON.stringify({ ...readPlaySetup(), ...patch }))
-  } catch {
-    // the choice just isn't remembered
-  }
+  writeJson(KEY, { ...readPlaySetup(), ...patch })
 }

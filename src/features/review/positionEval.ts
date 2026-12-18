@@ -18,9 +18,12 @@ export function reviewSearchOptions(depth: number, history?: SearchOptions['hist
   return { depth, multipv: MULTIPV, movetime: REVIEW_MOVETIME, history }
 }
 
-/** True when a search of a non-terminal position was interrupted: no lines, or short of `depth` well before the time cap. */
-export function isCut(r: SearchResult, depth: number, ms: number): boolean {
-  return !r.lines.length || (r.depth < depth && ms < REVIEW_MOVETIME * 0.8)
+/**
+ * True when a search of a non-terminal position was interrupted: no lines, or another search stopped it.
+ * One that ran out of time short of its depth is a finished search, and kept.
+ */
+export function isCut(r: SearchResult): boolean {
+  return !r.lines.length || !!r.stopped
 }
 
 /** A finished search as a position evaluation, with its PVs shortened. */

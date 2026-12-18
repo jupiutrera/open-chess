@@ -6,7 +6,7 @@ import { SlidersHorizontal, Timer, Users } from '@phosphor-icons/react'
 import { ConfirmSheet, PageHeader, Panel, Sheet, Toggle } from '../../ui/kit'
 import { useSettings } from '../../settings'
 import { NotFound } from '../../ui/NotFound'
-import { db } from '../../db/db'
+import { gamesVsBot } from '../../db/games'
 import type { Bot } from '../play/bots'
 import { BotGrid, ColorPicker, type ColorChoice } from '../play/BotGrid'
 import { AssistToggles } from '../play/AssistToggles'
@@ -14,7 +14,7 @@ import { clearLiveGame } from '../play/liveGame'
 import { SetupLayout } from '../play/SetupLayout'
 import { TimeControlPicker } from '../play/TimeControlPicker'
 import { timeControl } from '../play/timeControl'
-import { addOutcome, emptyWdl, gameOutcome, wdlGames } from '../profile/gameFilter'
+import { recordOf, wdlGames } from '../profile/gameFilter'
 import { VARIANT_NO_ASSIST } from './assist'
 import { variantById, type Variant } from './catalog'
 import { parsePosition } from './fen'
@@ -33,15 +33,7 @@ export default function VariantSetup() {
 
 /** The user's results against one bot in one variant. */
 function useVariantRecord(variantId: string, botId: string) {
-  return useLiveQuery(async () => {
-    const games = await db.games.where('source').equals('bot').toArray()
-    const r = emptyWdl()
-    for (const g of games) {
-      const outcome = g.deleted || g.variant !== variantId || g.botId !== botId ? null : gameOutcome(g)
-      if (outcome) addOutcome(r, outcome)
-    }
-    return r
-  }, [variantId, botId])
+  return useLiveQuery(async () => recordOf(await gamesVsBot(botId), variantId), [variantId, botId])
 }
 
 function Setup({ variant }: { variant: Variant }) {

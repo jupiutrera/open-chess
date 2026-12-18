@@ -14,7 +14,7 @@ import type { ReviewRules } from '../review/rules'
 import type { ReviewSource } from '../review/source'
 import type { Strength, Variant } from './catalog'
 import { FairyEngine } from './fairyEngine'
-import { pgnHeaders } from './pgn'
+import { pgnHeaders } from '../../chess/pgn'
 import type { Rules, VariantGame } from './rules'
 
 /** Two lines: the second is what tells a "great" move apart. */

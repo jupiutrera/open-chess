@@ -1,7 +1,8 @@
 import Dexie, { type EntityTable } from 'dexie'
-import type { MoveReview } from '../features/review/classify'
+import type { MoveReview } from '../chess/quality'
 import type { PvLine } from '../engine/engine'
 import type { GameResult } from '../chess/types'
+import { stamp } from './stamp'
 
 /** Every synced row carries these. */
 export interface SyncRow {
@@ -130,6 +131,8 @@ export class OpenChessDB extends Dexie {
       kv: 'id, updatedAt',
     })
     this.version(2).stores({ clones: 'id, createdAt' })
+    // the record against one bot reads only that bot's games, not every game with its PGN and review
+    this.version(3).stores({ games: 'id, updatedAt, date, source, externalId, [source+botId]' })
   }
 }
 
@@ -140,7 +143,7 @@ export type SyncTable = (typeof SYNC_TABLES)[number]
 
 /** Writes a row stamping updatedAt so the sync engine picks it up. */
 export async function put<T extends SyncRow>(table: SyncTable, row: Omit<T, 'updatedAt'> & { updatedAt?: number }) {
-  const stamped = { ...row, updatedAt: Date.now() }
+  const stamped = { ...row, updatedAt: stamp() }
   await (db[table] as unknown as EntityTable<SyncRow, 'id'>).put(stamped as SyncRow)
   return stamped as T
 }
@@ -149,7 +152,7 @@ export async function put<T extends SyncRow>(table: SyncTable, row: Omit<T, 'upd
 export async function softDelete(table: SyncTable, id: string) {
   const t = db[table] as unknown as EntityTable<SyncRow, 'id'>
   await db.transaction('rw', t, async () => {
-    if (await t.get(id)) await t.put({ id, updatedAt: Date.now(), deleted: true })
+    if (await t.get(id)) await t.put({ id, updatedAt: stamp(), deleted: true })
   })
 }
 

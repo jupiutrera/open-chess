@@ -3,7 +3,7 @@ import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { beforeAll, describe, expect, it } from 'vitest'
 import { variantById } from './catalog'
-import { variantPgn } from './pgn'
+import { variantPgn } from '../../chess/pgn'
 import { pgnMainLine, pgnVariant, readVariantPgn } from './pgnImport'
 import { createRules, type Ffish, type Rules } from './rules'
 

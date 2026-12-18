@@ -150,7 +150,10 @@ describe('CrowdedEngine', () => {
     expect(w.terminated).toBe(false)
     await vi.advanceTimersByTimeAsync(200)
     expect(w.terminated).toBe(true)
-    expect((await search).bestmove).toBe('a7a8q')
+    const cut = await search
+    expect(cut.bestmove).toBe('a7a8q')
+    // its own time ran out: a finished search, not one another stopped
+    expect(cut.stopped).toBeUndefined()
 
     // the next search has a new worker
     void engine.search(FULL, { movetime: 100 }, 1)
@@ -169,6 +172,7 @@ describe('CrowdedEngine', () => {
     const result = await search
     expect(result.bestmove).toBe('a7a8q')
     expect(result.lines).toHaveLength(1)
+    expect(result.stopped).toBe(true)
     expect(w.terminated).toBe(true)
   })
 
@@ -176,7 +180,7 @@ describe('CrowdedEngine', () => {
     const engine = new CrowdedEngine()
     const search = engine.search(FULL, { movetime: 1000 }, 1)
     engine.cancel()
-    expect(await search).toEqual({ bestmove: null, lines: [], depth: 0 })
+    expect(await search).toEqual({ bestmove: null, lines: [], depth: 0, stopped: true })
   })
 
   it('clears the last game from an idle engine', async () => {
@@ -195,11 +199,15 @@ describe('CrowdedEngine', () => {
     const first = engine.search(FULL, { movetime: 1000 }, 1)
     await settle()
     const second = engine.search(FULL, { movetime: 1000 }, 1)
-    expect((await first).bestmove).toBeNull()
+    const ended = await first
+    expect(ended.bestmove).toBeNull()
+    expect(ended.stopped).toBe(true)
     await settle()
     expect(fairy()).toHaveLength(2)
     fairy()[1].say('bestmove a1b1')
-    expect((await second).bestmove).toBe('a1b1')
+    const done = await second
+    expect(done.bestmove).toBe('a1b1')
+    expect(done.stopped).toBeUndefined()
   })
 
   it('rejects when the engine crashes, and starts again for the next search', async () => {
@@ -267,8 +275,43 @@ describe('Engine', () => {
     const search = engine.search(FULL, { movetime: 5000 })
     await settle()
     engine.stop()
-    expect((await search).bestmove).toBeNull()
+    const r = await search
+    expect(r.bestmove).toBeNull()
+    expect(r.stopped).toBe(true)
     expect(fairy()[0].terminated).toBe(true)
+  })
+
+  it('marks a Stockfish search that stop() ended, and not one that finished', async () => {
+    const engine = new Engine()
+    const first = engine.search(START, { depth: 20 })
+    await settle()
+    const [sf] = stockfish()
+    sf.say('info depth 7 multipv 1 score cp 30 pv e2e4 e7e5')
+    engine.stop()
+    // Stockfish answers a stop with the move of its best line so far
+    sf.say('bestmove e2e4')
+    const stopped = await first
+    expect(stopped).toMatchObject({ bestmove: 'e2e4', depth: 7, stopped: true })
+
+    const second = engine.search(START, { movetime: 200, depth: 20 })
+    await settle()
+    // the time ran out at depth 9: short of the depth asked for, but nothing stopped it
+    sf.say('info depth 9 multipv 1 score cp 25 pv d2d4')
+    sf.say('bestmove d2d4')
+    const finished = await second
+    expect(finished).toMatchObject({ bestmove: 'd2d4', depth: 9 })
+    expect(finished.stopped).toBeUndefined()
+  })
+
+  it('marks a queued search that a newer one superseded before it ran', async () => {
+    const engine = new Engine()
+    const first = engine.search(START, { depth: 20 })
+    const second = engine.search(START, { depth: 20 })
+    // the first never reached the engine: nothing to stop, nothing to keep
+    expect(await first).toEqual({ bestmove: null, lines: [], depth: 0, stopped: true })
+    await settle()
+    stockfish()[0].say('bestmove e2e4')
+    expect((await second).stopped).toBeUndefined()
   })
 
   it('starts a new game on both engines', async () => {

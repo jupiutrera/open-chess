@@ -1,10 +1,12 @@
 import { Chess } from 'chess.js'
 import { db, put, type GameRow } from '../../db/db'
 import { openingName } from '../../db/games'
-import { pgnHeaders } from '../variants/pgn'
+import { stamp } from '../../db/stamp'
+import { pgnHeaders } from '../../chess/pgn'
 import { pgnVariant, readVariantPgn, type VariantPgn } from '../variants/pgnImport'
 import type { Variant } from '../variants/catalog'
 import { loadRules, type Rules } from '../variants/rules'
+import { readText, writeText } from '../../storage'
 
 export interface RemoteGame {
   externalId: string
@@ -24,19 +26,12 @@ export interface RemoteGame {
 const userKey = (source: RemoteGame['source']) => `oc-user-${source}`
 
 export function rememberedUser(source: RemoteGame['source']): string {
-  try {
-    return localStorage.getItem(userKey(source)) ?? ''
-  } catch {
-    return ''
-  }
+  return readText(userKey(source)) ?? ''
 }
 
+/** Private mode: the name just isn't offered next time. */
 export function rememberUser(source: RemoteGame['source'], user: string) {
-  try {
-    localStorage.setItem(userKey(source), user)
-  } catch {
-    // private mode: the name just isn't offered next time
-  }
+  writeText(userKey(source), user)
 }
 
 export class NotFoundError extends Error {}
@@ -55,7 +50,8 @@ async function get(url: string, init?: RequestInit): Promise<Response> {
 export async function chesscomArchives(user: string, signal?: AbortSignal): Promise<string[]> {
   const res = await get(`https://api.chess.com/pub/player/${encodeURIComponent(user.toLowerCase())}/games/archives`, { signal })
   const data = (await res.json()) as { archives: string[] }
-  return [...data.archives].reverse()
+  // a link chesscomMonth would refuse is left out here, so one bad month neither fails an import nor shows up
+  return data.archives.filter(isChesscomArchive).reverse()
 }
 
 interface ChesscomGame {
@@ -80,7 +76,32 @@ export function chesscomTimeControl(tc: string): string {
   return daily ? `${Math.round(Number(daily[1]) / 86400)}d` : tc
 }
 
+/**
+ * Whether a URL is one of chess.com's monthly game archives (/pub/player/<user>/games/<yyyy>/<mm>). The URLs
+ * come from chess.com's answer, not from the app, so nothing else is followed: the content security policy
+ * would block another host, but the import shouldn't rely on it, nor parse another endpoint as games.
+ */
+export function isChesscomArchive(url: unknown): url is string {
+  if (typeof url !== 'string') return false
+  try {
+    const u = new URL(url)
+    return (
+      u.protocol === 'https:' &&
+      u.hostname === 'api.chess.com' &&
+      !u.port &&
+      !u.username &&
+      !u.password &&
+      !u.search &&
+      !u.hash &&
+      /^\/pub\/player\/[^/]+\/games\/\d{4}\/\d{2}$/.test(u.pathname)
+    )
+  } catch {
+    return false
+  }
+}
+
 export async function chesscomMonth(archiveUrl: string, signal?: AbortSignal): Promise<RemoteGame[]> {
+  if (!isChesscomArchive(archiveUrl)) throw new Error('chess.com archive outside api.chess.com')
   const res = await get(archiveUrl, { signal })
   const data = (await res.json()) as { games: ChesscomGame[] }
   return data.games
@@ -364,10 +385,13 @@ export async function importPgnText(text: string, opts: PgnImportOptions = {}): 
   const added = new Set<string>()
   const flush = async () => {
     if (pending.size) {
-      // stamped when written, not when parsed: a sync that ran in between would otherwise never upload these
-      const now = Date.now()
-      for (const row of pending.values()) row.updatedAt = now
-      await db.games.bulkPut([...pending.values()])
+      // stamped when written, not when parsed, and inside the write: a sync that reads the table later waits
+      // for it, and one that read it before has a cursor below this stamp, however long the write takes
+      await db.transaction('rw', db.games, async () => {
+        const now = stamp()
+        for (const row of pending.values()) row.updatedAt = now
+        await db.games.bulkPut([...pending.values()])
+      })
     }
     pending.clear()
   }

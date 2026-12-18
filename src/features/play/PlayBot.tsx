@@ -19,7 +19,8 @@ import { START_FEN, capturedPieces, gameResultText, moveNumbering, parseUci, tim
 import { play } from '../../chess/sounds'
 import { sharedEngine, type SearchResult } from '../../engine/engine'
 import { botAcceptsDraw, botById, botMove, botName, resolveBot, type Bot } from './bots'
-import { cloneBot, cloneMove } from '../clone/clone'
+import { cloneMove } from '../clone/clone'
+import { botFromRef, cloneRowFor, type CloneAnswer } from './botRef'
 import { db, type CloneRow } from '../../db/db'
 import { CHALLENGES, challengeClock, challengeMove, useChallenge, validPlies, type EloChange } from './challenges'
 import { timeControl } from './timeControl'
@@ -36,7 +37,7 @@ import type { DrawShape } from '@lichess-org/chessground/draw'
 import { localize } from '../../i18n/content'
 import { PLAYER } from './playerName'
 import { customStartFen } from './startPosition'
-import { rivalBot, rivalProfile } from '../league/league'
+import { rivalProfile } from '../league/league'
 import { useLeagueGame, useRatedGameInPlay } from '../league/useLeagueGame'
 import { ActionButton, ActionRow, BotCard, BotFailedAlert, BotTitle, EndActions, GameHeading, GameMoves, GameNav, GameSidePanel, HintButton } from './game/GamePanel'
 import { playHubUrl } from './game/exits'
@@ -56,18 +57,16 @@ export default function PlayBot() {
   const { botId = 'ivan' } = useParams()
   const ref = useMemo(() => resolveBot(botId), [botId])
   const cloneId = ref?.kind === 'clone' ? ref.cloneId : null
-  const live = useLiveQuery(async () => (cloneId ? ((await db.clones.get(cloneId)) ?? null) : null), [cloneId])
+  // the answer names its clone: one left over from the previous URL is not about this one
+  const live = useLiveQuery(async (): Promise<CloneAnswer | undefined> => (cloneId ? { id: cloneId, row: (await db.clones.get(cloneId)) ?? null } : undefined), [cloneId])
   // a clone deleted (or rebuilt) mid-game keeps playing as it was loaded
   const kept = useRef<CloneRow | null>(null)
-  if (live) kept.current = live
-  const clone = live ?? (live === null ? kept.current : undefined)
+  const clone = cloneId ? cloneRowFor(cloneId, live, kept.current) : null
+  if (clone) kept.current = clone
   const rival = ref?.kind === 'rival' ? ref.rival : null
   const bio = clone ? t('clone.bio', { name: clone.name, count: clone.games }) : rival ? t(`league.bio.${rivalProfile(rival.seed).style}`) : ''
   // one Bot per clone row, so the game's effects do not restart on every render
-  const bot = useMemo(
-    () => (clone ? cloneBot(clone, bio) : rival ? rivalBot(rival, bio) : ref?.kind === 'builtin' ? ref.bot : botById('ivan')!),
-    [clone, rival, bio, ref],
-  )
+  const bot = useMemo(() => botFromRef(ref, clone, bio) ?? botById('ivan')!, [clone, bio, ref])
   if (cloneId && clone === undefined) return <BoardScreenSkeleton />
   if (cloneId && !clone)
     return (
@@ -385,7 +384,7 @@ function PlayBotGame({ bot }: { bot: Bot }) {
     let r: SearchResult | undefined
     try {
       // a search stopped early (e.g. by a hint) resolves with shallow lines: look again rather than judge on them
-      for (let i = 0; i < 3 && (!r || r.depth < depth) && game.chess.fen() === fen; i++) r = await sharedEngine().search(fen, { depth })
+      for (let i = 0; i < 3 && (!r || r.stopped) && game.chess.fen() === fen; i++) r = await sharedEngine().search(fen, { depth })
     } finally {
       setOffering(false)
     }

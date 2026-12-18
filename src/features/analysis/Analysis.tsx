@@ -32,6 +32,7 @@ import { pgnVariant } from '../variants/pgnImport'
 import { MoveNav } from './MoveNav'
 import { useAssist } from '../play/useAssist'
 import { customStartFen } from '../play/startPosition'
+import { readJson, writeJson } from '../../storage'
 
 const RATE_ONLY = { eval: false, threats: false, suggest: false, feedback: true, engine: false }
 const RATE_OFF = { ...RATE_ONLY, feedback: false }
@@ -48,17 +49,13 @@ interface SavedAnalysis {
 
 /** The analysis left open last time, if it is still readable. */
 function loadSaved(): SavedAnalysis | null {
-  try {
-    const s = JSON.parse(localStorage.getItem(SAVE_KEY) ?? 'null') as Partial<SavedAnalysis> | null
-    if (!s || typeof s.startFen !== 'string' || !Array.isArray(s.moves) || positionProblem(s.startFen)) return null
-    return {
-      startFen: s.startFen,
-      moves: s.moves.filter((m): m is string => typeof m === 'string'),
-      ply: typeof s.ply === 'number' ? s.ply : s.moves.length,
-      orientation: s.orientation === 'black' ? 'black' : 'white',
-    }
-  } catch {
-    return null
+  const s = readJson(SAVE_KEY) as Partial<SavedAnalysis> | null | undefined
+  if (!s || typeof s !== 'object' || typeof s.startFen !== 'string' || !Array.isArray(s.moves) || positionProblem(s.startFen)) return null
+  return {
+    startFen: s.startFen,
+    moves: s.moves.filter((m): m is string => typeof m === 'string'),
+    ply: typeof s.ply === 'number' ? s.ply : s.moves.length,
+    orientation: s.orientation === 'black' ? 'black' : 'white',
   }
 }
 
@@ -122,11 +119,8 @@ export default function Analysis() {
   // keep the line across navigation and reloads
   useEffect(() => {
     const state: SavedAnalysis = { startFen: game.startFen, moves: game.sans, ply: game.ply, orientation }
-    try {
-      localStorage.setItem(SAVE_KEY, JSON.stringify(state))
-    } catch {
-      // storage full or blocked: the analysis just isn't kept
-    }
+    // storage full or blocked: the analysis just isn't kept
+    writeJson(SAVE_KEY, state)
   }, [game.startFen, game.sans, game.ply, orientation])
 
   const opening = useOpeningAt(game.fens, game.ply)

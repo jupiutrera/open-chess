@@ -7,7 +7,9 @@ import type { Ffish, Rules } from '../variants/rules'
 const held = vi.hoisted(() => ({ rules: null as unknown, stored: [] as unknown[] }))
 vi.mock('../../db/db', () => {
   const none = { equals: () => ({ filter: () => ({ first: async () => undefined, toArray: async () => [] }) }) }
-  return { db: { games: { where: () => none, bulkPut: async (rows: unknown[]) => void held.stored.push(...rows) } }, put: vi.fn() }
+  const games = { where: () => none, bulkPut: async (rows: unknown[]) => void held.stored.push(...rows) }
+  // a transaction just runs its body here
+  return { db: { games, transaction: async (_mode: string, _table: unknown, body: () => Promise<unknown>) => body() }, put: vi.fn() }
 })
 vi.mock('../../db/games', () => ({ openingName: async () => 'C20 King’s Pawn Game' }))
 vi.mock('../variants/rules', async (original) => ({ ...(await original<typeof import('../variants/rules')>()), loadRules: async () => held.rules as Rules }))

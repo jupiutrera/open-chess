@@ -9,7 +9,7 @@ import { lineSans, playLine } from '../review/rules'
 import type { GameRow } from '../../db/db'
 import { variantById } from './catalog'
 import type { FairyEngine } from './fairyEngine'
-import { variantPgn } from './pgn'
+import { variantPgn } from '../../chess/pgn'
 import { parseVariantGame, variantAnalyst, variantEval, variantReviewRules, variantSource } from './review'
 import { createRules, type Ffish, type Rules } from './rules'
 

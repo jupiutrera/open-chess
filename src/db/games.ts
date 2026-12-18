@@ -2,8 +2,8 @@ import { Chess } from 'chess.js'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db, put, type GameRow, type GameSource } from './db'
 import { uid } from '../chess/util'
-import { latestOpening } from '../features/openings/openingsData'
-import { variantPgn } from '../features/variants/pgn'
+import { latestOpening } from '../chess/openings'
+import { variantPgn } from '../chess/pgn'
 
 interface SaveGameBase {
   source: GameSource
@@ -102,9 +102,25 @@ export function reviewedUserGames(): Promise<GameRow[]> {
   return db.games.filter((g) => !g.deleted && !!g.review && !!g.userColor && !g.variant).toArray()
 }
 
-/** Every game against a bot, deleted ones included: callers skip tombstones themselves. */
-export function botGames(): Promise<GameRow[]> {
-  return db.games.where('source').equals('bot').toArray()
+/** Games against one bot, deleted ones included: callers skip tombstones themselves. */
+export function gamesVsBot(botId: string): Promise<GameRow[]> {
+  return db.games.where('[source+botId]').equals(['bot', botId]).toArray()
+}
+
+/** What the daily goals read of a game. */
+export type GameDay = Pick<GameRow, 'id' | 'date' | 'result' | 'deleted' | 'source'>
+
+/**
+ * Every game against a bot as the daily goals see it, deleted ones included. Rows are streamed and cut down
+ * to those fields, so the PGNs and reviews of a long history are never all in memory at once.
+ */
+export async function botGameDays(): Promise<GameDay[]> {
+  const out: GameDay[] = []
+  await db.games
+    .where('source')
+    .equals('bot')
+    .each((g) => void out.push({ id: g.id, date: g.date, result: g.result, deleted: g.deleted, source: g.source }))
+  return out
 }
 
 /** Games saved since `date` (ms), deleted ones included. */

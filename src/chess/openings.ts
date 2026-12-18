@@ -1,5 +1,5 @@
 import { Chess } from 'chess.js'
-import { epd, uciOf } from '../../chess/util'
+import { epd, uciOf } from './util'
 
 export interface Opening {
   eco: string

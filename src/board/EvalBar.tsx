@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { formatScore, type Score } from '../engine/engine'
-import { winPercent } from '../features/review/classify'
+import { winPercent } from '../chess/quality'
 import { toSide, type BoardSide } from './geometry'
 
 /**

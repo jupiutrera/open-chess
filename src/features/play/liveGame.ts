@@ -3,6 +3,7 @@
  * back button or a reload never loses it. One slot per mode; finished games move to the DB.
  */
 import type { ChallengePly } from './challenges'
+import { readJson, removeKey, writeJson } from '../../storage'
 
 export interface LiveGame {
   kind: 'bot' | 'local' | 'variant'
@@ -40,30 +41,17 @@ function valid(g: LiveGame, kind: LiveGame['kind']): boolean {
 }
 
 export function loadLiveGame(kind: LiveGame['kind']): LiveGame | null {
-  try {
-    const raw = localStorage.getItem(key(kind))
-    if (!raw) return null
-    const g = JSON.parse(raw) as LiveGame
-    return g && valid(g, kind) ? g : null
-  } catch {
-    return null
-  }
+  const g = readJson(key(kind))
+  return g && typeof g === 'object' && valid(g as LiveGame, kind) ? (g as LiveGame) : null
 }
 
 /** Saves the game; an empty one is ignored so opening a new board never wipes a saved game. */
 export function saveLiveGame(g: Omit<LiveGame, 'savedAt'>) {
   if (!(g.kind === 'variant' ? g.moves?.length : g.sans.length)) return
-  try {
-    localStorage.setItem(key(g.kind), JSON.stringify({ ...g, savedAt: Date.now() }))
-  } catch {
-    // storage full or blocked: the game just isn't resumable
-  }
+  // storage full or blocked: the game just isn't resumable
+  writeJson(key(g.kind), { ...g, savedAt: Date.now() })
 }
 
 export function clearLiveGame(kind: LiveGame['kind']) {
-  try {
-    localStorage.removeItem(key(kind))
-  } catch {
-    // ignore
-  }
+  removeKey(key(kind))
 }

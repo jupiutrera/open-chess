@@ -1,6 +1,6 @@
 import { VARIANTS, type Variant } from './catalog'
 import { parsePosition } from './fen'
-import { pgnHeader } from './pgn'
+import { pgnHeader } from '../../chess/pgn'
 import type { Rules } from './rules'
 
 /**
