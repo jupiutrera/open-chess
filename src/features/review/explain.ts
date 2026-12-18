@@ -193,6 +193,8 @@ export interface BrilliantLine {
 }
 
 export interface BrilliantDetail {
+  /** true for a great move, false for a brilliant one — picks the panel title */
+  great: boolean
   sacrifice: { piece: PieceSymbol; square: string; captured: PieceSymbol | null; netLoss: number } | null
   /** the move strips a pawn from in front of the enemy king */
   kingCoverStripped: boolean
@@ -267,7 +269,8 @@ function brilliantFollowUps(line: BrilliantLine | undefined): BrilliantDetail['f
  * reviews saved before lines were kept still get the sacrifice facts, just no lines.
  */
 export function explainBrilliant(move: MoveReview, fenBefore: string, lines?: PvLine[] | null): BrilliantDetail | null {
-  if (move.quality !== 'brilliant') return null
+  // the same panel explains great moves: the only move that keeps the advantage deserves its lines too
+  if (move.quality !== 'brilliant' && move.quality !== 'great') return null
   const beforeC = new Chess(fenBefore)
   const played = playUci(beforeC, move.uci)
   if (!played) return null
@@ -302,6 +305,7 @@ export function explainBrilliant(move: MoveReview, fenBefore: string, lines?: Pv
     annotated[1]?.plies.length && (!main || annotated[1].plies[0].san !== main.plies[0].san) ? annotated[1] : undefined
   const followUps = brilliantFollowUps(main)
   return {
+    great: move.quality === 'great',
     sacrifice,
     kingCoverStripped,
     mateIn: mate !== undefined && mate > 0 ? mate : undefined,

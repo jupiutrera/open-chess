@@ -83,6 +83,14 @@ describe('explainBrilliant', () => {
     expect(black?.sacrifice).toEqual({ piece: 'n', square: 'f2', captured: 'p', netLoss: 2 })
   })
 
+  it('explains great moves with the same panel, flagged for its title', () => {
+    const detail = explainBrilliant(mv({ uci: 'e5f7', san: 'Nxf7', quality: 'great' }), FEN_A, [line(['e8f7', 'd1f3', 'f7e6'])])
+    expect(detail?.great).toBe(true)
+    expect(detail?.sacrifice).toEqual({ piece: 'n', square: 'f7', captured: 'p', netLoss: 2 })
+    expect(detail?.main?.text).toBe('1… Kxf7 2. Qf3+ Ke6')
+    expect(explainBrilliant(mv({ uci: 'e5f7', san: 'Nxf7' }), FEN_A)?.great).toBe(false)
+  })
+
   it('explains nothing for a move that was not brilliant', () => {
     expect(explainBrilliant(mv({ uci: 'e5f7', san: 'Nxf7', quality: 'best' }), FEN_A, [line(['e8f7'])])).toBeNull()
   })

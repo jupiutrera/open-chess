@@ -323,6 +323,7 @@
     },
     "brilliant": {
       "title": "为什么这是妙着",
+      "greatTitle": "为什么这是好棋",
       "sacrificeCapture": "你用 {{piece}} 换取 {{captured}}，损失约 {{pawns}} 个兵的价值，但局面依然极佳：这笔牺牲买到的比失去的更多。",
       "sacrificePlain": "你弃掉 {{piece}}，损失约 {{pawns}} 个兵的价值，但局面依然极佳：这笔牺牲买到的比失去的更多。",
       "kingCover": "它扯掉了敌方国王前面的一枚兵，国王暴露在接下来的攻势之下。",

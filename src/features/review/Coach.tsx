@@ -76,8 +76,8 @@ export function Coach({
       </div>
       {showBrilliant && (
         <div className="mt-3 rounded-ui border border-line bg-panel-2 p-3">
-          <p className="text-sm font-bold" style={{ color: qualityText('brilliant') }}>
-            {t('review.brilliant.title')}
+          <p className="text-sm font-bold" style={{ color: qualityText(brilliant.great ? 'great' : 'brilliant') }}>
+            {t(brilliant.great ? 'review.brilliant.greatTitle' : 'review.brilliant.title')}
           </p>
           {brilliantLines.length > 0 && (
             <ul className="mt-1.5 list-disc space-y-1 pl-5 text-ui text-fg">

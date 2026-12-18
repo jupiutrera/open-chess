@@ -323,6 +323,7 @@
     },
     "brilliant": {
       "title": "Pourquoi c'est brillant",
+      "greatTitle": "Pourquoi c'est un excellent coup",
       "sacrificeCapture": "Vous sacrifiez {{piece}} contre {{captured}} — environ {{pawns}} pions de matériel — et la position reste excellente : le sacrifice rapporte plus qu'il ne coûte.",
       "sacrificePlain": "Vous sacrifiez {{piece}} — environ {{pawns}} pions de matériel — et la position reste excellente : le sacrifice rapporte plus qu'il ne coûte.",
       "kingCover": "Il retire un pion devant le roi adverse : le roi est exposé à tout ce qui suit.",
