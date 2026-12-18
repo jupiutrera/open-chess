@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest'
 import type { TFunction } from 'i18next'
 import en from '../i18n/en.json'
+import pt from '../i18n/pt.json'
+import { createInstance } from 'i18next'
 import { spokenSan } from './speech'
 
 // enough of i18next for the keys spokenSan uses
@@ -23,6 +25,15 @@ describe('spokenSan', () => {
     expect(spokenSan('e8=Q+', t)).toBe('e8, promotes to Queen, check')
     expect(spokenSan('Qh7#', t)).toBe('Queen h7, checkmate')
   })
+  it('announces standard SAN in Brazilian Portuguese', async () => {
+    const instance = createInstance()
+    await instance.init({ lng: 'pt', resources: { pt: { translation: pt } } })
+    expect(spokenSan('Nxf3+', instance.t)).toBe('Cavalo captura f3, xeque')
+    expect(spokenSan('O-O', instance.t)).toBe('faz roque pequeno')
+    expect(spokenSan('Qh7#', instance.t)).toBe('Dama h7, xeque-mate')
+    expect(spokenSan('e8=Q+', instance.t)).toBe('e8, promove para Dama, xeque')
+  })
+
   it('names the pieces of a variant by its own letters', () => {
     // capablanca: "a" is the archbishop and "c" the chancellor, not a bishop or a castle
     const names: Record<string, string> = { a: 'Archbishop', c: 'Chancellor', n: 'Knight', k: 'King' }

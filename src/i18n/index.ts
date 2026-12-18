@@ -4,6 +4,7 @@ import es from './es.json'
 import en from './en.json'
 import { useSettings, type Lang } from '../settings'
 import { polishPlurals } from './polishPlurals'
+import { portuguesePlurals } from './portuguesePlurals'
 
 // Spanish (default) and English (fallback) ship in the main bundle; the rest load when picked.
 const lazyLangs: Partial<Record<Lang, () => Promise<{ default: object }>>> = {
@@ -13,13 +14,15 @@ const lazyLangs: Partial<Record<Lang, () => Promise<{ default: object }>>> = {
   ja: () => import('./ja.json'),
   pl: () => import('./pl.json'),
   tr: () => import('./tr.json'),
+  pt: () => import('./pt.json'),
 }
 
 async function ensureLang(lang: Lang) {
   const load = lazyLangs[lang]
   if (!load || i18n.hasResourceBundle(lang, 'translation')) return
   const resource = (await load()).default
-  i18n.addResourceBundle(lang, 'translation', lang === 'pl' ? polishPlurals(resource) : resource)
+  const translation = lang === 'pl' ? polishPlurals(resource) : lang === 'pt' ? portuguesePlurals(resource) : resource
+  i18n.addResourceBundle(lang, 'translation', translation)
 }
 
 const initial = useSettings.getState().lang

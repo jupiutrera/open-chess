@@ -1,0 +1,610 @@
+{
+  "lessons": {
+    "hanging-pieces": {
+      "title": "Capture peças sem defesa",
+      "intro": "Antes de cada lance, procure peças adversárias que não estejam defendidas. Capturá-las de graça é a maneira mais simples de vencer.",
+      "steps": [
+        "A dama negra está na mesma coluna que sua torre e não está defendida. Capture-a.",
+        "Seu cavalo pode alcançar uma torre sem defesa."
+      ]
+    },
+    "mate-in-one": {
+      "title": "Mate em um lance",
+      "intro": "Xeque-mate: o rei está sob ataque e não pode fugir, bloquear o xeque nem capturar a peça atacante.",
+      "steps": [
+        "O rei negro está cercado pelos próprios peões. Este é o mate de corredor.",
+        "Apenas o rei defende f7. A dama e o bispo atacam essa casa juntos."
+      ]
+    },
+    "smothered-mate": {
+      "title": "Mate sufocado",
+      "intro": "Quando o rei está cercado pelas próprias peças, um único cavalo pode dar mate.",
+      "steps": [
+        "O rei não tem casas livres. Encontre o salto do cavalo."
+      ]
+    },
+    "arabian-mate": {
+      "title": "Mate árabe",
+      "intro": "Torre e cavalo trabalham juntos: o cavalo protege a torre e impede a fuga do rei no canto.",
+      "steps": [
+        "Leve a torre para junto do rei. O cavalo a protege."
+      ]
+    },
+    "forks": {
+      "title": "Garfos",
+      "intro": "Uma peça que ataca dois alvos ao mesmo tempo permite que o adversário salve apenas um deles. O cavalo é o rei dos garfos.",
+      "steps": [
+        "Dê xeque e ataque a torre ao mesmo tempo.",
+        "Outro xeque de cavalo ganha a dama."
+      ]
+    },
+    "pin": {
+      "title": "Cravada",
+      "intro": "Uma peça cravada não pode sair de sua linha sem expor uma peça mais valiosa que está atrás dela. Se o rei estiver atrás, sair da linha é um lance ilegal.",
+      "steps": [
+        "Coloque sua torre na coluna do rei: a dama fica cravada e seu rei protege a torre.",
+        "Crave a dama na diagonal do rei. O peão de b3 protege seu bispo.",
+        "O cavalo está cravado e não pode se mover. Ataque-o com um peão e depois capture-o."
+      ]
+    },
+    "skewer": {
+      "title": "Espeto",
+      "intro": "Ataque uma peça valiosa de modo que, ao sair do caminho, ela exponha outra peça atrás dela na mesma linha.",
+      "steps": [
+        "Dê xeque na coluna do rei, deixando a dama exposta atrás dele."
+      ]
+    },
+    "discovered-attack": {
+      "title": "Ataque descoberto",
+      "intro": "Mover uma peça abre a linha de outra que está atrás dela. Se a peça que se move também atacar, o adversário não conseguirá responder às duas ameaças.",
+      "steps": [
+        "Mova o bispo para descobrir o xeque da torre e ganhar a dama."
+      ]
+    },
+    "kq-vs-k": {
+      "title": "Rei e dama contra rei",
+      "intro": "Use a dama para restringir o rei adversário a uma área cada vez menor, aproxime seu rei e dê mate na borda do tabuleiro. Cuidado com o afogamento.",
+      "steps": [
+        "Dê xeque-mate no rei negro."
+      ]
+    },
+    "kr-vs-k": {
+      "title": "Rei e torre contra rei",
+      "intro": "A torre restringe o rei adversário fileira por fileira. Coloque seu rei em oposição e dê xeque com a torre para empurrá-lo até a borda do tabuleiro.",
+      "steps": [
+        "Dê xeque-mate no rei negro."
+      ]
+    },
+    "two-rooks": {
+      "title": "Mate de escadinha",
+      "intro": "Duas torres se alternam para dar xeque e restringir o rei, como se subissem uma escada até a borda do tabuleiro.",
+      "steps": [
+        "Dê xeque-mate com as duas torres."
+      ]
+    },
+    "promote-pawn": {
+      "title": "Promova o peão",
+      "intro": "Com seu rei na sexta fileira, à frente do peão, a vitória está garantida. Conquiste a oposição e conduza o peão até a promoção.",
+      "steps": [
+        "Promova o peão e vença a partida."
+      ]
+    },
+    "opposition": {
+      "title": "A oposição",
+      "intro": "Quando os dois reis estão frente a frente com uma casa entre eles, o lado que não tem a vez tem a oposição: o outro precisa sair do caminho e dar passagem. Quem ataca busca as casas-chave à frente do peão; quem defende bloqueia o caminho.",
+      "steps": [
+        "As casas-chave do peão de e4 são d6, e6 e f6: quando seu rei alcançar uma delas, a partida estará ganha. Chegue a uma delas agora.",
+        "Posicione seu rei de frente para o rei negro, com uma casa entre eles. Assim, será a vez das negras, que terão de dar passagem.",
+        "Agora você defende com as negras. Conquiste a oposição para impedir o avanço do rei branco.",
+        "Defenda com as negras: fique à frente do peão e recupere a oposição sempre que o rei branco se aproximar. Resista por 12 lances sem deixá-lo passar."
+      ]
+    },
+    "rule-of-the-square": {
+      "title": "A regra do quadrado",
+      "intro": "Seu rei consegue alcançar um peão sozinho a tempo? Imagine um quadrado cujo lado vai do peão até sua casa de promoção. Se seu rei conseguir entrar nesse quadrado na sua vez, alcançará o peão; caso contrário, o peão será promovido a dama.",
+      "steps": [
+        "Você joga com as negras. O peão de a4 precisa de quatro lances para ser promovido a dama, então seu quadrado vai de a4 a e8. Entre nele com seu rei.",
+        "O rei negro está fora do quadrado. Não perca um único tempo: avance o peão e ninguém conseguirá alcançá-lo.",
+        "Com as negras: alcance o peão com seu rei e capture-o."
+      ]
+    },
+    "lucena": {
+      "title": "A posição de Lucena",
+      "intro": "Torre e peão contra torre, com seu peão na sétima fileira e seu rei à frente dele: a vitória vem com a construção de uma ponte. Afaste o rei adversário com um xeque, leve sua torre à quarta fileira e tire seu rei da frente do peão; quando a torre adversária começar a dar xeques, sua torre se interpõe.",
+      "steps": [
+        "Primeiro, dê xeque com a torre para afastar o rei negro mais uma coluna.",
+        "Leve a torre à quarta fileira. Essa é a ponte que protegerá seu rei dos xeques.",
+        "Tire o rei da frente do peão. Quando a torre negra der xeque, continue descendo em direção à sua torre.",
+        "Agora execute todo o plano contra o motor de análise e promova o peão."
+      ]
+    },
+    "philidor": {
+      "title": "A defesa de Philidor",
+      "intro": "Com torre contra torre e peão, a defesa de Philidor garante o empate. Enquanto o peão não chegar à sua terceira fileira, mantenha sua torre nela para impedir a passagem do rei. Assim que o peão avançar, o rei adversário não terá mais onde se esconder: sua torre recua e dá xeques por trás.",
+      "steps": [
+        "Você joga com as negras. Coloque a torre na sua terceira fileira (a sexta do tabuleiro) para impedir o avanço do rei branco.",
+        "O peão avançou. Agora leve a torre à primeira fileira do tabuleiro: de lá, você dará xeques por trás e o rei branco não terá abrigo."
+      ]
+    }
+  },
+  "bots": {
+    "pip": {
+      "bio": "Acabou de aprender como o cavalo se move e adora usá-lo.",
+      "says": {
+        "greet": [
+          "Oi! Sabia que o cavalo pula em L? É a minha peça favorita!",
+          "Vamos jogar! Vou colocar meu cavalinho em jogo."
+        ],
+        "win": [
+          "GANHEI!! Vou contar pra minha mãe."
+        ],
+        "lose": [
+          "Ahhh... mais uma? Dessa vez eu ganho."
+        ]
+      }
+    },
+    "lola": {
+      "bio": "Coloca a dama em jogo cedo. Às vezes funciona.",
+      "says": {
+        "greet": [
+          "Já vou avisando: minha dama sai no segundo lance.",
+          "Oi! Se prepare, vou com tudo!"
+        ],
+        "win": [
+          "Eu avisei! A dama sempre vence."
+        ],
+        "lose": [
+          "Tá, tá... talvez eu tenha tirado a dama um pouquinho cedo demais."
+        ]
+      }
+    },
+    "teo": {
+      "bio": "Joga no clube do bairro aos sábados de manhã.",
+      "says": {
+        "greet": [
+          "Oi! Igualzinho ao clube, só que sem o café da máquina."
+        ]
+      }
+    },
+    "marga": {
+      "bio": "Gosta de posições fechadas e nunca tem pressa.",
+      "says": {
+        "greet": [
+          "Sente-se, meu bem. Sem pressa, aqui vamos devagar."
+        ],
+        "win": [
+          "Ah, desculpe, meu bem. A paciência é meu segredo."
+        ]
+      }
+    },
+    "ivan": {
+      "bio": "Atacante nato: se houver um sacrifício possível, vai tentar.",
+      "says": {
+        "greet": [
+          "Defender? Isso é pra quem não sabe atacar.",
+          "Hoje vou sacrificar alguma coisa. Só ainda não sei o quê."
+        ],
+        "win": [
+          "Sempre ao ataque! Viu como terminei a partida?"
+        ],
+        "lose": [
+          "O sacrifício era correto. Quase certeza."
+        ]
+      }
+    },
+    "noa": {
+      "bio": "Estuda aberturas todas as noites e as conhece muito bem.",
+      "says": {
+        "greet": [
+          "Ontem à noite revisei doze linhas. Me surpreenda."
+        ],
+        "lose": [
+          "Isso não estava nas minhas anotações. Vou anotar."
+        ]
+      }
+    },
+    "rafa": {
+      "bio": "Jogador de torneios com estilo sólido. Pune erros táticos.",
+      "says": {
+        "greet": [
+          "Boa sorte. Jogue com cuidado."
+        ]
+      }
+    },
+    "kira": {
+      "bio": "Rápida e precisa. Adora finais.",
+      "says": {
+        "greet": [
+          "Vamos trocar damas e nos encontrar no final."
+        ],
+        "win": [
+          "Os finais não perdoam."
+        ]
+      }
+    },
+    "oscar": {
+      "bio": "Especialista de clube com um repertório afiado.",
+      "says": {
+        "greet": [
+          "Siciliana, como sempre. Você escolhe como sofrer."
+        ]
+      }
+    },
+    "vera": {
+      "bio": "Candidata a mestre. Joga de forma posicional e não entrega nada de graça.",
+      "says": {
+        "greet": [
+          "Uma casa fraca é tudo de que preciso."
+        ]
+      }
+    },
+    "boris": {
+      "bio": "Mestre FIDE da velha guarda. Cálculo profundo.",
+      "says": {
+        "greet": [
+          "Na minha época não existiam motores de análise. Só café e cálculo."
+        ],
+        "win": [
+          "Hum. Jogou bem até o vigésimo lance."
+        ],
+        "lose": [
+          "Hum. Bom. Muito bom. Outra partida."
+        ]
+      }
+    },
+    "elena": {
+      "bio": "Grande mestre. Prepare-se para sofrer.",
+      "says": {
+        "greet": [
+          "Pode começar. Mostre o que sabe."
+        ],
+        "lose": [
+          "Impressionante. De verdade."
+        ]
+      }
+    },
+    "stockfish": {
+      "bio": "O motor de análise com força máxima. Ninguém o vence."
+    },
+    "sf-fading": {
+      "name": "Meltfish",
+      "bio": "Começa com 3200 de Elo e perde 50 pontos a cada lance."
+    },
+    "sf-rising": {
+      "name": "Growfish",
+      "bio": "Começa com 0 de Elo e ganha 50 pontos a cada lance, até 3200."
+    },
+    "sf-jealous": {
+      "name": "Envyfish",
+      "bio": "Perde 300 pontos de Elo toda vez que você faz o melhor lance."
+    },
+    "sf-kind": {
+      "name": "Pityfish",
+      "bio": "Perde 500 pontos de Elo toda vez que você faz o pior lance."
+    },
+    "sf-ticklish": {
+      "name": "Ticklefish",
+      "bio": "Perde 300 pontos de Elo toda vez que você dá xeque."
+    },
+    "drawfish": {
+      "name": "Drawfish",
+      "bio": "Sempre joga o lance mais próximo de 0,00 e aceita qualquer oferta de empate."
+    },
+    "checkfish": {
+      "name": "Checkfish",
+      "bio": "Se puder dar xeque, dá xeque. Caso contrário, faz o melhor lance."
+    },
+    "sf-glutton": {
+      "name": "Greedfish",
+      "bio": "Se puder capturar, captura: sempre a peça mais valiosa."
+    },
+    "sf-clumsy": {
+      "name": "Oopsfish",
+      "bio": "Joga com força máxima, mas cada lance tem 5% de chance de ser o pior possível."
+    },
+    "sf-indecisive": {
+      "name": "Dicefish",
+      "bio": "Escolhe aleatoriamente um dos seus três melhores lances."
+    },
+    "sf-halfhearted": {
+      "name": "Coinfish",
+      "bio": "Faz seu melhor lance na metade das vezes, o segundo melhor em um quarto das vezes, e assim por diante."
+    },
+    "sf-rollercoaster": {
+      "name": "Yoyofish",
+      "bio": "Alterna entre 3200 e 250 de Elo a cada captura, de qualquer um dos lados."
+    },
+    "sf-mirror": {
+      "name": "Copyfish",
+      "bio": "Copia a qualidade do seu último lance: se você cometer um erro grave, ele também comete; se jogar bem, ele também joga."
+    },
+    "sf-queenless": {
+      "name": "Oddsfish",
+      "bio": "Stockfish com força máxima, mas começa sem a dama. Você joga com as brancas."
+    },
+    "sf-symmetry": {
+      "name": "Mirrorfish",
+      "bio": "Espelha seus lances enquanto forem legais. Quando não consegue, pensa por conta própria com 1800 de Elo. Você joga com as brancas."
+    },
+    "sf-panic": {
+      "name": "Panicfish",
+      "bio": "Joga com 3200 de Elo quando tem todo o tempo disponível e joga pior à medida que o tempo acaba. Sempre com relógio: 5 minutos, a menos que você escolha outro tempo."
+    },
+    "sf-grudge": {
+      "name": "Grudgefish",
+      "bio": "Capture uma das peças dele e ele irá atrás das suas peças do mesmo tipo, desde que isso não lhe custe muito."
+    }
+  },
+  "chat": {
+    "kid": {
+      "greet": [
+        "Oi! Vamos jogar?"
+      ],
+      "capture": [
+        "Oba! Essa fica comigo.",
+        "Te peguei!"
+      ],
+      "lostPiece": [
+        "Ei! Essa era minha!",
+        "Ops... não tinha visto."
+      ],
+      "check": [
+        "Xeque! Xeque! Xeque!"
+      ],
+      "blunder": [
+        "Ué, era isso mesmo que você queria fazer?"
+      ],
+      "win": [
+        "Ganhei, ganhei!"
+      ],
+      "lose": [
+        "Ahhh, de novo..."
+      ],
+      "draw": [
+        "Empate? Bate aqui!"
+      ]
+    },
+    "bold": {
+      "greet": [
+        "Que comece a batalha!"
+      ],
+      "capture": [
+        "Mais material pra panela!",
+        "Valeu pelo presente."
+      ],
+      "lostPiece": [
+        "Bah, foi um sacrifício. Obviamente.",
+        "Calculado. Mais ou menos."
+      ],
+      "check": [
+        "Xeque! Tá sentindo a pressão?",
+        "Pra cima do rei!"
+      ],
+      "blunder": [
+        "Ha! Até eu vi essa."
+      ],
+      "win": [
+        "Vitória! É assim que se ataca."
+      ],
+      "lose": [
+        "Exagerei na coragem. Revanche."
+      ],
+      "draw": [
+        "Empate? Que tédio... mas tudo bem."
+      ]
+    },
+    "friendly": {
+      "greet": [
+        "Que vença o melhor!"
+      ],
+      "capture": [
+        "Desculpe, não resisti."
+      ],
+      "lostPiece": [
+        "Boa visão!",
+        "Nossa, bom lance."
+      ],
+      "check": [
+        "Xeque, cuidado com seu rei!"
+      ],
+      "blunder": [
+        "Hum, quer pensar nisso de novo?"
+      ],
+      "win": [
+        "Boa partida! Você quase me venceu."
+      ],
+      "lose": [
+        "Parabéns! Você jogou muito bem."
+      ],
+      "draw": [
+        "Um empate justo. Boa partida!"
+      ]
+    },
+    "calm": {
+      "greet": [
+        "Calma. O xadrez nunca tem pressa."
+      ],
+      "capture": [
+        "Obrigado.",
+        "Agora isso é meu."
+      ],
+      "lostPiece": [
+        "Muito bem. Muito bem mesmo."
+      ],
+      "check": [
+        "Xeque, com calma."
+      ],
+      "blunder": [
+        "Devagar. Observe bem o tabuleiro."
+      ],
+      "win": [
+        "De passo em passo se vai longe."
+      ],
+      "lose": [
+        "Muito bem jogado. Eu mereci."
+      ],
+      "draw": [
+        "Um empate equilibrado."
+      ]
+    },
+    "studious": {
+      "greet": [
+        "Vamos ver qual abertura você escolhe."
+      ],
+      "capture": [
+        "Segundo minhas anotações, isso estava de graça."
+      ],
+      "lostPiece": [
+        "Interessante. Não tinha me preparado para isso."
+      ],
+      "check": [
+        "Xeque. Teoria pura."
+      ],
+      "blunder": [
+        "Essa foi uma imprecisão de manual."
+      ],
+      "win": [
+        "A preparação sempre compensa."
+      ],
+      "lose": [
+        "Preciso revisar essa linha."
+      ],
+      "draw": [
+        "Um empate teórico, como esperado."
+      ]
+    },
+    "serious": {
+      "greet": [
+        "Vamos começar."
+      ],
+      "capture": [
+        "Erro punido."
+      ],
+      "lostPiece": [
+        "Bem jogado."
+      ],
+      "check": [
+        "Xeque."
+      ],
+      "blunder": [
+        "Isso vai custar caro."
+      ],
+      "win": [
+        "Boa partida."
+      ],
+      "lose": [
+        "Merecido. Parabéns."
+      ],
+      "draw": [
+        "Empate. Justo."
+      ]
+    },
+    "cool": {
+      "greet": [
+        "Vamos ver o que você sabe."
+      ],
+      "capture": [
+        "Valeu.",
+        "Fácil demais."
+      ],
+      "lostPiece": [
+        "Hum. Nada mal."
+      ],
+      "check": [
+        "Xeque.",
+        "Viu essa chegando?"
+      ],
+      "blunder": [
+        "Isso foi um presente."
+      ],
+      "win": [
+        "GG."
+      ],
+      "lose": [
+        "Bem jogado. Sério."
+      ],
+      "draw": [
+        "Empate. Até mais."
+      ]
+    },
+    "old": {
+      "greet": [
+        "Ah, a juventude. Vamos ver."
+      ],
+      "capture": [
+        "Hum. De graça.",
+        "Na minha época, não se entregava isso de graça."
+      ],
+      "lostPiece": [
+        "Hum. Boa visão, jovem."
+      ],
+      "check": [
+        "Xeque. Olhe com atenção."
+      ],
+      "blunder": [
+        "Hum. Isso nenhum livro ensina."
+      ],
+      "win": [
+        "A experiência conta."
+      ],
+      "lose": [
+        "Hum. Você me faz sentir jovem de novo."
+      ],
+      "draw": [
+        "Um empate. Como nos velhos tempos."
+      ]
+    },
+    "gm": {
+      "greet": [
+        "Jogue o seu melhor xadrez."
+      ],
+      "capture": [
+        "Obrigado."
+      ],
+      "lostPiece": [
+        "Lance preciso."
+      ],
+      "check": [
+        "Xeque."
+      ],
+      "blunder": [
+        "Isso não tem mais conserto."
+      ],
+      "win": [
+        "Boa partida. Continue treinando."
+      ],
+      "lose": [
+        "Excelente. Você me superou."
+      ],
+      "draw": [
+        "Um empate merecido."
+      ]
+    },
+    "machine": {
+      "greet": [
+        "Busca iniciada. Profundidade: suficiente."
+      ],
+      "capture": [
+        "Material +1. Avaliação atualizada."
+      ],
+      "lostPiece": [
+        "Sacrifício calculado há 23 lances."
+      ],
+      "check": [
+        "Xeque. Mate a caminho."
+      ],
+      "blunder": [
+        "Erro detectado. Avaliação: −4,2."
+      ],
+      "win": [
+        "Resultado conforme previsto. Processo encerrado."
+      ],
+      "lose": [
+        "ERRO: resultado impossível."
+      ],
+      "draw": [
+        "Empate. Incomum."
+      ]
+    }
+  }
+}

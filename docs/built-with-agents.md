@@ -17,7 +17,7 @@ Counted on `main` at v0.9.1 (16 November 2026).
 | Releases | 16 |
 | Application code | about 19,100 lines of TypeScript |
 | Tests | about 3,000 lines in 42 unit test files, plus 17 Playwright end-to-end tests |
-| Interface languages | 7 |
+| Interface languages | 9 |
 
 ## The loop for one change
 
