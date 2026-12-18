@@ -22,8 +22,9 @@ export type SoundKind =
   | 'wrong'
   | 'start'
   | 'lowtime'
+  | 'coin'
 
-const KINDS: SoundKind[] = ['move', 'capture', 'check', 'castle', 'promote', 'end', 'win', 'lose', 'draw', 'correct', 'wrong', 'start', 'lowtime']
+const KINDS: SoundKind[] = ['move', 'capture', 'check', 'castle', 'promote', 'end', 'win', 'lose', 'draw', 'correct', 'wrong', 'start', 'lowtime', 'coin']
 
 /**
  * WebKit (Safari and every iOS browser, Chrome included) hangs its whole web process inside

@@ -1,6 +1,7 @@
 import { kvGet, kvSet } from '../db/db'
 import { unlock } from './achievements/achievements'
 import { backupXp, readProgressBackup } from '../sync/progressBackup'
+import { play } from '../chess/sounds'
 
 /**
  * Persistent XP across sessions: the gamification backbone. Levels grow on a square-root curve —
@@ -16,6 +17,8 @@ export async function xpTotal(): Promise<number> {
 }
 
 export async function xpAdd(amount: number): Promise<number> {
+  // the coin lands as the award lands: every XP gain, anywhere, pays out with the same sound
+  if (amount > 0) play('coin')
   const before = await xpTotal()
   const next = before + amount
   await kvSet(KEY, next)

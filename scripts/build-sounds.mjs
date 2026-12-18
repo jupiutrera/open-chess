@@ -2,6 +2,8 @@
 // - wood: recorded wooden pieces from pychess (GPL-3.0), converted to mp3 and
 //   peak-normalised with ffmpeg, which must be on PATH.
 // - sfx, piano, nes, futuristic: Lichess sets by Enigmahack (AGPL-3.0+).
+// - coin (every set): scripts/coin-source.wav — StarNinjas' CC0 coin recordings
+//   (OpenGameArt) layered under a synthesized air whoosh; converted per set below.
 // Run with `npm run data:sounds`.
 import { mkdirSync, writeFileSync, existsSync, rmSync } from 'node:fs'
 import { execFileSync, spawnSync } from 'node:child_process'
@@ -78,4 +80,13 @@ for (const kind of KINDS) {
   execFileSync('ffmpeg', ['-y', '-hide_banner', '-loglevel', 'error', '-i', wav, '-af', `volume=${-3 - peak}dB`, '-ac', '1', '-ar', '44100', '-b:a', '128k', file])
 }
 rmSync(tmp, { recursive: true, force: true })
+
+// a coin clinks the same in any set: convert the canonical recording into each one
+for (const set of ['sfx', 'piano', 'nes', 'futuristic', 'wood']) {
+  const file = `public/sounds/${set}/coin.mp3`
+  if (existsSync(file)) continue
+  const probe = spawnSync('ffmpeg', ['-hide_banner', '-i', 'scripts/coin-source.wav', '-af', 'volumedetect', '-f', 'null', '-'], { encoding: 'utf8' }).stderr
+  const peak = Number(/max_volume: (-?[\d.]+) dB/.exec(probe)?.[1] ?? 0)
+  execFileSync('ffmpeg', ['-y', '-hide_banner', '-loglevel', 'error', '-i', 'scripts/coin-source.wav', '-af', `volume=${-3 - peak}dB`, '-ac', '1', '-ar', '44100', '-b:a', '128k', file])
+}
 console.log('sounds written to public/sounds')

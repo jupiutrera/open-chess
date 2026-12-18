@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { ArrowCounterClockwise, ArrowRight, CaretRight, Eye, EyeSlash, Fire, GraduationCap, Hash, Lightbulb, MagnifyingGlass, Lightning } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
+import { CoinDrop } from '../../ui/kit'
 import { uciArrow } from '../../board/shapes'
 import { puzzleStartFen, type Puzzle } from './puzzlesData'
 import type { PuzzleGain, PuzzleState } from './usePuzzle'
@@ -148,7 +149,11 @@ export function XpGainChip({ gain }: { gain: PuzzleGain | null }) {
   if (!gain) return null
   return (
     <p className="pop flex items-center gap-1.5 text-sm font-extrabold text-accent" data-testid="xp-gain">
-      <Lightning size={16} weight="fill" /> {t('puzzles.xpGain', { amount: gain.amount })}
+      <span className="relative inline-flex">
+        <Lightning size={16} weight="fill" />
+        <CoinDrop />
+      </span>{' '}
+      {t('puzzles.xpGain', { amount: gain.amount })}
       {gain.mult > 1 && (
         <span className="font-bold text-fg-2">
           · {t('puzzles.speedBonus', { mult: new Intl.NumberFormat(i18n.language, { maximumFractionDigits: 1 }).format(gain.mult) })}

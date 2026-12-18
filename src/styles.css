@@ -879,6 +879,32 @@ cg-board square.mark-weak {
   }
 }
 
+/* a gold coin drops onto its parent and vanishes on landing — timed to the coin sound's clink */
+@keyframes coin-drop {
+  0% { transform: translateY(-58px) scale(0.7) rotate(-24deg); opacity: 0; }
+  14% { opacity: 1; }
+  72% { transform: translateY(-3px) scale(1) rotate(6deg); opacity: 1; }
+  80% { transform: translateY(1px) scale(1.18, 0.78) rotate(6deg); }
+  90% { transform: translateY(0) rotate(6deg); }
+  100% { transform: translateY(0) rotate(6deg); opacity: 0; }
+}
+.coin-drop {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 22px;
+  height: 22px;
+  margin: -11px 0 0 -11px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 35% 30%, #ffe9a8, #f6c453 55%, #c98a1b 100%);
+  box-shadow: inset 0 0 0 2px rgba(146, 90, 8, 0.55), inset 0 -3px 5px rgba(120, 70, 0, 0.45), 0 2px 6px rgba(0, 0, 0, 0.35);
+  animation: coin-drop 700ms cubic-bezier(0.55, 0.06, 0.68, 0.4) both;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .coin-drop { display: none; }
+}
+
 /* the achievement card drops in from above with an overshoot — the Dr. Wolf celebration feel */
 @keyframes achievement-in {
   0% { transform: translateY(-120%); opacity: 0; }

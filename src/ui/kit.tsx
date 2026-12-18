@@ -195,6 +195,14 @@ export function ProgressBar({ value, max = 1, label, className = '' }: { value: 
   )
 }
 
+/**
+ * A gold coin that drops onto its (relative) parent and vanishes on landing. Mount it at the
+ * moment XP is awarded, alongside play('coin') — the sound's clink is timed to the landing.
+ */
+export function CoinDrop() {
+  return <span className="coin-drop" aria-hidden="true" />
+}
+
 export function Segmented<T extends string | number>({
   value,
   options,
