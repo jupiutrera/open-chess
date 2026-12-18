@@ -6,6 +6,7 @@ import type { Key } from '@lichess-org/chessground/types'
 import { Fire, Lightning, Star } from '@phosphor-icons/react'
 import { kvGet, kvSet } from '../../db/db'
 import { xpAdd } from '../xp'
+import { play } from '../../chess/sounds'
 import { unlock } from '../achievements/achievements'
 import { BoardLayout } from '../../board/BoardLayout'
 import { SPRINT_LEVELS, dayStreak as dayStreakCalc, levelMastered, nextLevel } from './arcade'
@@ -128,6 +129,7 @@ export default function SquareSprint({ tabs }: { tabs?: ReactNode }) {
     const { score: final, maxStreak: ms, misses: miss } = endStats.current
     setPhase('done')
     // xp pays for volume plus a streak bonus — streaks are the skill compounding
+    if (final + ms > 0) play('coin')
     void xpAdd(final + ms)
     void unlock('gym-first-round')
     if (final >= 8 && miss === 0) void unlock('gym-perfect-run')

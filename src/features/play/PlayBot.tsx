@@ -186,6 +186,8 @@ function PlayBotGame({ bot }: { bot: Bot }) {
       const plies = game.chess.history().length
       const gained = outcome === 'win' ? XP_WIN : outcome === 'draw' ? XP_DRAW : XP_LOSS
       if (plies >= 10 && !forkOf) {
+        // end of the game, end of the session: the coin lands with the XP toast
+        if (gained > 0) play('coin')
         void xpAdd(gained).then((total) => {
           toast(
             levelOf(total) > levelOf(total - gained)

@@ -8,6 +8,7 @@ import { Fire, Lightning, Star } from '@phosphor-icons/react'
 import { kvGet, kvSet } from '../../db/db'
 import { deal, type Book, type Deal } from './deals'
 import { xpAdd } from '../xp'
+import { play } from '../../chess/sounds'
 import { unlock } from '../achievements/achievements'
 import { BoardLayout } from '../../board/BoardLayout'
 import { NOTATION_LEVELS, levelMastered, nextLevel, dayStreak as dayStreakCalc } from './arcade'
@@ -149,6 +150,7 @@ export default function NotationPlayer({ tabs }: { tabs?: ReactNode }) {
   const finishRound = useCallback(() => {
     const { score: final, maxStreak: ms, misses: miss } = endStats.current
     setPhase('done')
+    if (final + ms > 0) play('coin')
     void xpAdd((final + ms) * 2) // reading algebra is the heavier lift — it pays double
     void unlock('gym-first-round')
     if (final >= 8 && miss === 0) void unlock('gym-perfect-run')

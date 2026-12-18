@@ -177,6 +177,8 @@ export function usePuzzle(puzzle: PuzzleLine | null, opts: PuzzleOptions = {}) {
     const { amount, mult } = puzzleSolveXp(Date.now() - startedAtRef.current, clean, completed, ratingRef.current)
     if (amount > 0) {
       setGain({ amount, mult })
+      // the payout moment: the coin lands with the gain chip, not on the solving move itself
+      play('coin')
       void xpAdd(amount)
     }
   }, [])
