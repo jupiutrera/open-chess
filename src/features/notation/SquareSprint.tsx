@@ -6,7 +6,7 @@ import type { Key } from '@lichess-org/chessground/types'
 import { Fire, Lightning, Star } from '@phosphor-icons/react'
 import { kvGet, kvSet } from '../../db/db'
 import { xpAdd } from '../xp'
-import { play } from '../../chess/sounds'
+import { CoinDrop } from '../../ui/kit'
 import { unlock } from '../achievements/achievements'
 import { BoardLayout } from '../../board/BoardLayout'
 import { SPRINT_LEVELS, dayStreak as dayStreakCalc, levelMastered, nextLevel } from './arcade'
@@ -129,7 +129,6 @@ export default function SquareSprint({ tabs }: { tabs?: ReactNode }) {
     const { score: final, maxStreak: ms, misses: miss } = endStats.current
     setPhase('done')
     // xp pays for volume plus a streak bonus — streaks are the skill compounding
-    if (final + ms > 0) play('coin')
     void xpAdd(final + ms)
     void unlock('gym-first-round')
     if (final >= 8 && miss === 0) void unlock('gym-perfect-run')
@@ -226,6 +225,18 @@ export default function SquareSprint({ tabs }: { tabs?: ReactNode }) {
           {phase === 'done' && (
             <>
               <p className="pop text-4xl font-black text-accent">{t('notation.sprint.score', { count: score })}</p>
+              {score + maxStreak > 0 && (
+                <p className="xp-land pop flex items-center gap-1.5 text-base font-extrabold text-accent" data-testid="xp-gain">
+                  <span className="relative inline-flex">
+                    <Lightning size={17} weight="fill" />
+                    <CoinDrop />
+                    <span className="xp-float" aria-hidden="true">
+                      +{score + maxStreak}
+                    </span>
+                  </span>{' '}
+                  {t('play.xpGain', { xp: score + maxStreak })}
+                </p>
+              )}
               {maxStreak >= 3 && (
                 <p className="pop flex items-center gap-1 text-lg font-extrabold text-warn">
                   <Fire size={20} weight="fill" />

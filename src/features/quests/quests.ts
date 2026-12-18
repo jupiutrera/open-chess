@@ -1,7 +1,7 @@
 import { kvGet, kvSet } from '../../db/db'
 import { mulberry32 } from '../endgames/generate'
 import { xpAdd } from '../xp'
-import { play } from '../../chess/sounds'
+
 
 /**
  * Daily quests: three small missions a day, picked deterministically from the date so every
@@ -94,7 +94,6 @@ async function claimOnce(dayKey: string, progress: readonly QuestProgress[]): Pr
   // but a reload can never pay the same quest twice
   await kvSet(CLAIMS_KEY, { ...claims, [dayKey]: [...claimed, ...fresh.map((p) => p.def.id)] })
   const reward = fresh.reduce((sum, p) => sum + p.def.reward, 0)
-  if (reward > 0) play('coin')
   await xpAdd(reward)
   return fresh.map((p) => p.def)
 }

@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next'
 import { Book, Brain, CaretDown, CaretLeft, Fire, Lightning, Repeat, Trophy } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
-import { Panel } from '../../ui/kit'
+import { CoinDrop, Panel } from '../../ui/kit'
 import { useDrill } from './useDrill'
 import { whyMove, whyText } from './whyMove'
 import { levelProgress } from '../xp'
@@ -43,6 +43,7 @@ function XpPops({ pops }: { pops: { id: number; amount: number }[] }) {
       {pops.map((p) => (
         <span key={p.id} className="xp-pop absolute -top-1 left-0 text-sm font-extrabold text-accent">
           +{p.amount}
+          <CoinDrop silent />
         </span>
       ))}
     </span>

@@ -199,11 +199,13 @@ export function ProgressBar({ value, max = 1, label, className = '' }: { value: 
 /**
  * A gold coin that drops onto its (relative) parent and vanishes on landing, playing the coin
  * sound as it falls so the clink lands with the coin. Mount it at the moment XP is awarded.
+ * `silent` for mid-session awards (drill reps): the landing shows, the payout sound stays
+ * reserved for session ends.
  */
-export function CoinDrop() {
+export function CoinDrop({ silent = false }: { silent?: boolean }) {
   useEffect(() => {
-    play('coin')
-  }, [])
+    if (!silent) play('coin')
+  }, [silent])
   return <span className="coin-drop" aria-hidden="true" />
 }
 

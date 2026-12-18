@@ -6,7 +6,7 @@ import { useTranslation } from 'react-i18next'
 import { Crown, Fire, Lightning, Lightbulb, ArrowCounterClockwise, ArrowLeft, ArrowUUpLeft, ArrowUUpRight, Repeat, GraduationCap, CaretRight, X } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
-import { Panel } from '../../ui/kit'
+import { CoinDrop, Panel } from '../../ui/kit'
 import { NotFound } from '../../ui/NotFound'
 import { ActionGrid } from '../puzzles/PuzzleBoard'
 import { uciArrow } from '../../board/shapes'
@@ -27,6 +27,7 @@ function XpPops({ pops }: { pops: XpPop[] }) {
       {pops.map((p) => (
         <span key={p.id} className="xp-pop absolute -top-1 left-0 text-sm font-extrabold text-accent">
           +{p.amount}
+          <CoinDrop silent />
         </span>
       ))}
     </span>

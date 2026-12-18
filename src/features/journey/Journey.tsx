@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next'
 import type { TFunction } from 'i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { BookOpen, CalendarCheck, CaretRight, ClockCounterClockwise, Crosshair, Crown, Eye, Fire, GraduationCap, Horse, Lightning, PuzzlePiece, Rocket, Sword, Target } from '@phosphor-icons/react'
-import { PageHeader, Panel, ProgressBar, SkeletonText, useNow } from '../../ui/kit'
+import { CoinDrop, PageHeader, Panel, ProgressBar, SkeletonText, useNow } from '../../ui/kit'
 import { db, kvGet, kvSet } from '../../db/db'
 import { useSettings } from '../../settings'
 import { localDay } from '../../i18n/format'
@@ -225,6 +225,25 @@ export default function Journey() {
     void claimCompletedQuests(dayKey, questProg)
   }, [state, dayKey, questProg])
 
+  // quests claimed while watching pay out visibly: the coin drops on the reward label as it flips
+  const [freshClaims, setFreshClaims] = useState<readonly string[]>([])
+  const prevClaims = useRef<Set<string> | null>(null)
+  useEffect(() => {
+    if (!state) return
+    const today = state.questClaims[dayKey] ?? []
+    if (prevClaims.current === null) {
+      prevClaims.current = new Set(today)
+      return
+    }
+    const fresh = today.filter((id) => !prevClaims.current!.has(id))
+    prevClaims.current = new Set(today)
+    if (fresh.length) {
+      setFreshClaims(fresh)
+      const timer = window.setTimeout(() => setFreshClaims([]), 1600)
+      return () => window.clearTimeout(timer)
+    }
+  }, [state, dayKey])
+
   return (
     <div className="mx-auto max-w-3xl pb-8">
       <PageHeader
@@ -374,8 +393,16 @@ export default function Journey() {
                         <span className="block text-sm font-bold text-fg-2">
                           {Math.min(p.have, p.def.need)}/{p.def.need}
                         </span>
-                        <span className={`block text-xs font-bold ${claimed ? 'text-[var(--accent-mark,var(--win-text))]' : 'text-fg-3'}`}>
+                        <span className={`relative block text-xs font-bold ${freshClaims.includes(p.def.id) ? 'xp-land ' : ''}${claimed ? 'text-[var(--accent-mark,var(--win-text))]' : 'text-fg-3'}`}>
                           {claimed ? t('quests.claimed') : t('quests.reward', { xp: p.def.reward })}
+                          {freshClaims.includes(p.def.id) && (
+                            <>
+                              <CoinDrop />
+                              <span className="xp-float" aria-hidden="true">
+                                +{p.def.reward}
+                              </span>
+                            </>
+                          )}
                         </span>
                       </span>
                     </div>
