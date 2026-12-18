@@ -31,6 +31,8 @@ describe('explainBrilliant', () => {
     expect(detail?.sacrifice).toEqual({ piece: 'n', square: 'f7', captured: 'p', netLoss: 2 })
     expect(detail?.kingCoverStripped).toBe(true)
     expect(detail?.main?.text).toBe('1… Kxf7 2. Qf3+ Ke6')
+    // per-ply labels drive the clickable line in the panel: first ply and white moves carry the number
+    expect(detail?.main?.plies.map((p) => p.label)).toEqual(['1…', '2.', ''])
     expect(detail?.followUps).toEqual([{ san: 'Qf3+', motif: { key: 'check' } }])
     // the runner-up defence declines the gift with a different first reply
     expect(detail?.alt?.plies[0].san).toBe('Kf8')

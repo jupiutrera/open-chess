@@ -181,6 +181,8 @@ export type BrilliantMotif =
 /** One annotated ply of a line that could follow a brilliant move. */
 export interface BrilliantPly {
   san: string
+  /** move-number label to print before this ply ("1…", "2."), or '' when the number carries over */
+  label: string
   byMover: boolean
   motifs: BrilliantMotif[]
 }
@@ -234,14 +236,11 @@ function annotateBrilliantLine(fenAfter: string, line: PvLine, mover: 'w' | 'b')
         if (c.inCheck()) motifs.push({ key: 'check' })
       }
     }
-    plies.push({ san: m.san, byMover, motifs })
+    const rawLabel = moveNumberLabel(plies.length + 1, fenAfter)
+    const label = plies.length === 0 || rawLabel.endsWith('.') ? rawLabel : ''
+    plies.push({ san: m.san, label, byMover, motifs })
   }
-  const text = plies
-    .map((p, i) => {
-      const label = moveNumberLabel(i + 1, fenAfter)
-      return i === 0 || label.endsWith('.') ? `${label} ${p.san}` : p.san
-    })
-    .join(' ')
+  const text = plies.map((p) => (p.label ? `${p.label} ${p.san}` : p.san)).join(' ')
   return { plies, text, score: line.score }
 }
 

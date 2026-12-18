@@ -292,6 +292,15 @@ export default function Review() {
     }
     dispatch({ type: 'step', step: next })
   }
+  // jump straight to a ply of a stored line (the brilliant panel's clickable SANs): pick it if needed, then play out to there
+  const jumpToLinePly = (index: number, ply: number) => {
+    const line = positionLines?.[index]
+    if (!line) return
+    if (lineArrow !== index) dispatch({ type: 'pick', index })
+    dispatch({ type: 'step', step: ply })
+    const m = playLine(parsed.fens[at], line.pv, ply).last
+    if (m) playMoveSound(m)
+  }
   lineKeys.current = pickedLine
     ? (p) => {
         // ← → step the line (also at the game's ends, where the target ply is clamped); ← from its start leaves it
@@ -533,6 +542,10 @@ export default function Review() {
                 move={current}
                 why={why}
                 brilliant={brilliant}
+                linePicked={lineArrow}
+                lineStep={lineStep}
+                onLinePly={jumpToLinePly}
+                onLineStep={stepLine}
                 retry={retry}
                 variation={!!variation && !retry}
                 onBest={showBest}
