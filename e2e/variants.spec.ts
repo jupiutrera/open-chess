@@ -83,6 +83,13 @@ test('a variant game against a bot has the evaluation bar and move feedback', as
   if ((await evalSwitch.getAttribute('aria-checked')) !== 'true') await evalSwitch.click()
   const feedback = sheet.locator('label', { hasText: 'Move feedback' }).getByRole('switch')
   if ((await feedback.getAttribute('aria-checked')) !== 'true') await feedback.click()
+  // Sound is the Settings toggle, not a help: the variant hide list must not drop it
+  const soundSwitch = sheet.locator('label', { hasText: 'Sound' }).getByRole('switch')
+  await expect(soundSwitch).toHaveAttribute('aria-checked', 'true')
+  await soundSwitch.click()
+  await expect(soundSwitch).toHaveAttribute('aria-checked', 'false')
+  await soundSwitch.click()
+  await expect(soundSwitch).toHaveAttribute('aria-checked', 'true')
   await page.keyboard.press('Escape')
 
   await expect(page.getByRole('meter', { name: /Evaluation/ }).first()).toBeVisible()

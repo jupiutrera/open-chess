@@ -6,7 +6,8 @@ const KEYS: (keyof AssistSettings)[] = ['eval', 'threats', 'suggest', 'feedback'
 
 /**
  * The five in-game helps, stored in settings so they carry over between games. A mode that
- * can't give some of them (the variants) leaves those out.
+ * can't give some of them (the variants) leaves those out. Sound heads the list: the same
+ * persisted toggle as Settings, so muting here silences the board everywhere.
  */
 export function AssistToggles({ hide = [] }: { hide?: (keyof AssistSettings)[] }) {
   const { t } = useTranslation()
@@ -15,9 +16,11 @@ export function AssistToggles({ hide = [] }: { hide?: (keyof AssistSettings)[] }
   const coach = useSettings((s) => s.coach)
   const voice = useSettings((s) => s.coachVoice)
   const sparring = useSettings((s) => s.sparring)
+  const sound = useSettings((s) => s.sound)
   const setVoice = (v: boolean) => set({ coachVoice: v })
   return (
     <div className="divide-y divide-line">
+      <Toggle checked={sound} onChange={(v) => set({ sound: v })} label={t('settings.sound')} />
       <div className="py-3">
         <div className="mb-1.5 text-sm font-bold">{t('play.coachOpt.title')}</div>
         <Segmented
