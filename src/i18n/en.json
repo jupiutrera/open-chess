@@ -321,6 +321,24 @@
         "plain": "{{san}} was the better move here."
       }
     },
+    "brilliant": {
+      "title": "Why this is brilliant",
+      "sacrificeCapture": "You give up {{piece}} for {{captured}} — about {{pawns}} pawns of material — yet the position stays excellent: the sacrifice buys more than it costs.",
+      "sacrificePlain": "You give up {{piece}} — about {{pawns}} pawns of material — yet the position stays excellent: the sacrifice buys more than it costs.",
+      "kingCover": "It strips a pawn from in front of the enemy king, so the king stands exposed to everything coming next.",
+      "mateThreat_one": "The engine already sees mate in {{count}} for you from here.",
+      "mateThreat_other": "The engine already sees mate in {{count}} for you from here.",
+      "mainLine": "Main line:",
+      "altLine": "If instead {{reply}}:",
+      "motif": {
+        "mate": "{{san}} is checkmate.",
+        "fork": "{{san}} is a fork, hitting {{targets}} at once.",
+        "pin": "{{san}} pins {{pinned}} to {{behind}}.",
+        "discovered": "{{san}} opens the line for {{sniper}} against {{target}}.",
+        "sacrifice": "{{san}} offers {{piece}} up again — another sacrifice, in the same spirit.",
+        "check": "{{san}} comes with check, so the opponent has to answer it instead of consolidating the material just won."
+      }
+    },
     "pieceOn": {
       "p": "the pawn on {{square}}",
       "n": "the knight on {{square}}",

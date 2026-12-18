@@ -321,6 +321,24 @@
         "plain": "Burada daha iyi hamle {{san}} idi."
       }
     },
+    "brilliant": {
+      "title": "Neden dâhice",
+      "sacrificeCapture": "{{piece}} taşını {{captured}} için veriyorsunuz — malzeme olarak yaklaşık {{pawns}} piyon — ama konum hâlâ mükemmel: bu feda, kaybettiğinden fazlasını satın alıyor.",
+      "sacrificePlain": "{{piece}} taşını veriyorsunuz — malzeme olarak yaklaşık {{pawns}} piyon — ama konum hâlâ mükemmel: bu feda, kaybettiğinden fazlasını satın alıyor.",
+      "kingCover": "Rakip kralın önündeki bir piyonu söküyor; kral artık sonra gelecek her şeye açık.",
+      "mateThreat_one": "Motor buradan itibaren {{count}} hamlede sizin için mat görüyor.",
+      "mateThreat_other": "Motor buradan itibaren {{count}} hamlede sizin için mat görüyor.",
+      "mainLine": "Ana hat:",
+      "altLine": "Bunun yerine {{reply}} ise:",
+      "motif": {
+        "mate": "{{san}} mat.",
+        "fork": "{{san}} bir çatal; aynı anda {{targets}} vuruyor.",
+        "pin": "{{san}}, {{pinned}} taşını {{behind}} taşına mıhlıyor.",
+        "discovered": "{{san}}, {{sniper}} taşının hattını {{target}} üzerine açıyor.",
+        "sacrifice": "{{san}}, {{piece}} taşını yeniden sunuyor — aynı ruhla bir başka feda.",
+        "check": "{{san}} şah çekiyor; rakip, kazandığı malzemeyi sağlamlaştırmak yerine yanıt vermek zorunda."
+      }
+    },
     "pieceOn": {
       "p": "{{square}} karesindeki piyon",
       "n": "{{square}} karesindeki at",

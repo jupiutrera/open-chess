@@ -321,6 +321,24 @@
         "plain": "{{san}} era la mossa migliore qui."
       }
     },
+    "brilliant": {
+      "title": "Perché è brillante",
+      "sacrificeCapture": "Sacrifichi {{piece}} per {{captured}} — circa {{pawns}} pedoni di materiale — e la posizione resta eccellente: il sacrificio compra più di quanto costi.",
+      "sacrificePlain": "Sacrifichi {{piece}} — circa {{pawns}} pedoni di materiale — e la posizione resta eccellente: il sacrificio compra più di quanto costi.",
+      "kingCover": "Toglie un pedone davanti al re avversario: il re resta esposto a tutto ciò che segue.",
+      "mateThreat_one": "Il motore vede già matto in {{count}} per te da qui.",
+      "mateThreat_other": "Il motore vede già matto in {{count}} per te da qui.",
+      "mainLine": "Linea principale:",
+      "altLine": "Se invece {{reply}}:",
+      "motif": {
+        "mate": "{{san}} è matto.",
+        "fork": "{{san}} è una forchetta che colpisce insieme {{targets}}.",
+        "pin": "{{san}} inchioda {{pinned}} a {{behind}}.",
+        "discovered": "{{san}} apre la linea di {{sniper}} contro {{target}}.",
+        "sacrifice": "{{san}} offre di nuovo {{piece}}: un altro sacrificio, nello stesso spirito.",
+        "check": "{{san}} è scacco, quindi l'avversario deve rispondere invece di consolidare il materiale appena vinto."
+      }
+    },
     "pieceOn": {
       "p": "il pedone in {{square}}",
       "n": "il cavallo in {{square}}",

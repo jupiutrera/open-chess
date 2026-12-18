@@ -321,6 +321,24 @@
         "plain": "Lepszym ruchem było tu {{san}}."
       }
     },
+    "brilliant": {
+      "title": "Dlaczego to błyskotliwy ruch",
+      "sacrificeCapture": "Oddajesz {{piece}} za {{captured}} — około {{pawns}} pionów materiału — a pozycja wciąż jest doskonała: poświęcenie kupuje więcej, niż kosztuje.",
+      "sacrificePlain": "Oddajesz {{piece}} — około {{pawns}} pionów materiału — a pozycja wciąż jest doskonała: poświęcenie kupuje więcej, niż kosztuje.",
+      "kingCover": "Zdejmuje pionka sprzed króla przeciwnika, więc król jest odsłonięty na wszystko, co nastąpi.",
+      "mateThreat_one": "Silnik już widzi mata w {{count}} ruchu dla Ciebie.",
+      "mateThreat_other": "Silnik już widzi mata w {{count}} ruchach dla Ciebie.",
+      "mainLine": "Linia główna:",
+      "altLine": "Jeśli zamiast tego {{reply}}:",
+      "motif": {
+        "mate": "{{san}} to mat.",
+        "fork": "{{san}} to widełki, które atakują jednocześnie {{targets}}.",
+        "pin": "{{san}} przypina {{pinned}} do {{behind}}.",
+        "discovered": "{{san}} otwiera linię {{sniper}} przeciw {{target}}.",
+        "sacrifice": "{{san}} ponownie poświęca {{piece}} — kolejne poświęcenie w tym samym duchu.",
+        "check": "{{san}} jest szachem, więc przeciwnik musi odpowiedzieć zamiast konsolidować właśnie zdobyty materiał."
+      }
+    },
     "pieceOn": {
       "p": "pion na {{square}}",
       "n": "skoczek na {{square}}",

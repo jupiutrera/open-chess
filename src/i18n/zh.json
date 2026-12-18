@@ -321,6 +321,24 @@
         "plain": "这里 {{san}} 才是更好的着法。"
       }
     },
+    "brilliant": {
+      "title": "为什么这是妙着",
+      "sacrificeCapture": "你用 {{piece}} 换取 {{captured}}，损失约 {{pawns}} 个兵的价值，但局面依然极佳：这笔牺牲买到的比失去的更多。",
+      "sacrificePlain": "你弃掉 {{piece}}，损失约 {{pawns}} 个兵的价值，但局面依然极佳：这笔牺牲买到的比失去的更多。",
+      "kingCover": "它扯掉了敌方国王前面的一枚兵，国王暴露在接下来的攻势之下。",
+      "mateThreat_one": "引擎已经看到从这里你 {{count}} 步内将死对方。",
+      "mateThreat_other": "引擎已经看到从这里你 {{count}} 步内将死对方。",
+      "mainLine": "主线：",
+      "altLine": "如果改走 {{reply}}：",
+      "motif": {
+        "mate": "{{san}} 是将死。",
+        "fork": "{{san}} 是叉击，同时攻击 {{targets}}。",
+        "pin": "{{san}} 把 {{pinned}} 钉在 {{behind}} 上。",
+        "discovered": "{{san}} 打开了 {{sniper}} 对 {{target}} 的攻击线。",
+        "sacrifice": "{{san}} 再次献出 {{piece}}：又一次同样的牺牲。",
+        "check": "{{san}} 带将，对方必须应将，无法巩固刚赢到的子。"
+      }
+    },
     "pieceOn": {
       "p": "{{square}} 的兵",
       "n": "{{square}} 的马",

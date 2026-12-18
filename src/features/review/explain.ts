@@ -1,10 +1,23 @@
 import { Chess, type PieceSymbol, type Square } from 'chess.js'
-import type { Score } from '../../engine/engine'
+import type { PvLine, Score } from '../../engine/engine'
 import type { GameRow } from '../../db/db'
 import type { THEMES } from '../puzzles/puzzlesData'
-import { playUci } from '../../chess/util'
-import { backRankMate, forkAfter, isEndgame, pinAfter, shelterLoss, structureDamage, trappedAfter, tradeIntoEndgame, type Target } from '../../chess/tactics'
+import { PIECE_VALUE, playUci } from '../../chess/util'
+import {
+  backRankMate,
+  discoveredAfter,
+  forkAfter,
+  isEndgame,
+  pinAfter,
+  shelterCount,
+  shelterLoss,
+  structureDamage,
+  trappedAfter,
+  tradeIntoEndgame,
+  type Target,
+} from '../../chess/tactics'
 import { BAD_QUALITIES, isSacrifice, scoreFromWin, winPercent, type MoveReview } from './classify'
+import { moveNumberLabel } from './moveNumber'
 
 export type Explanation =
   | { key: 'allowsMate'; n: number }
@@ -153,6 +166,149 @@ export function whyBad(move: MoveReview, fenBefore: string, before?: Score, line
     if (lost >= 0.3) out.push({ key: 'evalSwing', pawns: Math.round(lost * 10) / 10 })
   }
   return out.slice(0, 3)
+}
+
+/** A tactical motif a follow-up move in a brilliant line carries, read off the board (strongest first). */
+export type BrilliantMotif =
+  | { key: 'mate' }
+  | { key: 'fork'; targets: Target[] }
+  | { key: 'pin'; pinned: Target; behind: Target }
+  | { key: 'discovered'; sniper: Target; target: Target }
+  | { key: 'sacrifice'; piece: PieceSymbol; square: string }
+  | { key: 'trap'; piece: Target }
+  | { key: 'check' }
+
+/** One annotated ply of a line that could follow a brilliant move. */
+export interface BrilliantPly {
+  san: string
+  byMover: boolean
+  motifs: BrilliantMotif[]
+}
+
+export interface BrilliantLine {
+  plies: BrilliantPly[]
+  /** SAN with move numbers, e.g. "1… gxf7 2. Qa4+" */
+  text: string
+  score: Score
+}
+
+export interface BrilliantDetail {
+  sacrifice: { piece: PieceSymbol; square: string; captured: PieceSymbol | null; netLoss: number } | null
+  /** the move strips a pawn from in front of the enemy king */
+  kingCoverStripped: boolean
+  /** forced mate for the mover already on the board after the move, if any */
+  mateIn: number | undefined
+  main: BrilliantLine | undefined
+  alt: BrilliantLine | undefined
+  /** the mover's stunning follow-ups in the main line — another sacrifice, a fork, a pin… */
+  followUps: { san: string; motif: BrilliantMotif }[]
+}
+
+function annotateBrilliantLine(fenAfter: string, line: PvLine, mover: 'w' | 'b'): BrilliantLine {
+  const c = new Chess(fenAfter)
+  const plies: BrilliantPly[] = []
+  for (const uci of line.pv) {
+    const fenPly = c.fen()
+    const m = playUci(c, uci)
+    if (!m) break
+    const byMover = m.color === mover
+    const motifs: BrilliantMotif[] = []
+    if (byMover) {
+      if (c.isCheckmate()) {
+        motifs.push({ key: 'mate' })
+      } else {
+        const fork = forkAfter(fenPly, uci)
+        if (fork) motifs.push({ key: 'fork', targets: fork.targets })
+        const pin = pinAfter(fenPly, uci)
+        if (pin) motifs.push({ key: 'pin', pinned: pin.pinned, behind: pin.behind })
+        const discovered = discoveredAfter(fenPly, uci)
+        if (discovered) motifs.push({ key: 'discovered', sniper: discovered.sniper, target: discovered.target })
+        if (isSacrifice(fenPly, uci)) {
+          const piece = new Chess(fenPly).get(uci.slice(0, 2) as Square)
+          if (piece) motifs.push({ key: 'sacrifice', piece: piece.type, square: uci.slice(2, 4) })
+        }
+        const trapped = trappedAfter(fenPly, uci)
+        if (trapped) motifs.push({ key: 'trap', piece: trapped })
+        if (c.inCheck()) motifs.push({ key: 'check' })
+      }
+    }
+    plies.push({ san: m.san, byMover, motifs })
+  }
+  const text = plies
+    .map((p, i) => {
+      const label = moveNumberLabel(i + 1, fenAfter)
+      return i === 0 || label.endsWith('.') ? `${label} ${p.san}` : p.san
+    })
+    .join(' ')
+  return { plies, text, score: line.score }
+}
+
+function brilliantFollowUps(line: BrilliantLine | undefined): BrilliantDetail['followUps'] {
+  if (!line) return []
+  const out: BrilliantDetail['followUps'] = []
+  let firstMoverPly = true
+  for (const p of line.plies) {
+    if (!p.byMover) continue
+    const motif = p.motifs[0]
+    // a plain check counts only as the first follow-up: it is the tempo the sacrifice buys
+    if (motif && (motif.key !== 'check' || firstMoverPly)) out.push({ san: p.san, motif })
+    firstMoverPly = false
+    if (out.length >= 3) break
+  }
+  return out
+}
+
+/**
+ * What makes a brilliant move brilliant, for the coach: what was given up and for what,
+ * whether it strips the enemy king's cover, and the lines that could have followed from
+ * the stored engine lines after the move — the main line and the runner-up defence —
+ * with the mover's own stunning follow-ups in them (a fork, a pin, another sacrifice…)
+ * named. Deterministic only: every claim is read off the position or those lines, so
+ * reviews saved before lines were kept still get the sacrifice facts, just no lines.
+ */
+export function explainBrilliant(move: MoveReview, fenBefore: string, lines?: PvLine[] | null): BrilliantDetail | null {
+  if (move.quality !== 'brilliant') return null
+  const beforeC = new Chess(fenBefore)
+  const played = playUci(beforeC, move.uci)
+  if (!played) return null
+  const fenAfter = beforeC.fen()
+  const afterC = new Chess(fenAfter)
+  const opponent = move.color === 'w' ? 'b' : 'w'
+
+  let sacrifice: BrilliantDetail['sacrifice'] = null
+  if (isSacrifice(fenBefore, move.uci)) {
+    const from = new Chess(fenBefore)
+    const piece = from.get(move.uci.slice(0, 2) as Square)
+    const captured = from.get(move.uci.slice(2, 4) as Square)
+    if (piece) {
+      const value = played.promotion ? PIECE_VALUE.p : PIECE_VALUE[piece.type]
+      sacrifice = {
+        piece: piece.type,
+        square: played.to,
+        captured: captured ? captured.type : null,
+        netLoss: value - (captured ? PIECE_VALUE[captured.type] : 0),
+      }
+    }
+  }
+
+  const kingCoverStripped = shelterCount(new Chess(fenBefore), opponent) > shelterCount(afterC, opponent)
+  const sign = move.color === 'w' ? 1 : -1
+  const mate = move.scoreAfter.mate !== undefined ? move.scoreAfter.mate * sign : undefined
+
+  const annotated = (lines ?? []).slice(0, 2).map((l) => annotateBrilliantLine(fenAfter, l, move.color))
+  const main = annotated[0]?.plies.length ? annotated[0] : undefined
+  // the runner-up only tells a coaching story when it answers the sacrifice differently
+  const alt =
+    annotated[1]?.plies.length && (!main || annotated[1].plies[0].san !== main.plies[0].san) ? annotated[1] : undefined
+  const followUps = brilliantFollowUps(main)
+  return {
+    sacrifice,
+    kingCoverStripped,
+    mateIn: mate !== undefined && mate > 0 ? mate : undefined,
+    main,
+    alt,
+    followUps: followUps.length ? followUps : brilliantFollowUps(alt),
+  }
 }
 
 /** The explanation is about the opponent's reply, which is worth drawing on the board. */

@@ -321,6 +321,24 @@
         "plain": "{{san}} était le meilleur coup ici."
       }
     },
+    "brilliant": {
+      "title": "Pourquoi c'est brillant",
+      "sacrificeCapture": "Vous sacrifiez {{piece}} contre {{captured}} — environ {{pawns}} pions de matériel — et la position reste excellente : le sacrifice rapporte plus qu'il ne coûte.",
+      "sacrificePlain": "Vous sacrifiez {{piece}} — environ {{pawns}} pions de matériel — et la position reste excellente : le sacrifice rapporte plus qu'il ne coûte.",
+      "kingCover": "Il retire un pion devant le roi adverse : le roi est exposé à tout ce qui suit.",
+      "mateThreat_one": "Le moteur voit déjà un mat en {{count}} pour vous d'ici.",
+      "mateThreat_other": "Le moteur voit déjà un mat en {{count}} pour vous d'ici.",
+      "mainLine": "Ligne principale :",
+      "altLine": "Si à la place {{reply}} :",
+      "motif": {
+        "mate": "{{san}} est un mat.",
+        "fork": "{{san}} est une fourchette qui attaque à la fois {{targets}}.",
+        "pin": "{{san}} cloue {{pinned}} sur {{behind}}.",
+        "discovered": "{{san}} ouvre la ligne de {{sniper}} contre {{target}}.",
+        "sacrifice": "{{san}} offre encore {{piece}} : un autre sacrifice, dans le même esprit.",
+        "check": "{{san}} est échec : l'adversaire doit répondre au lieu de consolider le matériel gagné."
+      }
+    },
     "pieceOn": {
       "p": "le pion en {{square}}",
       "n": "le cavalier en {{square}}",

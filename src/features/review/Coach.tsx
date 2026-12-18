@@ -4,7 +4,7 @@ import { Crown, ArrowCounterClockwise, Question, Eye } from '@phosphor-icons/rea
 import { QualityIcon } from '../../board/QualityIcon'
 import { formatScore } from '../../engine/engine'
 import { isBestLike, type MoveReview } from './classify'
-import type { Explanation } from './explain'
+import type { BrilliantDetail, BrilliantMotif, Explanation } from './explain'
 import type { RetryPhase } from './overlay'
 import { qualityText } from './qualityText'
 
@@ -12,6 +12,7 @@ import { qualityText } from './qualityText'
 export function Coach({
   move,
   why,
+  brilliant,
   retry,
   variation,
   onBest,
@@ -23,6 +24,8 @@ export function Coach({
   /** named at the start position, where there is no move to judge yet */
   opening?: string
   why: Explanation | null
+  /** what makes a brilliant move brilliant — the in-depth coach panel */
+  brilliant?: BrilliantDetail | null
   retry: RetryPhase | null
   variation: boolean
   onBest: () => void
@@ -44,6 +47,8 @@ export function Coach({
     )
   const text = coachSentence(move, retry, move.san, t)
   const whyText = why && !retry ? describeWhy(why, t, i18n.language) : null
+  const brilliantLines = brilliant && !retry ? describeBrilliant(brilliant, t, i18n.language) : []
+  const showBrilliant = !!brilliant && !retry && (brilliantLines.length > 0 || !!brilliant.main)
   const showBestLine = !retry && move.bestSan && !isBestLike(move.quality)
   return (
     <div key={move.ply + (retry ?? '')} className="enter border-b border-line p-4">
@@ -69,6 +74,32 @@ export function Coach({
           <span className="tabular rounded bg-panel-2 px-2 py-1 font-mono text-sm font-bold">{formatScore(move.scoreAfter)}</span>
         )}
       </div>
+      {showBrilliant && (
+        <div className="mt-3 rounded-ui border border-line bg-panel-2 p-3">
+          <p className="text-sm font-bold" style={{ color: qualityText('brilliant') }}>
+            {t('review.brilliant.title')}
+          </p>
+          {brilliantLines.length > 0 && (
+            <ul className="mt-1.5 list-disc space-y-1 pl-5 text-ui text-fg">
+              {brilliantLines.map((line, i) => (
+                <li key={i}>{line}</li>
+              ))}
+            </ul>
+          )}
+          {brilliant.main && (
+            <p className="mt-2 text-ui text-fg">
+              <span className="font-semibold text-fg-2">{t('review.brilliant.mainLine')} </span>
+              <span className="font-mono">{brilliant.main.text}</span>
+            </p>
+          )}
+          {brilliant.alt && (
+            <p className="mt-1 text-ui text-fg">
+              <span className="font-semibold text-fg-2">{t('review.brilliant.altLine', { reply: brilliant.alt.plies[0]?.san ?? '' })} </span>
+              <span className="font-mono">{brilliant.alt.text}</span>
+            </p>
+          )}
+        </div>
+      )}
       {showBestLine && (
         <div className="mt-3 grid grid-cols-2 gap-2">
           <button className={`btn ${variation ? 'ring-2 ring-accent' : ''}`} onClick={onBest}>
@@ -125,4 +156,51 @@ export function describeWhy(why: Explanation, t: TFunction, lang: string): strin
     case 'evalSwing':
       return t('review.why.evalSwing', { pawns: new Intl.NumberFormat(lang, { maximumFractionDigits: 1 }).format(why.pawns) })
   }
+}
+
+/** One follow-up motif as a coach sentence: what the stunning next move actually does. */
+function describeBrilliantMotif(san: string, motif: BrilliantMotif, t: TFunction, lang: string): string {
+  const on = (x: { piece: string; square: string }) => t(`review.pieceOn.${x.piece}`, { square: x.square })
+  switch (motif.key) {
+    case 'mate':
+      return t('review.brilliant.motif.mate', { san })
+    case 'fork':
+      return t('review.brilliant.motif.fork', {
+        san,
+        targets: new Intl.ListFormat(lang, { type: 'conjunction' }).format(motif.targets.map(on)),
+      })
+    case 'pin':
+      return t('review.brilliant.motif.pin', { san, pinned: on(motif.pinned), behind: on(motif.behind) })
+    case 'discovered':
+      return t('review.brilliant.motif.discovered', { san, sniper: on(motif.sniper), target: on(motif.target) })
+    case 'sacrifice':
+      return t('review.brilliant.motif.sacrifice', { san, piece: on(motif) })
+    case 'trap':
+      return t('review.why.trapped', { san, piece: on(motif.piece) })
+    case 'check':
+      return t('review.brilliant.motif.check', { san })
+  }
+}
+
+/**
+ * The in-depth coach sentences for a brilliant move: what was given up and for what,
+ * the enemy king's stripped cover, a forced mate already on the board, and the
+ * follow-ups that keep the brilliancy going. The lines themselves render separately.
+ */
+export function describeBrilliant(detail: BrilliantDetail, t: TFunction, lang: string): string[] {
+  const on = (x: { piece: string; square: string }) => t(`review.pieceOn.${x.piece}`, { square: x.square })
+  const out: string[] = []
+  if (detail.sacrifice) {
+    const s = detail.sacrifice
+    const pawns = new Intl.NumberFormat(lang).format(s.netLoss)
+    out.push(
+      s.captured
+        ? t('review.brilliant.sacrificeCapture', { piece: on(s), captured: on({ piece: s.captured, square: s.square }), pawns })
+        : t('review.brilliant.sacrificePlain', { piece: on(s), pawns }),
+    )
+  }
+  if (detail.kingCoverStripped) out.push(t('review.brilliant.kingCover'))
+  if (detail.mateIn !== undefined) out.push(t('review.brilliant.mateThreat', { count: detail.mateIn }))
+  for (const f of detail.followUps) out.push(describeBrilliantMotif(f.san, f.motif, t, lang))
+  return out
 }

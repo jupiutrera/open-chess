@@ -321,6 +321,24 @@
         "plain": "{{san}} era la mejor jugada aquí."
       }
     },
+    "brilliant": {
+      "title": "Por qué es brillante",
+      "sacrificeCapture": "Entregas {{piece}} por {{captured}} — unos {{pawns}} peones de material — y aun así la posición sigue siendo excelente: el sacrificio compra más de lo que cuesta.",
+      "sacrificePlain": "Entregas {{piece}} — unos {{pawns}} peones de material — y aun así la posición sigue siendo excelente: el sacrificio compra más de lo que cuesta.",
+      "kingCover": "Quita un peón de delante del rey enemigo, así que el rey queda expuesto a todo lo que viene después.",
+      "mateThreat_one": "El motor ya ve mate en {{count}} para ti desde aquí.",
+      "mateThreat_other": "El motor ya ve mate en {{count}} para ti desde aquí.",
+      "mainLine": "Línea principal:",
+      "altLine": "Si en cambio {{reply}}:",
+      "motif": {
+        "mate": "{{san}} es mate.",
+        "fork": "{{san}} es una horquilla que ataca a la vez a {{targets}}.",
+        "pin": "{{san}} clava {{pinned}} contra {{behind}}.",
+        "discovered": "{{san}} abre la línea de {{sniper}} contra {{target}}.",
+        "sacrifice": "{{san}} ofrece {{piece}} otra vez: otro sacrificio, en el mismo espíritu.",
+        "check": "{{san}} es jaque, así que el rival tiene que responder en vez de consolidar el material recién ganado."
+      }
+    },
     "pieceOn": {
       "p": "el peón de {{square}}",
       "n": "el caballo de {{square}}",

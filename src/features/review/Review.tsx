@@ -33,12 +33,12 @@ import { localDay } from '../../i18n/format'
 import { put } from '../../db/db'
 import { saveTextFile } from '../../ui/files'
 import { annotatedPgn } from './pgnExport'
-import { aboutReply, bestLineAt, explainPly, positionScore, type StoredReview } from './explain'
+import { aboutReply, bestLineAt, explainBrilliant, explainPly, positionScore, type StoredReview } from './explain'
 import { playLine } from './line'
 import { NO_OVERLAY, overlayReducer, overlayView, type OverlayAction } from './overlay'
 import { ReviewActions, Summary } from './Summary'
 import { endgameHandoffs } from './endgameHandoff'
-import { Coach, coachSentence, describeWhy } from './Coach'
+import { Coach, coachSentence, describeBrilliant, describeWhy } from './Coach'
 import { moveNumberLabel } from './moveNumber'
 import { spokenSan } from '../../board/speech'
 import { EngineLines } from './EngineLines'
@@ -197,10 +197,15 @@ export default function Review() {
     focusPageHeading()
   }
 
-  // why the viewed move was bad; the line after it starts with the opponent's reply
-  const { why, replyLine } = useMemo(() => {
-    if (!review || !parsed || at === 0) return { why: null, replyLine: undefined }
-    return { why: explainPly(review, parsed.fens, at), replyLine: bestLineAt(review, at) }
+  // why the viewed move was bad, and — for a brilliant one — what makes it brilliant; the line after it starts with the opponent's reply
+  const { why, replyLine, brilliant } = useMemo(() => {
+    if (!review || !parsed || at === 0) return { why: null, replyLine: undefined, brilliant: null }
+    const viewed = review.moves[at - 1]
+    return {
+      why: explainPly(review, parsed.fens, at),
+      replyLine: bestLineAt(review, at),
+      brilliant: viewed ? explainBrilliant(viewed, parsed.fens[at - 1], review.lines?.[at]) : null,
+    }
   }, [review, parsed, at])
 
   const keyGoto = useCallback((p: number) => lineKeys.current?.(p) || goto(p), [goto])
@@ -426,6 +431,7 @@ export default function Review() {
       ? [
           `${moveNumberLabel(at, parsed.startFen, '...')} ${coachSentence(current, retry, spokenSan(current.san, t), t)}`,
           why && !retry ? describeWhy(why, t, i18n.language) : '',
+          brilliant && !retry ? describeBrilliant(brilliant, t, i18n.language).slice(0, 2).join(' ') : '',
         ]
           .filter(Boolean)
           .join(' ')
@@ -526,6 +532,7 @@ export default function Review() {
               <Coach
                 move={current}
                 why={why}
+                brilliant={brilliant}
                 retry={retry}
                 variation={!!variation && !retry}
                 onBest={showBest}

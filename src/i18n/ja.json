@@ -321,6 +321,24 @@
         "plain": "ここでは {{san}} がより良い手でした。"
       }
     },
+    "brilliant": {
+      "title": "この妙手の理由",
+      "sacrificeCapture": "{{piece}}を{{captured}}と交換します——材料で約{{pawns}}歩分損しますが、局面は依然として好形です。この捨て駒は、失うもの以上のものを買っています。",
+      "sacrificePlain": "{{piece}}を捨てます——材料で約{{pawns}}歩分損しますが、局面は依然として好形です。この捨て駒は、失うもの以上のものを買っています。",
+      "kingCover": "敵の王の前にあった歩を剥がすので、王は続く攻撃にさらされます。",
+      "mateThreat_one": "エンジンはここから{{count}}手で詰みを見ています。",
+      "mateThreat_other": "エンジンはここから{{count}}手で詰みを見ています。",
+      "mainLine": "本線：",
+      "altLine": "代わりに{{reply}}なら：",
+      "motif": {
+        "mate": "{{san}}は詰みです。",
+        "fork": "{{san}}は両聞きで、{{targets}}を同時に見ています。",
+        "pin": "{{san}}は{{pinned}}を{{behind}}に釘付けにします。",
+        "discovered": "{{san}}は{{sniper}}の線を開き、{{target}}を狙います。",
+        "sacrifice": "{{san}}は再び{{piece}}を差し出します——同じ精神の、もう一つの捨て駒です。",
+        "check": "{{san}}は王手なので、相手は勝ち取った駒を固める暇なく応手しなければなりません。"
+      }
+    },
     "pieceOn": {
       "p": "{{square}}のポーン",
       "n": "{{square}}のナイト",
