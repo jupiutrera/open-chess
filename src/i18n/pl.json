@@ -354,6 +354,9 @@
     "linePrev": "Poprzedni ruch w wariancie",
     "lineNext": "Następny ruch w wariancie",
     "lineStep": "Kontynuacja {{n}}/{{total}}",
+    "lineWalk": "Odtwórz wariant krok po kroku",
+    "linePause": "Wstrzymaj chodzenie po wariancie",
+    "lineReplay": "Odtwórz wariant od początku",
     "video": {
       "button": "Eksportuj wideo",
       "title": "Wideo pionowe",

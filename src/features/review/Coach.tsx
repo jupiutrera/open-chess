@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import type { TFunction } from 'i18next'
-import { Crown, ArrowCounterClockwise, Question, Eye, CaretLeft, CaretRight } from '@phosphor-icons/react'
+import { Crown, ArrowCounterClockwise, Question, Eye, CaretLeft, CaretRight, Play, Pause } from '@phosphor-icons/react'
 import { QualityIcon } from '../../board/QualityIcon'
 import { formatScore } from '../../engine/engine'
 import { isBestLike, type MoveReview } from './classify'
@@ -23,6 +23,8 @@ export function Coach({
   lineStep,
   onLinePly,
   onLineStep,
+  onLinePlay,
+  linePlaying,
 }: {
   move?: MoveReview
   /** named at the start position, where there is no move to judge yet */
@@ -44,6 +46,10 @@ export function Coach({
   onLinePly?: (index: number, ply: number) => void
   /** step the picked line one move back or forward */
   onLineStep?: (d: number) => void
+  /** start or pause the step-by-step board walk of line `index` */
+  onLinePlay?: (index: number) => void
+  /** a line walk is auto-stepping on the board */
+  linePlaying?: boolean
 }) {
   const { t, i18n } = useTranslation()
   if (!move)
@@ -62,10 +68,25 @@ export function Coach({
   const brilliantLines = brilliant && !retry ? describeBrilliant(brilliant, t, i18n.language) : []
   const showBrilliant = !!brilliant && !retry && (brilliantLines.length > 0 || !!brilliant.main)
   const showBestLine = !retry && move.bestSan && !isBestLike(move.quality)
-  // each SAN in the panel's lines is a button: playing it steps that line out on the board (the next move gets the arrow)
-  const brilliantLine = (line: BrilliantLine, index: number) =>
-    onLinePly ? (
-      <span className="font-mono">
+  // each SAN in the panel's lines is a chip-button: tapping it puts that move on the board,
+  // and the play button walks the whole line out on the board one move at a time
+  const brilliantLine = (line: BrilliantLine, index: number) => {
+    const walking = !!linePlaying && linePicked === index
+    const atEnd = linePicked === index && (lineStep ?? 0) >= line.plies.length
+    const playLabel = walking ? t('review.linePause') : atEnd ? t('review.lineReplay') : t('review.lineWalk')
+    return onLinePly ? (
+      <span className="font-mono" data-testid="coach-line">
+        {onLinePlay && (
+          <button
+            className="btn btn-ghost btn-icon mr-1 align-middle"
+            aria-label={playLabel}
+            title={playLabel}
+            aria-pressed={walking}
+            onClick={() => onLinePlay(index)}
+          >
+            {walking ? <Pause size={17} weight="bold" /> : <Play size={17} weight="fill" />}
+          </button>
+        )}
         {line.plies.map((p, j) => (
           <span key={j}>
             {j > 0 && ' '}
@@ -73,8 +94,10 @@ export function Coach({
             <button
               className={
                 linePicked === index && lineStep === j + 1
-                  ? 'rounded-sm px-1 font-bold text-fg underline'
-                  : 'rounded-sm px-1 text-fg-2 hover:text-fg hover:underline'
+                  ? 'rounded-md bg-accent px-1.5 py-1 font-bold text-white'
+                  : linePicked === index && (lineStep ?? 0) > j + 1
+                    ? 'rounded-md bg-panel px-1.5 py-1 font-bold text-fg ring-1 ring-line'
+                    : 'rounded-md bg-panel px-1.5 py-1 text-fg-2 ring-1 ring-line hover:text-fg'
               }
               aria-pressed={linePicked === index && lineStep === j + 1}
               onClick={() => onLinePly(index, j + 1)}
@@ -87,6 +110,7 @@ export function Coach({
     ) : (
       <span className="font-mono">{line.text}</span>
     )
+  }
   const pickedBrilliantLine = brilliant && linePicked != null ? (linePicked === 1 ? brilliant.alt : brilliant.main) : undefined
   return (
     <div key={move.ply + (retry ?? '')} className="enter border-b border-line p-4">
@@ -141,8 +165,31 @@ export function Coach({
               <span className="tabular" aria-live="polite">
                 {t('review.lineStep', { n: lineStep ?? 0, total: pickedBrilliantLine.plies.length })}
               </span>
+              {onLinePlay && linePicked != null && (
+                <button
+                  className="btn btn-ghost btn-icon ml-auto"
+                  aria-label={
+                    linePlaying
+                      ? t('review.linePause')
+                      : (lineStep ?? 0) >= pickedBrilliantLine.plies.length
+                        ? t('review.lineReplay')
+                        : t('review.lineWalk')
+                  }
+                  title={
+                    linePlaying
+                      ? t('review.linePause')
+                      : (lineStep ?? 0) >= pickedBrilliantLine.plies.length
+                        ? t('review.lineReplay')
+                        : t('review.lineWalk')
+                  }
+                  aria-pressed={!!linePlaying}
+                  onClick={() => onLinePlay(linePicked)}
+                >
+                  {linePlaying ? <Pause size={18} weight="bold" /> : <Play size={18} weight="fill" />}
+                </button>
+              )}
               <button
-                className="btn btn-ghost btn-icon ml-auto"
+                className={`btn btn-ghost btn-icon ${onLinePlay ? '' : 'ml-auto'}`}
                 aria-label={t('review.linePrev')}
                 title={t('review.linePrev')}
                 disabled={(lineStep ?? 0) <= 0}

@@ -354,6 +354,9 @@
     "linePrev": "ラインの前の手",
     "lineNext": "ラインの次の手",
     "lineStep": "続き {{n}}/{{total}}",
+    "lineWalk": "ラインを一手ずつ再生",
+    "linePause": "ラインの再生を一時停止",
+    "lineReplay": "ラインを最初から一手ずつ再生",
     "video": {
       "button": "動画を書き出す",
       "title": "縦型動画",

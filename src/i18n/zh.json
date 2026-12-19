@@ -354,6 +354,9 @@
     "linePrev": "变化中的上一步",
     "lineNext": "变化中的下一步",
     "lineStep": "后续 {{n}}/{{total}}",
+    "lineWalk": "逐步播放变化",
+    "linePause": "暂停逐步播放",
+    "lineReplay": "重新逐步播放",
     "video": {
       "button": "导出视频",
       "title": "竖屏视频",

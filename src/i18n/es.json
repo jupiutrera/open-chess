@@ -354,6 +354,9 @@
     "linePrev": "Jugada anterior de la línea",
     "lineNext": "Siguiente jugada de la línea",
     "lineStep": "Continuación {{n}}/{{total}}",
+    "lineWalk": "Reproducir la línea paso a paso",
+    "linePause": "Pausar el recorrido de la línea",
+    "lineReplay": "Repetir la línea paso a paso",
     "video": {
       "button": "Exportar vídeo",
       "title": "Vídeo vertical",

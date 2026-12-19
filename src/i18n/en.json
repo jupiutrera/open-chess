@@ -354,6 +354,9 @@
     "linePrev": "Previous move in the line",
     "lineNext": "Next move in the line",
     "lineStep": "Follow-up {{n}}/{{total}}",
+    "lineWalk": "Play line step by step",
+    "linePause": "Pause the line walk",
+    "lineReplay": "Replay the line step by step",
     "video": {
       "button": "Export video",
       "title": "Vertical video",

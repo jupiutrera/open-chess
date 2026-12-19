@@ -80,6 +80,15 @@ export default function Review() {
   const [videoOpen, setVideoOpen] = useState(false)
   // set each render while a line is picked: the board keys step through it instead of the game
   const lineKeys = useRef<((p: number) => boolean) | null>(null)
+  // a picked line auto-stepping on the board (the coach panel's step-by-step walkthrough)
+  const [linePlaying, setLinePlaying] = useState(false)
+  // the walk's one-ply tick, set each render (same pattern as lineKeys)
+  const lineAdvance = useRef<(() => void) | null>(null)
+  // bring the board back into view: on phones it stacks above the panel, out of sight of the tap
+  const showBoard = () => {
+    if (!matchMedia('(max-width: 63.98rem)').matches) return
+    headerRef.current?.closest('.board-layout')?.querySelector('.bl-board')?.scrollIntoView({ block: 'start' })
+  }
 
   useEffect(() => {
     let alive = true
@@ -231,8 +240,8 @@ export default function Review() {
   useEffect(() => {
     const was = prevMode.current
     prevMode.current = mode
-    if (was !== 'summary' || mode !== 'moves' || !matchMedia('(max-width: 63.98rem)').matches) return
-    headerRef.current?.closest('.board-layout')?.querySelector('.bl-board')?.scrollIntoView({ block: 'start' })
+    if (was !== 'summary' || mode !== 'moves') return
+    showBoard()
   }, [mode])
 
   // a ?ply past the end of the game lands on its last move
@@ -252,6 +261,16 @@ export default function Review() {
   useEffect(() => {
     if (retry === 'right') blindDone.current.add(at)
   }, [retry, at])
+  // the walk ticks one ply a second until the line ends or the user takes over
+  useEffect(() => {
+    if (!linePlaying) return
+    const id = setInterval(() => lineAdvance.current?.(), 1000)
+    return () => clearInterval(id)
+  }, [linePlaying])
+  // walking belongs to one position: leaving it for any reason stops the walk
+  useEffect(() => {
+    setLinePlaying(false)
+  }, [at, mode, retry, variation])
   const reveal = useCallback(() => {
     blindDone.current.add(at)
     switchOverlay({ type: 'clear' })
@@ -284,6 +303,7 @@ export default function Review() {
   const lineView = pickedLine && lineStep > 0 ? playLine(parsed.fens[at], pickedLine.pv, lineStep) : null
   const lineLength = pickedLine ? playLine(parsed.fens[at], pickedLine.pv, pickedLine.pv.length).played : 0
   const stepLine = (d: number) => {
+    setLinePlaying(false)
     const next = Math.max(0, Math.min(lineLength, lineStep + d))
     if (next === lineStep || !pickedLine) return
     if (next > lineStep) {
@@ -296,10 +316,49 @@ export default function Review() {
   const jumpToLinePly = (index: number, ply: number) => {
     const line = positionLines?.[index]
     if (!line) return
+    setLinePlaying(false)
+    showBoard()
     if (lineArrow !== index) dispatch({ type: 'pick', index })
     dispatch({ type: 'step', step: ply })
     const m = playLine(parsed.fens[at], line.pv, ply).last
     if (m) playMoveSound(m)
+  }
+  // start or pause the step-by-step walk of a stored line: pick it, show the board, play one ply at once,
+  // then the interval keeps stepping; at the end the next tap restarts from the first move
+  const toggleLinePlay = (index: number) => {
+    const line = positionLines?.[index]
+    if (!line) return
+    showBoard()
+    if (linePlaying && lineArrow === index) {
+      setLinePlaying(false)
+      return
+    }
+    const len = playLine(parsed.fens[at], line.pv, line.pv.length).played
+    if (!len) return
+    if (lineArrow !== index) dispatch({ type: 'pick', index })
+    const from = lineArrow === index ? lineStep : 0
+    const next = from >= len ? 1 : from + 1
+    dispatch({ type: 'step', step: next })
+    const m = playLine(parsed.fens[at], line.pv, next).last
+    if (m) playMoveSound(m)
+    // reduced motion still gets the move and its arrow, just no auto-stepping
+    setLinePlaying(next < len && !matchMedia('(prefers-reduced-motion: reduce)').matches)
+  }
+  // the walk's tick, refreshed each render for the interval above
+  lineAdvance.current = () => {
+    if (!pickedLine) {
+      setLinePlaying(false)
+      return
+    }
+    const next = Math.min(lineLength, lineStep + 1)
+    if (next <= lineStep) {
+      setLinePlaying(false)
+      return
+    }
+    const m = playLine(parsed.fens[at], pickedLine.pv, next).last
+    if (m) playMoveSound(m)
+    dispatch({ type: 'step', step: next })
+    if (next >= lineLength) setLinePlaying(false)
   }
   lineKeys.current = pickedLine
     ? (p) => {
@@ -546,6 +605,8 @@ export default function Review() {
                 lineStep={lineStep}
                 onLinePly={jumpToLinePly}
                 onLineStep={stepLine}
+                onLinePlay={toggleLinePlay}
+                linePlaying={linePlaying}
                 retry={retry}
                 variation={!!variation && !retry}
                 onBest={showBest}
@@ -560,7 +621,10 @@ export default function Review() {
                   missing={!review.lines}
                   picked={lineArrow}
                   step={lineStep}
-                  onPick={(i) => switchOverlay({ type: 'pick', index: i })}
+                  onPick={(i) => {
+                    setLinePlaying(false)
+                    switchOverlay({ type: 'pick', index: i })
+                  }}
                   onStep={stepLine}
                   onReanalyze={reanalyze}
                 />
