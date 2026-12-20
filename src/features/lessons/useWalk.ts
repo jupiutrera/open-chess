@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Chess } from 'chess.js'
 import type { DrawShape } from '@lichess-org/chessground/draw'
-import { uciOf } from '../../chess/util'
+import { parseUci, uciOf } from '../../chess/util'
 import { play, playMoveSound } from '../../chess/sounds'
 import { uciArrow } from '../../board/shapes'
 import { REPLY_DELAY, SNAP_BACK_DELAY } from '../puzzles/usePuzzle'
@@ -36,6 +36,10 @@ export interface WalkBoard {
   /** which run this is: a run with any miss starts over from move one, until one is clean */
   run: number
   onMove: (from: string, to: string, promotion?: string) => void
+  /** 0 = no hint, 1 = the moving piece marked, 2 = the whole move drawn — resets on every played move */
+  hintLevel: number
+  /** escalate one rung; the first rung counts as a miss, like a wrong try */
+  hint: () => void
   /** watch mode only: play the next scripted ply, or take the last one back */
   stepForward?: () => void
   stepBack?: () => void
@@ -64,6 +68,7 @@ export function useWalk(
   const [highlights, setHighlights] = useState<Map<string, string> | undefined>()
   const [phase, setPhase] = useState<WalkBoard['phase']>('reply')
   const [missedHere, setMissedHere] = useState(false)
+  const [hintLevel, setHintLevel] = useState(0)
   const [lastPlayed, setLastPlayed] = useState<number | null>(null)
   const [run, setRun] = useState(1)
   const [theirPly, setTheirPly] = useState<number | null>(null)
@@ -131,6 +136,7 @@ export function useWalk(
     setLastMove(null)
     setHighlights(undefined)
     setMissedHere(false)
+    setHintLevel(0)
     setLastPlayed(null)
     setTheirPly(null)
     setLastPly(null)
@@ -226,6 +232,7 @@ export function useWalk(
         setHighlights(new Map([[played.to, 'right']]))
         timers.current.push(window.setTimeout(() => setHighlights(undefined), 500))
         setMissedHere(false)
+        setHintLevel(0)
         setLastPlayed(ply)
         setLastPly(ply)
         advance(ply + 1)
@@ -244,8 +251,18 @@ export function useWalk(
 
   const shapes = useMemo(() => {
     if (!expected || !step) return undefined
-    return step.mode === 'guided' || missedHere ? [uciArrow(expected.uci, missedHere ? 'red' : 'green')] : undefined
-  }, [expected, step, missedHere])
+    return step.mode === 'guided' || missedHere || hintLevel >= 2 ? [uciArrow(expected.uci, missedHere ? 'red' : 'green')] : undefined
+  }, [expected, step, missedHere, hintLevel])
+
+  /** First rung marks the piece and counts as a miss; the second draws the whole move. */
+  const hint = useCallback(() => {
+    if (!step || phase !== 'user' || !expected) return
+    if (hintLevel === 0) {
+      if (!missedHere) cbRef.current.onMiss({ fen: chess.current.fen(), uci: expected.uci, san: expected.san, ply })
+      setHighlights(new Map([[parseUci(expected.uci).from, 'hint-from']]))
+    }
+    setHintLevel((l) => Math.min(2, l + 1))
+  }, [step, phase, expected, missedHere, hintLevel, ply])
 
   const total = useMemo(() => sans.filter((_, i) => mine(i)).length, [sans, mine])
   const done = useMemo(() => sans.slice(0, phase === 'done' ? sans.length : ply).filter((_, i) => mine(i)).length, [sans, ply, phase, mine])
@@ -262,6 +279,8 @@ export function useWalk(
     progress: { done, total },
     run,
     onMove,
+    hintLevel,
+    hint,
     stepForward: step?.mode === 'watch' ? stepForward : undefined,
     stepBack: step?.mode === 'watch' ? stepBack : undefined,
   }

@@ -1,4 +1,5 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
+import { useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { DownloadSimple, Eye, EyeSlash, Warning } from '@phosphor-icons/react'
 import { ConfirmSheet, LinkRow, PageHeader, Panel, Segmented, Toggle } from '../../ui/kit'
@@ -18,6 +19,14 @@ export default function SettingsPage() {
   const [showToken, setShowToken] = useState(false)
   const [resetAsk, setResetAsk] = useState(false)
   const [resetGames, setResetGames] = useState(false)
+  // arriving from the explorer's Lichess token popup: bring the token field into view and focus it
+  const { hash } = useLocation()
+  useEffect(() => {
+    if (hash !== '#lichess-token') return
+    const el = document.getElementById('lichess-token')
+    el?.scrollIntoView({ block: 'center' })
+    el?.focus({ preventScroll: true })
+  }, [hash])
   return (
     <div className="mx-auto max-w-2xl pb-8">
       <PageHeader title={t('settings.title')} />

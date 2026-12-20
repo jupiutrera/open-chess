@@ -3,7 +3,7 @@ import { Chess } from 'chess.js'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import type { DrawShape } from '@lichess-org/chessground/draw'
-import { ArrowRight, ArrowUUpLeft, Brain, CaretLeft, CheckCircle, Fire, MagnifyingGlass, Question, Repeat, Trophy } from '@phosphor-icons/react'
+import { ArrowRight, ArrowUUpLeft, Brain, CaretLeft, CheckCircle, Fire, Lightbulb, MagnifyingGlass, Question, Repeat, Trophy } from '@phosphor-icons/react'
 import { Board } from '../../board/Board'
 import { BoardLayout } from '../../board/BoardLayout'
 import { Panel } from '../../ui/kit'
@@ -184,6 +184,15 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
       play('wrong')
       setWrong(true)
     }
+  }
+
+  // exam quiz hint: strike one wrong option — costs the first-try point, like a wrong pick
+  const hintQuiz = () => {
+    if (!step || step.kind !== 'quiz' || done) return
+    const wrongIdx = step.options.findIndex((_, i) => i !== step.answer && !picks.includes(i))
+    if (wrongIdx < 0) return
+    setPicks((p) => [...p, wrongIdx])
+    setWrong(true)
   }
 
   const finish = async (results: Map<string, Outcome>) => {
@@ -466,6 +475,22 @@ export default function PracticeRunner({ kind }: { kind: PracticeKind }) {
                 <div className="mt-3 min-h-10">
                   {wrong && !done && !pz.frozen && <TrainerStatus size="sm" tone="wrong" title={t('practice.again')} />}
                   {step.kind === 'puzzle' && !done && !pz.frozen && kind !== 'exam' && <ShowMe buttonClassName="max-lg:hidden" shown={pz.shown} logic={why} onShow={pz.status === 'playing' ? pz.show : undefined} />}
+                  {/* the exam hides the method and the answer, but a stuck learner still gets a hint: first the piece, then the move — either rung costs the first-try point, like a miss */}
+                  {kind === 'exam' && step.kind === 'puzzle' && !done && !pz.frozen && (pz.shown ? <ShowMe shown={pz.shown} logic={why} /> : (
+                    <button className="btn mt-2 min-h-11 w-full justify-start gap-2 text-sm font-bold" onClick={() => pz.hintOrShow()} disabled={pz.status !== 'playing'} data-testid="exam-hint">
+                      <Lightbulb size={18} weight="bold" className="text-warn" /> {t('puzzles.hint')}
+                    </button>
+                  ))}
+                  {kind === 'exam' && step.kind === 'walk' && !done && wk.phase === 'user' && wk.hintLevel < 2 && (
+                    <button className="btn mt-2 min-h-11 w-full justify-start gap-2 text-sm font-bold" onClick={wk.hint} data-testid="exam-hint">
+                      <Lightbulb size={18} weight="bold" className="text-warn" /> {t('puzzles.hint')}
+                    </button>
+                  )}
+                  {kind === 'exam' && step.kind === 'quiz' && !done && step.options.some((_, i) => i !== step.answer && !picks.includes(i)) && (
+                    <button className="btn mt-2 min-h-11 w-full justify-start gap-2 text-sm font-bold" onClick={hintQuiz} data-testid="exam-hint">
+                      <Lightbulb size={18} weight="bold" className="text-warn" /> {t('puzzles.hint')}
+                    </button>
+                  )}
                   {done && <TrainerStatus size="sm" tone={wrong ? 'wrong' : 'right'} title={wrong ? t('practice.comesAgain') : t('lessons.quizRight')} />}
                   {done && <XpGainChip gain={pz.gain} />}
                 </div>

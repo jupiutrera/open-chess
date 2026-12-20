@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { useLiveQuery } from 'dexie-react-hooks'
@@ -10,6 +10,7 @@ import { PieceIcon } from '../../board/PieceIcon'
 import { useGame } from '../../chess/useGame'
 import { parseUci } from '../../chess/util'
 import { Panel, Segmented, Sheet, Skeleton, focusPageHeading, toast, useOnline } from '../../ui/kit'
+import { useSettings } from '../../settings'
 import { latestOpening, namedContinuations, searchOpenings, type Opening } from './openingsData'
 import { ExplorerError, cachedExplorer, fetchExplorer, type ExplorerDb, type ExplorerErrorKind, type ExplorerResult } from './explorerApi'
 import { addLine, removeLine, setLineActive } from './repertoire'
@@ -40,6 +41,10 @@ export default function Openings() {
   const [search, setSearch] = useState(false)
   const [saving, setSaving] = useState(false)
   const online = useOnline()
+  const lichessToken = useSettings((s) => s.lichessToken)
+  const [tokenAsk, setTokenAsk] = useState<'missing' | 'bad' | null>(null)
+  // the popup explains itself once; after that the inline button reopens it, so moving on the board never nags
+  const tokenAsked = useRef(false)
 
   useEffect(() => {
     // the latest named position up to the viewed ply; stale lookups are dropped
@@ -74,7 +79,23 @@ export default function Openings() {
       clearTimeout(timer)
       ctrl.abort()
     }
-  }, [game.fen, source, online])
+  }, [game.fen, source, online, lichessToken])
+
+  // a refused token gets the same popup once, with the check-your-token wording
+  useEffect(() => {
+    if (statsError === 'unauthorized' && !tokenAsked.current) {
+      tokenAsked.current = true
+      setTokenAsk('bad')
+    }
+  }, [statsError])
+
+  const pickSource = (next: ExplorerDb | 'local') => {
+    setSource(next)
+    if (next !== 'local' && !lichessToken.trim() && !tokenAsked.current) {
+      tokenAsked.current = true
+      setTokenAsk('missing')
+    }
+  }
 
   const play = (uci: string) => {
     const { from, to, promotion } = parseUci(uci)
@@ -142,7 +163,7 @@ export default function Openings() {
                 <div className="border-b border-line px-3 py-2">
                   <Segmented
                     value={source}
-                    onChange={setSource}
+                    onChange={pickSource}
                     label={t('openings.source')}
                     options={[
                       { value: 'local', label: <span className="text-center leading-tight">{t('openings.known')}</span> },
@@ -163,22 +184,30 @@ export default function Openings() {
                   ) : (
                     <>
                       {source !== 'local' && (statsError || !online) && (
-                        <p className="px-4 pt-3 text-sm text-fg-3">
-                          {!online
-                            ? t('openings.offlineStats')
-                            : statsError === 'no-token'
-                              ? t('openings.needToken')
-                              : statsError === 'unauthorized'
-                                ? t('openings.badToken')
-                                : statsError === 'rate-limited'
-                                  ? t('openings.rateLimited')
-                                  : t('openings.explorerError')}{' '}
+                        <>
+                          <p className="px-4 pt-3 text-sm text-fg-3">
+                            {!online
+                              ? t('openings.offlineStats')
+                              : statsError === 'no-token'
+                                ? t('openings.needToken')
+                                : statsError === 'unauthorized'
+                                  ? t('openings.badToken')
+                                  : statsError === 'rate-limited'
+                                    ? t('openings.rateLimited')
+                                    : t('openings.explorerError')}
+                          </p>
                           {online && (statsError === 'no-token' || statsError === 'unauthorized') && (
-                            <Link to="/settings" className="font-semibold text-accent underline underline-offset-2">
-                              {t('nav.settings')}
-                            </Link>
+                            <div className="px-4 pt-2">
+                              <button
+                                type="button"
+                                className="btn btn-primary"
+                                onClick={() => setTokenAsk(statsError === 'unauthorized' ? 'bad' : 'missing')}
+                              >
+                                {statsError === 'unauthorized' ? t('openings.tokenBadButton') : t('openings.tokenButton')}
+                              </button>
+                            </div>
                           )}
-                        </p>
+                        </>
                       )}
                       {named.length === 0 ? (
                         <p className="px-4 py-3 text-ui text-fg-3">{t('openings.noStats')}</p>
@@ -242,7 +271,36 @@ export default function Openings() {
           game.replay(o.line.split(' '))
         }}
       />
+      <LichessTokenSheet kind={tokenAsk} onClose={() => setTokenAsk(null)} />
     </>
+  )
+}
+
+/** No Lichess token (or a refused one): explains the free token and takes the player to where it is pasted. */
+function LichessTokenSheet({ kind, onClose }: { kind: 'missing' | 'bad' | null; onClose: () => void }) {
+  const { t } = useTranslation()
+  // keep the last wording while the sheet closes, so the title does not flip mid-animation
+  const last = useRef<'missing' | 'bad'>('missing')
+  if (kind) last.current = kind
+  const bad = (kind ?? last.current) === 'bad'
+  return (
+    <Sheet open={kind !== null} onClose={onClose} title={t(bad ? 'openings.tokenBadTitle' : 'openings.tokenTitle')}>
+      <p className="mb-3 text-fg-2 text-pretty">{t(bad ? 'openings.tokenBadBody' : 'openings.tokenBody')}</p>
+      <p className="mb-4 text-sm text-fg-3">
+        {t('openings.tokenGetFree')}{' '}
+        <a href="https://lichess.org/account/oauth/token" target="_blank" rel="noreferrer" className="font-semibold text-accent underline underline-offset-2">
+          lichess.org/account/oauth/token
+        </a>
+      </p>
+      <div className="flex flex-wrap gap-2">
+        <button className="btn flex-1" onClick={onClose} data-autofocus>
+          {t('common.later')}
+        </button>
+        <Link to="/settings#lichess-token" className="btn btn-primary flex-1" onClick={onClose}>
+          {t('openings.tokenGoSettings')}
+        </Link>
+      </div>
+    </Sheet>
   )
 }
 
