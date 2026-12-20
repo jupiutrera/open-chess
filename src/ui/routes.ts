@@ -20,6 +20,7 @@ const PuzzleRated = lazy(() => import('../features/puzzles/PuzzleRated'))
 const PuzzleRush = lazy(() => import('../features/puzzles/PuzzleRush'))
 const PuzzleMistakes = lazy(() => import('../features/puzzles/PuzzleMistakes'))
 const VisionTrainer = lazy(() => import('../features/puzzles/VisionTrainer'))
+const BrilliancyTrainer = lazy(() => import('../features/brilliancy/BrilliancyTrainer'))
 const AchievementsPage = lazy(() => import('../features/achievements/AchievementsPage'))
 const Journey = lazy(() => import('../features/journey/Journey'))
 const Openings = lazy(() => import('../features/openings/Openings'))
@@ -122,6 +123,7 @@ export const APP_ROUTES: AppRoute[] = [
   },
   { path: 'puzzles/mistakes', element: page(PuzzleMistakes), title: 'puzzles.mistakes', section: '/puzzles', skeleton: 'board' },
   { path: 'puzzles/vision', element: page(VisionTrainer), title: 'puzzles.visionTrainer', section: '/puzzles', skeleton: 'board' },
+  { path: 'puzzles/brilliancy', element: page(BrilliancyTrainer), title: 'brilliancy.title', section: '/puzzles', skeleton: 'board' },
   { path: 'openings/trainer/:color', element: page(DrillTrainer), title: 'openings.trainer', section: '/openings', skeleton: 'board' },
   { path: 'endgames/train/:patternId', element: page(EndgameTrainer), title: (p) => `endgames.patterns.${p.patternId}.name`, section: '/endgames', skeleton: 'board' },
   // the lesson's name is in lessonData, which stays in the lesson chunk: the shell reads it from the h1
