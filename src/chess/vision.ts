@@ -48,7 +48,7 @@ export function visionField(fen: string): VisionField | null {
   const foe = mover === 'w' ? 'b' : 'w'
   const val = (sq: string) => VISION_VAL[pieceAt.get(sq)?.type ?? 'p'] ?? 1
   const wsum = (sqs: string[]) => sqs.reduce((s, q) => s + val(q), 0)
-  const heat = new Array<number>(64).fill(0)
+  const heat = Array.from({ length: 64 }, () => 0)
   let max = 0
   let argmaxIdx = 0
   const files = 'abcdefgh'
