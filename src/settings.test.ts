@@ -34,13 +34,18 @@ describe('saved settings on load', () => {
   })
 
   it('drops values this version does not know, keeping the token and the setter', () => {
-    const merged = mergeSettings({ pieces: 'gone-set', soundSet: 42, theme: 'sepia', lang: 'de', lichessToken: 'lip_x' }, defaults)
+    const merged = mergeSettings({ pieces: 'gone-set', soundSet: 42, theme: 'sepia', lang: 'nl', lichessToken: 'lip_x' }, defaults)
     expect(merged.pieces).toBe(defaults.pieces)
     expect(merged.soundSet).toBe(defaults.soundSet)
     expect(merged.theme).toBe(defaults.theme)
     expect(merged.lang).toBe(defaults.lang)
     expect(merged.lichessToken).toBe('lip_x')
     expect(merged.set).toBe(defaults.set)
+  })
+
+  it('accepts German in saved settings and backups', () => {
+    expect(mergeSettings({ lang: 'de' }, defaults).lang).toBe('de')
+    expect(settingsPatch({ lang: 'de' }, defaults)).toEqual({ lang: 'de' })
   })
 
   it('accepts Portuguese in saved settings and backups', () => {
@@ -88,15 +93,16 @@ describe('settings kept in the browser', () => {
 describe('browser language', () => {
   it('picks the first language the app speaks', () => {
     expect(detectLang(['es-ES'])).toBe('es')
-    expect(detectLang(['de-DE', 'fr-FR'])).toBe('fr')
+    expect(detectLang(['nl-NL', 'fr-FR'])).toBe('fr')
     expect(detectLang(['ja'])).toBe('ja')
-    expect(detectLang(['de-DE', 'pt-BR'])).toBe('pt')
+    expect(detectLang(['nl-NL', 'pt-BR'])).toBe('pt')
     expect(detectLang(['pt-PT', 'en-US'])).toBe('pt')
+    expect(detectLang(['de-AT', 'en-US'])).toBe('de')
     expect(detectLang(['fr-FR', 'pt-BR'])).toBe('fr')
   })
 
   it('falls back to English', () => {
-    expect(detectLang(['de-DE', 'nl-NL'])).toBe('en')
+    expect(detectLang(['sv-SE', 'nl-NL'])).toBe('en')
     expect(detectLang([])).toBe('en')
   })
 })

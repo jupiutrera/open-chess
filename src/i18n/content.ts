@@ -5,6 +5,7 @@ import zh from './content/zh.json'
 import ja from './content/ja.json'
 import pl from './content/pl.json'
 import pt from './content/pt.json'
+import de from './content/de.json'
 
 /**
  * Lesson and bot texts live next to their data in Spanish and English; the
@@ -12,7 +13,7 @@ import pt from './content/pt.json'
  * (e.g. "lessons.forks.title"). Anything missing falls back to English, and so
  * does a language with no overlay yet (Turkish).
  */
-const OVERLAYS: Partial<Record<Lang, unknown>> = { fr, it, zh, ja, pl, pt }
+const OVERLAYS: Partial<Record<Lang, unknown>> = { fr, it, zh, ja, pl, pt, de }
 
 function lookup(lang: Lang, path: string): unknown {
   let node = OVERLAYS[lang]

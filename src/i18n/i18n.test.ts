@@ -8,12 +8,14 @@ import ja from './ja.json'
 import pl from './pl.json'
 import tr from './tr.json'
 import pt from './pt.json'
+import de from './de.json'
 import contentFr from './content/fr.json'
 import contentIt from './content/it.json'
 import contentZh from './content/zh.json'
 import contentJa from './content/ja.json'
 import contentPl from './content/pl.json'
 import contentPt from './content/pt.json'
+import contentDe from './content/de.json'
 import { createInstance } from 'i18next'
 import { polishPlurals } from './polishPlurals'
 import { portuguesePlurals } from './portuguesePlurals'
@@ -35,7 +37,7 @@ const vars = (s: unknown) => (typeof s === 'string' ? [...s.matchAll(/{{(\w+)}}/
 
 describe('UI translations', () => {
   const base = leaves(en)
-  for (const [lang, json] of Object.entries({ es, fr, it: itJson, zh, ja, pl, tr, pt })) {
+  for (const [lang, json] of Object.entries({ es, fr, it: itJson, zh, ja, pl, tr, pt, de })) {
     it(`${lang} has the same keys and placeholders as en`, () => {
       const l = leaves(json)
       expect([...l.keys()].sort()).toEqual([...base.keys()].sort())
@@ -89,6 +91,14 @@ describe('UI translations', () => {
     expect(instance.t('nav.settings')).toBe(en.nav.settings)
   })
 
+  it('detects German and resolves its plurals', async () => {
+    expect(detectLang(['de-CH'])).toBe('de')
+    const instance = createInstance()
+    await instance.init({ lng: 'de', resources: { de: { translation: de } } })
+    expect(instance.t('play.movesPlayed', { count: 1 })).toBe('1 Zug')
+    for (const count of [0, 2, 21]) expect(instance.t('play.movesPlayed', { count })).toBe(`${count} Züge`)
+  })
+
   it('detects Turkish and resolves its plurals', async () => {
     expect(detectLang(['tr-TR'])).toBe('tr')
     const instance = createInstance()
@@ -112,7 +122,7 @@ describe('content translations', () => {
   }
   for (const [style, pool] of Object.entries(POOLS)) for (const [ev, lines] of Object.entries(pool)) expected.set(`chat.${style}.${ev}`, lines.en.length)
 
-  for (const [lang, json] of Object.entries({ fr: contentFr, it: contentIt, zh: contentZh, ja: contentJa, pl: contentPl, pt: contentPt })) {
+  for (const [lang, json] of Object.entries({ fr: contentFr, it: contentIt, zh: contentZh, ja: contentJa, pl: contentPl, pt: contentPt, de: contentDe })) {
     it(`${lang} covers every lesson and bot line`, () => {
       const l = leaves(json)
       expect([...l.keys()].sort()).toEqual([...expected.keys()].sort())
