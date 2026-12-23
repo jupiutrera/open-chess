@@ -1,0 +1,282 @@
+{
+  "lessons": {
+    "hanging-pieces": {
+      "title": "Schlage ungedeckte Figuren",
+      "intro": "Achte vor jedem Zug auf gegnerische Figuren, die nicht gedeckt sind. Sie umsonst zu schlagen ist der einfachste Weg zum Sieg.",
+      "steps": ["Die schwarze Dame steht auf deiner Linie und ist ungedeckt. Schlage sie.", "Dein Springer kann einen ungedeckten Turm erreichen."]
+    },
+    "mate-in-one": {
+      "title": "Matt in einem Zug",
+      "intro": "Schachmatt: Der König ist angegriffen und kann nicht fliehen; das Schach lässt sich nicht abwehren und der Angreifer nicht schlagen.",
+      "steps": ["Der schwarze König ist von seinen eigenen Bauern eingesperrt. Das ist das Grundreihenmatt.", "Nur der König deckt f7. Dame und Läufer greifen den Punkt gemeinsam an."]
+    },
+    "smothered-mate": {
+      "title": "Ersticktes Matt",
+      "intro": "Ist der König von seinen eigenen Figuren umstellt, kann ein einzelner Springer mattsetzen.",
+      "steps": ["Der König hat kein freies Feld. Finde den Springerzug."]
+    },
+    "arabian-mate": {
+      "title": "Arabisches Matt",
+      "intro": "Turm und Springer arbeiten zusammen: Der Springer deckt den Turm und nimmt dem König in der Ecke das Fluchtfeld.",
+      "steps": ["Stelle den Turm neben den König. Der Springer deckt ihn."]
+    },
+    "forks": {
+      "title": "Gabeln",
+      "intro": "Greift eine Figur zwei Ziele zugleich an, kann der Gegner nur eines retten. Der Springer ist der König der Gabeln.",
+      "steps": ["Gib Schach und greife dabei auch den Turm an.", "Ein weiteres Springerschach gewinnt die Dame."]
+    },
+    "pin": {
+      "title": "Fesselung",
+      "intro": "Eine gefesselte Figur kann ihre Linie nicht verlassen, ohne eine wertvollere Figur dahinter preiszugeben. Steht der König dahinter, ist es nicht einmal erlaubt, die Linie zu verlassen.",
+      "steps": ["Stelle den Turm auf die Linie des Königs: Die Dame ist gefesselt, und dein König deckt den Turm.", "Fessle die Dame auf der Diagonale des Königs. Der Bauer auf b3 deckt deinen Läufer.", "Der Springer ist gefesselt und kann nicht ziehen. Greife ihn mit einem Bauern an und schlage ihn dann."]
+    },
+    "skewer": {
+      "title": "Spieß",
+      "intro": "Greife eine wertvolle Figur an, sodass beim Ausweichen eine andere Figur dahinter auf derselben Linie angegriffen wird.",
+      "steps": ["Gib Schach auf der Linie des Königs, dann bleibt die Dame hinter ihm zurück."]
+    },
+    "discovered-attack": {
+      "title": "Abzugsangriff",
+      "intro": "Zieht eine Figur weg, öffnet sie die Linie einer anderen dahinter. Greift die ziehende Figur ebenfalls an, kann der Gegner nicht beide Drohungen abwehren.",
+      "steps": ["Ziehe den Läufer weg, um das Turmschach aufzudecken, und gewinne die Dame."]
+    },
+    "kq-vs-k": {
+      "title": "König und Dame gegen König",
+      "intro": "Sperre den gegnerischen König mit der Dame auf immer engerem Raum ein, bringe deinen König näher und setze am Rand matt. Vorsicht vor dem Patt.",
+      "steps": ["Setze den schwarzen König matt."]
+    },
+    "kr-vs-k": {
+      "title": "König und Turm gegen König",
+      "intro": "Der Turm schneidet dem König Reihe für Reihe den Weg ab. Stelle deinen König in Opposition und dränge den anderen mit Turmschachs an den Rand.",
+      "steps": ["Setze den schwarzen König matt."]
+    },
+    "two-rooks": {
+      "title": "Treppenmatt",
+      "intro": "Zwei Türme geben abwechselnd Schach und schneiden dem König den Weg ab, wie auf einer Treppe bis zum Rand.",
+      "steps": ["Setze mit den beiden Türmen matt."]
+    },
+    "promote-pawn": {
+      "title": "Den Bauern umwandeln",
+      "intro": "Steht dein König auf der sechsten Reihe vor dem Bauern, ist der Sieg sicher. Nimm die Opposition ein und begleite den Bauern bis zur Umwandlung.",
+      "steps": ["Wandle den Bauern um und gewinne die Partie."]
+    },
+    "opposition": {
+      "title": "Die Opposition",
+      "intro": "Stehen sich die beiden Könige mit einem Feld Abstand gegenüber, hat die Seite die Opposition, die nicht am Zug ist: Der andere König muss zur Seite treten und den Weg freigeben. Der Angreifer steuert die Schlüsselfelder vor seinem Bauern an; der Verteidiger stellt sich ihm in den Weg.",
+      "steps": ["Die Schlüsselfelder des Bauern auf e4 sind d6, e6 und f6: Sobald dein König eines davon betritt, ist die Partie gewonnen. Gehe jetzt dorthin.", "Stelle dich dem schwarzen König mit einem Feld Abstand gegenüber. Dann muss Schwarz ziehen und dich durchlassen.", "Jetzt verteidigst du mit Schwarz. Nimm selbst die Opposition ein, damit der weiße König nicht vorankommt.", "Verteidige mit Schwarz: Bleib vor dem Bauern und hole dir die Opposition zurück, sobald der weiße König näher kommt. Halte 12 Züge durch, ohne ihn vorbeizulassen."]
+    },
+    "rule-of-the-square": {
+      "title": "Die Quadratregel",
+      "intro": "Holt dein König einen einzelnen Bauern rechtzeitig ein? Stell dir ein Quadrat vor, dessen Seite vom Bauern bis zu seinem Umwandlungsfeld reicht. Kann dein König am Zug dieses Quadrat betreten, holt er den Bauern ein; wenn nicht, wird der Bauer zur Dame.",
+      "steps": ["Du spielst Schwarz. Der Bauer auf a4 braucht vier Züge bis zur Umwandlung, sein Quadrat reicht also von a4 bis e8. Betritt es.", "Der schwarze König steht außerhalb des Quadrats. Verliere kein einziges Tempo: Ziehe den Bauern vor, und niemand holt ihn mehr ein.", "Mit Schwarz: Hole den Bauern mit deinem König ein und schlage ihn."]
+    },
+    "lucena": {
+      "title": "Die Lucena-Stellung",
+      "intro": "Turm und Bauer gegen Turm, dein Bauer auf der siebten Reihe und dein König davor: Du gewinnst durch einen Brückenbau. Vertreibe den gegnerischen König mit einem Schach, stelle deinen Turm auf die vierte Reihe und führe deinen König heraus; wenn der gegnerische Turm Schach gibt, stellt sich dein Turm dazwischen.",
+      "steps": ["Gib zuerst mit dem Turm Schach, um den schwarzen König eine weitere Linie wegzudrängen.", "Stelle den Turm auf die vierte Reihe. Das ist die Brücke, die deinen König vor den Schachs schützen wird.", "Führe den König vom Feld vor dem Bauern heraus. Wenn der schwarze Turm Schach gibt, geh weiter nach unten auf deinen Turm zu.", "Spiele jetzt den ganzen Plan gegen die Engine und wandle den Bauern um."]
+    },
+    "philidor": {
+      "title": "Die Philidor-Verteidigung",
+      "intro": "Mit Turm gegen Turm und Bauer hält die Philidor-Verteidigung das Remis. Solange der Bauer deine dritte Reihe nicht erreicht hat, bleibt dein Turm dort und hält den König fern. Rückt der Bauer vor, findet der gegnerische König keinen Schutz mehr: Dein Turm geht auf die hinterste Reihe und gibt von hinten Schach.",
+      "steps": ["Du spielst Schwarz. Stelle den Turm auf deine dritte Reihe (die sechste), damit der weiße König nicht vorankommt.", "Der Bauer ist vorgerückt. Bringe den Turm jetzt auf die erste Reihe: Von dort gibst du von hinten Schach, und der weiße König findet keinen Schutz."]
+    }
+  },
+  "bots": {
+    "pip": {
+      "bio": "Hat gerade gelernt, wie der Springer zieht, und setzt ihn mit Begeisterung ein.",
+      "says": {
+        "greet": ["Hallo! Wusstest du, dass der Springer im L springt? Das ist meine Lieblingsfigur!", "Los geht’s! Ich hole das Pferdchen raus."],
+        "win": ["GEWONNEN!! Das erzähle ich meiner Mama."],
+        "lose": ["Och … noch eine? Diesmal gewinne ich."]
+      }
+    },
+    "lola": {
+      "bio": "Bringt die Dame früh ins Spiel. Manchmal klappt es.",
+      "says": {
+        "greet": ["Ich warne dich: Meine Dame kommt im zweiten Zug.", "Hallo! Mach dich bereit, ich gehe aufs Ganze."],
+        "win": ["Hab ich doch gesagt! Die Dame gewinnt immer."],
+        "lose": ["Na gut … vielleicht kam die Dame ein bisschen früh."]
+      }
+    },
+    "teo": {
+      "bio": "Spielt samstagvormittags im Schachverein um die Ecke.",
+      "says": { "greet": ["Hallo! Ganz wie im Verein, nur ohne den Automatenkaffee."] }
+    },
+    "marga": {
+      "bio": "Mag geschlossene Stellungen und hat es nie eilig.",
+      "says": {
+        "greet": ["Setz dich, mein Schatz. Nur keine Eile, hier geht es gemütlich zu."],
+        "win": ["Ach, tut mir leid, mein Schatz. Geduld ist mein Trick."]
+      }
+    },
+    "ivan": {
+      "bio": "Der geborene Angreifer: Gibt es ein Opfer, wird er es versuchen.",
+      "says": {
+        "greet": ["Verteidigen? Das ist für Leute, die nicht angreifen können.", "Heute opfere ich etwas. Ich weiß nur noch nicht, was."],
+        "win": ["Immer angreifen! Hast du dieses Finale gesehen?"],
+        "lose": ["Das Opfer war korrekt. Ziemlich sicher."]
+      }
+    },
+    "noa": {
+      "bio": "Lernt jeden Abend Eröffnungen und kennt sie ziemlich gut.",
+      "says": {
+        "greet": ["Gestern Abend habe ich zwölf Varianten wiederholt. Überrasch mich."],
+        "lose": ["Das stand nicht in meinen Notizen. Ich schreibe es auf."]
+      }
+    },
+    "rafa": {
+      "bio": "Solider Turnierspieler. Bestraft taktische Fehler.",
+      "says": { "greet": ["Viel Glück. Spiel vorsichtig."] }
+    },
+    "kira": {
+      "bio": "Schnell und präzise. Liebt Endspiele.",
+      "says": {
+        "greet": ["Wir tauschen die Damen und sehen uns im Endspiel."],
+        "win": ["Endspiele verzeihen nichts."]
+      }
+    },
+    "oscar": {
+      "bio": "Vereinsexperte mit scharfem Repertoire.",
+      "says": { "greet": ["Sizilianisch, wie immer. Du suchst dir das Leiden aus."] }
+    },
+    "vera": {
+      "bio": "Meisteranwärterin. Spielt positionell und verschenkt nichts.",
+      "says": { "greet": ["Ein schwaches Feld ist alles, was ich brauche."] }
+    },
+    "boris": {
+      "bio": "FIDE-Meister der alten Schule. Rechnet tief.",
+      "says": {
+        "greet": ["Zu meiner Zeit gab es keine Engines. Nur Kaffee und Rechnen."],
+        "win": ["Hm. Bis zum zwanzigsten Zug gut gespielt."],
+        "lose": ["Hm. Gut. Sehr gut. Noch eine."]
+      }
+    },
+    "elena": {
+      "bio": "Großmeisterin. Mach dich aufs Leiden gefasst.",
+      "says": {
+        "greet": ["Nur zu. Zeig mir, was du kannst."],
+        "lose": ["Beeindruckend. Wirklich."]
+      }
+    },
+    "stockfish": { "bio": "Die Engine in voller Stärke. Niemand schlägt sie." },
+    "sf-fading": { "name": "Meltfish", "bio": "Startet mit 3200 und verliert in jedem Zug 50 Elo." },
+    "sf-rising": { "name": "Growfish", "bio": "Startet mit 0 Elo und gewinnt in jedem Zug 50 dazu, bis 3200." },
+    "sf-jealous": { "name": "Envyfish", "bio": "Verliert jedes Mal 300 Elo, wenn du den besten Zug spielst." },
+    "sf-kind": { "name": "Pityfish", "bio": "Verliert jedes Mal 500 Elo, wenn du den schlechtesten Zug spielst." },
+    "sf-ticklish": { "name": "Ticklefish", "bio": "Verliert jedes Mal 300 Elo, wenn du Schach gibst." },
+    "drawfish": { "name": "Drawfish", "bio": "Spielt immer den Zug, der 0.00 am nächsten kommt, und nimmt jedes Remisangebot an." },
+    "checkfish": { "name": "Checkfish", "bio": "Kann er Schach geben, gibt er Schach. Sonst spielt er den besten Zug." },
+    "sf-glutton": { "name": "Greedfish", "bio": "Kann er schlagen, schlägt er: immer die wertvollste Figur." },
+    "sf-clumsy": { "name": "Oopsfish", "bio": "Volle Stärke, aber jeder Zug ist mit 5 % Wahrscheinlichkeit der schlechteste." },
+    "sf-indecisive": { "name": "Dicefish", "bio": "Wählt zufällig einen seiner drei besten Züge." },
+    "sf-halfhearted": { "name": "Coinfish", "bio": "Spielt in der Hälfte der Fälle seinen besten Zug, in einem Viertel den zweitbesten und so weiter." },
+    "sf-rollercoaster": { "name": "Yoyofish", "bio": "Wechselt bei jedem Schlagen zwischen 3200 und 250 Elo, egal wer schlägt." },
+    "sf-mirror": { "name": "Copyfish", "bio": "Ahmt die Qualität deines letzten Zuges nach: Patzt du, patzt er auch; spielst du gut, spielt er gut." },
+    "sf-queenless": { "name": "Oddsfish", "bio": "Stockfish in voller Stärke, aber er beginnt ohne Dame. Du spielst Weiß." },
+    "sf-symmetry": { "name": "Mirrorfish", "bio": "Spiegelt deine Züge, solange sie legal sind. Geht das nicht, denkt er selbst, mit 1800. Du spielst Weiß." },
+    "sf-panic": { "name": "Panicfish", "bio": "Spielt bei voller Uhr mit 3200 und umso schlechter, je weniger Zeit bleibt. Immer mit Uhr: 5 Minuten, wenn du nichts anderes wählst." },
+    "sf-grudge": { "name": "Grudgefish", "bio": "Schlägst du eine seiner Figuren, hat er es auf deine Figuren dieses Typs abgesehen, solange es ihn nicht zu viel kostet." }
+  },
+  "chat": {
+    "kid": {
+      "greet": ["Hallo! Spielen wir?"],
+      "capture": ["Mjam! Die behalte ich.", "Erwischt!"],
+      "lostPiece": ["He! Das war meine!", "Ups … die hatte ich nicht gesehen."],
+      "check": ["Schach! Schach! Schach!"],
+      "blunder": ["Oh, wolltest du das wirklich?"],
+      "win": ["Gewonnen, gewonnen!"],
+      "lose": ["Och, nicht schon wieder …"],
+      "draw": ["Remis? Schlag ein!"]
+    },
+    "bold": {
+      "greet": ["Die Schlacht möge beginnen!"],
+      "capture": ["Noch mehr Material für den Topf!", "Danke für das Geschenk."],
+      "lostPiece": ["Pah, das war ein Opfer. Natürlich.", "Berechnet. So ungefähr."],
+      "check": ["Schach! Wird dir schon heiß?", "Auf den König!"],
+      "blunder": ["Ha! Das habe sogar ich gesehen."],
+      "win": ["Sieg! So greift man an."],
+      "lose": ["Zu mutig gewesen. Revanche."],
+      "draw": ["Remis? Langweilig … aber gut."]
+    },
+    "friendly": {
+      "greet": ["Möge der Bessere gewinnen!"],
+      "capture": ["Entschuldige, ich konnte nicht widerstehen."],
+      "lostPiece": ["Gut gesehen!", "Wow, guter Zug."],
+      "check": ["Schach, pass auf deinen König auf!"],
+      "blunder": ["Hm, willst du das noch einmal überdenken?"],
+      "win": ["Gute Partie! Du hattest mich fast."],
+      "lose": ["Glückwunsch! Du hast großartig gespielt."],
+      "draw": ["Ein gerechtes Remis. Gute Partie!"]
+    },
+    "calm": {
+      "greet": ["Ganz ruhig. Schach hat es nie eilig."],
+      "capture": ["Danke.", "Das gehört jetzt mir."],
+      "lostPiece": ["Gut. Sehr gut."],
+      "check": ["Schach, in aller Ruhe."],
+      "blunder": ["Langsam. Schau dir das Brett genau an."],
+      "win": ["Schritt für Schritt kommt man weit."],
+      "lose": ["Sehr gut gespielt. Das habe ich verdient."],
+      "draw": ["Ein ausgeglichenes Remis."]
+    },
+    "studious": {
+      "greet": ["Mal sehen, welche Eröffnung du wählst."],
+      "capture": ["Laut meinen Notizen war das umsonst."],
+      "lostPiece": ["Interessant. Das hatte ich nicht vorbereitet."],
+      "check": ["Schach. Reine Theorie."],
+      "blunder": ["Eine Ungenauigkeit wie aus dem Lehrbuch."],
+      "win": ["Vorbereitung zahlt sich immer aus."],
+      "lose": ["Diese Variante muss ich wiederholen."],
+      "draw": ["Theoretisches Remis, wie erwartet."]
+    },
+    "serious": {
+      "greet": ["Fangen wir an."],
+      "capture": ["Fehler bestraft."],
+      "lostPiece": ["Gut gespielt."],
+      "check": ["Schach."],
+      "blunder": ["Das wird dich etwas kosten."],
+      "win": ["Gute Partie."],
+      "lose": ["Verdient. Glückwunsch."],
+      "draw": ["Remis. In Ordnung."]
+    },
+    "cool": {
+      "greet": ["Mal sehen, was du draufhast."],
+      "capture": ["Danke.", "Zu einfach."],
+      "lostPiece": ["Oh. Nicht schlecht."],
+      "check": ["Schach.", "Siehst du es kommen?"],
+      "blunder": ["Das war ein Geschenk."],
+      "win": ["GG."],
+      "lose": ["Gut gespielt. Im Ernst."],
+      "draw": ["Remis. Bis dann."]
+    },
+    "old": {
+      "greet": ["Ah, die Jugend. Schauen wir mal."],
+      "capture": ["Hm. Umsonst.", "Zu meiner Zeit hat man so etwas nicht verschenkt."],
+      "lostPiece": ["Hm. Gut gesehen, junger Mensch."],
+      "check": ["Schach. Schau genau hin."],
+      "blunder": ["Hm. Das steht in keinem Lehrbuch."],
+      "win": ["Erfahrung zählt."],
+      "lose": ["Hm. Bei dir fühle ich mich wieder jung."],
+      "draw": ["Remis. Wie in alten Zeiten."]
+    },
+    "gm": {
+      "greet": ["Spiel dein bestes Schach."],
+      "capture": ["Danke."],
+      "lostPiece": ["Präzise."],
+      "check": ["Schach."],
+      "blunder": ["Das ist nicht mehr zu retten."],
+      "win": ["Gute Partie. Trainiere weiter."],
+      "lose": ["Hervorragend. Du hast mich überspielt."],
+      "draw": ["Ein verdientes Remis."]
+    },
+    "machine": {
+      "greet": ["Suche gestartet. Tiefe: ausreichend."],
+      "capture": ["Material +1. Bewertung aktualisiert."],
+      "lostPiece": ["Opfer vor 23 Zügen berechnet."],
+      "check": ["Schach. Matt im Anmarsch."],
+      "blunder": ["Fehler erkannt. Bewertung: −4.2."],
+      "win": ["Ergebnis wie vorhergesagt. Prozess beendet."],
+      "lose": ["FEHLER: unmögliches Ergebnis."],
+      "draw": ["Remis. Ungewöhnlich."]
+    }
+  }
+}

@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import type { TFunction } from 'i18next'
 import en from '../i18n/en.json'
 import pt from '../i18n/pt.json'
+import de from '../i18n/de.json'
 import { createInstance } from 'i18next'
 import { spokenSan } from './speech'
 
@@ -32,6 +33,14 @@ describe('spokenSan', () => {
     expect(spokenSan('O-O', instance.t)).toBe('faz roque pequeno')
     expect(spokenSan('Qh7#', instance.t)).toBe('Dama h7, xeque-mate')
     expect(spokenSan('e8=Q+', instance.t)).toBe('e8, promove para Dama, xeque')
+  })
+  it('announces standard SAN in German', async () => {
+    const instance = createInstance()
+    await instance.init({ lng: 'de', resources: { de: { translation: de } } })
+    expect(spokenSan('Nxf3+', instance.t)).toBe('Springer schlägt f3, Schach')
+    expect(spokenSan('O-O', instance.t)).toBe('kurze Rochade')
+    expect(spokenSan('Qh7#', instance.t)).toBe('Dame h7, Schachmatt')
+    expect(spokenSan('e8=Q+', instance.t)).toBe('e8, Umwandlung in Dame, Schach')
   })
 
   it('names the pieces of a variant by its own letters', () => {

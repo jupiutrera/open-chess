@@ -50,7 +50,7 @@ React 19 + Vite + TypeScript, Tailwind 4, no backend. Everything runs on the dev
 
 ## Project rules
 
-- **Text**: no visible text written in the code. Everything goes in the nine languages of `src/i18n/` (es, en, fr, it, zh, ja, pl, tr, pt); a test requires them to have the same keys. Plurals use `_one` / `_other`.
+- **Text**: no visible text written in the code. Everything goes in the ten languages of `src/i18n/` (es, en, fr, it, zh, ja, pl, tr, pt, de); a test requires them to have the same keys. Plurals use `_one` / `_other`.
 - **Own identity**: the usual conventions of chess apps, without copying names, icons, badges or the look of chess.com or other products. Name other products only for facts (importing games) and keep the "not affiliated" notice.
 - **Style**: tokens from `src/styles.css`, animations of 150-250 ms using only `transform`/`opacity` and respecting `prefers-reduced-motion`.
 - **Supabase is optional**: the integration is ready for anyone who sets it up. The maintainers do not use it. A sync change comes with a new numbered migration in `supabase/migrations/` and its note in the README, but the user is never asked to run it.
