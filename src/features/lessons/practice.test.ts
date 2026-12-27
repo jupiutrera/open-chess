@@ -147,6 +147,9 @@ describe('practice rounds', () => {
         expect(st?.kind, `${l.id} ${itemKey(it)}`).toBe('puzzle')
         if (st?.kind !== 'puzzle') continue
         expect(ownFens.has(st.fen), `${l.id} drill repeats a lesson position: ${st.fen}`).toBe(false)
+        // a system lesson is never drilled from the opponent's side: a colour-swapped copy rotates
+        // the board and asks for a move that cannot occur in the system's games
+        if (l.side) expect(st.fen.split(' ')[1], `${l.id} drill asks the wrong side to move: ${st.fen}`).toBe(l.side)
         const c = new Chess(st.fen)
         // every drill asks for the same type of move the lesson taught (the screenshot bug:
         // a knight-sacrifice lesson drilling pawn pushes and rook lifts marked sound play wrong)

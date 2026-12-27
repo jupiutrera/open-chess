@@ -104,10 +104,15 @@ export function wholeWalks(lesson: Lesson): PracticeItem[] {
  * re-checked legal below), then real puzzles from peer lessons (same masterclass teacher, same
  * opening system, else same category) whose first move moves the same piece as the lesson's own
  * puzzles, then the lesson's own mirrors from the other sides, then same-type mirrors and
- * same-type puzzles from the wider corpus, then mirrors of the lesson's own walk moves
- * (filtered to moves of the taught piece when the lesson has puzzles). Puzzles moving a different piece than the lesson
+ * same-type puzzles from the wider corpus. Puzzles moving a different piece than the lesson
  * taught are used only to reach the minimum, never to fill the round. Deterministic, so a
  * drill's key is stable for the spaced-repetition memory; cached per lesson.
+ *
+ * Two invariants keep a drill honest. A lesson with a fixed side (every opening system) is
+ * drilled only from that side: a colour-swapped copy would rotate the board and ask for the
+ * opponent's move in a position that cannot occur in the system's games. And opening walk
+ * positions are never mirrored: the file mirror of 1.d4 d5 is 1.e4 …e5 — legal, but no longer
+ * the opening being taught — so drills come from real puzzle positions only.
  */
 type Symmetry = 1 | 2 | 3
 const SYMMETRIES: Symmetry[] = [1, 2, 3]
@@ -242,6 +247,9 @@ export function similarItems(lesson: Lesson): PracticeItem[] {
   const seen = new Set(lesson.steps.map((s) => s.fen))
   const addDrill = (fen: string, moves: string[], also: string[] | undefined, origin: string, src: number, ply: number | undefined, why: L10n | undefined, text: L10n): boolean => {
     if (out.length >= SIMILAR_MAX || seen.has(fen) || SCRIPTED_DENYLIST.has(`${fen}|${moves[0]}`)) return false
+    // a system lesson is drilled only from its own side: a colour-swapped copy would rotate
+    // the board and ask for the opponent's move in a position that cannot occur in its games
+    if (lesson.side && fen.split(' ')[1] !== lesson.side) return false
     seen.add(fen)
     out.push({ lessonId: lesson.id, src, drill: { fen, moves, also, origin, src, ply, why, text } })
     return true
@@ -274,7 +282,8 @@ export function similarItems(lesson: Lesson): PracticeItem[] {
       for (const p of puzzleSources(peer)) {
         if (out.length >= cap) return
         const piece = firstMovePiece(p.fen, p.moves[0] ?? '')
-        if (sameTypeOnly && (!piece || !ownTypes.has(piece))) continue
+        // a lesson with no puzzles of its own teaches no piece type: every real peer puzzle qualifies
+        if (sameTypeOnly && ownTypes.size && (!piece || !ownTypes.has(piece))) continue
         addDrill(p.fen, p.moves, p.also, peer.id, p.src, undefined, p.why, p.text)
       }
     }
@@ -310,31 +319,13 @@ export function similarItems(lesson: Lesson): PracticeItem[] {
   if (SIMILAR_MIN > out.length) {
     for (const peer of rotatedPeers) {
       for (const p of puzzleSources(peer)) {
-        if (!ownTypes.has(firstMovePiece(p.fen, p.moves[0] ?? ''))) continue
+        if (ownTypes.size && !ownTypes.has(firstMovePiece(p.fen, p.moves[0] ?? ''))) continue
         for (const mode of SYMMETRIES) addMirror(p, mode, peer.id)
       }
       if (out.length >= SIMILAR_MIN) break
     }
   }
   if (SIMILAR_MIN > out.length) addGlobalSameType(false)
-  if (SIMILAR_MIN > out.length) {
-    lesson.steps.forEach((st, src) => {
-      if (st.kind !== 'walk') return
-      const c = new Chess(st.fen)
-      st.line.split(/\s+/).filter(Boolean).forEach((san, ply) => {
-        const fen = c.fen()
-        const m = c.move(san)
-        if (m.color !== st.side) return
-        const uci = m.from + m.to + (m.promotion ?? '')
-        if (ownTypes.size && !ownTypes.has(firstMovePiece(fen, uci))) return
-        for (const mode of SYMMETRIES) {
-          const mfen = mirrorFen(fen, mode)
-          const moves = [mirrorUci(uci, mode)]
-          if (lineLegal(mfen, moves) && !hasExoticCastle(mfen, moves)) addDrill(mfen, moves, undefined, lesson.id, src, ply, st.notes?.[ply], st.text)
-        }
-      })
-    })
-  }
   if (SIMILAR_MIN > out.length) addGlobalSameType(true)
   // unrelated peer puzzles only to reach the minimum — never to fill towards the maximum with
   // moves of a different type than the lesson taught
